@@ -49,6 +49,7 @@ main{padding:18px 0 40px}
 .opt.right{background:var(--okbg);border-color:var(--ok)}
 .opt.wrong{background:var(--badbg);border-color:var(--bad)}
 .opt.missed{border:2px dashed var(--ok)}
+.rev{margin-top:8px;min-height:40px;font-size:14px}
 .fb{display:none;margin-top:10px;font-size:15px;border-top:1px solid var(--line);padding-top:9px}
 .show .fb{display:block}
 .fb .v{font-weight:800}.ok .fb .v{color:var(--ok)}.bad .fb .v{color:var(--bad)}
@@ -67,7 +68,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 </style></head><body>
 <header class="hero"><div class="wrap"><a href="../index.html" style="color:inherit;font-weight:600;text-decoration:none;opacity:.9">← QCM Médecine — Midterm</a>
 <h1>Midterm — toutes les questions du prof</h1>
-<div class="sub">Toutes les vraies questions du Pr Dinh-Xuan sur les cours 1 à 3 de Renal et de Bioenergetics (+ les 2 questions du cours 4 tombées au midterm 2025) : midterm 2025-26, examens et rattrapages 2023, final, QCM de classe 2026. Aucune question inventée. Questions et propositions mélangées à chaque tirage. Une ou plusieurs bonnes réponses, sauf « one answer ».</div>
+<div class="sub">Toutes les vraies questions du Pr Dinh-Xuan sur les cours 1 à 3 de Renal et de Bioenergetics : midterm 2025-26, examens et rattrapages 2023, final, QCM de classe 2026. Aucune question inventée. Questions et propositions mélangées à chaque tirage. Une ou plusieurs bonnes réponses, sauf « one answer ».</div>
 <div class="heroRow"><svg class="dial" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="10"/><circle id="arc" cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 264" transform="rotate(-90 50 50)"/><text id="dialT" x="50" y="57" text-anchor="middle" font-size="22" font-weight="800" fill="currentColor" font-family="Source Sans 3">0</text></svg>
 <div class="legend"><button class="pill mode on" data-m="all">Tout</button><button class="pill mode" data-m="Renal">Renal</button><button class="pill mode" data-m="Bioenergetics">Bioenergetics</button><span class="pill" id="timer">⏱</span></div></div>
 </div></header>
@@ -91,8 +92,8 @@ function render() {
   $('list').innerHTML = set.map((it, n) => {
     const q = it.q, bio = q.m === 'Bioenergetics', type = q.one ? 'radio' : 'checkbox';
     const opts = it.order.map((oi, k) => `<label class="opt" data-n="${n}" data-o="${oi}"><input type="${type}" name="q${n}" value="${oi}"><b>${'ABCDEFG'[k]}.</b><span>${esc(q.o[oi])}</span></label>`).join('');
-    return `<article class="card${bio ? ' bio' : ''}" id="q${n + 1}"><div class="qtop"><span><span class="tag">${q.m} · ${q.ch === "Clinic" ? "clinique (classe 2026)" : q.ch === "R4" ? "R4 (tombé au midterm 2025)" : q.ch}</span> · Question ${n + 1}/${set.length}</span></div>
-<p class="stem">${esc(q.s)}${q.one ? '<span class="one">one answer</span>' : ''}</p>${opts}<div class="fb"></div></article>`;
+    return `<article class="card${bio ? ' bio' : ''}" id="q${n + 1}"><div class="qtop"><span><span class="tag">${q.m} · ${q.ch === "Clinic" ? "clinique (classe 2026)" : q.ch}</span> · Question ${n + 1}/${set.length}</span></div>
+<p class="stem">${esc(q.s)}${q.one ? '<span class="one">one answer</span>' : ''}</p>${opts}<button class="rev" data-n="${n}">Voir la correction</button><div class="fb"></div></article>`;
   }).join('');
   $('prog').innerHTML = set.map((_, n) => `<a href="#q${n + 1}" aria-label="Question ${n + 1}"></a>`).join('');
   update();
@@ -107,7 +108,7 @@ function timer() {
   $('timer').textContent = `⏱ ${String(Math.floor(left / 60)).padStart(2, '0')}:${String(left % 60).padStart(2, '0')}`;
 }
 $('list').addEventListener('change', e => {
-  if (checked) return;
+  const lab0 = e.target.closest('.opt'); if (checked || (lab0 && set[+lab0.dataset.n].done)) return;
   const lab = e.target.closest('.opt'); if (!lab) return;
   const it = set[+lab.dataset.n];
   if (e.target.type === 'radio') it.pick = new Set([+lab.dataset.o]);
@@ -115,24 +116,28 @@ $('list').addEventListener('change', e => {
   lab.closest('.card').querySelectorAll('.opt').forEach(l => l.classList.toggle('on', l.querySelector('input').checked));
   update();
 });
+function reveal(n) {
+  const it = set[n]; if (it.done) return it.ok; it.done = true;
+  const good = new Set(it.q.a), ok = good.size === it.pick.size && [...good].every(x => it.pick.has(x));
+  it.ok = ok;
+  const card = $('q' + (n + 1)); card.classList.add('show', ok ? 'ok' : 'bad');
+  card.querySelectorAll('.opt').forEach(l => {
+    const o = +l.dataset.o, inp = l.querySelector('input'); inp.disabled = true;
+    l.classList.remove('on');
+    if (good.has(o) && it.pick.has(o)) l.classList.add('right');
+    else if (!good.has(o) && it.pick.has(o)) l.classList.add('wrong');
+    else if (good.has(o)) l.classList.add('missed');
+  });
+  const letters = it.order.map((oi, k) => good.has(oi) ? 'ABCDEFG'[k] : '').join(' ').trim();
+  card.querySelector('.fb').innerHTML = `<span class="v">${ok ? 'Juste' : 'Faux'}</span> — bonne réponse : <b>${letters}</b><br>${esc(it.q.w)}<div class="src">Source : ${esc(it.q.src)}</div>`;
+  const b = card.querySelector('.rev'); if (b) b.remove();
+  $('prog').children[n].className = ok ? 'ok' : 'bad';
+  return ok;
+}
 function correct() {
   checked = true; clearInterval(tick);
   let score = 0; const per = { Renal: [0, 0], Bioenergetics: [0, 0] };
-  set.forEach((it, n) => {
-    const good = new Set(it.q.a), ok = good.size === it.pick.size && [...good].every(x => it.pick.has(x));
-    it.ok = ok; if (ok) score++; per[it.q.m][1]++; if (ok) per[it.q.m][0]++;
-    const card = $('q' + (n + 1)); card.classList.add('show', ok ? 'ok' : 'bad');
-    card.querySelectorAll('.opt').forEach(l => {
-      const o = +l.dataset.o, inp = l.querySelector('input'); inp.disabled = true;
-      l.classList.remove('on');
-      if (good.has(o) && it.pick.has(o)) l.classList.add('right');
-      else if (!good.has(o) && it.pick.has(o)) l.classList.add('wrong');
-      else if (good.has(o)) l.classList.add('missed');
-    });
-    const letters = it.order.map((oi, k) => good.has(oi) ? 'ABCDEFG'[k] : '').join(' ').trim();
-    card.querySelector('.fb').innerHTML = `<span class="v">${ok ? 'Juste' : 'Faux'}</span> — bonne réponse : <b>${letters}</b><br>${esc(it.q.w)}<div class="src">Source : ${esc(it.q.src)}</div>`;
-    $('prog').children[n].className = ok ? 'ok' : 'bad';
-  });
+  set.forEach((it, n) => { const ok = reveal(n); if (ok) score++; per[it.q.m][1]++; if (ok) per[it.q.m][0]++; });
   const pct = score / set.length;
   $('arc').setAttribute('stroke-dasharray', `${(264 * pct).toFixed(1)} 264`);
   $('dialT').textContent = `${score}/${set.length}`;
@@ -142,6 +147,12 @@ function correct() {
   $('result').className = 'result show'; $('check').hidden = true; $('errors').hidden = score === set.length;
   $('result').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
+$('list').addEventListener('click', e => {
+  const b = e.target.closest('.rev'); if (!b) return;
+  const n = +b.dataset.n; reveal(n);
+  const live = set.filter(x => x.done).length, good = set.filter(x => x.done && x.ok).length;
+  $('dialT').textContent = `${good}/${live}`; $('arc').setAttribute('stroke-dasharray', `${(264 * good / live).toFixed(1)} 264`);
+});
 $('check').addEventListener('click', () => {
   const left = set.filter(it => !it.pick.size).length;
   if (left && !$('check').dataset.warn) { $('check').dataset.warn = 1; $('check').textContent = `${left} sans réponse — corriger quand même ?`; return; }
