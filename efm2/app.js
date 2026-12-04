@@ -212,7 +212,7 @@ const EFM2 = (() => {
       <button class="star" title="Star this question" data-star="1">${rec.s ? '★' : '☆'}</button></div>
       <div class="qcard ${checked ? 'done' : ''}" style="--cc:${s.color}">
       <div><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
-      <div class="stem">${stemHtml(q.q)}</div>
+      ${q.case ? `<div class="case"><b>Clinical case</b> ${esc(q.case)}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
       ${SESS.hint ? `<div class="hint">${nAns === 1 ? 'One right answer' : nAns + ' right answers — tick all of them'}</div>` : '<div class="hint">Tick all the right answers</div>'}
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
       <ul class="opts">`;
