@@ -4,8 +4,8 @@ const EFM2 = (() => {
     { id: 'anat3', title: 'Anatomy 3', date: '2027-01-04T11:00:00+01:00', subs: 'Neuroanatomy · ENT · Maxillofacial', color: '#3557a6' },
     { id: 'vf', title: 'Vital Functions & First Aid', date: '2027-01-06T11:00:00+01:00', subs: 'Neural · CV · Respiratory · Digestive · Endocrine · Renal · First Aid', color: '#2d6a3e' },
     { id: 'phy2', title: 'Physiology 2', date: '2027-01-08T11:00:00+01:00', subs: 'Bioenergetics · Renal · Muscle · Neurophysiology', color: '#6e4a2e' },
-    { id: 'sem1', title: 'Semiology 1', date: '2027-01-12T11:00:00+01:00', subs: 'Cardio-respiratory · Endocrine · Digestive', color: '#a3245c' },
-    { id: 'bioc', title: 'Clinical Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pr Hlou', color: '#7b2d8e' },
+    { id: 'sem1', title: 'Semiology 1', date: '2027-01-12T11:00:00+01:00', subs: 'Respiratory · Cardiovascular · Endocrine · Digestive', color: '#a3245c' },
+    { id: 'bioc', title: 'Clinical Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
   ];
   const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", other: 'Mock exams & student banks' };
   const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'] };
