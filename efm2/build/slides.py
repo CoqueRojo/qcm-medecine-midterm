@@ -19,7 +19,7 @@ for extra in sys.argv[1:]: src.update(json.load(open(extra)))
 man_p = os.path.join(OUT, 'decks.js')
 man = {}
 if os.path.exists(man_p):
-    t = open(man_p).read(); man = json.loads(t[t.index('{'):t.rindex('}') + 1])
+    t = open(man_p).read(); t = t[t.index('EFM2_DECKS'):]; man = json.loads(t[t.index('{'):t.rindex('}') + 1])
 
 decks = {}
 for k, v in src.items():
