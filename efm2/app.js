@@ -449,7 +449,8 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
     if (cards.length) deck($('#deck'), key, cards);
-    if (sdecks.length) slideViewer($('#sview'), sdecks, { k: 0, i: 1 });
+    // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
+    if (sdecks.length) { const m0 = /slides (\d+)\s*[–-]/.exec(d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
     if (!cards.length) { $('#c').hidden = true; app.querySelector('.snav a[data-j="c"]').hidden = true; app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1); }
   }

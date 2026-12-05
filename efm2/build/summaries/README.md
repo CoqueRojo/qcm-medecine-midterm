@@ -35,9 +35,13 @@ Panels (filled box + small bold capital label, same size as the header sub-line)
 Summary rows come from the 2-column grid (`find_tables`) or, when the grid has no outer lines, from the cue column and the rules between answers.
 Images go to `sum/img/phy2/<ren|bio>-*`: delete them before a new run.
 
-## Semiology 1 cardio + respiratory (crmain.py)
+## Semiology 1 cardio + respiratory + endocrine (crmain.py)
 `python3 -I crmain.py "Cardio_Respiratory_Semiology_2_Books_v3.pdf" /tmp/dump/<res|car> ../.. <res|car>` then `python3 -I emit2.py /tmp/dump/<k> /tmp/dump/<k> ../.. sem1 <k>`.
 Each chapter = UNDERSTAND IT page + 2 SUMMARY SHEET pages (+ a QCM page, skipped). Panels are found by their small bold capital label.
 Tables: `find_tables` on the whole page, kept only when row 0 is white header text; cells that come back `None` (merged-looking last rows) get the column and row bounds so their text is not lost.
 Drawings with words, rule-less tables and side pictures are cropped as images (`visuals` / `layout`), saved in `sum/img/<res|car>/`; their boxes go to `<out>/crops.json` so a word-count check against the PDF can skip them.
 Delete `sum/img/res` and `sum/img/car` before a new run.
+
+Endocrine guide (`<book>` = `end`): each page is printed at its own zoom, so `page_scale` brings font sizes back to one scale (chapter code = 15 pt) and `CFG` holds the sizes that differ from the cardio-respiratory book.
+Its tables have no white header: `ruled_tables` rebuilds them from the thin rules under each row. Past-exam questions and class cases go through `qpanel`; "From the slides" photos through `photos`.
+Hyphens at line ends are kept for this book (`pdfkit.KEEP_HYPHEN`): it is not hyphenated, unlike the cardio-respiratory one. Delete `sum/img/end` before a new run.

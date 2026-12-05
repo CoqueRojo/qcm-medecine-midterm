@@ -5,21 +5,68 @@ Book 1 (Respiratory, Pr Zaghba) = R1a ... R3c, book 2 (Cardiovascular, Pr Dinh-X
 import sys, os, re, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pymupdf
-from pdfkit import Line, lines, Draw, Region, FigOut, Box, join, inside, overlap, rgb, esc, strip_lead
+import pdfkit
+from pdfkit import Line, bold, lines as _lines, Draw, Region, FigOut, Box, join, inside, overlap, rgb, esc, strip_lead
+
+
+PSCALE = {}
+
+
+def page_scale(pg):
+    """the endocrine book is printed with a different zoom on each page: font sizes are brought back to one scale
+    (the white chapter code in the header = 15 pt, as in the cardio-respiratory book)"""
+    if pg.number not in PSCALE:
+        PSCALE[pg.number] = 1.0
+        if book == 'end':
+            cs = [x['size'] for l in _lines(pg) if l.y0 < 60 for x in l.spans
+                  if re.fullmatch(r'[EX]\d[ab]?', x['text'].strip()) and rgb(x['color']) == (255, 255, 255)]
+            if cs: PSCALE[pg.number] = 15.0 / cs[0]
+    return PSCALE[pg.number]
+
+
+def lines(pg, clip=None):
+    L = _lines(pg, clip)
+    k = page_scale(pg)
+    if k != 1:
+        for l in L:
+            for x in l.spans: x['size'] *= k
+            l.size *= k
+    return L
 
 pdf, out, site, book = sys.argv[1:5]
 os.makedirs(os.path.join(out, 'img'), exist_ok=True)
 doc = pymupdf.open(pdf)
+pdfkit.KEEP_HYPHEN = book == 'end'  # the endocrine guide is not hyphenated: a hyphen at a line end belongs to the word
 fo = FigOut(pdf, os.path.join(site, 'sum', 'img', 'sem1'), 'sum/img/sem1', book)
 FOOT = 812
 WHITE = (255, 255, 255)
+# what differs between the two guides (sizes after page_scale)
+CFG = {'res': dict(lab=(8.8, 9.2), strict=True, sub=(9.49, (93, 102, 112)), num=10.5, txt=(31, 35, 40)),
+       'end': dict(lab=(7.9, 8.6), strict=False, sub=(9.92, (68, 68, 68)), num=10.38, txt=(22, 22, 22))}
+CFG['car'] = CFG['res']
+K = CFG[book]
+BODY = {}
+
+
+def body(pg):
+    """the size of running text on this page (the most common size)"""
+    if pg.number not in BODY:
+        from collections import Counter
+        c = Counter(round(x['size'], 2) for l in lines(pg) for x in l.spans if rgb(x['color']) != WHITE for _ in x['text'].strip())
+        BODY[pg.number] = c.most_common(1)[0][0] if c else 9.19
+    return BODY[pg.number]
 CUE = (107, 67, 0)
-PROF = {'res': 'Pr N. Zaghba', 'car': 'Pr A.T. Dinh-Xuan'}[book]
+PROF = {'res': 'Pr N. Zaghba', 'car': 'Pr A.T. Dinh-Xuan', 'end': 'Pr I. Hristov'}[book]
 CHIPS = {'signs': 'sg', 'tests': 'ts', 'causes / why': 'cs', 'treat / do': 'tr', 'facts': 'fc'}
 CHIPCOL = {}  # rect fill -> chip class, read from the colour legend of the summary sheets
 
 
 def is_lab(l):
+    if not K['strict']:
+        # endocrine guide: the label is the leading bold run; a lower-case explanation may follow it on the same line
+        sp = [x for x in l.spans if x['text'].strip()]
+        if not sp or not bold(sp[0]) or not (K['lab'][0] <= sp[0]['size'] <= K['lab'][1]) or not (60 < l.y0 < FOOT): return False
+        return bool(re.match(r"^[A-Z][A-Z0-9 ,?’'&/·—–()+=×.:-]{5,}", l.text) or l.text.strip() in ('TRAP', 'NEXT →')) and l.text.split(' (')[0].split(' — ')[0] == l.text.split(' (')[0].split(' — ')[0].upper()
     return l.is_bold and abs(l.size - 9) < .2 and re.match(r"^[A-Z][A-Z0-9 ,?’'&/·—–()+=×.:-]{6,}", l.text) and l.text == l.text.upper() and 60 < l.y0 < FOOT
 
 
@@ -76,8 +123,16 @@ def clean(L, D):
     L2 = []
     for l in L:
         dt = next((d for d in dots if 0 <= l.x0 - d.x1 < 12 and abs((d.y0 + d.y1) / 2 - (l.y0 + l.y1) / 2) < 4), None)
+        if dt is None and book == 'end':
+            dt = next((d for d in dots if 0 <= l.x0 - d.x1 < 16 and abs((d.y0 + d.y1) / 2 - (l.y0 + l.y1) / 2) < 4), None)
+        x0 = l.x0
+        if book == 'end' and (rgb(l.spans[0]['color']) == WHITE or l.spans[0]['text'].startswith('⟦')):
+            # a line that opens with a chip starts at the chip's box, like the lines that wrap under it
+            ch = [d for d in D if d.fill and d.h < 16 and inside(Box(*l.spans[0]['bbox']), d, 2.5)]
+            if ch: x0 = min(x0, min(d.x0 for d in ch))
         if dt is not None:
-            l = Line([dict(l.spans[0], text='• ' + l.spans[0]['text'])] + l.spans[1:], (l.x0, l.y0, l.x1, l.y1))
+            l = Line([dict(l.spans[0], text='• ' + l.spans[0]['text'])] + l.spans[1:], (x0, l.y0, l.x1, l.y1))
+        elif x0 != l.x0: l = Line(l.spans, (x0, l.y0, l.x1, l.y1))
         L2.append(l)
     hl = lambda d: d.rectlike and d.fill and d.h < 16 and any(inside(l, d, 3) or (overlap(l, d) and abs(l.y0 - d.y0) < 4 and l.size > 8.5) for l in L)
     ul = lambda d: d.h < 2.5 and d.w < 300 and any(l.size > 8.5 and l.y0 < d.y0 < l.y1 + 3 and d.x0 >= l.x0 - 2 and d.x1 <= l.x1 + 2 for l in L)
@@ -87,8 +142,53 @@ def clean(L, D):
 TABS = {}
 
 
+def ruled_tables(pg):
+    """endocrine guide: tables are drawn with thin rules under each row (a purple one under the header), no vertical lines"""
+    D = [Draw(d) for d in pg.get_drawings()]
+    segs = [d for d in D if d.fill and d.h < 1.6 and d.w > 25]
+    rows = {}
+    for d in sorted(segs, key=lambda d: d.y0):
+        k = next((k for k in rows if abs(k - d.y0) < 1.2), d.y0)
+        rows.setdefault(k, []).append(d)
+    rules = []
+    for y, ds in sorted(rows.items()):
+        ds.sort(key=lambda d: d.x0)
+        # pieces that touch each other = one rule cut at the column borders
+        if len(ds) < 2 or any(abs(ds[i + 1].x0 - ds[i].x1) > 1.5 for i in range(len(ds) - 1)): continue
+        rules.append((y, [(d.x0, d.x1) for d in ds], ds[0].fill))
+    L = lines(pg)
+    big = [l for l in L if l.size > 12]
+    tabs, cur = [], []
+    for r in rules:
+        same = cur and len(r[1]) == len(cur[-1][1]) and all(abs(a[0] - b[0]) < 2 and abs(a[1] - b[1]) < 2 for a, b in zip(r[1], cur[-1][1])) \
+            and r[0] - cur[-1][0] < 140 and not any(cur[-1][0] < l.y0 < r[0] for l in big)
+        if same: cur.append(r)
+        else:
+            if cur: tabs.append(cur)
+            cur = [r]
+    if cur: tabs.append(cur)
+    out = []
+    for t in tabs:
+        cols = t[0][1]
+        x0, x1 = cols[0][0], cols[-1][1]
+        # header: the text just above the first rule (its tinted band if there is one)
+        band = [d for d in D if d.fill and abs(d.y1 - t[0][0]) < 2 and d.h > 6 and d.x0 >= x0 - 2 and d.x1 <= x1 + 2]
+        above = [l for l in L if t[0][0] - 30 < l.y1 <= t[0][0] + 1 and l.x0 >= x0 - 2 and l.x1 <= x1 + 2]
+        if band: top = min(d.y0 for d in band)
+        elif above:
+            top = min(l.y0 for l in above if l.y1 > max(l.y1 for l in above) - 14) - 2
+        else: continue
+        ys = [top] + [r[0] for r in t]
+        if len(ys) < 3: continue
+        rws = [[(a, ys[i], b, ys[i + 1]) for a, b in cols] for i in range(len(ys) - 1)]
+        out.append(((x0, top, x1, ys[-1]), rws))
+    return out
+
+
 def good_tables(pg, box):
     out = []
+    if pg.number not in TABS and book == 'end':
+        TABS[pg.number] = ruled_tables(pg)
     if pg.number not in TABS:
         LL = lines(pg)
         sp = [x for l in LL for x in l.spans if x['text'].strip()]
@@ -122,12 +222,12 @@ def region(pg, pno, box, L, D, pics=True):
     """a box of the page -> HTML blocks (tables, figures, lists, paragraphs); drawings with words are kept as pictures"""
     if pics:
         tabs = good_tables(pg, box)
-        V = visuals(L, D, box, tabs, 9.19)
+        V = visuals(L, D, box, tabs, body(pg))
         if V:
             return layout(pg, pno, box, L, D, V)
     Lb = [l for l in L if inside(l, box, 2)]
     Lb, Db = clean(chipped(Lb, D), [d for d in D if inside(d, box, 2)])
-    h = Region(pg, pno, box, fo, None, Lb, Db, small=7.8, ftabs=good_tables(pg, box), hmin=10.4, seed_gap=5).blocks()
+    h = Region(pg, pno, box, fo, None, Lb, Db, small=body(pg) - 1.4, ftabs=good_tables(pg, box), hmin=body(pg) + 1.2, seed_gap=5).blocks()
     return unchip(h)
 
 
@@ -135,7 +235,7 @@ def layout(pg, pno, box, L, D, V):
     """text and pictures of a box: pictures in the right column sit beside the text they face; others in the flow"""
     restL = [l for l in L if not any(inside(l, g, 1.5) for g in V)]
     restD = [d for d in D if not any(inside(d, g, 1.5) for g in V)]
-    isrun = lambda l: abs(l.size - 9.19) < .15
+    isrun = lambda l: abs(l.size - body(pg)) < .15
     inb = [l for l in restL if inside(l, box, 2)]
     w = box.x1 - box.x0
     side = sorted([g for g in V if g.x0 > box.x0 + .45 * w], key=lambda g: g.y0)
@@ -308,16 +408,21 @@ def bullets(ls, D, box):
 
 
 def head(L):
-    big = [l for l in L if l.y0 < 48 and l.size >= 14.5]
+    big = [l for l in L if l.y0 < 60 and l.size >= 14.5]
     sp = [s for l in big for s in l.spans if s['text'].strip()]
     code = next(s['text'].strip() for s in sp if rgb(s['color']) == WHITE)
-    title = ' '.join(s['text'].strip() for s in sp if rgb(s['color']) != WHITE)
+    # title: the dark spans of the big lines, top to bottom (the endocrine guide spaces its letters in many small spans)
+    title = ' '.join(''.join(s['text'] for s in l.spans if rgb(s['color']) != WHITE) for l in sorted(big, key=lambda l: l.y0))
+    title = re.sub(r'\s+', ' ', title).strip()
     t = min(big, key=lambda l: l.x0)
-    sub = next((l for l in L if 45 < l.y0 < 60 and abs(l.size - 9.49) < .2 and rgb(l.color) == (93, 102, 112)), None)
-    et = next((l for l in L if 'EXAM-TESTED' in l.text and l.y0 < 62), None)
+    subs = sorted([l for l in L if 45 < l.y0 < 95 and abs(l.size - K['sub'][0]) < .2 and rgb(l.color) == K['sub'][1]], key=lambda l: l.y0)
+    subs = [l for i, l in enumerate(subs) if i == 0 or l.y0 - subs[i - 1].y1 < 6]
+    sub = ' '.join(l.text.strip() for l in subs)
+    et = next((l for l in L if ('EXAM-TESTED' in l.text or 'NOT YET ASKED' in l.text) and l.y0 < 80), None)
     etn = next((l for l in L if et is not None and l is not et and abs(l.base - et.base) < 2 and l.x0 > et.x1), None)
-    hdr = [l for l in L if l.y0 < 62]
-    return code, title, (sub.text if sub else ''), et, etn, hdr, t.x0
+    hb = max([l.y1 for l in big + subs] + [et.y1 if et is not None else 0])
+    hdr = [l for l in L if l.y0 < max(62, hb - 2)]
+    return code, title, sub, et, etn, hdr, t.x0
 
 
 def boxes(L, D, mx):
@@ -364,6 +469,8 @@ def understand(pno):
         elif k.startswith('FROM THE SLIDES'): C['prof'] = bullets(cut(ls, b.x0, b.x1), D, b)
         elif k.startswith('IN CLASS'):
             C['extra'].append('<div class="xb clin"><div class="xl">In class, the prof said</div><ul>' + ''.join(f'<li>{x}</li>' for x in bullets(cut(ls, b.x0, b.x1), D, b)) + '</ul></div>')
+        elif 'PAST-EXAM' in k or k.startswith('CASES SHOWN'):
+            C['extra'].append(f'<div class="xb clin"><div class="xl">{esc(cap(k))}</div>{qpanel(cut(ls, b.x0, b.x1))}</div>')
         elif any(re.fullmatch(r'\d', s['text'].strip()) and rgb(s['color']) == WHITE for l in ls for s in l.spans):
             C['chain_t'], C['chain'] = cap(k), chain(ls)
         else:
@@ -377,9 +484,30 @@ def understand(pno):
         if fl or fd:
             C['figs'] = [crop(pg, Box(min([x.x0 for x in fl + fd]), min([x.y0 for x in fl + fd]), max([x.x1 for x in fl + fd]), min(sb.y0 - 1, max([x.y1 for x in fl + fd]))))]
     tags = []
-    if et is not None: tags.append(['ex', esc(et.text.strip())])
+    if et is not None and re.search('[◎★]', et.text[1:]):
+        for k, t in enumerate(t for t in re.split('([◎★][^◎★]*)', et.text) if t.strip()):
+            tags.append(['ex' if k == 0 and 'EXAM-TESTED' in t else 'nv', esc(t.strip())])
+    elif et is not None: tags.append(['ex', esc(et.text.strip())])
     if etn is not None: tags.append(['nv', esc(etn.text)])
     return dict(code=code, title=title, sub=sub, tags=tags, labels=[l.text for l, b in B], **C)
+
+
+def qpanel(ls):
+    """past-exam questions and class cases copied as printed: a question (or case) per paragraph, its options under it"""
+    ps = []
+    for l in sorted(ls, key=lambda l: (round(l.y0), l.x0)):
+        first = next((x for x in l.spans if x['text'].strip()), None)
+        opt = re.match(r'^[A-E]\.\s', l.text)
+        if not ps or opt or (first is not None and bold(first) and not ps[-1][0] == 'q' or re.match(r'^\d{1,2}\.\s', l.text)):
+            ps.append(['o' if opt else 'q', [l]])
+        else: ps[-1][1].append(l)
+    out, opts = '', []
+    for k, L in ps:
+        if k == 'o': opts.append(join(L)); continue
+        if opts: out += '<p>' + '<br>'.join(opts) + '</p>'; opts = []
+        out += f'<p>{join(L)}</p>'
+    if opts: out += '<p>' + '<br>'.join(opts) + '</p>'
+    return out
 
 
 def story(ls, b):
@@ -389,7 +517,7 @@ def story(ls, b):
     for col in (cut(ls, b.x0, mid), cut(ls, mid, b.x1)):
         cur = None
         for l in sorted(col, key=lambda l: l.y0):
-            if l.is_bold and l.size >= 9.4 and rgb(l.color) != (31, 35, 40):
+            if l.is_bold and l.size >= 9.4 and rgb(l.color) != K['txt']:
                 cur = [l, []]; res.append(cur)
             elif cur is not None: cur[1].append(l)
             else: cur = [None, [l]]; res.append(cur)
@@ -409,7 +537,7 @@ def chain(ls):
     return res
 
 
-def slides(pg, pno, L, D, b, code):
+def slides(pg, pno, L, D, b, code, tag=''):
     """course slide pictures (a crop of the page) and the caption under each"""
     res = []
     imgs = sorted([i for i in pg.get_image_info() if inside(Box(*i['bbox']), b, 2)], key=lambda i: i['bbox'][0])
@@ -419,14 +547,31 @@ def slides(pg, pno, L, D, b, code):
         fr = next((f for f in frames if inside(ib, f, 3)), None)
         col = fr if fr is not None else ib
         x0, x1 = col.x0 - 2, col.x1 + 2
-        nm = f'{book}-{code.lower()}-sl{k + 1}.png'
+        nm = f'{book}-{code.lower()}-{tag}sl{k + 1}.png'
         pg.get_pixmap(clip=pymupdf.Rect(ib.x0, ib.y0, ib.x1, ib.y1), dpi=220).save(os.path.join(out, 'img', nm))
         cl = [l for l in cut([l for l in L if col.y1 - 2 < l.y0 < b.y1], x0, x1)]
         res.append([f'img/{nm}', '', join(sorted(cl, key=lambda l: l.y0))])
     return res
 
 
-PANEL = ('EXAM MEMO', 'TRAP', 'CHECK WITH PROF', 'CLINIC', 'BEYOND THE SLIDES', 'IN 3 LINES', 'NEXT')
+def photos(pg, b, L):
+    ims = [Box(*i['bbox']) for i in pg.get_image_info() if inside(Box(*i['bbox']), b, 2)]
+    gs = []
+    for im in sorted(ims, key=lambda r: (r.x0, r.y0)):
+        g = next((g for g in gs if any(max(im.x0 - r.x1, r.x0 - im.x1, im.y0 - r.y1, r.y0 - im.y1) < 12 for r in g)), None)
+        if g is None: gs.append([im])
+        else: g.append(im)
+    res = ''
+    gbs = sorted([Box(min(r.x0 for r in g), min(r.y0 for r in g), max(r.x1 for r in g), max(r.y1 for r in g)) for g in gs], key=lambda r: r.x0)
+    for i, gb in enumerate(gbs):
+        xa = (gbs[i - 1].x1 + gb.x0) / 2 if i else b.x0
+        xb = (gb.x1 + gbs[i + 1].x0) / 2 if i + 1 < len(gbs) else b.x1
+        cl = sorted(cut([l for l in L if gb.y1 - 2 < l.y0 < min(b.y1, gb.y1 + 30)], xa, xb), key=lambda l: l.y0)
+        res += crop(pg, gb).replace('</div>', f'<div class="cap">{join(cl)}</div></div>')
+    return f'<div class="figs">{res}</div>'
+
+
+PANEL = ('EXAM MEMO', 'TRAP', 'CHECK WITH PROF', 'CLINIC', 'BEYOND THE SLIDES', 'IN 3 LINES', 'NEXT', 'MNEMONIC', 'REMEMBER')
 
 
 def legend(L, D):
@@ -449,6 +594,7 @@ def summary(pno):
     used = set(id(l) for l in hdr)
     plabs = [l for l in L if is_lab(l) and (l.text.startswith(PANEL) or l.text.startswith('EXAM HOT LIST') or (l.x0 < mx + 9 and len(l.text) > 14))]
     ptop = FOOT
+    PB = []
     for lab in plabs:
         own = [r for r in rects if inside(lab, r, 1) and lab.y0 - r.y0 < 14]
         if own: r = min(own, key=lambda r: r.w * r.h); b = Box(r.x0, r.y0, r.x1, r.y1)
@@ -461,17 +607,20 @@ def summary(pno):
         used.update(id(l) for l in ls); used.add(id(lab))
         k = lab.text
         if k.startswith('EXAM HOT LIST'): S['hot'] = hot(ls, b); continue
-        ptop = min(ptop, b.y0)
+        PB.append(b.y0)
         if k.startswith('EXAM MEMO'): S['memo'] = '<br>'.join(paras(ls))
         elif k.startswith('IN 3 LINES'): S['in3'] = join(sorted(ls, key=lambda l: (round(l.y0), l.x0)))
         elif k.startswith('NEXT'): pass
+        elif k.startswith('FROM THE SLIDES') and any(inside(Box(*i['bbox']), b, 2) for i in pg.get_image_info()):
+            # real patients shown in class: each group of photos with the caption under it
+            S['extra'].append(f'<div class="xb clin"><div class="xl">{esc(k[:1] + k[1:].lower())}</div>{photos(pg, Box(b.x0, lab.y1 + 1, b.x1, b.y1), L)}</div>')
         elif ' — ' in k or not k.startswith(('TRAP', 'CHECK WITH PROF')):  # a boxed clinic / beyond-the-slides / practice-case panel
             S['extra'].append(f'<div class="xb clin"><div class="xl">{esc(k[:1] + k[1:].lower())}</div>{region(pg, pno, Box(b.x0, lab.y1 + 1, b.x1, b.y1), [l for l in L if l is not lab], D)}</div>')
         else: S['trap'] = '<br>'.join(paras(ls))
     # what the 2 pages teach (top box of sheet 1/2)
     hl = [l for l in L if l.text.startswith('EXAM HOT LIST')]
     gy = min(hl[0].y0 - 2, 130) if hl else 112
-    lx = min([x['bbox'][0] for l in L if 62 < l.y0 < gy for x in l.spans if x['text'].strip().startswith('label colour')] or [mx + 245])
+    lx = min([x['bbox'][0] for l in L if 62 < l.y0 < gy for x in l.spans if x['text'].strip().startswith(('label colour', 'colour of the label'))] or [mx + 245])
     g0 = [l for l in L if 62 < l.y0 < gy and l.x0 < lx - 2 and id(l) not in used]
     gl = cut(g0, 0, lx - 2)
     st = [i for i, l in enumerate(gl) if l.text.startswith('After these')]
@@ -481,7 +630,9 @@ def summary(pno):
         S['goal'] = re.sub(r'^<b>After these 2 pages you can:</b>\s*', '', join(gl))
     used.update(id(l) for l in L if 62 < l.y0 < 112 and l.x0 > mx + 240 and l.y1 < 100)
     # numbered sections
-    nums = sorted([l for l in L if re.fullmatch(r'\d{1,2}', l.text) and l.is_bold and rgb(l.color) == WHITE and abs(l.size - 10.5) < .3 and l.x0 < mx + 12], key=lambda l: l.y0)
+    nums = sorted([l for l in L if re.fullmatch(r'\d{1,2}', l.text) and l.is_bold and rgb(l.color) == WHITE and abs(l.size - K['num']) < .3 and l.x0 < mx + 12], key=lambda l: l.y0)
+    # the panels under the last numbered section end it (a panel can also sit above the sections)
+    ptop = min([y for y in PB if nums and y > nums[-1].y0] or [FOOT])
     for i, n in enumerate(nums):
         t = min([l for l in L if l.size > 12 and abs(l.y0 - n.y0) < 10], key=lambda l: abs(l.y0 - n.y0))
         bx = t.x0
@@ -493,6 +644,7 @@ def summary(pno):
         for l in cue:
             if l.text == 'SLIDES': tags.append(['sl', 'Slides'])
             elif re.fullmatch(r'asked \d+×', l.text): tags.append(['ex', esc(l.text)])
+            elif re.search(r'EXAM-TESTED · asked \d+×', l.text): tags.append(['ex', re.search(r'asked \d+×', l.text).group(0)])
             elif qs and l.y0 - qs[-1][-1].y1 < 3: qs[-1].append(l)
             else: qs.append([l])
         body = [l for l in sl if l.x1 >= bx - 3]
@@ -537,8 +689,8 @@ def main():
     done = []
     pages = [(i, ' '.join(l.text for l in lines(p) if l.y0 < 45)) for i, p in enumerate(doc)]
     for i, top in pages:
-        if 'UNDERSTAND IT' not in top: continue
-        if not head(lines(doc[i]))[0].startswith({'res': 'R', 'car': 'C'}[book]): continue
+        if 'UNDERSTANDIT' not in top.replace(' ', ''): continue
+        if not head(lines(doc[i]))[0].startswith({'res': 'R', 'car': 'C', 'end': 'E'}[book]): continue
         u = understand(i)
         s1, s2 = summary(i + 1), summary(i + 2)
         assert u['code'] == s1['code'] == s2['code'], (u['code'], s1['code'], s2['code'])

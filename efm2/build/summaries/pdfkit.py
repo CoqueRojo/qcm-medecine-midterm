@@ -99,15 +99,19 @@ def html(spans, plain_bold=False):
     return re.sub(r'\s+', ' ', out).strip()
 
 
+KEEP_HYPHEN = False
+
+
 def join(ls, plain_bold=False):
     """lines of one paragraph -> HTML, mending hyphenated line ends"""
     out = ''
     for l in ls:
         h = html(l.spans, plain_bold)
         if not out: out = h; continue
-        m = re.search(r'([a-z])[‐-]((?:</[a-z]>)*)$', out)
+        m = re.search(r'([a-z0-9])[‐-]((?:</[a-z]>)*)$' if KEEP_HYPHEN else r'([a-z])[‐-]((?:</[a-z]>)*)$', out)
         if m and re.match(r'^[a-z]', re.sub(r'<[^>]+>', '', h)):
-            out = out[:m.start() + 1] + m.group(2) + h
+            # KEEP_HYPHEN: books printed without hyphenation, where a hyphen at a line end is part of the word
+            out = out[:m.start() + 1] + (out[m.start() + 1] if KEEP_HYPHEN else '') + m.group(2) + h
         else: out += ' ' + h
     return out
 
