@@ -426,7 +426,7 @@ const EFM2 = (() => {
         ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. The cards you miss come back sooner.</p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
-        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam questions on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
         ${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'}</a>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;

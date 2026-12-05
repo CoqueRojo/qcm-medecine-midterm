@@ -34,3 +34,10 @@ Test (link to the chapter's exam questions).
 Panels (filled box + small bold capital label, same size as the header sub-line) give where / picture / can-you-answer / prof said / hot list / memo / trap / in 3 lines; the rest of the page goes through `pdfkit.Region`.
 Summary rows come from the 2-column grid (`find_tables`) or, when the grid has no outer lines, from the cue column and the rules between answers.
 Images go to `sum/img/phy2/<ren|bio>-*`: delete them before a new run.
+
+## Semiology 1 cardio + respiratory (crmain.py)
+`python3 -I crmain.py "Cardio_Respiratory_Semiology_2_Books_v3.pdf" /tmp/dump/<res|car> ../.. <res|car>` then `python3 -I emit2.py /tmp/dump/<k> /tmp/dump/<k> ../.. sem1 <k>`.
+Each chapter = UNDERSTAND IT page + 2 SUMMARY SHEET pages (+ a QCM page, skipped). Panels are found by their small bold capital label.
+Tables: `find_tables` on the whole page, kept only when row 0 is white header text; cells that come back `None` (merged-looking last rows) get the column and row bounds so their text is not lost.
+Drawings with words, rule-less tables and side pictures are cropped as images (`visuals` / `layout`), saved in `sum/img/<res|car>/`; their boxes go to `<out>/crops.json` so a word-count check against the PDF can skip them.
+Delete `sum/img/res` and `sum/img/car` before a new run.

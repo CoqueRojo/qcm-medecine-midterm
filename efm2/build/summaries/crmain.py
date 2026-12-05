@@ -1,0 +1,560 @@
+"""Cardio-Respiratory Semiology guide (2 books, PDF only): read each chapter back into the CH format of emit2.py.
+usage: python3 -I crmain.py <guide.pdf> <out dump dir> <site efm2 dir> <res|car>
+Each chapter = an UNDERSTAND IT page + 2 SUMMARY SHEET pages (+ a QCM page, skipped: its questions are in data/sem1.js).
+Book 1 (Respiratory, Pr Zaghba) = R1a ... R3c, book 2 (Cardiovascular, Pr Dinh-Xuan) = C1 ... C6."""
+import sys, os, re, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pymupdf
+from pdfkit import Line, lines, Draw, Region, FigOut, Box, join, inside, overlap, rgb, esc, strip_lead
+
+pdf, out, site, book = sys.argv[1:5]
+os.makedirs(os.path.join(out, 'img'), exist_ok=True)
+doc = pymupdf.open(pdf)
+fo = FigOut(pdf, os.path.join(site, 'sum', 'img', 'sem1'), 'sum/img/sem1', book)
+FOOT = 812
+WHITE = (255, 255, 255)
+CUE = (107, 67, 0)
+PROF = {'res': 'Pr N. Zaghba', 'car': 'Pr A.T. Dinh-Xuan'}[book]
+CHIPS = {'signs': 'sg', 'tests': 'ts', 'causes / why': 'cs', 'treat / do': 'tr', 'facts': 'fc'}
+CHIPCOL = {}  # rect fill -> chip class, read from the colour legend of the summary sheets
+
+
+def is_lab(l):
+    return l.is_bold and abs(l.size - 9) < .2 and re.match(r"^[A-Z][A-Z0-9 ,?’'&/·—–()+=×.:-]{6,}", l.text) and l.text == l.text.upper() and 60 < l.y0 < FOOT
+
+
+def split_far(L, gap=7):
+    """lines() glues pieces up to 12 pt apart: cut them again where two columns touch"""
+    out = []
+    for l in L:
+        cur = []
+        for sp in l.spans:
+            real = [x for x in cur if x['text'].strip()]
+            if real and sp['text'].strip() and sp['bbox'][0] - real[-1]['bbox'][2] > gap and rgb(real[-1]['color']) != WHITE and rgb(sp['color']) != WHITE:
+                out.append(Line(cur, (min(x['bbox'][0] for x in cur), l.y0, max(x['bbox'][2] for x in cur), l.y1))); cur = []
+            cur.append(sp)
+        if cur: out.append(Line(cur, (min(x['bbox'][0] for x in cur), l.y0, max(x['bbox'][2] for x in cur), l.y1)) if len(out) and out[-1] is not l and cur is not l.spans else l)
+    return out
+
+
+def cut(L, x0, x1):
+    """the parts of lines whose spans fall between x0 and x1 (captions side by side are merged by lines())"""
+    res = []
+    for l in L:
+        sp = [s for s in l.spans if x0 <= (s['bbox'][0] + s['bbox'][2]) / 2 <= x1]
+        if not sp or not ''.join(s['text'] for s in sp).strip(): continue
+        while sp and not sp[0]['text'].strip(): sp = sp[1:]
+        res.append(Line(sp, (min(s['bbox'][0] for s in sp), l.y0, max(s['bbox'][2] for s in sp), l.y1)))
+    return res
+
+
+def chipped(L, D):
+    """white words on a coloured box inside a sentence -> ⟦cls|word⟧ (rendered as a chip)"""
+    rects = [d for d in D if d.rectlike and d.fill and d.h < 16 and d.w < 120]
+    out = []
+    for l in L:
+        if all(rgb(s['color']) == WHITE for s in l.spans if s['text'].strip()): out.append(l); continue
+        sp = []
+        for s in l.spans:
+            if rgb(s['color']) == WHITE and s['text'].strip():
+                b = Box(*s['bbox'])
+                r = next((r for r in rects if inside(b, r, 2.5)), None)
+                cls = CHIPCOL.get(tuple(round(v, 2) for v in r.fill)) if r is not None else None
+                s = dict(s, text=f'⟦{cls or "fc"}|{s["text"].strip()}⟧ ', color=0x1f2328, flags=s['flags'] & ~16)
+            sp.append(s)
+        out.append(Line(sp, (l.x0, l.y0, l.x1, l.y1)))
+    return out
+
+
+def unchip(h):
+    return re.sub(r'⟦(\w+)\|(.*?)⟧', r'<span class="chip \1">\2</span>', h)
+
+
+def clean(L, D):
+    """drawn bullet dots -> '• ' at the start of their line; highlighter boxes and underlines dropped"""
+    dots = [d for d in D if 2.5 < d.w < 5.5 and 2.5 < d.h < 5.5 and d.fill]
+    L2 = []
+    for l in L:
+        dt = next((d for d in dots if 0 <= l.x0 - d.x1 < 12 and abs((d.y0 + d.y1) / 2 - (l.y0 + l.y1) / 2) < 4), None)
+        if dt is not None:
+            l = Line([dict(l.spans[0], text='• ' + l.spans[0]['text'])] + l.spans[1:], (l.x0, l.y0, l.x1, l.y1))
+        L2.append(l)
+    hl = lambda d: d.rectlike and d.fill and d.h < 16 and any(inside(l, d, 3) or (overlap(l, d) and abs(l.y0 - d.y0) < 4 and l.size > 8.5) for l in L)
+    ul = lambda d: d.h < 2.5 and d.w < 300 and any(l.size > 8.5 and l.y0 < d.y0 < l.y1 + 3 and d.x0 >= l.x0 - 2 and d.x1 <= l.x1 + 2 for l in L)
+    return L2, [d for d in D if d not in dots and not hl(d) and not ul(d)]
+
+
+TABS = {}
+
+
+def good_tables(pg, box):
+    out = []
+    if pg.number not in TABS:
+        LL = lines(pg)
+        sp = [x for l in LL for x in l.spans if x['text'].strip()]
+        ok = []
+        for t in pg.find_tables().tables:
+            # in this book every real table has a header row of white words; anything else is a misread drawing
+            hdr = [c for c in t.rows[0].cells if c]
+            inh = [x for x in sp if any(inside(Box(*x['bbox']), Box(*c), 1.5) for c in hdr)]
+            if not (inh and all(rgb(x['color']) == WHITE for x in inh)): continue
+            bb = list(t.bbox)
+            # a merged-looking row comes back with None cells (its text is then lost): give them the column and row bounds
+            cols = [(c[0], c[2]) if c else None for c in t.rows[0].cells]
+            rows = []
+            for r in t.rows:
+                ys = [c for c in r.cells if c]
+                if not ys or None in cols: rows.append(list(r.cells)); continue
+                y0, y1 = min(c[1] for c in ys), max(c[3] for c in ys)
+                rows.append([c if c else (cols[j][0], y0, cols[j][1], y1) for j, c in enumerate(r.cells)])
+            ok.append((tuple(bb), rows))
+        TABS[pg.number] = ok
+    for bb, rows in TABS[pg.number]:
+        if not inside(Box(*bb), box, 3): continue
+        cells = [c for r in rows for c in r]
+        LL = lines(pg)
+        full = [c for c in cells if c and any(inside(l, Box(*c), 2) or (l.x0 >= c[0] - 2 and l.x1 <= c[2] + 2 and c[1] - 2 < (l.y0 + l.y1) / 2 < c[3] + 2) for l in LL)]
+        if len(rows) >= 2 and len(rows[0]) >= 2 and len(full) >= .6 * len(cells): out.append((bb, rows))
+    return out
+
+
+def region(pg, pno, box, L, D, pics=True):
+    """a box of the page -> HTML blocks (tables, figures, lists, paragraphs); drawings with words are kept as pictures"""
+    if pics:
+        tabs = good_tables(pg, box)
+        V = visuals(L, D, box, tabs, 9.19)
+        if V:
+            return layout(pg, pno, box, L, D, V)
+    Lb = [l for l in L if inside(l, box, 2)]
+    Lb, Db = clean(chipped(Lb, D), [d for d in D if inside(d, box, 2)])
+    h = Region(pg, pno, box, fo, None, Lb, Db, small=7.8, ftabs=good_tables(pg, box), hmin=10.4, seed_gap=5).blocks()
+    return unchip(h)
+
+
+def layout(pg, pno, box, L, D, V):
+    """text and pictures of a box: pictures in the right column sit beside the text they face; others in the flow"""
+    restL = [l for l in L if not any(inside(l, g, 1.5) for g in V)]
+    restD = [d for d in D if not any(inside(d, g, 1.5) for g in V)]
+    isrun = lambda l: abs(l.size - 9.19) < .15
+    inb = [l for l in restL if inside(l, box, 2)]
+    w = box.x1 - box.x0
+    side = sorted([g for g in V if g.x0 > box.x0 + .45 * w], key=lambda g: g.y0)
+    main = [g for g in V if g not in side]
+    text = lambda b: region(pg, pno, b, restL, restD, False)
+
+    def pics(gs):
+        u = Box(min(g.x0 for g in gs), min(g.y0 for g in gs), max(g.x1 for g in gs), max(g.y1 for g in gs))
+        if len(gs) == 1 or not any(isrun(l) and inside(l, u, 1) for l in restL): return crop(pg, u)
+        return ''.join(crop(pg, g) for g in gs)
+
+    def flow(ya, yb, xa, xb):
+        """text bands and the pictures of the main flow between ya and yb"""
+        h, y = '', ya
+        for g in sorted([g for g in main if ya - 2 <= g.y0 and g.y1 <= yb + 2 and xa - 2 <= g.x0 and g.x1 <= xb + 2], key=lambda g: g.y0):
+            tl = [l for l in inb if l.x0 >= g.x1 - 2 and l.x1 <= xb + 2 and l.y1 > g.y0 + 1 and l.y0 < g.y1 - 1 and l.y0 >= y - 1]
+            ty0 = g.y0
+            if tl:
+                ty0 = min(l.y0 for l in tl)
+                for l in sorted([l for l in inb if l.x0 >= g.x1 - 2 and l.x1 <= xb + 2 and l.y1 <= ty0 + 1 and l.y0 >= y - 1], key=lambda l: -l.y0):
+                    if ty0 - l.y1 < 4: ty0 = l.y0
+                    else: break
+                ty0 = min(ty0, g.y0)
+            if ty0 - y > 4: h += text(Box(xa, y, xb, ty0 - 1))
+            if tl:
+                tb = max(l.y1 for l in tl)
+                for l in sorted([l for l in inb if l.x0 >= g.x1 - 2 and l.x1 <= xb + 2 and l.y0 >= tb - 1], key=lambda l: l.y0):
+                    if l.y0 - tb < 4: tb = l.y1
+                    else: break
+                h += '<div class="side"><div class="main">' + crop(pg, g) + '</div><div class="aside">' + text(Box(g.x1 + 1, ty0 - 1, xb, tb + 1)) + '</div></div>'
+                y = max(g.y1, tb) + 1
+            else:
+                h += crop(pg, g); y = g.y1 + 1
+        if yb - y > 4: h += text(Box(xa, y, xb, yb))
+        return h
+
+    # zones: a cluster of right-column pictures and the main-column content facing it
+    zones = []
+    for g in side:
+        if zones and g.y0 < zones[-1][1] + 6: zones[-1][1] = max(zones[-1][1], g.y1); zones[-1][2].append(g)
+        else: zones.append([g.y0, g.y1, [g]])
+    h, y = '', box.y0
+    for z0, z1, gs in zones:
+        sx = min(g.x0 for g in gs)
+        col = lambda l: l.x1 <= sx + 2 and l.y0 >= y - 1
+        ml = [l for l in inb if col(l) and l.y1 > z0 + 1 and l.y0 < z1 - 1]
+        if ml:
+            t0 = min(l.y0 for l in ml)
+            for l in sorted([l for l in inb if col(l) and l.y1 <= t0 + 1], key=lambda l: -l.y0):
+                if t0 - l.y1 < 4: t0 = l.y0
+                else: break
+            t1 = max(l.y1 for l in ml)
+            for l in sorted([l for l in inb if col(l) and l.y0 >= t1 - 1], key=lambda l: l.y0):
+                if l.y0 - t1 < 4: t1 = l.y1
+                else: break
+            z0, z1 = min(z0, t0), max(z1, t1)
+        for g in main:  # a main picture across the edge of the zone belongs to it
+            if g.x1 <= sx + 2 and g.y0 < z1 and g.y1 > z0: z0, z1 = min(z0, g.y0), max(z1, g.y1)
+        if z0 - y > 4: h += flow(y, z0 - 1, box.x0, box.x1)
+        inner = flow(z0 - 1, z1 + 1, box.x0, sx - 2)
+        h += ('<div class="side"><div class="main">' + inner + '</div><div class="aside">' + pics(gs) + '</div></div>') if inner.strip() else pics(gs)
+        y = z1 + 2
+    if box.y1 - y > 4: h += flow(y, box.y1, box.x0, box.x1)
+    return h
+
+
+NCROP = [0]
+CROPS = []
+
+
+def crop(pg, b, alt=''):
+    """a part of the page kept as a picture (drawings with their words: timelines, glasses, flow boxes)"""
+    NCROP[0] += 1
+    nm = f'{book}-p{pg.number + 1}-{NCROP[0]}.png'
+    CROPS.append([pg.number, b.x0, b.y0, b.x1, b.y1])
+    pg.get_pixmap(clip=pymupdf.Rect(b.x0 - 1.5, b.y0 - 1.5, b.x1 + 1.5, b.y1 + 1), dpi=200).save(os.path.join(out, 'img', nm))
+    return f'<div class="fig"><img src="img/{nm}" alt="{esc(alt)}"></div>'
+
+
+def visuals(L, D, box, tabs, body):
+    """groups of drawings + their small words inside box (not tables, chips, highlights, rules of running text)"""
+    isrun = lambda l: sum(len(x['text']) for x in l.spans if abs(x['size'] - body) < .15) >= .5 * len(''.join(x['text'] for x in l.spans if rgb(x['color']) != WHITE)) > 0
+    run = [l for l in L if inside(l, box, 2) and isrun(l)]
+    def skip(d):
+        if d.w > (box.x1 - box.x0) * .9 and d.h > 30: return True  # the background of the whole box
+        if d.rectlike and d.fill and d.h < 16 and d.w < 600 and any(overlap(l, d) for l in run): return True  # chip / highlight
+        if d.h < 2.5 and any(l.y0 < d.y0 < l.y1 + 3 and overlap(l, Box(d.x0, l.y0, d.x1, l.y1)) for l in run): return True  # underline
+        if 2.5 < d.w < 5.5 and 2.5 < d.h < 5.5: return True  # bullet dot
+        for t in tabs:
+            x0, y0, x1, y1 = t[0][0] - 6, t[0][1] - 6, t[0][2] + 6, t[0][3] + 6
+            iw, ih = min(d.x1, x1) - max(d.x0, x0), min(d.y1, y1) - max(d.y0, y0)
+            if iw > 0 and ih > 0 and iw * ih >= .5 * max(d.w, .5) * max(d.h, .5): return True
+        return False
+    ds = [d for d in D if inside(d, box, 2) and not skip(d)]
+    gap = lambda a, b: max(a.x0 - b.x1, b.x0 - a.x1, a.y0 - b.y1, b.y0 - a.y1, 0)
+    groups = [Box(d.x0, d.y0, d.x1, d.y1) for d in ds]
+    # a table without rules (header row of white words, rows under it): one picture down to its last row
+    wsp = [sp for l in L for sp in l.spans if rgb(sp['color']) == WHITE and sp['text'].strip() and inside(Box(*sp['bbox']), box, 2)]
+    heads = [d for d in ds if d.rectlike and d.fill and 8 < d.h < 24 and d.w > 30 and any(inside(Box(*sp['bbox']), d, 2) for sp in wsp)]
+    rows = []
+    for d in sorted(heads, key=lambda d: d.x0):
+        r = next((r for r in rows if abs(r.y0 - d.y0) < 2.5 and d.x0 - r.x1 < 6), None)
+        if r is None: rows.append(Box(d.x0, d.y0, d.x1, d.y1))
+        else: r.x1 = max(r.x1, d.x1); r.y1 = max(r.y1, d.y1)
+    for d in rows:
+        wx = {round(sp['bbox'][0] / 15) for sp in wsp if inside(Box(*sp['bbox']), d, 2)}
+        if d.x1 - d.x0 < 150 or len(wx) < 2: continue
+        y = d.y1
+        for l in sorted([l for l in L if l.y0 > d.y1 - 2 and inside(l, box, 2)], key=lambda l: l.y0):
+            if l.y0 - y > 14 or l.x0 < d.x0 - 4 or l.x1 > d.x1 + 4: break
+            y = max(y, l.y1)
+        groups.append(Box(d.x0, d.y0, d.x1, y + 2))
+    words = [l for l in L if inside(l, box, 2) and not isrun(l) and not any(overlap(l, Box(*t[0]), 2) for t in tabs)]
+    changed = True
+    while changed:
+        changed = False
+        for i in range(len(groups)):
+            for j in range(i + 1, len(groups)):
+                if gap(groups[i], groups[j]) < 7:
+                    a, b = groups[i], groups[j]
+                    u = Box(min(a.x0, b.x0), min(a.y0, b.y0), max(a.x1, b.x1), max(a.y1, b.y1))
+                    if any(inside(l, u, 1) and not inside(l, a, 1) and not inside(l, b, 1) for l in run): continue  # would swallow running text
+                    groups[i] = u; groups.pop(j); changed = True; break
+            if changed: break
+        if not changed:
+            for i, g in enumerate(groups):
+                for l in words:
+                    if not inside(l, g, .5) and gap(l, g) < 11:
+                        u = Box(min(g.x0, l.x0), min(g.y0, l.y0), max(g.x1, l.x1), max(g.y1, l.y1))
+                        if any(inside(r, u, 1) and not inside(r, g, 1) for r in run): continue
+                        groups[i] = u; changed = True
+                if changed: break
+    # a group must hold words or be big enough to be a picture, and must not swallow running text
+    res = []
+    for g in groups:
+        if (g.x1 - g.x0) * (g.y1 - g.y0) < 900: continue
+        inner = [l for l in run if inside(l, g, 1)]
+        if len(inner) > 2: continue
+        res.append(g)
+    return sorted(res, key=lambda g: g.y0)
+
+
+def paras(ls):
+    res, cur = [], []
+    for l in sorted(ls, key=lambda l: (round(l.y0), l.x0)):
+        if cur and l.y0 - cur[-1].y1 > 4: res.append(join(cur)); cur = []
+        cur.append(l)
+    if cur: res.append(join(cur))
+    return res
+
+
+def numbered(ls):
+    res, cur = [], []
+    for l in sorted(ls, key=lambda l: (round(l.y0), l.x0)):
+        if re.match(r'^\d+\.\s', l.text) and cur: res.append(cur); cur = []
+        cur.append(l)
+    if cur: res.append(cur)
+    return [re.sub(r'^(?:<[^>]+>)*\d+\.\s*(?:</[^>]+>)*\s*', '', join(c)) for c in res]
+
+
+def bullets(ls, D, box):
+    """items of a list whose bullets are drawn dots"""
+    dots = sorted([d for d in D if inside(d, box, 1) and 2.5 < d.w < 5.5 and 2.5 < d.h < 5.5 and d.fill], key=lambda d: (d.y0, d.x0))
+    if not dots: return paras(ls)
+    groups = {id(d): [] for d in dots}
+    for l in ls:
+        cand = [d for d in dots if d.x0 < l.x0 < d.x0 + 30 and d.y0 - 6 <= l.y0]
+        if cand: groups[id(max(cand, key=lambda d: d.y0))].append(l)
+    return [join(sorted(groups[id(d)], key=lambda l: l.y0)) for d in sorted(dots, key=lambda d: (d.x0 > box.x0 + (box.x1 - box.x0) / 2, d.y0)) if groups[id(d)]]
+
+
+def head(L):
+    big = [l for l in L if l.y0 < 48 and l.size >= 14.5]
+    sp = [s for l in big for s in l.spans if s['text'].strip()]
+    code = next(s['text'].strip() for s in sp if rgb(s['color']) == WHITE)
+    title = ' '.join(s['text'].strip() for s in sp if rgb(s['color']) != WHITE)
+    t = min(big, key=lambda l: l.x0)
+    sub = next((l for l in L if 45 < l.y0 < 60 and abs(l.size - 9.49) < .2 and rgb(l.color) == (93, 102, 112)), None)
+    et = next((l for l in L if 'EXAM-TESTED' in l.text and l.y0 < 62), None)
+    etn = next((l for l in L if et is not None and l is not et and abs(l.base - et.base) < 2 and l.x0 > et.x1), None)
+    hdr = [l for l in L if l.y0 < 62]
+    return code, title, (sub.text if sub else ''), et, etn, hdr, t.x0
+
+
+def boxes(L, D, mx):
+    """section labels of a page and the box each one heads"""
+    W = mx + 523
+    rects = [d for d in D if d.rectlike and d.fill and d.w > 100 and d.h > 25]
+    labs = [l for l in L if is_lab(l)]
+    labs = [l for l in labs if l.x0 < mx + 9 or any(m is not l and m.x0 < mx + 9 and abs(m.y0 - l.y0) < 3 for m in labs)]
+    res = []
+    for l in sorted(labs, key=lambda l: (round(l.y0), l.x0)):
+        own = [r for r in rects if inside(l, r, 1) and l.y0 - r.y0 < 14 and l.x0 - r.x0 < 14]
+        if own:
+            r = min(own, key=lambda r: r.w * r.h); b = Box(r.x0, r.y0, r.x1, r.y1)
+        else:
+            right = [m.x0 for m in labs if m is not l and abs(m.y0 - l.y0) < 3 and m.x0 > l.x0]
+            x1 = min(right) - 6 if right else W
+            below = [m.y0 for m in labs if m.y0 > l.y1 + 2 and m.x0 < x1 and m.x0 >= l.x0 - 30] + \
+                    [r.y0 for r in rects if r.y0 > l.y1 + 2 and r.x0 < x1 and r.x1 > l.x0 and not inside(r, Box(l.x0 - 8, l.y0, x1, FOOT), 1)]
+            b = Box(l.x0 - 6, l.y0 - 3, x1, min(below) - 3 if below else FOOT)
+        res.append((l, b))
+    return res
+
+
+def cap(t):
+    t = re.split(r' — | \(', t)[0].strip()
+    return t[:1] + t[1:].lower()
+
+
+def understand(pno):
+    pg = doc[pno]; L = split_far(lines(pg)); D = [Draw(d) for d in pg.get_drawings()]
+    code, title, sub, et, etn, hdr, mx = head(L)
+    B = boxes(L, D, mx)
+    C = dict(where='', picture='', cya=[], prof=[], extra=[], story=[], figs=[], slides=[], chain_t='', chain=[], top='')
+    used = set(id(l) for l in hdr)
+    for lab, b in B:
+        k = lab.text
+        ls = [l for l in L if l is not lab and inside(l, b, 2) and id(l) not in used]
+        used.update(id(l) for l in ls); used.add(id(lab))
+        if k.startswith('WHERE WE ARE'): C['where'] = join(ls)
+        elif k.startswith('PICTURE IT'): C['picture'] = join(ls)
+        elif k.startswith('CAN YOU ANSWER'): C['cya'] = numbered(ls)
+        elif k.startswith('THE STORY'): C['story'] = story(ls, b)
+        elif k.startswith('FROM THE COURSE SLIDES'): C['slides'] = slides(pg, pno, L, D, b, code)
+        elif k.startswith('FROM THE SLIDES'): C['prof'] = bullets(cut(ls, b.x0, b.x1), D, b)
+        elif k.startswith('IN CLASS'):
+            C['extra'].append('<div class="xb clin"><div class="xl">In class, the prof said</div><ul>' + ''.join(f'<li>{x}</li>' for x in bullets(cut(ls, b.x0, b.x1), D, b)) + '</ul></div>')
+        elif any(re.fullmatch(r'\d', s['text'].strip()) and rgb(s['color']) == WHITE for l in ls for s in l.spans):
+            C['chain_t'], C['chain'] = cap(k), chain(ls)
+        else:
+            C['extra'].append(f'<div class="xb clin"><div class="xl">{esc(cap(k))}</div>{region(pg, pno, b, [l for l in L if l is not lab], D)}</div>')
+    # the drawing between "where we are" and the story
+    wb = next((b for l, b in B if l.text.startswith('WHERE WE ARE')), None)
+    sb = next((l for l, b in B if l.text.startswith('THE STORY')), None)
+    if wb and sb:
+        fl = [l for l in L if id(l) not in used and wb.y1 < l.y0 and l.y0 < sb.y0 - 3]
+        fd = [d for d in D if wb.y1 < d.y0 and d.y0 < sb.y0 - 3 and d.w < 540]
+        if fl or fd:
+            C['figs'] = [crop(pg, Box(min([x.x0 for x in fl + fd]), min([x.y0 for x in fl + fd]), max([x.x1 for x in fl + fd]), min(sb.y0 - 1, max([x.y1 for x in fl + fd]))))]
+    tags = []
+    if et is not None: tags.append(['ex', esc(et.text.strip())])
+    if etn is not None: tags.append(['nv', esc(etn.text)])
+    return dict(code=code, title=title, sub=sub, tags=tags, labels=[l.text for l, b in B], **C)
+
+
+def story(ls, b):
+    """two columns of small ideas: a coloured bold heading, then its paragraph"""
+    mid = (b.x0 + b.x1) / 2
+    res = []
+    for col in (cut(ls, b.x0, mid), cut(ls, mid, b.x1)):
+        cur = None
+        for l in sorted(col, key=lambda l: l.y0):
+            if l.is_bold and l.size >= 9.4 and rgb(l.color) != (31, 35, 40):
+                cur = [l, []]; res.append(cur)
+            elif cur is not None: cur[1].append(l)
+            else: cur = [None, [l]]; res.append(cur)
+    return [[join([h], True) if h else '', join(x)] for h, x in res]
+
+
+def chain(ls):
+    starts = sorted([l for l in ls if l.spans and rgb(l.spans[0]['color']) == WHITE and re.fullmatch(r'\d', l.spans[0]['text'].strip())], key=lambda l: (round(l.y0 / 30), l.x0))
+    res = []
+    for i, s in enumerate(starts):
+        nx = [t.x0 for t in starts if abs(t.y0 - s.y0) < 4 and t.x0 > s.x0]
+        x1 = min(nx) - 2 if nx else 9999
+        below = [t.y0 for t in starts if t.y0 > s.y0 + 6]
+        y1 = min(below) - 2 if below else 9999
+        body = [strip_lead(s, s.spans[0]['text'].strip())] + [l for l in ls if l is not s and s.x0 <= l.x0 < x1 and s.y0 + 2 < l.y0 < y1 and l.text not in ('→', '↓')]
+        res.append(join(sorted(body, key=lambda l: l.y0)))
+    return res
+
+
+def slides(pg, pno, L, D, b, code):
+    """course slide pictures (a crop of the page) and the caption under each"""
+    res = []
+    imgs = sorted([i for i in pg.get_image_info() if inside(Box(*i['bbox']), b, 2)], key=lambda i: i['bbox'][0])
+    frames = sorted([d for d in D if d.rectlike and inside(d, b, 2) and 60 < d.w < 300 and d.h > 40], key=lambda d: d.x0)
+    for k, im in enumerate(imgs):
+        ib = Box(*im['bbox'])
+        fr = next((f for f in frames if inside(ib, f, 3)), None)
+        col = fr if fr is not None else ib
+        x0, x1 = col.x0 - 2, col.x1 + 2
+        nm = f'{book}-{code.lower()}-sl{k + 1}.png'
+        pg.get_pixmap(clip=pymupdf.Rect(ib.x0, ib.y0, ib.x1, ib.y1), dpi=220).save(os.path.join(out, 'img', nm))
+        cl = [l for l in cut([l for l in L if col.y1 - 2 < l.y0 < b.y1], x0, x1)]
+        res.append([f'img/{nm}', '', join(sorted(cl, key=lambda l: l.y0))])
+    return res
+
+
+PANEL = ('EXAM MEMO', 'TRAP', 'CHECK WITH PROF', 'CLINIC', 'BEYOND THE SLIDES', 'IN 3 LINES', 'NEXT')
+
+
+def legend(L, D):
+    rects = [d for d in D if d.rectlike and d.fill and d.h < 16 and d.w < 90]
+    for l in L:
+        for s in l.spans:
+            t = s['text'].strip()
+            if t in CHIPS and rgb(s['color']) == WHITE:
+                r = next((r for r in rects if inside(Box(*s['bbox']), r, 2.5)), None)
+                if r is not None: CHIPCOL[tuple(round(v, 2) for v in r.fill)] = CHIPS[t]
+
+
+def summary(pno):
+    pg = doc[pno]; L = split_far(lines(pg)); D = [Draw(d) for d in pg.get_drawings()]
+    legend(L, D)
+    code, title, sub, et, etn, hdr, mx = head(L)
+    W = mx + 523
+    rects = [d for d in D if d.rectlike and d.fill and d.w > 100 and d.h > 25]
+    S = dict(hot=[], memo='', trap='', in3='', goal='', extra=[], secs=[])
+    used = set(id(l) for l in hdr)
+    plabs = [l for l in L if is_lab(l) and (l.text.startswith(PANEL) or l.text.startswith('EXAM HOT LIST') or (l.x0 < mx + 9 and len(l.text) > 14))]
+    ptop = FOOT
+    for lab in plabs:
+        own = [r for r in rects if inside(lab, r, 1) and lab.y0 - r.y0 < 14]
+        if own: r = min(own, key=lambda r: r.w * r.h); b = Box(r.x0, r.y0, r.x1, r.y1)
+        else:
+            right = [m.x0 for m in plabs if m is not lab and abs(m.y0 - lab.y0) < 3 and m.x0 > lab.x0]
+            x1 = min(right) - 6 if right else W
+            below = [m.y0 for m in plabs if m.y0 > lab.y1 + 2 and m.x0 < x1] + [r.y0 for r in rects if r.y0 > lab.y1 + 2 and r.x0 < x1 and r.x1 > lab.x0 and any(inside(m, r, 1) for m in plabs)]
+            b = Box(lab.x0 - 4, lab.y0 - 3, x1, min(below) - 3 if below else FOOT)
+        ls = [l for l in L if l is not lab and inside(l, b, 2)]
+        used.update(id(l) for l in ls); used.add(id(lab))
+        k = lab.text
+        if k.startswith('EXAM HOT LIST'): S['hot'] = hot(ls, b); continue
+        ptop = min(ptop, b.y0)
+        if k.startswith('EXAM MEMO'): S['memo'] = '<br>'.join(paras(ls))
+        elif k.startswith('IN 3 LINES'): S['in3'] = join(sorted(ls, key=lambda l: (round(l.y0), l.x0)))
+        elif k.startswith('NEXT'): pass
+        elif ' — ' in k or not k.startswith(('TRAP', 'CHECK WITH PROF')):  # a boxed clinic / beyond-the-slides / practice-case panel
+            S['extra'].append(f'<div class="xb clin"><div class="xl">{esc(k[:1] + k[1:].lower())}</div>{region(pg, pno, Box(b.x0, lab.y1 + 1, b.x1, b.y1), [l for l in L if l is not lab], D)}</div>')
+        else: S['trap'] = '<br>'.join(paras(ls))
+    # what the 2 pages teach (top box of sheet 1/2)
+    hl = [l for l in L if l.text.startswith('EXAM HOT LIST')]
+    gy = min(hl[0].y0 - 2, 130) if hl else 112
+    lx = min([x['bbox'][0] for l in L if 62 < l.y0 < gy for x in l.spans if x['text'].strip().startswith('label colour')] or [mx + 245])
+    g0 = [l for l in L if 62 < l.y0 < gy and l.x0 < lx - 2 and id(l) not in used]
+    gl = cut(g0, 0, lx - 2)
+    st = [i for i, l in enumerate(gl) if l.text.startswith('After these')]
+    if st: g0, gl = [l for l in g0 if l.y0 >= gl[st[0]].y0 - 1], gl[st[0]:]
+    if gl and gl[0].text.startswith('After these'):
+        used.update(id(l) for l in g0)
+        S['goal'] = re.sub(r'^<b>After these 2 pages you can:</b>\s*', '', join(gl))
+    used.update(id(l) for l in L if 62 < l.y0 < 112 and l.x0 > mx + 240 and l.y1 < 100)
+    # numbered sections
+    nums = sorted([l for l in L if re.fullmatch(r'\d{1,2}', l.text) and l.is_bold and rgb(l.color) == WHITE and abs(l.size - 10.5) < .3 and l.x0 < mx + 12], key=lambda l: l.y0)
+    for i, n in enumerate(nums):
+        t = min([l for l in L if l.size > 12 and abs(l.y0 - n.y0) < 10], key=lambda l: abs(l.y0 - n.y0))
+        bx = t.x0
+        top = min(n.y0, t.y0) - 3
+        y1 = (min(nums[i + 1].y0, min(l.y0 for l in L if l.size > 12 and abs(l.y0 - nums[i + 1].y0) < 10)) - 4) if i + 1 < len(nums) else ptop - 2
+        sl = [l for l in L if top <= l.y0 < y1 and id(l) not in used and l is not n and l is not t]
+        cue = sorted([l for l in sl if l.x1 < bx - 3], key=lambda l: l.y0)
+        tags, qs = [], []
+        for l in cue:
+            if l.text == 'SLIDES': tags.append(['sl', 'Slides'])
+            elif re.fullmatch(r'asked \d+×', l.text): tags.append(['ex', esc(l.text)])
+            elif qs and l.y0 - qs[-1][-1].y1 < 3: qs[-1].append(l)
+            else: qs.append([l])
+        body = [l for l in sl if l.x1 >= bx - 3]
+        key = []
+        for l in sorted([l for l in body if l.x0 < bx + 6], key=lambda l: l.y0):
+            if not key and l.text.startswith('→') and l.y0 < t.y1 + 8: key.append(l)
+            elif key and rgb(l.color) == rgb(key[0].spans[-1]['color']) and l.x0 < bx + 3 and l.y0 - key[-1].y1 < 4: key.append(l)
+            elif key: break
+        keyh = re.sub(r'^(?:<[^>]+>)*→\s*(?:</[^>]+>)*\s*', '', join(key)) if key else ''
+        Lb = [l for l in L if l not in key and l is not t and id(l) not in used]
+        y0b = (max(l.y1 for l in key) if key else t.y1) + 1
+        bodyh = region(pg, pno, Box(bx - 6, y0b, W + 2, y1), Lb, D)
+        used.update(id(l) for l in sl)
+        S['secs'].append(dict(n=int(n.text), title=esc(t.text), key=keyh, cue=[join(q) for q in qs], tags=tags, body=bodyh))
+    return dict(code=code, title=title, **S)
+
+
+def hot(ls, b):
+    mid = (b.x0 + b.x1) / 2
+    res = []
+    for col in (cut(ls, b.x0, mid), cut(ls, mid, b.x1)):
+        cur = []
+        for l in sorted(col, key=lambda l: l.y0):
+            if re.match(r'^\d+\.\s', l.text): cur.append([l])
+            elif cur: cur[-1].append(l)
+        for it in cur:
+            first = it[0]
+            sp = first.spans
+            tagh = ''
+            m = re.match(r'^\d+\.\s*', first.text)
+            rest = strip_lead(first, m.group(0))
+            t0 = rest.spans[0]['text'].strip()
+            if re.fullmatch(r'\d+×', t0):
+                tagh = f'<span class="tag ex">{t0}</span> '; rest = strip_lead(rest, t0)
+            elif t0 in ('SLIDES', 'CLASS', 'LIKELY'):
+                tagh = f'<span class="tag nv">{t0.title()}</span> '; rest = strip_lead(rest, t0)
+            res.append(tagh + join([rest] + it[1:]))
+    return res
+
+
+def main():
+    done = []
+    pages = [(i, ' '.join(l.text for l in lines(p) if l.y0 < 45)) for i, p in enumerate(doc)]
+    for i, top in pages:
+        if 'UNDERSTAND IT' not in top: continue
+        if not head(lines(doc[i]))[0].startswith({'res': 'R', 'car': 'C'}[book]): continue
+        u = understand(i)
+        s1, s2 = summary(i + 1), summary(i + 2)
+        assert u['code'] == s1['code'] == s2['code'], (u['code'], s1['code'], s2['code'])
+        code = u['code']
+        C = dict(code=code, title=u['title'], prof_name=PROF, u_sub=esc(u['sub']), tags=u['tags'],
+                 where=u['where'], figs=u['figs'], slides=u['slides'], story=u['story'], chain_t=u['chain_t'], chain=u['chain'],
+                 picture=u['picture'], cya=u['cya'], prof=u['prof'], goal=s1['goal'], hot=s1['hot'] + s2['hot'],
+                 secs=s1['secs'] + s2['secs'], memo=s1['memo'] or s2['memo'], trap=s1['trap'] or s2['trap'], in3=s1['in3'] or s2['in3'],
+                 extra1=u['top'] + ''.join(u['extra']) + ''.join(s1['extra'] + s2['extra']))
+        json.dump(C, open(os.path.join(out, f'ch_{code.lower()}.json'), 'w'), ensure_ascii=False, indent=1)
+        print(code, u['title'][:40], '| labels', u['labels'], '| story', len(u['story']), 'figs', len(u['figs']), 'slides', len(u['slides']), 'chain', len(u['chain']),
+              '| secs', len(C['secs']), 'hot', len(C['hot']), 'memo', bool(C['memo']), 'trap', bool(C['trap']), 'in3', bool(C['in3']))
+        done.append(code)
+    json.dump(CROPS, open(os.path.join(out, 'crops.json'), 'w'))
+    print('DONE', len(done), done)
+
+
+if __name__ == '__main__':
+    main()
