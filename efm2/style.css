@@ -528,3 +528,4 @@ em.soon.ok{color:var(--ok);background:var(--oktint)}
 .fcardx .cx{font-style:normal;font-weight:600;color:var(--ac)}
 .fcardx .chip,.fcardx .tag{display:none}
 .sum img{max-width:100%;height:auto}
+.fcard img[src$=".svg"],.sum .fig img[src$=".svg"]{width:100%;max-width:440px;max-height:none;border:0}
