@@ -698,9 +698,14 @@ const EFM2 = (() => {
     b.onclick = () => {
       if (!b.dataset.c) { b.dataset.c = 1; b.classList.add('ask'); b.insertAdjacentHTML('beforeend', `<em>${IC.out}Sign out?</em>`); setTimeout(() => { if (b) { b.dataset.c = ''; showMe(); } }, 3500); return; }
       if (USER.guest) { try { localStorage.removeItem('efm2-guest'); } catch (e) { } USER = null; showMe(); return loginView(); }
-      window.EFM2Account.signOut();
+      clearTimeout(_ac);
+      pushAccount().finally(() => { forgetDevice(); window.EFM2Account.signOut(); });
     };
     const ns = $('#navsync'); if (ns) ns.hidden = !!USER.uid;
+  }
+  function forgetDevice() {
+    S = { q: {}, ex: [], pref: {} }; SESS = null;
+    try { [KEY, SKEY, 'efm2-owner'].forEach(k => localStorage.removeItem(k)); } catch (e) { }
   }
   function enter() { document.body.classList.remove('gate'); showMe(); route(); }
   function loadScript(src) { return new Promise((ok, ko) => { const x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = ko; document.head.appendChild(x); }); }
@@ -715,6 +720,10 @@ const EFM2 = (() => {
     let first = true;
     window.EFM2Account.init(CFG, async u => {
       if (!u) { USER = null; showMe(); return loginView(); }
+      // progress on this device belongs to one account: never carry it into another one
+      let owner = null; try { owner = localStorage.getItem('efm2-owner'); } catch (e) { }
+      if (owner && owner !== u.uid) forgetDevice();
+      try { localStorage.setItem('efm2-owner', u.uid); } catch (e) { }
       USER = u;
       try { mergeProgress(await window.EFM2Account.load(u.uid)); localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
       pushAccount();
