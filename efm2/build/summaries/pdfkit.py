@@ -581,6 +581,7 @@ def strip_lead(l, lead):
             s = dict(s, text=txt[k:].lstrip() if n == 0 else '')
             if not s['text'].strip(): continue
         sp.append(s)
+    while len(sp) > 1 and not sp[0]['text'].strip(): sp = sp[1:]  # the space after the bullet is not where the text starts
     c = Line(sp or l.spans, (l.x0, l.y0, l.x1, l.y1))
     if sp: c.x0 = sp[0]['bbox'][0]
     return c

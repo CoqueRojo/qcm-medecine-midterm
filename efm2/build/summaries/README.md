@@ -45,3 +45,12 @@ Delete `sum/img/res` and `sum/img/car` before a new run.
 Endocrine guide (`<book>` = `end`): each page is printed at its own zoom, so `page_scale` brings font sizes back to one scale (chapter code = 15 pt) and `CFG` holds the sizes that differ from the cardio-respiratory book.
 Its tables have no white header: `ruled_tables` rebuilds them from the thin rules under each row. Past-exam questions and class cases go through `qpanel`; "From the slides" photos through `photos`.
 Hyphens at line ends are kept for this book (`pdfkit.KEEP_HYPHEN`): it is not hyphenated, unlike the cardio-respiratory one. Delete `sum/img/end` before a new run.
+
+## Clinical biochemistry (crmain.py, `<book>` = `bc`)
+`python3 -I crmain.py "Clinical_Biochemistry_Guide_v10_recto-verso.pdf" /tmp/dump/bc ../.. bc` then `python3 -I emit2.py /tmp/dump/bc /tmp/dump/bc ../.. bioc bc`. Delete `sum/img/bc` before a new run.
+Same page zoom fix as the endocrine guide (`page_scale`, chapter code C1–C14) and `KEEP_HYPHEN`. Differences handled only for `bc`:
+- labels are not "strict" (an all-caps first span, ≥ 85 % capitals) and "Where we are · …" opens a tinted box without a label line; the chapter map shares its line with the section names, so its frame is found from the drawing around it;
+- some tables are only tinted cells (dark header cells with white words, pale rows, an empty dark cell over the row names): `fill_tables`; a `find_tables` result that swallows one of them is dropped;
+- small charts in one row, chart titles a little above their chart and icons with side labels are joined into one picture (wider gaps in `visuals`); a grid of small words with no drawing is cropped as a picture; right-column pictures less than 16 pt apart form one zone in `layout`;
+- cue tags such as `JUN23 MOCK`, `MT-K SLIDES`, `EXAM-TESTED · asked N×`; panel titles keep their abbreviations in capitals (`sent`).
+Re-running `vfmain.py` today changes three VF chapters (A4, C3, C5 figure labels) because of older `pdfkit` changes: check them before committing a VF rebuild.
