@@ -1,11 +1,12 @@
 /* EFM2 QCM — S3 UM6SS. One page app: modules → chapters → questions, progress saved in the browser. */
 const EFM2 = (() => {
   const MODS = [
-    { id: 'anat3', title: 'Anatomy 3', date: '2027-01-04T11:00:00+01:00', subs: 'Neuroanatomy · ENT · Maxillofacial', color: '#3557a6' },
-    { id: 'vf', title: 'Vital Functions & First Aid', date: '2027-01-06T11:00:00+01:00', subs: 'Neural · CV · Respiratory · Digestive · Endocrine · Renal · First Aid', color: '#2d6a3e' },
-    { id: 'phy2', title: 'Physiology 2', date: '2027-01-08T11:00:00+01:00', subs: 'Bioenergetics · Renal · Muscle · Neurophysiology', color: '#6e4a2e' },
-    { id: 'sem1', title: 'Semiology 1', date: '2027-01-12T11:00:00+01:00', subs: 'Respiratory · Cardiovascular · Endocrine · Digestive', color: '#a3245c' },
-    { id: 'bioc', title: 'Clinical Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
+    { id: 'anat3', title: 'Anatomy 3', short: 'Anatomy 3', date: '2027-01-04T11:00:00+01:00', subs: 'Neuroanatomy · ENT · Maxillofacial', color: '#3557a6' },
+    { id: 'vf', title: 'Vital Functions & First Aid', short: 'Vital F. & FA', date: '2027-01-06T11:00:00+01:00', subs: 'Neural · CV · Respiratory · Digestive · Endocrine · Renal · First Aid', color: '#2d6a3e' },
+    { id: 'phy2', title: 'Physiology 2', short: 'Physiology 2', date: '2027-01-08T11:00:00+01:00', subs: 'Bioenergetics · Renal · Muscle · Neurophysiology', color: '#6e4a2e' },
+    { id: 'sem1', title: 'Semiology 1', short: 'Semiology 1', date: '2027-01-12T11:00:00+01:00', subs: 'Respiratory · Cardiovascular · Endocrine · Digestive', color: '#a3245c' },
+    { id: 'bioc', title: 'Clinical Biochemistry', short: 'Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
+    { id: 'hist', title: 'History and Art of Medicine', short: 'History', date: '2027-01-18T11:00:00+01:00', subs: 'No content yet', color: '#5f6b73' },
   ];
   const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", other: 'Mock exams & student banks' };
   const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'] };
@@ -14,16 +15,19 @@ const EFM2 = (() => {
   const KEY = 'efm2-v1', SKEY = 'efm2-sess';
   let S = { q: {}, ex: [], pref: {} };
   let SESS = null;
+  const CFG = window.EFM2_FIREBASE || null;
+  let USER = null, SEEN = false;
 
   /* ---------- storage ---------- */
   function load() {
     try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d && d.q) S = Object.assign({ q: {}, ex: [], pref: {} }, d); } catch (e) { }
     try { SESS = JSON.parse(localStorage.getItem(SKEY) || 'null'); } catch (e) { SESS = null; }
   }
-  let _st;
+  let _st, _ac;
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
     if (syncId()) { clearTimeout(_st); _st = setTimeout(() => pushCloud(true), 1500); }
+    if (USER && USER.uid) { clearTimeout(_ac); _ac = setTimeout(pushAccount, 1200); }
   }
   function saveSess() { try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { } }
 
@@ -74,51 +78,188 @@ const EFM2 = (() => {
     });
   }
 
-  /* ---------- views ---------- */
+  /* ---------- views: account, home, semester, module, sub-module ---------- */
+  const IC = {
+    book: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-4-3-10-4-17-3v27c7-1 13 0 17 3 4-3 10-4 17-3V9c-7-1-13 0-17 3z"/><path d="M24 12v27"/><path d="M11 17c3-.4 6 0 9 1.2M11 23c3-.4 6 0 9 1.2M28 18.2c3-1.2 6-1.6 9-1.2M28 24.2c3-1.2 6-1.6 9-1.2"/></svg>',
+    quiz: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="7" width="32" height="34" rx="4"/><path d="M14 17l3 3 6-6M27 17h7M14 30h9M27 30h7"/><rect x="14" y="26" width="7" height="7" rx="1.5"/></svg>',
+    exam: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 29h14M18 36h8"/></svg>',
+    spark: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v8M24 34v8M6 24h8M34 24h8M11 11l6 6M31 31l6 6M37 11l-6 6M17 31l-6 6"/><circle cx="24" cy="24" r="5"/></svg>',
+    out: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>',
+  };
+  const fmtDay = d => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Africa/Casablanca' });
+  const fmtDM = d => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Africa/Casablanca' });
+  function crumbs(list) {
+    const el = $('#crumbs'); if (!el) return;
+    el.innerHTML = list.map((c, k) => k === list.length - 1 ? `<span aria-current="page">${esc(c[0])}</span>` : `<a href="${c[1]}">${esc(c[0])}</a>`).join('<i aria-hidden="true">/</i>');
+  }
+  const C_S3 = ['Semester 3', '#/s3'];
+  const cMod = mm => [mm.title, '#/s3/' + mm.id];
+  function modMeta(id) { return MODS.find(x => x.id === id) || {}; }
+  function subsOf(mid) { const m = DATA[mid]; return m ? m.subs : []; }
+  function subLink(mid, sid) { return `#/s3/${mid}/${sid}`; }
+
+  /* the exam period drawn as a monitor trace: one heartbeat per exam, placed on its date */
+  function ecgStrip(anim) {
+    const t0 = new Date('2027-01-02T00:00:00+01:00').getTime(), t1 = new Date('2027-01-20T00:00:00+01:00').getTime();
+    const W = 760, Y = 92, X = d => 20 + (W - 40) * (new Date(d).getTime() - t0) / (t1 - t0);
+    let path = `M0 ${Y}`, lab = '', ticks = '';
+    for (let t = t0; t <= t1; t += 864e5) { const x = 20 + (W - 40) * (t - t0) / (t1 - t0); ticks += `<line x1="${x.toFixed(1)}" y1="${Y + 24}" x2="${x.toFixed(1)}" y2="${Y + 29}"/>`; }
+    const nx = MODS.find(m => daysLeft(m.date) >= 0);
+    MODS.forEach(m => {
+      const x = X(m.date);
+      path += ` L${(x - 26).toFixed(1)} ${Y} q5 -9 10 0 L${(x - 5).toFixed(1)} ${Y} l3 6 l5 -64 l5 74 l4 -16 L${(x + 14).toFixed(1)} ${Y} q7 -14 14 0`;
+      const on = nx && nx.id === m.id;
+      lab += `<g class="beat${on ? ' on' : ''}${daysLeft(m.date) < 0 ? ' past' : ''}"><text x="${x.toFixed(1)}" y="${Y - 76}" text-anchor="middle" class="nm">${esc(m.short)}</text>
+        <text x="${x.toFixed(1)}" y="${Y + 46}" text-anchor="middle" class="dt">${fmtDay(m.date)} ${fmtDM(m.date)}</text>${on ? `<circle cx="${(x + 3).toFixed(1)}" cy="${Y - 58}" r="4"/>` : ''}</g>`;
+    });
+    path += ` L${W} ${Y}`;
+    return `<div class="strip"><svg viewBox="0 0 ${W} 150" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
+  }
+  function monitor(anim, user) {
+    const nx = MODS.find(m => daysLeft(m.date) >= 0);
+    const first = user && user.name ? user.name.split(' ')[0] : '';
+    return `<section class="monitor">
+      <div class="mon-top"><div><p class="mon-k">UM6SS Faculty of Medicine, Semester 3, 2026-27</p>
+        <h1>${first ? 'Hello ' + esc(first) + '.' : 'EFM2 revision'}</h1>
+        <p class="mon-sub">Your course summaries and the profs' exam questions, for the January 2027 exams.</p></div>
+        ${nx ? `<div class="vital"><span class="v-n">${daysLeft(nx.date)}</span><span class="v-l">days to<br>${esc(nx.title)}</span></div>` : ''}</div>
+      ${ecgStrip(anim)}
+    </section>`;
+  }
+
+  function loginView(err) {
+    document.body.classList.add('gate');
+    crumbs([]);
+    const live = !!CFG;
+    $('#app').innerHTML = `<div class="login">${monitor(true)}
+      <section class="signin">
+        <h2>Sign in to start revising</h2>
+        <p>Use your Gmail account. Your progress is saved with it, so you find it again on your phone and on your computer.</p>
+        <button class="gbtn" id="gsign"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.2l7.9 6.2C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.2C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.8l7.9-6.2z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.2C6.6 42.6 14.6 48 24 48z"/></svg>Continue with Google</button>
+        ${err ? `<p class="err">${esc(err)}</p>` : ''}
+        ${live ? '' : `<p class="note">Preview: Google sign-in is not switched on yet. The button lets you in without an account, and your progress stays on this device.</p>`}
+        <ul class="what"><li>${IC.book}<span><b>Course summaries</b> chapter by chapter, with the source lecture of each one</span></li>
+          <li>${IC.exam}<span><b>The profs' exam questions</b>: ${Object.values(DATA).reduce((n, m) => n + m.q.length, 0)} questions, 4 options each, like this year's papers</span></li>
+          <li>${IC.quiz}<span><b>Practice questions</b> written from each course</span></li></ul>
+      </section></div>`;
+    $('#gsign').onclick = async () => {
+      if (!live) { try { localStorage.setItem('efm2-guest', '1'); } catch (e) { } USER = { guest: true, name: '' }; return enter(); }
+      const b = $('#gsign'); b.disabled = true;
+      try { await window.EFM2Account.signIn(); } catch (e) { loginView('Sign-in did not work (' + ((e && e.code) || 'network') + '). Try again.'); }
+      if (b) b.disabled = false;
+    };
+  }
+
   function home() {
-    setNav('home');
-    const up = MODS.filter(m => daysLeft(m.date) >= 0);
-    const nx = up[0];
-    let h = `<div class="hero"><div class="k">S3 · UM6SS · Faculty of Medicine · 2026-27</div><h1>EFM2 — all the profs' MCQs</h1>
-      <p>Real past-exam questions and the profs' own class tests, each one rewritten with exactly 4 options like this year's exams. Your progress is saved on this device (☁️ Sync to use it on another phone or computer).</p>
-      ${nx ? `<div class="next">Next exam: <b>${esc(nx.title)}</b> · ${fmtDate(nx.date)}, 11:00 · <b>${daysLeft(nx.date)}</b> days left</div>` : ''}</div>`;
+    setNav('home'); crumbs([]);
+    let h = monitor(!SEEN, USER);
+    SEEN = true;
     if (SESS && !SESS.done && DATA[SESS.mod]) {
-      h += `<div class="card row"><div><b>Continue where you stopped</b><div class="small">${esc(SESS.title)} · question ${SESS.i + 1} of ${SESS.ids.length}</div></div><span class="sp"></span><a class="btn pri" href="#/q">Continue →</a></div>`;
+      h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
     }
-    h += '<div class="mods">';
-    for (const mm of MODS) {
-      const m = DATA[mm.id];
-      const dl = daysLeft(mm.date);
-      if (!m) {
-        h += `<div class="mod soon" style="--mc:${mm.color}"><div class="meta"><h2>${esc(mm.title)}</h2><span class="date">${fmtDate(mm.date)} · ${dl} d</span></div><div class="subs">${esc(mm.subs)}</div><div class="small">Coming soon — being added module by module.</div></div>`;
-        continue;
-      }
-      const st = qStats(m.q);
-      h += `<a class="mod" href="#/m/${m.id}" style="--mc:${mm.color}"><div class="meta"><h2>${esc(m.title)}</h2><span class="date">${fmtDate(mm.date)} · ${dl >= 0 ? dl + ' days left' : 'done'}</span></div>
-        <div class="subs">${m.subs.map(s => esc(s.title) + ' (' + esc(s.prof) + ')').join(' · ')}</div>
-        ${bar(st)}<div class="stat"><span><b>${st.ans}</b> / ${st.n} questions done · ${pct(st.ans, st.n)}%</span><span>Success <b>${st.ans ? pct(st.ok, st.ans) + '%' : '—'}</b> · to redo <b>${st.bad}</b></span></div></a>`;
-    }
-    h += '</div><p class="small" style="margin-top:18px">Older midterm sites: <a href="../index.html">QCM Médecine — Midterm</a>.</p>';
+    const allQ = Object.values(DATA).flatMap(m => m.q), st = qStats(allQ);
+    h += `<h2 class="sec">Semesters</h2><div class="sems">
+      <a class="sem" href="#/s3"><span class="sem-n">S3</span><span class="sem-b"><b>Semester 3</b><span>${MODS.length} modules, exams 4 to 18 January 2027</span>
+        ${bar(st)}<span class="small">${st.ans} of ${st.n} exam questions done${st.ans ? ', ' + pct(st.ok, st.ans) + '% right' : ''}</span></span></a>
+      <div class="sem off"><span class="sem-n">S4</span><span class="sem-b"><b>Semester 4</b><span>Opens after the January exams</span></span></div></div>`;
     $('#app').innerHTML = h;
   }
 
-  function modView(mid) {
+  function semView() {
+    setNav('home'); crumbs([C_S3]);
+    let h = `<header class="phead"><h1>Semester 3</h1><p>Modules in exam order. Every exam is at 11:00.</p></header><ol class="mods">`;
+    for (const mm of MODS) {
+      const m = DATA[mm.id], dl = daysLeft(mm.date);
+      const inner = `<span class="d"><b>${new Date(mm.date).toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' })}</b>${fmtDay(mm.date)} Jan</span>
+        <span class="b"><b class="t">${esc(mm.title)}</b><span class="s">${m ? m.subs.map(s => esc(s.title)).join(', ') : 'No content yet'}</span>
+        ${m ? bar(qStats(m.q), true) : ''}</span><span class="r">${dl >= 0 ? dl + ' days' : 'done'}</span>`;
+      h += m ? `<li><a class="mod" href="#/s3/${mm.id}" style="--mc:${mm.color}">${inner}</a></li>` : `<li><div class="mod off" style="--mc:${mm.color}">${inner}</div></li>`;
+    }
+    $('#app').innerHTML = h + '</ol>';
+  }
+
+  function modHub(mid) {
+    const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
+    if (m.subs.length === 1) { location.replace(subLink(mid, m.subs[0].id)); return; }
+    setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
+    let h = `<header class="phead" style="--mc:${mm.color}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header><div class="subs">`;
+    for (const s of m.subs) {
+      const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
+      h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${s.color}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
+        <span class="nums"><span><b>${nch}</b> chapters</span><span><b>${qs.length}</b> exam questions</span></span>${bar(st, true)}
+        <span class="small">${st.ans ? `${st.ans} done, ${pct(st.ok, st.ans)}% right` : 'Not started'}</span></a>`;
+    }
+    $('#app').innerHTML = h + '</div>';
+  }
+
+  function subView(mid, sid) {
+    const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
+    const s = m.subs.find(x => x.id === sid); if (!s) return modHub(mid);
+    setNav('home');
+    crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, sid)]] : [C_S3, [s.title, subLink(mid, sid)]]);
+    const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
+    const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length;
+    const base = subLink(mid, sid);
+    let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
+      <div class="doors" style="--sc:${s.color}">
+        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span><em class="soon">Being written</em>
+          <span class="pills">${chs.map(c => `<i title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
+        <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
+          <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
+          <a class="opt2" href="${base}/practice"><span><b>Practice questions from the course</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a></div>
+      </div>
+      <h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
+    for (const c of chs) {
+      let cq = qs.filter(q => q.ch === c.id); const oq = m.q.filter(q => q.ch === c.id && q.cat === 'other');
+      const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
+      const cs = qStats(cq);
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + pct(cs.ok, cs.ans) + '% right' : '') : 'no exam question yet'}</span>`;
+      h += cq.length ? `<li style="--cc:${s.color}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
+    }
+    $('#app').innerHTML = h + '</ul>';
+  }
+
+  function soonView(mid, sid, kind) {
+    const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
+    const s = m.subs.find(x => x.id === sid) || m.subs[0];
+    setNav('home');
+    const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
+    crumbs(pre.concat([[kind === 'summary' ? 'Summary' : 'Practice', '#']]));
+    const chs = m.chapters.filter(c => c.sub === s.id);
+    $('#app').innerHTML = `<header class="phead sub" style="--mc:${s.color}"><h1>${kind === 'summary' ? 'Course summary' : 'Practice questions'}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header>
+      <div class="soonbox">${kind === 'summary' ? IC.book : IC.spark}<div><b>${kind === 'summary' ? 'The interactive summaries are the next step.' : 'Practice questions come after the summaries.'}</b>
+      <p>${kind === 'summary' ? 'Each chapter will open here, built from the best parts of your printed guides, with the source lecture written on it.' : 'They will be written from the slides of each chapter and kept apart from the real exam questions.'}</p>
+      <a class="btn pri" href="${subLink(mid, s.id)}/exam">Do the prof exam questions now</a></div></div>
+      <h2 class="sec">What will be here</h2><ul class="chl">${chs.map(c => `<li style="--cc:${s.color}"><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">soon</span></li>`).join('')}</ul>`;
+  }
+
+  function modView(mid, fixedSub, onlyCh) {
     const m = DATA[mid]; if (!m) return home();
     setNav('home');
     const mm = MODS.find(x => x.id === mid) || {};
     const p = prefs(mid);
+    const fs = fixedSub && m.subs.find(x => x.id === fixedSub);
+    if (fs && p.sub !== fs.id) { p.sub = fs.id; p.chs = null; }
+    if (onlyCh && m.chapters.some(c => c.id === onlyCh && c.sub === p.sub)) {
+      p.chs = [onlyCh];
+      if (!m.q.some(q => q.ch === onlyCh && p.cats.includes(q.cat))) p.cats = [...new Set(p.cats.concat(m.q.filter(q => q.ch === onlyCh).map(q => q.cat)))];
+      save(); history.replaceState(null, '', subLink(mid, p.sub) + '/exam'); }
+    const back = fs ? subLink(mid, fs.id) + '/exam' : '#/m/' + mid;
+    if (fs) crumbs((m.subs.length > 1 ? [C_S3, cMod(mm), [fs.title, subLink(mid, fs.id)]] : [C_S3, [fs.title, subLink(mid, fs.id)]]).concat([['Exam questions', back]]));
+    else crumbs([C_S3, cMod(mm), ['All questions', back]]);
     const all = m.q;
     const pool = filtered(m, p, true);
     const chsAll = m.chapters.filter(c => p.sub === 'all' || c.sub === p.sub);
     const sel = p.chs ? new Set(p.chs) : new Set(chsAll.map(c => c.id));
     const sel2 = pool.filter(q => sel.has(q.ch));
-    const st = qStats(all);
+    const st = qStats(fs ? all.filter(q => q.sub === fs.id) : all);
     const cnt = (f) => all.filter(f).length;
-    let h = `<div class="mhead" style="--mc:${mm.color}"><div class="k">${fmtDate(mm.date)} · 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</div><h1>${esc(m.title)}</h1>
-      <div class="small">${m.subs.map(s => esc(s.title) + ' · ' + esc(s.prof)).join(' &nbsp;|&nbsp; ')}</div></div>
-      <div class="card">${bar(st)}<div class="stat"><span><b>${st.ans}</b> / ${st.n} done</span><span>Success <b>${st.ans ? pct(st.ok, st.ans) + '%' : '—'}</b></span><span>To redo <b>${st.bad}</b></span><span>Starred <b>${cnt(q => S.q[q.id] && S.q[q.id].s)}</b></span></div></div>`;
-    if (SESS && !SESS.done && SESS.mod === mid) h += `<div class="card row"><div><b>Session in progress</b><div class="small">${esc(SESS.title)} · ${SESS.i + 1}/${SESS.ids.length}</div></div><span class="sp"></span><a class="btn pri" href="#/q">Continue →</a></div>`;
-    h += `<div class="tabs">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
+    let h = fs ? `<header class="phead sub" style="--mc:${fs.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Prof exam questions</h1><p>${esc(fs.title)}, ${esc(fs.prof)}</p></header>`
+      : `<header class="phead" style="--mc:${mm.color}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
+    h += `
+<div class="card">${bar(st)}<div class="stat"><span><b>${st.ans}</b> / ${st.n} done</span><span>Success <b>${st.ans ? pct(st.ok, st.ans) + '%' : '—'}</b></span><span>To redo <b>${st.bad}</b></span><span>Starred <b>${cnt(q => S.q[q.id] && S.q[q.id].s)}</b></span></div></div>`;
+    if (SESS && !SESS.done && SESS.mod === mid && (!fs || SESS.back === back)) h += `<div class="card row"><div><b>Session in progress</b><div class="small">${esc(SESS.title)} · ${SESS.i + 1}/${SESS.ids.length}</div></div><span class="sp"></span><a class="btn pri" href="#/q">Continue →</a></div>`;
+    if (!fs) h += `<div class="tabs">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
     // filters
     const chip = (grp, val, label, on, n) => `<label class="chip ${on ? 'on' : ''}"><input type="checkbox" data-${grp}="${val}" ${on ? 'checked' : ''}>${label}${n != null ? ` <span class="small">${n}</span>` : ''}</label>`;
     const radio = (val, label) => `<label class="chip ${p.which === val ? 'on' : ''}"><input type="radio" name="which" data-which="${val}" ${p.which === val ? 'checked' : ''}>${label}</label>`;
@@ -157,27 +298,27 @@ const EFM2 = (() => {
     $('#app').innerHTML = h;
     const app = $('#app');
     $('#fbox').ontoggle = e => { p.open = e.target.open; save(); };
-    app.querySelectorAll('[data-sub]').forEach(b => b.onclick = () => { p.sub = b.dataset.sub; p.chs = null; save(); modView(mid); });
-    app.querySelectorAll('[data-cat]').forEach(b => b.onchange = () => { const v = b.dataset.cat; p.cats = b.checked ? [...new Set([...p.cats, v])] : p.cats.filter(x => x !== v); save(); modView(mid); });
-    app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); modView(mid); });
-    app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); modView(mid); });
-    app.querySelectorAll('[data-order]').forEach(b => b.onchange = () => { p.order = b.dataset.order; save(); modView(mid); });
-    app.querySelectorAll('[data-hint]').forEach(b => b.onchange = () => { p.hint = b.checked; save(); modView(mid); });
+    app.querySelectorAll('[data-sub]').forEach(b => b.onclick = () => { p.sub = b.dataset.sub; p.chs = null; save(); modView(mid, fixedSub); });
+    app.querySelectorAll('[data-cat]').forEach(b => b.onchange = () => { const v = b.dataset.cat; p.cats = b.checked ? [...new Set([...p.cats, v])] : p.cats.filter(x => x !== v); save(); modView(mid, fixedSub); });
+    app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); modView(mid, fixedSub); });
+    app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); modView(mid, fixedSub); });
+    app.querySelectorAll('[data-order]').forEach(b => b.onchange = () => { p.order = b.dataset.order; save(); modView(mid, fixedSub); });
+    app.querySelectorAll('[data-hint]').forEach(b => b.onchange = () => { p.hint = b.checked; save(); modView(mid, fixedSub); });
     app.querySelectorAll('li[data-ch]').forEach(li => li.onclick = (e) => {
       if (li.classList.contains('off')) return;
       const cur = p.chs ? new Set(p.chs) : new Set(chsAll.map(c => c.id));
       const id = li.dataset.ch; cur.has(id) ? cur.delete(id) : cur.add(id);
-      p.chs = [...cur]; save(); modView(mid);
+      p.chs = [...cur]; save(); modView(mid, fixedSub);
     });
-    app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); modView(mid); };
-    app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); modView(mid); };
+    app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); modView(mid, fixedSub); };
+    app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); modView(mid, fixedSub); };
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
       const exam = b.dataset.go === 'exam';
       p.n = +$('#exn').value; p.min = +$('#exm').value; save();
       let ids = sel2.map(q => q.id);
       if (exam) { ids = shuffle(ids); if (p.n) ids = ids.slice(0, p.n); }
       else if (p.order === 'rand') ids = shuffle(ids);
-      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : ''), exam ? p.min : 0);
+      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : ''), exam ? p.min : 0, back);
     });
   }
 
@@ -186,10 +327,10 @@ const EFM2 = (() => {
     return q.o.some(o => /\b(all|none|both) of the (above|following)\b|^all of these|^none\b/i.test(o)) || q.o.every(o => o.length < 30 && /\d/.test(o)) || q.o.every(o => /^\W*(\d|[IVX]+\b|one\b|two\b|three\b|four\b|five\b|yes\b|no\b)/i.test(o));
   }
   const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
-  function startSession(mid, ids, mode, title, min) {
+  function startSession(mid, ids, mode, title, min, back) {
     const perm = {};
     for (const id of ids) { const q = QBY[id], base = q.o.map((_, k) => k); perm[id] = keepOrder(q) ? base : shuffle(base); }
-    SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint };
+    SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint, back: back || (SESS && SESS.back) || '#/m/' + mid };
     saveSess(); location.hash = '#/q';
   }
 
@@ -207,7 +348,9 @@ const EFM2 = (() => {
     const checked = SESS.mode === 'practice' ? !!SESS.chk[id] : SESS.done;
     const rec = S.q[id] || {};
     const nAns = q.a.length;
-    let h = `<div class="qtop"><a class="btn ghost" href="#/m/${q.mod}">← ${esc(m.title)}</a><span class="sp"></span>
+    const bk = SESS.back || '#/m/' + q.mod;
+    crumbs([C_S3, [SESS.title.replace(/^(Exam|Review|Mistakes) · /, ''), bk], [SESS.mode === 'exam' ? 'Exam' : 'Question ' + (SESS.i + 1), '#/q']]);
+    let h = `<div class="qtop"><a class="btn ghost" href="${bk}">← Back</a><span class="sp"></span>
       ${SESS.mode === 'exam' ? `<span class="timer" id="timer"></span>` : ''}<span class="pos">${SESS.i + 1} / ${SESS.ids.length}</span>
       <button class="star" title="Star this question" data-star="1">${rec.s ? '★' : '☆'}</button></div>
       <div class="qcard ${checked ? 'done' : ''}" style="--cc:${s.color}">
@@ -316,7 +459,7 @@ const EFM2 = (() => {
     const n = SESS.ids.length, ok = SESS.score != null ? SESS.score : SESS.ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
     let h = `<div class="card"><div class="k">${esc(SESS.title)}</div><h1 style="margin:6px 0">${ok} / ${n} · ${pct(ok, n)}%</h1>
       <div class="small">A question counts only when exactly the right options are ticked.</div>
-      <div class="row" style="margin-top:12px"><a class="btn" href="#/m/${SESS.mod}">← Back to the module</a><button class="btn pri" id="rev">Review the answers</button>
+      <div class="row" style="margin-top:12px"><a class="btn" href="${SESS.back || '#/m/' + SESS.mod}">← Back to the questions</a><button class="btn pri" id="rev">Review the answers</button>
       <button class="btn" id="redo">Redo my mistakes</button></div></div><div class="card"><ul class="chs">`;
     SESS.ids.forEach((id, k) => {
       const q = QBY[id], good = isRight(q, SESS.perm[id], SESS.sel[id] || []);
@@ -343,7 +486,7 @@ const EFM2 = (() => {
     const ids = SESS.ids.filter(id => SESS.chk[id]);
     const ok = ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
     $('#app').innerHTML = `<div class="card"><div class="k">${esc(SESS.title)}</div><h1 style="margin:6px 0">Done: ${ok} / ${ids.length} right</h1>
-      <div class="row" style="margin-top:10px"><a class="btn pri" href="#/m/${SESS.mod}">← Back to the module</a>
+      <div class="row" style="margin-top:10px"><a class="btn pri" href="${SESS.back || '#/m/' + SESS.mod}">← Back to the questions</a>
       ${ids.length - ok ? `<button class="btn" id="redo">Redo the ${ids.length - ok} mistakes now</button>` : ''}</div></div>`;
     const r = $('#redo');
     if (r) r.onclick = () => startSession(SESS.mod, ids.filter(id => !isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])), 'practice', 'Mistakes · ' + SESS.title, 0);
@@ -418,16 +561,74 @@ const EFM2 = (() => {
     on('#bk2', () => { try { unpack(JSON.parse(decodeURIComponent(escape(atob($('#bk').value.trim()))))); save(); msg('Progress restored ✔'); } catch (e) { msg('Invalid code'); } });
   }
 
+  /* ---------- account: Google sign-in, progress saved with the account ---------- */
+  function mergeProgress(cloud) {
+    if (!cloud || !cloud.S) return;
+    const c = cloud.S;
+    for (const [id, r] of Object.entries(c.q || {})) { const l = S.q[id]; if (!l || (r.t || 0) > (l.t || 0)) S.q[id] = Object.assign({}, l || {}, r); else if (r.s && !l.s && !l.t) l.s = r.s; }
+    const seen = new Set(S.ex.map(e => e.t)); for (const e of c.ex || []) if (!seen.has(e.t)) S.ex.push(e);
+    S.ex.sort((x, y) => x.t - y.t);
+    S.pref = Object.assign({}, c.pref || {}, S.pref);
+  }
+  async function pushAccount() {
+    if (!USER || !USER.uid || !window.EFM2Account) return;
+    try { await window.EFM2Account.save(USER.uid, { app: 'efm2', S: JSON.parse(JSON.stringify(S)), t: Date.now() }); } catch (e) { }
+  }
+  function showMe() {
+    const b = $('#me'); if (!b) return;
+    if (!USER) { b.hidden = true; return; }
+    b.hidden = false;
+    const ini = (USER.name || USER.email || 'G').trim().charAt(0).toUpperCase();
+    b.innerHTML = USER.photo ? `<img src="${esc(USER.photo)}" alt="" referrerpolicy="no-referrer">` : `<span>${USER.guest ? '?' : esc(ini)}</span>`;
+    b.title = USER.guest ? 'Preview without account. Tap to leave.' : (USER.email + ' · tap to sign out');
+    b.onclick = () => {
+      if (!b.dataset.c) { b.dataset.c = 1; b.classList.add('ask'); b.insertAdjacentHTML('beforeend', `<em>${IC.out}Sign out?</em>`); setTimeout(() => { if (b) { b.dataset.c = ''; showMe(); } }, 3500); return; }
+      if (USER.guest) { try { localStorage.removeItem('efm2-guest'); } catch (e) { } USER = null; showMe(); return loginView(); }
+      window.EFM2Account.signOut();
+    };
+    const ns = $('#navsync'); if (ns) ns.hidden = !!USER.uid;
+  }
+  function enter() { document.body.classList.remove('gate'); showMe(); route(); }
+  function loadScript(src) { return new Promise((ok, ko) => { const x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = ko; document.head.appendChild(x); }); }
+  async function boot() {
+    if (!CFG) {
+      let g = null; try { g = localStorage.getItem('efm2-guest'); } catch (e) { }
+      if (g) { USER = { guest: true, name: '' }; return enter(); }
+      return loginView();
+    }
+    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+    try { await loadScript('vendor/account.js'); } catch (e) { return loginView('Could not reach Google. Check your connection and reload.'); }
+    let first = true;
+    window.EFM2Account.init(CFG, async u => {
+      if (!u) { USER = null; showMe(); return loginView(); }
+      USER = u;
+      try { mergeProgress(await window.EFM2Account.load(u.uid)); localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+      pushAccount();
+      if (first || document.body.classList.contains('gate')) { first = false; enter(); }
+    });
+  }
+
   /* ---------- router ---------- */
   function route() {
     clearInterval(_tick);
+    if (!USER) return CFG ? loginView() : boot();
     const h = location.hash.replace(/^#\/?/, '');
-    const [a, b] = h.split('/');
-    if (a === 'm') modView(b);
-    else if (a === 'q') qView();
-    else if (a === 'stats') stats();
-    else if (a === 'sync') syncView();
-    else home();
+    const [a, b, c, d, e] = h.split('/');
+    const go = () => {
+      if (a !== 'q') window.scrollTo(0, 0);
+      if (a === 's3' && b && c && d === 'exam') modView(b, c, e && decodeURIComponent(e));
+      else if (a === 's3' && b && c && (d === 'summary' || d === 'practice')) soonView(b, c, d);
+      else if (a === 's3' && b && c) subView(b, c);
+      else if (a === 's3' && b) modHub(b);
+      else if (a === 's3') semView();
+      else if (a === 'm') modView(b);
+      else if (a === 'q') qView();
+      else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
+      else if (a === 'sync') { crumbs([['Sync', '#/sync']]); syncView(); }
+      else home();
+    };
+    const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (document.startViewTransition && !reduce && a !== 'q') { const vt = document.startViewTransition(go); vt.ready.catch(() => { }); vt.finished.catch(() => { }); } else go();
   }
   function keys(e) {
     if (!location.hash.startsWith('#/q') || !SESS || e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
@@ -443,7 +644,7 @@ const EFM2 = (() => {
     load();
     window.addEventListener('hashchange', route);
     document.addEventListener('keydown', keys);
-    route();
+    boot();
   }
   return { add, start };
 })();
