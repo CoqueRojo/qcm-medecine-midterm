@@ -65,6 +65,8 @@ def walk(x):
     if isinstance(x, list): return [walk(v) for v in x]
     return fix(x)
 
+def labels(s): return tuple(re.findall(r'>([^<>]+)</t(?:ext|span)>', s))
+
 def plain(h): return html.unescape(re.sub(r'<[^>]+>', '', h or '')).strip()
 
 STOP = {'not', 'no', 'only', 'all', 'both', 'never', 'always', 'and', 'or', 'false', 'true', 'one', 'two', 'yes'}
@@ -140,7 +142,7 @@ for f in sorted(glob.glob(os.path.join(dump, 'ch_*.json'))):
                goal=C['goal'], radar=radar(C), secs=C['secs'], extra=[x for x in (C.get('extra1'), C.get('extra2')) if x and plain(x)],
                memo=C['memo'], trap=C['trap'], in3=C['in3'], cards=cards(C),
                nfigs=[f'<div class="fig">{s}</div>' for x in C['secs'] for s in re.findall(r'<svg.*?</svg>', x.get('body', ''), re.S)
-                      if re.sub(r'^<svg[^>]*>', '', s) not in ''.join(C['figs'])])  # same drawing at another scale: once is enough
+                      if re.sub(r'^<svg[^>]*>', '', s) not in ''.join(C['figs']) and labels(s) not in [labels(f) for f in C['figs']]])  # same drawing twice: once is enough
     path = os.path.join(site, 'sum', f'{key}.js')
     open(path, 'w').write('EFM2.sum(' + json.dumps(out, ensure_ascii=False) + ');\n')
     done.append(code)
