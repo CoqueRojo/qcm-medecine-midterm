@@ -278,7 +278,7 @@ const EFM2 = (() => {
     const plist = Object.entries(papers).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
     const rmax = Math.max(1, ...radar.map(r => r.n || 0));
     const rsorted = radar.map((r, k) => Object.assign({ k }, r)).sort((a, b) => (b.n || 0) - (a.n || 0) || a.k - b.k);
-    const parts = [['u', 'Understand'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['n', 'Name it'], ['t', 'Test']];
+    const parts = [['u', 'Understand'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']];
     let h = `<article class="sum" style="--ac:${s.color}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
         <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}</p>
@@ -287,7 +287,7 @@ const EFM2 = (() => {
       <nav class="snav" aria-label="Parts of the chapter">${parts.map(([id, t], k) => `<a href="#${id}" data-j="${id}"><i>${k + 1}</i> ${t}</a>`).join('')}</nav>
       <section id="u" class="part"><h2 class="ph">Understand it</h2>
         <div class="where">${d.where}</div>
-        <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}<div class="fbar"><button class="mini" data-hide="${k}">Hide the labels</button><span class="small">then tap each grey box to check yourself</span></div></figure>`).join('')}</div>
+        <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}</figure>`).join('')}</div>
         ${slides.length ? `<h3 class="lb">From the course slides</h3><div class="slides">${slides.map(x => `<figure><img src="${esc(x.img)}" alt="" loading="lazy"><figcaption>${x.cap}</figcaption></figure>`).join('')}</div>` : ''}
         ${(d.chain || []).length ? `<div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}">${c}</li>`).join('')}</ol></div>` : ''}
         <h3 class="lb">The story, one idea at a time</h3>
@@ -318,10 +318,6 @@ const EFM2 = (() => {
       <section id="c" class="part"><h2 class="ph">Flashcards</h2>
         ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. The cards you miss come back sooner.</p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
       </section>
-      <section id="n" class="part"><h2 class="ph">Name it</h2>
-        <p class="lead">The labels of each drawing are replaced by numbers. Type the names, then check. Small spelling mistakes are accepted.</p>
-        <div id="nameit" class="nameit"></div>
-      </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
         <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam questions on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
         ${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'}</a>` : ''}
@@ -333,8 +329,6 @@ const EFM2 = (() => {
     // the steps light up one after the other when they come into view
     const ch = app.querySelector('.chain');
     if (ch) { if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go'); }
-    // figures: hide labels, tap to reveal
-    app.querySelectorAll('[data-hide]').forEach(b => b.onclick = () => labelQuiz(b.closest('.fcard'), b));
     // recall mode
     const rc = $('#recall');
     rc.onchange = () => app.querySelectorAll('.sec').forEach(x => x.classList.toggle('hidden', rc.checked));
@@ -346,8 +340,6 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
     if (cards.length) deck($('#deck'), key, cards);
-    const ni = nameIt($('#nameit'), d.figs.concat(d.nfigs || []));
-    if (!ni) { $('#n').hidden = true; app.querySelector('.snav a[data-j="n"]').hidden = true; }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
     if (!cards.length) { $('#c').hidden = true; app.querySelector('.snav a[data-j="c"]').hidden = true; app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1); }
   }
@@ -380,90 +372,6 @@ const EFM2 = (() => {
       ag.onclick = () => mark(false); gt.onclick = () => mark(true);
     }
     build(); next();
-  }
-
-  /* "Name it": each label of the chapter's drawings becomes a numbered box to fill in */
-  function normName(x) { return String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim(); }
-  function lev(a, b) { const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({ length: n + 1 }, (x, j) => j);
-    for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[n]; }
-  function nameOk(typed, ans) {
-    const t = normName(typed); if (!t) return false;
-    const opts = [ans, ans.replace(/\(.*?\)/g, ''), ...ans.split(/\s*[\/=·:]\s*/)].map(normName).filter(x => x.length >= 2);
-    return opts.some(o => o === t || lev(o, t) <= Math.max(1, Math.floor(o.length * .2)));
-  }
-  function nameIt(el, figs) {
-    const NS = 'http://www.w3.org/2000/svg'; let made = 0;
-    figs.forEach(f => {
-      if (!/<svg/.test(f)) return;
-      const box = document.createElement('div'); box.className = 'nfig'; box.innerHTML = `<div class="nsvg">${f}</div>`;
-      el.appendChild(box);
-      const svg = box.querySelector('svg'); if (!svg) { box.remove(); return; }
-      const items = [];
-      let prev = null;
-      svg.querySelectorAll('text').forEach(t => {
-        // a label written as several <text> lines: only its first line is asked, the others stay as hints
-        const x = parseFloat(t.getAttribute('x')), y = parseFloat(t.getAttribute('y')), fs = parseFloat(getComputedStyle(t).fontSize) || 11;
-        const cont = prev && prev.p === t.parentNode && Math.abs(prev.x - x) < 1.5 && y - prev.y > 0 && y - prev.y <= fs * 1.6 && (t.getAttribute('transform') || '') === prev.tr;
-        prev = { p: t.parentNode, x, y, tr: t.getAttribute('transform') || '' };
-        if (cont) return;
-        const lines = t.querySelectorAll(':scope > tspan'), tgt = lines.length ? lines[0] : t;
-        let ans = (tgt.textContent || '').replace(/^[\s①-⑳➀-➉•·→↓↑←]+/, '').trim();
-        if (ans.length < 3 || ans.length > 34 || !/[A-Za-z]{3}/.test(ans) || /^(and|or|the|of|in|to|from|with)\b/i.test(ans)) return;
-        let b; try { b = tgt.getBBox(); } catch (e) { return; }
-        if (!b || !b.width) return;
-        // two labels on top of each other cannot both get a box: keep the first
-        if (items.some(o => o.t.getAttribute('transform') === t.getAttribute('transform') && b.x < o.b.x + o.b.width && o.b.x < b.x + b.width && b.y < o.b.y + o.b.height && o.b.y < b.y + b.height)) return;
-        items.push({ t, tgt, ans, b });
-      });
-      if (items.length < 3) { box.remove(); return; }
-      made++;
-      // numbers stay readable on a drawing shown smaller than its own units
-      const vb = svg.viewBox && svg.viewBox.baseVal, sc = vb && vb.width ? svg.getBoundingClientRect().width / vb.width : 1, fmin = 9 / (sc || 1);
-      items.forEach((it, k) => {
-        it.tgt.setAttribute('fill-opacity', '0'); it.tgt.style.fillOpacity = '0';
-        const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'nb'); g.setAttribute('transform', it.t.getAttribute('transform') || '');
-        const r = document.createElementNS(NS, 'rect'); r.setAttribute('x', it.b.x - 2); r.setAttribute('y', it.b.y - 1); r.setAttribute('width', Math.max(it.b.width + 4, 18)); r.setAttribute('height', it.b.height + 2); r.setAttribute('rx', 4);
-        const n = document.createElementNS(NS, 'text'); n.setAttribute('x', it.b.x + 3); n.setAttribute('y', it.b.y + it.b.height * .78); n.textContent = k + 1;
-        n.setAttribute('font-size', Math.max(Math.min(fmin, it.b.height * 1.1), Math.min(13 / (sc || 1), it.b.height * .85)));
-        g.appendChild(r); g.appendChild(n); it.t.parentNode.insertBefore(g, it.t.nextSibling); it.g = g;
-      });
-      const list = document.createElement('div'); list.className = 'nlist';
-      list.innerHTML = items.map((it, k) => `<label><span class="nn">${k + 1}</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-k="${k}"><em class="nr"></em></label>`).join('') +
-        `<div class="nact"><button class="mini" data-ck>Check</button><button class="mini" data-sh>Show the answers</button><button class="mini" data-rs>Again</button><span class="nsc"></span></div>`;
-      box.appendChild(list);
-      const inputs = [...list.querySelectorAll('input')];
-      inputs.forEach((x, k) => { x.onfocus = () => { items.forEach(i => i.g.classList.remove('on')); items[k].g.classList.add('on'); };
-        x.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (inputs[k + 1] || list.querySelector('[data-ck]')).focus(); } }; });
-      items.forEach((it, k) => it.g.addEventListener('click', () => inputs[k].focus()));
-      const reveal = (k, show) => { items[k].tgt.setAttribute('fill-opacity', show ? '1' : '0'); items[k].tgt.style.fillOpacity = show ? '1' : '0'; items[k].g.style.display = show ? 'none' : ''; };
-      list.querySelector('[data-ck]').onclick = () => { let ok = 0; inputs.forEach((x, k) => { const good = nameOk(x.value, items[k].ans); ok += good; x.parentNode.className = good ? 'ok' : (x.value.trim() ? 'ko' : '');
-          x.parentNode.querySelector('.nr').textContent = good ? '' : (x.value.trim() ? items[k].ans : ''); items[k].g.classList.toggle('ok', good); items[k].g.classList.toggle('ko', !good && !!x.value.trim()); });
-        list.querySelector('.nsc').textContent = `${ok} of ${items.length} right`; };
-      list.querySelector('[data-sh]').onclick = () => { items.forEach((it, k) => { reveal(k, true); inputs[k].parentNode.querySelector('.nr').textContent = it.ans; }); };
-      list.querySelector('[data-rs]').onclick = () => { items.forEach((it, k) => { reveal(k, false); it.g.classList.remove('ok', 'ko'); inputs[k].value = ''; inputs[k].parentNode.className = ''; inputs[k].parentNode.querySelector('.nr').textContent = ''; }); list.querySelector('.nsc').textContent = ''; };
-    });
-    return made;
-  }
-  function labelQuiz(card, btn) {
-    const svg = card.querySelector('svg');
-    if (!svg) { btn.hidden = true; return; }
-    if (card.classList.toggle('quiz')) {
-      btn.textContent = 'Show all the labels';
-      const NS = 'http://www.w3.org/2000/svg';
-      svg.querySelectorAll('text').forEach(t => {
-        if (!t.textContent.trim() || t.closest('.lmask')) return;
-        let b; try { b = t.getBBox(); } catch (e) { return; }
-        if (!b.width) return;
-        const r = document.createElementNS(NS, 'rect');
-        r.setAttribute('x', b.x - 2); r.setAttribute('y', b.y - 1); r.setAttribute('width', b.width + 4); r.setAttribute('height', b.height + 2); r.setAttribute('rx', 3);
-        r.setAttribute('class', 'lmask'); r.setAttribute('transform', t.getAttribute('transform') || '');
-        r.addEventListener('click', () => r.classList.add('open'));
-        t.parentNode.insertBefore(r, t.nextSibling);
-      });
-    } else {
-      btn.textContent = 'Hide the labels';
-      svg.querySelectorAll('.lmask').forEach(r => r.remove());
-    }
   }
 
   function soonView(mid, sid, kind) {
