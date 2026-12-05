@@ -28,3 +28,9 @@ Test (link to the chapter's exam questions).
   lines and their colours (red → `<r>`, green → `<g>`), tables (accent header cells + rules), TRAP/REMEMBER boxes,
   number cards, chains of steps, and drawings (exported as a PNG without its words + the words as SVG `<text>`, so
   "Hide the labels" and "Name it" work). Check the result with a word count against the PDF and by looking at the pages.
+
+## Physiology 2 renal + bioenergetics (rbmain.py)
+`python3 -I rbmain.py "<Renal or Bioenergetics guide.pdf>" /tmp/dump/<ren|bio> ../.. <ren|bio>` then `python3 -I emit2.py /tmp/dump/<k> /tmp/dump/<k> ../.. phy2 <k>`.
+Panels (filled box + small bold capital label, same size as the header sub-line) give where / picture / can-you-answer / prof said / hot list / memo / trap / in 3 lines; the rest of the page goes through `pdfkit.Region`.
+Summary rows come from the 2-column grid (`find_tables`) or, when the grid has no outer lines, from the cue column and the rules between answers.
+Images go to `sum/img/phy2/<ren|bio>-*`: delete them before a new run.

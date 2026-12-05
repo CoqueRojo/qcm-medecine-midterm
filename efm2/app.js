@@ -290,10 +290,10 @@ const EFM2 = (() => {
         <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}</figure>`).join('')}</div>
         ${slides.length ? `<h3 class="lb">From the course slides</h3><div class="slides">${slides.map(x => `<figure><img src="${esc(x.img)}" alt="" loading="lazy"><figcaption>${x.cap}</figcaption></figure>`).join('')}</div>` : ''}
         ${(d.chain || []).length ? `<div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}">${c}</li>`).join('')}</ol></div>` : ''}
-        <h3 class="lb">The story, one idea at a time</h3>
+        ${d.story.length ? '<h3 class="lb">The story, one idea at a time</h3>' : ''}
         <div class="story">${d.story.map(([t, x], k) => `<div class="sp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
-        <div class="duo"><div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>
-          <div class="cya"><h3 class="lb">Can you answer?</h3><ol>${d.cya.map(q => `<li>${q}</li>`).join('')}</ol><p class="small">The answers are in the summary below.</p></div></div>
+        ${d.picture || d.cya.length ? `<div class="duo${d.picture && d.cya.length ? '' : ' one'}">${d.picture ? `<div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>` : ''}
+          ${d.cya.length ? `<div class="cya"><h3 class="lb">Can you answer?</h3><ol>${d.cya.map(q => `<li>${q}</li>`).join('')}</ol><p class="small">The answers are in the summary below.</p></div>` : ''}</div>` : ''}
         ${(d.prof_said || []).length ? `<div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
@@ -305,7 +305,7 @@ const EFM2 = (() => {
           ${cq.length ? `<a class="mini" href="${base}/exam/${encodeURIComponent(cid)}">Practise them</a>` : ''}</div>
       </section>
       <section id="s" class="part"><h2 class="ph">Summary</h2>
-        <p class="goal"><b>After this summary you can</b> ${d.goal}</p>
+        ${d.goal ? `<p class="goal"><b>After this summary you can</b> ${d.goal}</p>` : ''}
         ${d.hot ? `<div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>` : ''}
         <div class="rbar"><label class="sw"><input type="checkbox" id="recall"><span></span>Recall mode</label><span class="small">Hides the answers: say them aloud from the questions on the left, then tap to check.</span></div>
         <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${(x.cue || []).map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
@@ -329,6 +329,8 @@ const EFM2 = (() => {
     // the steps light up one after the other when they come into view
     const ch = app.querySelector('.chain');
     if (ch) { if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go'); }
+    // wide drawings take the whole row
+    app.querySelectorAll('.fcard').forEach(f => { const v = f.querySelector('svg') && f.querySelector('svg').viewBox.baseVal; if (v && v.width / v.height > 1.7) f.classList.add('wide'); });
     // recall mode
     const rc = $('#recall');
     rc.onchange = () => app.querySelectorAll('.sec').forEach(x => x.classList.toggle('hidden', rc.checked));
