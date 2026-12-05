@@ -1,60 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17244a">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐐</text></svg>">
-<title>QCM Médecine — Midterm · S3 UM6SS</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0f1730;color:#fff;min-height:100vh}
-.wrap{max-width:1080px;margin:0 auto;padding:48px 24px 60px}
-.k{font:700 12px Inter;letter-spacing:.24em;text-transform:uppercase;color:#9fb4e8}
-h1{font:700 46px/1.05 Lora,Georgia,serif;margin:10px 0 12px}
-.lead{color:#c9d2ea;font-size:17px;max-width:640px;margin:0 0 34px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
-a.tile{position:relative;display:block;text-decoration:none;color:#fff;border-radius:22px;padding:30px 30px 26px;overflow:hidden;min-height:330px;transition:transform .15s,box-shadow .15s;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-a.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.t0{background:linear-gradient(140deg,#17244a 0%,#3557a6 60%,#2d6a3e 100%)}
-.t1{background:linear-gradient(140deg,#23397a 0%,#3557a6 50%,#7d2a3f 100%)}
-.t2{background:linear-gradient(140deg,#3a2f7a 0%,#8a1f37 55%,#0e5d68 100%)}
-.t3{background:linear-gradient(140deg,#0d5e5e 0%,#127a72 55%,#a85300 100%)}
-.tile .em{position:absolute;right:22px;top:16px;font-size:70px;opacity:.95}
-.tile .tk{font:700 11px Inter;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75)}
-.tile h2{font:700 30px/1.1 Lora,serif;margin:8px 0 10px;max-width:80%}
-.tile p{color:rgba(255,255,255,.88);font-size:14.5px;margin:0 0 16px;max-width:92%}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}.chips span{font:600 11.5px Inter;background:rgba(255,255,255,.14);border-radius:20px;padding:4px 10px}
-.prog{background:rgba(0,0,0,.18);border-radius:12px;padding:10px 12px;font-size:12.5px}
-.prog .row{display:flex;justify-content:space-between;margin-bottom:6px}.prog b{font-size:13px}
-.track{height:7px;border-radius:5px;background:rgba(255,255,255,.18);overflow:hidden}.track i{display:block;height:100%;background:linear-gradient(90deg,#9fb4e8,#7ee2a8)}
-.go{display:inline-block;margin-top:16px;background:#fff;color:#17244a;font:700 14px Inter;border-radius:10px;padding:10px 16px}
-.foot{margin-top:36px;color:#8f9bbd;font-size:13px;line-height:1.6}
-@media(max-width:600px){h1{font-size:34px}.tile h2{font-size:24px}.tile .em{font-size:48px}}
-</style></head><body><div class="wrap">
-<div class="k">S3 · UM6SS · Faculty of Medicine · Midterm</div>
-<h1>QCM Médecine — Midterm</h1>
-<p class="lead">MCQs to prepare the midterms. Pick a module — each one has its own chapters, exam generator and progress, saved in your browser.</p>
-<div class="grid">
-<a class="tile t0" href="efm2/index.html" style="grid-column:1/-1;min-height:0"><div class="em">🎯</div><div class="tk">New · Final exams January 2027</div><h2>EFM2 — all the profs' MCQs</h2>
-<p>One site for every EFM2 module: only the professors' questions (past exams, class tests), each with exactly 4 options, with progress tracking, mistakes review and exam mode. All five modules are in: Anatomy 3, Vital Functions &amp; First Aid, Physiology 2, Semiology 1 and Clinical Biochemistry.</p>
-<div class="chips"><span>Anatomy 3 · 327 questions</span><span>Vital Functions &amp; First Aid · 107 questions</span><span>Physiology 2 · 86 questions</span><span>Semiology 1 · 128 questions</span><span>Clinical Biochemistry · 90 questions</span><span>4 options each</span><span>Progress saved</span></div><span class="go">Open EFM2 →</span></a>
-<a class="tile t1" href="neuroanat-ent.html"><div class="em">🧠</div><div class="tk">Module 1 · Prof. Fliyou &amp; Pr Hajjij</div><h2>Neuroanatomy &amp; ENT</h2>
-<p>Real past-exam questions, checked one by one against your lectures, with the original question and the matching slide.</p>
-<div class="chips"><span>Neuroanatomy · 6 chapters</span><span>ENT · 4 chapters</span><span>Past exams</span></div>
-<div class="prog" id="p1"></div><span class="go">Open Neuroanatomy &amp; ENT →</span></a>
-<a class="tile t2" href="vital-functions/index.html"><div class="em">🫀</div><div class="tk">Module 2 · Pr Haoudar</div><h2>Vital Functions</h2>
-<p>206 original MCQs on the three lectures — neural (ICP), cardiovascular (shock), respiratory — from basic to elite, with flashcards, formula calculators, spaced review and a mistakes notebook.</p>
-<div class="chips"><span>Neural</span><span>Cardiovascular</span><span>Respiratory</span><span>Integrated cases</span></div>
-<div class="prog" id="p2"></div><span class="go">Open Vital Functions →</span></a>
-
-<a class="tile t3" href="renal-bio/index.html"><div class="em">🫘</div><div class="tk">Module 3 · Pr Dinh-Xuan</div><h2>Renal &amp; Bioenergetics</h2>
-<p>All the professor’s real MCQs on lectures 1–3 (midterm 2025-26, 2023 exams, final, class MCQs 2026) — shuffled questions and options, instant correction with explanations.</p>
-<div class="chips"><span>Renal · R1–R3</span><span>Bioenergetics · B1–B3</span><span>37 real questions</span></div>
-<span class="go">Open Renal &amp; Bioenergetics →</span></a>
-</div>
-<div class="foot">Progress is stored on this device. Inside each module, use ☁️ Account / sync to save it and continue on another phone or computer.</div>
-</div>
-<script>
-function prog(key,total,el){let s={};try{s=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
- const done=Object.keys(s).filter(k=>!k.startsWith("_")&&s[k]&&s[k].done);const ok=done.reduce((t,k)=>t+(s[k].pt!=null?s[k].pt:(s[k].ok?1:0)),0);
- const p=total?Math.round(100*done.length/total):0;const pc=done.length?Math.round(100*ok/done.length):0;
- document.getElementById(el).innerHTML=`<div class="row"><span>Progress</span><b>${done.length}${total?"/"+total:""} answered${total?" · "+p+"%":""}</b></div><div class="track"><i style="width:${p}%"></i></div><div class="row" style="margin:6px 0 0"><span>Success rate</span><b>${done.length?pc+"%":"—"}</b></div>`}
-prog("mcq-state",146,"p1");prog("vf-state",206,"p2");
-</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EFM2 Revision · S3 UM6SS</title>
+<meta http-equiv="refresh" content="0; url=efm2/">
+<link rel="canonical" href="efm2/">
+<script>location.replace('efm2/' + location.hash);</script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:40px">
+<p>The revision site moved: <a href="efm2/">open EFM2</a>.</p>
+</body>
+</html>
