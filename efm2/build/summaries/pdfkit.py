@@ -208,8 +208,11 @@ BOXCLS = {'TRAP': 'trap', 'CLINIC': 'clin', 'CHECK WITH PROF': 'cwp', 'BEYOND TH
 
 
 class Region:
-    def __init__(self, page, pno, box, fo, accent, all_lines=None, all_draws=None, small=7.6, skip=()):
-        self.page, self.pno, self.box, self.fo, self.accent, self.small = page, pno, box, fo, accent, small
+    def __init__(self, page, pno, box, fo, accent, all_lines=None, all_draws=None, small=7.6, skip=(), ftabs=(), hmin=10.8, seed_gap=10):
+        self.seed_gap = seed_gap
+        self.page, self.pno, self.box, self.fo, self.accent, self.small, self.hmin = page, pno, box, fo, accent, small, hmin
+        # tables found by pymupdf (gridded tables): [(bbox, [[cell rect or None, ...], ...])]
+        self.ftabs = [ft for ft in ftabs if inside(Box(*ft[0]), box, 3)]
         L = all_lines if all_lines is not None else lines(page)
         D = all_draws if all_draws is not None else [Draw(d) for d in page.get_drawings()]
         self.L = [l for l in L if inside(l, box, 2) and l not in skip]
@@ -263,7 +266,7 @@ class Region:
         seeds += [l for l in self.L if id(l) not in taken and l.size < self.small and not l.italic and not BOXLAB.match(l.text)]
         groups = []
         for s in seeds:
-            hit = [g for g in groups if any(overlap(s, x, 10) for x in g)]
+            hit = [g for g in groups if any(overlap(s, x, self.seed_gap) for x in g)]
             ng = [s] + [x for g in hit for x in g]
             groups = [g for g in groups if g not in hit] + [ng]
         # labels a little away from their drawing (a caption row above or below the shapes) join it
@@ -281,21 +284,50 @@ class Region:
                     if id(d) not in taken and d not in g and overlap(d, b, 2) and not big_text(d) and not (d.rectlike and d.w > (self.box.x1 - self.box.x0) * .9) and not (d.rule and d.w > 150):
                         g.append(d); b = bbox(g); changed = True
                 for l in self.L:
-                    if id(l) not in taken and l not in g and overlap(l, b, 6 if l.size < self.small else 1) and (l.size < self.small + 1 or inside(l, b, 1)) and not l.italic:
+                    if id(l) not in taken and l not in g and overlap(l, b, 6 if l.size < self.small else 1) and (l.size < self.small + 1 or any(isinstance(x, Draw) and x.w < 400 and inside(l, x, 1) for x in g)) and not l.italic:
                         g.append(l); b = bbox(g); changed = True
             return g
         groups = [grow(g) for g in groups]
-        # groups that now touch are one drawing
+        # groups that now touch are one drawing, unless the box around both would swallow running text
+        def body_between(a, b):
+            u = bbox(a + b)
+            return sum(1 for l in self.L if id(l) not in taken and l not in a and l not in b and l.size >= self.small + 1 and u.x0 < (l.x0 + l.x1) / 2 < u.x1 and u.y0 < (l.y0 + l.y1) / 2 < u.y1) > 2
         merged = True
         while merged:
             merged = False
             for i in range(len(groups)):
                 for j in range(i + 1, len(groups)):
-                    if gap(bbox(groups[i]), bbox(groups[j])) < 24:
+                    if gap(bbox(groups[i]), bbox(groups[j])) < 24 and not body_between(groups[i], groups[j]):
                         groups[i] = grow(groups[i] + [x for x in groups[j] if x not in groups[i]]); del groups[j]; merged = True; break
                 if merged: break
+        # a group whose box holds running text is cut into pieces that do not
+        def split(g):
+            if not body_between(g, []): return [g]
+            comps = []
+            for x in g:
+                hit = [c for c in comps if any(overlap(x, y, 3) for y in c)]
+                nc = [x] + [y for c in hit for y in c]
+                comps = [c for c in comps if c not in hit] + [nc]
+            changed = True
+            while changed:
+                changed = False
+                for i in range(len(comps)):
+                    for j in range(i + 1, len(comps)):
+                        if not body_between(comps[i], comps[j]):
+                            comps[i] = comps[i] + comps[j]; del comps[j]; changed = True; break
+                    if changed: break
+            return comps
+        groups = [c for g in groups for c in split(g)]
+        # a group that grew over another drawing gives it back
+        for i in range(len(groups)):
+            for j in range(len(groups)):
+                if i != j and len(groups[i]) > len(groups[j]):
+                    sj = set(map(id, groups[j]))
+                    if sum(id(x) in sj for x in groups[i]) > .5 * len(groups[j]):
+                        groups[i] = [x for x in groups[i] if id(x) not in sj]
         out = []
         for g in groups:
+            if not g: continue
             b = bbox(g)
             ds = [x for x in g if isinstance(x, Draw)]
             if not ds or (b.x1 - b.x0) * (b.y1 - b.y0) < 1800: continue
@@ -326,6 +358,23 @@ class Region:
                 for e in self.D:
                     if inside(e, d, 1.5): used.add(id(e))
                 atoms.append((d, 'box', ins))
+        # gridded tables
+        for bb, rows in self.ftabs:
+            tb = Box(*bb)
+            ls = [l for l in self.L if id(l) not in used and inside(l, tb, 2)]
+            def cell(c):
+                if c is None: return None
+                cb = Box(*c); cl = []
+                for l in ls:
+                    sp = [s for s in l.spans if inside(Box((s['bbox'][0] + s['bbox'][2]) / 2, (s['bbox'][1] + s['bbox'][3]) / 2, (s['bbox'][0] + s['bbox'][2]) / 2, (s['bbox'][1] + s['bbox'][3]) / 2), cb, .5)]
+                    if sp and ''.join(s['text'] for s in sp).strip():
+                        cl.append(Line(sp, (sp[0]['bbox'][0], l.y0, sp[-1]['bbox'][2], l.y1)))
+                return join(sorted(cl, key=lambda l: (round(l.y0), l.x0)))
+            trs = [[cell(c) for c in r] for r in rows]
+            for l in ls: used.add(id(l))
+            for d in self.D:
+                if inside(d, tb, 2): used.add(id(d))
+            atoms.append((tb, 'table', dict(head=trs[0], rows=trs[1:])))
         # tables: accent-filled header cells with white words
         for t in self.tables(used):
             for x in t['items']: used.add(id(x))
@@ -453,10 +502,12 @@ class Region:
         if ls: out += self.text([a[2] for a in ls])
         for b, kd, p in sorted(at, key=lambda a: (round(a[0].y0), a[0].x0)):
             if kd == 'fig': out += figure(self.fo, self.pno, p[0], p[1], p[2])
+            elif kd == 'table' and not any(c for r in [p['head']] + p['rows'] for c in r if c):
+                continue
             elif kd == 'table':
-                th = ''.join(f'<th>{c}</th>' for c in p['head'])
+                th = ''.join(f'<th>{c}</th>' for c in p['head'] if c is not None)
                 th = f'<tr>{th}</tr>' if any(p['head']) else ''
-                out += '<table class="t">' + th + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in p['rows']) + '</table>'
+                out += '<table class="t">' + th + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r if c is not None) + '</tr>' for r in p['rows']) + '</table>'
             elif kd == 'box':
                 first = p[0]
                 m = BOXLAB.match(first.text)
@@ -488,7 +539,7 @@ class Region:
                 mk = l; l = strip_lead(l, l.text[0])
             elif mk is None and re.match(r'^\d{1,2}\.\s', l.text) and l.size < 11:
                 mk = Line([dict(l.spans[0], text='1.')], (l.x0, l.y0, l.x0 + 6, l.y1)); l = strip_lead(l, re.match(r'^\d{1,2}\.', l.text).group(0))
-            head = l.size >= 10.8 and l.is_bold or (l.size >= 11)
+            head = l.size >= self.hmin and l.is_bold or (l.size >= self.hmin + .2)
             if mk is not None:
                 items.append(['ol' if mk.text[0].isdigit() else 'li', [l], l.x0, mx])
             elif head:
