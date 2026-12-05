@@ -527,3 +527,4 @@ em.soon.ok{color:var(--ok);background:var(--oktint)}
 .sum .tag.sl{background:var(--vio)}.sum .tag.cq{background:var(--blu)}.sum .tag.td{background:var(--blu)}.sum .tag.sm{background:var(--grn)}.sum .tag.old,.sum .tag.nv{background:#fff;color:var(--red);border:1px solid var(--red)}
 .fcardx .cx{font-style:normal;font-weight:600;color:var(--ac)}
 .fcardx .chip,.fcardx .tag{display:none}
+.sum img{max-width:100%;height:auto}
