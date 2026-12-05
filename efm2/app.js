@@ -311,7 +311,7 @@ const EFM2 = (() => {
         <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${(x.cue || []).map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
           <div class="bd"><h3>${x.title}</h3>${x.key ? `<p class="key">${x.key}</p>` : ''}<div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
         ${(d.extra || []).map(x => `<div class="extra">${x}</div>`).join('')}
-        <div class="boxes${d.trap ? '' : ' one'}"><div class="memo"><h3 class="lb">Exam memo</h3>${d.memo}</div>${d.trap ? `<div class="trap"><h3 class="lb">Trap, clinic, check</h3>${d.trap}</div>` : ''}</div>
+        ${d.memo || d.trap ? `<div class="boxes${d.trap && d.memo ? '' : ' one'}">${d.memo ? `<div class="memo"><h3 class="lb">Exam memo</h3>${d.memo}</div>` : ''}${d.trap ? `<div class="trap"><h3 class="lb">Trap, clinic, check</h3>${d.trap}</div>` : ''}</div>` : ''}
         <div class="in3"><h3 class="lb">In 3 lines</h3><p>${d.in3}</p></div>
         <button class="pass ${st.r ? 'on' : ''}" data-pass="r">${st.r ? '✓ I can recall it' : 'I can recall it without looking'}</button>
       </section>
@@ -411,16 +411,20 @@ const EFM2 = (() => {
         if (ans.length < 3 || ans.length > 34 || !/[A-Za-z]{3}/.test(ans) || /^(and|or|the|of|in|to|from|with)\b/i.test(ans)) return;
         let b; try { b = tgt.getBBox(); } catch (e) { return; }
         if (!b || !b.width) return;
+        // two labels on top of each other cannot both get a box: keep the first
+        if (items.some(o => o.t.getAttribute('transform') === t.getAttribute('transform') && b.x < o.b.x + o.b.width && o.b.x < b.x + b.width && b.y < o.b.y + o.b.height && o.b.y < b.y + b.height)) return;
         items.push({ t, tgt, ans, b });
       });
       if (items.length < 3) { box.remove(); return; }
       made++;
+      // numbers stay readable on a drawing shown smaller than its own units
+      const vb = svg.viewBox && svg.viewBox.baseVal, sc = vb && vb.width ? svg.getBoundingClientRect().width / vb.width : 1, fmin = 9 / (sc || 1);
       items.forEach((it, k) => {
         it.tgt.setAttribute('fill-opacity', '0'); it.tgt.style.fillOpacity = '0';
         const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'nb'); g.setAttribute('transform', it.t.getAttribute('transform') || '');
         const r = document.createElementNS(NS, 'rect'); r.setAttribute('x', it.b.x - 2); r.setAttribute('y', it.b.y - 1); r.setAttribute('width', Math.max(it.b.width + 4, 18)); r.setAttribute('height', it.b.height + 2); r.setAttribute('rx', 4);
         const n = document.createElementNS(NS, 'text'); n.setAttribute('x', it.b.x + 3); n.setAttribute('y', it.b.y + it.b.height * .78); n.textContent = k + 1;
-        n.setAttribute('font-size', Math.max(9, Math.min(13, it.b.height * .85)));
+        n.setAttribute('font-size', Math.max(Math.min(fmin, it.b.height * 1.1), Math.min(13 / (sc || 1), it.b.height * .85)));
         g.appendChild(r); g.appendChild(n); it.t.parentNode.insertBefore(g, it.t.nextSibling); it.g = g;
       });
       const list = document.createElement('div'); list.className = 'nlist';

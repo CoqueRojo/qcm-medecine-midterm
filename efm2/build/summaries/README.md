@@ -23,3 +23,8 @@ Test (link to the chapter's exam questions).
   `python3 emit2.py /tmp/dump/vfsup <supplement dir> ../.. vf vf`. Each page pair (Understand it + summary sheet) becomes a
   part (E1…G5) of the site chapter E, F or G: the JSON gets `"ch": "E"`, and `sum/ready.js` lists the parts in
   `window.EFM2_SUMPARTS` (code → [chapter, title]) so the summary list shows them under their chapter.
+- **Vital Functions main book (parts A–C, PDF only)**: `python3 vfmain.py <book.pdf> /tmp/dump/vfmain ../..`, then
+  `python3 emit2.py /tmp/dump/vfmain /tmp/dump/vfmain ../.. vf vf`. `pdfkit.py` reads a page region back into HTML:
+  lines and their colours (red → `<r>`, green → `<g>`), tables (accent header cells + rules), TRAP/REMEMBER boxes,
+  number cards, chains of steps, and drawings (exported as a PNG without its words + the words as SVG `<text>`, so
+  "Hide the labels" and "Name it" work). Check the result with a word count against the PDF and by looking at the pages.

@@ -491,7 +491,7 @@ em.soon.ok{color:var(--ok);background:var(--oktint)}
 
 .nameit{display:grid;gap:18px}
 .nfig{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,1fr);gap:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;align-items:start}
-.nsvg svg{width:100%;height:auto;max-width:460px;display:block;margin:0 auto}
+.nsvg svg{width:100%;height:auto;max-width:min(100%,560px)!important;display:block;margin:0 auto}
 .nb rect{fill:var(--acl);stroke:var(--ac);stroke-width:.8;cursor:pointer}
 .nb text{fill:var(--ac);font-weight:700;font-family:var(--sans);pointer-events:none}
 .nb.on rect{fill:#fff59d;stroke:var(--ink)}
