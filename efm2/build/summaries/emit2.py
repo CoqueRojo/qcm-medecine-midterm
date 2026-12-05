@@ -42,6 +42,9 @@ def fix(h):
         p = re.sub(r'<div style="margin[^"]*"></div>', '', p)
         p = re.sub(r'(<(?:div|table|td|th|tr|p|img|ol|ul|li|col|span|b)\b[^>]*?)\s+style="[^"]*"', r'\1', p)
         parts[i] = p
+    for i in range(1, len(parts), 2):
+        # a cubic curve given only 2 points (a slip in one guide drawing) is drawn as a quadratic one
+        parts[i] = re.sub(r'C(\s*-?[\d.]+,-?[\d.]+\s+-?[\d.]+,-?[\d.]+)\s*(?=[A-Za-z])', r'Q\1 ', parts[i])
     return ''.join(parts)
 
 def walk(x):

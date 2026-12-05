@@ -1,47 +1,251 @@
 {
  "_note": "Source lecture of each summary chapter: [file name, Drive id or folder:<id>]. Shown at the top of the chapter page.",
- "anat3-ent-E1": ["Anatomy of the Tyhroid Gland EFM2.pdf", "1nhEmkMKYaourql1JANqTsSu3wuD7oNd1"],
- "anat3-ent-E2": ["Ear Anatomy part 1.pdf", "15-8NM-0S3PbrO0CzjVsvvmV5XWH6yeki"],
- "anat3-ent-E3": ["Ear Anatomy part 1.pdf", "15-8NM-0S3PbrO0CzjVsvvmV5XWH6yeki"],
- "anat3-ent-E4": ["Ear Anatomy part 2.pdf", "1rMNsUgdlDDXiOhbObkNvTGizIsljDGJH"],
- "anat3-ent-E5": ["PART1-ANATOMY OF THE LARYNX pptx.pdf", "1g2pSurnFvPXtbuB2ow4XRNl65n0pRpi8"],
- "anat3-ent-E6": ["PART1-ANATOMY OF THE LARYNX pptx.pdf", "1g2pSurnFvPXtbuB2ow4XRNl65n0pRpi8"],
- "anat3-ent-E7": ["Part 2 -ANATOMY OF THE PHARYNX.pdf", "1RH6Ue3qX5vLDcJTFylFFBuMzLUb-97f9"],
- "anat3-ent-E8": ["ANATOMY OF THE NASAL CAVITY.pdf", "1hpMtmepol13b55UVNWY3cTEyCV5pZZcf"],
- "anat3-neuro-N1": ["Neuroanatomy lecture 1 (2025-26 version, sent by SAM)", "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"],
- "anat3-neuro-N2a": ["Neuroanatomy lecture 2 (2025-26 version, sent by SAM)", "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"],
- "anat3-neuro-N2b": ["Neuroanatomy lecture 2 (2025-26 version, sent by SAM)", "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"],
- "anat3-neuro-N2c": ["Neuroanatomy lecture 2 (2025-26 version, sent by SAM)", "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"],
- "anat3-neuro-N3": ["3.ANATOMY OF DIENCEPHALON.pdf", "1PK6UaAlgLWlzdK1v9DWWl_cY8UAhV1H4"],
- "anat3-neuro-N4": ["4.anatomy of brainstem 1.pdf", "1LS5FLX9rcGPrrFCE65ZsBeDTt4H85AuD"],
- "anat3-neuro-N5": ["5.ANATOMY OF CEREBELLUM.pdf", "1V717HdmOKtXpM3-7cNpNfpiMmXVYPgcX"],
- "anat3-neuro-N6": ["6.ANATOMY OF SPINAL CORD 1.pdf", "1CCXrawjaPWHV8YRBJXYWl3tGybKH36tQ"],
- "anat3-neuro-N7": ["7.anatomy of ventricules and cerebrospinal fluid.pdf", "1dLtMmbJcnQjYxKP6MLcLbcSBGJUuG83-"],
- "anat3-neuro-N9": ["9. Blood supply of CNS.pdf", "14CrJR5c4_qQAvBD4oo4VLO2I45HXFPox"],
- "anat3-neuro-N10a": ["10.Anatomy of descending tract.pdf", "1eVZKdXDSTtGHOJq06taC_o335xcW0Aoc"],
- "anat3-neuro-N10b": ["10.Anatomy of descending tract.pdf", "1eVZKdXDSTtGHOJq06taC_o335xcW0Aoc"],
- "anat3-neuro-N11": ["11.anatomy of ascending tracts.pdf", "1Y9utJtJoXb5rLbG8Nbv4dBiWkPt2fS_1"],
- "anat3-neuro-N12": ["12.The peripheral nervous system.pdf", "1XZNp2z03ql98xgQ7yFMxROSfv-AjOT3l"],
- "anat3-mx-F1": ["1. Osteology of Face UM6SS.pptx", "1dFIpAMCuO2fQL52UK9IDeHC1H70v75Op"],
- "anat3-mx-F2a": ["2. Muscles of Faciomaxillary Region.pptx", "1jb0Yz8SwS-Qwu5AN37lw-F6n9tG1xL5C"],
- "anat3-mx-F2b": ["2. Muscles of Faciomaxillary Region.pptx", "1jb0Yz8SwS-Qwu5AN37lw-F6n9tG1xL5C"],
- "anat3-mx-F3a": ["3. Blood Supply of the Faxiomaxillary Region.pptx", "1wTZKcN3ZnkkPjiJkiARDygyzhN6UUiUN"],
- "anat3-mx-F3b": ["3. Blood Supply of the Faxiomaxillary Region.pptx", "1wTZKcN3ZnkkPjiJkiARDygyzhN6UUiUN"],
- "anat3-mx-F4": ["4. Paranasal sinuses.pptx", "1PfxBHnx_e_1g4Tq4kXRikgaPz7dYIs1j"],
- "anat3-mx-F5a": ["5. Oral Cavity Proper.pptx", "19W7YzRCVZ3AhGXfnusVX7YLnMnlfJUvK"],
- "anat3-mx-F5b": ["5. Oral Cavity Proper.pptx", "19W7YzRCVZ3AhGXfnusVX7YLnMnlfJUvK"],
- "anat3-mx-O1": ["1. Osteology and myology of the orbit.pptx", "14E5wfHO-Qu-XhodlWnlbyTYIhu4R1eNm"],
- "anat3-mx-O2": ["2.Anatomy of orbital appendages.pptx", "1xx6g1n1izyKW8GQdhqTgSSVEa8tIPxwh"],
- "anat3-mx-O3": ["3.Anatomy of the Eye Ball-I.pptx", "1nbLVR3_UOWdjYMq-zh9LXjt1J2qQerLy"],
- "anat3-mx-O4": ["4.Anatomy of the Eye Ball-II.pptx", "1TKWP_tXzx1KBzFS9s2lBSWgnk-GyeXan"],
- "anat3-mx-O5": ["5.The Motor and Sensory innervation of the Eye and its appendages.pptx", "14jyikOp_OHzmeWZ81flQBQIsuZdIJk8Y"],
- "anat3-mx-O6": ["6.Clinical & Applied anantomy of Occular muscles and eyeball.pptx", "1f8YXlxGW647gvscWiyHRIPz5h-HCNvxn"],
- "vf-fa-FA1": ["First AID 1.pdf", "1wDz9vMLocanIxKZ7BLMTs_bs41yl-9N9"],
- "vf-fa-FA2": ["First AID 1.pdf", "1wDz9vMLocanIxKZ7BLMTs_bs41yl-9N9"],
- "vf-fa-FA3": ["First AID 1.pdf", "1wDz9vMLocanIxKZ7BLMTs_bs41yl-9N9"],
- "vf-fa-FA4": ["Bleeding.pdf", "1VE_IBEg0MZUf_-ipZiZIkx0_Bw2iCn6D"],
- "vf-fa-FA5": ["Cardiac arrest.pdf", "1QAmjHz5MIGluYMVJywyg-YgGVqqzqgUG"],
- "vf-fa-FA6": ["Cardiac arrest.pdf", "1QAmjHz5MIGluYMVJywyg-YgGVqqzqgUG"],
- "vf-fa-FA7": ["Trauma injuries and burns.pdf", "1MGGhesrN6-cJNOmXjjr2rbYXFynGtywJ"],
- "vf-fa-FA8": ["Trauma injuries and burns.pdf", "1MGGhesrN6-cJNOmXjjr2rbYXFynGtywJ"]
+ "anat3-ent-E1": [
+  "Anatomy of the Tyhroid Gland EFM2.pdf",
+  "1nhEmkMKYaourql1JANqTsSu3wuD7oNd1"
+ ],
+ "anat3-ent-E2": [
+  "Ear Anatomy part 1.pdf",
+  "15-8NM-0S3PbrO0CzjVsvvmV5XWH6yeki"
+ ],
+ "anat3-ent-E3": [
+  "Ear Anatomy part 1.pdf",
+  "15-8NM-0S3PbrO0CzjVsvvmV5XWH6yeki"
+ ],
+ "anat3-ent-E4": [
+  "Ear Anatomy part 2.pdf",
+  "1rMNsUgdlDDXiOhbObkNvTGizIsljDGJH"
+ ],
+ "anat3-ent-E5": [
+  "PART1-ANATOMY OF THE LARYNX pptx.pdf",
+  "1g2pSurnFvPXtbuB2ow4XRNl65n0pRpi8"
+ ],
+ "anat3-ent-E6": [
+  "PART1-ANATOMY OF THE LARYNX pptx.pdf",
+  "1g2pSurnFvPXtbuB2ow4XRNl65n0pRpi8"
+ ],
+ "anat3-ent-E7": [
+  "Part 2 -ANATOMY OF THE PHARYNX.pdf",
+  "1RH6Ue3qX5vLDcJTFylFFBuMzLUb-97f9"
+ ],
+ "anat3-ent-E8": [
+  "ANATOMY OF THE NASAL CAVITY.pdf",
+  "1hpMtmepol13b55UVNWY3cTEyCV5pZZcf"
+ ],
+ "anat3-neuro-N1": [
+  "Neuroanatomy lecture 1 (2025-26 version, sent by SAM)",
+  "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"
+ ],
+ "anat3-neuro-N2a": [
+  "Neuroanatomy lecture 2 (2025-26 version, sent by SAM)",
+  "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"
+ ],
+ "anat3-neuro-N2b": [
+  "Neuroanatomy lecture 2 (2025-26 version, sent by SAM)",
+  "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"
+ ],
+ "anat3-neuro-N2c": [
+  "Neuroanatomy lecture 2 (2025-26 version, sent by SAM)",
+  "folder:1jvovln8dXxcOzLxuwYg9js4RVqWm5cCF"
+ ],
+ "anat3-neuro-N3": [
+  "3.ANATOMY OF DIENCEPHALON.pdf",
+  "1PK6UaAlgLWlzdK1v9DWWl_cY8UAhV1H4"
+ ],
+ "anat3-neuro-N4": [
+  "4.anatomy of brainstem 1.pdf",
+  "1LS5FLX9rcGPrrFCE65ZsBeDTt4H85AuD"
+ ],
+ "anat3-neuro-N5": [
+  "5.ANATOMY OF CEREBELLUM.pdf",
+  "1V717HdmOKtXpM3-7cNpNfpiMmXVYPgcX"
+ ],
+ "anat3-neuro-N6": [
+  "6.ANATOMY OF SPINAL CORD 1.pdf",
+  "1CCXrawjaPWHV8YRBJXYWl3tGybKH36tQ"
+ ],
+ "anat3-neuro-N7": [
+  "7.anatomy of ventricules and cerebrospinal fluid.pdf",
+  "1dLtMmbJcnQjYxKP6MLcLbcSBGJUuG83-"
+ ],
+ "anat3-neuro-N9": [
+  "9. Blood supply of CNS.pdf",
+  "14CrJR5c4_qQAvBD4oo4VLO2I45HXFPox"
+ ],
+ "anat3-neuro-N10a": [
+  "10.Anatomy of descending tract.pdf",
+  "1eVZKdXDSTtGHOJq06taC_o335xcW0Aoc"
+ ],
+ "anat3-neuro-N10b": [
+  "10.Anatomy of descending tract.pdf",
+  "1eVZKdXDSTtGHOJq06taC_o335xcW0Aoc"
+ ],
+ "anat3-neuro-N11": [
+  "11.anatomy of ascending tracts.pdf",
+  "1Y9utJtJoXb5rLbG8Nbv4dBiWkPt2fS_1"
+ ],
+ "anat3-neuro-N12": [
+  "12.The peripheral nervous system.pdf",
+  "1XZNp2z03ql98xgQ7yFMxROSfv-AjOT3l"
+ ],
+ "anat3-mx-F1": [
+  "1. Osteology of Face UM6SS.pptx",
+  "1dFIpAMCuO2fQL52UK9IDeHC1H70v75Op"
+ ],
+ "anat3-mx-F2a": [
+  "2. Muscles of Faciomaxillary Region.pptx",
+  "1jb0Yz8SwS-Qwu5AN37lw-F6n9tG1xL5C"
+ ],
+ "anat3-mx-F2b": [
+  "2. Muscles of Faciomaxillary Region.pptx",
+  "1jb0Yz8SwS-Qwu5AN37lw-F6n9tG1xL5C"
+ ],
+ "anat3-mx-F3a": [
+  "3. Blood Supply of the Faxiomaxillary Region.pptx",
+  "1wTZKcN3ZnkkPjiJkiARDygyzhN6UUiUN"
+ ],
+ "anat3-mx-F3b": [
+  "3. Blood Supply of the Faxiomaxillary Region.pptx",
+  "1wTZKcN3ZnkkPjiJkiARDygyzhN6UUiUN"
+ ],
+ "anat3-mx-F4": [
+  "4. Paranasal sinuses.pptx",
+  "1PfxBHnx_e_1g4Tq4kXRikgaPz7dYIs1j"
+ ],
+ "anat3-mx-F5a": [
+  "5. Oral Cavity Proper.pptx",
+  "19W7YzRCVZ3AhGXfnusVX7YLnMnlfJUvK"
+ ],
+ "anat3-mx-F5b": [
+  "5. Oral Cavity Proper.pptx",
+  "19W7YzRCVZ3AhGXfnusVX7YLnMnlfJUvK"
+ ],
+ "anat3-mx-O1": [
+  "1. Osteology and myology of the orbit.pptx",
+  "14E5wfHO-Qu-XhodlWnlbyTYIhu4R1eNm"
+ ],
+ "anat3-mx-O2": [
+  "2.Anatomy of orbital appendages.pptx",
+  "1xx6g1n1izyKW8GQdhqTgSSVEa8tIPxwh"
+ ],
+ "anat3-mx-O3": [
+  "3.Anatomy of the Eye Ball-I.pptx",
+  "1nbLVR3_UOWdjYMq-zh9LXjt1J2qQerLy"
+ ],
+ "anat3-mx-O4": [
+  "4.Anatomy of the Eye Ball-II.pptx",
+  "1TKWP_tXzx1KBzFS9s2lBSWgnk-GyeXan"
+ ],
+ "anat3-mx-O5": [
+  "5.The Motor and Sensory innervation of the Eye and its appendages.pptx",
+  "14jyikOp_OHzmeWZ81flQBQIsuZdIJk8Y"
+ ],
+ "anat3-mx-O6": [
+  "6.Clinical & Applied anantomy of Occular muscles and eyeball.pptx",
+  "1f8YXlxGW647gvscWiyHRIPz5h-HCNvxn"
+ ],
+ "vf-fa-FA1": [
+  "First AID 1.pdf",
+  "1wDz9vMLocanIxKZ7BLMTs_bs41yl-9N9"
+ ],
+ "vf-fa-FA2": [
+  "First AID 1.pdf",
+  "1wDz9vMLocanIxKZ7BLMTs_bs41yl-9N9"
+ ],
+ "vf-fa-FA3": [
+  "First AID 1.pdf",
+  "1wDz9vMLocanIxKZ7BLMTs_bs41yl-9N9"
+ ],
+ "vf-fa-FA4": [
+  "Bleeding.pdf",
+  "1VE_IBEg0MZUf_-ipZiZIkx0_Bw2iCn6D"
+ ],
+ "vf-fa-FA5": [
+  "Cardiac arrest.pdf",
+  "1QAmjHz5MIGluYMVJywyg-YgGVqqzqgUG"
+ ],
+ "vf-fa-FA6": [
+  "Cardiac arrest.pdf",
+  "1QAmjHz5MIGluYMVJywyg-YgGVqqzqgUG"
+ ],
+ "vf-fa-FA7": [
+  "Trauma injuries and burns.pdf",
+  "1MGGhesrN6-cJNOmXjjr2rbYXFynGtywJ"
+ ],
+ "vf-fa-FA8": [
+  "Trauma injuries and burns.pdf",
+  "1MGGhesrN6-cJNOmXjjr2rbYXFynGtywJ"
+ ],
+ "phy2-neu-N1a": [
+  "Covasa Lecture 1 Intro Neurophysiology.pdf",
+  "1A7bUbfycILefPf_U-fgXF81fbod7J_nd"
+ ],
+ "phy2-neu-N1b": [
+  "Covasa Lecture 1 Intro Neurophysiology.pdf",
+  "1A7bUbfycILefPf_U-fgXF81fbod7J_nd"
+ ],
+ "phy2-neu-N2a": [
+  "Covasa Lecture 2 Neurons. Electrical communication.pdf",
+  "1ymUTggtazR4orvPsWzGRUBhxdJ2IWltq"
+ ],
+ "phy2-neu-N2b": [
+  "Covasa Lecture 2 Neurons. Electrical communication.pdf",
+  "1ymUTggtazR4orvPsWzGRUBhxdJ2IWltq"
+ ],
+ "phy2-neu-N3a": [
+  "Covasa Lecture 3 Synapses. Chemical communication.pdf",
+  "1JtjEtLhsrTvoetBA16Fm-TmMQiiDKo_m"
+ ],
+ "phy2-neu-N3b": [
+  "Covasa Lecture 3 Synapses. Chemical communication.pdf",
+  "1JtjEtLhsrTvoetBA16Fm-TmMQiiDKo_m"
+ ],
+ "phy2-neu-N4": [
+  "Covasa Physiology of Pain.pdf",
+  "1D1j802thY9zznLTGFpwc5GBs2_B5_3HL"
+ ],
+ "phy2-neu-N5": [
+  "Covasa Physiology of Vision.pdf",
+  "1CXjsmNUe9ygUEni0_ec2-uWKuxHTGoyS"
+ ],
+ "phy2-neu-N6": [
+  "Covasa Physiology of Hearing.pdf",
+  "1tXr6zTEzRbhn4NRlHVqINMQ1D6D7jnhN"
+ ],
+ "phy2-neu-N7": [
+  "Covasa Vestibular System.pdf",
+  "1-aMHP0nzsP6kIiMD3edYK9jgbWEr18iU"
+ ],
+ "phy2-neu-N8": [
+  "Covasa Taste&Olfaction lecture.pdf",
+  "1qeYm3OotN-7H68if29l2_Ik_lpQAVOsq"
+ ],
+ "phy2-neu-N9": [
+  "Covasa Physiology of Stress.pdf",
+  "1I4PqRnh7UoBth7KRG-KmcU-HqYNYwCKB"
+ ],
+ "phy2-mus-M1": [
+  "Covasa Muscle Physiology.pdf",
+  "1Hc3Qk82GGtlcyQenpbBXuVQpAF9-hcEk"
+ ],
+ "phy2-mus-M2": [
+  "Covasa Muscle Physiology.pdf",
+  "1Hc3Qk82GGtlcyQenpbBXuVQpAF9-hcEk"
+ ],
+ "phy2-mus-M3": [
+  "Covasa Muscle Physiology.pdf",
+  "1Hc3Qk82GGtlcyQenpbBXuVQpAF9-hcEk"
+ ],
+ "phy2-mus-M4": [
+  "Covasa Muscle Physiology.pdf",
+  "1Hc3Qk82GGtlcyQenpbBXuVQpAF9-hcEk"
+ ],
+ "phy2-mus-M5": [
+  "Covasa Muscle Physiology.pdf",
+  "1Hc3Qk82GGtlcyQenpbBXuVQpAF9-hcEk"
+ ],
+ "phy2-mus-M6": [
+  "Covasa Muscle Physiology.pdf",
+  "1Hc3Qk82GGtlcyQenpbBXuVQpAF9-hcEk"
+ ]
 }
