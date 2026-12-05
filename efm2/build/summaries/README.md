@@ -1,11 +1,18 @@
 # Course summaries (interactive chapters)
 
 Each chapter of a printed guide becomes `sum/<module>-<sub>-<code>.js` (one `EFM2.sum({...})` call), loaded only when the chapter opens.
-List the ready chapters in `SUMS` at the top of the summaries section of `app.js`.
+`sum/ready.js` lists the ready chapters (written by `emit2.py`, read by `app.js`).
 
-ENT example (guide sources zip `ENT_Anatomy_v1_sources.zip`, folder `build/`):
+Pipeline (guides whose sources have one `ch_*.py` per chapter: ENT, neuro, maxillo, First Aid, Physio 2 Covasa, Digestive):
 
-    python3 -I dump_ent.py <build> ch_e1 e1.json
-    python3 -I emit_sum.py e1.json <build> <site efm2 dir> anat3 ent "Anatomy of the Tyhroid Gland EFM2.pdf" "<Drive link>" 50
+    cd <guide build dir> && python3 -I dumpall.py . /tmp/dump/<guide>      # (dumpall.py: stubs qbank, dumps each CH to JSON)
+    python3 -I emit2.py /tmp/dump/<guide> <guide build dir> <site efm2 dir> <mod> <sub> [codes...]
 
-Images go to `sum/img/<sub>/` (white borders trimmed with PIL afterwards). The chapter page has: Understand it (story, figures with a hide-the-labels quiz, 5 steps, picture it, prof), Summary (hot list, sections with recall mode, exam memo, trap, in 3 lines), Test (link to the chapter's exam questions).
+`sources.json` gives the source lecture (file name + Drive id) of every chapter; a chapter without one is skipped.
+Images are copied to `sum/img/<sub>/` with their white margins cut (PIL).
+
+The chapter page has 6 parts: Understand (story, drawings with a hide-the-labels quiz, course slide crops, steps, prof),
+Exam radar (the guide's hot list as bars = number of past questions, plus the papers that asked the chapter),
+Summary (sections with recall mode, extra tables, memo, trap, in 3 lines), Flashcards (cloze cards cut from the guide's
+own sentences, Leitner boxes saved in S.sum[key].fc), Name it (the labels of each SVG drawing become numbered boxes to type),
+Test (link to the chapter's exam questions).

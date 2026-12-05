@@ -220,7 +220,7 @@ const EFM2 = (() => {
   }
 
   /* ---------- course summaries ---------- */
-  const SUMS = { 'anat3-ent': ['E1'] };            // chapters that have an interactive summary
+  const SUMS = window.EFM2_SUMS || {};             // chapters that have an interactive summary (sum/ready.js)
   const SUMDATA = {};
   function hasSum(mid, sid, code) { return (SUMS[mid + '-' + sid] || []).includes(code); }
   function sumAdd(d) { SUMDATA[d.mod + '-' + d.sub + '-' + d.code] = d; }
@@ -260,15 +260,25 @@ const EFM2 = (() => {
     const chs = m.chapters.filter(c => c.sub === s.id), i = chs.findIndex(c => c.id === d.code), nx = chs[i + 1];
     S.sum = S.sum || {}; const st = S.sum[key] || {};
     const tag = t => Array.isArray(t) ? `<span class="tg ${esc(t[0])}">${t[1]}</span>` : t;
+    const cards = d.cards || [], radar = d.radar || [], slides = d.slides || [];
+    // past papers that asked this chapter, counted from the question bank
+    const papers = {};
+    cq.forEach(q => (q.src || []).forEach(x => String(x).split(',').forEach(p => { p = p.split('·')[0].trim(); if (p) papers[p] = (papers[p] || 0) + 1; })));
+    const plist = Object.entries(papers).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const rmax = Math.max(1, ...radar.map(r => r.n || 0));
+    const rsorted = radar.map((r, k) => Object.assign({ k }, r)).sort((a, b) => (b.n || 0) - (a.n || 0) || a.k - b.k);
+    const parts = [['u', 'Understand'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['n', 'Name it'], ['t', 'Test']];
     let h = `<article class="sum" style="--ac:${s.color}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
-        <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>, ${esc(d.prof)}, ${d.src.slides} slides</p>
+        <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}</p>
+        ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
-      <nav class="snav" aria-label="Parts of the chapter"><a href="#u" data-j="u">1 Understand</a><a href="#s" data-j="s">2 Summary</a><a href="#t" data-j="t">3 Test</a></nav>
+      <nav class="snav" aria-label="Parts of the chapter">${parts.map(([id, t], k) => `<a href="#${id}" data-j="${id}"><i>${k + 1}</i> ${t}</a>`).join('')}</nav>
       <section id="u" class="part"><h2 class="ph">Understand it</h2>
         <div class="where">${d.where}</div>
         <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}<div class="fbar"><button class="mini" data-hide="${k}">Hide the labels</button><span class="small">then tap each grey box to check yourself</span></div></figure>`).join('')}</div>
-        <div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}">${c}</li>`).join('')}</ol></div>
+        ${slides.length ? `<h3 class="lb">From the course slides</h3><div class="slides">${slides.map(x => `<figure><img src="${esc(x.img)}" alt="" loading="lazy"><figcaption>${x.cap}</figcaption></figure>`).join('')}</div>` : ''}
+        ${(d.chain || []).length ? `<div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}">${c}</li>`).join('')}</ol></div>` : ''}
         <h3 class="lb">The story, one idea at a time</h3>
         <div class="story">${d.story.map(([t, x], k) => `<div class="sp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
         <div class="duo"><div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>
@@ -276,15 +286,30 @@ const EFM2 = (() => {
         <div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
+      <section id="x" class="part"><h2 class="ph">Exam radar</h2>
+        <p class="lead">What the profs' papers asked on this chapter, most asked first. The bar is the number of past questions on that point.</p>
+        ${rsorted.length ? `<ol class="radar">${rsorted.map(r => `<li class="${r.n ? '' : 'nn'}"><span class="rb" style="--w:${r.n ? Math.max(8, Math.round(100 * r.n / rmax)) : 0}%"><b>${r.n ? r.n + '×' : esc(r.tag || 'new')}</b></span><div><p>${r.t}</p>${r.s ? `<span class="rs">${esc(r.s)}</span>` : ''}</div></li>`).join('')}</ol>` : '<p class="small">No hot list for this chapter.</p>'}
+        <div class="papers"><b>${cq.length ? `${cq.length} prof exam question${cq.length > 1 ? 's' : ''} on ${esc(d.code)}` : 'No prof question on this chapter in the papers we have yet'}</b>
+          ${plist.length ? `<p>${plist.map(([p, n]) => `<span class="pp">${esc(p)} <i>${n}</i></span>`).join('')}</p>` : ''}
+          ${cq.length ? `<a class="mini" href="${base}/exam/${encodeURIComponent(d.code)}">Practise them</a>` : ''}</div>
+      </section>
       <section id="s" class="part"><h2 class="ph">Summary</h2>
         <p class="goal"><b>After this summary you can</b> ${d.goal}</p>
-        <div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>
+        ${d.hot ? `<div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>` : ''}
         <div class="rbar"><label class="sw"><input type="checkbox" id="recall"><span></span>Recall mode</label><span class="small">Hides the answers: say them aloud from the questions on the left, then tap to check.</span></div>
-        <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${x.cue.map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
-          <div class="bd"><h3>${x.title}</h3><p class="key">${x.key}</p><div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
+        <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${(x.cue || []).map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
+          <div class="bd"><h3>${x.title}</h3>${x.key ? `<p class="key">${x.key}</p>` : ''}<div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
+        ${(d.extra || []).map(x => `<div class="extra">${x}</div>`).join('')}
         <div class="boxes"><div class="memo"><h3 class="lb">Exam memo</h3>${d.memo}</div><div class="trap"><h3 class="lb">Trap, clinic, check</h3>${d.trap}</div></div>
         <div class="in3"><h3 class="lb">In 3 lines</h3><p>${d.in3}</p></div>
         <button class="pass ${st.r ? 'on' : ''}" data-pass="r">${st.r ? '✓ I can recall it' : 'I can recall it without looking'}</button>
+      </section>
+      <section id="c" class="part"><h2 class="ph">Flashcards</h2>
+        ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. The cards you miss come back sooner.</p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
+      </section>
+      <section id="n" class="part"><h2 class="ph">Name it</h2>
+        <p class="lead">The labels of each drawing are replaced by numbers. Type the names, then check. Small spelling mistakes are accepted.</p>
+        <div id="nameit" class="nameit"></div>
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
         <a class="tbig" href="${base}/exam/${encodeURIComponent(d.code)}"><b>${cq.length} prof exam questions on ${esc(d.code)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
@@ -294,9 +319,9 @@ const EFM2 = (() => {
     const app = $('#app');
     // jump links without touching the router
     app.querySelectorAll('[data-j]').forEach(a => a.onclick = e => { e.preventDefault(); $('#' + a.dataset.j).scrollIntoView({ behavior: 'smooth', block: 'start' }); });
-    // the 5 steps light up one after the other when they come into view
+    // the steps light up one after the other when they come into view
     const ch = app.querySelector('.chain');
-    if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go');
+    if (ch) { if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go'); }
     // figures: hide labels, tap to reveal
     app.querySelectorAll('[data-hide]').forEach(b => b.onclick = () => labelQuiz(b.closest('.fcard'), b));
     // recall mode
@@ -305,10 +330,104 @@ const EFM2 = (() => {
     app.querySelectorAll('.sec .rev').forEach(b => b.onclick = () => b.closest('.sec').classList.remove('hidden'));
     app.querySelectorAll('.sec .bd').forEach(x => x.addEventListener('click', e => { const sec = x.closest('.sec'); if (sec.classList.contains('hidden')) { sec.classList.remove('hidden'); e.preventDefault(); } }));
     // scroll spy
-    const parts = [...app.querySelectorAll('.part')], links = [...app.querySelectorAll('.snav a')];
-    if ('IntersectionObserver' in window) { const sp = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.dataset.j === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); parts.forEach(p => sp.observe(p)); }
+    const secs = [...app.querySelectorAll('.part')], links = [...app.querySelectorAll('.snav a')];
+    if ('IntersectionObserver' in window) { const sp = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.dataset.j === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); secs.forEach(p => sp.observe(p)); }
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
+    if (cards.length) deck($('#deck'), key, cards);
+    const ni = nameIt($('#nameit'), d.figs);
+    if (!ni) { $('#n').hidden = true; app.querySelector('.snav a[data-j="n"]').hidden = true; }
+    app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
+    if (!cards.length) { $('#c').hidden = true; app.querySelector('.snav a[data-j="c"]').hidden = true; app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1); }
+  }
+
+  /* flashcards: a small Leitner deck. Box 0 = missed, box 3+ = known. Saved with the chapter marks (S.sum[key].fc). */
+  function deck(el, key, cards) {
+    const rec = () => (S.sum[key] && S.sum[key].fc) || {};
+    let queue = [], cur = -1, flipped = false;
+    const box = k => rec()[k] || 0;
+    function build() { queue = cards.map((c, k) => k).sort((a, b) => box(a) - box(b) || a - b); }
+    function known() { return cards.filter((c, k) => box(k) >= 3).length; }
+    function mark(ok) {
+      const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r.fc = Object.assign({}, r.fc || {});
+      r.fc[cur] = ok ? Math.min(5, (r.fc[cur] || 0) + 1) : 0; r.t = Date.now(); save();
+      queue.shift();
+      if (!ok) queue.splice(Math.min(3, queue.length), 0, cur);
+      next();
+    }
+    function next() {
+      if (!queue.length) { el.innerHTML = `<div class="fdone"><b>Deck done.</b><p>${known()} of ${cards.length} cards known.</p><button class="mini" data-again>Go again</button><button class="mini" data-reset>Start from zero</button></div>`;
+        el.querySelector('[data-again]').onclick = () => { build(); next(); };
+        el.querySelector('[data-reset]').onclick = () => { const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r.fc = {}; r.t = Date.now(); save(); build(); next(); };
+        return; }
+      cur = queue[0]; flipped = false; const c = cards[cur], b = box(cur);
+      el.innerHTML = `<div class="fmeta"><span>${known()} of ${cards.length} known</span><span class="dots">${cards.map((x, k) => `<i class="b${Math.min(3, box(k))}${k === cur ? ' cur' : ''}"></i>`).join('')}</span></div>
+        <button class="fcardx" aria-live="polite"><span class="fctx">${c.c}${b ? ` · seen, box ${b}` : ''}</span><span class="ff">${c.f}</span><span class="fb"><b class="fa">${c.a}</b><span class="fx">${c.x}</span></span><span class="fhint">Tap to see the answer</span></button>
+        <div class="fbtn"><button class="again" disabled>I missed it</button><button class="got" disabled>I knew it</button></div>`;
+      const card = el.querySelector('.fcardx'), [ag, gt] = el.querySelectorAll('.fbtn button');
+      card.onclick = () => { flipped = !flipped; card.classList.toggle('flip', flipped); ag.disabled = gt.disabled = !flipped; };
+      ag.onclick = () => mark(false); gt.onclick = () => mark(true);
+    }
+    build(); next();
+  }
+
+  /* "Name it": each label of the chapter's drawings becomes a numbered box to fill in */
+  function normName(x) { return String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function lev(a, b) { const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({ length: n + 1 }, (x, j) => j);
+    for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[n]; }
+  function nameOk(typed, ans) {
+    const t = normName(typed); if (!t) return false;
+    const opts = [ans, ans.replace(/\(.*?\)/g, ''), ...ans.split(/\s*[\/=·:]\s*/)].map(normName).filter(x => x.length >= 2);
+    return opts.some(o => o === t || lev(o, t) <= Math.max(1, Math.floor(o.length * .2)));
+  }
+  function nameIt(el, figs) {
+    const NS = 'http://www.w3.org/2000/svg'; let made = 0;
+    figs.forEach(f => {
+      if (!/<svg/.test(f)) return;
+      const box = document.createElement('div'); box.className = 'nfig'; box.innerHTML = `<div class="nsvg">${f}</div>`;
+      el.appendChild(box);
+      const svg = box.querySelector('svg'); if (!svg) { box.remove(); return; }
+      const items = [];
+      let prev = null;
+      svg.querySelectorAll('text').forEach(t => {
+        // a label written as several <text> lines: only its first line is asked, the others stay as hints
+        const x = parseFloat(t.getAttribute('x')), y = parseFloat(t.getAttribute('y')), fs = parseFloat(getComputedStyle(t).fontSize) || 11;
+        const cont = prev && prev.p === t.parentNode && Math.abs(prev.x - x) < 1.5 && y - prev.y > 0 && y - prev.y <= fs * 1.6 && (t.getAttribute('transform') || '') === prev.tr;
+        prev = { p: t.parentNode, x, y, tr: t.getAttribute('transform') || '' };
+        if (cont) return;
+        const lines = t.querySelectorAll(':scope > tspan'), tgt = lines.length ? lines[0] : t;
+        let ans = (tgt.textContent || '').replace(/^[\s①-⑳➀-➉•·→↓↑←]+/, '').trim();
+        if (ans.length < 3 || ans.length > 34 || !/[A-Za-z]{3}/.test(ans) || /^(and|or|the|of|in|to|from|with)\b/i.test(ans)) return;
+        let b; try { b = tgt.getBBox(); } catch (e) { return; }
+        if (!b || !b.width) return;
+        items.push({ t, tgt, ans, b });
+      });
+      if (items.length < 3) { box.remove(); return; }
+      made++;
+      items.forEach((it, k) => {
+        it.tgt.setAttribute('fill-opacity', '0'); it.tgt.style.fillOpacity = '0';
+        const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'nb'); g.setAttribute('transform', it.t.getAttribute('transform') || '');
+        const r = document.createElementNS(NS, 'rect'); r.setAttribute('x', it.b.x - 2); r.setAttribute('y', it.b.y - 1); r.setAttribute('width', Math.max(it.b.width + 4, 18)); r.setAttribute('height', it.b.height + 2); r.setAttribute('rx', 4);
+        const n = document.createElementNS(NS, 'text'); n.setAttribute('x', it.b.x + 3); n.setAttribute('y', it.b.y + it.b.height * .78); n.textContent = k + 1;
+        n.setAttribute('font-size', Math.max(9, Math.min(13, it.b.height * .85)));
+        g.appendChild(r); g.appendChild(n); it.t.parentNode.insertBefore(g, it.t.nextSibling); it.g = g;
+      });
+      const list = document.createElement('div'); list.className = 'nlist';
+      list.innerHTML = items.map((it, k) => `<label><span class="nn">${k + 1}</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-k="${k}"><em class="nr"></em></label>`).join('') +
+        `<div class="nact"><button class="mini" data-ck>Check</button><button class="mini" data-sh>Show the answers</button><button class="mini" data-rs>Again</button><span class="nsc"></span></div>`;
+      box.appendChild(list);
+      const inputs = [...list.querySelectorAll('input')];
+      inputs.forEach((x, k) => { x.onfocus = () => { items.forEach(i => i.g.classList.remove('on')); items[k].g.classList.add('on'); };
+        x.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (inputs[k + 1] || list.querySelector('[data-ck]')).focus(); } }; });
+      items.forEach((it, k) => it.g.addEventListener('click', () => inputs[k].focus()));
+      const reveal = (k, show) => { items[k].tgt.setAttribute('fill-opacity', show ? '1' : '0'); items[k].tgt.style.fillOpacity = show ? '1' : '0'; items[k].g.style.display = show ? 'none' : ''; };
+      list.querySelector('[data-ck]').onclick = () => { let ok = 0; inputs.forEach((x, k) => { const good = nameOk(x.value, items[k].ans); ok += good; x.parentNode.className = good ? 'ok' : (x.value.trim() ? 'ko' : '');
+          x.parentNode.querySelector('.nr').textContent = good ? '' : (x.value.trim() ? items[k].ans : ''); items[k].g.classList.toggle('ok', good); items[k].g.classList.toggle('ko', !good && !!x.value.trim()); });
+        list.querySelector('.nsc').textContent = `${ok} of ${items.length} right`; };
+      list.querySelector('[data-sh]').onclick = () => { items.forEach((it, k) => { reveal(k, true); inputs[k].parentNode.querySelector('.nr').textContent = it.ans; }); };
+      list.querySelector('[data-rs]').onclick = () => { items.forEach((it, k) => { reveal(k, false); it.g.classList.remove('ok', 'ko'); inputs[k].value = ''; inputs[k].parentNode.className = ''; inputs[k].parentNode.querySelector('.nr').textContent = ''; }); list.querySelector('.nsc').textContent = ''; };
+    });
+    return made;
   }
   function labelQuiz(card, btn) {
     const svg = card.querySelector('svg');
