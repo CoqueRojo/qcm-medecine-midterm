@@ -12,6 +12,8 @@ COPIED = set()
 def trim(src, dst):
     """Copy an image, cutting the white margins baked in by the print layout; cap the width at 900 px."""
     from PIL import Image, ImageChops
+    if not src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        shutil.copy(src, dst); return
     im = Image.open(src); im.load()
     rgb = im.convert('RGB')
     bg = Image.new('RGB', rgb.size, (255, 255, 255))
@@ -30,8 +32,19 @@ def copyimg(name):
         COPIED.add(dst); trim(p, dst)
     return f'sum/img/{sub}/{os.path.basename(name)}'
 
+def inline_svg(name):
+    p = os.path.join(build, 'img', name)
+    if not os.path.exists(p): p = os.path.join(build, name)
+    t = open(p).read()
+    if '<text' not in t:  # a page crop with its letters drawn as paths: keep it as an image
+        return f'<img src="{copyimg(name)}" alt="">'
+    t = re.sub(r'<\?xml[^>]*\?>|<!DOCTYPE[^>]*>', '', t).strip()
+    return t
+
 def fix(h):
     if not isinstance(h, str): return h
+    # drawings saved as .svg files are put inline, so the label quiz and "Name it" can use them
+    h = re.sub(r'<img src="(?:img/)?([^"]+\.svg)"[^>]*>', lambda m: inline_svg(m.group(1)), h)
     h = re.sub(r'<img src="(?:img/)?([^"]+)"', lambda m: f'<img src="{copyimg(m.group(1))}" alt=""', h)
     h = re.sub(r'<colgroup>.*?</colgroup>', '', h, flags=re.S)
     # inline styles come from the print layout (mm sizes): drop them outside drawings
