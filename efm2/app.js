@@ -202,8 +202,8 @@ const EFM2 = (() => {
     const base = subLink(mid, sid);
     let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
       <div class="doors" style="--sc:${s.color}">
-        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span><em class="soon">Being written</em>
-          <span class="pills">${chs.map(c => `<i title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
+        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span>${(SUMS[mid + '-' + sid] || []).length ? `<em class="soon ok">${SUMS[mid + '-' + sid].length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
+          <span class="pills">${chs.map(c => `<i class="${hasSum(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
           <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
           <a class="opt2" href="${base}/practice"><span><b>Practice questions from the course</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a></div>
@@ -217,6 +217,119 @@ const EFM2 = (() => {
       h += cq.length ? `<li style="--cc:${s.color}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
     }
     $('#app').innerHTML = h + '</ul>';
+  }
+
+  /* ---------- course summaries ---------- */
+  const SUMS = { 'anat3-ent': ['E1'] };            // chapters that have an interactive summary
+  const SUMDATA = {};
+  function hasSum(mid, sid, code) { return (SUMS[mid + '-' + sid] || []).includes(code); }
+  function sumAdd(d) { SUMDATA[d.mod + '-' + d.sub + '-' + d.code] = d; }
+  function loadSum(mid, sid, code) {
+    const k = mid + '-' + sid + '-' + code;
+    if (SUMDATA[k]) return Promise.resolve(SUMDATA[k]);
+    return loadScript('sum/' + k + '.js').then(() => SUMDATA[k]);
+  }
+  function sumIndex(mid, sid) {
+    const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
+    const s = m.subs.find(x => x.id === sid) || m.subs[0];
+    setNav('home');
+    const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
+    crumbs(pre.concat([['Summary', subLink(mid, s.id) + '/summary']]));
+    const chs = m.chapters.filter(c => c.sub === s.id), done = chs.filter(c => hasSum(mid, s.id, c.id)).length;
+    let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Course summary</h1><p>${esc(s.title)}, ${esc(s.prof)}. ${done ? `${done} of ${chs.length} chapters ready.` : 'Being written.'}</p></header><ul class="chl sumlist">`;
+    for (const c of chs) {
+      const ok = hasSum(mid, s.id, c.id), st = (S.sum || {})[mid + '-' + s.id + '-' + c.id] || {};
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${ok ? (st.r ? 'recalled ✓' : st.u ? 'understood ✓' : 'read it') : 'soon'}</span>`;
+      h += ok ? `<li style="--cc:${s.color}"><a href="${subLink(mid, s.id)}/summary/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
+    }
+    $('#app').innerHTML = h + '</ul>';
+  }
+  function sumView(mid, sid, code) {
+    const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
+    const s = m.subs.find(x => x.id === sid); if (!s || !hasSum(mid, sid, code)) return sumIndex(mid, sid);
+    setNav('home');
+    const base = subLink(mid, sid);
+    const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, base]] : [C_S3, [s.title, base]];
+    crumbs(pre.concat([['Summary', base + '/summary'], [code, '#']]));
+    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+    loadSum(mid, sid, code).then(d => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
+  }
+  function renderSum(m, s, d, base) {
+    const key = d.mod + '-' + d.sub + '-' + d.code;
+    const cq = m.q.filter(q => q.ch === d.code && q.cat !== 'other'), cs = qStats(cq);
+    const chs = m.chapters.filter(c => c.sub === s.id), i = chs.findIndex(c => c.id === d.code), nx = chs[i + 1];
+    S.sum = S.sum || {}; const st = S.sum[key] || {};
+    const tag = t => Array.isArray(t) ? `<span class="tg ${esc(t[0])}">${t[1]}</span>` : t;
+    let h = `<article class="sum" style="--ac:${s.color}">
+      <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
+        <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>, ${esc(d.prof)}, ${d.src.slides} slides</p>
+        <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
+      <nav class="snav" aria-label="Parts of the chapter"><a href="#u" data-j="u">1 Understand</a><a href="#s" data-j="s">2 Summary</a><a href="#t" data-j="t">3 Test</a></nav>
+      <section id="u" class="part"><h2 class="ph">Understand it</h2>
+        <div class="where">${d.where}</div>
+        <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}<div class="fbar"><button class="mini" data-hide="${k}">Hide the labels</button><span class="small">then tap each grey box to check yourself</span></div></figure>`).join('')}</div>
+        <div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}">${c}</li>`).join('')}</ol></div>
+        <h3 class="lb">The story, one idea at a time</h3>
+        <div class="story">${d.story.map(([t, x], k) => `<div class="sp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
+        <div class="duo"><div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>
+          <div class="cya"><h3 class="lb">Can you answer?</h3><ol>${d.cya.map(q => `<li>${q}</li>`).join('')}</ol><p class="small">The answers are in the summary below.</p></div></div>
+        <div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>
+        <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
+      </section>
+      <section id="s" class="part"><h2 class="ph">Summary</h2>
+        <p class="goal"><b>After this summary you can</b> ${d.goal}</p>
+        <div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>
+        <div class="rbar"><label class="sw"><input type="checkbox" id="recall"><span></span>Recall mode</label><span class="small">Hides the answers: say them aloud from the questions on the left, then tap to check.</span></div>
+        <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${x.cue.map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
+          <div class="bd"><h3>${x.title}</h3><p class="key">${x.key}</p><div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
+        <div class="boxes"><div class="memo"><h3 class="lb">Exam memo</h3>${d.memo}</div><div class="trap"><h3 class="lb">Trap, clinic, check</h3>${d.trap}</div></div>
+        <div class="in3"><h3 class="lb">In 3 lines</h3><p>${d.in3}</p></div>
+        <button class="pass ${st.r ? 'on' : ''}" data-pass="r">${st.r ? '✓ I can recall it' : 'I can recall it without looking'}</button>
+      </section>
+      <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(d.code)}"><b>${cq.length} prof exam questions on ${esc(d.code)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
+        ${nx ? `<a class="tnext" href="${hasSum(d.mod, d.sub, nx.id) ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next chapter: <b>${esc(nx.id)} ${esc(nx.t)}</b>${hasSum(d.mod, d.sub, nx.id) ? '' : ' (summary soon)'}</a>` : ''}
+      </section></article>`;
+    $('#app').innerHTML = h;
+    const app = $('#app');
+    // jump links without touching the router
+    app.querySelectorAll('[data-j]').forEach(a => a.onclick = e => { e.preventDefault(); $('#' + a.dataset.j).scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    // the 5 steps light up one after the other when they come into view
+    const ch = app.querySelector('.chain');
+    if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go');
+    // figures: hide labels, tap to reveal
+    app.querySelectorAll('[data-hide]').forEach(b => b.onclick = () => labelQuiz(b.closest('.fcard'), b));
+    // recall mode
+    const rc = $('#recall');
+    rc.onchange = () => app.querySelectorAll('.sec').forEach(x => x.classList.toggle('hidden', rc.checked));
+    app.querySelectorAll('.sec .rev').forEach(b => b.onclick = () => b.closest('.sec').classList.remove('hidden'));
+    app.querySelectorAll('.sec .bd').forEach(x => x.addEventListener('click', e => { const sec = x.closest('.sec'); if (sec.classList.contains('hidden')) { sec.classList.remove('hidden'); e.preventDefault(); } }));
+    // scroll spy
+    const parts = [...app.querySelectorAll('.part')], links = [...app.querySelectorAll('.snav a')];
+    if ('IntersectionObserver' in window) { const sp = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.dataset.j === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); parts.forEach(p => sp.observe(p)); }
+    app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
+      b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
+  }
+  function labelQuiz(card, btn) {
+    const svg = card.querySelector('svg');
+    if (!svg) { btn.hidden = true; return; }
+    if (card.classList.toggle('quiz')) {
+      btn.textContent = 'Show all the labels';
+      const NS = 'http://www.w3.org/2000/svg';
+      svg.querySelectorAll('text').forEach(t => {
+        if (!t.textContent.trim() || t.closest('.lmask')) return;
+        let b; try { b = t.getBBox(); } catch (e) { return; }
+        if (!b.width) return;
+        const r = document.createElementNS(NS, 'rect');
+        r.setAttribute('x', b.x - 2); r.setAttribute('y', b.y - 1); r.setAttribute('width', b.width + 4); r.setAttribute('height', b.height + 2); r.setAttribute('rx', 3);
+        r.setAttribute('class', 'lmask'); r.setAttribute('transform', t.getAttribute('transform') || '');
+        r.addEventListener('click', () => r.classList.add('open'));
+        t.parentNode.insertBefore(r, t.nextSibling);
+      });
+    } else {
+      btn.textContent = 'Hide the labels';
+      svg.querySelectorAll('.lmask').forEach(r => r.remove());
+    }
   }
 
   function soonView(mid, sid, kind) {
@@ -569,6 +682,7 @@ const EFM2 = (() => {
     const seen = new Set(S.ex.map(e => e.t)); for (const e of c.ex || []) if (!seen.has(e.t)) S.ex.push(e);
     S.ex.sort((x, y) => x.t - y.t);
     S.pref = Object.assign({}, c.pref || {}, S.pref);
+    S.sum = S.sum || {}; for (const [k, r] of Object.entries(c.sum || {})) { const l = S.sum[k]; if (!l || (r.t || 0) > (l.t || 0)) S.sum[k] = r; }
   }
   async function pushAccount() {
     if (!USER || !USER.uid || !window.EFM2Account) return;
@@ -617,6 +731,8 @@ const EFM2 = (() => {
     const go = () => {
       if (a !== 'q') window.scrollTo(0, 0);
       if (a === 's3' && b && c && d === 'exam') modView(b, c, e && decodeURIComponent(e));
+      else if (a === 's3' && b && c && d === 'summary' && e) sumView(b, c, decodeURIComponent(e));
+      else if (a === 's3' && b && c && d === 'summary' && (SUMS[b + '-' + c] || []).length) sumIndex(b, c);
       else if (a === 's3' && b && c && (d === 'summary' || d === 'practice')) soonView(b, c, d);
       else if (a === 's3' && b && c) subView(b, c);
       else if (a === 's3' && b) modHub(b);
@@ -646,5 +762,5 @@ const EFM2 = (() => {
     document.addEventListener('keydown', keys);
     boot();
   }
-  return { add, start };
+  return { add, start, sum: sumAdd };
 })();
