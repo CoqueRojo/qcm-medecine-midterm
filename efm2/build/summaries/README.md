@@ -16,3 +16,10 @@ Exam radar (the guide's hot list as bars = number of past questions, plus the pa
 Summary (sections with recall mode, extra tables, memo, trap, in 3 lines), Flashcards (cloze cards cut from the guide's
 own sentences, Leitner boxes saved in S.sum[key].fc), Name it (the labels of each SVG drawing become numbered boxes to type),
 Test (link to the chapter's exam questions).
+
+## Books without CH sources
+
+- **Vital Functions supplement (parts E–G)**: `python3 -I vfsup_dump.py <supplement dir> /tmp/dump/vfsup`, then
+  `python3 emit2.py /tmp/dump/vfsup <supplement dir> ../.. vf vf`. Each page pair (Understand it + summary sheet) becomes a
+  part (E1…G5) of the site chapter E, F or G: the JSON gets `"ch": "E"`, and `sum/ready.js` lists the parts in
+  `window.EFM2_SUMPARTS` (code → [chapter, title]) so the summary list shows them under their chapter.

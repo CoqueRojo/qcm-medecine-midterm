@@ -284,13 +284,13 @@ em.soon.ok{color:var(--ok);background:var(--oktint)}
 .sum y{background:#fff176;padding:0 2px;border-radius:2px}
 .sum u{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:1.5px;text-underline-offset:3px}
 .sum b{font-weight:600}
-.shead{display:flex;gap:18px;align-items:flex-start;margin:4px 0 14px}
+.shead{display:flex;gap:18px;align-items:flex-start;margin:4px 0 14px}.shead>div{min-width:0}
 .shead .badge{flex:none;width:64px;height:64px;border-radius:14px;background:var(--ac);color:#fff;display:grid;place-items:center;font:600 22px var(--serif)}
 .shead h1{font-size:clamp(30px,4.6vw,42px)}
 .shead .src{margin:6px 0 0;color:var(--muted);font-size:15px}
 .shead .src a{color:var(--ac);font-weight:500}
 .tags{margin:8px 0 0}
-.tg{display:inline-block;font-size:12.5px;font-weight:600;border-radius:6px;padding:2px 8px;margin:0 6px 4px 0;white-space:nowrap}
+.tg{display:inline-block;font-size:12.5px;font-weight:600;border-radius:6px;padding:2px 8px;margin:0 6px 4px 0;max-width:100%;vertical-align:top}
 .tg.ex{background:var(--red);color:#fff}.tg.sl{background:var(--vio);color:#fff}.tg.td{background:var(--blu);color:#fff}
 .tg.nv,.tg.pr,.tg.cq,.tg.old{border:1px solid currentColor;color:var(--red)}
 .snav{position:sticky;top:55px;z-index:10;display:flex;gap:4px;background:rgba(242,245,247,.94);backdrop-filter:blur(8px);padding:8px 0;margin-bottom:8px;border-bottom:1px solid var(--line)}
@@ -529,3 +529,29 @@ em.soon.ok{color:var(--ok);background:var(--oktint)}
 .fcardx .chip,.fcardx .tag{display:none}
 .sum img{max-width:100%;height:auto}
 .fcard img[src$=".svg"],.sum .fig img[src$=".svg"]{width:100%;max-width:440px;max-height:none;border:0}
+
+/* chapters split in parts (Vital Functions E1-E4 ...) */
+.chl li.haspt>a .n{color:var(--muted)}
+.chl li.pt{border-top:1px dashed var(--line)}
+.chl li.pt>a{grid-template-columns:58px 1fr auto;padding:8px 16px 8px 40px;font-size:15px}
+.chl li.pt .code{font-size:13px;opacity:.85}
+.boxes.one{grid-template-columns:1fr}
+.sp h4:empty{display:none}.sp h4:empty+p{margin-right:18px}
+/* blocks of the Vital Functions revision book */
+.sum .two{display:flex;gap:16px;align-items:flex-start;margin:6px 0}.sum .two>div{flex:1;min-width:0}
+.sum .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0}
+.sum .flow .st{background:var(--acl);border-radius:8px;padding:6px 10px;font-size:14px;line-height:1.3}
+.sum .flow .st.dk{background:var(--ac);color:#fff}
+.sum .flow .ar{color:var(--ac);font-weight:700}
+.sum .xb{border-left:4px solid var(--ac);background:var(--acl);border-radius:0 10px 10px 0;padding:8px 12px;margin:8px 0;font-size:14.5px}
+.sum .xb .xl{font-size:12px;letter-spacing:.04em;margin-right:4px;color:var(--ac)}
+.sum .xb.trap{border-color:var(--red);background:#fdecea}.sum .xb.trap .xl{color:var(--red)}
+.sum .xb.clin{border-color:var(--blu);background:#e8f0fb}.sum .xb.clin .xl{color:var(--blu)}
+.sum .xb.cwp{border-color:var(--org);background:#fdf1e4}.sum .xb.cwp .xl{color:var(--org)}
+.sum .dd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.sum .dd>div{border-radius:10px;padding:8px 12px;font-size:14.5px}
+.sum .dd .do{background:#e8f5e9}.sum .dd .dont{background:#fdecea}
+.sum .dd .xl{display:block;font-size:12px;margin-bottom:3px}
+.sum .sm{font-size:13.5px;color:var(--muted)}
+.sum .fig{margin:6px 0}.sum .fig svg{max-width:100%;height:auto}
+@media (max-width:640px){.sum .two{flex-direction:column}.sum .dd{grid-template-columns:1fr}}

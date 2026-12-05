@@ -202,8 +202,8 @@ const EFM2 = (() => {
     const base = subLink(mid, sid);
     let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
       <div class="doors" style="--sc:${s.color}">
-        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span>${(SUMS[mid + '-' + sid] || []).length ? `<em class="soon ok">${SUMS[mid + '-' + sid].length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
-          <span class="pills">${chs.map(c => `<i class="${hasSum(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
+        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
+          <span class="pills">${chs.map(c => `<i class="${chReady(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
           <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
           <a class="opt2" href="${base}/practice"><span><b>Practice questions from the course</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a></div>
@@ -222,7 +222,14 @@ const EFM2 = (() => {
   /* ---------- course summaries ---------- */
   const SUMS = window.EFM2_SUMS || {};             // chapters that have an interactive summary (sum/ready.js)
   const SUMDATA = {};
+  const SUMPARTS = window.EFM2_SUMPARTS || {};     // a site chapter split in parts: code -> [chapter, title]
   function hasSum(mid, sid, code) { return (SUMS[mid + '-' + sid] || []).includes(code); }
+  function sumCh(mid, sid, code) { const p = (SUMPARTS[mid + '-' + sid] || {})[code]; return p ? p[0] : code; }
+  // the summaries of one site chapter: the chapter itself, or its parts in their natural order
+  function chSums(mid, sid, cid) { return (SUMS[mid + '-' + sid] || []).filter(k => sumCh(mid, sid, k) === cid).sort((a, b) => a.localeCompare(b, 'en', { numeric: true })); }
+  function chReady(mid, sid, cid) { return chSums(mid, sid, cid).length > 0; }
+  // every summary unit of a sub-module, in reading order; chapters without a summary yet are kept as a placeholder
+  function sumUnits(mid, sid, chs) { const out = []; chs.forEach(c => { const l = chSums(mid, sid, c.id); if (!l.length) out.push({ id: c.id, t: c.t, ok: false }); l.forEach(k => out.push({ id: k, t: k === c.id ? c.t : SUMPARTS[mid + '-' + sid][k][1], ok: true })); }); return out; }
   function sumAdd(d) { SUMDATA[d.mod + '-' + d.sub + '-' + d.code] = d; }
   function loadSum(mid, sid, code) {
     const k = mid + '-' + sid + '-' + code;
@@ -235,12 +242,15 @@ const EFM2 = (() => {
     setNav('home');
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
     crumbs(pre.concat([['Summary', subLink(mid, s.id) + '/summary']]));
-    const chs = m.chapters.filter(c => c.sub === s.id), done = chs.filter(c => hasSum(mid, s.id, c.id)).length;
+    const chs = m.chapters.filter(c => c.sub === s.id), done = chs.filter(c => chReady(mid, s.id, c.id)).length;
     let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Course summary</h1><p>${esc(s.title)}, ${esc(s.prof)}. ${done ? `${done} of ${chs.length} chapters ready.` : 'Being written.'}</p></header><ul class="chl sumlist">`;
+    const mark = k => { const st = (S.sum || {})[mid + '-' + s.id + '-' + k] || {}; return st.r ? 'recalled ✓' : st.u ? 'understood ✓' : 'read it'; };
     for (const c of chs) {
-      const ok = hasSum(mid, s.id, c.id), st = (S.sum || {})[mid + '-' + s.id + '-' + c.id] || {};
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${ok ? (st.r ? 'recalled ✓' : st.u ? 'understood ✓' : 'read it') : 'soon'}</span>`;
-      h += ok ? `<li style="--cc:${s.color}"><a href="${subLink(mid, s.id)}/summary/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
+      const l = chSums(mid, s.id, c.id), parts = l.length && !(l.length === 1 && l[0] === c.id);
+      const ok = l.length > 0, href = k => `${subLink(mid, s.id)}/summary/${encodeURIComponent(k)}`;
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${!ok ? 'soon' : parts ? l.length + ' parts' : mark(c.id)}</span>`;
+      h += ok ? `<li style="--cc:${s.color}"${parts ? ' class="haspt"' : ''}><a href="${href(l[0])}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
+      if (parts) l.forEach(k => { h += `<li class="pt" style="--cc:${s.color}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}</span><span class="n">${mark(k)}</span></a></li>`; });
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -256,8 +266,9 @@ const EFM2 = (() => {
   }
   function renderSum(m, s, d, base) {
     const key = d.mod + '-' + d.sub + '-' + d.code;
-    const cq = m.q.filter(q => q.ch === d.code && q.cat !== 'other'), cs = qStats(cq);
-    const chs = m.chapters.filter(c => c.sub === s.id), i = chs.findIndex(c => c.id === d.code), nx = chs[i + 1];
+    const cid = d.ch || d.code;                     // the site chapter (a part like E3 belongs to chapter E)
+    const cq = m.q.filter(q => q.ch === cid && q.cat !== 'other'), cs = qStats(cq);
+    const units = sumUnits(d.mod, d.sub, m.chapters.filter(c => c.sub === s.id)), i = units.findIndex(c => c.id === d.code), nx = units[i + 1];
     S.sum = S.sum || {}; const st = S.sum[key] || {};
     const tag = t => Array.isArray(t) ? `<span class="tg ${esc(t[0])}">${t[1]}</span>` : t;
     const cards = d.cards || [], radar = d.radar || [], slides = d.slides || [];
@@ -283,15 +294,15 @@ const EFM2 = (() => {
         <div class="story">${d.story.map(([t, x], k) => `<div class="sp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
         <div class="duo"><div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>
           <div class="cya"><h3 class="lb">Can you answer?</h3><ol>${d.cya.map(q => `<li>${q}</li>`).join('')}</ol><p class="small">The answers are in the summary below.</p></div></div>
-        <div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>
+        ${(d.prof_said || []).length ? `<div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
       <section id="x" class="part"><h2 class="ph">Exam radar</h2>
         <p class="lead">What the profs' papers asked on this chapter, most asked first. The bar is the number of past questions on that point.</p>
         ${rsorted.length ? `<ol class="radar">${rsorted.map(r => `<li class="${r.n ? '' : 'nn'}"><span class="rb" style="--w:${r.n ? Math.max(8, Math.round(100 * r.n / rmax)) : 0}%"><b>${r.n ? r.n + '×' : esc(r.tag || 'new')}</b></span><div><p>${r.t}</p>${r.s ? `<span class="rs">${esc(r.s)}</span>` : ''}</div></li>`).join('')}</ol>` : '<p class="small">No hot list for this chapter.</p>'}
-        <div class="papers"><b>${cq.length ? `${cq.length} prof exam question${cq.length > 1 ? 's' : ''} on ${esc(d.code)}` : 'No prof question on this chapter in the papers we have yet'}</b>
+        <div class="papers"><b>${cq.length ? `${cq.length} prof exam question${cq.length > 1 ? 's' : ''} on ${d.ch ? 'chapter ' : ''}${esc(cid)}` : 'No prof question on this chapter in the papers we have yet'}</b>
           ${plist.length ? `<p>${plist.map(([p, n]) => `<span class="pp">${esc(p)} <i>${n}</i></span>`).join('')}</p>` : ''}
-          ${cq.length ? `<a class="mini" href="${base}/exam/${encodeURIComponent(d.code)}">Practise them</a>` : ''}</div>
+          ${cq.length ? `<a class="mini" href="${base}/exam/${encodeURIComponent(cid)}">Practise them</a>` : ''}</div>
       </section>
       <section id="s" class="part"><h2 class="ph">Summary</h2>
         <p class="goal"><b>After this summary you can</b> ${d.goal}</p>
@@ -300,7 +311,7 @@ const EFM2 = (() => {
         <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${(x.cue || []).map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
           <div class="bd"><h3>${x.title}</h3>${x.key ? `<p class="key">${x.key}</p>` : ''}<div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
         ${(d.extra || []).map(x => `<div class="extra">${x}</div>`).join('')}
-        <div class="boxes"><div class="memo"><h3 class="lb">Exam memo</h3>${d.memo}</div><div class="trap"><h3 class="lb">Trap, clinic, check</h3>${d.trap}</div></div>
+        <div class="boxes${d.trap ? '' : ' one'}"><div class="memo"><h3 class="lb">Exam memo</h3>${d.memo}</div>${d.trap ? `<div class="trap"><h3 class="lb">Trap, clinic, check</h3>${d.trap}</div>` : ''}</div>
         <div class="in3"><h3 class="lb">In 3 lines</h3><p>${d.in3}</p></div>
         <button class="pass ${st.r ? 'on' : ''}" data-pass="r">${st.r ? '✓ I can recall it' : 'I can recall it without looking'}</button>
       </section>
@@ -312,8 +323,8 @@ const EFM2 = (() => {
         <div id="nameit" class="nameit"></div>
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
-        <a class="tbig" href="${base}/exam/${encodeURIComponent(d.code)}"><b>${cq.length} prof exam questions on ${esc(d.code)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
-        ${nx ? `<a class="tnext" href="${hasSum(d.mod, d.sub, nx.id) ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next chapter: <b>${esc(nx.id)} ${esc(nx.t)}</b>${hasSum(d.mod, d.sub, nx.id) ? '' : ' (summary soon)'}</a>` : ''}
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam questions on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
+        ${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'}</a>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;
     const app = $('#app');
@@ -335,7 +346,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
     if (cards.length) deck($('#deck'), key, cards);
-    const ni = nameIt($('#nameit'), d.figs);
+    const ni = nameIt($('#nameit'), d.figs.concat(d.nfigs || []));
     if (!ni) { $('#n').hidden = true; app.querySelector('.snav a[data-j="n"]').hidden = true; }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
     if (!cards.length) { $('#c').hidden = true; app.querySelector('.snav a[data-j="c"]').hidden = true; app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1); }

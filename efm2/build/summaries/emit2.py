@@ -70,7 +70,7 @@ def plain(h): return html.unescape(re.sub(r'<[^>]+>', '', h or '')).strip()
 STOP = {'not', 'no', 'only', 'all', 'both', 'never', 'always', 'and', 'or', 'false', 'true', 'one', 'two', 'yes'}
 def cloze_units(C):
     units = []  # (context, html)
-    for t, x in C.get('story', []): units.append((plain(t), x))
+    for t, x in C.get('story', []): units.append((plain(t) or plain(C.get('title', '')), x))
     for x in C.get('prof', []): units.append(('The prof stressed', x))
     for s in C.get('secs', []):
         for li in re.findall(r'<li>(.*?)</li>', s.get('body', ''), re.S): units.append((plain(s.get('title', '')), li))
@@ -132,11 +132,15 @@ for f in sorted(glob.glob(os.path.join(dump, 'ch_*.json'))):
     url = ('https://drive.google.com/drive/folders/' + sid[7:]) if sid.startswith('folder:') else f'https://drive.google.com/file/d/{sid}/view'
     C = walk(C)
     sl = [{'img': copyimg(re.sub(r'^img/', '', s[0])), 'cap': s[2]} for s in (C.get('slides') or []) if isinstance(s, list)]
-    out = dict(mod=mod, sub=sub, code=code, title=C['title'], prof=C.get('prof_name', ''), sub_t=re.sub(r'<b[^>]*>Source:[^<]*</b>,?\s*', '', C.get('u_sub', '')),
+    out = dict(mod=mod, sub=sub, code=code)
+    if C.get('ch'): out['ch'] = C['ch']  # a part (E1) of a bigger site chapter (E)
+    out.update(title=C['title'], prof=C.get('prof_name', ''), sub_t=re.sub(r'<b[^>]*>Source:[^<]*</b>,?\s*', '', C.get('u_sub', '')),
                src=dict(file=sf, url=url), tags=C.get('tags', []), where=C['where'], figs=C['figs'], slides=sl,
                story=C['story'], chain_t=C.get('chain_t', ''), chain=C.get('chain', []), picture=C['picture'], cya=C['cya'], prof_said=C['prof'],
                goal=C['goal'], radar=radar(C), secs=C['secs'], extra=[x for x in (C.get('extra1'), C.get('extra2')) if x and plain(x)],
-               memo=C['memo'], trap=C['trap'], in3=C['in3'], cards=cards(C))
+               memo=C['memo'], trap=C['trap'], in3=C['in3'], cards=cards(C),
+               nfigs=[f'<div class="fig">{s}</div>' for x in C['secs'] for s in re.findall(r'<svg.*?</svg>', x.get('body', ''), re.S)
+                      if re.sub(r'^<svg[^>]*>', '', s) not in ''.join(C['figs'])])  # same drawing at another scale: once is enough
     path = os.path.join(site, 'sum', f'{key}.js')
     open(path, 'w').write('EFM2.sum(' + json.dumps(out, ensure_ascii=False) + ');\n')
     done.append(code)
@@ -144,10 +148,14 @@ for f in sorted(glob.glob(os.path.join(dump, 'ch_*.json'))):
 print('DONE', ' '.join(done))
 
 # list of ready chapters, read by app.js (window.EFM2_SUMS)
-ready = {}
+ready, parts = {}, {}
 for p in sorted(glob.glob(os.path.join(site, 'sum', '*.js'))):
     b = os.path.basename(p)[:-3]
     if b == 'ready': continue
     m_, s_, c_ = b.split('-', 2)
     ready.setdefault(m_ + '-' + s_, []).append(c_)
-open(os.path.join(site, 'sum', 'ready.js'), 'w').write('/* chapters that have an interactive summary (written by build/summaries/emit2.py) */\nwindow.EFM2_SUMS = ' + json.dumps(ready) + ';\n')
+    head = open(p).read(600)
+    pm = re.match(r'EFM2\.sum\(\{"mod": "[^"]*", "sub": "[^"]*", "code": "[^"]*", "ch": "([^"]*)", "title": "((?:[^"\\]|\\.)*)"', head)
+    if pm: parts.setdefault(m_ + '-' + s_, {})[c_] = [pm.group(1), json.loads('"' + pm.group(2) + '"')]
+open(os.path.join(site, 'sum', 'ready.js'), 'w').write('/* chapters that have an interactive summary (written by build/summaries/emit2.py) */\nwindow.EFM2_SUMS = ' + json.dumps(ready) + ';\n'
+    '/* parts of a site chapter: code -> [chapter, title] */\nwindow.EFM2_SUMPARTS = ' + json.dumps(parts, ensure_ascii=False) + ';\n')
