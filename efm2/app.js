@@ -516,7 +516,7 @@ const EFM2 = (() => {
     $('#gridbox').ontoggle = e => { SESS.grid = e.target.open; saveSess(); };
     const on = (sel, f) => app.querySelectorAll(sel).forEach(b => b.onclick = f);
     on('[data-check]', check); on('[data-next]', next); on('[data-prev]', prev); on('[data-finish]', finish); on('[data-submit]', () => submitExam(false));
-    on('[data-star]', () => { const r = S.q[id] = S.q[id] || {}; r.s = !r.s; save(); qView(); });
+    on('[data-star]', () => { const r = S.q[id] = S.q[id] || {}; r.s = !r.s; r.ts = Date.now(); save(); qView(); });
     if (SESS.mode === 'exam' && SESS.dur) {
       const t = () => { const left = SESS.start + SESS.dur - Date.now(); const el = $('#timer'); if (!el) return clearInterval(_tick);
         if (left <= 0) { clearInterval(_tick); submitExam(true); return; }
@@ -628,7 +628,7 @@ const EFM2 = (() => {
     $('#app').innerHTML = h;
     const b = $('#reset');
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again'; setTimeout(() => { b.dataset.c = ''; b.textContent = '↺ Reset my progress'; }, 4000); return; }
-      S = { q: {}, ex: [], pref: S.pref }; SESS = null; save(); saveSess(); stats(); };
+      S = { q: {}, ex: [], pref: S.pref }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- cloud sync (same service as the midterm site, separate code) ---------- */
@@ -678,15 +678,27 @@ const EFM2 = (() => {
   function mergeProgress(cloud) {
     if (!cloud || !cloud.S) return;
     const c = cloud.S;
-    for (const [id, r] of Object.entries(c.q || {})) { const l = S.q[id]; if (!l || (r.t || 0) > (l.t || 0)) S.q[id] = Object.assign({}, l || {}, r); else if (r.s && !l.s && !l.t) l.s = r.s; }
+    // per question, the copy changed last wins (t = last answer, ts = last star change)
+    const tm = x => Math.max(x.t || 0, x.ts || 0);
+    for (const [id, r] of Object.entries(c.q || {})) { const l = S.q[id]; if (!l || tm(r) > tm(l)) S.q[id] = r; }
     const seen = new Set(S.ex.map(e => e.t)); for (const e of c.ex || []) if (!seen.has(e.t)) S.ex.push(e);
     S.ex.sort((x, y) => x.t - y.t);
     S.pref = Object.assign({}, c.pref || {}, S.pref);
     S.sum = S.sum || {}; for (const [k, r] of Object.entries(c.sum || {})) { const l = S.sum[k]; if (!l || (r.t || 0) > (l.t || 0)) S.sum[k] = r; }
   }
-  async function pushAccount() {
-    if (!USER || !USER.uid || !window.EFM2Account) return;
-    try { await window.EFM2Account.save(USER.uid, { app: 'efm2', S: JSON.parse(JSON.stringify(S)), t: Date.now() }); } catch (e) { }
+  // ACCT = uid whose cloud progress was read successfully in this visit; nothing is written to an account before that
+  let ACCT = null;
+  async function pushAccount(replace) {
+    const uid = USER && USER.uid;
+    if (!uid || ACCT !== uid || !window.EFM2Account) return;
+    try {
+      if (!replace) {   // read, merge, then write: another device may have saved since
+        const cloud = await window.EFM2Account.load(uid);
+        if (!USER || USER.uid !== uid) return;
+        mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+      }
+      await window.EFM2Account.save(uid, { app: 'efm2', S: JSON.parse(JSON.stringify(S)), t: Date.now() });
+    } catch (e) { }
   }
   function showMe() {
     const b = $('#me'); if (!b) return;
@@ -719,14 +731,16 @@ const EFM2 = (() => {
     try { await loadScript('vendor/account.js'); } catch (e) { return loginView('Could not reach Google. Check your connection and reload.'); }
     let first = true;
     window.EFM2Account.init(CFG, async u => {
-      if (!u) { USER = null; showMe(); return loginView(); }
+      if (!u) { USER = null; ACCT = null; showMe(); return loginView(); }
       // progress on this device belongs to one account: never carry it into another one
       let owner = null; try { owner = localStorage.getItem('efm2-owner'); } catch (e) { }
       if (owner && owner !== u.uid) forgetDevice();
       try { localStorage.setItem('efm2-owner', u.uid); } catch (e) { }
-      USER = u;
-      try { mergeProgress(await window.EFM2Account.load(u.uid)); localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
-      pushAccount();
+      USER = u; ACCT = null;
+      let cloud, ok = true;
+      try { cloud = await window.EFM2Account.load(u.uid); } catch (e) { ok = false; }
+      if (USER !== u) return;   // another account signed in while this one was loading
+      if (ok) { mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = u.uid; pushAccount(true); }
       if (first || document.body.classList.contains('gate')) { first = false; enter(); }
     });
   }
