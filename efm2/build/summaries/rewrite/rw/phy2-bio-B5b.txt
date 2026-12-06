@@ -1,0 +1,117 @@
+@where B5a: ghrelin from the stomach says “eat”, leptin and insulin say “we have enough fat”. Here we add the gut's short-term “stop” signals, follow all of them into the brain's control centre, the **arcuate nucleus**, and end with the revision lecture on **obesity**.
+@story
+# The gut says “stop”
+Three short-term regulators act around a meal: ghrelin (orexigenic, hunger), and two anorexigenic (satiety) hormones, PYY and CCK (s27). [[PYY]] (peptide tyrosine-tyrosine) comes from enteroendocrine cells of the **ileum and colon**. They sense that food has arrived in the stomach ==long before chyme reaches the ileum==, and release PYY in amounts ==proportional to the calories consumed==; its primary effect is to signal satiety and terminate eating (s28). [[CCK]] (cholecystokinin), from enteroendocrine cells of the **duodenum and jejunum**, also signals “stop eating”: it stimulates the brain and the **sensory fibres of the vagus nerve**, suppressing appetite, and it stimulates the secretion of bile and pancreatic enzymes (s29). Intestinal **L cells** release PYY and **GLP-1** (glucagon-like peptide 1), another satiety hormone; DPP-4 cuts PYY into PYY₃₋₃₆, and both reach receptors (Y2R, GLP-1R) in the arcuate nucleus (s30).
+# One centre reads every signal
+The [[arcuate nucleus]] (ARC) of the hypothalamus sits next to the **median eminence**, where the blood–brain barrier is permeable (s25). It ==has receptors for all five chemical signals==: ghrelin, PYY, CCK, insulin and leptin (s32–33). It has **two neural networks**. One secretes [[NPY]] (neuropeptide Y) and [[AgRP]] (agouti-related peptide), ==two potent appetite stimulants==: ghrelin stimulates them, and insulin, PYY, CCK and leptin inhibit them. The other secretes **melanocortins**, which ==inhibit eating==: these POMC neurons make **α-MSH** (and CART); ==leptin stimulates melanocortin secretion and AgRP inhibits it== (s32).
+# The output: the paraventricular nucleus
+α-MSH acts on **melanocortin-3 and -4 receptors** (MC3/4R) in the [[paraventricular nucleus]] (PVN); AgRP blocks them (s25–26). Satiety signals (anorexigenic) thus lead, through the PVN and the sympathetic system, to ==reduced food intake and increased energy expenditure== (s25, s31). POMC (proopiomelanocortin) is a precursor cut into several hormones: ACTH, α-, β- and γ-MSH, β-endorphin and the lipotropins (s24).
+# Obesity (revision lecture)
+[[Obesity]] is a weight ==more than 20 % above the recommended norm== for one's age, sex and height; in the USA, 30 % are obese and another 35 % overweight. The [[BMI]] (body mass index) = weight (kg) / height² (m): ==20 to 25 is optimal== for most people, over 25 is overweight, above 30 is obese.
+# When leptin fails (revision lecture)
+A child with an **ob (leptin) gene mutation** makes no leptin: no satiety, always hungry. ==Recombinant leptin== treated the child, as the photos at 3½ and 8 years show (Farooqi & O'Rahilly). But most obese people have ==high leptin==: the signal does not work, because of an **abnormal leptin receptor (Ob-R)** or an **abnormal transporter for leptin** across the blood–brain barrier. Leptin and insulin also talk to each other: in healthy people ==leptin inhibits insulin== biosynthesis and secretion from β cells, while ==insulin stimulates leptin== secretion from fat.
+@chain From the meal to “stop eating”
+- food arrives → gut releases **PYY**, **CCK**, GLP-1
+- with **leptin** + **insulin** they reach the **arcuate nucleus**
+- NPY/AgRP **inhibited** · POMC releases **α-MSH**
+- **MC3/4R** (PVN) → ↓ intake, ↑ expenditure
+@picture The arcuate nucleus is a **two-pedal car**. NPY/AgRP is the **accelerator** (eat!), pressed by ghrelin. POMC/α-MSH is the **brake** (stop!), pressed by leptin. AgRP also lifts the foot off the brake. Every satiety hormone takes the foot off the accelerator.
+@cya
+- Where are PYY and CCK made, and what does each do? What is PYY proportional to?
+- Why can the arcuate nucleus read blood hormones?
+- Name the two networks of the arcuate nucleus and what stimulates or inhibits each.
+- On which receptors, in which nucleus, does α-MSH act?
+- Define obesity. Give the BMI formula and its thresholds.
+- Why does leptin cure leptin deficiency but not common obesity?
+- How do leptin and insulin affect each other in healthy people?
+@prof
+- **Neuropeptide Y** (brain, hunger) ≠ **peptide YY** (gut, satiety).
+- Ghrelin → NPY/AgRP; leptin → POMC/α-MSH.
+- Obese = **high leptin**, resistant.
+@goal place <b>PYY</b> and <b>CCK</b>, draw the <b>arcuate nucleus</b>: <b>NPY/AgRP = hunger</b> vs <b>POMC → α-MSH = satiety</b> → PVN, give the <b>BMI</b> thresholds, and explain <b>leptin resistance</b>.
+@sec PYY, CCK and GLP-1: the short-term brakes (slides 27–30)
+key: The gut releases satiety hormones as soon as food arrives; ghrelin is the only short-term hunger signal.
+cue: PYY source? | PYY ∝? | CCK source? | CCK targets? | CCK other effects? | GLP-1 source? | PYY₃₋₃₆?
+tags: []
+| | PYY | CCK | GLP-1 |
+| source | enteroendocrine (L) cells, **ileum + colon** | enteroendocrine cells, **duodenum + jejunum** | L cells |
+| effect | **satiety**, terminates eating | **stop eating** · brain + vagal sensory fibres | satiety |
+| also | released long before chyme reaches the ileum · **∝ calories** | ↑ **bile** + **pancreatic enzymes** | receptor GLP-1R in the ARC |
+- [fc Short-term trio] **ghrelin** = orexigenic (hunger) · **PYY**, **CCK** = anorexigenic (satiety) (s27)
+- [fc PYY₃₋₃₆] PYY → PYY₃₋₃₆ by **DPP-4** → Y2R in the arcuate nucleus (s30)
+@sec The arcuate nucleus: accelerator and brake (slides 22–26, 31–33)
+key: NPY/AgRP neurons drive hunger, POMC neurons (α-MSH) drive satiety; both report to the PVN.
+cue: Why can blood hormones reach it? | Receptors for how many signals? | Network 1: products, stimulated by, inhibited by? | Network 2: product, stimulated by, inhibited by? | Target nucleus and receptors? | Final effect?
+tags: []
+| Network (slide 32) | NPY / AgRP neurons | POMC neurons (melanocortins) |
+| product | **NPY** + **AgRP** | **α-MSH** (+ CART) |
+| effect | potent **appetite stimulants** | **inhibit eating** |
+| stimulated by | **ghrelin** | **leptin** |
+| inhibited by | **insulin, PYY, CCK, leptin** | **AgRP** |
+- [fc Location] arcuate nucleus, next to the **median eminence**: blood–brain barrier **permeable** (s25)
+- [fc Receptors] ghrelin → **GHS-R** · leptin → **Ob-R** (s22)
+- [fc Output] α-MSH → **MC3/MC4 receptors** in the **paraventricular nucleus** → ↓ food intake + ↑ energy expenditure (**sympathetic** system) (s25)
+box mn MNEMONIC:
+  > **“NAG for food, POMC says STOP”**: **N**PY + **AG**RP = hunger; POMC → α-MSH = stop.
+@sec POMC derivatives (slide 24)
+key: One precursor, many hormones: α-MSH for appetite, ACTH for the adrenal, β-endorphin for pain.
+cue: Three first products? | What comes from ACTH? | From β-lipotropin? | From γ-lipotropin?
+tags: []
+flow: POMC > γ-MSH · ACTH · β-lipotropin
+flow: ACTH > !α-MSH · CLIP
+flow: β-lipotropin > γ-lipotropin · β-endorphin
+flow: γ-lipotropin > β-MSH
+@sec Obesity and BMI (revision lecture)
+key: Obese = > 20 % above the norm, or BMI above 30.
+cue: Definition? | US figures? | BMI formula? | Optimal? | Overweight? | Obese?
+tags: []
+| BMI (kg/m²) | Category |
+| 20–25 | **optimal** |
+| > 25 | **overweight** |
+| > 30 | **obese** |
+- [fc Formula] **BMI = weight (kg) / height² (height in m)**
+- [fc Obesity] weight **> 20 %** above the norm for age, sex and height · USA: **30 %** obese + **35 %** overweight
+@sec Leptin deficiency, leptin resistance, insulin (revision lecture)
+key: Rare obesity lacks leptin and responds to it; common obesity has high leptin that does not work.
+cue: ob gene mutation: leptin level, treatment? | Common obesity: leptin level? | Two causes of resistance? | Leptin → insulin? | Insulin → leptin?
+tags: []
+| | Leptin | Cause | Recombinant leptin |
+| **ob (leptin) gene mutation** | **absent** | no leptin → no satiety → always hungry | **works** (child, 3½ → 8 years) |
+| **common obesity** | **high** | abnormal **Ob-R** or abnormal **leptin transporter** (BBB) | — |
+- [fc Healthy] **leptin ⊣ insulin** (biosynthesis and secretion by β cells) · **insulin → leptin** secretion by adipose tissue
+- [bs BEYOND THE SLIDES] with leptin resistance this brake on insulin is lost; high insulin and high leptin go together with type 2 diabetes.
+@memo
+- PYY: ileum + colon, **∝ calories**. CCK: duodenum + jejunum, vagus, bile + pancreatic enzymes.
+- ARC: receptors for all 5 signals; BBB leaky (median eminence).
+- **NPY/AgRP** = hunger: ↑ ghrelin; ↓ insulin, PYY, CCK, leptin.
+- **POMC → α-MSH** = satiety: ↑ leptin; ↓ AgRP → **MC3/4R in the PVN**.
+- Obesity > 20 % above norm · BMI = kg/m² · **> 30** obese. ✗NOT kg/m.
+- Common obesity = **high** leptin, resistance. ✗NOT low leptin.
+@trap
+- {tp TRAP} **Neuropeptide Y** (brain, hunger) is not **peptide YY** (gut, satiety).
+- {tp TRAP} NPY/AgRP and POMC neurons are in the **arcuate** nucleus; the MC3/MC4 receptors are in the **paraventricular** nucleus.
+- {tp TRAP} AgRP is a hunger peptide that works by **blocking** the melanocortin brake.
+@in3 PYY (ileum, colon, ∝ calories), CCK (duodenum, jejunum) and GLP-1 tell the brain to stop eating. All five signals reach the arcuate nucleus through the leaky blood–brain barrier of the median eminence: NPY/AgRP neurons drive hunger (stimulated by ghrelin, inhibited by insulin, PYY, CCK and leptin), POMC neurons release α-MSH that acts on MC3/4 receptors in the PVN to cut intake and raise expenditure. Obesity is > 20 % above the norm or BMI > 30; most obese people have high leptin with resistance (Ob-R or BBB transport), and normally leptin brakes insulin while insulin boosts leptin.
+@cards
+# Gut signals
+- PYY is secreted by cells of the ileum and {{colon}}.
+- PYY is released in amounts proportional to {{calories}} consumed.
+- CCK is secreted in the duodenum and {{jejunum}}.
+- CCK stimulates the sensory fibres of the {{vagus}} nerve.
+- CCK also stimulates bile and {{pancreatic enzyme}} secretion.
+- Intestinal L cells secrete PYY and {{GLP-1}}.
+# Arcuate nucleus
+- The arcuate nucleus has receptors for all {{five}} signals.
+- NPY and {{AgRP}} are potent appetite stimulants.
+- Ghrelin {{stimulates}} NPY/AgRP neurons.
+- Leptin stimulates the secretion of {{melanocortins}} (α-MSH).
+- AgRP {{inhibits}} melanocortin secretion.
+- α-MSH acts on MC3/MC4 receptors in the {{paraventricular}} nucleus.
+- POMC stands for {{proopiomelanocortin}}.
+# Obesity
+- Obesity = weight more than {{20}} % above the norm.
+- BMI = weight / height{{²}}.
+- A BMI above {{30}} means obese.
+- Most obese people have {{high}} leptin levels.
+- In healthy people, leptin {{inhibits}} insulin secretion.
+- Insulin {{stimulates}} leptin secretion from fat.
