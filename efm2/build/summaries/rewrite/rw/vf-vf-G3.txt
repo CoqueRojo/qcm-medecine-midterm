@@ -1,0 +1,90 @@
+@where G2 showed how the kidney keeps its GFR steady. We filter 180 litres a day and pass about 1.5: this chapter is where the rest comes back, segment by segment, and which hormone controls each one. G4 then starts acute kidney injury.
+@story
+# Recovery after the filter
+About ==20 % of the plasma== reaching the glomerulus is filtered, giving a GFR of ==180 L/day== (s16). Everything after that is recovery.
+# Sodium in four steps
+Sodium comes back ==65 % in the proximal tubule== (Na⁺/H⁺ antiporter), **25 % in the loop of Henle** (Na⁺/K⁺/2Cl⁻ symporter), **5 % in the distal tubule** (Na⁺/Cl⁻ symporter, against the electrochemical gradient) and **3 % in the collecting duct**. The proximal tubule also takes back ==90 % of the bicarbonate== (s16).
+# Each step has its drug and its hormone
+The proximal tubule (NHE3, Na⁺-dependent cotransporters for glucose, amino acids, phosphate) is **stimulated by angiotensin II and noradrenaline** and **inhibited by ANP and low-dose dopamine**; SGLT2 inhibitors act there (s17). The loop's NKCC2 is **furosemide-sensitive**, stimulated by ADH and inhibited by prostaglandins; the distal Na⁺/Cl⁻ cotransporter is **thiazide-sensitive**; the collecting duct's **ENaC** channel is ==stimulated by aldosterone== and suppressed by amiloride and ANP (s18).
+# Water in two ways
+Reabsorption cuts urine to about **1 %** of the filtered volume. First, **passively** in the proximal tubule, loop and distal tubule, following the isoosmolar cortex and hyperosmolar medulla. Second, ==ADH-dependent== in the **collecting duct**, which sets the final urine concentration (s21). In all, **99 %** of filtered water is reabsorbed: **1–1.5 L** of urine a day (s16).
+# Two hormones, two jobs
+==Aldosterone handles sodium==, so ECF volume and long-term blood pressure; ==ADH handles water==, so the concentration of the urine and body fluids. Telling them apart is an objective of the lecture (s3).
+# The mirror responses
+**Volume contraction**: sympathetic ↑, renin–angiotensin II–aldosterone ↑, ADH ↑, ANP ↓, GFR ↓ → Na⁺ and water excretion **falls**. **Volume expansion**: the opposite, ANP ↑ and aldosterone ↓ → Na⁺ and water **leave** (s22, s23; see G2).
+@chain A glass of water vs a salty meal
+- **water** only → plasma dilutes → **ADH ↓** → dilute urine; sodium unchanged
+- **salt** → ECF volume ↑ → **aldosterone ↓**, ANP ↑
+- less Na⁺ taken back at ENaC and in the proximal tubule
+- Na⁺ and water excreted
+- **ADH = water, aldosterone = sodium**
+@picture A **conveyor belt** with four sorting stations: the first takes two thirds of the sodium, the last takes almost nothing, but the hormones control the last ones, so they decide the final result.
+@cya
+- What fraction of plasma is filtered? How much a day?
+- Give the share of Na⁺ reabsorbed in each segment and the transporter there.
+- Which drug acts on each segment? What stimulates and what inhibits the proximal tubule?
+- Give the two mechanisms of water reabsorption. How much water is reabsorbed, how much urine is left?
+- Which hormone controls sodium, and which controls water?
+@goal give the four sodium percentages with the transporter, drug and hormone of each segment, explain the two mechanisms of water reabsorption, and separate aldosterone (sodium) from ADH (water).
+@sec Segmental sodium reabsorption
+key: 65 % proximal, 25 % loop, 5 % distal, 3 % collecting: the last step is small but hormone-controlled.
+cue: Share of Na⁺ in each segment? | Transporter? | Drug? | What stimulates or inhibits it?
+tags: []
+| Segment (slides 16–18) | Na⁺ | Transporter | Drug / regulation |
+| **proximal tubule** | **65 %** (+ **90 % of HCO₃⁻**) | Na⁺/H⁺ antiporter (**NHE3**); Na⁺-dependent cotransporters (glucose, amino acids, phosphate) | ↑ by **angiotensin II**, noradrenaline · ↓ by **ANP**, low-dose dopamine · **SGLT2 inhibitors** |
+| **loop of Henle** (thick ascending limb) | **25 %** | **Na⁺/K⁺/2Cl⁻** symporter (NKCC2) | **furosemide**-sensitive · ↑ by ADH · ↓ by prostaglandins |
+| **distal tubule** | **5 %** | **Na⁺/Cl⁻** symporter (against the gradient) | **thiazide**-sensitive |
+| **collecting duct** | **3 %** | Na⁺ channel (**ENaC**) | ↑ by **aldosterone** · suppressed by **amiloride** and ANP |
+@sec Water reabsorption
+key: Water follows salt passively in most segments, then ADH decides the final concentration in the collecting duct.
+cue: The 2 mechanisms? | Where does ADH act? | % reabsorbed? | Daily urine?
+tags: []
+| Mechanism (slide 21) | Where | Driven by |
+| **passive** | proximal tubule, loop of Henle, distal tubule | isoosmolar cortex, **hyperosmolar medulla** |
+| **ADH-dependent** | mainly the **collecting duct** | **ADH** (aquaporins; effect inhibited by prostaglandins); sets the **final urine concentration** |
+- [fc Numbers] ≈ **20 %** of plasma filtered → **180 L/day**; **99 %** of filtered water reabsorbed → **1–1.5 L** of urine a day (≈ **1 %** of filtrate) (s16, s21)
+- [fc Urine] urine osmolarity ranges **50–1200 mOsm/L**: ADH ↓ → more, dilute urine; ADH ↑ → less, concentrated urine (s21)
+box rem REMEMBER:
+  > **Aldosterone = sodium** (ECF volume, long-term blood pressure). **ADH = water** (concentration). Telling them apart is an objective of the lecture (s3).
+@sec Volume contraction and expansion
+key: The same hormones run in opposite directions.
+cue: Volume down: what rises, what falls? | Volume up?
+tags: []
+| | Volume contraction (slide 22) | Volume expansion (slide 23) |
+| **hormones up** | renin, angiotensin II, **aldosterone**, **ADH**; sympathetic | **ANP** (and urodilatin) |
+| **hormones down** | ANP | renin, angiotensin II, aldosterone, ADH; sympathetic |
+| **GFR** | ↓ | ↑ |
+| **excretion** | **↓ Na⁺ and water** | **↑ Na⁺ and water** |
+note: The RAAS itself is drawn in G2.
+@memo
+- Na⁺ reabsorbed: **65 %** proximal · **25 %** loop · **5 %** distal · **3 %** collecting. ✗NOT most in the collecting duct.
+- **90 %** of bicarbonate is reabsorbed in the proximal tubule.
+- Furosemide → **loop** (NKCC2); thiazides → **distal** tubule. ✗NOT thiazides on the loop.
+- ENaC (collecting duct) is stimulated by **aldosterone**; amiloride and ANP suppress it.
+- **99 %** of water reabsorbed → **1–1.5 L** urine/day.
+- **Aldosterone = sodium**, **ADH = water**. ✗NOT ADH controls sodium.
+@trap
+- {tp TRAP} The collecting duct takes back only 3 % of the sodium, yet it is where aldosterone acts and where the final urine is set.
+- {tp TRAP} Prostaglandins **inhibit** NKCC2 and the ADH effect: they favour salt and water loss.
+@in3 About 20 % of plasma is filtered (180 L/day); sodium is reabsorbed 65 % in the proximal tubule (NHE3, with 90 % of bicarbonate; stimulated by angiotensin II, inhibited by ANP), 25 % in the loop (NKCC2, furosemide), 5 % in the distal tubule (Na⁺/Cl⁻, thiazides) and 3 % in the collecting duct (ENaC, stimulated by aldosterone, blocked by amiloride and ANP). Water is reabsorbed passively along the tubule and under ADH in the collecting duct, which sets the final concentration: 99 % is taken back, leaving 1–1.5 L of urine. Aldosterone controls sodium and ECF volume, ADH controls water; volume contraction lowers Na⁺ and water excretion, expansion raises it.
+@cards
+# Filtration
+- About {{20}} % of the plasma reaching the glomerulus is filtered.
+- About {{99}} % of the filtered water is reabsorbed.
+- Daily urine volume is about {{1–1.5}} L.
+# Sodium
+- The proximal tubule reabsorbs about {{65}} % of the filtered sodium.
+- The proximal tubule reabsorbs {{90}} % of the bicarbonate.
+- The loop of Henle reabsorbs about {{25}} % of the sodium.
+- The distal tubule reabsorbs about {{5}} % of the sodium.
+- The collecting duct reabsorbs about {{3}} % of the sodium.
+- The Na⁺/K⁺/2Cl⁻ symporter of the loop is blocked by {{furosemide}}.
+- The Na⁺/Cl⁻ symporter of the distal tubule is blocked by {{thiazides}}.
+- ENaC in the collecting duct is stimulated by {{aldosterone}}.
+- ENaC is suppressed by amiloride and {{ANP}}.
+- Proximal sodium reabsorption is stimulated by angiotensin {{II}}.
+# Water
+- The first mechanism of water reabsorption is {{passive}}.
+- ADH-dependent water reabsorption occurs mainly in the {{collecting}} duct.
+- ADH sets the final urine {{concentration}}.
+- Aldosterone controls sodium; {{ADH}} controls water.

@@ -1,0 +1,134 @@
+@figs none
+@where The last chapter of the renal part. G4 told you what AKI is and where it comes from. Here: what it does to the rest of the body, what you find on the patient, what you do in the first hours, and what goes wrong if you are late. Six questions of the 2023 papers come from these slides.
+@story
+# AKI is a whole-body disease
+AKI is ==a summation of systems activated one after the other== (s38): inflammation, cell-death pathways, tubular obstruction, backleak of filtrate, altered glomerular haemodynamics and, at the end, **loss of GFR**. It does not stay in the kidney. Haemodynamic, humoral and immunologic changes damage ==distant organs==: the **lung, heart, brain, liver, intestine** and the **immune system** (s39). That is why morbidity and mortality are high, and the systemic response can in turn worsen the kidney injury (s38).
+# Each organ has its own lesion
+Learn the map of slide 39 organ by organ. **Brain**: uraemic encephalopathy (dementia and stroke in the long term). **Heart**: congestive heart failure, arrhythmia, ischaemic heart disease. **Lung**: acute lung injury, pulmonary oedema. **Liver**: altered hepatic metabolism and synthesis. **Intestine**: altered gut microbiota, accumulation of uraemic toxins. **Immune system**: systemic inflammation. The drivers sit in the kidney: uraemic toxins, acid–base and electrolyte imbalance, inflammation, oxidative stress, neuro-hormonal dysfunction.
+# The patient: silent first
+The presentation depends on the cause, the severity and the associated diseases. ==Early, the patient is often asymptomatic== (s41). Later: vomiting and diarrhoea, extreme thirst and muscle cramps (dehydration), oedematous legs, ankles and feet, **flank or abdominal pain** (think obstruction), and less frequent urination or a weaker stream.
+# The history finds the cause
+Slide 42 gives four clues: **nephrotoxic drugs, chemotherapy, ionic contrast media, illicit drugs**; **acute trauma and blood loss**; infection and other systemic illness; and in hospital, blood loss, sepsis and periods of **hypotension** or haemodynamic instability.
+# The examination: dry or wet?
+First decide the volume (s43). **Dry** (hypovolaemia): tachycardia, orthostatic or supine hypotension, dry mucous membranes, reduced skin turgor, cool extremities, sunken eyes. **Wet** (hypervolaemia): ==oedema and weight gain==, reduced urine output, oliguria or anuria (some patients stay non-oliguric). Then look for the rest (s44): confusion, fever, [[uraemic encephalopathy]] (asterixis, stupor, papilloedema, coma), [[livedo reticularis]] or a blue toe (atheroembolism), a rash (allergy), anasarca.
+# Treatment: there is no AKI pill
+==No drug directly treats AKI== (s46). You recognise and correct reversible causes fast, avoid further injury, keep electrolytes and volume normal, and give nutrition and glycaemic control to everyone. Then treat the cause (s48): **fluids** for prerenal, a **Foley catheter, stent or nephrostomy** for postrenal, **immunosuppression** (glomerulonephritis, vasculitis) or **stopping the drug** (interstitial nephritis) for intrinsic. Diuretics only for **hypervolaemia** (s47).
+# When the kidney must be replaced
+Dialysis (renal replacement therapy) has four indications (s49): ==refractory fluid overload, uraemic pericarditis, severe electrolyte abnormalities, acid–base disturbances==. Oliguria alone is not one of them.
+@chain How a late AKI kills
+- GFR falls → water, K⁺, H⁺ and uraemic toxins stay in
+- water → **pulmonary oedema**
+- K⁺ ↑ → **arrhythmia**, cardiac arrest
+- H⁺ → **metabolic acidosis**
+- toxins → encephalopathy, seizures, coma, bleeding, **pericarditis**
+- each of these, if refractory, is a reason for **dialysis**
+@picture A flooded house. First find the leak (the cause), then stop more water coming in (nephrotoxins, hypotension), then pump (dialysis) if the water rises too high. There is no paint that dries the walls on its own.
+@cya
+- Name the six distant targets of AKI and one lesion for each.
+- Which signs say "dry", which say "wet"?
+- Give four historical factors that suggest AKI.
+- When are diuretics allowed, and with what urine target?
+- Give the four indications for dialysis. Is oliguria one?
+- Give the immediate electrolyte complications.
+@goal describe the <b>systemic response</b> organ by organ, separate hypovolaemia from hypervolaemia, run the management by cause, give the <b>four indications for dialysis</b>, and list the complications and how to prevent AKI.
+@sec Systemic response (slides 38–40)
+key: AKI damages the lung, heart, brain, liver, gut and immune system: it is a systemic disease with high mortality.
+cue: Which organs? | Which lesion in each? | What drives it?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q9 · MT OCT 2023 Q9"]]
+| Organ (slide 39) | Lesion | Slide 40 adds |
+| **brain** | **uraemic encephalopathy**; dementia and stroke (long term) | ↑ blood–brain barrier permeability, ↑ cytokines |
+| **heart** | **congestive heart failure**, **arrhythmia**, ischaemic heart disease | volume overload, ↑ preload, myocardial depression, myocyte apoptosis |
+| **lung** | **acute lung injury**, **pulmonary oedema** | volume overload, ↑ vascular permeability, neutrophil sequestration |
+| **liver** | altered hepatic metabolism and synthesis | vascular congestion, leukocyte influx, ↑ transaminases, cholestasis |
+| **intestine** | altered gut microbiota, uraemic toxin accumulation | nausea, vomiting, malnutrition |
+| **immune system** | systemic inflammation | bone marrow: immune dysfunction, anaemia, thrombocytopenia |
+- [fc Drivers] uraemic toxins · acid–base imbalance · electrolyte imbalance · inflammation · oxidative stress · neuro-hormonal dysfunction (s39)
+- [fc Inside the kidney] inflammation, cell-death pathways, tubular obstruction, backleak, altered glomerular haemodynamics → loss of GFR (s38)
+@sec History and examination (slides 41–44)
+key: Early AKI is silent; the history finds the cause and the examination asks "dry or wet?".
+cue: Symptoms? | 4 historical factors? | Dry signs? | Wet signs? | Other signs?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q10 · MT OCT 2023 Q10–11"]]
+- **Symptoms (s41):** often **none early**. Later: vomiting, diarrhoea · extreme thirst, muscle cramps · oedematous legs, ankles, feet · flank or abdominal pain (obstruction) · less frequent urination, weaker stream.
+- **Historical factors (s42):** nephrotoxic drugs, **chemotherapy**, ionic radiocontrast, illicit drugs · **acute trauma** and **blood loss** · infection, systemic illness · in hospital: blood loss, sepsis, hypotension.
+| Hypovolaemia: dry (slide 43) | Hypervolaemia: wet (slide 43) |
+| **tachycardia** | **oedema and weight gain** |
+| orthostatic or supine hypotension | **reduced urine output** |
+| dry mucous membranes, ↓ skin turgor | oliguria or anuria (some patients non-oliguric) |
+| cool extremities, sunken eyes | (anasarca, slide 44) |
+- **Other signs (s44):** **confusion** · fever · uraemic encephalopathy (asterixis, stupor, papilloedema, coma) · livedo reticularis or blue toe (atheroembolism) · rash (allergic) · **anasarca**.
+box cwp CHECK WITH PROF:
+  > Midterm Oct 2023 Q10 offers **diabetes** as a historical factor. Slide 42 does not list it; slide 51 makes diabetes a risk factor for **progression to CKD**. Ask the prof whether it counts.
+@sec Management (slides 45–48)
+key: No drug treats AKI: correct the cause, protect the kidney, keep volume and electrolytes; diuretics only for overload.
+cue: 3 goals? | Cornerstones? | Diuretics: when, which target? | Treatment by cause?
+tags: []
+- **Goals (s45):** treat the cause and the immediate complications · prevent further injury and progression to **CKD** · keep volume status and haemodynamics.
+- **Cornerstones (s46):** recognise and correct reversible causes **fast** · avoid further renal injury · keep electrolytes and fluid volume normal · nutrition and glycaemic control for all · ==no drug therapy directly treats AKI==.
+- **Diuretics (s47):** only for **short-term hypervolaemia** (as in heart failure). Target urine output **0.5–1 mL/kg/h**, dose titrated to volume and haemodynamics. !!Never to treat AKI without fluid overload!!: worse outcomes.
+| Cause (slide 48) | Treatment |
+| **prerenal** (azotaemia) | restore effective arterial volume: **fluid resuscitation** |
+| **postrenal** | **Foley catheter**, nephrostomy tubes or **stent** to relieve the obstruction |
+| **intrinsic**: glomerulonephritis, vasculitis | **immunosuppression**, with the nephrologist |
+| **intrinsic**: acute interstitial nephritis | **stop the causative drug** |
+@sec Dialysis, complications, prevention (slides 49–54)
+key: Four reasons to dialyse; the killers are pulmonary oedema, hyperkalaemia and acidosis; prevention is avoiding nephrotoxins and hypotension.
+cue: 4 RRT indications? | Immediate complications? | Long term? | Prognosis? | Prevention?
+tags: [["ex", "◎ EXAM-TESTED · MT OCT 2023 Q12"]]
+- **Renal replacement therapy (s49):** **refractory fluid overload** · **uraemic pericarditis** · **severe electrolyte abnormalities** · **acid–base disturbances**. ✗ not oliguria alone.
+| Immediate (slide 50) | Later (slides 51–52) |
+| **pulmonary oedema** | progression to **CKD** and renal failure needing maintenance dialysis (diabetes, vascular disease = highest risk) |
+| **hyperkalaemia**, **hypocalcaemia**, **hyperphosphataemia** | cardiovascular: heart failure, myocardial infarction, stroke, arrhythmia, cardiac arrest, pericarditis, endocarditis |
+| **metabolic acidosis** | the more severe the AKI, the higher the risk of CVD, CKD, end-stage renal disease and death |
+| uraemic: seizure, coma, spontaneous bleeding, encephalopathy, neuropathy | urine **< 400 mL/day** = worse prognosis |
+- **Prevention (s53–54):** avoid or limit in high-risk patients **radiocontrast**, **aminoglycosides** and other nephrotoxic antibiotics, chemotherapy, **NSAIDs**, **amphotericin B** · in critically ill patients: keep renal perfusion by intravascular **volume expansion**, monitor kidney function and urine output often, manage haemodynamics carefully.
+box mn MNEMONIC:
+  > Dialysis = **"Fluid, Pericardium, Salts, Acid"**: too much water, a rubbing heart, crazy K⁺, too much H⁺.
+@sec Take-home (slide 55)
+key: Three sentences close the course.
+cue: Define AKI. | 3 categories? | What is management based on?
+tags: []
+- AKI is a **heterogeneous syndrome** defined by a **rapid decline in GFR**.
+- Three categories, **prerenal, intrinsic, postrenal (obstructive)**, frame the mechanisms (see G4).
+- Management rests on **prevention**: identify high-risk patients, conditions and procedures, and reduce the incidence and impact of AKI.
+@memo
+- Distant organs: **lung, heart, brain, liver, intestine, immune system**. ✗NOT obstructive lung disease (JAN Q9), ✗NOT cerebral haematoma (MT Q9).
+- JAN Q9 key: congestive heart failure, uraemic encephalopathy, arrhythmia.
+- JAN Q10 key ticks **all five**: oedema and weight gain, reduced urine output, confusion, anasarca, tachycardia.
+- Signs: weight **gain**. ✗NOT weight loss (MT Q11).
+- History: chemotherapy, trauma, blood loss, nephrotoxic drugs, contrast, sepsis, hypotension.
+- **No drug treats AKI.** Diuretics only for overload, target **0.5–1 mL/kg/h**.
+- Dialysis: refractory overload · uraemic pericarditis · severe electrolytes · acid–base. ✗NOT oliguria alone (MT Q12).
+- Immediate: pulmonary oedema, **K⁺ ↑, Ca²⁺ ↓, PO₄³⁻ ↑**, acidosis, uraemic signs. Urine < **400 mL/day** = worse prognosis.
+@trap
+- {tp TRAP} Tachycardia is a **dry** sign but the January 2023 key still counts it as a sign of AKI: every sign in slides 43–44 is a sign of AKI.
+- {tp TRAP} Calcium goes **down** while potassium and phosphate go **up**.
+- {tp TRAP} Pericarditis appears twice: uraemic pericarditis is a **dialysis indication** (s49) and pericarditis is a later cardiovascular complication (s51).
+- {cw CHECK WITH PROF} Diabetes as a "historical factor" (MT Oct 2023 Q10): not on slide 42.
+@in3 AKI is a systemic disease: through uraemic toxins, acid–base and electrolyte imbalance, inflammation and neuro-hormonal changes it damages the brain (encephalopathy), heart (failure, arrhythmia), lung (lung injury, oedema), liver, gut and immune system. Early it is silent; the history looks for nephrotoxins, trauma, blood loss, sepsis or hypotension, and the examination asks dry (tachycardia, hypotension, dry mucosa) or wet (oedema, weight gain, low urine), plus confusion, uraemic signs and anasarca. No drug treats AKI: correct the cause (fluids, relieve obstruction, immunosuppression or stop the drug), protect the kidney, keep volume and electrolytes; diuretics only for overload (0.5–1 mL/kg/h). Dialysis for refractory overload, uraemic pericarditis, severe electrolyte or acid–base disorders. Complications: pulmonary oedema, K⁺ ↑, Ca²⁺ ↓, PO₄ ↑, acidosis, CKD and cardiovascular disease; prevent by avoiding nephrotoxins and keeping perfusion.
+@cards
+# Systemic response
+- AKI is a systemic process with high morbidity and {{mortality}}.
+- In the brain, AKI causes uraemic {{encephalopathy}}.
+- In the lung, AKI causes acute lung injury and pulmonary {{oedema}}.
+- In the heart, AKI causes congestive heart failure and {{arrhythmia}}.
+- In the immune system, AKI causes systemic {{inflammation}}.
+# Patient
+- In early stages, AKI is often {{asymptomatic}}.
+- Flank or abdominal pain suggests an {{obstruction}}.
+- Oedema with weight {{gain}} is a sign of hypervolaemia.
+- Tachycardia, hypotension and dry mucous membranes are signs of {{hypovolaemia}}.
+- Livedo reticularis or a blue toe suggests {{atheroembolism}}.
+- Asterixis, stupor, papilloedema and coma are signs of uraemic {{encephalopathy}}.
+# Management
+- {{No}} drug therapy directly treats AKI.
+- Diuretics are indicated only for short-term {{hypervolaemia}}.
+- The urine output target with diuretics is {{0.5–1}} mL/kg/h.
+- Prerenal AKI is treated with {{fluid}} resuscitation.
+- Postrenal AKI is relieved by a Foley catheter, a stent or {{nephrostomy}} tubes.
+- Acute interstitial nephritis is treated by stopping the causative {{drug}}.
+# Dialysis and complications
+- Dialysis is indicated for refractory fluid overload, uraemic {{pericarditis}}, severe electrolyte abnormalities and acid–base disturbances.
+- Oliguria alone {{is not}} an indication for dialysis.
+- AKI causes hyperkalaemia, hyperphosphataemia and {{hypocalcaemia}}.
+- A urine output below {{400}} mL per day means a worse prognosis.
+- Patients with diabetes or {{vascular}} disease are at highest risk of progression to CKD.
