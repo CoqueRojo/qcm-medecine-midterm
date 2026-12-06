@@ -36,7 +36,8 @@ class Body:
         while i < len(lines):
             ind, t = lines[i]
             if t.startswith('fig:'):
-                aside += [self.fig(x.strip()) for x in t[4:].split(',') if x.strip()]; i += 1
+                # Section figures sit in the narrow side column: drop a fixed inline max-width so the svg scales to the column.
+                aside += [re.sub(r';max-width:[\d.]+px', '', self.fig(x.strip())) for x in t[4:].split(',') if x.strip()]; i += 1
             elif t.startswith('figrow:'):
                 out.append('<div class="two">' + ''.join(f'<div>{self.fig(x.strip())}</div>' for x in t[7:].split(',') if x.strip()) + '</div>'); i += 1
             elif t.startswith('- '):
