@@ -1,0 +1,170 @@
+@figs F0
+@where C2 and C3 were the pump; C4 is the **fuel line**. When a coronary artery cannot bring enough oxygen to the heart muscle, the muscle cries out with chest pain. It is one of the chest pains to exclude first (respiratory lecture R1b). No past exam question yet, but the three types and their ECG are classic MCQ material.
+@story
+# Strangling of the chest
+[[Angina pectoris]] (Latin: "strangling of the chest") = **chest pain from reduced blood flow to the heart**, i.e. [[myocardial ischaemia]]. It is a squeezing pain or heaviness in the chest, neck, jaw, arms, shoulders and back; in the elderly, in the stomach area after meals; in women, a burning sensation or tenderness (s2–4).
+# Angina is not a heart attack
+Angina = !!transient ischaemia, no infarction!!: the injury to the cardiomyocytes is **reversible**. A heart attack ([[myocardial infarction]]) = **permanent damage**: the muscle dies (s5, s22).
+# Why the inside suffers first
+The coronary arteries run on the outer surface ([[epicardium]]). When flow falls, the deepest layer, the [[subendocardium]], gets the least oxygen: ischaemia starts there. It releases **adenosine** and **bradykinin** → pain, plus shortness of breath and sweating (s9–11).
+# Why adenosine
+Hypoxia slows mitochondrial oxidative phosphorylation, but the cell keeps using ATP. ADP and AMP pile up (adenylate kinase: 2 ADP ⇌ ATP + AMP) and AMP is degraded to [[adenosine]], the pain messenger. Anaerobic glycolysis helps, but makes much less ATP (s12).
+# Three types
+[[Stable angina]] (most common): a plaque with **> 70 % stenosis**, pain on effort, gone with rest. [[Unstable angina]]: a **clot** on the plaque, pain even at rest: a !!medical emergency!! that often precedes a heart attack. [[Vasospastic angina]] (Prinzmetal): a **spasm**, at rest, often at night (s6–21).
+# ECG and treatment
+Stable and unstable: !!ST depression!! (subendocardial ischaemia). Prinzmetal: !!ST elevation!! (transmural ischaemia). All three: **nitroglycerin** (a vasodilator), plus lifestyle changes, other drugs and, if needed, angioplasty or bypass (s15, s20–28).
+@chain Angina, step by step
+- coronary narrowed: **plaque**, **clot** or **spasm**
+- effort or stress: the heart's O₂ need ↑
+- supply cannot follow → **subendocardial ischaemia**
+- ATP ↓ → AMP → **adenosine** (+ bradykinin) = pain
+- rest or **nitroglycerin** → pain stops (reversible)
+@picture A coronary artery is a garden hose. A fixed kink (plaque) is fine when the tap is low (rest) but not when you water a lot (exercise): stable angina. Mud stuck in the kink (clot) blocks it any time: unstable angina. Someone squeezing the hose (spasm) blocks it even at night: Prinzmetal.
+@cya
+- Define angina pectoris. Where can the pain be felt? Elderly, women?
+- Angina vs heart attack in one sentence.
+- Which layer is ischaemic first, and why? Which 2 substances cause the pain?
+- Explain why hypoxia produces adenosine.
+- Stable angina: cause, 4 triggers, rest, ECG, diagnosis?
+- Why is unstable angina an emergency?
+- Prinzmetal: mechanism, timing, triggers, ECG, provocative test?
+- Name the 5 drugs and 2 procedures of treatment.
+@prof
+- No past exam question on this chapter yet. The prof's own slides stress: angina = **reversible**, the **3 types**, **ST depression vs elevation**, and **nitroglycerin** for all.
+- In class: the pain is in the **middle** of the chest, not on the left.
+- In class: unstable angina = a heart attack coming → **medical emergency**.
+@goal define <b>angina</b>, explain <b>subendocardial ischaemia</b> and <b>adenosine</b>, and tell <b>stable</b>, <b>unstable</b> and <b>vasospastic</b> angina apart by cause, timing, ECG and treatment.
+@sec Definition and pain (slides 2–5)
+key: Angina = chest pain from reduced coronary blood flow (myocardial ischaemia). Transient, reversible; a heart attack is permanent damage.
+cue: Latin meaning? | Define angina. | 6 places of pain? | Elderly? Women? | Angina vs heart attack?
+tags: []
+- [fc Definition] Latin "angere" = to strangle, "pectus" = chest · **chest pain from reduced blood flow to the heart** = [[myocardial ischaemia]] (lack of oxygen to the heart muscle)
+- [sg Pain] **squeezing** pain or **heaviness** in the chest, neck, jaw, arms, shoulders, back
+- [sg Atypical] **elderly**: stomach area, after meals · **women**: burning sensation or tenderness
+| | Angina | Heart attack |
+| ischaemia | **transient** | prolonged |
+| muscle | **no infarction**, cells alive | **infarction**, permanent damage |
+| reversible? | yes | no |
+box clin IN CLASS:
+  > The pain is in the **middle of the chest, not on the left**: the heart is large and the right heart lies in the middle.
+@sec Why the subendocardium suffers first (slides 9–12)
+key: Coronaries run on the epicardium; the subendocardium, deepest, gets the least oxygen. Hypoxia: ATP made < ATP used → AMP → adenosine (+ bradykinin) → pain.
+cue: 3 layers from inside out? | Where does ischaemia start? | Pain mediators? | 4 steps from hypoxia to adenosine?
+tags: []
+- [sg Layers] endocardium (inside) → myocardium → **epicardium** (outside, where the **coronary artery** runs)
+- [cs Ischaemia] reduced flow → the **subendocardium gets less oxygen** → **subendocardial ischaemia**
+fig: S3.1
+- [ts Pain] release of **adenosine** and **bradykinin** (and others) → pressure or squeezing, left arm, jaw, shoulders, back · + **shortness of breath** + **diaphoresis** (sweating)
+| Step | What happens |
+| normal | ATP → ADP + Pi + energy; mitochondria rephosphorylate ADP → ATP (oxidative phosphorylation) |
+| hypoxia | ↓ O₂ → ↓ oxidative phosphorylation → **ATP consumption > ATP production** → ↓ ATP |
+| compensation | more **anaerobic glycolysis**, but it makes **much less ATP** |
+| adenylate kinase | **2 ADP ⇌ ATP + AMP** to save ATP → AMP accumulates |
+| adenosine | ATP → ADP → AMP → **adenosine** = the pain signal |
+@sec Stable angina, the most common (slides 6–8, 13, 15–16)
+key: Atherosclerosis with > 70 % stenosis. At rest the flow is enough; on effort it is not. Predictable, relieved by rest, ST depression.
+cue: Cause and % stenosis? | 4 triggers? | At rest? | Other conditions? | ECG? | 2 diagnostic tests?
+tags: []
+- [cs Cause] **atherosclerosis of a coronary artery**, ==> 70 %== stenosis, blocked by a **plaque** (a **fixed obstruction**) · at **rest: no pain** · on **exercise or stress** the heart works harder, the artery can't meet the demand → **chest pain**
+- [cs Other conditions] **heart failure** · **hypertrophic cardiomyopathy** (genetic) · **pumping against high pressures**: aortic stenosis, hypertension → a thickened wall **needs more oxygen**
+| Feature | Stable angina |
+| pattern | **predictable**, familiar pain pattern |
+| triggers | **physical exertion** · emotional stress · cold temperatures · heavy meals |
+| at rest? | **NOT at rest** · subsides with rest |
+| drugs | responds well to medications |
+| ECG | **ST-segment depression** (various shapes) during attacks |
+| diagnosis | **stress test** · imaging (**angiography**) |
+- [sg Microvascular angina] "**cardiac syndrome X**": the problem is in the small distal vessels (s17)
+@sec Unstable angina: a medical emergency (slides 14, 18–19)
+key: A clot forms on the plaque → even less flow. Unpredictable, even at rest, worse, longer, no relief. High risk of myocardial infarction.
+cue: Mechanism? | 5 features? | Why an emergency?
+tags: []
+- [cs Mechanism] **thrombosis**: a blood clot on the plaque → even less room for blood flow → subendocardial ischaemia
+- [sg Pattern] **unpredictable**, even **at rest** · changed pain pattern · **more severe**, lasts longer · does **NOT** respond to rest · does **NOT** respond to medications
+- [tr Emergency] heart tissue **alive but ischaemic** → !!high risk of myocardial infarction!! (tissue begins to **necrose**, die) · it often **precedes a heart attack**
+box clin IN CLASS:
+  > Unstable = platelets and a clot on the plaque: at rest, stronger, no response to rest or drugs → **medical emergency, heart attack coming**.
+@sec Vasospastic (Prinzmetal) angina (slides 20–21)
+key: A coronary spasm, not a fixed plaque. At rest, often at night. Transient ST elevation (transmural ischaemia). Provocative test: ergonovine or acetylcholine.
+cue: Mechanism? | Atherosclerosis needed? | When? | 3 triggers? | ECG and why? | Provocative test?
+tags: []
+- [cs Mechanism] coronary smooth muscle **constricts** (spasm) · may or may not have atherosclerosis · mechanism unclear, likely **vasoconstrictors** (platelet **thromboxane A2**)
+- [sg Pattern] can occur **at rest**, **often at night** · triggered by **emotional stress**, **smoking**, **cocaine** · often severe · responds to medications
+- [ts Diagnosis] **ST-segment elevation** during attacks = **transmural** ischaemia (all layers) · **provocative test** with **ergonovine** or **acetylcholine**
+box mn MNEMONIC:
+  > **P**rinzmetal = **P**yjama time (night) + ST **P**ointing up.
+@sec Stable vs unstable vs vasospastic (slides 22–25)
+key: All three = reversible injury to cardiomyocytes, not permanent. They differ by cause, timing and ECG. Nitroglycerin treats all three.
+cue: Fill the table: cause, when, rest relieves?, ECG, ischaemia, treatment.
+tags: []
+| | Stable | Unstable | Vasospastic (Prinzmetal) |
+| cause | plaque ==> 70 %== | plaque + **clot** | **spasm** |
+| when | **effort**, stress | **anytime, even at rest** | anytime, rest, **night** |
+| relieved by rest | **yes** | no | — |
+| ECG | **ST depression** | **ST depression** | **ST elevation** |
+| ischaemia | subendocardial | subendocardial | **transmural** |
+| treatment | nitroglycerin | nitroglycerin | nitroglycerin + **calcium-channel blockers** |
+- [fc Common point] all three are **REVERSIBLE**: injury to cardiomyocytes, **not permanent**
+@sec Treatment (slides 25–28)
+key: Lifestyle + drugs (nitroglycerin under the tongue, long-acting nitrates, aspirin, beta-blockers, calcium-channel blockers) + angioplasty or bypass.
+cue: 6 lifestyle changes? | 5 drugs? | 2 procedures? | How does nitroglycerin work?
+tags: []
+| Lifestyle changes | Medications | Surgical procedures |
+| stop smoking, limit alcohol | **nitroglycerin** (under the tongue) | **coronary angioplasty** (stent) |
+| keep a healthy weight, healthy diet | long-acting nitrates | **coronary bypass** |
+| regular exercise, but avoid exertion | antiplatelet drugs (**aspirin**) | |
+| avoid stress, avoid large meals | **beta-blockers** · **calcium-channel blockers** | |
+- [ts Nitroglycerin] a **vasodilator**: an exogenous **NO donor** (the sick endothelium makes less NO) · under the tongue: rich blood supply, it skips the gut {bs BEYOND THE SLIDES}
+box clin IN CLASS:
+  > Anything that raises the heart rate (effort, stress) raises the O₂ need → this is why cardiologists give **beta-blockers**.
+box clin ANGINA OR NOT? CHEST PAIN CHECKLIST:
+  > {bs BEYOND THE SLIDES}
+  > **Typical**: middle of the chest, behind the sternum · squeezing, heavy · to the jaw, neck, left arm, back · on effort, cold, emotion, meals · lasts minutes · stops with rest or nitroglycerin.
+  > **Not angina**: one point shown with a finger · stabbing · changes with breathing, movement or palpation · lasts seconds or hours.
+  > **In the ER**: ECG at rest within 10 min (ST ↓ or ↑?) · troponin (necrosis = infarction, not angina) · pain at rest > 20 min or ST elevation = emergency.
+@memo
+- Angina = **reversible** ischaemia. ✗NOT necrosis (that is infarction).
+- Stable = plaque > 70 % + effort + relieved by rest + **ST ↓**.
+- Unstable = clot + rest + ✗NOT relieved by rest or drugs + **emergency**.
+- Prinzmetal = spasm + night + **ST ↑** (transmural).
+- Subendocardium is ischaemic first → adenosine + bradykinin.
+- Adenosine comes from **AMP** when O₂ is low.
+- Nitroglycerin (vasodilator) for all three types.
+@trap
+- {tp TRAP} Prinzmetal is the only type with ST elevation; stable and unstable give ST depression.
+- {tp TRAP} Unstable angina does not respond to rest or medication; stable angina does.
+- {tp TRAP} Angina pain is mid-chest, not left-sided.
+- {cl CLINIC} An elderly patient may only feel stomach pain after meals; a woman, burning or tenderness.
+- {mn MNEMONIC} Stable Stops with rest, Unstable is Urgent, Prinzmetal at Pyjama time.
+@in3 Angina pectoris is chest pain from reduced coronary blood flow: a transient, reversible myocardial ischaemia, unlike the permanent necrosis of a heart attack. The subendocardium, farthest from the epicardial coronaries, becomes ischaemic first, and hypoxia turns falling ATP into AMP and then adenosine, which with bradykinin causes the squeezing mid-chest pain. Stable angina (plaque > 70 %, on effort, relieved by rest, ST depression) differs from unstable angina (clot on the plaque, at rest, no relief, an emergency before infarction) and vasospastic Prinzmetal angina (spasm, at night, ST elevation); all respond to nitroglycerin, with lifestyle changes, nitrates, aspirin, beta-blockers, calcium-channel blockers, and angioplasty or bypass when needed.
+@cards
+# Definition
+- Angina pectoris means "{{strangling}} of the chest".
+- Angina = chest pain from myocardial {{ischaemia}}.
+- In the elderly, angina may be felt in the {{stomach}} area after meals.
+- Angina is transient ischaemia with no {{infarction}}.
+- A heart attack causes {{permanent}} damage.
+# Mechanism
+- The coronary arteries run on the {{epicardium}}.
+- Ischaemia starts in the {{subendocardium}}.
+- Ischaemic muscle releases adenosine and {{bradykinin}}.
+- In hypoxia, ATP consumption exceeds ATP {{production}}.
+- Adenylate kinase: 2 ADP ⇌ ATP + {{AMP}}.
+- AMP is degraded to {{adenosine}}.
+# Types
+- Stable angina: atherosclerosis with > {{70}} % stenosis.
+- Stable angina is relieved by {{rest}}.
+- Unstable angina is caused by a {{clot}} (thrombosis) on the plaque.
+- Unstable angina is a medical {{emergency}}: it often precedes a heart attack.
+- Prinzmetal angina is caused by a coronary {{spasm}}.
+- Prinzmetal angina often occurs at {{night}}.
+- Microvascular angina is also called cardiac syndrome {{X}}.
+# ECG and diagnosis
+- Stable and unstable angina give ST-segment {{depression}}.
+- Prinzmetal angina gives ST-segment {{elevation}}.
+- ST elevation in Prinzmetal reflects {{transmural}} ischaemia.
+- Provocative test for Prinzmetal: ergonovine or {{acetylcholine}}.
+# Treatment
+- All 3 types are treated with {{nitroglycerin}}, a vasodilator.
+- Nitroglycerin is taken under the {{tongue}}.
+- The antiplatelet drug used in angina is {{aspirin}}.
