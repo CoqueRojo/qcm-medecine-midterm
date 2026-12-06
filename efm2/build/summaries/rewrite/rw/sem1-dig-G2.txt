@@ -1,0 +1,151 @@
+@figs F0, F1
+@where The first disease of the tube: acid that goes **up** instead of down, one of the most frequent digestive complaints. Asked 4 times (MT23 Q1, Q3, MT25 Q9, training sheet): heartburn, alarm signs and "who needs an endoscopy" come back in dysphagia (G3) and bleeding (G5).
+@story
+# What it is
+[[GERD]] is the reflux of gastric contents into the oesophagus causing **symptoms and/or complications**; chronic and relapsing, it hurts the quality of life. A little reflux after meals is normal ([[physiological reflux]]: transient, no symptoms, no mucosal damage) (s3–4).
+# Why acid goes up
+At rest the [[lower oesophageal sphincter]] (LES) and the **diaphragmatic crura** close the stomach. Reflux comes when this barrier is weakened or transiently relaxed: LES hypotonia, !!hiatal hernia (the most frequent anatomical cause)!!, high abdominal pressure (obesity, pregnancy, tight clothing), slow gastric emptying, some foods and drugs (s5–6, 15).
+# The two typical symptoms
+[[Pyrosis]] (heartburn), the most characteristic: a !!retrosternal burning rising from the epigastrium to the throat!!, after meals or at night, worse bending forward or lying down, relieved by antacids. [[Regurgitation]]: an effortless return of acid into the mouth, hot and bitter. Together they make a **clinical diagnosis** (s7–8, 12).
+# When it hides
+Reflux can reach the mouth, the larynx and the lungs, or mimic the heart: dental erosions, globus, hoarseness, a chronic **nocturnal cough**, asthma-like attacks, pseudo-anginal chest pain. These atypical forms mislead and delay the diagnosis (s10–11).
+# When to worry
+!!Alarm signs!!: dysphagia, odynophagia, bleeding, iron-deficiency anaemia, weight loss, vomiting. Any one of them → **upper GI endoscopy**, as for age over 50, atypical forms or failed treatment. A normal endoscopy does not exclude GERD (s11, 13).
+# Complications
+Repeated acid gives peptic oesophagitis, bleeding, a fibrotic **peptic stricture** (dysphagia), [[Barrett's oesophagus]] (metaplasia with a cancer risk) and respiratory complications (s16).
+@chain GERD, step by step
+- LES weak or hiatal hernia
+- acid goes up into the oesophagus
+- heartburn + regurgitation
+- typical, young, no red flag: clinical diagnosis
+- alarm sign or over 50: endoscopy
+@picture The stomach is a pot of hot acid soup with a lid (the LES) held by a strong hand (the diaphragm). If the lid is loose, someone presses on the pot (obesity, pregnancy) or you tip it (bending, lying down), the soup spills up the chimney: heartburn.
+@cya
+- Define GERD. Physiological vs pathological reflux?
+- What keeps acid in the stomach? The most frequent anatomical cause?
+- 5 predisposing factors? Foods and drugs that lower the LES tone?
+- Describe pyrosis: site, radiation, timing, triggers, relief.
+- What is regurgitation? 3 other digestive signs?
+- ENT, respiratory and cardiac forms?
+- The 6 alarm signs and what they require?
+- 4 indications of endoscopy? Its 3 findings?
+- pH-metry: role and threshold? 3 other tests?
+- 5 complications?
+@prof
+- MT23 Q1: GERD pain = **retrosternal, may radiate to the throat**; ✗NOT umbilicus to right iliac fossa, ✗NOT the right scapula (gallbladder), ✗NOT the left shoulder.
+- MT23 Q3 (all true EXCEPT): heartburn must be told apart from **cardiac pain**, GERD is the likely diagnosis, worse lying down; FALSE: "usually comes with dysphagia and weight loss" (those are alarm signs).
+- MT25 Q9: young + typical heartburn, no red flag → **clinical diagnosis** · alarm signs → **endoscopy**; ✗NOT "ENT symptoms exclude GERD", ✗NOT "normal endoscopy excludes GERD".
+- Key messages: frequent, chronic, often benign; diagnosis **mainly clinical**; endoscopy if red flags; think of the extra-digestive forms.
+@goal define GERD, explain why acid goes up, recognise the typical, extra-digestive and alarm signs, and say who needs an endoscopy or a pH-metry.
+@sec Definitions (slides 3–4)
+key: Reflux of gastric contents into the oesophagus causing symptoms and/or complications. Physiological reflux causes neither.
+cue: Define GERD. | Physiological vs pathological? | What sets the severity?
+tags: [["sl", "Slides"]]
+- [fc GERD] one of the **most frequent** digestive complaints · retrograde flow of gastric contents into the oesophagus · !!chronic and relapsing!! · hurts quality of life
+- [fc Severity] depends on oesophageal lesions or complications: ulcers, stenosis, metaplasia
+| | Physiological reflux | Pathological reflux |
+| episodes | transient, **postprandial** | frequent or prolonged |
+| symptoms | none | yes |
+| mucosa | no damage | inflammation, complications |
+@sec Why acid goes up (slides 5–6, 15)
+key: At rest the LES + diaphragmatic crura close the stomach; reflux comes when this barrier is weakened or transiently relaxed.
+cue: The 2 parts of the barrier? | Most frequent anatomical cause? | 5 predisposing factors? | Foods? Drugs?
+tags: [["sl", "Slides"]]
+- [cs LES] **hypotonia** (congenital or acquired) or transient relaxations
+- [cs Hernia] !!hiatal hernia = most frequent anatomical cause!!
+- [cs Pressure] ↑ intra-abdominal pressure: **obesity, pregnancy**, tight clothing
+- [cs Stomach] delayed gastric emptying
+- [cs Lifestyle] smoking, alcohol, overeating, late-night meals
+| Foods that lower the LES tone | Drugs involved |
+| fats · chocolate · caffeine | **nitrates** · theophylline |
+| alcohol · mint · spicy foods | anticholinergics · **calcium channel blockers** |
+| — | progesterone · sedatives |
+@sec The typical symptoms (slides 7–9)
+key: Heartburn + regurgitation = typical GERD. Heartburn rises from the epigastrium to the throat.
+cue: Describe pyrosis. | Triggers and relief? | Regurgitation? | 3 other digestive signs?
+tags: [["ex", "asked 3×"]]
+- [sg Pyrosis] !!most characteristic!! · retrosternal burning **rising from the epigastrium to the throat** · often postprandial or nocturnal
+- [cs Triggers] **bending forward, lying down**, heavy meals · fatty, acidic food, chocolate, coffee, alcohol, mint
+- [tr Relief] may be relieved by **antacids**
+- [sg Regurgitation] !!effortless!! reflux of acid into the mouth · hot, bitter taste, burning in the throat · after meals or lying down · often with heartburn
+- [sg Other digestive signs] epigastric burning · belching, bloating, nausea, early satiety · hypersalivation ([[water brash]])
+@sec Extra-digestive forms (slides 10–11)
+key: Reflux can reach the mouth, the larynx and the lungs, and can mimic the heart. These forms mislead.
+cue: 4 ENT and oral signs? | 3 respiratory? | Cardiac-like? | Do ENT signs exclude GERD?
+tags: [["ex", "asked 1×"]]
+| Where | Signs |
+| ENT and mouth | dental erosions, gingivitis · chronic pharyngitis, laryngitis · **globus** (lump in the throat) · hoarseness, chronic dysphonia |
+| lungs | chronic cough, !!especially nocturnal!! · asthma-like (micro-aspirations) · recurrent bronchitis, laryngospasm |
+| chest | non-cardiac chest pain, **pseudo-anginal** |
+- [fc MT25 Q9] !!ENT symptoms do NOT exclude GERD!!: they are one of its faces
+@sec Alarm signs (slide 11)
+key: They suggest a complication or another disease: any one of them requires an endoscopy.
+cue: The 6 alarm signs? | What do they require?
+tags: [["ex", "asked 2×"]]
+- [sg Swallowing] **dysphagia** (difficulty swallowing) · **odynophagia** (pain on swallowing)
+- [sg Blood] GI bleeding: haematemesis or melena · **iron-deficiency anaemia**
+- [sg General] weight loss or anorexia · vomiting or signs of obstruction
+- [tr Then] !!any alarm sign = upper GI endoscopy!!
+@sec Who needs a test? (slides 12–14)
+key: Typical form = clinical diagnosis, no test. Tests for atypical forms, alarm signs, failed treatment, age over 50.
+cue: 4 indications of endoscopy? | 3 findings? | NERD? | pH-metry threshold? | 3 other tests?
+tags: [["ex", "asked 1×"]]
+flow: heartburn + regurgitation, young, no red flag > !clinical diagnosis
+flow: alarm sign, over 50, atypical, resistant > !upper GI endoscopy
+- [ts Endoscopy findings] **peptic oesophagitis** (erosions, ulcerations) · peptic stricture · Barrett's oesophagus
+- [fc NERD] !!a normal endoscopy does not exclude GERD!!: many have a "non-erosive reflux disease"
+- [ts 24 h pH-metry] **reference test** for acid reflux · GERD if !!pH < 4 for > 5 % of the time!! · for atypical forms or NERD
+- [ts Other tests] **manometry** (LES pressure, motility) · impedancemetry (non-acid reflux) · barium swallow (stenosis, hernia)
+@sec Complications (slide 16)
+key: Untreated or severe GERD damages the oesophagus and the airways.
+cue: The 5 complications?
+tags: []
+- [sg Oesophagitis] inflammation from repeated acid exposure
+- [sg Bleeding] haematemesis or anaemia from erosions
+- [sg Peptic stricture] fibrosis and narrowing → **dysphagia**
+- [sg Barrett] metaplasia of the mucosa → !!cancer risk!!
+- [sg Respiratory] chronic cough, asthma, aspiration
+@memo
+- Pyrosis = retrosternal, rising to the throat · worse lying or bending · relieved by antacids.
+- Typical + young + no red flag = **clinical diagnosis** · alarm sign = **endoscopy**.
+- Hiatal hernia = the most frequent anatomical cause.
+- ✗NOT pain to the right scapula (gallbladder) · ✗NOT "usually with dysphagia + weight loss".
+- ✗NOT "ENT signs exclude GERD" · ✗NOT "normal endoscopy = no GERD" (NERD).
+- pH-metry: pH < 4 for > 5 % of the time.
+@trap
+- {tp TRAP} Heartburn with dysphagia or weight loss is not typical GERD: these are alarm signs.
+- {tp TRAP} Chest pain with reflux: first tell it apart from a cardiac pain (MT23 Q3).
+- {cl CLINIC} A 40-year-old woman with heartburn after meals and lying down + regurgitation → GERD, not hiatal hernia or ulcer (training sheet Q15).
+- {cl CLINIC} Chronic night cough or hoarseness without a cause → think of GERD.
+- {bs BEYOND THE SLIDES} The cancer of Barrett's oesophagus is an adenocarcinoma.
+@in3 GERD is the reflux of gastric contents into the oesophagus with symptoms or complications, from a weak LES or a hiatal hernia (the most frequent anatomical cause), helped by obesity, pregnancy, some foods and drugs. Heartburn rising to the throat + effortless regurgitation make a clinical diagnosis in a young patient without red flags; extra-digestive forms (cough, hoarseness, chest pain) do not exclude it. Alarm signs (dysphagia, odynophagia, bleeding, anaemia, weight loss, vomiting), age over 50 or failed treatment → endoscopy; a normal endoscopy does not exclude GERD, and pH-metry (pH < 4 > 5 % of the time) confirms it.
+@cards
+# Definition and mechanism
+- GERD is chronic and {{relapsing}}.
+- Physiological reflux is transient and {{postprandial}}, with no damage.
+- The barrier: lower oesophageal sphincter + diaphragmatic {{crura}}.
+- The most frequent anatomical cause of GERD is {{hiatal hernia}}.
+- Obesity and pregnancy raise intra-abdominal {{pressure}}.
+- Nitrates and calcium channel {{blockers}} lower the LES tone.
+- Chocolate, coffee, alcohol and {{mint}} lower the LES tone.
+# Symptoms
+- The most characteristic GERD symptom is {{pyrosis}}.
+- Pyrosis rises from the epigastrium to the {{throat}}.
+- Heartburn is worse bending forward or {{lying down}}.
+- Heartburn may be relieved by {{antacids}}.
+- Regurgitation is {{effortless}}.
+- Hypersalivation in GERD = water {{brash}}.
+- The GERD cough is typically {{nocturnal}}.
+- A lump in the throat sensation = {{globus}}.
+- GERD chest pain can be {{pseudo-anginal}}.
+# Red flags and tests
+- Pain on swallowing = {{odynophagia}}.
+- Any alarm sign requires an upper GI {{endoscopy}}.
+- Endoscopy is indicated above the age of {{50}}.
+- A normal endoscopy does not exclude GERD: {{NERD}}.
+- pH-metry: GERD if pH < 4 for more than {{5}} % of the time.
+- The reference test for acid reflux is 24 h {{pH-metry}}.
+- Non-acid reflux is detected by {{impedancemetry}}.
+# Complications
+- Peptic {{stricture}} causes dysphagia.
+- Barrett's oesophagus is a {{metaplasia}} with a cancer risk.
