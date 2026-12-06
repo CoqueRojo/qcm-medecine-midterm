@@ -1,0 +1,161 @@
+@where Before a neuron can fire (N2b), it must be **built** (soma, dendrites, one axon) and **charged**: ions unevenly spread on both sides of a membrane that lets them through only via **channels**. This chapter covers both.
+@story
+# A cell that cannot divide
+The neuron is the structural and functional unit of the nervous system: ==> 100 billion== in the human CNS, with ==50–100×== more glial cells (ependymal cells, astrocytes, Schwann cells, oligodendrocytes, microglia) (s5, s9). It differs from other cells in four ways: it has processes, it has [[Nissl granules]] and [[neurofibrils]], it has **no centrosome** (so it cannot divide), and it secretes neurotransmitters (s11).
+# Input zone, one output cable
+Dendrites and soma form the **input zone**: dendrites bring signals **towards** the soma and make only local (graded) potentials. Every neuron has !!one and only one axon!!, which starts at the [[axon hillock]], carries the impulse **away** from the soma and turns the electrical signal into a chemical one at its terminals (s10, s24–25).
+# Doors in the wall
+Ions are charged and cannot cross the fatty bilayer: they need [[ion channels]]. Flow through a channel is **always passive**, up to ==1 million ions per second==. A channel selects ions by **charge** and by **size**, and most channels have a **gate** (s32–34).
+# Charges at the membrane
+The membrane potential is the charge inside compared with outside. Opposite charges pile up on each side of the membrane, storing electrical energy that waits for a signal (s38–45). A neuron at rest is **negative inside**: ==−70 mV== (s50).
+# Two forces on each ion
+The concentration gradient pushes K⁺ out and Na⁺ in. The negative inside holds K⁺ in and pulls Na⁺ in. Where the two forces balance is the equilibrium potential: ==−90 mV== for K⁺, ==+60 mV== for Na⁺. "But nothing moves without channels" (s52–54).
+# Why −70 mV
+At rest, leaky K⁺ channels are open, so K⁺ permeability is **high** and K⁺ leaks out until near its equilibrium. Very few Na⁺ channels are open, but the small inward leak of Na⁺ neutralises part of the potential made by K⁺ alone. The result is −70 mV, close to E<sub>K</sub> (s55–56).
+@chain The resting state
+- big negative **proteins (A⁻)** trapped inside
+- **K⁺** high inside, **Na⁺** high outside
+- **K⁺ leak** channels open at rest
+- K⁺ leaves, a little Na⁺ enters
+- resting Vm **−70 mV**, near E<sub>K</sub> (−90)
+@picture A charged battery. Ions sit on the wrong sides, ready to rush; the K⁺ leak lets a trickle out, so the inside is the negative pole (−70 mV). The gated channels are switches that can suddenly let a flood through.
+@cya
+- Give 4 ways a neuron differs from other cells. Where are Nissl granules absent?
+- Compare dendrites and the axon (number, direction, potentials, contents).
+- Classify neurons in 3 ways. What is a Golgi type I neuron?
+- Is flow through a channel active or passive? Name 2 kinds of selectivity and the 5 gating types.
+- Give the forces on K⁺ and on Na⁺, and their equilibrium potentials.
+- Why is the resting potential −70 mV and not −90 mV?
+@prof
+- "All neurons contain !!one and only one axon!!; dendrites may be absent, one or many" (s10).
+- Nissl granules: present in the cell body and dendrites, !!absent in the axon and axon hillock!! (s22).
+- "Ionic flux through a channel is **always passive**" (s32).
+- E<sub>K</sub> ==−90 mV==, E<sub>Na</sub> ==+60 mV==: "BUT NOTHING MOVES WITHOUT CHANNELS" (s52).
+@goal list the <b>parts of a neuron</b> and what makes it special, <b>classify</b> neurons 3 ways, explain channel <b>selectivity and gating</b>, and explain the <b>−70 mV</b> resting potential, the <b>equilibrium potentials</b> and the words <b>depolarise, repolarise, hyperpolarise</b>.
+@sec What makes a neuron special (slides 5–11, 19–23)
+key: Processes · Nissl granules + neurofibrils · no centrosome · secretes transmitters.
+cue: 4 differences from other cells? | How many neurons, how many glia? | 5 glial cells? | What are Nissl granules?
+tags: []
+- [fc Numbers] CNS: ==> 100 billion== neurons, ==50–100×== more glial cells · ~40 % of human genes take part in its formation · specialised for **integration and transmission** of impulses (s9)
+- [fc Glia] **neuroglia** support development, growth, survival and structure: ependymal cells, astrocytes, Schwann cells, oligodendrocytes, microglia (s5)
+- [sg I] has processes: **dendrites and an axon**
+- [sg II] [[Nissl granules]] ("tigroid substance": basophilic clumps, named after Franz Nissl) and [[neurofibrils]] (microtubules + microfilaments): !!found only in nerve cells!!
+- [sg III] **no centrosome** → has lost the power of division
+- [sg IV] contains and secretes **neurotransmitters**
+@sec The four parts of the neuron (slides 10, 18–26)
+key: Exactly ONE axon; dendrites 0, 1 or many. Dendrites → soma → axon → terminals.
+cue: Role of each part? | Where are Nissl granules absent? | What do dendrites generate? | Where does the AP start?
+tags: [["ex", "◎ MT25 Q2, Q10, Q13"]]
+| Part | What it does | Contains |
+| [[soma]] (perikaryon) | one central nucleus; maintains the whole neuron (processes die without it); with dendrites = **input zone** | Nissl, neurofibrils, mitochondria, Golgi |
+| dendrites | carry impulses **towards** the soma; make **local** potentials, **not APs**; integrate | __Nissl granules + neurofibrils__; **spines** in cerebral and cerebellar cortex |
+| [[axon]] | !!one per neuron!!, from the __axon hillock__; carries impulses **away**; cannot make its own protein; electrical → chemical signal | mitochondria, neurofibrils, vesicles · __no Nissl__ |
+| nerve terminals | branches at the end: synaptic knobs, terminal buttons | transmitter vesicles |
+- [fc Axis cylinder] axoplasm + axolemma · covered by **neurilemma** (non-myelinated fibre) or a **myelin sheath** (myelinated fibre) (s26)
+- [fc Zones] input (dendrites) · **trigger zone** at the axon hillock, where APs start · conducting zone (axon, 1 mm to > 1 m) · output zone (terminals) (s7)
+@sec Three ways to classify neurons (slides 12–17)
+key: By poles · by function · by axon length (Golgi I long, Golgi II short).
+cue: 3 schemes? | Where are bipolar neurons? | Motor vs sensory shape? | Golgi I vs II?
+tags: [["ex", "◎ MT25 Q12"]]
+| By… | Types |
+| number of poles | **multipolar**: many dendrites, one axon (most CNS neurons) · **bipolar**: one dendrite, one axon (special senses: retina, olfactory mucosa) · **unipolar / pseudounipolar**: one process (ganglia of cranial and spinal nerves) |
+| function | **motor (efferent)**: CNS → effectors, **long axon, short dendrites** · **sensory (afferent)**: periphery → CNS, **short axon, long dendrites** |
+| axon length | __[[Golgi type I]]: long axon, cell body in the CNS, axon reaches remote peripheral organs__ · [[Golgi type II]]: short axon (cerebral cortex, spinal cord) |
+box mn MNEMONIC:
+  > Golgi **I** = **one** long cable out to the organs. Golgi **II** = short local wires that stay in the cortex and cord.
+@sec Ion channels: passive, fast, selective (slides 31–36)
+key: Ions cross only through channels; the flow is passive, down the electrochemical gradient.
+cue: Active or passive? | How fast? | Charge vs size selectivity? | 3 properties of a channel?
+tags: []
+- [sg Channel] transmembrane protein of several subunits forming a **pore**; must move open ↔ closed and open to the right stimulus · gives the neuron its **electrical excitability** (s35–36)
+- [ts Flow] !!always passive!!, from high to low concentration · up to ==1 million ions/s== when open · a voltage gradient can stop flow even when concentrations differ (s32, s35)
+- [ts Charge selectivity] charged residues in the pore: an intrapore **positive** charge repels cations → the channel passes **anions**, and vice versa (s33)
+- [ts Size selectivity] chooses within one charge class: Na⁺ vs K⁺ vs Li⁺
+- [fc Stimuli] neurons are excitable: mechanical (touch), electrical (voltage) or chemical (taste, smell, ligands) stimuli change the shape of channels on dendrites (s30)
+@sec Gating: what opens a channel (slides 31, 34)
+key: Voltage-gated channels make the AP; leak (non-gated) channels make the resting potential.
+cue: Name the 5 gating types. | Which opens with stretch? | Which stays open while PO₄ is attached?
+tags: [["ex", "◎ MT25 Q4"]]
+| Gate | Opens when… | Where it matters |
+| **ligand-gated** | a signal molecule binds the receptor domain | synapses (N3a) |
+| phosphorylation-gated | phosphorylated; stays open while the PO₄ group is attached | second messengers |
+| **voltage-gated** | membrane potential changes | !!the action potential!! (N2b) |
+| __**mechanically gated**__ | __stretch or pressure__ | touch, hearing (N6) |
+| **non-gated (leak)** | always open | !!resting potential!! |
+@sec Membrane potential and the two forces (slides 37–54)
+key: Vm = charge inside vs outside. Each ion feels a concentration force and an electrical force; their balance = equilibrium potential.
+cue: Define Vm. | Positive vs negative Vm? | Forces on K⁺? On Na⁺? | E<sub>K</sub> and E<sub>Na</sub>?
+tags: [["sl", "20/20"]]
+- [sg Membrane potential] electrical charge **inside** (ICF) compared with **outside** (ECF), in **mV** · negative Vm = inside less positive than outside
+- [fc Where the charge sits] separated charges **accumulate right at the membrane**; the rest of each fluid stays neutral · more ions at the membrane → bigger potential (s43–45)
+| Ion | Concentration force | Electrical force (inside −) | Equilibrium |
+| K⁺ (high inside) | pushes K⁺ **out** | keeps K⁺ **in** | E<sub>K</sub> ==≈ −90 mV== |
+| Na⁺ (high outside) | pushes Na⁺ **in** | also pulls Na⁺ **in** | E<sub>Na</sub> ==≈ +60 mV== |
+- [tr Rule] "BUT NOTHING MOVES WITHOUT CHANNELS" (s52)
+@sec The resting membrane potential (slides 50–56)
+key: About −70 mV, inside negative: A⁻ inside + K⁺ leak, partly offset by a small Na⁺ leak.
+cue: Value? | 3 factors? | Which channels are open at rest? | Why not −90?
+tags: []
+- [sg Value] resting Vm of a neuron ==≈ −70 mV== (membrane **polarised**)
+- [cs 3 factors] many negatively charged **proteins (A⁻)** inside, which cannot cross · moderate **K⁺** inside · high **Na⁺** outside (s50)
+- [cs K⁺ at rest] **leaky K⁺ channels** open → K⁺ permeability high (not complete) → K⁺ leaks out, nearing its equilibrium (−90)
+- [cs Na⁺ at rest] very few open Na⁺ channels → low permeability, far from equilibrium · the small Na⁺ leak inward **neutralises part** of the K⁺ potential → −70, not −90 (s55–56)
+- [fc Pump] the Na⁺/K⁺-ATPase (3 Na⁺ out, 2 K⁺ in) keeps the gradients; it is covered with the AP in N2b
+@sec The words of voltage change and graded potentials (slides 51, 59–66)
+key: Depolarise = less negative · repolarise = back to rest · hyperpolarise = more negative. Graded potentials are small, local and fade.
+cue: Define the 4 words. | Which ion movements cause each? | Graded potential vs AP? | Excitatory vs inhibitory?
+tags: [["cq", "QUIZ Q2"]]
+| Term | Meaning | Example |
+| polarisation | separation of charge across the membrane | −70 mV at rest |
+| [[depolarisation]] | Vm __becomes less negative__ | __positive ions (Na⁺) move in__ |
+| [[repolarisation]] | Vm returns to rest after signalling | |
+| [[hyperpolarisation]] | Vm __more negative than rest__ | __positive ions (K⁺) move out__, Cl⁻ moves in |
+| [[threshold]] | Vm that must be reached to fire an AP | ==≈ −55 mV== (N2b) |
+---
+| | Graded potential | Action potential |
+| size | small, **varies** with the stimulus | large, **same size** every time (all or none) |
+| distance | local, **dies out** with distance | long distance |
+| role | fine-tuned information; can add up to a trigger | on/off signal between cells |
+- [ts Graded] gated channels open briefly in a small patch (most often **Na⁺ in**) → local current spreads to nearby inactive areas and **dissipates** · **excitatory** = cations in · **inhibitory** = anions in (Cl⁻) or cations out (K⁺) (s63–66)
+@memo
+- Nissl granules: soma + dendrites, ✗NOT axon or axon hillock. Dendrites make graded potentials, ✗NOT APs.
+- One axon per neuron, from the axon hillock (trigger zone).
+- Golgi I = long axon from the CNS to a peripheral organ. ✗NOT "short axon in the cortex" (that is Golgi II).
+- Stretch opens **mechanically gated** channels; leak channels set the resting Vm.
+- Rest −70 mV · E<sub>K</sub> −90 mV · E<sub>Na</sub> +60 mV.
+- Cations in → **depolarise**. K⁺ out or Cl⁻ in → **hyperpolarise**.
+@trap
+- {tp TRAP} Flow through channels is **passive**; only pumps use ATP.
+- {tp TRAP} Resting Vm is near E<sub>K</sub>, not E<sub>Na</sub>: rest is mostly K⁺ leak.
+- {tp TRAP} Bipolar neurons are rare (retina, olfactory mucosa); most CNS neurons are **multipolar**.
+- {tp TRAP} Motor neurons have **long axons and short dendrites**; sensory neurons the reverse.
+@in3 A neuron has one axon (from the axon hillock) and zero, one or many dendrites; Nissl granules and neurofibrils are only found in neurons and are absent from the axon, and the lack of a centrosome means neurons cannot divide. Neurons are classified by poles (multipolar, bipolar, unipolar), function (motor, sensory) and axon length (Golgi I long, II short), and their ions cross only through passive, selective channels opened by ligand, phosphorylation, voltage or stretch, or always open (leak). Trapped A⁻, K⁺ inside, Na⁺ outside and an open K⁺ leak give a resting potential of −70 mV, near E<sub>K</sub> (−90) and far from E<sub>Na</sub> (+60); cations entering depolarise, K⁺ leaving hyperpolarises.
+@cards
+# The neuron
+- The human CNS has more than {{100 billion}} neurons.
+- Glial cells outnumber neurons {{50–100}} times.
+- Neurons cannot divide because they have no {{centrosome}}.
+- Nissl granules are absent from the axon and the {{axon hillock}}.
+- Each neuron has {{one}} axon.
+- Dendrites carry impulses {{towards}} the soma.
+- Dendrites generate local potentials, not {{action potentials}}.
+- The action potential starts at the {{axon hillock}} (trigger zone).
+# Classification
+- Most CNS neurons are {{multipolar}}.
+- Bipolar neurons are found in special {{sense organs}}.
+- Unipolar neurons are found in the ganglia of cranial and {{spinal}} nerves.
+- Motor neurons have a long axon and short {{dendrites}}.
+- A {{Golgi type I}} neuron has a long axon reaching remote peripheral organs.
+# Channels
+- Ionic flux through a channel is always {{passive}}.
+- An open channel passes up to {{1 million}} ions per second.
+- A positive charge in the pore makes a channel selective for {{anions}}.
+- Stretch opens {{mechanically}} gated channels.
+- Non-gated (leak) channels set the {{resting}} potential.
+# Potentials
+- The resting membrane potential of a neuron is about {{−70}} mV.
+- The equilibrium potential of K⁺ is about {{−90}} mV.
+- The equilibrium potential of Na⁺ is about {{+60}} mV.
+- At rest the membrane is most permeable to {{K⁺}}.
+- Positive ions moving in cause {{depolarisation}}.
+- Graded potentials {{dissipate}} with distance.
