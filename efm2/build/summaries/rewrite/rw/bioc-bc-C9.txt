@@ -1,0 +1,169 @@
+@figs F0
+@where Lecture 9 of Pr Kamal. The liver makes most serum proteins (C7) and the lymphoid tissue makes the gamma globulins. One curve, the serum protein electrophoresis (PEP), points to inflammation, nephrotic syndrome (C8), cirrhosis (C7), myeloma or immune deficiency. Asked in JUN23 Q36–Q39 and the mock (2×).
+@story
+# Why separate proteins
+Serum proteins are numerous and have many roles. The **liver** makes all of them except the **gamma globulins**, made by the **lymphoid tissue** (immunity). [[Protein electrophoresis]] separates them into fractions with an electric field; it orients the diagnosis, grades a disease and follows a treatment (s3–4).
+# How they move
+Proteins are **amphoteric**: their charge depends on the pH. In an !!alkaline buffer (pH 8.2–8.6)!! all serum proteins are **negative**, so they all migrate towards the **anode** (+). Their speed depends on their size, their charge and the porosity of the support (s5–6, s10).
+# The sample
+Use a **dry tube** (or one with a clot activator) to get **serum**: plasma from an anticoagulated tube still holds **fibrinogen**, which makes a false band. Avoid **haemolysis**: haemoglobin also makes a false band. Stored at 4 °C, the sample keeps one week (s7).
+# Gel or capillary
+On **agarose gel**, 0.1 mL of serum migrates 20 min, is stained (amidoschwartz) and read by a **densitometer**, which turns each band into a peak: 5 fractions in about 90 min. **Capillary electrophoresis** is fully automated and faster, so each patient's result comes the same day (s8–12).
+# The normal curve
+Five peaks from the anode: **albumin** (the biggest, about 58 %), **α1**, **α2**, **β** and **γ** globulins. Total protein is 60–80 g/L and the **albumin/globulin ratio 1.2–1.8**. Albumin carries molecules, buffers pH and keeps the oncotic pressure; α1 and α2 are **inflammation** proteins; γ are the **antibodies** (s13–16).
+# Reading the patterns
+**Inflammation**: α1 and α2 rise. **Nephrotic syndrome**: albumin falls, !!α2 rises a lot!! (α2-macroglobulin). **Alcoholic cirrhosis**: the **β–γ block** (polyclonal IgA). **Myeloma**: a **narrow γ peak**, typed by immunofixation. **Immune deficiency**: low γ (s21–30).
+@chain Doing a protein electrophoresis
+- serum from a dry tube, not haemolysed
+- deposit on gel at alkaline pH (8.6)
+- all proteins negative → migrate to the anode
+- stain the 5 bands
+- densitometer → 5 peaks, % and g/L
+- read each fraction; narrow γ peak → immunofixation
+@picture The gel is a **race track** at pH 8.6 where every protein is pulled towards the anode. Albumin, small and very charged, wins and makes the biggest crowd; the γ globulins, big and barely charged, stay near the start. A narrow tall γ peak is one runner cloned a thousand times: a monoclonal protein.
+@cya
+- Who makes serum proteins? Who makes γ globulins?
+- Why do all proteins move to the anode at pH 8.6? What sets their speed?
+- Which tube, and why? What does haemolysis do? How long can the sample wait?
+- Steps of gel electrophoresis? Advantages of capillary electrophoresis?
+- Name the 5 fractions and their roles. Normal total protein and A/G ratio?
+- Physiological variations of each fraction?
+- 4 artefacts that can fool you?
+- Causes of low albumin? α1 up or down? α2 up or down?
+- β fraction changes? β–γ block?
+- γ fraction: low, polyclonal, monoclonal? What is immunofixation? When to ask for a PEP?
+@prof
+- JUN23 Q36: albumin falls in **hepatocellular insufficiency** and **malnutrition** · ✗NOT increased in disease · ✗NOT increased in glomerular disease (it falls).
+- JUN23 Q37: immune deficiency → !!γ globulins!! · ✗NOT albumin, α2, β.
+- JUN23 Q38: alcoholic cirrhosis → **IgA** excess and **β–γ block** · ✗NOT IgG excess · ✗NOT a narrow γ peak.
+- JUN23 Q39: nephrotic syndrome → !!α2 globulins ↑!! · ✗NOT albumin, α1, β.
+- MOCK Q4: the γ fraction **may reveal a malignant disease** · ✗NOT complement · ✗NOT the largest fraction (albumin) · ✗NOT inflammation proteins (α1, α2).
+- MOCK Q12: sample **fresh** (or fridge < 1 week), **without fibrin**, **not haemolysed** · ✗NOT an anticoagulated tube.
+@goal explain how proteins separate, take a good sample, recognise the 5 normal fractions and the artefacts, and read the inflammatory, nephrotic, cirrhotic, monoclonal and hypogamma patterns.
+@sec Principle (slides 3–6)
+key: At alkaline pH every serum protein is negative and runs to the anode; size, charge and support set the speed.
+cue: Who makes the proteins? | γ globulins? | Uses of PEP? | Anode? | Amphoteric? | Buffer pH? | Speed?
+tags: [["sl", "Slides"]]
+- [fc Origin] **liver**: all serum proteins except γ globulins · **lymphoid tissue**: γ globulins (immunity)
+- [fc PEP] separates a protein mixture into **fractions** in a constant **electric field** · diagnostic orientation, severity, treatment follow-up
+- [fc Electrodes] anode = **positive** · cathode = negative · anions go to the anode
+- [fc Amphoteric] the charge of a protein depends on the **pH**
+- [fc Buffer] !!alkaline, pH 8.2–8.6!! → all serum proteins **negative** → all migrate to the **anode**
+- [fc Speed] size · ionic strength (charge) · **porosity** of the support
+@sec Pre-analytical precautions (slide 7)
+key: Serum from a dry tube, never plasma; never haemolysed; one week at 4 °C.
+cue: Which tube? | Why not anticoagulant? | Haemolysis? | Storage?
+tags: [["ex", "asked 1×"]]
+- [tr Tube] **dry tube** or clot activator → **serum**
+- [tr Not plasma] anticoagulated plasma holds **fibrinogen** → extra band, wrongly quantified
+- [tr Not haemolysed] haemoglobin → extra band
+- [tr Storage] if delayed: !!4 °C for up to one week!!
+@sec Techniques (slides 8–12)
+key: Agarose gel, stained and read by densitometer, gives 5 bands; capillary electrophoresis does it automatically and faster.
+cue: First support? | Gel? | Serum volume? | Migration time? | Stain? | Densitometer? | Capillary advantages?
+tags: [["sl", "Slides"]]
+- [fc Supports] blotting paper (first, 1937, Nobel Prize) · **agarose gel** now: more sensitive, the most used · 5 fractions
+- [fc Gel steps] gel in alkaline buffer · deposit **0.1 mL** of serum (several patients per gel) · migration **20 min** · stain with **amidoschwartz** · read with a **densitometer** · about **90 min** in all
+- [fc Densitometer] each band absorbs light · optical density ∝ stain ∝ % of protein · turned into a **peak**
+- [fc Capillary] migration in a thin capillary tube · **fully automated** · faster · one patient at a time → result the same day
+fig: S4.1
+@sec The normal profile (slides 13–16)
+key: Five fractions: albumin the biggest; A/G 1.2–1.8; total protein 60–80 g/L.
+cue: 5 fractions? | Which runs fastest? | Total protein? | A/G? | Albumin roles? | α1, α2? | γ? | Physiological changes?
+tags: [["ex", "asked 1×"]]
+| Fraction | Normal |
+| total protein | **60–80 g/L** · A/G **1.2–1.8** |
+| **albumin** | 32–50 g/L · 58 ± 5 % · fastest, most intense |
+| α1 globulins | 1–4 g/L · 3 ± 1.5 % |
+| α2 globulins | 6–10 g/L · 9 ± 3 % |
+| β globulins | 6–13 g/L · 14 ± 3 % |
+| γ globulins | 7–15 g/L · 16 ± 4 % |
+- [fc Albumin] the main protein · **transport** of molecules · acid–base buffer · !!oncotic pressure!!
+- [fc α1, α2] proteins of the **inflammatory reaction** (α1-antitrypsin, haptoglobin, α2-macroglobulin…)
+- [fc β] transferrin, C3 complement, β-lipoprotein
+- [fc γ] **immunoglobulins**: antibodies
+fig: S2.1
+- [fc Physiological] albumin ↓ in pregnancy and the elderly · α1, α2 ↑ in pregnancy, ↓ in the elderly · β ↑ in pregnancy and at 40–70 y · γ low in **infants** and the **elderly** (colostrum helps the newborn)
+@sec Four artefacts (slides 17–20)
+key: A dye bubble, CRP, haemoglobin and fibrinogen can all fake a peak.
+cue: Dye bubble? | CRP? | Haemolysis? | Fibrinogen?
+tags: [["sl", "Slides"]]
+- [cs Dye bubble] handling error → a **supernumerary peak** that mimics an abnormal protein
+- [cs CRP] in strong inflammation (100–150 mg/L) a small peak in the **γ zone** · check CRP and α2 ↑ · must disappear with the inflammation, otherwise think of a **malignant haemopathy**
+- [cs Haemoglobin] haemolysed sample → extra band, !!α2 split in two!!
+- [cs Fibrinogen] plasma instead of serum → extra band, abnormal peak in the **γ zone**
+fig: S6.1
+@sec Albumin, α1, α2, β changes (slides 21–25)
+key: Albumin falls when intake, synthesis or retention fail; α1 and α2 rise in inflammation; α2 soars in nephrotic syndrome.
+cue: Bisalbuminaemia? | 3 causes of low albumin? | α1 down? | α1 up? | α2 down? | α2 up? | β down? | β up?
+tags: [["ex", "asked 2×"]]
+- [cs Bisalbuminaemia] split albumin peak · two albumins · hereditary (permanent, harmless) or acquired (temporary: β-lactams in renal failure)
+- [cs Low albumin] !!low intake!! (malnutrition) · **low synthesis** (cirrhosis) · **loss** (nephrotic syndrome) · catabolism (severe inflammation)
+- [cs α1 ↓] congenital **α1-antitrypsin deficiency** · low-protein states
+- [cs α1 ↑] acute **inflammation** (with α2 ↑)
+- [cs α2 ↓] intravascular **haemolysis** (haptoglobin falls) · low-protein states
+- [cs α2 ↑] **inflammation** · !!nephrotic syndrome!! (α2-macroglobulin, with albumin very low)
+- [cs β ↓] low-protein states · **C3 consumption** in infection
+- [cs β ↑] usually moderate · **β–γ block** in alcoholic cirrhosis: polyclonal **IgA** from many plasma cell clones
+@sec The γ fraction (slides 26–31)
+key: Low γ = immune deficiency; dome = polyclonal (infection); narrow peak = monoclonal gammopathy → immunofixation.
+cue: Low γ: when? | Polyclonal? | Monoclonal? | Malignant examples? | What PEP cannot do? | Immunofixation? | 6 reasons to ask a PEP?
+tags: [["ex", "asked 3×"]]
+- [cs γ ↓] read with age and clinic · **infants** (physiological) · immune deficiency: primary, or secondary to **chemotherapy** or **corticotherapy**
+- [cs Polyclonal ↑] diffuse, **dome-shaped** · infection: several immunoglobulins rise (IgM, IgG)
+- [cs Monoclonal ↑] !!narrow-based peak!! · **malignant** (multiple myeloma: plasma cells destroy the long bones and make one Ig type) · with a lymphoma · or **benign** (elderly)
+- [ts Immunofixation] PEP cannot name the Ig type · serum laid on 6 tracks with anti-**IgG, IgA, IgM, κ, λ** antibodies · the monoclonal Ig shows as a narrow, intense band → Kahler, Waldenström…
+- [fc When to ask] high protein · unexplained high ESR · recurrent **bacterial** infections · bone pain or **hypercalcaemia** (myeloma) · inflammation · cirrhosis
+- [fc Limits] quick, easy · orients, ✗NOT a confirmatory diagnosis · follows treatment · assesses prognosis
+@memo
+- pH 8.6: all proteins negative → anode · albumin fastest.
+- Serum from a dry tube, not haemolysed, ≤ 1 week at 4 °C · ✗NOT an anticoagulated tube (fibrinogen).
+- Total 60–80 g/L · A/G 1.2–1.8 · albumin the largest fraction.
+- Albumin ↓: malnutrition, liver failure, nephrotic loss · ✗NOT ↑ in glomerular disease.
+- Inflammation: α1, α2 ↑ · nephrotic: α2 ↑↑ · ✗NOT albumin ↑.
+- Cirrhosis: β–γ block, IgA · ✗NOT narrow peak, ✗NOT IgG.
+- Immune deficiency: γ ↓ · narrow γ peak = monoclonal → immunofixation.
+@trap
+- {tp TRAP} Fibrinogen (plasma) and CRP can fake a peak in the γ zone.
+- {tp TRAP} Haemolysis splits the α2 band.
+- {tp TRAP} A dome-shaped γ rise is polyclonal (infection); only a **narrow** peak is monoclonal.
+- {tp TRAP} Low γ is normal in infants.
+- {cl CLINIC} Elderly patient, bone pain, hypercalcaemia, narrow γ peak → myeloma → immunofixation.
+- {cl CLINIC} Oedema, heavy proteinuria, very low albumin with a huge α2 → nephrotic syndrome.
+- {mn MNEMONIC} **A-1-2-B-G** from anode to cathode: Albumin, α1, α2, β, γ.
+@in3 At pH 8.6 all serum proteins are negative and migrate to the anode; a serum from a dry, non-haemolysed tube gives 5 peaks: albumin (the largest, made by the liver), α1, α2 (inflammation), β and γ (antibodies, lymphoid tissue), with total protein 60–80 g/L and A/G 1.2–1.8. Inflammation raises α1 and α2, the nephrotic syndrome drops albumin and raises α2, alcoholic cirrhosis gives a β–γ block (IgA), immune deficiency lowers γ, and a narrow γ peak is a monoclonal gammopathy to type by immunofixation.
+@cards
+# Principle and technique
+- All serum proteins except γ globulins are made by the {{liver}}.
+- γ globulins are made by the {{lymphoid}} tissue.
+- Proteins are {{amphoteric}}: their charge depends on pH.
+- The electrophoresis buffer pH is about {{8.6}}.
+- At alkaline pH all serum proteins migrate to the {{anode}}.
+- Electrophoresis needs serum from a {{dry}} tube.
+- Plasma adds a false band of {{fibrinogen}}.
+- A delayed sample keeps one week at {{4}} °C.
+- Gel bands are read by a {{densitometer}}.
+- Capillary electrophoresis is fully {{automated}}.
+# Normal profile
+- The largest fraction is {{albumin}}.
+- Normal total protein: 60–{{80}} g/L.
+- Normal A/G ratio: 1.2–{{1.8}}.
+- Albumin maintains the {{oncotic}} pressure.
+- α1 and α2 globulins are {{inflammatory}} proteins.
+- γ globulins are low in {{infants}} and the elderly.
+# Artefacts and patterns
+- Haemolysis splits the {{α2}} band.
+- Inflammation raises the α1 and {{α2}} fractions.
+- Nephrotic syndrome raises the {{α2}} fraction.
+- Low albumin may come from malnutrition, cirrhosis or {{nephrotic}} syndrome.
+- Intravascular haemolysis lowers α2 because {{haptoglobin}} falls.
+- Low α1 suggests α1-{{antitrypsin}} deficiency.
+- Alcoholic cirrhosis gives a {{β–γ}} block.
+- The β–γ block is due to polyclonal {{IgA}}.
+- Infection may consume the {{C3}} complement fraction.
+# Gamma
+- Immune deficiency lowers the {{γ}} fraction.
+- A dome-shaped γ rise is {{polyclonal}}.
+- A narrow γ peak is a {{monoclonal}} gammopathy.
+- Multiple myeloma makes one type of {{immunoglobulin}}.
+- The Ig type is identified by {{immunofixation}}.

@@ -1,0 +1,171 @@
+@figs F0
+@where Lecture 8 of Pr Kamal, the second organ. Urea comes from the liver (C7); the kidney also sets water and ions (C13), pH (C14) and calcium–phosphate (C11). Asked in JUN23 Q24–Q27, the mock and the shared set.
+@story
+# The nephron
+The [[nephron]] is the functional unit of the kidney: a **glomerulus** that filters and **tubules** that adjust. Its jobs: water–electrolyte balance, **acid–base** balance, elimination of **toxins**, and endocrine work: **renin** (blood pressure), **erythropoietin** (red cells) and **active vitamin D** (calcium–phosphate). The lab helps diagnose, grade and follow kidney disease (s3–4).
+# Creatinine: the filtration marker
+[[Creatinine]] is the waste of **muscle creatine**, so it reflects the **muscle mass**. Its level does not depend on diet, protein or hydration (unlike urea), so it reflects the !!glomerular filtration rate!!. Normal: men 9–12, women 6–11, child 3–8 mg/L (s5).
+# Urea and cystatin C
+**Urea** is made by the **liver** from ammonia (protein breakdown). Its level depends on filtration but also on **water intake** and **protein intake**, so it is taken fasting and read with creatinine. **Cystatin C**, made by all cells, is a **more accurate** marker than creatinine and an **early** one, useful when muscle mass is low (s6–7).
+# Other blood tests
+In kidney failure the kidney cannot excrete K⁺ (**hyperkalaemia**, vital danger above 6.5 mmol/L), loses bicarbonate (**acidosis**), and stops activating vitamin D: calcium falls, phosphate and **PTH** rise. Uric acid rises too (s8–12).
+# Urine tests
+Normal diuresis is **0.75–2 L/24 h**: below 0.6 L is oliguria, below 0.1 L anuria (acute failure), above 2.5 L polyuria. **Proteinuria** above 150 mg/24 h with a permanent character is pathological; **microalbuminuria** (30–300 mg/24 h) is the early sign of glomerular damage, for example in diabetes (s13–16).
+# Clearance and grading
+**Clearance = U × V / P**: the volume of plasma cleaned of a substance per minute. Creatinine clearance (110 ± 20 mL/min in women, 130 ± 20 in men) !!grades chronic kidney disease!!: 50–70 moderate, 20–50 significant, 5–20 severe, below 5 dialysis or transplant. Tubules are tested by the osmolar clearance and the concentration and dilution tests (s17–25).
+@chain From blood to diagnosis
+- blood: creatinine, urea (cystatin C)
+- ions, bicarbonate, calcium, phosphate, uric acid
+- urine: diuresis, proteinuria, microalbuminuria
+- creatinine clearance → stage of CKD
+- tubules: osmolar clearance, concentration and dilution tests
+@picture The kidney is a **coffee filter** (glomerulus) with a **sorting belt** (tubules). Creatinine is a grain that passes only through the filter: how fast it leaves tells how big the filter's holes are (GFR). Urea also passes, but its amount depends on what you ate and drank, so it is a noisier witness.
+@cya
+- What are the 2 parts of a nephron and its 4 roles?
+- Creatinine: origin, what it reflects, sampling, normal values?
+- Urea: origin, what changes it, sampling, normal value?
+- Cystatin C: advantages, indications, drawback?
+- What do uric acid, K⁺, bicarbonate, calcium and phosphate do in kidney failure?
+- Normal diuresis? Oliguria? Anuria? Polyuria?
+- Physiological, functional and pathological proteinuria? Microalbuminuria?
+- Define clearance and write its formula. Normal creatinine clearance?
+- Give the 4 grades of chronic kidney disease.
+- How are the tubules explored?
+@prof
+- JUN23 Q24: the nephron handles **water–electrolyte** balance, **acid–base** balance, **toxin** elimination · ✗NOT heart rate.
+- JUN23 Q25: urea is made by the **liver**, varies with **dietary protein** and **fluid intake** · ✗NOT the juxtaglomerular apparatus.
+- Set Q38 ⚠: urea is made from **ammonium**, varies with **diet** · ✗NOT made by the kidneys · ✗NOT "no fasting needed" (slide: fasting).
+- JUN23 Q26: cystatin C is **more accurate** than creatinine and an **early** marker · ✗NOT for high muscle mass (it is for **low** muscle mass) · ✗NOT more variable with age.
+- MOCK Q6: creatinine varies with **muscle mass**, reflects the **GFR**, is a waste with **renal elimination** · ✗NOT from ammonium in the liver (that is urea).
+- JUN23 Q27: chronic failure → **acid–base**, **calcium–phosphate** and **fluid–electrolyte** disorders · ✗NOT "no impact". Set Q37 ⚠: **calcium**, **uric acid** · ✗NOT thyroid hormones, cortisol.
+- MOCK Q22 = set Q39: diuresis **0.75–2 L**, falls with **low intake**, very low in **acute failure** · ✗NOT oliguria < 0.1 L (that is anuria) · ✗NOT higher with less drinking.
+- Set Q35 ⚠: clearance = **volume cleared per unit of time**, computed by **formulas** · ✗NOT tubular function · ✗NOT acute injury severity.
+- Set Q36: proteinuria ↑ = **kidney damage**, found by **strips** · ✗NOT physiological when permanent · ✗NOT pathological below 150 mg/24 h.
+@goal read creatinine, urea and cystatin C, interpret diuresis and proteinuria, compute a clearance and grade chronic kidney disease.
+@sec The nephron and its roles (slides 3–4)
+key: Glomerulus filters, tubules adjust; the kidney also makes renin, EPO and active vitamin D.
+cue: Functional unit? | 2 parts? | 4 roles? | 3 hormones?
+tags: [["ex", "asked 1×"]]
+- [fc Nephron] functional unit · **glomerulus** + **tubules** · diseases hit glomerular filtration or tubular function
+- [fc Roles] **water–electrolyte** balance · **acid–base** balance (constant pH) · elimination of **toxins** · endocrine and metabolic work
+- [fc Hormones] **renin** (blood pressure) · **erythropoietin** (red cells) · **active vitamin D** (calcium–phosphate)
+- [fc Lab] diagnosis, prognosis, follow-up of treatment and disease
+@sec Creatinine, urea, cystatin C (slides 5–7)
+key: Creatinine = muscle mass and GFR; urea = liver, diet and water; cystatin C = more accurate and early.
+cue: Creatinine origin? | Independent of? | Sampling? | Normal? | Urea origin? | Depends on? | Cystatin C? | Indications? | Drawback?
+tags: [["ex", "asked 4×"]]
+- [fc Creatinine] waste of **muscle creatine** · reflects muscle mass · !!independent of diet, protein and hydration!! · reflects the **GFR**
+- [tr Creatinine sampling] morning · avoid haemolysis, bilirubin · moderate fasting (acetoacetone)
+| Creatinine | Normal |
+| men | **9–12 mg/L** |
+| women | **6–11 mg/L** |
+| child | **3–8 mg/L** |
+- [fc Urea] nitrogen waste made by the !!liver from ammonia!! (protein catabolism) · read with creatinine
+- [fc Urea varies] GFR · **diuresis and water intake** (low intake → urea ↑) · **dietary protein** and protein catabolism
+- [ts Urea] **0.15–0.45 g/L** · sample **fasting** (rises after meals)
+- [fc Cystatin C] glycoprotein from **all cells** · !!more accurate than creatinine!! · less influenced by age, sex, muscle mass
+- [ts Cystatin C uses] **low muscle mass** (children, cirrhotics, elderly, malnourished) · **early** marker of renal failure · tubulopathies · 0.5–1 mg/L
+- [fc Drawback] more expensive → second-line · corticoids raise it
+@sec Other blood tests (slides 8–12)
+key: In kidney failure: uric acid, K⁺ and phosphate up; bicarbonate and calcium down; PTH up.
+cue: Uric acid? | Sampling? | Na⁺? | K⁺? | HCO₃⁻? | Osmolality? | Calcium, phosphate, PTH?
+tags: [["ex", "asked 2×"]]
+- [fc Uric acid] end product of **purine bases** · varies with diet, age, rhythm · ↑ in renal failure · fasting, purine-free diet 3 days · men 30–70, women 20–60 mg/L
+- [fc Sodium] main extracellular cation → plasma **osmolality**
+- [fc Potassium] main intracellular cation · !!hyperkalaemia!! frequent in acute failure (no excretion, acidosis) · **> 6.5 mmol/L = vital danger**
+- [fc Bicarbonate] chronic failure → **acidosis** (bicarbonate loss, less NH₄⁺ secreted)
+- [ts Osmolality] (Na + K) × 2 + urea + glucose = **290 ± 5 mOsm/L**
+- [fc Calcium–phosphate] no vitamin D activation → **calcium ↓**, **phosphate ↑**, !!PTH ↑!! (secondary hyperparathyroidism) · bone osteodystrophy
+@sec Urine tests (slides 13–16)
+key: Diuresis 0.75–2 L; proteinuria > 150 mg/24 h permanent is pathological; microalbuminuria 30–300 mg/24 h is the early warning.
+cue: Normal diuresis? | Polyuria? | Oliguria? | Anuria? | Proteinuria: screening? | Physiological? | Functional? | Pathological? | Microalbuminuria?
+tags: [["ex", "asked 3×"]]
+| Diuresis / 24 h | Meaning |
+| **0.75–2 L** | normal adult |
+| > 2.5 L | **polyuria**: acute or chronic failure, diabetes insipidus · or drinking a lot |
+| < 0.6 L | **oliguria** · or drinking little |
+| !!< 0.1 L!! | **anuria**: acute renal failure |
+- [fc Note] a normal diuresis does **not** prove normal kidney function
+- [ts Proteinuria] the most common urinary anomaly · screen with **reagent strips** (qualitative) · confirm on **24 h urine** (clean jar, antiseptic, cold)
+- [fc Physiological] **50–150 mg/24 h**
+- [fc Functional] moderate, **intermittent**, no kidney lesion (orthostatism, effort, hypertension)
+- [fc Pathological] !!> 150 mg/24 h and permanent!!
+- [ts Microalbuminuria] **30–300 mg/24 h** · early sign of **glomerular** damage · predicts nephropathy (diabetes)
+- [ts Urine ionogram] Na⁺/K⁺ normally **> 1** · follows renal failure · urinary creatinine 1–2 g/24 h (8.8–17.5 mmol) → clearance
+- [ts Urine urea, uric acid, calcium, phosphate] diet, catabolism, concentrating power · stone risk · chronic failure
+@sec Clearance and the GFR (slides 17–21)
+key: Clearance = U × V / P; creatinine clearance is the best index of kidney function and grades CKD.
+cue: GFR definition? | Clearance? | Formula? | Why creatinine clearance? | Normal? | Main error? | Grades?
+tags: [["ex", "asked 1×"]]
+- [fc GFR] volume of plasma crossing the glomerular capillary wall **per unit of time** · !!the best overall index!! of kidney function
+- [fc Clearance] volume of blood cleaned of a substance per unit of time · = GFR if the substance is neither reabsorbed nor secreted
+- [fc Formula] !!Clearance = U × V / P!! · U urine and P plasma concentration · V urine flow (mL/min)
+- [fc Creatinine clearance] **independent of diuresis**, measures filtration directly · = (urine creatinine / serum creatinine) × diuresis
+- [ts Normal] **110 ± 20 mL/min** (women) · **130 ± 20 mL/min** (men) · related to **1.73 m²** body surface
+- [tr Errors] mainly **incomplete urine collection** → replaced by formulas (MDRD) that use muscle mass
+| Creatinine clearance | Chronic kidney disease |
+| 50–70 mL/min | **moderate**, often silent |
+| 20–50 mL/min | **significant** |
+| 5–20 mL/min | **severe**: most disorders present |
+| < 5 mL/min | !!dialysis or transplant!! |
+@sec Tubular functions (slides 22–24)
+key: Water: osmolar clearance and the concentration and dilution tests; acid: bicarbonate, titratable acid, ammonia.
+cue: Osmolar clearance? | Concentration test? | Normal result? | Dilution test? | Normal result? | Acid–base?
+tags: [["sl", "Slides"]]
+- [fc Osmolar clearance] **OsmU × V / OsmP**: plasma cleaned of osmotically active substances per minute
+- [ts Concentration test] protein- and salt-rich diet, no drinking 8 p.m. to 8 a.m. · urine osmolality at 8 a.m. !!> 800 mOsm/kg!!
+- [ts Dilution test] water load **20 mL/kg** in 30–60 min · urine every hour for 5 h · one sample near **100 mOsm/kg** · 50 % of the load out in 2 h, 80 % in 5 h
+- [fc Acid–base] bicarbonate **reabsorption** · titratable acid (H⁺) excretion · **ammonia** secretion
+@memo
+- Nephron: water–electrolytes, acid–base, toxins, renin, EPO, vitamin D · ✗NOT heart rate.
+- Creatinine: muscle mass, GFR, renal waste · ✗NOT from ammonium.
+- Urea: liver, from ammonium · varies with protein and water intake · fasting sample · ✗NOT made by the kidney.
+- Cystatin C: more accurate, early, for low muscle mass · ✗NOT for high muscle mass.
+- Chronic failure: acidosis, K⁺ ↑, Ca ↓, P ↑, PTH ↑, uric acid ↑.
+- Diuresis 0.75–2 L · oliguria < 0.6 L · anuria < 0.1 L · ✗NOT oliguria < 0.1 L.
+- Proteinuria pathological > 150 mg/24 h, permanent · microalbuminuria 30–300 mg/24 h.
+- Clearance = U × V / P · CKD: 50–70 moderate, 20–50 significant, 5–20 severe, < 5 dialysis.
+@trap
+- {tp TRAP} Urea comes from the liver (ammonia); creatinine comes from muscle.
+- {tp TRAP} Cystatin C helps when muscle mass is **low**, not high.
+- {tp TRAP} Anuria is < 0.1 L/24 h; oliguria is < 0.6 L/24 h.
+- {tp TRAP} Clearance explores **glomerular** filtration, not the tubules.
+- {cl CLINIC} Diabetic with microalbuminuria 120 mg/24 h → early diabetic nephropathy.
+- {cl CLINIC} Chronic failure with K⁺ 6.8 mmol/L → vital emergency.
+- {mn MNEMONIC} **U-V-P**: "Urine × Volume / Plasma".
+@in3 The nephron (glomerulus + tubules) keeps water, ions and pH, removes toxins and makes renin, EPO and active vitamin D. Creatinine (muscle) reflects the GFR, urea (liver) also moves with protein and water intake, and cystatin C is the more accurate, early marker for low muscle mass. Diuresis 0.75–2 L (oliguria < 0.6, anuria < 0.1), proteinuria pathological above 150 mg/24 h, microalbuminuria 30–300 mg/24 h; creatinine clearance (U × V / P, about 120 mL/min) grades CKD down to dialysis below 5 mL/min.
+@cards
+# Nephron and blood
+- The functional unit of the kidney is the {{nephron}}.
+- The kidney makes renin, erythropoietin and active vitamin {{D}}.
+- Creatinine comes from muscle {{creatine}}.
+- Creatinine reflects the glomerular {{filtration}} rate.
+- Normal creatinine in men: {{9–12}} mg/L.
+- Urea is made by the liver from {{ammonia}}.
+- Urea rises when fluid intake is {{low}}.
+- Urea must be measured {{fasting}}.
+- Normal urea: 0.15–{{0.45}} g/L.
+- Cystatin C is more accurate than {{creatinine}}.
+- Cystatin C helps when muscle mass is {{low}}.
+- Uric acid is the end product of {{purine}} bases.
+# Failure
+- K⁺ above {{6.5}} mmol/L is a vital danger.
+- Chronic kidney failure causes metabolic {{acidosis}}.
+- In chronic kidney failure, calcium falls and {{PTH}} rises.
+- Plasma osmolality is about {{290}} mOsm/L.
+# Urine
+- Normal diuresis: 0.75–{{2}} L per 24 h.
+- Oliguria: diuresis below {{0.6}} L per 24 h.
+- Anuria: diuresis below {{0.1}} L per 24 h.
+- Polyuria: diuresis above {{2.5}} L per 24 h.
+- Proteinuria is pathological above {{150}} mg/24 h.
+- Microalbuminuria ranges from 30 to {{300}} mg/24 h.
+- Proteinuria is screened with reagent {{strips}}.
+# Clearance
+- Clearance = U × V / {{P}}.
+- Creatinine clearance in men: {{130}} ± 20 mL/min.
+- Clearance is related to a body surface of {{1.73}} m².
+- The main error of clearance is incomplete urine {{collection}}.
+- Creatinine clearance below {{5}} mL/min needs dialysis.
+- Concentration test: urine osmolality above {{800}} mOsm/kg.
+- Dilution test: water load of {{20}} mL/kg.

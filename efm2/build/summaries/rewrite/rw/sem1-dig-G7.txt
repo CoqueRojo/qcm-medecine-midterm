@@ -1,0 +1,143 @@
+@figs F0, F1
+@where Diarrhoea (G6) was about **too much water** in the stool. Dysentery is about an **inflamed rectum**: little or no stool, but mucus, pus and blood, with pain and false urges. Asked twice in MT25 (Q4 signs, Q5 causes). The rectal exam and colonoscopy come back in constipation (G8).
+@story
+# A syndrome, not a disease
+[[Dysentery]] is a clinical syndrome: **diffuse abdominal pain**, frequent bowel movements mixed with !!mucus, blood and/or pus!!, and **false bowel urges**. It reflects the reaction of the **rectum** to an inflammatory, infectious or neoplastic disorder (s3).
+# The pain and the urge
+Severe abdominal **cramps** radiate along the colon, often focused on the **left iliac fossa**, with an urgent desire to defecate. [[Tenesmus]] is the feeling of incomplete evacuation: a repeated, painful urge to pass stool, even when the rectum is empty (s6).
+# What comes out
+**False bowel urges**: a frequent need to pass stool with no faecal matter in the rectum, even right after a bowel movement. The evacuations are typically **non-faecal**: a whitish mucus with pus and blood. Many small, painful trips with almost nothing: unlike watery diarrhoea (s7).
+# The history finds the track
+Age, occupation, rural or urban life. IBD, immunosuppression (HIV, diabetes), tuberculosis, cancer, surgery. Drugs: !!recent antibiotics!!, immunosuppressants, chemotherapy or radiotherapy, antidiarrhoeals, laxatives. Travel to endemic areas, sick contacts, contaminated food or water, family history of colorectal cancer or IBD (s4–5).
+# Examine down to the rectum
+Look for **dehydration**, fever, tachycardia, hypotension (septic shock), fast breathing. The abdomen is tender, more in the lower part, with hyperactive bowel sounds. Then the !!rectal examination!!: anal lesions, a rectal mass, blood-stained mucus or pus (s8–12).
+# Tests: stool, blood, scope
+Blood tests are systematic: CBC, CRP, electrolytes, renal function (HIV if infections recur, C. difficile toxin after antibiotics). The **stool examination** (microscopy, culture) finds the bacterium or the amoeba. **Colonoscopy or sigmoidoscopy** confirms the inflammation and takes biopsies; CT only for severe or complicated cases (s13–17).
+@chain Dysentery, step by step
+- pain + mucus, blood, pus + false urges
+- history: travel, food, antibiotics, immunity
+- exam: dehydration, fever, rectal exam
+- stool exam + blood tests
+- scope + biopsies → the cause
+@picture The rectum is a **smoke detector** at the end of the colon. Whatever burns upstream (a germ, IBD, a tumour, radiation), it rings the same way: false alarms ("go now!") and smoke (mucus, pus, blood). Your job is to find the fire.
+@cya
+- The 3 elements of the definition? Which organ reacts?
+- Where is the pain? Define tenesmus. Define false urges.
+- What do the evacuations contain?
+- History: which medical, drug, exposure and family points?
+- Vital signs and what each suggests?
+- Abdominal and rectal findings?
+- Systematic blood tests? When C. difficile toxin? When HIV?
+- What do stool microscopy and culture find?
+- Role of colonoscopy? Indications of CT?
+- 3 infectious and 5 non-infectious causes?
+@prof
+- MT25 Q4: dysenteric syndrome = **bloody stool** + **tenesmus**; ✗NOT obstructive symptoms, ✗NOT vomiting.
+- MT25 Q5: causes = **infectious colitis** + **inflammatory colitis**; ✗NOT neurological disease ("autoimmune" is debated ⚠).
+- Conclusion: the diagnosis is !!primarily clinical!!; the work-up = **digital rectal exam + rectosigmoidoscopy + stool exam**; causes are inflammatory, infectious, neoplastic and post-radiation.
+@goal define dysentery, describe tenesmus and false urges, take the history, examine down to the rectum, order the stool and blood tests, and list the causes.
+@sec Definition and signs (slides 3, 6–7)
+key: Pain + small stools with mucus, blood and/or pus + false urges = the rectum reacts.
+cue: 3 elements? | Which organ reacts? | Pain? | Tenesmus? | False urges? | Evacuations?
+tags: [["ex", "asked 1×"]]
+- [fc Syndrome] diffuse abdominal pain · frequent bowel movements with !!mucus, blood and/or pus!! · **false bowel urges** · reaction of the **rectum** to inflammatory, infectious or neoplastic disorders
+| Sign | What the patient feels |
+| **abdominal pain** | severe **cramps** radiating along the colon, focus on the !!left iliac fossa!! · urgent desire to defecate |
+| **tenesmus** | incomplete evacuation · !!repeated, painful urge without passing stool!!, even with an empty rectum |
+| **false bowel urges** | frequent need to pass stool with **no faecal matter**, even just after a bowel movement |
+| **abnormal evacuations** | typically **non-faecal**: whitish mucus + pus + blood |
+@sec History (slides 4–5)
+key: Who, where, what was eaten, which drugs, which background.
+cue: Medical history? | Which drugs? | Travel and risk factors? | Family history?
+tags: []
+- [fc Patient] age · occupation · living environment (rural or urban)
+- [cs Medical] GI disease (**IBD**) · immunocompromised (HIV, diabetes) · tuberculosis exposure · chronic disease, cancer · abdominal surgery
+- [cs Drugs] !!recent antibiotics!! · immunosuppressants · chemotherapy, **radiotherapy** · antidiarrhoeals, laxatives
+- [cs Exposure] **travel** to tropical or endemic areas (parasites) · contacts with the same symptoms · contaminated food or water
+- [fc Family] colorectal cancer · IBD · infectious conditions
+@sec Associated signs and examination (slides 8–12)
+key: Severity first, then the abdomen, and always the rectum.
+cue: General signs? | Fever, tachycardia, hypotension mean? | Abdomen? | Rectal exam?
+tags: []
+- [sg Associated] fatigue · fever · weight loss · dehydration · by cause: vomiting, headache, myalgia, arthralgia
+- [sg Dehydration] dry mucous membranes · reduced skin turgor · sunken eyes
+| Vital sign | Suggests |
+| **fever** | infection |
+| tachycardia | dehydration or systemic infection |
+| !!hypotension!! | severe dehydration or **septic shock** |
+| fast breathing | dehydration or systemic involvement |
+- [sg Abdomen] diffuse tenderness, more in the **lower abdomen** · guarding if severe or complicated · **hyperactive** bowel sounds (more peristalsis)
+- [sg Rectal] inspection: abscess, fistula, fissure, haemorrhoids, prolapse · !!digital rectal exam!!: rectal mass, blood-stained mucus or pus
+- [sg Other] confusion or lethargy (severe dehydration, sepsis) · lymph nodes → infection or malignancy
+@sec Tests (slides 13–17)
+key: Blood tests are systematic; the stool exam is the key test; the scope confirms and takes biopsies.
+cue: Systematic blood tests? | When C. difficile toxin? HIV? | Stool microscopy and culture? | Colonoscopy? | CT?
+tags: []
+| Test | What for |
+| **blood** (systematic) | CBC · **CRP** · electrolytes, renal function · HIV if recurrent or persistent infections |
+| **C. difficile toxin** | !!recent antibiotic use!! |
+| stool **microscopy** | red and white blood cells, mucus, parasites (**Entamoeba histolytica**) |
+| stool **culture** | !!Shigella, Salmonella, Campylobacter, E. coli!! |
+| **colonoscopy / sigmoidoscopy** | confirms (inflammation, ulcers, bleeding) · targeted biopsies · guides treatment |
+| abdominal **CT** | severe or atypical signs · suspected perforation or abscess · unclear diagnosis |
+@sec Causes (slide 18)
+key: Infectious or not: germs, IBD, ischaemia, radiation, tumours.
+cue: Bacteria? | Parasite? | Virus? | 5 non-infectious causes?
+tags: [["ex", "asked 1×"]]
+- [cs Bacteria] **Shigella** · Salmonella · Campylobacter · Escherichia coli
+- [cs Parasite] !!Entamoeba histolytica!! = amoebic dysentery (infectious proctitis)
+- [cs Virus] **CMV**
+- [cs Inflammatory] **ulcerative colitis** · colonic Crohn's disease
+- [cs Tumours] colorectal **cancer** · colorectal polyp
+- [cs Other] **ischaemic** colitis · **radiation** colitis
+@sec Dysentery vs watery diarrhoea (G6, G7)
+key: Same toilet, different disease: look at the volume and the content.
+cue: Volume? | Content? | Rectal signs?
+tags: []
+| | Dysentery | Watery diarrhoea |
+| volume | small, frequent | large |
+| content | !!mucus, pus, blood!!, little faeces | water, faeces |
+| rectal signs | **tenesmus, false urges** | usually none |
+@memo
+- Dysentery = pain + mucus, blood, pus + false urges = the rectum reacts.
+- ✗NOT obstructive symptoms · ✗NOT defined by vomiting.
+- Tenesmus = painful urge with an empty rectum.
+- Pain along the colon, worst in the left iliac fossa.
+- Work-up: digital rectal exam + rectosigmoidoscopy + stool exam.
+- Recent antibiotics → C. difficile toxin.
+- Causes: infectious (Shigella, Salmonella, Campylobacter, E. coli, amoeba, CMV), inflammatory (UC, Crohn's), ischaemic, radiation, cancer · ✗NOT neurological.
+@trap
+- {tp TRAP} Tenesmus is an urge with an empty rectum, not large stools.
+- {tp TRAP} Hypotension with fever in dysentery = think septic shock.
+- {cl CLINIC} Dysentery after antibiotics → C. difficile toxin.
+- {cl CLINIC} Older patient with mucus and blood → colorectal cancer until the colonoscopy says otherwise.
+- {cw CHECK WITH PROF} MT25 Q5 "autoimmune": IBD is immune-mediated, but the slides only say "inflammatory" ⚠.
+@in3 Dysentery is a syndrome of the inflamed rectum: cramps along the colon (left iliac fossa), tenesmus, false urges and non-faecal evacuations of mucus, pus and blood. Take the history (travel, food, antibiotics, immunity, family), look for dehydration and septic shock, and always do the rectal exam. Blood tests are systematic, the stool exam (microscopy, culture) is key and colonoscopy confirms with biopsies; causes are infectious (Shigella, Salmonella, Campylobacter, E. coli, amoeba, CMV), inflammatory (UC, Crohn's), ischaemic, radiation and colorectal tumours.
+@cards
+# Definition and signs
+- Dysentery reflects the reaction of the {{rectum}}.
+- Dysentery: stools mixed with mucus, blood and/or {{pus}}.
+- Dysentery pain focuses on the left {{iliac fossa}}.
+- A painful urge to pass stool with an empty rectum = {{tenesmus}}.
+- Need to pass stool with no faecal matter in the rectum = false bowel {{urges}}.
+- Dysentery evacuations are typically {{non-faecal}}.
+# History and exam
+- Recent {{antibiotics}} point to C. difficile.
+- Travel to tropical areas points to {{parasites}}.
+- Fever in dysentery suggests an {{infectious}} cause.
+- Hypotension may mean severe dehydration or {{septic}} shock.
+- Bowel sounds in dysentery are {{hyperactive}}.
+- The digital rectal exam looks for a rectal {{mass}}, blood or pus.
+# Tests
+- Systematic blood tests: CBC, {{CRP}}, electrolytes, renal function.
+- After antibiotics, test the stool for C. difficile {{toxin}}.
+- Stool microscopy can find {{Entamoeba}} histolytica.
+- Stool culture looks for Shigella, Salmonella, {{Campylobacter}} and E. coli.
+- Colonoscopy confirms the diagnosis and takes {{biopsies}}.
+- CT is done if perforation or {{abscess}} is suspected.
+# Causes
+- Amoebic dysentery is caused by Entamoeba {{histolytica}}.
+- The viral cause of dysentery is {{CMV}}.
+- The IBD causes: ulcerative colitis and colonic {{Crohn's}} disease.
+- Radiotherapy can cause {{radiation}} colitis.
+- The diagnosis of dysentery is primarily {{clinical}}.
