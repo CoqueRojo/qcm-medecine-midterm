@@ -1,0 +1,116 @@
+@where B1: lipids and carbohydrates are the fuels, and ATP is the currency. Lecture 2 follows the first fuel, **glucose**: what carbohydrates are, how digestion turns them all into glucose, and the first step of burning it, [[glycolysis]]. B2b follows pyruvate into the mitochondrion.
+@story
+# Four jobs, one formula
+Carbohydrates are (CH₂O)ₙ, with n (the number of carbons) > 3: glucose has n = 6, so C₆H₁₂O₆ (s3). They are ==cellular structural components==, the ==backbone of nucleic acids== (deoxyribose and ribose are pentose sugars), they play a role in **cellular signalling**, and above all they are ==major sources of energy== (s3).
+# From single sugars to chains
+Dietary carbohydrates come as [[monosaccharides]], single sugars that are the monomers; **disaccharides** (2 monomers); **oligosaccharides** (3 to 10); and **polysaccharides** (> 10) (s4). The monosaccharides are **glucose, galactose and fructose**, all C₆H₁₂O₆ (hexoses) (s5). The disaccharides are **sucrose** (glucose + fructose: table sugar, candy, cake), **lactose** (galactose + glucose: milk) and **maltose** (glucose + glucose: wheat, peach, pears) (s7). ==Starch, cellulose and glycogen are all polymers of glucose== (s8).
+# Everything ends as glucose
+Monosaccharides arise mainly from the digestion of **starch** and disaccharides. Each disaccharide has its enzyme: **sucrase**, **lactase** (β-galactosidase) and **maltase** (s10). The small intestine and liver convert galactose and fructose into glucose: ==ultimately, all carbohydrate digestion generates glucose==. Normal blood glucose is **70 to 110 mg/dL** (0.7 to 1.1 g/L) (s6).
+# When an enzyme is missing
+Without lactase, lactose is not split in the small intestine; it reaches the large intestine, where ==bacterial fermentation== makes gas and acids, giving flatulence and abdominal pain (s12). The symptoms of **lactose intolerance** are nausea, diarrhoea, bloating and excessive gas, and abdominal cramps (s11). [[Cellulose]] is ==non-digestible==: the enzyme to digest it is lacking in humans. It slows digestion, prevents constipation, reduces food intake (it fills the stomach) and lowers the risk of heart disease; it is found in oats, nuts, peas and vegetables (s9).
+# Burning glucose
+Most dietary carbohydrates are burned as fuel within hours of absorption (s13). Glucose catabolism, C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O, is also called **oxidative carbohydrate metabolism**; its function is to ==transfer energy from glucose to ATP==. It is done in a series of small steps, each controlled by a separate enzyme, so that energy released in small, manageable amounts is transferred **as much as possible to ATP**; the rest is released as **heat** (s14). This oxidation of glucose to form ATP is [[cellular respiration]], and it has ==4 steps==: (1) glycolysis, (2) formation of acetyl coenzyme A, (3) the Krebs cycle, (4) the electron transport chain (s16).
+# Glycolysis
+Glycolysis is the series of conversions that occur when glucose enters the cell, in **10 steps** (s17, s32), in the ==cytoplasm== (s35). First, **hexokinase** transfers a phosphate from ATP to glucose, making **glucose 6-phosphate** (G6P). This keeps the intracellular glucose concentration low, so glucose keeps diffusing in, and it ==prevents sugar from leaving the cell==, since phosphorylated compounds cannot cross the membrane. G6P can be converted to fat or amino acids, polymerised into glycogen, or oxidised for energy (s32). Glycolysis invests 2 ATP to make fructose 1,6-bisphosphate, which splits; 4 ATP are then produced, so the ==net gain is 2 ATP per glucose==. End products: **2 pyruvic acid + 2 NADH + 2 ATP + 2 H⁺**. Some of glucose's energy is in the ATP, some in NAD⁺/NADH, some is lost as heat, but ==most of it remains in pyruvate== (s18).
+# Coenzymes carry hydrogen
+Enzymes remove **2 protons and 2 electrons** at a time and transfer them to coenzymes. This produces a **reduced coenzyme** with a higher free energy content than before, a ==temporary carrier== of the energy extracted from glucose (s22). **NAD⁺** (nicotinamide adenine dinucleotide), derived from **niacin** (vitamin B), binds two electrons but only one proton: NAD⁺ + 2 H → NADH + H⁺. **FAD** (flavin adenine dinucleotide), derived from **riboflavin**, binds two protons and two electrons: FAD + 2 H⁺ + 2 e⁻ → FADH₂ (s23).
+@chain One glucose through glycolysis
+- **hexokinase**: glucose → glucose 6-phosphate (trapped in the cell)
+- invest **2 ATP** → fructose 1,6-bisphosphate
+- split into 2 × 3-carbon molecules
+- make **4 ATP** + **2 NADH**
+- end: **2 pyruvate**, net **2 ATP** (most energy still in pyruvate)
+@picture Glycolysis is a **business start-up**: you invest 2 coins (2 ATP), get back 4 coins (4 ATP) and 2 vouchers (NADH) to cash later in the mitochondrion. The real treasure (pyruvate) is still unopened.
+@cya
+- Give the 4 roles of carbohydrates. Is "source of vitamin D" one?
+- Name the 3 disaccharides, their units, enzymes and foods.
+- Which polysaccharide can humans not digest, and what is it good for?
+- What happens in lactose intolerance?
+- Name the 4 steps of cellular respiration.
+- Glycolysis: where, how many ATP invested and made, end products?
+- What do NAD⁺ and FAD become, and which vitamin does each come from?
+@goal give the <b>4 roles</b> and the <b>classes</b> of carbohydrates, explain why <b>all digestion ends as glucose</b> and why <b>cellulose</b> is not digested, list the <b>4 steps</b> of cellular respiration, and balance <b>glycolysis</b> (cytoplasm, net 2 ATP + 2 NADH + 2 pyruvate).
+@sec Carbohydrates: roles and classes (slides 3–8)
+key: Carbohydrates build, sign, form nucleic acids and, above all, give energy; all big ones are chains of glucose.
+cue: 4 roles? | Formula? | 4 classes? | 3 monosaccharides? | 3 polysaccharides?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q9 · class 2026"]]
+| Role (slide 3) | Example |
+| **structural** components | cell structures |
+| **nucleic-acid backbone** | ribose, deoxyribose (pentoses) |
+| **cell signalling** | — |
+| **major energy source** | glucose |
+---
+| Class (slides 4–8) | Units | Examples |
+| **monosaccharide** | 1 | glucose, galactose, fructose (C₆H₁₂O₆) |
+| **disaccharide** | 2 | sucrose, lactose, maltose |
+| **oligosaccharide** | 3–10 | — |
+| **polysaccharide** | > 10 | **starch, cellulose, glycogen**: all glucose polymers |
+- [fc Formula] (CH₂O)ₙ, **n > 3**; glucose n = 6 (s3)
+@sec Digestion, lactose intolerance, cellulose (slides 6–12)
+key: Each disaccharide has its enzyme; all carbohydrates end as glucose; cellulose has no human enzyme.
+cue: Enzyme of each disaccharide? | Normal glycaemia? | Lactose intolerance? | Cellulose: why and what for?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q14 · class 2026"]]
+| Disaccharide | Units | Enzyme | Food |
+| **sucrose** | glucose + fructose | **sucrase** | table sugar, candy, cake |
+| **lactose** | galactose + glucose | **lactase** (β-galactosidase) | milk |
+| **maltose** | glucose + glucose | **maltase** | wheat, peach, pears |
+- [fc End product] intestine + liver turn galactose and fructose into glucose: **all carbohydrate digestion → glucose** (s6)
+- [fc Glycaemia] **70–110 mg/dL** = 0.7–1.1 g/L (s6)
+flow: no lactase > lactose reaches the large intestine > bacterial fermentation > gas + acids > !flatulence, bloating, cramps, diarrhoea
+- [fc Cellulose] **non-digestible** (no enzyme in humans) → slows digestion · prevents constipation · fills the stomach · ↓ heart disease (s9)
+- [fc Digestible] sucrose, maltose and starch ✓; cellulose ✗ (MT 2025 Q14)
+@sec Cellular respiration and glycolysis (slides 13–18, 31–32)
+key: Glucose burns in 4 steps; glycolysis, in the cytoplasm, gives 2 pyruvate, net 2 ATP and 2 NADH.
+cue: Equation? | 4 steps? | Where is glycolysis? | ATP in and out? | Products? | Role of hexokinase?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q11 · class 2026"]]
+### C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + ATP
+flow: 1. glycolysis > 2. acetyl-CoA formation > 3. Krebs cycle > !4. electron transport chain
+- [fc Why small steps] each step has its own enzyme, so energy goes **to ATP as much as possible**; the rest is heat (s14)
+- [fc Glycolysis] **cytoplasm**, 10 steps · 2 ATP invested, 4 made → **net 2 ATP** (s18)
+- [fc Products] **2 pyruvic acid + 2 NADH + 2 ATP + 2 H⁺**; most energy stays **in pyruvate** (s18)
+- [fc Hexokinase] glucose → **G6P**: keeps cell glucose low and **traps** it (phosphorylated sugars cannot leave) (s32)
+box trap TRAP:
+  > **Glycogenesis**, glycogenolysis and gluconeogenesis are **not** steps of cellular respiration. The 4 steps are glycolysis, acetyl-CoA, Krebs, electron transport chain.
+@sec Coenzymes NAD⁺ and FAD (slides 22–23)
+key: Coenzymes take 2 H at a time and become temporary energy carriers.
+cue: What do enzymes remove? | NAD⁺ comes from? | FAD comes from? | Their reduced forms?
+tags: []
+| Coenzyme | From | Takes | Becomes |
+| **NAD⁺** | **niacin** (vitamin B) | 2 e⁻ + 1 H⁺ (other H⁺ stays free) | **NADH + H⁺** |
+| **FAD** | **riboflavin** | 2 e⁻ + 2 H⁺ | **FADH₂** |
+- [fc Reduced] higher free energy than before → **temporary carriers** of energy from glucose (s22)
+box clin THE PROF SAID:
+  > "All carbohydrate digestion ends as glucose: this is important." Blood glucose is about **1 g/L**. He will **not** ask the 10 steps of glycolysis. The missing factor of the respiration equation is **ATP**, the aim of the reaction; CO₂ is the waste.
+@memo
+- Carbs: structure · nucleic acids · signalling · **energy**. ✗NOT vitamin D.
+- Sucrose (glc + fru, sucrase) · lactose (gal + glc, lactase) · maltose (glc + glc, maltase).
+- All carbs → **glucose** (0.7–1.1 g/L). Cellulose: **not digested**.
+- Respiration: glycolysis → acetyl-CoA → Krebs → ETC. ✗NOT glycogenesis.
+- Glycolysis: **cytoplasm**, net **2 ATP** + 2 NADH + 2 pyruvate.
+- NAD⁺ (niacin) → NADH + H⁺ · FAD (riboflavin) → FADH₂.
+@trap
+- {tp TRAP} Glycolysis makes **4** ATP but spends 2: the net gain is **2**.
+- {tp TRAP} Glycolysis does not need O₂ and happens in the **cytoplasm**; pyruvate enters the mitochondrion only if O₂ is present (B2b).
+- {tp TRAP} Starch and cellulose are both glucose chains; only the bonds differ, and humans lack the enzyme for cellulose.
+@in3 Carbohydrates ((CH₂O)ₙ) build cells, form the backbone of nucleic acids, signal, and above all give energy; disaccharides are split by sucrase, lactase and maltase, and all carbohydrate digestion ends as glucose (0.7–1.1 g/L), except cellulose, which humans cannot digest. Cellular respiration burns glucose in 4 steps (glycolysis, acetyl-CoA, Krebs, electron transport chain); glycolysis, in the cytoplasm, traps glucose as G6P and turns it into 2 pyruvate with a net 2 ATP and 2 NADH, while NAD⁺ and FAD carry the hydrogens as NADH and FADH₂.
+@cards
+# Carbohydrates
+- The general formula of carbohydrates is ({{CH₂O}})ₙ.
+- Ribose and deoxyribose are {{pentose}} sugars.
+- Glucose, galactose and fructose are {{monosaccharides}}.
+- Sucrose is made of glucose and {{fructose}}.
+- Lactose is made of galactose and {{glucose}}.
+- Lactose is split by {{lactase}}.
+- Starch, cellulose and glycogen are all polymers of {{glucose}}.
+- All carbohydrate digestion ultimately generates {{glucose}}.
+- Normal blood glucose is 70 to {{110}} mg/dL.
+- Humans lack the enzyme to digest {{cellulose}}.
+- In lactose intolerance, bacterial {{fermentation}} in the large intestine produces gas and acids.
+# Respiration
+- Cellular respiration occurs in {{4}} steps.
+- Glycolysis takes place in the {{cytoplasm}}.
+- The net gain of glycolysis is {{2}} ATP per glucose.
+- Hexokinase converts glucose into glucose {{6-phosphate}}.
+- After glycolysis, most of glucose's energy remains in {{pyruvate}}.
+- NAD⁺ is derived from {{niacin}}.
+- FAD is derived from {{riboflavin}}.
