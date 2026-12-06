@@ -22,6 +22,10 @@ const EFM2 = (() => {
   function load() {
     try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d && d.q) S = Object.assign({ q: {}, ex: [], pref: {} }, d); } catch (e) { }
     try { SESS = JSON.parse(localStorage.getItem(SKEY) || 'null'); } catch (e) { SESS = null; }
+    // a session saved by an older version of the site: repair it, or drop it
+    if (SESS && (typeof SESS !== 'object' || !Array.isArray(SESS.ids))) SESS = null;
+    if (SESS) { SESS.perm = SESS.perm || {}; SESS.sel = SESS.sel || {}; SESS.chk = SESS.chk || {}; SESS.i = Math.min(Math.max(0, +SESS.i || 0), Math.max(0, SESS.ids.length - 1)); }
+    if (!S.q || typeof S.q !== 'object') S.q = {}; if (!Array.isArray(S.ex)) S.ex = []; if (!S.pref || typeof S.pref !== 'object') S.pref = {};
   }
   let _st, _ac;
   function save() {
@@ -189,15 +193,40 @@ const EFM2 = (() => {
     </section>`;
   }
 
+  // Instagram, Snapchat, Facebook, TikTok… open links in their own little browser, where Google refuses to sign in
+  function inAppBrowser() {
+    const ua = navigator.userAgent || '';
+    if (/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Snapchat|musical_ly|TikTok|Bytedance|LinkedInApp|Line\/|MicroMessenger|Twitter|Pinterest|GSA\//i.test(ua)) return true;
+    if (/Android/i.test(ua) && /; wv\)/.test(ua)) return true;
+    return false;
+  }
+  const isIOS = () => /iPhone|iPad|iPod/i.test(navigator.userAgent || '') || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function signInError(e) {
+    const c = (e && e.code) || '';
+    if (/popup-blocked/.test(c)) return 'Your browser blocked the Google window. Tap “Continue with Google” again. If it is still blocked, allow pop-ups for this site (iPhone: Settings → Safari → turn off “Block Pop-ups”).';
+    if (/network-request-failed|timeout/.test(c)) return 'No connection to Google. Check your internet, then tap the button again.';
+    if (/web-storage-unsupported|operation-not-supported/.test(c)) return 'This browser does not let Google sign you in (private mode or blocked cookies). Open the site in Chrome or Safari, not in private mode.';
+    if (/unauthorized-domain/.test(c)) return 'Sign-in is not allowed from this address. Open the site from coquerojo.github.io.';
+    if (/too-many-requests/.test(c)) return 'Too many tries. Wait one minute, then try again.';
+    if (/account-exists|credential-already/.test(c)) return 'This Google account could not be used. Try another one.';
+    if (/disallowed|internal-error|invalid-credential/.test(c) && inAppBrowser()) return 'Google does not allow sign-in inside this app. Open the site in Chrome or Safari.';
+    return 'Sign-in did not work' + (c ? ' (' + c.replace('auth/', '') + ')' : '') + '. Reload the page and try again.';
+  }
   function loginView(err) {
     document.body.classList.add('gate');
     crumbs([]);
     const live = !!CFG;
+    const inApp = live && inAppBrowser();
+    const here = location.href.split('#')[0];
+    const chromeIntent = 'intent://' + here.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;end';
     $('#app').innerHTML = `<div class="login">${monitor(true)}
       <section class="signin">
         <h2>Sign in to start revising</h2>
         <p>Use your Gmail account. Your progress is saved with it, so you find it again on your phone and on your computer.</p>
         <button class="gbtn" id="gsign"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.2l7.9 6.2C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.2C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.8l7.9-6.2z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.2C6.6 42.6 14.6 48 24 48z"/></svg>Continue with Google</button>
+        ${inApp ? `<div class="inapp"><b>Open this page in ${isIOS() ? 'Safari' : 'Chrome'} first.</b> You opened the link inside an app (Instagram, Snapchat…), and Google blocks sign-in there.
+          ${isIOS() ? 'Tap ••• or the share button at the top or bottom, then “Open in Safari”. Or copy the link and paste it in Safari.' : `<a class="btn go" href="${esc(chromeIntent)}">Open in Chrome</a>`}
+          <button class="lk" id="cplink" type="button">Copy the link</button></div>` : ''}
         ${err ? `<p class="err">${esc(err)}</p>` : ''}
         ${live ? '' : `<p class="note">Preview: Google sign-in is not switched on yet. The button lets you in without an account, and your progress stays on this device.</p>`}
         <ul class="what"><li>${IC.book}<span><b>Course summaries</b> chapter by chapter, with the source lecture of each one</span></li>
@@ -206,9 +235,18 @@ const EFM2 = (() => {
       </section></div>`;
     $('#gsign').onclick = async () => {
       if (!live) { try { localStorage.setItem('efm2-guest', '1'); } catch (e) { } USER = { guest: true, name: '' }; return enter(); }
-      const b = $('#gsign'); b.disabled = true;
-      try { await window.EFM2Account.signIn(); } catch (e) { loginView('Sign-in did not work (' + ((e && e.code) || 'network') + '). Try again.'); }
-      if (b) b.disabled = false;
+      const b = $('#gsign');
+      if (!window.EFM2Account) return loginView('Google is still loading. Wait a second and tap again.');
+      b.disabled = true;
+      // never leave the button grey for ever if the Google window is lost
+      const unstick = setTimeout(() => { if (b) b.disabled = false; }, 15000);
+      try { await window.EFM2Account.signIn(); } catch (e) { clearTimeout(unstick); return loginView(signInError(e)); }
+      clearTimeout(unstick); if (b) b.disabled = false;
+    };
+    const cp = $('#cplink');
+    if (cp) cp.onclick = () => {
+      const ok = () => { cp.textContent = 'Link copied ✓'; };
+      try { navigator.clipboard.writeText(here).then(ok, () => prompt('Copy this link:', here)); } catch (e) { prompt('Copy this link:', here); }
     };
   }
 
@@ -459,7 +497,7 @@ const EFM2 = (() => {
         <div class="where">${d.where}</div>
         <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}</figure>`).join('')}</div>
         ${slides.length ? `<h3 class="lb">From the course slides</h3><div class="slides">${slides.map(x => `<figure><img src="${esc(x.img)}" alt="" loading="lazy"><figcaption>${x.cap}</figcaption></figure>`).join('')}</div>` : ''}
-        ${(d.chain || []).length ? `<div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}">${c}</li>`).join('')}</ol></div>` : ''}
+        ${(d.chain || []).length ? `<div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}"><span>${c}</span></li>`).join('')}</ol></div>` : ''}
         ${d.story.length ? '<h3 class="lb">The story, one idea at a time</h3>' : ''}
         <div class="story">${d.story.map(([t, x], k) => `<div class="stp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
         ${d.picture || d.cya.length ? `<div class="duo${d.picture && d.cya.length ? '' : ' one'}">${d.picture ? `<div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>` : ''}
@@ -573,7 +611,10 @@ const EFM2 = (() => {
     const again = () => modView(mid, fixedSub, null, prac);
     const fs = fixedSub && m.subs.find(x => x.id === fixedSub);
     if (fs && p.sub !== fs.id) { p.sub = fs.id; p.chs = null; }
-    if (onlyCh && m.chapters.some(c => c.id === onlyCh && c.sub === p.sub)) {
+    // a chapter without any question yet: show the whole sub-module instead of an empty list
+    const emptyCh = onlyCh && m.chapters.some(c => c.id === onlyCh && c.sub === p.sub) && !m.q.some(q => q.ch === onlyCh) ? chapter(m, onlyCh) : null;
+    if (emptyCh) { p.chs = null; save(); history.replaceState(null, '', subLink(mid, p.sub) + (prac ? '/practice' : '/exam')); }
+    if (onlyCh && !emptyCh && m.chapters.some(c => c.id === onlyCh && c.sub === p.sub)) {
       p.chs = [onlyCh];
       if (!m.q.some(q => q.ch === onlyCh && p.cats.includes(q.cat))) p.cats = [...new Set(p.cats.concat(m.q.filter(q => q.ch === onlyCh).map(q => q.cat)))];
       save(); history.replaceState(null, '', subLink(mid, p.sub) + (prac ? '/practice' : '/exam')); }
@@ -608,6 +649,8 @@ const EFM2 = (() => {
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>Exam, ${p.n || 'all'} questions in ${p.min} min</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
+    if (emptyCh) h += `<p class="nomatch">${esc(emptyCh.id)} ${esc(emptyCh.t)} has no ${prac ? 'practice' : 'prof'} question yet. Here are the other chapters.</p>`;
+    else if (!sel2.length) h += `<p class="nomatch">No question matches your choices. <button class="lk" data-reset="1">Show all the questions</button></p>`;
     // options, folded: sources, key, which questions, order, exam length
     h += `<details class="opts-box" ${p.open ? 'open' : ''} id="fbox"><summary>Options</summary><div class="ob">
       ${prac ? '' : `<div class="og"><span class="ol">Sources</span><div>${Object.entries(CAT).filter(([k]) => k !== 'gen').map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</div></div>
@@ -652,6 +695,8 @@ const EFM2 = (() => {
     const db = app.querySelector('[data-due]');
     if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); again(); };
+    const rs = app.querySelector('[data-reset]');
+    if (rs) rs.onclick = () => { const d = prac ? { cats: ['gen'], ks: ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: null, which: 'all' }); save(); again(); };
     app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); again(); };
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
       const exam = b.dataset.go === 'exam';
@@ -684,6 +729,7 @@ const EFM2 = (() => {
     if (SESS.mode === 'exam' && SESS.done) return examResult();
     const id = SESS.ids[SESS.i], q = QBY[id];
     if (!q) { SESS.ids = SESS.ids.filter(x => QBY[x]); SESS.i = 0; saveSess(); return qView(); }
+    if (!Array.isArray(SESS.perm[id]) || SESS.perm[id].length !== q.o.length) { SESS.perm[id] = q.o.map((_, k) => k); SESS.sel[id] = []; saveSess(); }
     const m = DATA[q.mod], s = sub(m, q.sub), c = chapter(m, q.ch);
     const perm = SESS.perm[id];
     const sel = SESS.sel[id] || [];
@@ -1075,7 +1121,8 @@ const EFM2 = (() => {
     try { [KEY, SKEY, 'efm2-owner'].forEach(k => localStorage.removeItem(k)); } catch (e) { }
   }
   function enter() { document.body.classList.remove('gate'); showMe(); route(); }
-  function loadScript(src) { return new Promise((ok, ko) => { const x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = ko; document.head.appendChild(x); }); }
+  // the version (set in index.html) makes every phone fetch the new files after an update, not an old copy
+  function loadScript(src) { return new Promise((ok, ko) => { const x = document.createElement('script'); x.src = src + (window.EFM2_V ? '?v=' + window.EFM2_V : ''); x.onload = ok; x.onerror = ko; document.head.appendChild(x); }); }
   async function boot() {
     if (!CFG) {
       let g = null; try { g = localStorage.getItem('efm2-guest'); } catch (e) { }
@@ -1084,20 +1131,29 @@ const EFM2 = (() => {
     }
     $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
     try { await loadScript('vendor/account.js'); } catch (e) { return loginView('Could not reach Google. Check your connection and reload.'); }
-    let first = true;
+    let first = true, authErr = null;
+    // the first answer of Firebase never comes on some blocked browsers: show the sign-in screen after a while
+    const nobody = setTimeout(() => { if (!USER && first) { first = false; loginView(); } }, 10000);
     window.EFM2Account.init(CFG, async u => {
-      if (!u) { USER = null; ACCT = null; showMe(); return loginView(); }
+      clearTimeout(nobody);
+      if (!u) { USER = null; ACCT = null; showMe(); first = false; return loginView(authErr ? signInError(authErr) : null); }
       // progress on this device belongs to one account: never carry it into another one
       let owner = null; try { owner = localStorage.getItem('efm2-owner'); } catch (e) { }
       if (owner && owner !== u.uid) forgetDevice();
       try { localStorage.setItem('efm2-owner', u.uid); } catch (e) { }
       USER = u; ACCT = null;
-      let cloud, ok = true;
-      try { cloud = await window.EFM2Account.load(u.uid); } catch (e) { ok = false; }
-      if (USER !== u) return;   // another account signed in while this one was loading
-      if (ok) { mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = u.uid; pushAccount(true); }
+      if (document.body.classList.contains('gate')) $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+      // read the saved progress; on a slow network, open the site after 6 s and merge it when it arrives
+      const read = window.EFM2Account.load(u.uid).then(c => ({ ok: true, c }), () => ({ ok: false }));
+      const got = cloud => {
+        if (USER !== u || !cloud.ok) return;   // another account signed in meanwhile, or the read failed: write nothing
+        mergeProgress(cloud.c); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = u.uid; pushAccount(true);
+      };
+      const r = await Promise.race([read, new Promise(ok => setTimeout(() => ok(null), 6000))]);
+      if (USER !== u) return;
+      if (r) got(r); else read.then(x => { got(x); if (USER === u && x.ok && !document.body.classList.contains('gate') && !location.hash.startsWith('#/q')) route(); });
       if (first || document.body.classList.contains('gate')) { first = false; enter(); }
-    });
+    }, e => { authErr = e; if (!USER) loginView(signInError(e)); });
   }
 
   /* ---------- router ---------- */

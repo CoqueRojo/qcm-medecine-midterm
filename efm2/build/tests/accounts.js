@@ -16,8 +16,8 @@ async function open(browser) {
   p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
   await p.exposeFunction('dbLoad', async uid => { if (DELAY[uid]) await new Promise(r => setTimeout(r, DELAY[uid])); return FAIL_LOAD ? 'FAIL' : (DB[uid] ? JSON.parse(JSON.stringify(DB[uid])) : null); });
   await p.exposeFunction('dbSave', async (uid, d) => { DB[uid] = d; });
-  await p.route('**/firebase-config.js', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
-  await p.route('**/vendor/account.js', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
+  await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
+  await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
   await p.goto(URL); await p.waitForTimeout(400);
   return p;
 }

@@ -977,3 +977,18 @@ i.mm{display:inline-block;width:40px;height:6px;border-radius:3px;margin:0 6px 1
 .lsum a{color:inherit}
 @media (max-width:760px){.radl li a{grid-template-columns:46px minmax(0,1fr) 90px}.radl .rb{grid-column:2/3;grid-row:2}.radl .rn{grid-column:3;grid-row:1}.radl .rm{grid-column:3;grid-row:2}}
 @media (max-width:760px){.radl .t b{white-space:normal;line-height:1.25}.rad-h h1{font-size:28px}}
+
+/* ---- same zoom on every page and every phone ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation}   /* no font boosting, no zoom on a double tap */
+html,body{overflow-x:clip}                                                              /* nothing wider than the screen can shift or shrink the page */
+@supports not (overflow:clip){body{overflow-x:hidden}}
+@media (pointer:coarse){select,.pick,.sv-pick,input.txt,textarea.txt{font-size:16px}}  /* iPhone zooms in on any field under 16 px */
+.chain li>span{min-width:0;overflow-wrap:break-word}
+/* sign-in helpers */
+.inapp{background:var(--warntint);color:#5c3d05;border-radius:4px;padding:12px 14px;margin:14px 0 0;font-size:14.5px;line-height:1.45}
+.inapp b{display:block;margin-bottom:4px;color:#4a3104}
+.inapp .btn{display:inline-block;margin:10px 10px 0 0}
+.inapp .lk{margin-top:10px}
+.nomatch{background:var(--warntint);color:#5c3d05;border-radius:4px;padding:10px 12px;margin:0 0 12px;font-size:14.5px}
+[data-theme=dark] .inapp,[data-theme=dark] .nomatch{background:#3a2c10;color:#f3dfb4}
+[data-theme=dark] .inapp b{color:#ffe6ad}
