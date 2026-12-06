@@ -1,0 +1,156 @@
+@where The neuron rests at −70 mV (N2a). Graded potentials add up at the axon hillock; if they reach **threshold**, the neuron fires an **action potential**, the signal that every later chapter uses: at synapses (N3a), in pain fibres (N4), in muscle (M3).
+@story
+# From graded to all-or-none
+Graded potentials are small, local and vary with the stimulus. Arising in the dendrites, they **converge on the axon hillock** and are summed. If the sum passes threshold (about ==−55 mV==), an [[action potential]] arises in the **trigger zone** (s61–64). Unlike a graded potential, the AP is **all-or-none**: the same size and the same pattern every time, and it travels to the terminal without dissipating (s65).
+# Two voltage-gated channels
+Both are closed at rest and are triggered at −50 to −55 mV. The **Na⁺** channel opens **rapidly** and then shuts by a separate **inactivation gate**. The **K⁺** channel opens **slowly** and closes slowly (s69–70). So Na⁺ rushes in first (Vm climbs to ==+30 mV==), then K⁺ leaves and Vm falls, briefly below rest (s67–68).
+# A runaway loop
+Depolarisation opens voltage-gated Na⁺ channels, Na⁺ enters, which depolarises more and opens more channels. This [[positive feedback]] guarantees a full spike once threshold is crossed. Repolarisation, driven by K⁺ efflux, works as a **negative feedback** (class quiz).
+# Two refractory periods
+While Na⁺ channels are open or inactivated, **no** other AP can occur: the **absolute** refractory period (rising phase and repolarisation). During the dip, only a **very large** stimulus can trigger one, because few Na⁺ channels are available and K⁺ is still leaving: the **relative** refractory period (s73–74). The fallen Na⁺ "dominoes" also force the AP to travel **one way**, down the axon (s77).
+# Faster: fat and wrapped
+Speed does !!not depend on stimulus strength!!. It rises with **axon diameter** (less resistance) and with **myelin**, which lets the signal leap from one [[node of Ranvier]] to the next: [[saltatory conduction]], from Latin *saltare*, "to leap" (s78–86). "The fatter the fiber, the faster it flies" (s84).
+# The story so far
+Na⁺ in depolarises, K⁺ out repolarises; the travelling AP is the **nerve impulse**. At the terminals it releases neurotransmitters, which make graded potentials in the next neuron's dendrites and soma; they are summed at its hillock, and the cycle starts again (s88).
+@chain One spike
+- graded potentials summed at the hillock reach **threshold** (≈ −55 mV)
+- voltage-gated **Na⁺** opens fast → Na⁺ **in** → up to +30 mV
+- Na⁺ **inactivates**; **K⁺** opens late → K⁺ **out** → down
+- K⁺ closes slowly → **after-hyperpolarisation**
+- back to **rest** −70 mV (leak channels, Na⁺/K⁺ pump)
+@picture A row of dominoes along the axon. Each one that falls (Na⁺ in) knocks over the next; a fallen domino must be set up again (refractory) before it can fall, so the wave only goes forward. Myelin means only the dominoes at the nodes have to fall, so the wave races ahead.
+@cya
+- Which ion and direction make the rising phase? The falling phase?
+- Compare the voltage-gated Na⁺ and K⁺ channels: opening speed, closing.
+- What is positive feedback in the AP, and what ends the spike?
+- Absolute vs relative refractory period: when, why, and what each allows?
+- Name the 2 factors that speed conduction. What is saltatory conduction?
+- Compare graded potentials and APs on 6 points.
+@prof
+- Speed of propagation is !!not related to stimulus strength!! (s78).
+- "The fatter the fiber, the faster it flies" (s84).
+- APs arise **only at the trigger zone** on the axon hillock (s89).
+- Space is limited: an axon that must be fast is both **large and myelinated** (s83).
+@goal name the <b>phases</b> of the AP and the <b>channel</b> behind each, explain <b>all-or-none</b>, <b>positive feedback</b>, <b>inactivation</b> and the <b>refractory periods</b>, explain what <b>speeds conduction</b>, and compare <b>graded potentials with APs</b>.
+@sec Threshold and the trigger zone (slides 61–66)
+key: Graded potentials converge on the axon hillock and are summed; past threshold (~ −55 mV) an all-or-none AP starts there.
+cue: Where are GPs summed? | Threshold value? | Excitatory vs inhibitory GP? | 6 features of an AP?
+tags: []
+- [sg Graded potentials] small deviations from −70 mV · **graded**: size depends on stimulus strength · **localised** · mostly in dendrites and cell body · depolarising (excitatory) or hyperpolarising (inhibitory) (s61–62)
+- [ts Summation] GPs **converge on the axon hillock** and are **summed** · sum > threshold (usually ==≈ −55 mV==) → AP in the **trigger zone** (s63)
+- [sg Action potential] large, fast, long-distance · starts at one site and propagates down the whole cell **without dissipating** · **same magnitude** every time (all-or-none) · same pattern every time · **one-way** toward the synaptic terminal (s65)
+- [fc Requirements] a resting membrane potential (gradients), voltage-gated **Na⁺ and K⁺** channels, and a stimulus that reaches threshold (learning objectives, s2) · excitable cells: neurons, muscle and some gland cells {bs BEYOND THE SLIDES}
+@sec The 6 phases and their channels (slides 67–72)
+key: Na⁺ IN takes you UP; K⁺ OUT brings you DOWN.
+cue: Name the 6 phases. | Channel state at each? | Peak value?
+tags: [["ex", "◎ MT25 Q8, Q14"]]
+| Phase | What the channels do | Vm |
+| 1 rest | K⁺ leak open · voltage-gated Na⁺ and K⁺ closed · gradients kept by the Na⁺/K⁺ pump | ==≈ −70 mV== |
+| 2 threshold | graded potentials reach threshold | ==≈ −55 mV== (slide 68 draws −50) |
+| 3 __rising phase__: depolarisation | __voltage-gated Na⁺ channels open rapidly; Na⁺ rushes IN__ | up to ==≈ +30 mV== |
+| 4 falling phase: repolarisation | Na⁺ channels **inactivate**; voltage-gated K⁺ open (delayed); **K⁺ OUT** | falls back |
+| 5 dip: after-hyperpolarisation | K⁺ channels close slowly | below −70 mV |
+| 6 return to rest | Na⁺ channels reset to closed | −70 mV |
+---
+| | Voltage-gated Na⁺ | Voltage-gated K⁺ |
+| at rest | closed | closed |
+| opens | **rapidly** at −50 to −55 mV | **slowly** (delayed) at −50 to −55 mV |
+| closes | by a separate **inactivation gate** | slowly |
+@sec Positive feedback, all-or-none, inactivation (slides 65, 70–72)
+key: Na⁺ entry opens more Na⁺ channels (positive feedback); the inactivation gate ends the spike.
+cue: Which phase = positive feedback? | Fewer Na⁺ channels → ? | Closed vs inactivated?
+tags: [["cq", "QUIZ Q4, Q5"]]
+- [ts Rising phase] __[[positive feedback]]__: depolarisation → more Na⁺ channels open → more Na⁺ in → more depolarisation
+- [ts Falling phase] K⁺ efflux pulls Vm back: __negative feedback__ (quiz key)
+- [sg All-or-none] the AP fires fully or not at all; !!a stronger stimulus does not make a bigger AP!!
+- [cs Fewer Na⁺ channels] __smaller amplitude, because less Na⁺ can enter__ (quiz Q5)
+| Na⁺ channel state | Activation gate | Inactivation gate |
+| (a) closed but **able to open** (rest) | closed | open |
+| (b) open (activated) | open | open |
+| (c) closed and **not able to open** (inactivated) | open | closed |
+- [fc Reset] the inactivation gate reopens (and the activation gate closes) only after repolarisation (s72)
+@sec Refractory periods (slides 73–74)
+key: Absolute: no AP possible. Relative: only a very large stimulus works.
+cue: Absolute: when, why? | Relative: when, why? | 2 consequences?
+tags: []
+| Period | When | Why | What can fire |
+| [[absolute refractory period]] | rising phase + repolarisation | Na⁺ channels maximally **open or inactive** | !!nothing!! |
+| [[relative refractory period]] | the dip (after-hyperpolarisation) | few Na⁺ channels available, **K⁺ still leaving** | only a **very large** stimulus |
+- [fc Consequence 1] limits the overlap of APs → a **maximum firing rate**
+- [fc Consequence 2] the inactivated patch behind the AP cannot refire → **one-way** propagation down the axon (s77)
+@sec Propagation along the axon (slides 75–80, 88)
+key: Each patch brings the next to threshold (domino effect): no loss of strength, one direction.
+cue: Why does the AP not fade? | Why one way? | What happens at the terminal?
+tags: [["cq", "QUIZ Q6, Q7"]]
+flow: Na⁺ enters one patch > local current depolarises the next patch > threshold > its Na⁺ channels open > !new AP further down
+- [ts No fading] the AP regenerates at each patch → same size all the way · in a branching axon a __normal full AP enters every branch__
+- [ts One way] the Na⁺ channels just behind are inactivated ("the dominoes have fallen") (s77)
+- [ts Both ways] stimulated in the **middle** of a resting axon, the AP spreads __in both directions__ (both electrodes record it) (class quiz Q6)
+- [fc At the terminal] the travelling AP (**nerve impulse**) releases neurotransmitters at the synaptic end bulbs → graded potentials in the next neuron (s88)
+@sec Conduction velocity: diameter and myelin (slides 78–87)
+key: Speed rises with axon diameter and myelin, not with stimulus strength. Saltatory = node to node.
+cue: 2 factors? | Who makes myelin? | Why saltatory is faster and cheaper? | A, B, C fibres?
+tags: [["sl", "20/20"]]
+- [cs Diameter] large axons = **low resistance**, up to ==120 m/s== (to skeletal muscle) · small axons = high resistance, as low as ==0.7 m/s== (to digestive organs) (s83)
+- [cs Myelin] lipid-rich layer from **oligodendrocytes (CNS)** or **Schwann cells (PNS)**, up to ==300 layers== · no channels or ion flow under it · gaps = **nodes of Ranvier** (s81)
+- [ts Saltatory] voltage-gated Na⁺ and K⁺ channels **concentrated at the nodes** → charge moves only there → the AP **jumps** node to node · faster, and **fewer Na⁺/K⁺ pumps** needed · unmyelinated axons: **continuous** conduction, patch by patch (s85)
+| Fibre | Diameter | Speed | Myelin | Carries |
+| **A** (largest) | ==5–20 µm== | ==130 m/s== | myelinated, somatic | sensory + motor to skeletal muscle |
+| **B** (medium) | ==2–3 µm== | ==15 m/s== | myelinated, visceral | sensory + autonomic preganglionic |
+| **C** (smallest) | ==0.5–1.5 µm== | ==2 m/s== | !!unmyelinated!! | sensory + autonomic motor |
+box mn MNEMONIC:
+  > **A**ll-star athletes (fast, skeletal muscle), **B**ackstage organs (preganglionic), **C**rawling (slow, unmyelinated).
+@sec Graded potential vs action potential (slide 89)
+key: GP: dendrites and soma, ligand or mechanical channels, local, size ∝ stimulus, no refractory period.
+cue: Compare origin, channels, conduction, amplitude, duration, refractory period.
+tags: [["ex", "◎ MT25 Q11"]]
+| | Graded potential (GP) | Action potential (AP) |
+| origin | dendrites and cell bodies | only the **trigger zone** on the axon hillock |
+| channels | ligand- or mechanically gated | voltage-gated |
+| conduction | **localised**, not propagated | propagates over the axon surface |
+| amplitude | __varies with stimulus strength__ | constant (all-or-none) |
+| duration | as long as the stimulus lasts | always the same |
+| refractory period | none | yes, because of the voltage-gated channels |
+@memo
+- Rising phase = **Na⁺ in**. ✗NOT Ca²⁺ out, Na⁺ out or Cl⁻ in. Falling phase = **K⁺ out**.
+- Na⁺ channel opens **fast** and inactivates; K⁺ channel opens **slowly** and closes slowly.
+- Depolarisation = **positive** feedback; repolarisation = **negative** feedback.
+- Absolute refractory = Na⁺ open or inactivated; relative = only a very large stimulus works.
+- Faster = **larger + myelinated** (saltatory), never "stronger stimulus".
+- GP = proportional to the stimulus. ✗NOT all-or-none, constant or self-propagating.
+@trap
+- {tp TRAP} A bigger stimulus gives **more APs per second**, never a bigger AP.
+- {tp TRAP} Inactivated is not the same as closed: an inactivated Na⁺ channel cannot reopen until repolarisation.
+- {tp TRAP} At a branch point the AP does not split: each branch gets a full AP.
+- {tp TRAP} The Na⁺/K⁺ pump keeps the gradients; it does not make the spike.
+@in3 Graded potentials summed at the axon hillock reach threshold (≈ −55 mV) and trigger an all-or-none AP: voltage-gated Na⁺ channels open fast (positive feedback, up to +30 mV), then inactivate while slow K⁺ channels let K⁺ out, causing repolarisation and a dip below rest. Inactivated Na⁺ channels make the absolute refractory period and the lingering K⁺ current the relative one, which limits firing rate and keeps the AP moving one way. Conduction is faster in larger and myelinated axons (saltatory conduction between nodes of Ranvier: A fibres 130 m/s, C fibres 2 m/s), whereas graded potentials stay local, vary with the stimulus and have no refractory period.
+@cards
+# Threshold and phases
+- Graded potentials are summed at the {{axon hillock}}.
+- The threshold of a neuron is usually about {{−55}} mV.
+- The rising phase is caused by Na⁺ moving {{into}} the cell.
+- The falling phase is caused by {{K⁺}} leaving the cell.
+- The AP peaks at about {{+30}} mV.
+- The dip below rest is called {{after-hyperpolarisation}}.
+# Channels and feedback
+- Voltage-gated Na⁺ channels open {{rapidly}}; K⁺ channels open slowly.
+- Na⁺ channels close by a separate {{inactivation}} gate.
+- Depolarisation results from a {{positive}} feedback.
+- Fewer Na⁺ channels give a {{smaller}} AP amplitude.
+- A stronger stimulus does not make a {{bigger}} AP.
+# Refractory periods
+- During the {{absolute}} refractory period no AP can occur.
+- The relative refractory period occurs during the {{dip}} (after-hyperpolarisation).
+- Refractory periods force the AP to travel in {{one}} direction.
+# Conduction
+- Conduction speed is not related to stimulus {{strength}}.
+- Large axons conduct up to {{120}} m/s.
+- Myelin in the CNS is made by {{oligodendrocytes}}.
+- In myelinated axons the channels are concentrated at the {{nodes of Ranvier}}.
+- Saltatory comes from the Latin saltare, "to {{leap}}".
+- C fibres are {{unmyelinated}} and conduct at about 2 m/s.
+- A fibres are 5–20 µm and conduct at about {{130}} m/s.
+# GP vs AP
+- APs arise only at the {{trigger zone}}.
+- Graded potentials are produced by ligand- or {{mechanically}} gated channels.
+- Graded potentials have no {{refractory}} period.
