@@ -5,22 +5,26 @@ import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRe
 import { getFirestore, doc, getDoc, setDoc } from 'firebase/firestore/lite';
 
 let auth = null, db = null;
+const provider = () => { const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' }); return p; };
 window.EFM2Account = {
-  init(cfg, onUser) {
+  // onUser(user|null); onError(error) for a sign-in that came back from Google with an error
+  init(cfg, onUser, onError) {
     const app = initializeApp(cfg);
     auth = getAuth(app);
     db = getFirestore(app);
     setPersistence(auth, browserLocalPersistence).catch(() => {});
-    getRedirectResult(auth).catch(() => {});
+    getRedirectResult(auth).catch(e => { if (onError) onError(e); });
     onAuthStateChanged(auth, u => onUser(u ? { uid: u.uid, name: u.displayName || '', email: u.email || '', photo: u.photoURL || '' } : null));
   },
+  // The pop-up is the only way that works on every browser: GitHub Pages cannot host Firebase's
+  // sign-in helper, so a full-page redirect would come back signed out on Safari and on browsers
+  // that block third-party storage. A redirect is used only where pop-ups cannot exist at all.
   async signIn() {
-    const p = new GoogleAuthProvider();
-    p.setCustomParameters({ prompt: 'select_account' });
-    try { await signInWithPopup(auth, p); }
+    try { await signInWithPopup(auth, provider()); }
     catch (e) {
-      if (e && /popup-blocked|operation-not-supported/.test(e.code || '')) return signInWithRedirect(auth, p);
-      if (e && /popup-closed|cancelled-popup/.test(e.code || '')) return;
+      const c = (e && e.code) || '';
+      if (/operation-not-supported-in-this-environment/.test(c)) return signInWithRedirect(auth, provider());
+      if (/popup-closed-by-user|cancelled-popup-request|user-cancelled/.test(c)) return;
       throw e;
     }
   },

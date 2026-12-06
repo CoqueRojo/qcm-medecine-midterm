@@ -15,3 +15,9 @@ Key status: `off` = official key, `sl` = no official key (answer from the slides
   (`npm i firebase esbuild && npx esbuild account-src.js --bundle --minify --format=iife --outfile=../vendor/account.js`).
   Paste the web app config in `firebase-config.js`. While it is `null`, the site runs in preview mode (no real sign-in).
   Progress is saved in Firestore at `progress/<uid>` (rules: a user reads and writes only their own document), merged question by question with the progress already on the device.
+  Sign-in uses the Google pop-up only (a redirect comes back signed out on Safari: GitHub Pages cannot host Firebase's `/__/auth/` helper).
+  Apps' own browsers (Instagram, Snapchat, Facebook, TikTok, Android `wv`) get a box asking to open Safari / Chrome, because Google refuses sign-in there.
+  If the saved progress takes more than 6 s to load, the site opens anyway and merges it when it arrives.
+- Cache: `index.html` sets `window.EFM2_V` and adds `?v=` to every file. Change that date when you publish a change, so phones fetch the new files.
+- Phone zoom: no field under 16 px on touch screens (iPhone zooms in), `touch-action: manipulation` (no zoom on a double tap), `overflow-x: clip` on the page.
+- Tests: `build/tests/accounts.js` (two accounts, two devices) and `build/tests/friend.js` (a new person on a phone: app browsers, blocked pop-up, slow network, chapters without questions, old saved data, 360 px screens).
