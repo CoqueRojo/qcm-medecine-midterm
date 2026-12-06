@@ -1,0 +1,103 @@
+@where F1 gave the chain of command. This chapter opens one target gland: the adrenal, the stress gland on top of each kidney, with four factories inside. Know which layer makes what, because the crisis in F3 is two of those factories stopping.
+@story
+# The stress gland
+The adrenal gland produces **catecholamines and steroid hormones** and has a ==major role in the stress response== (s11).
+# Salt, sugar, sex
+The cortex has three layers (s11). The outer [[zona glomerulosa]] makes mineralocorticoids, mainly **aldosterone**. The middle [[zona fasciculata]] makes the glucocorticoid **cortisol**. The inner [[zona reticularis]] makes male sex hormones (**androgens**), mainly DHEA and androstenedione. Inside sits the **medulla** (s12).
+# The cortisol axis
+The hypothalamus releases **CRH**, the pituitary **ACTH**, and the cortex builds its steroids from **cholesterol**; **cortisol feeds back** to switch off both the hypothalamus and the pituitary (s13).
+# Cortisol raises sugar and holds the pressure
+**Cortisol** breaks muscle protein into amino acids, drives liver **gluconeogenesis** and inhibits insulin-stimulated glucose uptake, so ==blood glucose rises==. It deposits fat centrally, resorbs bone, raises GFR (water diuresis), and ==maintains arterial tone and blood pressure with noradrenaline==. It is **anti-inflammatory** and **anti-allergic** (s14).
+# Aldosterone keeps salt
+**Aldosterone** is stimulated by low blood volume (blood loss), renal factors (renin → angiotensin II) and ==hyperkalaemia==, and inhibited by **atrial natriuretic peptide**. In the kidney tubule it keeps **sodium and water** and excretes **potassium and hydrogen ions**; it does the same in sweat glands, salivary glands and intestine, raising ECF volume and supporting blood pressure (s15).
+# The medulla is a sympathetic outpost
+The medulla is activated by the **sympathetic nervous system** and releases adrenaline and noradrenaline (cortisol stimulates the conversion of noradrenaline to adrenaline). Effects: ↑ blood pressure, ↑ cardiac output, ↑ metabolic rate, bronchial dilation, intestinal inhibition, glycogenolysis (hyperglycaemia), lipolysis, CNS excitability (s16).
+@chain A sudden stress
+- **hypothalamus** → CRH
+- **pituitary** → ACTH
+- **zona fasciculata** → cortisol ↑
+- glucose ↑, arterial tone held **with noradrenaline**
+- cortisol **feeds back** → CRH and ACTH ↓
+@picture From outside in: **Salt, Sugar, Sex**, then the **Speed** of adrenaline in the core (Glomerulosa, Fasciculata, Reticularis, Medulla: "**G**o **F**ind **R**ex's **M**edal").
+@cya
+- Which layer makes aldosterone, cortisol and androgens? What does the medulla make?
+- Draw the CRH–ACTH–cortisol axis with its feedback.
+- Give 5 actions of cortisol. Which one matters most for blood pressure?
+- What stimulates aldosterone, what inhibits it, and what does it exchange in the tubule?
+- Give 5 effects of the adrenal medulla.
+@goal name the 3 cortical zones and their hormones, draw the cortisol axis, list the actions of cortisol and aldosterone, and say what the medulla does.
+@sec The adrenal gland: four factories
+key: Salt outside, sugar in the middle, sex deeper, adrenaline in the core.
+cue: Which zone makes what? | What drives the cortisol axis, and what switches it off?
+tags: []
+| Layer (slides 11–12) | Hormone | In one line |
+| **zona glomerulosa** (outer) | **aldosterone** (mineralocorticoid) | salt and water kept, potassium lost |
+| **zona fasciculata** (middle) | **cortisol** (glucocorticoid) | sugar, blood pressure, anti-inflammatory |
+| **zona reticularis** (inner) | **androgens**: DHEA, androstenedione | male sex hormones |
+| **medulla** | adrenaline, noradrenaline | sympathetic response |
+flow: Hypothalamus: CRH > Pituitary: ACTH > Adrenal cortex: cholesterol → steroids > !Cortisol > feedback switches off CRH and ACTH
+- [bs BEYOND THE SLIDES] Steroid drugs taken for a long time switch the axis off from outside, so the gland stops making cortisol; stopping them suddenly is a classic road to the adrenal crisis of F3.
+@sec Actions of cortisol
+key: Cortisol raises glucose, holds the blood pressure with noradrenaline, and calms inflammation.
+cue: Effects on glucose, fat, bone, kidney, vessels, immunity?
+tags: []
+| Target (slide 14) | Effect of cortisol |
+| **glucose** | muscle protein → amino acids → liver **gluconeogenesis**; inhibits insulin-stimulated glucose uptake by muscle and fat → **blood glucose ↑** (and insulin output ↑) |
+| **fat, muscle, bone** | central fat deposition · muscle wasting · bone matrix resorption, calcium released |
+| **kidney** | ↑ GFR (water diuresis) · ↑ calcium excretion · potassium loss, sodium retention |
+| **vessels** | **maintains arterial tone and blood pressure with noradrenaline** |
+| **immunity** | **anti-inflammatory** (↓ interleukins, ↓ neutrophil recruitment and phagocytosis), lymphocyte lysis, antibody production eventually ↓, **anti-allergic** |
+| **other** | ↓ fibroblast proliferation and connective tissue · ↑ neural excitability |
+box rem REMEMBER:
+  > Without cortisol, noradrenaline cannot hold the vessels: that is why an adrenal crisis gives a shock that does not answer fluids and vasopressors (F3).
+@sec Actions of aldosterone
+key: Aldosterone keeps sodium and water and throws out potassium and acid.
+cue: What stimulates aldosterone? What inhibits it? | What does it exchange, and where?
+tags: []
+| (slide 15) | Factors |
+| **stimulated by** | ↓ blood volume (blood loss) · renal factors: renin → **angiotensin II** · **hyperkalaemia** |
+| **inhibited by** | **atrial natriuretic peptide** (cardiac factor) |
+| **kidney tubule** | **Na⁺ and water retained**; **K⁺ and H⁺ excreted** |
+| **elsewhere** | same exchange in sweat glands, salivary glands and intestine |
+| **result** | ↑ ECF volume and sodium → supports blood pressure |
+@sec The adrenal medulla
+key: The medulla is a sympathetic outpost that floods the blood with adrenaline.
+cue: What activates it? | Its effects on the body?
+tags: []
+- [fc Activation] by the **sympathetic nervous system** (splanchnic nerves); releases **adrenaline and noradrenaline**; cortisol stimulates the conversion of noradrenaline into adrenaline (s16)
+- [fc Effects] ↑ **blood pressure** · ↑ **cardiac output** · ↑ metabolic rate · **bronchial dilation** · intestinal inhibition · **glycogenolysis → hyperglycaemia** · lipolysis → free fatty acids · ↑ CNS excitability
+@memo
+- Glomerulosa → **aldosterone** · fasciculata → **cortisol** · reticularis → **androgens**. ✗NOT cortisol from the glomerulosa.
+- Cortisol holds the blood pressure **with noradrenaline**.
+- Cortisol **raises** blood glucose (gluconeogenesis, blocks insulin-driven uptake).
+- Aldosterone keeps **Na⁺ and water**, loses **K⁺ and H⁺**. ✗NOT keeps potassium.
+- **Hyperkalaemia** stimulates aldosterone; ANP inhibits it.
+- The medulla makes catecholamines, not steroids.
+@trap
+- {tp TRAP} Hyperkalaemia is a direct stimulus of aldosterone, alongside angiotensin II.
+- {tp TRAP} Cortisol is anti-inflammatory, yet it **raises** neural excitability and blood glucose.
+@in3 The adrenal cortex has three layers: zona glomerulosa (aldosterone), zona fasciculata (cortisol, driven by CRH → ACTH with negative feedback) and zona reticularis (androgens), around a medulla that releases adrenaline and noradrenaline under sympathetic command. Cortisol raises blood glucose (gluconeogenesis, insulin resistance), deposits central fat, resorbs bone, maintains arterial tone with noradrenaline, and is anti-inflammatory and anti-allergic. Aldosterone, stimulated by low volume, angiotensin II and hyperkalaemia and inhibited by ANP, keeps sodium and water and excretes potassium and hydrogen ions.
+@cards
+# Zones
+- The zona {{glomerulosa}} makes aldosterone.
+- The zona {{fasciculata}} makes cortisol.
+- The zona reticularis makes {{androgens}} (DHEA, androstenedione).
+- The adrenal {{medulla}} releases adrenaline and noradrenaline.
+- Cortisol secretion is driven by {{ACTH}} from the pituitary.
+- Cortisol switches off CRH and ACTH by negative {{feedback}}.
+- Adrenal steroids are built from {{cholesterol}}.
+# Cortisol
+- Cortisol drives {{gluconeogenesis}} in the liver.
+- Cortisol inhibits {{insulin}}-stimulated glucose uptake.
+- Cortisol maintains arterial tone and blood pressure with {{noradrenaline}}.
+- Cortisol deposits fat {{centrally}}.
+- Cortisol has anti-inflammatory and anti-{{allergic}} actions.
+# Aldosterone
+- {{Hyperkalaemia}} stimulates aldosterone.
+- Angiotensin {{II}} stimulates aldosterone.
+- Atrial natriuretic peptide {{inhibits}} aldosterone.
+- Aldosterone retains sodium and water and excretes {{potassium}} and hydrogen ions.
+# Medulla
+- The adrenal medulla is activated by the {{sympathetic}} nervous system.
+- Adrenaline causes glycogenolysis and {{hyperglycaemia}}.
+- Adrenaline causes bronchial {{dilation}}.

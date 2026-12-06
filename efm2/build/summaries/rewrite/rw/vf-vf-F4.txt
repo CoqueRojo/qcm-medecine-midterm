@@ -1,0 +1,97 @@
+@where F3 covered the adrenal crisis. This chapter goes back to sugar: two hormones made a few micrometres apart in the pancreas push blood glucose in opposite directions. Know them well, because F5 (diabetic ketoacidosis) is simply what happens when insulin disappears.
+@story
+# The glucose control unit
+Insulin, glucagon and somatostatin regulate blood glucose: the pancreas is a ==central processing unit== for blood glucose and for the entry of glucose into the body and the cells (s26).
+# Both extremes are dangerous
+Lack of insulin, or insensitivity to it, produces **diabetes** with all its consequences; severe **hypoglycaemia** acutely leads to confusion, seizures and coma (s26).
+# Three cells, three hormones
+The endocrine pancreas is the [[islets of Langerhans]]: **α cells** make **glucagon**, which mobilises glucose stores into the blood; **β cells** make **insulin**, which moves glucose into the cells; **δ cells** make **somatostatin**, which inhibits the secretion of both (s27).
+# Insulin puts sugar away
+Insulin makes glucose **enter the cells** efficiently, turns the excess into **glycogen**, **inhibits glycogenolysis** (keeps the store) and **inhibits gluconeogenesis** (no new glucose released): blood glucose falls rapidly (s28).
+# Insulin also holds the fat
+Insulin inhibits **hormone-sensitive lipase** in adipose tissue, so less lipolysis and fewer free fatty acids; and it inhibits the **oxidation of fatty acids** in the liver, so ==fewer keto acids== are formed (s29). Keep this sentence: it is the whole of F5.
+# Glucagon takes it out
+Glucagon inhibits hepatic **glycolysis**, increases **gluconeogenesis** and **glycogenolysis**, and releases the glucose into the blood: a rapid rise. On fat, it increases **β-oxidation of fatty acids** (s30).
+@chain When insulin is missing
+- no insulin
+- hormone-sensitive lipase **free** → lipolysis ↑
+- free fatty acids flood the liver
+- fatty acid **oxidation** no longer blocked (and glucagon pushes it)
+- **keto acids** pile up → F5
+@picture Insulin is the **warehouse manager** who puts everything away (glucose into cells, glycogen, fat); glucagon is the one who takes it all out. Without the manager, the street outside is full of boxes (high blood glucose) while the shelves inside stay empty.
+@cya
+- Why is the pancreas called a central processing unit for glucose? Why are both extremes dangerous?
+- Which islet cell makes which hormone, and what does somatostatin do?
+- Give the four actions of insulin on glucose and the two on lipids.
+- Give the actions of glucagon on glucose and on lipids.
+- Why does the absence of insulin produce ketones?
+@goal name the 3 islet cells and their hormones, list the actions of insulin and glucagon on sugar and on fat, and explain why the loss of insulin makes ketones.
+@sec The islets of Langerhans
+key: α makes glucagon, β makes insulin, δ makes somatostatin, which brakes both.
+cue: Which cell makes which hormone, and what does each do? | Why are both hyper- and hypoglycaemia dangerous?
+tags: []
+fig: S1.1
+| Cell (slide 27) | Hormone | Action |
+| **α** | **glucagon** | mobilises glucose stores into the blood |
+| **β** | **insulin** | stimulates glucose transport into the cells |
+| **δ** | **somatostatin** | inhibits the secretion of both |
+- [fc Danger] insulin lack or insensitivity → **diabetes**; severe **hypoglycaemia** → confusion, seizures, coma (s26)
+@sec Actions of insulin
+key: Insulin stores glucose, stops new glucose and keeps fat in place, so ketones cannot form.
+cue: 4 actions on glucose? | 2 actions on lipids? | Net effect?
+tags: []
+| On glucose (slide 28) | On lipids (slide 29) |
+| efficient glucose **entry into cells** | inhibits **hormone-sensitive lipase** in adipose tissue → less lipolysis, fewer free fatty acids |
+| excess glucose → **glycogen** (storage) | inhibits **oxidation of fatty acids** (especially in the liver) → **fewer keto acids** |
+| inhibits **glycogenolysis** (keeps the store) | — |
+| inhibits **gluconeogenesis** (no new glucose released) | — |
+box rem REMEMBER:
+  > Net effect: a **rapid fall** in blood glucose when insulin is present (s28).
+@sec Actions of glucagon
+key: Glucagon empties the stores into the blood and burns fat.
+cue: Actions of glucagon on glucose? | On lipids?
+tags: []
+| (slide 30) | Effect of glucagon |
+| **glycolysis** (liver) | **inhibited** |
+| **gluconeogenesis** | **increased** |
+| **glycogenolysis** | **increased**, glucose released into the blood |
+| **net** | **rapid rise** in blood glucose |
+| **lipids** | **β-oxidation of fatty acids** increased |
+@sec The seesaw
+key: One hormone lowers glucose; several raise it.
+cue: Which hormones raise blood glucose? Which one lowers it?
+tags: []
+| Lowers blood glucose | Raises blood glucose |
+| **insulin** (β cells) | **glucagon** (α cells) |
+| — | **cortisol** (gluconeogenesis, F2) |
+| — | **adrenaline** (glycogenolysis, F2) |
+| — | **growth hormone** (hypoglycaemia releases it, F1) |
+- [bs BEYOND THE SLIDES] Insulin is the only hormone that lowers blood glucose. That is why losing insulin alone is enough for the crisis of F5, and why stress (cortisol, adrenaline) raises the need for insulin.
+@memo
+- **α = glucagon**, **β = insulin**, **δ = somatostatin** (inhibits both). ✗NOT δ cells make insulin.
+- Insulin: glucose into cells, glycogen made, **glycogenolysis and gluconeogenesis inhibited**. ✗NOT stimulates gluconeogenesis.
+- Insulin inhibits hormone-sensitive lipase and fatty acid oxidation → **fewer keto acids**.
+- Glucagon: glycolysis inhibited, **gluconeogenesis and glycogenolysis increased**, β-oxidation increased. ✗NOT stores glycogen.
+@trap
+- {tp TRAP} Glucagon **inhibits** hepatic glycolysis: it does not burn glucose, it releases it.
+- {tp TRAP} Insulin prevents ketones through **fat**: it blocks lipolysis and fatty acid oxidation.
+@in3 The endocrine pancreas is the central processing unit for blood glucose: in the islets of Langerhans, α cells make glucagon, β cells make insulin and δ cells make somatostatin, which inhibits both; diabetes and severe hypoglycaemia are both dangerous. Insulin drives glucose into cells, stores it as glycogen, blocks glycogenolysis and gluconeogenesis, and on fat inhibits hormone-sensitive lipase and fatty acid oxidation, so fewer keto acids form. Glucagon inhibits hepatic glycolysis, increases gluconeogenesis, glycogenolysis and β-oxidation, raising blood glucose fast.
+@cards
+# Islets
+- The endocrine pancreas consists of the islets of {{Langerhans}}.
+- α cells produce {{glucagon}}.
+- β cells produce {{insulin}}.
+- δ cells produce {{somatostatin}}, which inhibits both.
+- Severe hypoglycaemia leads to confusion, seizures and {{coma}}.
+# Insulin
+- Insulin increases glucose {{entry}} into cells.
+- Insulin turns excess glucose into {{glycogen}}.
+- Insulin inhibits {{gluconeogenesis}}.
+- Insulin inhibits {{glycogenolysis}} to keep the glycogen store.
+- Insulin inhibits hormone-sensitive {{lipase}} in adipose tissue.
+- By inhibiting fatty acid oxidation, insulin decreases {{keto acid}} formation.
+# Glucagon
+- Glucagon inhibits hepatic {{glycolysis}}.
+- Glucagon increases gluconeogenesis and {{glycogenolysis}}.
+- Glucagon increases {{β-oxidation}} of fatty acids.
+- Glucagon produces a rapid {{rise}} in blood glucose.

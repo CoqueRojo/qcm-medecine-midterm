@@ -1,0 +1,113 @@
+@where F2 showed what cortisol and aldosterone do. This chapter is the first of the three endocrine emergencies: a patient in shock who does not improve with fluids and vasopressors, because the missing hormone is cortisol. F4 then turns to the pancreas.
+@story
+# Primary or secondary
+Adrenal insufficiency is **primary** when the adrenal gland is **destroyed**, and **secondary** when the pituitary makes too little **ACTH**, so too little cortisol (s17, s19).
+# What a crisis is
+An **adrenal crisis** is either the **acute** development of severe insufficiency, or a **rapid deterioration** of a chronic insufficiency (often insidious) brought on by a ==stressor== (s17).
+# Primary loses both hormones
+The gland makes three families of steroids: cortisol, aldosterone and sex hormones. Aldosterone follows volume status and sodium intake, and maintains sodium, potassium and water balance. **Addison disease** (primary) occurs when the gland has lost ==about 90 % of its function== and can no longer make cortisol **or aldosterone** (s18).
+# The pressure cannot hold
+Cortisol is what lets noradrenaline tighten the vessels (F2). Without it, ==refractory hypotension== is the classic finding. These patients often look like **septic shock**, and may really be septic, but their body cannot respond because cortisol is missing (s22).
+# Two bedside clues
+Think of adrenal crisis when the patient stays hypotensive **despite several litres of fluid and high doses of several vasopressors**, and when there is ==no reflex tachycardia== in a hypotensive patient: cortisol deficiency blunts vasoconstriction and catecholamine synthesis. It can also look like severe **gastroenteritis** (fever, vomiting, dehydration), then collapse quickly (s23).
+# The laboratory triad
+**Hyponatraemia** (no aldosterone, and lack of cortisol raises ADH, so free water is kept), **hyperkalaemia** (no aldosterone) and **hypoglycaemia** (no cortisol, low appetite). Serum cortisol and ACTH are normal or low (s24).
+# The first hour
+ABCs, a normal saline bolus, rule out sepsis or another illness, consider antibiotics, inotropes or vasopressors as needed, think of adrenal crisis when the hypotension resists them, **send serum cortisol and ACTH**, and ==give hydrocortisone== (s25).
+@chain Why the vasopressors fail
+- **no cortisol**
+- vessels do not answer **noradrenaline**
+- vasoconstriction blunted, no reflex tachycardia
+- **refractory hypotension** despite fluids and pressors
+- **hydrocortisone** restores the response
+@picture The vessels are a hose and noradrenaline is the hand that squeezes it. Cortisol is the **glove** that lets the hand grip: without the glove you can squeeze as hard as you like, the hose stays open.
+@cya
+- Primary vs secondary adrenal insufficiency: what is damaged in each? What is an adrenal crisis?
+- When does Addison disease appear? Which hormones are lost?
+- What is the classic finding? Give the two bedside clues of the critical presentation.
+- Give the laboratory triad and explain each finding.
+- List the chronic and the acute causes.
+- Give the first-hour management, in order.
+@goal separate primary from secondary insufficiency, list the causes, recognise the classic and critical presentations, read the laboratory triad and run the first hour.
+@sec Definitions
+key: Primary breaks the gland and loses both hormones; secondary breaks the ACTH command; a stressor turns either into a crisis.
+cue: Primary vs secondary? | What is an adrenal crisis? | When does Addison disease appear?
+tags: []
+| (slides 17–19) | Primary (Addison) | Secondary |
+| **problem** | **destruction** of the adrenal gland | **ACTH deficiency** (pituitary) → ↓ cortisol |
+| **hormones lost** | **cortisol + aldosterone** | cortisol |
+| **threshold** | about **90 %** of the gland's function lost | — |
+- [fc Crisis] = **acute** severe adrenal insufficiency, **or** rapid deterioration of a chronic (often insidious) insufficiency **brought on by a stressor** (s17)
+- [fc Aldosterone] changes with **volume status and sodium intake**; maintains sodium and potassium and regulates water balance (s18)
+- [bs BEYOND THE SLIDES] Because aldosterone follows volume and potassium rather than ACTH, it is mostly kept in secondary insufficiency, so hyperkalaemia points to a primary cause.
+box cwp ✎ CHECK WITH PROF:
+  > Slide 19 says the most common cause of **secondary** insufficiency is "hypoaldosteronism caused by prolonged glucocorticoid use". Prolonged steroid use suppresses **ACTH and cortisol**; aldosterone depends mainly on renin and potassium. Ask the prof how to word it, and learn the slide for the exam.
+@sec Causes
+key: Chronic causes slowly destroy the gland; acute causes strike it, the pituitary, or a patient with no reserve.
+cue: Chronic causes? | Acute causes? | Which drugs?
+tags: []
+| Chronic insufficiency (slide 20) | Acute insufficiency (slide 21) |
+| **chronic steroid use** | **drugs**: steroids, etomidate, ketoconazole |
+| HIV · tuberculosis | systemic infection / **sepsis** |
+| autoimmune adrenalitis | **adrenal haemorrhage** |
+| congenital: congenital adrenal hyperplasia, adrenoleukodystrophy | **pituitary haemorrhage** |
+| infiltration: sarcoidosis, haemochromatosis, amyloidosis | post-partum pituitary necrosis (**Sheehan syndrome**) |
+| cancer · surgery / irradiation | trauma |
+| hepatic failure / pancreatitis | hepatic failure · pancreatitis |
+@sec Recognising it
+key: Refractory hypotension that looks like septic shock, without the expected tachycardia.
+cue: Nonspecific symptoms? | Classic finding? | What history to take? | The 2 critical clues?
+tags: []
+- [fc Nonspecific] weakness, fatigue, weight loss, anorexia, abdominal pain, fever, depression (s22)
+- [fc Classic] **refractory hypotension**; often looks like **septic shock** (and may be septic), but the body cannot respond without cortisol
+- [fc History] steroid or drug use, surgery, HIV, precipitating symptoms
+- [tp Critical 1] persistent hypotension despite **multiple litres of fluid** and **high doses of multiple vasopressors** (s23)
+- [tp Critical 2] **no reflex tachycardia** in a hypotensive patient: cortisol deficiency blunts vasoconstriction and catecholamine synthesis
+- [cl Mimic] may look like severe **gastroenteritis** (fever, vomiting, dehydration), then progress fast to vascular collapse and death
+@sec Diagnosis and first hour
+key: Low sodium, high potassium, low glucose; send cortisol and ACTH, and give hydrocortisone.
+cue: Lab triad and the cause of each? | Cortisol and ACTH levels? | The first-hour steps in order?
+tags: []
+| Laboratory finding (slide 24) | Why |
+| **hyponatraemia** | aldosterone deficiency; lack of cortisol → **↑ ADH** → free water absorbed |
+| **hyperkalaemia** | lack of **aldosterone** |
+| **hypoglycaemia** | lack of **cortisol** and decreased appetite |
+| serum cortisol and ACTH | normal or low |
+flow: ABCs > normal saline bolus > rule out sepsis / other illness; consider antibiotics > inotropes / vasopressors as needed > think adrenal crisis if hypotension resists them > send serum cortisol + ACTH > !give hydrocortisone
+note: The diagnosis is difficult because the commonest symptoms (fatigue, weight loss, depression) are nonspecific, so a broad differential must be considered (s24).
+- [bs BEYOND THE SLIDES] In practice hydrocortisone is given straight after the blood sample, without waiting for the result.
+@memo
+- Primary = gland destroyed: **cortisol + aldosterone** lost (≈ **90 %** of function). Secondary = **ACTH** deficiency.
+- Classic finding: **refractory hypotension**, looks like septic shock.
+- **No reflex tachycardia** in a hypotensive patient → think adrenal crisis. ✗NOT "tachycardia is always present in shock".
+- Labs: **Na⁺ ↓, K⁺ ↑, glucose ↓**.
+- First hour ends with: send cortisol + ACTH, **give hydrocortisone**. ✗NOT wait for the result.
+- Acute causes include **etomidate**, ketoconazole, adrenal haemorrhage, **Sheehan** syndrome.
+@trap
+- {tp TRAP} Hyponatraemia has two causes here: no aldosterone **and** more ADH from the lack of cortisol.
+- {tp TRAP} Chronic steroid use is a cause of insufficiency, not a protection against it.
+- {tp TRAP} The patient may really be septic as well: treat sepsis **and** think of cortisol.
+@in3 Adrenal insufficiency is primary (gland destroyed: Addison disease, about 90 % of function lost, cortisol and aldosterone gone) or secondary (ACTH deficiency), and a crisis is its acute onset or the rapid decompensation of a chronic form by a stressor. The classic finding is refractory hypotension that mimics septic shock, with no reflex tachycardia, sometimes after a gastroenteritis-like illness; causes range from chronic steroid use, HIV, TB and autoimmunity to drugs (etomidate, ketoconazole), sepsis, haemorrhage and Sheehan syndrome. Labs show hyponatraemia, hyperkalaemia and hypoglycaemia; the first hour is ABCs, saline, rule out sepsis, vasopressors, send cortisol and ACTH, and give hydrocortisone.
+@cards
+# Definitions
+- Primary adrenal insufficiency results from {{destruction}} of the adrenal gland.
+- Secondary adrenal insufficiency results from a deficiency of {{ACTH}}.
+- An adrenal crisis can be a rapid deterioration of chronic insufficiency brought on by a {{stressor}}.
+- Addison disease appears when the gland loses about {{90}} % of its function.
+- In primary insufficiency, both cortisol and {{aldosterone}} are lost.
+# Causes
+- {{Etomidate}} and ketoconazole can cause acute adrenal insufficiency.
+- Post-partum pituitary necrosis is {{Sheehan}} syndrome.
+- Chronic {{steroid}} use is a common cause of chronic adrenal insufficiency.
+- Tuberculosis and {{HIV}} are chronic causes of adrenal insufficiency.
+# Presentation
+- The classic finding in adrenal crisis is {{refractory}} hypotension.
+- Adrenal crisis often looks like {{septic}} shock.
+- The lack of reflex {{tachycardia}} in a hypotensive patient suggests adrenal crisis.
+- Acute adrenal insufficiency can look like severe {{gastroenteritis}}.
+# Diagnosis and treatment
+- Lack of aldosterone causes {{hyperkalaemia}}.
+- Lack of cortisol increases {{ADH}} and worsens hyponatraemia.
+- Lack of cortisol and decreased appetite cause {{hypoglycaemia}}.
+- Hypotension is first treated with a normal {{saline}} bolus.
+- After sending cortisol and ACTH, give {{hydrocortisone}}.

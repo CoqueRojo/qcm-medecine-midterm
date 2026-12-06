@@ -1,0 +1,103 @@
+@where Part E closed the digestive system. Part F starts the endocrine system: the nervous system sends fast messages along wires, the endocrine system sends slower messages in the blood. This first chapter gives the chain of command, the feedback loop, and two pituitary hormones (ADH and GH). F2 then opens the adrenal gland.
+@story
+# A network that keeps the balance
+The endocrine system coordinates the activity of the whole body and maintains homeostasis. Its key jobs: **sodium and water** (blood volume and pressure), **calcium and phosphate**, **energy balance** (fuel mobilised, used or stored), the **haemodynamic and metabolic response to stress**, and reproduction, growth and ageing. ==Dysregulation produces multi-system disturbances== (s2, s3).
+# Four parts
+It is an **integrated network**: endocrine glands make **hormones**, the blood carries them, and only **target cells** respond (s5).
+# The hypothalamus leads
+The [[hypothalamus]] leads the endocrine system (s6). It drives the **anterior pituitary** through the portal veins; the anterior pituitary sends **TSH** (thyroid), **ACTH** (adrenal cortex), **FSH and LH** (gonads), **prolactin** (breast) and **GH** (liver → IGFs → bone, muscle, organs, fat). Blood levels of the target hormones feed back on the chain (s7).
+# The posterior pituitary is different
+The **posterior pituitary** is nervous tissue: it releases hormones **made in the hypothalamus** (paraventricular and supraoptic nuclei): [[ADH]] (vasopressin) and **oxytocin** (s8, s9).
+# ADH saves water
+ADH rises with **↑ osmolality**, **↓ blood volume**, **↓ blood pressure**, angiotensin II, pain, stress, nausea and vomiting; it falls with the opposite, **atrial natriuretic peptide** and ==ethanol==. It makes the distal tubule permeable to water and inserts **AQP2** channels in the collecting duct: ==14–16 L are reabsorbed daily==, leaving 1–2 L of urine (s8).
+# Growth hormone
+**GH** is released by amino acids, stress and hypoglycaemia (via GHRH), and blocked by glucose, free fatty acids and **somatostatin**. Through **IGF-1** from the liver it increases linear growth, organ size and lean body mass, and **decreases adiposity** (s10).
+@chain After a night out
+- **ethanol** in the blood
+- ADH **inhibited**
+- fewer **AQP2** channels in the collecting duct
+- less water reabsorbed → **more urine**
+- dehydration and thirst next morning
+@picture A **company**: the hypothalamus is the director, the anterior pituitary the manager who sends written orders, the glands are the workshops. Each workshop reports its output back, and the report slows the orders.
+@cya
+- Give the key jobs of the endocrine system.
+- Which hormones leave the anterior pituitary, and where does each go?
+- Where are ADH and oxytocin made, and where are they released?
+- What stimulates and inhibits ADH? What does it do in the kidney, and how much water does it save?
+- What releases and blocks GH? What does it do, and through what?
+@goal list the jobs of the endocrine system, draw the hypothalamus–pituitary chain with its feedback, give what stimulates and inhibits ADH and what it does, and give the control and actions of GH.
+@sec What the endocrine system is for
+key: It keeps water, salt, minerals and fuel in balance, and runs the response to stress.
+cue: Give the key functions. | What does dysregulation produce?
+tags: []
+| Function (slides 2–3) | Purpose |
+| **sodium and water** balance | control of blood volume and pressure |
+| **calcium and phosphate** balance | ECF concentrations for membrane integrity and intracellular signalling |
+| **energy balance** | fuel mobilised, used and stored so cells meet their demands |
+| **response to stress** | haemodynamic and metabolic counter-regulation |
+| **reproduction, development, growth, senescence** | — |
+box rem REMEMBER:
+  > Dysregulation of the endocrine system produces **multi-system** disturbances (s3).
+@sec The chain of command
+key: The hypothalamus commands, the anterior pituitary relays, the target glands answer and report back.
+cue: Anterior pituitary hormones and their targets? | What does the posterior pituitary release, and where are those hormones made?
+tags: []
+| Level (slides 5–9) | Sends | To |
+| **hypothalamus** | releasing hormones (TRH, CRH, GHRH, GnRH) and somatostatin; makes ADH and oxytocin | the pituitary |
+| **anterior pituitary** | **TSH · ACTH · FSH, LH · prolactin · GH** | thyroid · adrenal cortex · gonads · breast · liver (IGFs) |
+| **posterior pituitary** | **ADH · oxytocin** (made in the paraventricular and supraoptic nuclei) | kidney · breast (milk ejection) and uterus (contraction) |
+- [fc Feedback] blood levels of the target hormones exert a regulatory influence back on the hypothalamus and pituitary (s7)
+- [bs BEYOND THE SLIDES] Negative feedback lets one blood test locate the problem: low target hormone + **high** pituitary hormone = the gland is broken (**primary**); low target hormone + **low** pituitary hormone = the command is broken (**secondary**). You need this in F3.
+@sec ADH (vasopressin)
+key: ADH answers concentrated blood or low volume by opening water channels in the collecting duct.
+cue: What stimulates ADH? What inhibits it? | What does it do in the tubule? | Daily volumes?
+tags: []
+| Stimulates ADH (slide 8) | Inhibits ADH |
+| **↑ body fluid osmolality** | ↓ osmolality |
+| **↓ blood volume**, **↓ blood pressure** | ↑ blood volume, ↑ blood pressure |
+| angiotensin II | atrial natriuretic peptide |
+| pain, stress, nausea and vomiting | **ethanol** |
+- [fc Sensors] cells in the paraventricular and supraoptic nuclei receive input from **osmoreceptors**, peripheral **baroreceptors** and higher centres
+- [fc Action] makes the **distal convoluted tubule** permeable to water; inserts **AQP2** water channels in the luminal membrane of the **collecting tubules**
+- [fc Volumes] **14–16 L** reabsorbed daily under ADH → **1–2 L** of urine in 24 h; inhibition of ADH → more urine
+- [fc Loop] the ascending limb of Henle is impermeable to water and pumps salt out, creating the high osmolality of the renal medulla
+@sec Growth hormone
+key: GH is released by stress, amino acids and low glucose, and works through IGF-1: more growth and muscle, less fat.
+cue: What releases GH? What blocks it? | Through what does it act? | Its 4 effects?
+tags: []
+| (slide 10) | Factors |
+| **releases GH** | amino acids, stress, hypoglycaemia (via **GHRH**) |
+| **blocks GH** | **glucose**, **free fatty acids**, **somatostatin** |
+| **acts through** | **IGF-1** from the liver and other tissues |
+| **effects** | ↑ linear growth · ↑ organ size · ↑ lean body mass · **↓ adiposity** |
+@memo
+- Anterior: TSH, ACTH, FSH/LH, prolactin, GH. Posterior: **ADH, oxytocin**, made in the **hypothalamus**. ✗NOT made in the pituitary.
+- ADH ↑: high osmolality, low volume, low BP, angiotensin II, pain, nausea. ADH ↓: ANP, **ethanol**. ✗NOT alcohol increases ADH.
+- ADH inserts **AQP2** in the collecting duct; **14–16 L/day** reabsorbed → 1–2 L urine.
+- GH acts through **IGF-1**; it **decreases** fat. ✗NOT directly on bone only.
+@trap
+- {tp TRAP} ADH and oxytocin are released by the posterior pituitary but **made in the hypothalamus**.
+- {tp TRAP} Glucose and free fatty acids **block** GH; hypoglycaemia releases it.
+@in3 The endocrine system is a network of glands, hormones and target cells that regulates water and sodium, calcium and phosphate, energy balance, the stress response and growth, and its dysregulation is multi-systemic. The hypothalamus leads: the anterior pituitary releases TSH, ACTH, FSH/LH, prolactin and GH, and the posterior pituitary releases ADH and oxytocin made in the hypothalamus, with target-hormone levels feeding back on the chain. ADH rises with high osmolality, low volume or pressure, angiotensin II, pain and nausea (falls with ANP and ethanol) and inserts AQP2 channels to reabsorb 14–16 L a day; GH (released by amino acids, stress, hypoglycaemia; blocked by glucose, FFA, somatostatin) acts through IGF-1 to increase growth and lean mass and decrease fat.
+@cards
+# Organisation
+- Dysregulation of the endocrine system produces {{multi-system}} disturbances.
+- The {{hypothalamus}} leads the endocrine system.
+- ACTH from the anterior pituitary acts on the adrenal {{cortex}}.
+- TSH from the anterior pituitary acts on the {{thyroid}}.
+- GH acts mostly through {{IGF-1}} made in the liver.
+- The posterior pituitary releases ADH and {{oxytocin}}.
+- ADH is made in the paraventricular and {{supraoptic}} nuclei of the hypothalamus.
+# ADH
+- ADH is released when body fluid osmolality {{rises}}.
+- A fall in blood volume or blood pressure {{stimulates}} ADH.
+- Atrial natriuretic peptide {{inhibits}} ADH.
+- {{Ethanol}} inhibits ADH and increases urine output.
+- ADH inserts {{AQP2}} water channels in the collecting tubules.
+- Under ADH, {{14–16}} L of water are reabsorbed daily.
+- Daily urine under ADH is {{1–2}} L.
+# GH and oxytocin
+- GH is released by amino acids, stress and {{hypoglycaemia}}.
+- GH is blocked by glucose, free fatty acids and {{somatostatin}}.
+- GH increases lean body mass and {{decreases}} adiposity.
+- Oxytocin causes milk ejection and uterine {{contraction}}.

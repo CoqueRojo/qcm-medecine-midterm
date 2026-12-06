@@ -1,0 +1,117 @@
+@figs none
+@where F4 showed what insulin does. This chapter is the second endocrine emergency, what happens when insulin disappears, and one sentence holds it all: there is sugar everywhere, and the cells are starving. F6 then closes the endocrine part with the thyroid.
+@story
+# Sugar everywhere, cells starving
+[[Diabetic ketoacidosis]] (DKA) is a critical state of hyperglycaemia that results in both **hyperketonaemia** and **acidosis**. Despite the high serum glucose, ==the cells are starving==, because there is no insulin to let glucose in (s31).
+# The starvation pathway
+Low glucose use switches on the **starvation pathway** in fat, muscle and liver, and raises the **counter-regulatory hormones** (cortisol, glucagon, adrenaline, growth hormone) and pro-inflammatory cytokines. Muscle breaks down (proteolysis → amino acids → **gluconeogenesis**), the liver breaks its glycogen, so glucose climbs higher still (s33).
+# Fat becomes acid
+Fat is broken down (**lipolysis**) and the liver oxidises the fatty acids into **ketones**: ketoacidosis. Vomiting adds a loss of base (s31, s33).
+# Water goes with the sugar
+Hyperglycaemia makes ketones spill into the urine: ==osmotic diuresis== → dehydration and electrolyte derangements (s31).
+# The potassium trap
+The acidosis makes K⁺ **shift out of the cells**, so serum potassium is ==high==; but K⁺ and bicarbonate are lost in the urine, so ==whole-body potassium is depleted==, and the loss of bicarbonate worsens the acidosis (s31).
+# What you see
+**Classic**: polyuria, polydipsia, polyphagia, dizziness and weakness; abdominal pain, nausea and vomiting; altered mental status; deep **Kussmaul** breathing with a **fruity odour**. **Critical**: profound hypotension from severe dehydration, coma needing airway protection, acidaemia with its compensations (s32).
+# The feared complication
+**Cerebral oedema**: acidosis, dehydration and hypocapnia reduce cerebral blood flow (hypoperfusion); sodium concentration, insulin treatment and fluid treatment (reperfusion) feed **cytotoxic** and **vasogenic** oedema; chronic poor control (inflammation, AGEs, complement) makes the blood–brain barrier more permeable (s34).
+# Treatment
+IV **insulin**, repair electrolytes, replete **water and salt**, close monitoring, decrease acidosis and ketosis and control the glucose, and prevent complications: ==avoid hypokalaemia== and severe cerebral oedema (s35).
+@chain From insulin deficiency to Kussmaul breathing
+- **insulin deficiency** → cells starve
+- lipolysis → fatty acids → liver **ketones**
+- **ketoacidosis**
+- body blows off CO₂: **Kussmaul** breathing, fruity odour
+- glucose in urine → **osmotic diuresis** → dehydration → hypotension
+@picture A **locked pantry**: the shelves outside are full of food (blood glucose), the family inside starves (cells), so they burn the furniture (fat) and the house fills with smoke (ketones).
+@cya
+- Define DKA. Why does a patient with very high glucose behave like a starving patient?
+- Follow slide 33: what happens in muscle, fat and liver when insulin is missing?
+- Why is serum potassium high while the body is losing potassium?
+- Give the classic and the critical presentation.
+- What leads to cerebral oedema in DKA?
+- List the treatment strategies. What two things must you avoid?
+@goal define DKA, follow the chain from insulin deficiency to ketoacidosis and dehydration, explain the potassium trap, recognise the presentation and cerebral oedema, and list the treatment strategies.
+@sec The chain
+key: No insulin: cells starve, fat becomes ketones, sugar drags water into the urine.
+cue: Define DKA. | Why are cells starving? | What do muscle, fat and liver do? | Where does the dehydration come from?
+tags: []
+fig: S1.1
+- [fc Definition] critical hyperglycaemia resulting in **hyperketonaemia + acidosis** (s31)
+- [fc Starving] despite high glucose, cells starve: no insulin to let glucose in
+| Tissue (slide 33) | Without insulin |
+| **all** | ↓ glucose use → starvation pathway; ↑ **counter-regulatory hormones** (cortisol, glucagon, adrenaline, GH); ↑ pro-inflammatory cytokines |
+| **muscle** | proteolysis → amino acids → liver **gluconeogenesis** |
+| **fat** | **lipolysis** → glycerol + fatty acids |
+| **liver** | glycogenolysis, gluconeogenesis → **hyperglycaemia**; fatty acid oxidation → **ketone bodies** |
+- [fc Urine] hyperglycaemia makes ketones spill into the urine → **osmotic diuresis** → dehydration, electrolyte derangements
+- [fc Other] ketoacidosis → hyperventilation (Kussmaul); emesis → base loss
+@sec The potassium trap
+key: Potassium is high in the blood but empty in the body.
+cue: Why is serum K⁺ high? | Why is total body K⁺ low? | What does bicarbonate loss do?
+tags: []
+| (slide 31) | What happens | Result |
+| **acidosis** | K⁺ shifts **out of the cells** | serum **hyperkalaemia** |
+| **urine** | K⁺ and bicarbonate lost | **whole-body potassium depleted** |
+| **bicarbonate loss** | less buffer | acidosis **worse** |
+box trap ⚠ TRAP:
+  > A high serum K⁺ at the start does **not** mean the body has too much potassium. "Avoid hypokalaemia" is on the treatment list (s35).
+- [bs BEYOND THE SLIDES] Insulin drives potassium back into the cells, so serum potassium can crash once treatment starts.
+@sec Presentation
+key: The three Ps and a fruity Kussmaul breath; then hypotension and coma.
+cue: Classic presentation? | Critical presentation?
+tags: []
+| Classic (slide 32) | Critical |
+| hyperglycaemia: **polyuria, polydipsia, polyphagia**, dizziness, weakness | **profound hypotension** from severe dehydration |
+| abdominal pain, nausea, vomiting | **coma**, requiring airway protection |
+| altered mental status | **acidaemia** with its compensatory mechanisms |
+| **Kussmaul** respiration (deep breathing) with **fruity odour** | — |
+@sec Cerebral oedema and treatment
+key: Treat with IV insulin, water and salt, and watch potassium and the brain.
+cue: What causes cerebral oedema in DKA? | The treatment strategies? | What to avoid?
+tags: []
+| Cause (slide 34) | Leads to |
+| acidosis, dehydration, hypocapnia | ↓ cerebral blood flow → hypoperfusion → **cytotoxic** oedema |
+| sodium concentration · insulin treatment | cytotoxic and vasogenic oedema |
+| chronic poor control: inflammation, AGEs, complement | ↑ blood–brain barrier permeability → **vasogenic** oedema |
+| fluid treatment | reperfusion → vasogenic oedema |
+---
+| Treatment strategy (slide 35) |
+| treat the insulin deficiency: **IV insulin** |
+| repair electrolytes; replete **water and salt** |
+| close monitoring of clinical state and laboratory values |
+| decrease acidosis and ketosis; control hyperglycaemia |
+| prevent acute and chronic complications: **avoid hypokalaemia**, avoid **severe cerebral oedema** |
+@memo
+- DKA = hyperglycaemia + **hyperketonaemia + acidosis**; cells **starve** despite high glucose.
+- Serum K⁺ **high**, whole-body K⁺ **low**. ✗NOT "the body has too much potassium".
+- Bicarbonate lost in urine → acidosis **worse**.
+- Kussmaul breathing with a **fruity** odour.
+- Treatment: **IV insulin**, water and salt, electrolytes; **avoid hypokalaemia** and cerebral oedema. ✗NOT forget K⁺.
+@trap
+- {tp TRAP} The counter-regulatory hormones (cortisol, glucagon, adrenaline, GH) rise in DKA and push glucose even higher.
+- {tp TRAP} Fluids and insulin treat DKA but can also feed cerebral oedema (reperfusion, sodium shifts).
+@in3 DKA is critical hyperglycaemia with hyperketonaemia and acidosis: without insulin the cells starve, counter-regulatory hormones rise, muscle and liver make more glucose, fat is broken down and the liver turns fatty acids into ketones, while glycosuria causes an osmotic diuresis and dehydration. Acidosis shifts K⁺ out of the cells (serum hyperkalaemia) while K⁺ and bicarbonate are lost in the urine (whole-body depletion, worse acidosis). The patient has the three Ps, vomiting, altered mental status and fruity Kussmaul breathing, then hypotension and coma; treatment is IV insulin, water and salt, electrolytes and close monitoring, avoiding hypokalaemia and cerebral oedema.
+@cards
+# Chain
+- DKA results in both hyperketonaemia and {{acidosis}}.
+- Despite high serum glucose, the cells are {{starving}}.
+- In DKA, fatty acids are used to produce {{ketones}}.
+- Glucose and ketones in the urine cause an {{osmotic}} diuresis.
+- Without insulin, the {{counter-regulatory}} hormones rise.
+- Muscle proteolysis feeds liver {{gluconeogenesis}}.
+# Potassium
+- Acidosis makes K⁺ shift {{out}} of the cells.
+- At presentation, serum potassium is usually {{high}}.
+- Whole-body potassium is {{depleted}}.
+- The loss of {{bicarbonate}} in the urine worsens the acidosis.
+# Presentation
+- The symptoms of hyperglycaemia are polyuria, polydipsia and {{polyphagia}}.
+- DKA gives deep {{Kussmaul}} breathing.
+- The breath has a {{fruity}} odour.
+- The critical presentation includes profound {{hypotension}} from dehydration.
+# Treatment
+- The insulin deficiency is treated with {{IV}} insulin.
+- Water and {{salt}} must be repleted.
+- During treatment, avoid {{hypokalaemia}}.
+- A feared complication of DKA is cerebral {{oedema}}.
