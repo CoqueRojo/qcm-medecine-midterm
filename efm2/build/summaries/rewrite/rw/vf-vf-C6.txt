@@ -1,0 +1,123 @@
+@where C5 brought oxygen across the membrane. This chapter is the last link of the chain: the blood carries O₂ out and CO₂ back, and behind it all the brainstem decides how hard to breathe. C7 then sums up the whole respiratory chain.
+@story
+# Oxygen rides on haemoglobin
+O₂ travels in two forms: **bound to haemoglobin** (about **98 %** of the O₂ content) and **dissolved** in plasma, which is tiny: only 3 mL/L at a PaO₂ of 100 mmHg (s39).
+# The curve that shifts
+The O₂–Hb dissociation curve shifts ==right== (O₂ released more easily to the tissues) with **↑ temperature, ↑ PCO₂, ↑ 2,3-DPG and ↓ pH**: exactly the conditions in a working muscle. It shifts **left** (Hb holds on to O₂) with the opposite changes, and with carbon monoxide (s39, s42).
+# Delivery is a product
+Oxygen delivery DO₂ = Q̇ × (Hb × SaO₂ × 1.34 + PaO₂ × 0.003): cardiac output × (oxygen on haemoglobin + dissolved oxygen) (s40). Any factor that falls lowers the delivery, even with perfect lungs.
+# Normal lungs are not enough
+In **anaemia**, PaO₂ and SaO₂ are normal but the content is low: Hb 7 g/dL carries about half the O₂ while SpO₂ still reads 99 %. In **CO poisoning**, CO binds Hb about **240 times** more than O₂ and SpO₂ is ==falsely normal==. In **shock**, the content is normal but delivery falls. ==Hypoxaemia (low PaO₂) ≠ hypoxia (low O₂ in the tissues)== (s42).
+# CO₂ goes home three ways
+CO₂ travels as **bicarbonate** (≈ 70 %, made in red cells by [[carbonic anhydrase]]), **bound to proteins** (carbamino, mainly on Hb, ≈ 20 %) and **dissolved** (≈ 10 %). At rest the body makes ≈ **200 mL of CO₂ per minute**, and PaCO₂ depends on alveolar ventilation (s41).
+# The control loop
+**Sensors** (peripheral and central chemoreceptors, pulmonary mechanoreceptors) → **control centre** in the [[medulla and pons]] → spinal cord → **effectors** (respiratory muscles, diaphragm). ==Breathing is driven mainly by CO₂== (s43, s44).
+# When the controller fails
+Opioids depress the centre (hypoventilation, naloxone). Metabolic acidosis drives deep, fast [[Kussmaul]] breathing that lowers PaCO₂. A delayed loop gives [[Cheyne–Stokes]] breathing. In chronic CO₂ retainers, too much O₂ raises PaCO₂, hence an SpO₂ target of 88–92 % in COPD (s44).
+@chain Diabetic ketoacidosis
+- acid in the blood (**metabolic acidosis**)
+- **chemoreceptors** stimulated
+- medulla drives harder
+- **deep, fast breathing** (Kussmaul)
+- PaCO₂ **↓**: partial compensation
+@picture Haemoglobin is a **bus**. In anaemia there are too few buses; in CO poisoning the seats are taken by the wrong passenger, yet the bus still looks full (SpO₂ normal); in shock the buses are full but stuck in traffic.
+@cya
+- In which two forms is O₂ carried, in what proportions?
+- What shifts the O₂–Hb curve to the right? To the left?
+- Write the DO₂ formula. Give three causes of hypoxia with normal lungs.
+- Give the three forms of CO₂ with their percentages.
+- Draw the control loop. What happens in DKA, in heart failure, and with too much O₂ in COPD?
+@goal give how O₂ and CO₂ are carried, shift the O₂–Hb curve, tell hypoxaemia from hypoxia, and draw the control loop of breathing with its failures.
+@sec Oxygen transport
+key: Almost all O₂ rides on haemoglobin; the curve shifts right where the tissues need oxygen.
+cue: O₂ on Hb vs dissolved? | What shifts the curve right? Left? | DO₂ formula?
+tags: []
+fig: S1.1
+| Form (slide 39) | Share | Note |
+| **bound to Hb** (HbO₂) | ≈ **98 %** of O₂ content | the real carrier |
+| **dissolved** in plasma | very small | only **3 mL/L** at PaO₂ 100 mmHg |
+---
+| Shift (slides 39, 42) | Caused by | Effect |
+| **right** (P50 ↑, affinity ↓) | **↑ temperature, ↑ PCO₂, ↑ 2,3-DPG, ↓ pH** (fever, acidosis, exercise) | O₂ **released** more easily to tissues |
+| **left** (P50 ↓, affinity ↑) | ↓ temperature, ↓ PCO₂, ↓ 2,3-DPG, ↑ pH (alkalosis, cold), **CO** | Hb **holds on** to O₂ |
+box mn MNEMONIC:
+  > **"CADET, face Right!"**: **C**O₂, **A**cid, 2,3-**D**PG, **E**xercise, **T**emperature all shift the curve right.
+### DO₂ = Q̇ × (Hb × SaO₂ × 1.34 + PaO₂ × 0.003)
+- [fc DO₂] cardiac output × (haemoglobin × arterial O₂ saturation × 1.34 + dissolved O₂) (s40)
+@sec When O₂ transport fails
+key: Low PaO₂ is hypoxaemia; low tissue O₂ is hypoxia, and it can happen with perfect lungs.
+cue: Anaemia, CO poisoning, shock: what is normal, what is low? | Why is SpO₂ normal in CO poisoning? | Hypoxaemia vs hypoxia?
+tags: []
+| If this fails (slide 42) | What happens | Clinical example |
+| **↓ haemoglobin** | PaO₂ and SaO₂ normal, but O₂ **content** low | **anaemia**: Hb 7 g/dL ≈ half the O₂ content, SpO₂ still 99 % |
+| **haemoglobin blocked** | CO binds Hb ≈ **240×** more than O₂; **SpO₂ falsely normal** | **CO poisoning** (gas water heater, brazier) → **100 % O₂** |
+| **↓ cardiac output** | O₂ content normal, but **delivery** to tissues falls | **shock**, heart failure (see the cardiovascular part) |
+| **curve shift** | left: Hb holds on to O₂; right: Hb releases O₂ more easily | left: alkalosis, cold, CO; right: fever, acidosis, exercise |
+box trap ⚠ TRAP:
+  > **Hypoxaemia** (low PaO₂) ≠ **hypoxia** (low O₂ in the tissues): normal lungs are not enough (s42).
+@sec CO₂ transport: 70 / 20 / 10
+key: Most CO₂ travels as bicarbonate, made in the red cells by carbonic anhydrase.
+cue: The 3 forms of CO₂ and their %? | Which enzyme? Write the reaction. | What sets PaCO₂?
+tags: []
+| Form (slide 41) | Share | How |
+| **bicarbonate** (HCO₃⁻) | ≈ **70 %** | made in red cells by **carbonic anhydrase**: CO₂ + H₂O → H⁺ + HCO₃⁻, then carried in plasma |
+| **bound to proteins** (carbamino, mainly Hb) | ≈ **20 %** | on the protein chains |
+| **dissolved** in plasma | ≈ **10 %** | free gas |
+- [fc Output] at rest the body makes ≈ **200 mL of CO₂ per minute**; the lungs must remove all of it
+- [fc Rule] **PaCO₂ depends on alveolar ventilation**: ↓ ventilation → ↑ PaCO₂ (see C4)
+@sec Control of breathing
+key: Sensors feed the brainstem, the brainstem drives the diaphragm, and CO₂ is the main signal.
+cue: Draw the loop: sensors, centre, effectors. | What is the main drive? | Kussmaul? Cheyne–Stokes? COPD target?
+tags: [["ex", "◎ EXAM-TESTED · asked 1×"]]
+fig: S4.1
+flow: Sensors: peripheral + central chemoreceptors, pulmonary mechanoreceptors > Control centre: medulla, pons > Spinal cord > !Effectors: respiratory muscles, diaphragm
+| If this fails (slide 44) | What happens | Clinical example |
+| **depressed respiratory centre** | drive ↓ → hypoventilation, ↑ PaCO₂ | **opioids**, sedatives, alcohol → patient 1 (**naloxone**) |
+| **metabolic acidosis** | chemoreceptors stimulated → deep, fast breathing **lowers** PaCO₂ | **diabetic ketoacidosis** → **Kussmaul** breathing |
+| **delayed feedback loop** | breathing grows and fades, with pauses (apnoeas) | **Cheyne–Stokes**: heart failure, stroke |
+| **chronic CO₂ retention** | too much O₂ → PaCO₂ rises (worse V/Q, Haldane effect, less drive) | **COPD** → target SpO₂ **88–92 %** |
+box rem REMEMBER:
+  > **Breathing is driven mainly by CO₂**: when the brain stops responding, ventilation falls (s44).
+- [bs BEYOND THE SLIDES] The peripheral chemoreceptors are the carotid and aortic bodies; the central ones lie on the surface of the medulla.
+@memo
+- O₂: **98 %** on Hb; dissolved only 3 mL/L. ✗NOT mostly dissolved.
+- Right shift: ↑T, ↑PCO₂, ↑2,3-DPG, **↓pH** (CADET). ✗NOT alkalosis (that shifts left).
+- CO poisoning: SpO₂ **falsely normal** → give **100 % O₂**.
+- Anaemia: PaO₂ and SaO₂ **normal**, content low.
+- CO₂: **70 %** HCO₃⁻ (carbonic anhydrase), 20 % carbamino, 10 % dissolved.
+- Control loop: sensors (**central and peripheral chemoreceptors**) → **brainstem** (medulla, pons) → muscles. Main drive = **CO₂**.
+- Metabolic acidosis → **deep, fast** breathing (Kussmaul), PaCO₂ ↓. ✗NOT "hyperventilation causes hypercapnia": it **lowers** PaCO₂.
+@trap
+- {tp TRAP} Hypoxaemia and hypoxia are not the same: anaemia, CO poisoning and shock give hypoxia with a normal PaO₂.
+- {tp TRAP} In CO poisoning the pulse oximeter reads a normal SpO₂: do not be reassured.
+- {tp TRAP} Too much oxygen in a COPD patient who retains CO₂ can **raise** PaCO₂: aim for 88–92 %.
+@in3 O₂ travels 98 % on haemoglobin (dissolved: 3 mL/L), and the dissociation curve shifts right (O₂ released) with ↑ temperature, PCO₂, 2,3-DPG and ↓ pH; DO₂ = Q̇ × (Hb × SaO₂ × 1.34 + PaO₂ × 0.003), so anaemia, CO poisoning (SpO₂ falsely normal) and shock cause hypoxia with normal lungs. CO₂ travels as bicarbonate (70 %, carbonic anhydrase), carbamino (20 %) and dissolved (10 %), and PaCO₂ follows alveolar ventilation. Chemoreceptors and mechanoreceptors feed the medulla and pons, which drive the diaphragm; CO₂ is the main drive, opioids depress it, ketoacidosis gives Kussmaul breathing, a delayed loop gives Cheyne–Stokes, and COPD retainers aim for 88–92 %.
+@cards
+# Oxygen
+- About {{98}} % of the O₂ content is bound to haemoglobin.
+- At a PaO₂ of 100 mmHg, only {{3}} mL/L of O₂ is dissolved.
+- A rise in temperature shifts the O₂–Hb curve to the {{right}}.
+- A fall in pH shifts the curve to the {{right}}.
+- A right shift means O₂ is {{released}} more easily to the tissues.
+- Alkalosis and carbon monoxide shift the curve to the {{left}}.
+- DO₂ = Q̇ × (Hb × SaO₂ × {{1.34}} + PaO₂ × 0.003).
+# Transport failures
+- In anaemia, PaO₂ and SaO₂ are {{normal}} but the O₂ content is low.
+- CO binds haemoglobin about {{240}} times more than O₂.
+- In CO poisoning the SpO₂ is falsely {{normal}}.
+- CO poisoning is treated with {{100 %}} O₂.
+- Low PaO₂ is hypoxaemia; low O₂ in the tissues is {{hypoxia}}.
+# Carbon dioxide
+- About {{70}} % of CO₂ is carried as bicarbonate.
+- Bicarbonate is made in red cells by carbonic {{anhydrase}}.
+- About 20 % of CO₂ is carried bound to proteins as {{carbamino}} compounds.
+- About {{10}} % of CO₂ is dissolved in plasma.
+- At rest the body makes about {{200}} mL of CO₂ per minute.
+# Control
+- The respiratory control centre is in the medulla and {{pons}}.
+- Breathing is driven mainly by {{CO₂}}.
+- The main respiratory effector muscle is the {{diaphragm}}.
+- Diabetic ketoacidosis causes deep, fast {{Kussmaul}} breathing.
+- Breathing that grows and fades with apnoeas is {{Cheyne–Stokes}} breathing.
+- Opioid-induced hypoventilation is reversed by {{naloxone}}.
+- In COPD with CO₂ retention, the SpO₂ target is {{88–92}} %.

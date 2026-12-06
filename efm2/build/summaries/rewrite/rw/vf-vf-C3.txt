@@ -1,0 +1,105 @@
+@where C2 covered compliance, the first half of the mechanics. This chapter is the second half and the second link of the chain: the airways. Air travels through tubes, and narrow tubes resist. C4 then measures how much air actually reaches the alveoli.
+@story
+# Three kinds of flow
+In the small peripheral airways the flow is slow and smooth (**laminar**), proportional to the driving pressure. In the trachea and large airways it is fast and swirling (**turbulent**), proportional only to the square root of the pressure. At branch points and narrowings it is **transitional** (s20).
+# The radius is everything
+[[Poiseuille's law]]: the resistance to laminar flow is inversely proportional to the radius to the **fourth power**, and directly proportional to the length (s21). Halve the radius and the resistance is multiplied by ==16==; double the length and it only doubles.
+# Why asthma turns severe fast
+That is why an asthma attack can get bad so quickly: a little muscle spasm, mucus and swelling halve the radius, and the resistance rises sixteen-fold (s24).
+# Nerves set the radius
+The **vagus** (parasympathetic, **M3** muscarinic receptors) is the main nerve control of airway muscle: it narrows the airways and adds mucus; [[ipratropium]] blocks it. The sympathetic side has few direct nerves: mainly **circulating adrenaline** acts on **β2** receptors to widen them, and [[salbutamol]] copies it (s22).
+# Lung volume pulls the airways open
+Airway resistance **falls** as lung volume **rises**: a full lung pulls the airways open (radial traction), an empty lung lets small airways narrow or close (s23). So patients with asthma and COPD breathe at a high lung volume to keep their airways open: **hyperinflation**.
+# When resistance rises
+Bronchospasm with mucus and oedema gives wheeze and a long expiration (asthma, patient 2). Loss of radial traction lets small airways collapse during expiration and traps air (COPD, emphysema: pursed lips keep the airways open). A local obstruction (foreign body, tumour) gives stridor or a one-sided wheeze (s24).
+@chain An asthma attack
+- bronchospasm + mucus + **oedema**
+- **radius ↓** (halved)
+- **resistance × 16** (r⁴)
+- **wheeze**, long expiration, work ↑
+- treat: **β2** agonist + **anti-M3**
+@picture Breathing through a **straw**: pinch it to half its width and it becomes 16 times harder; use a straw twice as long and it is only twice as hard. That is why the width of the airways matters far more than their length.
+@cya
+- What happens to the resistance if the radius halves? And if the length doubles?
+- What does the vagus do to the airways, and which drug blocks it? How does salbutamol work?
+- Why do patients with asthma or COPD breathe at a high lung volume?
+@goal tell the 3 kinds of airflow apart, use Poiseuille's law, give the autonomic control of the airways and the effect of lung volume, and explain why asthma can turn severe fast.
+@sec Three kinds of flow
+key: Slow and smooth in the small airways, fast and swirling in the trachea.
+cue: Where is the flow laminar? Turbulent? Transitional? | What is each flow proportional to?
+tags: []
+fig: S1.1
+| Flow (slide 20) | Where | Flow ∝ |
+| **laminar** | small peripheral airways (slow) | the driving pressure |
+| **turbulent** | trachea, large airways (fast) | √ the driving pressure |
+| **transitional** | larger airways, branch points, narrowings | in between |
+@sec Poiseuille: the radius is everything
+key: Resistance rises with the fourth power of a fall in radius, so a small narrowing makes a big difference.
+cue: State Poiseuille's law. | Radius halved → ? | Length doubled → ?
+tags: []
+- [fc Law] **R ∝ L / r⁴**: resistance to laminar flow is inversely proportional to the **radius⁴** and directly proportional to the **length** (s21)
+| Change (slide 21) | Resistance | Flow (same pressure) |
+| **radius ÷ 2** | **× 16** | ÷ 16 |
+| **length × 2** | × 2 | ÷ 2 |
+box mn MNEMONIC:
+  > **"Half the radius, sixteen times the trouble"**: that is why asthma can turn severe fast (s24).
+@sec Autonomic control
+key: The vagus narrows the airways; circulating adrenaline on β2 receptors widens them.
+cue: What does the vagus do, through which receptor? | What blocks it? | What does β2 do, and which drug copies it?
+tags: []
+| Side (slide 22) | Receptor | Effect | Drug |
+| **parasympathetic** (vagus) | **M3** muscarinic | **bronchoconstriction** + more mucus (the main nerve control) | blocked by anticholinergics: **ipratropium** |
+| **sympathetic** | **β2**-adrenergic | few direct nerves; mainly **circulating adrenaline** → **bronchodilation** | copied by β2 agonists: **salbutamol** |
+@sec Lung volume and resistance
+key: A full lung pulls the airways open, so diseased lungs breathe at a high volume.
+cue: How does lung volume change resistance? | Why hyperinflation in asthma and COPD?
+tags: []
+- [fc Rule] airway resistance **falls** as lung volume **rises** (s23)
+- [fc High volume] the expanded lung pulls the airways open (**radial traction**) → wider airways
+- [fc Low volume] less traction → small airways narrow or collapse
+- [cl Clinic] asthma and COPD patients breathe at a high lung volume to keep airways open → **hyperinflation**
+@sec When airway resistance rises
+key: Narrowing, collapse or a local block: each gives its own sound and its own disease.
+cue: The 3 ways resistance rises, with their signs and examples? | Which drugs treat it?
+tags: []
+| If this fails (slide 24) | What happens | Clinical example |
+| **bronchospasm** + mucus + mucosal oedema | radius ↓ → resistance ↑↑ → **wheeze**, long expiration, ↑ work of breathing | **asthma attack** → patient 2 |
+| **loss of radial traction** | small airways collapse during expiration → **air trapping** | **COPD / emphysema**: pursed lips keep the airways open |
+| **local obstruction** | one large airway narrowed → **stridor** or one-sided wheeze | foreign body, tumour, tracheal stenosis |
+| **treatment = physiology** | β2 stimulation and vagal blockade both widen the airways | **salbutamol**, **ipratropium**; steroids for the inflammation |
+@memo
+- **R ∝ L / r⁴**: radius ÷ 2 → resistance **× 16**. ✗NOT × 2 or × 4.
+- Length × 2 → resistance **× 2** only.
+- Vagus (**M3**) → bronchoconstriction + mucus; **ipratropium** blocks it. ✗NOT β2.
+- **β2** (circulating adrenaline, salbutamol) → bronchodilation.
+- Higher lung volume → **lower** resistance (radial traction). ✗NOT higher.
+@trap
+- {tp TRAP} Laminar flow is in the **small** airways; turbulent flow is in the **trachea**.
+- {bs BEYOND THE SLIDES} The wheeze can disappear as an asthma attack gets **worse**: a silent chest means too little air is moving.
+@in3 Airflow is laminar in the small airways, turbulent in the trachea and transitional at branches; by Poiseuille's law, resistance ∝ length / radius⁴, so halving the radius multiplies the resistance by 16 and asthma can turn severe fast. The vagus (M3) constricts the airways and adds mucus (blocked by ipratropium), while circulating adrenaline on β2 receptors dilates them (copied by salbutamol). A larger lung volume pulls the airways open, which is why asthma and COPD patients hyperinflate and COPD patients breathe through pursed lips.
+@cards
+# Flow
+- In the small peripheral airways the flow is {{laminar}}.
+- In the trachea the flow is {{turbulent}}.
+- At branch points the flow is {{transitional}}.
+- Turbulent flow is proportional to the {{square root}} of the driving pressure.
+# Poiseuille
+- Resistance is inversely proportional to the radius to the {{fourth}} power.
+- If the radius halves, the resistance is multiplied by {{16}}.
+- If the length doubles, the resistance is multiplied by {{2}}.
+- With a constant pressure, halving the radius makes the flow fall to one {{sixteenth}}.
+# Nerves
+- The vagus acts on {{M3}} muscarinic receptors in the airways.
+- Vagal stimulation causes bronchoconstriction and more {{mucus}}.
+- {{Ipratropium}} blocks the vagal effect on the airways.
+- Circulating adrenaline acts on {{β2}} receptors to dilate the airways.
+- {{Salbutamol}} is a β2 agonist.
+# Lung volume
+- Airway resistance falls as lung volume {{rises}}.
+- A full lung pulls the airways open by radial {{traction}}.
+- Asthma and COPD patients breathe at a high lung volume: {{hyperinflation}}.
+- COPD patients breathe through {{pursed}} lips to keep the airways open.
+# Clinic
+- Bronchospasm gives a {{wheeze}} and a long expiration.
+- A large airway narrowed by a foreign body gives {{stridor}}.
+- Loss of radial traction in emphysema causes air {{trapping}}.

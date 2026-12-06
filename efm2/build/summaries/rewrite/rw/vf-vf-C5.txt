@@ -1,0 +1,115 @@
+@where C4 brought the air into the alveoli. This chapter is the fourth link of the chain: the gas must cross a thin wall into the blood (diffusion), and air and blood must meet in the same alveoli (V/Q). C6 then follows the oxygen inside the blood.
+@story
+# Crossing the wall
+Gases cross the alveolar–capillary membrane by [[diffusion]]. [[Fick's law]]: transfer rises with a larger **surface area** (A), a larger **pressure difference** (P1 − P2) and a higher **diffusion constant** (D); it falls with a **thicker membrane** (T) (s31, s32).
+# CO₂ is spared
+D depends on solubility ÷ √(molecular weight), so **CO₂ diffuses about 20 times faster than O₂**. A diffusion problem therefore causes ==hypoxaemia first==, while PaCO₂ stays normal or low (s32).
+# Thick wall, small area
+Interstitial **fibrosis** thickens the membrane: diffusion slows, and PaO₂ falls mainly **on exercise**, when blood spends less time in the capillary. **Emphysema** destroys the surface area, with the same result (s33, s34).
+# Air and blood must meet
+Standing, gravity makes **both** ventilation and blood flow greater at the **base**. Apex alveoli are already stretched, so they ventilate less; base alveoli sit on the steep part of the compliance curve (s35). But blood flow rises **even more** than ventilation, so V/Q is **high at the apex (≈ 3)** and **low at the base (≈ 0.6)** (s35).
+# Three ways to mismatch
+[[Shunt]] (V/Q = 0): blood passes alveoli with no air (pneumonia), and giving oxygen helps **poorly**. **Low V/Q**: too little air for the blood (asthma, COPD), and oxygen helps. [[Dead space]] (V/Q = ∞): air with no blood (pulmonary embolism), wasted ventilation (s38).
+# The lung defends itself
+**Hypoxic vasoconstriction**: vessels of poorly ventilated alveoli constrict and send the blood to good alveoli. ==V/Q mismatch is the most common cause of hypoxaemia in clinical practice== (s38).
+@chain Lobar pneumonia
+- alveoli filled with **pus**
+- blood passes with **no air**: V/Q = 0
+- **shunt**
+- **hypoxaemia**
+- responds **poorly** to O₂
+@picture A **dance hall**: dancers (air) and partners (blood) must be in the same room. Shunt = partners in a room with no dancers; dead space = dancers in a room with no partners. Extra dancers sent to the other rooms (more oxygen) cannot help the lonely partners.
+@cya
+- State Fick's law. Which factors increase gas transfer, and which one decreases it?
+- Why does a diffusion problem lower PaO₂ but spare PaCO₂?
+- Give V/Q at the apex and at the base, and explain why.
+- Shunt, low V/Q, dead space: what happens, which responds to O₂, give an example of each.
+@goal use Fick's law, explain why CO₂ is spared, give the V/Q from apex to base with the West zones, and tell the 3 V/Q failures apart.
+@sec Diffusion: Fick's law
+key: More area and more pressure difference speed diffusion; a thicker wall slows it.
+cue: Write Fick's law and name each letter. | What increases transfer? What decreases it? | Why is CO₂ spared?
+tags: []
+### V̇gas = A × D × (P1 − P2) / T
+| Letter (slides 31–32) | Meaning | Effect on transfer |
+| **A** | surface area of the membrane | larger → **more** |
+| **D** | diffusion constant (solubility ÷ √MW) | higher → **more** |
+| **P1 − P2** | partial pressure difference | larger → **more** |
+| **T** | thickness of the membrane | thicker → **less** |
+fig: S1.1
+- [fc CO₂] D depends on solubility ÷ √(molecular weight): **CO₂ diffuses ≈ 20× faster than O₂** (s32)
+- [fc So] a diffusion problem causes **hypoxaemia first**; PaCO₂ usually stays normal or low
+@sec When diffusion fails
+key: A thick wall shows on exercise, a small area lowers the DLCO, and CO₂ is spared in both.
+cue: The 4 lines of slide 34, with an example of each?
+tags: []
+| If this fails (slide 34) | What happens | Clinical example |
+| **↑ membrane thickness** | O₂ transfer slower; PaO₂ falls mainly **on exercise** (less time in the capillary) | **interstitial fibrosis**, interstitial oedema |
+| **↓ surface area** | fewer alveoli and capillaries → **↓ DLCO** | **emphysema**, after lung resection |
+| **↓ pressure difference** | less driving force to push O₂ across the membrane | **high altitude** |
+| **CO₂ is spared** | CO₂ diffuses ≈ 20× faster than O₂ → PaCO₂ normal or low | diffusion problem = **hypoxaemia first** |
+@sec V/Q from apex to base
+key: Gravity sends both air and blood to the base, but blood even more, so V/Q falls from top to bottom.
+cue: Why does the base get more ventilation? | V/Q at the apex? At the base? | Pressures in West zones 1, 2, 3?
+tags: []
+fig: S2.1
+- [fc Gravity] standing: **both** ventilation and blood flow are greater at the **base** than at the apex (s35)
+- [fc Apex] alveoli already stretched → less compliant → **less ventilation**
+- [fc Base] smaller alveoli on the steep part of the compliance curve → **more ventilation**
+- [fc V/Q] blood flow rises **even more** than ventilation → V/Q **≈ 3 at the apex**, **≈ 0.6 at the base**
+| West zone (slide 36) | Pressures | Blood flow |
+| **1** (apex) | PA > Pa > Pv | none: the alveolus squeezes the capillary |
+| **2** (middle) | Pa > PA > Pv | partial |
+| **3** (base) | Pa > Pv > PA | continuous: most of the blood |
+box mn MNEMONIC:
+  > **"Zone 1, the Alveolus wins"**: PA is first only in zone 1. In zone 3 the Alveolus comes last (Pa > Pv > PA).
+@sec The three V/Q problems
+key: Shunt has blood without air, dead space has air without blood, and only low V/Q responds well to oxygen.
+cue: Shunt, low V/Q, dead space: what happens, O₂ response, example? | What is hypoxic vasoconstriction?
+tags: []
+| If this fails (slide 38) | What happens | Clinical example |
+| **V/Q = 0: shunt** | blood passes alveoli with no air → hypoxaemia that responds **poorly** to O₂ | **pneumonia**, atelectasis, ARDS → patient 3 |
+| **low V/Q** | too little air for the blood → hypoxaemia that **improves** with O₂ | **asthma**, COPD → patient 2 |
+| **V/Q = ∞: dead space** | air with no blood → wasted ventilation, **↑ PaCO₂–ETCO₂ gap** | **pulmonary embolism**, shock |
+| **hypoxic vasoconstriction** (the lung's defence) | vessels of poorly ventilated alveoli constrict → blood sent to good alveoli | lost in **sepsis**; too much O₂ in COPD worsens V/Q |
+- [cl Clinic] **V/Q mismatch is the most common cause of hypoxaemia** in clinical practice (s38)
+- [bs BEYOND THE SLIDES] Oxygen fails in a shunt because the shunted blood never meets the extra oxygen; in low V/Q the alveoli still get some air, so raising their O₂ works.
+@memo
+- Fick: transfer ∝ **A × D × ΔP / T**. ✗NOT ∝ thickness.
+- CO₂ diffuses **≈ 20×** faster than O₂ → diffusion problem = **hypoxaemia first**, PaCO₂ normal or low. ✗NOT hypercapnia.
+- Fibrosis: PaO₂ falls mainly **on exercise**. Emphysema: **↓ DLCO**.
+- V/Q apex **≈ 3**, base **≈ 0.6**. ✗NOT the other way round.
+- Shunt (V/Q = 0) responds **poorly** to O₂; low V/Q **improves** with O₂.
+- Dead space (V/Q = ∞): **pulmonary embolism**, ↑ PaCO₂–ETCO₂ gap.
+@trap
+- {tp TRAP} Ventilation **and** blood flow are both greater at the base; the V/Q is low there only because blood flow rises even more.
+- {tp TRAP} Zone 1 is the apex (PA > Pa > Pv); zone 3 is the base (Pa > Pv > PA).
+- {tp TRAP} Pulmonary embolism is **dead space** (air without blood), not a shunt.
+@in3 By Fick's law, gas transfer rises with surface area, the diffusion constant and the pressure difference, and falls with membrane thickness; CO₂ diffuses about 20 times faster than O₂, so diffusion problems (fibrosis, emphysema, altitude) cause hypoxaemia first, often only on exercise. Standing, gravity sends both air and blood to the base, but blood more, so V/Q is ≈ 3 at the apex and ≈ 0.6 at the base (West zones 1–3). A shunt (V/Q = 0, pneumonia) responds poorly to O₂, low V/Q (asthma, COPD) improves with O₂, dead space (V/Q = ∞, pulmonary embolism) widens the PaCO₂–ETCO₂ gap, and V/Q mismatch is the commonest cause of hypoxaemia.
+@cards
+# Fick
+- Gas transfer increases with a larger surface {{area}}.
+- Gas transfer decreases with a thicker {{membrane}}.
+- The diffusion constant D depends on solubility ÷ √ molecular {{weight}}.
+- CO₂ diffuses about {{20}} times faster than O₂.
+- A diffusion problem causes {{hypoxaemia}} first.
+- In a diffusion problem PaCO₂ is usually normal or {{low}}.
+# Diffusion failures
+- Interstitial fibrosis {{thickens}} the alveolar–capillary membrane.
+- With a thick membrane, PaO₂ falls mainly on {{exercise}}.
+- Emphysema destroys the alveolar surface area and lowers the {{DLCO}}.
+- High altitude lowers the {{pressure}} difference across the membrane.
+# V/Q
+- Standing, both ventilation and blood flow are greater at the {{base}}.
+- V/Q at the apex is about {{3}}.
+- V/Q at the base is about {{0.6}}.
+- In West zone {{1}}, PA > Pa > Pv and there is no blood flow.
+- In West zone 3, the pressures are Pa > Pv > {{PA}}.
+# Mismatch
+- A shunt has a V/Q of {{0}}.
+- Hypoxaemia from a shunt responds {{poorly}} to O₂.
+- Pneumonia causes a {{shunt}}.
+- Asthma and COPD cause a {{low}} V/Q.
+- Pulmonary embolism creates {{dead space}}.
+- Dead space widens the PaCO₂–{{ETCO₂}} gap.
+- Vessels of poorly ventilated alveoli constrict: hypoxic {{vasoconstriction}}.
+- The most common cause of hypoxaemia in practice is V/Q {{mismatch}}.

@@ -1,0 +1,113 @@
+@figs none
+@where C7 gave the tools: SpO₂, blood gas, monitors. This chapter uses them on a patient with low oxygen: is the problem breathing too little, or the lung itself? One calculation, the A–a gradient, answers. C9 then applies it to the three patients of the lecture.
+@story
+# What hypoxaemia means
+Hypoxaemia is low O₂ in **arterial blood** (low PaO₂ or low SaO₂). An SaO₂ below 90 % corresponds to a PaO₂ of about **60 mmHg**, the usual threshold for respiratory failure (s56).
+# Step 1: what should be in the alveoli
+The [[alveolar gas equation]] gives the O₂ the alveoli should contain: PAO₂ = FiO₂ × (760 − 47) − PaCO₂ / 0.8. On room air it becomes ==PAO₂ ≈ 150 − PaCO₂ / 0.8==: with a normal PaCO₂ of 40, 150 − 50 = **100 mmHg** (s56).
+# Step 2: what is really in the arteries
+The difference between the alveoli (calculated) and the arteries (measured) is the [[A–a gradient]] = PAO₂ − PaO₂, normally **< 10–15 mmHg** (s56).
+# Step 3: read the gradient
+A **normal** gradient means the lung transfers O₂ well: the patient is just breathing too little (**hypoventilation**) or breathing thin air (**altitude**). An **increased** gradient means the lung itself fails: **V/Q mismatch, shunt or diffusion** (s56).
+# Step 4: give oxygen
+If the hypoxaemia **improves** with oxygen, think low V/Q or hypoventilation; if it **does not**, think **shunt**, and the chest X-ray sorts the shunt out: focal opacities (pneumonia, atelectasis), diffuse opacities (oedema, ARDS), or a clear film (s57).
+# Hypercapnia: the other side
+Hypercapnia is **PaCO₂ > 45 mmHg**. PaCO₂ rises when alveolar ventilation is too low for the CO₂ produced, by three mechanisms: **↓ minute ventilation** (weak drive or weak pump), **↑ dead space**, or **↑ CO₂ production**. Acute hypercapnia gives a **respiratory acidosis** (s59).
+@chain Patient 1, opioid overdose
+- weak drive: **↓ minute ventilation**
+- PaCO₂ **75**, PaO₂ **52**
+- PAO₂ = 150 − 75/0.8 ≈ **56**
+- A–a ≈ **4**: normal
+- lungs innocent → open the airway, ventilate, **naloxone**
+@picture The A–a gradient compares **what was ordered** (the alveoli) with **what was delivered** (the arteries). A big gap means the delivery service, the lung, is failing; no gap with a small order means nobody ordered enough (hypoventilation).
+@cya
+- Define hypoxaemia. What PaO₂ corresponds to an SaO₂ of 90 %?
+- Write the alveolar gas equation and its room-air shortcut. What is PAO₂ with a PaCO₂ of 40?
+- What does a normal A–a gradient mean? And an increased one?
+- What does no response to oxygen suggest? How does the chest X-ray help?
+- Define hypercapnia and give its three mechanisms.
+@goal calculate PAO₂ and the A–a gradient, use it with the response to O₂ to find the mechanism of hypoxaemia, and give the three mechanisms of hypercapnia.
+@sec Hypoxaemia and the A–a gradient
+key: Calculate the O₂ the alveoli should have, subtract what the arteries have: a big gap means the lung itself is failing.
+cue: Define hypoxaemia. | Alveolar gas equation? Room-air shortcut? | Normal A–a? | Normal vs increased gradient → ?
+tags: []
+- [fc Hypoxaemia] low O₂ in arterial blood; **SaO₂ < 90 % ≈ PaO₂ 60 mmHg** = usual threshold for respiratory failure (s56)
+### PAO₂ = FiO₂ × (760 − 47) − PaCO₂ / 0.8
+### A–a gradient = PAO₂ − PaO₂   (normal < 10–15 mmHg)
+- [fc Room air] PAO₂ ≈ 150 − PaCO₂/0.8 → with PaCO₂ 40: 150 − 50 = **100 mmHg**
+| A–a gradient (slide 56) | Mechanism | Where is the problem |
+| **normal** | **hypoventilation**, or low inspired O₂ (altitude) | outside the lung tissue: drive, pump, thin air |
+| **increased** | **V/Q mismatch, shunt or diffusion problem** | the lung itself |
+@sec Mechanisms of hypoxaemia: the decision tree
+key: Oxygen response first, then the blood gas or the chest X-ray.
+cue: Responds to O₂ → ? Then ABG → ? | No response → ? Then chest X-ray → ?
+tags: []
+fig: S2.1
+| Step (slide 57) | Finding | Mechanism | Examples |
+| responds to O₂ → **ABG** | A–a **increased** | **low V/Q** | asthma, COPD |
+| responds to O₂ → **ABG** | A–a **normal** | **hypoventilation** | ↓ respiratory drive |
+| no response → **chest X-ray** | **focal** opacities | **shunt** | pneumonia, atelectasis |
+| no response → **chest X-ray** | **diffuse** opacities | **shunt** | oedema, ARDS |
+| no response → **chest X-ray** | **clear** | **shunt** | pulmonary embolism, intracardiac shunt, AVMs |
+box cwp ✎ CHECK WITH PROF:
+  > Slide 38 calls pulmonary embolism **dead space**; slide 57 puts it under **shunt with a clear X-ray**. Learn both: PE = dead space (V/Q = ∞), and hypoxaemia with a **clear chest X-ray** → think PE.
+@sec The A–a gradient, worked on the lecture's patients
+key: Same PaO₂ of 52 in all three: only the gradient and the PaCO₂ tell them apart.
+cue: Patient 1: PAO₂ and A–a? | Patient 3: PAO₂ and A–a? | What does each gradient mean?
+tags: []
+| Patient (slide 66) | PaCO₂ / PaO₂ | PAO₂ = 150 − PaCO₂/0.8 | A–a | Meaning |
+| **1** opioid overdose | 75 / 52 | 150 − 94 ≈ **56** | ≈ **4: normal** | the pump failed, the lungs are fine |
+| **2** asthma attack | 32 / 52 | 150 − 40 = **110** | ≈ **58: high** | low V/Q (airways) |
+| **3** pneumonia | 34 / 52 | 150 − 42.5 ≈ **108** | ≈ **56: high**, little rise with O₂ | shunt (alveoli) |
+box rem REMEMBER:
+  > **Normal A–a + high PaCO₂** = the lungs are innocent: look at the brain, nerves and muscles.
+@sec Hypercapnia
+key: PaCO₂ rises when alveolar ventilation is too low for the CO₂ produced.
+cue: Define hypercapnia. | Its 3 mechanisms, with examples? | What does acute hypercapnia do to the pH?
+tags: []
+- [fc Definition] **PaCO₂ > 45 mmHg** (s59)
+- [fc Key rule] PaCO₂ rises when **alveolar ventilation is too low for the CO₂ produced**
+| Mechanism (slide 59) | Causes |
+| **1. ↓ minute ventilation** | **weak drive**: sedatives, opioids (patient 1), brain injury · **weak pump**: neuromuscular or chest wall disease, fatigue |
+| **2. ↑ dead space** | ventilated but poorly perfused lung: **COPD**, **pulmonary embolism** |
+| **3. ↑ CO₂ production** | fever, sepsis, overfeeding: a problem **only if ventilation cannot increase** |
+- [fc pH] acute hypercapnia → **respiratory acidosis** (↓ pH)
+flow: Sensors: peripheral + central chemoreceptors > Brainstem respiratory centre > Spinal cord + peripheral nerves > Respiratory muscles + chest wall > Lungs: airways + alveoli > !Blood: PaCO₂, pH
+note: The PaCO₂ control loop (slide 58): a break at any link can raise the PaCO₂.
+@memo
+- Hypoxaemia: SaO₂ < 90 % ≈ PaO₂ **60** mmHg.
+- Room air: PAO₂ ≈ **150 − PaCO₂/0.8**; PaCO₂ 40 → PAO₂ **100**. ✗NOT 150 − PaCO₂.
+- A–a normal **< 10–15** mmHg.
+- Normal A–a = **hypoventilation** or altitude; increased = **V/Q, shunt, diffusion**.
+- No response to O₂ = **shunt**. ✗NOT low V/Q.
+- Hypercapnia: PaCO₂ **> 45**; ↓ ventilation, ↑ dead space, ↑ CO₂ production.
+@trap
+- {tp TRAP} Divide PaCO₂ by **0.8** before subtracting: with PaCO₂ 40 you subtract 50, not 40.
+- {tp TRAP} Hypoventilation lowers PaO₂ with a **normal** A–a gradient: a low PaO₂ alone does not prove lung disease.
+- {tp TRAP} Increased CO₂ production causes hypercapnia only if ventilation **cannot** increase.
+@in3 Hypoxaemia is a low arterial O₂ (SaO₂ < 90 % ≈ PaO₂ 60 mmHg). On room air PAO₂ ≈ 150 − PaCO₂/0.8 (100 mmHg with PaCO₂ 40), and the A–a gradient = PAO₂ − PaO₂, normally < 10–15: normal means hypoventilation or altitude, increased means V/Q mismatch, shunt or diffusion, and hypoxaemia that does not respond to O₂ means shunt (sorted by the chest X-ray). Hypercapnia (PaCO₂ > 45) comes from ↓ minute ventilation (weak drive or pump), ↑ dead space or ↑ CO₂ production, and acutely gives a respiratory acidosis.
+@cards
+# Hypoxaemia
+- Hypoxaemia is low O₂ in {{arterial}} blood.
+- An SaO₂ below 90 % corresponds to a PaO₂ of about {{60}} mmHg.
+- On room air, PAO₂ ≈ 150 − PaCO₂ / {{0.8}}.
+- With a PaCO₂ of 40 on room air, PAO₂ is about {{100}} mmHg.
+- The A–a gradient = PAO₂ − {{PaO₂}}.
+- A normal A–a gradient is below {{10–15}} mmHg.
+# Mechanisms
+- A normal A–a gradient with hypoxaemia means {{hypoventilation}} or low inspired O₂.
+- An increased A–a gradient means V/Q mismatch, shunt or {{diffusion}} problem.
+- Hypoxaemia that does not respond to oxygen suggests a {{shunt}}.
+- A shunt with focal opacities on the X-ray suggests {{pneumonia}} or atelectasis.
+- A shunt with diffuse opacities suggests oedema or {{ARDS}}.
+- Hypoxaemia with a clear chest X-ray: think pulmonary {{embolism}}.
+# Patients
+- Patient 1 (opioids) has an A–a gradient of about {{4}}: normal.
+- Patient 2 (asthma) has a high A–a gradient from low {{V/Q}}.
+- Patient 3 (pneumonia) has a high A–a gradient from a {{shunt}}.
+# Hypercapnia
+- Hypercapnia is a PaCO₂ above {{45}} mmHg.
+- PaCO₂ rises when alveolar ventilation is too low for the CO₂ {{produced}}.
+- Opioids cause hypercapnia by a weak respiratory {{drive}}.
+- COPD and pulmonary embolism cause hypercapnia by increasing the {{dead space}}.
+- Acute hypercapnia causes a respiratory {{acidosis}}.
