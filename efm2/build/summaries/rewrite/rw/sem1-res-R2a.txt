@@ -1,0 +1,175 @@
+@figs none
+@where Lecture 2 of Pr Zaghba. After the interview (R1), the clinical exam has **4 steps in a fixed order**: inspection, palpation, percussion, auscultation. The signs you find are then grouped into **syndromes** (R3). This chapter is step 1: **look**. The signs of a struggling patient were asked 3 times (MT22, RT23).
+@story
+# Look before you touch
+Inspection is a careful observation done in the best conditions: !!naked chest, patient seated or standing, full light!!. Watch the patient **undress**: getting breathless while undressing is already a sign ("undressing dyspnoea"). Then look at the **whole thorax**, front and back (s4).
+# The general look
+Before the chest, the person: **pale, cyanotic, dyspnoeic, thin, oedematous**? It takes two seconds and often tells you how sick the patient is (s5).
+# The shape of the chest
+A normal thorax is **symmetrical**. A distended chest on both sides has a bigger front-to-back diameter: the !!barrel chest!! (emphysema, asthma). One side can be distended (pleurisy, parietal tumour) or retracted; a whole retracted thorax = **pachypleuritis**. Look also for funnel, keel and wave chests, and at the spine (s6–11).
+# How the patient breathes
+Count the rate: **12–20/min in adults**, **30–60/min in infants and neonates**. Over 20 = **polypnoea**, under 12 = **bradypnoea**. Compare inspiration and expiration, listen for **stridor** or **wheezing**, and watch the chest expand (s12).
+# Is breathing hard work?
+A patient who struggles recruits extra muscles. The !!tripod position +++!! (sitting, leaning forward, hands on the knees), the neck muscles, nasal flaring, retractions, grunting and pursed lips are the **signs of increased work of breathing** (s13–16).
+# Skin, fingers, eyes
+Then the distant signs: cyanosis, oedema, swollen veins, a swollen face and neck, scars, masses, herpes, erythema nodosum. **Digital clubbing** means !!chronic hypoxaemia!!. A small pupil with a drooping lid on one side is **Horner syndrome** (s17–29).
+@chain Inspection in order
+- undress, sit, full light
+- general look: colour, breath, weight, swelling
+- shape of the chest and spine
+- rate, phases, noises, expansion
+- signs of effort: tripod, muscles, retractions
+- distant signs: skin, veins, fingers, eyes
+@picture Inspection is like **walking around a car before opening the bonnet**: its posture, its shape and how hard the engine runs already tell you a lot. The tripod patient is a car climbing a hill in first gear.
+@cya
+- What are the 4 steps of the clinical exam, in order?
+- Give the 3 conditions of a good inspection.
+- Barrel chest: which diameter? Which diseases?
+- Name 3 thoracic deformities and 3 spinal deformities.
+- Normal respiratory rate in an adult and in an infant? Polypnoea? Bradypnoea?
+- What is the tripod position and why does it help?
+- List 6 signs of increased work of breathing.
+- Define digital clubbing. Lovibond angle? Schamroth test?
+- Pierre Marie osteoarthropathy: 4 clinical signs and 1 X-ray sign?
+- Horner syndrome: the 4 signs?
+@prof
+- MT22 Q11: severe dyspnoea = **nasal flaring**, **intercostal recession**, **tripod position**; ✗NOT a rate of 12–15/min (that is normal).
+- MT22 Q12: the tripod position and the diaphragm (no official key, see the check box).
+- RT23 Q15: signs that must make you **hospitalise** a patient with acute dyspnoea (no official key).
+- On the slides: **4 successive stages** · observe the patient **undressing** · **tripod +++** · clubbing = **chronic hypoxaemia** · Pierre Marie clubbing is **painful**.
+@goal run an inspection in the right conditions, name the chest and spine deformities, count and describe the breathing, spot the signs of increased work of breathing, and recognise clubbing and Horner syndrome.
+@sec The method and the conditions (slides 2–5)
+key: Interview, then the 4-step exam, then tests. Always inspect, palpate, percuss, then listen, in this order. Inspect a naked chest, patient seated, in full light.
+cue: The 4 stages, in order? | What do you do with the signs? | 3 conditions? | Undressing dyspnoea? | 5 points of the general look?
+tags: []
+flow: interview > !clinical exam > further tests > clinical ± radiological conclusion > diagnosis > treatment
+- [fc 4 stages] !!inspection → palpation → percussion → auscultation!! → the signs observed are **grouped into major syndromes** (R3)
+- [tr Conditions] **naked chest** · patient **seated or standing** · **full light** · inspect the **entire thorax**
+- [sg Tip] observe the patient **undressing**: breathless while undressing = **undressing dyspnoea**
+- [sg General appearance] **pale** · **cyanotic** · **dyspnoeic** · **thin** · **oedema**
+@sec Morphology of the thorax (slides 6–11)
+key: Normal = symmetrical. Distension on both sides = barrel chest (AP diameter up). Distension or retraction can also hit one side. Then name the deformity of the sternum and of the spine.
+cue: Normal thorax? | Barrel chest: diameter, 2 diseases? | Unilateral distension: 2 causes? | Whole thorax retracted? | 3 sternal deformities? | Scoliosis, kyphosis, lordosis?
+tags: [["sl", "Slides"]]
+| Finding | What it is | Example |
+| normal | **symmetrical** thorax | — |
+| bilateral distension | **anteroposterior diameter ↑** = !!barrel chest!! | **emphysema**, asthma |
+| unilateral distension | one hemithorax, or one region of it | **pleurisy** · a region: **parietal tumour** |
+| unilateral retraction | total or partial | — |
+| whole thorax retracted | the entire thorax | **pachypleuritis** |
+---
+| Deformity | Look |
+| **pectus excavatum** | funnel chest: the sternum sinks in |
+| **pectus carinatum** | carina (keel, pigeon) chest: the sternum sticks out |
+| pectus arcuatum | wave-like chest |
+| **scoliosis** | **lateral** deviation of the spine |
+| **kyphosis** | **posterior** convex curvature, dorsal (hunchback) |
+| **lordosis** | **lumbar anterior** convexity |
+- [cs Why it matters] a deformed wall stops the lungs from expanding: thoracic cage disease (kyphoscoliosis) is a cause of dyspnoea (R1b)
+@sec Breathing characteristics (slide 12)
+key: Count the rate over a full minute, compare inspiration and expiration, listen for noises, watch the chest expand.
+cue: Normal rate adult? Infant? | Polypnoea? Bradypnoea? | Which 2 noises? | What do you watch for in expansion?
+tags: [["sl", "Slides"]]
+| Respiratory rate | Value |
+| adult | **12–20** breaths/min |
+| infant, neonate | **30–60** breaths/min |
+| **polypnoea** | RR **> 20**/min |
+| **bradypnoea** | RR **< 12**/min |
+- [fc Also look at] **duration of inhalation and exhalation** · **respiratory sounds**: **stridor**, **wheezing** · **thoracic expansion**: distension
+@sec Signs of increased work of breathing (slides 13–16)
+key: When breathing is too hard, the patient recruits extra muscles and changes posture. Tripod, neck muscles, nasal flaring, retractions, grunting, pursed lips, paradoxical breathing = severe dyspnoea.
+cue: Tripod: what, who, why? | Which accessory muscles? | 4 sites of retraction? | Paradoxical breathing? | The rest of the list?
+tags: [["ex", "asked 3×"]]
+- [sg Tripod position +++] patients with **emphysema** and **respiratory distress** lean forward while sitting, **hands on their knees** → it optimises the use of the !!accessory muscles of respiration!! (especially **pectoralis major**)
+- [sg Accessory muscles] **sternocleidomastoid** and **scalene** contract · **expiratory contraction of the abdominal muscles**
+- [sg Retractions] **intercostal** (inspiratory depression of the intercostal muscles) · **subcostal / subxiphoid** · **suprasternal** · **supraclavicular**
+- [sg Others] **nasal flaring** · **grunting** · **pursed lips** · **paradoxical breathing** (thoracoabdominal asynchrony)
+fig: S5.1
+box cwp CHECK WITH PROF:
+  > MT22 Q12 asks if the tripod position restores the shape of the diaphragm, improves its function, helps it move down and increases chest volume. The slides only say it **optimises the accessory muscles**. {bs BEYOND THE SLIDES} Leaning forward pushes the abdomen up under a flattened diaphragm and gives it back its dome, so all four are usually accepted ⚠.
+  > RT23 Q15 (hospitalise acute dyspnoea with cyanosis, impaired consciousness, intercostal retractions, tripod) has no official key: all four are signs of severe distress ⚠.
+@sec Cutaneous and peripheral signs (slides 17–20, 26–27)
+key: Inspection goes beyond the chest: skin colour, veins, face, scars, masses, lips, legs and joints. These distant signs often point to the cause.
+cue: List 10 cutaneous and peripheral signs. | Swelling of face, neck, upper body, arms? | Collateral circulation? | 2 sites of cyanosis on the photos?
+tags: [["sl", "Slides"]]
+| Sign on the slides | Think of |
+| **cyanosis**, generalised or localised (extremities, lips) | hypoxaemia |
+| **oedema**, generalised or localised | — |
+| **spontaneous turgor of the jugular veins** · **collateral circulation** | {bs BEYOND THE SLIDES} a blocked vein (vena cava) or right heart failure |
+| **swelling of the face, neck, upper body and arms** | **superior vena cava syndrome** (R3c) |
+| redness of a cheekbone, facial lesion · **herpes** vesicles (nasal, labial) | {bs BEYOND THE SLIDES} classic with pneumococcal pneumonia |
+| ocular asymmetry: **miosis, ptosis, enophthalmos** | **Horner syndrome** (below) |
+| **scars** from trauma or surgery · **tattoos**, fire spots | past surgery or trauma |
+| **wall lesions or masses** | a parietal tumour |
+| **eczema** · **erythema nodosum** · **joint deformities** | eczema in **atopic** patients · {bs BEYOND THE SLIDES} sarcoidosis, TB · **rheumatoid arthritis** |
+@sec Digital clubbing and Pierre Marie (slides 21–25)
+key: Clubbing = painless swelling of the finger tips with curved nails and a lost nail angle. It means a long-lasting disease with chronic hypoxaemia. Painful clubbing with swollen joints and periostitis = Pierre Marie.
+cue: Define clubbing. | Hippocratic nails? | Lovibond angle? | Schamroth test? | What does it mean? | Pierre Marie: 4 clinical signs, 1 X-ray sign, 2 origins?
+tags: [["sl", "Slides"]]
+- [sg Digital clubbing] **transverse and longitudinal curvature** of the nails (**Hippocratic nails**: enlarged, rounded, more convex) · **club-shaped swelling of the distal phalanges** in **all fingers** · a **painless** swelling of connective tissue · grades: without, discreet, important
+- [ts Lovibond angle] angle between the base of the nail and the skin around it: !!≥ 180° = clubbing!! · {bs BEYOND THE SLIDES} normal ≈ 160°
+- [ts Schamroth test] put the two distal phalanges back to back, nail against nail: the normal **diamond-shaped window** between the nail beds is **not seen** in clubbing
+- [cs Meaning] an underlying disease causing !!chronic hypoxaemia!!
+fig: S6.1
+| Hypertrophic osteoarthropathy (Pierre Marie) | Features |
+| origin | **hereditary** or !!paraneoplastic!! |
+| clinical | !!painful!! nail clubbing · **hypertrophy of the extremities** with synovial effusions (upper limbs: fingers, hands, wrists; feet, ankles) · **vasomotor disorders** (sweating, cyanosis) · **arthralgia** of ankles, wrists, knees, elbows |
+| X-ray | **periostitis of long bones**: radius, tibia, fibula, phalanges |
+box mn MNEMONIC:
+  > Simple clubbing is **painless**; Pierre Marie is **painful**. A painful club → look for a cancer (paraneoplastic).
+@sec Horner syndrome (slides 28–29)
+key: Small pupil, drooping lid, sunken eye and a dry face, all on one side: the nerve pathway from the brain to the head and neck is cut on that side.
+cue: The 4 signs? | Same side or opposite? | Which pathway is disturbed?
+tags: [["sl", "Slides"]]
+- [sg Signs (one side)] irregular pupil size: !!miosis!! (small pupil) · drooping eyelid: **ptosis** · apparent **enophthalmos** · lack of perspiration on that side of the face: **anhidrosis**
+- [cs Mechanism] disturbance of a **nerve pathway from the brain to the head and neck**, causing paralysis of some nerves of the eye and face
+- [cs Chest link] a tumour of the lung apex can cut this pathway: **Pancoast-Tobias** syndrome (R3c)
+@memo
+- 4 steps in order: inspection → palpation → percussion → auscultation.
+- Inspect a naked chest, patient seated or standing, full light; watch them undress.
+- Barrel chest = AP diameter ↑ (emphysema, asthma). Pachypleuritis = whole thorax retracted.
+- RR adult 12–20 · infant 30–60 · polypnoea > 20 · bradypnoea < 12.
+- Severe dyspnoea = tripod, nasal flaring, retractions, SCM and scalenes, grunting, pursed lips. ✗NOT a rate of 12–15/min.
+- Tripod = leaning forward, hands on knees: optimises the accessory muscles (pectoralis major).
+- Clubbing = painless, Lovibond ≥ 180°, no Schamroth window → chronic hypoxaemia. Painful = Pierre Marie (+ periostitis).
+- Horner = miosis + ptosis + enophthalmos + anhidrosis, same side.
+@trap
+- {tp TRAP} A respiratory rate of 12–15/min is normal: it is not a sign of severe dyspnoea.
+- {tp TRAP} Simple clubbing is painless. "Painful clubbing" means Pierre Marie osteoarthropathy.
+- {tp TRAP} Barrel chest = the front-to-back diameter increases, not the side-to-side one.
+- {cl CLINIC} Tripod + retractions + cyanosis or confusion = severe distress: call for help and hospitalise.
+- {cl CLINIC} Horner + shoulder pain in a smoker → think of a tumour of the lung apex (R3c).
+@in3 Inspection is the first of the 4 steps (inspection, palpation, percussion, auscultation) and is done on a naked chest, patient seated, in full light, starting with the general look and the patient undressing. Look at the shape of the chest (barrel chest = AP diameter up in emphysema and asthma; funnel, keel, wave chests; scoliosis, kyphosis, lordosis) and at the breathing (12–20/min in adults, 30–60 in infants; tripod position, accessory muscles, retractions, nasal flaring, grunting and pursed lips mean increased work of breathing). Finish with the distant signs: cyanosis, oedema, swollen veins and face, digital clubbing (painless, Lovibond ≥ 180°, chronic hypoxaemia; painful in Pierre Marie) and Horner syndrome (miosis, ptosis, enophthalmos, anhidrosis).
+@cards
+# Method
+- The clinical exam has {{4}} successive stages.
+- The order is inspection, {{palpation}}, percussion, auscultation.
+- The signs observed are grouped into major {{syndromes}}.
+- Inspect a {{naked}} chest, patient seated or standing, in full light.
+- Breathless while undressing = {{undressing}} dyspnoea.
+# Shape
+- A barrel chest has an increased {{anteroposterior}} diameter.
+- Barrel chest is seen in {{emphysema}} and asthma.
+- A thorax retracted in its entirety suggests {{pachypleuritis}}.
+- A funnel chest is called pectus {{excavatum}}.
+- A keel (pigeon) chest is called pectus {{carinatum}}.
+- A lateral deviation of the spine is a {{scoliosis}}.
+- A dorsal, posterior convex curve of the spine is a {{kyphosis}}.
+# Breathing
+- Normal adult respiratory rate: {{12–20}} breaths/min.
+- Normal infant respiratory rate: {{30–60}} breaths/min.
+- A rate above 20/min is {{polypnoea}}.
+- A rate below 12/min is {{bradypnoea}}.
+- In the tripod position the patient leans forward with the hands on the {{knees}}.
+- The tripod position optimises the {{accessory}} muscles of respiration.
+- Thoracoabdominal asynchrony is called {{paradoxical}} breathing.
+- Two neck accessory muscles: sternocleidomastoid and {{scalene}}.
+# Distant signs
+- Swelling of the face, neck, upper body and arms suggests superior {{vena cava}} syndrome.
+- Clubbing: Lovibond angle {{≥ 180°}}.
+- In clubbing, the Schamroth diamond {{window}} is lost.
+- Digital clubbing indicates chronic {{hypoxaemia}}.
+- Pierre Marie osteoarthropathy is hereditary or {{paraneoplastic}}.
+- The X-ray sign of Pierre Marie is {{periostitis}} of long bones.
+- Horner syndrome: miosis, {{ptosis}}, enophthalmos, anhidrosis.
+- A small pupil is called {{miosis}}.
