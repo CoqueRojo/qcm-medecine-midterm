@@ -1,0 +1,175 @@
+@where N1b introduced nociceptors and the two pains. This lecture tells the whole story: how tissue damage is **detected** (receptors, TRP channels, chemical soup), **carried** up two pathways, and **turned down** by the brain's own analgesia system and by touch.
+@story
+# Pain is a feeling, nociception is a signal
+The IASP defines [[pain]] as "an unpleasant sensory and emotional experience associated with actual or potential tissue damage". [[Nociception]] is the unconscious neural activity caused by a noxious stimulus (s4). Pain protects: a person who sits too long shifts weight because the skin hurts; after a spinal cord injury that warning is lost (s6).
+# Two pains, two fibres
+**Fast** pain is felt within ==~0.1 s==: sharp, pricking, electric, only in the skin. **Slow** pain starts after ==1 s or more== and grows: burning, aching, throbbing, in skin and deep tissues (s7–9). Fast pain runs in **Aδ** fibres (==6–30 m/s==, glutamate); slow pain in **C** fibres (==0.5–2 m/s==, glutamate + substance P) (s16, s23).
+# Heat sensors
+Pain receptors are **free nerve endings** (s10). Their detectors include the TRP channels: [[TRPV1]], on C and Aδ fibres, opens with moderate heat (==45 °C==) and with **capsaicin**, the hot ingredient of chili; TRPV2, on Aδ fibres, needs ==52 °C== and ignores capsaicin (s11).
+# The chemical soup
+Injured cells, immune cells and the nerve endings themselves release K⁺, **bradykinin**, prostaglandin E2, substance P, CGRP, histamine, cytokines (s13, s21). Bradykinin is the most painful; prostaglandins and substance P **sensitise** endings without exciting them (s14, s18). Nociceptors **do not adapt**: the warning lasts as long as the damage (s18).
+# Up two roads
+Fibres enter the dorsal horn, synapse, **cross** and climb. The **neospinothalamic** tract (Aδ, lamina I) goes to the thalamus and cortex: well localised. The **paleospinothalamic** tract (C, laminae II–III) ends mostly in the brainstem: poorly localised (s25–34).
+# The brain turns it down
+The **periaqueductal grey** drives the **raphe magnus**, whose serotonin makes dorsal-horn neurons release **enkephalin**, blocking pain at its entry into the cord (s35–37). Rubbing the skin works too: touch fibres (Aβ) excite inhibitory interneurons, the "gate" (s38, s51).
+@chain Pain in 5 steps
+- **noxious stimulus**: mechanical, thermal, chemical
+- **transduction** at the nociceptor (TRP channels, chemical soup)
+- **transmission**: Aδ or C → dorsal horn → crosses
+- **ascent**: neo- (localised) or paleo-spinothalamic (diffuse)
+- **modulation**: PAG → raphe → enkephalin; touch closes the gate
+@picture A fire alarm. The detectors (TRPV1) never get bored of smoke: no adaptation. One wire rings a sharp bell at once (Aδ, fast pain), another starts a slow, growing siren (C, slow pain). The control room can turn the volume down (PAG → raphe → enkephalin), and patting the panel (rubbing the skin) quietens it too.
+@cya
+- Pain vs nociception? Hyperalgesia vs allodynia? Acute vs chronic?
+- Compare fast and slow pain: timing, quality, stimulus, fibre, speed, transmitter, depth.
+- Which receptor senses hot water? Compare TRPV1 and TRPV2.
+- Who releases what in the "inflammatory soup"? Which agent is the most painful?
+- Neo- vs paleospinothalamic: fibre, lamina, target, localisation?
+- Name the 3 parts of the analgesia system and the 3 effects of enkephalin.
+- Explain referred pain and name the 3 insensitive viscera.
+@prof
+- "Pain is what the patient says it is" (s3).
+- **Bradykinin** might be the agent most responsible for pain after tissue damage (s18).
+- C fibres synapse in laminae ==1 and 2==; Aδ in laminae ==1 and 5==; 2nd-order axons **cross the midline** (s26).
+- Three types of phantom sensation: **kinetic, kinesthetic, exteroceptive** (s48).
+@goal define <b>pain, nociception, hyperalgesia, allodynia</b>, compare <b>fast and slow pain</b>, name the <b>nociceptors and TRP channels</b>, list the <b>mediators</b>, describe the <b>two pathways</b>, the <b>analgesia system</b> and the <b>gate</b>, and explain <b>referred, visceral, neuropathic and phantom</b> pain.
+@sec Definitions and types (slides 3–6, 44)
+key: Pain = sensory + emotional experience. Nociception = unconscious signal. Hyperalgesia = more pain; allodynia = pain from a harmless stimulus.
+cue: IASP definition? | Pain vs nociception? | Acute vs chronic? | Hyperalgesia vs allodynia? | Why is pain useful?
+tags: []
+| Word | Meaning |
+| [[pain]] (IASP) | unpleasant **sensory and emotional** experience associated with actual or potential tissue damage |
+| [[nociception]] | **unconscious** activity induced by a noxious stimulus applied to sense receptors |
+| acute (fast) pain | local, short-lived |
+| chronic (pathologic) pain | includes **neuropathic** and **inflammatory** pain; emotionally destructive |
+| [[hyperalgesia]] | **increased** pain in response to a **painful** stimulus |
+| [[allodynia]] | pain in response to an **innocuous** stimulus (light touch of sunburned skin) |
+- [fc Chronic neck and back pain] risk factors: ageing, female sex, anxiety, repetitive work, obesity, depression, heavy lifting, nicotine (s4)
+- [sg Protective] pain occurs whenever tissue is being damaged and makes us remove the stimulus · long sitting compresses the skin → ischaemia → we shift weight unconsciously; after spinal cord injury this fails (s6)
+@sec Fast vs slow pain (slides 7–9, 16, 23–24, 30–32)
+key: Fast = Aδ, 0.1 s, sharp, skin only, glutamate. Slow = C, ≥ 1 s, burning, deep too, glutamate + substance P.
+cue: Timing? | Quality? | Stimulus? | Fibre and speed? | Transmitter? | Where felt?
+tags: [["cq", "QUIZ Q2, Q4"]]
+| | FAST (first) pain | SLOW (second) pain |
+| timing | felt within ==~0.1 s== | begins after ==1 s or more==, grows over seconds to minutes |
+| names | sharp, pricking, acute, electric | __burning, aching, throbbing, nauseous, chronic__ |
+| stimulus | mechanical or thermal (needle, knife, burn, shock) | mostly **chemical**; also persisting mechanical or thermal |
+| fibre | __**Aδ**__, small myelinated, ==6–30 m/s== | **C**, unmyelinated, ==0.5–2 m/s== |
+| transmitter | **glutamate** (acts for a few ms) | glutamate + **substance P** (builds up over seconds to minutes) |
+| where felt | skin, !!not deep tissues!! | skin **and** almost any deep tissue or organ |
+| role | makes us react at once | makes us keep trying to relieve the cause |
+- [fc Double pain] the "double" sensation after a pinprick: glutamate gives the fast part, substance P the lagging part (s32)
+- [fc Other fibres] innocuous cold receptors on Aδ and C fibres · warmth receptors on C fibres · itch and tickle are related to pain (s16)
+@sec Nociceptors and TRP channels (slides 10–12, 14, 17)
+key: Free nerve endings: mechanical, thermal, chemical, polymodal. TRPV1 = 45 °C + capsaicin.
+cue: Where are nociceptors? | 4 types? | TRPV1 vs TRPV2? | Which chemicals excite, which only sensitise?
+tags: [["cq", "QUIZ Q1"]]
+- [sg Where] free nerve endings in the **superficial skin**, **periosteum**, **arterial walls**, **joint surfaces**, **falx and tentorium** · deep tissues sparsely supplied, but widespread damage summates into slow aching pain (s10)
+| Nociceptor | Responds to |
+| mechanical | strong pressure (a sharp object) |
+| thermal | skin **above 42 °C**, or severe cold |
+| chemical | bradykinin, histamine, high acidity… |
+| polymodal | combinations of these |
+| TRPV1 (VR-1) | __on C and Aδ fibres: moderate heat (==45 °C==) AND **capsaicin**__ |
+| TRPV2 (VRL-1) | on **Aδ** fibres: higher heat (==52 °C==), **not** capsaicin |
+- [fc TRP family] transient receptor potential channels, first found in fruit-fly phototransduction, sensitive to ranges of heat and cold (s11) · TRPM8 senses cold and menthol {bs BEYOND THE SLIDES}
+- [ts Chemicals that excite] bradykinin, serotonin, histamine, K⁺, acids, acetylcholine, proteolytic enzymes · **prostaglandins and substance P only enhance sensitivity**, they do not excite directly (s14)
+- [fc Location] skin responds to cutting; viscera do not (s17)
+@sec Mediators, sensitisation, no adaptation (slides 13, 18–21)
+key: Injured cells, nerve endings and immune cells make an inflammatory soup; bradykinin is the most painful; nociceptors do not adapt.
+cue: Who releases what? | Most painful agent? | Why does ischaemia hurt? | Muscle spasm? | Do nociceptors adapt?
+tags: []
+| Source | Releases | Effect |
+| injured cells | K⁺, substance P, **bradykinin**, **prostaglandin E2** (cyclooxygenase product of arachidonic acid) | sensitise nociceptors |
+| nociceptive terminals | **substance P, CGRP** | histamine release from mast cells, vasodilation → inflammation |
+| macrophages, damaged epithelium | growth factors, cytokines (IL-1β), bradykinin, ATP, H⁺ | **hypersensitise** |
+- [cs No adaptation] pain receptors adapt very little or not at all · excitation can **grow** while the stimulus continues (hyperalgesia) → keeps the person warned (s18)
+- [cs Bradykinin] extracts of damaged tissue injected under the skin cause intense pain; bradykinin seems the most painful · pain also follows local **K⁺** and **proteolytic enzyme** rises (s18)
+- [cs Ischaemia] blocked blood flow → pain within minutes, faster with high metabolism: forearm exercise under a cuff hurts in ==15–20 s==, rest takes ==3–4 min== · cause: **lactic acid**, bradykinin, proteolytic enzymes (s19)
+- [cs Muscle spasm] stimulates mechanosensitive receptors, compresses vessels (ischaemia) and raises metabolism (s20)
+- [fc NSAIDs] block prostaglandin synthesis (cyclooxygenase) → less sensitisation {bs BEYOND THE SLIDES}
+@sec Transduction, transmission, modulation (slides 15, 22, 26)
+key: Three stages; modulation happens at every relay, so the same injury hurts people differently.
+cue: Define the 3 stages. | Where does modulation occur? | What happens at the dorsal horn?
+tags: []
+- [ts Transduction] conversion of a nociceptive stimulus into an electrical or chemical signal
+- [ts Transmission] through the nociceptive pathway: sensory and postsynaptic neurons
+- [ts Modulation] the signal is turned **down or up** at every relay (sensory neuron, dorsal horn, brain) → different responses to the same stimulus (s15)
+- [fc Dorsal horn] Aδ and C branches run **1–2 segments** up and down in the tract of **Lissauer** · C fibres synapse in laminae **1 and 2**, Aδ in laminae **1 and 5** · 2nd-order axons **cross the midline** and ascend in the ventrolateral tract (s26)
+@sec Two ascending pathways (slides 25–34, 46)
+key: Neospinothalamic = fast, Aδ, lamina I, thalamus, localised. Paleospinothalamic = slow, C, laminae II–III, brainstem, diffuse.
+cue: Fibre? | Lamina? | Where does it end? | Localisation? | Discriminative vs affective routes?
+tags: []
+| | Neospinothalamic (fast pain) | Paleospinothalamic (slow pain) |
+| fibres | Aδ: mechanical and acute thermal pain | C: slow-chronic pain (a much older system) |
+| dorsal horn | **lamina I** (lamina marginalis) | **laminae II and III** = [[substantia gelatinosa]] |
+| crossing | crosses at once through the anterior commissure, ascends anterolaterally | crosses, ascends anterolaterally |
+| ends | a few fibres in reticular areas; most go **straight to the thalamus** (ventrobasal complex) → somatosensory cortex | widely in the **brainstem**: reticular nuclei, tectal area, **periaqueductal grey**; only ==1/10 to 1/4== reach the thalamus |
+| localisation | **good** | **poor**: a whole arm or leg, not a point |
+- [ts Two aspects] **discriminative**: spinothalamic → VPL thalamus → S1, S2 · **affective-motivational**: branches to reticular formation, superior colliculus, PAG, hypothalamus, amygdala, then midline thalamus → **anterior cingulate** and **insular** cortex (s46)
+@sec The analgesia system and the gate (slides 35–38, 51–53)
+key: PAG → raphe magnus (serotonin) → dorsal-horn enkephalin neurons. Touch (Aβ) closes the gate.
+cue: 3 components? | Which transmitters? | 3 effects of enkephalin? | Gate theory? | TENS?
+tags: [["cq", "QUIZ Q3"]]
+| # | Component | Role |
+| 1 | [[periaqueductal grey]] + periventricular areas (mesencephalon, upper pons, around the aqueduct) | endorphin neurons; responsive to **opioids** |
+| 2 | **raphe magnus nucleus** (thin midline nucleus, lower pons) | sends signals down the dorsolateral columns; **serotonin** |
+| 3 | **pain-inhibitory complex** in the dorsal horns | serotonin makes local neurons release **enkephalin** → pain blocked before relay to the brain |
+- [ts Proof] electrical stimulation of the PAG or raphe magnus suppresses strong pain signals (s35) · catecholaminergic pathways also descend (s52)
+- [ts Enkephalin and opioids] __1 ↓ Ca²⁺ influx in the DRG neuron → shorter AP, less transmitter from the 1st-order neuron · 2 hyperpolarise the 2nd-order neuron by ↑ K⁺ conductance · 3 ↓ EPSP amplitude__ → presynaptic **and** postsynaptic inhibition (s37, s53)
+- [tr Gate control] large **Aβ** touch fibres activate **inhibitory interneurons** that block transmission from C fibres to the 2nd-order neuron → rubbing the skin, **liniments**, **acupuncture**, **TENS** (s38, s51)
+box mn MNEMONIC:
+  > "**P**lease **R**elieve **E**veryone": **P**AG → **R**aphe magnus → **E**nkephalin.
+@sec Referred, visceral, neuropathic and phantom pain (slides 39–50)
+key: Referred = convergence–projection. Visceral = C fibres, diffuse. Neuropathic = direct nerve injury.
+cue: Mechanism of referred pain? | Causes of visceral pain? | 3 insensitive viscera? | Nociceptive vs neuropathic? | 3 phantom sensations?
+tags: []
+- [sg Referred pain] felt in a body part remote from the cause, often the skin · may be the **only clinical sign** of a visceral disease (s39)
+- [ts Mechanism] visceral pain fibres synapse on the **same 2nd-order neurons** that receive skin pain → the brain feels it in the skin: **convergence–projection** (s40, s42)
+- [cs Visceral pain] ischaemia, chemical damage, **spasm** of a hollow viscus, **over-distension**, stretching of connective tissue · carried by **C fibres** → aching, poorly localised, with nausea, sweating and blood pressure changes · afferents travel with sympathetic and parasympathetic nerves (s41–42)
+- [fc Insensitive viscera] **liver parenchyma**, **lung alveoli**, **brain** (s44)
+- [tr Neuropathic pain] **direct nerve stimulation** (no transduction) · nociceptive pain usually recovers (after surgery), but injury to a major nerve (plexopathy, amputation) often leaves **persistent** pain · treatments target NMDA receptors and GABA (s45)
+- [fc Central sensitisation] microglia, astrocytes and T cells release cytokines, glutamate and ATP at the cord (s43)
+- [fc Phantom limb] **kinetic** (movements), **kinesthetic** (size, shape, position), **exteroceptive** (touch, pressure, tingling, itch) · theory: **reorganisation** of the somatosensory cortex after amputation (s47–49)
+@memo
+- Hot water → **TRPV1**. ✗NOT TRPM8 (cold) or P2X.
+- Fast pain → **Aδ**. ✗NOT C, Aβ, Aα. Delayed, diffuse pain = **second** pain (C).
+- Fast: lamina I, neospinothalamic, glutamate, localised. Slow: laminae II–III, paleospinothalamic, + substance P, diffuse.
+- Bradykinin = most painful; prostaglandins and substance P only sensitise.
+- PAG → raphe magnus (serotonin) → enkephalin. Enkephalin: ↓ Ca²⁺, ↑ K⁺, ↓ release, hyperpolarisation → **all of the above**.
+- Referred pain = **convergence** on the same 2nd-order neuron.
+@trap
+- {tp TRAP} Allodynia = a harmless stimulus hurts; hyperalgesia = a painful stimulus hurts more.
+- {tp TRAP} Fast pain is **not** felt in deep tissues; slow pain is.
+- {tp TRAP} Pain receptors do **not** adapt (unlike most receptors).
+- {tp TRAP} Only 1/10 to 1/4 of paleospinothalamic fibres reach the thalamus; most stop in the brainstem.
+@in3 Pain is a sensory and emotional experience, nociception its unconscious signal; fast pain (0.1 s, sharp, skin) travels in Aδ fibres with glutamate, slow pain (≥ 1 s, burning, deep) in C fibres with glutamate and substance P. Nociceptors are free nerve endings that do not adapt, with TRPV1 sensing 45 °C and capsaicin, and are sensitised by the inflammatory soup (bradykinin, prostaglandins, substance P). Signals cross in the cord and climb the neospinothalamic (lamina I, thalamus, localised) or paleospinothalamic (laminae II–III, brainstem, diffuse) tract, and are damped by PAG → raphe magnus → enkephalin and by touch closing the gate, while referred pain comes from visceral and skin fibres converging on the same neurons.
+@cards
+# Definitions
+- Pain is an unpleasant sensory and {{emotional}} experience.
+- Pain from a harmless stimulus is {{allodynia}}.
+- Increased pain from a painful stimulus is {{hyperalgesia}}.
+- Fast pain is felt within about {{0.1}} s.
+- Fast pain is not felt in {{deep}} tissues.
+# Fibres and receptors
+- Fast pain travels in {{Aδ}} fibres at 6–30 m/s.
+- Slow pain travels in unmyelinated {{C}} fibres at 0.5–2 m/s.
+- C fibres release glutamate and {{substance P}}.
+- Pain receptors are {{free nerve endings}}.
+- TRPV1 is activated by moderate heat and {{capsaicin}}.
+- TRPV2 has a threshold of about {{52}} °C.
+- Thermal nociceptors fire above about {{42}} °C.
+- The agent thought most responsible for pain after damage is {{bradykinin}}.
+- Pain receptors adapt very {{little}} or not at all.
+# Pathways
+- C fibres synapse in laminae {{1 and 2}}.
+- Fast pain fibres end mainly in lamina {{I}} (marginalis).
+- Laminae II and III form the {{substantia gelatinosa}}.
+- Only 1/10 to 1/4 of paleospinothalamic fibres reach the {{thalamus}}.
+# Modulation and special pains
+- The analgesia system starts in the {{periaqueductal grey}}.
+- The raphe magnus nucleus releases {{serotonin}} in the dorsal horn.
+- Dorsal-horn interneurons release {{enkephalin}}.
+- Touch fibres that close the gate are {{Aβ}} fibres.
+- Referred pain is explained by {{convergence}}–projection.
+- The liver parenchyma, lung alveoli and {{brain}} are insensitive to pain.
