@@ -1,0 +1,172 @@
+@figs F0
+@where After observation (C1), the first disease: the **left heart cannot do its job**. Blood backs up into the lungs → pulmonary oedema → breathlessness. C3 shows what happens when the right heart fails too. Asked 7 times in the exams: signs, causes, acute pulmonary oedema.
+@story
+# What heart failure means
+[[Heart failure]], also called [[congestive heart failure]], happens when the heart muscle !!does not pump blood as well as it should!!. Blood **backs up** and fluid **builds up in the lungs**: [[pulmonary oedema]] and shortness of breath. The heart often enlarges (s2).
+# Two ways to fail
+In [[systolic failure]] the heart **can't pump**: a dilated, weak, thin-walled ventricle, ejection fraction **≤ 40 %** ([[HFrEF]]). In [[diastolic failure]] the heart **can't fill**: a thick, stiff ventricle with a small cavity, EF **preserved ≥ 50 %** ([[HFpEF]]). Both end with blood in the lungs (s3–6).
+# The numbers that tell them apart
+EF = stroke volume ÷ end-diastolic volume. Normal: 70 ÷ 110 ≈ **64 %**. Systolic HF: 44 ÷ 110 = **40 %**. Diastolic HF: 44 ÷ 69 ≈ 64 %: the EF looks normal, but the !!stroke volume is low!! because the stiff ventricle fills poorly (s12–15).
+# Typical causes
+**Hypertension → hypertrophy → diastolic** dysfunction. **Myocardial infarction → loss of contractile muscle → systolic** dysfunction. Advanced disease often gives **both**, and the signs overlap: examination alone cannot tell them apart (s6–7).
+# The body tries to compensate
+A more filled ventricle beats harder ([[Frank-Starling mechanism]]); the sympathetic system squeezes it harder. The kidneys get less blood and switch on the [[renin-angiotensin-aldosterone system]]: fluid is kept, preload rises, but fluid **leaks out of the vessels** (s11, s16, s21).
+# The signs: water in the lungs
+Pressure rises in the lung vessels, water floods the alveoli: **dyspnoea**, [[orthopnoea]], [[paroxysmal nocturnal dyspnoea]], **crackles**, cough with **blood or bloody froth**, cannot speak in full sentences; plus anxiety, ↓ alertness, pale skin, sweating (s22–24).
+@chain Left heart failure, step by step
+- left ventricle **weak** (systolic) or **stiff** (diastolic)
+- blood backs up into the **left atrium**
+- pressure ↑ in the **lung vessels**
+- water leaks into the **alveoli** = pulmonary oedema
+- **dyspnoea, orthopnoea, PND, crackles**, frothy sputum
+@picture The left ventricle is a pump at the end of a pipe that comes from the lungs. If the pump is weak (systolic) or its tank is too stiff to fill (diastolic), water backs up the pipe and floods the lungs. That is why left heart failure is felt as **breathlessness**, not as swollen legs.
+@cya
+- Define heart failure. Where does blood back up when the left heart fails?
+- Systolic vs diastolic: ventricle, EF, typical cause?
+- Calculate EF for SV 44 ml and EDV 110 ml. Why can diastolic HF have a normal EF?
+- How much can SV rise with Frank-Starling + sympathetic activation?
+- Why do the kidneys make heart failure worse?
+- Name 6 signs of acute pulmonary oedema. Define PND.
+- Isolated left HF: crackles? ascites? big liver? leg oedema?
+- 4 cardiac causes of pulmonary oedema. Which proposition is non-cardiac?
+@prof
+- Isolated left HF (MT25 Q4, Q9 · RT23 Q3): **crackles** and **pulmonary oedema**; ✗NOT enlarged liver and spleen, ✗NOT ascites, ✗NOT dependent oedema.
+- Acute pulmonary oedema (RT23 Q5): **orthopnoea, PND, frothy sputum, anxiety or restlessness**: all four.
+- Causes of left HF (RT23 Q7): long-standing **hypertension**, **aortic stenosis**, **mitral insufficiency**; ✗NOT chronic hypoxic lung disease.
+- Cardiac causes of pulmonary oedema (RT23 Q8): left HF, mitral insufficiency, hypertension; ✗NOT drug toxicity.
+@goal define <b>left heart failure</b>, compare <b>systolic and diastolic</b> failure with the <b>EF</b>, list the <b>causes</b> and the <b>compensations</b>, and recognise <b>pulmonary oedema</b>.
+@sec Definition and clinical picture (slides 2, 5, 8–9)
+key: The heart muscle does not pump as well as it should. Behind the left ventricle, blood backs up into the lungs: pulmonary oedema, shortness of breath.
+cue: Define heart failure. | Other name? | What backs up where? | 6 symptoms on slide 8?
+tags: []
+- [fc Definition] [[heart failure]] = [[congestive heart failure]]: the heart muscle **does not pump blood as well as it should**
+- [cs Consequence] blood **backs up** → fluid **builds up in the lungs** → [[pulmonary oedema]] + **shortness of breath** · the heart **enlarges**
+fig: S1.1
+- [sg Symptoms] chest pain (especially on exertion) · shortness of breath · dizziness, light-headedness · swelling of legs, hands and feet · **sudden weight gain** · sudden fatigue or weakness
+- [sg Chest pain from] ischaemia · inflammation · stretching or tearing · mechanical injury · nerve irritation · referred visceral pain
+@sec Systolic vs diastolic failure (slides 3–7)
+key: Weak, dilated ventricle can't pump (systolic, EF ≤ 40 %). Thick, stiff ventricle can't fill (diastolic, EF ≥ 50 %). Clinical exam cannot tell them apart.
+cue: Compare: defect, ventricle, EF, typical cause, other causes? | Memory aid? | Advanced disease?
+tags: []
+| | Diastolic failure (**HFpEF**) | Systolic failure (**HFrEF**) |
+| primary defect | impaired **relaxation and filling** | impaired **contraction and ejection** |
+| ventricle | !!thick, stiff, small cavity!! | !!dilated, weak, thin-walled!! |
+| ejection fraction | **preserved**, usually ≥ 50 % | **reduced**, usually ≤ 40 % |
+| most typical cause | **long-standing hypertension** | **ischaemic heart disease, MI** (hypertension causing MI) |
+| other causes | aortic stenosis, obesity, diabetes, ageing | dilated cardiomyopathy, myocarditis |
+| memory aid | stiff ventricle: **cannot fill** | weak ventricle: **cannot pump** |
+fig: S4.1
+- [cs Overlap] advanced heart disease commonly produces **both** systolic and diastolic dysfunction · the signs overlap, so **clinical examination alone cannot** reliably tell them apart
+box clin IN CLASS:
+  > Advanced HF = **both** systolic and diastolic. Only the **echocardiography** tells them apart.
+box mn MNEMONIC:
+  > "**Stiff can't fill, weak can't pump.**" **p**EF = **p**reserved, **r**EF = **r**educed.
+@sec Stroke volume, EF and cardiac output (slides 10–15)
+key: EF = SV / EDV (normal ≈ 64 %). CO = HR × SV ≈ 5 l/min. In diastolic HF, the EF is normal but the stroke volume is low.
+cue: EDV, ESV, SV? | EF formula? | Normal, HFrEF, HFpEF numbers? | CO formula and value? | The EF scale?
+tags: []
+- [sg Volumes] **EDV** = end-diastolic volume (full ventricle) · **ESV** = end-systolic volume (what remains) · **SV** = EDV − ESV, the stroke volume
+- [ts Cardiac output] heart rate × stroke volume: ==70 beats/min × 70 ml = 4,900 ml/min ≈ 5 l/min==
+| Case | SV / EDV | EF | Comment |
+| normal | 70 / 110 ml | ==≈ 64 %== | normal |
+| systolic HF (**HFrEF**) | 44 / 110 ml | ==40 %== | **reduced** |
+| diastolic HF (**HFpEF**) | 44 / 69 ml | ==≈ 64 %== | normal EF, but SV **still low**: abnormal filling, ↓ **preload** (blood in the ventricle before contraction) |
+fig: S3.1
+- [fc Scale] ≤ 40 % = systolic HF · 40–50 % = **borderline** · ≥ 50 % = normal (up to ~70 %)
+box mn MNEMONIC:
+  > A normal EF does not exclude heart failure: think "**p**reserved but **p**oor filling".
+@sec Compensation: Frank-Starling and the sympathetic system (slides 11, 16)
+key: More filling → stronger beat (Frank-Starling). Sympathetic activation → more complete emptying. Together, SV goes from 70 to 150 ml.
+cue: Frank-Starling in one line? | What does each mechanism change (EDV or ESV)? | SV with both?
+tags: []
+| Mechanism | EDV | ESV | SV |
+| normal | 135 ml | 65 ml | ==70 ml== |
+| **Frank-Starling** | **175 ml** | 65 ml | ==110 ml== |
+| **sympathetic activation** | 135 ml | **25 ml** | ==110 ml== |
+| **both** | 175 ml | 25 ml | ==150 ml== |
+- [ts Frank-Starling] the more the ventricle **fills** (stretch, like a rubber band), the **stronger** it contracts, up to an optimal stretch
+fig: S5.2
+- [ts Sympathetic] stronger contraction → the ventricle **empties more** (ESV falls)
+@sec Kidneys, hypertension and vicious circles (slides 19, 21, 25)
+key: Less blood to the kidneys → RAAS → fluid retention → more preload (Starling), but fluid leaks out of the vessels. Hypertension and ischaemia weaken the muscle further.
+cue: What do the kidneys do in HF? | Why is it harmful? | Hypertension → weaker contraction: 4 steps? | Why arrhythmia?
+tags: []
+flow: less blood to the kidneys > renin-angiotensin-aldosterone > fluid retention > filling + preload ↑ > contraction ↑ (Frank-Starling) > !fluid leaks from vessels: fluid build-up
+- [cs Hypertension] long-standing hypertension → arterial pressure ↑ → **harder to pump** → **hypertrophy** → squeezes the coronaries + ↑ O₂ demand → **weaker contractions** (left HF, often ischaemic)
+- [cs Diastolic causes (s21)] long-standing hypertension · **aortic stenosis** · hypertrophic cardiomyopathy · restrictive cardiomyopathy
+- [cs Causes of CHF (s17)] coronary artery disease, heart attack · high blood pressure · valve conditions · diabetes · cardiomyopathy · myocarditis · obesity · arrhythmia
+- [tr Arrhythmia] the muscle wall **stretches and thins** or **thickens and becomes ischaemic** → heart cells irritated → **arrhythmia** (see C5)
+box clin IN CLASS:
+  > Hypertension or aortic stenosis = more resistance → the LV works harder → thick wall "like a muscle in the gym" → less room → diastolic HF.
+  > The kidney gets less blood and "thinks" you are bleeding → RAAS: vasoconstriction + salt and water kept → a **vicious circle** that treatment must break.
+@sec Signs of pulmonary oedema (slides 22–24)
+key: Pressure ↑ in the lung vessels pushes water into the alveoli: breathless, worse lying flat, wakes at night "drowning", crackles, bloody froth.
+cue: 3 signs on slide 22? | 4 symptoms on slide 23? | 5 other symptoms on slide 24? | Define PND.
+tags: [["ex", "asked 2×"]]
+- [sg Congestion] __dyspnoea__ · __orthopnoea__ · __crackles__ (rales)
+| Symptom | What it is |
+| cough | **coughing up blood** or **bloody froth** |
+| [[orthopnoea]] | **difficulty breathing when lying down** |
+| [[paroxysmal nocturnal dyspnoea]] | "**air hunger**" or "**drowning**": wakes up ==1–2 h== after falling asleep, struggling to catch the breath |
+| speech | problems speaking in **full sentences** because of shortness of breath |
+fig: S7.1
+- [sg Other symptoms] __anxiety or restlessness__ · decrease in **level of alertness** · **pale skin** · excessive **sweating** · leg or abdominal swelling (that one = **right** heart failure)
+box clin IN CLASS:
+  > **Cannot speak because of breathlessness → hospitalise at once.** Anxiety, sweating, tachycardia = the sympathetic alarm.
+@sec Isolated left HF vs right HF, and causes asked in exams (slides 17–24)
+key: Isolated left HF = lungs only. Ascites, big liver and spleen, JVD and leg oedema mean the right heart is involved (C3).
+cue: Isolated LHF: liver? ascites? dependent oedema? | 3 causes of left HF? | Which cause of pulmonary oedema is NOT cardiac?
+tags: [["ex", "asked 5×"]]
+| Sign | Isolated left HF | Right HF (C3) |
+| crackles, pulmonary oedema | **yes** | no |
+| orthopnoea, PND, frothy sputum | **yes** | no |
+| ascites, big liver and spleen, JVD | no | **yes** |
+| dependent oedema | no (unless both fail) | **yes** |
+- [cs Causes of left HF] __long-standing systemic hypertension__ · __aortic stenosis__ · __mitral valve insufficiency__ · myocardial infarction · ✗NOT chronic hypoxic lung disease (that causes **right** HF, C3)
+- [cs Cardiac causes of pulmonary oedema] __left heart failure__ · __mitral insufficiency__ · __long-standing hypertension__ · severe aortic stenosis · ✗NOT drug toxicity (a non-cardiac cause)
+box cwp CHECK WITH PROF:
+  > Midterm 2025 Q1 (acute pulmonary oedema) has no official key. Our key: PND, orthopnoea and cough with bloody sputum; **abdominal pain** is not on the slides' list.
+@memo
+- Left HF = **lungs**: dyspnoea, orthopnoea, PND, crackles, bloody froth, anxiety.
+- Isolated left HF: ✗NOT ascites, ✗NOT big liver and spleen, ✗NOT dependent oedema.
+- Causes: hypertension, aortic stenosis, mitral insufficiency, MI. ✗NOT chronic hypoxic lung disease.
+- Cardiac pulmonary oedema: ✗NOT drug toxicity.
+- Systolic = can't pump, EF ≤ 40 %. Diastolic = can't fill, EF ≥ 50 % (✗NOT "reduced").
+- EF = SV / EDV: 70/110 ≈ 64 % · 44/110 = 40 %. CO = 70 × 70 ≈ 5 l/min.
+- Frank-Starling + sympathetic: SV 70 → 150 ml.
+@trap
+- {tp TRAP} A normal EF does not exclude heart failure: diastolic HF (HFpEF) keeps the EF but the stroke volume is low.
+- {tp TRAP} Leg or abdominal swelling is listed on the pulmonary oedema slide, but it belongs to right heart failure.
+- {tp TRAP} Chronic hypoxic lung disease causes right heart failure, not left.
+- {cl CLINIC} "Wakes up drowning 1–2 h after falling asleep" = paroxysmal nocturnal dyspnoea.
+@in3 Left heart failure is a pump failure: blood backs up into the lungs and causes pulmonary oedema, felt as dyspnoea, orthopnoea, paroxysmal nocturnal dyspnoea, crackles, bloody froth and anxiety, with no ascites or big liver unless the right heart fails too. It is systolic when the dilated, weak ventricle cannot pump (EF ≤ 40 %, typically after myocardial infarction) and diastolic when the thick, stiff ventricle cannot fill (EF preserved ≥ 50 % but low stroke volume, typically from long-standing hypertension or aortic stenosis). The body compensates with Frank-Starling, sympathetic drive and the renin-angiotensin-aldosterone system, which keeps fluid and closes a vicious circle.
+@cards
+# Definition
+- Heart failure is also called {{congestive}} heart failure.
+- In left heart failure, fluid builds up in the {{lungs}}.
+- Fluid in the alveoli is called {{pulmonary oedema}}.
+# Systolic vs diastolic
+- Systolic failure: the heart can't {{pump}}.
+- Diastolic failure: the heart can't {{fill}}.
+- In systolic failure, the EF is ≤ {{40}} %.
+- In diastolic failure, the EF is preserved, ≥ {{50}} %.
+- HFrEF = heart failure with {{reduced}} ejection fraction.
+- The most typical cause of diastolic failure is long-standing {{hypertension}}.
+- The most typical cause of systolic failure is {{myocardial infarction}} (ischaemic heart disease).
+- Only the {{echocardiography}} tells systolic from diastolic failure.
+# Numbers
+- EF = stroke volume ÷ {{end-diastolic}} volume.
+- Normal EF: 70 ÷ 110 ≈ {{64}} %.
+- Cardiac output = heart rate × {{stroke volume}}.
+- Normal cardiac output ≈ {{5}} l/min.
+- Frank-Starling + sympathetic activation raise SV from 70 to {{150}} ml.
+# Compensation
+- More filling → stronger beat is the {{Frank-Starling}} mechanism.
+- Less blood to the kidneys switches on the {{renin-angiotensin-aldosterone}} system.
+# Pulmonary oedema
+- Difficulty breathing when lying down is {{orthopnoea}}.
+- PND wakes the patient {{1–2}} hours after falling asleep.
+- Crackles are also called {{rales}}.
+- Isolated left HF gives crackles but not {{ascites}}.
+- Chronic hypoxic lung disease causes {{right}} heart failure.
+- Drug toxicity is a {{non-cardiac}} cause of pulmonary oedema.
