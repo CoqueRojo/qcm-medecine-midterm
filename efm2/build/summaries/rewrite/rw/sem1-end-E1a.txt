@@ -1,0 +1,166 @@
+@figs S1.1
+@where First chapter of Pr Hristov's endocrine semiology. Before the diseases, meet the boss: the pituitary gives orders to the thyroid (E2), the adrenals (E4) and the gonads (E5). This chapter covers the pituitary that makes **too much** of a hormone; E1b covers too little and the mass effect. Acromegaly was asked in MT22 and shown as a class case.
+@story
+# A pea under the brain
+The pituitary sits in a small bony cup, the !!sella turcica!! (hypophyseal fossa), and measures about **5 × 10 × 15 mm**. Just above it lies the **optic chiasm**; on each side, the **cavernous sinuses**. Keep this picture: it explains the eye signs of E1b (s5).
+# Two lobes, many orders
+The **anterior** lobe (adenohypophysis) makes TSH, ACTH, FSH/LH, GH and prolactin; each one orders another gland. The **posterior** lobe (neurohypophysis, pars nervosa) releases ADH (vasopressin) and oxytocin. A hormone that rises switches its own axis off: **negative feedback** (s5–6).
+# Three pictures
+Every pituitary disease gives one of !!3 pictures!!: **hypersecretion** of one trophic hormone, **pituitary insufficiency** (one or more axes) or a **mass effect**. This chapter is the first picture: prolactin, ACTH, GH, TSH and FSH/LH (s7–8).
+# Too much prolactin
+Prolactin switches off GnRH, so LH and FSH fall: the signs are those of **hypogonadism**, whatever the cause. A woman has **galactorrhoea**, no periods and infertility. A man first notices !!low libido!!, then erectile dysfunction and gynaecomastia. Before blaming a tumour, think of **pregnancy, drugs and hypothyroidism** (s9–11).
+# Too much ACTH, too much GH
+Too much ACTH drives the adrenals to make too much cortisol: **Cushing disease** (moon face, purple striae, big belly). Too much GH in an adult makes bone and soft tissue grow: **acromegaly**. The face coarsens, hands and feet grow (rings and shoes too small), the skin gets thick, oily and sweaty (s12–17).
+# Prove it: try to switch it off
+A normal pituitary obeys its brakes; a tumour does not. **Cushing**: cortisol does not fall after 1 mg of dexamethasone and ACTH is not low. **Acromegaly**: !!IGF-1 is high and GH is not suppressed by 75 g of glucose (OGTT)!!. Only then, the **pituitary MRI** (s14, 18).
+@chain Prolactin excess, step by step
+- prolactin ↑ (prolactinoma, drug, pregnancy, hypothyroidism)
+- GnRH ↓ in the hypothalamus
+- FSH ↓ and LH ↓
+- sex hormones ↓: no ovulation, low testosterone
+- woman: amenorrhoea, infertility, galactorrhoea
+- man: low libido first, erectile dysfunction
+@picture The pituitary is a **conductor** in a small box under the stage. An adenoma is one musician playing far too loud: you hear only him. To prove it, ask him to stop (a suppression test): a normal musician stops, the tumour keeps playing.
+@cya
+- Where is the pituitary? What lies above it and on its sides?
+- Which hormones does each lobe release?
+- The 3 pictures of pituitary disease?
+- Prolactin excess: signs in a woman? In a man? The first sign in a man?
+- Name 3 physiological, 3 drug and 3 disease causes of high prolactin.
+- Prolactin: which 2 tests?
+- Cushing disease: the 4 lab tests and the 2 rules?
+- Acromegalic face: 6 features?
+- Acromegaly: 5 body complications?
+- How do you confirm acromegaly?
+- TSH adenoma: the lab pattern?
+@prof
+- MT22 Q24: confirm acromegaly with a **high IGF-1** and the **absence of GH suppression after an OGTT**; ✗NOT a single GH value, ✗NOT an insulin tolerance test.
+- Class 2026, slide 36: a 40-year-old man with big hands and feet, coarse face, sweating, frontal bossing, prognathism, macroglossia = !!acromegaly!!.
+- Class 2026, slide 37: name the Cushing signs on the photos, and "**LOOK for the cortisol / ACTH axis!**".
+- On the slides: the signs of prolactin excess are **the same whatever the cause** · in men, **low libido is the initial symptom** · carpal tunnel in **up to half** of acromegaly patients · prolactin is often **co-secreted** in acromegaly.
+@goal place the pituitary and its neighbours, name its hormones, recognise the 4 hypersecretion syndromes and name the test that proves each one.
+@sec The gland (slides 4–7)
+key: A pea in the sella turcica, under the optic chiasm, between the cavernous sinuses. Two lobes. Three kinds of disease.
+cue: Where? | Size? | Neighbours (3)? | Anterior lobe hormones? | Posterior? | The 3 pictures?
+tags: []
+- [fc Anatomy] **hypophyseal fossa**, the **sella turcica** · dimensions **5 × 10 × 15 mm**
+- [fc Neighbours] sella turcica **below** · !!optic chiasm above!! · **cavernous sinuses** on both sides
+- [fc 2 lobes] **anterior** (adenohypophysis): **TSH, ACTH, FSH/LH, GH, prolactin** · **posterior** (neurohypophysis, pars nervosa): **ADH (vasopressin)**, **oxytocin**
+| Pituitary hormone | Target | Product |
+| TSH | thyroid | T4, T3 |
+| ACTH | adrenal cortex | cortisol |
+| FSH, LH | testis, ovary | testosterone, oestradiol |
+| GH | liver (and bone, muscle) | IGF-1 |
+| prolactin | mammary gland | milk |
+- [cs 3 pictures] !!hypersecretion!! of one trophic hormone · **pituitary insufficiency** (one or more axes) · **mass effect** (E1b)
+@sec Prolactin excess: the signs and the tests (slides 8–10)
+key: Prolactin switches off GnRH, so LH and FSH fall. Same signs whatever the cause: galactorrhoea and no periods in a woman, low libido first in a man.
+cue: Mechanism? | 4 signs in a woman? | 4 signs in a man, which comes first? | Mass effect when? | 2 tests? | 3 MRI types?
+tags: []
+flow: prolactin ↑ > GnRH ↓ > FSH ↓ and LH ↓ > !sex hormones ↓ (anovulation)
+| | Woman | Man |
+| signs | **galactorrhoea**: spontaneous or induced, permanent or intermittent · menstrual disorders: primary or secondary **amenorrhoea**, oligomenorrhoea · **infertility** · low libido | signs of **hypogonadism**: !!low libido = the initial symptom!! · **erectile dysfunction** · **gynaecomastia** · infertility |
+- [sg Mass effect] only with **macroadenomas**
+- [ts Tests] prolactin assay with **polyethylene glycol (PEG)** {bs BEYOND THE SLIDES} (it removes the big, inactive "macroprolactin") · **MRI of the pituitary gland**: prolactinoma **micro**, **macro** or **invasive**
+@sec Prolactin excess: the causes (slide 11)
+key: Before calling it a tumour, rule out pregnancy, the drug list and hypothyroidism. Drug causes usually give a mild rise.
+cue: 4 physiological causes? | Which drug family? Name 4 drugs. | 5 disease causes?
+tags: []
+| Physiologic | Pharmacologic | Pathologic |
+| **pregnancy** · nursing · nipple stimulation · exercise · stress · sleep · seizures | !!dopamine antagonists!!: phenothiazines, **haloperidol**, **risperidone**, **metoclopramide**, reserpine, methyldopa, opioids · MAO inhibitors · cimetidine (IV) · verapamil · TRH test | pituitary tumours: !!prolactinoma!!, acromegaly (co-secretes GH and prolactin), nonsecretory adenoma · !!hypothyroidism!! · chronic renal insufficiency · severe liver failure · **stalk lesion** ("stalk effect") · neuraxis irradiation · spinal cord lesions · hypophysitis · polycystic ovarian syndrome |
+- [ts Level] drug-induced hyperprolactinaemia is usually **mild (25–100 ng/ml)**, except with phenothiazines, risperidone and metoclopramide (can exceed **200 ng/ml**)
+@sec ACTH excess: Cushing disease (slides 12–14)
+key: A pituitary adenoma secretes ACTH, the adrenals make too much cortisol. Prove high cortisol that does not suppress, then an ACTH that is not low, then look with an MRI.
+cue: Mechanism? | Signs on the slide? | 4 lab tests? | Rule 1? Rule 2? | MRI?
+tags: []
+- [cs Mechanism] pituitary **ACTH** ↑ → adrenal **cortisol** ↑ (ACTH-dependent cortisol secretion) · full picture in **E4a**
+- [sg Signs] **moon face**, **acne**, thin skin, weight gain, **purple stretch marks**, **pendulous abdomen**, muscle weakness, poor wound healing, **easy bruising**, hypertension, cardiac hypertrophy, high blood sugar, osteoporosis, menstrual irregularities
+- [ts Lab tests] free **urinary / salivary cortisol** · cortisol nycthemeral cycle: **vesperal (evening) cortisol** · suppressive test: **dexamethasone 1 mg overnight** · **ACTH level**
+flow: high cortisol > inadequate suppression in the DXM test > !hypercortisolism > + inadequate ACTH > !Cushing disease > pituitary MRI: usually an ACTH-secreting microadenoma
+@sec Acromegaly: the look (slides 15–16)
+key: GH in an adult makes bone and soft tissue grow: a coarse face with a jutting jaw, big thick hands and feet, thick oily sweaty skin.
+cue: The acromegalic face: 8 features? | Hands and feet? | Skin?
+tags: []
+- [sg Acromegalic facies] prominent **supraorbital ridges** and **frontal bossing** · enlarged **nose** · downward and forward growth of the mandible → !!prognathism!! · dental problems (**teeth separation**, malocclusion) · coarsening of the features · deep **nasolabial furrows** · **macroglossia** and large lips · sonorous, **deepening voice**
+- [sg Extremities] **large, thickened, bulky hands and feet** (rings and shoes too small, class case)
+- [sg Skin] **thickening** of the skin, with increased **oiliness** and **sweating**
+fig: S5.1
+@sec Acromegaly: the body (slide 17)
+key: Everything grows, including the organs and the nerves' tunnels. Metabolism suffers too: diabetes, high triglycerides, hypercalciuria.
+cue: Visceromegaly? | Joints? | Carpal tunnel: how often? | Breathing? Gut? Heart? | 4 metabolic problems?
+tags: []
+| System | Manifestation |
+| generalised visceromegaly | **thyromegaly**, enlarged **salivary glands**, liver, heart, kidney |
+| joints | **acromegalic arthropathy**: degenerative arthritis of the spine, hips, knees |
+| nerves | !!carpal tunnel syndrome in up to half of patients!!: painful median nerve compression, acroparaesthesias |
+| respiratory | !!sleep apnoea!! |
+| gastrointestinal | **colonic polyps** |
+| cardiovascular | arterial **hypertension**, left ventricular **hypertrophy** |
+| endocrine, metabolic | **diabetes / impaired glucose tolerance**, hypertriglyceridaemia (type IV), hypercalciuria, diffuse or nodular **goitre** |
+@sec Acromegaly: the proof (slide 18)
+key: Start with basal GH and IGF-1. If GH is low and IGF-1 normal, acromegaly is ruled out. Otherwise give 75 g of glucose: a GH that stays above 0.4 µg/l confirms it. Then prolactin and the MRI.
+cue: First 2 tests? | When is it ruled out? | OGTT: how much glucose? | Which GH result confirms? | 2 more tests?
+tags: [["ex", "asked 1×"]]
+flow: basal GH + IGF-1 > GH < 0.4 µg/l and normal IGF-1 = ruled out
+flow: GH above 0.4 µg/l and/or IGF-1 ↑ > GH during a 75 g OGTT > !GH still above 0.4 µg/l = acromegaly
+- [ts Blood tests] !!IGF-1!! · GH: !!inhibition in the 75 g glucose tolerance test!! · **prolactin** (usual co-secretion)
+- [ts Imaging] **pituitary MRI**
+box mn MNEMONIC:
+  > GH comes in pulses, so one GH value proves nothing. **IGF-1 + sugar test**: high IGF-1, and GH that sugar can't push down.
+@sec TSH adenoma and the class cases (slides 19, 36–37)
+key: A TSH adenoma is very rare: high FT4 and FT3 with a TSH that is normal or high instead of low. The two class cases: acromegaly, and the photos of Cushing.
+cue: TSH adenoma: lab pattern? | Case slide 36? | Photos slide 37: A, B+C, D, E?
+tags: []
+- [fc Central hyperthyroidism] TSH hypersecretion is **very rare** · a **pituitary adenoma** makes TSH · !!high FT4 + FT3 with a normal or high TSH!!
+- [fc Case, slide 36] a 40-year-old man: enlargement of hands and feet, increasing shoe and ring size, coarse face, excessive sweating, frontal bossing, prognathism, macroglossia → !!B. acromegaly!! (not gigantism: the patient is an adult)
+- [fc Photos, slide 37] A = **moon face** · B + C = **purple striae** · D = **buffalo hump** · E = **acne** of the face ⚠ (no official key) · "LOOK for the cortisol / ACTH axis!"
+@memo
+- Pituitary: sella turcica, 5 × 10 × 15 mm, optic chiasm above, cavernous sinuses on the sides.
+- 3 pictures: hypersecretion · insufficiency · mass effect.
+- PRL ↑: same signs whatever the cause · woman: galactorrhoea, amenorrhoea · man: low libido first.
+- PRL causes: pregnancy, dopamine antagonists (haloperidol, risperidone, metoclopramide), hypothyroidism, prolactinoma, stalk effect.
+- Cushing disease: cortisol ↑ + no DXM suppression + inadequate ACTH → MRI microadenoma.
+- Acromegaly: IGF-1 ↑ + GH > 0.4 µg/l during a 75 g OGTT. ✗NOT a single GH value, ✗NOT an insulin tolerance test.
+- Acromegaly body: carpal tunnel (up to 1/2), sleep apnoea, colonic polyps, HTN, LVH, diabetes.
+- TSH adenoma: FT4 ↑ with TSH normal or ↑.
+@trap
+- {tp TRAP} A single high GH does not prove acromegaly: GH is pulsatile. Use IGF-1 and the OGTT.
+- {tp TRAP} In a man with a prolactinoma, the first symptom is low libido, not galactorrhoea.
+- {tp TRAP} High prolactin + hypothyroidism: the hypothyroidism itself can be the cause, not a tumour.
+- {cl CLINIC} High prolactin? Ask for βhCG and the drug list (antipsychotics, metoclopramide) before an MRI.
+- {cl CLINIC} Rings and shoes that no longer fit + snoring + sweating in an adult → measure IGF-1.
+@in3 The pituitary sits in the sella turcica under the optic chiasm and between the cavernous sinuses; its anterior lobe makes TSH, ACTH, FSH/LH, GH and prolactin, and its diseases give hypersecretion, insufficiency or a mass effect. Too much prolactin switches off the gonads (galactorrhoea and amenorrhoea in women, low libido first in men) and has many causes (pregnancy, dopamine antagonists, hypothyroidism, prolactinoma); too much ACTH gives Cushing disease, proven by high cortisol, no dexamethasone suppression and an inappropriate ACTH. Too much GH in an adult gives acromegaly (coarse face, prognathism, big hands, carpal tunnel, sleep apnoea, diabetes), proven by a high IGF-1 and a GH not suppressed below 0.4 µg/l by a 75 g OGTT, then a pituitary MRI.
+@cards
+# The gland
+- The pituitary sits in the sella {{turcica}}.
+- Above the pituitary lies the optic {{chiasm}}.
+- On both sides of the pituitary lie the {{cavernous}} sinuses.
+- The posterior pituitary releases ADH (vasopressin) and {{oxytocin}}.
+- GH acts on the liver, which makes {{IGF-1}}.
+- The 3 pictures: hypersecretion, insufficiency and {{mass}} effect.
+# Prolactin
+- Prolactin excess lowers {{GnRH}}, so FSH and LH fall.
+- In men with high prolactin, the initial symptom is low {{libido}}.
+- Milk from the breast outside breastfeeding = {{galactorrhoea}}.
+- Prolactin is assayed after {{polyethylene glycol}} (PEG).
+- Metoclopramide, haloperidol and risperidone are dopamine {{antagonists}}.
+- A thyroid disease that raises prolactin: {{hypothyroidism}}.
+- A non-secreting adenoma can raise prolactin by the {{stalk}} effect.
+# Cushing disease
+- Cushing disease = pituitary hypersecretion of {{ACTH}}.
+- The Cushing suppressive test uses {{dexamethasone}} 1 mg overnight.
+- High cortisol + inadequate suppression in the DXM test = {{hypercortisolism}}.
+- Hypercortisolism + inadequate ACTH = Cushing {{disease}}.
+- Pituitary MRI in Cushing disease usually shows a {{microadenoma}}.
+# Acromegaly
+- Acromegaly = GH hypersecretion in an {{adult}}.
+- Forward growth of the mandible is called {{prognathism}}.
+- A big tongue is called {{macroglossia}}.
+- Carpal tunnel syndrome affects up to {{half}} of acromegaly patients.
+- Acromegaly causes sleep {{apnoea}}.
+- Acromegaly is confirmed by a high IGF-1 and no GH suppression during an {{OGTT}}.
+- The OGTT for acromegaly uses {{75}} g of glucose.
+- GH above {{0.4}} µg/l during the OGTT = acromegaly.
+- In acromegaly, {{prolactin}} is often co-secreted.
+# TSH adenoma
+- TSH adenoma: high FT4 and FT3 with a {{normal or high}} TSH.
