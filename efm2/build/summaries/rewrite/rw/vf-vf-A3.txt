@@ -1,0 +1,105 @@
+@where A2 said that high ICP squeezes the brain's blood supply. This chapter shows how, with one subtraction (CPP = MAP − ICP), and how the brain protects its own flow (autoregulation) until it cannot. A4 then covers the swelling and herniation.
+@story
+# What really drives blood in
+The arterial pressure pushes blood into the brain, but inside the skull the ICP pushes back. What is left drives the flow: the [[cerebral perfusion pressure]], **CPP = MAP − ICP** (s19).
+# Mean, not systolic
+MAP is not the systolic pressure. The heart spends about two thirds of its time in diastole, so the mean sits closer to the diastolic value: **MAP = DBP + ⅓ (SBP − DBP)** (s21). For 120/80, MAP ≈ ==93 mmHg==.
+# A greedy organ
+The brain is only ==2–3 %== of body mass but needs about ==20 %== of the circulating blood (s19), and it has !!no energy store!!. A few minutes without flow and neurons die. Cerebral blood flow (CBF) is measured in mL per 100 g of brain per minute, about ==50== normally (s20, s41).
+# Autoregulation
+The brain's small arteries widen when the pressure falls and narrow when it rises, so the flow stays the same: [[autoregulation]]. It works only for a **CPP between 60 and 160 mmHg** (s20). Below 60 the vessels are already as wide as they can be: flow drops and the brain becomes ischaemic. Above 160 they cannot narrow any more: too much flow, hypertensive encephalopathy.
+# CO₂ opens the taps
+!!CO₂!! has a huge effect (s41). More CO₂ opens the brain vessels, so more blood enters the skull and ICP rises; less CO₂ (fast breathing) closes them. That is why a patient who breathes too little (opioids, coma) is in danger, and why a short hyperventilation can lower ICP.
+# The exercise of slide 21
+A patient with ICP 35 and a normal BP has a CPP around 58: borderline. The same ICP with a BP of 90/50 gives a CPP around 28: that brain is infarcting. !!Low blood pressure is a brain problem too.!!
+@chain From arteries to neurons
+- **MAP** pushes blood in
+- **ICP** pushes back
+- **CPP = MAP − ICP**
+- autoregulation keeps CBF flat at **60–160**
+- outside it: CBF follows CPP
+@picture A **garden hose** (MAP) filling a pot that sits in a pressure cooker (ICP): only the difference reaches the plant (CPP). A clever valve (autoregulation) keeps the flow steady, but only while the hose pressure stays in its working range.
+@cya
+- Calculate MAP and CPP for a patient at 120/80 with an ICP of 35.
+- Between which CPP values does autoregulation work? What happens below and above?
+- Why does hypoventilation raise ICP?
+@goal calculate MAP and CPP, give the autoregulation range and what happens outside it, and explain why CO₂ raises ICP.
+@sec The 2 formulas
+key: What drives blood into the brain is what is left of the arterial pressure after the ICP pushes back.
+cue: The formula of CPP? | The formula of MAP? | The unit of CBF?
+tags: [["ex", "◎ asked 1×"]]
+| Formula | Remember |
+| **CPP = MAP − ICP** | cerebral perfusion pressure (s19) |
+| **MAP = DBP + ⅓ (SBP − DBP)** | the mean, not the systolic (s21) |
+| **CBF** | blood volume per unit mass of brain per unit time: mL · 100 g⁻¹ · min⁻¹ (s19) · ≈ ==50== normally (s41) |
+- [fc Needs] the brain = **2–3 % of body mass**, needs **≈ 20 %** of the circulating blood, has **no energy store** (s19)
+@sec Autoregulation
+key: The brain keeps its own flow steady, but only between a CPP of 60 and 160 mmHg.
+cue: The autoregulation range? | What happens below 60? | Above 160? | Outside the range, how does CBF behave?
+tags: [["ex", "◎ asked 1×"]]
+fig: S2.1
+- [fc How] arterioles **widen** when the pressure falls and **narrow** when it rises → constant CBF (s20)
+- [fc Range] CBF stays **constant for a CPP of 60–160 mmHg** (s20)
+- [sg Outside] CBF is then **linearly related to CPP**: it simply follows it (s20)
+| CPP | Result (s20) |
+| !!< 60 mmHg!! | **ischaemia** |
+| 60–160 mmHg | CBF constant |
+| !!> 160 mmHg!! | **hypertensive encephalopathy** |
+@sec What else changes cerebral blood flow
+key: CO₂ opens the brain's taps; oxygen matters only when it is very low.
+cue: Which gas moves CBF the most? | When does low O₂ raise CBF? | Why does hypoventilation raise ICP?
+tags: []
+fig: S3.1
+| Variable (slide 41) | Effect on CBF |
+| **PaCO₂** | a straight line: **CO₂ ↑ → vessels open → CBF ↑ → ICP ↑** |
+| **PaO₂** | flat; CBF rises only when PaO₂ falls below ≈ ==50–60 mmHg== |
+| **MAP** | a plateau = autoregulation |
+| **ICP** | ICP ↑ → CPP ↓ → CBF ↓ |
+- [cl Hypoventilation] opioids, coma → CO₂ ↑ → CBF ↑ → ICP ↑
+- [tr Hyperventilation] CO₂ ↓ → vessels close → ICP ↓, as a short emergency measure (A6)
+box mn MNEMONIC:
+  > **"CO₂ opens the taps."** More CO₂, more blood in the skull, more pressure.
+@sec The slide-21 exercise, solved
+key: Same ICP, but a low blood pressure halves the CPP.
+cue: Work out MAP and CPP for the 3 patients. | Who is infarcting?
+tags: []
+| Patient | BP | ICP | MAP | CPP | Verdict |
+| **1** | 120/80 | 10 | ≈ 93 | 83 | **OK** |
+| **2** | 120/80 | 35 | ≈ 93 | 58 | !!edge of ischaemia!! |
+| **3** | 90/50 | 35 | ≈ 63 | **28** | **infarcting now** |
+box trap TRAP:
+  > Always compute **MAP first**, never use the systolic pressure. Treating hypotension protects the brain.
+@memo
+- CPP depends on **MAP and ICP** only: CPP = MAP − ICP. ✗NOT the systolic or diastolic pressure alone, ✗NOT the heart rate.
+- MAP = DBP + ⅓ (SBP − DBP). ✗NOT (SBP + DBP) / 2.
+- Autoregulation: CPP **60–160 mmHg**. Outside it, CBF is **linearly related** to CPP. ✗NOT "CBF stays constant outside 60–160".
+- CPP < 60 → **ischaemia** · CPP > 160 → **hypertensive encephalopathy**.
+- CO₂ ↑ → vasodilation → ICP ↑. ✗NOT vasoconstriction.
+@trap
+- {tp TRAP} A normal ICP with a low blood pressure can still starve the brain: patient 3 has a CPP of 28.
+- {cl CLINIC} Slide 20: a CPP above 160 mmHg can cause hypertensive encephalopathy.
+@in3 The pressure that drives blood into the brain is CPP = MAP − ICP, with MAP = DBP + ⅓ (SBP − DBP); the brain is 2–3 % of body mass, takes about 20 % of the blood and has no energy store. Autoregulation keeps CBF constant for a CPP of 60–160 mmHg; below 60 the brain becomes ischaemic, above 160 it gets hypertensive encephalopathy, and outside the range CBF follows CPP in a straight line. CO₂ opens the brain vessels, so hypoventilation raises ICP and a short hyperventilation lowers it.
+@cards
+# Formulas
+- CPP = MAP − {{ICP}}.
+- MAP = DBP + {{⅓}} (SBP − DBP).
+- For a BP of 120/80, MAP ≈ {{93}} mmHg.
+- The brain is {{2–3}} % of body mass.
+- The brain needs about {{20}} % of the circulating blood volume.
+- Normal CBF is about {{50}} mL per 100 g per minute.
+# Autoregulation
+- Autoregulation keeps CBF constant for a CPP between {{60}} and 160 mmHg.
+- Autoregulation works up to a CPP of {{160}} mmHg.
+- A CPP below 60 mmHg causes {{ischaemia}}.
+- A CPP above 160 mmHg causes hypertensive {{encephalopathy}}.
+- Outside the autoregulatory range, CBF is {{linearly}} related to CPP.
+- When the pressure falls, cerebral arterioles {{widen}}.
+# Gases
+- A rise in PaCO₂ makes the cerebral vessels {{dilate}}.
+- More CO₂ → more CBF → {{higher}} ICP.
+- CBF rises with low oxygen only when PaO₂ falls below about {{50–60}} mmHg.
+- Hypoventilation (opioids, coma) {{raises}} ICP.
+- A short hyperventilation {{lowers}} ICP.
+# Exercise
+- BP 120/80 and ICP 35: CPP ≈ {{58}} mmHg.
+- BP 90/50 and ICP 35: CPP ≈ {{28}} mmHg.

@@ -1,0 +1,147 @@
+@where M2 showed that every cross-bridge cycle and every Ca²⁺ pump stroke costs ATP. But the sarcoplasm holds only enough ATP for **~8 twitches**, so muscle must remake it all the time. This chapter covers where that ATP comes from, which **fibre types** use which fuel, what **fatigue** is, and how muscle **adapts** to training and disuse.
+@story
+# Three ways to remake ATP
+ATP is spent by the **myosin ATPase** (contraction) and the **SR Ca²⁺ pump** (relaxation) (s70). It is remade from three sources: ① **creatine phosphate**, through creatine kinase; ② **glycolysis** of glucose and glycogen, which ends in **lactic acid**; ③ **oxidative phosphorylation**, fed by O₂, fatty acids, glucose and amino acids from the circulation. The ==creatine shunt== keeps the [ADP]/[ATP] ratio low and allows continuous operation (s103).
+# Slow and fast fibres
+**Slow-twitch** (high-oxidative) fibres contract more slowly, are smaller, have a better blood supply and more mitochondria, and resist fatigue. **Fast-twitch** (low-oxidative) fibres respond rapidly, break ATP down faster, have less blood supply and fewer, smaller mitochondria (s99). Whole muscles are ==a mix== of fast and slow fibres (s100). Table 12-2 (s101) adds a third type: **fast oxidative-glycolytic** (red, fatigue resistant) between **slow oxidative** (dark red, posture) and **fast glycolytic** (white, easily fatigued, jumping).
+# Sprint vs marathon
+In a 100 m sprint, mostly **type II** fibres use stored ATP (1–5 s), then creatine phosphate (~10 s), then muscle glycogen → lactate. In a long jog, **type I** fibres start the same way until blood flow rises, then shift from glycogen to **fatty acids**; adrenaline mobilises liver glycogen and fat, and liver gluconeogenesis adds glucose (workshop).
+# Fatigue
+A fatigued muscle can no longer perform the required activity (s94). Fatigue comes from depleted metabolic reserves, damage to the sarcolemma and SR, **low pH** (lactic acid), exhaustion and pain. There are three types: **psychological** (emotional state), **muscular** (ATP depletion) and **synaptic** (lack of ACh at the NMJ) (s95). It can be **central** (CNS: psychological effects, protective reflexes) or **peripheral** (NMJ, EC coupling, Ca²⁺ signal, cross-bridges) (s97).
+# Fatigue is not rigor
+Peripheral fatigue occurs when only ==~30 % of cellular ATP is depleted==: there is still enough ATP for Ca²⁺ transport, but [ADP]/[ATP] is too high to drive cross-bridge movement. In **rigor mortis** ATP is ==100 % depleted==: no Ca²⁺ transport, and the cross-bridges cannot dissociate. Rigor starts **~3 hours** after death and persists up to **72 hours** (s98).
+# Muscle is plastic
+Muscle ==adapts to the habitual demand==: the frequency of recruitment and the load (s77). **Strength** training causes **hypertrophy**: larger fibre diameter, more myofibrils, more mitochondria and glycogen (s105). **Endurance** training causes little hypertrophy but major biochemical changes: more mitochondria and more oxidative enzymes such as succinate dehydrogenase (s78). A muscle cannot be optimally trained for both. **Disuse** (bed rest, casting, denervation, space flight) causes **atrophy**: loss of myofibrils with no loss of fibres, more marked in **type II** fibres, and completely reversible in young healthy people (s79, s106).
+@chain Sprint, second by second
+- stored ATP: **1–5 s**
+- creatine phosphate: next **~10 s**
+- muscle glycogen → **lactate**
+- pH falls, enzymes inhibited
+- **fatigue** (at ~30 % ATP loss)
+@picture A hybrid car. The battery (stored ATP and creatine phosphate) gets you off the line, a smoky turbo (glycolysis → lactate) wins the sprint, and the big fuel tank (fat oxidation) carries you on the long road. But the fat engine needs a little sugar to keep its flame lit.
+@cya
+- Name the 3 sources of ATP, from fastest to slowest. What does the creatine shunt do?
+- Compare slow oxidative, fast oxidative-glycolytic and fast glycolytic fibres.
+- Which fuels and fibres does a 100 m sprint use? A 2-hour jog?
+- Give the 3 types of fatigue, and central vs peripheral sites.
+- How much ATP is lost in fatigue, and in rigor mortis? Why do the heads stay stuck in rigor?
+- Strength vs endurance training: what changes? What does disuse do?
+@prof
+- Workshop: 100 m sprint → type II, creatine phosphate, glycogen.
+- Workshop: hitting the wall → glycogen → oxaloacetate for the TCA cycle.
+- “Fatigue at ~30 % ATP loss; rigor at 100 %” (slides 98, 103).
+- “Muscle is plastic” (slide 77).
+@goal rank the <b>3 ATP sources</b>, compare the <b>3 fibre types</b>, match <b>sprint and endurance</b> to fuels and fibres, define <b>fatigue</b> (types, sites, ~30 % ATP) vs <b>rigor</b> (100 %), and list the effects of <b>training and disuse</b>.
+@sec Three sources of ATP (slides 70, 103)
+key: Creatine phosphate is fastest, glycolysis is fast without O₂, oxidation gives the most ATP.
+cue: 3 sources? | Who spends ATP? | Stored ATP lasts? | Creatine shunt?
+tags: []
+| Source | Speed, O₂ | Note |
+| ① **creatine phosphate** (creatine kinase) | fastest, no O₂ | creatine shunt keeps **[ADP]/[ATP] low** |
+| ② **glycolysis** (glycogen, glucose) | fast, no O₂ | ends in **lactic acid** |
+| ③ **oxidative phosphorylation** | slower, needs O₂ | fatty acids, glucose, amino acids; most ATP |
+- [fc Stores] sarcoplasm holds ATP for **~8 twitches** · spent by **myosin ATPase** (contraction) and the **SR Ca²⁺ pump** (relaxation) (s70)
+@sec Fibre types (slides 99–102)
+key: Slow oxidative = red, small, tireless; fast glycolytic = white, large, tires fast; fast oxidative-glycolytic in between.
+cue: Speed, metabolism? | Diameter? | Colour, mitochondria? | Fatigue? | Use?
+tags: []
+| Table 12-2 | Slow oxidative | Fast oxidative-glycolytic | Fast glycolytic |
+| myosin ATPase | slow | fast | fast |
+| diameter | small | medium | large |
+| contraction duration | longest | short | short |
+| SR Ca²⁺-ATPase | moderate | high | high |
+| endurance | fatigue resistant | fatigue resistant | **easily fatigued** |
+| use | most used: **posture** | standing, walking | least used: **jumping** |
+| metabolism | oxidative, aerobic | glycolytic, more oxidative with training | glycolytic, more anaerobic |
+| capillaries, mitochondria | high, numerous | medium, moderate | low, few |
+| colour | **dark red** (myoglobin) | red | **pale** |
+- [fc Examples] fast glycolytic: escape-reflex and jumping muscles, "white meat" · slow oxidative: postural muscles (legs, back), "dark meat" (s102)
+- [fc Duration] type I: hours · type IIa: < 30 min · type IIb/IIx: < 5 min (workshop)
+- [fc Speed] slow fibres are **~half** the diameter and take **3×** as long to contract · fast fibres contract in **0.01 s** · most muscles are a **mix** (workshop)
+- [fc Who decides] fibre type is set by **motor-neuron activity**, and can change during development (s103–104, see M4)
+@sec Fuels: sprint vs endurance (workshop 66–70)
+key: Short and intense = anaerobic, type II; long and moderate = aerobic, type I.
+cue: 100 m sprint fuels? | Start of a jog? | After 15–30 min? | End of a 2-h jog?
+tags: []
+| Effort | Fibres | Fuel |
+| **100 m sprint** | mostly **type II** | stored ATP **1–5 s** → creatine phosphate **~10 s** → muscle glycogen → anaerobic glycolysis (lactate) |
+| start of a jog | **type I** | stored ATP, creatine phosphate, glycogen → lactate, until blood flow rises (minutes) |
+| first 15–30 min | type I | shift from glycogen to **fatty acids** · adrenaline → liver glycogenolysis + adipose lipolysis |
+| end of a 2-h jog | type I | liver **gluconeogenesis** (lactate, glycerol) adds glucose · **fatty acids** = main ATP source |
+@sec Fatigue: types and sites (slides 94–97)
+key: Fatigue = the muscle can no longer do the required work; it can start in the brain or in the muscle.
+cue: Definition? | Results? | 3 types? | Central vs peripheral?
+tags: []
+- [sg Definition] the muscle can no longer perform a required activity · decreased capacity to work and reduced efficiency (s94–95)
+- [cs Results] depleted metabolic reserves · damage to sarcolemma and SR · **low pH** (lactic acid) · exhaustion and pain
+- [sg 3 types] **psychological** (emotional state) · **muscular** (ATP depletion) · **synaptic** (lack of ACh at the NMJ) (s95)
+| Site (slide 97) | Proposed mechanisms |
+| **central** (CNS) | psychological effects · protective reflexes |
+| NMJ | ↓ transmitter release · ↓ receptor activation |
+| EC coupling, Ca²⁺ signal | change in membrane potential · ↓ Ca²⁺ release · ↓ Ca²⁺–troponin interaction |
+| contraction | depletion (PCr, ATP, glycogen) · accumulation (H⁺, Pi, lactate) |
+@sec Fatigue vs rigor mortis (slides 98, 103)
+key: Fatigue at ~30 % ATP loss; rigor at 100 %: the heads cannot let go.
+cue: ATP left? | Ca²⁺ transport? | Cross-bridges? | Timing of rigor?
+tags: []
+| | Peripheral fatigue | Rigor mortis |
+| ATP | only **~30 %** depleted | **100 %** depleted (no metabolism) |
+| Ca²⁺ transport | still works | stops |
+| cross-bridges | [ADP]/[ATP] too high to drive movement | **cannot dissociate** |
+| timing | — | starts **~3 h** after death, lasts up to **72 h** |
+@sec Hitting the wall and carbohydrate loading (workshop)
+key: Glycogen → pyruvate → oxaloacetate keeps the TCA cycle burning fat.
+cue: Why does glycogen matter if fat is burnt? | Carb loading?
+tags: []
+- [cs Hitting the wall] muscle **glycogen** runs out · glucose → pyruvate → **oxaloacetate** refills the TCA cycle so acetyl-CoA from fat can be oxidised · **"fats burn in the flame of carbohydrates"**
+- [tr Carb loading] before endurance events: ↑ muscle glycogen stores → ↑ stamina
+@sec Training, disuse, plasticity (slides 77–79, 105–106)
+key: Strength → hypertrophy; endurance → oxidative enzymes; disuse → atrophy.
+cue: What sets the activity level? | Strength training changes? | Endurance changes? | Disuse? | Which fibres atrophy most?
+tags: []
+| | Strength training | Endurance training |
+| effort (workshop) | **75–90 %** of max voluntary force | **15–20 %** |
+| main change | **hypertrophy**: ↑ fibre diameter, ↑ myofibrils, ↑ mitochondria, ↑ glycogen (s105) | little hypertrophy; **↑ mitochondria**, ↑ oxidative enzymes (**SDH**): after **12 weeks** of running the fibres stain dark (s78) |
+| also (workshop) | — | ↑ myoglobin, capillaries, citrate synthase, cytochrome c, hexokinase, **GLUT4** → more fat oxidation |
+- [sg Plastic] activity level = frequency of recruitment × load · a muscle **cannot be optimally trained for both** strength and endurance (s77)
+- [tr Disuse] bed rest, casting, denervation, space flight → **atrophy**: loss of myofibrils, **no loss of fibres**, worse in **type II**, completely reversible in the young (s79) · reduces muscle size, tone and power (s106)
+box cwp CHECK WITH PROF:
+  > Slide 105 lists **more mitochondria and glycogen** as part of hypertrophy from heavy training, while the workshop says strength training brings few biochemical changes and endurance training brings the mitochondria. Ask which answer he expects.
+@memo
+- Stored ATP ≈ **8 twitches**; creatine phosphate is the **fastest** backup.
+- Slow oxidative = red, small, **posture**; fast glycolytic = white, large, **jumping**, easily fatigued.
+- Sprint: type II, ATP → creatine-P → glycogen → lactate. Endurance: type I, **fatty acids**.
+- Fatigue: **~30 %** ATP loss. Rigor: **100 %**, heads cannot detach. ✗NOT rigor = too much Ca²⁺.
+- Disuse atrophy: myofibrils lost, **fibres kept**, mostly **type II**.
+@trap
+- {tp TRAP} Fast **oxidative**-glycolytic fibres are fatigue resistant; only fast **glycolytic** fibres tire easily.
+- {tp TRAP} Atrophy shrinks fibres; it does not reduce their number.
+- {tp TRAP} "Hitting the wall" is glycogen running out, even though fat is still available.
+@in3 Muscle keeps ATP for only ~8 twitches and remakes it from creatine phosphate (fastest), glycolysis (to lactate) and oxidative phosphorylation; sprints use type II fibres and anaerobic fuel, long efforts use type I fibres and fatty acids. Fatigue (psychological, muscular or synaptic; central or peripheral) appears at ~30 % ATP loss, whereas rigor mortis is 100 % ATP loss with heads that cannot detach. Muscle is plastic: strength training causes hypertrophy, endurance training raises mitochondria and oxidative enzymes, and disuse causes reversible atrophy, mostly of type II fibres.
+@cards
+# ATP
+- The sarcoplasm holds ATP for about {{8}} twitches.
+- The fastest backup source of ATP is {{creatine phosphate}}.
+- The enzyme of the creatine shunt is creatine {{kinase}}.
+- Anaerobic glycolysis ends in {{lactic acid}}.
+- ATP is spent by myosin ATPase and the SR {{Ca²⁺}} pump.
+# Fibres
+- Slow oxidative fibres are {{dark red}} because of myoglobin.
+- Fast glycolytic fibres are {{easily fatigued}}.
+- The most used fibres, for posture, are {{slow oxidative}}.
+- Fast glycolytic fibres have a {{large}} diameter.
+- Whole muscles are a {{mix}} of fast and slow fibres.
+# Fuel and fatigue
+- In a 100 m sprint, stored ATP lasts about 1–{{5}} s.
+- In long exercise the main ATP source becomes {{fatty acids}}.
+- Peripheral fatigue occurs at about {{30}} % ATP depletion.
+- Rigor mortis is {{100}} % ATP depletion.
+- In rigor the cross-bridges cannot {{dissociate}}.
+- Rigor persists up to {{72}} hours.
+- Fatigue at the NMJ is due to a lack of {{acetylcholine}}.
+- "Fats burn in the flame of {{carbohydrates}}."
+# Adaptation
+- Strength training causes {{hypertrophy}}.
+- Endurance training raises oxidative enzymes such as {{succinate dehydrogenase}}.
+- Disuse atrophy is more marked in type {{II}} fibres.
+- In disuse atrophy, myofibrils are lost but fibre {{number}} is kept.

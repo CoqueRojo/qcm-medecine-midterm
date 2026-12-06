@@ -1,0 +1,132 @@
+@where The **deep grey nuclei** of the hemisphere, surrounded by the white matter of N2b. They are the heart of the **extrapyramidal system** (N10b) and loop through the thalamus (N3) and the midbrain (N4).
+@story
+# Grey islands deep in the white
+The [[basal ganglia]] are nuclei buried under the cortex. Their main job is **motor control**; they also help motor learning, behaviour and emotion. They belong to the **extrapyramidal system** and need __dopamine__ at their input to work.
+# Five pairs, two of them outside the hemisphere
+There are **5 pairs**: **caudate**, **putamen**, **globus pallidus**, **subthalamic nucleus** and **substantia nigra**. The last two are not in the hemisphere at all: the subthalamic nucleus is in the **diencephalon**, the substantia nigra in the **midbrain**. They count as basal ganglia because of what they **do**, not where they are. The **thalamus is not** a basal ganglion.
+# Two nicknames to learn
+Caudate + putamen = the [[striatum]] ("striped": grey stripes join them across the internal capsule). Putamen + pallidum = the [[lentiform nucleus]] ("lentil-shaped"). The putamen is in both groups, which is exactly what exam questions test.
+# The caudate follows the ventricle
+The **caudate** is a long **C** that hugs the lateral ventricle. Its big **head** forms the **lateral wall of the frontal horn**; its thin **tail** arches back and down into the temporal lobe, forms the **roof of the temporal horn** and ends at the **amygdala**.
+# Shell outside, pale globe inside
+The **putamen** is the **most lateral** nucleus, a shell just inside the external capsule. The **globus pallidus** is medial to it, paler, and split by a thin white sheet, the **medial medullary lamina**, into an **external** and an **internal** part. The internal capsule separates both from the caudate and the thalamus.
+# A loop that smooths every movement
+The cortex sends a movement plan to the basal ganglia; they adjust it and send it back through the **thalamus** to the cortex; the **pyramidal tract** carries the final order. When the substantia nigra stops making dopamine, the loop fails: **Parkinson's disease**. Surgeons can then stimulate the **subthalamic nucleus** (DBS).
+@chain The motor loop
+- **Cortex** plans the movement
+- **Basal ganglia** adjust it (dopamine needed)
+- **Thalamus** relays it back
+- **Cortex** sends the final order
+- **Pyramidal tract** → muscles
+@picture The cortex is the **pilot** who chooses the route; the basal ganglia are the **flight computer** that smooths every command before it reaches the controls (thalamus → cortex → pyramidal tract). Dopamine is its **power supply**: cut it and the plane shakes and stiffens (Parkinson).
+@cya
+- Name the 5 pairs of basal ganglia. Where do the last two lie?
+- Striatum = ? Lentiform nucleus = ?
+- What splits the globus pallidus in two?
+@goal list the 5 pairs of basal ganglia, define the striatum and the lentiform nucleus, describe each nucleus with its relations, and explain how the basal ganglia fine-tune movement and fail in Parkinson's disease.
+@sec The 5 pairs
+key: Five pairs of motor nuclei; two of them sit outside the hemisphere.
+cue: What do the basal ganglia do? | The 5 pairs? | Which 2 lie outside the hemisphere? | What is NOT a basal ganglion?
+tags: [["ex", "◎ JAN23 Q36 · MT25 Q12 · Test 1"]]
+| Nucleus | Where |
+| **caudate** | hemisphere |
+| **putamen** | hemisphere |
+| **globus pallidus** | hemisphere |
+| **subthalamic nucleus** | __diencephalon__ |
+| **substantia nigra** (locus niger) | __midbrain__ (mesencephalon) |
+- [fc Role] mainly **motor control** · also motor learning, executive functions, behaviour, emotions
+- [fc System] **extrapyramidal**, working with the pyramidal and limbic systems · need __dopamine__ at the input nuclei
+- [fc Not] the __thalamus__ · the nuclei of Goll and Burdach (sensory relays, N11)
+box mn MNEMONIC:
+  > "**C**an **P**igs **G**o **S**wimming **N**aked?" = **C**audate · **P**utamen · **G**lobus pallidus · **S**ubthalamic · **N**igra.
+@sec Striatum and lentiform nucleus
+key: The putamen belongs to both groups: that is the trap.
+cue: Dorsal striatum = ? | Ventral striatum = ? | Lentiform nucleus = ?
+tags: [["ex", "◎ MT25 Q13 · Test 1"]]
+| Group | Made of |
+| **dorsal striatum** | __caudate + putamen__ |
+| **ventral striatum** | __nucleus accumbens__ + olfactory tubercle → **limbic** part |
+| **lentiform nucleus** | **putamen + globus pallidus** |
+box mn MNEMONIC:
+  > **Lentiform** = the two **P**s: **P**utamen + **P**allidum. **Striatum** = "striped" = caudate + putamen.
+@sec Caudate nucleus
+key: A C-shaped nucleus that follows the lateral ventricle from front to temporal horn.
+cue: Its shape? | Which wall does the head form? | Where does the tail go and end?
+tags: [["ex", "◎ Test 2"]]
+- [fc Shape] long **C**: head, body, tail
+- [fc Relations] in front of the thalamus · lateral to the lateral ventricle · medial to the internal capsule
+- [fc Head] __lateral wall of the lateral ventricle__ (frontal horn) · continuous in front with the putamen · nucleus accumbens below
+- [fc Tail] arches over the thalamus → temporal lobe → **roof of the temporal (inferior) horn** → ends at the **amygdala**
+@sec Putamen and globus pallidus
+key: Putamen = most lateral shell; pallidum = medial, split in 2 by a white lamina.
+cue: Which basal ganglion is most lateral? | What lies lateral to the putamen? | What splits the pallidum, into what?
+tags: [["ex", "◎ Test 1"]]
+| | Putamen | Globus pallidus |
+| **position** | **most lateral** on an axial section | **medial** to the putamen |
+| **lateral to it** | **external capsule** | putamen |
+| **shape** | round shell covering the pallidum | pale, split by the __medial medullary lamina__ |
+| **parts** | one | **external (GPe)** + **internal (GPi)** |
+- [fc Separation] the internal capsule separates putamen + pallidum from the caudate and the thalamus
+@sec Subthalamic nucleus
+key: Luys body, where diencephalon meets midbrain; the DBS target in Parkinson.
+cue: Where is it? | Its neighbours? | Clinical use?
+tags: [["ex", "◎ Test 1, Test 3"]]
+- [fc Place] **body of Luys**: small, biconvex, in the subthalamus, __at the junction of diencephalon and midbrain__
+- [fc Relations] under the thalamus · ventrolateral to the **red nucleus** · substantia nigra in front · internal capsule beside it (the slide says "medially")
+- [fc System] part of the __extrapyramidal__ pathway
+- [tr Clinic] __neurostimulation target in Parkinson's disease__ (deep brain stimulation)
+@sec Substantia nigra
+key: A midbrain nucleus between peduncle and tegmentum; its compact part makes dopamine.
+cue: Where is it exactly? | Its 2 parts? | Its neighbours?
+tags: [["ex", "◎ Test 2, Test 3"]]
+- [fc Place] **anterior midbrain**, __between the cerebral peduncle (crus) and the tegmentum__, which it separates on both sides
+- [fc Why a basal ganglion] by **function**, not by place
+- [fc Parts] **pars compacta** (SNc) = **dopamine** · **pars reticulata** (SNr)
+- [fc Neighbours] dorsomedial: subthalamic and red nuclei · lateral: medial lemniscus and geniculate bodies
+@sec Function and Parkinson's disease
+key: The basal ganglia smooth the cortex's orders; without dopamine, movement becomes stiff and slow.
+cue: Draw the motor loop. | Other roles? | What fails in Parkinson? | What does DBS stimulate?
+tags: [["ex", "◎ Test 1, Test 3"]]
+flow: cortex (plan) > !basal ganglia adjust > thalamus > cortex > pyramidal tract > muscles
+- [fc Fine-tuning] __motor control__: they process and adjust the cortical impulse
+- [fc Other roles] planning movement, memory, eye movements, **reward** and motivation · 3 loops: motor, associative, limbic
+- [sg Parkinson] dopamine from the **pars compacta** falls → rigidity, tremor, slowness (bradykinesia) (N10b)
+- [tr DBS] electrode in the **subthalamic nucleus**, wired to a pacemaker under the skin (slide 74)
+@extra
+### Order from the midline on a horizontal section
+flow: thalamus / caudate > internal capsule > pallidum (GPi, GPe) > putamen > external capsule > claustrum
+@memo
+- Striatum = **caudate + putamen**. ✗NOT caudate + pallidum (lentiform = putamen + pallidum).
+- Basal ganglia: ✗NOT thalamus, ✗NOT Goll and Burdach.
+- Subthalamic nucleus → **extrapyramidal**. ✗NOT lemniscal, ✗NOT auditory.
+- Head of the caudate = **lateral** wall of the lateral ventricle. ✗NOT medial (septum pellucidum).
+- DBS target = **subthalamic nucleus**. ✗NOT the thalamus.
+@trap
+- {cw CHECK WITH PROF} Slide 46 says the internal capsule borders the subthalamic nucleus **medially**; atlases put the capsule **lateral** to it. Quote the slide if asked, and ask.
+- {tp TRAP} The substantia nigra and the subthalamic nucleus are basal ganglia by **function**, not by place (midbrain, diencephalon).
+- {tp TRAP} The nucleus accumbens is the **ventral** striatum: the limbic part.
+@in3 The basal ganglia are 5 pairs: caudate, putamen, pallidum, subthalamic nucleus (diencephalon) and substantia nigra (midbrain), never the thalamus. Striatum = caudate + putamen; lentiform = putamen + pallidum, whose two parts are split by the medial medullary lamina. They fine-tune movement through the thalamus, need dopamine from the substantia nigra, and the subthalamic nucleus is the DBS target in Parkinson's disease.
+@cards
+# The 5 pairs
+- The basal ganglion that lies in the diencephalon is the {{subthalamic nucleus}}.
+- The basal ganglion that lies in the midbrain is the {{substantia nigra}}.
+- The {{thalamus}} is not a basal ganglion.
+- The basal ganglia need {{dopamine}} at their input nuclei.
+- The basal ganglia belong to the {{extrapyramidal}} system.
+# Groups
+- The dorsal striatum = caudate + {{putamen}}.
+- The lentiform nucleus = putamen + {{globus pallidus}}.
+- The ventral striatum is mainly the {{nucleus accumbens}}.
+# Each nucleus
+- The head of the caudate forms the {{lateral}} wall of the lateral ventricle.
+- The tail of the caudate ends at the {{amygdala}}.
+- The most lateral basal ganglion is the {{putamen}}.
+- The globus pallidus is split by the {{medial medullary lamina}}.
+- The two parts of the pallidum are external (GPe) and {{internal}} (GPi).
+- The subthalamic nucleus is also called the body of {{Luys}}.
+- The substantia nigra lies between the cerebral peduncle and the {{tegmentum}}.
+- The part of the substantia nigra that makes dopamine is the {{pars compacta}}.
+# Function and clinic
+- After the basal ganglia, the motor loop returns to the cortex through the {{thalamus}}.
+- Loss of nigral dopamine causes {{Parkinson's disease}}.
+- Deep brain stimulation in Parkinson targets the {{subthalamic nucleus}}.

@@ -1,0 +1,102 @@
+@where R1–R6 covered how a healthy kidney works. Pr Dinh-Xuan's class MCQs of 2026 also asked about the **sick urinary tract**: blood in the urine, stones, bladder cancer, incontinence, renal failure. These are not on the six physiology lectures, so this chapter gathers what the class MCQ answers teach. It ends with the on-site **revision** lecture (lecture 7), which goes back over GFR control and the hormones of R4.
+@story
+# Blood in the urine
+[[Haematuria]] (red cells in urine, abnormal, see R1) can come from anywhere along the urinary tract. The class MCQs accept ==kidney stones== and ==prostate cancer== as causes. They reject **central diabetes insipidus** (it gives a lot of dilute urine, not bleeding) and **gastric cancer** (not in the urinary tract).
+# Stones
+[[Urinary calculi]] (stones) have four risk factors in the class MCQs, all correct: ==hypercalcaemia==, ==high uric acid== in the blood, **repeated urinary tract infections** and ==dehydration==. A patient may have a **sharp, sudden, severe pain in the lower back**, **haematuria**, and **fever and chills** if there is an infection; **polyuria is not** a stone symptom. The stone that hurts is the one ==in the ureter==, because it triggers spasms of the ureter's smooth muscle; a stone sitting in the renal pelvis, or a microscopic one in the bladder, can stay silent.
+# Bladder cancer, incontinence, failure
+Risk factors of **bladder cancer** in the class MCQs: ==tobacco smoke== and **chemotherapy**; not young age, and not "beer potomania". [[Urinary incontinence]] is commonly called **bladder weakness**: an **unintentional, involuntary** discharge of urine, often a **taboo** subject despite the suffering it causes, and its prevalence ==increases with age==. All four statements are true. End-stage renal failure is a GFR below **15 mL/min** (R3).
+# The prostate
+Old papers ask for the **only wrong** statement about the prostate. The key says it controls urine flow, acts as a filter and produces **PSA**, but it does **not inhibit erection**. The answer key of this question is marked ⚠: check it with the prof.
+# Revision lecture: GFR control
+The revision lecture (lecture 7) goes back over R4. **Negative feedback control of GFR** (s2–6): high GFR → more NaCl in the nephron loop → the macula densa (chemoreceptors) secretes **ATP** → mesangial cells turn it into **adenosine** → adenosine stimulates the granular cells → the **afferent arteriole constricts** → GFR falls back to normal; mesangial cells may also contract. When GFR falls, the macula densa relaxes the afferent arteriole and mesangial cells.
+# Revision lecture: the hormones
+**RAAS** (s7–11): granular cells are **mechanoreceptors** with granules of **renin**; a drop in BP → sympathetic nervous system → renin → angiotensinogen (453 aa) → angiotensin I (10 aa) → ACE (lungs, kidneys) → angiotensin II (8 aa). Through its **AT₁ receptor**, angiotensin II raises sympathetic outflow, aldosterone synthesis, sodium retention, ==ADH release== and **vasoconstriction** (s14); it also triggers thirst. **ANP and BNP** (s12–13): released by cardiac distension (sympathetic stimulation and angiotensin II also act); they cause vasodilation, ↓ renin, ↓ angiotensin II and aldosterone, ↑ GFR → **natriuresis and diuresis** → ↓ blood volume → ==↓ BP==. **ADH (AVP)** (s15): increased blood osmolarity or decreased vascular volume activate **osmoreceptors and baroreceptors** → **thirst** and **AVP release** → vascular effects and water retention by the kidneys → ↑ fluid volume.
+@chain Stone in the ureter
+- risk: **dehydration**, hypercalcaemia, high uric acid, repeated UTIs
+- stone moves into the **ureter**
+- smooth-muscle **spasms** → sudden severe lower-back pain
+- haematuria; fever and chills if infected
+@picture A stone in the renal pelvis is a **pebble in a pond**: nobody notices. In the ureter it is a **pebble in a straw**: the muscle squeezes around it, and that hurts.
+@cya
+- Name 2 causes of haematuria and 2 wrong ones.
+- Give the 4 risk factors and 3 symptoms of urinary stones. Which stones hurt?
+- Name 2 risk factors of bladder cancer.
+- Define urinary incontinence. Does it rise or fall with age?
+- What does ANP do to renin, GFR and BP?
+- What triggers ADH (AVP) release?
+@goal answer the class MCQs on <b>haematuria</b>, <b>stones</b>, <b>bladder cancer</b> and <b>incontinence</b>, and redo the revision lecture's <b>feedback loop</b>, <b>RAAS</b>, <b>ANP</b> and <b>ADH</b> chains.
+@sec Haematuria and stones
+key: Stones and prostate cancer bleed; a stone hurts when it is stuck in the ureter.
+cue: Causes of haematuria? | Wrong causes? | Stone risks? | Stone symptoms? | Which stone hurts?
+tags: [["ex", "◎ CLASS MCQs 2026 · 4 questions"]]
+| Haematuria (class MCQ) | Answer |
+| **kidney stones** | ✓ cause |
+| **prostate cancer** | ✓ cause |
+| central diabetes insipidus | ✗ (dilute urine, no bleeding) |
+| gastric cancer | ✗ (not urinary) |
+---
+| Urinary stones | Answer |
+| **risk factors** | hypercalcaemia · high uric acid · repeated UTIs · **dehydration** (all 4 ✓) |
+| **symptoms** | sudden severe **lower-back pain** · **haematuria** · fever and chills if infected |
+| ✗ not a symptom | **polyuria** |
+| **painful stone** | in the **ureter**, triggering smooth-muscle spasms |
+- {bs BEYOND THE SLIDES} other causes of haematuria: kidney or bladder **tumour**, **pyelonephritis**, urinary tract infection
+- [fc Link with R3] a stone that blocks the flow raises the capsular pressure → **GFR falls**
+@sec Bladder cancer, incontinence, prostate
+key: Tobacco is the classic bladder-cancer risk; incontinence is common, taboo and rises with age.
+cue: Bladder cancer risks? | Definition of incontinence? | Prevalence with age? | Prostate: the wrong statement?
+tags: [["ex", "◎ CLASS MCQs 2026 · RESIT 2023 Q13 · FINAL Q12"]]
+| Topic | True | False |
+| **bladder cancer** risks | **tobacco smoke** · **chemotherapy** | young age · beer potomania |
+| **incontinence** | "bladder weakness" · involuntary loss of urine · taboo · **↑ with age** | — |
+| **prostate** | controls urine flow · acts as a filter · produces **PSA** | **inhibits erection** |
+- {bs BEYOND THE SLIDES} the chemotherapy drug linked to bladder cancer is **cyclophosphamide**; pelvic radiotherapy and older age are other risks
+- [fc ESRD] end-stage renal failure = GFR **< 15 mL/min** (R3)
+box cwp CHECK WITH PROF:
+  > The answer key of the prostate question (RESIT 2023 Q13, FINAL Q12) is not official: the wrong statement is probably "inhibits erection".
+@sec Revision lecture: feedback and hormones (slides 2–21)
+key: Same chains as R4: TGF on the afferent arteriole, RAAS raises BP, ANP lowers it, ADH keeps water.
+cue: TGF steps? | RAAS steps and peptide sizes? | AT₁ effects? | ANP effects? | ADH triggers?
+tags: []
+flow: NaCl ↑ at macula densa > ATP > adenosine (mesangial cells) > granular cells > !afferent constricts > GFR back to normal
+| Hormone | Trigger | Main effects |
+| **renin → angiotensin II** | ↓ BP, sympathetic (s9) | AT₁: vasoconstriction · aldosterone · Na⁺ retention · **ADH release** · sympathetic outflow · thirst |
+| **ANP / BNP** | cardiac distension (s12–13) | vasodilation · ↓ renin, Ang II, aldosterone · ↑ GFR · natriuresis → **↓ BP** |
+| **ADH (AVP)** | ↑ osmolarity, ↓ volume (s15) | thirst · vascular effects · water retention → ↑ fluid volume |
+---
+| Stimulus (slides 17–19) | Renin | Angiotensin II | Aldosterone |
+| ↓ blood volume | ↑ | ↑ | ↑ |
+| ↑ blood volume | ↓ | ↓ | ↓ |
+| ↑ K⁺ | none | not changed | **↑** (direct, adrenal cortex) |
+| ↑ sympathetic activity | ↑ | ↑ | ↑ |
+- [fc Sympathetic] **α**-adrenergic: constricts afferent arterioles · **β**-adrenergic: stimulates renin secretion directly (s19)
+- [fc Angiotensin III] angiotensin II → angiotensin III by **aminopeptidase A** (s14)
+@memo
+- Haematuria: stones, prostate cancer ✓. ✗NOT diabetes insipidus · ✗NOT gastric cancer.
+- Stones: risks hypercalcaemia, uric acid, UTIs, dehydration · pain = **ureter**. ✗NOT polyuria.
+- Bladder cancer: **tobacco**, chemotherapy. ✗NOT young age.
+- Incontinence: common, taboo, **↑ with age**.
+- ↑ K⁺ → aldosterone ↑ but renin unchanged. ANP → ↓ BP.
+@trap
+- {tp TRAP} A big stone in the renal pelvis may be painless; the **small** stone moving down the ureter is the painful one.
+- {tp TRAP} ↑ K⁺ raises aldosterone **directly** (adrenal cortex), without renin or angiotensin II.
+- {tp TRAP} Sympathetic: α → afferent constriction, β → renin release.
+@in3 The class MCQs accept stones and prostate cancer as causes of haematuria; stones come from hypercalcaemia, high uric acid, repeated UTIs and dehydration, and hurt in the ureter (spasms), with haematuria and fever if infected, but no polyuria. Tobacco and chemotherapy raise bladder-cancer risk, and incontinence is common, taboo and rises with age. The revision lecture repeats R4: tubuloglomerular feedback constricts the afferent arteriole, angiotensin II and ADH raise volume and BP, ANP lowers them, and ↑ K⁺ raises aldosterone directly.
+@cards
+# Clinic
+- Kidney stones and {{prostate}} cancer can cause haematuria.
+- Central diabetes {{insipidus}} does not cause haematuria.
+- Dehydration is a risk factor of urinary {{stones}}.
+- Stones in the {{ureter}} trigger painful smooth-muscle spasms.
+- {{Polyuria}} is not a symptom of urinary stones.
+- Tobacco smoke is a risk factor of {{bladder}} cancer.
+- The prevalence of urinary incontinence {{increases}} with age.
+- The prostate produces {{PSA}}.
+# Revision
+- In tubuloglomerular feedback, mesangial cells convert ATP into {{adenosine}}.
+- ANP and BNP are released in response to cardiac {{distension}}.
+- ANP {{decreases}} renin secretion.
+- ADH release is triggered by increased blood {{osmolarity}}.
+- A rise in K⁺ stimulates aldosterone directly through the adrenal {{cortex}}.
+- β-adrenergic stimulation increases {{renin}} secretion directly.

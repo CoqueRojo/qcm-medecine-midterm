@@ -1,0 +1,122 @@
+@where F5 closed the pancreas. This last endocrine chapter is the thyroid: its hormone sets the speed of the body. Too much of it, pushed by a stressor, and every organ runs until it fails: thyroid storm, the third endocrine emergency. Part G then starts the kidney.
+@story
+# Inside the cell
+T₄ and T₃ enter the cell; T₄ is **deiodinated** to T₃, which binds a ==nuclear receptor==. The cell makes more mitochondria, respiratory enzymes and **Na⁺/K⁺-ATPase**, so **O₂ consumption and metabolic rate rise** (s36).
+# Every organ speeds up
+Thyroid hormone supports normal growth of **bone and tissues** and of the **brain and nervous system**; it **increases ventilation**, **cardiac output** and **renal function**; it stimulates food intake and lipolysis (free fatty acids released, less fat), decreases muscle mass, and ==raises body temperature== (s37).
+# Thyrotoxicosis
+**Thyrotoxicosis** is a clinical state of **hyperdynamic metabolism** from excessive circulating thyroid hormone. The most notable causes are **Graves' disease** and **Hashimoto thyroiditis**; subacute causes are **De Quervain thyroiditis** and TSH- or thyroid-hormone-secreting tumours (s38). The patient is nervous, sweaty, with a rapid pulse, tremor, weight loss despite a big appetite, warm moist skin, exophthalmos and a goitre (s39).
+# The storm
+**Thyroid storm** is thyrotoxicosis tipped over by a **precipitant**: infection or sepsis, surgery, acute coronary syndrome, stroke, trauma (especially of the neck), stopping the medication, thyroid hormone ingestion, or ==iodine contrast== (s40).
+# The body at full speed
+**Classic**: marked tachycardia, often ==above 140 bpm==; fever, sometimes ==above 41 °C==; sweating; abdominal pain, nausea, vomiting, diarrhoea; agitation, confusion, delirium. **Critical**: high-output cardiac failure and shock, **atrial fibrillation** with rapid ventricular response, obtundation, coma, seizure (s41).
+# The first hour
+ABCs, fluids, control agitation, **aggressive cooling**, treat the precipitant; then block the hormone at every level: **β-blocker** (peripheral effects), **propylthiouracil or methimazole** (synthesis), **dexamethasone** (T₄ → T₃ conversion), **iodine** (release) (s42).
+# Three emergencies, one lesson
+Thyroid storm, adrenal crisis and DKA carry a high mortality if not promptly treated with hormone therapy, fluid resuscitation and supportive care; understanding the **feedback loops** is the key to diagnosing endocrine dysfunction (s43).
+@chain A thyroid storm after surgery
+- untreated Graves' disease
+- **surgery** = precipitant
+- thyroid hormone effects explode: HR > 140, fever > 41 °C
+- **high-output failure**, atrial fibrillation, delirium
+- cool + β-blocker + PTU + dexamethasone + iodine
+@picture Thyroid hormone is the **accelerator pedal**. In a thyroid storm the pedal is stuck to the floor on a downhill road: the engine overheats (fever), races (tachycardia) and the gearbox breaks (heart failure, AF).
+@cya
+- What does T₃ do inside the cell?
+- Give the effects of thyroid hormone on lungs, heart, kidneys, metabolism and temperature.
+- Name the causes of thyrotoxicosis and 6 precipitants of thyroid storm.
+- Give the classic and the critical presentation, with the two numbers.
+- Give the critical management: supportive steps, then the 4 drugs and what each blocks.
+@goal give the actions of thyroid hormone, name the causes of thyrotoxicosis and the precipitants of storm, recognise the storm, and give the critical management with each drug's target.
+@sec Actions of thyroid hormone
+key: T₃ binds a nuclear receptor and speeds every organ up.
+cue: What happens inside the cell? | Effects on each organ? | Effect on temperature?
+tags: []
+- [fc Cell] T₄ deiodinated to **T₃** → **nuclear receptor** → ↑ mitochondria, respiratory enzymes, **Na⁺/K⁺-ATPase** → ↑ O₂ consumption and metabolic rate (s36)
+| Target (slide 37) | Effect |
+| **bone and tissues** | normal growth and development; bone cell proliferation |
+| **brain and nervous system** | normal growth and development |
+| **lungs** | **↑ ventilation** |
+| **heart** | **↑ cardiac output** |
+| **kidneys** | ↑ renal function |
+| **metabolism** | ↑ food intake · ↑ lipolysis → free fatty acids, less adipose tissue · ↓ muscle mass · **↑ body temperature** |
+@sec Thyrotoxicosis and its triggers
+key: Too much thyroid hormone plus a stressor makes a storm.
+cue: Define thyrotoxicosis. | Its causes? | Signs on slide 39? | Precipitants of storm?
+tags: []
+- [fc Definition] **hyperdynamic metabolism** from excessive circulating thyroid hormone (s38)
+| Causes (slide 38) | Precipitants of storm (slide 40) |
+| **Graves' disease** | **infection / sepsis** |
+| **Hashimoto thyroiditis** | **surgery** |
+| subacute: **De Quervain** thyroiditis | acute coronary syndrome / myocardial infarction |
+| TSH- or thyroid-hormone-secreting tumours | stroke |
+| — | trauma, especially **neck** trauma |
+| — | medication **noncompliance**; thyroid hormone **ingestion** |
+| — | **iodine contrast** |
+- [fc Signs] nervousness, sweating, rapid pulse, palpitations, tremor, weight loss with increased appetite, warm moist skin, muscle weakness, exophthalmos, diffuse goitre (s39)
+@sec Presentation of thyroid storm
+key: Heart above 140, fever above 41, gut and brain upset, then the heart fails.
+cue: Classic presentation, with numbers? | Critical presentation?
+tags: []
+fig: S4.1
+| Classic (slide 41) | Critical |
+| marked **tachycardia**, often **> 140 bpm** | **high-output cardiac failure** and shock |
+| **fever**, sometimes **> 41 °C**; diaphoresis | **atrial fibrillation** with rapid ventricular response |
+| GI: abdominal pain, nausea, vomiting, diarrhoea | severely obtunded state, **coma**, seizure |
+| CNS: agitation, confusion, delirium | — |
+@sec Critical management
+key: Support and cool first, then block the hormone's effect, synthesis, conversion and release.
+cue: The supportive steps? | The 4 drugs, each with its target?
+tags: []
+flow: ABCs > fluid resuscitation > control agitation > aggressive cooling > !treat the precipitating illness
+| Target (slide 42) | Drug |
+| inhibit the toxic **peripheral effects** | **β-blocker** |
+| inhibit further hormone **synthesis** | **propylthiouracil**, methimazole |
+| prevent peripheral **conversion T₄ → T₃** | **dexamethasone** |
+| inhibit thyroid hormone **release** | **iodine** |
+box mn MNEMONIC:
+  > **"Effect, Synthesis, Conversion, Release"**: **B**eta-blocker, **P**TU, **D**examethasone, **I**odine. "**B**ig **P**roblems **D**emand **I**ce" (and cool aggressively).
+- {bs BEYOND THE SLIDES} The antithyroid drug is given before the iodine, so that the iodine does not feed new hormone synthesis.
+@sec Take-home messages of the endocrine part
+key: Three endocrine crises kill fast; hormones, fluids and support save them.
+cue: What links thyroid storm, adrenal crisis and DKA?
+tags: []
+- [fc Homeostasis] the endocrine system maintains internal homeostasis; thyroid, adrenal and pancreatic hormones regulate metabolism, stress responses and glucose (s43)
+- [fc Feedback] understanding the **feedback loops** is the key to diagnosing endocrine dysfunction
+- [fc Crises] **thyroid storm, adrenal crisis and DKA** carry a **high mortality** if not promptly treated with hormone therapy, fluid resuscitation and supportive care
+@memo
+- Thyroid hormone **raises** ventilation, cardiac output, renal function and temperature; **lowers** muscle mass. ✗NOT lowers cardiac output.
+- Causes: **Graves'**, Hashimoto; subacute: **De Quervain**, secreting tumours.
+- Precipitants include **iodine contrast**, surgery, infection, neck trauma, noncompliance.
+- Storm: HR **> 140**, fever **> 41 °C**; critical: high-output failure, **AF**, coma.
+- Drugs: **β-blocker** (effects) · **PTU / methimazole** (synthesis) · **dexamethasone** (T₄ → T₃) · **iodine** (release).
+- Cooling is **aggressive**. ✗NOT slow.
+@trap
+- {tp TRAP} Dexamethasone in thyroid storm blocks the **conversion of T₄ to T₃**, not synthesis.
+- {tp TRAP} Iodine contrast can **trigger** a storm, yet iodine is also a **treatment** (it blocks release).
+@in3 T₃ acts on a nuclear receptor to raise mitochondria, Na⁺/K⁺-ATPase, O₂ consumption and metabolic rate, increasing ventilation, cardiac output, renal function, food intake, lipolysis and temperature while lowering muscle mass. Thyrotoxicosis (Graves', Hashimoto, De Quervain, secreting tumours) tipped by a precipitant (infection, surgery, ACS, stroke, neck trauma, noncompliance, hormone ingestion, iodine contrast) becomes a storm: HR > 140, fever > 41 °C, GI and CNS signs, then high-output failure, AF and coma. Treat with ABCs, fluids, sedation, aggressive cooling and the precipitant, then β-blocker (effects), PTU or methimazole (synthesis), dexamethasone (T₄ → T₃) and iodine (release).
+@cards
+# Action
+- T₄ is deiodinated to {{T₃}} inside the cell.
+- T₃ binds a {{nuclear}} receptor.
+- Thyroid hormone increases the number of {{mitochondria}} and Na⁺/K⁺-ATPase.
+- Thyroid hormone increases ventilation and cardiac {{output}}.
+- Thyroid hormone {{decreases}} muscle mass.
+- Thyroid hormone {{raises}} body temperature.
+# Thyrotoxicosis
+- Thyrotoxicosis is a state of {{hyperdynamic}} metabolism.
+- The most notable cause of thyrotoxicosis is {{Graves'}} disease.
+- A subacute cause of thyrotoxicosis is {{De Quervain}} thyroiditis.
+- Iodine {{contrast}} can precipitate a thyroid storm.
+- Trauma, especially of the {{neck}}, can precipitate a storm.
+# Storm
+- In thyroid storm the heart rate often exceeds {{140}} bpm.
+- In thyroid storm the temperature can exceed {{41}} °C.
+- The critical presentation includes high-output cardiac {{failure}}.
+- Thyroid storm can cause atrial {{fibrillation}} with rapid ventricular response.
+# Treatment
+- Patients in thyroid storm need {{aggressive}} cooling.
+- The peripheral effects of thyroid hormone are blocked by a {{β-blocker}}.
+- Hormone synthesis is blocked by propylthiouracil or {{methimazole}}.
+- {{Dexamethasone}} prevents the peripheral conversion of T₄ to T₃.
+- Thyroid hormone release is inhibited by {{iodine}}.

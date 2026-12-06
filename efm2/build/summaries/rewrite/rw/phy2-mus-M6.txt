@@ -1,0 +1,158 @@
+@where The last chapter of the muscle course is the clinic. Each disease breaks one link you already know: the **junction** (MG, LEMS, from M3), the **motor neuron** (ALS), the fibre's **skeleton** (the dystrophies, with a full Duchenne case) and its **fuel** (the glycogen storage diseases, from M5).
+@story
+# The junction
+In **myasthenia gravis** the immune system suppresses the **post-synaptic nicotinic ACh receptors**; the classic treatment is to inhibit **acetylcholinesterase**, so ACh lasts longer. In **Lambert–Eaton** syndrome the immune attack hits the **presynaptic voltage-gated Ca²⁺ channels**, so fewer vesicles of ACh are released (s107). Many other diseases involve ion channels and receptors of the NMJ.
+# The motor neuron
+**ALS** is a degenerative disease of the **motor neurons**, with muscle atrophy as a result. About ==10 %== of cases are genetic; the rest are of unknown, possibly environmental, origin. Frequency is about **5 per 100,000**. Diagnosis can use metalloproteinase (**MMP14**) staining (s108).
+# The dystrophin rivet
+The **muscular dystrophies** are progressive myopathies: the cytoskeleton or the extracellular matrix degenerates and the muscle weakens. They are genetic (==>30 variants==). In **Duchenne**, an X-linked recessive disease, the gene for **dystrophin** is not expressed. In **Becker**, dystrophin is partially functional, so the disease is less severe (s112).
+# Why the muscle also lacks blood
+Dystrophin holds the **sarcoglycan** scaffold, and **nNOS** sits on it. Without dystrophin, nNOS falls off, no NO is made to relax the vessels, the local vasodilation reflex is reduced, and ischaemia adds more degeneration (s112).
+# The boy who climbs up his legs
+A boy of 3 falls often, has trouble getting up, walked late, and pushes himself upright with his arms. His hip and shoulder girdles are weak and his calves are big. A maternal uncle died at 19 with the same weakness (s109). Diagnosis: **Duchenne**. **CK-M** is very high and the **muscle biopsy with dystrophin immunostaining** confirms it. Walking is lost at ~10 years, life expectancy is ~25 years (s110–111).
+# Muscle without fuel
+In the myopathic **glycogen storage diseases**, muscle cannot use its glycogen. **McArdle** (type V) lacks **muscle glycogen phosphorylase**; **Tarui** (type VII) lacks **phosphofructokinase**. Both give fatigability and cramps with exercise and **no rise in lactate**. McArdle has a typical **"second wind"** (2025-26 s63–64). The liver type (von Gierke) and the generalised type (Pompe) complete the table (s113).
+@chain Duchenne in 5 steps
+- X-linked recessive gene (**Xp21**)
+- **no dystrophin** → fibre integrity lost
+- nNOS falls off → no NO → **ischaemia**
+- fibres replaced by **fat + fibrous tissue**
+- walking lost ~10 y, heart and breathing failure
+@picture Dystrophin is the rivet that bolts the inner skeleton (actin) to the outer wall (the sarcoglycan–dystroglycan complex and laminin). Without the rivet, every contraction tears the wall a little more, and the alarm cable that calls for blood (nNOS) is torn off with it.
+@cya
+- MG vs LEMS: which side of the synapse, which target, which treatment?
+- ALS: what degenerates, what fraction is genetic, how frequent?
+- Duchenne vs Becker: inheritance, locus, protein, why one is milder?
+- Why does a dystrophin-less muscle become ischaemic?
+- The Duchenne case: 3 signs on examination, key lab test, confirming test, prognosis?
+- McArdle vs Tarui: enzyme, symptoms, lactate, second wind?
+@prof
+- Case Q2: most likely diagnosis → **Duchenne** (early onset, proximal limb and pelvic muscles).
+- Case Q5: lab → **CK-M very high**, genetic test, biopsy with immunohistology confirms.
+- Case Q6: walking lost at ~10, life expectancy ~25, cardiomyopathy and respiratory failure.
+- “Second wind is characteristic of McArdle” (2025-26 slide 64).
+@goal contrast <b>MG and LEMS</b>, describe <b>ALS</b>, explain <b>Duchenne vs Becker</b> and the nNOS link, work through the <b>Duchenne case</b> (6 questions), and compare the <b>glycogen storage diseases</b>.
+@sec Diseases of the junction (slide 107)
+key: MG = post-synaptic nAChR blocked. LEMS = presynaptic Ca²⁺ channels blocked, so less ACh is released.
+cue: MG target? | MG treatment? | LEMS target? | What does LEMS reduce?
+tags: []
+| | Myasthenia gravis | Lambert–Eaton syndrome |
+| side | **post-synaptic** | **presynaptic** |
+| target | autoimmune suppression of **nicotinic ACh receptors** (ionophores) | autoimmune attack on **voltage-gated Ca²⁺ channels** |
+| result | ACh cannot open enough channels | **blocks exocytosis** of ACh vesicles |
+| treatment | **AChE inhibitors** (classic) | — |
+- [fc Other] many other diseases involve **ion channels and receptors** of the NMJ (s107)
+fig: S2.2
+box mn MNEMONIC:
+  > **M**G = **M**uscle side (post-synaptic). **L**EMS = **L**aunch side (the nerve terminal that launches ACh).
+@sec ALS (slide 108)
+key: Motor neurons degenerate, muscles waste; ~10 % genetic.
+cue: What degenerates? | Genetic share? | Frequency? | Diagnostic staining?
+tags: []
+- [sg Definition] **amyotrophic lateral sclerosis**: degenerative **motor neuron** diseases, with muscle **atrophy** as a result · various forms
+- [fc Cause] ==~10 %== genetic · the rest unknown, possibly **environmental**
+- [fc Frequency] ==~5 per 100,000== · famous patient: Stephen Hawking (photo on the slide)
+- [ts Diagnosis] metalloproteinase staining (**MMP14**): ALS vs control spinal cord
+@sec Muscular dystrophies and dystrophin (slides 112, 114)
+key: >30 genetic progressive myopathies. Duchenne: no dystrophin. Becker: dystrophin partly works.
+cue: Definition? | Duchenne vs Becker? | What does dystrophin link? | Why ischaemia? | Therapies?
+tags: []
+- [sg Definition] **progressive myopathy**: degeneration of the **cytoskeleton** and/or the **extracellular matrix** → muscle weakness · genetic (==>30== variants)
+| | Duchenne | Becker |
+| inheritance | **X-linked recessive** (Xp21) | X-linked (dystrophin gene) |
+| dystrophin | gene **not expressed** → none | **partially functional** |
+| severity | severe | **less severe** |
+| exons (s114) | of the ==79== exons, many are essential for a working dystrophin | some exons are not essential, or only marginally |
+- [fc The complex] **F-actin** → **dystrophin** → **sarcoglycans** + **dystroglycans** (α, β) in the membrane → **laminin-2** outside · **syntrophins**, **β-dystrobrevin** and **nNOS** sit on dystrophin (s112)
+flow: no dystrophin > nNOS dislodged from the sarcoglycan scaffold > no NO > vessels stay constricted > !ischaemia → more degeneration
+fig: S2.1
+- [tr Therapy] gene therapy **modestly successful** · **exon skipping** with antisense oligos (**morpholinos**) · **CRISPR** site-specific repair (s114)
+@sec The Duchenne case: what you see (slide 109)
+key: A 3-year-old boy who falls, rises with his arms, has weak girdles, big calves, and a maternal uncle who died at 19.
+cue: History? | Family history? | Gait? | How does he stand up? | Which muscles are weak?
+tags: [["nv", "Clinical case on the slides"]]
+| | Findings |
+| history | **falls** often, hard to get up from sitting or lying · **delayed motor skills**, first walked at ==18 months== |
+| family | maternal **uncle** died at ==19== with similar weakness → think **X-linked** |
+| gait | **waddling** |
+| standing up | **uses his arms to push himself** into the upright position (figure 1) |
+| weakness | extremities, especially **hip and shoulder girdle** muscles |
+| calves | **hypertrophy** of the calf muscles |
+box clin NAMES TO KNOW:
+  > Standing up by "climbing" the hands up the legs is called the **Gowers' sign**, and the big calves are a **pseudohypertrophy** (fat and fibrous tissue). The slides describe both signs without these names. {bs BEYOND THE SLIDES}
+@sec The Duchenne case: the 6 questions (slides 110–111)
+key: Diagnosis DMD · Xp21 dystrophin · myopathic, fat + fibrosis · CK-M ↑↑ · biopsy confirms · walking lost ~10, life ~25.
+cue: Differential? | Why Duchenne? | Genetics? | Histology? | Tests? | Prognosis?
+tags: [["nv", "Clinical case on the slides"]]
+| Question | Answer on the slides |
+| 1 · differential | all dystrophies and degenerative diseases: Duchenne, Becker, myasthenia gravis, Lambert–Eaton, ALS |
+| 2 · most likely | **Duchenne**: maternally inherited (X-linked), **early onset**, **proximal** limb and pelvic muscles |
+| 3 · genetics | **X-linked recessive**, **Xp21**, dystrophin → loss of fibre integrity · less severe in **Becker** |
+| 4 · histology | separates **myopathic** from neuropathic · fibres replaced by **fat and fibrous tissue** · **immunohistochemistry for dystrophin** |
+| 5 · tests | **CK-M** (muscle creatine kinase) **very high** · genetic test for dystrophin · **muscle biopsy + immunohistology confirms** |
+| 6 · prognosis | walking lost at ==~10 years== · life expectancy ==~25 years== · complications: neurodegeneration (CNS too), **cardiomyopathy**, **respiratory failure** |
+@sec Glycogen storage diseases of muscle (slide 113; 2025-26 slides 63–66)
+key: McArdle (V) = no muscle phosphorylase. Tarui (VII) = no PFK. Both: cramps, no lactate rise, AR.
+cue: Enzymes? | Symptoms? | Lactate? | Second wind? | Why "storage"?
+tags: []
+- [fc Pathway] glycogen → **glucose-1-P (92 %)** by glycogen phosphorylase, + free **glucose (8 %)** by the debranching enzyme → glucose-6-P → (PFK) → oxidation (2025-26 s63)
+| | McArdle (type V) | Tarui (type VII) |
+| enzyme missing | muscle **glycogen phosphorylase** | muscle **phosphofructokinase** |
+| why | cannot reach the glycogen stores | glucose-6-P builds up and blocks phosphorylase |
+| symptoms | **cramps a few minutes after exercise starts**, fatigue, myalgia, **myoglobinuria** (==~50 %== of cases) | fatigability and cramps with strenuous exercise |
+| lactate | **no rise** in venous lactate (less glycolysis) | no rise |
+| special | **"second wind"**: after a short rest, blood glucose and fatty acids + oxidative metabolism take over | — |
+| biopsy (s113) | glycogen under the sarcolemma (**subsarcolemmal**) | — |
+| treatment | sucrose before exercise, gentle aerobic exercise | avoid strenuous exercise |
+- [fc Genetics] inherited as **autosomal recessive** traits
+- [sg Why "storage"] glycogen structure is normal but it **accumulates** because it cannot be broken down
+@sec Other glycogen storage diseases (slide 113)
+key: von Gierke = glucose-6-phosphatase (liver, kidney). Pompe = lysosomal acid maltase (heart, death before 2 years).
+cue: von Gierke enzyme? | Its 4 lab signs? | Pompe enzyme? | Pompe heart?
+tags: []
+| Type | Enzyme missing | Features |
+| hepatic: **von Gierke** (hepatorenal) | **glucose-6-phosphatase** | big liver, spleen and kidneys (glycogen in liver cells and cortical tubules) · untreated: **hypoglycaemia**, hyperlipidaemia, hyperuricaemia, bleeding · treated: survival, then **hepatic adenomas** |
+| generalised: **Pompe** (type II) | lysosomal glucosidase (**acid maltase**) | big heart and liver, "lacy" cytoplasm · **massive cardiomegaly**, hypotonia, cardiorespiratory failure ==before 2 years== |
+- [fc Myopathic] the third row of slide 113 is **McArdle** (type V): see the section above
+@memo
+- MG = **post**-synaptic nAChR (treat with AChE inhibitors). LEMS = **pre**-synaptic Ca²⁺ channels. ✗NOT LEMS = anti-nAChR.
+- ALS: motor neurons; **~10 %** genetic; ~5/100,000.
+- Duchenne: **X-linked recessive, Xp21, no dystrophin**. Becker: dystrophin **partly works**.
+- Duchenne case: falls, rises with arms, girdle weakness, big calves; **CK-M ↑↑**; **biopsy + dystrophin stain confirms**; walk lost ~10, life ~25.
+- No dystrophin → nNOS lost → no NO → ischaemia.
+- McArdle = **phosphorylase** (V), second wind. Tarui = **PFK** (VII). Pompe = **acid maltase** (II). von Gierke = **G6Pase**.
+@trap
+- {tp TRAP} The big calves in Duchenne are not strong muscle: the fibres are replaced by fat and fibrous tissue.
+- {tp TRAP} McArdle is type **V** (phosphorylase); Pompe is type **II** (acid maltase, heart). Do not swap the numbers.
+- {tp TRAP} In McArdle, lactate does **not** rise with exercise: glycolysis from glycogen is blocked.
+- {tp TRAP} Biopsy with dystrophin immunostaining **confirms** Duchenne; CK-M only points to it.
+@in3 Diseases of muscle break a link of the chain: myasthenia gravis blocks post-synaptic nAChR (treated with AChE inhibitors), Lambert–Eaton blocks presynaptic Ca²⁺ channels, and ALS kills the motor neurons (~10 % genetic). Duchenne dystrophy is X-linked recessive (Xp21) with no dystrophin, so fibres break, nNOS is lost and ischaemia follows; the case is a boy of 3 who falls, rises with his arms and has big calves, with very high CK-M, a confirming biopsy, loss of walking at ~10 and death at ~25, while Becker is milder. In muscle glycogen storage diseases, McArdle (phosphorylase, type V, second wind) and Tarui (PFK, type VII) give cramps without a lactate rise; von Gierke (G6Pase) hits the liver and Pompe (acid maltase) the heart.
+@cards
+# Junction and neuron
+- Myasthenia gravis targets the {{post-synaptic}} nicotinic ACh receptors.
+- The classic treatment of myasthenia gravis is an {{acetylcholinesterase}} inhibitor.
+- Lambert–Eaton targets presynaptic voltage-gated {{Ca²⁺}} channels.
+- About {{10}} % of ALS cases are genetic.
+- ALS frequency is about {{5}} per 100,000.
+# Dystrophies
+- Duchenne is inherited as {{X-linked recessive}}.
+- The Duchenne locus is {{Xp21}}.
+- In Becker dystrophy, dystrophin is {{partially functional}}.
+- The dystrophin gene has {{79}} exons.
+- Without dystrophin, {{nNOS}} falls off the sarcoglycan scaffold.
+- Lack of NO in dystrophy leads to {{ischaemia}}.
+- Exon skipping uses antisense oligos called {{morpholinos}}.
+# The Duchenne case
+- The boy first walked at {{18}} months.
+- His maternal uncle died at age {{19}}.
+- He stands up by pushing himself up with his {{arms}}.
+- The key lab value is a very high {{CK-M}}.
+- The diagnosis is confirmed by muscle biopsy with {{dystrophin}} immunostaining.
+- Walking is lost at about {{10}} years; life expectancy is about {{25}} years.
+# Glycogen storage
+- McArdle disease (type V) lacks muscle glycogen {{phosphorylase}}.
+- Tarui disease (type VII) lacks {{phosphofructokinase}}.
+- The "second wind" is characteristic of {{McArdle}} disease.
+- Myoglobinuria occurs in about {{50}} % of McArdle cases.
+- Pompe disease lacks lysosomal {{acid maltase}}.
+- von Gierke disease lacks {{glucose-6-phosphatase}}.

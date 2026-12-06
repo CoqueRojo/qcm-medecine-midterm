@@ -1,0 +1,123 @@
+@where E1 showed the tube and its helpers. This chapter opens the liver, the chemical factory, then gives the tools to test the gut: liver blood tests, pancreatic enzymes, endoscopy and imaging. E3 then shows what happens when the liver fails.
+@story
+# A factory with ten jobs
+The liver makes **glucose and glycogen**, **cholesterol and proteins**, **acute phase reactants** and **clotting factors**. It metabolises fats, proteins, carbohydrates and **drugs** ([[cytochrome P450]]), clears bacteria and toxins from the blood, makes **bile**, processes haemoglobin and stores **iron**, and keeps a reserve of **blood** that it releases during blood loss (s14).
+# Ammonia becomes urea
+Protein breakdown (**deamination**) produces ==ammonia==, which is toxic. The liver converts it to ==urea==, which the kidneys excrete (s15). When the liver fails, ammonia rises: that is E3.
+# Three groups of liver tests
+The hepatic panel (total protein, bilirubin, albumin, ALT, AST, AST/ALT ratio, ALP) sorts into **three groups**: **damage** (ALT, AST, AST/ALT ratio, GLDH), **biliary disease** (GGT, ALP, bilirubin) and **synthesis** (albumin, cholinesterase, prothrombin time) (s16).
+# Damage is not function
+Damaged hepatocytes release their enzymes, and the level reflects the **severity of damage**. But ==the true tests of liver function are PT and albumin==: albumin is made exclusively in the liver, clotting factors largely so. The other tests do not correlate with the liver's synthetic activity (s17).
+# Amylase vs lipase
+In acute pancreatitis, **amylase** rises within 2–12 h, peaks around 24 h and is back to normal in 3–5 days; it is **not specific** and may be **normal** in hypertriglyceridaemia-induced pancreatitis. **Lipase** rises within 4–8 h, peaks around 24 h, stays high 8–14 days, and has ==higher sensitivity and specificity== (s18).
+# Look inside
+Endoscopy shows the mucosa, takes biopsies and confirms disease: **upper** (EGD) for dyspepsia, GERD with alarm signs, dysphagia, upper bleeding, anaemia, vomiting, ulcers or tumours; **lower** (colonoscopy) for lower bleeding, changed bowel habits, unexplained pain, IBD, abnormal imaging. **Ultrasound**, **CT**, **MRCP** and **echo-endoscopy** each answer their own question (s19–s22).
+@chain Why a sick liver bleeds
+- hepatocytes fail
+- **clotting factors** not made
+- **PT prolonged**
+- bleeding tendency
+- PT = a true test of **synthesis**, unlike ALT
+@picture Liver enzymes in the blood are **broken glass** on the factory floor: they prove something broke, not that the factory still works. **PT and albumin** are the factory's output.
+@cya
+- Give 6 jobs of the liver. What happens to ammonia?
+- Sort the liver tests into three groups. Which are the true tests of function, and why?
+- Amylase or lipase: which rises first, which lasts longer, which is more specific? When can amylase be normal?
+- Give 4 indications for an upper endoscopy and 3 for a colonoscopy.
+- Which imaging for gallstones, mesenteric ischaemia, a stone in the common bile duct, pancreatic cancer?
+@goal list the liver's jobs, sort liver tests into 3 groups with PT and albumin as true function, compare amylase and lipase, and give the indications for endoscopy and each imaging test.
+@sec The liver's jobs
+key: The liver makes, transforms, cleans and stores, and it turns toxic ammonia into urea.
+cue: Name the jobs of the liver. | Where does ammonia come from, and where does it go?
+tags: []
+| Function (slide 14) | What it does |
+| **glucose and glycogen** | makes, stores and releases glucose: regulates blood glucose |
+| **cholesterol and proteins** | support; biosynthesis of hormones and vitamins |
+| **fat, protein and carbohydrate metabolism** | energy for homeostasis |
+| **drug metabolism** | **cytochrome P450** deactivates or bioactivates drugs |
+| **detoxification** | clears bacteria and toxins from the blood |
+| **bile** | breaks down fats, vitamins and minerals |
+| **acute phase reactants** | stimulate the immune response |
+| **haemoglobin and iron** | processes Hb; stores or releases iron as needed |
+| **clotting factors and plasma proteins** | regulate haemostasis |
+| **blood reservoir** | releases blood in hypovolaemia or acute blood loss |
+flow: Proteins > deamination > !Ammonia (toxic) > liver > Urea > kidneys > Urine
+@sec Liver blood tests
+key: Enzymes show damage, GGT and ALP show bile flow, but only PT and albumin show the liver still works.
+cue: The 3 groups and their markers? | What does the enzyme level reflect? | Why are PT and albumin the true tests?
+tags: []
+| Group (slide 16) | Markers | Meaning |
+| **liver damage** | ALT, AST, AST/ALT ratio, GLDH | hepatocytes release their enzymes; the level reflects the **severity of damage** |
+| **biliary disease** | GGT, ALP, bilirubin | disease of bile flow |
+| **hepatic synthesis** | **albumin**, cholinesterase, **prothrombin time** | is the factory still working? |
+box trap ⚠ TRAP:
+  > High enzymes ≠ poor function. **The true tests of liver function are PT and albumin** (s17): albumin is made **exclusively** in the liver, clotting factors **largely** so. The others do not correlate with synthetic activity.
+@sec Pancreatic enzymes in acute pancreatitis
+key: Amylase rises fast and falls fast; lipase lasts longer and is more specific.
+cue: Rise, peak and return of each? | Limits of amylase? | Advantages of lipase?
+tags: []
+fig: S3.1
+| (slide 18) | Amylase | Lipase |
+| **rise** | within **2–12 h** after the pain starts | within **4–8 h** |
+| **peak** | around 24 h | around 24 h |
+| **back to normal** | **3–5 days** (short half-life) | **8–14 days** |
+| **specific?** | **no**: salivary disease, renal failure, gynaecological disease, intestinal ischaemia | **higher sensitivity and specificity**; less affected by non-pancreatic conditions |
+| **watch out** | may be **normal** in hypertriglyceridaemia-induced pancreatitis | — |
+box mn MNEMONIC:
+  > **"Lipase Lingers"**: lipase stays high for 8–14 days, amylase is gone in 3–5.
+@sec Endoscopy and imaging
+key: Endoscopy sees the mucosa and takes biopsies; each imaging test has its own target.
+cue: Indications for upper endoscopy? | For colonoscopy? | Which imaging for which question?
+tags: []
+| Upper endoscopy, EGD (slide 19) | Lower endoscopy, colonoscopy (slide 20) |
+| unexplained dyspepsia or epigastric pain | lower GI bleeding (haematochezia, melaena of colonic origin) |
+| GERD with alarm signs (dysphagia, bleeding, weight loss) | change in bowel habits, chronic diarrhoea, constipation with alarm features |
+| dysphagia, odynophagia | unexplained abdominal pain |
+| upper GI bleeding (haematemesis, melaena) | suspected inflammatory bowel disease |
+| anaemia (iron deficiency, occult bleeding); persistent vomiting | radiological abnormality (mass, stricture, polyp, colitis) |
+| suspected ulcer, tumour, coeliac disease, Barrett's oesophagus | — |
+---
+| Imaging (slide 22) | Main use |
+| **ultrasound** | liver: local or diffuse lesions · gallbladder and biliary tree: suspected **gallstones** |
+| **abdominal CT** | bowel obstruction, **mesenteric ischaemia**, abdominal trauma |
+| **MRCP** (biliary MRI) | suspected **choledocholithiasis** (stone in the common bile duct) |
+| **echo-endoscopy** | diagnosis and staging of **pancreatic cancer**; biliary strictures and stones |
+- [fc Pictures] slide 21 shows oesophageal varices (red wale marks, white nipple sign, active spurting bleed in cirrhosis), gastric adenocarcinoma, duodenal ulcer, a bleeding diverticulum and infectious colitis
+@memo
+- Liver tests: **damage** (ALT, AST, GLDH) · **biliary** (GGT, ALP, bilirubin) · **synthesis** (albumin, PT, cholinesterase).
+- True tests of function: **PT and albumin**. ✗NOT ALT or AST.
+- Ammonia → **urea** in the liver → kidneys.
+- Amylase: rises 2–12 h, normal in **3–5 d**, not specific. Lipase: rises 4–8 h, normal in **8–14 d**, more specific.
+- Amylase can be **normal** in hypertriglyceridaemia-induced pancreatitis.
+- Stone in the common bile duct → **MRCP**; pancreatic cancer staging → **echo-endoscopy**.
+@trap
+- {tp TRAP} The enzyme level reflects the severity of **damage**, not how well the liver still works.
+- {tp TRAP} Amylase rises **first** but lipase is the better test.
+@in3 The liver makes glucose, proteins, clotting factors, acute phase reactants and bile, metabolises drugs (P450), detoxifies, stores iron and blood, and turns ammonia from deamination into urea. Liver tests sort into damage (ALT, AST, GLDH: level = severity), biliary disease (GGT, ALP, bilirubin) and synthesis (albumin, PT, cholinesterase), and only PT and albumin truly measure function. In acute pancreatitis amylase rises in 2–12 h and is gone in 3–5 days (not specific, may be normal with high triglycerides), while lipase rises in 4–8 h, lasts 8–14 days and is more specific; endoscopy sees and biopsies the mucosa, and ultrasound, CT, MRCP and echo-endoscopy each answer their own question.
+@cards
+# Liver
+- Drugs are metabolised in the liver by cytochrome {{P450}} enzymes.
+- Protein breakdown by {{deamination}} produces ammonia.
+- The liver converts ammonia into {{urea}}.
+- Urea is excreted by the {{kidneys}}.
+- The liver releases its blood reserve in {{hypovolaemia}} or acute blood loss.
+- The liver processes haemoglobin and stores {{iron}}.
+# Tests
+- ALT, AST and GLDH are markers of liver {{damage}}.
+- GGT, ALP and bilirubin are markers of {{biliary}} disease.
+- The true tests of liver function are PT and {{albumin}}.
+- Albumin is synthesised {{exclusively}} in the liver.
+- The enzyme level reflects the {{severity}} of liver damage.
+# Pancreas
+- Amylase rises within {{2–12}} hours after the onset of pain.
+- Amylase returns to normal within {{3–5}} days.
+- Lipase rises within {{4–8}} hours.
+- Lipase returns to normal within {{8–14}} days.
+- {{Lipase}} has a higher sensitivity and specificity for pancreatitis.
+- Amylase may be normal in {{hypertriglyceridaemia}}-induced pancreatitis.
+# Looking inside
+- Upper GI endoscopy is also called {{EGD}}.
+- GERD with dysphagia, bleeding or weight loss is an indication for an upper {{endoscopy}}.
+- Mesenteric ischaemia is best seen on an abdominal {{CT}} scan.
+- A suspected stone in the common bile duct is imaged by {{MRCP}}.
+- Pancreatic cancer is staged by {{echo-endoscopy}}.

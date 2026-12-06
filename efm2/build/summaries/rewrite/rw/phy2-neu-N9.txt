@@ -1,0 +1,188 @@
+@where A stressor switches on **two systems at once**: a fast nervous one (sympathetic nerves + adrenal medulla → adrenaline, in seconds) and a slow hormonal one (HPA axis → cortisol, over minutes to hours). Acute stress protects; chronic stress damages every organ system (s5, s13). This lecture is short and clear: the slides and the class quiz say the same thing.
+@story
+# The words
+The [[stressor]] is the challenge to homeostasis; [[stress]] is the body's response to it. [[Eustress]] motivates, [[distress]] harms. [[Hardiness]] = cope and stay healthy; [[resilience]] = bounce back (s3).
+# Selye's three stages
+Selye (1936): any prolonged demand runs through **alarm** (fight-or-flight) → **resistance** (adapt while the stressor lasts) → **exhaustion** (resources run out: !!this is where disease appears!!) (s4).
+# Fast: the accelerator
+Sympathetic nerves fire and the **adrenal medulla** releases adrenaline and noradrenaline: heart rate, output and BP ↑, glucose ↑, alertness ↑, clotting ↑, while digestion and !!GI blood flow ↓!! (s5–6).
+# Slow: keeping the engine running
+Hypothalamus → **CRH** → anterior pituitary → **ACTH** → adrenal **cortex** → **cortisol**. Cortisol keeps glucose **up**, inflammation **down**, and "permits" catecholamines and glucagon to act (s8–9).
+# The off switch
+Cortisol feeds back to switch off CRH and ACTH, and acts on the **hippocampus**, which tells the hypothalamus (PVN) to stop. If the brakes fail, stress becomes chronic: more than about a month, and every system suffers (s10–12).
+@chain Threat to outcome
+- **stressor**
+- fast: sympathetic nerves + adrenal medulla → **adrenaline** (seconds)
+- slow: **CRH → ACTH → cortisol** (minutes–hours)
+- brakes: cortisol feedback + **hippocampus → PVN**
+- acute = **protective** · chronic = **damaging**
+@picture A car facing a long hill. Adrenaline is the **accelerator**: an instant push. Cortisol is what **keeps the engine running** for the whole climb (the slide's own images, s5). Keep your foot on the pedal for months and the engine wears out: that is chronic stress.
+@cya
+- Stressor vs stress? Eustress vs distress? Hardiness vs resilience?
+- Selye's 3 stages, in order. In which one does disease appear?
+- Fast vs slow system: structures, chemical, speed?
+- 5 fight-or-flight changes. What goes DOWN?
+- The 3 adrenal cortex zones and their products. What does the medulla release?
+- HPA axis: gland → hormone, 3 steps in order.
+- 4 targets of cortisol. What does "permissive" mean?
+- Acute vs chronic stress: duration and outcome. Name one harm per organ system.
+- The 2 brakes of the stress response.
+@prof
+- Class quiz Q1: the system enhanced in acute stress → **sympathetic** nervous system (s14).
+- Class quiz Q2: hypothalamus, anterior pituitary, adrenal cortex → **CRH, ACTH, cortisol** (s15).
+- Class quiz Q3: DECREASED in acute stress → **blood flow to the GI tract**; epinephrine, cortisol, liver glucose release and cardiac output all rise (s16).
+- Objectives (s2): define the key terms; explain the fast (SN + SAM) and slow (HPA) responses; list cortisol's effects; describe how chronic stress damages organs.
+@goal define the <b>stress vocabulary</b>, give <b>Selye's 3 stages</b>, compare the <b>fast (SN + SAM)</b> and <b>slow (HPA)</b> responses, list the <b>fight-or-flight</b> changes, the <b>adrenal zones</b>, <b>cortisol's effects</b>, <b>acute vs chronic</b> stress and the <b>two brakes</b>.
+@sec The vocabulary of stress (slide 3)
+key: Stressor = the challenge. Stress = the response. Eustress motivates, distress harms.
+cue: Stressor vs stress? | Eustress vs distress? | Hardiness vs resilience?
+tags: []
+| Term | Meaning |
+| [[stressor]] | a challenge that threatens the body's balance (**homeostasis**) |
+| [[stress]] | the body's **response**, physical or psychological, to that stressor |
+| [[eustress]] | "good" stress that **motivates** |
+| [[distress]] | "bad" stress that **harms** |
+| [[hardiness]] | ability to **cope** with stress and **stay healthy** |
+| [[resilience]] | ability to **bounce back** after a stressor |
+box mn MNEMONIC:
+  > The stresso**R** is the **R**eason; the stres**S** is the **S**elf's answer.
+@sec Selye's General Adaptation Syndrome (slide 4)
+key: Selye (1936), any prolonged demand: alarm → resistance → exhaustion (disease).
+cue: Who, when? | 3 stages in order? | Where does disease appear?
+tags: []
+| Stage | What happens |
+| 1 · **alarm** | the initial **fight-or-flight** reaction: the body mobilises to meet the threat |
+| 2 · **resistance** | the body **adapts and copes** while the stressor continues; defences stay raised |
+| 3 · **exhaustion** | stress lasts too long, **resources run out** → !!disease appears here!! |
+box mn MNEMONIC:
+  > "**A**ll **R**oads **E**nd" in disease: **A**larm → **R**esistance → **E**xhaustion.
+@sec Two response systems: fast and slow (slide 5)
+key: FAST: SN + SAM → adrenaline (seconds). SLOW: HPA → cortisol (minutes–hours).
+cue: Fast system, its chemical, its speed? | Slow system, its chemical, its speed? | The two analogies?
+tags: []
+| | ① FAST | ② SLOW |
+| speed | **seconds** | **minutes to hours** |
+| system | sympathetic nerves + adrenal medulla (**SN + SAM**, sympatho-adrenomedullary) | **HPA axis**: hypothalamus → pituitary → adrenal cortex |
+| chemical | **adrenaline** (epinephrine) + noradrenaline | **cortisol** |
+| job | the **fight-or-flight** response | **sustains** the response, mobilises energy |
+| think | the **accelerator pedal** | **keeping the engine running** |
+@sec Fight-or-flight: what changes (slide 6)
+key: Heart, BP, alertness, glucose, clotting UP. Digestion and GI blood flow DOWN.
+cue: Heart and vessels? | Brain? | Metabolism? | Clotting? | What is shut down?
+tags: [["cq", "◎ QUIZ Q1, Q3"]]
+| System | Change with adrenaline |
+| heart + vessels | ↑ heart rate and force, ↑ **cardiac output**, ↑ **BP**; blood **redirected to muscles** |
+| brain | ↑ alertness and mental activity |
+| metabolism | ↑ metabolic rate, ↑ blood **glucose** (liver and muscle glycolysis) |
+| clotting | ↑ **coagulation**: limits bleeding if injured |
+| "rest" functions | __shut down for now: digestion suppressed, ↓ blood flow to the GI tract__ |
+- [cs Quiz logic] the **sympathetic** system is enhanced, the parasympathetic is not · everything that helps you run or fight goes **up**; digestion can wait, so **GI blood flow** goes **down**
+@sec The adrenal gland: two glands in one (slide 7)
+key: Cortex (outer) = steroid hormones: glomerulosa, fasciculata, reticularis. Medulla (inner) = catecholamines.
+cue: 3 zones from outside in + products? | What controls each? | Medulla releases? | Why "modified ganglion"?
+tags: []
+| Part | Secretes | Driven by (slide figure) |
+| [[zona glomerulosa]] (outer) | mineralocorticoids: **aldosterone** | renin–angiotensin |
+| [[zona fasciculata]] | glucocorticoids: **cortisol** + androgens | **ACTH** |
+| [[zona reticularis]] (inner cortex) | **androgens** (DHEAS) + glucocorticoids | ACTH |
+| **medulla** (inner) | **epinephrine, norepinephrine, dopamine** = the fast SAM response | preganglionic **sympathetic** fibres |
+- [sg Medulla] think of it as a **modified sympathetic ganglion**: nerves trigger it directly, which is why it is fast
+box mn MNEMONIC:
+  > Cortex from outside in: **G-F-R** = **S**alt, **S**ugar, **S**ex (aldosterone, cortisol, androgens). "The deeper you go, the sweeter it gets." {bs BEYOND THE SLIDES}
+@sec The HPA axis: a hormone relay (slide 8)
+key: Hypothalamus → CRH → anterior pituitary → ACTH → adrenal cortex → cortisol. Cortisol switches CRH and ACTH off.
+cue: 3 glands, 3 hormones in order? | 4 inputs that drive CRH? | How is it self-limiting?
+tags: [["cq", "◎ QUIZ Q2"]]
+flow: hypothalamus > !CRH > anterior pituitary > !ACTH > adrenal cortex > !CORTISOL
+| Step | Gland | Releases |
+| 1 | **hypothalamus** | __[[CRH]]__, corticotropin-releasing hormone |
+| 2 | **anterior pituitary** | __[[ACTH]]__, adrenocorticotropic hormone |
+| 3 | **adrenal cortex** | __**CORTISOL**__, the main stress hormone |
+- [sg Inputs to CRH] trauma via **nociceptive** (pain) pathways · **emotion** via the limbic system · afferents from the NTS · drive for the **circadian rhythm**
+- [ts Negative feedback] cortisol loops back to switch **off** CRH and ACTH → the response is **self-limiting**
+box mn MNEMONIC:
+  > Alphabetical order works: **C**RH → **A**CTH → **C**ortisol = "**C**ome **A**nd **C**alm down". Hypothalamus first, cortisol last.
+@sec What cortisol does (slide 9)
+key: Keep fuel available: glucose UP. Damp inflammation: immunity DOWN. Permissive for catecholamines and glucagon.
+cue: 4 targets and the effect on each? | What does "permissive" mean? | The memory line?
+tags: []
+| Target | Effect |
+| **metabolism** | raises blood **glucose**: **anti-insulin**, and "permits" glucagon and adrenaline to work · **mobilises energy** |
+| **blood vessels** | "permits" catecholamines to act on vessels → helps **maintain BP** |
+| **immune system** | **anti-inflammatory** (the basis of steroid drugs) · with chronic stress it **dysregulates** immunity |
+| **kidney** | influences renal **water excretion** and fluid balance |
+- [ts Permissive] cortisol does not raise BP or glucose much alone: it lets **other hormones** (catecholamines, glucagon) work fully
+- [fc Memory] cortisol keeps **glucose UP** and **inflammation DOWN**: great for short bursts, harmful if sustained
+@sec Acute vs chronic stress (slides 10–11)
+key: Acute = hours to weeks, adaptive, resolves. Chronic = > ~1 month, systems stay on, damages organs.
+cue: Duration of each? | What do the systems do? | Outcome? | One harm per organ system?
+tags: []
+| | Acute | Chronic |
+| duration | short: **hours to a few weeks** | long-lasting or repeated: ==> ~1 month== |
+| systems | fight-or-flight: SN / SAM / HPA **up**, "rest" systems **down** | stress systems **stay switched on** |
+| nature | **adaptive, protective** | **maladaptive, damaging** |
+| outcome | **resolves** when the stressor is removed | drives **disease across many organ systems** |
+---
+| Organ system | Harm from chronic stress (s11) |
+| brain / mind | anxiety, depression, poor memory, headache, ↑ **stroke** risk |
+| cardiovascular | **hypertension**, coronary artery disease, heart attack |
+| metabolic | high glucose, weight gain, **type 2 diabetes** risk |
+| immune | weakened defence, more **infections**, poor healing |
+| GI tract | **IBS**, ulcers, altered gut microbiome |
+| reproductive / other | ↓ fertility, menstrual changes, skin and musculoskeletal problems |
+@sec Ending the stress response (slide 12)
+key: Two brakes: cortisol negative feedback on CRH and ACTH + the hippocampus → PVN. Resilience can change.
+cue: Brake 1? | Brake 2, and what if it is damaged? | Is resilience fixed?
+tags: []
+- [ts ① Negative feedback] cortisol loops back to the **hypothalamus and pituitary** → CRH and ACTH switch off → **self-limiting**
+- [ts ② Hippocampus brake] cortisol acts on the **hippocampus**, which signals the hypothalamus ([[PVN]], paraventricular nucleus) to shut the HPA axis down · **damage to this circuit** → the response **runs on too long**
+- [sg Resilience] the capacity to adapt well to adversity, shaped by stress-response **biology, genes and environment** · a **continuum** that can change across life, **not a fixed trait**
+- [fc Summary] (s13) threat → two systems → response → **recovery or harm**
+@memo
+- Acute stress: the **sympathetic** system is enhanced.
+- Acute stress DECREASES **GI blood flow**. ✗NOT cardiac output, glucose, cortisol or adrenaline: all go up.
+- HPA order: **CRH → ACTH → cortisol**.
+- Fast = SN + SAM, **seconds**, adrenaline. Slow = HPA, **minutes–hours**, cortisol.
+- Selye: alarm → resistance → **exhaustion** (disease).
+- Fasciculata → **cortisol**; glomerulosa → aldosterone; medulla → **catecholamines**.
+- Brakes: cortisol **feedback** + **hippocampus → PVN**.
+@trap
+- {tp TRAP} The adrenal cortex makes cortisol; the adrenal medulla makes adrenaline. Do not swap them.
+- {tp TRAP} Disease appears in the exhaustion stage, not in alarm.
+- {tp TRAP} ACTH comes from the anterior pituitary, after CRH; the order is never ACTH → CRH.
+- {tp TRAP} The parasympathetic system is not enhanced in acute stress; the sympathetic system is.
+- {tp TRAP} Chronic means more than about a month; a stress lasting a few weeks still counts as acute.
+@in3 A stressor (a challenge to homeostasis) triggers stress (the response), which Selye described as alarm, resistance and exhaustion, the stage where disease appears. Two systems answer: in seconds, sympathetic nerves and the adrenal medulla release adrenaline, raising heart rate, BP, glucose, alertness and clotting while GI blood flow falls; over minutes to hours, the HPA axis (CRH → ACTH → cortisol) keeps glucose up, damps inflammation and lets catecholamines and glucagon work. Cortisol feedback and the hippocampus–PVN brake switch the system off; when they fail, chronic stress (over a month) damages brain, heart, metabolism, immunity, gut and reproduction.
+@cards
+# Words and stages
+- A challenge that threatens homeostasis is a {{stressor}}.
+- "Good" stress that motivates is {{eustress}}.
+- The ability to bounce back after a stressor is {{resilience}}.
+- Selye described the General Adaptation Syndrome in {{1936}}.
+- Selye's stages: alarm → {{resistance}} → exhaustion.
+- Disease appears in the {{exhaustion}} stage.
+# Fast response
+- The fast system is the sympathetic nerves + adrenal {{medulla}}.
+- The fast system acts within {{seconds}}.
+- The fast system releases {{adrenaline}} (epinephrine) and noradrenaline.
+- In acute stress, the {{sympathetic}} nervous system is enhanced.
+- In acute stress, blood flow to the {{GI tract}} decreases.
+- Adrenaline raises blood glucose by liver and muscle {{glycolysis}}.
+# Adrenal gland
+- The zona glomerulosa secretes {{aldosterone}}.
+- The zona fasciculata secretes {{cortisol}}.
+- The adrenal medulla is like a modified sympathetic {{ganglion}}.
+# HPA axis
+- The hypothalamus releases {{CRH}}.
+- The anterior pituitary releases {{ACTH}}.
+- The adrenal cortex releases {{cortisol}}, the main stress hormone.
+- The HPA response takes {{minutes to hours}}.
+# Cortisol
+- Cortisol raises blood {{glucose}}.
+- Cortisol is {{anti-inflammatory}}, the basis of steroid drugs.
+- Cortisol "permits" {{catecholamines}} to act on vessels and maintain BP.
+# Chronic stress and brakes
+- Chronic stress lasts more than about {{1 month}}.
+- Cortisol switches off CRH and ACTH by negative {{feedback}}.
+- The {{hippocampus}} signals the PVN to shut the HPA axis down.
+- Resilience is a {{continuum}}, not a fixed trait.

@@ -1,0 +1,104 @@
+@where R4a: the nephron protects its own GFR. But when the whole body loses blood or salt, the kidney must also defend the **blood pressure**. That is the job of the [[renin–angiotensin–aldosterone system]] (RAAS), started by the granular cells we just met, and of its brake, **ANP**. Four exam questions in every paper: "which substances raise / lower BP or plasma volume?".
+@story
+# The granular cells hold the renin
+The granular (juxtaglomerular) cells are modified smooth-muscle cells around the afferent arteriole, close to the macula densa (s18). They have ==secretory granules containing renin== and they are ==mechanoreceptors==: they sense the blood pressure in the afferent arteriole.
+# The cascade in four steps
+(1) After a ==drop in blood pressure==, baroreceptors in the carotid and aorta stimulate the **sympathetic** nervous system. (2) Sympathetic fibres make the granular cells release **renin**. (3) Renin converts **angiotensinogen**, a blood protein made by the liver (453 amino acids), into **angiotensin I** (10 amino acids). (4) In the **lungs and kidneys**, ==angiotensin-converting enzyme (ACE)== converts angiotensin I into **angiotensin II** (8 amino acids) (s20).
+# Angiotensin II does everything at once
+Angiotensin II is ==the active hormone that raises BP== (s25). It is a potent **vasoconstrictor** throughout the body. It ==constricts the efferent arteriole==, keeping GFR up despite low BP. It lowers the pressure in the peritubular capillaries, enhancing NaCl and water reabsorption. It stimulates the adrenal cortex to secrete **aldosterone**, which promotes Na⁺ and water reabsorption in the DCT and collecting duct. It stimulates Na⁺ and water reabsorption in the **PCT**. It makes the posterior pituitary secrete **ADH** (water reabsorption by the collecting duct). And it stimulates **thirst**. Net result: higher blood pressure and higher blood volume.
+# What switches renin on and off
+Low blood volume increases renin, angiotensin II and aldosterone: it stimulates the renal baroreceptors, and granular cells release renin (s26). High blood volume does the opposite, and the extra Na⁺ reaching the distal tubule acts through the macula densa to **inhibit renin** (s27). A high **K⁺** raises aldosterone **only**, by direct stimulation of the adrenal cortex, without changing renin or angiotensin II (s28). Sympathetic activity raises all three: the ==α effect constricts the afferent arterioles, the β effect stimulates renin== directly (s29).
+# The brake: ANP
+When plasma volume **rises**, the cardiac atria are distended and secrete [[ANP]] (atrial natriuretic peptide; also BNP) (s23–24). ANP lowers plasma aldosterone and renin; in the kidney it causes **afferent dilation and efferent constriction** (GFR ↑) and less Na⁺ reabsorption in the tubules, so ==Na⁺ excretion rises== (natriuresis, diuresis). It also causes **vasodilation**. Result: lower blood volume and lower blood pressure, the mirror image of the RAAS.
+@chain After a haemorrhage
+- BP ↓ → baroreceptors → **sympathetic**
+- granular cells release **renin**
+- angiotensinogen → angiotensin I → (**ACE**, lungs) → **angiotensin II**
+- vasoconstriction + efferent constriction + aldosterone + ADH + thirst
+- BP and volume back up
+@picture RAAS is a **fire alarm for low pressure**: renin is the button, angiotensin II the siren; at the siren the vessels squeeze, the adrenal keeps salt, the pituitary keeps water and the brain gets thirsty. **ANP** is the fire brigade that turns the alarm off when the house floods.
+@cya
+- What do granular cells sense, and what do they store?
+- Give the 4 steps from low BP to angiotensin II. Where is ACE?
+- List the 7 effects of angiotensin II.
+- What does a high K⁺ do to renin and aldosterone?
+- Where is ANP made, what triggers it, and what does it do?
+- Name 2 substances that lower BP or plasma volume, and 4 that raise them.
+@goal run the <b>RAAS</b> in 4 steps, list the <b>effects of angiotensin II</b> (efferent constriction keeps GFR), give what <b>regulates renin and aldosterone</b>, and oppose it to <b>ANP</b>.
+@sec Granular cells and the RAAS cascade (slides 18–22)
+key: Low BP → sympathetic → renin → angiotensin I → ACE (lungs) → angiotensin II.
+cue: What do granular cells sense? | The 4 steps? | Where is ACE? | Size of each peptide?
+tags: []
+- [fc Granular cells] modified smooth muscle around the afferent arteriole · **mechanoreceptors** (BP) · granules of **renin** (s18)
+| Step (slide 20) | What happens |
+| **1** | drop in BP → carotid and aortic baroreceptors → **sympathetic** system |
+| **2** | sympathetic fibres → granular cells release **renin** |
+| **3** | renin: **angiotensinogen** (liver, 453 aa) → **angiotensin I** (10 aa) |
+| **4** | **ACE** (lungs and kidneys): angiotensin I → **angiotensin II** (8 aa) |
+@sec Effects of angiotensin II (slide 25)
+key: Vasoconstriction, efferent constriction, aldosterone, PCT reabsorption, ADH, thirst: all raise BP and volume.
+cue: The 7 effects? | Why is GFR kept despite low BP?
+tags: []
+| Target | Effect |
+| **arterioles** (whole body) | potent **vasoconstriction** → BP ↑ |
+| **efferent arteriole** | **constricts** → GFR kept up despite low BP |
+| peritubular capillaries | pressure ↓ → more NaCl and water reabsorbed |
+| **adrenal cortex** | **aldosterone** → Na⁺ and water reabsorbed in the **DCT and collecting duct** |
+| **PCT** | more Na⁺ and water reabsorbed |
+| **posterior pituitary** | **ADH** → water reabsorbed by the collecting duct |
+| **brain** (hypothalamus) | **thirst** → drinking |
+@sec Regulation of renin and aldosterone (slides 26–29)
+key: Low volume and sympathetic raise all three; high volume lowers all three; K⁺ raises only aldosterone.
+cue: ↓ volume? | ↑ volume? | ↑ K⁺? | Sympathetic: α and β effects?
+tags: []
+| Stimulus | Renin | Angiotensin II | Aldosterone | Mechanism |
+| **↓ blood volume** | ↑ | ↑ | ↑ | renal baroreceptors → granular cells release renin |
+| **↑ blood volume** | ↓ | ↓ | ↓ | baroreceptors inhibited; more Na⁺ at the macula densa inhibits renin |
+| **↑ K⁺** | none | not changed | **↑** | direct stimulation of the adrenal cortex |
+| **↑ sympathetic** | ↑ | ↑ | ↑ | **α**: afferent constriction · **β**: renin secretion |
+@sec ANP, the opposite of RAAS (slides 23–24)
+key: Atrial stretch → ANP → natriuresis, vasodilation, less renin and aldosterone → BP and volume fall.
+cue: Where is ANP made? | Trigger? | Effects on kidney and vessels? | Who raises BP, who lowers it?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q2–3 · JUN 2023 Q9–10 · RESIT 2023 Q9–11 · FINAL Q8–10, Q28"]]
+flow: ↑ plasma volume > atria distended > ANP (and BNP) > ↓ renin, ↓ aldosterone, GFR ↑, Na⁺ reabsorption ↓ > !Na⁺ excretion ↑, vasodilation > ↓ volume, ↓ BP
+| Raise BP or plasma volume | Lower BP or plasma volume | No effect on BP |
+| **renin** | **ANP** | **inulin** |
+| **angiotensin II** | **ACE inhibitors** | |
+| **aldosterone** | (diuretics) | |
+| **ADH** | | |
+box trap TRAP:
+  > **ACE** is the enzyme that **makes** angiotensin II (raises BP); an **ACE inhibitor** is the drug that **lowers** BP. Read the word "inhibitor" twice. ADH (vasopressin) is a **vasoconstrictor**, not a vasodilator.
+@memo
+- Granular cells: **mechanoreceptors**, store **renin**.
+- Renin: angiotensinogen → angiotensin I; **ACE** (lungs): angiotensin I → **II**.
+- Angiotensin II: vasoconstriction · **efferent** constriction (GFR kept) · aldosterone · PCT reabsorption · ADH · thirst.
+- ↑ K⁺ → aldosterone ↑, renin unchanged.
+- Sympathetic: **α** → afferent constriction, **β** → renin.
+- ↑ BP / volume: renin, Ang II, aldosterone, ADH. ↓: **ANP, ACE inhibitors**. ✗NOT inulin (no effect).
+@trap
+- {tp TRAP} Angiotensin II constricts the **efferent** arteriole (GFR kept); the myogenic and TGF mechanisms act on the **afferent** (R4a).
+- {tp TRAP} ANP **raises** GFR (afferent dilation, efferent constriction) yet **lowers** blood volume: it acts mostly by natriuresis.
+- {tp TRAP} Inulin is the only option that does not change BP: it is just a marker of GFR (R3).
+@in3 Granular cells are mechanoreceptors that store renin: a drop in BP, through the sympathetic system, makes them release it; renin turns angiotensinogen into angiotensin I, and ACE in the lungs and kidneys makes angiotensin II, which constricts vessels and the efferent arteriole (GFR kept), triggers aldosterone, PCT reabsorption, ADH and thirst. Low volume and sympathetic activity raise renin, angiotensin II and aldosterone; high volume lowers them; K⁺ raises aldosterone alone. ANP from stretched atria does the opposite: natriuresis, vasodilation, lower volume and BP.
+@cards
+# RAAS
+- Granular cells are {{mechanoreceptors}} that sense blood pressure.
+- Granular cells store the hormone {{renin}}.
+- Renin converts angiotensinogen into angiotensin {{I}}.
+- Angiotensinogen is made by the {{liver}}.
+- ACE converts angiotensin I into angiotensin II, mainly in the {{lungs}}.
+- Angiotensin II is {{8}} amino acids long.
+# Angiotensin II
+- Angiotensin II constricts the {{efferent}} arteriole, keeping GFR up.
+- Angiotensin II stimulates the adrenal cortex to secrete {{aldosterone}}.
+- Aldosterone promotes Na⁺ and water reabsorption in the DCT and {{collecting duct}}.
+- Angiotensin II stimulates the posterior pituitary to secrete {{ADH}}.
+- Angiotensin II stimulates {{thirst}}.
+# Regulation
+- A high K⁺ raises {{aldosterone}} without changing renin.
+- The sympathetic α effect constricts the {{afferent}} arterioles.
+- The sympathetic β effect stimulates {{renin}} secretion.
+- ANP is secreted when the cardiac {{atria}} are distended.
+- ANP increases Na⁺ {{excretion}}.
+- ACE {{inhibitors}} lower blood pressure.
+- {{Inulin}} does not alter blood pressure.

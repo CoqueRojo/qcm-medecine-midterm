@@ -1,0 +1,160 @@
+@where Covasa's one-line summary (s14): **air → bone → fluid → bending → nerve impulse**. The outer ear collects, the middle ear amplifies, the cochlea sorts by frequency, the hair cells transduce, and the central pathway keeps the frequency map up to the cortex.
+@story
+# Collect
+Sound is a **pressure wave** in air: frequency gives pitch, amplitude gives loudness (s3). The **pinna** gathers sound and helps localise it; the ear canal resonates and boosts ==1–4 kHz==, the speech range; the eardrum vibrates with the wave (s5).
+# Amplify
+Sound must pass from air into cochlear fluid, and most of it would reflect. The middle ear solves this: the ossicles (malleus → incus → stapes) act as a **lever**, and the large eardrum pushes on the small oval window (**area ratio**). Pressure rises ==~20×==: [[impedance matching]] (s5–6). For loud sounds, tensor tympani and stapedius stiffen the chain (s7).
+# A fluid spiral with a battery
+The cochlea is a fluid-filled spiral of ==~2½ turns== with three channels: perilymph in scala vestibuli and tympani, **endolymph** in scala media. Endolymph is rich in **K⁺**, which creates the endocochlear potential, the "battery" of transduction (s8–9).
+# Bend and fire
+The organ of Corti sits on the basilar membrane; the stereocilia tips touch the tectorial membrane. When they bend, !!K⁺ channels open and K⁺ rushes in!!, the hair cell depolarises, voltage-gated Ca²⁺ channels open and **glutamate** is released onto the auditory nerve (s10–11). One row of **inner** hair cells sends ==~95 %== of the signal; three rows of **outer** hair cells amplify and sharpen.
+# Place codes pitch
+A travelling wave runs along the basilar membrane, peaks at one place, then fades. The stiff **base** answers **high** frequencies, the floppy **apex** **low** ones: [[tonotopy]] (s12).
+# To the cortex
+Hair cell → **spiral ganglion** (cochlear nerve, CN VIII) → brainstem cochlear nuclei and relays → **auditory cortex**. The frequency map is preserved at every relay, and the pathways are **bilateral** above the cochlear nuclei (s13).
+@chain Sound to perception
+- **pinna + canal** collect (air)
+- **ossicles** lever + area ratio: ~20× (bone)
+- travelling wave peaks at one place (**fluid**, tonotopy)
+- stereocilia **bend** → K⁺ in → Ca²⁺ → glutamate
+- **CN VIII** → cochlear nuclei → auditory cortex
+@picture A piano played backwards. Each key of the basilar membrane is a place: the stiff keys near the base play the high notes, the floppy keys near the apex the low notes. The brain knows the pitch by knowing which key was hit.
+@cya
+- What do frequency and amplitude encode? Give the 4 dB landmarks.
+- Why must the middle ear amplify, and how (2 mechanisms)? What is the attenuation reflex?
+- Name the 3 scalae and their fluids. Why is endolymph special?
+- Inner vs outer hair cells: rows and role?
+- Give the 4 steps of transduction. Which ion enters first?
+- Base or apex for a high-pitched sound? Why?
+- Trace the pathway from hair cell to cortex. Why does one-sided brain damage rarely cause deafness?
+@prof
+- "Explain impedance matching: why the middle ear amplifies sound entering fluid" (objectives, s2).
+- Endolymph is **rich in K⁺**: it creates the endocochlear potential, the "battery" (s8).
+- **1 inner-hair-cell row → ~95 % of the afferent signal** (s10).
+- "Tonotopy is preserved at every relay; pathways are bilateral above the cochlear nuclei" (s13).
+@goal explain <b>sound</b> (pitch, loudness, dB), the <b>three parts</b> of the ear, <b>impedance matching</b> and the attenuation reflex, the <b>cochlea</b> and its fluids, <b>inner vs outer hair cells</b>, <b>transduction</b>, <b>tonotopy</b> and the <b>central pathway</b>.
+@sec Sound: the stimulus (slide 3)
+key: Pressure wave. Frequency → pitch (20–20,000 Hz). Amplitude → loudness (dB).
+cue: Pitch? | Loudness? | Human range? | 4 dB landmarks? | +20 dB means?
+tags: []
+| Wave property | What we perceive |
+| **frequency** (waves per second, Hz) | **pitch**: more waves per second = higher pitch |
+| **amplitude** (wave height) | **loudness**: taller wave = louder, measured in **decibels** |
+| dB | Meaning |
+| ==0 dB== | faintest sound |
+| ==65 dB== | normal talk |
+| ==100 dB== | damages hair cells |
+| ==120 dB== | pain, injury |
+- [fc Range] humans hear ==20–20,000 Hz==
+- [fc Log scale] dB is logarithmic: every **+20 dB ≈ 10×** the wave amplitude
+@sec Three parts, one journey (slides 4–5)
+key: Outer ear collects (air), middle ear amplifies (air), inner ear transduces (fluid).
+cue: Job and medium of each part? | Pinna? | Ear canal boosts? | Eardrum?
+tags: []
+| Region | Job | Medium |
+| outer ear | **collects** sound and helps localise it | air |
+| middle ear | **amplifies** (ossicles) | air |
+| inner ear (cochlea) | **transduces** vibration into nerve signals | !!fluid!! |
+- [sg Pinna] gathers sound and helps **localise** it
+- [sg Ear canal] **resonates**, boosting ==1–4 kHz== (speech range)
+- [sg Eardrum] [[tympanic membrane]] vibrates with the incoming wave
+@sec Middle ear: impedance matching (slides 5–7)
+key: Ossicular lever + area ratio (large eardrum → small oval window) → pressure ~20×. Loud sound → tensor tympani + stapedius stiffen the chain.
+cue: The problem? | 2 mechanisms of the gain? | How much? | Attenuation reflex: 2 muscles, effect?
+tags: []
+- [cs Problem] sound must pass from **air into cochlear fluid**: most of the energy would **reflect** (bounce off)
+- [ts ① Ossicular lever] malleus → incus → stapes act as a **lever**, gaining force at each joint
+- [ts ② Area ratio] large eardrum → small **oval window**: same force on a smaller area → pressure ↑
+- [fc Result] pressure gain ==~20×== at the oval window → little energy is lost: **impedance matching**
+fig: S3.1
+- [tr Attenuation reflex] **tensor tympani + stapedius** contract to loud sound → the ossicular chain **stiffens** → sound damped (s7) · it protects the cochlea, but too slowly to block a sudden bang {bs BEYOND THE SLIDES}
+box mn MNEMONIC:
+  > "**L**ever and **A**rea **L**ift sound **A**cross": **L**ever + **A**rea ratio = ~20×.
+@sec The cochlea and its fluids (slides 8–9)
+key: Scala vestibuli + tympani = perilymph; scala media = endolymph, rich in K⁺ (the battery).
+cue: Shape and turns? | 3 channels and fluids? | Endocochlear potential? | Where is the organ of Corti?
+tags: []
+| Channel | Fluid |
+| scala vestibuli (upper) | [[perilymph]] |
+| scala media (cochlear duct, middle) | [[endolymph]]: !!rich in K⁺!! |
+| scala tympani (lower) | perilymph |
+- [sg Shape] fluid-filled spiral of ==~2½ turns== · vibration now travels through **fluid**, not air
+- [ts Battery] the K⁺-rich endolymph creates the [[endocochlear potential]], the "battery" that drives hair-cell transduction (s8)
+- [sg Organ of Corti] hair-cell receptors sit on the **basilar membrane**, covered by the **tectorial membrane** · Reissner's (vestibular) membrane separates scala vestibuli from scala media
+@sec Hair cells and transduction (slides 10–11)
+key: Bend → K⁺ channels open → K⁺ IN → depolarise → Ca²⁺ in → glutamate. Inner hair cells send ~95 % of the signal.
+cue: Inner vs outer: rows, role? | What touches the stereocilia? | 4 steps? | Why does K⁺ go IN?
+tags: [["ex", "◎ JUN23 Q18"]]
+| | Inner hair cells | Outer hair cells |
+| rows | ==1== | ==3== |
+| role | ==~95 %== of the **afferent** signal | **amplify and sharpen** |
+- [sg Contact] stereocilia tips touch the **tectorial membrane** · movement of the basilar membrane bends them
+| Step | What happens |
+| 1 · bend | stereocilia bend toward the tallest → mechanically gated **K⁺ channels** at the tips open |
+| 2 · __K⁺ in__ | K⁺ rushes in from the K⁺-rich endolymph → the cell **depolarises** |
+| 3 · Ca²⁺ in | depolarisation opens **voltage-gated Ca²⁺** channels |
+| 4 · transmitter | **glutamate** released onto the auditory nerve fibres → signal travels to the brain |
+- [fc Unusual] in most cells K⁺ leaves; here the endolymph holds more K⁺ than the cell, so **K⁺ enters** {bs BEYOND THE SLIDES}
+@sec Tonotopy: place codes pitch (slide 12)
+key: Base = narrow, stiff, HIGH. Apex = wide, floppy, LOW. The peak of the travelling wave encodes pitch.
+cue: Define tonotopy. | Base vs apex? | What does the travelling wave do? | What joins the scalae at the apex?
+tags: []
+| Region | Basilar membrane | Best frequency |
+| **base** (near the oval window) | **narrow, stiff** | **high** (up to ==~20 kHz==) |
+| **apex** (helicotrema) | **wide, floppy** | **low** (down to ==~20 Hz==) |
+- [ts Travelling wave] grows, **peaks at one place**, then dies out · each pitch peaks at its own place → the cochlea is a "**frequency map**"
+- [fc Helicotrema] a hole at the apex of the basilar membrane connecting scala vestibuli and scala tympani (figure 11.8)
+@sec From cochlea to cortex (slide 13)
+key: Hair cell → spiral ganglion (CN VIII) → cochlear nuclei → relays → auditory cortex. Tonotopy kept; bilateral above the cochlear nuclei.
+cue: 4 stations? | Is tonotopy kept? | Bilateral from where? | Consequence?
+tags: [["ex", "◎ JUN23 Q19"]]
+| Station | Role |
+| hair cell | releases **glutamate** |
+| [[spiral ganglion]] | first neurons; axons = cochlear nerve (**CN VIII**) |
+| brainstem | **cochlear nuclei** → further relays |
+| auditory cortex | pitch **recognised** |
+- [sg Tonotopy] **preserved at every relay**: the cortex holds its own frequency map
+- [tr Bilateral] above the cochlear nuclei the pathways are **bilateral** → a one-sided central lesion rarely causes deafness {bs BEYOND THE SLIDES}
+- [fc Relays] trapezoid body, superior olive, lateral lemniscus, inferior colliculus, then the **medial geniculate body** (MGB); the **auditory radiation** runs **after** the MGB, to the cortex (JUN23 Q19, other prof) {bs BEYOND THE SLIDES}
+@memo
+- Pitch = **frequency**; loudness = **amplitude** (dB). 0 · 65 · 100 · 120 dB.
+- Middle ear: **lever + area ratio** → ~20× = impedance matching. Loud sound: tensor tympani + stapedius.
+- Endolymph (scala media) = **K⁺-rich** → endocochlear potential.
+- Ion that enters at the stereocilia tips = **K⁺**. ✗NOT Na⁺ or Ca²⁺ (Ca²⁺ comes second).
+- 1 row inner hair cells = **~95 %** of the signal; 3 rows outer = amplify.
+- High pitch = **base** (stiff); low pitch = **apex** (floppy).
+@trap
+- {tp TRAP} Inner hair cells (1 row) send the signal; outer hair cells (3 rows) only amplify.
+- {tp TRAP} The base is narrow and stiff (high notes), even though the cochlea itself is widest there.
+- {tp TRAP} The auditory radiation runs from the MGB to the cortex, so it is not between the cochlear nuclei and the MGB.
+- {tp TRAP} Ca²⁺ enters through voltage-gated channels after K⁺ has depolarised the cell; it is not the transduction ion.
+@in3 Sound is a pressure wave whose frequency sets pitch (20–20,000 Hz) and amplitude sets loudness (dB); the outer ear collects it, and the middle ear's ossicular lever and area ratio raise pressure about 20× so it can enter the cochlear fluid (impedance matching). In the cochlea, K⁺-rich endolymph powers transduction: bending of stereocilia against the tectorial membrane opens K⁺ channels, K⁺ enters, Ca²⁺ follows and glutamate is released, mostly by the single row of inner hair cells. Pitch is coded by place (stiff base high, floppy apex low), and the map is kept from the spiral ganglion and CN VIII through bilateral brainstem relays to the auditory cortex.
+@cards
+# Sound
+- Frequency of a sound wave is perceived as {{pitch}}.
+- Amplitude of a sound wave is perceived as {{loudness}}.
+- Humans hear from 20 to {{20,000}} Hz.
+- Normal talk is about {{65}} dB.
+- Sound at about {{100}} dB can damage hair cells.
+- Every +20 dB is about {{10}}× the wave amplitude.
+# Outer and middle ear
+- The ear canal boosts {{1–4}} kHz, the speech range.
+- The ossicles act as a {{lever}}.
+- The middle ear raises pressure about {{20}}× at the oval window.
+- Matching air to fluid is called {{impedance}} matching.
+- Loud sound makes the tensor tympani and {{stapedius}} contract.
+# Cochlea
+- The cochlea has about {{2½}} turns.
+- Scala media contains {{endolymph}}.
+- Endolymph is rich in {{K⁺}}.
+- The K⁺-rich endolymph creates the {{endocochlear}} potential.
+- Hair cells sit on the {{basilar}} membrane.
+- Stereocilia tips touch the {{tectorial}} membrane.
+# Hair cells and coding
+- Bending of stereocilia opens {{K⁺}} channels.
+- Hair-cell depolarisation opens voltage-gated {{Ca²⁺}} channels.
+- Hair cells release {{glutamate}} onto the auditory nerve.
+- One row of {{inner}} hair cells sends ~95 % of the signal.
+- High frequencies peak at the {{base}} of the cochlea.
+- Coding pitch by place is called {{tonotopy}}.
+- The first auditory neurons are in the {{spiral ganglion}}.

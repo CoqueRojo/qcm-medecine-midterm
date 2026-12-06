@@ -1,0 +1,217 @@
+@figs none
+@where E1 showed the pituitary sending TSH; here is its first target. The thyroid sets the **speed of the whole body**: too much hormone, everything goes fast; too little, everything slows down. Pr Hristov's summary slide says it all: hyper and hypo have **evident clinical features, look close**, then search **TSH and FT4**. Asked 4 times (JAN23 Graves triad, MT22 nodule case).
+@story
+# Look, feel, listen
+The thyroid lies on the front of the trachea, under the thyroid cartilage. A !!normal thyroid is not visible!!. Look at the neck from the front and the side (swelling, redness, scars, dilated veins), palpate it from behind while the patient swallows, and listen: a **thyroid bruit** means a high blood flow, as in **hyperthyroidism** (s5–9).
+# The accelerator
+T4 is the main hormone; T3, the active one, is only 1/15 of the production. They speed up the heart, the nerves, the gut and the burning of fat and muscle. TSH is the regulator: when T4 and T3 rise, TSH falls (s10–12).
+# Too much: everything fast
+**Hyperthyroidism** gives the same syndrome whatever the cause: weight loss with a !!big appetite!!, tachycardia at rest, hot sweaty skin, a fine tremor, soft stools, nervousness, lid retraction. The lab: !!TSH suppressed, FT4 and/or FT3 high!! (s19–24).
+# Which cause?
+The commonest cause is **Graves' disease**: antibodies switch on the TSH receptor. Its diagnosis is clinical: !!thyrotoxicosis + goitre + exophthalmos!!. A single "hot" **toxic adenoma** gives hyperthyroidism **without eye signs**; a toxic multinodular goitre hits older patients; a thyroiditis leaks its stock for a short while (s25–38).
+# Too little: everything slow
+**Hypothyroidism** is the mirror: weight gain, cold, constipation, dry coarse skin, puffy face, loss of the outer eyebrow, slow heart and !!slow relaxation of the ankle reflex!!. The lab: **TSH ↑↑, FT4 ↓**. The commonest cause is **Hashimoto's thyroiditis** (anti-TPO) (s40–49).
+# Lumps
+Nodules are very frequent (20–60 % of adults) and 90–95 % are benign. Look for the red flags: neck irradiation, a fixed lump, a changed voice, stridor, lymph nodes; on ultrasound a hypoechoic nodule with irregular margins and **micro**calcifications. Then **fine-needle aspiration** from U3 (s51–57).
+@chain The thyroid thermostat
+- hypothalamus: TRH
+- pituitary: TSH
+- thyroid: T4 (main) → T3 (active)
+- T4 and T3 rise → TSH falls (negative feedback)
+- thyroid makes too much (Graves) → TSH suppressed
+- thyroid makes too little (Hashimoto) → TSH ↑↑
+@picture A home **thermostat**: FT4 is the room temperature, TSH is the thermostat calling the boiler. Too hot, the thermostat goes quiet (TSH low). Too cold, it shouts (TSH high). That is why TSH is the first test.
+@cya
+- How do you inspect, palpate and auscultate a thyroid? What does a bruit mean?
+- Which 3 blood tests? Which comes first?
+- Normal thyroid ultrasound sizes? When is it a goitre?
+- Hot vs cold nodule on scintigraphy?
+- Hyperthyroidism: signs by system (general, heart, skin, nerves, gut, mind, eyes)?
+- Graves: the triad? The specific antibody? Ultrasound and scintigraphy?
+- Toxic adenoma vs Graves: what is missing?
+- Hypothyroidism: 8 signs? The lab and its 4 signs of organ damage?
+- Causes of hypothyroidism?
+- Myxoedema coma: who, what signs?
+- Thyroid nodule: clinical and ultrasound red flags? The U score? When FNAC?
+@prof
+- JAN23 Q24: Graves triad = **goitre**, **exophthalmos**, **thyrotoxicosis**; ✗NOT "low TSH" (a lab result, not part of the clinical triad).
+- MT22 Q19–21 (a young man with an irradiated neck, a fixed 2 cm nodule, TSH 0.02, FT4 40): clinical red flags = **neck irradiation** + **fixed nodule**; ultrasound red flags = **hypoechoic** + **irregular borders** (✗NOT macrocalcifications, ✗NOT oval shape); the labs = **primary hyperthyroidism**.
+- Class 2026, slide 51: a 45-year-old woman, tired, gaining weight, cold, constipated, puffy face, hoarse, dry skin, bradycardia, slow ankle jerk, goitre = !!Hashimoto thyroiditis!!.
+- On the slides: **look close!** · always search **TSH, FT4** · ultrasound is **accessible, cheap and informative** · **Hashimoto is very common**.
+@goal examine a thyroid, read TSH and FT4, describe hyper- and hypothyroidism system by system, name their main causes, and spot a suspicious nodule.
+@sec Examine the thyroid (slides 5–9)
+key: A normal thyroid is invisible. Look from the front and the side, palpate from behind while the patient swallows, and listen for a bruit (high flow = hyperthyroidism).
+cue: Normal thyroid visible? | 5 things to look for? | How to palpate? | Thyroglossal cyst? | Bruit means?
+tags: []
+- [sg Inspection] from the **front and the side**: localised or generalised **swelling** (a large goitre is visible) · **inflammatory signs** (oedema, redness) · scars, skin changes · **dilated cervical veins** · !!the normal thyroid is not visible!!
+- [fc Swallow] the thyroid moves up when the patient **swallows** · a **thyroglossal cyst** moves when the patient **sticks out the tongue**
+- [sg Palpation] standing **behind** the patient, both hands on the neck
+- [sg Auscultation] a **thyroid noise (bruit)** = abnormally **high blood flow**, sometimes with a palpable **thrill** → !!hyperthyroidism!!
+fig: S1.1
+@sec Tests: blood, ultrasound, scintigraphy (slides 10–16, 50)
+key: TSH first, then FT4 (± FT3). Ultrasound is the best way to see the gland and its nodules. Scintigraphy tells a hot nodule from a cold one.
+cue: 3 blood tests? | TSH normal range? | Subclinical hypo? Subclinical hyper? | Normal lobe size? Goitre? | What does US describe in a nodule? | Scintigraphy: tracer, hot vs cold?
+tags: []
+- [ts Blood] !!TSH!!, **T4 or free T4**, **T3 or free T3** · TSH about **0.1–4.5 mIU/l** · T4 about **4.5–13.2 µg/dl**
+| Pattern | Meaning |
+| TSH ↑, T4 normal | **subclinical hypothyroidism** |
+| TSH ↓, T4 normal | **subclinical hyperthyroidism** |
+| TSH ↑↑, T4 ↓ | clinical (overt) hypothyroidism |
+| TSH ↓, T4 ↑ | clinical (overt) hyperthyroidism |
+fig: S2.1
+- [ts Ultrasound] !!the optimal means of evaluating the gland!! · normal lobe: height **4–6 cm**, width 1.5–2.5 cm, thickness 1.5–2.5 cm (> 2.5 cm = goitre) · goitre volume **> 18 ml (♀)**, **> 20 ml (♂)** · echogenicity · nodules: size, **liquid or solid**, margins, vascularisation, **micro- or macro-calcifications** · lymph nodes
+- [ts Scintigraphy] **iodine-123** or **technetium-99m** · images the size, shape, position, an **ectopic thyroid** · hyperfunctional nodules are !!"hot"!!, non-functional nodules are !!"cold"!!
+@sec What thyroid hormones do (slides 11–12, 17)
+key: T4 is the main hormone, T3 only 1/15 of it. They accelerate the heart, nerves, gut and metabolism. A gland can be big or normal, making too much, enough or too little.
+cue: T4 vs T3? | 5 targets? | 4 T4 effects? | Shape × function: Graves? Hashimoto? Functional nodule?
+tags: []
+- [fc Hormones] **T4** is the main thyroid hormone · **T3** is **1/15** of the produced hormones (the active one)
+- [fc Targets] **heart** (contraction, excitation) · **nervous system** · **digestion** · **reproduction** · **metabolism** (lipids, glucose, proteins) · adipocytes
+- [cs T4 effects] **+ lipolysis** · **+ intestinal peristalsis** · **+ nervous excitability** · **+ protein catabolism** (muscle loss)
+| Thyroid shape | Too much (thyrotoxicosis) | Normal function | Too little |
+| diffuse goitre | **Graves' disease** | simple diffuse goitre | **Hashimoto's disease** |
+| normal size | thyroiditis (subacute, painless), pregnancy (transitory) | normal | — |
+| nodular goitre | **functional nodule** | benign or malignant tumours | — |
+@sec Hyperthyroidism: the syndrome (slides 19–24)
+key: The thyrotoxicosis syndrome is common to all causes: everything goes fast. Lab: TSH suppressed, FT4 and/or FT3 high.
+cue: General? | Heart (5)? | Skin? | Neuromuscular (4)? | Gut? | Mind? | Eyes (4)? | Lab?
+tags: []
+| System | Signs |
+| general | **fatigue** · !!weight loss with increased appetite (polyphagia)!! |
+| heart | !!persistent tachycardia at rest!!, palpitations, exertional dyspnoea · loud, ringing heart sounds · systolic murmur (mostly apex) · **↑ systolic BP** |
+| skin (vasomotor) | **hot, sweaty** skin · heat intolerance · broken hair, hair loss · fragile nails |
+| neuromuscular | !!fine, rhythmic tremor!! of the hands, tongue, closed eyelids · hyperkinesia, **hyperreflexia** · **amyotrophy**, muscle weakness |
+| digestive | hormones stimulate gut motility: stools **frequently soft**, but **diarrhoea is rare** |
+| psychiatric | emotional lability, nervousness, **irritability**, insomnia, poor attention |
+| eyes (thyrotoxicosis) | **lid retraction** · **lid lag** (the upper lid lags behind the globe on slow downward gaze) · rare blinking · fine tremor of closed lids |
+| other | menstrual problems, swollen eyes |
+- [ts Lab] !!TSH suppressed!! · **FT4 and/or FT3 elevated**, showing the extent of thyrotoxicosis
+fig: S4.1
+@sec Graves' (Basedow) disease (slides 25–33)
+key: The commonest cause: an autoimmune disease where antibodies stimulate the TSH receptor. Its diagnosis is clinical: thyrotoxicosis + goitre + exophthalmos. TRAb confirms.
+cue: Who? | Mechanism? | The triad? | 7 eye signs? | Specific antibody? | Ultrasound? | Scintigraphy?
+tags: [["ex", "asked 1×"]]
+- [cs Who] the **most common cause** of hyperthyroidism · predominantly **female** · aged **20–40** · autoimmune, genetically predisposed, sometimes with other autoimmune diseases
+- [cs Mechanism] **TSH-receptor stimulating autoantibodies** → unregulated overproduction of thyroid hormones
+- [tr Diagnosis] made clinically on !!thyrotoxicosis + goitre + exophthalmos!!
+- [sg Ophthalmopathy] inflammation of the orbital muscles (myositis), periocular tissues and retro-orbital fat: **lid retraction** · !!exophthalmos!! · **chemosis** (palpebral oedema) · scleral injection · **diplopia** · extraocular muscle dysfunction · ↓ visual acuity (**optic neuropathy**)
+fig: S5.1
+| Test | Graves' result |
+| antibodies | anti-TSH receptor antibodies (**TRAb** or TSI): !!highly specific!! |
+| ultrasound | **enlarged** gland, "hell-like" (inferno) **vascularisation** |
+| scintigraphy | enlarged, symmetric gland with a !!diffuse, homogeneous!! uptake |
+box clin CLASS CASE, SLIDE 33:
+  > A thin woman (BMI 14.6), pulse 98, bilateral lid retraction and proptosis, a diffuse, soft, non-tender goitre without nodules, fine tremor. Expect: **TSH suppressed**, **T4/T3 high**, a big hypervascular thyroid on ultrasound, **positive TRAb** → Graves.
+@sec Other causes of hyperthyroidism (slides 34–38)
+key: Look at the eyes and the scan. Toxic adenoma: one hot nodule, no eye signs. Toxic multinodular goitre: an older patient with an old goitre. Thyroiditis: a short leak of stored hormone, painful in De Quervain.
+cue: Toxic adenoma: clinic, scintigraphy? | Toxic MNG: who, clinic, scintigraphy? | Thyroiditis: 4 triggers, 3 phases? | De Quervain: 4 key signs?
+tags: []
+| Cause | Clinic | Scintigraphy |
+| **toxic adenoma** | thyrotoxicosis · !!no ocular signs!! · a single, painless nodule | a !!"hot"!! hyperfixing nodule; the rest of the gland and the other lobe ↓ or absent |
+| **toxic multinodular goitre** | **older** patients with a long-standing goitre that turns toxic slowly · big goitre, may go **substernal** · look for **compression** | **multiple** functioning nodules, or an irregular, **patchy** uptake |
+| **thyroiditis** | antibodies, post-viral (De Quervain), drugs · inflammation and cytolysis → release of T4 and T3 (hyperthyroid phase) → stock depletion · **self-limited** | — |
+- [sg De Quervain (subacute)] a self-limited inflammation: !!neck pain!!, a tender, firm, enlarged thyroid, **fever**, palpitations · after a **viral infection**, with myalgia, malaise, tremor
+@sec Hypothyroidism: the syndrome (slides 40–45, 49)
+key: A deficiency of thyroid hormones slows everything down. Primary (TSH high) or secondary (pituitary, E1b). Lab: TSH ↑↑, FT4 ↓, with signs of organ damage.
+cue: Definition? | 2 origins? | 10 signs? | Lab of confirmation? | 4 signs of organ damage? | Etiological tests?
+tags: []
+- [fc Definition] a clinical syndrome from a **deficiency of thyroid hormones** → a generalised **slowing down** of metabolism · **primary** (peripheral) or **secondary** (pituitary) origin
+| Hypothyroidism | Hyperthyroidism |
+| weight **gain**, loss of appetite | weight **loss**, increased appetite |
+| **cold** sensitivity | heat sensitivity |
+| thinning hair, **loss of the outer eyebrow** | fine, brittle hair |
+| **dry, coarse** skin, **puffy face** | thinning, sweaty skin |
+| **constipation** | frequent bowel movements |
+| pain, stiffness, swelling of joints · **carpal tunnel** | **tremor** |
+| depression, impaired memory · **physical, psychological, intellectual and sexual asthenia** | nervousness, anxiety, irritability |
+| **bradycardia** · !!delayed relaxation of the tendon reflexes!! | tachycardia, palpitations |
+- [fc Both] fatigue · muscle weakness · menstrual irregularity · goitre
+- [ts Confirmation] !!TSH ↑↑!! · **FT4, FT3 ↓↓**
+- [ts Organ damage] **macrocytic anaemia** · **dilutional hyponatraemia** (fluid retention) · !!hypercholesterolaemia!! · **hyperprolactinaemia**
+- [ts Etiology] guided by history and exam: autoantibodies **anti-TPO**, **anti-Tg** · CBC
+@sec Hypothyroidism: causes and complications (slides 43, 46–48)
+key: Hashimoto first. Then the iatrogenic causes (thyroidectomy, radioiodine, neck irradiation, drugs), other thyroiditis, iodine deficiency, congenital and central causes. Untreated, it ends in myxoedema coma.
+cue: Autoimmune cause? | Iatrogenic (4)? | 4 thyroiditis? | Iodine deficiency gives? | 5 drugs? | Myxoedema coma: who, 5 signs? | 3 heart complications?
+tags: []
+- [cs Autoimmune] !!Hashimoto's thyroiditis!! (with goitre, or "idiopathic" atrophy) · neonatal hypothyroidism from **maternal TSH-receptor blocking antibodies**
+- [cs Iatrogenic] !!thyroidectomy +++!! · post-ablative (**radioactive iodine** therapy) · **neck irradiation** · drugs: antithyroid drugs, **lithium**, **amiodarone**, TKI, checkpoint inhibitors · excessive iodide intake (contrast dyes)
+- [cs Thyroiditis] Hashimoto's · **De Quervain** · **post-partum** · **Riedel's**
+- [cs Iodine deficiency] the main cause of **endemic goitre** and **myxoedematous cretinism**
+- [cs Others] congenital hypothyroidism · **central** hypothyroidism (E1b) · neoplasm
+- [tr Myxoedema coma] **rare**, the end stage of untreated hypothyroidism, in the **elderly**: progressive weakness, stupor, !!hypothermia!!, **hypoglycaemia**, **hyponatraemia**, **hypoventilation** → shock and death
+- [sg Heart] myxoedema **cardiomyopathy** (congestive heart failure) · myxoedema **pericarditis** (effusion, rarely tamponade) · **coronary artery disease** (high total and LDL cholesterol)
+@sec Nodules and thyroid cancer (slides 51–58)
+key: Nodules are very frequent (20–60 % of adults) and 90–95 % benign. Red flags: neck irradiation, a fixed lump, a changed voice, stridor, lymph nodes; on ultrasound, hypoechoic with irregular margins and microcalcifications. FNAC for U3–U5.
+cue: How common? How often benign? | 4 clinical features of cancer? | 5 risk factors? | The U score? | When FNAC? | The 5-step algorithm?
+tags: [["ex", "asked 2×"]]
+- [fc Frequency] **20–60 %** of adults have thyroid nodules (usually < 1 cm) · **90–95 %** of thyroid lumps are benign
+- [sg Clinical features of cancer] a thyroid **nodule/mass** · !!hoarseness, change in voice!! · **cervical lymphadenopathy** · **stridor** (upper airway obstruction)
+- [cs Risk factors] **female** · **middle age** · genetic syndromes · **family history** · !!radiation to the head or neck!!
+| U score (ultrasound) | Meaning | FNAC? |
+| U1 | normal | no |
+| U2 | benign | no (unless high risk) |
+| U3 | indeterminate, equivocal | !!yes!! |
+| U4 | suspicious | yes |
+| U5 | malignant | yes |
+- [ts Ultrasound red flags] {bs BEYOND THE SLIDES} **hypoechoic**, **irregular margins**, **microcalcifications**, internal vascularity (MT22 keyed hypoechoic + irregular borders) · also report lymph nodes, retrosternal extension, tracheal compression
+flow: palpation > ultrasound > thyroid hormones + tumour marker (calcitonin) > !fine-needle aspiration > histopathology
+- [tr Then] diagnosis and management **according to stage** (T1a ≤ 1 cm, T2 2–4 cm, T4a invasion)
+box clin THE MT22 CASE (3 QUESTIONS):
+  > A young man (34) with a history of **neck irradiation**: thyroid swelling and dysphagia. A solitary nodule, **fixed to adjacent tissues**, 2 × 2 cm. TSH **0.02** UI/ml (normal 0.2–5), FT4 **40** pmol/l (normal 8–12). Ultrasound: **hypoechoic**, oval, **irregular borders**, macrocalcifications, 21 × 22 mm.
+  > Read it: TSH low + FT4 high = **primary hyperthyroidism** · red flags = irradiation, fixed, hypoechoic, irregular borders.
+box cwp CHECK WITH PROF:
+  > MT22 Q19 (clinical red flags) has no official key: neck irradiation and a fixed nodule are certain; age (young), size (2 cm) and "solitary" are not keyed ⚠. MT22 Q20 keys hypoechoic + irregular borders: **macro**calcifications and an **oval** shape are not suspicious.
+@memo
+- Normal thyroid not visible · moves on swallowing · bruit = hyperthyroidism.
+- TSH first, then FT4 · subclinical hypo = TSH ↑ + T4 normal.
+- Hyper = weight loss + appetite ↑, tachycardia, hot sweaty skin, fine tremor, soft stools, lid retraction · TSH suppressed.
+- Graves = thyrotoxicosis + goitre + exophthalmos · TRAb · diffuse homogeneous uptake. ✗NOT anti-TPO.
+- Toxic adenoma = hot nodule, no eye signs · De Quervain = painful, fever, after a virus.
+- Hypo = weight gain, cold, constipation, dry skin, outer eyebrow lost, bradycardia, slow reflexes · TSH ↑↑, FT4 ↓ · anaemia, Na ↓, cholesterol ↑, PRL ↑.
+- Hashimoto (anti-TPO) = commonest hypo · thyroidectomy +++ · amiodarone, lithium.
+- Myxoedema coma = elderly, hypothermia, glucose ↓, Na ↓, hypoventilation.
+- Nodule: irradiation, fixed, hoarse, nodes · hypoechoic, irregular, MICRO-calcifications · FNAC U3–U5.
+@trap
+- {tp TRAP} Microcalcifications are suspicious; macrocalcifications are not a malignancy criterion in the key.
+- {tp TRAP} Low TSH is a lab finding, not part of the clinical Graves triad.
+- {tp TRAP} In hyperthyroidism stools are soft, but true diarrhoea is rare.
+- {tp TRAP} A toxic adenoma never gives Graves' eye signs.
+- {cl CLINIC} A painful, tender thyroid with fever after a cold → De Quervain thyroiditis.
+@in3 A normal thyroid is invisible; look, palpate from behind on swallowing and listen for a bruit, then test TSH first and FT4. Hyperthyroidism makes everything fast (weight loss with hunger, tachycardia, sweating, fine tremor, lid retraction; TSH suppressed), mostly from Graves' disease (thyrotoxicosis + goitre + exophthalmos, TRAb, diffuse homogeneous uptake), else a hot toxic adenoma without eye signs, a toxic multinodular goitre or a thyroiditis. Hypothyroidism makes everything slow (weight gain, cold, constipation, dry skin, slow reflexes; TSH ↑↑, FT4 ↓, cholesterol ↑), mostly from Hashimoto, and can end in myxoedema coma; nodules are common and mostly benign, but irradiation, fixity, hoarseness, nodes, a hypoechoic irregular nodule with microcalcifications lead to FNAC from U3.
+@cards
+# Examination and tests
+- A normal thyroid is not {{visible}}.
+- The thyroid moves up when the patient {{swallows}}.
+- A thyroid bruit means high blood flow, as in {{hyperthyroidism}}.
+- The first thyroid test is the {{TSH}}.
+- T3 is about {{1/15}} of the thyroid hormones produced.
+- TSH high with a normal T4 = {{subclinical}} hypothyroidism.
+- On ultrasound, a lobe thicker than {{2.5}} cm is a goitre.
+- On scintigraphy, a hyperfunctional nodule is called {{hot}}.
+# Hyperthyroidism
+- Hyperthyroidism: weight loss with increased {{appetite}}.
+- Hyperthyroidism: persistent {{tachycardia}} at rest.
+- Hyperthyroidism gives a fine, rhythmic {{tremor}}.
+- The upper lid lagging behind the globe on downward gaze = lid {{lag}}.
+- Hyperthyroidism lab: TSH {{suppressed}}, FT4 and/or FT3 high.
+- The most common cause of hyperthyroidism is {{Graves'}} disease.
+- Graves triad: thyrotoxicosis, goitre and {{exophthalmos}}.
+- The highly specific antibody of Graves is the anti-TSH {{receptor}} antibody (TRAb).
+- Graves scintigraphy: a diffuse, {{homogeneous}} uptake.
+- A toxic adenoma gives no {{ocular}} signs.
+- De Quervain thyroiditis is {{painful}} and follows a viral infection.
+# Hypothyroidism
+- Hypothyroidism: loss of the outer part of the {{eyebrows}}.
+- Hypothyroidism: delayed relaxation of the {{ankle}} reflex.
+- Primary hypothyroidism: TSH {{↑↑}} with FT4 low.
+- Hypothyroidism raises blood {{cholesterol}}.
+- Hypothyroidism causes dilutional {{hyponatraemia}}.
+- The most common cause of hypothyroidism is {{Hashimoto's}} thyroiditis.
+- The main cause of endemic goitre is {{iodine}} deficiency.
+- Myxoedema coma: elderly patient with {{hypothermia}}, stupor, hypoventilation.
+# Nodules
+- {{20–60 %}} of adults have thyroid nodules.
+- A history of neck {{irradiation}} is a red flag for a thyroid nodule.
+- A nodule fixed to adjacent tissues is {{suspicious}}.
+- FNAC is done for all U{{3}}–U5 lesions.
+- The thyroid tumour marker in the algorithm is {{calcitonin}}.

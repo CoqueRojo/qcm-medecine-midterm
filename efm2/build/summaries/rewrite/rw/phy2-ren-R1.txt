@@ -1,0 +1,114 @@
+@where First lecture of the renal module. Before any mechanism, you need the kidney's **job description**: what it throws out, what it keeps stable, and what it makes. Every later chapter (R2–R6) explains how one of these jobs is done. This short lecture gave **13 exam questions**: almost all are "which of these does the kidney remove / regulate?".
+@story
+# Four parts, one direction
+The urinary system has four parts (s3–5): the two [[kidneys]] make urine, the **ureters** carry it to the **bladder**, which stores it until it is voided, and the **urethra** carries it out of the body. The kidneys lie on the back wall of the abdomen, ==behind the peritoneum== ([[retroperitoneal]]), at the level of **L1**, wrapped in a fibrous capsule, perirenal fat and the renal fascia (s4).
+# Job 1: filter the plasma
+The kidney ==filters blood plasma== and removes (s6): **metabolic wastes**, **endogenous hormones** (in excess), **exogenous chemicals** (toxic substances, therapeutic drugs) and **free radicals** (detoxified). Then it **excretes** them in the urine. What it does *not* throw out matters as much: glucose, albumin and red cells stay in the blood of a healthy person.
+# The three nitrogenous wastes
+A **waste** is anything useless or present in excess; a **metabolic waste** is one the body itself produces (s7). The three nitrogenous wastes each come from a different molecule. **Urea**: proteins → amino acids → the NH₂ group is removed → **ammonia** → the **liver** turns ammonia into urea. **Uric acid**: from the breakdown of **nucleic acids**. **Creatinine**: from the breakdown of **creatine phosphate** in muscle.
+# Abnormal urine
+Six things should not be in urine (s8): **albumin** (albuminuria), **glucose** (glucosuria), **red cells** (haematuria), **white cells** (pyuria), **ketones** (acetonuria) and **proteins** (proteinuria). Urea, creatinine, uric acid and sodium, on the other hand, are normal.
+# Job 2: blood homeostasis
+The kidney keeps four properties of the blood stable (s9): ==blood volume and pressure, osmolarity, electrolyte concentrations, and acid–base balance (H⁺/HCO₃⁻)==. It does **not** set the PaCO₂: that is the lungs' job.
+# Job 3: whole-body homeostasis
+Beyond the blood, the kidney (s10): regulates **acid–base** balance, secretes [[erythropoietin]] (EPO) for red-cell production, takes part in [[calcitriol]] (active vitamin D) synthesis to regulate calcium, and in **starvation** makes glucose from amino acids ([[gluconeogenesis]]). It also clears hormones and detoxifies free radicals (s22).
+# EPO: the oxygen sensor
+In hypoxia, for example in severe anaemia, the kidney can raise EPO production ==more than 100-fold== (s11). The sensor is [[HIF]] (hypoxia-inducible factor): with normal O₂ it is degraded; in hypoxia it survives and switches on EPO (Nobel Prize 2019, Kaelin, Ratcliffe, Semenza) (s14, s16). Low O₂ → kidney → EPO → bone marrow → more red cells → O₂ back to normal → EPO falls: a **negative feedback** (s16).
+# Vitamin D: two hydroxylations
+UVB light turns 7-dehydrocholesterol in the skin into cholecalciferol (vitamin D₃), which also comes from food. The **liver** adds the first OH (25-hydroxylase) → 25-hydroxyvitamin D₃; the **kidney** (proximal tubule) adds the second (==1-alpha-hydroxylase==) → **1,25-dihydroxyvitamin D₃ = calcitriol**, the active form (s17). Calcitriol raises the absorption of calcium by the gut, and PTH raises the reabsorption of calcium by the kidney, keeping serum calcium at 8.5–10.2 mg/dL (s18–20).
+@chain How the kidney fixes anaemia
+- severe anaemia → less O₂ reaches the kidney
+- HIF is no longer degraded
+- **EPO ↑** (up to more than 100-fold)
+- bone marrow makes more red cells
+- O₂ delivery back to normal → EPO falls (negative feedback)
+@picture The kidney is a **city water-treatment plant that also runs a small factory**: it takes in all the city's water (plasma), throws out the dirt (wastes, drugs), keeps the water level and salt content right (homeostasis), and on the side makes two products: EPO and active vitamin D.
+@cya
+- Name the 4 parts of the urinary system and the job of each.
+- What does the kidney remove from plasma? Name 3 things it does NOT remove.
+- Where does each nitrogenous waste come from?
+- Which 4 properties of blood does the kidney regulate? Which one does it not?
+- How much can EPO rise in hypoxia, and what senses the hypoxia?
+- Which organ adds each OH group to vitamin D?
+@goal list what the kidney <b>removes</b> (and what it keeps), the <b>origin of the 3 nitrogenous wastes</b>, the <b>4 blood properties</b> it regulates, and its <b>whole-body jobs</b> (EPO, calcitriol, gluconeogenesis).
+@sec The urinary system (slides 3–5)
+key: Kidneys make urine, ureters carry it, the bladder stores it, the urethra lets it out.
+cue: The 4 parts and their job? | Where are the kidneys?
+tags: []
+| Part | Job |
+| **kidneys** | urine formation |
+| **ureters** | carry urine from the kidneys to the bladder |
+| **bladder** | store urine until it is voided |
+| **urethra** | carry urine out of the body |
+- [fc Position] **retroperitoneal**, at the level of **L1**, behind the peritoneum; fibrous capsule, perirenal fat capsule, renal fascia (s4)
+@sec Function 1: filter the plasma (slides 6–8)
+key: Wastes, excess hormones, toxins and drugs go out; glucose, albumin and red cells stay in.
+cue: What is removed? | What is NOT removed? | Origin of urea, uric acid, creatinine? | Abnormal urine?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q4–5 · JUN 2023 Q1–2 · RESIT 2023 Q6 · FINAL"]]
+| Removed (slide 6) | Not removed (healthy kidney) |
+| **nitrogenous metabolic wastes** | **glucose** (abnormal in urine) |
+| **endogenous hormones** in excess | **albumin** (abnormal in urine) |
+| **exogenous chemicals**: toxins, drugs | **red blood cells** (abnormal in urine) |
+| free radicals (detoxified) | |
+---
+| Nitrogenous waste (slide 7) | Comes from |
+| **urea** | proteins → amino acids → NH₂ removed → **ammonia** → converted by the **liver** |
+| **uric acid** | catabolism of **nucleic acids** |
+| **creatinine** | catabolism of **creatine phosphate** (muscle) |
+| Abnormal in urine (slide 8) | Name |
+| albumin | **albuminuria** |
+| glucose | **glucosuria** |
+| erythrocytes | **haematuria** |
+| leukocytes | **pyuria** |
+| ketones | **acetonuria** |
+| proteins | **proteinuria** |
+box rem REMEMBER:
+  > Normal in urine: **urea, creatinine, uric acid, sodium** (JUN 2023 Q2). Glucose in urine is abnormal.
+@sec Function 2: blood homeostasis (slide 9)
+key: Volume and pressure, osmolarity, electrolytes, acid–base. Not PaCO₂.
+cue: The 4 blood properties?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q8 · JUN 2023 Q4 · RESIT 2023 Q1 · FINAL Q15, Q17"]]
+- **blood volume and pressure** · **osmolarity** · **electrolytes** (ions) · **acid–base** (H⁺/HCO₃⁻)
+- ✗ **PaCO₂**: set by the lungs, not the kidney.
+box cwp CHECK WITH PROF:
+  > JUN 2023 Q4 asks "**blood** homeostasis" and offers vitamin D synthesis. On slide 9 blood homeostasis is the 4 items above; vitamin D is on slide 10 (**general** homeostasis). We answer osmolarity, volume and pressure, electrolytes. MT 2025 Q6 asks "homeostasis" without "blood": there, RAAS, gluconeogenesis, waste removal and EPO can all count.
+@sec Function 3: whole-body homeostasis (slides 10–22)
+key: EPO, calcitriol, acid–base, gluconeogenesis in starvation, clearing hormones.
+cue: EPO in hypoxia? | Which enzyme does the kidney add to vitamin D? | When does the kidney make glucose?
+tags: []
+| Job (slides 10, 22) | Detail |
+| **erythropoietin** | stimulates red-cell production; ↑ **more than 100-fold** in hypoxia (severe anaemia) (s11); sensor = HIF (s14–16) |
+| **calcitriol** | liver: 25-hydroxylase → 25-OH-D₃; **kidney** (proximal tubule): **1-alpha-hydroxylase** → 1,25-(OH)₂-D₃ (s17) |
+| **acid–base** | regulates H⁺/HCO₃⁻ (see R6) |
+| **gluconeogenesis** | glucose from amino acids **in starvation**; kidney and liver each recycle lactate from red cells (s21) |
+| clearance | clears hormones, detoxifies free radicals |
+flow: hypoxia > HIF stable > !EPO ↑ > erythropoiesis > O₂ restored > EPO ↓
+@memo
+- Removed: **creatinine, uric acid, urea**, hormones in excess, toxins, drugs. ✗NOT glucose, albumin, red cells.
+- Urea ← ammonia (liver) ← proteins · uric acid ← **nucleic acids** · creatinine ← **creatine phosphate**.
+- Blood homeostasis: **volume/pressure, osmolarity, electrolytes, pH**. ✗NOT PaCO₂ (lungs).
+- Normal urine: urea, creatinine, uric acid, Na⁺. ✗NOT glucose.
+- EPO ↑ **> 100-fold** in hypoxia; kidney adds the **1-alpha** OH to vitamin D.
+@trap
+- {tp TRAP} "Blood homeostasis" (slide 9) is narrower than "general homeostasis" (slide 10): EPO, vitamin D and gluconeogenesis belong to the second.
+- {tp TRAP} PaCO₂ is always the wrong option in a kidney homeostasis question.
+- {tp TRAP} Natriuria (sodium in urine) is normal; albuminuria, glucosuria and haematuria are not (class test 2026).
+@in3 The kidney filters plasma and excretes nitrogenous wastes (urea from ammonia via the liver, uric acid from nucleic acids, creatinine from creatine phosphate), excess hormones, toxins and drugs, while glucose, albumin and red cells stay in the blood. It keeps blood volume and pressure, osmolarity, electrolytes and acid–base stable (not PaCO₂). For the whole body it makes EPO (more than 100-fold in hypoxia, via HIF), adds the 1-alpha OH that makes calcitriol, and makes glucose from amino acids in starvation.
+@cards
+# Filtering
+- The kidneys lie behind the peritoneum: they are {{retroperitoneal}}.
+- The kidneys lie at the level of the vertebra {{L1}}.
+- The liver converts ammonia into {{urea}}.
+- Uric acid comes from the catabolism of {{nucleic acids}}.
+- Creatinine comes from the catabolism of {{creatine phosphate}}.
+- Glucose in the urine is called {{glucosuria}}.
+- White cells in the urine is called {{pyuria}}.
+- Ketones in the urine is called {{acetonuria}}.
+# Homeostasis
+- The kidney regulates blood volume and pressure, osmolarity, electrolytes and {{acid–base}} balance.
+- PaCO₂ is regulated by the {{lungs}}, not the kidneys.
+- In hypoxia, EPO production can rise more than {{100}}-fold.
+- The oxygen sensor that switches on EPO is {{HIF}} (hypoxia-inducible factor).
+- The kidney adds the second OH to vitamin D with {{1-alpha}}-hydroxylase.
+- The active form of vitamin D is {{calcitriol}}.
+- The kidney makes glucose from amino acids during {{starvation}}.

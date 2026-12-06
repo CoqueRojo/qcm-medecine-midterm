@@ -1,0 +1,104 @@
+@where First lecture of bioenergetics. The body needs **energy** for normal function (homeostasis), **growth** and **repair**. This sub-module asks where that energy comes from (food), how it is carried (ATP), and how intake and spending are balanced (B5).
+@story
+# Energy from food
+Nutrients bring **chemical energy**, which drives the body's metabolic reactions and keeps **homeostasis**: normal function, growth and repair (s2). [[Metabolism]] is ==the sum of all body chemical reactions==, an **energy-balancing act** between catabolic and anabolic reactions (s3).
+# Break down, build up
+[[Catabolism]] ==breaks down larger molecules into smaller ones==. Catabolic reactions provide more energy than they consume: they are **exergonic** (release energy) and liberate heat (**exothermic**). [[Anabolism]] ==builds up smaller molecules into larger ones==. Anabolic reactions consume more energy than they produce: they are **endergonic**, and consume or absorb heat (**endothermic**) (s4).
+# ATP, the energy carrier
+The molecule that takes part most often in energy exchanges in living cells is [[ATP]] (adenosine triphosphate), the ==main energy carrier in cells== (s8–9). It is adenine + ribose + three phosphates (C₁₀H₁₆N₅O₁₃P₃), the last phosphates joined by ==high-energy bonds==; with one phosphate it is AMP, with two ADP (s10). ATP ==couples== energy-releasing catabolic reactions to energy-requiring anabolic ones: catabolism (complex molecules such as glycogen, proteins, triglycerides → simple ones such as glucose, amino acids, glycerol, fatty acids) makes ATP from ADP + P and releases heat; anabolism spends ATP to build complex molecules (s8, s11). ATP ==temporarily== stores and transfers this energy (s11). The exact reactions that occur depend on ==which enzymes are active== in a particular cell at a particular time (s8).
+# What a nutrient is
+A [[nutrient]] is ==any ingested chemical used for growth, repair or maintenance== of the body (s12), a food or liquid that supplies the body's metabolic needs (s5). Nutrients include a necessary chemical (Na⁺ and other minerals, for **normal function**), a substance that provides **energy** (lipids, carbohydrates like glucose), something that helps **growth** (vitamins), and a substance that **repairs** or maintains (proteins, amino acids) (s6–7). There are six families: carbohydrates, fats, proteins, minerals, vitamins and water (s12).
+# Macro and micro
+==Macronutrients== must be consumed in relatively **large quantities**: **water**, carbohydrates, lipids and proteins. ==Micronutrients== are required only in **small quantities**: vitamins and minerals (s13–14).
+# Essential vs RDA
+[[Essential nutrients]] ==cannot be synthesised in the body== and must be consumed in the diet: minerals (calcium, phosphorus, magnesium, iron, zinc, iodine, selenium…), most vitamins (A, C, D, E, K, B-complex), **nine amino acids**, two fatty acids (linoleic acid, omega-6, and alpha-linolenic acid, omega-3) and water (s15–16). The [[RDA]] (recommended daily allowance) is a safe estimate of the daily intake that meets the nutritional needs of most healthy people. Essential nutrients are a **biological concept** that says **which** nutrients are needed, the same for all humans; the RDA is a **public-health guideline** that says **how much**, varying with age, sex, pregnancy and other factors (s17).
+# Calories
+A calorie measures the ==capacity to do biological work==: the heat needed to raise **1 g of water by 1 °C**. 1000 calories = 1 **kilocalorie** (kcal) in physiology = 1 **Calorie** in dietetics; ×4.18 gives kJ (313 Cal = 1308 kJ) (s18). Per gram: ==fat 9== kcal, ==alcohol 7==, carbohydrate 4, protein 4 (s19). Sugar and alcohol are **"empty" calories**: they provide few nutrients and suppress appetite. Good nutrition needs a **large variety** of foods covering essential proteins, lipids, vitamins and minerals (s19–20).
+@chain Where the energy goes
+- food: carbohydrates, fats, proteins (chemical energy)
+- **catabolism** breaks them down (exergonic, heat)
+- energy stored in **ATP** (from ADP + P)
+- **anabolism** spends ATP to build glycogen, proteins, triglycerides
+@picture Catabolism is **demolishing a house** and selling the bricks: you earn money (ATP). Anabolism is **building a new house**: it costs money. ATP is the cash carried between the two sites, and spent quickly.
+@cya
+- Define metabolism. Is catabolism exergonic or endergonic?
+- Draw ATP: what are its parts, and where are the high-energy bonds?
+- List the macronutrients. Is water one? Are vitamins?
+- Essential nutrient vs RDA: which says "which" and which says "how much"?
+- Give the kcal per gram of fat, alcohol, carbohydrate and protein.
+@goal tell <b>catabolism</b> (exergonic) from <b>anabolism</b> (endergonic), explain how <b>ATP</b> couples them, sort nutrients into <b>macro</b> (water, carbs, lipids, proteins) and <b>micro</b> (vitamins, minerals), and know <b>9 / 7 / 4 / 4 kcal per gram</b>.
+@sec Metabolism and ATP (slides 2–11)
+key: Catabolism releases energy, anabolism uses it, ATP carries it between them.
+cue: Metabolism? | Catabolism? | Anabolism? | Parts of ATP? | What decides which reactions occur?
+tags: []
+| | Catabolism | Anabolism |
+| does | large → **small** molecules | small → **large** molecules |
+| energy | provides > consumes | consumes > produces |
+| type | **exergonic**, exothermic | **endergonic**, endothermic |
+| ATP | **made** from ADP + P | **spent** |
+- [fc ATP] adenine + ribose + **3 phosphates**, 2 **high-energy bonds** · AMP → ADP → ATP (s10)
+- [fc Role] **temporarily** stores energy from catabolism and transfers it to anabolism (s11)
+- [fc Which reactions] depends on the **enzymes active** in that cell at that time (s8)
+@sec Nutrients: macro and micro (slides 5–14)
+key: Water, carbohydrates, lipids and proteins in large amounts; vitamins and minerals in small amounts.
+cue: Define nutrient | 6 families? | Macronutrients? | Micronutrients? | What is each for?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q10, Q12 · class 2026"]]
+| Nutrient | Amount | Mainly for (slides 6–7) |
+| **carbohydrates** | macro | **energy** (glucose) |
+| **lipids** | macro | **energy** |
+| **proteins** | macro | **growth and repair** |
+| **water** | macro | — |
+| **vitamins** | micro | **growth** |
+| **minerals** (Na⁺…) | micro | **normal function** |
+- [fc Definition] any ingested chemical used for **growth, repair or maintenance** (s12)
+- [fc Not a nutrient] CO₂ is a chemical **waste**, with water and heat (s5)
+@sec Essential nutrients, RDA, calories (slides 15–20)
+key: Essential = cannot be made; RDA = how much; fat 9, alcohol 7, carbs and protein 4 kcal/g.
+cue: Essential nutrients? | Essential vs RDA? | Define a calorie | kcal per gram? | Empty calories?
+tags: [["ex", "◎ EXAM-TESTED · JUN 2023 Q3"]]
+| Essential nutrients | RDA |
+| **biological concept** | **public-health** guideline |
+| **which** nutrients are needed | **how much** is needed |
+| same for all humans | varies with age, sex, pregnancy |
+- [fc Essential list] minerals · most vitamins (A, C, D, E, K, B) · **9 amino acids** · linoleic (ω-6) and α-linolenic (ω-3) acids · water (s15)
+- [fc Calorie] heat to raise **1 g of water by 1 °C**; 1 kcal = 1 Calorie = **4.18 kJ** (s18)
+### fat 9 · alcohol 7 · carbohydrate 4 · protein 4 kcal/g
+- [fc In kJ] × 4.18 → fat ≈ **38 kJ/g**, glucose ≈ **17 kJ/g**: this is what indirect calorimetry uses (JUN 2023 Q3)
+- [fc Empty] sugar and alcohol: **few nutrients**, suppress appetite (s19)
+box mn MNEMONIC:
+  > 9 essential amino acids, **"PVT TIM HaLL"**: Phenylalanine, Valine, Threonine, Tryptophan, Isoleucine, Methionine, Histidine, Leucine, Lysine (s16).
+box clin THE PROF SAID:
+  > Proteins are for growth and repair, **not** the main energy source. **Water** is a critical nutrient. Too much vitamin D → hypercalcaemia → heart problems. Alcohol gives 7 kcal/g: cutting it is an efficient way to lose weight.
+@memo
+- Catabolism = **exergonic** (energy + heat out) · anabolism = **endergonic**.
+- ATP: adenine + ribose + 3 P, 2 high-energy bonds; stores energy **temporarily**.
+- Macro: **water**, carbs, lipids, proteins · micro: vitamins, minerals. ✗NOT CO₂ · ✗NOT "vitamins are macro".
+- Essential = **which** (cannot be made) · RDA = **how much**.
+- kcal/g: fat **9**, alcohol **7**, carbs **4**, protein **4** → fat 38 kJ/g, glucose 17 kJ/g. ✗NOT "carbohydrates 38 kJ/g".
+@trap
+- {tp TRAP} Water **is** a macronutrient: it is needed in large quantities, even though it gives no calories.
+- {tp TRAP} 38 kJ/g belongs to **fat**; glucose and protein are about 17 kJ/g.
+- {tp TRAP} "Calorie" with a capital C on food labels = 1 kcal = 1000 calories.
+@in3 Metabolism balances catabolism, which breaks big molecules into small ones and releases energy and heat, against anabolism, which builds big molecules and consumes energy; ATP (adenine, ribose and three phosphates with two high-energy bonds) stores that energy temporarily and carries it between them. Food supplies six nutrient families: macronutrients (water, carbohydrates, lipids, proteins) and micronutrients (vitamins, minerals); essential nutrients cannot be made by the body, the RDA says how much is needed, and fat gives 9 kcal/g, alcohol 7, carbohydrate and protein 4.
+@cards
+# Metabolism
+- Metabolism is the sum of all body {{chemical}} reactions.
+- Catabolic reactions are {{exergonic}}: they release energy.
+- Anabolic reactions are {{endergonic}}: they consume energy.
+- ATP stands for adenosine {{triphosphate}}.
+- ATP contains two {{high-energy}} bonds.
+- ATP {{temporarily}} stores and transfers energy.
+- The reactions in a cell depend on which {{enzymes}} are active.
+# Nutrients
+- A nutrient is any ingested chemical used for growth, repair or {{maintenance}}.
+- Water is a {{macronutrient}}.
+- Vitamins and minerals are {{micronutrients}}.
+- Proteins are mainly used for growth and {{repair}}.
+- Essential nutrients cannot be {{synthesised}} in the body.
+- The body needs {{nine}} essential amino acids.
+- The RDA defines how {{much}} of a nutrient is needed.
+# Calories
+- One calorie raises the temperature of 1 g of water by {{1}} °C.
+- 1 kcal equals {{4.18}} kJ.
+- Fat provides {{9}} kcal per gram.
+- Alcohol provides {{7}} kcal per gram.

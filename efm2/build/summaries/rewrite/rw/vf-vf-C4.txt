@@ -1,0 +1,115 @@
+@where C3 showed how the airways resist the flow. This chapter is the third link of the chain: how much of each breath really reaches the alveoli, and what that air contains. C5 then follows the gas across the membrane.
+@story
+# Every breath pays a toll
+A normal breath moves about **500 mL** (tidal volume). The first **150 mL** only fill the airways, the [[dead space]], and never reach the alveoli (s25).
+# Two ventilations, one counts
+At 15 breaths a minute, **minute ventilation** is 15 × 500 = **7.5 L/min**, but **alveolar ventilation** is 15 × (500 − 150) = **5.25 L/min**. Only the second one takes part in gas exchange (s25).
+# The fast, shallow trap
+A patient breathing 30 times a minute with 250 mL breaths also moves 7.5 L/min. But each breath is mostly dead space: 30 × (250 − 150) = only **3 L/min** reach the alveoli. The breathing looks busy, yet the patient hypoventilates (s30).
+# What is in the air
+Dry air at sea level is at **760 mmHg**, with 21 % O₂ and 79 % N₂. By [[Dalton's law]] each gas has its own partial pressure = fraction × total, so dry air has a PO₂ of about **160 mmHg** (s27).
+# The water tax
+In the airways the air is warmed to 37 °C and **saturated with water vapour**, which takes **47 mmHg** of the total. So inspired PO₂ = 0.21 × (760 − 47) ≈ ==150 mmHg==. In the alveoli, PO₂ falls to about **100** and PCO₂ is **40** (s26, s28).
+# CO₂ is the mirror
+==PaCO₂ is the mirror of alveolar ventilation==: breathe too little and PaCO₂ rises (opioid overdose); breathe too much and it falls, giving a respiratory alkalosis with tingling and dizziness (panic attack) (s29, s30).
+@chain An opioid overdose
+- respiratory drive ↓
+- **alveolar ventilation ↓**
+- PACO₂ **↑** and PAO₂ **↓**
+- **hypercapnia** + hypoxaemia
+- A–a gradient **normal** (the lung itself is fine)
+@picture Dead space is the **straw** of a drink: each sip must first fill the straw before any drink reaches your mouth. Take tiny sips and you only ever drink the straw.
+@cya
+- Calculate V̇E and V̇A for 15 breaths of 500 mL.
+- Why is inspired PO₂ 150 mmHg and not 160?
+- Give the PO₂ and PCO₂ in alveolar gas, and in hypoventilation.
+- What does a high PaCO₂ tell you?
+@goal calculate V̇E, V̇A and PiO₂, give the normal partial pressures, and read PaCO₂ as the mirror of alveolar ventilation.
+@sec Minute vs alveolar ventilation
+key: Only the air that goes past the dead space reaches the alveoli.
+cue: Normal VT, VD and rate? | Formula for V̇E? For V̇A? | Calculate both for 15 × 500 mL.
+tags: []
+| Term (slide 25) | Normal value | Meaning |
+| **tidal volume** (VT) | ≈ **500 mL** | air moved per breath |
+| **dead space** (VD) | ≈ **150 mL** | air that never reaches the alveoli |
+| **respiratory rate** (R) | **12–20**/min | breaths per minute |
+### V̇E = R × VT   ·   V̇A = R × (VT − VD) = V̇E − V̇D
+- [fc Example] 15 × 500 mL = **7.5 L/min** (V̇E); 15 × (500 − 150) = **5.25 L/min** (V̇A)
+box trap ⚠ TRAP:
+  > **Fast and shallow**: 30 × 250 mL = 7.5 L/min looks normal, but V̇A = 30 × (250 − 150) = only **3 L/min** (s30). A normal V̇E can hide hypoventilation.
+@sec Inspired air
+key: Fraction × total gives each partial pressure; water vapour takes 47 mmHg before oxygen gets its share.
+cue: State Dalton's law. | PO₂ of dry air? | Why subtract 47? | PiO₂?
+tags: []
+- [fc Dry air] sea level: total **760 mmHg**; O₂ **21 %**, N₂ 79 %, CO₂ ≈ 0.04 %; FiO₂ = **0.21** (s27)
+- [fc Dalton] each gas has its own partial pressure = **fraction × total**; the partial pressures add up to the total (s26, s27)
+- [fc Dry PO₂] 0.21 × 760 ≈ **160 mmHg** (and PN₂ ≈ 600)
+- [fc Wet air] warmed to 37 °C and saturated: **PH₂O = 47 mmHg** → subtract it first (s28)
+### PiO₂ = 0.21 × (760 − 47) ≈ 150 mmHg
+fig: S2.1
+@sec Partial pressures: normal vs hypoventilation
+key: Hypoventilation raises CO₂ and lowers O₂ in the alveoli and in the arteries alike.
+cue: Normal alveolar PO₂ and PCO₂? | Mixed venous? | Values in hypoventilation?
+tags: []
+| mmHg (slide 29) | Normal PO₂ | Normal PCO₂ | Hypoventilation PO₂ | Hypoventilation PCO₂ |
+| **inspired** (wet) | 150 | 0 | 150 | 0 |
+| **alveolar** = **arterial** | **100** | **40** | **80** | **60** |
+| **mixed venous** | 40 | 46 | 36 | 66 |
+box mn REMEMBER:
+  > **100 / 40 in, 40 / 46 back**: the arteries leave with PO₂ 100 and PCO₂ 40; the veins come back with PO₂ 40 and PCO₂ 46.
+@sec PaCO₂, the mirror of alveolar ventilation
+key: Halve the alveolar ventilation and PaCO₂ doubles; double it and PaCO₂ halves.
+cue: V̇A halved → PaCO₂? pH? | V̇A doubled → ? | Example of each?
+tags: []
+| Alveolar ventilation | PaCO₂ | pH | Example |
+| **halved** | 40 → **80** mmHg | **acidosis** | opioid overdose |
+| normal | 40 mmHg | 7.40 | — |
+| **doubled** | 40 → **20** mmHg | **alkalosis** | panic attack (tingling) |
+- [fc Law] **PCO₂ ∝ CO₂ production / alveolar ventilation** (s29): with a constant CO₂ production, PaCO₂ moves in the opposite direction to V̇A.
+@sec When ventilation fails
+key: Four failures; two of them keep a normal A–a gradient.
+cue: The 4 failures, what each does and an example? | Which ones have a normal A–a gradient?
+tags: []
+| If this fails (slide 30) | What happens | Clinical example |
+| **↓ alveolar ventilation** | PaCO₂ ↑ and PAO₂ ↓ → hypercapnia + hypoxaemia, **A–a gradient normal** | **opioid overdose** → patient 1 |
+| **fast, shallow breathing** | VT close to the dead space → V̇A falls even if V̇E looks normal | exhaustion, rib fractures: 30 × (250 − 150) mL = only 3 L/min |
+| **↓ inspired PO₂** | PiO₂ ↓ → PAO₂ ↓ → hypoxaemia, **A–a gradient normal** | **high altitude**: top of Everest PiO₂ ≈ 43 mmHg |
+| **hyperventilation** | PaCO₂ ↓ → **respiratory alkalosis** (tingling, dizziness) | **panic attack**, pain, early asthma |
+note: The A–a gradient is explained in C8.
+@memo
+- V̇E = R × VT = **7.5 L/min**; V̇A = R × (VT − 150) = **5.25 L/min**. ✗NOT the same thing.
+- PiO₂ = 0.21 × (760 − **47**) ≈ **150**. ✗NOT 160 (that is dry air).
+- Alveolar / arterial: PO₂ **100**, PCO₂ **40**; mixed venous: **40 / 46**.
+- Hypoventilation: PAO₂ **80**, PACO₂ **60**, A–a gradient **normal**.
+- High PaCO₂ = **not enough** ventilation. ✗NOT too much.
+@trap
+- {tp TRAP} A normal minute ventilation does **not** mean a normal alveolar ventilation: fast, shallow breaths mostly fill the dead space.
+- {tp TRAP} Hypoventilation and high altitude both cause hypoxaemia with a **normal** A–a gradient; the lung itself is healthy.
+@in3 Minute ventilation is R × VT (15 × 500 = 7.5 L/min), but only alveolar ventilation, R × (VT − 150 mL dead space) = 5.25 L/min, takes part in gas exchange, so fast shallow breathing can hide hypoventilation. By Dalton's law and after subtracting 47 mmHg of water vapour, inspired PO₂ = 0.21 × (760 − 47) ≈ 150 mmHg; alveolar gas has PO₂ 100 and PCO₂ 40. PaCO₂ is the mirror of alveolar ventilation: hypoventilation (opioids) raises it to 60–80 mmHg with a normal A–a gradient, hyperventilation (panic) lowers it and causes a respiratory alkalosis.
+@cards
+# Volumes
+- Normal tidal volume is about {{500}} mL.
+- The anatomical dead space is about {{150}} mL.
+- Normal respiratory rate is {{12–20}} breaths per minute.
+- Minute ventilation for 15 breaths of 500 mL is {{7.5}} L/min.
+- Alveolar ventilation for 15 breaths of 500 mL is {{5.25}} L/min.
+- V̇A = R × (VT − {{VD}}).
+- 30 breaths of 250 mL give an alveolar ventilation of only {{3}} L/min.
+# Inspired air
+- Each gas has its own partial pressure = fraction × total: this is {{Dalton's}} law.
+- Total pressure of air at sea level is {{760}} mmHg.
+- FiO₂ in room air is {{0.21}}.
+- Water vapour pressure at 37 °C is {{47}} mmHg.
+- Inspired PO₂ is about {{150}} mmHg.
+- The PO₂ of dry air at sea level is about {{160}} mmHg.
+# Partial pressures
+- Normal alveolar PO₂ is about {{100}} mmHg.
+- Normal alveolar PCO₂ is {{40}} mmHg.
+- Mixed venous PCO₂ is {{46}} mmHg.
+- In alveolar hypoventilation, PACO₂ rises to about {{60}} mmHg.
+# Clinic
+- A high PaCO₂ means {{not enough}} ventilation.
+- Halving the alveolar ventilation raises PaCO₂ from 40 to {{80}} mmHg.
+- Hyperventilation causes a respiratory {{alkalosis}}.
+- At the top of Everest, inspired PO₂ is about {{43}} mmHg.
+- In hypoventilation from opioids, the A–a gradient stays {{normal}}.

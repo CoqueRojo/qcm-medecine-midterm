@@ -1,0 +1,114 @@
+@figs none
+@where C8 found the mechanism of low oxygen. This last respiratory chapter puts everything together: the two big patterns of lung disease, the first hour of any breathing emergency, and the answer to the three patients of the opening puzzle. Part E then starts the digestive system.
+@story
+# Obstruction: hard to empty
+**Obstructive** disorders (asthma, COPD exacerbation, large-airway lesions such as a tumour or stenosis) make it hard to get air **out**. The key spirometry sign is a ==low FEV₁/FVC==. Air is trapped, so **RV and FRC rise** (hyperinflation). A bronchodilator response of **≥ 12 % and ≥ 200 mL** suggests reversibility: asthma (s60, s61).
+# The danger sign in asthma
+Early in an attack the blood gas shows hypoxaemia with an increased A–a gradient and a **low PaCO₂**. A PaCO₂ that becomes normal or rises means ==fatigue==: a danger sign (s60).
+# Restriction: a smaller lung
+**Restrictive** disorders make the lung smaller: the main finding is a **↓ TLC**, with a ↓ FVC and a normal or ↑ FEV₁/FVC. The cause is either the **lung tissue** (fibrosis, ARDS, oedema: stiff lung, fast shallow breathing, increased A–a) or **outside the lung** (pleura, chest wall, neuromuscular disease: hypoventilation and hypercapnia, A–a normal at first) (s62, s63).
+# The first hour
+For any acute respiratory disorder: **1** stabilise with ABC, **2** monitor continuously (SpO₂, RR, HR, BP, ETCO₂), **3** give O₂ to a target SpO₂ (**92–96 %**, or **88–92 %** if CO₂ retention is a risk), **4** treat the mechanism, **5** escalate early to NIV or intubation (s64, s65).
+# The puzzle solved
+All three patients had the same PaO₂ of 52. The **opioid** patient has a high PaCO₂ and a **normal** A–a gradient: pure hypoventilation → airway, bag-mask, naloxone. The **asthma** patient has a **high** gradient that improves with O₂: low V/Q → O₂, salbutamol + ipratropium, steroids. The **pneumonia** patient has a **high** gradient that barely rises with O₂: shunt → high-flow O₂, antibiotics, consider CPAP (s66).
+# The take-home message
+Four components can fail: control and pump, airways, alveoli–capillaries, blood. Find the failing one first, because ==oxygen treats the number, not the cause== (s66, s67).
+@chain An asthma attack that tires
+- bronchospasm → **low V/Q**
+- hypoxaemia, A–a **↑**
+- fast breathing → PaCO₂ **low** (early)
+- muscles tire → PaCO₂ **normal, then rising**
+- **danger sign** → escalate (NIV, intubation)
+@picture **Obstruction** = a bottle with a narrow neck: full, but slow to empty (air trapping). **Restriction** = a smaller bottle: it empties fast, but holds less.
+@cya
+- Give the key spirometry finding in obstruction and in restriction, and the lung volumes in each.
+- What bronchodilator response suggests asthma? What is the danger sign on the blood gas?
+- Give the 5 first-hour priorities and the two SpO₂ targets.
+- Solve the three patients: A–a gradient, mechanism and first treatment of each.
+@goal tell obstruction from restriction, recognise the danger sign in asthma, give the first-hour priorities and O₂ targets, and solve the three patients of the lecture.
+@sec Obstruction vs restriction
+key: Obstruction lowers the FEV₁/FVC ratio and traps air; restriction lowers the TLC with a normal ratio.
+cue: Examples of each? | Key spirometry finding? | Lung volumes? | Blood gas? | First steps?
+tags: []
+fig: S1.1
+| | Obstructive (slides 60–61) | Restrictive (slides 62–63) |
+| **examples** | asthma, COPD exacerbation, large-airway lesion (tumour, stenosis) | **lung**: fibrosis, ARDS, oedema · **outside**: effusion, pneumothorax, kyphoscoliosis, obesity, neuromuscular disease |
+| **key finding** | **↓ FEV₁/FVC** | **↓ TLC** (↓ FVC, FEV₁/FVC normal or ↑) |
+| **lung volumes** | **↑ RV and ↑ FRC** = air trapping, hyperinflation | TLC and VC decreased |
+| **reversibility** | bronchodilator response **≥ 12 % and ≥ 200 mL** → asthma | — |
+| **blood gas** | early: hypoxaemia, ↑ A–a, **low PaCO₂**; normal or rising PaCO₂ = **fatigue** | lung: ↑ A–a · outside the lung: hypercapnia, A–a normal at first |
+| **first steps** | inhaled bronchodilators, systemic corticosteroids, controlled O₂ | treat the cause (drain an effusion), lung-protective ventilation in ARDS, O₂ to target |
+box trap ⚠ TRAP:
+  > In an asthma attack, a **normal** PaCO₂ is not reassuring: the patient should be blowing it off. Normal or rising = **fatigue** (s60).
+- {bs BEYOND THE SLIDES} Obstruction is usually defined by an FEV₁/FVC below 0.7.
+@sec The first hour: any acute respiratory disorder
+key: Stabilise, monitor, oxygen to a target, treat the mechanism, escalate early.
+cue: The 5 priorities? | SpO₂ target for most patients? For CO₂ retainers? | What is in A, B and C?
+tags: []
+| Priority (slide 64) | What to do |
+| **1. stabilise** | Airway, Breathing, Circulation (**ABC**) |
+| **2. monitor continuously** | SpO₂, RR, HR, BP, and ETCO₂ when available |
+| **3. oxygen to a target SpO₂** | most patients **92–96 %** (some guidelines 94–98 %); risk of CO₂ retention (COPD) **88–92 %** until the ABG |
+| **4. treat the mechanism** | bronchospasm → bronchodilators · pulmonary oedema → diuretics · pneumonia → antibiotics · pulmonary embolism → anticoagulation |
+| **5. escalate early** | if no improvement: non-invasive ventilation (**NIV**) or intubation and mechanical ventilation |
+---
+| ABC (slide 65) | Check | Act |
+| **A**irway | keep it open | suction, remove obstruction, protect the cervical spine in trauma; intubate if the patient cannot protect the airway |
+| **B**reathing | RR, depth, pattern, SpO₂ | oxygen to target; support ventilation if inadequate (bag-mask, NIV, ventilator) |
+| **C**irculation | pulse, BP, rhythm | IV access; treat shock (fluids, vasopressors); monitor for arrhythmias |
+@sec The three patients solved
+key: Same PaO₂, three mechanisms, three treatments.
+cue: For each patient: A–a, mechanism, first treatment?
+tags: []
+| Patient (slide 66) | ABG, room air | A–a gradient | Mechanism | First treatment |
+| **1** opioid overdose | pH 7.13 · PaCO₂ **75** · PaO₂ 52 | 150 − 75/0.8 ≈ 56 → **≈ 4: normal** | **hypoventilation** (control of breathing) | open the airway, bag-mask ventilation, **naloxone** |
+| **2** asthma attack | pH 7.46 · PaCO₂ 32 · PaO₂ 52 | 150 − 32/0.8 = 110 → **≈ 58: high** | **low V/Q** (airways) | O₂ to 92–96 %, **salbutamol + ipratropium**, steroids; rising PaCO₂ = fatigue |
+| **3** pneumonia | pH 7.45 · PaCO₂ 34 · PaO₂ 52 | 150 − 34/0.8 ≈ 108 → **≈ 56: high**, little rise with O₂ | **shunt** (alveoli) | **high-flow O₂**, antibiotics; consider CPAP; treat the cause |
+box rem REMEMBER:
+  > **Oxygen treats the number, not the cause.** Localise the failing component (A–a gradient, PaCO₂, response to O₂), then treat the mechanism (s66).
+@sec Take-home messages
+key: Four components can fail; find the failing one first.
+cue: The 4 components? | What assesses oxygenation, and what assesses ventilation?
+tags: []
+- [fc Components] **control and pump · airways · alveoli–capillaries · blood**: find the failing one first (s67)
+- [fc First] stabilise: ABC, oxygen, continuous SpO₂ (and ETCO₂) monitoring
+- [fc Spirometry] ↓ FEV₁/FVC = **obstruction**; ↓ TLC = **restriction**
+- [fc Monitors] SpO₂ / PaO₂ assess **oxygenation**; ETCO₂ / PaCO₂ assess **ventilation**
+- [fc A–a] normal → hypoventilation; increased → V/Q mismatch, shunt or diffusion
+- [fc Target] SpO₂ **92–96 %** (88–92 % if risk of CO₂ retention); treat the cause and escalate early
+@memo
+- Obstruction: **↓ FEV₁/FVC**, ↑ RV and FRC. ✗NOT ↓ TLC.
+- Restriction: **↓ TLC**, FEV₁/FVC normal or ↑. ✗NOT a low ratio.
+- Reversibility: **≥ 12 % and ≥ 200 mL** → asthma.
+- Asthma: normal or rising PaCO₂ = **fatigue** → escalate.
+- SpO₂ target **92–96 %**; CO₂ retainers **88–92 %**.
+- Patient 1 normal A–a (hypoventilation, naloxone) · patient 2 high A–a, responds to O₂ (low V/Q) · patient 3 high A–a, little response (shunt).
+@trap
+- {tp TRAP} Restriction can come from **outside** the lung (effusion, obesity, kyphoscoliosis, neuromuscular disease): then the A–a gradient is normal at first.
+- {tp TRAP} The same SpO₂ can hide three different mechanisms: oxygen alone fixes none of them.
+@in3 Obstruction (asthma, COPD, large-airway lesions) lowers FEV₁/FVC and traps air (↑ RV, FRC), and a bronchodilator response ≥ 12 % and ≥ 200 mL suggests asthma, where a normal or rising PaCO₂ means fatigue; restriction lowers the TLC with a normal or high ratio, from the lung (fibrosis, ARDS, oedema) or outside it (pleura, chest wall, muscles). The first hour is ABC, continuous monitoring, O₂ to 92–96 % (88–92 % in CO₂ retainers), treat the mechanism and escalate early. The three patients share a PaO₂ of 52: opioids = normal A–a hypoventilation (naloxone), asthma = high A–a low V/Q (bronchodilators), pneumonia = high A–a shunt with little response to O₂ (antibiotics, CPAP), because oxygen treats the number, not the cause.
+@cards
+# Obstruction
+- The key spirometry finding in obstruction is a low {{FEV₁/FVC}}.
+- In obstruction, RV and FRC {{rise}}: air trapping.
+- A bronchodilator response of ≥ 12 % and ≥ {{200}} mL suggests asthma.
+- In asthma, a normal or rising PaCO₂ means {{fatigue}}.
+- Early in an asthma attack, PaCO₂ is {{low}}.
+# Restriction
+- The main finding in restriction is a low {{TLC}}.
+- In restriction, FEV₁/FVC is normal or {{high}}.
+- A stiff lung gives fast, {{shallow}} breathing.
+- In restriction from outside the lung, the A–a gradient is {{normal}} at first.
+- In ARDS, use lung-{{protective}} ventilation.
+# First hour
+- The first priority is to stabilise: Airway, Breathing, {{Circulation}}.
+- Most patients get O₂ to a target SpO₂ of {{92–96}} %.
+- Patients at risk of CO₂ retention get O₂ to a target of {{88–92}} %.
+- Pulmonary oedema is treated with {{diuretics}}.
+- Pulmonary embolism is treated with {{anticoagulation}}.
+- If there is no improvement, escalate to {{NIV}} or intubation.
+# Patients
+- Patient 1 (opioid overdose) is treated with {{naloxone}}.
+- Patient 2 (asthma) has a high A–a gradient from low {{V/Q}}.
+- Patient 3 (pneumonia) has a {{shunt}}: little rise with O₂.
+- Oxygen treats the {{number}}, not the cause.

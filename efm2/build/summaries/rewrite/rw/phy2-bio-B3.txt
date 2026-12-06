@@ -1,0 +1,117 @@
+@where B2: glucose is the quick fuel, stored as only about 500 g of glycogen. The big, long-term tank is **fat**. Lecture 3 explains why fat is such a good store, what triglycerides and fatty acids are, and how fats, which hate water, travel in the blood.
+@story
+# The big tank
+An average man has ==15 % body fat==, a woman ==25 %==. A well-nourished adult meets **80 % to 90 %** of resting energy needs from fat (s2). Fat is ==superior to carbohydrates for energy storage== for two reasons: carbohydrates are hydrophilic, absorb water, expand and take up more space, whereas fat is **hydrophobic** and a more **compact** store; and fat contains ==over twice as much energy==: 9 kcal/g against 4 kcal/g for carbohydrates (s2).
+# Fat protects the other fuels
+Fat has a **glucose-sparing** effect: glucose is kept for cells that cannot use fat, like ==neurons==. It also has a **protein-sparing** effect: protein is not catabolised for fuel (s3). The **fat-soluble vitamins A, D, E and K** are absorbed with dietary fat, so eating ==less than 20 g of fat per day== risks vitamin deficiency (s3).
+# Fat is only one kind of lipid
+The word "fat" is commonly used to mean lipids, but fats are just one subgroup of lipids, the ==triglycerides==. Other lipids include waxes, sterols (steroid hormones), fat-soluble vitamins (A, D, E, K), monoglycerides, diglycerides and phospholipids. For metabolism, triglycerides are a **condensed form of usable energy** (s4).
+# Triglycerides and fatty acids
+All [[triglycerides]] are a ==glycerol backbone combined with 3 fatty acids==; the three chains are bound by **dehydration synthesis**, which releases 3 water molecules (s5). [[Fatty acids]] are **4 to 24 carbons** long. **Saturated** fatty acids have only single carbon–carbon bonds; **unsaturated** ones have double or triple bonds, either *trans* (H atoms on opposite sides, straight chain) or *cis* (H atoms on the same side, bent configuration) (s6).
+# Riding in lipoproteins
+Triglycerides are nonpolar and very hydrophobic. To travel in blood (water), they combine with carriers called [[lipoproteins]], ==produced in the liver== (s7). Every lipoprotein has a **hydrophilic outer shell** (polar proteins, plus amphipathic phospholipid and cholesterol) and a **hydrophobic inner core** carrying the triglycerides and cholesterol esters (s7). Lipoproteins vary in size, density and their amounts of cholesterol and protein (s8, s10).
+# Four classes
+By density there are four classes (s9–10): **chylomicrons** (75–1200 nm; 90 % triglyceride), **VLDL** (30–80 nm; 55 % triglyceride), **LDL** (18–25 nm; ==53 % cholesterol==) and **HDL** (5–12 nm; ==50 % protein==). The smaller the particle and the more protein it has, the denser it is.
+# Delivery truck, garbage truck
+The liver makes VLDL; VLDL loses its triglycerides to fat cells and becomes **LDL**, which ==delivers cholesterol to cells== (receptor-mediated endocytosis). The liver also makes empty **HDL** shells, which ==pick up excess cholesterol== from the tissues and bring it back to the liver, which excretes it as bile salts (s11, s14). Dietary fat travels from the gut as **chylomicrons** through the lymph; **lipoprotein lipase** removes their lipids for storage in adipocytes, and the liver disposes of the remnants (s14). So ==high LDL is a warning sign== that correlates with cholesterol deposition in arteries; it is raised by saturated fat, cigarette smoking, coffee and stress. ==High HDL is beneficial==: cholesterol is being removed from arteries and carried to the liver for disposal. The recommendation is to **increase the HDL/LDL ratio**: regular aerobic exercise; avoid smoking, saturated fats, coffee and stress (s12).
+# Fatty acids vs cholesterol
+Fatty acids (as triglycerides) are the **major fuel** (9 kcal/g), stored in adipose tissue; they give membranes flexibility and are precursors of eicosanoids (prostaglandins, leukotrienes). Cholesterol is **structural and regulatory**: ==not used for energy==; it gives membranes rigidity and stability, and is the precursor of the steroid hormones (oestrogen, testosterone, cortisol) and of **vitamin D** (s13).
+@chain Cholesterol round trip
+- liver makes **VLDL** → triglycerides go to fat cells
+- VLDL becomes **LDL** (mostly cholesterol)
+- LDL **delivers** cholesterol to cells (excess → arteries)
+- **HDL** picks up excess cholesterol from tissues
+- HDL returns to the **liver** → bile salts
+@picture Glycogen is a **wet sponge**: heavy and bulky. Fat is a **dry energy bar**: small and twice as rich. Lipoproteins are **trucks**: LDL delivers cholesterol to the houses and spills some on the road (arteries); HDL is the garbage truck that brings it back to the depot (liver).
+@cya
+- Give the body-fat % of men and women, and the share of resting energy from fat.
+- Give 2 reasons why fat stores energy better than carbohydrates.
+- What are the glucose-sparing and protein-sparing effects?
+- What is a triglyceride? Saturated vs unsaturated fatty acid?
+- Describe the structure of a lipoprotein. Where is it made?
+- Rank the 4 lipoproteins by size; which has the most cholesterol, which the most protein?
+- LDL vs HDL: job, meaning of a high level, how to improve the ratio?
+@goal explain why <b>fat</b> is the best store (hydrophobic, <b>9 kcal/g</b>), define <b>triglycerides</b> and <b>fatty acids</b>, rank the <b>4 lipoproteins</b>, and tell <b>LDL</b> (to cells, high = bad) from <b>HDL</b> (back to the liver, high = good).
+@sec Why fat (slides 2–4)
+key: Fat is compact and twice as rich; using it spares glucose for neurons and spares proteins.
+cue: Body fat ♂/♀? | % of resting energy? | 2 reasons fat stores better? | Sparing effects? | Fat-soluble vitamins?
+tags: []
+| | Fat | Carbohydrate |
+| water | **hydrophobic** → compact | hydrophilic → swells, bulky |
+| energy | **9 kcal/g** | 4 kcal/g |
+- [fc Body fat] ♂ **15 %** · ♀ **25 %**; fat covers **80–90 %** of resting energy (s2)
+- [fc Sparing] **glucose** kept for **neurons** · **protein** not burnt (s3)
+- [fc Vitamins] **A, D, E, K** absorbed with fat; **< 20 g fat/day** → deficiency (s3)
+@sec Lipids, triglycerides, fatty acids (slides 4–6)
+key: Fat = triglycerides = glycerol + 3 fatty acids; saturated chains have only single bonds.
+cue: Lipid families? | Triglyceride? | Fatty acid length? | Saturated vs unsaturated? | cis vs trans?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q15 · class 2026"]]
+- [fc Lipids] triglycerides ("fat") · waxes · sterols (steroid hormones) · fat-soluble vitamins · mono- and diglycerides · phospholipids (s4); also glycerol, fatty acids, cholesterol (MT 2025 Q15: all 4 true)
+flow: glycerol + 3 fatty acids > dehydration synthesis (− 3 H₂O) > !triglyceride
+| Fatty acid (slide 6) | Bonds | Shape |
+| **saturated** | only **single** C–C | straight |
+| unsaturated *trans* | double/triple, H opposite | straight |
+| unsaturated *cis* | double/triple, H same side | **bent** |
+- [fc Length] **4–24 carbons** (s6)
+@sec Lipoproteins (slides 7–10, 14)
+key: Made in the liver: a water-loving shell around a fat core; the more protein, the smaller and denser.
+cue: Why needed? | Made where? | Shell? Core? | 4 classes by size? | Most cholesterol? Most protein?
+tags: []
+| Class (slides 9–10) | Size | Richest in |
+| **chylomicron** | 75–1200 nm (biggest) | **triglyceride 90 %** |
+| **VLDL** | 30–80 nm | triglyceride 55 % |
+| **LDL** | 18–25 nm | **cholesterol 53 %** |
+| **HDL** | 5–12 nm (smallest) | **protein 50 %** |
+- [fc Structure] **hydrophilic shell** (proteins, phospholipid, cholesterol) + **hydrophobic core** (triglycerides, cholesterol esters) (s7)
+- [fc Chylomicrons] from the gut via **lymph**; **lipoprotein lipase** unloads them into adipocytes; the liver takes the remnants (s14)
+box cwp CHECK WITH PROF:
+  > Slide 9 says "higher density have higher lipid content". The composition chart on slide 10 shows the opposite: HDL, the densest, has the **most protein** (50 %) and the least triglyceride. In class the prof said density goes with **protein** content.
+@sec LDL vs HDL, fatty acids vs cholesterol (slides 11–13)
+key: LDL delivers cholesterol (high = warning); HDL takes it back to the liver (high = good).
+cue: Job of LDL? HDL? | High level means? | What raises LDL? | How to raise HDL/LDL? | Is cholesterol a fuel?
+tags: []
+| | LDL | HDL |
+| job | delivers cholesterol **to cells** | removes excess cholesterol, **back to the liver** (bile salts) |
+| high level | **warning sign**: deposits in arteries | **beneficial** |
+| raised by | saturated fat, smoking, coffee, stress | regular **aerobic exercise** |
+---
+| Feature (slide 13) | Fatty acids (triglycerides) | Cholesterol |
+| role | **energy** source and storage | **structural, regulatory** |
+| energy | major fuel, 9 kcal/g, adipose tissue | **not used for energy** |
+| membranes | flexibility | rigidity, stability |
+| hormones | eicosanoids | **steroids** (oestrogen, testosterone, cortisol) |
+| vitamins | — | precursor of **vitamin D** |
+box clin REVISION LECTURE (mmol/L):
+  > Total cholesterol: desirable < **5.0**, high > 6.2 · LDL: normal < **2.6**, high > 4.1 · HDL: too low < 1.0 (♂) / 1.2 (♀), desirable > **1.6** · triglycerides: normal < **1.7** · with heart disease or diabetes: total ≤ 4.5, LDL ≤ 2.5.
+@memo
+- Fat: ♂ 15 %, ♀ 25 %; **80–90 %** of resting energy; **hydrophobic, 9 kcal/g**.
+- Triglyceride = **glycerol + 3 fatty acids**. Lipids include glycerol, fatty acids, TG, cholesterol (all ✓).
+- Chylomicron (biggest, TG) > VLDL > LDL (**cholesterol**) > HDL (smallest, **protein**).
+- LDL → cells, high = **bad** · HDL → liver, high = **good**. ✗NOT "high LDL is good" · ✗NOT "HDL carries cholesterol to cells".
+- Cholesterol is **not** an energy source.
+@trap
+- {tp TRAP} Density rises with **protein**, not with lipid: HDL is the densest and has the least fat.
+- {tp TRAP} Lipoproteins are made in the **liver** (chylomicrons excepted: they come from the gut).
+- {tp TRAP} Unsaturated *cis* chains are **bent**; saturated and *trans* chains are straight.
+@in3 Fat (15 % of a man, 25 % of a woman) covers 80–90 % of resting energy: it is hydrophobic and compact, gives 9 kcal/g against 4, spares glucose for neurons and spares proteins, and carries the vitamins A, D, E, K. A triglyceride is glycerol plus 3 fatty acids; to travel in blood, lipids ride in liver-made lipoproteins, from the big triglyceride-rich chylomicrons to the small protein-rich HDL. LDL delivers cholesterol to cells (high = warning), HDL brings it back to the liver (high = good), and cholesterol builds membranes, steroids and vitamin D but is never burnt for energy.
+@cards
+# Fat
+- Average body fat is 15 % in men and {{25}} % in women.
+- A well-nourished adult meets 80–90 % of resting energy needs from {{fat}}.
+- Fat is a better store than carbohydrate because it is {{hydrophobic}}.
+- Fat spares glucose for cells that cannot use fat, like {{neurons}}.
+- Vitamins A, D, E and K are absorbed with dietary {{fat}}.
+- Eating less than {{20}} g of fat per day risks vitamin deficiency.
+# Triglycerides
+- A triglyceride is a glycerol backbone with {{3}} fatty acids.
+- Fatty acids are 4 to {{24}} carbons long.
+- Saturated fatty acids have only {{single}} carbon–carbon bonds.
+- Lipoproteins are produced in the {{liver}}.
+# Lipoproteins
+- The largest lipoproteins are the {{chylomicrons}}.
+- LDL is richest in {{cholesterol}}.
+- HDL is the smallest lipoprotein and richest in {{protein}}.
+- LDL delivers cholesterol to the {{cells}}.
+- HDL carries excess cholesterol back to the {{liver}}.
+- The HDL/LDL ratio is raised by regular aerobic {{exercise}}.
+- Cholesterol is the precursor of steroid hormones and vitamin {{D}}.

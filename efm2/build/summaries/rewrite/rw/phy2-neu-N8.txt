@@ -1,0 +1,205 @@
+@where Taste and smell are the two **chemical senses**: a molecule binds a receptor and is turned into a nerve signal. Taste tells us what to swallow and what to spit out; smell gives most of the **flavour** and warns of danger. Their loss is common, rises with age, and can be an early sign of disease (s2–5, s26).
+@story
+# Five tastes, five messages
+**Sweet** and **umami** say "energy, protein: eat it". **Sour** and **bitter** say "acid, poison: spit it out", and this is innate: newborns already make the faces (s6–7). **Salty** reports sodium for osmotic balance.
+# Where we taste
+A **taste bud** holds about ==100== receptor cells. On the tongue, buds sit inside **papillae**; others line the soft palate, uvula, pharynx, larynx, epiglottis and upper oesophagus (s8–9).
+# Two ways in, one way out
+To be tasted, a chemical must **dissolve in saliva** and touch the **gustatory hairs**. **Salty** (Na⁺) and **sour** (H⁺) enter through **ion channels**. **Sweet**, **umami** and **bitter** bind **GPCRs** that open TRPM5. Every path ends the same way: !!Ca²⁺ rises → transmitter release!! (s9–11).
+# Smell starts with real neurons
+Olfactory receptor cells are **neurons**, with cilia bathing in mucus high in the nose. Their axons cross the **cribriform plate** to the **olfactory bulb**, where they synapse on **mitral and tufted cells** in glomeruli; the lateral olfactory tract carries the signal to the olfactory cortex (s17–19).
+# One cable for thousands of odours
+Odorant → receptor (GPCR) → **G<sub>olf</sub>** → adenylate cyclase → !!cAMP!! → Na⁺/Ca²⁺ channel opens → Ca²⁺ opens a **Ca²⁺-gated Cl⁻ channel** → more depolarisation (s20). There is no K⁺ step.
+# When it fails
+Taste and smell disorders have long lists of causes. Smell loss is an **early symptom of Parkinson's disease and Alzheimer's dementia**, and only smell loss from nasal disease has a causal treatment (s26).
+@chain Odorant to cortex
+- odorant dissolves in mucus, binds a **receptor on the cilia**
+- **G<sub>olf</sub>** → adenylate cyclase → **cAMP**
+- Na⁺ + Ca²⁺ in → Ca²⁺-gated **Cl⁻** channel → depolarisation
+- axons cross the **cribriform plate**
+- **glomeruli** of the bulb → mitral / tufted cells → olfactory cortex
+@picture Taste is a doorbell panel with five buttons: two buttons are plain switches (salty, sour = ion channels), three ring through an intercom (sweet, umami, bitter = GPCR). Smell is a giant keyboard of receptors that all type through the same cable: cAMP. Pinch your nose and a strawberry is only "sweet": the rest of the flavour was smell.
+@cya
+- Name the 5 tastes, an example of each and what each signals. Which are innately aversive?
+- Where are taste buds, besides the tongue? How many cells per bud?
+- Which tastes use ion channels and which use GPCRs? What drug blocks the salt channel?
+- What is the common endpoint of all taste pathways?
+- Labelled-line or across-fibre coding: which is true?
+- Ageusia, hypogeusia, hypergeusia, parageusia, phantogeusia: define each.
+- Trace smell from cilia to cortex. What is the first central relay?
+- Give the steps of olfactory transduction. Which ion is NOT involved?
+- Parosmia, phantosmia, cacosmia, anosmia, agnosia: define each.
+- Why test smell in an elderly patient?
+@prof
+- Objectives (s2): the **five taste qualities** and the **transduction mechanism of each**; the **first central relay** for smell (the olfactory bulb); **olfactory transduction**; **disorders** of the chemical senses.
+- Last year's exam (other prof) matched each taste to "G-protein" or "ion channel", and asked which ion is **NOT** part of olfactory transduction (**K⁺**).
+- Key messages (s26): smell disorders are **common and rise with age**; main causes; **early sign of Parkinson's and Alzheimer's**; causal treatment only for **nasal** causes (surgery, corticosteroids).
+@goal name the <b>5 tastes</b> and what they signal, locate the <b>taste buds</b>, explain the <b>transduction of each taste</b> and taste <b>coding</b>, define the <b>taste disorders</b>, trace the <b>olfactory pathway</b> to the bulb, explain <b>olfactory transduction</b> and define the <b>smell disorders</b>.
+@sec Why the chemical senses matter (slides 3, 5, 17)
+key: Disorders are common and rise with age. Diseases have smells and tastes. Loss harms nutrition and quality of life.
+cue: How many US adults with taste / smell disorders? | Elderly in institutions vs community? | 3 reasons a doctor should care?
+tags: []
+- [fc Numbers] US: ==~7 million== adults with taste and ==~14 million== with smell disorders (NHANES 2011–2012) · ==1–2 %== report a **total** loss of smell · ==~400,000== doctor visits a year
+- [cs Age] older adults in institutions ==13.9 %== vs ==3.2 %== living in the community · prevalence of both rises **with age**
+- [tr Clinic] diseases have a smell or taste (sweet urine of diabetes, lung cancer) · many diseases damage smell (allergic rhinitis) · "electronic noses" detect breath compounds (lung cancer) and MRSA
+- [cs Impact] chemosensory loss has a **profound impact on nutrition and quality of life**
+| Disease | Smell (s17) |
+| diabetic ketosis | fruity, **decomposing apples** |
+| typhoid fever | baked bread |
+| yellow fever | a butcher's shop |
+| diphtheria | sweet |
+| scrofula | stale beer |
+| cannot metabolise methionine | boiled cabbage |
+| hyperaminoaciduria | dried malt or hops |
+@sec The five basic tastes (slides 6–7)
+key: Sweet + umami = attractive. Sour + bitter = innately aversive. Salty = sodium.
+cue: 5 tastes + one example each? | Which attract, which repel? | Proof that it is innate? | 6th candidate?
+tags: [["ex", "◎ JUN23 Q21"]]
+| Taste | Detects (example) | Signal |
+| **sweet** | sugars (sucrose, glucose), sweeteners, some proteins | energy-rich food → **pleasant** |
+| **umami** ("savoury") | glutamate: **monosodium glutamate (MSG)** | protein → **pleasant** |
+| **salty** | sodium chloride | sodium, **osmotic balance** |
+| **sour** | acids (hydrochloric, tartaric acid) | acid → **aversive** |
+| **bitter** | toxic molecules (**quinine**) | poison → **aversive** |
+- [sg Fat?] proposed as a 6th quality (slide 6 puts a "?")
+- [fc Innate] taste tests in healthy **newborns**: bitter and sweet give different facial expressions (Steiner, 1979) → accepting or rejecting food **needs no prior experience**
+box mn MNEMONIC:
+  > "**S**weet and **U**mami **S**ay **U**se it": the two "eat me" tastes. **S**our and **B**itter = "**S**pit it, **B**ad".
+@sec Taste buds: where and how they work (slides 8–10)
+key: ~100 receptor cells per bud, inside papillae and beyond the tongue. Apical side detects, basolateral side fires.
+cue: Where are taste buds? | 3 papillae? | Nerves on slide 8? | 2 conditions to be tasted? | Apical vs basolateral?
+tags: []
+- [sg Taste bud] the sense organ of taste: ==~100== **taste receptor cells**; on the tongue they sit within **papillae**: fungiform, foliate, circumvallate
+- [sg Other sites] dorsal and lateral tongue · **soft palate** · uvula · pharynx · larynx · **epiglottis** · **upper oesophagus**
+- [ts Nerves] chorda tympani (anterior tongue) · glossopharyngeal nerve (posterior tongue) · greater superficial petrosal nerve (palate) · superior laryngeal nerve (epiglottis) · i.e. CN **VII, IX, X** {bs BEYOND THE SLIDES}
+- [ts To be tasted] the chemical must **dissolve in saliva** and **contact the gustatory hairs**
+- [ts Firing] binding **depolarises** the taste cell → generator potential → action potential; taste cells have **voltage-gated Na⁺, K⁺, Ca²⁺** channels
+| Domain of the taste cell | What happens there |
+| **apical** (faces the pore) | detection: **ion channels** (salt, acids) and **receptors + G-protein** (sweet, bitter, umami) |
+| **basolateral** | voltage-gated Na⁺, K⁺, Ca²⁺ channels → depolarisation → **transmitter release** onto the primary sensory neuron |
+@sec Taste transduction (slides 10–11)
+key: Salty, sour = ion channels. Sweet, umami, bitter = GPCR → PLC → IP₃ → TRPM5. All end in ↑ Ca²⁺.
+cue: Salty: channel, which ions pass, which blocker? | Sour: which channel? | Receptors for sweet, umami, bitter? | Common endpoint?
+tags: [["ex", "◎ JUN23 Q21"]]
+| Taste | Mechanism |
+| __salty__ | Na⁺ enters through a **selective Na⁺ channel** (lets in only **Li⁺ and Na⁺**), blocked by the diuretic **amiloride** → generator potential → voltage-gated Na⁺ channels of the basolateral domain open |
+| __sour__ | **H⁺** enters a proton channel, **PKD2L1**, a type of **TRP** channel |
+| __sweet__ | **GPCR** T1R2 + T1R3 → G-protein → PLC → IP₃ → **TRPM5** |
+| __umami__ | **GPCR** T1R1 + T1R3 (amino acids) → same pathway |
+| __bitter__ | **GPCR** T2R + **gustducin** → PLC → IP₃ → TRPM5 |
+- [ts Endpoint] every taste ends in an **influx of Ca²⁺** → vesicles bind the membrane → **transmitter release**
+- [cs Tuning] each bud answers **strongly to one taste** but also to the others
+box mn MNEMONIC:
+  > "**Salt and Sour Slip through**" (channels). The three others need a **phone call** (GPCR).
+@sec Coding and perception (slides 12–13)
+key: Labelled-line and across-fibre coding both have evidence: no agreed model. Flavour = taste + smell + temperature + texture + memory.
+cue: 2 coding models? | What is known? | 4 things that shape taste perception?
+tags: []
+| Model | Idea |
+| **labelled line** | each receptor cell tuned to one quality, wired to its own fibre |
+| **across fibre** | the quality is read from the **pattern** across many fibres |
+- [cs Verdict] evidence for **both** specificity and distributed coding · may work like **colour vision** · **no agreed explanation** yet
+- [sg Perception] taste is shaped by **odour** (the most), **temperature and texture**, and **past experience** with the food · how the cortex processes taste is **unknown**
+@sec Taste disorders (slides 14–15)
+key: Dysgeusias. Quantitative: ageusia, hypogeusia, hypergeusia. Qualitative: parageusia, phantogeusia.
+cue: Ageusia vs anosmia? | Total vs partial? | 2 qualitative disorders? | 6 causes?
+tags: []
+| Disorder | Meaning |
+| **ageusia** | **complete loss** of taste (!!NOT anosmia!!) · total (whole mouth) or partial (one or more qualities) |
+| **hypogeusia** | **reduced** taste · total or partial |
+| **hypergeusia** | **enhanced** taste sensitivity |
+| **parageusia** | inadequate, distorted or **wrong** taste |
+| **phantogeusia** | persistent, unpleasant taste with **no stimulus** |
+- [cs Causes] widespread but uncommon: **Addison's disease** (craving salt) · periodontal disease, poor dental hygiene · oral infections (candidiasis) · upper respiratory infections · allergic rhinitis · **closed head trauma** · tumours (acoustic neuroma = vestibular schwannoma) · **Bell's palsy** · vitamin and trace-metal deficits · wisdom-tooth extraction · multiple sclerosis · familial dysautonomia (no fungiform papillae) · cancer · **radio-, chemotherapy and drugs**
+@sec Olfaction: from nose to bulb (slides 16, 18–19)
+key: Receptor neurons → axons through the cribriform plate → glomeruli of the bulb → mitral, tufted cells → lateral olfactory tract.
+cue: Why are olfactory receptors unusual? | Cells of the epithelium? | Where do odorants bind? | First relay? | Its output cells?
+tags: []
+| Structure | Role |
+| olfactory epithelium | **receptor cells** (true **neurons**), supporting cells, **basal cells** (dividing stem cells → new receptor cells), **Bowman's glands** (make the **mucus**) |
+| olfactory knob and **cilia** | lie in the mucus: odorants **bind here** |
+| receptor axons | cross the **cribriform plate** |
+| **olfactory bulb** | **first central relay**: axons end in **glomeruli** on **mitral and tufted cells**; periglomerular and granule cells modulate |
+| lateral olfactory tract | carries mitral / tufted output to the **olfactory cortex** |
+- [sg Neurons] olfactory receptor cells are **neurons** that are **replaced** from basal cells
+- [cs Habituation] smells **habituate rapidly**: a constant odour fades in minutes
+- [tr No thalamus] the olfactory cortex receives the bulb's output without a thalamic relay first {bs BEYOND THE SLIDES}
+@sec Olfactory transduction (slide 20)
+key: Odorant → GPCR → G<sub>olf</sub> → adenylate cyclase → cAMP → Na⁺/Ca²⁺ in → Ca²⁺-gated Cl⁻ channel. No K⁺.
+cue: 6 steps? | Second messenger? | Which ion amplifies? | Which ion is NOT involved?
+tags: [["ex", "◎ JUN23 Q22"]]
+flow: odorant > receptor (GPCR) > olfactory G-protein > adenylate cyclase > !cAMP > Na⁺/Ca²⁺ channel > Ca²⁺-gated Cl⁻ > depolarisation
+- [ts Cascade] odorant binds its **receptor protein** on the cilia → active **G<sub>olf</sub>** (GTP) → **adenylate cyclase**: ATP → **cAMP** → cAMP opens a **Na⁺/Ca²⁺ channel** → Na⁺ and Ca²⁺ enter
+- [ts Amplifier] Ca²⁺ opens a **Ca²⁺-gated Cl⁻ channel** → Cl⁻ leaves → more depolarisation → action potentials to the bulb
+- [ts Reset] Ca²⁺ binds calmodulin (**Ca²⁺-CAM**) and a **Na⁺/Ca²⁺ exchanger** pumps Ca²⁺ out
+- [cs Contrast] smell = **cAMP**; sweet, umami, bitter = **PLC → IP₃ → TRPM5** · both use **Ca²⁺** · __K⁺ plays no part__
+@sec Smell disorders, trauma and ageing (slides 21–26)
+key: Anosmia = no smell. Causes: sinonasal, viral, trauma, toxins, drugs, neurodegeneration. Early sign of Parkinson's and Alzheimer's.
+cue: 3 qualitative disorders? | 3 quantitative? | Agnosia? | 3 injuries in head trauma? | What fails with age? | Treatable when?
+tags: []
+| Type | Disorder | Meaning |
+| qualitative | **parosmia** | a familiar smell is distorted (a pleasant smell now smells foul) |
+| qualitative | **phantosmia** | smell sensation with **no odour** |
+| qualitative | **cacosmia** | **all** odours smell unpleasant |
+| quantitative | **normosmia** | normal |
+| quantitative | **hyposmia** | **reduced** ability to detect odours |
+| quantitative | **anosmia** | complete or partial **inability** to detect odours · acquired or congenital |
+| — | **agnosia** | detects odours but **cannot classify or compare** them |
+- [cs Head trauma] (s22) **tearing of olfactory fibres** at the cribriform plate · mechanical injury of the **nasal passages** · **contusion or bleeding** of olfactory brain regions
+- [cs Ageing] (s23–25) sensitivity and discrimination **decline** → poorer quality of life, appetite and **nutrition** · peripheral and central deficits · glomerular diameter stays stable · **fewer new cells** are produced
+- [fc Neurogenesis] if the **basal cell layer is spared**, damage (ablation, rhinitis) **increases** new cell production · in mice, epithelial neurogenesis falls by ==90 %== between 3 and 16 months · new bulb neurons also come from the **SVZ** of the lateral ventricles via the **rostral migratory stream**; fewer with age
+- [tr Key messages] (s26) disorders are **common** and rise with age · causes: **sinonasal disease, viral infection, head injury, toxins, drugs, autoimmune and neurodegenerative disease** · !!early symptom of Parkinson's and Alzheimer's!! · causal treatment **only for nasal causes**: surgery or corticosteroids
+- [fc History] (s27) a 1770 act proposed to the English parliament would have annulled a marriage won by "scents, paints… high-heeled shoes", like witchcraft
+@memo
+- Sweet, umami, bitter = **GPCR** → TRPM5. Salty, sour = **ion channel**. ✗NOT sour GPCR, ✗NOT umami channel.
+- Salty: Na⁺ channel (Li⁺, Na⁺), **amiloride** blocks. Sour: H⁺ through **PKD2L1** (TRP).
+- All taste pathways → **↑ Ca²⁺** → transmitter.
+- Bud = ~100 cells, inside papillae; also palate, pharynx, larynx, epiglottis, oesophagus.
+- Smell: G<sub>olf</sub> → **cAMP** → Na⁺/Ca²⁺ in → **Cl⁻** out. ✗NOT K⁺.
+- First relay of smell = **olfactory bulb** (glomeruli → mitral, tufted).
+- Smell loss = early sign of **Parkinson's, Alzheimer's**.
+@trap
+- {tp TRAP} Ageusia is loss of taste; anosmia is loss of smell. Do not swap them.
+- {tp TRAP} Sour uses an ion channel (H⁺, PKD2L1), even though sweet, umami and bitter use GPCRs.
+- {tp TRAP} Cl⁻ amplifies the olfactory depolarisation by leaving the cell; K⁺ has no role.
+- {tp TRAP} Taste buds are not only on the tongue: the palate, pharynx, larynx, epiglottis and upper oesophagus have them too.
+- {tp TRAP} Parosmia distorts a real smell; phantosmia is a smell with no odour present.
+@in3 The five tastes carry messages: sweet and umami attract (energy, protein), sour and bitter innately repel (acid, poison), and salty reports sodium. Taste buds, about 100 receptor cells each, sit in papillae and elsewhere in the mouth and throat; salty (Na⁺, amiloride-sensitive) and sour (H⁺, PKD2L1) use ion channels, sweet, umami and bitter use GPCRs to TRPM5, and all end in a Ca²⁺ rise and transmitter release. Olfactory receptor neurons bind odorants on their cilia, signal through G<sub>olf</sub>, cAMP, a Na⁺/Ca²⁺ channel and a Ca²⁺-gated Cl⁻ channel (no K⁺), and project through the cribriform plate to the bulb's mitral and tufted cells. Smell disorders are common, rise with age, and smell loss is an early sign of Parkinson's and Alzheimer's.
+@cards
+# Tastes
+- Sweet and {{umami}} are the pleasant tastes.
+- Sour and {{bitter}} are innately aversive.
+- Umami is the taste of {{glutamate}} (MSG).
+- Bitter detects toxic molecules such as {{quinine}}.
+- Salty taste signals {{sodium}} and osmotic balance.
+- Newborns react differently to sweet and bitter: the responses are {{innate}}.
+# Taste buds
+- Each taste bud holds about {{100}} receptor cells.
+- On the tongue, taste buds sit within {{papillae}}.
+- To be tasted, a chemical must dissolve in {{saliva}}.
+- Taste cells have voltage-gated Na⁺, K⁺ and {{Ca²⁺}} channels.
+# Taste transduction
+- Salty taste enters through a selective {{Na⁺}} channel.
+- The salt channel is blocked by the diuretic {{amiloride}}.
+- Sour taste: H⁺ enters through {{PKD2L1}}, a TRP channel.
+- Sweet is detected by the GPCR T1R2 + {{T1R3}}.
+- Umami is detected by T1R1 + {{T1R3}}.
+- Bitter receptors (T2R) couple to {{gustducin}}.
+- GPCR tastes open the {{TRPM5}} channel.
+- Every taste pathway ends in an influx of {{Ca²⁺}}.
+# Taste disorders
+- Complete loss of taste is {{ageusia}}.
+- A persistent taste with no stimulus is {{phantogeusia}}.
+# Smell
+- Olfactory receptor cells are true {{neurons}}.
+- Olfactory axons cross the {{cribriform}} plate.
+- The first central relay of smell is the {{olfactory bulb}}.
+- In the glomeruli, receptor axons synapse on {{mitral}} and tufted cells.
+- The G-protein of smell is {{G<sub>olf</sub>}}.
+- The second messenger of smell is {{cAMP}}.
+- Ca²⁺ opens a Ca²⁺-gated {{Cl⁻}} channel that amplifies the signal.
+- The ion NOT involved in olfactory transduction is {{K⁺}}.
+# Smell disorders
+- All odours smell unpleasant in {{cacosmia}}.
+- A smell with no odour present is {{phantosmia}}.
+- Early smell loss can signal Parkinson's and {{Alzheimer's}} disease.

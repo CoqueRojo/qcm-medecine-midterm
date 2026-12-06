@@ -1,0 +1,110 @@
+@where The last part of Vital Functions: respiration. The lecture opens with a puzzle (three patients, the same SpO₂ of 85 %, three different diseases) and builds the tools to solve it. This chapter gives the goal of breathing, its 4 links and the anatomy; C2–C8 take each link in turn, and C9 solves the puzzle.
+@story
+# The goal, every minute
+Every minute the lungs must take up about ==250 mL of O₂== and remove about ==200 mL of CO₂==, to keep the arterial PaO₂ around ==95 mmHg== and the PaCO₂ around ==40 mmHg== (s3).
+# Four links
+Four components work together (s3). A **control and pump** (brainstem, nerves, muscles, chest wall) drives the ventilation. The **airways** conduct air to the alveoli. The **alveoli and capillaries** exchange the gases (diffusion, V/Q matching). The **blood** (haemoglobin, cardiac output) carries the O₂.
+# Each link fails its own way
+A weak pump or a sleepy brain (opioids) → too little air moved → !!PaCO₂ rises!! (hypoventilation). Narrow airways (asthma, COPD, a foreign body) → obstruction. Sick alveoli (pneumonia, oedema, fibrosis, embolism) → !!PaO₂ falls!!. Poor blood (anaemia, CO poisoning, shock) → the tissues lack O₂ even with normal lungs (s3).
+# Two zones
+The **conducting zone** (trachea down to the terminal bronchioles) only moves air: it is dead space. The **respiratory zone** ends in the alveoli, the functional unit, where gas exchange happens (s9).
+# A low-pressure circuit
+The pulmonary circulation runs at a much lower pressure than the systemic one: about 24/9 mmHg in the pulmonary artery against 120/80 in the aorta (s10).
+# The puzzle
+Three patients arrive with an SpO₂ of 85 % on room air: a young man drowsy after opioids, a young woman with an asthma attack, an older man with pneumonia (s2). Same number, but are they the same problem with the same treatment? Every part of the anatomy is a possible level of failure, so **localise it first** (s11).
+@chain Follow the O₂ molecule
+- **control and pump**: drive the air
+- **airways**: carry it
+- **alveoli + capillaries**: exchange it
+- **blood**: carry the O₂ to the cells
+- any broken link → hypoxia, for a different reason
+@picture A **relay race** with four runners: the starter (brainstem and pump), the runner on the track (airways), the baton handover (alveoli) and the last runner who brings the baton home (blood). If any runner falls the team loses, but for a different reason each time, and each fall needs a different fix.
+@cya
+- Give the goal of breathing in numbers (O₂, CO₂, PaO₂, PaCO₂).
+- Name the 4 links. Which one raises the PaCO₂ when it fails? Which gives hypoxia with normal lungs?
+- What is the difference between the conducting and the respiratory zone?
+@goal give the goal of breathing, name its 4 components with the disease that appears when each fails, and describe the conducting and respiratory zones.
+@sec The goal, every minute
+key: Breathing loads O₂ into the blood and unloads CO₂, to keep the arterial gases stable.
+cue: How much O₂ and CO₂ per minute? | The normal PaO₂ and PaCO₂?
+tags: []
+| Every minute (slide 3) | Value |
+| **O₂ taken up** | ≈ ==250 mL== |
+| **CO₂ removed** | ≈ ==200 mL== |
+| **PaO₂** kept at | ≈ ==95 mmHg== |
+| **PaCO₂** kept at | ≈ ==40 mmHg== |
+@sec Four components, four ways to fail
+key: Breathing is a chain: a driver and a pump move the air, airways carry it, alveoli exchange it, blood carries the O₂.
+cue: The 4 components? | Which one gives a high PaCO₂? | Which gives hypoxia with normal lungs? | One example for each?
+tags: []
+| Component (slides 3, 11) | If it fails | Examples |
+| **1 · control and pump**: brainstem, nerves, muscles, chest wall | **hypoventilation** → PaCO₂ ↑ | opioid overdose · Guillain–Barré · C3–C5 cord injury · flail chest |
+| **2 · airways** | **obstruction** (upper airway: stridor) | asthma · COPD · foreign body (choking child) · anaphylaxis, epiglottitis |
+| **3 · alveoli and capillaries** | **gas-exchange failure** → PaO₂ ↓ | pneumonia · pulmonary oedema · fibrosis · pulmonary embolism |
+| **4 · blood**: Hb, cardiac output | **tissue hypoxia with normal lungs** | anaemia · CO poisoning · shock |
+box mn MNEMONIC:
+  > **"C3, 4, 5 keeps the diaphragm alive"** (the phrenic nerve). **Drive → Pipe → Exchange → Carry**: follow the O₂ molecule from the brainstem to the cell.
+@sec The two zones
+key: The conducting zone only moves air (dead space); the alveolus is where gases are exchanged.
+cue: Conducting vs respiratory zone? | The functional unit? | Pulmonary vs systemic pressures?
+tags: []
+fig: S3.1
+| Zone (slide 9) | From → to | Role |
+| **conducting** | trachea → terminal bronchioles | moves air, **no exchange** = anatomical dead space |
+| **respiratory** | respiratory bronchioles → alveoli | **gas exchange**; functional unit = the **alveolus** |
+- [fc Pulmonary circulation] **low pressure**: ≈ 24/9 mmHg in the pulmonary artery vs 120/80 mmHg in the aorta (s10)
+note: {bs BEYOND THE SLIDES} The anatomical dead space is about **150 mL**.
+@sec The opening puzzle
+key: Three patients with the same SpO₂ have three different broken links: localise the failure first.
+cue: Describe the 3 patients. | Which link is broken in each? (answer in C9)
+tags: []
+| Patient 1 · 24 y | Patient 2 · 19 y | Patient 3 · 67 y |
+| **opioids**, found drowsy, **RR 6/min**, shallow breaths, **pinpoint pupils**, quiet chest | known **asthma**, RR 32/min, speaks in short words, accessory muscles, diffuse expiratory **wheeze** | **fever + productive cough** for 3 days, RR 28/min, 39.2 °C, **crackles** at the right base, right lower lobe consolidation |
+- [sg Same number] all three have an **SpO₂ of 85 %** on room air (s2): same SpO₂, same problem? same treatment?
+@sec Localise the break with the blood gas
+key: The PaCO₂ and the A–a gradient point to the broken link.
+cue: Which gas pattern points to the pump? To the alveoli? To the blood?
+tags: []
+| Finding | Broken link | Example |
+| PaCO₂ ↑, A–a gradient **normal** | 1 · control and pump | opioid overdose, Guillain–Barré |
+| wheeze or stridor, long expiration | 2 · airways | asthma, COPD, foreign body |
+| PaO₂ ↓, A–a gradient **↑** | 3 · alveoli and capillaries | pneumonia, oedema, fibrosis, PE |
+| PaO₂ and SpO₂ normal, tissues hypoxic | 4 · blood | anaemia, CO poisoning, shock |
+note: The A–a gradient is explained in C8.
+@memo
+- Every minute: **250 mL O₂** in, **200 mL CO₂** out; PaO₂ ≈ **95**, PaCO₂ ≈ **40** mmHg.
+- Pump failure → **PaCO₂ ↑** (hypoventilation). ✗NOT a high A–a gradient.
+- Alveolar failure → **PaO₂ ↓** with a high A–a gradient.
+- Blood failure (anaemia, CO, shock) → hypoxia with **normal lungs**.
+- Conducting zone = **no exchange** (dead space). ✗NOT the bronchioles exchanging gas.
+@trap
+- {tp TRAP} The same SpO₂ can hide very different problems: an opioid overdose, asthma and pneumonia need three different treatments.
+- {tp TRAP} Upper airway narrowing (stridor) can become a complete obstruction within minutes (s11).
+@in3 Every minute the lungs take up about 250 mL of O₂ and remove 200 mL of CO₂, keeping PaO₂ ≈ 95 and PaCO₂ ≈ 40 mmHg. Four links make this work: control and pump (failure → hypoventilation, high PaCO₂), airways (obstruction), alveoli and capillaries (gas-exchange failure, low PaO₂) and blood (tissue hypoxia with normal lungs). The conducting zone only moves air; exchange happens in the alveoli, and every level of the anatomy is a level of failure to localise first.
+@cards
+# The goal
+- Every minute the lungs take up about {{250}} mL of O₂.
+- Every minute the lungs remove about {{200}} mL of CO₂.
+- Breathing keeps the PaO₂ at about {{95}} mmHg.
+- Breathing keeps the PaCO₂ at about {{40}} mmHg.
+# Four links
+- The 4 components: control and pump, airways, alveoli and capillaries, and {{blood}}.
+- Failure of the control and pump causes {{hypoventilation}}.
+- Hypoventilation raises the {{PaCO₂}}.
+- An opioid overdose is a failure of the {{control}} of breathing.
+- Guillain–Barré syndrome is a failure of the respiratory {{pump}}.
+- Asthma and COPD are failures of the {{airways}}.
+- Pneumonia and pulmonary oedema are failures of the {{alveoli}}.
+- A pulmonary embolism is a failure at the level of the alveoli and {{capillaries}}.
+- Anaemia, CO poisoning and shock cause tissue hypoxia with normal {{lungs}}.
+- "C3, 4, 5 keeps the {{diaphragm}} alive."
+# Anatomy
+- The conducting zone runs from the trachea to the {{terminal}} bronchioles.
+- The conducting zone does no gas exchange: it is {{dead space}}.
+- The functional unit of the lung is the {{alveolus}}.
+- The pulmonary circulation is a {{low}}-pressure circuit.
+# The puzzle
+- The three patients of the puzzle all have an SpO₂ of {{85}} %.
+- Patient 1 (opioids) has a respiratory rate of {{6}}/min and pinpoint pupils.
+- Patient 2 (asthma) has a diffuse expiratory {{wheeze}}.
+- Patient 3 (pneumonia) has {{crackles}} at the right base.

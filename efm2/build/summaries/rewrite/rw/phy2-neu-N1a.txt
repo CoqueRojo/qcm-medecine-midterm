@@ -1,0 +1,171 @@
+@where This first lecture draws the map. Every later chapter (neuron, synapse, receptors, pain, the senses, stress) is a close-up of **one loop**: !!receptor → afferent → CNS → efferent → effector!!.
+@story
+# The body's wiring
+The nervous system is the most complex body system: "constantly alive with electricity", it is the body's prime communication and coordination network. All the nerves of one body joined end to end could reach around the world **two and a half times** (s7). It does three things: **sensory input**, **integration** and **motor output** (s12).
+# Two ways to cut it
+By **place**: the [[CNS]] (brain + spinal cord) is the control centre; the [[PNS]] (cranial and spinal nerves, ganglia, sensory organs) carries the signals in and out (s7, s10). By **direction**: [[afferent]] fibres bring information **in**, [[efferent]] fibres carry commands **out**.
+# Three motor systems
+The PNS has a **somatic** part (voluntary, skeletal muscle), an **autonomic** part (involuntary, smooth and cardiac muscle and glands) and an **enteric** part, the "brain of the gut" (s13). The autonomic part splits into **sympathetic** ("fight or flight") and **parasympathetic** ("rest and digest") (s14). Skeletal muscle is reached by **one neuron**; smooth muscle and glands need **two neurons** with a synapse in a [[ganglion]] (s70–72).
+# Wrapped and floating
+Three **meninges** (dura, arachnoid, pia) surround the brain and cord (s27). [[CSF]] is made by the [[choroid plexus]], flows through the ventricles into the subarachnoid space, and returns to the venous blood at the [[arachnoid granulations]] (s26, s28). It protects the brain, makes it float (==1,400 g → 50 g==), clears waste and carries hormones (s29).
+# One transmitter at every ganglion
+**ACh on nicotinic receptors** is used at all autonomic ganglia, sympathetic and parasympathetic. At the organ, parasympathetic fibres release ACh on **muscarinic** receptors; sympathetic fibres release **NE** on adrenergic (α or β) receptors (s36–38).
+# Three exceptions
+Sympathetic fibres to **sweat glands** release ACh; those to the **renal vessels** release dopamine; the **adrenal gland** gets preganglionic fibres directly and releases epinephrine and NE ==4:1== into the blood (s39–40).
+@chain The core loop
+- **receptor** senses a stimulus
+- **afferent** fibre: dorsal root, cell body in the DRG
+- **CNS** (control centre) integrates and decides
+- **efferent** fibre: ventral root (and a ganglion if autonomic)
+- **effector**: muscle or gland
+@picture A company. Head office (CNS) gets reports (afferent) and sends orders (efferent). The factory floor (skeletal muscle) has a direct line: one neuron. The branches (organs) are reached through a local manager (ganglion), who always speaks "ACh-nicotinic" to the head office.
+@cya
+- Divide the nervous system by place, by direction and by motor target.
+- Which transmitter and receptor are used at ALL autonomic ganglia?
+- Give the CSF route from the choroid plexus to the venous blood, and the 4 functions of CSF.
+- Name the 3 sympathetic exceptions and what each releases.
+- Which landmark separates the frontal from the parietal lobe? The temporal lobe from the rest?
+@prof
+- The neuron is an **electrochemical machine** (s6).
+- "Without at least one synapse on the periphery, the CNS has no direct influence on smooth muscles and glands" (s72).
+- !!Acetylcholine is the neurotransmitter at all autonomic ganglia.!! (s33, s36)
+- Adrenal glands release Epi and NE ==4:1== into the systemic circulation (s40).
+@goal split the nervous system by <b>place, direction and target</b>, name the <b>lobes</b> and <b>cord</b> landmarks, list the <b>meninges</b>, the <b>CSF route and functions</b>, and give the <b>transmitter and receptor</b> at every autonomic synapse, with the <b>3 exceptions</b>.
+@sec Organisation of the nervous system (slides 7–16)
+key: CNS = brain + cord (control centre). PNS = nerves + ganglia. PNS motor: somatic, autonomic, enteric.
+cue: CNS vs PNS? | 3 functions? | 3 parts of the PNS? | 2 parts of the ANS?
+tags: []
+| Division | What it is | Remember |
+| [[CNS]] | brain + spinal cord: receives data, processes, sends commands | the control centre |
+| [[PNS]] | cranial + spinal nerves, ganglia, sensory organs | the cables |
+| [[afferent]] (sensory) | receptor → CNS | **A** = arriving |
+| [[efferent]] (motor) | CNS → effector | **E** = exiting |
+---
+| PNS part | Nickname | Target |
+| **somatic** (SNS) | "voluntary" | skeletal muscles |
+| **autonomic** (ANS) | "involuntary" | smooth muscle, cardiac muscle, glands |
+| **enteric** (ENS) | "brain of the gut" | smooth muscle, glands, endocrine cells of the GI tract |
+- [fc ANS] **sympathetic** = "fight or flight" · **parasympathetic** = "rest and digest" (s14)
+- [fc Functions] sensory input · integration · motor output (s12) · all parts communicate with the CNS (s13)
+- [fc Brain vs cord] brain: receives and processes information, starts responses, stores memories, makes thoughts and emotions · cord: conducts signals to and from the brain, **controls reflexes** (s15)
+@sec Brain and its landmarks (slides 11, 18, 20)
+key: Gyrus = ridge, sulcus = groove. Central sulcus: frontal / parietal. Lateral fissure: temporal below.
+cue: Gyrus vs sulcus? | Which landmark separates which lobes? | How many cranial nerves?
+tags: []
+- [sg Seven parts of the CNS] cerebrum · diencephalon · midbrain · pons · cerebellum · medulla · spinal cord (s11)
+- [sg Gyri and sulci] [[gyri]] = crests of folded cortex · [[sulci]] = the grooves between them · patterns vary between people, but **constant landmarks** divide each hemisphere into **4 lobes**
+| Landmark | Separates |
+| [[central sulcus]] (about halfway along) | **frontal** (in front) from **parietal** (behind) |
+| [[lateral (Sylvian) fissure]] | **temporal** (below) from frontal and parietal |
+| parieto-occipital sulcus | parietal from **occipital** |
+- [fc Deep structures] grey and white matter deeper in the hemispheres are seen only on sections (s18)
+- [fc Cranial nerves] **12 pairs** connect the brain to the eyes, ears and other sense organs and to head and neck muscles (s20)
+- [fc Cord shape] **cervical** and **lumbar enlargements**, then the **cauda equina** · spinal nerves are named by the intervertebral foramen they exit, not by their cord segment (s11)
+@sec The spinal cord and neural tissue (slides 23, 63)
+key: Grey matter inside (cell bodies), white outside (tracts). Dorsal root = sensory in (DRG). Ventral root = motor out.
+cue: Grey vs white? | Where are sensory cell bodies? | Ganglion vs nucleus? | Nerve vs tract?
+tags: []
+- [sg Grey matter] central, butterfly-shaped: **neuron cell bodies** · dorsal (posterior), lateral and ventral (anterior) horns
+- [sg White matter] outer **columns** (posterior, lateral, anterior funiculi): myelinated **tracts** running up and down
+- [ts Dorsal root] **input**: sensory fibres into the cord · cell bodies in the [[dorsal root ganglion]] (DRG), **outside** the cord
+- [ts Ventral root] **output**: motor fibres out of the cord
+- [fc Spinal nerve] dorsal + ventral roots join → !!mixed nerve!! (sensory + motor)
+| | Grey matter (cell bodies) | White matter (axons) |
+| PNS | **ganglia** | **nerves** |
+| CNS | **nuclei** (inside), **cortex** (surface), centres | **tracts** (same origin, destination, function); several tracts = a **column** |
+@sec Meninges, ventricles and the CSF route (slides 26–28)
+key: Dura → arachnoid → pia. CSF: choroid plexus → ventricles → subarachnoid space → arachnoid granulations → superior sagittal sinus.
+cue: Meninges outer → inner? | What is a cistern? | CSF made where? | Absorbed where? | 3 passages?
+tags: [["ex", "◎ MT25"]]
+- [sg Dura mater] tough outermost layer
+- [sg Arachnoid mater] middle layer; spider-like **trabeculae** cross to the pia
+- [sg Pia mater] delicate layer stuck to the brain, following every fold · where the arachnoid does not follow, the subarachnoid space widens into [[cisterns]], large collections of CSF
+- [fc Ventricles] interconnected, CSF-filled spaces in the core of the forebrain and brainstem · two lateral ventricles, third, fourth (s26)
+- [fc Cranial fossae] anterior, middle and posterior (s27)
+flow: choroid plexus > lateral ventricles > foramen of Monro > 3rd ventricle > cerebral aqueduct > 4th ventricle > foramen of Magendie > subarachnoid space > !arachnoid granulations > superior sagittal sinus (venous blood)
+box mn MNEMONIC:
+  > Meninges outside in: **D-A-P**, "the brain wears a **D**ark **A**rmour **P**ad".
+@sec Four functions of CSF and hydrocephalus (slides 29–30)
+key: Protection · buoyancy · waste removal · endocrine medium.
+cue: 4 functions? | Brain weight in CSF? | Hydrocephalus: what, why, signs?
+tags: [["ex", "◎ MT25 Q1"]]
+| Function | How |
+| __protection__ | "buffers" the brain: cushions a blow to the head |
+| __buoyancy__ | the brain floats: net weight ==~1,400 g → ~50 g== → less pressure at the base of the brain |
+| __waste removal__ | one-way flow from CSF to blood carries metabolites and drugs away |
+| __endocrine medium__ | carries hormones to other, remote brain regions |
+- [tr Hydrocephalus] abnormal accumulation of CSF in the **ventricles** → !!↑ intracranial pressure!! → progressive enlargement of the head in a child, convulsions, tunnel vision, mental disability
+@sec Autonomic transmitters and receptors (slides 33–38)
+key: ACh + nicotinic at EVERY ganglion. At the organ: parasympathetic ACh + muscarinic; sympathetic NE + adrenergic.
+cue: Transmitter at all ganglia? | At the organ, each branch? | How are muscarinic and nicotinic defined?
+tags: [["ex", "◎ MT25 Q3"]]
+| Synapse | Transmitter → receptor |
+| __all autonomic ganglia__ (both branches) | !!ACh → nicotinic!! (ion channel) |
+| parasympathetic → organ (all) | ACh → [[muscarinic receptor]] (G protein) |
+| sympathetic → organ (most) | **NE** → [[adrenergic receptor]] α or β (G protein) |
+- [fc Names] ACh nerves = [[cholinergic]] · NE nerves = [[adrenergic]] · NE in the periphery is used only by the sympathetic system · **epinephrine** is a hormone of the adrenal medulla (s33)
+- [ts Tissue test] in an organ bath, **smooth** muscle responds to ACh and **muscarine** → muscarinic · **skeletal** muscle responds to ACh and **nicotine** → nicotinic (s35)
+- [fc Varicosities] postganglionic axons release transmitter from swellings (**varicosities**) along the smooth muscle (s72)
+@sec The three sympathetic exceptions (slides 39–40)
+key: Sweat glands (ACh) · renal vessels (dopamine) · adrenal gland (no ganglion; Epi + NE 4:1).
+cue: Name the 3 exceptions. | What does each release? | Adrenal ratio?
+tags: []
+| Exception | What is special |
+| **sweat glands** | postganglionic neurons release **ACh**: [[sympathetic cholinergic]] neurons |
+| **kidney** | postganglionic neurons to the renal vascular smooth muscle release **dopamine** |
+| [[adrenal gland]] | preganglionic neurons !!do not synapse in a paravertebral ganglion!!: they release ACh on **nicotinic** receptors of the gland, which secretes **epinephrine + NE (4:1)** into the blood |
+@sec Fight or flight vs rest and digest (slide 31)
+key: Sympathetic dilates pupil, bronchi and coronaries; parasympathetic drives digestion.
+cue: Pupil? | Heart and coronaries? | Bronchi? | Gut and pancreas? | Bladder sphincter?
+tags: [["sl", "20/20"]]
+| Organ | Sympathetic | Parasympathetic |
+| pupil | dilated | constricted |
+| salivary (parotid) glands | slight secretion | copious secretion |
+| pancreas | secretion inhibited | secretion stimulated |
+| digestive tract walls | less motile | more motile |
+| bladder sphincter | contracted | relaxed |
+| heart | ↑ rate and force | slower rate |
+| coronary arteries | dilated | constricted |
+| bronchi | dilated | constricted |
+| spleen | contracted | relaxed |
+| skin vessels | constricted | none |
+@memo
+- All **preganglionic** autonomic neurons release **ACh** on nicotinic receptors. ✗NOT NE: NE is **postganglionic** sympathetic.
+- Parasympathetic organ: ACh → **muscarinic**. Sympathetic organ: NE → **α or β**.
+- CSF: choroid plexus → ventricles → subarachnoid space → arachnoid granulations → superior sagittal sinus.
+- CSF protects, floats (1,400 → 50 g), clears waste, carries hormones.
+- Dorsal root = sensory in (DRG outside the cord). Ventral root = motor out.
+@trap
+- {tp TRAP} The adrenal gland gets a **preganglionic** fibre: there is no ganglion, and it releases ACh on nicotinic receptors.
+- {tp TRAP} Sensory cell bodies are **outside** the cord, in the DRG.
+- {tp TRAP} Sweat glands are sympathetic but **cholinergic**.
+- {tp TRAP} Spinal nerves are named by the foramen they exit, not by the cord segment.
+@in3 The CNS (brain and cord) integrates; the PNS brings information in (afferent) and commands out (efferent) to skeletal muscle (one neuron), smooth muscle and glands (two neurons and a ganglion) and the gut (enteric system). The brain is wrapped in dura, arachnoid and pia and floats in CSF, which the choroid plexus makes and the arachnoid granulations return to the blood; CSF protects, gives buoyancy, clears waste and carries hormones. ACh on nicotinic receptors works at every autonomic ganglion; at the organ the parasympathetic uses ACh on muscarinic receptors and the sympathetic uses NE on α or β receptors, except at sweat glands (ACh), renal vessels (dopamine) and the adrenal gland (direct preganglionic fibre, Epi + NE 4:1).
+@cards
+# Organisation
+- The nervous system does sensory input, integration and {{motor output}}.
+- The CNS is the {{brain}} and the spinal cord.
+- The enteric nervous system is called the "brain of the {{gut}}".
+- The sympathetic system is "fight or flight"; the parasympathetic is "{{rest and digest}}".
+- There are {{12}} pairs of cranial nerves.
+- The {{central sulcus}} separates the frontal from the parietal lobe.
+- The lateral (Sylvian) fissure lies above the {{temporal}} lobe.
+# Cord and tissue
+- Sensory cell bodies sit in the {{dorsal root ganglion}}.
+- The {{ventral}} root carries motor fibres out of the cord.
+- A collection of cell bodies in the PNS is a {{ganglion}}; in the CNS, a nucleus.
+- A bundle of axons in the CNS is a {{tract}}; in the PNS, a nerve.
+# Meninges and CSF
+- The meninges from outside in: dura, {{arachnoid}}, pia.
+- CSF is produced by the {{choroid plexus}}.
+- CSF returns to the blood at the {{arachnoid granulations}}.
+- The 3rd and 4th ventricles are joined by the cerebral {{aqueduct}}.
+- In CSF the brain's net weight falls from 1,400 g to about {{50}} g.
+- Hydrocephalus raises {{intracranial}} pressure.
+# Autonomic transmitters
+- All autonomic ganglia use ACh on {{nicotinic}} receptors.
+- Parasympathetic organ synapses use ACh on {{muscarinic}} receptors.
+- Most sympathetic organ synapses use {{norepinephrine}}.
+- Sympathetic neurons to sweat glands release {{acetylcholine}}.
+- Sympathetic neurons to the renal vessels release {{dopamine}}.
+- The adrenal gland releases Epi and NE in a ratio of {{4:1}}.

@@ -1,0 +1,114 @@
+@where The first lecture of the neural part. Before talking about pressure, you need to know what the skull holds, how the CSF moves and what the blood–brain barrier does. A2 then explains how the skull copes when one content grows (Monro–Kellie).
+@story
+# A closed jar
+The skull is a !!rigid, closed box!!. It holds only three things: the **brain**, the **blood** flowing through it, and a clear liquid that bathes it, the [[cerebrospinal fluid (CSF)]] (s7). The box cannot stretch, and that one fact explains most of this part.
+# A big sponge and two liquids
+The brain (glia + neurons) takes about ==87 %== of the room (s8). It is soft but hardly compressible. Blood and CSF are small, ==100–150 mL== each, but they are **mobile**: they can be pushed out of the skull, into the neck veins or down the spinal canal. They are the spare room of the jar.
+# The pressure inside
+The pressure inside the box is the [[intracranial pressure (ICP)]]: ==5–15 mmHg== in a healthy adult (s7). Movement, pain, fever or coughing push it up for a moment, and that is harmless (s16). Only a **lasting** rise is a problem: raised ICP starts at ==20 mmHg==.
+# A river, not a pond
+CSF is made all the time, about ==500 mL a day==, by the [[choroid plexus]] of the lateral ventricles. It flows through the ventricles, comes out around the brain and cord, and is absorbed back into the venous sinuses by the [[arachnoid granulations]] (s13). Only about 150 mL is present at once, so if the exit is blocked, CSF piles up fast.
+# A strict wall
+The [[blood–brain barrier]] keeps the brain's surroundings stable and separate from the blood. It controls the entry of glucose, balances the ions, and keeps out toxins and stray neurotransmitters (s14).
+# When the wall breaks
+If the barrier fails, plasma leaks into the brain and it swells: cerebral oedema, one of the major causes of raised ICP (s15). Raised ICP, if not treated quickly, leads to brain **herniation and death** (s5).
+@chain The CSF river
+- **made**: choroid plexus, lateral ventricles
+- **Monro** → 3rd ventricle
+- **aqueduct of Sylvius** → 4th ventricle
+- **Luschka + Magendie** → subarachnoid space
+- **absorbed**: arachnoid granulations → sinuses
+@picture The skull is a **closed glass jar**. The brain is a big sponge that hardly squeezes; the blood and the CSF are water you can pour out to make room. When something new comes in (a clot, a tumour), the water goes first, and once it is gone the pressure climbs.
+@cya
+- What are the 3 contents of the skull? Which two can leave it? Give the normal ICP.
+- Trace the CSF from where it is made to where it is absorbed. Is the daily production bigger or smaller than the volume present?
+- Give the 3 jobs of the blood–brain barrier, and what happens when it fails.
+@goal give the normal ICP, list the 3 contents of the skull and their volumes, trace the CSF, and list the 3 jobs of the BBB.
+@sec Three things in a rigid box
+key: The box cannot stretch, so its 3 contents share a fixed volume; only blood and CSF can move out.
+cue: What is in the skull? | Which parts can move? | Normal and raised ICP?
+tags: []
+fig: S1.1
+| Content (adult, s8) | Volume |
+| **brain** (glia 700–900 + neurons 500–700 mL) | ==1200–1600 mL== · ≈ **87 %** |
+| **blood** | ==100–150 mL== |
+| **CSF** | ==100–150 mL== |
+| extracellular fluid | < ==75 mL== |
+- [fc ICP] pressure inside the craniospinal compartment · normal ==5–15 mmHg== in healthy adults (s5, s7)
+- [sg Raised] ≥ ==20 mmHg== = raised ICP (intracranial hypertension)
+- [cs Causes] trauma, masses, intracranial bleeding, cerebral oedema, **more CSF made**, **less CSF absorbed** (s5)
+note: {cw CHECK WITH PROF} Slide 8 gives the brain as **87 %** of the content. Many books round it to **80 / 10 / 10 %** (brain / blood / CSF). In the exam, use the slide figure.
+@sec CSF: made, flows, absorbed
+key: CSF is a river: made in the lateral ventricles, absorbed into the venous sinuses, renewed several times a day.
+cue: Where is CSF made? | Its route? | How much per day, and how much present? | Where is it absorbed?
+tags: []
+fig: S2.1
+- [fc Made] **choroid plexus** of the **lateral** ventricles (s13)
+- [fc Route] foramen of **Monro** → 3rd ventricle → aqueduct of **Sylvius** → 4th ventricle → foramina of **Luschka** (lateral) and **Magendie** (median) → subarachnoid space
+- [fc Absorbed] **arachnoid granulations** → dural venous sinuses (s13)
+- [ts Numbers] ==500 mL== made per day (s13) · only ≈ ==150 mL== present at any moment → renewed about **3 times a day**
+box trap TRAP:
+  > **500 mL a day is made**, but only **≈ 150 mL is present**. The granulations **absorb** CSF; they do not make it.
+@sec The blood–brain barrier
+key: A selective wall that keeps the brain's environment stable and separate from the blood.
+cue: The 3 jobs of the BBB? | Why is brain glucose steadier than blood glucose? | What happens when it fails?
+tags: []
+| Job | How (slide 14) |
+| **1 · fuel** | controls the entry of **glucose**, the main fuel of neurons → brain glucose is **more stable** than blood glucose |
+| **2 · ions** | the Na⁺/K⁺-ATPase pumps **Na⁺ into the CSF** and **K⁺ out of the CSF** into the blood |
+| **3 · shield** | keeps out **toxins**, and the neurotransmitters escaping from autonomic nerve endings |
+- [sg Failure] a broken BBB → cerebral oedema, one of the **major causes of raised ICP** (s15)
+note: {bs BEYOND THE SLIDES} The oedema from a broken barrier is called **vasogenic** oedema (A3).
+box mn MNEMONIC:
+  > The BBB is a **bouncer** at the brain's door: lets the **food** in (glucose), keeps the **salt** right (Na⁺/K⁺) and throws the **troublemakers** out (toxins).
+@sec Normal, harmless spikes
+key: ICP jumps for a moment in daily life; only a lasting rise is a problem.
+cue: What raises ICP briefly? | What does NOT raise it?
+tags: [["ex", "◎ asked 3×"]]
+| Brief rise (slide 16) | Examples |
+| **movement** | movement, position |
+| **pain, fever** | pain, fever |
+| **pressure in the chest** | coughing, straining |
+- [sg Not] **hypotension** and a **fall in cerebral blood flow** do not raise ICP (exam distractors)
+@memo
+- Normal ICP **5–15 mmHg**; raised ≥ **20 mmHg**. ✗NOT 20–30 as a normal value.
+- Brief normal rises: **movement, position, pain, fever, coughing, straining** (s16). ✗NOT hypotension, ✗NOT a fall in cerebral blood flow.
+- CSF made by the **choroid plexus** (lateral ventricles). ✗NOT by the arachnoid granulations (they absorb it).
+- **500 mL/day** made, **≈ 150 mL** present.
+- BBB: Na⁺ **into** the CSF, K⁺ **out of** the CSF.
+@trap
+- {tp TRAP} "The granulations produce CSF" is false: they absorb it into the venous sinuses.
+- {cw CHECK WITH PROF} Brain = 87 % on slide 8 vs 80 / 10 / 10 % in many books.
+- {cl CLINIC} Slides 2–4: a 9-month-old falls half a metre, arrives unconscious with a normal-looking head. "A normal-looking head tells you nothing about what is underneath it": only imaging shows the brain.
+@in3 The skull is a rigid box holding the brain (≈ 87 %, hardly compressible), blood and CSF (100–150 mL each, mobile); normal ICP is 5–15 mmHg, raised from 20 mmHg, and movement, pain, fever, coughing and straining raise it only briefly. CSF is made by the choroid plexus of the lateral ventricles (500 mL/day, ≈ 150 mL present), flows Monro → 3rd ventricle → aqueduct → 4th ventricle → Luschka and Magendie → subarachnoid space, and is absorbed by the arachnoid granulations. The BBB controls glucose, balances Na⁺/K⁺ and blocks toxins; when it fails, the brain swells and ICP rises.
+@cards
+# The box
+- The cranial vault is a rigid container with {{3}} components.
+- The 3 contents of the skull: brain, blood and {{CSF}}.
+- The brain makes up about {{87}} % of the skull contents (slide 8).
+- Blood and CSF each measure about {{100–150}} mL.
+- Extracellular fluid in the skull: less than {{75}} mL.
+- The two contents that can leave the skull: blood and {{CSF}}.
+- Normal ICP in a healthy adult: {{5–15}} mmHg.
+- Raised ICP starts at {{20}} mmHg.
+- Untreated raised ICP leads to brain {{herniation}} and death.
+# CSF
+- CSF is made by the {{choroid plexus}}.
+- Most CSF is made in the {{lateral}} ventricles.
+- From the lateral ventricles, CSF passes through the foramen of {{Monro}}.
+- The 3rd ventricle is linked to the 4th by the aqueduct of {{Sylvius}}.
+- The lateral foramina of the 4th ventricle are the foramina of {{Luschka}}.
+- The median foramen of the 4th ventricle is the foramen of {{Magendie}}.
+- CSF is absorbed by the {{arachnoid granulations}}.
+- Absorbed CSF goes into the dural venous {{sinuses}}.
+- An adult makes about {{500}} mL of CSF a day.
+- Only about {{150}} mL of CSF is present at any moment.
+# Blood–brain barrier
+- The BBB controls the entry of {{glucose}}, the main fuel of neurons.
+- Glucose in the brain is more {{stable}} than glucose in the blood.
+- The BBB Na⁺/K⁺-ATPase pumps sodium {{into}} the CSF.
+- The BBB pumps potassium out of the CSF into the {{blood}}.
+- A failing BBB causes cerebral {{oedema}}, a major cause of raised ICP.
+# Brief rises
+- ICP rises briefly with coughing and {{straining}}.
+- Pain and {{fever}} raise ICP briefly.

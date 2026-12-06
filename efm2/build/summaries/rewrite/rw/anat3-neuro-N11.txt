@@ -1,0 +1,138 @@
+@where The mirror image of N10: here information goes **up**, from skin, muscles and joints through the **cord** (N6) and the **brainstem** (N4) to the **thalamus** (N3) and the **cortex** (N2), or to the **cerebellum** (N5) for what we never feel.
+@story
+# Three neurons up to the cortex
+Every **conscious** sensory pathway uses **3 neurons**. The 1st has its body in the **dorsal root ganglion**. The 2nd sits in the **cord or the medulla**, and its axon **crosses the midline**. The 3rd sits in the **thalamus** (the VPL nucleus) and sends its axon to the **postcentral gyrus**. Because of the crossing, each half of the body is felt by the **opposite** hemisphere.
+# Felt or not felt
+**Conscious** tracts reach the cortex, so you feel what they carry: the [[dorsal column–medial lemniscus]] (DCML) and the [[anterolateral system]] (spinothalamic tracts). **Unconscious** tracts feed coordination without you noticing: the [[spinocerebellar tracts]], and the spinotectal, spinoreticular and spino-olivary tracts.
+# The precise pathway crosses late
+The DCML carries the **fine** sensations: **precise touch, vibration and position sense** (proprioception). Its fibres climb on the **same side** in the dorsal column: **gracilis** (Goll) for the leg, **cuneatus** (Burdach) for the arm. They relay in their nuclei in the **medulla**, then **cross there** and continue up as the [[medial lemniscus]].
+# The pain pathway crosses at once
+The anterolateral system carries **pain and temperature** (lateral spinothalamic tract) and **crude touch and pressure** (anterior spinothalamic tract). The 1st neuron stops in the dorsal horn, in the [[substantia gelatinosa]]; the 2nd neuron **crosses immediately**, in the anterior white commissure, and climbs on the opposite side.
+# Muscles report to the cerebellum
+The spinocerebellar tracts carry **unconscious proprioception** to the cerebellum of the **same side**. There, Purkinje cells compare the **intended** movement (sent by the cortex) with the **actual** movement (reported by the muscles) and send a correction through the deep nuclei.
+# Reading a lesion
+Because the two conscious pathways cross at different levels, a cord lesion splits them. A DCML lesion removes fine touch on the **same side** ([[tabes dorsalis]]). A spinothalamic lesion removes pain on the **opposite side**. A cavity in the centre of the cord ([[syringomyelia]]) cuts the crossing pain fibres of **both** sides. Half a cord cut gives the [[Brown-Séquard syndrome]].
+@chain The 3-neuron plan
+- Receptor in skin, muscle or joint
+- **1st neuron**: dorsal root ganglion
+- **2nd neuron**: cord or medulla → **crosses**
+- **3rd neuron**: thalamus (VPL)
+- **Postcentral gyrus**: you feel it
+@picture Two **postal routes** to the cortex. The **express letter** (DCML: fine touch) stays on its own side up to the medulla, then crosses. The **alarm** (pain) crosses **at once**, at the door of the cord. Muscle reports go, uncrossed, to **quality control** (the cerebellum) and never reach your awareness.
+@cya
+- Where does the DCML cross? And the spinothalamic tract?
+- Which tract carries pain? Which carries vibration?
+- Right half of the cord cut at T10: what is lost on each side?
+@goal list the types of sensation, describe the 3-neuron plan, trace the DCML and the spinothalamic tracts with their crossing level, name the 4 spinocerebellar tracts and their peduncles, give the role of the other spinal tracts, and predict the sensory loss after a cord lesion.
+@sec Kinds of sensation and of tracts
+key: General senses use spinal tracts; special senses use cranial nerves.
+cue: The 3 kinds of general sensation? | Conscious vs unconscious tracts?
+tags: []
+| Kind | From | Examples |
+| **exteroceptive** | skin, mucosa | touch, pressure, pain, temperature |
+| **proprioceptive** | muscles, tendons, joints | position, movement, vibration |
+| **interoceptive** | viscera | visceral pain, fullness, hunger |
+- [fc Special senses] vision, hearing, taste, smell → **cranial nerves**, not spinal tracts
+- [fc Conscious] reach the cortex: **DCML** + **spinothalamic** (anterolateral system)
+- [fc Unconscious] coordination, balance: **spinocerebellar** tracts, spinotectal, spinoreticular, spino-olivary
+@sec The 3-neuron plan
+key: Ganglion → cord or medulla (crosses) → thalamus VPL → postcentral gyrus.
+cue: Where is each neuron? | Which neuron crosses? | Why is sensation felt by the opposite hemisphere?
+tags: []
+| Neuron | Cell body | Axon |
+| **1st** | **dorsal root ganglion** | enters the cord |
+| **2nd** | dorsal horn (cord) or **medulla** | __crosses__ → up to the thalamus |
+| **3rd** | thalamus: **ventral posterolateral (VPL)** | internal capsule → **postcentral gyrus** (parietal) |
+@sec Where the tracts run in the cord
+key: Dorsal column = DCML; lateral column = most of the others; ventral = anterior spinothalamic.
+cue: What lies in the dorsal column? | Which tract runs in the ventral column?
+tags: []
+| Column | Ascending tracts |
+| **dorsal** | fasciculus **gracilis** (medial) · fasciculus **cuneatus** (lateral) |
+| **lateral** | lateral spinothalamic · dorsal and ventral spinocerebellar · spinotectal · spinoreticular · spino-olivary · spinovestibular |
+| **ventral** | anterior spinothalamic |
+@sec Dorsal column–medial lemniscus
+key: Fine touch climbs on the same side and crosses in the medulla as the medial lemniscus.
+cue: What does it carry? | Gracilis vs cuneatus? | Where is the 2nd neuron, and where does it cross?
+tags: [["ex", "◎ JAN23 Q45"]]
+- [fc Carries] __precise touch__, **vibration**, **conscious proprioception**, two-point discrimination
+- [fc 1st neuron] dorsal root ganglion → dorsal column of the **same side**
+  - **gracilis (Goll)**: lower limb + trunk below T6, medial
+  - **cuneatus (Burdach)**: upper limb + trunk from T6 up, lateral
+- [fc 2nd neuron] __nucleus gracilis + nucleus cuneatus__ in the **medulla** → __crosses in the medulla__ → **medial lemniscus**
+- [fc 3rd neuron] **VPL** → internal capsule → primary somatosensory cortex
+@sec Anterolateral system (spinothalamic)
+key: Pain and temperature cross at once, in the cord.
+cue: Lateral vs anterior spinothalamic tract? | Where is the 1st synapse? | Where does it cross?
+tags: [["ex", "◎ JAN23 Q43"]]
+| Tract | Carries |
+| **lateral** spinothalamic | __pain + temperature__ |
+| **anterior** spinothalamic | **crude touch + pressure** |
+- [fc Other name] the "__extra-lemniscal__" pathway
+- [fc 1st neuron] dorsal root ganglion → dorsal horn, [[substantia gelatinosa]]
+- [fc 2nd neuron] dorsal horn → **crosses immediately** in the **anterior white commissure** → climbs in the anterolateral column
+- [fc 3rd neuron] **VPL** → internal capsule → somatosensory cortex
+@sec The 4 spinocerebellar tracts
+key: Unconscious proprioception to the cerebellum of the same side.
+cue: Which come from the lower limb? | Which peduncle does each use? | Which one crosses twice?
+tags: []
+| Tract | From · first relay | Course · peduncle |
+| **posterior** (dorsal) | lower limb · **Clarke's column (T1–L2)** | same side · **inferior** peduncle |
+| **anterior** (ventral) | lower limb · spinal border cells (lumbar) | __crosses twice__ (cord + cerebellum) → ends on the same side · **superior** peduncle |
+| **cuneocerebellar** | upper limb · **accessory cuneate nucleus** | same side, in the cuneatus · **inferior** peduncle → vermis |
+| **rostral** | upper limb · lamina VII | works on the same side · **inferior + superior** peduncles |
+@sec The cerebellar loop and the other tracts
+key: The cerebellum compares the plan with the result and corrects it.
+cue: What do Purkinje cells compare? | Where does the correction go? | Role of the spinotectal, spinoreticular and spino-olivary tracts?
+tags: []
+flow: muscle report > !Purkinje cells compare with the cortex's order > inhibit deep nuclei (fastigial, interposed) > superior peduncle > red nucleus + thalamus VL > motor cortex
+| Tract | Crossing · target | Role |
+| **spinotectal** | crosses in the cord → **superior colliculus** | turns eyes and neck toward a painful stimulus |
+| **spinoreticular** | mostly **uncrossed** → reticular formation | the **emotional, arousal** side of pain |
+| **spino-olivary** | crosses → **inferior olive** → inferior peduncle | motor learning |
+@sec Clinical lesions
+key: Fine-touch loss is on the same side; pain loss is on the opposite side.
+cue: What does tabes dorsalis remove? | Syringomyelia? | Brown-Séquard: what is lost on each side?
+tags: []
+| Lesion | Result |
+| **DCML** (e.g. [[tabes dorsalis]], neurosyphilis) | **same side** loss of proprioception and fine touch → **sensory ataxia**; crude touch kept (anterolateral) |
+| **anterolateral** | **opposite side** loss of pain and temperature |
+| [[syringomyelia]] (cavity around the central canal) | cuts the crossing fibres → pain + temperature lost on **both** sides |
+| [[Brown-Séquard syndrome]] (half the cord cut) | same side: DCML loss + UMN weakness · opposite side: pain + temperature loss |
+@memo
+- Medial lemniscus = **precise touch**, from the nuclei of **Goll and Burdach**, crosses in the **medulla**. ✗NOT the pulvinar (the relay is the VPL), ✗NOT hearing (that is the lateral lemniscus).
+- Pain = **extra-lemniscal** (spinothalamic) pathway. ✗NOT the medial lemniscus.
+- The 3rd neuron sits in the **VPL** of the thalamus.
+- Spinocerebellar tracts end on the **same** side.
+@trap
+- {cw CHECK WITH PROF} Slide 10 swaps the levels (gracilis "T6 and above"). Gracilis = **lower** limb, so: **gracilis below T6, cuneatus T6 and above**.
+- {tp TRAP} "All ascending tracts cross" is **false**: the spinocerebellar tracts end on the same side.
+@in3 Conscious sensation uses 3 neurons: dorsal root ganglion → cord or medulla (crosses) → thalamus VPL → postcentral gyrus. The DCML (fine touch, vibration, proprioception) climbs on the same side and crosses in the medulla as the medial lemniscus; the spinothalamic tracts (pain, temperature, crude touch) cross at once in the cord. Spinocerebellar tracts stay on the same side, and a half-cord lesion gives Brown-Séquard.
+@cards
+# Plan
+- The 1st sensory neuron sits in the {{dorsal root ganglion}}.
+- The 3rd sensory neuron sits in the {{VPL}} nucleus of the thalamus.
+- The 3rd neuron projects to the {{postcentral}} gyrus.
+- Smell, vision, hearing and taste use {{cranial nerves}}, not spinal tracts.
+# DCML
+- The DCML carries fine touch, vibration and {{proprioception}}.
+- The fasciculus gracilis carries the {{lower}} limb.
+- The fasciculus cuneatus is also called the tract of {{Burdach}}.
+- The DCML crosses in the {{medulla}}.
+- After crossing, the DCML continues as the {{medial lemniscus}}.
+# Spinothalamic
+- The lateral spinothalamic tract carries pain and {{temperature}}.
+- The anterior spinothalamic tract carries crude touch and {{pressure}}.
+- The spinothalamic 2nd neuron crosses in the {{anterior white commissure}}.
+- Pain travels in the {{extra-lemniscal}} pathway.
+- The 1st pain synapse is in the {{substantia gelatinosa}}.
+# Unconscious tracts
+- Spinocerebellar tracts end in the cerebellum of the {{same}} side.
+- The posterior spinocerebellar tract starts in {{Clarke's column}}.
+- The anterior spinocerebellar tract crosses {{twice}}.
+- The posterior spinocerebellar tract enters by the {{inferior}} cerebellar peduncle.
+- The spinoreticular tract carries the {{emotional}} side of pain.
+# Lesions
+- A DCML lesion causes loss on the {{same}} side.
+- A cavity of the central canal ({{syringomyelia}}) gives bilateral pain loss.
+- Brown-Séquard: pain and temperature are lost on the {{opposite}} side.

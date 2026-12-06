@@ -1,0 +1,110 @@
+@where R5 showed the tubule cells as transport machines for Na⁺, glucose and water. The same cells, with the same Na⁺ gradient, also handle **H⁺ and HCO₃⁻**. This is the last job of the kidney listed in R1: keeping blood pH stable.
+@story
+# A narrow window
+pH = −log [H⁺] (s3). Normal arterial blood is **7.35–7.45**, centred on ==7.40==; below 7.35 is acidosis, above 7.45 alkalosis, and below about 7.0 or above 7.8 means **death** (s2). Other fluids differ (s4): gastric fluid 0.5–2.0, ==urine 5.0–8.0==, saliva 6.5–7.5, muscle cells 6.7–6.8, interstitial fluid 7.35, intracellular fluid ≤ 7.0. Metabolic reactions ==produce a huge excess of H⁺==, so if the homeostatic mechanisms failed, the pH of body fluids would quickly fall to a lethal level (s5).
+# Acidosis pushes K⁺ out
+==Acidosis causes hyperkalaemia== by shifting K⁺ from the intracellular to the extracellular space (s5–6): a low intracellular pH inhibits K⁺ uptake, and H⁺ entering the cell displaces K⁺, which leaves. Hyperkalaemia gives heart **palpitations**, muscle weakness or numbness, nausea and vomiting, chest pain, diarrhoea, abdominal pain and ==arrhythmia== (s6).
+# Three lines of defence
+In a healthy person, three systems keep arterial pH between 7.35 and 7.45 (s7): (1) **chemical buffers**, mainly the bicarbonate buffer; (2) the **lungs**; (3) the **kidneys**. Buffers ==act quickly==: they temporarily bind excess H⁺ or OH⁻, **sequestering** (hiding) these reactive ions until they can be permanently excreted. A buffer is effective when the pH changes little even though large amounts of acid or base are added. The [[bicarbonate buffer]] is ==the most important extracellular buffer== (s9–10).
+# One equation, two organs
+Henderson–Hasselbalch (s8): pH = pKa + log [A⁻]/[HA], where HA is the weak acid and A⁻ its salt. For bicarbonate (s12): ==pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)==. The numerator, HCO₃⁻, is regulated by the **kidneys**; the denominator, PCO₂, by the **respiratory system** (s12, s25). The lungs act through ventilation: a fall in arterial pH strongly raises alveolar ventilation (up to about 4 times normal at pH 7.0), which blows off CO₂; more ventilation raises pH (s13–14).
+# The kidney: slow, but the only exit
+The kidney excretes acidic ions (H⁺ and NH₄⁺) or reabsorbs basic ions (HCO₃⁻ or OH⁻). It is ==the slowest mechanism==, but ==the only way to eliminate acids other than carbonic acid== (s15). It maintains blood pH by **secreting H⁺**, so urine is acidic (s16). ==H⁺ secretion goes together with HCO₃⁻ reabsorption==: urine acidification = blood alkalinisation (s20).
+# Rebuilding bicarbonate
+In the PCT, H⁺ is secreted by **Na⁺–H⁺ countertransport**, a secondary active transport driven by the basal Na⁺–K⁺ pump (s18–19, as in R5a). Filtered ==HCO₃⁻ cannot cross== the tubule membrane (s21). In the lumen it joins the secreted H⁺ to form H₂CO₃, which [[carbonic anhydrase]] (CA) converts to CO₂ and H₂O. ==CO₂ can cross== into the tubule cell, where the reaction reverses and HCO₃⁻ is made again; it diffuses into the interstitial space **with Na⁺**. Of the **4320 mEq** filtered per day, the PCT reabsorbs ==85 %== (3672 mEq), the loop 10 % (432), the distal segments > 4.9 % (215), and about **1 mEq/day** is left in urine (s22).
+# The distal tubule and urine buffers
+In the **distal convoluted tubule**, H⁺ secretion takes two steps (s23): dissolved CO₂ combines with H₂O to form H₂CO₃ (carbonic anhydrase); H₂CO₃ dissociates into HCO₃⁻, reabsorbed into the blood, and H⁺, secreted into the tubule by a ==hydrogen-ATPase==. Again, each H⁺ secreted means one HCO₃⁻ reabsorbed. Nephrons ==cannot produce urine below pH 4.5==, so to secrete more H⁺ the urine must be **buffered** (s24): **phosphates** (they enter by filtration) and **ammonia** (from the deamination of amino acids), which become H₂PO₄⁻ and NH₄⁺ (s17).
+@chain One H⁺ out, one HCO₃⁻ back
+- H⁺ secreted into the lumen (Na⁺–H⁺ in PCT, H⁺-ATPase in DCT)
+- lumen: H⁺ + filtered HCO₃⁻ → H₂CO₃ → **CO₂ + H₂O** (CA)
+- CO₂ enters the cell; reaction reversed → **H⁺ + HCO₃⁻**
+- HCO₃⁻ goes to the blood **with Na⁺**; H⁺ is secreted again
+@picture HCO₃⁻ is a **passenger without a passport**: it cannot cross the border, so it is taken apart into CO₂ + H₂O, crosses, and is rebuilt on the other side. H⁺ is the **ticket** spent on each crossing.
+@cya
+- Give the normal arterial pH and the limits of death.
+- Why does acidosis cause hyperkalaemia? Name 3 symptoms.
+- Name the 3 defences. Which is fastest? Which is the only exit for non-carbonic acids?
+- Write the bicarbonate equation. Which organ controls each term?
+- Why can filtered HCO₃⁻ not be reabsorbed directly?
+- How does the DCT secrete H⁺? What is the lowest urine pH?
+- Name the 2 urinary buffers and their origin.
+@goal give <b>7.35–7.45</b>, link <b>acidosis to hyperkalaemia</b>, rank the <b>3 defences</b>, write <b>pH = 6.1 + log HCO₃⁻ / 0.03 PCO₂</b>, and explain how the kidney <b>secretes H⁺ and reabsorbs HCO₃⁻</b> one for one with carbonic anhydrase.
+@sec pH and acidosis (slides 2–6)
+key: Blood lives between 7.35 and 7.45; acidosis pushes K⁺ out of cells.
+cue: Normal pH? | Death limits? | Urine pH range? | Effect of acidosis on K⁺? | Symptoms?
+tags: []
+| Blood pH (slide 2) | State |
+| < 7.0 | **death** |
+| 7.0–7.35 | **acidosis** |
+| **7.35–7.45** (7.40) | **normal** |
+| 7.45–7.8 | **alkalosis** |
+| > 7.8 | **death** |
+- [fc Urine] pH **5.0–8.0**; gastric fluid 0.5–2.0; intracellular ≤ 7.0 (s4)
+- [fc Hyperkalaemia] acidosis shifts **K⁺ out of cells** (low intracellular pH blocks K⁺ uptake; H⁺ displaces K⁺) (s5–6)
+- [fc Symptoms] palpitations · muscle weakness/numbness · nausea, vomiting · chest pain · diarrhoea · abdominal pain · **arrhythmia** (s6)
+@sec Buffers and lungs (slides 7–14, 25)
+key: Buffers act at once; the kidneys set HCO₃⁻ and the lungs set PCO₂.
+cue: 3 defences? | Main extracellular buffer? | Henderson–Hasselbalch? | Who controls HCO₃⁻? PCO₂? | Low pH → ventilation?
+tags: []
+| Defence (slide 7) | How |
+| **chemical buffers** | bind H⁺ or OH⁻ **quickly**, hide them until excreted; **bicarbonate** = most important extracellular buffer |
+| **lungs** | ↓ pH → ↑ alveolar ventilation → CO₂ blown off |
+| **kidneys** | excrete H⁺, NH₄⁺; reabsorb HCO₃⁻; **slowest** |
+### pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)
+- [fc Control] **HCO₃⁻ → kidneys** · **PCO₂ → lungs** (s12)
+- [fc Equation] CO₂ + H₂O ⇄ H₂CO₃ ⇄ H⁺ + HCO₃⁻ (lungs on the left, kidneys on the right) (s25)
+- {bs BEYOND THE SLIDES} usual time scale: buffers in **seconds**, lungs in **minutes**, kidneys in **hours to days**; worked example 6.1 + log (24 / 1.2) = 6.1 + 1.3 = **7.40**
+@sec Kidney: H⁺ secretion and HCO₃⁻ reabsorption (slides 15–22)
+key: Each H⁺ secreted brings one HCO₃⁻ back to the blood: urine acidification = blood alkalinisation.
+cue: Why the kidney? | How is H⁺ secreted in the PCT? | The 4 steps of HCO₃⁻ reabsorption? | Where is most HCO₃⁻ reabsorbed?
+tags: [["ex", "◎ EXAM-TESTED · RESIT 2023 Q2 · FINAL Q11, Q21"]]
+fig: X1.1
+- [fc Only exit] kidney = **slowest**, but the **only way to eliminate acids other than carbonic acid** (s15)
+- [fc PCT] H⁺ out by **Na⁺–H⁺ countertransport** (secondary active, driven by the basal Na⁺–K⁺ pump) (s18–19)
+flow: HCO₃⁻ cannot cross > converted to CO₂ + H₂O by carbonic anhydrase > CO₂ crosses into the cell > reaction reversed: HCO₃⁻ made again > !HCO₃⁻ to the interstitium with Na⁺
+- [fc Where] filtered **4320 mEq/day**: PCT **85 %** · loop 10 % · distal > 4.9 % · urine ≈ **1 mEq/day** (s22)
+box trap TRAP:
+  > The kidney does **not** secrete HCO₃⁻ into the urine: it **reabsorbs** it and secretes **H⁺**. This is the wrong option asked 3 times.
+@sec Distal tubule and urine buffers (slides 17, 23–24)
+key: The DCT pumps H⁺ with an ATPase; urine below pH 4.5 is impossible, so phosphates and ammonia carry the extra H⁺.
+cue: H⁺ pump in the DCT? | Lowest urine pH? | 2 urinary buffers? | Where does each come from?
+tags: []
+- [fc DCT] H⁺ secreted by a **hydrogen-ATPase**; for each H⁺, one HCO₃⁻ reabsorbed (s23)
+- [fc Floor] urine pH **never below 4.5** (s24)
+| Urinary buffer (slide 24) | Origin | Becomes |
+| **phosphates** | enter by **filtration** | HPO₄²⁻ → H₂PO₄⁻ |
+| **ammonia** | **deamination of amino acids** | NH₃ → NH₄⁺ |
+box mn MNEMONIC:
+  > **"Lungs pull the bottom, kidneys push the top"**: PCO₂ (lungs) is under the line, HCO₃⁻ (kidneys) is over it.
+@memo
+- Blood pH **7.35–7.45**; < 7.0 or > 7.8 = death; urine 5.0–8.0.
+- Acidosis → **hyperkalaemia** (K⁺ leaves cells) → arrhythmia.
+- Buffers (fast, bicarbonate = main ECF buffer) · lungs (PCO₂) · kidneys (slowest, **only** exit for non-carbonic acids).
+- pH = 6.1 + log HCO₃⁻ / (0.03 × PCO₂).
+- Kidney **secretes H⁺, reabsorbs HCO₃⁻** with **carbonic anhydrase**. ✗NOT "secretes HCO₃⁻ into urine".
+- HCO₃⁻: 85 % PCT. DCT: H⁺-ATPase. Urine ≥ pH 4.5; buffers = phosphates + ammonia.
+@trap
+- {tp TRAP} Filtered HCO₃⁻ is never carried across as such: it crosses as **CO₂**, and is rebuilt inside the cell.
+- {tp TRAP} PCT H⁺ secretion is **secondary** active (Na⁺–H⁺); DCT H⁺ secretion uses an **ATPase** (primary).
+- {tp TRAP} Acidosis gives **hyper**kalaemia, not hypokalaemia.
+@in3 Blood pH is held at 7.35–7.45 by buffers (bicarbonate, the main extracellular buffer, acting at once), the lungs (PCO₂) and the kidneys (HCO₃⁻), the slowest but the only exit for non-carbonic acids. The kidney secretes H⁺ (Na⁺–H⁺ exchange in the PCT, H⁺-ATPase in the DCT) and, through carbonic anhydrase, reabsorbs one HCO₃⁻ for each H⁺, 85 % of it in the PCT; urine cannot fall below pH 4.5, so phosphates and ammonia buffer the extra H⁺.
+@cards
+# pH
+- Normal arterial blood pH is 7.35 to {{7.45}}.
+- Normal urine pH ranges from 5.0 to {{8.0}}.
+- Acidosis causes {{hyperkalaemia}} by shifting K⁺ out of cells.
+- The most important extracellular buffer is the {{bicarbonate}} buffer.
+# Equation
+- In pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂), HCO₃⁻ is regulated by the {{kidneys}}.
+- PCO₂ is regulated by the {{respiratory}} system.
+- A fall in arterial pH {{increases}} alveolar ventilation.
+# Kidney
+- The kidney is the slowest mechanism but the only way to eliminate acids other than {{carbonic}} acid.
+- Urine acidification equals blood {{alkalinisation}}.
+- Filtered HCO₃⁻ is converted to CO₂ and water by {{carbonic anhydrase}}.
+- HCO₃⁻ leaves the tubule cell into the interstitium with {{Na⁺}}.
+- The PCT reabsorbs {{85}} % of filtered bicarbonate.
+- In the distal tubule, H⁺ is secreted by a hydrogen-{{ATPase}}.
+- Nephrons cannot produce urine with a pH below {{4.5}}.
+- Ammonia in urine comes from the {{deamination}} of amino acids.
+- Phosphates enter the urine by {{filtration}}.

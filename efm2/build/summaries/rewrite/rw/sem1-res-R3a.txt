@@ -1,0 +1,176 @@
+@figs none
+@where Lecture 3 of Pr Zaghba groups the signs of R2 into **syndromes**. It starts with the pleura, a thin space between two layers. That space can fill with **fluid** (pleurisy), with **air** (pneumothorax) or with **both** (mixed effusion). The chest X-ray of these syndromes was asked twice in the 2023 resit.
+@story
+# Fluid: a slow, heavy chest
+A **fluid effusion** is fluid in the pleural cavity, between the two layers of the pleura. It starts !!progressively!!: chest pain, dry cough, dyspnoea, and general signs that depend on the cause, with **fever +++** (s2–3).
+# The fluid dampens everything
+The fluid sits between the lung and your hand. So !!fremitus ↓, dullness, breath sounds ↓ or abolished!! over the effusion, sometimes a pleural friction rub. Then a **complete general examination +++** (s4–5).
+# The X-ray and the meniscus
+A **homogeneous** white opacity at the base with a curved upper margin: the !!meniscus sign!!. A small effusion only blunts the costophrenic angle; a large one whitens the whole hemithorax and pushes the mediastinum and the trachea **away** (s6–9).
+# The needle confirms
+**Thoracentesis** confirms the effusion, shows the look of the fluid and gives samples. The fluid's albumin sorts the cause: !!> 30 g/l = exudate (inflammatory)!!, < 30 g/l = transudate (mechanical). Biopsy and thoracoscopy find the exact cause (s10–18).
+# Air: a sudden stab
+A **pneumothorax** is air in the pleural cavity: the lung partly or fully collapses. It starts !!suddenly!!, with a very severe pain "**like a stab**", dyspnoea and a dry cough. On exam: hemithorax distended, fremitus ↓, !!hyperresonance!!, breath sounds ↓ or absent (s21–27).
+# Air on the X-ray, and air + fluid
+A hyperlucent area **without bronchovascular markings**, edged by the thin white line of the collapsed lung. When air and fluid mix, fluid falls to the base and air rises: on the X-ray, a !!horizontal air–fluid level!! (s28–35).
+@chain Fluid effusion, step by step
+- fluid between the 2 pleural layers
+- the voice can't cross it: fremitus ↓
+- fluid is dull and silent: dullness, breath sounds ↓
+- X-ray: meniscus opacity
+- thoracentesis: pleurisy confirmed
+- albumin: exudate or transudate
+- biopsy, thoracoscopy: the cause
+@picture The pleura is a **flat plastic bag** between the lung and the ribs. Pour water in: it sinks, the bottom sounds dull and the voice can't cross it. Blow air in: the lung shrinks and the bag sounds hollow. Put both in: you see the water line, flat as in a glass.
+@cya
+- Fluid effusion: 4 functional signs and the key general sign?
+- Fluid effusion: palpation, percussion, auscultation?
+- The meniscus sign? Small vs large effusion on the X-ray?
+- Thoracentesis: position, site, and where exactly the needle goes?
+- The 3 roles of thoracentesis?
+- 4 appearances of pleural fluid?
+- Exudate vs transudate: threshold and meaning?
+- Pneumothorax: 2 mechanisms? The pain?
+- Pneumothorax: 3 X-ray signs and 3 effects on neighbouring organs?
+- Mixed effusion: exam and X-ray sign? 4 names after puncture?
+@prof
+- RT23 Q23: on a frontal chest X-ray, **all four** are abnormal: air in the pleura (pneumothorax), air in the mediastinum (pneumomediastinum), a cardiothoracic ratio of **65 %**, liquid in the pleura (effusion).
+- RT23 Q22: a normal frontal film (no official key, see the check box).
+- On the slides: **fever +++** · **complete general examination +++** · pleural opacity **++** with a **meniscus** · puncture in **complete dullness**, shaving the **upper edge of the lower rib** · aspirate a pneumothorax until **resistance** or **cough**.
+@goal recognise a fluid, air or mixed pleural syndrome at the bedside and on the X-ray, explain thoracentesis, and sort a pleural fluid into exudate or transudate.
+@sec Fluid effusion: signs (slides 2–5)
+key: Progressive onset with chest pain, dry cough and dyspnoea, fever +++. The fluid dampens everything: fremitus down, dull, breath sounds down or abolished.
+cue: Definition? | Onset? | 3 functional signs? | General signs? | Palpation? Percussion? Auscultation? | Then?
+tags: [["sl", "Slides"]]
+- [fc Definition] presence of **fluid in the pleural cavity**, between the layers of the pleura
+- [sg Functional] !!progressive onset!! · **chest pain** · **dry cough** · **dyspnoea**
+- [sg General] vary according to the cause · !!fever +++!!
+| Exam (over the effusion) | Finding |
+| palpation | !!tactile fremitus reduced or abolished!! (fluid in the pleural space) |
+| percussion | !!dullness!! |
+| auscultation | **faint or absent breath sounds** (vesicular breathing ↓ or abolished) · ± **pleural friction** |
+- [tr Then] a **complete general examination +++** (R2b: pericarditis, ascites, meningeal signs)
+@sec Fluid effusion: chest X-ray (slides 6–9)
+key: A white, homogeneous opacity at the base with a curved upper margin (meniscus). Small = blunted angle only. Large = the whole hemithorax is white and the mediastinum and trachea are pushed away.
+cue: Pleural opacity: 3 features? | Small effusion? | Large effusion: 3 signs?
+tags: [["ex", "asked 2×"]]
+| Effusion | X-ray |
+| typical (**pleural opacity ++**) | !!homogeneous density with a meniscus-shaped margin!! (**meniscus sign**) · **blunting of the costophrenic angle** |
+| **small** | only **blunting of the costophrenic sulcus** |
+| **large** | **complete opacification** of the lung · !!mediastinal shift!! · !!tracheal deviation away from the effusion!! |
+box cwp CHECK WITH PROF:
+  > RT23 Q22 asks what a **normal** frontal film shows: no excess rotation, fine vessel markings out to the periphery, the right hemidiaphragm higher than the left, a cardiothoracic ratio < 50 %. {bs BEYOND THE SLIDES} These are the usual criteria of a normal film, so all four are accepted, but the paper has no official key ⚠.
+@sec Thoracentesis (slides 10–15)
+key: A needle puncture of the pleura, patient sitting, in the zone of complete dullness, shaving the upper edge of the lower rib. It confirms the effusion, shows the fluid and gives samples.
+cue: The algorithm? | Position? Anaesthesia? | Where to puncture? Why the lower rib? | 3 roles? | 4 appearances?
+tags: [["sl", "Slides"]]
+flow: fluid effusion syndrome > chest X-ray: pleural opacity > !thoracentesis > pleurisy confirmed
+- [tr Technique] **sitting position** · local anaesthesia ± · in the zone of !!complete dullness!! · needle !!shaving the upper edge of the lower rib!! · {bs BEYOND THE SLIDES} the intercostal vessels and nerve run under the lower edge of each rib
+- [ts 3 roles] 1 · **confirm** the pleural effusion · 2 · show its **gross appearance** (macroscopic study) · 3 · obtain **samples** for pleural fluid analysis
+fig: S4.2
+| Macroscopic look | Name |
+| yellow, clear | **serofibrinous** pleurisy |
+| bloody | **sero-haematic** pleurisy |
+| pus | **purulent** pleurisy |
+| milky | **chyliform** pleurisy |
+@sec Exudate or transudate, and the cause (slides 16–18)
+key: Albumin 30 g/l in the pleural fluid is the cut-off. Above = exudate (inflammatory). Below = transudate (mechanical). Pleural biopsy and thoracoscopy confirm the cause.
+cue: Exudate: albumin, origin? | Transudate? | 2 tests that confirm the cause?
+tags: [["sl", "Slides"]]
+| Pleurisy | Albumin in the fluid | Origin |
+| **exudative** | !!> 30 g/l!! | !!inflammatory!! |
+| **transudative** | **< 30 g/l** | **mechanical** |
+- [ts Etiology] **pleural biopsy** and **thoracoscopy** confirm the etiology of the pleurisy
+@sec Air effusion: what and how (slides 21–25)
+key: Air enters the pleural space through a hole in the visceral pleura (a bulla bursts) or in the parietal pleura (a chest wound). The lung partly or fully collapses.
+cue: Definition? | 3 contexts? | Primitive vs secondary? | The 2 ways air gets in?
+tags: [["sl", "Slides"]]
+- [fc Definition] presence of **air in the pleural cavity** = **pneumothorax** · the air builds up and presses on the lung, which **partially or fully collapses**
+- [cs Context] **spontaneous**, **traumatic** or **iatrogenic** · **primitive**: no detectable radiological or clinical lesion · **secondary**: pre-existing lung damage
+| Mechanism | Breach | Example |
+| alveolus → pleural space | !!visceral pleura!! | rupture of **emphysema bubbles** |
+| outside → pleural space | !!parietal pleura!! | **transthoracic wound** |
+fig: S5.1
+@sec Air effusion: signs and X-ray (slides 26–32)
+key: Sudden stabbing pain and dyspnoea. The hemithorax is distended, hollow and silent. On the X-ray: a black zone without vessels and the thin white line of the collapsed lung.
+cue: Onset, pain, 2 other signs? | Inspection? Palpation? Percussion? Auscultation? | 2 X-ray signs? | 3 effects on neighbours? | Needle aspiration: until when?
+tags: [["sl", "Slides"]]
+- [sg Functional] !!sudden onset!! · chest pain **very severe, "like a stab"**, **sub-mammary** or **subscapular** · **dyspnoea** · **dry cough**
+- [sg Physical] the hemithorax is **distended and painful** · **reduced chest expansion** on that side · fremitus **decreased** · !!hyperresonance!! · breath sounds **reduced or absent**
+fig: S6.1
+| X-ray | Sign |
+| the air | !!increased radiolucency!!: a **hyperlucent area devoid of bronchovascular markings** |
+| the lung | a **thin opaque line** around the collapsed lung = the **visceral pleura** |
+| neighbouring organs | **contralateral shift** of the mediastinum · **depression** of the ipsilateral hemidiaphragm · ipsilateral **intercostal space widening** |
+- [tr Needle aspiration] aspirate the air with a **large syringe** until **resistance** is felt or the patient begins to **cough** excessively
+@sec Mixed effusion: air + fluid (slides 33–35)
+key: Fluid at the base, air on top: the signs of both syndromes, and a perfectly horizontal line between them on the X-ray. The puncture names it by the colour of the fluid.
+cue: Functional signs? | Physical signs? | X-ray sign? | 4 names after puncture?
+tags: [["sl", "Slides"]]
+- [sg Functional] those of **pneumothorax**
+- [sg Physical] a !!liquid effusion syndrome at the base, surmounted by an air effusion syndrome!!
+- [ts X-ray] a pleural opacity surmounted by a hyperlucent area without markings → !!horizontal air–fluid level!!
+fig: S7.1
+| Puncture fluid | Name |
+| yellowish | **hydro**-pneumothorax |
+| serohaematic (bloody) | **haemo**-pneumothorax |
+| purulent | **pyo**-pneumothorax |
+| chyliform, lactescent | **chylo**-pneumothorax |
+@sec Fluid vs air, side by side
+key: Both lower fremitus and breath sounds. Percussion makes the difference: dull = fluid, hyperresonant = air. The X-ray confirms.
+cue: Onset? | Percussion? | X-ray? | Mediastinum in a large one?
+tags: [["sl", "Slides"]]
+| | Fluid | Air | Mixed |
+| onset, pain | **progressive** | !!sudden, stab!! | as a pneumothorax |
+| fremitus, breath sounds | ↓ or abolished | ↓ or abolished | ↓ |
+| percussion | !!dull!! | !!hyperresonant!! | dull below, hyperresonant above |
+| X-ray | **meniscus** opacity | black, **no markings**, pleural line | **horizontal level** |
+| mediastinum (large) | pushed **away** | pushed **away** (contralateral shift) | — |
+@memo
+- Effusion = progressive · fever +++ · fremitus ↓ · dull · breath sounds ↓ · meniscus.
+- Large effusion → mediastinum and trachea pushed away.
+- Thoracentesis: sitting, complete dullness, upper edge of the LOWER rib. ✗NOT under a rib.
+- Exudate > 30 g/l albumin = inflammatory · transudate < 30 g/l = mechanical.
+- Pneumothorax = sudden stab · hyperresonant · breath sounds ↓ · hyperlucent, no markings, visceral pleural line. ✗NOT dull.
+- Mixed = horizontal air–fluid level (hydro-, haemo-, pyo-, chylo-pneumothorax).
+- RT23: pneumothorax, pneumomediastinum, CTR 65 %, effusion are all abnormal.
+@trap
+- {tp TRAP} Pneumothorax is hyperresonant, never dull: dullness means fluid or solid.
+- {tp TRAP} The needle goes on the upper edge of the lower rib, not under the upper one.
+- {tp TRAP} A large effusion and a pneumothorax push the mediastinum away; a collapsed lobe pulls it toward itself (R3b).
+- {bs BEYOND THE SLIDES} A cardiothoracic ratio above 50 % (like 65 %) means a big heart.
+- {cl CLINIC} Sudden stabbing pain + dyspnoea + hyperresonance on one side → pneumothorax until proven otherwise.
+@in3 The pleural space can fill with fluid (progressive onset, fever +++, fremitus ↓, dullness, breath sounds ↓, meniscus opacity, mediastinum pushed away when large), confirmed by thoracentesis sitting in complete dullness on the upper edge of the lower rib, then sorted by albumin into exudate (> 30 g/l, inflammatory) or transudate (< 30 g/l, mechanical) before biopsy or thoracoscopy. It can fill with air (sudden stab-like pain, hyperresonance, breath sounds ↓, hyperlucent area without markings edged by the visceral pleural line, mediastinum pushed away). With both, a liquid syndrome lies under an air syndrome and the X-ray shows a horizontal air–fluid level.
+@cards
+# Fluid effusion
+- A fluid pleural effusion has a {{progressive}} onset.
+- The general sign of a fluid effusion is fever {{+++}}.
+- Over a fluid effusion, tactile fremitus is {{reduced}} or abolished.
+- Over a fluid effusion, percussion finds {{dullness}}.
+- The upper margin of a pleural opacity is shaped like a {{meniscus}}.
+- A small effusion only blunts the {{costophrenic}} angle.
+- A large effusion deviates the trachea {{away}} from the effusion.
+# Thoracentesis
+- Thoracentesis is done in the {{sitting}} position.
+- Puncture in the zone of complete {{dullness}}.
+- The needle shaves the upper edge of the {{lower}} rib.
+- Thoracentesis confirms the effusion, shows its appearance and gives {{samples}}.
+- A milky pleural fluid is called {{chyliform}}.
+- Exudate: albumin above {{30}} g/l.
+- An exudate has an {{inflammatory}} origin.
+- A transudate has a {{mechanical}} origin.
+- Pleural biopsy and {{thoracoscopy}} confirm the cause.
+# Air effusion
+- Air in the pleural cavity is a {{pneumothorax}}.
+- Rupture of an emphysema bubble breaches the {{visceral}} pleura.
+- A transthoracic wound breaches the {{parietal}} pleura.
+- The pain of a pneumothorax is sudden, "like a {{stab}}".
+- Percussion over a pneumothorax finds {{hyperresonance}}.
+- On the X-ray, a pneumothorax is hyperlucent and devoid of {{bronchovascular}} markings.
+- The thin line around the collapsed lung is the {{visceral}} pleura.
+- A large pneumothorax shifts the mediastinum to the {{contralateral}} side.
+- Aspirate a pneumothorax until resistance or the patient {{coughs}}.
+# Mixed
+- Air + fluid gives a horizontal {{air–fluid}} level.
+- Air + bloody fluid = {{haemo}}-pneumothorax.
+- Air + pus = {{pyo}}-pneumothorax.

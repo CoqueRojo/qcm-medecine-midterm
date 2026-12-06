@@ -1,0 +1,119 @@
+@where FA2 was the unresponsive victim. Here the victim is usually **awake** but cannot breathe, because something blocks the upper airway. One question decides everything: **can the person cough?** If the person collapses, go to **FA5** (CPR).
+@story
+# What choking is
+[[Choking]] is a life-threatening airway problem: the **upper airway** (above the vocal cords) is blocked by a foreign object such as food, dentures, broken teeth, or the tongue (s35). If it is not cleared, the lack of oxygen ends in !!cardiac arrest!! (s37).
+# Partial: the cough works
+In a **partial** obstruction the person can still make sounds and **cough forcefully**. You **encourage the coughing** and watch closely: a strong cough is the best way to throw the object out (s36).
+# Complete: nothing passes
+In a **complete** obstruction the person !!cannot speak, breathe or cough!!. They often grasp the neck with both hands (the [[universal choking sign]]) and open the mouth wide (s38). This is an emergency of minutes.
+# Back blows first
+Take out any visible object or loose dentures, without pushing deeper. Then, with the person bent forward, give sharp **back blows** with an open hand **between the shoulder blades** (s40). The exam key says ==5==.
+# Then abdominal thrusts
+If the back blows fail, do the [[Heimlich manoeuvre]]: from behind, a fist in the upper abdomen just below the ribs, and a sudden, firm squeeze ("bear hug") that pushes the air out like a cough (s41). Alternate 5 back blows and 5 thrusts.
+# Special cases
+An **infant** lies face down on your forearm, head low: 5 back blows, then 5 chest thrusts (s43). A **pregnant or obese** person gets **chest thrusts** on the breastbone, like CPR (s45). If the person **becomes unconscious**: call 15 and start **CPR** (s39).
+@chain Choking adult
+- "Are you choking?" can they **cough**?
+- yes: **encourage coughing**, watch
+- no: **5 back blows**
+- **5 abdominal thrusts**, repeat
+- unconscious: **call 15, CPR**
+@picture A **cork in a bottle**. If air still leaks around it (partial), let the person blow it out by coughing. If it is jammed tight (complete), you have to **push air from below**: blows on the back and squeezes under the ribs act like a big artificial cough.
+@cya
+- How do you tell partial from complete choking? Give the universal sign.
+- What is the very first action in complete choking, and what comes next?
+- Where do you push in an infant, and in a pregnant or obese woman?
+@goal define choking, tell partial from complete obstruction, give the right first action, perform back blows and the Heimlich manoeuvre, adapt them to an infant, a child, a pregnant or obese victim, and act when the victim collapses.
+@sec Choking: what and why
+key: Something blocks the airway above the vocal cords, and without air the heart stops.
+cue: Define choking. | Give 4 causes. | How does it kill?
+tags: []
+- [fc Definition] life-threatening airway problem: the **upper airway** (above the vocal cords) is blocked by a **foreign object** (s35)
+- [cs Causes] __tongue__ · __broken teeth__ · __dentures__ · __food__ (s35)
+- [sg Danger] complete obstruction not relieved → **hypoxia** → !!cardiac arrest!! (s37)
+@sec Partial or complete?
+key: Ask "Are you choking?": can the person speak and cough?
+cue: Signs of partial choking? | Signs of complete choking? | What is the universal sign?
+tags: [["ex", "◎ asked 3×"]]
+| Sign | PARTIAL (s36) | COMPLETE (s37–38) |
+| Speech | can **make sounds**, answer | !!cannot speak!! (aphonia) |
+| Cough | **forceful** cough (may become weak) | !!no cough!! |
+| Air | some air exchange | no air exchange, no chest movement |
+| Look | panic, wide eyes, may clutch the throat [JAN23 Q7] | __grasps the neck__ (universal sign), __opens the mouth wide__ [MT25 Q9] |
+@sec Partial: let the person cough
+key: Their own cough is stronger than anything you can do.
+cue: First action in partial choking? | When does it become complete?
+tags: [["ex", "◎ asked 1×"]]
+- [tr Do] __encourage forceful coughing__ and **watch** closely (s36) [RT23 Q8]
+- [sg Watch] {bs BEYOND THE SLIDES} the person can no longer speak, breathe or cough → treat it as **complete** · the JAN23 Q7 key still counts a **weak** cough as partial
+note: {bs BEYOND THE SLIDES} European guidelines (ERC): no back blows while the cough is still effective.
+@sec Complete and awake: 5 + 5
+key: Clear what you see, then 5 back blows, then 5 abdominal thrusts, and repeat.
+cue: First action? | Where do you strike? | What if it fails?
+tags: [["ex", "◎ asked 2×"]]
+flow: look in the mouth > **5 back blows** > **5 abdominal thrusts** > !repeat until it clears or they collapse
+- [tr Mouth] sweep visible material with 1–2 fingers, quickly take out loose dentures; !!don't push deeper!! (s40)
+- [tr Back blows] open hand, sharp blows **between the shoulder blades**; person bent forward or lying on the side (s40) · first action = __5 back blows__ [JAN23 Q8 official]
+- [tr Thrusts] then __5 abdominal thrusts__ (Heimlich), alternating with back blows (ERC picture s39) [MT25 Q15]
+note: {cw CHECK WITH PROF} Slide 40 says "2 to 4" blows and slide 41 "2 or 3" squeezes; the ERC picture and the exam key use **5 + 5**. Answer 5 + 5.
+@sec The Heimlich manoeuvre
+key: A "bear hug" from behind that squeezes the air out like a cough.
+cue: Where does the fist go? | Which movement? | And if the victim is lying down?
+tags: []
+| Step | Slide 41 |
+| **1** | stand **behind** the victim and put your arms around them |
+| **2** | make a **fist**, hold it with the other hand, in the **upper abdomen just below the ribs** (above the navel) |
+| **3** | squeeze **suddenly and firmly** ("bear hug") → a sharp breath out → the object flies out |
+| **lying** | kneel astride the victim, heel of the hand on the upper abdomen, and push (s44) |
+@sec Infants, pregnant and obese victims
+key: Infant, pregnant or obese: push on the chest, not the abdomen.
+cue: Infant: position and gestures? | Small child? | Pregnant or obese: where and how?
+tags: [["ex", "◎ asked 1×"]]
+| Victim | What you do |
+| **Infant** | face down on your forearm, **head lower** than the body, head supported; __5 back blows__, turn over, __5 chest thrusts__ (s43) |
+| **Small child** | back blows and thrusts holding the child face down or upside down (s43) |
+| **Pregnant / obese** | __chest thrusts__ on the **centre of the chest** (breastbone), __same motion as CPR compressions__, sitting or lying (s45) [MT25 Q1] |
+box mn MNEMONIC:
+  > Where there is **no room at the belly** (a baby, a bump, a big belly), push on the **chest**.
+@sec The victim becomes unconscious
+key: Lower them to the ground, call 15, start CPR.
+cue: What do you do if the victim collapses?
+tags: []
+- [tr Do] support the victim to the ground, **call 15**, start **CPR** (ERC picture s39); see FA5
+note: {bs BEYOND THE SLIDES} Chest compressions raise the pressure in the chest and can push the object out; look in the mouth before each set of breaths.
+@memo
+- Partial → **encourage coughing**. ✗NOT back blows straight away.
+- Complete → first **5 back blows**, then **5 abdominal thrusts**. ✗NOT CPR on an awake victim.
+- Infant → 5 back blows + 5 **chest** thrusts. ✗NOT abdominal thrusts.
+- Pregnant or obese → **chest** thrusts, same motion as CPR. ✗NOT the Heimlich.
+- Unconscious → **call 15 + CPR**.
+@trap
+- {cw CHECK WITH PROF} The JAN23 Q7 official key puts "hands clutching the throat" in **partial** choking; slide 38 gives it for **complete**. For a question on partial choking, follow the key (A B E); for complete, follow the slide.
+- {tp TRAP} "Back flows" in the paper means back blows. With a pregnant woman you **do** call for help (MT25 Q1 C false).
+@in3 Choking is a foreign object blocking the upper airway; left alone it ends in hypoxic cardiac arrest. Partial (can speak and cough) → encourage coughing and watch; complete (no speech, no air, no cough, hands on the neck) → 5 back blows between the shoulder blades, then 5 abdominal thrusts (Heimlich), and repeat. Infant: back blows + chest thrusts; pregnant or obese: chest thrusts; collapse → call 15 and CPR.
+@cards
+# Recognise it
+- Choking = obstruction of the {{upper}} airway, above the vocal cords.
+- Four causes of choking: tongue, broken teeth, dentures and {{food}}.
+- Unrelieved complete choking ends in {{cardiac arrest}}.
+- A person who can speak and cough forcefully has a {{partial}} obstruction.
+- Hands grasping the neck is the {{universal}} choking sign.
+- In complete choking the person cannot speak, breathe or {{cough}}.
+# Partial
+- First action in partial choking: {{encourage}} forceful coughing.
+- If the cough stops working, treat the choking as {{complete}}.
+# Complete, awake
+- First action in complete choking: 5 {{back blows}}.
+- Back blows are given between the {{shoulder blades}}.
+- Back blows are given with the person bent {{forward}}.
+- After 5 back blows, give 5 {{abdominal}} thrusts.
+- The Heimlich manoeuvre is done standing {{behind}} the victim.
+- In the Heimlich manoeuvre, the fist goes in the upper abdomen just below the {{ribs}}.
+- The Heimlich squeeze is sudden and {{firm}}, like a bear hug.
+- On a victim lying down, push with the {{heel}} of the hand on the upper abdomen.
+# Special cases
+- An infant is held face down with the head {{lower}} than the body.
+- Infant: 5 back blows, then 5 {{chest}} thrusts.
+- A pregnant or obese victim gets {{chest}} thrusts.
+- Chest thrusts use the same motion as {{CPR}} compressions.
+- If the choking victim becomes unconscious: call 15 and start {{CPR}}.

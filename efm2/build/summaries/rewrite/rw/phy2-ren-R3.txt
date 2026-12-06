@@ -1,0 +1,123 @@
+@where R2 showed that the glomerulus filters 120 mL/min. This chapter answers three questions: **what** passes the filter, **which forces** push it through, and **how** the two arterioles turn the flow up or down. Its "correct answers about glomerular filtration" question is in almost every paper.
+@story
+# How often your fluids go through the filter
+GFR is 2 mL/s, 120 mL/min, ≈ 170 L/day (s2). A 70-kg man has ≈ 42 L of body water (60 % of body weight): 28 L inside the cells, 14 L outside, of which ≈ 3 L is plasma and ≈ 11 L interstitial and transcellular fluid (s4). So in one day ==the total body water is filtered about 4 times==, and ==the plasma 50–60 times== (2–3 times an hour). That is only possible because 99 % of the filtrate is taken back.
+# Three barriers
+Fluid crosses three layers (s8, s10). **(1) The fenestrated endothelium**: pores of **70–90 nm**, small enough to keep blood cells out, highly permeable. **(2) The basement membrane**: a proteoglycan gel with a ==negative charge that repels albumin== (also negative); it excludes molecules larger than **8 nm**. Plasma is 7 % protein, the filtrate only **0.03 %**. **(3) The filtration slits** between podocyte pedicels: **30 nm**, also negatively charged, an extra obstacle for large anions.
+# What passes, what is turned back
+==Almost any molecule smaller than 3 nm passes freely==: water, electrolytes, glucose, fatty acids, amino acids, nitrogenous wastes (urea, uric acid, creatinine) and vitamins (s11). Turned back: blood cells, plasma proteins, large anions, most molecules over 8 nm, and ==small substances bound to plasma proteins==: **calcium, iron and thyroid hormone** (s12).
+# When the filter is damaged
+Kidney **infections** and **trauma** can damage the membrane and let albumin or blood cells through: **proteinuria** (albuminuria) and **haematuria** (s13). Distance runners and swimmers often have a **temporary** proteinuria or haematuria: prolonged, strenuous exercise reduces kidney perfusion, and the glomerulus suffers under prolonged hypoxia.
+# A tug of war of pressures
+Three [[Starling forces]] act on the glomerulus (s14). The blood **hydrostatic pressure** pushes fluid out: **55 mmHg**. The **colloid osmotic pressure** of plasma proteins pulls it back: **30 mmHg**. The **capsular hydrostatic pressure** pushes back from Bowman's space: **15 mmHg**. Net: ==55 − 30 − 15 = 10 mmHg== of filtration pressure. This high glomerular pressure makes the kidney **vulnerable to hypertension**: rupture of glomerular capillaries, scarring (**nephrosclerosis**), atherosclerosis of renal vessels and finally **renal failure** (s15).
+# From pressure to rate
+GFR is the volume of filtrate formed per minute by both kidneys: ==GFR = NFP × Kf==, where Kf (filtration coefficient) depends on the permeability and surface area of the barrier (s16). GFR ≈ **125 mL/min or 180 L/day in men**, ≈ **105 mL/min or 150 L/day in women**. Only 1–2 L (1.5 L) of urine is excreted a day, so 99 % is reabsorbed.
+# Turning the flow with two taps
+Blood flow obeys **Q = P / R** (s17–20). To **raise** GFR, raise the pressure in the glomerular capillaries (P_GC): ==constrict the efferent arteriole== (the exit) or ==dilate the afferent arteriole== (the entry). To **lower** GFR: constrict the afferent or dilate the efferent.
+# Too much or too little
+GFR **too high**: fluid runs through the tubules too fast to be reabsorbed, urine output rises, with a risk of **dehydration and electrolyte depletion** (s21). GFR **too low**: wastes are not eliminated, and ==azotaemia== may occur (s22): little urine, fatigue, confusion, nausea and vomiting, dyspnoea, chest pain, oedema of the legs and an abnormal heartbeat (s23).
+@chain Squeeze the exit
+- **efferent** arteriole constricts
+- blood backs up in the glomerulus
+- P_GC ↑ → net filtration pressure ↑
+- **GFR ↑**
+@picture A **garden hose with holes**. Pinch the far end (efferent) and water sprays harder from the holes (GFR ↑); open the tap wider (afferent dilation) and it sprays harder too. Pinch the tap side (afferent) and the spray drops.
+@cya
+- How many times a day is the body water filtered? The plasma?
+- Name the 3 barriers with their size and the one that repels albumin.
+- What passes freely? Name 3 small substances that cannot pass, and why.
+- Why can a marathon runner have blood in the urine?
+- Compute the net filtration pressure. What is the GFR formula?
+- Give 2 arteriole changes that raise GFR and 2 that lower it.
+@goal list the <b>3 barriers</b> and what passes, compute <b>NFP = 55 − 30 − 15 = 10 mmHg</b>, give <b>GFR = NFP × Kf</b> and its values, and predict the effect of <b>afferent and efferent</b> changes on GFR.
+@sec GFR and body fluids (slides 2–5)
+key: 120 mL/min; 42 L of body water filtered 4 times a day, the plasma 50–60 times.
+cue: GFR per second and per day? | Body water of a 70-kg man? | How many times filtered per day?
+tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q1 · JUN 2023 Q5 · RESIT 2023 Q3 · FINAL Q5, Q18"]]
+| Compartment, 70-kg man (slide 4) | Volume |
+| **total body water** (≈ 60 % of weight) | ≈ **42 L** → filtered **4 times/day** |
+| intracellular | ≈ 28 L |
+| extracellular | ≈ 14 L |
+| **plasma** | ≈ **3 L** → filtered **50–60 times/day** (2–3 times/hour) |
+| interstitial + transcellular | ≈ 10.5 + 0.5 L |
+- [fc Body water] women 55 % fluids, men 60 %; ⅔ intracellular, ⅓ extracellular (80 % interstitial, 20 % plasma) (s3)
+box trap TRAP:
+  > "ADH reduces urine volume by **inhibiting glomerular filtration**" is the **wrong** answer (FINAL Q18): ADH acts on reabsorption (R2).
+@sec The filtration barrier (slides 6–13)
+key: Fenestrae 70–90 nm, a negative basement membrane, slits of 30 nm: everything under 3 nm passes.
+cue: The 3 layers, sizes and charge? | What passes? | What is turned back? | Causes of proteinuria?
+tags: [["ex", "◎ EXAM-TESTED · JUN 2023 Q3 · RESIT 2023 Q7 · CLASS 2026"]]
+| Barrier (slides 8, 10) | Size | Stops |
+| **1 fenestrated endothelium** | pores **70–90 nm** | **blood cells** |
+| **2 basement membrane** | excludes > **8 nm**; proteoglycan gel, **negative** | **albumin** (repelled by charge) |
+| **3 filtration slits** (podocytes) | **30 nm**, negative | large anions |
+---
+| Passes freely (< 3 nm) | Turned back |
+| water, electrolytes, glucose | blood cells, plasma proteins |
+| amino acids, fatty acids, vitamins | large anions, most molecules > 8 nm |
+| **urea, uric acid, creatinine** | protein-bound **calcium, iron, thyroid hormone** |
+- [fc Protein] plasma **7 %** protein → filtrate **0.03 %** (s8)
+- [fc Damage] infection, trauma → **proteinuria** (albuminuria), **haematuria**; runners and swimmers: **temporary** (↓ renal perfusion → glomerular hypoxia) (s13)
+@sec Starling forces and GFR (slides 14–16)
+key: 55 out, 30 and 15 back: 10 mmHg net; GFR = NFP × Kf ≈ 125 mL/min.
+cue: The 3 pressures? | NFP? | GFR formula? | Men vs women?
+tags: [["ex", "◎ EXAM-TESTED · asked 5× (GFR values)"]]
+| Force (slide 14) | mmHg | Direction |
+| blood **hydrostatic** (P_H) | **55** | out of the capillary |
+| **colloid osmotic** (π, plasma proteins) | **30** | back in |
+| **capsular** hydrostatic | **15** | back in |
+| **net filtration pressure** | **10** | out |
+### GFR = NFP × Kf
+- [fc Values] men ≈ **125 mL/min, 180 L/day** · women ≈ **105 mL/min, 150 L/day** (s16)
+- [fc Kf] filtration coefficient = **permeability × surface area** of the barrier
+- [fc Hypertension] high glomerular pressure → capillary rupture, **nephrosclerosis**, atherosclerosis → **renal failure** (s15)
+box clin CLINIC:
+  > A kidney stone raises the capsular pressure: at 25 mmHg, NFP = 55 − 30 − 25 = 0, and filtration stops (the prof's example).
+@sec Vascular control and its limits (slides 17–23)
+key: Efferent constriction or afferent dilation raises GFR; the reverse lowers it.
+cue: How to raise GFR? | How to lower it? | GFR too high? | GFR too low?
+tags: []
+| | Raise GFR (P_GC ↑) | Lower GFR (P_GC ↓) |
+| **afferent** arteriole | **dilate** | **constrict** |
+| **efferent** arteriole | **constrict** | **dilate** |
+- [fc Too high] tubules cannot keep up → urine ↑ → **dehydration**, electrolyte depletion (s21)
+- [fc Too low] wastes kept → **azotaemia**: little urine, fatigue, confusion, nausea, dyspnoea, chest pain, oedema, arrhythmia (s22–23)
+box clin BEYOND THE SLIDES:
+  > **Inulin** is freely filtered and **neither reabsorbed nor secreted**: its clearance measures the GFR (RESIT 2023 Q5). **End-stage** renal failure = GFR below **15** mL/min (class test 2026).
+@memo
+- GFR **2 mL/s**; body water (42 L) filtered **4×/day**, plasma **50–60×/day**; **99 %** reabsorbed.
+- Glucose, urea, creatinine are small and pass freely.
+- Barriers: **70–90 nm** · **8 nm** (negative, repels albumin) · **30 nm**.
+- Abnormal urine: albumin, glucose, red cells. ✗NOT sodium.
+- NFP = **55 − 30 − 15 = 10 mmHg**; GFR = NFP × Kf ≈ **125** (♂) / **105** (♀) mL/min.
+- GFR ↑: **efferent constriction**, afferent dilation. ✗NOT afferent constriction.
+- Inulin: filtered, not reabsorbed, not secreted.
+@trap
+- {tp TRAP} Calcium, iron and thyroid hormone are small, but bound to proteins, so they are **not** filtered.
+- {tp TRAP} Albumin (≈ 7 nm) is smaller than the 8-nm cut-off; it is kept out by its **negative charge**.
+- {tp TRAP} Efferent **dilation** lowers GFR; efferent **constriction** raises it.
+@in3 Total body water (42 L) is filtered 4 times a day and the plasma 50–60 times, at 120 mL/min. Three negatively charged barriers (fenestrae 70–90 nm, basement membrane excluding > 8 nm and repelling albumin, slits 30 nm) let everything under 3 nm through but keep cells, proteins and protein-bound calcium, iron and thyroid hormone. NFP = 55 − 30 − 15 = 10 mmHg and GFR = NFP × Kf (≈ 125 mL/min in men, 105 in women); efferent constriction or afferent dilation raises GFR, the reverse lowers it, and too low a GFR causes azotaemia.
+@cards
+# Body fluids
+- Total body water of a 70-kg man is about {{42}} L.
+- Total body water is filtered about {{4}} times a day.
+- The plasma is filtered {{50–60}} times a day.
+- Plasma volume is about {{3}} L.
+# Barrier
+- Endothelial fenestrae measure {{70–90}} nm.
+- The basement membrane excludes molecules larger than {{8}} nm.
+- Filtration slits measure {{30}} nm.
+- Molecules smaller than {{3}} nm pass freely.
+- The basement membrane repels albumin because both are {{negatively}} charged.
+- Calcium, iron and thyroid hormone are not filtered because they are bound to plasma {{proteins}}.
+- Plasma is 7 % protein; the filtrate is only {{0.03}} % protein.
+# Forces
+- Glomerular blood hydrostatic pressure is {{55}} mmHg.
+- Colloid osmotic pressure is {{30}} mmHg.
+- Capsular hydrostatic pressure is {{15}} mmHg.
+- Net filtration pressure is {{10}} mmHg.
+- GFR equals NFP times {{Kf}}.
+- GFR in men is about {{125}} mL/min.
+- Constricting the {{efferent}} arteriole raises GFR.
+- Constricting the {{afferent}} arteriole lowers GFR.
+- Too low a GFR leads to {{azotaemia}}.

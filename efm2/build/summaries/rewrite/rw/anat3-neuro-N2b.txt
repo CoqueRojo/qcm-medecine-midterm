@@ -1,0 +1,143 @@
+@where Now we look **inside** the hemispheres of N2a. This is the wiring: **commissures** join left and right, **capsules** carry fibres up and down between the grey nuclei (N2c, N3), and the **pyramidal tract** starts its trip to the cord (full course in N10a).
+@story
+# Bridges made of cables
+The two hemispheres talk through **telencephalic commissures**. A commissure is made of **white matter only**: bundles of axons, no cell bodies. There are 4: the [[corpus callosum]], the [[fornix]], and the **anterior** and **posterior white commissures**. They serve thinking, memory and emotion.
+# The big bridge is a C
+The corpus callosum carries about ==200 million== fibres between matching lobes. Cut down the middle, it looks like a **C** lying on its side: in front the **genu** (knee) curls down into the **rostrum** (beak), on top runs the **body**, and at the back it thickens into the **splenium**. It forms the roof of the lateral ventricles.
+# The memory arch underneath
+Under the corpus callosum runs another C, the fornix. It is the main exit of the **hippocampus** (memory, limbic system). Behind, its **crura** start in the hippocampus; in front, its **columns** dive down to the **mammillary bodies**. The thin [[septum pellucidum]] is stretched between the fornix and the corpus callosum.
+# Grey outside, grey deep, white between
+Grey matter is in two places: the **cortex** on the surface (3–4 mm thick) and the **basal ganglia** deep inside. Everything between is white matter: the [[centrum semiovale]] under the cortex, and the **capsules** that squeeze between the deep nuclei.
+# Three capsules, like an onion
+Going out from the midline: thalamus and caudate → [[internal capsule]] → lentiform nucleus → **external capsule** → claustrum → **extreme capsule** → insula. All motor fibres of the precentral gyrus funnel into the internal capsule, which is why a tiny stroke there paralyses a whole half of the body in a **proportional** way.
+# Each hemisphere has its cavity
+Each hemisphere holds a **lateral ventricle**, shaped like a C too. It drains into the 3rd ventricle through the **foramen of Monro**. The caudate nucleus lines its lateral wall, the septum pellucidum its medial wall.
+@picture The brain is a **city with two halves**. The corpus callosum is the **main bridge** over the river (the genu is the entry ramp, the splenium the exit). The fornix is the **memory tram line** from the hippocampus to the mammillary station. The internal capsule is the **motorway** where all traffic from the cortex is squeezed into a few lanes: one small accident blocks everything.
+@cya
+- Name the 4 parts of the corpus callosum, front to back.
+- Where do the columns of the fornix end? Where is the septum pellucidum?
+- Order the capsules and the nuclei from the midline outwards.
+@goal list the 4 telencephalic commissures, name the parts of the corpus callosum, follow the fornix from the hippocampus to the mammillary bodies, place the septum pellucidum and the 2 white commissures, map grey and white matter, order the 3 capsules, and follow the pyramidal tract through the cerebrum.
+@sec The 4 commissures
+key: Pure white matter that joins the two hemispheres.
+cue: Name the 4 telencephalic commissures. | What are they made of? | What do they serve?
+tags: []
+- [fc List] **corpus callosum** · **fornix** · **anterior white commissure** · **posterior white commissure**
+- [fc Made of] __white matter only__ = axons
+- [fc Role] cognition, memory, emotions
+@sec Corpus callosum
+key: The biggest bridge: about 200 million fibres, shaped like a C.
+cue: Its role? | Its 4 parts from front to back? | What does it roof?
+tags: [["ex", "◎ Test 1 · MT25 Q8"]]
+- [fc Role] __interhemispheric connection__ · about ==200 million== fibres linking matching lobes
+- [fc Parts] front to back:
+  - **rostrum** (beak), the tip of the genu
+  - **genu** (knee)
+  - **body** (trunk)
+  - __splenium__ (the thick back end)
+- [fc Relations] roof of the lateral ventricles · the fornix lies in its concavity
+@sec Fornix and septum pellucidum
+key: Hippocampus → fornix → mammillary bodies: the memory circuit.
+cue: Shape and place of the fornix? | Where do its columns and crura go? | Where is the septum pellucidum?
+tags: [["ex", "◎ Test 2, Test 3 · MT25 Q10"]]
+- [fc Fornix] **C-shaped** white bundle **under the corpus callosum** · __memory, limbic system__ · the largest pathway of the hippocampus
+flow: hippocampus (T5) > crura (posterior pillars) > body > columns > !mammillary bodies
+- [fc Septum pellucidum] thin sheet __between the body of the fornix and the corpus callosum__ · medial wall of the frontal horns (N7)
+@sec Anterior and posterior white commissures
+key: Anterior = in front of the fornix; posterior = under the pineal.
+cue: Where is the anterior commissure? | Where is the posterior commissure?
+tags: [["ex", "◎ Test 2"]]
+| Commissure | Position |
+| **anterior white** | __in front of the fornix__ (its columns) and of the **genu** of the corpus callosum |
+| **posterior white** | under the **pineal gland**, in the posterior wall of the 3rd ventricle |
+@sec Grey and white matter of the hemisphere
+key: Grey on the surface and deep inside; white in between.
+cue: The 2 places of grey matter? | The cortex in numbers? | Where is the centrum semiovale?
+tags: [["ex", "◎ CC 2025-26"]]
+| | Where | Made of |
+| **grey** | peripheral **cortex** (pallium) + deep **basal ganglia** | neuron bodies, glia, vessels |
+| **white** | **centrum semiovale** + **capsules** | myelinated axons (proteins + lipids) |
+- [fc Cortex] ==3–4 mm== thick · about ==10 billion== neurons · interprets sensations, makes thoughts, controls behaviour
+- [fc Pallium] the cortex is __grey__ matter
+- [fc Centrum semiovale] paired white mass just under the cortex, **above** the lateral ventricles and the corpus callosum
+@sec The three capsules
+key: From the midline out: internal capsule, lentiform, external capsule, claustrum, extreme capsule, insula.
+cue: The limits of each capsule? | What passes in the internal capsule? | Small capsular lesion: what hemiplegia?
+tags: []
+| Capsule | Medial limit | Lateral limit |
+| **internal** | **thalamus** + head of the **caudate** | **lentiform** nucleus |
+| **external** | lentiform nucleus | **claustrum** |
+| **extreme** | claustrum | insular cortex |
+- [fc Content] all fibres of the precentral gyrus converge in the internal capsule:
+  - anterior limb
+  - **genu**: corticobulbar fibres (to cranial nerves)
+  - **posterior limb**: corticospinal fibres (to the cord)
+- [sg Lesion] small capsular lesion → **proportional** hemiplegia · lesion near the cortex → **non-proportional**
+@sec Lateral ventricles
+key: One C-shaped cavity per hemisphere, draining into the 3rd ventricle.
+cue: The 5 parts of a lateral ventricle? | What lines each wall? | Where does it drain?
+tags: []
+- [fc Parts] **frontal (anterior) horn** · **body** · **atrium** · **occipital (posterior) horn** · **temporal (inferior) horn**
+- [fc Walls] roof = corpus callosum · medial wall of the frontal horn = septum pellucidum · lateral wall = **head of the caudate** · tail of the caudate = roof of the temporal horn (N2c)
+flow: lateral ventricle > foramen of Monro > 3rd ventricle > aqueduct > 4th ventricle
+@sec Pyramidal tract in the cerebrum
+key: Voluntary movement: motor cortex → internal capsule → peduncles; most fibres cross in the medulla.
+cue: Where does it start? | Its route through the cerebrum? | Do most fibres cross, and where?
+tags: [["ex", "◎ Test 1, Test 2"]]
+flow: primary motor cortex > internal capsule > cerebral peduncles > brainstem > !most cross in the medulla > spinal cord
+- [fc Pyramidal] corticospinal = __voluntary__ movement of the distal limbs
+- [fc Extrapyramidal] basal ganglia = __involuntary__ movement (N10b)
+- [ts Tractography] MRI shows the tract before surgery: a tumour that **pushes** it → function can come back; one that **invades** it → the loss stays
+@extra
+### Key method: read the 2 classic brain sections (slides 9 and 60)
+method - Horizontal section of Flechsig, from the surface in:
+  1. Cortex and sulci.
+  2. Corpus callosum: genu in front, splenium behind.
+  3. Caudate head beside the frontal horn.
+  4. **Internal capsule** shaped like a V, its genu pointing to the midline.
+  5. Lentiform nucleus (putamen outside, pallidum inside), then the thalamus on each side of the **3rd ventricle**.
+method - Coronal section of Charcot:
+  1. Lateral ventricles under the corpus callosum, caudate nucleus in their lateral wall.
+  2. Thalamus below; lentiform nucleus lateral to the internal capsule.
+  3. Temporal horn with the **hippocampus** in the temporal lobe.
+box - ALWAYS ASK:
+  > Grey or white? Medial or lateral to the internal capsule? Which cavity is next to it?
+box - DRAW FROM MEMORY:
+  > Midline → caudate + thalamus → internal capsule as a "›" → lentiform wedge → external capsule → claustrum → extreme capsule → insula.
+@memo
+- Posterior part of the corpus callosum = **splenium**. ✗NOT genu (front), ✗NOT fornix.
+- Fornix columns → **mammillary bodies**. ✗NOT caudate, ✗NOT subthalamic nucleus.
+- Pallium (cortex) = **grey** matter. ✗NOT white.
+- Septum pellucidum = between the **fornix and the corpus callosum**.
+- Corticospinal tract = **voluntary**; most fibres **cross**. Extrapyramidal = involuntary.
+@trap
+- {tp TRAP} The **internal** capsule is **medial** to the lentiform nucleus; the **external** capsule is lateral to it, against the claustrum.
+- {tp TRAP} Commissures contain **no** grey matter.
+- {cl CLINIC} Hydrocephalus can be treated endoscopically through the floor of the 3rd ventricle, near the mammillary bodies (N7).
+@in3 Four commissures of pure white matter join the hemispheres: the corpus callosum (rostrum, genu, body, splenium; 200 million fibres), the fornix (hippocampus → mammillary bodies, with the septum pellucidum between it and the corpus callosum), and the anterior and posterior commissures. Grey matter = cortex + basal ganglia; white = centrum semiovale + capsules. The internal capsule lies between thalamus/caudate and lentiform and carries the pyramidal tract, whose fibres mostly cross in the medulla.
+@cards
+# Commissures
+- Telencephalic commissures are made of {{white matter}} only.
+- The posterior part of the corpus callosum is the {{splenium}}.
+- The tip of the genu of the corpus callosum is the {{rostrum}}.
+- The corpus callosum carries about {{200 million}} fibres.
+- The fornix carries the output of the {{hippocampus}}.
+- The columns of the fornix end in the {{mammillary bodies}}.
+- The septum pellucidum lies between the corpus callosum and the {{fornix}}.
+- The anterior white commissure lies in front of the {{fornix}}.
+- The posterior white commissure lies under the {{pineal gland}}.
+# Grey and white
+- The cortex is {{3–4 mm}} thick.
+- The cortex (pallium) is made of {{grey}} matter.
+- The white mass under the cortex, above the ventricles, is the {{centrum semiovale}}.
+# Capsules and ventricles
+- The internal capsule lies between the thalamus + caudate and the {{lentiform nucleus}}.
+- The external capsule lies between the lentiform nucleus and the {{claustrum}}.
+- The extreme capsule lies between the claustrum and the {{insula}}.
+- Corticobulbar fibres pass in the {{genu}} of the internal capsule.
+- A small lesion of the internal capsule gives a {{proportional}} hemiplegia.
+- The lateral wall of the lateral ventricle is lined by the head of the {{caudate}}.
+- The lateral ventricle drains into the 3rd ventricle through the {{foramen of Monro}}.
+# Pyramidal tract
+- Most corticospinal fibres cross in the {{medulla}}.
+- The pyramidal tract controls {{voluntary}} movement.

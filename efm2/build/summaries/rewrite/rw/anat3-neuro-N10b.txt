@@ -1,0 +1,139 @@
+@where N10a was the voluntary order. Here is everything that runs **automatically** underneath: tone, balance, posture, walking. Then the clinic: where the lesion sits when one side, both legs or all four limbs are weak. This lecture has **never been asked** in this form: expect the **5 tracts** and **Parkinson**.
+@story
+# The automatic pilot
+The [[extrapyramidal system]] controls **involuntary, automatic** movement: muscle tone, balance, posture, walking. Unlike the 2-neuron pyramidal tract, it is **multisynaptic**. It uses the basal ganglia, the cerebellum and nuclei of the brainstem: the reticular formation, the red nucleus and the vestibular nuclei.
+# The basal ganglia tune, they do not command
+The **striatum** (caudate + putamen), the globus pallidus, the substantia nigra and the subthalamic nucleus form a loop with the cortex and the thalamus. This loop does **not** send fibres to the cord: it tunes the cortex and the brainstem, **helping or braking** each movement.
+# Five tracts go down to the cord
+Five tracts leave the brainstem for the cord. Three stay on the **same side**: **vestibulospinal**, **reticulospinal** and **olivospinal**. Two **cross**: **rubrospinal** (from the red nucleus) and **tectospinal** (from the superior colliculus). Both crossed tracts start in the **midbrain**.
+# The chemistry of movement
+[[Dopamine]] from the **substantia nigra (pars compacta)** acts on the striatum and is balanced by **acetylcholine**. **GABA** is the main brake that stops unwanted movement; **glutamate** from the subthalamic nucleus and the cortex is the main accelerator.
+# When dopamine fails
+In [[Parkinson's disease]], the substantia nigra loses its dopamine, so acetylcholine wins. The patient becomes **rigid**, **trembles** and moves **slowly** (bradykinesia), with small shuffling steps. Anticholinergic drugs help by restoring the balance.
+# Placing a lesion
+A cranial nerve palsy on one side + hemiplegia on the other side is an [[alternating syndrome]]: the lesion is in the **brainstem**, and the nerve tells the level. A lesion of half the cord gives the [[Brown-Séquard syndrome]]. A cervical cord lesion gives **tetraplegia** (four limbs); a thoracic or lumbar one gives **paraplegia** (legs).
+@picture The pyramidal tract is the **driver**; the extrapyramidal system is the **car's automatic systems**: suspension (tone), stability control (balance, vestibulospinal), lane assist for the eyes (tectospinal). The basal ganglia are the **accelerator–brake balance**, and dopamine is the oil. No oil (Parkinson) = a stiff, slow, shaking car.
+@cya
+- Which 2 extrapyramidal tracts cross?
+- Which neurotransmitter is lacking in Parkinson's disease?
+- Left nerve III palsy + right hemiplegia: where is the lesion?
+@goal list the parts of the extrapyramidal system, give each of the 5 tracts its origin, side and role, explain the neurotransmitters and Parkinson's disease, describe the lower motor neurons, and recognise alternating syndromes, Brown-Séquard, paraplegia and tetraplegia.
+@sec Parts of the extrapyramidal system
+key: Cortex, basal ganglia, subthalamus, cerebellum and brainstem nuclei work together.
+cue: The 5 parts? | The 3 nuclei of the subthalamus? | The 3 brainstem nuclei?
+tags: []
+- [fc Cortex] motor area and nearby frontal and parietal gyri → basal ganglia and brainstem nuclei
+- [fc Basal ganglia] striatum (caudate + putamen) · globus pallidus · substantia nigra · subthalamic nucleus: motor control, coordination, **motor learning**
+- [fc Subthalamus] entopeduncular nucleus · zona incerta · subthalamic nucleus · __no axon goes directly to the cord__
+- [fc Cerebellum] coordination, posture, balance, motor learning (N5)
+- [fc Brainstem] **reticular formation** (tone, posture, reflexes) · **red nucleus** · **vestibular nuclei**
+@sec Basal ganglia: reminder
+key: Same 5 pairs as in N2c: never the thalamus.
+cue: The 5 pairs? | Striatum? Lentiform?
+tags: [["ex", "◎ MT25 Q12–13 (N2c)"]]
+- [fc 5 pairs] caudate · putamen · globus pallidus · **subthalamic nucleus** (diencephalon) · **substantia nigra** (midbrain)
+- [fc Groups] __striatum = caudate + putamen__ · **lentiform = putamen + globus pallidus**
+- [fc Not] the __thalamus__ is not a basal ganglion
+- [fc Links] loop through the thalamus · rich links with the cerebellum · control dopamine release
+@sec The 5 extrapyramidal tracts
+key: Three stay on the same side; the two from the midbrain cross.
+cue: Origin of each tract? | Which ones cross? | Role of each? | Which reticulospinal tract raises tone?
+tags: []
+| Tract | Origin | Side | Role |
+| **vestibulospinal** (medial + lateral) | vestibular nuclei | same | balance, posture: **anti-gravity** muscles (arm flexors, leg extensors) |
+| **medial reticulospinal** | **pons** | same | helps voluntary movement, **↑ tone** |
+| **lateral reticulospinal** | **medulla** | same | brakes voluntary movement, **↓ tone** |
+| **olivospinal** | inferior olive | same | teamwork of upper-limb muscles; **cervical enlargement only** |
+| **rubrospinal** | red nucleus (midbrain) | **crossed** | fine control of the **hand** (role not fully known) |
+| **tectospinal** | superior colliculus (midbrain) | **crossed** | turns the head toward a **visual** stimulus; stops at **cervical** levels |
+box mn MNEMONIC:
+  > The two tracts that start in the **midbrain** (red nucleus, colliculus) are the two that **cross**. **P**ons = **P**ush tone up; **M**edulla = **M**ute tone.
+@sec Lower motor neurons
+key: α neurons move the muscle, γ neurons tune the spindle; medial = trunk, lateral = limbs.
+cue: α vs γ? | Which group moves the fingers?
+tags: []
+- [fc Where] both in the **anterior horn**
+- [fc α] the largest motor neurons → skeletal muscle fibres
+- [fc γ] → intrafusal fibres of the **muscle spindle**
+- [fc Map] **medial** group → trunk, neck, **proximal** muscles · **lateral** group → limbs, **distal** muscles (fingers)
+@sec Neurotransmitters
+key: Dopamine and acetylcholine balance each other in the striatum; GABA brakes, glutamate drives.
+cue: Where does dopamine come from? | The main excitatory transmitter? | The main inhibitory one? | What happens to ACh in Parkinson?
+tags: []
+| Transmitter | Where | Role · clinic |
+| [[dopamine]] | **SNc** → striatum | smooth movement, balances the loop · ↓ = **Parkinson** |
+| acetylcholine | striatal interneurons | **excitatory**: tone, starting movement · relatively ↑ in Parkinson → anticholinergics |
+| GABA | striatum, pallidum, SNr | **main inhibitory**: stops unwanted movement · dysfunction → chorea, dystonia |
+| glutamate | STN, cortex → striatum | **main excitatory** · overactivity → excitotoxicity |
+| serotonin, noradrenaline | brainstem | tune tone and arousal |
+@sec Parkinson's disease and the gaits
+key: Dopamine falls → rigidity, tremor, slowness.
+cue: The 3 signs of Parkinson? | The 3 gaits shown in class?
+tags: []
+- [sg Parkinson] loss of SNc dopamine → **rigidity · tremor · bradykinesia** (slowness)
+- [tr Drugs] anticholinergics restore the dopamine–ACh balance
+| Gait | Cause | Looks like |
+| **hemiplegic** | UMN lesion (stroke) | stiff leg swung in an arc |
+| **parkinsonian** | dopamine ↓ | small shuffling steps |
+| **cerebellar** | cerebellum (N5) | wide-based, unsteady (ataxic) |
+@sec Brainstem lesions: alternating syndromes
+key: Cranial nerve on the side of the lesion + hemiparesis on the other side.
+cue: Why are the signs on opposite sides? | Match the 4 syndromes to their level and nerve.
+tags: []
+| Syndrome | Level | Cranial nerve (same side) | Body |
+| **Weber** | midbrain | **III** | opposite hemiparesis |
+| **Millard–Gubler** | ventral pons | **VII** | opposite hemiparesis |
+| **Foville** | pons (tegmentum) | **VI** | opposite hemiparesis |
+| **Avellis** | medulla (lateral) | **X** | opposite hemiparesis |
+- [fc Why] the nerve nucleus is hit on its own side, but the motor tract has **not crossed yet** → limbs on the **opposite** side
+- [cs Cause] often vascular
+@sec Cord lesions
+key: Half a cord = Brown-Séquard; the level decides between paraplegia and tetraplegia.
+cue: The signs of Brown-Séquard on each side? | C4 vs T6 lesion?
+tags: []
+| Side | Brown-Séquard signs |
+| **same side** | UMN weakness + loss of **vibration and proprioception** below the level · ± LMN signs at the level |
+| **opposite side** | loss of **pain and temperature** (from slightly below) |
+---
+| Level | Result |
+| ==C1–C4== | tetraplegia, __breathing at risk__ |
+| ==C5–C8== | tetraplegia, some arm function kept |
+| ==T1–T12== | paraplegia |
+| ==L1–S5== | paraplegia ± bladder, bowel and sexual problems |
+@memo
+- Crossed extrapyramidal tracts: **rubrospinal + tectospinal**. ✗NOT vestibulospinal, reticulospinal or olivospinal.
+- Parkinson = **dopamine ↓** from the substantia nigra. ✗NOT acetylcholine ↓ (it is relatively ↑).
+- Medial reticulospinal (pons) **↑ tone**; lateral (medulla) **↓ tone**.
+- Subthalamic nuclei send ✗NOT a single axon directly to the cord.
+@trap
+- {tp TRAP} The medial reticulospinal tract comes from the **pons**, the lateral one from the **medulla**.
+- {cw CHECK WITH PROF} Slide 54 calls dopamine "the **main inhibitory** neurotransmitter" of the system; slide 56 gives that title to **GABA**. Dopamine excites the direct path and inhibits the indirect one. Learn: GABA = main inhibitory.
+- {cl CLINIC} C1–C4 tetraplegia threatens **breathing** (phrenic nerve C3–C5).
+@in3 The extrapyramidal system runs automatic tone, balance and posture through the basal ganglia, the cerebellum and brainstem nuclei. Of its 5 tracts, vestibulo-, reticulo- and olivospinal stay on the same side, while rubro- and tectospinal (both from the midbrain) cross. Dopamine loss from the substantia nigra gives Parkinson's disease; a cranial nerve + opposite hemiplegia means a brainstem lesion, half a cord gives Brown-Séquard, and a cervical lesion gives tetraplegia.
+@cards
+# System and tracts
+- The extrapyramidal system controls {{involuntary}} movement: tone, balance, posture.
+- The subthalamic nuclei send {{no}} axon directly to the cord.
+- The rubrospinal tract starts in the {{red nucleus}}.
+- The tectospinal tract starts in the {{superior colliculus}}.
+- The two crossed extrapyramidal tracts are the rubrospinal and the {{tectospinal}}.
+- The vestibulospinal tract drives the {{anti-gravity}} muscles.
+- The medial reticulospinal tract comes from the {{pons}} and raises tone.
+- The lateral reticulospinal tract comes from the {{medulla}} and lowers tone.
+- The olivospinal tract reaches only the {{cervical}} enlargement.
+- The tectospinal tract turns the head toward a {{visual}} stimulus.
+# Neurons and transmitters
+- α motor neurons drive skeletal muscle; γ motor neurons drive the {{muscle spindle}}.
+- The lateral group of motor neurons moves the {{distal}} muscles.
+- Dopamine reaches the striatum from the {{substantia nigra pars compacta}}.
+- The main inhibitory transmitter of the basal ganglia is {{GABA}}.
+- The main excitatory transmitter of the basal ganglia is {{glutamate}}.
+# Clinic
+- Parkinson's disease is caused by a fall in {{dopamine}}.
+- The 3 signs of Parkinson: rigidity, tremor and {{bradykinesia}}.
+- In Parkinson, anticholinergics work because {{acetylcholine}} is relatively high.
+- Weber syndrome = nerve {{III}} palsy + opposite hemiparesis (midbrain).
+- Millard–Gubler syndrome involves nerve {{VII}}.
+- Brown-Séquard: pain and temperature are lost on the {{opposite}} side.
+- A C1–C4 cord lesion gives tetraplegia with a risk to {{breathing}}.
+- A thoracic cord lesion gives {{paraplegia}}.

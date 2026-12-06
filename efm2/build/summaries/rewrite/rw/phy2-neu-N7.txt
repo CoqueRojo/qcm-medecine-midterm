@@ -1,0 +1,154 @@
+@where Balance answers one question: **"Where is my head, and is it moving?"** (s4). Two receptor groups of the inner ear answer it: the **semicircular canals** sense rotation, the **otolith organs** sense tilt and linear movement. Both bend hair cells and change the firing of the vestibular nerve (CN VIII).
+@story
+# Three streams of information
+The brain combines the **vestibular** system (head position and movement), **proprioception** (where body parts are) and **vision** (the visual reference point). Together they trigger reflexes that keep the body upright and the gaze steady; when they disagree, as on a boat, we get dizziness or motion sickness (s4).
+# The organ
+The vestibular apparatus sits in the inner ear, in the **petrous part of the temporal bone**: a bony labyrinth around a membranous labyrinth that holds the receptors. It reports the position and motion of the **head**, not of the whole body (s6).
+# Rotation
+When the head turns, the endolymph in a canal lags behind by **inertia** and flows the opposite way. It bends the **cupula** of the crista ampullaris and the hair cells inside it (s10, s14). At **steady velocity**, friction with the canal walls brings the endolymph to the same speed, so the cupula and hair cells return to rest (s13).
+# Tilt and linear movement
+In the **utricle** and **saccule**, heavy **otoconia** (crystals) sit on a membrane. Gravity or acceleration drags the membrane and bends the hair cells beneath it (s16).
+# A change in rate, read in pairs
+Bending one way **increases** the resting discharge, the other way decreases it (s12). Canals work in left–right **push–pull** pairs: a right turn excites the right side and inhibits the left (s15). Across the striola, hair cells face opposite ways, so a tilt raises firing on one side and lowers it on the other (s17).
+# Steady eyes
+Vestibular nuclei and the cerebellum turn this into eye and posture movements (s20). The **vestibulo-ocular reflex** turns the eyes opposite to the head through the **MLF** to CN III, IV and VI (s21). A lesion of the MLF gives **internuclear ophthalmoplegia**, classically in multiple sclerosis (s22).
+@chain Head turn to steady gaze
+- head **rotates**
+- endolymph **lags** (inertia)
+- **cupula** bends the hair cells
+- CN VIII → **vestibular nuclei**
+- **MLF** → CN III, IV, VI: eyes turn opposite (VOR)
+@picture A cup of coffee in a car. Turn the wheel and the coffee lags behind and sloshes (canals). Brake hard and a pebble on a jelly slides forward (otoliths). Drive at a steady speed and nothing sloshes: the canals feel change, not speed.
+@cya
+- Name the 3 senses of balance and what each tells the brain.
+- Canals vs otolith organs: what does each detect? Give an example of each.
+- Give the 4 steps from head rotation to a nerve signal. Why does the signal fade at steady speed?
+- Explain push–pull coding with the numbers for a right turn.
+- What do the maculae detect (3)? Utricle vs saccule orientation?
+- Which branches form the superior and inferior divisions of the vestibular nerve?
+- Describe the VOR pathway. What does an MLF lesion cause, and why in MS?
+@prof
+- "Where is my body, and is it moving?": vestibular, proprioception, vision (s4).
+- When a **steady velocity** is reached, the endolymph moves with the canal walls by **friction**, and the cupula returns to rest (s13).
+- Head turned right: **excitation on the side the head turns to**, inhibition on the other (s15).
+- Remember: **SUPERIOR** = anterior + lateral canals and utricle; **INFERIOR** = posterior canal and saccule (singular nerve → foramen singulare) (s18).
+@goal explain the <b>three senses of balance</b>, the <b>labyrinths</b>, how <b>canals sense rotation</b> and <b>otolith organs sense tilt</b>, <b>push–pull</b> coding and the <b>striola</b>, the <b>nerve branches</b>, the <b>VOR</b> and <b>4 clinical signs</b>.
+@sec Balance uses three senses (slides 4, 20)
+key: Vestibular (head) + proprioception (body parts) + vision (reference). Conflict → motion sickness.
+cue: 3 senses and what each tells the brain? | Why motion sickness? | Primary vs adaptive processor?
+tags: []
+| Sense | What it tells the brain |
+| **vestibular** (inner ear) | head position and movement: the sense of **equilibrium**; left and right labyrinths are a symmetrical pair |
+| **proprioception** (kinesthesis: *kinein* "to move" + *esthesis* "sensation") | where body parts are and how they move relative to each other |
+| **vision** | the visual **reference point**; keeps the gaze steady while the head moves |
+- [cs Conflict] if these signals disagree (on a boat) → **dizziness or motion sickness** (s4)
+flow: visual + vestibular + proprioceptive input > vestibular nuclear complex (primary processor) + cerebellum (adaptive processor) > motor neurons > !eye and postural movements
+@sec The vestibular apparatus (slides 5–9)
+key: Inner ear, petrous temporal bone. Canals = rotation (angular). Utricle + saccule = position (linear, gravity).
+cue: Where? | Head or body? | Bony vs membranous labyrinth? | 2 receptor groups and examples? | Path to the brain?
+tags: []
+- [sg Where] **inner ear**, inside the **petrous part of the temporal bone** · reports the **head**, not the body as a whole (s6)
+- [sg Labyrinths] **bony labyrinth** = outer shell ("maze") · **membranous labyrinth** = sits inside it and holds the receptors
+| Group | Receptor | Detects | Example |
+| 1 · rotation | semicircular canals (**cristae**) | **angular** acceleration or deceleration | shaking your head "no", turning to look over your shoulder |
+| 2 · position | utricle + saccule (**maculae**) | head position relative to **gravity** and **linear** acceleration | tilting your head, speeding up in a car or lift |
+flow: receptors > vestibular nerve (CN VIII) > vestibular nuclei (brainstem) > !cerebellum fine-tunes balance
+- [fc Result] posture, muscle tone, equilibrium and steady eye movements, **all below conscious awareness** (s8)
+@sec Semicircular canals: rotation (slides 10–14)
+key: Head turns → endolymph lags (inertia) → cupula deflects → hair cells bend. Steady speed → signal fades.
+cue: 4 steps? | Crista and cupula? | When rotation stops? | At steady velocity? | Why 3 canals?
+tags: []
+| Step | What happens |
+| 1 · head rotates | angular acceleration or deceleration of the head |
+| 2 · endolymph lags | fluid in the canal flows the **opposite** way (**inertia**) |
+| 3 · cupula deflects | moving fluid bends the **cupula** of each crista |
+| 4 · hair cells bend | stereocilia and kinocilia bend → nerve signal fires |
+- [sg Crista ampullaris] sensory crest in the **ampulla** of each canal; hair cells sit in a gelatinous **cupula** (s11)
+- [ts Stopping] when the person stops rotating, the crista is tilted by endolymph flowing in the **same** direction as the rotation (s10)
+- [cs Steady velocity] the endolymph adopts the same velocity as the canal by **friction with the canal walls** → cupula and receptor cells return to rest → !!no signal!! (s13)
+- [sg Three planes] canals at **right angles** to one another, like the three faces of a corner → **any** direction of rotation is detected (s14)
+@sec Push–pull coding (slides 12, 15, 17)
+key: Hair cells fire at rest; bending one way raises the rate, the other way lowers it. Paired sides move in opposite directions.
+cue: What is signalled to the brain? | Lateral canals at rest and in a right turn? | Utricular macula upright and tilted?
+tags: []
+- [sg Rate code] the change in hair-cell membrane potential is signalled as a **change in firing frequency** of the vestibular afferents: an **increase or decrease** of the **basal resting discharge** (s12)
+- [ts Push–pull] canals work in matched **left–right pairs**: one turn excites one side and inhibits the other → opposing signals tell the direction; comparing both sides sharpens sensitivity (s14)
+| Lateral canals | Left | Right |
+| at rest | ==90== spikes/s | ==90== spikes/s |
+| head turns **right** | ==10== (inhibited) | ==180== (excited) |
+| head turns **left** | ==180== (excited) | ==10== (inhibited) |
+- [fc Striola] in the utricular macula, upright = ==50 / 50== spikes/s · on tilt, hair cells on the **upward** slope of the striola rise to ==90== and those on the **downward** slope fall to ==10== (s17)
+- [fc Central comparison] signals are compared with **visual** and **somatosensory** signals that also report head position (s12)
+@sec Maculae: tilt and linear acceleration (slides 9, 16)
+key: Otoconia (crystals) give the membrane weight; gravity drags it → hair cells bend. Utricle ≈ horizontal, saccule ≈ vertical.
+cue: 3 steps? | 3 things maculae detect? | Utricle vs saccule orientation? | Hair-cell types?
+tags: []
+| Step | What happens |
+| 1 · heavy crystals | tiny **otoconia** sit on top of the otoconial membrane: they have **weight** |
+| 2 · gravity pulls | their weight drags the membrane in whichever direction gravity or acceleration acts |
+| 3 · hair cells bend | the membrane bends the stereocilia beneath it → the cells fire |
+- [sg Detect] ① **static head tilt** (orientation relative to gravity) · ② **shifts in position**: more bend = bigger signal · ③ **low-frequency sound**, only at relatively high levels (s16)
+- [sg Orientation] with the head upright, the **utricular** macula lies **horizontally**, the **saccular** macula **vertically** (s9)
+- [fc Hair cells] maculae hold **type I** and **type II** hair cells with different innervation; a curved **striola** divides each macula (s9)
+@sec Branches of the vestibular nerve (slides 18–19)
+key: Superior (larger): anterior + lateral canals, utricle. Inferior: posterior canal (singular nerve), saccule.
+cue: Ganglion? | Superior branches? | Inferior branches? | Quick logic?
+tags: []
+| Division | Branch → target |
+| **SUPERIOR** (the larger one) | anterior ampullary → crista of the **anterior** canal · lateral ampullary → crista of the **lateral** canal · utricular → most of the **utricular** macula · small branches → part of the utricle and saccule |
+| **INFERIOR** | saccular → the rest of the **saccule** · **singular** nerve → crista of the **posterior** canal (via the **foramen singulare**) |
+- [fc Origin] from the **vestibular ganglion**; the two divisions are joined by an **isthmus** (s18)
+- [fc Quick logic] **ampullary** nerves → canal cristae (rotation) · **utricular / saccular** nerves → maculae (tilt and linear)
+@sec VOR and clinical signs (slides 21–23)
+key: VOR: eyes turn opposite to the head (MLF → III, IV, VI). MLF lesion → INO (MS). Nystagmus, caloric test, Ménière.
+cue: VOR pathway? | Who adapts it? | Anterior canal → which muscles? | 4 clinical signs? | INO findings?
+tags: []
+- [ts VOR] keeps the gaze fixed while the head moves: the eyes rotate the **opposite** way · vestibular nuclei → **medial longitudinal fasciculus (MLF)** → eye-movement nuclei **CN III, IV, VI** · **vestibulospinal** tracts handle neck and trunk (s21)
+- [ts Cerebellum] an ancient reflex that stabilises the retina in space · long-term adaptation by the **flocculus**, organised on the coordinate system of the canals · the **lateral** canal drives eye muscles in its plane; the **anterior** canal drives the **ipsilateral superior rectus** and the **contralateral inferior oblique** (s23)
+| Sign | What it is |
+| **nystagmus** | involuntary jerky eye movements from abnormal vestibular input: a **key clinical sign** |
+| **caloric test** | warm or cool water in the ear stimulates the **lateral canal's** crista → nystagmus: bedside test of vestibular function |
+| **Ménière's disease** | excess spontaneous activity in the vestibular nerve → dizziness + nausea (vestibular link to the vagal reflex) |
+| **internuclear ophthalmoplegia** | MLF lesion → slowed or absent **adduction** of the ipsilateral eye + **nystagmus** of the abducting eye |
+- [tr Multiple sclerosis] demyelination of CNS axons can hit the MLF → internuclear ophthalmoplegia with pathologic nystagmus and **diplopia** (s22)
+@memo
+- Canals = **rotation** (angular); utricle + saccule = **tilt and linear** (gravity).
+- Canals detect **acceleration**, not steady velocity. ✗NOT constant speed.
+- Right turn: **right** lateral canal 180, left 10 spikes/s.
+- Utricle ≈ **horizontal**; saccule ≈ **vertical**.
+- Superior division: anterior + lateral canals + utricle. Inferior: posterior canal (singular nerve) + saccule.
+- VOR: nuclei → **MLF** → III, IV, VI. MLF lesion → **INO** (MS).
+@trap
+- {tp TRAP} The posterior canal belongs to the **inferior** division (singular nerve), unlike the other two canals.
+- {tp TRAP} In INO the **adducting** eye fails; the **abducting** eye shows the nystagmus.
+- {tp TRAP} The vestibular apparatus reports the **head**, not the body; proprioception reports the body parts.
+- {tp TRAP} When rotation stops, the endolymph moves in the **same** direction as the rotation, so the cupula bends the other way.
+@in3 Balance combines vestibular input (head), proprioception (body parts) and vision (reference), and conflict between them causes motion sickness. In the semicircular canals, head rotation makes the endolymph lag by inertia and bend the cupula (no signal at steady speed), while in the utricle (horizontal) and saccule (vertical) the weight of the otoconia bends hair cells on tilt and linear acceleration; firing rises on one side and falls on its partner (push–pull: 90 → 180 vs 10 spikes/s). The superior division of the vestibular nerve serves the anterior and lateral canals and the utricle, the inferior the posterior canal and saccule, and the VOR runs from the vestibular nuclei through the MLF to CN III, IV and VI, so an MLF lesion (MS) causes internuclear ophthalmoplegia.
+@cards
+# Senses and organ
+- Balance uses the vestibular system, proprioception and {{vision}}.
+- Proprioception is also called {{kinesthesis}}.
+- The vestibular apparatus lies in the {{petrous}} part of the temporal bone.
+- The vestibular apparatus reports the position of the {{head}}.
+- The receptors sit in the {{membranous}} labyrinth.
+# Canals
+- The semicircular canals detect {{angular}} acceleration.
+- When the head turns, the endolymph lags by {{inertia}}.
+- The hair cells of a crista sit in the gelatinous {{cupula}}.
+- At steady velocity the endolymph moves with the canal by {{friction}}.
+- When the head turns right, the {{right}} lateral canal afferents are excited.
+- At rest each lateral canal fires about {{90}} spikes/s.
+# Maculae
+- The maculae are in the utricle and the {{saccule}}.
+- Crystals on the otolithic membrane are called {{otoconia}}.
+- With the head upright, the utricular macula lies {{horizontally}}.
+- Hair cells on either side of the {{striola}} face opposite directions.
+- The maculae also detect low-frequency {{sound}} at high levels.
+# Nerve and reflexes
+- The posterior canal is supplied by the {{singular}} nerve.
+- The utricle is supplied by the {{superior}} division of the vestibular nerve.
+- The VOR links the vestibular nuclei to CN III, IV and VI through the {{MLF}}.
+- Long-term adaptation of the VOR is driven by the {{flocculus}}.
+- The anterior canal drives the ipsilateral {{superior rectus}}.
+- The caloric test stimulates the {{lateral}} canal.
+- An MLF lesion causes internuclear {{ophthalmoplegia}}.

@@ -1,0 +1,148 @@
+@where This chapter is the **map of the whole course**. It names the parts that the next chapters open up one by one: cerebrum (N2), diencephalon (N3), brainstem (N4), cerebellum (N5), spinal cord (N6), nerves (N12). It also shows how all of them grow from one tube in the embryo.
+@story
+# A head office and a network
+The nervous system has two halves. The **CNS** (central nervous system) is the head office: the [[encephalon]] in the skull plus the **spinal cord** in the spine. The **PNS** (peripheral nervous system) is the network of cables that reaches the body: **12 pairs** of cranial nerves, **31 pairs** of spinal nerves and their ganglia.
+# The encephalon is more than the cerebrum
+The encephalon has **3 parts**: the **cerebrum** (thinks, feels, remembers), the **brainstem** (keeps us alive) and the **cerebellum** (makes movement smooth). So "cerebrum" and "encephalon" are not the same word: this is a classic trap.
+# Locked in a safe
+Because the CNS runs vital functions, it is protected three times: by **bone** (skull and vertebral column), by 3 wrappings called the [[meninges]] (**dura, arachnoid, pia**, from outside in), and by a cushion of [[cerebrospinal fluid]] (CSF).
+# Neurons talk, glia help
+The [[neuron]] carries the signal: its dendrites receive, its axon sends. [[Glial cells]] are more numerous and do not carry impulses: they support, clean and insulate. The insulation, **myelin**, is made by **oligodendrocytes** in the CNS and by **Schwann cells** in the PNS.
+# Grey processes, white transmits
+Where cell bodies gather, tissue looks **grey**: that is where information is processed (cortex, basal ganglia, thalamus, centre of the cord). Where myelinated axons run in bundles, tissue looks **white**: these are the cables (corpus callosum, internal capsule, outer cord).
+# From a flat plate to five bubbles
+The nervous system comes from the **ectoderm**. In week 3 a flat **neural plate** folds into a **groove**, which closes into the [[neural tube]] (days 18–28). Its front end swells into **3 vesicles** (week 4), then **5** (week 5), and its cavity becomes the **ventricles**. If the tube does not close: **anencephaly** (front) or **spina bifida** (back).
+@chain From ectoderm to brain
+- **Ectoderm** (week 3)
+- **Neural plate**
+- **Neural groove**
+- **Neural tube** closes (days 18–28)
+- **3 → 5 vesicles** (weeks 4–5)
+@picture A **company**. The CNS is the **head office**, kept in a safe (bone, meninges, CSF); the PNS is the **phone network** to every branch. Neurons are the **staff** who talk; glia are the **support team** (cleaning, insulation, security). And the whole building grew from one **rolled-up sheet of paper**: the neural tube.
+@cya
+- Name the 3 parts of the encephalon.
+- Which cell makes myelin in the CNS? Which one in the PNS?
+- Give the 5 secondary vesicles and what each becomes.
+@goal split the nervous system into CNS and PNS and name their parts, give the 3 protections of the CNS, describe a neuron and the 6 glial cells, tell grey from white matter, and follow the neural tube from the plate to the 5 vesicles, the 3 flexures and the closure defects.
+@sec CNS and PNS
+key: CNS = encephalon + spinal cord; everything outside is PNS.
+cue: The 3 parts of the encephalon? | What makes up the PNS? | Somatic vs autonomic?
+tags: [["ex", "◎ JAN23 Q25, Q47 · CC"]]
+| | CNS (central) | PNS (peripheral) |
+| **parts** | __encephalon__ (cerebrum + brainstem + cerebellum) + __spinal cord__ | **12 pairs** of cranial nerves · **31 pairs** of spinal nerves · ganglia |
+| **ganglia** | none | **sensory** (dorsal root ganglia) · **autonomic** (sympathetic, parasympathetic) |
+| **myelin** | oligodendrocytes | Schwann cells |
+- [fc Cerebrum] thinks, feels, remembers
+- [fc Brainstem] keeps us alive
+- [fc Cerebellum] smooth, coordinated movement
+- [fc Spinal cord] conduction and reflexes
+- [fc Somatic vs autonomic] **somatic** = voluntary actions · **autonomic** = automatic: sympathetic "fight or flight", parasympathetic "rest and digest"
+@sec Protection of the CNS
+key: Bone, then 3 meninges, then a cushion of CSF.
+cue: The 3 layers of protection? | The 3 meninges from outside in?
+tags: [["ex", "◎ JAN23 Q26"]]
+- [fc Bone] skull + vertebral column
+- [fc Meninges] outside → in: __dura mater → arachnoid → pia mater__
+  - above them, the scalp: skin, aponeurosis, periosteum, bone
+  - !!not!! meninges: periosteum, membrana tectoria
+- [fc CSF] cushions the brain and cord; made in the ventricles (N7)
+box mn MNEMONIC:
+  > Outside in, the meninges **PAD** the brain backwards: **D**ura, **A**rachnoid, **P**ia.
+@sec The neuron
+key: The cell that carries the signal: receive, conduct, send.
+cue: The 4 parts of a neuron? | What does each part do? | Which part gathers in grey matter, which in white?
+tags: []
+| Part | Role | Grouped they form |
+| **cell body** (soma) | nucleus + organelles | **grey matter** (cortex) |
+| **dendrites** | **receive** incoming signals | |
+| **axon** | carries the impulse **away** from the soma | **white matter** (capsules) |
+| **axon terminals** | synaptic boutons release **neurotransmitters** | |
+> Jobs of a neuron: make and conduct action potentials, integrate inputs, talk to neurons, muscles and glands.
+@sec Glial cells
+key: More numerous than neurons; they support and insulate but carry no impulse.
+cue: The 4 glial cells of the CNS? | The 2 of the PNS? | Which ones make myelin?
+tags: []
+| Where | Cell | Job |
+| CNS | **astrocytes** | support, ion balance, part of the **blood–brain barrier** |
+| CNS | **oligodendrocytes** | !!myelin in the CNS!! |
+| CNS | **microglia** | immune cells, phagocytosis |
+| CNS | **ependymal cells** | line the ventricles, make and move CSF |
+| PNS | **Schwann cells** | !!myelin in the PNS!!, help an axon regrow |
+| PNS | **satellite cells** | support cell bodies in ganglia |
+box mn MNEMONIC:
+  > **O**ligo = **O**nly in the brain (CNS) · **S**chwann = **S**ide nerves (PNS).
+@sec Grey matter vs white matter
+key: Grey = cell bodies that process; white = myelinated axons that transmit.
+cue: What is in each? | Give 3 places of each.
+tags: []
+| | Grey matter | White matter |
+| **made of** | cell bodies, dendrites, synapses, some glia | **myelinated axons** |
+| **role** | integrate and process information | fast, long-distance transmission |
+| **examples** | cerebral cortex · basal ganglia · thalamus · "butterfly" centre of the cord | corpus callosum · internal capsule · oval centre · outer layer of the cord |
+note: In the brain grey matter is outside (cortex); in the spinal cord it is inside (the butterfly). See N6.
+@sec Neurulation: plate to tube
+key: Ectoderm folds into a tube; the front end closes around day 25, the back around day 27.
+cue: Which germ layer? | The 3 steps in order? | When does each neuropore close? | What does the ventral wall make?
+tags: [["ex", "◎ JAN23 Q23, Q24"]]
+flow: ectoderm > neural plate > neural groove > !neural tube
+- [fc Origin] the whole nervous system comes from the **ectoderm** (except its vessels)
+- [fc Timing] starts in **week 3**; tube closes ==days 18–28==; basic plan by the end of the 1st trimester; maturation goes on **after birth**
+- [fc Neuropores] **anterior** closes ≈ __==day 25==__ · **posterior** ≈ ==day 27==
+- [fc Wall] dorsal **alar plate** = sensory · ventral **basal plate** = __motor neurons__ of cranial and spinal nerves (N6)
+- [fc Neural crest] → spinal ganglia, sympathetic chain
+@sec Brain vesicles
+key: 3 primary vesicles (week 4) become 5 (week 5); their cavities become the ventricles.
+cue: Which 2 primary vesicles split in two? | What does each vesicle become? | Its cavity?
+tags: []
+| Primary (week 4) | Secondary (week 5) | Adult part | Cavity |
+| **prosencephalon** | telencephalon | cerebral hemispheres | lateral ventricles |
+| | diencephalon | thalamus, hypothalamus, epithalamus, eye cup | 3rd ventricle |
+| **mesencephalon** | mesencephalon (stays) | midbrain | aqueduct |
+| **rhombencephalon** | metencephalon | **pons + cerebellum** | 4th ventricle |
+| | myelencephalon | medulla oblongata | 4th ventricle |
+note: Only the mesencephalon does not split. The prosencephalon and the rhombencephalon each give 2.
+@sec Flexures and closure defects
+key: 3 bends shape the brain; a tube that stays open gives anencephaly or spina bifida.
+cue: Where is each flexure? | Which one disappears? | The 2 closure defects?
+tags: []
+| Flexure | Where · when | What it does |
+| **cephalic** | midbrain · weeks 3–4 | the most marked: bends the forebrain forward on the brainstem |
+| **cervical** | between hindbrain and cord · week 4 | brain–cord boundary · **temporary**, disappears |
+| **pontine** | between metencephalon and myelencephalon · week 5 | thins the roof of the 4th ventricle, makes room for the cerebellum |
+- [sg Anencephaly] the **front** of the tube stays open → no survival
+- [sg Spina bifida] the **back** end stays open → exposed nervous tissue, limb paralysis, infection risk
+@memo
+- CNS = cerebrum, brainstem, cerebellum **and spinal cord**. ✗NOT the cranial or spinal nerves (PNS).
+- Meninges = dura, arachnoid, pia. ✗NOT periosteum, ✗NOT membrana tectoria.
+- Ventral (basal) plate = **motor**. ✗NOT sensory (that is the dorsal alar plate).
+- CNS myelin = **oligodendrocytes**. ✗NOT Schwann cells (PNS).
+@trap
+- {cw CHECK WITH PROF} JAN23 Q23 key = **day 25**. The slides give **anterior neuropore ≈ day 25**, **posterior ≈ day 27** and closure "days 18–28". Learn: 25 = anterior, 27 = posterior.
+- {tp TRAP} **Cerebrum ≠ encephalon**: the encephalon also contains the brainstem and the cerebellum.
+- {tp TRAP} The spinal cord is part of the **CNS**, even though it is outside the skull.
+@in3 CNS = encephalon (cerebrum, brainstem, cerebellum) + spinal cord, protected by bone, 3 meninges (dura, arachnoid, pia) and CSF; PNS = 12 cranial + 31 spinal nerve pairs + ganglia. Neurons carry signals, glia support them (myelin: oligodendrocytes in the CNS, Schwann cells in the PNS). Ectoderm → plate → groove → tube (anterior neuropore day 25); 3 vesicles → 5; the lumen becomes the ventricles.
+@cards
+# CNS and PNS
+- The encephalon = cerebrum + brainstem + {{cerebellum}}.
+- The spinal cord belongs to the {{CNS}}.
+- The PNS has 12 pairs of cranial nerves and {{31}} pairs of spinal nerves.
+- The 3 meninges from outside in: dura, {{arachnoid}}, pia.
+# Cells
+- Myelin in the CNS is made by {{oligodendrocytes}}.
+- Myelin in the PNS is made by {{Schwann cells}}.
+- The glial cells that line the ventricles and move CSF are the {{ependymal cells}}.
+- Astrocytes take part in the {{blood–brain barrier}}.
+- The immune cells of the CNS are the {{microglia}}.
+- Dendrites {{receive}} signals; the axon carries them away.
+- White matter is made of {{myelinated axons}}.
+# Embryology
+- The nervous system comes from the {{ectoderm}}.
+- Neurulation: neural plate → neural groove → {{neural tube}}.
+- The anterior neuropore closes around day {{25}}.
+- The ventral basal plate gives the {{motor}} neurons.
+- The neural crest gives the spinal ganglia and the {{sympathetic chain}}.
+- The rhombencephalon splits into the metencephalon and the {{myelencephalon}}.
+- The metencephalon becomes the pons and the {{cerebellum}}.
+- The cavity of the diencephalon becomes the {{3rd ventricle}}.
+- The flexure that disappears is the {{cervical}} flexure.
+- A posterior neural tube that stays open gives {{spina bifida}}.

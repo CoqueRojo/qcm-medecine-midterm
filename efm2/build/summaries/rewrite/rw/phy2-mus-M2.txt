@@ -1,0 +1,139 @@
+@figs F0
+@where M1 built the sarcomere. Now it moves: the filaments never change length, **actin slides over myosin** toward the M line, pulled by myosin heads that bind, pull, let go and re-cock. Ca²⁺ is the switch and ATP the fuel.
+@story
+# Sliding, not shrinking
+Actin filaments ==slide over myosin== to shorten the sarcomeres; actin and myosin ==DO NOT change length==, and shortening sarcomeres make the whole muscle contract. During relaxation, the sarcomeres lengthen again (s32). Watching a sarcomere relax, partially contract, then contract completely (s34–37): the thin filaments move toward the M line, the **Z discs come closer**, the **I band and the H zone narrow** (the H zone finally disappears), and ==the A band does not change== (s39).
+# From pull to movement
+Some parts of muscle are **elastic**: titin, the connective tissue around the fibres (endomysium, perimysium, epimysium) and the tendons. They stretch slightly and become taut, and only then is the tension of the sliding filaments passed on to pull the body part (s32–33). A contraction does not always shorten the muscle: in an [[isometric]] contraction the heads rotate and generate tension, but the load is too big for the thin filaments to slide. An [[isotonic]] contraction shortens the muscle (s33, s81–82).
+# Ca²⁺ is the switch
+At rest a muscle contains about ==0.1 µmol/L== of Ca²⁺, while the SR stores up to ==10,000 times== that (s84). The action potential runs along the T tubules and opens the Ca²⁺ release channels of the SR; Ca²⁺ in the cytosol rises **10-fold or more**. Ca²⁺ binds [[troponin]], which changes shape, and the troponin–[[tropomyosin]] complex moves away from the myosin-binding sites on actin. Myosin heads can now bind actin, and the cycle begins. Rising Ca²⁺ starts contraction; falling Ca²⁺ stops it (s84–86).
+# The cross-bridge cycle
+Five steps (s42–46): **① active-site exposure** (Ca²⁺ on troponin); **② cross-bridge formation**: the energised head, holding ADP + P, binds actin; **③ pivoting** of the head (power stroke): ADP + P are released and the head pulls actin toward the M line; **④ detachment**: ==ATP binds and the head lets go==; **⑤ reactivation**: ATP is split into ADP + P, and the energy re-cocks the head. The cycle repeats as long as Ca²⁺ and ATP are there. Myosin II is a ==plus-end actin motor==; ATP hydrolysis powers the shape change that **decouples and re-cocks** the head (s49).
+# Excitation–contraction coupling
+The mechanism by which an action potential causes contraction involves the **sarcolemma, T tubules, terminal cisternae, SR, Ca²⁺ and troponin** (s85). The muscle AP has a depolarisation and a repolarisation phase, obeys the **all-or-none** principle, propagates, and is coded by its frequency (s83). Smooth muscles **lack sarcomeres** and are slow acting (s49).
+# A twitch and the best length
+A [[twitch]] is the contraction of one or more fibres in response to one stimulus; it has a **lag (latent)**, a **contraction** and a **relaxation** phase (s87). Tension depends on muscle length: at the ==optimal length== thick and thin filaments overlap best and tension is highest; a muscle that is too short or too long makes less (s88).
+@chain Contraction in 8 steps (workshop)
+- motor neuron AP → **ACh** at the NMJ → sarcolemma depolarised
+- AP down the **T tubules** → SR releases **Ca²⁺**
+- Ca²⁺ binds **troponin** → tropomyosin uncovers actin
+- head binds actin → **power stroke** (ATP)
+- head **releases** and resets (ATP) · Ca²⁺ pumped back to the SR
+@picture A crew rowing with oars that can only pull. Each rower grabs the water (bind), pulls (power stroke), lifts the oar (ATP binds, release) and reaches forward again (re-cock). Thousands of rowers, never all at once, so the boat glides smoothly.
+@cya
+- Which bands narrow during contraction, and which stays the same?
+- What does Ca²⁺ do to troponin and tropomyosin?
+- Give the 5 steps of the cross-bridge cycle. At which step does ATP bind? When is it split?
+- Isotonic vs isometric: what is the difference?
+- What are the 3 phases of a twitch? At which length is tension highest?
+@prof
+- Class quiz: role of tropomyosin → **stops myosin sliding** (blocks the sites).
+- Workshop: lowering a weight = same muscles, **eccentric**.
+- Workshop: maximum tension = **greatest overlap**.
+- “Actin and myosin DO NOT change length” (slide 32).
+@goal explain the <b>sliding filament model</b> (H and I narrow, A constant), the <b>Ca²⁺ → troponin → tropomyosin</b> switch, the <b>5-step cross-bridge cycle</b> and the 2 jobs of ATP, <b>isotonic vs isometric</b>, and the <b>length–tension</b> curve.
+@sec The sliding filament model (slides 30–39)
+key: Actin slides over myosin; the filaments keep their length, the sarcomere shortens.
+cue: What moves? | Which bands narrow? | Which band is constant? | What happens in relaxation?
+tags: []
+| Band | During contraction |
+| Z discs | move **closer** together |
+| **H zone** | **narrows**, disappears in full contraction |
+| **I band** | **narrows** |
+| **A band** | **does not change** (= thick filament length) |
+- [fc Rule] actin and myosin **do not change length** · thin filaments slide toward the **M line** · relaxation: sarcomeres lengthen (s32)
+- [fc Elastic parts] titin + endomysium, perimysium, epimysium + tendons stretch first, then pass on the tension (s32)
+fig: S1.1
+@sec The Ca²⁺ switch on the thin filament (slides 40–41, 84–86)
+key: Ca²⁺ → troponin changes shape → tropomyosin moves → myosin-binding sites free.
+cue: Tropomyosin at rest? | What does Ca²⁺ bind? | Ca²⁺ at rest? | In the SR? | Rise on release?
+tags: [["cq", "◎ CLASS QUIZ 2025-26"]]
+flow: AP along T tubules > SR Ca²⁺ channels open > cytosol Ca²⁺ ↑ 10× > Ca²⁺ binds troponin > troponin–tropomyosin moves > !myosin heads bind actin
+- [ts At rest] **tropomyosin** covers the myosin-binding (active) sites on actin; troponin holds it there
+- [fc Numbers] cytosol at rest **~0.1 µmol/L** · SR up to **10,000×** more · release raises cytosol Ca²⁺ **10× or more** (s84)
+- [fc Thin filament] G-actin molecules form the F-actin strands, with tropomyosin, troponin and nebulin (s30, s40)
+@sec The cross-bridge cycle (slides 42–47)
+key: Bind → power stroke → ATP binds, detach → ATP split, re-cock.
+cue: 5 steps? | What does the head hold before binding? | What leaves in the power stroke? | Why is ATP needed to let go?
+tags: []
+| Step | What happens |
+| ① active-site exposure | Ca²⁺ binds troponin, sites on actin uncovered |
+| ② cross-bridge formation | energised head (ADP + P) binds actin |
+| ③ **pivoting** (power stroke) | ADP + P released, head pivots, actin pulled toward the M line |
+| ④ **detachment** | **ATP binds** → head releases actin |
+| ⑤ reactivation | ATP → ADP + P; the energy **re-cocks** the head |
+- [fc Slide 47 detail] rigor state: head tightly bound at **45°** · ATP binds → dissociates · ATP hydrolysed, ADP + Pi stay bound · head binds weakly at **90°** · **Pi release starts the power stroke** · ADP released → rigor state again
+@sec The two jobs of ATP (slides 47–49)
+key: ATP detaches and re-cocks the head; it also pumps Ca²⁺ back (relaxation).
+cue: ATP at the head? | Myosin direction? | Smooth vs skeletal?
+tags: []
+- [ts At the head] ATP hydrolysis powers the shape change that **decouples** and **re-cocks** the head · myosin II = **plus-end** actin motor (s49)
+- [ts Relaxation] Ca²⁺ pumped back into the SR → Ca²⁺ falls → contraction stops (s84; SR Ca²⁺ ATPase, M1)
+- [fc Stores] the sarcoplasm holds ATP for only **~8 twitches** (myosin recycling + SR Ca²⁺ pumps) (s70, details in M5)
+- [fc Smooth] smooth muscles **lack sarcomeres**: slow acting · chemical vs mechanical EC coupling (s49)
+@sec Isotonic vs isometric (slides 33, 81–82)
+key: Isotonic = the muscle shortens and moves the load; isometric = tension without shortening.
+cue: Define each. | What do the heads do in isometric? | Lowering a weight?
+tags: []
+| Type | What happens |
+| **isotonic** | tension reaches the load, the muscle **shortens** and moves it (2 kg on slide 81) |
+| **isometric** | heads rotate and make tension, but the load is too big (6 kg): **no shortening**, length unchanged |
+| eccentric (workshop) | the muscle lengthens under load: lowering a dumbbell uses the **same** muscles as raising it |
+@sec Twitch and length–tension (slides 83, 87–88)
+key: One stimulus = one twitch; the best overlap gives the most tension.
+cue: AP phases? | All-or-none? | 3 twitch phases? | Too short / optimal / too long?
+tags: []
+| Topic | Key facts |
+| AP | depolarisation (inside less negative) → repolarisation · **all-or-none** · propagates · frequency = APs per unit time |
+| twitch | response of **one or more** fibres to one stimulus: **lag (latent) → contraction → relaxation** |
+| length–tension | **optimal** length = most overlap = most tension · too short or too long = less |
+- [fc Fibre tension] a fibre is **all-or-none**; its tension depends on ① the number of pivoting cross-bridges ② the resting length at stimulation ③ the frequency of stimulation (s71)
+- [fc Overlap] **optimum overlap = greatest tension**; too much or too little overlap reduces efficiency · normal resting sarcomere length **75–130 %** of optimal (s71)
+@sec Workshop: elbow flexors and the 8 steps
+key: Brachialis always flexes; biceps is strongest supinated; brachioradialis in the neutral grip.
+cue: Each muscle's action? | Biceps curl? | Reverse curl? | Hammer curl? | Hammering a nail?
+tags: []
+| Movement | Main muscles |
+| biceps curl (supinated) | **biceps brachii + brachialis**; minor brachioradialis |
+| reverse curl (pronated) | **brachialis**; minor biceps, brachioradialis |
+| hammer curl (neutral) | **brachialis + brachioradialis**; minor biceps |
+| lowering the weight | same muscles, **eccentric** |
+| hammering a nail | raise: brachialis + brachioradialis · strike: **triceps** |
+- [fc Actions] biceps: flexes the elbow (strongest supinated), supinates · brachialis: flexes the elbow **always** · triceps: main elbow extensor
+@memo
+- A band **constant**; H and I **shrink**. ✗NOT A band shortens.
+- Filaments keep their length. ✗NOT myosin shortens.
+- Tropomyosin **blocks** the binding sites; Ca²⁺ binds **troponin**. ✗NOT Ca²⁺ binds tropomyosin.
+- ATP **binds → head detaches**; ATP **split → re-cock**.
+- Isometric = tension, **no shortening**. Max tension = **optimal overlap**.
+@trap
+- {tp TRAP} ATP is needed to **detach** the head, not to bind it: no ATP = heads stuck (rigor, B4).
+- {tp TRAP} In the power stroke ADP + P **leave**; ATP is not split during the stroke itself.
+- {tp TRAP} Isometric contractions still use cross-bridges and ATP: tension without movement.
+@in3 Thin filaments slide toward the M line while neither filament changes length, so the H zone and I band narrow and the A band stays constant. The AP runs down the T tubules, the SR releases Ca²⁺, Ca²⁺ binds troponin and tropomyosin uncovers actin; heads bind, pivot (ADP + P leave), detach when ATP binds and re-cock when ATP is split. Isotonic contractions shorten the muscle, isometric ones make tension without shortening, and tension peaks at the optimal length.
+@cards
+# Sliding
+- During contraction the A band {{does not change}}.
+- During contraction the H zone and I band {{narrow}}.
+- Actin and myosin do not change {{length}}.
+- Thin filaments slide toward the {{M}} line.
+- In full contraction the {{H zone}} disappears.
+# Switch
+- At rest, {{tropomyosin}} covers the myosin-binding sites.
+- Ca²⁺ binds {{troponin}}.
+- Resting cytosolic Ca²⁺ is about {{0.1}} µmol/L.
+- SR Ca²⁺ can be {{10,000}} times the cytosol level.
+# Cycle
+- The energised myosin head holds ADP + {{P}}.
+- In the power stroke, ADP + P are {{released}}.
+- {{ATP}} binding detaches the head from actin.
+- ATP hydrolysis {{re-cocks}} the myosin head.
+- Myosin II is a {{plus}}-end actin motor.
+- Release of {{Pi}} initiates the power stroke.
+# Types and tension
+- An {{isometric}} contraction makes tension without shortening.
+- An {{isotonic}} contraction shortens the muscle.
+- A twitch has a lag, a contraction and a {{relaxation}} phase.
+- Tension is highest at the {{optimal}} muscle length.
+- The {{brachialis}} flexes the elbow in every grip.
+- Lowering a dumbbell is an {{eccentric}} contraction.

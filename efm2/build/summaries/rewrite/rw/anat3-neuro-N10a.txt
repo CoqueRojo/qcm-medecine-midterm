@@ -1,0 +1,130 @@
+@where The first of the two "pathway" lectures: how an order to move travels from the **cortex** (N2) through the **internal capsule** (N2b), the **brainstem** (N4) and the **cord** (N6) to a muscle. N10b covers the automatic (extrapyramidal) side.
+@story
+# Two neurons for one movement
+A voluntary movement uses the [[pyramidal tract]], a fast pathway of just **2 neurons**. The first, the [[upper motor neuron]] (UMN), sits in the cortex. The second, the [[lower motor neuron]] (LMN), sits in the **anterior horn** of the cord (or in a cranial nerve motor nucleus) and drives the muscle directly.
+# The order starts in the precentral gyrus
+Most fibres start in the **primary motor cortex**: the **precentral gyrus**, Brodmann **area 4**, helped by the premotor cortex and the supplementary motor area. The giant [[Betz cells]] of **layer V** launch the tract. On the motor map, the [[motor homunculus]], the **hand and the tongue** are huge: the size of an area depends on how **precise** the movement is, not on muscle size.
+# Down through the brain like a funnel
+The fibres fan in from the cortex and squeeze into the **posterior limb of the internal capsule**. They then run in the **middle of the cerebral peduncle**, break into small bundles in the pons, and gather again on the front of the medulla as the [[pyramid]], which gives the tract its name.
+# Most fibres change sides at the neck
+At the bottom of the medulla (**bulbospinal junction**), ==90 %== of the fibres cross the midline: the [[pyramidal decussation]]. They form the **lateral corticospinal tract**, for the **limbs**. The other 10 % go down on the same side as the **anterior corticospinal tract**, and cross only at their own level, for the neck and trunk.
+# The head has its own branch
+For the head and neck the tract is the [[corticobulbar tract]]. It passes through the **genu** of the internal capsule and ends on the motor nuclei of **III, IV, VI, V, VII, IX, X and XI**, crossing a little at each level. The **upper face** receives orders from **both** hemispheres, so a stroke gives a **central facial palsy that spares the forehead**.
+# Reading a lesion
+A lesion **above** the crossing (cortex, capsule, brainstem) weakens the **opposite** side. A lesion **in the cord** weakens the **same** side, below the level. Lose the UMN and the muscle becomes **spastic** with brisk reflexes and a Babinski sign; lose the LMN and it becomes **flaccid**, wasted and twitching.
+@chain The corticospinal tract, level by level
+- **Area 4** (Betz cells, layer V)
+- **Posterior limb** of the internal capsule
+- **Middle** of the cerebral peduncle
+- Pons (bundles) → **pyramid** of the medulla
+- **Decussation** (90 %) → anterior horn (LMN)
+@picture A **general and a soldier**. The general (UMN, cortex) sends an order down one cable that **changes sides at the neck**; the soldier (LMN, anterior horn) moves the muscle. Lose the general: the soldier acts on reflex, wildly (**spastic**). Lose the soldier: nothing moves and the muscle wastes (**flaccid**).
+@cya
+- Where are the UMN and the LMN?
+- Give the 5 levels of the corticospinal tract.
+- Left internal capsule stroke: which side is weak?
+@goal define UMN and LMN, trace the corticospinal tract from area 4 to the anterior horn, separate the lateral and anterior tracts, describe the corticobulbar tract and its nuclei, tell a central from a peripheral facial palsy, and use UMN vs LMN signs and the crossing to place a lesion.
+@sec Pyramidal vs extrapyramidal
+key: The pyramidal tract is voluntary and fast; the extrapyramidal system is automatic and slow.
+cue: The role of each system? | How many neurons in each chain? | Which neurons do both act on?
+tags: [["ex", "◎ JAN23 Q44"]]
+| | Pyramidal | Extrapyramidal (N10b) |
+| **role** | __voluntary__ movement of body and face | **involuntary, automatic**: tone, balance, posture, walking |
+| **chain** | fast, **2 neurons** (UMN → LMN) | **multisynaptic** |
+| **origin** | cortex (area 4 +++) | brainstem nuclei (+ basal ganglia, cerebellum) |
+- [fc Common target] both act on the **α and γ motor neurons** of the anterior horn
+@sec Origin in the cortex
+key: Area 4 of the precentral gyrus; the giant Betz cells of layer V.
+cue: The 3 cortical sources? | Which layer holds the Betz cells? | Why are the hand and tongue big on the homunculus?
+tags: [["ex", "◎ MT25 Q1 (N2)"]]
+- [fc Sources] __primary motor cortex +++__ = precentral gyrus = **Brodmann area 4** · premotor cortex · supplementary motor area (SMA)
+- [fc Layers] the cortex has 6 layers · layer IV is almost absent in motor cortex · __layer V: giant Betz cells__ = start of the tract
+- [fc Homunculus] size set by **precision**, not muscle size → **hand** and **tongue** largest
+- [fc Fibres] from the upper 2/3 of the precentral gyrus + its medial extension
+@sec Route of the corticospinal tract
+key: Capsule → peduncle → pons → pyramid → decussation → cord.
+cue: Which part of the internal capsule? | Which part of the peduncle? | What happens in the pons? | Where does it cross?
+tags: []
+| Level | Where the tract runs |
+| hemisphere | corona radiata → __posterior limb of the internal capsule__ (behind the corticobulbar fibres) |
+| midbrain | **middle part of the cerebral peduncle** |
+| pons | **split into bundles** |
+| medulla | regroups as the **pyramid** |
+| bulbospinal junction | **pyramidal decussation** |
+@sec Lateral and anterior corticospinal tracts
+key: 90 % cross at once for the limbs; 10 % cross later, at their level, for the trunk.
+cue: Which tract serves the limbs? | Where does the anterior tract cross? | Which muscles does it serve?
+tags: []
+| Tract | Crossing | Ends → muscles |
+| **lateral CST** | ==90 %==, at the decussation | anterior horn, **all levels** → **limbs** |
+| **anterior CST** | goes down on the same side, crosses **at its segment** | anterior horn, cervical + upper thoracic → **neck, trunk** |
+@sec Corticobulbar tract and facial palsy
+key: Cortex → genu of the capsule → cranial motor nuclei; the forehead gets both hemispheres.
+cue: Why is it called "geniculate"? | Which nuclei does it reach? | Central vs peripheral facial palsy?
+tags: []
+- [fc Route] face area of the precentral gyrus → __genu__ of the internal capsule → middle of the peduncle (between substantia nigra and interpeduncular fossa) → brainstem
+- [fc Targets] eye muscles: **III, IV, VI** · others: **V, VII, IX, X, XI**
+- [fc Crossing] fibres cross **little by little**, at each level
+| | Central facial palsy (UMN) | Peripheral facial palsy (LMN) |
+| **cause** | stroke, above the nucleus | lesion of nerve VII |
+| **face** | __lower face only__, forehead spared | __whole half-face__ |
+| **side** | opposite to the lesion | same side as the lesion |
+| **eye, forehead** | can close the eye, wrinkle the forehead | cannot close the eye or wrinkle the forehead |
+@sec Which side? Above or below the crossing
+key: Above the decussation → opposite side; in the cord → same side.
+cue: Left internal capsule lesion: which side? | Left lateral CST lesion in the cord: which side?
+tags: []
+- [sg Above] left motor cortex, internal capsule or upper brainstem → __right__ weakness
+- [sg Below] left lateral CST in the cord → __left__ UMN weakness **below the level**
+@sec UMN vs LMN lesion
+key: UMN = spastic and brisk; LMN = flaccid and wasted.
+cue: Tone and reflexes? | Wasting, fasciculations? | Plantar reflex? | 2 examples of each?
+tags: []
+| Feature | UMN lesion | LMN lesion |
+| **weakness** | **spastic**, a whole region | **flaccid**, the muscles of that nerve or root |
+| **tone** | ↑ hypertonia | ↓ hypotonia |
+| **reflexes** | ↑ **hyperreflexia**, clonus | ↓ or absent |
+| **wasting** | mild, late (disuse) | **marked**, early |
+| **fasciculations** | absent | **present** |
+| **plantar** | **Babinski** (toe goes up) | flexor or absent |
+| **examples** | stroke, MS, cord injury | poliomyelitis, radiculopathy, neuropathy |
+@extra
+method - Key method: place a motor lesion in 4 questions:
+  1. **UMN or LMN?** Spastic, brisk reflexes, Babinski = UMN · flaccid, wasting, fasciculations = LMN.
+  2. **Which side is weak?** Opposite side = lesion above the decussation (cortex, capsule, brainstem) · same side = cord.
+  3. **Is the face involved?** Face + arm + leg on one side = cortex or internal capsule. A central facial palsy spares the forehead.
+  4. **A cranial nerve on the other side?** = brainstem (alternating syndrome, N10b). A level below which everything is lost = cord (N6, N10b).
+@memo
+- Voluntary movement = **pyramidal** tract. ✗NOT lemniscal (sensory), ✗NOT extrapyramidal (automatic).
+- Corticospinal fibres = **posterior limb**; corticobulbar = **genu**. ✗NOT the anterior limb.
+- Start of the tract = **Betz cells, layer V** of area 4.
+- **90 %** cross at the bulbospinal junction (lateral CST).
+- Central facial palsy **spares the forehead**; peripheral does not.
+@trap
+- {tp TRAP} Only **90 %** cross at the decussation; the anterior CST crosses **later**, segment by segment.
+- {cl CLINIC} A stroke gives a central facial palsy + hemiplegia on the **same** side as each other, **opposite** to the lesion.
+@in3 The pyramidal tract has 2 neurons: the UMN in area 4 (Betz cells, layer V) runs through the posterior limb of the internal capsule, the middle of the peduncle, the pons and the pyramid, and 90 % of fibres cross at the bulbospinal junction to reach the LMN in the anterior horn. The corticobulbar tract runs through the genu to the motor nuclei of III–XI, and the forehead is spared in a central facial palsy. A UMN lesion is spastic with brisk reflexes and Babinski; a LMN lesion is flaccid with wasting and fasciculations.
+@cards
+# Pathway
+- Voluntary movement is carried by the {{pyramidal}} tract.
+- The pyramidal tract is a chain of {{2}} neurons.
+- The upper motor neuron starts in the {{precentral}} gyrus (area 4).
+- The giant Betz cells lie in layer {{V}} of the motor cortex.
+- On the homunculus the hand and the {{tongue}} are the largest.
+- Corticospinal fibres pass in the {{posterior limb}} of the internal capsule.
+- In the midbrain the tract runs in the {{middle}} part of the cerebral peduncle.
+- About {{90 %}} of corticospinal fibres cross at the pyramidal decussation.
+- The lateral corticospinal tract serves the {{limbs}}.
+- The anterior corticospinal tract crosses {{at its own segment}}.
+- The lower motor neuron lies in the {{anterior horn}} of the cord.
+# Corticobulbar
+- Corticobulbar fibres pass in the {{genu}} of the internal capsule.
+- A central facial palsy spares the {{forehead}}.
+- A peripheral facial palsy is on the {{same}} side as the lesion.
+# Lesions
+- A left internal capsule lesion weakens the {{right}} side.
+- A left lateral CST lesion in the cord weakens the {{left}} side below the level.
+- A UMN lesion gives a {{spastic}} weakness.
+- Fasciculations and early wasting point to a {{LMN}} lesion.
+- An extensor plantar reflex is the {{Babinski}} sign.
+- Poliomyelitis is an example of a {{LMN}} lesion.

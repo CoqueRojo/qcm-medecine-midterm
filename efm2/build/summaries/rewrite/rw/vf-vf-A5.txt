@@ -1,0 +1,107 @@
+@where A2–A4 gave the mechanisms. This chapter puts them in the patient: what causes raised ICP, what it looks like, and how it kills (herniation). A6 then treats it.
+@story
+# Which part of the jar grows?
+The easiest way to sort the causes is to ask !!which content is growing!! (s34–35). A new **mass**: tumour, haematoma (epidural, subdural), abscess, a brain swollen after trauma or stroke. More **blood**: a bleed from an aneurysm or an arteriovenous malformation. More **CSF**: made in excess or poorly absorbed (after meningitis or a subarachnoid haemorrhage).
+# The story the patient tells
+The patient has an !!intense headache!!, !!projectile vomiting!!, blurred vision or photophobia, and becomes **drowsy** (s36). Ask about recent trauma, stroke, cancer or a metabolic disease.
+# What you find
+At the back of the eye the optic disc is swollen: [[papilloedema]]. The **6th cranial nerve** (abducens) is often stretched, so the eye cannot look outward. Later come altered mental status, seizures and focal deficits; in a baby, the fontanelle **bulges** (s37–38).
+# You cannot see a brain
+The lecture opens with a baby who falls half a metre and arrives unconscious, with a head that looks completely normal. The CT shows a large bleed (s2–4). A normal-looking head tells you nothing about what is underneath it.
+# The Cushing triad
+Late in the process comes the [[Cushing triad]]: **high blood pressure, bradycardia, irregular breathing**, probably from brainstem compression (s37). It is the mirror image of shock (low BP, fast heart), and it means herniation is near.
+# Herniation
+[[Herniation]] is brain tissue pushed through a rigid opening: under the falx, through the tentorium, into the foramen magnum (s27). [[Uncal herniation]] pushes the temporal lobe over the tentorium and presses on **CN III**: the pupil on that side dilates. [[Tonsillar herniation]] pushes the cerebellum into the foramen magnum and crushes the **medulla**: breathing stops.
+@chain Raised ICP, from early to late
+- **headache**, projectile vomiting
+- blurred vision, **papilloedema**, CN VI palsy
+- **drowsiness**, altered mental status
+- **Cushing triad**: BP ↑, HR ↓, irregular breathing
+- **herniation**: dilated pupil, apnoea
+@picture In the **Cushing triad** the squeezed brain "shouts" for blood by pushing the blood pressure up, and the heart answers by slowing down. Shock is the opposite picture: the pressure falls and the heart races.
+@cya
+- Give one cause of raised ICP for each content of the skull.
+- List the symptoms and the eye signs of raised ICP. What is the sign in an infant?
+- Give the Cushing triad and say how it differs from shock. What does a dilated pupil after head trauma suggest?
+@goal sort the causes of raised ICP by compartment, recognise its clinical picture, explain the Cushing triad and name the 6 herniations with their dangers.
+@sec Causes: which compartment grows
+key: Sort every cause by the content it enlarges: mass, blood or CSF.
+cue: Give the causes, sorted by compartment.
+tags: [["ex", "◎ asked 1×"]]
+| Grows | Causes (slides 34–35) |
+| **mass / brain** | TBI, diffuse axonal injury · **tumour** · **haematoma** (subdural, epidural) · abscess, encephalitis · ischaemic stroke · vasculitis |
+| **blood** | intracranial haemorrhage (ruptured aneurysm, AVM) · hypertensive encephalopathy |
+| **CSF** | ↑ production (hydrocephalus, choroid plexus papilloma) · ↓ absorption (communicating hydrocephalus, adhesions after meningitis, SAH) |
+| **unknown** | idiopathic intracranial hypertension |
+note: {cw CHECK WITH PROF} The Midterm Oct 2023 Q4 key keeps only brain abscess and encephalitis. Slide 34 also lists intracranial haemorrhage and subdural haematoma, so "bleeding" and "subdural haematoma" look correct too.
+@sec The clinical picture
+key: Headache, vomiting and eye signs early; drowsiness, seizures and the Cushing triad late.
+cue: The symptoms? | The eye signs? | The sign in infants? | What history do you ask for?
+tags: [["ex", "◎ asked 2×"]]
+| Part | Findings (slides 36–38) |
+| **history** | **intense headache** · **projectile vomiting** · blurred vision, photophobia · **drowsiness** · recent trauma, stroke, cancer, metabolic disease |
+| **eyes** | **papilloedema** (ophthalmoscopy) · **CN VI (abducens) palsy** · spontaneous periorbital bruising |
+| **brain** | **altered mental status** · **seizures** · focal, progressive deficits (mass effect, herniation) |
+| **infant** | **bulging fontanelle** |
+box clin CLINIC:
+  > A 9-month-old falls 50 cm, arrives unconscious, **head looks normal** → the CT shows a big bleed. "You cannot see, feel, or listen to a brain" (s2–4).
+@sec The Cushing triad
+key: The squeezed brainstem raises the blood pressure to keep perfusion up, and the heart slows in answer.
+cue: The 3 signs? | How is it different from shock? | What does it announce?
+tags: [["ex", "◎ asked 1×"]]
+| Sign | Cushing (high ICP, s37) | Shock |
+| **blood pressure** | !!↑ high!! | ↓ low |
+| **heart rate** | !!↓ bradycardia!! | ↑ fast |
+| **breathing** | **irregular** | fast |
+box mn MNEMONIC:
+  > **"HBR"**: **H**ypertension, **B**radycardia, **R**espiration irregular, the mirror of shock.
+note: {bs BEYOND THE SLIDES} The slide says only "possibly due to brainstem compression". The usual explanation: the BP rises to keep CPP up, and the baroreflex then slows the heart.
+@sec Herniation
+key: Unequal pressure pushes brain tissue through the rigid folds of the skull.
+cue: Name the 6 herniations. | Why a dilated pupil? | Why apnoea?
+tags: [["ex", "◎ asked 3×"]]
+fig: S3.1
+| # | Type (slide 27) | What moves, and the danger |
+| **1** | **subfalcine** (cingulate) | the cingulate gyrus under the falx |
+| **2** | **central** (transtentorial) | the diencephalon straight down |
+| **3** | **uncal** (transtentorial) | the uncus over the tentorium → presses **CN III** → !!dilated pupil!! on that side |
+| **4** | **tonsillar** (downward cerebellar) | the tonsils into the foramen magnum → crush the **medulla** → !!apnoea!! |
+| **5** | **upward** (cerebellar) | the cerebellum up through the tentorium |
+| **6** | **transcalvarial** | out through a skull defect |
+@memo
+- Raised ICP leads to **ischaemic damage, tissue death, herniation** (CPP falls). ✗NOT a rise in CPP.
+- Signs: **seizures, altered mental status, irregular respiration, papilloedema**. ✗NOT low blood pressure, ✗NOT lower-limb oedema.
+- Cushing triad = **↑ BP + bradycardia + irregular respiration**. ✗NOT "arrhythmia" (it is specifically bradycardia).
+- Eye nerve stretched: **CN VI** (eye cannot look out). Uncal herniation: **CN III** (dilated pupil).
+- ✗NOT septic shock as a cause of raised ICP.
+@trap
+- {bs BEYOND THE SLIDES} CN VI palsy is an early, "false localising" sign of raised ICP; CN III (a dilated pupil) means uncal herniation, which is late and urgent.
+- {cl CLINIC} A dilated pupil after head trauma = uncal herniation until proven otherwise.
+@in3 Sort the causes of raised ICP by what grows: a mass (tumour, haematoma, abscess, swollen brain), blood (aneurysm, AVM) or CSF (too much made or too little absorbed). It shows as intense headache, projectile vomiting, blurred vision, drowsiness, papilloedema, CN VI palsy, seizures and, in infants, a bulging fontanelle. Late signs are the Cushing triad (high BP, bradycardia, irregular breathing) and herniation: uncal → CN III → dilated pupil; tonsillar → medulla → apnoea.
+@cards
+# Causes
+- A tumour or haematoma raises ICP by adding a {{mass}}.
+- A ruptured aneurysm or AVM raises ICP by adding {{blood}}.
+- Adhesions after meningitis raise ICP by reducing CSF {{absorption}}.
+- A choroid plexus papilloma raises ICP by raising CSF {{production}}.
+- Raised ICP with no cause found is {{idiopathic}} intracranial hypertension.
+# Clinical picture
+- The headache of raised ICP is {{intense}}.
+- The vomiting of raised ICP is {{projectile}}.
+- A swollen optic disc on ophthalmoscopy is {{papilloedema}}.
+- The cranial nerve often stretched by raised ICP is CN {{VI}} (abducens).
+- In infants, raised ICP causes a {{bulging}} fontanelle.
+- Raised ICP can cause seizures and altered {{mental status}}.
+- "You cannot see, feel, or listen to a {{brain}}."
+# Cushing triad
+- The Cushing triad: high blood pressure, {{bradycardia}} and irregular respiration.
+- In the Cushing triad the heart rate is {{slow}}.
+- The Cushing triad is possibly due to {{brainstem}} compression.
+- Shock gives a low BP and a {{fast}} heart rate, the mirror of the Cushing triad.
+# Herniation
+- The cingulate gyrus slides under the falx in {{subfalcine}} herniation.
+- Uncal herniation compresses cranial nerve {{III}}.
+- Uncal herniation gives a {{dilated}} pupil on the same side.
+- Tonsillar herniation pushes the cerebellar tonsils into the {{foramen magnum}}.
+- Tonsillar herniation compresses the {{medulla}} and stops breathing.
+- Herniation out through a skull defect is {{transcalvarial}} herniation.

@@ -1,0 +1,145 @@
+@where The muscle part has **no study summary** from Pr Covasa: everything here comes from his slides and workshop. This first chapter builds the machine: three types of muscle, then the skeletal fibre, zoomed in level by level down to its unit of work, the **sarcomere**.
+@story
+# Three kinds of muscle
+Humans rely on muscle for many physiological processes and almost all interactions with the environment (s3). [[Skeletal]] muscle is attached to bones, has ==multiple, peripheral nuclei== (100 or more myoblasts fuse to form one fibre), is striated, voluntary (and involuntary in reflexes), and is ==built for speed== (s4, s7). [[Smooth]] muscle lines hollow organs and vessels: one central nucleus, ==not striated==, typically involuntary, controlled by the autonomic nervous system and hormones, and the ==slowest== muscle (s8). [[Cardiac]] muscle is in the heart only: one central nucleus, striated, involuntary with **pacemaker** activity, joined by **intercalated disks** (gap junctions), and of ==medium speed== (s9).
+# What muscle does
+Muscle moves bones and lets us speak, breathe and swallow; it keeps posture and stabilises joints, produces body heat, holds organs in place, constricts organs and vessels, and makes the heart beat (s5). Five properties make this possible: **contractility, conductivity, excitability, extensibility and elasticity**. Muscle shortens with force when filaments slide past each other; it ==does NOT produce force by lengthening or pushing== (s6).
+# Russian dolls
+A little less than ==half of body mass== is skeletal muscle, linked to bone by tendons (s11). The muscle (wrapped in **epimysium**) is made of **fascicles** (wrapped in **perimysium**), made of **muscle fibres** (each wrapped in **endomysium**). ==One muscle fibre = one muscle cell==, multinucleate (s17, s20). Inside the fibre are **myofibrils**, made of myofilaments: **thin** (actin) and **thick** (myosin) (s19). The number of fibres is ==fixed at birth==: hypertrophy makes fibres bigger, not more numerous (s20).
+# Inside the fibre
+New names for old things (s21): **sarcolemma** = plasma membrane, **sarcoplasm** = cytoplasm, **sarcoplasmic reticulum** (SR) = endoplasmic reticulum. A change in sarcolemma potential begins contraction. **T tubules** carry the action potential deep into the cell so the whole fibre contracts at once. The **SR** surrounds each myofibril; its **terminal cisternae** concentrate Ca²⁺ with pumps and release it to start contraction. ==One T tubule + two terminal cisternae = a triad== (s19).
+# The sarcomere and its bands
+Filaments do not run the whole muscle length: they sit in small compartments, the [[sarcomeres]], ==the basic functional unit== of the myofibril, from one **Z disc** to the next (s26). The bands are named from German and from polarised light (s22): **Z** (*zwischen*, between), **I** (isotropic: thin filaments only), **A** (anisotropic: the whole length of the thick filaments), **H** (*helles*, clear: thick only), **M** (*mittel*, middle). The overlap pattern of thick and thin filaments ==creates the striations==, and it changes as the muscle contracts, relaxes or is stretched (s26).
+# The parts list
+Filaments are **1–2 µm** long; thin filaments are **~8 nm** wide, thick ones **~16 nm**, with **2 thin for each thick** (s26). Proteins come in three classes (s12): **contractile** (actin, myosin), **regulatory** (tropomyosin, troponin, which regulate contraction by binding Ca²⁺) and **structural** (titin, an elastic protein across the half-sarcomere). Myosin is a ==molecular motor==: its **head** keeps all the motor functions, and sub-nanometre changes at its active site are geared up to a **5–10 nm** swing at the end of the lever arm (s14–15).
+@chain Largest to smallest
+- **muscle** (epimysium)
+- **fascicle** (perimysium)
+- **fibre** = one cell (endomysium)
+- **myofibril**
+- **sarcomere** → thin (actin) + thick (myosin) filaments
+@picture A rope made of ropes. Pull out one strand (fascicle), it is made of threads (fibres); each thread is made of finer fibrils, and each fibril is a chain of tiny boxes, the **sarcomeres**. Each box shortens a little, and together the whole rope pulls.
+@cya
+- Which muscle type has many peripheral nuclei? Which is the slowest?
+- Name the five properties of muscle. Can muscle push?
+- Put in order: myofibril, fascicle, fibre. Which sheath wraps each?
+- What is a triad, and what do the terminal cisternae do?
+- What lies between two Z lines? Which band is the length of the thick filaments?
+- Name a contractile, a regulatory and a structural protein.
+@goal compare the <b>3 muscle types</b>, list the <b>5 properties</b>, order <b>muscle → fascicle → fibre → myofibril → sarcomere</b>, describe the <b>T tubules, SR and triad</b>, and read the <b>bands</b> of a sarcomere.
+@sec Three muscle types (slides 4, 7–10, 16)
+key: Skeletal is fast and voluntary; cardiac is striated but involuntary; smooth is not striated and slowest.
+cue: Nuclei? | Striated? | Control? | Ca²⁺-binding protein? | Speed?
+tags: []
+| | Skeletal | Cardiac | Smooth |
+| nuclei | **many, peripheral** | one, central | one, central |
+| striated | yes | yes | **no** |
+| control | **voluntary** (+ reflexes) | involuntary, **pacemaker** | involuntary, ANS + hormones |
+| links | none | **intercalated disks** (gap junctions) | gap junctions (visceral) |
+| Ca²⁺ source (s16) | SR | SR + ECF | SR + ECF |
+| Ca²⁺-binding protein | troponin | troponin | **calmodulin** |
+| speed (myosin ATPase) | **fastest** | intermediate | **slowest** |
+- [fc Skeletal fibre] forms from **100 or more** myoblasts (mesodermal cells) that fuse (s4)
+- [fc Built for speed] structure **minimises diffusion distance** of neurotransmitter and Ca²⁺ (s7)
+@sec Functions and properties (slides 5–6)
+key: Five properties; muscle only pulls.
+cue: 5 properties? | Contractility? | Conductivity? | Can muscle push?
+tags: []
+| Property | Meaning |
+| **contractility** | shortens with force as filaments slide · ✗NOT force by lengthening/pushing |
+| **conductivity** | propagates APs along the sarcolemma, like an axon |
+| **excitability** | responds to a stimulus (neurotransmitter) by changing membrane potential and firing APs |
+| **extensibility** | can be stretched |
+| **elasticity** | recoils to resting length after lengthening or shortening |
+- [fc Functions] movement (bones, speech, breathing, swallowing) · posture, joints · body heat · holds organs · constricts organs and vessels · heartbeat
+@sec From muscle to filament (slides 11, 17–20)
+key: Muscle → fascicle → fibre → myofibril → sarcomere → filaments.
+cue: Levels in order? | Three sheaths? | Fibre = ? | Number of fibres after birth?
+tags: [["cq", "◎ CLASS QUIZ 2025-26"]]
+| Level | What it is | Sheath |
+| muscle | organ, joined to bone by tendons | **epimysium** |
+| **fascicle** | bundle of fibres | **perimysium** |
+| **fibre** | **one cell**, multinucleate | **endomysium** |
+| **myofibril** | lengthwise subdivision of the fibre, made of myofilaments | — |
+| sarcomere | functional unit, Z to Z | — |
+- [fc Body mass] skeletal muscle ≈ a little less than **half** of body mass (s11)
+- [fc Development] myoblasts fuse into multinucleate myotubes, then fibres · **100–1000** fibres per muscle · a 12″ fibre ≈ **100,000** sarcomeres end to end (s20)
+- [fc Hypertrophy] bigger fibres, **not more** fibres: the number is fixed at birth
+@sec Inside the fibre: T tubules, SR, triad (slides 18–21)
+key: The AP runs along the sarcolemma and down the T tubules; the SR stores and releases Ca²⁺.
+cue: Sarcolemma, sarcoplasm, SR = ? | T tubule job? | SR job? | Triad?
+tags: []
+| Term | = |
+| fibre | muscle cell (multinucleate) |
+| **sarcolemma** | plasma membrane |
+| **sarcoplasm** | cytoplasm |
+| **sarcoplasmic reticulum** | endoplasmic reticulum |
+- [fc T tubules] carry the AP **into** the cell so the whole fibre contracts **at once**; same properties as the sarcolemma
+- [fc SR] surrounds each myofibril · **terminal cisternae** concentrate Ca²⁺ (pumps) and release it into the sarcomeres
+- [fc Triad] **one T tubule + two terminal cisternae**
+@sec Bands of the sarcomere (slides 22–26, 28–29)
+key: A = thick filament length; I = thin only; H = thick only; Z at the ends, M in the middle.
+cue: Meaning of each letter? | What is between two Z lines? | What makes striations?
+tags: [["cq", "◎ CLASS QUIZ 2025-26"]]
+| Band | Named from | Contains |
+| **Z** disc | *zwischen* = between | ends of the sarcomere; anchors thin filaments |
+| **I** band | isotropic | thin filaments only (spans a Z line) |
+| **A** band | anisotropic | the whole length of the thick filaments |
+| **H** zone | *helles* = clear | thick only, no overlap |
+| **M** line | *mittel* = middle | centre; holds the thick filaments |
+- [fc Sarcomere] **Z line to Z line** = basic functional unit of the myofibril · ✗NOT sarcolemma, sarcoplasm
+- [fc Striations] made by the overlap pattern of thick and thin filaments; it varies with contraction, relaxation, stretch (s26)
+- [fc Sizes] filaments **1–2 µm** long · thin **~8 nm** · thick **~16 nm** · **2 thin per thick**
+@sec Muscle proteins and the myosin motor (slides 12–15, 27)
+key: Actin and myosin move, troponin and tropomyosin switch, titin holds; the myosin head is the motor.
+cue: 3 protein classes? | Titin vs nebulin? | DHP receptor vs ryanodine receptor? | 3 motor proteins? | Myosin head?
+tags: []
+| Protein (slide 27) | Role |
+| **CapZ** | forms the Z disc, binds the (+) end of actin |
+| **titin** | large **elastic** protein, thick filament → Z disc |
+| **nebulin** | large **non-elastic** protein along the thin filament |
+| thick filament | bundle of **~250** myosin II molecules |
+| thin filament | actin polymer |
+| sarcolemma | voltage-gated **Na⁺** channels (AP) · **DHP receptor** = voltage-gated Ca²⁺ channel (T tubule) · Na⁺/K⁺ ATPase |
+| SR | **ryanodine receptors** = Ca²⁺ channels gated by DHP receptors · Ca²⁺ ATPase removes Ca²⁺ |
+- [fc 3 classes] **contractile**: actin, myosin · **regulatory**: tropomyosin, troponin (bind Ca²⁺) · **structural**: titin (structure, signalling, mechanics) (s12)
+- [fc Motor proteins] **myosin–actin** (all 3 muscles) · **kinesins** walk organelles along microtubules · **dyneins** bend cilia and flagella (s13)
+- [fc Myosin] **hexamer**: **2 heavy** + **4 light** chains, coiled-coil tail · the **head** keeps all motor functions; opening and closing of the nucleotide site rotates the neck (lever arm) about the converter → **5–10 nm** stroke (s14–15)
+@memo
+- Skeletal: **many peripheral nuclei**, fastest. Smooth: no striations, **slowest**, calmodulin. Cardiac: intercalated disks, pacemaker.
+- Muscle only pulls. ✗NOT force by pushing.
+- **Fascicle → fibre → myofibril**. ✗NOT fibre → fascicle.
+- Between two Z lines = **sarcomere**. ✗NOT sarcolemma.
+- Triad = **1 T tubule + 2 terminal cisternae**.
+- A band = thick filaments; I = thin only; H = thick only.
+@trap
+- {tp TRAP} A **fibre** is one whole cell; the **myofibril** is inside it, not the other way round.
+- {tp TRAP} Smooth muscle uses **calmodulin**, not troponin, to sense Ca²⁺.
+- {tp TRAP} Hypertrophy adds size, not fibres: the fibre number is fixed at birth.
+@in3 Skeletal muscle is multinucleate, striated, voluntary and fast; cardiac is striated, involuntary and joined by intercalated disks; smooth is not striated and slowest. A muscle is made of fascicles, fascicles of fibres (one cell each), fibres of myofibrils, and myofibrils of sarcomeres; T tubules carry the AP inside and the SR (triad = T tubule + 2 cisternae) releases Ca²⁺. A sarcomere runs Z to Z: the A band is the thick filaments, I is thin only, H is thick only, and the myosin head is the motor.
+@cards
+# Types
+- Skeletal muscle nuclei are multiple and {{peripheral}}.
+- The slowest muscle type is {{smooth}} muscle.
+- Cardiac cells are linked by {{intercalated disks}}.
+- In smooth muscle the Ca²⁺-binding protein is {{calmodulin}}.
+- One skeletal fibre forms from {{100}} or more myoblasts.
+# Structure
+- Muscle components from largest to smallest: fascicle, {{fibre}}, myofibril.
+- Each fascicle is wrapped in {{perimysium}}.
+- One muscle fibre is one muscle {{cell}}.
+- Hypertrophy increases fibre size but not fibre {{number}}.
+- Muscle does not produce force by {{pushing}}.
+# Inside the fibre
+- The plasma membrane of a muscle fibre is the {{sarcolemma}}.
+- {{T tubules}} carry the action potential into the fibre.
+- A triad = one T tubule + two {{terminal cisternae}}.
+- Terminal cisternae store and release {{Ca²⁺}}.
+# Sarcomere
+- The space between two Z lines is the {{sarcomere}}.
+- The A band is the length of the {{thick}} filaments.
+- The H zone contains {{thick}} filaments only.
+- There are {{2}} thin filaments for each thick filament.
+- Titin is a large {{elastic}} protein.
+- Ryanodine receptors are Ca²⁺ channels gated by {{DHP}} receptors.
+- Myosin is a hexamer of 2 heavy and {{4}} light chains.

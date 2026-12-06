@@ -1,0 +1,143 @@
+@where F1 gave the bones of the joint (mandibular fossa + condyle) and F2a the face muscles on VII. Here the **4 chewing muscles** move the jaw, and unlike the face muscles they are all moved by the !!mandibular nerve, V3!!. Learn the **2 cavities of the TMJ**, **which muscle does which movement**, and why a dislocated jaw stays open.
+@story
+# A joint with a disc
+The [[TMJ]] joins the **mandibular fossa** and the **articular tubercle** (eminence) of the temporal bone to the **condyle** of the mandible. The bones never touch: an **articular disc** lies between them. The joint surfaces are covered with **fibrocartilage**, not the usual hyaline cartilage.
+# Two cavities, two jobs
+The disc splits the joint into 2 synovial cavities. The **upper** cavity, between the fossa and the disc, glides: !!protrusion and retraction!! (jaw forward and back). The **lower** cavity, between the disc and the condyle, hinges: !!elevation and depression!! (closing and opening the mouth).
+# Three ligaments
+The **lateral ligament**, a thickening of the capsule, stops the condyle from slipping **backwards**. The **sphenomandibular** ligament runs from the spine of the sphenoid. The **stylomandibular** ligament, a thickening of the parotid fascia, helps carry the weight of the jaw.
+# Closing is strong, opening is easy
+**Elevation** (biting) is very strong: three muscles do it, the temporalis, the masseter and the medial pterygoid. **Depression** (opening) is mostly done by **gravity**; the digastric, geniohyoid and mylohyoid help only against resistance.
+# Forward and sideways
+The [[lateral pterygoid]] pulls the condyle and the disc forward: !!protrusion!!. The medial pterygoid helps. When the pterygoids of one side act alone, the chin swings to the **opposite** side; left and right in turn give the **grinding** movement of chewing.
+# When the jaw locks open
+A blow, a big yawn or a large bite can make the condyle **slip forward** out of the fossa, in front of the eminence: a [[TMJ dislocation]]. The patient **cannot close** the mouth. The facial and auriculotemporal nerves run close by and can be hurt.
+@chain Chewing a bite
+- **open**: gravity + hyoid muscles
+- **push forward**: lateral pterygoids
+- **close**: temporalis, masseter, medial pterygoid
+- **grind**: pterygoids of each side in turn
+- buccinator (VII) keeps food on the teeth
+@picture The disc is a **sledge** between the condyle and the skull. To open wide, the jaw first **hinges** under the sledge (lower cavity), then the sledge **slides forward** onto the eminence (upper cavity). If the condyle slides too far, it gets stuck in front of the eminence: that is a dislocation.
+@cya
+- Which TMJ cavity allows protrusion? Which one allows opening and closing?
+- Which ligament prevents a posterior dislocation?
+- Which muscle protrudes the mandible, and which nerve supplies all 4 chewing muscles?
+@goal describe the TMJ, its ligaments and relations, the 4 muscles of mastication with their nerve, the muscles of each jaw movement, and TMJ dislocation.
+@sec The joint
+key: Two bones that never touch: a disc of fibrocartilage separates the temporal bone from the condyle.
+cue: The 3 articular parts? | Which cartilage covers them? | How many cavities?
+tags: [["ex", "◎ asked 1×"]]
+| Part | Bone |
+| **mandibular fossa** | temporal |
+| **articular tubercle** (eminence) | temporal, in front of the fossa |
+| **condyle** (head) | mandible |
+- [fc Disc] the bones !!never touch!!: the **articular disc** splits the joint into **2 synovial cavities**, each with its own synovial membrane
+- [fc Cartilage] **fibrocartilage**, not hyaline (slide 33)
+cards: 2 | synovial cavities ; 3 | ligaments
+@sec Two cavities, four movements
+key: The upper cavity glides (forward, back); the lower cavity hinges (open, close).
+cue: Which cavity opens the mouth? | Which cavity protrudes the jaw? | What depresses the mandible?
+tags: [["td", "BANK Q9"]]
+| Cavity | Movement | Who does it |
+| **upper** (fossa–disc) | !!protrusion and retraction!! (forward, backward) | lateral pterygoid (+ medial pterygoid) · posterior temporalis retracts |
+| **lower** (disc–condyle) | !!elevation and depression!! (close, open) | elevation: very strong (temporalis, masseter, medial pterygoid) · depression: **gravity** + digastric, geniohyoid, mylohyoid against resistance |
+| both, one side | side to side, grinding | pterygoids of one side → jaw to the **opposite** side |
+box mn MNEMONIC:
+  > "**U**pper = **U**nder way" (sliding forward and back). "**L**ower = **L**id" (opening and closing, like a hinge).
+@sec Ligaments
+key: The lateral ligament stops a backward slip; the stylomandibular ligament carries the jaw.
+cue: Which is a thickened capsule? | Which comes from the sphenoid? | Which comes from the parotid fascia?
+tags: [["td", "BANK Q10"]]
+| Ligament | From → to | Role (slide 34) |
+| **lateral** | articular tubercle → **neck** of the mandible (thick capsule) | __prevents posterior dislocation__ |
+| **sphenomandibular** | **spine of the sphenoid** → mandible | stabilises |
+| **stylomandibular** | thickening of the **parotid fascia** | with the face muscles, **supports the weight** of the jaw |
+@sec Relations and nerves
+key: Parotid outside, maxillary vessels and auriculotemporal nerve inside, temporal lobe above.
+cue: What lies medial to the TMJ? | What lies above it? | Which nerves supply it?
+tags: []
+| Side | Relation (slide 43) |
+| anterior | mandibular notch, **masseteric** nerve and artery |
+| posterior | **tympanic plate** of the external acoustic meatus |
+| lateral | **parotid gland**, fascia, skin |
+| medial | **maxillary artery and vein**, **auriculotemporal nerve** |
+| superior | **middle cranial fossa**, temporal lobe |
+| nerves | !!auriculotemporal + masseteric!! branches of **V3** (slide 44) |
+@sec The 4 muscles of mastication
+key: Four muscles, all on V3: three close the mouth, one pushes the jaw forward.
+cue: Origin of the masseter? | Insertion of the temporalis? | The 2 heads and insertion of the lateral pterygoid?
+tags: [["ex", "◎ asked 2×"], ["td", "BANK Q8"]]
+| Muscle | Origin | Insertion | Action (slides 36, 41) |
+| **temporalis** | temporal fossa + deep temporal fascia | **coronoid process** + ramus | elevates · posterior fibres **retract** |
+| **masseter** | **zygomatic arch** | masseteric tuberosity, ramus + coronoid | elevates (+ protrudes; deep fibres retract) |
+| **lateral pterygoid** | upper head: infratemporal surface of the greater wing of the sphenoid · lower head: lateral pterygoid plate | **pterygoid fovea** (neck), capsule, **disc** | both sides: __protrude__ · one side: jaw to the opposite side |
+| **medial pterygoid** | deep head: medial surface of the lateral pterygoid plate + palatine · superficial head: maxillary tuberosity | **medial surface** of the ramus, angle | elevates, protrudes · one side: grinding |
+- [fc Nerve] all 4 = branches of the !!mandibular division (V3)!! of the trigeminal
+box trap TRAP:
+  > The **buccinator** helps chewing but is a face muscle on **VII**. The 4 chewing muscles are on **V3**.
+@sec Which muscle for which movement
+key: Learn it as a table of movements; that is how the exam asks.
+cue: The 3 elevators? | The protruders? | Who retracts? | Who opens the mouth?
+tags: []
+| Movement | Muscles |
+| **elevation** (close) | temporalis · masseter · medial pterygoid |
+| **depression** (open) | **gravity** · digastric, geniohyoid, mylohyoid (against resistance) |
+| **protrusion** | __lateral pterygoids__ (both) · medial pterygoids · masseter (superficial) |
+| **retraction** | posterior fibres of the **temporalis** · deep masseter |
+| **side to side** | lateral + medial pterygoid of **one** side → chin to the opposite side |
+@sec Where each muscle grips the mandible
+key: Coronoid = temporalis; outer ramus = masseter; inner ramus = medial pterygoid; neck = lateral pterygoid.
+cue: Which muscle attaches to the medial surface of the ramus? | To the coronoid? | To the neck?
+tags: [["ex", "◎ asked 1×"]]
+| Part of the mandible | Muscle attached |
+| coronoid process | **temporalis** |
+| lateral surface of the ramus and angle | **masseter** |
+| medial surface of the ramus and angle | __medial pterygoid__ |
+| pterygoid fovea (neck) + disc | **lateral pterygoid** |
+| alveolar process | (no muscle) holds the **teeth** |
+@sec TMJ dislocation
+key: The condyle slips forward in front of the eminence, so the mouth stays stuck open.
+cue: In which direction? | The 3 causes? | Which nerves are at risk?
+tags: []
+flow: blow, yawn or big bite > condyle slips out of the fossa > pulled !!forward!! > !mouth stuck open
+- [cs Cause] blow to the side of the face · **yawning** · taking a large bite
+- [sg What happens] the head of the mandible slips out of the fossa and is pulled **anteriorly** → patient __unable to close__ the mouth
+- [sg Risk] the **facial** and **auriculotemporal** nerves run close to the joint (high-energy injury)
+@memo
+- TMJ = **mandibular fossa (temporal) + condyle**, with a disc · surfaces = **fibrocartilage**.
+- Upper cavity = protrusion / retraction · lower = elevation / depression.
+- Protrusion = **lateral pterygoid**. ✗NOT temporalis (it elevates and retracts), ✗NOT masseter alone.
+- All 4 chewing muscles = **V3**. ✗NOT VII.
+- Lateral ligament stops a **posterior** slip; dislocation is **anterior**.
+@trap
+- {tp TRAP} The lateral pterygoid inserts on the **front of the neck** (pterygoid fovea), on the inner side of the jaw; the "lateral surface" of the mandible belongs to the **masseter**.
+- {cl CLINIC} A dislocated jaw stays **open**: the condyle is locked in front of the eminence.
+- {cw CHECK WITH PROF} Class quiz s50 (protrusion) lists no lateral pterygoid, so the medial pterygoid is the only correct option there. Slide 36 writes "pterygoid fossa", slide 41 "pterygoid fovea".
+@in3 The TMJ joins the mandibular fossa and articular tubercle of the temporal bone to the condyle, with a disc between fibrocartilage surfaces: the upper cavity glides (protrusion, retraction), the lower cavity hinges (elevation, depression). The lateral ligament stops a backward slip; the temporalis, masseter and medial pterygoid close the mouth, the lateral pterygoid protrudes it, and gravity opens it; all four chewing muscles are on V3. In a dislocation the condyle slips forward and the mouth stays open.
+@cards
+# The joint
+- The TMJ joins the mandibular fossa of the temporal bone and the {{condyle}} of the mandible.
+- The articular surfaces of the TMJ are covered with {{fibrocartilage}}.
+- The articular disc divides the TMJ into {{2}} synovial cavities.
+- Protrusion and retraction happen in the {{upper}} cavity.
+- Elevation and depression happen in the {{lower}} cavity.
+- The ligament that prevents posterior dislocation is the {{lateral}} ligament.
+- The sphenomandibular ligament arises from the spine of the {{sphenoid}}.
+- The stylomandibular ligament is a thickening of the {{parotid}} fascia.
+- Medial to the TMJ run the maxillary vessels and the {{auriculotemporal}} nerve.
+- The TMJ is supplied by the auriculotemporal and {{masseteric}} nerves (V3).
+# Muscles
+- All 4 muscles of mastication are supplied by {{V3}} (mandibular nerve).
+- The masseter arises from the {{zygomatic arch}}.
+- The temporalis inserts on the {{coronoid}} process.
+- The lateral pterygoid inserts on the pterygoid fovea and the articular {{disc}}.
+- The main protruder of the mandible is the {{lateral pterygoid}}.
+- The medial pterygoid inserts on the {{medial}} surface of the ramus.
+- Posterior fibres of the {{temporalis}} retract the mandible.
+# Movements and clinic
+- The 3 elevators: temporalis, masseter and {{medial pterygoid}}.
+- Opening the mouth is mostly due to {{gravity}}.
+- Pterygoids of one side move the chin to the {{opposite}} side.
+- In TMJ dislocation the condyle slips {{anteriorly}}.
+- In TMJ dislocation the patient cannot {{close}} the mouth.

@@ -1,0 +1,114 @@
+@where R1 listed the kidney's jobs. Now we zoom into the **machine** that does them, the [[nephron]], and follow one minute of plasma from the afferent arteriole to the urine. Two numbers from this lecture come back in every paper: **120 mL/min filtered, 1 mL/min of urine**.
+@story
+# The unit
+The nephron is ==the structural and functional unit of the kidney== (s2). Each kidney has **over 1 million** nephrons, and we lose about **1 % per year from age 30**. A nephron is a [[glomerulus]] (the renal corpuscle) plus a renal **tubule** (s4).
+# Six stations along the tubule
+Follow the filtrate (s5–6). **(1) Glomerulus**: filters small solutes from the blood. **(2) Proximal convoluted tubule**: reabsorbs ions, water and nutrients, removes toxins and adjusts pH. **(3) Descending limb** of the loop of Henle: aquaporins let water leave into the interstitial fluid. **(4) Ascending limb**: reabsorbs Na⁺ and Cl⁻ (not water). **(5) Distal tubule**: selectively secretes and absorbs ions for blood pH and electrolytes. **(6) Collecting duct**: reabsorbs solutes and water from the filtrate.
+# The glomerulus: a high-pressure filter
+The filtrate collects in the capsular space of [[Bowman's capsule]] and flows into the proximal tubule (s6). The glomerulus has a **vascular pole** (arterioles) and a **urinary pole** (exit to the tubule). The key detail: ==the afferent arteriole is larger than the efferent==. Blood enters easily and leaves through a narrow exit, so the pressure in the glomerular capillaries stays high and pushes fluid out.
+# Three layers and a smooth-muscle cell
+The glomerular capillaries are **fenestrated**, so large amounts of solute-rich fluid pass, but ==there should not be large amounts of protein in the urine== (s9). The inner layer of the capsule is made of [[podocytes]]; they end in **foot processes** wrapped around the basement membrane, and the clefts between them are the **filtration slits** (slit pores), where the filtrate enters the capsular space. Between the capillaries sit [[mesangial cells]], smooth-muscle-like: they **contract** to regulate glomerular blood flow and **engulf** macromolecules trapped during filtration (s10).
+# Four processes
+The nephron does four things (s12): **glomerular filtration** (makes a plasma-like filtrate), **tubular reabsorption** (returns useful solutes to the blood), **tubular secretion** (adds more wastes from the blood to the filtrate) and **water conservation** (returns water to the blood, concentrating the wastes).
+# The arithmetic
+The kidneys filter ==2 mL every second==: 120 mL/min, 7 200 mL/h, 172 800 mL/day (≈ 170 L) (s13). Of the plasma entering the afferent arteriole, **20 %** is filtered and **80 %** leaves by the efferent arteriole (s14). Tubules reabsorb **119 mL/min**, so urine = 120 − 119 = ==1 mL/min (1 440 mL/day ≈ 1.5 L)== (s15): more than 99 % of the plasma goes back to the circulation, under 1 % is excreted.
+# ADH turns the tap
+[[ADH]] (vasopressin), from the posterior pituitary, binds its receptor on the collecting-duct cell → second messenger **cAMP** → vesicles insert **aquaporin-2** into the apical membrane → water is reabsorbed by osmosis into the medullary interstitium and the vasa recta (s18–19). So ADH lowers the urine volume by ==raising water reabsorption==, not by touching filtration. Normal ADH: 119 mL/min reabsorbed, urine 1 mL/min (1.5 L/day). Maximal ADH (dehydration in the desert): **119.75 mL/min**, urine **0.25 mL/min (375 mL/day)**. No ADH (central [[diabetes insipidus]]): only **105 mL/min**, urine **15 mL/min (22.5 L/day)** (s20–21).
+@chain One minute in the kidney
+- plasma enters the afferent arteriole (100 %)
+- **20 %** filtered → **120 mL/min** of filtrate
+- tubules reabsorb **119 mL/min** (ADH sets the last part)
+- **1 mL/min** of urine (≈ 1.5 L/day)
+@picture A **coffee filter** pours 170 L a day into a recovery tank, and a pump (the tubule) sends 99 % back to the pot. ADH is the **tap on the drain**: wide open (no ADH) you lose 22 L a day; nearly closed (maximal ADH) a cupful.
+@cya
+- What are the 2 parts of a nephron? How many nephrons per kidney, and how fast are they lost?
+- Give the job of each of the 6 stations of the tubule.
+- Why is the afferent arteriole wider than the efferent?
+- Name the 3 layers a filtered molecule crosses and the 2 roles of mesangial cells.
+- Convert 2 mL/s into mL/min, mL/h and L/day.
+- Urine output with no, normal and maximal ADH?
+@goal define the <b>nephron</b> and its 6 stations, explain the <b>glomerular filter</b> (fenestrae, podocytes, mesangial cells, afferent &gt; efferent), and do the <b>GFR → urine arithmetic</b> with and without ADH.
+@sec The nephron (slides 2–6)
+key: Glomerulus + tubule; over 1 million per kidney; 1 % lost per year after 30.
+cue: Definition? | How many? | The 6 stations and their job?
+tags: []
+- [fc Definition] **structural and functional unit** of the kidney = **glomerulus + renal tubule** (s2, s4)
+- [fc Number] **> 1 million** per kidney · physiological loss **≈ 1 %/year from age 30** (s2)
+| Station (slide 5) | Job |
+| **1 glomerulus** | filters small solutes from the blood |
+| **2 proximal convoluted tubule** | reabsorbs ions, water, nutrients; removes toxins; adjusts filtrate pH |
+| **3 descending limb** of Henle | **aquaporins**: water leaves into the interstitial fluid |
+| **4 ascending limb** of Henle | reabsorbs **Na⁺ and Cl⁻** into the interstitial fluid |
+| **5 distal tubule** | selectively secretes and absorbs ions (blood pH, electrolytes) |
+| **6 collecting duct** | reabsorbs solutes and water from the filtrate |
+- {bs BEYOND THE SLIDES} **cortical** nephrons ≈ 85 % (short loops) · **juxtamedullary** ≈ 15 % (long loops, vasa recta, concentrate the urine)
+@sec The glomerular filter (slides 6–11)
+key: Fenestrated capillaries, a basement membrane, podocyte slits; afferent wider than efferent keeps the pressure high.
+cue: The 2 poles? | Afferent vs efferent? | The 3 layers? | What do mesangial cells do?
+tags: []
+- [fc Poles] **vascular pole** (afferent and efferent arterioles) · **urinary pole** (filtrate → proximal tubule) (s6)
+- [fc Arterioles] **afferent larger than efferent** → high glomerular pressure (s6)
+| Layer, blood → capsule (slides 9, 11) | Detail |
+| **endothelium** | **fenestrated**: lets large amounts of solute-rich fluid pass |
+| **basement membrane** | between endothelium and podocytes |
+| **podocytes** (epithelium) | **foot processes** (pedicels); clefts = **filtration slits** (slit pores) |
+- [fc Mesangial cells] smooth-muscle-like: **contract** to regulate glomerular blood flow · **engulf** macromolecules trapped during filtration (s9–10)
+box rem REMEMBER:
+  > There should **not** be large amounts of protein in the urine (s9): albuminuria means a damaged filter (see R1).
+@sec From filtrate to urine (slides 12–15)
+key: 120 mL/min filtered, 119 reabsorbed, 1 mL/min excreted.
+cue: The 4 processes? | 2 mL/s in L/day? | Filtered fraction? | Urine per day?
+tags: [["ex", "◎ EXAM-TESTED · asked 5× (GFR and urine volume)"]]
+| GFR (slide 13) | Per |
+| **2 mL** | second |
+| **120 mL** | minute |
+| **7 200 mL** | hour |
+| **172 800 mL (≈ 170 L)** | day |
+- [fc 4 processes] glomerular filtration · tubular reabsorption · tubular secretion · water conservation (s12)
+- [fc Fractions] plasma in the afferent arteriole = 100 % → **20 %** filtered, **80 %** leaves by the efferent arteriole → **> 19 %** reabsorbed → **< 1 %** excreted; **> 99 %** of plasma returns to the circulation (s14)
+flow: 120 mL/min filtered > 119 mL/min reabsorbed > !1 mL/min urine (≈ 1.5 L/day)
+@sec ADH and urine volume (slides 16–21)
+key: ADH inserts aquaporin-2 in the collecting duct: more water reabsorbed, less urine.
+cue: How does ADH act on the cell? | Urine with no, normal, maximal ADH?
+tags: [["ex", "◎ EXAM-TESTED · asked 5× (ADH effect)"]]
+flow: ADH binds its receptor > cAMP (second messenger) > aquaporin-2 inserted in the apical membrane > !water reabsorbed by osmosis
+| ADH (slides 20–21) | Reabsorbed | Urine | Per day |
+| **absent** (central diabetes insipidus) | 105 mL/min | **15 mL/min** | **22.5 L** |
+| **normal** | 119 mL/min | **1 mL/min** | **1.5 L** |
+| **maximal** (dehydration) | 119.75 mL/min | **0.25 mL/min** | **375 mL** |
+- [fc Dehydration] water lost by urine, sweating, breathing out, faeces (**diarrhoea ++**), bleeding, vomiting, rhinorrhoea, tears (s16)
+- [fc Diabetes insipidus] **central**: no vasopressin production or secretion · **nephrogenic**: kidney resistant to vasopressin · (primary polydipsia: excessive drinking) (s23)
+box trap TRAP:
+  > ADH lowers urine volume by **increasing water reabsorption**. It does **not** inhibit glomerular filtration.
+@memo
+- GFR **2 mL/s = 120 mL/min ≈ 170 L/day**; urine **1 mL/min ≈ 1.5 L/day** → **> 99 %** reabsorbed.
+- **20 %** of plasma filtered, **80 %** leaves by the efferent arteriole.
+- Afferent arteriole **larger** than efferent. ✗NOT afferent smaller.
+- Filter: fenestrated endothelium · basement membrane · podocyte slits. Mesangial cells contract + engulf.
+- ADH → **aquaporin-2** → more water reabsorbed. ✗NOT "ADH inhibits filtration".
+- No ADH: urine **15 mL/min (22.5 L/day)**; maximal ADH: **0.25 mL/min (375 mL/day)**.
+@trap
+- {tp TRAP} Units: 120 mL/min = 2 mL/s = 7.2 L/h = 172.8 L/day. Check the unit in each option before ticking.
+- {tp TRAP} "> 19 %" (reabsorbed) and "> 99 %" (returned) are both right: 19 % of the plasma is 99 % of the filtrate.
+@in3 The nephron (glomerulus + tubule, over a million per kidney) filters plasma through fenestrated capillaries, a basement membrane and podocyte slits; the afferent arteriole is wider than the efferent, keeping the glomerular pressure high, and mesangial cells regulate flow and clear trapped molecules. The kidneys filter 120 mL/min (2 mL/s, ≈ 170 L/day), reabsorb 119 and excrete 1 mL/min (≈ 1.5 L/day). ADH inserts aquaporin-2 in the collecting duct and sets the urine between 0.25 mL/min (maximal ADH) and 15 mL/min (no ADH, diabetes insipidus).
+@cards
+# Nephron
+- Each kidney has over {{1 million}} nephrons.
+- After age 30, about {{1}} % of nephrons are lost per year.
+- A nephron is a glomerulus plus a renal {{tubule}}.
+- The descending limb of Henle lets {{water}} leave through aquaporins.
+- The ascending limb of Henle reabsorbs Na⁺ and {{Cl⁻}}.
+# Glomerulus
+- The {{afferent}} arteriole is larger than the efferent arteriole.
+- Glomerular capillaries are {{fenestrated}}.
+- The clefts between podocyte foot processes are the filtration {{slits}}.
+- Mesangial cells contract to regulate flow and {{engulf}} trapped macromolecules.
+# Numbers
+- GFR is {{2}} mL per second.
+- GFR is {{120}} mL per minute.
+- GFR is about {{170}} L per day.
+- About {{20}} % of the plasma entering the glomerulus is filtered.
+- Normal urine output is about {{1}} mL/min.
+- With no ADH, urine output rises to {{15}} mL/min.
+- With maximal ADH, urine output falls to {{0.25}} mL/min.
+- ADH inserts {{aquaporin-2}} water channels in the collecting duct.

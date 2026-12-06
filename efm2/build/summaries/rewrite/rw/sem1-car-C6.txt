@@ -1,0 +1,165 @@
+@figs F0
+@where The two revision lectures re-use C2–C4 (heart failure, oedema, angina) and add three ideas: the **physics of blood flow** (Q = ΔP / R), the **endothelium** and its NO brake, and the **valves**: which murmur is heard in systole and which in diastole. Murmur timing was asked in 2 exams (all four propositions true).
+@story
+# Three parts
+The cardiovascular system = the **heart** (pump), the **vessels** (pipes) and the **blood** (fluid), influenced by the lungs, hormones, nerves and kidneys. Cardiovascular disease is the **leading cause of death** worldwide: ==17.7 million== deaths a year, more than 70 % due to modifiable risk factors (s29–30).
+# Q = ΔP / R
+Pressure (mmHg) is the force, flow (ml/min) the volume moved, resistance the friction. !!Q = ΔP / R!!: if resistance rises and pressure stays the same, flow falls (s3). Poiseuille: R = 8ηL / πr⁴, so the radius counts most.
+# What sets resistance
+Three factors: blood **viscosity** (red cells), vessel **length**, and above all the vessel **diameter**: vasodilation lowers resistance, vasoconstriction raises it. Diameter is the minute-to-minute control (s3, lecture 7).
+# The endothelium brakes
+Acetylcholine on a healthy endothelium → Ca²⁺ ↑ → NO synthase → !!NO (EDRF)!! → the smooth muscle **relaxes**. Without endothelium, acetylcholine acts on the muscle itself and **contracts** the vessel. Endothelial dysfunction starts atherosclerosis; nitroglycerin and isosorbide give NO from outside (s19–21, s28).
+# Valves are doors
+Mitral and tricuspid separate atria from ventricles; aortic and pulmonary separate ventricles from arteries. **S1** = mitral + tricuspid close (systole begins); **S2** = aortic + pulmonary close (diastole begins). Smooth flow is silent; !!turbulence = murmur!! (lecture 7).
+# Leaky or narrow
+A **regurgitant** (incompetent, leaky) valve does not close; a **stenotic** valve does not open fully. The murmur sounds when the bad door should be shut (leak) or open (narrow): !!aortic stenosis and mitral regurgitation are systolic; aortic regurgitation and mitral stenosis are diastolic!! (lecture 7).
+@chain A murmur, step by step
+- valve **narrow** (stenosis) or **leaky** (regurgitation)
+- blood forced through a small opening
+- flow becomes **turbulent**
+- turbulence = **murmur**
+- is the valve meant to be open or closed now? → **systolic** or **diastolic**
+@picture Valves are doors in a corridor. A door that will not shut whistles when it should be closed; a door that will not open whistles when it should be open. Know when each door opens (systole or diastole) and you know when it whistles.
+@cya
+- Give Q = ΔP / R in words. What happens to flow if resistance rises?
+- Poiseuille: what happens to R if the radius is halved?
+- 3 factors of resistance. Which controls flow minute to minute?
+- ACh with vs without endothelium? What is EDRF? Name 2 NO donors.
+- When does the left coronary artery fill, in systole or diastole?
+- S1 and S2: which valves close?
+- Stenosis vs regurgitation: definitions?
+- AS, MR, AR, MS: systolic or diastolic murmur?
+@prof
+- RT23 Q10: smooth flow is **silent**; most murmurs come from **valve** problems; ✗ the two definitions are swapped ("incompetent = does not open", "stenotic = does not close" are false).
+- MT25 Q5 · RT23 Q11: **mitral regurgitation** systolic · **mitral stenosis** diastolic · **aortic stenosis** systolic · **aortic regurgitation** diastolic: **all four true**.
+- In class: "Flow is what matters (physiology); resistance is the disease (pathology); pressure rises to compensate (regulation)."
+@goal use <b>Q = ΔP / R</b> and <b>Poiseuille</b>, explain the endothelial <b>NO brake</b>, and place each <b>valve murmur</b> in <b>systole or diastole</b>.
+@sec The system and its burden (slides 2, 29–30)
+key: Pump + pipes + fluid. Cardiovascular disease is the leading cause of death worldwide; most of it is due to modifiable risk factors.
+cue: 3 components? | 4 systems that influence it? | Deaths per year? | % due to modifiable risk factors?
+tags: []
+- [fc Components] **heart** (pump) · **blood vessels** (pipes) · **blood** (fluid) · influenced by the respiratory, endocrine and nervous systems and the kidneys
+- [fc Burden] cardiovascular disease = the **leading cause of death** worldwide: ==17.7 million== deaths a year · in **high-income** countries, cancer causes twice as many deaths as CVD
+- [cs Prevention] ==> 70 %== of cardiovascular disease is caused by **modifiable risk factors** (metabolic, behavioural)
+@sec Pressure, flow and resistance (slide 3, lecture 7)
+key: Q = ΔP / R. If resistance rises at the same pressure, flow falls. Poiseuille: R = 8ηL / πr⁴: halve the radius, resistance × 16.
+cue: Define pressure, flow, resistance (units). | Q = ? | Poiseuille? | Radius ÷ 2 → R × ?
+tags: []
+| Quantity | Meaning | Unit |
+| **pressure** (P) | force exerted · ΔP = the driving pressure gradient | mmHg |
+| **flow** (Q) | volume of blood moved per time | ml/min |
+| **resistance** (R) | difficulty for blood to flow between 2 points = **friction** | R = ΔP / Q |
+- [fc Basic equation] !!Q = ΔP / R!! · if you **increase resistance**, you **decrease flow** when pressure stays the same
+- [ts Poiseuille] R = 8ηL / πr⁴ (η = viscosity, L = length, r = radius) · radius ÷ 2 → R × 2⁴ = ==× 16==
+box clin IN CLASS:
+  > **Flow** is what matters (physiology); **resistance** is the disease (pathology); **pressure** rises to compensate (regulation).
+@sec What sets resistance (slide 3, lecture 7)
+key: Viscosity, length and, above all, diameter. Diameter is the minute-to-minute control; small arterioles have a high resistance.
+cue: 3 factors? | Which one is controlled minute to minute? | Why do arterioles have a high resistance?
+tags: []
+| Factor | Effect |
+| 1 · blood **viscosity** | volume and number of red cells (polycythaemia ↑ R) |
+| 2 · total vessel **length** | how much tubing |
+| 3 · vessel **diameter** | relaxed (dilated) ↓ R, constricted ↑ R: the **biggest minute-to-minute control** · arterioles (small) = high R |
+- [cs Heart failure] low stroke volume → tachycardia compensates: **CO = SV × HR** (C2)
+@sec Coronary flow and the endothelium (slides 17–21, 28)
+key: The left coronary artery fills mainly in diastole. Healthy endothelium answers acetylcholine with NO (EDRF) → relaxation; without it, acetylcholine contracts the vessel.
+cue: When does the left coronary flow? | ACh with vs without endothelium? | EDRF = ? | Endogenous vs exogenous NO? | 3 stages of endothelial disease?
+tags: []
+- [ts Coronary flow] cardiac output peaks in systole, but **left coronary flow is highest in diastole** (s18): the contracting muscle squeezes its own arteries {bs BEYOND THE SLIDES}
+flow: acetylcholine on endothelium > Ca²⁺ ↑ > NO synthase > !NO (= EDRF) > smooth muscle RELAXES
+- [cs No endothelium] acetylcholine acts on the smooth muscle directly → Ca²⁺ ↑ → **contraction**
+- [sg NO sources] **endothelium-derived** NO (endogenous) · **NO donors** (exogenous): **nitroglycerin**, **isosorbide** (C4)
+- [cs Endothelial dysfunction] smooth-muscle migration, foam cells, T-cell activation, platelet adhesion, leukocyte entry → atherosclerosis: **initiation → progression → rupture** · also coronary spasm and pulmonary hypertension (C3, C4)
+@sec Valves and heart sounds (lecture 7)
+key: S1 = mitral + tricuspid close (systole starts). S2 = aortic + pulmonary close (diastole starts). Between S1 and S2 = systole.
+cue: 4 valves, between what? | S1? | S2? | Where to listen for each valve?
+tags: []
+| Valve | Between |
+| **mitral** (left), **tricuspid** (right) | atrium → ventricle |
+| **aortic**, **pulmonary** | ventricle → aorta / pulmonary artery |
+- [ts S1] **mitral + tricuspid close** → start of **systole** (the pulse is felt just after)
+- [ts S2] **aortic (A2) + pulmonary (P2) close** → start of **diastole**
+- [sg Foci] aortic: 2nd right intercostal space · pulmonary: 2nd left intercostal space · tricuspid: lower sternum · mitral: apex
+@sec Murmurs: the principle (lecture 7)
+key: Smooth flow is silent. Blood forced through a narrow or leaking valve becomes turbulent: a murmur. Stenosis = does not open; regurgitation = does not close.
+cue: Is normal flow audible? | Main cause of murmurs? | Define stenosis. | Define regurgitation.
+tags: [["ex", "asked 1×"]]
+- [fc Silent] __blood flowing smoothly through the chambers and valves is silent__
+- [fc Murmur] blood hits an obstruction → **turbulence** → sound · __most murmurs come from valve problems__, in adults and children
+| Lesion | Definition | Flow |
+| **stenosis** | narrowed valve, !!does not open fully!! | impedes **forward** flow |
+| **regurgitation** (incompetent, insufficient, leaky) | !!does not close completely!! | **backward** flow |
+box mn MNEMONIC:
+  > **S**tenosis = **S**tuck shut (can't open). **R**egurgitation = **R**eturns (can't close, blood goes back).
+@sec Which murmur, when? (lecture 7)
+key: In systole the aortic valve is open and the mitral valve closed; in diastole the opposite. Aortic stenosis and mitral regurgitation are systolic; aortic regurgitation and mitral stenosis are diastolic.
+cue: AS? | MR? | AR? | MS? | The rule for a leaky AV valve? For a narrow arterial valve?
+tags: [["ex", "asked 2×"]]
+| Lesion | Murmur | Why |
+| __aortic stenosis__ | **systolic** | the aortic valve should open (systole) |
+| __mitral regurgitation__ | **systolic** | LV → LA backflow while the mitral valve is closed |
+| __aortic regurgitation__ | **diastolic** | aorta → LV backflow while the aortic valve is closed |
+| __mitral stenosis__ | **diastolic** | LA → LV filling through a narrow valve |
+fig: S7.2
+| | Atrioventricular (mitral, tricuspid) | Arterial (aortic, pulmonary) |
+| leaky (regurgitation) | **systole** (should be closed) | **diastole** (should be closed) |
+| narrow (stenosis) | **diastole** (should be open) | **systole** (should be open) |
+box clin AT THE BEDSIDE:
+  > {bs BEYOND THE SLIDES} Listen at the 4 foci while a finger feels the carotid pulse: the pulse comes just after S1, so a murmur heard **with the pulse** (between S1 and S2) is systolic (AS, MR); one heard after S2, in the longer pause, is diastolic (MS, AR).
+@sec Revision of C2–C4 and the systemic vs pulmonary circuits (slides 4–27)
+key: The revision lecture repeats heart failure (C2–C3) and angina (C4). Know which circuit has high pressure and how each answers hypoxia.
+cue: Systolic vs diastolic HF? | Isolated left vs right HF signs? | 3 types of angina? | Systemic vs pulmonary: pressure, response to hypoxia?
+tags: []
+- [sg Heart failure] systolic = can't pump · diastolic = can't fill · left HF → pulmonary oedema (dyspnoea, orthopnoea, PND, crackles, frothy sputum) · right HF → JVD, painful hepatosplenomegaly, ascites, pitting oedema (see C2, C3)
+- [sg Angina] reversible ischaemia · stable (effort, ST ↓), unstable (clot, rest, emergency), vasospastic (spasm, ST ↑) · nitroglycerin for all (see C4)
+| {bs BEYOND THE SLIDES} | Systemic circulation | Pulmonary circulation |
+| pressure, resistance | high (≈ 120/80 mmHg) | low (≈ 25/10 mmHg) |
+| flow | the whole cardiac output | the same whole cardiac output |
+| arterial blood | oxygen-rich | oxygen-poor, CO₂-rich |
+| response to hypoxia | **vasodilation** (more blood to the tissue) | **vasoconstriction** (HPV): blood goes to ventilated alveoli (C3) |
+box clin IN CLASS:
+  > Crackles: tiny, regular, fluid in the alveoli; a **wheeze** is different (bronchi, expiration, asthma). **Cannot speak in full sentences → hospitalise immediately.**
+@memo
+- Stenosis = does not **open**; regurgitation = does not **close**. ✗NOT the reverse.
+- AS, MR → **systolic**; AR, MS → **diastolic**.
+- Q = ΔP / R: ↑ R → ↓ Q (same pressure).
+- Poiseuille: R ∝ 1/r⁴ (✗NOT r²): radius ÷ 2 → R × 16.
+- Diameter = the minute-to-minute control of resistance.
+- NO = EDRF = relaxation. Without endothelium, ACh contracts.
+- S1 = mitral + tricuspid close · S2 = aortic + pulmonary close.
+@trap
+- {tp TRAP} RT23 swaps the two definitions: a stenotic valve does not open; a leaky valve does not close.
+- {tp TRAP} Mitral regurgitation is systolic, even though mitral stenosis is diastolic.
+- {tp TRAP} Acetylcholine dilates a vessel only if the endothelium is intact; without it, it contracts.
+- {bs BEYOND THE SLIDES} r⁴: a small constriction has a big effect on resistance.
+@in3 Blood flow obeys Q = ΔP / R, and resistance depends on viscosity, length and above all radius (Poiseuille, r⁴), which arterioles adjust minute to minute. A healthy endothelium answers acetylcholine with NO (EDRF) and the vessel relaxes; without endothelium it contracts, and endothelial dysfunction starts atherosclerosis, while nitroglycerin supplies NO from outside. Smooth flow through the valves is silent; a stenotic valve (cannot open) or a regurgitant one (cannot close) makes turbulence and a murmur, heard when that valve should be open or shut: aortic stenosis and mitral regurgitation in systole (between S1 and S2), aortic regurgitation and mitral stenosis in diastole.
+@cards
+# Flow
+- Flow = pressure difference ÷ {{resistance}}.
+- If resistance rises at the same pressure, flow {{falls}}.
+- Poiseuille: resistance depends on the radius to the power {{4}}.
+- Halving the radius multiplies resistance by {{16}}.
+- The minute-to-minute control of resistance is the vessel {{diameter}}.
+- More red cells raise blood {{viscosity}}.
+- Cardiovascular disease kills about {{17.7}} million people a year.
+# Endothelium
+- Acetylcholine on a healthy endothelium releases {{NO}}.
+- NO is also called {{EDRF}} (endothelium-derived relaxing factor).
+- Without endothelium, acetylcholine makes the vessel {{contract}}.
+- Nitroglycerin and isosorbide are NO {{donors}}.
+- The left coronary artery fills mainly in {{diastole}}.
+# Valves and sounds
+- S1 = closure of the mitral and {{tricuspid}} valves.
+- S2 = closure of the aortic and {{pulmonary}} valves.
+- Systole lies between S1 and {{S2}}.
+- Smoothly flowing blood is {{silent}}.
+- Turbulent flow produces a {{murmur}}.
+- A stenotic valve does not {{open}} fully.
+- A regurgitant (leaky) valve does not {{close}} completely.
+# Murmur timing
+- Aortic stenosis gives a {{systolic}} murmur.
+- Mitral regurgitation gives a {{systolic}} murmur.
+- Aortic regurgitation gives a {{diastolic}} murmur.
+- Mitral stenosis gives a {{diastolic}} murmur.
+- The mitral area is heard at the {{apex}}.

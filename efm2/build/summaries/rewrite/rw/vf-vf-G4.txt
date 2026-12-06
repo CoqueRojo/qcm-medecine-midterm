@@ -1,0 +1,126 @@
+@figs none
+@where G1–G3 gave the normal kidney. This is the exam part: acute kidney injury (AKI), an abrupt loss of kidney function. The whole chapter answers two questions: **how bad is it** (KDIGO) and **where is the problem** (before, inside or after the kidney). It was asked 5 times in the January and October 2023 papers. G5 then treats it.
+@story
+# The words first
+**BUN** is formed from protein catabolism by the liver and filtered by the kidney: a high BUN generally means low filtration. **Creatinine**, the breakdown product of creatine phosphate in muscle, estimates filtration and is ==inversely proportional to function==. **Oliguria** = urine output **< 500 mL/24 h** (or < 0.5 mL/kg/h); **anuria** = **< 100 mL/24 h** (s24).
+# How bad: KDIGO
+[[KDIGO]] stages AKI on **creatinine** or **urine output**, and the patient is staged on ==the single most concerning feature==. Stage 1: creatinine **1.5–1.9 × baseline or a rise > 0.3 mg/dL**, or urine < 0.5 mL/kg/h for 6–12 h. Stage 2: creatinine 2–2.9 × baseline, or urine < 0.5 mL/kg/h for > 12 h. Stage 3: creatinine > 3 × baseline, > 4 mg/dL or dialysis started; or urine < 0.3 mL/kg/h for > 24 h, or anuria > 12 h (s25).
+# Where: three places
+AKI is **prerenal**, **intrinsic** or **postrenal** (s26); slide 27 maps the causes onto the kidney, from the renal artery and glomerulus to the tubule, interstitium and outflow.
+# Prerenal: not enough blood arrives
+==Prerenal AKI is the most common, 40–55 % of cases==. It is hypoperfusion from a fall in the actual or **effective arterial blood volume** (EABV): haemorrhage, vomiting, diarrhoea, nasogastric suction, overdiuresis, diabetes insipidus, third spacing; or cardiogenic shock, septic shock, cirrhosis, hypoalbuminaemia and anaphylaxis, which lower EABV whatever the total body volume (s28, s29).
+# Prerenal is reversible
+The renal parenchyma is **intact**, so prerenal AKI ==reverses rapidly if perfusion is restored==. But severe, prolonged hypoperfusion causes ischaemia and **acute tubular necrosis** (s29). In haemorrhage, low blood pressure triggers sympathetic nerves and renin → angiotensin II → arteriolar constriction and more tubular Na⁺ and water reabsorption: less RBF, less GFR, less sodium and water excreted (s30).
+# Intrinsic: the kidney itself
+==Ischaemic and septic acute tubular necrosis== are the most common intrinsic causes (s31). Then: acute allergic interstitial nephritis; nephrotoxic drugs (**aminoglycosides, amphotericin B, cyclosporine, tacrolimus, ACE inhibitors, NSAIDs**, IV contrast); endogenous toxins (free **haemoglobin, myoglobin**, bilirubin, uric acid in tumour lysis); and vessels, large (renal artery thrombosis, embolism, stenosis, clamping), small (atheroembolism, haemolytic uraemic syndrome, malignant hypertension, transplant rejection) or systemic (vasculitis, scleroderma) (s31–s34).
+# Postrenal: the drain is blocked
+Obstruction of the **ureters, bladder outlet or urethra**. Ureteric obstruction must be ==bilateral==, or unilateral with a **solitary functioning kidney or CKD**. It can be intraluminal (bilateral calculi, clots, sloughed papillae) or external (tumour, haemorrhage) (s35, s36). ==The most common cause is obstruction of the bladder neck== (prostate, anticholinergic drugs, neurogenic bladder); relief usually brings a **prompt return of GFR** if the obstruction did not last too long (s37).
+@chain Haemorrhage, a model of prerenal AKI
+- **↓ arterial blood pressure**
+- baroreflexes → ↑ renal sympathetic activity; ↑ **renin** → angiotensin II
+- **constriction of renal arterioles**
+- ↓ RBF and GFR; ↑ tubular Na⁺ and water reabsorption
+- **↓ excretion of sodium and water**; prolonged → ATN
+@picture A **blocked sink**: either not enough water arrives (prerenal), or the pipe itself is broken (intrinsic), or the drain is blocked (postrenal). You cannot fix it until you know which.
+@cya
+- Define BUN, creatinine, oliguria and anuria (with numbers).
+- Give both criteria of each KDIGO stage. On what is the patient staged?
+- What share of AKI is prerenal? Give 4 causes of true hypovolaemia and 4 causes of low EABV.
+- Why does prerenal AKI reverse quickly, and when does it stop doing so?
+- What is the commonest intrinsic cause? Name 4 nephrotoxic drugs and 2 endogenous toxins.
+- When does ureteric obstruction cause AKI? What is the commonest postrenal cause?
+@goal define BUN, creatinine, oliguria and anuria, stage AKI with KDIGO, and sort the causes into prerenal, intrinsic and postrenal with the commonest of each.
+@sec Definitions
+key: Creatinine rises as function falls; oliguria is under 500 mL a day, anuria under 100.
+cue: What is BUN? Creatinine? | Oliguria in numbers? Anuria?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q6"]]
+| Term (slide 24) | Definition |
+| **BUN** | formed from protein catabolism by the liver; filtered by the kidney; additional measure of kidney function; **high BUN = low filtration** |
+| **creatinine** | breakdown product of creatine phosphate in muscle; filtered; estimates function; **inversely proportional** to function |
+| **oliguria** | urine output **< 500 mL/24 h**, or **< 0.5 mL/kg/h** |
+| **anuria** | urine output **< 100 mL/24 h** |
+@sec KDIGO staging
+key: Creatinine or urine output, and the worst feature decides the stage.
+cue: Stage 1, 2 and 3: creatinine criteria? Urine criteria? | What decides the stage?
+tags: []
+fig: S2.1
+| Stage (slide 25) | Creatinine | Urine output |
+| **1** | **1.5–1.9 × baseline**, OR **increase > 0.3 mg/dL** | < 0.5 mL/kg/h for **6–12 h** |
+| **2** | **2–2.9 × baseline** | < 0.5 mL/kg/h for **> 12 h** |
+| **3** | **> 3 × baseline**, OR **> 4 mg/dL**, OR **dialysis started** | < 0.3 mL/kg/h for > 24 h, OR **anuria > 12 h** |
+box trap ⚠ TRAP:
+  > Patients are staged on **the single most concerning feature**. In the January 2023 key, only the two creatinine answers were accepted for stage 1; "urine < 0.5 mL/kg/h for > 12 h" is **stage 2**, and "oliguria" or "high BUN" alone are not criteria.
+@sec Prerenal AKI: the most common
+key: Not enough effective blood reaches an intact kidney, so it recovers fast if perfusion returns.
+cue: Share of AKI? | Mechanism? | Causes of true hypovolaemia? | Causes of low EABV? | Why reversible?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q7 · MT OCT 2023 Q7"]]
+- [fc Share] **40–55 %** of all AKI: the most common cause (s28)
+- [fc Mechanism] kidney **hypoperfusion** from a fall in **actual or effective arterial blood volume** (EABV)
+| Type (slides 28–29) | Causes |
+| **true hypovolaemia** | **haemorrhage** (trauma, GI, surgery) · GI losses (**vomiting, diarrhoea**, nasogastric suction) · renal losses (**overdiuresis**, diabetes insipidus) · third spacing (pancreatitis, **hypoalbuminaemia**) |
+| **↓ EABV, any total volume** | **cardiogenic shock** · **septic shock** · **cirrhosis** · hypoalbuminaemia · **anaphylaxis** |
+- [fc Reversible] the parenchyma is **intact** by definition → reverses **rapidly** if renal perfusion is restored
+- [tp Turns intrinsic] severe, prolonged hypoperfusion → ischaemia → **acute tubular necrosis**
+flow: Haemorrhage > ↓ arterial pressure > ↑ renal sympathetic activity + ↑ renin → angiotensin II > constriction of renal arterioles > ↓ RBF and GFR; ↑ tubular Na⁺ + water reabsorption > !↓ excretion of sodium and water
+@sec Intrinsic AKI: the kidney itself
+key: Acute tubular necrosis leads; then interstitial nephritis, drugs, pigments and vessels.
+cue: Commonest intrinsic cause? | Nephrotoxic drugs? | Endogenous toxins? | Large, small and systemic vessel causes?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q8 · MT OCT 2023 Q8"]]
+| Site (slides 31–34) | Causes |
+| **tubulointerstitium** | **ischaemic and septic ATN = most common** · acute allergic interstitial nephritis |
+| **drugs** | **aminoglycosides**, amphotericin B, cyclosporine, tacrolimus, **ACE inhibitors**, **NSAIDs**, **IV contrast** |
+| **endogenous toxins** | free circulating **haemoglobin**, **myoglobin**, bilirubin · **uric acid** crystals (tumour lysis syndrome) |
+| **large vessels** | renal artery thrombosis, embolism, stenosis, operative clamping |
+| **small vessels** | atheroembolism, haemolytic uraemic syndrome, malignant hypertension, transplant rejection |
+| **systemic** | vasculitis, malignant hypertension, scleroderma |
+- [fc ATN] afferent arteriolar constriction and ischaemic or toxic tubular injury → back leak and tubular obstruction → **↓ GFR** (s32)
+@sec Postrenal AKI: the drain is blocked
+key: Both ureters, or one with a single kidney, or most often the bladder neck; relieve it and GFR returns.
+cue: Where can obstruction be? | When does a ureteric block cause AKI? | Intraluminal vs external? | Commonest cause? | Recovery?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q8 · MT OCT 2023 Q8"]]
+- [fc Sites] obstruction of the **ureters**, **bladder outlet** or **urethra** (s35)
+- [tp Ureters] must be **bilateral**, or **unilateral** with a **solitary functioning kidney** or **CKD**
+| Type (slide 36) | Examples |
+| **intraluminal** | bilateral calculi, blood clots, sloughed renal papillae |
+| **external** | compression by a tumour or haemorrhage |
+- [fc Commonest] structural or functional obstruction of the **bladder neck**: prostatic disease, **anticholinergic** drugs, neurogenic bladder (s37)
+- [fc Recovery] relief usually gives a **prompt return of GFR** if the obstruction was not too long; recovery depends on its extent and duration
+- [fc Slide 27] postrenal list: bladder outlet obstruction, tumours, renal calculi, papillary necrosis, **retroperitoneal fibrosis**
+@memo
+- Oliguria **< 500 mL/24 h** (< 0.5 mL/kg/h); anuria **< 100 mL/24 h**.
+- KDIGO 1: creatinine **1.5–1.9 ×** or **+ > 0.3 mg/dL** (urine < 0.5 for 6–12 h). ✗NOT "< 0.5 mL/kg/h for > 12 h" (stage 2).
+- Prerenal = **40–55 %**: haemorrhage, diarrhoea, overdiuresis, hypoalbuminaemia, cirrhosis, septic shock. ✗NOT free haemoglobin or myoglobin (intrinsic).
+- Commonest intrinsic cause: **ischaemic / septic ATN**.
+- Postrenal: unilateral calculus counts only with a **solitary kidney** or CKD; **bladder neck** = commonest; relief → prompt recovery. Obstruction can be intraluminal **or** external.
+- Postrenal also: retroperitoneal fibrosis, tumours, calculi. ✗NOT hepatic failure.
+@trap
+- {tp TRAP} A single blocked ureter with two healthy kidneys does **not** cause AKI.
+- {tp TRAP} ACE inhibitors and NSAIDs are listed as **intrinsic** (nephrotoxic) causes on slide 31.
+- {tp TRAP} Prolonged prerenal AKI becomes **intrinsic** (ATN): it no longer reverses with fluids alone.
+@in3 BUN and creatinine track filtration (creatinine inversely), oliguria is < 500 mL/24 h and anuria < 100 mL/24 h, and KDIGO stages AKI on creatinine or urine output by the worst feature (stage 1: 1.5–1.9 × baseline or + 0.3 mg/dL, or < 0.5 mL/kg/h for 6–12 h). Prerenal AKI (40–55 %) is hypoperfusion from true hypovolaemia or low effective volume (shock, cirrhosis, hypoalbuminaemia, anaphylaxis) in an intact kidney, reversible unless it becomes ATN. Intrinsic AKI is mostly ischaemic or septic ATN, then interstitial nephritis, nephrotoxic drugs, pigments and vascular disease; postrenal AKI needs bilateral ureteric obstruction (or one ureter with a single kidney or CKD), is most often bladder-neck obstruction, and recovers promptly when relieved.
+@cards
+# Definitions
+- Creatinine is {{inversely}} proportional to kidney function.
+- A high {{BUN}} generally reflects low filtration.
+- Oliguria is a urine output below {{500}} mL/24 h.
+- Oliguria is also defined as below {{0.5}} mL/kg/h.
+- Anuria is a urine output below {{100}} mL/24 h.
+# KDIGO
+- KDIGO stage 1 is creatinine 1.5–1.9 × baseline or an increase of more than {{0.3}} mg/dL.
+- Urine below 0.5 mL/kg/h for more than 12 h is KDIGO stage {{2}}.
+- Creatinine above {{4}} mg/dL is KDIGO stage 3.
+- Anuria for more than {{12}} hours is KDIGO stage 3.
+- Patients are staged on the single most {{concerning}} feature.
+# Prerenal
+- Prerenal AKI accounts for about {{40–55}} % of all cases.
+- Prerenal AKI results from a fall in actual or {{effective}} arterial blood volume.
+- In prerenal AKI the renal parenchyma remains {{intact}}.
+- Prerenal AKI reverses rapidly if renal {{perfusion}} is restored.
+- Severe, prolonged hypoperfusion leads to acute tubular {{necrosis}}.
+# Intrinsic and postrenal
+- The most common intrinsic cause is ischaemic or septic acute tubular {{necrosis}}.
+- Free circulating haemoglobin and {{myoglobin}} are endogenous nephrotoxins.
+- Uric acid crystals in the tubules come from tumour {{lysis}} syndrome.
+- Ureteric obstruction must be {{bilateral}}, unless there is a single functioning kidney.
+- The most common postrenal cause is obstruction of the bladder {{neck}}.
+- Relief of the obstruction usually gives a prompt return of the {{GFR}}.

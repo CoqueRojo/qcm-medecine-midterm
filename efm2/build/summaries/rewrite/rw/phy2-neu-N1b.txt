@@ -1,0 +1,162 @@
+@where N1a drew the loop. This chapter follows its two ends: commands **going down** the cord to the muscles, and information **coming in** through receptors and **going up** to the brain. Pain starts here; its details are in **N4**.
+@story
+# Who plans, who moves
+The **motor cortex** plans, starts and directs voluntary movements; **brainstem centres** run basic movements and posture. The **basal ganglia** gate the start of movement, and the **cerebellum** coordinates movement while it happens. All of them act on **local circuit neurons** and **lower motor neuron pools** in the cord and brainstem, which drive the skeletal muscles (s19).
+# Down: direct and indirect
+The [[pyramidal tracts]] (corticospinal, corticobulbar) pass through the medullary pyramids and descend **directly** onto lower motor neurons: voluntary movement. The [[extrapyramidal tracts]] start in the brainstem; they cause automatic movements, coordinate movement with visual stimuli and keep **muscle tone** (s24, s56). The rubrospinal tract activates **flexors**; the lateral vestibulospinal tract activates **extensors**.
+# The reflex arc
+A reflex is a **rapid, involuntary, predictable** response to a stimulus. Sensory fibres feed the cord, which connects them directly or through an interneuron to motor fibres, so the order goes straight back to the muscle without waiting for the brain. Tapping the patellar tendon gives a small kick (s46).
+# A skin map per cord level
+A [[dermatome]] is the area of skin whose fibres all enter the cord at **one spinal level** (e.g. C8), even if they travel in different cutaneous nerves. A [[myotome]] is the set of muscles of one level. After a cord section, sensation is lost in the dermatomes **below** the lesion (s47–53).
+# Old and new receptors
+[[Free nerve endings]] are ancient, bare and **high-threshold**: pain and temperature. **Encapsulated** endings are newer, low-threshold: touch, pressure, vibration, stretch (s64). In the skin, Merkel and Ruffini adapt **slowly**, Meissner and Pacinian adapt **rapidly** (s50–51). Two highways carry the result up: the **posterior columns** (fine touch, vibration, proprioception) and the **spinothalamic tract** (pain, temperature, itch) (s56).
+# Pain has its own neurons
+Above ==~45 °C== ordinary thermoreceptors keep the same firing rate, but separate [[nociceptors]] fire more and more (s57). Sharp **first pain** runs in myelinated **Aδ** fibres, dull **second pain** in unmyelinated **C** fibres (s58). Damaged tissue sensitises nociceptors, and touch or descending signals can close the "gate" (s61–62).
+@chain From touch to perception
+- **receptor** in the skin
+- sensory neuron, cell body in the **DRG**
+- dorsal root into the cord
+- **posterior column** or **spinothalamic** tract
+- cortex: perception
+@picture Two motorways go up: the "fine" one (posterior columns) carries precise parcels (touch, vibration, joint position); the other (spinothalamic) carries alarms (pain, heat, itch). Going down, the pyramidal express carries voluntary orders, while the extrapyramidal local trains keep posture and tone.
+@cya
+- Pyramidal vs extrapyramidal: which tracts, which job? Which tract activates flexors, which extensors?
+- What is a reflex arc? Describe the patellar reflex.
+- Define dermatome and myotome. Name the 5 patterns of paralysis.
+- Free endings vs encapsulated receptors: age, threshold, what they sense?
+- Match Merkel, Meissner, Pacinian, Ruffini with adaptation and function.
+- Which fibre carries first pain, which second pain? Where do they end in the dorsal horn?
+@prof
+- Rubrospinal → **flexors**; lateral vestibulospinal → **extensors** (s24).
+- Fibres of one dermatome may reach the cord via **different cutaneous nerves** (s48).
+- Nociception uses !!specialised neurons!!, not simply greater discharge of normal neurons (s57).
+- C fibres end in laminae ==1 and 2==; Aδ fibres in laminae ==1 and 5== (s59).
+@goal tell <b>pyramidal from extrapyramidal</b> tracts, explain the <b>reflex arc</b>, define <b>dermatome, myotome</b> and the <b>paralysis</b> words, match each <b>skin receptor</b> with what it senses, name the <b>two ascending pathways</b> and the <b>two pains</b>.
+@sec Motor control and the descending tracts (slides 19, 24–25, 45, 56)
+key: Pyramidal tracts go straight to lower motor neurons (voluntary); extrapyramidal tracts come from the brainstem (automatic, tone).
+cue: Who plans, who gates, who coordinates? | Pyramidal tracts? | Which tract → flexors, which → extensors? | Medial vs lateral circuits?
+tags: []
+| Level | Job (s19) |
+| motor cortex | plans, starts and directs **voluntary** movements |
+| brainstem centres | basic movements and **posture** |
+| basal ganglia | **gate** the proper start of movement |
+| cerebellum | **coordinates** ongoing movement |
+| local circuit neurons + motor neuron pools | integrate, then drive skeletal muscles |
+---
+| Tract | Origin | Main effect |
+| [[pyramidal]]: lateral + anterior corticospinal, corticobulbar | cortex, through the medullary pyramids | !!voluntary movement!! of skeletal muscle |
+| rubrospinal | red nucleus | **activates flexors**, inhibits extensors |
+| pontine reticulospinal | pons | general **activation** of flexors and extensors |
+| medullary reticulospinal | medulla | general **inhibition** of flexors and extensors |
+| lateral vestibulospinal | lateral vestibular (Deiters') nucleus | **activates extensors**, inhibits flexors (same side) |
+| tectospinal | superior colliculus | **neck** muscles |
+- [ts Local circuits] **medial** ventral-horn neurons span many segments and end on **both sides** → **posture** · **lateral** ones span a few segments, **same side** → **fine control of distal limbs** (s45)
+- [fc Motor pools] the motor neurons of one muscle form a column along several segments: proximal muscles medial, distal muscles lateral (s25)
+box mn MNEMONIC:
+  > **R**ubro = **R**aise the arm (flexors). **V**estibulo = **V**ertical, standing tall (extensors).
+@sec The reflex arc (slide 46)
+key: A reflex is rapid, involuntary and predictable; the cord sends the order back without the brain.
+cue: Define a reflex. | Describe the arc. | Patellar reflex? | 2 protective examples?
+tags: []
+- [sg Reflex] a **rapid, involuntary, predictable** response to a stimulus · most defend the body: **coughing** clears the lower airways, **sneezing** the nose
+flow: stimulus > sensory fibre > spinal cord (direct or via interneuron) > motor fibre > !muscle contracts
+- [tr Patellar reflex] tapping the tendon below the kneecap stretches the front thigh muscle → sensors send signals to the cord → motor fibres go straight back → the muscle contracts → **slight kick**
+@sec Dermatomes, myotomes and paralysis (slides 47–55)
+key: Dermatome = skin of one spinal level; myotome = muscles of one level. Lesion → loss below it.
+cue: Define dermatome. | Define myotome. | 5 paralysis words? | Disc pain?
+tags: []
+- [sg Spinal level] one region of the cord (e.g. C8, T9) · **one nerve = thousands of nerve fibres**
+- [sg Dermatome] area of skin supplied mainly by **one dorsal root** (one spinal level) · its fibres may reach the cord through **different cutaneous nerves** · key to locate spinal lesions
+- [sg Myotome] the set of muscles innervated by one level → test them to assess nerve damage
+| Term | Meaning |
+| [[monoplegia]] | one limb |
+| [[diplegia]] | same body part on both sides (e.g. both legs) |
+| [[hemiplegia]] | one side of the body (arm + leg) |
+| [[paraplegia]] | both lower limbs |
+| [[tetraplegia]] | all four limbs |
+- [tr Cord section] !!sensory loss in the dermatomes below the lesion!! (s52)
+fig: S3.1
+- [cs Disc pain] with age the discs dry and thin, or heavy lifting damages one → the vertebrae pinch a spinal nerve → pain **where that nerve goes** · named by the 2 vertebrae, e.g. **L5–S1** (s55)
+- {bs BEYOND THE SLIDES} slide 52 only lists the five words; the definitions in the table are the standard ones
+@sec Two families of receptors (slides 64–67)
+key: Free endings = ancient, high threshold, pain and temperature. Encapsulated = new, low threshold, touch.
+cue: Where are free endings? | Threshold? | What do encapsulated endings sense?
+tags: []
+| | Free nerve endings | Specialised (encapsulated) |
+| age | evolutionarily **ancient** | relatively **new** |
+| where | epithelium of skin and mucosa, walls of viscera | dermis, subcutis, joints, muscles, tendons |
+| structure | no specialised structure | complex capsule of several cell types (modified Schwann cells) |
+| threshold | !!high!! | **low** |
+| senses | **pain and temperature** | touch, pressure, vibration, stretch |
+- [fc Muscle] the [[muscle spindle]] (intrafusal fibres in a capsule) senses stretch; the **Golgi tendon organ** sits in the tendon · details in M4 (s66–67)
+@sec The four skin mechanoreceptors (slides 50–51)
+key: Merkel and Ruffini adapt slowly (sustained pressure); Meissner and Pacinian adapt rapidly (change, vibration).
+cue: Which adapt slowly? | Which senses vibration? | Which is in the epidermis? | Which is densest?
+tags: []
+| Receptor | Adapts | Senses / note |
+| [[Merkel]] | slowly | form, texture, **edges** · ==~25 %== of hand afferents · !!only afferents sampling the epidermis!! |
+| [[Meissner]] | rapidly | **skin motion**, grip control · **densest**, ==~40 %== of the hand |
+| [[Pacinian]] | rapidly | **vibration** · deep dermis or subcutis · ==10–15 %== · largest receptive field |
+| [[Ruffini]] | slowly | skin **stretch** · deep, spindle-shaped · least understood |
+- [fc Fibres] touch: **Aβ** (35–75 m/s) · proprioception (spindle): **Ia, II** (80–120 m/s) · pain and temperature: **Aδ** (5–30 m/s) and **C** (0.5–2 m/s, unmyelinated, also itch) (Table 9.1)
+@sec Two ascending pathways (slides 56, 59)
+key: Posterior columns = fine touch, vibration, proprioception. Spinothalamic (anterolateral) = pain, temperature.
+cue: What does each pathway carry? | Where do C and Aδ fibres end? | Where do second-order axons cross?
+tags: []
+| Pathway | Carries |
+| [[posterior columns]] (gracile + cuneate fasciculi) | discriminative touch, light pressure, **vibration**, conscious **proprioception** |
+| [[spinothalamic tract]] (anterolateral system) | **pain**, warmth, coolness, itch, tickle, deep pressure, crude touch |
+- [ts Anterolateral route] primary afferents (cell bodies in the DRG) enter the dorsal horn, branching up and down a few segments in **Lissauer's tract** · **C** fibres end in laminae **1 and 2**, **Aδ** in laminae **1 and 5** · second-order axons **cross the midline** and ascend in the anterolateral column (s59)
+@sec Pain: two pains, two aspects, two controls (slides 57–62)
+key: Nociceptors are high-threshold neurons; first pain Aδ, second pain C; sensitisation raises pain, the gate lowers it.
+cue: Pain threshold? | First vs second pain? | 2 aspects? | Peripheral vs central sensitisation? | Gate?
+tags: []
+- [sg Nociception] uses **specialised neurons**: above ==~45 °C== thermoreceptors fire at the same rate, nociceptors fire more and more (s57)
+- [ts First pain] sharp, early → myelinated **Aδ** · blocking Aδ removes it (s58)
+- [ts Second pain] dull, burning, later → unmyelinated **C** · blocking C removes it
+- [sg Two aspects] **sensory-discriminative**: location, intensity, quality (somatosensory cortex) · **affective-motivational**: unpleasantness, fear, anxiety, autonomic fight-or-flight (cingulate, insula, amygdala, hypothalamus) (s60)
+- [cs Peripheral sensitisation] the "**inflammatory soup**" from damaged tissue (bradykinin, prostaglandins, histamine, 5-HT, ATP, H⁺…) acts on nociceptors; active nociceptors release peptides (substance P, CGRP) that feed the inflammation (s61)
+- [cs Central sensitisation] immediate, activity-dependent rise in excitability of **dorsal-horn** neurons after intense nociceptor activity
+- [tr Gate theory] activation of mechanoreceptors (**Aβ**) excites inhibitory local neurons in the dorsal horn → less nociceptive signal goes up · descending systems (periaqueductal grey, raphe, locus coeruleus) and **enkephalin** neurons do the same (s62) · see N4
+@memo
+- Rubrospinal → **flexors**; vestibulospinal → **extensors**. ✗NOT the reverse.
+- Reflex = rapid, involuntary, predictable; the cord answers without the brain.
+- Cord lesion → sensory loss in the dermatomes **below** it.
+- Merkel + Ruffini = **slowly** adapting; Meissner + Pacinian = **rapidly** adapting. Pacinian = vibration.
+- Posterior columns = fine touch, vibration, proprioception. Spinothalamic = pain, temperature.
+- First pain **Aδ**, second pain **C**; C → laminae 1–2, Aδ → laminae 1 and 5.
+@trap
+- {tp TRAP} Free endings have a **high** threshold; encapsulated ones a **low** one.
+- {tp TRAP} Paraplegia = both legs; tetraplegia = all four limbs.
+- {tp TRAP} Merkel is the only one that samples the **epidermis**; Pacinian sits deepest.
+- {tp TRAP} Pain is not a stronger touch signal: it uses its own high-threshold neurons.
+@in3 The motor cortex plans, the brainstem holds posture, the basal ganglia gate and the cerebellum coordinates; pyramidal tracts carry voluntary orders straight to lower motor neurons, while extrapyramidal tracts keep tone (rubrospinal → flexors, vestibulospinal → extensors), and the cord itself closes reflex arcs. Each dermatome is the skin of one spinal level, each myotome its muscles, and a cord lesion removes sensation below it. Free endings (high threshold) sense pain and temperature and send first pain by Aδ and second pain by C fibres up the spinothalamic tract, while encapsulated receptors (Merkel, Ruffini slow; Meissner, Pacinian fast) send fine touch up the posterior columns.
+@cards
+# Motor
+- Pyramidal tracts pass through the medullary {{pyramids}}.
+- The rubrospinal tract activates {{flexor}} muscles.
+- The lateral vestibulospinal tract activates {{extensor}} muscles.
+- The tectospinal tract controls {{neck}} muscles.
+- The {{basal ganglia}} gate the start of movement.
+- Medial local circuit neurons control {{posture}}.
+- A reflex is a rapid, involuntary and {{predictable}} response.
+# Maps
+- A dermatome is the skin supplied by one {{spinal level}}.
+- A myotome is the set of {{muscles}} innervated by one level.
+- Paralysis of both lower limbs is {{paraplegia}}.
+- Paralysis of one side of the body is {{hemiplegia}}.
+- A cord lesion causes sensory loss in the dermatomes {{below}} the lesion.
+# Receptors
+- Free nerve endings have a {{high}} threshold.
+- Free nerve endings sense pain and {{temperature}}.
+- The receptor for vibration is the {{Pacinian}} corpuscle.
+- {{Merkel}} afferents are the only ones that sample the epidermis.
+- {{Meissner}} afferents are the densest in the hand (~40 %).
+- Ruffini endings sense skin {{stretch}}.
+# Pathways and pain
+- Fine touch and vibration ascend in the {{posterior columns}}.
+- Pain and temperature ascend in the {{spinothalamic}} tract.
+- The approximate threshold for heat pain is {{45}} °C.
+- First pain is carried by {{Aδ}} fibres.
+- Second pain is carried by unmyelinated {{C}} fibres.
+- C fibres end in laminae {{1 and 2}} of the dorsal horn.

@@ -1,0 +1,96 @@
+@where G1 built the filter. Blood pressure moves all day, but the kidney must keep filtering at the same rate. This chapter is how it defends its own GFR, and the hormone cascade you must be able to draw (RAAS). G3 then follows the tubule.
+@story
+# The sensor at the corner
+The [[juxtaglomerular apparatus]] (JGA) is a group of structures central to the regulation of **GFR, NaCl balance and ECF volume**. Its **granular cells** release ==renin== when perfusion falls or sympathetic tone rises. The [[macula densa]] senses the NaCl arriving at the kidney-specific **NKCC2** cotransporter: less NaCl → less NKCC2 activity → a signal to the granular cells to release renin (s12).
+# Autoregulation
+The JGA regulates renal blood flow and GFR from inside the kidney: autoregulation keeps them stable while the renal perfusion pressure moves between ==80 and 180 mmHg==. A fall in perfusion lowers the single-nephron GFR and the filtered NaCl, and that is the signal the macula densa picks up (s14).
+# Angiotensin II squeezes the exit
+More renin → more angiotensin II → more arteriolar resistance, ==more in the efferent than in the afferent arteriole==. This keeps the pressure inside the glomerulus despite a lower renal blood flow, so GFR stays near normal (s13, s15).
+# Who constricts, who dilates
+**Constrictors**: angiotensin II, noradrenaline and adrenaline, endothelin, adenosine, ADH. **Dilators**: prostaglandins, kinins, ANP, nitric oxide (s13).
+# The RAAS when volume falls
+Low body volume or blood pressure stimulates stretch receptors and baroreceptors → ↑ sympathetic outflow → ↑ salt reabsorption and **RAAS activation** (with the macula densa). Angiotensinogen → angiotensin I → (**ACE**) → ==angiotensin II== → **aldosterone**, more salt reabsorption, and vasoconstriction (s19). Volume contraction also raises **ADH** from the brain (s22).
+# And when volume rises
+High blood pressure and atrial distension raise GFR and **ANP** and lower **aldosterone**: less Na⁺ is reabsorbed in the proximal tubule and collecting duct, and sodium and water leave (s20, s23).
+@chain Blood pressure falls
+- **↓ renal perfusion**, less NaCl at the macula densa
+- granular cells release **renin**
+- angiotensinogen → angiotensin I → (ACE) **angiotensin II**
+- **efferent** constriction > afferent → glomerular pressure kept → **GFR maintained**
+- aldosterone + vasoconstriction + ADH → volume and pressure restored
+@picture A **dam keeper**: when the river runs low he narrows the outlet gate (efferent arteriole) so the lake stays full, closes the leaks (aldosterone) and calls for more water (ADH).
+@cya
+- What does the JGA regulate? What do the granular cells and the macula densa do?
+- What is the autoregulation range?
+- Why does angiotensin II keep the GFR when flow falls?
+- Sort the vasoconstrictors and the vasodilators of the arterioles.
+- Draw the RAAS from a fall in volume to a restored pressure. What happens when volume expands?
+@goal describe the JGA, give the autoregulation range, explain how angiotensin II protects GFR, sort the constrictors and dilators, and draw the RAAS and its mirror image.
+@sec The juxtaglomerular apparatus and autoregulation
+key: The macula densa senses less salt, the granular cells answer with renin, and flow stays steady from 80 to 180 mmHg.
+cue: What does the JGA regulate? | What triggers renin release? | What does the macula densa sense, through what? | Autoregulation range?
+tags: []
+- [fc JGA] central to the regulation of **GFR, NaCl balance and ECF volume** (s12)
+- [fc Granular cells] release **renin** in response to **↓ perfusion** or **↑ sympathetic tone**
+- [fc Macula densa] ↓ Na⁺ and Cl⁻ delivered to **NKCC2** → ↓ NKCC2 activity → signals the granular cells to release renin
+- [fc Range] autoregulation stabilises renal blood flow and GFR for perfusion pressures of **80 to 180 mmHg** (s14)
+flow: ↓ arterial pressure > sensed at the macula densa > ↑ renin > ↑ angiotensin II: resistance ↑, efferent > afferent > intraglomerular pressure kept > !GFR maintained near normal
+note: The autoregulation cascade is on slide 15. Below 80 mmHg the kidney can no longer protect its GFR: that is where prerenal AKI begins (G4).
+@sec Constrictors and dilators
+key: Angiotensin II squeezes the efferent arteriole hardest; prostaglandins keep the vessels open.
+cue: The vasoconstrictors? | The vasodilators? | Which arteriole does angiotensin II prefer?
+tags: []
+| Constricting (slide 13) | Dilating |
+| **angiotensin II** (efferent > afferent) | **prostaglandins** |
+| noradrenaline, adrenaline | kinins |
+| endothelin | **ANP** |
+| adenosine, ADH | **nitric oxide** |
+box trap ⚠ TRAP:
+  > Angiotensin II constricts the **efferent** arteriole **more** than the afferent, so it **maintains** GFR at low blood pressure (s13).
+- {bs BEYOND THE SLIDES} That is why an **ACE inhibitor** (no efferent constriction) or an **NSAID** (no dilator prostaglandins) can drop the GFR in a dehydrated patient: a classic cause of AKI (G4).
+@sec The RAAS and its mirror
+key: Low volume switches the RAAS on and keeps salt; high volume switches it off and lets salt go.
+cue: Draw the RAAS from low volume. | What else does volume contraction raise? | What happens with volume expansion?
+tags: []
+fig: S2.1
+flow: ↓ body volume or BP > stretch receptors + baroreceptors; macula densa > ↑ sympathetic outflow; ↑ renin > angiotensinogen → angiotensin I > ACE → !angiotensin II > ↑ aldosterone, ↑ salt reabsorption, vasoconstriction
+| | Volume contraction (slide 22) | Volume expansion (slides 20, 23) |
+| **sympathetic activity** | ↑ | ↓ |
+| **renin → angiotensin II** | ↑ (ACE in the lung) | ↓ |
+| **aldosterone** | ↑ | ↓ |
+| **ADH** | ↑ | ↓ |
+| **ANP** (heart) | ↓ | **↑** |
+| **GFR** | ↓ | ↑ |
+| **Na⁺ reabsorption** | ↑ in proximal tubule and collecting duct | ↓ in proximal tubule and collecting duct |
+| **result** | ↓ Na⁺ and water excretion | ↑ Na⁺ and water excretion |
+@memo
+- **Granular cells** make renin. ✗NOT the macula densa.
+- Macula densa senses NaCl through **NKCC2**.
+- Autoregulation: **80–180 mmHg**.
+- Angiotensin II constricts the **efferent** > afferent arteriole → GFR kept. ✗NOT mainly the afferent.
+- Dilators: prostaglandins, kinins, **ANP**, NO. ✗NOT ANP is a constrictor.
+- RAAS: angiotensinogen → angiotensin I → (**ACE**) → angiotensin II → aldosterone.
+@trap
+- {tp TRAP} ADH is listed with the **constrictors** of the renal arterioles.
+- {tp TRAP} Volume expansion **lowers** aldosterone and raises ANP: the mirror of the RAAS.
+@in3 The juxtaglomerular apparatus regulates GFR, NaCl balance and ECF volume: its granular cells release renin when perfusion falls or sympathetic tone rises, and the macula densa signals them when less NaCl reaches NKCC2. Autoregulation holds renal flow and GFR steady between 80 and 180 mmHg, because angiotensin II constricts the efferent arteriole more than the afferent and keeps the glomerular pressure; angiotensin II, catecholamines, endothelin, adenosine and ADH constrict, while prostaglandins, kinins, ANP and NO dilate. Low volume drives the RAAS (renin → angiotensin I → ACE → angiotensin II → aldosterone, salt retention, vasoconstriction, ADH), while volume expansion raises ANP and GFR, lowers aldosterone and lets sodium and water go.
+@cards
+# JGA
+- The {{granular}} cells of the JGA release renin.
+- Renin is released when renal perfusion falls or sympathetic tone {{rises}}.
+- The macula densa senses NaCl through the {{NKCC2}} cotransporter.
+- Less NaCl at the macula densa signals the release of {{renin}}.
+- Autoregulation keeps GFR stable between {{80}} and 180 mmHg.
+# Arterioles
+- Angiotensin II constricts the {{efferent}} arteriole more than the afferent.
+- Efferent constriction maintains the intraglomerular {{pressure}}.
+- Prostaglandins {{dilate}} the renal arterioles.
+- Nitric oxide and ANP are renal {{vasodilators}}.
+- Endothelin and adenosine are renal {{vasoconstrictors}}.
+# RAAS
+- Renin converts angiotensinogen to angiotensin {{I}}.
+- ACE converts angiotensin I to angiotensin {{II}}.
+- Angiotensin II stimulates {{aldosterone}} release.
+- Volume contraction raises ADH from the {{brain}}.
+- Volume expansion raises {{ANP}} and lowers aldosterone.
+- Volume expansion lowers Na⁺ reabsorption in the proximal tubule and {{collecting}} duct.

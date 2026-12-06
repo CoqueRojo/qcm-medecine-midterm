@@ -1,0 +1,121 @@
+@where B2–B4: food is burnt in the mitochondria to make ATP, and ATP runs the cell. Lecture 5 first breaks that machine with two poisons, then zooms out to the whole body: what keeps our **weight** stable, and which hormones tell the brain to start or stop eating?
+@story
+# Two poisons, two ways to break the chain
+The electron transport chain pumps H⁺ out of the matrix, and ATP synthase lets them back in to make ATP (s2). [[Cyanide]] ==blocks complex IV== (cytochrome c oxidase) (s4): electrons stop, O₂ is no longer used, and ATP synthesis collapses. ==Respiration is inhibited== (s5). [[DNP]] (2,4-dinitrophenol) is a [[protonophore]]: it creates a **proton leak** that lets H⁺ return to the matrix ==without passing through ATP synthase== (s3). The chain then runs faster: O₂ use and fuel oxidation rise, but ATP falls and the energy is lost as **heat**. ==Respiration is uncoupled from ATP synthesis== (s5).
+# Weight is a balance
+==Weight is determined by the body's energy balance== (s7): if intake equals output, weight is stable; if intake exceeds output, we gain weight; if output exceeds intake, we lose it. Weight also has a stable, homeostatic [[set point]] that varies from person to person (s8). It comes from heredity and environment: ==30 % to 50 %== of the variation in human weight is hereditary, and eating and exercise habits account for the rest (==50 % to 70 %==).
+# The gut talks to the brain
+Weight is controlled by several **peptide hormones** and by **short- and long-term** pathways that control appetite (s10). These are ==“gut–brain” peptides==: chemical signals from the gastrointestinal tract to the brain. **Short-term** regulators work over **minutes to hours**: they make us feel hungry and begin eating, or satiated and end a meal. **Long-term** regulators govern caloric intake and energy expenditure over **weeks to years** (s11).
+# Leptin, the fat-o-meter
+[[Leptin]] is the ==satiety hormone== (s12). It is secreted by **adipocytes** throughout the body, informs the brain how much body fat we have, and its level is ==proportional to one's own fat stores== (s14). Mice with a defective **ob** (obese) gene, now renamed **LEP**, lack leptin and are obese (ob/ob mice, Zhang 1994) (s15). Its name comes from Greek *leptos*, thin (s12).
+# Insulin, a weaker partner
+[[Insulin]] is another satiety hormone (s16). Secreted by **pancreatic β cells**, it has receptors in the brain and, like leptin, works as an **index of the body's fat stores**, but it has a ==weaker effect on appetite than leptin==. It also stimulates glucose and amino-acid uptake by cells, and promotes glycogen and fat synthesis (energy storage).
+# Ghrelin, the empty stomach
+[[Ghrelin]] is the ==hunger hormone== (s12, s18). It is secreted by **parietal cells in the fundus of the empty stomach** and produces the sensation of hunger. It stimulates the **hypothalamus** to secrete growth hormone–releasing hormone (**GH-RH**) and primes the body to take advantage of nutrients about to be absorbed. Its secretion ==ceases within an hour of eating==. Before a meal ghrelin outweighs leptin (hunger); after the meal leptin outweighs ghrelin (satiety) (s13). Ghrelin reaches the pituitary to release **GH** by three routes: the blood, the **vagus nerve** (nucleus of the solitary tract), and ghrelin made in the hypothalamus itself (s21).
+@chain Before and after a meal
+- empty stomach → **ghrelin ↑** → hunger, GH-RH
+- we eat → ghrelin stops **within 1 hour**
+- fat stores → **leptin** (∝ fat) + **insulin** → satiety
+- intake = output → **stable weight** around the set point
+@picture Leptin is the **fuel gauge** of the fat tank: the fuller the tank, the louder it tells the brain “enough”. Ghrelin is the **growling stomach**: loud when empty, silent within an hour of eating.
+@cya
+- Where does cyanide act, and what happens to O₂ use and ATP?
+- What does DNP do to the proton gradient, O₂ use, ATP and heat?
+- What share of the variation in human weight is hereditary?
+- Short-term vs long-term regulators: how long does each act?
+- Where is leptin made, and what is its level proportional to?
+- Is insulin a stronger or weaker appetite signal than leptin?
+- Where is ghrelin made, what does it stimulate, and when does it stop?
+@prof
+- DNP: no gradient → O₂ wasted, **heat**.
+- Cyanide: O₂ present but not used.
+- Leptin = main satiety signal; insulin weaker.
+- “Receptor for ghrelin” is enough (GHS-R).
+@goal compare <b>cyanide (inhibits)</b> and <b>DNP (uncouples)</b>, state the <b>energy balance</b> and the <b>set point (30–50 % hereditary)</b>, and place <b>ghrelin (hunger)</b>, <b>leptin</b> and <b>insulin (satiety)</b>.
+@sec Cyanide vs DNP (slides 2–5)
+key: Cyanide stops the chain; DNP lets it run but wastes the gradient as heat.
+cue: Cyanide target? | DNP mechanism? | O₂ use with each? | ATP with each? | Heat? | Main concept of each?
+tags: []
+| Effect (slide 5) | Cyanide | DNP |
+| primary target | **complex IV** | H⁺ gradient / inner membrane |
+| mechanism | ETC inhibitor | uncoupler / protonophore |
+| electron transport | ↓↓ / stops | ↑ |
+| O₂ consumption | **↓↓** | **↑** |
+| proton gradient | ↓ | ↓ |
+| ATP synthesis | **↓↓↓** | **↓↓** |
+| fuel oxidation | ↓ | ↑ |
+| heat production | not the defining effect | **↑↑** |
+| main concept | respiration **inhibited** | respiration **uncoupled** from ATP synthesis |
+box trap TRAP:
+  > Both poisons lower ATP. The question that separates them is **O₂ use**: ↓ with cyanide, **↑** with DNP.
+@sec Energy balance and set point (slides 7–9)
+key: Weight follows intake vs output, around a set point that is part hereditary.
+cue: Stable weight? | Gain? | Loss? | Set point? | % hereditary? | % environment?
+tags: []
+- [fc Balance] intake = output → **stable** · intake > output → **gain** · output > intake → **loss** (s7)
+- [fc Set point] stable, homeostatic, varies from person to person (s8)
+- [fc Heredity] **30–50 %** of the variation in weight is hereditary · **50–70 %** environment (eating, exercise habits)
+@sec Gut–brain peptides: short vs long term (slides 10–13)
+key: Hormones from the gut and fat tell the brain when to eat and how much fat is stored.
+cue: What are gut–brain peptides? | Short-term: time scale and role? | Long-term: time scale and role?
+tags: []
+| | Short-term | Long-term |
+| time scale | **minutes to hours** | **weeks to years** |
+| role | start a meal (hunger) or end it (satiety) | govern caloric intake and energy expenditure |
+| examples | ghrelin, PYY, CCK (s27) | leptin (revision lecture) |
+- [fc Gut–brain] peptide hormones = chemical signals from the **GI tract to the brain** (s10)
+- [fc Before/after] before eating ghrelin > leptin = hunger · after eating leptin > ghrelin = satiety (s13)
+@sec Leptin and insulin (slides 14–17)
+key: Leptin from fat, insulin from β cells: both report fat stores and bring satiety; leptin is stronger.
+cue: Leptin source? | Leptin level ∝? | ob/ob mice? | Insulin source? | Insulin vs leptin on appetite? | Other insulin effects?
+tags: []
+| | Leptin | Insulin |
+| source | **adipocytes** | pancreatic **β cells** |
+| tells the brain | how much fat we have · level **∝ fat stores** | index of fat stores (receptors in the brain) |
+| appetite | **satiety** (main signal) | satiety, **weaker than leptin** |
+| other | ob gene (now LEP) | ↑ glucose + amino-acid uptake · ↑ glycogen + fat synthesis (inhibits fat breakdown, revision lecture) |
+- [fc ob/ob mice] defective ob gene → **no leptin** → obese (s15)
+box mn MNEMONIC:
+  > **LEPTIN = LEAN** (*leptos* = thin): it tries to keep you thin. **GHRELIN = GRRR-lin**, the growling empty stomach.
+@sec Ghrelin, the hunger hormone (slides 18–21)
+key: Empty stomach → ghrelin → hunger and GH; it stops within an hour of eating.
+cue: Source? | Effect? | Which hypothalamic hormone? | Role for nutrients? | When does it stop? | Receptor? | 3 routes to the pituitary?
+tags: []
+- [fc Source] **parietal cells, fundus** of the **empty stomach** (s18)
+- [fc Effects] hunger · hypothalamus → **GH-RH** · primes the body to use nutrients about to be absorbed
+- [fc Stops] **within an hour of eating**
+- [fc Receptor] **GHS-R** = growth-hormone-secretagogue receptor (ghrelin receptor) (s22)
+- [fc To the pituitary] ① blood · ② **vagus nerve** → nucleus of the solitary tract · ③ hypothalamic ghrelin → **GH** (s21)
+@memo
+- Cyanide = complex IV, **O₂ use ↓**. DNP = H⁺ leak, **O₂ use ↑**, ATP ↓, heat ↑↑. ✗NOT DNP ↓ O₂ use.
+- Weight = energy balance; set point **30–50 % hereditary**.
+- Short-term = minutes–hours; long-term = weeks–years.
+- **Leptin**: adipocytes, ∝ fat, satiety. ✗NOT from the stomach.
+- **Insulin**: β cells, satiety, **weaker** than leptin. ✗NOT stronger.
+- **Ghrelin**: empty stomach (fundus), **hunger**, GH-RH, stops < 1 h after eating.
+@trap
+- {tp TRAP} DNP lowers ATP **and** raises O₂ use: the chain runs faster, the energy becomes heat.
+- {tp TRAP} Ghrelin is the **only** hunger hormone here; leptin, insulin (and PYY, CCK in B5b) all bring satiety.
+- {tp TRAP} Leptin is made by **fat**, not by the stomach; ghrelin is made by the stomach.
+@in3 Cyanide blocks complex IV and stops respiration, while DNP leaks protons past ATP synthase, so O₂ use rises but ATP falls and heat rises. Weight follows the balance of intake and output around a set point that is 30–50 % hereditary. Gut–brain peptides control appetite: ghrelin from the empty stomach brings hunger and GH, while leptin from fat (in proportion to fat stores) and, more weakly, insulin from β cells bring satiety.
+@cards
+# Poisons
+- Cyanide blocks complex {{IV}} of the electron transport chain.
+- With cyanide, O₂ consumption {{decreases}}.
+- DNP is a {{protonophore}}: it lets H⁺ bypass ATP synthase.
+- With DNP, O₂ consumption {{increases}} while ATP falls.
+- DNP turns the energy of the gradient into {{heat}}.
+- Cyanide: respiration inhibited; DNP: respiration {{uncoupled}} from ATP synthesis.
+# Balance
+- If intake exceeds output, we {{gain}} weight.
+- {{30–50}} % of the variation in human weight is hereditary.
+- Short-term appetite regulators act over minutes to {{hours}}.
+- Long-term regulators act over weeks to {{years}}.
+# Hormones
+- Leptin is secreted by {{adipocytes}}.
+- Leptin level is proportional to {{fat stores}}.
+- Insulin has a {{weaker}} effect on appetite than leptin.
+- Ghrelin is secreted by parietal cells of the {{fundus}} of the empty stomach.
+- Ghrelin stimulates the hypothalamus to secrete {{GH-RH}}.
+- Ghrelin secretion stops within an {{hour}} of eating.
+- The ghrelin receptor is called {{GHS-R}}.

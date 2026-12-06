@@ -1,0 +1,92 @@
+@where B2–B3 explained the flow. Two questions remain: if the flow falls, why does the blood pressure not fall at once? And how can we tell whether the tissues get enough oxygen? This chapter answers with Ohm's law, the Fick principle and the venous saturation (SvO₂). B5 then covers the cells in shock.
+@story
+# Pressure = flow × resistance
+Blood pressure is flow times resistance: **MAP = CO × SVR** (s15). The resistance (SVR, systemic vascular resistance) is set mainly by the arterioles. Rearranged: CO = (MAP − RAP) / SVR.
+# The hidden loss
+In !!early haemorrhage!!, the flow falls but the body tightens the arterioles a lot. Flow down × resistance up = a normal pressure. The pressure looks fine while the tissues already lack blood (s15). Hence the key message: [[a normal blood pressure does not rule out shock]].
+# Sepsis, the opposite
+In [[septic shock]] the vessels open wide and the SVR falls a lot. The heart speeds up and often pumps more, but not enough to keep the pressure up, so the MAP falls (s15).
+# The Fick principle
+The oxygen the body uses = flow × what the tissues take out of each litre: **VO₂ = CO × (CaO₂ − CvO₂)** (s19). With the slide's numbers: 250 mL/min used, 200 mL/L in the arteries, 150 mL/L in the veins → CO = 250 ÷ 50 = ==5 L/min==.
+# What the venous blood says
+The venous saturation (SvO₂) is normally ==70–75 %== (s19). When the flow falls (hypovolaemic, cardiogenic, obstructive shock), the tissues squeeze more O₂ from each litre, and the venous blood comes back emptier: [[a low SvO₂]]. When haemoglobin falls (haemorrhage), each litre also carries less: a double hit.
+# Sepsis fools the SvO₂
+In sepsis the cells cannot use the oxygen, so it passes by unused: the SvO₂ may be !!normal or even high!!, and the patient is still in shock (s19).
+@chain Early haemorrhage
+- blood lost → **CO ↓**
+- baroreflex → arterioles tighten: **SVR ↑↑**
+- MAP = CO × SVR stays **normal**
+- tissues already **under-perfused**
+- they extract more O₂ → **SvO₂ ↓**
+@picture A shop with fewer customers (flow) can keep the same takings (pressure) by raising its prices (resistance), for a while. Looking only at the takings, you would never know the shop is emptying.
+@cya
+- Write Ohm's law for the circulation. Why can the BP be normal in early haemorrhage, and why does it fall in septic shock?
+- Use the Fick principle to find the CO with the slide's numbers.
+- Is the SvO₂ low or high in each type of shock? Why can it be high in sepsis?
+@goal use MAP = CO × SVR, explain why a normal blood pressure does not rule out shock, apply the Fick principle, and read the SvO₂ in each type of shock.
+@sec Pressure = flow × resistance
+key: The body can hold the pressure normal by tightening the arterioles even while the flow is already falling.
+cue: The formula of MAP? | Why can the BP be normal in shock? | What happens to MAP in sepsis?
+tags: []
+| Formula (slide 15) | Meaning |
+| **MAP = CO × SVR** | = HR × SV × SVR |
+| **CO = (MAP − RAP) / SVR** | Ohm's law rearranged |
+---
+| | Early haemorrhage | Septic shock |
+| **CO** | !!↓!! | [[↑]] (often) |
+| **SVR** | [[↑↑]] (reflex vasoconstriction) | !!↓↓!! (vasodilation) |
+| **MAP** | **normal**: the loss is hidden | !!↓!! |
+box trap TRAP:
+  > **A normal blood pressure does NOT rule out shock** (s15).
+note: {bs BEYOND THE SLIDES} Worked example: MAP 90, RAP 5, CO 5 L/min → SVR = (90 − 5)/5 = **17 mmHg·min/L**. If the SVR halves (sepsis) and CO only rises to 7 → MAP ≈ 7 × 8.5 + 5 ≈ **65 mmHg**.
+@sec The Fick principle
+key: Oxygen used = flow × what the tissues take out; knowing two gives the third.
+cue: State the Fick principle. | Calculate CO with the slide's numbers. | What is the extraction?
+tags: []
+- [fc Formula] **VO₂ = CO × (CaO₂ − CvO₂)** (s19)
+- [fc Content] **CaO₂ = 1.34 × Hb × SaO₂** (+ a tiny dissolved part, 0.003 × PaO₂) (s19)
+- [ts Example] VO₂ 250 mL/min, CaO₂ 200 mL/L, CvO₂ 150 mL/L → **CO = 250 ÷ (200 − 150) = 5 L/min** (extraction 25 %)
+box mn MNEMONIC:
+  > **Fick and Ohm are the same idea**: a flow = a difference divided by a resistance (Ohm), or a use divided by a content gap (Fick).
+@sec What the SvO₂ tells you
+key: Low flow → the tissues extract more → low SvO₂; sepsis → the cells cannot extract → normal or high SvO₂.
+cue: Normal SvO₂? | Low or high in each shock? | Why a "double hit" in haemorrhage?
+tags: []
+| What fails (slide 19) | Effect | SvO₂ |
+| **flow ↓** (hypovolaemic, cardiogenic, obstructive) | the tissues extract more O₂ → CvO₂ and SvO₂ fall | **low** |
+| **Hb ↓** (haemorrhage) | CaO₂ drops: a **double hit** on O₂ delivery | **low** |
+| **extraction fails** (septic shock) | the cells cannot use O₂: it passes by | **normal or high** |
+- [fc Normal] SvO₂ ≈ ==70–75 %== (s19)
+note: {bs BEYOND THE SLIDES} Rough thresholds: SvO₂ < 65 % = delivery too low (haemorrhage, cardiogenic shock, anaemia); > 80 % in a patient in shock = think of sepsis.
+@memo
+- MAP = **CO × SVR**. Early haemorrhage: CO ↓, SVR ↑↑, MAP normal. ✗NOT "normal BP = no shock".
+- Septic shock: SVR ↓↓, CO often ↑, MAP ↓. ✗NOT a high SVR.
+- Fick: **VO₂ = CO × (CaO₂ − CvO₂)** → CO = 250 ÷ 50 = **5 L/min**.
+- Normal SvO₂ **70–75 %**; low flow → **low** SvO₂.
+- Sepsis: SvO₂ **normal or high**. ✗NOT always low in shock.
+@trap
+- {tp TRAP} A normal or high SvO₂ does **not** exclude shock → think of **sepsis**.
+- {tp TRAP} In haemorrhage, the fall in Hb hits twice: less flow **and** less O₂ in each litre.
+@in3 MAP = CO × SVR: in early haemorrhage the arterioles tighten so much that the pressure stays normal while the flow falls, so a normal BP does not rule out shock; in septic shock the SVR collapses and the MAP falls despite a higher CO. The Fick principle, VO₂ = CO × (CaO₂ − CvO₂), gives CO = 250 ÷ (200 − 150) = 5 L/min. The SvO₂ (normally 70–75 %) falls when the flow falls, falls further when the Hb falls, and can be normal or high in sepsis because the cells cannot use the oxygen.
+@cards
+# Ohm
+- MAP = CO × {{SVR}}.
+- The SVR is set mainly by the {{arterioles}}.
+- CO = (MAP − {{RAP}}) / SVR.
+- In early haemorrhage, the SVR {{rises}} by reflex.
+- In early haemorrhage the MAP can stay {{normal}}.
+- A normal blood pressure does {{not}} rule out shock.
+- In septic shock the SVR {{falls}}.
+- In septic shock the CO is often {{increased}}.
+# Fick
+- Fick principle: VO₂ = CO × (CaO₂ − {{CvO₂}}).
+- CaO₂ = 1.34 × {{Hb}} × SaO₂.
+- VO₂ 250 mL/min, CaO₂ 200, CvO₂ 150 mL/L → CO = {{5}} L/min.
+- Normal O₂ extraction at rest: about {{25}} %.
+# SvO₂
+- Normal SvO₂: {{70–75}} %.
+- When the flow falls, the SvO₂ {{falls}}.
+- In haemorrhage the fall in Hb is a {{double}} hit on O₂ delivery.
+- In septic shock the SvO₂ may be normal or {{high}}.
+- In sepsis the cells cannot {{use}} the oxygen.
+- Hypovolaemic, cardiogenic and obstructive shocks give a {{low}} SvO₂.

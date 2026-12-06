@@ -1,0 +1,180 @@
+@figs S3.1
+@where After the pump (C2–C3) and the fuel (C4), the **electrical system**. An irregular heart rhythm is an [[arrhythmia]]; the star of this lecture is [[atrial fibrillation]] (AF), the most common one, and its danger: a clot that flies to the brain (s2).
+@story
+# Normal electricity
+Each beat starts in the **pacemaker cells** of the [[sinoatrial node]], spreads through the atria, passes the [[atrioventricular node]], goes down the [[bundle of His]] and the [[Purkinje fibres]], and spreads down and to the left through the ventricles. This **orderly** depolarisation draws the ECG (s7–9).
+# Reading the ECG
+The ECG is a graph of **voltage** (y axis) against **time** (x axis). The !!P wave = depolarisation of the atria!! (the right atrium slightly first). The !!QRS = depolarisation of the ventricles!!, ==0.08–0.12 s== in adults; longer = a **wide QRS** (s10–13).
+# What the patient feels
+Heart: chest pain, tachycardia and irregular heart rate, flutters, swollen legs (right HF). General: very tired even after rest, stressed, dizzy or faint, mental confusion. And !!some have no symptoms at all!!: "you may have it and not know it" (s4–6, s19).
+# Atrial fibrillation
+The sinus node is **inhibited**: migrating wavelets of **re-entrant** activation sweep the atria. ECG: !!no P waves, irregularly irregular QRS!!; atrial rate 350–600/min. ≈ 59 million people had AF in 2019, and the number should rise by more than 60 % by 2050 (s3, s15–16, s27).
+# Why AF happens
+**Structural heart disease**: long-standing **hypertension** (atrial enlargement, fibrosis), **coronary artery disease** (ischaemia, scarring), **valve disease, especially mitral**, heart failure and cardiomyopathy (s17–18, s29).
+# Why AF is dangerous
+The quivering atria do not empty: blood **stagnates** in the [[left atrial appendage]]. With [[Virchow's triad]] (stasis + endothelial injury + hypercoagulability), a clot forms, breaks off and travels to the brain: !!embolic stroke!!, a risk ×5. **Atrial flutter** (sawtooth waves) is a little less risky but !!not benign!! (s19–28).
+@chain Atrial fibrillation, step by step
+- **sick atrium**: hypertension, mitral disease, CAD, HF
+- sinus node inhibited → **chaotic re-entry** (350–600/min)
+- ECG: **no P waves**, irregularly irregular QRS
+- blood **stagnates** in the left atrial appendage
+- clot → **embolus** → carotid → **stroke**
+@picture The SA node is the **conductor of an orchestra**. In AF, every musician in the atria plays his own tune: noise instead of music. The atria quiver instead of squeezing, and the blood pools in a corner (the appendage), where clots form.
+@cya
+- Trace the normal conduction pathway, from the SA node to the ventricles.
+- What do P, QRS and T represent? Normal QRS duration? What is a wide QRS?
+- Heart symptoms vs general symptoms of AF. Can AF be silent?
+- Two ECG signs of AF. Atrial rate?
+- 4 structural causes of AF. 3 ways coronary disease leads to AF.
+- Virchow's triad? Where does the clot form in AF, and what does it cause?
+- Flutter vs AF: 6 differences. Is flutter benign?
+@prof
+- RT23 Q9: arrhythmia = **uncoordinated** atrial and ventricular contractions from a **conduction defect**; fibrillation = rapid, irregular, out of phase, **the SA node no longer controls the rate**; AF **does** cause clots; ventricular fibrillation is **life-threatening**.
+- In class: the 3 typical symptoms are **tachycardia, irregular heart rate, flutters** (palpitations).
+- In class: stroke is "**the obsession of the doctor**" in AF.
+@goal trace the <b>conduction pathway</b>, read <b>P–QRS–T</b>, describe <b>atrial fibrillation</b> (ECG, causes, symptoms), explain why it causes <b>stroke</b>, and tell it from <b>atrial flutter</b>.
+@sec Definition and burden (slides 2–3, 30–31)
+key: Arrhythmia = an irregular heart rhythm. AF is the most common clinically significant arrhythmia worldwide, and it grows with age.
+cue: Define arrhythmia. | Most common one? | AF in 2010, 2019, 2050? | AF : flutter ratio?
+tags: [["ex", "asked 1×"]]
+- [fc Arrhythmia] an **irregular heart rhythm** · __uncoordinated atrial and ventricular contractions caused by a defect in the conduction system__ (RT23)
+- [fc Atrial fibrillation] the **most common clinically significant arrhythmia** worldwide
+| Year | People with AF |
+| 2010 | ==33.5 million== |
+| 2019 | almost ==59 million== |
+| 2050 | projected to increase by ==> 60 %== |
+- [ts AF vs flutter] AF ≈ 50–60 million people, flutter ≈ 2–6 million: ratio ==≈ 9 : 1== · AF prevalence rises steeply with **age** (≥ 80 years)
+@sec The conduction pathway (slides 7–9, 14)
+key: SA node (pacemaker) → atria → AV node → bundle of His → Purkinje fibres → down and to the left through the ventricles. This orderly pattern gives the ECG.
+cue: 5 steps of the pathway, in order? | What does the orderly pattern produce?
+tags: []
+flow: !SA node (pacemaker) > atria > AV node > bundle of His > Purkinje fibres > ventricles
+- [fc Orderly] a healthy heart has an **orderly progression of depolarisation** during each heartbeat → the characteristic **ECG tracing**
+- [sg Details (s14)] internodal pathways from SA to AV node · His bundle splits into right and left **bundle branches** · the **PR interval** covers atria + AV node + His + branches
+@sec The ECG: P, QRS, T (slides 10–13)
+key: Voltage against time. P = atria depolarise. QRS = ventricles depolarise (0.08–0.12 s; longer = wide). T = ventricles repolarise.
+cue: Axes? | P wave: what, which atrium first, where does it start? | QRS: what, normal duration, wide? | 6 steps of one cycle?
+tags: []
+| Wave | Meaning |
+| **P** | __depolarisation of the atria__: a summation wave of both atria · the **right** atrium depolarises slightly earlier (the wave starts in the SA node, high in the right atrium) |
+| **QRS** | __depolarisation of the ventricles__ (almost simultaneous) · from the end of the PR interval to the end of the S wave · ==0.08–0.12 s== in adults · longer = **wide QRS** |
+| **T** | **repolarisation** of the ventricles |
+1. Atrial depolarisation begins.
+2. Atrial depolarisation complete: **atria contracted**.
+3. Ventricles begin to depolarise at the **apex**; atria repolarise (relaxed).
+4. Ventricular depolarisation complete: **ventricles contracted**.
+5. Ventricles begin to repolarise at the apex.
+6. Ventricular repolarisation complete: **ventricles relaxed**.
+box clin IN CLASS:
+  > QRS 0.08–0.12 s: a wide QRS is **always pathological**. A long PR = the impulse is blocked between atria and ventricles.
+@sec Symptoms (slides 4–6, 19)
+key: Heart symptoms, general symptoms, or none at all. AF can be silent and still raise the stroke risk 5 times.
+cue: 4 heart symptoms? | 4 general symptoms? | Third column? | Stroke risk?
+tags: []
+| The heart | General | None |
+| chest pain | very tired, even after sleeping or resting | **no symptoms**: "you may have it and not know it" |
+| **tachycardia, irregular heart rate** | feeling stressed | stroke risk ==× 5== |
+| **flutters** (fluttering sensation in the chest) | dizzy or faint feeling | |
+| swelling of the legs (right heart failure) | mental confusion | |
+- [sg Also (s19)] shortness of breath · fatigue and weakness · light-headedness
+box clin IN CLASS:
+  > 3 typical symptoms: **tachycardia, irregular heart rate, flutters** (palpitations). Chest pain → think coronary disease; swollen legs → right HF.
+@sec Atrial fibrillation: mechanism and ECG (slides 15–16)
+key: The sinus node is inhibited; migrating wavelets of re-entrant activation replace its coordinated activity. ECG: no P waves, irregularly irregular QRS.
+cue: Sinus rhythm vs AF: who drives the atria? | 2 ECG signs? | Why is the pulse irregular?
+tags: [["ex", "asked 1×"]]
+| | Sinus rhythm | Atrial fibrillation |
+| driver | **sinus node** | sinus node **inhibited** |
+| atrial activity | **coordinated** over the atria | **migrating wavelets** of **re-entrant** activation |
+| ECG | regular, one P before each QRS | **no distinct P waves**, **irregularly irregular** QRS |
+- [fc Fibrillation] __a rapid and irregular, out-of-phase contraction where the SA node is no longer controlling the heart rate__ (RT23)
+- [ts Pulse] only some of the chaotic impulses pass the AV node → the ventricles beat **irregularly irregular** {bs BEYOND THE SLIDES}
+@sec Causes of AF (slides 17–18, 29)
+key: Structural heart disease: hypertension, coronary artery disease, valve disease (especially mitral), heart failure or cardiomyopathy.
+cue: 4 structural causes? | Which valve? | CAD → AF: 3 paths?
+tags: []
+| Cause | How |
+| long-standing **hypertension** | atrial **enlargement**, **fibrosis** |
+| **coronary artery disease** | ischaemia, **scarring** |
+| **valvular disease** | especially the **mitral** valve: narrowed mitral valve (stenosis) or mitral regurgitation → left atrium stretched |
+| heart failure / cardiomyopathy | |
+---
+| CAD → path | → leads to |
+| ↑ fibrosis + electrical heterogeneity (shorter refractoriness, atrial dilation) | **re-entry** formation |
+| altered Ca²⁺ and Na⁺ handling (↑ diastolic Ca²⁺, ↑ NCX current, ↑ automaticity) | **focal ectopic** activity |
+| altered autonomic system (↑ parasympathetic, ↓ sympathetic outflow) | **neural remodelling** |
+@sec AF → clot → stroke (slides 20–25)
+key: The quivering atrium does not contract: blood stagnates in the left atrial appendage. Stasis + endothelial injury + hypercoagulability (Virchow) → clot → embolus → stroke.
+cue: Where does the clot form? | Virchow's triad? | Why does a normal vessel not clot? | Path of the embolus?
+tags: [["ex", "asked 1×"]]
+- [cs Where] the **left atrial appendage**: blood **stagnates** there, clots form → **embolic stroke**
+| Virchow's triad | Meaning |
+| **endothelial injury** | damage to the blood vessel wall |
+| **abnormal blood flow** | **stasis** or turbulence inside the vessel |
+| **hypercoagulability** | increased tendency of the blood to clot |
+- [sg Normal] the vascular endothelium normally provides an **antithrombotic** surface (NO, PGI₂, thrombomodulin)
+- [tr Stroke] the clot (embolus) leaves the left atrium → aorta → **common carotid** → internal carotid → cerebral artery → **brain tissue death** · __AF does cause clots__ ("never" is false)
+- [ts Approach] AF-associated stroke = a **dynamic cycle**: causality assessment → rhythm detection → prevention → reassessment when treatment fails
+box clin IN CLASS:
+  > Clot in the left atrial appendage → aorta → its first branches, the carotids → **stroke, "the obsession of the doctor"** → prevent clots with drugs.
+@sec Atrial flutter vs atrial fibrillation (slides 26–28)
+key: Flutter = one organised re-entrant circuit, 250–350/min, sawtooth F waves. AF = chaotic, 350–600/min, no P waves. Both can cause stroke: flutter is not benign.
+cue: Electrical activity? | Atrial rate? | Ventricular response? | ECG hallmark? | Symptoms? | Stroke risk?
+tags: [["ex", "asked 1×"]]
+| Feature | Atrial flutter | Atrial fibrillation |
+| electrical activity | **organised**, rapid re-entrant circuit | **chaotic**, disorganised impulses |
+| atrial rate | ==250–350/min== | ==350–600/min== |
+| ventricular response | often **regular** | **irregularly irregular** |
+| ECG hallmark | "**sawtooth**" F waves | **absence of P waves**, irregularly irregular QRS |
+| symptoms | palpitations, fatigue, dyspnoea, often milder | palpitations, fatigue, dyspnoea |
+| stroke risk | increased (slightly lower than AF) | **high** |
+- [tr Not benign] AF is generally more dangerous for long-term thromboembolism, **but both can cause stroke** → flutter should **not be regarded as a benign form of AF**
+- [sg Ventricular fibrillation] __life-threatening__ (RT23) {bs BEYOND THE SLIDES}
+box clin IN CLASS:
+  > Flutter: organised F waves, milder symptoms, but **not benign**: stroke risk almost as high, and it can turn into AF → treat it the same.
+box clin WHO SETS THE HEART RATE:
+  > {bs BEYOND THE SLIDES} Sympathetic (noradrenaline) → the SA node fires faster → ↑ heart rate and contractility. Parasympathetic (vagus, acetylcholine) → ↓ heart rate, slower AV node. Pacemakers: SA node 60–100/min > AV node 40–60 > Purkinje 20–40: the fastest one leads.
+@memo
+- Conduction: SA → atria → AV → His → Purkinje.
+- P = atria depolarise · QRS = ventricles depolarise, 0.08–0.12 s (longer = wide).
+- AF = **no P waves** + **irregularly irregular** QRS, 350–600/min.
+- Causes: hypertension, CAD, mitral disease, HF.
+- Danger: clot in the **left atrial appendage** → stroke (×5). ✗NOT "AF never causes clots".
+- Flutter: sawtooth, 250–350/min, often regular. ✗NOT benign.
+- Fibrillation: the SA node no longer controls the rate.
+@trap
+- {tp TRAP} AF does cause atrial clots; "AF never causes clotting" is false.
+- {tp TRAP} Flutter is not a benign form of AF: it can also cause stroke.
+- {tp TRAP} The P wave is atrial depolarisation, not atrial contraction; the QRS is ventricular depolarisation.
+- {cl CLINIC} AF can be silent: a stroke may be its first sign.
+@in3 Each beat normally runs from the SA node through the atria, the AV node, the bundle of His and the Purkinje fibres, drawing the P wave (atrial depolarisation), the QRS (ventricular depolarisation, 0.08–0.12 s) and the T wave. In atrial fibrillation, the most common significant arrhythmia, the sinus node is overruled by chaotic re-entrant wavelets (350–600/min), so the ECG shows no P waves and an irregularly irregular QRS; it grows from hypertension, coronary disease, mitral valve disease and heart failure, and may cause palpitations, tachycardia, fatigue, or nothing. Blood stagnating in the left atrial appendage forms a clot (Virchow's triad) that can travel to the brain and cause a stroke, five times more often; atrial flutter (organised, sawtooth, 250–350/min) carries a lower but real stroke risk and is not benign.
+@cards
+# Conduction and ECG
+- The heart's pacemaker is the {{sinoatrial}} node.
+- After the AV node, the impulse goes down the bundle of {{His}}.
+- The last part of the conduction system is the {{Purkinje}} fibres.
+- The ECG plots voltage against {{time}}.
+- The P wave is the depolarisation of the {{atria}}.
+- The {{right}} atrium depolarises slightly before the left.
+- The QRS complex is the depolarisation of the {{ventricles}}.
+- A normal QRS lasts {{0.08–0.12}} s in adults.
+- A QRS longer than 0.12 s is a {{wide}} QRS complex.
+# Atrial fibrillation
+- An irregular heart rhythm is an {{arrhythmia}}.
+- The most common clinically significant arrhythmia is {{atrial fibrillation}}.
+- About {{59}} million people had AF in 2019.
+- In AF, the sinus node is {{inhibited}} by re-entrant wavelets.
+- AF on the ECG: no {{P waves}} and an irregularly irregular QRS.
+- The atrial rate in AF is {{350–600}}/min.
+- In fibrillation, the {{SA}} node no longer controls the heart rate.
+# Causes and stroke
+- AF is especially linked to disease of the {{mitral}} valve.
+- Long-standing hypertension causes atrial enlargement and {{fibrosis}}.
+- In AF, clots form in the left atrial {{appendage}}.
+- Stasis + endothelial injury + hypercoagulability = {{Virchow's}} triad.
+- AF raises the stroke risk about {{5}} times.
+# Flutter
+- Atrial flutter gives "{{sawtooth}}" F waves.
+- The atrial rate in flutter is {{250–350}}/min.
+- Atrial flutter is not {{benign}}: it can also cause stroke.
+- AF is about {{9}} times more common than flutter.

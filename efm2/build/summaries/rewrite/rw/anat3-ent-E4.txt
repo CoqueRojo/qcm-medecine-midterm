@@ -1,0 +1,122 @@
+@where Deep in the petrous bone, medial to the middle ear, lies the **labyrinth**: a bony shell with a membranous copy inside, bathed in two fluids. It does __hearing (cochlea) and balance (vestibule + canals)__. Nearly every exam question asks **which part is bony, which is membranous, and which fluid is where**.
+@story
+# A balloon inside a tunnel
+The [[bony labyrinth]] is a set of cavities dug in the petrous bone. Inside it floats a thin, closed copy of the same shape, the [[membranous labyrinth]]. There are **2 fluids** and no air: **endolymph inside** the membranous labyrinth, **perilymph between** it and the bone.
+# Three bony parts in a row
+From front to back the bony labyrinth has: the **cochlea** (hearing), the **vestibule** in the middle, just medial to the middle ear, and the **3 semicircular canals** behind. So the cochlea lies **in front of** the vestibule.
+# Four membranous parts inside them
+Each bony part holds a membranous part: the **cochlear duct** in the cochlea; two sacs, the **saccule** and the **utricle**, in the vestibule; and **3 semicircular ducts** in the canals. The front part (cochlear duct) is for hearing; the back part (saccule, utricle, ducts) is for balance.
+# The snail
+The bony cochlea is a tube of ==30 mm== coiled around a bony axis, the [[modiolus]]. A thin bony shelf, the [[spiral lamina]], splits the tube into a **scala vestibuli** above and a **scala tympani** below. The two meet at the tip of the snail, the [[helicotrema]]. The cochlear duct lies between them.
+# Three receptors for three jobs
+The [[organ of Corti]], in the cochlear duct, hears. The [[maculae]], in the utricle and saccule, sense **gravity and straight-line movement** (static balance). The [[ampullary crests]], in the swellings of the semicircular ducts, sense **rotation** (kinetic balance).
+# One nerve, two branches
+Nerve VIII splits in the **internal acoustic meatus** into the **cochlear nerve** (front) and the **vestibular nerve** (back). The labyrinth is fed by one small artery, the **labyrinthine artery**. Damage to the inner ear gives **deafness** and **vertigo**.
+@chain From vibration to nerve signal
+- Stapes pushes the **oval window**
+- Wave in the **perilymph** (scala vestibuli)
+- **Basilar membrane** moves Corti
+- **Inner hair cells** make the signal
+- **Cochlear nerve** (VIII)
+@picture A **snail shell, a small room and three hoops** cut in hard rock (bony labyrinth), filled with salty water (perilymph). Inside floats a thin **balloon** of the same shape (membranous labyrinth), filled with another fluid (endolymph). The snail part listens; the room and the hoops feel gravity and spinning.
+@cya
+- Which fluid is inside the membranous labyrinth, which outside? Is there any air?
+- Name the 3 bony parts and the 4 membranous parts, and where each membranous part lies.
+- Which receptor serves hearing, static balance, kinetic balance?
+@goal describe the bony labyrinth (cochlea, vestibule, canals), the membranous labyrinth (cochlear duct, saccule, utricle, ducts) and their fluids, the 3 receptors, the nerves and the artery.
+@sec Two labyrinths, two fluids
+key: The bony labyrinth (perilymph) holds the membranous labyrinth (endolymph).
+cue: Bony vs membranous: parts and fluid? | Where does the bony labyrinth come from? | Front vs back labyrinth?
+tags: [["ex", "◎ asked 6×"]]
+| | Bony labyrinth | Membranous labyrinth |
+| **what** | cavities in the **petrous** bone (from the [[otic capsule]]) | closed sacs and ducts, __inside__ the bony one |
+| **parts** | **cochlea** · **vestibule** · **3 semicircular canals** | **cochlear duct** · **saccule** · **utricle** · **3 semicircular ducts** |
+| **fluid** | __perilymph__ (between bone and membrane) | __endolymph__ (inside) |
+- [fc Front labyrinth] cochlear duct = **hearing**
+- [fc Back labyrinth] __utricle + saccule + ducts = balance__ (+ endolymphatic duct and sac)
+- [fc No] ✗NOT air, ✗NOT CSF inside
+@sec The bony cochlea
+key: A 30 mm tube coiled around the modiolus; the spiral lamina makes the scala vestibuli above and the scala tympani below.
+cue: Length and turns? | What is the modiolus? | Which scala is above? | Which scala ends at the round window?
+tags: [["ex", "◎ asked 3×"]]
+fig: S2.1
+- [fc Place] __in front of the vestibule__ · its basal turn bulges into the middle ear = the **promontory**
+- [fc Size] tube ==30 mm== long, ==1–2 mm== wide
+- [fc Turns] __2½__ (slides 9, 33) or 2¾ (slides 11, 23): CHECK WITH PROF
+- [fc Modiolus] bony cone in the axis · its base faces the **internal acoustic meatus** (holes for the cochlear nerve)
+- [fc Spiral lamina] bony shelf → __scala vestibuli ABOVE__ · __scala tympani BELOW__ · they meet at the apex: [[helicotrema]]
+- [fc Basal ends] scala vestibuli → vestibule (oval window) · scala tympani → **round window** + [[cochlear aqueduct]] (perilymph ↔ CSF)
+@sec Vestibule and semicircular canals
+key: A central room with the oval window; 3 canals at right angles that open into it by 5 holes.
+cue: What closes the oval window? | The planes of the 3 canals? | Why 5 openings, not 6?
+tags: [["ex", "◎ asked 2×"]]
+- [fc Vestibule] central oval room between cochlea (front) and canals (back), **medial to the middle ear**
+- [fc Oval window] in its lateral wall, closed by the **stapes footplate + annular ligament**
+- [fc 3 canals] **anterior** and **posterior**: vertical · **lateral**: horizontal · at ==90°== to each other · each about ==2/3== of a circle with **one ampulla** (swelling)
+- [fc 5 openings] the plain ends of the anterior and posterior canals merge into one, the [[crus commune]] → 3 ampullae + crus commune + plain end of the lateral canal = __5 openings__ into the vestibule (utricle)
+@sec Membranous labyrinth and its receptors
+key: Cochlear duct, saccule, utricle and 3 ducts are all linked; each holds a receptor.
+cue: How are the parts linked? | Which receptor lies where, and what does it sense?
+tags: [["ex", "◎ asked 4×"]]
+- [fc Where] **cochlear duct** in the cochlea · **saccule** (small, round) + **utricle** (oblong, larger) in the vestibule · **3 ducts** in the canals
+- [fc Links] cochlear duct → saccule by the [[ductus reuniens]] · saccule ↔ utricle by a Y-shaped duct → [[endolymphatic duct and sac]] · utricle ↔ 3 ducts by __5 openings__
+| Receptor | In | Senses | Nerve |
+| __organ of Corti__ | **cochlear duct** | **hearing** | cochlear |
+| [[maculae]] | saccule + utricle | **static** balance (gravity) | vestibular |
+| [[ampullary crests]] | semicircular ducts | **kinetic** balance (rotation) | vestibular |
+@sec Cochlear duct and organ of Corti
+key: The cochlear duct runs between the two scalae; Corti sits on its floor, the basilar membrane.
+cue: Where is the cochlear duct? | What does Corti sit on? | Inner vs outer hair cells?
+tags: []
+fig: S5.1
+- [fc Cochlear duct] the front, spiral part of the membranous labyrinth · ==30 mm== · **between scala vestibuli and scala tympani**
+- [fc Corti] on the **basilar membrane**: hair cells with stereocilia under the [[tectorial membrane]] + supporting cells
+- [fc Inner hair cells] the true receptors: **turn movement into a nerve signal** · about ==45,000== afferent fibres = ==90–95 %== of the cochlear nerve
+- [fc Outer hair cells] receive **efferent** fibres · contract → tune the inner cells, sharpen **frequency selectivity**
+@sec Nerves and vessels
+key: VIII splits into a front cochlear nerve and a back vestibular nerve; one labyrinthine artery.
+cue: Where does VIII split? | The branches of the vestibular nerve? | Where does the labyrinthine artery come from?
+tags: [["ex", "◎ asked 1×"]]
+- [fc VIII] splits in the **internal acoustic meatus** into a **front cochlear** and a **back vestibular** nerve · the meatus carries __both__ (and VII)
+- [fc Cochlear nerve] → **spiral ganglion** in the modiolus → cochlear nuclei
+- [fc Vestibular nerve] **superior** branch: utricle + anterior and lateral ampullae · **inferior** branch: saccule · **posterior ampullary** nerve
+- [ts Artery] [[labyrinthine artery]] · CHECK WITH PROF: slide 35 lists the "ACM", the AICA or the basilar trunk; classic texts say the AICA
+- [sg Clinic] **deafness**, **vertigo**
+@memo
+- **Endolymph inside** the membranous labyrinth, **perilymph** between it and the bone. ✗NOT 3 fluids, ✗NOT CSF, ✗NOT air.
+- Utricle and saccule are **membranous**. ✗NOT bony.
+- Scala vestibuli **above**, scala tympani **below**.
+- The canals open into the **utricle** (vestibule). ✗NOT the saccule.
+- The inner ear does hearing **and balance**. ✗NOT hearing only.
+- The internal acoustic meatus carries **both** branches of VIII.
+@trap
+- {tp TRAP} "The bony cochlea houses Corti" is marked **false** in BANK23: Corti is in the **membranous** cochlea (cochlear duct). "The cochlea contains only perilymph" is also false: it holds endolymph too.
+- {cw CHECK WITH PROF} 2½ vs 2¾ turns of the cochlea; origin of the labyrinthine artery.
+@in3 The bony labyrinth (cochlea in front, vestibule, 3 canals behind) is full of perilymph and holds the membranous labyrinth (cochlear duct, saccule, utricle, 3 ducts), full of endolymph. The organ of Corti in the cochlear duct hears, the maculae of utricle and saccule sense gravity, the ampullary crests sense rotation. Nerve VIII splits in the internal acoustic meatus into the cochlear and vestibular nerves; the labyrinthine artery feeds it all.
+@cards
+# Labyrinths and fluids
+- The membranous labyrinth is filled with {{endolymph}}.
+- Between the bony and membranous labyrinths is the {{perilymph}}.
+- The 3 parts of the bony labyrinth: cochlea, vestibule and {{semicircular canals}}.
+- The cochlea lies {{in front of}} the vestibule.
+- The utricle, saccule and ducts form the {{posterior}} labyrinth, for balance.
+- The utricle and saccule lie in the bony {{vestibule}}.
+# Cochlea
+- The bony axis of the cochlea is the {{modiolus}}.
+- The spiral lamina makes the scala vestibuli above and the {{scala tympani}} below.
+- The two scalae meet at the apex: the {{helicotrema}}.
+- The scala tympani ends at the {{round}} window.
+- The basal turn of the cochlea makes the {{promontory}}.
+- The cochlear tube is about {{30 mm}} long.
+# Vestibule and canals
+- The oval window is closed by the {{stapes}} footplate.
+- The lateral semicircular canal lies in the {{horizontal}} plane.
+- The semicircular canals open into the vestibule by {{5}} openings.
+- The joined ends of the anterior and posterior canals form the {{crus commune}}.
+# Receptors and nerves
+- The organ of Corti lies in the {{cochlear duct}}.
+- The maculae sense {{static}} balance.
+- The ampullary crests sense {{kinetic}} balance (rotation).
+- The organ of Corti sits on the {{basilar}} membrane.
+- The true hearing receptors are the {{inner}} hair cells.
+- Nerve VIII splits in the {{internal acoustic meatus}}.

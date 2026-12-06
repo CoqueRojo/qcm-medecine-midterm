@@ -1,0 +1,119 @@
+@where C1–C6 explained how breathing works, link by link. This chapter starts the second part of the lecture: how to examine breathing at the bedside and what each measurement means. C8 then uses these tools to find the cause of low oxygen.
+@story
+# Three levels to check
+The assessment follows the chain in three levels: **level 1** conducts the air (airway: mouth, nose, larynx), **level 2** ventilates and exchanges gas (lungs), **level 3** transports O₂ (blood). The toolbox: bedside exam, airway endoscopy, lung function tests, gas exchange monitors, and imaging (s45).
+# Level 1: listen to the noise
+A harsh noise on breathing in, [[stridor]], means the ==upper airway== is narrowed; a [[wheeze]] means the lower airways. Red flags: **drooling, stridor at rest, rapidly worsening obstruction** → emergency (s46). Persistent stridor or hoarseness, a suspected foreign body or stenosis call for an endoscopy (s46, s47).
+# Level 2: look, then listen
+Count the rate (**tachypnoea > 20/min**), read the pattern (Kussmaul, Cheyne–Stokes), watch the work of breathing (accessory muscles, retractions, pursed lips), then percuss (dull vs hyper-resonant) and listen (wheeze, fine or coarse crackles, pleural rub) (s48).
+# Spirometry: four volumes
+A spirometer measures the air you blow in and out. Four volumes: **tidal volume** (≈ 500 mL), **inspiratory reserve**, **expiratory reserve**, and the **residual volume**, the air that always stays inside (s49).
+# Four capacities
+Capacities are sums of volumes: **TLC** ≈ 6 L (all four), **VC** ≈ 4.5–5 L, **FRC** = ERV + RV, **IC** = VT + IRV. Anything that contains the residual volume (RV, FRC, TLC) ==cannot be measured by simple spirometry==: it needs body plethysmography or gas dilution (s50, s51).
+# Two monitors, two questions
+**Pulse oximetry** (SpO₂, normal ≥ 95 %) answers "is there enough **oxygen**?". **Capnography** (ETCO₂, normal 35–45 mmHg) answers "is there enough **ventilation**?". A patient on O₂ can show a normal SpO₂ while PaCO₂ keeps rising: only capnography or an **arterial blood gas** will show it (s52, s53).
+@chain An oximeter that lies
+- patient with COPD gets **high-flow O₂**
+- SpO₂ **98 %**: looks reassuring
+- but ventilation is falling
+- **PaCO₂ rises** silently
+- SpO₂ says nothing about CO₂ → check **ETCO₂ or ABG**
+@picture SpO₂ is the **fuel gauge**, ETCO₂ is the **exhaust pipe**. A full tank tells you nothing about whether the engine is breathing out its fumes.
+@cya
+- Name the three levels of respiratory assessment.
+- Stridor or wheeze: which one means the upper airway? Give the red flags.
+- Define the 4 volumes and the 4 capacities. Which ones can simple spirometry not measure?
+- What does SpO₂ tell you, and what are its limits? What does ETCO₂ tell you?
+@goal follow the three levels of assessment, recognise the airway red flags, define every lung volume and capacity, and know what SpO₂, ETCO₂ and the blood gas each tell you.
+@sec Level 1: the upper airway
+key: Stridor is the upper airway, wheeze is the lower airways; drooling or stridor at rest is an emergency.
+cue: Symptoms of upper airway disease? | Stridor vs wheeze? | Red flags? | When to do an endoscopy?
+tags: []
+- [fc Symptoms] noisy breathing, stridor, voice change, painful swallowing, choking, snoring or sleep apnoeas (s46)
+- [fc Look and listen] mouth opening, tongue, tonsils, nose, position of the trachea; **stridor (upper airway)** vs **wheeze (lower airways)**
+- [tp Red flags] **drooling, stridor at rest, rapidly worsening obstruction → emergency**
+- [fc Endoscopy] persistent stridor or hoarseness without a clear cause; suspected foreign body, stenosis or vocal cord dysfunction; airway planning before surgery in high-risk patients (s46, s47)
+@sec Level 2: the lungs
+key: Rate and pattern first, then the work of breathing, then percussion and auscultation.
+cue: Tachypnoea threshold? | Kussmaul? Cheyne–Stokes? | Signs of work of breathing? | What do you listen for?
+tags: []
+| Look for (slide 48) | What you find | Meaning |
+| **rate** | **tachypnoea**: RR > 20/min | — |
+| **pattern** | **Kussmaul**: deep, fast breathing | metabolic acidosis |
+| **pattern** | **Cheyne–Stokes**: breaths that grow and fade, with pauses | heart failure, brain injury |
+| **work of breathing** | accessory muscles, retractions, pursed lips | the patient is struggling |
+| **chest exam** | symmetry of expansion; percussion **dull** vs **hyper-resonant** | — |
+| **auscultation** | breath sounds, wheeze, crackles (fine vs coarse), pleural rub | — |
+@sec Lung volumes and capacities
+key: Four volumes add up to four capacities; anything that contains the residual volume escapes the spirometer.
+cue: Define the 4 volumes. | Give the 4 capacities as sums, with TLC and VC values. | Which ones need plethysmography?
+tags: []
+| Volume (slide 49) | Definition |
+| **tidal volume** (VT) | air moved in one normal breath (≈ **500 mL**) |
+| **inspiratory reserve** (IRV) | extra air you can breathe **in** after a normal inspiration |
+| **expiratory reserve** (ERV) | extra air you can breathe **out** after a normal expiration |
+| **residual volume** (RV) | air left in the lungs after a **maximal** expiration: not measurable by spirometry |
+---
+| Capacity (slide 50) | = sum of | Value / note |
+| **TLC** (total lung capacity) | all four volumes | ≈ **6 L** |
+| **VC** (vital capacity) | IRV + VT + ERV | ≈ **4.5–5 L**; FVC = VC measured with a forced expiration |
+| **FRC** (functional residual capacity) | ERV + RV | air left after a normal expiration |
+| **IC** (inspiratory capacity) | VT + IRV | — |
+box trap ⚠ TRAP:
+  > **RV, FRC and TLC** need body **plethysmography** or **gas dilution**, not simple spirometry: they all contain the residual volume (s50).
+box mn MNEMONIC:
+  > A **capacity** is always **two or more volumes** added together; a **volume** is never split.
+@sec Monitors, blood gas and imaging
+key: SpO₂ tells you about oxygen, ETCO₂ about ventilation; only the blood gas gives both with the pH.
+cue: Normal SpO₂? Its limits? | Normal ETCO₂, and how it relates to PaCO₂? | Where is an ABG taken? | A-lines vs B-lines?
+tags: []
+| Tool (slides 52–55) | Tells you | Key facts |
+| **pulse oximetry** (SpO₂) | **oxygenation** | estimates SaO₂; normal **≥ 95 %**. Less accurate with poor perfusion, movement, **CO (falsely normal)** and dark skin (may over-read). **Says nothing about CO₂** |
+| **capnography** (ETCO₂) | **ventilation** | exhaled CO₂ breath by breath; normal **35–45 mmHg**, about 2–5 mmHg **below PaCO₂**; the gap ↑ with **dead space** |
+| **arterial blood gas** (ABG) | both, with the pH | **radial artery** (after a pulse is found) or **femoral artery** |
+| **imaging** | structure | chest X-ray and CT (e.g. rounded atelectasis); lung ultrasound: **A-lines**, and **B-lines** (e.g. pulmonary oedema) |
+box trap ⚠ TRAP:
+  > A patient on O₂ can have a **normal SpO₂** and a **rising PaCO₂** (s52).
+- {bs BEYOND THE SLIDES} A-lines are the normal pattern of an aerated lung on ultrasound.
+note: How to read a spirogram (obstruction vs restriction, bronchodilator test ≥ 12 % and ≥ 200 mL) is in C9.
+@memo
+- Stridor = **upper** airway; wheeze = **lower** airways. ✗NOT the other way round.
+- Red flags: **drooling, stridor at rest, rapidly worsening** obstruction.
+- Tachypnoea: RR **> 20/min**.
+- TLC ≈ **6 L**; VC = IRV + VT + ERV ≈ **4.5–5 L**; FRC = **ERV + RV**; IC = **VT + IRV**.
+- RV, FRC, TLC: **not** measurable by simple spirometry (plethysmography, gas dilution).
+- SpO₂ ≥ **95 %** = oxygenation; ETCO₂ **35–45** mmHg = ventilation. ✗NOT SpO₂ for CO₂.
+@trap
+- {tp TRAP} FRC is ERV + RV, not ERV + VT.
+- {tp TRAP} In CO poisoning SpO₂ is falsely normal.
+- {tp TRAP} ETCO₂ is a little **below** PaCO₂ (2–5 mmHg); a bigger gap means more dead space.
+@in3 The assessment checks three levels: airway (stridor = upper, wheeze = lower; drooling, stridor at rest or rapid worsening = emergency), lungs (tachypnoea > 20/min, Kussmaul, Cheyne–Stokes, work of breathing, percussion, crackles) and blood. Spirometry measures VT (≈ 500 mL), IRV and ERV; capacities are sums (TLC ≈ 6 L, VC ≈ 4.5–5 L, FRC = ERV + RV, IC = VT + IRV), and RV, FRC and TLC need plethysmography or gas dilution. SpO₂ (≥ 95 %) reports oxygenation and says nothing about CO₂; ETCO₂ (35–45 mmHg, 2–5 below PaCO₂) reports ventilation; the ABG gives both with the pH.
+@cards
+# Exam
+- A harsh noise on inspiration from the upper airway is {{stridor}}.
+- A wheeze comes from the {{lower}} airways.
+- Drooling, stridor at rest and rapidly worsening obstruction are an {{emergency}}.
+- Tachypnoea is a respiratory rate above {{20}}/min.
+- Deep, fast breathing in metabolic acidosis is {{Kussmaul}} breathing.
+- Signs of work of breathing: accessory muscles, retractions and {{pursed}} lips.
+# Volumes
+- Tidal volume is about {{500}} mL.
+- Air left in the lungs after a maximal expiration is the {{residual}} volume.
+- Extra air you can breathe out after a normal expiration is the {{expiratory reserve}} volume.
+# Capacities
+- Total lung capacity is about {{6}} L.
+- Vital capacity = IRV + VT + {{ERV}}.
+- Vital capacity is about {{4.5–5}} L.
+- FRC = ERV + {{RV}}.
+- Inspiratory capacity = VT + {{IRV}}.
+- RV, FRC and TLC need body {{plethysmography}} or gas dilution.
+- FVC is the vital capacity measured with a {{forced}} expiration.
+# Monitors
+- Normal SpO₂ is at least {{95}} %.
+- Pulse oximetry tells you about {{oxygenation}}.
+- Capnography tells you about {{ventilation}}.
+- Normal ETCO₂ is {{35–45}} mmHg.
+- ETCO₂ is about 2–5 mmHg {{below}} PaCO₂.
+- The PaCO₂–ETCO₂ gap rises with {{dead space}}.
+- An arterial blood gas is taken from the {{radial}} or femoral artery.
+- On lung ultrasound, B-lines suggest pulmonary {{oedema}}.

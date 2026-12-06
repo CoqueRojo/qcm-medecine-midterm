@@ -1,0 +1,187 @@
+@figs F0
+@where The first cardiology lesson is about your **eyes and hands**, before any machine: measure the vital signs, then look at the patient from head to toe. Each body part gives one clue to the heart (s2, s5). This chapter is asked **every year**: 10 exam questions in 3 papers.
+@story
+# Vital signs first
+For **every patient** you examine: heart rate (HR), respiratory rate (RR) and blood pressure (BP). It is a basic skill (s2).
+# Measure BP the right way
+The patient rests **3–5 minutes**, lying (in bed) or sitting, with **no blood draw before**. You explain what you do, use a **bare arm**, never through clothing, and avoid an arm with a medical problem or on the **side of a mastectomy**, because the cuff can trigger [[breast cancer–related lymphoedema]] (s3–4).
+# Look at the chest
+Expose the chest and look. A vertical **sternal scar** means past open-heart surgery. A sunken ([[pectus excavatum]]) or protruding ([[pectus carinatum]]) sternum points to a connective tissue disease such as [[Marfan syndrome]], whose danger is the **aorta** (s5–8).
+# Eyes and hands
+Yellow eyelid plaques ([[xanthelasma]]) suggest **high cholesterol**. In the retina, [[Roth spots]] are a classic sign of **infective endocarditis**. On the hands: **clubbing** (chronic hypoxaemia), **cyanosis** (poor perfusion), and the endocarditis trio: **Osler** nodes (!!painful!!), **Janeway** lesions (painless), **splinter** haemorrhages (s9–16).
+# Neck veins
+[[Jugular venous distention]] means high pressure in the jugular veins: it tests **right heart function and central venous pressure**, never dehydration. Look at the **right** internal jugular; a sustained column **> 4 cm** above the sternal angle is positive (s17–19).
+# Legs
+Fluid collects under the skin in the parts **lower than the heart**: legs, ankles, arms. This [[dependent oedema]] is graded by the depth of the pit, and is one face of right heart failure (s20–21, see C3).
+@chain Observation, head to toe
+- **vital signs**: HR, RR, BP (rested, bare arm)
+- **chest**: scar, pectus → Marfan
+- **eyes**: xanthelasma, Roth spots
+- **hands**: clubbing, cyanosis, Osler / Janeway / splinters
+- **neck**: JVD > 4 cm · **legs**: pitting oedema
+@picture A detective's walk from head to toe. Each stop is a room with one clue: the eyelids hold the cholesterol clue, the fingertips hold the endocarditis clue, the neck holds the right-heart clue, the ankles hold the fluid clue. You solve the case before you touch the stethoscope.
+@cya
+- Give 5 rules for a correct BP measurement. Which arm do you avoid, and why?
+- Pectus excavatum or carinatum: which disease, and what is its danger?
+- Xanthelasma: what does it suggest, and is it always abnormal?
+- Roth spots: where, what do they look like, how often in endocarditis?
+- Clubbing vs cyanosis: what does each mean? Why does anaemia hide cyanosis?
+- Osler vs Janeway vs splinters: look, pain, cause.
+- How do you measure JVD (4 steps)? When is it positive? What does it NOT evaluate?
+- Define dependent oedema. Where does it appear? How is it graded?
+@prof
+- MT22 Q1: BP needs a patient **resting comfortably**, **no blood draw before**, **no clothing**, and the arm **opposite a mastectomy**.
+- MT25 Q3: the **painful** sign is the **Osler node** (not Janeway, Roth or xanthelasma).
+- MT22 Q5: JVD is caused by ↑ jugular pressure and evaluates **right heart function and CVP**; it is looked for on the **right** IJV only.
+- MT25 Q8: Roth spots = classic sign of endocarditis + red ring with white centre; ✗NOT frequent, ✗NOT dermatologic.
+- In class: "Simple advice, just remember it": BP on the arm opposite breast cancer surgery.
+@goal measure the <b>vital signs</b> and <b>blood pressure</b> correctly, then run the <b>head-to-toe observation</b> (chest, eyes, hands, neck, legs) and say what each sign means.
+@sec Vital signs and blood pressure (slides 2–4)
+key: HR, RR and BP for every patient. BP: rested 3–5 min, no blood draw before, bare arm, never on the side of a mastectomy.
+cue: 3 vital signs? | Position? | How long at rest? | 3 "do nots"? | Which arm to avoid, and why?
+tags: [["ex", "asked 1×"]]
+- [fc Vital signs] __heart rate__ (HR) · __respiratory rate__ (RR) · __blood pressure__ (BP): needed for **every patient** you examine, a basic skill of every physician
+| BP rule | Detail |
+| position | **resting comfortably**: lying supine (patients in bed) or sitting (home, clinic) |
+| rest | rested for ==3–5 min== |
+| no blood draw | __must not have a blood draw before__ |
+| talk | explain to the patient what you are doing |
+| bare arm | __do not measure through clothing__ |
+| which arm | not an arm with a medical problem · __not on the side of a mastectomy__ → use the **opposite arm** |
+- [cs Why that arm] the cuff on the operated side can trigger **breast cancer–related lymphoedema**: the swollen arm of slide 4
+- [tr Also] no coffee for 30 min before the measure {bs BEYOND THE SLIDES}
+box clin IN CLASS:
+  > Breast cancer surgery → take BP on the **opposite arm**: the cuff can trigger lymphoedema. "Simple advice, just remember it."
+@sec The chest: scars and deformities (slides 5–8)
+key: Expose the chest and look. Sternal scar = past open-heart surgery. Pectus excavatum or carinatum → think Marfan syndrome and its aorta.
+cue: Where do you look during observation? | Vertical sternal scar? | Excavatum vs carinatum? | 4 features of Marfan on slide 8?
+tags: []
+- [ts Observe] with the anterior chest exposed: the **thorax**, then the **eyes**, **upper and lower extremities** and **neck veins**
+- [sg Scar] a vertical **scar on the sternum** = prior **open-heart surgery**
+| Deformity | Look | Points to |
+| [[pectus excavatum]] | **sunken** sternum and ribs (funnel chest) | connective tissue disease: **Marfan syndrome** |
+| [[pectus carinatum]] | **protruding** sternum and ribs (pigeon chest) | **Marfan syndrome** |
+fig: S2.1
+- [cs Marfan syndrome] **ligamentous hypermobility** (loose joints) + heart and vessel problems: **aortic aneurysm**, **aortic dissection**, **enlarged heart**
+box clin IN CLASS:
+  > Pectus → think **Marfan**: lax connective tissue → aortic aneurysm (rupture = vital emergency) and aortic valve insufficiency.
+@sec The eyes: xanthelasma and Roth spots (slides 9–10)
+key: Yellow eyelid plaques suggest high cholesterol (not always). Red ring + white centre in the retina = classic sign of infective endocarditis, but rare (~2 %).
+cue: Xanthelasma: look, meaning, always abnormal? | Roth spot: where seen, look, % in endocarditis, other causes?
+tags: [["ex", "asked 3×"]]
+| Sign | Look | Meaning |
+| [[xanthelasma]] | **yellow plaques** around the eyes and eyelids | may signify __hypercholesterolaemia__ (a CV risk factor) · __sometimes seen without hyperlipidaemia__ |
+| [[Roth spots]] | on the **retina**, with an ophthalmoscope: __red ring around a white centre__ | __classic sign of infective endocarditis__ |
+fig: S3.1
+- [fc Roth, how often] only in ==~2 %== of patients with infective endocarditis
+- [cs Roth, cause] retinal **microvascular injury** + local haemostatic response · **not specific**: also diabetes, hypertension, autoimmune or vascular disorders
+@sec Extremities: clubbing and cyanosis (slides 11–13)
+key: Clubbing = lung disease or chronic hypoxaemia. Cyanosis = poor perfusion; central (lips, tongue) is more serious. Anaemia hides cyanosis.
+cue: Clubbing: look, 2 causes, can it be normal? | Cyanosis means? | Hb 10 g/dL → visible at which SaO₂? | Central vs peripheral?
+tags: []
+- [sg Clubbing] distal part of fingers or toes **flatter and broader** · sign of **lung disease** or **chronic hypoxaemia** · occasionally in **healthy** people
+- [sg Cyanosis] implies **poor blood perfusion**
+- [ts Hb rule] the **lower the Hb**, the **lower** the O₂ saturation needed to see cyanosis · at Hb ==10 g/dL==, it appears only when SaO₂ ≈ ==70 %==
+- [tr Red flag] cyanosis in a **severely anaemic** patient = Hb very low → the patient is **critically ill**
+| Type | Where | Gravity |
+| **peripheral** | hands, feet | less serious |
+| **central** | **lips, tongue** | !!more serious!! |
+fig: S4.1
+box clin IN CLASS:
+  > **Anaemia masks cyanosis**: blue skin = extreme emergency, but no blue skin does not mean all is fine. Central cyanosis is much more worrying.
+@sec Infective endocarditis on the hands and feet (slides 14–16)
+key: Osler nodes = raised, PAINFUL (immune complexes). Janeway lesions = small, red, painless. Splinter haemorrhages = dark lines under the nails (micro-emboli).
+cue: 3 hand signs of endocarditis? | The painful one? | Cause of each? | 4th sign, in the eye?
+tags: [["ex", "asked 3×"]]
+| Sign | Look | Pain | Cause |
+| [[Osler nodes]] | **raised**, red, on hands and feet | __PAINFUL__ | **immune complex** deposition |
+| [[Janeway lesions]] | small, red, flat | **painless** | micro-emboli {bs BEYOND THE SLIDES} |
+| [[splinter haemorrhages]] | short **dark lines beneath the nails** | painless | **micro-emboli** |
+| [[Roth spots]] (eye) | red ring, white centre | — | retinal micro-injury |
+box mn MNEMONIC:
+  > **O**sler = "**O**uch". **J**aneway = "**J**ust a spot" (painless).
+@sec Jugular venous distention (slides 17–19)
+key: ↑ pressure in the jugular veins → tests right heart function and central venous pressure, NOT dehydration. Right IJV, head up 15–45°, positive if sustained > 4 cm above the sternal angle.
+cue: Which vein? | Cause? | What does it evaluate? | What is it NOT? | 4 steps? | Threshold?
+tags: [["ex", "asked 2×"]]
+- [fc Definition] caused by __increased pressure in the jugular veins__ · evaluates __right heart function__ and __central venous pressure__ · !!not a sign of dehydration!!
+- [sg Which vein] always the **right** internal jugular vein (IJV), not the left, not the external jugular
+1. Patient **supine**, head elevated **15–45°**.
+2. Patient turns the head to the **left**.
+3. Firm pressure on the **right upper quadrant** (liver) for a few seconds: the IJV fills with blood.
+4. Measure the top of the IJV column in cm above the **sternal angle**.
+- [ts Positive] a **sustained** rise to a vertical height ==> 4 cm== above the sternal angle
+box clin IN CLASS:
+  > JVD is normally **invisible**. Patient at 15–45°, head to the left, press the liver gently but firmly: > 4 cm = right heart failure, the most sensitive test at rest.
+@sec Dependent oedema (slides 20–21)
+key: Fluid under the skin → abnormal swelling, in parts lower than the heart (legs, ankles, arms). Graded 1–4 by pit depth. One face of right heart failure.
+cue: Definition? | Where? | 3 common sites? | Grades in mm? | Does it cause dry cough?
+tags: [["ex", "asked 1×"]]
+- [sg Definition] __accumulation of fluid underneath the skin__ causing __abnormal swelling__
+- [sg Where] areas of the body **lower than the heart** · commonest sites: __legs, ankles__, arms · in a bedridden patient, the sacrum {bs BEYOND THE SLIDES}
+| Pitting grade | Pit depth |
+| 1 | ==2 mm== |
+| 2 | ==3–4 mm== |
+| 3 | ==5–6 mm== |
+| 4 | ==8 mm== |
+- [cs Meaning] right heart failure: congestion of peripheral tissues → **dependent oedema and ascites**, liver congestion, GI congestion (anorexia, GI distress, weight loss) (s20, see C3)
+- [tr Exam] dependent oedema does !!not cause dry cough!!
+@sec Putting it together: the head-to-toe look (slides 5–21)
+key: Each body part gives one clue. In a patient at cardiovascular risk, look for all of them.
+cue: Signs to seek in a patient at CV risk? | One meaning per body part?
+tags: [["ex", "asked 3×"]]
+| Look at | Sign | Points to |
+| chest | sternal scar · pectus | past surgery · Marfan (aorta) |
+| eyes | xanthelasma · Roth spots | cholesterol · endocarditis |
+| hands | clubbing · cyanosis · Osler, Janeway, splinters | hypoxaemia · perfusion · endocarditis |
+| neck | jugular venous distention | right heart, venous pressure |
+| legs | dependent oedema | right heart failure |
+box cwp CHECK WITH PROF:
+  > "Signs to seek in a patient at CV risk" came 3 times with no official key. Resit 2023 accepts **xanthelasma, Roth, Osler, JVD** (all four observation signs). Midterm 2022 and 2025 also listed **dyspnoea**, **tachycardia** or **chronic cough**: these are symptoms or vital signs, not the observation signs of this lecture, so our key leaves them out. Ask the prof.
+@memo
+- BP: rested 3–5 min, bare arm, no blood draw before. ✗NOT on the mastectomy side, ✗NOT through clothing.
+- Xanthelasma → hypercholesterolaemia, but ✗NOT always (can be normal lipids).
+- Roth: red ring, white centre, classic of endocarditis. ✗NOT frequent (~2 %), ✗NOT dermatologic.
+- Painful = **Osler**. ✗NOT Janeway, ✗NOT Roth.
+- Endocarditis hand signs: Osler, Janeway, splinters. ✗NOT xanthelasma, ✗NOT clubbing.
+- JVD: **right** IJV, > 4 cm above the sternal angle, right heart + CVP. ✗NOT both jugulars, ✗NOT dehydration.
+- Dependent oedema: under the skin, below the heart, legs and ankles. ✗NOT dry cough.
+@trap
+- {tp TRAP} JVD is looked for on the right internal jugular only; "right and left IJV" is false.
+- {tp TRAP} JVD reflects high venous pressure; it is never a sign of dehydration.
+- {tp TRAP} Osler nodes hurt; Janeway lesions do not.
+- {tp TRAP} Anaemia hides cyanosis: no blue skin does not mean good oxygenation.
+- {tp TRAP} Xanthelasma can occur with normal lipids, so "no cardiovascular disease" can also be true.
+@in3 Measure HR, RR and BP for every patient, with BP taken after 3–5 minutes of rest, with no blood draw before, on a bare arm and never on the side of a mastectomy. Then look from head to toe: sternal scar and pectus (Marfan, aorta), xanthelasma (cholesterol) and Roth spots (endocarditis), clubbing (chronic hypoxaemia), cyanosis (poor perfusion, hidden by anaemia) and the endocarditis signs on the hands (painful Osler nodes, painless Janeway lesions, splinter haemorrhages). Finish with the right internal jugular vein (JVD > 4 cm above the sternal angle = right heart, central venous pressure, not dehydration) and dependent oedema of the legs and ankles, graded 1–4 by pit depth.
+@cards
+# Vital signs and BP
+- The 3 vital signs are heart rate, respiratory rate and {{blood pressure}}.
+- Before BP, the patient rests {{3–5}} minutes.
+- BP must not be measured through {{clothing}}.
+- Avoid the arm on the side of a {{mastectomy}}.
+- The cuff on the operated side risks breast cancer–related {{lymphoedema}}.
+# Chest
+- A vertical sternal scar means prior {{open-heart}} surgery.
+- A sunken sternum is pectus {{excavatum}}.
+- Pectus excavatum or carinatum suggests {{Marfan}} syndrome.
+- Marfan syndrome threatens the {{aorta}} (aneurysm, dissection).
+# Eyes
+- Yellow plaques on the eyelids are {{xanthelasmas}}.
+- Xanthelasma may signify {{hypercholesterolaemia}}.
+- Roth spots are a red ring around a {{white}} centre.
+- Roth spots are seen in only ~{{2}} % of infective endocarditis.
+# Hands
+- Clubbing is a sign of lung disease or chronic {{hypoxaemia}}.
+- At Hb 10 g/dL, cyanosis appears only at SaO₂ ≈ {{70}} %.
+- {{Central}} cyanosis (lips, tongue) is the more serious type.
+- The painful sign of endocarditis is the {{Osler}} node.
+- Osler nodes are caused by {{immune complex}} deposition.
+- Janeway lesions are small, red and {{painless}}.
+- Splinter haemorrhages are caused by {{micro-emboli}}.
+# Neck and legs
+- JVD is always looked for on the {{right}} internal jugular vein.
+- JVD evaluates right heart function and {{central venous}} pressure.
+- The head is raised {{15–45}}° to measure JVD.
+- JVD is positive above {{4}} cm over the sternal angle.
+- Dependent oedema occurs in parts lower than the {{heart}}.
+- Grade 4 pitting oedema leaves a pit of {{8}} mm.

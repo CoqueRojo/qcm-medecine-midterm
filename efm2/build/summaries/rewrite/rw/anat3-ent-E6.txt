@@ -1,0 +1,127 @@
+@where The framework of E5 now gets its **motors** and its **wires**. Muscles open, close and tense the vocal cords; two branches of the vagus drive them. One fact rules the chapter: __the posterior crico-arytenoid is the only muscle that opens the glottis__, and the **recurrent nerve** supplies every intrinsic muscle except the cricothyroid.
+@story
+# Three things the muscles do
+The small muscles inside the larynx (intrinsic muscles) do 3 things to the vocal cords. They **tense** them (cricothyroid). They **open** the glottis, the gap between the cords (only the posterior crico-arytenoid). And they **close** it (lateral crico-arytenoid, arytenoid and thyro-arytenoids). So there are many closers and just one opener.
+# The safety muscle
+The [[posterior crico-arytenoid]] (PCA) sits on the back of the cricoid. It rotates the arytenoids so their vocal processes swing outwards, and the glottis opens like a diamond. If it is paralysed on both sides, the closers win, the airway narrows and the patient can **suffocate**: that is why it is called the safety muscle.
+# The tuning peg
+The **cricothyroid** tilts the cricoid under the thyroid and stretches the cords, like tightening a guitar string: it raises the **pitch** of the voice. It is the only intrinsic muscle on the **outside** of the larynx and the only one supplied by the **external laryngeal nerve**.
+# Three floors inside
+Inside, the larynx has three floors. The **supraglottis** above the cords holds the vestibule, the false cords and a small pocket, the ventricle. The **glottis** is the level of the two **pearly-white vocal cords** and the gap between them, the [[rima glottidis]]. The **infraglottis** lies below, inside the cricoid ring. In a child this level is narrow, so swelling quickly blocks breathing.
+# Two nerves from the vagus
+Both nerves of the larynx come from the vagus (X). The [[superior laryngeal nerve]] splits in two: its **internal** branch feels everything **above** the cords; its **external** branch drives the cricothyroid. The [[recurrent laryngeal nerve]] drives **all the other** intrinsic muscles and feels **below** the cords. The two nerves join in [[Galen's loop]].
+# How a voice is made
+The arytenoids close the cords. You breathe out against them, and the pressure below (**subglottic pressure**) pushes them apart: a puff of air escapes. Their elasticity snaps them shut again, and the cycle repeats hundreds of times a second. The pharynx and the mouth then filter this buzz into vowels and consonants.
+@chain How a sound is made
+- Arytenoids **close** the cords
+- Breath out → **subglottic pressure**
+- Cords pushed apart: a **puff**
+- Elastic recoil: they **close** again
+- Pharynx + mouth **filter** the sound
+@picture Two **curtains** (vocal cords) hang from the front of a room to two **swivel chairs** at the back (arytenoids). One guard behind (PCA) is the only one who can pull the chairs apart and open the door for air; all the other guards push them together. A guard outside the room (cricothyroid) tilts the floor and pulls the curtains tight. Two phone lines from the vagus give the orders.
+@cya
+- Which is the only muscle that opens the glottis? Which muscle is not supplied by the recurrent nerve?
+- Name the 3 floors of the laryngeal cavity.
+- What happens after one recurrent nerve is cut? Both? Both + the external laryngeal nerves?
+@goal list the intrinsic muscles with their action and nerve, the extrinsic muscles, the 3 floors of the cavity, the arteries, veins, lymph and nerves, the effects of nerve injury, and how the voice is made.
+@sec Intrinsic and extrinsic muscles
+key: One tensor (cricothyroid), one opener (PCA), four closers; all on the recurrent nerve except the cricothyroid.
+cue: The tensor, the opener, the closers? | The nerve of each? | Extrinsic: elevators vs depressors?
+tags: [["ex", "◎ asked 4×"]]
+| Job | Muscle: from → to | Nerve |
+| **tense** | **cricothyroid** (the only one outside): cricoid arch → lower border of the thyroid · __tension__, ↑ pitch | __external laryngeal__ |
+| **open** (the only one) | **posterior crico-arytenoid**: back of the cricoid → **muscular process** · __abducts__ | recurrent |
+| **close** | **lateral crico-arytenoid**: cricoid arch → muscular process | recurrent |
+| **close** | **arytenoid** (transverse + oblique): arytenoid → arytenoid · closes the back | recurrent |
+| **close** | **superior thyro-arytenoid**: thyroid angle → arytenoid | recurrent |
+| **close / fine-tune** | **inferior thyro-arytenoid = vocalis**: thyroid angle → arytenoid | recurrent |
+- [fc Extrinsic muscles] move the whole larynx in **swallowing** · __elevators__: thyrohyoid, mylohyoid, digastric · __depressors__: sternothyroid, sternohyoid, omohyoid
+box mn MNEMONIC:
+  > "**P**CA **P**ulls apart" (the only opener). "Cricothyroid = the **C**ord tuner, on the **outside**, with its **own** nerve."
+@sec The 3 floors of the cavity
+key: Supraglottis (vestibule, ventricle), glottis (cords and rima), infraglottis (inside the cricoid).
+cue: What lies between the false and true cords? | What limits the glottis? | Why is a child's larynx dangerous?
+tags: []
+| Floor | Holds |
+| **supraglottis** | **vestibule** · [[ventricular bands]] (false cords) · [[laryngeal ventricle]] (Morgagni), between false and true cords |
+| **glottis** | 2 **pearly-white vocal cords** (vocal ligament + muscle) · anterior commissure (thyroid) · posterior commissure (between the arytenoids) · triangular [[rima glottidis]] |
+| **infraglottis** | below the cords, inside the **cricoid** ring |
+- [sg Child] narrow glottis → __swelling (oedema) = respiratory distress__ very fast
+@sec Vessels and lymph
+key: Laryngeal arteries come from the superior and inferior thyroid arteries; the vocal cords have no lymphatics.
+cue: The origin of the 3 laryngeal arteries? | Where do the veins go? | Where does the lymph go, and where is there none?
+tags: []
+| Vessel | From → to |
+| **superior laryngeal artery** | **superior thyroid** → supraglottis (with the internal branch of the SLN, through the thyrohyoid membrane) |
+| **antero-inferior laryngeal artery** | **superior thyroid** → front of the infraglottis |
+| **postero-inferior laryngeal artery** | **inferior thyroid** → back of the mucosa |
+| **veins** | superior → [[thyro-linguo-facial trunk]] → internal jugular · posterior → inferior thyroid vein → subclavian |
+| **lymph** | supraglottis → internal jugular chain · infraglottis → pre- and paratracheal nodes · __none in the vocal cords__ |
+@sec Nerves: two branches of the vagus
+key: Superior laryngeal (internal = sensation above the cords; external = cricothyroid) + recurrent (all other muscles, sensation below).
+cue: Where does the superior laryngeal nerve divide? | What does each branch do? | What is Galen's loop?
+tags: [["ex", "◎ asked 1×"]]
+fig: S4.1
+- [fc Superior laryngeal] mostly sensory · divides **behind the greater horn of the hyoid**
+- [fc Internal branch] with the artery through the **thyrohyoid membrane** → __sensation above the cords__
+- [fc External branch] → __cricothyroid__
+- [fc Recurrent] right: base of the neck · left: thorax → __all other intrinsic muscles__ + sensation **below** the cords
+- [fc Galen's loop] the link between the superior and the recurrent nerves
+@sec Nerve injuries and choking
+key: Recurrent nerve injury (thyroid surgery) moves the cord to the midline; both sides threaten breathing.
+cue: One recurrent nerve cut? | Both? | Both + external? | How do you treat choking?
+tags: []
+| Nerve cut | Cord position | Result |
+| **external laryngeal** | normal, but slack | **weak voice** (no tension) |
+| **one recurrent** (often in thyroid surgery) | **paramedian**, one side | the other cord compensates: voice little changed |
+| **both recurrents** | both **paramedian** | __lost voice + difficult breathing__ |
+| **both recurrents + both external** | abducted and fixed = [[cadaveric position]] | all intrinsic muscles paralysed |
+- [tr Choking] foreign body at the sensitive inlet → [[Heimlich manoeuvre]]: stand behind, hands on the upper abdomen, 3–4 thrusts **up and back** (slide 42)
+@sec How the voice is made
+key: Breath energy becomes sound at the cords; the cavities above shape it.
+cue: The 3 features of a voice? | The 3 steps of the vibratory cycle? | What do the resonators add?
+tags: []
+| Feature | Depends on |
+| **frequency** (Hz) | how fast the cords vibrate |
+| **intensity** (dB) | the **subglottic pressure** |
+| **pitch / tone** | cord tension + shape of the cavities above |
+- [fc Breathing in speech] longer, active expiration · shorter inspiration · bigger volumes, higher pressure
+flow: cords close > subglottic pressure opens them (a puff) > elastic recoil closes them
+- [fc Resonators] pharynx + mouth add **harmonics** and shape words (tongue, jaw, lips, soft palate)
+@memo
+- **PCA** = the only opener. ✗NOT a closer.
+- **Cricothyroid** = the only tensor, the only one outside, the only one on the **external laryngeal** nerve. ✗NOT a constrictor.
+- Closers: **lateral crico-arytenoid, arytenoid, superior + inferior thyro-arytenoid**.
+- Internal SLN = sensation **above** the cords; recurrent = muscles + sensation **below**.
+- Extrinsic muscles are both elevators **and** depressors.
+@trap
+- {tp TRAP} The EX21 Q28 printed key ticks "superior thyro-**hyoid**": a typo for thyro-**arytenoid** (the thyrohyoid is extrinsic).
+- {cw CHECK WITH PROF} Slide 31 says the vocalis "tilts the arytenoid forward (tension)" while slide 34 says the thyro-arytenoid "↓ pitch" (relaxes). Learn both lines as written.
+- {bs BEYOND THE SLIDES} The vocal cords have **no lymphatics** (slides), so a small cancer limited to the cord spreads late.
+@in3 The cricothyroid tenses the cords (external laryngeal nerve), the posterior crico-arytenoid alone opens the glottis, and the lateral crico-arytenoid, arytenoid and thyro-arytenoids close it; all except the cricothyroid are on the recurrent nerve. The cavity has 3 floors: supraglottis, glottis (pearly cords around the triangular rima) and infraglottis. The internal superior laryngeal nerve feels above the cords; cutting both recurrent nerves threatens breathing; the voice comes from subglottic pressure and the vibratory cycle, shaped by the pharynx and mouth.
+@cards
+# Muscles
+- The only muscle that opens the glottis is the {{posterior crico-arytenoid}}.
+- The only intrinsic muscle supplied by the external laryngeal nerve is the {{cricothyroid}}.
+- The cricothyroid {{tenses}} the vocal cords and raises the pitch.
+- The PCA inserts on the {{muscular}} process of the arytenoid.
+- The inferior thyro-arytenoid muscle is also called the {{vocalis}}.
+- All intrinsic muscles except the cricothyroid are supplied by the {{recurrent}} laryngeal nerve.
+- The extrinsic laryngeal muscles act mainly in {{swallowing}}.
+# Cavity
+- The 3 floors of the larynx: supraglottis, glottis and {{infraglottis}}.
+- The pocket between the false and true cords is the laryngeal {{ventricle}}.
+- The gap between the vocal cords is the {{rima glottidis}}.
+- The infraglottis lies inside the {{cricoid}} ring.
+- The vocal cords have no {{lymphatics}}.
+# Nerves and vessels
+- The superior laryngeal nerve divides behind the greater horn of the {{hyoid}}.
+- The internal branch of the superior laryngeal nerve gives sensation {{above}} the cords.
+- The internal branch pierces the {{thyrohyoid membrane}}.
+- The link between the superior and recurrent laryngeal nerves is {{Galen's loop}}.
+- The postero-inferior laryngeal artery comes from the {{inferior thyroid}} artery.
+# Clinic and voice
+- Cutting both recurrent nerves causes loss of voice and difficult {{breathing}}.
+- Total paralysis of the intrinsic muscles gives the {{cadaveric}} position.
+- The intensity of the voice depends on the {{subglottic}} pressure.
+- Choking is treated by the {{Heimlich}} manoeuvre.

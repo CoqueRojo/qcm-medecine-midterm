@@ -1,0 +1,134 @@
+@where The lecture opens with a case: a 32-year-old man admitted for suspected pulmonary tuberculosis starts full anti-TB treatment; 3 days later he has **jaundice, coma and GI bleeding** (s2). The answer is acute liver failure from drug toxicity (s3). This chapter explains why one organ gives those three signs, and how to treat it. It was the most tested topic of the January 2023 paper (8 questions).
+@story
+# The factory stops
+When the liver is damaged, three jobs fail at once (s24). **No detoxification**: drugs and alcohol are not metabolised, so the risk of toxicity rises. **Less albumin**: not enough protein to attract sodium, which attracts water, so ==water shifts out==. **No bile**: food cannot be broken up, so the patient becomes malnourished. Add the missing clotting factors and you have the **bleeding**; add the ammonia no longer turned into urea (E2) and you have the **coma**.
+# Five families of causes
+Acute liver failure (ALF) comes from **drugs and toxins** (acetaminophen, herbal supplements, antibiotics, mushroom poisoning), **viral hepatitis** (A, B, C, D, E; CMV, EBV, VZV), **shock / ischaemic liver**, **alcoholic** or **autoimmune** hepatitis, and **other** causes (Budd–Chiari syndrome, Wilson's disease, acute fatty liver of pregnancy, malignant infiltration); when nothing is found it is **cryptogenic** (s23).
+# Drugs are a common cause
+Drug-induced liver injury is quite common, even with over-the-counter medicines, herbs and supplements: **antibiotics, acetaminophen, NSAIDs, antiepileptics, anti-tuberculosis drugs**. ==Acetaminophen overdose (accidental or intentional) remains the most common cause.== Recognising and **removing the offending agent as quickly as possible** can prevent hepatitis or liver failure (s25).
+# How a drug kills a liver cell
+Three families (s26): a **toxic metabolite**, **mitochondrial dysfunction**, and **alteration of the immune system**. In detail (s27–s29): disturbed calcium makes actin fibrils disassemble and the membrane bleb and burst; P450 binds the drug into **adducts** that cytolytic T cells attack; **TNF** death receptors trigger apoptosis; mitochondria fail (↓ ATP, ↑ lactate and reactive oxygen species, steatosis); toxic metabolites in bile damage the ducts (cholestasis, **vanishing bile duct syndrome**).
+# The fire spreads
+The damaged liver sets off a **cytokine storm**: systemic inflammation, hypovolaemia, hypoxaemia, sepsis, ARDS, heart injury, renal injury, intestinal flora disturbances and encephalitis (s30).
+# The brain swells
+In ALF, ==hyperammonaemia== makes **glutamine accumulate** in astrocytes → **astrocyte swelling**, oxidative stress, ↑ cell calcium → **cytotoxic oedema**. An altered blood–brain barrier adds **vasogenic oedema**. The pro-inflammatory state gives **cerebral vasodilation** → **↑ cerebral blood flow**. All three end in ==cerebral oedema== (s31).
+# Treatment
+**Supportive care** resuscitates breathing, circulation and kidneys: oxygen, IV fluids, vasopressors, correct electrolytes, acid–base and coagulation (s41). **Specific care**: ==N-acetylcysteine (NAC)==, the antidote for acetaminophen, given to **all individuals at risk** of hepatotoxicity (history of acetaminophen ingestion **and** any liver injury); then **liver transplantation** (s42).
+@chain The opening case
+- anti-TB drugs started
+- **drug-induced** hepatocyte injury (3 days)
+- acute liver failure
+- no bile excretion → **jaundice**
+- no clotting factors → **GI bleeding**
+- ammonia ↑ → brain oedema → **coma**
+- stop the drug, supportive care, NAC if acetaminophen, transplant if no recovery
+@picture A **factory on fire**: the machines stop (no albumin, no clotting factors, no bile), the toxic waste is no longer treated (ammonia), and the smoke poisons the neighbours (brain, kidneys, lungs, heart).
+@cya
+- Why does a patient in ALF bleed, swell and fall into a coma?
+- Give the five families of causes of ALF, with examples.
+- Name the drugs that cause liver injury. Which one is the commonest cause?
+- Give the 3 mechanisms of hepatotoxicity, then the detailed ones.
+- Draw the pathogenesis of brain oedema in ALF: which two oedemas, and what happens to cerebral blood flow?
+- What is the supportive care? When is NAC given?
+@goal say what fails when the liver fails, list the causes of ALF, explain the mechanisms of drug injury and of brain oedema, and give the supportive and specific treatment (NAC, transplantation).
+@sec What if the liver is damaged?
+key: Three jobs stop together: detoxification, protein synthesis and bile.
+cue: The 3 lost jobs and their consequences? | Explain jaundice, coma and bleeding in the opening case.
+tags: []
+| Lost job (slide 24) | What happens | Consequence |
+| **detoxification** | no metabolism of drugs or alcohol | ↑ risk of **drug toxicity** or damage by alcohol |
+| **protein synthesis** | **less albumin**: not enough protein to attract sodium, which attracts water | **water shifts out** |
+| **chemicals to digest food** (bile) | hepatocytes cannot produce bile | cannot break up food → **malnourished** |
+box clin ✚ CLINIC:
+  > The opening case (s2–s3): anti-TB treatment, 3 days later **jaundice + coma + GI bleeding** = acute liver failure from **drug toxicity**.
+- {bs BEYOND THE SLIDES} The bleeding comes from the missing clotting factors (see E2), the jaundice from bilirubin that is no longer excreted, the coma from ammonia (brain oedema, below).
+@sec Causes of acute liver failure
+key: Drugs, viruses, shock, alcohol or autoimmunity, and a few rare causes; acetaminophen leads the drugs.
+cue: The 5 families of causes, with examples? | Which drug classes injure the liver? | Commonest cause?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q17"]]
+fig: S2.1
+| Family (slide 23) | Examples |
+| **drugs / toxins** | **acetaminophen**, herbal supplements, antibiotics, mushroom poisoning |
+| **viral hepatitis** | hepatitis A, B, C, D, E; CMV, EBV, VZV |
+| **shock / ischaemic liver** | — |
+| **alcoholic or autoimmune hepatitis** | — |
+| **other** | Budd–Chiari syndrome, Wilson's disease, acute fatty liver of pregnancy, malignant infiltration |
+| **cryptogenic** | no cause found |
+- [fc Drugs] quite common, even over the counter, herbs and supplements: **antibiotics · acetaminophen · NSAIDs · antiepileptics · anti-tuberculosis drugs** (s25)
+- [fc No. 1] **acetaminophen overdose** (accidental or intentional) is the most common cause of drug-induced liver injury
+- [fc Rule] recognise and **remove the offending agent as quickly as possible** to prevent hepatitis or liver failure
+@sec How drugs injure the liver
+key: A toxic metabolite, failing mitochondria and an immune attack: three ways to kill a hepatocyte.
+cue: The 3 mechanisms of slide 26? | The detailed mechanisms of slides 27–29? | What happens to the bile ducts?
+tags: []
+- [fc 3 mechanisms] **toxic metabolite** · **mitochondrial dysfunction** · **alteration of the immune system** (s26)
+| Mechanism (slides 27–29) | What happens |
+| **calcium disturbed** | actin fibrils disassemble → membrane **blebbing** → cell lysis |
+| **immune activation** | cytochrome **P450** binds the drug → non-functioning **adducts** → reach the cell surface → **cytolytic T cells** and cytokines attack them |
+| **apoptosis** | stimulation of death receptors (**TNF** receptor) → programmed cell death |
+| **mitochondrial disruption** | ↓ **ATP**; ↑ lactate and reactive oxygen species; lipid peroxidation → cell injury; failed fatty acid metabolism → triglycerides accumulate (**steatosis**) |
+| **bile duct damage** | toxic metabolites excreted in bile damage the duct epithelium → **cholestasis**; protracted → **vanishing bile duct syndrome** |
+note: Slide 28 draws the six mechanisms together: membrane rupture, canaliculus injury, P450–drug adducts, T-cell attack on adducts, apoptosis by TNF/Fas, mitochondrial inhibition.
+@sec From liver to brain
+key: Ammonia swells the astrocytes, a leaky barrier lets water in, and vasodilation raises the flow: three roads to cerebral oedema.
+cue: What does the cytokine storm hit? | Draw the brain oedema pathway: 3 branches. | CBF: up or down?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q13"]]
+- [fc Cytokine storm] systemic inflammation, hypovolaemia, hypoxaemia, sepsis, viraemia, stress → **ARDS, heart injury, renal injury, liver injury, intestinal flora disturbances, encephalitis** (s30)
+| Branch (slide 31) | Steps | Result |
+| **hyperammonaemia** | **glutamine accumulates** → **astrocyte swelling**, oxidative stress → **↑ cell calcium** | **cytotoxic** oedema |
+| **altered blood–brain barrier** | — | **vasogenic** oedema |
+| **pro-inflammatory state** | **cerebral vasodilation** | **↑ cerebral blood flow** |
+box trap ⚠ TRAP:
+  > All three branches end in **cerebral oedema**. In ALF it is vaso**dilation**, ↑ calcium and ↑ CBF, never vasoconstriction or ↓ CBF (JAN 2023 Q13).
+@sec Management
+key: Resuscitate the vital functions, stop the drug, give NAC to anyone at risk from acetaminophen, transplant if no recovery.
+cue: Goal and steps of supportive care? | NAC: what, for whom, indications? | Last resort?
+tags: [["ex", "◎ EXAM-TESTED · JAN 2023 Q11–18"]]
+| Care | What to do |
+| **supportive** (slide 41) | goal: resuscitate **respiratory, haemodynamic and renal** function → oxygen · IV fluids · vasopressors · correct electrolytes and acid–base · correct coagulation |
+| **specific** (slide 42) | **N-acetylcysteine (NAC)**: antidote for acetaminophen intoxication, given to **all individuals at risk** for hepatotoxicity; indication = history of acetaminophen ingestion **and** evidence of any liver injury |
+| **liver transplantation** | when the liver does not recover |
+@memo
+- ALF brain oedema: **glutamine → astrocyte swelling** (cytotoxic) + BBB (vasogenic) + vasodilation (**↑ CBF**). ✗NOT vasoconstriction, ↓ calcium or ↓ CBF (Q13).
+- NAC: antidote for acetaminophen, for **all at risk**; it decreases NAPQI production, repletes glutathione, prevents serious hepatotoxicity, oral and IV (Q16, official key). ✗NOT only at a late stage.
+- Other causes of ALF: viral hepatitis, shock, autoimmune hepatitis, herbal supplements. ✗NOT brain injury (Q17).
+- Acetaminophen = **No. 1** cause of drug-induced liver injury.
+- Remove the drug **as quickly as possible**. ✗NOT later.
+- Mechanisms: toxic metabolite · mitochondria · immune system.
+@trap
+- {tp TRAP} Anti-TB drugs, antibiotics, NSAIDs and antiepileptics can all cause ALF, but acetaminophen remains the most common.
+- {tp TRAP} Less albumin → **water shifts out** of the vessels: albumin holds sodium, sodium holds water.
+- {cw CHECK WITH PROF} The NAC mechanism (NAPQI, glutathione) is in the January 2023 key, not on the slides.
+@in3 In acute liver failure the liver stops detoxifying (drug toxicity, ammonia → coma), making albumin and clotting factors (water shifts out, bleeding) and making bile (malnutrition, jaundice); the causes are drugs and toxins (acetaminophen the commonest, also anti-TB drugs, antibiotics, NSAIDs, antiepileptics, herbs), viral hepatitis, shock, alcoholic or autoimmune hepatitis, rarer causes and cryptogenic. Drugs injure hepatocytes through a toxic metabolite, mitochondrial dysfunction and immune attack on P450 adducts, plus apoptosis and bile duct damage, and the cytokine storm hits every organ. Brain oedema combines cytotoxic oedema (ammonia → glutamine → astrocyte swelling), vasogenic oedema (leaky BBB) and ↑ CBF from vasodilation; treatment is supportive care, removing the drug, NAC for anyone at risk from acetaminophen, and transplantation.
+@cards
+# Case
+- In the opening case, the patient was started on {{anti-tuberculosis}} treatment.
+- Three days later he had jaundice, coma and GI {{bleeding}}.
+- The diagnosis is acute liver failure from drug {{toxicity}}.
+# Liver damage
+- A damaged liver cannot metabolise drugs or {{alcohol}}.
+- With less albumin, water shifts {{out}}.
+- Without bile, the patient becomes {{malnourished}}.
+# Causes
+- The most common cause of drug-induced liver injury is {{acetaminophen}} overdose.
+- Mushroom poisoning is a cause of acute liver {{failure}}.
+- Budd–Chiari syndrome and {{Wilson's}} disease are rare causes of ALF.
+- ALF with no cause found is called {{cryptogenic}}.
+- The offending drug must be removed as quickly as {{possible}}.
+# Mechanisms
+- The 3 mechanisms of hepatotoxicity: toxic metabolite, mitochondrial dysfunction and alteration of the {{immune}} system.
+- P450 binds the drug into non-functioning {{adducts}}.
+- Adducts on the cell surface are attacked by cytolytic {{T}} cells.
+- Apoptosis is triggered through the {{TNF}} death receptor.
+- Mitochondrial failure leads to triglyceride accumulation: {{steatosis}}.
+- Protracted cholestasis leads to vanishing bile {{duct}} syndrome.
+# Brain
+- In ALF, hyperammonaemia makes {{glutamine}} accumulate in astrocytes.
+- Astrocyte swelling causes {{cytotoxic}} oedema.
+- An altered blood–brain barrier causes {{vasogenic}} oedema.
+- The pro-inflammatory state causes cerebral {{vasodilation}}.
+- In ALF, cerebral blood flow {{increases}}.
+# Treatment
+- The antidote for acetaminophen is {{N-acetylcysteine}}.
+- NAC is given to all individuals at {{risk}} for hepatotoxicity.
+- If the liver does not recover, the treatment is liver {{transplantation}}.

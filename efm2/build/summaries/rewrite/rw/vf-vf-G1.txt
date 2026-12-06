@@ -1,0 +1,102 @@
+@where Part F closed the endocrine system. Part G is the last: the kidney receives a fifth of the cardiac output, filters it, then takes back almost everything. This first renal chapter is the filter itself. G2 then shows how the kidney keeps that filtration steady.
+@story
+# Why the kidney matters
+The kidneys keep **fluid and electrolyte balance**: they set the **extracellular fluid volume** by adjusting how much NaCl and water they reabsorb or excrete. **Acute kidney injury** (AKI) is what happens when these mechanisms are overwhelmed or injured: an abrupt loss of kidney function with life-threatening disturbances of volume, electrolytes and acid–base balance (s2).
+# A capillary between two taps
+Renal blood flow is ==20 % of the cardiac output==. The glomerular capillary is the ==only capillary bed in the body flanked by two resistance vessels==, the afferent and the efferent arteriole; changing their resistance changes the glomerular pressure and therefore the filtration (s5).
+# Six jobs
+The kidney **filters** plasma, **reabsorbs** useful solutes and water, **secretes** metabolic waste, **excretes** the rest as urine, contributes to **homeostasis** and to the **regulation of blood pressure**, and **produces hormones**: erythropoietin, activated vitamin D, renin (s7).
+# A balance of pressures
+==GFR = Pnet × area==: the net filtration pressure along the glomerular capillary times its surface area. **For** filtration: the glomerular capillary hydraulic pressure, about **60 mmHg** and higher than the capillary oncotic pressure all along, and the Bowman's capsule oncotic pressure. **Against**: the Bowman's capsule hydrostatic pressure and the glomerular capillary **colloid osmotic pressure** (s8).
+# The numbers along the capillary
+At the afferent end: 60 (capillary) − 15 (Bowman's space) − 28 (oncotic) ≈ **17 mmHg** net. At the efferent end the oncotic pressure has climbed to 35 as water left, so the net pressure falls to about **8 mmHg** (s10).
+# Normal GFR
+GFR is the total plasma ultrafiltration rate: about ==120 mL/min/1.73 m² in adult women and 130 in men==, or about **180 L/day**. It rises with growth in childhood and falls **about 1 mL/min per year from age 40**. It is measured indirectly by the **clearance** of a solute; **creatinine** is the endogenous solute commonly used (s11).
+@chain Why the net pressure falls along the glomerulus
+- plasma filtered at the **afferent** end
+- water leaves, **proteins stay**
+- capillary oncotic pressure **rises** (28 → 35 mmHg)
+- net filtration pressure **falls** (17 → 8 mmHg)
+- filtration slows toward the efferent end
+@picture A **coffee filter** with a tap before it (afferent) and a tap after it (efferent). Close the tap after and water piles up on the filter: more pressure, more filtration. Close the tap before and the filter runs dry.
+@cya
+- What happens in AKI, and what does it disturb?
+- What share of the cardiac output goes to the kidneys? Why is the glomerular capillary unique?
+- Give the six functions of the kidney and its three hormones.
+- Write GFR = Pnet × area. Which forces favour and which oppose filtration? Give the net pressure at both ends.
+- Give the normal GFR, its daily volume and its change with age. How is it estimated?
+@goal list the renal functions and hormones, explain GFR = Pnet × area with its four pressures and their values, and give the normal GFR and how it is estimated.
+@sec Renal functions
+key: The kidney filters, takes back, adds waste and excretes the rest, and makes three hormones.
+cue: The 6 functions? | The 3 hormones? | What is AKI?
+tags: []
+| Function (slide 7) | What it means |
+| **filtration** | plasma is filtered from the blood |
+| **reabsorption** | useful materials (solutes, water) are taken back |
+| **secretion** | metabolic waste products are secreted into the tubule |
+| **excretion** | the remainder leaves as urine |
+| **homeostasis** | water, electrolytes, osmolality, acid–base balance, oxygen-carrying capacity |
+| **blood pressure** | sets ECF volume by adjusting NaCl and water reabsorption and excretion (s2) |
+| **hormones** | **erythropoietin** · activation of **vitamin D** · **renin** |
+- [fc AKI] the mechanisms are overwhelmed or injured → abrupt loss of kidney function → life-threatening disturbances of **volume, electrolytes and acid–base balance** (s2)
+@sec Filtration: two arterioles, four pressures
+key: Pressure pushes plasma out of the glomerulus; protein oncotic pressure and Bowman's pressure push back.
+cue: Why is the glomerular capillary unique? | Forces for and against filtration? | Net pressure at each end?
+tags: []
+fig: S2.1
+- [fc Flow] renal blood flow = **20 % of the cardiac output** (s5)
+- [fc Two arterioles] the only capillary bed **flanked by two resistance vessels** (afferent and efferent); their resistance sets glomerular pressure and filtration
+### GFR = Pnet × area = Kf × [(Pgc − Pbs) − (πgc − πbs)]
+| Pressure (slides 8, 10) | Direction | Afferent end | Efferent end |
+| **Pgc**: glomerular capillary hydrostatic | **favours** filtration | **60** mmHg | 58 mmHg |
+| **πbs**: Bowman's space oncotic | favours (negligible) | ≈ 0 | ≈ 0 |
+| **Pbs**: Bowman's space hydrostatic | **opposes** | − 15 | − 15 |
+| **πgc**: glomerular capillary oncotic | **opposes** | − 28 | − **35** |
+| **net filtration pressure** | — | **17** mmHg | **8** mmHg |
+- [fc Kf] the filtration coefficient = glomerular surface × hydraulic conductivity (s10)
+- {bs BEYOND THE SLIDES} Constricting the **efferent** arteriole raises the glomerular pressure and protects GFR; constricting the **afferent** arteriole lowers both flow and GFR. G2 uses this.
+@sec Measuring GFR
+key: Normal GFR is about 120–130 mL/min, 180 L a day, and it is estimated from creatinine clearance.
+cue: Normal values in women and men? | Per day? | Change with age? | How is it measured?
+tags: []
+| (slide 11) | Value |
+| **adult women** | ≈ **120** mL/min/1.73 m² |
+| **adult men** | ≈ **130** mL/min/1.73 m² |
+| **per day** | ≈ **180 L** |
+| **childhood** | rises with growth |
+| **from age 40** | falls ≈ **1 mL/min per year** |
+- [fc Measurement] **indirectly**, by the **clearance** of a solute: GFR = U × V̇ / P (slide 9 shows it with inulin)
+- [fc Creatinine] the **endogenous** solute commonly used to estimate GFR
+@memo
+- Renal blood flow = **20 %** of the cardiac output.
+- The glomerulus is the only capillary bed between **two resistance arterioles**.
+- GFR = **Pnet × area**. For: Pgc **≈ 60 mmHg** (+ Bowman oncotic, negligible). Against: Bowman hydrostatic + **capillary oncotic**. ✗NOT capillary oncotic pressure favours filtration.
+- Net pressure ≈ **17** mmHg at the afferent end, ≈ **8** at the efferent end.
+- GFR **120** (women) / **130** (men) mL/min/1.73 m², ≈ **180 L/day**, − 1 mL/min/year after 40.
+- GFR is measured **indirectly** (clearance); creatinine is the usual solute. ✗NOT measured directly.
+@trap
+- {tp TRAP} The oncotic pressure **rises** along the glomerular capillary because water leaves and proteins stay; the net pressure falls.
+- {tp TRAP} Bowman's space oncotic pressure favours filtration but is **negligible** (no protein is filtered).
+@in3 The kidneys receive 20 % of the cardiac output, filter plasma, reabsorb, secrete and excrete, regulate ECF volume and blood pressure, and make erythropoietin, activated vitamin D and renin; AKI is their abrupt failure, with disturbances of volume, electrolytes and acid–base. The glomerulus is the only capillary bed between two resistance arterioles, and GFR = Pnet × area: a capillary pressure of about 60 mmHg pushes against Bowman's pressure (15) and a rising oncotic pressure (28 → 35), for a net 17 → 8 mmHg. Normal GFR is about 120 (women) and 130 (men) mL/min/1.73 m², 180 L/day, falling 1 mL/min per year after 40, and it is estimated from the clearance of creatinine.
+@cards
+# Functions
+- AKI leads to life-threatening disturbances of volume, electrolytes and {{acid–base}} balance.
+- The kidneys regulate ECF volume by adjusting the reabsorption of NaCl and {{water}}.
+- The kidney produces erythropoietin, activated vitamin D and {{renin}}.
+- Metabolic waste products are {{secreted}} into the tubule.
+# Filtration
+- Renal blood flow is {{20}} % of the cardiac output.
+- The glomerular capillary is flanked by two {{resistance}} vessels.
+- GFR = Pnet × {{area}}.
+- The hydraulic pressure at the origin of the glomerular capillary is about {{60}} mmHg.
+- Bowman's capsule hydrostatic pressure {{opposes}} filtration.
+- The glomerular capillary colloid osmotic pressure {{opposes}} filtration.
+- The net filtration pressure at the afferent end is about {{17}} mmHg.
+- At the efferent end the capillary oncotic pressure rises to about {{35}} mmHg.
+# GFR
+- Normal GFR in adult women is about {{120}} mL/min/1.73 m².
+- Normal GFR in adult men is about {{130}} mL/min/1.73 m².
+- The kidneys filter about {{180}} L of plasma a day.
+- From the age of 40, GFR falls by about {{1}} mL/min per year.
+- GFR is measured indirectly by the {{clearance}} of a solute.
+- The endogenous solute commonly used to estimate GFR is {{creatinine}}.

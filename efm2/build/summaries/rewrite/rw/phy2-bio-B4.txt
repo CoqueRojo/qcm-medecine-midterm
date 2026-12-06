@@ -1,0 +1,112 @@
+@where B2–B3: food is burnt to make ATP. Lecture 4 asks what ATP is, who discovered how it works, and what the cell spends it on. Three big customers: **ion pumps**, **nerves** and **muscles**.
+@story
+# The cell's currency
+Life processes require a constant supply of energy; cells use energy stored in the **bonds** of certain organic molecules. [[ATP]] (adenosine triphosphate) is the molecule that transfers energy from the breakdown of food molecules to cell processes, cycling between ATP and ADP + P (s2). It is ==the main energy carrier in cells==, C₁₀H₁₆N₅O₁₃P₃ (s3).
+# A century of discoveries
+**1929**: Karl Lohmann ==discovers ATP in muscle cells==. **1937**: Herman Kalckar shows ATP synthesis is driven by cell respiration. **1939–1941**: Fritz Lipmann shows ATP is the **universal chemical energy** in cells; Lipmann and Kalckar were the first to recognise the role of ATP in energy metabolism (s2, s24). **1953**: Nobel Prize in Physiology or Medicine to **Lipmann** (coenzyme A) and **Hans Krebs** (citric acid cycle) (s4–5). **1961**: Efraim Racker isolates the catalytic F1 subunit of ATP synthase. **1978**: Peter Mitchell, the ==chemiosmotic== mechanism of ATP synthesis (s24). **1997**: Nobel Prize in Chemistry, half to **Boyer and Walker** for the enzymatic mechanism of ATP synthesis, half to **Jens Skou** for the first ion-transporting enzyme, the ==Na⁺/K⁺-ATPase== (s25).
+# Same machine in plants and bacteria
+In plant chloroplasts, light drives **photophosphorylation**: water is oxidised, O₂ is produced, electrons go to NADP⁺ and NADPH is made; photosynthesis converts **light energy into chemical energy**. In aerobic respiration, NADH and FADH₂ give electrons to O₂, which becomes H₂O; respiration converts **chemical energy into ATP** (s7, s9). ==Both rely on electron transport, a proton gradient and ATP synthase== (s9). Bacteria do the same on their cell membrane: their **proton motive force** drives ATP synthase, active transport and the rotation of the flagellum (s8).
+# The sodium–potassium pump
+The [[Na⁺/K⁺-ATPase]] spends ATP to push ==3 Na⁺ out and 2 K⁺ in== (3:2). It keeps Na⁺ high outside (**140 mM** vs **15 mM** inside) and K⁺ high inside (**140 mM** vs **5 mM** outside) (s14–15). At rest, voltage-gated Na⁺ channels and most K⁺ channels are closed, and the membrane sits at **−70 mV** (s11). A stimulus that reaches the **threshold (−55 mV)** fires an **action potential**: Na⁺ enters (**depolarisation**), then K⁺ leaves (**repolarisation**), followed by a refractory period (s10, s13). Alan **Hodgkin** shared the 1963 Nobel Prize for this work (s12).
+# ATP in the nerve terminal
+Synaptic activity is expensive: ATP from glycolysis and the mitochondria powers the **refilling, remobilising, exocytosis and endocytosis** of synaptic vesicles, and the ion pumps (Na⁺/K⁺-ATPase, Ca²⁺-ATPase) that restore the gradients after Na⁺ and Ca²⁺ enter (s16–17).
+# Drugs that use the Na⁺ gradient
+Other transporters use the Na⁺ gradient the pump makes: the **Na⁺/Ca²⁺ exchanger** (3:1) needs no ATP, while the **Ca²⁺-ATPase** uses it (s19). **Digoxin**, from *Digitalis lanata*, ==blocks the Na⁺/K⁺-ATPase==: cell Na⁺ rises, the Na⁺/Ca²⁺ exchanger removes less Ca²⁺, more Ca²⁺ binds troponin C, and ==contractility (inotropy) increases== (s20). In the renal proximal tubule, the pump drives Na⁺–glucose co-transport (SGLTs); **SGLT2 inhibitors** block it, so glucose stays in the urine (s18).
+# ATP lets the muscle let go
+The [[cross-bridge cycle]] (s21): in resting muscle, the **energised** myosin head holds ADP + Pi and is **not attached** to actin. (1) When Ca²⁺ rises, the cross-bridge binds actin. (2) The cross-bridge moves (power stroke) and releases ADP + Pi. (3) ==ATP binds to myosin, causing the cross-bridge to detach==. (4) Hydrolysis of ATP energises (re-cocks) the cross-bridge. After death there is **no ATP**: the heads stay bound to actin, and the muscle stiffens: ==rigor mortis== (s22–23).
+@chain Digoxin and the heart
+- digoxin **blocks** the Na⁺/K⁺-ATPase
+- Na⁺ builds up inside the cardiac cell
+- the Na⁺/Ca²⁺ exchanger removes less Ca²⁺
+- more Ca²⁺ binds troponin C → **↑ inotropy**
+@picture ATP is the **key that unlocks** the myosin hand from the actin rope. Every stroke ends with a new key. At death there are no keys left: every hand stays locked, and the body stiffens.
+@cya
+- Who discovered ATP, and when? What did Mitchell, Skou, Boyer and Walker find?
+- What do photosynthesis and respiration have in common?
+- How many Na⁺ and K⁺ does the pump move per ATP? Give the concentrations inside and out.
+- Give the resting potential and the threshold. Which ion moves in depolarisation?
+- How does digoxin increase contractility?
+- In which state is the cross-bridge of a relaxed muscle? Why does rigor mortis occur?
+@goal date the <b>ATP discoveries</b>, explain that <b>photosynthesis and respiration share</b> electron transport, a proton gradient and ATP synthase, describe the <b>Na⁺/K⁺-ATPase (3 out, 2 in)</b> and <b>digoxin</b>, and explain why <b>no ATP = rigor</b>.
+@sec ATP history and chemiosmosis everywhere (slides 2–9, 24–25)
+key: From Lohmann (1929) to Skou (1997); chloroplasts, mitochondria and bacteria all use a proton gradient and ATP synthase.
+cue: 1929? | 1953 Nobel? | 1978? | 1997 Nobel? | Photosynthesis vs respiration? | Bacteria?
+tags: []
+| Year | Who | What |
+| **1929** | Lohmann | discovers ATP (muscle) |
+| 1937 | Kalckar | ATP synthesis driven by respiration |
+| 1939–41 | Lipmann | ATP = universal energy currency |
+| **1953** | Lipmann + Krebs | Nobel: coenzyme A, citric acid cycle |
+| 1961 | Racker | isolates the F1 subunit of ATP synthase |
+| **1978** | Mitchell | **chemiosmotic** mechanism |
+| **1997** | Boyer, Walker + **Skou** | Nobel: ATP synthase mechanism + **Na⁺/K⁺-ATPase** |
+---
+| | Photosynthesis | Respiration |
+| electrons | H₂O → NADP⁺ | NADH/FADH₂ → O₂ |
+| makes | **O₂** + NADPH | **H₂O** + ATP |
+| energy | light → chemical | chemical → ATP |
+- [fc Shared] both: **electron transport + proton gradient + ATP synthase** (s9)
+- [fc Bacteria] proton motive force drives ATP synthase, active transport, **flagellum** (s8)
+@sec Na⁺/K⁺-ATPase and the nerve (slides 10–17)
+key: 3 Na⁺ out, 2 K⁺ in per ATP; this sets −70 mV, on which the action potential rides.
+cue: Ratio? | [Na⁺] and [K⁺] in and out? | Resting potential? | Threshold? | Depolarisation? | Why do nerve terminals need ATP?
+tags: []
+| Ion (slide 14) | Outside | Inside |
+| **Na⁺** | **140 mM** | **15 mM** |
+| **K⁺** | **5 mM** | **140 mM** |
+- [fc Pump] **3 Na⁺ out : 2 K⁺ in** per ATP (s15)
+- [fc Potentials] rest **−70 mV** · threshold **−55 mV** · Na⁺ in = **depolarisation** · K⁺ out = **repolarisation** · then refractory period (s10)
+- [fc Nerve terminal] ATP for vesicle refilling, exocytosis, endocytosis, and the Na⁺/K⁺ and Ca²⁺ pumps (s16–17)
+box mn MNEMONIC:
+  > **"3 Na⁺ Away, 2 K⁺ Kept"**: three sodiums are thrown out, two potassiums are kept in.
+@sec Digoxin and SGLT2 inhibitors (slides 18–20)
+key: Blocking the pump keeps Na⁺ and then Ca²⁺ inside the heart cell: stronger beats.
+cue: Na⁺/Ca²⁺ exchanger ratio? | Digoxin target? | Effect on Ca²⁺? | Effect on contraction? | SGLT2 inhibitors?
+tags: []
+flow: digoxin blocks Na⁺/K⁺-ATPase > cell Na⁺ ↑ > Na⁺/Ca²⁺ exchanger (3:1) slows > cell Ca²⁺ ↑ > !↑ inotropy
+- [fc Exchanger] Na⁺/Ca²⁺ exchanger **3:1**, no ATP · Ca²⁺-ATPase uses ATP (s19)
+- [fc SGLT2] SGLT2 inhibitors block Na⁺–glucose entry in the **proximal tubule** → glucose lost in urine (s18)
+box clin THE PROF SAID:
+  > Digoxin raises cell Ca²⁺, so the heart contracts more strongly: it is used in **heart failure**. Without Ca²⁺ there is no contraction. The O₂ released by photosynthesis comes from **water**.
+@sec Cross-bridge cycle and rigor mortis (slides 21–23)
+key: ATP binding is what detaches myosin from actin; no ATP after death = rigor.
+cue: State of the relaxed cross-bridge? | The 4 steps? | Which step needs ATP binding? | Cause of rigor?
+tags: [["ex", "◎ EXAM-TESTED · JUN 2023 Q15 · RESIT 2023 Q20"]]
+| Step (slide 21) | Event |
+| resting muscle | head **energised**, ADP + Pi bound, **not attached** |
+| 1. Ca²⁺ rises | cross-bridge **binds actin** |
+| 2. power stroke | cross-bridge moves, ADP + Pi released |
+| 3. **ATP binds** | cross-bridge **detaches** |
+| 4. ATP hydrolysed | cross-bridge re-energised |
+- [fc Rigor] **no ATP** (after death) → heads stay stuck to actin [A·M] → rigor mortis (s22) · ✗NOT ↑ ATP · ✗NOT ↑ Ca²⁺ · ✗NOT lack of action potentials
+@memo
+- ATP: Lohmann **1929**; Mitchell **1978** chemiosmosis; Skou **1997** Na⁺/K⁺-ATPase.
+- Photosynthesis and respiration: electron transport + H⁺ gradient + ATP synthase.
+- Pump: **3 Na⁺ out, 2 K⁺ in**. ✗NOT 2 Na⁺ / 3 K⁺. Na⁺ 140 out / 15 in; K⁺ 5 out / 140 in.
+- Digoxin blocks the pump → Ca²⁺ ↑ → **↑ inotropy**.
+- Relaxed: head cocked, **ADP + Pi bound**, not attached. Rigor = **↓ ATP**.
+@trap
+- {tp TRAP} ATP is needed to **detach** myosin, not only to pull: that is why no ATP gives stiffness, not floppiness.
+- {tp TRAP} The relaxed cross-bridge is in the **high-energy** form with ADP + Pi bound, not with ATP bound, and not attached to actin.
+- {tp TRAP} Digoxin **inhibits** a pump yet **strengthens** the heart, through the Na⁺/Ca²⁺ exchanger.
+@in3 ATP, discovered in muscle in 1929, is the main energy carrier; mitochondria, chloroplasts and bacteria all make it with electron transport, a proton gradient and ATP synthase (Mitchell's chemiosmosis). The Na⁺/K⁺-ATPase (Skou) pushes 3 Na⁺ out and 2 K⁺ in, setting the −70 mV on which action potentials fire; digoxin blocks it, which keeps Ca²⁺ in heart cells and raises contractility. In muscle, ATP binding detaches myosin from actin, so without ATP after death the heads stay stuck: rigor mortis.
+@cards
+# History
+- ATP was discovered in muscle by Karl {{Lohmann}} in 1929.
+- Peter Mitchell described the {{chemiosmotic}} mechanism in 1978.
+- Jens Skou discovered the first ion pump, the {{Na⁺/K⁺-ATPase}}.
+- Lipmann and Krebs shared the Nobel Prize in {{1953}}.
+- Photosynthesis and respiration both use electron transport, a proton gradient and ATP {{synthase}}.
+# Pump and nerve
+- The Na⁺/K⁺-ATPase pumps {{3}} Na⁺ out for 2 K⁺ in.
+- Intracellular K⁺ is about {{140}} mM.
+- Extracellular Na⁺ is about {{140}} mM.
+- The resting membrane potential is about {{−70}} mV.
+- Na⁺ entry causes {{depolarisation}}.
+# Drugs and muscle
+- The Na⁺/Ca²⁺ exchanger works at a ratio of {{3}}:1.
+- Digoxin blocks the Na⁺/K⁺-ATPase and {{increases}} contractility.
+- SGLT2 inhibitors make glucose leave in the {{urine}}.
+- ATP binding causes the cross-bridge to {{detach}} from actin.
+- Rigor mortis is caused by a lack of {{ATP}}.
+- In relaxed muscle the cross-bridge holds ADP + {{Pi}}.
