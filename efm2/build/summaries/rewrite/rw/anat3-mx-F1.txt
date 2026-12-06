@@ -1,0 +1,142 @@
+@where The **skeleton** of the maxillofacial module. The muscles (F2) pull on these bones, the arteries and nerves (F3) run along them, the sinuses (F4) are holes inside them, and 7 of them build the **orbit** (O1). Learn the !!14 facial bones!!, the **zygomatic arch**, the **nasal septum** and the **mandible**.
+@story
+# Two boxes
+The skull has two parts. The **brain box**, the [[neurocranium]], is made of ==8 bones==. The **face**, the [[viscerocranium]], hangs in front and below it. The whole skull rests on the atlas (nodding "yes"), and the atlas turns on the axis (shaking "no").
+# Fourteen bones
+The face is built from ==14 bones==: **6 pairs** (maxilla, zygomatic, palatine, nasal, lacrimal, inferior nasal concha) and !!2 single bones: the mandible and the vomer!!. The slides add that the frontal is "sometimes" counted with the face.
+# The cheekbone
+The **zygomatic bone** is the cheekbone. Its processes tie it to the frontal, the temporal and the maxilla. Its **temporal process** meets the **zygomatic process of the temporal bone**: together they make the !!zygomatic arch!!.
+# The centre of the face
+The **maxilla** is the upper jaw. It carries the upper teeth, builds most of the **hard palate**, the floor of the orbit and the side wall of the nose, and holds the largest sinus.
+# Inside the nose
+The **ethmoid** sits between the orbits. Smell fibres pass through its [[cribriform plate]]; it gives the superior and middle conchae and the top of the septum. The **vomer** makes the back of the septum, and the palatine bones the back of the palate.
+# The only moving bone
+The **mandible** is a body that carries the lower teeth, and two rami. Each ramus ends in a **coronoid process** in front, where the temporalis pulls, and a **condyle** behind. The condyle sits in the mandibular fossa of the temporal bone: that is the [[TMJ]].
+@chain Build the face from top to bottom
+- **frontal** on top (forehead)
+- **nasal, lacrimal, ethmoid** in the middle
+- **zygomatic + maxilla**: cheeks, orbit floor
+- **palatine, vomer, conchae** inside
+- **mandible** below, hinged at the TMJ
+@picture The face is a **house under the brain box**. The frontal is the roof; the zygomatic bones are side pillars with a bridge (the arch) running back to the temporal bone. The maxillae are the front wall, with two windows above (the orbits) and a door below (the mouth). The mandible is a swinging gate, hinged at the TMJ.
+@cya
+- Name the 6 paired and the 2 unpaired facial bones.
+- Which two processes form the zygomatic arch?
+- Which 3 structures form the nasal septum?
+@goal name and place the 14 facial bones, describe the zygomatic bone, the maxilla, the ethmoid and the mandible, and build the arch, the septum and the bony TMJ.
+@sec The skull: two parts
+key: The neurocranium protects the brain; the viscerocranium is the face that holds the eyes, nose and mouth.
+cue: The 8 cranial bones? | Which bones make the calvarium? | Which joint nods, which one turns?
+tags: []
+| Part | Bones | Role |
+| [[neurocranium]] | ==8==: frontal, ethmoid, sphenoid, occipital (1 each) + parietal, temporal (2 each) | box around the brain · roof = [[calvarium]] (frontal, occipital, 2 parietals) + base |
+| [[viscerocranium]] | ==14== (next section) | supports the face muscles · houses the orbits, nose, mouth and sinuses |
+- [cs Movements] skull on the **atlas** = nodding · atlas on the **axis** = turning side to side
+cards: 8 | cranial bones ; 14 | facial bones
+@sec The 14 facial bones
+key: Six pairs and two single bones, the mandible and the vomer.
+cue: Which are unpaired? | Which is the tiniest? | Which forms the back of the septum? | Which is the only movable one?
+tags: [["ex", "◎ asked 1×"]]
+| Bone | Number | Where / role (slide 9) |
+| **maxilla** | 2 | upper jaw and hard palate |
+| **zygomatic** | 2 | cheekbones · joins the sphenoid, frontal, temporal and maxilla |
+| **nasal** | 2 | two slender bones at the bridge of the nose |
+| **inferior nasal concha** | 2 | inside the nasal cavity (an independent bone) |
+| **lacrimal** | 2 | !!tiniest!! bones of the face · medial wall of the orbit |
+| **palatine** | 2 | back of the oral cavity (back of the hard palate) |
+| **mandible** | !!1!! | jaw bone · the only movable bone · joins the skull base at the [[TMJ]] |
+| **vomer** | !!1!! | posterior (lower) part of the nasal septum |
+box mn MNEMONIC:
+  > The two **single** bones sit on the **midline**: the **V**omer splits the nose, the **M**andible makes the chin. "**V**ery **M**iddle".
+@sec Zygomatic bone and arch
+key: The cheekbone links the frontal, temporal and maxilla; with the temporal bone it builds the arch.
+cue: What does each process form? | Which 2 processes make the arch? | Where do surgeons fix a ZMC fracture?
+tags: [["ex", "◎ asked 2×"]]
+| Process | Joins | Forms |
+| **frontal** | frontal bone ([[frontozygomatic suture]]) | **lateral wall** of the orbit |
+| **temporal** | zygomatic process of the **temporal** bone | !!the zygomatic arch!! |
+| **maxillary** | maxilla | **infraorbital rim** + part of the orbital floor |
+| 4th (lateral wall) | maxilla | [[zygomatic eminence]]: thick bone for the fixation of [[ZMC fracture]]s |
+box trap TRAP:
+  > Zygomatic arch = **zygomatic process of the temporal + temporal process of the zygomatic**. ✗NOT the zygomatic bone alone, ✗NOT the maxilla.
+@sec Maxilla
+key: A body hollowed by the largest sinus, with 4 processes that reach the frontal, the cheek, the teeth and the palate.
+cue: The 4 processes? | Which foramen is on its front? | What 4 things does it help build?
+tags: []
+- [fc Body] contains the **maxillary sinus**, the largest (F4) · front surface: **infraorbital foramen** (V2 nerve, F3 and O1)
+| Process | Goes to |
+| **frontal** | up to the frontal bone · medial rim of the orbit |
+| **zygomatic** | the zygomatic bone (cheek) |
+| **alveolar** | sockets of the **upper teeth** |
+| **palatine** | front ==2/3== of the **hard palate** |
+- [cs Builds] floor of the orbit · lateral wall of the nose · hard palate · upper jaw
+@sec Bones of the nose: ethmoid, nasal, vomer, palatine
+key: The ethmoid is the key bone: cribriform plate on top, perpendicular plate in the septum, conchae on the sides.
+cue: The parts of the ethmoid? | The 3 parts of the nasal septum? | The 2 plates of the palatine bone?
+tags: [["ex", "◎ asked 2×"]]
+| Bone | Parts and role (slides 15–22) |
+| **ethmoid** (1, unpaired) | [[crista galli]] · __cribriform plate__ (olfactory fibres) · **perpendicular plate** (septum) · labyrinth with __ethmoidal air cells__ · superior + middle conchae |
+| **nasal** (2) | bridge of the nose |
+| **vomer** (1) | back (lower) part of the septum |
+| **palatine** (2) | **horizontal plate** (back of the hard palate) + **perpendicular plate** (lateral nasal wall) |
+- [fc Nasal septum] !!perpendicular plate of the ethmoid + vomer + septal cartilage!! (same as E8)
+- [fc Conchae] superior and middle = **ethmoid** · inferior = **its own bone**
+@sec Temporal bone and pterion
+key: The temporal bone has 4 parts; its zygomatic process makes half of the arch, and its squama meets 3 bones at the pterion.
+cue: The 4 parts of the temporal bone? | Which bones meet at the pterion? | Why is the pterion dangerous?
+tags: []
+- [ts Parts] **squamous** · **petromastoid** (the petrous part lies inside the skull) · **tympanic** · **styloid process** (muscles and ligaments)
+- [fc Arch] **zygomatic process** of the temporal + **temporal process** of the zygomatic = !!zygomatic arch!! (slide 26)
+- [ts Pterion] [[pterion]] = junction of the **frontal**, **parietal**, **squamous temporal** and **greater wing of the sphenoid** (slide 26)
+note: {bs BEYOND THE SLIDES} The pterion is thin and the middle meningeal artery runs under it: a blow here can cause bleeding inside the skull.
+@sec Mandible and the bony TMJ
+key: A body with the teeth and two rami; the condyle of each ramus sits in the temporal bone to make the TMJ.
+cue: The parts of the ramus? | Where are the mental and mandibular foramina? | Which 3 bony parts make the TMJ?
+tags: [["ex", "◎ asked 1×"]]
+| Part | What to know (slides 30–31) |
+| **body** | **alveolar process** (lower teeth) · **mental foramen** · mental protuberance (chin) · submandibular and sublingual fossae inside |
+| **ramus** | vertical part · **mandibular foramen** on its **medial** surface |
+| **coronoid process** | front of the ramus · insertion of the **temporalis** |
+| **condyle** | **head** + **neck** · the head sits in the mandibular fossa |
+| **angle** | where the body meets the ramus |
+- [ts TMJ] **mandibular (glenoid) fossa** + **articular eminence** of the temporal bone + **condyle** of the mandible (slide 33) · joint details in F2b
+- [fc Sinuses] small air spaces in the **frontal, sphenoid, ethmoid** (and maxilla) · they **lighten the skull** and give **resonance** to the voice (slide 35, F4)
+cards: 4 | paranasal sinuses (F4) ; 1 | movable bone
+@memo
+- 14 facial bones = 6 pairs + **mandible and vomer**. ✗NOT the frontal (only "sometimes").
+- Zygomatic arch = **zygomatic process of the temporal + temporal process of the zygomatic**. ✗NOT "only the zygomatic bone", ✗NOT the maxilla.
+- Septum = **perpendicular plate of the ethmoid + vomer + septal cartilage**.
+- Ethmoid = unpaired, **cribriform plate** (smell) + **air cells**.
+- Lacrimal = the tiniest · mandible = the only movable bone.
+@trap
+- {tp TRAP} The **inferior** concha is a separate bone; the superior and middle conchae belong to the **ethmoid**.
+- {cl CLINIC} The zygomatic eminence is thick: surgeons fix **ZMC fractures** there (slide 14).
+- {cw CHECK WITH PROF} MT25 Q3: students recall "frontal" as the unpaired bone of the viscerocranium; slides 7–8 list **mandible and vomer**, and slide 9 says the frontal is only "sometimes" facial.
+@in3 The skull is a neurocranium of 8 bones and a viscerocranium of 14: six pairs (maxilla, zygomatic, palatine, nasal, lacrimal, inferior concha) plus the mandible and the vomer. The zygomatic bone links the frontal, temporal and maxilla, and its temporal process with the zygomatic process of the temporal bone forms the arch; the ethmoid gives the cribriform plate, air cells and, with the vomer and septal cartilage, the septum. The mandible is a body and two rami ending in the coronoid process and the condyle, which sits in the mandibular fossa to make the TMJ.
+@cards
+# Skull and facial bones
+- The neurocranium has {{8}} bones.
+- The facial skeleton has {{14}} bones.
+- The two unpaired facial bones are the mandible and the {{vomer}}.
+- The tiniest bones of the face are the {{lacrimal}} bones.
+- The only movable bone of the skull is the {{mandible}}.
+- Nodding happens between the skull and the {{atlas}}.
+# Zygomatic and maxilla
+- The zygomatic arch = temporal process of the zygomatic + {{zygomatic}} process of the temporal bone.
+- The frontal process of the zygomatic forms the {{lateral}} wall of the orbit.
+- ZMC fractures are fixed on the thick {{zygomatic eminence}}.
+- The largest paranasal sinus lies in the {{maxilla}}.
+- The foramen on the front of the maxilla is the {{infraorbital}} foramen.
+- The 4 processes of the maxilla: frontal, zygomatic, alveolar and {{palatine}}.
+- The palatine process of the maxilla forms the front {{2/3}} of the hard palate.
+# Nose bones
+- Olfactory fibres pass through the {{cribriform}} plate of the ethmoid.
+- The nasal septum = perpendicular plate of the ethmoid + vomer + {{septal cartilage}}.
+- The superior and middle conchae belong to the {{ethmoid}}.
+- The back of the hard palate is the {{horizontal}} plate of the palatine bone.
+# Temporal and mandible
+- The pterion joins the frontal, parietal, squamous temporal and {{greater wing of the sphenoid}}.
+- The temporalis inserts on the {{coronoid}} process.
+- The mandibular foramen lies on the {{medial}} surface of the ramus.
+- The mental foramen lies on the {{body}} of the mandible.
+- The TMJ = mandibular fossa + articular eminence + {{condyle}}.

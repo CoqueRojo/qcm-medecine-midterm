@@ -1,0 +1,163 @@
+@where The last lecture: everything **outside** the brain and cord. It links the cranial nerve nuclei of the brainstem (N4) and the horns of the cord (N6) to the body, and gives the motor (N10) and sensory (N11) pathways their first or last neuron.
+@story
+# The cable network
+The **peripheral nervous system** (PNS) is every nerve structure outside the brain and cord: **12 pairs of cranial nerves**, **31 pairs of spinal nerves**, the ganglia, the plexuses and the nerve endings. **Afferent** fibres bring information in; **efferent** fibres carry orders out. In a nerve, [[Schwann cells]] wrap the axons, and the small gaps between them are the **nodes of Ranvier**.
+# Twelve cranial nerves, three kinds
+Some cranial nerves are purely **sensory** (I, II, VIII), some purely **motor** (III, IV, VI, XI, XII), some **mixed** (V, VII, IX, X). Four of them also carry **parasympathetic** fibres: **III** narrows the pupil, **VII and IX** make saliva, **X** serves the organs of the chest and abdomen.
+# How we see, and where it breaks
+Light hits the retina → optic nerve → [[optic chiasm]], just above the pituitary, where the **nasal fibres cross** → optic tract → **lateral geniculate nucleus** → optic radiations → visual cortex (**area 17**). Because only the nasal fibres cross, a **pituitary tumour** pressing on the chiasm blinds both **outer (temporal)** fields: **bitemporal hemianopia**.
+# The nerves of the eyes and the face
+Three nerves move the eye: **IV** works the superior oblique, **VI** the lateral rectus, and **III** all the others plus the eyelid. **V**, the largest cranial nerve, gives sensation to the face in 3 branches (V1, V2, V3) and moves the chewing muscles. **VII** crosses the temporal bone, leaves the skull by the **stylomastoid foramen** and splits into **5 branches** inside the parotid gland.
+# Spinal nerves meet in plexuses
+Each spinal nerve is a **dorsal root** (sensory, with its ganglion) + a **ventral root** (motor). In the neck and the lower back the nerves mix in networks called **plexuses**: **cervical** (C1–C4, with the phrenic nerve C3–C5 for the diaphragm), **brachial** (C5–T1, the arm), **lumbar** (femoral nerve) and **sacral** (sciatic nerve, the largest of the body).
+# One neuron or two
+The **somatic** system reaches skeletal muscle with **one** motor neuron that releases ACh; it also runs the reflexes, like the knee jerk. The **autonomic** system uses **two** neurons with a ganglion between them: **sympathetic** (from T1–L2, "fight or flight", noradrenaline at the organ) and **parasympathetic** (from III, VII, IX, X and S2–S4, "rest and digest", ACh). The **hypothalamus** is its boss.
+@chain The visual pathway
+- **Retina** (photoreceptors → ganglion cells)
+- **Optic nerve**
+- **Chiasm**: nasal fibres cross
+- **Optic tract** → **LGN**
+- **Optic radiations** → **area 17**
+@picture The CNS is the **head office**; the PNS is the **cable network**. 12 cables leave the brain, 31 leave the cord and get **re-sorted** in junction boxes (the plexuses). Somatic = a **direct line** to the muscle; autonomic = a line with a **relay box** (ganglion) before the organ.
+@cya
+- Which cranial nerves carry parasympathetic fibres?
+- Pituitary tumour: which visual defect, and why?
+- Sympathetic vs parasympathetic: where do they start, and which transmitters do they use?
+@goal define the PNS, classify the 12 cranial nerves, trace the visual pathway and its lesions, give the course of III, IV, VI, V and VII, list the spinal nerves and the 4 plexuses with their main nerves, describe a reflex arc, and compare the somatic, sympathetic and parasympathetic systems.
+@sec The parts of the PNS
+key: 12 cranial + 31 spinal nerves, their ganglia and plexuses; Schwann cells wrap the axons.
+cue: The parts of the PNS? | Afferent vs efferent? | What is a node of Ranvier?
+tags: []
+- [fc Parts] **12 pairs** of cranial nerves · **31 pairs** of spinal nerves · spinal and autonomic ganglia · plexuses · nerve endings
+- [fc Directions] **afferent** = to the CNS · **efferent** = from the CNS · **somatic** vs **autonomic**
+- [fc A nerve] axons → fascicles → nerve, wrapped in connective tissue (endo-, peri-, epineurium) + its own vessels (**vasa nervorum**)
+- [fc Myelin] each **Schwann cell** makes 1 segment of myelin; the gaps = **nodes of Ranvier** · Schwann cells also surround unmyelinated axons
+@sec The 12 cranial nerves
+key: 3 sensory, 5 motor, 4 mixed; III, VII, IX, X carry parasympathetic fibres.
+cue: Which are sensory only? | Which are mixed? | Which ones make saliva?
+tags: []
+| Type | Nerves | Job |
+| **sensory** | **I** · **II** · **VIII** | smell · vision · hearing + balance |
+| **motor** | **III** | most eye muscles, lifts the eyelid, **narrows the pupil** |
+| | **IV** · **VI** | superior oblique · lateral rectus |
+| | **XI** · **XII** | neck muscles · tongue, lower throat |
+| **mixed** | **V** | face sensation + **chewing** |
+| | **VII** | facial expression, taste, **saliva** |
+| | **IX** | mouth, upper throat, taste, **saliva** |
+| | **X** | organs of the chest and upper abdomen |
+- [fc Parasympathetic] **III** (pupil) · **VII, IX** (saliva) · **X** (thorax, abdomen)
+@sec Smell and the visual pathway
+key: Only the nasal fibres cross at the chiasm, so each optic tract sees the opposite half of the world.
+cue: The path of nerve I? | The steps of the visual pathway? | 4 lesions → 4 defects?
+tags: [["old", "mock Q20, Q23"]]
+- [fc Nerve I] olfactory neurons in the nose → **cribriform plate** of the ethmoid → olfactory bulb → tract → olfactory cortex, amygdala, hypothalamus
+- [fc Retina] **photoreceptors** (rods, cones) turn light into a signal → bipolar cells → **ganglion cells**, whose axons form the optic nerve (optic canal)
+- [fc Chiasm] above the pituitary · __nasal fibres cross__
+- [fc After] optic tract (opposite visual field; side roads to the superior colliculus, pretectal area, hypothalamus) → **LGN** → optic radiations → **area 17** along the calcarine sulcus
+| Lesion | Visual defect |
+| optic nerve | blind eye, same side |
+| chiasm (pituitary tumour) | __bitemporal hemianopia__ |
+| optic tract | opposite **homonymous hemianopia** |
+| occipital cortex (PCA stroke) | opposite homonymous hemianopia with **macular sparing** |
+@sec The eye-moving nerves: III, IV, VI
+key: LR6, SO4, all the rest III.
+cue: Which muscles does III supply? | What is special about IV? | What happens after a VI lesion?
+tags: [["old", "mock Q16, Q19"]]
+| Nerve | Starts in · route | Supplies |
+| **III** oculomotor | __midbrain__ → cavernous sinus → orbit | superior, inferior, medial rectus · inferior oblique · __levator palpebrae superioris__ · pupil (parasympathetic) |
+| **IV** trochlear | **back** of the midbrain, **crosses** | **superior oblique** (eye down and in) |
+| **VI** abducens | **pons** → cavernous sinus | **lateral rectus** (moves the eye out) |
+- [sg VI lesion] right VI nucleus → __right lateral rectus__ palsy → the eye turns in, same side
+box mn MNEMONIC:
+  > **LR6 SO4**, the rest **3**: lateral rectus = VI, superior oblique = IV, all the others = III.
+@sec Trigeminal (V) and facial (VII)
+key: V: 3 divisions through 3 holes. VII: through the temporal bone, out by the stylomastoid foramen, 5 branches.
+cue: Which hole for V1, V2, V3? | The segments of VII? | Its 5 branches?
+tags: []
+- [fc V] from the **pons** · largest cranial nerve · big sensory + small motor root · ganglion in **Meckel's cave**
+| Division | Leaves the skull by | Type |
+| **V1** ophthalmic | superior orbital fissure | sensory |
+| **V2** maxillary | foramen rotundum | sensory |
+| **V3** mandibular | **foramen ovale** | **sensory + motor** |
+- [fc VII route] internal auditory canal (with VIII) → **labyrinthine** segment (narrowest, geniculate ganglion) → **tympanic** → **mastoid** (stapedius, **chorda tympani**) → **stylomastoid foramen** → parotid
+- [fc VII branches] **temporal, zygomatic, buccal, marginal mandibular, cervical**
+- [fc Upper face] gets both hemispheres (N10a)
+box mn MNEMONIC:
+  > The 5 branches of VII: "**T**o **Z**anzibar **B**y **M**otor **C**ar".
+@sec Spinal nerves and plexuses
+key: 31 pairs mixed into 4 plexuses; the sciatic is the largest nerve.
+cue: The roots of each plexus? | The phrenic nerve: roots and target? | The sciatic nerve: roots, exit, branches?
+tags: []
+- [fc Spinal nerve] dorsal root (sensory, with the **dorsal root ganglion**) + ventral root (motor) · **31 pairs: 8 C, 12 T, 5 L, 5 S, 1 Co**
+| Plexus | Roots | Key nerves |
+| **cervical** | ==C1–C4== | neck and head · **phrenic C3–C5** (mainly C4), on the anterior scalene → **diaphragm** |
+| **brachial** | ==C5–T1== (ventral rami) | radial, axillary, ulnar, median, musculocutaneous |
+| **lumbar** | lumbar | **femoral** → saphenous · pelvis, front of the thigh |
+| **sacral** | ==L4–S4== | **sciatic (L4–S3)** |
+- [fc Sciatic] leaves the pelvis by the greater sciatic foramen, **below the piriformis** → back of the thigh (hamstrings) → splits near the knee into **tibial + common fibular**
+box mn MNEMONIC:
+  > "**C3, 4, 5 keeps the diaphragm alive**" (phrenic nerve).
+@sec Somatic system and reflexes
+key: One neuron straight to the muscle; a reflex arc has 5 parts.
+cue: Somatic transmitter and receptor? | The 5 parts of a reflex arc? | The segments of the 5 tendon reflexes?
+tags: []
+- [fc Somatic] sensory bodies in the **dorsal root ganglion** · motor: **one neuron**, no ganglion · **ACh** on **nicotinic** receptors
+flow: receptor > sensory neuron > integration centre (cord) > motor neuron > effector
+- [fc Knee jerk] **monosynaptic** (muscle spindle → quadriceps)
+| Reflex | Segments | Nerve |
+| biceps | ==C5–C6== | musculocutaneous |
+| brachioradialis | ==C5–C6== | radial |
+| triceps | ==C7–C8== | radial |
+| patellar | ==L3–L4== | femoral |
+| Achilles | ==S1–S2== | tibial |
+@sec Autonomic nervous system
+key: Two neurons; sympathetic = thoracolumbar, parasympathetic = craniosacral.
+cue: Where does each division start? | Transmitters before and after the ganglion? | Auerbach vs Meissner?
+tags: []
+| | Sympathetic | Parasympathetic |
+| **starts in** | lateral horn ==T1–L2== (thoracolumbar) | nuclei of **III, VII, IX, X** + ==S2–S4== (craniosacral) |
+| **ganglia** | chain beside the spine, or in front of the aorta (celiac, mesenteric) · short pre, long post | **near or in the organ** · long pre, short post |
+| **transmitters** | ACh → **noradrenaline** (sweat glands: ACh) | ACh → **ACh** |
+| **effects** | fight or flight: ↑ heart rate, big pupils, open bronchi, ↓ gut | rest and digest: ↓ heart rate, small pupils, saliva, ↑ gut movement |
+- [fc Enteric] **myenteric (Auerbach)** = gut movement · **submucosal (Meissner)** = secretion, blood flow
+- [fc Boss] the **hypothalamus**
+@memo
+- Oculomotor (III): nucleus in the **midbrain**, lifts the eyelid. ✗NOT the foramen ovale (that is V3), ✗NOT the masseter (V3).
+- Light → nerve signal = **photoreceptors**. ✗NOT the ganglion cells (they form the optic nerve).
+- Chiasm lesion = **bitemporal** hemianopia. ✗NOT homonymous.
+- Sympathetic = ACh then **noradrenaline**; parasympathetic = ACh + ACh.
+- V3 = **foramen ovale**; V2 = rotundum; V1 = superior orbital fissure.
+@trap
+- {cw CHECK WITH PROF} N4 (slide 23) gives the trochlear nerve "upward gaze"; this lecture (slide 18) says **downward and inward**, as textbooks do. Learn **down and in**.
+- {cl CLINIC} **Horner syndrome** = ptosis, miosis (small pupil), no sweating: a lesion of the sympathetic chain.
+@in3 The PNS is 12 cranial + 31 spinal nerves with their ganglia and plexuses. At the chiasm only the nasal fibres cross, so a pituitary tumour gives bitemporal hemianopia; III (midbrain) moves most eye muscles, IV (crosses) the superior oblique, VI (pons) the lateral rectus. The plexuses are cervical (phrenic C3–C5), brachial (C5–T1), lumbar (femoral) and sacral (sciatic); the somatic system uses 1 motor neuron, the autonomic uses 2: sympathetic from T1–L2, parasympathetic from III, VII, IX, X and S2–S4.
+@cards
+# Cranial nerves
+- The purely sensory cranial nerves are I, II and {{VIII}}.
+- The cranial nerves that carry parasympathetic fibres are III, VII, IX and {{X}}.
+- The nucleus of the oculomotor nerve lies in the {{midbrain}}.
+- Nerve III lifts the eyelid through the {{levator palpebrae superioris}}.
+- The trochlear nerve supplies the {{superior oblique}}.
+- The abducens nerve (VI) supplies the {{lateral rectus}}.
+- A right VI nucleus lesion paralyses the {{right}} lateral rectus.
+- The largest cranial nerve is the {{trigeminal}} nerve.
+- V3 leaves the skull through the {{foramen ovale}}.
+- V2 leaves the skull through the {{foramen rotundum}}.
+- The facial nerve leaves the skull through the {{stylomastoid}} foramen.
+- The facial nerve splits into {{5}} branches in the parotid.
+# Vision
+- At the optic chiasm the {{nasal}} fibres cross.
+- A pituitary tumour gives a {{bitemporal}} hemianopia.
+- Light is turned into a nerve signal by the {{photoreceptors}}.
+- The primary visual cortex is Brodmann area {{17}}.
+# Spinal nerves
+- The brachial plexus comes from the roots {{C5–T1}}.
+- The phrenic nerve comes from {{C3–C5}}.
+- The sciatic nerve splits into the tibial and the {{common fibular}} nerves.
+- The patellar reflex tests the segments {{L3–L4}}.
+- The Achilles reflex tests the segments {{S1–S2}}.
+# Autonomic
+- The sympathetic system starts in the lateral horn at {{T1–L2}}.
+- The sympathetic postganglionic transmitter is {{noradrenaline}}.
+- Parasympathetic ganglia lie {{near or in the organ}}.
+- The myenteric plexus of {{Auerbach}} controls gut movement.

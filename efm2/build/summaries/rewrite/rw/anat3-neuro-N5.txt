@@ -1,0 +1,145 @@
+@where The **cerebellum** ("little brain") sits in the back of the skull, behind the brainstem (N4) and under the tentorium (N2a). It receives the spinocerebellar tracts (N11), sends its corrections to the red nucleus and the thalamus (N3, N10b), and forms the roof of the 4th ventricle (N7).
+@story
+# Behind the brainstem, under the tent
+The [[cerebellum]] lies in the **posterior cranial fossa**, under the **tentorium cerebelli**, behind the pons and the medulla. The **4th ventricle** separates it from them. It grows from the **metencephalon**, like the pons. Its work is automatic: **muscle tone, balance, coordination** and motor learning, never voluntary decisions.
+# Two hemispheres and a worm
+It has two **hemispheres** joined in the midline by the [[vermis]] ("worm"), which controls the trunk, posture and gait. The surface is folded into thin leaves (folia). Under it hang the **tonsils**, next to the foramen magnum: if they are pushed down (herniation), they crush the medulla and its vital centres.
+# Two fissures make three lobes
+The **primary fissure** separates the **anterior** lobe from the **posterior** lobe. The **posterolateral fissure** cuts off a small, old lobe at the bottom: the **flocculonodular lobe**, used for balance. A third groove, the **horizontal fissure**, only separates the upper and lower surfaces.
+# Three bridges to the brainstem
+Three pairs of [[cerebellar peduncles]] tie it to the brainstem, one per level. The **superior** peduncle (midbrain) is mainly the **way out**. The **middle** peduncle (pons) is the **biggest way in**, bringing the plans of the opposite cortex. The **inferior** peduncle (medulla) brings reports from the cord and talks to the vestibular nuclei.
+# Inside: a tree, four nuclei, one exit
+Cut in half, the white matter branches like a tree (**arbor vitae**) under a thin grey cortex. Deep in the white lie **4 pairs of nuclei**, lateral to medial: **dentate, emboliform, globose, fastigial**. The cortex has 3 layers, and its only output cell is the [[Purkinje cell]], which **inhibits** the deep nuclei.
+# Three jobs, always on the same side
+The **vestibulocerebellum** (flocculonodular lobe) keeps **balance** and steadies the eyes. The **spinocerebellum** (vermis + intermediate zone) sets **tone and posture**. The **cerebrocerebellum** (lateral hemispheres) **plans** skilled movement. Each half controls its **own side** of the body, so a right cerebellar lesion makes the **right** hand clumsy.
+@chain How the cerebellum corrects a movement
+- Cortex sends the plan → pons → **middle peduncle**
+- Muscles report → cord → **inferior peduncle**
+- Cerebellar cortex **compares** plan and result
+- **Purkinje cells** → deep nuclei
+- **Superior peduncle** → red nucleus, thalamus → correction
+@picture The cerebellum is the **quality-control office** behind the factory (the brainstem). It gets a copy of every **plan** (middle peduncle, from the cortex) and every **report** from the muscles (inferior peduncle), compares them, and sends **corrections** out by the superior peduncle. It controls its **own side**: damage on the right = clumsy right hand.
+@cya
+- Which fissure separates the anterior and posterior lobes? Which one isolates the flocculonodular lobe?
+- Name the 3 peduncles, their level and their main direction.
+- Name the deep nuclei from lateral to medial, and the 3 functional divisions.
+@goal place the cerebellum and give its origin, describe its surfaces, fissures and lobes, the 3 peduncles, the deep nuclei and the cortex, give its relations and arteries, match the 3 functional divisions to their roles and predict the signs of a lesion.
+@sec Situation and origin
+key: Posterior fossa, under the tentorium, behind the brainstem, with the 4th ventricle between them.
+cue: Which fossa? What is above it? | What separates it from the pons? | Its embryo origin? | Its role?
+tags: [["ex", "◎ JAN23 Q8 · MT25 Q15 · CC · class"]]
+- [fc Place] __posterior cranial fossa__, under the **tentorium cerebelli**
+- [fc Neighbours] behind the pons and medulla, separated from them by the **4th ventricle** · ✗NOT in the middle fossa, ✗NOT near the ethmoid
+- [fc Origin] __metencephalon__ (with the pons) · alar plate = textbook, not on the slides
+- [fc Role] automatic control of **muscle tone**, **balance**, **coordination**, motor learning · ✗NOT voluntary, ✗NOT emotional
+@sec External shape
+key: Two hemispheres joined by the vermis; the tonsils sit at the foramen magnum.
+cue: What joins the two hemispheres? | Its surfaces? | Why do the tonsils matter?
+tags: [["ex", "◎ MT25 Q14 · JAN23 Q9 · class"]]
+- [fc Hemispheres] 2, for limb coordination
+- [fc Vermis] median, __connects the 2 cerebellar hemispheres__ · axial muscles, posture, gait
+- [fc Surface] grey-pink, folded into **folia**
+- [fc Surfaces] **superior**: under the tentorium · **inferior**: with a median notch (vallecula) · JAN23 counts 3 faces: anterior, inferior, superior
+- [sg Tonsils] on the inferior surface, beside the foramen magnum · **tonsillar herniation** compresses the **medulla** → vital functions threatened
+@sec Fissures and lobes
+key: The primary and posterolateral fissures make 3 lobes; the horizontal fissure only splits the surfaces.
+cue: The 3 fissures and what each separates? | The 3 lobes?
+tags: [["ex", "◎ Test 2 · class"]]
+| Fissure | Separates |
+| **primary** | __anterior lobe / posterior lobe__ |
+| **posterolateral** | posterior lobe / **flocculonodular lobe** (flocculus + nodule) |
+| **horizontal** (great circumferential sulcus of Vicq d'Azyr) | __superior / inferior surfaces__ |
+- [fc 3 lobes] **anterior** · **posterior** (the largest) · **flocculonodular** (the oldest: vestibular, balance)
+@sec Cerebellar peduncles
+key: Superior = way out; middle = biggest way in; inferior = both.
+cue: Level of each peduncle? | What does each carry? | Which is the largest? | How many peduncles in all?
+tags: [["ex", "◎ Test ×2 · JAN23 Q9 · class"]]
+| Peduncle | Level | Main content |
+| **superior** (brachium conjunctivum) | __midbrain__ | **output** → red nucleus + thalamus (→ motor cortex): planning, fine control, learning |
+| **middle** (brachium pontis) | pons | __largest input__: pontocerebellar fibres from the **opposite** pontine nuclei (the cortex's plans) |
+| **inferior** (restiform body) | medulla | **input** from the cord (spinocerebellar) and medulla · **output** to vestibular nuclei, reticular formation |
+- [fc Count] 3 **pairs** = ==6== peduncles in all (JAN23 Q9 B)
+box mn MNEMONIC:
+  > Same order as the brainstem: **S**uperior–midbrain, **M**iddle–pons, **I**nferior–medulla. The middle one is the fattest because the whole cortex talks to the cerebellum through the pons.
+@sec Inside: arbor vitae, nuclei, cortex
+key: White inside, grey outside; 4 pairs of deep nuclei; the Purkinje cell is the only exit.
+cue: Where is the grey, where the white? | The 4 nuclei lateral → medial? | The 3 layers? | The 2 kinds of input fibres?
+tags: [["ex", "◎ JAN23 Q10, Q17 · class ×2"]]
+- [fc White] __central__ white matter branching like a tree = **arbor vitae** · grey **cortex** at the periphery
+- [fc Nuclei] lateral → medial:
+  - __dentate__ (largest, most lateral, planning)
+  - **emboliform** + **globose** = the __interposed__ nuclei
+  - **fastigial** (medial, balance)
+- [fc 3 layers] **molecular** (stellate, basket cells) · **Purkinje** · **granular** (granule, Golgi cells)
+- [fc Output] __Purkinje cell = the only output__ of the cortex, **inhibitory** (GABA) on the deep nuclei
+- [fc Mossy fibres] from cord, vestibular and pontine nuclei → granule cells
+- [fc Climbing fibres] only from the **opposite inferior olive** · 1 per Purkinje cell · motor learning, error signal
+box mn MNEMONIC:
+  > Lateral to medial: "**D**on't **E**at **G**reasy **F**ood" = **D**entate, **E**mboliform, **G**lobose, **F**astigial.
+@sec Relations and vessels
+key: Tentorium above, brainstem and 4th ventricle in front; SCA and AICA from the basilar, PICA from the vertebral.
+cue: Relations on 4 sides? | The 3 arteries and where each comes from? | Venous drainage?
+tags: []
+| Side | Relations |
+| above | tentorium, vein of Galen, straight sinus, occipital lobe |
+| front | brainstem, **4th ventricle**, end of the aqueduct, colliculi |
+| below | foramen magnum, cisterns |
+| behind | occipital bone, sigmoid and occipital sinuses, confluence |
+- [ts Arteries] **SCA** + **AICA** from the __basilar artery__ · **PICA** from the __vertebral artery__ (N9)
+- [ts Veins] superior + inferior cerebellar veins → superior petrosal, transverse and straight sinuses
+@sec Functional divisions
+key: Vestibulo = balance; spino = tone and posture; cerebro = planning.
+cue: Anatomy and role of each division? | Archi-, paleo-, neo- = which? | Which nucleus does each use?
+tags: [["ex", "◎ JAN23 Q18 · Test ×5 · class"]]
+| Division | Anatomy · input | Output · role |
+| **vestibulocerebellum** (archi-, oldest) | flocculonodular lobe · vestibular organ and nuclei | → vestibular nuclei · __balance, eye movements__, vestibular reflexes, posture |
+| **spinocerebellum** (paleo-) | vermis + intermediate zones · spinal cord (spinocerebellar tracts) | fastigial + interposed nuclei · __tone, posture__, trunk and limb coordination (adaptive) |
+| **cerebrocerebellum** (neo-, largest) | lateral hemispheres · cortex via the pontine nuclei | dentate → thalamus → motor cortex · __planning, timing__ of skilled movement, cognition |
+@sec Lesions
+key: Signs are on the same side as the lesion, and the zone tells you which sign.
+cue: Why are the signs ipsilateral? | Flocculonodular vs lateral vs midline lesion?
+tags: [["ex", "◎ Test 3 · class"]]
+- [sg Side] each half controls the __same side__ → right lesion = **right** limb dysmetria
+| Zone damaged | Sign |
+| **flocculonodular** | __loss of equilibrium, altered gait__ |
+| **lateral** hemisphere | errors in skilled, planned movements |
+| **midline** (vermis) | whole-body movements disturbed |
+| **upper part** | gait and leg ataxia |
+@memo
+- Vermis **connects the 2 cerebellar hemispheres**. ✗NOT the cerebral hemispheres (that is the corpus callosum).
+- Cerebellum: white matter **central**, grey **peripheral**. ✗NOT the reverse.
+- Phylogeny = archi-, paleo-, **neo**cerebellum. ✗NOT "novo".
+- Superior peduncle = **midbrain**; middle = pons (largest); inferior = medulla.
+- Origin = **metencephalon**. ✗NOT myelencephalon.
+@trap
+- {tp TRAP} **3 pairs** of peduncles = **6** peduncles: "six" is right, "four" is wrong. 4 pairs of nuclei = 8, not 10.
+- {cl CLINIC} Cerebellar signs are on the **same side** as the lesion, unlike cortex or internal capsule lesions (opposite side).
+@in3 The cerebellum sits in the posterior fossa behind the brainstem, with the 4th ventricle between them, and comes from the metencephalon. Two hemispheres + vermis; the primary fissure separates anterior and posterior lobes, the posterolateral fissure the flocculonodular lobe. Peduncles: superior (midbrain, output), middle (pons, largest input), inferior (medulla); deep nuclei dentate–emboliform–globose–fastigial; Purkinje cells are the only output, and a lesion gives signs on the same side.
+@cards
+# Situation and shape
+- The cerebellum lies in the {{posterior}} cranial fossa, under the tentorium.
+- The cerebellum comes from the {{metencephalon}}.
+- The {{4th ventricle}} separates the cerebellum from the pons and medulla.
+- The two cerebellar hemispheres are joined by the {{vermis}}.
+- Herniation of the cerebellar {{tonsils}} compresses the medulla.
+# Fissures and lobes
+- The primary fissure separates the anterior lobe from the {{posterior}} lobe.
+- The posterolateral fissure isolates the {{flocculonodular}} lobe.
+- The horizontal fissure separates the superior and {{inferior}} surfaces.
+# Peduncles
+- The superior cerebellar peduncle joins the cerebellum to the {{midbrain}}.
+- The largest cerebellar peduncle is the {{middle}} peduncle.
+- The middle peduncle brings fibres from the {{opposite}} pontine nuclei.
+- There are {{6}} cerebellar peduncles in all (3 pairs).
+# Inside
+- The branching white matter of the cerebellum is called the {{arbor vitae}}.
+- The most lateral deep nucleus is the {{dentate}} nucleus.
+- The emboliform and globose nuclei together are the {{interposed}} nuclei.
+- The only output cell of the cerebellar cortex is the {{Purkinje cell}}.
+- Purkinje cells {{inhibit}} the deep nuclei.
+- Climbing fibres come from the opposite {{inferior olive}}.
+# Function and vessels
+- The flocculonodular lobe (vestibulocerebellum) keeps {{balance}}.
+- The cerebrocerebellum is the {{neo}}cerebellum.
+- PICA comes from the {{vertebral}} artery.
+- A right cerebellar lesion gives signs on the {{right}} side.

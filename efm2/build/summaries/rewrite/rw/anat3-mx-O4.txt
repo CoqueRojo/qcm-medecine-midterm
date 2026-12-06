@@ -1,0 +1,143 @@
+@where The muscles start in the orbit you built in O1 and move the eyeball of O3. Their nerves (III, IV, VI) and the reflexes come in O5. The second half follows the **optic nerve** from the retina (O3) back to the occipital cortex. Two rules carry the chapter: !!LR6 SO4, all the rest III!!, and !!nasal fibres cross at the chiasm!!.
+@story
+# Seven muscles
+Seven muscles live in the orbit: **4 recti**, **2 obliques** and the **levator** of the upper lid. The 4 recti start on the [[common tendinous ring]] around the optic canal; the superior oblique and the levator start just above it. The inferior oblique alone starts on the **floor**, at the front.
+# LR6 SO4
+Three nerves share the work. The lateral rectus is supplied by !!VI!! (abducens), the superior oblique by !!IV!! (trochlear), and all the others by **III** (oculomotor).
+# Why the extra actions
+The orbit points outward, but the eye looks straight ahead. So the **superior and inferior recti** pull at an angle: besides lifting and lowering, they also pull the eye **in**. The **obliques** come from the front and inner side and pull the back of the eye: they turn it **out** and twist it.
+# Twists
+The two **superior** muscles (superior rectus, superior oblique) turn the top of the eye inward: **intorsion**. The two **inferior** muscles (inferior rectus, inferior oblique) turn it outward: **extorsion**. Watch out: the superior oblique **lowers** the eye and the inferior oblique **lifts** it.
+# From eye to brain
+The visual path runs: retina → optic nerve → **chiasm**, where the **nasal** fibres of each eye cross → optic tract → **lateral geniculate nucleus (LGN)** → optic radiation → **visual cortex** in the occipital lobe. So each side of the brain sees the opposite half of space.
+# Where the cut is
+A cut **before** the chiasm blinds one eye. A lesion **at** the chiasm, often a pituitary tumour, cuts the crossing fibres and loses both **temporal** fields. A cut **after** the chiasm loses the **opposite** half of both fields.
+@chain Visual pathway (slides 27–28)
+- **retina** (ganglion cells)
+- **optic nerve**
+- **chiasm**: nasal fibres cross
+- **optic tract** → LGN
+- **optic radiation** → visual cortex
+@picture Each eye is a **puppet on six strings**. Four strings come straight from the back (recti); two come from the front and inner side and pull at an angle (obliques), so they also twist the puppet. Three puppeteers hold the strings: **VI** holds only the outer string, **IV** only the pulley string (superior oblique), and **III** all the rest.
+@cya
+- Give the nerve of each of the 6 muscles. Which muscle starts on the orbital floor?
+- Which 3 muscles adduct? Which 3 abduct? What are the 3 actions of the superior oblique?
+- Which field defect does a pituitary tumour give? And a cut left optic tract?
+@goal give the origin, insertion, nerve and actions of the extraocular muscles, explain III, IV and VI palsies, and trace the visual pathway with the field lost at each level.
+@sec The 7 muscles: origins and nerves
+key: Four recti from the common ring, the obliques and levator nearby, the inferior oblique alone from the floor; LR6 SO4, the rest III.
+cue: Which muscle does not start at the apex? | Which branch of III supplies which muscle?
+tags: [["td", "BANK Q1"]]
+- [fc Group] **4 recti** (superior, inferior, medial, lateral) · **2 obliques** (superior, inferior) · **levator palpebrae superioris** (lid) (slides 3–5)
+- [ts Origins] recti: [[common tendinous ring]] (annulus of Zinn) · LPS and SO: **apex, above the ring** (SO from the body of the sphenoid) · IO: !!maxilla, front of the orbital floor!!, just lateral to the nasolacrimal canal (slide 10)
+| Nerve (slide 10) | Muscles |
+| **III, superior branch** | superior rectus · levator palpebrae superioris |
+| **III, inferior branch** | medial rectus · inferior rectus · inferior oblique |
+| !!IV (trochlear)!! | superior oblique |
+| !!VI (abducens)!! | lateral rectus |
+box mn MNEMONIC:
+  > **LR6 SO4**, the rest are III: **L**ateral **R**ectus = **6**, **S**uperior **O**blique = **4**.
+@sec Insertions
+key: The recti insert on the front half of the eye; the obliques on the back-outer half.
+cue: Where does the superior oblique insert, and through what? | Where does the inferior oblique insert?
+tags: []
+| Muscle (slide 10) | Insertion |
+| superior / inferior / medial / lateral rectus | **front** of the eye, on the superior / inferior / medial / lateral surface |
+| superior oblique | **posterior temporo-superior** quadrant, after turning through the **trochlea** |
+| inferior oblique | **posterior temporo-inferior** quadrant |
+| levator palpebrae superioris | superior tarsus + skin of the upper lid |
+@sec Actions, muscle by muscle
+key: The horizontal recti have one action; the vertical recti and the obliques have three.
+cue: The 3 actions of the superior oblique? | Of the inferior oblique? | Which rectus has only one action?
+tags: [["td", "BANK Q2, Q3, Q6, Q7"]]
+| Muscle (slide 17) | Primary | Secondary | Tertiary |
+| medial rectus | adduction | | |
+| lateral rectus | abduction | | |
+| superior rectus | **elevation** | intorsion | adduction (see CHECK) |
+| inferior rectus | **depression** | extorsion | adduction |
+| superior oblique | **intorsion** | __depression__ | abduction |
+| inferior oblique | **extorsion** | __elevation__ | abduction |
+box trap TRAP:
+  > The **superior** oblique **depresses**; the **inferior** oblique **elevates**. Both obliques **abduct**; both vertical recti **adduct**.
+@sec Actions, movement by movement
+key: Each movement has one main muscle and helpers; the exam asks it this way.
+cue: The 3 muscles that abduct? | The 3 that adduct? | The 2 that intort?
+tags: [["td", "BANK Q5, Q10"]]
+| Movement (slide 18) | Main | Helpers |
+| elevation | SR | IO |
+| depression | IR | SO |
+| adduction | MR | IR, SR |
+| abduction | LR | IO, SO |
+| intorsion | SO | SR |
+| extorsion | IO | IR |
+- [fc Convergence] both eyes turn in for near vision = both **medial recti** (III), with accommodation and miosis (bank Q9)
+note: {bs BEYOND THE SLIDES} Clinical testing (the H test) checks the SR and IR with the eye turned **out**, and the obliques with the eye turned **in**.
+@sec Nerve palsies
+key: III: eye down and out with ptosis and a big pupil; IV: double vision looking down; VI: eye turned in.
+cue: Why is the eye down and out in a III palsy? | When is IV diplopia worst? | Where is the VI nucleus?
+tags: [["ex", "◎ asked 2×"], ["cq", "CLASS s45–s47"], ["td", "BANK Q4, Q8, Q9"]]
+| Nerve | What you see | Why |
+| **III** (class s45) | eye **down and out** · ptosis · dilated pupil · blurred near vision | __unopposed superior oblique and lateral rectus__ (IV and VI intact) · levator and sphincter lost |
+| **IV** (bank Q4, Q8) | **vertical diplopia**, worse looking **down and in** | SO lost: the eye cannot look down when turned in |
+| **VI** (MOCK Q19, s46–47) | eye turned **in**, cannot abduct | !!lateral rectus!! lost, MR unopposed · nucleus in the **pons** |
+- [sg Exam case] cannot abduct the **left** eye → lesion of the **left abducens** nucleus or nerve (same side)
+@sec The visual pathway
+key: Nasal fibres cross at the chiasm, so each side of the brain sees the opposite half of space.
+cue: The 6 steps of the path? | Which fibres cross? | Where does the right visual field end?
+tags: []
+flow: retina > optic nerve > optic chiasm > optic tract > LGN > optic radiation > !visual cortex
+- [ts Path] retina → **optic nerve** → [[optic chiasm]] → **optic tract** → [[lateral geniculate nucleus]] → **optic radiation** → **primary visual cortex** (occipital) (slides 27–28)
+- [fc Crossing] fibres from the !!medial (nasal) half of each retina cross!! to the opposite tract · temporal fibres stay on the same side (slide 28)
+- [cs Result] the **right** visual field of both eyes ends in the **left** cortex, and the reverse (slides 27, 32)
+- [fc Beyond the cortex] **WHAT** stream → temporal lobe (recognition) · **WHERE / HOW** stream → parietal lobe (position, action) · some fibres reach the **superior colliculus** (slide 31) · the **pupillary light reflex** leaves the path before the LGN (slide 34, O5)
+@sec Lesions of the pathway
+key: Before the chiasm: one eye; at the chiasm: both temporal fields; after it: the opposite half of both fields.
+cue: Field lost at each of the 5 sites? | Why do sites 4 and 5 give the same loss?
+tags: [["ex", "◎ asked 2×"]]
+| Site (slide 33) | Field lost |
+| **1** whole left optic nerve | total loss of the **left eye** |
+| **2** part of the left optic nerve (temporal retina) | **nasal field** of the left eye |
+| **3** !!optic chiasm!! (crossing fibres) | __both temporal fields = bitemporal hemianopia__ (pituitary tumour, MOCK Q23) |
+| **4** left optic tract · **5** left optic radiation | the same loss: the **right half** of both fields (right homonymous hemianopia) |
+box mn MNEMONIC:
+  > The **pituitary** sits right under the **chiasm**, in the middle: it presses on the fibres that **cross** in the middle, which carry the **outer (temporal)** fields: "tunnel vision".
+@memo
+- **LR6 SO4**, all the rest III. ✗NOT "superior oblique on III".
+- SO: intorsion, **down**, out · IO: extorsion, **up**, out · SR and IR also **adduct**.
+- III palsy = **down and out** (unopposed SO + LR) · VI palsy = eye **in** · IV palsy = diplopia looking **down**.
+- Nasal fibres **cross** at the chiasm. Chiasm = **bitemporal** · tract or radiation = **opposite** half of both fields.
+@trap
+- {tp TRAP} The **superior** oblique **depresses**; the **inferior** oblique **elevates**. Both obliques abduct.
+- {cl CLINIC} A pituitary tumour pressing up on the chiasm takes away the **outer (temporal) half** of vision on both sides (slide 33, MOCK Q23).
+- {cw CHECK WITH PROF} Slide 17 writes "SR: elevation, abduct" but the table of slide 10 and slide 18 say **adduction**; bank Q2 keys abduction. Class s46 places the abducens nucleus "in midbrain": it is in the **pons** (MOCK Q19).
+@in3 The 4 recti arise from the common tendinous ring, the superior oblique and levator just above it, and the inferior oblique alone from the orbital floor; the lateral rectus is on VI, the superior oblique on IV and all the others on III. The superior and inferior recti elevate and depress and also adduct, while the obliques twist, the superior one depressing and the inferior one elevating, and both abduct; a III palsy leaves the eye down and out, a VI palsy turns it in. In the visual pathway the nasal fibres cross at the chiasm, so a chiasm lesion gives bitemporal hemianopia and a tract or radiation lesion loses the opposite half of both fields.
+@cards
+# Muscles and nerves
+- The 4 recti arise from the common {{tendinous ring}}.
+- The only extraocular muscle arising from the orbital floor is the {{inferior oblique}}.
+- The lateral rectus is supplied by CN {{VI}}.
+- The superior oblique is supplied by CN {{IV}}.
+- The superior rectus and levator get the {{superior}} branch of III.
+- The superior oblique tendon turns through the {{trochlea}}.
+# Actions
+- The primary action of the superior oblique is {{intorsion}}.
+- The superior oblique also {{depresses}} and abducts the eye.
+- The inferior oblique elevates, extorts and {{abducts}} the eye.
+- The medial rectus has only one action: {{adduction}}.
+- The 3 muscles that adduct: medial rectus, superior rectus and {{inferior rectus}}.
+- The 3 muscles that abduct: lateral rectus, superior oblique and {{inferior oblique}}.
+- Convergence uses both {{medial recti}}.
+# Palsies
+- In a III palsy the eye is {{down and out}}.
+- In a III palsy the eye is pulled by the unopposed superior oblique and {{lateral rectus}}.
+- A VI palsy leaves the eye turned {{in}}.
+- The abducens nucleus lies in the {{pons}}.
+- A IV palsy gives vertical diplopia, worse looking {{down}}.
+# Visual pathway
+- At the optic chiasm the {{nasal}} fibres cross.
+- After the chiasm, the optic tract ends in the {{lateral geniculate}} nucleus.
+- The primary visual cortex is in the {{occipital}} lobe.
+- A lesion of the optic chiasm gives {{bitemporal}} hemianopia.
+- The classic cause of a chiasm lesion is a {{pituitary}} tumour.
+- A left optic tract lesion loses the {{right}} half of both visual fields.
+- The pupillary light reflex leaves the pathway before the {{LGN}}.

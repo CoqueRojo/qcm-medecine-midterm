@@ -1,0 +1,159 @@
+@where The diencephalon is the **core of the brain**: it wraps around the **3rd ventricle** (N7), lies under the corpus callosum (N2b) and sits on top of the brainstem (N4). Every sensory pathway except smell stops here before the cortex (N11, N12).
+@story
+# One block, four parts, one cavity
+The [[diencephalon]] is the middle of the brain. It surrounds a thin slit of fluid, the **3rd ventricle**. It is above the brainstem and below the corpus callosum. It has **4 parts**, named by their position around the thalamus: the **thalamus** itself, the **hypothalamus** (below), the **epithalamus** (above and behind) and the **subthalamus** (below and lateral).
+# The thalamus is the gateway to the cortex
+The [[thalamus]] is a pair of egg-shaped grey masses. Each one forms the **lateral wall of the 3rd ventricle**, and the two are often joined across the cavity by the [[interthalamic adhesion]]. Inside, a Y-shaped sheet of white matter, the [[internal medullary lamina]], cuts each thalamus into **anterior, medial and lateral** parts. The back end is the **pulvinar**.
+# A filter for every sense except smell
+The thalamus filters all sensory input before it reaches the cortex, so it also controls alertness and sleep. Two small bumps under the pulvinar are special relays: the **lateral geniculate body** for **vision** (retina → occipital cortex) and the **medial geniculate body** for **hearing** (inferior colliculus → temporal cortex). **Smell is the only sense that skips the thalamus.**
+# The hypothalamus keeps the body stable
+The [[hypothalamus]] forms the **floor of the 3rd ventricle**. It narrows into a stalk, the **infundibulum**, which carries the **pituitary**. Its job is [[homeostasis]]: hunger, thirst, temperature, blood pressure, heart rate, stress and sexual activity. It is where the nervous system talks to the hormones.
+# The epithalamus is the clock
+At the back of the roof of the 3rd ventricle sit the **habenula** and the [[pineal gland]]. The pineal makes **melatonin in the dark**, which sets the day–night rhythm. When the epithalamus works badly, mood and sleep suffer (depression, sleep disorders).
+# The subthalamus is a brake on movement
+Under the thalamus lies the [[subthalamic nucleus]]. It excites the internal pallidum, which brakes the thalamus, so **movement is held back**. If the nucleus is destroyed, the brake is lost and the limb flings wildly: **hemiballismus**. Doctors stimulate this nucleus in Parkinson's disease (**DBS**).
+@chain The path of a sensation through the diencephalon
+- Receptor (eye, ear, skin)
+- Pathway climbs the brainstem
+- **Thalamus** relay (LGB for vision, MGB for hearing)
+- Filtered: kept or dropped
+- Cortex: the sensation becomes conscious
+@picture A **hotel** built around a lobby, the 3rd ventricle. The thalamus is the **reception desk**: every guest (a sense) checks in before going upstairs to the cortex, except the smell guest who uses the back stairs. The hypothalamus is the **engine room** with the thermostat and a phone line to the pituitary. The epithalamus is the **clock** on the back wall. The subthalamus is the **brake** in the basement.
+@cya
+- Name the 4 parts of the diencephalon and the cavity they surround.
+- Which geniculate body relays vision, which relays hearing?
+- What does the pineal gland secrete, and when?
+@prof
+- Diencephalon = **4 parts**, around the 3rd ventricle.
+- Thalamus = relay of all senses **except smell**; "gateway to the cortex".
+- Hypothalamus = **homeostasis**; floor of the 3rd ventricle; infundibulum → pituitary.
+- Pineal (epithalamus) → **melatonin** in darkness.
+@goal name the 4 parts and place them around the 3rd ventricle, describe the thalamus (parts, geniculate bodies, relations, roles, arteries), give the 3 regions and the jobs of the hypothalamus, list the epithalamus with the pineal gland, and explain why a subthalamic lesion gives hemiballismus.
+@sec The diencephalon at a glance
+key: Four parts around one cavity: learn them as a ring around the 3rd ventricle.
+cue: Where is the diencephalon? | Its 4 parts? | What is NOT part of it?
+tags: [["ex", "◎ Test 1 ×2 · MT25 Q9 · class s35"]]
+
+- [fc Place] centre of the brain, around the **3rd ventricle**
+  - !!above the brainstem!!, !!below the corpus callosum!! and the cortex
+- [fc 4 parts] __thalamus · hypothalamus · epithalamus · subthalamus__
+- [fc Not in it] the **pons** (brainstem), the caudate and the putamen (basal ganglia)
+- [fc Roles] **sensory relay** (thalamus) and **autonomic + hormonal control** (hypothalamus)
+- [fc Embryo] prosencephalon → diencephalon (==week 5==); its cavity becomes the 3rd ventricle (N1)
+@sec Thalamus: shape and parts
+key: A Y of white matter splits each egg-shaped thalamus into 3 parts.
+cue: What joins the 2 thalami? | What splits each thalamus, and into what? | Its most posterior part?
+tags: [["ex", "◎ Test 1 ×2 · Test 2 · JAN23 Q39"]]
+
+- [fc Shape] paired, **grey**, **ovoid**, narrow in front; between the hemisphere and the midbrain
+- [fc Link] the two thalami are joined by the __[[interthalamic adhesion]]__ (massa intermedia)
+- [fc Inside] Y-shaped __[[internal medullary lamina]]__ → **3 parts**:
+  - anterior · medial · lateral
+- [fc Back] the **pulvinar** = posterior nuclei
+- [fc Below the back] the **geniculate bodies** (lateral and medial)
+@sec Geniculate bodies: vision and hearing
+key: Lateral = Light (vision), Medial = Music (hearing).
+cue: Pathway through the LGB? | Pathway through the MGB?
+tags: [["cq", "class s36"]]
+| Body | Sense | Pathway |
+| **lateral (LGB)** | **vision** | retina → optic tract → **LGB** → optic radiations → **occipital** cortex |
+| **medial (MGB)** | **hearing** | **inferior colliculus** → **MGB** → **temporal** cortex |
+box mn MNEMONIC:
+  > **L**ateral = **L**ight · **M**edial = **M**usic.
+note: The pulvinar is not the hearing relay on the slides (see Check with prof).
+@sec Thalamus: relations
+key: Its medial face IS the lateral wall of the 3rd ventricle: the most asked relation.
+cue: What does the medial face form? | Anterior pole? | What lies above, behind, below?
+tags: [["ex", "◎ MT25 Q5 · JAN23 Q38 · Test 2 ×2"]]
+| Face | Relation |
+| **medial** | __lateral wall of the 3rd ventricle__ |
+| **anterior** | the anterior pole forms the **posterior wall of the foramen of Monro**; 5 veins join here → internal cerebral vein |
+| **superior** | choroid plexus of V3 · body of the fornix · internal cerebral vein · caudate · **posterior limb of the internal capsule** |
+| **posterior** | **pulvinar**, lateral to the pineal, habenula, posterior commissure, colliculi, splenium |
+| **inferior** | **hypothalamus** · aqueduct of Sylvius · tegmentum of the midbrain |
+@sec Thalamus: roles and arteries
+key: It decides what reaches the cortex, so it also sets alertness.
+cue: 3 roles of the thalamus? | Which sense is not filtered? | Which artery feeds it?
+tags: [["ex", "◎ Test 1 · class s35"]]
+- [fc Filter] __filters all sensory input__ before the cortex ("gateway to the cortex")
+  - !!except smell!!: olfactory input is not filtered
+- [fc Alertness] regulates **consciousness** and **sleep**
+- [fc Movement] modulates motor responses with the **basal ganglia**
+- [ts Arteries] branches of the **posterior cerebral artery**
+  - ==4 territories==: anterior, inferolateral, paramedian, posterior (N9)
+@sec Hypothalamus
+key: The floor of the 3rd ventricle and the bridge between nerves and hormones.
+cue: Where is it? | Its 3 regions? | Its jobs? | Signs of damage?
+tags: [["ex", "◎ JAN23 Q27, Q28 · Test 2 ×3 · class"]]
+- [fc Place] below the thalamus, __floor of the 3rd ventricle__
+  - small cone ending in the **infundibulum** → **pituitary**
+- [fc 3 regions] front to back: **supraoptic** · **tuberal** · **mammillary**
+- [fc Jobs] __homeostasis__:
+  - hunger, thirst, temperature
+  - blood pressure, heart rate (autonomic)
+  - stress response, sexual activity
+  - link nervous system ↔ endocrine system (pituitary)
+- [sg Damage] aggression, acute stress, hypo- or hyperthermia, fatigue, weight gain or loss, high or low sex drive
+@sec Epithalamus and pineal gland
+key: The most asked part of the chapter (7 questions): know its parts and melatonin.
+cue: The parts of the epithalamus? | Where exactly is the pineal? | Its cells, its hormone, when?
+tags: [["ex", "◎ JAN23 Q33–35 · MT25 Q9 · Test 3 ×5"]]
+- [fc Place] the **posterior roof of the 3rd ventricle**
+- [fc Parts] **habenular nuclei** (medial, lateral) · **stria medullaris** · **posterior commissure** · **pineal body** · paraventricular nuclei
+- [fc Role] __connects the limbic system__ with the rest of the brain (neuro-glandular)
+- [fc Pineal: where] small pear-shaped outgrowth of the **posterior wall of V3**
+  - below the **splenium**, between the 2 **superior colliculi**
+- [fc Pineal: what] **pinealocytes** → __melatonin in darkness__ → circadian rhythm
+- [fc Habenula] small paired nuclei above the back of the thalamus; the habenular commissure links the amygdala and hippocampus
+- [sg Disease] dysfunction → **major depression, schizophrenia, sleep disorders** · low melatonin → mood disorders · pineal tumour
+@sec Subthalamus
+key: The subthalamic nucleus brakes movement; lose it and the limb flings (hemiballismus).
+cue: Its 4 neighbours? | What does it contain? | Effect of an STN lesion?
+tags: [["ex", "◎ JAN23 Q37 · class s35"]]
+- [fc Place] below the thalamus, above the midbrain
+  - medial: **hypothalamus** · lateral: **internal capsule** · posterior: **red nucleus + substantia nigra**
+- [fc Content] __[[subthalamic nucleus]]__ (lens-shaped, medial to the internal capsule) · **zona incerta** · **fields of Forel** · subthalamic fasciculus
+flow: STN (glutamate) > ↑ internal pallidum (GABA) > ↓ thalamus > !movement held back
+- [sg Lesion] brake lost → __hemiballismus__ (violent flinging of a limb)
+- [tr Therapy] the STN is the main target of **deep brain stimulation (DBS)**
+- [fc System] part of the **extrapyramidal** (motor control) system
+@memo
+- Pineal gland = **epithalamus**. ✗NOT hypothalamus, ✗NOT pituitary.
+- Lateral wall of the 3rd ventricle = **thalamus**. ✗NOT caudate or putamen (they border the lateral ventricle).
+- The pineal hangs from the posterior wall of the **3rd** ventricle. ✗NOT the 4th.
+- The pons is brainstem. ✗NOT diencephalon.
+- Smell is the only sense that does ✗NOT relay in the thalamus.
+@trap
+- {cw CHECK WITH PROF} JAN23 Q39: the red key also ticks "pulvinar = auditory relay". The slides give hearing to the **medial geniculate body** only; textbooks make the pulvinar visual association. Safe answer: **A B**.
+- {cw CHECK WITH PROF} Here (slide 28) the STN is **medial** to the internal capsule; lecture 2 (slide 46) says the opposite. This lecture is right.
+- {bs BEYOND THE SLIDES} Hemiballismus comes from a lesion of the **opposite** (contralateral) subthalamic nucleus, often a small stroke.
+@in3 The diencephalon is 4 parts around the 3rd ventricle: thalamus, hypothalamus, epithalamus, subthalamus. The thalamus forms the lateral wall of V3 and relays every sense except smell (LGB = vision, MGB = hearing); the hypothalamus is the floor of V3 and runs homeostasis through the pituitary. The epithalamus holds the pineal (melatonin in the dark) and the subthalamic nucleus brakes movement (lesion → hemiballismus).
+@cards
+# The 4 parts
+- The diencephalon surrounds the {{3rd ventricle}}.
+- The 4 parts of the diencephalon: thalamus, hypothalamus, epithalamus and {{subthalamus}}.
+- The {{pons}} belongs to the brainstem, not to the diencephalon.
+# Thalamus
+- The two thalami are joined by the {{interthalamic adhesion}}.
+- The Y-shaped {{internal medullary lamina}} splits each thalamus into anterior, medial and lateral parts.
+- The most posterior part of the thalamus is the {{pulvinar}}.
+- The medial face of the thalamus forms the {{lateral wall of the 3rd ventricle}}.
+- The anterior pole of the thalamus forms the posterior wall of the {{foramen of Monro}}.
+- The only sense not relayed in the thalamus is {{smell}}.
+- The thalamus is fed by branches of the {{posterior cerebral artery}}.
+- The lateral geniculate body relays {{vision}}.
+- The medial geniculate body relays {{hearing}}, from the inferior colliculus to the temporal cortex.
+# Hypothalamus
+- The hypothalamus forms the {{floor}} of the 3rd ventricle.
+- The 3 regions of the hypothalamus: supraoptic, tuberal and {{mammillary}}.
+- The hypothalamus is linked to the pituitary by the {{infundibulum}}.
+- The main job of the hypothalamus is {{homeostasis}}.
+# Epithalamus
+- The pineal gland belongs to the {{epithalamus}}.
+- The pineal lies between the two {{superior colliculi}}, below the splenium.
+- Pinealocytes secrete {{melatonin}} in darkness.
+- Epithalamus dysfunction is linked to depression, schizophrenia and {{sleep disorders}}.
+# Subthalamus
+- A lesion of the subthalamic nucleus gives {{hemiballismus}}.
+- The subthalamic nucleus uses the transmitter {{glutamate}} to excite the internal pallidum.
+- The subthalamic nucleus is the main target of {{deep brain stimulation}}.

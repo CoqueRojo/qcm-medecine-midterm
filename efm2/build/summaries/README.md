@@ -54,3 +54,6 @@ Same page zoom fix as the endocrine guide (`page_scale`, chapter code C1–C14) 
 - small charts in one row, chart titles a little above their chart and icons with side labels are joined into one picture (wider gaps in `visuals`); a grid of small words with no drawing is cropped as a picture; right-column pictures less than 16 pt apart form one zone in `layout`;
 - cue tags such as `JUN23 MOCK`, `MT-K SLIDES`, `EXAM-TESTED · asked N×`; panel titles keep their abbreviations in capitals (`sent`).
 Re-running `vfmain.py` today changes three VF chapters (A4, C3, C5 figure labels) because of older `pdfkit` changes: check them before committing a VF rebuild.
+
+## Rewritten summaries
+Since 6 Dec 2026 the chapters are rewritten by hand from a markup in `rewrite/` (see `rewrite/README.md`). A chapter with `rewrite/rw/<key>.txt` must be rebuilt with `rewrite/rwbuild.py`, not with `emit2.py`, or the rewrite is lost.

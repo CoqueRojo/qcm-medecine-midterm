@@ -1,0 +1,143 @@
+@where The eyeball sits in the front of the orbit (O1), behind the lids and the tear film (O2). This chapter builds it **layer by layer** and follows the **water inside it**: the !!aqueous humour!!, made and drained all the time, sets the eye pressure. Its muscles come in O4, its nerves and reflexes in O5, its vessels and diseases (glaucoma, cataract) in O6.
+@story
+# Three coats
+The eyeball has three coats, like an onion. Outside is a tough **fibrous** coat: the white **sclera** behind and the clear **cornea** in front. In the middle is the **vascular** coat, the [[uvea]]: choroid, ciliary body and iris. Inside is the **neural** coat: the **retina**.
+# The clear window
+The **cornea** has no blood vessels at all: tears feed it from outside and aqueous humour from inside. It is very sensitive (**V1**), and because it is the most curved surface it does most of the bending of light.
+# Focus and diaphragm
+The **ciliary body** is a muscular ring that holds the lens by fine fibres (zonules) and changes its shape. The **iris** is a coloured diaphragm with a hole, the pupil: its **sphincter** (parasympathetic) narrows the pupil, its **dilator** (sympathetic) widens it.
+# Water in, water out
+The ciliary processes make **aqueous humour**. It flows from the posterior chamber, through the pupil, into the anterior chamber, then leaves at the angle between the iris and the cornea. The balance between what is made and what drains sets the !!intraocular pressure (IOP)!!.
+# Near vision
+At rest the eye is focused far away. To look at something near, **III** contracts the ciliary muscle: the ring gets smaller, the zonules relax, and the elastic lens **thickens** to bend light more. This is **accommodation**.
+# Seeing cells
+The retina has two kinds of light cells. **Rods** work in dim light and give no colour; **cones** need bright light and give colour and sharp detail. The **fovea**, the spot of sharpest vision, has cones only.
+@chain Light becomes a nerve signal (slide 33)
+- **cornea → aqueous → lens → vitreous**
+- **photoreceptors** (graded potential)
+- **bipolar** cells (graded)
+- **ganglion** cells (action potential)
+- their axons = **optic nerve** at the disc
+@picture The eye is a **camera full of water**. The cornea is the fixed lens, the iris the diaphragm, and the crystalline lens the zoom, worked by the ciliary muscle. A tap (ciliary processes) keeps filling the front with water and a drain at the corner (trabecular meshwork) empties it; if the drain clogs, the pressure rises (glaucoma). The retina is the film.
+@cya
+- Name the 3 coats of the eyeball and their parts.
+- Give the path of the aqueous humour and its 2 exits. Which one depends on pressure?
+- What happens to the ciliary muscle, the zonules and the lens in near vision?
+@goal describe the coats of the eyeball, the aqueous humour and IOP, the lens and accommodation, the vitreous, and the retina with its photoreceptors.
+@sec Coverings and the 3 coats
+key: A fascial socket (Tenon capsule) outside, then fibrous, vascular and neural coats.
+cue: Where does Tenon capsule run and what does it do? | What is the episclera? | The 3 coats and their parts?
+tags: []
+- [fc Tenon capsule] fascial sheath of the eyeball, from the **optic nerve to the corneal limbus** · separates it from the orbital fat · a **socket** in which the eye moves (slide 3)
+- [fc Episclera] outermost layer of the sclera, loose fibro-elastic tissue, attached to Tenon capsule · superficial and deep **episcleral vessels** (slide 4)
+| Coat | Parts (slides 5, 6, 11, 32) |
+| **fibrous** | **sclera** + **cornea** |
+| **vascular** = [[uvea]] | **choroid** + **ciliary body** + **iris** |
+| **neural** | **retina** |
+@sec Fibrous coat: cornea, sclera, limbus
+key: The cornea is a clear, avascular, very sensitive window; the sclera is the white wall where the muscles insert.
+cue: Which is completely avascular, and how is it fed? | Which bends light first? | What happens at the limbus?
+tags: [["td", "BANK Q1, Q10"]]
+| | Cornea | Sclera |
+| share | front, about ==15 %== | back, ==> 80 %==, the white of the eye |
+| vessels | !!completely avascular!! · fed by **tears** outside and **aqueous** inside | relatively avascular |
+| nerves | !!highly sensitive (V1)!! | less sensitive |
+| role | **initial refraction** (higher convexity) | insertion of the **extraocular muscles** |
+- [fc Limbus] border between cornea and sclera · aqueous outflow · incision site for **cataract and glaucoma** surgery (slide 9)
+- [cs Clinic] **scleral icterus** (yellow sclera in liver disease) · **scleritis**: severe pain, worse with eye movement, ==50 %== with a systemic disease such as RA (slide 10)
+@sec Uvea: choroid, ciliary body, iris
+key: The choroid feeds the retina; the ciliary body makes aqueous and focuses the lens; the iris sets the size of the pupil.
+cue: What does the choroid supply? | The 2 jobs of the ciliary body? | Which iris muscle makes miosis, and which system drives it?
+tags: [["cq", "CLASS s53"], ["td", "BANK Q4"]]
+- [tr Choroid] posterior uvea, **reddish brown**, between the sclera and the retina · large outer vessels + inner capillary bed · brings __O2 and nutrients to the retina__ · continuous in front with the ciliary body (slide 12)
+- [fc Ciliary body] muscular ring joining the choroid to the edge of the iris · **ciliary muscle** (meridional + circular fibres) changes the **shape and thickness of the lens** · !!ciliary processes secrete the aqueous humour!! · zonules to the lens (slides 12, 14, 18)
+- [fc Iris] pigmented diaphragm with a central hole (**pupil**), lying on the front of the lens · its **smooth muscles** regulate the pupil (slides 15–16)
+| Light | Dark |
+| **sphincter pupillae** · !!parasympathetic!! · pupil narrows = [[miosis]] | **dilator pupillae** · !!sympathetic!! · pupil widens = [[mydriasis]] |
+@sec Aqueous humour: what it is and how it is made
+key: A clear ultrafiltrate of plasma with almost no protein, actively secreted by the ciliary epithelium.
+cue: Its 3 functions? | The 3 steps of its formation? | How does it differ from plasma?
+tags: [["ex", "◎ asked 2×"], ["td", "BANK Q2"]]
+- [fc What] clear **plasma-derived ultrafiltrate** · normally **no proteins**, cells or macromolecules (slide 17)
+- [cs Functions] O2 and nutrients to the **back of the cornea and the lens**, removes waste · clear medium of low refraction · keeps the **IOP**, which holds the shape of the eye (slide 17)
+- [fc Formation] **diffusion** + **ultrafiltration** into the ciliary stroma, then **active secretion** across the ciliary epithelium (pigmented + non-pigmented cells) · ascorbate, amino acids and glucose are pumped in (slide 18)
+| Compared with plasma (slide 19) | Aqueous |
+| **proteins** | !!much lower!! |
+| **ascorbate** | much higher |
+| lactate · chloride | higher |
+| glucose · amino acids · bicarbonate | lower |
+| sodium | the same |
+@sec Aqueous flow, drainage and IOP
+key: Posterior chamber → pupil → anterior chamber → two exits at the angle; blocked drainage raises the pressure.
+cue: The path of the aqueous? | Which exit is the main one, and which depends on pressure? | How is IOP measured?
+tags: [["td", "BANK Q3, Q9"]]
+flow: ciliary processes > posterior chamber > pupil > anterior chamber > !angle: 2 exits
+| Exit (slides 20–23) | Path | Character |
+| **trabecular meshwork** | TM → [[Schlemm canal]] → collector channels → episcleral veins | __50–75 %__ · **pressure-sensitive** (outflow rises with IOP) |
+| **uveoscleral** | angle → iris root → spaces of the ciliary muscle | **IOP-independent**, constant · prostaglandins increase it in inflammation |
+- [fc IOP] = balance between **production and drainage** · measured by **tonometry** (force needed to flatten the cornea) · blocked drainage → **glaucoma** (slides 21, 24; O6)
+@sec Refractive media, lens and vitreous
+key: Light crosses cornea, aqueous, lens and vitreous; the lens thickens for near vision.
+cue: The 4 media? | Where is most refraction? | What happens in accommodation? | What is a cataract?
+tags: [["td", "BANK Q5, Q10"]]
+- [ts Media] **cornea** (most refraction) · aqueous · **lens** (its front surface comes next) · vitreous (slides 25–26)
+- [fc Lens] transparent, **biconvex**, in a capsule hung by the **zonules** (suspensory ligament) · thick **capsule** (collagen IV) · epithelium on the **front only** · fibres full of **crystallins** (slides 26, 28)
+flow: near object > !!III (parasympathetic)!! > ciliary muscle contracts > zonules relax > !lens thickens
+- [cs Accommodation] at rest the eye focuses **far** · lost with age (slide 27)
+- [cs Cataract] cloudy lens (protein breakdown): blurred vision, glare (slide 29)
+- [fc Vitreous] jelly filling the **vitreous chamber** (about ==80 %== of the eyeball) · transmits light, holds the retina and lens in place (slide 31)
+box trap TRAP:
+  > In accommodation the ciliary muscle **contracts** and the zonules **relax**: the lens gets **thicker**, not thinner.
+@sec Retina and photoreceptors
+key: Photoreceptors → bipolar cells → ganglion cells, whose axons make the optic nerve; rods for dim light, cones for colour.
+cue: Where does the light-sensitive retina end? | What is the blind spot? | The fovea? | Rods vs cones: number, pigment, vision?
+tags: [["ex", "◎ asked 1×"], ["cq", "CLASS s35"], ["td", "BANK Q6–Q8"]]
+- [ts Parts] the back, **photosensitive** part ends at the [[ora serrata]] · pigmented layer absorbs stray light · **optic disc** = blind spot (no photoreceptors) · **macula** (cones, no vessels) with the **fovea** (cones only, sharpest vision) (slides 32, 35)
+- [fc Cells] __photoreceptors__ turn light into nerve signals → bipolar cells → __ganglion cells__, whose axons form the optic nerve (slides 33, 35)
+| | Rods | Cones |
+| number | ==120 million== | ==6 million== |
+| pigment | [[rhodopsin]] (visual purple), bleached by light | [[iodopsin]], 3 types: red, green, blue |
+| vision | **dim light** (scotopic), no colour, low acuity | **bright light** (photopic), colour, high acuity |
+@memo
+- Coats: **fibrous** (sclera, cornea) · **uvea** (choroid, ciliary body, iris) · **retina**.
+- Cornea: **avascular**, very sensitive (**V1**), most refraction.
+- Aqueous: ciliary processes → posterior chamber → pupil → anterior chamber → **TM / Schlemm** (50–75 %, pressure-sensitive) or uveoscleral. **Less protein** than plasma. ✗NOT "more protein".
+- Accommodation: **III** → ciliary muscle contracts → zonules relax → lens **thickens**.
+- Rods **120 M** (dim, rhodopsin) · cones **6 M** (colour, iodopsin) · fovea = cones only.
+@trap
+- {tp TRAP} The trabecular route is pressure-**sensitive**; the uveoscleral route is not.
+- {cl CLINIC} If the drainage angle clogs, the IOP rises and damages the optic nerve: glaucoma (O6).
+- {cw CHECK WITH PROF} Bank Q8 gives key B (120 M cones); slide 38 says **6 M cones** and iodopsin in 3 types, so D is the true answer.
+@in3 The eyeball has a fibrous coat (white sclera and the clear, avascular, V1-sensitive cornea), a vascular uvea (choroid feeding the retina, ciliary body, iris with its parasympathetic sphincter and sympathetic dilator) and the retina. The ciliary processes make protein-poor aqueous humour, which flows through the pupil into the anterior chamber and drains mainly through the trabecular meshwork and Schlemm canal (pressure-sensitive) or the uveoscleral route; the balance sets the IOP. For near vision III contracts the ciliary muscle so the zonules relax and the lens thickens, and the retina's rods (dim light) and cones (colour, fovea) pass the signal through bipolar to ganglion cells, whose axons form the optic nerve.
+@cards
+# Coats
+- The fascial socket of the eyeball is {{Tenon}} capsule.
+- The vascular coat of the eye (choroid, ciliary body, iris) is the {{uvea}}.
+- The cornea is completely {{avascular}}.
+- The cornea is supplied by sensory fibres of {{V1}}.
+- Most of the refraction of light happens at the {{cornea}}.
+- The extraocular muscles insert on the {{sclera}}.
+- The border between the cornea and the sclera is the {{limbus}}.
+- The {{choroid}} brings O2 and nutrients to the retina.
+- The sphincter pupillae is supplied by {{parasympathetic}} fibres.
+- The dilator pupillae is supplied by {{sympathetic}} fibres.
+# Aqueous humour
+- Aqueous humour is secreted by the ciliary {{processes}}.
+- Compared with plasma, aqueous humour has much less {{protein}}.
+- Aqueous humour is richer than plasma in {{ascorbate}}.
+- Aqueous flows from the posterior chamber through the {{pupil}} into the anterior chamber.
+- The main drainage route goes through the trabecular meshwork into the canal of {{Schlemm}}.
+- The trabecular route carries {{50–75}} % of the outflow.
+- The {{uveoscleral}} route is independent of the IOP.
+- IOP is measured by {{tonometry}}.
+# Lens and accommodation
+- In near vision the ciliary muscle {{contracts}}.
+- In near vision the zonules {{relax}} and the lens thickens.
+- Accommodation is driven by CN {{III}} (parasympathetic).
+- A cloudy lens is a {{cataract}}.
+- The vitreous fills about {{80}} % of the eyeball.
+# Retina
+- The light-sensitive retina ends in front at the {{ora serrata}}.
+- The fovea contains {{cones}} only.
+- The pigment of rods is {{rhodopsin}}.
+- The axons of the retinal {{ganglion}} cells form the optic nerve.

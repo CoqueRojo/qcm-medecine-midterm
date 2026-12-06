@@ -1,0 +1,140 @@
+@where O4 named the nerve of each muscle. Here we follow the nerves themselves, from their nuclei in the brainstem to the eye, and the **3 reflexes** examiners test at the bedside: **light**, **accommodation** and **corneal**. For each reflex, learn the !!way in (afferent) and the way out (efferent)!!.
+@story
+# Six nerves, one eye
+Six cranial nerves serve the eye. **II** sees. **III, IV and VI** move it. **V1** feels the cornea and the skin around it. **VII** closes the lids and makes the tears flow.
+# III, the busy nerve
+The oculomotor nerve (**III**) starts in the **midbrain**, runs in the wall of the cavernous sinus and enters the orbit through the superior orbital fissure. Its **superior** division lifts (superior rectus, levator); its **inferior** division does the rest and sends parasympathetic fibres to the **ciliary ganglion** for the pupil and the lens.
+# IV and VI, single jobs
+**IV** (midbrain) crosses to the other side before leaving the brainstem, so a lesion of the left nucleus weakens the **right** superior oblique. **VI** (pons) drives the lateral rectus, and through the [[MLF]] it also drives the **opposite medial rectus**, so both eyes turn together.
+# The light reflex
+Shine a light in one eye: the signal goes in by **II** to the **pretectal** nuclei, which talk to the Edinger-Westphal (EW) nuclei on **both** sides. They answer through **III** and the ciliary ganglion to the pupil sphincter. Both pupils constrict: the lit one (**direct**) and the other one (**consensual**).
+# The near response
+When you look at something close, three things happen together: the **lens thickens**, the **pupils constrict** and the **eyes converge**. This loop goes up to the **visual cortex**; the light reflex does not.
+# The corneal reflex
+Touch the cornea with a wisp of cotton: **V1** carries the touch in, and **VII** makes **both** eyes blink.
+@chain Light reflex, step by step (slide 34)
+- retina → **II**
+- **pretectal** nuclei
+- **both** EW nuclei
+- **III** → ciliary ganglion
+- **sphincter** pupillae
+@picture Think of a **doorbell** (afferent) and a **door** (efferent). Light reflex: the bell is II and the door is III, and one bell opens both doors (consensual). Corneal reflex: the bell is V1 and the door is VII; both eyes blink. If light in the right eye closes only the left pupil, the bell works but the right door (III) is broken.
+@cya
+- Give the afferent, the centre and the efferent of the light reflex. Why do both pupils constrict?
+- Give the afferent and efferent of the corneal reflex.
+- Name the 3 parts of the near response, and the one way its pathway differs from the light reflex.
+@goal give the course of II, III, IV and VI, the ciliary ganglion and the MLF, and the pathways of the light, near and corneal reflexes.
+@sec Cranial nerves of the eye
+key: II sees; III, IV, VI move; V1 feels; VII blinks and makes tears; III and VII carry the parasympathetic fibres.
+cue: Which nerves move the eye? | Which carry parasympathetic fibres to the eye? | Which nerve feels the cornea?
+tags: []
+| Group (slide 4) | Nerves | For the eye |
+| sensory | I, II, VIII | **II** = vision |
+| motor | III, IV, VI, XI, XII | **III, IV, VI** = eye muscles + levator |
+| mixed | V, VII, IX, X | **V1** = cornea, skin · **VII** = orbicularis oculi, tears |
+| parasympathetic | III, VII, IX, X | **III** = pupil + lens · **VII** = lacrimal gland |
+@sec Optic nerve (II)
+key: The axons of the retinal ganglion cells, wrapped in the same 3 layers as the brain, with CSF around them.
+cue: Which cells form it? | Which canal does it use? | Why does raised brain pressure reach the disc?
+tags: []
+- [fc Origin] axons of the retinal **ganglion cells** leave at the optic disc · through the **optic canal** (O1) to the chiasm (slides 3, 5)
+- [ts Sheath] **dura**, **arachnoid**, **pia** · !!subarachnoid space with CSF!! continuous with the brain (slide 6)
+- [cs Clinic] raised intracranial pressure is passed along the sheath to the disc → **papilloedema** (O6)
+@sec Oculomotor nerve (III)
+key: From the midbrain through the cavernous sinus and the SOF, in 2 divisions; the inferior one carries the pupil fibres.
+cue: Where is its nucleus? | What does each division supply? | Which division feeds the ciliary ganglion?
+tags: [["ex", "◎ asked 1×"]]
+flow: midbrain (incl. Edinger-Westphal) > lateral wall of the cavernous sinus > superior orbital fissure > !2 divisions
+| Division (slides 8–10, 15, 30) | Supplies |
+| **superior** | **superior rectus** + __levator palpebrae superioris__ (striated, lifts the lid) |
+| **inferior** | **medial rectus**, **inferior rectus**, **inferior oblique** + **parasympathetic root** to the ciliary ganglion → sphincter pupillae and ciliary muscle |
+@sec Trochlear (IV), abducens (VI) and the MLF
+key: IV crosses before leaving; VI also drives the opposite medial rectus through the MLF so the eyes move together.
+cue: A left IV nucleus lesion weakens which muscle? | Where is the VI nucleus? | What does the MLF join?
+tags: []
+| Structure | Facts |
+| **IV** (slides 11–12) | nucleus in the **midbrain** · fibres **cross** before leaving · __infarct of the left nucleus → right superior oblique__ weak |
+| **VI** (slide 13) | nucleus in the **pons** · motor neurons → **same-side lateral rectus** · interneurons cross → **opposite oculomotor nucleus** (medial rectus) |
+| [[MLF]] (slide 14) | links **III, IV, VI, VIII** and the cerebellum · **conjugate** eye movements and head-eye coordination |
+@sec Ciliary ganglion
+key: Only the parasympathetic fibres synapse here; the sympathetic and sensory fibres pass straight through.
+cue: Where do the preganglionic fibres come from? | Which nerves leave the ganglion? | What do they supply?
+tags: []
+| Root (slide 32) | From | In the ganglion → to |
+| **parasympathetic** (motor) | EW nucleus via the **III inferior division** | !!synapse!! → **short ciliary nerves** → sphincter pupillae + ciliary muscle |
+| sympathetic | internal carotid plexus | pass through → dilator pupillae, vessels |
+| sensory | **nasociliary** (V1) | pass through → cornea, iris, ciliary body |
+@sec Pupillary light reflex
+key: II in, pretectal nuclei, both EW nuclei, III out: so both pupils constrict.
+cue: The afferent path? | Why do both pupils constrict? | Light in the right eye, only the left pupil constricts: which nerve is lost?
+tags: [["ex", "◎ asked 2×"], ["cq", "CLASS s36, s44"]]
+| Limb (slide 34) | Path |
+| **afferent** | retina → **ganglion cells** → **optic nerve** → chiasm (nasal fibres cross) → both optic tracts → **pretectal nuclei** (dorsal midbrain) |
+| **centre** | each pretectal nucleus → **same-side** EW nucleus + !!opposite EW nucleus via the posterior commissure!! |
+| **efferent** | **EW** → preganglionic fibres in **III** → **ciliary ganglion** → **short ciliary nerves** → **sphincter pupillae**: constriction |
+- [sg Reading it] same-side pupil = **direct** reflex · other pupil = **consensual** reflex
+- [sg Exam case] light in the right eye, **only the left** pupil constricts → right II works (the left pupil heard it), !!right III is lost!! (class s36)
+box trap TRAP:
+  > If only the **lit** eye fails to constrict while the other one reacts, the fault is in its **III** (the door), not its II (the bell).
+@sec Accommodation and the near response
+key: Lens thickens, pupils constrict, eyes converge; the loop goes through the visual cortex.
+cue: The 3 parts of the near response? | The steps of accommodation? | The main difference from the light reflex?
+tags: []
+- [fc Near response] **lens accommodation** + **pupil constriction** + **convergence** of the eyes (slide 23)
+flow: ciliary muscle contracts > suspensory ligament relaxes > lens more convex > dioptric power rises > !near object focused
+| | **Light reflex** | **Near response** |
+| trigger | light in one eye | looking at a near object |
+| afferent | II → tract → **pretectal nuclei** | II → tract → **LGN → visual cortex** |
+| efferent | EW → III → ciliary ganglion → sphincter | III nucleus + EW → ciliary ganglion → ciliary muscle + sphincter; medial recti |
+| result | both pupils constrict | lens thicker, miosis, convergence |
+| cortex? | !!no!! (slide 27) | **yes** (slide 28) |
+@sec Corneal reflex and the lacrimal gland
+key: V1 carries the touch in, VII makes both eyes blink; VII also drives the tears.
+cue: The afferent and efferent of the corneal reflex? | Why do both eyes blink? | What does a one-sided loss mean?
+tags: []
+flow: touch the cornea > V1 (ophthalmic) > spinal nucleus of V > facial motor nuclei (both sides) > VII > !both eyes blink
+- [ts Corneal reflex] afferent !!ophthalmic (V1)!! · efferent !!VII!! (temporal branch) → **orbicularis oculi** (slide 35)
+- [sg Loss] deep coma or stroke · on one side only: lesion of **V or VII** (O6 slide 37)
+- [tr Lacrimal gland] VII → greater petrosal → pterygopalatine ganglion → zygomatic → **lacrimal nerve** · sympathetic via the deep petrosal (slides 37–38, O2)
+@extra
+Draw from memory
+> The light reflex loop for light in the LEFT eye: label the afferent, the centre, the efferent, and the direct and consensual pupils.
+@memo
+- Light reflex: **II** → pretectal → **both EW** → **III** → ciliary ganglion → sphincter. ✗NOT "VII efferent".
+- Corneal reflex: **V1** in → **VII** out, both eyes blink.
+- Near response = lens + pupil + convergence, **through the cortex**; the light reflex skips the cortex.
+- III nucleus = **midbrain** · VI nucleus = **pons** · IV **crosses**.
+@trap
+- {tp TRAP} In the light reflex the **afferent** is II and the **efferent** is III. If only the **lit** eye fails to constrict, the fault is its **III**, not its II.
+- {tp TRAP} The trochlear nerve crosses: a left nucleus lesion gives a **right** superior oblique palsy.
+- {cl CLINIC} A lost corneal reflex on one side points to a lesion of **V or VII** on that side.
+@in3 III leaves the midbrain, runs through the cavernous sinus and the SOF, moves 4 muscles and the lid, and carries Edinger-Westphal fibres to the ciliary ganglion; IV crosses before leaving, and VI also drives the opposite medial rectus through the MLF. In the light reflex II brings the signal to the pretectal nuclei, which reach both EW nuclei, and III constricts both pupils (direct and consensual); the near response (lens, pupil, convergence) goes through the visual cortex. In the corneal reflex V1 carries the touch in and VII makes both eyes blink.
+@cards
+# Nerves
+- The nucleus of the oculomotor nerve lies in the {{midbrain}}.
+- III enters the orbit through the {{superior orbital}} fissure.
+- The superior division of III supplies the superior rectus and the {{levator palpebrae superioris}}.
+- The parasympathetic fibres of III travel in its {{inferior}} division.
+- The trochlear nerve fibres {{cross}} before leaving the brainstem.
+- A lesion of the left IV nucleus weakens the {{right}} superior oblique.
+- The abducens nucleus lies in the {{pons}}.
+- The MLF links nuclei III, IV, VI and {{VIII}}.
+- The optic nerve is surrounded by {{CSF}} in its subarachnoid space.
+# Ciliary ganglion
+- Only the {{parasympathetic}} fibres synapse in the ciliary ganglion.
+- The ciliary ganglion sends {{short ciliary}} nerves to the eye.
+- Sensory fibres of the ciliary ganglion come from the {{nasociliary}} nerve (V1).
+# Light reflex
+- The afferent limb of the light reflex is CN {{II}}.
+- The efferent limb of the light reflex is CN {{III}}.
+- Optic tract fibres for the light reflex end in the {{pretectal}} nuclei.
+- Each pretectal nucleus projects to {{both}} Edinger-Westphal nuclei.
+- The crossing to the opposite EW nucleus uses the posterior {{commissure}}.
+- Constriction of the other pupil is the {{consensual}} reflex.
+- Light in the right eye, only the left pupil constricts: the {{right III}} is lost.
+# Near and corneal reflexes
+- The near response = accommodation + pupil constriction + {{convergence}}.
+- The near response pathway goes through the visual {{cortex}}.
+- The afferent limb of the corneal reflex is {{V1}} (ophthalmic).
+- The efferent limb of the corneal reflex is CN {{VII}}.
+- In the corneal reflex, {{both}} eyes blink.
