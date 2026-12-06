@@ -1,0 +1,140 @@
+@where M2 showed what happens once Ca²⁺ is in the cytosol. This chapter goes one step back: how a **nerve impulse** becomes that Ca²⁺. At the **neuromuscular junction** ACh makes an end-plate potential, which fires a muscle AP; the AP runs down the T tubules and opens the SR. **Ca²⁺ links electricity to contraction.**
+@story
+# One fibre, one neuron
+One motor neuron can synapse onto many skeletal fibres, but ==each fibre is innervated by a single motor neuron== (s51). A [[motor unit]] is one motor neuron and all the fibres it innervates; they contract together as a functional unit. The [[neuromuscular junction]] (NMJ) is a **chemical synapse** between a motor neuron and a skeletal fibre; the specialised post-synaptic region of the fibre is the [[motor end plate]] (s52). Each vesicle holds a fixed amount of ACh (**~1000 molecules**); the cleft is **~50 nm** wide and ACh crosses it in **~0.5 ms**; nicotinic receptors cluster in the **junctional folds** (s53).
+# Seven steps at the junction
+Pre-synaptic (s54): ① a neuronal AP arrives; ② ==voltage-gated Ca²⁺ channels== open; ③ ACh is released. In the cleft: ④ ACh diffuses and binds the ACh receptor, a cation-selective **ligand-gated (ionotropic)** channel. Post-synaptic: ⑤ the pore opens and **Na⁺ flows in**; ⑥ an [[end-plate potential]] (EPP) depolarises the fibre. ⑦ [[AChE]] splits ACh into choline + acetate, and choline is taken back into the terminal by Na⁺-coupled transport. AChE is bound to the end-plate membrane and is ==not regulated==: a longer contraction needs more ACh (s55).
+# The receptor and the EPP
+The **nicotinic** ACh receptor is a ligand-gated cation channel, permeable to Ca²⁺, Na⁺ and K⁺, but the largest driving force is for Ca²⁺/Na⁺, so the net effect is **depolarisation**. ==Two ACh molecules bind the two α subunits== and open the pore (s56). One vesicle gives a **mEPP** of about **0.5 mV**; ~100 vesicles sum to an EPP of about **50 mV**. The EPP spreads passively and brings the ==adjacent membrane== to threshold, where voltage-gated Na⁺ and K⁺ channels fire the AP (s57). The EPP is highly reliable: the **safety factor** (s69).
+# From AP to Ca²⁺
+[[Excitation–contraction coupling]] links depolarisation of the sarcolemma to contraction in the sarcoplasm (s58). ① APs propagate along the sarcolemma and down the T tubules; ② **L-type** voltage-gated Ca²⁺ channels, the [[DHP receptors]], open; ③ they open the [[ryanodine receptors]] (RyR) of the SR, which release Ca²⁺; ④ Ca²⁺ binds troponin and unmasks the myosin sites on actin; ⑤ [[SERCA]] pumps Ca²⁺ back into the SR. In skeletal muscle the DHP–RyR coupling is ==fast and partly mechanical== (s59, s63). One AP causes a twitch; repeated APs summate into graded increases in tension (s61).
+# The paradox of low Ca²⁺
+[[Hypocalcaemic tetany]] is the involuntary tetanic contraction of skeletal muscle when extracellular Ca²⁺ falls to ==about 40 %== of normal (s62). Contraction uses **SR** Ca²⁺, not extracellular Ca²⁺. Low extracellular Ca²⁺ acts on the **plasma membrane**: it increases the opening of Na⁺ channels, which depolarises the membrane and fires APs spontaneously.
+# Three muscles, three couplings
+**Skeletal** muscle has no intrinsic activity and is fast (sarcomeres, T tubules, DHP–RyR). **Smooth** muscle has a "slow wave" potential and is slow: no T tubules, and a **second messenger**: Ca²⁺ binds calmodulin, which activates **myosin light chain kinase** (MLCK); myosin is phosphorylated and its ATPase activity rises. This covalent change can be sustained for long contractions; **nitric oxide relaxes** smooth muscle via cGMP. **Cardiac** muscle has a pacemaker potential and intermediate speed, through ==Ca²⁺-dependent Ca²⁺ release== (s64–66, s69).
+@chain Nerve to Ca²⁺
+- motor neuron AP → **voltage-gated Ca²⁺** channels → ACh released
+- ACh → **nicotinic receptor** → Na⁺ in → **EPP**
+- EPP → muscle AP → **T tubules**
+- **DHP receptor** → **RyR** → SR Ca²⁺ out
+- Ca²⁺ → troponin · **AChE** clears ACh · SERCA pumps Ca²⁺ back
+@picture A relay race. Runner 1 (the nerve AP) hands ACh to runner 2 (the end plate), who fires the muscle AP. It runs into the tunnels (T tubules) and kicks a door (DHP receptor) that is tied to the vault door (RyR): Ca²⁺ pours out, and the rowers of M2 start pulling.
+@cya
+- What is a motor unit? How many neurons supply one fibre?
+- Give the 7 steps at the NMJ. Which channels open in the nerve terminal?
+- How many ACh bind the nicotinic receptor, and where? mEPP vs EPP?
+- Give the 5 steps of EC coupling. Which receptor opens the SR?
+- Why does low blood Ca²⁺ cause tetany?
+- Myasthenia gravis vs Lambert–Eaton: where is the problem?
+- Why is smooth muscle slow? What relaxes it?
+@prof
+- Class quiz: ACh role in Ca²⁺ release → **opens voltage-gated channels** (via the muscle AP).
+- Final-session quiz Q8: shock 1 cm from the end plate → AP propagates in **all directions**.
+- “AChE is not regulated: longer stimulation needs more ACh” (slide 55).
+@goal describe the <b>motor unit</b> and the <b>7 steps at the NMJ</b>, the <b>nicotinic receptor</b> and <b>mEPP → EPP → AP</b>, the <b>5 steps of EC coupling (DHP → RyR)</b>, <b>hypocalcaemic tetany</b>, <b>MG vs LEMS</b>, and how smooth and cardiac coupling differ.
+@sec Motor unit and NMJ (slides 50–53)
+key: One neuron → many fibres; each fibre → one neuron. The NMJ is a chemical synapse.
+cue: Motor unit? | Neurons per fibre? | Motor end plate? | ACh per vesicle? | Cleft width and time?
+tags: []
+- [sg Motor unit] one motor neuron + all the fibres it innervates; they contract **together** · each fibre has **one** motor neuron (s51)
+- [sg NMJ] **chemical** synapse; post-synaptic region = **motor end plate**; nicotinic receptors cluster in the **junctional folds** (s52–53)
+- [fc Numbers] **~1000** ACh per vesicle · cleft **~50 nm** · ACh diffusion **~0.5 ms** (s53)
+@sec The 7 steps at the NMJ (slides 54–55)
+key: AP → Ca²⁺ in → ACh out → nicotinic receptor → Na⁺ in → EPP → AChE.
+cue: 3 pre-synaptic steps? | 2 in the cleft? | 2 post-synaptic? | AChE products? | Is AChE regulated?
+tags: []
+| Where | Step |
+| pre-synaptic | ① neuronal AP · ② **voltage-gated Ca²⁺** channels open · ③ ACh released |
+| cleft | ④ ACh diffuses, binds the receptor (cation-selective, ligand-gated = ionotropic) · ⑦ **AChE**: ACh → choline + acetate; choline taken back (Na⁺-coupled) |
+| post-synaptic | ⑤ cation pore opens, **Na⁺ in** · ⑥ **EPP** (depolarisation) |
+- [fc AChE] bound to the end-plate membrane · products have no physiological activity · **not regulated**: longer contraction needs more ACh (s55)
+@sec Nicotinic receptor, mEPP, EPP, AP (slides 56–57)
+key: 2 ACh on the 2 α subunits open a cation channel; mEPP 0.5 mV, EPP ~50 mV, then the AP next door.
+cue: Ions through the nAChR? | Net effect? | Where do the 2 ACh bind? | mEPP? | EPP? | Where is the AP made?
+tags: []
+- [ts nAChR] ligand-gated **cation** channel · Ca²⁺, Na⁺, K⁺ pass; largest driving force for Ca²⁺/Na⁺ → net **depolarisation** · 5 subunits (α, α, β, γ, δ) · **2 ACh** bind the **2 α** subunits (s56)
+- [fc mEPP → EPP] 1 vesicle → **mEPP ~0.5 mV** · ~**100** vesicles sum → **EPP ~50 mV** (s57)
+- [ts AP] the EPP spreads passively and brings the **adjacent** membrane to threshold → voltage-gated Na⁺ and K⁺ channels fire the AP · highly reliable = **safety factor**
+fig: S3.1
+@sec Excitation–contraction coupling (slides 58–63)
+key: AP → T tubule DHP receptor → RyR → Ca²⁺ → troponin; SERCA pumps it back.
+cue: 5 steps? | DHP receptor = ? | RyR = ? | Skeletal coupling type? | What pumps Ca²⁺ back?
+tags: [["cq", "◎ CLASS QUIZ 2025-26"]]
+| Step (slide 58) | What happens |
+| ① | APs propagate along the sarcolemma and down the **T tubules** |
+| ② | **L-type** voltage-gated Ca²⁺ channels = **DHP receptors** open |
+| ③ | they open the **ryanodine receptors** (RyR) of the SR → Ca²⁺ into the cytosol |
+| ④ | Ca²⁺ binds **troponin** → myosin sites on actin unmasked |
+| ⑤ | **SERCA** pumps Ca²⁺ back into the SR |
+- [fc Skeletal] DHP–RyR coupling is **fast and partly mechanical** (s59) · calsequestrin binds Ca²⁺ inside the SR (s63)
+- [fc Relaxation] ACh broken down by AChE → SR recaptures Ca²⁺ → active sites covered → passive return to resting length (s68)
+@sec Hypocalcaemic tetany (slide 62)
+key: Low blood Ca²⁺ opens Na⁺ channels more easily → spontaneous APs → tetany.
+cue: Threshold Ca²⁺ level? | Why not weakness, if Ca²⁺ drives contraction?
+tags: []
+- [tr What] involuntary **tetanic** contraction of skeletal muscle when extracellular Ca²⁺ falls to **~40 %** of normal
+- [cs Paradox] contraction uses **SR** Ca²⁺, not extracellular Ca²⁺ · low extracellular Ca²⁺ acts on the **plasma membrane**: ↑ Na⁺ channel opening → depolarisation → spontaneous APs
+@sec Diseases and drugs at the NMJ (slide 107, workshop)
+key: MG = antibodies against the post-synaptic receptor; LEMS = against the pre-synaptic Ca²⁺ channels.
+cue: MG target? | MG treatment? | LEMS target and effect? | Curare vs succinylcholine?
+tags: []
+| Agent or disease | Target → effect |
+| **myasthenia gravis** | autoimmune suppression of **post-synaptic nicotinic ACh receptors** · treatment: **AChE inhibitors** |
+| **Lambert–Eaton** syndrome | autoimmune attack on **pre-synaptic voltage-gated Ca²⁺** channels → blocks ACh exocytosis |
+| botulinum toxin | blocks synaptic vesicle fusion |
+| curare | nAChR **antagonist** = non-depolarising relaxant |
+| succinylcholine | nAChR **agonist** = depolarising relaxant |
+| AChE inhibitors | drug for MG · toxic: organophosphate insecticides, nerve agents (sarin) |
+box mn MNEMONIC:
+  > **MG = Muscle side (post), LEMS = Lower the release (pre).**
+- [fc Normal control] physiologically, the signal is tuned by the **frequency** of motor-neuron APs, not by regulating AChE
+@sec Skeletal vs smooth vs cardiac (slides 64–66, 69)
+key: Skeletal fast (DHP–RyR); cardiac intermediate (Ca²⁺-induced Ca²⁺ release); smooth slow (calmodulin → MLCK).
+cue: Intrinsic activity? | Coupling? | Why is smooth slow? | What relaxes smooth muscle?
+tags: []
+| | Skeletal | Cardiac | Smooth |
+| own rhythm | **none** | pacemaker potential | “slow wave” potential |
+| coupling | DHP–RyR, partly mechanical | Ca²⁺-dependent Ca²⁺ release (DHP/RyR) | Ca²⁺ → **calmodulin** → **MLCK** → myosin phosphorylated |
+| speed | **fast** | intermediate | **slow**: no T tubules, 2nd messenger |
+| other | EPP safety factor | autoactive | sustained (covalent) · **NO relaxes** (cGMP) · no sarcomeres |
+fig: S7.1
+- [fc Smooth vs cardiac] slow waves fire APs **only when they reach threshold**; pacemaker potentials **always** reach threshold (s65)
+@memo
+- Each fibre has **one** motor neuron; one neuron has many fibres.
+- ACh release needs **voltage-gated Ca²⁺** channels in the nerve terminal.
+- **2 ACh** on the **2 α** subunits. mEPP **0.5 mV**, EPP **~50 mV**.
+- **DHP receptor (T tubule) → RyR (SR)**. ✗NOT ACh binds the SR or T tubules.
+- Low blood Ca²⁺ → **tetany** (Na⁺ channels), not weakness.
+- MG = **post-synaptic** nAChR; LEMS = **pre-synaptic** Ca²⁺ channels.
+@trap
+- {tp TRAP} ACh never reaches the SR: it acts only on the end plate, and the **muscle AP** does the rest.
+- {tp TRAP} A shock applied directly to the fibre away from the end plate still fires an AP, which spreads **in all directions**.
+- {tp TRAP} Smooth muscle uses **calmodulin**, not troponin; cardiac uses Ca²⁺-induced Ca²⁺ release, not the purely mechanical link.
+@in3 A motor unit is one neuron and all its fibres, each fibre having a single neuron; at the NMJ the AP opens voltage-gated Ca²⁺ channels, ACh binds the 2 α subunits of the nicotinic receptor, Na⁺ enters and the EPP (~50 mV, from ~100 mEPPs of 0.5 mV) fires an AP, while AChE clears ACh. The AP runs down the T tubules, DHP receptors open the RyR, SR Ca²⁺ binds troponin and SERCA pumps it back; low blood Ca²⁺ causes tetany through Na⁺ channels. MG attacks the post-synaptic receptor and LEMS the pre-synaptic Ca²⁺ channels; smooth muscle is slow (calmodulin–MLCK) and cardiac intermediate (Ca²⁺-induced Ca²⁺ release).
+@cards
+# Junction
+- Each skeletal fibre is innervated by {{one}} motor neuron.
+- A motor neuron and all its fibres form a {{motor unit}}.
+- Each vesicle holds about {{1000}} ACh molecules.
+- ACh release needs {{voltage-gated Ca²⁺}} channels in the nerve terminal.
+- AChE splits ACh into choline and {{acetate}}.
+- AChE activity is {{not}} regulated.
+# Receptor and EPP
+- Two ACh bind the two {{α}} subunits of the nicotinic receptor.
+- One vesicle gives a mEPP of about {{0.5}} mV.
+- An EPP comes from about {{100}} vesicles.
+- The EPP is about {{50}} mV.
+- The AP starts in the {{adjacent}} membrane brought to threshold.
+# Coupling
+- The DHP receptor is an {{L-type}} voltage-gated Ca²⁺ channel.
+- DHP receptors open the {{ryanodine}} receptors of the SR.
+- {{SERCA}} pumps Ca²⁺ back into the SR.
+- Hypocalcaemic tetany occurs at about {{40}} % of normal extracellular Ca²⁺.
+- Low extracellular Ca²⁺ increases the opening of {{Na⁺}} channels.
+# Diseases and other muscles
+- Myasthenia gravis targets {{post-synaptic}} nicotinic receptors.
+- Lambert–Eaton targets {{pre-synaptic}} Ca²⁺ channels.
+- Myasthenia gravis is treated with {{AChE inhibitors}}.
+- In smooth muscle Ca²⁺ binds {{calmodulin}}.
+- Nitric oxide {{relaxes}} smooth muscle via cGMP.
+- Cardiac coupling uses Ca²⁺-{{dependent}} Ca²⁺ release.
