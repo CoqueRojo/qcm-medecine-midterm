@@ -52,6 +52,56 @@ const EFM2 = (() => {
   function bar(st, thin) {
     return `<div class="bar${thin ? ' thin' : ''}"><i class="g" style="width:${st.n ? 100 * st.ok / st.n : 0}%"></i><i class="r" style="width:${st.n ? 100 * st.bad / st.n : 0}%"></i></div>`;
   }
+  /* ---------- display: light or black ---------- */
+  let DARK = false;
+  function themePref() { try { return localStorage.getItem('efm2-theme') || 'auto'; } catch (e) { return 'auto'; } }
+  function applyTheme() {
+    const t = themePref();
+    DARK = t === 'dark' || (t === 'auto' && !!window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.dataset.theme = DARK ? 'dark' : 'light';
+    const mt = document.querySelector('meta[name=theme-color]'); if (mt) mt.content = DARK ? '#000000' : '#0d1b21';
+    const b = $('#themebtn'); if (b) { b.setAttribute('aria-pressed', DARK ? 'true' : 'false'); b.title = DARK ? 'Switch to light' : 'Switch to black'; }
+  }
+  function setTheme(t) { try { localStorage.setItem('efm2-theme', t); } catch (e) { } applyTheme(); if (USER) route(); }
+  // module colours are dark: on the black theme they are lifted so text in them stays readable
+  const tc = c => DARK ? `color-mix(in srgb,${c} 70%,#fff)` : c;
+
+  /* ---------- memory: a right answer fades with time, slower after several right answers in a row ---------- */
+  const HALF = [1, 1, 3, 7, 16, 35];   // days until a right answer is half forgotten, by right answers in a row
+  function strength(r, now) {
+    if (!r || !r.a || !r.l) return 0;
+    const k = Math.min(Math.max(r.k || 1, 1), 5);
+    return Math.pow(.5, Math.max(0, now - (r.t || now)) / 864e5 / HALF[k]);
+  }
+  const isDue = (r, now) => !!(r && r.a && (!r.l || strength(r, now) < .5));
+  function vit(list) {
+    const now = Date.now(); let ans = 0, ok = 0, mem = 0, due = 0;
+    for (const q of list) { const r = S.q[q.id]; if (r && r.a) { ans++; if (r.l) ok++; mem += strength(r, now); if (isDue(r, now)) due++; } }
+    return { n: list.length, ans, ok, bad: ans - ok, due, mem: list.length ? Math.round(100 * mem / list.length) : 0 };
+  }
+  // every answer in time order: [time, question id, 1 right / 0 wrong]; older progress has one entry per question
+  function answerLog() {
+    if (S.log && S.log.length) return S.log;
+    return Object.entries(S.q).filter(([, r]) => r.a && r.t).map(([id, r]) => [r.t, id, r.l ? 1 : 0]).sort((a, b) => a[0] - b[0]);
+  }
+
+  /* ---------- the rhythm strip: one heartbeat per question ---------- */
+  // seq: 1 right · 0 wrong · 2 answered, not corrected yet · null to come
+  function rhythm(seq, o = {}) {
+    const w = 24, H = o.h || 64, Y = Math.round(H * .62), A = Math.round(H * .5), n = Math.max(seq.length, 1);
+    let beats = '';
+    seq.forEach((v, k) => {
+      if (v == null) return;
+      const x = k * w;
+      const d = v === 0
+        ? `M${x} ${Y}h7l1.5 -4l2 ${Math.round(A * .55)}l2 -${Math.round(A * .55) - 4}h3.5q2 5 4 0h${w - 20}`
+        : `M${x} ${Y}h6q1.5 -4 3 0h1.5l1 3l1.5 -${A}l1.6 ${A + 6}l1 -6h2q2 -7 4 0h${(w - 21.6).toFixed(1)}`;
+      beats += `<path class="${v === 0 ? 'bad' : v === 2 ? 'nt' : 'ok'}${o.fresh === k ? ' nw' : ''}" d="${d}" pathLength="1"/>`;
+    });
+    const cur = o.cur != null ? `<line class="cur" x1="${o.cur * w + 12}" y1="4" x2="${o.cur * w + 12}" y2="${H - 2}"/>` : '';
+    return `<svg class="rhy" viewBox="0 0 ${n * w} ${H}" preserveAspectRatio="none" aria-hidden="true"><path class="bl" d="M0 ${Y}H${n * w}"/>${cur}${beats}</svg>`;
+  }
+
   function setNav(k) { document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', a.dataset.nav === k)); }
 
   /* ---------- data ---------- */
@@ -81,6 +131,7 @@ const EFM2 = (() => {
       if (p.which === 'new' && r && r.a) return false;
       if (p.which === 'bad' && !(r && r.a && !r.l)) return false;
       if (p.which === 'star' && !(r && r.s)) return false;
+      if (p.which === 'due' && !isDue(r, Date.now())) return false;
       return true;
     });
   }
@@ -108,19 +159,21 @@ const EFM2 = (() => {
   /* the exam period drawn as a monitor trace: one heartbeat per exam, placed on its date */
   function ecgStrip(anim) {
     const t0 = new Date('2027-01-02T00:00:00+01:00').getTime(), t1 = new Date('2027-01-20T00:00:00+01:00').getTime();
-    const W = 760, Y = 92, X = d => 20 + (W - 40) * (new Date(d).getTime() - t0) / (t1 - t0);
+    const W = 760, Y = 108, X = d => 20 + (W - 40) * (new Date(d).getTime() - t0) / (t1 - t0);
     let path = `M0 ${Y}`, lab = '', ticks = '';
     for (let t = t0; t <= t1; t += 864e5) { const x = 20 + (W - 40) * (t - t0) / (t1 - t0); ticks += `<line x1="${x.toFixed(1)}" y1="${Y + 24}" x2="${x.toFixed(1)}" y2="${Y + 29}"/>`; }
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
+    let px = -1e3, up = false;   // exams two days apart: every other name goes one line higher so they do not touch
     MODS.forEach(m => {
       const x = X(m.date);
+      up = x - px < 110 && !up; px = x;
       path += ` L${(x - 26).toFixed(1)} ${Y} q5 -9 10 0 L${(x - 5).toFixed(1)} ${Y} l3 6 l5 -64 l5 74 l4 -16 L${(x + 14).toFixed(1)} ${Y} q7 -14 14 0`;
       const on = nx && nx.id === m.id;
-      lab += `<g class="beat${on ? ' on' : ''}${daysLeft(m.date) < 0 ? ' past' : ''}"><text x="${x.toFixed(1)}" y="${Y - 76}" text-anchor="middle" class="nm">${esc(m.short)}</text>
+      lab += `<g class="beat${on ? ' on' : ''}${daysLeft(m.date) < 0 ? ' past' : ''}"><text x="${x.toFixed(1)}" y="${Y - (up ? 94 : 76)}" text-anchor="middle" class="nm">${esc(m.short)}</text>
         <text x="${x.toFixed(1)}" y="${Y + 46}" text-anchor="middle" class="dt">${fmtDay(m.date)} ${fmtDM(m.date)}</text>${on ? `<circle cx="${(x + 3).toFixed(1)}" cy="${Y - 58}" r="4"/>` : ''}</g>`;
     });
     path += ` L${W} ${Y}`;
-    return `<div class="strip"><svg viewBox="0 0 ${W} 150" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
+    return `<div class="strip"><svg viewBox="0 0 ${W} 166" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
   }
   function monitor(anim, user) {
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
@@ -166,6 +219,12 @@ const EFM2 = (() => {
     if (SESS && !SESS.done && DATA[SESS.mod]) {
       h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
     }
+    // a small reading of the vitals, which opens the Progress page
+    const v = vit(Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')));
+    if (v.ans) {
+      const last = answerLog().slice(-32).map(x => x[2]);
+      h += `<a class="pulse" href="#/stats"><span class="pl-n">${v.mem}<small>%</small></span><span class="pl-t"><b>in memory</b><span>${v.due ? `${v.due} answer${v.due > 1 ? 's are' : ' is'} fading. Open Progress to treat them` : 'Nothing is fading. Open Progress'}</span></span><span class="pl-s" aria-hidden="true">${rhythm(last.concat(Array(Math.max(0, 32 - last.length)).fill(null)), { h: 44 })}</span></a>`;
+    }
     h += board();
     $('#app').innerHTML = h;
   }
@@ -184,7 +243,7 @@ const EFM2 = (() => {
       const m = DATA[mm.id], dl = daysLeft(mm.date), dt = new Date(mm.date);
       const day = dt.toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' });
       const date = `<span class="md-d">${day}</span><span class="md-w">${fmtDay(mm.date)} Jan</span><span class="md-l">${dl > 0 ? dl + ' days' : dl === 0 ? 'today' : 'done'}</span>`;
-      if (!m) { rows += `<div class="mrow off" style="--mc:${mm.color}"><div class="mdate">${date}</div><div class="mbody"><b class="mt">${esc(mm.title)}</b><span class="ms">No content yet</span></div></div>`; continue; }
+      if (!m) { rows += `<div class="mrow off" style="--mc:${tc(mm.color)}"><div class="mdate">${date}</div><div class="mbody"><b class="mt">${esc(mm.title)}</b><span class="ms">No content yet</span></div></div>`; continue; }
       const mq = qStats(m.q.filter(q => q.cat !== 'other'));
       let subs = '';
       for (const s of m.subs) {
@@ -196,9 +255,9 @@ const EFM2 = (() => {
           const tip = `${c.id} · ${c.t} — ${x.st.n ? `${x.st.ans} of ${x.st.n} questions done${ok != null ? ', ' + ok + '% right' : ''}` : 'no prof question'}${x.sums.length ? (x.all ? ' · summary read' : ' · summary to read') : ''}`;
           return `<a class="cell${x.all ? ' read' : ''}${ok != null && ok < 50 ? ' weak' : ''}" href="${href}" style="--f:${done}%" title="${esc(tip)}" aria-label="${esc(tip)}"><span>${esc(c.id)}</span></a>`;
         }).join('');
-        subs += `<div class="srow"><a class="sn" href="${subLink(mm.id, s.id)}" style="--sc:${s.color}">${esc(s.title)}</a><div class="cells" style="--sc:${s.color}">${cells}</div></div>`;
+        subs += `<div class="srow"><a class="sn" href="${subLink(mm.id, s.id)}" style="--sc:${tc(s.color)}">${esc(s.title)}</a><div class="cells" style="--sc:${tc(s.color)}">${cells}</div></div>`;
       }
-      rows += `<div class="mrow" style="--mc:${mm.color}"><a class="mdate" href="#/s3/${mm.id}">${date}</a><div class="mbody">
+      rows += `<div class="mrow" style="--mc:${tc(mm.color)}"><a class="mdate" href="#/s3/${mm.id}">${date}</a><div class="mbody">
         <div class="mhead"><a class="mt" href="#/s3/${mm.id}">${esc(m.title)}</a><span class="ms">${mq.ans} of ${mq.n} exam questions${mq.ans ? ', ' + pct(mq.ok, mq.ans) + '% right' : ''}</span></div>${subs}</div></div>`;
     }
     return `<section class="board"><div class="board-h"><div><h2>Every chapter, at a glance</h2>
@@ -215,7 +274,7 @@ const EFM2 = (() => {
       const inner = `<span class="d"><b>${new Date(mm.date).toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' })}</b>${fmtDay(mm.date)} Jan</span>
         <span class="b"><b class="t">${esc(mm.title)}</b><span class="s">${m ? m.subs.map(s => esc(s.title)).join(', ') : 'No content yet'}</span>
         ${m ? bar(qStats(m.q), true) : ''}</span><span class="r">${dl >= 0 ? dl + ' days' : 'done'}</span>`;
-      h += m ? `<li><a class="mod" href="#/s3/${mm.id}" style="--mc:${mm.color}">${inner}</a></li>` : `<li><div class="mod off" style="--mc:${mm.color}">${inner}</div></li>`;
+      h += m ? `<li><a class="mod" href="#/s3/${mm.id}" style="--mc:${tc(mm.color)}">${inner}</a></li>` : `<li><div class="mod off" style="--mc:${tc(mm.color)}">${inner}</div></li>`;
     }
     $('#app').innerHTML = h + '</ol>';
   }
@@ -224,10 +283,10 @@ const EFM2 = (() => {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     if (m.subs.length === 1) { location.replace(subLink(mid, m.subs[0].id)); return; }
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
-    let h = `<header class="phead" style="--mc:${mm.color}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header><div class="subs">`;
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header><div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
-      h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${s.color}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
+      h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
         <span class="nums"><span><b>${nch}</b> chapters</span><span><b>${qs.length}</b> exam questions</span></span>${bar(st, true)}
         <span class="small">${st.ans ? `${st.ans} done, ${pct(st.ok, st.ans)}% right` : 'Not started'}</span></a>`;
     }
@@ -242,8 +301,8 @@ const EFM2 = (() => {
     const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
     const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid);
     const base = subLink(mid, sid);
-    let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
-      <div class="doors" style="--sc:${s.color}">
+    let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
+      <div class="doors" style="--sc:${tc(s.color)}">
         <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
           <span class="pills">${chs.map(c => `<i class="${chReady(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
@@ -256,7 +315,7 @@ const EFM2 = (() => {
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
       const cs = qStats(cq);
       const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + pct(cs.ok, cs.ans) + '% right' : '') : 'no exam question yet'}</span>`;
-      h += cq.length ? `<li style="--cc:${s.color}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
+      h += cq.length ? `<li style="--cc:${tc(s.color)}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -347,14 +406,14 @@ const EFM2 = (() => {
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
     crumbs(pre.concat([['Summary', subLink(mid, s.id) + '/summary']]));
     const chs = m.chapters.filter(c => c.sub === s.id), done = chs.filter(c => chReady(mid, s.id, c.id)).length;
-    let h = `<header class="phead sub" style="--mc:${s.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Course summary</h1><p>${esc(s.title)}, ${esc(s.prof)}. ${done ? `${done} of ${chs.length} chapters ready.` : 'Being written.'}</p></header><ul class="chl sumlist">`;
+    let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Course summary</h1><p>${esc(s.title)}, ${esc(s.prof)}. ${done ? `${done} of ${chs.length} chapters ready.` : 'Being written.'}</p></header><ul class="chl sumlist">`;
     const mark = k => { const st = (S.sum || {})[mid + '-' + s.id + '-' + k] || {}; return st.r ? 'recalled ✓' : st.u ? 'understood ✓' : 'read it'; };
     for (const c of chs) {
       const l = chSums(mid, s.id, c.id), parts = l.length && !(l.length === 1 && l[0] === c.id);
       const ok = l.length > 0, href = k => `${subLink(mid, s.id)}/summary/${encodeURIComponent(k)}`;
       const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${!ok ? 'soon' : parts ? l.length + ' parts' : mark(c.id)}</span>`;
-      h += ok ? `<li style="--cc:${s.color}"${parts ? ' class="haspt"' : ''}><a href="${href(l[0])}">${row}</a></li>` : `<li class="off" style="--cc:${s.color}"><div>${row}</div></li>`;
-      if (parts) l.forEach(k => { h += `<li class="pt" style="--cc:${s.color}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}</span><span class="n">${mark(k)}</span></a></li>`; });
+      h += ok ? `<li style="--cc:${tc(s.color)}"${parts ? ' class="haspt"' : ''}><a href="${href(l[0])}">${row}</a></li>` : `<li class="off" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
+      if (parts) l.forEach(k => { h += `<li class="pt" style="--cc:${tc(s.color)}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}</span><span class="n">${mark(k)}</span></a></li>`; });
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -385,7 +444,7 @@ const EFM2 = (() => {
     const own = Object.entries(DECKS).filter(([id, x]) => x.c.includes(key)).map(([id, x]) => Object.assign({ id }, x));
     const sdecks = own.length ? own : chDecks(d.mod, d.sub, cid);
     const parts = [['u', 'Understand'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => x[0] !== 'v' || sdecks.length);
-    let h = `<article class="sum" style="--ac:${s.color}">
+    let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
         <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}</p>
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
@@ -492,11 +551,11 @@ const EFM2 = (() => {
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
     crumbs(pre.concat([[kind === 'summary' ? 'Summary' : 'Practice', '#']]));
     const chs = m.chapters.filter(c => c.sub === s.id);
-    $('#app').innerHTML = `<header class="phead sub" style="--mc:${s.color}"><h1>${kind === 'summary' ? 'Course summary' : 'Practice questions'}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header>
+    $('#app').innerHTML = `<header class="phead sub" style="--mc:${tc(s.color)}"><h1>${kind === 'summary' ? 'Course summary' : 'Practice questions'}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header>
       <div class="soonbox">${kind === 'summary' ? IC.book : IC.spark}<div><b>${kind === 'summary' ? 'The interactive summaries are the next step.' : 'Practice questions come after the summaries.'}</b>
       <p>${kind === 'summary' ? 'Each chapter will open here, built from the best parts of your printed guides, with the source lecture written on it.' : 'They will be written from the slides of each chapter and kept apart from the real exam questions.'}</p>
       <a class="btn pri" href="${subLink(mid, s.id)}/exam">Do the prof exam questions now</a></div></div>
-      <h2 class="sec">What will be here</h2><ul class="chl">${chs.map(c => `<li style="--cc:${s.color}"><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">soon</span></li>`).join('')}</ul>`;
+      <h2 class="sec">What will be here</h2><ul class="chl">${chs.map(c => `<li style="--cc:${tc(s.color)}"><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">soon</span></li>`).join('')}</ul>`;
   }
 
   function modView(mid, fixedSub, onlyCh, prac) {
@@ -521,49 +580,54 @@ const EFM2 = (() => {
     const chsAll = m.chapters.filter(c => p.sub === 'all' || c.sub === p.sub);
     const sel = p.chs ? new Set(p.chs) : new Set(chsAll.map(c => c.id));
     const sel2 = pool.filter(q => sel.has(q.ch));
-    const st = qStats(fs ? all.filter(q => q.sub === fs.id) : all);
-    const cnt = (f) => all.filter(f).length;
-    let h = fs ? `<header class="phead sub" style="--mc:${fs.color}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? 'Practice questions' : 'Prof exam questions'}</h1><p>${prac ? 'Written from the slides of ' + esc(fs.prof) + ', apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
-      : `<header class="phead" style="--mc:${mm.color}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
-    h += `
-<div class="card">${bar(st)}<div class="stat"><span><b>${st.ans}</b> / ${st.n} done</span><span>Success <b>${st.ans ? pct(st.ok, st.ans) + '%' : '—'}</b></span><span>To redo <b>${st.bad}</b></span><span>Starred <b>${cnt(q => S.q[q.id] && S.q[q.id].s)}</b></span></div></div>`;
-    if (SESS && !SESS.done && SESS.mod === mid && (!fs || SESS.back === back)) h += `<div class="card row"><div><b>Session in progress</b><div class="small">${esc(SESS.title)} · ${SESS.i + 1}/${SESS.ids.length}</div></div><span class="sp"></span><a class="btn pri" href="#/q">Continue →</a></div>`;
-    if (!fs) h += `<div class="tabs">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
-    // filters
     const chip = (grp, val, label, on, n) => `<label class="chip ${on ? 'on' : ''}"><input type="checkbox" data-${grp}="${val}" ${on ? 'checked' : ''}>${label}${n != null ? ` <span class="small">${n}</span>` : ''}</label>`;
     const radio = (val, label) => `<label class="chip ${p.which === val ? 'on' : ''}"><input type="radio" name="which" data-which="${val}" ${p.which === val ? 'checked' : ''}>${label}</label>`;
     const inSub = q => p.sub === 'all' || q.sub === p.sub;
-    const fsum = [p.cats.length < 4 ? p.cats.map(c => ({ exam: 'exams', class: 'class tests', bank: 'prof bank', other: 'mocks' })[c]).join(', ') : 'all sources', p.ks.length < 3 ? p.ks.length + ' key types' : '', { all: '', new: 'new only', bad: 'my mistakes', star: 'starred' }[p.which], p.order === 'rand' ? 'shuffled' : ''].filter(Boolean).join(' · ');
-    h += `<details class="card filters" ${p.open ? 'open' : ''} id="fbox"><summary style="cursor:pointer;font-weight:600">Filters <span class="small">· ${esc(fsum)}</span></summary>
-      <fieldset style="margin-top:10px${prac ? ';display:none' : ''}"><legend>Sources</legend>${Object.entries(CAT).map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</fieldset>
-      <fieldset${prac ? ' style="display:none"' : ''}><legend>Answer key</legend>${Object.entries(KS).map(([k, v]) => chip('ks', k, v[1], p.ks.includes(k), cnt(q => q.ks === k && inSub(q)))).join('')}</fieldset>
-      <fieldset><legend>Questions</legend>${radio('all', 'All')}${radio('new', 'New only')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</fieldset>
-      <fieldset><legend>Order</legend><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label>
-      <label class="chip ${p.hint ? 'on' : ''}"><input type="checkbox" data-hint="1" ${p.hint ? 'checked' : ''}>Say how many answers</label></fieldset></details>`;
-    // chapters
-    h += `<div class="card"><div class="row" style="margin-bottom:6px"><b>Chapters</b><span class="sp"></span><button class="btn ghost" data-all="1">All</button><button class="btn ghost" data-none="1">None</button></div><ul class="chs">`;
+    const scope = (fs ? all.filter(q => q.sub === fs.id) : all).filter(q => p.cats.includes(q.cat) && p.ks.includes(q.ks));
+    const v = vit(scope), now = Date.now();
+    const dueIds = scope.filter(q => isDue(S.q[q.id], now)).map(q => q.id);
+    const cnt = (f) => all.filter(f).length;
+    let h = fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? 'Practice questions' : 'Prof exam questions'}</h1><p>${prac ? 'Written from the slides of ' + esc(fs.prof) + ', apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
+      : `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
+    if (!fs) h += `<div class="tabs" role="tablist">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button role="tab" aria-selected="${p.sub === id}" class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
+    // the launch panel: your vitals on these questions, one main button
+    const which = { all: '', new: 'new only', bad: 'my mistakes', star: 'starred', due: 'to review' }[p.which];
+    const fsum = [`${sel.size === chsAll.filter(c => all.some(q => q.ch === c.id)).length ? 'all chapters' : sel.size + ' chapter' + (sel.size > 1 ? 's' : '')}`, which, p.order === 'rand' ? 'shuffled' : ''].filter(Boolean).join(' · ');
+    const live = SESS && !SESS.done && SESS.mod === mid && (!fs || SESS.back === back);
+    h += `<section class="launch">
+      <div class="lv"><div class="lv-big"><span class="lv-n${v.ans ? '' : ' dim'}">${v.mem}<small>%</small></span><span class="lv-l">in memory</span></div>
+        <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Right</dt><dd>${v.ans ? pct(v.ok, v.ans) + '<small>%</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
+      <div class="la">
+        ${live ? `<a class="btn go" href="#/q">Continue <span class="small">${SESS.i + 1}/${SESS.ids.length}</span></a>` : ''}
+        <button class="btn ${live ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
+        <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>Exam, ${p.n || 'all'} questions in ${p.min} min</button></div>
+        <p class="lsum">${esc(fsum)}</p></div>
+    </section>`;
+    // options, folded: sources, key, which questions, order, exam length
+    h += `<details class="opts-box" ${p.open ? 'open' : ''} id="fbox"><summary>Options</summary><div class="ob">
+      ${prac ? '' : `<div class="og"><span class="ol">Sources</span><div>${Object.entries(CAT).filter(([k]) => k !== 'gen').map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</div></div>
+      <div class="og"><span class="ol">Answer key</span><div>${Object.entries(KS).filter(([k]) => k !== 'gen').map(([k, v]) => chip('ks', k, v[1], p.ks.includes(k), cnt(q => q.ks === k && inSub(q)))).join('')}</div></div>`}
+      <div class="og"><span class="ol">Questions</span><div>${radio('all', 'All')}${radio('new', 'New')}${radio('due', 'To review')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</div></div>
+      <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label>
+        <label class="chip ${p.hint ? 'on' : ''}"><input type="checkbox" data-hint="1" ${p.hint ? 'checked' : ''}>Say how many answers</label></div></div>
+      <div class="og"><span class="ol">Exam mode</span><div><select id="exn" class="pick" aria-label="Number of questions">${[10, 20, 40, 60].map(n => `<option value="${n}" ${p.n == n ? 'selected' : ''}>${n} questions</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all questions</option></select>
+        <select id="exm" class="pick" aria-label="Time">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select><span class="small">No correction until the end.</span></div></div>
+      ${prac ? '' : `<div class="og leg"><span class="ol">Badges</span><div class="small"><p><span class="ks off">Official key</span> the prof's key. <span class="ks sl">Checked on the slides</span> no official key, answer from the course. <span class="ks warn">⚠ Uncertain</span> key disputed: read the note.</p>
+        <p>Every question has 4 options; when the paper had 5, a wrong one was left out. Some questions have several right answers: tick all of them.</p></div></div>`}
+    </div></details>`;
+    // chapters to include
+    h += `<section class="chbox"><div class="chh"><b>Chapters</b><span class="sp"></span><button class="lk" data-all="1">All</button><button class="lk" data-none="1">None</button></div><ul class="chs">`;
     let lastSub = null;
     for (const c of chsAll) {
       const qs = all.filter(q => q.ch === c.id);
       const n = pool.filter(q => q.ch === c.id).length;
       const s = sub(m, c.sub);
-      if (p.sub === 'all' && c.sub !== lastSub) { h += `<li class="off" style="cursor:default;grid-template-columns:1fr"><span class="k" style="color:${s.color}">${esc(s.title)} · ${esc(s.prof)}</span></li>`; lastSub = c.sub; }
-      const cs = qStats(qs);
-      h += `<li class="${qs.length ? '' : 'off'}" data-ch="${c.id}" style="--cc:${s.color}"><span class="code">${esc(c.id)}</span><span class="t"><input type="checkbox" ${sel.has(c.id) ? 'checked' : ''} ${qs.length ? '' : 'disabled'} style="vertical-align:-3px;margin-right:6px">${esc(c.t)}</span>
-        <span class="n">${qs.length ? `${n} q · ${cs.ans}/${cs.n} done${cs.ans ? ' · ' + pct(cs.ok, cs.ans) + '%' : ''}` : 'no prof question yet'}</span>${qs.length ? bar(cs, true) : ''}</li>`;
+      if (p.sub === 'all' && c.sub !== lastSub) { h += `<li class="grp" style="--cc:${tc(s.color)}">${esc(s.title)} · ${esc(s.prof)}</li>`; lastSub = c.sub; }
+      const cv = vit(qs), on = sel.has(c.id);
+      h += `<li class="${qs.length ? '' : 'off'}${on && qs.length ? ' on' : ''}" data-ch="${c.id}" style="--cc:${tc(s.color)}" role="checkbox" aria-checked="${on}" tabindex="${qs.length ? 0 : -1}"><span class="tick" aria-hidden="true"></span><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span>
+        <span class="n">${qs.length ? `${n} q${cv.ans ? ` · <i class="mm" style="--m:${cv.mem}%"></i>${cv.mem}%` : ''}` : 'none yet'}</span></li>`;
     }
-    h += `</ul></div>
-      <div class="card"><div class="row"><span><b class="count">${sel2.length}</b> questions selected</span><span class="sp"></span>
-        <button class="btn pri big" data-go="practice" ${sel2.length ? '' : 'disabled'}>▶ Practice</button></div>
-        <div class="row" style="margin-top:12px"><span class="small">Exam mode: no correction until the end, timer.</span><span class="sp"></span>
-        <select id="exn" class="btn">${[10, 20, 40, 60].map(n => `<option ${p.n == n ? 'selected' : ''}>${n}</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all</option></select>
-        <select id="exm" class="btn">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select>
-        <button class="btn" data-go="exam" ${sel2.length ? '' : 'disabled'}>⏱ Exam</button></div></div>
-      <div class="card legend"${prac ? ' hidden' : ''}><b>How to read the badges</b>
-        <span><span class="ks off">Official key</span> the prof's key (red key, printed key, answer given in class).</span>
-        <span><span class="ks sl">Checked on the slides</span> no official key: the answer comes from the course slides.</span>
-        <span><span class="ks warn">⚠ Uncertain</span> the key looks wrong or is disputed: read the note, ask the prof.</span>
-        <span class="small">Every question has 4 options. When the paper had 5 or more, a wrong option was left out (this is written under the answer). Some questions have several right answers: tick all of them.</span></div>`;
+    h += `</ul></section>`;
     $('#app').innerHTML = h;
     const app = $('#app');
     $('#fbox').ontoggle = e => { p.open = e.target.open; save(); };
@@ -579,6 +643,9 @@ const EFM2 = (() => {
       const id = li.dataset.ch; cur.has(id) ? cur.delete(id) : cur.add(id);
       p.chs = [...cur]; save(); again();
     });
+    app.querySelectorAll('li[data-ch]').forEach(li => li.onkeydown = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); li.click(); } });
+    const db = app.querySelector('[data-due]');
+    if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); again(); };
     app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); again(); };
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
@@ -597,6 +664,7 @@ const EFM2 = (() => {
   }
   const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
   function startSession(mid, ids, mode, title, min, back) {
+    title = title.split(' · ').filter((x, i, a) => a.indexOf(x) === i).join(' · ');
     const perm = {};
     for (const id of ids) { const q = QBY[id], base = q.o.map((_, k) => k); perm[id] = keepOrder(q) ? base : shuffle(base); }
     SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint, back: back || (SESS && SESS.back) || '#/m/' + mid };
@@ -619,46 +687,61 @@ const EFM2 = (() => {
     const nAns = q.a.length;
     const bk = SESS.back || '#/m/' + q.mod;
     crumbs([C_S3, [SESS.title.replace(/^(Exam|Review|Mistakes) · /, ''), bk], [SESS.mode === 'exam' ? 'Exam' : 'Question ' + (SESS.i + 1), '#/q']]);
-    let h = `<div class="qtop"><a class="btn ghost" href="${bk}">← Back</a><span class="sp"></span>
-      ${SESS.mode === 'exam' ? `<span class="timer" id="timer"></span>` : ''}<span class="pos">${SESS.i + 1} / ${SESS.ids.length}</span>
-      ${chDecks(q.mod, q.sub, q.ch).length ? `<button class="btn ghost cbtn ${SESS.course ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span>Course</span></button>` : ''}
-      <button class="star" title="Star this question" data-star="1">${rec.s ? '★' : '☆'}</button></div>
-      <div class="qcard ${checked ? 'done' : ''}" style="--cc:${s.color}">
-      <div><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
+    // the session monitor: one heartbeat per question of the session (a window of 30 around the current one)
+    const N = SESS.ids.length, W0 = Math.max(0, Math.min(SESS.i - 24, N - 30)), W1 = Math.min(N, W0 + 30);
+    const prc = SESS.mode === 'practice';
+    const beat = x => prc ? (SESS.chk[x] ? (isRight(QBY[x], SESS.perm[x], SESS.sel[x] || []) ? 1 : 0) : null) : ((SESS.sel[x] || []).length ? 2 : null);
+    const seq = SESS.ids.slice(W0, W1).map(beat);
+    const doneIds = SESS.ids.filter(x => prc ? SESS.chk[x] : (SESS.sel[x] || []).length);
+    const nOk = prc ? doneIds.filter(x => isRight(QBY[x], SESS.perm[x], SESS.sel[x] || [])).length : 0;
+    const fresh = SESS.fresh === id ? SESS.i - W0 : null; if (SESS.fresh) { SESS.fresh = null; saveSess(); }
+    const vital = SESS.mode === 'exam'
+      ? `<div class="qv amber"><span class="qv-n" id="timer">${SESS.dur ? '' : doneIds.length}</span><span class="qv-l">${SESS.dur ? 'left' : 'answered'}</span></div>`
+      : `<div class="qv"><span class="qv-n">${doneIds.length ? pct(nOk, doneIds.length) + '<small>%</small>' : '—'}</span><span class="qv-l">right${doneIds.length ? ', ' + nOk + ' of ' + doneIds.length : ''}</span></div>`;
+    let h = `<div class="qtop"><a class="btn ghost" href="${bk}" aria-label="Back to the questions">←<span class="hide-s"> Back</span></a><span class="qtitle">${esc(SESS.title.replace(/^(Exam|Review|Mistakes|Practice) · /, ''))}</span><span class="sp"></span>
+      ${chDecks(q.mod, q.sub, q.ch).length ? `<button class="btn ghost cbtn ${SESS.course ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span class="hide-s">Course</span></button>` : ''}
+      <button class="star${rec.s ? ' on' : ''}" title="Star this question" aria-pressed="${rec.s ? 'true' : 'false'}" data-star="1">${rec.s ? '★' : '☆'}</button></div>
+      <section class="qmon" aria-label="Session">
+        <div class="qpos"><span class="qp-n">${SESS.i + 1}<small> / ${N}</small></span><span class="qp-l">${SESS.mode === 'exam' ? 'Exam mode' : 'Question'}</span></div>
+        <button class="qstrip" data-grid="1" title="Show every question of the session">${rhythm(seq, { cur: SESS.i - W0, fresh, h: 56 })}</button>
+        ${vital}
+      </section>
+      <div class="qcard ${checked ? 'done' : ''}" style="--cc:${tc(s.color)}">
+      <div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
       ${q.case ? `<div class="case"><b>Clinical case</b> ${esc(q.case)}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
-      ${SESS.hint ? `<div class="hint">${nAns === 1 ? 'One right answer' : nAns + ' right answers — tick all of them'}</div>` : '<div class="hint">Tick all the right answers</div>'}
+      <div class="hint">${SESS.hint ? (nAns === 1 ? 'One right answer' : nAns + ' right answers, tick all of them') : 'Tick all the right answers'}</div>
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
       <ul class="opts">`;
     perm.forEach((o, d) => {
       let cls = sel.includes(d) ? 'sel' : '', mk = '';
       if (checked) {
         const good = q.a.includes(o), was = sel.includes(d);
-        cls = good && was ? 'ok' : (!good && was ? 'bad' : (good ? 'miss' : ''));
-        mk = good ? '<span class="mk" style="color:var(--ok)">✓</span>' : (was ? '<span class="mk" style="color:var(--bad)">✗</span>' : '');
+        cls = good && was ? 'ok' : (!good && was ? 'bad' : (good ? 'miss' : 'no'));
+        mk = good ? '<span class="mk ok" aria-label="right answer">✓</span>' : (was ? '<span class="mk bad" aria-label="wrong">✗</span>' : '');
       }
-      h += `<li class="opt ${cls}" data-o="${d}"><span class="L">${LET[d]}</span><span>${esc(q.o[o])}</span>${mk}</li>`;
+      h += `<li class="opt ${cls}" data-o="${d}" role="button" tabindex="${checked ? -1 : 0}" aria-pressed="${sel.includes(d)}"><span class="L">${LET[d]}</span><span class="ot">${esc(q.o[o])}</span>${mk}</li>`;
     });
     h += '</ul>';
     if (checked) {
       const good = isRight(q, perm, sel);
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
-      h += `<div class="verdict ${good ? 'ok' : 'bad'}">${good ? '✓ Right' : (sel.length ? '✗ Not quite' : '✗ No answer')} — answer: ${right}</div><div class="expl">
-        <p><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></p>
+      const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
+      h += `<div class="verdict ${good ? 'ok' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : '✗'}</span><div><b>${good ? 'Right' : (sel.length ? 'Not quite' : 'No answer')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
-        <div class="small" style="margin-top:6px">${esc(s.title)} · ${esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}</div>
+        <div class="small src">${esc(s.title)} · ${esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
         ${slideRef(q) && chDecks(q.mod, q.sub, q.ch).length ? `<button class="sv-l slbtn" data-slide="${slideRef(q)}">Open slide ${slideRef(q)} of the course</button>` : ''}
         ${q.img ? `<details class="im"><summary>${q.img.og ? 'Show the original question and the course slide' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
       </div>`;
     }
     h += '</div>';
-    // grid
-    h += `<details class="card" style="margin-top:14px" ${SESS.grid ? 'open' : ''} id="gridbox"><summary style="cursor:pointer;font-weight:600">Question grid</summary><div class="grid">${SESS.ids.map((x, k) => {
+    // every question of the session, opened from the strip
+    h += `<div class="qgrid${SESS.grid ? ' open' : ''}" id="gridbox"><div class="grid">${SESS.ids.map((x, k) => {
       let cls = k === SESS.i ? 'cur ' : '';
-      if (SESS.mode === 'practice' && SESS.chk[x]) cls += isRight(QBY[x], SESS.perm[x], SESS.sel[x] || []) ? 'ok' : 'bad';
-      else if (SESS.mode === 'exam' && (SESS.sel[x] || []).length) cls += 'ans';
-      return `<button class="${cls}" data-go="${k}">${k + 1}</button>`;
-    }).join('')}</div></details>`;
+      if (prc && SESS.chk[x]) cls += isRight(QBY[x], SESS.perm[x], SESS.sel[x] || []) ? 'ok' : 'bad';
+      else if (!prc && (SESS.sel[x] || []).length) cls += 'ans';
+      return `<button class="${cls}" data-go="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`;
+    }).join('')}</div></div>`;
     const last = SESS.i === SESS.ids.length - 1;
     let main;
     if (SESS.mode === 'exam') main = last ? `<button class="btn pri big" data-submit="1">Submit exam</button>` : `<button class="btn pri big" data-next="1">Next →</button>`;
@@ -669,10 +752,10 @@ const EFM2 = (() => {
     $('#app').innerHTML = h;
     window.scrollTo(0, 0);
     const app = $('#app');
-    if (!checked) app.querySelectorAll('.opt').forEach(li => li.onclick = () => toggle(+li.dataset.o));
-    app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { SESS.i = +b.dataset.go; SESS.grid = true; saveSess(); qView(); });
-    $('#gridbox').ontoggle = e => { SESS.grid = e.target.open; saveSess(); };
-    const on = (sel, f) => app.querySelectorAll(sel).forEach(b => b.onclick = f);
+    const on = (sel, f) => app.querySelectorAll(sel).forEach(b => b.onclick = f), on0 = on;
+    if (!checked) app.querySelectorAll('.opt').forEach(li => { li.onclick = () => toggle(+li.dataset.o); li.onkeydown = e => { if (e.key === ' ') { e.preventDefault(); toggle(+li.dataset.o); } }; });
+    app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { SESS.i = +b.dataset.go; saveSess(); qView(); });
+    on0('[data-grid]', () => { SESS.grid = !SESS.grid; saveSess(); $('#gridbox').classList.toggle('open', SESS.grid); });
     on('[data-check]', check); on('[data-next]', next); on('[data-prev]', prev); on('[data-finish]', finish); on('[data-submit]', () => submitExam(false));
     on('[data-star]', () => { const r = S.q[id] = S.q[id] || {}; r.s = !r.s; r.ts = Date.now(); save(); qView(); });
     on('[data-course]', () => { SESS.course = !SESS.course; saveSess(); PANEL = null; coursePanel(q, SESS.course); $('[data-course]').classList.toggle('on', !!SESS.course); });
@@ -681,7 +764,7 @@ const EFM2 = (() => {
     if (SESS.mode === 'exam' && SESS.dur) {
       const t = () => { const left = SESS.start + SESS.dur - Date.now(); const el = $('#timer'); if (!el) return clearInterval(_tick);
         if (left <= 0) { clearInterval(_tick); submitExam(true); return; }
-        const mn = Math.floor(left / 60000), sc = Math.floor(left % 60000 / 1000); el.textContent = '⏱ ' + mn + ':' + String(sc).padStart(2, '0'); };
+        const mn = Math.floor(left / 60000), sc = Math.floor(left % 60000 / 1000); el.textContent = mn + ':' + String(sc).padStart(2, '0'); el.parentNode.classList.toggle('low', left < 300000); };
       t(); _tick = setInterval(t, 1000);
     }
   }
@@ -700,11 +783,13 @@ const EFM2 = (() => {
   function record(id, ok) {
     const r = S.q[id] = S.q[id] || {};
     r.a = (r.a || 0) + 1; r.c = (r.c || 0) + (ok ? 1 : 0); r.l = ok ? 1 : 0; r.t = Date.now();
+    r.k = ok ? (r.k || 0) + 1 : 0;   // right answers in a row: memory fades slower
     if (r.f == null) r.f = ok ? 1 : 0;
+    const log = S.log = S.log || []; log.push([r.t, id, ok ? 1 : 0]); if (log.length > 2000) log.splice(0, log.length - 2000);
   }
   function check() {
     const id = SESS.ids[SESS.i];
-    SESS.chk[id] = true;
+    SESS.chk[id] = true; SESS.fresh = id;
     record(id, isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []));
     save(); saveSess(); qView();
   }
@@ -714,7 +799,7 @@ const EFM2 = (() => {
   function submitExam(auto) {
     if (!auto && !confirmTwice()) return;
     let ok = 0;
-    for (const id of SESS.ids) { const good = isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []); if (good) ok++; record(id, good); }
+    for (const id of SESS.ids) { const sl = SESS.sel[id] || [], good = isRight(QBY[id], SESS.perm[id], sl); if (good) ok++; if (sl.length) record(id, good); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.i = 0;
     S.ex.push({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, title: SESS.title });
     save(); saveSess(); examResult();
@@ -731,20 +816,20 @@ const EFM2 = (() => {
   function examResult() {
     clearInterval(_tick);
     const n = SESS.ids.length, ok = SESS.score != null ? SESS.score : SESS.ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
-    let h = `<div class="card"><div class="k">${esc(SESS.title)}</div><h1 style="margin:6px 0">${ok} / ${n} · ${pct(ok, n)}%</h1>
-      <div class="small">A question counts only when exactly the right options are ticked.</div>
-      <div class="row" style="margin-top:12px"><a class="btn" href="${SESS.back || '#/m/' + SESS.mod}">← Back to the questions</a><button class="btn pri" id="rev">Review the answers</button>
-      <button class="btn" id="redo">Redo my mistakes</button></div></div><div class="card"><ul class="chs">`;
+    const seq = SESS.ids.map(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []) ? 1 : 0);
+    let h = endMon(SESS.title.replace(/^Exam · /, ''), ok, n, seq, 'A question counts only when exactly the right options are ticked.') + `
+      <div class="endact"><button class="btn go" id="rev">Review the answers</button>${n - ok ? `<button class="btn" id="redo">Redo the ${n - ok} mistakes</button>` : ''}<a class="lk" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>
+      <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
-      const q = QBY[id], good = isRight(q, SESS.perm[id], SESS.sel[id] || []);
-      h += `<li data-k="${k}" style="grid-template-columns:auto 1fr"><span class="code" style="background:${good ? '#2e9e62' : '#e0796f'}">${k + 1}</span><span class="t" style="font-weight:500">${esc(q.q)}</span></li>`;
+      const q = QBY[id], good = seq[k];
+      h += `<li data-k="${k}" class="${good ? 'ok' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk">${good ? '✓' : '✗'}</span></li>`;
     });
-    h += '</ul></div>';
+    h += '</ul>';
     $('#app').innerHTML = h;
     const review = k => { const s = SESS; startReview(s, k); };
     $('#rev').onclick = () => review(0);
-    document.querySelectorAll('li[data-k]').forEach(li => li.onclick = () => review(+li.dataset.k));
-    $('#redo').onclick = () => {
+    document.querySelectorAll('li[data-k]').forEach(li => { li.onclick = () => review(+li.dataset.k); li.onkeydown = e => { if (e.key === 'Enter') review(+li.dataset.k); }; });
+    if ($('#redo')) $('#redo').onclick = () => {
       const bad = SESS.ids.filter(id => !isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []));
       if (!bad.length) return;
       startSession(SESS.mod, bad, 'practice', 'Mistakes · ' + SESS.title.replace(/^Exam · /, ''), 0);
@@ -756,39 +841,103 @@ const EFM2 = (() => {
     SESS.chk = {}; for (const id of SESS.ids) SESS.chk[id] = true;
     saveSess(); location.hash = '#/q'; qView();
   }
+  // end of a session: the score as a monitor reading and the whole session as one rhythm strip
+  function endMon(title, ok, n, seq, note) {
+    const p = pct(ok, n), word = !n ? 'No answer checked' : p >= 80 ? 'Strong rhythm' : p >= 60 ? 'Steady' : p >= 40 ? 'Irregular' : 'Needs work';
+    return `<section class="endmon"><p class="em-k">${esc(title)}</p>
+      <div class="em-top ${!n ? '' : p >= 60 ? 'hi' : p >= 40 ? 'mid' : 'lo'}"><div><span class="em-n">${ok}<small> / ${n}</small></span><span class="em-w">${word}</span></div><div class="em-p ${!n ? '' : p >= 60 ? 'hi' : p >= 40 ? 'mid' : 'lo'}">${p}<small>%</small></div></div>
+      <div class="em-strip">${rhythm(seq, { h: 70 })}</div>${note ? `<p class="em-note">${esc(note)}</p>` : ''}</section>`;
+  }
   function summary() {
     const ids = SESS.ids.filter(id => SESS.chk[id]);
     const ok = ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
-    $('#app').innerHTML = `<div class="card"><div class="k">${esc(SESS.title)}</div><h1 style="margin:6px 0">Done: ${ok} / ${ids.length} right</h1>
-      <div class="row" style="margin-top:10px"><a class="btn pri" href="${SESS.back || '#/m/' + SESS.mod}">← Back to the questions</a>
-      ${ids.length - ok ? `<button class="btn" id="redo">Redo the ${ids.length - ok} mistakes now</button>` : ''}</div></div>`;
+    const seq = ids.map(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []) ? 1 : 0);
+    $('#app').innerHTML = endMon(SESS.title, ok, ids.length, seq, ids.length < SESS.ids.length ? `${SESS.ids.length - ids.length} question${SESS.ids.length - ids.length > 1 ? 's' : ''} left unanswered.` : '') + `
+      <div class="endact">${ids.length - ok ? `<button class="btn go" id="redo">Redo the ${ids.length - ok} mistakes now</button>` : ''}<a class="${ids.length - ok ? 'lk' : 'btn go'}" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>`;
     const r = $('#redo');
     if (r) r.onclick = () => startSession(SESS.mod, ids.filter(id => !isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])), 'practice', 'Mistakes · ' + SESS.title, 0);
   }
 
+  /* ---------- progress: a monitoring station ---------- */
+  // chapters to treat first: little in memory, many prof questions, exam soon
+  function triage() {
+    const out = [], now = Date.now();
+    for (const mm of MODS) {
+      const m = DATA[mm.id], dl = daysLeft(mm.date); if (!m || dl < 0) continue;
+      for (const c of m.chapters) {
+        const qs = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); if (!qs.length) continue;
+        const v = vit(qs), s = sub(m, c.sub);
+        const score = (1 - v.mem / 100) * Math.sqrt(qs.length) * (1 + 12 / (dl + 4)) * (v.due ? 1.2 : 1);
+        const why = !v.ans ? `not started, ${qs.length} prof question${qs.length > 1 ? 's' : ''}` : v.due ? `${v.due} fading, ${v.mem}% in memory` : v.ans < v.n ? `${v.n - v.ans} not done yet, ${pct(v.ok, v.ans)}% right` : `${pct(v.ok, v.ans)}% right`;
+        out.push({ mm, m, c, s, qs, v, score, why });
+      }
+    }
+    return out.sort((x, y) => y.score - x.score);
+  }
+  function treat(t) {
+    const now = Date.now(), r = id => S.q[id];
+    const ids = t.qs.map(q => q.id), first = ids.filter(id => isDue(r(id), now)).concat(ids.filter(id => !(r(id) && r(id).a)));
+    const rest = ids.filter(id => !first.includes(id));
+    startSession(t.mm.id, first.concat(rest).slice(0, 20), 'practice', t.m.title + ' · ' + t.c.id + ' ' + t.c.t, 0, subLink(t.mm.id, t.c.sub) + '/exam');
+  }
   function stats() {
     setNav('stats');
-    let h = `<h1 style="margin-bottom:12px">My progress</h1>`;
+    const all = Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')), v = vit(all);
+    const log = answerLog(), last = log.slice(-48);
+    const days = new Set(log.map(x => new Date(x[0]).toDateString()));
+    // days in a row with at least one answer, counting back from today (or from yesterday if nothing yet today)
+    let streak = 0; const d = new Date(); if (!days.has(d.toDateString())) d.setDate(d.getDate() - 1);
+    while (days.has(d.toDateString())) { streak++; d.setDate(d.getDate() - 1); }
+    const today = log.filter(x => new Date(x[0]).toDateString() === new Date().toDateString());
+    let h = `<section class="station">
+      <div class="st-h"><div><p class="st-k">Progress</p><h1>Your vitals</h1></div><p class="st-sub">${v.ans ? `${today.length ? today.length + ' answer' + (today.length > 1 ? 's' : '') + ' today' : 'No answer yet today'}${streak > 1 ? ` · ${streak} days in a row` : ''}` : 'Answer a few questions and your readings appear here.'}</p></div>
+      <div class="st-v">
+        <div class="sv1"><span class="svn">${v.mem}<small>%</small></span><span class="svl">in memory<i>each right answer fades with time, slower when you get it right again</i></span></div>
+        <div><span class="svn s">${v.ans ? pct(v.ok, v.ans) + '<small>%</small>' : '—'}</span><span class="svl">right</span></div>
+        <div><span class="svn s">${v.ans}<small>/${v.n}</small></span><span class="svl">prof questions done</span></div>
+        <div class="${v.due ? 'amb' : ''}"><span class="svn s">${v.due}</span><span class="svl">to review</span></div>
+      </div>
+      <div class="st-strip">${last.length ? rhythm(last.map(x => x[2]).concat(Array(Math.max(0, 48 - last.length)).fill(null)), { h: 84 }) : rhythm(Array(48).fill(null), { h: 84 })}</div>
+      <p class="st-cap">${last.length ? `Your last ${last.length} answers. A tall beat is a right answer, a dip is a mistake.` : 'Each answer will draw one beat here.'}</p>
+    </section>`;
+    // triage
+    const tri = triage().slice(0, 5);
+    if (tri.length) {
+      h += `<section class="tri"><div class="sec-h"><h2>Treat next</h2><p>Chapters with little in memory, many prof questions and an exam coming soon.</p></div><ol>`;
+      tri.forEach((t, k) => {
+        h += `<li style="--cc:${tc(t.s.color)}"><span class="code">${esc(t.c.id)}</span><span class="tt"><b>${esc(t.c.t)}</b><span>${esc(t.mm.short)} · ${esc(t.why)}</span></span><i class="mm" style="--m:${t.v.mem}%" title="${t.v.mem}% in memory"></i><button class="btn${k ? '' : ' go'}" data-treat="${k}">Start</button></li>`;
+      });
+      h += `</ol></section>`;
+    }
+    // one bed per module: a skyline of its chapters, bar height = memory, ghost = questions done
+    h += `<section class="beds"><div class="sec-h"><h2>Every module</h2><p>One bar per chapter. The bar is what is in memory now, the outline what you have done. Tap a bar to work on it.</p></div>`;
     for (const mm of MODS) {
       const m = DATA[mm.id]; if (!m) continue;
-      h += `<div class="card"><h2 style="font-size:20px;margin-bottom:8px">${esc(m.title)}</h2><table class="st"><tr><th>Chapter</th><th class="r">Done</th><th class="r">Success</th><th class="r">To redo</th></tr>`;
+      const mv = vit(m.q.filter(q => q.cat !== 'other')), dl = daysLeft(mm.date);
+      let bars = '';
       for (const s of m.subs) {
-        const sq = m.q.filter(q => q.sub === s.id), ss = qStats(sq);
-        h += `<tr><td colspan="4" style="padding-top:12px"><b style="color:${s.color}">${esc(s.title)}</b> <span class="small">${esc(s.prof)} · ${ss.ans}/${ss.n} · ${ss.ans ? pct(ss.ok, ss.ans) + '%' : '—'}</span></td></tr>`;
-        for (const c of m.chapters.filter(c => c.sub === s.id)) {
-          const cs = qStats(m.q.filter(q => q.ch === c.id)); if (!cs.n) continue;
-          h += `<tr><td>${esc(c.id)} · ${esc(c.t)}<div style="margin-top:4px">${bar(cs, true)}</div></td><td class="r">${cs.ans}/${cs.n}</td><td class="r">${cs.ans ? pct(cs.ok, cs.ans) + '%' : '—'}</td><td class="r">${cs.bad || ''}</td></tr>`;
-        }
+        const chs = m.chapters.filter(c => c.sub === s.id).map(c => ({ c, qs: m.q.filter(q => q.ch === c.id && q.cat !== 'other') })).filter(x => x.qs.length);
+        if (!chs.length) continue;
+        bars += `<div class="sk-g" style="--sc:${tc(s.color)}"><div class="sk">${chs.map(({ c, qs }) => { const cv = vit(qs); const done = pct(cv.ans, cv.n);
+          return `<a href="${subLink(mm.id, s.id)}/exam/${encodeURIComponent(c.id)}" style="--m:${cv.mem}%;--d:${done}%" class="${cv.due ? 'due' : ''}" title="${esc(c.id + ' · ' + c.t)}: ${cv.mem}% in memory, ${cv.ans} of ${cv.n} done${cv.due ? ', ' + cv.due + ' to review' : ''}"><i></i><span>${esc(c.id)}</span></a>`; }).join('')}</div><span class="sk-l">${esc(s.title)}</span></div>`;
       }
-      h += '</table>';
-      const ex = S.ex.filter(e => e.mod === m.id).slice(-8).reverse();
-      if (ex.length) h += `<div style="margin-top:12px"><b>Exam mode results</b>${ex.map(e => `<div class="small">${new Date(e.t).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })} · ${e.ok}/${e.n} (${pct(e.ok, e.n)}%)</div>`).join('')}</div>`;
-      h += '</div>';
+      const ex = S.ex.filter(e => e.mod === mm.id).slice(-6);
+      h += `<article class="bed" style="--mc:${tc(mm.color)}"><header><a href="#/s3/${mm.id}" class="bt">${esc(mm.title)}</a><span class="bd">${dl >= 0 ? `${dl} days` : 'done'}</span><span class="sp"></span>
+        <span class="bm"><b>${mv.mem}%</b> in memory</span><span class="bm"><b>${mv.ans ? pct(mv.ok, mv.ans) + '%' : '—'}</b> right</span>${mv.due ? `<span class="bm amb"><b>${mv.due}</b> to review</span>` : ''}</header>
+        <div class="skw">${bars}</div>${ex.length ? `<p class="bex">Exam mode: ${ex.map(e => `<span title="${new Date(e.t).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })}">${pct(e.ok, e.n)}%</span>`).join(' → ')}</p>` : ''}</article>`;
     }
-    h += `<div class="card"><b>Reset</b><p class="small">Erase all the answers saved on this device (and in your sync code if you have one).</p><button class="btn" id="reset">↺ Reset my progress</button></div>`;
+    h += `</section>`;
+    // display + reset
+    const tp = themePref();
+    h += `<section class="setts"><div class="sec-h"><h2>Display</h2></div>
+      <div class="seg" role="radiogroup" aria-label="Theme">${[['light', 'Light'], ['dark', 'Black'], ['auto', 'Same as my device']].map(([k, l]) => `<button role="radio" aria-checked="${tp === k}" class="${tp === k ? 'on' : ''}" data-th="${k}">${l}</button>`).join('')}</div>
+      <p class="small">Black is easier on the eyes at night and saves battery on phones.</p>
+      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account.</span></div></section>`;
     $('#app').innerHTML = h;
+    document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
+    document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
     const b = $('#reset');
-    b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again'; setTimeout(() => { b.dataset.c = ''; b.textContent = '↺ Reset my progress'; }, 4000); return; }
+    b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       S = { q: {}, ex: [], pref: S.pref }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
@@ -845,6 +994,8 @@ const EFM2 = (() => {
     const seen = new Set(S.ex.map(e => e.t)); for (const e of c.ex || []) if (!seen.has(e.t)) S.ex.push(e);
     S.ex.sort((x, y) => x.t - y.t);
     S.pref = Object.assign({}, c.pref || {}, S.pref);
+    const lk = new Set((S.log || []).map(x => x[0] + x[1]));
+    S.log = (S.log || []).concat((c.log || []).filter(x => !lk.has(x[0] + x[1]))).sort((a, b) => a[0] - b[0]).slice(-2000);
     S.sum = S.sum || {}; for (const [k, r] of Object.entries(c.sum || {})) { const l = S.sum[k]; if (!l || (r.t || 0) > (l.t || 0)) S.sum[k] = r; }
   }
   // ACCT = uid whose cloud progress was read successfully in this visit; nothing is written to an account before that
@@ -943,6 +1094,13 @@ const EFM2 = (() => {
   }
   function start() {
     load();
+    applyTheme();
+    const tb = $('#themebtn');
+    if (tb) tb.onclick = () => setTheme(DARK ? 'light' : 'dark');
+    if (window.matchMedia) {
+      const mq = matchMedia('(prefers-color-scheme: dark)'), f = () => { if (themePref() === 'auto') { applyTheme(); if (USER) route(); } };
+      mq.addEventListener ? mq.addEventListener('change', f) : mq.addListener && mq.addListener(f);
+    }
     window.addEventListener('hashchange', route);
     document.addEventListener('keydown', keys);
     boot();
