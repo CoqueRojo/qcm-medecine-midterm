@@ -1,0 +1,90 @@
+@where B2 said that filling drives output (Frank–Starling). But what fills the heart? This chapter follows the blood back to the heart and shows, with Guyton's two curves, where the heart and the veins meet. B4 then covers pressure and resistance.
+@story
+# The circulation is inflated
+Blood comes back to the heart because the whole circulation is "inflated" with blood. If you stopped the heart (CO = 0), the pressure would equalise everywhere at about ==7 mmHg==: the [[mean systemic filling pressure]] (Psf, or Pmc) (s11). Venous return is pushed by the difference between Psf and the pressure in the right atrium.
+# The more the heart pumps, the lower the CVP
+The vascular function curve shows the central venous pressure (CVP) produced by each cardiac output (s11). The more the heart pumps, the more it empties the veins, so the CVP falls.
+# Moving the curve
+Psf depends on how much blood there is and how tight the veins are. !!Bleeding lowers it!! (≈ 5 mmHg) and less blood comes back; !!transfusion raises it!! (≈ 9 mmHg) (s14). Tightening the veins (sympathetic venoconstriction) raises it too: the body squeezes its reservoir.
+# Guyton's idea
+Draw two curves on the same graph: what the heart **can pump** for each filling (cardiac function curve) and how much blood **comes back** for each filling (vascular function curve). The real cardiac output is !!where they cross!! (s12).
+# Predict with the curves
+Sympathetic stimulation lifts the heart curve: output rises and the CVP falls, because the stronger heart empties the veins (point A → D, s12). Heart failure lowers and flattens it: output falls and blood backs up, so the CVP rises (s18).
+# Fluid and the failing heart
+Giving fluid to a failing heart moves the return curve up: you gain a little output, but the venous pressure climbs a lot, and that means congestion and pulmonary oedema (s18). Fluid helps an empty tank but drowns a failing pump.
+@chain Where cardiac output settles
+- **Psf** fills the veins (≈ 7 mmHg)
+- **venous return** ∝ Psf − RAP
+- **cardiac curve**: what the heart can pump
+- **vascular curve**: what comes back
+- CO = **where they cross**
+@picture A **bathtub**: the tap is the venous return, the drain is the heart. The water level (CVP) settles where inflow and outflow match. Open the drain wider (stronger heart) and the level falls; block the drain (failing heart) and the level rises.
+@cya
+- Define Psf and give its normal value. What drives venous return?
+- What do haemorrhage, transfusion and venoconstriction do to Psf and to the vascular curve?
+- Where is the cardiac output on Guyton's graph? What happens to CO and CVP with sympathetic stimulation, heart failure, and heart failure + fluid?
+@goal define the mean systemic filling pressure, read the vascular and cardiac function curves, and predict the new cardiac output and CVP when one of them moves.
+@sec The vascular function curve
+key: The heart can only pump what comes back, and blood comes back because the veins are filled to a pressure (Psf).
+cue: Define Psf (Pmc). | What drives venous return? | Haemorrhage vs transfusion?
+tags: []
+fig: S1.1
+- [fc Curve] the **CVP produced by a given CO**: the more the heart pumps, the more it empties the veins → **CVP falls** (s11)
+- [fc Psf / Pmc] **mean systemic (circulatory) filling pressure** = the equilibrium pressure throughout the system when **CO = 0** ≈ ==7 mmHg== (s11)
+- [fc Driver] venous return ∝ **Psf − right atrial pressure**
+| Change (slide 14) | Psf | Curve |
+| **haemorrhage** | **↓ (≈ 5)** | down / left |
+| **transfusion** | **↑ (≈ 9)** | up / right |
+| **venoconstriction** | **↑** | more return |
+@sec Guyton: where the heart meets the veins
+key: CO settles where what the heart can pump meets what comes back.
+cue: Where is the equilibrium? | Sympathetic stimulation? | Heart failure? | Heart failure + fluid?
+tags: []
+fig: S2.1, S2.2
+| Situation | Cardiac curve | New point | CO | CVP |
+| **normal** | | A (5 L/min, CVP ≈ 2) | 5 | ≈ 2 |
+| **sympathetic** (s12) | up | D | [[↑]] | !!↓!! |
+| **heart failure** (s18) | low, flat | B, C | !!↓!! | [[↑]] |
+| **heart failure + fluid** (s18) | low, and vascular curve up | D, E | a little ↑ | [[↑↑]] congestion |
+box trap TRAP:
+  > **Fluid helps an empty tank but drowns a failing pump.**
+@sec What moves venous return
+key: Raise the top (Psf) or lower the bottom (right atrial pressure) and more blood comes back.
+cue: What raises venous return? | What lowers it? | Give 3 causes of a high right atrial pressure.
+tags: []
+| Change | Example | Venous return |
+| **Psf ↑** (more blood or tighter veins) | transfusion, sympathetic venoconstriction | [[↑]] |
+| **Psf ↓** (less blood or wider veins) | haemorrhage, sepsis, anaesthesia | !!↓!! |
+| **RAP ↑** (blood cannot enter the heart) | tamponade, right heart failure, tension pneumothorax | !!↓!! |
+note: {bs BEYOND THE SLIDES} Water flows downhill: venous return = (Psf − RAP) / resistance to venous return.
+@memo
+- Psf = the pressure everywhere when **CO = 0**, ≈ **7 mmHg**. ✗NOT the CVP.
+- Venous return ∝ **Psf − RAP**.
+- Haemorrhage **lowers** Psf; transfusion and venoconstriction **raise** it.
+- CO = where the **cardiac and vascular curves cross**.
+- Sympathetic: CO ↑, **CVP ↓**. Heart failure: CO ↓, **CVP ↑**. ✗NOT CVP ↑ with sympathetic stimulation.
+@trap
+- {tp TRAP} A stronger heart **lowers** the CVP, because it empties the veins faster.
+- {cl CLINIC} Fluids in a failing heart: little gain in output, a big rise in venous pressure → pulmonary oedema (s18).
+@in3 Blood returns to the heart because the circulation is filled to a mean systemic filling pressure (Psf ≈ 7 mmHg, the pressure when CO = 0), and venous return depends on Psf − right atrial pressure; bleeding lowers Psf, transfusion and venoconstriction raise it. Cardiac output settles where the cardiac function curve (what the heart can pump) crosses the vascular function curve (what comes back). Sympathetic stimulation gives more CO and a lower CVP; heart failure gives less CO and a higher CVP, and fluid on a failing heart adds little output but much congestion.
+@cards
+# Venous return
+- The pressure in the circulation when the heart stops is the mean systemic {{filling}} pressure.
+- Normal Psf is about {{7}} mmHg.
+- Venous return depends on Psf minus the {{right atrial}} pressure.
+- The more the heart pumps, the {{lower}} the CVP.
+- Haemorrhage {{lowers}} Psf.
+- Transfusion {{raises}} Psf.
+- Sympathetic {{venoconstriction}} raises Psf.
+- After a haemorrhage Psf falls to about {{5}} mmHg (slide 14).
+# Guyton
+- Cardiac output settles where the cardiac and {{vascular}} function curves cross.
+- Normal point A: CO 5 L/min with a CVP of about {{2}} mmHg.
+- Sympathetic stimulation raises CO and {{lowers}} the CVP.
+- Heart failure lowers CO and {{raises}} the CVP.
+- Fluid in heart failure raises the CVP a lot and causes {{congestion}}.
+# What moves it
+- Sepsis and anaesthesia {{lower}} venous return.
+- Tamponade lowers venous return by raising the {{right atrial}} pressure.
+- A tension {{pneumothorax}} blocks venous return.
+- Fluid helps an empty tank but drowns a failing {{pump}}.

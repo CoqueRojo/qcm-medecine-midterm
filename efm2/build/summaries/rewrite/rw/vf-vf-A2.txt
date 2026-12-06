@@ -1,0 +1,100 @@
+@where A1 showed what is in the jar. Now: what happens when something new appears inside it (a bleed, a tumour, swelling)? The Monro–Kellie rule and the pressure–volume curve answer that, and A3 follows with what high ICP does to blood flow.
+@story
+# The rule
+Monro and Kellie put it simply: !!the total volume inside the skull is fixed!!. It holds brain, blood and CSF, and a rise in any of them raises ICP, unless another one shrinks (s17). As an equation: ΔV brain + ΔV blood + ΔV CSF + ΔV mass = 0 (s18).
+# Making room
+When a mass appears, the skull first uses its spare room: !!CSF is pushed into the spinal canal!! and !!venous blood is squeezed into the jugular veins!! (s18, s24). ICP stays normal. This is the **compensated** phase, and it can hide a serious problem, because the patient may look fine.
+# Running out
+The spare room is small, about ==75 mL== each for CSF and venous blood (s18). Once it is used up there is nowhere left to go, and every extra millilitre raises ICP a lot: the **uncompensated** phase.
+# The curve
+The [[pressure–volume curve]] draws this story (s24–25). First it is flat: volume goes in and ICP barely moves. Then it bends at the "knee", when the spare room is almost gone. Then it shoots up almost vertically, a **nearly exponential** rise.
+# Same ICP, different danger
+Two patients can have the same normal ICP, one on the flat part and one right at the knee. The second has no reserve left: a little more bleeding, oedema or CO₂ and the ICP explodes. So a normal ICP is not always reassuring.
+# Why high ICP harms
+High ICP **lowers the perfusion pressure** (CPP = MAP − ICP), so the brain becomes ischaemic, and it **pushes brain tissue** through the openings of the skull: herniation (s26).
+@chain A growing mass
+- **mass** appears in the skull
+- **CSF** → spinal canal
+- **venous blood** → jugular veins
+- ICP still **normal** (compensated)
+- buffers gone → ICP **shoots up**
+@picture A **full suitcase**. At first you can push in one more pullover by squashing the soft clothes (CSF and venous blood). Once they are flat, a single sock is enough to make it burst.
+@cya
+- State Monro–Kellie in one sentence, and give the only way to lower ICP.
+- What leaves the skull first when a mass grows, and how much room does it give?
+- Draw the pressure–volume curve. Why is a normal ICP not always reassuring?
+@goal state the Monro–Kellie doctrine, explain compensation step by step, read the pressure–volume curve and give the 2 dangers of high ICP.
+@sec The doctrine
+key: Fixed box, three tenants: if one grows, another must move out, or the pressure rises.
+cue: State Monro–Kellie. | Write the equation. | What is the only way to lower ICP?
+tags: [["ex", "◎ asked 1×"]]
+- [fc Box] the cranium is a **fixed-volume space** (s17)
+- [fc Contents] **brain + blood + CSF**
+- [sg Rule] an increase in the volume of **any** of them raises ICP (s17 wording)
+- [tr Treatment] the only way to lower ICP is to **shrink the brain, the blood or the CSF**; every ICP treatment uses this principle (s17)
+note: **ΔV brain + ΔV blood + ΔV CSF + ΔV mass = 0** (s18)
+fig: S1.1
+@sec Compensation, step by step
+key: CSF and venous blood are the buffers; once they are spent, ICP climbs.
+cue: How does the box compensate? | How big are the buffers? | When does it fail?
+tags: []
+flow: a mass appears > **CSF** pushed into the spinal canal > **venous blood** squeezed into the jugulars > ICP **still normal** (compensated) > !buffers used up → ICP **shoots up**
+| State (slide 18) | Contents | ICP |
+| **normal** | venous blood + arterial blood + brain + CSF | normal |
+| **compensated** | a mass appears; venous blood and CSF shrink | **still normal** |
+| **uncompensated** | ≈ ==75 mL== of CSF and ≈ ==75 mL== of venous blood pushed out; nothing left | **raised** |
+- [fc Why these two] CSF and venous blood can change their volume the most to make room for a rise in pressure (s24)
+@sec The pressure–volume curve
+key: Flat while the buffers work, then a knee, then a nearly vertical rise.
+cue: Draw the curve. | What does the knee mean? | Why is a normal ICP not always reassuring?
+tags: [["ex", "◎ asked 1×"]]
+fig: S3.1
+| Part of the curve (s24–25) | What it means |
+| **1 → 2 flat** | the buffers work: volume goes in, ICP barely moves (high compliance) |
+| **2 → 3 knee** | the buffers are almost empty: a small volume → a bigger rise |
+| **3 → 4 steep** | decompensation: a few mL → a **nearly exponential** rise |
+box trap TRAP:
+  > **A normal ICP is not a safe brain.** At the knee, a small bleed, a little oedema or a little CO₂ makes ICP explode.
+@sec Why high ICP is dangerous
+key: High ICP starves the brain of blood and pushes it out of place.
+cue: The 2 effects of high ICP? | Write the formula that links them.
+tags: []
+flow: ICP ↑ > CPP = MAP − ICP ↓ > !**ischaemia** + **herniation**
+- [sg Ischaemia] CPP falls as ICP rises → the brain gets less blood (s26; A3)
+- [sg Herniation] brain tissue is pushed through the openings of the skull (s26–27; A4)
+@extra
+box cwp CHECK WITH PROF:
+  > The Midterm Oct 2023 Q1 key marks both "the volumes are variable" (A) and "the volumes are fixed" (C) as true, and "any rise in CSF raises ICP" (E). Slide 17 supports C and E; slide 24 shows CSF can rise without raising ICP while compensated. Answer as the key, but ask which wording the prof expects.
+@memo
+- The cranium = a **fixed volume**; the contents shift, the total cannot grow.
+- "An increase in the volume of **any** of these will raise ICP" (slide 17 wording).
+- **CSF and venous blood** change volume first (compensation, slide 24). ✗NOT "brain volume never changes".
+- The P–V curve is **not linear**: flat, knee, then nearly exponential. ✗NOT a straight line.
+- More blood → **less** CSF (one goes up, the other goes down). ✗NOT "more blood → more CSF".
+@trap
+- {tp TRAP} A normal ICP does not mean the patient has reserve: at the knee, the next millilitre is dangerous.
+- {cw CHECK WITH PROF} Midterm Oct 2023 Q1: the key accepts both "fixed" and "variable" volumes (see the box above).
+@in3 The skull is a fixed box: brain + blood + CSF (+ any mass) add up to a constant, so if one grows another must leave. CSF (into the spinal canal) and venous blood (into the jugulars) leave first, about 75 mL each, and ICP stays normal (compensated); once they are used up, ICP rises nearly exponentially, the knee of the pressure–volume curve. High ICP lowers CPP (MAP − ICP), causing ischaemia, and pushes the brain into herniation.
+@cards
+# The doctrine
+- The Monro–Kellie doctrine: the cranium is a {{fixed}}-volume space.
+- An increase in the volume of {{any}} of the 3 contents raises ICP.
+- The only way to lower ICP: decrease the volume of brain, blood or {{CSF}}.
+- ΔV brain + ΔV blood + ΔV CSF + ΔV mass = {{0}}.
+# Compensation
+- When a mass grows, CSF is pushed into the {{spinal canal}}.
+- When a mass grows, venous blood is squeezed into the {{jugular}} veins.
+- While the buffers work, ICP stays normal: the {{compensated}} phase.
+- Each buffer (CSF, venous blood) gives about {{75}} mL of room.
+- Once the buffers are used up, ICP rises: the {{uncompensated}} phase.
+- The two contents best able to change their volume: CSF and {{venous blood}}.
+# The curve
+- At first the pressure–volume curve is {{flat}}: volume goes in, ICP barely moves.
+- The bend of the curve where the reserve runs out is the {{knee}}.
+- After the knee, ICP rises in a nearly {{exponential}} way.
+- The pressure–volume relationship is {{not}} linear.
+- A normal ICP at the knee of the curve leaves no {{reserve}}.
+# Danger
+- CPP = MAP − {{ICP}}.
+- High ICP lowers CPP and causes cerebral {{ischaemia}}.
+- High ICP pushes brain tissue through the skull openings: {{herniation}}.

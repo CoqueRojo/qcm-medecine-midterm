@@ -1,0 +1,99 @@
+@where B1–B4 defined shock and its physics. Now: what happens inside the starving cell, how the body fights back, and what you see at the bedside. B6–B8 then take the 4 types of shock one by one.
+@story
+# The cell switches to plan B
+Without enough oxygen, cells switch to [[anaerobic metabolism]]: glucose → pyruvate → **lactate** (s20). It is a poor backup: about ==2 ATP== per glucose instead of ==30–36==. Lactate builds up, the pH falls (lactic acidosis), the cell pumps fail, and cells die: organ failure.
+# Why lactate matters
+A **lactate above 2 mmol/L** means the cells are under-perfused, even when the blood pressure is still normal. A falling lactate means the treatment is working (s20).
+# The fast defence: nerves
+Within **seconds**, the baroreceptors of the **carotid sinus** and the **aortic arch** sense the fall in pressure, and the brainstem fires the sympathetic system (s21): the heart beats faster and harder, the arterioles tighten (SVR ↑) and the veins tighten (Psf ↑ → venous return ↑).
+# The slow defence: hormones
+Over **minutes to hours**, hormones take over: adrenaline and noradrenaline, the renin–angiotensin–aldosterone system and ADH (vasopressin). They tighten the vessels further and keep salt and water (s21).
+# Choosing who gets blood
+The body sends the blood away from the skin, the gut and the kidneys to protect the !!brain and heart!! (s21). That is why a bleeding patient is **fast, pale, cold and thirsty**: you are watching compensation.
+# Three windows, three stages
+At the bedside look through three windows (s22): the **skin** (cold, mottled, capillary refill > 3 s), the **kidney** (urine < 0.5 mL/kg/h) and the **brain** (confusion, coma). Hypotension (MAP < 65 mmHg) often comes **late**. Shock runs through 3 stages: compensated, decompensated, irreversible (s23); the aim is to act in the first.
+@chain Haemorrhage, the body's answer
+- BP falls → baroreceptors fire **less**
+- vasomotor centre → **sympathetic ↑**
+- HR ↑, contractility ↑, **arterioles + veins constrict**
+- hormones: adrenaline, **RAAS, ADH**
+- blood sent to **brain + heart**
+@picture Compensation is a company in crisis that **closes its side branches** (skin, gut, kidney) to keep the head office (brain, heart) running. It works for a while, but the branches cannot stay closed for ever.
+@cya
+- Why does lactate rise in shock, and what value is abnormal? How many ATP does anaerobic metabolism give?
+- What happens in the first seconds of a haemorrhage, and over the next hours? Which organs are protected?
+- Name the 3 bedside windows and their signs. Which sign is often late? What are the 3 stages?
+@goal explain the lactate rise in shock, describe the baroreflex and the hormonal defence, list the bedside signs of hypoperfusion and the 3 stages of shock.
+@sec When the oxygen runs out
+key: Without O₂ the cell makes little energy and a lot of lactate; lactate shows the starving even when the BP is normal.
+cue: What happens in the cell? | How many ATP? | The lactate threshold? | What does a falling lactate mean?
+tags: [["ex", "◎ asked 2×"]]
+flow: **hypoperfusion** > **anaerobic**: glucose → pyruvate → lactate > **≈ 2 ATP** instead of 30–36 > **lactic acidosis**: lactate > 2 mmol/L, pH ↓ > !cell pumps fail → **organ failure**
+- [sg Lactate] raised lactate → cells under-perfused, **even when the BP is still normal** (s20)
+- [tr Follow-up] a **falling lactate** means the treatment is working
+@sec The body fights back
+key: Nerves in seconds, hormones over hours, and blood diverted to the brain and heart.
+cue: Where are the baroreceptors? | The fast vs the slow response? | Which organs are protected, and at whose cost?
+tags: [["ex", "◎ asked 1×"]]
+fig: S2.1
+| When (slide 21) | How |
+| **seconds: nerves** | baroreflex → HR ↑, contractility ↑, arteriolar constriction (SVR ↑), venoconstriction (Psf ↑ → venous return ↑) |
+| **minutes–hours: hormones** | adrenaline / noradrenaline, **renin–angiotensin–aldosterone**, **ADH** (vasopressin) → vasoconstriction + salt and water kept |
+| **priority** | flow diverted away from the **skin, gut and kidneys** → **brain + heart** protected |
+- [fc Sensors] the baroreceptors of the **carotid sinus** and **aortic arch** sense the fall in pressure → sympathetic output ↑ (s21)
+box mn MNEMONIC:
+  > A bleeding patient is **fast, pale, cold and thirsty**: "that is compensation you can see" (s21).
+@sec Seeing shock at the bedside
+key: Look at the skin, the urine and the mind; the low blood pressure comes late.
+cue: The 3 windows and their signs? | The vital signs? | Which sign is late?
+tags: []
+| Window (slide 22) | Sign of hypoperfusion |
+| **skin** | cold, pale or mottled extremities · capillary refill **> 3 s** |
+| **kidney** | oliguria: urine **< 0.5 mL/kg/h** |
+| **brain** | confusion, agitation, drowsiness, coma |
+| **vital signs** | tachycardia (compensation) · tachypnoea (acidosis, low O₂) · lactate > 2 mmol/L · **hypotension, MAP < 65 mmHg: often late** |
+@sec From compensation to collapse
+key: Compensated, then decompensated, then irreversible: act while the reflexes still hold.
+cue: The 3 stages and what you see in each?
+tags: []
+| Stage (slide 23) | What you see |
+| **1 · compensated** | the reflexes hold the pressure: tachycardia, cool skin, **BP may be normal** |
+| **2 · decompensated** | the reflexes are overwhelmed: **BP falls, lactate rises**, organs start to fail |
+| **3 · irreversible** | cell death and organ failure continue **even if the circulation is restored** |
+@memo
+- Metabolic acidosis in shock = ↓ O₂ delivery → **anaerobic metabolism** → ↑ **lactic acid** (> 2 mmol/L). ✗NOT ketoacids, ✗NOT vomiting, ✗NOT ↑ bicarbonate reabsorption.
+- Compensation after haemorrhage: **baroreceptors** → sympathetic → **peripheral vasoconstriction**; **RAAS, ADH** → salt and water kept.
+- The kidney makes **less** urine: oliguria < 0.5 mL/kg/h. ✗NOT polyuria.
+- Hypotension (MAP < 65) is a **late** sign. ✗NOT the first sign.
+- Anaerobic: **≈ 2 ATP** per glucose. ✗NOT 30–36 (that is aerobic).
+@trap
+- {tp TRAP} A normal BP with a high lactate is still shock (compensated).
+- {tp TRAP} In stage 3, restoring the circulation no longer stops the organ failure.
+@in3 Without enough oxygen the cell turns to anaerobic metabolism (≈ 2 ATP instead of 30–36), lactate rises above 2 mmol/L and the pH falls, even while the BP is normal; a falling lactate shows the treatment works. Within seconds the baroreflex (carotid sinus, aortic arch) raises the heart rate, contractility and vascular tone, then hormones (adrenaline, RAAS, ADH) tighten vessels and keep salt and water, sending blood to the brain and heart. Look at the skin (cold, refill > 3 s), the kidney (urine < 0.5 mL/kg/h) and the brain (confusion); hypotension is late, and shock runs from compensated to decompensated to irreversible.
+@cards
+# The cell
+- Without enough O₂, cells switch to {{anaerobic}} metabolism.
+- Anaerobic metabolism turns pyruvate into {{lactate}}.
+- Anaerobic metabolism gives about {{2}} ATP per glucose.
+- Aerobic metabolism gives about {{30–36}} ATP per glucose.
+- A lactate above {{2}} mmol/L means cells are under-perfused.
+- A raised lactate can be present even when the blood pressure is {{normal}}.
+- A {{falling}} lactate means the treatment is working.
+# Compensation
+- The baroreceptors are in the carotid sinus and the aortic {{arch}}.
+- The nervous response to a fall in pressure comes within {{seconds}}.
+- The baroreflex raises the SVR by constricting the {{arterioles}}.
+- Venoconstriction raises Psf and so the venous {{return}}.
+- The hormonal response comes over minutes to {{hours}}.
+- The hormones of compensation: adrenaline, renin–angiotensin–aldosterone and {{ADH}}.
+- In shock, flow is diverted to protect the brain and the {{heart}}.
+- The bleeding patient is fast, pale, cold and {{thirsty}}.
+# Bedside
+- Capillary refill in shock is longer than {{3}} seconds.
+- Oliguria = urine below {{0.5}} mL/kg/h.
+- Hypotension in shock = MAP below {{65}} mmHg.
+- Hypotension is often a {{late}} sign of shock.
+# Stages
+- In compensated shock the BP may be {{normal}}.
+- In decompensated shock the BP falls and the {{lactate}} rises.
+- In irreversible shock organ failure continues even if the circulation is {{restored}}.

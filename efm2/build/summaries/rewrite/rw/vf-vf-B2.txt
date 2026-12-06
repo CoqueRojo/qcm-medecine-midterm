@@ -1,0 +1,95 @@
+@where B1 said oxygen delivery = cardiac output × O₂ content. So what decides how much the heart pumps? This chapter gives the 4 determinants and the Frank–Starling law; B3 then shows how the veins bring the blood back.
+@story
+# Beats times volume
+Cardiac output is the number of beats per minute times the volume of each beat: **CO = HR × SV** (s9). About 70 beats × 70 mL ≈ ==5 L/min==.
+# Four determinants
+The stroke volume depends on [[preload]] (how full the ventricle is before it contracts), [[contractility]] (how strongly it squeezes) and [[afterload]] (what it has to push against). Add the heart rate and you have the 4 determinants of CO (s10). Preload and afterload are the **coupling factors**: they link the heart to the vessels.
+# Each one can fail
+Each determinant has a typical failure (s9): extreme bradycardia or tachycardia, such as a complete **heart block** (rate); a **haemorrhage** that empties the ventricle (preload); a **myocardial infarction** that weakens the pump (contractility); a **massive pulmonary embolism** that overloads the right ventricle (afterload).
+# Stretch to squeeze
+The [[Frank–Starling law]]: the more the ventricle is filled (end-diastolic volume), the more strongly it beats (s16–17). Stretching the fibres puts actin and myosin in their best overlap. It works !!up to a point!!.
+# Along the curve or a new curve
+Frank–Starling is moving **along** the curve: more filling, more output. Contractility (sympathetic stimulation, inotropes) moves the **whole curve up**: more output for the same filling (s17). A failing heart has a curve that is lower and flatter (s18).
+# What shifts the curve
+A higher heart rate, more contractility or a lower afterload shift the cardiac function curve **up**; a lower heart rate, damaged muscle or a higher afterload shift it **down** (s13).
+@chain Haemorrhage lowers cardiac output
+- blood is **lost**
+- **venous return ↓**
+- **preload ↓** (less filling)
+- **stroke volume ↓** (Frank–Starling)
+- **CO ↓** (HR rises to compensate)
+@picture Frank–Starling is a **rubber band**: stretch it more and it snaps back harder, until you stretch it too far. Contractility is swapping it for a **thicker band**: the same stretch now gives a harder snap.
+@cya
+- Give the formula of CO and its 4 determinants, with one disease that makes each fail.
+- State the Frank–Starling law and its cellular basis.
+- How does a rise in contractility differ from Frank–Starling on the graph?
+@goal list the 4 determinants of cardiac output with an example of each failing, explain the Frank–Starling law, and tell it apart from a change in contractility.
+@sec Cardiac output
+key: How much the heart pumps per minute = beats × volume of each beat.
+cue: The formula of CO? | The 4 determinants? | Which two are the coupling factors?
+tags: [["ex", "◎ asked 2×"]]
+fig: S1.1
+| Determinant (slide 10) | Meaning (slide 9) | Fails in |
+| **heart rate** | beats per minute | extreme brady- or tachycardia, e.g. **complete heart block** |
+| **preload** | filling / stretch of the ventricle before it contracts | **haemorrhage** |
+| **contractility** | strength of the squeeze (inotropy) | **myocardial infarction** |
+| **afterload** | the resistance the ventricle ejects against | **massive pulmonary embolism** |
+- [fc Formula] **CO = HR × SV** ≈ 70 × 70 mL ≈ 5 L/min
+- [fc Coupling] **preload + afterload** link the heart to the vessels; HR + contractility are the cardiac factors (s10)
+box mn MNEMONIC:
+  > **"Rate · Fill · Squeeze · Push-against"**: heart rate, preload, contractility, afterload.
+@sec Frank–Starling: stretch to squeeze
+key: More filling stretches the fibres to their best actin–myosin overlap, so the beat is stronger, up to a point.
+cue: State Frank–Starling. | Its cellular basis? | Frank–Starling vs inotropy?
+tags: []
+fig: S2.1
+flow: ↑ filling (EDV) > fibres stretched > optimal actin–myosin overlap > !stronger beat (↑ SV)
+| | Frank–Starling | Inotropy (contractility) |
+| **cause** | more **filling** | sympathetic stimulation, inotropes (dobutamine) |
+| **on the graph** | moves **along** the curve | moves the **whole curve up** |
+| **type** | intrinsic: depends on the fibre length | extrinsic: same length, more force |
+- [fc Definition] increased end-diastolic volume → increased stroke volume, **up to a point** (s17)
+- [sg Failure] moderate and serious heart failure: lower, flatter curves (s18)
+@sec Shifting the cardiac function curve
+key: Anything that helps the pump shifts the curve up; anything that hinders it shifts it down.
+cue: What shifts the cardiac curve up? | What shifts it down?
+tags: []
+| Factor (slide 13) | Curve up / left (more CO for the same filling) | Curve down / right (less CO) |
+| **heart rate** | ↑ | ↓ |
+| **contractility** | ↑ | ↓ (damaged muscle) |
+| **afterload** | ↓ | ↑ |
+@extra
+box cwp CHECK WITH PROF:
+  > The Mock Q9 key counts **blood volume** as a determinant of CO. Slide 10 gives 4 factors (HR, preload, contractility, afterload); blood volume acts **through preload** (slide 3). Accept it, as the key does.
+@memo
+- Determinants (slide 10): **heart rate, preload, contractility, afterload** → CO = HR × **SV**. ✗NOT the respiratory rate.
+- Haemorrhage: blood loss → ↓ venous return → ↓ preload → ↓ stroke volume → ↓ CO (slide 33). ✗NOT "a decreased heart rate" (HR rises).
+- Frank–Starling = moving **along** the curve. ✗NOT a shift of the whole curve (that is contractility).
+- A higher afterload **lowers** CO. ✗NOT raises it.
+@trap
+- {tp TRAP} Blood volume is not one of the 4 factors of slide 10, but the Mock key accepts it because it acts through preload.
+- {tp TRAP} In a haemorrhage the heart rate goes **up**, not down: the fall in CO comes from the stroke volume.
+@in3 CO = HR × SV ≈ 5 L/min, set by 4 determinants: heart rate, preload, contractility and afterload (preload and afterload are the coupling factors), which fail in heart block, haemorrhage, myocardial infarction and massive pulmonary embolism. Frank–Starling: more filling stretches the fibres to their best actin–myosin overlap and gives a stronger beat, up to a point, a move along the curve. Contractility (sympathetic, inotropes) moves the whole curve up; a lower afterload or a faster rate shift it up too, while heart failure lowers and flattens it.
+@cards
+# Determinants
+- CO = heart rate × {{stroke volume}}.
+- 70 beats × 70 mL ≈ {{5}} L/min.
+- The 4 determinants of CO: heart rate, preload, contractility and {{afterload}}.
+- The coupling factors are preload and {{afterload}}.
+- The filling of the ventricle before it contracts is the {{preload}}.
+- The resistance the ventricle ejects against is the {{afterload}}.
+- A complete heart block lowers CO through the {{heart rate}}.
+- A haemorrhage lowers CO through the {{preload}}.
+- A myocardial infarction lowers CO through the {{contractility}}.
+- A massive pulmonary embolism lowers CO through the {{afterload}} on the right ventricle.
+# Frank–Starling
+- Frank–Starling: increased end-diastolic volume leads to increased {{stroke volume}}.
+- Frank–Starling works only up to a {{point}}.
+- Stretching cardiac fibres gives an optimal {{actin–myosin}} overlap.
+- Frank–Starling is a move {{along}} the cardiac function curve.
+- Sympathetic stimulation moves the whole curve {{up}}.
+- Heart failure makes the cardiac function curve lower and {{flatter}}.
+# Shifts
+- A decreased afterload shifts the cardiac function curve {{up}}.
+- An increased afterload shifts the cardiac function curve {{down}}.
+- In haemorrhage, the heart rate {{rises}}.

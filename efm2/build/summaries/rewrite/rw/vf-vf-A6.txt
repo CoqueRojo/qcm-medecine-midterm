@@ -1,0 +1,111 @@
+@where The last chapter of the neural part. Monro–Kellie (A2) said the only way to lower ICP is to shrink one content; every treatment in the lecture follows that idea. It also covers how ICP is measured and the vicious circle after brain trauma.
+@story
+# Feed the brain first
+Start by supporting **oxygen and blood pressure** (s39). Remember CPP = MAP − ICP: letting the BP fall is as bad as letting the ICP rise. Add nothing that brings water into the brain: !!no hypotonic fluids!!. Sedate, and paralyse if the patient is intubated, so that ICP does not climb further; monitor the vitals and ECG.
+# Less blood
+To shrink the **blood**: raise the **head of the bed above 30°** so venous blood drains out (s40); give a **short** hyperventilation (less CO₂ narrows the brain vessels); an induced **propofol coma** or **hypothermia** lowers the brain's needs, and so its blood flow (s42–43).
+# Less brain
+To shrink the **brain**: [[mannitol]] or **hypertonic saline** make the blood more concentrated, so water moves from the brain into the vessels (s40). Watch the sodium and keep the patient euvolaemic. **Steroids** help only vasogenic oedema, the oedema of brain tumours (s43).
+# Less CSF
+To shrink the **CSF**: [[acetazolamide]], a diuretic, lowers its production (s42); a ventricular drain or a [[shunt]] removes it (s46–47).
+# Remove the mass
+**Surgery** (craniotomy, or ventriculostomy to drain blood and CSF) is the only !!definitive!! treatment of a space-occupying lesion; everything else buys time (s46). For an acute **epidural** haematoma in a patient who is getting worse, even a bur hole ([[trephination]]) improves the outcome (s44).
+# The vicious circle of TBI
+After brain trauma, autoregulation is lost (s48). Low pressure gives ischaemia and **cytotoxic** oedema; high pressure damages the barrier and gives **vasogenic** oedema. Both raise ICP, which lowers CPP again. Treatment tries to break this circle.
+@chain Lowering ICP, compartment by compartment
+- support **O₂ + BP**, no hypotonic fluids
+- **blood ↓**: head > 30°, short hyperventilation, coma, cooling
+- **brain ↓**: mannitol, hypertonic saline (steroids: tumour)
+- **CSF ↓**: acetazolamide, drain, shunt
+- **mass**: surgery = definitive
+@picture An **overloaded jar**: you can pour out water (drain the CSF), squeeze the sponge (mannitol), slow the tap (head up, less CO₂), or take out the stone (surgery). Only taking out the stone solves the problem for good.
+@cya
+- Give one treatment for each compartment and say how it works.
+- When do steroids work? Why is surgery called definitive?
+- Name 2 invasive and 2 non-invasive ways to monitor ICP.
+@goal link each treatment of raised ICP to the compartment it shrinks, name the ways to monitor ICP, and explain the vicious circle after TBI.
+@sec First steps
+key: Protect what feeds the brain (O₂, BP) and add no water.
+cue: The first things to do? | Which fluid must you avoid? | Why sedate?
+tags: []
+| Initial management (slide 39) | Why |
+| **support oxygenation and BP** | CPP = MAP − ICP: a low BP starves the brain |
+| **sedation ± paralysis** (if intubated) | prevents further rises in ICP |
+| **close monitoring** of vitals and ECG | spot any change early |
+| !!avoid hypotonic fluids!! | they worsen brain oedema |
+@sec Every treatment = Monro–Kellie
+key: Each treatment shrinks one content of the skull.
+cue: Match each treatment to the compartment it shrinks. | How does mannitol work? | When do steroids work?
+tags: [["ex", "◎ asked 3×"]]
+| Shrinks | Treatment | How it works (slides 40–47) |
+| **blood** | **head of the bed > 30°** | venous blood drains out of the skull |
+| **blood** | **hyperventilation** (short only) | PaCO₂ ↓ → vessels constrict → CBF ↓ |
+| **blood** | **induced coma** (propofol) · **hypothermia** | lower metabolism (and sympathetic activity) → CBF ↓, ICP ↓ |
+| **brain** | **mannitol**, **hypertonic saline** | osmotic gradient: water moves from the brain into the vessels (watch Na⁺, keep euvolaemia) |
+| **brain** | **steroids** | only **vasogenic** oedema (tumours): stabilise membranes, restore permeability, ↓ CSF |
+| **CSF** | **acetazolamide** | a diuretic that ↓ CSF production |
+| **CSF** | ventricular drain, **shunt** | drains CSF (hydrocephalus) |
+| **mass** | **craniotomy**, ventriculostomy, trephination (bur hole) | removes it = the **definitive** treatment |
+- [tr Also] anticonvulsants if seizures · antipyretics if fever · **glucose control** to avoid cellular oedema (s42–43)
+box mn MNEMONIC:
+  > Ask **"which tenant can I evict?"** Blood: tilt the head, blow off CO₂, put the brain to sleep or cool it. Brain: pull water out (mannitol). CSF: make less (acetazolamide) or drain it. Mass: cut it out.
+@sec Monitoring ICP
+key: Invasive methods measure (and can drain); non-invasive ones estimate.
+cue: Two invasive methods? | Three non-invasive methods? | What makes the small and big waves of the ICP trace?
+tags: [["ex", "◎ asked 1×"]]
+| Type | Methods (slides 22–23) |
+| **invasive** | **ventriculostomy / extraventricular drain** (measures and drains) · intraparenchymal probe |
+| **non-invasive** | **ultrasound of the optic nerve sheath diameter** (ONSD) · **transcranial Doppler** |
+- [fc Waveform] small, fast pulses come from the **heart**; larger, slower waves from **breathing**; ICP is fully described only by both the baseline and the pulses (s23)
+note: ✗NOT "MAP in the carotid": that is not an ICP monitor (exam distractor).
+@sec The vicious circle after brain trauma
+key: Without autoregulation, both low and high pressure end in oedema, and oedema raises ICP again.
+cue: Why does ischaemia raise ICP? | Which oedema comes from low pressure, and which from high pressure?
+tags: []
+fig: S3.1
+flow: TBI > autoregulation lost > low pressure → **ischaemia** → cytotoxic oedema · high pressure → **BBB damage** → vasogenic oedema > ICP ↑ > !CPP ↓ → more ischaemia
+- [sg Take-home] ischaemia from raised ICP and reduced CPP causes more swelling, which raises ICP further (s49)
+@extra
+box cwp CHECK WITH PROF:
+  > Slide 40 says hyperventilation "**increases**" CBF. Physiology says the reverse: low CO₂ → vasoconstriction → **CBF ↓** → ICP ↓, and slide 41 agrees.
+box cwp CHECK WITH PROF:
+  > The midterm Q15 applies trephination to a **subdural** haematoma; slide 44 describes it for an acute **epidural** haematoma (slide 45: emergency surgical decompression in general).
+box clin CLINIC:
+  > Acute **epidural haematoma** + getting worse (falling consciousness, **anisocoria**, hemiparesis) → **trephination** improves short- and long-term outcome (s44).
+@memo
+- DO: **mannitol**, hypertonic saline, **induced coma** (propofol), **acetazolamide**, **head of bed > 30°**, trephination or surgery for a haematoma, anticonvulsants if seizures.
+- ✗NOT **hypoventilation** (CO₂ ↑ → ICP ↑).
+- ✗NOT **hypotonic** fluids, ✗NOT a **strict supine** position, ✗NOT **isotonic** saline as an ICP treatment.
+- ✗NOT a **shunt** for a subdural haematoma (shunts are for hydrocephalus).
+- Monitors: transcranial Doppler, ventriculostomy / extraventricular drain, ultrasound of the optic nerve sheath. ✗NOT MAP in the carotid.
+@trap
+- {tp TRAP} Steroids help only **vasogenic** oedema (tumours), not the cytotoxic oedema of a stroke.
+- {cw CHECK WITH PROF} Slide 40 writes that hyperventilation increases CBF: learn that it **decreases** it (see the box above).
+@in3 Support oxygen and blood pressure, sedate, and avoid hypotonic fluids, then shrink a compartment: less blood (head of the bed above 30°, short hyperventilation, propofol coma, hypothermia), less brain (mannitol, hypertonic saline; steroids only for the vasogenic oedema of tumours), less CSF (acetazolamide, drain, shunt), and remove the mass by surgery, the only definitive treatment. ICP is monitored invasively (ventriculostomy, probe) or not (optic nerve sheath ultrasound, transcranial Doppler). After TBI, lost autoregulation turns both low and high pressure into oedema, which raises ICP and lowers CPP again.
+@cards
+# First steps
+- The first support for raised ICP: oxygenation and {{blood pressure}}.
+- In raised ICP, avoid {{hypotonic}} fluids.
+- Intubated patients get sedation and {{paralytic}} agents to prevent rises in ICP.
+# Shrink the blood
+- Raise the head of the bed above {{30}}°.
+- The head-up position promotes {{venous}} drainage from the skull.
+- Hyperventilation lowers PaCO₂, which {{constricts}} the cerebral vessels.
+- Hypoventilation {{raises}} ICP.
+- Induced coma uses {{propofol}}.
+- Hypothermia decreases CBF, ICP and {{metabolism}}.
+# Shrink the brain
+- Mannitol creates an {{osmotic}} gradient that pulls water out of the brain.
+- With hypertonic saline, monitor the serum {{sodium}}.
+- Steroids help only {{vasogenic}} oedema.
+- Blood {{glucose}} control helps avoid cellular oedema.
+# Shrink the CSF
+- {{Acetazolamide}} is a diuretic that decreases CSF production.
+- Hydrocephalus is treated with a {{shunt}}.
+# Mass and monitoring
+- Operative management is the {{definitive}} treatment of a space-occupying lesion.
+- Trephination is a bur hole, described for an acute {{epidural}} haematoma.
+- An extraventricular drain both measures ICP and drains {{CSF}}.
+- Two non-invasive ICP monitors: optic nerve sheath ultrasound and transcranial {{Doppler}}.
+- On the ICP trace, the small fast pulses come from the {{heart}}.
+- After TBI, autoregulation is {{lost}}.

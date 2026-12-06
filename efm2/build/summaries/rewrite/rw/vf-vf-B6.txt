@@ -1,0 +1,99 @@
+@where B5 showed the cell and the body in shock. Now the 4 types: each one is the failure of one element of the circuit (B1), and 3 numbers tell them apart. This chapter gives the fingerprint table and the first two shocks, hypovolaemic and cardiogenic; B7 covers distributive and obstructive.
+@story
+# A fingerprint in 3 numbers
+Look at the **cardiac output** (the flow), the **CVP** (how full the veins are, a stand-in for preload) and the **SVR** (how tight the vessels are) (s32). Together they make a fingerprint for each shock.
+# Rule 1: the SVR
+In 3 of the 4 shocks the flow falls and the body tightens its vessels, so the SVR is **high**. Only in [[distributive shock]] is the SVR **low**, because the vessels are the problem (s32).
+# Rule 2: the CVP
+The CVP tells you whether the tank is **empty** (low CVP) or whether blood is **backing up** behind a problem in the pump or the path (high CVP) (s32).
+# Hypovolaemic: the empty tank
+In [[hypovolaemic shock]] blood, plasma or water is lost: haemorrhage, severe diarrhoea and vomiting, extensive burns, severe dehydration (s33). Less volume → lower Psf → less venous return → less preload → less stroke volume → less output. In haemorrhage the fall in Hb also lowers CaO₂: a **double hit** on O₂ delivery.
+# Cardiogenic: the failing pump
+In [[cardiogenic shock]] the heart is full but cannot eject: a weak muscle (myocardial infarction, myocarditis, drug toxicity), a rhythm disorder (high-grade AV block, very fast tachycardias), or a mechanical failure (acute mitral or aortic regurgitation, septal rupture, intracardiac thrombus) (s34). Output falls and blood backs up: high right atrial pressure, congestion.
+# A vicious circle
+In cardiogenic shock the plateau of the cardiac output curve falls. The low BP lowers the coronary perfusion, which means more ischaemia and a weaker pump: !!a vicious circle!! (s34).
+@chain Hypovolaemic shock
+- **volume loss** (bleeding, burns, diarrhoea)
+- **Psf ↓**
+- **venous return ↓**
+- **preload ↓** → SV ↓
+- **CO ↓** (+ Hb ↓ in bleeding)
+@picture **Hypovolaemic**: the car has run out of petrol. **Cardiogenic**: the tank is full but the engine is broken, and fuel backs up in the pipes. In both the car stops, but a full tank of petrol only helps the first one.
+@cya
+- Give the CO / CVP / SVR fingerprint of the 4 shocks. Which shock is the only one with a low SVR?
+- Give the chain and 4 causes of hypovolaemic shock. Why is a haemorrhage a double hit?
+- Give 3 groups of causes of cardiogenic shock and explain its vicious circle.
+@goal give the CO / CVP / SVR fingerprint of the 4 shocks, and the mechanism and causes of hypovolaemic and cardiogenic shock.
+@sec The haemodynamic fingerprint
+key: Three numbers identify any shock: the flow (CO), the filling (CVP) and the vessel tone (SVR).
+cue: The fingerprint of each shock? | The only one with a low SVR? | What does a high CVP mean?
+tags: []
+| Shock (slide 32) | Image | CO | Preload (CVP) | SVR | Skin |
+| **hypovolaemic** | empty tank | !!↓!! | !!↓!! | [[↑]] | cold |
+| **cardiogenic** | failing pump | !!↓!! | [[↑]] | [[↑]] | cold |
+| **distributive** | pipes too wide | ↑ or normal | ↓ or normal | !!↓!! | **warm** (early) |
+| **obstructive** | blocked path | !!↓!! | [[↑]] (tamponade, PE, pneumothorax) | [[↑]] | cold |
+box mn MNEMONIC:
+  > **Rule 1**: only distributive has a **LOW SVR** (the others tighten their vessels to make up for a low CO). **Rule 2**: CVP **low** = empty tank; CVP **high** = blood backing up (pump or path).
+note: Neck veins in the cases of slide 39: **flat** in a bleeding patient (case A), **distended** with crackles in cardiogenic shock (case B), **distended with clear lungs** in tamponade (case D).
+@sec Hypovolaemic shock: the empty tank
+key: Not enough blood: the veins are less full, less blood returns, so the heart has less to pump.
+cue: The chain? | The 4 causes? | Why a double hit in haemorrhage? | Which way does the venous return curve move?
+tags: [["ex", "◎ asked 2×"]]
+flow: **volume loss** > **Psf ↓** > **venous return ↓** > **preload ↓ → SV ↓** > !**CO ↓**
+| Cause (slide 33) | Examples |
+| **haemorrhage** | trauma, GI bleeding, ruptured ectopic pregnancy |
+| **GI losses** | severe diarrhoea and vomiting |
+| **plasma loss** | extensive burns |
+| **water loss** | severe dehydration |
+- [fc Curve] the venous return curve shifts **down and left** (s33)
+- [sg Double hit] in haemorrhage, the fall in Hb also lowers CaO₂: less flow **and** less O₂ in each litre (s33)
+- [cs Signs] **tachycardia**, **hypotension**, cold extremities, thirst, oliguria, flat neck veins
+note: {bs BEYOND THE SLIDES} The exam also accepts **dry mucous membranes** as a sign of hypovolaemia.
+@sec Cardiogenic shock: the failing pump
+key: The heart is full but cannot eject: the output falls and blood backs up behind it.
+cue: The chain? | The 3 groups of causes? | The vicious circle?
+tags: []
+fig: S3.1
+flow: **heart damage** > **contractility ↓** > **SV, CO ↓** > back-up: **RAP ↑**, congestion > !**low perfusion**
+| Group (slide 34) | Causes |
+| **muscle** (↓ contractility) | **myocardial infarction**, myocarditis, drug toxicity |
+| **rhythm** | high-grade AV block, very fast tachycardias |
+| **mechanical** | acute mitral or aortic regurgitation, septal rupture, intracardiac thrombus |
+- [sg Vicious circle] the plateau of the cardiac output curve falls → low BP → ↓ coronary perfusion → **more ischaemia** → weaker pump (s34)
+- [cs Signs] cold skin, **distended neck veins**, **crackles** in both lungs (case B, s39)
+@memo
+- Only **distributive** shock has a low SVR. ✗NOT cardiogenic.
+- Hypovolaemic: CO ↓, **CVP ↓**, SVR ↑. Cardiogenic: CO ↓, **CVP ↑**, SVR ↑.
+- Hypovolaemia signs: **tachycardia, hypotension**, cold extremities, thirst, oliguria. ✗NOT warm extremities (that is early distributive shock).
+- Haemorrhage = **double hit**: less flow + less Hb.
+- Cardiogenic causes: muscle (**MI**), rhythm (**AV block**), mechanics (**valve, septum**).
+@trap
+- {tp TRAP} Cardiogenic and obstructive shocks share the same numbers (CO ↓, CVP ↑, SVR ↑): tell them apart by the lungs (crackles in cardiogenic, clear in tamponade or tension pneumothorax).
+- {cl CLINIC} Slide 39 case A: a 25-year-old motorcyclist with a femur fracture, HR 128, BP 100/70, cold pale skin, flat neck veins → hypovolaemic shock with a still-normal BP.
+@in3 Three numbers identify a shock: hypovolaemic (CO ↓, CVP ↓, SVR ↑), cardiogenic (CO ↓, CVP ↑, SVR ↑), distributive (CO ↑ or normal, CVP ↓ or normal, SVR ↓, the only low SVR, warm skin early) and obstructive (CO ↓, CVP ↑, SVR ↑). Hypovolaemic shock is the empty tank (haemorrhage, GI losses, burns, dehydration): volume ↓ → Psf ↓ → venous return ↓ → preload ↓ → CO ↓, with a double hit in bleeding. Cardiogenic shock is the failing pump (MI, rhythm disorder, valve or septal rupture): CO falls, blood backs up, and the low BP lowers the coronary flow in a vicious circle.
+@cards
+# Fingerprint
+- The 3 numbers of the shock fingerprint: CO, {{CVP}} and SVR.
+- The only shock with a low SVR is {{distributive}} shock.
+- A low CVP means the tank is {{empty}}.
+- A high CVP means blood is {{backing up}} behind the pump or the path.
+- Hypovolaemic shock: CO ↓, CVP {{↓}}, SVR ↑.
+- Cardiogenic shock: CO ↓, CVP {{↑}}, SVR ↑.
+- Distributive shock: CO ↑ or normal, SVR {{↓}}.
+- Early distributive shock gives {{warm}} skin.
+# Hypovolaemic
+- Hypovolaemic shock = the {{empty tank}}.
+- In hypovolaemic shock, the volume loss lowers the {{Psf}}.
+- Extensive burns cause hypovolaemic shock by losing {{plasma}}.
+- A ruptured {{ectopic}} pregnancy can cause haemorrhagic shock.
+- In haemorrhage, the fall in Hb is a {{double}} hit on O₂ delivery.
+- In hypovolaemic shock the neck veins are {{flat}}.
+- In hypovolaemic shock the venous return curve shifts down and {{left}}.
+# Cardiogenic
+- Cardiogenic shock = the failing {{pump}}.
+- The commonest muscle cause of cardiogenic shock: {{myocardial infarction}}.
+- A rhythm cause of cardiogenic shock: high-grade {{AV block}}.
+- Mechanical causes: acute valve regurgitation, {{septal}} rupture, intracardiac thrombus.
+- In cardiogenic shock, low BP lowers the {{coronary}} perfusion.
+- Cardiogenic shock gives distended neck veins and {{crackles}} in both lungs.

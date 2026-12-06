@@ -1,0 +1,122 @@
+@where FA5 taught you to recognise the arrest, call and compress. This chapter completes CPR: the **breaths** (if you are trained), the **AED** that reads the rhythm and shocks it, and how the gestures change for a **child** or an **infant**.
+@story
+# Why breaths
+Compressions move blood, but after a few minutes that blood holds little oxygen. **Rescue breaths** bring air into the lungs: mouth-to-mouth, mouth-to-mask, or a [[bag-valve-mask]], which can give high concentrations of oxygen (s17–20). A surgical glove can be turned into a barrier (s21).
+# 30 then 2
+If you are trained: **30 compressions, then 2 breaths**, again and again (s22). Each breath lasts about ==1 second== and makes the chest rise (JAN23 Q14 key, beyond the slides). If you cannot or will not give breaths, give **continuous compressions** (s22).
+# Two rescuers
+CPR is tiring, and tired hands push less deep. Two rescuers swap about every **5 cycles of 30:2**, which is about ==2 minutes== (exam key).
+# The AED
+The [[automated external defibrillator]] talks you through it. Switch it on, bare and dry the chest, and stick the pads: the right pad under the right collarbone, the left pad under the left armpit, over the lower ribs. The pads !!must not touch!! (s24–25).
+# Shock or no shock
+The AED reads the rhythm. [[Ventricular fibrillation]] and [[pulseless VT]] are **shockable**: it shocks, then you do CPR for 2 minutes. [[Asystole]] and [[PEA]] are **not shockable**: you do CPR for 2 minutes (s26–27). Every 2 minutes it analyses again.
+# Children
+The steps are the same, the hands are smaller. In an **infant** you compress with 2 fingers or 2 thumbs and cover the mouth and nose with your mouth for breaths; in a **child** you use one hand (pictures s29–31).
+@chain One CPR cycle
+- **30 compressions**
+- **2 breaths** (about 1 s each)
+- AED on, **pads** on
+- analysis: **shock** if VF / pVT
+- **CPR 2 min**, re-analyse
+@picture VF is a heart in **electrical chaos**: thousands of cells firing out of step, so nothing pumps. The shock is a **reset button** that stops them all at once so the normal pacemaker can take over. A flat line (asystole) has nothing to reset, so the AED does not shock it, and only CPR can help.
+@cya
+- What is the ratio of compressions to breaths, and how long is one breath? How often do two rescuers swap?
+- Where do the 2 AED pads go, and which 2 precautions matter?
+- Which rhythms are shockable, which are not, and what do you do after each?
+@goal give rescue breaths with the right technique, follow the 30:2 cycle, swap rescuers in time, place the AED pads correctly, tell shockable from non-shockable rhythms and adapt CPR to a child or an infant.
+@sec Rescue breathing
+key: Air into the lungs by mouth, mask or bag, with a barrier if you can.
+cue: The 3 techniques? | What does a bag-valve-mask add? | An improvised barrier?
+tags: [["ex", "◎ asked 1×"]]
+| Technique | Slides 17–21 |
+| **Mouth-to-mouth** | pinch the nose, seal your mouth on the victim's mouth |
+| **Mouth-to-mask** | a pocket mask over the mouth and nose: a barrier against fluids |
+| **Bag-valve-mask** | self-inflating bag + face mask: ventilation with **high concentrations of oxygen** (s20) |
+| **Glove barrier** | an improvised CPR barrier made from a surgical glove (s21) |
+note: ✗NOT an endotracheal tube: that is advanced care by trained teams, not first aid [MT25 Q2 B].
+@sec How to give breaths
+key: 30 compressions, then 2 breaths of about 1 second each.
+cue: The ratio? | How long is one breath? | What do you do first?
+tags: [["ex", "◎ asked 2×"]]
+flow: open the airway > **30** compressions > **2** breaths > !repeat
+- [ts Ratio] after __30 compressions__, give __2 rescue breaths__; alternate (s22) [RT23 Q16]
+- [ts Each breath] about __1 second__, enough to make the chest rise [JAN23 Q14 official] {bs BEYOND THE SLIDES}
+- [tr Before] open the airway: head tilt + chin lift (FA2)
+- [tr No breaths] unable or unwilling → **continuous chest compressions** (s22)
+@sec Two rescuers
+key: Swap every 5 cycles (about 2 minutes) to keep the compressions deep.
+cue: How often do 2 rescuers swap? | Why?
+tags: [["ex", "◎ asked 1×"]]
+- [ts Swap] __every 5 cycles of 30:2 ≈ 2 minutes__ [JAN23 Q16 official]; one compresses, the other gives breaths
+- [cs Why] fatigue makes compressions shallower; swap with the shortest possible pause
+@sec The AED: pads
+key: Bare, dry chest; right pad under the collarbone, left pad under the armpit.
+cue: Where is the right pad? | Where is the left pad? | The precautions?
+tags: []
+- [tr Right pad] **right upper chest**, just below the collarbone, above the right nipple (s24)
+- [tr Left pad] **left side** of the chest, below the armpit, over the lower ribs (s24)
+- [sg Care] the pads !!must not touch or overlap!! (the shock is weaker) · **dry** the chest if wet, remove clothes · follow the voice or screen prompts (s25)
+@sec Shockable or not
+key: VF and pulseless VT are shocked; asystole and PEA are not.
+cue: The 2 shockable rhythms? | The 2 non-shockable rhythms? | What comes after each?
+tags: [["ex", "◎ asked 1×"]]
+| | Shockable (s26–27) | Not shockable (s26–27) |
+| **Rhythms** | __ventricular fibrillation__ · __pulseless ventricular tachycardia__ [MT25 Q5] | **asystole** (flat line) · **PEA** (organised electrical activity, no pulse) |
+| **Action** | **shock** → CPR **2 min** | no shock → CPR **2 min** |
+| **Then** | the AED analyses again (every 2 min, s28) | same |
+note: ✗NOT bradycardia: it is not a cardiac-arrest rhythm to shock [MT25 Q5 A].
+box mn MNEMONIC:
+  > **Shock the chaos, not the silence**: VF and pVT are chaos; asystole is silence, and PEA is a picture with no pulse.
+@sec "No shock advised"
+key: Slide 27: go back to CPR for 2 minutes at once.
+cue: What do you do after "no shock advised"? | What does the official key say?
+tags: [["ex", "◎ asked 1×"]]
+- [tr Slide] asystole / PEA → **CPR for 2 min** (s27); do not unplug or reset the AED
+- [ts Exam] {cw CHECK WITH PROF} The JAN23 Q17 official key = **E check the person's breathing**; slide 27 supports **B resume 5 cycles / 2 min of CPR**. In the exam, follow the official key, and ask the prof if you can.
+@sec Children and infants
+key: The same steps with smaller hands and gentler breaths.
+cue: Infant compressions? | Child compressions? | Infant breaths?
+tags: []
+| | Infant (< 1 year) | Child |
+| **Compress** | **2 fingers** or 2 thumbs on the lower sternum (s30 picture) | heel of **one hand** (s30 picture) |
+| **Breaths** | your mouth over the **mouth and nose**, head neutral (s31 picture) | head tilt + chin lift, mouth-to-mouth (s31) |
+| **Depth** | about one third of the chest, ~4 cm {bs BEYOND THE SLIDES} | about one third, ~5 cm {bs BEYOND THE SLIDES} |
+@extra keep
+@memo
+- **30 : 2** · one breath ≈ **1 s** · swap every **5 cycles ≈ 2 min**. ✗NOT 15:2.
+- Shockable = **VF, pulseless VT**. ✗NOT bradycardia.
+- Not shockable = **asystole, PEA**.
+- After a shock or no shock: **CPR 2 min**, then the AED re-analyses.
+- Pads: right under the collarbone, left under the armpit, **never touching**.
+@trap
+- {cw CHECK WITH PROF} JAN23 Q17 "no shock advised": official key E (check breathing) vs slide 27 (CPR 2 min).
+- {tp TRAP} An endotracheal tube is not a first-aid breathing technique (MT25 Q2).
+- {tp TRAP} Pads that touch weaken the shock (s25).
+@in3 If trained, give 2 breaths of about 1 s each, enough to make the chest rise, after every 30 compressions (mouth-to-mouth, mask or bag-valve-mask); otherwise compress without stopping, and with two rescuers swap every 5 cycles (≈ 2 min). AED: bare dry chest, right pad under the right collarbone, left pad under the left armpit, pads apart; VF and pulseless VT are shocked, asystole and PEA are not, and either way CPR goes on for 2 min before the next analysis. Infant: 2 fingers and your mouth over mouth and nose; child: one hand.
+@cards
+# Breaths
+- A bag-valve-mask can give high concentrations of {{oxygen}}.
+- A surgical {{glove}} can be made into an improvised CPR barrier.
+- An endotracheal tube is {{not}} a first-aid technique.
+- Before giving breaths, open the airway with a head tilt–{{chin lift}}.
+- The CPR ratio is 30 compressions to {{2}} breaths.
+- Each rescue breath lasts about {{1}} second.
+- A good rescue breath makes the {{chest}} rise.
+- Unable or unwilling to give breaths: give {{continuous}} compressions.
+- Two rescuers swap about every {{5}} cycles, about 2 minutes.
+# AED
+- The right AED pad goes just below the right {{collarbone}}.
+- The left AED pad goes below the left {{armpit}}, over the lower ribs.
+- The AED pads must never {{touch}}.
+- A wet chest must be {{dried}} before placing the pads.
+# Rhythms
+- The two shockable rhythms: VF and {{pulseless VT}}.
+- The two non-shockable rhythms: asystole and {{PEA}}.
+- After a shock, do CPR for {{2}} minutes.
+- After "no shock advised", slide 27 says: CPR for {{2}} minutes.
+- For "no shock advised", the JAN23 official key says: check the {{breathing}}.
+- Bradycardia is {{not}} a shockable rhythm.
+# Children
+- Infant chest compressions use {{2 fingers}} or 2 thumbs.
+- Child chest compressions use the heel of {{one hand}}.
+- Infant breaths: cover the mouth and {{nose}} with your mouth.

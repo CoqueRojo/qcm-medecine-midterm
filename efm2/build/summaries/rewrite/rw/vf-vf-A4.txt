@@ -1,0 +1,94 @@
+@where A2 and A3 showed why a growing content is dangerous. The most common reason the "brain" part of the jar grows is **oedema**, extra water. This chapter gives the 4 ways water gets in, plus hydrocephalus (too much CSF). A5 then covers the causes and signs of raised ICP.
+@story
+# A vicious circle
+Oedema means !!too much water in the brain!! (s28). More water → more volume → higher ICP, which beats autoregulation → lower CPP → ischaemia → brain damage and herniation. And ischaemia itself brings more oedema.
+# Two questions
+To tell the 4 types apart, ask **why** the water comes in and **where** it goes: outside the cells, inside them, or around the ventricles.
+# Vasogenic: the pipe leaks
+In [[vasogenic oedema]] the blood–brain barrier becomes too permeable: the endothelial **tight junctions** are disrupted, and plasma leaks out into the spaces **between** the cells (s29). Typical causes: a **tumour**, brain injury, infection, inflammation.
+# Cytotoxic: the cell swells
+In [[cytotoxic oedema]] the cells run out of energy, the **Na⁺/K⁺ pump** fails, sodium enters the cells and water follows: the cells swell **from inside** (s30). Typical cause: **ischaemia (stroke)**; also trauma, bleeding, hepatic failure, toxins, Reye syndrome, water intoxication.
+# Interstitial and osmotic
+In [[interstitial oedema]], CSF is pushed across the ependyma (the lining of the ventricles) in hydrocephalus (s31). In [[osmotic oedema]], the plasma becomes more dilute than the brain, and water flows into the brain by osmosis, for example when high sodium is corrected too fast (s33).
+# Hydrocephalus
+[[Hydrocephalus]] is too much CSF: made in excess (choroid plexus papilloma), absorbed badly (adhesions after meningitis, subarachnoid haemorrhage) or blocked (s35). On CT the ventricles are big and the peripheral sulci are flattened.
+@chain How oedema kills
+- fluid builds up (TBI, stroke, tumour, infection)
+- **brain volume ↑**
+- **ICP ↑**, beats autoregulation
+- **CPP ↓** → ischaemia
+- **herniation**
+@picture **Vasogenic** = a leaking pipe flooding the floor between the rooms. **Cytotoxic** = each room's pump breaks and the room fills from inside. **Interstitial** = the water tank (ventricle) seeps through its wall. **Osmotic** = the water outside is "too thin", so it rushes into the salty rooms.
+@cya
+- Which oedema is typical of a brain tumour, and which of a stroke? Give the mechanism of each.
+- What causes interstitial oedema? Give 2 causes of osmotic oedema.
+- What does hydrocephalus look like on CT, and what are its 3 mechanisms?
+@goal name the 4 cerebral oedemas with the mechanism and causes of each, explain how oedema leads to herniation, and describe hydrocephalus.
+@sec How oedema kills
+key: Oedema adds volume to a fixed box, so it ends in ischaemia and herniation.
+cue: The chain from oedema to herniation? | Its 4 usual causes?
+tags: []
+flow: fluid builds up > brain volume ↑ > ICP ↑, beats autoregulation > CPP ↓ → ischaemia > !**herniation**
+- [cs Causes] **TBI**, **stroke**, **tumours**, **infection** (s28)
+@sec The 4 oedemas
+key: Ask why the water comes in and where it goes.
+cue: The 4 types? | The mechanism of each? | Where does the water go? | Typical cause of each?
+tags: [["ex", "◎ asked 1×"]]
+| Type | Mechanism | Water goes | Causes |
+| **Vasogenic** (s29) | **leaky BBB**: endothelial **tight junctions disrupted** → plasma leaks out | **outside** the cells | **tumour**, brain injury, infection, inflammation |
+| **Cytotoxic** (s30) | damage to brain cells, no energy → **Na⁺/K⁺ pump fails** → Na⁺ enters, water follows | **inside** the cells | **ischaemia (stroke)**, trauma, intracerebral haemorrhage · **hepatic failure**, toxins, Reye syndrome, water intoxication |
+| **Interstitial** (s31) | **bulk flow of CSF across the ependyma** (transependymal flow) | around the ventricles | **hydrocephalus**: obstructive, communicating, normal-pressure |
+| **Osmotic** (s33) | **osmolarity mismatch**: dilute plasma → water flows into the brain | outside the cells | too-fast correction of **hypernatraemia**, haemodialysis, SIADH, excessive water intake |
+box mn MNEMONIC:
+  > **"VCIO"**: **V**essel leaks · **C**ell swells · **I**nner lining (ependyma) seeps · **O**smolality gap.
+- [sg Avoid] **hypotonic fluids**: they worsen brain oedema (s39)
+note: {bs BEYOND THE SLIDES} Steroids help vasogenic oedema (tumours) but not cytotoxic oedema (stroke).
+note: {bs BEYOND THE SLIDES} Acute liver failure (taught in the liver lecture): ammonia → **glutamine builds up in astrocytes** → the astrocytes swell (cytotoxic).
+@sec Hydrocephalus
+key: Too much CSF in the ventricles: they swell and push the brain against the skull.
+cue: Hydrocephalus on CT? | The 3 mechanisms with examples? | The shape of its pressure curve?
+tags: []
+fig: S3.1
+- [sg CT] **big ventricles** + **flattened (effaced) peripheral sulci** (s35)
+| Mechanism | Examples (slide 35) |
+| **↑ production** | choroid plexus **papilloma** |
+| **↓ absorption** | communicating hydrocephalus · **adhesions of the arachnoid granulations after meningitis** · **subarachnoid haemorrhage** |
+| **blocked flow** | obstructive hydrocephalus (s31) |
+- [fc Curve] ICP vs CSF volume: flat (1), steep rise (2), critical pressure (3) (s32)
+- [tr Treatment] drain the CSF: a ventricular drain or a shunt (A6)
+@memo
+- Vasogenic = **disrupted endothelial tight junctions** (leaky BBB). ✗NOT "arises from permanent damage to brain tissue" (that is cytotoxic).
+- Cytotoxic = **temporary or permanent damage** to brain cells → Na⁺/K⁺ pump fails; causes include **hepatic failure**.
+- Interstitial = **bulk flow of CSF across the ependyma**. ✗NOT a leaky BBB.
+- Osmotic = **osmolarity mismatch** between brain and blood (fast correction of high Na⁺).
+- Hydrocephalus on CT: big ventricles, **effaced** sulci. ✗NOT widened sulci.
+@trap
+- {tp TRAP} Hepatic failure and Reye syndrome are causes of **cytotoxic** oedema, not vasogenic.
+- {tp TRAP} Water intoxication appears twice: as a cause of cytotoxic oedema (s30) and, as excessive water intake, of osmotic oedema (s33).
+@in3 Oedema adds water to a fixed box: ICP rises, CPP falls, the brain becomes ischaemic and can herniate. Vasogenic = leaky BBB, water between the cells (tumour); cytotoxic = failed Na⁺/K⁺ pump, water inside the cells (stroke, hepatic failure); interstitial = CSF across the ependyma (hydrocephalus); osmotic = dilute plasma (too-fast correction of hypernatraemia). Hydrocephalus is too much CSF (made in excess, poorly absorbed or blocked), with big ventricles and effaced sulci on CT.
+@cards
+# The chain
+- Cerebral oedema raises ICP, which lowers {{CPP}}, causing ischaemia.
+- The final danger of cerebral oedema is brain {{herniation}}.
+# Vasogenic
+- Vasogenic oedema comes from an abnormally permeable {{blood–brain barrier}}.
+- In vasogenic oedema the endothelial {{tight junctions}} are disrupted.
+- In vasogenic oedema fluid collects in the {{extracellular}} spaces.
+- The typical cause of vasogenic oedema is a {{tumour}}.
+# Cytotoxic
+- Cytotoxic oedema comes from a failure of the Na⁺/K⁺ {{pump}}.
+- In cytotoxic oedema, water collects {{inside}} the cells.
+- The typical cause of cytotoxic oedema is {{ischaemia}} (stroke).
+- Hepatic failure causes {{cytotoxic}} oedema.
+- Reye syndrome causes {{cytotoxic}} oedema.
+# Interstitial and osmotic
+- Interstitial oedema = bulk flow of CSF across the {{ependyma}}.
+- Interstitial oedema is caused by {{hydrocephalus}}.
+- Osmotic oedema comes from an {{osmolarity}} mismatch between brain and blood.
+- Too-rapid correction of {{hypernatraemia}} causes osmotic oedema.
+- SIADH and haemodialysis can cause {{osmotic}} oedema.
+# Hydrocephalus
+- Hydrocephalus on CT: enlarged ventricles and {{effaced}} peripheral sulci.
+- A choroid plexus {{papilloma}} raises CSF production.
+- Adhesions after {{meningitis}} reduce CSF absorption.
+- Subarachnoid {{haemorrhage}} reduces CSF absorption.

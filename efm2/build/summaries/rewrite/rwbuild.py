@@ -156,7 +156,9 @@ def build(efm2, key):
                 elif i == 0 and t.startswith('tags: '): s['tags'] = json.loads(t[6:])
                 else: rest.append((i, t))
             s['body'] = B.render(rest); d['secs'].append(s)
-        elif f == 'extra': d['extra'].append(body())
+        elif f == 'extra':
+            if arg.strip() == 'keep': d['extra'] += o.get('extra', [])   # the original strip of course photos, unchanged
+            else: d['extra'].append(body())
         elif f in ('memo', 'trap'):
             d[f] = ''.join(f'<p>{inl(t[2:])}</p>' if t.startswith(('- ', '> ')) else B.render([(0, t)]) for i, t in lines)
         elif f == 'in3': d['in3'] = inl(' '.join([arg] + [t for i, t in lines]))

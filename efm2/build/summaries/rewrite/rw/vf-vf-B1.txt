@@ -1,0 +1,107 @@
+@where A new part: we leave the skull for the whole circulation. The lecture uses **shock** to teach normal cardiovascular physiology. This first chapter gives the job of the system, its 4 elements and the oxygen budget; B2–B5 then take each tool in turn, and B6–B8 the shocks.
+@story
+# One job
+The heart and the vessels have !!one job!!: to deliver, continuously and to every tissue, enough oxygenated blood to meet its needs, and to remove CO₂ and waste (s3). Pressure, heart rate and resistance are only tools for that job.
+# Two stories
+During **exercise**, working muscles release metabolites, their arterioles dilate, more blood returns to the heart, and the heart pumps more (from 5 to 13 L/min or more): supply matches demand. During a **haemorrhage**, blood is lost, less returns, the heart pumps less; reflexes fight back, but if bleeding goes on, supply falls below demand (s2). !!That gap is shock.!!
+# Shock is about oxygen
+Shock is the failure of the circulation to deliver enough oxygen to meet the needs of the cells (s7). It is a failure of **perfusion**, not just a low blood pressure: a patient can be in shock with a normal BP.
+# The oxygen budget
+Delivery is **DO₂ = cardiac output × oxygen content** of arterial blood (s7). With 5 L/min, about ==1000 mL== of O₂ is delivered per minute, and the cells use only about ==250 mL==, a quarter. The rest comes back in the veins: it is the safety reserve the body uses when delivery falls.
+# Four elements, four shocks
+The circulation relies on four elements (s3): the **blood volume** (the tank), the **heart** (the pump), the **vessel tone** (the pipes) and a **free circuit** for blood to fill and leave the heart. Each can fail: hypovolaemic, cardiogenic, distributive and obstructive shock.
+# How it is built
+Organs sit **in parallel**, so flow can be shifted between them (s6). Arteries are **resistance** vessels, veins are **capacitance** vessels holding about ==⅔== of the blood, and O₂ is exchanged only in the **capillaries** (s8). A good pump is useless if the capillaries do not share the flow: that is what goes wrong in septic shock.
+@chain Oxygen from lungs to cells
+- **CaO₂**: O₂ carried in each litre
+- **CO**: litres pumped per minute
+- **DO₂ = CO × CaO₂** ≈ 1000 mL/min
+- **capillaries** hand it to the cells
+- cells use ≈ 250 mL/min (25 %)
+@picture A **delivery company**. The trucks (blood) carry parcels (O₂). Shock is when the parcels stop arriving, whatever the reason: not enough trucks (volume), the depot breaks down (heart), the roads are too wide to drive well (tone), or a roadblock (obstruction).
+@cya
+- Define shock without saying "low blood pressure".
+- Give the formula of DO₂. How much O₂ is delivered and used per minute at rest?
+- Name the 4 elements of the circulation and the shock that follows the failure of each.
+@goal state the job of the cardiovascular system, define shock, name the 4 elements of the circuit and their shocks, and calculate the oxygen delivery.
+@sec One job, two stories
+key: The circulation exists to deliver oxygen; shock is when delivery falls below demand.
+cue: The main function of the CV system? | Exercise vs haemorrhage? | Define shock.
+tags: []
+| | Exercise (normal) | Haemorrhage (shock) |
+| **trigger** | working muscles release metabolites → arterioles dilate → SVR ↓ | blood lost → filling pressure ↓ |
+| **heart** | venous return ↑ → Frank–Starling + sympathetic → **CO 5 → 13 L/min** or more | venous return ↓ → **CO ↓**; HR ↑ and vessels constrict to hold the pressure |
+| **result** | [[O₂ delivery = O₂ demand]] | !!O₂ delivery < O₂ demand = SHOCK!! |
+box trap TRAP:
+  > **Shock = a failure of perfusion** (not enough O₂ for the cells), **not just a low blood pressure** (s7).
+@sec Four elements, four shocks
+key: The circuit needs a full tank, a pump, the right pipe tone and a free path; each failure is one type of shock.
+cue: The 4 elements? | The job of each? | The shock when each fails?
+tags: []
+| Element (slide 3) | Its job | If it fails | Image |
+| **blood volume** | fills the circuit, brings blood back (venous return) | **hypovolaemic** shock | empty tank |
+| **the heart** | pumps: CO = HR × SV | **cardiogenic** shock | failing pump |
+| **vessel tone** | keeps the pressure, shares the flow: MAP = CO × SVR | **distributive** shock | pipes too wide |
+| **a free circuit** | lets blood fill and leave the heart | **obstructive** shock | blocked path |
+@sec How the circuit is built
+key: Organs in parallel, arteries for resistance, veins for storage, capillaries for exchange.
+cue: Series or parallel? | Arteries vs veins? | Where is O₂ exchanged? | What fails in septic shock?
+tags: []
+fig: S3.1
+| Part (slides 6–8) | Role |
+| **macrocirculation** | heart + large vessels generate the flow of oxygenated blood |
+| **arteries / arterioles** | **resistance** vessels (the taps; arterioles set the SVR) |
+| **capillaries** | **exchange** of O₂ and nutrients (microcirculation) |
+| **veins** | **capacitance** vessels: hold **≈ ⅔ of the blood volume** |
+- [fc Layout] organs are arranged **in parallel** (s6) → flow can be shifted to where it is needed
+- [sg Septic shock] a good pump is useless if the capillaries do not share the flow (s8)
+@sec The oxygen budget
+key: About 1000 mL of O₂ is delivered per minute and only a quarter is used: a four-fold safety margin.
+cue: The formula of DO₂? | Normal CO, cardiac index, DO₂, VO₂? | Why is venous blood still 75 % saturated?
+tags: []
+| Value (slide 7) | Normal adult at rest |
+| **cardiac output** | ==5 L/min== |
+| **cardiac index** (CO ÷ body surface) | ==3 L/min/m²== |
+| **O₂ delivered (DO₂)** | ≈ ==1000 mL/min== |
+| **O₂ consumed (VO₂)** | ≈ ==250 mL/min== (≈ 25 % extracted) |
+- [fc Formula] **DO₂ = CO × CaO₂**: CO = the flow, CaO₂ = the O₂ carried in each litre of arterial blood (s7)
+note: **CaO₂ = 1.34 × Hb × SaO₂ (+ 0.003 × PaO₂)** (s19): 1.34 × 15 × 0.98 ≈ 200 mL/L → 5 × 200 = 1000 mL/min. Only ¼ is used, so venous blood is still ≈ 70–75 % saturated (SvO₂, s19): that is the reserve (B4).
+box mn MNEMONIC:
+  > **1000 out, 250 used**: the tissues take one parcel in four. Shock = the other three are used up.
+@memo
+- Shock = O₂ delivery < O₂ demand. ✗NOT "a low blood pressure".
+- DO₂ = **CO × CaO₂** ≈ 1000 mL/min; VO₂ ≈ 250 mL/min.
+- CO **5 L/min**, cardiac index **3 L/min/m²**.
+- Veins hold **≈ ⅔** of the blood. ✗NOT the arteries.
+- Arterioles = **resistance**; capillaries = **exchange**; veins = **capacitance**.
+@trap
+- {tp TRAP} A patient can be in shock with a normal blood pressure: what counts is the oxygen reaching the cells.
+- {tp TRAP} In septic shock the heart may pump well; the problem is the distribution in the microcirculation.
+@in3 The circulation delivers oxygen: DO₂ = CO × CaO₂ ≈ 1000 mL/min at rest, of which only about 250 mL is used, a four-fold reserve. Shock is O₂ delivery below demand, a failure of perfusion and not just a low blood pressure. Four elements can fail (volume, pump, tone, free path), giving hypovolaemic, cardiogenic, distributive and obstructive shock; arterioles set the resistance, veins hold two thirds of the blood, and exchange happens only in the capillaries.
+@cards
+# The job
+- The main job of the circulation: deliver enough oxygenated blood to every tissue and remove {{CO₂}} and waste.
+- Shock = O₂ delivery {{below}} O₂ demand.
+- Shock is a failure of {{perfusion}}, not just a low blood pressure.
+- During exercise, cardiac output can rise from 5 to {{13}} L/min or more.
+- During exercise, working muscles release metabolites that {{dilate}} arterioles.
+# Four elements
+- Failure of the blood volume → {{hypovolaemic}} shock.
+- Failure of the heart → {{cardiogenic}} shock.
+- Failure of the vessel tone → {{distributive}} shock.
+- A blocked circuit → {{obstructive}} shock.
+- CO = HR × {{SV}}.
+- MAP = CO × {{SVR}}.
+# The circuit
+- The organs are arranged in {{parallel}}.
+- Arteries are {{resistance}} vessels.
+- Veins are {{capacitance}} vessels.
+- Veins hold about {{⅔}} of the blood volume.
+- O₂ is exchanged only in the {{capillaries}}.
+# Oxygen budget
+- DO₂ = CO × {{CaO₂}}.
+- Normal resting cardiac output: {{5}} L/min.
+- Normal cardiac index: {{3}} L/min/m².
+- O₂ delivered at rest: about {{1000}} mL/min.
+- O₂ consumed at rest: about {{250}} mL/min.
+- At rest the tissues extract about {{25}} % of the O₂ delivered.

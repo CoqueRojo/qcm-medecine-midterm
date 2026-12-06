@@ -1,0 +1,107 @@
+@where The last cardiovascular chapter. B6–B7 named the 4 shocks; now: how we measure what is going on, and how the treatment follows the physiology. Part C (respiratory) comes next.
+@story
+# Three questions
+Assess the circulation with three questions, each answered by its own tools (s24). **Is the pressure enough?** (BP cuff, arterial line, CVP, Swan–Ganz). **Is the flow enough?** (echocardiography, the Fick method, thermodilution). **Are the cells getting O₂?** (arterial blood gas, lactate, venous saturation, pulse oximetry).
+# Two goals at once
+Treatment has two goals at the same time (s40). First **support** the circulation to buy time. Second **fix the cause**, because only that stops the shock.
+# Support = V-I-P
+!!V!!entilate: oxygen (and ventilation if needed) → SaO₂ ↑ → CaO₂ ↑. !!I!!nfuse: fluids or blood → Psf ↑ → venous return ↑ → preload ↑. !!P!!ump: vasoactive drugs (s40). **Noradrenaline** tightens the vessels (SVR ↑), **dobutamine** makes the heart squeeze harder (contractility ↑), **adrenaline** does both.
+# Fix the broken element
+Each shock has its own cause-specific treatment (s41): stop the bleeding or the losses; reopen the coronary artery, treat the rhythm or the valve; give antibiotics and control the source, or remove the allergen; drain the pericardium, decompress the chest, dissolve the clot.
+# Fluid is not always good
+!!Giving a lot of fluid helps an empty tank, but can drown a failing pump!! (s41). In cardiogenic shock the cardiac curve is flat: extra volume mostly raises the venous pressure and floods the lungs.
+# The method
+The conclusion of the lecture (s42): start from the **physiology**, find the **mechanism**, then the **cause**, and give both a **symptomatic** and a **specific** treatment. The goal is to restore tissue O₂ delivery and organ function.
+@chain Treating a shock
+- **assess**: pressure, flow, O₂
+- name the **broken element**
+- **support**: V-I-P
+- **fix the cause**
+- check the **targets**: MAP, urine, lactate
+@picture **V-I-P** keeps the patient alive in the waiting room; fixing the cause is the operation itself. A patient on V-I-P alone is only waiting.
+@cya
+- Which tools answer "is the pressure enough?", "is the flow enough?" and "are the cells getting O₂?"
+- What does V-I-P stand for? Which drug raises the SVR, which the contractility, which both?
+- Give the support and the cause-specific treatment for each of the 4 shocks. Why give fluids carefully in cardiogenic shock?
+@goal choose a tool to assess pressure, flow and oxygenation, apply V-I-P, and match each shock to its support and its cause-specific treatment.
+@sec Three questions, three toolboxes
+key: Is the pressure enough, is the flow enough, are the cells getting O₂? Each tool answers one question.
+cue: The tools for pressure, flow and O₂? | What does the CVP estimate?
+tags: []
+| Is the pressure enough? | Is the flow enough? | Are the cells getting O₂? |
+| BP cuff · **arterial line** (beat-to-beat) · **CVP** = preload of the right heart · pulmonary artery (Swan–Ganz) catheter | **echocardiography**: stroke volume, pump function, tamponade · **Fick** method: CO = VO₂ ÷ (CaO₂ − CvO₂) · indicator / thermodilution · ultrasonic flowmetry, bioimpedance | **arterial blood gas**: pH, bicarbonate · **arterial lactate** (> 2 mmol/L) · **SvO₂ / ScvO₂** · pulse oximetry (SaO₂) |
+note: The bedside monitor (s28) shows the heart rate, the arterial O₂ saturation and the invasive arterial pressure; echocardiography assesses the stroke volume (s29).
+note: {cw CHECK WITH PROF} Slide 27 is titled "Cardiac output monitoring using the Fick principle" but shows a PiCCO **thermodilution** set-up (an indicator-dilution method, a cousin of Fick).
+@sec Support: V-I-P
+key: Support buys time: oxygen, volume and drugs, each acting on one term of DO₂.
+cue: What is V-I-P? | What does each drug do?
+tags: []
+| Letter (slide 40) | What | Effect |
+| **V** · ventilate | oxygen (and ventilation if needed) | SaO₂ ↑ → **CaO₂ ↑** |
+| **I** · infuse | fluids / blood | Psf ↑ → venous return ↑ → **preload ↑** |
+| **P** · pump | vasoactive drugs | see below |
+---
+| Drug | Main effect |
+| **noradrenaline** | **SVR ↑** (vasoconstriction) |
+| **dobutamine** | **contractility ↑** |
+| **adrenaline** | **both** (the drug of anaphylaxis) |
+box mn MNEMONIC:
+  > **V-I-P**: the patient is a VIP until the cause is fixed. **Nor**adrenaline = **nar**rows the pipes; **dob**utamine = **do**ubles the squeeze.
+@sec Treatment follows the physiology
+key: Support the failing element, and fix the cause: only the cause stops the shock.
+cue: The support and the cause-specific treatment for each shock?
+tags: []
+| Shock (slide 41) | What failed | Support | Fix the cause |
+| **hypovolaemic** | volume | fluids; blood if haemorrhage | stop the bleeding / losses |
+| **cardiogenic** | pump | dobutamine; **cautious** fluids | reopen the coronary artery, treat the arrhythmia or valve |
+| **distributive** | vessel tone | fluids + noradrenaline (adrenaline in anaphylaxis) | antibiotics + source control; remove the allergen |
+| **obstructive** | flow path | fluids to maintain filling (temporary) | pericardiocentesis, needle decompression / chest drain, thrombolysis |
+box trap TRAP:
+  > Fluids save an **empty tank** but can **drown a failing pump**: on a flat cardiac curve only the CVP rises → pulmonary oedema.
+@sec Targets of treatment
+key: The treatment works when perfusion comes back: pressure, urine, lactate, skin and mind.
+cue: Give the 5 resuscitation targets.
+tags: []
+fig: S4.1
+| Target | Value |
+| **MAP** | ≥ ==65 mmHg== |
+| **urine** | ≥ ==0.5 mL/kg/h== |
+| **lactate** | falling, towards < ==2 mmol/L== |
+| **capillary refill** | < ==3 s==, warm hands |
+| **mental state** | back to normal |
+note: These targets mirror the signs of hypoperfusion of slide 22 (B5).
+@memo
+- Pressure: arterial line, **CVP** (right-heart preload). Flow: **echo**, Fick, thermodilution. O₂: **lactate**, SvO₂, ABG.
+- V-I-P = **V**entilate, **I**nfuse, **P**ump.
+- **Noradrenaline** ↑ SVR · **dobutamine** ↑ contractility · **adrenaline** both. ✗NOT dobutamine as the vasoconstrictor.
+- Cardiogenic shock: **cautious** fluids. ✗NOT large fluid boluses.
+- Support buys time; **only fixing the cause** stops the shock.
+@trap
+- {tp TRAP} In cardiogenic shock, extra fluid mostly raises the CVP and floods the lungs.
+- {tp TRAP} Obstructive shock: fluids only maintain filling for a while; the obstacle must be removed.
+@in3 Assess three things: the pressure (cuff, arterial line, CVP), the flow (echocardiography, Fick, thermodilution) and the oxygenation of the cells (lactate, SvO₂, blood gas). Support with V-I-P (ventilate, infuse, pump: noradrenaline raises the SVR, dobutamine the contractility, adrenaline both), and at the same time fix the cause: stop the bleeding, reopen the coronary, antibiotics and source control, remove the obstacle. Fluids help an empty tank but can drown a failing pump; aim for a MAP ≥ 65 mmHg, urine ≥ 0.5 mL/kg/h, a falling lactate, a refill < 3 s and a normal mental state.
+@cards
+# Assess
+- An arterial line gives the blood pressure {{beat-to-beat}}.
+- The CVP estimates the {{preload}} of the right heart.
+- Echocardiography assesses the {{stroke volume}}, the pump and a tamponade.
+- The pulmonary artery catheter is the {{Swan–Ganz}} catheter.
+- Arterial {{lactate}} tells whether the cells are getting O₂.
+# Support
+- V-I-P = Ventilate, Infuse, {{Pump}}.
+- Ventilating raises SaO₂ and so {{CaO₂}}.
+- Infusing fluids raises Psf, venous return and {{preload}}.
+- Noradrenaline mainly raises the {{SVR}}.
+- Dobutamine mainly raises the {{contractility}}.
+- Adrenaline raises both SVR and contractility and is the drug of {{anaphylaxis}}.
+# Fix the cause
+- Hypovolaemic shock: fluids, {{blood}} if haemorrhage, and stop the bleeding.
+- Cardiogenic shock: dobutamine, cautious fluids, and reopen the {{coronary}} artery.
+- Septic shock: fluids + noradrenaline, {{antibiotics}} and source control.
+- Tamponade: {{pericardiocentesis}}.
+- Only fixing the {{cause}} stops the shock.
+- Fluid helps an empty tank but can drown a failing {{pump}}.
+# Targets
+- Target MAP: at least {{65}} mmHg.
+- Target urine output: at least {{0.5}} mL/kg/h.
+- Target capillary refill: less than {{3}} seconds.

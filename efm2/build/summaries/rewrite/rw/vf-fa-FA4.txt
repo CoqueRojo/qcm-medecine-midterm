@@ -1,0 +1,131 @@
+@where In ABCDE, life-threatening bleeding is checked at **C**, and a massive bleed is stopped at once because it kills in minutes. The lecture follows the 3 Cs again: **check** where and how much, **call**, then **care** by stepping up from pressure to packing to tourniquet.
+@story
+# How bad is it?
+How severe the injury is sets how fast blood is lost and what you must do. Ask 3 questions: **where** is the bleeding (think of **internal** bleeding too), is it **arterial or venous**, and how much is lost? Losing more than ==25 %== of the blood volume can cause [[shock]] (s4).
+# Look everywhere
+Big bleeds hide. Feel **inside bulky clothes** and look **under the patient**, where blood pools on the ground (s5).
+# Gloves, call, press
+Protect yourself with **gloves**, call 15, then put a dressing on the wound and **press hard** with your hand (s6). [[Direct pressure]] is always the !!first!! technique.
+# Pack a deep wound
+In a deep wound, pressure on the surface does not reach the bleeding vessel. So you **pack** the wound: push gauze into the depth until it is full, then press on it (s7).
+# Tourniquet: the last resort
+For **massive bleeding from a limb** that pressure cannot stop, apply a [[tourniquet]]: a band so tight that all blood flow below it stops (s8, s10). Commercial models exist (CAT, SOFT); you can improvise one with a wide strip of cloth and a stick (s11).
+# Time matters
+**Write down the time** the tourniquet was tightened. Far from care (> 1 h), you may loosen it very slowly after 60 min while pressing on the wound (s12). A long tourniquet is not harmless: muscle without oxygen releases potassium and acid when the flow returns (JAN23 Q10 key).
+@chain Severe bleeding
+- scene safe, **gloves** on
+- **find** it: inside clothes, underneath
+- **call 15**
+- **direct pressure** → **packing**
+- **tourniquet**: write the time
+@picture A **burst garden hose**. First you put your thumb on the hole (direct pressure). If the hole is deep and wide, you stuff a rag inside (packing). If water still pours out, you **shut the tap** upstream (tourniquet), and you note when, because the garden beyond the tap is drying out.
+@cya
+- What is the first technique to stop bleeding, and what comes next for a deep wound?
+- When and where do you put a tourniquet? Give the 6 steps of an improvised one.
+- Why must you write down the time? Name 3 risks of a long tourniquet.
+@goal judge how severe a bleed is, find hidden bleeding, stop it step by step (pressure, packing, tourniquet), apply an improvised tourniquet correctly, know its risks, and apply a pelvic sling.
+@sec How severe is the bleeding?
+key: Where, artery or vein, how much; then look where blood hides.
+cue: The 3 questions of severity? | Which % gives shock? | Where do you look for hidden blood?
+tags: []
+- [ts Where] external **and internal** bleeding (s4)
+- [ts Vessel] artery or vein?
+- [sg Amount] loss of __more than 25 % of the blood volume__ → risk of [[shock]] (s4)
+- [ts Search] feel **inside bulky clothing**, check **underneath** the patient (s5)
+note: {bs BEYOND THE SLIDES} Arterial = bright red, **spurting** with the pulse; venous = dark red, steady flow.
+@sec Protect, call, press
+key: Gloves on, call 15, dressing and firm direct pressure: always the first step.
+cue: First technique? | What do you put on before touching blood?
+tags: [["ex", "◎ asked 2×"]]
+flow: **gloves** > call **15** > dressing > !**press hard**
+- [tr Protect] **gloves** (PPE) before touching blood (s6)
+- [tr Press] apply a **dressing** and **press** firmly with the hand (s6) · __direct pressure = first technique__ [RT23 Q9 · MT25 Q11]
+@sec Wound packing
+key: A deep wound is filled to the bottom, then pressed.
+cue: When do you pack? | Right and wrong packing?
+tags: []
+- [tr How] push gauze **into the depth** of the wound until the cavity is full, then press on it (s7 picture ✓)
+- [sg Wrong] gauze only on the surface: the deep vessel goes on bleeding (s7 picture ✗)
+@sec The techniques, step by step
+key: Step up only when the step before fails: pressure, packing, tourniquet.
+cue: List the techniques in order. | Which one is not in the official key?
+tags: [["ex", "◎ asked 1×"]]
+| Technique | When |
+| **Direct pressure** | first, for every external bleed (s6) |
+| **Wound packing** | deep wounds (s7) |
+| **Tourniquet** | massive limb bleeding, last resort (s8, s10) |
+| **Hemostatic dressing** | gauze with a clotting agent, used with packing [JAN23 Q9 official] {bs BEYOND THE SLIDES} |
+note: ✗NOT "indirect pressure" (pressure points): not on the slides and not in the official key [JAN23 Q9].
+@sec The tourniquet: when and what
+key: Massive limb bleeding that pressure cannot stop: shut off all flow below the band.
+cue: Indication? | Definition? | Two commercial models?
+tags: [["ex", "◎ asked 1×"]]
+- [tr When] __life-threatening, massive bleeding from a limb__, only !!as a last resort!! when direct pressure fails; best applied by a trained person (s8, s10)
+- [fc What] a band put **directly on the skin** around a limb, so tight that **all blood flow below** it stops (s10)
+- [fc Models] [[CAT]] (Combat Application Tourniquet), [[SOFT]] (Special Operations Forces Tourniquet); or improvised from clothing, towels, tent material (s10)
+@sec Applying an improvised tourniquet
+key: Wide band, just above the wound, stick twisted, stick fixed, time written.
+cue: How wide is the band? | Where on the limb? | Say the 6 steps.
+tags: [["ex", "◎ asked 1×"]]
+| Step | Slides 11–13 |
+| **1** band | wide and flat, ==7.5–10 cm==, does not stretch (bandage, belt, strap); !!never wire or rope!! |
+| **2** place | wrap it several times __as close **above** the wound as possible__, overhand knot |
+| **3** stick | stick on the knot, second knot over the stick |
+| **4** twist | __twist until the bleeding stops__ |
+| **5** secure | __tie or tape the stick__ so it does not unwind |
+| **6** time | __write down the time__ it was applied |
+note: {bs BEYOND THE SLIDES} Never on a joint [RT23 Q10].
+@sec Time and risks
+key: The limb below gets no blood: the longer it stays, the more damage when it is released.
+cue: The 60-minute rule? | The 3 risks?
+tags: [["ex", "◎ asked 1×"]]
+- [ts 60 min] > 1 h from medical care: loosen **very slowly** at 60 min while keeping direct pressure; heavy bleeding again → retighten; bleeding controlled → leave it in place, loose (s12)
+- [sg Risks] when released, muscle without oxygen sends into the blood __potassium__ ([[hyperkalaemia]]), __acid__ ([[metabolic acidosis]]) and myoglobin (__kidney failure__) [JAN23 Q10 official]
+note: {bs BEYOND THE SLIDES} These 3 risks come from the official exam key, not from the slides.
+@sec Pelvic trauma: an improvised sling
+key: Close the pelvic ring around the hips to limit internal bleeding.
+cue: Where do you centre the sling? | What do you remove first?
+tags: []
+- [tr Before] empty the pockets, **remove the belt** (s16)
+- [tr A] slide the sheet under the buttocks, centred on the __greater trochanters__ (the bony points of the hips)
+- [tr B–C] cross it over the front of the pelvis, pull both ends tight, fix with a knot, clamp or duct tape (s16)
+@extra keep
+@memo
+- Order: **gloves → call → direct pressure → packing → tourniquet**. ✗NOT the tourniquet first.
+- Tourniquet: just **above** the wound. ✗NOT below it, ✗NOT on a joint.
+- Band **7.5–10 cm**, wide and flat. ✗NOT wire or rope.
+- Twist until it stops, secure, **write the time**.
+- Risks: **hyperkalaemia, kidney failure, metabolic acidosis**.
+@trap
+- {tp TRAP} RT23 Q10: "5–10 cm **below** the injury" and "on the joint" are false; the student notes on the paper say above the wound, 2.5 cm above the joint.
+- {tp TRAP} "Indirect pressure" is not in the official key (JAN23 Q9).
+@in3 Ask where, artery or vein, and how much (> 25 % lost → shock), and look inside clothes and under the patient. Gloves, call 15, then direct pressure, always first; pack deep wounds; a tourniquet only for massive limb bleeding: wide band just above the wound, twist, secure, write the time. Its risks are hyperkalaemia, kidney failure and acidosis; a pelvic fracture gets a sling centred on the greater trochanters.
+@cards
+# Severity
+- Losing more than {{25}} % of the blood volume can cause shock.
+- Hidden bleeding: feel inside bulky clothes and look {{underneath}} the patient.
+- The 3 questions: where, artery or vein, and how {{much}}?
+# Step by step
+- Before touching blood, put on {{gloves}}.
+- The first technique for any external bleed is {{direct pressure}}.
+- A deep wound is filled with gauze to the bottom: wound {{packing}}.
+- Gauze only on the surface of a deep wound lets the {{deep vessel}} keep bleeding.
+- Gauze with a clotting agent is a {{hemostatic}} dressing.
+- The tourniquet is used only as a last {{resort}}.
+# Tourniquet
+- A tourniquet is for massive bleeding from a {{limb}}.
+- A tourniquet stops all blood flow {{below}} it.
+- Two commercial tourniquets: CAT and {{SOFT}}.
+- An improvised tourniquet band is {{7.5–10}} cm wide.
+- Never make a tourniquet from wire or {{rope}}.
+- Place the tourniquet as close {{above}} the wound as possible.
+- Twist the stick until the {{bleeding stops}}.
+- After tightening, tie or tape the {{stick}}.
+- Always write down the {{time}} the tourniquet was applied.
+- Far from care, a tourniquet may be loosened very slowly after {{60}} minutes.
+# Risks and pelvis
+- On release, a long tourniquet can cause {{hyperkalaemia}}.
+- Myoglobin from the ischaemic limb can cause {{kidney failure}}.
+- Acid from the ischaemic muscle causes metabolic {{acidosis}}.
+- A pelvic sling is centred on the greater {{trochanters}}.
+- Before a pelvic sling, remove the {{belt}} and empty the pockets.
