@@ -53,7 +53,7 @@ tags: []
 ### pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)
 - [fc Control] **HCO₃⁻ → kidneys** · **PCO₂ → lungs** (s12)
 - [fc Equation] CO₂ + H₂O ⇄ H₂CO₃ ⇄ H⁺ + HCO₃⁻ (lungs on the left, kidneys on the right) (s25)
-- [bs BEYOND THE SLIDES] usual time scale: buffers in **seconds**, lungs in **minutes**, kidneys in **hours to days**; worked example 6.1 + log (24 / 1.2) = 6.1 + 1.3 = **7.40**
+- {bs BEYOND THE SLIDES} usual time scale: buffers in **seconds**, lungs in **minutes**, kidneys in **hours to days**; worked example 6.1 + log (24 / 1.2) = 6.1 + 1.3 = **7.40**
 @sec Kidney: H⁺ secretion and HCO₃⁻ reabsorption (slides 15–22)
 key: Each H⁺ secreted brings one HCO₃⁻ back to the blood: urine acidification = blood alkalinisation.
 cue: Why the kidney? | How is H⁺ secreted in the PCT? | The 4 steps of HCO₃⁻ reabsorption? | Where is most HCO₃⁻ reabsorbed?

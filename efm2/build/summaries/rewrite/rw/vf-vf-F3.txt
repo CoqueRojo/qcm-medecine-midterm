@@ -39,7 +39,7 @@ tags: []
 | **threshold** | about **90 %** of the gland's function lost | — |
 - [fc Crisis] = **acute** severe adrenal insufficiency, **or** rapid deterioration of a chronic (often insidious) insufficiency **brought on by a stressor** (s17)
 - [fc Aldosterone] changes with **volume status and sodium intake**; maintains sodium and potassium and regulates water balance (s18)
-- [bs BEYOND THE SLIDES] Because aldosterone follows volume and potassium rather than ACTH, it is mostly kept in secondary insufficiency, so hyperkalaemia points to a primary cause.
+- {bs BEYOND THE SLIDES} Because aldosterone follows volume and potassium rather than ACTH, it is mostly kept in secondary insufficiency, so hyperkalaemia points to a primary cause.
 box cwp ✎ CHECK WITH PROF:
   > Slide 19 says the most common cause of **secondary** insufficiency is "hypoaldosteronism caused by prolonged glucocorticoid use". Prolonged steroid use suppresses **ACTH and cortisol**; aldosterone depends mainly on renin and potassium. Ask the prof how to word it, and learn the slide for the exam.
 @sec Causes
@@ -75,7 +75,7 @@ tags: []
 | serum cortisol and ACTH | normal or low |
 flow: ABCs > normal saline bolus > rule out sepsis / other illness; consider antibiotics > inotropes / vasopressors as needed > think adrenal crisis if hypotension resists them > send serum cortisol + ACTH > !give hydrocortisone
 note: The diagnosis is difficult because the commonest symptoms (fatigue, weight loss, depression) are nonspecific, so a broad differential must be considered (s24).
-- [bs BEYOND THE SLIDES] In practice hydrocortisone is given straight after the blood sample, without waiting for the result.
+- {bs BEYOND THE SLIDES} In practice hydrocortisone is given straight after the blood sample, without waiting for the result.
 @memo
 - Primary = gland destroyed: **cortisol + aldosterone** lost (≈ **90 %** of function). Secondary = **ACTH** deficiency.
 - Classic finding: **refractory hypotension**, looks like septic shock.

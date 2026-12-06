@@ -74,7 +74,7 @@ tags: []
 | **imaging** | structure | chest X-ray and CT (e.g. rounded atelectasis); lung ultrasound: **A-lines**, and **B-lines** (e.g. pulmonary oedema) |
 box trap ⚠ TRAP:
   > A patient on O₂ can have a **normal SpO₂** and a **rising PaCO₂** (s52).
-- [bs BEYOND THE SLIDES] A-lines are the normal pattern of an aerated lung on ultrasound.
+- {bs BEYOND THE SLIDES} A-lines are the normal pattern of an aerated lung on ultrasound.
 note: How to read a spirogram (obstruction vs restriction, bronchodilator test ≥ 12 % and ≥ 200 mL) is in C9.
 @memo
 - Stridor = **upper** airway; wheeze = **lower** airways. ✗NOT the other way round.

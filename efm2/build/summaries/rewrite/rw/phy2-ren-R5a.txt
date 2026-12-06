@@ -56,7 +56,7 @@ cue: Filtered? | Transporter? | How much reabsorbed? | When does glucose appear 
 tags: [["ex", "◎ EXAM-TESTED · JUN 2023 Q6–7 · RESIT 2023 Q4, Q8 · FINAL Q6, Q23, Q27"]]
 flow: glucose filtered (small, < 3 nm, R3) > co-transported with Na⁺ by SGLT (apical) > leaves through the base > !100 % reabsorbed > no glucose in normal urine
 - [fc Only one] the only substance **filtered and entirely reabsorbed** = **glucose** (not urea, creatinine or Na⁺)
-- [bs BEYOND THE SLIDES] glucose appears in urine when blood glucose is **high** (diabetes: transporters saturated, threshold ≈ 180 mg/dL); low blood glucose never causes glucosuria
+- {bs BEYOND THE SLIDES} glucose appears in urine when blood glucose is **high** (diabetes: transporters saturated, threshold ≈ 180 mg/dL); low blood glucose never causes glucosuria
 box cwp CHECK WITH PROF:
   > On the RESIT 2023 scan, a pencil mark ticks **urea** for Q4 ("entirely reabsorbed"). The slides say **glucose**: "normally all glucose is reabsorbed" (s14).
 @sec The PCT (slides 3, 11, 15)
