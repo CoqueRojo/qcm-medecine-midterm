@@ -1,0 +1,174 @@
+@figs F0
+@where The first special sense. Covasa's take-home sequence (s33) is the plan of this chapter: **focus** (cornea + lens) → **adjust** (pupil, accommodation) → **detect** (rods and cones) → **process** (retinal circuits) → **perceive** (optic pathway → visual cortex).
+@story
+# Focus
+Light is an electromagnetic wave; we see ==400–700 nm== (s6). The **cornea** gives most of the eye's focusing power and the **lens** adds adjustable power; together they focus an **inverted** image on the retina (s7). A convex lens converges light (positive power), a concave lens diverges it; power in dioptres = 1 / focal length in metres, so ==0.5 m gives +2 D== (s8).
+# Feed and pressure
+Aqueous humor, made by the ciliary processes, flows through the pupil to the anterior chamber and leaves by the trabecular meshwork and **Schlemm's canal**. It nourishes the avascular cornea and lens; poor drainage raises the eye pressure, the major risk factor for **glaucoma** (s10–11).
+# Adjust: pupil and lens
+The pupil is the aperture: parasympathetic → sphincter → **miosis**; sympathetic → dilator → **mydriasis**. Light in one eye constricts **both** pupils: input by the optic nerve, output by CN III (s12–14). For near vision the **ciliary muscle contracts**, zonules relax and the lens becomes rounder: more power ([[accommodation]]) (s16).
+# Detect, backwards
+Rods see in dim light without colour; cones see colour and detail in daylight (s22). In darkness a photoreceptor is relatively **depolarised**. Light activates the photopigment, **cGMP falls**, cation channels close, and the cell !!hyperpolarises!! and releases less glutamate: a graded response, not an AP (s25).
+# Process
+Photoreceptor → **bipolar** cell (ON or OFF) → **ganglion** cell; horizontal and amacrine cells compare and time the signals (s26). !!Ganglion cells fire the first action potentials!!; their axons form the optic nerve (s27).
+# Perceive
+Optic nerve → **chiasm** (nasal fibres cross) → optic tract → **LGN** → optic radiations → primary visual cortex in the **occipital** lobe. So each hemisphere receives the **opposite** visual field (s28–30).
+@chain From light to sight
+- **cornea + lens** focus an inverted image
+- **pupil + accommodation** adjust it
+- **rods and cones** hyperpolarise in light
+- bipolar → **ganglion cells** fire the first APs
+- chiasm → LGN → **occipital cortex**
+@picture A camera. The cornea is the fixed lens, the lens is the zoom, the pupil is the diaphragm and the retina is the sensor. But this sensor works upside down: in the dark it "talks" all the time (glutamate), and light makes it go quiet.
+@cya
+- Who gives most of the focusing power? How is lens power calculated?
+- Trace the aqueous humor. Why does poor drainage matter?
+- Light reflex and blink reflex: afferent and efferent nerves?
+- For near vision, what do the ciliary muscle, zonules and lens do? Name the 3 parts of the near response.
+- Myopia, hyperopia, astigmatism, presbyopia: where is the problem and which lens corrects it?
+- Does light depolarise or hyperpolarise a photoreceptor? Which retinal cells send APs to the brain?
+- Why does each hemisphere see the opposite visual field?
+@prof
+- "Why does ciliary-muscle contraction help near vision?" (review, s32).
+- "Why do **both** pupils constrict when one eye is illuminated?" (s32).
+- "Does light depolarize or hyperpolarize a photoreceptor?" (s32).
+- "Which retinal cells send action potentials to the brain?" → ganglion cells (s32).
+@goal explain <b>refraction</b> and lens power, the <b>aqueous humor</b> route, the <b>pupil and blink reflexes</b>, <b>accommodation</b> and the near response, the <b>refractive errors</b>, <b>rods vs cones</b>, <b>phototransduction</b>, retinal circuits, the <b>visual pathway</b> and 4 clinical problems.
+@sec Optics: the eye focuses light (slides 4–9)
+key: Cornea = most power; lens = adjustable power; the image on the retina is inverted. D = 1 / focal length (m).
+cue: Job of each part? | Visible range? | Convex vs concave? | Dioptre? | Sclera, choroid, ciliary body, zonules?
+tags: []
+| Structure | Job |
+| cornea | **most** of the focusing power |
+| lens | **adjustable** focusing power |
+| iris + pupil | control light entry |
+| retina | detects and processes light |
+| optic nerve | carries the retinal output |
+| sclera | tough outer coat |
+| choroid | vascular layer supporting the outer retina |
+| ciliary body | makes aqueous humor and adjusts the lens |
+| zonules | fibres from the ciliary body to the lens |
+- [fc Light] electromagnetic wave, visible ==400–700 nm== · wavelength → colour · intensity → brightness (s6)
+- [ts Refraction] light changes direction at an interface between media · cornea + lens focus an **inverted** image on the retina (s7)
+- [ts Lens power] **convex** lens converges = **positive** power · **concave** lens diverges = **negative** · power (D) = 1 / focal length (m): ==0.5 m → +2 D== (s8)
+@sec Aqueous humor, vitreous, glaucoma (slides 10–11)
+key: Ciliary processes → posterior chamber → pupil → anterior chamber → trabecular meshwork → Schlemm's canal.
+cue: Route of aqueous humor? | 2 roles? | What sets eye pressure? | Glaucoma? | Vitreous?
+tags: []
+flow: ciliary processes > posterior chamber > pupil > anterior chamber > trabecular meshwork > !Schlemm's canal
+- [sg Aqueous humor] flows **continuously** · nourishes the **avascular** cornea and lens · eye pressure depends on **production and drainage** (s10)
+- [tr Glaucoma] impaired drainage may raise intraocular pressure · glaucoma **damages the optic nerve**; elevated pressure is a **major risk factor** (s11)
+- [sg Vitreous] transparent gel behind the lens · transmits light and keeps the **globe's shape**
+@sec The pupil and two reflexes (slides 12–15)
+key: Parasympathetic → sphincter → miosis. Light reflex: CN II in, CN III out, both pupils. Blink: V1 in, VII out.
+cue: Miosis vs mydriasis: which system? | Why a small pupil? | Light reflex limbs? | Direct vs consensual? | Blink limbs?
+tags: []
+- [sg Pupil] **miosis** = constriction: parasympathetic → iris **sphincter** · **mydriasis** = dilation: sympathetic → iris **dilator** · a smaller pupil reduces light entry and **increases depth of focus** (s12)
+| Reflex | Afferent (input) | Centre | Efferent (output) | Result |
+| pupillary light reflex | retina → **optic nerve (II)** | midbrain, both sides | **oculomotor (III)** → ciliary ganglion → iris sphincter | **direct** (lit pupil) + **consensual** (other pupil) constriction |
+| corneal (blink) reflex | **trigeminal, ophthalmic division (V1)** | trigeminal sensory → facial motor nucleus | **facial (VII)** closes the eyelids | both eyes blink |
+- [fc Different] the blink reflex is a **different reflex** from pupil constriction (s15)
+@sec Accommodation and the near response (slides 16–18)
+key: Near: ciliary muscle contracts → zonules relax → lens rounder → power increases. Near triad: accommodation, convergence, miosis.
+cue: Near vs far: ciliary, zonules, lens? | Near triad and its nerves? | Presbyopia?
+tags: [["ex", "◎ JUN23 Q17"]]
+| | Near vision | Distance vision |
+| ciliary muscle | __contracts__ | relaxes |
+| zonules | __relax__ | tighten |
+| lens | __rounder → power increases__ | flatter → power decreases |
+- [ts Near response] **accommodation** (more lens power) + **convergence** (both eyes turn toward the object) + **miosis** (depth of focus) · accommodation and miosis are **parasympathetic**; convergence uses **somatic motor** fibres in **CN III** (s17)
+- [tr Presbyopia] the ageing lens is less able to change shape → accommodation falls, near work becomes hard · a **converging** lens helps · presbyopia ≠ hyperopia, although both may need positive lenses (s18)
+@sec Refractive errors and acuity (slides 19–20)
+key: Myopia: focus in front → concave (−). Hyperopia: focus behind → convex (+). Astigmatism: cylindrical.
+cue: Where is the focus in each? | Which lens corrects? | Astigmatism cause? | Snellen 6/6?
+tags: []
+| Condition | Focus or cause | Correction |
+| [[emmetropia]] | **on** the retina with accommodation relaxed | none |
+| [[myopia]] | **in front** of the retina | **concave** (−) lens |
+| [[hyperopia]] | **behind** the retina (the young compensate by accommodating) | **convex** (+) lens |
+| [[astigmatism]] | unequal refractive power in different meridians, often corneal curvature | **cylindrical** lens |
+- [fc Visual acuity] ability to resolve fine detail · **Snellen 6/6 = 20/20** · usually tested at ==6 m (20 ft)== (s20)
+box mn MNEMONIC:
+  > **M**yopia = **M**inus lens, the image falls short. **H**yperopia = plus lens, the image goes **H**igh over the retina, behind it.
+@sec Retina, rods and cones (slides 21–24)
+key: Photoreceptor → bipolar → ganglion; ganglion axons form the optic nerve. Rods: dim light. Cones: colour and detail.
+cue: Main signal flow? | Rods vs cones? | 3 cone types? | Fovea? | Optic disc?
+tags: []
+- [sg Layout] light passes **through** the inner retinal layers to reach the photoreceptors, which lie next to the **pigment epithelium** · main flow: photoreceptor → bipolar → ganglion (s21)
+| | Rods | Cones |
+| sensitivity | **highly sensitive**: dim-light vision | daylight vision |
+| colour | none | colour: **S, M, L** cones prefer short, medium, long wavelengths; the brain compares them |
+| detail | low | **high** spatial resolution |
+- [sg Fovea] centre of the **macula** · densely packed with cones · inner layers displaced aside → better light access, **highest acuity** (s23)
+- [sg Optic disc] ganglion-cell axons leave the eye · **no photoreceptors** → the physiological **blind spot**, hidden by binocular overlap and perceptual filling-in (s24)
+@sec Phototransduction and retinal circuits (slides 25–27)
+key: Dark = depolarised. Light: cGMP falls, cation channels close, hyperpolarised, less glutamate. Ganglion cells fire the first APs.
+cue: State in the dark? | 4 steps in light? | AP or graded? | ON vs OFF? | Horizontal vs amacrine? | Who sends APs?
+tags: []
+flow: light activates photopigment > cGMP falls > cation channels close > !photoreceptor hyperpolarises > less glutamate released
+- [ts Dark] photoreceptors are relatively **depolarised** (s25)
+- [ts Graded] the light response is **graded**, not an action potential
+| Cell | Job |
+| bipolar | passes signals toward ganglion cells · **ON** pathways answer light increments, **OFF** pathways decrements |
+| horizontal | compares **neighbouring** regions (contrast) |
+| amacrine | modifies **timing** and interactions in the inner retina |
+| ganglion | !!generates action potentials!!; axons form the optic nerve; channels for detail, contrast, motion |
+@sec Visual pathway and clinic (slides 28–31)
+key: Optic nerve → chiasm (nasal fibres cross) → tract → LGN → radiations → occipital cortex. Each hemisphere sees the opposite field.
+cue: 5 names? | Which fibres cross? | What does V1 analyse? | 4 fundus problems?
+tags: []
+| Name | What it is |
+| optic nerve | output from **one** eye |
+| [[optic chiasm]] | **partial** crossing of fibres |
+| optic tract | fibres **after** the crossing |
+| [[LGN]] (lateral geniculate nucleus) | **thalamic** relay |
+| optic radiations | fibres from the LGN to the visual cortex |
+- [cs Crossing] **nasal** retinal fibres cross at the chiasm, temporal fibres do not → the **left** visual field of both eyes reaches the **right** hemisphere (s29)
+- [fc Cortex] primary visual cortex in the **occipital** lobe analyses orientation and contrast · association areas combine features into objects · vision also guides eye movements (s30)
+| Problem | What it is |
+| glaucoma | optic-nerve injury, often linked to high eye pressure |
+| [[macular degeneration]] | central retinal damage → loss of **detailed** vision |
+| [[papilledema]] | optic-disc **swelling** from raised **intracranial** pressure |
+| [[optic atrophy]] | loss of nerve fibres → **pale** disc |
+@memo
+- Near: ciliary **contracts**, zonules **relax**, lens **rounder**, power **↑**. ✗NOT "ciliary relaxes, zonules tense".
+- Light reflex: in **CN II**, out **CN III**, both pupils. Blink: in **V1**, out **VII**.
+- Myopia → **concave (−)**; hyperopia → **convex (+)**; astigmatism → cylindrical; presbyopia → converging.
+- Light **hyperpolarises** photoreceptors (cGMP ↓). ✗NOT depolarises, ✗NOT an AP.
+- **Ganglion** cells send the APs; nasal fibres cross → opposite visual field.
+@trap
+- {tp TRAP} The cornea, not the lens, gives most of the focusing power; the lens only adjusts.
+- {tp TRAP} Presbyopia is not hyperopia, even though both may need plus lenses.
+- {tp TRAP} Papilledema comes from **intracranial** pressure; glaucoma from **intraocular** pressure.
+- {tp TRAP} Convergence uses somatic fibres of CN III, not parasympathetic ones.
+@in3 The cornea gives most of the focusing power and the lens adds adjustable power, so an inverted image falls on the retina; aqueous humor from the ciliary processes drains through Schlemm's canal, and poor drainage raises pressure and risks glaucoma. The pupil constricts (parasympathetic, CN II in, CN III out, direct and consensual) and, for near vision, the ciliary muscle contracts so the lens rounds up, along with convergence and miosis; myopia is corrected by concave, hyperopia by convex lenses. In light, rods and cones hyperpolarise (cGMP falls), bipolar cells relay to ganglion cells that fire the first APs, and the optic nerve, chiasm (nasal fibres cross), LGN and radiations bring the opposite visual field to the occipital cortex.
+@cards
+# Optics
+- Most of the eye's focusing power comes from the {{cornea}}.
+- The image on the retina is {{inverted}}.
+- A lens with a focal length of 0.5 m has a power of {{+2}} D.
+- Visible light is about 400 to {{700}} nm.
+- Aqueous humor drains through the trabecular meshwork into {{Schlemm's canal}}.
+- Glaucoma damages the {{optic nerve}}.
+# Pupil and accommodation
+- Parasympathetic activity contracts the iris {{sphincter}}: miosis.
+- The efferent limb of the pupillary light reflex is {{CN III}}.
+- Constriction of the unlit pupil is the {{consensual}} response.
+- The efferent limb of the blink reflex is the {{facial}} nerve.
+- For near vision, the ciliary muscle {{contracts}}.
+- For near vision, the zonules {{relax}} and the lens becomes rounder.
+- Convergence uses {{somatic}} motor fibres in CN III.
+# Errors
+- In myopia the focus falls {{in front of}} the retina.
+- Myopia is corrected with a {{concave}} lens.
+- Hyperopia is corrected with a {{convex}} lens.
+- Astigmatism is corrected with a {{cylindrical}} lens.
+- Snellen 6/6 equals {{20/20}}.
+# Retina and pathway
+- Rods give {{dim-light}} vision without colour.
+- The fovea is densely packed with {{cones}}.
+- The blind spot is the optic {{disc}}.
+- In light, photoreceptor cGMP {{falls}} and the cell hyperpolarises.
+- The first retinal cells to fire action potentials are the {{ganglion}} cells.
+- {{Nasal}} retinal fibres cross at the optic chiasm.
+- Papilledema is optic-disc swelling from raised {{intracranial}} pressure.
