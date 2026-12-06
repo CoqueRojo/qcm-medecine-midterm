@@ -1,0 +1,118 @@
+@where E3 covered the first emergency, acute liver failure. This last digestive chapter covers the other two: acute mesenteric ischaemia and acute pancreatitis. Different triggers, one common ending: the body-wide inflammation you met in Part B. Part F then starts the endocrine system.
+@story
+# A gut without blood
+**Acute mesenteric ischaemia** (AMI) is a sudden hypoperfusion of the ==small intestine and the right side of the colon==, from an occlusive or non-occlusive obstruction of the mesenteric **arteries or veins**. It is a rare cause of abdominal pain, but a **delay in diagnosis can be disastrous** (s32).
+# The clue: pain out of proportion
+The typical presentation is abdominal pain ==out of proportion to the examination findings== (s32). Slide 34 explains why: early, the SMA occlusion gives visceral **crampy** pain with **minimal tenderness**; then ischaemia becomes **transmural**, with a pro-inflammatory state and **focal peritoneal signs**; then **full-thickness necrosis** brings diffuse peritonitis, a rigid abdomen and sepsis.
+# Watershed points
+The intestines are fed by the coeliac artery, the SMA, the IMA and branches of the internal iliac artery. **Griffiths' and Sudeck's points** are watershed areas of the colonic supply and common locations for **ischaemia** (ischaemic colitis) (s33).
+# Restoring flow hurts too
+**Reperfusion** releases reactive oxygen species, activates macrophages and lymphocytes, kills epithelial and endothelial cells, makes vessels leak, calls in neutrophils and platelets and lets **bacteria translocate** to distant organs, ending in **MODS – SIRS – MOF** (s35).
+# Diagnose and treat
+==CT angiography is the initial imaging study of choice== (s36); angiography can also remove the clot (s37). The goals: restore blood flow before infarction, remove infarcted bowel, preserve bowel length, minimise reperfusion injury. **Endovascular** treatment if there is no necrosis, **surgical resection** if there is. Intestinal infarction carries a poor prognosis (s43).
+# Pancreatitis: the gland digests itself
+**Acute pancreatitis** is an acute inflammation from **activation of the pancreatic digestive enzymes inside the gland**, and in severe cases in the surrounding peritoneal and retroperitoneal tissues. ==80 % of cases come from alcohol or gallstones==, gallstones slightly more often (s38).
+# The biliary route
+A gallstone passing through the [[ampulla of Vater]] causes local oedema or spasm → obstruction of the pancreatic duct → pancreatic juice leaks into the interstitium → injury of the gland: acinar damage, inflammation, and enzyme activation that starts **autodigestion** → **SIRS → MODS → MSOF** (s39, s40). A biliary obstruction is treated by **ERCP** (s44).
+# One common ending
+ALF, AMI and acute pancreatitis converge on early **SIRS**, endothelial and microcirculatory dysfunction, capillary leak and coagulopathy. Without timely, targeted treatment they progress to ==multi-organ dysfunction and failure== (s46).
+@chain Biliary pancreatitis
+- gallstone through the **ampulla of Vater**
+- oedema / spasm → **pancreatic duct obstructed**
+- juice leaks into the interstitium
+- enzymes activate → **autodigestion**
+- **SIRS → MODS → MSOF**; ERCP removes the stone
+@picture Mesenteric ischaemia is a **road cut off**: first cramps, then the district dies and the fire spreads. Pancreatitis is a **blocked drain**: the enzymes cannot leave, so they digest the factory.
+@cya
+- Define AMI. Which territory does it hit, and what is the classic clue?
+- Give the stages of slide 34 from SMA occlusion to sepsis.
+- What does reperfusion injury lead to? Which imaging comes first?
+- Give the 4 goals of AMI treatment. Endovascular or surgery: when?
+- Define acute pancreatitis. What causes 80 %? Describe biliary pancreatitis step by step.
+- What do ALF, AMI and pancreatitis have in common?
+@goal recognise AMI and its stages, name the first imaging test and the goals of treatment, explain biliary pancreatitis and its treatment, and give the common ending of the three digestive emergencies.
+@sec Acute mesenteric ischaemia
+key: Small bowel and right colon lose their blood; the pain is far worse than the examination.
+cue: Definition and territory? | Causes? | Classic clinical clue? | Where are the watershed points?
+tags: []
+fig: S1.1
+- [fc Definition] **sudden hypoperfusion of the small intestine and the right side of the colon** (s32)
+- [fc Causes] occlusive or non-occlusive obstruction of the mesenteric **arteries or veins**
+- [fc Frequency] a rare cause of abdominal pain and an uncommon cause of the acute abdomen; **delay in diagnosis can be disastrous**
+- [tp Clue] **abdominal pain out of proportion to the examination findings**
+- [fc Watershed] **Griffiths' and Sudeck's points** = watershed areas of the colonic blood supply, common locations for ischaemia (ischaemic colitis) (s33)
+@sec From cramps to sepsis
+key: The mucosa hurts first, then the whole wall, then the bowel dies and the infection spreads.
+cue: The stages of slide 34? | What does reperfusion cause? | First imaging test?
+tags: []
+flow: SMA occlusion: visceral crampy pain, minimal tenderness > small bowel ischaemia > transmural ischaemia: pro-inflammatory state > focal peritoneal signs > full-thickness necrosis > !diffuse peritonitis, rigid abdomen, sepsis
+- [fc Reperfusion] mesenteric ischaemia / reperfusion → **↑ ROS**, macrophage and mast cell activation → apoptosis / necrosis of epithelial and endothelial cells → **vascular leak**, neutrophils, platelets → **bacterial translocation** to distant organs → **MODS – SIRS – MOF** (s35)
+- [fc Imaging] **CT angiography is the initial imaging study of choice** (s36): it shows the embolus in the SMA and a thickened, hypo-enhancing bowel
+- [fc Angiography] diagnoses and treats: the thromboembolic material can be removed (s37)
+@sec Treating mesenteric ischaemia
+key: Restore flow before the bowel dies; cut out what is dead, save what is alive.
+cue: The 4 goals? | Endovascular or surgery? | Prognosis of infarction?
+tags: []
+| Goal (slide 43) | Why |
+| **restore blood flow** as rapidly as possible | before infarction occurs |
+| **remove infarcted intestine** | dead bowel feeds sepsis |
+| **preserve bowel length** | keep as much non-infarcted bowel as possible |
+| **minimise reperfusion injury** | reperfusion → SIRS, MOF (s35) |
+- [fc Endovascular] effective in occlusive and non-occlusive ischaemia **with no bowel necrosis**
+- [fc Surgery] **resection** if the bowel is necrotic
+- [fc Prognosis] intestinal **infarction** = poor prognosis
+@sec Acute pancreatitis
+key: The enzymes switch on inside the pancreas; a gallstone at the ampulla is the commonest trigger.
+cue: Definition? | Two main causes? | Steps of biliary pancreatitis? | Treatment of biliary obstruction?
+tags: []
+fig: S3.1
+- [fc Definition] acute inflammation from **activation of pancreatic digestive enzymes within the gland**, and in severe cases in the surrounding peritoneal and retroperitoneal tissues (s38)
+- [fc Causes] many causes; **80 %** (developed world) = **alcohol or gallstones**, gallstones slightly more common
+flow: Gallstone passes the ampulla of Vater > local oedema or spasm > obstruction of the pancreatic duct > juice leaks into the interstitium: injury of the gland > acinar damage + enzyme activation: autodigestion > !SIRS > MODS > MSOF
+- [fc Treatment] biliary obstruction → **ERCP** (endoscopic retrograde cholangiopancreatography) (s44)
+note: Amylase and lipase make the diagnosis: see E2.
+@sec Take-home messages
+key: Three different emergencies end in the same fire: SIRS, leaky capillaries, then multi-organ failure.
+cue: The 8 core jobs again? | What do ALF, AMI and pancreatitis converge on?
+tags: []
+- [fc GI] GI physiology is integrated: 8 core jobs, with thirst and hunger as behavioural regulators (s45)
+- [fc ALF] time-critical; remove the offending drug promptly, give **NAC** to at-risk patients with liver injury, monitor for **cerebral oedema** (s45)
+- [fc Common ending] ALF, AMI and acute pancreatitis converge on early **SIRS**, endothelial and microcirculatory dysfunction, **capillary leak** and **coagulopathy** (s46)
+- [fc Without treatment] → **multi-organ dysfunction and failure**
+@memo
+- AMI = small intestine + **right** colon. ✗NOT the left colon.
+- Clue: pain **out of proportion** to the examination.
+- First imaging in AMI: **CT angiography**. ✗NOT ultrasound.
+- No necrosis → endovascular; necrosis → **surgical resection**.
+- Pancreatitis: **80 %** alcohol or gallstones, gallstones slightly more common.
+- Biliary obstruction → **ERCP**.
+- All three emergencies → **SIRS → MODS / MOF**.
+@trap
+- {tp TRAP} Early AMI has minimal tenderness: a soft belly does not rule it out.
+- {tp TRAP} Restoring the flow is not harmless: reperfusion injury can itself lead to SIRS and MOF.
+- {tp TRAP} Gallstones, not alcohol, are slightly more common in the 80 %.
+@in3 Acute mesenteric ischaemia is a sudden hypoperfusion of the small bowel and right colon (occlusive or non-occlusive, arterial or venous) with pain out of proportion to the examination, evolving from crampy pain to transmural ischaemia, necrosis, peritonitis and sepsis; CT angiography comes first, and treatment restores flow (endovascular if no necrosis), resects dead bowel, preserves length and limits reperfusion injury. Acute pancreatitis is enzyme activation inside the gland, 80 % from alcohol or gallstones; a stone at the ampulla of Vater obstructs the pancreatic duct, the juice leaks and autodigestion starts, and biliary obstruction is treated by ERCP. ALF, AMI and pancreatitis all converge on SIRS, capillary leak and coagulopathy, then multi-organ failure.
+@cards
+# Ischaemia
+- Acute mesenteric ischaemia hits the small intestine and the {{right}} colon.
+- The classic clue of AMI is pain out of {{proportion}} to the examination.
+- Early AMI gives crampy pain with {{minimal}} tenderness.
+- Full-thickness necrosis gives diffuse {{peritonitis}} and a rigid abdomen.
+- Griffiths' and Sudeck's points are {{watershed}} areas of the colon.
+- Reperfusion lets bacteria {{translocate}} to distant organs.
+- The initial imaging study of choice in AMI is CT {{angiography}}.
+# Treatment
+- The first goal is to restore blood flow before {{infarction}}.
+- Without bowel necrosis, AMI can be treated by {{endovascular}} treatment.
+- Necrotic bowel needs surgical {{resection}}.
+- Intestinal infarction has a {{poor}} prognosis.
+# Pancreatitis
+- Acute pancreatitis comes from activation of digestive {{enzymes}} inside the gland.
+- {{80}} % of acute pancreatitis comes from alcohol or gallstones.
+- Of the two main causes, {{gallstones}} are slightly more common.
+- In biliary pancreatitis, a stone passes through the ampulla of {{Vater}}.
+- Activated enzymes start {{autodigestion}} of the gland.
+- Biliary obstruction is treated by {{ERCP}}.
+# Ending
+- ALF, AMI and pancreatitis all converge on early {{SIRS}}.
+- Without treatment they progress to multi-organ {{failure}}.

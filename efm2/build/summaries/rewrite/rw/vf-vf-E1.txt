@@ -1,0 +1,116 @@
+@where New part: we leave the lungs and follow a meal. This first digestive chapter shows the normal machine: the tube and its gates, its 8 jobs, its blood supply, and the two drives (thirst and hunger) that make us drink and eat. E2 then looks at how the food moves.
+@story
+# One long tube with helpers
+The digestive tract is ==one long tube== from the mouth to the anus, with helpers plugged into it: the [[liver]] and gallbladder (they make and store bile) and the [[pancreas]] (enzymes and bicarbonate). Rings of muscle, the **sphincters**, work as gates: upper and lower oesophageal sphincters, pylorus, sphincter of Oddi, ileocaecal valve, internal and external anal sphincters (s6).
+# A factory line
+The lecture draws the tract as a factory (s6). The mouth is the **chopper**. The stomach is a **blender, acid sterilizer and reservoir**. The duodenum is the **reaction vessel**, where the liver (**detergent supplier**: bile) and the pancreas (**enzyme supplier and neutralizer**) pour in. The small intestine is the **catalytic and absorptive surface**, the colon the **residue combuster, desiccator and pelleter**, and the anus the **emission control device**.
+# Eight jobs, one goal
+The tract does **8 core jobs**: motility, secretion, digestion, absorption, storage, endocrine signalling, protection and expulsion. The goal of the whole system is ==absorption==: getting nutrients into the body. If an area loses the ability to move chyme (motility), serious disease can develop (s9, s10).
+# Three arteries
+Blood reaches the gut from the aorta through the [[coeliac trunk]], the [[superior mesenteric artery]] (SMA) and the [[inferior mesenteric artery]] (IMA). The lecture's drawing marks two weak points between territories: **Griffiths' point** and **Sudeck's point** (s8). They are **watershed** areas, common locations for ischaemia (s33, see E4).
+# Thirst
+Thirst answers a rise in **plasma osmolarity** (cell dehydration, sensed by hypothalamic **osmoreceptors**) or a fall in **blood volume / pressure** (vascular dehydration, sensed by arterial **baroreceptors**, plus renin → angiotensin II). It starts with only a ==1–2 % rise in osmolarity==, but needs a ==12–15 % fall in blood volume== (s11, s12).
+# Hunger
+Hunger is a powerful behavioural drive to ensure nutrient intake. The [[hypothalamus]] answers endocrine and nerve inputs: the **lateral** area is the appetite centre, the **ventromedial** area the satiety centre. Hunger and satiety are not completely understood (s13).
+@chain A hot day without water
+- sweating + insensible loss
+- plasma osmolarity **↑ 1–2 %**
+- hypothalamic **osmoreceptors** fire
+- **thirst** (and dry mouth)
+- drinking → water uptake by the gut switches thirst **off**
+@picture A **food factory**: chop, mix and sterilise, react with detergent and enzymes, absorb, dry, then evacuate, with a gate between each workshop.
+@cya
+- Give the factory role of the mouth, stomach, duodenum, small intestine and colon.
+- Name the sphincters of the tract.
+- Name the 8 core jobs. Which one is the goal?
+- Which three arteries feed the gut? Name the two weak points of slide 8.
+- What two changes trigger thirst, and how big must each be? Which hypothalamic areas control hunger and satiety?
+@goal give the factory role of each segment, name the 8 jobs and the 3 gut arteries with the two watershed points, and explain thirst and hunger.
+@sec The tube, its gates and its factory roles
+key: One tube, helpers plugged in, and a gate between each workshop.
+cue: Factory role of each segment? | What does each really do? | Name the gates.
+tags: []
+| Segment | Factory role (slide 6) | What it does (slide 7) |
+| **mouth** | chopper | mechanical breakdown; saliva starts digestion |
+| **stomach** | blender · acid sterilizer · reservoir | chemical breakdown by acid and enzymes, mixing contractions; stores |
+| **duodenum** | reaction vessel | receives bile and pancreatic juice |
+| **liver + gallbladder** | detergent supplier | bile (lipid digestion), stored and concentrated in the gallbladder |
+| **pancreas** | enzyme supplier · neutralizer | digestive enzymes and electrolytes (bicarbonate); hormones |
+| **small intestine** | catalytic and absorptive surface | enzymatic digestion and absorption of water, nutrients, vitamins, ions; host defence |
+| **large intestine** | residue combuster · desiccator · pelleter | dehydration and compaction of waste; absorbs water and electrolytes |
+| **anus** | emission control device | expulsion |
+- [fc Gates] upper + lower **oesophageal** sphincters · **pylorus** · **sphincter of Oddi** · **ileocaecal** valve · **internal + external anal** sphincters (s6)
+@sec The 8 core jobs
+key: Eight jobs serve one goal: absorption.
+cue: The 8 jobs, one line each? | Which is the goal? | What happens if motility fails?
+tags: []
+| Job (slides 9–10) | In one line |
+| **motility** | several forms of propulsion move chyme; if an area loses it, serious disease develops |
+| **secretion** | mucus, electrolytes and enzymes for lubrication, digestion and absorption |
+| **digestion** | mechanical and chemical action of enzymes and gastric acid (HCl) |
+| **absorption** | ==the goal==: getting nutrients into the body |
+| **storage** | stomach and large intestine |
+| **endocrine** | hormones from cells of the stomach, intestines, pancreas and liver |
+| **protection** | against ingested bacteria and antigens: gastric HCl and immune activity |
+| **expulsion** | defecation of faecal waste after absorption |
+box mn MNEMONIC:
+  > **"My Sister Digests And Stores, Every Plate Eaten"**: Motility, Secretion, Digestion, Absorption, Storage, Endocrine, Protection, Expulsion.
+@sec Blood supply
+key: Three arteries from the aorta; the borders between them are the weak points.
+cue: The 3 gut arteries and their territories? | Where are Griffiths' and Sudeck's points?
+tags: []
+fig: S3.1
+| Artery (drawn on slide 8) | Territory |
+| **coeliac trunk** | stomach, liver, pancreas, duodenum |
+| **superior mesenteric** (SMA) | small intestine + right colon |
+| **inferior mesenteric** (IMA) | left colon + upper rectum |
+- [fc Weak points] **Griffiths' and Sudeck's points** are **watershed** areas of the colonic blood supply and common locations for ischaemia (s8, s33)
+- [bs BEYOND THE SLIDES] The territories in the table are standard anatomy (the slides only draw the arteries). Griffiths' point lies at the splenic flexure (SMA / IMA border), Sudeck's point between the sigmoid and the rectum.
+note: Ischaemia comes back in E4.
+@sec Thirst and hunger
+key: A tiny rise in osmolarity, or a big fall in volume, makes us thirsty; the hypothalamus runs hunger.
+cue: The 2 triggers of thirst and their thresholds? | Which sensors? | Routes of water loss? | Appetite vs satiety centre?
+tags: []
+fig: S4.1
+| Trigger (slides 11–12) | Sensor | Threshold |
+| **↑ plasma osmolarity** (cell dehydration) | hypothalamic **osmoreceptors** | small: **+1–2 %** |
+| **↓ blood volume / BP** (vascular dehydration, ↓ ECF) | arterial **baroreceptors**; kidney: renin → **angiotensin II** | large: **−12–15 %** |
+- [fc Also] a dry mouth and pharynx stimulate thirst; **water uptake by the GI tract** inhibits it (s12)
+- [fc Losses] urine, faecal fluid, sweating, and **insensible loss** (diffusion through the skin, evaporation while breathing) (s11)
+- [fc Hunger] a powerful behavioural drive; the **hypothalamus** responds to endocrine and nerve input: **lateral** = appetite centre, **ventromedial** = satiety centre; not completely understood (s13)
+@memo
+- 8 jobs: motility, secretion, digestion, **absorption** (the goal), storage, endocrine, protection, expulsion.
+- Thirst: osmolarity **+1–2 %** or blood volume **−12–15 %**. ✗NOT the other way round.
+- Thirst can come from volume loss too, not only from osmolarity.
+- Lateral hypothalamus = **appetite**; ventromedial = **satiety**. ✗NOT reversed.
+- Coeliac → stomach, liver, pancreas · SMA → small bowel + right colon · IMA → left colon.
+@trap
+- {tp TRAP} Thirst is much more sensitive to osmolarity (1–2 %) than to volume (12–15 %).
+- {tp TRAP} The stomach and the large intestine are both storage sites.
+@in3 The digestive tract is one tube with helpers (liver, gallbladder, pancreas) and gates (sphincters), drawn as a factory line from the chopper (mouth) to the emission control device (anus). It does 8 jobs (motility, secretion, digestion, absorption, storage, endocrine, protection, expulsion) whose goal is absorption, and it is fed by the coeliac trunk, SMA and IMA, with weak points at Griffiths' and Sudeck's points. Thirst starts when plasma osmolarity rises 1–2 % (osmoreceptors) or blood volume falls 12–15 % (baroreceptors, angiotensin II), and the hypothalamus runs hunger (lateral = appetite, ventromedial = satiety).
+@cards
+# Tube
+- In the factory picture, the stomach is a blender, an acid sterilizer and a {{reservoir}}.
+- The duodenum is the reaction {{vessel}}.
+- The liver is the {{detergent}} supplier.
+- The pancreas is the enzyme supplier and {{neutralizer}}.
+- The colon dries the residue: it is the {{desiccator}} and pelleter.
+- The gate between the ileum and the colon is the {{ileocaecal}} valve.
+- Bile and pancreatic juice enter the duodenum through the sphincter of {{Oddi}}.
+# Jobs
+- The GI tract has {{8}} core jobs.
+- The goal of the GI system is {{absorption}}.
+- The stomach and the large {{intestine}} are storage sites.
+- Protection against ingested bacteria relies on gastric {{HCl}} and immune activity.
+# Blood
+- The stomach, liver and pancreas are fed by the {{coeliac}} trunk.
+- The small intestine and right colon are fed by the {{superior}} mesenteric artery.
+- The left colon is fed by the {{inferior}} mesenteric artery.
+- The weak point at the splenic flexure is {{Griffiths'}} point.
+# Thirst and hunger
+- Thirst starts when plasma osmolarity rises by only {{1–2}} %.
+- Thirst starts when blood volume falls by {{12–15}} %.
+- Elevated osmolarity is sensed by hypothalamic {{osmoreceptors}}.
+- Water lost through the skin and breathing is {{insensible}} loss.
+- The {{lateral}} hypothalamus is the appetite centre.
+- The {{ventromedial}} hypothalamus is the satiety centre.
