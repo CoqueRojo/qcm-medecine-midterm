@@ -1,0 +1,158 @@
+@where Synapses pass signals on (N3a). This chapter is where signals **start**: sensory receptors turn a stimulus into a **receptor potential**, three neurons relay it to the cortex, and the shortest loop of all, the **reflex**, answers without waiting for the brain.
+@story
+# From stimulus to signal
+A sensory receptor **transduces** stimulus energy (light, heat, sound) into electrical energy. It is either the specialised ending of a sensory neuron or a separate cell next to it (s48–49). It makes a [[receptor potential]]: a depolarising graded potential with **no refractory period**, so rapid stimuli summate (s50).
+# Which stimulus, how strong?
+Each receptor has an [[adequate stimulus]], the one it is most sensitive to; pressing on the eye makes photoreceptors "see" light (s55). Because APs are all-or-none, a stronger stimulus is coded by **more receptors** stimulated (a larger area) and a **higher AP frequency** (s56).
+# Changing the response
+A response can change in 3 ways. The receptor **adapts** to a sustained stimulus (a smell "goes away"). A neuron **habituates** to a repeated stimulus (less synaptic activity) or becomes **sensitised** after a strong or noxious one (s57–64). [[Tonic]] receptors adapt slowly and report steady states; [[phasic]] receptors adapt fast and report change (s59–62).
+# Three relays and a map
+The first-order neuron runs from the receptor to the dorsal horn or medulla; the second-order neuron **crosses** and goes to the thalamus; the third-order neuron reaches the cortex (s65–68). Each receptor group travels in its own [[labeled line]], building "maps" in the CNS (s69). Small receptive fields and [[lateral inhibition]] sharpen discrimination (s71–73).
+# Five special senses
+Smell, taste, hearing, balance and vision sit in special sense organs, each with its own receptors, nerves and cortex (s74–80).
+# The shortest loop
+A [[reflex]] is a rapid, predictable, involuntary motor response using the fewest cells: receptor, sensory neuron, CNS neuron, motor neuron, effector (s81–84). Pulling a hand from a thumbtack is a spinal reflex; feeling the pain and saying "Ouch!" takes the slower path through the brain (s86–88).
+@chain The reflex arc
+- **receptor** detects the stimulus
+- **sensory neuron** relays it to the CNS
+- **integration** neuron in the cord (or brain)
+- **motor neuron** carries the response out
+- **effector** (muscle or gland) acts
+@picture A newsroom. Reporters in the field (receptors) phone in; the bigger the event, the more often they call and the more reporters call (frequency and recruitment). Each beat goes to its own desk (labeled line). Some reporters call only when something changes (phasic); others call all day (tonic). For a fire, the doorman acts before telling the editor (reflex).
+@cya
+- What is a receptor potential? Give 3 properties and the 2 set-ups (part of the neuron vs separate cell).
+- Name the receptor types by stimulus. What is the adequate stimulus?
+- How is stimulus intensity coded?
+- Adaptation, habituation, sensitisation: define each and give the mechanism.
+- Tonic vs phasic: adaptation, firing, examples?
+- Give the 3 orders of sensory neurons and where each runs. Which one crosses?
+- Name the 5 parts of the reflex arc and 4 pairs of reflex classes.
+@prof
+- Receptor potential: the trigger zone is **on the dendrite, NOT the axon hillock** like other neurons (s50).
+- Photoreceptors respond weakly to pressure on the eye → "perception" of light (s55).
+- Sensitisation: serotonin → cAMP → **blocks K⁺ channels** → longer presynaptic AP (s64).
+- Withdrawal reflex: one interneuron in the cord, effector = **biceps brachii** (s86).
+@goal explain <b>transduction</b>, the <b>receptor potential</b> and <b>intensity coding</b>, define <b>adaptation, habituation and sensitisation</b>, compare <b>tonic and phasic</b> receptors, give the <b>three orders</b> of sensory neurons, and describe the <b>reflex arc</b> and its classes.
+@sec Sensory receptors and transduction (slides 46–53)
+key: Receptors transduce stimulus energy into a depolarising receptor potential, which fires APs in the afferent neuron.
+cue: 3 sensory divisions? | 2 receptor locations? | Receptor potential: 3 properties? | Where is the trigger zone?
+tags: []
+- [sg Divisions] **somatic** (skin, skeletal muscle, joints) · **visceral** (organs; not consciously perceived) · **special senses** (eyes, ears, taste, smell) (s46–47)
+- [sg Transduction] conversion of stimulus energy (light, heat, sound) into **electrical** energy · stimulus = a change the body can detect (s49)
+- [sg Receptor potential] **depolarising graded potential** · **no refractory period** → summation of rapid stimuli · converted into APs in the sensory neuron (s50)
+| Receptor set-up | How the AP starts |
+| receptor = **ending of the afferent neuron** | stimulus opens nonspecific cation channels → local current → voltage-gated Na⁺ channels → AP |
+| receptor = **separate cell** | stimulus → Ca²⁺ in → the cell **releases transmitter** onto the afferent neuron → AP |
+- [fc Trigger zone] in sensory neurons it is on the **dendrite**, !!not the axon hillock!! (s50)
+@sec Receptor types, adequate stimulus, intensity (slides 54–56)
+key: Each receptor has an adequate stimulus. Intensity = number of receptors + AP frequency.
+cue: 6 receptor types? | Adequate stimulus? | How is a strong stimulus coded?
+tags: []
+| Receptor | Detects |
+| photoreceptors | wavelengths of light |
+| mechanoreceptors | muscle stretch, touch, sound, **blood pressure** |
+| thermoreceptors | heat and cold |
+| osmoreceptors | concentration of solutes |
+| chemoreceptors | specific chemicals: taste, smell |
+| [[nociceptors]] | tissue damage |
+- [sg Adequate stimulus] the specific stimulus a receptor is most sensitive to · some respond **weakly** to others: pressing the eye → "perception" of light (s55)
+- [ts Recruitment] stronger stimuli affect **larger areas** → more receptors stimulated
+- [ts Frequency] stronger stimuli → larger receptor potential → **higher AP frequency** (never a bigger AP)
+@sec Adaptation, habituation, sensitisation (slides 57–64)
+key: The receptor adapts; the neuron habituates (less) or is sensitised (more).
+cue: 3 ways a response changes? | Mechanism of habituation? | Of sensitisation? | Tonic vs phasic?
+tags: []
+| Process | What happens | Mechanism / example |
+| receptor [[adaptation]] | less depolarisation to a sustained or repeated stimulus | a smell in a room "goes away" |
+| neuron [[habituation]] | less response to a **repeated** stimulus, by depressing synaptic activity | changes in **presynaptic voltage-gated Ca²⁺ channels** |
+| neuron [[sensitisation]] | more response after a **strong or noxious** stimulus | **serotonin** → cAMP cascade → !!blocks K⁺ channels!! → longer presynaptic APs |
+---
+| | Tonic | Phasic |
+| adapts | slowly or **not at all** | **rapidly** |
+| firing | constant rate while the stimulus lasts | burst at the **start and end** (off response) |
+| used for | continuous information: balance, posture | stimulus **changes** and intensity |
+| examples | proprioceptors, muscle stretch | temperature, smell, touch (a ring or a watch is soon not felt) |
+@sec Three orders of sensory neurons (slides 65–68)
+key: 1st: receptor → dorsal horn or medulla. 2nd: crosses → thalamus. 3rd: thalamus → cortex.
+cue: Where does each order run? | Which crosses the midline? | Where do pain and fine touch cross?
+tags: []
+| Order | Runs from → to | Level |
+| first | receptor → **dorsal horn** of the cord or **medullary nuclei** | receptor level |
+| second | synapses with the first, **crosses to the other side** → thalamus | circuit level |
+| third | **thalamus → cerebral cortex** | perception level |
+- [fc Where they cross] pain, temperature and coarse touch cross in the **spinal cord** · fine touch, vibration and proprioception cross in the **medulla** (s66–67)
+@sec Labeled lines and discrimination (slides 69–73)
+key: Labeled lines make cortical maps; small receptive fields and lateral inhibition sharpen localisation.
+cue: Labeled lines? | What sets cortical area size? | Receptive field? | Lateral inhibition?
+tags: []
+- [sg Labeled lines] information from one receptor group and body location travels on **the same path** to one brain region → "**maps**" in the CNS (s69)
+- [ts Coding type] the stimulus type is known from the **pathway** and the cortical area it reaches · the cortical area of a region depends on its **number of receptors** (sensitivity) (s70)
+- [sg Receptive field] small region of input a sensory neuron answers · more **receptors per area** → small dense fields → highest sensitivity (fingertips) · large diffuse fields → least sensitive (lower leg) (s71–72)
+- [ts Two-point test] small fields: two points felt as **two** · one large field: felt as **one** (s72)
+- [ts Lateral inhibition] the field closest to the stimulus is most active; neighbours are inhibited → more **contrast** and better localisation · happens in receptors and in the CNS via inhibitory neurons (s73)
+@sec The special senses (slides 74–80)
+key: Smell CN I · taste CN VII, IX, X · hearing and balance CN VIII · vision CN II.
+cue: Stimulus, receptor and nerve of each sense?
+tags: []
+| Sense | Stimulus | Receptor | Pathway |
+| smell | chemicals dissolved in olfactory mucosa | olfactory receptors | olfactory bulb, **CN I**, limbic system, hypothalamus, olfactory cortex |
+| taste | chemicals dissolved in saliva | taste buds | **CN VII, IX, X**, medulla, thalamus, gustatory cortex |
+| hearing | sound → fluid vibration in the inner ear | **hair cells** of the cochlea | **CN VIII**, thalamus, auditory cortex |
+| balance | head movement → fluid movement in the inner ear | hair cells of the **semicircular canals** | **CN VIII**, pons, medulla, cerebellum, cortex |
+| vision | light | photoreceptors | **CN II**, optic chiasm (some fibres cross), optic tracts, thalamus, visual cortex |
+@sec Reflexes (slides 81–88)
+key: Reflex = rapid, predictable, involuntary; few cells and synapses. Spinal or cranial, mono- or polysynaptic.
+cue: 5 parts? | Clinical value? | 4 pairs of classes? | Patellar vs withdrawal?
+tags: []
+- [sg Reflex] rapid, **predictable** motor response · fewest cells → minimal synapses → **fast, immediate, involuntary** (s81–82)
+- [tr Clinic] **exaggerated or absent** reflexes on one or both sides can point to nerve or CNS damage (s82)
+| Class | Meaning |
+| **spinal** / cranial | integrated in the cord, independent of the brain / integrated in the brain |
+| innate / **acquired** | present regardless of experience / habitual repetition becomes reflexive |
+| **monosynaptic** / polysynaptic | one sensory → motor synapse (**fast**) / interneurons in between (slower) |
+| somatic / visceral | controls skeletal muscle / controls organs and glands |
+- [ts Patellar] hammer stretches the quadriceps **muscle spindles** → sensory neurons → spinal motor neurons → quadriceps contracts: a kick (s83)
+- [ts Withdrawal] pain receptor in the hand → sensory neuron → **single interneuron** in the cord → motor neuron → **biceps brachii** contracts to remove the hand (s86)
+- [cs Slower path] the same thumbtack also travels up the **lateral spinothalamic tract** → thalamus → primary somatosensory cortex: awareness of pain → motor cortex and Broca's area → CN V, VII, XII → "Ouch!" (s87–88)
+@memo
+- Receptor potential: graded, **no refractory period**, summates; trigger zone on the **dendrite**.
+- Intensity = **frequency** + number of receptors. ✗NOT bigger APs.
+- Habituation: repeated stimulus, presynaptic Ca²⁺ channels. Sensitisation: noxious stimulus, serotonin → cAMP → K⁺ channels blocked.
+- Tonic = slow adapting (proprioceptors). Phasic = fast adapting (touch, smell, temperature).
+- 1st order → dorsal horn or medulla; **2nd order crosses** → thalamus; 3rd → cortex.
+- Withdrawal reflex: one interneuron, effector **biceps brachii**.
+@trap
+- {tp TRAP} Habituation follows a harmless repeated stimulus; sensitisation follows a noxious one.
+- {tp TRAP} The **second**-order neuron crosses the midline, not the first.
+- {tp TRAP} Taste uses **three** cranial nerves (VII, IX, X); hearing and balance share CN VIII.
+- {tp TRAP} Monosynaptic reflexes are the fastest; polysynaptic ones take longer.
+@in3 Sensory receptors transduce stimuli into receptor potentials (graded, no refractory period, trigger zone on the dendrite), and intensity is coded by the number of receptors and the frequency of APs. Receptors adapt (tonic slowly, phasic fast), while neurons habituate to repeated stimuli or are sensitised by noxious ones (serotonin, cAMP, blocked K⁺ channels); the signal climbs through first-order, crossing second-order and thalamocortical third-order neurons along labeled lines, sharpened by small receptive fields and lateral inhibition. A reflex is the fastest loop (receptor, sensory neuron, integration, motor neuron, effector), classed as spinal or cranial, innate or acquired, mono- or polysynaptic, somatic or visceral.
+@cards
+# Receptors
+- Converting stimulus energy into electrical energy is sensory {{transduction}}.
+- Receptor potentials have no {{refractory}} period.
+- In a sensory neuron the trigger zone is on the {{dendrite}}.
+- A separate receptor cell excites the afferent neuron by releasing {{transmitter}}.
+- Osmoreceptors detect the concentration of {{solutes}}.
+- The stimulus a receptor is most sensitive to is its {{adequate}} stimulus.
+- A stronger stimulus raises the {{frequency}} of APs.
+# Changing responses
+- Habituation involves presynaptic voltage-gated {{Ca²⁺}} channels.
+- Sensitisation uses serotonin and a {{cAMP}} cascade.
+- In sensitisation, {{K⁺}} channels are blocked.
+- {{Tonic}} receptors adapt slowly or not at all.
+- Phasic receptors fire at the start and {{end}} of a stimulus.
+- Proprioceptors are {{tonic}} receptors.
+# Pathways
+- The first-order neuron ends in the dorsal horn or the {{medulla}}.
+- The {{second}}-order neuron crosses to the other side.
+- The third-order neuron runs from the {{thalamus}} to the cortex.
+- Information travelling on the same path builds "{{maps}}" in the CNS.
+- {{Lateral inhibition}} increases contrast and localisation.
+- Taste travels in cranial nerves VII, IX and {{X}}.
+# Reflexes
+- A reflex is a rapid, {{predictable}} motor response.
+- The patellar reflex starts in the quadriceps muscle {{spindles}}.
+- A {{monosynaptic}} reflex has a single sensory-to-motor synapse.
+- The effector of the withdrawal reflex is the {{biceps brachii}}.
+- Awareness of pain travels in the lateral {{spinothalamic}} tract.
