@@ -1,0 +1,84 @@
+@where R3: GFR depends on the glomerular pressure, set by the two arterioles. But your blood pressure changes all day (sleep, stairs, stress). This chapter shows how the nephron keeps its GFR **stable by itself**; R4b adds the nerves and hormones.
+@story
+# Three controls
+GFR is controlled by ==adjusting the glomerular blood pressure from moment to moment== (s2), with three homeostatic mechanisms: **renal autoregulation**, **nervous (sympathetic) control** and **hormonal control**.
+# Autoregulation: on its own
+[[Renal autoregulation]] is the ability of the nephrons to adjust their own blood flow and GFR ==without external (nervous or hormonal) control== (s3). It keeps GFR relatively stable in spite of changes in systemic blood pressure: renal blood flow is flat between a mean arterial pressure of about **70 and 175 mmHg** (s9). There are two methods: the **myogenic mechanism** (intrinsic autoregulation) and **tubuloglomerular feedback** (extrinsic autoregulation) (s3, s11).
+# Myogenic: a muscle that resists stretch
+The myogenic mechanism, or [[Bayliss effect]], keeps the capillary flow constant whatever the arterial pressure (s4). It relies on the tendency of smooth muscle to ==contract when stretched==. If BP **rises**, the afferent arteriole is stretched and ==constricts==, so blood flow into the glomerulus does not change (s5–6). If BP **falls**, the afferent arteriole ==dilates==, blood flows in more easily, and filtration stays stable (s7). In the slide tables, BP, flow, initial diameter and initial GFR all move one way, the regulated diameter moves the other way, and the regulated GFR is unchanged (→) (s8).
+# The juxtaglomerular apparatus
+The [[juxtaglomerular apparatus]] (JGA) sits at the end of the nephron loop (start of the distal convoluted tubule), where it has just come back to the cortex and touches the **afferent and efferent arterioles** at the vascular pole (s13). It has three cell types. The [[macula densa]]: a patch of tall, slender, closely packed **sensory cells** in the tubule wall, ==chemoreceptors for the NaCl== of the filtrate. The **granular (juxtaglomerular) cells**: modified smooth-muscle cells wrapped around the arterioles. The **mesangial cells**, which can also contract and limit GFR further (s14).
+# Tubuloglomerular feedback in 7 steps
+When GFR is high, fluid runs fast and the filtrate reaching the macula densa contains **more NaCl** (s15). (1) The macula densa senses it; (2) it secretes ==ATP==; (3) nearby mesangial cells turn ATP into ==adenosine==; (4) adenosine stimulates the granular cells; (5) the granular cells **contract** and ==constrict the afferent arteriole==; (6) GFR falls back to normal; (7) mesangial cells may also contract, limiting GFR further. When GFR **falls**, the macula densa relaxes the afferent arteriole and the mesangial cells, blood flow increases and GFR rises back (s17). It is a ==negative feedback== (s16).
+@chain Too much salt at the exit
+- GFR ↑ → more **NaCl** reaches the macula densa
+- macula densa secretes **ATP**
+- mesangial cells: ATP → **adenosine**
+- granular cells contract → **afferent arteriole constricts**
+- GFR back to normal
+@picture **Myogenic** = a rubber band that tightens when you pull it. **TGF** = a **taster at the exit**: if the soup coming out is too salty, too much has been poured in, so he tells the cook upstream to close the tap (afferent arteriole).
+@cya
+- Name the 3 mechanisms that control GFR.
+- Define renal autoregulation. Over which range of blood pressure does it work?
+- What does the afferent arteriole do when BP rises? When it falls?
+- Where is the JGA, and what are its 3 cell types?
+- Give the 7 steps of tubuloglomerular feedback.
+@goal give the <b>3 controls of GFR</b>, explain the <b>myogenic</b> mechanism (afferent constricts when stretched) and <b>tubuloglomerular feedback</b> (NaCl → ATP → adenosine → afferent constriction), and name the <b>3 cells of the JGA</b>.
+@sec Three controls and autoregulation (slides 2–11)
+key: The nephron keeps GFR flat between about 70 and 175 mmHg by itself.
+cue: 3 controls? | Definition of autoregulation? | Range? | Its 2 methods?
+tags: []
+- [fc 3 controls] **renal autoregulation** · **nervous** (sympathetic) · **hormonal** (s2)
+- [fc Autoregulation] nephrons adjust their own flow and GFR **without nervous or hormonal control** → stable GFR despite changes in systemic BP (s3)
+- [fc Range] mean arterial pressure ≈ **70–175 mmHg** (s9)
+| Method (slides 3, 11) | Type | Sensor → effect |
+| **myogenic** (Bayliss effect) | intrinsic | stretch of the afferent arteriole → it constricts |
+| **tubuloglomerular feedback** | extrinsic | NaCl at the macula densa → afferent constricts |
+@sec The myogenic mechanism (slides 4–10)
+key: The afferent arteriole constricts when BP rises and dilates when it falls: GFR does not move.
+cue: BP ↑: what does the afferent do? | BP ↓? | What property of smooth muscle?
+tags: []
+| BP | Flow | Afferent (initial) | GFR (initial) | Afferent (regulated) | GFR (regulated) |
+| ↑ | ↑ | ↑ (stretched) | ↑ | **↓ constricts** | → unchanged |
+| ↓ | ↓ | ↓ | ↓ | **↑ dilates** | → unchanged |
+- [fc Basis] smooth muscle tends to **contract when stretched** (s4)
+@sec Juxtaglomerular apparatus and TGF (slides 13–17)
+key: The macula densa tastes NaCl; ATP becomes adenosine; granular cells constrict the afferent arteriole.
+cue: Where is the JGA? | Its 3 cells? | The 7 steps? | When GFR falls?
+tags: []
+| Cell (slides 13–14) | What it is | Role |
+| **macula densa** | tall, closely packed sensory cells of the tubule | **chemoreceptors**: sense **NaCl** in the filtrate, secrete ATP |
+| **granular** (juxtaglomerular) cells | modified smooth muscle around the arterioles | **contract** (constrict the afferent); store renin (R4b) |
+| **mesangial** cells | between the capillaries | ATP → **adenosine**; may contract and limit GFR |
+flow: GFR ↑ > NaCl ↑ at macula densa > ATP > adenosine (mesangial cells) > granular cells contract > !afferent constricts > GFR back to normal
+- [fc GFR falls] macula densa **relaxes** the afferent arteriole and mesangial cells → flow ↑ → GFR back to normal (s17)
+box mn MNEMONIC:
+  > **"Salt → ATP → Adenosine → Afferent"**: the 3 A's of tubuloglomerular feedback.
+@memo
+- 3 controls: autoregulation · sympathetic · hormonal.
+- Autoregulation works **without** nerves or hormones, MAP **70–175 mmHg**.
+- Myogenic = **Bayliss**: BP ↑ → afferent **constricts**; BP ↓ → afferent **dilates**.
+- TGF: NaCl ↑ → **ATP** → **adenosine** → granular cells contract → afferent constricts → GFR ↓.
+- JGA: macula densa (chemoreceptor) · granular cells · mesangial cells.
+@trap
+- {tp TRAP} The myogenic mechanism and TGF both act on the **afferent** arteriole. The efferent arteriole is the target of angiotensin II (R4b).
+- {tp TRAP} On the slides the myogenic mechanism is "intrinsic" and TGF "extrinsic" autoregulation, but both work **without** nerves or hormones.
+- {tp TRAP} The macula densa is a **chemoreceptor** (NaCl); the granular cells are **mechanoreceptors** (BP, R4b).
+@in3 GFR is controlled by autoregulation, sympathetic nerves and hormones. Autoregulation keeps it flat between about 70 and 175 mmHg without nerves or hormones: in the myogenic (Bayliss) mechanism the afferent arteriole constricts when stretched and dilates when pressure falls; in tubuloglomerular feedback the macula densa senses more NaCl, secretes ATP, mesangial cells turn it into adenosine, and granular cells constrict the afferent arteriole until GFR is back to normal.
+@cards
+# Controls
+- GFR is controlled by autoregulation, nervous and {{hormonal}} mechanisms.
+- Autoregulation works without nervous or {{hormonal}} control.
+- Autoregulation keeps GFR stable between about 70 and {{175}} mmHg.
+# Myogenic
+- The myogenic mechanism is also called the {{Bayliss}} effect.
+- Smooth muscle tends to {{contract}} when stretched.
+- When blood pressure rises, the afferent arteriole {{constricts}}.
+- When blood pressure falls, the afferent arteriole {{dilates}}.
+# Feedback
+- The macula densa cells are {{chemoreceptors}} for NaCl.
+- The macula densa secretes {{ATP}} when NaCl rises.
+- Mesangial cells convert ATP into {{adenosine}}.
+- Adenosine makes the {{granular}} cells contract.
+- Tubuloglomerular feedback constricts the {{afferent}} arteriole.
+- Tubuloglomerular feedback is a {{negative}} feedback.
