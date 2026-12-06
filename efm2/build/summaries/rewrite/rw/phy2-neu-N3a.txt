@@ -1,0 +1,169 @@
+@where The AP of N2b has reached the end of the axon. A **gap** separates it from the next cell, and electricity cannot cross it: the signal must become **chemical**. The same steps run at the neuromuscular junction (M3).
+@story
+# A gap that blocks electricity
+A [[synapse]] connects two neurons, or a neuron and a muscle, gland or other cell (s4). It has three parts: the **presynaptic** neuron (vesicles of transmitter), the [[synaptic cleft]] and the **postsynaptic** neuron (receptors and ion channels) (s6–9). Current cannot flow across the cleft, so communication is always electrical → **chemical** → electrical (s5).
+# Calcium is the pivot
+The AP reaches the terminal and opens **voltage-gated Ca²⁺ channels**. !!Ca²⁺ entry is the signal for exocytosis!!: vesicles fuse and release transmitter, which diffuses across, binds receptors and opens ion channels on the next cell. The result is a graded potential at the dendrite (s11–18).
+# Push or brake
+This graded potential is a **postsynaptic potential**. Positive ions in (Na⁺) give an [[EPSP]], which pushes toward threshold. Negative ions in (Cl⁻) give an [[IPSP]], which hyperpolarises and reduces firing. Which channel opens depends on **both** the transmitter and its receptor (s20).
+# Adding up
+One EPSP (about ==± 10 mV==) cannot bring a cell from −70 to −50/−55 mV. The **axon hillock keeps score** of all graded potentials. **Temporal** summation: one neuron fires faster. **Spatial** summation: several neurons fire at the same time. EPSPs and IPSPs can cancel out (s23–27).
+# Many messengers
+Transmitters are ACh, biogenic amines, amino acids, peptides, and messengers like ATP and NO (s29). Glutamate is the main excitatory transmitter of the brain, GABA the main inhibitory one. **Direct** receptors open a channel (fast synapses); **indirect** ones use second messengers (slow synapses) (s28–33).
+# Switch it off
+A graded potential lasts as long as transmitter stays bound, so it must be removed: **active transport** back into the terminal or glia, **enzymes** such as acetylcholinesterase, or **diffusion**. Drugs act on each step: SSRIs block serotonin reuptake; tetanus toxin blocks GABA release (s34–38).
+@chain Synaptic transmission in 6 steps
+- **AP** reaches the presynaptic terminal
+- voltage-gated **Ca²⁺** channels open, Ca²⁺ in
+- **exocytosis**: transmitter released into the cleft
+- transmitter binds **receptors** on the postsynaptic membrane
+- **ion channels** open, ions move → **graded potential** (PSP)
+@picture A doorbell across a moat. The runner (AP) cannot cross the water (cleft), so he throws messages in bottles (transmitter), and calcium is the hand that throws them. On the far side a guard (the axon hillock) counts the bottles: "go" bottles (EPSPs) against "stop" bottles (IPSPs). Only when enough "go" bottles arrive close together does he open the gate (AP).
+@cya
+- Name the 3 parts of a synapse. Why must the signal become chemical?
+- Give the 6 steps of synaptic transmission. Which ion triggers release, through which channel?
+- EPSP vs IPSP: which ions, which effect?
+- Temporal vs spatial summation? Convergence vs divergence?
+- Classify transmitters by structure and by function. Direct vs indirect receptors?
+- Name 3 ways a transmitter is removed. What happens to ACh?
+@prof
+- Graded potentials (EPSPs and IPSPs) are about ==± 10 mV==; rest −70 mV, threshold ==−50 to −55 mV== (s23).
+- Chemical messengers include **ATP** and dissolved gases like **NO** (s29).
+- The same transmitter can excite or inhibit: **it depends on the receptor** (s30).
+- SSRIs block serotonin reuptake; !!tetanus toxin!! prevents GABA release (s38).
+@goal name the <b>3 parts</b> of a synapse, give the <b>6 steps</b> of transmission, define <b>EPSP, IPSP, temporal and spatial summation</b>, classify <b>transmitters and receptors</b>, and explain how transmitter is <b>cleared</b>.
+@sec What a synapse is (slides 3–9)
+key: Presynaptic neuron + synaptic cleft + postsynaptic neuron. The cleft blocks electricity, so the signal turns chemical.
+cue: 3 types of synapse? | 3 parts? | What is in each part? | Electrical or chemical?
+tags: []
+- [sg Types] neuron–neuron · **neuromuscular** (neuron–skeletal muscle) · **neuroglandular** (neuron–gland) (s4)
+- [sg Presynaptic neuron] sends the signal **to** the synapse · **synaptic vesicles** in the axon terminal hold the neurotransmitter (s7)
+- [sg Synaptic cleft] space between the axon terminal and the postsynaptic cell: !!electrical signals cannot pass, chemicals can!! (s8)
+- [sg Postsynaptic neuron] receives the signal · **receptors** bind the transmitter · **ion channels** let current flow (s9)
+flow: electrical: AP in the 1st cell > chemical: transmitter crosses the cleft > !electrical: graded or action potential in the 2nd cell
+- [fc Electrical synapses] the learning objectives ask for the difference: **chemical** synapses use a cleft, have a short **synaptic delay** and work **one way**; **electrical** synapses pass ions directly through **gap junctions**, almost instantly and often both ways {bs BEYOND THE SLIDES}
+@sec The six steps of transmission (slides 11–18)
+key: AP → Ca²⁺ in → transmitter released → receptors → ions move → graded potential.
+cue: Name the 6 steps. | Which steps are presynaptic? | What triggers release?
+tags: [["ex", "◎ MT25 Q7, Q9"]]
+| # | Step | What happens |
+| 1 | AP arrives (pre) | the AP reaches the axon terminal by electrical conduction |
+| 2 | __Ca²⁺ entry__ (pre) | the AP opens **voltage-gated Ca²⁺ channels** in the terminal; Ca²⁺ flows in |
+| 3 | transmitter release (pre) | !!Ca²⁺ entry causes exocytosis!! of the synaptic vesicles |
+| 4 | receptor activation (post) | transmitter diffuses across the cleft and binds receptors |
+| 5 | ions enter (post) | binding opens ion channels attached to the receptor |
+| 6 | graded potential (post) | ions entering cause a graded potential at the dendrite (can lead to an AP) |
+box mn MNEMONIC:
+  > "**A C**at **R**eleases **R**ats **I**nto **G**ardens": **A**P, **C**a²⁺, **R**elease, **R**eceptor, **I**ons, **G**raded potential.
+@sec EPSP and IPSP (slides 19–23)
+key: EPSP: cations in, toward threshold. IPSP: Cl⁻ in, away from threshold. One PSP is about ± 10 mV.
+cue: Define PSP. | EPSP ions and effect? | IPSP ions and effect? | What decides the ion?
+tags: []
+| | EPSP | IPSP |
+| full name | excitatory postsynaptic potential | inhibitory postsynaptic potential |
+| ions | **positive** ions flow in (e.g. **Na⁺**) | **negative** ions flow in (e.g. **Cl⁻**) |
+| effect | more depolarisation → can lead to APs | **hyperpolarises** → fewer APs |
+| graph | small bump toward −50 mV | small dip below −70 mV |
+- [sg Decides] the ion channel opened depends on **both** the transmitter and the **receptor type** (s20)
+- [fc Numbers] rest ==−70 mV== · threshold ==−50 to −55 mV== · each PSP ==≈ ± 10 mV== → one EPSP is not enough (s23)
+@sec Summation, convergence, divergence (slides 23–27, 39–40)
+key: The axon hillock sums all PSPs. Temporal: one neuron, faster. Spatial: several neurons, same time.
+cue: Temporal vs spatial? | Can EPSPs and IPSPs cancel? | Convergence vs divergence?
+tags: [["ex", "◎ MT25 Q6"]]
+- [sg Summation] a single EPSP cannot induce an AP, but EPSPs can be **summed** · the **axon hillock keeps score** of all graded potentials received (s24)
+| Type | How | Key words |
+| [[temporal summation]] | **one** presynaptic neuron raises the **frequency** of its impulses; more transmitter in quick succession | same location, more timing |
+| __[[spatial summation]]__ | __**several** presynaptic neurons stimulate the cell at the same time__ | same timing, more locations |
+- [fc Cancelling] EPSPs and IPSPs are summed together and can **cancel each other out** (s26–27)
+- [ts Convergence] **one** cell is influenced by **thousands** of other cells (input converges) (s39)
+- [ts Divergence] **one** cell branches to **thousands** of other cells (output expands) (s40)
+@sec Neurotransmitters (slides 28–30)
+key: ACh · biogenic amines · amino acids · peptides · chemical messengers. Glutamate excites; GABA and glycine inhibit.
+cue: 5 structural classes + examples? | Main excitatory and inhibitory? | Can one transmitter do both?
+tags: []
+| Class | Examples |
+| acetylcholine (ACh) | neuromuscular junction, autonomic nervous system |
+| [[biogenic amines]] | catecholamines (dopamine, norepinephrine), serotonin |
+| amino acids | **glutamate**, glycine, **GABA** |
+| peptides | endorphins, substance P |
+| chemical messengers | **ATP**, dissolved gases (**NO**) |
+---
+| Transmitter | Role (s28) |
+| **glutamate** | **main excitatory** transmitter in the brain |
+| **GABA** | **main inhibitory** transmitter in the brain (glycine also inhibits) |
+| norepinephrine | autonomic nervous system, learning, emotion, behaviour |
+| dopamine, serotonin | learning, emotion, behaviour |
+- [sg Rule] one neuron type usually releases **one** transmitter, but any neuron can respond to **several** (s28)
+- [cs Both effects] set by the **receptor**: ACh **excites** skeletal muscle (nicotinic) but **inhibits** cardiac muscle (muscarinic) (s30)
+@sec Fast and slow receptors (slides 31–33)
+key: Direct = the transmitter opens a channel (fast). Indirect = second messengers (slow, long-lasting).
+cue: Direct vs indirect receptors? | Examples of each? | What sets the size of the effect?
+tags: []
+| | Direct | Indirect |
+| mechanism | transmitter **opens an ion channel** | acts through **second messengers** (G protein, adenylate cyclase, cAMP) |
+| speed | rapid: "**fast synapses**" | long-lasting: "**slow synapses**" |
+| examples | ACh, amino acids | biogenic amines, peptides, dissolved gases |
+- [fc Size of effect] depends on the **amount** of transmitter released and the **time** it stays bound (s33)
+- [fc Other names] direct = **ionotropic**, indirect = **metabotropic** {bs BEYOND THE SLIDES}
+@sec Clearing the transmitter and drugs (slides 34–38)
+key: Active transport back · enzymes (AChE) · diffusion. Drugs can act on every step.
+cue: 3 routes? | What does AChE make from ACh? | How is ACh remade? | 2 drug or toxin examples?
+tags: [["ex", "◎ MT25 Q5"]]
+- [ts Active transport] __transmitter pumped back into the presynaptic cell__ (reuse) or into nearby glia
+- [ts Enzymes] __enzymes in the cleft break it down quickly__, e.g. acetylcholinesterase
+- [ts Diffusion] it diffuses far enough away from the cleft
+flow: ACh > (AChE) acetate + choline > choline taken back into the terminal > !(ChAT) choline + acetyl-CoA → ACh
+- [tr Drugs] 1 change synthesis, storage or release · 2 change binding to the receptor · 3 change reuptake or destruction · 4 replace a missing transmitter (s38)
+- [cs SSRIs] selective serotonin reuptake inhibitors keep serotonin longer at the synapse → treat **depression**
+- [cs Tetanus toxin] prevents **GABA** release from inhibitory neurons at neuromuscular synapses → too much excitation: muscle spasms, **lockjaw**
+@sec Sensation and perception (slides 41–45)
+key: Perception = conscious interpretation of the world, limited by receptors, sensitivity and central filtering.
+cue: Functions of sensory processing? | 3 limits of perception? | Sensation vs perception?
+tags: []
+- [sg Sensory processing] regulates and coordinates behaviour: **attention and arousal**, perception, memory, emotion (s42)
+- [sg Perception] conscious interpretation of the external world created by patterns of brain activity (s43)
+| Perception is limited by… | Example |
+| our receptor types | we do not sense magnetic fields or UV light |
+| our level of sensitivity | we hear only certain sound frequencies |
+| central processing and filtering | what grabs attention in a crowded room |
+- [fc Cortex] **sensation** = awareness of the stimulus · **perception** = its interpretation (illusions: the white square that is not there) (s44–45)
+@memo
+- Release trigger = **Ca²⁺ influx into the presynaptic terminal**. ✗NOT Na⁺/K⁺ pumps, K⁺ channels or transmitter binding.
+- Vesicle fusion needs **Ca²⁺**. ✗NOT Na⁺, K⁺, Cl⁻.
+- Temporal = **one** neuron, fast. Spatial = **several** neurons, at the same time.
+- Glutamate excites; GABA and glycine inhibit; ACh does both, depending on the receptor.
+- Action ends by **enzymes** or **reuptake into the presynaptic terminal**. ✗NOT lysosomes or transport into the postsynaptic cell.
+@trap
+- {tp TRAP} Temporal and spatial summation are often swapped in the options: read "one neuron" vs "several neurons".
+- {tp TRAP} Ca²⁺ enters the **presynaptic** terminal, not the postsynaptic cell.
+- {tp TRAP} An IPSP is not "no signal": it actively pushes Vm away from threshold.
+- {tp TRAP} Tetanus toxin blocks the **inhibitory** transmitter (GABA), so muscles go into spasm.
+@in3 At a chemical synapse the AP opens voltage-gated Ca²⁺ channels in the terminal, Ca²⁺ triggers exocytosis, and transmitter crosses the cleft to open channels on the postsynaptic cell, producing a graded EPSP (cations in) or IPSP (Cl⁻ in) of about ± 10 mV. The axon hillock sums them, in time (one neuron firing faster) or in space (several neurons together), and fires only at threshold; glutamate is the main excitatory and GABA the main inhibitory transmitter, through fast direct or slow second-messenger receptors. The signal ends by reuptake, enzymes (AChE splits ACh into acetate and choline, which is recycled) or diffusion, the steps that drugs like SSRIs and toxins like tetanus toxin target.
+@cards
+# The synapse
+- The space between the axon terminal and the postsynaptic cell is the synaptic {{cleft}}.
+- Transmitter is stored in synaptic {{vesicles}}.
+- The AP opens voltage-gated {{Ca²⁺}} channels in the axon terminal.
+- Ca²⁺ entry causes {{exocytosis}} of synaptic vesicles.
+- The graded potential caused by synaptic transmission is a {{postsynaptic potential}}.
+# EPSP, IPSP, summation
+- Positive ions flowing in produce an {{EPSP}}.
+- Cl⁻ flowing in produces an {{IPSP}}.
+- One graded potential is about ± {{10}} mV.
+- The {{axon hillock}} keeps score of all graded potentials.
+- One neuron firing faster gives {{temporal}} summation.
+- Several neurons firing at the same time give {{spatial}} summation.
+- One cell influenced by thousands of others is {{convergence}}.
+# Transmitters and receptors
+- The main excitatory transmitter in the brain is {{glutamate}}.
+- The main inhibitory transmitter in the brain is {{GABA}}.
+- Endorphins and substance P are {{peptides}}.
+- ACh is excitatory at skeletal muscle and {{inhibitory}} in cardiac muscle.
+- Direct receptors make "{{fast}} synapses".
+- Indirect receptors act through {{second messengers}}.
+# Clearance
+- AChE splits ACh into acetate and {{choline}}.
+- ACh is remade from choline and acetyl-CoA by {{ChAT}}.
+- SSRIs block the reuptake of {{serotonin}}.
+- Tetanus toxin prevents the release of {{GABA}}.
+- Perception is the conscious {{interpretation}} of the stimulus.
