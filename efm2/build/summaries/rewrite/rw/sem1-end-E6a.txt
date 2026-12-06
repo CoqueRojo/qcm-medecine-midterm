@@ -1,0 +1,172 @@
+@figs S1.1
+@where After the glands driven by the pituitary: the pancreas and its **insulin**, the only hormone that lowers blood sugar. Learning objectives of Pr Hristov: suspect diabetes, **tell type 1 from type 2**, explain the acute complications (this chapter) and the chronic ones (E6b). Asked 4 times (JAN23 Q20–21, MT22 Q22–23): the diagnostic criteria and the type are favourite questions.
+@story
+# What diabetes is
+Diabetes is a !!chronic hyperglycaemia!! due to an absolute or relative lack of insulin secretion and/or action (**insulin resistance**). Normal: fasting glucose < 1.10 g/l, < 1.40 g/l 2 hours after a glucose load. It is often found **by chance**, by its symptoms or by a complication, on average 2–3 years after it starts (s4–6).
+# The 4 classic symptoms
+Above **1.8 g/l**, glucose leaks into the urine (glycosuria) and drags water: !!polyuria!!, so **polydipsia**. Without insulin the cells fast and burn fat: **weight loss** with a compensatory **polyphagia**. Add blurred vision, fatigue, slow-healing cuts, paraesthesia (s7–9, 11).
+# The numbers decide
+Many patients feel nothing, so the diagnosis rests on **criteria**; one is enough: !!fasting glucose ≥ 1.26 g/l on 2 samples!!, glucose ≥ 2 g/l 2 hours after 75 g OGTT, **HbA1c ≥ 6.5 %**, or a random glucose ≥ 2 g/l with symptoms. A finger-prick (capillary) value never makes the diagnosis (s12–13).
+# Type 1 or type 2?
+**Type 1** (10–15 %): autoimmune destruction of the β-cells, felt after 90 % are gone; a young, thin patient, acute onset, ketosis, insulin for life. **Type 2** (85–90 %): insulin resistance then a tired pancreas; over 40, overweight, family history, slow silent onset, no ketosis, cardiovascular risk factors, complications already at diagnosis (s16–24).
+# Ketoacidosis
+No insulin + counter-regulatory hormones: fat is burnt into acid **ketones** while sugar climbs and dehydrates. Over a few days: thirst, polyuria, abdominal pain, vomiting, !!fruity breath!!, then dehydration, deep fast **Kussmaul** breathing, a pseudo-surgical abdomen and coma. Triggers: missed insulin, infection, new diabetes (s27–32).
+# Hypoglycaemia
+The opposite emergency: glucose !!≤ 0.70 g/l!!, mostly from insulin or sulfonylureas, a missed meal or intense exercise. First the alarm (tremor, sweating, palpitations, hunger), then the brain runs out of fuel (confusion, behaviour change, seizures, coma). **Whipple triad**: symptoms + low glucose + relief with sugar (s34–38).
+@chain From no insulin to the 4 symptoms
+- insulin missing or not working
+- glucose cannot enter the cells → hyperglycaemia
+- above 1.8 g/l: glycosuria
+- glucose drags water: polyuria → thirst, polydipsia
+- cells fast → lipolysis → weight loss
+- hunger → compensatory polyphagia
+@picture Insulin is the **key** that opens the cell's door to sugar. Type 1: the keys are destroyed. Type 2: the locks are rusty and the key factory slowly tires. Either way, sugar piles up outside the cells.
+@cya
+- Define diabetes. Normal fasting and 2-h glucose?
+- 3 circumstances of discovery? How long is the delay?
+- Explain the 4 classic symptoms. At what glucose does glycosuria start?
+- The 4 diagnostic criteria? Which values are traps?
+- Prediabetes values?
+- Type 1 vs type 2: share, age, onset, weight, ketosis, family history, insulin, complications?
+- Type 1: when do symptoms appear (β-cell loss)?
+- DKA: mechanism, triggers, signs, lab criteria?
+- Hypoglycaemia: threshold, causes, Whipple triad?
+- Adrenergic vs neuroglycopenic signs? The 3 levels?
+@prof
+- JAN23 Q20 (a 54-year-old, FBG 2.11 then 1.54 g/l, capillary 1.30, HbA1c 7 %): diagnosis = **two fasting samples > 1.26 g/l** + **HbA1c ≥ 6.5 %**; ✗NOT the capillary glucose, ✗NOT "other tests needed".
+- JAN23 Q21: type 2 because of **family history**, **lack of ketosis**, **advanced age** (and obesity); ✗NOT HbA1c ≥ 6.5 % (it does not tell the type).
+- MT22 Q22: criteria = a random glycaemia > 2 g/l with symptoms + 2-h OGTT > 2 g/l; ✗NOT one fasting sample, ✗NOT OGTT > 1.40, ✗NOT HbA1c > 7 %.
+- MT22 Q23: type 1 = **young**, **ketoacidosis**, **weight loss**; ✗NOT progressive onset, ✗NOT obesity.
+@goal diagnose diabetes with the right criteria, tell type 1 from type 2, and recognise diabetic ketoacidosis and hypoglycaemia.
+@sec Definition and discovery (slides 4–6, 10–11, 15)
+key: Chronic hyperglycaemia from a lack of insulin secretion and/or action. Often found by chance, 2–3 years late. Examine: capillary glucose, urine strip, dehydration, BMI, infection, complications.
+cue: Definition? | Normal fasting and 2-h values? | 3 circumstances? | Delay? | 6 points of the exam?
+tags: []
+- [fc Definition] !!chronic hyperglycaemia!! due to an absolute or relative deficiency of insulin **secretion** and/or insulin **action** (insulin resistance) · a common, serious public health issue · 2 main types: type 1 (autoimmune insulinopenia), type 2 (insulin resistance)
+- [ts Normal] fasting blood glucose **< 1.10 g/l** · **< 1.40 g/l** 2 hours after an OGTT
+- [fc Discovery] **accidental** diagnosis · hyperglycaemia **symptoms** · an acute or chronic **complication** · median delay **2.2–2.4 years** after the onset
+- [ts Examination] **capillary blood glucose** · **urine test strip** (glucose, ketones) · signs of **dehydration** · weight, height, **BMI** · infectious signs · search for **complications**
+@sec The symptoms (slides 7–9)
+key: Glucose leaks into the urine above 1.8 g/l and drags water. Polyuria, polydipsia, polyphagia, weight loss = the hyperglycaemia symptoms.
+cue: Why polyuria? Polydipsia? Weight loss? Polyphagia? | Glycosuria threshold? | 5 other symptoms? | Type 1 extras?
+tags: []
+flow: glucose > 1.8 g/l > glycosuria > osmotic diuresis = polyuria > !polydipsia
+flow: no insulin > cells fast, lipolysis > !weight loss > compensatory polyphagia
+- [fc Glycosuria] as soon as glucose exceeds !!1.8 g/l!!, the threshold of tubular reabsorption, sugar passes into the urine
+- [sg Other symptoms] **blurred vision** · fatigue, lethargy · slow-healing cuts and sores · **paraesthesia** (neuropathy) · nausea, abdominal pain
+- [sg More in type 1] smell of **acetone** on the breath · **Kussmaul** breathing · vomiting, stupor
+@sec The diagnostic criteria (slides 12–13)
+key: One criterion is enough: fasting ≥ 1.26 g/l on 2 samples, 2-h OGTT ≥ 2 g/l, HbA1c ≥ 6.5 %, or random ≥ 2 g/l with symptoms. Capillary glucose never counts.
+cue: The 4 criteria? | Prediabetes? | 4 classic traps?
+tags: [["ex", "asked 2×"]]
+| Criterion | Diabetes if |
+| fasting plasma glucose | !!≥ 1.26 g/l (126 mg/dl, 7.0 mmol/l) on 2 samples!! |
+| 2-h plasma glucose during a 75 g OGTT | !!≥ 2.00 g/l (200 mg/dl, 11.1 mmol/l)!! |
+| HbA1c | !!≥ 6.5 % (48 mmol/mol)!! |
+| random plasma glucose + classic symptoms or hyperglycaemic crisis | !!≥ 2.00 g/l!! |
+---
+| | Normal | Prediabetes | Diabetes |
+| HbA1c | < 5.7 % | 5.7–6.4 % | ≥ 6.5 % |
+| fasting glucose | ≤ 0.99 g/l | 1.00–1.25 g/l | ≥ 1.26 g/l |
+| 2-h OGTT | < 1.40 g/l | 1.40–1.99 g/l | ≥ 2.00 g/l |
+box mn TRAPS:
+  > ✗ a **capillary** glucose · ✗ **one** fasting sample · ✗ OGTT > **1.40** (that is prediabetes) · ✗ HbA1c > **7 %** (the threshold is 6.5 %).
+box clin THE JAN23 CASE (2 QUESTIONS):
+  > A 54-year-old with a fasting glucose of **2.11 g/l** on a check-up, a family history of diabetes, hypertension, no polyuria. Capillary glucose 1.30 g/l, urine strip negative (no ketones). BMI **31**, waist 120 cm. FBG **1.54 g/l**, HbA1c **7 %**.
+  > Diagnosis: **two fasting values ≥ 1.26** + **HbA1c ≥ 6.5 %**. Type 2: family history, obesity, no ketosis, age.
+@sec Type 1 vs type 2 (slides 16–24)
+key: Type 1 = no keys: autoimmune β-cell destruction, young, thin, acute, ketosis, insulin for life. Type 2 = rusty locks and a tired factory: over 40, obese, family history, silent, no ketosis, CV risk factors.
+cue: Type 1 mechanism and threshold? | Type 2: 3 kinds of factors? | Compare: share, family history, age, onset, weight, symptoms, insulin, ketosis, autoimmunity, CV risk, complications?
+tags: [["ex", "asked 2×"]]
+- [cs Type 1] **total insulin deficiency** · autoimmune destruction of the β-cells by autoantibodies · symptoms appear !!after 90 % of the β-cells are destroyed!!
+- [cs Type 2] **genetic** (family history) · **environmental**: nutritional imbalance, physical inactivity, **android obesity** · **metabolic**: insulin resistance, then progressive insulin deficiency · the "iceberg": hyperglycaemia hides obesity, hypertension, cardiovascular and kidney disease, dyslipidaemia
+| | Type 1 | Type 2 |
+| frequency | 10–15 % | **85–90 %** |
+| family history | + | **+++** |
+| age at onset | !!young (< 40)!! | **after 40** |
+| onset | !!acute!! | **progressive**, silent |
+| body habitus | normal to **thin**, weight loss | **overweight / obese** |
+| hyperglycaemia symptoms | +++ | often none (incidental) |
+| insulin secretion | **absent** | persistent |
+| ketosis | !!frequent (DKA at onset)!! | **absent** (unless an infection or another disease) |
+| autoimmunity | other autoimmune diseases, autoantibodies + | − |
+| cardiovascular risk factors | − | !!+!! |
+| treatment | **vital, definitive insulin** | — |
+| chronic complications | assess **after 5 years** | assess !!at diagnosis!! |
+@sec Diabetic ketoacidosis (slides 26–33)
+key: No insulin + counter-regulatory hormones: fat becomes acid ketones, sugar climbs and dehydrates. Thirst and abdominal pain first, then Kussmaul breathing and coma. Ketones ≥ 3 mmol/l, glucose > 2.5 g/l.
+cue: Mechanism (2 branches)? | Onset? | 3 triggers? | Mild: symptoms, exam? | Moderate-severe: 4 signs? | 3 lab criteria? | 4 acute complications?
+tags: []
+- [fc Acute complications] **diabetic ketoacidosis** · **hypoglycaemia** · hyperosmolar hyperglycaemic state · lactic acidosis
+fig: S6.1
+- [cs Triggers] !!omission of insulin!! · infection, poor management of an intercurrent disease · **new-onset** diabetes · onset over **a few days** (faster in children, pregnancy, the elderly, insulin pump failure)
+- [sg Mild] hyperglycaemia: polyuria, polydipsia, thirst, blurred vision, nocturia, weight loss · ketosis: !!abdominal pain, nausea, vomiting, anorexia, fruity (ketonic) breath!! · capillary glucose usually **> 2.50 g/l**, ketonuria on the strip
+- [sg Moderate to severe] **extracellular dehydration** (dry skin, hypotension, tachycardia) ± intracellular (thirst, dry mucosa, sunken eyes) · !!Kussmaul respiration!! (deep, fast) · abdominal pain: **pseudo-surgical** · altered mental status, drowsiness → **coma**
+| Lab criterion (adult DKA) | Value |
+| ketonaemia | **≥ 3 mmol/l**, or ketonuria **> 2+** |
+| blood glucose | **> 2.50 g/l (> 14 mmol/l)**, or known diabetes |
+| acidosis | bicarbonate **< 18 mmol/l**, pH **< 7.3** |
+box cwp CHECK WITH PROF:
+  > Slide 33 writes "bicarbonate (HCO₃⁻) < 7.3". 7.3 is the **pH** threshold; the bicarbonate threshold on the pathophysiology slide is **< 18 mmol/l** ⚠.
+@sec Hypoglycaemia (slides 34–38)
+key: Glucose ≤ 0.70 g/l: an emergency, mostly from insulin or sulfonylureas. The alarm (adrenergic) first, then the brain (neuroglycopenic). Whipple triad.
+cue: Threshold? | Deaths? | 4 causes? | Whipple triad? | 5 adrenergic signs? | 8 brain signs? | 3 levels?
+tags: []
+- [fc Definition] blood glucose !!≤ 0.70 g/l!! (ADA) · responsible for **2–4 %** of deaths in diabetes · **emergency treatment +++**
+- [cs Causes] **insulin or sulfonylurea** overdose · a **delayed meal**, insufficient food · **intense physical activity**
+- [tr Whipple triad] **symptoms** of hypoglycaemia · **low blood glucose** (< 70 mg/dl) · !!resolution of symptoms after glucose intake!!
+| Adrenergic (autonomic alarm) | Neuroglycopenic (brain) |
+| **tremor** · palpitations · anxiety · !!sweating!! · **hunger** | **confusion**, drowsiness · speech difficulty · weakness, incoordination · headache · visual disturbance · **behaviour changes** · !!convulsions, loss of consciousness!! |
+---
+| Level | Glucose | Meaning |
+| 1 · alert | **≤ 70 mg/dl** (3.9 mmol/l) | treat with fast-acting carbohydrate, adjust treatment |
+| 2 · clinically significant | **< 54 mg/dl** (3.0 mmol/l) | serious, often needs help |
+| 3 · severe | no threshold | **severe cognitive impairment**, seizures, coma: needs **external assistance** (glucose, glucagon) |
+@memo
+- Diabetes = chronic hyperglycaemia · normal fasting < 1.10, 2-h < 1.40 g/l.
+- Glycosuria above 1.8 g/l → polyuria → polydipsia · lipolysis → weight loss + polyphagia.
+- Criteria (one is enough): fasting ≥ 1.26 ×2 · 2-h OGTT ≥ 2 · HbA1c ≥ 6.5 % · random ≥ 2 + symptoms.
+- ✗NOT capillary glucose · ✗NOT one sample · ✗NOT OGTT 1.40 · ✗NOT HbA1c 7 %.
+- Type 1 = young, thin, acute, ketosis, autoimmune, insulin for life · type 2 = > 40, obese, family history, silent, no ketosis, CV risk.
+- HbA1c does not tell the type.
+- DKA: ketones ≥ 3, glucose > 2.5 g/l, pH < 7.3, HCO₃ < 18 · fruity breath, Kussmaul, pseudo-surgical abdomen.
+- Hypoglycaemia ≤ 0.70 g/l · adrenergic = tremor, sweat, palpitations, hunger · Whipple triad.
+@trap
+- {tp TRAP} One fasting value above 1.26 g/l is not enough: it needs a second sample (or another criterion).
+- {tp TRAP} HbA1c ≥ 6.5 % confirms diabetes, but it never tells type 1 from type 2.
+- {tp TRAP} Confusion and seizures are neuroglycopenic, not adrenergic, signs.
+- {cl CLINIC} Any confused or unconscious diabetic → check the capillary glucose first.
+- {cl CLINIC} Abdominal pain + vomiting in a young diabetic → think DKA before appendicitis.
+@in3 Diabetes is a chronic hyperglycaemia from a lack of insulin secretion or action; glucose above 1.8 g/l spills into the urine and gives polyuria, polydipsia, polyphagia and weight loss, but the diagnosis needs one criterion (fasting ≥ 1.26 g/l twice, 2-h OGTT ≥ 2 g/l, HbA1c ≥ 6.5 %, or random ≥ 2 g/l with symptoms). Type 1 is autoimmune (young, thin, acute, ketosis, insulin for life); type 2 is insulin resistance (over 40, obese, family history, silent, no ketosis, complications at diagnosis). Acute complications are ketoacidosis (ketones ≥ 3 mmol/l, fruity breath, Kussmaul, dehydration, coma) and hypoglycaemia (≤ 0.70 g/l, adrenergic then neuroglycopenic signs, Whipple triad).
+@cards
+# Diagnosis
+- Diabetes is a chronic {{hyperglycaemia}}.
+- Glucose appears in the urine above {{1.8}} g/l.
+- Glycosuria causes an osmotic diuresis, so {{polyuria}}.
+- The diagnosis is delayed by about {{2–3}} years after onset.
+- Fasting plasma glucose ≥ {{1.26}} g/l on 2 samples = diabetes.
+- 2-h OGTT glucose ≥ {{2}} g/l = diabetes.
+- HbA1c ≥ {{6.5}} % = diabetes.
+- A random glucose ≥ 2 g/l counts only with {{symptoms}}.
+- A {{capillary}} glucose never makes the diagnosis.
+- HbA1c 5.7–6.4 % = {{prediabetes}}.
+# Type 1 vs type 2
+- Type 1 symptoms appear after {{90}} % of β-cells are destroyed.
+- Type 1 diabetes has an {{acute}} onset in a young subject.
+- Ketoacidosis at onset suggests type {{1}}.
+- Type 2 diabetes is 85–{{90}} % of cases.
+- Type 2: chronic complications are assessed at {{diagnosis}}.
+- Type 2 is associated with {{android}} obesity.
+# Ketoacidosis
+- DKA: the breath smells {{fruity}} (acetone).
+- Deep, fast breathing in DKA = {{Kussmaul}} respiration.
+- DKA abdominal pain can be {{pseudo-surgical}}.
+- DKA criterion: ketonaemia ≥ {{3}} mmol/l.
+- The commonest DKA trigger is {{omission}} of insulin.
+# Hypoglycaemia
+- Hypoglycaemia: blood glucose ≤ {{0.70}} g/l.
+- Whipple triad: symptoms, low glucose, relief after {{glucose}} intake.
+- Sweating and tremor are {{adrenergic}} signs.
+- Confusion and seizures are {{neuroglycopenic}} signs.
+- Besides insulin, {{sulfonylureas}} cause hypoglycaemia.
+- Level 2 hypoglycaemia is below {{54}} mg/dl.
