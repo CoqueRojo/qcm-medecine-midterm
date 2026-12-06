@@ -1,0 +1,105 @@
+@where R2–R4: the glomeruli filter about 120 mL/min, and GFR is kept stable. Lecture 5 follows the other half of the story: how the tubule sends **119 of those 120 mL** back to the blood. This part covers the **proximal convoluted tubule** (PCT), where most of the work is done; R5b follows the loop of Henle.
+@story
+# 119 out of 120
+Reabsorption returns most of the filtrate to the blood; filtration had pushed it out (s2). The numbers (s8): tubular reabsorption and water conservation = ==119 mL/min==, so urine excretion = 120 − 119 = ==1 mL/min==, which is 1440 mL/day, about **1.5 L/day**. The nephron is the structural and functional unit of the kidney; each kidney has **over 1 million** nephrons, and we lose about **1 % per year** from the age of 30 (s5).
+# Two kinds of nephron
+**Cortical nephrons** are ==85 %== of all nephrons: short loops, and their efferent arterioles branch into **peritubular capillaries** around the PCT and DCT. **Juxtamedullary nephrons** are ==15 %==: **very long loops** that maintain the **salinity gradient** of the medulla and help **conserve water**; their efferent arterioles branch into the **vasa recta** around the long loop (s9). That is why the juxtamedullary nephron is "better at making concentrated urine" (s7).
+# Two routes across the wall
+[[Tubular reabsorption]] is the process of reclaiming water and solutes from the tubular fluid and returning them to the blood (s15). Substances take one of two routes (s10). **Transcellular**: through the cytoplasm of the PCT cells and out their base. **Paracellular**: between the cells; the junctions of the PCT are ==leaky== and let a significant amount of water through. All the reabsorbed fluid is finally taken up by the **peritubular capillaries**.
+# Sodium runs downhill in, uphill out
+At the base of each cell, [[Na⁺–K⁺ pumps]] push Na⁺ out into the extracellular fluid, where the peritubular capillaries pick it up. They use ATP: ==primary active transport== (s13). The pump keeps cell Na⁺ low (**15 mM**, against **145 mM** in the lumen and interstitium) and the cell interior negative (**−70 mV**; lumen −3 mV, interstitium 0 mV). So Na⁺ **entry** across the apical membrane is ==downhill==, the backleak through the tight junction is also downhill, but the **exit** across the basolateral membrane is ==uphill== (s12).
+# Na⁺ brings friends
+The apical **symports** let Na⁺ in and drag other molecules with it. They do not consume ATP directly, but depend on the basal Na⁺–K⁺ pump that sets up the sodium gradient: ==secondary active transport== (s13). Example: ==glucose is co-transported with Na⁺== by sodium–glucose transport proteins (**SGLT**), and normally **all glucose is reabsorbed** (s14). Na⁺ is also swapped for H⁺ by a **countertransport** (Na⁺–H⁺ antiport) (s13–14).
+# Water follows salt
+Na⁺ is **actively** transported out of the filtrate, Cl⁻ follows **passively**, and ==water follows salt by osmosis== (s3, s15). Na⁺ entry lowers the local osmolarity of the lumen and raises it in the interstitial fluid; water follows, and bulk flow carries it into the capillaries (s11). The PCT reabsorbs ==about 65 % (2/3)== of the glomerular filtrate, and it also **secretes** substances from the blood into the tubular fluid (s15). It is built for it: prominent **microvilli**, great length, and ==abundant mitochondria== that provide ATP for active transport; PCTs alone use **about 6 %** of resting ATP and calories. The fluid leaving it is reduced to **1/3** of its volume, but is ==still isosmotic== (s3).
+@chain Why glucose ends up in the blood
+- basal **Na⁺–K⁺ pump** (ATP) keeps cell Na⁺ low
+- Na⁺ rushes in through the apical **SGLT**, glucose with it
+- glucose leaves through the base into the interstitium
+- peritubular capillaries take it back: **all** filtered glucose reabsorbed
+@picture The Na⁺–K⁺ pump is a **bouncer** throwing Na⁺ out of the back door. The room stays nearly empty, so Na⁺ crowds in through the front door, and each Na⁺ brings a friend (glucose): free entry, paid for by the bouncer.
+@cya
+- How many mL/min are reabsorbed, and how much urine is left per day?
+- Cortical vs juxtamedullary nephrons: %, loops, capillaries?
+- Name the two routes of reabsorption.
+- Primary vs secondary active transport: which one uses ATP directly?
+- Why is there no glucose in normal urine?
+- How much does the PCT reabsorb, and is the fluid still isosmotic?
+@goal do the <b>120 − 119 = 1 mL/min</b> arithmetic, tell <b>cortical</b> from <b>juxtamedullary</b> nephrons, explain <b>primary vs secondary active transport</b> (Na⁺–K⁺ pump vs SGLT), and know that the PCT reabsorbs <b>65 %</b> and <b>all the glucose</b>.
+@sec Numbers and nephrons (slides 2–9)
+key: 119 of 120 mL/min go back to the blood; 15 % of nephrons have the long loops that concentrate urine.
+cue: Reabsorbed? | Urine per min and per day? | Nephrons per kidney? | Cortical vs juxtamedullary?
+tags: []
+- [fc Reabsorbed] **119 mL/min** (s8)
+- [fc Urine] 120 − 119 = **1 mL/min** = 1440 mL/day ≈ **1.5 L/day** (s8)
+- [fc Nephrons] **> 1 million** per kidney; loss **~1 %/year** from age 30 (s5)
+| Nephron (slide 9) | Share | Loop | Efferent arteriole feeds |
+| **cortical** | **85 %** | short | **peritubular capillaries** around PCT and DCT |
+| **juxtamedullary** | **15 %** | **very long**: salinity gradient, conserves water | **vasa recta** around the long loop |
+@sec Routes and transport (slides 10–14)
+key: The basal Na⁺–K⁺ pump (ATP) powers the apical symports (no ATP).
+cue: 2 routes? | Who takes the fluid back? | Primary vs secondary? | Na⁺ entry downhill or uphill? | Exit?
+tags: []
+| Route (slide 10) | Path |
+| **transcellular** | through the cytoplasm of PCT cells, out their base |
+| **paracellular** | between cells; **leaky** junctions → lots of water |
+---
+| Transport (slide 13) | Example | ATP |
+| **primary active** | **Na⁺–K⁺ pump**, basal surface | **uses ATP directly** |
+| **secondary active** | apical **symports** (SGLT), Na⁺–H⁺ countertransport | no direct ATP; depends on the Na⁺ gradient made by the pump |
+- [fc Uptake] reabsorbed fluid is taken up by the **peritubular capillaries** (s10)
+- [fc Gradient] Na⁺: lumen **145 mM**, cell **15 mM**, interstitium **145 mM**; cell **−70 mV** (s12)
+- [fc Direction] entry across the apical membrane **downhill** · backleak through the tight junction downhill · exit across the basolateral membrane **uphill** (s12)
+@sec Glucose (slide 14)
+key: Glucose rides in with Na⁺ on SGLT; normally all of it is reabsorbed.
+cue: Filtered? | Transporter? | How much reabsorbed? | When does glucose appear in urine?
+tags: [["ex", "◎ EXAM-TESTED · JUN 2023 Q6–7 · RESIT 2023 Q4, Q8 · FINAL Q6, Q23, Q27"]]
+flow: glucose filtered (small, < 3 nm, R3) > co-transported with Na⁺ by SGLT (apical) > leaves through the base > !100 % reabsorbed > no glucose in normal urine
+- [fc Only one] the only substance **filtered and entirely reabsorbed** = **glucose** (not urea, creatinine or Na⁺)
+- [bs BEYOND THE SLIDES] glucose appears in urine when blood glucose is **high** (diabetes: transporters saturated, threshold ≈ 180 mg/dL); low blood glucose never causes glucosuria
+box cwp CHECK WITH PROF:
+  > On the RESIT 2023 scan, a pencil mark ticks **urea** for Q4 ("entirely reabsorbed"). The slides say **glucose**: "normally all glucose is reabsorbed" (s14).
+@sec The PCT (slides 3, 11, 15)
+key: The PCT takes back 65 % of the filtrate; the fluid leaving it is 1/3 the volume but still isosmotic.
+cue: How much? | What else does it do? | Built how? | Na⁺, Cl⁻, water? | Fluid leaving it?
+tags: []
+| Substance (slide 3) | Transport |
+| **Na⁺** | **active** |
+| **Cl⁻** | **passive** (follows Na⁺) |
+| **H₂O** | follows salt by **osmosis** |
+- [fc How much] **65 % (2/3)** of the glomerular filtrate; also **secretes** substances into the tubular fluid (s15)
+- [fc Built for it] prominent **microvilli** · great length · **abundant mitochondria** → about **6 %** of resting ATP and calories (s15)
+- [fc Output] volume reduced to **1/3**, but **still isosmotic** (s3)
+box clin BEYOND THE SLIDES:
+  > **SGLT2 inhibitors** (gliflozins) block glucose reabsorption in the proximal tubule: glucose stays in the urine and blood glucose falls (seen in the VF lecture on sodium handling, G3).
+@memo
+- 119 mL/min reabsorbed → urine **1 mL/min ≈ 1.5 L/day**.
+- Cortical **85 %** (short loops, peritubular capillaries) · juxtamedullary **15 %** (long loops, vasa recta, concentrated urine).
+- Na⁺–K⁺ pump = **primary** (ATP) · SGLT = **secondary** (no direct ATP).
+- Entirely reabsorbed = **glucose**. ✗NOT urea · ✗NOT "low glucose → glucosuria".
+- PCT: **65 %**, lots of mitochondria, fluid **still isosmotic**.
+@trap
+- {tp TRAP} Na⁺ **entry** into the cell is downhill; its **exit** at the base is the uphill step that costs ATP.
+- {tp TRAP} The SGLT does not use ATP itself. It is still called **active** (secondary), because it depends on the pump.
+- {tp TRAP} After the PCT the fluid is smaller but **not** more concentrated: it is still isosmotic (300 mOsm).
+@in3 Of 120 mL/min filtered, 119 are reabsorbed, leaving about 1.5 L of urine a day. In the PCT, the basal Na⁺–K⁺ pump (primary active, ATP) keeps cell Na⁺ low, so Na⁺ enters downhill through apical symports (secondary active) such as SGLT, which bring all the filtered glucose with it; Cl⁻ and water follow, so the PCT reabsorbs about 65 % of the filtrate and the fluid leaves still isosmotic.
+@cards
+# Numbers
+- Tubular reabsorption returns {{119}} mL/min to the blood.
+- Urine output is about {{1}} mL/min, or 1.5 L/day.
+- Each kidney has over one {{million}} nephrons.
+- Cortical nephrons make up {{85}} % of all nephrons.
+- Juxtamedullary nephrons have very {{long}} loops of Henle.
+- The efferent arterioles of juxtamedullary nephrons form the {{vasa recta}}.
+# Transport
+- The paracellular route passes {{between}} the PCT cells.
+- The Na⁺–K⁺ pump is an example of {{primary}} active transport.
+- Apical symports are an example of {{secondary}} active transport.
+- Na⁺ exit across the basolateral membrane is {{uphill}}.
+- Glucose is co-transported with Na⁺ by {{SGLT}} proteins.
+- Normally {{all}} the filtered glucose is reabsorbed.
+# PCT
+- The PCT reabsorbs about {{65}} % of the glomerular filtrate.
+- In the PCT, Cl⁻ follows Na⁺ {{passively}}.
+- Abundant {{mitochondria}} provide ATP for active transport in the PCT.
+- Fluid leaving the PCT is reduced to 1/3 of its volume but still {{isosmotic}}.
