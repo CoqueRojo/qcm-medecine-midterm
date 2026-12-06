@@ -8,7 +8,7 @@ const EFM2 = (() => {
     { id: 'bioc', title: 'Clinical Biochemistry', short: 'Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
     { id: 'hist', title: 'History and Art of Medicine', short: 'History', date: '2027-01-18T11:00:00+01:00', subs: 'No content yet', color: '#5f6b73' },
   ];
-  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", other: 'Mock exams & student banks', gen: 'Written from the slides' };
+  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'Written from the slides' };
   const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Practice question · answer from the slides'] };
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
@@ -99,7 +99,7 @@ const EFM2 = (() => {
       beats += `<path class="${v === 0 ? 'bad' : v === 2 ? 'nt' : 'ok'}${o.fresh === k ? ' nw' : ''}" d="${d}" pathLength="1"/>`;
     });
     const cur = o.cur != null ? `<line class="cur" x1="${o.cur * w + 12}" y1="4" x2="${o.cur * w + 12}" y2="${H - 2}"/>` : '';
-    return `<svg class="rhy" viewBox="0 0 ${n * w} ${H}" preserveAspectRatio="none" aria-hidden="true"><path class="bl" d="M0 ${Y}H${n * w}"/>${cur}${beats}</svg>`;
+    return `<svg class="rhy" viewBox="0 0 ${n * w} ${H}" height="${H}" preserveAspectRatio="none" aria-hidden="true"><path class="bl" d="M0 ${Y}H${n * w}"/>${cur}${beats}</svg>`;
   }
 
   function setNav(k) { document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', a.dataset.nav === k)); }
@@ -112,8 +112,10 @@ const EFM2 = (() => {
     m.gq = m.q.filter(q => q.cat === 'gen'); m.q = m.q.filter(q => q.cat !== 'gen');
   }
   function prefs(mid) {
-    const d = { sub: 'all', cats: ['exam', 'class', 'bank'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
+    const d = { sub: 'all', cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
     S.pref[mid] = Object.assign(d, S.pref[mid] || {});
+    // shared question sets came later (Dec 2026): switch them on once for people who already had settings
+    if (!S.pref[mid].set1) { if (!S.pref[mid].cats.includes('set')) S.pref[mid].cats.push('set'); S.pref[mid].set1 = 1; }
     return S.pref[mid];
   }
   function gprefs(mid) {
@@ -225,6 +227,9 @@ const EFM2 = (() => {
       const last = answerLog().slice(-32).map(x => x[2]);
       h += `<a class="pulse" href="#/stats"><span class="pl-n">${v.mem}<small>%</small></span><span class="pl-t"><b>in memory</b><span>${v.due ? `${v.due} answer${v.due > 1 ? 's are' : ' is'} fading. Open Progress to treat them` : 'Nothing is fading. Open Progress'}</span></span><span class="pl-s" aria-hidden="true">${rhythm(last.concat(Array(Math.max(0, 32 - last.length)).fill(null)), { h: 44 })}</span></a>`;
     }
+    const nx = MODS.find(m => daysLeft(m.date) >= 0 && DATA[m.id]);
+    const top = nx ? asked(nx.id).slice(0, 3) : [];
+    if (top.length) h += `<section class="hotm"><div class="hot-h"><h2>Most asked in ${esc(nx.title)}</h2><a href="#/radar/${nx.id}">Every module</a></div><ol class="radl">${top.map(r => askedRow(nx.id, r, top[0].n)).join('')}</ol></section>`;
     h += board();
     $('#app').innerHTML = h;
   }
@@ -601,7 +606,7 @@ const EFM2 = (() => {
         ${live ? `<a class="btn go" href="#/q">Continue <span class="small">${SESS.i + 1}/${SESS.ids.length}</span></a>` : ''}
         <button class="btn ${live ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>Exam, ${p.n || 'all'} questions in ${p.min} min</button></div>
-        <p class="lsum">${esc(fsum)}</p></div>
+        <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
     // options, folded: sources, key, which questions, order, exam length
     h += `<details class="opts-box" ${p.open ? 'open' : ''} id="fbox"><summary>Options</summary><div class="ob">
@@ -880,6 +885,44 @@ const EFM2 = (() => {
     const rest = ids.filter(id => !first.includes(id));
     startSession(t.mm.id, first.concat(rest).slice(0, 20), 'practice', t.m.title + ' · ' + t.c.id + ' ' + t.c.t, 0, subLink(t.mm.id, t.c.sub) + '/exam');
   }
+  /* ---------- what the profs ask most: chapters ranked by questions in past papers and class tests ---------- */
+  const paperOf = src => src.replace(/ · .*/, '');
+  const OTHER_PROF = { phy2: ['X0'], sem1: ['OLD'] };   // chapters that only hold papers of a former or other professor
+  function asked(mid) {
+    const m = DATA[mid]; if (!m) return [];
+    const skip = OTHER_PROF[mid] || [];
+    const real = m.q.filter(q => (q.cat === 'exam' || q.cat === 'class') && !skip.includes(q.ch) && !q.src.every(x => /mock|student/i.test(x)));
+    return m.chapters.map(c => {
+      const qs = real.filter(q => q.ch === c.id), papers = [...new Set(qs.flatMap(q => q.src.map(paperOf)).filter(x => !/mock|student/i.test(x)))];
+      return { c, s: sub(m, c.sub), n: qs.length, papers, v: vit(m.q.filter(q => q.ch === c.id && q.cat !== 'other')) };
+    }).filter(r => r.n).sort((a, b) => b.n - a.n || b.papers.length - a.papers.length);
+  }
+  function askedRow(mid, r, max) {
+    return `<li style="--cc:${tc(r.s.color)}"><a href="${subLink(mid, r.c.sub)}/exam/${encodeURIComponent(r.c.id)}" title="Practise the ${r.n} prof questions of ${esc(r.c.id)}">
+      <span class="code">${esc(r.c.id)}</span><span class="t"><b>${esc(r.c.t)}</b><small>${esc(r.papers.join(', '))}</small></span>
+      <span class="rb" aria-hidden="true"><i style="width:${Math.max(4, 100 * r.n / max).toFixed(1)}%"></i></span>
+      <span class="rn"><b>${r.n}</b> q · ${r.papers.length} paper${r.papers.length > 1 ? 's' : ''}</span>
+      <span class="rm" title="${r.v.mem}% in memory"><i class="mm" style="--m:${r.v.mem}%"></i>${r.v.ans ? r.v.mem + '%' : ''}</span></a></li>`;
+  }
+  function radar(focus) {
+    setNav('radar'); crumbs([['Most asked', '#/radar']]);
+    let h = `<section class="rad-h"><h1>What the profs ask most</h1>
+      <p>For each module, the chapters ranked by how many questions they had in the profs' past papers and class tests. The bar is the number of questions; the papers are listed under each chapter. Your memory for the chapter is on the right. Tap a chapter to practise it.</p></section>`;
+    for (const mm of MODS) {
+      const m = DATA[mm.id]; if (!m) continue;
+      const rows = asked(mm.id); if (!rows.length) continue;
+      const max = rows[0].n, papers = new Set(rows.flatMap(r => r.papers)), total = rows.reduce((t, r) => t + r.n, 0), dl = daysLeft(mm.date);
+      const top = rows.slice(0, 8), rest = rows.slice(8);
+      h += `<article class="radm" id="r-${mm.id}" style="--mc:${tc(mm.color)}"><header><a class="bt" href="#/s3/${mm.id}">${esc(m.title)}</a>
+          <span class="bd">${fmtDay(mm.date)} ${fmtDM(mm.date)}${dl >= 0 ? ` · ${dl} days` : ''} · ${total} questions in ${papers.size} papers</span></header>
+        <ol class="radl">${top.map(r => askedRow(mm.id, r, max)).join('')}</ol>
+        ${rest.length ? `<details class="radx"><summary>The other ${rest.length} chapters</summary><ol class="radl">${rest.map(r => askedRow(mm.id, r, max)).join('')}</ol></details>` : ''}</article>`;
+    }
+    h += `<p class="small bfoot">Counted from the papers on this site: real exams and class tests only. Mock exams, student banks, shared sets and papers of former professors are left out. A chapter with few questions can still come up.</p>`;
+    $('#app').innerHTML = h;
+    if (focus) { const el = document.getElementById('r-' + focus); if (el) el.scrollIntoView(); }
+  }
+
   function stats() {
     setNav('stats');
     const all = Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')), v = vit(all);
@@ -1077,6 +1120,7 @@ const EFM2 = (() => {
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'sync') { crumbs([['Sync', '#/sync']]); syncView(); }
+      else if (a === 'radar') radar(b);
       else home();
     };
     const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
