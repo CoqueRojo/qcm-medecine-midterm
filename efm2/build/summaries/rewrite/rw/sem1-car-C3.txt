@@ -1,0 +1,154 @@
+@figs S6.1
+@where The right ventricle pumps blood into the lungs. When it fails, blood backs up into the **body veins**: neck, liver, gut, legs. Link with C2: left heart failure is its most common cause. Link with the respiratory lectures: chronic lung disease is another. Asked 5 times in the exams: causes and signs.
+@story
+# Where the right heart sits
+Venae cavae → right atrium → right ventricle → pulmonary artery → lungs → pulmonary veins → left heart (s2–3). If the right ventricle cannot push, blood !!backs up into the systemic veins!!.
+# Cause 1: the left heart
+Right HF is !!often caused by left HF!!. Fluid in the lungs raises the pressure in the pulmonary artery; the right ventricle must push harder, and in the end it fails too: [[biventricular failure]] (s4).
+# Cause 2: a hole between the two sides
+In an [[atrial septal defect]] or a ventricular septal defect, blood goes from the **high-pressure left** to the **low-pressure right**. The extra fluid volume causes concentric hypertrophy → ischaemia and a smaller cavity → systolic and diastolic dysfunction (s5–6).
+# Cause 3: the lungs
+Locally, [[hypoxic pulmonary vasoconstriction]] is useful: it diverts blood away from badly ventilated alveoli, so V/Q matching and oxygenation improve. But when hypoxia is !!diffuse or sustained!! (COPD), resistance rises everywhere → [[pulmonary hypertension]] → pressure load on the right ventricle → right heart failure: [[cor pulmonale]] (s7–12).
+# Four roads to pulmonary hypertension
+**Hypoxic vasoconstriction**, **polycythaemia**, **systemic inflammation** and **endothelial dysfunction**. The hypoxic patient is restless, has headache, confusion, tachycardia, tachypnoea; when severe: anxiety, dyspnoea, a !!slow!! heart rate and **cyanosis** (s13–14).
+# The signs: water in the body
+**Jugular venous distention**, a big and !!painful!! liver with a big spleen ([[hepatosplenomegaly]]), [[ascites]], **pitting dependent oedema** (legs when standing, sacrum when lying), plus fatigue, anorexia, GI distress and weight gain (s15–17).
+@chain Right heart failure, step by step
+- **left HF**, **lung disease** (hypoxia) or a **left-to-right shunt**
+- pressure or volume ↑ for the **right ventricle**
+- right ventricle hypertrophies, then **fails**
+- blood backs up into the **systemic veins**
+- **JVD**, big painful liver, **ascites**, pitting oedema
+@picture If the left heart floods the **lungs**, the right heart floods the **body**. Think of a blocked sink: the water rises everywhere upstream, first in the neck veins, then the liver and the belly, and gravity pulls it down to the ankles.
+@cya
+- Trace the blood from the venae cavae to the left heart.
+- What is the most common cause of right HF? Explain the mechanism.
+- Left-to-right shunt: why that direction? What does it do to the right ventricle?
+- When is hypoxic pulmonary vasoconstriction good, and when is it harmful?
+- 4 drivers of pulmonary hypertension?
+- Signs of hypoxia vs severe hypoxia?
+- 5 signs of right HF. Why is the liver painful?
+- Isolated right HF vs biventricular failure: what changes in the lungs?
+@prof
+- Causes of right HF (MT25 Q10 · RT23 Q6): **severe pulmonary hypertension**, **chronic hypoxic lung disease**, **severe left HF**; ✗NOT mild systemic hypertension.
+- Isolated right HF (MT25 Q2 · RT23 Q2): **ascites**, **dependent oedema**, **enlarged liver and spleen**; ✗NOT pulmonary oedema.
+- Biventricular HF (RT23 Q4): **dependent oedema, enlarged liver and spleen, JVD, crackles**: all four.
+@goal give the <b>3 causes</b> of right heart failure with their <b>mechanism</b>, explain <b>hypoxic pulmonary vasoconstriction</b> and <b>pulmonary hypertension</b>, and list the <b>signs of systemic venous congestion</b>, isolated or biventricular.
+@sec The small circulation (slides 2–3)
+key: Right heart → lungs → left heart → body. A weak right ventricle cannot push blood into the lungs, so it backs up into the body veins.
+cue: Path of blood through the right heart? | Where does blood back up in right HF?
+tags: []
+flow: venae cavae > right atrium > !right ventricle > pulmonary trunk > lungs > pulmonary veins > left heart
+- [cs Failure] the right ventricle cannot push → !!systemic venous congestion!!: neck, liver, gut, legs · and less blood reaches the left heart
+@sec Cause 1: left heart failure (slide 4)
+key: The most common cause. Lung congestion raises pressure in the pulmonary artery; the right ventricle works harder and finally fails: biventricular failure.
+cue: Most common cause? | Mechanism in 4 steps? | Name of the final picture?
+tags: [["ex", "asked 2×"]]
+flow: left HF > pulmonary oedema > pressure ↑ in the pulmonary artery > harder work for the right ventricle > !RV failure = biventricular
+box clin IN CLASS:
+  > Right HF often follows left HF: "every organ gets exhausted when asked to work harder than it can". In the long run it is unavoidable → **biventricular** HF.
+@sec Cause 2: left-to-right shunt (slides 5–6)
+key: A hole between the atria or the ventricles lets high-pressure left blood flow into the right heart. The extra volume overloads the right ventricle.
+cue: 2 types of defect? | Shunt direction, and why? | 4 steps to dysfunction?
+tags: [["ex", "asked 1×"]]
+- [sg Lesions] [[atrial septal defect]] · [[ventricular septal defect]]
+- [cs Direction] left side = **high pressure**, right side = **low pressure** → blood always goes **left → right**
+flow: shunt > fluid volume ↑ in the right heart > concentric hypertrophy > ischaemia + smaller volume > !systolic + diastolic dysfunction
+box clin IN CLASS:
+  > Left pressure is much higher than right (aorta ≈ 100, pulmonary artery ≈ 15 mmHg, about 1/6) → through any hole, blood always goes **left → right**.
+@sec Cause 3: hypoxic lung disease (slides 7–12)
+key: Local hypoxia constricts the arterioles of badly ventilated alveoli: useful, blood goes where the air is. Diffuse or sustained hypoxia (COPD) constricts them everywhere: pulmonary hypertension → right HF = cor pulmonale.
+cue: What is HPV? | Why is it useful locally? | When does it become harmful? | 2 forms of COPD? | Define cor pulmonale.
+tags: [["ex", "asked 2×"]]
+- [fc Local HPV] arterioles of **hypoxic alveoli** constrict → blood diverted to well-ventilated alveoli → __improves V/Q matching__ and __improves oxygenation__
+fig: S4.1
+- [cs Harmful] hypoxia **diffuse or sustained** → ↑ **pulmonary vascular resistance** and **pulmonary hypertension** → **pressure load on the right ventricle** → **right heart failure**
+- [sg COPD] chronic obstructive pulmonary disease: **chronic bronchitis** (inflammation, excess mucus) and **emphysema** (alveolar walls break down)
+flow: chronic lung disease > hypoxia > pulmonary arteriole constriction > pulmonary blood pressure ↑ > !RV hypertrophy and failure
+- [fc Cor pulmonale] **right-sided heart failure secondary to chronic pulmonary problems** (s17)
+box clin IN CLASS:
+  > Local HPV is **protective**: blood goes where the air is (ventilation/perfusion matching). Diffuse hypoxia → pulmonary hypertension → right HF.
+@sec Pulmonary hypertension and hypoxia (slides 13–14)
+key: Four drivers of pulmonary hypertension: hypoxic vasoconstriction, polycythaemia, systemic inflammation, endothelial dysfunction. Hypoxia: restless, fast heart; severe: slow heart, cyanosis.
+cue: 4 drivers of pulmonary hypertension? | 5 signs of hypoxia? | 5 signs of severe hypoxia?
+tags: []
+- [cs Pulmonary hypertension] **hypoxic vasoconstriction** · **polycythaemia** (thick blood) · **systemic inflammation** · **endothelial dysfunction**
+| Hypoxia | Severe hypoxia |
+| restlessness | **anxiety** |
+| headache | difficulty breathing (dyspnoea) |
+| confusion | !!slow heart rate!! |
+| rapid heart rate (**tachycardia**) | extreme restlessness |
+| rapid breathing (**tachypnoea**) | blue skin (**cyanosis**) |
+box mn MNEMONIC:
+  > The heart **races** while it can (tachycardia), then **slows** when it can't (severe hypoxia → bradycardia).
+@sec Signs of right heart failure (slides 15–17)
+key: Systemic venous congestion from top to bottom: distended jugular veins, big painful liver and big spleen, ascites, pitting oedema of the legs.
+cue: Neck? | Liver and spleen: 2 features, 2 complications? | Peritoneum? | Legs: where standing, where lying? | 4 general signs?
+tags: [["ex", "asked 2×"]]
+| Where | Sign | Detail |
+| neck | **jugular venous distention** | systemic vein congestion: the jugular vein is enlarged |
+| liver + spleen | [[hepatosplenomegaly]] | blood backs up to the liver and spleen · __painful__ · → **cardiac cirrhosis** and liver failure |
+| peritoneum | [[ascites]] | the peritoneal space takes a lot of fluid |
+| legs | **pitting dependent oedema** | gravity: legs **when standing**, sacrum (lower back) **when lying down** · graded 1–4 (2 → 8 mm, see C1) |
+| general | fatigue · ↑ peripheral venous pressure · anorexia, GI distress · weight gain | |
+box clin IN CLASS:
+  > The oedema of right HF is **painless, soft and pitting**, unlike the oedema of injury or inflammation, which hurts. The higher the grade, the more serious.
+@sec Right vs left failure, isolated vs biventricular (slides 18–20)
+key: Right HF congests the peripheral tissues; left HF gives low output and lung congestion. Isolated right HF has no crackles and no pulmonary oedema. Biventricular = both pictures.
+cue: Sort each sign: right or left? | Isolated right HF: lungs? | Biventricular: 4 signs? | Why arrhythmia?
+tags: [["ex", "asked 2×"]]
+| Right heart failure | Left heart failure |
+| **congestion of peripheral tissues** | **decreased cardiac output** + **pulmonary congestion** |
+| oedema and ascites | activity intolerance, signs of decreased tissue perfusion |
+| liver congestion → impaired liver function | cyanosis and signs of hypoxia |
+| GI tract congestion → anorexia, GI distress, weight loss | orthopnoea, cough with frothy sputum, paroxysmal nocturnal dyspnoea |
+---
+| Sign | Isolated right HF | Biventricular HF |
+| ascites, enlarged liver and spleen | **yes** | yes |
+| dependent oedema, JVD | **yes** | yes |
+| pulmonary oedema, crackles | !!no!! | **yes** |
+- [tr Arrhythmia] the muscle wall **stretches and thins** or **thickens and becomes ischaemic** → heart cells irritated → **arrhythmia** (C5)
+box mn PRACTICE CASE (written for revision, not a past paper):
+  > A 66-year-old ex-smoker with COPD has swollen ankles (pit 6 mm), a full neck vein 6 cm above the sternal angle and a big, tender liver. No crackles.
+  > 1. Isolated right or biventricular failure? 2. The mechanism linking COPD to his heart? 3. Grade of his oedema?
+  > **Answers:** 1 isolated right HF (no crackles) · 2 chronic hypoxia → diffuse vasoconstriction → pulmonary hypertension → RV overload = cor pulmonale · 3 grade 3 (5–6 mm).
+@memo
+- Right HF = **body** congestion: JVD, hepatosplenomegaly (painful), ascites, pitting oedema.
+- Causes: severe **left HF** (most common), **left-to-right shunt**, **chronic hypoxic lung disease**, severe **pulmonary hypertension**. ✗NOT mild systemic hypertension.
+- Isolated right HF: ✗NOT pulmonary oedema, ✗NOT crackles.
+- Biventricular: oedema + big liver and spleen + JVD + crackles: all four.
+- Local HPV = good (V/Q matching). Diffuse or sustained = pulmonary hypertension.
+- Cor pulmonale = right HF from chronic lung disease.
+@trap
+- {tp TRAP} Chronic hypoxic lung disease causes right heart failure, not left.
+- {tp TRAP} A shunt always goes left → right, because left-side pressure is higher.
+- {tp TRAP} Severe hypoxia slows the heart; mild hypoxia speeds it up.
+- {cl CLINIC} A COPD patient with swollen legs and full neck veins = cor pulmonale.
+- {bs BEYOND THE SLIDES} Hepatojugular reflux = the JVD rises when you press the liver (the manoeuvre of C1).
+@in3 Right heart failure means the right ventricle can no longer push blood into the lungs, so blood backs up into the systemic veins: jugular venous distention, a big painful liver and spleen (risk of cardiac cirrhosis), ascites and painless pitting oedema of the legs or sacrum. Its causes are left heart failure (the most common, ending in biventricular failure), a left-to-right shunt through an atrial or ventricular septal defect, and diffuse or sustained hypoxia from chronic lung disease, which turns protective hypoxic vasoconstriction into pulmonary hypertension and cor pulmonale. Isolated right failure spares the lungs (no crackles, no pulmonary oedema); biventricular failure adds them.
+@cards
+# Causes
+- Right HF is most often caused by {{left}} heart failure.
+- Left + right heart failure = {{biventricular}} failure.
+- Through a septal defect, blood flows from {{left}} to right.
+- An atrial or ventricular septal defect causes a left-to-right {{shunt}}.
+- The shunt's extra volume causes {{concentric}} hypertrophy.
+- Mild systemic hypertension is NOT a cause of {{right}} heart failure.
+# Lungs and hypoxia
+- Local hypoxic pulmonary vasoconstriction improves {{V/Q}} matching.
+- Diffuse or sustained hypoxia causes pulmonary {{hypertension}}.
+- Right HF secondary to chronic lung disease is {{cor pulmonale}}.
+- COPD includes chronic bronchitis and {{emphysema}}.
+- Thick blood with too many red cells is {{polycythaemia}}.
+- Severe hypoxia gives a {{slow}} heart rate and cyanosis.
+# Signs
+- Systemic vein congestion shows in the neck as {{jugular venous distention}}.
+- Big liver + big spleen = {{hepatosplenomegaly}}.
+- The congested liver of right HF is {{painful}}.
+- Long-standing liver congestion leads to cardiac {{cirrhosis}}.
+- Fluid in the peritoneal space is {{ascites}}.
+- When lying down, dependent oedema collects at the {{sacrum}}.
+- The oedema of right HF is soft, painless and {{pitting}}.
+# Isolated vs biventricular
+- Isolated right HF has no {{pulmonary oedema}}.
+- Biventricular failure adds {{crackles}} in the lungs.
