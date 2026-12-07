@@ -1072,9 +1072,16 @@ const EFM2 = (() => {
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
+  // the account copy is one JSON text (field J): Firestore refuses arrays inside arrays, like the answer log [[t, id, ok], …],
+  // and that refusal made every save fail from 6 Dec 2026. Older copies stored the object itself (field S).
+  function cloudS(cloud) {
+    if (!cloud) return null;
+    if (typeof cloud.J === 'string') { try { return JSON.parse(cloud.J); } catch (e) { return null; } }
+    return cloud.S || null;
+  }
   function mergeProgress(cloud) {
-    if (!cloud || !cloud.S) return;
-    const c = cloud.S;
+    const c = cloudS(cloud);
+    if (!c || typeof c !== 'object') return;
     // per question, the copy changed last wins (t = last answer, ts = last star change)
     const tm = x => Math.max(x.t || 0, x.ts || 0);
     for (const [id, r] of Object.entries(c.q || {})) { const l = S.q[id]; if (!l || tm(r) > tm(l)) S.q[id] = r; }
@@ -1096,9 +1103,22 @@ const EFM2 = (() => {
         if (!USER || USER.uid !== uid) return;
         mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
       }
-      await window.EFM2Account.save(uid, { app: 'efm2', S: JSON.parse(JSON.stringify(S)), t: Date.now() });
+      await window.EFM2Account.save(uid, { app: 'efm2', v: 2, J: JSON.stringify(S), t: Date.now() });
+    } catch (e) { console.warn('EFM2: progress not saved to the account', e); }
+  }
+  // coming back to a tab left open (the PC after working on the tablet): take what the other devices saved
+  async function pullAccount() {
+    const uid = USER && USER.uid;
+    if (!uid || ACCT !== uid || !window.EFM2Account) return;
+    try {
+      const cloud = await window.EFM2Account.load(uid);
+      if (!USER || USER.uid !== uid) return;
+      const before = JSON.stringify(S.q);
+      mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+      if (JSON.stringify(S.q) !== before && !location.hash.startsWith('#/q')) route();
     } catch (e) { }
   }
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') pullAccount(); });
   function showMe() {
     const b = $('#me'); if (!b) return;
     if (!USER) { b.hidden = true; return; }
