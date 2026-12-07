@@ -656,8 +656,7 @@ const EFM2 = (() => {
       ${prac ? '' : `<div class="og"><span class="ol">Sources</span><div>${Object.entries(CAT).filter(([k]) => k !== 'gen').map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</div></div>
       <div class="og"><span class="ol">Answer key</span><div>${Object.entries(KS).filter(([k]) => k !== 'gen').map(([k, v]) => chip('ks', k, v[1], p.ks.includes(k), cnt(q => q.ks === k && inSub(q)))).join('')}</div></div>`}
       <div class="og"><span class="ol">Questions</span><div>${radio('all', 'All')}${radio('new', 'New')}${radio('due', 'To review')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</div></div>
-      <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label>
-        <label class="chip ${p.hint ? 'on' : ''}"><input type="checkbox" data-hint="1" ${p.hint ? 'checked' : ''}>Say how many answers</label></div></div>
+      <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label></div></div>
       <div class="og"><span class="ol">Exam mode</span><div><select id="exn" class="pick" aria-label="Number of questions">${[10, 20, 40, 60].map(n => `<option value="${n}" ${p.n == n ? 'selected' : ''}>${n} questions</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all questions</option></select>
         <select id="exm" class="pick" aria-label="Time">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select><span class="small">No correction until the end.</span></div></div>
       ${prac ? '' : `<div class="og leg"><span class="ol">Badges</span><div class="small"><p><span class="ks off">Official key</span> the prof's key. <span class="ks sl">Checked on the slides</span> no official key, answer from the course. <span class="ks warn">⚠ Uncertain</span> key disputed: read the note.</p>
@@ -684,7 +683,6 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); again(); });
     app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); again(); });
     app.querySelectorAll('[data-order]').forEach(b => b.onchange = () => { p.order = b.dataset.order; save(); again(); });
-    app.querySelectorAll('[data-hint]').forEach(b => b.onchange = () => { p.hint = b.checked; save(); again(); });
     app.querySelectorAll('li[data-ch]').forEach(li => li.onclick = (e) => {
       if (li.classList.contains('off')) return;
       const cur = p.chs ? new Set(p.chs) : new Set(chsAll.map(c => c.id));
@@ -718,7 +716,9 @@ const EFM2 = (() => {
     const perm = {};
     for (const id of ids) { const q = QBY[id], base = q.o.map((_, k) => k); perm[id] = keepOrder(q) ? base : shuffle(base); }
     SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint, back: back || (SESS && SESS.back) || '#/m/' + mid };
-    saveSess(); location.hash = '#/q';
+    saveSess();
+    // the end screens are shown at #/q too: setting the same hash fires no hashchange, so draw the question directly
+    if (location.hash === '#/q') route(); else location.hash = '#/q';
   }
 
   let _tick;
@@ -735,7 +735,6 @@ const EFM2 = (() => {
     const sel = SESS.sel[id] || [];
     const checked = SESS.mode === 'practice' ? !!SESS.chk[id] : SESS.done;
     const rec = S.q[id] || {};
-    const nAns = q.a.length;
     const bk = SESS.back || '#/m/' + q.mod;
     crumbs([C_S3, [SESS.title.replace(/^(Exam|Review|Mistakes) · /, ''), bk], [SESS.mode === 'exam' ? 'Exam' : 'Question ' + (SESS.i + 1), '#/q']]);
     // the session monitor: one heartbeat per question of the session (a window of 30 around the current one)
@@ -760,7 +759,7 @@ const EFM2 = (() => {
       <div class="qcard ${checked ? 'done' : ''}" style="--cc:${tc(s.color)}">
       <div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
       ${q.case ? `<div class="case"><b>Clinical case</b> ${esc(q.case)}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
-      <div class="hint">${SESS.hint ? (nAns === 1 ? 'One right answer' : nAns + ' right answers, tick all of them') : 'Tick all the right answers'}</div>
+      <div class="hint">Tick every option you think is right: there can be one or several</div>
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
       <ul class="opts">`;
     perm.forEach((o, d) => {
@@ -827,8 +826,7 @@ const EFM2 = (() => {
     const id = SESS.ids[SESS.i];
     const sel = SESS.sel[id] || [];
     const q = QBY[id];
-    if (q.a.length === 1 && SESS.hint) SESS.sel[id] = sel.includes(d) ? [] : [d];
-    else SESS.sel[id] = sel.includes(d) ? sel.filter(x => x !== d) : sel.concat(d);
+    SESS.sel[id] = sel.includes(d) ? sel.filter(x => x !== d) : sel.concat(d);
     saveSess(); qView();
   }
   function record(id, ok) {
