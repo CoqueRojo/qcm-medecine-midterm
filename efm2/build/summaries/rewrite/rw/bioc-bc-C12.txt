@@ -1,0 +1,174 @@
+@figs S1.1
+@where Lecture 12 of Pr Kamal, the second mineral balance. Transferrin is made by the liver and ferritin is stored there (C7); transferrin migrates in the β zone of the electrophoresis (C9). Iron deficiency is the most common nutritional deficiency. Asked in JUN23 Q44–Q46 and the mock (2×).
+@story
+# Where the 4 g are
+Iron serves **erythropoiesis**. The adult holds about **4 g**. Most is !!haem iron (Fe²⁺)!!: 60 % in haemoglobin, 5 % in myoglobin, a trace in respiratory enzymes. The rest is **non-haem iron (Fe³⁺)**: the **reserves** (ferritin and haemosiderin, about 35 %) and a tiny plasma pool bound to transferrin (0.05 g) (s3–5).
+# A nearly closed circuit
+Macrophages destroy old red cells and recover their iron: part is stored as ferritin and haemosiderin, the rest rides on **transferrin** back to the marrow to build new red cells. Only **1–2 mg** a day is lost (skin, gut, menses) and the same is absorbed (s6–7).
+# Needs and absorption
+Needs: **1 mg/day** for men, **2 mg/day** for women, 3 mg in early pregnancy and **10 mg** in the 3rd trimester. Only **10 %** of food iron is absorbed, in the **duodenum** and upper jejunum; !!animal iron!! (offal, meat) is better absorbed than plant iron, and **vitamin C** helps. The body absorbs what it needs: more in anaemia or bleeding, less in overload (s8–10).
+# Transport and storage
+**Transferrin**, made mainly by the liver, carries **two iron atoms** and is normally one third saturated. Low stores make the liver produce **more** transferrin. Red-cell precursors take iron through **transferrin receptors**; their soluble fragment (**sTfR**) reflects marrow activity. **Ferritin** is the readily available store; **haemosiderin** is hard to mobilise (s11–16).
+# Hepcidin, the brake
+**Hepcidin**, made by the liver, sets plasma iron. Excess iron raises hepcidin, which blocks the exit of iron from gut cells and macrophages, so plasma iron falls and the excess leaves in the stool. Low iron lowers hepcidin (s23).
+# Read the balance
+Serum iron alone is !!of no interest!!: measure it with **transferrin** to get the **TIBC** and the **transferrin saturation (TS)**. **Ferritin** is the first test for **deficiency** (< 30 µg/L with anaemia is enough). **TS** is the test for **overload**: above 45 % screens for haemochromatosis, confirmed by the **HFE gene** (s17–33).
+@chain Which test?
+- suspected deficiency → ferritin (low = deficiency)
+- anaemia: Hb, MCV < 80 fL, MCHC < 27 pg
+- inflammation hides the stores → sTfR
+- suspected overload → transferrin saturation (> 45 %)
+- TS > 45 % + high ferritin → HFE gene
+@picture Iron is **money in a closed economy**. Old red cells are recycled by macrophages like old coins melted again; transferrin is the armoured van, ferritin the bank vault, haemosiderin the locked safe. Hepcidin is the **customs officer**: when there is too much money, it closes the borders (gut and macrophages).
+@cya
+- How much iron does the body hold, and in which forms?
+- Describe the iron cycle. How much is lost a day?
+- Daily needs: man, woman, pregnancy? Richest foods?
+- Where is iron absorbed? How much? What helps it?
+- Transferrin: made by? How many atoms? Saturation? Low stores?
+- Transferrin receptors and sTfR?
+- Ferritin vs haemosiderin? Tissue vs plasma ferritin?
+- What does hepcidin do?
+- Why not measure serum iron alone? TIBC and TS formulas?
+- First test for deficiency? For overload? How is haemochromatosis confirmed?
+@prof
+- JUN23 Q44: need ≈ **1 mg/day**, absorption **↑ in anaemia**, **↑ with vitamin C** · ✗NOT plant iron better absorbed (animal is better).
+- JUN23 Q45: stored as !!ferritin and haemosiderin!! · ✗NOT hepcidin (the regulator) · ✗NOT apoferritin (the empty protein).
+- JUN23 Q46: haem iron = iron of **haemoglobin** and **respiratory enzymes**, the **major form** · ✗NOT the reserves (non-haem Fe³⁺).
+- MOCK Q16: ferritin is a **reserve form** · ✗NOT mainly in the spleen (liver, spleen, marrow) · ✗NOT hard to mobilise (haemosiderin) · ✗NOT a large plasma form.
+- MOCK Q23: transferrin is made by **liver cells**, fixes **two** iron atoms, its receptors are mainly on **erythroblasts** · ✗NOT less transferrin when stores fall (more).
+@goal place the 4 g of iron, follow its cycle, absorption and transport, choose ferritin for deficiency and transferrin saturation for overload, and explain hepcidin.
+@sec Distribution and cycle (slides 3–7)
+key: 4 g: haem Fe²⁺ (haemoglobin, myoglobin, enzymes) is the majority; non-haem Fe³⁺ is the reserves and plasma iron.
+cue: Total? | Haem form? | Shares? | Non-haem? | Reserves? | Plasma? | Cycle? | Losses?
+tags: [["ex", "asked 1×"]]
+| Form | Where |
+| **haem Fe²⁺** (majority) | haemoglobin **60 %** (2.4 g) · myoglobin 5 % · respiratory enzymes (cytochromes, catalases…) |
+| **non-haem Fe³⁺** | reserves: ferritin + haemosiderin **35 %** (1.4 g) · plasma, on transferrin: 0.05 g |
+- [fc Role] essential for **erythropoiesis** · deficiency = the most common nutritional deficiency (women, infants)
+- [fc Cycle] macrophages of the reticuloendothelial system destroy old red cells → iron **stored** (ferritin, haemosiderin) or carried by **transferrin** to the marrow → new red cells
+- [fc Losses] **1–2 mg/day**: urine, gut and skin desquamation, menstruation, pregnancy
+@sec Needs and absorption (slides 8–10)
+key: 1 mg (man), 2 mg (woman), 10 mg (3rd trimester); 10 % absorbed in the duodenum; animal iron and vitamin C help.
+cue: Man? | Woman? | Pregnancy? | Foods? | Site? | %? | Helps? | Animal or plant? | Adaptation?
+tags: [["ex", "asked 1×"]]
+- [fc Needs] man **1 mg/day** · woman **2 mg/day** · pregnancy 3 mg (1st–2nd trimester), **10 mg** (3rd) · more in the first 2 years and adolescence
+- [fc Foods] meat, fish, pulses, fruits, vegetables · richest: **offal**
+- [fc Site] **duodenum** and upper jejunum
+- [fc Quantity] about **10 %** of food iron (10 mg/day eaten by men, 20 mg by women)
+- [fc Helps] !!vitamin C!!, acid medium · **animal (haem) iron** better absorbed than plant iron
+- [fc Adaptation] the body absorbs what it needs · overload → absorption ↓ · bleeding, haemolysis → absorption ↑
+@sec Transport: transferrin and its receptor (slides 11–13)
+key: Transferrin (liver) carries 2 Fe³⁺, one third saturated; low stores raise its synthesis; erythroblasts carry most receptors.
+cue: Made by? | Atoms? | Saturation? | Low stores? | Overload? | Fully saturated? | Receptors? | sTfR?
+tags: [["ex", "asked 1×"]]
+- [fc Transferrin] glycoprotein · made mainly by **hepatocytes** (also macrophages of marrow and spleen) · fixes !!two ferric iron atoms!! · normally **one third** saturated
+- [fc Synthesis] low iron stores → !!more transferrin!! · overload → less
+- [fc Saturated] iron then rides on **albumin** or lactoferrin
+- [fc TfR] all cells have them, **erythroblasts** the most · their number sets iron uptake
+- [fc sTfR] truncated soluble form · correlates with **marrow proliferation** · ↑ in iron deficiency
+@sec Storage: ferritin and haemosiderin (slides 14–16)
+key: Ferritin = readily available store; haemosiderin = slow, hard to mobilise; plasma ferritin is tiny but reflects the stores.
+cue: Share of reserves? | Where? | Ferritin? | Haemosiderin? | Tissue ferritin? | Plasma ferritin? | 2 origins?
+tags: [["ex", "asked 2×"]]
+- [fc Reserves] about **one third** (35 %) of body iron · **liver**, spleen, bone marrow
+- [fc Ferritin] apoferritin (protein) + ferric iron · !!readily available!! · macrophage ferritin is mobilised first, hepatocyte ferritin after
+- [fc Haemosiderin] stable form from lysosomal digestion of ferritin · !!difficult to mobilise!!, released slowly · macrophages and hepatocytes (Perls' Prussian blue)
+- [fc Plasma ferritin] about **150 µg/L** · quantitatively minor but !!reflects the iron reserves!!
+- [fc Origins] 80 % secreted by macrophages (glycosylated, iron-poor) · the rest from lysed cells (iron-rich)
+@sec Hepcidin (slide 23)
+key: The liver's iron hormone: excess iron raises it, it locks iron inside gut cells and macrophages.
+cue: Made by? | Excess iron? | Effect? | Low iron?
+tags: [["sl", "Slides"]]
+flow: plasma iron ↑ > hepcidin ↑ (liver) > iron locked in gut cells and macrophages > !plasma iron ↓
+- [fc Role] regulates **sideraemia** to meet the needs of haematopoiesis · excess iron leaves in the stool
+- [fc Low iron] hepcidin ↓ → cells release iron
+- [fc Assay] clinical benefit **still to be evaluated**
+@sec Laboratory tests (slides 17–22)
+key: Never serum iron alone: iron + transferrin → TIBC and TS; ferritin for the stores; Hb, MCV, MCHC and sTfR for function.
+cue: Serum iron alone? | Precautions? | TIBC formula? | TS formula? | Normal TS? | Ferritin normal? | Functional tests?
+tags: [["sl", "Slides"]]
+- [ts Serum iron] isolated: !!no interest!! (HAS 2011) · always with **transferrin** · empty stomach · no iron therapy for 1 week · not haemolysed
+- [ts TIBC] = transferrin (g/L) × **25** (µmol/L) · adult 60–95 µmol/L
+- [ts TS] = plasma iron / TIBC × 100 · men **20–40 %** · women **15–35 %**
+- [ts Ferritin] men 30–300 · women 20–200 µg/L · no daily rhythm
+- [ts Functional] haemoglobin · **MCV** and **MCHC** fall in deficiency · **sTfR** ↑ in deficiency
+@sec Iron deficiency (slides 24–28)
+key: Loss or lack of intake; latent, then proven, then anaemia; ferritin is the first test.
+cue: Interpret with? | Loss causes? | Intake causes? | 3 phases? | WHO anaemia? | First test? | TS?
+tags: [["sl", "Slides"]]
+- [fc Context] read with clinic (bleeding? **inflammation**? liver disease?), age and sex
+- [cs Loss] chronic bleeding: digestive (elderly: **colon cancer**), genital (women) · pregnancy, breastfeeding, premature newborn · blood donation, haemodialysis
+- [cs Intake] diet (infants, elderly, pregnancy) · malabsorption (IBD, chronic diarrhoea, gastrectomy)
+- [fc Phases] latent → proven deficiency → **anaemia**
+- [fc WHO anaemia] Hb < 120 g/L (women), < 130 g/L (men) · **microcytic** MCV < 80 fL · **hypochromic** MCHC < 27 pg
+- [ts Ferritin first] !!low ferritin = iron deficiency!! · < 30 µg/L with anaemia is enough
+- [ts TS] < 16 % only late → poor test for deficiency
+- [ts Inflammation] **sTfR** shows the iron-deficiency part of an inflammatory anaemia
+@sec Iron overload (slides 29–33)
+key: TS is the overload test: above 45 % screens for haemochromatosis, confirmed by HFE.
+cue: 2 entities? | Primary: inheritance? | Biology? | HFE? | TS threshold? | Confirmation? | Ferritin alone? | Secondary causes?
+tags: [["sl", "Slides"]]
+- [cs Primary haemochromatosis] hereditary, autosomal recessive · iron builds up in many tissues, **liver** first · melanoderma, cirrhosis, diabetes, heart, gonads, joints
+- [ts Biology] serum iron ↑ · transferrin ↓ · !!TS very high!! · ferritin ↑ only late
+- [fc HFE] mutation → hepcidin ↓ → more plasma iron, iron not bound to transferrin → liver, heart, pancreas
+- [ts Screening] **TS > 45 %** (HAS) · confirmed by TS > 45 % with high ferritin (> 200 µg/L women, > 300 men) and !!HFE gene study!!
+- [fc Ferritin alone] high ferritin alone cannot diagnose overload · useful to follow treatment
+- [cs Secondary] **haemolysis**, repeated **transfusions** · renal failure (iron in haemodialysis) · liver disease · atransferrinaemia
+| Test | Deficiency · Overload |
+| ferritin | ↓↓ (first test) · ↑ late |
+| serum iron | ↓ · ↑↑ |
+| transferrin | ↑ · ↓ |
+| TS | ↓ late · !!↑ > 45 %!! (first test) |
+@memo
+- Body iron 4 g · haem Fe²⁺ = majority (Hb 60 %) · reserves = non-haem.
+- Needs 1 mg/day (man) · 10 % absorbed in the duodenum · ↑ by vitamin C and anaemia · ✗NOT plant iron better.
+- Stores = ferritin + haemosiderin · ✗NOT hepcidin, ✗NOT apoferritin.
+- Haemosiderin hard to mobilise · ferritin readily available · ✗NOT mainly splenic.
+- Transferrin: liver, 2 Fe, ↑ when stores fall · ✗NOT ↓.
+- Hepcidin: liver, iron ↑ → hepcidin ↑ → iron locked in cells.
+- Deficiency → ferritin first · overload → TS > 45 % → HFE.
+@trap
+- {tp TRAP} Low stores **raise** transferrin (and TIBC).
+- {tp TRAP} Haem iron is the majority but **not** the reserve; reserves are non-haem.
+- {tp TRAP} Serum iron alone is useless; TS is late in deficiency.
+- {tp TRAP} Inflammation raises ferritin and can hide a deficiency: use sTfR.
+- {cl CLINIC} Elderly man with microcytic anaemia and low ferritin → look for colon cancer.
+- {cl CLINIC} Man with diabetes, dark skin, big liver and TS 70 % → haemochromatosis → HFE.
+- {mn MNEMONIC} **F for Few (ferritin, deficiency), T for Too much (TS, overload)**.
+@in3 The body holds 4 g of iron, mostly haem Fe²⁺ (haemoglobin 60 %), with one third in non-haem reserves (ferritin, readily available; haemosiderin, hard to mobilise), recycled by macrophages and carried by transferrin (liver, 2 atoms, more when stores fall). Needs are 1–2 mg/day, 10 % absorbed in the duodenum (helped by vitamin C and animal iron), and the liver's hepcidin closes the exits when iron is high. Never measure serum iron alone: ferritin is the first test for deficiency, and a transferrin saturation above 45 % screens for haemochromatosis, confirmed by the HFE gene.
+@cards
+# Distribution
+- The adult body holds about {{4}} g of iron.
+- Haem iron is in the {{ferrous}} (Fe²⁺) form.
+- Haemoglobin holds {{60}} % of body iron.
+- Iron reserves are about {{one third}} of body iron.
+- Daily iron losses are {{1–2}} mg.
+# Needs and absorption
+- A man needs about {{1}} mg of iron a day.
+- In the 3rd trimester, needs reach {{10}} mg/day.
+- The richest iron foods are {{offal}}.
+- Iron is absorbed mainly in the {{duodenum}}.
+- About {{10}} % of food iron is absorbed.
+- Iron absorption is helped by vitamin {{C}}.
+- {{Animal}} iron is better absorbed than plant iron.
+# Transport and storage
+- Transferrin is made mainly by the {{liver}}.
+- One transferrin fixes {{two}} iron atoms.
+- Low iron stores {{increase}} transferrin synthesis.
+- Erythroblasts carry the most transferrin {{receptors}}.
+- The readily available iron store is {{ferritin}}.
+- The store that is hard to mobilise is {{haemosiderin}}.
+- Plasma ferritin reflects the iron {{reserves}}.
+- Excess iron raises {{hepcidin}}.
+# Tests and diseases
+- Serum iron alone is of no {{interest}}.
+- TIBC = transferrin (g/L) × {{25}}.
+- The first test for iron deficiency is {{ferritin}}.
+- A ferritin below {{30}} µg/L with anaemia confirms iron deficiency.
+- Iron-deficiency anaemia is microcytic: MCV below {{80}} fL.
+- sTfR {{increases}} in iron deficiency.
+- The screening threshold of TS for haemochromatosis is {{45}} %.
+- Primary haemochromatosis is confirmed by the {{HFE}} gene study.
+- In haemochromatosis transferrin synthesis is {{reduced}}.
+- Repeated {{transfusions}} cause secondary iron overload.

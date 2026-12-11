@@ -1,0 +1,179 @@
+@figs S1.1
+@where Lecture 13 of Pr Kamal, the third balance. It is run by the kidney (C8) with aldosterone (C5a) and ADH; the ionogram feeds the anion gap of C14. Asked in JUN23 Q40–Q43, the mock (2×) and the shared set (5×).
+@story
+# Water and its ions
+**Electrolytes** dissociate in water into cations and anions, and every fluid stays **electrically neutral**. Water is about !!60 % of body weight!! (42 L at 70 kg): less in women (50 %), more in infants (75 %), less than 60 % in the elderly. Muscle holds 75 % water, bone 22 %, fat 10 %. A quick weight change means water gained or lost (s3–6).
+# Three compartments
+The **intracellular** fluid holds 40–50 % of body weight (28 L). The **extracellular** fluid holds 20 %: **interstitial** fluid 15 % (12 L) and **plasma** 5 % (3 L). Intake (food, drinks, metabolism) equals output (urine 1.5 L, skin and lungs 0.9 L, stool 0.1 L): about 2.5 L a day (s7–8).
+# Na⁺ outside, K⁺ inside
+In plasma the main cation is !!sodium!! (142 mEq/L) and the main anions are chloride, then bicarbonate and proteins. Inside the cell the main cation is !!potassium!!, with phosphates and proteins as anions. The interstitial fluid is a plasma ultrafiltrate, the same minus the proteins (Donnan equilibrium) (s9–14).
+# Water follows the particles
+Cell membranes are **semi-permeable**. Na⁺ is pumped out by the **Na⁺/K⁺ ATPase**. Free water moves by **osmosis**, !!from the less concentrated to the more concentrated!! medium, driven by the osmotic gradient. At the capillary, the **hydrostatic** pressure pushes water out at the arterial end and the **oncotic** pressure of proteins pulls it back at the venous end (Starling) (s15–18).
+# Who regulates
+**Thirst** and water shifts act outside the kidney. In the kidney, **ADH** reabsorbs water alone, **renin–angiotensin–aldosterone** reabsorbs water and sodium, and **ANP** from the atria makes the kidney lose water and sodium and opens the vessels (s19).
+# The ionogram
+Sodium 135–145, potassium 3.5–5.5, chloride 95–108 mmol/L. Never sample K⁺ on a haemolysed tube (falsely high) and never use sodium heparin or EDTA. Plasma osmolarity is 280–295 mOsm/L; **natraemia reflects it**. Potassium above **6.5 mmol/L** threatens life through cardiac conduction disorders (s20–31).
+@chain Reading water and ions
+- weight change → water gained or lost
+- natraemia → osmolarity → intracellular water
+- (Na + K) × 2 + urea + glucose = osmolality
+- hyponatraemia: Na loss or too much water (ADH)
+- hypernatraemia: Na excess or water loss
+- K⁺ < 3.5 or > 5.5 → heart risk (> 6.5 = vital)
+@picture The body is a **house with three tanks**: a big inner tank (cells, K⁺) and two linked outer tanks (interstitium and plasma, Na⁺). Water flows freely through the walls towards the saltier tank. Plasma proteins are sponges that keep water in the pipes; the heart's pressure pushes it out. The kidney is the plumber, with ADH (water only), aldosterone (water + salt) and ANP (lets both go).
+@cya
+- How much water at 70 kg? In women, infants, the elderly? In muscle, bone, fat?
+- Daily water intake and output?
+- Name the compartments with their % of weight and volumes.
+- Main cation and anions of plasma? Of the cell? Interstitial fluid?
+- How do electrolytes and water cross the cell membrane? Which way does water go?
+- What are the hydrostatic and oncotic pressures? Where does each win?
+- Roles of ADH, RAAS and ANP?
+- Sampling precautions for the ionogram?
+- Na⁺, K⁺, Cl⁻ normal values and roles? Causes of hypo- and hypernatraemia, hypo- and hyperkalaemia?
+- Define osmolality and osmolarity; formula; normal value; hypertonic vs hypotonic? Dehydration and hyperhydration types?
+@prof
+- JUN23 Q40: K⁺ has an **intracellular osmotic** role, sets **excitability**, **7 mmol/L = poor prognosis** · ✗NOT the main plasma cation (sodium).
+- Set Q49: K⁺ sets muscle **excitability**, a high level **can be fatal** · ✗NOT falsely low after haemolysis (falsely high) · ✗NOT extracellular osmotic role.
+- MOCK Q10 = set Q50: Na⁺ plays a role in **fluid balance**, depends on **hydration** · ✗NOT the main intracellular cation · ✗NOT intracellular osmotic pressure · ✗NOT oncotic pressure.
+- JUN23 Q41: water % is **higher in infants**, **varies by tissue**, dehydration changes **weight** · ✗NOT higher in the elderly.
+- Set Q46: water higher in **infants**, dehydration changes **weight** · ✗NOT 20 % of body weight (60 %).
+- JUN23 Q42 = MOCK Q8: osmolarity = **osmotically active particles per volume**, **natraemia reflects it**, **glucose** is in the formula · ✗NOT g/L · ✗NOT hypertonic = equal to plasma (isotonic).
+- Set Q48: SI unit **mOsm/L**, natraemia reflects it · ✗NOT "oncotically active" particles · ✗NOT hypertonic = lower than plasma.
+- JUN23 Q43 = set Q47: membranes **semi-permeable**, water follows the **osmotic** gradient (law of osmosis), osmolarity ∝ **number of particles** · ✗NOT from more to less concentrated · ✗NOT oncotic gradient.
+@goal give the water content and compartments, the ionic make-up of each sector, explain osmosis and Starling, name the regulators, and read an ionogram, osmolarity and the main sodium, potassium and water disorders.
+@sec Body water (slides 3–6)
+key: 60 % of body weight (42 L at 70 kg); more in infants, less in women and the elderly; intake = output ≈ 2.5 L/day.
+cue: Electrolyte? | %? | Liters? | Women? | Infants? | Elderly? | Muscle, bone, fat? | Weight change? | Intake? | Output?
+tags: [["ex", "asked 2×"]]
+- [fc Electrolytes] dissociate into **ions** (NaCl → Na⁺ + Cl⁻) · each fluid !!electrically neutral!! · move together with water
+- [fc Water] !!60 % of body weight!! = **42 L** at 70 kg
+- [fc Variations] women **50 %** · infants **75 %** · elderly **< 60 %**
+- [fc Tissues] muscle **75 %** · bone **22 %** · adipose tissue **10 %**
+- [fc Weight] any rapid change → suspect water **retention or loss**
+- [fc Intake] food 0.7 L · drinks 2.2 L · metabolism 0.3 L → about **2.5 L/day**
+- [fc Output] urine **1.5 L** · skin and lungs 0.9 L · stool 0.1 L
+@sec Compartments and ions (slides 7–14)
+key: Intracellular 40–50 % (K⁺ inside); extracellular 20 % = interstitial 15 % + plasma 5 % (Na⁺ outside).
+cue: Intracellular? | Extracellular? | Interstitial? | Plasma? | Units? | Plasma cation? | Plasma anions? | Cell cation? | Cell anions? | Interstitial fluid?
+tags: [["sl", "Slides"]]
+| Compartment | Share of weight |
+| intracellular | **40–50 %** · 2/3 of water · 28 L |
+| interstitial + lymph | **15 %** · 12 L |
+| plasma | **5 %** · 3 L |
+- [fc Units] SI: **mmol/L** · conventional: **mEq/L** (= mmol × charge) · Na⁺ 142 mmol/L = 142 mEq/L · Ca²⁺ 2.5 mmol/L = 5 mEq/L
+- [fc Plasma] cation: !!sodium!! (K⁺ low) · anions: **chloride**, then bicarbonate and proteins (negative at blood pH)
+- [fc Cell] cation: !!potassium!! · anions: **phosphates**, proteins · low Na⁺ and Cl⁻ · varies by tissue (haemoglobin in red cells)
+- [fc Interstitial] plasma ultrafiltrate, same ions minus the **proteins** → anions ×1.05, cations ×0.95 (**Donnan** equilibrium)
+fig: S3.1
+@sec Exchanges (slides 15–18)
+key: Water crosses semi-permeable membranes towards the more concentrated side; at the capillary, hydrostatic pressure pushes out and oncotic pressure pulls back.
+cue: Membrane? | Ions: how? | Na⁺/K⁺ ATPase? | Water: which way? | Driven by? | Capillary wall? | Oncotic? | Hydrostatic? | Arterial end? | Venous end?
+tags: [["ex", "asked 2×"]]
+- [fc Membrane] **semi-permeable** · electrolytes by passive diffusion or active transport · **Na⁺/K⁺ ATPase** pushes Na⁺ out (uses energy)
+- [fc Osmosis] free water goes !!from hypotonic to hypertonic!! (less → more concentrated) · driven by the **osmotic** gradient = osmolarity ∝ **number of particles**
+fig: S4.1
+- [fc Capillary] free to water and electrolytes · little permeable to **proteins** → proteins stay in plasma · Starling's law
+- [fc Oncotic pressure] made by plasma **proteins** · pulls water **in**
+- [fc Hydrostatic pressure] made by the **heart** · pushes water **out**
+- [fc Arterial end] HP > OP → water, O₂, salts and nutrients leave to the interstitium
+- [fc Venous end] OP > HP → water, CO₂ and waste come back
+fig: S5.1
+@sec Regulation (slide 19)
+key: Thirst outside the kidney; in the kidney ADH (water), RAAS (water + sodium), ANP (lose water + sodium).
+cue: Extrarenal? | ADH? | RAAS? | ANP?
+tags: [["sl", "Slides"]]
+- [fc Extrarenal] water shifts between sectors · **thirst** centre
+- [fc ADH] made by the hypothalamus, released by the pituitary · reabsorbs !!water alone!! in the collecting tubes
+- [fc RAAS] low BP → **renin** (kidney) → angiotensin I → II → **aldosterone** (adrenal cortex) → reabsorbs **water and sodium**
+- [fc ANP] from the cardiac **atria** · diuretic, natriuretic, **vasodilator** → BP ↓
+@sec The ionogram and sodium (slides 20–24)
+key: Venous serum, no haemolysis, no sodium heparin or EDTA; Na⁺ 135–145 sets extracellular osmotic pressure.
+cue: Explores? | Storage? | Haemolysis? | Forbidden tubes? | False hyponatraemia? | Na⁺ share? | Roles? | Normal? | Hyponatraemia? | Hypernatraemia?
+tags: [["ex", "asked 2×"]]
+- [ts Ionogram] Na⁺, K⁺, Cl⁻ (ions) · osmolarity, urea, glucose (water) · very common, routine and emergency
+- [tr Sampling] stored one week at 4 °C · !!no haemolysis!! and no delay (K⁺ leaks out → falsely high) · no **sodium heparin** (false Na⁺) · no **EDTA** (false K⁺) · urine: 24 h, no antiseptic
+- [tr False hyponatraemia] **hypertriglyceridaemia** (lactescent serum) · **hyperproteinaemia**
+- [fc Sodium] main !!extracellular!! cation (90 %) · extracellular osmotic pressure and water balance · regulated by the **kidney** · **135–145 mmol/L**
+- [cs Hyponatraemia] sodium losses (renal, digestive) · or too much water: pure or hypotonic water, **ADH** hypersecretion
+- [cs Hypernatraemia] sodium intake > water (hypertonic serum) · or water deficit: low intake, losses (renal: diuretics, hyperglycaemia · skin and lungs: fever, hyperventilation, heat · gut: diarrhoea)
+@sec Potassium and chloride (slides 25–28)
+key: K⁺ 3.5–5.5 mmol/L, the intracellular cation of excitability; above 6.5 the heart is at risk. Cl⁻ 95–108 follows sodium.
+cue: K⁺ roles? | Normal? | Regulated by? | Hypokalaemia signs? | Causes? | Hyperkalaemia danger? | Causes? | Cl⁻ normal? | Varies with?
+tags: [["ex", "asked 2×"]]
+- [fc Potassium] main !!intracellular!! cation · intracellular **osmotic** pressure · **cell excitability** · regulated by the kidney · **3.5–5.5 mmol/L**
+- [sg Hypokalaemia] < 3.5 · constipation · cramps, hypotonia · cardiac signs (severity)
+- [cs Hypokalaemia causes] digestive losses (vomiting, diarrhoea) · renal losses (**hyperaldosteronism**, tubular nephropathy) · low intake (anorexia, parenteral nutrition without K⁺)
+- [sg Hyperkalaemia] > 5.5 · !!> 6.5 mmol/L = vital!!: cardiac conduction disorders, neuromuscular disorders
+- [cs Hyperkalaemia causes] IV potassium overload · **renal failure** · cell lysis (burns)
+- [fc Chloride] main extracellular **anion** · **95–108 mmol/L** · parallel to sodium, opposite to bicarbonate · food salt
+- [cs Chloride] hyperchloraemia > 110: KCl or NaCl infusion, tubulopathy, dehydration · hypochloraemia < 90: vomiting, diuretics
+@sec Osmolality and water disorders (slides 28–30)
+key: Osmolality ≈ 2 (Na + K) + urea + glucose; natraemia reflects it; dehydration and hyperhydration are extra- or intracellular.
+cue: Osmolality? | Osmolarity? | Formula? | Normal? | Measured by? | Hypertonic? | Hypotonic? | SI unit? | ECF dehydration? | ICF dehydration? | Oedema? | ICF hyperhydration?
+tags: [["ex", "asked 4×"]]
+- [fc Osmolality] osmotically active particles per **kg of water** · measured by an **osmometer** · plasma = intracellular at equilibrium
+- [fc Osmolarity] particles per **litre** of plasma · !!280–295 mOsm/L!!
+- [ts Formula] (Na + K) × 2 + urea + glucose = 280–300 mOsm/kg H₂O · !!natraemia is a good reflection!!
+- [fc Tonicity] **hypertonic** = more concentrated than plasma · **hypotonic** = less · isotonic = equal
+- [fc Units] SI: **mol** (mmol) · conventional: grams
+- [cs Extracellular dehydration] loss of **isotonic** fluid (water + sodium): vomiting, diarrhoea, heat stroke, renal failure
+- [cs Intracellular dehydration] **water** deficit: intubation, no thirst (head injury), **diabetes insipidus** (no ADH)
+- [cs Extracellular hyperhydration] **oedema**, sodium excess: renal failure, **heart failure**, cirrhosis
+- [cs Intracellular hyperhydration] plasma osmolality falls: low sodium (loss or **dilution**)
+box cwp CHECK WITH PROF:
+  > Slide 28 gives 280–300 mOsm/kg H₂O for the calculated osmolality, slide 29 gives 280–295 mOsm/L for osmolarity; and the slide's hypochloraemia threshold (< 90) is below the lower normal chloride (95) ⚠.
+@memo
+- Water 60 % of weight (42 L) · infants 75 %, elderly < 60 % · ✗NOT 20 % · ✗NOT higher in the elderly.
+- Intracellular 40–50 % · interstitial 15 % · plasma 5 %.
+- Na⁺ = extracellular, water balance, hydration · ✗NOT intracellular · ✗NOT oncotic.
+- K⁺ = intracellular osmotic role, excitability · > 6.5 vital · haemolysis → falsely high · ✗NOT main plasma cation.
+- Water moves from less to more concentrated (osmosis) · ✗NOT the reverse · ✗NOT oncotic gradient.
+- Osmolarity: particles per litre, mOsm/L, natraemia reflects it, glucose in formula · ✗NOT g/L.
+- Hypertonic = more concentrated than plasma · ✗NOT equal or lower.
+- ADH water · aldosterone water + Na · ANP loses both.
+@trap
+- {tp TRAP} Osmotic pressure (all particles) moves water across cell membranes; oncotic pressure (proteins) acts at the capillary.
+- {tp TRAP} A haemolysed or delayed tube gives a falsely **high** K⁺.
+- {tp TRAP} High triglycerides or proteins give a false hyponatraemia.
+- {tp TRAP} Water goes towards the **more** concentrated side.
+- {cl CLINIC} Renal failure with K⁺ 7 mmol/L → risk of cardiac arrest: emergency.
+- {cl CLINIC} Child with gastroenteritis, weight loss, dry mucosa → extracellular dehydration.
+- {mn MNEMONIC} **Na⁺ Next door (outside), K⁺ Kept inside**.
+@in3 Water is 60 % of body weight (more in infants, less in the elderly), split into intracellular (40–50 %, K⁺) and extracellular fluid (interstitial 15 % + plasma 5 %, Na⁺ and Cl⁻). It crosses semi-permeable membranes by osmosis towards the more concentrated side, and at the capillary hydrostatic pressure pushes it out while protein oncotic pressure pulls it back; ADH, aldosterone and ANP adjust it in the kidney. The ionogram (Na⁺ 135–145, K⁺ 3.5–5.5, Cl⁻ 95–108 mmol/L; no haemolysis) and osmolarity (280–295 mOsm/L, ≈ 2 (Na + K) + urea + glucose) diagnose sodium, potassium and water disorders; K⁺ above 6.5 is a vital emergency.
+@cards
+# Water
+- Water is about {{60}} % of body weight.
+- At 70 kg, body water is about {{42}} L.
+- Infants are about {{75}} % water.
+- Bone holds about {{22}} % water.
+- Daily water intake and output are about {{2.5}} L.
+- The intracellular fluid is {{40–50}} % of body weight.
+- The interstitial fluid is {{15}} % of body weight.
+- Plasma is {{5}} % of body weight.
+# Ions and exchanges
+- The main plasma cation is {{sodium}}.
+- The main plasma anion is {{chloride}}.
+- The main intracellular cation is {{potassium}}.
+- The interstitial fluid is plasma without the {{proteins}}.
+- Cell membranes are {{semi-permeable}}.
+- The Na⁺/K⁺ {{ATPase}} pumps sodium out of the cell.
+- Water moves towards the more {{concentrated}} medium.
+- Plasma proteins create the {{oncotic}} pressure.
+- At the arterial end of the capillary, {{hydrostatic}} pressure wins.
+- ADH reabsorbs {{water}} alone.
+- ANP is secreted by the cardiac {{atria}}.
+# Ionogram
+- Normal natraemia: 135–{{145}} mmol/L.
+- Normal kalaemia: 3.5–{{5.5}} mmol/L.
+- Normal chloraemia: 95–{{108}} mmol/L.
+- Haemolysis gives a falsely {{high}} potassium.
+- Hypertriglyceridaemia can give a false hypo{{natraemia}}.
+- Kalaemia above {{6.5}} mmol/L is life-threatening.
+- Hyperaldosteronism causes renal {{potassium}} loss.
+# Osmolarity and water disorders
+- Normal plasma osmolarity: 280–{{295}} mOsm/L.
+- Osmolality = (Na + K) × 2 + urea + {{glucose}}.
+- A hypertonic solution is more concentrated than {{plasma}}.
+- Diabetes insipidus causes {{intracellular}} dehydration.
+- Heart failure causes extracellular {{hyperhydration}} (oedema).

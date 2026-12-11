@@ -1,0 +1,168 @@
+@figs F0
+@where Same steroid lecture, part 2: the same pathways (C5a) run in the **ovary**, the **testis** and the **placenta**. The exam loves three questions: which estrogen when, which cell makes what, and who makes the estrogens in early pregnancy. Asked in MT-K Q12–Q13, JUN23 Q10, the mock and the shared set.
+@story
+# Gonads make sex steroids
+The **ovaries**, on each side of the uterus, make **estrogens** and **progesterone**; the **testes** make **testosterone**; during pregnancy the **placenta** makes the female hormones too. Each tissue has its own enzymes, so its own hormones (s7–14).
+# The two-cell ovary
+In the follicular phase the cells of the internal [[theca]] make androgens; the [[granulosa]] cells import them and turn them into **estradiol (E2)**. So !!no estrogen without androgen!!: E2 comes from testosterone, estrone (E1) from androstenedione. After ovulation the [[corpus luteum]] (luteal cells of theca and granulosa) secretes **progesterone** (s9–10, s37).
+# Three estrogens for three ages
+**Estradiol (E2)** dominates in the genitally active woman (50–70 %) and protects bone. After menopause the fat cells take over and **estrone (E1)** is 99 %: an overweight woman makes more estrogen, and obesity is a risk factor for breast cancer. **Estriol (E3)** appears only in pregnancy, from the feto-placental unit (s15, s37–38).
+# The testis
+[[Leydig cells]], in the interstitium between the tubules, make **testosterone** (95 % of circulating testosterone). The giant [[Sertoli cells]], inside the tubules, help the sperm mature. In target tissues testosterone gives [[DHT]], more potent because it binds the receptor more strongly (s11–13, s16).
+# The cycle
+GnRH makes the pituitary release **FSH**, which makes the ovary secrete estrogens; estrogens then brake GnRH and FSH. Above a threshold they switch to !!positive feedback!! on the luteotropic cells: the **LH surge** coincides with ovulation and makes the ovary secrete progesterone, which brakes GnRH and LH (s51–57).
+# Pregnancy
+In the **1st trimester** the !!ovary!! is the main source of estrogen and progesterone: [[hCG]] from the embryo, then the placenta, keeps the corpus luteum alive. From the **2nd trimester** the **feto-placental unit** takes over: the fetal adrenal makes DHEA, the fetal liver converts it, and the placenta turns it into **estriol**; the placenta also makes more progesterone (s39–42).
+@chain From cholesterol to the sex steroids
+- cholesterol → pregnenolone (20-22 desmolase, LH and FSH)
+- theca: androgens (androstenedione, testosterone)
+- granulosa (aromatase): testosterone → E2 · androstenedione → E1
+- corpus luteum: progesterone
+- Leydig: androstenedione → testosterone
+- target tissue: testosterone → DHT
+@picture Estradiol is made by a **two-person kitchen**: the theca cook prepares the dough (androgens), the granulosa cook bakes it in the aromatase oven. After menopause the kitchen closes and the fat cells bake a cheaper bread (estrone). In pregnancy a three-person team (mother, placenta, fetus) passes the dough around until it comes out as estriol.
+@cya
+- Which organs make sex steroids? What does the placenta secrete?
+- Follicular phase: who makes androgens, who makes E2? Luteal phase?
+- E1, E2, E3: from what, when, and how much?
+- Why does an overweight woman make more estrogen?
+- Leydig vs Sertoli: where, what?
+- What is DHT? What happens without its receptor?
+- How do FSH, LH, estrogens and progesterone control each other? What triggers ovulation?
+- Who makes estrogens in the 1st trimester? How is estriol made later?
+- 5 actions of estrogens, 4 of progesterone, 4 of androgens?
+- Primary vs secondary hypogonadism: FSH, LH, testosterone?
+@prof
+- MT-K Q12: main estrogen of the genitally active woman = !!estradiol (E2)!! · ✗NOT estrone (menopause) · ✗NOT estriol (pregnancy).
+- MOCK Q5: in the cycling woman estrogens are made mainly by the **ovaries** · ✗NOT mainly estrone · ✗NOT made by LH · ✗NOT predominant in the second part.
+- MOCK Q7: the **granulosa** (luteal cells) secretes **progesterone** · ✗NOT theca → estrogen (it makes androgens) · ✗NOT Leydig → estrogens · ✗NOT medulla → progesterone.
+- MT-K Q13: estrogen actions = **osteoblast** activity, **prolactin** stimulus (fall after birth), renal **water retention** · ✗NOT "differentiation of secondary characteristics" (differentiation = primary; secondary = development).
+- Set Q15: progesterone ↑ in the **2nd half** of the cycle · the **LH surge** brings progesterone · ✗NOT progesterone brakes FSH (it brakes GnRH and LH) · ✗NOT estrogen brakes LH (it brakes GnRH and FSH).
+- Set Q16 ⚠: E2 comes from **testosterone** and **protects bone** · ✗NOT predominant at menopause · ✗NOT the placental estrogen.
+- JUN23 Q10: the **ovary** is the main estrogen source in the 1st trimester · ✗NOT the placenta (MOCK Q9).
+@goal say which cell makes which sex steroid, which estrogen dominates when, how the cycle is driven, who makes the hormones in pregnancy, and read a hypogonadism profile.
+@sec Steroid-making gonads (slides 8–14)
+key: Ovary, testis and placenta make sex steroids; each has its own cells and enzymes.
+cue: Ovary? | Leydig: where, what? | % of testosterone? | Sertoli? | Placenta?
+tags: [["ex", "asked 1×"]]
+- [fc Ovary] on both sides of the uterus · **estrogens** + **progesterone** · cycle = follicular then luteal phase
+- [fc Leydig] in the **interstitium** around the seminiferous tubules · !!testosterone!! (progesterone → androstenedione → testosterone) · **95 %** of circulating testosterone
+- [fc Sertoli] giant cells **inside** the tubules · help the **maturation** of spermatozoa
+- [fc Placenta] only in pregnancy · same hormones as the ovary: estrogen, progesterone
+@sec The follicle and the corpus luteum (slides 9–10, 37)
+key: The theca makes androgens, the granulosa turns them into estradiol; after ovulation the corpus luteum makes progesterone.
+cue: Follicular: theca? granulosa? | Luteal: who? | Rule? | E2 from? | E1 from?
+tags: [["ex", "asked 1×"]]
+- [fc Follicular] **granulosa** cells import the androgens of the internal **theca** and convert them into !!estradiol (E2)!!
+- [fc Luteal] **luteal cells** (theca + granulosa) of the corpus luteum secrete **progesterone** · theca: progesterone → androstenedione, testosterone → granulosa: E2
+- [fc Rule] !!estrogens need androgens!! · testosterone → **E2** · androstenedione → **E1**
+- [fc Drive] LH acts on the theca, FSH on the granulosa {bs BEYOND THE SLIDES}
+@sec The three estrogens (slides 15, 37–38)
+key: E2 in the active woman, E1 after menopause, E3 in pregnancy.
+cue: E2: when, how much, from where? | E1? | E3? | Other tissues? | Obesity?
+tags: [["ex", "asked 3×"]]
+| Estrogen | When |
+| **E2** estradiol | genitally active woman (puberty → menopause) · !!50–70 %!! · ovary · protects bone |
+| **E1** estrone | after menopause · !!99 %!! · fat cells |
+| **E3** estriol | only in pregnancy · feto-placental unit |
+- [fc Other tissues] small amounts: liver, glands, breasts, **adipose tissue**
+- [fc Obesity] the overweight woman makes more estrogen → risk factor for **hormone-dependent cancers** (breast)
+fig: S3.1
+@sec Androgens (slides 16, 33–34)
+key: The adrenal makes weak androgens; the testis makes testosterone, which becomes the stronger DHT.
+cue: Weak precursors? | Androstenedione from? | Testosterone from? | DHT?
+tags: [["sl", "Slides"]]
+- [fc DHEA, S-DHEA] weak precursors from the adrenal cortex
+- [fc Androstenedione] adrenal (from DHEA) and gonads · before puberty: DHA → androstenedione (girls and boys) · after puberty in boys: → 11β-OH androstenedione
+- [fc Testosterone] made by the gonads from puberty, mainly the **testes**, from androstenedione · main male hormone, **anabolic**
+- [fc DHT] metabolite of testosterone · !!more potent!!: binds the androgen receptor more strongly
+fig: S4.1
+@sec Regulation (slides 51–57)
+key: GnRH → FSH and LH; sex steroids brake them, except the estrogen peak that triggers the LH surge.
+cue: GnRH? | FSH → ? | LH → ? | Estrogen brake? | Positive feedback? | Progesterone brake? | Men?
+tags: [["ex", "asked 1×"]]
+- [fc Pituitary] FSH and LH from follicotropic and luteotropic cells with **GnRH** receptors · act on the **gonads** · LH → progesterone · FSH → estrogens
+flow: GnRH > FSH > estrogens > brake on GnRH and FSH
+- [fc Positive feedback] estrogens above a threshold → !!LH surge!! on the luteotropic cells = **ovulation** → ovary secretes **progesterone**
+- [fc Progesterone] negative feedback on **GnRH and LH**
+- [fc Men] GnRH → FSH, LH → **Leydig** (LH receptors) → testosterone → brakes the pituitary and hypothalamus · testosterone acts on **Sertoli** cells
+@sec Actions of sex steroids (slides 47–50)
+key: Estrogens build and retain water, progesterone prepares and calms the uterus, androgens masculinise and build muscle.
+cue: Estrogens: fetus, puberty, bone, kidney, uterus, lactation? | Progesterone: uterus, breast? | Androgens?
+tags: [["ex", "asked 1×"]]
+- [fc Estrogens] fetus: **differentiation** of primary sex characteristics · puberty: **development** of secondary ones (breasts, hair) · liver: lipids and proteins · bone: **osteoblast** activity (E2, mineralisation) · kidney: **water retention** (premenstrual tense breasts)
+- [fc Estrogens, pregnancy] uterine muscle **excitability ↑** (opposes progesterone) · their abrupt fall after birth stimulates !!prolactin!! (milk)
+- [fc Progesterone] 2nd half of the cycle: prepares **implantation** · pregnancy: smooth muscle excitability ↓, embryo nutrition · breast: **anti-estrogen** (breast cysts), opposes lactogenesis
+- [fc Androgens] fetus: primary sex characteristics · puberty (testosterone): hair, voice, **spermatogenesis**, muscle and bone **anabolism** · pregnancy: precursors of estrogens
+@sec Pregnancy (slides 39–42)
+key: Early on the ovary works, kept alive by hCG; from the 2nd trimester the feto-placental unit takes over.
+cue: Which hormones rise? | 1st trimester source? | hCG? | 2nd–3rd trimester? | How is estriol made?
+tags: [["ex", "asked 2×"]]
+- [fc Rising] **estrogen + progesterone** (keep the pregnancy) · **cortisol** (mother and fetus) · **testosterone** (estrogen precursor)
+- [fc 1st trimester] !!ovary!!: corpus luteum stimulated by **hCG** (from the embryo, then the placenta) · ✗NOT the placenta
+- [fc 2nd–3rd trimester] **feto-placental unit** takes over
+flow: fetal adrenal: DHEA > fetal liver: 16-OH > placenta > !estriol (E3)
+- [fc Placenta] its growth → proportional rise in **progesterone**
+@sec Gonadal pathology (slides 65–67)
+key: High FSH and LH = the gonad is sick; low = the pituitary is sick.
+cue: Menstrual problems? | Turner? | Primary hypogonadism? | Secondary? | Hypergonadism? | Male pseudohermaphrodism?
+tags: [["sl", "Slides"]]
+- [cs Ovary] hypermenorrhoea = **hyperestrogenism** · hypomenorrhoea = estrogen lack, hyperandrogenism, luteal insufficiency · menometrorrhagia, dysmenorrhoea, PMS = **luteal insufficiency** (progesterone ↓)
+- [cs Turner] ovarian dysgenesis · **XO** (or XO/XX mosaic, X anomaly)
+| Testis | FSH, LH · testosterone |
+| primary hypogonadism (absent or ectopic testis, Klinefelter XXY, castration) | ↑ · ↓ |
+| secondary (panhypopituitarism) | ↓ · ↓ |
+| hypergonadism, pituitary or CNS | ↑ · ↑ |
+| hypergonadism, testis or adrenal tumour | ↓ · ↑ |
+- [cs Pseudohermaphrodism] XY subject with female or mixed organs · estrogen, FSH, LH, testosterone, DHT ↑ · !!no DHT receptor!! (DHT shapes the external genitalia into male ones)
+@memo
+- Estrogens need androgens: testosterone → E2, androstenedione → E1.
+- Theca → androgens · granulosa → E2 · corpus luteum → progesterone · ✗NOT theca → estrogen.
+- E2 = active woman (50–70 %) · E1 = menopause (99 %) · E3 = pregnancy · ✗NOT estrone in the active woman.
+- Leydig → testosterone (95 %) · Sertoli → sperm maturation · DHT most potent.
+- Estrogens brake GnRH and FSH; LH surge = ovulation; progesterone brakes GnRH and LH.
+- 1st trimester = ovary (hCG) · ✗NOT placenta · then feto-placental unit → estriol.
+- Estrogens: osteoblasts, water retention, prolactin after birth.
+@trap
+- {tp TRAP} The theca makes **androgens**, not estrogens; the granulosa converts them.
+- {tp TRAP} Progesterone brakes **LH** (and GnRH); estrogens brake **FSH** (and GnRH).
+- {tp TRAP} Estrogens **differentiate** primary characteristics in the fetus and **develop** secondary ones at puberty.
+- {tp TRAP} The placenta makes estriol only with the fetal adrenal and liver; early on, the ovary does the job.
+- {cl CLINIC} Tall man, small testes, high FSH and LH, low testosterone → primary hypogonadism (Klinefelter XXY).
+- {mn MNEMONIC} **E1 Elderly, E2 Everyday, E3 Expecting**.
+@in3 The ovary, testis and placenta run the steroid pathways with their own enzymes: theca androgens become estradiol in the granulosa, the corpus luteum makes progesterone, Leydig cells make testosterone (95 %), which becomes the stronger DHT. E2 dominates in the active woman, E1 after menopause (fat), E3 in pregnancy; estrogens brake GnRH and FSH until their peak triggers the LH surge and ovulation, and progesterone brakes GnRH and LH. In the 1st trimester the ovary, kept alive by hCG, makes the hormones; then the feto-placental unit (fetal adrenal DHEA, fetal liver, placenta) makes estriol.
+@cards
+# Cells
+- In the follicle, androgens are made by the {{theca}}.
+- Granulosa cells convert androgens into {{estradiol}}.
+- After ovulation the corpus {{luteum}} secretes progesterone.
+- Estrogen synthesis needs {{androgens}}.
+- Estradiol is made from {{testosterone}}.
+- Estrone is made from {{androstenedione}}.
+- Leydig cells lie in the {{interstitium}} of the testis.
+- Leydig cells make {{95}} % of circulating testosterone.
+- Sertoli cells help the {{maturation}} of spermatozoa.
+- {{DHT}} is more potent than testosterone.
+# Estrogens
+- The main estrogen of the genitally active woman is {{estradiol}} (E2).
+- After menopause the main estrogen is {{estrone}} (E1).
+- Estrone is 99 % of estrogens after {{menopause}}.
+- Estriol (E3) is made only in {{pregnancy}}.
+- After menopause, estrogens come from {{fat}} cells.
+- Obesity is a risk factor for {{breast}} cancer.
+- Estradiol protects the {{bone}}.
+- The fall of estrogens after birth stimulates {{prolactin}}.
+# Regulation
+- FSH stimulates the secretion of {{estrogens}}.
+- Estrogens brake GnRH and {{FSH}}.
+- Above a threshold, estrogens exert {{positive}} feedback.
+- The {{LH}} surge coincides with ovulation.
+- Progesterone brakes GnRH and {{LH}}.
+- Progesterone prepares the uterus for {{implantation}}.
+# Pregnancy and disease
+- In the 1st trimester estrogens come mainly from the {{ovary}}.
+- {{hCG}} keeps the corpus luteum alive in early pregnancy.
+- The fetal adrenal supplies {{DHEA}} for placental estriol.
+- Turner syndrome karyotype: {{XO}}.
+- Primary hypogonadism: FSH and LH are {{high}}.
+- Male pseudohermaphrodism: absent {{DHT}} receptor.

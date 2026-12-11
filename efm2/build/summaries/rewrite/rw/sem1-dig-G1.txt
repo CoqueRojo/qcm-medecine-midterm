@@ -1,0 +1,159 @@
+@figs F0, F1
+@where First digestive chapter, and the one every other chapter ends with: **examine the patient**. From the mouth to the anus, with the abdomen in 4 steps. Asked twice (JAN23 Q2, MT23 Q4) as one "all true EXCEPT" question.
+@story
+# Prepare first
+Check the identity, explain, take **consent**. The room is intimate, calm and warm. The patient lies flat on a bed and you stand on the !!patient's right side!! (s4).
+# What you can reach
+The **mouth**, the stomach, small bowel and colon through the **abdomen**, the **anal region and lower rectum**; the liver and spleen only **partly**. The !!oesophagus cannot be examined!!: at most you find a neck mass (s3, 8).
+# Start with the mouth
+Teeth, gums, palate, cheeks, tongue, tonsils. An [[aphthous ulcer]] can mean IBD, a smooth red tongue ([[atrophic glossitis]]) a vitamin B12 deficiency, a white plaque a fungus ([[oral candidiasis]]), cracked mouth corners ([[angular cheilitis]]) iron-deficiency anaemia (s5–7).
+# Then the neck
+Feel all the nodes: a node in the !!left supraclavicular fossa!! can be a metastasis of a digestive cancer. A thyroid mass moves when the patient swallows. Listen to the neck vessels (s8).
+# The abdomen in 4 steps
+Always **inspection, palpation, percussion, auscultation**, over the 9 regions. Look for scars, a hernia or an eventration, **collateral veins** (portal hypertension). Palpate with the knees bent: light first, then deep; the liver with a deep breath (s9–17).
+# Finish with the rectum
+The proctological exam needs consent, gloves and lubricant. The patient lies chest-to-knee or on the side ([[Sims position]]). Inspect the anal skin, then feel the anal canal, the distal rectum and the prostate (s18–19).
+@chain A full exam, step by step
+- consent, patient flat, you on the right
+- mouth: teeth, tongue, mucosa
+- neck: nodes (left supraclavicular), thyroid
+- abdomen: look, feel, tap, listen
+- rectal exam: anal canal, rectum, prostate
+@picture The abdomen is a closed house with 9 rooms. You look through the windows (inspection), knock on the walls (palpation), tap to hear if a room is empty or full (percussion: empty = drum, full = dull), and put your ear on the door (auscultation).
+@cya
+- Which digestive organs can you reach? Which one can you NOT examine?
+- What do you check before touching the patient? Where do you stand?
+- 6 places to look in the mouth? Which sign means IBD, B12, fungus, iron?
+- Which neck node must you feel, and why? How do you recognise the thyroid?
+- Name the 9 regions and their main organs.
+- The 4 steps, in order?
+- What do you look for on inspection?
+- How do you palpate the abdomen, the liver, the spleen?
+- Where is the abdomen dull on percussion? What do you listen for?
+- Positions, material and findings of the rectal exam?
+@prof
+- JAN23 Q2 = MT23 Q4 ("all true EXCEPT"): a complete abdominal exam includes the **supraclavicular nodes, hernia orifices, rectum and genitalia**; for palpation the **doctor is on the patient's right**, patient supine, **knees semi-flexed**; history is the most important part. The false one: exposure "from the xiphisternum to mid-thigh".
+@goal run the full digestive exam in order, name the 9 regions and their organs, and say what each step looks for.
+@sec Before you start (slides 3–4)
+key: Identity, explanation, consent; then a calm, warm room, the patient flat, you on the right.
+cue: 6 things before you touch? | Where do you stand? | What can you reach, and not?
+tags: [["ex", "asked 2×"]]
+- [tr Check] identity · explain · take **consent**
+- [tr Room] intimate, calm environment · check the **temperature** of the room
+- [tr Position] patient **lying flat** on a bed · doctor on the !!patient's right side!!
+- [fc Reachable] mouth · stomach, small intestine, colon · anal region and lower rectum · liver and spleen **partly** · !!oesophagus: not accessible!!
+@sec The mouth (slides 5–7)
+key: Six places to look; four signs that point to a gut disease or a deficiency.
+cue: 6 places? | Which sign = IBD? B12? fungus? iron?
+tags: []
+- [sg Look at] teeth · gingiva · palate · inner face of the cheeks · tongue · tonsils and uvula
+| Sign | Think of |
+| **aphthous ulcer** of the oral mucosa | inflammatory bowel disease |
+| **atrophic glossitis** (inflamed, smooth tongue) | !!vitamin B12 deficiency!! |
+| **oral candidiasis**: white plaque on the tongue | fungal infection |
+| **angular cheilitis**: cracks at the mouth corners | !!iron-deficiency anaemia!! |
+@sec The neck (slide 8)
+key: Nodes (above all the left supraclavicular one), thyroid, vessels. The oesophagus itself cannot be felt.
+cue: Which node must you feel? | How do you know a mass is the thyroid? | What about the oesophagus?
+tags: []
+- [sg Nodes] all cervical nodes · !!left supraclavicular ++ = metastasis of a digestive cancer!!
+- [sg Thyroid] a thyroid mass is **mobile with swallowing**
+- [ts Vessels] auscultation of the neck vessels
+- [fc Oesophagus] **not accessible**: you can only find a cervical mass
+@sec The 9 regions (slides 9–10)
+key: Two vertical (mid-clavicular) and two horizontal (subcostal, intertubercular) lines make 9 regions; examine every one, always in the 4 steps.
+cue: Name the 9 regions. | Organs of each? | The 4 steps?
+tags: []
+| Region | Main organs |
+| 1 right hypochondrium | !!liver!!, gallbladder, right kidney, small intestine |
+| 2 epigastrium | stomach, liver, pancreas, duodenum, spleen, adrenals |
+| 3 left hypochondrium | spleen, colon, left kidney, pancreas |
+| 4 right flank (lumbar) | gallbladder, liver, right colon |
+| 5 umbilical | umbilicus, small intestine, duodenum |
+| 6 left flank (lumbar) | descending colon, left kidney |
+| 7 right iliac fossa | **appendix**, caecum |
+| 8 hypogastrium | bladder, sigmoid colon, female reproductive organs |
+| 9 left iliac fossa | descending colon, **sigmoid colon** |
+flow: inspection > palpation > percussion > !auscultation
+@sec Step 1: inspection (slides 11–12)
+key: Look before you touch: scars, hernias, veins, a bulge, the skin.
+cue: 5 things you can see? | Eventration = ? | Collateral veins = ?
+tags: [["ex", "asked 2×"]]
+- [sg Scars] surgical scars · a hernia **on a surgical scar** = !!eventration!!
+- [sg Hernia] look at all the **hernia orifices**
+- [sg Veins] **collateral veins** → !!portal hypertension!!
+- [sg Shape and skin] abdominal bulge, asymmetry · dermatological lesions
+@sec Step 2: palpation (slides 13–15)
+key: Knees bent, superficial then deep, every region; the liver with a deep breath, the spleen deep under the left ribs.
+cue: Position and why? | Order? | 5 things you look for? | Liver technique? | Spleen?
+tags: [["ex", "asked 2×"]]
+- [tr Position] supine, **knees bent** → relaxed abdominal muscles
+- [tr Order] !!superficial (light) first, then deep!! · one hand or two · **all regions**
+- [sg Look for] a **mass** (delineate it) · tenderness · pain · hepatomegaly · splenomegaly
+- [fc Liver] under the right ribs · flat hand with the fingertips, or hook · **deep breath** (lungs fill) → flat diaphragm → the liver comes down
+- [fc Spleen] deep under the left ribs · !!hard to feel when normal!! · an enlarged spleen is easy to feel and moves with breathing
+@sec Steps 3 and 4: percussion and auscultation (slides 16–17)
+key: Air sounds like a drum, organs and fluid sound dull. Then listen to the bowel and the arteries.
+cue: Tympany or dull? | Where is the normal abdomen dull? | What do you listen to?
+tags: []
+| Sound | Means |
+| **tympany** (hollow) | air |
+| **dull** | a dense organ or fluid |
+- [fc Normal map] all tympanic !!except the right hypochondrium (liver)!! and the hypogastrium if the bladder is full
+- [ts Listen] **bowel sounds** · arteries: normal beats, abnormal sounds (e.g. **aortic aneurysm**)
+@sec The proctological exam (slides 18–19)
+key: Prepare, position, gloves; then inspect the anus and feel the canal, the rectum and the prostate.
+cue: Preparation? | 2 positions? | Material? | What do you inspect and feel?
+tags: [["ex", "asked 2×"]]
+- [tr Prepare] explain + **consent** · intimate, calm room
+- [tr Position] !!chest-to-knee!! or lateral (**Sims**)
+- [tr Material] gloves + lubricant
+- [sg Inspection] anal area, skin
+- [sg Digital exam] anal canal · distal rectum · **prostate**
+- [fc Why] part of a **complete** abdominal exam, with the genitalia, hernia orifices and nodes (JAN23 Q2)
+box cwp CHECK WITH PROF:
+  > The exposure limits are not on the slides. The JAN23 key calls "from the xiphisternum to mid-thigh" false; the usual teaching is from the nipples to mid-thigh ⚠ (old prof's question).
+@memo
+- Complete abdominal exam = 4 steps + **left supraclavicular nodes + hernia orifices + rectum** (+ genitalia).
+- Doctor on the patient's right · supine · knees semi-flexed.
+- Order: inspection → palpation → percussion → auscultation · palpation light then deep.
+- Oesophagus · ✗NOT accessible to examination.
+- Atrophic glossitis = B12 · angular cheilitis = iron · aphthous ulcer = IBD · white plaque = candida.
+- Normal spleen · ✗NOT felt · liver felt with a deep breath.
+- Tympany everywhere except the liver (and a full bladder).
+@trap
+- {tp TRAP} Eventration is a hernia on a surgical scar, not any abdominal bulge.
+- {tp TRAP} The neck node to feel is the LEFT supraclavicular one.
+- {tp TRAP} JAN23 Q1 (old prof): discussing a case on social media is never acceptable.
+- {cl CLINIC} Hard left supraclavicular node + weight loss → look for a digestive cancer.
+- {cl CLINIC} Collateral veins on the abdomen → think portal hypertension (cirrhosis, G10–G11).
+@in3 Check identity, explain, take consent; the patient lies flat and you stand on the right. Mouth (aphthous ulcer, glossitis, candida, cheilitis), neck (left supraclavicular node, thyroid), then the abdomen in 4 steps over 9 regions: inspection, palpation (knees bent, light then deep, liver with a deep breath), percussion (tympany except liver and full bladder), auscultation. Finish with the rectal exam (chest-to-knee or Sims, gloves): anal canal, rectum, prostate.
+@cards
+# Before you start
+- The doctor stands on the patient's {{right}} side.
+- Before the exam: identity, explanation and {{consent}}.
+- The {{oesophagus}} is not accessible to examination.
+- The liver and the spleen are only {{partly}} accessible.
+# Mouth and neck
+- Atrophic glossitis suggests vitamin {{B12}} deficiency.
+- Angular cheilitis suggests {{iron}}-deficiency anaemia.
+- An aphthous ulcer can suggest {{inflammatory bowel}} disease.
+- A white plaque on the tongue = oral {{candidiasis}}.
+- A left {{supraclavicular}} node can be a digestive cancer metastasis.
+- A thyroid mass moves with {{swallowing}}.
+# Abdomen
+- The abdomen is divided into {{9}} regions.
+- The appendix lies in the right {{iliac}} fossa.
+- Order: inspection, palpation, {{percussion}}, auscultation.
+- A hernia on a surgical scar is an {{eventration}}.
+- Abdominal collateral veins suggest portal {{hypertension}}.
+- Palpate with the knees {{bent}} to relax the muscles.
+- Palpation goes from superficial to {{deep}}.
+- The liver comes down with a deep {{breath}}.
+- A normal {{spleen}} is hard to feel.
+- A hollow sound on percussion = {{tympany}} (air).
+- The normal abdomen is dull over the {{liver}}.
+- An abnormal arterial sound can reveal an aortic {{aneurysm}}.
+# Rectum
+- Rectal exam positions: chest-to-knee or lateral ({{Sims}}).
+- The digital exam feels the anal canal, distal rectum and {{prostate}}.

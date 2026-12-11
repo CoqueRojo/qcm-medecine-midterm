@@ -1,0 +1,192 @@
+@figs F0
+@where First lecture of Clinical Biochemistry. Before any value (glucose, K⁺, liver enzymes…) can be read, the sample must be good. This chapter is everything that happens **before** the analyser. It is the most asked chapter of the module: JUN23 Q1–Q4, MT-K Q1 and Q3, the mock and the shared MCQ set.
+@story
+# A result is only as good as its sample
+Every value is read against a [[reference interval]]. If the tube was badly prescribed, taken, stored or carried, the value is false and so is the diagnosis. Most of the time the analyser did nothing wrong: !!the error happened before the analysis!! (s1–9).
+# Three phases, one dangerous
+A lab test has 3 phases. The **pre-analytical** phase is every step before the assay; the **analytical** phase is the assay itself, the heart of the biologist's job, ruled by the [[GBEA]], which is a !!law!!; the **post-analytical** phase is the result. The first phase causes !!68 % of errors!!: it is complex, with **5 stakeholders** (prescription, patient, equipment, procedure, sample), and happens largely outside the lab (s10–18).
+# The prescription must speak
+The doctor writes what changes the normal value: the **time** (cortisol doubles between night and morning), the **sex**, the **age** ([[ALP]] is high in children), a **pregnancy** (ALP up, proteins, iron and ferritin down) and an **infusion**, so the blood is taken from the !!opposite arm!! (s21–27).
+# The patient must be prepared
+The patient rests **15 min** in the same position, because standing up concentrates proteins and calcium. No sport for **12 h**: exercise multiplies creatine kinase by 4. Fasting **8 h** for glucose, **12 h** for triglycerides, sample at **7–9 am**. Stress raises prolactin, adrenaline and cortisol (s28–36).
+# The sample is taken
+Certified, **single-use** devices (**CE** marking, standard 14820), used within their limits. The tourniquet goes 7–10 cm above the site, not too tight, and comes off within **1 min**. Tubes are filled in a fixed **order of draw**, to the line, mixed gently and labelled at once (s37–51).
+# The tube travels
+Upright, analysed within **2 h**, otherwise kept at **4–8 °C**, away from **light**. While it waits, the cells keep living: glucose falls, K⁺ and transaminases rise. A [[haemolysed]], unlabelled or damaged tube is a [[non-conformity]] and is rejected (s52–59).
+@chain From the doctor to the analyser
+- prescription: time, sex, age, pregnancy, infusion, fasting
+- patient: 15 min rest, 12 h no sport, 8–12 h fast, 7–9 am
+- sampling: CE single-use devices, tourniquet ≤ 1 min, order of draw
+- label at once, check identity
+- transport: upright, ≤ 2 h, 4–8 °C, dark
+- lab: accept, or reject the non-conformity
+@picture A blood tube is a **letter posted to the lab**. The prescription is the address and the note ("fasting? pregnant? infused?"). The patient prepares the content, the nurse seals and names the envelope, the courier keeps it **upright, cool, dark and fast**. A torn letter (haemolysis) or a letter with no name comes back: that is a non-conformity.
+@cya
+- What are the 3 phases? Which one causes 68 % of errors, and why?
+- Who are the 5 stakeholders of the pre-analytical phase?
+- Which 5 facts must the prescription give? Patient on a drip: what do you do?
+- How long rest, sport pause and fast? At what time is blood taken?
+- What must sampling equipment carry? Which standard?
+- Tourniquet: where, how tight, how long? What happens if misused?
+- Give the 7 tubes in the order of draw. Citrate ratio?
+- When is a sample rejected? Which texts require managing non-conformities?
+- A tube waited 6 h in a car: which results move, and which way?
+- 3 causes of haemolysis? Which results are falsely high?
+@prof
+- JUN23 Q1 = MT-K Q3 = set Q3: transport = !!upright!!, analysis **within 2 h**, protect from **light**, heat-sensitive · ✗NOT lying · ✗NOT room temperature as long as possible · ✗NOT daylight · ✗NOT 24 h.
+- JUN23 Q2: avoid **small veins**, **syringe** sampling and a tourniquet **close to the site** · ✗NOT the vacuum system (it prevents haemolysis).
+- JUN23 Q3 = set Q4: haemolysis → falsely high **K⁺** and **intracellular enzymes** · ✗NOT sodium · ✗NOT glucose.
+- JUN23 Q4: exercise → **creatine kinase** · ✗NOT creatinine, calcium, bilirubin.
+- MT-K Q1: pre-analytical phase = **complex**, all steps **before** the assay, **68 %** of errors · ✗NOT "no risk for the patient".
+- MOCK Q25: equipment = respect the limits of use, **CE** marking, standard **14820** · ✗NOT multi-use.
+- MOCK Q13: non-conformity management avoids false results, is the biologist's job and an **ISO 15189** requirement · ✗NOT "not a legal obligation".
+- MOCK Q21: bilirubin tube → protect from **light**.
+- Set Q1–Q2: give **clinical information**, **inform the patient** · stakeholders include the **sampler** and the **patient** · ✗NOT "simple to manage" · ✗NOT the report or the reagents.
+- Set Q5: **identify** the tubes, respect the **fill volume** · ✗NOT transfer blood between tubes · ✗NOT the tourniquet close to the site.
+@goal list the 3 phases and the 5 stakeholders, give every precaution with its number, put the 7 tubes in order and explain a false result by its pre-analytical cause.
+@sec Why the pre-analytical phase (slides 1–18)
+key: Everything before the assay can falsify a result, and the lab controls it least: 68 % of errors.
+cue: 3 phases? | Which is ruled by the GBEA? | % of errors? | 5 stakeholders?
+tags: [["ex", "asked 2×"]]
+- [fc Pre-analytical] every step that !!precedes the analysis!! of the sample · **complex** · largely outside the lab
+- [fc Analytical] the assay · heart of the biologist's job · ruled by the **GBEA**, a !!law!!, mandatory
+- [fc Post-analytical] the result and its report
+- [fc 68 %] of result errors come from the pre-analytical phase → extra cost and !!risk for the patient!!
+- [cs 5 stakeholders] **prescription** · **patient** (precautions) · **equipment** · **procedure** (sampler) · **sample**
+- [fc Objectives] the pre-analytical errors and the **internal quality control** (IQC) of the analytical phase
+fig: S1.1
+@sec The prescription (slides 21–27)
+key: The biologist can read a value only if he knows what changes it: time, sex, age, pregnancy, infusion.
+cue: Cortisol? | ALP? | Pregnancy? | Patient on a drip?
+tags: [["sl", "Slides"]]
+| Fact | What it changes |
+| time of day | **cortisol** doubles night → morning · thyroid hormones, adrenaline |
+| sex | sex hormones (testosterone higher in men) |
+| age | **ALP** higher in children (bone growth) |
+| pregnancy | ALP ↑ (liver) · proteins ↓ (haemodilution) · iron, ferritin ↓ |
+- [tr Infusion] sample the !!opposite arm!! · write "infused" + the type (glucose, NaCl)
+- [tr No other arm] stop the drip **2 min** · sample **below** the site · first a pilot tube of **3–5 mL**
+@sec Patient precautions (slides 28–36)
+key: Posture, sport, food and stress move blood values, so blood is taken in standard conditions.
+cue: Rest? | Sport pause? | Fast? | Hour? | Stress?
+tags: [["ex", "asked 1×"]]
+- [fc Posture] lying → standing raises proteins, calcium, cells, lipids (**up to 10–20 %**) → !!15 min rest!! in the same position
+- [fc Exercise] even a run to the lab: **creatine kinase ×4** (also AST, urea, uric acid) → !!12 h rest!!
+- [fc Fasting] **8 h** for glucose · **12 h** for triglycerides · sample at **7–9 am** · not fasting → lipids up to +21 %, opalescent serum
+- [fc Stress] **prolactin**, adrenaline, cortisol ↑
+fig: S3.1
+@sec Sampling equipment (slides 37–39)
+key: Tubes and needles are in vitro diagnostic medical devices: certified, single-use, used within their limits.
+cue: Marking? | Standard? | Single or multi-use? | Limits?
+tags: [["ex", "asked 1×"]]
+- [fc Marking] **CE** (Europe) or **FDA** (USA): checked by a commission
+- [fc Standard] **EN 14820**: requirements for !!single-use!! equipment (✗NOT multi-use)
+- [fc Use] respect the **conditions and limits** of use on the leaflet (expiry date…)
+@sec Tourniquet and tubes (slides 40–48)
+key: A short, loose tourniquet; then a fixed order of draw so that one tube's additive never pollutes the next.
+cue: Tourniquet: where, how long? | Misuse? | Order of the 7 tubes? | Citrate ratio? | Mixing? | Plasma vs serum?
+tags: [["ex", "asked 1×"]]
+- [tr Tourniquet] only if needed · **7–10 cm** above the site · not too tight · off !!within 1 min!!
+- [fc Misuse] values up to **+10 %** (e.g. AST 10 %, K⁺ 6 %)
+flow: dry > citrate > serum gel > heparin > EDTA > fluoride > thrombin
+- [tr Fill] citrate tube = !!1 volume citrate : 4 volumes blood!! · respect each fill line · mix gently **5–10×** within 2 min
+- [tr Never] transfer blood from one tube to another · label a tube **before** sampling
+- [fc Gel] separates serum (or plasma) from the cells · !!plasma = serum + fibrin(ogen)!!
+- [fc Fluoride] the **antiglycolytic** tube (for glucose)
+box mn MNEMONIC:
+  > Order of draw: the **dry** tube opens, **thrombin** closes; **fluoride** (glucose) comes just after **EDTA**.
+@sec Identification and non-conformities (slides 49–51)
+key: A perfect result on the wrong patient is dangerous: label at once, check, and reject what does not conform.
+cue: When to label? | 6 non-conformities? | Cost? | Which texts?
+tags: [["ex", "asked 1×"]]
+- [tr Label] !!immediately after!! sampling · identity + patient number · same name, same ID as the prescription
+- [fc Identity errors] "not uncommon" → the sample is **rejected**
+- [sg Non-conformities] no identity · ID mismatch · no ward or stamp · damaged sample · extra tube · **unlabelled tube**
+- [fc Cost] **25 %** of the sampling budget
+- [fc Law] managing them is required by the Moroccan **GBEA** and !!ISO 15189!! (written acceptance and rejection criteria)
+@sec Transport and storage (slides 52–55)
+key: Cells keep living in the tube: upright, within 2 h, cool, dark.
+cue: Position? | Max delay? | What moves after 2 h? | Temperature? | Light?
+tags: [["ex", "asked 3×"]]
+- [tr Upright] the clot stays at the bottom
+- [fc Delay] analyse !!within 2 h!! · later: **glucose ↓** (eaten by the cells) · **K⁺ and transaminases ↑** (leak out)
+- [tr Cold] if delayed: fridge **4–8 °C** · tubes are heat-sensitive
+- [tr Light] **bilirubin** is photosensitive → protect the tube (phototherapy of newborns uses this effect)
+@sec Haemolysis (slides 56–59)
+key: Burst red cells pour their content into the serum: K⁺ and intracellular enzymes are falsely high.
+cue: Causes? | Prevention? | No tourniquet for? | Falsely high? | Cost?
+tags: [["ex", "asked 2×"]]
+- [cs Tourniquet] too **close**, too **tight**, too **long**
+- [cs Syringe] turbulence → use the !!vacuum system!! instead
+- [cs Patient] agitation, anaemia, stress · **small**, distal or difficult veins
+- [cs Delay] long transport and storage
+- [tr No tourniquet] for **lactate**, **ammonium**, **albumin**, **calcium**
+- [fc Effect] falsely high !!K⁺!! and **intracellular enzymes** (LDH, AST, ALT)
+- [fc Cost] resampling and delay · extra tests · a slower lab
+box clin CLINIC · a result that does not fit:
+  > K⁺ 6.7 mmol/L in a patient on a thiazide (which lowers K⁺), tube left overnight → suspect the **sample** first (delay, haemolysis): call the doctor and resample {bs BEYOND THE SLIDES}.
+@sec Internal quality control (objective only)
+key: IQC checks the analyser itself, in the analytical phase, before results go out.
+cue: What is IQC? | Chart? | Reject rules?
+tags: []
+- [fc IQC] control samples of **known value** run with the patients' samples, to check the analyser before any result is released {bs BEYOND THE SLIDES}
+- [fc Chart] **Levey–Jennings**: mean ± 1, 2, 3 SD · Westgard: 1-2s = warning · 1-3s, 2-2s = reject the run {bs BEYOND THE SLIDES}
+fig: X1.1
+box cwp CHECK WITH PROF:
+  > IQC is named in the objectives (and asked in MT-K Q2) but has no slide. This section comes from general lab practice ⚠.
+@memo
+- Pre-analytical = all steps before the assay · complex · 68 % of errors · ✗NOT "no risk for the patient".
+- GBEA = a law, mandatory · non-conformity management = GBEA + ISO 15189 · ✗NOT optional.
+- 15 min rest · 12 h no sport (CK ×4) · fast 8 h (glucose) or 12 h (TG) · 7–9 am.
+- Equipment: CE, single-use, standard 14820 · ✗NOT multi-use.
+- Tourniquet 7–10 cm, off within 1 min · ✗NOT close to the site.
+- Dry tube first, thrombin last · citrate 1 : 4 · never transfer between tubes.
+- Transport: upright, ≤ 2 h, 4–8 °C, dark · ✗NOT lying · ✗NOT 24 h · ✗NOT daylight.
+- Haemolysis → K⁺ and intracellular enzymes ↑ · ✗NOT sodium, glucose · vacuum system prevents it.
+@trap
+- {tp TRAP} The vacuum system **prevents** haemolysis; the syringe causes it.
+- {tp TRAP} After a long wait glucose goes **down** while K⁺ and transaminases go **up**.
+- {tp TRAP} Low proteins in a pregnant woman = haemodilution, not true hypoproteinaemia.
+- {tp TRAP} Exercise raises creatine **kinase** (CK), not creatinine.
+- {cl CLINIC} Opalescent serum: ask "was the patient fasting?" before calling it pathological.
+- {mn MNEMONIC} Transport = **U-2-D**: Upright, 2 hours, Dark (+ cold).
+- {bs BEYOND THE SLIDES} Additives: citrate and EDTA bind calcium, heparin activates antithrombin, fluoride blocks glycolysis.
+@in3 Most lab errors (**68 %**) happen **before** the analyser, in a complex phase with 5 stakeholders. Write the clinical context on the prescription, prepare the patient (15 min rest, 12 h no sport, 8–12 h fast, 7–9 am), sample with CE-marked single-use devices, a short tourniquet and the right order of draw, label at once, and send the tube **upright, within 2 h, cool and dark**. Haemolysis gives falsely high K⁺ and enzymes; a non-conforming tube is rejected.
+@cards
+# Phases
+- The pre-analytical phase causes {{68}} % of result errors.
+- The pre-analytical phase has {{5}} stakeholders.
+- The analytical phase is ruled by the {{GBEA}}, which is a law.
+- IQC checks the analyser in the {{analytical}} phase.
+# Prescription and patient
+- Cortisol varies with the {{time}} of day.
+- ALP is normally high in {{children}}.
+- In pregnancy, proteins fall because of {{haemodilution}}.
+- A patient on a drip is sampled from the {{opposite}} arm.
+- With no other arm, stop the drip {{2}} min and take a pilot tube.
+- Before sampling, the patient rests {{15}} min in the same position.
+- After exercise, wait {{12}} h before sampling.
+- Exercise multiplies creatine kinase by {{4}}.
+- Fast {{8}} h for glucose and 12 h for triglycerides.
+- Stress raises {{prolactin}}, adrenaline and cortisol.
+# Sampling
+- Sampling equipment must carry the {{CE}} marking.
+- Standard 14820 is for {{single-use}} equipment.
+- The tourniquet goes {{7–10}} cm above the site.
+- The tourniquet comes off within {{1}} min.
+- The first tube in the order of draw is the {{dry}} tube.
+- The antiglycolytic tube contains {{fluoride}}.
+- The citrate tube: 1 volume citrate to {{4}} volumes blood.
+- Plasma = serum + {{fibrin(ogen)}}.
+# Labelling and transport
+- Label the tube {{immediately after}} sampling.
+- Non-conformity management is required by ISO {{15189}}.
+- Non-conformities cost {{25}} % of the sampling budget.
+- Tubes travel in an {{upright}} position.
+- Analyse within {{2}} h of sampling.
+- A delayed tube is kept at {{4–8}} °C.
+- Bilirubin must be protected from {{light}}.
+# Haemolysis
+- To avoid haemolysis, use a {{vacuum}} system, not a syringe.
+- Haemolysis gives a falsely high {{potassium}}.
+- No tourniquet for lactate, ammonium, albumin and {{calcium}}.
