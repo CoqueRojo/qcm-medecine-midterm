@@ -10,6 +10,14 @@ const EFM2 = (() => {
   ];
   const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'Written from the slides' };
   const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Practice question · answer from the slides'] };
+  // a midterm on part of a module: its own launch page (#/mt/<id>), shown on the home page until the day after
+  const MIDTERMS = [
+    { id: 'sem1-mt-dec14', mod: 'sem1', title: 'Midterm · Monday 14 December', short: 'Midterm Mon 14 Dec', end: '2026-12-15T00:00:00+01:00',
+      what: 'Respiratory, the 3 lectures of Pr Zaghba · Cardiovascular C1 to C3 of Pr Dinh-Xuan',
+      chs: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'RX', 'C1', 'C2', 'C3'], def: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'C1', 'C2', 'C3'] },
+  ];
+  const midterm = id => MIDTERMS.find(x => x.id === id);
+  const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
   const KEY = 'efm2-v1', SKEY = 'efm2-sess';
@@ -121,6 +129,11 @@ const EFM2 = (() => {
     // shared question sets came later (Dec 2026): switch them on once for people who already had settings
     if (!S.pref[mid].set1) { if (!S.pref[mid].cats.includes('set')) S.pref[mid].cats.push('set'); S.pref[mid].set1 = 1; }
     return S.pref[mid];
+  }
+  function mtprefs(mt) {
+    const d = { sub: 'all', cats: ['exam', 'class', 'bank', 'set', 'other'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: mt.def.slice(), n: 40, min: 60, hint: true };
+    S.pref[mt.id] = Object.assign(d, S.pref[mt.id] || {});
+    return S.pref[mt.id];
   }
   function gprefs(mid) {
     const k = mid + ':gen', d = { sub: 'all', cats: ['gen'], ks: ['gen'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
@@ -259,6 +272,7 @@ const EFM2 = (() => {
     if (SESS && !SESS.done && DATA[SESS.mod]) {
       h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
     }
+    for (const mt of liveMidterms()) h += mtBanner(mt);
     // a small reading of the vitals, which opens the Progress page
     const v = vit(Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')));
     if (v.ans) {
@@ -322,11 +336,17 @@ const EFM2 = (() => {
     $('#app').innerHTML = h + '</ol>';
   }
 
+  function mtBanner(mt) {
+    const qs = DATA[mt.mod].q.filter(q => mt.def.includes(q.ch)), st = qStats(qs);
+    return `<a class="resume mtb" href="#/mt/${mt.id}"><span><b>${esc(mt.title)}</b><span>${esc(mt.what)}. ${qs.length} prof questions${st.ans ? `, ${st.ans} done` : ''}.</span></span><span class="go">Train</span></a>`;
+  }
   function modHub(mid) {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     if (m.subs.length === 1) { location.replace(subLink(mid, m.subs[0].id)); return; }
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
-    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header><div class="subs">`;
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
+    for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
+    h += `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
@@ -601,14 +621,15 @@ const EFM2 = (() => {
       <h2 class="sec">What will be here</h2><ul class="chl">${chs.map(c => `<li style="--cc:${tc(s.color)}"><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">soon</span></li>`).join('')}</ul>`;
   }
 
-  function modView(mid, fixedSub, onlyCh, prac) {
+  function modView(mid, fixedSub, onlyCh, prac, mt) {
     if (!DATA[mid]) return home();
     // practice mode: the same screen over the questions written from the slides
     const m = prac ? Object.assign({}, DATA[mid], { q: DATA[mid].gq }) : DATA[mid];
     setNav('home');
     const mm = MODS.find(x => x.id === mid) || {};
-    const p = prac ? gprefs(mid) : prefs(mid);
-    const again = () => modView(mid, fixedSub, null, prac);
+    const p = mt ? mtprefs(mt) : prac ? gprefs(mid) : prefs(mid);
+    const again = () => modView(mid, fixedSub, null, prac, mt);
+    const inMt = q => !mt || mt.chs.includes(q.ch);
     const fs = fixedSub && m.subs.find(x => x.id === fixedSub);
     if (fs && p.sub !== fs.id) { p.sub = fs.id; p.chs = null; }
     // a chapter without any question yet: show the whole sub-module instead of an empty list
@@ -618,28 +639,30 @@ const EFM2 = (() => {
       p.chs = [onlyCh];
       if (!m.q.some(q => q.ch === onlyCh && p.cats.includes(q.cat))) p.cats = [...new Set(p.cats.concat(m.q.filter(q => q.ch === onlyCh).map(q => q.cat)))];
       save(); history.replaceState(null, '', subLink(mid, p.sub) + (prac ? '/practice' : '/exam')); }
-    const back = fs ? subLink(mid, fs.id) + (prac ? '/practice' : '/exam') : '#/m/' + mid;
-    if (fs) crumbs((m.subs.length > 1 ? [C_S3, cMod(mm), [fs.title, subLink(mid, fs.id)]] : [C_S3, [fs.title, subLink(mid, fs.id)]]).concat([[prac ? 'Practice questions' : 'Exam questions', back]]));
+    const back = mt ? '#/mt/' + mt.id : fs ? subLink(mid, fs.id) + (prac ? '/practice' : '/exam') : '#/m/' + mid;
+    if (mt) crumbs([C_S3, cMod(mm), [mt.short, back]]);
+    else if (fs) crumbs((m.subs.length > 1 ? [C_S3, cMod(mm), [fs.title, subLink(mid, fs.id)]] : [C_S3, [fs.title, subLink(mid, fs.id)]]).concat([[prac ? 'Practice questions' : 'Exam questions', back]]));
     else crumbs([C_S3, cMod(mm), ['All questions', back]]);
     const all = m.q;
     const pool = filtered(m, p, true);
-    const chsAll = m.chapters.filter(c => p.sub === 'all' || c.sub === p.sub);
+    const chsAll = m.chapters.filter(c => (p.sub === 'all' || c.sub === p.sub) && (!mt || mt.chs.includes(c.id)));
     const sel = p.chs ? new Set(p.chs) : new Set(chsAll.map(c => c.id));
     const sel2 = pool.filter(q => sel.has(q.ch));
     const chip = (grp, val, label, on, n) => `<label class="chip ${on ? 'on' : ''}"><input type="checkbox" data-${grp}="${val}" ${on ? 'checked' : ''}>${label}${n != null ? ` <span class="small">${n}</span>` : ''}</label>`;
     const radio = (val, label) => `<label class="chip ${p.which === val ? 'on' : ''}"><input type="radio" name="which" data-which="${val}" ${p.which === val ? 'checked' : ''}>${label}</label>`;
-    const inSub = q => p.sub === 'all' || q.sub === p.sub;
-    const scope = (fs ? all.filter(q => q.sub === fs.id) : all).filter(q => p.cats.includes(q.cat) && p.ks.includes(q.ks));
+    const inSub = q => (p.sub === 'all' || q.sub === p.sub) && inMt(q);
+    const scope = (fs ? all.filter(q => q.sub === fs.id) : all).filter(q => (!mt || sel.has(q.ch)) && p.cats.includes(q.cat) && p.ks.includes(q.ks));
     const v = vit(scope), now = Date.now();
     const dueIds = scope.filter(q => isDue(S.q[q.id], now)).map(q => q.id);
     const cnt = (f) => all.filter(f).length;
-    let h = fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? 'Practice questions' : 'Prof exam questions'}</h1><p>${prac ? 'Written from the slides of ' + esc(fs.prof) + ', apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
+    let h = mt ? `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(m.title)} · ${esc(mt.short)}</p><h1>${esc(mt.title)}</h1><p>${esc(mt.what)}. Only the questions of these chapters.</p></header>`
+      : fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? 'Practice questions' : 'Prof exam questions'}</h1><p>${prac ? 'Written from the slides of ' + esc(fs.prof) + ', apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
       : `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
-    if (!fs) h += `<div class="tabs" role="tablist">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button role="tab" aria-selected="${p.sub === id}" class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
+    if (!fs && !mt) h += `<div class="tabs" role="tablist">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button role="tab" aria-selected="${p.sub === id}" class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
     // the launch panel: your vitals on these questions, one main button
     const which = { all: '', new: 'new only', bad: 'my mistakes', star: 'starred', due: 'to review' }[p.which];
     const fsum = [`${sel.size === chsAll.filter(c => all.some(q => q.ch === c.id)).length ? 'all chapters' : sel.size + ' chapter' + (sel.size > 1 ? 's' : '')}`, which, p.order === 'rand' ? 'shuffled' : ''].filter(Boolean).join(' · ');
-    const live = SESS && !SESS.done && SESS.mod === mid && (!fs || SESS.back === back);
+    const live = SESS && !SESS.done && SESS.mod === mid && (!(fs || mt) || SESS.back === back);
     h += `<section class="launch">
       <div class="lv"><div class="lv-big"><span class="lv-n${v.ans ? '' : ' dim'}">${v.mem}<small>%</small></span><span class="lv-l">in memory</span></div>
         <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Right</dt><dd>${v.ans ? pct(v.ok, v.ans) + '<small>%</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
@@ -694,7 +717,7 @@ const EFM2 = (() => {
     if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); again(); };
     const rs = app.querySelector('[data-reset]');
-    if (rs) rs.onclick = () => { const d = prac ? { cats: ['gen'], ks: ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: null, which: 'all' }); save(); again(); };
+    if (rs) rs.onclick = () => { const d = prac ? { cats: ['gen'], ks: ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'].concat(mt ? ['other'] : []), ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: mt ? mt.def.slice() : null, which: 'all' }); save(); again(); };
     app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); again(); };
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
       const exam = b.dataset.go === 'exam';
@@ -702,7 +725,7 @@ const EFM2 = (() => {
       let ids = sel2.map(q => q.id);
       if (exam) { ids = shuffle(ids); if (p.n) ids = ids.slice(0, p.n); }
       else if (p.order === 'rand') ids = shuffle(ids);
-      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? 'Practice · ' : '') + m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : ''), exam ? p.min : 0, back);
+      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? 'Practice · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? p.min : 0, back);
     });
   }
 
@@ -931,7 +954,7 @@ const EFM2 = (() => {
   }
   /* ---------- what the profs ask most: chapters ranked by questions in past papers and class tests ---------- */
   const paperOf = src => src.replace(/ · .*/, '');
-  const OTHER_PROF = { phy2: ['X0'], sem1: ['OLD'] };   // chapters that only hold papers of a former or other professor
+  const OTHER_PROF = { phy2: ['X0'], sem1: ['OLD', 'RX'] };   // chapters that only hold papers of a former or other professor
   function asked(mid) {
     const m = DATA[mid]; if (!m) return [];
     const skip = OTHER_PROF[mid] || [];
@@ -1191,6 +1214,7 @@ const EFM2 = (() => {
       else if (a === 's3' && b) modHub(b);
       else if (a === 's3') semView();
       else if (a === 'm') modView(b);
+      else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'sync') { crumbs([['Sync', '#/sync']]); syncView(); }

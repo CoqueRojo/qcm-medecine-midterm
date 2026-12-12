@@ -97,6 +97,9 @@ h2.sec{font-size:21px;margin:30px 0 12px}
 .resume>span:first-child{display:grid;flex:1}
 .resume>span:first-child>span{font-size:14px;color:var(--muted)}
 .resume .go{background:var(--ink);color:#fff;border-radius:4px;padding:9px 14px;font-weight:600;font-size:14px}
+.resume.mtb{border-left:5px solid #a3245c}
+.resume.mtb>span:first-child>b{color:#a3245c}
+[data-theme=dark] .resume.mtb>span:first-child>b{color:#e07aa5}
 
 /* semesters */
 .sems{display:grid;grid-template-columns:2fr 1fr;gap:14px}
