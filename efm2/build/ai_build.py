@@ -53,7 +53,8 @@ def parse(path, mod, sub, chapters, dk):
         n[q['ch']] = n.get(q['ch'], 0) + 1
         q['id'] = f"ai{mod}{q['ch']}-{n[q['ch']]:02d}"
         sl, deck = q.pop('_s', []), q.pop('_d', None)
-        d = deck or deck_of.get(f'{mod}-{sub}-{q["ch"]}')
+        key = f'{mod}-{sub}-{q["ch"]}'
+        d = deck or deck_of.get(key) or next((v for c, v in deck_of.items() if c.startswith(key) and c[len(key):].isdigit()), None)
         if sl and d:
             for x in sl:
                 assert 1 <= x <= d['n'], (path.name, q['q'], 'slide', x)
