@@ -1,0 +1,251 @@
+// Bioenergetics, Pr A.T. Dinh-Xuan. Same style as renal: "Indicate ...", "... are needed as:", from 1 to 4 right.
+STYLE Pr Dinh-Xuan
+
+# CH B1
+Q: Indicate the correct answer(s) regarding metabolism:
++ It is the sum of all chemical reactions of the body | Slide 3.
++ Catabolic reactions are exergonic and release heat | Slide 4.
+- Anabolic reactions produce more energy than they consume | They CONSUME more (endergonic).
+- Catabolism builds large molecules | It breaks them down.
+E: Bioenergetics 1, slides 3–4.
+S: 3, 4
+
+Q: Indicate the correct answer(s) regarding ATP:
++ It is the molecule most often used in energy exchanges in cells | Slide 8.
++ It couples catabolic reactions to anabolic reactions | Slides 8, 11.
+- It stores energy for weeks | It stores and transfers energy temporarily.
+- It is mainly a structural molecule | Energy carrier.
+E: Bioenergetics 1, slides 8–11.
+S: 8, 11
+
+Q: Indicate the macronutrient(s):
++ Water | Slide 14.
++ Carbohydrates and lipids | Slide 14.
++ Proteins | Slide 14.
+- Vitamins | Micronutrients.
+E: Bioenergetics 1, slide 14: micronutrients = vitamins and minerals.
+S: 14
+
+Q: Indicate the ONLY correct answer regarding calories:
+- One calorie raises 1 kg of water by 1 °C | 1 g.
++ 1 kilocalorie (kcal) = 1,000 calories = 1 dietary Calorie | Slide 18.
+- Sugar and alcohol give "full" calories rich in nutrients | "Empty" calories (slide 19).
+- Alcohol gives 4 kcal/g | 7 kcal/g.
+E: Bioenergetics 1, slides 18–19.
+S: 18, 19
+
+Q: Indicate the correct answer(s) regarding essential nutrients:
++ They cannot be synthesised by the body | Slide 15.
++ They include minerals, most vitamins and nine amino acids | Slide 15.
+- They vary from one person to another | Same for all; RDAs vary (slide 17).
+- RDAs define which nutrients are necessary | RDAs define how MUCH.
+E: Bioenergetics 1, slides 15–17.
+S: 15, 17
+
+# CH B2a
+Q: Carbohydrates are needed as:
++ A major source of energy | Slide 3.
++ The backbone of nucleic acids | Slide 3: ribose, deoxyribose.
++ Cellular structural components | Slide 3.
+- The main source of vitamin D | No.
+E: Regulation of energy metabolism, slide 3.
+S: 3
+
+Q: Indicate the correct answer(s) regarding carbohydrates:
++ Glucose, galactose and fructose are monosaccharides | Slide 6.
++ Normal blood glucose is 70–110 mg/dL | Slide 6.
+- Oligosaccharides have more than 10 monomers | 3 to 10; > 10 = polysaccharides.
+- Humans digest cellulose easily | No enzyme: non-digestible.
+E: Regulation of energy metabolism, slides 4–9.
+S: 6, 4, 9
+
+Q: Indicate the correct answer(s) regarding glycolysis:
++ Its net gain is 2 ATP per glucose | Slide 18.
++ Its end products are 2 pyruvic acid + 2 NADH + 2 ATP | Slide 18.
+- It takes place in the mitochondrial matrix | Cytoplasm (slide 35).
+- Most of glucose energy is in the ATP made | Most remains in pyruvate.
+E: Regulation of energy metabolism, slides 17–18 and 35.
+S: 18, 35
+
+Q: Indicate the ONLY correct answer regarding hexokinase:
+- It removes phosphate from glucose | It ADDS phosphate (from ATP).
++ It makes glucose 6-phosphate, keeping intracellular glucose low | Slide 32.
+- It is found only in the liver | All cells; glucose 6-phosphatase is in liver, kidney, intestine.
+- It lets glucose leave the cell | It traps glucose inside.
+E: Regulation of energy metabolism, slides 32 and 40.
+S: 32, 40
+
+Q: Indicate the correct answer(s) regarding glycogen:
++ It is the only stored form of carbohydrate in the body | Slide 36.
++ About 500 g is stored, 75% in skeletal muscle | Slide 36.
+- Glycogenesis breaks glycogen into glucose | That is glycogenolysis.
+- Most glycogen is in the liver | 25% only.
+E: Regulation of energy metabolism, slides 36–37.
+S: 36, 37
+
+Q: Indicate the substrate(s) used for gluconeogenesis:
++ Lactic acid | Slide 39.
++ Amino acids | Slide 39.
++ Glycerol of triglycerides | Slide 39.
+- Glycogen | Glycogenolysis, not gluconeogenesis.
+E: Regulation of energy metabolism, slide 39: large scale in fasting, starvation, low-carb diet.
+S: 39
+
+# CH B2b
+Q: Indicate the steps of cellular respiration:
++ Glycolysis | Slide 16.
++ Formation of acetyl-CoA and the Krebs cycle | Slide 16.
++ Electron transport chain | Slide 16.
+- Glycogenesis | Storage.
+E: Regulation of energy metabolism, slide 16.
+S: 16
+
+Q: During aerobic respiration:
++ Oxygen is the final electron acceptor | Slides 33–34.
++ Pyruvic acid enters the mitochondria and is oxidised | Slide 33.
+- Most ATP is generated in the cytoplasm | In the mitochondria.
+- Water is consumed at the end of the chain | Water is FORMED (metabolic water).
+E: Regulation of energy metabolism, slides 33–35.
+S: 33, 34
+
+Q: Indicate the correct answer(s) regarding coenzymes:
++ NAD⁺ comes from niacin | Slide 23.
++ FAD comes from riboflavin | Slide 23.
+- NAD⁺ binds two protons and two electrons | Two electrons, ONE proton (NADH + H⁺).
+- Reduced coenzymes have less free energy | MORE.
+E: Regulation of energy metabolism, slides 22–23.
+S: 23
+
+Q: Indicate the location(s) of cellular respiration steps:
++ Glycolysis: cytoplasm | Slide 35.
++ Krebs cycle: mitochondrial matrix | Slide 35.
++ Cytochromes of the electron transport chain: inner mitochondrial membrane | Slide 35.
+- Krebs cycle: outer mitochondrial membrane | Matrix.
+E: Regulation of energy metabolism, slide 35.
+S: 35
+
+# CH B3
+Q: Indicate the correct answer(s) regarding fat as an energy store:
++ A well-nourished adult meets 80–90% of resting energy needs from fat | Slide 2.
++ Fat is hydrophobic and a more compact store than carbohydrate | Slide 2.
+- Average body fat is 25% in men and 15% in women | 15% men, 25% women.
+- Fat has no protein-sparing effect | It spares glucose and protein (slide 3).
+E: Lipids metabolism, slides 2–3.
+S: 2, 3
+
+Q: Indicate the correct answer(s) regarding lipids:
++ Triglycerides are a glycerol backbone with 3 fatty acids | Slide 5.
++ Fat-soluble vitamins (A, D, E, K) are absorbed with dietary fat | Slide 3.
+- Saturated fatty acids contain double bonds | Only single bonds.
+- Less than 20 g of fat per day is ideal | Risk of vitamin deficiency.
+E: Lipids metabolism, slides 3–6.
+S: 3, 5, 6
+
+Q: Indicate the correct answer(s) regarding lipoproteins:
++ They make triglycerides transportable in blood | Slide 7.
++ They are produced in the liver | Slide 7.
++ HDL are the smallest (5–12 nm) | Slide 9.
+- Chylomicrons are the smallest | The largest (75–1,200 nm).
+E: Lipids metabolism, slides 7–10.
+S: 7, 9
+
+Q: Indicate the correct answer(s) regarding LDL and HDL:
++ High LDL correlates with cholesterol deposition in arteries | Slide 12.
++ High HDL is beneficial: cholesterol goes to the liver | Slide 12.
+- Smoking lowers LDL | It raises it.
+- Cholesterol is a major fuel at 9 kcal/g | Fatty acids are; cholesterol is not used for energy (slide 13).
+E: Lipids metabolism, slides 12–13.
+S: 12, 13
+
+# CH B4
+Q: Indicate the correct answer(s) regarding ATP and muscle:
++ ATP is needed for the cross-bridge cycle | Slide 21.
++ Lack of ATP leads to rigor mortis | Slide 22.
+- ATP is needed only for contraction, not for detachment | Detachment needs ATP; without it the bridges stay locked.
+- Rigor mortis is due to too much ATP | Lack of ATP.
+E: ATP as energy source, slides 21–23.
+S: 21, 22
+
+Q: Indicate the Nobel Prize(s) linked to ATP:
++ Paul Boyer and John Walker: mechanism of ATP synthesis (1997) | Slide 25.
++ Jens Skou: discovery of Na⁺,K⁺-ATPase (1997) | Slide 25.
++ Krebs and Lipmann: citric acid cycle and coenzyme A (1953) | Slide 4.
+- Alan Hodgkin: discovery of ATP | Nerve transmission (1963); ATP discovered by Lohmann (1929).
+E: ATP as energy source, slides 2, 4, 12, 25.
+S: 25, 4
+
+Q: Indicate the correct answer(s) regarding photosynthesis and respiration:
++ Both rely on electron transport, a proton gradient and ATP synthase | Slide 9.
++ In respiration, O₂ receives electrons and water is produced | Slide 9.
+- In photosynthesis, O₂ is consumed | Water is oxidised → O₂ is produced.
+- Respiration converts light into chemical energy | Photosynthesis does.
+E: ATP as energy source, slide 9.
+S: 9
+
+# CH B5a
+Q: Indicate the correct answer(s) regarding DNP (dinitrophenol):
++ It is a protonophore that lets H⁺ return to the matrix without ATP synthase | Slide 3.
++ It increases O₂ consumption and heat production | Slide 5.
+- It inhibits complex IV | That is cyanide.
+- It increases ATP synthesis | ATP synthesis falls.
+E: Energy balance, slides 3–5.
+S: 3, 5
+
+Q: Indicate the ONLY correct answer regarding cyanide:
+- It is an uncoupler | ETC inhibitor.
++ It inhibits complex IV (cytochrome c oxidase) and stops electron transport | Slides 4–5.
+- It increases O₂ consumption | ↓↓.
+- It increases fuel oxidation | ↓.
+E: Energy balance, slides 4–5.
+S: 4, 5
+
+Q: Indicate the correct answer(s) regarding body weight:
++ Weight is stable if energy intake equals output | Slide 7.
++ 30% to 50% of the variation in human weight is hereditary | Slide 8.
+- Weight has no set point | It has a homeostatic set point.
+- Environment explains less than 10% of the variation | 50% to 70%.
+E: Energy balance, slides 7–8.
+S: 7, 8
+
+CASE: A 24-year-old man takes "fat-burning" pills bought online that contain DNP. He arrives with a temperature of 41 °C, sweating and breathing fast.
+Q: Indicate the correct answer(s):
++ DNP lets protons leak back into the matrix without making ATP | Slide 3.
++ Fuel oxidation and O₂ consumption rise, and energy is lost as heat | Slide 5.
+- His ATP synthesis rises | It falls.
+- DNP blocks complex IV like cyanide | Different mechanism.
+E: Energy balance, slides 3–5.
+S: 3, 5
+ENDCASE
+
+# CH B5b
+Q: Indicate the correct answer(s) regarding leptin:
++ It is secreted by adipocytes | Slide 14.
++ Its level is proportional to fat stores | Slide 14.
+- It is a hunger hormone | Satiety hormone.
+- ob/ob mice are obese because they have too much leptin | They LACK leptin.
+E: Energy balance, slides 12–15.
+S: 14, 15
+
+Q: Indicate the correct answer(s) regarding ghrelin:
++ It is secreted by the empty stomach (fundus) | Slide 18.
++ It produces hunger and stimulates GH-RH | Slide 18.
+- Its secretion lasts for hours after a meal | It stops within an hour of eating.
+- It inhibits NPY and AgRP | It STIMULATES them (slide 32).
+E: Energy balance, slides 18–21 and 32.
+S: 18, 32
+
+Q: Indicate the satiety (anorexigenic) hormone(s):
++ Peptide YY | Slides 27–28.
++ Cholecystokinin (CCK) | Slides 27, 29.
++ Insulin | Slide 16.
+- Ghrelin | Hunger.
+E: Energy balance, slides 16, 27–30: also leptin and GLP-1.
+S: 27, 28, 29
+
+Q: Indicate the correct answer(s) regarding the arcuate nucleus:
++ It has receptors for ghrelin, insulin, PYY, CCK and leptin | Slide 32.
++ One network secretes NPY and AgRP, potent appetite stimulants | Slide 32.
+- Leptin stimulates NPY secretion | It inhibits it.
+- α-MSH is a hunger signal | Satiety signal (POMC).
+E: Energy balance, slides 25–32.
+S: 32, 31
