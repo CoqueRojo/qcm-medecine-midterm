@@ -35,13 +35,25 @@ const EFM2 = (() => {
     if (SESS) { SESS.perm = SESS.perm || {}; SESS.sel = SESS.sel || {}; SESS.chk = SESS.chk || {}; SESS.i = Math.min(Math.max(0, +SESS.i || 0), Math.max(0, SESS.ids.length - 1)); }
     if (!S.q || typeof S.q !== 'object') S.q = {}; if (!Array.isArray(S.ex)) S.ex = []; if (!S.pref || typeof S.pref !== 'object') S.pref = {};
   }
-  let _st, _ac;
+  let _st, _ac = null, _acAt = 0;
+  // one account save soon: an earlier one already planned is kept, a later one is brought forward
+  function pushSoon(ms) {
+    if (!USER || !USER.uid) return;
+    const at = Date.now() + ms;
+    if (_ac && _acAt <= at) return;
+    clearTimeout(_ac); _acAt = at; _ac = setTimeout(pushAccount, ms);
+  }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
     if (syncId()) { clearTimeout(_st); _st = setTimeout(() => pushCloud(true), 1500); }
-    if (USER && USER.uid) { clearTimeout(_ac); _ac = setTimeout(pushAccount, 1200); }
+    pushSoon(1200);
   }
-  function saveSess() { try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { } }
+  // the session (the QCM in progress or the last one done) goes with the account too: another device opens it where it stopped
+  function saveSess(now) {
+    if (SESS) SESS.t = Date.now();
+    try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { }
+    pushSoon(now ? 0 : 2500);
+  }
 
   /* ---------- helpers ---------- */
   const $ = s => document.querySelector(s);
@@ -162,6 +174,7 @@ const EFM2 = (() => {
     exam: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 29h14M18 36h8"/></svg>',
     spark: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v8M24 34v8M6 24h8M34 24h8M11 11l6 6M31 31l6 6M37 11l-6 6M17 31l-6 6"/><circle cx="24" cy="24" r="5"/></svg>',
     out: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>',
+    cloud: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10.5a4 4 0 0 0 .4-8A6 6 0 0 0 6.3 9.6 4.2 4.2 0 0 0 7 18z"/><path d="M9.5 13.5l2 2 3.5-3.8"/></svg>',
   };
   const fmtDay = d => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Africa/Casablanca' });
   const fmtDM = d => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Africa/Casablanca' });
@@ -270,7 +283,11 @@ const EFM2 = (() => {
     h += monitor(!SEEN, USER);
     SEEN = true;
     if (SESS && !SESS.done && DATA[SESS.mod]) {
-      h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
+      h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}${lastWhen()}</span></span><span class="go">Continue</span></a>`;
+    } else if (SESS && SESS.done && DATA[SESS.mod]) {
+      const n = SESS.mode === 'exam' ? SESS.ids.length : SESS.ids.filter(x => SESS.chk[x]).length;
+      const ok = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && isRight(QBY[x] || { a: [] }, SESS.perm[x] || [], SESS.sel[x] || [])).length;
+      h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ok} of ${n} right${lastWhen()}</span></span><span class="go">See it</span></a>`;
     }
     for (const mt of liveMidterms()) h += mtBanner(mt);
     // a small reading of the vitals, which opens the Progress page
@@ -286,6 +303,11 @@ const EFM2 = (() => {
     $('#app').innerHTML = h;
   }
 
+  function lastWhen() {
+    if (!SESS || !SESS.t) return '';
+    const d = Date.now() - SESS.t;
+    return d < 6e4 ? ' · just now' : d < 36e5 ? ` · ${Math.round(d / 6e4)} min ago` : d < 864e5 ? ` · ${Math.round(d / 36e5)} h ago` : ' · ' + fmtDM(SESS.t);
+  }
   // every chapter of every module as a square: filled by the share of its prof questions done, ticked when its summary is read
   function chState(mid, sid, cid) {
     const m = DATA[mid], qs = m.q.filter(q => q.ch === cid && q.cat !== 'other'), st = qStats(qs);
@@ -399,51 +421,116 @@ const EFM2 = (() => {
   }
   const driveView = id => 'https://drive.google.com/file/d/' + id + '/view';
   const driveGet = id => 'https://drive.google.com/uc?export=download&id=' + id;
-  // a slide-by-slide viewer: el gets the viewer; st = {k: deck index, i: slide} is kept by the caller
+  // a slide-by-slide viewer: el gets the viewer; st = {k: deck index, i: slide} is kept by the caller.
+  // Built once per deck; moving only swaps the picture when the next one is loaded (no blank frame, no jump),
+  // and the buttons sit under the slide so they never hide its text. Tap the slide: full screen.
   function slideViewer(el, decks, st, onMove) {
-    if (!decks.length) { el.innerHTML = '<p class="small">No slides for this chapter yet.</p>'; return; }
+    if (!decks.length) { el.innerHTML = '<p class="small">No slides for this chapter yet.</p>'; el.svGo = null; return; }
     st.k = Math.min(st.k || 0, decks.length - 1);
-    const draw = () => {
-      const d = decks[st.k]; st.i = Math.max(1, Math.min(d.n, st.i || 1));
+    const nm = x => x.f.replace(/\.(pdf|pptx)$/i, '');
+    const url = (d, i) => `slides/${d.d}/${i}.webp`;
+    let img, stage, range, num, prevB, nextB, tok = 0, slow;
+    const build = () => {
+      const d = decks[st.k]; st.i = Math.max(1, Math.min(d.n, +st.i || 1));
       el.innerHTML = `<div class="sv">
-        <div class="sv-top">${decks.length > 1 ? `<select class="sv-pick" aria-label="Lecture">${decks.map((x, k) => `<option value="${k}" ${k === st.k ? 'selected' : ''}>${esc(x.f.replace(/\.(pdf|pptx)$/i, ''))}</option>`).join('')}</select>` : `<b class="sv-f">${esc(d.f.replace(/\.(pdf|pptx)$/i, ''))}</b>`}
+        <div class="sv-top">${decks.length > 1 ? `<select class="sv-pick" aria-label="Lecture">${decks.map((x, k) => `<option value="${k}" ${k === st.k ? 'selected' : ''}>${esc(nm(x))}</option>`).join('')}</select>` : `<b class="sv-f" title="${esc(nm(d))}">${esc(nm(d))}</b>`}
           <span class="sp"></span><a class="sv-l" href="${driveView(d.id)}" target="_blank" rel="noopener">Open on Drive</a><a class="sv-l" href="${driveGet(d.id)}" target="_blank" rel="noopener">Download</a></div>
-        <div class="sv-stage"><button class="sv-b" data-sv="-1" aria-label="Previous slide" ${st.i > 1 ? '' : 'disabled'}>‹</button>
-          <img src="slides/${d.d}/${st.i}.webp" alt="Slide ${st.i} of ${esc(d.f)}"><button class="sv-b" data-sv="1" aria-label="Next slide" ${st.i < d.n ? '' : 'disabled'}>›</button></div>
-        <div class="sv-bar"><input type="range" min="1" max="${d.n}" value="${st.i}" aria-label="Go to slide"><span class="sv-n">Slide <b>${st.i}</b> / ${d.n}</span></div></div>`;
-      if (st.i < d.n) { const im = new Image(); im.src = `slides/${d.d}/${st.i + 1}.webp`; }
-      el.querySelectorAll('[data-sv]').forEach(b => b.onclick = () => go(st.i + +b.dataset.sv));
-      const r = el.querySelector('input[type=range]');
-      r.oninput = () => { el.querySelector('.sv-n b').textContent = r.value; };
-      r.onchange = () => go(+r.value);
-      const pk = el.querySelector('.sv-pick'); if (pk) pk.onchange = () => { st.k = +pk.value; st.i = 1; draw(); onMove && onMove(); };
-      const stage = el.querySelector('.sv-stage'); let x0 = null;
-      stage.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
-      stage.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(st.i + (dx < 0 ? 1 : -1)); x0 = null; });
+        <div class="sv-stage" title="Tap to see the slide full screen"><img alt="" draggable="false"><span class="sv-msg" hidden></span></div>
+        <div class="sv-bar"><button class="sv-b" type="button" data-sv="-1" aria-label="Previous slide">‹</button>
+          <input type="range" min="1" max="${d.n}" value="${st.i}" aria-label="Go to slide"><span class="sv-n">Slide <b>${st.i}</b> / ${d.n}</span>
+          <button class="sv-b" type="button" data-sv="1" aria-label="Next slide">›</button><button class="sv-b sv-fs" type="button" aria-label="Full screen">⤢</button></div></div>`;
+      img = el.querySelector('.sv-stage img'); stage = el.querySelector('.sv-stage'); range = el.querySelector('input[type=range]');
+      num = el.querySelector('.sv-n b'); prevB = el.querySelector('[data-sv="-1"]'); nextB = el.querySelector('[data-sv="1"]');
+      prevB.onclick = () => go(st.i - 1); nextB.onclick = () => go(st.i + 1);
+      el.querySelector('.sv-fs').onclick = () => full();
+      range.oninput = () => { num.textContent = range.value; };
+      range.onchange = () => go(+range.value);
+      const pk = el.querySelector('.sv-pick'); if (pk) pk.onchange = () => { st.k = +pk.value; st.i = 1; build(); onMove && onMove(); };
+      swipe(stage, dx => go(st.i + (dx < 0 ? 1 : -1)), () => full());
+      show();
     };
-    const go = i => { st.i = i; draw(); onMove && onMove(); };
+    const show = () => {
+      const d = decks[st.k], my = ++tok, src = url(d, st.i);
+      range.value = st.i; num.textContent = st.i; prevB.disabled = st.i <= 1; nextB.disabled = st.i >= d.n;
+      const msg = stage.querySelector('.sv-msg');
+      clearTimeout(slow); slow = setTimeout(() => { if (my === tok) stage.classList.add('busy'); }, 180);
+      const im = new Image();
+      im.onload = () => { if (my !== tok) return; clearTimeout(slow); img.src = src; img.alt = `Slide ${st.i} of ${nm(d)}`; stage.classList.remove('busy'); msg.hidden = true; };
+      im.onerror = () => { if (my !== tok) return; clearTimeout(slow); stage.classList.remove('busy'); msg.hidden = false; msg.textContent = 'This slide did not load. Check the connection, or open the lecture on Drive.'; };
+      im.src = src;
+      for (const j of [st.i + 1, st.i - 1]) if (j >= 1 && j <= d.n) { const x = new Image(); x.src = url(d, j); }   // the next and the previous are ready before the tap
+      if (FS && FS.owner === el) FS.draw();
+    };
+    const go = i => { const d = decks[st.k]; i = Math.max(1, Math.min(d.n, i)); if (i === st.i) return; st.i = i; show(); onMove && onMove(); };
+    // full screen: the slide as big as the screen, pinch to zoom on phones
+    const full = () => {
+      closeFull();
+      const o = document.createElement('div'); o.className = 'svfs'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Slide full screen');
+      o.innerHTML = `<div class="svfs-top"><span class="svfs-n"></span><span class="sp"></span><button class="svfs-x" type="button" aria-label="Close">✕</button></div>
+        <div class="svfs-img"><img alt="" draggable="false"></div>
+        <div class="svfs-bar"><button class="sv-b" type="button" data-f="-1" aria-label="Previous slide">‹</button><button class="sv-b" type="button" data-f="1" aria-label="Next slide">›</button></div>`;
+      document.body.appendChild(o); document.body.classList.add('fs-open');
+      FS = { owner: el, o, draw: () => { const d = decks[st.k]; o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = `Slide ${st.i} / ${d.n}`;
+        o.querySelector('[data-f="-1"]').disabled = st.i <= 1; o.querySelector('[data-f="1"]').disabled = st.i >= d.n; } };
+      o.querySelector('.svfs-x').onclick = closeFull;
+      o.querySelector('[data-f="-1"]').onclick = () => go(st.i - 1); o.querySelector('[data-f="1"]').onclick = () => go(st.i + 1);
+      swipe(o.querySelector('.svfs-img'), dx => go(st.i + (dx < 0 ? 1 : -1)));
+      FS.draw(); o.querySelector('.svfs-x').focus();
+    };
     el.tabIndex = 0;
-    el.onkeydown = e => { if (e.key === 'ArrowRight') { go(st.i + 1); e.preventDefault(); } else if (e.key === 'ArrowLeft') { go(st.i - 1); e.preventDefault(); } };
-    draw();
+    el.onkeydown = e => { if (e.target.tagName === 'SELECT') return; if (e.key === 'ArrowRight') { go(st.i + 1); e.preventDefault(); e.stopPropagation(); } else if (e.key === 'ArrowLeft') { go(st.i - 1); e.preventDefault(); e.stopPropagation(); } };
+    el.svGo = i => { const d = decks[st.k]; i = Math.max(1, Math.min(d.n, i)); if (i !== st.i) { st.i = i; show(); } };
+    build();
   }
+  // a horizontal swipe turns the slide; a tap without moving calls onTap (one finger only: two fingers = zoom)
+  function swipe(node, onSwipe, onTap) {
+    let x0 = null, y0 = 0, multi = false;
+    node.addEventListener('touchstart', e => { multi = e.touches.length > 1; if (multi) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    node.addEventListener('touchend', e => {
+      if (x0 == null || multi) { x0 = null; return; }
+      const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > 1.5 * Math.abs(dy)) { onSwipe(dx); e.preventDefault(); }
+    });
+    if (onTap) node.addEventListener('click', () => onTap());
+  }
+  let FS = null;
+  function closeFull() { if (FS) { FS.o.remove(); FS = null; } document.body.classList.remove('fs-open'); }
+  document.addEventListener('keydown', e => {
+    if (!FS) return;
+    if (e.key === 'Escape') { closeFull(); e.preventDefault(); e.stopPropagation(); }
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const b = FS.o.querySelector(`[data-f="${e.key === 'ArrowRight' ? 1 : -1}"]`); if (b && !b.disabled) b.click(); e.preventDefault(); e.stopPropagation(); }
+  }, true);
   // the course next to the questions: a panel that stays open from one question to the next
   let PANEL = null;
   function coursePanel(q, open) {
     const m = DATA[q.mod], decks = chDecks(q.mod, q.sub, q.ch);
     let a = document.getElementById('course');
-    if (!open || !decks.length) { if (a) a.remove(); document.body.classList.remove('with-course'); return; }
+    if (!open || !decks.length) { if (a) a.remove(); document.body.classList.remove('with-course'); closeFull(); return; }
     if (!a) { a = document.createElement('aside'); a.id = 'course'; a.className = 'course'; document.body.appendChild(a); }
     document.body.classList.add('with-course');
     const key = q.mod + '-' + q.sub + '-' + q.ch;
-    if (!PANEL || PANEL.key !== key) {
+    if (!PANEL || PANEL.key !== key || !a.querySelector('.course-b')) {
       const ref = slideRef(q);
-      PANEL = { key, st: { k: 0, i: ref || 1 } };
+      PANEL = { key, qid: q.id, st: { k: 0, i: ref || 1 } };
       a.innerHTML = `<div class="course-h"><b>Course · ${esc(chapter(m, q.ch).id)} ${esc(chapter(m, q.ch).t)}</b><span class="sp"></span><button class="btn ghost" data-close="1" aria-label="Close the course">✕</button></div><div class="course-b"></div>`;
       a.querySelector('[data-close]').onclick = () => { SESS.course = false; saveSess(); coursePanel(q, false); const b = $('[data-course]'); if (b) b.classList.remove('on'); };
       slideViewer(a.querySelector('.course-b'), decks, PANEL.st);
+    } else if (PANEL.qid !== q.id) {
+      // a new question of the same chapter: go to its slide when the answer names one
+      PANEL.qid = q.id; const ref = slideRef(q), b = a.querySelector('.course-b');
+      if (ref && b && b.svGo) b.svGo(ref);
     }
+    panelSize();
   }
-  function gotoSlide(n) { if (!PANEL) return; PANEL.st.i = n; const b = document.querySelector('#course .course-b'); if (b) { const q = QBY[SESS.ids[SESS.i]]; slideViewer(b, chDecks(q.mod, q.sub, q.ch), PANEL.st); } }
+  // the page keeps room under the questions for the panel at the bottom of phones and tablets
+  function panelSize() {
+    const a = document.getElementById('course');
+    const nav = document.querySelector('.nav');   // taller on iPhones with a home bar: the sheet sits right above it
+    if (nav) document.body.style.setProperty('--navh', nav.offsetHeight + 'px');
+    requestAnimationFrame(() => document.body.style.setProperty('--cph', (a ? a.offsetHeight : 0) + 'px'));
+  }
+  window.addEventListener('resize', panelSize);
+  function gotoSlide(n) { const b = document.querySelector('#course .course-b'); if (b && b.svGo) b.svGo(n); }
 
   /* ---------- course summaries ---------- */
   const SUMS = window.EFM2_SUMS || {};             // chapters that have an interactive summary (sum/ready.js)
@@ -744,12 +831,13 @@ const EFM2 = (() => {
     if (location.hash === '#/q') route(); else location.hash = '#/q';
   }
 
-  let _tick;
+  let _tick, _qShown = null;
   function qView() {
     clearInterval(_tick);
     if (!SESS || !SESS.ids.length) { location.hash = '#/'; return; }
     setNav('home');
     if (SESS.mode === 'exam' && SESS.done) return examResult();
+    if (SESS.mode === 'practice' && SESS.done) { crumbs([C_S3, [SESS.title.replace(/^(Review|Mistakes|Practice) · /, ''), SESS.back || '#/m/' + SESS.mod]]); return summary(); }
     const id = SESS.ids[SESS.i], q = QBY[id];
     if (!q) { SESS.ids = SESS.ids.filter(x => QBY[x]); SESS.i = 0; saveSess(); return qView(); }
     if (!Array.isArray(SESS.perm[id]) || SESS.perm[id].length !== q.o.length) { SESS.perm[id] = q.o.map((_, k) => k); SESS.sel[id] = []; saveSess(); }
@@ -823,7 +911,9 @@ const EFM2 = (() => {
     h += `<div class="nav"><div class="in"><button class="btn big" data-prev="1" ${SESS.i ? '' : 'disabled'}>←</button><span class="sp"></span>
       ${SESS.mode === 'exam' && !last ? `<button class="btn" data-submit="1">Submit</button>` : ''}${main}</div></div>`;
     $('#app').innerHTML = h;
-    window.scrollTo(0, 0);
+    // a new question starts at the top; ticking an option or checking keeps the page where it is (phones jumped to the top at each tap)
+    if (_qShown !== id) window.scrollTo(0, 0);
+    _qShown = id;
     const app = $('#app');
     const on = (sel, f) => app.querySelectorAll(sel).forEach(b => b.onclick = f), on0 = on;
     if (!checked) app.querySelectorAll('.opt').forEach(li => { li.onclick = () => toggle(+li.dataset.o); li.onkeydown = e => { if (e.key === ' ') { e.preventDefault(); toggle(+li.dataset.o); } }; });
@@ -864,17 +954,24 @@ const EFM2 = (() => {
     SESS.chk[id] = true; SESS.fresh = id;
     record(id, isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []));
     save(); saveSess(); qView();
+    const v = document.querySelector('.verdict');
+    if (v) {
+      const nav = document.querySelector('.nav'), cp = document.getElementById('course');
+      const low = innerHeight - (nav ? nav.offsetHeight : 0) - (cp && cp.getBoundingClientRect().width > innerWidth * 0.9 ? cp.offsetHeight : 0);
+      const r = v.getBoundingClientRect();
+      if (r.bottom > low - 40) window.scrollBy({ top: Math.min(r.top - 90, r.bottom - low + 160), behavior: 'smooth' });
+    }
   }
   function next() { if (SESS.i < SESS.ids.length - 1) { SESS.i++; saveSess(); qView(); } }
   function prev() { if (SESS.i > 0) { SESS.i--; saveSess(); qView(); } }
-  function finish() { SESS.done = true; saveSess(); summary(); }
+  function finish() { SESS.done = true; saveSess(true); summary(); }
   function submitExam(auto) {
     if (!auto && !confirmTwice()) return;
     let ok = 0;
     for (const id of SESS.ids) { const sl = SESS.sel[id] || [], good = isRight(QBY[id], SESS.perm[id], sl); if (good) ok++; if (sl.length) record(id, good); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.i = 0;
     S.ex.push({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, title: SESS.title });
-    save(); saveSess(); examResult();
+    save(); saveSess(true); examResult();
   }
   let _cf = 0;
   function confirmTwice() {
@@ -890,6 +987,7 @@ const EFM2 = (() => {
     const n = SESS.ids.length, ok = SESS.score != null ? SESS.score : SESS.ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
     const seq = SESS.ids.map(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []) ? 1 : 0);
     let h = endMon(SESS.title.replace(/^Exam · /, ''), ok, n, seq, 'A question counts only when exactly the right options are ticked.') + `
+      <p class="saved" id="savest" role="status"></p>
       <div class="endact"><button class="btn go" id="rev">Review the answers</button>${n - ok ? `<button class="btn" id="redo">Redo the ${n - ok} mistakes</button>` : ''}<a class="lk" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
@@ -897,7 +995,7 @@ const EFM2 = (() => {
       h += `<li data-k="${k}" class="${good ? 'ok' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk">${good ? '✓' : '✗'}</span></li>`;
     });
     h += '</ul>';
-    $('#app').innerHTML = h;
+    $('#app').innerHTML = h; savedNote();
     const review = k => { const s = SESS; startReview(s, k); };
     $('#rev').onclick = () => review(0);
     document.querySelectorAll('li[data-k]').forEach(li => { li.onclick = () => review(+li.dataset.k); li.onkeydown = e => { if (e.key === 'Enter') review(+li.dataset.k); }; });
@@ -925,7 +1023,8 @@ const EFM2 = (() => {
     const ok = ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
     const seq = ids.map(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []) ? 1 : 0);
     $('#app').innerHTML = endMon(SESS.title, ok, ids.length, seq, ids.length < SESS.ids.length ? `${SESS.ids.length - ids.length} question${SESS.ids.length - ids.length > 1 ? 's' : ''} left unanswered.` : '') + `
-      <div class="endact">${ids.length - ok ? `<button class="btn go" id="redo">Redo the ${ids.length - ok} mistakes now</button>` : ''}<a class="${ids.length - ok ? 'lk' : 'btn go'}" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>`;
+      <p class="saved" id="savest" role="status"></p><div class="endact">${ids.length - ok ? `<button class="btn go" id="redo">Redo the ${ids.length - ok} mistakes now</button>` : ''}<a class="${ids.length - ok ? 'lk' : 'btn go'}" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>`;
+    savedNote();
     const r = $('#redo');
     if (r) r.onclick = () => startSession(SESS.mod, ids.filter(id => !isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])), 'practice', 'Mistakes · ' + SESS.title, 0);
   }
@@ -1102,7 +1201,8 @@ const EFM2 = (() => {
     if (typeof cloud.J === 'string') { try { return JSON.parse(cloud.J); } catch (e) { return null; } }
     return cloud.S || null;
   }
-  function mergeProgress(cloud) {
+  // keepSess: the device in use keeps its own QCM (it is the one being used now, whatever the clocks of the devices say)
+  function mergeProgress(cloud, keepSess) {
     const c = cloudS(cloud);
     if (!c || typeof c !== 'object') return;
     // per question, the copy changed last wins (t = last answer, ts = last star change)
@@ -1114,20 +1214,50 @@ const EFM2 = (() => {
     const lk = new Set((S.log || []).map(x => x[0] + x[1]));
     S.log = (S.log || []).concat((c.log || []).filter(x => !lk.has(x[0] + x[1]))).sort((a, b) => a[0] - b[0]).slice(-2000);
     S.sum = S.sum || {}; for (const [k, r] of Object.entries(c.sum || {})) { const l = S.sum[k]; if (!l || (r.t || 0) > (l.t || 0)) S.sum[k] = r; }
+    return keepSess ? false : mergeSess(cloud);
+  }
+  // the last QCM used on any device (field X): the one touched last wins. True when this device takes it.
+  function mergeSess(cloud) {
+    if (!cloud || typeof cloud.X !== 'string') return false;
+    let x = null; try { x = JSON.parse(cloud.X); } catch (e) { return false; }
+    if (!x || typeof x !== 'object' || !Array.isArray(x.ids) || !x.ids.length) return false;
+    if (SESS && (SESS.t || 0) >= (x.t || 0)) return false;
+    x.perm = x.perm || {}; x.sel = x.sel || {}; x.chk = x.chk || {}; x.i = Math.min(Math.max(0, +x.i || 0), x.ids.length - 1);
+    x.course = SESS ? SESS.course : x.course;   // the course panel is a choice of this screen
+    SESS = x; try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { }
+    return true;
   }
   // ACCT = uid whose cloud progress was read successfully in this visit; nothing is written to an account before that
-  let ACCT = null;
-  async function pushAccount(replace) {
+  let ACCT = null, _chain = Promise.resolve(), SAVED = { t: 0, err: false };
+  // one save at a time: read, merge, then write (another device may have saved since)
+  function pushAccount(replace) {
+    clearTimeout(_ac); _ac = null;
+    _chain = _chain.then(() => pushNow(replace), () => pushNow(replace));
+    return _chain;
+  }
+  async function pushNow(replace) {
     const uid = USER && USER.uid;
     if (!uid || ACCT !== uid || !window.EFM2Account) return;
     try {
-      if (!replace) {   // read, merge, then write: another device may have saved since
+      if (!replace) {
         const cloud = await window.EFM2Account.load(uid);
         if (!USER || USER.uid !== uid) return;
-        mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+        mergeProgress(cloud, true); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
       }
-      await window.EFM2Account.save(uid, { app: 'efm2', v: 2, J: JSON.stringify(S), t: Date.now() });
-    } catch (e) { console.warn('EFM2: progress not saved to the account', e); }
+      if (SESS && !SESS.t) SESS.t = SESS.start || Date.now();
+      await window.EFM2Account.save(uid, { app: 'efm2', v: 3, J: JSON.stringify(S), X: JSON.stringify(SESS || null), t: Date.now() });
+      SAVED = { t: Date.now(), err: false };
+    } catch (e) { SAVED = { t: SAVED.t, err: true }; console.warn('EFM2: progress not saved to the account', e); }
+    savedNote();
+  }
+  // the end of a QCM says where its answers are kept
+  function savedNote() {
+    const el = document.getElementById('savest'); if (!el) return;
+    if (!USER || !USER.uid) { el.textContent = 'Saved on this device.'; el.className = 'saved'; return; }
+    if (SAVED.err) { el.textContent = 'Not saved online yet (no connection?). It stays on this device and is sent at the next answer.'; el.className = 'saved bad'; return; }
+    const at = SAVED.t ? new Date(SAVED.t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) : '';
+    el.innerHTML = SAVED.t && Date.now() - SAVED.t < 60000 ? `${IC.cloud}<span>Saved in your Google account at ${at}. Open the site on your phone, iPad or PC to find it there.</span>` : `${IC.cloud}<span>Saving in your Google account…</span>`;
+    el.className = 'saved' + (SAVED.t && Date.now() - SAVED.t < 60000 ? ' ok' : '');
   }
   // coming back to a tab left open (the PC after working on the tablet): take what the other devices saved
   async function pullAccount() {
@@ -1137,11 +1267,15 @@ const EFM2 = (() => {
       const cloud = await window.EFM2Account.load(uid);
       if (!USER || USER.uid !== uid) return;
       const before = JSON.stringify(S.q);
-      mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
-      if (JSON.stringify(S.q) !== before && !location.hash.startsWith('#/q')) route();
+      const took = mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+      if (location.hash.startsWith('#/q')) { if (took) { PANEL = null; qView(); } }
+      else if (took || JSON.stringify(S.q) !== before) route();
     } catch (e) { }
   }
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') pullAccount(); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') pullAccount();
+    else if (_ac && USER && USER.uid) { clearTimeout(_ac); _ac = null; pushAccount(); }   // phone locked, tab changed: save now
+  });
   function showMe() {
     const b = $('#me'); if (!b) return;
     if (!USER) { b.hidden = true; return; }
@@ -1204,7 +1338,8 @@ const EFM2 = (() => {
     const h = location.hash.replace(/^#\/?/, '');
     const [a, b, c, d, e] = h.split('/');
     const go = () => {
-      if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course'); }
+      closeFull();
+      if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; _qShown = null; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course'); }
       if (a === 's3' && b && c && d === 'exam') modView(b, c, e && decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && e) sumView(b, c, decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && (SUMS[b + '-' + c] || []).length) sumIndex(b, c);
