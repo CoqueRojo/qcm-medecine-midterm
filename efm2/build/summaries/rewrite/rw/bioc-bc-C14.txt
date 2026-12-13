@@ -1,0 +1,184 @@
+@figs S4.1
+@where Lecture 14 of Pr Kamal, the last balance. It uses the ionogram of C13 (anion gap), the kidney of C8 (H⁺, NH₄⁺, HCO₃⁻) and the blood-gas sampling rules of C1. No past exam question yet: it is new this year, so learn the numbers and the table of the six disorders.
+@story
+# A tiny number kept constant
+Plasma pH stays between !!7.37 and 7.43!! ([H⁺] 38–42 nmol/L); inside the cell pH is about 7 ([H⁺] 100 nmol/L). An **acid** gives H⁺, a **base** takes it. We load acid every day, mainly from **protein** metabolism, and an imbalance can be **incompatible with life**. Three systems defend the pH, in order: **buffers**, then **lungs**, then **kidneys** (s3–4).
+# Two kinds of acid
+The **volatile acid** is CO₂, a weak acid: CO₂ + H₂O ⇄ H₂CO₃ (carbonic anhydrase) ⇄ H⁺ + HCO₃⁻. The **lungs** blow it off. The **fixed acids** are strongly dissociated and aggressive: organic (lactic acid, ketone bodies) and mineral (phosphoric, sulfuric). Only the **kidneys** can excrete them (s5).
+# First line: buffers
+A buffer is an acid–base pair that takes or gives H⁺ so pH barely moves: pH = pKa + log [A⁻]/[AH]. The !!bicarbonate / carbonic acid!! pair is the main extracellular buffer and acts **immediately**: high concentration, pKa (6.1) close to pH, and both sides adjustable (CO₂ by the lungs, HCO₃⁻ by the kidneys). Inside red cells, **haemoglobin** buffers with a high capacity (s6–12).
+# Second line: lungs
+The respiratory centres sense pH. In **metabolic acidosis** chemoreceptors trigger **hyperventilation** and PaCO₂ falls; in **metabolic alkalosis** the patient hypoventilates and PaCO₂ rises. Fast, but **limited** (s13–14).
+# Third line: kidneys
+Slow but **more effective and lasting**. The kidney reabsorbs filtered **HCO₃⁻** in the proximal tubule (above 28 mmol/L it lets it go) and excretes H⁺: a little free (urine pH down to 4.4), **1/3 as titratable acid** (H₂PO₄⁻) and !!2/3 as ammonium (NH₄⁺)!!. Each H⁺ excreted gives one new HCO₃⁻ back to the blood (s15–19).
+# Testing
+A **blood gas** needs **arterial** blood in a heparinised syringe, airtight, on ice, analysed within 1 h. Normal values: pH 7.37–7.43, PaCO₂ 37–43 mmHg, HCO₃⁻ 22–26 mmol/L, PaO₂ 75–100 mmHg. The ionogram adds the **anion gap**. Read pH first, then which value moved first, then the compensation (s20–25).
+@chain Reading a blood gas
+- pH < 7.38 → acidosis · pH > 7.42 → alkalosis
+- HCO₃⁻ moved first → metabolic
+- PaCO₂ moved first → respiratory
+- the other value follows the same way → compensation
+- PaCO₂ and HCO₃⁻ in opposite ways → mixed disorder
+- metabolic acidosis → check the anion gap
+@picture Acid is **rain on a roof**. The buffers are the **gutters**: they catch the water at once but fill up. The lungs are a **fan** that dries the CO₂ in minutes but cannot touch the heavy water. The kidneys are the **drain pipe**: slow, but they empty the fixed acids for good, as NH₄⁺ and titratable acid, and give back a bicarbonate for each H⁺.
+@cya
+- Normal plasma pH and [H⁺]? Intracellular pH?
+- Main source of the daily acid load?
+- Volatile vs fixed acids: examples, and who removes each?
+- Write Henderson–Hasselbalch for bicarbonate. Why is bicarbonate the best extracellular buffer?
+- Name the other buffers and where each matters.
+- How do the lungs respond to metabolic acidosis and alkalosis? Limit?
+- Two roles of the kidney? Threshold for HCO₃⁻ excretion? Forms of H⁺ excreted and their shares?
+- Blood gas sampling rules? Tube for bicarbonate, and forbidden anticoagulants?
+- Normal pH, PaCO₂, PaO₂, HCO₃⁻, SaO₂, anion gap, lactate?
+- Give pH, primary change and compensation for the six disorders.
+@prof
+- No prof exam question yet on C14 (new this year).
+- On the slides: pH **7.37–7.43** · buffers → lungs → kidneys · bicarbonate = **first line**, immediate, but **consumed over time** · kidney **delayed but more effective and lasting** · acidosis → **hyperkalaemia** (H⁺/K⁺ exchange) · NH₄⁺ **2/3**, titratable acid **1/3** · blood gas = **technical emergency**, anaerobic arterial blood · prescribed mostly in **intensive care**.
+@goal define pH and acids, explain buffers, lungs and kidneys, sample and read a blood gas, and name the primary disorder and its compensation.
+@sec Definitions and origin of acids (slides 3–5)
+key: Plasma pH 7.37–7.43; acid gives H⁺; CO₂ goes out by the lungs, fixed acids by the kidneys.
+cue: Plasma pH? | [H⁺]? | Cell pH? | Acid? | Base? | Daily acid from? | Defence order? | Volatile acid? | Fixed organic? | Fixed mineral? | Removed by?
+tags: [["sl", "Slides"]]
+- [fc pH] plasma !!7.37–7.43!! · [H⁺] **38–42 nmol/L** · intracellular [H⁺] 100 nmol/L (pH 7)
+- [fc Acid / base] acid = H⁺ **donor** · base = H⁺ **acceptor**
+- [fc Daily acid] mainly from **protein** metabolism · imbalance can be **incompatible with life**
+- [fc Defence] **buffers** (immediate) → **lungs** → **kidneys**
+fig: S1.1
+- [fc Volatile acid] **CO₂**, weak acid, removed by the **lungs** · CO₂ + H₂O ⇄ H₂CO₃ ⇄ H⁺ + HCO₃⁻ (**carbonic anhydrase**)
+- [fc Fixed acids] strongly dissociated, aggressive · organic: **lactic acid**, **ketone bodies** · mineral: **phosphoric**, **sulfuric**
+- [fc Kidney route] free H⁺ in exchange for **HCO₃⁻ reabsorption** · H⁺ bound as **NH₄⁺** and **NaH₂PO₄**
+@sec Buffers (slides 6–12)
+key: Bicarbonate/carbonic acid is the main extracellular buffer, immediate; haemoglobin is the main one in red cells.
+cue: Equation? | Capacity? | Main buffer? | Why best? | Bicarbonate formula? | Proteinate? | Phosphate? | Haemoglobin? | In the lung? | In acidosis?
+tags: [["sl", "Slides"]]
+- [ts Henderson–Hasselbalch] pH = pKa + log [A⁻]/[AH] · capacity ↑ when **pKa close to pH** and **concentration high**
+- [fc Bicarbonate] !!main extracellular buffer!! · acts **immediately** (first line) · but consumed over time
+- [fc Why the best] high **concentration** · pKa close to pH · regulated by **ventilation** (CO₂) and the kidney (HCO₃⁻)
+- [ts Formula] pH = **6.1** + log [HCO₃⁻] / (**0.03** × PCO₂) · normal ratio HCO₃⁻ / H₂CO₃ ≈ **20 : 1** {bs BEYOND THE SLIDES}
+fig: S3.1
+- [fc Proteinate] intra- and extracellular · **low** capacity
+- [fc Phosphate] NaH₂PO₄ / Na₂HPO₄ · low capacity · important in **urine**
+- [fc Haemoglobin] intracellular (red cells) · **high** capacity · HbO₂ releases O₂ and **binds H⁺** in the tissues
+- [fc In the lung] Hb releases H⁺ → H⁺ + HCO₃⁻ → H₂O + **CO₂** breathed out
+- [fc Acidosis] proteins, **bone phosphates and carbonates** also buffer
+@sec The lung (slides 13–14)
+key: The lung changes PaCO₂ fast: hyperventilation in metabolic acidosis, hypoventilation in metabolic alkalosis; limited.
+cue: Speed? | Sensor? | Metabolic acidosis? | Result on PaCO₂? | Metabolic alkalosis? | Limit?
+tags: [["sl", "Slides"]]
+- [fc Speed] **rapid** response · medullary respiratory centres sensitive to **pH**
+- [fc Metabolic acidosis] HCO₃⁻ ↓, H⁺ ↑ → chemoreceptors → !!hyperventilation!! → PaCO₂ **↓**
+- [fc Metabolic alkalosis] HCO₃⁻ ↑ → **hypoventilation** → hypercapnia (PaCO₂ ↑)
+- [tr Limit] the lung response is **limited**: it cannot remove fixed acids
+@sec The kidney (slides 15–19)
+key: Slow but lasting: reabsorbs HCO₃⁻ (proximal) and excretes H⁺, 2/3 as NH₄⁺ and 1/3 as titratable acid.
+cue: Speed? | Role 1? | Where? | Threshold? | Role 2? | Free H⁺? | Urine pH limit? | Exchanged for? | Acidosis and K⁺? | Titratable acid? | Ammonium? | Each H⁺ gives?
+tags: [["sl", "Slides"]]
+- [fc Speed] **delayed** but more effective and **lasting** · fights acidosis and alkalosis
+- [fc Bicarbonate] filtered HCO₃⁻ reabsorbed in the **proximal tubule** · blood HCO₃⁻ !!> 28 mmol/L!! → excreted
+- [fc Free H⁺] small quantity · sets urine pH, down to **4.4** (below, H⁺ back-diffuses) · exchanged for **Na⁺** in the distal tubule
+- [cs Acidosis] H⁺ enters cells, K⁺ leaves (H⁺/K⁺ exchange) → !!hyperkalaemia!!
+- [fc Titratable acid] **1/3** of H⁺ · as **H₂PO₄⁻** · distal convoluted tubule
+- [fc Ammonium] !!2/3!! of H⁺ · ammonia → **NH₄⁺** · ↑ by **acidosis** and **hyperkalaemia**
+- [fc New bicarbonate] each mmol of H⁺ excreted → **one mmol HCO₃⁻** regenerated
+fig: S5.1
+@sec Sampling (slides 20–22)
+key: Blood gas: arterial blood, heparinised syringe, airtight, on ice, analysed within 1 h; bicarbonate on heparin, never EDTA.
+cue: Basic panel? | Complement? | Which blood? | Site? | Newborn? | Container? | Air? | Delay? | Transport? | Note? | Bicarbonate tube? | Forbidden?
+tags: [["sl", "Slides"]]
+- [ts Panel] **blood gases**: pH, PCO₂, HCO₃⁻, oxygenation · complement: **ionogram** (Na⁺, K⁺, Cl⁻) and anion gap
+fig: X1.1
+- [fc Blood] !!arterial!! · femoral or radial · newborn: fingertip **capillary**
+- [fc Syringe] single-use **heparinised** · **airtight**, anaerobic · homogenise 20–30 s
+- [tr Delay] analysed within **1 h** max · no shocks, no temperature change · transport fast, **on ice**
+- [fc Note] patient **temperature**, respiratory status, atmospheric pressure
+- [fc Bicarbonate] plasma · **heparin** tube from the elbow vein · ✗NOT **EDTA, citrate, oxalate**
+fig: S6.1
+@sec Normal values and anion gap (slides 23–24)
+key: pH 7.37–7.43, PaCO₂ 37–43 mmHg, HCO₃⁻ 22–26 mmol/L, PaO₂ 75–100 mmHg; anion gap 12 ± 2.
+cue: pH? | Temperature? | PaCO₂? | PaO₂? | HCO₃⁻? | SaO₂? | Anion gap? | Lactate? | Ketones?
+tags: [["sl", "Slides"]]
+| Value | Normal |
+| pH | **7.37–7.43** |
+| PaCO₂ | **37–43 mmHg** |
+| PaO₂ | 75–100 mmHg |
+| HCO₃⁻ | **22–26 mmol/L** |
+| SaO₂ | 95–99 % |
+- [ts Temperature] corrected pH = pH − **0.014** (T − 37)
+- [ts Anion gap] Na⁺ + K⁺ − Cl⁻ − HCO₃⁻ = **12 ± 2 mEq/L** · reflects unmeasured anions
+- [fc Others] lactate **1–2 mmol/L** · ketone bodies on urine **strips**
+fig: S7.1
+box cwp CHECK WITH PROF:
+  > The slide puts K⁺ in the anion gap but gives 12 ± 2. Usual textbook values: 12 ± 4 without K⁺, about 16 with K⁺ {bs BEYOND THE SLIDES}. The slide also writes [H⁺] in mmol/L; it is nmol/L.
+@sec The six disorders (slide 25)
+key: Metabolic = HCO₃⁻ moves first, respiratory = PaCO₂ moves first; the other value follows the same way to compensate.
+cue: Metabolic acidosis? | Respiratory acidosis? | Metabolic alkalosis? | Respiratory alkalosis? | Mixed acidosis? | Mixed alkalosis? | Rule?
+tags: [["sl", "Slides"]]
+- [cs Metabolic acidosis] pH **< 7.38** · HCO₃⁻ !!↓ (< 22)!! · compensation PaCO₂ ↓
+- [cs Respiratory acidosis] pH < 7.38 · PaCO₂ !!↑ (> 42 mmHg, 5.46 kPa)!! · compensation HCO₃⁻ ↑
+- [cs Metabolic alkalosis] pH **> 7.42** · HCO₃⁻ !!↑ (> 26)!! · compensation PaCO₂ ↑
+- [cs Respiratory alkalosis] pH > 7.42 · PaCO₂ !!↓ (< 36 mmHg, 4.68 kPa)!! · compensation HCO₃⁻ ↓
+- [cs Mixed acidosis] PaCO₂ **↑** and HCO₃⁻ **↓**
+- [cs Mixed alkalosis] PaCO₂ **↓** and HCO₃⁻ **↑**
+- [ts Rule] simple disorder: PaCO₂ and HCO₃⁻ move the **same** way · opposite ways = **mixed**
+box mn MNEMONIC:
+  > **ROME**: Respiratory Opposite (pH and PaCO₂ go opposite ways), Metabolic Equal (pH and HCO₃⁻ go the same way) {bs BEYOND THE SLIDES}.
+box clin CLINIC:
+  > Worked examples {bs BEYOND THE SLIDES}: pH 7.25, PaCO₂ 30, HCO₃⁻ 14 → metabolic acidosis, compensated. pH 7.28, PaCO₂ 60, HCO₃⁻ 28 → respiratory acidosis. pH 7.15, PaCO₂ 55, HCO₃⁻ 18 → mixed acidosis.
+@memo
+- pH 7.37–7.43 · [H⁺] 38–42 nmol/L · ✗NOT mmol/L.
+- Order: buffers (immediate) → lungs (fast, limited) → kidneys (slow, lasting).
+- CO₂ = volatile, by the lungs · lactate, ketones, phosphoric, sulfuric = fixed, by the kidneys.
+- Bicarbonate = main extracellular buffer, pKa 6.1 · haemoglobin = main red-cell buffer.
+- Metabolic acidosis → hyperventilation → PaCO₂ ↓ · ✗NOT ↑.
+- Kidney H⁺: 2/3 NH₄⁺, 1/3 titratable acid · ✗NOT mostly free H⁺ · HCO₃⁻ excreted above 28.
+- Acidosis → hyperkalaemia.
+- Blood gas: arterial, heparin, airtight, ice, < 1 h · bicarbonate: heparin ✗NOT EDTA, citrate, oxalate.
+@trap
+- {tp TRAP} The lungs cannot remove fixed acids: only the kidneys can.
+- {tp TRAP} An air bubble or a delay changes PaCO₂ and PaO₂: airtight and on ice.
+- {tp TRAP} Most renal H⁺ leaves as **NH₄⁺**, not as free H⁺ (urine pH cannot fall below 4.4).
+- {tp TRAP} In a simple disorder PaCO₂ and HCO₃⁻ move the **same** way; opposite ways means mixed.
+- {cl CLINIC} Diabetic with pH 7.20, low HCO₃⁻ and deep fast breathing → metabolic acidosis (ketone bodies) with respiratory compensation {bs BEYOND THE SLIDES}.
+- {mn MNEMONIC} **B-L-K**: Buffers now, Lungs in minutes, Kidneys for good.
+@in3 Plasma pH stays at 7.37–7.43 despite a daily acid load from proteins. Buffers act first (bicarbonate, pH = 6.1 + log HCO₃⁻ / 0.03 PCO₂; haemoglobin in red cells), the lungs then adjust PaCO₂ (hyperventilation in metabolic acidosis), and the kidneys finish the job by reabsorbing HCO₃⁻ and excreting H⁺, 2/3 as NH₄⁺ and 1/3 as titratable acid. A blood gas needs arterial blood in a heparinised airtight syringe on ice within 1 h; metabolic disorders start with HCO₃⁻, respiratory ones with PaCO₂, and the other value follows to compensate.
+@cards
+# pH and acids
+- Normal plasma pH: 7.37–{{7.43}}.
+- Normal plasma [H⁺]: 38–42 {{nmol}}/L.
+- Intracellular pH is about {{7}}.
+- An acid is an H⁺ {{donor}}.
+- The daily acid load comes mainly from {{protein}} metabolism.
+- CO₂ is the {{volatile}} acid.
+- CO₂ is removed by the {{lungs}}.
+- Fixed acids are removed by the {{kidneys}}.
+- Lactic acid and ketone bodies are fixed {{organic}} acids.
+- CO₂ + H₂O ⇄ H₂CO₃ is catalysed by carbonic {{anhydrase}}.
+# Buffers and lungs
+- The main extracellular buffer is {{bicarbonate}} / carbonic acid.
+- The pKa of the bicarbonate buffer is {{6.1}}.
+- pH = 6.1 + log [HCO₃⁻] / ({{0.03}} × PCO₂).
+- A buffer works best when its pKa is close to the {{pH}}.
+- The main buffer inside red cells is {{haemoglobin}}.
+- The phosphate buffer matters mostly in {{urine}}.
+- Metabolic acidosis triggers {{hyperventilation}}.
+- Metabolic alkalosis causes {{hypoventilation}}.
+# Kidney
+- Filtered bicarbonate is reabsorbed in the {{proximal}} tubule.
+- Above {{28}} mmol/L, bicarbonate is excreted.
+- Urine pH cannot fall below {{4.4}}.
+- About 2/3 of renal H⁺ is excreted as {{ammonium}}.
+- About 1/3 of renal H⁺ is excreted as {{titratable}} acid.
+- Acidosis causes hyper{{kalaemia}}.
+- Each H⁺ excreted regenerates one {{bicarbonate}}.
+# Blood gas
+- A blood gas needs {{arterial}} blood.
+- The syringe is {{heparinised}} and airtight.
+- The sample is analysed within {{1}} h.
+- Bicarbonate must never be sampled on {{EDTA}}, citrate or oxalate.
+- Normal PaCO₂: 37–{{43}} mmHg.
+- Normal HCO₃⁻: 22–{{26}} mmol/L.
+- Anion gap = Na⁺ + K⁺ − Cl⁻ − {{HCO₃⁻}}.
+- Normal lactate: 1–{{2}} mmol/L.
+- Metabolic acidosis: HCO₃⁻ {{↓}}, PaCO₂ ↓.
+- Respiratory acidosis: PaCO₂ {{↑}}, HCO₃⁻ ↑.

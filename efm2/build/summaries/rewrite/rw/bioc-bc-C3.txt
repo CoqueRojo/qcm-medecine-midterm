@@ -1,0 +1,188 @@
+@figs F0
+@where The adrenal is two glands in one. This chapter is the **medulla** (catecholamines, built from an amino acid); the cortex (steroids, built from cholesterol) is C5a. Asked in JUN23 Q17–Q19, MT-K Q9, Q15, Q16, the mock and the shared set.
+@story
+# A nerve that became a gland
+The [[adrenal medulla]], in the centre of the adrenal, is a !!sympathetic ganglion!! that became a gland. Its embryology (born from the [[neural crest]]), its histology ([[chromaffin cells]] in clusters around capillaries) and its nerve supply (splanchnic nerves) all say so. It releases the same molecules as sympathetic nerves, but into the blood (s3–4).
+# Three catecholamines
+**Adrenaline** (epinephrine) is the main one: !!80 % of the secretion!! in adults. **Noradrenaline** is stored mostly in the endings of noradrenergic neurons, and **dopamine** works mostly in the brain. Their job: the **immediate response to stress**, muscular exercise, and keeping blood pressure and glucose constant (s3–4).
+# An assembly line
+The precursor is **phenylalanine**, an essential amino acid, !!not cholesterol!!. Phenylalanine → tyrosine → DOPA → **dopamine** → **noradrenaline** → **adrenaline**. The feedback brakes [[tyrosine hydroxylase]]; the last step, a methylation by [[PNMT]], turns noradrenaline into adrenaline (s5).
+# When is it released?
+Basal secretion is low. Bursts come through the sympathetic nerves: by **reflex** (low blood pressure via baroreceptors, hypoxia or hypercapnia via chemoreceptors), from the **centres** (hypoglycaemia, hypothermia) and from **emotions** (pain, stress, exercise). ACTH and cortisol boost the synthesis (s6–7).
+# Fight or flight
+α receptors are more numerous, but β receptors bind adrenaline better. The heart beats faster and stronger, blood goes to muscles and the heart and leaves the skin and gut, the bronchi open, the gut and uterus relax, the glands dry up except the **sweat glands**, and fuel is released: glycogenolysis, lipolysis, heat (s8–13).
+# Breakdown and tumours
+[[COMT]] (70 %) and [[MAO]] (20 %) break the hormones down; the 24 h urine holds 80 % **VMA**. A [[pheochromocytoma]] (adult, 90 % benign) gives hypertension: measure **plasma metanephrines**. A [[neuroblastoma]] (child, malignant) lacks PNMT and piles up **dopamine**: measure **urine dopamine and VMA** (s14–18).
+@chain From phenylalanine to urine
+- phenylalanine (essential amino acid)
+- tyrosine → DOPA (tyrosine hydroxylase, feedback)
+- dopamine → noradrenaline → adrenaline (PNMT)
+- stress, low BP, hypoxia, hypoglycaemia → release
+- α and β receptors → fight or flight
+- COMT 70 % + MAO 20 % → urine: VMA 80 %
+@picture A dog jumps at you. The sympathetic nerves fire and the medulla **pours adrenaline**: the heart races, pupils and bronchi open, blood rushes to the muscles, fuel is released, the mouth goes dry but the hands sweat. Then COMT and MAO clean up, and VMA leaves in the urine.
+@cya
+- Why is the medulla called a sympathetic ganglion? Give 3 arguments.
+- Name the 3 catecholamines. Which one is 80 %? Is phenylalanine one?
+- Give the synthesis chain with its enzymes. Where is the feedback?
+- Name the 3 kinds of stimuli, with examples. Hyper- or hypoglycaemia?
+- What do ACTH and cortisol do?
+- β1, β2, α1, α2: where, and what effect?
+- Effects on heart and vessels, gut, uterus, bronchi, eye, glands?
+- 4 metabolic effects?
+- COMT, MAO: how much, what products? What is in the 24 h urine?
+- Pheochromocytoma vs neuroblastoma: age, nature, site, signs, test?
+@prof
+- JUN23 Q17 = set Q17 = MT-K Q16: catecholamines = **adrenaline, noradrenaline, dopamine** · ✗NOT phenylalanine (precursor) · ✗NOT renin · ✗NOT insulin.
+- JUN23 Q18: released in **immediate response** to stress and during **exercise**, precursor **phenylalanine** · ✗NOT "secreted only by the adrenal medulla".
+- MOCK Q15 = set Q18: noradrenaline comes from **dopamine** and becomes **adrenaline** (precursor phenylalanine) · ✗NOT only the medulla · ✗NOT cholesterol · ✗NOT a mineralocorticoid.
+- MOCK Q24: secreted by the medulla, role in the **immediate response** · ✗NOT "noradrenaline most abundant" (adrenaline = 80 %) · ✗NOT cholesterol.
+- MT-K Q9 ⚠: β2 = **mydriasis**, **bronchodilation**, **uterus relaxation** · ✗NOT "inhibits renin" (β stimulates renin).
+- MT-K Q15 = set Q19: stimuli = **hypercapnia**, **hypoxia**, **pain**, **hypotension** · ✗NOT hyperglycaemia · ✗NOT hyperthermia.
+- JUN23 Q19: neuroblastoma = **malignant**, **children**, adrenal medulla · ✗NOT "large production of adrenaline" (no PNMT → dopamine).
+- Set Q20: main urine metabolite for neuroblastoma = **VMA**.
+@goal build the synthesis chain with its enzymes, list the stimuli, match each receptor to its effects, read the urine metabolites and tell a pheochromocytoma from a neuroblastoma.
+@sec A sympathetic ganglion turned gland (slides 3–4)
+key: The medulla is a sympathetic ganglion that became a gland: it releases nerve messengers straight into the blood.
+cue: 3 arguments? | Which cells? | Adrenaline share? | Noradrenaline stored where? | Dopamine? | 4 roles?
+tags: [["sl", "Slides"]]
+- [fc Embryology] born from the **neural crest**, like sympathetic ganglia
+- [fc Histology] **chromaffin cells** in clusters around the capillaries (glandular tissue)
+- [fc Nerves] the three catecholamines are neurotransmitters · medulla driven by the **splanchnic nerves**
+- [fc Adrenaline] !!80 %!! of the secretion in adults · name from "ad renes" (near the kidney) · epinephrine
+- [fc Noradrenaline] stored mainly in the synaptic vesicles of central and peripheral **noradrenergic neurons**
+- [fc Dopamine] dopaminergic neurons mainly in the **central nervous system**
+- [fc Roles] immediate response to **stress** · muscular **exercise** · keep **blood pressure** and **glucose** constant
+@sec Biosynthesis (slide 5)
+key: From an essential amino acid, five steps; feedback on tyrosine hydroxylase, PNMT makes adrenaline.
+cue: Precursor? | 5 enzymes? | Feedback? | 1st, 2nd, 3rd catecholamine?
+tags: [["ex", "asked 3×"]]
+1. phenylalanine (!!essential amino acid!!) → **tyrosine** · phenylalanine hydroxylase
+2. tyrosine → **DOPA** · **tyrosine hydroxylase** · !!feedback here!! limits the synthesis
+3. DOPA → **dopamine** (1st catecholamine) · decarboxylase
+4. dopamine → **noradrenaline** (2nd) · dopamine β-hydroxylase
+5. noradrenaline → **adrenaline** (3rd) · **PNMT** (methylation)
+box mn MNEMONIC:
+  > **Phe-Ty-Do-Do-No-Ad**: Phenylalanine, Tyrosine, DOPA, Dopamine, Noradrenaline, Adrenaline.
+@sec Regulation (slides 6–7)
+key: Low basal secretion; bursts through the sympathetic nerves; ACTH and cortisol help the synthesis; the hormones brake themselves.
+cue: Reflex stimuli? | Central? | Intercentral? | ACTH? | Cortisol? | Retrocontrol?
+tags: [["ex", "asked 2×"]]
+- [fc Nerve pathway] central: hypothalamus, bulbar and medullary centres · peripheral: **splanchnic nerves**
+- [cs Reflex] **low blood pressure** (baroreceptors, aortic arch and carotid sinus) · **hypoxia**, **hypercapnia** (carotid chemoreceptors)
+- [cs Central] !!hypoglycaemia!! · **hypothermia**
+- [cs Intercentral] **pain**, emotion, **stress**, muscular **exercise**
+- [fc ACTH] stimulates the synthesis of DOPA and noradrenaline
+- [fc Cortisol] stimulates the synthesis of **adrenaline** and noradrenaline
+- [fc Retrocontrol] the hormone acts back on the CNS centres, the carotids and **tyrosine hydroxylase**
+@sec Receptors (slides 8–9)
+key: α receptors are more numerous; β receptors bind adrenaline better.
+cue: β1? | β2? | α1? | α2?
+tags: [["ex", "asked 1×"]]
+| Receptor | Effect |
+| **β1** | heart: rate and strength ↑ · fat: **lipolysis** |
+| **β2** | kidney: !!renin ↑!! · liver: glycogenolysis · smooth muscle **relaxes** (gut, bronchi, urinary tract, myometrium) |
+| **α1** | vessels: **vasoconstriction** (mucosa, skin, kidneys, viscera) · sphincters contract |
+| **α2** | axon terminals: **inhibit** noradrenaline release |
+@sec Actions on organs (slides 10–12)
+key: Everything for the fight: blood to active muscles, open airways, quiet gut, dry mouth but sweaty hands.
+cue: Heart? | Vessels? | Uterus? | Bronchi? | Eye? | Bladder? | Glands? | Striated muscle?
+tags: [["sl", "Slides"]]
+- [fc Heart] **positive chronotropic and inotropic** · venous return ↑ · cardiac output, BP and myocardial O₂ use ↑
+- [fc Vessels] peripheral resistance ↑ · !!dilation in active territories!! (muscle, coronary) · constriction in inactive ones (splanchnic, renal, skin)
+- [fc Gut] motility ↓ · sphincters contract
+- [fc Uterus] β2 → **relaxation** (β2-mimetics in threatened premature labour) · α → contraction
+- [fc Bronchi] β2 → **bronchodilation** (used in asthma)
+- [fc Eye] β2 → **mydriasis** (slide)
+- [fc Bladder] wall relaxes · sphincter contracts
+- [fc Glands] inhibit all secretions (gastric, nasal, salivary, pancreatic) !!except sweat!! → dry mouth, wet hands
+- [fc Striated muscle] tone ↑ · fatigue delayed
+- [fc CNS] wakefulness, alertness (debated)
+box cwp CHECK WITH PROF:
+  > The slides put mydriasis under β2. Pharmacology books usually give it to **α1** (radial muscle of the iris). For the exam, follow the slide (MT-K Q9 key ⚠) {bs BEYOND THE SLIDES}.
+@sec Metabolic actions (slide 13)
+key: Mostly through β receptors: fuel out, insulin off, heat on.
+cue: Carbohydrates? | Insulin? | Lipids? | Potassium? | Heat?
+tags: [["sl", "Slides"]]
+- [fc Glucose] **muscle** glycogenolysis (more than liver → small effect on glycaemia) · !!insulin secretion inhibited!!
+- [fc Lipids] **lipolysis**
+- [fc Electrolytes] **hyperkalaemia**
+- [fc Heat] thermogenesis: metabolism ↑, calorigenesis · skin vasoconstriction → less heat loss
+@sec Breakdown and urine (slides 14–15)
+key: Uptake first, then COMT (70 %) and MAO (20 %); the liver conjugates; VMA is 80 % of the urine products.
+cue: Uptake? | COMT? | MAO? | Where? | 24 h urine?
+tags: [["ex", "asked 1×"]]
+- [fc Uptake] taken back by nerve endings and target tissues, stored in vesicles
+- [fc COMT] methylation · **70 %** · mainly circulating hormones · adrenaline → **metanephrine** · noradrenaline → **normetanephrine**
+- [fc MAO] deamination · **20 %** · mainly noradrenaline in nerve endings
+- [fc Where] enzymes in all cells, mainly **liver** and **kidney** · then conjugated (glucuronic or sulfuric acid)
+| 24 h urine | Share |
+| **VMA** (vanillylmandelic acid) | !!80 %!! (2–4 mg) |
+| metanephrines | 10–15 % |
+| adrenaline + noradrenaline | 5 % |
+| MHPG | very little |
+fig: S6.1
+@sec Two tumours (slides 16–18)
+key: Pheochromocytoma = adult, benign, hypertension, plasma metanephrines. Neuroblastoma = child, malignant, no PNMT, urine dopamine and VMA.
+cue: Status? | Site? | Age? | Signs? | Mechanism? | First test? | Tumour marker?
+tags: [["ex", "asked 2×"]]
+- [cs Pheochromocytoma] **90 % benign** · 90 % in the adrenal medulla · adults **20–50 y** · !!hypertension!! (70 % permanent, 30 % in fits) · excess catecholamines → metanephrines (COMT)
+- [ts Pheo test] !!plasma metanephrine + normetanephrine!! (very good sensitivity and specificity)
+- [cs Neuroblastoma] !!malignant!! · **early childhood** · ⅓ adrenal, ⅓ abdominal sympathetic chain, ⅓ thorax and neck · signs not very specific · **no PNMT** → dopamine piles up
+- [ts Neuro tests] **24 h urine dopamine + VMA** · plasma **NSE** (neuron-specific enolase) as tumour marker
+box cwp CHECK WITH PROF:
+  > JUN23 Q19 keys "location predominates in the adrenal medulla" as true, while slide 16 says only ⅓ of neuroblastomas are adrenal. The adrenal is still the most common single site ⚠.
+box clin CLINIC:
+  > Adult with fits of hypertension, headache, sweating and palpitations → think pheochromocytoma → plasma metanephrines {bs BEYOND THE SLIDES}.
+@memo
+- Catecholamines = adrenaline (80 %), noradrenaline, dopamine · ✗NOT phenylalanine · ✗NOT renin.
+- Precursor = phenylalanine · ✗NOT cholesterol (that is the cortex).
+- Noradrenaline: from dopamine, becomes adrenaline (PNMT) · ✗NOT only from the medulla.
+- Stimuli: hypotension, hypoxia, hypercapnia, hypoglycaemia, hypothermia, pain, stress · ✗NOT hyperglycaemia · ✗NOT hyperthermia.
+- β2: bronchodilation, uterus relaxes, mydriasis (slide), renin ↑ · ✗NOT renin inhibited.
+- COMT 70 %, MAO 20 % · urine VMA 80 %.
+- Neuroblastoma: child, malignant, dopamine + VMA · ✗NOT adrenaline.
+@trap
+- {tp TRAP} **Hypo**glycaemia triggers catecholamines (they raise glucose); hyperglycaemia does not.
+- {tp TRAP} Noradrenaline is the most abundant in nerve endings, but adrenaline is 80 % of the medulla's secretion.
+- {tp TRAP} Catecholamines are also made outside the medulla (sympathetic and central neurons).
+- {tp TRAP} β stimulation **increases** renin.
+- {cl CLINIC} Child with an abdominal mass and high urine VMA and dopamine → neuroblastoma.
+- {mn MNEMONIC} **Pheo = Plasma**, **Neuro = urine** (dopamine + VMA).
+@in3 The adrenal medulla is a sympathetic ganglion that pours catecholamines (adrenaline 80 %, noradrenaline, dopamine) made from phenylalanine via tyrosine hydroxylase and PNMT. Low BP, hypoxia, hypercapnia, hypoglycaemia, cold, pain and stress release them for fight or flight (β1 heart and lipolysis, β2 bronchi, uterus, renin, α1 vasoconstriction). COMT and MAO break them down to VMA (80 % of urine products); pheochromocytoma (adult, benign, hypertension) is shown by plasma metanephrines, neuroblastoma (child, malignant, no PNMT) by urine dopamine and VMA.
+@cards
+# Gland and hormones
+- The adrenal medulla is a former sympathetic {{ganglion}}.
+- The medulla is born from the neural {{crest}}.
+- The hormone-secreting cells are {{chromaffin}} cells.
+- Adrenaline is {{80}} % of the medulla's secretion.
+- The precursor of catecholamines is {{phenylalanine}}.
+- Phenylalanine is an {{essential}} amino acid.
+# Synthesis and regulation
+- The feedback acts on tyrosine {{hydroxylase}}.
+- DOPA is decarboxylated into {{dopamine}}.
+- Dopamine β-hydroxylase makes {{noradrenaline}}.
+- PNMT turns noradrenaline into {{adrenaline}}.
+- Low blood pressure is sensed by {{baroreceptors}}.
+- Hypoxia and hypercapnia are sensed by carotid {{chemoreceptors}}.
+- A central stimulus of secretion: {{hypoglycaemia}}.
+- Cortisol stimulates the synthesis of {{adrenaline}}.
+# Receptors and actions
+- β receptors have a higher {{affinity}} for adrenaline.
+- β1 stimulation in fat causes {{lipolysis}}.
+- β2 stimulation in the kidney increases {{renin}}.
+- β2 stimulation relaxes the {{uterus}}.
+- α2 receptors inhibit the release of {{noradrenaline}}.
+- Catecholamines inhibit all glands except the {{sweat}} glands.
+- Catecholamines inhibit {{insulin}} secretion.
+- Catecholamines cause hyper{{kalaemia}}.
+# Breakdown and tumours
+- COMT handles {{70}} % of catecholamine breakdown.
+- MAO handles {{20}} % of catecholamine breakdown.
+- COMT turns adrenaline into {{metanephrine}}.
+- VMA is {{80}} % of the urinary products.
+- Pheochromocytoma is {{benign}} in 90 % of cases.
+- Pheochromocytoma: first test = plasma {{metanephrines}}.
+- Neuroblastoma lacks the enzyme {{PNMT}}.
+- Neuroblastoma: 24 h urine dopamine and {{VMA}}.
+- Neuroblastoma tumour marker: {{NSE}}.

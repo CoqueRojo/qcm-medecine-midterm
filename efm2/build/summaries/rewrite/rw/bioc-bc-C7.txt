@@ -1,0 +1,203 @@
+@figs F0
+@where Lecture 7 of Pr Kamal, the first "organ" lecture. Earlier ideas meet here: bilirubin and light (C1), cholesterol and bile (C6), proteins (C9). The exam favourite: which test for which of the **3 liver syndromes**. Asked in JUN23 Q28–Q31, the mock (4×) and the shared set (6×).
+@story
+# A vital chemical plant
+The [[liver]], the largest organ (1.5 kg, under the right diaphragm), receives 1.5 L of blood a minute, !!75 % from the portal vein!! and 25 % from the hepatic artery. It has four jobs: **metabolism** (sugars, fats, proteins, the urea cycle), **synthesis** (albumin, transferrin, clotting factors), **detoxification** (drugs, alcohol, bilirubin) and **bile**, its specific function (s5–12).
+# Bilirubin and bile
+Old red cells release **free bilirubin**, toxic for the brain; the liver conjugates it with **glucuronic acid** and pours it into the bile. The liver makes **1 L of bile a day**, stored in the gallbladder between meals; after a meal [[CCK]] contracts the gallbladder. Bile **neutralises the acid chyme** (bicarbonate) and its bile acids, made from cholesterol, form **micelles** to digest fats (s13–16).
+# Tests: early but not specific
+Liver tests are **non-invasive**, **sensitive** (abnormal early) but !!not specific!!, so we never read one value alone. Read together, they tell which of the 3 syndromes is present and how severe it is (s3–4, s17–18).
+# Cytolysis: broken cells
+When liver cells die, their enzymes leak into the blood: **AST, ALT** and LDH. **ALT** is the more liver-specific; AST is also in heart and muscle. The rise follows the number of dead cells: huge in **acute hepatitis**, moderate in chronic disease and cholestasis (s19–24).
+# Cholestasis: blocked bile
+If bile cannot flow (stone or cancer outside the liver; hepatitis, cirrhosis or metastases inside), it backs up into blood: **ALP**, **GGT** and **conjugated bilirubin** rise (jaundice), bile acids rise (itching), cholesterol can double. Without bile in the gut, stools are pale and fatty and vitamin K is lost (bleeding) (s25–38).
+# Insufficiency: lost functions
+When the liver fails, what it makes falls: **albumin** (35–50 g/L) and clotting factors, so the !!prothrombin time is prolonged!!. What it clears rises: **ammonium**, toxic for the brain, removed only by the liver as urea. Specific markers finish the picture: **AFP** (liver cancer), α1-antitrypsin, ceruloplasmin (Wilson) (s39–46).
+@chain Reading a liver work-up
+- AST, ALT ↑ → cytolysis (how much = how many cells)
+- ALP, GGT, conjugated bilirubin ↑ → cholestasis
+- albumin ↓, prothrombin time ↑, NH₄⁺ ↑ → insufficiency
+- then a specific marker: AFP, α1-antitrypsin, ceruloplasmin
+@picture The liver is a **factory with a sewer**. If the workers are hurt, they spill their tools (AST, ALT): cytolysis. If the sewer is blocked, the dirty water floods back (ALP, GGT, bilirubin): cholestasis. If the factory stops, products go missing (albumin, clotting factors) and waste piles up (NH₄⁺): insufficiency.
+@cya
+- Why explore the liver biologically? 5 reasons.
+- Blood supply? Describe a lobule and the bile ducts.
+- 4 liver functions with examples?
+- The bilirubin road, from the old red cell to stool and urine?
+- Bile: volume, pH, composition, 2 roles? Bile acids?
+- AST vs ALT: specificity, normal values, causes of a rise?
+- Cholestasis: causes, consequences, the 3 tests?
+- ALP: physiological and pathological rises? GGT: causes?
+- Bilirubin: 3 forms, precaution, normal values, jaundice thresholds?
+- Insufficiency: ammonium, albumin, prothrombin time? AFP, α1-antitrypsin, ceruloplasmin?
+@prof
+- JUN23 Q28 = set Q33: NH₄⁺ is made by **most cells**, is **toxic** (brain), eliminated **only by the liver** (urea cycle) · ✗NOT from carbohydrates · ✗NOT produced only by the liver.
+- JUN23 Q29 = MOCK Q14: cholestasis = **ALP**, **GGT**, **conjugated bilirubin** ↑ · ✗NOT glucose, total protein, LDH.
+- JUN23 Q30: ALT is **more liver-specific**, may rise with **drugs**, rises in proportion to **lysis** · ✗NOT more increased in chronic disease.
+- MOCK Q1: AST, ALT follow the **evolution** and **degree** of cytolysis, are **intracellular** · ✗NOT both liver-specific (AST is not).
+- Set Q30: transaminases rise a lot in **extensive necrosis** and **acute hepatitis** · ✗NOT chronic hepatitis (moderate) · ✗NOT insufficiency. Set Q34: cytolysis = **AST**, **ALT** · ✗NOT ALP, GGT.
+- JUN23 Q31 = set Q31: liver functions = **protein synthesis**, **detoxification**, **bile** · ✗NOT insulin · ✗NOT "raising drug levels".
+- MOCK Q17: ALP physiologically higher in **growth**, **men**, **pregnancy** · ✗NOT adults more than children. Set Q32: ALP ↑ in **cholestasis** and **fracture healing** · ✗NOT insufficiency · ✗NOT coronary syndrome.
+- MOCK Q19: bile **neutralises chyme** and helps **fat absorption** · ✗NOT carbohydrates or proteins. Set Q29 ⚠: bile has a **pigment** and **neutralises chyme** · ✗NOT acidic pH · ✗NOT micelles with proteins.
+@goal tell cytolysis, cholestasis and insufficiency apart, read the enzymes and the bilirubin, know the physiological variations, and choose the specific marker.
+@sec Why and how: the liver (slides 3–8)
+key: A vital, richly vascular organ; tests are non-invasive, sensitive, but not specific.
+cue: 5 reasons for tests? | Weight, site? | Blood in? | Blood out? | Lobule? | Bile ducts?
+tags: [["sl", "Slides"]]
+- [fc Tests] **non-invasive** (vs biopsy) · tell **cell damage** from bile obstruction · grade the damage · combined, they orient the diagnosis · **sensitive** (early) but !!not specific!!
+- [fc Liver] largest organ, vital · **1.5 kg** · right sub-diaphragmatic
+- [fc Blood in] 1500 mL/min · !!75 % portal vein!! + 25 % hepatic artery
+- [fc Blood out] supra-hepatic veins → inferior vena cava · plus lymphatics and intrahepatic bile ducts
+- [fc Lobule] portal space (portal vein, hepatic artery, bile duct) → between the **hepatocyte blades** → **centrilobular vein** → supra-hepatic veins · bile goes the other way: canaliculi → bile duct of the portal space
+- [fc Bile ducts] right + left hepatic → common hepatic duct + **cystic duct** (gallbladder) → **common bile duct** through the pancreas head → ampulla of Vater with the pancreatic duct → **sphincter of Oddi** → 2nd duodenum
+@sec Liver functions and bilirubin (slides 9–13)
+key: Metabolism, synthesis, detoxification, bile; bilirubin is conjugated by the liver and leaves in the stool.
+cue: Metabolism? | Urea cycle? | Synthesis? | Detox? | Free bilirubin? | Conjugation? | Fate in the gut?
+tags: [["ex", "asked 2×"]]
+- [fc Metabolism] carbohydrates (glycolysis, glycogenesis, gluconeogenesis) · lipids (β-oxidation, lipogenesis, ketone bodies, cholesterol) · proteins (amino acids) · vitamins · iron stored as **ferritin**
+- [fc Urea cycle] turns toxic **ammonia** into **urea**, removed by the kidney
+- [fc Synthesis] **albumin** (most abundant blood protein) · transport proteins (**transferrin**) · clotting factors (fibrinogen I, prothrombin II)
+- [fc Detoxification] **drugs**, **alcohol**, **free bilirubin**
+- [fc Free bilirubin] from senescent red cells in the reticuloendothelial system · !!toxic for the brain!! · captured by the liver
+- [fc Conjugation] with **glucuronic acid** (UDP-glucuronyl transferase) → conjugated bilirubin → bile → gut
+- [fc Gut] → **stercobilinogen** in the stool · a small part reabsorbed (enterohepatic cycle) or excreted by the kidney as **urobilinogen**
+@sec Bile (slides 14–16)
+key: 1 L a day, stored between meals, released by CCK; it neutralises the chyme and makes micelles for fat.
+cue: Volume? | Between meals? | During a meal? | pH, colour? | Composition? | 2 roles? | Bile acids?
+tags: [["ex", "asked 2×"]]
+- [fc Secretion] the liver is an exocrine gland · !!1 L/day!! · discontinuous
+- [fc Between meals] sphincter of Oddi **closed** → bile stored in the **gallbladder**
+- [fc Meal] chyme in the duodenum → sphincter relaxes · **CCK** (small intestine lining) → gallbladder contracts
+- [fc Characteristics] iso-osmotic · greenish yellow · pH !!7.6–8.6!! (alkaline)
+- [fc Composition] **bile acids** · **bilirubin** (pigment) · cholesterol, phospholipids · water, electrolytes
+- [fc Roles] **neutralise** the acid chyme (bicarbonate) · **micelles** for fat digestion
+- [fc Bile acids] from **cholesterol** · primary, conjugated with taurine or glycine · gut bacteria → secondary · reabsorbed (enterohepatic) or lost in the stool
+fig: S3.1
+@sec The three syndromes (slides 17–18)
+key: Cytolysis, cholestasis, insufficiency: each has its own tests.
+cue: 5 causes of liver disease? | Cytolysis? | Cholestasis? | Insufficiency? | Tests of each?
+tags: [["sl", "Slides"]]
+- [cs Causes] acute hepatitis (viral, toxic) · chronic hepatitis · bile duct obstruction · alcoholic cirrhosis · genetic metabolic diseases
+| Syndrome | Tests |
+| **cytolysis** (cell damage) | AST, ALT · LDH |
+| **cholestasis** (bile retention) | ALP · GGT · bilirubin |
+| **insufficiency** (lost function) | ammonium · albumin · clotting factors |
+@sec Cytolysis: AST, ALT, LDH (slides 19–24)
+key: ALT is the liver one; the rise measures the necrosis: huge in acute hepatitis.
+cue: Where are they? | AST specific? | ALT? | Pre-analytical? | Normal? | Physiological rises? | Big rise? | Moderate? | AST alone? | LDH?
+tags: [["ex", "asked 5×"]]
+- [fc Transaminases] **intracellular** enzymes · the most used tests · measure the **lysis** of liver cells and its **degree**
+- [fc AST] !!not liver-specific!!: mainly heart and muscle
+- [fc ALT] **more liver-specific**
+- [tr Pre-analytical] avoid **haemolysis** (red cells hold 20× more AST than plasma)
+- [ts Normal] men **< 45 IU/L** · women **< 35 IU/L**
+- [fc Physiological] exercise, age, weight → AST ↑ · **alcohol**, drugs (contraceptives, antiepileptics) → both ↑
+- [fc Big rise] !!acute hepatitis!! (viral, toxic, drug, ischaemic) · extensive necrosis
+- [fc Moderate rise] chronic hepatitis, cholestasis
+- [fc AST alone] **myocardial infarction** · skeletal muscle damage
+- [fc LDH] cytoplasmic, in many tissues → **non-specific** · 5 isoenzymes (LDH1 heart, LDH2 red cells, LDH5 liver), not used in practice · 190–430 IU/L
+@sec Cholestasis (slides 25–30)
+key: Bile backs up into the blood: what it carries rises (bile acids, bilirubin, cholesterol), and the gut misses it.
+cue: Definition? | Extrahepatic causes? | Intrahepatic? | 3 gut consequences? | Bile acids? | Bilirubin? | Cholesterol? | Enzymes?
+tags: [["ex", "asked 2×"]]
+- [fc Definition] bile secretion reduced or stopped · bile flows **back into the blood**
+- [cs Extrahepatic] **gallstones** · cancer of the bile ducts · cancer of the **pancreas head**
+- [cs Intrahepatic] hepatitis · **cirrhosis** · liver metastases
+- [sg Gut] **steatorrhoea** (fatty stools) · malabsorption of vitamins **A, D, E, K** → bleeding · **pale stools**
+- [sg Blood] bile acids → !!pruritus!! · conjugated bilirubin → **jaundice** · cholesterol may **double** · membrane enzymes **ALP** and **GGT** ↑
+@sec ALP and GGT (slides 30–34)
+key: ALP = liver and bone, high in children and pregnancy; GGT = the most sensitive liver marker, also alcohol.
+cue: ALP tissues? | Children? | Pregnancy? | Sex? | Pathological? | GGT: where? | Normal? | Alcohol? | Drugs?
+tags: [["ex", "asked 3×"]]
+- [fc ALP] membrane enzyme of **liver** and **bone** (also gut) · diagnosis of intra- and extrahepatic cholestasis, bone diseases, liver cancers
+- [fc ALP physiological] !!children and adolescents!! (bone fraction, up to 90 %) · **pregnancy** from the 20th week to term (normal 2–3 weeks after delivery) · **men > women**
+- [fc ALP pathological] **cholestasis** (moderate in cytolytic hepatitis, alcoholic cirrhosis) · **fracture** healing (40 days), osteitis · malignant tumours
+- [fc GGT] membrane glycoprotein · circulating form from the **liver** · bile holds 100× the serum level
+- [ts GGT normal] fasting sample · men **< 50**, women **< 30 IU/L** · newborn 7–8× the adult value
+- [cs GGT rises] **alcohol** (an isolated high GGT → chronic alcoholism) · phenobarbital, paracetamol · liver and bile duct disease: !!the most sensitive indicator!!, rises with ALP in cholestasis · also pancreas, diabetes, heart or kidney failure
+fig: S7.1
+@sec Bilirubin and jaundice (slides 35–38)
+key: Three forms; protect the tube from light; jaundice shows in the eyes above 30 µmol/L, the skin above 50.
+cue: Free? | Conjugated? | Total? | Precaution? | Normal? | Eyes? | Skin? | Conjugated jaundice causes? | Neonatal?
+tags: [["sl", "Slides"]]
+- [fc Free] unconjugated · from heme breakdown · **liposoluble**, toxic for the brain
+- [fc Conjugated] direct · made in the liver with glucuronic acid
+- [fc Total] free + conjugated
+- [tr Pre-analytical] !!protect from light!! (aluminium foil): bilirubin is photo-oxidised
+| Bilirubin | Normal |
+| total | 2–10 mg/L (3.4–17.1 µmol/L) |
+| conjugated | 0–2 mg/L |
+| unconjugated | total − conjugated: 2–8 mg/L |
+- [sg Jaundice] conjunctiva first, above **30 µmol/L** · skin above **50 µmol/L**
+- [cs Conjugated jaundice] obstruction (extrahepatic **lithiasis**, intrahepatic cirrhosis) · canalicular dysfunction · cirrhosis, hepatitis, neoplasia · congenital
+- [cs Neonatal] conjugated jaundice is rare (< 1 %) but severe, > 1 week: neonatal hepatitis, **bile duct atresia**
+@sec Hepatocellular insufficiency (slides 39–43)
+key: What the liver makes falls (albumin, clotting factors); what it clears rises (ammonium).
+cue: NH₄⁺ source? | Removal? | Normal? | Causes? | Albumin? | Roles? | PT? | Why in cholestasis? | 3 s?
+tags: [["ex", "asked 2×"]]
+- [fc Ammonium] 98 % as **NH₄⁺** · from protein catabolism by **most cells** (also gut bacteria via the portal vein) · !!toxic for the brain!!
+- [fc Removal] **only by the liver**, as **urea** (urea cycle) · normal 0.3–0.7 mg/L
+- [cs Hyperammonaemia] **severe hepatic insufficiency** · inherited urea-cycle enzyme defects
+- [fc Albumin] made **only by the liver** · 40–60 % of proteins · oncotic pressure, amino acid reserve, transport (bilirubin, fatty acids, hormones, drugs) · !!35–50 g/L!!
+- [ts Prothrombin time] longer in **insufficiency** (no synthesis) and in **cholestasis** (no vitamin K absorbed) · !!prolonged by 3 s → bleeding risk!!
+- [ts Factors] II, V, VII, X, XI: their lack causes a haemorrhagic syndrome
+@sec Specific markers (slides 44–46)
+key: AFP for liver cancer; α1-antitrypsin and ceruloplasmin for two inherited diseases.
+cue: AFP? | Its use? | α1-antitrypsin? | Ceruloplasmin? | Wilson?
+tags: [["sl", "Slides"]]
+- [ts AFP] main plasma protein of **fetal life**, falls after birth · rises again in !!hepatocellular carcinoma!! · used to follow cirrhosis and chronic hepatitis (screening)
+- [ts α1-antitrypsin] hereditary deficiency → loss of liver elasticity → **cirrhosis**
+- [ts Ceruloplasmin] made by the liver, carries **copper**, acute-phase protein · ↓ in **Wilson** disease (copper builds up) and liver failure
+@memo
+- Liver: protein synthesis, detoxification, bile · ✗NOT insulin.
+- Cytolysis = AST, ALT · ALT more liver-specific · ✗NOT both specific · big rise in acute hepatitis, ✗NOT chronic.
+- Cholestasis = ALP, GGT, conjugated bilirubin · ✗NOT LDH, glucose, protein.
+- ALP high in children, pregnancy, men, fracture healing · ✗NOT adults more than children.
+- GGT: most sensitive liver marker · isolated high = alcohol.
+- NH₄⁺: from most cells, toxic, cleared only by the liver (urea) · ✗NOT from carbohydrates.
+- Bile: alkaline, pigment, neutralises chyme, micelles for fat · ✗NOT acidic.
+- PT prolonged in insufficiency and cholestasis (vitamin K).
+@trap
+- {tp TRAP} AST is also in heart and muscle: an AST rise alone may be an infarction.
+- {tp TRAP} A prolonged PT is not always insufficiency: cholestasis also lowers vitamin K.
+- {tp TRAP} Ammonium is **made** by most cells but **removed** only by the liver.
+- {tp TRAP} A high ALP in a child or a pregnant woman is normal.
+- {cl CLINIC} Jaundice, itching, pale stools, dark urine, high ALP and GGT → cholestasis: look for a stone or a pancreas-head tumour.
+- {cl CLINIC} Cirrhotic with confusion → think hyperammonaemia.
+- {mn MNEMONIC} **ALT = Liver**, **AST = All over** (heart, muscle).
+@in3 The liver makes proteins (albumin, clotting factors), clears toxins (ammonium as urea, bilirubin by conjugation) and secretes 1 L of alkaline bile a day. Three syndromes: cytolysis (AST, ALT; ALT more liver-specific, huge in acute hepatitis), cholestasis (ALP, GGT, conjugated bilirubin, with itching, jaundice and pale stools) and insufficiency (low albumin, prolonged prothrombin time, high ammonium). ALP is normally high in children and pregnancy, GGT flags alcohol, and AFP, α1-antitrypsin and ceruloplasmin point to specific diseases.
+@cards
+# Liver and bile
+- The liver gets {{75}} % of its blood from the portal vein.
+- The liver turns ammonia into {{urea}}.
+- Free bilirubin is conjugated with {{glucuronic}} acid.
+- In the gut, bilirubin becomes {{stercobilinogen}}, lost in the stool.
+- The liver secretes about {{1}} L of bile a day.
+- Between meals, bile is stored in the {{gallbladder}}.
+- {{CCK}} makes the gallbladder contract.
+- The pH of bile is {{7.6–8.6}}.
+- Bile acids are made from {{cholesterol}}.
+- Bile neutralises the gastric {{chyme}}.
+# Cytolysis
+- The more liver-specific transaminase is {{ALT}}.
+- AST is also found in heart and {{muscle}}.
+- Transaminases rise most in acute {{hepatitis}}.
+- Normal transaminases in men: below {{45}} IU/L.
+- LDH is {{non-specific}} for the liver.
+# Cholestasis
+- Cholestasis raises ALP, GGT and conjugated {{bilirubin}}.
+- Bile acids in the blood cause {{pruritus}}.
+- Cholestasis impairs the absorption of vitamin {{K}}.
+- ALP is physiologically high in children because of {{bone}}.
+- ALP rises in pregnancy from the {{20th}} week.
+- An isolated high GGT suggests chronic {{alcoholism}}.
+- GGT is the most {{sensitive}} marker of liver disease.
+- A bilirubin tube must be protected from {{light}}.
+- Jaundice first appears in the conjunctiva above {{30}} µmol/L.
+# Insufficiency and markers
+- Ammonium is eliminated only by the {{liver}}.
+- Ammonium is toxic for the {{brain}}.
+- Normal albumin: 35–{{50}} g/L.
+- A prothrombin time prolonged by {{3}} s means a bleeding risk.
+- AFP rises in hepatocellular {{carcinoma}}.
+- Ceruloplasmin is low in {{Wilson}} disease.

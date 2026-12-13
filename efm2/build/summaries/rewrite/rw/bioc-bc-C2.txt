@@ -1,0 +1,191 @@
+@figs F0
+@where First hormone of the module (Pr Kamal, lecture 2). The same logic serves every axis to come (adrenals, gonads): **hypothalamus → pituitary → gland → feedback**, and the lab answers two questions: "too much or too little?" and "where?". JUN23 built a 4-question clinical case on it (Q5–Q8).
+@story
+# A vital gland
+The [[thyroid]] is a butterfly-shaped gland at the front of the neck, on the **trachea** just below the larynx. It makes the thyroid hormones, and !!their absence is not compatible with life!! (s3).
+# The factory
+The unit is the [[follicle]]: a ball of **cubic** cells around a jelly, the [[colloid]]. The cells take **iodide** from the blood by !!active transport!! (30 times the blood level), [[thyroid peroxidase]] (TPO) oxidises it into active iodine and fixes it on the tyrosines of [[thyroglobulin]]: MIT and DIT (s4–10).
+# Two hormones
+TPO couples the pieces: **DIT + DIT = T4**, **DIT + MIT = T3**. The gland secretes mostly **T4 (90 %)**, but T3 is **10× more active**, and most T3 is made in the tissues from T4 by a [[deiodinase]]. In blood the hormones ride on [[TBG]], TBPA and albumin; only the !!free fraction is active!!, so we measure **FT4** (s11–18).
+# The brake
+When T4 falls, the hypothalamus sends **TRH**, the pituitary sends **TSH**, and the thyroid works harder. When T4 rises, it brakes both by !!negative feedback!!. So TSH moving **opposite** to FT4 means the thyroid itself (peripheral); TSH moving the **same way** means the pituitary or hypothalamus (central) (s19–20).
+# Too fast or too slow
+The hormones set the speed of every cell: heat, oxygen use, glucose, fat and protein burning, plus growth of bone and brain. **Hyperthyroidism** runs too fast (weight loss with appetite, heat, sweating, tremor, tachycardia); **hypothyroidism** slows everything (weight gain, cold, constipation, slow heart, slow mind). A [[goitre]] can appear in both (s21–30).
+# Test, find the cause, treat
+**FT4** says hyper or hypo; ultrasensitive **TSH** says peripheral or central. Antibodies give the cause: **anti-TSH-receptor** for [[Graves' disease]], **anti-thyroglobulin** and **anti-TPO** for [[Hashimoto]]. Hypothyroidism is treated with **T4 once a day**, because its half-life is about one week (s31–37).
+@chain From iodide to the free hormone
+- iodide from food, taken up actively (30×)
+- TPO oxidises I⁻ → I₂ at the apex
+- iodination of thyroglobulin → MIT, DIT
+- coupling by TPO → T3, T4 (still on Tg)
+- endocytosis, lysosomes free T3, T4, rT3
+- blood: TBG, TBPA, albumin · free fraction acts
+- tissues: deiodinase T4 → T3 → nuclear receptors
+@picture The thyroid is the **thermostat** of the house. The pituitary checks the room (T4) and turns the heating knob (TSH). In Graves, a stranger (the antibody) keeps pressing the knob: the house overheats and the pituitary lets go of it (TSH ≈ 0). In Hashimoto, the boiler is broken: the pituitary turns the knob to the maximum (TSH high), but nothing heats.
+@cya
+- Where is the thyroid and what is its functional unit?
+- Give the 7 steps of synthesis. Which enzyme oxidises and iodinates?
+- How does iodide enter? Which hormones leave the cell?
+- Which protein carries most T4? Which fraction acts?
+- Where is most T3 made, and by which enzyme? How much more active is it?
+- What does a high T4 do to TSH? What do TSH, LH, FSH and hCG share?
+- Name 4 actions on tissues and 3 on cells.
+- 5 signs of hyper, 5 of hypo. Why a goitre in both?
+- FT4 high, TSH very low: where is the problem, what is the cause, which test confirms?
+- Why is T4, not T3, given in hypothyroidism?
+@prof
+- JUN23 Q5–Q8 (one case): FT4 ↑ + TSH ↓ = !!hyperthyroidism of peripheral origin!! → first think **Graves** → confirm with **anti-TSH receptor antibodies** → the low TSH is explained by **negative feedback** · ✗NOT anti-TPO (Hashimoto) · ✗NOT pituitary adenoma · ✗NOT positive feedback.
+- MOCK Q3: T4 → T3 in tissues by **deiodinase** · ✗NOT TPO.
+- MOCK Q20 = set Q6: TPO **iodinates thyroglobulin** · Tg is made and **stored** · ✗NOT oxidation by deiodinase · ✗NOT passive transport.
+- MT-K Q5: the pituitary hormone is **TSH** · ✗NOT TRH (hypothalamus), ✗NOT ACTH.
+- MT-K Q7: T3 is mostly made in **tissues**, is **more active**, has **intracellular** receptors · ✗NOT the main secreted hormone.
+- MT-K Q8: secreted = **T3 and T4** · ✗NOT MIT, DIT.
+- Set Q7: T4 = main circulating hormone, its **free** fraction is active · ✗NOT turned into T3 by TPO.
+- Set Q8 ⚠: actions = **growth** and **heat** · ✗NOT fewer adrenergic receptors · ✗NOT lower basal metabolism.
+- Set Q9: TSH = **pituitary**, α chain shared · ✗NOT receptors on the parathyroids.
+- Set Q10: cretinism = **fetal hypothyroidism**, thyroid **agenesis** · ✗NOT cortisol deficiency, ✗NOT menopause.
+@goal draw the 7 synthesis steps, read any FT4/TSH pair, name the cause and the antibody that confirms it, and explain why T4 is the treatment.
+@sec Gland and follicle (slides 3–5)
+key: A vital gland made of follicles: cubic cells around a store of colloid.
+cue: Where? | Vital? | Follicle wall? | Cavity? | Two poles?
+tags: [["sl", "Slides"]]
+- [fc Site] butterfly shape · front of the neck · on the **trachea**, just below the larynx
+- [fc Vital] absence of thyroid hormones is !!not compatible with life!!
+- [fc Follicle] the functional unit · a ball with a wall of **one layer of cubic cells** (thyrocytes) around the **colloid**
+- [fc Thyrocyte] apical pole → colloid · basal pole → blood vessels · rich in rough ER, Golgi, vesicles = very active cells
+@sec Biosynthesis in 7 steps (slides 6–14)
+key: Iodide is trapped actively, TPO fixes it on thyroglobulin and couples the pieces; only T3 and T4 leave the cell.
+cue: Iodide uptake? | Enzyme? | MIT, DIT? | T3, T4? | Reverse T3? | Release? | Recycling?
+tags: [["ex", "asked 4×"]]
+1. **Capture**: iodide from food, taken by !!active transport!! (30× the blood level)
+2. **Oxidation**: TPO turns I⁻ into active iodine at the apex
+3. **Thyroglobulin**: made in ribosomes → ER → Golgi → vesicles → poured into the colloid
+4. **Iodination** by TPO of Tg tyrosines → **MIT**, **DIT** (precursors)
+5. **Coupling** by TPO: **DIT + DIT = T4** · **DIT + MIT = T3** · still bound to Tg
+6. **Release**: Tg taken back by endocytosis, lysosomes free the hormones · MIT/DIT iodine recycled by **deiodinase**
+7. **Secretion**: only !!T3, T4 and reverse T3!! · T4 = **90 %** · part of T4 turned into T3 before leaving
+- [fc Reverse T3] made and secreted, but **inactive**
+fig: S2.1
+@sec Transport and receptors (slides 15–18)
+key: Most hormone in blood is bound and inactive; only the free part acts, and the tissues make the active T3.
+cue: Main carrier? | T3 carrier? | Which fraction acts? | Where is most T3 made? | T3 vs T4? | Receptors?
+tags: [["ex", "asked 3×"]]
+| Carrier | Binds |
+| **TBG** (liver) | the main one · T4, very high affinity |
+| TBPA (prealbumin) | mainly T3 |
+| albumin | non-specific |
+- [fc Free fraction] the only active form → !!measure FT4 and FT3!!
+- [fc Peripheral T3] most T3 is made in **tissues** from T4 by **deiodinase**
+- [fc T3] **10× more active** than T4 · binds receptors more easily
+- [fc Receptors] in the **cytoplasm** and the **nucleus** (gene transcription → enzymes) · each receptor fits one hormone
+fig: S3.1
+@sec Regulation (slides 19–20)
+key: TRH → TSH → T4, and T4 brakes both: TSH moves opposite to T4 when the thyroid itself is sick.
+cue: Low T4? | High T4? | TSH structure? | Why assay the β chain? | What does TSH activate?
+tags: [["ex", "asked 3×"]]
+flow: T4 falls > TRH (hypothalamus) > TSH (pituitary) > !T4 secreted
+- [fc Brake] high T4 → !!negative feedback!! on the hypothalamus and the adenohypophysis → TSH falls
+- [fc TSH] anterior pituitary **glycoprotein** · α chain common with **LH, FSH, hCG** · **specific β chain** → assays target β to avoid false positives
+- [fc Every step] TSH activates all steps: iodide uptake, TPO, thyroglobulin, secretion
+@sec Catabolism (slides 21–22)
+key: The liver conjugates and the kidney deiodinates; the iodine is recycled.
+cue: Liver? | TRIAC, TETRAC? | Kidney? | % of T4 deiodinated?
+tags: [["sl", "Slides"]]
+- [fc Liver] conjugation with sulfuric or glucuronic acid → bile → stool (inactive)
+- [fc Liver, kidney] deamination, decarboxylation, oxidation → **TRIAC**, **TETRAC** · 15 % lost in the stool
+- [fc Kidney] **deiodination**: iodine back to the thyroid, or into the urine · !!80 % of T4 degradation!!
+@sec Biological actions (slides 23–26)
+key: They set the speed of every cell and build bone and brain: every symptom of hyper and hypo comes from here.
+cue: Fertility? | Nerves? | Bone? | Vessels? | Heat? | Metabolism?
+tags: [["ex", "asked 1×"]]
+- [fc Reproduction] thyroid check-up **systematically** asked in a couple's fertility work-up
+- [fc Nervous system] neural structures and more connections → alertness, irritability
+- [fc Bone] promote **GH** secretion: GH → cartilage growth · thyroid hormones → **maturation and ossification**
+- [fc Vessels] !!more adrenergic receptors!! → pulse and systolic pressure ↑
+- [fc Cells] **heat** + O₂ use ↑ · glycolysis, glycogenolysis, lipolysis, **proteolysis** ↑ → negative nitrogen balance
+@sec Hyper and hypo: the signs (slides 27–30)
+key: Hyper = too fast, hypo = too slow; a goitre can appear in both.
+cue: 5 hyper signs? | Sign strongly for hyper? | 5 hypo signs? | Goitre in both: why?
+tags: [["sl", "Slides"]]
+| Hyper | Hypo |
+| weight loss, appetite kept | weight gain |
+| heat intolerance, sweating | cold feeling |
+| irritability, insomnia | slow mind, memory, depression |
+| proptosis · **hand tremor** | puffy eyes, dry skin, hair loss |
+| tachycardia | low heart rate, constipation |
+- [fc Hand tremor] a sign !!strongly in favour!! of hyperthyroidism
+- [fc Goitre] morphology is **not** linked to secretion · hypo: constant TSH drive (iodine lack) · central hyper: TSH excess
+@sec Causes (slides 31–36)
+key: Hyper: Graves first. Hypo: Hashimoto and iodine deficiency.
+cue: Most common hyper? | Its antibody? | Pregnancy? | Amiodarone? | Hashimoto antibodies? | Cretinism?
+tags: [["ex", "asked 2×"]]
+- [cs Graves] !!most common hyper!! · autoimmune: **anti-TSH receptor antibodies** stimulate the gland · more in women
+- [cs Other hyper] toxic adenoma (warm nodule) · toxic multinodular goitre (hot and cold nodules) · pregnancy (TSH receptor binds **hCG**) · TSH-secreting pituitary adenoma (central) · cancer · testicular tumour (pseudo-TSH)
+- [cs Iatrogenic] **amiodarone** (iodine-rich): test **before**, then **every 6 months** · iodinated contrast: test far from the injection
+- [cs Hashimoto] women · autoimmune: **anti-thyroglobulin**, antimicrosomal, **anti-peroxidase** antibodies
+- [cs Other hypo] iodine deficiency (endemic goitre) · TSH receptor mutation · surgery or radiotherapy · central
+- [cs Congenital] agenesis or ectopia → !!cretinism!! (mental retardation) and dwarfism
+box cwp CHECK WITH PROF:
+  > Slide 31 says Graves is "mainly seen in postmenopausal women"; it usually starts in young and middle-aged women ⚠ {bs BEYOND THE SLIDES}.
+@sec Exploration and treatment (slides 36–37)
+key: FT4 = how much, usTSH = where, antibodies = why; treat hypo with T4 once a day.
+cue: Positive diagnosis? | Locate? | Cause? | T3 and T4 half-lives? | Why T4?
+tags: [["ex", "asked 4×"]]
+- [ts FT4] the free, active fraction → !!positive diagnosis!! of hyper or hypo
+- [ts usTSH] ultra-sensitive, detects small changes → **peripheral or central**
+- [ts Antibodies] the **cause**: anti-TSH-R (Graves), anti-Tg and anti-TPO (Hashimoto)
+fig: S7.1
+- [tr Replacement] **T4**: half-life **1 week** (T3: 1 day) → !!once a day!! → better compliance · turned into T3 in the tissues
+@memo
+- Iodide uptake = active · oxidised by TPO · ✗NOT passive · ✗NOT deiodinase.
+- TPO iodinates Tg and couples: DIT+DIT = T4, DIT+MIT = T3.
+- Secreted: T3, T4 (+ inactive rT3), T4 = 90 % · ✗NOT MIT, DIT.
+- T4 → T3 in tissues by deiodinase · T3 10× more active · ✗NOT TPO.
+- TSH = pituitary · TRH = hypothalamus · TSH ↓ in Graves = negative feedback · ✗NOT positive.
+- FT4 ↑ + TSH ↓ = peripheral hyper → Graves → anti-TSH-R · ✗NOT anti-TPO.
+- Hashimoto → anti-Tg, anti-TPO · treat hypo with T4 once a day.
+@trap
+- {tp TRAP} FT4 low with a low TSH = **central** hypothyroidism, not peripheral.
+- {tp TRAP} Deiodinase makes T3 in tissues (and recycles iodine); TPO oxidises and iodinates in the gland.
+- {tp TRAP} Thyroid hormones **increase** adrenergic receptors and basal metabolism.
+- {tp TRAP} A goitre does not tell hyper or hypo.
+- {cl CLINIC} Young woman, weight loss, tremor, FT4 high, TSH very low → Graves → anti-TSH receptor antibodies.
+- {mn MNEMONIC} **F-T-A**: FT4 says how much, TSH says where, antibodies say why.
+@in3 Follicles take iodide actively and TPO builds T4 (90 %) and T3 on thyroglobulin; the tissues turn T4 into the 10× more active T3, and only the free fraction acts. TRH → TSH → T4, braked by negative feedback. **FT4 = how much, usTSH = where, antibodies = why** (Graves: anti-TSH-R; Hashimoto: anti-Tg, anti-TPO); hypothyroidism is treated with T4 once a day.
+@cards
+# Gland and synthesis
+- The functional unit of the thyroid is the {{follicle}}.
+- The follicle cavity contains the {{colloid}}.
+- Iodide enters the thyrocyte by {{active}} transport.
+- The thyroid holds {{30}} times more iodide than the blood.
+- Iodide is oxidised by thyroid {{peroxidase}} (TPO).
+- TPO iodinates the tyrosines of {{thyroglobulin}}.
+- DIT + DIT gives {{T4}}.
+- DIT + MIT gives {{T3}}.
+- Reverse T3 is {{inactive}}.
+- T4 makes {{90}} % of thyroid secretion.
+# Blood and tissues
+- The main carrier of T4 is {{TBG}}.
+- Only the {{free}} fraction of the hormone is active.
+- T4 is turned into T3 in tissues by {{deiodinase}}.
+- T3 is {{10}} times more active than T4.
+- T3 receptors are in the cytoplasm and the {{nucleus}}.
+- The kidney deiodination is {{80}} % of T4 degradation.
+# Regulation and actions
+- TSH is secreted by the {{pituitary}}.
+- TRH is secreted by the {{hypothalamus}}.
+- High T4 lowers TSH by {{negative}} feedback.
+- TSH shares its α chain with LH, FSH and {{hCG}}.
+- TSH assays target the {{β}} chain.
+- Thyroid hormones increase vascular {{adrenergic}} receptors.
+- Thyroid hormones promote the secretion of {{GH}}.
+# Diseases and tests
+- The most common hyperthyroidism is {{Graves}} disease.
+- Graves disease: anti-{{TSH receptor}} antibodies.
+- Hashimoto: anti-thyroglobulin and anti-{{peroxidase}} antibodies.
+- A sign strongly in favour of hyperthyroidism: hand {{tremor}}.
+- On amiodarone, test the thyroid every {{6}} months.
+- Fetal hypothyroidism causes {{cretinism}}.
+- FT4 makes the {{positive}} diagnosis.
+- Ultrasensitive TSH tells central or {{peripheral}}.
+- The half-life of T4 is about one {{week}}.
