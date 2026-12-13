@@ -1,0 +1,141 @@
+@figs F0
+@where Lecture 10 of Pr Kamal, the third organ. A short lecture, but every slide is a classic MCQ: which marker for which heart disease, its kinetics and its pitfalls. Asked in JUN23 Q20–Q23, the mock and the shared set (4×).
+@story
+# Two diseases, one risk
+Biochemical markers explore two heart diseases that are a public health problem in adults: one **acute**, the [[acute coronary syndrome]] (ACS), and one **chronic**, the [[chronic heart failure]]. A third kind of marker is **prognostic**: it measures the **risk** of coronary disease (s3–4).
+# The old markers
+Five markers were used for myocardial infarction: **myoglobin**, **CPK** (creatine phosphokinase), **CK-MB**, **AST** and **LDH**. They are !!not specific!! of the heart, so they are no longer used in routine practice (s5).
+# Troponin for the acute heart
+In ACS a narrowed or blocked coronary artery leaves a zone of heart muscle without blood. **Troponins** T and I are structural proteins of the myocyte's contractile system, with cardiac-specific isoforms (cTnT, cTnI). The !!hypersensitive test!! is positive **2 h** after the chest pain (the classic test after 4 h); the peak comes near the 14th hour, and the level stays high for days (s6–9).
+# BNP for the tired heart
+Chronic heart failure evolves quietly. Stretched **cardiomyocytes** cut **proBNP** into **BNP** and **NT-proBNP**, natriuretic peptides that are **diuretic, natriuretic and vasodilator** (the opposite of renin–angiotensin–aldosterone). They rise in heart failure, but also with age, in women, and in lung or kidney disease; they fall in obese people (s10–11).
+# Which peptide?
+BNP and NT-proBNP have the same diagnostic value. **NT-proBNP** is more practical, but its results are !!disturbed in renal failure!!. Always follow a patient with the **same peptide** in the **same laboratory** (s11).
+# CRP for the risk
+**CRP** is an acute-phase protein made by the **liver** under interleukin-6: it rises 6–7 h after an inflammation starts, peaks at 48–72 h and is normal again after a week. A **low but lasting** CRP (below 10 mg/L), measured only by the **ultrasensitive** test, reflects a dull vascular inflammation: a !!cardiovascular risk!! marker (s12–13).
+@chain Which cardiac marker?
+- chest pain → acute coronary syndrome → troponin (hs: positive at 2 h)
+- breathless, oedema → chronic heart failure → BNP or NT-proBNP
+- healthy patient, risk → ultrasensitive CRP (< 1 low · 1–3 moderate · 3–10 high)
+- old markers (myoglobin, CPK, CK-MB, AST, LDH) → not specific
+@picture Troponin is the **smoke alarm**: it goes off when the heart muscle burns (infarction). BNP is the **pressure gauge** of an overfilled boiler (heart failure): the stretched walls release it to empty the water. Ultrasensitive CRP is the **weather forecast**: a low, lasting smoulder that predicts the storm (coronary risk).
+@cya
+- Which 2 heart diseases do markers explore? What is the 3rd kind of marker?
+- Name the 5 old markers. Why were they dropped?
+- What is a troponin? Which isoforms are cardiac?
+- When is the hypersensitive troponin positive? The classic one? Peak? How long high?
+- Name 4 causes of high troponin outside ACS. Why use the same lab?
+- Where do BNP and NT-proBNP come from? Their 3 effects?
+- When do they rise, besides heart failure? Which factors change them physiologically?
+- BNP or NT-proBNP: which to choose, and what is the pitfall?
+- CRP: who makes it, under what? Its kinetics?
+- How do you read an ultrasensitive CRP for risk?
+@prof
+- JUN23 Q20: the most sensitive and specific marker of infarction = !!troponin!! · ✗NOT AST · ✗NOT BNP · ✗NOT usCRP.
+- JUN23 Q21: chronic heart failure markers = **BNP** and **NT-proBNP** · ✗NOT troponin · ✗NOT CK-MB.
+- JUN23 Q22: natriuretic peptides **rise in heart failure**, **NT-proBNP is disturbed in renal impairment**, **BNP has more constraints** than NT-proBNP · ✗NOT secreted by the kidney.
+- JUN23 Q23: coronary risk = !!ultrasensitive CRP!! · ✗NOT classic CRP · ✗NOT troponin, BNP.
+- MOCK Q18: troponins can rise **outside ACS**, are **structural contractile proteins**, are detected **within 2 h** by the hypersensitive test · ✗NOT markers of chronic heart failure.
+- Set Q25: infarction disturbs **CK-MB** and **troponins** · ✗NOT GGT (liver) · ✗NOT BNP.
+- Set Q26: CRP is made by the **liver**; its ultrasensitive low level is a **prognostic** coronary marker · ✗NOT made by myocardial cells · ✗NOT "low lasting CRP = no risk".
+- Set Q27: hypervolaemia → cardiac cells secrete **BNP** and **NT-proBNP** · ✗NOT AST, troponins (they leak, they are not secreted).
+- Set Q28: natriuretic peptides are **diuretic** · ✗NOT vasoconstrictor · ✗NOT aldosterone-like · ✗NOT anabolic.
+@goal match each heart disease to its marker, give the troponin kinetics, the BNP and NT-proBNP pitfalls, and read an ultrasensitive CRP.
+@sec Three kinds of markers (slides 3–5)
+key: Acute (ACS) → troponin; chronic (heart failure) → BNP; risk → ultrasensitive CRP. The 5 old markers are not specific.
+cue: Acute disease? | Chronic? | Prognostic? | 5 old markers? | Why dropped?
+tags: [["ex", "asked 2×"]]
+- [fc Acute] **acute coronary syndrome** → troponins: more specific than the old markers · diagnosis = troponin + chest pain + abnormal ECG
+- [fc Chronic] **chronic heart failure** (low-noise, progressive) → natriuretic peptides **BNP**, **NT-proBNP**
+- [fc Prognostic] **ultrasensitive CRP** → risk of coronary disease · primary prevention
+- [sg Old markers] **myoglobin** · **CPK** · **CK-MB** · **AST** · **LDH**
+- [fc Why dropped] !!not specific!! of infarction → no longer used in routine
+@sec Troponins (slides 6–9)
+key: Contractile proteins with cardiac isoforms; the hypersensitive test is positive 2 h after the pain.
+cue: What are they? | 3 subunits? | Cardiac isoforms? | hs test? | Classic test? | Peak? | How long? | Other causes? | Same lab?
+tags: [["ex", "asked 3×"]]
+- [fc ACS] alteration of the coronary wall → narrowing or obstruction → chest pain → **infarction** (acute, life-threatening)
+- [fc Nature] !!structural proteins of the contractile system!! of the myocyte · regulate muscle activity · 3 subunits **T, C, I**
+- [fc Troponin T] 2 isoforms: striated muscle and **cardiac (cTnT)**
+- [fc Troponin I] 3 tissue-specific isoforms, including **cardiac (cTnI)**
+- [fc Troponin C] common to all striated muscles · no interest in cardiology
+| Time after chest pain | Troponin |
+| **2 h** | !!hypersensitive test positive!! → early diagnosis |
+| 4 h | classic test positive |
+| about **14 h** | plasma peak |
+| 75–140 h (cTnI) · > 10 days (cTnT) | still high → follow the infarction |
+- [cs Outside ACS] myocarditis · drug toxicity, **chemotherapy** · acute ventricular failure · **pericarditis**
+- [tr Same lab] assays are **not standardised** → follow the patient in the same laboratory
+@sec Natriuretic peptides (slides 10–11)
+key: Cardiomyocytes cut proBNP into BNP and NT-proBNP; they empty water and salt and open the vessels.
+cue: Source? | Precursor? | 3 effects? | Antagonist of? | Rise in? | Physiological changes? | Which to choose? | Pitfall?
+tags: [["ex", "asked 4×"]]
+- [fc Source] mainly secreted by the !!cardiomyocytes!! · cleavage products of **proBNP** · natriuretic peptide family
+- [fc Effects] **diuretic**, **natriuretic**, **vasodilator** · antagonists of the renin–angiotensin–aldosterone–vasopressin system
+- [cs Rise] **heart failure** (fluid overload, high blood pressure) · lung or **renal** insufficiency, cirrhosis, endocrine diseases
+- [fc Physiological] ↑ with **age** and in **women** · inversely proportional to body mass index (↓ in **obese** people)
+- [tr Follow-up] always the **same peptide** in the **same laboratory**
+- [tr Choice] same diagnostic value · **NT-proBNP** more practical · !!but disturbed in renal failure!!
+@sec Ultrasensitive CRP (slides 12–13)
+key: CRP is a liver acute-phase protein; a low but lasting level, seen only by the ultrasensitive test, means cardiovascular risk.
+cue: Who makes CRP? | Under what? | Role? | Rise? | Peak? | Normal again? | Low lasting CRP? | Range of the test? | Risk scale?
+tags: [["ex", "asked 2×"]]
+- [fc CRP] acute-phase protein · made mainly by the !!liver!! under **interleukin-6** · helps phagocytes adhere, activates complement
+- [fc Kinetics] rises **6–7 h** after inflammation starts · peak **48–72 h** · normal (< 6 mg/L) after **1 week**
+- [fc Low and lasting] CRP < 10 mg/L that persists after the inflammation settles → !!cardiovascular risk!! · its exact value grades the risk
+- [ts Ultrasensitive test] measures **0.01 to a few 10 mg/L** · the only way to read these low levels
+| usCRP | Coronary risk |
+| < 1 mg/L | low |
+| 1–3 mg/L | moderate |
+| 3–10 mg/L | high |
+| > 10 mg/L | acute inflammation possible → repeat after **2 weeks** |
+@memo
+- Infarction: troponin = most sensitive and specific · ✗NOT AST, BNP, usCRP.
+- Old markers (myoglobin, CPK, CK-MB, AST, LDH) not specific.
+- hs troponin positive at 2 h · classic at 4 h · peak ~14 h · can rise outside ACS.
+- Troponins = structural contractile proteins · ✗NOT heart failure markers · ✗NOT secreted.
+- Heart failure: BNP, NT-proBNP from cardiomyocytes · ✗NOT the kidney.
+- BNP effects: diuretic, natriuretic, vasodilator · ✗NOT vasoconstrictor, ✗NOT aldosterone-like.
+- NT-proBNP disturbed in renal failure · same peptide, same lab.
+- Coronary risk: ultrasensitive CRP · liver · low lasting CRP = risk · ✗NOT "no risk".
+@trap
+- {tp TRAP} Troponin and AST **leak** from dying cells; BNP and NT-proBNP are **secreted**.
+- {tp TRAP} Only the **ultrasensitive** CRP measures risk; the classic CRP is for inflammation.
+- {tp TRAP} An obese patient has a lower BNP: a "normal" value may hide heart failure.
+- {tp TRAP} A high troponin without chest pain may be myocarditis, pericarditis or chemotherapy.
+- {cl CLINIC} Chest pain for 2 h, ECG changes → hypersensitive troponin now; if negative with the classic test, repeat.
+- {cl CLINIC} Elderly patient with dyspnoea, leg oedema and kidney failure → prefer BNP to NT-proBNP.
+- {mn MNEMONIC} **T for Thrombosis (troponin), B for Breathless (BNP), C for Coronary risk (usCRP)**.
+@in3 Troponins T and I, structural contractile proteins with cardiac isoforms, replaced the 5 non-specific old markers for the acute coronary syndrome: the hypersensitive test is positive 2 h after the pain (classic 4 h), peaks near 14 h and stays high for days. BNP and NT-proBNP, cut from proBNP by stretched cardiomyocytes, are diuretic, natriuretic and vasodilator markers of chronic heart failure; NT-proBNP is practical but disturbed in renal failure. A low but lasting CRP (< 10 mg/L), made by the liver and read only by the ultrasensitive test, marks cardiovascular risk (< 1 low, 1–3 moderate, 3–10 high).
+@cards
+# Markers
+- The acute heart disease explored by markers is the acute {{coronary}} syndrome.
+- The marker of chronic heart failure is {{BNP}} (or NT-proBNP).
+- The prognostic coronary marker is the {{ultrasensitive}} CRP.
+- The old infarction markers were abandoned because they are not {{specific}}.
+# Troponins
+- The most sensitive and specific marker of infarction is {{troponin}}.
+- Troponins are structural proteins of the {{contractile}} system.
+- The cardiac troponin isoforms are cTnT and {{cTnI}}.
+- Troponin {{C}} is of no interest in cardiology.
+- The hypersensitive troponin test is positive {{2}} h after chest pain.
+- The classic troponin test is positive {{4}} h after chest pain.
+- Troponin peaks around the {{14th}} hour.
+- Troponins can rise in myocarditis and {{pericarditis}}.
+- Troponin assays are not {{standardised}}: use the same lab.
+# Natriuretic peptides
+- BNP and NT-proBNP are secreted by {{cardiomyocytes}}.
+- BNP and NT-proBNP are cut from {{proBNP}}.
+- Natriuretic peptides are diuretic, natriuretic and {{vasodilator}}.
+- Natriuretic peptides oppose the renin–angiotensin–{{aldosterone}} system.
+- BNP rises with age and in {{women}}.
+- BNP is lower in {{obese}} people.
+- NT-proBNP is disturbed in {{renal}} failure.
+# CRP
+- CRP is made by the {{liver}}.
+- CRP synthesis is driven by interleukin-{{6}}.
+- CRP peaks 48–{{72}} h after inflammation starts.
+- A persistent CRP below {{10}} mg/L marks cardiovascular risk.
+- An ultrasensitive CRP below {{1}} mg/L means low risk.
+- An ultrasensitive CRP of 3–10 mg/L means {{high}} risk.
+- An ultrasensitive CRP above 10 mg/L is repeated after {{2}} weeks.

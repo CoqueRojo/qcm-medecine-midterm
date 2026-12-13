@@ -570,14 +570,19 @@ section.sec{display:grid;grid-template-columns:200px minmax(0,1fr);background:va
 .sv-l{font:600 13px var(--sans);text-decoration:none;color:var(--acc);border:1px solid var(--line);border-radius:4px;padding:5px 10px}
 .sv-l:hover{border-color:var(--acc)}
 .slbtn{background:var(--card);cursor:pointer;display:inline-block;margin:4px 0 8px}
-.sv-stage{position:relative;background:#0d1b21;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10.5}
-.sv-stage img{max-width:100%;max-height:100%;display:block;user-select:none}
-.sv-b{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:64px;border:0;border-radius:4px;background:rgba(13,27,33,.55);color:#fff;font:400 34px/1 var(--sans);cursor:pointer;z-index:1}
-.sv-b[data-sv="-1"]{left:8px}.sv-b[data-sv="1"]{right:8px}
-.sv-b:disabled{opacity:.15;cursor:default}
-.sv-b:not(:disabled):hover{background:rgba(13,27,33,.85)}
-.sv-bar{display:flex;align-items:center;gap:12px;padding:10px 12px}
-.sv-bar input{flex:1;accent-color:var(--ac,var(--acc))}
+.sv-stage{position:relative;background:#0d1b21;aspect-ratio:16/10;cursor:zoom-in;overflow:hidden}
+/* the picture fills the stage and keeps its shape: no percent heights, which Safari on iPhone and iPad gets wrong */
+.sv-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.sv-stage img:not([src]){visibility:hidden}
+.sv-stage.busy::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:svspin .8s linear infinite}
+@keyframes svspin{to{transform:rotate(360deg)}}
+.sv-msg{position:absolute;left:12px;right:12px;top:50%;transform:translateY(-50%);color:#fff;text-align:center;font-size:14px}
+.sv-b{flex:none;width:40px;height:36px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font:500 24px/1 var(--sans);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.sv-b.sv-fs{font-size:19px}
+.sv-b:disabled{opacity:.3;cursor:default}
+.sv-b:not(:disabled):hover{border-color:var(--acc)}
+.sv-bar{display:flex;align-items:center;gap:10px;padding:8px 10px}
+.sv-bar input{flex:1;min-width:40px;accent-color:var(--ac,var(--acc))}
 .sv-n{font-size:13.5px;color:var(--muted);white-space:nowrap}
 .cbtn{display:inline-flex;align-items:center;gap:6px}
 .cbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4}
@@ -586,24 +591,44 @@ section.sec{display:grid;grid-template-columns:200px minmax(0,1fr);background:va
 .course-h{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:14px;border-bottom:1px solid var(--line);background:var(--card)}
 .course-h .sp{flex:1}
 .course-b{padding:10px;overflow:auto;flex:1}
-@media (min-width:1100px){
+.course .sv-top{flex-wrap:nowrap}
+.course .sv-f{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.course .sv-l{white-space:nowrap}
+/* computers and tablets held sideways: the course on the right of the questions */
+@media (min-width:1100px), (min-width:900px) and (orientation:landscape){
   .course{top:57px;right:0;bottom:0;width:min(46vw,760px);border-left:1px solid var(--line)}
+  .course-b{padding:10px}
   body.with-course main{margin-left:max(18px,calc((100vw - min(46vw,760px) - 960px)/2));margin-right:min(46vw,760px)}
   body.with-course .nav{right:min(46vw,760px)}
 }
-@media (max-width:1099px){
-  .course{left:0;right:0;bottom:66px;height:46vh;border-top:2px solid var(--ink);box-shadow:0 -10px 30px -12px rgba(0,0,0,.35)}
-  .course{height:46vh}
-  .course-h{padding:6px 10px}
-  .course-b{padding:0;display:flex}
-  .course .sv{display:flex;flex-direction:column;flex:1;min-height:0;border:0;border-radius:0}
-  .course .sv-top{padding:6px 10px;gap:6px}
-  .course .sv-f{font-size:13px;flex-basis:100%}
-  .course .sv-l{padding:3px 8px;font-size:12.5px}
-  .course .sv-stage{aspect-ratio:auto;flex:1;min-height:0}
-  .course .sv-bar{padding:6px 10px}
-  body.with-course main{padding-bottom:50vh}
+/* phones and tablets held upright: the course as a sheet above the bottom buttons, only as tall as the slide */
+@media (max-width:1099px) and (orientation:portrait), (max-width:899px){
+  .course{left:0;right:0;bottom:var(--navh,66px);border-top:2px solid var(--ink);box-shadow:0 -10px 30px -12px rgba(0,0,0,.35);max-height:calc(100dvh - 140px)}
+  .course-h{padding:4px 6px 4px 12px;font-size:13px}
+  .course-h b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .course-h .btn{padding:4px 10px;min-height:0}
+  .course-b{padding:0;overflow:visible;flex:none}
+  .course .sv{border:0;border-radius:0}
+  .course .sv-top{padding:4px 8px;gap:6px;flex-wrap:nowrap}
+  .course .sv-top .sp{display:none}
+  .course .sv-f{flex:1;min-width:0;font-size:12.5px;font-weight:500;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .course .sv-pick{flex:1;min-width:0;padding:3px 6px}
+  .course .sv-l{padding:3px 8px;font-size:12px;white-space:nowrap}
+  .course .sv-stage{aspect-ratio:auto;height:min(58vw,34vh,34dvh)}
+  .course .sv-bar{padding:4px 8px;gap:8px}
+  .course .sv-b{height:32px;width:38px}
+  body.with-course main{padding-bottom:calc(var(--cph,50vh) + 90px)}
 }
+/* full screen slide */
+.svfs{position:fixed;inset:0;z-index:60;background:#000;display:flex;flex-direction:column;touch-action:pinch-zoom}
+.svfs-top{display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;color:#fff;font-size:14px}
+.svfs-top .sp{flex:1}
+.svfs-x{width:44px;height:40px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.svfs-img{flex:1;min-height:0;position:relative}
+.svfs-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-select:none}
+.svfs-bar{display:flex;justify-content:center;gap:24px;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.svfs .sv-b{width:64px;height:44px;background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+body.fs-open{overflow:hidden}
 
 /* ---------- home: logo band + chapter board ---------- */
 .brand img{height:26px;width:auto;display:block}
@@ -995,6 +1020,14 @@ html,body{overflow-x:clip}                                                      
 .nomatch{background:var(--warntint);color:#5c3d05;border-radius:4px;padding:10px 12px;margin:0 0 12px;font-size:14.5px}
 [data-theme=dark] .inapp,[data-theme=dark] .nomatch{background:#3a2c10;color:#f3dfb4}
 [data-theme=dark] .inapp b{color:#ffe6ad}
+
+/* ---------- account save note (end of a QCM) ---------- */
+.saved{display:flex;align-items:center;gap:8px;justify-content:center;margin:12px auto 0;max-width:640px;font-size:13.5px;color:var(--muted);text-align:left;min-height:20px}
+.saved:empty{display:none}
+.saved svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.saved.ok{color:var(--ok,#1f7a4d)}
+.saved.bad{color:var(--bad)}
+.resume.last .go{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 
 /* AI questions and clinical cases (Dec 2026): one reason per option, key points, midterm links */
 .expl ul.why{list-style:none;padding:0;margin:8px 0 6px;display:grid;gap:5px}

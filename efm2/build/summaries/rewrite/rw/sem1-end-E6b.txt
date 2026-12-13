@@ -1,0 +1,173 @@
+@figs S1.2
+@where E6a was high sugar for days (ketoacidosis). This chapter is high sugar for **years**: it slowly damages the vessels, the tiniest and the biggest. The JAN23 patient of E6a comes back here with his feet (Q22–23).
+@story
+# Small vessels, big vessels
+In the **small** vessels the capillary basement membrane thickens: [[microangiopathy]] (eye, kidney, nerve). In the **big** arteries atherosclerosis speeds up: [[macroangiopathy]] (heart, brain, legs). Micro is driven by glucose, BP and genetics; macro adds lipids, smoking, obesity, insulin resistance and inflammation (s40–41, 72).
+# The eye
+High sugar closes the retinal vessels; the ischaemic retina grows fragile new vessels. Stages: non-proliferative, pre-proliferative, !!proliferative!!. Vision stays **normal** until a vitreous haemorrhage or a retinal detachment, so every diabetic gets a **dilated fundus** even without symptoms (s42–45).
+# The kidney
+Silent too. Found on the yearly check-up, by oedema or a nephrotic syndrome, by hypertension or by proteinuria on the strip. Screen with the **urine albumin/creatinine ratio** (morning spot) and the blood creatinine with **eGFR**; KDIGO stages G1–G5 and A1–A3 (s61–66).
+# The nerves
+Nerve ischaemia + segmental demyelination slow conduction. The commonest form is a **bilateral sensory polyneuropathy** of the feet: tingling, numbness, lost vibration and ankle reflexes. Same frequency in type 1 and 2, and **15–40× more amputations**. Test it with the !!10 g monofilament, the 128 Hz tuning fork and the reflexes!! (s46–54, 56).
+# The foot
+The **neuropathic foot** is !!warm!!, dry with hyperkeratosis, with claw or hammer toes; the patient does not feel a wound, so it becomes an ulcer. The ischaemic foot of **peripheral artery disease** is cold and pale, with lost pulses: test it with the pulses and the **ABI**. Charcot foot = fractures in an insensitive foot → cubic foot (s57–59, 67–68).
+# Autonomic nerves and big arteries
+Autonomic neuropathy: orthostatic hypotension, resting tachycardia, gastroparesis, bladder atony, erectile dysfunction and !!silent myocardial ischaemia!!. Coronary pain is often atypical (epigastric, dyspnoea); stroke is mostly ischaemic and can reveal diabetes (s49, 60, 70–77).
+@chain From years of high sugar to amputation
+- chronic hyperglycaemia damages the small vessels of the nerves
+- polyneuropathy: the feet lose pain and touch
+- a shoe or a stone hurts the foot without pain
+- painless ulcer, then infection
+- with arterial disease too: gangrene → amputation
+@picture Sugar is sand in the plumbing. In the thin pipes (eye, kidney, nerve) it clogs them silently; in the big pipes (heart, brain, legs) it speeds up the rust. A foot without feeling is a house without a fire alarm.
+@cya
+- Name the 3 micro- and 3 macrovascular complications. What defines each?
+- Why screen the retina? Stages? What does the eye exam include?
+- How do you screen the kidney? KDIGO G and A stages?
+- 3 forms of neuropathy? Its 2 mechanisms?
+- 3 bedside tests? DN4 and Toronto cut-offs?
+- Neuropathic vs ischaemic foot: temperature, skin, pulses, test?
+- Charcot foot?
+- Autonomic signs? Orthostatic hypotension test?
+- Coronary disease in diabetes: how does it present? Which tests?
+- Stroke in diabetes?
+@prof
+- JAN23 Q22 (same 54-year-old: hot feet, toe deformity, dry skin with hyperkeratosis): **diabetic neuropathy** because of the **deformities**, the **hot feet**, the **dry skin and hyperkeratosis**; ✗NOT peripheral arterial disease.
+- JAN23 Q23 (confirm it): **10 g monofilament**, **128 Hz tuning fork**, **reflexes**; ✗NOT the ankle–brachial index, ✗NOT the pulses (they test the arteries).
+@goal list the micro- and macrovascular complications, screen each one, and tell a neuropathic foot from an ischaemic one.
+@sec Two families of complications (slides 40–41, 72, 78)
+key: Small vessels = thickened capillary basement membrane (eye, kidney, nerve). Big vessels = accelerated atherosclerosis (heart, brain, legs).
+cue: Micro: mechanism and 3 organs? | Macro: mechanism and 3 territories? | Risk factors of each?
+tags: []
+| Microvascular | Macrovascular |
+| thickening of the !!capillary basement membrane!! | an !!accelerated atherosclerosis!! |
+| **retinopathy** · **nephropathy** · **neuropathy** | **coronary disease** (↑ infarction) · **stroke** · **peripheral artery disease** (gangrene) |
+- [cs Micro risk factors] **glucose** · **BP** · genetics
+- [cs Macro risk factors] glucose · BP · genetics + **lipids** · **smoking** · **insulin resistance** · **obesity** · inflammation
+box cwp CHECK WITH PROF:
+  > Slide 40 also lists "cardiomegaly with heart failure" under the microvascular complications; slide 71 puts heart failure with coronary disease.
+@sec Retinopathy (slides 42–45)
+key: Retinal vessels close → ischaemia → fragile new vessels. Vision stays normal for a long time, so screen with the fundus.
+cue: Mechanism? | 3 stages? | When does vision fall? | History and eye exam?
+tags: [["sl", "Slides"]]
+flow: hyperglycaemia > occlusion of retinal vessels > retinal ischaemia > !reactive new vessels
+- [ts Stages] **non-proliferative** (microaneurysms, haemorrhages, hard exudates) → **severe / pre-proliferative** → !!proliferative!! (growth of abnormal vessels)
+- [fc Discovery] poor signs or **asymptomatic** → screening · vision usually !!normal until a vitreous haemorrhage or a retinal detachment!!
+- [ts History] diabetes history · glycaemic control (**HbA1c**) · blood pressure control · other chronic complications
+- [ts Eye exam] visual acuity with and without correction · intraocular pressure (**glaucoma**) · iris and lens (**rubeosis iridis**, **cataract**) · vitreous and !!fundus after pupil dilation!! ± retinal angiography
+@sec Nephropathy (slides 61–66)
+key: Silent: found on the yearly check-up. Screen with the urine albumin/creatinine ratio and the blood creatinine/eGFR.
+cue: 4 circumstances of discovery? | Exam? | 3 tests? | G stages? | A stages?
+tags: [["sl", "Slides"]]
+- [fc Discovery] **systematic annual check-up** (or another micro/macro complication) · oedema, **nephrotic syndrome** · **hypertension** · proteinuria on a **urine strip**
+- [ts History and exam] type and duration of diabetes · urinary infections · glycaemic control · exam: often **asymptomatic**, oedema, hypertension, urine strip
+- [ts Tests] !!albumin/creatinine ratio (ACR)!! on an early-morning spot urine · 24-h urine collection · serum **creatinine** + **eGFR**
+| GFR stage (ml/min/1.73 m²) | Albuminuria (ACR) |
+| G1 ≥ 90 normal or high · G2 60–89 mildly ↓ | **A1 < 30 mg/g**: normal to mildly ↑ |
+| G3a 45–59 · G3b 30–44 | **A2 30–300 mg/g**: moderately ↑ |
+| G4 15–29 severely ↓ · !!G5 < 15 = kidney failure!! | **A3 > 300 mg/g**: severely ↑ |
+@sec Neuropathy: forms and mechanism (slides 46–49)
+key: Nerve ischaemia + segmental demyelination. Same frequency in type 1 and 2. It leads to amputations, so detect it early.
+cue: 2 mechanisms? | 3 forms? | Polyneuropathy signs? | Amputation risk?
+tags: []
+flow: hyperglycaemia > ischaemia of the vessels of the nerves + segmental demyelination (Schwann cells) > !slow nerve conduction
+- [fc Facts] heterogeneous · peripheral and autonomic forms can be **subclinical** · **same frequency in T1 and T2** · 1 million amputations a year · !!15–40× more lower-limb amputations!! · early detection and prevention
+- [sg Polyneuropathy] **bilateral, sensory**: paraesthesia, numbness, tingling · ↓ pain, temperature, light touch, two-point discrimination, **vibration** · !!↓ ankle and knee reflexes!!
+- [sg Mononeuropathy] one **mixed nerve trunk**: loss of sensation, pain, motor weakness
+- [sg Amyotrophy] weakness, wasting and **severe pain** of the pelvic girdle and thigh muscles
+@sec Neuropathy: testing (slides 50–54, 56)
+key: History + scores, then the bedside tests: monofilament, tuning fork, reflexes, temperature, pinprick.
+cue: Symptoms to ask? | 5 bedside tests? | DN4 cut-off? | Toronto ranges?
+tags: [["ex", "asked 1×"]]
+- [ts History] pain, numbness, tingling, weakness, ataxia, upper-limb symptoms · **DN4** questionnaire, **Toronto** score · autonomic signs: skin dryness, hyperkeratosis, loss of sweating
+- [ts Bedside] !!10 g monofilament!! · !!128 Hz tuning fork!! (vibration) · !!reflexes!! · temperature · pinprick
+- [ts DN4] 10 items: burning, painful cold, electric shocks · tingling, pins and needles, numbness, itching · ↓ touch, ↓ prick · brushing → !!≥ 4/10 = neuropathic pain!!
+- [ts Toronto] symptoms (foot pain, numbness, tingling, weakness, ataxia, upper limb) + reflexes (knee, ankle) + sensory tests (pinprick, temperature, light touch, vibration, position) → **0–19**
+| Toronto score | Meaning |
+| ≤ 5 | no neuropathy |
+| 6–8 | mild |
+| 9–11 | moderate |
+| **≥ 12** | **severe** |
+@sec The diabetic foot (slides 55, 57–59, 67–68)
+key: Warm foot = nerve problem (monofilament). Cold foot = artery problem (pulses, ABI).
+cue: 5 features of the neuropathic foot? | PAD signs and tests? | Charcot foot? | Foot care?
+tags: [["ex", "asked 1×"]]
+fig: S7.1
+| | Neuropathic foot | Ischaemic foot (PAD) |
+| temperature | !!hot!! | **cool**, pallor, cyanosis |
+| skin | **dry**, **hyperkeratosis** | hair loss, atrophy, brittle slow-growing nails |
+| shape | **claw / hammer toes** | — |
+| pulses | present | !!lost!! (dorsalis pedis, posterior tibial) · bruit |
+| test | **monofilament**, tuning fork, reflexes | **ABI**, arterial Doppler; CT angiography / MRA before angioplasty or bypass |
+| end | painless **ulcer** | **gangrene** |
+- [sg Charcot] severe old neuropathy + an **injury** → bone fractures → gross deformity, !!cubic foot!!
+- [tr Foot care] clean the feet daily, moisturising lotion · **look at the feet every day** (a mirror for the sole): redness, cuts, swelling, blisters · check the shoes for tears and sharp edges
+figrow: X1.1, X1.2
+box clin THE JAN23 CASE:
+  > Hot feet + toe deformity + dry skin with hyperkeratosis → **diabetic neuropathy** (Q22). Confirm with the **monofilament, tuning fork and reflexes**, not the ABI or the pulses (Q23).
+@sec Autonomic neuropathy (slides 49, 60)
+key: The nerves of the organs fail, including the heart's pain alarm.
+cue: Cardiac signs? | Orthostatic test? | Gut, bladder, sex, skin?
+tags: []
+- [sg Cardiac] **resting tachycardia** · cardiac denervation: !!silent myocardial ischaemia!! · **orthostatic hypotension**
+- [ts Orthostatic test] BP lying, then standing for **3 minutes**: a fall in systolic and/or diastolic BP (see the box)
+- [sg Gut, bladder, sex] **gastroparesis** · diabetic diarrhoea · **bladder atony** · erectile dysfunction
+- [sg Skin, legs] loss of sweating · vasomotor instability of the lower limbs
+box cwp CHECK WITH PROF:
+  > Slide 60 says a fall of **30 mmHg** systolic and/or 10 mmHg diastolic. The usual threshold, used in the adrenal chapter (Schellong test, E4b), is **≥ 20 mmHg** systolic or ≥ 10 diastolic ⚠.
+@sec Coronary disease and stroke (slides 70–77)
+key: In diabetics heart disease is often atypical or silent, so look for it. Stroke is mostly ischaemic and can reveal diabetes.
+cue: How does CAD present? | History and tests? | Stroke: 2 ways it relates to diabetes? Tests?
+tags: []
+- [sg Coronary] !!atypical pain!!: epigastric ache, exertional dyspnoea, palpitations, lipothymia · typical pain **uncommon** · **silent ischaemia** · acute diabetic complication or glycaemic imbalance · heart failure
+- [ts Coronary work-up] history: age, sex, family history, CV risk factors, the pain, other macroangiopathies · exam: rule out other chest pain, heart and vessel auscultation · **ECG**, **troponin**, coronary angiography
+- [sg Stroke] more frequent in diabetics, **ischaemic +++** · can !!reveal diabetes!! or trigger a DKA that reveals it
+- [ts Stroke work-up] ECG · echocardiography / stress test · coronary angiogram · **carotid Doppler** · CT scan
+@memo
+- Micro = basement membrane: eye, kidney, nerve · macro = atherosclerosis: heart, brain, legs.
+- Retinopathy: vision normal until haemorrhage or detachment → dilated fundus.
+- Nephropathy: yearly ACR (morning spot) + creatinine/eGFR · A1 < 30, A2 30–300, A3 > 300 mg/g.
+- Neuropathy: same in T1 and T2 · 15–40× amputations.
+- Tests: monofilament 10 g · tuning fork 128 Hz · reflexes · DN4 ≥ 4/10 · Toronto ≥ 12 severe.
+- Neuropathic foot = hot, dry, hyperkeratosis, claw toes · ✗NOT cold.
+- ABI and pulses test the arteries · ✗NOT the nerves.
+- Diabetic heart: atypical or silent ischaemia.
+@trap
+- {tp TRAP} Deformities and hyperkeratosis point to neuropathy, not to arterial disease.
+- {tp TRAP} The ABI is for PAD; to confirm neuropathy use the monofilament, tuning fork and reflexes.
+- {tp TRAP} Normal vision does not rule out retinopathy.
+- {cl CLINIC} A diabetic with epigastric pain or sudden dyspnoea → ECG and troponin: it may be a silent infarction.
+- {bs BEYOND THE SLIDES} Usual foot advice also says: never walk barefoot, wear wide shoes, cut the nails straight, see a podiatrist for hyperkeratosis.
+@in3 Years of high sugar thicken the capillary walls (retina, kidney, nerve) and speed up atherosclerosis (heart, brain, legs); most of these are silent, so screen: dilated fundus, urine ACR and eGFR every year, feet at every visit. Neuropathy gives a warm, dry, deformed foot with painless ulcers, confirmed by the monofilament, the tuning fork and the reflexes; peripheral artery disease gives a cold foot without pulses, tested with the ABI. Autonomic neuropathy and atypical coronary pain hide heart attacks, and stroke is mostly ischaemic.
+@cards
+# Two families
+- Microangiopathy = thickening of the capillary {{basement membrane}}.
+- The 3 microvascular complications: retinopathy, nephropathy, {{neuropathy}}.
+- Macroangiopathy = accelerated {{atherosclerosis}}.
+- PAD in diabetes can end in {{gangrene}}.
+# Eye and kidney
+- Diabetic retinopathy: vision stays {{normal}} until a haemorrhage or detachment.
+- The most severe retinopathy stage is {{proliferative}}.
+- The retina is examined after pupil {{dilation}}.
+- Rubeosis {{iridis}} is looked for in the eye exam.
+- Nephropathy screening: urine {{albumin/creatinine}} ratio.
+- KDIGO A3 albuminuria = ACR above {{300}} mg/g.
+- KDIGO G5 = GFR below {{15}} ml/min.
+# Neuropathy
+- Diabetic neuropathy has the same frequency in type 1 and type {{2}}.
+- Diabetics have {{15–40}}× more lower-limb amputations.
+- The monofilament test uses {{10}} g.
+- Vibration is tested with a {{128}} Hz tuning fork.
+- DN4: neuropathic pain if the score is ≥ {{4}}/10.
+- Toronto score ≥ {{12}} = severe neuropathy.
+- Amyotrophy is a painful wasting of the {{thigh}} and pelvic muscles.
+# Foot
+- The neuropathic foot is {{hot}}, dry, with hyperkeratosis.
+- The ischaemic foot is cold, with lost {{pulses}}.
+- PAD is confirmed by the ankle–{{brachial}} index.
+- Charcot arthropathy gives a {{cubic}} foot.
+# Autonomic and macro
+- Cardiac autonomic neuropathy causes silent myocardial {{ischaemia}}.
+- Orthostatic hypotension: BP lying, then after {{3}} minutes standing.
+- Typical angina is {{uncommon}} in diabetics.
+- Stroke in diabetics is mostly {{ischaemic}}.

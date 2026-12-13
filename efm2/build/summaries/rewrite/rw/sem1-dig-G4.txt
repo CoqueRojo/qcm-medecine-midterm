@@ -1,0 +1,157 @@
+@figs F0, F1
+@where After the oesophagus (G2, G3), the stomach throws everything back. Vomiting is a **symptom, not a disease**: the cause can be the gut, the brain, hormones, a drug or a pregnancy. A vomiting tear (Mallory-Weiss) leads to GI bleeding (G5). Asked 4 times (JAN23 Q3, MT23 Q2, Q9, MT25 Q6).
+@story
+# Two words, two things
+[[Nausea]] is the unpleasant, subjective feeling of the urge to vomit. [[Vomiting]] (emesis) is the !!forceful expulsion!! of the stomach content through the mouth, usually after nausea: an **active** act, with violent contractions of the abdominal muscles, the diaphragm and the respiratory muscles (s3–4).
+# Not the same as reflux
+In [[regurgitation]] the stomach content flows back to the mouth **without effort and without nausea**; in the [[rumination syndrome]] food comes back to the mouth again and again, also without nausea. So first ask: is there effort and nausea? (s22)
+# One centre, many doors
+Four triggers: **gut irritation**, the **vestibular** system, the **higher cortical centres** and the [[chemoreceptor trigger zone]] (CTZ), stimulated by drugs or toxins. They activate the vomiting centre and the abdominal vagal afferents → strong contraction of the diaphragm and abdominal muscles + relaxation of the LES. So vomiting is !!not always digestive!! (s7).
+# The questions that find the cause
+Age, history, **drugs**, toxins, travel, similar cases, and in a woman the !!last period and contraception!!. Then the vomiting itself: acute or chronic, when (morning, early or late after meals), how often, how much, and **what comes out**: food, bile, blood or a faecal smell (s8–10).
+# Examine, then look for alarm signs
+Look for **dehydration** and take pulse, BP and temperature. Loud bowel sounds suggest an obstruction, absent sounds an ileus; headache with papilloedema suggests raised intracranial pressure. Alarm signs need tests now (s11–14).
+# Tests and complications
+Blood count, **electrolytes**, kidney function, glucose, **pregnancy test** in women of reproductive age, thyroid, urine ketones; endoscopy or imaging if needed. Repeated vomiting gives dehydration, hypokalaemia, [[metabolic alkalosis]], a [[Mallory-Weiss]] tear, a [[Boerhaave]] rupture or an aspiration pneumonia (s15–31).
+@chain Vomiting, step by step
+- effort and nausea? (not regurgitation)
+- history: drugs, period, timing, content
+- exam: dehydration, abdomen, nervous system
+- alarm signs? → tests
+- cause: digestive or not, and complications
+@picture The vomiting centre is a **fire alarm** in the brainstem. Smoke in the kitchen (the gut), a shaking house (the inner ear), poison in the air (the CTZ) or panic (the higher brain): any of them rings the same bell. When it rings, do not run only to the kitchen; check every room.
+@cya
+- Define nausea and vomiting. Vomiting vs regurgitation vs rumination?
+- The 4 triggers? What does the CTZ sense? The 2 motor effects?
+- What do you ask about the patient? About the vomiting?
+- What do morning, early, late and during-meal vomiting suggest?
+- What does each content suggest (clear, food, bile, blood, feculent)?
+- 3 signs of dehydration? Loud vs absent bowel sounds? Neuro signs?
+- 8 alarm signs?
+- First lab tests? When endoscopy, ultrasound, CT, ECG?
+- 4 acute digestive causes and 4 non-digestive ones? 4 chronic ones?
+- 3 families of complications? Mallory-Weiss vs Boerhaave?
+@prof
+- JAN23 Q3 (all correct EXCEPT): the **CTZ** matters for drugs, uraemia; vomiting = abdominal wall contraction; a **pregnancy test** for all women of reproductive age; FALSE: "it always indicates a GI disorder".
+- MT23 Q2 (same idea): repeated vomiting → **dehydration**, electrolyte disorders; CTZ; pregnancy test ⚠ (see the box on reversed peristalsis).
+- MT25 Q6: **regurgitation = passive**, without effort · **vomiting = active**, forceful; ✗NOT "nausea is a passive return", ✗NOT "retching is the expulsion of a large amount".
+- MT23 Q9 (small bowel obstruction, all EXCEPT): pain, vomiting, dilated loops, no flatus are true; FALSE: **hypoactive** bowel sounds (they are hyperactive).
+- Conclusion: digestive causes are the most frequent, but !!extra-digestive causes must not be overlooked!!.
+@goal tell vomiting from regurgitation, take the history, read the timing and content, find the alarm signs, order the first tests, and list the causes and complications.
+@sec Definitions (slides 3–5, 22)
+key: Vomiting = active and forceful, usually after nausea. Regurgitation and rumination = passive, without nausea.
+cue: Define nausea. | Define vomiting. | Regurgitation? | Rumination?
+tags: [["ex", "asked 2×"]]
+| Word | What it is |
+| **nausea** | unpleasant, subjective urge to vomit, from the gut or the brain |
+| **vomiting** (emesis) | !!active, forceful!! expulsion of stomach content through the mouth, usually after nausea · contraction of abdominal muscles, diaphragm, respiratory muscles |
+| **regurgitation** (GER) | backflow of stomach content into the oesophagus and mouth !!without effort, without nausea!! |
+| **rumination** | repeated return of food from the stomach to the mouth, without nausea |
+- [fc Frequency] one of the most common GI complaints · several aetiologies · can signal a digestive disease or a problem elsewhere (neurological, systemic)
+@sec Mechanism (slide 7)
+key: Four triggers → the vomiting centre → muscles contract and the LES relaxes.
+cue: The 4 triggers? | What does the CTZ sense? | The 2 motor effects?
+tags: [["ex", "asked 2×"]]
+- [cs Triggers] **GI irritation** · **vestibular** disturbances · **higher cortical centres** · !!CTZ stimulated by drugs or toxins!!
+flow: trigger > vomiting centre activated > abdominal vagal afferents activated > !forceful ejection through the mouth
+- [fc Effectors] **strong contraction** of the diaphragm and abdominal muscles + !!relaxation of the lower oesophageal sphincter!!
+box cwp CHECK WITH PROF:
+  > The MT23 Q2 key marks "reversed peristalsis of the stomach plays a major role" as the false answer; the slides only give the muscle contraction and the LES relaxation ⚠.
+@sec History (slides 8–10)
+key: Who is the patient, and what does the vomiting look like? Timing and content point to the level.
+cue: 7 things about the patient? | 6 features of the vomiting? | Timing? | Content?
+tags: [["ex", "asked 1×"]]
+- [fc Patient] age · medical and surgical history (digestive) · **drugs** (type, dose, last intake) · toxic substances · recent travel · similar cases in contacts · !!last period + contraception!!
+- [sg Vomiting] onset and duration (acute **< 2 weeks**, chronic **> 3 weeks**, recurrent) · spontaneous or induced · frequency · content · volume (mild, moderate, abundant) · triggers and relief (diet, head position)
+- [sg Impact] appetite, hydration, **weight loss**, general condition
+| Timing | Think of |
+| **morning** | pregnancy, alcohol dependence |
+| early after meals | gastric emptying problem, gastroparesis |
+| !!late after meals!! | duodenal or **pyloric obstruction** |
+| during meals | psychogenic |
+---
+| Content | Think of |
+| clear fluid | acid reflux, regurgitation |
+| undigested food | gastric emptying disorder, gastroparesis |
+| bile (green, yellow) | bile reflux, duodenal obstruction |
+| blood (**haematemesis**) | !!active upper GI bleeding!! (G5) |
+| feculent (faecal odour) | !!severe bowel obstruction!! |
+@sec Associated signs and examination (slides 11–13)
+key: Dehydration first, then the abdomen, then the nervous system.
+cue: 3 dehydration signs? | Hyperactive vs absent bowel sounds? | Papilloedema? | Other signs?
+tags: [["ex", "asked 2×"]]
+- [sg Associated] nausea · abdominal pain · diarrhoea · myalgia · fever · **headache, photophobia** (meningeal) · altered consciousness
+- [sg General] !!dehydration!!: dry mucous membranes, reduced skin turgor, sunken eyes · heart rate, blood pressure, respiratory rate · temperature
+- [sg Abdomen] distension, scars · tenderness, masses · !!hyperactive sounds → obstruction!! · **absent sounds → ileus** · dullness: ascites, mass
+- [sg Neuro] headache + **papilloedema** → raised intracranial pressure · confusion, dizziness, **nystagmus** → central nervous system
+- [sg Other] heart failure signs if a cardiac cause is suspected · lymph nodes (infection, malignancy)
+@sec Alarm signs and tests (slides 14–19)
+key: Tests look for the cause, detect complications and guide treatment; choose them by the suspected cause.
+cue: 10 alarm signs? | First lab tests? | Endoscopy for what? | Imaging? | ECG when?
+tags: [["ex", "asked 2×"]]
+- [sg Alarm] persistent vomiting, cannot drink · severe or progressive pain · haematemesis · fever · neurological signs · dehydration · weight loss · !!bilious or feculent → obstruction!! · elderly · immunocompromised
+- [ts Labs] CBC · **electrolytes** (Na, K, Cl, HCO₃) · renal function · glucose (DKA) · !!pregnancy test (hCG) in women of reproductive age!! · thyroid tests · urine ketones
+- [ts Endoscopy] suspected mucosal lesion, obstruction, upper GI bleeding, oesophagitis · biopsies · finds ulcers, erosions, masses, signs of chronic GERD or Barrett
+- [ts Imaging] **ultrasound**: gallbladder, liver, pancreas, kidneys · **CT** if obstruction, perforation or pancreatitis
+- [ts Other] **ECG** if hypokalaemia (arrhythmia risk) · brain CT · endocrine or toxic tests
+@sec Causes (slides 23–26)
+key: Think digestive first, but always check the brain, the metabolism, drugs and pregnancy.
+cue: 4 acute digestive causes? | Non-digestive: metabolic, neuro, heart, pregnancy? | 4 chronic digestive causes? | Chronic non-digestive?
+tags: [["ex", "asked 1×"]]
+- [cs Acute digestive] **gastroenteritis**, food poisoning · surgical: peritonitis, appendicitis, cholecystitis, !!intestinal obstruction!! · pancreatitis, biliary colic, peptic ulcer, gastritis (NSAIDs)
+- [cs Acute non-digestive] metabolic: **DKA**, adrenal crisis, hyperthyroidism, hypercalcaemia · neurological: raised ICP, meningitis, migraine, vestibular · !!myocardial infarction!!, aortic dissection · sepsis, pyelonephritis · pregnancy: **hyperemesis gravidarum** · hypokalaemia, hyponatraemia · drugs, alcohol · anxiety, bulimia
+- [cs Chronic digestive] **pyloroduodenal stenosis** · GERD · !!gastroparesis (diabetes)!! · chronic pancreatitis · irritable bowel syndrome · intestinal pseudo-obstruction · coeliac disease · gastric cancer
+- [cs Chronic non-digestive] uraemia (kidney failure) · hyperthyroidism, Addison · migraine, brain tumour, chronic raised ICP · long-term drugs, alcohol · psychogenic
+@sec Complications (slides 28–31)
+key: Fluid and salt losses, tears of the oesophagus, and the lungs.
+cue: 4 hydro-electrolytic? | Mallory-Weiss vs Boerhaave? | Infectious?
+tags: [["ex", "asked 2×"]]
+- [sg Hydro-electrolytic] **dehydration** · !!hypokalaemia!! · hyponatraemia · **metabolic alkalosis**
+- [sg Mallory-Weiss] forceful vomiting → mucosal **tear** at the junction of the oesophagus and stomach → bleeding
+- [sg Boerhaave] sudden rise of intra-abdominal pressure → !!full rupture of the oesophagus!!, content leaks into the mediastinum · life-threatening
+- [sg Aspiration pneumonia] inhaled stomach content → fever, cough, difficult breathing
+@memo
+- Vomiting = active, forceful, usually after nausea · regurgitation = passive, no effort, no nausea.
+- 4 triggers: gut, vestibular, cortex, CTZ (drugs, toxins).
+- ✗NOT "always a GI disorder".
+- Woman of reproductive age → pregnancy test.
+- Late post-prandial = pyloric obstruction · feculent = severe obstruction · blood = upper GI bleeding.
+- Obstruction: **hyperactive** sounds · ✗NOT hypoactive (absent = ileus).
+- Complications: dehydration, low K, low Na, alkalosis · Mallory-Weiss tear · Boerhaave rupture · aspiration.
+@trap
+- {bs BEYOND THE SLIDES} Retching = the effort of vomiting without expulsion, not "a large amount of content" (MT25 Q6).
+- {tp TRAP} Vomiting with chest pain in a diabetic or an older patient → think myocardial infarction.
+- {cl CLINIC} Vomiting + headache + papilloedema = raised intracranial pressure: brain CT, not endoscopy.
+- {cl CLINIC} 60-year-old man: distension, colicky pain, repeated vomiting, high-pitched bowel sounds → bowel obstruction (training sheet Q11).
+- {cl CLINIC} Chronic vomiting in a long-standing diabetic → gastroparesis.
+@in3 Vomiting is the active, forceful expulsion of stomach content, usually after nausea; regurgitation and rumination are passive. Four triggers (gut, inner ear, cortex, CTZ for drugs and toxins) reach the vomiting centre, so it is not always digestive: ask drugs, last period, timing and content (late = pyloric obstruction, feculent = obstruction, blood = bleeding), then look for dehydration, abdominal and neurological signs. Labs with electrolytes and a pregnancy test come first; watch the complications: dehydration, hypokalaemia, metabolic alkalosis, Mallory-Weiss tear, Boerhaave rupture, aspiration pneumonia.
+@cards
+# Definitions and mechanism
+- Vomiting is an {{active}}, forceful expulsion of stomach content.
+- Regurgitation happens without {{effort}} and without nausea.
+- Repeated return of food to the mouth without nausea = {{rumination}}.
+- The CTZ is stimulated by drugs or {{toxins}}.
+- Inner-ear vomiting comes from the {{vestibular}} system.
+- During vomiting the lower oesophageal sphincter {{relaxes}}.
+# History and exam
+- A woman of reproductive age who vomits needs a {{pregnancy}} test.
+- Morning vomiting suggests pregnancy or {{alcohol}} dependence.
+- Late post-prandial vomiting suggests {{pyloric}} obstruction.
+- Vomiting during meals suggests a {{psychogenic}} cause.
+- Vomited blood = {{haematemesis}}.
+- Feculent vomiting means a severe bowel {{obstruction}}.
+- Hyperactive bowel sounds suggest {{obstruction}}.
+- Absent bowel sounds suggest {{ileus}}.
+- Headache + papilloedema = raised {{intracranial}} pressure.
+- Acute vomiting lasts less than {{2}} weeks.
+# Tests and causes
+- An ECG is needed if there is {{hypokalaemia}}.
+- Urine {{ketones}} are part of the first tests.
+- Vomiting in pregnancy can be hyperemesis {{gravidarum}}.
+- Chronic vomiting in a diabetic suggests {{gastroparesis}}.
+- Kidney failure causes vomiting through {{uraemia}}.
+# Complications
+- Vomiting loses acid and causes metabolic {{alkalosis}}.
+- A mucosal tear at the oesophago-gastric junction = {{Mallory-Weiss}}.
+- A full oesophageal rupture after vomiting = {{Boerhaave}} syndrome.
+- Inhaled stomach content causes {{aspiration}} pneumonia.

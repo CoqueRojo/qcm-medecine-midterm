@@ -1,0 +1,173 @@
+@figs S4.1
+@where Lecture 6 of Pr Kamal. Cholesterol links C5 (steroids come from it), C7 (the liver makes it, bile removes it) and C10 (cardiac risk). Here: the particles, their road, and how to take and read a lipid profile. Asked in JUN23 Q32–Q35.
+@story
+# Fat cannot swim
+Lipids do not dissolve in plasma. Some ride on proteins, mainly **albumin**; the others travel as [[lipoproteins]]: an !!apolar core!! of **triglycerides** and **cholesterol esters**, wrapped in a layer of **phospholipids**, **free cholesterol** and [[apoproteins]]. Lipoproteins matter because hyperlipoproteinaemia is frequent and a major cardiovascular risk factor (s3–7).
+# The cargo
+**Triglycerides** (glycerol + 3 fatty acids) come from food or are made from sugars and alcohol; they are the energy reserve. **Cholesterol** is !!2/3 made by the liver!! and 1/3 eaten; it builds membranes, steroid hormones and bile acids, and leaves through the bile. **Apoproteins** hold the particle together and act as keys: Apo AI activates [[LCAT]] (s8–12).
+# Four families
+**Chylomicrons** come from the gut: the richest in triglycerides (86–94 %), the biggest and the lightest, so they float. **VLDL** come from the liver and carry triglycerides too. **LDL** are the richest in esterified cholesterol (Apo B100). **HDL** are rich in phospholipids and protein: the smallest and !!the densest!! (s12–16).
+# The road
+The gut packs dietary fat into chylomicrons; [[lipoprotein lipase]] on the capillaries empties their triglycerides, and the remnants go to the liver. The liver sends VLDL, which become IDL, then **LDL**, the "bad" particle that delivers cholesterol to the tissues. The excess is picked up by **HDL**, the "good" particle, esterified by LCAT and taken back to the liver: the !!anti-atherogenic!! route (s17–24).
+# Taking the lipid profile
+The profile ("exploration of a lipid anomaly", EAL) is taken after a **12 h fast**, 15 min of rest, and **far from any acute illness** (wait 3–4 months after an infarction). It reports the **serum aspect**, triglycerides, total cholesterol and HDL-cholesterol; LDL is calculated by [[Friedewald]], valid only if TG < 3.5 g/L (s25–27).
+# Reading it
+Normal values: TG 0.5–1.5, total cholesterol 1.5–2, HDL 0.35–0.65 g/L. The LDL target depends on the **risk factors**: none → below 4 mmol/L; any → below 2.6 mmol/L. Apo B and Apo AI give the best view of the atherogenic risk, and the [[Fredrickson]] types I–V name the particle in excess (s28–30).
+@chain The lipid road
+- gut: dietary TG → chylomicrons → lymph → blood
+- lipoprotein lipase (capillaries): TG → glycerol + fatty acids
+- remnants → liver (B/E receptor)
+- liver: VLDL → IDL → LDL (hepatic lipase)
+- LDL → tissues (receptor) → free cholesterol
+- excess → HDL (LCAT) → back to the liver
+@picture Lipoproteins are **delivery vans**. Chylomicrons are big trucks from the gut port; VLDL are liver vans that drop their TG and shrink into LDL, which deliver cholesterol to every house. HDL are the **garbage trucks** that collect the extra cholesterol and bring it back to the liver: many garbage trucks, clean streets (arteries).
+@cya
+- How are lipids carried in plasma? Draw a lipoprotein: core and envelope.
+- Triglycerides: structure, origins, role? Cholesterol: origins, roles, exit?
+- What do apoproteins do? Which one activates LCAT?
+- Name the 4 classes. Which is richest in TG, in cholesterol esters, in phospholipids? Which is densest?
+- Describe the fate of chylomicrons, VLDL and LDL.
+- What does HDL do?
+- How is the sample taken? What does the EAL include?
+- What do clear, opalescent and lactescent serums mean?
+- Normal values? Friedewald formula and its condition?
+- Name the risk factors and the 2 LDL targets. Fredrickson types I–V?
+@prof
+- JUN23 Q32: lipoprotein structure = **apoproteins**, **triglycerides**, **free cholesterol** · ✗NOT albumin.
+- JUN23 Q33: the hydrophobic (apolar) core = !!triglycerides + cholesterol esters!! · ✗NOT free cholesterol · ✗NOT phospholipids (envelope).
+- JUN23 Q34: EAL measures **total cholesterol**, **HDL-C**, **LDL-C** · ✗NOT VLDL-cholesterol.
+- JUN23 Q35: cholesterol is **mainly hepatic**, a **membrane** component, the source of **steroid hormones** · ✗NOT mainly from food.
+@goal draw a lipoprotein, follow the lipid road, take and read an EAL, compute LDL and name a Fredrickson type.
+@sec Lipoprotein structure (slides 3–7)
+key: An apolar core of TG and cholesterol esters in an envelope of phospholipids, free cholesterol and apoproteins.
+cue: How are lipids carried? | Core? | Envelope? | Why study them?
+tags: [["ex", "asked 2×"]]
+- [fc Transport] insoluble in water · carried by proteins (mainly **albumin**) or as **lipoproteins**
+- [fc Core] apolar: !!triglycerides + cholesterol esters!!
+- [fc Envelope] **phospholipids** · **free cholesterol** · **apoproteins** (peripheral or integral)
+- [fc Why] hyperlipoproteinaemia is frequent and a major **cardiovascular** risk factor · profile asked in check-ups, obesity, sedentary life, hypertension, follow-up
+@sec Lipids and apoproteins (slides 8–12)
+key: TG = energy, cholesterol = membranes and steroids, phospholipids = membranes, apoproteins = structure and keys.
+cue: TG structure and origin? | Cholesterol origin? | Roles? | Exit? | Phospholipid? | Apoprotein roles? | 5 classes?
+tags: [["ex", "asked 1×"]]
+- [fc Triglycerides] glycerol + **3 fatty acids** · exogenous (food: oils, fish) · endogenous (from sugars or alcohol via acetyl-CoA) · **energy reserve** in adipocytes and muscle
+- [fc Cholesterol] !!2/3 endogenous (liver)!!, 1/3 exogenous (butter, cheese, eggs, offal) · roles: **cell membrane**, **steroid hormones**, **bile acids** · eliminated in the **bile** (part reabsorbed: enterohepatic cycle)
+- [fc Phospholipids] hydrophilic head + 2 fatty acid tails · build the cytoplasmic **membrane**
+- [fc Apoproteins] structural: hold the particle and its transport · metabolic: bind **receptors**, activate enzymes (!!Apo AI activates LCAT!!)
+- [fc Classes] 5: **A** (AI, AII, AIV) · **B** (B100, B48) · **C** · **D** · **E**
+@sec The four classes (slides 12–16)
+key: From chylomicron to HDL: less fat, smaller, denser.
+cue: Richest in TG? | In cholesterol esters? | In phospholipids? | Apo of LDL? | Densest? | Biggest?
+tags: [["sl", "Slides"]]
+| Class | Richest in · apo |
+| **chylomicrons** | !!TG 86–94 %!! · AI, AII, B48, C |
+| **VLDL** | TG 55–65 % · **B100**, C |
+| **LDL** | !!cholesterol esters 33–40 %!! · **B100** |
+| **HDL** | phospholipids 20–30 %, protein 45–50 % · **AI**, AII, C |
+- [fc Density] the fatter the particle, the bigger it is and the more it **floats** · chylomicron: density < 0.94, largest weight and diameter · !!HDL = the densest!!
+@sec Metabolism (slides 17–24)
+key: Gut → chylomicrons; liver → VLDL → IDL → LDL → tissues; excess cholesterol → HDL → liver.
+cue: Liver makes? | Dietary fat path? | LPL? | Chylomicron fate? | VLDL fate? | LDL fate? | HDL role?
+tags: [["sl", "Slides"]]
+- [fc Endogenous] the liver makes TG (from glucose, and fatty acids released by the adipocyte) and cholesterol (from acetyl-CoA, **800 mg/day**)
+- [fc Exogenous] TG > 95 % of dietary lipids · digested into monoglycerides + free fatty acids · bile acids solubilise them · the enterocyte rebuilds **chylomicrons** → lymph → blood
+- [fc VLDL] made mainly by the **liver** (20 % exogenous origin)
+- [fc Lipoprotein lipase] on the capillary endothelium · TG → **glycerol + fatty acids** → energy or storage
+- [fc Chylomicrons] → **remnants**, recognised by the **B/E receptor** in the liver and degraded
+- [fc VLDL path] → **IDL** → **hepatic triglyceride lipase** → **LDL**
+- [fc LDL] to the liver and peripheral tissues (smooth muscle, adipocytes, fibroblasts) · bound to receptors, hydrolysed in lysosomes → **free cholesterol** for the cell · excess → blood → HDL
+- [fc HDL] captures free cholesterol and esterifies it by !!LCAT!! → prevents its build-up in vessels (**anti-atherogenic**) · grows, then gives its cholesterol to the liver or steroidogenic tissues
+@sec Taking the sample and the serum aspect (slides 25–27)
+key: 12 h fast, far from acute illness; the serum aspect already points to the particle in excess.
+cue: EAL uses? | EAL contents? | Fast? | Acute illness? | After infarction? | Clear? | Lactescent? | Opalescent?
+tags: [["ex", "asked 1×"]]
+- [ts EAL] diagnosis of dyslipidaemia and follow-up · **serum aspect**, **TG**, **total cholesterol**, **HDL-C**, LDL-C (calculated or measured) · Apo AI and B if hypertriglyceridaemia is hard to read
+- [tr Sampling] fast !!at least 12 h!! · 15 min rest · dry or heparinised tube · avoid haemolysis
+- [tr Not now] far from an acute condition (virosis, hepatitis, infarction, surgery) · !!wait 3–4 months after an infarction!!
+| Serum | Means |
+| clear | normal, but does **not exclude** hypercholesterolaemia |
+| lactescent, creamy layer | excess **chylomicrons** |
+| cloudy, opalescent | excess **VLDL** or IDL |
+| cloudy + creamy supernatant | excess VLDL **and** chylomicrons |
+fig: S6.1
+@sec Reference values and LDL (slides 28–30)
+key: TG 0.5–1.5, TC 1.5–2, HDL 0.35–0.65 g/L; LDL = TC − HDL − TG/5, valid if TG < 3.5 g/L.
+cue: TG? | TC? | HDL? | TC/HDL ratio? | Friedewald? | Condition? | If TG too high? | Apo B, Apo AI?
+tags: [["sl", "Slides"]]
+| Test | Normal |
+| triglycerides | **0.5–1.5 g/L** |
+| total cholesterol | **1.50–2 g/L** |
+| HDL-cholesterol | **0.35–0.65 g/L** |
+| TC / HDL ratio | < 4.9 (men) · < 4.2 (women) |
+| Apo B · Apo AI | 0.6–1.40 g/L · > 1.10 g/L |
+- [ts Friedewald] !!LDL = TC − HDL − TG/5!! (g/L) · TG/2.2 in mmol/L
+- [ts Condition] valid only if **TG < 3.5 g/L** (4 mmol/L) · above: LDL measured directly, or Planella formula
+- [ts Apo B / Apo AI] asked when TC is high with high LDL, low HDL or high TG · !!the most accurate measure of atherogenic risk!! · risk rises with Apo B and with the Apo B / Apo AI ratio
+box clin WORKED EXAMPLE:
+  > TC 3.85, HDL 0.45, TG 1.05 g/L → LDL = 3.85 − 0.45 − 0.21 = **3.19 g/L** (TG < 3.5, so the formula is valid).
+@sec Interpretation and dyslipidaemias (slides 28, 29–30)
+key: The LDL target depends on the risk factors; Fredrickson names the particle in excess.
+cue: 8 risk factors? | LDL target without? | With? | Dyslipidaemia? | Primary vs secondary? | Hypolipoproteinaemia?
+tags: [["sl", "Slides"]]
+- [cs Risk factors] age **> 50 (men), > 60 (women)** · early coronary disease · infarction in a parent · **tobacco** · hypertension · type 2 **diabetes** · **HDL < 1 mmol/L** · microalbuminuria
+- [ts LDL target] no risk factor → !!< 4 mmol/L!! · any risk factor → !!< 2.6 mmol/L!!
+- [fc Dyslipidaemia] high TG and/or cholesterol (high LDL, low HDL) → **atherosclerosis**
+- [fc Hyperlipoproteinaemia] about **4 %** of adults over 30 · primary (genetic) or secondary (disease, drug)
+- [fc Hypolipoproteinaemia] TC < 1.30 g/L · hereditary or secondary (hyperthyroidism, severe liver damage)
+| Type | Excess particle · lipid |
+| **I** hyperchylomicronaemia | chylomicrons · TG |
+| **IIa** familial hypercholesterolaemia | LDL · cholesterol |
+| **IIb** familial combined | LDL + VLDL · both |
+| **III** dysbetalipoproteinaemia | IDL, remnants · both |
+| **IV** familial hypertriglyceridaemia | VLDL · TG |
+| **V** lipoprotein lipase deficiency | VLDL + chylomicrons · both |
+@memo
+- Core = TG + cholesterol esters · envelope = phospholipids, free cholesterol, apoproteins · ✗NOT albumin.
+- Cholesterol 2/3 liver, 1/3 food · membranes, steroids, bile acids · ✗NOT mainly from food.
+- Chylomicrons richest in TG, LDL in cholesterol esters, HDL densest.
+- LPL empties chylomicrons and VLDL · VLDL → IDL → LDL · HDL + LCAT = reverse transport.
+- EAL: 12 h fast, far from acute illness (3–4 months after infarction) · TC, TG, HDL, LDL · ✗NOT VLDL-C.
+- Friedewald LDL = TC − HDL − TG/5 (g/L), only if TG < 3.5 g/L.
+- LDL target < 4 mmol/L without risk factor, < 2.6 with.
+@trap
+- {tp TRAP} Free cholesterol is in the **envelope**; the core holds the **esterified** cholesterol.
+- {tp TRAP} A clear serum does not exclude a high cholesterol (LDL does not cloud the serum).
+- {tp TRAP} Friedewald fails when TG ≥ 3.5 g/L: measure LDL directly.
+- {tp TRAP} HDL are the smallest but the densest; chylomicrons the biggest but the lightest.
+- {cl CLINIC} Milky serum with a creamy layer after a meal-free night → chylomicrons in excess (type I or V).
+- {mn MNEMONIC} **LDL = Lousy, HDL = Healthy**.
+@in3 Lipids travel as lipoproteins: an apolar core of TG and cholesterol esters inside phospholipids, free cholesterol and apoproteins. Chylomicrons (gut, TG) and VLDL (liver, TG) are emptied by lipoprotein lipase; VLDL become IDL then LDL, which deliver cholesterol to tissues, while HDL bring the excess back to the liver via LCAT. The EAL is taken after a 12 h fast and away from acute illness: serum aspect, TG 0.5–1.5, TC 1.5–2, HDL 0.35–0.65 g/L, LDL = TC − HDL − TG/5 if TG < 3.5 g/L, with a target below 4 mmol/L, or 2.6 mmol/L when risk factors exist.
+@cards
+# Structure
+- Free fatty acids are carried mainly by {{albumin}}.
+- The lipoprotein core holds triglycerides and cholesterol {{esters}}.
+- The envelope holds phospholipids, free cholesterol and {{apoproteins}}.
+- A triglyceride is glycerol + {{3}} fatty acids.
+- Cholesterol is 2/3 made by the {{liver}}.
+- Cholesterol leaves the body in the {{bile}}.
+- Apo AI activates {{LCAT}}.
+- There are {{5}} classes of apoproteins.
+# Classes and metabolism
+- The lipoproteins richest in triglycerides are the {{chylomicrons}}.
+- LDL are the richest in cholesterol {{esters}}.
+- The main apoprotein of LDL is Apo {{B100}}.
+- The densest lipoprotein is {{HDL}}.
+- Chylomicrons are made by the {{enterocyte}}.
+- Lipoprotein {{lipase}} empties chylomicrons and VLDL.
+- Chylomicron remnants are taken by the liver via the {{B/E}} receptor.
+- VLDL become IDL, then {{LDL}}.
+- HDL esterifies cholesterol with {{LCAT}}.
+- HDL has an anti-{{atherogenic}} role.
+# Lipid profile
+- The lipid profile needs a fast of at least {{12}} h.
+- After an infarction, wait {{3–4}} months before a lipid profile.
+- A lactescent serum means excess {{chylomicrons}}.
+- An opalescent serum means excess {{VLDL}} or IDL.
+- Normal triglycerides: 0.5–{{1.5}} g/L.
+- Normal HDL-cholesterol: 0.35–{{0.65}} g/L.
+- Friedewald: LDL = TC − HDL − TG/{{5}} (g/L).
+- Friedewald is valid only if TG is below {{3.5}} g/L.
+- With no risk factor, the LDL target is below {{4}} mmol/L.
+- With a risk factor, the LDL target is below {{2.6}} mmol/L.
+- Fredrickson type IIa = excess {{LDL}}.
+- Fredrickson type I = excess {{chylomicrons}}.

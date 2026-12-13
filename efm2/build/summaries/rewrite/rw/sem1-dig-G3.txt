@@ -1,0 +1,158 @@
+@figs F0, F1
+@where GERD (G2) listed dysphagia as an alarm sign; here it is the main symptom. One sentence rules the chapter: !!any adult with progressive dysphagia has an oesophageal cancer until proven otherwise!!. Asked in MT25 Q10 (organic vs motor).
+@story
+# What the word means
+[[Dysphagia]] is difficulty or discomfort swallowing solids or liquids, from the mouth to the stomach. It is an **alarming sign** that always needs investigation, mainly by upper GI endoscopy. Do not mix it up with [[odynophagia]] (pain), [[aphagia]] (cannot swallow at all) or the [[globus]] sensation (a lump, without true difficulty) (s3–4).
+# How we swallow
+Three phases: **oral** (voluntary transport of the bolus to the oropharynx), **pharyngeal** (reflex closure of the larynx, bolus pushed into the oesophagus), **oesophageal** (involuntary peristalsis to the stomach). A problem in any phase gives dysphagia (s5).
+# High or low?
+**Oropharyngeal** (high): the patient struggles to **start** swallowing, with cough or nasal regurgitation; neurological, muscular or ENT causes. **Oesophageal** (low): food **sticks behind the sternum**; mechanical or motor causes (s6).
+# Blocked or not moving?
+**Organic**: something obstructs the lumen (tumour, peptic stricture, foreign body): !!solids first, then liquids!!. **Functional (motor)**: peristalsis or sphincter relaxation fails (achalasia, diffuse spasm, scleroderma): !!liquids as much as solids from the start!!, sometimes more (paradoxical dysphagia) (s7, 9).
+# The questions that find the cause
+Age (elderly: always rule out cancer), risk factors (alcohol, tobacco, caustics, GERD, radiotherapy, surgery), onset (sudden, progressive, intermittent), food type and associated signs. Then a complete exam: weight, neck nodes, ENT, cranial nerves IX–XII (s8–12).
+# Tests and causes
+First the !!upper GI endoscopy with biopsies!! (gold standard), then barium swallow, manometry, CT/EUS or laryngoscopy for a precise question. Causes are oesophageal (cancer, peptic stricture, achalasia), extra-oesophageal (compression, ENT) and neurological (s13–20).
+@chain Dysphagia, step by step
+- is it really dysphagia? not pain, not globus
+- high or low? cough, nasal regurgitation?
+- organic or motor? which food first?
+- red flags: over 50, weight loss, anaemia
+- endoscopy + biopsy first
+@picture The oesophagus is a garden hose with a pump. If a stone blocks it (tumour), big pieces stop first and water still passes, until the stone grows. If the pump is broken and the tap at the end stays shut (achalasia), everything struggles from day one, even water.
+@cya
+- Define dysphagia, odynophagia, aphagia, globus.
+- The 3 phases of swallowing? Which is voluntary?
+- Oropharyngeal vs oesophageal: what does the patient say? Causes?
+- Organic vs motor: definition, food pattern, examples?
+- The 5 history points? What does each onset suggest?
+- 5 associated signs and what each points to?
+- What do you examine?
+- First-line test? What do manometry, barium swallow, CT/EUS, laryngoscopy add?
+- Cancer vs peptic stricture vs achalasia?
+- 5 red flags? 4 complications?
+@prof
+- MT25 Q10: **solids and liquids from the beginning = motor** · **solids then liquids, progressively = mechanical**; ✗NOT "oropharyngeal = food sticking behind the sternum" (that is oesophageal), ✗NOT "motor = a visible tumour".
+- MT23 Q3 (G2): in GERD, dysphagia and weight loss are **alarm signs**, not usual.
+- Key messages: always clarify what the patient means by "difficulty swallowing" · progressive dysphagia in an adult → exclude **oesophageal cancer** by endoscopy · early diagnosis saves lives.
+@goal separate dysphagia from its look-alikes, classify it (high or low, organic or motor), take the history, order the first test and name the main causes and red flags.
+@sec Definitions (slides 3–4)
+key: Only dysphagia is a true difficulty to swallow; the others are pain, a total block or a sensation.
+cue: Define the 4 words. | Why ask what the patient means? | First test?
+tags: [["sl", "Slides"]]
+| Word | Meaning |
+| **dysphagia** | difficulty or discomfort swallowing food or liquids, **mouth → stomach** |
+| **odynophagia** | **pain** during swallowing (inflammation, infection) |
+| **aphagia** | complete inability to swallow |
+| **globus** | a lump in the throat, !!no true swallowing difficulty!! |
+- [fc Alarm] common, potentially serious · digestive and ENT diseases · !!always investigated!!, mainly by upper GI endoscopy to exclude malignancy
+- [tr Rule] always clarify what the patient means by "difficulty swallowing"
+@sec Swallowing and classification (slides 5–7)
+key: Three phases. Level: oropharyngeal (high) or oesophageal (low). Mechanism: organic (blocked) or motor (not moving).
+cue: The 3 phases? | High vs low: what does the patient say? | Organic vs motor: examples?
+tags: [["ex", "asked 1×"]]
+flow: oral phase (voluntary) > pharyngeal phase (reflex) > !oesophageal phase (peristalsis)
+| Level | What the patient says | Causes |
+| **oropharyngeal** (high) | difficulty !!starting!! swallowing · cough, nasal regurgitation | neurological, muscular, ENT |
+| **oesophageal** (low) | food !!sticking behind the sternum!! | mechanical or motor oesophageal disorders |
+---
+| Mechanism | Definition | Examples |
+| **organic** (mechanical) | obstruction of the lumen | tumour, peptic stricture, foreign body |
+| **functional** (motor) | impaired peristalsis or sphincter relaxation | **achalasia**, diffuse spasm, scleroderma |
+@sec History (slides 8–10)
+key: Age, risk factors, onset, food type, associated signs: each one points to a cause.
+cue: Age? | 6 risk factors? | 3 kinds of onset? | Which food first? | 5 associated signs?
+tags: [["ex", "asked 1×"]]
+- [cs Age] elderly → !!always rule out cancer!!
+- [cs Risk factors] alcohol · tobacco · caustic ingestion · GERD · radiotherapy · surgery
+- [cs Onset] **sudden** → foreign body, spasm · **progressive** → malignancy or peptic stenosis · **intermittent** → functional (motor) disorder
+- [sg Food] !!solids first, then liquids → organic obstruction!! · !!liquids more than solids → motor!! (paradoxical dysphagia, achalasia)
+| Associated sign | Think of |
+| odynophagia | infection, inflammation |
+| heartburn, regurgitation | reflux, peptic stricture |
+| cough at meals, nasal regurgitation | **oropharyngeal** dysphagia |
+| voice change, hoarseness | larynx involved |
+| weight loss, anorexia, asthenia | !!malignancy!! |
+@sec Examination and evolution (slides 11–12)
+key: A complete general and focused exam; the course over time also points to the mechanism.
+cue: 4 parts of the exam? | Which cranial nerves? | Intermittent vs constant? | Night cough?
+tags: []
+- [sg General] weight loss, malnutrition signs, dehydration
+- [sg Neck] lymph nodes (!!adenopathy = suspect cancer!!) · thyroid or neck masses
+- [sg ENT] oral cavity, oropharynx, larynx
+- [sg Neuro] cranial nerves **IX, X, XI, XII** · signs of stroke or neuromuscular disease
+| Evolution | Suggests |
+| intermittent | functional disorder |
+| constant and progressive | **organic** lesion |
+| painful (odynophagia) | infection or ulceration |
+| night cough or hiccups | reflux or tumour compression |
+@sec Complementary tests (slide 13)
+key: Upper GI endoscopy first, with biopsies; each other test answers one precise question.
+cue: First-line test? | Barium swallow? | Manometry? | CT / EUS? | Laryngoscopy?
+tags: [["sl", "Slides"]]
+| Test | Use |
+| **upper GI endoscopy** | !!first line!!: mucosa, **biopsies**, obstruction or tumour |
+| barium swallow | motility, **Zenker's** diverticulum |
+| **manometry** | motor disorders: peristaltic amplitude, LES relaxation |
+| CT / endoscopic ultrasound | staging, extrinsic compression: mass, aneurysm, nodes |
+| laryngoscopy | ENT and oropharyngeal: pharynx and larynx lesions |
+@sec Oesophageal causes (slides 14–17)
+key: Cancer, peptic stricture and achalasia: compare the course, the food and the general state.
+cue: Cancer? | Peptic stricture? | Achalasia? | 4 other oesophageal causes?
+tags: [["ex", "asked 1×"]]
+- [sg Cancer] oesophagus or cardia · recent and **progressive**: solids → liquids · !!weight loss!!, anorexia, asthenia · smoking and alcohol · **endoscopy + biopsy** = diagnosis
+- [sg Peptic stricture] long reflux history (pyrosis, regurgitation) · **slow** progression, mainly solids · no general deterioration at first
+- [sg Achalasia] cardiospasm, **motor** · !!solids and liquids from onset!!, often paradoxical · intermittent, capricious, worse with hot or cold food · general state preserved · **manometry**: no peristalsis, LES does not relax
+- [cs Other] foreign body · benign tumours · caustic stenosis · infectious oesophagitis (Candida, HSV, TB)
+@sec Other causes, red flags, complications (slides 18–21)
+key: Look outside the oesophagus too: compression, ENT, nerves. Red flags mean urgent referral.
+cue: 3 compressions? | ENT causes? | 6 neurological causes? | 5 red flags? | 4 complications?
+tags: []
+- [cs Compression] mediastinal tumours · thoracic aortic aneurysm · enlarged left atrium (rare)
+- [cs ENT] infection: tonsillitis, pharyngitis, oral candidiasis · tumours: pharynx, larynx, thyroid · structural: **Zenker's diverticulum** (pulsion)
+- [cs Neurological] stroke · Parkinson's · ALS · multiple sclerosis · myasthenia gravis · myopathies
+- [sg Red flags] !!age > 50!! · rapidly progressive · !!weight loss > 5 kg!! · iron-deficiency anaemia · caustic, GERD or radiation history → **urgent referral**
+- [sg Complications] aspiration pneumonia · severe malnutrition, dehydration · complete obstruction (aphagia) · cancer progression or perforation
+@memo
+- Progressive dysphagia in an adult → **endoscopy + biopsy** to exclude cancer.
+- Solids then liquids, progressive = organic · liquids as much or more, from onset = motor (achalasia → manometry).
+- Cough at meals, nasal regurgitation = oropharyngeal · stuck behind the sternum = oesophageal.
+- ✗NOT globus · ✗NOT odynophagia: they are not dysphagia.
+- ✗NOT "barium swallow first" · ✗NOT "motor = visible tumour".
+- Red flags: > 50 y, rapid, > 5 kg lost, anaemia, caustic / GERD / radiation.
+@trap
+- {tp TRAP} "Food sticking behind the sternum" is oesophageal, not oropharyngeal (MT25 Q10).
+- {tp TRAP} Paradoxical dysphagia (liquids worse than solids) points to achalasia, not cancer.
+- {cl CLINIC} 65-year-old smoker and drinker, progressive dysphagia for solids then liquids, weight loss → oesophageal cancer until proven otherwise: endoscopy + biopsies.
+- {cl CLINIC} Long reflux, slow dysphagia for solids, good general state → peptic stricture.
+- {mn MNEMONIC} Red flags "50-5-A": over 50 years, over 5 kg lost, Anaemia.
+@in3 Dysphagia is a true difficulty swallowing (not odynophagia, aphagia or globus) and always needs investigation. Classify it by level (oropharyngeal: cough, nasal regurgitation; oesophageal: stuck behind the sternum) and mechanism (organic: solids then liquids, progressive; motor: both from onset, paradoxical, as in achalasia). In an adult, progressive dysphagia is oesophageal cancer until proven otherwise: upper GI endoscopy with biopsies first, especially with red flags (over 50, more than 5 kg lost, anaemia).
+@cards
+# Definitions
+- Pain on swallowing = {{odynophagia}}.
+- Complete inability to swallow = {{aphagia}}.
+- A lump in the throat without true difficulty = {{globus}}.
+- The {{oral}} phase of swallowing is voluntary.
+- The oesophageal phase is involuntary {{peristalsis}}.
+# Classification
+- Cough at meals and nasal regurgitation = {{oropharyngeal}} dysphagia.
+- Food sticking behind the sternum = {{oesophageal}} dysphagia.
+- Solids first, then liquids = {{organic}} dysphagia.
+- Liquids more than solids = {{paradoxical}} dysphagia.
+- Achalasia is a {{motor}} disorder.
+# History and exam
+- In the elderly, always rule out {{cancer}}.
+- Sudden dysphagia suggests a {{foreign body}}.
+- Intermittent dysphagia suggests a {{functional}} disorder.
+- Voice change suggests {{larynx}} involvement.
+- A neck adenopathy makes you suspect {{cancer}}.
+- Check the cranial nerves IX, X, XI and {{XII}}.
+# Tests and causes
+- The first-line test is upper GI {{endoscopy}} with biopsies.
+- Motor disorders are studied by oesophageal {{manometry}}.
+- Achalasia: no peristalsis and a non-relaxing {{LES}}.
+- Peptic stricture follows a long {{reflux}} history.
+- Oesophageal cancer is linked to smoking and {{alcohol}}.
+- Zenker's diverticulum is a {{pulsion}} diverticulum.
+- Red flag: weight loss of more than {{5}} kg.
+- The main lung complication is {{aspiration}} pneumonia.

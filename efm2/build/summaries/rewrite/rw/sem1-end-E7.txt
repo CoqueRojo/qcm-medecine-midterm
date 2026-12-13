@@ -1,0 +1,176 @@
+@figs S1.1
+@where The last endocrine chapter, two metabolic problems often found with type 2 diabetes. Both are **mostly silent**: a blood test finds them, and the danger is in the arteries (and the pancreas, the joints, the kidneys). Xanthelasma was asked in MT22 (cardio part).
+@story
+# Fat travels in balls
+Lipids do not dissolve in blood, so they travel in [[lipoproteins]]: a core of triglycerides and cholesterol esters in a skin of phospholipids, free cholesterol and **apoproteins**. Chylomicrons (gut) and VLDL (liver) carry mostly **triglycerides**; LDL carries !!cholesterol!! (apo **B100**); HDL carries it back (apo **A-I, A-II**) (s4–6).
+# Dyslipidaemia
+Any abnormality of lipoprotein metabolism raising or lowering a plasma lipid fraction. Primary (genetic) or secondary. It touches **4 %** of people and is !!asymptomatic +++!!; its complications are cardiovascular events and, rarely, acute **pancreatitis**. The Fredrickson types tell the risk: IIa and IIb are the most atherogenic (s3, 7).
+# Signs you can see
+Usually **no signs**. When there are: [[xanthelasma]] on the eyelids, a **corneal arcus** (in a young person: !!familial hypercholesterolaemia!!), lipaemia retinalis with very high triglycerides; tendon xanthomas (hands, Achilles, patella) in familial hypercholesterolaemia, **eruptive** xanthomas on buttocks and back with very high triglycerides, orange palmar creases (s8–14).
+# The lab
+After a 12-hour fast: total cholesterol, triglycerides, HDL; LDL is calculated with **Friedewald** (TC − HDL − TG/5, in g/l), valid only if TG < 4 g/l. Serum left at 4 °C shows which particle is high. Always look for a **secondary cause**: Cushing, hypothyroidism, liver disease, !!corticosteroids!! (s20–21, 26).
+# Uric acid
+[[Hyperuricaemia]] = serum uric acid above **6 mg/dl in women, 7 mg/dl in men**. Uric acid is the end of the purines (DNA, meat, seafood, beer). In !!90 %!! the kidney does not excrete enough; in 10 % the body makes too much (s29–33).
+# Gout and stones
+Crystals form: asymptomatic hyperuricaemia → **acute gouty arthritis** → intercritical period → **chronic tophaceous gout** with [[tophi]] and punched-out bone erosions. In the urine, uric acid **stones** can lead to kidney failure (s34–36).
+@chain From too much LDL to the infarct
+- LDL (apo B100) carries cholesterol to the tissues
+- too much LDL: types IIa, IIb
+- cholesterol is laid down in the artery wall
+- plaque grows, narrows, then ruptures
+- clot: infarction, stroke, leg ischaemia
+@picture Lipoproteins are delivery trucks. Chylomicrons and VLDL deliver fat to muscle and fat tissue; LDL drops cholesterol on the artery walls (the bad driver); HDL is the garbage truck that brings it back to the liver.
+@cya
+- Definition of dyslipidaemia? Frequency? Its 2 complications?
+- Which lipoprotein carries which lipid and which apoprotein?
+- The 6 Fredrickson types: which particle, which lipids, which risk?
+- Eye signs? Skin signs? Which lipid does each point to?
+- Friedewald formula and its limit? Normal values?
+- The 4 °C fridge test?
+- 4 secondary causes?
+- LDL goals by CV risk?
+- Hyperuricaemia: threshold? Under-excretion vs overproduction? The 4 clinical stages?
+@prof
+- MT22 Q3 (cardio part): xanthelasmas are found with **hypercholesterolaemia** and also in patients with **no cardiovascular disease**; ✗NOT essential hypertension, ✗NOT aortic stenosis.
+- Class cases: the 76-year-old woman (diagnosis, CV risk class, targets, s22–23) and the hands with tophi (clinical suspicion, s36).
+@goal name the lipoproteins and Fredrickson types, recognise the visible signs, read a lipid profile against the CV risk, and describe hyperuricaemia and gout.
+@sec Lipoproteins (slides 4–6)
+key: A core of TG + cholesterol esters in a skin of phospholipids, free cholesterol and apoproteins. Function: carry lipids and fat-soluble vitamins.
+cue: Structure? | Which carry TG, which cholesterol? | Which apoprotein for LDL, chylomicrons, HDL?
+tags: [["sl", "Slides"]]
+| Class (origin) | Main lipid | Apo |
+| **chylomicron** (intestine) | !!TG 85 %!! | **B48** |
+| **VLDL** (liver) | **TG 55 %** | B100, C, E |
+| **IDL** (from VLDL) | chol 35 %, TG 25 % | B100, E |
+| **LDL** (from IDL) | !!chol 60 %!! | !!B100!! |
+| **HDL** (liver, gut, plasma) | phospholipid 25 %, chol 20 % | !!A-I, A-II!! |
+| **Lp(a)** (liver) | chol 60 % | B100 + apo(a) |
+- [ts Major lipid] cholesterol: LDL, IDL, HDL, Lp(a) · triglycerides: chylomicrons, VLDL, IDL
+- [fc Two pathways] **exogenous** (intestine → chylomicrons, LPL) carries **25 %** of the cholesterol · **endogenous** (liver → VLDL → IDL → LDL) carries **75 %** · LDL is taken up by the LDL receptors (apo B)
+@sec Dyslipidaemia: definition and types (slides 3, 7)
+key: Mostly silent; IIa and IIb (LDL) are the most atherogenic; I and V (chylomicrons) bring pancreatitis, not atheroma.
+cue: Definition? | Frequency? | 2 complications? | Fredrickson: which types are high-risk?
+tags: [["sl", "Slides"]]
+- [fc Definition] any abnormality of lipoprotein metabolism → ↑ or ↓ of one or more plasma lipid fractions · primary (genetic / acquired) or secondary · **asymptomatic +++** · **4 %** of the population · complications: **cardiovascular risk**, **pancreatitis** · diagnosis: clinical orientation, **biological confirmation**
+| Type | Particle | Chol / TG | Risk |
+| I | chylomicrons | + / !!+++!! | not ↑ |
+| **IIa** | **LDL** | ++ / normal | !!high!! |
+| **IIb** | **LDL + VLDL** | ++ / ++ | !!high!! |
+| III | IDL | ++ / ++ | moderate |
+| IV | VLDL | + / ++ | moderate |
+| V | chylo + VLDL | + / ++ | not ↑ |
+@sec Signs you can see (slides 8–16)
+key: Commonly no signs. When there are, each one points to a lipid: eye and tendons → cholesterol; eruptive xanthomas and lipaemia retinalis → very high TG.
+cue: 4 presentations? | 3 eye signs? | 3 skin signs? | Other symptoms?
+tags: [["ex", "asked 1×"]]
+- [fc Presentations] asymptomatic · **screening** (risk of CV disease, family history) · suggestive signs · a complication (CV event, rarely acute pancreatitis) · a disease or drug causing a secondary form
+fig: S4.2
+| Sign | Points to |
+| **corneal arcus** | familial and other hypercholesterolaemias · !!young person = familial hypercholesterolaemia!! |
+| **xanthelasma** | hypercholesterolaemia |
+| **lipaemia retinalis** (creamy retinal vessels, rare) | !!severe hypertriglyceridaemia!! |
+| **eruptive xanthomas** (small papules, buttocks and back) | severe hypertriglyceridaemia |
+| **tendon xanthomas** (extensor tendons of hands, Achilles, patellar insertions) | familial hypercholesterolaemia |
+| **orange palmar creases** | — |
+- [sg Other symptoms] asthenia · post-prandial sleepiness · abdominal cramps suggesting pancreatitis · hepatomegaly ± splenomegaly
+figrow: X1.1
+@sec The lab (slides 20–21)
+key: After a 12-hour fast: TC, TG, HDL; LDL by Friedewald if TG < 4 g/l. Normal values only for a patient without CV risk factors.
+cue: Friedewald? Its limit? | Normal values? | Fridge test?
+tags: [["sl", "Slides"]]
+- [ts Friedewald] !!LDL = TC − HDL − TG/5!! (in g/l) · valid only if **TG < 4 g/l**
+- [ts Normal] (patient without CV risk factor) LDL **< 1.60 g/l** · TG **< 1.50 g/l** · HDL **> 0.40 g/l** · the LDL goal then depends on the CV risk
+fig: S5.1
+- [ts Fridge test] persistent lipaemia after a 12-h fast → serum at **4 °C for 6–10 h**: **creamy layer** = chylomicron metabolism defect · **turbid** = VLDL catabolism disorder · **clear** = LDL catabolism disorder
+@sec Causes, pancreatitis and LDL goals (slides 24–27)
+key: Most primary forms are genetic; always look for a secondary cause. The LDL goal falls as the CV risk rises.
+cue: 4 groups of secondary causes? | 2 pancreatitis hypotheses? | LDL goal for each risk class?
+tags: []
+- [cs Primary] mostly **genetic**
+- [cs Secondary] endocrinopathies (**Cushing**, **hypothyroidism**) · liver diseases · infectious, inflammatory, autoimmune diseases · iatrogenic: hormones, antivirals, !!corticosteroids +++!!
+- [fc Pancreatitis] severe hypertriglyceridaemia: (1) free fatty acids act as a **detergent** on acinar cells · (2) **capillary occlusion** → ischaemia
+| CV risk | LDL goal |
+| low | < 116 mg/dl (3.0 mmol/l) |
+| moderate | < 100 mg/dl (2.6 mmol/l) |
+| high | **< 70 mg/dl** (1.8 mmol/l) |
+| very high | !!< 55 mg/dl!! (1.4 mmol/l) |
+| 2nd event within 2 years | < 40 mg/dl (1.0 mmol/l) |
+- [tr Treatment goal] prevention of cardiovascular events · from high risk up: also ≥ 50 % LDL reduction from baseline
+@sec The class case (slides 22–23)
+key: Read every number: glucose, HbA1c, lipids, BMI, then the risk class.
+cue: The 3 diagnoses? | Why type IIb?
+tags: []
+box clin THE 76-YEAR-OLD WOMAN:
+  > Non-smoker, hypertensive, BMI **36**, mother had a stroke. Fasting glucose **1.28 g/l**, HbA1c **6.7 %**, total cholesterol 287, LDL **165**, apo B 140 (< 100), TG **320** mg/dl.
+  > Slide answers: **diabetes mellitus** (etiology to find) · dyslipidaemia !!type IIb!! (cholesterol and TG both high) · **obesity stage II** · CV risk class read on the **SCORE** chart.
+- [tr Method] diagnosis → CV risk class → LDL goal from the table → treatment options → prognosis
+@sec Hyperuricaemia (slides 29–33)
+key: Uric acid is the end of the purines. 90 % of cases = the kidney does not excrete enough.
+cue: Threshold? | Purine → uric acid steps? | Overproduction causes? | Under-excretion causes? | Risk factors?
+tags: [["sl", "Slides"]]
+- [fc Definition] serum uric acid !!> 6 mg/dl in women, > 7 mg/dl in men!!
+flow: DNA, diet > purines > hypoxanthine > xanthine > !uric acid
+| Overproduction (10 %) | Under-excretion (90 %) |
+| diet purines: meat, seafood, **beer** | urinary excretion ↓: **diuretics**, **renal failure** |
+| purine synthesis ↑: malignancy, **tumour lysis syndrome** | urinary reabsorption ↑: **alcohol**, genetic defects |
+| purine salvage defect: HGPRT, PRPS | — |
+| purine breakdown: glycogen storage disease | — |
+- [cs Risk factors] **male** · age · obesity · excretion by the gut and the kidney
+- [fc Linked diseases] gout · kidney disease · metabolic syndrome, fatty liver · hypertension, coronary disease, heart failure, stroke, arrhythmia · endothelial dysfunction
+@sec Gout and stones (slides 34–36)
+key: Crystals in the joint = gout; crystals in the urine = stones that can lead to kidney failure.
+cue: 4 clinical stages? | Tophaceous gout on X-ray? | Kidney risk?
+tags: []
+flow: asymptomatic hyperuricaemia > acute gouty arthritis > intercritical period > !chronic tophaceous gout
+- [sg Tophaceous gout] multiple **tophi** (hands) · X-ray: !!punched-out erosions with overhanging edges!! + soft-tissue nodules
+- [sg Kidney] **uric acid stones** → can lead to !!kidney failure!!
+figrow: X1.2
+@memo
+- Dyslipidaemia: 4 %, asymptomatic +++ · complications: CV events, rarely pancreatitis.
+- LDL = cholesterol 60 % + apo B100 · HDL = apo A-I, A-II · chylomicrons = TG 85 % + B48.
+- IIa = LDL, IIb = LDL + VLDL → high atherogenic risk · I and V → pancreatitis.
+- Young + corneal arcus → familial hypercholesterolaemia.
+- Eruptive xanthomas, lipaemia retinalis → very high TG · ✗NOT LDL.
+- Friedewald: TC − HDL − TG/5 (g/l) · ✗NOT valid if TG ≥ 4 g/l.
+- Normal: LDL < 1.60, TG < 1.50, HDL > 0.40 g/l.
+- Uric acid > 6 ♀ / > 7 ♂ mg/dl · 90 % under-excretion · ✗NOT mostly diet.
+@trap
+- {tp TRAP} Xanthelasma can occur without any cardiovascular disease (MT22 Q3).
+- {tp TRAP} Type I and V have the highest TG but no raised atherosclerosis risk: their danger is pancreatitis.
+- {tp TRAP} Normal values (LDL < 1.60 g/l) only apply to a patient without risk factors.
+- {cl CLINIC} Abdominal cramps with very high triglycerides → think acute pancreatitis.
+- {cl CLINIC} Diabetes, obesity and dyslipidaemia often come together: in a diabetic, always check the lipids.
+@in3 Dyslipidaemia is a silent, common (4 %) abnormality of the lipoproteins; LDL (apo B100, 60 % cholesterol) is the atherogenic one, so Fredrickson IIa and IIb carry the high cardiovascular risk, while very high triglycerides (I, V) bring pancreatitis. Signs are rare: corneal arcus (young = familial hypercholesterolaemia), xanthelasma, tendon xanthomas, eruptive xanthomas and lipaemia retinalis; the lab gives TC, TG, HDL and LDL by Friedewald (TG < 4 g/l), and the LDL goal falls with the CV risk. Hyperuricaemia (> 6 mg/dl in women, > 7 in men) is 90 % under-excretion and leads to gout, tophi and uric acid stones.
+@cards
+# Lipoproteins
+- Chylomicrons carry mostly {{triglycerides}} from the gut.
+- The apoprotein of chylomicrons is {{B48}}.
+- LDL carries 60 % {{cholesterol}}.
+- The apoprotein of LDL is {{B100}}.
+- HDL carries apo {{A-I}} and A-II.
+- The endogenous pathway carries {{75}} % of the cholesterol.
+# Dyslipidaemia
+- Dyslipidaemia affects about {{4}} % of the population.
+- Fredrickson type IIa = high {{LDL}}.
+- Type IIb = high LDL + {{VLDL}}.
+- Type I = high {{chylomicrons}}, with no raised atherosclerosis risk.
+- Very high triglycerides can cause acute {{pancreatitis}}.
+# Signs
+- Corneal arcus in a young person suggests {{familial}} hypercholesterolaemia.
+- Yellow eyelid plaques are called {{xanthelasma}}.
+- Eruptive xanthomas appear on the buttocks and {{back}}.
+- Tendon xanthomas involve the hands and the {{Achilles}} tendons.
+- Creamy retinal vessels = lipaemia {{retinalis}}.
+# Lab and goals
+- Friedewald: LDL = TC − HDL − TG/{{5}} (g/l).
+- Friedewald is valid only if TG < {{4}} g/l.
+- Normal LDL (no risk factor) is below {{1.60}} g/l.
+- A creamy layer at 4 °C means excess {{chylomicrons}}.
+- Very high CV risk: LDL goal < {{55}} mg/dl.
+- {{Corticosteroids}} are a classic iatrogenic cause of dyslipidaemia.
+# Uric acid
+- Hyperuricaemia in men: uric acid > {{7}} mg/dl.
+- {{90}} % of hyperuricaemia is due to under-excretion.
+- Uric acid comes from {{xanthine}}.
+- Chronic gout forms {{tophi}}.
+- Uric acid stones can lead to kidney {{failure}}.

@@ -1,0 +1,149 @@
+@figs F0, F1
+@where Second half of the diarrhoea lecture. When diarrhoea lasts **more than 4 weeks**, the question is no longer "which germ?" but "**which mechanism?**". The comparison table (slide 20) and the fasting test are the heart of the chapter. Never asked yet (new prof): learn it well.
+@story
+# Five ways to lose water
+[[Chronic diarrhoea]] lasts more than 4 weeks. It comes from one or more mechanisms: **malabsorption**, **secretory** hypersecretion, an **osmotic** effect, an accelerated transit (**motor**) and an **exudative** loss of proteins. Find the mechanism and you narrow the causes (s13).
+# Ask like a detective
+Onset, duration, frequency, relation to meals or daytime. What do the stools look like: liquid, greasy, bloody, mucous? Weight loss, fever, abdominal pain? Drugs (NSAIDs, laxatives, antibiotics)? Family history of IBD, cancer, coeliac disease? (s14)
+# Examine everything
+Check hydration and nutrition. Examine the abdomen and do the !!digital rectal exam: it is mandatory!!. Look outside the abdomen too: lymph nodes, skin, joints, eyes, thyroid (s15).
+# Malabsorption
+Nutrients or vitamins are poorly absorbed: stools are **abundant, greasy, pale and foul-smelling**, with deficiencies (weight loss, anaemia, bone pain, brittle nails). Causes: coeliac disease, Crohn's, Whipple, lymphoma, giardiasis, pancreatic insufficiency, bile salt deficiency (s17).
+# Motor and osmotic: they stop with fasting
+**Motor**: the transit is too fast; stools are post-prandial and urgent, and improve with fasting (hyperthyroidism, diabetes, carcinoid tumour, gastrectomy, IBS). **Osmotic**: a substance pulls water into the gut (mannitol, lactulose, laxatives, lactase deficiency); !!it stops with fasting!!, without blood or general deterioration (s18).
+# Secretory and exudative: the gut leaks
+**Secretory**: active hypersecretion of water and electrolytes; !!it persists during fasting!! (IBD, endocrine tumours such as VIPoma, microscopic colitis, infections, colchicine, digitalis). **Exudative**: plasma proteins leak into the lumen (lymphangiectasia, lymphoma, cirrhosis, UC), shown by the **alpha-1 antitrypsin clearance** (s19).
+@chain Chronic diarrhoea, step by step
+- more than 4 weeks
+- history: stool aspect, meals, drugs, family
+- exam + digital rectal exam
+- name the mechanism (stool aspect, fasting)
+- first-line labs → second-line → endoscopy with biopsies
+@picture A kitchen sink that keeps overflowing. The drain is blocked by fat (malabsorption); someone pours sugar that pulls water (osmotic: stop pouring and it stops); the tap runs by itself (secretory: it never stops); the water rushes too fast (motor); or the pipe walls leak (exudative).
+@cya
+- Definition of chronic diarrhoea? The 5 mechanisms?
+- What do you ask in the history? Which drugs?
+- What is mandatory in the exam? Which extra-abdominal signs?
+- First-line tests? Second-line? Which endoscopy and biopsies? Imaging?
+- Malabsorption: stools, deficiencies, causes?
+- Motor: features and causes? Osmotic: features and causes?
+- Secretory: fasting and causes? Exudative: causes and proof?
+- Fill the comparison table: volume, stools, fasting, causes.
+@prof
+- Conclusion slide: a very common symptom, often benign but sometimes severe · **structured reasoning**: duration → stool aspect → associated signs → mechanism · a thorough history and exam are the cornerstone · use tests rationally.
+- No exam question yet: this is a new prof's lecture.
+@goal list the 5 mechanisms, take the history and exam, order the tests step by step, and use the stool aspect and the fasting test to name the mechanism.
+@sec Definition and mechanisms (slide 13)
+key: Diarrhoea lasting more than 4 weeks, due to one or more of 5 mechanisms.
+cue: Definition? | The 5 mechanisms?
+tags: [["sl", "Slides"]]
+- [fc Chronic] diarrhoea lasting !!> 4 weeks!!
+| Mechanism | What happens |
+| **malabsorption** | nutrients or vitamins not absorbed |
+| **secretory** | the gut actively secretes water and electrolytes |
+| **osmotic** | an osmotically active substance pulls water |
+| **motor** | accelerated transit → insufficient absorption |
+| **exudative** | plasma proteins leak into the lumen |
+@sec History and examination (slides 14–15)
+key: The story of the stool, the patient and the family; then hydration, nutrition, abdomen, rectum and the rest of the body.
+cue: 5 history points? | Which drugs? | Family history? | Mandatory exam? | Extra-abdominal signs?
+tags: []
+- [sg Timing] onset, duration, frequency, relation to **meals** or daytime
+- [sg Stools] liquid · !!greasy!! · **bloody** · mucous
+- [sg Associated] weight loss, fever, abdominal pain
+- [cs Drugs] NSAIDs · **laxatives** · antibiotics
+- [cs Family] IBD · cancer · coeliac disease
+- [sg Exam] hydration and nutrition · abdomen · !!digital rectal exam: mandatory!!
+- [sg Outside the abdomen] lymph nodes · skin · joints · eyes · **thyroid**
+@sec Additional tests (slide 16)
+key: First measure the damage, then hunt the cause, then look inside with biopsies.
+cue: First-line labs? | Second-line? | Which endoscopies and biopsies? | Imaging?
+tags: [["sl", "Slides"]]
+| Step | Investigations → purpose |
+| **first line** | CBC, CRP, electrolytes, liver tests, protein electrophoresis, calcium, vitamin D, ferritin, albumin → **severity and malabsorption** |
+| **second line** | TSH, HIV serology, !!anti-transglutaminase antibodies!!, stool parasitology → specific causes |
+| **endoscopy** | upper endoscopy with **duodenal biopsies** · colonoscopy with **ileal and colonic biopsies** → IBD, coeliac disease, microscopic colitis |
+| **imaging** | ultrasound, entero-CT (enteroscanner), MRI → masses, resection, lymph nodes |
+@sec Malabsorption (slide 17)
+key: Poor absorption of nutrients or vitamins: big greasy stools and deficiencies.
+cue: Stools? | 4 deficiency signs? | Small bowel causes? | 2 other causes?
+tags: []
+- [sg Stools] !!abundant, greasy, pale, foul-smelling!!
+- [sg Deficiencies] weight loss · anaemia · bone pain · brittle nails
+- [cs Small bowel] **coeliac disease** · Crohn's · Whipple · lymphoma · giardiasis
+- [cs Other] **pancreatic insufficiency** · bile salt deficiency
+@sec Motor and osmotic: they stop with fasting (slide 18)
+key: Too fast a transit (motor) or water pulled in by a substance (osmotic). Both improve or stop with fasting.
+cue: Motor: features and 5 causes? | Osmotic: features and causes?
+tags: []
+- [sg Motor] accelerated transit → insufficient absorption · **post-prandial**, imperious (urgent) · !!improves with fasting!!
+- [cs Motor causes] **hyperthyroidism** · diabetes · carcinoid tumour · gastrectomy · IBS
+- [sg Osmotic] osmotically active substances · !!stops with fasting!! · **no blood**, no general deterioration
+- [cs Osmotic causes] mannitol · lactulose · laxatives · **lactase deficiency**
+@sec Secretory and exudative: they leak (slide 19)
+key: Active secretion of water (persists while fasting) or a leak of plasma proteins (proved by alpha-1 antitrypsin clearance).
+cue: Secretory: fasting? 5 causes? | Exudative: causes? Proof?
+tags: []
+- [sg Secretory] active hypersecretion of water and electrolytes · !!persists during fasting!!
+- [cs Secretory causes] IBD · endocrine tumours (**VIPoma**) · microscopic colitis · infections · drugs (**colchicine, digitalis**)
+- [sg Exudative] loss of plasma proteins into the intestinal lumen
+- [cs Exudative causes] lymphangiectasia · lymphoma · cirrhosis · ulcerative colitis
+- [ts Proof] !!alpha-1 antitrypsin clearance!!
+@sec The comparison table (slide 20)
+key: Volume, stool aspect and the fasting test sort the 4 main mechanisms.
+cue: Osmotic? | Secretory? | Malabsorptive? | Motor?
+tags: [["sl", "Slides"]]
+| Mechanism | Stops fasting? | Volume, stools · causes |
+| **osmotic** | !!yes!! | moderate, watery · lactose intolerance |
+| **secretory** | !!no!! | profuse, watery · cholera, VIPoma |
+| **malabsorptive** | no | abundant, greasy · coeliac disease, pancreatitis |
+| **motor** | yes | variable, food debris · IBS, hyperthyroidism |
+---
+| You see | Mechanism → next step |
+| bloating + diarrhoea after milk, stops when fasting | **osmotic** (lactase deficiency) |
+| urgent stools after meals, tremor, weight loss, fast pulse | **motor** (hyperthyroidism) → TSH |
+| big pale greasy foul stools, anaemia, brittle nails | **malabsorption** → anti-transglutaminase, duodenal biopsies |
+| profuse watery stools going on while fasting | **secretory** → colonoscopy + biopsies |
+@memo
+- Chronic diarrhoea > 4 weeks · 5 mechanisms: malabsorption, secretory, osmotic, motor, exudative.
+- Digital rectal exam is mandatory · ✗NOT optional.
+- Fasting: osmotic stops, motor improves · secretory and malabsorptive go on.
+- Greasy, pale, foul, abundant stools = malabsorption.
+- Osmotic: no blood, no general deterioration · ✗NOT bloody.
+- Exudative → alpha-1 antitrypsin clearance.
+- Tests: first-line labs → TSH, HIV, anti-transglutaminase, parasites → endoscopy with biopsies.
+@trap
+- {tp TRAP} Hyperthyroidism and diabetes give a motor diarrhoea, not a secretory one.
+- {tp TRAP} Cholera is secretory (acute, G6a); VIPoma is the chronic secretory example.
+- {cl CLINIC} Bloating and diarrhoea after milk, stopping with fasting → lactase deficiency (osmotic).
+- {cl CLINIC} Greasy stools + anaemia + bone pain → malabsorption: search coeliac disease (anti-transglutaminase, duodenal biopsies).
+- {cw CHECK WITH PROF} Slide 20 says malabsorptive diarrhoea does not stop with fasting; some books say it improves. Learn the slide.
+@in3 Chronic diarrhoea lasts more than 4 weeks and comes from 5 mechanisms: malabsorption, secretory, osmotic, motor, exudative. Take the history (stool aspect, meals, drugs, family), examine with a mandatory digital rectal exam, then test step by step: first-line labs, then TSH, HIV, anti-transglutaminase and parasites, then endoscopy with duodenal, ileal and colonic biopsies. Malabsorption gives greasy, pale, foul stools; osmotic and motor diarrhoea stop or improve with fasting; secretory diarrhoea persists while fasting; exudative diarrhoea is proved by the alpha-1 antitrypsin clearance.
+@cards
+# Definition and work-up
+- Chronic diarrhoea lasts more than {{4}} weeks.
+- In chronic diarrhoea the {{digital rectal}} exam is mandatory.
+- Coeliac disease is screened with anti-{{transglutaminase}} antibodies.
+- Coeliac disease is confirmed by {{duodenal}} biopsies.
+- Colonoscopy is done with ileal and {{colonic}} biopsies.
+- Hyperthyroidism is screened with {{TSH}}.
+# Malabsorption
+- Malabsorption stools are abundant, greasy, pale and {{foul-smelling}}.
+- Malabsorption gives weight loss, anaemia, bone pain and brittle {{nails}}.
+- Pancreatic {{insufficiency}} causes malabsorption.
+- {{Giardiasis}} is a parasitic cause of malabsorption.
+# Motor and osmotic
+- Motor diarrhoea is post-prandial and {{imperious}}.
+- Motor diarrhoea {{improves}} with fasting.
+- Hyperthyroidism causes a {{motor}} diarrhoea.
+- Osmotic diarrhoea {{stops}} with fasting.
+- Lactase deficiency causes an {{osmotic}} diarrhoea.
+- Lactulose and mannitol cause an {{osmotic}} diarrhoea.
+# Secretory and exudative
+- Secretory diarrhoea {{persists}} during fasting.
+- An endocrine tumour causing secretory diarrhoea = {{VIPoma}}.
+- Colchicine and {{digitalis}} cause secretory diarrhoea.
+- Exudative diarrhoea is a loss of plasma {{proteins}}.
+- Exudative diarrhoea is proved by alpha-1 {{antitrypsin}} clearance.
+- Secretory diarrhoea volume is {{profuse}}.
+- Malabsorptive diarrhoea volume is {{abundant}}.

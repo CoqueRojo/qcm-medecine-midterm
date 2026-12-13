@@ -1,0 +1,199 @@
+@figs F0
+@where Lecture on steroid hormones (Pr Kamal), part 1: the **adrenal cortex** (cortisol, aldosterone, adrenal androgens). The sex steroids, the gonads and pregnancy are C5b. Asked in JUN23 Q9–Q12 (with a clinical case), MT-K Q10, Q11, Q14, the mock and the shared set.
+@story
+# Cousins of cholesterol
+All [[steroid hormones]] come from !!cholesterol!!, taken from the blood, and their first common precursor is [[pregnenolone]]. There are 4 families: **glucocorticoids** (cortisol), **mineralocorticoids** (aldosterone), **androgens** (testosterone) and **female hormones** (estradiol, progesterone). What a cell makes depends on its **enzymes** (s3–5).
+# Three zones, three jobs
+The adrenal **cortex** has 3 layers. The **glomerular** zone makes aldosterone (salt), the **fascicular** zone mainly cortisol (sugar), the **reticular** zone androgens from DHEA (sex). Remember **G-F-R = salt, sugar, sex** (s6–7).
+# One key door
+In the mitochondria, [[20-22 desmolase]] cuts the side chain of cholesterol and gives pregnenolone. This is !!the key enzyme!!: **ACTH** drives it in the adrenal, **LH and FSH** in the gonads. Then the microsomal enzymes (17α-hydroxylase, 3β-dehydrogenase + isomerase, **21-** and **11β-hydroxylase**) build each hormone (s19–26).
+# Cortisol and aldosterone
+**Cortisol** (20 mg a day, highest in the morning) is the **stress hormone**: it burns sugars, fats and proteins, calms inflammation, and matures the fetal liver and lung. **Aldosterone** acts on the **distal tubule**: it keeps Na⁺ and lets K⁺ go, so blood volume and pressure rise. ACTH drives cortisol; the renin–angiotensin system drives aldosterone (s31, s43–55).
+# When 21-hydroxylase is missing
+With no cortisol there is no brake: **ACTH rises**, the desmolase is pushed and the cortex grows (the "virilising adrenal tumour"). The blocked precursor **17-OH-progesterone** piles up and spills into **androgens**. A girl is born with ambiguous genitalia; later come primary amenorrhoea, hirsutism and dehydration attacks !!refractory to rehydration!! (s27–29).
+# Too little, too much
+In [[Addison]] disease (TB, autoimmunity) cortisol and aldosterone fall, the skin darkens (**MSH** shares its precursor with ACTH), BP is low and K⁺ high. In [[Cushing]] syndrome cortisol is too high: fat face and trunk, hypertension, diabetes. In [[Conn]] syndrome a glomerular adenoma makes too much aldosterone: hypertension with Na⁺ high and K⁺ low (s58–64).
+@chain From cholesterol to cortisol
+- cholesterol from the blood
+- mitochondria: 20-22 desmolase → pregnenolone (ACTH)
+- microsomes: 17α-hydroxylase → 17-OH pregnenolone
+- 3β-dehydrogenase + isomerase → 17-OH progesterone
+- 21-hydroxylase → 11-deoxycortisol
+- 11β-hydroxylase → cortisol → (liver) cortisone
+@picture The cortex is a **three-floor bakery** fed with one flour (cholesterol). The ground floor bakes salt bread (aldosterone), the middle floor sugar cakes (cortisol), the top floor "sex" pastries (androgens). If the oven of the middle floor breaks (21-hydroxylase), the manager (ACTH) keeps sending flour, and the dough has nowhere to go but upstairs: too many androgens.
+@cya
+- What do all steroids come from? What is the first precursor? Name the 4 families.
+- How many carbons do estrogens, androgens and C21 steroids have?
+- Which zone makes what? Where are adrenal androgens made?
+- Name the 4 kinds of enzymes. What is the key enzyme, where, and who drives it?
+- Give the cortisol line and the aldosterone line with their enzymes.
+- 6 actions of cortisol? Its role in the fetus?
+- Where does aldosterone act, and how is it regulated?
+- 21-hydroxylase deficiency: what falls, what rises, and which signs?
+- Addison: causes, signs, lab? Why is the skin dark?
+- Cushing syndrome vs disease? Conn: ionogram?
+@prof
+- JUN23 Q9: steroids = **cortisol**, **aldosterone**, **estradiol** · ✗NOT cholesterol (the source).
+- MT-K Q10: steroids = **testosterone**, **cortisol**, **estradiol** · ✗NOT angiotensin.
+- Set Q11 ⚠: **cortisol**, **testosterone** · ✗NOT adrenaline · pregnenolone left out (a precursor).
+- JUN23 Q10: some are made in the **3 layers** of the adrenal cortex · estrogens need **androgens** · ovary = main estrogen source in the 1st trimester (C5b) · ✗NOT from triglycerides.
+- MOCK Q9: estrogens derive from **androgens** · ✗NOT triglycerides · ✗NOT "placenta main source".
+- Set Q12: precursor **pregnenolone**, all from **cholesterol** · ✗NOT all adrenal · ✗NOT "key enzyme = 21-hydroxylase" (it is 20-22 desmolase).
+- MT-K Q14: adrenal androgens = !!reticular zone!! · ✗NOT medulla, glomerular, fascicular.
+- JUN23 Q11–Q12 (case: girl of 16, primary amenorrhoea, male-type hair, two baby brothers dead, retroperitoneal mass) → **virilising adrenal tumour** (21-OH deficiency) → **17-OH-progesterone ↑** · ✗NOT CA125, estradiol, progesterone.
+- MT-K Q11: 21-OH deficiency = "adrenal tumour" (the slide's name) with **ambiguous genitalia** in girls · ✗NOT dehydration sensitive to rehydration · ✗NOT hypercorticism and hyperaldosteronism (both fall).
+- Set Q14: 21-OH deficiency → **ACTH hypersecretion** · ✗NOT cortisol excess · ✗NOT gonadal tumour.
+- Set Q13: the pituitary secretes **ACTH** and **FSH** · ✗NOT TRH, GnRH (hypothalamus).
+@goal map the steroid pathways with their enzymes, place each hormone in its zone, explain 21-hydroxylase deficiency, and read the Addison, Cushing and Conn profiles.
+@sec Origin and families (slides 3–5, 15–17)
+key: All steroids come from cholesterol through pregnenolone; the enzymes of each cell decide the family.
+cue: Source? | First precursor? | 4 families? | C18, C19, C21? | What decides the type?
+tags: [["ex", "asked 4×"]]
+- [fc Source] !!cholesterol!! from the blood · structure close to cholesterol · ✗NOT triglycerides
+- [fc Precursor] **pregnenolone**, the first common precursor
+- [fc Families] glucocorticoids: **cortisol** · mineralocorticoids: **aldosterone** · androgens: **testosterone** · female: **estradiol**, **progesterone**
+| Carbons | Steroids |
+| **C18** | estrogens (E1, E2, E3) |
+| **C19** | androgens (DHEA, androstenedione, testosterone) |
+| **C21** | progesterone, **cortisol**, **aldosterone** |
+- [fc Specificity] the type made depends on **cell differentiation** and on the **enzymes** of each tissue
+fig: S1.1
+@sec The adrenal cortex: 3 zones (slides 6–7)
+key: Each layer has its own enzymes, so its own hormone: G = salt, F = sugar, R = sex.
+cue: Glomerular? | Fascicular? | Reticular? | Medulla?
+tags: [["ex", "asked 2×"]]
+- [fc Glomerular] **mineralocorticoids** (aldosterone) · exclusively here
+- [fc Fascicular] mainly **glucocorticoids** (cortisol) · partly androgens
+- [fc Reticular] !!androgens!!, from **DHEA**, some turned into estrogens
+- [fc Medulla] catecholamines, not steroids (C3)
+box mn MNEMONIC:
+  > **G-F-R** from outside in = **salt, sugar, sex** (aldosterone, cortisol, androgens).
+@sec Enzymes and the common stage (slides 19–22)
+key: In the mitochondria, 20-22 desmolase makes pregnenolone: the key, regulated step. Then microsomes.
+cue: 4 enzyme types? | Key enzyme? | Where? | Driven by? | Microsome products?
+tags: [["ex", "asked 1×"]]
+- [fc Hydroxylases] oxygenases
+- [fc Desmolases] break the bond between 2 carbons after their oxygenation
+- [fc Dehydrogenase + isomerase] remove 2 H · flip a double bond (3β-HSD)
+- [fc Mitochondria] hydroxylation at C20 and C22, then !!20-22 desmolase!! cuts the side chain → **pregnenolone**
+- [fc Key enzyme] 20-22 desmolase · stimulated by **ACTH** (adrenal cortex) and **LH, FSH** (gonads)
+- [fc Microsomes] 17α-hydroxylase, 3β-dehydrogenase + isomerase → 17α-OH pregnenolone, **progesterone**, **17α-OH progesterone**
+@sec Cortisol and aldosterone lines (slides 23–32)
+key: Fascicular: the 17-OH line, then 21 and 11β → cortisol. Glomerular: progesterone, then 21, 11β, 18 → aldosterone.
+cue: Cortisol: where, which path? | 2 last enzymes? | Daily output? | Fate? | Aldosterone path? | DOC? | Corticosterone?
+tags: [["sl", "Slides"]]
+flow: 17-OH pregnenolone > 17-OH progesterone > 21-hydroxylase > 11β-hydroxylase > !cortisol
+- [fc Cortisol] in the microsomes of the **fascicular zone** only · 17α-OH pathway predominates · **20 mg/day** · metabolised in the liver by 11β-dehydrogenase into **cortisone**
+flow: progesterone > 21-hydroxylase: DOC > 11β-hydroxylase: corticosterone > 18-OH corticosterone > !aldosterone
+- [fc Aldosterone] **glomerular zone** exclusively · via progesterone (not secreted by the cortex)
+- [fc DOC] deoxycorticosterone: small mineralocorticoid activity
+- [fc Corticosterone] gluco- and mineralocorticoid actions, but !!far weaker than aldosterone!!
+- [fc Adrenal androgens] mainly **DHEA**, circulating as **S-DHEA** · androstenedione · only **1 %** of testosterone comes from DHEA
+@sec Cortisol (slides 43–44, 54)
+key: The stress hormone: fuel out, inflammation down, fetus matured; ACTH drives it, cortisol brakes ACTH and CRF.
+cue: 6 actions? | When maximal? | Fetal liver? | Fetal lung? | Preterm baby? | Regulation?
+tags: [["sl", "Slides"]]
+- [fc Fuel] **catabolism** of carbohydrates, fats, proteins · !!maximal in the morning!!
+- [fc Other] fetal development · **anti-inflammatory** · nerve excitability ↑ · bone **demineralisation** · water and salt retention (**oedema**)
+- [fc Pregnancy] cortisol ↑ → fetal **liver** (glycogen) and fetal **lung** (**surfactant**, indirectly)
+- [fc Preterm] no surfactant → alveoli collapse → !!hyaline membrane disease!!
+flow: CRF (hypothalamus) > ACTH (pituitary) > !cortisol
+- [fc Feedback] circulating cortisol brakes pituitary **ACTH** and hypothalamic **CRF**
+@sec Aldosterone (slides 45–46, 55)
+key: Na⁺ kept, K⁺ lost in the distal tubule → volume and BP up; the renin–angiotensin system drives it.
+cue: Where? | Na⁺, K⁺? | Result? | Who releases renin? | The chain? | Gestational case?
+tags: [["ex", "asked 1×"]]
+- [fc Distal tubule] !!Na⁺ retention, K⁺ elimination!! → blood volume and BP ↑
+flow: BP falls > renin (kidney) > angiotensinogen (liver) > angiotensin I > ACE > angiotensin II > !aldosterone
+- [fc Renin] released by the juxtaglomerular cells when baroreceptors sense low BP · angiotensin II also constricts vessels and releases **ADH**
+box clin CLINIC · gestational hypertension:
+  > A rare genetic **mutation of the aldosterone receptor** lets it recognise **progesterone** as a potent agonist. Normally progesterone, which rises a lot in pregnancy, is a natural **antagonist** of this receptor (s32).
+@sec 21-hydroxylase deficiency (slides 27–29, 64)
+key: No cortisol → no brake → ACTH ↑ → the precursor piles up and goes to androgens.
+cue: What falls? | What rises? | Why ACTH? | Test? | Girl at birth? | Adolescence? | Prevention? | 11-hydroxylase?
+tags: [["ex", "asked 4×"]]
+- [cs Block] cortisol and aldosterone ↓ or absent · !!17-OH progesterone ↑!! · DHEA, androstenedione ↑
+- [cs No brake] no negative feedback → **ACTH ↑** → 20-22 desmolase overactive → cortex hypertrophy ("virilising adrenal tumour")
+- [fc Name] = **congenital adrenal hyperplasia** (CAH) · inherited
+- [sg Birth] !!ambiguous external genitalia!! in the girl · boys: early virilisation
+- [sg Adolescence] **primary amenorrhoea** · early puberty (fast hirsutism) · dehydration attacks !!refractory to rehydration!!
+- [tr Prevention] in families at risk: corticoids before the **6th week of amenorrhoea**
+- [cs 11-hydroxylase] **high BP** (DOC ↑) · cortisol, corticosterone, aldosterone ↓ · androstenedione ↑
+@sec Hypocorticism (slides 57–60)
+key: Cortisol low with ACTH high = the adrenal is sick (Addison); with ACTH low = the pituitary or hypothalamus.
+cue: Addison: causes? | Signs? | Why dark? | Lab? | Isolated hypoaldosteronism? | Central?
+tags: [["sl", "Slides"]]
+- [cs Addison] total primary hypocorticism · **tuberculosis** or **autoimmune** · lethal without replacement
+- [sg Signs] hypotension, asthenia, hypothermia, hypoglycaemia · !!mucocutaneous hyperpigmentation!! (**MSH** has the same precursor as ACTH)
+- [ts Lab] cortisol ↓ · aldosterone ↓ · **K⁺ ↑**
+- [cs Isolated hypoaldosteronism] rarer · K⁺ ↑, H⁺ ↑ · Na⁺ ↓, aldosterone ↓
+- [cs Central] **Sheehan** syndrome (pituitary) or hypothalamic · cortisol ↓, **ACTH ↓**
+@sec Hypercorticism (slides 61–63)
+key: Cushing = cortisol excess, Conn = aldosterone excess; the source may be adrenal or pituitary.
+cue: Cushing signs? | Lab? | Hyperandrogenism? | Conn? | Central?
+tags: [["sl", "Slides"]]
+- [cs Cushing syndrome] adrenal tumour · **facio-truncal obesity**, hypertension, diabetes, dysmenorrhoea, ± virilisation · cortisol ↑, hyperglycaemia
+- [cs Hyperandrogenism] reticular hypercorticism or virilising adrenal tumour · **DHA ↑**
+- [cs Conn] glomerular zone **adenoma** · moderate hypertension · !!Na⁺ ↑, K⁺ ↓, H⁺ ↓!!
+- [cs Central] ACTH-secreting pituitary adenoma = Cushing's **disease**
+| Profile | Cortisol · ACTH · K⁺ |
+| Addison | ↓ · ↑ · ↑ |
+| central hypocorticism | ↓ · ↓ · — |
+| Cushing (adrenal) | ↑ · ↓ · — |
+| Conn | — · — · ↓ |
+| 21-OH deficiency | ↓ · ↑ · ↑ |
+box cwp CHECK WITH PROF:
+  > The ACTH and K⁺ arrows for Cushing, Conn and 21-OH deficiency are deduced from the feedback and aldosterone rules of the slides, not written on them ⚠.
+@memo
+- All steroids from cholesterol via pregnenolone · ✗NOT triglycerides · cholesterol itself is not a hormone.
+- Key enzyme = 20-22 desmolase (mitochondria, ACTH) · ✗NOT 21-hydroxylase.
+- G = aldosterone, F = cortisol, R = androgens · adrenal androgens = reticular · ✗NOT medulla.
+- Estrogens need androgens (aromatase) · ✗NOT angiotensin, adrenaline (not steroids).
+- Aldosterone: distal tubule, Na⁺ kept, K⁺ lost.
+- 21-OH deficiency: cortisol and aldosterone ↓, ACTH ↑, 17-OH progesterone ↑, androgens ↑ · ✗NOT hypercorticism · dehydration ✗NOT sensitive to rehydration.
+- Addison: cortisol ↓, aldosterone ↓, K⁺ ↑, dark skin · Conn: Na⁺ ↑, K⁺ ↓.
+@trap
+- {tp TRAP} Cholesterol and pregnenolone are precursors, not steroid hormones in the exam keys.
+- {tp TRAP} 21-OH deficiency is called a "virilising adrenal tumour" but it is a hyperplasia with **low** cortisol.
+- {tp TRAP} Cushing **syndrome** = adrenal tumour; Cushing **disease** = pituitary ACTH adenoma.
+- {tp TRAP} Progesterone is normally an **antagonist** of the aldosterone receptor.
+- {cl CLINIC} Girl with primary amenorrhoea, male-type hair and baby brothers who died of "infection" (salt-losing crises) → 21-OH deficiency → 17-OH progesterone.
+- {cl CLINIC} Tired, hypotensive patient with dark skin and gums and a high K⁺ → Addison.
+- {mn MNEMONIC} **G-F-R = salt, sugar, sex**.
+@in3 All steroids come from cholesterol through pregnenolone, made in the mitochondria by the key enzyme 20-22 desmolase (ACTH in the adrenal, LH and FSH in the gonads). The cortex has three zones: glomerular → aldosterone (Na⁺ kept, K⁺ lost, driven by renin–angiotensin), fascicular → cortisol (stress hormone, 21- then 11β-hydroxylase, braking ACTH and CRF), reticular → androgens from DHEA. In 21-hydroxylase deficiency cortisol and aldosterone fall, ACTH rises and 17-OH progesterone spills into androgens (ambiguous genitalia, refractory dehydration); Addison darkens the skin with low cortisol and high K⁺, Cushing and Conn are the excesses.
+@cards
+# Origin
+- All steroid hormones derive from {{cholesterol}}.
+- The first common precursor of steroids is {{pregnenolone}}.
+- Estrogens have {{18}} carbons.
+- Androgens have {{19}} carbons.
+- Cortisol and aldosterone have {{21}} carbons.
+- The type of steroid depends on the tissue's {{enzymes}}.
+# Zones and enzymes
+- The glomerular zone makes {{aldosterone}}.
+- The fascicular zone mainly makes {{cortisol}}.
+- Adrenal androgens come from the {{reticular}} zone.
+- The key enzyme of steroid synthesis is 20-22 {{desmolase}}.
+- 20-22 desmolase works in the {{mitochondria}}.
+- In the adrenal, 20-22 desmolase is stimulated by {{ACTH}}.
+- The last two enzymes of cortisol synthesis are 21- and {{11β}}-hydroxylase.
+- The liver turns cortisol into {{cortisone}}.
+- The main adrenal androgen precursor is {{DHEA}}.
+# Actions and regulation
+- Cortisol output is about {{20}} mg a day.
+- Cortisol is maximal in the {{morning}}.
+- Lack of surfactant in a preterm baby causes {{hyaline membrane}} disease.
+- Cortisol brakes ACTH and hypothalamic {{CRF}}.
+- Aldosterone acts on the {{distal}} tubule of the kidney.
+- Aldosterone retains sodium and eliminates {{potassium}}.
+- Aldosterone is driven by the renin–{{angiotensin}} system.
+# Diseases
+- 21-hydroxylase deficiency raises 17-OH {{progesterone}}.
+- In 21-OH deficiency, the lack of cortisol raises {{ACTH}}.
+- 21-OH deficiency gives {{ambiguous}} genitalia in girls.
+- 21-OH deficiency dehydration is {{refractory}} to rehydration.
+- At-risk pregnancies get corticoids before the {{6th}} week of amenorrhoea.
+- Addison disease: cortisol ↓, aldosterone ↓ and hyper{{kalaemia}}.
+- Addison skin darkens because MSH shares its precursor with {{ACTH}}.
+- Conn syndrome is an adenoma of the {{glomerular}} zone.
+- Cushing's disease is an ACTH-secreting {{pituitary}} adenoma.

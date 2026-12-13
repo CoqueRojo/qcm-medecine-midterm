@@ -1,0 +1,167 @@
+@figs S5.1
+@where Lecture 4 of Pr Kamal. A peptide hormone (like the catecholamines, unlike the steroids). Diabetes itself is seen in semiology; here: structure, secretion, actions and the lab follow-up. Asked in JUN23 Q13–Q16, MT-K Q18 and Q20, the mock and the shared set.
+@story
+# The island hormone
+[[Insulin]] (Latin insula, island) is a peptide made by the **β cells** of the [[islets of Langerhans]] of the pancreas. It is !!the only hypoglycaemic hormone!!, it rules the energy substrates (glucose, fatty acids, ketone bodies), it has long-term effects on growth, and it is vital: !!without it, death comes within a few months!! (s3–4).
+# Two chains and a spare part
+Insulin is a small protein: a short **A chain (21 amino acids)** and a long **B chain (30)**, held by **3 disulphide bridges** (2 between the chains, 1 inside A). Its gene is on chromosome **11**. It is made as [[pro-insulin]] (A-B-C) and stored in granules (s5–6).
+# The cut
+When the β cell is stimulated (glucose, food, glucagon), a proteinase cuts pro-insulin and releases the **C-peptide**. So insulin and C-peptide !!leave the cell together!!, in equal amounts (s7).
+# How glucose rings the bell
+After a meal, glucose enters the β cell and its metabolism raises **ATP**. ATP closes the **K⁺ channels**, the membrane **depolarises**, voltage-gated **Ca²⁺ channels** open, and calcium pushes the granules out (**exocytosis**). The released insulin binds its own receptor on the β cell and switches on its own gene: the stores are refilled quickly (s8–9).
+# Store now
+Insulin is a storage hormone. Liver and muscle build **glycogen** and burn glucose (glycolysis); gluconeogenesis, glycogen breakdown and the exit of glucose from the liver stop. Fat cells take fatty acids and glucose and build **triglycerides**; lipolysis stops. Muscle takes amino acids and builds protein (s10–13).
+# Diabetes in the lab
+Diagnosis: **fasting glucose**, **HbA1c** (HPLC), glycosuria and ketonuria, and the oral glucose load for pre-diabetes. Follow-up: glucose **every month**, HbA1c **every 2–3 months**, or [[fructosamine]] **every 15 days** if the patient has a haemoglobin disease, plus strips, lipids, microalbuminuria, creatinine and urea (s14).
+@chain From glucose to insulin
+- glucose enters the β cell
+- metabolism → ATP ↑
+- K⁺ channels close → depolarisation
+- voltage-gated Ca²⁺ channels open → Ca²⁺ ↑
+- exocytosis: insulin + C-peptide
+- autocrine: insulin → own receptor → own gene → stores refilled
+@picture Insulin is the **warehouse manager after a delivery**: every truck (glucose, fatty acids, amino acids) is unloaded into the stores (liver, muscle, fat). While he is on duty, nobody takes goods out: no gluconeogenesis, no glycogen breakdown, no lipolysis, no protein breakdown.
+@cya
+- Which cells make insulin? Why is it vital? What are its 3 storage places?
+- Describe the structure: chains, amino acids, bridges. Which chromosome?
+- What is pro-insulin? What cuts it, and what comes out?
+- Give the 5 steps from glucose entry to exocytosis.
+- What does the secreted insulin do to the β cell itself?
+- 3 carbohydrate pathways activated, 3 inhibited?
+- 2 lipid effects activated, 1 inhibited?
+- Protein effects? Sodium?
+- Which genes are activated, which repressed?
+- Diagnosis tests? Follow-up tests and their rhythm?
+@prof
+- JUN23 Q13: insulin is **vital**, the **only hypoglycaemic** hormone, secreted **with C-peptide** · ✗NOT α cells.
+- MT-K Q20: only hypoglycaemic hormone · long-term effect on **growth** · big role in **energy substrates** · ✗NOT α cells.
+- MOCK Q2 = set Q21: structure = **peptides A and B** (+ 3 disulphide bridges in the mock) · ✗NOT the C-peptide · ✗NOT an enzyme.
+- MT-K Q18: C-peptide is **secreted with insulin** and was **bound to it** · ✗NOT "100 % recycled, not secreted".
+- JUN23 Q16 = set Q22: glucose in the β cell → **exocytosis**, insulin binds the **β cell's own receptor**, **gene transcription** → rapid refilling · ✗NOT inhibition of secretion · ✗NOT "stays bound to C-peptide".
+- JUN23 Q14: **TG synthesis ↑**, glucose → **acetyl-CoA** ↑, **lipolysis ↓** · ✗NOT "blocks fatty acid entry into the adipocyte".
+- MOCK Q11: activates **TG synthesis** · ✗NOT gluconeogenesis · ✗NOT "inhibits glycogen synthesis" · ✗NOT "inhibits amino acid uptake".
+- JUN23 Q15 = set Q23: **storage** of energy, glucose–**Na⁺ co-transport**, **gluconeogenesis ↓**, lipogenesis, glycogenesis · ✗NOT glucose exit from the liver.
+- Set Q24: amino acid **uptake** by muscle, **anabolic** · ✗NOT protein catabolism · ✗NOT amino acids → glucose.
+@goal describe insulin and its C-peptide, explain how glucose makes the β cell secrete, list every metabolic action, and give the lab tests of diabetes with their rhythm.
+@sec Identity card (slides 3–4)
+key: The β-cell peptide, the only hypoglycaemic hormone, and a vital one.
+cue: Which cells? | Only what? | Secreted according to? | 3 storage places? | Absence?
+tags: [["ex", "asked 2×"]]
+- [fc Source] peptide hormone of the **β cells** of the islets of Langerhans (stain red on a pancreas section)
+- [fc Role] major role in **energy substrates**: glucose, fatty acids, ketone bodies
+- [fc Only] !!the only hypoglycaemic hormone!! · secreted according to nutrition (high glucose, food in the gut) and physical activity
+- [fc Stores] dietary glucose is stored in **muscle**, **adipose tissue** and **liver**
+- [fc Growth] longer-term effects on growth
+- [fc Vital] its absence is !!fatal within a few months!!
+@sec Structure and maturation (slides 5–7)
+key: Two chains held by 3 bridges, made as pro-insulin; the C-peptide is cut out and leaves with insulin.
+cue: A chain? | B chain? | Bridges? | Gene? | Pro-insulin? | What cuts? | What is secreted?
+tags: [["ex", "asked 3×"]]
+| Part | Detail |
+| **A chain** | short · **21** amino acids · 1 intrachain S–S |
+| **B chain** | long · **30** amino acids |
+| bridges | !!3 disulphide bridges!!: 2 interchain + 1 inside A |
+| gene | short arm of chromosome **11** |
+flow: mRNA > pre-pro-insulin > pro-insulin (A-B-C) > storage granules > proteinase cuts C > !insulin + C-peptide
+- [fc Granules] pro-insulin folds on itself and waits in the secretory granules for a stimulus (post-prandial hyperglycaemia)
+- [fc Stimuli] food (glucose), hormones (**glucagon**) bring pro-insulin to a **proteinase**
+- [fc Secretion] insulin + C-peptide !!secreted together!!
+box clin CLINIC:
+  > Because the C-peptide leaves with the patient's own insulin, measuring it tells the patient's own secretion even when he injects insulin {bs BEYOND THE SLIDES}.
+@sec How the β cell secretes (slides 8–9)
+key: Glucose → ATP → K⁺ channels close → depolarisation → Ca²⁺ in → exocytosis; then insulin refills its own stores.
+cue: First step? | K⁺? | Ca²⁺? | Exocytosis? | Autocrine effect?
+tags: [["ex", "asked 1×"]]
+1. **glucose** enters the β cell and is metabolised → **ATP ↑**
+2. ATP !!inhibits the K⁺ channels!! (K-ATP) → K⁺ stays in
+3. the membrane **depolarises**
+4. **voltage-gated Ca²⁺ channels** (L-type) open → intracellular Ca²⁺ ↑
+5. Ca²⁺ drives contractile systems → granules fuse with the membrane → **exocytosis**
+- [fc Autocrine] released insulin binds !!its own receptor on the β cell!! → transcription of its **own gene** → rapid restoration of the reserves
+@sec Carbohydrate actions (slide 10)
+key: Liver and muscle store and burn glucose; the liver stops making and releasing it.
+cue: 3 activated? | 3 inhibited?
+tags: [["ex", "asked 2×"]]
+| Activated | Inhibited |
+| **glycogenesis** (liver, muscle) | **gluconeogenesis** (liver) |
+| **glycolysis** (liver, muscle) | glycogenolysis (liver, muscle) |
+| pentose phosphate pathway (liver) | !!exit of free glucose from the liver!! |
+@sec Lipid, protein and sodium actions (slides 11–12)
+key: Fat cells fill up, muscles build protein, and nothing is broken down.
+cue: Fatty acids? | Glucose in the adipocyte? | Lipolysis? | Amino acids? | Catabolism? | Sodium?
+tags: [["ex", "asked 4×"]]
+- [fc Fatty acids] entry of fatty acids from lipoproteins into the adipocyte ↑ · !!triglyceride synthesis ↑!!
+- [fc Glucose in fat] entry of glucose into the adipocyte ↑ · converted to **acetyl-CoA** for fatty acid synthesis
+- [fc Lipolysis] !!inhibited!! in the adipocyte
+- [fc Protein] muscle **amino acid uptake ↑** · protein **anabolism**
+- [fc Inhibited] protein **catabolism** · amino acids → glucose (gluconeogenesis)
+- [fc Sodium] stimulates the **co-transport of glucose and Na⁺**
+@sec Gene expression (slide 13)
+key: Insulin switches on the genes of fat building and glucose burning, and switches off gluconeogenesis.
+cue: Lipogenesis gene? | Glycolysis genes? | Repressed?
+tags: [["sl", "Slides"]]
+- [fc Activated] lipogenesis: **fatty acid synthase** · glycolysis: **glucokinase**, **pyruvate kinase**
+- [fc Repressed] **gluconeogenesis**
+@sec Diabetes: diagnosis and follow-up (slide 14)
+key: Glucose and HbA1c diagnose; glucose monthly, HbA1c every 2–3 months, fructosamine every 15 days if haemoglobin is abnormal.
+cue: 4 diagnostic tests? | HbA1c technique? | Rhythm of glucose? | HbA1c? | Fructosamine: when? | Other follow-up?
+tags: [["sl", "Slides"]]
+- [ts Diagnosis] **fasting glucose** · **HbA1c** by HPLC (also shows a haemoglobinopathy) · glycosuria, ketonuria · **oral glucose load** → pre-diabetes
+- [ts Glucose] fasting and post-prandial · !!every month!!
+- [ts HbA1c] !!every 2–3 months!!
+- [ts Fructosamine] serum proteins · the alternative **if haemoglobinopathy** · !!every 15 days!!
+- [ts Strips] glycosuria, ketonuria, proteinuria (self-monitoring)
+- [ts Complications] lipid profile · **microalbuminuria** · serum creatinine, urea
+fig: S8.1
+@memo
+- β cells (✗NOT α) · only hypoglycaemic hormone · vital · secreted with C-peptide.
+- A chain 21 AA + B chain 30 AA + 3 S–S · ✗NOT the C-peptide (it is cut out).
+- Glucose → ATP → K⁺ channels close → depolarisation → Ca²⁺ → exocytosis · ✗NOT inhibition.
+- Insulin binds its own β-cell receptor → own gene → reserves refilled · ✗NOT represses its gene.
+- Glycogenesis, glycolysis ↑ · gluconeogenesis, glycogenolysis, glucose exit ↓.
+- TG synthesis ↑, FA and glucose into the adipocyte ↑, lipolysis ↓ · ✗NOT blocks FA entry.
+- AA uptake, anabolism ↑ · catabolism ↓ · glucose–Na⁺ co-transport ↑.
+- HbA1c every 2–3 months · fructosamine every 15 days · glucose every month.
+@trap
+- {tp TRAP} Insulin is made by **β** cells; glucagon by α cells.
+- {tp TRAP} The C-peptide is part of pro-insulin, not of insulin; it is secreted, not recycled.
+- {tp TRAP} ATP **closes** the K⁺ channels; the depolarisation then **opens** the Ca²⁺ channels.
+- {tp TRAP} Insulin **stimulates** fatty acid entry into the adipocyte; it inhibits lipolysis.
+- {cl CLINIC} Diabetic with a haemoglobin disease: HbA1c is unreliable → follow fructosamine every 15 days.
+- {mn MNEMONIC} **21-30-3**: A chain 21, B chain 30, 3 bridges.
+@in3 Insulin is the β-cell peptide, the only hypoglycaemic hormone and a vital one: A chain (21 AA) + B chain (30 AA) + 3 disulphide bridges, cut from pro-insulin so that the C-peptide leaves with it. Glucose → ATP → K⁺ channels close → depolarisation → Ca²⁺ → exocytosis, and insulin refills its own stores by an autocrine loop. It stores everything (glycogen, triglycerides, protein) and blocks every exit (gluconeogenesis, glucose release, lipolysis, catabolism); diabetes is followed by glucose monthly, HbA1c every 2–3 months or fructosamine every 15 days.
+@cards
+# Identity and structure
+- Insulin is secreted by the {{β}} cells of the islets of Langerhans.
+- Insulin is the only {{hypoglycaemic}} hormone.
+- Without insulin, death comes within a few {{months}}.
+- The A chain of insulin has {{21}} amino acids.
+- The B chain of insulin has {{30}} amino acids.
+- Insulin has {{3}} disulphide bridges.
+- The insulin gene is on chromosome {{11}}.
+- Insulin is made as {{pro-insulin}}, stored in granules.
+- A {{proteinase}} cuts pro-insulin.
+- Insulin is secreted together with the {{C-peptide}}.
+# Secretion
+- Glucose metabolism in the β cell raises {{ATP}}.
+- ATP closes the {{K⁺}} channels.
+- K⁺ channel closure {{depolarises}} the membrane.
+- Depolarisation opens voltage-gated {{Ca²⁺}} channels.
+- Calcium triggers the {{exocytosis}} of insulin granules.
+- Secreted insulin activates its own {{gene}} in the β cell.
+# Actions
+- Insulin activates glycogenesis in liver and {{muscle}}.
+- Insulin inhibits {{gluconeogenesis}} in the liver.
+- Insulin inhibits the exit of free glucose from the {{liver}}.
+- Insulin activates {{triglyceride}} synthesis.
+- In the adipocyte, glucose is converted to {{acetyl-CoA}}.
+- Insulin inhibits {{lipolysis}}.
+- Insulin stimulates amino acid uptake by {{muscle}}.
+- Insulin stimulates the co-transport of glucose and {{Na⁺}}.
+- Insulin activates the genes of glucokinase and pyruvate {{kinase}}.
+# Diabetes lab
+- HbA1c is measured by {{HPLC}}.
+- HbA1c is checked every {{2–3}} months.
+- Fructosamine is checked every {{15}} days.
+- Fructosamine replaces HbA1c in {{haemoglobinopathy}}.
+- Diabetes follow-up includes micro{{albuminuria}}.

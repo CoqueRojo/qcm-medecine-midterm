@@ -1,0 +1,141 @@
+@figs F0, F1
+@where The most-asked digestive chapter (8 times, twice in MT25, plus 5 class quiz questions). Pr Khannoussi's message: **understand the bilirubin cycle and you can build the reasoning**. The first step is always the same: !!cholestatic or not?!!
+@story
+# What it is
+[[Jaundice]] is a yellow discolouration of the sclera and/or skin from excess bilirubin (typically **> 35 µmol/L**). It is a symptom of a wide range of diseases (liver, bile, blood, genetic), so you need a structured strategy (s10, 25).
+# Where bilirubin comes from
+Old red cells break down in the macrophages; haemoglobin becomes [[unconjugated bilirubin]], carried by **albumin** to the liver. The hepatocyte conjugates it with glucuronic acid: [[conjugated bilirubin]], water-soluble, excreted into the bile. In the gut it colours the stool; a part colours the urine (s11–12).
+# Diagnosis is clinical
+You make the diagnosis by looking at the sclera in daylight. !!No test is needed to say "jaundice"!!, though a mild one can be difficult to see. Tests are for the cause (s13).
+# Cholestasis: the bile cannot flow
+When bile cannot reach the gut, conjugated bilirubin goes back into the blood. [[Cholestasis]] gives **pruritus, dark urine, pale (acholic) stools**, steatorrhoea, xanthoma or xanthelasma and deficits of the fat-soluble vitamins A, D, E, K. Labs: conjugated bilirubin, GGT and ALP rise; the prothrombin ratio falls (s14–16).
+# Ask and examine
+Liver or biliary disease and surgery, autoimmune disease, viral hepatitis risk, travel, alcohol, drugs, family history. Acute, chronic or intermittent? !!Pain + fever + jaundice = acute cholangitis!!. Examine: consciousness, asterixis, foetor hepaticus, scratch marks, spider angiomas, palmar erythema, abdomen and rectum (s17–19).
+# The reasoning tree
+Step 1: **cholestatic?** Yes (conjugated) → **abdominal ultrasound**: dilated bile ducts = extrahepatic, obstructive (e.g. biliary stones); not dilated = intrahepatic (e.g. chronic liver disease). No (unconjugated) → look for **haemolysis** (s22).
+@chain Jaundice, step by step
+- yellow sclera in daylight: clinical diagnosis
+- cholestatic or not? (itch, urine, stool)
+- labs: conjugated? GGT, ALP?
+- cholestatic → ultrasound: dilated ducts?
+- not cholestatic → haemolysis?
+@picture Bilirubin is a parcel. The spleen packs it (unconjugated), albumin drives it to the liver, the liver labels it (conjugation) and posts it into the bile, the gut opens it and colours the stool. Too many parcels (haemolysis): the post office is flooded. A blocked road (a stone): labelled parcels leak back into the blood and the urine turns dark.
+@cya
+- Define jaundice with a number. A symptom of what?
+- Draw the bilirubin cycle. Where is it conjugated? What carries it in the blood?
+- Unconjugated vs conjugated: origin, solubility, when raised, urine?
+- How is jaundice diagnosed? Are tests needed?
+- The 6 signs of cholestasis? Which labs rise?
+- What do you ask? What triad means acute cholangitis?
+- Which skin signs of liver disease do you look for?
+- Which labs and which imaging? First imaging if obstruction is suspected?
+- Walk the tree from "jaundice" to a cause.
+@prof
+- JAN23 Q8 (all true EXCEPT): bilirubin comes mostly from **haemoglobin**, binds **albumin**; post-hepatic jaundice gives **clay-coloured stool**; FALSE: "pre-hepatic jaundice = conjugated bilirubin ↑ and liver enzymes ↑" (it is unconjugated, enzymes normal).
+- JAN23 Q10 = MT22 Q18: obstructive jaundice, best initial test = **abdominal ultrasound**; ✗NOT CT, ✗NOT ERCP, ✗NOT plain X-ray.
+- MT25 Q7: diagnosis = **clinical exam is enough**; ✗NOT "lab tests necessary", ✗NOT "CT first", ✗NOT "ultrasound mandatory".
+- MT25 Q8: jaundice = **total bilirubin ↑**; ✗NOT conjugated only, ✗NOT GGT, ✗NOT transaminases.
+- MT22 Q17: a common bile duct stone can give pain radiating to the shoulder, fever, clay stools; ✗NOT blood in the urine with dysuria ⚠.
+- Class quiz: jaundice = **yellow sclera and/or skin** + **hyperbilirubinaemia** · bilirubin = a **pigment** from haemoglobin, colours urine and stool, eliminated in bile · causes: obstruction, excess production, infection, genetic.
+@goal define jaundice, draw the bilirubin cycle, recognise cholestasis, take the history and exam, and walk the reasoning tree to the cause.
+@sec Definition and diagnosis (slides 5, 7, 10, 13)
+key: Yellow sclera and/or skin from excess bilirubin. The diagnosis is clinical; tests are for the cause.
+cue: Define jaundice. | Threshold? | How is it diagnosed? | Tests needed?
+tags: [["ex", "asked 3×"], ["cq", "Class quiz"]]
+- [fc Jaundice] yellow discolouration of the **sclera and/or skin** · !!total bilirubin ↑!!, typically **> 35 µmol/L**
+- [fc Symptom] of a wide range of diseases → a structured strategy for the cause
+- [sg Diagnosis] !!clinical examination!!: the sclera, in daylight · **clinical exam is enough**
+- [fc Pitfall] it can sometimes be difficult (mild jaundice)
+@sec Physiology of bilirubin (slides 6, 11–12)
+key: Haemoglobin → unconjugated (with albumin) → liver conjugation → bile → gut → stool and urine colour.
+cue: Source? | Carrier? | Conjugated with? | Stool and urine colour? | Pigment or enzyme?
+tags: [["ex", "asked 1×"], ["cq", "Class quiz"]]
+flow: old red cell, haemoglobin > macrophage > unconjugated bilirubin + albumin > liver: conjugation > bile > !gut: stool colour
+- [fc It is] a !!pigment!! from the breakdown of haemoglobin, **not an enzyme** · gives urine and stool their colour · eliminated in bile
+| | Unconjugated (indirect) | Conjugated (direct) |
+| made by | breakdown of Hb | liver (glucuronic acid) |
+| water-soluble | no: bound to **albumin** | **yes** |
+| raised in | haemolysis (pre-hepatic) | **cholestasis** |
+| urine | normal colour | **dark** |
+@sec Cholestasis: signs and labs (slides 14–16)
+key: Bile cannot reach the gut: itch, dark urine, pale stool, fat and vitamin problems; conjugated bilirubin, GGT, ALP rise.
+cue: 6 signs? | Which labs rise? | Prothrombin ratio?
+tags: [["ex", "asked 2×"]]
+- [sg Signs] !!pruritus!! · **dark urine** · !!acholic stool!! (light, white) · steatorrhoea · **xanthoma, xanthelasma** · deficits of fat-soluble vitamins **A, D, E, K**
+- [ts Labs] total bilirubin ↑ (conjugated, unconjugated or both) · !!conjugated bilirubin ↑!! · **GGT ↑ · ALP ↑** · hypercholesterolaemia · prolonged prothrombin time (ratio < 70 %) · 5'-nucleotidase
+@sec History and examination (slides 17–19)
+key: Risk factors for the liver, the bile and the blood, and the time course; then the whole patient, the skin and the abdomen.
+cue: What do you ask? | Associated symptoms? | Acute cholangitis triad? | General and skin signs?
+tags: [["ex", "asked 1×"]]
+- [cs History] age, sex, occupation · chronic liver disease, liver or biliary surgery · autoimmune disease · **viral hepatitis** risk factors · travel · smoking, **alcohol**, drug use · medications and supplements · family history of jaundice or cancer
+- [sg Jaundice] acute or chronic onset · duration · aggravating factors · intermittent
+- [sg Associated] cholestasis signs · fever, abdominal pain, dyspepsia, GI bleeding · neurological symptoms · weight loss · joint pain
+- [sg Acute cholangitis] !!PAIN + FEVER + JAUNDICE!!
+- [sg General] GCS, performance status, BMI · **asterixis** · foetor hepaticus · oedema · vital signs
+- [sg Skin] sclera, skin · **pruritus (scratch) lesions** · purpura, ecchymoses · **spider angiomas** · palmar erythema · gynaecomastia · tattoos
+- [sg Other] mouth, abdomen, proctological exam · lymph nodes · other organs
+@sec Lab tests and imaging (slides 20–21)
+key: These are lists, with no order: the reasoning tree gives the order. If obstruction is suspected, ultrasound comes first.
+cue: Which labs? | Which haemolysis tests? | Which imaging? | First imaging?
+tags: [["ex", "asked 3×"], ["cq", "Class quiz"]]
+| Lab tests | Imaging and other |
+| CBC, blood smear · prothrombin time | !!abdomino-pelvic ultrasound!! |
+| liver function tests · protein electrophoresis · iron | CT · MRI · endoscopic ultrasound |
+| haemolysis: **LDH, haptoglobin, Coombs**, Hb electrophoresis | liver biopsy |
+| autoimmune tests · viral hepatitis serology · infection | **ERCP** (therapeutic) |
+- [tr First imaging] suspected obstruction → !!abdominal ultrasound first!!, not CT, not ERCP
+@sec The reasoning tree (slide 22)
+key: Cholestatic? → ultrasound (dilated ducts?). Not cholestatic → haemolysis?
+cue: Cholestatic + dilated ducts? | Not dilated? | Not cholestatic? | 2 kinds of haemolysis?
+tags: [["ex", "asked 3×"]]
+flow: jaundice > cholestatic (conjugated) > ultrasound: dilated ducts > !extrahepatic, obstructive (biliary stones)
+flow: jaundice > cholestatic (conjugated) > ultrasound: ducts not dilated > !intrahepatic (chronic liver disease)
+flow: jaundice > not cholestatic (unconjugated) > !haemolysis?
+- [cs Haemolysis] **corpuscular** (usually extravascular) · **extracorpuscular** (usually intravascular)
+- [cs Causes of jaundice] obstruction of bile ducts · excess bilirubin · infection · genetic conditions
+@memo
+- Jaundice = yellow sclera and/or skin · total bilirubin ↑ (> 35 µmol/L) · ✗NOT "conjugated only".
+- Diagnosis = clinical · ✗NOT "labs or imaging mandatory".
+- Bilirubin = pigment from Hb, carried by albumin, conjugated in the liver, eliminated in bile · ✗NOT an enzyme.
+- Pre-hepatic = unconjugated, enzymes normal · ✗NOT conjugated + enzymes ↑.
+- Cholestasis = itch, dark urine, pale stool, steatorrhoea, xanthelasma, ADEK deficit · conjugated, GGT, ALP ↑.
+- Obstruction → ultrasound first · ✗NOT CT or ERCP first.
+- Pain + fever + jaundice = acute cholangitis.
+@trap
+- {tp TRAP} Blood in the urine with dysuria is not a sign of obstructive jaundice; dark urine is (MT22 Q17).
+- {tp TRAP} Increased transaminases or GGT do not define jaundice; total bilirubin does (MT25 Q8).
+- {cl CLINIC} RUQ pain + fever + jaundice + dilated ducts → acute cholangitis (training sheet Q12).
+- {cl CLINIC} Unconjugated bilirubin + anaemia + high reticulocytes → haemolysis (training sheet Q16).
+- {cw CHECK WITH PROF} Class quiz slide 9 "first work-up": the tree starts with labs (cholestatic or not), but the papers answer ultrasound when obstruction is suspected ⚠.
+- {bs BEYOND THE SLIDES} Gilbert syndrome is a genetic, mild unconjugated jaundice (slides 23–24 are not required).
+@in3 Jaundice is a yellow sclera and/or skin from raised total bilirubin (> 35 µmol/L), and its diagnosis is clinical. Bilirubin comes from haemoglobin, travels with albumin, is conjugated in the liver and leaves in the bile, colouring stool and urine. First decide cholestatic or not: cholestasis (itch, dark urine, pale stool, conjugated bilirubin, GGT and ALP ↑) → ultrasound, dilated ducts = extrahepatic (stones), not dilated = intrahepatic; non-cholestatic (unconjugated) → look for haemolysis. Pain + fever + jaundice = acute cholangitis.
+@cards
+# Definition and physiology
+- Jaundice is a yellow discolouration of the sclera and/or {{skin}}.
+- Jaundice: bilirubin typically above {{35}} µmol/L.
+- Jaundice is defined by a raised {{total}} bilirubin.
+- The diagnosis of jaundice is {{clinical}}.
+- Bilirubin comes mostly from the breakdown of {{haemoglobin}}.
+- Unconjugated bilirubin travels bound to {{albumin}}.
+- The liver conjugates bilirubin with {{glucuronic}} acid.
+- Bilirubin is a {{pigment}}, not an enzyme.
+- Conjugated bilirubin is {{water}}-soluble.
+# Cholestasis
+- Cholestasis causes {{pruritus}}.
+- Cholestasis gives pale, {{acholic}} stools.
+- Cholestasis gives {{dark}} urine.
+- Cholestasis causes deficits in vitamins A, D, E and {{K}}.
+- In cholestasis GGT and {{ALP}} rise.
+- Cholestasis: prothrombin ratio below {{70}} %.
+- Yellow plaques on the eyelids = {{xanthelasma}}.
+# History and work-up
+- Pain + fever + jaundice = acute {{cholangitis}}.
+- Obstructive jaundice: best initial test = abdominal {{ultrasound}}.
+- ERCP is mainly {{therapeutic}}.
+- Haemolysis tests: LDH, {{haptoglobin}}, Coombs.
+# The tree
+- Cholestatic jaundice with dilated ducts = {{extrahepatic}}.
+- Cholestatic jaundice without dilated ducts = {{intrahepatic}}.
+- A biliary stone causes an {{obstructive}} jaundice.
+- Non-cholestatic jaundice: look for {{haemolysis}}.
+- Pre-hepatic jaundice: {{unconjugated}} bilirubin, normal enzymes.

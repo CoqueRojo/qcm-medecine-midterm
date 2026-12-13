@@ -1,0 +1,136 @@
+@figs F0, F1, F2
+@where After the upper tube (G2–G5), the lower gut. One lecture in two parts: first the definition and **acute** diarrhoea (often benign, sometimes deadly), then chronic diarrhoea (G6b). The numbers are classic MCQ material; MT25 Q1 asked about acute diarrhoea.
+@story
+# Three numbers
+[[Diarrhoea]] is the passage of loose or watery stools with increased frequency and/or volume. Three numbers define it: stool weight !!> 300 g/day!!, more than **3 stools a day**, water more than **90 %** of the stool weight (s3).
+# The clock decides the name
+**Acute** diarrhoea lasts less than 2 weeks (infection, food poisoning). **Prolonged**: 2 to 4 weeks (post-infectious, parasitic). **Chronic**: more than 4 weeks (IBD, coeliac disease, pancreatic insufficiency), see G6b (s4).
+# Not every liquid stool is diarrhoea
+**False diarrhoea** is small hard stools, total < 300 g/day. **Anal incontinence** is the involuntary passage of liquid stool. Blood, pus or mucus without faeces is a **non-faecal discharge** (s5).
+# Acute = usually benign
+Acute diarrhoea is very frequent, mostly **benign and self-limiting**. But it may be !!life-threatening in infants, the elderly and the immunocompromised!!, and it can reveal an underlying chronic disease (s7).
+# Two mechanisms
+In [[secretory diarrhoea]] (choleriform), an enterotoxin makes the gut secrete massive water and electrolytes: profuse watery stools, dehydration, !!persisting during fasting!! (cholera, enterotoxigenic E. coli). In [[invasive diarrhoea]] (dysenteric), bacteria invade the mucosa: bloody mucous stools, fever, abdominal pain, tenesmus (Shigella, Salmonella, Campylobacter) (s8).
+# Severity, cause, tests
+Look for danger: extreme ages, immunosuppression, comorbidities, **dehydration** (dry tongue, thirst, skin fold, hypotension, oliguria), dysenteric colitis or sepsis. Ask about meals, collective exposure, travel, !!antibiotics (C. difficile)!!, HIV or chemotherapy. Tests only with red flags (s9–11).
+@chain Acute diarrhoea, step by step
+- more than 3 stools a day, less than 2 weeks
+- not false diarrhoea, not incontinence
+- watery (secretory) or bloody (invasive)?
+- danger? age, dehydration, sepsis
+- tests only with red flags
+@picture Secretory diarrhoea is a tap left open by a poison: the wall is intact but water pours out, day and night, even when you stop eating. Invasive diarrhoea is a burglar breaking the wall: less water, but blood, mucus, fever and pain.
+@cya
+- The 3 numbers that define diarrhoea?
+- Acute, prolonged, chronic: durations and example causes?
+- 3 differential diagnoses? How do you tell false diarrhoea?
+- Who is in danger with acute diarrhoea? What else can it reveal?
+- Secretory vs invasive: mechanism, examples, stools, other signs?
+- The 3 categories of severity? 5 signs of dehydration?
+- What do you ask to orient the cause? Which drug → which germ?
+- When are tests indicated? Which tests?
+@prof
+- MT25 Q1: **secretory diarrhoea persists during fasting** and can dehydrate · **extreme ages, comorbidities, immunosuppression** are risk factors; ✗NOT "acute diarrhoea is always benign", ✗NOT "tests are systematically required".
+@goal define diarrhoea with 3 numbers, name it by duration, rule out false diarrhoea, tell secretory from invasive, judge the severity and decide when to test.
+@sec Definition and duration (slides 3–4)
+key: Loose or watery stools with increased frequency and/or volume. The duration names it and orients the cause.
+cue: The 3 numbers? | Acute, prolonged, chronic? | Example causes?
+tags: [["sl", "Slides"]]
+- [fc Weight] stool !!> 300 g/day!!
+- [fc Frequency] **> 3 times a day**
+- [fc Water] **> 90 %** of the stool weight
+| Type | Duration | Example causes |
+| **acute** | !!< 2 weeks!! | infection, food poisoning |
+| **prolonged** | 2–4 weeks | post-infectious, parasitic |
+| **chronic** | !!> 4 weeks!! | IBD, coeliac disease, pancreatic insufficiency |
+@sec Differential diagnoses (slide 5)
+key: Make sure it is really diarrhoea: the total weight and the control matter.
+cue: The 3 differential diagnoses? | How to tell?
+tags: []
+- [cs False diarrhoea] small hard stools, total !!< 300 g/day!!
+- [cs Anal incontinence] involuntary passage of liquid stools
+- [cs Non-faecal discharge] blood, pus, mucus **without faeces**
+@sec Acute diarrhoea: general features (slide 7)
+key: Very frequent, mostly benign and self-limiting, but dangerous at the extremes of life.
+cue: Usual course? | Who is in danger? | What else can it reveal?
+tags: [["ex", "asked 1×"]]
+- [fc Course] very frequent · mostly **benign and self-limiting** · !!not always benign!!
+- [sg Danger] may be life-threatening in **infants, the elderly, the immunocompromised**
+- [fc Beware] can reveal an **underlying chronic disease**
+@sec Secretory vs invasive (slide 8)
+key: Toxin = water out (secretory). Invasion of the wall = blood and fever (invasive).
+cue: Mechanism of each? | Examples? | Stools and signs?
+tags: [["ex", "asked 1×"]]
+| | Secretory (choleriform) | Invasive (dysenteric) |
+| mechanism | **enterotoxin** → massive water and electrolyte secretion | bacteria **invade the mucosa** |
+| examples | cholera, enterotoxigenic E. coli | Shigella, Salmonella, Campylobacter |
+| stools | profuse, watery | !!bloody, mucous!! |
+| other | dehydration · !!persists during fasting!! | fever, abdominal pain, **tenesmus** |
+@sec Severity and cause (slides 9–10)
+key: Who is the patient, how dry is he, is there a complication? Then history and pattern point to the cause.
+cue: 3 categories of severity? | Dehydration signs? | 3 history points? | Which drug → which germ?
+tags: [["ex", "asked 1×"]]
+| Category | Main indicators |
+| context | !!extreme ages!!, immunosuppression, comorbidities (cardiac, renal, cirrhosis) |
+| clinical | **dehydration**: dry tongue, thirst, skin folds, hypotension, oliguria |
+| complications | dysenteric colitis, **sepsis** |
+- [cs History] recent meals, **collective exposure**, travel (tropical zones) · medications: !!antibiotics → C. difficile!! · immunosuppression (HIV, chemotherapy)
+- [sg Pattern] frequency, volume, blood or pus · vomiting, abdominal pain, tenesmus
+@sec Tests: only if… (slide 11)
+key: Most acute diarrhoeas need no test. Test only with red flags.
+cue: 6 indications? | Biology? | Microbiology? | Imaging?
+tags: [["ex", "asked 1×"]]
+- [ts Only if] severe dehydration · **blood or pus** in stool · !!fever > 38 °C!! · !!duration > 3 days!! · epidemic context · immunosuppression
+- [ts Biology] CBC, CRP, electrolytes, renal function
+- [ts Microbiology] **stool culture**, parasitology
+- [ts Imaging] if complicated: CT, colonoscopy
+@sec Reason like the exam (slides 5–11)
+key: Read the story, name the mechanism, decide on tests.
+cue: Traveller with watery stools? | Bloody stools with fever? | After antibiotics? | Old and dry?
+tags: []
+| You see | It means |
+| traveller, profuse watery stools, no fever, still pouring while fasting | **secretory** (toxin): check dehydration |
+| fever, bloody mucous stools, cramps, tenesmus | **invasive**: CBC, CRP, **stool culture** |
+| diarrhoea a few days after starting antibiotics | !!C. difficile!! |
+| 85-year-old, dry tongue, skin fold, low BP, little urine | !!severe dehydration!!: tests, electrolytes, renal function |
+@memo
+- Diarrhoea: > 300 g/day · > 3 a day · > 90 % water.
+- Acute < 2 weeks · prolonged 2–4 · chronic > 4 weeks.
+- False diarrhoea: hard stools, < 300 g/day · ✗NOT true diarrhoea.
+- Secretory: watery, persists while fasting · invasive: blood, mucus, fever, tenesmus.
+- ✗NOT "always benign": infants, elderly, immunocompromised.
+- ✗NOT "always test": only dehydration, blood or pus, fever > 38 °C, > 3 days, epidemic, immunosuppression.
+- Antibiotics → C. difficile.
+@trap
+- {tp TRAP} Prolonged diarrhoea (2–4 weeks) is its own class, not "chronic".
+- {tp TRAP} A liquid stool around small hard stools is false diarrhoea of constipation.
+- {cl CLINIC} Diarrhoea after antibiotics → think C. difficile.
+- {mn MNEMONIC} Secretory = Sink tap open (water, even fasting) · Invasive = Inflamed wall (blood, fever).
+@in3 Diarrhoea is more than 3 loose stools a day, over 300 g/day with more than 90 % water; acute lasts less than 2 weeks, prolonged 2–4, chronic more than 4. Rule out false diarrhoea, incontinence and non-faecal discharge; acute diarrhoea is mostly benign but dangerous in infants, the elderly and the immunocompromised. Secretory diarrhoea is watery and persists while fasting; invasive diarrhoea gives blood, mucus, fever and tenesmus; test only with dehydration, blood or pus, fever over 38 °C, more than 3 days, an epidemic or immunosuppression.
+@cards
+# Definition
+- Diarrhoea: stool weight above {{300}} g/day.
+- Diarrhoea: more than {{3}} stools a day.
+- Diarrhoea: water above {{90}} % of the stool weight.
+- Acute diarrhoea lasts less than {{2}} weeks.
+- Diarrhoea lasting 2–4 weeks is called {{prolonged}}.
+- Chronic diarrhoea lasts more than {{4}} weeks.
+# Differential
+- Small hard stools under 300 g/day = {{false}} diarrhoea.
+- Involuntary passage of liquid stools = anal {{incontinence}}.
+- Blood, pus, mucus without faeces = non-faecal {{discharge}}.
+# Acute diarrhoea
+- Acute diarrhoea is mostly benign and {{self-limiting}}.
+- Acute diarrhoea is dangerous in infants, the elderly and the {{immunocompromised}}.
+- Secretory diarrhoea is caused by an {{enterotoxin}}.
+- Secretory diarrhoea persists during {{fasting}}.
+- Cholera gives a {{secretory}} diarrhoea.
+- Shigella gives an {{invasive}} diarrhoea.
+- Invasive diarrhoea gives bloody, {{mucous}} stools.
+- Painful straining with an urge to empty = {{tenesmus}}.
+# Severity and tests
+- Antibiotics before diarrhoea → think {{C. difficile}}.
+- Dehydration: dry tongue, thirst, skin fold, hypotension, {{oliguria}}.
+- Tests are indicated if fever is above {{38}} °C.
+- Tests are indicated if the diarrhoea lasts more than {{3}} days.
+- The microbiology test of diarrhoea is the stool {{culture}}.

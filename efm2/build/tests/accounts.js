@@ -28,7 +28,8 @@ async function answer(p, sub = 'ent') {   // answers the first question of a sub
   await p.click('[data-go="practice"]'); await p.waitForTimeout(200);
   await p.click('.opt >> nth=0'); await p.click('[data-check]'); await p.waitForTimeout(1800);
 }
-const nq = d => d ? Object.keys(d.S.q).length : 0;
+const SQ = d => (d.J ? JSON.parse(d.J) : d.S).q;   // the account copy is one JSON text since 7 Dec 2026
+const nq = d => d ? Object.keys(SQ(d)).length : 0;
 const results = [];
 const check = (name, ok, info) => { results.push(ok); console.log((ok ? 'PASS ' : 'FAIL ') + name, info || ''); };
 (async () => {
@@ -40,18 +41,18 @@ const check = (name, ok, info) => { results.push(ok); console.log((ok ? 'PASS ' 
   // 2. a failed read never overwrites the cloud
   DB = { C: { app: 'efm2', S: { q: { a3000: { a: 1, c: 1, l: 1, t: 1 }, a3001: { a: 1, c: 0, l: 0, t: 2 } }, ex: [], pref: {} }, t: 1 } };
   p = await open(b); FAIL_LOAD = true; await signIn(p, 'C'); await answer(p); FAIL_LOAD = false;
-  check('failed read keeps the cloud copy', nq(DB.C) === 2 && DB.C.S.q.a3000.t === 1, JSON.stringify(Object.keys(DB.C.S.q)));
+  check('failed read keeps the cloud copy', nq(DB.C) === 2 && SQ(DB.C).a3000.t === 1, JSON.stringify(Object.keys(SQ(DB.C))));
   // 3. a slow sign-in that finishes after another account signed in is dropped
   DB = { D: { app: 'efm2', S: { q: { a3005: { a: 1, c: 1, l: 1, t: 5 } }, ex: [], pref: {} }, t: 1 } };
   p = await open(b); DELAY = { D: 1500 };
   await signIn(p, 'D', 50); await p.evaluate(() => { window.NEXT_UID = 'E'; }); await p.evaluate(() => window.EFM2Account.signIn()); await p.waitForTimeout(2200); DELAY = {};
   const local = await p.evaluate(() => Object.keys((JSON.parse(localStorage.getItem('efm2-v1') || '{"q":{}}')).q));
-  check('slow sign-in does not leak into the next account', !local.includes('a3005') && !(DB.E && DB.E.S.q.a3005), JSON.stringify({ local, E: DB.E ? Object.keys(DB.E.S.q) : null }));
+  check('slow sign-in does not leak into the next account', !local.includes('a3005') && !(DB.E && SQ(DB.E).a3005), JSON.stringify({ local, E: DB.E ? Object.keys(SQ(DB.E)) : null }));
   // 4. two devices, same account: both answers stay in the cloud
   DB = {}; const p1 = await open(b), p2 = await open(b);
   await signIn(p1, 'F'); await signIn(p2, 'F');
   await answer(p1, 'ent'); await answer(p2, 'neuro');
-  check('two devices keep both answers', nq(DB.F) === 2, JSON.stringify(Object.keys(DB.F.S.q)));
+  check('two devices keep both answers', nq(DB.F) === 2, JSON.stringify(Object.keys(SQ(DB.F))));
   for (const x of [p, p1, p2]) if (x.errs.length) check('no page error', false, x.errs.join(' | '));
   await b.close();
   process.exit(results.every(Boolean) ? 0 : 1);
