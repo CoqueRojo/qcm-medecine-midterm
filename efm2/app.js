@@ -64,6 +64,10 @@ const EFM2 = (() => {
   const daysLeft = d => Math.ceil((new Date(d) - Date.now()) / 864e5);
   const fmtDate = d => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Africa/Casablanca' });
   const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+  // points: 1 for a full answer, 0.5 for one right option missing, written 14.5
+  const fp = x => String(Math.round(x * 2) / 2);
+  const ptsOf = r => r && r.a ? (r.p != null ? r.p : r.l ? 1 : 0) : 0;
+  const ptsTxt = (p, n) => `${fp(p)}/${n} point${n > 1 ? 's' : ''}`;
   function stemHtml(t) { return esc(t).replace(/\b(EXCEPT|FALSE|TRUE|CORRECT|INCORRECT|NOT|WRONG)\b/g, '<span class="x">$1</span>'); }
   function tokens(t, perm) {
     return esc(t).replace(/\{\{([A-H])\}\}/g, (m, L) => { const o = LET.indexOf(L); const d = perm ? perm.indexOf(o) : o; return '<b>' + (d >= 0 ? LET[d] : L) + '</b>'; });
@@ -72,8 +76,9 @@ const EFM2 = (() => {
   function chapter(m, id) { return m.chapters.find(c => c.id === id) || { id, t: id }; }
   function qStats(list) {
     let ans = 0, ok = 0, bad = 0;
-    for (const q of list) { const r = S.q[q.id]; if (r && r.a) { ans++; if (r.l) ok++; else bad++; } }
-    return { n: list.length, ans, ok, bad };
+    let pts = 0;
+    for (const q of list) { const r = S.q[q.id]; if (r && r.a) { ans++; pts += ptsOf(r); if (r.l) ok++; else bad++; } }
+    return { n: list.length, ans, ok, bad, pts };
   }
   function bar(st, thin) {
     return `<div class="bar${thin ? ' thin' : ''}"><i class="g" style="width:${st.n ? 100 * st.ok / st.n : 0}%"></i><i class="r" style="width:${st.n ? 100 * st.bad / st.n : 0}%"></i></div>`;
@@ -101,9 +106,9 @@ const EFM2 = (() => {
   }
   const isDue = (r, now) => !!(r && r.a && (!r.l || strength(r, now) < .5));
   function vit(list) {
-    const now = Date.now(); let ans = 0, ok = 0, mem = 0, due = 0;
-    for (const q of list) { const r = S.q[q.id]; if (r && r.a) { ans++; if (r.l) ok++; mem += strength(r, now); if (isDue(r, now)) due++; } }
-    return { n: list.length, ans, ok, bad: ans - ok, due, mem: list.length ? Math.round(100 * mem / list.length) : 0 };
+    const now = Date.now(); let ans = 0, ok = 0, mem = 0, due = 0, pts = 0;
+    for (const q of list) { const r = S.q[q.id]; if (r && r.a) { ans++; pts += ptsOf(r); if (r.l) ok++; mem += strength(r, now); if (isDue(r, now)) due++; } }
+    return { n: list.length, ans, ok, bad: ans - ok, pts, due, mem: list.length ? Math.round(100 * mem / list.length) : 0 };
   }
   // every answer in time order: [time, question id, 1 right / 0 wrong]; older progress has one entry per question
   function answerLog() {
@@ -112,7 +117,7 @@ const EFM2 = (() => {
   }
 
   /* ---------- the rhythm strip: one heartbeat per question ---------- */
-  // seq: 1 right · 0 wrong · 2 answered, not corrected yet · null to come
+  // seq: 1 right · 0 wrong · 0.5 half point · 2 answered, not corrected yet · null to come
   function rhythm(seq, o = {}) {
     const w = 24, H = o.h || 64, Y = Math.round(H * .62), A = Math.round(H * .5), n = Math.max(seq.length, 1);
     let beats = '';
@@ -122,7 +127,7 @@ const EFM2 = (() => {
       const d = v === 0
         ? `M${x} ${Y}h7l1.5 -4l2 ${Math.round(A * .55)}l2 -${Math.round(A * .55) - 4}h3.5q2 5 4 0h${w - 20}`
         : `M${x} ${Y}h6q1.5 -4 3 0h1.5l1 3l1.5 -${A}l1.6 ${A + 6}l1 -6h2q2 -7 4 0h${(w - 21.6).toFixed(1)}`;
-      beats += `<path class="${v === 0 ? 'bad' : v === 2 ? 'nt' : 'ok'}${o.fresh === k ? ' nw' : ''}" d="${d}" pathLength="1"/>`;
+      beats += `<path class="${v === 0 ? 'bad' : v === 2 ? 'nt' : v === .5 ? 'half' : 'ok'}${o.fresh === k ? ' nw' : ''}" d="${d}" pathLength="1"/>`;
     });
     const cur = o.cur != null ? `<line class="cur" x1="${o.cur * w + 12}" y1="4" x2="${o.cur * w + 12}" y2="${H - 2}"/>` : '';
     return `<svg class="rhy" viewBox="0 0 ${n * w} ${H}" height="${H}" preserveAspectRatio="none" aria-hidden="true"><path class="bl" d="M0 ${Y}H${n * w}"/>${cur}${beats}</svg>`;
@@ -131,8 +136,11 @@ const EFM2 = (() => {
   function setNav(k) { document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', a.dataset.nav === k)); }
 
   /* ---------- data ---------- */
+  // the exams have 1, 2 or 3 right options out of 4: a question with every option right is left out (SAM, 13 Dec 2026)
+  const allRight = q => q.a.length >= q.o.length;
   function add(m) {
     DATA[m.id] = m;
+    m.q = m.q.filter(q => !allRight(q));
     for (const q of m.q) { q.mod = m.id; QBY[q.id] = q; }
     // practice questions written from the slides live apart from the prof questions
     m.gq = m.q.filter(q => q.cat === 'gen'); m.cq = m.q.filter(q => q.cat === 'cas'); m.q = m.q.filter(q => q.cat !== 'gen' && q.cat !== 'cas');
@@ -140,7 +148,7 @@ const EFM2 = (() => {
   // more questions for a module, from their own file (data/ai-<module>.js): AI questions and clinical cases
   function more(mid, qs) {
     const m = DATA[mid]; if (!m) return;
-    for (const q of qs) { if (QBY[q.id]) continue; q.mod = mid; QBY[q.id] = q; (q.cat === 'cas' ? m.cq : q.cat === 'gen' ? m.gq : m.q).push(q); }
+    for (const q of qs) { if (QBY[q.id] || allRight(q)) continue; q.mod = mid; QBY[q.id] = q; (q.cat === 'cas' ? m.cq : q.cat === 'gen' ? m.gq : m.q).push(q); }
   }
   function prefs(mid) {
     const d = { sub: 'all', cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
@@ -294,8 +302,8 @@ const EFM2 = (() => {
       h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}${lastWhen()}</span></span><span class="go">Continue</span></a>`;
     } else if (SESS && SESS.done && DATA[SESS.mod]) {
       const n = SESS.mode === 'exam' ? SESS.ids.length : SESS.ids.filter(x => SESS.chk[x]).length;
-      const ok = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && isRight(QBY[x] || { a: [] }, SESS.perm[x] || [], SESS.sel[x] || [])).length;
-      h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ok} of ${n} right${lastWhen()}</span></span><span class="go">See it</span></a>`;
+      const p = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && QBY[x]).reduce((t, x) => t + points(QBY[x], SESS.perm[x] || [], SESS.sel[x] || []), 0);
+      h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
     }
     for (const mt of liveMidterms()) h += mtBanner(mt);
     // a small reading of the vitals, which opens the Progress page
@@ -337,19 +345,19 @@ const EFM2 = (() => {
         const chs = m.chapters.filter(c => c.sub === s.id);
         const cells = chs.map(c => {
           const x = chState(mm.id, s.id, c.id); nCh++; if (x.all) nRead++;
-          const done = x.st.n ? Math.round(100 * x.st.ans / x.st.n) : 0, ok = x.st.ans ? pct(x.st.ok, x.st.ans) : null;
+          const done = x.st.n ? Math.round(100 * x.st.ans / x.st.n) : 0, ok = x.st.ans ? pct(x.st.pts, x.st.ans) : null;
           const href = x.sums.length ? subLink(mm.id, s.id) + '/summary/' + encodeURIComponent(x.sums[0]) : x.st.n ? subLink(mm.id, s.id) + '/exam/' + encodeURIComponent(c.id) : subLink(mm.id, s.id);
-          const tip = `${c.id} · ${c.t} — ${x.st.n ? `${x.st.ans} of ${x.st.n} questions done${ok != null ? ', ' + ok + '% right' : ''}` : 'no prof question'}${x.sums.length ? (x.all ? ' · summary read' : ' · summary to read') : ''}`;
+          const tip = `${c.id} · ${c.t} — ${x.st.n ? `${x.st.ans} of ${x.st.n} questions done${ok != null ? ', ' + ptsTxt(x.st.pts, x.st.ans) : ''}` : 'no prof question'}${x.sums.length ? (x.all ? ' · summary read' : ' · summary to read') : ''}`;
           return `<a class="cell${x.all ? ' read' : ''}${ok != null && ok < 50 ? ' weak' : ''}" href="${href}" style="--f:${done}%" title="${esc(tip)}" aria-label="${esc(tip)}"><span>${esc(c.id)}</span></a>`;
         }).join('');
         subs += `<div class="srow"><a class="sn" href="${subLink(mm.id, s.id)}" style="--sc:${tc(s.color)}">${esc(s.title)}</a><div class="cells" style="--sc:${tc(s.color)}">${cells}</div></div>`;
       }
       rows += `<div class="mrow" style="--mc:${tc(mm.color)}"><a class="mdate" href="#/s3/${mm.id}">${date}</a><div class="mbody">
-        <div class="mhead"><a class="mt" href="#/s3/${mm.id}">${esc(m.title)}</a><span class="ms">${mq.ans} of ${mq.n} exam questions${mq.ans ? ', ' + pct(mq.ok, mq.ans) + '% right' : ''}</span></div>${subs}</div></div>`;
+        <div class="mhead"><a class="mt" href="#/s3/${mm.id}">${esc(m.title)}</a><span class="ms">${mq.ans} of ${mq.n} exam questions${mq.ans ? ', ' + ptsTxt(mq.pts, mq.ans) : ''}</span></div>${subs}</div></div>`;
     }
     return `<section class="board"><div class="board-h"><div><h2>Every chapter, at a glance</h2>
-        <p>${tot.ans} of ${tot.n} exam questions done${tot.ans ? ', ' + pct(tot.ok, tot.ans) + '% right' : ''} · ${nRead} of ${nCh} summaries read</p></div>
-        <p class="key"><span><i class="cell k0"></i>not started</span><span><i class="cell k1"></i>questions done (fills up)</span><span><i class="cell read k2"></i>summary read</span><span><i class="cell weak k3"></i>under 50% right</span></p></div>
+        <p>${tot.ans} of ${tot.n} exam questions done${tot.ans ? ', ' + ptsTxt(tot.pts, tot.ans) : ''} · ${nRead} of ${nCh} summaries read</p></div>
+        <p class="key"><span><i class="cell k0"></i>not started</span><span><i class="cell k1"></i>questions done (fills up)</span><span><i class="cell read k2"></i>summary read</span><span><i class="cell weak k3"></i>under half the points</span></p></div>
       ${rows}<p class="small bfoot">Tap a square: it opens the chapter's summary, or its exam questions when there is no summary yet.</p></section>`;
   }
 
@@ -381,7 +389,7 @@ const EFM2 = (() => {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
         <span class="nums"><span><b>${nch}</b> chapters</span><span><b>${qs.length}</b> exam questions</span></span>${bar(st, true)}
-        <span class="small">${st.ans ? `${st.ans} done, ${pct(st.ok, st.ans)}% right` : 'Not started'}</span></a>`;
+        <span class="small">${st.ans ? `${st.ans} done, ${ptsTxt(st.pts, st.ans)}` : 'Not started'}</span></a>`;
     }
     $('#app').innerHTML = h + '</div>';
   }
@@ -409,7 +417,7 @@ const EFM2 = (() => {
       let cq = qs.filter(q => q.ch === c.id); const oq = m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
       const cs = qStats(cq);
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + pct(cs.ok, cs.ans) + '% right' : '') : 'no exam question yet'}</span>`;
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
       h += cq.length ? `<li style="--cc:${tc(s.color)}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
     }
     $('#app').innerHTML = h + '</ul>';
@@ -645,7 +653,7 @@ const EFM2 = (() => {
         ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. The cards you miss come back sooner.</p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
-        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${pct(cs.ok, cs.ans)}% right` : 'Not started'}</span>${bar(cs, true)}</a>
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>
         ${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'}</a>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;
@@ -768,7 +776,7 @@ const EFM2 = (() => {
     const live = SESS && !SESS.done && SESS.mod === mid && (!(fs || mt) || SESS.back === back);
     h += `<section class="launch">
       <div class="lv"><div class="lv-big"><span class="lv-n${v.ans ? '' : ' dim'}">${v.mem}<small>%</small></span><span class="lv-l">in memory</span></div>
-        <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Right</dt><dd>${v.ans ? pct(v.ok, v.ans) + '<small>%</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
+        <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Points</dt><dd>${v.ans ? fp(v.pts) + '<small>/' + v.ans + '</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
       <div class="la">
         ${live ? `<a class="btn go" href="#/q">Continue <span class="small">${SESS.i + 1}/${SESS.ids.length}</span></a>` : ''}
         <button class="btn ${live ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
@@ -839,6 +847,7 @@ const EFM2 = (() => {
   const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
   function startSession(mid, ids, mode, title, min, back) {
     title = title.split(' · ').filter((x, i, a) => a.indexOf(x) === i).join(' · ');
+    ids = ids.filter(id => QBY[id]);   // a question taken off the site since
     const perm = {};
     for (const id of ids) { const q = QBY[id], base = q.o.map((_, k) => k); perm[id] = keepOrder(q) ? base : shuffle(base); }
     SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint, back: back || (SESS && SESS.back) || '#/m/' + mid };
@@ -867,14 +876,14 @@ const EFM2 = (() => {
     // the session monitor: one heartbeat per question of the session (a window of 30 around the current one)
     const N = SESS.ids.length, W0 = Math.max(0, Math.min(SESS.i - 24, N - 30)), W1 = Math.min(N, W0 + 30);
     const prc = SESS.mode === 'practice';
-    const beat = x => prc ? (SESS.chk[x] ? (isRight(QBY[x], SESS.perm[x], SESS.sel[x] || []) ? 1 : 0) : null) : ((SESS.sel[x] || []).length ? 2 : null);
+    const beat = x => prc ? (SESS.chk[x] ? points(QBY[x], SESS.perm[x], SESS.sel[x] || []) : null) : ((SESS.sel[x] || []).length ? 2 : null);
     const seq = SESS.ids.slice(W0, W1).map(beat);
     const doneIds = SESS.ids.filter(x => prc ? SESS.chk[x] : (SESS.sel[x] || []).length);
-    const nOk = prc ? doneIds.filter(x => isRight(QBY[x], SESS.perm[x], SESS.sel[x] || [])).length : 0;
+    const nPts = prc ? doneIds.reduce((t, x) => t + points(QBY[x], SESS.perm[x], SESS.sel[x] || []), 0) : 0;
     const fresh = SESS.fresh === id ? SESS.i - W0 : null; if (SESS.fresh) { SESS.fresh = null; saveSess(); }
     const vital = SESS.mode === 'exam'
       ? `<div class="qv amber"><span class="qv-n" id="timer">${SESS.dur ? '' : doneIds.length}</span><span class="qv-l">${SESS.dur ? 'left' : 'answered'}</span></div>`
-      : `<div class="qv"><span class="qv-n">${doneIds.length ? pct(nOk, doneIds.length) + '<small>%</small>' : '—'}</span><span class="qv-l">right${doneIds.length ? ', ' + nOk + ' of ' + doneIds.length : ''}</span></div>`;
+      : `<div class="qv"><span class="qv-n">${doneIds.length ? fp(nPts) + '<small>/' + doneIds.length + '</small>' : '—'}</span><span class="qv-l">points</span></div>`;
     let h = `<div class="qtop"><a class="btn ghost" href="${bk}" aria-label="Back to the questions">←<span class="hide-s"> Back</span></a><span class="qtitle">${esc(SESS.title.replace(/^(Exam|Review|Mistakes|Practice) · /, ''))}</span><span class="sp"></span>
       ${chDecks(q.mod, q.sub, q.ch).length ? `<button class="btn ghost cbtn ${SESS.course ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span class="hide-s">Course</span></button>` : ''}
       <button class="star${rec.s ? ' on' : ''}" title="Star this question" aria-pressed="${rec.s ? 'true' : 'false'}" data-star="1">${rec.s ? '★' : '☆'}</button></div>
@@ -900,10 +909,10 @@ const EFM2 = (() => {
     });
     h += '</ul>';
     if (checked) {
-      const good = isRight(q, perm, sel);
+      const pt = points(q, perm, sel), good = pt === 1, half = pt === .5;
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
-      h += `<div class="verdict ${good ? 'ok' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : '✗'}</span><div><b>${good ? 'Right' : (sel.length ? 'Not quite' : 'No answer')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
+      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : !sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points'}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
         <div class="small src">${esc(s.title)} · ${esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
@@ -915,7 +924,7 @@ const EFM2 = (() => {
     // every question of the session, opened from the strip
     h += `<div class="qgrid${SESS.grid ? ' open' : ''}" id="gridbox"><div class="grid">${SESS.ids.map((x, k) => {
       let cls = k === SESS.i ? 'cur ' : '';
-      if (prc && SESS.chk[x]) cls += isRight(QBY[x], SESS.perm[x], SESS.sel[x] || []) ? 'ok' : 'bad';
+      if (prc && SESS.chk[x]) { const p = points(QBY[x], SESS.perm[x], SESS.sel[x] || []); cls += p === 1 ? 'ok' : p ? 'half' : 'bad'; }
       else if (!prc && (SESS.sel[x] || []).length) cls += 'ans';
       return `<button class="${cls}" data-go="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`;
     }).join('')}</div></div>`;
@@ -948,9 +957,20 @@ const EFM2 = (() => {
     }
   }
   function isRight(q, perm, sel) {
+    if (!q) return false;
     const chosen = sel.map(d => perm[d]).sort().join(','), good = q.a.slice().sort().join(',');
     return chosen === good;
   }
+  // SAM's scoring (13 Dec 2026): every right option and no wrong one = 1 point; no wrong option but one right option
+  // missing = half a point (2 of 3, or 1 of 2); a wrong option ticked, more missing, or nothing ticked = 0
+  function points(q, perm, sel) {
+    if (!q || !sel.length) return 0;
+    const chosen = sel.map(d => perm[d]);
+    if (chosen.some(o => !q.a.includes(o))) return 0;
+    const miss = q.a.length - new Set(chosen).size;
+    return miss <= 0 ? 1 : miss === 1 && q.a.length >= 2 ? .5 : 0;
+  }
+  const SCORING = 'Points: all the right options and no wrong one = 1 · one right option missing, no wrong one = ½ · a wrong option ticked = 0.';
   function toggle(d) {
     const id = SESS.ids[SESS.i];
     const sel = SESS.sel[id] || [];
@@ -958,8 +978,9 @@ const EFM2 = (() => {
     SESS.sel[id] = sel.includes(d) ? sel.filter(x => x !== d) : sel.concat(d);
     saveSess(); qView();
   }
-  function record(id, ok) {
+  function record(id, ok, p) {
     const r = S.q[id] = S.q[id] || {};
+    r.p = p != null ? p : ok ? 1 : 0;   // points of the last answer: 1, 0.5 or 0
     r.a = (r.a || 0) + 1; r.c = (r.c || 0) + (ok ? 1 : 0); r.l = ok ? 1 : 0; r.t = Date.now();
     r.k = ok ? (r.k || 0) + 1 : 0;   // right answers in a row: memory fades slower
     if (r.f == null) r.f = ok ? 1 : 0;
@@ -968,7 +989,8 @@ const EFM2 = (() => {
   function check() {
     const id = SESS.ids[SESS.i];
     SESS.chk[id] = true; SESS.fresh = id;
-    record(id, isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []));
+    const p = points(QBY[id], SESS.perm[id], SESS.sel[id] || []);
+    record(id, p === 1, p);
     save(); saveSess(); qView();
     const v = document.querySelector('.verdict');
     if (v) {
@@ -983,10 +1005,10 @@ const EFM2 = (() => {
   function finish() { SESS.done = true; saveSess(true); summary(); }
   function submitExam(auto) {
     if (!auto && !confirmTwice()) return;
-    let ok = 0;
-    for (const id of SESS.ids) { const sl = SESS.sel[id] || [], good = isRight(QBY[id], SESS.perm[id], sl); if (good) ok++; if (sl.length) record(id, good); }   // a question left blank is not saved as a mistake
-    SESS.done = true; SESS.score = ok; SESS.i = 0;
-    S.ex.push({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, title: SESS.title });
+    let ok = 0, pts = 0;
+    for (const id of SESS.ids) { const sl = SESS.sel[id] || [], p = points(QBY[id], SESS.perm[id], sl); if (p === 1) ok++; pts += p; if (sl.length) record(id, p === 1, p); }   // a question left blank is not saved as a mistake
+    SESS.done = true; SESS.score = ok; SESS.pts = pts; SESS.i = 0;
+    S.ex.push({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title });
     save(); saveSess(true); examResult();
   }
   let _cf = 0;
@@ -1000,15 +1022,15 @@ const EFM2 = (() => {
   }
   function examResult() {
     clearInterval(_tick);
-    const n = SESS.ids.length, ok = SESS.score != null ? SESS.score : SESS.ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
-    const seq = SESS.ids.map(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []) ? 1 : 0);
-    let h = endMon(SESS.title.replace(/^Exam · /, ''), ok, n, seq, 'A question counts only when exactly the right options are ticked.') + `
+    const n = SESS.ids.length, seq = SESS.ids.map(id => points(QBY[id], SESS.perm[id], SESS.sel[id] || []));
+    const ok = seq.filter(p => p === 1).length;
+    let h = endMon(SESS.title.replace(/^Exam · /, ''), seq, SCORING) + `
       <p class="saved" id="savest" role="status"></p>
       <div class="endact"><button class="btn go" id="rev">Review the answers</button>${n - ok ? `<button class="btn" id="redo">Redo the ${n - ok} mistakes</button>` : ''}<a class="lk" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
-      const q = QBY[id], good = seq[k];
-      h += `<li data-k="${k}" class="${good ? 'ok' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk">${good ? '✓' : '✗'}</span></li>`;
+      const q = QBY[id] || { q: '(question removed)' }, p = seq[k];
+      h += `<li data-k="${k}" class="${p === 1 ? 'ok' : p ? 'half' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk">${p === 1 ? '✓' : p ? '½' : '✗'}</span></li>`;
     });
     h += '</ul>';
     $('#app').innerHTML = h; savedNote();
@@ -1028,17 +1050,19 @@ const EFM2 = (() => {
     saveSess(); location.hash = '#/q'; qView();
   }
   // end of a session: the score as a monitor reading and the whole session as one rhythm strip
-  function endMon(title, ok, n, seq, note) {
-    const p = pct(ok, n), word = !n ? 'No answer checked' : p >= 80 ? 'Strong rhythm' : p >= 60 ? 'Steady' : p >= 40 ? 'Irregular' : 'Needs work';
+  // seq: the points of each question (1, 0.5 or 0); the mark is out of the number of questions
+  function endMon(title, seq, note) {
+    const n = seq.length, pts = seq.reduce((t, x) => t + x, 0), full = seq.filter(x => x === 1).length, half = seq.filter(x => x === .5).length;
+    const p = pct(pts, n), word = !n ? 'No answer checked' : p >= 80 ? 'Strong rhythm' : p >= 60 ? 'Steady' : p >= 40 ? 'Irregular' : 'Needs work', lv = !n ? '' : p >= 60 ? 'hi' : p >= 40 ? 'mid' : 'lo';
     return `<section class="endmon"><p class="em-k">${esc(title)}</p>
-      <div class="em-top ${!n ? '' : p >= 60 ? 'hi' : p >= 40 ? 'mid' : 'lo'}"><div><span class="em-n">${ok}<small> / ${n}</small></span><span class="em-w">${word}</span></div><div class="em-p ${!n ? '' : p >= 60 ? 'hi' : p >= 40 ? 'mid' : 'lo'}">${p}<small>%</small></div></div>
+      <div class="em-top ${lv}"><div><span class="em-w">${word}</span><span class="em-d">${full} right${half ? ` · ${half} half` : ''} · ${n - full - half} at 0</span></div><div class="em-p ${lv}">${fp(pts)}<small> / ${n}</small><span class="em-u">points</span></div></div>
       <div class="em-strip">${rhythm(seq, { h: 70 })}</div>${note ? `<p class="em-note">${esc(note)}</p>` : ''}</section>`;
   }
   function summary() {
     const ids = SESS.ids.filter(id => SESS.chk[id]);
-    const ok = ids.filter(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || [])).length;
-    const seq = ids.map(id => isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []) ? 1 : 0);
-    $('#app').innerHTML = endMon(SESS.title, ok, ids.length, seq, ids.length < SESS.ids.length ? `${SESS.ids.length - ids.length} question${SESS.ids.length - ids.length > 1 ? 's' : ''} left unanswered.` : '') + `
+    const seq = ids.map(id => points(QBY[id], SESS.perm[id], SESS.sel[id] || []));
+    const ok = seq.filter(p => p === 1).length;
+    $('#app').innerHTML = endMon(SESS.title, seq, (ids.length < SESS.ids.length ? `${SESS.ids.length - ids.length} question${SESS.ids.length - ids.length > 1 ? 's' : ''} left unanswered. ` : '') + SCORING) + `
       <p class="saved" id="savest" role="status"></p><div class="endact">${ids.length - ok ? `<button class="btn go" id="redo">Redo the ${ids.length - ok} mistakes now</button>` : ''}<a class="${ids.length - ok ? 'lk' : 'btn go'}" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>`;
     savedNote();
     const r = $('#redo');
@@ -1055,7 +1079,7 @@ const EFM2 = (() => {
         const qs = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); if (!qs.length) continue;
         const v = vit(qs), s = sub(m, c.sub);
         const score = (1 - v.mem / 100) * Math.sqrt(qs.length) * (1 + 12 / (dl + 4)) * (v.due ? 1.2 : 1);
-        const why = !v.ans ? `not started, ${qs.length} prof question${qs.length > 1 ? 's' : ''}` : v.due ? `${v.due} fading, ${v.mem}% in memory` : v.ans < v.n ? `${v.n - v.ans} not done yet, ${pct(v.ok, v.ans)}% right` : `${pct(v.ok, v.ans)}% right`;
+        const why = !v.ans ? `not started, ${qs.length} prof question${qs.length > 1 ? 's' : ''}` : v.due ? `${v.due} fading, ${v.mem}% in memory` : v.ans < v.n ? `${v.n - v.ans} not done yet, ${ptsTxt(v.pts, v.ans)}` : ptsTxt(v.pts, v.ans);
         out.push({ mm, m, c, s, qs, v, score, why });
       }
     }
@@ -1118,7 +1142,7 @@ const EFM2 = (() => {
       <div class="st-h"><div><p class="st-k">Progress</p><h1>Your vitals</h1></div><p class="st-sub">${v.ans ? `${today.length ? today.length + ' answer' + (today.length > 1 ? 's' : '') + ' today' : 'No answer yet today'}${streak > 1 ? ` · ${streak} days in a row` : ''}` : 'Answer a few questions and your readings appear here.'}</p></div>
       <div class="st-v">
         <div class="sv1"><span class="svn">${v.mem}<small>%</small></span><span class="svl">in memory<i>each right answer fades with time, slower when you get it right again</i></span></div>
-        <div><span class="svn s">${v.ans ? pct(v.ok, v.ans) + '<small>%</small>' : '—'}</span><span class="svl">right</span></div>
+        <div><span class="svn s">${v.ans ? fp(v.pts) + '<small>/' + v.ans + '</small>' : '—'}</span><span class="svl">points</span></div>
         <div><span class="svn s">${v.ans}<small>/${v.n}</small></span><span class="svl">prof questions done</span></div>
         <div class="${v.due ? 'amb' : ''}"><span class="svn s">${v.due}</span><span class="svl">to review</span></div>
       </div>
@@ -1148,8 +1172,8 @@ const EFM2 = (() => {
       }
       const ex = S.ex.filter(e => e.mod === mm.id).slice(-6);
       h += `<article class="bed" style="--mc:${tc(mm.color)}"><header><a href="#/s3/${mm.id}" class="bt">${esc(mm.title)}</a><span class="bd">${dl >= 0 ? `${dl} days` : 'done'}</span><span class="sp"></span>
-        <span class="bm"><b>${mv.mem}%</b> in memory</span><span class="bm"><b>${mv.ans ? pct(mv.ok, mv.ans) + '%' : '—'}</b> right</span>${mv.due ? `<span class="bm amb"><b>${mv.due}</b> to review</span>` : ''}</header>
-        <div class="skw">${bars}</div>${ex.length ? `<p class="bex">Exam mode: ${ex.map(e => `<span title="${new Date(e.t).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })}">${pct(e.ok, e.n)}%</span>`).join(' → ')}</p>` : ''}</article>`;
+        <span class="bm"><b>${mv.mem}%</b> in memory</span><span class="bm"><b>${mv.ans ? fp(mv.pts) + '/' + mv.ans : '—'}</b> points</span>${mv.due ? `<span class="bm amb"><b>${mv.due}</b> to review</span>` : ''}</header>
+        <div class="skw">${bars}</div>${ex.length ? `<p class="bex">Exam mode: ${ex.map(e => `<span title="${new Date(e.t).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })}">${fp(e.p != null ? e.p : e.ok)}/${e.n}</span>`).join(' → ')}</p>` : ''}</article>`;
     }
     h += `</section>`;
     // display + reset
@@ -1430,5 +1454,5 @@ const EFM2 = (() => {
     document.addEventListener('keydown', keys);
     boot();
   }
-  return { add, more, start, sum: sumAdd };
+  return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], startSession } };   // _t: for the tests in build/tests
 })();

@@ -1056,3 +1056,15 @@ html,body{overflow-x:clip}                                                      
 .toast{position:fixed;left:50%;top:64px;transform:translate(-50%,-12px);z-index:70;max-width:min(92vw,520px);background:var(--mon,#0d1b21);color:#fff;border-radius:6px;padding:11px 16px;font-size:14px;line-height:1.4;box-shadow:0 12px 30px -12px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .toast.bad{background:var(--bad)}
+
+/* points: half a point when one right option is missing (Dec 2026) */
+.verdict.half{background:var(--warntint);color:var(--warn)}
+.verdict.half .vi{background:var(--warn)}
+.verdict.half b{color:var(--warn)}
+.rhy .half{stroke:var(--amber);stroke-width:2.2;filter:drop-shadow(0 0 3px rgba(240,181,74,.5))}
+.grid button.half{background:#e0a640;border-color:#e0a640;color:#fff}
+.endlist li.half .code{background:var(--warn)}
+.endlist li.half .mk{color:var(--warn)}
+.em-d{font-size:14px;color:var(--panel-mut);margin-top:4px}
+.em-p{text-align:right}
+.em-u{display:block;font:500 14px var(--sans);color:var(--panel-mut);text-shadow:none;margin-top:8px;letter-spacing:.02em}
