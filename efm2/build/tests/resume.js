@@ -51,7 +51,7 @@ const show = p => p.evaluate(() => { Object.defineProperty(document, 'visibility
   await pc.goto('http://localhost:8765/efm2/#/'); await pc.waitForTimeout(300);
   await show(pc); await pc.waitForTimeout(900);
   const card2 = await pc.textContent('a.resume').catch(() => '');
-  check('PC home: last QCM after coming back', /Last QCM/.test(card2) && /4 of 4 right|of 4 right/.test(card2), card2.replace(/\s+/g, ' '));
+  check('PC home: last QCM after coming back', /Last QCM/.test(card2) && /\/4 points/.test(card2), card2.replace(/\s+/g, ' '));
   await pc.click('a.resume'); await pc.waitForTimeout(400);
   check('PC opens the end screen of that QCM', await pc.isVisible('.endmon'));
   // answers of both devices are in the account
