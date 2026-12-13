@@ -75,6 +75,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const fs = await p.evaluate(() => parseFloat(getComputedStyle(document.querySelector('#exn')).fontSize));
   check('exam selects at 16 px on a phone', fs >= 16, fs + 'px');
   // 8. old saved data from an earlier version of the site
+  DB = {};   // a fresh account: since 13 Dec the account also carries the last QCM, which would replace this old one
   p = await open(b, { dev: 'Pixel 5', hash: '#/q', local: { 'efm2-owner': 'FRIEND', 'efm2-v1': JSON.stringify({ q: { a3000: { a: 1, c: 0, l: 0, t: 3 } } }), 'efm2-sess': JSON.stringify({ mod: 'anat3', ids: ['a3000', 'zzz-gone', 'a3001'], i: 7, mode: 'practice', title: 'Old', done: false }) } }); pages.push(p);
   await p.click('#gsign'); await p.waitForTimeout(600);
   await p.evaluate(() => location.hash = '#/q'); await p.waitForTimeout(400);
