@@ -1276,7 +1276,7 @@ const EFM2 = (() => {
     el.className = 'saved' + (SAVED.t && Date.now() - SAVED.t < 60000 ? ' ok' : '');
   }
   // the Save button: everything goes to the account now, and this QCM becomes the one the other devices start from
-  let _toast;
+  let _toast, _sbReset;
   function toast(t, bad) {
     let el = document.getElementById('toast');
     if (!el) { el = document.createElement('div'); el.id = 'toast'; el.setAttribute('role', 'status'); document.body.appendChild(el); }
@@ -1286,11 +1286,11 @@ const EFM2 = (() => {
   async function saveNow() {
     const b = $('#savebtn'), lbl = $('#savelbl'), uid = USER && USER.uid;
     if (!uid || !b || b.classList.contains('busy')) return;
-    b.className = 'sbtn busy'; if (lbl) lbl.textContent = 'Saving…';
+    clearTimeout(_sbReset); b.className = 'sbtn busy'; if (lbl) lbl.textContent = 'Saving…';
     try {
       if (ACCT !== uid) {   // the account was not read yet in this visit (slow network): read it first, never overwrite it blind
         const c = await window.EFM2Account.load(uid);
-        if (!USER || USER.uid !== uid) return;
+        if (!USER || USER.uid !== uid) { b.className = 'sbtn'; if (lbl) lbl.textContent = 'Save'; return; }   // another account signed in meanwhile
         mergeProgress(c, true); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = uid;
       }
     } catch (e) { SAVED = { t: SAVED.t, err: true }; }
@@ -1303,7 +1303,7 @@ const EFM2 = (() => {
     b.title = ok ? 'Saved at ' + at + '. Tap to save again.' : 'Not saved. Check the connection and tap again.';
     toast(ok ? `Saved in your Google account at ${at}. Your phone, iPad and PC start from here${SESS && !SESS.done ? ' (question ' + (SESS.i + 1) + ' of ' + SESS.ids.length + ')' : ''}.`
       : 'Not saved: no connection to your Google account. Your answers stay on this device. Tap Save again in a moment.', !ok);
-    setTimeout(() => { if (!b.classList.contains('busy')) { b.className = 'sbtn'; if (lbl) lbl.textContent = 'Save'; } }, 6000);
+    _sbReset = setTimeout(() => { if (!b.classList.contains('busy')) { b.className = 'sbtn'; if (lbl) lbl.textContent = 'Save'; } }, 6000);
   }
   // coming back to a tab left open (the PC after working on the tablet): take what the other devices saved
   async function pullAccount() {
