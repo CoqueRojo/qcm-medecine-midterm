@@ -1,0 +1,1342 @@
+// Neuroanatomy, Pr F. Fliyou. His style: short stem ("The ... is:", "Which ...?"), 4 options, usually ONE right answer,
+// sometimes two; numbers (how many), names of sulci/nuclei, embryology, location, clinical localisation.
+STYLE Pr Fliyou
+
+# CH N1
+Q: The central nervous system is made of:
++ The brain and the spinal cord | Lecture 1, slide 14: two major components.
+- The brain and the cranial nerves | Cranial nerves belong to the PNS.
+- The spinal cord and the spinal nerves | Spinal nerves belong to the PNS.
+- The brain only | The spinal cord is part of the CNS.
+E: Lecture 1, slide 14: CNS = brain + spinal cord, protected by skull and vertebral column, surrounded by CSF and meninges.
+
+Q: How many pairs of spinal nerves arise from the spinal cord?
+- 12 | 12 pairs = cranial nerves.
+- 21 | Wrong number.
++ 31 | Lecture 1, slide 17.
+- 33 | 33 is the number of vertebrae, not spinal nerves.
+E: Lecture 1, slide 17: PNS = 12 pairs of cranial nerves + 31 pairs of spinal nerves + peripheral ganglia.
+
+Q: The peripheral nervous system includes:
++ The cranial nerves | Lecture 1, slide 17.
++ The peripheral ganglia | Lecture 1, slide 17.
+- The cerebellum | CNS.
+- The brainstem | CNS.
+E: Lecture 1, slide 17: the PNS is every neural element outside the CNS: cranial nerves, spinal nerves, peripheral ganglia.
+
+Q: In the central nervous system, myelin is made by:
+- Schwann cells | Schwann cells make myelin in the PNS.
++ Oligodendrocytes | Lecture 1, slide 21.
+- Astrocytes | Structural support (slide 19).
+- Microglia | Immune cells.
+E: Lecture 1, slides 19-21: white matter = myelinated axons; myelin from oligodendrocytes in the CNS, Schwann cells in the PNS.
+
+Q: Grey matter is mainly made of:
++ Neuronal cell bodies | Lecture 1, slide 21: groups of cell bodies = cortex.
+- Myelinated axons | White matter.
+- Cerebrospinal fluid | Fluid around the CNS.
+- Schwann cells | PNS cells.
+E: Lecture 1, slide 21: grey matter = cell bodies, dendrites, synapses, some glia; white matter = myelinated axons that carry signals far.
+
+Q: The nervous system derives from:
++ The ectoderm, except its blood vessels | Lecture 1, slide 24.
+- The mesoderm | Only vessels and some elements.
+- The endoderm | No.
+- The notochord | The notochord induces the neural plate, it does not form it.
+E: Lecture 1, slide 24: the whole nervous system comes from ectoderm except its blood vessels and some neurological elements.
+
+Q: The three primary brain vesicles are:
++ Prosencephalon, mesencephalon, rhombencephalon | Lecture 1, slides 23 and 26.
+- Telencephalon, diencephalon, mesencephalon | Two of these are secondary vesicles.
+- Metencephalon, myelencephalon, mesencephalon | Two of these are secondary vesicles.
+- Telencephalon, metencephalon, myelencephalon | All secondary.
+E: Lecture 1, slides 23 and 26: 3 primary vesicles (week 4) → 5 secondary vesicles (week 5): telencephalon, diencephalon, mesencephalon, metencephalon, myelencephalon.
+
+Q: The secondary vesicles appear during week:
+- 3 | Week 3: neural plate and neural tube.
+- 4 | Week 4: the three primary vesicles.
++ 5 | Lecture 1, slides 23 and 26.
+- 8 | Too late.
+E: Lecture 1, slide 26: in the 5th week, the three primitive vesicles give five secondary vesicles.
+
+Q: The flexure located at the level of the midbrain is the:
++ Cephalic flexure | Lecture 1, slide 28.
+- Cervical flexure | Between hindbrain and spinal cord.
+- Pontine flexure | At the metencephalon (future pons and cerebellum).
+- Sacral flexure | Not a brain flexure.
+E: Lecture 1, slide 28: cephalic (midbrain), pontine (metencephalon), cervical (hindbrain-spinal cord junction).
+
+Q: The neural tube defects are:
++ Spina bifida | Lecture 1, slide 29.
++ Anencephaly | Lecture 1, slide 29.
+- Hydrocephalus by aqueduct stenosis | Not on this slide.
+- Cerebral palsy | Not a neural tube defect.
+E: Lecture 1, slide 29: failure of neural tube closure → spina bifida, anencephaly.
+
+# CH N2a
+Q: The cerebrum is separated from the cerebellum by:
+- The falx cerebri | Separates the two hemispheres.
++ The tentorium cerebelli | Lecture 2, slide 9.
+- The fissure of Bichat | Separates the cerebrum from the brainstem.
+- The foramen magnum | Continuity with the spinal cord.
+E: Lecture 2, slides 9-10: falx cerebri between the hemispheres; tentorium cerebelli between cerebrum and cerebellum (supra- vs infratentorial); fissure of Bichat between cerebrum and brainstem.
+
+Q: The falx cerebri is:
++ A crescent-shaped extension of the dura mater | Lecture 2, slide 15.
+- A horizontal extension of the dura mater | That is the tentorium.
+- A bundle of white matter | That is the corpus callosum.
+- A part of the arachnoid | Dura mater.
+E: Lecture 2, slides 10 and 15: vertical dural fold that incompletely separates the two hemispheres.
+
+Q: The average weight of a cerebral hemisphere is:
+- 300 to 500 g | Too low.
+- 800 to 1000 g | Too low.
++ 1200 to 1400 g | Lecture 2, slide 13.
+- 1800 to 2000 g | Too high.
+E: Lecture 2, slide 13: ovoid, 14 × 16 × 12 cm, 1200-1400 g, greyish white, soft and crumbly.
+
+Q: The central sulcus (Rolando) separates:
++ The frontal lobe from the parietal lobe | Lecture 2, slide 18.
+- The frontal lobe from the temporal lobe | Lateral sulcus.
+- The parietal lobe from the occipital lobe | Parieto-occipital sulcus.
+- The temporal lobe from the insula | The insula is deep in the lateral sulcus.
+E: Lecture 2, slides 18-19: central (Rolando) = frontal/parietal; lateral (Sylvius) = frontal-parietal/temporal; parieto-occipital = parietal/occipital.
+
+Q: The insula is:
++ Folded deep within the lateral sulcus | Lecture 2, slides 19 and 29.
+- On the internal face of the hemisphere | It is at the bottom of the Sylvian fissure.
+- Part of the occipital lobe | It is a lobe of its own.
+- Made of 6 gyri | 3 anterior + 2 posterior = 5.
+E: Lecture 2, slide 29: at the bottom of the Sylvian fissure; two lobules: anterior 3 gyri, posterior 2 gyri.
+
+Q: The frontal lobe:
++ Represents about 40% of the weight of the hemisphere | Lecture 2, slide 22.
+- Lies behind the central sulcus | In FRONT of it.
+- Has 6 gyri | 4 gyri: precentral + superior, middle, inferior frontal.
+- Contains Wernicke's area | Wernicke = posterior superior temporal / 2nd parietal (slide 25).
+E: Lecture 2, slides 22-23: in front of the central sulcus, 40% of the hemisphere, 4 gyri.
+
+Q: The number of gyri of the occipital lobe is:
+- 3 | Wrong.
+- 4 | Frontal lobe.
+- 5 | Temporal lobe.
++ 6 | Lecture 2, slide 26: the 6th is the cuneus.
+E: Lecture 2, slide 26: 6 occipital gyri; the 6th (cuneus) is on the internal face.
+
+Q: The 5th temporal gyrus is:
++ The gyrus of the hippocampus | Lecture 2, slide 28: its anterior end curves into the uncus.
+- The cuneus | 6th occipital gyrus.
+- The precentral gyrus | Frontal lobe.
+- The postcentral gyrus | Parietal lobe.
+E: Lecture 2, slide 28: 5 temporal gyri; the most internal one is the hippocampal gyrus, ending in the uncus.
+
+Q: The calcarine fissure is found on:
++ The internal face of the hemisphere | Lecture 2, slide 20.
+- The lateral face | It extends from the occipital pole on the internal face.
+- The insula | No.
+- The frontal pole | It starts at the occipital pole.
+E: Lecture 2, slide 20: internal face = calloso-marginal fissure, internal parieto-occipital sulcus, calcarine fissure.
+
+Q: In about 92% of people, the left hemisphere is dominant for:
++ Language | Lecture 2, slide 52.
+- Spatial ability | Right hemisphere.
+- Musical skills | Right hemisphere.
+- Creativity | Right hemisphere.
+E: Lecture 2, slide 52: left = speech, comprehension, arithmetic, writing (dominant in ~92%); right = creativity, spatial, artistic, musical.
+
+Q: Broca's area, for speaking and writing, is in the:
++ Frontal lobe | Lecture 2, slide 54.
+- Parietal lobe | Sensory strip.
+- Occipital lobe | Vision.
+- Temporal lobe | Wernicke (understanding).
+E: Lecture 2, slides 54 and 58: Broca (frontal) = expression; Wernicke (posterior superior temporal) = understanding; linked by a pathway.
+
+CASE: A 60-year-old right-handed woman has a stroke. She understands everything you say, but she cannot produce words. Her right arm and face are weak.
+Q: Her language disorder is:
++ An expressive aphasia | She understands but cannot speak (lecture 2, slide 70).
+- A comprehension (Wernicke) aphasia | She understands.
+- An apraxia | Apraxia = loss of a learned motor sequence (slide 69).
+- A blindness | Not a language disorder.
+E: Lecture 2, slides 68-71: aphasia is a localisation sign of the left hemisphere; cannot express = Broca; cannot understand = Wernicke.
+Q: The lesion is in:
++ The left frontal lobe (Broca's area) | Left hemisphere (dominant for language), frontal (slides 54, 70).
+- The right frontal lobe | Language is in the left hemisphere in ~92%.
+- The left occipital lobe | Vision.
+- The cerebellum | Coordination.
+E: Lecture 2, slides 51-54: each hemisphere controls the opposite side (right weakness = left lesion); Broca = frontal.
+ENDCASE
+
+# CH N2b
+Q: The corpus callosum is:
++ A white matter tract connecting the two hemispheres | Lecture 2, slide 31.
+- A grey matter nucleus | White matter.
+- A part of the diencephalon | Telencephalic commissure.
+- A dural fold | That is the falx.
+E: Lecture 2, slides 30-31: telencephalic commissure, about 200 million fibres.
+
+Q: The corpus callosum contains about:
+- 2 million fibres | Too few.
+- 20 million fibres | Too few.
++ 200 million fibres | Lecture 2, slide 31.
+- 2 billion fibres | Too many.
+E: Lecture 2, slide 31: 200 million nerve fibres connecting the lobes of both hemispheres.
+
+Q: The posterior part of the corpus callosum is the:
+- Genu | Anterior bend.
+- Rostrum | Beak, the anterior end.
++ Splenium | Lecture 2, slide 32.
+- Uncus | Temporal lobe.
+E: Lecture 2, slide 32: forward = genu ending in the rostrum (beak); backward = splenium.
+
+Q: The fornix:
++ Is a C-shaped bundle of white matter | Lecture 2, slide 34.
++ Is the largest single pathway of the hippocampus | Lecture 2, slide 34: limbic system.
+- Lies above the corpus callosum | Below it.
+- Is a grey matter nucleus | White matter.
+E: Lecture 2, slide 34: C-shaped white bundle on the mesial face, below the corpus callosum, part of the limbic system.
+
+Q: The posterior white commissure passes:
+- In front of the fornix | Anterior commissure.
++ Under the epiphysis, in the posterior wall of the third ventricle | Lecture 2, slide 35.
+- In the floor of the fourth ventricle | No.
+- Inside the internal capsule | No.
+E: Lecture 2, slide 35: anterior commissure in front of the fornix and genu; posterior commissure under the epiphysis.
+
+Q: The lateral ventricles communicate with the third ventricle through:
++ The foramina of Monro | Lecture 2, slide 37.
+- The aqueduct of Sylvius | Third to fourth ventricle.
+- The foramen of Magendie | Fourth ventricle to subarachnoid space.
+- The foramen of Pacchioni | Tentorial notch.
+E: Lecture 2, slides 37 and 50: one foramen of Monro for each lateral ventricle.
+
+Q: The centrum semiovale is:
++ A mass of white matter above the lateral ventricles | Lecture 2, slide 38.
+- A grey nucleus | White matter.
+- Part of the cortex | Deep.
+- A ventricle | No.
+E: Lecture 2, slides 37-38: white matter = centrum semiovale + capsules.
+
+Q: The thickness of the cerebral cortex is about:
+- 0.5 mm | Too thin.
++ 3 to 4 mm | Lecture 2, slide 39.
+- 1 cm | Too thick.
+- 2 cm | Too thick.
+E: Lecture 2, slide 39: cortex 3-4 mm, about 10 billion neuron bodies.
+
+Q: A lesion of the internal capsule gives:
++ A proportional hemiplegia | Lecture 2, slides 38 and 68: face, arm and leg equally weak.
+- A non-proportional hemiplegia | Cortical lesion.
+- A pure aphasia | Cortical sign.
+- A bilateral paralysis | One side (opposite).
+E: Lecture 2, slides 38, 68: capsule = small area where all fibres are packed → proportional hemiplegia; cortex = spread out → non-proportional.
+
+Q: The corticospinal (pyramidal) tract:
++ Originates mainly from the primary motor cortex | Lecture 2, slide 55.
++ Passes through the internal capsule and the cerebral peduncles | Lecture 2, slide 55.
+- Is the main pathway of touch sensation | Voluntary motor pathway.
+- Controls the same side of the body | Most fibres cross: opposite side.
+E: Lecture 2, slide 55: major voluntary motor pathway; motor cortex → internal capsule → cerebral peduncles → brainstem; most fibres decussate.
+
+CASE: A 55-year-old man with high blood pressure suddenly cannot move his left side. His face, arm and leg are equally weak. He speaks and understands normally.
+Q: The weakness is called:
++ A proportional hemiplegia | Face = arm = leg (lecture 2, slide 68).
+- A non-proportional hemiplegia | Unequal: near the cortex.
+- A paraplegia | Both legs.
+- An aphasia | Language disorder.
+E: Lecture 2, slide 68: proportional hemiplegia = internal capsule; non-proportional = near the cortex.
+Q: The most likely site of the lesion is:
++ The right internal capsule | Opposite side, proportional deficit (slides 38, 55, 68).
+- The left internal capsule | Would paralyse the right side.
+- The right occipital cortex | Vision.
+- The left frontal cortex | Right weakness + aphasia.
+E: Lecture 2, slides 51, 55, 68: pyramidal fibres cross; the capsule packs all motor fibres together.
+ENDCASE
+
+# CH N2c
+Q: The basal ganglia consist of five pairs of nuclei:
++ Caudate nucleus, putamen, globus pallidus, subthalamic nucleus, substantia nigra | Lecture 2, slide 41.
+- Caudate nucleus, putamen, thalamus, red nucleus, substantia nigra | Thalamus and red nucleus are not basal ganglia.
+- Putamen, globus pallidus, hippocampus, amygdala, thalamus | No.
+- Caudate, putamen, claustrum, dentate nucleus, olive | No.
+E: Lecture 2, slide 41: caudate, putamen, globus pallidus, subthalamic nucleus (diencephalon), substantia nigra (mesencephalon).
+
+Q: The dorsal striatum is made of:
++ The caudate nucleus and the putamen | Lecture 2, slide 41.
+- The putamen and the globus pallidus | That is the lentiform nucleus.
+- The substantia nigra and the subthalamic nucleus | No.
+- The thalamus and the caudate nucleus | No.
+E: Lecture 2, slide 41: dorsal striatum = caudate + putamen.
+
+Q: The basal ganglia need for their function:
++ Dopamine | Lecture 2, slide 40.
+- Serotonin | No.
+- Histamine | No.
+- Glycine | No.
+E: Lecture 2, slide 40: proper functioning requires dopamine released from the substantia nigra; they belong to the extrapyramidal system (Parkinson's disease).
+
+Q: The caudate nucleus:
++ Is C-shaped | Lecture 2, slide 42.
++ Has a head, a body and a tail | Lecture 2, slide 42.
+- Lies medial to the thalamus | Anterior to the thalamus, lateral to the lateral ventricle.
+- Ends by connecting with the hippocampus | Its tail ends at the amygdala (slide 43).
+E: Lecture 2, slides 42-43: C-shaped, head/body/tail; head = lateral wall of the lateral ventricle; tail = roof of the inferior horn, ends at the amygdala.
+
+Q: On an axial section, the most lateral of the basal ganglia is the:
++ Putamen | Lecture 2, slide 44.
+- Globus pallidus | Medial to the putamen.
+- Caudate nucleus | Medial.
+- Subthalamic nucleus | Deep, in the subthalamus.
+E: Lecture 2, slide 44: putamen = most lateral, medial to the external capsule.
+
+Q: The globus pallidus is divided into external and internal segments by:
++ The medial medullary lamina | Lecture 2, slide 45.
+- The internal capsule | Separates the caudate from the putamen.
+- The external capsule | Lateral to the putamen.
+- The corpus callosum | No.
+E: Lecture 2, slide 45: GPe and GPi separated by the medial (internal) medullary lamina.
+
+Q: The subthalamic nucleus:
++ Is also called the body of Luys | Lecture 2, slide 46.
+- Lies in the pons | Junction of diencephalon and midbrain.
+- Lies dorsal to the thalamus | Ventral to it.
+- Is part of the cerebellum | Basal ganglia.
+E: Lecture 2, slide 46: Luys' body, at the diencephalon-midbrain junction, ventral to the thalamus; target of deep brain stimulation in Parkinson's.
+
+Q: The substantia nigra:
++ Lies in the midbrain, between the cerebral peduncle and the tegmentum | Lecture 2, slide 47.
+- Lies in the telencephalon | Midbrain.
+- Has a pars compacta and a pars lateralis | Pars compacta and pars reticulata.
+- Is functionally part of the cerebellum | Part of the basal ganglia.
+E: Lecture 2, slides 47-48: midbrain motor nucleus, functionally a basal ganglion; pars compacta (SNc) and pars reticulata (SNr).
+
+Q: The function of the basal ganglia is to:
++ Fine-tune voluntary movements | Lecture 2, slide 49.
+- Start reflexes in the spinal cord | No.
+- Control heart rate | Brainstem.
+- Produce CSF | Choroid plexuses.
+E: Lecture 2, slide 49: cortex → basal ganglia (adjust) → thalamus → cortex → pyramidal tract → muscles.
+
+# CH N3
+Q: The four parts of the diencephalon are:
++ Thalamus, hypothalamus, epithalamus, subthalamus | Slide 4.
+- Thalamus, hypothalamus, pons, epithalamus | The pons is in the brainstem.
+- Thalamus, hypothalamus, hippocampus, amygdala | Limbic structures of the telencephalon.
+- Thalamus, caudate nucleus, putamen, subthalamus | Caudate and putamen are basal ganglia.
+E: Lecture 3, slide 4: diencephalon around the third ventricle = epithalamus, thalamus, subthalamus, hypothalamus.
+S: 4
+
+Q: The thalamus is divided into anterior, medial and lateral parts by:
++ The internal medullary lamina | Slide 7: a Y-shaped sheet of white matter.
+- The internal capsule | Lateral to the thalamus.
+- The stria medullaris | Epithalamus.
+- The fornix | Above the thalamus.
+E: Lecture 3, slide 7: ovoid, narrow in front; the Y-shaped internal medullary lamina divides it into anterior, medial, lateral parts.
+S: 7
+
+Q: The lateral geniculate body:
++ Is a relay of vision | Slide 10: retina → optic tract → LGB → visual cortex.
+- Is a relay of hearing | That is the medial geniculate body.
+- Lies in the anterior part of the thalamus | Posterior inferior part, near the midbrain.
+- Projects to the temporal cortex | To the occipital (primary visual) cortex.
+E: Lecture 3, slides 9-10: geniculate bodies at the posterior inferior thalamus: lateral = vision, medial = hearing; pulvinar = posterior nuclei.
+S: 10
+
+Q: The medial wall of the thalamus forms:
++ The lateral wall of the third ventricle | Slide 11.
+- The floor of the fourth ventricle | Pons and medulla.
+- The roof of the lateral ventricle | Corpus callosum.
+- The posterior wall of the foramen of Monro | That is the ANTERIOR pole.
+E: Lecture 3, slide 11: anterior pole = posterior wall of the foramen of Monro; medial wall = lateral wall of the third ventricle.
+S: 11
+
+Q: The only sensory input that reaches the cortex WITHOUT being filtered by the thalamus is:
+- Vision | Relayed by the lateral geniculate body.
+- Hearing | Relayed by the medial geniculate body.
++ Olfaction | Slide 15.
+- Pain | Relayed by the thalamus.
+E: Lecture 3, slide 15: the thalamus filters every sensation before the cortex, except olfaction; it also regulates consciousness and sleep.
+S: 15
+
+Q: The thalamus is supplied mainly by branches of the:
++ Posterior cerebral artery | Slide 16.
+- Anterior cerebral artery | No.
+- Middle cerebral artery | No.
+- Anterior spinal artery | No.
+E: Lecture 3, slide 16: posterior cerebral artery branches; four regions: anterior, inferolateral, paramedian, posterior.
+S: 16
+
+Q: The hypothalamus:
++ Forms the floor of the third ventricle | Slide 17.
++ Ends in the pituitary infundibulum | Slide 17.
+- Lies above the thalamus | Below it.
+- Is divided into anterior, medial and lateral thalamic parts | Three regions: supraoptic, tuberal, mammillary (slide 18).
+E: Lecture 3, slides 17-19: below the thalamus, floor of the 3rd ventricle, linked to the pituitary; homeostasis (hunger, thirst, temperature, BP, heart rate); nervous-endocrine interface.
+S: 17, 18
+
+Q: The pineal gland belongs to the:
+- Thalamus | No.
+- Hypothalamus | No.
++ Epithalamus | Slides 21-22.
+- Subthalamus | No.
+E: Lecture 3, slides 21-24: epithalamus = habenula, stria medullaris, posterior commissure, pineal gland (melatonin, circadian rhythm).
+S: 21, 24
+
+Q: The pineal gland:
++ Secretes melatonin | Slide 21: circadian rhythms.
++ Sits in the groove between the two superior colliculi | Slide 24.
+- Lies above the splenium of the corpus callosum | BELOW the splenium.
+- Projects from the anterior wall of the third ventricle | Posterior wall.
+E: Lecture 3, slide 24: small piriform outgrowth of the posterior wall of the 3rd ventricle, below the splenium, between the superior colliculi.
+S: 24
+
+Q: The subthalamic nucleus:
++ Contains glutamatergic neurons projecting to the internal globus pallidus | Slide 29.
+- Contains dopaminergic neurons | Dopamine = substantia nigra.
+- Lies lateral to the internal capsule | MEDIAL to it (slide 28).
+- Is part of the epithalamus | Subthalamus.
+E: Lecture 3, slides 27-29: lens-shaped, medial to the internal capsule, at the midbrain-diencephalon junction; glutamatergic, increases GPi activity; part of the basal ganglia circuit.
+S: 29
+
+# CH N4
+Q: The three parts of the brainstem from above downwards are:
++ Midbrain, pons, medulla oblongata | Slides 4 and 6.
+- Pons, midbrain, medulla oblongata | Wrong order.
+- Thalamus, midbrain, pons | The thalamus is diencephalon.
+- Midbrain, medulla oblongata, pons | Wrong order.
+E: Lecture 4, slides 4-6: posterior cranial fossa, on the clivus, under the tentorium; midbrain, pons, medulla.
+S: 6
+
+Q: The brainstem derives from:
++ The mesencephalon, metencephalon and myelencephalon | Slide 5.
+- The telencephalon and diencephalon | Forebrain.
+- The prosencephalon only | Forebrain.
+- The neural crest | Peripheral nervous system.
+E: Lecture 4, slide 5: mesencephalon (3rd vesicle), metencephalon (4th), myelencephalon (5th).
+S: 5
+
+Q: The middle cerebellar peduncle connects the cerebellum to the:
+- Midbrain | Superior peduncle.
++ Pons | Slide 8.
+- Medulla oblongata | Inferior peduncle.
+- Thalamus | No.
+E: Lecture 4, slide 8: superior = midbrain, middle = pons, inferior = medulla.
+S: 8
+
+Q: The smallest part of the brainstem is the:
++ Midbrain | Slide 10: about 2 cm long.
+- Pons | The largest part (slide 13).
+- Medulla oblongata | No.
+- Diencephalon | Not brainstem.
+E: Lecture 4, slides 10 and 13: midbrain = smallest (~2 cm), passes through the foramen of Pacchioni; pons = largest.
+S: 10, 13
+
+Q: The tectum of the midbrain:
++ Lies posterior to the cerebral aqueduct | Slide 10.
++ Has two superior and two inferior colliculi | Slide 11.
+- Lies anterior to the cerebral peduncles | Posterior.
+- Contains the facial colliculus | Facial colliculus = floor of the 4th ventricle (pons).
+E: Lecture 4, slides 10-11: tectum = 4 colliculi (corpora quadrigemina) under the pineal gland; peduncles in front.
+S: 11
+
+Q: The decussation of most pyramidal fibres (75 to 90%) occurs in the:
+- Midbrain | No.
+- Pons | No.
++ Lower medulla oblongata | Slide 16.
+- Spinal cord | No.
+E: Lecture 4, slide 16: the lower part of the ventral median fissure of the medulla is crossed by the pyramidal decussation (75-90% of fibres).
+S: 16
+
+Q: The facial colliculus is formed by:
++ Facial nerve fibres looping around the abducens nucleus | Slide 17.
+- The trochlear nerve | It exits the dorsal midbrain.
+- The hypoglossal nucleus | Hypoglossal trigone.
+- The vestibular nuclei | No.
+E: Lecture 4, slide 17: floor of the 4th ventricle (dorsal pons and medulla); medial eminence; facial colliculus.
+S: 17
+
+Q: The cranial nerve that emerges from the posterior surface of the brainstem is the:
+- Oculomotor nerve (III) | Between the cerebral peduncles (anterior).
++ Trochlear nerve (IV) | Slides 23 and 25.
+- Abducens nerve (VI) | Bulbopontine groove.
+- Hypoglossal nerve (XII) | Between pyramid and olive.
+E: Lecture 4, slides 23-25: IV is the only nerve emerging from the dorsal surface (midbrain).
+S: 23, 25
+
+Q: The cranial nerves that do NOT arise from the brainstem are:
++ The olfactory nerve | Slide 25.
++ The optic nerve | Slide 25.
+- The trigeminal nerve | Pons.
+- The vagus nerve | Medulla.
+E: Lecture 4, slide 25: all cranial nerves arise from the brainstem except I and II.
+S: 25
+
+Q: The hypoglossal nerve (XII) emerges:
++ From the sulcus between the pyramid and the olive | Slide 18.
+- Dorsolateral to the olive | IX, X, XI.
+- From the bulbopontine groove | VI, VII, VIII.
+- Between the cerebral peduncles | III.
+E: Lecture 4, slides 18 and 21-22: XII pre-olivary; IX, X, XI retro-olivary; VI, VII, VIII bulbopontine groove; V pons; III interpeduncular.
+S: 18, 21
+
+Q: At the bulbopontine groove, from medial to lateral, the nerves are:
++ VI, VII, VIII | Slide 21.
+- VIII, VII, VI | Reverse order.
+- V, VI, VII | V emerges from the pons.
+- IX, X, XI | Medulla, behind the olive.
+E: Lecture 4, slide 21: abducens (VI), facial (VII), cochleovestibular (VIII), from inside to outside.
+S: 21
+
+Q: The reticular formation:
++ Is dispersed throughout the brainstem | Slide 26.
++ Controls arousal, sleep-wake cycles, cardiovascular and respiratory functions | Slide 27.
+- Has sharp cytoarchitectural boundaries | No distinct boundaries.
+- Is found only in the cerebellum | Brainstem.
+E: Lecture 4, slides 26-27: network of cell bodies and fibres from spinal cord to diencephalon; vital integration centre.
+S: 27
+
+Q: The brainstem receives its blood supply mainly from:
++ The basilar artery and its branches | Slide 34.
+- The anterior cerebral artery | No.
+- The internal carotid artery directly | No.
+- The middle cerebral artery | No.
+E: Lecture 4, slide 34: basilar artery: posterior cerebral (peduncular branch), superior cerebellar, posterior choroidal, interpeduncular branches.
+S: 34
+
+CASE: A 62-year-old man has a weak left arm and leg. His right eyelid droops and his right eye looks down and out. His speech and understanding are normal.
+Q: The association of a cranial nerve palsy on one side with a hemiplegia on the other side is called:
++ An alternating syndrome | Slide 36.
+- A proportional hemiplegia | That alone does not include a cranial nerve.
+- A Horner syndrome | Ptosis + miosis (sympathetic).
+- A cerebellar syndrome | Coordination.
+E: Lecture 4, slide 36: peripheral cranial nerve involvement + hemiplegia = alternating syndrome; it locates the level of the lesion in the brainstem.
+S: 36
+Q: The right nerve involved and the level of the lesion are:
++ Oculomotor nerve (III), right midbrain | III emerges between the cerebral peduncles (slide 21); the pyramidal tract crosses lower, so the left side is weak.
+- Abducens nerve (VI), right pons | VI makes the eye look out; its palsy does not give ptosis.
+- Trochlear nerve (IV), left midbrain | IV does not lift the eyelid.
+- Hypoglossal nerve (XII), right medulla | XII = tongue.
+E: Lecture 4, slides 21 and 36: III exits the midbrain between the peduncles, where the pyramidal fibres pass before crossing in the medulla.
+S: 21, 36
+ENDCASE
+
+# CH N5
+Q: The cerebellum is located:
++ In the posterior cranial fossa, below the tentorium cerebelli | Slide 5.
+- In the middle cranial fossa | No.
+- In front of the pons | Behind the pons and medulla.
+- Above the tentorium cerebelli | Below it.
+E: Lecture 5, slide 5: posterior fossa, under the tentorium, behind the pons and medulla, separated from them by the 4th ventricle.
+S: 5
+
+Q: The two cerebellar hemispheres are united by the:
+- Corpus callosum | Cerebral hemispheres.
++ Vermis | Slides 7-8.
+- Dentate nucleus | Deep nucleus.
+- Middle cerebellar peduncle | Links cerebellum and pons.
+E: Lecture 5, slides 7-9: two hemispheres + median vermis; vermis = axial muscles, posture and gait; hemispheres = coordination of movement.
+S: 8, 9
+
+Q: The primary fissure of the cerebellum separates:
++ The anterior lobe from the posterior lobe | Slide 14.
+- The posterior lobe from the flocculonodular lobe | Posterolateral fissure.
+- The two hemispheres | The vermis is between them.
+- The cerebellum from the pons | No.
+E: Lecture 5, slides 14-15: primary fissure = anterior/posterior lobes; posterolateral fissure = posterior/flocculonodular lobes.
+S: 14
+
+Q: The oldest part of the cerebellum (archicerebellum) is the:
+- Anterior lobe | Paleocerebellum.
+- Posterior lobe | Neocerebellum.
++ Flocculonodular lobe | Slide 15.
+- Dentate nucleus | A deep nucleus.
+E: Lecture 5, slides 15 and 30: flocculonodular lobe = archicerebellum = vestibulocerebellum (balance, eye movements).
+S: 15, 30
+
+Q: The cerebellar tonsils:
++ Are on either side of the inferior vermis | Slide 12.
++ Can herniate and compress the medulla oblongata | Slide 13: threat to vital respiratory and cardiovascular functions.
+- Are on the superior surface | Inferior surface.
+- Belong to the oropharynx | Those are the palatine tonsils.
+E: Lecture 5, slides 12-13: tonsillar herniation compresses the medulla → vital danger.
+S: 12, 13
+
+Q: The only output neurons of the cerebellar cortex are the:
+- Granule cells | Granular layer.
+- Basket cells | Molecular layer interneurons.
++ Purkinje cells | Slide 21: inhibitory output to the deep nuclei.
+- Golgi cells | Granular layer.
+E: Lecture 5, slide 21: three layers: molecular (stellate, basket), Purkinje (single row, only output, inhibitory), granular (granule and Golgi cells).
+S: 21
+
+Q: The cerebellar cortex has:
+- 2 layers | No.
++ 3 layers | Slide 21.
+- 4 layers | No.
+- 6 layers | That is the cerebral neocortex.
+E: Lecture 5, slide 21: molecular, Purkinje cell and granular layers.
+S: 21
+
+Q: The largest deep cerebellar nucleus is the:
++ Dentate nucleus | Slide 22.
+- Fastigial nucleus | Medial, balance.
+- Globose nucleus | Interposed.
+- Emboliform nucleus | Interposed.
+E: Lecture 5, slides 19 and 22: four nuclei: dentate (largest, most lateral, planning), emboliform + globose (interposed, limbs), fastigial (medial, balance).
+S: 22
+
+Q: Climbing fibres:
++ Arise exclusively from the contralateral inferior olivary nucleus | Slide 25.
++ Each synapse directly on a single Purkinje cell | Slide 25.
+- End in the granular layer through glomeruli | That is mossy fibres.
+- Arise from the pontine nuclei | Mossy fibres.
+E: Lecture 5, slide 25: mossy fibres (spinal cord, vestibular, pontine) → granule cells; climbing fibres (inferior olive) → one Purkinje cell; motor learning, errors.
+S: 25
+
+Q: The posterior inferior cerebellar artery (PICA) is a branch of the:
+- Basilar artery | SCA and AICA come from the basilar.
++ Vertebral artery | Slide 28.
+- Internal carotid artery | No.
+- Posterior cerebral artery | No.
+E: Lecture 5, slide 28: SCA and AICA from the basilar artery; PICA from the vertebral artery.
+S: 28
+
+Q: The largest input pathway to the cerebellum is the:
+- Superior cerebellar peduncle | Mainly output.
++ Middle cerebellar peduncle | Slide 38: pontocerebellar fibres.
+- Inferior cerebellar peduncle | Input and output.
+- Corpus callosum | No.
+E: Lecture 5, slides 37-39: superior = output (red nucleus, thalamus); middle = largest input (contralateral pontine nuclei); inferior = spinocerebellar input, vestibular output.
+S: 38
+
+Q: A lesion of one cerebellar hemisphere gives symptoms:
++ On the same side | Slide 40: ipsilateral.
+- On the opposite side | No: each hemisphere controls its own side.
+- On both sides equally | No.
+- Only in the face | No.
+E: Lecture 5, slide 40: each cerebellar hemisphere controls the same side of the body.
+S: 40
+
+CASE: A 50-year-old man has had headaches for 2 months. He now walks with a wide base and sways. When he tries to touch his nose with his right finger, he overshoots and trembles. The left side is normal. MRI shows a mass in the right cerebellar hemisphere.
+Q: Why are his signs on the right side?
++ Each cerebellar hemisphere controls the same side of the body | Slide 40.
+- The cerebellar fibres cross in the medulla | That is the pyramidal tract.
+- The mass compresses the left cerebral cortex | No.
+- The vermis controls the opposite side | The vermis is axial.
+E: Lecture 5, slide 40: cerebellar damage gives ipsilateral symptoms.
+S: 40
+Q: The functional part of the cerebellum mainly involved in his clumsy right hand is:
++ The cerebrocerebellum (lateral hemisphere) | Slides 30 and 40: lateral zone damage = errors in skilled planned movements.
+- The vestibulocerebellum | Balance and eye movements.
+- The pineal gland | Not cerebellum.
+- The flocculonodular lobe | Vestibulocerebellum.
+E: Lecture 5, slides 29-30, 40: cerebrocerebellum = lateral hemispheres + dentate nucleus: planning and timing of movement.
+S: 30
+Q: If the mass grows and pushes the cerebellar tonsils into the foramen magnum, the danger is:
++ Compression of the medulla with respiratory and cardiovascular failure | Slide 13.
+- Blindness | No.
+- Loss of smell | No.
+- Deafness only | No.
+E: Lecture 5, slide 13: tonsillar herniation compresses the medulla oblongata → vital functions threatened.
+S: 13
+ENDCASE
+
+# CH N6
+Q: In adults, the spinal cord ends at the level of:
++ The L1-L2 intervertebral disc | Slides 9 and 12.
+- L3 | That is the level at birth.
+- S1 | 6 months of fetal life.
+- The coccyx | The filum terminale reaches Co1.
+E: Lecture 6, slide 9: S1 at 6 months of fetal life, L3 at birth, L1/L2 disc in adults.
+S: 9
+
+Q: The spinal cord occupies only the upper part of the vertebral canal in adults because:
++ The vertebral column grows longer and later than the cord | Slide 8: cord until age 4, column until 14-18.
+- The cord shrinks after birth | No.
+- The cauda equina pushes it up | No.
+- The filum terminale pulls it up | It anchors it.
+E: Lecture 6, slide 8: disproportion of growth → the cord occupies the upper two thirds of the canal.
+S: 8
+
+Q: The cauda equina is formed by:
++ Lumbar, sacral and coccygeal nerve roots below the conus medullaris | Slides 10 and 15.
+- The filum terminale only | The filum is a thin thread, not roots.
+- Cervical roots | No.
+- The denticulate ligaments | Pia mater septa.
+E: Lecture 6, slides 10, 15, 29: the roots run obliquely then vertically below the conus = "horse's tail".
+S: 15, 29
+
+Q: The lumbar puncture is done below the conus medullaris because:
++ The spinal cord is protected from the needle | Slide 30.
+- The CSF is only there | No.
+- There are no meninges there | The dural sac continues.
+- The roots are absent there | The cauda equina is there.
+E: Lecture 6, slide 30: below L1-L2 there are only roots, which move away from the needle.
+S: 30
+
+Q: The measurements of the adult spinal cord are:
++ Length 40-45 cm | Slide 11.
++ Mass 25-30 g | Slide 11.
+- Transverse diameter 3 cm | 10-12 mm.
+- Length 70 cm | No.
+E: Lecture 6, slide 11: cylindrical, flattened front to back, 40-45 cm, 10-12 mm wide, ~8 mm deep, 25-30 g.
+S: 11
+
+Q: The cervical enlargement of the spinal cord:
++ Extends from C4 to T1 | Slide 15.
+- Supplies the lower limbs | Lumbar enlargement.
+- Extends from L1 to S3 | Lumbar enlargement.
+- Is in the thoracic part | No.
+E: Lecture 6, slide 15: cervical enlargement C4-T1 (upper limbs); lumbar enlargement L1-S3 (lower limbs).
+S: 15
+
+Q: The lateral horns of the grey matter are present in:
++ T1 to L2 for sympathetic outflow | Slide 20.
++ S2 to S4 for parasympathetic outflow | Slide 20.
+- All cervical segments | No.
+- C1 to C4 only | No.
+E: Lecture 6, slide 20: dorsal horns = sensory; ventral horns = motor; lateral horns = autonomic (T1-L2 sympathetic, S2-S4 parasympathetic).
+S: 20
+
+Q: In the embryo, the alar plate gives:
++ Sensory neurons | Slide 6.
+- Motor neurons | Basal plate.
+- The dorsal root ganglia | Neural crest.
+- The ependyma | Ventricular zone.
+E: Lecture 6, slides 6-7: alar (dorsal) = sensory; basal (ventral) = motor; sulcus limitans between; dorsal roots from neural crest.
+S: 6, 7
+
+Q: The number of spinal nerve pairs by region is:
++ 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal | Slides 28 and 40.
+- 7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 2 coccygeal | 8 cervical, 1 coccygeal.
+- 8 cervical, 12 thoracic, 4 lumbar, 5 sacral, 2 coccygeal | No.
+- 12 cervical, 8 thoracic, 5 lumbar, 5 sacral, 1 coccygeal | No.
+E: Lecture 6, slides 28 and 40: 31 pairs; each segment gives a dermatome and a myotome.
+S: 28
+
+Q: The denticulate ligament is formed by the:
+- Dura mater | No.
+- Arachnoid mater | No.
++ Pia mater | Slide 34.
+- Filum terminale | No.
+E: Lecture 6, slides 33-34: dura (periosteal + meningeal layers), arachnoid, pia; subarachnoid space with CSF; pia → denticulate ligament.
+S: 34
+
+Q: The main functions of the spinal cord are:
++ Conduction of ascending and descending pathways | Slide 36.
++ Reflex activity independent of the brain | Slides 36 and 38.
++ Autonomic control of visceral functions | Slide 36.
+- Production of melatonin | Pineal gland.
+E: Lecture 6, slides 36-38: conduction, reflexes (mono- or polysynaptic), autonomic control.
+S: 36
+
+CASE: A 45-year-old woman with a known breast cancer has had back pain for 3 weeks. Since yesterday her legs are weak, she cannot feel anything below her umbilicus and she cannot pass urine. MRI shows a metastasis compressing the thoracic spinal cord.
+Q: This situation is:
++ A spinal cord compression, a neurosurgical emergency | Slide 41.
+- A simple lumbago | Not with weakness and a sensory level.
+- A cauda equina lesion at L5 | The sensory level is thoracic.
+- A cerebellar syndrome | No.
+E: Lecture 6, slide 41: spinal cord compression = neurosurgical emergency: lesion syndrome, sublesional syndrome, spinal syndrome.
+S: 41
+Q: The three syndromes of a cord compression are:
++ Lesion syndrome | Slide 41: localised signs at the level of the lesion.
++ Sublesional syndrome | Slide 41: below the lesion (weakness, sensory level, bladder).
++ Spinal syndrome | Slide 41: back pain, stiffness.
+- Alternating syndrome | Brainstem.
+E: Lecture 6, slide 41.
+S: 41
+ENDCASE
+
+# CH N7
+Q: The ventricular system is made of:
++ Two lateral ventricles, the third ventricle, the cerebral aqueduct and the fourth ventricle | Slide 6.
+- One lateral ventricle and the third ventricle | Two lateral ventricles + more.
+- The lateral ventricles and the central canal only | No.
+- The cisterns and the subarachnoid space | They are outside the ventricles.
+E: Lecture 7, slide 6: 2 lateral ventricles, 3rd ventricle, aqueduct of Sylvius, 4th ventricle.
+S: 6
+
+Q: The lateral ventricle has:
++ Three horns: frontal, temporal and occipital | Slide 11.
+- Two horns | Three.
+- Four horns | Three, plus a body and an atrium.
+- No horn | No.
+E: Lecture 7, slide 11: C-shaped, three horns, a body and an atrium.
+S: 11
+
+Q: The medial wall of the frontal horn of the lateral ventricle is formed by:
++ The septum pellucidum | Slide 13.
+- The head of the caudate nucleus | Lateral wall.
+- The thalamus | Floor of the body.
+- The hippocampus | Floor of the temporal horn.
+E: Lecture 7, slide 13: frontal horn: medial wall = septum pellucidum (+ fornix columns below); lateral wall = head of the caudate.
+S: 13
+
+Q: The longest and largest horn of the lateral ventricle is the:
+- Frontal horn | No.
++ Temporal horn | Slide 19: it ends at the amygdala.
+- Occipital horn | Varies in size.
+- Body | Not a horn.
+E: Lecture 7, slide 19: temporal horn, below the thalamus, floor = collateral eminence + hippocampus.
+S: 19
+
+Q: The third ventricle:
++ Is a median cleft between the two thalami | Slide 24.
++ Communicates with the fourth ventricle through the aqueduct of Sylvius | Slide 24.
+- Has no choroid plexus | It has one along its roof.
+- Lies behind the cerebellum | That is not a ventricle.
+E: Lecture 7, slides 24-26: between the thalami; Monro to the lateral ventricles, aqueduct to the 4th; choroid plexus in the roof.
+S: 24
+
+Q: The cerebral aqueduct:
++ Passes through the midbrain | Slide 28.
++ Is a common site of obstruction in non-communicating hydrocephalus | Slide 28.
+- Contains a large choroid plexus | It does not normally.
+- Connects the lateral ventricles to the third ventricle | Foramen of Monro.
+E: Lecture 7, slide 28: narrow channel in the midbrain, 3rd → 4th ventricle, no choroid plexus, frequent obstruction site.
+S: 28
+
+Q: CSF leaves the fourth ventricle through:
++ The median aperture of Magendie | Slide 34.
++ The two lateral apertures of Luschka | Slide 34.
+- The foramen of Monro | Enters the 3rd ventricle.
+- The foramen of Pacchioni | Tentorial notch.
+E: Lecture 7, slide 34: Magendie → cisterna magna; Luschka → cerebellopontine cistern; obex → central canal.
+S: 34
+
+Q: The adult CSF volume and daily production are about:
++ 150 ml in volume, 500 ml produced per day | Slides 45 and 51.
+- 500 ml in volume, 150 ml per day | Reversed.
+- 50 ml in volume, 50 ml per day | No.
+- 1 litre in volume, 2 litres per day | No.
+E: Lecture 7, slides 45-51: volume ~150 ml (125 subarachnoid, 25 ventricles); production 400-600 ml/day; renewed 4-5 times a day.
+S: 51, 45
+
+Q: CSF is mainly secreted by:
++ The choroid plexus | Slides 36 and 47.
+- The arachnoid granulations | They absorb it.
+- The dura mater | No.
+- The pineal gland | No.
+E: Lecture 7, slides 36-37: choroid plexus (~500 ml/day) also forms the blood-CSF barrier.
+S: 36
+
+Q: CSF returns to the venous blood mainly through:
++ The arachnoid granulations of Pacchioni into the dural sinuses | Slides 42 and 49.
+- The choroid plexus | Production.
+- The internal carotid artery | Artery.
+- The central canal | No.
+E: Lecture 7, slides 42 and 49: granulations project into the dural sinuses (superior sagittal +++); meningeal lymphatics help too.
+S: 49
+
+Q: The subarachnoid space lies between:
+- The skull and the dura mater | Epidural space.
+- The dura mater and the arachnoid | Subdural space.
++ The arachnoid and the pia mater | Slide 39: filled with CSF.
+- The pia mater and the brain | The pia adheres to the brain.
+E: Lecture 7, slide 39: epidural, subdural and subarachnoid spaces.
+S: 39
+
+Q: In adults, the lumbar puncture is usually performed at:
+- T12-L1 | The cord is still there.
+- L1-L2 | End of the cord.
++ L3-L4 or L4-L5 | Slide 60.
+- S2-S3 | No.
+E: Lecture 7, slide 60: the cord ends near L1-L2; the lumbar subarachnoid space continues below; puncture at L3-L4 or L4-L5.
+S: 60
+
+CASE: A 6-month-old baby has a fast-growing head and a tense fontanelle. MRI shows large lateral ventricles and a large third ventricle, but a normal fourth ventricle.
+Q: The block is most likely at:
++ The cerebral aqueduct of Sylvius | Lateral + 3rd dilated, 4th normal (slide 28).
+- The foramina of Monro | Then the 3rd ventricle would be normal.
+- The foramen of Magendie | Then the 4th ventricle would be dilated too.
+- The arachnoid granulations | That gives communicating hydrocephalus with all ventricles dilated.
+E: Lecture 7, slides 28 and 48: CSF flows lateral → Monro → 3rd → aqueduct → 4th → Magendie/Luschka.
+S: 28, 48
+Q: This hydrocephalus is:
++ Non-communicating (obstructive) | Slide 54: blocked flow.
+- Communicating | Poor absorption or excess production.
+- Due to a choroid plexus papilloma | Rare excess production.
+- Normal | No.
+E: Lecture 7, slides 53-54: obstruction, poor absorption, or rarely overproduction.
+S: 54
+Q: A treatment that bypasses this obstruction is:
++ Endoscopic third ventriculostomy | Slides 56-57: opening the floor of the 3rd ventricle.
++ Ventriculo-peritoneal shunt | Slides 56 and 59.
+- Lumbar puncture alone, every day | Not a treatment of an obstruction.
+- Removal of the choroid plexus of the fourth ventricle | No.
+E: Lecture 7, slides 56-59: shunt to the peritoneum or endoscopic third ventriculostomy (3rd ventricle → interpeduncular cistern).
+S: 57, 59
+ENDCASE
+
+# CH N9
+Q: The brain represents 2% of body weight and receives:
+- 5% of the cardiac output | Too low.
++ 15 to 20% of the cardiac output | Slide 4.
+- 40% of the cardiac output | Too high.
+- 60% of the cardiac output | Too high.
+E: Lecture 9, slide 4: high, continuous demand; any interruption, even for seconds, is the basis of stroke.
+S: 4
+
+Q: The internal carotid artery arises from the bifurcation of the common carotid artery at the level of:
+- C2 | No.
++ C4 | Slide 8.
+- C6 | The vertebral artery enters the transverse foramen at C6.
+- T1 | No.
+E: Lecture 9, slides 8-9: ICA from the common carotid bifurcation at C4; 4 segments: cervical, intrapetrous, intracavernous (siphon), cerebral.
+S: 8
+
+Q: The largest terminal branch of the internal carotid artery is the:
+- Anterior cerebral artery | Smaller.
++ Middle cerebral artery | Slide 16.
+- Ophthalmic artery | Collateral branch.
+- Anterior choroidal artery | Small.
+E: Lecture 9, slides 16-17: MCA runs in the Sylvian fissure over the insula; lenticulostriate arteries supply the lentiform nucleus and posterior limb of the internal capsule.
+S: 16, 17
+
+Q: The vertebral artery:
++ Arises from the subclavian artery | Slide 21.
++ Passes through the transverse foramina from C6 to C1 | Slide 21.
+- Enters the skull through the jugular foramen | Through the foramen magnum.
+- Gives the anterior cerebral artery | Carotid system.
+E: Lecture 9, slides 21-23: subclavian → C6-C1 transverse foramina → foramen magnum → joins the other one at the bulbopontine sulcus = basilar artery.
+S: 21
+
+Q: The basilar artery divides into the two posterior cerebral arteries at the:
+- Bulbopontine sulcus | That is where it is formed.
++ Pontomesencephalic sulcus | Slide 22.
+- Foramen magnum | No.
+- Optic chiasm | No.
+E: Lecture 9, slides 22 and 25: formed at the bulbopontine sulcus, ascends in the basilar groove, divides at the pontomesencephalic sulcus.
+S: 22
+
+Q: The circle of Willis:
++ Unites the internal carotid and vertebrobasilar systems | Slide 28.
++ Surrounds the optic chiasm and infundibulum | Slide 28.
++ Is the site of about 90% of cerebral aneurysms | Slide 29.
+- Lies in the epidural space | In the subarachnoid space (interpeduncular cistern).
+E: Lecture 9, slides 5, 28-29: anastomotic polygon; beyond it the arteries are terminal.
+S: 28, 29
+
+Q: The middle cerebral artery supplies:
++ The lateral surface of the hemisphere | Slide 40.
++ The motor areas of the face and upper limb | Slide 40.
++ The speech areas (Broca, Wernicke) | Slide 40.
+- The leg and foot motor area | Anterior cerebral artery.
+E: Lecture 9, slide 40: ACA = medial surface (leg, foot); MCA = lateral surface (face, arm, speech); PCA = occipital (vision), inferior temporal.
+S: 40
+
+Q: The artery of Adamkiewicz:
++ Is the largest anterior segmental medullary artery | Slide 39.
++ Is usually left-sided, between T8 and L2 | Slide 39.
+- Supplies the posterior one-third of the spinal cord | It joins the anterior spinal artery: anterior two-thirds.
+- Is a branch of the basilar artery | Segmental artery.
+E: Lecture 9, slides 39 and 41: largest medullary artery (left, T8-L2) joining the anterior spinal artery; anterior spinal = anterior 2/3; 2 posterior spinal = posterior 1/3.
+S: 39, 41
+
+Q: The veins of the brain:
++ Are thin-walled and valveless | Slide 34.
++ Drain into the dural venous sinuses | Slide 34.
+- Follow exactly the arteries | Venous drainage does not follow arterial supply.
+- Drain into the external jugular veins | Internal jugular veins.
+E: Lecture 9, slides 33-35: superficial and deep veins → dural sinuses → sigmoid sinus → internal jugular veins.
+S: 34
+
+CASE: A 68-year-old patient suddenly develops difficulty speaking, with weakness of the right face and right arm. The leg is much less weak.
+Q: The hemisphere involved is the:
++ Left hemisphere | Right-sided weakness + language disorder (slide 52).
+- Right hemisphere | Would give left weakness.
+- Cerebellum | Ipsilateral, no aphasia.
+- Brainstem only | Aphasia is cortical.
+E: Lecture 9, slide 52: this is the prof's own case; language areas and right-sided motor control are in the left hemisphere.
+S: 52
+Q: The artery to consider is the:
++ Left middle cerebral artery | Face, arm and speech areas (slide 40).
+- Left anterior cerebral artery | Leg and foot.
+- Left posterior cerebral artery | Vision.
+- Basilar artery | Brainstem, cerebellum.
+E: Lecture 9, slide 40: MCA territory = lateral surface: face, upper limb, Broca and Wernicke.
+S: 40
+ENDCASE
+
+# CH N10a
+Q: The pyramidal tracts are responsible for:
++ The voluntary control of the muscles of the body and face | Slides 22 and 24.
+- Muscle tone and balance only | Extrapyramidal.
+- Pain and temperature sensation | Spinothalamic (ascending).
+- The automatic control of posture | Extrapyramidal.
+E: Lecture 10, slide 22: pyramidal = voluntary; extrapyramidal = involuntary, automatic (tone, balance, posture, locomotion).
+S: 22
+
+Q: The pyramidal pathway is made of:
++ Two neurons: an upper and a lower motor neuron | Slide 23.
+- Three neurons | Ascending sensory pathways have three.
+- One neuron | No.
+- A chain of many synapses | That is the extrapyramidal system.
+E: Lecture 10, slide 23: fast pathway: N1 = pyramidal cell of the cortex; N2 = anterior horn cell or brainstem motor nucleus.
+S: 23
+
+Q: The primary motor cortex occupies:
++ The precentral gyrus (Brodmann area 4) | Slide 27.
+- The postcentral gyrus | Sensory.
+- The occipital pole | Vision.
+- The superior temporal gyrus | Hearing, Wernicke.
+E: Lecture 10, slides 25-27: inputs from primary motor (+++), premotor and supplementary motor cortex; area 4 = precentral gyrus.
+S: 27
+
+Q: In the motor cortex, the size of the area for a body part depends on:
++ The precision and complexity of its movements | Slide 27: hand and tongue are the largest.
+- The size of its muscles | Slide 27: not muscle size.
+- Its distance from the brain | No.
+- Its number of bones | No.
+E: Lecture 10, slide 27: hand and tongue have the largest areas.
+S: 27
+
+Q: In the internal capsule, the corticospinal tract passes through:
+- The anterior limb | No.
+- The genu | That is the corticobulbar (geniculate) tract.
++ The posterior limb | Slide 29.
+- The external capsule | No.
+E: Lecture 10, slides 29 and 33: corticospinal = posterior limb, behind the geniculate tract; corticobulbar = genu.
+S: 29, 33
+
+Q: The percentage of corticospinal fibres that decussate in the lower medulla to form the lateral corticospinal tract is about:
+- 10% | That is the anterior tract, which stays ipsilateral.
+- 50% | No.
++ 90% | Slide 31.
+- 100% | No.
+E: Lecture 10, slide 31: 90% cross → lateral tract → ventral horn at all levels (limbs); 10% → anterior tract, cross at segment level (cervical, upper thoracic) → axial muscles.
+S: 31
+
+Q: In the midbrain, the corticospinal tract occupies:
++ The middle part of the cerebral peduncle | Slide 30.
+- The tectum | No.
+- The colliculi | No.
+- The cerebral aqueduct | No.
+E: Lecture 10, slide 30: middle of the peduncle → scattered fascicles in the pons → pyramid in the medulla → decussation.
+S: 30
+
+Q: The corticobulbar tract ends in the motor nuclei of:
++ The oculomotor, trochlear and abducens nerves | Slide 34.
++ The trigeminal, facial, glossopharyngeal, vagus and accessory nerves | Slide 34.
+- The olfactory and optic nerves | No motor nuclei.
+- The anterior horn of the lumbar cord | Corticospinal.
+E: Lecture 10, slides 33-34: cortex → genu of the internal capsule → brainstem motor nuclei (III, IV, VI, V, VII, IX, X, XI); fibres cross gradually.
+S: 34
+
+Q: A lesion of the left internal capsule gives a weakness:
+- Of the left side | The fibres cross below, in the medulla.
++ Of the right side | Slide 60: lesion above the decussation.
+- Of both legs | No.
+- Of the left face only | No.
+E: Lecture 10, slide 60: above the decussation (cortex, capsule, upper brainstem) = contralateral weakness; below it (spinal cord) = ipsilateral.
+S: 60
+
+CASE: A 25-year-old man was stabbed in the back. The knife cut the RIGHT half of his spinal cord at T10. His right leg is weak; on the right he cannot feel vibration or the position of his toes; on the left he cannot feel pain or temperature.
+Q: This is:
++ A Brown-Séquard syndrome | Slide 61: one-sided cord lesion.
+- A proportional hemiplegia | Internal capsule.
+- A cauda equina syndrome | Roots below L1-L2.
+- A cerebellar syndrome | No.
+E: Lecture 10, slide 61: ipsilateral UMN weakness and loss of vibration/proprioception below the lesion; contralateral loss of pain and temperature.
+S: 61
+Q: Why is the weakness on the same side as the wound?
++ The corticospinal fibres have already crossed in the medulla | Slides 31 and 60.
+- The corticospinal fibres cross at T10 | They cross in the lower medulla.
+- The weakness comes from the spinothalamic tract | That is a sensory tract.
+- The cerebellum is damaged | No.
+E: Lecture 10, slide 60: lesion below the decussation (spinal cord) → weakness on the same side below the lesion.
+S: 60
+ENDCASE
+
+# CH N10b
+Q: The extrapyramidal system includes:
++ The basal ganglia | Slide 36.
++ The cerebellum | Slide 36.
++ Brainstem nuclei such as the red nucleus and reticular formation | Slides 36 and 41.
+- The medullary pyramids | Pyramidal tract.
+E: Lecture 10, slides 36-41: cortex, basal ganglia, subthalamus, cerebellum, brainstem nuclei: involuntary movements, balance, posture, coordination.
+S: 36
+
+Q: The extrapyramidal tracts that do NOT decussate (ipsilateral) are:
++ Vestibulospinal | Slide 44.
++ Reticulospinal | Slide 44.
++ Olivospinal | Slide 44.
+- Rubrospinal | It crosses.
+E: Lecture 10, slide 44: five tracts; vestibulo-, olivo- and reticulospinal = ipsilateral; rubro- and tectospinal = contralateral.
+S: 44
+
+Q: The tectospinal tract:
++ Begins at the superior colliculus | Slide 48.
++ Coordinates head movements with visual stimuli | Slide 48.
+- Remains ipsilateral | It decussates quickly.
+- Ends in the lumbar spinal cord | Cervical levels.
+E: Lecture 10, slide 48: superior colliculus → crosses → cervical cord: head movements in response to vision.
+S: 48
+
+Q: The rubrospinal tract:
++ Originates from the red nucleus of the midbrain | Slide 47.
++ Decussates | Slide 47: contralateral innervation.
+- Arises from the pons | Medial reticulospinal.
+- Controls balance through the vestibular nuclei | Vestibulospinal.
+E: Lecture 10, slide 47: red nucleus → crosses → spinal cord; probably fine control of hand movements.
+S: 47
+
+Q: The medial reticulospinal tract:
++ Arises from the pons | Slide 46.
++ Increases muscle tone | Slide 46.
+- Arises from the medulla | That is the lateral tract.
+- Inhibits voluntary movements | Lateral tract.
+E: Lecture 10, slide 46: medial (pons) facilitates movement and raises tone; lateral (medulla) inhibits movement and lowers tone.
+S: 46
+
+Q: The olivospinal tract:
++ Arises from the olive of the medulla | Slide 49.
++ Exists only at the cervical enlargement | Slide 49.
+- Crosses to the opposite side | Ipsilateral.
+- Controls eye movements | Synergistic upper-limb muscles.
+E: Lecture 10, slide 49: olive → cervical enlargement; synergistic muscles of the upper limb.
+S: 49
+
+Q: Dopamine of the extrapyramidal system:
++ Is produced by the substantia nigra pars compacta | Slide 54.
++ Acts mainly on the striatum | Slide 54.
+- Is produced by the subthalamic nucleus | It releases glutamate (slide 57).
+- In excess, causes Parkinson's disease | A DEFICIENCY causes Parkinson's.
+E: Lecture 10, slides 53-57: dopamine (SNc → striatum), acetylcholine (striatal interneurons, excitatory), GABA (inhibitory), glutamate (subthalamic nucleus, cortex).
+S: 54
+
+Q: The alpha motor neurons:
++ Are in the anterior horn | Slide 51.
++ Innervate skeletal muscle | Slide 51.
+- Innervate the intrafusal fibres of the muscle spindle | Gamma motor neurons.
+- Are in the posterior horn | Anterior horn.
+E: Lecture 10, slide 51: alpha (largest, skeletal muscle) and gamma (muscle spindle) motor neurons in the ventral horn.
+S: 51
+
+CASE: A 67-year-old man has a resting tremor of the right hand, stiff arms, and moves very slowly. He walks with small steps, bent forward.
+Q: His signs are due to a lack of:
++ Dopamine from the substantia nigra pars compacta | Slide 54: Parkinson's disease.
+- Acetylcholine from the striatum | Acetylcholine is relatively in excess.
+- Glutamate from the cortex | No.
+- Myelin in the pyramidal tract | No.
+E: Lecture 10, slide 54: dopamine deficiency → rigidity, tremor, bradykinesia.
+S: 54
+Q: The system involved is the:
++ Extrapyramidal system | Slides 36 and 54.
+- Pyramidal system | Voluntary motor pathway; its lesion gives weakness.
+- Spinothalamic system | Sensory.
+- Vestibulocerebellum | Balance and eye movements.
+E: Lecture 10, slides 36, 54, 65: basal ganglia → extrapyramidal; parkinsonian gait (slide 65).
+S: 65, 54
+ENDCASE
+
+# CH N11
+Q: All conscious ascending sensory pathways are made of:
+- Two neurons | Pyramidal pathway.
++ Three neurons | Slide 6.
+- Four neurons | No.
+- One neuron | No.
+E: Lecture 11, slide 6: 1st neuron in the dorsal root ganglion, 2nd in the cord or medulla (crosses), 3rd in the thalamus → postcentral gyrus.
+S: 6
+
+Q: The dorsal column-medial lemniscus pathway carries:
++ Fine touch | Slide 10.
++ Vibration | Slide 10.
++ Conscious proprioception | Slide 10.
+- Pain and temperature | Lateral spinothalamic tract.
+E: Lecture 11, slide 10: DCML = fine touch, vibration, proprioception.
+S: 10
+
+Q: In the DCML pathway, the second-order neurons are in:
+- The dorsal horn | Spinothalamic second neurons.
++ The nucleus gracilis and nucleus cuneatus of the medulla | Slide 10.
+- The VPL nucleus of the thalamus | Third neuron.
+- Clarke's column | Posterior spinocerebellar tract.
+E: Lecture 11, slide 10: DRG → ipsilateral dorsal columns → gracilis/cuneatus nuclei → cross → medial lemniscus → VPL → internal capsule → somatosensory cortex.
+S: 10
+
+Q: The fibres of the lateral spinothalamic tract cross:
+- In the medulla | DCML crosses there.
+- In the midbrain | No.
++ In the spinal cord, immediately, in the anterior white commissure | Slide 12.
+- They do not cross | They do.
+E: Lecture 11, slide 12: DRG → synapse in the dorsal horn (substantia gelatinosa) → cross at once in the anterior white commissure → anterolateral column → VPL → cortex.
+S: 12
+
+Q: The anterior spinothalamic tract carries:
++ Crude touch and pressure | Slide 11.
+- Pain and temperature | Lateral spinothalamic.
+- Unconscious proprioception | Spinocerebellar.
+- Vibration | DCML.
+E: Lecture 11, slide 11: anterolateral system = anterior (crude touch, pressure) + lateral (pain, temperature).
+S: 11
+
+Q: The posterior spinocerebellar tract:
++ Originates from Clarke's column (T1-L2) | Slide 15.
++ Ascends ipsilaterally | Slide 15.
++ Enters the cerebellum through the inferior cerebellar peduncle | Slide 15.
+- Carries conscious proprioception | Unconscious proprioception.
+E: Lecture 11, slides 13-15: unconscious proprioception of the lower limb to the ipsilateral cerebellum.
+S: 15
+
+Q: The anterior spinocerebellar tract:
++ Crosses twice and ends in the ipsilateral cerebellum | Slides 14 and 16.
+- Does not cross at all | It crosses twice.
+- Carries pain to the thalamus | No.
+- Carries information from the upper limb | Lower limb.
+E: Lecture 11, slides 14 and 16: from spinal border cells (lumbar), crosses in the cord and in the cerebellum.
+S: 16
+
+Q: The upper-limb equivalent of the posterior spinocerebellar tract is the:
++ Cuneocerebellar tract | Slide 17.
+- Rostral spinocerebellar tract | Equivalent of the anterior tract.
+- Spinotectal tract | No.
+- Medial lemniscus | No.
+E: Lecture 11, slides 17-18: cuneocerebellar (accessory cuneate nucleus → inferior peduncle → vermis); rostral = counterpart of the anterior tract.
+S: 17
+
+Q: Syringomyelia (a cavity in the central canal) causes:
++ A bilateral loss of pain and temperature | Slide 35: it damages the crossing fibres.
+- A loss of fine touch only | DCML.
+- A pure motor weakness | No.
+- An ipsilateral loss of vibration | DCML lesion.
+E: Lecture 11, slide 35: crossing spinothalamic fibres in the anterior white commissure are cut.
+S: 35
+
+Q: Tabes dorsalis (neurosyphilis) damages:
++ The dorsal columns | Slide 34.
+- The lateral spinothalamic tract | No.
+- The anterior horn | No.
+- The internal capsule | No.
+E: Lecture 11, slide 34: DCML lesion → ipsilateral loss of proprioception and fine touch → sensory ataxia.
+S: 34
+
+CASE: A 40-year-old man has lost the feeling of pain and temperature on both shoulders and arms, "like a cape". He burns his fingers without noticing. Touch and vibration are normal. MRI shows a cavity in the centre of the cervical spinal cord.
+Q: The diagnosis is:
++ Syringomyelia | Slide 35.
+- Tabes dorsalis | Would affect vibration and position sense.
+- Brown-Séquard syndrome | One-sided.
+- Cerebellar tonsil herniation | No.
+E: Lecture 11, slide 35: a cavity in the central canal damages the crossing fibres.
+S: 35
+Q: The fibres damaged first are:
++ The spinothalamic fibres crossing in the anterior white commissure | Slides 12 and 35.
+- The fibres of the fasciculus gracilis | They are not crossing in the cord.
+- The posterior spinocerebellar fibres | Ipsilateral, lateral column.
+- The corticospinal fibres | Motor.
+E: Lecture 11, slide 12: second-order spinothalamic axons cross immediately in front of the central canal.
+S: 12
+ENDCASE
+
+# CH N12
+Q: The peripheral nervous system includes:
++ 12 pairs of cranial nerves and 31 pairs of spinal nerves | Slide 8.
++ Spinal and autonomic ganglia | Slide 8.
++ Nerve plexuses | Slide 8.
+- The spinal cord | CNS.
+E: Lecture 12, slide 8: cranial nerves, spinal nerves, ganglia, plexuses, nerve endings and receptors.
+S: 8
+
+Q: In peripheral myelinated fibres, the gap between two internodes is the:
++ Node of Ranvier | Slide 6.
+- Synapse | No.
+- Axon hillock | No.
+- Neurilemma | No.
+E: Lecture 12, slide 6: each Schwann cell forms one myelin internode; gaps = nodes of Ranvier.
+S: 6
+
+Q: The olfactory nerve fibres pass through:
++ The cribriform plate of the ethmoid bone | Slide 12.
+- The optic canal | Optic nerve.
+- The superior orbital fissure | III, IV, VI.
+- The internal acoustic meatus | VII, VIII.
+E: Lecture 12, slide 12: axons of bipolar neurons of the olfactory epithelium → cribriform plate → olfactory bulb.
+S: 12
+
+Q: A lesion of the optic chiasm (pituitary tumour) gives:
+- An ipsilateral blindness | Optic nerve lesion.
++ A bitemporal hemianopia | Slides 14 and 17.
+- A contralateral homonymous hemianopia | Optic tract or occipital lesion.
+- No visual loss | No.
+E: Lecture 12, slides 14 and 17: at the chiasm, nasal fibres cross, temporal fibres stay.
+S: 17
+
+Q: The cranial nerves that carry parasympathetic fibres are:
++ III | Slide 11: pupillary constriction.
++ VII | Slide 11: salivation.
++ IX | Slide 11: salivation.
+- IV | Purely motor to an eye muscle.
+E: Lecture 12, slides 11 and 44: III, VII, IX, X carry parasympathetic fibres.
+S: 11
+
+Q: The trigeminal nerve (V):
++ Is the main sensory nerve of the face | Slide 20.
++ Is the motor nerve of mastication | Slide 20.
+- Emerges from the medulla | From the pons.
+- Is purely motor | Large sensory + small motor root.
+E: Lecture 12, slide 20: sensory root (Gasserian ganglion in Meckel's cave) + motor root.
+S: 20
+
+Q: The five terminal branches of the facial nerve in the parotid gland are:
++ Temporal, zygomatic, buccal, marginal mandibular, cervical | Slide 23.
+- Ophthalmic, maxillary, mandibular, lingual, buccal | Trigeminal-type names.
+- Temporal, zygomatic, auricular, lingual, cervical | No.
+- Frontal, nasal, buccal, mental, cervical | No.
+E: Lecture 12, slide 23: parotid plexus, purely motor branches.
+S: 23
+
+Q: The phrenic nerve:
++ Arises mainly from C4, with C3 and C5 | Slide 28.
+- Arises from the brachial plexus C5-T1 | Brachial plexus.
+- Arises from L4-S3 | Sciatic nerve.
+- Is a cranial nerve | Spinal (cervical plexus).
+E: Lecture 12, slide 28: cervical plexus C1-C4; phrenic C3-C5 (mainly C4).
+S: 28
+
+Q: The brachial plexus is formed by the ventral rami of:
++ C5, C6, C7, C8 and T1 | Slide 29.
+- C1 to C4 | Cervical plexus.
+- L4 to S3 | Sciatic nerve.
+- T1 to T12 | Intercostal nerves.
+E: Lecture 12, slide 29: C5-T1, from neck to axilla, upper limb.
+S: 29
+
+Q: The sciatic nerve:
++ Is the largest and longest nerve of the body | Slide 30.
++ Comes from L4 to S3 | Slide 30.
++ Leaves the pelvis through the greater sciatic foramen | Slide 30.
+- Comes from the brachial plexus | No.
+E: Lecture 12, slide 30.
+S: 30
+
+Q: The sympathetic nervous system:
++ Originates from the lateral horn of T1 to L2 | Slide 42.
++ Dilates the pupils | Slide 43.
+- Originates from S2 to S4 | Parasympathetic.
+- Increases gastrointestinal motility | It inhibits it.
+E: Lecture 12, slides 42-45: sympathetic = thoracolumbar, fight or flight; parasympathetic = craniosacral (III, VII, IX, X + S2-S4), rest and digest.
+S: 42, 43
+
+Q: The patellar (knee jerk) reflex is:
++ A monosynaptic reflex | Slide 36.
+- A polysynaptic reflex | Monosynaptic.
+- A parasympathetic reflex | Somatic.
+- Integrated in the cerebellum | Spinal cord.
+E: Lecture 12, slides 35-36: receptor (spindle) → sensory neuron → spinal cord → motor neuron → quadriceps.
+S: 36
+
+CASE: A 58-year-old diabetic man feels dizzy every time he stands up. He also has bladder problems and impotence.
+Q: The most likely cause is:
++ Autonomic neuropathy | Slide 48: orthostatic hypotension, bladder dysfunction, impotence.
+- Horner's syndrome | Ptosis, miosis, anhidrosis.
+- A pituitary tumour | Bitemporal hemianopia.
+- A sciatic nerve injury | Leg.
+E: Lecture 12, slide 48: diabetic autonomic neuropathy.
+S: 48
+Q: The division of the nervous system involved is the:
++ Autonomic nervous system | Slides 37 and 48: involuntary control of organs.
+- Somatic nervous system | Voluntary muscles.
+- Pyramidal system | Voluntary motor.
+- Dorsal column system | Fine touch.
+E: Lecture 12, slides 37-41: ANS = sympathetic, parasympathetic, enteric; two-neuron chain.
+S: 37
+ENDCASE
