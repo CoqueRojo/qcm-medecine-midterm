@@ -8,8 +8,10 @@ const EFM2 = (() => {
     { id: 'bioc', title: 'Clinical Biochemistry', short: 'Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
     { id: 'hist', title: 'History and Art of Medicine', short: 'History', date: '2027-01-18T11:00:00+01:00', subs: 'No content yet', color: '#5f6b73' },
   ];
-  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'Written from the slides' };
-  const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Practice question · answer from the slides'] };
+  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'AI questions in the prof\'s style', cas: 'Clinical cases' };
+  const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Written by AI · answer checked on the slides'] };
+  // the two kinds of questions written from the course, apart from the prof questions
+  const PK = { gen: { path: 'practice', t: 'AI questions', long: "AI questions in the prof's style" }, cas: { path: 'cases', t: 'Clinical cases', long: 'Clinical cases' } };
   // a midterm on part of a module: its own launch page (#/mt/<id>), shown on the home page until the day after
   const MIDTERMS = [
     { id: 'sem1-mt-dec14', mod: 'sem1', title: 'Midterm · Monday 14 December', short: 'Midterm Mon 14 Dec', end: '2026-12-15T00:00:00+01:00',
@@ -133,7 +135,12 @@ const EFM2 = (() => {
     DATA[m.id] = m;
     for (const q of m.q) { q.mod = m.id; QBY[q.id] = q; }
     // practice questions written from the slides live apart from the prof questions
-    m.gq = m.q.filter(q => q.cat === 'gen'); m.q = m.q.filter(q => q.cat !== 'gen');
+    m.gq = m.q.filter(q => q.cat === 'gen'); m.cq = m.q.filter(q => q.cat === 'cas'); m.q = m.q.filter(q => q.cat !== 'gen' && q.cat !== 'cas');
+  }
+  // more questions for a module, from their own file (data/ai-<module>.js): AI questions and clinical cases
+  function more(mid, qs) {
+    const m = DATA[mid]; if (!m) return;
+    for (const q of qs) { if (QBY[q.id]) continue; q.mod = mid; QBY[q.id] = q; (q.cat === 'cas' ? m.cq : q.cat === 'gen' ? m.gq : m.q).push(q); }
   }
   function prefs(mid) {
     const d = { sub: 'all', cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
@@ -147,8 +154,9 @@ const EFM2 = (() => {
     S.pref[mt.id] = Object.assign(d, S.pref[mt.id] || {});
     return S.pref[mt.id];
   }
-  function gprefs(mid) {
-    const k = mid + ':gen', d = { sub: 'all', cats: ['gen'], ks: ['gen'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
+  function gprefs(mid, kind) {
+    kind = kind === 'cas' ? 'cas' : 'gen';
+    const k = mid + ':' + kind, d = { sub: 'all', cats: [kind], ks: ['gen'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
     S.pref[k] = Object.assign(d, S.pref[k] || {});
     return S.pref[k];
   }
@@ -257,7 +265,7 @@ const EFM2 = (() => {
         ${live ? '' : `<p class="note">Preview: Google sign-in is not switched on yet. The button lets you in without an account, and your progress stays on this device.</p>`}
         <ul class="what"><li>${IC.book}<span><b>Course summaries</b> chapter by chapter, with the source lecture of each one</span></li>
           <li>${IC.exam}<span><b>The profs' exam questions</b>: ${Object.values(DATA).reduce((n, m) => n + m.q.length, 0)} questions, 4 options each, like this year's papers</span></li>
-          <li>${IC.quiz}<span><b>Practice questions</b> written from each course</span></li></ul>
+          <li>${IC.quiz}<span><b>AI questions and clinical cases</b> written from each course, in the prof's style</span></li></ul>
       </section></div>`;
     $('#gsign').onclick = async () => {
       if (!live) { try { localStorage.setItem('efm2-guest', '1'); } catch (e) { } USER = { guest: true, name: '' }; return enter(); }
@@ -384,7 +392,8 @@ const EFM2 = (() => {
     setNav('home');
     crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, sid)]] : [C_S3, [s.title, subLink(mid, sid)]]);
     const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
-    const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid);
+    const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid), cq = m.cq.filter(q => q.sub === sid);
+    const ncase = new Set(cq.map(q => q.case)).size;
     const base = subLink(mid, sid);
     let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
       <div class="doors" style="--sc:${tc(s.color)}">
@@ -392,7 +401,8 @@ const EFM2 = (() => {
           <span class="pills">${chs.map(c => `<i class="${chReady(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
           <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
-          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>Practice questions from the course</b><span>${gq.length} questions written from the slides, apart from the real exam questions</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>Practice questions from the course</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a>`}</div>
+          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from the slides, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
+          ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}</div>
       </div>
       <h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
     for (const c of chs) {
@@ -699,36 +709,39 @@ const EFM2 = (() => {
     const s = m.subs.find(x => x.id === sid) || m.subs[0];
     setNav('home');
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
-    crumbs(pre.concat([[kind === 'summary' ? 'Summary' : 'Practice', '#']]));
+    const pk = kind === 'cases' ? PK.cas : PK.gen;
+    crumbs(pre.concat([[kind === 'summary' ? 'Summary' : pk.t, '#']]));
     const chs = m.chapters.filter(c => c.sub === s.id);
-    $('#app').innerHTML = `<header class="phead sub" style="--mc:${tc(s.color)}"><h1>${kind === 'summary' ? 'Course summary' : 'Practice questions'}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header>
-      <div class="soonbox">${kind === 'summary' ? IC.book : IC.spark}<div><b>${kind === 'summary' ? 'The interactive summaries are the next step.' : 'Practice questions come after the summaries.'}</b>
-      <p>${kind === 'summary' ? 'Each chapter will open here, built from the best parts of your printed guides, with the source lecture written on it.' : 'They will be written from the slides of each chapter and kept apart from the real exam questions.'}</p>
+    $('#app').innerHTML = `<header class="phead sub" style="--mc:${tc(s.color)}"><h1>${kind === 'summary' ? 'Course summary' : pk.long}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header>
+      <div class="soonbox">${kind === 'summary' ? IC.book : IC.spark}<div><b>${kind === 'summary' ? 'The interactive summaries are the next step.' : 'They are being written, chapter by chapter.'}</b>
+      <p>${kind === 'summary' ? 'Each chapter will open here, built from the best parts of your printed guides, with the source lecture written on it.' : 'They are written from the slides of each chapter, in the way the prof asks, and kept apart from the real exam questions.'}</p>
       <a class="btn pri" href="${subLink(mid, s.id)}/exam">Do the prof exam questions now</a></div></div>
       <h2 class="sec">What will be here</h2><ul class="chl">${chs.map(c => `<li style="--cc:${tc(s.color)}"><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">soon</span></li>`).join('')}</ul>`;
   }
 
   function modView(mid, fixedSub, onlyCh, prac, mt) {
     if (!DATA[mid]) return home();
-    // practice mode: the same screen over the questions written from the slides
-    const m = prac ? Object.assign({}, DATA[mid], { q: DATA[mid].gq }) : DATA[mid];
+    // practice modes: the same screen over the AI questions (prac 'gen') or the clinical cases (prac 'cas')
+    if (prac === true) prac = 'gen';
+    const m = prac ? Object.assign({}, DATA[mid], { q: prac === 'cas' ? DATA[mid].cq : DATA[mid].gq }) : DATA[mid];
+    const pk = PK[prac] || PK.gen, ppath = prac ? '/' + pk.path : '/exam';
     setNav('home');
     const mm = MODS.find(x => x.id === mid) || {};
-    const p = mt ? mtprefs(mt) : prac ? gprefs(mid) : prefs(mid);
+    const p = mt ? mtprefs(mt) : prac ? gprefs(mid, prac) : prefs(mid);
     const again = () => modView(mid, fixedSub, null, prac, mt);
     const inMt = q => !mt || mt.chs.includes(q.ch);
     const fs = fixedSub && m.subs.find(x => x.id === fixedSub);
     if (fs && p.sub !== fs.id) { p.sub = fs.id; p.chs = null; }
     // a chapter without any question yet: show the whole sub-module instead of an empty list
     const emptyCh = onlyCh && m.chapters.some(c => c.id === onlyCh && c.sub === p.sub) && !m.q.some(q => q.ch === onlyCh) ? chapter(m, onlyCh) : null;
-    if (emptyCh) { p.chs = null; save(); history.replaceState(null, '', subLink(mid, p.sub) + (prac ? '/practice' : '/exam')); }
+    if (emptyCh) { p.chs = null; save(); history.replaceState(null, '', subLink(mid, p.sub) + ppath); }
     if (onlyCh && !emptyCh && m.chapters.some(c => c.id === onlyCh && c.sub === p.sub)) {
       p.chs = [onlyCh];
       if (!m.q.some(q => q.ch === onlyCh && p.cats.includes(q.cat))) p.cats = [...new Set(p.cats.concat(m.q.filter(q => q.ch === onlyCh).map(q => q.cat)))];
-      save(); history.replaceState(null, '', subLink(mid, p.sub) + (prac ? '/practice' : '/exam')); }
-    const back = mt ? '#/mt/' + mt.id : fs ? subLink(mid, fs.id) + (prac ? '/practice' : '/exam') : '#/m/' + mid;
+      save(); history.replaceState(null, '', subLink(mid, p.sub) + ppath); }
+    const back = mt ? '#/mt/' + mt.id : fs ? subLink(mid, fs.id) + ppath : '#/m/' + mid;
     if (mt) crumbs([C_S3, cMod(mm), [mt.short, back]]);
-    else if (fs) crumbs((m.subs.length > 1 ? [C_S3, cMod(mm), [fs.title, subLink(mid, fs.id)]] : [C_S3, [fs.title, subLink(mid, fs.id)]]).concat([[prac ? 'Practice questions' : 'Exam questions', back]]));
+    else if (fs) crumbs((m.subs.length > 1 ? [C_S3, cMod(mm), [fs.title, subLink(mid, fs.id)]] : [C_S3, [fs.title, subLink(mid, fs.id)]]).concat([[prac ? pk.t : 'Exam questions', back]]));
     else crumbs([C_S3, cMod(mm), ['All questions', back]]);
     const all = m.q;
     const pool = filtered(m, p, true);
@@ -743,8 +756,11 @@ const EFM2 = (() => {
     const dueIds = scope.filter(q => isDue(S.q[q.id], now)).map(q => q.id);
     const cnt = (f) => all.filter(f).length;
     let h = mt ? `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(m.title)} · ${esc(mt.short)}</p><h1>${esc(mt.title)}</h1><p>${esc(mt.what)}. Only the questions of these chapters.</p></header>`
-      : fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? 'Practice questions' : 'Prof exam questions'}</h1><p>${prac ? 'Written from the slides of ' + esc(fs.prof) + ', apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
+      : fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? pk.long : 'Prof exam questions'}</h1><p>${prac === 'cas' ? 'Patients built on the slides of ' + esc(fs.prof) + ': read the case, then answer its questions' : prac ? 'Written by AI from the slides of ' + esc(fs.prof) + ', in the way the prof asks. Apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
       : `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
+    // a midterm page also opens the AI questions and the clinical cases of its chapters
+    if (mt) { const xs = []; for (const s of m.subs) for (const k of ['gen', 'cas']) { const n = DATA[mid][k === 'cas' ? 'cq' : 'gq'].filter(q => q.sub === s.id && mt.chs.includes(q.ch)).length; if (n) xs.push(`<a class="btn ghost" href="${subLink(mid, s.id)}/${PK[k].path}">${esc(PK[k].t)} · ${esc(s.title)} <span class="small">${n}</span></a>`); }
+      if (xs.length) h += `<div class="mtx">${xs.join('')}</div>`; }
     if (!fs && !mt) h += `<div class="tabs" role="tablist">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button role="tab" aria-selected="${p.sub === id}" class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
     // the launch panel: your vitals on these questions, one main button
     const which = { all: '', new: 'new only', bad: 'my mistakes', star: 'starred', due: 'to review' }[p.which];
@@ -759,7 +775,7 @@ const EFM2 = (() => {
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>Exam, ${p.n || 'all'} questions in ${p.min} min</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
-    if (emptyCh) h += `<p class="nomatch">${esc(emptyCh.id)} ${esc(emptyCh.t)} has no ${prac ? 'practice' : 'prof'} question yet. Here are the other chapters.</p>`;
+    if (emptyCh) h += `<p class="nomatch">${esc(emptyCh.id)} ${esc(emptyCh.t)} has no ${prac === 'cas' ? 'clinical case' : prac ? 'AI' : 'prof'} question yet. Here are the other chapters.</p>`;
     else if (!sel2.length) h += `<p class="nomatch">No question matches your choices. <button class="lk" data-reset="1">Show all the questions</button></p>`;
     // options, folded: sources, key, which questions, order, exam length
     h += `<details class="opts-box" ${p.open ? 'open' : ''} id="fbox"><summary>Options</summary><div class="ob">
@@ -804,7 +820,7 @@ const EFM2 = (() => {
     if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); again(); };
     const rs = app.querySelector('[data-reset]');
-    if (rs) rs.onclick = () => { const d = prac ? { cats: ['gen'], ks: ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'].concat(mt ? ['other'] : []), ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: mt ? mt.def.slice() : null, which: 'all' }); save(); again(); };
+    if (rs) rs.onclick = () => { const d = prac ? { cats: [prac], ks: ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'].concat(mt ? ['other'] : []), ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: mt ? mt.def.slice() : null, which: 'all' }); save(); again(); };
     app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); again(); };
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
       const exam = b.dataset.go === 'exam';
@@ -812,7 +828,7 @@ const EFM2 = (() => {
       let ids = sel2.map(q => q.id);
       if (exam) { ids = shuffle(ids); if (p.n) ids = ids.slice(0, p.n); }
       else if (p.order === 'rand') ids = shuffle(ids);
-      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? 'Practice · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? p.min : 0, back);
+      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? p.min : 0, back);
     });
   }
 
@@ -888,11 +904,11 @@ const EFM2 = (() => {
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
       h += `<div class="verdict ${good ? 'ok' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : '✗'}</span><div><b>${good ? 'Right' : (sel.length ? 'Not quite' : 'No answer')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
-        ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
+        ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
         <div class="small src">${esc(s.title)} · ${esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
         ${slideRef(q) && chDecks(q.mod, q.sub, q.ch).length ? `<button class="sv-l slbtn" data-slide="${slideRef(q)}">Open slide ${slideRef(q)} of the course</button>` : ''}
-        ${q.img ? `<details class="im"><summary>${q.img.og ? 'Show the original question and the course slide' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
+        ${q.img ? `<details class="im"><summary>${q.img.og ? 'Show the original question and the course slide' : (q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' course slides' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
       </div>`;
     }
     h += '</div>';
@@ -1343,8 +1359,9 @@ const EFM2 = (() => {
       if (a === 's3' && b && c && d === 'exam') modView(b, c, e && decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && e) sumView(b, c, decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && (SUMS[b + '-' + c] || []).length) sumIndex(b, c);
-      else if (a === 's3' && b && c && d === 'practice' && DATA[b] && DATA[b].gq.some(q => q.sub === c)) modView(b, c, e && decodeURIComponent(e), true);
-      else if (a === 's3' && b && c && (d === 'summary' || d === 'practice')) soonView(b, c, d);
+      else if (a === 's3' && b && c && d === 'practice' && DATA[b] && DATA[b].gq.some(q => q.sub === c)) modView(b, c, e && decodeURIComponent(e), 'gen');
+      else if (a === 's3' && b && c && d === 'cases' && DATA[b] && DATA[b].cq.some(q => q.sub === c)) modView(b, c, e && decodeURIComponent(e), 'cas');
+      else if (a === 's3' && b && c && (d === 'summary' || d === 'practice' || d === 'cases')) soonView(b, c, d);
       else if (a === 's3' && b && c) subView(b, c);
       else if (a === 's3' && b) modHub(b);
       else if (a === 's3') semView();
@@ -1382,5 +1399,5 @@ const EFM2 = (() => {
     document.addEventListener('keydown', keys);
     boot();
   }
-  return { add, start, sum: sumAdd };
+  return { add, more, start, sum: sumAdd };
 })();

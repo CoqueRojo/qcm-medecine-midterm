@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""AI questions and clinical cases -> ../data/ai-<module>.js
+
+Source: build/ai/<module>-<sub>.txt, one file per sub-module, written by hand:
+
+    # CH R1a                      chapter of the site (must exist in data/<module>.js)
+    STYLE Pr N. Zaghba            whose exam style the questions copy (shown as a tag)
+    CASE: A 58-year-old man ...   starts a clinical case: the next questions belong to it
+    ENDCASE                       back to plain AI questions (a new CH also ends a case)
+    Q: The causes of ... are:     the stem
+    + right option | why it is right
+    - wrong option | why it is wrong
+    E: key idea, with "slide N"   one line shown above the option reasons
+    P: a key point                optional, repeatable: bullet points under the reasons
+    S: 14, 17                     slides of the chapter's lecture shown as pictures
+    D: <deck folder>              optional: take the S: slides from another deck
+
+Questions inside a CASE get cat 'cas', the others cat 'gen'. Ids are <prefix><ch>-<n>,
+numbered in file order within a chapter: only ever add new questions at the END of a chapter.
+"""
+import json, re, sys, pathlib
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent
+
+
+def load_js(path, fn):
+    s = path.read_text()
+    i = s.index(fn + '(') + len(fn) + 1
+    return json.loads(s[i:s.rindex(')')])
+
+
+def decks():
+    s = (ROOT / 'slides' / 'decks.js').read_text()
+    return json.loads(s[s.index('= {') + 2:s.rindex('}') + 1])
+
+
+def parse(path, mod, sub, chapters, dk):
+    qs, ch, style, case, cur, n = [], None, '', None, None, {}
+    deck_of = {}
+    for v in dk.values():
+        for c in v['c']:
+            deck_of.setdefault(c, v)
+
+    def close():
+        nonlocal cur
+        if not cur:
+            return
+        q = cur
+        assert len(q['o']) == 4, (path.name, q['q'], len(q['o']))
+        assert q['a'], (path.name, q['q'], 'no right option')
+        assert q.get('e'), (path.name, q['q'], 'no E: line')
+        n[q['ch']] = n.get(q['ch'], 0) + 1
+        q['id'] = f"ai{mod}{q['ch']}-{n[q['ch']]:02d}"
+        sl, deck = q.pop('_s', []), q.pop('_d', None)
+        d = deck or deck_of.get(f'{mod}-{sub}-{q["ch"]}')
+        if sl and d:
+            for x in sl:
+                assert 1 <= x <= d['n'], (path.name, q['q'], 'slide', x)
+            q['img'] = {'sls': [{'p': f"efm2/slides/{d['d']}/{x}.webp", 'cap': f"{d['f'].rsplit('.', 1)[0]}, slide {x}"} for x in sl]}
+        qs.append(q)
+        cur = None
+
+    for raw in path.read_text().splitlines():
+        line = raw.strip()
+        if not line or line.startswith('//'):
+            continue
+        if line.startswith('# CH '):
+            close(); ch = line[5:].strip(); case = None
+            assert ch in chapters, (path.name, ch)
+        elif line.startswith('STYLE '):
+            style = line[6:].strip()
+        elif line.startswith('CASE:'):
+            close(); case = line[5:].strip()
+        elif line == 'ENDCASE':
+            close(); case = None
+        elif line.startswith('Q:'):
+            close()
+            cur = {'sub': sub, 'ch': ch, 'cat': 'cas' if case else 'gen', 'q': line[2:].strip(), 'o': [], 'a': [], 'w': [], 'ks': 'gen',
+                   'src': ['Clinical case' if case else 'AI · ' + (style + "'s style" if style else 'from the slides')]}
+            if case:
+                cur['case'] = case
+        elif line[0] in '+-' and cur is not None:
+            txt, _, why = line[1:].partition('|')
+            if line[0] == '+':
+                cur['a'].append(len(cur['o']))
+            cur['o'].append(txt.strip()); cur['w'].append(why.strip())
+        elif line.startswith('E:'):
+            cur['e'] = line[2:].strip()
+        elif line.startswith('P:'):
+            cur.setdefault('pts', []).append(line[2:].strip())
+        elif line.startswith('S:'):
+            cur['_s'] = [int(x) for x in re.findall(r'\d+', line[2:])]
+        elif line.startswith('D:'):
+            fold = line[2:].strip(); cur['_d'] = next(v for v in dk.values() if v['d'] == fold)
+        else:
+            raise SystemExit(f'{path.name}: cannot read line: {raw}')
+    close()
+    for q in qs:
+        if not any(q['w']):
+            del q['w']
+    return qs
+
+
+def main(mod):
+    data = load_js(ROOT / 'data' / f'{mod}.js', 'EFM2.add')
+    chapters = {c['id'] for c in data['chapters']}
+    subs = {s['id'] for s in data['subs']}
+    dk = decks()
+    out = []
+    for f in sorted((HERE / 'ai').glob(f'{mod}-*.txt')):
+        sub = f.stem.split('-', 1)[1]
+        assert sub in subs, f
+        out += parse(f, mod, sub, chapters, dk)
+    ids = [q['id'] for q in out]
+    assert len(ids) == len(set(ids))
+    js = '/* AI questions in the prof\'s style and clinical cases, written from the slides (build/ai_build.py, sources in build/ai/) */\n'
+    js += f'EFM2.more({json.dumps(mod)},{json.dumps(out, ensure_ascii=False, separators=(",", ":"))});\n'
+    (ROOT / 'data' / f'ai-{mod}.js').write_text(js)
+    g = sum(q['cat'] == 'gen' for q in out); c = len(out) - g
+    print(f'{mod}: {g} AI questions, {c} clinical-case questions ({len({q.get("case") for q in out if q.get("case")})} cases)')
+
+
+if __name__ == '__main__':
+    for m in sys.argv[1:]:
+        main(m)
