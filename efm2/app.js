@@ -1275,6 +1275,36 @@ const EFM2 = (() => {
     el.innerHTML = SAVED.t && Date.now() - SAVED.t < 60000 ? `${IC.cloud}<span>Saved in your Google account at ${at}. Open the site on your phone, iPad or PC to find it there.</span>` : `${IC.cloud}<span>Saving in your Google account…</span>`;
     el.className = 'saved' + (SAVED.t && Date.now() - SAVED.t < 60000 ? ' ok' : '');
   }
+  // the Save button: everything goes to the account now, and this QCM becomes the one the other devices start from
+  let _toast;
+  function toast(t, bad) {
+    let el = document.getElementById('toast');
+    if (!el) { el = document.createElement('div'); el.id = 'toast'; el.setAttribute('role', 'status'); document.body.appendChild(el); }
+    el.textContent = t; el.className = 'toast show' + (bad ? ' bad' : '');
+    clearTimeout(_toast); _toast = setTimeout(() => { el.className = 'toast'; }, 4500);
+  }
+  async function saveNow() {
+    const b = $('#savebtn'), lbl = $('#savelbl'), uid = USER && USER.uid;
+    if (!uid || !b || b.classList.contains('busy')) return;
+    b.className = 'sbtn busy'; if (lbl) lbl.textContent = 'Saving…';
+    try {
+      if (ACCT !== uid) {   // the account was not read yet in this visit (slow network): read it first, never overwrite it blind
+        const c = await window.EFM2Account.load(uid);
+        if (!USER || USER.uid !== uid) return;
+        mergeProgress(c, true); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = uid;
+      }
+    } catch (e) { SAVED = { t: SAVED.t, err: true }; }
+    if (SESS) { SESS.t = Date.now(); try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { } }
+    const before = SAVED.t;
+    if (ACCT === uid) await pushAccount();
+    const ok = ACCT === uid && !SAVED.err && SAVED.t > before;
+    const at = new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    b.className = 'sbtn ' + (ok ? 'ok' : 'bad'); if (lbl) lbl.textContent = ok ? 'Saved' : 'Not saved';
+    b.title = ok ? 'Saved at ' + at + '. Tap to save again.' : 'Not saved. Check the connection and tap again.';
+    toast(ok ? `Saved in your Google account at ${at}. Your phone, iPad and PC start from here${SESS && !SESS.done ? ' (question ' + (SESS.i + 1) + ' of ' + SESS.ids.length + ')' : ''}.`
+      : 'Not saved: no connection to your Google account. Your answers stay on this device. Tap Save again in a moment.', !ok);
+    setTimeout(() => { if (!b.classList.contains('busy')) { b.className = 'sbtn'; if (lbl) lbl.textContent = 'Save'; } }, 6000);
+  }
   // coming back to a tab left open (the PC after working on the tablet): take what the other devices saved
   async function pullAccount() {
     const uid = USER && USER.uid;
@@ -1294,7 +1324,7 @@ const EFM2 = (() => {
   });
   function showMe() {
     const b = $('#me'); if (!b) return;
-    if (!USER) { b.hidden = true; return; }
+    if (!USER) { b.hidden = true; const sb = $('#savebtn'); if (sb) sb.hidden = true; return; }
     b.hidden = false;
     const ini = (USER.name || USER.email || 'G').trim().charAt(0).toUpperCase();
     b.innerHTML = USER.photo ? `<img src="${esc(USER.photo)}" alt="" referrerpolicy="no-referrer">` : `<span>${USER.guest ? '?' : esc(ini)}</span>`;
@@ -1306,6 +1336,7 @@ const EFM2 = (() => {
       pushAccount().finally(() => { forgetDevice(); window.EFM2Account.signOut(); });
     };
     const ns = $('#navsync'); if (ns) ns.hidden = !!USER.uid;
+    const sb = $('#savebtn'); if (sb) { sb.hidden = !USER.uid; sb.onclick = saveNow; }
   }
   function forgetDevice() {
     S = { q: {}, ex: [], pref: {} }; SESS = null;

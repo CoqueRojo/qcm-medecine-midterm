@@ -57,6 +57,21 @@ const show = p => p.evaluate(() => { Object.defineProperty(document, 'visibility
   // answers of both devices are in the account
   const J = JSON.parse(STORE.u1.J);
   check('answers of both devices saved', Object.values(J.q).filter(r => r.a).length === 4, Object.values(J.q).filter(r => r.a).length);
+  // the Save button: a new QCM on the PC, 2 answers, Save at once (no wait) -> the tablet starts from there
+  await pc.goto('http://localhost:8765/efm2/#/s3/bioc/bc/exam/C2'); await pc.waitForTimeout(600);
+  await pc.click('[data-go="practice"]'); await pc.waitForTimeout(300);
+  for (let i = 0; i < 2; i++) { await pc.click('.opt >> nth=0'); await pc.click('[data-check]'); await pc.click('[data-next]'); }
+  const w0 = SAVES; await pc.click('#savebtn'); await pc.waitForTimeout(400);
+  const t = await pc.textContent('#toast').catch(() => '');
+  check('Save button: saved at once, says so', SAVES > w0 && /Saved in your Google account/.test(t) && /question 3 of/.test(t), t);
+  check('Save button shows Saved', /Saved/.test(await pc.textContent('#savebtn')));
+  const X3 = JSON.parse(STORE.u1.X);
+  check('account has the QCM of the Save', X3.i === 2 && /C2|Clinical/.test(X3.title + JSON.stringify(X3.ids)), X3.title);
+  await tab.goto('http://localhost:8765/efm2/#/stats'); await tab.waitForTimeout(200);
+  await tab.goto('http://localhost:8765/efm2/'); await tab.reload(); await tab.waitForTimeout(1200);
+  const card3 = await tab.textContent('a.resume').catch(() => '');
+  check('tablet starts from the Save', /Continue where you stopped/.test(card3) && /question 3 of/.test(card3), card3.replace(/\s+/g, ' '));
+  check('Save button visible on the tablet', await tab.isVisible('#savebtn'));
   console.log(results.every(Boolean) ? 'ALL PASS' : 'SOME FAIL', '| account writes:', SAVES);
   await b.close();
 })();
