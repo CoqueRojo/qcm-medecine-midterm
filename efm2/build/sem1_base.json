@@ -187,7 +187,7 @@
 2,
 3
 ],
-"e": "Hypoxia is the gas-exchange cause on the slides; fever, pain and panic raise ventilation. ⚠ The last three are beyond the slides.",
+"e": "Hypoxia is the gas-exchange cause on the slides; fever, pain and panic raise ventilation. ⚠ Fever, pain and panic are beyond the slides.",
 "ks": "warn",
 "ad": "The paper had 5 options; one is left out here.",
 "n": 2
@@ -903,7 +903,7 @@
 0,
 1
 ],
-"e": "The last two swap the definitions: a stenotic valve does not open fully; an incompetent valve does not close and leaks backward.",
+"e": "{{C}} and {{D}} swap the definitions: a stenotic valve does not open fully; an incompetent valve does not close and leaks backward.",
 "ks": "sl",
 "ad": "The paper had 5 options; one is left out here."
 },
@@ -1072,7 +1072,7 @@
 0,
 1
 ],
-"e": "The last two swap the mediators: parasympathetic = acetylcholine, sympathetic = noradrenaline.",
+"e": "{{C}} and {{D}} swap the mediators: parasympathetic = acetylcholine, sympathetic = noradrenaline.",
 "ks": "sl",
 "ad": "The paper had 5 options; one is left out here. Same prof, physiology exam (old programme)."
 },
@@ -1095,7 +1095,7 @@
 0,
 3
 ],
-"e": "SV = EDV − ESV. EDV is the HIGHEST volume and ESV the LOWEST (the two middle statements are swapped).",
+"e": "SV = EDV − ESV. EDV is the HIGHEST volume and ESV the LOWEST ({{B}} and {{C}} swap them).",
 "ks": "sl",
 "ad": "The paper had 5 options; one is left out here. Same prof, physiology exam (old programme)."
 },
@@ -1189,7 +1189,7 @@
 1,
 3
 ],
-"e": "Blood is diverted FROM hypoxic TO well-ventilated alveoli (the 3rd statement is reversed).",
+"e": "Blood is diverted FROM hypoxic TO well-ventilated alveoli ({{C}} says the reverse).",
 "ks": "sl",
 "ad": "The paper had 5 options; one is left out here. Same prof, physiology exam (old programme)."
 },
