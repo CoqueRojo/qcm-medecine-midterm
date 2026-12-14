@@ -89,9 +89,9 @@ add('sz10', 'R2b', [f'{F25} · Q9'], 'On chest percussion, what are the causes o
     'Lecture 2, slide 35: hyperresonance = pneumothorax, pulmonary emphysema. Pleurisy and condensation are dull.')
 add('sz11', 'R3a', [f'{ZF} · Q6', f'{MK} · Q6', f'{F25} · Q3'], 'The roles of thoracentesis are:',
     ['Confirm the etiology of pleurisy', 'Show pleural opacity', 'Obtain samples for pleural fluid analysis', 'Confirm the pleural effusion'], 'CD',
-    'Lecture 3, slides 13-14: roles = confirm the pleural effusion, see the gross appearance of the fluid, take samples for analysis. '
-    'Showing an opacity is the X-ray. ⚠ The Final 2025 copy also ticks "confirm the etiology": the analysis looks for the cause, '
-    'but the slide does not list it as a role. Check with the prof.', ks='warn', n=2)
+    'Lecture 3, slide 13: roles of thoracentesis = 1. confirm the pleural effusion, 2. gross appearance of the fluid, 3. samples for '
+    'pleural fluid analysis. Showing an opacity is the chest X-ray. Confirming the ETIOLOGY is the role of pleural biopsy (slide 17) '
+    'and thoracoscopy (slide 18), not of thoracentesis. ⚠ The Final 2025 student copy also ticked "etiology": her slides say no.', ks='warn', n=2)
 add('sz12', 'R3a', [f'{ZF} · Q10', f'{F25} · Q5'], 'Physical signs of air effusion syndrome are:',
     ['Dullness on percussion', 'Hyperresonance', 'Increased tactile fremitus', 'Absence of breath sounds over the area of air effusion'], 'BD',
     'Lecture 3, slide 27 (pneumothorax): hyperresonance, decreased tactile fremitus, reduced or absent breath sounds.', n=2)
@@ -101,8 +101,9 @@ add('sz13', 'R3a', [f'{MK} · Q9'], 'Physical signs of air effusion syndrome are
     cat='other')
 add('sz14', 'R3b', [f'{ZF} · Q8', f'{MK} · Q8', f'{F25} · Q6'], 'Physical signs of consolidation syndrome are:',
     ['Hyperresonance', 'Dullness', 'Increase of tactile fremitus', 'Increase of bronchial breath sounds'], 'BCD',
-    'Lecture 3, slide 37: increased tactile fremitus, dullness, crackles. ⚠ Bronchial breath sounds: that slide says "decrease", but the '
-    'table of lecture 2 (slide 42) gives bronchial breathing for a consolidation, and 2 student keys tick it (the mock key does not). '
+    'Lecture 3, slide 37: increased tactile fremitus, dullness, crackles. Bronchial breath sounds: the table of lecture 2 (slide 42) '
+    'gives "bronchial breathing" for a consolidation, and every chest-exam reference agrees (the solid lung carries the bronchial '
+    'sound to the wall: "souffle tubaire"). Slide 37 writes "decrease", most likely a slip. 2 student keys tick it (the mock key does not). '
     'Check with the prof.', ks='warn', n=2)
 add('sz15', 'R3c', [f'{ZF} · Q1', f'{MK} · Q1'], 'The signs of the early stage of superior vena cava syndrome (SVCS) are:',
     ['Tinnitus', 'Dizziness', 'Sputum', 'Fever'], 'AB',
