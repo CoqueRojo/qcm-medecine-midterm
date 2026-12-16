@@ -107,6 +107,21 @@ window.EFM2_VIDS = {
 "sem1-res-R1b":[{"id":"ONpVDBXni2A","t":"Respiratory History Taking - OSCE Guide","by":"Geeky Medics"},{"id":"mYecvkIBsoA","t":"An Approach to Hemoptysis","by":"Strong Medicine"}],
 "sem1-res-R3b":[{"id":"W45U1pslKVI","t":"Chronic Obstructive Pulmonary Disease (COPD) | Clinical Medicine","by":"Ninja Nerd"},{"id":"zI0A2rF8gbg","t":"Bronchiectasis | Clinical Medicine","by":"Ninja Nerd"}],
 "sem1-dig-G3":[{"id":"rc-ZnGg4QMA","t":"Esophageal Motility Disorders | Clinical Medicine","by":"Ninja Nerd"}],
-"phy2-neu-N8":[{"id":"XCPzPFLn3so","t":"Gustation (Taste Pathway)","by":"Ninja Nerd"}],
-"phy2-neu-N3a":[{"id":"mT9UVqfgSHM","t":"Neuronal Synapses (Part 2/4)","by":"Byte Size Med"}]
+"phy2-neu-N8":[{"id":"XCPzPFLn3so","t":"Gustation (Taste Pathway)","by":"Ninja Nerd"},{"id":"VoZ4oyikyUs","t":"Olfactory Nerve: Cranial Nerve I","by":"Ninja Nerd"}],
+"phy2-neu-N3a":[{"id":"mT9UVqfgSHM","t":"Neuronal Synapses (Part 2/4)","by":"Byte Size Med"}],
+"phy2-neu-N1a":[{"id":"7dZHmKMLdC0","t":"Autonomic Nervous System","by":"Ninja Nerd"}],
+"phy2-neu-N1b":[{"id":"ZsFVAmCaCkU","t":"Descending Tracts: Overview","by":"Ninja Nerd"},{"id":"Xy2J_zzRjDI","t":"Ascending Tracts | Spinothalamic Tract","by":"Ninja Nerd"}],
+"phy2-neu-N3b":[{"id":"IXV4fRC6nPc","t":"Spinal Cord: Stretch Reflex | Muscle Spindle","by":"Ninja Nerd"},{"id":"CzeAcc39Cyo","t":"Spinal Cord: Golgi Tendon Organ Reflex (GTO)","by":"Ninja Nerd"}],
+"phy2-neu-N9":[{"id":"T5ScIqPnqf8","t":"Stress Physiology | Cortisol","by":"Dr Matt & Dr Mike"}],
+"phy2-mus-M2":[{"id":"YRt4XpTvmtE","t":"Excitation Contraction Coupling | Skeletal Muscle Contraction | Cross Bridge Cycling","by":"Byte Size Med"}],
+"phy2-mus-M5":[{"id":"EH_Eem-VBZg","t":"Type I Muscle Fibers","by":"Ninja Nerd"},{"id":"bMV5BDoP8dY","t":"Type II Muscle Fibers | Type IIa & IIx","by":"Ninja Nerd"}],
+"phy2-mus-M6":[{"id":"iEXzVkgJ5GE","t":"Glycogen Storage Diseases - Von Gierke, Pompe, Cori, Andersen, McArdle, Hers","by":"Medicosis Perfectionalis"}],
+"phy2-bio-B5b":[{"id":"aJrrQfpdcA8","t":"2-Minute Neuroscience: Leptin & Ghrelin","by":"Neuroscientifically Challenged"}],
+"sem1-res-R3c":[{"id":"zEzQCLkgZ84","t":"Superior vena cava and the azygos system clinical anatomy - SVC obstruction","by":"Armando Hasudungan"}],
+"sem1-dig-G4":[{"id":"xZKvsF6Jf5w","t":"An Approach to Acute Nausea and Vomiting","by":"Strong Medicine"}],
+"sem1-dig-G9":[{"id":"yxu44YSbnnk","t":"An Approach to Jaundice","by":"Strong Medicine"}],
+"bioc-bc-C8":[{"id":"zVXY7xLwNJQ","t":"Kidney Function Tests, Animation","by":"Alila Medical Media"}],
+"sem1-dig-G7":[{"id":"rV7LKBQegDc","t":"An Approach to Acute Diarrhea","by":"Strong Medicine"}],
+"sem1-dig-G8":[{"id":"b6HvQ0EIGgc","t":"Constipation | Approach to Causes, Associated Conditions & Symptoms, Treatments","by":"JJ Medicine"}],
+"phy2-bio-B4":[{"id":"L-bm0-X-HLQ","t":"Muscle Metabolism - Creatine Phosphokinase (CPK), Glycolysis, TCA cycle, ETC","by":"Medicosis Perfectionalis"}]
 };
