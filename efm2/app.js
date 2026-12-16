@@ -17,7 +17,16 @@ const EFM2 = (() => {
     { id: 'sem1-mt-dec14', mod: 'sem1', title: 'Midterm · Monday 14 December', short: 'Midterm Mon 14 Dec', end: '2026-12-15T00:00:00+01:00',
       what: 'Respiratory, the 3 lectures of Pr Zaghba · Cardiovascular C1 to C3 of Pr Dinh-Xuan',
       chs: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'RX', 'C1', 'C2', 'C3'], def: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'C1', 'C2', 'C3'] },
+    // the final content given by SAM on 16 Dec 2026 (maxillofacial and eye part of Anatomy 3); neuro and ENT are not in this list
+    { id: 'anat3-final-mx', mod: 'anat3', fin: 'mx', title: 'Final · the maxillofacial and eye chapters', short: 'Final · maxillofacial', end: '2027-01-05T00:00:00+01:00',
+      what: 'Maxillofacial: paranasal sinuses, oral cavity proper · Eye: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
+      chs: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'], def: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'] },
   ];
+  // a chapter on the final: lit up in the summaries, the questions, the menu and the home board (the other chapters stay)
+  const finOf = (mid, cid) => MIDTERMS.find(x => x.fin && x.mod === mid && x.chs.includes(cid) && Date.now() < Date.parse(x.end));
+  const finSub = (mid, sid) => MIDTERMS.find(x => x.fin === sid && x.mod === mid && Date.now() < Date.parse(x.end));
+  const FINB = '<span class="finb" title="This chapter is on the final exam">On the final</span>';
+  const finB = (mid, cid) => finOf(mid, cid) ? FINB : '';
   const midterm = id => MIDTERMS.find(x => x.id === id);
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const LET = 'ABCDEFGH';
@@ -349,8 +358,8 @@ const EFM2 = (() => {
           const x = chState(mm.id, s.id, c.id); nCh++; if (x.all) nRead++;
           const done = x.st.n ? Math.round(100 * x.st.ans / x.st.n) : 0, ok = x.st.ans ? pct(x.st.pts, x.st.ans) : null;
           const href = x.sums.length ? subLink(mm.id, s.id) + '/summary/' + encodeURIComponent(x.sums[0]) : x.st.n ? subLink(mm.id, s.id) + '/exam/' + encodeURIComponent(c.id) : subLink(mm.id, s.id);
-          const tip = `${c.id} · ${c.t} — ${x.st.n ? `${x.st.ans} of ${x.st.n} questions done${ok != null ? ', ' + ptsTxt(x.st.pts, x.st.ans) : ''}` : 'no prof question'}${x.sums.length ? (x.all ? ' · summary read' : ' · summary to read') : ''}`;
-          return `<a class="cell${x.all ? ' read' : ''}${ok != null && ok < 50 ? ' weak' : ''}" href="${href}" style="--f:${done}%" title="${esc(tip)}" aria-label="${esc(tip)}"><span>${esc(c.id)}</span></a>`;
+          const tip = `${c.id} · ${c.t}${finOf(mm.id, c.id) ? ' (on the final)' : ''} — ${x.st.n ? `${x.st.ans} of ${x.st.n} questions done${ok != null ? ', ' + ptsTxt(x.st.pts, x.st.ans) : ''}` : 'no prof question'}${x.sums.length ? (x.all ? ' · summary read' : ' · summary to read') : ''}`;
+          return `<a class="cell${x.all ? ' read' : ''}${ok != null && ok < 50 ? ' weak' : ''}${finOf(mm.id, c.id) ? ' fin' : ''}" href="${href}" style="--f:${done}%" title="${esc(tip)}" aria-label="${esc(tip)}"><span>${esc(c.id)}</span></a>`;
         }).join('');
         subs += `<div class="srow"><a class="sn" href="${subLink(mm.id, s.id)}" style="--sc:${tc(s.color)}">${esc(s.title)}</a><div class="cells" style="--sc:${tc(s.color)}">${cells}</div></div>`;
       }
@@ -359,7 +368,7 @@ const EFM2 = (() => {
     }
     return `<section class="board"><div class="board-h"><div><h2>Every chapter, at a glance</h2>
         <p>${tot.ans} of ${tot.n} exam questions done${tot.ans ? ', ' + ptsTxt(tot.pts, tot.ans) : ''} · ${nRead} of ${nCh} summaries read</p></div>
-        <p class="key"><span><i class="cell k0"></i>not started</span><span><i class="cell k1"></i>questions done (fills up)</span><span><i class="cell read k2"></i>summary read</span><span><i class="cell weak k3"></i>under half the points</span></p></div>
+        <p class="key"><span><i class="cell k0"></i>not started</span><span><i class="cell k1"></i>questions done (fills up)</span><span><i class="cell read k2"></i>summary read</span><span><i class="cell weak k3"></i>under half the points</span>${MIDTERMS.some(x => x.fin && DATA[x.mod] && Date.now() < Date.parse(x.end)) ? '<span><i class="cell fin k4"></i>on the final</span>' : ''}</p></div>
       ${rows}<p class="small bfoot">Tap a square: it opens the chapter's summary, or its exam questions when there is no summary yet.</p></section>`;
   }
 
@@ -378,7 +387,16 @@ const EFM2 = (() => {
 
   function mtBanner(mt) {
     const qs = DATA[mt.mod].q.filter(q => mt.def.includes(q.ch)), st = qStats(qs);
-    return `<a class="resume mtb" href="#/mt/${mt.id}"><span><b>${esc(mt.title)}</b><span>${esc(mt.what)}. ${qs.length} prof questions${st.ans ? `, ${st.ans} done` : ''}.</span></span><span class="go">Train</span></a>`;
+    return `<a class="resume mtb${mt.fin ? ' fin' : ''}" href="#/mt/${mt.id}"><span><b>${esc(mt.title)}</b><span>${esc(mt.what)}. ${qs.length} prof questions${st.ans ? `, ${st.ans} done` : ''}.</span></span><span class="go">Train</span></a>`;
+  }
+  // the box at the top of a sub-module page: which of its chapters are on the final
+  function finBox(mid, sid, to) {
+    const f = finSub(mid, sid); if (!f) return '';
+    const m = DATA[mid], base = subLink(mid, sid);
+    const href = c => to === 'summary' && chReady(mid, sid, c.id) ? base + '/summary/' + encodeURIComponent(chSums(mid, sid, c.id)[0]) : base + '/' + (to === 'summary' ? 'exam' : to || 'exam') + '/' + encodeURIComponent(c.id);
+    return `<section class="finbox"><p class="fh"><b>On the final</b> · ${fmtDate(modMeta(mid).date)}</p><p>${esc(f.what)}. These chapters are lit up below; the others stay for your revision.</p>
+      <ul>${f.chs.map(id => chapter(m, id)).map(c => `<li><a href="${href(c)}"><span class="code">${esc(c.id)}</span>${esc(c.t)}</a></li>`).join('')}</ul>
+      <a class="btn go" href="#/mt/${f.id}">Train on these chapters</a></section>`;
   }
   function modHub(mid) {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
@@ -415,13 +433,14 @@ const EFM2 = (() => {
           ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      <h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
+      ${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = qs.filter(q => q.ch === c.id); const oq = m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
       const cs = qStats(cq);
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
-      h += cq.length ? `<li style="--cc:${tc(s.color)}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
+      const fc = finOf(mid, c.id) ? ' fin' : '';
+      h += cq.length ? `<li class="${fc.trim()}" style="--cc:${tc(s.color)}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -630,16 +649,17 @@ const EFM2 = (() => {
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
     crumbs(pre.concat([['Summary', subLink(mid, s.id) + '/summary']]));
     const chs = m.chapters.filter(c => c.sub === s.id), done = chs.filter(c => chReady(mid, s.id, c.id)).length;
-    let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Course summary</h1><p>${esc(s.title)}, ${esc(s.prof)}. ${done ? `${done} of ${chs.length} chapters ready.` : 'Being written.'}</p></header><ul class="chl sumlist">`;
+    let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Course summary</h1><p>${esc(s.title)}, ${esc(s.prof)}. ${done ? `${done} of ${chs.length} chapters ready.` : 'Being written.'}</p></header>${finBox(mid, s.id, 'summary')}<ul class="chl sumlist">`;
     const mark = k => { const st = (S.sum || {})[mid + '-' + s.id + '-' + k] || {}; return st.r ? 'recalled ✓' : st.u ? 'understood ✓' : 'read it'; };
     for (const c of chs) {
       const l = chSums(mid, s.id, c.id), parts = l.length && !(l.length === 1 && l[0] === c.id);
       const ok = l.length > 0, href = k => `${subLink(mid, s.id)}/summary/${encodeURIComponent(k)}`;
       // the lecture file next to the chapter name; parts of one lecture show the file once, then their slides
       const one = new Set(l.map(k => (SUMSRC[mid + '-' + s.id + '-' + k] || {}).f)).size === 1;
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${ok && (!parts || one) ? srcLine(mid, s.id, l, true) : ''}</span><span class="n">${!ok ? 'soon' : parts ? l.length + ' parts' : mark(c.id)}</span>`;
-      h += ok ? `<li style="--cc:${tc(s.color)}"${parts ? ' class="haspt"' : ''}><a href="${href(l[0])}">${row}</a></li>` : `<li class="off" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
-      if (parts) l.forEach(k => { h += `<li class="pt" style="--cc:${tc(s.color)}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}${srcLine(mid, s.id, [k], !one)}</span><span class="n">${mark(k)}</span></a></li>`; });
+      const fc = finOf(mid, c.id) ? ' fin' : '';
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}${ok && (!parts || one) ? srcLine(mid, s.id, l, true) : ''}</span><span class="n">${!ok ? 'soon' : parts ? l.length + ' parts' : mark(c.id)}</span>`;
+      h += ok ? `<li style="--cc:${tc(s.color)}"${parts || fc ? ` class="${((parts ? 'haspt' : '') + fc).trim()}"` : ''}><a href="${href(l[0])}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
+      if (parts) l.forEach(k => { h += `<li class="pt${fc}" style="--cc:${tc(s.color)}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}${srcLine(mid, s.id, [k], !one)}</span><span class="n">${mark(k)}</span></a></li>`; });
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -672,7 +692,7 @@ const EFM2 = (() => {
     const svids = chVids(d.mod, d.sub, cid);
     const parts = [['u', 'Understand'], ['w', 'Video'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length));
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
-      <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
+      <header class="shead"><span class="badge">${esc(d.code)}</span><div>${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : ''}<h1>${d.title}</h1>
         <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
@@ -864,8 +884,9 @@ const EFM2 = (() => {
         return `<li style="--cc:${tc(fs ? fs.color : mm.color)}"><a href="#" data-td="${i}"><span class="code">${esc(n.replace('TD ', 'TD'))}</span><span class="t">${esc(tt)}<small>${esc(pr || '')}</small></span><span class="n">${nc ? nc + ' patient' + (nc > 1 ? 's' : '') + ', ' : ''}${t.qs.length} q${st.ans ? ' · ' + ptsTxt(st.pts, st.ans) : ''}</span></a></li>`; }).join('')}</ul></section>`;
       setTimeout(() => $('#app').querySelectorAll('[data-td]').forEach(a => a.onclick = e => { e.preventDefault(); const t = tds[+a.dataset.td]; startSession(mid, t.qs.map(q => q.id), 'practice', t.k.split(' · ').slice(0, 2).join(' · '), 0, back); }));
     }
-    // chapters to include
-    h += `<section class="chbox"><div class="chh"><b>Chapters</b><span class="sp"></span><button class="lk" data-all="1">All</button><button class="lk" data-none="1">None</button></div><ul class="chs">`;
+    // chapters to include (a button picks just the chapters on the final, when there are some here)
+    const finIds = mt && mt.fin ? [] : chsAll.filter(c => finOf(mid, c.id) && all.some(q => q.ch === c.id)).map(c => c.id);
+    h += `<section class="chbox"><div class="chh"><b>Chapters</b><span class="sp"></span>${finIds.length ? `<button class="lk finbtn" data-fin="1">Only the final ones</button>` : ''}<button class="lk" data-all="1">All</button><button class="lk" data-none="1">None</button></div><ul class="chs">`;
     let lastSub = null;
     for (const c of chsAll) {
       const qs = all.filter(q => q.ch === c.id);
@@ -873,7 +894,7 @@ const EFM2 = (() => {
       const s = sub(m, c.sub);
       if (p.sub === 'all' && c.sub !== lastSub) { h += `<li class="grp" style="--cc:${tc(s.color)}">${esc(s.title)} · ${esc(s.prof)}</li>`; lastSub = c.sub; }
       const cv = vit(qs), on = sel.has(c.id);
-      h += `<li class="${qs.length ? '' : 'off'}${on && qs.length ? ' on' : ''}" data-ch="${c.id}" style="--cc:${tc(s.color)}" role="checkbox" aria-checked="${on}" tabindex="${qs.length ? 0 : -1}"><span class="tick" aria-hidden="true"></span><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span>
+      h += `<li class="${qs.length ? '' : 'off'}${on && qs.length ? ' on' : ''}${finOf(mid, c.id) && !(mt && mt.fin) ? ' fin' : ''}" data-ch="${c.id}" style="--cc:${tc(s.color)}" role="checkbox" aria-checked="${on}" tabindex="${qs.length ? 0 : -1}"><span class="tick" aria-hidden="true"></span><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${mt && mt.fin ? '' : finB(mid, c.id)}</span>
         <span class="n">${qs.length ? `${n} q${cv.ans ? ` · <i class="mm" style="--m:${cv.mem}%"></i>${cv.mem}%` : ''}` : 'none yet'}</span></li>`;
     }
     h += `</ul></section>`;
@@ -895,6 +916,8 @@ const EFM2 = (() => {
     const db = app.querySelector('[data-due]');
     if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); again(); };
+    const fb = app.querySelector('[data-fin]');
+    if (fb) fb.onclick = () => { p.chs = finIds.slice(); save(); again(); };
     const rs = app.querySelector('[data-reset]');
     if (rs) rs.onclick = () => { const d = prac ? { cats: [prac], ks: prac === 'td' ? ['td', 'sl', 'warn'] : ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'].concat(mt ? ['other'] : []), ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: mt ? mt.def.slice() : null, which: 'all' }); save(); again(); };
     app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); again(); };
@@ -1187,7 +1210,7 @@ const EFM2 = (() => {
   }
   function askedRow(mid, r, max) {
     return `<li style="--cc:${tc(r.s.color)}"><a href="${subLink(mid, r.c.sub)}/exam/${encodeURIComponent(r.c.id)}" title="Practise the ${r.n} prof questions of ${esc(r.c.id)}">
-      <span class="code">${esc(r.c.id)}</span><span class="t"><b>${esc(r.c.t)}</b><small>${esc(r.papers.join(', '))}</small></span>
+      <span class="code">${esc(r.c.id)}</span><span class="t"><b>${esc(r.c.t)}</b>${finB(mid, r.c.id)}<small>${esc(r.papers.join(', '))}</small></span>
       <span class="rb" aria-hidden="true"><i style="width:${Math.max(4, 100 * r.n / max).toFixed(1)}%"></i></span>
       <span class="rn"><b>${r.n}</b> q · ${r.papers.length} paper${r.papers.length > 1 ? 's' : ''}</span>
       <span class="rm" title="${r.v.mem}% in memory"><i class="mm" style="--m:${r.v.mem}%"></i>${r.v.ans ? r.v.mem + '%' : ''}</span></a></li>`;
@@ -1521,7 +1544,9 @@ const EFM2 = (() => {
         const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
         const nsum = chs.filter(c => chReady(mm.id, s.id, c.id)).length, nq = m.q.filter(q => q.sub === s.id && q.cat !== 'other').length;
         const ng = m.gq.filter(q => q.sub === s.id).length, nc = new Set(m.cq.filter(q => q.sub === s.id).map(q => q.case)).size, nt = new Set((m.tq || []).filter(q => q.sub === s.id && q.tdc).map(q => q.tdc)).size;
+        const fin = finSub(mm.id, s.id);
         body += `<div class="side-s" style="--sc:${tc(s.color || mm.color)}"><a class="side-st" href="${base}">${esc(s.title)}</a>
+          ${fin ? `<a class="side-fin" href="#/mt/${fin.id}">On the final${n(fin.chs.length + ' ch.')}</a>` : ''}
           ${nsum ? `<a href="${base}/summary">Course summary${n(nsum + ' ch.')}</a>` : ''}
           ${nq ? `<a href="${base}/exam">Prof questions${n(nq)}</a>` : ''}
           ${ng ? `<a href="${base}/practice">AI questions${n(ng)}</a>` : ''}
