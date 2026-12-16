@@ -18,7 +18,7 @@ for ln in open(os.path.join(here, 'picks.tsv'), encoding='utf8'):
     key, vid, title, by = (ln.split('\t') + ['', '', '', ''])[:4]
     assert re.fullmatch(r'[A-Za-z0-9_-]{11}', vid), (key, vid)
     # "Neurology | Cerebellum Anatomy & Function" -> "Cerebellum Anatomy & Function"
-    t = re.sub(r'^(Neurology|Renal|Musculoskeletal System|Special Senses|Circulatory System|Metabolism|Endocrinology|Cardiovascular|Respiratory|Gastrointestinal|Musculoskeletal|Hematology|Immunology)\s*\|\s*', '', title.strip())
+    t = re.sub(r'^(Neurology|Renal|Musculoskeletal System|Endocrinology|Special Senses|Circulatory System|Metabolism|Endocrinology|Cardiovascular|Respiratory|Gastrointestinal|Musculoskeletal|Hematology|Immunology)\s*\|\s*', '', title.strip())
     t = re.sub(r'\s*-\s*(First Aid Training|Quick Anatomy)$', '', t)
     out.setdefault(key, []).append({'id': vid, 't': t, 'by': by.strip()})
 body = ',\n'.join(json.dumps(k) + ':' + json.dumps(v, ensure_ascii=False, separators=(',', ':')) for k, v in out.items())
