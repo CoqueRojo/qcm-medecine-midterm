@@ -1402,6 +1402,126 @@ const EFM2 = (() => {
     }, e => { authErr = e; if (!USER) loginView(signInError(e)); });
   }
 
+  /* ---------- the menu on the left: every part of the site, docked on computers, a drawer on phones and tablets ---------- */
+  const SI = {
+    home: '<path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/>',
+    play: '<circle cx="12" cy="12" r="8.5"/><path d="M10.2 8.8v6.4l5-3.2z"/>',
+    cal: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2.5M13.5 14H16M8 17h2.5"/>',
+    hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
+    chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
+    sync: '<path d="M5 12a7 7 0 0 1 12-4.9L19 9M19 4.5V9h-4.5M19 12a7 7 0 0 1-12 4.9L5 15M5 19.5V15h4.5"/>',
+  };
+  const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
+  const SIDE_OPEN = new Set();   // modules the person opened in the menu
+  const wideMQ = window.matchMedia ? matchMedia('(min-width:1100px)') : { matches: false };
+  const docked = () => wideMQ.matches && !document.body.classList.contains('side-off') && !document.body.classList.contains('with-course');
+  function sideHtml() {
+    const nx = MODS.find(m => daysLeft(m.date) >= 0);
+    const n = (x, cls) => x ? `<small class="${cls || ''}">${x}</small>` : '';
+    let h = `<div class="side-h"><a class="brand" href="#/"><img src="img/um6ss-mark.png" alt="" width="20" height="26"><b>EFM2</b></a><button class="side-x" id="sidex" type="button" aria-label="Close the menu">×</button></div>
+      <nav class="side-main" aria-label="Main">
+      <a href="#/">${sic('home')}<span>Home</span></a>`;
+    if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;
+    h += `<a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
+      <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
+      <a href="#/stats">${sic('chart')}<span>My progress</span></a>
+      ${USER && !USER.uid ? `<a href="#/sync">${sic('sync')}<span>Sync</span></a>` : ''}</nav>
+      <p class="side-k">Modules, in exam order</p>`;
+    // the module of the page shown opens in the menu
+    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
+    const cur = ((/^#\/(?:s3|radar|m)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
+    for (const mm of MODS) {
+      const m = DATA[mm.id], dl = daysLeft(mm.date), when = `${fmtDM(mm.date)}`;
+      const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
+      if (!m) { h += `<div class="side-m off" style="--mc:${tc(mm.color)}"><div class="side-mh">${head}</div></div>`; continue; }
+      let body = m.subs.length > 1 ? `<a class="side-all" href="#/s3/${mm.id}">All of ${esc(mm.short)}<small>${dl > 0 ? dl + ' days left' : dl === 0 ? 'today' : 'done'}</small></a>` : '';
+      for (const s of m.subs) {
+        const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
+        const nsum = chs.filter(c => chReady(mm.id, s.id, c.id)).length, nq = m.q.filter(q => q.sub === s.id && q.cat !== 'other').length;
+        const ng = m.gq.filter(q => q.sub === s.id).length, nc = new Set(m.cq.filter(q => q.sub === s.id).map(q => q.case)).size;
+        body += `<div class="side-s" style="--sc:${tc(s.color || mm.color)}"><a class="side-st" href="${base}">${esc(s.title)}</a>
+          ${nsum ? `<a href="${base}/summary">Course summary${n(nsum + ' ch.')}</a>` : ''}
+          ${nq ? `<a href="${base}/exam">Prof questions${n(nq)}</a>` : ''}
+          ${ng ? `<a href="${base}/practice">AI questions${n(ng)}</a>` : ''}
+          ${nc ? `<a href="${base}/cases">Clinical cases${n(nc)}</a>` : ''}</div>`;
+      }
+      const open = SIDE_OPEN.has(mm.id) || cur === mm.id;
+      h += `<details class="side-m${nx && nx.id === mm.id ? ' next' : ''}" data-m="${mm.id}" style="--mc:${tc(mm.color)}"${open ? ' open' : ''}><summary class="side-mh">${head}</summary><div class="side-mb">${body}</div></details>`;
+    }
+    return h + `<p class="side-foot">Every exam is at 11:00, Casablanca time.</p>`;
+  }
+  // the link of the page shown: the longest menu link the address starts with
+  function sideMark(el) {
+    const hs = location.hash || '#/';
+    let best = null, bl = 0;
+    el.querySelectorAll('a[href^="#/"]').forEach(a => {
+      const x = a.getAttribute('href'); a.classList.remove('on'); a.removeAttribute('aria-current');
+      const hit = x === '#/' ? hs === '#/' || hs === '#' : hs === x || hs.startsWith(x + '/');
+      if (hit && x.length > bl && !a.closest('.side-h')) { best = a; bl = x.length; }
+    });
+    if (best) { best.classList.add('on'); best.setAttribute('aria-current', 'page'); }
+  }
+  function sideNav() {
+    const el = $('#side'); if (!el) return;
+    const top = el.scrollTop;
+    el.innerHTML = sideHtml();
+    sideMark(el);
+    el.scrollTop = top;
+    // only what the person opens or closes is remembered (the module of the page opens by itself)
+    el.querySelectorAll('details.side-m>summary').forEach(sm => sm.addEventListener('click', () => { const d = sm.parentNode; setTimeout(() => { d.open ? SIDE_OPEN.add(d.dataset.m) : SIDE_OPEN.delete(d.dataset.m); }, 0); }));
+    const x = $('#sidex'); if (x) x.onclick = () => sideOpen(false);
+    el.onclick = e => { if (e.target.closest('a') && !docked()) sideOpen(false); };
+    const on = el.querySelector('a.on');
+    if (on && on.closest('.side-m')) { const r = on.getBoundingClientRect(), b = el.getBoundingClientRect(); if (r.top < b.top || r.bottom > b.bottom) on.scrollIntoView({ block: 'center' }); }
+  }
+  function sideOpen(v) {
+    document.body.classList.toggle('side-open', v);
+    const b = $('#sidebtn'); if (b) b.setAttribute('aria-expanded', String(v || docked()));
+    if (v) { const a = $('#side a.on') || $('#side a'); if (a) a.focus({ preventScroll: true }); }
+  }
+  function sideToggle() {
+    if (wideMQ.matches && !document.body.classList.contains('with-course')) {
+      const off = !document.body.classList.contains('side-off');
+      document.body.classList.toggle('side-off', off);
+      try { localStorage.setItem('efm2-side', off ? 'off' : 'on'); } catch (e) { }
+      sideOpen(false); return;
+    }
+    sideOpen(!document.body.classList.contains('side-open'));
+  }
+  function sideInit() {
+    try { if (localStorage.getItem('efm2-side') === 'off') document.body.classList.add('side-off'); } catch (e) { }
+    const b = $('#sidebtn'); if (b) b.onclick = sideToggle;
+    const bg = $('#sidebg'); if (bg) bg.onclick = () => sideOpen(false);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('side-open')) { sideOpen(false); const sb = $('#sidebtn'); if (sb) sb.focus(); } });
+    const f = () => { if (docked()) sideOpen(false); else { const sb = $('#sidebtn'); if (sb) sb.setAttribute('aria-expanded', String(document.body.classList.contains('side-open'))); } };
+    wideMQ.addEventListener ? wideMQ.addEventListener('change', f) : wideMQ.addListener && wideMQ.addListener(f);
+    f();
+    // the docked menu starts under the top bar, whatever its height (iPhone notch, bigger text)
+    const th = () => { const t = $('#top'); if (t && t.offsetHeight) document.documentElement.style.setProperty('--toph', t.offsetHeight + 'px'); };
+    th(); window.addEventListener('resize', th);
+  }
+
+  /* ---------- exam dates ---------- */
+  function datesView() {
+    setNav('dates'); crumbs([['Exam dates', '#/dates']]);
+    const nx = MODS.find(m => daysLeft(m.date) >= 0);
+    let h = `<header class="phead"><h1>Exam dates</h1><p>January 2027. Every exam is from 11:00 to 12:00, Casablanca time.</p></header>
+      <section class="monitor dmon">${ecgStrip(false)}</section><ol class="mods dates">`;
+    for (const mm of MODS) {
+      const m = DATA[mm.id], dl = daysLeft(mm.date);
+      const top = m ? asked(mm.id).slice(0, 3) : [];
+      h += `<li class="${nx && nx.id === mm.id ? 'next' : ''}"><div class="mod${m ? '' : ' off'}" style="--mc:${tc(mm.color)}">
+        <span class="d"><b>${new Date(mm.date).toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' })}</b>${fmtDay(mm.date)} Jan</span>
+        <span class="b"><b class="t">${m ? `<a href="#/s3/${mm.id}">${esc(mm.title)}</a>` : esc(mm.title)}</b><span class="s">11:00 to 12:00 · ${m ? m.subs.map(s => esc(s.title)).join(', ') : 'No content on the site yet'}</span>
+          ${top.length ? `<span class="s dtop">Most asked: ${top.map(r => `<a href="${subLink(mm.id, r.c.sub)}/exam/${encodeURIComponent(r.c.id)}">${esc(r.c.id)} ${esc(r.c.t)}</a>`).join(' · ')}</span>` : ''}</span>
+        <span class="r">${dl > 0 ? `<b>${dl}</b> days` : dl === 0 ? 'today' : 'done'}${nx && nx.id === mm.id ? '<em>next</em>' : ''}</span></div></li>`;
+    }
+    h += `</ol>`;
+    const past = MIDTERMS.filter(x => Date.now() >= Date.parse(x.end));
+    if (past.length) h += `<h2 class="sec">Done</h2><ul class="dpast">${past.map(x => `<li><b>${esc(x.title)}</b> · ${esc(modMeta(x.mod).title)}: ${esc(x.what)}</li>`).join('')}</ul>`;
+    $('#app').innerHTML = h;
+  }
+
   /* ---------- router ---------- */
   function route() {
     clearInterval(_tick);
@@ -1426,7 +1546,10 @@ const EFM2 = (() => {
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'sync') { crumbs([['Sync', '#/sync']]); syncView(); }
       else if (a === 'radar') radar(b);
+      else if (a === 'dates') datesView();
       else home();
+      sideNav();
+      document.body.classList.remove('side-open');
     };
     const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (document.startViewTransition && !reduce && a !== 'q') { const vt = document.startViewTransition(go); vt.ready.catch(() => { }); vt.finished.catch(() => { }); } else go();
@@ -1452,6 +1575,7 @@ const EFM2 = (() => {
     }
     window.addEventListener('hashchange', route);
     document.addEventListener('keydown', keys);
+    sideInit();
     boot();
   }
   return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], startSession } };   // _t: for the tests in build/tests
