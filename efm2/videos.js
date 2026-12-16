@@ -59,5 +59,13 @@ window.EFM2_VIDS = {
 "phy2-bio-B2b":[{"id":"rr7IRYLqleg","t":"The Krebs Cycle","by":"Ninja Nerd"},{"id":"J30zpvbmw7s","t":"Oxidative phosphorylation and the electron transport chain","by":"Khan Academy"}],
 "phy2-bio-B3":[{"id":"wQY0xpwqPfQ","t":"Lipoprotein Metabolism | Chylomicrons, VLDL, IDL, LDL, & HDL","by":"Ninja Nerd"}],
 "phy2-neu-N5":[{"id":"W1wW8lsX3bU","t":"Photoreceptors: Rods and Cones","by":"Ninja Nerd"}],
-"phy2-neu-N7":[{"id":"m10vi4liwgo","t":"Semicircular Canals: Cristae Ampullaris | BPPV","by":"Ninja Nerd"}]
+"phy2-neu-N7":[{"id":"m10vi4liwgo","t":"Semicircular Canals: Cristae Ampullaris | BPPV","by":"Ninja Nerd"}],
+"phy2-mus-M1":[{"id":"Nrf_g5m8fVM","t":"Sarcomere Structure: Actin & Myosin","by":"Ninja Nerd"}],
+"phy2-mus-M3":[{"id":"A96kAMPZXv8","t":"Neuromuscular Junction | Excitation Contraction Coupling: Part 2","by":"Ninja Nerd"}],
+"phy2-mus-M4":[{"id":"MLSxhTGkkPc","t":"Muscle Mechanics | Twitch, Summation, & Tetanus","by":"Ninja Nerd"}],
+"sem1-res-R2a":[{"id":"gRWSyqatWQQ","t":"Respiratory Examination | OSCE Guide","by":"Geeky Medics"}],
+"sem1-res-R2b":[{"id":"gRWSyqatWQQ","t":"Respiratory Examination | OSCE Guide","by":"Geeky Medics"}],
+"sem1-car-C1":[{"id":"XU_xeUMJ3Zc","t":"Cardiovascular Examination | OSCE Guide","by":"Geeky Medics"}],
+"sem1-dig-G1":[{"id":"PYAnF6GJY2I","t":"Abdominal Examination - OSCE Guide (Latest)","by":"Geeky Medics"}],
+"sem1-car-C5":[{"id":"9tx1Dy69Xbk","t":"Atrial Fibrillation | Clinical Medicine","by":"Ninja Nerd"}]
 };
