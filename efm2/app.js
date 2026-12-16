@@ -185,6 +185,7 @@ const EFM2 = (() => {
 
   /* ---------- views: account, home, semester, module, sub-module ---------- */
   const IC = {
+    play: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="10" width="38" height="28" rx="7"/><path d="M20 17.5v13l11-6.5z"/></svg>',
     book: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-4-3-10-4-17-3v27c7-1 13 0 17 3 4-3 10-4 17-3V9c-7-1-13 0-17 3z"/><path d="M24 12v27"/><path d="M11 17c3-.4 6 0 9 1.2M11 23c3-.4 6 0 9 1.2M28 18.2c3-1.2 6-1.6 9-1.2M28 24.2c3-1.2 6-1.6 9-1.2"/></svg>',
     quiz: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="7" width="32" height="34" rx="4"/><path d="M14 17l3 3 6-6M27 17h7M14 30h9M27 30h7"/><rect x="14" y="26" width="7" height="7" rx="1.5"/></svg>',
     exam: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 29h14M18 36h8"/></svg>',
@@ -518,25 +519,68 @@ const EFM2 = (() => {
     if (e.key === 'Escape') { closeFull(); e.preventDefault(); e.stopPropagation(); }
     else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const b = FS.o.querySelector(`[data-f="${e.key === 'ArrowRight' ? 1 : -1}"]`); if (b && !b.disabled) b.click(); e.preventDefault(); e.stopPropagation(); }
   }, true);
-  // the course next to the questions: a panel that stays open from one question to the next
-  let PANEL = null;
+  /* ---------- video lessons: one YouTube lesson per chapter, played inside the site (videos.js) ---------- */
+  const VIDS = window.EFM2_VIDS || {};
+  function chVids(mid, sid, ch) { return VIDS[mid + '-' + sid + '-' + ch] || []; }
+  // youtube-nocookie: no YouTube cookie until the student presses play; enablejsapi lets the site pause it
+  const ytSrc = id => 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+  function ytPause(el) { const f = el && el.querySelector('iframe'); try { if (f) f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'); } catch (e) {} }
+  // one player: the frame, the parts when the lesson has more than one video, its title and channel
+  function vidPlayer(el, vids, k) {
+    k = Math.max(0, Math.min(k || 0, vids.length - 1)); const v = vids[k];
+    el.innerHTML = `<div class="vplay"><div class="vframe"><iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      ${vids.length > 1 ? `<div class="vparts">${vids.map((x, j) => `<button class="vpart ${j === k ? 'on' : ''}" data-vk="${j}" title="${esc(x.t)}">Part ${j + 1}</button>`).join('')}</div>` : ''}
+      <p class="vt"><b>${esc(v.t)}</b><span>${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a></span></p></div>`;
+    el.querySelectorAll('[data-vk]').forEach(b => b.onclick = () => vidPlayer(el, vids, +b.dataset.vk));
+  }
+  // the course next to the questions: a panel that stays open from one question to the next.
+  // SESS.course: 's' = the lecture slides, 'v' = the video lesson, false = closed (true, in older sessions, = 's')
+  let PANEL = null, VP = null;   // PANEL: the slides shown; VP: the video lesson playing
+  const paneOf = () => SESS && (SESS.course === true ? 's' : SESS.course) || false;
+  function panelBtns() { const c = paneOf(), b1 = $('[data-course]'), b2 = $('[data-vid]'); if (b1) b1.classList.toggle('on', c === 's'); if (b2) b2.classList.toggle('on', c === 'v'); }
   function coursePanel(q, open) {
-    const m = DATA[q.mod], decks = chDecks(q.mod, q.sub, q.ch);
+    if (open === true) open = 's';
+    const m = DATA[q.mod], key = q.mod + '-' + q.sub + '-' + q.ch, c = chapter(m, q.ch);
+    const decks = chDecks(q.mod, q.sub, q.ch), vids = chVids(q.mod, q.sub, q.ch);
     let a = document.getElementById('course');
-    if (!open || !decks.length) { if (a) a.remove(); document.body.classList.remove('with-course'); closeFull(); return; }
-    if (!a) { a = document.createElement('aside'); a.id = 'course'; a.className = 'course'; document.body.appendChild(a); }
+    // a video goes on playing over a chapter that has none (mixed sessions)
+    const can = open === 's' ? decks.length : open === 'v' ? vids.length || (VP && a) : 0;
+    if (!can) { if (a) a.remove(); PANEL = null; VP = null; document.body.classList.remove('with-course'); closeFull(); return; }
+    if (!a) {
+      a = document.createElement('aside'); a.id = 'course'; a.className = 'course'; PANEL = null; VP = null;
+      a.innerHTML = `<div class="course-h"><b class="ctl"></b><span class="sp"></span><span class="ctabs"></span><button class="btn ghost" data-close="1" aria-label="Close the panel">✕</button></div><div class="course-b"></div><div class="vid-b"><p class="vnote" hidden></p><div class="vbox"></div></div>`;
+      document.body.appendChild(a);
+    }
     document.body.classList.add('with-course');
-    const key = q.mod + '-' + q.sub + '-' + q.ch;
-    if (!PANEL || PANEL.key !== key || !a.querySelector('.course-b')) {
-      const ref = slideRef(q);
-      PANEL = { key, qid: q.id, st: { k: 0, i: ref || 1 } };
-      a.innerHTML = `<div class="course-h"><b>Course · ${esc(chapter(m, q.ch).id)} ${esc(chapter(m, q.ch).t)}</b><span class="sp"></span><button class="btn ghost" data-close="1" aria-label="Close the course">✕</button></div><div class="course-b"></div>`;
-      a.querySelector('[data-close]').onclick = () => { SESS.course = false; saveSess(); coursePanel(q, false); const b = $('[data-course]'); if (b) b.classList.remove('on'); };
-      slideViewer(a.querySelector('.course-b'), decks, PANEL.st);
-    } else if (PANEL.qid !== q.id) {
-      // a new question of the same chapter: go to its slide when the answer names one
-      PANEL.qid = q.id; const ref = slideRef(q), b = a.querySelector('.course-b');
-      if (ref && b && b.svGo) b.svGo(ref);
+    a.dataset.pane = open;
+    a.querySelector('[data-close]').onclick = () => { ytPause(a); SESS.course = false; saveSess(); coursePanel(q, false); panelBtns(); };
+    const tabs = a.querySelector('.ctabs'), both = decks.length && (vids.length || VP);
+    tabs.innerHTML = both ? `<button class="ctab ${open === 's' ? 'on' : ''}" data-pane="s">Slides</button><button class="ctab ${open === 'v' ? 'on' : ''}" data-pane="v">Video</button>` : '';
+    tabs.querySelectorAll('[data-pane]').forEach(b => b.onclick = () => { if (b.dataset.pane === paneOf()) return; SESS.course = b.dataset.pane; saveSess(); coursePanel(q, SESS.course); panelBtns(); });
+    const sb = a.querySelector('.course-b'), vb = a.querySelector('.vid-b');
+    if (open === 's') {
+      ytPause(vb);
+      a.querySelector('.ctl').textContent = `Course · ${c.id} ${c.t}`;
+      if (!PANEL || PANEL.key !== key || !sb.firstChild) {
+        const ref = slideRef(q);
+        PANEL = { key, qid: q.id, st: { k: 0, i: ref || 1 } };
+        slideViewer(sb, decks, PANEL.st);
+      } else if (PANEL.qid !== q.id) {
+        // a new question of the same chapter: go to its slide when the answer names one
+        PANEL.qid = q.id; const ref = slideRef(q);
+        if (ref && sb.svGo) sb.svGo(ref);
+      }
+    } else {
+      const box = vb.querySelector('.vbox'), note = vb.querySelector('.vnote');
+      const play = () => { VP = { key, label: `${c.id} ${c.t}` }; vidPlayer(box, vids, 0); note.hidden = true; a.querySelector('.ctl').textContent = 'Video · ' + VP.label; };
+      if (!VP) play();
+      a.querySelector('.ctl').textContent = 'Video · ' + VP.label;
+      // another chapter: the lesson goes on, and the panel offers the lesson of this question's chapter
+      if (VP.key !== key && vids.length) {
+        note.hidden = false;
+        note.innerHTML = `This question is on <b>${esc(c.id)} ${esc(c.t)}</b>. <button class="mini" data-vnow>Watch its video</button>`;
+        note.querySelector('[data-vnow]').onclick = play;
+      } else note.hidden = true;
     }
     panelSize();
   }
@@ -611,7 +655,8 @@ const EFM2 = (() => {
     const rsorted = radar.map((r, k) => Object.assign({ k }, r)).sort((a, b) => (b.n || 0) - (a.n || 0) || a.k - b.k);
     const own = Object.entries(DECKS).filter(([id, x]) => x.c.includes(key)).map(([id, x]) => Object.assign({ id }, x));
     const sdecks = own.length ? own : chDecks(d.mod, d.sub, cid);
-    const parts = [['u', 'Understand'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => x[0] !== 'v' || sdecks.length);
+    const svids = chVids(d.mod, d.sub, cid);
+    const parts = [['u', 'Understand'], ['w', 'Video'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length));
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
         <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}</p>
@@ -630,6 +675,7 @@ const EFM2 = (() => {
         ${(d.prof_said || []).length ? `<div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
+      ${svids.length ? `<section id="w" class="part"><h2 class="ph">Video lesson</h2><p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p><div id="vview"></div></section>` : ''}
       ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">Course slides</h2><p class="lead">The prof's lecture, slide by slide. Use the arrows, swipe, or the slider. You can also open it on Drive or download it.</p><div id="sview"></div></section>` : ''}
       <section id="x" class="part"><h2 class="ph">Exam radar</h2>
         <p class="lead">What the profs' papers asked on this chapter, most asked first. The bar is the number of past questions on that point.</p>
@@ -676,6 +722,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
     if (cards.length) deck($('#deck'), key, cards);
+    if (svids.length) vidPlayer($('#vview'), svids, 0);
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
     if (sdecks.length) { const m0 = /slides (\d+)\s*[–-]/.exec(d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
@@ -885,7 +932,8 @@ const EFM2 = (() => {
       ? `<div class="qv amber"><span class="qv-n" id="timer">${SESS.dur ? '' : doneIds.length}</span><span class="qv-l">${SESS.dur ? 'left' : 'answered'}</span></div>`
       : `<div class="qv"><span class="qv-n">${doneIds.length ? fp(nPts) + '<small>/' + doneIds.length + '</small>' : '—'}</span><span class="qv-l">points</span></div>`;
     let h = `<div class="qtop"><a class="btn ghost" href="${bk}" aria-label="Back to the questions">←<span class="hide-s"> Back</span></a><span class="qtitle">${esc(SESS.title.replace(/^(Exam|Review|Mistakes|Practice) · /, ''))}</span><span class="sp"></span>
-      ${chDecks(q.mod, q.sub, q.ch).length ? `<button class="btn ghost cbtn ${SESS.course ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span class="hide-s">Course</span></button>` : ''}
+      ${chVids(q.mod, q.sub, q.ch).length ? `<button class="btn ghost cbtn ${paneOf() === 'v' ? 'on' : ''}" data-vid="1" title="Watch a video lesson on this chapter next to the question">${IC.play}<span class="hide-s">Video</span></button>` : ''}
+      ${chDecks(q.mod, q.sub, q.ch).length ? `<button class="btn ghost cbtn ${paneOf() === 's' ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span class="hide-s">Course</span></button>` : ''}
       <button class="star${rec.s ? ' on' : ''}" title="Star this question" aria-pressed="${rec.s ? 'true' : 'false'}" data-star="1">${rec.s ? '★' : '☆'}</button></div>
       <section class="qmon" aria-label="Session">
         <div class="qpos"><span class="qp-n">${SESS.i + 1}<small> / ${N}</small></span><span class="qp-l">${SESS.mode === 'exam' ? 'Exam mode' : 'Question'}</span></div>
@@ -946,9 +994,10 @@ const EFM2 = (() => {
     on0('[data-grid]', () => { SESS.grid = !SESS.grid; saveSess(); $('#gridbox').classList.toggle('open', SESS.grid); });
     on('[data-check]', check); on('[data-next]', next); on('[data-prev]', prev); on('[data-finish]', finish); on('[data-submit]', () => submitExam(false));
     on('[data-star]', () => { const r = S.q[id] = S.q[id] || {}; r.s = !r.s; r.ts = Date.now(); save(); qView(); });
-    on('[data-course]', () => { SESS.course = !SESS.course; saveSess(); PANEL = null; coursePanel(q, SESS.course); $('[data-course]').classList.toggle('on', !!SESS.course); });
-    on('[data-slide]', e => { if (!SESS.course) { SESS.course = true; saveSess(); const b = $('[data-course]'); if (b) b.classList.add('on'); coursePanel(q, true); } gotoSlide(+e.currentTarget.dataset.slide); });
-    coursePanel(q, !!SESS.course);
+    on('[data-course]', () => { if (paneOf() === 's') ytPause(document.getElementById('course')); SESS.course = paneOf() === 's' ? false : 's'; saveSess(); coursePanel(q, SESS.course); panelBtns(); });
+    on('[data-vid]', () => { SESS.course = paneOf() === 'v' ? false : 'v'; saveSess(); coursePanel(q, SESS.course); panelBtns(); });
+    on('[data-slide]', e => { if (paneOf() !== 's') { SESS.course = 's'; saveSess(); coursePanel(q, 's'); panelBtns(); } gotoSlide(+e.currentTarget.dataset.slide); });
+    coursePanel(q, paneOf());
     if (SESS.mode === 'exam' && SESS.dur) {
       const t = () => { const left = SESS.start + SESS.dur - Date.now(); const el = $('#timer'); if (!el) return clearInterval(_tick);
         if (left <= 0) { clearInterval(_tick); submitExam(true); return; }
@@ -1530,7 +1579,7 @@ const EFM2 = (() => {
     const [a, b, c, d, e] = h.split('/');
     const go = () => {
       closeFull();
-      if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; _qShown = null; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course'); }
+      if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; VP = null; _qShown = null; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course'); }
       if (a === 's3' && b && c && d === 'exam') modView(b, c, e && decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && e) sumView(b, c, decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && (SUMS[b + '-' + c] || []).length) sumIndex(b, c);
