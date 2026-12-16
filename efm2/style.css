@@ -1171,3 +1171,15 @@ ul.dpast{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
   .course .ctab{padding:2px 8px;font-size:12px}
 }
 [data-theme=dark] .vpart.on,[data-theme=dark] .ctab.on{color:#000}
+/* TD clinical cases: results given one step at a time, then the TD key */
+.tdcase .tdm{margin:8px 0 0;padding:6px 10px;background:rgba(255,255,255,.65);border-radius:3px;font-family:var(--sans);font-size:13.5px}
+.tdcase .tdm.new{background:var(--warntint);box-shadow:inset 3px 0 0 var(--warn)}
+.tdcase .tdm i{font-style:normal;font:700 10.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--warn);margin-right:8px}
+.tdkey{margin-top:12px;border:1.5px solid var(--ok);border-radius:4px;padding:10px 12px;background:var(--oktint)}
+.tdkey b{display:block;font:600 12px var(--sans);color:var(--ok);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+.tdkey p{margin:4px 0 0;font-size:14px;line-height:1.5}
+.tdl .chl .t small{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+.tdl{margin-bottom:18px}
+[data-theme=dark] .tdcase .tdm{background:rgba(255,255,255,.04)}
+[data-theme=dark] .tdcase .tdm.new{background:#2a2110}
+[data-theme=dark] .tdkey{background:#0c1d14}

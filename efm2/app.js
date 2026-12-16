@@ -8,10 +8,10 @@ const EFM2 = (() => {
     { id: 'bioc', title: 'Clinical Biochemistry', short: 'Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
     { id: 'hist', title: 'History and Art of Medicine', short: 'History', date: '2027-01-18T11:00:00+01:00', subs: 'No content yet', color: '#5f6b73' },
   ];
-  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'AI questions in the prof\'s style', cas: 'Clinical cases' };
-  const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Written by AI · answer checked on the slides'] };
+  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'AI questions in the prof\'s style', cas: 'Clinical cases', td: 'TD (tutorials)' };
+  const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Written by AI · answer checked on the slides'], td: ['off', 'Answer from the TD correction'] };
   // the two kinds of questions written from the course, apart from the prof questions
-  const PK = { gen: { path: 'practice', t: 'AI questions', long: "AI questions in the prof's style" }, cas: { path: 'cases', t: 'Clinical cases', long: 'Clinical cases' } };
+  const PK = { gen: { path: 'practice', t: 'AI questions', long: "AI questions in the prof's style" }, cas: { path: 'cases', t: 'Clinical cases', long: 'Clinical cases' }, td: { path: 'td', t: 'TD cases', long: 'TD · clinical cases' } };
   // a midterm on part of a module: its own launch page (#/mt/<id>), shown on the home page until the day after
   const MIDTERMS = [
     { id: 'sem1-mt-dec14', mod: 'sem1', title: 'Midterm · Monday 14 December', short: 'Midterm Mon 14 Dec', end: '2026-12-15T00:00:00+01:00',
@@ -143,12 +143,12 @@ const EFM2 = (() => {
     m.q = m.q.filter(q => !allRight(q));
     for (const q of m.q) { q.mod = m.id; QBY[q.id] = q; }
     // practice questions written from the slides live apart from the prof questions
-    m.gq = m.q.filter(q => q.cat === 'gen'); m.cq = m.q.filter(q => q.cat === 'cas'); m.q = m.q.filter(q => q.cat !== 'gen' && q.cat !== 'cas');
+    m.gq = m.q.filter(q => q.cat === 'gen'); m.cq = m.q.filter(q => q.cat === 'cas'); m.tq = m.q.filter(q => q.cat === 'td'); m.q = m.q.filter(q => q.cat !== 'gen' && q.cat !== 'cas' && q.cat !== 'td');
   }
   // more questions for a module, from their own file (data/ai-<module>.js): AI questions and clinical cases
   function more(mid, qs) {
     const m = DATA[mid]; if (!m) return;
-    for (const q of qs) { if (QBY[q.id] || allRight(q)) continue; q.mod = mid; QBY[q.id] = q; (q.cat === 'cas' ? m.cq : q.cat === 'gen' ? m.gq : m.q).push(q); }
+    for (const q of qs) { if (QBY[q.id] || allRight(q)) continue; q.mod = mid; QBY[q.id] = q; (q.cat === 'cas' ? m.cq : q.cat === 'gen' ? m.gq : q.cat === 'td' ? m.tq : m.q).push(q); }
   }
   function prefs(mid) {
     const d = { sub: 'all', cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
@@ -163,8 +163,8 @@ const EFM2 = (() => {
     return S.pref[mt.id];
   }
   function gprefs(mid, kind) {
-    kind = kind === 'cas' ? 'cas' : 'gen';
-    const k = mid + ':' + kind, d = { sub: 'all', cats: [kind], ks: ['gen'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
+    kind = kind === 'cas' || kind === 'td' ? kind : 'gen';
+    const k = mid + ':' + kind, d = { sub: 'all', cats: [kind], ks: kind === 'td' ? ['td', 'sl', 'warn'] : ['gen'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
     S.pref[k] = Object.assign(d, S.pref[k] || {});
     return S.pref[k];
   }
@@ -402,7 +402,7 @@ const EFM2 = (() => {
     crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, sid)]] : [C_S3, [s.title, subLink(mid, sid)]]);
     const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
     const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid), cq = m.cq.filter(q => q.sub === sid);
-    const ncase = new Set(cq.map(q => q.case)).size;
+    const ncase = new Set(cq.map(q => q.case)).size, tq = (m.tq || []).filter(q => q.sub === sid), ntd = new Set(tq.map(q => q.src[0])).size, ntc = new Set(tq.filter(q => q.tdc).map(q => q.tdc)).size;
     const base = subLink(mid, sid);
     let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
       <div class="doors" style="--sc:${tc(s.color)}">
@@ -411,7 +411,8 @@ const EFM2 = (() => {
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
           <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
           ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from the slides, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
-          ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}</div>
+          ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
+          ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
       <h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
     for (const c of chs) {
@@ -435,6 +436,8 @@ const EFM2 = (() => {
   }
   // "slide 23" in a note: where to open the deck
   function slideRef(q) {
+    // a TD question: its first lecture slide (the TD slides and other decks are not in the course panel)
+    if (q.cat === 'td') { const ds = chDecks(q.mod, q.sub, q.ch).map(d => d.d), x = ((q.img || {}).sls || []).map(x => /slides\/([^/]+)\/(\d+)\.webp$/.exec(x.p)).find(m => m && ds.includes(m[1])); return x ? +x[2] : 0; }
     const t = [q.e, q.ref].concat(((q.img || {}).sls || []).map(x => x.cap)).join(' ');
     const m = /\bslides?\s*(\d{1,3})/i.exec(t || ''); return m ? +m[1] : 0;
   }
@@ -778,7 +781,7 @@ const EFM2 = (() => {
     if (!DATA[mid]) return home();
     // practice modes: the same screen over the AI questions (prac 'gen') or the clinical cases (prac 'cas')
     if (prac === true) prac = 'gen';
-    const m = prac ? Object.assign({}, DATA[mid], { q: prac === 'cas' ? DATA[mid].cq : DATA[mid].gq }) : DATA[mid];
+    const m = prac ? Object.assign({}, DATA[mid], { q: prac === 'cas' ? DATA[mid].cq : prac === 'td' ? DATA[mid].tq : DATA[mid].gq }) : DATA[mid];
     const pk = PK[prac] || PK.gen, ppath = prac ? '/' + pk.path : '/exam';
     setNav('home');
     const mm = MODS.find(x => x.id === mid) || {};
@@ -811,7 +814,7 @@ const EFM2 = (() => {
     const dueIds = scope.filter(q => isDue(S.q[q.id], now)).map(q => q.id);
     const cnt = (f) => all.filter(f).length;
     let h = mt ? `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(m.title)} · ${esc(mt.short)}</p><h1>${esc(mt.title)}</h1><p>${esc(mt.what)}. Only the questions of these chapters.</p></header>`
-      : fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? pk.long : 'Prof exam questions'}</h1><p>${prac === 'cas' ? 'Patients built on the slides of ' + esc(fs.prof) + ': read the case, then answer its questions' : prac ? 'Written by AI from the slides of ' + esc(fs.prof) + ', in the way the prof asks. Apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
+      : fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? pk.long : 'Prof exam questions'}</h1><p>${prac === 'td' ? 'The tutorials done in class with ' + esc([...new Set(m.q.filter(q => q.sub === fs.id).flatMap(q => (q.src[0] || '').split(' · ')[2] ? q.src[0].split(' · ')[2].split(' / ') : []))].join(' and ') || fs.prof) + ', case by case: the results come one step at a time, as in the TD' : prac === 'cas' ? 'Patients built on the slides of ' + esc(fs.prof) + ': read the case, then answer its questions' : prac ? 'Written by AI from the slides of ' + esc(fs.prof) + ', in the way the prof asks. Apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
       : `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
     // a midterm page also opens the AI questions and the clinical cases of its chapters
     if (mt) { const xs = []; for (const s of m.subs) for (const k of ['gen', 'cas']) { const n = DATA[mid][k === 'cas' ? 'cq' : 'gq'].filter(q => q.sub === s.id && mt.chs.includes(q.ch)).length; if (n) xs.push(`<a class="btn ghost" href="${subLink(mid, s.id)}/${PK[k].path}">${esc(PK[k].t)} · ${esc(s.title)} <span class="small">${n}</span></a>`); }
@@ -830,12 +833,12 @@ const EFM2 = (() => {
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>Exam, ${p.n || 'all'} questions in ${p.min} min</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
-    if (emptyCh) h += `<p class="nomatch">${esc(emptyCh.id)} ${esc(emptyCh.t)} has no ${prac === 'cas' ? 'clinical case' : prac ? 'AI' : 'prof'} question yet. Here are the other chapters.</p>`;
+    if (emptyCh) h += `<p class="nomatch">${esc(emptyCh.id)} ${esc(emptyCh.t)} has no ${prac === 'td' ? 'TD' : prac === 'cas' ? 'clinical case' : prac ? 'AI' : 'prof'} question yet. Here are the other chapters.</p>`;
     else if (!sel2.length) h += `<p class="nomatch">No question matches your choices. <button class="lk" data-reset="1">Show all the questions</button></p>`;
     // options, folded: sources, key, which questions, order, exam length
     h += `<details class="opts-box" ${p.open ? 'open' : ''} id="fbox"><summary>Options</summary><div class="ob">
-      ${prac ? '' : `<div class="og"><span class="ol">Sources</span><div>${Object.entries(CAT).filter(([k]) => k !== 'gen').map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</div></div>
-      <div class="og"><span class="ol">Answer key</span><div>${Object.entries(KS).filter(([k]) => k !== 'gen').map(([k, v]) => chip('ks', k, v[1], p.ks.includes(k), cnt(q => q.ks === k && inSub(q)))).join('')}</div></div>`}
+      ${prac ? '' : `<div class="og"><span class="ol">Sources</span><div>${Object.entries(CAT).filter(([k]) => !['gen', 'cas', 'td'].includes(k)).map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</div></div>
+      <div class="og"><span class="ol">Answer key</span><div>${Object.entries(KS).filter(([k]) => k !== 'gen' && k !== 'td').map(([k, v]) => chip('ks', k, v[1], p.ks.includes(k), cnt(q => q.ks === k && inSub(q)))).join('')}</div></div>`}
       <div class="og"><span class="ol">Questions</span><div>${radio('all', 'All')}${radio('new', 'New')}${radio('due', 'To review')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</div></div>
       <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label></div></div>
       <div class="og"><span class="ol">Exam mode</span><div><select id="exn" class="pick" aria-label="Number of questions">${[10, 20, 40, 60].map(n => `<option value="${n}" ${p.n == n ? 'selected' : ''}>${n} questions</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all questions</option></select>
@@ -843,6 +846,13 @@ const EFM2 = (() => {
       ${prac ? '' : `<div class="og leg"><span class="ol">Badges</span><div class="small"><p><span class="ks off">Official key</span> the prof's key. <span class="ks sl">Checked on the slides</span> no official key, answer from the course. <span class="ks warn">⚠ Uncertain</span> key disputed: read the note.</p>
         <p>Every question has 4 options; when the paper had 5, a wrong one was left out. Some questions have several right answers: tick all of them.</p></div></div>`}
     </div></details>`;
+    // the TD page: one line per tutorial, done in the order of the class
+    if (prac === 'td') {
+      const tds = []; for (const q of all) { if (p.sub !== 'all' && q.sub !== p.sub) continue; let t = tds.find(x => x.k === q.src[0]); if (!t) tds.push(t = { k: q.src[0], qs: [] }); t.qs.push(q); }
+      h += `<section class="tdl"><h2 class="sec">The tutorials</h2><ul class="chl">${tds.map((t, i) => { const [n, tt, pr] = t.k.split(' · '), st = qStats(t.qs), nc = new Set(t.qs.filter(q => q.tdc).map(q => q.tdc)).size;
+        return `<li style="--cc:${tc(fs ? fs.color : mm.color)}"><a href="#" data-td="${i}"><span class="code">${esc(n.replace('TD ', 'TD'))}</span><span class="t">${esc(tt)}<small>${esc(pr || '')}</small></span><span class="n">${nc ? nc + ' patient' + (nc > 1 ? 's' : '') + ', ' : ''}${t.qs.length} q${st.ans ? ' · ' + ptsTxt(st.pts, st.ans) : ''}</span></a></li>`; }).join('')}</ul></section>`;
+      setTimeout(() => $('#app').querySelectorAll('[data-td]').forEach(a => a.onclick = e => { e.preventDefault(); const t = tds[+a.dataset.td]; startSession(mid, t.qs.map(q => q.id), 'practice', t.k.split(' · ').slice(0, 2).join(' · '), 0, back); }));
+    }
     // chapters to include
     h += `<section class="chbox"><div class="chh"><b>Chapters</b><span class="sp"></span><button class="lk" data-all="1">All</button><button class="lk" data-none="1">None</button></div><ul class="chs">`;
     let lastSub = null;
@@ -875,18 +885,29 @@ const EFM2 = (() => {
     if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = null; save(); again(); };
     const rs = app.querySelector('[data-reset]');
-    if (rs) rs.onclick = () => { const d = prac ? { cats: [prac], ks: ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'].concat(mt ? ['other'] : []), ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: mt ? mt.def.slice() : null, which: 'all' }); save(); again(); };
+    if (rs) rs.onclick = () => { const d = prac ? { cats: [prac], ks: prac === 'td' ? ['td', 'sl', 'warn'] : ['gen'] } : { cats: ['exam', 'class', 'bank', 'set'].concat(mt ? ['other'] : []), ks: ['off', 'sl', 'warn'] }; Object.assign(p, d, { chs: mt ? mt.def.slice() : null, which: 'all' }); save(); again(); };
     app.querySelector('[data-none]').onclick = () => { p.chs = []; save(); again(); };
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
       const exam = b.dataset.go === 'exam';
       p.n = +$('#exn').value; p.min = +$('#exm').value; save();
       let ids = sel2.map(q => q.id);
-      if (exam) { ids = shuffle(ids); if (p.n) ids = ids.slice(0, p.n); }
-      else if (p.order === 'rand') ids = shuffle(ids);
+      if (exam) { ids = byCase(ids); if (p.n) ids = cutCases(ids, p.n); }
+      else if (p.order === 'rand') ids = byCase(ids);
       startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? p.min : 0, back);
     });
   }
 
+  // shuffle, but the questions of one TD patient stay together and in order (each one gives new results)
+  function byCase(ids) {
+    const g = [], at = {};
+    for (const id of ids) { const k = (QBY[id] && QBY[id].tdc) || id; if (!(k in at)) { at[k] = g.length; g.push([]); } g[at[k]].push(id); }
+    return shuffle(g).flat();
+  }
+  function cutCases(ids, n) {
+    const out = [];
+    for (let i = 0; i < ids.length && out.length < n; ) { const k = QBY[ids[i]] && QBY[ids[i]].tdc; let j = i + 1; if (k) while (j < ids.length && QBY[ids[j]].tdc === k) j++; out.push(...ids.slice(i, j)); i = j; }
+    return out;
+  }
   function keepOrder(q) {
     // numbers in a row, or "all / none of the above": keep the paper's order
     return q.o.some(o => /\b(all|none|both) of the (above|following)\b|^all of these|^none\b/i.test(o)) || q.o.every(o => o.length < 30 && /\d/.test(o)) || q.o.every(o => /^\W*(\d|[IVX]+\b|one\b|two\b|three\b|four\b|five\b|yes\b|no\b)/i.test(o));
@@ -942,7 +963,7 @@ const EFM2 = (() => {
       </section>
       <div class="qcard ${checked ? 'done' : ''}" style="--cc:${tc(s.color)}">
       <div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
-      ${q.case ? `<div class="case"><b>Clinical case</b> ${esc(q.case)}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
+      ${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
       <div class="hint">Tick every option you think is right: there can be one or several</div>
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
       <ul class="opts">`;
@@ -962,10 +983,11 @@ const EFM2 = (() => {
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
       h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : !sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points'}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
+        ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
-        <div class="small src">${esc(s.title)} · ${esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
+        <div class="small src">${q.cat === 'td' ? esc(q.src[0]) : esc(s.title) + ' · ' + esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
         ${slideRef(q) && chDecks(q.mod, q.sub, q.ch).length ? `<button class="sv-l slbtn" data-slide="${slideRef(q)}">Open slide ${slideRef(q)} of the course</button>` : ''}
-        ${q.img ? `<details class="im"><summary>${q.img.og ? 'Show the original question and the course slide' : (q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' course slides' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
+        ${q.img ? `<details class="im"><summary>${q.cat === 'td' ? ((q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' slides: TD correction and course' : 'Show the TD correction slide') : q.img.og ? 'Show the original question and the course slide' : (q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' course slides' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
       </div>`;
     }
     h += '</div>';
@@ -1487,12 +1509,13 @@ const EFM2 = (() => {
       for (const s of m.subs) {
         const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
         const nsum = chs.filter(c => chReady(mm.id, s.id, c.id)).length, nq = m.q.filter(q => q.sub === s.id && q.cat !== 'other').length;
-        const ng = m.gq.filter(q => q.sub === s.id).length, nc = new Set(m.cq.filter(q => q.sub === s.id).map(q => q.case)).size;
+        const ng = m.gq.filter(q => q.sub === s.id).length, nc = new Set(m.cq.filter(q => q.sub === s.id).map(q => q.case)).size, nt = new Set((m.tq || []).filter(q => q.sub === s.id && q.tdc).map(q => q.tdc)).size;
         body += `<div class="side-s" style="--sc:${tc(s.color || mm.color)}"><a class="side-st" href="${base}">${esc(s.title)}</a>
           ${nsum ? `<a href="${base}/summary">Course summary${n(nsum + ' ch.')}</a>` : ''}
           ${nq ? `<a href="${base}/exam">Prof questions${n(nq)}</a>` : ''}
           ${ng ? `<a href="${base}/practice">AI questions${n(ng)}</a>` : ''}
-          ${nc ? `<a href="${base}/cases">Clinical cases${n(nc)}</a>` : ''}</div>`;
+          ${nc ? `<a href="${base}/cases">Clinical cases${n(nc)}</a>` : ''}
+          ${nt ? `<a href="${base}/td">TD cases${n(nt)}</a>` : ''}</div>`;
       }
       const open = SIDE_OPEN.has(mm.id) || cur === mm.id;
       h += `<details class="side-m${nx && nx.id === mm.id ? ' next' : ''}" data-m="${mm.id}" style="--mc:${tc(mm.color)}"${open ? ' open' : ''}><summary class="side-mh">${head}</summary><div class="side-mb">${body}</div></details>`;
@@ -1585,6 +1608,7 @@ const EFM2 = (() => {
       else if (a === 's3' && b && c && d === 'summary' && (SUMS[b + '-' + c] || []).length) sumIndex(b, c);
       else if (a === 's3' && b && c && d === 'practice' && DATA[b] && DATA[b].gq.some(q => q.sub === c)) modView(b, c, e && decodeURIComponent(e), 'gen');
       else if (a === 's3' && b && c && d === 'cases' && DATA[b] && DATA[b].cq.some(q => q.sub === c)) modView(b, c, e && decodeURIComponent(e), 'cas');
+      else if (a === 's3' && b && c && d === 'td' && DATA[b] && (DATA[b].tq || []).some(q => q.sub === c)) modView(b, c, e && decodeURIComponent(e), 'td');
       else if (a === 's3' && b && c && (d === 'summary' || d === 'practice' || d === 'cases')) soonView(b, c, d);
       else if (a === 's3' && b && c) subView(b, c);
       else if (a === 's3' && b) modHub(b);
