@@ -1,0 +1,68 @@
+// Video lessons (videos.js): the Video part of a summary, and the video panel next to the questions,
+// on phone, iPad (upright and sideways) and PC: the player opens, it stays the same frame from one question
+// to the next (the lesson goes on), Slides / Video tabs switch without losing it, parts switch, the sheet stays above the bottom buttons.
+// YouTube itself is stubbed here: the test checks the page, not the video.
+// Run: python3 -m http.server 8765 from the repo root, then: node videos.js [screenshot folder]  (needs playwright)
+const { chromium, devices } = require('playwright');
+const URL = 'http://localhost:8765/efm2/index.html';
+const STUB = `let cb, cur = null; window.EFM2Account = { init(c, f) { cb = f; setTimeout(() => f(cur), 10); },
+  signIn() { cur = { uid: 'U', name: 'U', email: 'u@example.com' }; cb(cur); return Promise.resolve(); }, signOut() { cur = null; cb(null); return Promise.resolve(); },
+  load() { return Promise.resolve(null); }, save() { return Promise.resolve(); } };`;
+const results = []; const check = (n, ok, i) => { results.push(ok); console.log((ok ? 'PASS ' : 'FAIL ') + n, i == null ? '' : i); };
+const shots = process.argv[2];
+(async () => {
+  const b = await chromium.launch();
+  const devs = [['iPhone', devices['iPhone 13'], true], ['iPad', devices['iPad (gen 7)'], true], ['iPad sideways', devices['iPad (gen 7) landscape'], false], ['PC', { viewport: { width: 1440, height: 900 } }, false]];
+  for (const [n, dev, sheet] of devs) {
+    const ctx = await b.newContext({ ...dev, deviceScaleFactor: 1 }); const p = await ctx.newPage();
+    const errs = []; p.on('pageerror', e => errs.push(e.message));
+    await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
+    await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
+    await p.route('**fonts.g**', r => r.abort());
+    await p.route('**youtube**', r => r.fulfill({ contentType: 'text/html', body: '<body style="margin:0;background:#222;color:#fff;font:20px sans-serif;display:grid;place-items:center;height:100vh">YouTube video</body>' }));
+    await p.goto(URL); await p.waitForTimeout(400); await p.click('#gsign'); await p.waitForTimeout(500);
+    // summary: the Video part
+    await p.goto(URL + '#/s3/anat3/neuro/summary/N4'); await p.waitForTimeout(900);
+    check(n + ': summary has a Video part', await p.isVisible('#w #vview iframe'));
+    check(n + ': 3 parts for the brainstem', (await p.$$('#w .vpart')).length === 3);
+    const src0 = await p.getAttribute('#w iframe', 'src');
+    await p.click('#w .vpart[data-vk="1"]'); await p.waitForTimeout(200);
+    const src1 = await p.getAttribute('#w iframe', 'src');
+    check(n + ': part 2 loads another video', src1 !== src0 && /youtube-nocookie\.com\/embed\/Xi9_WRVoynM/.test(src1), src1);
+    if (shots) { await p.evaluate(() => document.getElementById('w').scrollIntoView()); await p.waitForTimeout(200); await p.screenshot({ path: `${shots}/sum-${n.replace(/ /g, '_')}.png` }); }
+    // questions: the Video button
+    await p.goto(URL + '#/s3/anat3/neuro/exam/N4'); await p.waitForTimeout(600);
+    await p.click('[data-go=practice]'); await p.waitForTimeout(600);
+    check(n + ': Video button on the question', await p.isVisible('[data-vid]'));
+    await p.click('[data-vid]'); await p.waitForTimeout(500);
+    check(n + ': video panel opens', await p.isVisible('#course .vframe iframe'));
+    const geo = await p.evaluate(() => { const c = document.getElementById('course').getBoundingClientRect(), nv = document.querySelector('.nav .in').getBoundingClientRect(); return { cb: c.bottom, nt: nv.top, w: c.width, h: c.height }; });
+    if (sheet) check(n + ': sheet above the bottom buttons', geo.cb <= geo.nt + 1, JSON.stringify(geo));
+    else check(n + ': video on the side', geo.w < 800, JSON.stringify(geo));
+    if (shots) await p.screenshot({ path: `${shots}/q-${n.replace(/ /g, '_')}.png` });
+    await p.evaluate(() => { document.getElementById('course').querySelector('iframe').dataset.mark = 'same'; });
+    await p.evaluate(() => document.querySelectorAll('.opt')[0].click()); await p.waitForTimeout(150);
+    await p.evaluate(() => document.querySelector('[data-check]').click()); await p.waitForTimeout(250);
+    await p.evaluate(() => document.querySelector('[data-next]').click()); await p.waitForTimeout(500);
+    check(n + ': same player on the next question', await p.evaluate(() => { const f = document.querySelector('#course iframe'); return !!(f && f.dataset.mark === 'same'); }));
+    check(n + ': Video button still on', await p.evaluate(() => document.querySelector('[data-vid]').classList.contains('on')));
+    // tabs: Slides then back to Video, the player is kept
+    if (await p.$('#course [data-pane=s]')) {
+      await p.click('#course [data-pane=s]'); await p.waitForTimeout(500);
+      check(n + ': Slides tab shows the slides', await p.isVisible('#course .sv-stage') && !(await p.isVisible('#course .vframe')));
+      check(n + ': Course button on', await p.evaluate(() => document.querySelector('[data-course]').classList.contains('on')));
+      await p.click('#course [data-pane=v]'); await p.waitForTimeout(300);
+      check(n + ': Video tab keeps the player', await p.evaluate(() => { const f = document.querySelector('#course iframe'); return !!(f && f.dataset.mark === 'same'); }) && await p.isVisible('#course .vframe'));
+    } else check(n + ': Slides/Video tabs', false, 'no tabs');
+    await p.click('#course [data-close]'); await p.waitForTimeout(300);
+    check(n + ': close removes the panel', !(await p.$('#course')) && !(await p.evaluate(() => document.querySelector('[data-vid]').classList.contains('on'))));
+    // a chapter without a video has no Video button
+    await p.goto(URL + '#/s3/anat3/mx/exam/O2'); await p.waitForTimeout(600);
+    const st = await p.$('[data-go=practice]:not([disabled])');
+    if (st) { await st.click(); await p.waitForTimeout(500); check(n + ': no Video button without a video', !(await p.$('[data-vid]'))); }
+    check(n + ': no page error', errs.length === 0, errs.join('; '));
+    await ctx.close();
+  }
+  await b.close();
+  console.log(results.every(Boolean) ? 'ALL PASS' : 'SOME FAIL');
+})();
