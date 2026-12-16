@@ -48,6 +48,10 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   check('PC QCM + course: menu button opens it over the page', (await vis(p)) && await p.evaluate(() => document.body.classList.contains('side-open')));
   await p.keyboard.press('Escape'); await p.waitForTimeout(300);
   check('PC: Escape closes it', !(await vis(p)));
+  // summaries have their own blocks named "side": they must stay in the page, not stick over the menu (bug seen by SAM, 16 Dec)
+  await p.evaluate(() => location.hash = '#/s3/anat3/ent/summary/E1'); await p.waitForTimeout(700);
+  const sb = await p.evaluate(() => { const s = [...document.querySelectorAll('main .side')]; return { n: s.length, fixed: s.filter(x => getComputedStyle(x).position === 'fixed').length }; });
+  check('PC: summary blocks stay in the page, menu intact', sb.n > 0 && sb.fixed === 0 && await p.isVisible('#side a[href="#/dates"]'), sb);
   check('PC: no script error', !p.errs.length, p.errs);
   // phones and tablet
   for (const dev of ['iPhone 13', 'iPad (gen 7)', 'Galaxy S8']) {
