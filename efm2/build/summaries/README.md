@@ -9,6 +9,8 @@ Pipeline (guides whose sources have one `ch_*.py` per chapter: ENT, neuro, maxil
     python3 -I emit2.py /tmp/dump/<guide> <guide build dir> <site efm2 dir> <mod> <sub> [codes...]
 
 `sources.json` gives the source lecture (file name + Drive id) of every chapter; a chapter without one is skipped.
+
+`srcmap.py` (run from efm2/) writes `sum/src.js`: the lecture file (and slide range taken from the subtitle) of every summary, shown under each chapter name in the summary list. Run it again after changing a `src` field or a subtitle.
 Images are copied to `sum/img/<sub>/` with their white margins cut (PIL).
 
 The chapter page has 6 parts: Understand (story, drawings with a hide-the-labels quiz, course slide crops, steps, prof),

@@ -1183,3 +1183,9 @@ ul.dpast{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
 [data-theme=dark] .tdcase .tdm{background:rgba(255,255,255,.04)}
 [data-theme=dark] .tdcase .tdm.new{background:#2a2110}
 [data-theme=dark] .tdkey{background:#0c1d14}
+
+/* summary list: the prof's lecture file under each chapter name */
+.sumlist .t small.pdf{display:block;margin-top:3px;font-weight:400;font-size:13px;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
+.sumlist .t small.pdf b{font-weight:500;color:var(--ink);opacity:.8}
+.sumlist .t small.pdf svg{width:14px;height:14px;display:inline-block;vertical-align:-2px;margin-right:4px;fill:none;stroke:var(--cc);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.sumlist li.pt .t small.pdf{font-size:12.5px}

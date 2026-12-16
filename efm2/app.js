@@ -191,6 +191,7 @@ const EFM2 = (() => {
     exam: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 29h14M18 36h8"/></svg>',
     spark: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v8M24 34v8M6 24h8M34 24h8M11 11l6 6M31 31l6 6M37 11l-6 6M17 31l-6 6"/><circle cx="24" cy="24" r="5"/></svg>',
     out: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>',
+    pdf: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>',
     cloud: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10.5a4 4 0 0 0 .4-8A6 6 0 0 0 6.3 9.6 4.2 4.2 0 0 0 7 18z"/><path d="M9.5 13.5l2 2 3.5-3.8"/></svg>',
   };
   const fmtDay = d => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Africa/Casablanca' });
@@ -608,6 +609,14 @@ const EFM2 = (() => {
   function chReady(mid, sid, cid) { return chSums(mid, sid, cid).length > 0; }
   // every summary unit of a sub-module, in reading order; chapters without a summary yet are kept as a placeholder
   function sumUnits(mid, sid, chs) { const out = []; chs.forEach(c => { const l = chSums(mid, sid, c.id); if (!l.length) out.push({ id: c.id, t: c.t, ok: false }); l.forEach(k => out.push({ id: k, t: k === c.id ? c.t : SUMPARTS[mid + '-' + sid][k][1], ok: true })); }); return out; }
+  // the prof's lecture file behind each summary chapter (sum/src.js): {f: file, u: Drive link, s: slides, n: note}
+  const SUMSRC = window.EFM2_SUMSRC || {};
+  function srcLine(mid, sid, keys, withFile) {
+    const l = keys.map(k => SUMSRC[mid + '-' + sid + '-' + k]).filter(Boolean); if (!l.length) return '';
+    const e = l[0], sl = l.length === 1 && e.s ? 'slides ' + e.s : '';
+    if (!withFile) return sl ? `<small class="pdf">${esc(sl)}</small>` : '';
+    return `<small class="pdf"><b>${IC.pdf}${esc(e.f)}</b>${sl ? ' · ' + esc(sl) : ''}${e.n ? ' · ' + esc(e.n) : ''}</small>`;
+  }
   function sumAdd(d) { SUMDATA[d.mod + '-' + d.sub + '-' + d.code] = d; }
   function loadSum(mid, sid, code) {
     const k = mid + '-' + sid + '-' + code;
@@ -626,9 +635,11 @@ const EFM2 = (() => {
     for (const c of chs) {
       const l = chSums(mid, s.id, c.id), parts = l.length && !(l.length === 1 && l[0] === c.id);
       const ok = l.length > 0, href = k => `${subLink(mid, s.id)}/summary/${encodeURIComponent(k)}`;
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}</span><span class="n">${!ok ? 'soon' : parts ? l.length + ' parts' : mark(c.id)}</span>`;
+      // the lecture file next to the chapter name; parts of one lecture show the file once, then their slides
+      const one = new Set(l.map(k => (SUMSRC[mid + '-' + s.id + '-' + k] || {}).f)).size === 1;
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${ok && (!parts || one) ? srcLine(mid, s.id, l, true) : ''}</span><span class="n">${!ok ? 'soon' : parts ? l.length + ' parts' : mark(c.id)}</span>`;
       h += ok ? `<li style="--cc:${tc(s.color)}"${parts ? ' class="haspt"' : ''}><a href="${href(l[0])}">${row}</a></li>` : `<li class="off" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
-      if (parts) l.forEach(k => { h += `<li class="pt" style="--cc:${tc(s.color)}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}</span><span class="n">${mark(k)}</span></a></li>`; });
+      if (parts) l.forEach(k => { h += `<li class="pt" style="--cc:${tc(s.color)}"><a href="${href(k)}"><span class="code">${esc(k)}</span><span class="t">${esc(SUMPARTS[mid + '-' + s.id][k][1])}${srcLine(mid, s.id, [k], !one)}</span><span class="n">${mark(k)}</span></a></li>`; });
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -662,7 +673,7 @@ const EFM2 = (() => {
     const parts = [['u', 'Understand'], ['w', 'Video'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length));
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div><h1>${d.title}</h1>
-        <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}</p>
+        <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
       <nav class="snav" aria-label="Parts of the chapter">${parts.map(([id, t], k) => `<a href="#${id}" data-j="${id}"><i>${k + 1}</i> ${t}</a>`).join('')}</nav>
