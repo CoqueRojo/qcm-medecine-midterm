@@ -1189,3 +1189,34 @@ ul.dpast{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
 .sumlist .t small.pdf b{font-weight:500;color:var(--ink);opacity:.8}
 .sumlist .t small.pdf svg{width:14px;height:14px;display:inline-block;vertical-align:-2px;margin-right:4px;fill:none;stroke:var(--cc);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .sumlist li.pt .t small.pdf{font-size:12.5px}
+
+/* chapters on the final (MIDTERMS entries with fin): yellow highlight, as in the printed guides */
+.finb{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:3px;background:#f5c518;color:#2b2200;font:600 11.5px/1.5 var(--sans);letter-spacing:.02em;vertical-align:2px;white-space:nowrap;justify-self:start}
+.chl li.fin,.chs li.fin{background:#fff7d1;box-shadow:inset 4px 0 0 #f5c518}
+.chl li.fin>a:hover{background:#fff1b3}
+.radl .finb{margin:2px 0 0}
+.cell.fin::after{content:"";position:absolute;top:3px;right:3px;width:7px;height:7px;border-radius:50%;background:#f5c518;box-shadow:0 0 0 1.5px var(--card)}
+.board .key .cell.k4{--f:0%}
+.finbox{margin:16px 0 18px;padding:14px 16px;border:1px solid #e9c64a;border-left:5px solid #f5c518;border-radius:4px;background:#fffbe6}
+.finbox .fh{margin:0 0 4px;font-size:14px;color:var(--muted)}.finbox .fh b{color:#6b5300;font-size:15px}
+.finbox>p{margin:0 0 10px}
+.finbox ul{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.finbox li a{display:inline-flex;align-items:center;gap:7px;padding:5px 10px 5px 5px;border:1px solid #e9c64a;border-radius:4px;background:var(--card);color:var(--ink);text-decoration:none;font-size:14px}
+.finbox li a:hover{border-color:#b38f00}
+.finbox .code{font:600 12px var(--sans);background:#f5c518;color:#2b2200;border-radius:3px;padding:2px 6px}
+.finbox .btn.go{background:#f5c518;border-color:#f5c518;color:#2b2200;font-weight:600}
+.finbox .btn.go:hover{background:#ffd43b;border-color:#ffd43b}
+.shead .finl{margin:0 0 6px;font-size:14px;color:var(--muted)}.shead .finl .finb{margin:0 6px 0 0}
+.shead .finl a{color:#7a5f00;font-weight:500}
+.lk.finbtn{color:#7a5f00;font-weight:600}
+a.side-fin{color:#7a5f00!important;font-weight:600}
+a.side-fin::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:#f5c518;margin-right:7px;flex:none;align-self:center}
+[data-theme=dark] .chl li.fin,[data-theme=dark] .chs li.fin{background:rgba(245,197,24,.10)}
+[data-theme=dark] .chl li.fin>a:hover{background:rgba(245,197,24,.16)}
+[data-theme=dark] .finbox{background:rgba(245,197,24,.08);border-color:rgba(245,197,24,.45)}
+[data-theme=dark] .finbox .fh b,[data-theme=dark] .shead .finl a,[data-theme=dark] .lk.finbtn,[data-theme=dark] a.side-fin{color:#f5c518!important}
+[data-theme=dark] .finbox li a{border-color:rgba(245,197,24,.45)}
+.resume.mtb.fin{border-left-color:#f5c518;background:#fffbe6}
+.resume.mtb.fin>span:first-child>b{color:#6b5300}
+[data-theme=dark] .resume.mtb.fin{background:rgba(245,197,24,.08)}
+[data-theme=dark] .resume.mtb.fin>span:first-child>b{color:#f5c518}

@@ -50,7 +50,7 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
   await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
   await p.addInitScript(() => { const T = Date.parse('2026-12-15T09:00:00+01:00'); Date.now = () => T; });
   await p.goto(URL); await p.waitForTimeout(400); await p.click('#gsign'); await p.waitForTimeout(400);
-  check('after the midterm: no banner', !(await p.isVisible('a.mtb')));
+  check('after the midterm: no banner', !(await p.isVisible('a.mtb[href="#/mt/sem1-mt-dec14"]')));
   await b.close();
   console.log(results.every(Boolean) ? 'ALL PASS' : 'SOME FAIL'); process.exit(results.every(Boolean) ? 0 : 1);
 })();
