@@ -145,6 +145,7 @@ a.door:hover{border-color:var(--sc);transform:translateY(-2px)}
 .door>b{font:600 23px var(--serif)}
 .door>span{color:var(--muted);font-size:15px}
 .door>.soon{position:absolute;top:20px;right:20px}
+.door .noexam{margin:8px 0 2px;padding:10px 12px;border-left:3px solid var(--sc);background:color-mix(in srgb,var(--sc) 7%,transparent);color:var(--muted)}
 .pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
 .pills i{font:600 12px var(--sans);font-style:normal;color:var(--sc);background:color-mix(in srgb,var(--sc) 10%,var(--card));border-radius:6px;padding:3px 7px}
 em.soon{font-style:normal;font-size:12.5px;font-weight:600;color:#7a5a12;background:var(--warntint);border-radius:4px;padding:3px 10px;white-space:nowrap;align-self:center}

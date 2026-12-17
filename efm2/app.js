@@ -502,9 +502,10 @@ const EFM2 = (() => {
     h += sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
+      const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
       h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
-        <span class="nums"><span><b>${nch}</b> chapters</span><span><b>${qs.length}</b> exam questions</span></span>${bar(st, true)}
-        <span class="small">${st.ans ? `${st.ans} done, ${ptsTxt(st.pts, st.ans)}` : 'Not started'}</span></a>`;
+        <span class="nums"><span><b>${nch}</b> chapters</span>${ngq ? `<span><b>${ngq}</b> AI questions</span>` : `<span><b>${qs.length}</b> exam questions</span>`}</span>${bar(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st, true)}
+        <span class="small">${(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st).ans ? (x => `${x.ans} done, ${ptsTxt(x.pts, x.ans)}`)(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st) : 'Not started'}</span></a>`;
     }
     $('#app').innerHTML = h + '</div>';
   }
@@ -516,26 +517,28 @@ const EFM2 = (() => {
     crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, sid)]] : [C_S3, [s.title, subLink(mid, sid)]]);
     const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
     const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid), cq = m.cq.filter(q => q.sub === sid);
+    const book = chs.some(c => (chDecks(mid, sid, c.id)[0] || {}).u === 'Page'), from = book ? 'the booklet' : 'the slides';   // History & Art: a booklet, no past paper
+    const noPaper = book && !qs.length && !nOther && gq.length;   // then the chapter list opens the AI questions
     const ncase = new Set(cq.map(q => q.case)).size, tq = (m.tq || []).filter(q => q.sub === sid), ntd = new Set(tq.map(q => q.src[0])).size, ntc = new Set(tq.filter(q => q.tdc).map(q => q.tdc)).size;
     const base = subLink(mid, sid);
     let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
       <div class="doors" style="--sc:${tc(s.color)}">
-        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
+        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>${book ? "Read the course chapter by chapter, with the prof's booklet page by page." : 'Read the course chapter by chapter, with drawings and the source lecture.'}</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
           <span class="pills">${chs.map(c => `<i class="${chReady(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
-          <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
-          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from the slides, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
-          ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
+          ${book && !qs.length && !nOther ? `<p class="small noexam">No past exam paper of ${esc(s.prof)} has been found yet, so every question below is written from the booklet.</p>` : `<a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>`}
+          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from ${from}, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from ${from}, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
+          ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
+      ${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
-      let cq = qs.filter(q => q.ch === c.id); const oq = m.q.filter(q => q.ch === c.id && q.cat === 'other');
+      let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
       const cs = qStats(cq);
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}</span><span class="n">${cq.length ? cq.length + (noPaper ? ' AI question' : onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
       const fc = finOf(mid, c.id) ? ' fin' : '';
-      h += cq.length ? `<li class="${fc.trim()}" style="--cc:${tc(s.color)}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
+      h += cq.length ? `<li class="${fc.trim()}" style="--cc:${tc(s.color)}"><a href="${base}/${noPaper ? 'practice' : 'exam'}/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -1293,7 +1296,7 @@ const EFM2 = (() => {
       const pt = points(q, perm, sel), good = pt === 1, half = pt === .5;
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
-      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : !sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points'}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
+      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : !sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points'}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div><div class="expl">
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
