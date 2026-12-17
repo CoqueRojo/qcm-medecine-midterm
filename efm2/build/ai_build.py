@@ -111,6 +111,8 @@ def main(mod):
     out = []
     for f in sorted((HERE / 'ai').glob(f'{mod}-*.txt')):
         sub = f.stem.split('-', 1)[1]
+        if sub == 'td':
+            continue  # TD cases are built by td_build.py
         assert sub in subs, f
         out += parse(f, mod, sub, chapters, dk)
     ids = [q['id'] for q in out]
