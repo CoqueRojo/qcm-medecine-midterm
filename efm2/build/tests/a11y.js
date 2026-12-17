@@ -8,7 +8,7 @@ let AXE = process.env.AXE || '';
 if (!AXE) { try { AXE = require.resolve('axe-core/axe.min.js'); } catch (e) { for (const p of ['/tmp/axe/node_modules/axe-core/axe.min.js']) if (fs.existsSync(p)) AXE = p; } }
 const FAKE = `window.EFM2Account={init(c,onUser){setTimeout(()=>onUser({uid:'u1',name:'Sam',email:'sam@example.com',photo:''}),30)},signIn(){},signOut(){},async load(){return null},async save(){}};`;
 const results = []; const check = (n, ok, i) => { results.push(!!ok); console.log((ok ? 'PASS ' : 'FAIL ') + n, i === undefined ? '' : i); };
-const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam', '#/s3/sem1/res/summary', '#/s3/sem1/res/summary/R1a', '#/radar', '#/stats', '#/dates', '#/cards', '#/s3/bioc/bc/td', '#/mt/anat3-final-mx', '#/fav', '#/sheet/bioc', '#/sheet/phy2', '#/s3/bioc/bc/summary/C2'];
+const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam', '#/s3/sem1/res/summary', '#/s3/sem1/res/summary/R1a', '#/radar', '#/stats', '#/dates', '#/cards', '#/s3/bioc/bc/td', '#/mt/anat3-final-mx', '#/fav', '#/sheet/bioc', '#/sheet/phy2', '#/s3/bioc/bc/summary/C2', '#/s3/hist', '#/s3/hist/art', '#/s3/hist/art/summary/A1'];
 (async () => {
   const b = await chromium.launch();
   if (!AXE) console.log('(axe-core not found: tap targets only)');

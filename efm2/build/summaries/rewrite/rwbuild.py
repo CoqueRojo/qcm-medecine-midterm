@@ -1,7 +1,7 @@
 """Compile a rewritten chapter (rw/<key>.txt) into efm2/sum/<key>.js.
 usage: python3 -I rwbuild.py <efm2 dir> <key> [<key> ...]
 Kept from the original chapter (git rev in ORIG, figures in figs/<key>.json): mod, sub, code, ch, title, prof, sub_t,
-src, tags, slides, radar. Everything else comes from the markup (see README.md in this folder)."""
+src, tags, slides, radar. A new chapter with no original gives these in one line "@meta {json}". Everything else comes from the markup (see README.md in this folder)."""
 import html, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -125,18 +125,23 @@ def cloze(t):
     return f, inl(a), x
 
 def build(efm2, key):
-    o = orig(efm2, key)
-    figs = json.load(open(os.path.join(HERE, 'figs', key + '.json'), encoding='utf-8'))
+    txt = open(os.path.join(HERE, 'rw', key + '.txt'), encoding='utf-8').read()
+    # a chapter written from scratch (History and Art, Dec 2026) has no original: its fixed fields come from one
+    # line "@meta {json}" (mod, sub, code, ch, title, prof, sub_t, src, tags, slides, radar) and it has no figures
+    meta = next((json.loads(a) for f, a, l in parse(txt) if f == 'meta'), None)
+    o = dict(meta, figs=[]) if meta is not None else orig(efm2, key)
+    ff = os.path.join(HERE, 'figs', key + '.json')
+    figs = json.load(open(ff, encoding='utf-8')) if os.path.exists(ff) else {}
     extra_f = os.path.join(HERE, 'newfigs', key + '.json')
     if os.path.exists(extra_f): figs.update(json.load(open(extra_f, encoding='utf-8')))
     B = Body(figs, key)
     d = {k: o[k] for k in KEEP if k in o}
     d.update(dict(where='', figs=[B.fig(f'F{k}') for k in range(len(o['figs']))], story=[], chain_t='', chain=[], picture='', cya=[], prof_said=o.get('prof_said', []),
                   goal='', secs=[], extra=[], memo='', trap='', in3='', cards=[]))
-    txt = open(os.path.join(HERE, 'rw', key + '.txt'), encoding='utf-8').read()
     for f, arg, lines in parse(txt):
         body = lambda: B.render([(i, t) for i, t in lines])
-        if f == 'where': d['where'] = inl(arg)
+        if f == 'meta': continue
+        elif f == 'where': d['where'] = inl(arg)
         elif f == 'figs': d['figs'] = [B.fig(x.strip()) for x in arg.split(',') if x.strip()] if arg != 'none' else []
         elif f == 'story':
             cur = None

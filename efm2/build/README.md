@@ -20,7 +20,7 @@ Key status: `off` = official key, `sl` = no official key (answer from the slides
   If the saved progress takes more than 6 s to load, the site opens anyway and merges it when it arrives.
 - Cache: `index.html` sets `window.EFM2_V` and adds `?v=` to every file. Change that date when you publish a change, so phones fetch the new files.
 - Phone zoom: no field under 16 px on touch screens (iPhone zooms in), `touch-action: manipulation` (no zoom on a double tap), `overflow-x: clip` on the page.
-- Tests (`build/tests/`, Playwright, sign-in faked by replacing `vendor/account.js` and `firebase-config.js`; old tests block the service worker): `accounts.js` and `two-devices.js` (two accounts, two devices), `friend.js` (a new person on a phone: app browsers, blocked pop-up, slow network, chapters without questions, old saved data, 360 px screens), `resume.js`, `reset.js`, `points.js`, `result.js` (exam button, blank answers), `plan.js`, `cards.js`, `history.js`, `offline.js`, `favs.js` (home, daily goal, favourites, my cards), `lazy.js` (loading by module, formulas sheet), `a11y.js` (axe-core WCAG A/AA and 44 px tap targets; `npm i axe-core` or `AXE=/path/axe.min.js`), `sidebar.js`, `slides.js`, `videos.js`, `sumsrc.js`, `td.js`, `ai.js`, `final.js`, `midterm.js`.
+- Tests (`build/tests/`, Playwright, sign-in faked by replacing `vendor/account.js` and `firebase-config.js`; old tests block the service worker): `accounts.js` and `two-devices.js` (two accounts, two devices), `friend.js` (a new person on a phone: app browsers, blocked pop-up, slow network, chapters without questions, old saved data, 360 px screens), `resume.js`, `reset.js`, `points.js`, `result.js` (exam button, blank answers), `plan.js`, `cards.js`, `history.js`, `offline.js`, `favs.js` (home, daily goal, favourites, my cards), `lazy.js` (loading by module, formulas sheet), `a11y.js` (axe-core WCAG A/AA and 44 px tap targets; `npm i axe-core` or `AXE=/path/axe.min.js`), `sidebar.js`, `slides.js`, `videos.js`, `sumsrc.js`, `td.js`, `ai.js`, `final.js`, `midterm.js`, `hist.js` (History & Art: booklet pages, AI questions).
 
 # Loading by module (lot 3, December 2026)
 
@@ -29,3 +29,11 @@ Key status: `off` = official key, `sl` = no official key (answer from the slides
 # Formulas and normal values (lot 3)
 
 `build/sheets/sheets.txt` (written by hand from the summaries) → `python3 build/sheets/build.py` → `sheets.js`. The script stops if a number of the sheet is not in the summary of its chapter (`sum/<module>-<sub>-<chapter>.js`). Page: `#/sheet/bioc`, `#/sheet/phy2`.
+
+# History and Art of Medicine (lot 4, December 2026)
+
+Pr M. Fourtassi gives two booklets, not slides, and no past paper of hers has been found, so the module has summaries and AI questions only.
+- `hist_build.py` (run from `efm2/`): writes `data/hist.js` (subs `his` and `art`, chapters with their booklet pages) and adds `hist-his` / `hist-art` to `sum/ready.js`. With the two PDFs as arguments it also renders the pages to `slides/hist-book/` and `slides/hist-art/` (WebP) and adds the two decks to `slides/decks.js` with `nd:1` (no Drive link) and `u:'Page'` (the viewer says "Page N / n").
+- Summaries: `summaries/rewrite/rw/hist-*.txt` start with a `@meta {json}` line (no older summary to keep fields from), then `rwbuild.py` as usual; `src.pages` gives the booklet pages, written in the lists by `srcmap.py`.
+- AI questions: `ai/hist-his.txt`, `ai/hist-art.txt` (`STYLE from the booklet`, `S:` = booklet pages) → `python3 ai_build.py hist`.
+- In `app.js`, a sub whose deck is in pages shows "Booklet" instead of "Slides", hides the Exam radar part when it is empty, and, with no past paper, hides the exam door and lets the chapter list open the AI questions.

@@ -6,7 +6,7 @@ const EFM2 = (() => {
     { id: 'phy2', title: 'Physiology 2', short: 'Physiology 2', date: '2027-01-08T11:00:00+01:00', subs: 'Bioenergetics · Renal · Muscle · Neurophysiology', color: '#6e4a2e' },
     { id: 'sem1', title: 'Semiology 1', short: 'Semiology 1', date: '2027-01-12T11:00:00+01:00', subs: 'Respiratory · Cardiovascular · Endocrine · Digestive', color: '#a3245c' },
     { id: 'bioc', title: 'Clinical Biochemistry', short: 'Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
-    { id: 'hist', title: 'History and Art of Medicine', short: 'History', date: '2027-01-18T11:00:00+01:00', subs: 'No content yet', color: '#5f6b73' },
+    { id: 'hist', title: 'History and Art of Medicine', short: 'History & Art', date: '2027-01-18T11:00:00+01:00', subs: 'History of Medicine · Art & Medicine', color: '#7d5a1a' },
   ];
   const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'AI questions in the prof\'s style', cas: 'Clinical cases', td: 'TD (tutorials)' };
   const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Written by AI · answer checked on the slides'], td: ['off', 'Answer from the TD correction'] };
@@ -225,7 +225,7 @@ const EFM2 = (() => {
   }
   /* the AI questions, clinical cases and TD of a module (data/ai-<module>.js, data/td-<module>.js: about 1 MB in all) load
      only when that module is opened (lot 3, Dec 2026), not with the home page; the prof questions load with the page */
-  const EXTRA = { anat3: ['ai-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1'], bioc: ['ai-bioc', 'td-bioc'] };
+  const EXTRA = { anat3: ['ai-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1'], bioc: ['ai-bioc', 'td-bioc'], hist: ['ai-hist'] };
   const _xp = {}, _xd = {}, _xf = {};   // loading, loaded, failed (offline: tried again once back online)
   const extraOk = mid => !EXTRA[mid] || !!_xd[mid];
   function needMod(mid) {
@@ -502,9 +502,10 @@ const EFM2 = (() => {
     h += sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
+      const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
       h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
-        <span class="nums"><span><b>${nch}</b> chapters</span><span><b>${qs.length}</b> exam questions</span></span>${bar(st, true)}
-        <span class="small">${st.ans ? `${st.ans} done, ${ptsTxt(st.pts, st.ans)}` : 'Not started'}</span></a>`;
+        <span class="nums"><span><b>${nch}</b> chapters</span>${ngq ? `<span><b>${ngq}</b> AI questions</span>` : `<span><b>${qs.length}</b> exam questions</span>`}</span>${bar(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st, true)}
+        <span class="small">${(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st).ans ? (x => `${x.ans} done, ${ptsTxt(x.pts, x.ans)}`)(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st) : 'Not started'}</span></a>`;
     }
     $('#app').innerHTML = h + '</div>';
   }
@@ -516,26 +517,28 @@ const EFM2 = (() => {
     crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, sid)]] : [C_S3, [s.title, subLink(mid, sid)]]);
     const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
     const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid), cq = m.cq.filter(q => q.sub === sid);
+    const book = chs.some(c => (chDecks(mid, sid, c.id)[0] || {}).u === 'Page'), from = book ? 'the booklet' : 'the slides';   // History & Art: a booklet, no past paper
+    const noPaper = book && !qs.length && !nOther && gq.length;   // then the chapter list opens the AI questions
     const ncase = new Set(cq.map(q => q.case)).size, tq = (m.tq || []).filter(q => q.sub === sid), ntd = new Set(tq.map(q => q.src[0])).size, ntc = new Set(tq.filter(q => q.tdc).map(q => q.tdc)).size;
     const base = subLink(mid, sid);
     let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
       <div class="doors" style="--sc:${tc(s.color)}">
-        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>Read the course chapter by chapter, with drawings and the source lecture.</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
+        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>${book ? "Read the course chapter by chapter, with the prof's booklet page by page." : 'Read the course chapter by chapter, with drawings and the source lecture.'}</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
           <span class="pills">${chs.map(c => `<i class="${chReady(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
         <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
-          <a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>
-          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from the slides, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from the slides, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
-          ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
+          ${book && !qs.length && !nOther ? `<p class="small noexam">No past exam paper of ${esc(s.prof)} has been found yet, so every question below is written from the booklet.</p>` : `<a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>`}
+          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from ${from}, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from ${from}, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
+          ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
+      ${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
-      let cq = qs.filter(q => q.ch === c.id); const oq = m.q.filter(q => q.ch === c.id && q.cat === 'other');
+      let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
       const cs = qStats(cq);
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}</span><span class="n">${cq.length ? cq.length + (onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
+      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}</span><span class="n">${cq.length ? cq.length + (noPaper ? ' AI question' : onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
       const fc = finOf(mid, c.id) ? ' fin' : '';
-      h += cq.length ? `<li class="${fc.trim()}" style="--cc:${tc(s.color)}"><a href="${base}/exam/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
+      h += cq.length ? `<li class="${fc.trim()}" style="--cc:${tc(s.color)}"><a href="${base}/${noPaper ? 'practice' : 'exam'}/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
     }
     $('#app').innerHTML = h + '</ul>';
   }
@@ -554,7 +557,7 @@ const EFM2 = (() => {
     // a TD question: its first lecture slide (the TD slides and other decks are not in the course panel)
     if (q.cat === 'td') { const ds = chDecks(q.mod, q.sub, q.ch).map(d => d.d), x = ((q.img || {}).sls || []).map(x => /slides\/([^/]+)\/(\d+)\.webp$/.exec(x.p)).find(m => m && ds.includes(m[1])); return x ? +x[2] : 0; }
     const t = [q.e, q.ref].concat(((q.img || {}).sls || []).map(x => x.cap)).join(' ');
-    const m = /\bslides?\s*(\d{1,3})/i.exec(t || ''); return m ? +m[1] : 0;
+    const m = /\b(?:slides?|pages?)\s*(\d{1,3})/i.exec(t || ''); return m ? +m[1] : 0;
   }
   const driveView = id => 'https://drive.google.com/file/d/' + id + '/view';
   const driveGet = id => 'https://drive.google.com/uc?export=download&id=' + id;
@@ -566,15 +569,16 @@ const EFM2 = (() => {
     st.k = Math.min(st.k || 0, decks.length - 1);
     const nm = x => x.f.replace(/\.(pdf|pptx)$/i, '');
     const url = (d, i) => `slides/${d.d}/${i}.webp`;
+    const U = d => d.u || 'Slide';   // a booklet counts pages
     let img, stage, range, num, prevB, nextB, tok = 0, slow;
     const build = () => {
       const d = decks[st.k]; st.i = Math.max(1, Math.min(d.n, +st.i || 1));
       el.innerHTML = `<div class="sv">
         <div class="sv-top">${decks.length > 1 ? `<select class="sv-pick" aria-label="Lecture">${decks.map((x, k) => `<option value="${k}" ${k === st.k ? 'selected' : ''}>${esc(nm(x))}</option>`).join('')}</select>` : `<b class="sv-f" title="${esc(nm(d))}">${esc(nm(d))}</b>`}
-          <span class="sp"></span><a class="sv-l" href="${driveView(d.id)}" target="_blank" rel="noopener">Open on Drive</a><a class="sv-l" href="${driveGet(d.id)}" target="_blank" rel="noopener">Download</a></div>
+          <span class="sp"></span>${d.nd ? '' : `<a class="sv-l" href="${driveView(d.id)}" target="_blank" rel="noopener">Open on Drive</a><a class="sv-l" href="${driveGet(d.id)}" target="_blank" rel="noopener">Download</a>`}</div>
         <div class="sv-stage" title="Tap to see the slide full screen"><img alt="" draggable="false"><span class="sv-msg" hidden></span></div>
         <div class="sv-bar"><button class="sv-b" type="button" data-sv="-1" aria-label="Previous slide">‹</button>
-          <input type="range" min="1" max="${d.n}" value="${st.i}" aria-label="Go to slide"><span class="sv-n">Slide <b>${st.i}</b> / ${d.n}</span>
+          <input type="range" min="1" max="${d.n}" value="${st.i}" aria-label="Go to ${U(d).toLowerCase()}"><span class="sv-n">${U(d)} <b>${st.i}</b> / ${d.n}</span>
           <button class="sv-b" type="button" data-sv="1" aria-label="Next slide">›</button><button class="sv-b sv-fs" type="button" aria-label="Full screen">⤢</button></div></div>`;
       img = el.querySelector('.sv-stage img'); stage = el.querySelector('.sv-stage'); range = el.querySelector('input[type=range]');
       num = el.querySelector('.sv-n b'); prevB = el.querySelector('[data-sv="-1"]'); nextB = el.querySelector('[data-sv="1"]');
@@ -592,7 +596,7 @@ const EFM2 = (() => {
       const msg = stage.querySelector('.sv-msg');
       clearTimeout(slow); slow = setTimeout(() => { if (my === tok) stage.classList.add('busy'); }, 180);
       const im = new Image();
-      im.onload = () => { if (my !== tok) return; clearTimeout(slow); img.src = src; img.alt = `Slide ${st.i} of ${nm(d)}`; stage.classList.remove('busy'); msg.hidden = true; };
+      im.onload = () => { if (my !== tok) return; clearTimeout(slow); img.src = src; img.alt = `${U(d)} ${st.i} of ${nm(d)}`; stage.classList.remove('busy'); msg.hidden = true; };
       im.onerror = () => { if (my !== tok) return; clearTimeout(slow); stage.classList.remove('busy'); msg.hidden = false; msg.textContent = 'This slide did not load. Check the connection, or open the lecture on Drive.'; };
       im.src = src;
       for (const j of [st.i + 1, st.i - 1]) if (j >= 1 && j <= d.n) { const x = new Image(); x.src = url(d, j); }   // the next and the previous are ready before the tap
@@ -607,7 +611,7 @@ const EFM2 = (() => {
         <div class="svfs-img"><img alt="" draggable="false"></div>
         <div class="svfs-bar"><button class="sv-b" type="button" data-f="-1" aria-label="Previous slide">‹</button><button class="sv-b" type="button" data-f="1" aria-label="Next slide">›</button></div>`;
       document.body.appendChild(o); document.body.classList.add('fs-open');
-      FS = { owner: el, o, draw: () => { const d = decks[st.k]; o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = `Slide ${st.i} / ${d.n}`;
+      FS = { owner: el, o, draw: () => { const d = decks[st.k]; o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = `${U(d)} ${st.i} / ${d.n}`;
         o.querySelector('[data-f="-1"]').disabled = st.i <= 1; o.querySelector('[data-f="1"]').disabled = st.i >= d.n; } };
       o.querySelector('.svfs-x').onclick = closeFull;
       o.querySelector('[data-f="-1"]').onclick = () => go(st.i - 1); o.querySelector('[data-f="1"]').onclick = () => go(st.i + 1);
@@ -727,7 +731,7 @@ const EFM2 = (() => {
   const SUMSRC = window.EFM2_SUMSRC || {};
   function srcLine(mid, sid, keys, withFile) {
     const l = keys.map(k => SUMSRC[mid + '-' + sid + '-' + k]).filter(Boolean); if (!l.length) return '';
-    const e = l[0], sl = l.length === 1 && e.s ? 'slides ' + e.s : '';
+    const e = l[0], sl = l.length === 1 && e.s ? (e.pg ? 'pages ' : 'slides ') + e.s : '';
     if (!withFile) return sl ? `<small class="pdf">${esc(sl)}</small>` : '';
     return `<small class="pdf"><b>${IC.pdf}${esc(e.f)}</b>${sl ? ' · ' + esc(sl) : ''}${e.n ? ' · ' + esc(e.n) : ''}</small>`;
   }
@@ -785,10 +789,11 @@ const EFM2 = (() => {
     const own = Object.entries(DECKS).filter(([id, x]) => x.c.includes(key)).map(([id, x]) => Object.assign({ id }, x));
     const sdecks = own.length ? own : chDecks(d.mod, d.sub, cid);
     const svids = chVids(d.mod, d.sub, cid);
-    const parts = [['u', 'Understand'], ['w', 'Video'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length));
+    const book = sdecks.length && sdecks[0].u === 'Page';   // History and Art: the prof's booklet, page by page
+    const parts = [['u', 'Understand'], ['w', 'Video'], ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : ''}<h1>${d.title}</h1>
-        <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
+        <p class="src">Source: ${d.src.url ? `<a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>` : esc(d.src.file)}${d.src.pages ? `, pages ${esc(d.src.pages)}` : d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
       <nav class="snav" aria-label="Parts of the chapter">${parts.map(([id, t], k) => `<a href="#${id}" data-j="${id}"><i>${k + 1}</i> ${t}</a>`).join('')}</nav>
@@ -801,18 +806,18 @@ const EFM2 = (() => {
         <div class="story">${d.story.map(([t, x], k) => `<div class="stp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
         ${d.picture || d.cya.length ? `<div class="duo${d.picture && d.cya.length ? '' : ' one'}">${d.picture ? `<div class="pic"><h3 class="lb">Picture it</h3><p>${d.picture}</p></div>` : ''}
           ${d.cya.length ? `<div class="cya"><h3 class="lb">Can you answer?</h3><ol>${d.cya.map(q => `<li>${q}</li>`).join('')}</ol><p class="small">The answers are in the summary below.</p></div>` : ''}</div>` : ''}
-        ${(d.prof_said || []).length ? `<div class="prof"><h3 class="lb">On the slides, the prof stressed</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
+        ${(d.prof_said || []).length ? `<div class="prof"><h3 class="lb">${book ? 'In the booklet, the prof stressed' : 'On the slides, the prof stressed'}</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
       ${svids.length ? `<section id="w" class="part"><h2 class="ph">Video lesson</h2><p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p><div id="vview"></div></section>` : ''}
-      ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">Course slides</h2><p class="lead">The prof's lecture, slide by slide. Use the arrows, swipe, or the slider. You can also open it on Drive or download it.</p><div id="sview"></div></section>` : ''}
-      <section id="x" class="part"><h2 class="ph">Exam radar</h2>
+      ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">${book ? 'Course booklet' : 'Course slides'}</h2><p class="lead">${book ? "The prof's booklet, page by page, opened at this chapter. Use the arrows, swipe, or the slider." : "The prof's lecture, slide by slide. Use the arrows, swipe, or the slider. You can also open it on Drive or download it."}</p><div id="sview"></div></section>` : ''}
+      ${book && !radar.length && !cq.length ? '' : `<section id="x" class="part"><h2 class="ph">Exam radar</h2>
         <p class="lead">What the profs' papers asked on this chapter, most asked first. The bar is the number of past questions on that point.</p>
         ${rsorted.length ? `<ol class="radar">${rsorted.map(r => `<li class="${r.n ? '' : 'nn'}"><span class="rb" style="--w:${r.n ? Math.max(8, Math.round(100 * r.n / rmax)) : 0}%"><b>${r.n ? r.n + '×' : esc(r.tag || 'new')}</b></span><div><p>${r.t}</p>${r.s ? `<span class="rs">${esc(r.s)}</span>` : ''}</div></li>`).join('')}</ol>` : '<p class="small">No hot list for this chapter.</p>'}
         <div class="papers"><b>${cq.length ? `${cq.length} prof exam question${cq.length > 1 ? 's' : ''} on ${d.ch ? 'chapter ' : ''}${esc(cid)}` : 'No prof question on this chapter in the papers we have yet'}</b>
           ${plist.length ? `<p>${plist.map(([p, n]) => `<span class="pp">${esc(p)} <i>${n}</i></span>`).join('')}</p>` : ''}
           ${cq.length ? `<a class="mini" href="${base}/exam/${encodeURIComponent(cid)}">Practise them</a>` : ''}</div>
-      </section>
+      </section>`}
       <section id="s" class="part"><h2 class="ph">Summary</h2>
         ${d.goal ? `<p class="goal"><b>After this summary you can</b> ${d.goal}</p>` : ''}
         ${d.hot ? `<div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>` : ''}
@@ -858,7 +863,7 @@ const EFM2 = (() => {
     bindFav(app.querySelector('.shead'));
     if (svids.length) vidPlayer($('#vview'), svids, 0);
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
-    if (sdecks.length) { const m0 = /slides (\d+)\s*[–-]/.exec(d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
+    if (sdecks.length) { const m0 = /(?:slides|pages) (\d+)\s*[–-]/.exec((d.src && d.src.pages ? 'pages ' + d.src.pages : '') || d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
   }
 
@@ -1291,12 +1296,12 @@ const EFM2 = (() => {
       const pt = points(q, perm, sel), good = pt === 1, half = pt === .5;
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
-      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : !sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points'}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${KS[q.ks][1]}</span></div><div class="expl">
+      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : !sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points'}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div><div class="expl">
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
         <div class="small src">${q.cat === 'td' ? esc(q.src[0]) : esc(s.title) + ' · ' + esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
-        ${slideRef(q) && chDecks(q.mod, q.sub, q.ch).length ? `<button class="sv-l slbtn" data-slide="${slideRef(q)}">Open slide ${slideRef(q)} of the course</button>` : ''}
+        ${slideRef(q) && chDecks(q.mod, q.sub, q.ch).length ? `<button class="sv-l slbtn" data-slide="${slideRef(q)}">${chDecks(q.mod, q.sub, q.ch)[0].u === 'Page' ? `Open page ${slideRef(q)} of the booklet` : `Open slide ${slideRef(q)} of the course`}</button>` : ''}
         ${q.img ? `<details class="im"><summary>${q.cat === 'td' ? ((q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' slides: TD correction and course' : 'Show the TD correction slide') : q.img.og ? 'Show the original question and the course slide' : (q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' course slides' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
       </div>`;
     }
