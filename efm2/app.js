@@ -45,8 +45,9 @@ const EFM2 = (() => {
     if (SESS && (typeof SESS !== 'object' || !Array.isArray(SESS.ids))) SESS = null;
     if (SESS) { SESS.perm = SESS.perm || {}; SESS.sel = SESS.sel || {}; SESS.chk = SESS.chk || {}; SESS.i = Math.min(Math.max(0, +SESS.i || 0), Math.max(0, SESS.ids.length - 1)); }
     if (!S.q || typeof S.q !== 'object') S.q = {}; if (!Array.isArray(S.ex)) S.ex = []; if (!S.pref || typeof S.pref !== 'object') S.pref = {};
+    try { localStorage.removeItem('efm2-sync'); } catch (e) { }   // the old jsonblob sync code (page removed on 17 Dec 2026)
   }
-  let _st, _ac = null, _acAt = 0;
+  let _ac = null, _acAt = 0;
   // one account save soon: an earlier one already planned is kept, a later one is brought forward
   function pushSoon(ms) {
     if (!USER || !USER.uid) return;
@@ -56,7 +57,6 @@ const EFM2 = (() => {
   }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
-    if (syncId()) { clearTimeout(_st); _st = setTimeout(() => pushCloud(true), 1500); }
     pushSoon(1200);
   }
   // the session (the QCM in progress or the last one done) goes with the account too: another device opens it where it stopped
@@ -1292,50 +1292,8 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
     const b = $('#reset');
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
-      S = { q: {}, ex: [], pref: S.pref }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
-  }
-
-  /* ---------- cloud sync (same service as the midterm site, separate code) ---------- */
-  const API = 'https://jsonblob.com/api/jsonBlob';
-  function syncId() { try { return localStorage.getItem('efm2-sync') || ''; } catch (e) { return ''; } }
-  function pack() { return { app: 'efm2', S, t: Date.now() }; }
-  function unpack(d) { if (!d || !d.S || !d.S.q) throw 0; S = Object.assign({ q: {}, ex: [], pref: {} }, d.S); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
-  async function pushCloud(silent) {
-    const id = syncId(), body = JSON.stringify(pack());
-    try {
-      if (id) { const r = await fetch(API + '/' + id, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body }); if (!r.ok) throw 0; return id; }
-      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body }); if (!r.ok) throw 0;
-      const nid = r.headers.get('x-jsonblob-id') || (r.headers.get('location') || '').split('/').pop(); if (!nid) throw 0;
-      localStorage.setItem('efm2-sync', nid); return nid;
-    } catch (e) { if (!silent) msg('Cloud save failed. Use the backup code instead.'); return null; }
-  }
-  async function pullCloud(id) {
-    try { const r = await fetch(API + '/' + id.trim(), { headers: { 'Accept': 'application/json' } }); if (!r.ok) throw 0; unpack(await r.json()); localStorage.setItem('efm2-sync', id.trim()); msg('Progress loaded ✔'); return true; }
-    catch (e) { msg('Code not found, or no internet.'); return false; }
-  }
-  function msg(t) { const el = $('#syncmsg'); if (el) el.textContent = t; }
-  function syncView() {
-    setNav('sync');
-    const id = syncId();
-    $('#app').innerHTML = `<div class="card"><h1 style="font-size:24px;margin-bottom:8px">☁️ Use my progress on another device</h1>
-      <p class="small" id="syncmsg" style="color:var(--acc);font-weight:600"></p>
-      <h3 style="margin:14px 0 6px">1. Sync code (automatic)</h3>
-      ${id ? `<p>Your sync code:</p><div style="font:700 20px monospace;background:#eef0f5;padding:12px;border-radius:10px;word-break:break-all">${esc(id)}</div>
-        <p class="small">Each answer is saved online automatically. On the other device: open this site → ☁️ Sync → paste the code → Load.</p>
-        <div class="row"><button class="btn" id="cp">📋 Copy code</button><button class="btn pri" id="up">⬆ Save now</button></div>`
-        : `<button class="btn pri" id="mk">Create my sync code</button>`}
-      <p style="margin-top:16px"><b>Already have a code?</b></p><input class="txt" id="sc" placeholder="Paste your sync code"><button class="btn pri" style="margin-top:8px" id="ld">⬇ Load my progress</button>
-      <h3 style="margin:22px 0 6px">2. Backup code (works offline)</h3><p class="small">Copy it, send it to yourself, paste it on the other device.</p>
-      <button class="btn" id="bk1">📋 Copy backup code</button>
-      <textarea class="txt" id="bk" style="height:80px;margin-top:10px" placeholder="Paste a backup code here"></textarea><button class="btn" style="margin-top:8px" id="bk2">⬇ Restore backup</button>
-      <p class="small" style="margin-top:16px">This code is separate from the one of the midterm site.</p></div>`;
-    const on = (s, f) => { const e = $(s); if (e) e.onclick = f; };
-    on('#cp', () => { navigator.clipboard.writeText(id); msg('Copied ✔'); });
-    on('#up', () => pushCloud().then(x => x && msg('Saved ✔')));
-    on('#mk', () => pushCloud().then(x => x && syncView()));
-    on('#ld', () => pullCloud($('#sc').value).then(x => x && syncView()));
-    on('#bk1', () => { navigator.clipboard.writeText(btoa(unescape(encodeURIComponent(JSON.stringify(pack()))))); msg('Backup code copied ✔'); });
-    on('#bk2', () => { try { unpack(JSON.parse(decodeURIComponent(escape(atob($('#bk').value.trim()))))); save(); msg('Progress restored ✔'); } catch (e) { msg('Invalid code'); } });
+      // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
+      S = { q: {}, ex: [], pref: S.pref, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
@@ -1350,8 +1308,13 @@ const EFM2 = (() => {
   function mergeProgress(cloud, keepSess) {
     const c = cloudS(cloud);
     if (!c || typeof c !== 'object') return;
+    // a reset on any device: both copies lose what is older than it, and the date stays with the progress
+    const r0 = Math.max(+S.r0 || 0, +c.r0 || 0);
+    if (r0) {
+      S.r0 = r0; dropBefore(S, r0); dropBefore(c, r0);
+      if (SESS && (SESS.t || SESS.start || 0) < r0) { SESS = null; try { localStorage.removeItem(SKEY); } catch (e) { } }
+    }
     // per question, the copy changed last wins (t = last answer, ts = last star change)
-    const tm = x => Math.max(x.t || 0, x.ts || 0);
     for (const [id, r] of Object.entries(c.q || {})) { const l = S.q[id]; if (!l || tm(r) > tm(l)) S.q[id] = r; }
     const seen = new Set(S.ex.map(e => e.t)); for (const e of c.ex || []) if (!seen.has(e.t)) S.ex.push(e);
     S.ex.sort((x, y) => x.t - y.t);
@@ -1361,12 +1324,21 @@ const EFM2 = (() => {
     S.sum = S.sum || {}; for (const [k, r] of Object.entries(c.sum || {})) { const l = S.sum[k]; if (!l || (r.t || 0) > (l.t || 0)) S.sum[k] = r; }
     return keepSess ? false : mergeSess(cloud);
   }
+  // everything dated before a reset (r0): answers and stars, exams, the answer log, summary marks and flashcards
+  const tm = x => Math.max(x.t || 0, x.ts || 0);
+  function dropBefore(o, r0) {
+    if (o.q && typeof o.q === 'object') for (const [id, r] of Object.entries(o.q)) if (!r || tm(r) < r0) delete o.q[id];
+    if (Array.isArray(o.ex)) o.ex = o.ex.filter(e => e && (e.t || 0) >= r0);
+    if (Array.isArray(o.log)) o.log = o.log.filter(x => Array.isArray(x) && x[0] >= r0);
+    if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
+  }
   // the last QCM used on any device (field X): the one touched last wins. True when this device takes it.
   function mergeSess(cloud) {
     if (!cloud || typeof cloud.X !== 'string') return false;
     let x = null; try { x = JSON.parse(cloud.X); } catch (e) { return false; }
     if (!x || typeof x !== 'object' || !Array.isArray(x.ids) || !x.ids.length) return false;
     if (SESS && (SESS.t || 0) >= (x.t || 0)) return false;
+    if ((x.t || x.start || 0) < (+S.r0 || 0)) return false;   // a QCM from before a reset
     x.perm = x.perm || {}; x.sel = x.sel || {}; x.chk = x.chk || {}; x.i = Math.min(Math.max(0, +x.i || 0), x.ids.length - 1);
     x.course = SESS ? SESS.course : x.course;   // the course panel is a choice of this screen
     SESS = x; try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { }
@@ -1441,9 +1413,9 @@ const EFM2 = (() => {
     try {
       const cloud = await window.EFM2Account.load(uid);
       if (!USER || USER.uid !== uid) return;
-      const before = JSON.stringify(S.q);
+      const before = JSON.stringify(S.q), had = SESS;
       const took = mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
-      if (location.hash.startsWith('#/q')) { if (took) { PANEL = null; qView(); } }
+      if (location.hash.startsWith('#/q')) { if (took || SESS !== had) { PANEL = null; qView(); } }
       else if (took || JSON.stringify(S.q) !== before) route();
     } catch (e) { }
   }
@@ -1464,7 +1436,6 @@ const EFM2 = (() => {
       clearTimeout(_ac);
       pushAccount().finally(() => { forgetDevice(); window.EFM2Account.signOut(); });
     };
-    const ns = $('#navsync'); if (ns) ns.hidden = !!USER.uid;
     const sb = $('#savebtn'); if (sb) { sb.hidden = !USER.uid; sb.onclick = saveNow; }
   }
   function forgetDevice() {
@@ -1514,7 +1485,6 @@ const EFM2 = (() => {
     cal: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2.5M13.5 14H16M8 17h2.5"/>',
     hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
-    sync: '<path d="M5 12a7 7 0 0 1 12-4.9L19 9M19 4.5V9h-4.5M19 12a7 7 0 0 1-12 4.9L5 15M5 19.5V15h4.5"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
   const SIDE_OPEN = new Set();   // modules the person opened in the menu
@@ -1529,8 +1499,7 @@ const EFM2 = (() => {
     if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;
     h += `<a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
-      <a href="#/stats">${sic('chart')}<span>My progress</span></a>
-      ${USER && !USER.uid ? `<a href="#/sync">${sic('sync')}<span>Sync</span></a>` : ''}</nav>
+      <a href="#/stats">${sic('chart')}<span>My progress</span></a></nav>
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
     const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
@@ -1653,7 +1622,6 @@ const EFM2 = (() => {
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
-      else if (a === 'sync') { crumbs([['Sync', '#/sync']]); syncView(); }
       else if (a === 'radar') radar(b);
       else if (a === 'dates') datesView();
       else home();

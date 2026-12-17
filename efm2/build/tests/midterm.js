@@ -30,9 +30,11 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
     await p.screenshot({ path: `/tmp/mt-q-${dev.replace(/ /g, '')}.png` });
     // ticking RX adds the old questions
     await p.goto(URL + '#/mt/sem1-mt-dec14'); await p.waitForTimeout(500);
+    // the number shown on the RX row (15 since the re-check of 14 Dec 2026, it was 24 before): not written here, so the test follows the data
+    const rxN = +/(\d+)/.exec(await p.textContent('li[data-ch=RX] .n'))[1];
     await p.click('li[data-ch=RX]'); await p.waitForTimeout(300);
     const start2 = await p.textContent('[data-go=practice]');
-    check(dev + ': RX adds 24 questions', (+/(\d+)/.exec(start2)[1]) - (+/(\d+)/.exec(start)[1]) === 24, start + ' -> ' + start2);
+    check(dev + ': RX adds its questions', rxN > 0 && (+/(\d+)/.exec(start2)[1]) - (+/(\d+)/.exec(start)[1]) === rxN, rxN + ' q: ' + start + ' -> ' + start2);
     // the Semiology 1 hub and the respiratory sub-module still work
     await p.goto(URL + '#/s3/sem1'); await p.waitForTimeout(400);
     check(dev + ': module hub banner', await p.isVisible('a.mtb'));
