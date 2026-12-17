@@ -9,7 +9,7 @@ const FAKE = `window.EFM2Account={init(c,onUser){setTimeout(()=>onUser({uid:'u1'
    if(nested(d,false)) throw new Error('Nested arrays are not supported'); await window.__save(uid,JSON.parse(JSON.stringify(d)))}};`;
 const results = []; const check = (n, ok, i) => { results.push(ok); console.log((ok ? 'PASS ' : 'FAIL ') + n, i == null ? '' : i); };
 async function device(b, name, vp) {
-  const ctx = await b.newContext({ viewport: vp });
+  const ctx = await b.newContext({ serviceWorkers: 'block', ...({ viewport: vp }) });
   await ctx.exposeFunction('__load', uid => STORE[uid] || null);
   await ctx.exposeFunction('__save', (uid, d) => { STORE[uid] = d; SAVES++; });
   await ctx.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={projectId:"x"};' }));

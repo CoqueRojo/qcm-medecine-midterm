@@ -12,7 +12,7 @@ const FAKE = `window.EFM2Account={init(c,onUser){setTimeout(()=>onUser({uid:'u1'
 const results = []; const check = (n, ok, i) => { results.push(!!ok); console.log((ok ? 'PASS ' : 'FAIL ') + n, i === undefined ? '' : i); };
 const errs = [];
 async function device(b, name, dev) {
-  const ctx = await b.newContext(dev ? { ...devices[dev] } : { viewport: { width: 1440, height: 900 } });
+  const ctx = await b.newContext({ serviceWorkers: 'block', ...(dev ? { ...devices[dev] } : { viewport: { width: 1440, height: 900 } }) });
   await ctx.exposeFunction('__load', uid => STORE[uid] || null);
   await ctx.exposeFunction('__save', (uid, d) => { STORE[uid] = d; WRITES++; });
   await ctx.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={projectId:"x"};' }));
@@ -121,6 +121,7 @@ async function reset(p) {
   await pc.screenshot({ path: `${SHOTS}/reset-pc-stats.png` });
 
   // ---- 2. a device that kept an old QCM on #/q: the reset done elsewhere closes it ----
+  for (const x of [pc, tab, phone]) await x.context().close();   // the pages of part 1 would keep saving into the same account
   STORE = {};
   const a = await device(b, 'PC-2'), c = await device(b, 'iPad-2', 'iPad (gen 7)');
   await a.goto(URL + '#/s3/bioc/bc/exam/C1'); await a.waitForTimeout(1200);
@@ -134,6 +135,7 @@ async function reset(p) {
   await a.screenshot({ path: `${SHOTS}/reset-pc-old-qcm.png` });
 
   // ---- 3. an account saved before this version (no reset date): nothing is dropped ----
+  for (const x of [a, c]) await x.context().close();
   STORE = { u1: { app: 'efm2', v: 3, J: JSON.stringify({ q: { a3000: { a: 1, c: 1, l: 1, t: 5 }, a3001: { a: 1, c: 0, l: 0, t: 6 } }, ex: [{ mod: 'anat3', t: 7, n: 10, ok: 5, p: 5, title: 'x' }], pref: {} }), X: 'null', t: 7 } };
   const o = await device(b, 'old-account');
   await o.goto(URL + '#/'); await o.waitForTimeout(1500);
