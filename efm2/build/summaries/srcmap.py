@@ -20,7 +20,9 @@ for f in sorted(glob.glob('sum/*.js')):
         e['n'] = s['note']
     sub_t = re.sub(r'<[^>]+>', '', d.get('sub_t') or '')
     m = RANGE.search(sub_t)
-    if s.get('slides'):
+    if s.get('pages'):          # a booklet (History and Art): pages, not slides
+        e['s'] = str(s['pages']); e['pg'] = 1
+    elif s.get('slides'):
         e['s'] = str(s['slides'])
     elif m and not re.search(r'workshop|lecture \d+ slides', sub_t[:m.start()], re.I):
         e['s'] = re.sub(r'\s*(?:\+|\band\b|&)\s*', ', ', re.sub(r'\s*[–-]\s*', '–', html.unescape(m.group(1))))
