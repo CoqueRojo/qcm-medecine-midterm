@@ -1286,3 +1286,47 @@ a.side-fin::before{content:"";display:inline-block;width:8px;height:8px;border-r
 .inst p{margin:0 0 8px;font-size:14px;line-height:1.45}.inst p:last-child{margin-bottom:0}
 .inst .btn{min-height:44px}
 p.inst{display:flex;gap:8px;align-items:center}p.inst svg{width:18px;height:18px;flex:none}
+
+/* ---- exam result: a question left blank ---- */
+.endlist li.blank .code{background:var(--muted)}.endlist li.blank .mk{color:var(--muted)}
+
+/* ---- accessibility (audit of 17 Dec 2026): chapter codes at 4.5:1 or more, 44 px tap targets on phones ---- */
+/* the chapter code keeps its colour, darker on light and lighter on black, so the text reads at 4.5:1 or more */
+.chl .code,.chbox .chs .code,.tri .code,.radl .code,.dp-l .code,.pills i{color:color-mix(in srgb,var(--cc,var(--sc)) 72%,#000)}
+[data-theme=dark] .chl .code,[data-theme=dark] .chbox .chs .code,[data-theme=dark] .tri .code,[data-theme=dark] .radl .code,[data-theme=dark] .dp-l .code,[data-theme=dark] .pills i{color:color-mix(in srgb,var(--cc,var(--sc)) 70%,#fff)}
+.pills i{color:color-mix(in srgb,var(--sc) 72%,#000)}[data-theme=dark] .pills i{color:color-mix(in srgb,var(--sc) 70%,#fff)}
+.pills i.ok{color:#fff;background:color-mix(in srgb,var(--sc) 85%,#000)}[data-theme=dark] .pills i.ok{color:#000;background:var(--sc)}
+/* a chapter with no question: shown pale, but its text still readable */
+.chbox .chs li.off{opacity:1}.chbox .chs li.off .t,.chbox .chs li.off .n{color:var(--muted)}.chbox .chs li.off .code{color:var(--muted);background:var(--card2)}
+.dp-l .tt .finb,.tri .tt .finb{color:#2b2200}
+[data-theme=dark] .shead .badge,[data-theme=dark] .tg.ex,[data-theme=dark] .tg.sl,[data-theme=dark] .tg.td{color:#000}
+.strip:focus-visible{outline:2px solid var(--go);outline-offset:2px}
+@media (max-width:760px),(pointer:coarse){
+  .burger,.tb,.me{width:44px;height:44px}.sbtn{height:44px}
+  @media (max-width:640px){.sbtn{width:44px}}
+  .me{margin-left:2px}
+  .brand,.crumbs a{min-height:44px;display:inline-flex;align-items:center}
+  .lk{min-height:44px;display:inline-flex;align-items:center}
+  .pick{min-height:44px}
+  .btn,.cbtn,.sv-l,.snav a{min-height:44px;box-sizing:border-box}
+  .sv-l{display:inline-flex;align-items:center}
+  .star{min-width:44px;min-height:44px}
+  .hot-h a,.mt,.bt,.sn,.radm header a{min-height:44px;display:inline-flex;align-items:center}
+  .cell{width:44px;height:44px}
+  .radx summary{min-height:44px;box-sizing:border-box}
+  .brand{min-width:44px}.lk{min-width:44px;justify-content:center}
+  .chbox .chs li{min-height:46px;box-sizing:border-box}
+  .pass{min-height:44px}.sv-b{height:44px;width:44px}.course .sv-b{height:44px;width:44px}
+  .mini{min-height:44px;display:inline-flex;align-items:center;box-sizing:border-box}
+  .seg button{min-height:44px}
+  .dates .t a{min-height:44px;display:inline-flex;align-items:center}
+  .dtop{display:grid}.dtop a{min-height:44px;display:flex;align-items:center;border-top:1px solid var(--line)}
+}
+/* the steps of a chain (summaries): white text on steps that get darker, black text on steps that get lighter in black mode */
+.chain li{background:color-mix(in srgb,var(--ac) calc(100% - var(--k) * 6%),#000)}
+[data-theme=dark] .chain li{background:color-mix(in srgb,var(--ac) calc(100% - var(--k) * 6%),#fff);color:#000}
+/* summary chips and box labels: orange darkened to 4.5:1 on white; black text on the lifted colours of black mode */
+.sum{--org:#a35208}
+[data-theme=dark] .chip.sg,[data-theme=dark] .chip.ts,[data-theme=dark] .chip.cs,[data-theme=dark] .chip.tr,[data-theme=dark] .chip.fc{color:#000}
+.in3 .lb{opacity:1}
+[data-theme=dark] .in3,[data-theme=dark] .in3 .lb,[data-theme=dark] .sum table th{color:#000}

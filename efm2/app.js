@@ -265,7 +265,8 @@ const EFM2 = (() => {
         <text x="${x.toFixed(1)}" y="${Y + 46}" text-anchor="middle" class="dt">${fmtDay(m.date)} ${fmtDM(m.date)}</text>${on ? `<circle cx="${(x + 3).toFixed(1)}" cy="${Y - 58}" r="4"/>` : ''}</g>`;
     });
     path += ` L${W} ${Y}`;
-    return `<div class="strip"><svg viewBox="0 0 ${W} 166" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
+    // the strip scrolls sideways on a phone: it can be reached and scrolled with the keyboard too
+    return `<div class="strip" tabindex="0" role="region" aria-label="Exam calendar, scroll sideways"><svg viewBox="0 0 ${W} 166" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
   }
   function monitor(anim, user) {
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
@@ -778,6 +779,8 @@ const EFM2 = (() => {
     // the steps light up one after the other when they come into view
     const ch = app.querySelector('.chain');
     if (ch) { if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go'); }
+    // a table wider than a phone scrolls sideways: it must be reachable with the keyboard
+    app.querySelectorAll('.sum table.t, .extra').forEach(t => { if (t.scrollWidth > t.clientWidth + 1) t.tabIndex = 0; });
     // wide drawings take the whole row
     app.querySelectorAll('.fcard').forEach(f => { const v = f.querySelector('svg') && f.querySelector('svg').viewBox.baseVal; if (v && v.width / v.height > 1.7) f.classList.add('wide'); });
     // recall mode
@@ -954,7 +957,7 @@ const EFM2 = (() => {
       <div class="la">
         ${live ? `<a class="btn go" href="#/q">Continue <span class="small">${SESS.i + 1}/${SESS.ids.length}</span></a>` : ''}
         <button class="btn ${live ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
-        <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>Exam, ${p.n || 'all'} questions in ${p.min} min</button></div>
+        <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>${examLbl(p, sel2.length)}</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
     if (emptyCh) h += `<p class="nomatch">${esc(emptyCh.id)} ${esc(emptyCh.t)} has no ${prac === 'td' ? 'TD' : prac === 'cas' ? 'clinical case' : prac ? 'AI' : 'prof'} question yet. Here are the other chapters.</p>`;
@@ -979,13 +982,13 @@ const EFM2 = (() => {
     }
     // chapters to include (a button picks just the chapters on the final, when there are some here)
     const finIds = mt && mt.fin ? [] : chsAll.filter(c => finOf(mid, c.id) && all.some(q => q.ch === c.id)).map(c => c.id);
-    h += `<section class="chbox"><div class="chh"><b>Chapters</b><span class="sp"></span>${finIds.length ? `<button class="lk finbtn" data-fin="1">Only the final ones</button>` : ''}<button class="lk" data-all="1">All</button><button class="lk" data-none="1">None</button></div><ul class="chs">`;
+    h += `<section class="chbox"><div class="chh"><b>Chapters</b><span class="sp"></span>${finIds.length ? `<button class="lk finbtn" data-fin="1">Only the final ones</button>` : ''}<button class="lk" data-all="1">All</button><button class="lk" data-none="1">None</button></div><ul class="chs" role="group" aria-label="Chapters to include">`;
     let lastSub = null;
     for (const c of chsAll) {
       const qs = all.filter(q => q.ch === c.id);
       const n = pool.filter(q => q.ch === c.id).length;
       const s = sub(m, c.sub);
-      if (p.sub === 'all' && c.sub !== lastSub) { h += `<li class="grp" style="--cc:${tc(s.color)}">${esc(s.title)} · ${esc(s.prof)}</li>`; lastSub = c.sub; }
+      if (p.sub === 'all' && c.sub !== lastSub) { h += `<li class="grp" role="heading" aria-level="3" style="--cc:${tc(s.color)}">${esc(s.title)} · ${esc(s.prof)}</li>`; lastSub = c.sub; }
       const cv = vit(qs), on = sel.has(c.id);
       h += `<li class="${qs.length ? '' : 'off'}${on && qs.length ? ' on' : ''}${finOf(mid, c.id) && !(mt && mt.fin) ? ' fin' : ''}" data-ch="${c.id}" style="--cc:${tc(s.color)}" role="checkbox" aria-checked="${on}" tabindex="${qs.length ? 0 : -1}"><span class="tick" aria-hidden="true"></span><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${mt && mt.fin ? '' : finB(mid, c.id)}</span>
         <span class="n">${qs.length ? `${n} q${cv.ans ? ` · <i class="mm" style="--m:${cv.mem}%"></i>${cv.mem}%` : ''}` : 'none yet'}</span></li>`;
@@ -1020,7 +1023,7 @@ const EFM2 = (() => {
       let ids = sel2.map(q => q.id);
       if (exam) { ids = byCase(ids); if (p.n) ids = cutCases(ids, p.n); }
       else if (p.order === 'rand') ids = byCase(ids);
-      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? p.min : 0, back);
+      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? examMin(p, ids.length) : 0, back);
     });
   }
 
@@ -1029,6 +1032,13 @@ const EFM2 = (() => {
     const g = [], at = {};
     for (const id of ids) { const k = (QBY[id] && QBY[id].tdc) || id; if (!(k in at)) { at[k] = g.length; g.push([]); } g[at[k]].push(id); }
     return shuffle(g).flat();
+  }
+  // the exam asked for (10, 20, 40, 60 or all, in 15, 30 or 60 min) and what there really is: fewer questions get
+  // the same pace, rounded up to 5 min (40 questions in 60 min → 29 questions in 45 min)
+  function examMin(p, real) { return p.n && real < p.n ? Math.max(5, Math.ceil(p.min * real / p.n / 5) * 5) : p.min; }
+  function examLbl(p, have) {
+    const real = p.n ? Math.min(p.n, have) : have;
+    return `Exam, ${real} question${real === 1 ? '' : 's'} in ${examMin(p, real)} min${p.n && have < p.n ? ` <span class="small" style="margin-left:.35em">(all there are)</span>` : ''}`;
   }
   function cutCases(ids, n) {
     const out = [];
@@ -1093,7 +1103,7 @@ const EFM2 = (() => {
       ${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
       <div class="hint">Tick every option you think is right: there can be one or several</div>
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
-      <ul class="opts">`;
+      <ul class="opts" role="group" aria-label="The 4 options">`;
     perm.forEach((o, d) => {
       let cls = sel.includes(d) ? 'sel' : '', mk = '';
       if (checked) {
@@ -1101,7 +1111,7 @@ const EFM2 = (() => {
         cls = good && was ? 'ok' : (!good && was ? 'bad' : (good ? 'miss' : 'no'));
         mk = good ? '<span class="mk ok" aria-label="right answer">✓</span>' : (was ? '<span class="mk bad" aria-label="wrong">✗</span>' : '');
       }
-      h += `<li class="opt ${cls}" data-o="${d}" role="button" tabindex="${checked ? -1 : 0}" aria-pressed="${sel.includes(d)}"><span class="L">${LET[d]}</span><span class="ot">${esc(q.o[o])}</span>${mk}</li>`;
+      h += `<li class="opt ${cls}" data-o="${d}" role="checkbox" tabindex="${checked ? -1 : 0}" aria-checked="${sel.includes(d)}"${checked ? ' aria-disabled="true"' : ''}><span class="L">${LET[d]}</span><span class="ot">${esc(q.o[o])}</span>${mk}</li>`;
     });
     h += '</ul>';
     if (checked) {
@@ -1220,15 +1230,17 @@ const EFM2 = (() => {
   }
   function examResult() {
     clearInterval(_tick);
-    const n = SESS.ids.length, seq = SESS.ids.map(id => points(QBY[id], SESS.perm[id], SESS.sel[id] || []));
-    const ok = seq.filter(p => p === 1).length;
+    // a question left blank scores 0 like a wrong one, but it is shown apart (—) and is not a mistake to redo
+    const blank = id => !(SESS.sel[id] || []).length;
+    const n = SESS.ids.length, seq = SESS.ids.map(id => blank(id) ? null : points(QBY[id], SESS.perm[id], SESS.sel[id] || []));
+    const bad = SESS.ids.filter((id, k) => seq[k] !== null && seq[k] < 1).length;
     let h = endMon(SESS.title.replace(/^Exam · /, ''), seq, SCORING) + `
       <p class="saved" id="savest" role="status"></p>
-      <div class="endact"><button class="btn go" id="rev">Review the answers</button>${n - ok ? `<button class="btn" id="redo">Redo the ${n - ok} mistakes</button>` : ''}<a class="lk" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>
+      <div class="endact"><button class="btn go" id="rev">Review the answers</button>${bad ? `<button class="btn" id="redo">Redo the ${bad} mistake${bad > 1 ? 's' : ''}</button>` : ''}<a class="lk" href="${SESS.back || '#/m/' + SESS.mod}">Back to the questions</a></div>
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
       const q = QBY[id] || { q: '(question removed)' }, p = seq[k];
-      h += `<li data-k="${k}" class="${p === 1 ? 'ok' : p ? 'half' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk">${p === 1 ? '✓' : p ? '½' : '✗'}</span></li>`;
+      h += `<li data-k="${k}" class="${p === null ? 'blank' : p === 1 ? 'ok' : p ? 'half' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk" ${p === null ? 'title="Left blank"' : ''}>${p === null ? '—' : p === 1 ? '✓' : p ? '½' : '✗'}</span></li>`;
     });
     h += '</ul>';
     $('#app').innerHTML = h; savedNote();
@@ -1236,7 +1248,7 @@ const EFM2 = (() => {
     $('#rev').onclick = () => review(0);
     document.querySelectorAll('li[data-k]').forEach(li => { li.onclick = () => review(+li.dataset.k); li.onkeydown = e => { if (e.key === 'Enter') review(+li.dataset.k); }; });
     if ($('#redo')) $('#redo').onclick = () => {
-      const bad = SESS.ids.filter(id => !isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []));
+      const bad = SESS.ids.filter(id => !blank(id) && !isRight(QBY[id], SESS.perm[id], SESS.sel[id] || []));
       if (!bad.length) return;
       startSession(SESS.mod, bad, 'practice', 'Mistakes · ' + SESS.title.replace(/^Exam · /, ''), 0);
     };
@@ -1249,11 +1261,13 @@ const EFM2 = (() => {
   }
   // end of a session: the score as a monitor reading and the whole session as one rhythm strip
   // seq: the points of each question (1, 0.5 or 0); the mark is out of the number of questions
+  // seq: null = left blank (0 points, shown flat)
   function endMon(title, seq, note) {
-    const n = seq.length, pts = seq.reduce((t, x) => t + x, 0), full = seq.filter(x => x === 1).length, half = seq.filter(x => x === .5).length;
+    const n = seq.length, pts = seq.reduce((t, x) => t + (x || 0), 0), full = seq.filter(x => x === 1).length, half = seq.filter(x => x === .5).length, blank = seq.filter(x => x === null).length, zero = n - full - half - blank;
+    const parts = [`${full} fully right (1 point)`].concat(half ? [`${half} with one right option missing (½)`] : [], zero ? [`${zero} wrong (0)`] : [], blank ? [`${blank} left blank (0)`] : []);
     const p = pct(pts, n), word = !n ? 'No answer checked' : p >= 80 ? 'Strong rhythm' : p >= 60 ? 'Steady' : p >= 40 ? 'Irregular' : 'Needs work', lv = !n ? '' : p >= 60 ? 'hi' : p >= 40 ? 'mid' : 'lo';
     return `<section class="endmon"><p class="em-k">${esc(title)}</p>
-      <div class="em-top ${lv}"><div><span class="em-w">${word}</span><span class="em-d">${full} right${half ? ` · ${half} half` : ''} · ${n - full - half} at 0</span></div><div class="em-p ${lv}">${fp(pts)}<small> / ${n}</small><span class="em-u">points</span></div></div>
+      <div class="em-top ${lv}"><div><span class="em-w">${word}</span><span class="em-d">${parts.join(' · ')}</span></div><div class="em-p ${lv}">${fp(pts)}<small> / ${n}</small><span class="em-u">points</span></div></div>
       <div class="em-strip">${rhythm(seq, { h: 70 })}</div>${note ? `<p class="em-note">${esc(note)}</p>` : ''}</section>`;
   }
   function summary() {
