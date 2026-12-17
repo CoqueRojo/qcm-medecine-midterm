@@ -1,0 +1,136 @@
+@meta {"mod": "hist", "sub": "his", "code": "H2", "ch": null, "title": "History of physiology", "prof": "Pr M. Fourtassi", "src": {"file": "History of Medicine booklet 2026-27.pdf", "url": "", "pages": "15–24"}, "tags": [["sl", "BOOKLET · pages 15–24"]], "slides": [], "radar": []}
+@where After anatomy (structure), physiology asks how the body **works**. The chapter runs from the four humours and Galen to Harvey, Descartes, Bernard and neuroscience, along three debates that the booklet uses as a frame. The next chapter, pathology, asks what goes **wrong**.
+@story
+# What is life, and how does it work?
+[[Physiology]] = Greek **physis (nature) + logos (study)**: the study of the functions of living organisms. It breaks a function into smaller steps (digestion = intake, mastication, swallowing, digestion, absorption, metabolism, elimination). Its history turns around **three debates**: the **nature** of life ([[vitalism]] vs [[mechanism]]), its **purpose** ([[teleology]] vs [[empiricism]]) and the **method** (speculation vs experimentation). They were never fully exclusive (p. 15–16).
+# The four humours and Galen's spirits
+Greek physiology rested on **4 humours**: blood (air, warm), phlegm (water, cold), yellow bile (fire, dry), black bile (earth, cold). Health = **balance**, illness = imbalance, treated by diet, exercise, baths, purging, bloodletting. It lasted !!more than 2,000 years!! because it was coherent when experiments were impossible. **Galen** added 3 spirits ([[pneuma]]): **natural** (liver, nutrition), **vital** (heart, life and heat), **animal** (brain, sensation and movement). For him blood was made in the **liver**, consumed by the organs, and crossed the septum through **invisible pores** (p. 16–17).
+# The Middle Ages: Galen holds, pulmonary circulation appears
+Galen's spirits fitted the Church's idea of the soul, so his authority stayed strong. Yet in the **13th century**, **Ibn al-Nafis** (Syrian) correctly described the [[pulmonary circulation]]: right heart → lungs → left heart, not through septal pores. Europe did not know his work. In **1553**, **Michael Servetus** (Spanish theologian and physician) described it again in a theological book, and was **burned for heresy** in Geneva that year, !!mainly for his religious views!! (p. 18).
+# Early modern: pump, machine, chemistry, electricity
+**William Harvey** (1578–1657) showed by experiment and **calculation** that blood **circulates**: the heart pumps far more than the liver could make. He saw the heart as a **pump**. **Descartes** (1596–1650) saw the body as a **machine** ("a sick man as an inaccurate clock") and founded [[mind–body dualism]]: res cogitans / res extensa, linked by the **pineal gland**. **Mayow** (candle and animals in a jar) and **Lavoisier** (oxygen) explained life by **chemistry** ([[iatrochemistry]]); **Galvani** (frog muscles) found **animal electricity** (p. 18–20).
+# The 19th century: measure, experiment, the internal environment
+**Comte**'s [[positivism]] wanted observable, measurable facts (3 stages: theological, metaphysical, positive). **Bell and Magendie** separated sensory and motor roots (**Bell–Magendie law**); Magendie founded a journal in **1821**. **Claude Bernard** gave the experimental method and the [[milieu intérieur]], ancestor of [[homeostasis]]. **Beaumont** studied digestion through **Alexis St Martin**'s gastric fistula (1822) (p. 21–22).
+# The 20th century: Nobel, ethics, the brain
+The first Nobel Prize in Physiology or Medicine went to **Emil von Behring** (**1901**, diphtheria serum). Research on prisoners and the vulnerable, and the **Nazi experiments**, led to the **Nuremberg Code (1947)** and the **Declaration of Helsinki (1964)**; **PETA** (1980) fought for animals. Neuroscience grew from **Broca** (**1861**, speech, left frontal lobe) and **Penfield**'s cortical maps. Mechanisms are explained, but !!consciousness remains debated!! (p. 22–24).
+@chain From humours to homeostasis
+- four humours and Galen's three spirits
+- Ibn al-Nafis (13th c.) and Servetus (1553): pulmonary circulation
+- Harvey: circulation, the heart as a pump
+- Descartes, Mayow, Galvani: machine, chemistry, electricity
+- Bernard: milieu intérieur → homeostasis
+@picture Galen's blood is like **petrol in a car with no return pipe**: the liver keeps refining it and the organs burn it. Harvey does the maths: the pump moves far more fuel in an hour than any refinery could produce, so the same fuel must go **round and round**.
+@cya
+- What are Galen's three spirits, and which organ is linked to each?
+- How did Harvey prove that blood circulates?
+- What is Claude Bernard's milieu intérieur, and what did it become?
+@prof
+- The three debates (vitalism/mechanism, teleology/empiricism, speculation/experimentation) were **not always mutually exclusive** (p. 16).
+- Galen's spirits are **subtle life-sustaining principles**, ✗NOT the three types of physiological signals of modern science (p. 17).
+- Servetus was executed **primarily for his religious views**, not simply for describing the circulation (p. 18).
+- Lessons (p. 24): knowledge **evolves** · **methods** transform knowledge · vitalism lost credibility but life stays complex · explaining mechanisms ≠ answering every question · progress raises **ethical** questions.
+@goal place each physiologist on the timeline with his idea, compare vitalism and mechanism, explain why the humours and Galen lasted, and link 20th-century physiology to research ethics.
+@sec Three debates that shaped physiology (p. 15–16)
+key: Nature, purpose and method of life: three pairs of answers that the history of physiology keeps mixing.
+cue: Greek roots? | Vitalism vs mechanism? | Teleology vs empiricism? | Speculation vs experimentation? | Mutually exclusive?
+tags: [["sl", "Booklet p. 15–16"]]
+- [fc Physiology] **physis** (nature) + **logos** (study) · study of the **functions** of living organisms · today based on observation and **experiment**
+| Debate | First answer | Second answer |
+| **Nature of life** | **Vitalism**: a vital force not explained by physics and chemistry (sometimes close to the soul) | **Mechanism**: functions explained by physical and chemical processes |
+| **Purpose of life** | **Teleology**: explains structures by their **purpose** ("why?") | **Empiricism**: knowledge from **observation and experience** ("how?") |
+| **Method** | **Speculation**: reasoning, philosophy, observation, without testing | **Experimentation**: manipulate conditions, test hypotheses, measure |
+- [fc Not exclusive] physiologists mixed observation, reasoning and experiment in different proportions
+@sec Antiquity: humours and spirits (p. 16–17)
+key: A coherent system that explained everything with balance, so it survived 2,000 years.
+cue: The 4 humours with element and quality? | Health and illness? | Treatments? | Why 2,000 years? | Galen's 3 spirits? | Galen's blood?
+tags: [["sl", "Booklet p. 16–17"]]
+| Humour | Element | Quality |
+| **Blood** | air | warmth |
+| **Phlegm** | water | coldness |
+| **Yellow bile** | fire | dryness |
+| **Black bile** | earth | coldness |
+---
+| Galen's spirit (pneuma) | Organ | Functions |
+| **Natural** | **liver** | nutrition, growth, vegetative functions |
+| **Vital** | **heart** | vitality, heat, maintenance of life |
+| **Animal** | **brain** | sensation, movement, higher nervous functions |
+- [fc Humours] health = **balance** (quantity, distribution, quality) · treatment = diet, exercise, bathing, purging, **bloodletting** · lasted !!> 2,000 years!!
+- [cs Why it lasted] coherent system when experiments were limited · linked symptoms to diet, climate, lifestyle, constitution
+- [fc Galen's blood] made in the **liver** from food · carried by **veins** · **consumed** by organs, no closed loop · right → left heart through !!invisible pores of the septum!! · lungs mix it with air
+@sec Pulmonary circulation in the Middle Ages and 16th century (p. 18)
+key: Two men described the lung circuit before Harvey, in different traditions, and authority decided their fate.
+cue: Why did Galen last in the Middle Ages? | Ibn al-Nafis: when, from where, what? | Servetus: when, how, why executed?
+tags: [["sl", "Booklet p. 18"]]
+- [cs Galen kept] spirits compatible with the **soul** (appealing to the Church) · writings copied and commented
+- [fc Ibn al-Nafis] **Syrian**, !!13th century!! · right heart → **lungs** → left heart through the pulmonary vessels · ✗NOT septal pores · little known in Europe
+- [fc Michael Servetus] **Spanish** theologian and physician · pulmonary circulation in a **theological** book, **1553** · burned at the stake in **Geneva**, 1553 · mainly for **religious views**
+@sec Early modern physiology (p. 18–20)
+key: Life explained as a pump, a machine, a fire and a current.
+cue: Harvey's dates and argument? | Descartes' dualism? | Pineal gland? | Descartes vs Harvey on the heart? | Mayow? | Lavoisier? | Galvani?
+tags: [["sl", "Booklet p. 18–20"]]
+- [fc William Harvey] English, **1578–1657** · blood **circulates** continuously · quantitative argument: heart output ≫ what the liver could make · **ligatures** on veins · heart = **mechanical pump** · waited years before publishing · founded experimental physiology
+- [fc René Descartes] French, **1596–1650** · body = **machine** (sick man = inaccurate **clock**) · [[mind–body dualism]]: **res cogitans** (thinking mind/soul) + **res extensa** (material body) · soul acts through the !!pineal gland!! · animal spirits = fast particles in nerves · heart moved by **heat and expansion of blood** (✗NOT a pump, unlike Harvey)
+- [fc John Mayow] English, **1641–1679** · candle and small animals in a closed vessel · combustion and life need a **limited component of air**
+- [fc Antoine Lavoisier] role of **oxygen** in combustion and respiration
+- [fc Luigi Galvani] Italian, **1737–1798** · electricity → contraction of **frog** muscles · **animal electricity** → **bioelectricity**
+@sec The 19th century: experimental physiology (p. 21–22)
+key: Facts that can be measured, experiments on the living, and the idea that the body keeps its inner world stable.
+cue: Comte's 3 stages? | Bell–Magendie law? | Magendie's journal year? | Bernard's method? | Milieu intérieur? | Beaumont and St Martin?
+tags: [["sl", "Booklet p. 21–22"]]
+- [fc Auguste Comte] **1798–1857** · [[positivism]]: knowledge from observable facts · 3 stages: **theological** (supernatural) → **metaphysical** (abstract forces) → **positive** (laws from observation) · ask **how**, not ultimate causes
+- [fc Bell and Magendie] **sensory** roots carry information to the cord, **motor** roots carry commands to muscles = **Bell–Magendie law**
+- [fc Magendie] founded the **Journal de physiologie expérimentale et pathologique**, !!1821!!
+- [cs Cost] experiments on living animals caused **suffering** → ethical questions
+- [fc Claude Bernard] **1813–1878** · method: observe → hypothesis → find the structure → modify it to test · **milieu intérieur** → later !!homeostasis!! (temperature, glucose, fluids)
+- [fc William Beaumont] US army surgeon · **Alexis St Martin**, gunshot wound in **1822** → permanent gastric fistula · digestion is **chemical** (gastric juice), not only mechanical
+@sec The 20th century: medicine, ethics, neuroscience (p. 22–24)
+key: Physiology became the base of medicine, paid an ethical price, and specialised into neuroscience.
+cue: First Nobel? | Nuremberg Code? | Helsinki? | PETA? | Broca? | Penfield?
+tags: [["sl", "Booklet p. 22–24"]]
+- [fc First Nobel] Physiology or Medicine, **1901**, **Emil von Behring**: serum therapy against **diphtheria**
+- [fc Interdependence] physiology explains disease · clinical skills keep lab animals alive · medicine becomes **evidence-based**
+- [cs Ethical cost] research on prisoners, soldiers, institutionalised and poor people without consent · **Nazi experiments**
+- [tr Rules] **Nuremberg Code, 1947**: !!voluntary consent!! · **Declaration of Helsinki, 1964** · **PETA**, founded **1980** (animals)
+- [fc Paul Broca] **1861**: speech production lost after damage to the **left frontal lobe** → localisation of functions
+- [fc Wilder Penfield] electrical stimulation during brain surgery → **cortical maps** of body parts
+- [fc Still open] consciousness, emotions, subjective experience: mechanisms known, the "how" of experience debated
+@memo
+- Humours: blood/air/warm · phlegm/water/cold · yellow bile/fire/dry · black bile/earth/cold · > 2,000 years.
+- Galen's spirits: natural = **liver** · vital = **heart** · animal = **brain** · ✗NOT modern signal types.
+- Pulmonary circulation: **Ibn al-Nafis** 13th c. → **Servetus** 1553 → **Harvey** (whole circulation, pump).
+- Descartes: dualism, **pineal gland**, heart by **heat** · ✗NOT Harvey's pump.
+- Bernard = **milieu intérieur** → homeostasis · Magendie journal **1821** · Beaumont/St Martin **1822**.
+- First Nobel **1901** von Behring · Nuremberg **1947** · Helsinki **1964** · PETA **1980** · Broca **1861**.
+@trap
+- {tp TRAP} Galen: blood is **consumed**, made in the **liver**, crosses the septum through **pores**: no closed circulation.
+- {tp TRAP} Descartes is a **mechanist** who still **believed in God** and in a soul: dualism, not materialism.
+- {tp TRAP} Galvani = frog muscles and **animal electricity**; Lavoisier = **oxygen**; Mayow = the candle in a jar.
+- {mn MNEMONIC} Galen's spirits go down the body like a lift: **A**nimal = brain (top), **V**ital = heart (middle), **N**atural = liver (bottom): "**AVN**, from head to belly".
+@in3 Physiology (physis + logos) moved between vitalism and mechanism, teleology and empiricism, speculation and experiment. The four humours and Galen's spirits ruled for centuries until Ibn al-Nafis, Servetus and Harvey described the circulation, and Descartes, Mayow, Lavoisier and Galvani explained life as machine, chemistry and electricity. The 19th century measured and experimented (Bell–Magendie, Bernard's milieu intérieur), and the 20th century added Nobel prizes, research ethics (Nuremberg 1947, Helsinki 1964) and neuroscience.
+@cards
+# Debates
+- Physiology comes from the Greek physis, meaning {{nature}}, and logos, study.
+- {{Vitalism}} holds that life has a vital force not explained by physics and chemistry.
+- {{Mechanism}} explains living functions by physical and chemical processes.
+- {{Teleology}} explains structures and processes by their purpose.
+# Antiquity
+- Yellow bile is linked to fire and {{dryness}}.
+- Phlegm is linked to water and {{coldness}}.
+- The humoral theory prevailed for more than {{2,000}} years.
+- Galen's natural spirit is linked to the {{liver}}.
+- Galen's animal spirit is linked to the {{brain}}.
+- For Galen, blood passed from the right to the left heart through invisible {{pores}} in the septum.
+# Circulation
+- Ibn al-Nafis described the pulmonary circulation in the {{13th}} century.
+- Michael Servetus was burned at the stake in {{Geneva}} in 1553.
+- William Harvey interpreted the heart as a mechanical {{pump}}.
+- Descartes believed the soul interacts with the body through the {{pineal gland}}.
+- Galvani produced contractions in {{frog}} muscles with electricity.
+# 19th–20th century
+- Comte's three stages: theological, metaphysical and {{positive}}.
+- Magendie founded his journal of experimental physiology in {{1821}}.
+- Claude Bernard's milieu intérieur laid the foundations of {{homeostasis}}.
+- Beaumont studied digestion through the gastric fistula of Alexis {{St Martin}}.
+- The first Nobel Prize in Physiology or Medicine (1901) went to Emil von {{Behring}}.
+- The Nuremberg Code (1947) made {{voluntary consent}} essential.
+- In 1861, {{Broca}} linked speech production to the left frontal lobe.

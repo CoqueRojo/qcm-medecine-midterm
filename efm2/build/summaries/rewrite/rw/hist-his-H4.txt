@@ -1,0 +1,131 @@
+@meta {"mod": "hist", "sub": "his", "code": "H4", "ch": null, "title": "History of pharmacology", "prof": "Pr M. Fourtassi", "src": {"file": "History of Medicine booklet 2026-27.pdf", "url": "", "pages": "37–45"}, "tags": [["sl", "BOOKLET · pages 37–45"]], "slides": [], "radar": []}
+@where After explaining disease (pathology), medicine must **treat** it. This chapter follows remedies from magic and humours to magic bullets, clinical trials and drug safety. Epidemics, next, show treatment and prevention at the scale of whole societies.
+@story
+# A word that means remedy and poison
+[[Pharmacology]] comes from the Greek [[pharmakon]] = **drug, remedy or poison**: !!the same substance can heal or harm!!. It is the science of drugs and their effects. For most of history, treatments came from **observation, accidents and trial and error**, often without knowing how they worked. Its history is the road from tradition to [[evidence-based therapeutics]] (p. 37).
+# Magic, faith and placebo
+In ancient societies illness came from spirits or gods, so care mixed **prayers, rituals, amulets, incantations** and plants; some remedies did contain active substances. The [[placebo effect]] (improvement from expectation, belief and context) makes treatments hard to judge. **Lourdes** (since the 19th century) raises the question: how do we separate a patient's sincere improvement from **proof** that a treatment works? (p. 37–38).
+# Old rules for choosing a remedy
+**Similia similibus curantur** ("like cures like") is [[homeopathy]], by **Samuel Hahnemann** (late 18th c.): diluted beyond the last molecule, it has !!no reliable effect beyond placebo!!. **Contraria contrariis curantur** treats by the opposite (cooling a fever). **Mithridates VI**, King of Pontus, feared poison and gave his name to **mithridate**; **theriac** was a many-ingredient antidote. Both lasted centuries on **reputation** (p. 38–39).
+# Humours, metals and apothecaries
+Greco-Roman care restored the humours' balance with diet, exercise, baths, bloodletting and hundreds of substances; **Galen** organised the preparations ([[Galenical pharmacology]]). Two Hippocratic rules remain: the **healing power of nature** and **"first, do no harm"**. From the **15th century**, **alchemy** brought distillation and metals: **mercury for syphilis** despite its toxicity, antimony. **Apothecaries** prepared remedies; **botany** and botanical gardens entered medical schools; women carried plant knowledge at home (p. 39–41).
+# From mixtures to magic bullets
+Drugs were classed by physical form, effect, purpose or toxicity. Around the **French Revolution**, medicine moved from complex mixtures to !!purified substances!!: easier to dose and test. **Paul Ehrlich**'s [[magic bullet]] hits the cause and spares the body: **antibiotics** (Fleming, penicillin, **1928**), **hormones** (insulin: Banting and Best in Macleod's lab, **1921**, Collip purified it, first patient **January 1922**), **vitamins** (James Lind's **scurvy** trial, **1747**, published **1753**) (p. 41–43).
+# Trials, and the limits of progress
+[[Clinical trials]] added comparison, control groups, statistics, **randomisation**, **blinding** and standardisation; the [[randomised controlled trial]] became central, under the **Nuremberg Code (1947)** and **Helsinki (1964)**. But progress has limits: **resistance**, **nosocomial infections**, **adverse reactions**. **Thalidomide** (late 1950s, morning sickness) caused **phocomelia** in about **10,000** newborns in **25** countries; **Frances Oldham Kelsey** at the **FDA** refused it in **1960**. Result: stronger regulation and [[pharmacovigilance]] (p. 43–45).
+@chain How a remedy earns trust
+- tradition, magic and reputation (theriac, mithridate)
+- humours and Galenical mixtures
+- purified substances with known doses
+- magic bullets: antibiotics, hormones, vitamins
+- trials (Lind 1747 → RCT), ethics and pharmacovigilance
+@picture **Theriac** is like a phone bought because "everyone in the family had one for 300 years". A **clinical trial** is the lab test that puts it next to other phones, without the brand visible (blinding), on users chosen by lot (randomisation), and **counts** who was satisfied. **Pharmacovigilance** keeps checking after it is sold.
+@cya
+- Why is the word pharmakon ambiguous, and why does it matter?
+- What made James Lind's 1747 experiment important?
+- What did Frances Oldham Kelsey do, and what came out of the thalidomide tragedy?
+@prof
+- Pharmakon = **drug, remedy or poison**: a substance can heal but also harm (p. 37).
+- Homeopathic preparations diluted beyond the last molecule have **no reliable evidence beyond placebo** (p. 39).
+- Lind's trial did not meet modern standards but is an early **controlled comparative** study: treatments must be judged by **systematic comparison**, not tradition (p. 43).
+- Lessons (p. 45): popularity ≠ effectiveness · remedy or poison depends on **dose and use** · evidence over tradition · progress creates new problems (resistance) · **safety as important as efficacy** · the patient's interests stay central.
+@goal define pharmakon, place each therapeutic rationale and each milestone (Ehrlich, Fleming 1928, insulin 1921–22, Lind 1747) with its person and date, list the features of a modern trial and explain the thalidomide lesson.
+@sec From remedies to pharmacology; magic and placebo (p. 37–38)
+key: Remedies were found by trial and error long before anyone knew how they worked.
+cue: Meaning of pharmakon? | How were treatments found? | Magic remedies? | Placebo effect? | What does Lourdes ask?
+tags: [["sl", "Booklet p. 37–38"]]
+- [fc Pharmakon] **drug, remedy or poison** · pharmacology = science of drugs and their effects on living organisms
+- [cs Discovery] **observation, accidents, trial and error** · plants, minerals, other substances
+- [fc Magic and mysticism] prayers, rituals, **amulets**, incantations + medicinal plants · medicine, religion and magic not clearly separated · some remedies had real active substances
+- [fc Placebo effect] improvement due to **expectations, beliefs and the therapeutic context**, without specific pharmacological action
+- [fc Lourdes] sanctuary in France, pilgrims since the **19th century** · a few cases recognised as **medically unexplained cures** · sincere improvement ≠ scientific evidence of a treatment
+@sec Changing therapeutic rationales (p. 38–39)
+key: Three old logics for choosing a remedy, each kept alive by tradition more than proof.
+cue: Similia similibus? | Who, when? | Contraria contrariis? Example? | Mithridate? | Theriac?
+tags: [["sl", "Booklet p. 38–39"]]
+| Rationale | Idea | Example / fate |
+| **Similia similibus curantur** | "like is cured by like" | **homeopathy**, **Samuel Hahnemann**, late 18th c. · a substance causing sneezing, highly diluted, for sneezing · no effect beyond **placebo** |
+| **Contraria contrariis curantur** | treat by the **opposite** | **cooling** measures for fever · each use still needs proof |
+| **Mithridate and theriac** | protection against poisons, cure for many diseases | **Mithridates VI**, King of Pontus, feared poisoning · theriac = many plant and animal ingredients · used for **centuries** |
+@sec Greco-Roman pharmacology, metals and apothecaries (p. 39–41)
+key: Restore the humours, then add metals from alchemy, then hand the preparation to apothecaries.
+cue: Greco-Roman treatments? | Galenical pharmacology? | Two Hippocratic principles? | Alchemy brought? | Mercury for? | Apothecaries? | Role of women?
+tags: [["sl", "Booklet p. 39–41"]]
+- [tr Restore balance] diet, exercise, baths, lifestyle, **bloodletting** · hundreds of plant, animal and mineral substances
+- [fc Galen] 2nd century CE · organised medicinal preparations → **Galenical pharmacology** (natural substances, complex mixtures)
+- [tr Hippocratic principles] **healing power of nature** · !!"First, do no harm"!! → weigh benefit against risk
+- [fc Alchemy (from the 15th c.)] heating, **distillation**, extraction · copper, sulfur, salt, **mercury** · antimony
+- [cs Mercury] for **syphilis**, despite considerable **toxicity**
+- [fc Apothecaries] prepared and dispensed medicines · **botany** in medical education, **botanical gardens** · ancestors of pharmacists
+- [fc Women] passed on knowledge of plants in homes and communities · access to the profession varied
+- [fc Today] many drugs still come from plants, but are **identified, purified, standardised**, made industrially
+@sec Classifying drugs and the magic bullets (p. 41–43)
+key: Purified substances made dosing possible; magic bullets aimed at the cause.
+cue: 4 ways to classify drugs? | French Revolution shift? | Magic bullet: who, what? | Penicillin? | Insulin team and dates? | Lind?
+tags: [["sl", "Booklet p. 41–43"]]
+- [fc Classes] **physical** (solid, liquid, powder, oil) · **physiological effect** (laxative, emetic, narcotic) · **purpose** (pain, fever, digestion) · **toxicity** (poisons, antidotes)
+- [fc French Revolution] inherited traditions questioned · from complex mixtures to !!purified substances!! → doses, toxicity
+- [fc Surgery] treats some conditions directly, but depends on **anaesthetics, analgesics, antibiotics**
+- [fc Magic bullet] **Paul Ehrlich**: a treatment that targets the cause of disease with minimal harm to the body
+- [tr Antibiotics] based on germ theory (Pasteur, Koch) · **Alexander Fleming**, penicillin, !!1928!!: a mould inhibited bacterial growth on a plate
+- [tr Hormones] replace what the body lacks · before insulin, type 1 diabetes was often fatal · **Banting and Best**, lab of **John Macleod**, **1921** · **James Collip** purified it · first patient **January 1922**
+- [tr Vitamins] deficiency diseases · **scurvy** (vitamin C): fatigue, bleeding gums, poor healing · **James Lind**, Scottish naval surgeon, **1747** trial: **oranges and lemons** work · published **1753**
+@sec Clinical trials (p. 43–44)
+key: Comparison, chance and blinding separate a real effect from luck and hope, within ethical rules.
+cue: 6 methodological features? | Why control groups? | Randomisation? | Blinding? | Ethical texts?
+tags: [["sl", "Booklet p. 43–44"]]
+| Feature | What it does |
+| **Comparative studies** | compare treatments, not isolated observations |
+| **Control groups** | separate the treatment effect from **spontaneous recovery** |
+| **Statistics** | interpret results and differences between groups |
+| **Randomisation** | allocate by **chance** → less **selection bias** |
+| **Blinding** | patient or investigator does not know the treatment |
+| **Standardisation** | same procedures and outcome measures |
+- [fc RCT] the **randomised controlled trial** = central method of clinical research
+- [tr Ethics] **Nuremberg Code, 1947** (after the Nazi doctors' trials): voluntary consent · **Declaration of Helsinki, 1964** · informed consent, risk assessment, independent ethical review
+@sec The limits of pharmacological progress (p. 44–45)
+key: Drugs create new risks; thalidomide showed that safety must be proven before and watched after.
+cue: 3 limits? | Thalidomide: when, for what, damage, scale? | Kelsey: who, when, what? | Consequences?
+tags: [["sl", "Booklet p. 44–45"]]
+- [cs Limits] **drug resistance** · **nosocomial** (healthcare-associated) infections · **adverse drug reactions**
+- [cs Thalidomide] late **1950s**, sedative, for **nausea and morning sickness** in pregnancy · limb malformations = !!phocomelia!! · about **10,000** newborns in **25** countries
+- [tr Frances Oldham Kelsey] physician and pharmacologist at the US **FDA** · refused approval in **1960** (insufficient safety evidence) despite company pressure · award from President **Kennedy**, **1962**
+- [tr Consequences] stronger drug regulation (prove **safety and efficacy** before marketing) · [[pharmacovigilance]] = continuous monitoring after release
+@memo
+- Pharmakon = **drug, remedy or poison**.
+- Similia similibus = homeopathy (**Hahnemann**) · contraria contrariis = by the opposite (cooling a fever).
+- Mithridate (Mithridates VI, Pontus) and theriac = antidotes kept by tradition.
+- Ehrlich = **magic bullet** · Fleming penicillin **1928** · insulin Banting & Best **1921**, patient **1922** · Lind scurvy **1747**.
+- Trial: comparison, control, statistics, **randomisation**, **blinding**, standardisation.
+- Thalidomide → **phocomelia**, ~10,000 babies, 25 countries · **Kelsey** (FDA, 1960) · pharmacovigilance.
+@trap
+- {tp TRAP} Banting and Best worked in **Macleod**'s lab; **Collip** purified insulin. Fleming is penicillin, not insulin.
+- {tp TRAP} Lind did his trial in **1747** but published in **1753**.
+- {tp TRAP} Kelsey refused thalidomide in the **USA**: it was marketed elsewhere.
+- {mn MNEMONIC} The 6 trial features: "**C**areful **C**ontrols **S**top **R**andom **B**lind **S**urprises" (Comparison, Control, Statistics, Randomisation, Blinding, Standardisation).
+@in3 Pharmakon means remedy and poison, and for centuries treatments came from trial, error, magic, placebo and reputation (homeopathy, contraria contrariis, mithridate, theriac, Galenical mixtures, alchemical mercury). Purified substances and Ehrlich's magic bullets (penicillin 1928, insulin 1921–22, vitamin C after Lind's 1747 trial) made treatment targeted. Clinical trials with controls, randomisation and blinding, ethics and, after thalidomide, pharmacovigilance taught that safety matters as much as efficacy.
+@cards
+# Origins
+- The Greek word pharmakon means drug, remedy or {{poison}}.
+- Improvement due to expectations and context, without specific drug action, is the {{placebo}} effect.
+- "Similia similibus curantur" is the principle of {{homeopathy}}.
+- Homeopathy was developed by Samuel {{Hahnemann}}.
+- "Contraria contrariis curantur": treat with the {{opposite}}, e.g. cooling a fever.
+- Mithridate is named after Mithridates VI, King of {{Pontus}}.
+# Humours and metals
+- The preparation of medicines from natural substances in complex mixtures is called {{Galenical}} pharmacology.
+- Two Hippocratic principles: the healing power of nature and "first, do no {{harm}}".
+- Mercury was used to treat {{syphilis}} despite its toxicity.
+- Apothecaries were the ancestors of modern {{pharmacists}}.
+# Magic bullets
+- The expression "magic bullet" is associated with Paul {{Ehrlich}}.
+- Alexander Fleming discovered penicillin in {{1928}}.
+- Insulin was extracted in 1921 by Banting and {{Best}}, in Macleod's lab.
+- Insulin was first given to a young patient in January {{1922}}.
+- James Lind's 1747 trial showed that oranges and lemons cure {{scurvy}}.
+# Trials and safety
+- Allocating participants to groups by chance is called {{randomisation}}.
+- Control groups separate the treatment effect from spontaneous {{recovery}}.
+- Thalidomide caused limb malformations called {{phocomelia}}.
+- Frances Oldham Kelsey refused thalidomide at the US {{FDA}} in 1960.
+- Continuous monitoring of medicines after their release is called {{pharmacovigilance}}.

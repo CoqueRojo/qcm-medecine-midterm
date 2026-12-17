@@ -1,0 +1,147 @@
+@meta {"mod": "hist", "sub": "his", "code": "H3", "ch": null, "title": "History of pathology", "prof": "Pr M. Fourtassi", "src": {"file": "History of Medicine booklet 2026-27.pdf", "url": "", "pages": "25–36"}, "tags": [["sl", "BOOKLET · pages 25–36"]], "slides": [], "radar": []}
+@where After structure (anatomy) and function (physiology), pathology asks **what goes wrong**. The chapter follows disease from the gods to the bedside, the morgue, the microscope, germs, genes and today's mixed model. Pharmacology, next, asks how we **treat** it.
+@story
+# The study of suffering
+[[Pathology]] = Greek **pathos (suffering, disease) + logos (study)**. Long before the word, healers tried to understand illness. Its **5 functions** never changed: **explain** suffering, **identify** the ailment (diagnosis), **predict** (prognosis), **justify** treatment, and **prove or refute** an explanation (autopsy, later [[forensic medicine]]). In short, pathology tries to !!make suffering intelligible!! (p. 25–26).
+# Illness is lived, disease is explained
+[[Illness]] = the person's experience (pain, fatigue, fever); [[disease]] = the medical interpretation of it. A fever feels the same as centuries ago, but the explanation changed. Two old approaches: **physiological** (disease comes **from within**, a disturbance of the body) and **ontological** (disease comes **from outside**: spirits, environment, then germs). Today they are combined (p. 26–27).
+# From gods to the bedside
+First, illness was punishment, test or fate, and care meant restoring spiritual integrity. Such beliefs still comfort, but they can **blame** (HIV, addiction). Then the **Hippocratic** tradition chose natural causes and the **four humours**. Its famous text on the **"Sacred Disease"** said epilepsy was **no more divine than any other illness**: the cause it gave (phlegm in the brain) was wrong, but !!questioning the old explanation was the progress!! (p. 27–29).
+# Naming and sorting diseases
+[[Nosology]] sorts diseases by patterns of symptoms. **Rhazes (al-Razi)**, Persian, 9th–10th c., separated fever **with** rash from fever **without** rash. The Renaissance tried iatrophysics, iatrochemistry and [[uroscopy]]. **Thomas Sydenham** (1624–1689) described **gout** and **dropsy** as recognisable entities. The **ICD** continues this tradition, and is revised as knowledge changes (p. 29–30).
+# Morgue, microscope, microbes
+**Morgagni** (1682–1771) published **De Sedibus et Causis Morborum** in **1761**: clinical histories matched with autopsy lesions = [[anatomical pathology]]. Symptoms became **signs of lesions** (tuberculosis: from "phthisis/consumption" to lung lesions). **Virchow** (1821–1902) founded [[cellular pathology]] (leukemia). Then [[germ theory]]: **Pasteur**, **Lister**, **Koch** (TB bacillus, **1882**). But a germ is not enough: !!the host matters!! (immunity, age, nutrition) (p. 30–33).
+# Genes, and the modern mixed model
+Microscopy → cells → chromosomes → **DNA** (Watson and Crick, **1953**) → [[molecular pathology]]: Down = trisomy 21, Turner = 45,X, Klinefelter = usually 47,XXY, cri-du-chat = 5p deletion, fragile X = CGG repeats in **FMR1**. Cancers are now classed by **molecular profile**; [[paleopathology]] studies ancient diseases. Today disease = genes **+** environment **+** germs **+** lifestyle **+** immunity **+** social conditions ([[epigenetics]]). And !!diagnosis should not become blame!! (p. 34–36).
+@chain Where medicine looked for disease
+- the gods and spirits: why me?
+- the bedside: humours, symptoms, patterns (Hippocrates, Rhazes, Sydenham)
+- the morgue: lesions of organs (Morgagni 1761)
+- the microscope and the lab: cells (Virchow), germs (Pasteur, Koch)
+- the molecule: chromosomes, DNA, genetics, epigenetics
+@picture The same **headache** is read by a priest as a sin, by Hippocrates as too much phlegm, by Morgagni as a lesion found at autopsy, by Virchow as sick cells, by Koch as a germ and by a geneticist as a gene. The **pain** (illness) never changed; only the **reading** (disease) did.
+@cya
+- What is the difference between illness and disease?
+- What did Morgagni's book of 1761 change?
+- Why is germ theory not enough to explain every infection?
+@prof
+- Pathology is fundamentally concerned with **making suffering intelligible**, not only with lesions and specimens (p. 26).
+- The physiological and ontological approaches are **not mutually exclusive** (p. 27).
+- The Sacred Disease text: wrong cause (phlegm), but scientific progress often begins when established explanations are **questioned, even before a correct alternative exists** (p. 29).
+- Treatments sometimes stayed unchanged while the explanations used to **justify** them changed (p. 26).
+- Lessons (p. 36): the meaning of disease changes · no single explanation is enough · theories must stay open to criticism (Galen, humours, **phrenology**) · disease ≠ suffering · **diagnosis should not become blame**.
+@goal give the 5 functions of pathology, separate illness from disease and physiological from ontological, and place Hippocrates, Rhazes, Sydenham, Morgagni, Virchow, Pasteur, Lister, Koch and Watson–Crick on the path from bedside to molecule.
+@sec What pathology is for (p. 25–26)
+key: Five constant jobs, whatever the theory of the time.
+cue: Greek roots? | The 5 functions? | Which function is diagnosis? Prognosis? | Autopsy belongs to which?
+tags: [["sl", "Booklet p. 25–26"]]
+- [fc Word] **pathos** (suffering or disease) + **logos** (study) · a recent discipline, an ancient question
+1. **Explain suffering**: supernatural, environmental, physiological, infectious or genetic cause?
+2. **Identify the ailment**: symptoms and signs → !!diagnosis!!
+3. **Predict outcomes**: recovery, progression, death → !!prognosis!!
+4. **Justify treatment**: even empirical treatments need an explanation; treatments may stay while explanations change
+5. **Prove or refute an explanation**: autopsies (retrospective diagnosis since the **13th century**), widespread in medicine and law since the **19th century** → **forensic medicine**
+@sec Illness versus disease; within versus outside (p. 26–27)
+key: The patient lives an illness; medicine names a disease, from inside or outside the body.
+cue: Illness? | Disease? | Physiological approach? | Ontological approach? | Exclusive?
+tags: [["sl", "Booklet p. 26–27"]]
+| Term | Meaning | Changes over time? |
+| **Illness** | the individual's **experience** of suffering (pain, fatigue, fever, weakness, loss of function) | stays recognisable across centuries |
+| **Disease** | the **medical interpretation**: explanation and classification | changes with knowledge (humours → infection, autoimmunity, cancer) |
+---
+| Approach | Where disease comes from | Examples |
+| **Physiological** | **within**: disturbance of fluids, organs, tissues, cells, processes | humours, cellular pathology |
+| **Ontological** | **outside**: an external entity, force or agent | supernatural forces, environment, **infectious agents** |
+- [fc Today] both together: internal susceptibility **×** external influences (genetics, epigenetics)
+@sec Supernatural causes and the bedside (p. 27–29)
+key: Spiritual meaning first, then natural reasoning at the bedside; the Sacred Disease is the turning point.
+cue: How was illness read? | Danger of spiritual explanations today? | Hippocratic view of disease? | Sacred Disease: claim, signs, cause given? | Galen's approach?
+tags: [["sl", "Booklet p. 27–29"]]
+- [cs Supernatural] punishment, wrongdoing, spiritual test · "Why has this happened to me?" · care = restore spiritual integrity, seek forgiveness
+- [cs Risk] blame and **stigma**: HIV, addiction judged as self-inflicted · good health seen as moral superiority
+- [tr For doctors] respect beliefs **without** abandoning scientific reasoning
+- [fc Hippocratic tradition] natural causes · observation · imbalance of the **four humours** · lasted > 2,000 years
+- [sg Sacred Disease (epilepsy)] sudden **falls**, involuntary **shaking**, **loss of consciousness**, **incontinence**
+- [fc The treatise] epilepsy is !!not more divine than other illnesses!!: a **natural cause** · proposed cause = **phlegm obstructing the brain** (wrong today)
+- [fc Galen] **eclectic** approach · Galenic pathology = reference throughout the Middle Ages
+@sec Classifying diseases: nosology (p. 29–30)
+key: Recognising recurring patterns turned symptoms into named diseases.
+cue: Nosology? | Rhazes' distinction? | Uroscopy? | Sydenham's diseases? | ICD?
+tags: [["sl", "Booklet p. 29–30"]]
+- [fc Nosology] the **systematic classification** of diseases
+- [fc Rhazes (al-Razi)] **Persian**, 9th–10th c. · fever **with** a rash vs fever **without** a rash
+- [fc Renaissance] Galen declines · iatrophysics, iatrochemistry · [[uroscopy]] = examining **urine**
+- [fc Thomas Sydenham] English, **1624–1689** · careful observation, recognisable patterns · **gout**, **dropsy**
+- [fc ICD] International Classification of Diseases: same tradition, !!revised!! as knowledge evolves
+@sec Pathology moves to the morgue and the microscope (p. 30–33)
+key: Lesions in organs, then in cells, then microbes: disease became something you can see.
+cue: Morgagni: dates, book, year, idea? | Example of symptom → lesion? | Virchow? | Pasteur, Lister, Koch? | Limits of germ theory?
+tags: [["sl", "Booklet p. 30–33"]]
+- [cs Problem before] lesions invisible in life · changes after death may come from the **dying process**
+- [fc Giovanni Battista Morgagni] **1682–1771** · **De Sedibus et Causis Morborum per Anatomen Indagatis** (The Seats and Causes of Diseases), !!1761!! · clinical history ↔ autopsy lesion → birth of **anatomical pathology**
+- [fc Tuberculosis] from wasting, cough, weakness ("**phthisis**", "**consumption**") to specific **lesions** in lungs and organs · percussion and stethoscope found them in life
+- [fc Rudolf Virchow] German, **1821–1902** · **cellular pathology** · identification of **leukemia** · disease without symptoms can be found in cells
+- [fc Louis Pasteur] French chemist, **1822–1895** · microbes ↔ fermentation and infection · **vaccines**
+- [tr Joseph Lister] British surgeon, **1827–1912** · antisepsis with **carbolic acid** (open fractures)
+- [fc Robert Koch] German, **1843–1910** · Mycobacterium tuberculosis, !!1882!! · germ theory accepted by the **1880s**
+- [fc Changes] microbes explain infection · vaccination · **laboratory** in hospitals · bacteriology · prevention of transmission
+- [cs Limit] the germ alone does not make the disease: **host** factors (immunity, age, nutrition, underlying conditions)
+@sec Heredity, molecules and the contemporary model (p. 34–36)
+key: Genes explained diseases without an outside cause; today every disease is an interaction.
+cue: The sequence from microscopy to molecules? | DNA: who, when? | 5 genetic conditions? | Paleopathology? | Epigenetics? | Danger of blaming?
+tags: [["sl", "Booklet p. 34–36"]]
+- [fc Sequence] microscopy → cells → chromosomes → **DNA** → molecular pathology
+- [fc DNA structure] **Watson and Crick**, !!1953!!, built on others' experimental evidence
+| Condition | Abnormality |
+| **Down syndrome** | trisomy 21 |
+| **Turner syndrome** | monosomy X (45,X) |
+| **Klinefelter syndrome** | usually 47,XXY |
+| **Cri-du-chat syndrome** | deletion on chromosome **5p** |
+| **Fragile X syndrome** | CGG repeat expansion in the **FMR1** gene |
+- [tr Gains] diagnostic precision · earlier identification · **genetic counselling**
+- [fc Molecular pathology] cancers classed by **molecular profile** → targeted therapy
+- [fc Paleopathology] diseases of **ancient populations** (skeletons, tissues, molecules)
+- [cs Interaction] genes · environment · infections · lifestyle · immunity · **social and economic conditions**
+- [fc Epigenetics] changes gene expression !!without changing the DNA sequence!!
+- [cs Danger] lifestyle blame without social context · stigmatising a population
+@memo
+- Pathology = **pathos + logos** · 5 functions: explain, identify (diagnosis), predict (prognosis), justify treatment, prove/refute.
+- **Illness** = lived experience · **disease** = medical interpretation · ✗NOT synonyms.
+- Physiological = from **within** · ontological = from **outside** · ✗NOT mutually exclusive.
+- Sacred Disease = epilepsy, natural cause (phlegm) · Rhazes = fever with/without rash · Sydenham = gout, dropsy.
+- Morgagni **1761** anatomical pathology · Virchow cellular (leukemia) · Koch TB **1882** · Watson–Crick DNA **1953**.
+@trap
+- {tp TRAP} 1761 is both **Auenbrugger** (percussion) and **Morgagni** (De Sedibus).
+- {tp TRAP} The Sacred Disease text was right to reject the divine cause, **wrong** on the mechanism (phlegm).
+- {tp TRAP} Lister is a **surgeon** (antisepsis), Koch a **physician-microbiologist** (TB bacillus), Pasteur a **chemist** (fermentation, vaccines).
+- {cw CHECK WITH PROF} Phrenology is named only in the final lessons (p. 36), without explanation in the booklet.
+@in3 Pathology (pathos + logos) has always explained, diagnosed, predicted, justified treatment and tested its explanations, separating the lived illness from the explained disease. Explanations moved from gods to humours and the Sacred Disease, then to classification (Rhazes, Sydenham), autopsy lesions (Morgagni 1761), cells (Virchow) and germs (Pasteur, Lister, Koch 1882). Genes and DNA (1953) and epigenetics led to today's model where genes, environment, germs and society interact, and where diagnosis must never become blame.
+@cards
+# Words
+- Pathology comes from the Greek {{pathos}}, suffering or disease, and logos.
+- Predicting the course of an illness is called {{prognosis}}.
+- {{Illness}} is the individual's experience of suffering.
+- {{Disease}} is the medical interpretation of illness.
+- The {{ontological}} approach says disease comes from outside the body.
+- The {{physiological}} approach says disease comes from within.
+# Bedside
+- The Hippocratic treatise on the Sacred Disease concerns {{epilepsy}}.
+- It explained epilepsy by obstruction of the brain by {{phlegm}}.
+- The systematic classification of diseases is called {{nosology}}.
+- Rhazes distinguished fever with a rash from fever {{without a rash}}.
+- Examining urine for clues is called {{uroscopy}}.
+- Thomas Sydenham described gout and {{dropsy}}.
+# Morgue and lab
+- Morgagni published De Sedibus et Causis Morborum in {{1761}}.
+- Morgagni's work gave birth to {{anatomical}} pathology.
+- Rudolf Virchow helped establish {{cellular}} pathology.
+- Lister used {{carbolic acid}} to reduce wound contamination.
+- Koch identified Mycobacterium tuberculosis in {{1882}}.
+- Germ theory could not explain everything: the {{host}} also matters.
+# Genes
+- Watson and Crick described the structure of DNA in {{1953}}.
+- Turner syndrome is monosomy X, written {{45,X}}.
+- Fragile X syndrome is an expansion of CGG repeats in the {{FMR1}} gene.
+- Cri-du-chat syndrome is a deletion on chromosome {{5p}}.
+- {{Epigenetics}} changes gene expression without changing the DNA sequence.
+- {{Paleopathology}} studies diseases in ancient populations.
