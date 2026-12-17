@@ -13,7 +13,7 @@ const STUB = `
     load(uid) { return window.dbLoad(uid); },
     save(uid, d) { return window.dbSave(uid, d); } };`;
 async function open(b, opts = {}) {
-  const ctx = await b.newContext({ ...devices[opts.dev || 'iPhone 13'], ...(opts.ua ? { userAgent: opts.ua } : {}) });
+  const ctx = await b.newContext({ serviceWorkers: 'block', ...({ ...devices[opts.dev || 'iPhone 13'], ...(opts.ua ? { userAgent: opts.ua } : {}) }) });
   if (opts.local) await ctx.addInitScript(l => { if (!sessionStorage.getItem('seeded')) { for (const [k, v] of Object.entries(l)) localStorage.setItem(k, v); sessionStorage.setItem('seeded', 1); } }, opts.local);
   const p = await ctx.newPage();
   p.errs = []; p.on('pageerror', e => p.errs.push(e.message));

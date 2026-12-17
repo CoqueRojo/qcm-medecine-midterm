@@ -14,7 +14,7 @@ const shots = process.argv[2];
   const b = await chromium.launch();
   const devs = [['iPhone', devices['iPhone 13'], true], ['iPad', devices['iPad (gen 7)'], true], ['iPad sideways', devices['iPad (gen 7) landscape'], false], ['PC', { viewport: { width: 1440, height: 900 } }, false]];
   for (const [n, dev, sheet] of devs) {
-    const ctx = await b.newContext({ ...dev, deviceScaleFactor: 1 }); const p = await ctx.newPage();
+    const ctx = await b.newContext({ serviceWorkers: 'block', ...({ ...dev, deviceScaleFactor: 1 }) }); const p = await ctx.newPage();
     const errs = []; p.on('pageerror', e => errs.push(e.message));
     await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
     await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));

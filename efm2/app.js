@@ -125,6 +125,39 @@ const EFM2 = (() => {
     return Object.entries(S.q).filter(([, r]) => r.a && r.t).map(([id, r]) => [r.t, id, r.l ? 1 : 0]).sort((a, b) => a[0] - b[0]);
   }
 
+  /* ---------- revision time: seconds of active use per day and per module ----------
+     S.tm[device][day][module] = seconds. A device only adds to its own counter, so two copies merge by taking the larger
+     number; the total is the sum of the devices. Active = the page is shown and was touched, clicked, scrolled or typed on
+     in the last 90 s. A tick every 15 s; saved with the progress once a minute. */
+  const TICK = 15, IDLE = 90e3;
+  let _act = Date.now(), _tmN = 0;
+  function devId() {
+    try { let d = localStorage.getItem('efm2-dev'); if (!d) { d = Math.random().toString(36).slice(2, 10); localStorage.setItem('efm2-dev', d); } return d; } catch (e) { return 'x'; }
+  }
+  function pageMod() {
+    const h = location.hash, m = /^#\/(?:s3|m|radar)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
+    if (m && DATA[m[1]]) return m[1];
+    if (mt && midterm(mt[1])) return midterm(mt[1]).mod;
+    if (h.startsWith('#/q') && SESS && DATA[SESS.mod]) return SESS.mod;
+    return 'gen';   // home, progress, cards due… : counted, but in no module
+  }
+  function tick() {
+    if (!USER || document.visibilityState !== 'visible' || Date.now() - _act > IDLE) return;
+    const d = devId(), day = dayKey(Date.now()), mod = pageMod();
+    const T = S.tm = S.tm || {}, D = T[d] = T[d] || {}, X = D[day] = D[day] || {};
+    X[mod] = (X[mod] || 0) + TICK;
+    if (++_tmN % 4 === 0) save(); else { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+  }
+  ['pointerdown', 'keydown', 'scroll', 'touchstart', 'wheel'].forEach(ev => addEventListener(ev, () => { _act = Date.now(); }, { passive: true, capture: true }));
+  setInterval(tick, TICK * 1000);
+  // seconds by day (and by module) over every device: {day: {mod: s}}
+  function timeByDay() {
+    const out = {};
+    for (const D of Object.values(S.tm || {})) for (const [day, X] of Object.entries(D || {})) { const o = out[day] = out[day] || {}; for (const [m, v] of Object.entries(X || {})) o[m] = (o[m] || 0) + (+v || 0); }
+    return out;
+  }
+  const hm = sec => { const m = Math.round(sec / 60); return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); };
+
   /* ---------- the rhythm strip: one heartbeat per question ---------- */
   // seq: 1 right · 0 wrong · 0.5 half point · 2 answered, not corrected yet · null to come
   function rhythm(seq, o = {}) {
@@ -316,6 +349,7 @@ const EFM2 = (() => {
       const p = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && QBY[x]).reduce((t, x) => t + points(QBY[x], SESS.perm[x] || [], SESS.sel[x] || []), 0);
       h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
     }
+    h += todayCard();
     for (const mt of liveMidterms()) h += mtBanner(mt);
     // a small reading of the vitals, which opens the Progress page
     const v = vit(Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')));
@@ -328,6 +362,7 @@ const EFM2 = (() => {
     if (top.length) h += `<section class="hotm"><div class="hot-h"><h2>Most asked in ${esc(nx.title)}</h2><a href="#/radar/${nx.id}">Every module</a></div><ol class="radl">${top.map(r => askedRow(nx.id, r, top[0].n)).join('')}</ol></section>`;
     h += board();
     $('#app').innerHTML = h;
+    document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => planGo(+b.dataset.plan));
   }
 
   function lastWhen() {
@@ -730,7 +765,7 @@ const EFM2 = (() => {
         <button class="pass ${st.r ? 'on' : ''}" data-pass="r">${st.r ? '✓ I can recall it' : 'I can recall it without looking'}</button>
       </section>
       <section id="c" class="part"><h2 class="ph">Flashcards</h2>
-        ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. The cards you miss come back sooner.</p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
+        ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. Each card comes back on its own day: soon if you missed it, later and later as you know it. <a href="#/cards">Cards due today</a></p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
         <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>
@@ -755,7 +790,7 @@ const EFM2 = (() => {
     if ('IntersectionObserver' in window) { const sp = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.dataset.j === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); secs.forEach(p => sp.observe(p)); }
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
-    if (cards.length) deck($('#deck'), key, cards);
+    if (cards.length) deck($('#deck'), cards.map((c, k) => ({ key, k, c })));
     if (svids.length) vidPlayer($('#vview'), svids, 0);
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
     if (sdecks.length) { const m0 = /slides (\d+)\s*[–-]/.exec(d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
@@ -763,34 +798,92 @@ const EFM2 = (() => {
     if (!cards.length) { $('#c').hidden = true; app.querySelector('.snav a[data-j="c"]').hidden = true; app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1); }
   }
 
-  /* flashcards: a small Leitner deck. Box 0 = missed, box 3+ = known. Saved with the chapter marks (S.sum[key].fc). */
-  function deck(el, key, cards) {
-    const rec = () => (S.sum[key] && S.sum[key].fc) || {};
-    let queue = [], cur = -1, flipped = false;
-    const box = k => rec()[k] || 0;
-    function build() { queue = cards.map((c, k) => k).sort((a, b) => box(a) - box(b) || a - b); }
-    function known() { return cards.filter((c, k) => box(k) >= 3).length; }
+  /* flashcards: a Leitner deck with a review date per card (spaced repetition).
+     S.sum[key].fc[k] = box 0–5 (0 = missed, 3+ = known), S.sum[key].fd[k] = when the card comes back (ms).
+     A right answer moves the card up one box and away by FC_DAYS[box] days; a miss sends it back to box 0, due again today. */
+  const FC_DAYS = [0, 1, 3, 7, 14, 30];
+  const fcRec = key => (S.sum && S.sum[key]) || {};
+  const fcBox = (key, k) => (fcRec(key).fc || {})[k] || 0;
+  const fcSeen = (key, k) => (fcRec(key).fc || {})[k] != null;
+  // cards seen before review dates existed: their box, counted from the last change of the chapter
+  const fcDue = (key, k) => { const r = fcRec(key), d = (r.fd || {})[k]; return d != null ? d : (r.t || 0) + FC_DAYS[fcBox(key, k)] * 864e5; };
+  const dayEnd = () => Date.parse(dayKey(Date.now()) + 'T23:59:59+01:00');
+  // every card seen and due by tonight, in every module: [{key, k}], from the saved progress alone (no summary to load)
+  function dueCards() {
+    const out = [], end = dayEnd();
+    for (const [key, r] of Object.entries(S.sum || {})) { if (!r || !r.fc) continue;
+      const [mid, sid, code] = key.split('-'); if (!DATA[mid] || !hasSum(mid, sid, code)) continue;
+      for (const k of Object.keys(r.fc)) if (fcDue(key, +k) <= end) out.push({ key, k: +k }); }
+    return out;
+  }
+  const whenTxt = t => { const g = dayGap(dayKey(Date.now()), dayKey(t)); return g <= 0 ? 'due today' : g === 1 ? 'back tomorrow' : 'back on ' + fmtDay(t) + ' ' + fmtDM(t); };
+  // items: [{key, k, c}] with c = the card {c, f, a, x}; one chapter (summary page) or several (Cards due today)
+  function deck(el, items, o = {}) {
+    let queue = [], cur = null, flipped = false;
+    const id = it => it.key + '#' + it.k;
+    function build() {
+      const now = Date.now(), end = dayEnd();
+      const rank = it => !fcSeen(it.key, it.k) ? 1 : fcDue(it.key, it.k) <= end ? 0 : 2;   // due first, then new, then the others by date
+      queue = (o.only ? items.filter(it => fcSeen(it.key, it.k) && fcDue(it.key, it.k) <= end) : items.slice())
+        .sort((a, b) => rank(a) - rank(b) || (rank(a) === 2 ? fcDue(a.key, a.k) - fcDue(b.key, b.k) : fcBox(a.key, a.k) - fcBox(b.key, b.k)) || items.indexOf(a) - items.indexOf(b));
+    }
+    const known = () => items.filter(it => fcBox(it.key, it.k) >= 3).length;
+    const due = () => items.filter(it => fcSeen(it.key, it.k) && fcDue(it.key, it.k) <= dayEnd()).length;
     function mark(ok) {
-      const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r.fc = Object.assign({}, r.fc || {});
-      r.fc[cur] = ok ? Math.min(5, (r.fc[cur] || 0) + 1) : 0; r.t = Date.now(); save();
+      const it = cur, r = S.sum[it.key] = Object.assign({}, S.sum[it.key] || {});
+      r.fc = Object.assign({}, r.fc || {}); r.fd = Object.assign({}, r.fd || {});
+      const b = ok ? Math.min(5, (r.fc[it.k] || 0) + 1) : 0;
+      r.fc[it.k] = b; r.fd[it.k] = ok ? Date.now() + FC_DAYS[b] * 864e5 : Date.now() + 6e5;   // a miss: again in 10 minutes
+      r.t = Date.now(); save();
       queue.shift();
-      if (!ok) queue.splice(Math.min(3, queue.length), 0, cur);
+      if (!ok) queue.splice(Math.min(3, queue.length), 0, it);
       next();
     }
     function next() {
-      if (!queue.length) { el.innerHTML = `<div class="fdone"><b>Deck done.</b><p>${known()} of ${cards.length} cards known.</p><button class="mini" data-again>Go again</button><button class="mini" data-reset>Start from zero</button></div>`;
-        el.querySelector('[data-again]').onclick = () => { build(); next(); };
-        el.querySelector('[data-reset]').onclick = () => { const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r.fc = {}; r.t = Date.now(); save(); build(); next(); };
-        return; }
-      cur = queue[0]; flipped = false; const c = cards[cur], b = box(cur);
-      el.innerHTML = `<div class="fmeta"><span>${known()} of ${cards.length} known</span><span class="dots">${cards.map((x, k) => `<i class="b${Math.min(3, box(k))}${k === cur ? ' cur' : ''}"></i>`).join('')}</span></div>
-        <button class="fcardx" aria-live="polite"><span class="fctx">${c.c}${b ? ` · seen, box ${b}` : ''}</span><span class="ff">${c.f}</span><span class="fb"><b class="fa">${c.a}</b><span class="fx">${c.x}</span></span><span class="fhint">Tap to see the answer</span></button>
-        <div class="fbtn"><button class="again" disabled>I missed it</button><button class="got" disabled>I knew it</button></div>`;
+      if (!queue.length) {
+        const all = dueCards().length;
+        el.innerHTML = `<div class="fdone"><b>${o.only ? 'All the cards due today are done.' : 'Deck done.'}</b><p>${o.only ? `${items.length} card${items.length > 1 ? 's' : ''} reviewed. Each one comes back on its own day.` : `${known()} of ${items.length} cards known. ${due() ? due() + ' still due today.' : 'Each card comes back on its own day.'}`}</p>
+          ${o.only ? '' : '<button class="mini" data-again>Go again</button><button class="mini" data-reset>Start from zero</button>'}${!o.only && all ? `<a class="mini" href="#/cards">${all} card${all > 1 ? 's' : ''} due today in all modules</a>` : ''}</div>`;
+        const ag = el.querySelector('[data-again]'), rs = el.querySelector('[data-reset]');
+        if (ag) ag.onclick = () => { queue = items.slice(); next(); };
+        if (rs) rs.onclick = () => { for (const key of new Set(items.map(x => x.key))) { const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r.fc = {}; r.fd = {}; r.t = Date.now(); } save(); build(); next(); };
+        if (o.done) o.done();
+        return;
+      }
+      cur = queue[0]; flipped = false; const c = cur.c, b = fcBox(cur.key, cur.k), seen = fcSeen(cur.key, cur.k);
+      const tagT = seen ? `box ${b} · ${whenTxt(fcDue(cur.key, cur.k))}` : 'new card';
+      el.innerHTML = `<div class="fmeta"><span>${o.only ? `${queue.length} left today` : `${known()} of ${items.length} known${due() ? ` · <b>${due()} due today</b>` : ''}`}</span>${o.only ? '' : `<span class="dots">${items.map(x => `<i class="b${Math.min(3, fcBox(x.key, x.k))}${id(x) === id(cur) ? ' cur' : ''}"></i>`).join('')}</span>`}</div>
+        <button class="fcardx" aria-live="polite"><span class="fctx">${o.label ? o.label(cur) + ' · ' : ''}${c.c} · ${tagT}</span><span class="ff">${c.f}</span><span class="fb"><b class="fa">${c.a}</b><span class="fx">${c.x}</span></span><span class="fhint">Tap to see the answer</span></button>
+        <div class="fbtn"><button class="again" disabled>I missed it</button><button class="got" disabled>I knew it${b < 5 ? ` · back in ${FC_DAYS[Math.min(5, b + 1)]} d` : ''}</button></div>`;
       const card = el.querySelector('.fcardx'), [ag, gt] = el.querySelectorAll('.fbtn button');
       card.onclick = () => { flipped = !flipped; card.classList.toggle('flip', flipped); ag.disabled = gt.disabled = !flipped; };
       ag.onclick = () => mark(false); gt.onclick = () => mark(true);
     }
     build(); next();
+  }
+  /* ---------- Cards due today: the flashcards of every module whose review day has come ---------- */
+  function cardsView() {
+    setNav('cards'); crumbs([['Cards due today', '#/cards']]);
+    const list = dueCards(), keys = [...new Set(list.map(x => x.key))];
+    const head = n => `<header class="phead"><p class="when">Flashcards · ${fmtDay(Date.now())} ${fmtDM(Date.now())}</p><h1>Cards due today</h1>
+      <p>${n ? `${n} card${n > 1 ? 's' : ''} from ${keys.length} chapter${keys.length > 1 ? 's' : ''} come back today. A card you knew comes back after 1, 3, 7, 14, then 30 days; a card you missed comes back the same day.` : 'No card is due today. Cards come back on their day once you have seen them in a summary (part Flashcards).'}</p></header>`;
+    if (!list.length) { $('#app').innerHTML = head(0) + `<p><a class="btn" href="#/">Back home</a></p>`; return; }
+    $('#app').innerHTML = head(list.length) + '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+    Promise.all(keys.map(key => { const [mid, sid, code] = key.split('-'); return loadSum(mid, sid, code).catch(() => null); })).then(ds => {
+      if (!location.hash.startsWith('#/cards')) return;
+      const items = [], by = {};
+      keys.forEach((key, i) => { const d = ds[i]; if (!d) return; const cs = d.cards || []; by[key] = d;
+        list.filter(x => x.key === key && cs[x.k]).forEach(x => items.push({ key, k: x.k, c: cs[x.k] })); });
+      const color = key => { const [mid, sid] = key.split('-'), m = DATA[mid]; return tc((m.subs.find(s => s.id === sid) || {}).color || modMeta(mid).color); };
+      let h = head(items.length) + `<div class="cdk" id="cdk"><div class="deck" id="deck"></div></div>
+        <h2 class="sec">By chapter</h2><ul class="chl cdl">${keys.filter(k => by[k]).map(key => { const [mid, sid, code] = key.split('-'), d = by[key], n = items.filter(x => x.key === key).length;
+          return `<li style="--cc:${color(key)}"><a href="${subLink(mid, sid)}/summary/${encodeURIComponent(code)}"><span class="code">${esc(code)}</span><span class="t">${d.title}<small class="pdf">${esc(modMeta(mid).short)}</small></span><span class="n">${n} due</span></a></li>`; }).join('')}</ul>`;
+      $('#app').innerHTML = h;
+      const box = $('#cdk');
+      // the colour of the card follows its chapter
+      deck($('#deck'), items, { only: true, label: it => { box.style.setProperty('--ac', color(it.key)); const [mid, , code] = it.key.split('-'); return esc(modMeta(mid).short) + ' ' + esc(code); },
+        done: () => { box.style.setProperty('--ac', 'var(--acc)'); sideNav(); } });
+    });
   }
 
   function soonView(mid, sid, kind) {
@@ -1176,26 +1269,163 @@ const EFM2 = (() => {
 
   /* ---------- progress: a monitoring station ---------- */
   // chapters to treat first: little in memory, many prof questions, exam soon
-  function triage() {
-    const out = [], now = Date.now();
+  // chapters never put in a plan or in Treat next: papers of former profs (SAM, 17 Dec 2026)
+  const NOPLAN = { sem1: ['OLD', 'RX', 'CX'], phy2: ['X0'] };
+  // every chapter still to work on before its exam: need = prof questions not in memory now (never done, wrong, or faded).
+  // A chapter on the final comes before the others of its module (finFirst); the chapters of former profs are left out.
+  function chapterNeeds() {
+    const out = [];
     for (const mm of MODS) {
-      const m = DATA[mm.id], dl = daysLeft(mm.date); if (!m || dl < 0) continue;
+      const m = DATA[mm.id], dl = daysLeft(mm.date); if (!m || Date.now() >= Date.parse(mm.date)) continue;
+      const skip = NOPLAN[mm.id] || [];
       for (const c of m.chapters) {
+        if (skip.includes(c.id)) continue;
         const qs = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); if (!qs.length) continue;
-        const v = vit(qs), s = sub(m, c.sub);
-        const score = (1 - v.mem / 100) * Math.sqrt(qs.length) * (1 + 12 / (dl + 4)) * (v.due ? 1.2 : 1);
+        const v = vit(qs), s = sub(m, c.sub), need = qs.length * (1 - v.mem / 100), w = finOf(mm.id, c.id) ? 2 : 1;
         const why = !v.ans ? `not started, ${qs.length} prof question${qs.length > 1 ? 's' : ''}` : v.due ? `${v.due} fading, ${v.mem}% in memory` : v.ans < v.n ? `${v.n - v.ans} not done yet, ${ptsTxt(v.pts, v.ans)}` : ptsTxt(v.pts, v.ans);
-        out.push({ mm, m, c, s, qs, v, score, why });
+        out.push({ mm, m, c, s, qs, v, need, w, fin: w > 1, dl, score: need * w * (1 + 12 / (dl + 4)), why });
       }
     }
-    return out.sort((x, y) => y.score - x.score);
+    return out;
   }
-  function treat(t) {
+  // in a list sorted by score, each module keeps its places but its chapters on the final take the first of them
+  function finFirst(list) {
+    const out = list.slice();
+    for (const mid of new Set(list.map(t => t.mm.id))) {
+      const at = [], mine = [];
+      list.forEach((t, k) => { if (t.mm.id === mid) { at.push(k); mine.push(t); } });
+      mine.sort((x, y) => (y.fin - x.fin) || (y.score - x.score)).forEach((t, k) => { out[at[k]] = t; });
+    }
+    return out;
+  }
+  // Treat next (Progress page): the same needs, most urgent first
+  function triage() { return finFirst(chapterNeeds().filter(t => t.need >= .5).sort((x, y) => y.score - x.score)); }
+  function treat(t, n) {
     const now = Date.now(), r = id => S.q[id];
     const ids = t.qs.map(q => q.id), first = ids.filter(id => isDue(r(id), now)).concat(ids.filter(id => !(r(id) && r(id).a)));
     const rest = ids.filter(id => !first.includes(id));
-    startSession(t.mm.id, first.concat(rest).slice(0, 20), 'practice', t.m.title + ' · ' + t.c.id + ' ' + t.c.t, 0, subLink(t.mm.id, t.c.sub) + '/exam');
+    startSession(t.mm.id, first.concat(rest).slice(0, n || 20), 'practice', t.m.title + ' · ' + t.c.id + ' ' + t.c.t, 0, subLink(t.mm.id, t.c.sub) + '/exam');
   }
+
+  /* ---------- Progress: revision time, the curve of right answers, every mock exam ---------- */
+  function historyHtml() {
+    const T = timeByDay(), today = dayKey(Date.now()), log = answerLog();
+    const days = []; for (let k = 13; k >= 0; k--) days.push(dayKey(Date.now() - k * 864e5));
+    const sum = o => Object.values(o || {}).reduce((a, v) => a + v, 0);
+    const tot = Object.values(T).reduce((a, o) => a + sum(o), 0), week = days.slice(-7).reduce((a, d) => a + sum(T[d]), 0);
+    // answers and right answers per day
+    const A = {}; for (const [t, , ok] of log) { const d = dayKey(t), a = A[d] = A[d] || [0, 0]; a[0]++; a[1] += ok ? 1 : 0; }
+    if (!tot && !log.length) return '';
+    const W = 560, H = 150, P = { l: 42, r: 8, t: 12, b: 26 }, iw = W - P.l - P.r, ih = H - P.t - P.b, bw = iw / days.length;
+    const mins = days.map(d => Math.round(sum(T[d]) / 60)), top = Math.max(30, Math.ceil(Math.max(...mins) / 30) * 30);
+    const y = v => P.t + ih - ih * v / top;
+    const lab = d => { const t = Date.parse(d + 'T12:00:00+01:00'); return fmtDay(t) + ' ' + new Date(t).getUTCDate(); };
+    let bars = `<svg class="hx-c" viewBox="0 0 ${W} ${H}" role="img" aria-label="Revision time, the last 14 days">`;
+    for (const g of [0, top / 2, top]) bars += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(g).toFixed(1)}" y2="${y(g).toFixed(1)}" class="gl"/><text x="${P.l - 6}" y="${(y(g) + 4).toFixed(1)}" text-anchor="end" class="ax">${g ? (g >= 60 && g % 60 === 0 ? g / 60 + ' h' : g + "'") : '0'}</text>`;
+    days.forEach((d, k) => {
+      const x = P.l + k * bw, v = mins[k], hh = ih * v / top;
+      bars += `<g><title>${lab(d)}: ${v ? hm(sum(T[d])) : 'no time'}${A[d] ? ', ' + A[d][0] + ' answers' : ''}</title><rect x="${x}" y="${P.t}" width="${bw}" height="${ih}" class="hit"/>${v ? `<path class="bar${d === today ? ' now' : ''}" d="M${(x + 3).toFixed(1)} ${(P.t + ih).toFixed(1)}V${(P.t + ih - hh + Math.min(4, hh)).toFixed(1)}q0 -${Math.min(4, hh).toFixed(1)} ${Math.min(4, hh).toFixed(1)} -${Math.min(4, hh).toFixed(1)}H${(x + bw - 3 - Math.min(4, hh)).toFixed(1)}q${Math.min(4, hh).toFixed(1)} 0 ${Math.min(4, hh).toFixed(1)} ${Math.min(4, hh).toFixed(1)}V${(P.t + ih).toFixed(1)}z"/>` : ''}
+        ${k % 2 === 1 || days.length < 8 ? `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle" class="ax${d === today ? ' b' : ''}">${d === today ? 'today' : lab(d)}</text>` : ''}</g>`;
+    });
+    bars += '</svg>';
+    // the curve: share of right answers per day, on the days with 5 answers or more (the last 30 days)
+    const cd = []; for (let k = 29; k >= 0; k--) { const d = dayKey(Date.now() - k * 864e5); if (A[d] && A[d][0] >= 5) cd.push([k, d, Math.round(100 * A[d][1] / A[d][0])]); }
+    let curve = '';
+    if (cd.length >= 2) {
+      const x = k => P.l + iw - iw * k / 29, yy = v => P.t + ih - ih * v / 100;
+      curve = `<svg class="hx-c" viewBox="0 0 ${W} ${H}" role="img" aria-label="Share of right answers per day, the last 30 days">`;
+      for (const g of [0, 50, 100]) curve += `<line x1="${P.l}" x2="${W - P.r}" y1="${yy(g)}" y2="${yy(g)}" class="gl"/><text x="${P.l - 6}" y="${yy(g) + 4}" text-anchor="end" class="ax">${g}%</text>`;
+      curve += `<path class="ln" d="${cd.map(([k, , v], i) => (i ? 'L' : 'M') + x(k).toFixed(1) + ' ' + yy(v).toFixed(1)).join('')}"/>`;
+      curve += cd.map(([k, d, v]) => `<g><title>${lab(d)}: ${v}% right, ${A[d][0]} answers</title><circle cx="${x(k).toFixed(1)}" cy="${yy(v).toFixed(1)}" r="12" class="hit"/><circle cx="${x(k).toFixed(1)}" cy="${yy(v).toFixed(1)}" r="4" class="dot"/></g>`).join('');
+      const l = cd[cd.length - 1];
+      curve += `<text x="${Math.min(W - P.r, x(l[0]) + 0).toFixed(1)}" y="${(yy(l[2]) - 10).toFixed(1)}" text-anchor="end" class="ax b">${l[2]}%</text>`;
+      curve += `<text x="${P.l}" y="${H - 8}" class="ax">${fmtDM(Date.now() - 29 * 864e5)}</text><text x="${W - P.r}" y="${H - 8}" text-anchor="end" class="ax">today</text></svg>`;
+    }
+    // this week by module
+    const wm = {}; days.slice(-7).forEach(d => Object.entries(T[d] || {}).forEach(([m, v]) => { wm[m] = (wm[m] || 0) + v; }));
+    const wmax = Math.max(1, ...Object.values(wm));
+    const mrows = MODS.filter(mm => wm[mm.id]).map(mm => [mm.short, wm[mm.id], tc(mm.color)]).concat(wm.gen ? [['Home, progress, cards', wm.gen, 'var(--muted)']] : []);
+    const tbl = days.slice().reverse().filter(d => sum(T[d]) || A[d]).map(d => `<tr><td>${lab(d)} ${fmtDM(Date.parse(d + 'T12:00:00+01:00')).split(' ')[1]}</td><td>${sum(T[d]) ? hm(sum(T[d])) : '—'}</td><td>${A[d] ? A[d][0] : 0}</td><td>${A[d] ? pct(A[d][1], A[d][0]) + '%' : '—'}</td></tr>`).join('');
+    return `<section class="hx"><div class="sec-h"><h2>Time and progress</h2><p>Time counts while the site is open and you use it (it stops after 90 s without a tap or a scroll), on all your devices.</p></div>
+      <div class="hx-g">
+        <div class="hx-k"><div><span class="svn s">${hm(sum(T[today]))}</span><span class="svl">today</span></div><div><span class="svn s">${hm(week)}</span><span class="svl">last 7 days</span></div><div><span class="svn s">${hm(tot)}</span><span class="svl">since the start</span></div></div>
+        <figure class="hx-f"><figcaption>Revision time, the last 14 days</figcaption>${bars}</figure>
+        ${mrows.length ? `<div class="hx-m"><p class="hx-t">This week, by module</p><ul>${mrows.map(([n, v, c]) => `<li style="--cc:${c}"><span>${esc(n)}</span><span class="hx-b"><i style="width:${Math.max(3, 100 * v / wmax).toFixed(1)}%"></i></span><b>${hm(v)}</b></li>`).join('')}</ul></div>` : ''}
+        <figure class="hx-f">${curve ? `<figcaption>Right answers per day, the last 30 days (days with 5 answers or more)</figcaption>${curve}` : '<figcaption>Right answers per day</figcaption><p class="small">The curve appears after two days with 5 answers or more.</p>'}</figure>
+      </div>
+      ${tbl ? `<details class="hx-d"><summary>See the numbers</summary><table><thead><tr><th>Day</th><th>Time</th><th>Answers</th><th>Right</th></tr></thead><tbody>${tbl}</tbody></table></details>` : ''}</section>`;
+  }
+  function examsHtml() {
+    if (!S.ex.length) return '';
+    const rows = S.ex.slice().reverse().map(e => { const p = e.p != null ? e.p : e.ok, mm = modMeta(e.mod);
+      return `<tr style="--cc:${tc(mm.color)}"><td>${fmtDay(e.t)} ${fmtDM(e.t)}<small>${new Date(e.t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Casablanca' })}</small></td><td><i class="hx-dot"></i>${esc(mm.short)}<small>${esc((e.title || '').replace(/^Exam · /, ''))}</small></td><td><b>${fp(p)}</b>/${e.n}<small>${pct(p, e.n)}%</small></td></tr>`; }).join('');
+    return `<section class="hx hx-ex"><div class="sec-h"><h2>Every mock exam</h2><p>${S.ex.length} exam${S.ex.length > 1 ? 's' : ''} in exam mode, newest first, with the points as at the faculty.</p></div>
+      <div class="hx-w"><table><thead><tr><th>When</th><th>Module</th><th>Points</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  }
+
+  /* ---------- the plan of the day: what to do today so that every module is ready on its exam day ---------- */
+  // days are counted in Casablanca time: 'YYYY-MM-DD'
+  const dayKey = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'Africa/Casablanca' });
+  const dayGap = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+  // Each module spreads what is left (its need) evenly over the days until its exam: need ÷ days left = today's share.
+  // Inside a module, the share goes to its chapters by score (final chapters first, then the most to do), 5 to 20 a chapter.
+  // The plan is fixed at the first visit of the day (S.plan), so answering does not move the goal; it is saved with the account.
+  function makePlan() {
+    const today = dayKey(Date.now()), items = [];
+    const needs = chapterNeeds();
+    for (const mm of MODS) {
+      const chs = needs.filter(t => t.mm.id === mm.id && t.need >= .5); if (!chs.length) continue;
+      const days = Math.max(1, dayGap(today, dayKey(mm.date)));
+      let left = Math.ceil(chs.reduce((a, t) => a + t.need, 0) / days);
+      for (const t of chs.sort((x, y) => (y.fin - x.fin) || (y.need - x.need))) {
+        if (left <= 0) break;
+        const n = Math.min(20, t.qs.length, Math.max(Math.min(5, Math.ceil(t.need)), Math.min(Math.ceil(t.need), left)));
+        items.push({ m: mm.id, c: t.c.id, n }); left -= n;
+      }
+    }
+    return { d: today, t: Date.now(), items };
+  }
+  function todayPlan() {
+    const today = dayKey(Date.now());
+    // the account is not read yet (slow network): show a plan, but fix it only once the saved progress is known
+    let plan = S.plan;
+    if (!plan || plan.d !== today || !Array.isArray(plan.items)) { plan = makePlan(); if (!USER || !USER.uid || ACCT === USER.uid) { S.plan = plan; save(); } }
+    // done today: the prof questions of the chapter answered since midnight (Casablanca, UTC+1 in winter)
+    const since = Date.parse(today + 'T00:00:00+01:00'), done = {};
+    for (const x of answerLog()) if (x[0] >= since && QBY[x[1]] && !PK[QBY[x[1]].cat] && QBY[x[1]].cat !== 'other') { const q = QBY[x[1]], k = q.mod + '/' + q.ch; (done[k] = done[k] || new Set()).add(x[1]); }
+    const needs = chapterNeeds();
+    const rows = plan.items.map(it => {
+      const t = needs.find(x => x.mm.id === it.m && x.c.id === it.c); if (!t) return null;
+      return { t, n: it.n, got: Math.min(it.n, done[it.m + '/' + it.c] ? done[it.m + '/' + it.c].size : 0) };
+    }).filter(Boolean);
+    return { d: today, rows, n: rows.reduce((a, r) => a + r.n, 0), got: rows.reduce((a, r) => a + r.got, 0) };
+  }
+  function todayCard() {
+    const P = todayPlan(), nx = MODS.find(m => Date.now() < Date.parse(m.date) && DATA[m.id]);
+    if (!P.rows.length) return nx ? `<section class="dplan"><div class="dp-h"><div><p class="dp-k">Today · ${fmtDay(Date.now())} ${fmtDM(Date.now())}</p><h2>Nothing left to plan</h2></div></div><p class="dp-f">Every chapter is in memory. Keep it there with the fading answers on the Progress page.</p></section>` : '';
+    const left = P.n - P.got, all = !left;
+    const mods = [...new Set(P.rows.map(r => r.t.mm.id))].length;
+    let h = `<section class="dplan" id="today"><div class="dp-h"><div><p class="dp-k">Today · ${fmtDay(Date.now())} ${fmtDM(Date.now())}</p>
+      <h2>${all ? 'Today\'s plan is done' : `${P.n} questions in ${P.rows.length} chapter${P.rows.length > 1 ? 's' : ''}`}</h2>
+      <p class="dp-s">${all ? `${P.n} questions done. Anything more is a bonus.` : `${P.got ? P.got + ' done, ' + left + ' to go' : mods + ' module' + (mods > 1 ? 's' : '')}${nx ? ` · ${daysLeft(nx.date)} days to ${esc(nx.short)}` : ''}`}</p></div>
+      <div class="dp-r" role="img" aria-label="${P.got} of ${P.n} done"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" class="bg"/><circle cx="18" cy="18" r="15.5" class="fg" style="stroke-dasharray:${(97.4 * P.got / P.n).toFixed(1)} 97.4"/></svg><b>${pct(P.got, P.n)}<small>%</small></b></div></div>
+      <ol class="dp-l">`;
+    const SHOW = 6, firstTodo = P.rows.findIndex(x => x.got < x.n);
+    P.rows.forEach((r, k) => {
+      const t = r.t, ok = r.got >= r.n;
+      if (k === SHOW) h += `</ol><details class="dp-more"><summary>${P.rows.length - SHOW} more chapter${P.rows.length - SHOW > 1 ? 's' : ''} today</summary><ol class="dp-l">`;
+      h += `<li class="${ok ? 'ok' : ''}" style="--cc:${tc(t.s.color)}"><span class="code">${esc(t.c.id)}</span>
+        <span class="tt"><b>${esc(t.c.t)}</b>${t.fin ? FINB : ''}<span>${esc(t.mm.short)} · ${fmtDay(t.mm.date)} ${fmtDM(t.mm.date)} · ${esc(t.why)}</span></span>
+        <span class="dp-n">${ok ? '✓' : (r.got ? `<b>${r.got}</b>/` : '') + r.n + ' q'}</span>
+        ${ok ? `<button class="btn" data-plan="${k}">Again</button>` : `<button class="btn${k === firstTodo ? ' go' : ''}" data-plan="${k}">Start</button>`}</li>`;
+    });
+    const fc = dueCards().length;
+    h += `</ol>${P.rows.length > SHOW ? '</details>' : ''}${fc ? `<a class="dp-fc" href="#/cards"><span><b>${fc} flashcard${fc > 1 ? 's' : ''}</b> due today</span><span class="go">Review</span></a>` : ''}<p class="dp-f">Worked out from the exam dates, what is in memory in each chapter and the number of prof questions: each module gets its share of the days left. Chapters on the final come first; the chapters of former profs are left out. A new plan every morning.</p></section>`;
+    _planRows = P.rows;
+    return h;
+  }
+  let _planRows = [];
+  function planGo(k) { const r = _planRows[k]; if (r) treat(r.t, Math.max(5, r.n - (r.got < r.n ? r.got : 0))); }
   /* ---------- what the profs ask most: chapters ranked by questions in past papers and class tests ---------- */
   const paperOf = src => src.replace(/ · .*/, '');
   const OTHER_PROF = { phy2: ['X0'], sem1: ['OLD', 'RX'] };   // chapters that only hold papers of a former or other professor
@@ -1257,12 +1487,13 @@ const EFM2 = (() => {
     // triage
     const tri = triage().slice(0, 5);
     if (tri.length) {
-      h += `<section class="tri"><div class="sec-h"><h2>Treat next</h2><p>Chapters with little in memory, many prof questions and an exam coming soon.</p></div><ol>`;
+      h += `<section class="tri"><div class="sec-h"><h2>Treat next</h2><p>Chapters with little in memory, many prof questions and an exam coming soon. Chapters on the final come first in their module; former profs' chapters are left out.</p></div><ol>`;
       tri.forEach((t, k) => {
         h += `<li style="--cc:${tc(t.s.color)}"><span class="code">${esc(t.c.id)}</span><span class="tt"><b>${esc(t.c.t)}</b><span>${esc(t.mm.short)} · ${esc(t.why)}</span></span><i class="mm" style="--m:${t.v.mem}%" title="${t.v.mem}% in memory"></i><button class="btn${k ? '' : ' go'}" data-treat="${k}">Start</button></li>`;
       });
       h += `</ol></section>`;
     }
+    h += historyHtml();
     // one bed per module: a skyline of its chapters, bar height = memory, ghost = questions done
     h += `<section class="beds"><div class="sec-h"><h2>Every module</h2><p>One bar per chapter. The bar is what is in memory now, the outline what you have done. Tap a bar to work on it.</p></div>`;
     for (const mm of MODS) {
@@ -1281,15 +1512,18 @@ const EFM2 = (() => {
         <div class="skw">${bars}</div>${ex.length ? `<p class="bex">Exam mode: ${ex.map(e => `<span title="${new Date(e.t).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })}">${fp(e.p != null ? e.p : e.ok)}/${e.n}</span>`).join(' → ')}</p>` : ''}</article>`;
     }
     h += `</section>`;
+    h += examsHtml();
     // display + reset
     const tp = themePref();
     h += `<section class="setts"><div class="sec-h"><h2>Display</h2></div>
       <div class="seg" role="radiogroup" aria-label="Theme">${[['light', 'Light'], ['dark', 'Black'], ['auto', 'Same as my device']].map(([k, l]) => `<button role="radio" aria-checked="${tp === k}" class="${tp === k ? 'on' : ''}" data-th="${k}">${l}</button>`).join('')}</div>
       <p class="small">Black is easier on the eyes at night and saves battery on phones.</p>
+      ${installHtml()}
       <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account.</span></div></section>`;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
+    const ib = $('#instbtn'); if (ib) ib.onclick = () => { const e = _install; _install = null; e.prompt(); e.userChoice.finally(() => route()); };
     const b = $('#reset');
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
@@ -1322,6 +1556,12 @@ const EFM2 = (() => {
     const lk = new Set((S.log || []).map(x => x[0] + x[1]));
     S.log = (S.log || []).concat((c.log || []).filter(x => !lk.has(x[0] + x[1]))).sort((a, b) => a[0] - b[0]).slice(-2000);
     S.sum = S.sum || {}; for (const [k, r] of Object.entries(c.sum || {})) { const l = S.sum[k]; if (!l || (r.t || 0) > (l.t || 0)) S.sum[k] = r; }
+    // revision time: each device's own counter only grows, so the larger number is the right one
+    if (c.tm && typeof c.tm === 'object') { S.tm = S.tm || {};
+      for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
+        for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
+    // the plan of the day: the same on every device, the one made first that day wins
+    const cp = c.plan; if (cp && cp.d && Array.isArray(cp.items) && (!S.plan || cp.d > S.plan.d || (cp.d === S.plan.d && (cp.t || 0) < (S.plan.t || 0)))) S.plan = cp;
     return keepSess ? false : mergeSess(cloud);
   }
   // everything dated before a reset (r0): answers and stars, exams, the answer log, summary marks and flashcards
@@ -1331,6 +1571,9 @@ const EFM2 = (() => {
     if (Array.isArray(o.ex)) o.ex = o.ex.filter(e => e && (e.t || 0) >= r0);
     if (Array.isArray(o.log)) o.log = o.log.filter(x => Array.isArray(x) && x[0] >= r0);
     if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
+    if (o.plan && (o.plan.t || 0) < r0) delete o.plan;
+    // revision time: the days before the day of the reset
+    if (o.tm && typeof o.tm === 'object') { const d0 = dayKey(r0); for (const D of Object.values(o.tm)) for (const day of Object.keys(D || {})) if (day < d0) delete D[day]; }
   }
   // the last QCM used on any device (field X): the one touched last wins. True when this device takes it.
   function mergeSess(cloud) {
@@ -1485,6 +1728,7 @@ const EFM2 = (() => {
     cal: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2.5M13.5 14H16M8 17h2.5"/>',
     hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
+    cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
   const SIDE_OPEN = new Set();   // modules the person opened in the menu
@@ -1499,6 +1743,7 @@ const EFM2 = (() => {
     if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;
     h += `<a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
+      <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
       <a href="#/stats">${sic('chart')}<span>My progress</span></a></nav>
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
@@ -1623,6 +1868,7 @@ const EFM2 = (() => {
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'radar') radar(b);
+      else if (a === 'cards') cardsView();
       else if (a === 'dates') datesView();
       else home();
       sideNav();
@@ -1641,8 +1887,36 @@ const EFM2 = (() => {
     else if (e.key === 'Enter') { if (SESS.mode === 'practice' && !checked) check(); else next(); e.preventDefault(); }
     else if (e.key === 'ArrowRight') next(); else if (e.key === 'ArrowLeft') prev();
   }
+  /* ---------- offline: the app keeps what it has loaded (sw.js); answers wait on the device for the network ---------- */
+  let _install = null;
+  function offlineInit() {
+    if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
+    navigator.serviceWorker.register('sw.js?v=' + (window.EFM2_V || '0')).then(() => navigator.serviceWorker.ready).then(reg => {
+      // the files of this first visit were loaded before the worker: hand it their list (not the slides: they stay as they are opened)
+      const urls = performance.getEntriesByType('resource').map(r => r.name).filter(u => u.startsWith(location.origin) && !/\/slides\/[^/]+\/\d+\.webp/.test(u));
+      if (reg.active) reg.active.postMessage({ t: 'keep', urls: [location.href.split('#')[0]].concat(urls) });
+    }).catch(() => { });
+    addEventListener('beforeinstallprompt', e => { e.preventDefault(); _install = e; if (location.hash.startsWith('#/stats')) route(); });
+  }
+  addEventListener('offline', () => toast('No connection. You can keep working: your answers stay on this device and go to your account when the network is back.'));
+  addEventListener('online', () => {
+    toast('Back online.');
+    const uid = USER && USER.uid; if (!uid || !window.EFM2Account) return;
+    // the account could not be read at the start (opened offline): read it now, then send what was done meanwhile
+    if (ACCT !== uid) window.EFM2Account.load(uid).then(c => { if (!USER || USER.uid !== uid) return; mergeProgress(c, true); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = uid; pushAccount(); if (!location.hash.startsWith('#/q')) route(); }, () => { });
+    else pushAccount();
+  });
+  const standalone = () => (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  function installHtml() {
+    if (standalone()) return `<p class="small inst">${IC.cloud}<span>The app is installed. What you have opened works without network.</span></p>`;
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    return `<div class="inst"><p><b>Install the app</b> · it opens like an app and works without network for everything you have already opened (questions, summaries, slides).</p>
+      ${_install ? '<button class="btn" id="instbtn">Install EFM2</button>' : `<p class="small">${ios ? 'In Safari: tap the Share button, then “Add to Home Screen”.' : 'In Chrome or Edge: the menu ⋮, then “Install app” or “Add to Home screen”.'}</p>`}</div>`;
+  }
+
   function start() {
     load();
+    offlineInit();
     applyTheme();
     const tb = $('#themebtn');
     if (tb) tb.onclick = () => setTheme(DARK ? 'light' : 'dark');
@@ -1655,5 +1929,5 @@ const EFM2 = (() => {
     sideInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], startSession } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();

@@ -9,7 +9,7 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
 (async () => {
   const b = await chromium.launch();
   for (const dev of ['iPhone 13', 'Desktop Chrome']) {
-    const ctx = await b.newContext({ ...devices[dev] }); const p = await ctx.newPage();
+    const ctx = await b.newContext({ serviceWorkers: 'block', ...({ ...devices[dev] }) }); const p = await ctx.newPage();
     const errs = []; p.on('pageerror', e => errs.push(e.message));
     await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
     await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
@@ -47,7 +47,7 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
     // after the midterm day the banner goes away
     await ctx.close();
   }
-  const ctx = await b.newContext(); const p = await ctx.newPage();
+  const ctx = await b.newContext({ serviceWorkers: 'block' }); const p = await ctx.newPage();
   await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
   await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
   await p.addInitScript(() => { const T = Date.parse('2026-12-15T09:00:00+01:00'); Date.now = () => T; });
