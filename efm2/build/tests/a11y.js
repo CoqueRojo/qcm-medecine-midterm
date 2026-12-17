@@ -8,7 +8,7 @@ let AXE = process.env.AXE || '';
 if (!AXE) { try { AXE = require.resolve('axe-core/axe.min.js'); } catch (e) { for (const p of ['/tmp/axe/node_modules/axe-core/axe.min.js']) if (fs.existsSync(p)) AXE = p; } }
 const FAKE = `window.EFM2Account={init(c,onUser){setTimeout(()=>onUser({uid:'u1',name:'Sam',email:'sam@example.com',photo:''}),30)},signIn(){},signOut(){},async load(){return null},async save(){}};`;
 const results = []; const check = (n, ok, i) => { results.push(!!ok); console.log((ok ? 'PASS ' : 'FAIL ') + n, i === undefined ? '' : i); };
-const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam', '#/s3/sem1/res/summary', '#/s3/sem1/res/summary/R1a', '#/radar', '#/stats', '#/dates', '#/cards', '#/s3/bioc/bc/td', '#/mt/anat3-final-mx'];
+const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam', '#/s3/sem1/res/summary', '#/s3/sem1/res/summary/R1a', '#/radar', '#/stats', '#/dates', '#/cards', '#/s3/bioc/bc/td', '#/mt/anat3-final-mx', '#/fav', '#/sheet/bioc', '#/sheet/phy2', '#/s3/bioc/bc/summary/C2'];
 (async () => {
   const b = await chromium.launch();
   if (!AXE) console.log('(axe-core not found: tap targets only)');
@@ -30,7 +30,7 @@ const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam',
         const name = `${dev} ${theme} ${h === 'Q' ? 'question' : h === 'R' ? 'exam result' : h}`;
         if (AXE) {
           // the steps of a summary appear one after the other when scrolled into view: show them all first
-          await p.evaluate(() => document.querySelectorAll('.chain').forEach(c => c.classList.add('go'))); await p.waitForTimeout(1500);
+          await p.evaluate(() => document.querySelectorAll('.chain').forEach(c => c.classList.add('go'))); await p.waitForTimeout(3000);   // the 7th step of a chain fades in after about 2 s
           await p.addScriptTag({ path: AXE });
           const r = await p.evaluate(async () => (await axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa'] }, resultTypes: ['violations'] })).violations.map(v => ({ id: v.id, n: v.nodes.length, ex: v.nodes.slice(0, 3).map(x => x.target.join(' ') + (x.any[0] && x.any[0].data && x.any[0].data.contrastRatio ? ' ' + x.any[0].data.contrastRatio : '')) })));
           check(name + ': axe WCAG A/AA', !r.length, r.map(v => `${v.id} ×${v.n} ${v.ex.join(' | ')}`).join(' ; '));
