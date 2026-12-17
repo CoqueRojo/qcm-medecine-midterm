@@ -9,7 +9,7 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; 
 (async () => {
   const b = await chromium.launch();
   for (const [dev, tag] of [['iPhone 13', 'phone'], [null, 'pc']]) {
-    const ctx = await b.newContext(dev ? { ...devices[dev] } : { viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+    const ctx = await b.newContext({ serviceWorkers: 'block', ...(dev ? { ...devices[dev] } : { viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 }) });
     const p = await ctx.newPage(); const errs = [], miss = [];
     p.on('pageerror', e => errs.push(e.message));
     p.on('response', r => { if (r.status() >= 400) miss.push(r.url()); });

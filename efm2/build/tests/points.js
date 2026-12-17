@@ -7,7 +7,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
 (async () => {
   const b = await chromium.launch();
   for (const [dev, tag, theme] of [['iPhone 13', 'phone', 'dark'], [null, 'pc', 'light']]) {
-    const ctx = await b.newContext(dev ? { ...devices[dev] } : { viewport: { width: 1280, height: 900 } });
+    const ctx = await b.newContext({ serviceWorkers: 'block', ...(dev ? { ...devices[dev] } : { viewport: { width: 1280, height: 900 } }) });
     const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
     await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
     await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
@@ -22,7 +22,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
           two: [T.points(fake([1, 3]), id, [1, 3]), T.points(fake([1, 3]), id, [3]), T.points(fake([1, 3]), id, [3, 0])],
           one: [T.points(fake([2]), id, [2]), T.points(fake([2]), id, [2, 1])],
           perm: T.points(fake([0, 1, 2]), [3, 2, 1, 0], [1, 2]),   // shown options D C B A: ticking C and B = options 2 and 1
-          gone: ['sr07', 'sr08', 'vfem10', 'a3082', 'pb14', 'sd26'].map(x => !!T.q(x)), aiFixed: T.q('aisem1C3-17') && T.q('aisem1C3-17').a.length
+          gone: ['sr07', 'sr08', 'vfem10', 'a3082', 'pb14', 'sd26'].map(x => !!T.q(x)), aiFixed: null
         };
       });
       ok(JSON.stringify(u.three) === '[1,0.5,0,0,0]', '3 right: 3/3=1, 2/3=0.5, 1/3=0, a wrong one=0, blank=0 ' + JSON.stringify(u.three));
@@ -30,7 +30,11 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
       ok(JSON.stringify(u.one) === '[1,0]', '1 right: 1, with a wrong one=0 ' + JSON.stringify(u.one));
       ok(u.perm === .5, 'shuffled options are scored on the real options');
       ok(u.gone.every(x => !x), 'questions with 4 right options are off the site');
-      ok(u.aiFixed === 3, 'the AI case question now has 3 right options');
+      // the AI questions of a module load when it is opened (lot 3)
+      const ai0 = await p.evaluate(() => !!EFM2._t.q('aisem1C3-17'));
+      const aiFixed = await p.evaluate(async () => { await EFM2._t.need('sem1'); const q = EFM2._t.q('aisem1C3-17'); return q && q.a.length; });
+      ok(!ai0, 'the AI questions are not loaded with the home page');
+      ok(aiFixed === 3, 'the AI case question now has 3 right options');
     }
     // a practice session: a half point, a zero, a full point
     const ids = await p.evaluate(() => {

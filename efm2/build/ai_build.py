@@ -4,7 +4,8 @@
 Source: build/ai/<module>-<sub>.txt, one file per sub-module, written by hand:
 
     # CH R1a                      chapter of the site (must exist in data/<module>.js)
-    STYLE Pr N. Zaghba            whose exam style the questions copy (shown as a tag)
+    STYLE Pr N. Zaghba            whose exam style the questions copy (shown as a tag); "STYLE from the booklet" = no prof paper known
+                                  (History and Art: S: then gives booklet pages)
     CASE: A 58-year-old man ...   starts a clinical case: the next questions belong to it
     ENDCASE                       back to plain AI questions (a new CH also ends a case)
     Q: The causes of ... are:     the stem
@@ -58,7 +59,7 @@ def parse(path, mod, sub, chapters, dk):
         if sl and d:
             for x in sl:
                 assert 1 <= x <= d['n'], (path.name, q['q'], 'slide', x)
-            q['img'] = {'sls': [{'p': f"efm2/slides/{d['d']}/{x}.webp", 'cap': f"{d['f'].rsplit('.', 1)[0]}, slide {x}"} for x in sl]}
+            q['img'] = {'sls': [{'p': f"efm2/slides/{d['d']}/{x}.webp", 'cap': f"{d['f'].rsplit('.', 1)[0]}, {d.get('u', 'slide').lower()} {x}"} for x in sl]}
         qs.append(q)
         cur = None
 
@@ -78,7 +79,7 @@ def parse(path, mod, sub, chapters, dk):
         elif line.startswith('Q:'):
             close()
             cur = {'sub': sub, 'ch': ch, 'cat': 'cas' if case else 'gen', 'q': line[2:].strip(), 'o': [], 'a': [], 'w': [], 'ks': 'gen',
-                   'src': ['Clinical case' if case else 'AI · ' + (style + "'s style" if style else 'from the slides')]}
+                   'src': ['Clinical case' if case else 'AI · ' + (style if style.startswith('from ') else style + "'s style" if style else 'from the slides')]}
             if case:
                 cur['case'] = case
         elif line[0] in '+-' and cur is not None:

@@ -6,7 +6,7 @@ const FAKE = `window.EFM2Account={init(c,onUser){setTimeout(()=>onUser({uid:'u1'
  async save(uid,d){const nested=(x,inArr)=>Array.isArray(x)?(inArr||x.some(y=>nested(y,true))):(x&&typeof x==='object'?Object.values(x).some(y=>nested(y,false)):false);
    if(nested(d,false)) throw new Error('Nested arrays are not supported'); await window.__save(uid,JSON.parse(JSON.stringify(d)))}};`;
 async function device(b, name) {
-  const ctx = await b.newContext({ viewport: { width: 1100, height: 800 } });
+  const ctx = await b.newContext({ serviceWorkers: 'block', ...({ viewport: { width: 1100, height: 800 } }) });
   await ctx.exposeFunction('__load', uid => STORE[uid] || null);
   await ctx.exposeFunction('__save', (uid, d) => { STORE[uid] = d; });
   await ctx.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={projectId:"x"};' }));

@@ -12,7 +12,7 @@ const STUB = `
     load(uid) { return window.dbLoad(uid).then(r => { if (r === 'FAIL') throw new Error('offline'); return r; }); },
     save(uid, d) { return window.dbSave(uid, d); } };`;
 async function open(browser) {
-  const ctx = await browser.newContext(), p = await ctx.newPage();
+  const ctx = await browser.newContext({ serviceWorkers: 'block' }), p = await ctx.newPage();
   p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
   await p.exposeFunction('dbLoad', async uid => { if (DELAY[uid]) await new Promise(r => setTimeout(r, DELAY[uid])); return FAIL_LOAD ? 'FAIL' : (DB[uid] ? JSON.parse(JSON.stringify(DB[uid])) : null); });
   await p.exposeFunction('dbSave', async (uid, d) => { DB[uid] = d; });
