@@ -1330,3 +1330,98 @@ p.inst{display:flex;gap:8px;align-items:center}p.inst svg{width:18px;height:18px
 [data-theme=dark] .chip.sg,[data-theme=dark] .chip.ts,[data-theme=dark] .chip.cs,[data-theme=dark] .chip.tr,[data-theme=dark] .chip.fc{color:#000}
 .in3 .lb{opacity:1}
 [data-theme=dark] .in3,[data-theme=dark] .in3 .lb,[data-theme=dark] .sum table th{color:#000}
+
+/* ---------- home, short (lot 3): daily goal, the rest folded ---------- */
+.monitor.short{padding:18px 22px 16px}
+.monitor.short .mon-sub{display:none}
+.monitor.short h1{font-size:clamp(28px,4.4vw,40px)}
+.dgoal{margin-top:16px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.dg-n{display:grid;justify-items:center;min-width:64px}
+.dg-n b{font:600 34px/1 var(--serif);color:var(--warn)}
+.dgoal.won .dg-n b{color:var(--ok)}
+.dg-n span{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.25}
+.dg-b{display:grid;gap:7px;min-width:0}
+.dg-b p{margin:0;display:grid;line-height:1.35}
+.dg-b p span{font-size:14px;color:var(--muted)}
+.dg-bar{display:block;height:8px;border-radius:4px;background:var(--tint);overflow:hidden}
+.dg-bar i{display:block;height:100%;background:var(--ok);border-radius:4px}
+.dg-d{display:flex;gap:4px}
+.dg-d i{width:14px;height:14px;border-radius:3px;background:var(--tint);border:1px solid var(--line)}
+.dg-d i.part{background:color-mix(in srgb,var(--ok) 35%,var(--card))}
+.dg-d i.ok{background:var(--ok);border-color:var(--ok)}
+.dg-d i.now{outline:2px solid var(--ink);outline-offset:1px}
+.dg-g{display:grid;gap:4px;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.dg-g select{font:500 16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:8px 6px;min-height:44px;text-transform:none;letter-spacing:0}
+@media (max-width:560px){.dgoal{grid-template-columns:auto 1fr}.dg-g{grid-column:1/-1;grid-template-columns:auto 1fr;align-items:center;gap:10px}}
+.hmore{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.hmore>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:14px 44px 14px 16px;position:relative;min-height:44px}
+.hmore>summary::-webkit-details-marker{display:none}
+.hmore>summary::after{content:"";position:absolute;right:18px;top:20px;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}
+.hmore[open]>summary::after{transform:rotate(-135deg);top:24px}
+.hmore>summary b{font:600 18px var(--serif)}
+.hmore>summary span{font-size:14px;color:var(--muted)}
+.hmore[open]{padding:0 14px 14px}
+.hmore[open]>summary{padding-left:2px}
+.mon-cal{padding:10px 14px 6px}
+
+/* ---------- favourites, my cards, previous / next chapter (lot 3) ---------- */
+.shead-t{position:relative;padding-right:46px;flex:1}
+.shead-t>.star{position:absolute;right:-6px;top:-4px}
+.tpn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;margin-top:12px}
+.tpn .tnext{margin:0}
+.tpn .tprev{margin-right:auto}
+.tpn .tnext:not(.tprev){margin-left:auto;text-align:right}
+.myc{max-width:640px;margin-top:14px;display:grid;gap:10px}
+.myc-l{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.myc-l li{display:flex;gap:8px;align-items:center;padding:8px 12px;border-top:1px solid var(--line)}
+.myc-l li:first-child{border-top:0}
+.myc-l li>span{flex:1;min-width:0;display:grid;line-height:1.35}
+.myc-l li>span>span{color:var(--muted);font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.myc-l li b{white-space:pre-wrap;overflow-wrap:anywhere;font-weight:600}
+.myc-f{display:grid;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px}
+.myc-f label{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+.myc-f textarea{font:16px/1.45 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:8px 10px;resize:vertical}
+.myc-f>div{display:flex;gap:12px;align-items:center}
+.myc>.btn{justify-self:start}
+.sec small{font:500 15px var(--sans);color:var(--muted);margin-left:6px}
+.chl.favq li>div{grid-template-columns:58px 1fr auto auto}
+.chl.favc li>div{grid-template-columns:1fr auto;padding:4px 8px 4px 0}
+.chl .fav-a{display:grid;grid-template-columns:58px 1fr;gap:12px;align-items:center;padding:7px 0 7px 16px;color:var(--ink);text-decoration:none}
+.chl .fav-a:hover .t{text-decoration:underline}
+@media (max-width:620px){.chl.favq li>div{grid-template-columns:50px 1fr}.chl.favq .n{grid-column:2}.chl.favq .btn{grid-column:1/-1;justify-self:start}.chl .fav-a{grid-template-columns:50px 1fr}}
+.favq .pdf,.favc .pdf,.favm .pdf{display:block;font:400 13.5px var(--sans);color:var(--muted);margin-top:2px}
+
+/* ---------- formulas and normal values sheet (lot 3) ---------- */
+.shlk{display:grid;gap:2px;margin:16px 0 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:4px;padding:12px 16px;color:var(--ink);text-decoration:none}
+.shlk b{font:600 17px var(--serif)}.shlk span{font-size:14px;color:var(--muted)}
+.shlk:hover b{text-decoration:underline}
+.shp{margin-top:12px}
+.shv{columns:2 360px;column-gap:18px}
+.sh-ch{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px 14px 12px;margin:0 0 14px}
+.sh-ch h3{font:600 16px var(--sans);margin:0 0 6px}
+.sh-ch h3 a{color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline;min-height:32px}
+.sh-ch h3 a:hover{text-decoration:underline}
+.sh-ch .code{font:600 13px var(--sans);color:color-mix(in srgb,var(--cc) 72%,#000);background:color-mix(in srgb,var(--cc) 12%,var(--card));border-radius:3px;padding:2px 7px;flex:none}
+[data-theme=dark] .sh-ch .code{color:color-mix(in srgb,var(--cc) 70%,#fff)}
+.sh-t{width:100%;border-collapse:collapse;font-size:14.5px}
+.sh-t th{text-align:left;font-weight:500;color:var(--muted);padding:5px 10px 5px 0;vertical-align:top;width:42%}
+.sh-t td{padding:5px 0;font-weight:600;color:var(--ink)}
+.sh-t tr+tr th,.sh-t tr+tr td{border-top:1px solid var(--line)}
+.sh-f{margin:8px 0 0;display:grid;gap:2px;background:var(--tint);border-radius:4px;padding:7px 10px;font-size:14.5px}
+.sh-f b{font-weight:600;color:var(--muted);font-size:13px}
+.sh-f span{font:600 15px var(--serif);color:var(--ink)}
+.sh-foot{margin-top:8px}
+@media print{
+  body{background:#fff}
+  .top,.lnav,.side-scrim,#themebtn,.shp,.toast,.crumbs{display:none!important}
+  main,#app{margin:0!important;padding:0!important;max-width:none!important}
+  .phead{padding:0 0 6px;border:0}.phead h1{font-size:22px}.phead p{font-size:11px}
+  .shv{columns:2;column-gap:10px}
+  .sh-ch{border:1px solid #bbb;padding:5px 8px;margin:0 0 6px;box-shadow:none}
+  .sh-ch h3{font-size:12px;margin:0 0 2px}.sh-ch h3 a{min-height:0}
+  .sh-t{font-size:10.5px}.sh-t th,.sh-t td{padding:2px 6px 2px 0}
+  .sh-f{font-size:10.5px;padding:3px 6px;margin-top:3px}.sh-f span{font-size:11px}
+  h2.sec{font-size:14px;margin:6px 0 4px;break-after:avoid}
+}
+@media (max-width:760px),(pointer:coarse){.sh-ch h3 a{min-height:44px;align-items:center}}
+[data-theme=dark] .snav a.on,[data-theme=dark] .sum .flow .st.dk{color:#000}

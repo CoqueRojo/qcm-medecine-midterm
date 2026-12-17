@@ -135,7 +135,7 @@ const EFM2 = (() => {
     try { let d = localStorage.getItem('efm2-dev'); if (!d) { d = Math.random().toString(36).slice(2, 10); localStorage.setItem('efm2-dev', d); } return d; } catch (e) { return 'x'; }
   }
   function pageMod() {
-    const h = location.hash, m = /^#\/(?:s3|m|radar)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
+    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
     if (m && DATA[m[1]]) return m[1];
     if (mt && midterm(mt[1])) return midterm(mt[1]).mod;
     if (h.startsWith('#/q') && SESS && DATA[SESS.mod]) return SESS.mod;
@@ -155,6 +155,37 @@ const EFM2 = (() => {
     const out = {};
     for (const D of Object.values(S.tm || {})) for (const [day, X] of Object.entries(D || {})) { const o = out[day] = out[day] || {}; for (const [m, v] of Object.entries(X || {})) o[m] = (o[m] || 0) + (+v || 0); }
     return out;
+  }
+  /* ---------- daily goal and streak ----------
+     S.dq[device][day] = questions answered that day on that device: a device only adds to its own counter, so two copies
+     merge by taking the larger number (like S.tm). S.gl = {n, t}: the goal in questions a day, the one changed last wins.
+     A day is in the streak when the goal was reached; today joins it once reached, and does not break it before midnight. */
+  const GOALS = [10, 20, 30, 50, 80];
+  const goalN = () => S.gl && GOALS.includes(+S.gl.n) ? +S.gl.n : 20;
+  const prevDay = day => dayKey(Date.parse(day + 'T12:00:00Z') - 864e5);
+  function countAnswer() { const D = (S.dq = S.dq || {})[devId()] = (S.dq[devId()] || {}), day = dayKey(Date.now()); D[day] = (D[day] || 0) + 1; }
+  function qByDay() {
+    const out = {};
+    for (const D of Object.values(S.dq || {})) for (const [day, v] of Object.entries(D || {})) out[day] = (out[day] || 0) + (+v || 0);
+    return out;
+  }
+  function streak() {
+    const by = qByDay(), g = goalN(), today = dayKey(Date.now());
+    let n = 0, day = (by[today] || 0) >= g ? today : prevDay(today);
+    while ((by[day] || 0) >= g) { n++; day = prevDay(day); }
+    return { n, today: by[today] || 0, g, by, todayKey: today };
+  }
+  function goalCard() {
+    const st = streak(), left = Math.max(0, st.g - st.today), done = !left;
+    const days = []; for (let k = 13, d = st.todayKey; k >= 0; k--) { days.unshift(d); d = prevDay(d); }
+    const dots = days.map(d => { const v = st.by[d] || 0, c = v >= st.g ? 'ok' : v ? 'part' : '';
+      return `<i class="${c}${d === st.todayKey ? ' now' : ''}" title="${fmtDay(Date.parse(d + 'T12:00:00Z'))} ${fmtDM(Date.parse(d + 'T12:00:00Z'))}: ${v} question${v === 1 ? '' : 's'}"></i>`; }).join('');
+    const msg = done ? `Goal reached today: ${st.today} questions.` : st.n ? `${left} more question${left > 1 ? 's' : ''} today to keep it going.` : `Answer ${st.g} questions today to start a streak.`;
+    return `<section class="dgoal${done ? ' won' : ''}" aria-label="Daily goal and streak"><div class="dg-n"><b>${st.n}</b><span>day${st.n === 1 ? '' : 's'} in a row</span></div>
+      <div class="dg-b"><p><b>Today: ${st.today} of ${st.g} questions</b><span>${msg}</span></p>
+        <span class="dg-bar" role="img" aria-label="${st.today} of ${st.g} questions today"><i style="width:${Math.min(100, 100 * st.today / st.g).toFixed(1)}%"></i></span>
+        <span class="dg-d" role="img" aria-label="The last 14 days">${dots}</span></div>
+      <label class="dg-g">Goal<select id="goalsel">${GOALS.map(n => `<option value="${n}"${n === st.g ? ' selected' : ''}>${n} a day</option>`).join('')}</select></label></section>`;
   }
   const hm = sec => { const m = Math.round(sec / 60); return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); };
 
@@ -191,6 +222,28 @@ const EFM2 = (() => {
   function more(mid, qs) {
     const m = DATA[mid]; if (!m) return;
     for (const q of qs) { if (QBY[q.id] || allRight(q)) continue; q.mod = mid; QBY[q.id] = q; (q.cat === 'cas' ? m.cq : q.cat === 'gen' ? m.gq : q.cat === 'td' ? m.tq : m.q).push(q); }
+  }
+  /* the AI questions, clinical cases and TD of a module (data/ai-<module>.js, data/td-<module>.js: about 1 MB in all) load
+     only when that module is opened (lot 3, Dec 2026), not with the home page; the prof questions load with the page */
+  const EXTRA = { anat3: ['ai-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1'], bioc: ['ai-bioc', 'td-bioc'] };
+  const _xp = {}, _xd = {}, _xf = {};   // loading, loaded, failed (offline: tried again once back online)
+  const extraOk = mid => !EXTRA[mid] || !!_xd[mid];
+  function needMod(mid) {
+    if (extraOk(mid)) return Promise.resolve();
+    return _xp[mid] = _xp[mid] || Promise.all(EXTRA[mid].map(f => new Promise((ok, no) => {
+      const sc = document.createElement('script'); sc.src = 'data/' + f + '.js?v=' + encodeURIComponent(window.EFM2_V || '');
+      sc.onload = ok; sc.onerror = () => no(new Error(f)); document.head.appendChild(sc);
+    }))).then(() => { _xd[mid] = true; }, e => { delete _xp[mid]; _xf[mid] = 1; throw e; });
+  }
+  addEventListener('online', () => { for (const k in _xf) delete _xf[k]; });
+  const needAll = () => Promise.all(Object.keys(EXTRA).filter(x => DATA[x]).map(needMod));
+  // the modules a page needs in full
+  function pageNeeds(a, b) {
+    if ((a === 's3' || a === 'm') && b && DATA[b]) return [b];
+    if (a === 'mt' && midterm(b)) return [midterm(b).mod];
+    if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
+    if (a === 'fav' && Object.entries(S.q).some(([id, r]) => r && r.s && !QBY[id])) return Object.keys(EXTRA);   // a starred AI question
+    return [];
   }
   function prefs(mid) {
     const d = { sub: 'all', cats: ['exam', 'class', 'bank', 'set'], ks: ['off', 'sl', 'warn'], which: 'all', order: 'course', chs: null, n: 40, min: 60, hint: true };
@@ -268,15 +321,15 @@ const EFM2 = (() => {
     // the strip scrolls sideways on a phone: it can be reached and scrolled with the keyboard too
     return `<div class="strip" tabindex="0" role="region" aria-label="Exam calendar, scroll sideways"><svg viewBox="0 0 ${W} 166" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
   }
-  function monitor(anim, user) {
+  function monitor(anim, user, short) {
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
     const first = user && user.name ? user.name.split(' ')[0] : '';
-    return `<section class="monitor">
-      <div class="mon-top"><div><p class="mon-k">UM6SS Faculty of Medicine, Semester 3, 2026-27</p>
+    return `<section class="monitor${short ? ' short' : ''}">
+      <div class="mon-top"><div>${short ? '' : '<p class="mon-k">UM6SS Faculty of Medicine, Semester 3, 2026-27</p>'}
         <h1>${first ? 'Hello ' + esc(first) + '.' : 'EFM2 revision'}</h1>
         <p class="mon-sub">Your course summaries and the profs' exam questions, for the January 2027 exams.</p></div>
         ${nx ? `<div class="vital"><span class="v-n">${daysLeft(nx.date)}</span><span class="v-l">days to<br>${esc(nx.title)}</span></div>` : ''}</div>
-      ${ecgStrip(anim)}
+      ${short ? '' : ecgStrip(anim)}
     </section>`;
   }
 
@@ -337,12 +390,12 @@ const EFM2 = (() => {
     };
   }
 
+  // home, short (SAM, 17 Dec 2026): where I stopped, today's plan and the daily goal; the rest folds away
   function home() {
     setNav('home'); crumbs([]);
     let h = `<section class="hello"><img class="logo" src="img/um6ss.png" alt="UM6SS, Mohammed VI University of Sciences and Health" width="515" height="156">
       <p class="hello-t"><b>Faculty of Medicine</b><span>Semester 3 · EFM2 · 2026-27</span></p></section>`;
-    h += monitor(!SEEN, USER);
-    SEEN = true;
+    h += monitor(!SEEN, USER, true);
     if (SESS && !SESS.done && DATA[SESS.mod]) {
       h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}${lastWhen()}</span></span><span class="go">Continue</span></a>`;
     } else if (SESS && SESS.done && DATA[SESS.mod]) {
@@ -350,20 +403,26 @@ const EFM2 = (() => {
       const p = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && QBY[x]).reduce((t, x) => t + points(QBY[x], SESS.perm[x] || [], SESS.sel[x] || []), 0);
       h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
     }
-    h += todayCard();
+    h += todayCard() + goalCard();
     for (const mt of liveMidterms()) h += mtBanner(mt);
+    let more = '';
     // a small reading of the vitals, which opens the Progress page
     const v = vit(Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')));
     if (v.ans) {
       const last = answerLog().slice(-32).map(x => x[2]);
-      h += `<a class="pulse" href="#/stats"><span class="pl-n">${v.mem}<small>%</small></span><span class="pl-t"><b>in memory</b><span>${v.due ? `${v.due} answer${v.due > 1 ? 's are' : ' is'} fading. Open Progress to treat them` : 'Nothing is fading. Open Progress'}</span></span><span class="pl-s" aria-hidden="true">${rhythm(last.concat(Array(Math.max(0, 32 - last.length)).fill(null)), { h: 44 })}</span></a>`;
+      more += `<a class="pulse" href="#/stats"><span class="pl-n">${v.mem}<small>%</small></span><span class="pl-t"><b>in memory</b><span>${v.due ? `${v.due} answer${v.due > 1 ? 's are' : ' is'} fading. Open Progress to treat them` : 'Nothing is fading. Open Progress'}</span></span><span class="pl-s" aria-hidden="true">${rhythm(last.concat(Array(Math.max(0, 32 - last.length)).fill(null)), { h: 44 })}</span></a>`;
     }
     const nx = MODS.find(m => daysLeft(m.date) >= 0 && DATA[m.id]);
     const top = nx ? asked(nx.id).slice(0, 3) : [];
-    if (top.length) h += `<section class="hotm"><div class="hot-h"><h2>Most asked in ${esc(nx.title)}</h2><a href="#/radar/${nx.id}">Every module</a></div><ol class="radl">${top.map(r => askedRow(nx.id, r, top[0].n)).join('')}</ol></section>`;
-    h += board();
+    if (top.length) more += `<section class="hotm"><div class="hot-h"><h2>Most asked in ${esc(nx.title)}</h2><a href="#/radar/${nx.id}">Every module</a></div><ol class="radl">${top.map(r => askedRow(nx.id, r, top[0].n)).join('')}</ol></section>`;
+    let open = false; try { open = localStorage.getItem('efm2-hmore') === '1'; } catch (e) { }
+    h += `<details class="hmore" id="hmore"${open ? ' open' : ''}><summary><b>More</b><span>Exam calendar${v.ans ? ', memory' : ''}${top.length ? ', most asked' : ''}, every chapter at a glance</span></summary>
+      <section class="monitor mon-cal">${ecgStrip(!SEEN && open)}</section>${more}${board()}</details>`;
+    SEEN = true;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => planGo(+b.dataset.plan));
+    const hmo = $('#hmore'); hmo.addEventListener('toggle', () => { try { localStorage.setItem('efm2-hmore', hmo.open ? '1' : '0'); } catch (e) { } });
+    $('#goalsel').onchange = e => { S.gl = { n: +e.target.value, t: Date.now() }; save(); home(); };
   }
 
   function lastWhen() {
@@ -440,7 +499,7 @@ const EFM2 = (() => {
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
     for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += `<div class="subs">`;
+    h += sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
@@ -469,7 +528,7 @@ const EFM2 = (() => {
           ${cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
+      ${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its exam questions.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = qs.filter(q => q.ch === c.id); const oq = m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
@@ -713,7 +772,7 @@ const EFM2 = (() => {
     const key = d.mod + '-' + d.sub + '-' + d.code;
     const cid = d.ch || d.code;                     // the site chapter (a part like E3 belongs to chapter E)
     const cq = m.q.filter(q => q.ch === cid && q.cat !== 'other'), cs = qStats(cq);
-    const units = sumUnits(d.mod, d.sub, m.chapters.filter(c => c.sub === s.id)), i = units.findIndex(c => c.id === d.code), nx = units[i + 1];
+    const units = sumUnits(d.mod, d.sub, m.chapters.filter(c => c.sub === s.id)), i = units.findIndex(c => c.id === d.code), nx = units[i + 1], pv = i > 0 ? units[i - 1] : null;
     S.sum = S.sum || {}; const st = S.sum[key] || {};
     const tag = t => Array.isArray(t) ? `<span class="tg ${esc(t[0])}">${t[1]}</span>` : t;
     const cards = d.cards || [], radar = d.radar || [], slides = d.slides || [];
@@ -728,7 +787,7 @@ const EFM2 = (() => {
     const svids = chVids(d.mod, d.sub, cid);
     const parts = [['u', 'Understand'], ['w', 'Video'], ['v', 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length));
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
-      <header class="shead"><span class="badge">${esc(d.code)}</span><div>${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : ''}<h1>${d.title}</h1>
+      <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : ''}<h1>${d.title}</h1>
         <p class="src">Source: <a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>${d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
@@ -766,11 +825,11 @@ const EFM2 = (() => {
         <button class="pass ${st.r ? 'on' : ''}" data-pass="r">${st.r ? '✓ I can recall it' : 'I can recall it without looking'}</button>
       </section>
       <section id="c" class="part"><h2 class="ph">Flashcards</h2>
-        ${cards.length ? `<p class="lead">${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it. Each card comes back on its own day: soon if you missed it, later and later as you know it. <a href="#/cards">Cards due today</a></p><div class="deck" id="deck"></div>` : '<p class="small">No cards for this chapter yet.</p>'}
+        <p class="lead">${cards.length ? `${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it.` : 'No cards cut from this summary.'} Add your own with “+ my card”: they come back like the others. Each card comes back on its own day: soon if you missed it, later and later as you know it. <a href="#/cards">Cards due today</a></p><div class="deck" id="deck"></div><div class="myc" id="myc"></div>
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
         <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>
-        ${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'}</a>` : ''}
+        ${pv || nx ? `<nav class="tpn" aria-label="Other chapters">${pv ? `<a class="tnext tprev" href="${pv.ok ? base + '/summary/' + encodeURIComponent(pv.id) : base + '/summary'}">← Previous: <b>${esc(pv.id)} ${esc(pv.t)}</b>${pv.ok ? '' : ' (summary soon)'}</a>` : ''}${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'} →</a>` : ''}</nav>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;
     const app = $('#app');
@@ -793,13 +852,58 @@ const EFM2 = (() => {
     if ('IntersectionObserver' in window) { const sp = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.dataset.j === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); secs.forEach(p => sp.observe(p)); }
     app.querySelectorAll('[data-pass]').forEach(b => b.onclick = () => { const k = b.dataset.pass; const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r[k] = r[k] ? 0 : 1; r.t = Date.now(); save();
       b.classList.toggle('on', !!r[k]); b.textContent = k === 'u' ? (r[k] ? '✓ Understood' : 'I understood this chapter') : (r[k] ? '✓ I can recall it' : 'I can recall it without looking'); });
-    if (cards.length) deck($('#deck'), cards.map((c, k) => ({ key, k, c })));
+    const deckItems = () => cards.map((c, k) => ({ key, k, c })).concat(myCards(key).map(([id]) => ({ key, k: 'm' + id, c: myCard(id) })));
+    const redeck = () => { const it = deckItems(); if (it.length) deck($('#deck'), it); else $('#deck').innerHTML = ''; };
+    redeck(); myCardsBox($('#myc'), key, redeck);
+    bindFav(app.querySelector('.shead'));
     if (svids.length) vidPlayer($('#vview'), svids, 0);
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
     if (sdecks.length) { const m0 = /slides (\d+)\s*[–-]/.exec(d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
-    if (!cards.length) { $('#c').hidden = true; app.querySelector('.snav a[data-j="c"]').hidden = true; app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1); }
   }
+
+  // "+ my card": write, change or delete my own cards for one chapter (key = summary key)
+  function myCardsBox(el, key, changed) {
+    let edit = null;   // id being changed, '' for a new card
+    function draw() {
+      const list = myCards(key);
+      el.innerHTML = `${list.length ? `<h3 class="lb">My cards (${list.length})</h3><ul class="myc-l">${list.map(([id, c]) => `<li><span><b>${esc(c.f)}</b><span>${esc(c.a)}</span></span><button class="mini" data-ed="${id}">Change</button><button class="mini" data-del="${id}">Delete</button></li>`).join('')}</ul>` : ''}
+        ${edit != null ? `<form class="myc-f"><label>Front: the question<textarea name="f" rows="2" maxlength="400" required>${edit ? esc(S.mc[edit].f) : ''}</textarea></label>
+          <label>Back: the answer<textarea name="a" rows="3" maxlength="800" required>${edit ? esc(S.mc[edit].a) : ''}</textarea></label>
+          <div><button class="btn go" type="submit">Save the card</button><button class="lk" type="button" data-cancel>Cancel</button></div></form>` : '<button class="btn" type="button" data-add>+ my card</button>'}`;
+      const ad = el.querySelector('[data-add]'); if (ad) ad.onclick = () => { edit = ''; draw(); el.querySelector('textarea').focus(); };
+      const cn = el.querySelector('[data-cancel]'); if (cn) cn.onclick = () => { edit = null; draw(); };
+      el.querySelectorAll('[data-ed]').forEach(b => b.onclick = () => { edit = b.dataset.ed; draw(); el.querySelector('textarea').focus(); });
+      el.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
+        if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Sure? Tap again'; return; }
+        S.mc[b.dataset.del] = { del: 1, t: Date.now() }; save(); edit = null; draw(); changed(); sideNav(); });
+      const f = el.querySelector('form');
+      if (f) f.onsubmit = e => { e.preventDefault();
+        const fv = f.f.value.trim(), av = f.a.value.trim(); if (!fv || !av) return;
+        const id = edit || Date.now().toString(36) + Math.random().toString(36).slice(2, 6), old = (S.mc || {})[id];
+        (S.mc = S.mc || {})[id] = { key, f: fv, a: av, t: Date.now(), c0: old && old.c0 || Date.now() };
+        save(); edit = null; draw(); changed(); toast('Card saved' + (USER && !USER.guest ? ' in your account' : '')); };
+    }
+    draw();
+  }
+  /* ---------- favourites and my own cards ----------
+     S.fav[key] = {on: 1 or 0, t}: a starred chapter summary ('s:' + summary key) or flashcard ('c:' + summary key + '#' + card);
+     questions keep their star in S.q[id].s. S.mc[id] = {key, f, a, t, c0}: a card I wrote for a chapter (f = front, a = answer).
+     Both merge entry by entry, the one changed last wins; a deleted card stays as {del: 1, t} so the delete reaches every device. */
+  const isFav = k => !!(S.fav && S.fav[k] && S.fav[k].on);
+  function toggleFav(k) { (S.fav = S.fav || {})[k] = { on: isFav(k) ? 0 : 1, t: Date.now() }; save(); return isFav(k); }
+  const favBtn = (k, label) => { const on = isFav(k); return `<button class="star${on ? ' on' : ''}" type="button" data-fav="${esc(k)}" aria-pressed="${on}" title="${label}" aria-label="${label}">${on ? '★' : '☆'}</button>`; };
+  function bindFav(root, after) {
+    root.querySelectorAll('[data-fav]').forEach(b => b.onclick = e => { e.stopPropagation(); e.preventDefault(); const on = toggleFav(b.dataset.fav);
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.textContent = on ? '★' : '☆'; sideNav(); if (after) after(); });
+  }
+  const favList = pre => Object.keys(S.fav || {}).filter(k => k.startsWith(pre) && isFav(k)).sort((a, b) => S.fav[b].t - S.fav[a].t);
+  const myCards = key => Object.entries(S.mc || {}).filter(([, c]) => c && !c.del && (!key || c.key === key)).sort((a, b) => (a[1].c0 || a[1].t) - (b[1].c0 || b[1].t));
+  const myCard = id => { const c = (S.mc || {})[id]; return c && !c.del ? { c: 'My card', f: esc(c.f), a: esc(c.a), x: '', mine: id } : null; };
+  // a card of a chapter: k = its number in the summary, or 'm' + id for one of mine
+  const isMine = k => typeof k === 'string' && k[0] === 'm';
+  const cardOf = (d, k) => isMine(k) ? myCard(k.slice(1)) : ((d && d.cards) || [])[k];
+  const cardK = k => /^m/.test(k) ? k : +k;
 
   /* flashcards: a Leitner deck with a review date per card (spaced repetition).
      S.sum[key].fc[k] = box 0–5 (0 = missed, 3+ = known), S.sum[key].fd[k] = when the card comes back (ms).
@@ -816,7 +920,7 @@ const EFM2 = (() => {
     const out = [], end = dayEnd();
     for (const [key, r] of Object.entries(S.sum || {})) { if (!r || !r.fc) continue;
       const [mid, sid, code] = key.split('-'); if (!DATA[mid] || !hasSum(mid, sid, code)) continue;
-      for (const k of Object.keys(r.fc)) if (fcDue(key, +k) <= end) out.push({ key, k: +k }); }
+      for (const k0 of Object.keys(r.fc)) { const k = cardK(k0); if (isMine(k) && !myCard(k.slice(1))) continue; if (fcDue(key, k) <= end) out.push({ key, k }); } }
     return out;
   }
   const whenTxt = t => { const g = dayGap(dayKey(Date.now()), dayKey(t)); return g <= 0 ? 'due today' : g === 1 ? 'back tomorrow' : 'back on ' + fmtDay(t) + ' ' + fmtDM(t); };
@@ -846,7 +950,7 @@ const EFM2 = (() => {
       if (!queue.length) {
         const all = dueCards().length;
         el.innerHTML = `<div class="fdone"><b>${o.only ? 'All the cards due today are done.' : 'Deck done.'}</b><p>${o.only ? `${items.length} card${items.length > 1 ? 's' : ''} reviewed. Each one comes back on its own day.` : `${known()} of ${items.length} cards known. ${due() ? due() + ' still due today.' : 'Each card comes back on its own day.'}`}</p>
-          ${o.only ? '' : '<button class="mini" data-again>Go again</button><button class="mini" data-reset>Start from zero</button>'}${!o.only && all ? `<a class="mini" href="#/cards">${all} card${all > 1 ? 's' : ''} due today in all modules</a>` : ''}</div>`;
+          ${o.only ? '' : '<button class="mini" data-again>Go again</button>' + (o.keep ? '' : '<button class="mini" data-reset>Start from zero</button>')}${!o.only && all ? `<a class="mini" href="#/cards">${all} card${all > 1 ? 's' : ''} due today in all modules</a>` : ''}</div>`;
         const ag = el.querySelector('[data-again]'), rs = el.querySelector('[data-reset]');
         if (ag) ag.onclick = () => { queue = items.slice(); next(); };
         if (rs) rs.onclick = () => { for (const key of new Set(items.map(x => x.key))) { const r = S.sum[key] = Object.assign({}, S.sum[key] || {}); r.fc = {}; r.fd = {}; r.t = Date.now(); } save(); build(); next(); };
@@ -855,12 +959,13 @@ const EFM2 = (() => {
       }
       cur = queue[0]; flipped = false; const c = cur.c, b = fcBox(cur.key, cur.k), seen = fcSeen(cur.key, cur.k);
       const tagT = seen ? `box ${b} · ${whenTxt(fcDue(cur.key, cur.k))}` : 'new card';
-      el.innerHTML = `<div class="fmeta"><span>${o.only ? `${queue.length} left today` : `${known()} of ${items.length} known${due() ? ` · <b>${due()} due today</b>` : ''}`}</span>${o.only ? '' : `<span class="dots">${items.map(x => `<i class="b${Math.min(3, fcBox(x.key, x.k))}${id(x) === id(cur) ? ' cur' : ''}"></i>`).join('')}</span>`}</div>
+      el.innerHTML = `<div class="fmeta"><span>${favBtn('c:' + cur.key + '#' + cur.k, 'Star this card')}</span><span>${o.only ? `${queue.length} left today` : `${known()} of ${items.length} known${due() ? ` · <b>${due()} due today</b>` : ''}`}</span>${o.only ? '' : `<span class="dots">${items.map(x => `<i class="b${Math.min(3, fcBox(x.key, x.k))}${id(x) === id(cur) ? ' cur' : ''}"></i>`).join('')}</span>`}</div>
         <button class="fcardx" aria-live="polite"><span class="fctx">${o.label ? o.label(cur) + ' · ' : ''}${c.c} · ${tagT}</span><span class="ff">${c.f}</span><span class="fb"><b class="fa">${c.a}</b><span class="fx">${c.x}</span></span><span class="fhint">Tap to see the answer</span></button>
         <div class="fbtn"><button class="again" disabled>I missed it</button><button class="got" disabled>I knew it${b < 5 ? ` · back in ${FC_DAYS[Math.min(5, b + 1)]} d` : ''}</button></div>`;
       const card = el.querySelector('.fcardx'), [ag, gt] = el.querySelectorAll('.fbtn button');
       card.onclick = () => { flipped = !flipped; card.classList.toggle('flip', flipped); ag.disabled = gt.disabled = !flipped; };
       ag.onclick = () => mark(false); gt.onclick = () => mark(true);
+      bindFav(el);
     }
     build(); next();
   }
@@ -875,8 +980,8 @@ const EFM2 = (() => {
     Promise.all(keys.map(key => { const [mid, sid, code] = key.split('-'); return loadSum(mid, sid, code).catch(() => null); })).then(ds => {
       if (!location.hash.startsWith('#/cards')) return;
       const items = [], by = {};
-      keys.forEach((key, i) => { const d = ds[i]; if (!d) return; const cs = d.cards || []; by[key] = d;
-        list.filter(x => x.key === key && cs[x.k]).forEach(x => items.push({ key, k: x.k, c: cs[x.k] })); });
+      keys.forEach((key, i) => { const d = ds[i]; if (!d) return; by[key] = d;
+        list.filter(x => x.key === key && cardOf(d, x.k)).forEach(x => items.push({ key, k: x.k, c: cardOf(d, x.k) })); });
       const color = key => { const [mid, sid] = key.split('-'), m = DATA[mid]; return tc((m.subs.find(s => s.id === sid) || {}).color || modMeta(mid).color); };
       let h = head(items.length) + `<div class="cdk" id="cdk"><div class="deck" id="deck"></div></div>
         <h2 class="sec">By chapter</h2><ul class="chl cdl">${keys.filter(k => by[k]).map(key => { const [mid, sid, code] = key.split('-'), d = by[key], n = items.filter(x => x.key === key).length;
@@ -886,6 +991,74 @@ const EFM2 = (() => {
       // the colour of the card follows its chapter
       deck($('#deck'), items, { only: true, label: it => { box.style.setProperty('--ac', color(it.key)); const [mid, , code] = it.key.split('-'); return esc(modMeta(mid).short) + ' ' + esc(code); },
         done: () => { box.style.setProperty('--ac', 'var(--acc)'); sideNav(); } });
+    });
+  }
+
+  /* ---------- formulas and normal values (Biochemistry, Physiology 2): copied from the checked summaries (sheets.js) ---------- */
+  const SHEETS = window.EFM2_SHEETS || {};
+  function sheetLink(mid, sid) {
+    const l = (SHEETS[mid] || []).filter(x => !sid || x.sub === sid); if (!l.length) return '';
+    const n = l.reduce((t, x) => t + x.items.length, 0);
+    return `<a class="shlk" href="#/sheet/${mid}"><b>Formulas and normal values</b><span>${n} lines from ${l.length} chapter${l.length > 1 ? 's' : ''} of ${esc(modMeta(mid).title)}, on one page you can print</span></a>`;
+  }
+  function sheetView(mid) {
+    const m = DATA[mid], mm = modMeta(mid), l = SHEETS[mid] || []; if (!m || !l.length) return home();
+    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Formulas and normal values', '#/sheet/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Formulas and normal values', '#/sheet/' + mid]]);
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Formulas and normal values</h1>
+      <p>Copied from the course summaries of this site, chapter by chapter: when a value differs between two chapters or two profs, each one is given where it was taught. Check a value on its chapter before the exam.</p>
+      <p class="shp"><button class="btn go" type="button" id="shprint">Print this page</button></p></header>`;
+    for (const s of m.subs) {
+      const cs = l.filter(x => x.sub === s.id); if (!cs.length) continue;
+      if (m.subs.length > 1) h += `<h2 class="sec">${esc(s.title)}</h2>`;
+      h += `<div class="shv" style="--cc:${tc(s.color)}">${cs.map(c => {
+        const title = sumTitle(mid, s.id, c.ch), vals = c.items.filter(x => !x.f), fs = c.items.filter(x => x.f);
+        return `<section class="sh-ch"><h3><a href="${subLink(mid, s.id)}/summary/${encodeURIComponent(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(title)}</a></h3>
+          ${vals.length ? `<table class="sh-t"><tbody>${vals.map(x => `<tr><th scope="row">${esc(x.t)}</th><td>${esc(x.v)}</td></tr>`).join('')}</tbody></table>` : ''}
+          ${fs.map(x => `<p class="sh-f"><b>${esc(x.t)}</b><span>${esc(x.v)}</span></p>`).join('')}</section>`; }).join('')}</div>`;
+    }
+    h += `<p class="small sh-foot">EFM2 revision · ${esc(mm.title)} · formulas and normal values from the course summaries.</p>`;
+    $('#app').innerHTML = h;
+    $('#shprint').onclick = () => window.print();
+  }
+
+  /* ---------- My favourites: starred questions, chapters and cards, and my own cards ---------- */
+  const sumTitle = (mid, sid, k) => { const c = DATA[mid].chapters.find(x => x.id === k && x.sub === sid); return c ? c.t : ((SUMPARTS[mid + '-' + sid] || {})[k] || [])[1] || k; };
+  const subColor = (mid, sid) => tc(((DATA[mid].subs.find(s => s.id === sid)) || {}).color || modMeta(mid).color);
+  function favView() {
+    setNav('fav'); crumbs([['My favourites', '#/fav']]);
+    const qs = Object.entries(S.q).filter(([id, r]) => r && r.s && QBY[id]).map(([id]) => QBY[id]);
+    const okKey = key => { const [m, sd, c] = key.split('-'); return DATA[m] && hasSum(m, sd, c); };
+    const chs = favList('s:').map(k => k.slice(2)).filter(okKey);
+    const cks = favList('c:').map(k => { const [key, k0] = k.slice(2).split('#'); return { key, k: cardK(k0) }; }).filter(x => okKey(x.key) && (!isMine(x.k) || myCard(x.k.slice(1))));
+    const mine = myCards().filter(([, c]) => okKey(c.key)), mineBy = {};
+    mine.forEach(([, c]) => { mineBy[c.key] = (mineBy[c.key] || 0) + 1; });
+    let h = `<header class="phead"><h1>My favourites</h1><p>${qs.length + chs.length + cks.length ? 'What you starred, to find it again before the exam.' : 'Nothing starred yet.'} Tap ☆ on a question, on a chapter summary or on a flashcard to keep it here.</p></header>`;
+    // questions, by module, in exam order
+    const byMod = MODS.map(mm => ({ mm, l: qs.filter(q => q.mod === mm.id) })).filter(x => x.l.length);
+    h += `<h2 class="sec">Questions <small>${qs.length}</small></h2>`;
+    h += byMod.length ? `<ul class="chl favq">${byMod.map(({ mm, l }) => { const cs = [...new Set(l.map(q => q.ch))];
+      return `<li style="--cc:${tc(mm.color)}"><div><span class="code">${esc(mm.short.slice(0, 5))}</span><span class="t">${esc(mm.title)}<small class="pdf">${cs.map(esc).join(', ')}</small></span><span class="n">${l.length} starred</span><button class="btn go" data-fq="${mm.id}">Practise them</button></div></li>`; }).join('')}</ul>`
+      : '<p class="small">No starred question. In a QCM, tap ☆ next to the question.</p>';
+    h += `<h2 class="sec">Chapters <small>${chs.length}</small></h2>`;
+    h += chs.length ? `<ul class="chl favc">${chs.map(key => { const [m, sd, c] = key.split('-');
+      return `<li style="--cc:${subColor(m, sd)}"><div><a class="fav-a" href="${subLink(m, sd)}/summary/${encodeURIComponent(c)}"><span class="code">${esc(c)}</span><span class="t">${esc(sumTitle(m, sd, c))}<small class="pdf">${esc(modMeta(m).short)}</small></span></a>${favBtn('s:' + key, 'Unstar this chapter')}</div></li>`; }).join('')}</ul>`
+      : '<p class="small">No starred chapter. On a chapter summary, tap ☆ next to its title.</p>';
+    h += `<h2 class="sec">Cards <small>${cks.length}</small></h2>${cks.length ? '<div class="cdk" id="cdk"><div class="deck" id="deck"></div></div>' : '<p class="small">No starred card. On a flashcard, tap ☆ at its top.</p>'}`;
+    h += `<h2 class="sec">My cards <small>${mine.length}</small></h2>`;
+    h += mine.length ? `<ul class="chl favm">${Object.entries(mineBy).map(([key, n]) => { const [m, sd, c] = key.split('-');
+      return `<li style="--cc:${subColor(m, sd)}"><a href="${subLink(m, sd)}/summary/${encodeURIComponent(c)}"><span class="code">${esc(c)}</span><span class="t">${esc(sumTitle(m, sd, c))}<small class="pdf">${esc(modMeta(m).short)}</small></span><span class="n">${n} card${n > 1 ? 's' : ''}</span></a></li>`; }).join('')}</ul>`
+      : '<p class="small">No card of yours yet. In a chapter summary, part Flashcards, tap “+ my card”.</p>';
+    $('#app').innerHTML = h;
+    bindFav($('#app'), () => setTimeout(favView, 250));
+    document.querySelectorAll('[data-fq]').forEach(b => b.onclick = () => { const mid = b.dataset.fq;
+      startSession(mid, shuffle(qs.filter(q => q.mod === mid).map(q => q.id)), 'practice', 'Starred · ' + modMeta(mid).title, 0, '#/fav'); });
+    if (!cks.length) return;
+    const keys = [...new Set(cks.map(x => x.key))];
+    Promise.all(keys.map(key => { const [m, sd, c] = key.split('-'); return loadSum(m, sd, c).catch(() => null); })).then(ds => {
+      if (!location.hash.startsWith('#/fav') || !$('#deck')) return;
+      const items = []; keys.forEach((key, i) => cks.filter(x => x.key === key).forEach(x => { const c = cardOf(ds[i], x.k); if (c) items.push({ key, k: x.k, c }); }));
+      const box = $('#cdk'), color = key => { const [m, sd] = key.split('-'); return subColor(m, sd); };
+      if (items.length) deck($('#deck'), items, { keep: true, label: it => { box.style.setProperty('--ac', color(it.key)); const [m, , c] = it.key.split('-'); return esc(modMeta(m).short) + ' ' + esc(c); } });
     });
   }
 
@@ -1192,6 +1365,7 @@ const EFM2 = (() => {
     r.a = (r.a || 0) + 1; r.c = (r.c || 0) + (ok ? 1 : 0); r.l = ok ? 1 : 0; r.t = Date.now();
     r.k = ok ? (r.k || 0) + 1 : 0;   // right answers in a row: memory fades slower
     if (r.f == null) r.f = ok ? 1 : 0;
+    countAnswer();
     const log = S.log = S.log || []; log.push([r.t, id, ok ? 1 : 0]); if (log.length > 2000) log.splice(0, log.length - 2000);
   }
   function check() {
@@ -1533,7 +1707,7 @@ const EFM2 = (() => {
       <div class="seg" role="radiogroup" aria-label="Theme">${[['light', 'Light'], ['dark', 'Black'], ['auto', 'Same as my device']].map(([k, l]) => `<button role="radio" aria-checked="${tp === k}" class="${tp === k ? 'on' : ''}" data-th="${k}">${l}</button>`).join('')}</div>
       <p class="small">Black is easier on the eyes at night and saves battery on phones.</p>
       ${installHtml()}
-      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account.</span></div></section>`;
+      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards and the stars on chapters and cards stay.</span></div></section>`;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
@@ -1541,7 +1715,8 @@ const EFM2 = (() => {
     const b = $('#reset');
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
-      S = { q: {}, ex: [], pref: S.pref, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
+      // my settings, the stars on chapters and cards and my own cards stay
+      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
@@ -1574,6 +1749,12 @@ const EFM2 = (() => {
     if (c.tm && typeof c.tm === 'object') { S.tm = S.tm || {};
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
+    // starred chapters and cards, my own cards: entry by entry, the one changed last wins
+    for (const f of ['fav', 'mc']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
+    if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
+      for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
+    if (c.gl && c.gl.n && (!S.gl || (c.gl.t || 0) > (S.gl.t || 0))) S.gl = c.gl;
     // the plan of the day: the same on every device, the one made first that day wins
     const cp = c.plan; if (cp && cp.d && Array.isArray(cp.items) && (!S.plan || cp.d > S.plan.d || (cp.d === S.plan.d && (cp.t || 0) < (S.plan.t || 0)))) S.plan = cp;
     return keepSess ? false : mergeSess(cloud);
@@ -1588,6 +1769,7 @@ const EFM2 = (() => {
     if (o.plan && (o.plan.t || 0) < r0) delete o.plan;
     // revision time: the days before the day of the reset
     if (o.tm && typeof o.tm === 'object') { const d0 = dayKey(r0); for (const D of Object.values(o.tm)) for (const day of Object.keys(D || {})) if (day < d0) delete D[day]; }
+    if (o.dq && typeof o.dq === 'object') { const d0 = dayKey(r0); for (const D of Object.values(o.dq)) for (const day of Object.keys(D || {})) if (day < d0) delete D[day]; }
   }
   // the last QCM used on any device (field X): the one touched last wins. True when this device takes it.
   function mergeSess(cloud) {
@@ -1743,6 +1925,7 @@ const EFM2 = (() => {
     hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
     cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
+    star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
   const SIDE_OPEN = new Set();   // modules the person opened in the menu
@@ -1758,6 +1941,7 @@ const EFM2 = (() => {
     h += `<a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
       <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
+      <a href="#/fav">${sic('star')}<span>My favourites</span>${n(Object.values(S.q).filter(r => r && r.s).length + favList('').length || '')}</a>
       <a href="#/stats">${sic('chart')}<span>My progress</span></a></nav>
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
@@ -1768,6 +1952,7 @@ const EFM2 = (() => {
       const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
       if (!m) { h += `<div class="side-m off" style="--mc:${tc(mm.color)}"><div class="side-mh">${head}</div></div>`; continue; }
       let body = m.subs.length > 1 ? `<a class="side-all" href="#/s3/${mm.id}">All of ${esc(mm.short)}<small>${dl > 0 ? dl + ' days left' : dl === 0 ? 'today' : 'done'}</small></a>` : '';
+      if ((SHEETS[mm.id] || []).length) body += `<a class="side-all" href="#/sheet/${mm.id}">Formulas and normal values</a>`;
       for (const s of m.subs) {
         const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
         const nsum = chs.filter(c => chReady(mm.id, s.id, c.id)).length, nq = m.q.filter(q => q.sub === s.id && q.cat !== 'other').length;
@@ -1804,7 +1989,7 @@ const EFM2 = (() => {
     sideMark(el);
     el.scrollTop = top;
     // only what the person opens or closes is remembered (the module of the page opens by itself)
-    el.querySelectorAll('details.side-m>summary').forEach(sm => sm.addEventListener('click', () => { const d = sm.parentNode; setTimeout(() => { d.open ? SIDE_OPEN.add(d.dataset.m) : SIDE_OPEN.delete(d.dataset.m); }, 0); }));
+    el.querySelectorAll('details.side-m>summary').forEach(sm => sm.addEventListener('click', () => { const d = sm.parentNode; setTimeout(() => { d.open ? SIDE_OPEN.add(d.dataset.m) : SIDE_OPEN.delete(d.dataset.m); if (d.open && !extraOk(d.dataset.m)) needMod(d.dataset.m).then(sideNav, () => { }); }, 0); }));
     const x = $('#sidex'); if (x) x.onclick = () => sideOpen(false);
     el.onclick = e => { if (e.target.closest('a') && !docked()) sideOpen(false); };
     const on = el.querySelector('a.on');
@@ -1883,11 +2068,20 @@ const EFM2 = (() => {
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'radar') radar(b);
       else if (a === 'cards') cardsView();
+      else if (a === 'fav') favView();
+      else if (a === 'sheet' && b) sheetView(b);
       else if (a === 'dates') datesView();
       else home();
       sideNav();
       document.body.classList.remove('side-open');
     };
+    const want = pageNeeds(a, b).filter(x => DATA[x] && !extraOk(x) && !_xf[x]);
+    if (want.length) {
+      const tok = location.hash;
+      if (a !== 'q') $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+      // offline and never opened: the page is drawn with the prof questions only
+      return Promise.all(want.map(needMod)).catch(() => { }).then(() => { if (location.hash === tok) route(); });
+    }
     const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (document.startViewTransition && !reduce && a !== 'q') { const vt = document.startViewTransition(go); vt.ready.catch(() => { }); vt.finished.catch(() => { }); } else go();
   }
@@ -1943,5 +2137,5 @@ const EFM2 = (() => {
     sideInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();
