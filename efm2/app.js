@@ -403,7 +403,7 @@ const EFM2 = (() => {
       const p = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && QBY[x]).reduce((t, x) => t + points(QBY[x], SESS.perm[x] || [], SESS.sel[x] || []), 0);
       h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
     }
-    h += todayCard() + goalCard();
+    h += todayCard() + calLine() + goalCard();
     for (const mt of liveMidterms()) h += mtBanner(mt);
     let more = '';
     // a small reading of the vitals, which opens the Progress page
@@ -1712,7 +1712,7 @@ const EFM2 = (() => {
       <div class="seg" role="radiogroup" aria-label="Theme">${[['light', 'Light'], ['dark', 'Black'], ['auto', 'Same as my device']].map(([k, l]) => `<button role="radio" aria-checked="${tp === k}" class="${tp === k ? 'on' : ''}" data-th="${k}">${l}</button>`).join('')}</div>
       <p class="small">Black is easier on the eyes at night and saves battery on phones.</p>
       ${installHtml()}
-      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards and the stars on chapters and cards stay.</span></div></section>`;
+      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards, the stars on chapters and cards, and your revision calendar stay.</span></div></section>`;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
@@ -1721,7 +1721,7 @@ const EFM2 = (() => {
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
       // my settings, the stars on chapters and cards and my own cards stay
-      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
+      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
@@ -1760,6 +1760,8 @@ const EFM2 = (() => {
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
     if (c.gl && c.gl.n && (!S.gl || (c.gl.t || 0) > (S.gl.t || 0))) S.gl = c.gl;
+    // the revision calendar: the copy changed last wins
+    if (c.cal && Array.isArray(c.cal.it) && (!S.cal || (c.cal.t || 0) > (S.cal.t || 0))) S.cal = c.cal;
     // the plan of the day: the same on every device, the one made first that day wins
     const cp = c.plan; if (cp && cp.d && Array.isArray(cp.items) && (!S.plan || cp.d > S.plan.d || (cp.d === S.plan.d && (cp.t || 0) < (S.plan.t || 0)))) S.plan = cp;
     return keepSess ? false : mergeSess(cloud);
@@ -1926,6 +1928,7 @@ const EFM2 = (() => {
   const SI = {
     home: '<path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/>',
     play: '<circle cx="12" cy="12" r="8.5"/><path d="M10.2 8.8v6.4l5-3.2z"/>',
+    grid: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9.3 10v10M14.7 10v10M4 15h16M8.5 3v4M15.5 3v4"/>',
     cal: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2.5M13.5 14H16M8 17h2.5"/>',
     hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
@@ -1943,7 +1946,9 @@ const EFM2 = (() => {
       <nav class="side-main" aria-label="Main">
       <a href="#/">${sic('home')}<span>Home</span></a>`;
     if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;
-    h += `<a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
+    const cl = S.cal && Array.isArray(S.cal.it) ? calRead().rows.filter(x => x.late).length : 0;
+    h += `<a href="#/cal">${sic('grid')}<span>Revision calendar</span>${n(cl ? cl + ' late' : '', 'lt')}</a>
+      <a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
       <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
       <a href="#/fav">${sic('star')}<span>My favourites</span>${n(Object.values(S.q).filter(r => r && r.s).length + favList('').length || '')}</a>
@@ -2027,6 +2032,335 @@ const EFM2 = (() => {
     th(); window.addEventListener('resize', th);
   }
 
+  /* ---------- revision calendar (SAM, 19 Dec 2026): every chapter on a day before its exam, weeks that fill up, editable ----------
+     S.cal = { t: last change, made: first build, s: first day, h: hours a day, he: hours on an exam day (after the exam), off: {day: 1}, it: [item] }
+     item = { k, d: 'YYYY-MM-DD' ('' = done before the calendar or no day left), p: 1 moved by hand (Rebuild keeps it),
+              x: 1 ticked / 0 unticked by hand (no x = worked out from the site), rm: 1 removed, txt + min: a task of one's own }
+     k = 'L|mod|chapter' learn a chapter · 'R|mod|sub' revise a sub-module · 'M|mod' mock exam · 'T|id' own task.
+     Placing: each module fills the days between the exam before it and its own exam, from its eve backwards (mock exam on
+     the eve, then the revisions, then the chapters); what does not fit goes, in exam order, to the first free days before
+     the next exam (the shared weeks of December). */
+  const CAL_DEF = { h: 6, he: 3 };
+  const MAB = { anat3: 'A3', vf: 'VF', phy2: 'P2', sem1: 'S1', bioc: 'BC', hist: 'H' };   // short names for the phone grid
+  const dPlus = (d, n) => dayKey(Date.parse(d + 'T12:00:00+01:00') + n * 864e5);
+  const exDay = mm => dayKey(mm.date);
+  const calMods = () => MODS.filter(mm => DATA[mm.id]);
+  const dNum = d => +d.slice(8, 10);
+  const dLong = d => new Date(Date.parse(d + 'T12:00:00+01:00')).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Africa/Casablanca' });
+  const dShort = d => { const t = Date.parse(d + 'T12:00:00+01:00'); return fmtDay(t) + ' ' + fmtDM(t); };
+  const hm2 = m => m >= 60 ? (Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + String(m % 60).padStart(2, '0') : '')) : m + ' min';
+  let _calT = null;
+  // every task of the calendar, in time order inside a module: its chapters, the revision of each sub-module, the mock exam
+  function calTasks() {
+    if (_calT) return _calT;
+    const out = [];
+    for (const mm of calMods()) {
+      const m = DATA[mm.id], skip = NOPLAN[mm.id] || [], revs = [];
+      for (const s of m.subs) {
+        let subMin = 0, subQ = 0;
+        for (const c of m.chapters.filter(c => c.sub === s.id && !skip.includes(c.id))) {
+          const qs = m.q.filter(q => q.ch === c.id && q.cat !== 'other'), sums = chSums(mm.id, s.id, c.id);
+          if (!qs.length && !sums.length) continue;
+          // about 30 min a summary part and 1.5 min a prof question (40 at most), rounded to 5 min
+          const qmin = Math.min(qs.length, 40) * 1.5, r5 = x => Math.max(20, Math.round(x / 5) * 5);
+          subQ += qs.length;
+          // a chapter in several summary parts (Vital Functions A to G): one task a part, the questions shared between them
+          if (sums.length > 1) for (const p of sums) {
+            const min = r5(30 + qmin / sums.length); subMin += min;
+            out.push({ k: `L|${mm.id}|${c.id}|${p}`, mm, m, s, c, part: p, pt: (SUMPARTS[mm.id + '-' + s.id] || {})[p] ? SUMPARTS[mm.id + '-' + s.id][p][1] : c.t, kind: 'L', min, qs, sums: [p] });
+          } else {
+            const min = r5(30 + qmin); subMin += min;
+            out.push({ k: `L|${mm.id}|${c.id}`, mm, m, s, c, kind: 'L', min, qs, sums });
+          }
+        }
+        if (subMin) revs.push({ k: `R|${mm.id}|${s.id}`, mm, m, s, kind: 'R', min: Math.min(120, Math.max(30, Math.round(subMin * .2 / 5) * 5)), nq: subQ });
+      }
+      out.push(...revs);
+      out.push({ k: `M|${mm.id}`, mm, m, kind: 'M', min: m.q.some(q => q.cat !== 'other') ? 90 : 60 });
+    }
+    return (_calT = out);
+  }
+  function calCap(C, d) {
+    if (C.off && C.off[d]) return 0;
+    const last = calMods().slice(-1)[0];
+    if (!last || d >= exDay(last)) return 0;
+    return Math.round((calMods().some(mm => exDay(mm) === d) ? C.he : C.h) * 60);
+  }
+  // the exam before a module's exam: its revision days start that day (after the exam)
+  const prevMod = mm => { const l = calMods(), i = l.indexOf(mm); return i > 0 ? l[i - 1] : null; };
+  const winFrom = (C, mm) => { const p = prevMod(mm); return Math.max(C.made || 0, p ? Date.parse(p.date) : 0); };
+  // done: ticked by hand, or seen on the site (summary read or most prof questions answered, revision questions redone, a mock exam)
+  function calDone(it, t, C) {
+    if (it.x === 1) return true; if (it.x === 0) return false;
+    if (t.k.startsWith('T|')) return false;
+    if (t.kind === 'L') {
+      const read = t.sums.length && t.sums.every(k => { const r = (S.sum || {})[t.mm.id + '-' + t.s.id + '-' + k] || {}; return r.u || r.r; });
+      const ans = t.qs.filter(q => S.q[q.id] && S.q[q.id].a).length;
+      return !!read || (t.qs.length > 0 && ans >= .8 * t.qs.length);
+    }
+    const from = winFrom(C, t.mm);
+    if (t.kind === 'M') return S.ex.some(e => e.mod === t.mm.id && (e.t || 0) >= from);
+    if (t.kind === 'R') {
+      if (!t.nq) return false;
+      const seen = new Set(); for (const x of answerLog()) if (x[0] >= from) { const q = QBY[x[1]]; if (q && q.mod === t.mm.id && q.sub === t.s.id && q.cat !== 'other' && !PK[q.cat]) seen.add(x[1]); }
+      return seen.size >= .5 * t.nq;
+    }
+    return false;
+  }
+  // build the calendar again from today. catchUp: the late tasks move to the coming days too (otherwise they stay late, in red)
+  function calBuild(keep, catchUp) {
+    const today = dayKey(Date.now()), C = Object.assign({ h: CAL_DEF.h, he: CAL_DEF.he, off: {}, made: Date.now(), s: today }, keep || {});
+    C.off = Object.assign({}, C.off || {});
+    const old = {}; for (const o of (keep && keep.it) || []) old[o.k] = o;
+    const mods = calMods(), up = mods.filter(mm => exDay(mm) > today);
+    const used = {}, cap = d => calCap(C, d), add = (d, n) => { used[d] = (used[d] || 0) + n; };
+    // a task fits when the day keeps under its hours (15 min of slack); a task longer than a whole day takes a free full day
+    const fits = (d, n) => cap(d) > 0 && ((used[d] || 0) + n <= cap(d) + 15 || (!(used[d] || 0) && cap(d) >= C.h * 60));
+    const out = {}, free = [];
+    for (const t of calTasks()) {
+      const o = old[t.k] || { k: t.k }, keepX = o.x === 0 ? { x: 0 } : o.x === 1 ? { x: 1 } : {};
+      if (o.rm) { out[t.k] = o; continue; }
+      if (exDay(t.mm) <= today) { out[t.k] = old[t.k] || { k: t.k, d: '' }; continue; }        // its exam is today or over
+      if (calDone(o, t, C)) { out[t.k] = Object.assign({}, o, { d: o.d || '' }); continue; }
+      if (o.d && o.d < today && !catchUp && keep) { out[t.k] = o; continue; }                    // late: stays on its day
+      if (o.p && o.d >= today && o.d < exDay(t.mm)) { out[t.k] = o; add(o.d, t.min); continue; } // moved by hand
+      out[t.k] = Object.assign({ k: t.k, d: '' }, keepX); free.push(t);
+    }
+    // own tasks still ahead take their time first
+    const own = ((keep && keep.it) || []).filter(o => o.k.startsWith('T|'));
+    for (const o of own) if (!o.rm && o.x !== 1 && o.d >= today) add(o.d, o.min || 0);
+    // 1. every module after the first one ahead, in its own days (from the exam before it to its eve), backwards from the eve:
+    //    the mock exam on the eve, then the revisions, then the chapters. What does not fit waits for step 3.
+    const first = up[0], spill = [];
+    const alap = (seq, lo, hi) => {
+      let d = hi;
+      for (let i = seq.length - 1; i >= 0; i--) {
+        const t = seq[i];
+        while (d >= lo && !fits(d, t.min)) d = dPlus(d, -1);
+        if (d < lo) return seq.slice(0, i + 1);
+        out[t.k].d = d; add(d, t.min);
+      }
+      return [];
+    };
+    for (const mm of up.slice(1)) { const p = prevMod(mm); spill.push(...alap(free.filter(t => t.mm === mm), exDay(p) > today ? exDay(p) : today, dPlus(exDay(mm), -1))); }
+    let over = 0, left = [];
+    if (first) {
+      // 2. the first module ahead: its revisions and its mock exam on its last days
+      const seq = free.filter(t => t.mm === first), rv = seq.filter(t => t.kind !== 'L');
+      const fL = seq.filter(t => t.kind === 'L').concat(alap(rv, today, dPlus(exDay(first), -1)));
+      // 3. the days before them: the chapters of the first module and what did not fit of the others, side by side,
+      //    each at an even pace (the free time of these days is shared out in proportion)
+      const rd = rv.map(t => out[t.k].d).filter(Boolean).sort(), stop = rd.length ? rd[0] : dPlus(exDay(first), -1);
+      const D = []; for (let x = today; x <= stop && x < exDay(first); x = dPlus(x, 1)) D.push(x);
+      // the other modules stay off the first module's revision days
+      const room = D.map(x => Math.max(0, cap(x) - (used[x] || 0)));
+      const streams = [[fL, D.length], [spill, D.filter(x => x < stop).length || D.length]].map(([l, nd]) => ({ l, nd, i: 0, w: l.reduce((s2, t) => s2 + t.min, 0), got: 0, cum: 0, tot: room.slice(0, nd).reduce((s2, v) => s2 + v, 0) || 1 }));
+      D.forEach((x, j) => {
+        for (const st of streams) {
+          if (j >= st.nd) continue;
+          st.cum += room[j];
+          const target = st.w * st.cum / st.tot;
+          while (st.i < st.l.length && st.got + st.l[st.i].min / 2 <= target && fits(x, st.l[st.i].min)) { const t = st.l[st.i++]; out[t.k].d = x; add(x, t.min); st.got += t.min; }
+        }
+      });
+      left = streams.flatMap(st => st.l.slice(st.i));
+    }
+    // 4. what still has no day: the first free day before its exam, never before the task placed before it; else the lightest day (too much)
+    const lastOf = {};
+    for (const t of free) { const d = out[t.k].d; if (d && !left.includes(t) && d > (lastOf[t.mm.id] || '') && spill.indexOf(t) >= 0) lastOf[t.mm.id] = d; }
+    for (const t of left) {
+      const eve = dPlus(exDay(t.mm), -1), from = lastOf[t.mm.id] || today;
+      let d = null;
+      for (let x = from; x <= eve; x = dPlus(x, 1)) if (fits(x, t.min)) { d = x; break; }
+      if (!d) {
+        let best = null, br = 1e9;
+        for (let x = from; x <= eve; x = dPlus(x, 1)) { const c = cap(x); if (!c) continue; const r = (used[x] || 0) / c; if (r < br) { br = r; best = x; } }
+        d = best; if (d) over += t.min;
+      }
+      if (d) { out[t.k].d = d; add(d, t.min); lastOf[t.mm.id] = d; }
+    }
+    C.it = calTasks().map(t => out[t.k]).concat(own);
+    C.over = over; C.t = Date.now(); C.b = Date.now();
+    if (!C.s || C.s > today) C.s = today;
+    return C;
+  }
+  function calSave(C) { C.t = Date.now(); S.cal = C; save(); }
+  // the calendar as it reads now: every item with its task, its state and its minutes
+  function calRead() {
+    const C = S.cal, T = {}; for (const t of calTasks()) T[t.k] = t;
+    const today = dayKey(Date.now()), rows = [];
+    for (const it of C.it || []) {
+      if (it.rm) continue;
+      let t = T[it.k];
+      if (!t && it.k.startsWith('T|')) t = { k: it.k, kind: 'T', min: it.min || 0 };
+      if (!t) continue;
+      const done = calDone(it, t, C), late = !done && it.d && it.d < today;
+      if (!done && !it.d && t.mm && exDay(t.mm) <= today) continue;   // never placed, and its exam is over
+      rows.push({ it, t, done, late, min: t.min });
+    }
+    return { C, rows, today };
+  }
+  function calLabel(t, it) {
+    if (t.kind === 'T') return { code: '•', title: it.txt || 'My task', what: 'My task' };
+    if (t.kind === 'L') return t.part ? { code: t.part, title: t.pt, what: 'Learn · ' + t.c.id + ' ' + t.c.t } : { code: t.c.id, title: t.c.t, what: 'Learn' };
+    if (t.kind === 'R') return { code: 'Rev', title: 'Revise ' + t.s.title, what: 'Revision' };
+    return { code: 'Exam', title: 'Mock exam · ' + t.mm.short, what: 'Mock exam' };
+  }
+  function calLinks(t) {
+    if (t.kind === 'L') {
+      const b = subLink(t.mm.id, t.s.id), l = [];
+      if (t.sums.length) l.push([b + '/summary/' + encodeURIComponent(t.sums[0]), 'Summary']);
+      if (t.qs.length) l.push([b + '/exam/' + encodeURIComponent(t.c.id), (t.part ? 'the ' + t.qs.length + ' questions of ' + t.c.id : t.qs.length + ' questions')]);
+      return l;
+    }
+    if (t.kind === 'R') { const b = subLink(t.mm.id, t.s.id); return (t.nq ? [[b + '/exam', 'Prof questions']] : [[b + '/summary', 'Summaries']]).concat([['#/cards', 'Flashcards']]); }
+    if (t.kind === 'M') return t.m.q.some(q => q.cat !== 'other') ? [['#/m/' + t.mm.id, 'Exam mode']] : [[subLink(t.mm.id, t.m.subs[0].id) + '/practice', 'AI questions']];
+    return [];
+  }
+  function calState(t, it) {
+    if (t.kind === 'L') {
+      const ans = t.qs.filter(q => S.q[q.id] && S.q[q.id].a).length;
+      const read = t.sums.filter(k => { const r = (S.sum || {})[t.mm.id + '-' + t.s.id + '-' + k] || {}; return r.u || r.r; }).length;
+      return [t.sums.length ? `summary ${read === t.sums.length ? 'read ✓' : read ? read + '/' + t.sums.length + ' parts read' : 'not read'}` : '', t.qs.length ? `${ans}/${t.qs.length} questions${t.part ? ' of ' + t.c.id : ''} done` : ''].filter(Boolean).join(' · ');
+    }
+    if (t.kind === 'R') return t.nq ? 'redo the prof questions and the flashcards (half of them ticks it)' : 'the summaries in recall mode and the flashcards';
+    if (t.kind === 'M') return 'one exam in exam mode, then redo the mistakes';
+    return '';
+  }
+  let _calSel = null, _calSet = false;
+  function calView() {
+    setNav('cal'); crumbs([['Revision calendar', '#/cal']]);
+    if (!calMods().some(mm => exDay(mm) > dayKey(Date.now())) && !S.cal) { $('#app').innerHTML = `<header class="phead"><h1>Revision calendar</h1><p>Every exam is over.</p></header>`; return; }
+    if (!S.cal || !Array.isArray(S.cal.it)) calSave(calBuild(null));
+    else {
+      // chapters added to the site since the last build, or tasks left without a day (a reset of the progress), get a day
+      const by = {}, td = dayKey(Date.now()); S.cal.it.forEach(o => { by[o.k] = o; });
+      if (calTasks().some(t => exDay(t.mm) > td && (!by[t.k] || (!by[t.k].rm && !by[t.k].d && !calDone(by[t.k], t, S.cal))))) calSave(calBuild(S.cal, false));
+    }
+    const { C, rows, today } = calRead();
+    const mods = calMods(), lastEx = exDay(mods[mods.length - 1]);
+    const tot = rows.reduce((a, r) => a + r.min, 0), dn = rows.filter(r => r.done).reduce((a, r) => a + r.min, 0);
+    const late = rows.filter(r => r.late), lateMin = late.reduce((a, r) => a + r.min, 0);
+    const due = rows.filter(r => r.it.d && r.it.d < today).reduce((a, r) => a + r.min, 0);
+    const ahead = rows.filter(r => r.done && r.it.d && r.it.d > today).length;
+    const byDay = {}; for (const r of rows) if (r.it.d) (byDay[r.it.d] = byDay[r.it.d] || []).push(r);
+    if (!_calSel || _calSel < C.s || _calSel > lastEx) _calSel = today >= C.s && today <= lastEx ? today : C.s;
+    // where you stand: done against what the past days asked
+    const st = !due ? (dn ? 'On track' : 'The first day starts today') : late.length ? `${late.length} task${late.length > 1 ? 's' : ''} late · ${hm2(lateMin)}` : 'On track';
+    let h = `<header class="phead"><h1>Revision calendar</h1><p>${dShort(C.s)} to ${dShort(lastEx)}. Each chapter has a day before its exam; revisions and a mock exam come last. A task ticks itself when you read its summary or answer its questions.</p></header>
+      <section class="cal-top">
+        <div class="cal-sum"><div class="cal-big"><b>${pct(dn, tot)}<small>%</small></b><span>done</span></div>
+          <div class="cal-st ${late.length ? 'lo' : 'hi'}"><b>${st}</b><span>${hm2(dn)} of ${hm2(tot)} planned${ahead ? ` · ${ahead} done early` : ''}</span></div></div>
+        <div class="cal-bar" role="img" aria-label="${pct(dn, tot)}% done, ${pct(due, tot)}% planned until yesterday"><i class="dn" style="width:${(100 * dn / Math.max(1, tot)).toFixed(1)}%"></i><i class="due" style="left:${(100 * due / Math.max(1, tot)).toFixed(1)}%"></i></div>
+        ${late.length ? `<div class="cal-late"><span><b>${late.length} late task${late.length > 1 ? 's' : ''}</b> stay on their day in red until you move them.</span><button class="btn go" id="calcatch">Spread them over the coming days</button></div>` : ''}
+        ${C.over ? `<p class="cal-warn">Too much for ${C.h} hours a day: ${hm2(C.over)} did not fit and went on the lightest days. Add an hour a day or remove chapters.</p>` : ''}
+        <ul class="cal-mods">${mods.map(mm => {
+          const mr = rows.filter(r => r.t.mm === mm), md = mr.filter(r => r.done).length, ml = mr.filter(r => r.late).length, dl = daysLeft(mm.date);
+          return `<li style="--cc:${tc(mm.color)}"><span class="n"><b>${esc(mm.short)}</b><small>${fmtDay(mm.date)} ${fmtDM(mm.date)} · ${dl > 0 ? dl + ' days' : dl === 0 ? 'today' : 'done'}</small></span>
+            <span class="b"><i style="width:${(100 * md / Math.max(1, mr.length)).toFixed(1)}%"></i></span><span class="c">${md}/${mr.length}${ml ? `<em>${ml} late</em>` : ''}</span></li>`;
+        }).join('')}</ul>
+      </section>`;
+    // the weeks, Monday to Sunday
+    const wd = d => (new Date(Date.parse(d + 'T12:00:00+01:00')).getUTCDay() + 6) % 7;
+    let d0 = dPlus(C.s, -wd(C.s));
+    const exams = {}; for (const mm of mods) exams[exDay(mm)] = mm;
+    h += `<section class="cal-weeks"><div class="cal-dh" aria-hidden="true">${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(x => `<span>${x}</span>`).join('')}</div>`;
+    let wk = 1;
+    for (; d0 <= lastEx; d0 = dPlus(d0, 7), wk++) {
+      const days = []; for (let k = 0; k < 7; k++) days.push(dPlus(d0, k));
+      const wr = days.flatMap(d => byDay[d] || []), wt = wr.reduce((a, r) => a + r.min, 0), wdn = wr.filter(r => r.done).reduce((a, r) => a + r.min, 0);
+      const now = days.includes(today);
+      h += `<div class="cal-w${now ? ' now' : ''}"><p class="cal-wh"><b>Week ${wk}</b><span>${fmtDM(Date.parse(days[0] + 'T12:00:00+01:00'))} – ${fmtDM(Date.parse(days[6] + 'T12:00:00+01:00'))}</span><span>${wt ? hm2(wt) + ' planned' : ''}</span><span class="cal-wb"><i style="width:${(100 * wdn / Math.max(1, wt)).toFixed(1)}%"></i></span><span>${wt ? pct(wdn, wt) + '%' : ''}</span></p><div class="cal-g">`;
+      for (const d of days) {
+        const r = byDay[d] || [], ex = exams[d], out = d < C.s || d > lastEx, mins = r.reduce((a, x) => a + x.min, 0), nd = r.filter(x => x.done).length;
+        const seg = {}; r.forEach(x => { const id = x.t.mm ? x.t.mm.id : 'own'; seg[id] = (seg[id] || 0) + x.min; });
+        const lines = Object.entries(seg).map(([id, v]) => [id === 'own' ? null : modMeta(id), v, r.filter(x => (x.t.mm ? x.t.mm.id : 'own') === id).length]);
+        const cls = ['cal-d', out ? 'out' : '', d === today ? 'today' : '', d < today ? 'past' : '', d === _calSel ? 'sel' : '', ex ? 'ex' : '', C.off[d] ? 'off' : '', r.some(x => x.late) ? 'late' : '', r.length && nd === r.length ? 'alldone' : ''].filter(Boolean).join(' ');
+        const lab = `${dLong(d)}${ex ? ', exam ' + ex.title : ''}${r.length ? `, ${r.length} task${r.length > 1 ? 's' : ''}, ${hm2(mins)}, ${nd} done` : ''}${C.off[d] ? ', rest day' : ''}`;
+        h += out ? `<div class="${cls}"><span class="dn">${dNum(d)}</span></div>` : `<button type="button" class="${cls}" data-cd="${d}" aria-label="${esc(lab)}" aria-pressed="${d === _calSel}"${ex ? ` style="--ec:${tc(ex.color)}"` : ''}>
+          <span class="dn">${dNum(d)}${dNum(d) === 1 || d === C.s ? ' <small>' + fmtDM(Date.parse(d + 'T12:00:00+01:00')).split(' ')[1] + '</small>' : ''}</span>
+          ${ex ? `<span class="exb"><span class="exf">Exam · ${esc(ex.short)}</span><span class="exs">Exam ${MAB[ex.id] || ''}</span></span>` : ''}${C.off[d] ? '<span class="rest">Rest</span>' : ''}
+          <span class="ls">${lines.map(([mm, v, n]) => `<span style="--cc:${mm ? tc(mm.color) : 'var(--muted)'}"><i></i>${mm ? esc(mm.short) : 'Mine'} <em>${n}</em></span>`).join('')}</span>
+          ${mins ? `<span class="sg">${lines.map(([mm, v]) => `<i style="flex:${v};--cc:${mm ? tc(mm.color) : 'var(--muted)'}"></i>`).join('')}</span><span class="tm">${hm2(mins)}${nd ? ` · ${nd}/${r.length} ✓` : ''}</span>` : ''}</button>`;
+      }
+      h += `</div></div>`;
+    }
+    h += `</section><section class="cal-day" id="calday"></section>`;
+    // settings
+    const hrs = [2, 3, 4, 5, 6, 7, 8, 9, 10], hes = [0, 1, 2, 3, 4, 5, 6];
+    const removed = (C.it || []).filter(o => o.rm), T = {}; calTasks().forEach(t => T[t.k] = t);
+    h += `<details class="cal-set" id="calset"${_calSet ? ' open' : ''}><summary><b>Change the calendar</b><span>Hours a day, rest days, removed tasks, start again</span></summary>
+      <div class="cal-setb">
+        <label>Hours of revision a day <select class="pick" id="calh">${hrs.map(x => `<option value="${x}"${x === C.h ? ' selected' : ''}>${x} h</option>`).join('')}</select></label>
+        <label>Hours after an exam (the afternoon of an exam day) <select class="pick" id="calhe">${hes.map(x => `<option value="${x}"${x === C.he ? ' selected' : ''}>${x ? x + ' h' : 'none'}</option>`).join('')}</select></label>
+        <p class="small">A change places the tasks that are not done again, from today. Tasks you moved by hand, done tasks and your own tasks stay where they are. A rest day: open the day and tap “Make it a rest day”. On a computer you can also drag a task onto another day.</p>
+        ${removed.length ? `<div class="cal-rm"><p><b>Removed tasks</b></p><ul>${removed.map(o => { const t = T[o.k]; const L = t ? calLabel(t, o) : { code: '', title: o.txt || o.k }; return `<li><span>${esc((t && t.mm ? t.mm.short + ' · ' : '') + L.code + ' ' + L.title)}</span><button class="lk" data-crs="${esc(o.k)}">Put it back</button></li>`; }).join('')}</ul></div>` : ''}
+        <div class="row"><button class="btn" id="calrb">Start the calendar again from today</button><span class="small" id="calrbn">Every task not done and not moved by hand gets a new day; your ticks and your own tasks stay.</span></div>
+      </div></details>`;
+    $('#app').innerHTML = h;
+    calDay(byDay, rows);
+    $('#calset').addEventListener('toggle', e => { _calSet = e.target.open; });
+    const reb = (keepLate) => { _calSet = true; calSave(calBuild(S.cal, !keepLate)); calView(); };
+    document.querySelectorAll('[data-cd]').forEach(b => {
+      b.onclick = () => { _calSel = b.dataset.cd; document.querySelectorAll('.cal-d.sel').forEach(x => { x.classList.remove('sel'); x.setAttribute('aria-pressed', 'false'); }); b.classList.add('sel'); b.setAttribute('aria-pressed', 'true'); calDay(byDay, rows); const p = $('#calday'); if (p) { const r = p.getBoundingClientRect(); if (r.top > innerHeight - 120) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); } };
+      b.ondragover = e => { e.preventDefault(); b.classList.add('drop'); };
+      b.ondragleave = () => b.classList.remove('drop');
+      b.ondrop = e => { e.preventDefault(); b.classList.remove('drop'); calMove(e.dataTransfer.getData('text/plain'), b.dataset.cd); };
+    });
+    const cc = $('#calcatch'); if (cc) cc.onclick = () => { calSave(calBuild(S.cal, true)); toast('The late tasks are on the coming days.'); calView(); };
+    $('#calh').onchange = e => { S.cal.h = +e.target.value; reb(true); toast('Calendar placed again for ' + S.cal.h + ' hours a day.'); };
+    $('#calhe').onchange = e => { S.cal.he = +e.target.value; reb(true); };
+    const rb = $('#calrb'); rb.onclick = () => {
+      if (!rb.dataset.c) { rb.dataset.c = 1; rb.textContent = 'Sure? Tap again'; setTimeout(() => { rb.dataset.c = ''; rb.textContent = 'Start the calendar again from today'; }, 4000); return; }
+      const C2 = Object.assign({}, S.cal, { it: (S.cal.it || []).map(o => o.k.startsWith('T|') || o.rm || o.x === 1 ? o : { k: o.k, d: o.d, x: o.x }) });
+      calSave(calBuild(C2, true)); toast('A new calendar from today.'); calView();
+    };
+    document.querySelectorAll('[data-crs]').forEach(b => b.onclick = () => { const o = S.cal.it.find(x => x.k === b.dataset.crs); if (o) { delete o.rm; o.d = ''; delete o.p; } reb(true); });
+  }
+  function calMove(k, d) {
+    const o = S.cal && (S.cal.it || []).find(x => x.k === k); if (!o || !d) return;
+    const t = calTasks().find(x => x.k === k);
+    if (t && d >= exDay(t.mm)) { toast('This task has to stay before its exam, ' + dShort(exDay(t.mm)) + '.', true); return; }
+    o.d = d; o.p = 1; calSave(S.cal); _calSel = d; calView();
+  }
+  function calDay(byDay, rows) {
+    const el = $('#calday'); if (!el) return;
+    const d = _calSel, C = S.cal, today = dayKey(Date.now()), r = byDay[d] || [];
+    const mods = calMods(), ex = mods.find(mm => exDay(mm) === d), lastEx = exDay(mods[mods.length - 1]);
+    const mins = r.reduce((a, x) => a + x.min, 0), cap = calCap(C, d);
+    const days = []; for (let x = today > C.s ? today : C.s; x < lastEx; x = dPlus(x, 1)) days.push(x);
+    let h = `<div class="cd-h"><div><p class="dp-k">${d === today ? 'Today' : d < today ? 'Past day' : 'Day'}</p><h2>${dLong(d)}</h2>
+      <p class="dp-s">${ex ? `<b>Exam · ${esc(ex.title)}</b>, 11:00 to 12:00. ` : ''}${C.off[d] ? 'Rest day. ' : ''}${r.length ? `${r.length} task${r.length > 1 ? 's' : ''} · ${hm2(mins)}${cap ? ` of ${hm2(cap)}` : ''} · ${r.filter(x => x.done).length} done` : C.off[d] ? '' : 'Nothing planned.'}</p></div>
+      ${d >= today && d < lastEx ? `<button class="btn" id="caloff">${C.off[d] ? 'Make it a work day' : 'Make it a rest day'}</button>` : ''}</div>`;
+    if (r.length) h += `<ol class="cd-l">${r.map(x => {
+      const L = calLabel(x.t, x.it), mm = x.t.mm, links = calLinks(x.t), st = calState(x.t, x.it);
+      const allowed = days.filter(y => !mm || y < exDay(mm));
+      return `<li class="${x.done ? 'ok' : ''}${x.late ? ' late' : ''}" style="--cc:${mm ? tc(mm.color) : 'var(--muted)'}" draggable="true" data-ck="${esc(x.it.k)}">
+        <button type="button" class="cd-x" role="checkbox" aria-checked="${x.done}" data-ct="${esc(x.it.k)}" aria-label="${x.done ? 'Done' : 'Not done'}: ${esc(L.title)}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7"/></svg></button>
+        <span class="code">${esc(L.code)}</span>
+        <span class="tt"><b>${esc(L.title)}</b>${x.t.kind === 'L' ? finB(mm.id, x.t.c.id) : ''}<span>${esc([mm ? mm.short : '', L.what, '~' + hm2(x.min)].filter(Boolean).join(' · '))}${x.late ? ' · <em class="lt">late</em>' : ''}${x.it.p ? ' · moved by you' : ''}${x.it.x != null && !x.t.k.startsWith('T|') ? ' · ticked by you' : ''}</span>${st ? `<span class="st">${esc(st)}</span>` : ''}
+          ${links.length ? `<span class="cd-go">${links.map(([u, l]) => `<a href="${u}">${esc(l)}</a>`).join('')}</span>` : ''}</span>
+        <span class="cd-a"><label class="mv"><span class="vh">Move to</span><select class="pick" data-cm="${esc(x.it.k)}" aria-label="Move ${esc(L.title)} to another day"><option value="">Move to…</option>${allowed.filter(y => y !== d).map(y => `<option value="${y}">${dShort(y)}${y === today ? ' (today)' : ''}</option>`).join('')}</select></label>
+          <button type="button" class="cd-del" data-cx="${esc(x.it.k)}" aria-label="Remove ${esc(L.title)} from the calendar" title="Remove from the calendar">×</button></span></li>`;
+    }).join('')}</ol>`;
+    if (d < lastEx && (!r.length || d >= today)) h += `<form class="cd-add" id="caladd"><label class="vh" for="caltx">A task of your own</label><input class="txt" id="caltx" maxlength="120" placeholder="Add a task of your own (TD, a book chapter…)" autocomplete="off">
+      <select class="pick" id="calmn" aria-label="How long">${[15, 30, 45, 60, 90, 120, 180].map(x => `<option value="${x}"${x === 60 ? ' selected' : ''}>${hm2(x)}</option>`).join('')}</select><button class="btn" type="submit">Add</button></form>`;
+    el.innerHTML = h;
+    el.style.setProperty('--ec', ex ? tc(ex.color) : 'var(--line)');
+    const off = $('#caloff'); if (off) off.onclick = () => { if (C.off[d]) delete C.off[d]; else C.off[d] = 1; calSave(calBuild(C, false)); toast(C.off[d] ? 'Rest day: its tasks moved to other days.' : 'Work day again.'); calView(); };
+    el.querySelectorAll('[data-ct]').forEach(b => b.onclick = () => { const x = rows.find(y => y.it.k === b.dataset.ct); if (!x) return; x.it.x = x.done ? 0 : 1; if (!x.done && !x.it.d) x.it.d = d; calSave(S.cal); calView(); });
+    el.querySelectorAll('[data-cm]').forEach(s => s.onchange = () => calMove(s.dataset.cm, s.value));
+    el.querySelectorAll('[data-cx]').forEach(b => b.onclick = () => { const o = S.cal.it.find(y => y.k === b.dataset.cx); if (!o) return; if (o.k.startsWith('T|')) S.cal.it = S.cal.it.filter(y => y !== o); else o.rm = 1; calSave(S.cal); toast('Removed. You can put it back under “Change the calendar”.'); calView(); });
+    el.querySelectorAll('[data-ck]').forEach(li => li.ondragstart = e => { e.dataTransfer.setData('text/plain', li.dataset.ck); e.dataTransfer.effectAllowed = 'move'; });
+    const f = $('#caladd'); if (f) f.onsubmit = e => { e.preventDefault(); const tx = $('#caltx').value.trim(); if (!tx) return; S.cal.it.push({ k: 'T|' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), d, txt: tx, min: +$('#calmn').value, p: 1 }); calSave(S.cal); calView(); };
+  }
+  // the line on the home page: today's tasks of the calendar
+  function calLine() {
+    if (!S.cal || !Array.isArray(S.cal.it)) return calMods().some(mm => exDay(mm) > dayKey(Date.now())) ? `<a class="dp-fc cal-l" href="#/cal"><span><b>Revision calendar</b> · every chapter on a day until the last exam</span><span class="go">Make it</span></a>` : '';
+    const { rows, today } = calRead(), r = rows.filter(x => x.it.d === today), late = rows.filter(x => x.late).length;
+    return `<a class="dp-fc cal-l" href="#/cal"><span><b>Calendar today</b> · ${r.length ? `${r.filter(x => x.done).length}/${r.length} tasks done` : 'nothing planned'}${late ? ` · <em class="lt">${late} late</em>` : ''}</span><span class="go">Open</span></a>`;
+  }
+
   /* ---------- exam dates ---------- */
   function datesView() {
     setNav('dates'); crumbs([['Exam dates', '#/dates']]);
@@ -2076,6 +2410,7 @@ const EFM2 = (() => {
       else if (a === 'fav') favView();
       else if (a === 'sheet' && b) sheetView(b);
       else if (a === 'dates') datesView();
+      else if (a === 'cal') calView();
       else home();
       sideNav();
       document.body.classList.remove('side-open');
@@ -2142,5 +2477,5 @@ const EFM2 = (() => {
     sideInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, q: id => QBY[id], need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id })), q: id => QBY[id], need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();
