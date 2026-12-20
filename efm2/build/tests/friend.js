@@ -63,7 +63,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   for (let i = 0; i < 3; i++) { await p.click('.opt >> nth=1'); await p.click('[data-check]'); await p.waitForTimeout(150); const nx = await p.$('[data-next]'); if (nx) { await nx.click(); await p.waitForTimeout(150); } }
   const w1 = await wide(p);
   await p.evaluate(() => location.hash = '#/s3/anat3/ent/exam'); await p.waitForTimeout(300);
-  await p.click('details#fbox summary'); await p.selectOption('#exn', '10'); await p.click('[data-go="exam"]'); await p.waitForTimeout(300);
+  await p.click('details#fbox summary'); await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(250); if (!(await p.isVisible('#exn'))) await p.click('details#fbox summary'); await p.selectOption('#exn', '10'); await p.click('[data-go="exam"]'); await p.waitForTimeout(300);
   for (let i = 0; i < 9; i++) { await p.click('.opt >> nth=0'); await p.click('[data-next]'); await p.waitForTimeout(80); }
   await p.click('[data-submit]'); await p.waitForTimeout(500);
   const res = await p.textContent('#app');

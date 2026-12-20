@@ -1429,7 +1429,7 @@ const EFM2 = (() => {
       <header class="evh"><a class="evb" href="${bk}" aria-label="${ev ? 'Leave the exam (the clock keeps running)' : 'Back to the questions'}">${EVI.prev}</a>
         ${ev ? `<span class="evp qpos">${EVI.chat}<span class="qp-n">Question ${SESS.i + 1}<small>/${N}</small></span></span>`
           : `<button class="evp qpos" data-grid="1" aria-expanded="${SESS.grid ? 'true' : 'false'}" title="Every question of the session">${EVI.chat}<span class="qp-n">${SESS.i + 1}<small> / ${N}</small></span><span class="qp-l">${SESS.mode === 'exam' ? 'Exam' : 'Question'}</span></button>`}
-        <span class="evh-n">${esc(title)}</span><span class="sp"></span>
+        <span class="evh-n qtitle">${esc(title)}</span><span class="sp"></span>
         ${hasV ? `<button class="evi cbtn ${paneOf() === 'v' ? 'on' : ''}" data-vid="1" title="Watch a video lesson on this chapter next to the question">${IC.play}<span class="hide-s">Video</span></button>` : ''}
         ${hasC ? `<button class="evi cbtn ${paneOf() === 's' ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span class="hide-s">Course</span></button>` : ''}
         ${ev ? '' : `<button class="evi star${rec.s ? ' on' : ''}" title="Star this question" aria-pressed="${rec.s ? 'true' : 'false'}" data-star="1">${rec.s ? '★' : '☆'}</button>`}
@@ -1614,7 +1614,7 @@ const EFM2 = (() => {
       <p class="saved" id="savest" role="status"></p>
       <section class="evnext"><span class="evic soft">${EVI.rocket}</span><h2>Next steps</h2><p>What do you want to do now?</p>
         <div class="evcards"><button class="evcard2 a" id="rev"><span class="evic">${EVI.eye}</span><b>Review the answers</b><span>The correction of every question${ncm ? `, with your ${ncm} comment${ncm > 1 ? 's' : ''}` : ''}</span></button>
-        ${bad ? `<button class="evcard2 b" id="redo"><span class="evic">${EVI.redo}</span><b>Redo the ${bad} mistake${bad > 1 ? 's' : ''}</b><span>Practice them now, with the correction</span></button>` : ''}
+        ${bad ? `<button class="evcard2 b" id="redo"><span class="evic">${EVI.redo}</span><b>Redo the ${bad} mistake${bad > 1 ? 's' : ''}</b><span>Practice ${bad > 1 ? 'them' : 'it'} now, with the correction</span></button>` : ''}
         <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span><b>Back to the questions</b><span>The question bank of this module</span></a></div></section>
       <h2 class="evlh">Every question</h2>
       <ul class="endlist">`;

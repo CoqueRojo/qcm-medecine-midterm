@@ -212,7 +212,7 @@ h2.sec{font-size:22px}
 .dp-r b{font-weight:800}
 .dp-l li{border-top-color:var(--line);padding:12px 4px}
 .dp-l .code,.tri .code,.cd-l .code{border-radius:10px;height:34px;font-weight:700}
-.dp-l .btn{min-height:42px;padding:9px 18px}
+.dp-l .btn{min-height:44px;padding:9px 18px}
 .dp-l .btn.go,.tri .btn.go,.cal-late .btn.go,.cal-day .btn.go{background:var(--pri);border-color:var(--pri);color:#fff}
 .dp-l li.ok .dp-n{color:var(--ok)}
 .dp-more summary{color:var(--pri)}
@@ -491,11 +491,11 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 @media (max-width:760px){
   .evh{position:sticky;top:0;margin:-16px -14px 12px;border-radius:0 0 18px 18px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));min-height:62px}
   .evh-n{display:none}
-  .evp{height:40px;padding:0 13px;font-size:15px}
+  .evp{height:44px;padding:0 13px;font-size:15px}
   .evp .qp-n,.evp .qv-n{font-size:15px}
   .evp.qv .qv-l{display:none}
-  .evb{width:40px;height:40px}
-  .evi{height:40px;min-width:40px;padding:0 9px}
+  .evb{width:44px;height:44px}
+  .evi{height:44px;min-width:44px;padding:0 9px}
   .evh .hide-s{display:none}
   .evbar{margin:-2px 4px 12px}
   .evc.qcard{padding:16px 14px 16px;border-radius:var(--r3)}

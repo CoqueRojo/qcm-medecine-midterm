@@ -48,7 +48,7 @@ async function flashcard(p) {
 }
 async function exam(p) {
   await hash(p, '#/s3/anat3/ent/exam'); await p.waitForTimeout(500);
-  await p.click('details#fbox summary'); await p.selectOption('#exn', '10'); await p.click('[data-go="exam"]'); await p.waitForTimeout(400);
+  await p.click('details#fbox summary'); await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(250); if (!(await p.isVisible('#exn'))) await p.click('details#fbox summary'); await p.selectOption('#exn', '10'); await p.click('[data-go="exam"]'); await p.waitForTimeout(400);
   for (let i = 0; i < 9; i++) { await p.click('.opt >> nth=0'); await p.click('[data-next]'); await p.waitForTimeout(60); }
   await p.click('.opt >> nth=0'); await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]'); await p.waitForTimeout(600);
 }

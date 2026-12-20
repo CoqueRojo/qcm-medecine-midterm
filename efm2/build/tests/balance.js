@@ -39,6 +39,8 @@ const per = (T, ids) => { const c = {}; for (const id of ids) { const q = T.q(id
     await p.evaluate(() => { const d = document.getElementById('fbox'); d.open = true; });
     ok(!!(await p.$('[data-bal]')) && await p.isChecked('[data-bal]'), tag + ' "Same number per chapter" is on by default');
     ok(!!(await p.$('[data-mix]')), tag + ' "Add the AI questions" option on the prof page');
+    // free order (the old exam screen with its question map); the Evalbox-style exam is tested in evalbox.js
+    await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(300); await p.evaluate(() => { document.getElementById('fbox').open = true; });
     await p.selectOption('#exn', '20');
     await p.screenshot({ path: `${OUT}/${tag}-options.png`, fullPage: true });
     await p.click('[data-go=exam]'); await p.waitForTimeout(500);

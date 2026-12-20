@@ -25,7 +25,7 @@ const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam',
       const pages = PAGES.slice();
       for (const h of pages.concat(['Q', 'R'])) {
         if (h === 'Q') { await p.evaluate(() => location.hash = '#/s3/sem1/res/exam'); await p.waitForTimeout(500); await p.click('[data-go="practice"]'); await p.waitForTimeout(500); await p.click('.opt >> nth=0'); await p.click('[data-check]'); await p.waitForTimeout(300); }
-        else if (h === 'R') { await p.evaluate(() => location.hash = '#/s3/sem1/res/exam'); await p.waitForTimeout(500); await p.click('details#fbox summary'); await p.selectOption('#exn', '10'); await p.click('[data-go="exam"]'); await p.waitForTimeout(400); await p.click('.opt >> nth=0'); for (let i = 0; i < 2; i++) { await p.click('[data-submit]'); await p.waitForTimeout(150); } await p.waitForTimeout(400); }
+        else if (h === 'R') { await p.evaluate(() => location.hash = '#/s3/sem1/res/exam'); await p.waitForTimeout(500); await p.click('details#fbox summary'); await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(250); if (!(await p.isVisible('#exn'))) await p.click('details#fbox summary'); await p.selectOption('#exn', '10'); await p.click('[data-go="exam"]'); await p.waitForTimeout(400); await p.click('.opt >> nth=0'); for (let i = 0; i < 2; i++) { await p.click('[data-submit]'); await p.waitForTimeout(150); } await p.waitForTimeout(400); }
         else { await p.evaluate(x => location.hash = x, h); await p.waitForTimeout(h.includes('summary/') ? 1600 : 700); }
         const name = `${dev} ${theme} ${h === 'Q' ? 'question' : h === 'R' ? 'exam result' : h}`;
         if (AXE) {
