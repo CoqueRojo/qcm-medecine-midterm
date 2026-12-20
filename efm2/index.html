@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0d1b21">
+<meta name="theme-color" content="#ffffff">
 <title>EFM2 Revision · S3 UM6SS</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230d1b21%22/><path d=%22M3 18h7l2-3 3 9 3-17 3 11h8%22 fill=%22none%22 stroke=%22%2343d19a%22 stroke-width=%222.6%22 stroke-linejoin=%22round%22 stroke-linecap=%22round%22/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%231580b6%22/><path d=%22M3 18h7l2-3 3 9 3-17 3 11h8%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-width=%222.6%22 stroke-linejoin=%22round%22 stroke-linecap=%22round%22/></svg>">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,8 +14,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261220a">
+<link rel="stylesheet" href="v4.css?v=20261220a">
 <script>try{var t=localStorage.getItem('efm2-theme')||'auto';if(t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head>
 <body>
@@ -33,6 +34,13 @@
 <aside class="lnav" id="side" aria-label="Site menu"></aside>
 <div class="side-bg" id="sidebg" aria-hidden="true"></div>
 <main id="app"></main>
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <a href="#/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/></svg><span>Home</span></a>
+  <a href="#/cal" data-tab="cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4M8 14h3M13 14h3M8 17h3"/></svg><span>Calendar</span></a>
+  <a href="#/s3" data-tab="study" class="mid" id="tabmid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="m8.5 9 1.6 1.6 3-3M8.5 15h7M14.5 9.5h1"/></svg><span>Modules</span></a>
+  <a href="#/stats" data-tab="stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5h15M7.5 16v-4M12 16V7M16.5 16v-6"/></svg><span>Progress</span></a>
+  <button type="button" id="tabmenu" data-tab="menu" aria-controls="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7h15M4.5 12h15M4.5 17h15"/></svg><span>Menu</span></button>
+</nav>
 <script>window.EFM2_V='20261220a'</script>
 <script src="firebase-config.js?v=20261220a"></script>
 <script src="sum/ready.js?v=20261220a"></script>
