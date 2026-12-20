@@ -31,11 +31,13 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('menu: Revision calendar', !!(await pc.$('#side a[href="#/cal"]')));
   await pc.click('.cal-l'); await pc.waitForTimeout(900);
   const C0 = await pc.evaluate(() => EFM2._t.cal()), tasks = await pc.evaluate(() => EFM2._t.calTasks());
-  check('the calendar is made on the first visit (v3, 5 h, 4 h after an exam)', C0 && C0.it.filter(o => !/^D\|/.test(o.k)).length === tasks.length && C0.h === 5 && C0.he === 4 && C0.v === 3, C0 && C0.it.length + ' items');
+  check('the calendar is made on the first visit (v3, 5 h, 4 h after an exam)', C0 && C0.it.filter(o => !/^D\|/.test(o.k)).length === tasks.length && C0.h === 5 && C0.he === 4 && C0.v === 4, C0 && C0.it.length + ' items');
   check('Where I am: open, with the button to fill in what SAM told Claude', !!(await pc.$('#calwhere[open] #calsam')));
   await pc.click('#calsam'); await pc.waitForTimeout(700);
   const C = await pc.evaluate(() => EFM2._t.cal());
   check('filled in: First Aid learned, Biochemistry C12 not on the exam, 31 Dec at 4 h', C.st['L|vf|FA1'] === 1 && C.st['L|bioc|C12'] === 2 && C.hd['2026-12-31'] === 4 && !C.st['L|hist|H1']);
+  check('filled in: endocrine all on the final (parathyroid to learn), thyroid learned', !C.st['L|sem1|E3'] && C.st['L|sem1|E2'] === 1);
+  check('percentages: nothing done yet = 0 %, learned chapters are not counted as done', (await pc.textContent('.cal-big b')).trim().startsWith('0'), await pc.textContent('.cal-big b'));
   const T = {}; tasks.forEach(t => T[t.k] = t);
   const minOf = o => T[o.k] ? T[o.k].min : 30, mOf = o => T[o.k] ? T[o.k].m : null;
   const stOf = o => T[o.k] ? C.st[o.k.replace(/^V\|/, 'L|')] || 0 : 0;
@@ -80,11 +82,13 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   // Where I am: a chapter goes learned, then not on the exam, then back
   await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   const c1 = await pc.evaluate(() => EFM2._t.cal());
-  check('Where I am: tap H1 → learned, its learn task leaves the days', c1.st['L|hist|H1'] === 1 && !c1.it.find(o => o.k === 'L|hist|H1').d && !!c1.it.find(o => o.k === 'V|hist|H1').d);
+  check('Where I am: tap H1 → learned, its learn task leaves the days', c1.st['L|hist|H1'] === 1 && !c1.it.find(o => o.k === 'L|hist|H1').d && !!c1.it.find(o => o.k === 'V|hist|H1').d && /learned/.test(await pc.textContent('[data-cw="L|hist|H1"]')));
   await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
+  check('tap again → to learn', !(await pc.evaluate(() => EFM2._t.cal())).st['L|hist|H1']);
+  await pc.click('[data-cwm="2"]'); await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   const c1b = await pc.evaluate(() => EFM2._t.cal());
-  check('tap again → not on the exam, nothing planned', c1b.st['L|hist|H1'] === 2 && !c1b.it.find(o => o.k === 'V|hist|H1').d);
-  await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
+  check('mode "not on the exam", tap → nothing planned', c1b.st['L|hist|H1'] === 2 && !c1b.it.find(o => o.k === 'V|hist|H1').d);
+  await pc.click('[data-cw="L|hist|H1"]'); await pc.click('[data-cwm="1"]'); await pc.waitForTimeout(500);
   check('tap again → to learn', !(await pc.evaluate(() => EFM2._t.cal())).st['L|hist|H1']);
   // hours of one day
   await pc.click('[data-cd="2026-12-26"]'); await pc.waitForTimeout(300);
@@ -168,7 +172,7 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   await pm.context().addInitScript(c => { if (!localStorage.getItem('efm2-v1')) localStorage.setItem('efm2-v1', JSON.stringify({ q: {}, ex: [], pref: {}, cal: c })); }, v1);
   await pm.goto(URL + '#/cal'); await pm.waitForTimeout(1500);
   const cm = await pm.evaluate(() => EFM2._t.cal()), o = k => cm.it.find(x => x.k === k) || {};
-  check('old calendar: version 3 at 5 h, every task a chapter', cm.v === 3 && cm.h === 5 && !cm.it.some(x => x.k.split('|').length > 3), cm.v + ' ' + cm.h);
+  check('old calendar: version 4 at 5 h, every task a chapter', cm.v === 4 && cm.h === 5 && !cm.it.some(x => x.k.split('|').length > 3), cm.v + ' ' + cm.h);
   check('old calendar: VF A ticked (all its parts were), N2 not (N2c was not), C1 kept, E1 still removed, own task kept',
     o('L|vf|A').x === 1 && o('L|anat3|N2').x !== 1 && o('L|bioc|C1').x === 1 && o('L|anat3|E1').rm === 1 && o('T|abc').txt === 'TD 2', JSON.stringify([o('L|vf|A'), o('L|anat3|N2'), o('L|anat3|E1')]));
   check('old calendar: the page shows chapters (N2 Cerebrum)', /Cerebrum/.test(await pm.textContent('#app')) || cm.it.some(x => x.k === 'L|anat3|N2' && x.d));
