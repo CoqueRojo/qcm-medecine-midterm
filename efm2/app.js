@@ -2097,7 +2097,8 @@ const EFM2 = (() => {
   const CAL_DEF = { h: 5, he: 4 };
   // 2 (20 Dec): one task a chapter, every module at its own pace. 3 (20 Dec, with SAM): chapters already learned, learn then
   // review, the last days before each exam on that module only, 30 min of recall on the other days, hours day by day
-  const CAL_V = 3;
+  // 4 (20 Dec, evening): the endocrine chapters set "not on the exam" by the first fill-in go back to learn (SAM: all on the final)
+  const CAL_V = 4;
   const MAB = { anat3: 'A3', vf: 'VF', phy2: 'P2', sem1: 'S1', bioc: 'BC', hist: 'H' };   // short names for the phone grid
   const dPlus = (d, n) => dayKey(Date.parse(d + 'T12:00:00+01:00') + n * 864e5);
   const exDay = mm => dayKey(mm.date);
@@ -2114,10 +2115,9 @@ const EFM2 = (() => {
       ...['F1', 'F2', 'F3', 'O1', 'O2', 'O3'].map(c => ({ ['L|anat3|' + c]: 2 })),
       ...['A', 'B', 'C', 'FA1', 'FA2', 'FA3', 'FA4', 'FA5', 'FA6', 'FA7', 'FA8'].map(c => ({ ['L|vf|' + c]: 1 })),
       ...['R1', 'R2', 'R3', 'B1', 'B2', 'B3', 'N1', 'N2', 'N3', 'M1', 'M2'].map(c => ({ ['L|phy2|' + c]: 1 })),
-      // Semiology: respiratory all, cardio C1-C3, endocrine as asked at the CC (the prof's list: thyroid, pituitary, adrenal,
-      // diabetes; parathyroid, gonads, dyslipidaemia not in it), digestive G1, GERD, nausea, GI bleeding, constipation, jaundice
+      // Semiology: respiratory all, cardio C1-C3, endocrine of the CC (thyroid, pituitary/acromegaly, adrenal/Cushing, diabetes;
+      // the final has every endocrine chapter), digestive G1, GERD, nausea, GI bleeding, constipation, jaundice
       ...['R1', 'R2', 'R3', 'C1', 'C2', 'C3', 'E1', 'E2', 'E4', 'E6', 'G1', 'G2', 'G4', 'G5', 'G8', 'G9'].map(c => ({ ['L|sem1|' + c]: 1 })),
-      ...['E3', 'E5', 'E7'].map(c => ({ ['L|sem1|' + c]: 2 })),
       ...['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8'].map(c => ({ ['L|bioc|' + c]: 1 })), { 'L|bioc|C12': 2 }),
     hd: { '2026-12-31': 4 }
   };
@@ -2219,15 +2219,17 @@ const EFM2 = (() => {
   function calMigrate(C) {
     const old = {}; for (const o of C.it || []) old[o.k] = o;
     const it = calTasks().map(t => {
-      const ks = calOldKeys(t), os = ks.map(k => old[k]).filter(Boolean), o = { k: t.k, d: '' };
+      const ks = old[t.k] ? [t.k] : calOldKeys(t), os = ks.map(k => old[k]).filter(Boolean), o = { k: t.k, d: '' };
       if (os.length === ks.length && os.every(x => x.x === 1)) o.x = 1;
       else if (os.some(x => x.x === 0)) o.x = 0;
       if (os.length === ks.length && os.every(x => x.rm)) o.rm = 1;
       if (ks.length === 1 && os[0] && os[0].p && os[0].d) { o.p = 1; o.d = os[0].d; }
       return o;
     });
+    const st = Object.assign({}, C.st || {});
+    if (['E3', 'E5', 'E7'].every(c => st['L|sem1|' + c] === 2)) ['E3', 'E5', 'E7'].forEach(c => { delete st['L|sem1|' + c]; });
     // the first defaults (6 h a day, 3 h after an exam) go to what SAM asked on 20 Dec (5 h, the afternoon of an exam day)
-    return calBuild(Object.assign({}, C, { v: CAL_V, h: C.h === 6 ? CAL_DEF.h : C.h, he: C.he === 3 ? CAL_DEF.he : C.he, it: it.concat((C.it || []).filter(o => o.k.startsWith('T|'))) }), true);
+    return calBuild(Object.assign({}, C, { v: CAL_V, st, h: C.h === 6 ? CAL_DEF.h : C.h, he: C.he === 3 ? CAL_DEF.he : C.he, it: it.concat((C.it || []).filter(o => /^[TD]\|/.test(o.k))) }), true);
   }
   /* Placing (v3, 20 Dec, with SAM):
      1. the days on one module only (the last three before each exam, see focusDays) take that module's reviews, then its
@@ -2345,6 +2347,7 @@ const EFM2 = (() => {
       if (!t && it.k.startsWith('T|')) t = { k: it.k, kind: 'T', min: it.min || 0 };
       if (!t && it.k.startsWith('D|')) t = { k: it.k, kind: 'D', min: REC_MIN };
       if (!t || (t.mm && calState2(C, t.kind === 'V' ? t.lk : t.k) === 2)) continue;
+      if (t.kind === 'L' && calState2(C, t.k) === 1 && it.x !== 0) continue;   // learned before the calendar: not a task of the plan
       const done = calDone(it, t, C), late = !done && it.d && it.d < today && t.kind !== 'D';   // a missed recall is not carried over
       if (!done && !it.d && t.mm && exDay(t.mm) <= today) continue;   // never placed, and its exam is over
       rows.push({ it, t, done, late, min: t.min });
@@ -2484,13 +2487,16 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-crs]').forEach(b => b.onclick = () => { const o = S.cal.it.find(x => x.k === b.dataset.crs); if (o) { delete o.rm; o.d = ''; delete o.p; } reb(true); });
   }
   // where I am: the chapters already learned (only a review is planned) and those not on the exam (nothing planned)
-  let _calW = null;
-  const CW = ['to learn', 'learned', 'not on exam'];
+  let _calW = null, _cwMode = 1;   // what a tap marks: 1 learned, 2 not on the exam
+  const CW = ['to learn', '✓ learned', 'not on exam'];
   function calWhere(C) {
     const st = C.st || {}, today = dayKey(Date.now()), mods = calMods().filter(mm => exDay(mm) > today), T = calTasks().filter(t => t.kind === 'L');
     const n1 = Object.values(st).filter(v => v === 1).length, empty = !Object.keys(st).length;
     let h = `<details class="cal-where" id="calwhere"${(_calW == null ? empty : _calW) ? ' open' : ''}><summary><b>Where I am</b><span>${n1 ? n1 + ' chapters already learned: they only get a review' : 'Tick the chapters you have already learned'}</span></summary><div class="cw-b">
-      <p class="small">Tap a chapter: <b>to learn</b> → <b>learned</b> (only its review is planned, on the days before the exam) → <b>not on exam</b> (nothing planned) → to learn. The calendar is placed again at once.</p>`;
+      <div class="cw-mode" role="group" aria-label="What a tap marks"><span>A tap marks a chapter</span>
+        <button type="button" class="cw-mb${_cwMode === 1 ? ' on' : ''}" data-cwm="1" aria-pressed="${_cwMode === 1}">✓ learned</button>
+        <button type="button" class="cw-mb${_cwMode === 2 ? ' on' : ''}" data-cwm="2" aria-pressed="${_cwMode === 2}">not on the exam</button></div>
+      <p class="small">Tap again to put it back to learn. A learned chapter only gets its review, on the days before its exam; a chapter not on the exam gets nothing. The calendar is placed again at once.</p>`;
     if (empty) h += `<p><button class="btn go" id="calsam">Fill it in with what I told Claude on 20 December</button></p>`;
     for (const mm of mods) {
       h += `<div class="cw-m" style="--cc:${tc(mm.color)}"><p class="cw-t"><b>${esc(mm.short)}</b><small>${fmtDay(mm.date)} ${fmtDM(mm.date)}</small></p>`;
@@ -2505,9 +2511,10 @@ const EFM2 = (() => {
   function calWhereBind() {
     const w = $('#calwhere'); if (!w) return;
     w.addEventListener('toggle', () => { _calW = w.open; });
-    const go = msg => { _calW = true; calSave(calBuild(S.cal, true)); if (msg) toast(msg); calView(); };
+    const go = msg => { const y = window.scrollY; _calW = true; calSave(calBuild(S.cal, true)); if (msg) toast(msg); calView(); window.scrollTo(0, y); };
+    w.querySelectorAll('[data-cwm]').forEach(b => b.onclick = () => { _cwMode = +b.dataset.cwm; w.querySelectorAll('[data-cwm]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); }); });
     const sam = $('#calsam'); if (sam) sam.onclick = () => { S.cal.st = Object.assign({}, CAL_SAM.st); S.cal.hd = Object.assign({}, CAL_SAM.hd, S.cal.hd || {}); go('Filled in. Check it and tap a chapter to change it.'); };
-    w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw, v = ((st[k] || 0) + 1) % 3; if (v) st[k] = v; else delete st[k]; go(); });
+    w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw; if (st[k] === _cwMode) delete st[k]; else st[k] = _cwMode; go(); });
     w.querySelectorAll('[data-cwall]').forEach(b => b.onclick = () => {
       const [mid, sid] = b.dataset.cwall.split('|'), st = S.cal.st = S.cal.st || {}, l = calTasks().filter(t => t.kind === 'L' && t.mm.id === mid && t.s.id === sid);
       const back = l.every(t => st[t.k]); l.forEach(t => { if (back) delete st[t.k]; else if (st[t.k] !== 2) st[t.k] = 1; }); go();
