@@ -2114,7 +2114,10 @@ const EFM2 = (() => {
       ...['F1', 'F2', 'F3', 'O1', 'O2', 'O3'].map(c => ({ ['L|anat3|' + c]: 2 })),
       ...['A', 'B', 'C', 'FA1', 'FA2', 'FA3', 'FA4', 'FA5', 'FA6', 'FA7', 'FA8'].map(c => ({ ['L|vf|' + c]: 1 })),
       ...['R1', 'R2', 'R3', 'B1', 'B2', 'B3', 'N1', 'N2', 'N3', 'M1', 'M2'].map(c => ({ ['L|phy2|' + c]: 1 })),
-      ...['R1', 'R2', 'R3', 'C1', 'C2', 'C3'].map(c => ({ ['L|sem1|' + c]: 1 })),
+      // Semiology: respiratory all, cardio C1-C3, endocrine as asked at the CC (the prof's list: thyroid, pituitary, adrenal,
+      // diabetes; parathyroid, gonads, dyslipidaemia not in it), digestive G1, GERD, nausea, GI bleeding, constipation, jaundice
+      ...['R1', 'R2', 'R3', 'C1', 'C2', 'C3', 'E1', 'E2', 'E4', 'E6', 'G1', 'G2', 'G4', 'G5', 'G8', 'G9'].map(c => ({ ['L|sem1|' + c]: 1 })),
+      ...['E3', 'E5', 'E7'].map(c => ({ ['L|sem1|' + c]: 2 })),
       ...['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8'].map(c => ({ ['L|bioc|' + c]: 1 })), { 'L|bioc|C12': 2 }),
     hd: { '2026-12-31': 4 }
   };
