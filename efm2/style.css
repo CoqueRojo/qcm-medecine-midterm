@@ -1526,3 +1526,15 @@ em.lt{font-style:normal;color:var(--bad);font-weight:600}
   .cd-h h2{font-size:19px}
 }
 @media (max-width:420px){.cal-d .tm{display:none}.cal-d{min-height:54px}}
+
+/* ---------- who wrote the question: prof or AI, at the top of every question (20 Dec 2026) ---------- */
+.who{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:-2px 0 10px;padding:7px 12px;border-radius:9px;border-left:5px solid;font:500 13px var(--sans)}
+.who b{font-weight:700;font-size:14px;letter-spacing:.02em;text-transform:uppercase}
+.who span{color:var(--muted)}
+.who.prof{background:#fde8e6;border-color:#c62828;color:#9b2a20}
+.who.ai{background:#efe9fb;border-color:#6a3d9a;color:#5b3c9c}
+.who.oth{background:#eef0f2;border-color:#8a8f98;color:#4b5058}
+.who.s{display:inline-block;margin:0 6px 0 0;padding:1px 6px;border-left:0;border-radius:5px;font-size:11px;font-weight:700;text-transform:uppercase;vertical-align:1px}
+[data-theme=dark] .who.prof{background:#2c1310;border-color:#ff7a6e;color:#ff9d92}
+[data-theme=dark] .who.ai{background:#2a2340;border-color:#c39af0;color:#cbb8f5}
+[data-theme=dark] .who.oth{background:#1b2226;border-color:#6d767e;color:#b8c4c9}

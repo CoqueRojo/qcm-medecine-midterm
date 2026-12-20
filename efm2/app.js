@@ -263,8 +263,8 @@ const EFM2 = (() => {
     S.pref[k] = Object.assign(d, S.pref[k] || {});
     return S.pref[k];
   }
-  function filtered(m, p, ignoreChs) {
-    return m.q.filter(q => {
+  function filtered(m, p, ignoreChs, list) {
+    return (list || m.q).filter(q => {
       if (p.sub !== 'all' && q.sub !== p.sub) return false;
       if (!p.cats.includes(q.cat)) return false;
       if (!p.ks.includes(q.ks)) return false;
@@ -1106,18 +1106,27 @@ const EFM2 = (() => {
     if (mt) crumbs([C_S3, cMod(mm), [mt.short, back]]);
     else if (fs) crumbs((m.subs.length > 1 ? [C_S3, cMod(mm), [fs.title, subLink(mid, fs.id)]] : [C_S3, [fs.title, subLink(mid, fs.id)]]).concat([[prac ? pk.t : 'Exam questions', back]]));
     else crumbs([C_S3, cMod(mm), ['All questions', back]]);
-    const all = m.q;
-    const pool = filtered(m, p, true);
+    // SAM (20 Dec 2026): an option mixes the prof questions and the AI questions of the same chapters; each question
+    // says at its top whether it is a prof or an AI question. Prof page: the AI questions are added; AI page: the prof ones
+    // (with the sources and keys chosen on the prof page)
+    const canMix = !prac || prac === 'gen', mixOn = canMix && !!p.mix;
+    const other = !canMix ? [] : prac ? DATA[mid].q : DATA[mid].gq;
+    const op = prac ? Object.assign({}, p, { cats: prefs(mid).cats, ks: prefs(mid).ks }) : Object.assign({}, p, { cats: ['gen'], ks: ['gen'] });
+    const chOrd = {}; m.chapters.forEach((c, i) => chOrd[c.id] = i);
+    const all = mixOn ? m.q.concat(other.filter(q => op.cats.includes(q.cat) && op.ks.includes(q.ks))) : m.q;
+    let pool = filtered(m, p, true);
+    if (mixOn) pool = pool.concat(filtered(m, op, true, other)).map((q, i) => [q, i]).sort((x, y) => (chOrd[x[0].ch] - chOrd[y[0].ch]) || (x[1] - y[1])).map(x => x[0]);
+    const nOther = canMix ? other.filter(q => (p.sub === 'all' || q.sub === p.sub) && inMt(q) && op.cats.includes(q.cat) && op.ks.includes(q.ks)).length : 0;
     const chsAll = m.chapters.filter(c => (p.sub === 'all' || c.sub === p.sub) && (!mt || mt.chs.includes(c.id)));
     const sel = p.chs ? new Set(p.chs) : new Set(chsAll.map(c => c.id));
     const sel2 = pool.filter(q => sel.has(q.ch));
     const chip = (grp, val, label, on, n) => `<label class="chip ${on ? 'on' : ''}"><input type="checkbox" data-${grp}="${val}" ${on ? 'checked' : ''}>${label}${n != null ? ` <span class="small">${n}</span>` : ''}</label>`;
     const radio = (val, label) => `<label class="chip ${p.which === val ? 'on' : ''}"><input type="radio" name="which" data-which="${val}" ${p.which === val ? 'checked' : ''}>${label}</label>`;
     const inSub = q => (p.sub === 'all' || q.sub === p.sub) && inMt(q);
-    const scope = (fs ? all.filter(q => q.sub === fs.id) : all).filter(q => (!mt || sel.has(q.ch)) && p.cats.includes(q.cat) && p.ks.includes(q.ks));
+    const scope = (fs ? m.q.filter(q => q.sub === fs.id) : m.q).filter(q => (!mt || sel.has(q.ch)) && p.cats.includes(q.cat) && p.ks.includes(q.ks));
     const v = vit(scope), now = Date.now();
     const dueIds = scope.filter(q => isDue(S.q[q.id], now)).map(q => q.id);
-    const cnt = (f) => all.filter(f).length;
+    const cnt = (f) => m.q.filter(f).length;
     let h = mt ? `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(m.title)} · ${esc(mt.short)}</p><h1>${esc(mt.title)}</h1><p>${esc(mt.what)}. Only the questions of these chapters.</p></header>`
       : fs ? `<header class="phead sub" style="--mc:${tc(fs.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${prac ? pk.long : 'Prof exam questions'}</h1><p>${prac === 'td' ? 'The tutorials done in class with ' + esc([...new Set(m.q.filter(q => q.sub === fs.id).flatMap(q => (q.src[0] || '').split(' · ')[2] ? q.src[0].split(' · ')[2].split(' / ') : []))].join(' and ') || fs.prof) + ', case by case: the results come one step at a time, as in the TD' : prac === 'cas' ? 'Patients built on the slides of ' + esc(fs.prof) + ': read the case, then answer its questions' : prac ? 'Written by AI from the slides of ' + esc(fs.prof) + ', in the way the prof asks. Apart from the real exam questions' : esc(fs.title) + ', ' + esc(fs.prof)}</p></header>`
       : `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>${m.subs.map(s => esc(s.title) + ', ' + esc(s.prof)).join('; ')}</p></header>`;
@@ -1127,7 +1136,7 @@ const EFM2 = (() => {
     if (!fs && !mt) h += `<div class="tabs" role="tablist">${[['all', 'All']].concat(m.subs.map(s => [s.id, s.title])).map(([id, t]) => `<button role="tab" aria-selected="${p.sub === id}" class="${p.sub === id ? 'on' : ''}" data-sub="${id}">${esc(t)}</button>`).join('')}</div>`;
     // the launch panel: your vitals on these questions, one main button
     const which = { all: '', new: 'new only', bad: 'my mistakes', star: 'starred', due: 'to review' }[p.which];
-    const fsum = [`${sel.size === chsAll.filter(c => all.some(q => q.ch === c.id)).length ? 'all chapters' : sel.size + ' chapter' + (sel.size > 1 ? 's' : '')}`, which, p.order === 'rand' ? 'shuffled' : ''].filter(Boolean).join(' · ');
+    const fsum = [`${sel.size === chsAll.filter(c => all.some(q => q.ch === c.id)).length ? 'all chapters' : sel.size + ' chapter' + (sel.size > 1 ? 's' : '')}`, which, mixOn ? (prac ? '+ prof questions' : '+ AI questions') : '', p.order === 'rand' ? 'shuffled' : '', p.bal !== false ? 'exam: same number per chapter' : ''].filter(Boolean).join(' · ');
     const live = SESS && !SESS.done && SESS.mod === mid && (!(fs || mt) || SESS.back === back);
     h += `<section class="launch">
       <div class="lv"><div class="lv-big"><span class="lv-n${v.ans ? '' : ' dim'}">${v.mem}<small>%</small></span><span class="lv-l">in memory</span></div>
@@ -1144,10 +1153,12 @@ const EFM2 = (() => {
     h += `<details class="opts-box" ${p.open ? 'open' : ''} id="fbox"><summary>Options</summary><div class="ob">
       ${prac ? '' : `<div class="og"><span class="ol">Sources</span><div>${Object.entries(CAT).filter(([k]) => !['gen', 'cas', 'td'].includes(k)).map(([k, v]) => chip('cat', k, v, p.cats.includes(k), cnt(q => q.cat === k && inSub(q)))).join('')}</div></div>
       <div class="og"><span class="ol">Answer key</span><div>${Object.entries(KS).filter(([k]) => k !== 'gen' && k !== 'td').map(([k, v]) => chip('ks', k, v[1], p.ks.includes(k), cnt(q => q.ks === k && inSub(q)))).join('')}</div></div>`}
+      ${canMix && nOther ? `<div class="og"><span class="ol">Mix</span><div><label class="chip ${mixOn ? 'on' : ''}"><input type="checkbox" data-mix="1" ${mixOn ? 'checked' : ''}>${prac ? 'Add the prof exam questions' : 'Add the AI questions'} <span class="small">${nOther}</span></label><span class="small">Each question says at its top: prof or AI.</span></div></div>` : ''}
       <div class="og"><span class="ol">Questions</span><div>${radio('all', 'All')}${radio('new', 'New')}${radio('due', 'To review')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</div></div>
       <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label></div></div>
       <div class="og"><span class="ol">Exam mode</span><div><select id="exn" class="pick" aria-label="Number of questions">${[10, 20, 40, 60].map(n => `<option value="${n}" ${p.n == n ? 'selected' : ''}>${n} questions</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all questions</option></select>
-        <select id="exm" class="pick" aria-label="Time">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select><span class="small">No correction until the end.</span></div></div>
+        <select id="exm" class="pick" aria-label="Time">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select>
+        <label class="chip ${p.bal !== false ? 'on' : ''}"><input type="checkbox" data-bal="1" ${p.bal !== false ? 'checked' : ''}>Same number per chapter</label><span class="small">No correction until the end.${p.bal !== false ? ' 40 questions on 10 chapters = 4 each; a chapter with fewer gives its share to the others.' : ''}</span></div></div>
       ${prac ? '' : `<div class="og leg"><span class="ol">Badges</span><div class="small"><p><span class="ks off">Official key</span> the prof's key. <span class="ks sl">Checked on the slides</span> no official key, answer from the course. <span class="ks warn">⚠ Uncertain</span> key disputed: read the note.</p>
         <p>Every question has 4 options; when the paper had 5, a wrong one was left out. Some questions have several right answers: tick all of them.</p></div></div>`}
     </div></details>`;
@@ -1179,6 +1190,8 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-cat]').forEach(b => b.onchange = () => { const v = b.dataset.cat; p.cats = b.checked ? [...new Set([...p.cats, v])] : p.cats.filter(x => x !== v); save(); again(); });
     app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); again(); });
     app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); again(); });
+    app.querySelectorAll('[data-mix]').forEach(b => b.onchange = () => { p.mix = b.checked; save(); again(); });
+    app.querySelectorAll('[data-bal]').forEach(b => b.onchange = () => { p.bal = b.checked; save(); again(); });
     app.querySelectorAll('[data-order]').forEach(b => b.onchange = () => { p.order = b.dataset.order; save(); again(); });
     app.querySelectorAll('li[data-ch]').forEach(li => li.onclick = (e) => {
       if (li.classList.contains('off')) return;
@@ -1199,9 +1212,9 @@ const EFM2 = (() => {
       const exam = b.dataset.go === 'exam';
       p.n = +$('#exn').value; p.min = +$('#exm').value; save();
       let ids = sel2.map(q => q.id);
-      if (exam) { ids = byCase(ids); if (p.n) ids = cutCases(ids, p.n); }
+      if (exam) { ids = p.n && p.bal !== false ? balanced(ids, p.n) : byCase(ids); if (p.n) ids = cutCases(ids, p.n); }
       else if (p.order === 'rand') ids = byCase(ids);
-      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? examMin(p, ids.length) : 0, back);
+      startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (mixOn ? 'Prof + AI · ' : prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? examMin(p, ids.length) : 0, back);
     });
   }
 
@@ -1218,6 +1231,40 @@ const EFM2 = (() => {
     const real = p.n ? Math.min(p.n, have) : have;
     return `Exam, ${real} question${real === 1 ? '' : 's'} in ${examMin(p, real)} min${p.n && have < p.n ? ` <span class="small" style="margin-left:.35em">(all there are)</span>` : ''}`;
   }
+  // SAM (20 Dec 2026): an exam of n questions takes the same number from each chapter (40 on 10 chapters = 4 each).
+  // A chapter with fewer questions gives what it lacks to the others; when the 'per chapter' share is not whole, the
+  // extra questions go to chapters drawn at random. With the prof and AI questions mixed, each chapter's share is split
+  // half and half when it can. A TD patient's questions stay together. The exam comes out shuffled.
+  function balanced(ids, n) {
+    const units = [], at = {};
+    for (const id of ids) { const q = QBY[id]; if (!q) continue; const k = q.tdc || id; if (!(k in at)) { at[k] = units.length; units.push({ ch: q.ch, ai: q.cat === 'gen' || q.cat === 'cas', ids: [] }); } units[at[k]].ids.push(id); }
+    const chs = {};
+    for (const u of shuffle(units)) { const c = chs[u.ch] = chs[u.ch] || { have: 0, quota: 0, side: [[], []] }; c.side[u.ai ? 1 : 0].push(u); c.have += u.ids.length; }
+    const keys = shuffle(Object.keys(chs));
+    let left = Math.min(n, keys.reduce((t, k) => t + chs[k].have, 0));
+    while (left > 0) {
+      const open = keys.filter(k => chs[k].quota < chs[k].have);
+      if (!open.length) break;
+      const share = Math.floor(left / open.length);
+      if (!share) { for (const k of open.slice(0, left)) { chs[k].quota++; left--; } break; }
+      for (const k of open) { const c = chs[k], g = Math.min(share, c.have - c.quota); c.quota += g; left -= g; }
+    }
+    const out = [], rest = [];
+    for (const k of keys) {
+      const c = chs[k]; let got = 0, s = Math.random() < .5 ? 0 : 1;
+      while (got < c.quota && (c.side[0].length || c.side[1].length)) {
+        if (!c.side[s].length) s = 1 - s;
+        const sd = c.side[s], j = sd.findIndex(u => got + u.ids.length <= c.quota);
+        if (j < 0) { if (!c.side[1 - s].some(u => got + u.ids.length <= c.quota)) break; s = 1 - s; continue; }
+        const u = sd.splice(j, 1)[0]; out.push(u); got += u.ids.length; s = 1 - s;
+      }
+      rest.push(...c.side[0], ...c.side[1]);
+    }
+    // a TD patient too big for a share: fill the exam up with what is left
+    let tot = out.reduce((t, u) => t + u.ids.length, 0);
+    for (const u of shuffle(rest)) { if (tot >= n) break; if (tot + u.ids.length <= n) { out.push(u); tot += u.ids.length; } }
+    return shuffle(out).flatMap(u => u.ids);
+  }
   function cutCases(ids, n) {
     const out = [];
     for (let i = 0; i < ids.length && out.length < n; ) { const k = QBY[ids[i]] && QBY[ids[i]].tdc; let j = i + 1; if (k) while (j < ids.length && QBY[ids[j]].tdc === k) j++; out.push(...ids.slice(i, j)); i = j; }
@@ -1228,6 +1275,13 @@ const EFM2 = (() => {
     return q.o.some(o => /\b(all|none|both) of the (above|following)\b|^all of these|^none\b/i.test(o)) || q.o.every(o => o.length < 30 && /\d/.test(o)) || q.o.every(o => /^\W*(\d|[IVX]+\b|one\b|two\b|three\b|four\b|five\b|yes\b|no\b)/i.test(o));
   }
   const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+  // who wrote the question, at the top of every question (SAM, 20 Dec 2026: to know what matters when prof and AI are mixed)
+  const WHO = { exam: ['prof', 'Prof question', 'real exam'], class: ['prof', 'Prof question', 'class test'], bank: ['prof', 'Prof question', "prof's training bank"], td: ['prof', 'Prof question', 'TD correction'],
+    set: ['oth', 'Shared question set', 'not from a prof paper'], other: ['oth', 'Mock or student question', 'not from the prof'], gen: ['ai', 'AI question', "written by AI in the prof's style"], cas: ['ai', 'AI clinical case', 'written by AI from the slides'] };
+  function whoTag(q, short) {
+    const w = WHO[q.cat] || WHO.other;
+    return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
+  }
   function startSession(mid, ids, mode, title, min, back) {
     title = title.split(' · ').filter((x, i, a) => a.indexOf(x) === i).join(' · ');
     ids = ids.filter(id => QBY[id]);   // a question taken off the site since
@@ -1277,7 +1331,7 @@ const EFM2 = (() => {
         ${vital}
       </section>
       <div class="qcard ${checked ? 'done' : ''}" style="--cc:${tc(s.color)}">
-      <div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
+      ${whoTag(q)}<div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
       ${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : ''}<div class="stem">${stemHtml(q.q)}</div>
       <div class="hint">Tick every option you think is right: there can be one or several</div>
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
@@ -1419,7 +1473,7 @@ const EFM2 = (() => {
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
       const q = QBY[id] || { q: '(question removed)' }, p = seq[k];
-      h += `<li data-k="${k}" class="${p === null ? 'blank' : p === 1 ? 'ok' : p ? 'half' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${esc(q.q)}</span><span class="mk" ${p === null ? 'title="Left blank"' : ''}>${p === null ? '—' : p === 1 ? '✓' : p ? '½' : '✗'}</span></li>`;
+      h += `<li data-k="${k}" class="${p === null ? 'blank' : p === 1 ? 'ok' : p ? 'half' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${q.cat ? whoTag(q, 1) : ''}${esc(q.q)}</span><span class="mk" ${p === null ? 'title="Left blank"' : ''}>${p === null ? '—' : p === 1 ? '✓' : p ? '½' : '✗'}</span></li>`;
     });
     h += '</ul>';
     $('#app').innerHTML = h; savedNote();
@@ -2477,5 +2531,5 @@ const EFM2 = (() => {
     sideInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id })), q: id => QBY[id], need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();
