@@ -31,7 +31,7 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('menu: Revision calendar', !!(await pc.$('#side a[href="#/cal"]')));
   await pc.click('.cal-l'); await pc.waitForTimeout(900);
   const C = await pc.evaluate(() => EFM2._t.cal()), tasks = await pc.evaluate(() => EFM2._t.calTasks());
-  check('the calendar is made on the first visit', C && C.it.length === tasks.length && C.h === 6, C && C.it.length + ' tasks');
+  check('the calendar is made on the first visit', C && C.it.length === tasks.length && C.h === 5 && C.v === 2, C && C.it.length + ' tasks');
   const T = {}; tasks.forEach(t => T[t.k] = t);
   const bad = C.it.filter(o => o.d && o.d >= EX[T[o.k].m]);
   check('every task is before its exam', !bad.length, bad.slice(0, 3).map(o => o.k + ' ' + o.d).join(', '));
@@ -39,7 +39,16 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('no day before today', C.it.every(o => !o.d || o.d >= '2026-12-19'));
   const load = {}; C.it.forEach(o => { load[o.d] = (load[o.d] || 0) + T[o.k].min; });
   const maxDay = Math.max(...Object.values(load));
-  check('no day above 6 h (+15 min, or one big task)', maxDay <= 6 * 60 + 15 || C.over > 0, maxDay + ' min, over ' + C.over);
+  check('no day above 5 h (+15 min), nothing too much', maxDay <= 5 * 60 + 15 && !C.over, maxDay + ' min, over ' + C.over);
+  // SAM, 20 Dec: one task a chapter (not a part of a chapter), every module going on side by side, not a week of one module then two days for another
+  check('one task a chapter: no part keys (A|A1), no N2a/N2b', !tasks.some(t => t.k.split('|').length > 3 || /\d[a-z]$/.test(t.k)), tasks.filter(t => t.k.split('|').length > 3 || /\d[a-z]$/.test(t.k)).slice(0, 3).map(t => t.k).join(', '));
+  check('the Cerebrum lecture is one task (N2)', tasks.some(t => t.k === 'L|anat3|N2') && tasks.some(t => t.k === 'L|vf|A'));
+  const days = m => [...new Set(C.it.filter(o => o.k.startsWith('L|' + m + '|')).map(o => o.d))];
+  check('Biochemistry: chapters on 6 days or more, 3 of them before the first exam', days('bioc').length >= 6 && days('bioc').filter(d => d < EX.anat3).length >= 3, days('bioc').sort().join(' '));
+  check('Biochemistry: not all in its last 3 days', C.it.filter(o => o.k.startsWith('L|bioc|') && o.d < '2027-01-12').length >= 5);
+  check('every module but History has chapters in the first week', ['anat3', 'vf', 'phy2', 'sem1', 'bioc'].every(m => days(m).some(d => d <= '2026-12-25')), ['anat3', 'vf', 'phy2', 'sem1', 'bioc'].filter(m => !days(m).some(d => d <= '2026-12-25')).join(', '));
+  const mpd = {}; C.it.filter(o => o.k.startsWith('L|')).forEach(o => { (mpd[o.d] = mpd[o.d] || new Set()).add(T[o.k].m); });
+  check('at most 3 modules of chapters a day', Object.values(mpd).every(x => x.size <= 3), Object.entries(mpd).filter(([d, x]) => x.size > 3).map(([d]) => d).join(', '));
   const mock = m => C.it.find(o => o.k === 'M|' + m);
   check('the mock exam of each module is on its eve', Object.keys(EX).every(m => mock(m).d === new Date(Date.parse(EX[m] + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10)), Object.keys(EX).map(m => m + ' ' + mock(m).d).join(', '));
   // order inside a module: the chapters before the revisions, the revisions before the mock exam
@@ -47,7 +56,7 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('inside each module: chapters, then revisions, then the mock exam', ordered);
   const a3last = C.it.filter(o => o.k.startsWith('L|anat3')).map(o => o.d).sort().pop();
   check('Anatomy 3 chapters close to its exam (last one after 28 Dec)', a3last >= '2026-12-28', a3last);
-  check('a Physiology 2 task on 7 Jan, none of Physiology 2 on 5 Jan', C.it.some(o => o.k.includes('|phy2') && o.d === '2027-01-07') && !C.it.some(o => o.k.includes('|phy2') && o.d === '2027-01-05'));
+  check('a Physiology 2 task on 7 Jan, none of Physiology 2 on 5 Jan (Vital Functions day)', C.it.some(o => o.k.includes('|phy2') && o.d === '2027-01-07') && !C.it.some(o => o.k.includes('|phy2') && o.d === '2027-01-05'));
   check('exam days get the afternoon only (3 h)', ['2027-01-04', '2027-01-06', '2027-01-08', '2027-01-12', '2027-01-15'].every(d => (load[d] || 0) <= 3 * 60 + 15), ['2027-01-04', '2027-01-06'].map(d => load[d]).join(', '));
   const cells = await pc.$$eval('.cal-d[data-cd]', l => l.length);
   check('weeks drawn from 19 Dec to 18 Jan (31 days)', cells === 31, cells);
@@ -83,7 +92,7 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   await pc.click('.cal-set summary'); await pc.selectOption('#calh', '4'); await pc.waitForTimeout(600);
   const c4 = await pc.evaluate(() => EFM2._t.cal());
   check('4 hours a day: placed again, warning if too much', c4.h === 4 && (c4.over > 0) === !!(await pc.$('.cal-warn')), 'over ' + c4.over);
-  await pc.selectOption('#calh', '6'); await pc.waitForTimeout(600);
+  await pc.selectOption('#calh', '5'); await pc.waitForTimeout(600);
   await pc.waitForTimeout(1500);
 
   // another device: same calendar
@@ -112,6 +121,21 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   // dark theme
   await pc2.evaluate(() => { localStorage.setItem('efm2-theme', 'dark'); location.hash = '#/cal'; }); await pc2.reload(); await pc2.waitForTimeout(1500);
   await pc2.screenshot({ path: `${SHOTS}/cal-dark.png` });
+
+  // a calendar of the first version (19 Dec, 6 h, one task a part): placed again at 5 h, one task a chapter, the ticks kept
+  const v1 = { t: Date.parse('2026-12-19T12:00:00Z'), made: Date.parse('2026-12-19T09:00:00Z'), s: '2026-12-19', h: 6, he: 3, off: {},
+    it: ['A1', 'A2', 'A3', 'A4', 'A5', 'A6'].map(p => ({ k: 'L|vf|A|' + p, d: '2026-12-20', x: 1 })).concat(['N2a', 'N2b', 'N2c'].map(c => ({ k: 'L|anat3|' + c, d: '2026-12-21', x: c === 'N2c' ? undefined : 1 })),
+      [{ k: 'L|bioc|C1', d: '2026-12-21', x: 1 }, { k: 'L|anat3|E1', d: '2026-12-22', rm: 1 }, { k: 'T|abc', d: '2026-12-23', txt: 'TD 2', min: 60, p: 1 }]) };
+  STORE = {};
+  const pm = await device(b, 'migrate', '2026-12-20T17:00:00+01:00');
+  await pm.context().addInitScript(c => { if (!localStorage.getItem('efm2-v1')) localStorage.setItem('efm2-v1', JSON.stringify({ q: {}, ex: [], pref: {}, cal: c })); }, v1);
+  await pm.goto(URL + '#/cal'); await pm.waitForTimeout(1500);
+  const cm = await pm.evaluate(() => EFM2._t.cal()), o = k => cm.it.find(x => x.k === k) || {};
+  check('old calendar: version 2 at 5 h, every task a chapter', cm.v === 2 && cm.h === 5 && !cm.it.some(x => x.k.split('|').length > 3), cm.v + ' ' + cm.h);
+  check('old calendar: VF A ticked (all its parts were), N2 not (N2c was not), C1 kept, E1 still removed, own task kept',
+    o('L|vf|A').x === 1 && o('L|anat3|N2').x !== 1 && o('L|bioc|C1').x === 1 && o('L|anat3|E1').rm === 1 && o('T|abc').txt === 'TD 2', JSON.stringify([o('L|vf|A'), o('L|anat3|N2'), o('L|anat3|E1')]));
+  check('old calendar: the page shows chapters (N2 Cerebrum)', /Cerebrum/.test(await pm.textContent('#app')) || cm.it.some(x => x.k === 'L|anat3|N2' && x.d));
+  await pm.screenshot({ path: `${SHOTS}/cal-migrated.png`, fullPage: true });
 
   check('no JS error', !errs.length, errs.slice(0, 3).join(' | '));
   await b.close();
