@@ -595,3 +595,11 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 [data-theme=dark] .who.s.ai{background:#2a2340;color:#cbb8f5}
 [data-theme=dark] .who.s.oth{background:#1d262d;color:#b8c4c9}
 .endlist li{text-align:left}
+
+/* speed (SAM, 20 Dec 2026: "il lag"): no blur behind the bars (costly on phones at every scroll), no endless blinking */
+.top,.tabbar,.evnav.nav,.cal-dh,.snav,.vital{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.top,.tabbar{background:var(--card)}
+.evnav.nav{background:var(--bg)}
+.cal-dh,.snav{background:var(--bg)}
+.vital{background:rgba(255,255,255,.18)}
+.beat circle{animation:none}

@@ -71,7 +71,10 @@ const EFM2 = (() => {
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const daysLeft = d => Math.ceil((new Date(d) - Date.now()) / 864e5);
-  const fmtDate = d => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Africa/Casablanca' });
+  // date formats in Casablanca time: one Intl formatter each, made once (making one at every call was slow on phones)
+  const _fmtC = {};
+  const casa = (o, t) => { const k = JSON.stringify(o); return (_fmtC[k] || (_fmtC[k] = new Intl.DateTimeFormat('en-GB', Object.assign({ timeZone: 'Africa/Casablanca' }, o)))).format(typeof t === 'string' ? Date.parse(t) : +t); };
+  const fmtDate = d => casa({ weekday: 'short', day: 'numeric', month: 'short' }, d);
   const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
   // points: 1 for a full answer, 0.5 for one right option missing, written 14.5
   const fp = x => String(Math.round(x * 2) / 2);
@@ -289,8 +292,8 @@ const EFM2 = (() => {
     pdf: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>',
     cloud: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10.5a4 4 0 0 0 .4-8A6 6 0 0 0 6.3 9.6 4.2 4.2 0 0 0 7 18z"/><path d="M9.5 13.5l2 2 3.5-3.8"/></svg>',
   };
-  const fmtDay = d => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Africa/Casablanca' });
-  const fmtDM = d => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Africa/Casablanca' });
+  const fmtDay = d => casa({ weekday: 'short' }, d);
+  const fmtDM = d => casa({ day: 'numeric', month: 'short' }, d);
   function crumbs(list) {
     const el = $('#crumbs'); if (!el) return;
     el.innerHTML = list.map((c, k) => k === list.length - 1 ? `<span aria-current="page">${esc(c[0])}</span>` : `<a href="${c[1]}">${esc(c[0])}</a>`).join('<i aria-hidden="true">/</i>');
@@ -442,7 +445,7 @@ const EFM2 = (() => {
     let rows = '';
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date), dt = new Date(mm.date);
-      const day = dt.toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' });
+      const day = casa({ day: 'numeric' }, dt);
       const date = `<span class="md-d">${day}</span><span class="md-w">${fmtDay(mm.date)} Jan</span><span class="md-l">${dl > 0 ? dl + ' days' : dl === 0 ? 'today' : 'done'}</span>`;
       if (!m) { rows += `<div class="mrow off" style="--mc:${tc(mm.color)}"><div class="mdate">${date}</div><div class="mbody"><b class="mt">${esc(mm.title)}</b><span class="ms">No content yet</span></div></div>`; continue; }
       const mq = qStats(m.q.filter(q => q.cat !== 'other'));
@@ -472,7 +475,7 @@ const EFM2 = (() => {
     let h = `<header class="phead"><h1>Semester 3</h1><p>Modules in exam order. Every exam is at 11:00.</p></header><ol class="mods">`;
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date);
-      const inner = `<span class="d"><b>${new Date(mm.date).toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' })}</b>${fmtDay(mm.date)} Jan</span>
+      const inner = `<span class="d"><b>${casa({ day: 'numeric' }, mm.date)}</b>${fmtDay(mm.date)} Jan</span>
         <span class="b"><b class="t">${esc(mm.title)}</b><span class="s">${m ? m.subs.map(s => esc(s.title)).join(', ') : 'No content yet'}</span>
         ${m ? bar(qStats(m.q), true) : ''}</span><span class="r">${dl >= 0 ? dl + ' days' : 'done'}</span>`;
       h += m ? `<li><a class="mod" href="#/s3/${mm.id}" style="--mc:${tc(mm.color)}">${inner}</a></li>` : `<li><div class="mod off" style="--mc:${tc(mm.color)}">${inner}</div></li>`;
@@ -1762,14 +1765,16 @@ const EFM2 = (() => {
   function examsHtml() {
     if (!S.ex.length) return '';
     const rows = S.ex.slice().reverse().map(e => { const p = e.p != null ? e.p : e.ok, mm = modMeta(e.mod);
-      return `<tr style="--cc:${tc(mm.color)}"><td>${fmtDay(e.t)} ${fmtDM(e.t)}<small>${new Date(e.t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Casablanca' })}</small></td><td><i class="hx-dot"></i>${esc(mm.short)}<small>${esc((e.title || '').replace(/^Exam · /, ''))}</small></td><td><b>${fp(p)}</b>/${e.n}<small>${pct(p, e.n)}%</small></td></tr>`; }).join('');
+      return `<tr style="--cc:${tc(mm.color)}"><td>${fmtDay(e.t)} ${fmtDM(e.t)}<small>${casa({ hour: '2-digit', minute: '2-digit' }, e.t)}</small></td><td><i class="hx-dot"></i>${esc(mm.short)}<small>${esc((e.title || '').replace(/^Exam · /, ''))}</small></td><td><b>${fp(p)}</b>/${e.n}<small>${pct(p, e.n)}%</small></td></tr>`; }).join('');
     return `<section class="hx hx-ex"><div class="sec-h"><h2>Every mock exam</h2><p>${S.ex.length} exam${S.ex.length > 1 ? 's' : ''} in exam mode, newest first, with the points as at the faculty.</p></div>
       <div class="hx-w"><table><thead><tr><th>When</th><th>Module</th><th>Points</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
   }
 
   /* ---------- the plan of the day: what to do today so that every module is ready on its exam day ---------- */
   // days are counted in Casablanca time: 'YYYY-MM-DD'
-  const dayKey = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'Africa/Casablanca' });
+  // one formatter for every call (a new one each time made the calendar take a second to draw), and a small memory
+  const _dkF = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Casablanca', year: 'numeric', month: '2-digit', day: '2-digit' }), _dkM = new Map();
+  const dayKey = t => { t = typeof t === 'string' ? Date.parse(t) : +t; let k = _dkM.get(t); if (k === undefined) { if (_dkM.size > 4000) _dkM.clear(); k = _dkF.format(t); _dkM.set(t, k); } return k; };
   const dayGap = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
   // Each module spreads what is left (its need) evenly over the days until its exam: need ÷ days left = today's share.
   // Inside a module, the share goes to its chapters by score (final chapters first, then the most to do), 5 to 20 a chapter.
@@ -2277,7 +2282,7 @@ const EFM2 = (() => {
   const exDay = mm => dayKey(mm.date);
   const calMods = () => MODS.filter(mm => DATA[mm.id]);
   const dNum = d => +d.slice(8, 10);
-  const dLong = d => new Date(Date.parse(d + 'T12:00:00+01:00')).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Africa/Casablanca' });
+  const dLong = d => casa({ weekday: 'long', day: 'numeric', month: 'long' }, Date.parse(d + 'T12:00:00+01:00'));
   const dShort = d => { const t = Date.parse(d + 'T12:00:00+01:00'); return fmtDay(t) + ' ' + fmtDM(t); };
   const hm2 = m => m >= 60 ? (Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + String(m % 60).padStart(2, '0') : '')) : m + ' min';
   const REC_MIN = 30;   // the daily recall
@@ -2749,7 +2754,7 @@ const EFM2 = (() => {
       const m = DATA[mm.id], dl = daysLeft(mm.date);
       const top = m ? asked(mm.id).slice(0, 3) : [];
       h += `<li class="${nx && nx.id === mm.id ? 'next' : ''}"><div class="mod${m ? '' : ' off'}" style="--mc:${tc(mm.color)}">
-        <span class="d"><b>${new Date(mm.date).toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'Africa/Casablanca' })}</b>${fmtDay(mm.date)} Jan</span>
+        <span class="d"><b>${casa({ day: 'numeric' }, mm.date)}</b>${fmtDay(mm.date)} Jan</span>
         <span class="b"><b class="t">${m ? `<a href="#/s3/${mm.id}">${esc(mm.title)}</a>` : esc(mm.title)}</b><span class="s">11:00 to 12:00 · ${m ? m.subs.map(s => esc(s.title)).join(', ') : 'No content on the site yet'}</span>
           ${top.length ? `<span class="s dtop">Most asked: ${top.map(r => `<a href="${subLink(mm.id, r.c.sub)}/exam/${encodeURIComponent(r.c.id)}">${esc(r.c.id)} ${esc(r.c.t)}</a>`).join(' · ')}</span>` : ''}</span>
         <span class="r">${dl > 0 ? `<b>${dl}</b> days` : dl === 0 ? 'today' : 'done'}${nx && nx.id === mm.id ? '<em>next</em>' : ''}</span></div></li>`;
@@ -2800,8 +2805,8 @@ const EFM2 = (() => {
       // offline and never opened: the page is drawn with the prof questions only
       return Promise.all(want.map(needMod)).catch(() => { }).then(() => { if (location.hash === tok) route(); });
     }
-    const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (document.startViewTransition && !reduce && a !== 'q') { const vt = document.startViewTransition(go); vt.ready.catch(() => { }); vt.finished.catch(() => { }); } else go();
+    // no cross-fade between pages (SAM, 20 Dec 2026: the site felt slow on a tap): the new page is drawn at once
+    go();
   }
   function keys(e) {
     if (!location.hash.startsWith('#/q') || !SESS || e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
