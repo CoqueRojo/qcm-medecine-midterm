@@ -19,6 +19,8 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     ok(n > 0 && n < 40 && /all there are/.test(lbl), `${tag} button gives the real number: "${lbl}"`);
     ok(min === Math.max(5, Math.ceil(60 * n / 40 / 5) * 5), `${tag} time keeps the pace of 40 in 60 min: ${min} min for ${n}`);
     if (tag === 'phone') await p.screenshot({ path: `${OUT}/result-${tag}-button.png` });
+    // free order (the old exam screen); the Evalbox-style exam has its own test, evalbox.js
+    await p.click('details#fbox summary'); await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(250);
     await p.click('[data-go="exam"]'); await p.waitForTimeout(400);
     const S0 = await p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess')));
     ok(S0.ids.length === n && S0.dur === min * 60000, `${tag} the exam started has ${S0.ids.length} questions and ${S0.dur / 60000} min`);
@@ -36,7 +38,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     const r = await p.evaluate(() => ({
       marks: [...document.querySelectorAll('.endlist li .mk')].map(x => x.textContent),
       blank: document.querySelectorAll('.endlist li.blank').length,
-      redo: (document.querySelector('#redo') || {}).textContent || '',
+      redo: (document.querySelector('#redo b') || {}).textContent || '',
       line: (document.querySelector('.em-d') || {}).textContent || ''
     }));
     ok(r.marks[0] === '✓' && r.marks[1] === '✗' && r.marks.slice(2).every(x => x === '—') && r.blank === n - 2, `${tag} marks ✓ ✗ then — for the ${n - 2} blank ones`);
