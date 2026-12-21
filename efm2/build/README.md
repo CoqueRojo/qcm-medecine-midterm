@@ -39,3 +39,10 @@ Pr M. Fourtassi gives two booklets, not slides, and no past paper of hers has be
 - Summaries: `summaries/rewrite/rw/hist-*.txt` start with a `@meta {json}` line (no older summary to keep fields from), then `rwbuild.py` as usual; `src.pages` gives the booklet pages, written in the lists by `srcmap.py`.
 - AI questions: `ai/hist-his.txt`, `ai/hist-art.txt` (`STYLE from the booklet`, `S:` = booklet pages) → `python3 ai_build.py hist`.
 - In `app.js`, a sub whose deck is in pages shows "Booklet" instead of "Slides", hides the Exam radar part when it is empty, and, with no past paper, hides the exam door and lets the chapter list open the AI questions.
+
+# Word definitions (December 2026)
+
+A medical word under the mouse shows a small box: simple English + French. On a phone: tap a word in a text, touch and hold it in an answer option or a flashcard. Off during an exam (`data-ex` on the question card) and on answers still hidden. Switch "Word definitions" in the menu (`efm2-gl` on the device).
+- Words: `build/gloss/*.txt`, one line per word (`keys | simple English | French term : French definition`), then `node build/gloss/build.js` -> `gloss-data.js` (loaded once, when the browser is idle). A new chapter: add its new words there.
+- `gloss.js` finds the word under the pointer without adding any tag to the page. It knows plurals and US / UK spelling; other forms are written as extra keys. A key with capitals must be written with them in the text (ACTH, Graves). The longest term wins ("acute kidney injury"), so a double meaning is solved with a longer key ("cone shaped", "Cushing triad").
+- Test: `tests/gloss.js`.

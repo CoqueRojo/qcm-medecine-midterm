@@ -826,3 +826,16 @@ body.qmode .swatch:not(.moved){bottom:calc(84px + env(safe-area-inset-bottom))}
   .fxr i{grid-column:1/-1;grid-row:2}
   .fxpt{margin-left:0;flex-basis:100%}
 }
+
+/* ---------- word definitions (gloss.js, SAM 21 Dec 2026): the small box beside a medical word ---------- */
+.gloss{position:fixed;left:0;top:0;z-index:66;width:max-content;max-width:min(340px,calc(100vw - 16px));padding:11px 14px 12px;pointer-events:none;
+  background:var(--card);color:var(--ink);border:1px solid var(--line2);border-radius:14px;box-shadow:var(--sh3);font:14.5px/1.4 var(--sans);text-align:left}
+.gloss[hidden]{display:none}
+.gloss.touch{pointer-events:auto}
+.gloss p{margin:0}
+.gl-t{font-weight:800;font-size:15.5px;letter-spacing:-.01em;color:var(--pri)}
+.gl-l{display:grid;grid-template-columns:22px 1fr;gap:9px;margin-top:6px!important}
+.gl-l i{font:800 11px/1 var(--sans);letter-spacing:.03em;color:var(--muted);padding-top:5px}
+::highlight(gloss){background-color:color-mix(in srgb,var(--pri) 20%,transparent)}
+@media (pointer:coarse){.opt,.fcardx{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}}
+@media print{.gloss{display:none}}

@@ -1,0 +1,364 @@
+afterload | The pressure the ventricle must push against to eject blood. | postcharge : la pression contre laquelle le ventricule doit pousser pour éjecter le sang.
+preload | How much the ventricle is filled (stretched) before it contracts. | précharge : le remplissage (étirement) du ventricule avant sa contraction.
+contractility | The strength of the heart muscle itself. | contractilité : la force propre du muscle cardiaque.
+inotropic, inotropy, inotrope, inotropism | About the force of the heart's contraction. | inotrope : qui concerne la force de contraction du cœur.
+chronotropic | About the speed of the heart. | chronotrope : qui concerne la vitesse du cœur.
+agonal breathing, agonal | Rare gasps just after the heart stops. It is not real breathing. | gasps (respiration agonique) : rares hoquets d'air juste après l'arrêt du cœur. Ce n'est pas une vraie respiration.
+airway | The passage of air from the nose and mouth to the lungs. | voies aériennes : le passage de l'air du nez et de la bouche aux poumons.
+airway obstruction | Something blocks the passage of air. | obstruction des voies aériennes : quelque chose bloque le passage de l'air.
+alveolus, alveolar | Tiny air sac of the lung where oxygen enters the blood. | alvéole : petit sac d'air du poumon où l'oxygène passe dans le sang.
+amiodarone | Drug that calms abnormal heart rhythms; it contains a lot of iodine. | amiodarone : médicament contre les troubles du rythme ; il contient beaucoup d'iode.
+amputation, amputated | A body part is cut off. | amputation : une partie du corps est coupée.
+anaphylaxis, anaphylactic, anaphylactic shock | Violent allergy of the whole body: blood pressure falls, breathing is hard. Give adrenaline. | anaphylaxie : allergie violente de tout le corps : la tension chute, on respire mal. Il faut de l'adrénaline.
+anasarca | Oedema of the whole body. | anasarque : œdème de tout le corps.
+aneurysm | A bulge in the wall of an artery that can break. | anévrisme : gonflement de la paroi d'une artère, qui peut se rompre.
+angina, angina pectoris | Chest pain because the heart muscle lacks oxygen. | angine de poitrine (angor) : douleur dans la poitrine car le muscle du cœur manque d'oxygène.
+stable angina | Chest pain that comes with effort and stops with rest. | angor stable : douleur qui vient à l'effort et s'arrête au repos.
+unstable angina | Chest pain at rest or getting worse: danger of heart attack. | angor instable : douleur au repos ou qui s'aggrave : risque d'infarctus.
+Prinzmetal, Prinzmetal angina, vasospastic angina, vasospastic | Chest pain at rest caused by a spasm of the coronary artery. | angor de Prinzmetal : douleur au repos due à un spasme de l'artère coronaire.
+angiography, arteriography, angiogram, coronary angiography | X-ray pictures of the vessels after a dye is injected. | angiographie : radio des vaisseaux après injection d'un produit de contraste.
+angioplasty | Opening a blocked artery with a small balloon. | angioplastie : ouvrir une artère bouchée avec un petit ballon.
+stent | Small metal tube that keeps a vessel open. | stent : petit tube métallique qui garde un vaisseau ouvert.
+bypass | A new road for the blood around a blockage. | pontage : nouveau chemin pour le sang autour d'un blocage.
+anticoagulant, anticoagulation, anticoagulated | Drug that stops the blood from clotting. | anticoagulant : médicament qui empêche le sang de coaguler.
+antiplatelet | Drug such as aspirin that stops platelets from sticking together. | antiagrégant plaquettaire : médicament comme l'aspirine qui empêche les plaquettes de coller.
+aorta, aortic | The biggest artery; it leaves the left ventricle. | aorte : la plus grosse artère, elle part du ventricule gauche.
+aortic arch | The curved part of the aorta above the heart. | crosse de l'aorte : la partie courbe de l'aorte au-dessus du cœur.
+aortic dissection | The wall of the aorta tears and splits. An emergency. | dissection aortique : la paroi de l'aorte se déchire et se dédouble. Urgence.
+aortic stenosis | The aortic valve is narrow: blood leaves the heart with difficulty. | rétrécissement aortique : la valve aortique est étroite, le sang sort mal du cœur.
+aortic regurgitation, aortic insufficiency | The aortic valve leaks: blood falls back into the left ventricle. | insuffisance aortique : la valve aortique fuit, le sang revient dans le ventricule gauche.
+mitral, mitral valve | Valve between the left atrium and the left ventricle. | valve mitrale : valve entre l'oreillette gauche et le ventricule gauche.
+mitral regurgitation, mitral insufficiency | The mitral valve leaks: blood goes back into the left atrium. | insuffisance mitrale : la valve mitrale fuit, le sang revient dans l'oreillette gauche.
+mitral stenosis | The mitral valve is narrow: the left ventricle fills badly. | rétrécissement mitral : la valve mitrale est étroite, le ventricule gauche se remplit mal.
+tricuspid, tricuspid valve | Valve between the right atrium and the right ventricle. | valve tricuspide : valve entre l'oreillette droite et le ventricule droit.
+valvular, valvulopathy | Of the heart valves. | valvulaire : des valves du cœur.
+apnoea | Breathing stops. | apnée : arrêt de la respiration.
+bradypnoea | Breathing too slowly. | bradypnée : respiration trop lente.
+tachypnoea, tachypnoeic, polypnoea, polypnea | Breathing too fast. | tachypnée (polypnée) : respiration trop rapide.
+dyspnoea, dyspnoeic, breathlessness, breathless, shortness of breath | Difficulty breathing, feeling short of breath. | dyspnée : difficulté à respirer, essoufflement.
+orthopnoea | Hard to breathe when lying flat; better when sitting up. | orthopnée : difficile de respirer couché, mieux en position assise.
+platypnoea | Hard to breathe when sitting up; better when lying down. | platypnée : difficile de respirer assis, mieux couché.
+paroxysmal nocturnal dyspnoea | The patient wakes up at night suffocating and must sit up. | dyspnée paroxystique nocturne : le patient se réveille la nuit en étouffant et doit s'asseoir.
+paroxysmal | That starts and stops suddenly. | paroxystique : qui commence et s'arrête brusquement.
+nocturnal | At night. | nocturne : la nuit.
+hyperventilation | Breathing too much: CO₂ in the blood falls. | hyperventilation : respirer trop, le CO₂ du sang baisse.
+hypoventilation | Breathing too little: CO₂ in the blood rises. | hypoventilation : respirer trop peu, le CO₂ du sang monte.
+cardiac arrest | The heart stops pumping: no pulse, no normal breathing. | arrêt cardiaque : le cœur ne pompe plus : pas de pouls, pas de respiration normale.
+arrhythmia, dysrhythmia | The heartbeat is not regular or not normal. | arythmie : le rythme du cœur n'est pas normal.
+asystole | Flat line: no electricity in the heart. | asystolie : tracé plat, plus d'électricité dans le cœur.
+atrial fibrillation | The atria quiver: the heartbeat is completely irregular. Risk of clots and stroke. | fibrillation auriculaire : les oreillettes tremblent, le rythme est complètement irrégulier. Risque de caillot et d'AVC.
+ventricular fibrillation | The ventricles quiver and pump nothing: cardiac arrest, a shock is needed. | fibrillation ventriculaire : les ventricules tremblent et ne pompent plus : arrêt cardiaque, il faut un choc.
+fibrillation | Fast, disorganised quivering of the heart muscle. | fibrillation : tremblement rapide et désorganisé du muscle du cœur.
+flutter, atrial flutter | The atria beat very fast but regularly (saw-tooth ECG). | flutter auriculaire : les oreillettes battent très vite mais régulièrement (ECG en dents de scie).
+tachycardia, tachycardic | Heart rate over 100 per minute. | tachycardie : cœur à plus de 100 battements par minute.
+ventricular tachycardia | Very fast rhythm that starts in the ventricles; dangerous. | tachycardie ventriculaire : rythme très rapide né dans les ventricules ; dangereux.
+bradycardia | Heart rate under 60 per minute. | bradycardie : cœur à moins de 60 battements par minute.
+defibrillation, defibrillator | An electric shock to stop a deadly heart rhythm. | défibrillation : choc électrique pour arrêter un rythme mortel.
+shockable | A heart rhythm that a shock can treat (VF, pulseless VT). | choquable : rythme que le choc électrique peut traiter (FV, TV sans pouls).
+pacemaker | The cells, or the device, that give the heart its rhythm. | pacemaker : les cellules, ou l'appareil, qui donnent son rythme au cœur.
+ejection fraction | Share of the blood of the ventricle pumped out at each beat. | fraction d'éjection : part du sang du ventricule éjectée à chaque battement.
+stroke volume | Blood pumped by one ventricle at each beat (≈ 70 ml). | volume d'éjection systolique : sang éjecté par un ventricule à chaque battement (≈ 70 ml).
+cardiac output | Blood pumped by the heart each minute (≈ 5 L/min) = heart rate × stroke volume. | débit cardiaque : sang pompé par le cœur en une minute (≈ 5 L/min) = fréquence × volume d'éjection.
+venous return | The blood that comes back to the heart through the veins. | retour veineux : le sang qui revient au cœur par les veines.
+artery, arterial | Vessel that carries blood away from the heart. | artère : vaisseau qui part du cœur.
+arteriole, arteriolar | Very small artery that controls the flow. | artériole : très petite artère qui règle le débit.
+venule | Very small vein. | veinule : très petite veine.
+vein, venous | Vessel that brings blood back to the heart. | veine : vaisseau qui ramène le sang au cœur.
+capillary | The thinnest vessel, where exchanges with the tissues take place. | capillaire : le vaisseau le plus fin, où se font les échanges avec les tissus.
+capillary refill, capillary refill time | Press the nail: the colour should come back in less than 2 to 3 seconds. | temps de recoloration cutanée : on appuie sur l'ongle, la couleur doit revenir en moins de 2 à 3 secondes.
+arteriovenous | Between arteries and veins. | artério-veineux : entre artères et veines.
+aspiration, aspirate, aspirated | Food, liquid or an object goes into the lungs. (Also: sucking out fluid with a needle.) | inhalation (fausse route) : aliment, liquide ou objet qui va dans les poumons. (Aussi : retirer du liquide avec une aiguille.)
+asthma, asthmatic | The bronchi close in attacks: wheezing, tight chest. | asthme : les bronches se serrent par crises : sifflements, poitrine serrée.
+atelectasis | Part of the lung has collapsed: no more air inside. | atélectasie : une partie du poumon s'est affaissée, il n'y a plus d'air dedans.
+atherosclerosis, atherosclerotic, atherogenic, atheroma | Fat plaques that narrow and harden the arteries. | athérosclérose : plaques de graisse qui rétrécissent et durcissent les artères.
+plaque | A flat patch; in an artery, a fat deposit in the wall. | plaque : dépôt plat ; dans une artère, dépôt de graisse dans la paroi.
+atrial septal defect, septal defect | A hole in the wall between two chambers of the heart. | communication interauriculaire (septale) : trou dans la cloison entre deux cavités du cœur.
+atrial appendage, left atrial appendage | Small pouch of the left atrium where clots form in atrial fibrillation. | auricule gauche : petite poche de l'oreillette gauche où se forment les caillots en cas de fibrillation.
+atrium, atrial | Upper chamber of the heart that receives blood. | oreillette (atrium) : cavité haute du cœur qui reçoit le sang.
+ventricle, ventricular | A chamber: in the heart it pumps the blood; in the brain it holds CSF. | ventricule : cavité ; dans le cœur elle pompe le sang, dans le cerveau elle contient le LCR.
+atrioventricular, atrioventricular node | Between the atria and the ventricles; the node slows the electrical signal. | atrio-ventriculaire : entre oreillettes et ventricules ; le nœud ralentit le signal électrique.
+sinoatrial, sinoatrial node, sinus node | The natural pacemaker of the heart, in the right atrium. | nœud sinusal : le pacemaker naturel du cœur, dans l'oreillette droite.
+sinus rhythm | The normal rhythm of the heart. | rythme sinusal : le rythme normal du cœur.
+auscultation, auscultate | Listening to the body with a stethoscope. | auscultation : écouter le corps avec un stéthoscope.
+palpation, palpate, palpable, palpated | Feeling with the hands. | palpation : examiner avec les mains.
+percussion, percuss | Tapping with the fingers to hear if there is air or fluid. | percussion : taper avec les doigts pour savoir s'il y a de l'air ou du liquide.
+inspection | Looking carefully at the patient. | inspection : bien regarder le patient.
+barrel chest | Round chest that stays full of air (emphysema). | thorax en tonneau : thorax rond qui reste plein d'air (emphysème).
+baroreceptor | Pressure sensor in the wall of the big arteries. | barorécepteur : capteur de pression dans la paroi des grosses artères.
+baroreflex | Automatic correction of blood pressure. | baroréflexe : correction automatique de la tension.
+chemoreceptor | Sensor of oxygen, CO₂ or pH. | chémorécepteur : capteur d'oxygène, de CO₂ ou de pH.
+bronchus, bronchial, bronchi | Branch of the airway inside the lung. | bronche : branche des voies aériennes dans le poumon.
+bronchiole | Very small bronchus without cartilage. | bronchiole : très petite bronche sans cartilage.
+bronchiectasis | Bronchi that stay wide and full of sputum. | dilatation des bronches : bronches élargies pour toujours et pleines de crachats.
+bronchitis | Inflammation of the bronchi with cough. | bronchite : inflammation des bronches avec toux.
+chronic bronchitis | Cough with sputum at least 3 months a year for 2 years. | bronchite chronique : toux avec crachats au moins 3 mois par an pendant 2 ans.
+bronchoconstriction, bronchospasm | The bronchi narrow. | bronchoconstriction : les bronches se serrent.
+bronchodilator, bronchodilation | (Drug) that opens the bronchi. | bronchodilatateur : (médicament) qui ouvre les bronches.
+bronchorrhoea, bronchorrhea | Huge amounts of sputum. | bronchorrhée : énorme quantité de crachats.
+bronchoscopy | Camera inside the bronchi. | fibroscopie bronchique : caméra dans les bronches.
+air bronchogram, bronchogram | Bronchi seen as black branches inside a white lung on the X-ray. | bronchogramme aérien : bronches visibles en noir dans un poumon blanc sur la radio.
+air trapping | Air that cannot get out of the lungs. | piégeage de l'air : air qui n'arrive plus à sortir des poumons.
+bruit | A blowing sound heard over an artery or an organ. | souffle : bruit de souffle entendu sur une artère ou un organe.
+murmur, heart murmur | A blowing sound between the heart sounds: turbulent blood. | souffle cardiaque : bruit de souffle entre les bruits du cœur : sang turbulent.
+vesicular murmur, vesicular breathing, vesicular breath sound | The soft normal sound of breathing. | murmure vésiculaire : le bruit doux et normal de la respiration.
+bulla, bullous | A large bubble of air in the lung, or a big blister on the skin. | bulle : grosse poche d'air dans le poumon, ou grosse cloque sur la peau.
+bystander | A person who is there when an accident happens. | témoin : personne présente au moment de l'accident.
+capnography | Measures the CO₂ breathed out. | capnographie : mesure le CO₂ expiré.
+cardiogenic, cardiogenic shock | Shock because the heart pump fails. | choc cardiogénique : choc parce que la pompe cardiaque lâche.
+cardiomyocyte | Heart muscle cell. | cardiomyocyte : cellule du muscle du cœur.
+cardiomyopathy | Disease of the heart muscle. | cardiomyopathie : maladie du muscle du cœur.
+carotid, carotid artery | Big artery of the neck that goes to the head. | carotide : grosse artère du cou qui va à la tête.
+catheter | A thin tube put into the body. | cathéter (sonde) : tube fin placé dans le corps.
+cervical spine | The neck part of the backbone. | rachis cervical : la partie de la colonne dans le cou.
+chest thrust | Push on the breastbone to clear a blocked airway (baby, pregnant woman). | compressions thoraciques : poussées sur le sternum pour désobstruer (bébé, femme enceinte).
+abdominal thrust, Heimlich, Heimlich manoeuvre | Sharp pushes under the ribs to push out an object that blocks the airway. | manœuvre de Heimlich : poussées sous les côtes pour faire sortir un objet qui étouffe.
+back blow | Hits between the shoulder blades for a choking person. | claques dans le dos : coups entre les omoplates chez une personne qui s'étouffe.
+chest compression | Pushing hard and fast on the breastbone to move the blood. | compression thoracique (massage cardiaque) : appuyer fort et vite sur le sternum pour faire circuler le sang.
+chin lift | Lifting the chin to open the airway. | élévation du menton : pour ouvrir les voies aériennes.
+jaw thrust | Pushing the jaw forward to open the airway without moving the neck. | subluxation de la mâchoire : pousser la mâchoire en avant pour ouvrir les voies aériennes sans bouger le cou.
+choking | Something blocks the airway. | étouffement : quelque chose bloque les voies aériennes.
+chylothorax, chylous, chyliform | Containing lymph full of fat; the fluid looks like milk. | chyleux : qui contient de la lymphe grasse ; le liquide ressemble à du lait.
+circulatory | Of the blood flow. | circulatoire : de la circulation du sang.
+clot, blood clot | A solid piece of blood. | caillot : morceau de sang solide.
+clotting, coagulation | Blood turning solid to stop bleeding. | coagulation : le sang devient solide pour arrêter le saignement.
+clotting factor | Protein that helps the blood to clot, made mostly by the liver. | facteur de coagulation : protéine qui aide le sang à coaguler, faite surtout par le foie.
+clubbing, digital clubbing | Rounded finger ends and curved nails; often a lung or heart disease. | hippocratisme digital : bouts des doigts arrondis et ongles bombés ; souvent une maladie du poumon ou du cœur.
+compliance | How easily a lung or a vessel stretches. (For a patient: following the treatment.) | compliance : facilité à s'étirer (poumon, vaisseau). (Pour un patient : bien suivre le traitement.)
+congestion, congestive, congested | Too much blood or fluid stays in an organ. | congestion : trop de sang ou de liquide reste dans un organe.
+congestive heart failure | Heart failure with fluid held in the lungs and the body. | insuffisance cardiaque congestive : avec du liquide retenu dans les poumons et le corps.
+heart failure | The heart does not pump enough blood for the body. | insuffisance cardiaque : le cœur ne pompe pas assez de sang pour le corps.
+cor pulmonale | The right heart fails because of a lung disease. | cœur pulmonaire : le cœur droit souffre à cause d'une maladie du poumon.
+coronary, coronary artery | Of the arteries that feed the heart itself. | coronaire : des artères qui nourrissent le cœur.
+cough | Sudden noisy push of air to clean the airways. | toux.
+productive cough | Cough that brings up sputum. | toux grasse (productive) : toux avec crachats.
+crackle, crackling, rales | Small popping sounds in the lung when breathing in: fluid in the alveoli. | crépitants (râles) : petits bruits de crépitement à l'inspiration : liquide dans les alvéoles.
+rhonchi, rhonchus | Low, snoring sounds from sputum in the big bronchi. | ronchi : sons graves comme un ronflement, crachats dans les grosses bronches.
+wheeze, wheezing, sibilant | High whistling sound when breathing out: narrow bronchi. | sibilants : sifflement aigu à l'expiration : bronches rétrécies.
+stridor | Loud noise when breathing in: the larynx or trachea is narrowed. | stridor : bruit fort à l'inspiration : larynx ou trachée rétrécis.
+cyanosis, cyanotic | Blue skin or lips because the blood lacks oxygen. | cyanose : peau ou lèvres bleues car le sang manque d'oxygène.
+pallor | Pale skin. | pâleur.
+decompensation, decompensated | The body can no longer make up for the disease. | décompensation : le corps n'arrive plus à compenser la maladie.
+dependent oedema | Swelling in the lowest parts of the body (feet, or lower back in bed). | œdème déclive : gonflement des parties basses (pieds, ou bas du dos au lit).
+diaphragm, diaphragmatic, hemidiaphragm | The main breathing muscle, under the lungs. | diaphragme : le principal muscle de la respiration, sous les poumons.
+diastole, diastolic | The time when the heart relaxes and fills. | diastole : le moment où le cœur se relâche et se remplit.
+systole, systolic | The time when the heart contracts and pushes the blood out. | systole : le moment où le cœur se contracte et éjecte le sang.
+diffusion | Molecules moving from where there are many to where there are few. | diffusion : les molécules vont de là où il y en a beaucoup vers là où il y en a peu.
+digoxin, digitalis | Heart drug from the foxglove plant: slower and stronger beats. | digoxine : médicament du cœur tiré de la digitale : bat plus lentement et plus fort.
+distributive shock | Shock because the vessels are too wide (sepsis, allergy). | choc distributif : choc parce que les vaisseaux sont trop dilatés (sepsis, allergie).
+obstructive shock | Shock because something blocks the heart or the big vessels. | choc obstructif : choc parce que quelque chose bloque le cœur ou les gros vaisseaux.
+hypovolaemic shock | Shock because there is not enough blood or fluid in the vessels. | choc hypovolémique : choc par manque de sang ou de liquide dans les vaisseaux.
+septic shock | Shock caused by a severe infection. | choc septique : choc dû à une infection grave.
+shock | The organs do not get enough blood and oxygen: an emergency. (In CPR, a shock = the electric discharge of the defibrillator.) | état de choc : les organes ne reçoivent pas assez de sang et d'oxygène : urgence. (En réanimation, « shock » = le choc électrique du défibrillateur.)
+electric shock | Electricity that passes through the body, by accident or from a defibrillator. | choc électrique : le courant traverse le corps, par accident ou avec un défibrillateur.
+sepsis, septic | The body's dangerous reaction to an infection. | sepsis : réaction dangereuse du corps à une infection.
+dizziness, dizzy | Feeling that you may fall or that things turn. | vertige, étourdissement.
+drowsiness, drowsy | Very sleepy, hard to keep awake. | somnolence : très endormi, difficile à garder éveillé.
+drowning | Suffocating in water. | noyade.
+dullness, dull | A flat sound when tapping: fluid or solid under the finger. (Dull pain = not sharp.) | matité : son sourd à la percussion : liquide ou solide sous le doigt. (Dull pain = douleur sourde.)
+hyperresonance, hyperresonant | A drum-like sound when tapping: too much air. | tympanisme : son de tambour à la percussion : trop d'air.
+resonance, resonant | The normal hollow sound of a lung full of air. | sonorité : le son creux normal d'un poumon plein d'air.
+echocardiography, echocardiogram | Ultrasound pictures of the heart. | échocardiographie : images du cœur par ultrasons.
+ultrasound, ultrasonography | Pictures made with sound waves. | échographie : images faites avec des ultrasons.
+embolism, embolus, embolic | A clot that travels in the blood and blocks a vessel. | embolie : un caillot voyage dans le sang et bouche un vaisseau.
+pulmonary embolism | A clot blocks an artery of the lung. | embolie pulmonaire : un caillot bouche une artère du poumon.
+thrombus, thrombosis, thrombotic | A clot that forms inside a vessel. | thrombose : un caillot se forme dans un vaisseau.
+thrombolysis | Drug that dissolves a clot. | thrombolyse : médicament qui dissout un caillot.
+thrombin, prothrombin | Protein that makes the clot solid. | thrombine : protéine qui rend le caillot solide.
+prothrombin time, prothrombin level | Clotting test: shows if the liver makes its proteins. | taux (temps) de prothrombine : test de coagulation, montre si le foie fabrique ses protéines.
+fibrin, fibrinogen | Protein threads that hold a clot together. | fibrine : fils de protéine qui tiennent le caillot.
+emphysema, centrilobular, panlobular | The alveoli are destroyed: big empty spaces, air stays trapped. | emphysème : les alvéoles sont détruites : grands espaces vides, l'air reste bloqué.
+blue bloater | COPD patient who is blue and swollen (chronic bronchitis). | « blue bloater » : patient BPCO bleu et gonflé (bronchite chronique).
+pink puffer | COPD patient who is thin, pink and out of breath (emphysema). | « pink puffer » : patient BPCO maigre, rose et essoufflé (emphysème).
+endocarditis, infective endocarditis | Infection of the inside of the heart and its valves. | endocardite : infection de l'intérieur du cœur et de ses valves.
+Osler node, Osler | Painful red bumps on the fingers in endocarditis. | nodules d'Osler : petites bosses rouges et douloureuses sur les doigts dans l'endocardite.
+Janeway, Janeway lesion | Painless red spots on the palms and soles in endocarditis. | lésions de Janeway : taches rouges non douloureuses sur les paumes et les plantes dans l'endocardite.
+Roth spot | Small bleeding with a pale centre at the back of the eye, in endocarditis. | taches de Roth : petites hémorragies à centre clair au fond de l'œil, dans l'endocardite.
+splinter haemorrhage | Thin red lines under the nails, in endocarditis. | hémorragies en flammèches : fines lignes rouges sous les ongles, dans l'endocardite.
+endocardium, subendocardial, subendocardium | The inner lining of the heart. | endocarde : la couche intérieure du cœur.
+epicardium | The outer layer of the heart. | épicarde : la couche extérieure du cœur.
+myocardium, myocardial | The heart muscle. | myocarde : le muscle du cœur.
+myocardial infarction, heart attack | Part of the heart muscle dies because its artery is blocked. | infarctus du myocarde : une partie du muscle du cœur meurt car son artère est bouchée.
+infarction, infarct | Death of tissue because its artery is blocked. | infarctus : mort d'un tissu parce que son artère est bouchée.
+myocarditis | Inflammation of the heart muscle. | myocardite : inflammation du muscle du cœur.
+ischaemia, ischaemic | Not enough blood reaches a tissue. | ischémie : un tissu ne reçoit pas assez de sang.
+pericardium, pericardial | The bag around the heart. | péricarde : l'enveloppe du cœur.
+pericarditis | Inflammation of the bag around the heart. | péricardite : inflammation de l'enveloppe du cœur.
+pericardial effusion | Fluid in the bag around the heart. | épanchement péricardique : liquide dans l'enveloppe du cœur.
+pericardiocentesis | Taking out the fluid around the heart with a needle. | ponction péricardique : retirer le liquide autour du cœur avec une aiguille.
+tamponade, cardiac tamponade | Fluid around the heart squeezes it: it cannot fill. | tamponnade : du liquide autour du cœur le comprime, il ne se remplit plus.
+endotracheal, endotracheal tube, intubation, intubated | A tube placed in the trachea to breathe for the patient. | intubation : tube placé dans la trachée pour faire respirer le patient.
+epinephrine, adrenaline | Emergency hormone: faster heart, open bronchi, higher pressure. | adrénaline : hormone de l'urgence : cœur plus rapide, bronches ouvertes, tension plus haute.
+exertion, exertional | Physical effort. | effort physique.
+expectoration, sputum, phlegm | What comes up from the lungs with a cough. | crachat (expectoration) : ce qui remonte des poumons avec la toux.
+frothy, froth | Full of small bubbles, like foam. | mousseux : plein de petites bulles.
+expiration, expiratory | Breathing out. | expiration : souffler l'air.
+inspiratory, inspiration | Breathing in. | inspiration : faire entrer l'air.
+extravascular | Outside the vessels. | extravasculaire : hors des vaisseaux.
+intravascular | Inside the vessels. | intravasculaire : dans les vaisseaux.
+exudate, exudative | Fluid rich in protein that leaks because of inflammation. | exsudat : liquide riche en protéines, dû à une inflammation.
+transudate, transudative | Fluid poor in protein that leaks because of pressure (heart failure, cirrhosis). | transsudat : liquide pauvre en protéines, dû à la pression (insuffisance cardiaque, cirrhose).
+Frank Starling, Frank Starling mechanism, Starling | The more the heart is filled, the stronger it beats. | loi de Frank-Starling : plus le cœur est rempli, plus il bat fort.
+fremitus, tactile fremitus | Vibration of the voice felt by a hand on the chest. | vibrations vocales : vibration de la voix sentie par la main sur le thorax.
+friction rub, pleural rub | Sound like walking on snow: two inflamed layers rub together. | frottement : bruit comme des pas dans la neige : deux feuillets enflammés frottent.
+gasping, gasp | Sudden, difficult breath. | gasp : respiration brusque et difficile.
+haemodynamic | About blood pressure and blood flow. | hémodynamique : qui concerne la pression et le débit du sang.
+haemoptysis, haemoptoic | Coughing up blood from the lungs. | hémoptysie : cracher du sang venant des poumons.
+haemorrhage, haemorrhagic | Heavy bleeding. | hémorragie : saignement important.
+haemothorax | Blood around the lung. | hémothorax : sang autour du poumon.
+hemithorax | One half of the chest. | hémithorax : une moitié du thorax.
+hepatojugular, hepatojugular reflux | Pressing on the liver makes the neck vein swell: right heart failure. | reflux hépato-jugulaire : appuyer sur le foie gonfle la veine du cou : insuffisance cardiaque droite.
+hypertension, hypertensive, high blood pressure | High blood pressure. | hypertension : tension trop élevée.
+hypertensive encephalopathy | Very high blood pressure that makes the brain swell. | encéphalopathie hypertensive : tension très élevée qui fait gonfler le cerveau.
+pulmonary hypertension | High pressure in the arteries of the lungs. | hypertension pulmonaire : pression élevée dans les artères des poumons.
+hypotension, hypotensive | Low blood pressure. | hypotension : tension trop basse.
+orthostatic hypotension, postural hypotension, orthostatic | Blood pressure falls when you stand up. | hypotension orthostatique : la tension chute quand on se lève.
+hypoxia, hypoxic, anoxia | The tissues do not get enough oxygen. | hypoxie : les tissus manquent d'oxygène.
+hypoxaemia, hypoxaemic | Too little oxygen in the blood. | hypoxémie : trop peu d'oxygène dans le sang.
+hypercapnia, hypercapnic, hypercarbia | Too much CO₂ in the blood. | hypercapnie : trop de CO₂ dans le sang.
+hypocapnia | Too little CO₂ in the blood. | hypocapnie : trop peu de CO₂ dans le sang.
+hypoperfusion | Not enough blood flow to an organ. | hypoperfusion : débit de sang insuffisant dans un organe.
+perfusion, perfused, perfuse | Blood flowing through a tissue. | perfusion : passage du sang dans un tissu.
+reperfusion | Blood flows again after a blockage. | reperfusion : le sang repasse après un blocage.
+hypothermia | Body temperature under 35 °C. | hypothermie : température du corps sous 35 °C.
+hyperthermia | Body temperature too high. | hyperthermie : température du corps trop élevée.
+heat stroke | The body overheats above 40 °C with confusion. An emergency. | coup de chaleur : le corps dépasse 40 °C avec confusion. Urgence.
+hypovolaemia, hypovolaemic, hypovolemic | Not enough blood or fluid in the vessels. | hypovolémie : pas assez de sang ou de liquide dans les vaisseaux.
+hypervolaemia, hypervolaemic | Too much fluid in the vessels. | hypervolémie : trop de liquide dans les vaisseaux.
+infiltrate, infiltration | Fluid or cells that enter a tissue. | infiltration : liquide ou cellules qui entrent dans un tissu.
+infusion, infuse | Fluid given slowly into a vein. | perfusion (intraveineuse) : liquide donné lentement dans une veine.
+insufficiency | An organ or valve that does not do its job well enough. | insuffisance : un organe ou une valve qui ne fait pas bien son travail.
+intercostal | Between the ribs. | intercostal : entre les côtes.
+intercostal retraction, retraction, retractions | The skin between the ribs sinks at each breath: hard breathing. | tirage : la peau entre les côtes se creuse à chaque inspiration : respiration difficile.
+accessory muscle | Neck and chest muscles used only when breathing is hard. | muscles accessoires : muscles du cou et du thorax utilisés quand on respire mal.
+interstitial, interstitium, interstitial fluid | The space between the cells, and the fluid in it. | interstitiel : l'espace entre les cellules et son liquide.
+jugular, jugular vein | Big vein of the neck. | jugulaire : grosse veine du cou.
+jugular venous distention, jugular distention | Swollen neck veins: high pressure in the right heart. | turgescence jugulaire : veines du cou gonflées : pression élevée dans le cœur droit.
+Kussmaul, Kussmaul breathing | Deep, regular, fast breathing in severe acidosis. | respiration de Kussmaul : ample, régulière et rapide, dans l'acidose grave.
+Cheyne Stokes, Cheyne Stokes breathing | Breathing that grows, falls, then stops, again and again. | respiration de Cheyne-Stokes : elle augmente, diminue puis s'arrête, en boucle.
+kyphosis, kyphoscoliosis | A back that is bent forward (and to the side for kyphoscoliosis). | cyphose : dos voûté vers l'avant (et sur le côté dans la cyphoscoliose).
+lordosis | Hollow curve of the lower back. | lordose : creux du bas du dos.
+scoliosis | A spine that bends to the side. | scoliose : colonne courbée sur le côté.
+lymphoedema | Swelling because lymph does not drain. | lymphœdème : gonflement parce que la lymphe ne s'écoule plus.
+mastectomy | Surgery that removes a breast. | mastectomie : opération qui retire un sein.
+Marfan, Marfan syndrome | Inherited weak connective tissue: tall, long fingers, fragile aorta. | syndrome de Marfan : tissu conjonctif fragile héréditaire : grand, doigts longs, aorte fragile.
+mediastinum, mediastinal | The middle of the chest, between the two lungs. | médiastin : le milieu du thorax, entre les deux poumons.
+mediastinitis | Infection of the middle of the chest. | médiastinite : infection du milieu du thorax.
+pneumomediastinum | Air in the middle of the chest. | pneumomédiastin : air dans le médiastin.
+mesothelioma | Cancer of the pleura caused by asbestos. | mésothéliome : cancer de la plèvre dû à l'amiante.
+mucociliary | Mucus and small hairs that clean the bronchi. | mucociliaire : mucus et petits cils qui nettoient les bronches.
+nitroglycerin, nitrates, nitrate | Drug that opens the vessels and relieves angina. | trinitrine (dérivés nitrés) : médicament qui ouvre les vaisseaux et soulage l'angor.
+oedema, oedematous | Swelling caused by water in the tissues. | œdème : gonflement dû à de l'eau dans les tissus.
+pitting oedema, pitting | Swelling that keeps the mark of the finger. | œdème qui prend le godet : garde la marque du doigt.
+pulmonary oedema | Water in the lungs. | œdème pulmonaire : de l'eau dans les poumons.
+oximetry, pulse oximetry, oximeter | Oxygen measured by a clip on the finger. | oxymétrie : oxygène mesuré par une pince au doigt.
+oxygenation, oxygenated | Putting oxygen in the blood. | oxygénation : mettre de l'oxygène dans le sang.
+Pancoast Tobias, Pancoast Tobias syndrome, Pancoast, Pancoast tumour | Cancer of the top of the lung: shoulder and arm pain + Horner's sign. | syndrome de Pancoast-Tobias : cancer du sommet du poumon : douleur épaule-bras + Claude Bernard-Horner.
+palpitation | Feeling your own heart beating too hard or too fast. | palpitations : sentir son cœur battre trop fort ou trop vite.
+pectus excavatum | Sunken breastbone. | thorax en entonnoir : sternum creusé.
+pectus carinatum, pigeon chest | Breastbone pushed forward. | thorax en carène : sternum en avant.
+pleura, pleural | Double thin skin around each lung. | plèvre : double membrane fine autour de chaque poumon.
+pleural effusion, fluid effusion | Fluid between the two layers of the pleura. | épanchement pleural : liquide entre les deux feuillets de la plèvre.
+effusion | Fluid (or air) collected in a space of the body. | épanchement : liquide (ou air) accumulé dans une cavité.
+pleurisy, pleuritic, pachypleuritis | Inflammation of the pleura; the pain grows when breathing in. | pleurésie : inflammation de la plèvre ; la douleur augmente à l'inspiration.
+pneumonia | Infection of the lung. | pneumonie : infection du poumon.
+consolidation | The alveoli are full of fluid or pus: the lung becomes solid. | condensation : les alvéoles sont pleines de liquide ou de pus, le poumon devient solide.
+pneumothorax, air effusion | Air between the lung and the chest wall: the lung collapses. | pneumothorax : air entre le poumon et la paroi : le poumon s'affaisse.
+tension pneumothorax | Air under pressure pushes on the lung and the heart. A big emergency. | pneumothorax compressif : l'air sous pression écrase le poumon et le cœur. Urgence extrême.
+pulmonary | Of the lungs. | pulmonaire : des poumons.
+pulmonary fibrosis | The lungs become stiff with scars. | fibrose pulmonaire : les poumons deviennent rigides à cause de cicatrices.
+fibrosis, fibrotic | Hard scar tissue. | fibrose : tissu cicatriciel dur.
+pulsatile | That beats like a pulse. | pulsatile : qui bat comme un pouls.
+pulseless | Without a pulse. | sans pouls.
+pulse pressure | Systolic minus diastolic pressure. | pression pulsée (différentielle) : systolique moins diastolique.
+pursed lips, pursed lip | Breathing out through nearly closed lips (COPD). | lèvres pincées : souffler lèvres presque fermées (BPCO).
+rib, costal | Curved bone of the chest. | côte : os courbe du thorax.
+resuscitation, resuscitate | Bringing back the heartbeat and breathing. | réanimation : faire repartir le cœur et la respiration.
+sarcoidosis | Disease with small inflamed lumps, mostly in the lungs and lymph nodes. | sarcoïdose : maladie avec de petits amas inflammatoires, surtout poumons et ganglions.
+scar | The mark left by a healed wound. | cicatrice.
+shunt | Blood (or fluid) that takes a shortcut; in the lung, blood that passes without getting oxygen. | shunt : raccourci du sang (ou d'un liquide) ; dans le poumon, sang qui passe sans prendre d'oxygène.
+dead space | Air that is breathed but does not reach the blood. | espace mort : air respiré qui ne sert pas aux échanges.
+sphygmomanometer | Device that measures blood pressure. | tensiomètre : appareil qui mesure la tension.
+cuff | The band inflated around the arm to measure blood pressure. | brassard : la bande gonflée autour du bras pour mesurer la tension.
+splint, splinting | A support that keeps a broken limb still. | attelle : support qui immobilise un membre cassé.
+squatting | Sitting on the heels. | accroupi.
+stenosis, stenotic, stricture | A passage that is too narrow. | sténose : passage trop étroit.
+sternum, sternal | The breastbone. | sternum : l'os plat au milieu du thorax.
+retrosternal | Behind the breastbone. | rétrosternal : derrière le sternum.
+stethoscope | Tool to listen to the heart and lungs. | stéthoscope : outil pour écouter le cœur et les poumons.
+stroke | A brain artery is blocked or breaks: sudden paralysis or speech loss. | AVC : une artère du cerveau se bouche ou se rompt : paralysie ou perte de parole brutale.
+superior vena cava syndrome, vena cava syndrome, SVC syndrome | The big vein of the upper body is blocked: swollen face, neck and arms. | syndrome cave supérieur : la grosse veine du haut du corps est bouchée : visage, cou et bras gonflés.
+vena cava, superior vena cava, inferior vena cava | The two big veins that bring blood back to the heart. | veine cave : les deux grosses veines qui ramènent le sang au cœur.
+supine | Lying on the back. | décubitus dorsal : couché sur le dos.
+prone | Lying on the belly. | décubitus ventral : couché sur le ventre.
+recovery position | Lying on the side, for an unconscious person who breathes. | position latérale de sécurité (PLS) : sur le côté, pour une personne inconsciente qui respire.
+surfactant | Soap-like film that keeps the alveoli open. | surfactant : film, comme du savon, qui garde les alvéoles ouvertes.
+syncope, fainting | Short loss of consciousness. | syncope : perte de connaissance brève.
+tensile, turgid | Swollen and tight. | turgescent : gonflé et tendu.
+thoracentesis | Taking fluid out of the pleura with a needle. | ponction pleurale : retirer du liquide de la plèvre avec une aiguille.
+thorax, thoracic | The chest. | thorax : la poitrine, la cage thoracique.
+tourniquet | A tight band around a limb to stop heavy bleeding. | garrot : bande serrée autour d'un membre pour arrêter une hémorragie.
+trachea, tracheal | The windpipe: the tube from the larynx to the bronchi. | trachée : le tube entre le larynx et les bronches.
+carina | The point where the trachea divides into two bronchi. | carène : l'endroit où la trachée se divise en deux bronches.
+trauma, traumatic | Injury from a blow or accident. | traumatisme : blessure due à un choc ou un accident.
+tripod position, tripod | Sitting, leaning forward on the hands, to breathe better. | position en trépied : assis penché en avant, appuyé sur les mains, pour mieux respirer.
+tuberculosis, tuberculous | Infection by the bacterium of Koch, mostly in the lungs. | tuberculose : infection par le bacille de Koch, surtout pulmonaire.
+miliary | With many tiny spots like seeds, all over the lungs. | miliaire : avec plein de petits points comme des graines, dans tous les poumons.
+turbulence, turbulent, turbulent flow | Blood flowing with swirls and noise. | turbulence : le sang coule en tourbillons et fait du bruit.
+laminar, laminar flow | Smooth flow in parallel layers. | flux laminaire : écoulement lisse, en couches parallèles.
+viscosity | How thick a liquid is. | viscosité : l'épaisseur d'un liquide.
+Poiseuille | Law: a slightly narrower tube lets much less flow through. | loi de Poiseuille : un tube un peu plus étroit laisse passer beaucoup moins.
+tussigenic | That triggers cough. | tussigène : qui déclenche la toux.
+vasoconstriction, vasoconstrictor | The vessels become narrower. | vasoconstriction : les vaisseaux se rétrécissent.
+vasodilation, vasodilator, vasodilatation | The vessels become wider. | vasodilatation : les vaisseaux s'élargissent.
+vasopressor | Drug that raises blood pressure by narrowing the vessels. | vasopresseur : médicament qui augmente la tension en serrant les vaisseaux.
+venoconstriction | The veins tighten and send more blood to the heart. | veinoconstriction : les veines se serrent et renvoient plus de sang au cœur.
+vascular | Of the blood vessels. | vasculaire : des vaisseaux sanguins.
+vascular resistance, systemic vascular resistance | How hard it is for blood to pass through the vessels. | résistance vasculaire : la difficulté du sang à passer dans les vaisseaux.
+vasculitis | Inflammation of the vessels. | vascularite : inflammation des vaisseaux.
+ventilation, ventilate | Moving air in and out of the lungs. | ventilation : faire entrer et sortir l'air des poumons.
+alveolar ventilation | Air that really reaches the alveoli each minute. | ventilation alvéolaire : air qui arrive vraiment aux alvéoles chaque minute.
+minute ventilation | Tidal volume × breaths per minute. | ventilation minute : volume courant × nombre de respirations par minute.
+tidal volume | The air of one normal breath (≈ 500 ml). | volume courant : l'air d'une respiration normale (≈ 500 ml).
+spirometry | Test that measures the air you breathe in and out. | spirométrie : test qui mesure l'air inspiré et expiré.
+vital sign | Basic measures: heart rate, blood pressure, breathing, temperature, oxygen. | constantes vitales : mesures de base : pouls, tension, respiration, température, oxygène.
+vomica | Sudden flood of pus coughed up from a lung abscess. | vomique : rejet brutal de pus par la toux, venant d'un abcès du poumon.
+abscess | A pocket of pus. | abcès : poche de pus.
+xiphoid, xiphisternum | The small tip at the bottom of the breastbone. | appendice xiphoïde : la petite pointe en bas du sternum.
+bandage, bandaging | Cloth wrapped around a wound. | pansement, bandage.
+blister | A small bag of fluid on the skin. | cloque (ampoule).
+bruise, bruising | Blue mark on the skin after a blow. | bleu (ecchymose).
+haematoma | A collection of blood outside the vessels. | hématome : poche de sang hors des vaisseaux.
+burn | Skin damage caused by heat, chemicals or electricity. | brûlure.
+fracture | A broken bone. | fracture : os cassé.
+open fracture | Broken bone with a wound in the skin. | fracture ouverte : os cassé avec une plaie de la peau.
+dislocation | A bone comes out of its joint. | luxation : un os sort de son articulation.
+sprain | A joint twisted, its ligaments stretched. | entorse : articulation tordue, ligaments étirés.
+triage | Sorting the victims: who must be treated first. | triage : classer les victimes : qui soigner d'abord.
+primary survey | The first quick check for what can kill: ABCDE. | bilan primaire : premier examen rapide de ce qui peut tuer : ABCDE.
+naloxone | Antidote of opioids. | naloxone : antidote des opioïdes.
+opioid, opiate | Strong pain drug of the morphine family. | opioïde : antidouleur puissant de la famille de la morphine.
+overdose | Too much of a drug. | surdosage.
+poisoning, intoxication | A toxic product in the body. | intoxication : un produit toxique dans le corps.
+antidote | Drug against a poison. | antidote : médicament contre un poison.
+venom | Poison of an animal. | venin : poison d'un animal.
+seizure, convulsion, convulsions | Uncontrolled shaking from abnormal brain electricity. | convulsion (crise) : secousses non contrôlées dues à une activité anormale du cerveau.
+epilepsy, epileptic | Disease with repeated seizures. | épilepsie : maladie avec des crises répétées.
+casualty, victim | The injured or sick person. | victime.
+rigor mortis | Stiffness of the body after death. | rigidité cadavérique : raideur du corps après la mort.
+wound | An open injury of the skin. | plaie.
+swelling, swollen | A part of the body is bigger than normal. | gonflement, tuméfaction.
+tenderness, tender | Pain when the place is pressed. | sensibilité (douleur) à la pression.
+stiff, stiffness | Hard to move or bend. | raide, rigide ; raideur.
+sweating, diaphoresis | Producing sweat. | transpiration, sueurs.
+hoarseness, hoarse | Rough, weak voice. | voix enrouée.
+sneezing | Air pushed out by the nose, atishoo. | éternuement.
+hiccup, hiccups | Repeated jumps of the diaphragm. | hoquet.
+chills | Shivering with cold and fever. | frissons.
+fever, febrile | High body temperature because of an illness. | fièvre.
+fatigue, asthenia, tiredness | Being very tired. | asthénie : grande fatigue.
+numbness, numb | No feeling in a part of the body. | engourdissement : perte de sensation.
+tingling | Pins and needles feeling. | fourmillements.
+cramp | Painful, sudden muscle contraction. | crampe.
+lump | A solid swelling under the skin. | boule, masse sous la peau.
+rash | Red spots on the skin. | éruption cutanée.
+urticaria, hives | Itchy raised red patches of allergy. | urticaire : plaques rouges qui grattent (allergie).
