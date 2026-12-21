@@ -578,6 +578,7 @@ section.sec{display:grid;grid-template-columns:200px minmax(0,1fr);background:va
 .sv-stage.busy::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:svspin .8s linear infinite}
 @keyframes svspin{to{transform:rotate(360deg)}}
 .sv-msg{position:absolute;left:12px;right:12px;top:50%;transform:translateY(-50%);color:#fff;text-align:center;font-size:14px}
+.sv-retry{margin:8px auto 0;display:block;font:inherit;font-weight:600;padding:8px 16px;border-radius:8px;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer}
 .sv-b{flex:none;width:40px;height:36px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font:500 24px/1 var(--sans);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
 .sv-b.sv-fs{font-size:19px}
 .sv-b:disabled{opacity:.3;cursor:default}
