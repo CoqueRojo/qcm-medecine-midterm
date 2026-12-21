@@ -2238,6 +2238,7 @@ const EFM2 = (() => {
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
     cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
     star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
+    sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/>',
     eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
@@ -2288,6 +2289,7 @@ const EFM2 = (() => {
       h += `<details class="side-m${nx && nx.id === mm.id ? ' next' : ''}" data-m="${mm.id}" style="--mc:${tc(mm.color)}"${open ? ' open' : ''}><summary class="side-mh">${head}</summary><div class="side-mb">${body}</div></details>`;
     }
     return h + `<button class="side-theme" id="sidetheme" type="button" aria-pressed="${DARK ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Dark mode</span><i class="sw2" aria-hidden="true"></i></button>
+      <button class="side-theme" id="sidesw" type="button" aria-pressed="${window.EFM2SW && EFM2SW.shown() ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V10M10 3.5h4M12 3.5v3"/></svg><span>Stopwatch</span><i class="sw2" aria-hidden="true"></i></button>
       <p class="side-foot">Every exam is at 11:00, Casablanca time.</p>`;
   }
   // the link of the page shown: the longest menu link the address starts with
@@ -2311,6 +2313,7 @@ const EFM2 = (() => {
     el.querySelectorAll('details.side-m>summary').forEach(sm => sm.addEventListener('click', () => { const d = sm.parentNode; setTimeout(() => { d.open ? SIDE_OPEN.add(d.dataset.m) : SIDE_OPEN.delete(d.dataset.m); if (d.open && !extraOk(d.dataset.m)) needMod(d.dataset.m).then(sideNav, () => { }); }, 0); }));
     const x = $('#sidex'); if (x) x.onclick = () => sideOpen(false);
     const th = $('#sidetheme'); if (th) th.onclick = e => { e.stopPropagation(); setTheme(DARK ? 'light' : 'dark'); };
+    const sw = $('#sidesw'); if (sw) sw.onclick = e => { e.stopPropagation(); if (window.EFM2SW) EFM2SW.toggle(); if (!docked()) sideOpen(false); };
     tabMark();
     el.onclick = e => { if (e.target.closest('a') && !docked()) sideOpen(false); };
     const on = el.querySelector('a.on');
