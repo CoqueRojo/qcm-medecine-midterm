@@ -1,4 +1,4 @@
-# QCM Médecine — Midterm (S3 UM6SS)
+# QCM Médecine — Midterm (S3)
 
 Midterm MCQ trainer: NeuroAnat & ENT, Vital Functions, and Renal & Bioenergetics.
 

@@ -1,4 +1,4 @@
-/* EFM2 QCM — S3 UM6SS. One page app: modules → chapters → questions, progress saved in the browser. */
+/* EFM2 QCM — S3. One page app: modules → chapters → questions, progress saved in the browser. */
 const EFM2 = (() => {
   const MODS = [
     { id: 'anat3', title: 'Anatomy 3', short: 'Anatomy 3', date: '2027-01-04T11:00:00+01:00', subs: 'Neuroanatomy · ENT · Maxillofacial', color: '#3557a6' },
@@ -334,7 +334,7 @@ const EFM2 = (() => {
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
     const first = user && user.name ? user.name.split(' ')[0] : '';
     return `<section class="monitor${short ? ' short' : ''}">
-      <div class="mon-top"><div>${short ? '' : '<p class="mon-k">UM6SS Faculty of Medicine, Semester 3, 2026-27</p>'}
+      <div class="mon-top"><div>${short ? '' : '<p class="mon-k">Semester 3, 2026-27</p>'}
         <h1>${first ? 'Hello ' + esc(first) + '.' : 'EFM2 revision'}</h1>
         <p class="mon-sub">Your course summaries and the profs' exam questions, for the January 2027 exams.</p></div>
         ${nx ? `<div class="vital"><span class="v-n">${daysLeft(nx.date)}</span><span class="v-l">days to<br>${esc(nx.title)}</span></div>` : ''}</div>
@@ -402,9 +402,7 @@ const EFM2 = (() => {
   // home, short (SAM, 17 Dec 2026): where I stopped, today's plan and the daily goal; the rest folds away
   function home() {
     setNav('home'); crumbs([]);
-    let h = `<section class="hello"><img class="logo" src="img/um6ss.png" alt="UM6SS, Mohammed VI University of Sciences and Health" width="515" height="156">
-      <p class="hello-t"><b>Faculty of Medicine</b><span>Semester 3 · EFM2 · 2026-27</span></p></section>`;
-    h += monitor(!SEEN, USER, true);
+    let h = monitor(!SEEN, USER, true);
     if (SESS && !SESS.done && DATA[SESS.mod]) {
       h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}${lastWhen()}</span></span><span class="go">Continue</span></a>`;
     } else if (SESS && SESS.done && DATA[SESS.mod]) {
@@ -2565,7 +2563,7 @@ const EFM2 = (() => {
   function sideHtml() {
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
     const n = (x, cls) => x ? `<small class="${cls || ''}">${x}</small>` : '';
-    let h = `<div class="side-h"><a class="brand" href="#/"><img src="img/um6ss-mark.png" alt="" width="20" height="26"><b>EFM2</b></a><button class="side-x" id="sidex" type="button" aria-label="Close the menu">×</button></div>
+    let h = `<div class="side-h"><a class="brand" href="#/"><b>EFM2</b></a><button class="side-x" id="sidex" type="button" aria-label="Close the menu">×</button></div>
       <nav class="side-main" aria-label="Main">
       <a href="#/">${sic('home')}<span>Home</span></a>`;
     if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;

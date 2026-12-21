@@ -42,7 +42,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   // 3. slow network: the site opens after ~6 s, the saved progress arrives later and is kept
   DB = { FRIEND: { app: 'efm2', S: { q: { a3000: { a: 1, c: 1, l: 1, t: 5 } }, ex: [], pref: {} }, t: 1 } }; DELAY = 8000;
   await p.click('#gsign'); await p.waitForTimeout(7000);
-  const opened = await p.evaluate(() => !document.body.classList.contains('gate') && !!document.querySelector('.hello'));
+  const opened = await p.evaluate(() => !document.body.classList.contains('gate') && !!document.querySelector('.monitor.short'));
   await p.waitForTimeout(3500); DELAY = 0;
   const local = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('efm2-v1') || '{"q":{}}').q));
   check('slow network: site opens, saved progress merged', opened && local.includes('a3000'), JSON.stringify({ opened, local }));

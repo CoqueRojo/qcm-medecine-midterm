@@ -264,7 +264,7 @@
   let title0 = '';
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) title0 = document.title;
-    else { if (/^⏰/.test(document.title)) document.title = title0 && !/^⏰/.test(title0) ? title0 : 'EFM2 Revision · S3 UM6SS'; draw(); }
+    else { if (/^⏰/.test(document.title)) document.title = title0 && !/^⏰/.test(title0) ? title0 : 'EFM2 Revision · S3'; draw(); }
   });
   // a tap anywhere lets the browser play the sound again after a reload (sound needs a gesture)
   addEventListener('pointerdown', () => { if ((st.p0 && st.snd) && (!AC || AC.state !== 'running')) { audio(); setTimeout(plan, 50); } }, true);

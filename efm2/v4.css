@@ -47,7 +47,6 @@ main{padding:26px 22px 110px}
 .top{background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line);padding:10px 20px;padding-top:max(10px,env(safe-area-inset-top));min-height:60px}
 .brand{gap:10px;font-size:16px}
 .brand b{font-weight:800;letter-spacing:-.01em}
-.brand img{height:28px}
 .crumbs{font-size:14px;gap:8px}
 .crumbs a{color:var(--muted);font-weight:500}
 .crumbs span{font-weight:700;color:var(--ink)}
@@ -166,11 +165,6 @@ h2.sec{font-size:22px}
 .trace{stroke:#fff;filter:drop-shadow(0 0 6px rgba(255,255,255,.55))}
 .beat text{fill:rgba(255,255,255,.75)}.beat .nm{fill:#fff;font-weight:700}.beat.on .nm{fill:#ffe08a}
 .beat circle{fill:#ffe08a}
-.hello{border-radius:var(--r4) var(--r4) 0 0;border-color:var(--line);box-shadow:var(--sh1)}
-.hello+.monitor{border-radius:0 0 var(--r4) var(--r4)}
-.hello-t b{font-weight:800;font-family:var(--sans)}
-[data-theme=dark] .hello{background:var(--card)}[data-theme=dark] .hello-t b{color:var(--ink)}[data-theme=dark] .hello-t{color:var(--muted)}
-[data-theme=dark] .hello .logo{filter:brightness(0) invert(1) opacity(.9)}
 .monitor.short{padding:22px 26px 22px}
 .monitor.short h1{font-size:clamp(30px,4.6vw,44px)}
 .mon-cal{padding:12px 16px 8px;border-radius:var(--r3)}

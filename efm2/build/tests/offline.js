@@ -47,7 +47,7 @@ const answered = () => STORE.u1 ? Object.values(JSON.parse(STORE.u1.J).q).filter
     await p.evaluate(() => { location.hash = '#/'; }); await p.reload(); await p.waitForTimeout(8000);   // the account read fails: the site opens after 6 s
     await p.screenshot({ path: `${SHOTS}/offline-home-${d}.png` });
     const home = await p.textContent('#app');
-    check(dev + ': offline, the home page opens', /Faculty of Medicine/.test(home) && !/Could not reach/.test(home));
+    check(dev + ': offline, the home page opens', /exam questions, for the January/.test(home) && !/Could not reach/.test(home));
     await hash(p, '#/s3/bioc/bc/summary/C1'); await p.waitForTimeout(1500);
     check(dev + ': offline, the summary already opened works', await p.isVisible('#deck .fcardx') && /Pre-analytical/i.test(await p.textContent('.shead h1')));
     const img = await p.evaluate(() => { const i = document.querySelector('#sview img'); return i ? i.complete && i.naturalWidth > 0 : null; });
