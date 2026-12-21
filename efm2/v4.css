@@ -906,7 +906,7 @@ body.qmode .swatch:not(.moved){bottom:calc(84px + env(safe-area-inset-bottom))}
 .dpc-t:focus{outline:2.5px solid var(--pri);outline-offset:0;border-color:var(--pri)}
 .dpc-act{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:16px}
 .dpc-act .btn{min-height:46px;justify-content:center;text-decoration:none}
-.dpc-n{margin:0 0 8px;font-size:22px;line-height:1.25}.dpc-n:focus{outline:0}
+.dpc-n{scroll-margin-top:140px;margin:0 0 8px;font-size:22px;line-height:1.25}.dpc-n:focus{outline:0}
 .dpc-b{display:inline-block;vertical-align:middle;font:700 12.5px var(--sans);letter-spacing:0;color:var(--warn);background:var(--warntint);border-radius:999px;padding:4px 10px}
 .dpc-me{background:var(--card2);border-radius:var(--r2);padding:10px 13px;margin-bottom:14px}.dpc-me b{font-size:13.5px;color:var(--muted)}.dpc-me p{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .dpc-say{margin:0 0 12px;line-height:1.6}
@@ -932,6 +932,7 @@ body.qmode .swatch:not(.moved){bottom:calc(84px + env(safe-area-inset-bottom))}
   .dpc{padding:14px}
   .dpc-g{grid-template-columns:minmax(0,1fr);gap:14px}
   .dpc figure{position:static}
+  .dpc-dots button{width:44px;height:44px}.dpc-l button{min-height:44px;align-items:center}.dpc-ft .lk,.dpc-act .lk{min-height:44px}
   .dpc-im{width:min(100%,var(--mw),calc(52vh*var(--r)))}
   .dpc-act .btn{flex:1 1 auto}
   .dpc-cs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:14px -22px;padding:0 22px}.dpc-cs::-webkit-scrollbar{display:none}.dpc-c{flex:none}
