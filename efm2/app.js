@@ -2364,11 +2364,13 @@ const EFM2 = (() => {
      k = 'L|mod|chapter' learn a chapter (a lecture: N2 = N2a + N2b + N2c) · 'V|mod|chapter' review it · 'R|mod|sub' revise a sub-module ·
          'M|mod' mock exam · 'D|day' the daily recall · 'T|id' own task.
      Placing: see calBuild. */
-  const CAL_DEF = { h: 5, he: 4 };
+  const CAL_DEF = { h: 6, he: 4 };   // 6 h a day since 21 Dec: the four passes of every chapter
   // 2 (20 Dec): one task a chapter, every module at its own pace. 3 (20 Dec, with SAM): chapters already learned, learn then
   // review, the last days before each exam on that module only, 30 min of recall on the other days, hours day by day
   // 4 (20 Dec, evening): the endocrine chapters set "not on the exam" by the first fill-in go back to learn (SAM: all on the final)
-  const CAL_V = 4;
+  // 5 (21 Dec, SAM): three passes a chapter, each shorter (1st 100 %, 2nd about 50 %, 3rd about 30 %, questions counted),
+  //   the 3rd in the days on one module only; it replaces the revision of a sub-module. st 3 = 1st and 2nd passes done
+  const CAL_V = 5;
   const MAB = { anat3: 'A3', vf: 'VF', phy2: 'P2', sem1: 'S1', bioc: 'BC', hist: 'H' };   // short names for the phone grid
   const dPlus = (d, n) => dayKey(Date.parse(d + 'T12:00:00+01:00') + n * 864e5);
   const exDay = mm => dayKey(mm.date);
@@ -2404,28 +2406,29 @@ const EFM2 = (() => {
     if (_calT) return _calT;
     const out = [], r5 = (x, lo) => Math.max(lo || 30, Math.round(x / 5) * 5);
     for (const mm of calMods()) {
-      const m = DATA[mm.id], skip = NOPLAN[mm.id] || [], revs = [], learn = [], review = [], ids = new Set(m.chapters.map(c => c.id));
+      const m = DATA[mm.id], skip = NOPLAN[mm.id] || [], learn = [], review = [], third = [], cram = [], ids = new Set(m.chapters.map(c => c.id));
       for (const s of m.subs) {
-        let subMin = 0, subQ = 0;
         const groups = [];
         for (const c of m.chapters.filter(c => c.sub === s.id && !skip.includes(c.id))) {
           const b = ids.has(chBase(c.id)) ? c.id : chBase(c.id), g = groups[groups.length - 1];
           if (g && g.b === b) g.cs.push(c); else groups.push({ b, cs: [c] });
         }
         for (const g of groups) {
-          let qs = [], sums = [], qmin = 0;
-          for (const c of g.cs) { const cq = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); qs = qs.concat(cq); sums = sums.concat(chSums(mm.id, s.id, c.id)); qmin += Math.min(cq.length, 40) * 1.5; }
+          let qs = [], sums = [], nq = 0;
+          for (const c of g.cs) { const cq = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); qs = qs.concat(cq); sums = sums.concat(chSums(mm.id, s.id, c.id)); nq += Math.min(cq.length, 40); }
           if (!qs.length && !sums.length) continue;
-          // learn: about 20 min a summary part (a whole chapter when it has no parts) and 1.5 min a prof question (40 a chapter at most)
-          const min = r5(20 * Math.max(1, sums.length) + qmin), base = { mm, m, s, c: g.cs[0], cs: g.cs, code: g.b, title: lecTitle(g.cs), qs, sums };
-          subMin += min; subQ += qs.length;
-          learn.push(Object.assign({ k: `L|${mm.id}|${g.b}`, kind: 'L', min }, base));
-          // review (the second time, spaced): the summary in recall mode, the flashcards, the prof questions again, about 40 %
-          review.push(Object.assign({ k: `V|${mm.id}|${g.b}`, lk: `L|${mm.id}|${g.b}`, kind: 'V', min: r5(min * .4, 20) }, base));
+          const np = Math.max(1, sums.length), base = { mm, m, s, c: g.cs[0], cs: g.cs, code: g.b, title: lecTitle(g.cs), qs, sums, lk: `L|${mm.id}|${g.b}` };
+          // 1st pass: about 20 min a summary part (a whole chapter when it has no parts) and 1.5 min a prof question (40 a chapter at most)
+          learn.push(Object.assign({ k: `L|${mm.id}|${g.b}`, kind: 'L', min: r5(20 * np + 1.5 * nq) }, base));
+          // 2nd pass, two days later at least: the summary in recall mode, the flashcards, the questions again (10 min a part, 1 min a question)
+          review.push(Object.assign({ k: `V|${mm.id}|${g.b}`, kind: 'V', min: r5(10 * np + nq, 15) }, base));
+          // 3rd pass, on the days on its module only: quick recall and every prof question again (5 min a part, 45 s a question)
+          third.push(Object.assign({ k: `W|${mm.id}|${g.b}`, kind: 'W', min: r5(5 * np + .75 * nq, 10) }, base));
+          // 4th pass, the cram of the eve (SAM, 21 Dec): the prof questions fast and a quick read of the summary (2 min a part, 20 s a question)
+          cram.push(Object.assign({ k: `X|${mm.id}|${g.b}`, kind: 'X', min: r5(2 * np + nq / 3, 5) }, base));
         }
-        if (subMin) revs.push({ k: `R|${mm.id}|${s.id}`, mm, m, s, kind: 'R', min: Math.min(150, Math.max(30, Math.round(subMin * .2 / 5) * 5)), nq: subQ });
       }
-      out.push(...learn, ...review, ...revs);
+      out.push(...learn, ...review, ...third, ...cram);
       out.push({ k: `M|${mm.id}`, mm, m, kind: 'M', min: m.q.some(q => q.cat !== 'other') ? 90 : 60 });
     }
     return (_calT = out);
@@ -2459,9 +2462,10 @@ const EFM2 = (() => {
   function calDone(it, t, C) {
     if (it.x === 1) return true; if (it.x === 0) return false;
     if (t.k.startsWith('T|')) return false;
-    const st = C && C.st && C.st[t.kind === 'V' ? t.lk : t.k];
+    const st = C && C.st && C.st[t.lk || t.k];
+    if (t.kind === 'V' && st === 3) return true;
     if (t.kind === 'L') {
-      if (st === 1) return true;
+      if (st === 1 || st === 3) return true;
       const read = t.sums.length && t.sums.every(k => { const r = (S.sum || {})[t.mm.id + '-' + t.s.id + '-' + k] || {}; return r.u || r.r; });
       const ans = t.qs.filter(q => S.q[q.id] && S.q[q.id].a).length;
       return !!read || (t.qs.length > 0 && ans >= .8 * t.qs.length);
@@ -2470,9 +2474,9 @@ const EFM2 = (() => {
       let n = 0; for (const x of answerLog()) if (dayKey(x[0]) === it.d) n++;
       return n >= 15;
     }
-    if (t.kind === 'V') {   // most of its prof questions answered again from two days before its day
-      if (!t.qs.length) return false;
-      const from = Math.max(C.made || 0, it.d ? Date.parse(dPlus(it.d, -2) + 'T00:00:00+01:00') : 0), ids = new Set(t.qs.map(q => q.id)), seen = new Set();
+    if (t.kind === 'V' || t.kind === 'W' || t.kind === 'X') {   // most of its prof questions answered again from its day on (tick it by hand when done early)
+      if (!t.qs.length || !it.d) return false;
+      const from = Math.max(C.made || 0, Date.parse(it.d + 'T00:00:00+01:00')), ids = new Set(t.qs.map(q => q.id)), seen = new Set();
       for (const x of answerLog()) if (x[0] >= from && ids.has(x[1])) seen.add(x[1]);
       return seen.size >= .6 * t.qs.length;
     }
@@ -2498,8 +2502,8 @@ const EFM2 = (() => {
     });
     const st = Object.assign({}, C.st || {});
     if (['E3', 'E5', 'E7'].every(c => st['L|sem1|' + c] === 2)) ['E3', 'E5', 'E7'].forEach(c => { delete st['L|sem1|' + c]; });
-    // the first defaults (6 h a day, 3 h after an exam) go to what SAM asked on 20 Dec (5 h, the afternoon of an exam day)
-    return calBuild(Object.assign({}, C, { v: CAL_V, st, h: C.h === 6 ? CAL_DEF.h : C.h, he: C.he === 3 ? CAL_DEF.he : C.he, it: it.concat((C.it || []).filter(o => /^[TD]\|/.test(o.k))) }), true);
+    // 21 Dec: the four passes need 6 h a day (SAM chose it); 3 h after an exam (the first default) becomes the afternoon (4 h)
+    return calBuild(Object.assign({}, C, { v: CAL_V, st, h: (C.v || 1) < 5 && C.h === 5 ? CAL_DEF.h : C.h, he: C.he === 3 ? CAL_DEF.he : C.he, it: it.concat((C.it || []).filter(o => /^[TD]\|/.test(o.k))) }), true);
   }
   /* Placing (v3, 20 Dec, with SAM):
      1. the days on one module only (the last three before each exam, see focusDays) take that module's reviews, then its
@@ -2520,10 +2524,10 @@ const EFM2 = (() => {
     const out = {}, free = [];
     for (const t of calTasks()) {
       const o = old[t.k] || { k: t.k }, keepX = o.x === 0 ? { x: 0 } : o.x === 1 ? { x: 1 } : {};
-      const st = calState2(C, t.kind === 'V' ? t.lk : t.k);
+      const st = calState2(C, t.lk || t.k);
       if (o.rm) { out[t.k] = o; continue; }
       if (st === 2) { out[t.k] = Object.assign({}, o, { d: '' }); continue; }                         // not on the exam
-      if (t.kind === 'L' && st === 1) { out[t.k] = Object.assign({}, o, { d: '' }); continue; }       // learned before the calendar
+      if ((t.kind === 'L' && (st === 1 || st === 3)) || (t.kind === 'V' && st === 3)) { out[t.k] = Object.assign({}, o, { d: '' }); continue; }   // passes done before the calendar
       if (exDay(t.mm) <= today) { out[t.k] = old[t.k] || { k: t.k, d: '' }; continue; }        // its exam is today or over
       if (calDone(o, t, C)) { out[t.k] = Object.assign({}, o, { d: o.d || '' }); continue; }
       if (o.d && o.d < today && !catchUp && keep) { out[t.k] = o; continue; }                    // late: stays on its day
@@ -2542,15 +2546,28 @@ const EFM2 = (() => {
       for (let j = days.length - 1; j >= 0 && i >= 0; j--) while (i >= 0 && fits(days[j], seq[i].min)) { out[seq[i].k].d = days[j]; add(days[j], seq[i].min); i--; }
       return seq.slice(0, i + 1);
     };
-    // 1. each module's own days: reviews, revisions, mock exam
+    // 1. each module's own days, from the eve backwards: the mock exam, the 3rd passes, then as many 2nd passes as fit
     const left = [], own1 = {};
     for (const mm of up) {
       own1[mm.id] = focusDays(mm).filter(d => d >= today);
-      const rv = free.filter(t => t.mm === mm && t.kind !== 'L');
-      const rest = alap(rv, own1[mm.id]);
-      own1[mm.id].rest = rest;
+      // the 4th passes (cram) and the mock exam from the eve backwards; then from the first of these days forwards, the 3rd
+      // passes, after as many 2nd passes as leave room for all the 3rd passes (what does not fit goes to the mixed days)
+      const F = own1[mm.id], rest = alap(free.filter(t => t.mm === mm && (t.kind === 'X' || t.kind === 'M')), F);
+      const Wl = free.filter(t => t.mm === mm && t.kind === 'W'), Vl = free.filter(t => t.mm === mm && t.kind === 'V');
+      let spare = F.reduce((a, d) => a + room(d), 0) - Wl.reduce((a, t) => a + t.min, 0);
+      const vIn = [], vOut = [];
+      for (const t of Vl) if (spare >= t.min + 15) { vIn.push(t); spare -= t.min; } else vOut.push(t);
+      const wOut = [];
+      for (const t of vIn.concat(Wl)) {
+        // a 3rd pass on a later day than its 2nd pass, and not after its cram
+        const v = out['V' + t.k.slice(1)], xx = out['X' + t.k.slice(1)];
+        const x = F.find(d => fits(d, t.min) && (t.kind !== 'W' || ((!xx || !xx.d || d <= xx.d) && (!v || !v.d || d > v.d))));
+        if (x) { out[t.k].d = x; add(x, t.min); } else (t.kind === 'V' ? vOut : wOut).push(t);
+      }
+      own1[mm.id].rest = vOut.concat(wOut, rest);
     }
-    // 2. the mixed days: the chapters to learn, then the reviews that did not fit, each module at its own pace
+    // 2. the mixed days: the 1st passes, then the 2nd passes that did not fit, each module at its own pace;
+    //    a 2nd pass comes two days after its 1st pass at least
     const mixed = []; for (let x = today; x <= lastDay; x = dPlus(x, 1)) if (!FD[x]) mixed.push(x);
     const L = {}, credit = {}, work = mm => L[mm.id].reduce((a, t) => a + t.min, 0), end = {};
     for (const mm of up) {
@@ -2577,7 +2594,10 @@ const EFM2 = (() => {
       const mods = new Set();
       for (;;) {
         // a module that must work today goes first, even as a fourth module of the day
-        const c = act.filter(mm => L[mm.id].length && credit[mm.id] > 0 && (mods.has(mm.id) || mods.size < 3 || mand[mm.id] > 0) && fits(x, L[mm.id][0].min))
+        // a 2nd pass two days after its 1st pass at least, a 3rd pass two days after its 2nd pass
+        const prev = t => t.kind === 'V' ? out[t.lk] : t.kind === 'W' ? out['V' + t.k.slice(1)] : null;
+        const ready = t => { const p = prev(t); return !p || !p.d || x >= dPlus(p.d, 2); };
+        const c = act.filter(mm => L[mm.id].length && credit[mm.id] > 0 && (mods.has(mm.id) || mods.size < 3 || mand[mm.id] > 0) && ready(L[mm.id][0]) && fits(x, L[mm.id][0].min))
           .sort((a, b) => (mand[b.id] > 0) - (mand[a.id] > 0) || credit[b.id] - credit[a.id])[0];
         if (!c) break;
         const t = L[c.id].shift(); out[t.k].d = x; add(x, t.min); credit[c.id] -= t.min; mand[c.id] -= t.min; mods.add(c.id);
@@ -2588,7 +2608,8 @@ const EFM2 = (() => {
     let over = 0;
     const order = calTasks(), lastOf = t => { let d = today; for (const u of order) { if (u === t) break; if (u.mm === t.mm && u.kind === t.kind && out[u.k] && out[u.k].d > d && !left.includes(u)) d = out[u.k].d; } return d; };
     for (const t of order.filter(t => left.includes(t))) {
-      const eve = dPlus(exDay(t.mm), -1), from = lastOf(t) > eve ? today : lastOf(t), ok = x => !FD[x] || FD[x] === t.mm;
+      // a 1st pass stays on a mixed day (never in the last days of its own module, after its reviews)
+      const eve = dPlus(exDay(t.mm), -1), from = lastOf(t) > eve ? today : lastOf(t), ok = x => !FD[x] || (FD[x] === t.mm && t.kind !== 'L');
       let d = null;
       for (let x = from; x <= eve; x = dPlus(x, 1)) if (ok(x) && fits(x, t.min)) { d = x; break; }
       if (!d) {
@@ -2616,8 +2637,9 @@ const EFM2 = (() => {
       let t = T[it.k];
       if (!t && it.k.startsWith('T|')) t = { k: it.k, kind: 'T', min: it.min || 0 };
       if (!t && it.k.startsWith('D|')) t = { k: it.k, kind: 'D', min: REC_MIN };
-      if (!t || (t.mm && calState2(C, t.kind === 'V' ? t.lk : t.k) === 2)) continue;
-      if (t.kind === 'L' && calState2(C, t.k) === 1 && it.x !== 0) continue;   // learned before the calendar: not a task of the plan
+      if (!t || (t.mm && calState2(C, t.lk || t.k) === 2)) continue;
+      // passes done before the calendar: not tasks of the plan
+      if (it.x !== 0 && ((t.kind === 'L' && [1, 3].includes(calState2(C, t.k))) || (t.kind === 'V' && calState2(C, t.lk) === 3))) continue;
       const done = calDone(it, t, C), late = !done && it.d && it.d < today && t.kind !== 'D';   // a missed recall is not carried over
       if (!done && !it.d && t.mm && exDay(t.mm) <= today) continue;   // never placed, and its exam is over
       rows.push({ it, t, done, late, min: t.min });
@@ -2627,8 +2649,10 @@ const EFM2 = (() => {
   function calLabel(t, it) {
     if (t.kind === 'T') return { code: '•', title: it.txt || 'My task', what: 'My task' };
     if (t.kind === 'D') return { code: '↺', title: 'Recall: flashcards and the questions of yesterday and last week', what: 'Recall' };
-    if (t.kind === 'L') return { code: t.code, title: t.title, what: t.cs.length > 1 ? 'Learn · ' + t.cs.map(c => c.id).join(' + ') : 'Learn' };
-    if (t.kind === 'V') return { code: t.code, title: t.title, what: 'Review (second time)' };
+    if (t.kind === 'L') return { code: t.code, title: t.title, what: '1st pass' + (t.cs.length > 1 ? ' · ' + t.cs.map(c => c.id).join(' + ') : '') };
+    if (t.kind === 'V') return { code: t.code, title: t.title, what: '2nd pass' };
+    if (t.kind === 'W') return { code: t.code, title: t.title, what: '3rd pass' };
+    if (t.kind === 'X') return { code: t.code, title: t.title, what: '4th pass · cram' };
     if (t.kind === 'R') return { code: 'Rev', title: 'Revise ' + t.s.title, what: 'Revision' };
     return { code: 'Exam', title: 'Mock exam · ' + t.mm.short, what: 'Mock exam' };
   }
@@ -2638,7 +2662,7 @@ const EFM2 = (() => {
       for (const u of recallOf(S.cal, it.d).slice(0, 5)) { const c = u.cs.find(c => u.qs.some(q => q.ch === c.id)); if (c) l.push([subLink(u.mm.id, u.s.id) + '/exam/' + encodeURIComponent(c.id), u.mm.short + ' ' + u.code]); }
       return l;
     }
-    if (t.kind === 'L' || t.kind === 'V') {
+    if (t.kind === 'L' || t.kind === 'V' || t.kind === 'W' || t.kind === 'X') {
       const b = subLink(t.mm.id, t.s.id), l = [];
       if (t.sums.length) l.push([b + '/summary/' + encodeURIComponent(t.sums[0]), 'Summary']);
       // the questions, chapter by chapter of the site when the lecture is in several (N2a, N2b…)
@@ -2652,7 +2676,9 @@ const EFM2 = (() => {
   }
   function calState(t, it) {
     if (t.kind === 'D') { const l = recallOf(S.cal, it.d); return (l.length ? 'quick questions on ' + l.map(u => u.code).join(', ') + ', then the flashcards due' : 'the flashcards due') + ' (15 answers that day tick it)'; }
-    if (t.kind === 'V') return 'the summary in recall mode (cover and say it), its flashcards, then its prof questions again' + (t.qs.length ? ' (60 % of them ticks it)' : '');
+    if (t.kind === 'V') return 'the summary in recall mode (cover and say it), its flashcards, then the prof questions again, the missed ones first' + (t.qs.length ? ' (60 % of them from this day ticks it)' : '');
+    if (t.kind === 'W') return 'say the chapter from memory in 5 minutes, then every prof question again' + (t.qs.length ? ' (60 % of them from this day ticks it)' : '');
+    if (t.kind === 'X') return 'the prof questions (QCM) fast, then a quick read of the summary for the last small details' + (t.qs.length ? ' (60 % of them from this day ticks it)' : '');
     if (t.kind === 'L') {
       const ans = t.qs.filter(q => S.q[q.id] && S.q[q.id].a).length;
       const read = t.sums.filter(k => { const r = (S.sum || {})[t.mm.id + '-' + t.s.id + '-' + k] || {}; return r.u || r.r; }).length;
@@ -2757,16 +2783,17 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-crs]').forEach(b => b.onclick = () => { const o = S.cal.it.find(x => x.k === b.dataset.crs); if (o) { delete o.rm; o.d = ''; delete o.p; } reb(true); });
   }
   // where I am: the chapters already learned (only a review is planned) and those not on the exam (nothing planned)
-  let _calW = null, _cwMode = 1;   // what a tap marks: 1 learned, 2 not on the exam
-  const CW = ['to learn', '✓ learned', 'not on exam'];
+  let _calW = null, _cwMode = 1;   // what a tap marks: 1 first pass done, 3 first and second passes done, 2 not on the exam
+  const CW = ['to learn', '✓ 1st pass', 'not on exam', '✓✓ 2nd pass'];
   function calWhere(C) {
     const st = C.st || {}, today = dayKey(Date.now()), mods = calMods().filter(mm => exDay(mm) > today), T = calTasks().filter(t => t.kind === 'L');
-    const n1 = Object.values(st).filter(v => v === 1).length, empty = !Object.keys(st).length;
-    let h = `<details class="cal-where" id="calwhere"${(_calW == null ? empty : _calW) ? ' open' : ''}><summary><b>Where I am</b><span>${n1 ? n1 + ' chapters already learned: they only get a review' : 'Tick the chapters you have already learned'}</span></summary><div class="cw-b">
+    const n1 = Object.values(st).filter(v => v === 1 || v === 3).length, empty = !Object.keys(st).length;
+    let h = `<details class="cal-where" id="calwhere"${(_calW == null ? empty : _calW) ? ' open' : ''}><summary><b>Where I am</b><span>${n1 ? n1 + ' chapters already started: they only get the passes left' : 'Tick the chapters you have already learned'}</span></summary><div class="cw-b">
       <div class="cw-mode" role="group" aria-label="What a tap marks"><span>A tap marks a chapter</span>
-        <button type="button" class="cw-mb${_cwMode === 1 ? ' on' : ''}" data-cwm="1" aria-pressed="${_cwMode === 1}">✓ learned</button>
+        <button type="button" class="cw-mb${_cwMode === 1 ? ' on' : ''}" data-cwm="1" aria-pressed="${_cwMode === 1}">✓ 1st pass done</button>
+        <button type="button" class="cw-mb${_cwMode === 3 ? ' on' : ''}" data-cwm="3" aria-pressed="${_cwMode === 3}">✓✓ 2nd pass done</button>
         <button type="button" class="cw-mb${_cwMode === 2 ? ' on' : ''}" data-cwm="2" aria-pressed="${_cwMode === 2}">not on the exam</button></div>
-      <p class="small">Tap again to put it back to learn. A learned chapter only gets its review, on the days before its exam; a chapter not on the exam gets nothing. The calendar is placed again at once.</p>`;
+      <p class="small">Every chapter gets three passes, each shorter: the 1st (summary and every prof question), the 2nd two days later at least, the 3rd on the last days before its exam. Mark what you have already done; tap again to put it back to learn. The calendar is placed again at once.</p>`;
     if (empty) h += `<p><button class="btn go" id="calsam">Fill it in with what I told Claude on 20 December</button></p>`;
     for (const mm of mods) {
       h += `<div class="cw-m" style="--cc:${tc(mm.color)}"><p class="cw-t"><b>${esc(mm.short)}</b><small>${fmtDay(mm.date)} ${fmtDM(mm.date)}</small></p>`;
