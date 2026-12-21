@@ -1805,7 +1805,7 @@ const EFM2 = (() => {
       else if (!prc && (SESS.sel[x] || []).length) cls += 'ans';
       return `<button class="${cls}" data-go="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`;
     }).join('')}</div></div>`;
-    h += `<div class="qcard evc ${checked ? 'done' : ''}" style="--cc:${tc(s.color)}">
+    h += `<div class="qcard evc ${checked ? 'done' : ''}"${SESS.mode === 'exam' && !checked ? ' data-ex' : ''} style="--cc:${tc(s.color)}">
       ${ev && SESS.qt ? ring(evQLeft(), SESS.qt) : ''}
       ${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : ''}
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
@@ -2608,6 +2608,7 @@ const EFM2 = (() => {
     }
     return h + `<button class="side-theme" id="sidetheme" type="button" aria-pressed="${DARK ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Dark mode</span><i class="sw2" aria-hidden="true"></i></button>
       <button class="side-theme" id="sidesw" type="button" aria-pressed="${window.EFM2SW && EFM2SW.shown() ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V10M10 3.5h4M12 3.5v3"/></svg><span>Stopwatch</span><i class="sw2" aria-hidden="true"></i></button>
+      <button class="side-theme" id="sidegl" type="button" aria-pressed="${window.EFM2GL && EFM2GL.on() ? 'true' : 'false'}" title="Point at a medical word, or tap it on a phone: simple English and French"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v15H7.5A2.5 2.5 0 0 0 5 20.5zM5 20.5A2.5 2.5 0 0 0 7.5 21H19v-3M9 7.5h6M9 11h4"/></svg><span>Word definitions</span><i class="sw2" aria-hidden="true"></i></button>
       <p class="side-foot">Every exam is at 11:00, Casablanca time.</p>`;
   }
   // the link of the page shown: the longest menu link the address starts with
@@ -2632,6 +2633,7 @@ const EFM2 = (() => {
     const x = $('#sidex'); if (x) x.onclick = () => sideOpen(false);
     const th = $('#sidetheme'); if (th) th.onclick = e => { e.stopPropagation(); setTheme(DARK ? 'light' : 'dark'); };
     const sw = $('#sidesw'); if (sw) sw.onclick = e => { e.stopPropagation(); if (window.EFM2SW) EFM2SW.toggle(); if (!docked()) sideOpen(false); };
+    const gl = $('#sidegl'); if (gl) gl.onclick = e => { e.stopPropagation(); if (window.EFM2GL) EFM2GL.toggle(); };
     tabMark();
     el.onclick = e => { if (e.target.closest('a') && !docked()) sideOpen(false); };
     const on = el.querySelector('a.on');
