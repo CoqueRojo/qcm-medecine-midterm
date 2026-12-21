@@ -1,0 +1,293 @@
+## N10aa | Basal nuclei, coronal section | 0,0,1,1
+Putamen
+Caudate nucleus (body)
+Globus palidus (ext. segment) => Globus pallidus (external segment)
+Thalamus
+Internal capsule
+Globus palidus (int. segment) => Globus pallidus (internal segment)
+Caudate nucleus (tail)
+Subthalamic nucleus
+Substantia nigra
+Red nucleus
+Cerebral peduncle
+## N10ab | Spinal cord, roots and spinal nerve | 0,.01,.99,1
+%.87,.79,1,1
+Dorsal horn
+Somatic afferent fibers
+Lateral horn
+Visceral efferent fibers
+Ventral horn
+Dorsal nerve root
+Somatic efferent fibers
+Spinal ganglion
+Ventral nerve root
+Spinal nerve trunk
+## N10ac | Tracts of the spinal cord | 0,.17,1,1
+%.755,0,1,.19
+- Lateral corticospinal tract => Lateral corticospinal tract
+- Anterior corticospinal tract => Anterior corticospinal tract
+- Rubrospinal tract => Rubrospinal tract
+- Reticulospinal tracts => Reticulospinal tracts
+- Olivospinal tract => Olivospinal tract
+- Vestibulospinal tract => Vestibulospinal tract
+Gracile fasciculus
+Cuneate fasciculus
+Posterior spinocerebellar tract
+Anterior spinocerebellar tract
+Lateral spinothalamic tract
+Anterior spinothalamic tract
+Spino-olivary fibers
+## N10ad | The corticospinal (pyramidal) tract | 0,0,1,.98
+Internal capsule
+Medulla
+Lateral corticospinal tract
+Anterior corticospinal tract
+Lower motor neurone
+## N10ae | From the skin to the brain and back to the muscle | .02,.08,.95,.95
+Brain
+Sensory receptor
+Dorsal root ganglion
+Sensory neuron
+Spinal cord
+Motor nerve ending
+Motor neuron
+Peripheral nerve
+## N10ba | Connections of the cerebellum | 0,.01,1,1
+to thalamus and red nucleus => Fibers to the thalamus and red nucleus
+corticopontine fibers => Corticopontine fibers
+superior cerebellar peduncle => Superior cerebellar peduncle
+cerebellum => Cerebellum
+pons => Pons
+to vestib. nuclei => Fibers to the vestibular nuclei
+pontine mossy fibers => Pontine mossy fibers
+dentate => Dentate nucleus
+interposed => Interposed nucleus
+fastigial => Fastigial nucleus
+middle cerebellar peduncle => Middle cerebellar peduncle
+inferior cerebellar peduncle => Inferior cerebellar peduncle
+climbing fibers from inferior olive => Climbing fibers from the inferior olive
+proprioceptive information from spinocerebellar tract (mossy fibers) => Proprioceptive information from the spinocerebellar tract
+## N10bb | The reticulospinal tracts | 0,0,1,1
+Motor cortex #.195,.0,.34,.09
+Premotor cortex #.02,.1,.17,.235
+Hypothalamus
+Midbrain
+Nucleus reticularis pontis oralis
+Pons
+Medial reticulospinal tract
+Fourth ventricle
+Medulla
+Lateral reticulospinal tract
+Nucleus gigantocellularis
+Alpha motor neuron
+Spinal cord
+Gamma motor neuron
+## N10bc | Rubrospinal and tectospinal tracts | 0,0,1,1
+Superior colliculus
+Tectospinal and tectobulbar tracts @.86,.125
+Red nucleus
+Ventral tegmental decussation
+Inferior colliculus
+Medial lemniscus
+Midbrain
+Tectospinal and tectobulbar tracts @.18,.417
+Rubrospinal and rubroreticular (rubro-olivary) tracts
+Pons
+Medulla
+Lateral reticular nucleus
+Rubrospinal tract (axons of neuron I) => Rubrospinal tract
+## N10bd | Vestibulospinal, reticulospinal and olivospinal tracts | 0,0,1,1
+Lateral vestibular nucleus #.7,.0,.99,.095
+Reticular formation
+Medulla
+Inferior olivary nucleus
+Lateral vestibulospinal tract
+Reticulospinal tract @.14,.625
+Spinal cord
+Olivospinal tract
+Reticulospinal tract @.14,.937
+Vestibulospinal tract @.855,.978 => Lateral vestibulospinal tract
+## N11a | Dorsal column: medial lemniscus pathway | .04,.05,.93,.94
+Thalamus
+Medulla oblongata
+Nucleus cuneatus
+Nucleus gracilis
+Lower limb
+Upper limb
+1st order neurones => First-order neurones
+2nd order neurones => Second-order neurones
+3rd order neurones => Third-order neurones
+## N11b | The spinothalamic pathway (pain and temperature) | .01,.01,1,1
+Primary somatosensory cortex
+Third-order neuron
+Thalamus
+Second-order neuron
+Medulla oblongata
+Spinal cord
+Lissauer's tract
+First-order neuron (afferent) => First-order neuron (afferent)
+Nociceptors or thermoreceptors
+## N11c | The anterolateral system, level by level | .08,0,.95,1
+Cortex
+Internal capsule
+Ventrobasal and intralaminar nuclei of the thalamus
+Mesencephalon
+Spinomesencephalic tract
+Pons
+Lateral division of the anterolateral pathway
+Medulla oblongata @.755,.502
+Spinoreticular tract
+Lower medulla oblongata
+Dorsal root and spinal ganglion
+## N11d | Ascending tracts of the spinal cord | .03,.05,.95,.94
+DCML Pathway => Dorsal column pathway (DCML)
+Fasciculus gracilis
+Fasciculus cuneatus
+Posterior spinocerebellar tract
+Lateral spinothalamic tract
+Anterior spinocerebellar tract
+Anterior spinothalamic tract
+## N12a | Structure of a peripheral nerve | 0,0,1,.96
+Spinal nerve
+Epineurium @.055,.058
+Perineurium @.82,.095
+Blood vessels
+Fascicle @.37,.284
+Perineurium @.055,.33
+Endoneurium
+Perineurium @.065,.527
+Epineurium @.07,.742
+Fascicles => Fascicle
+## N12c | Coverings of a nerve and of its fibers | 0,0,1,.845
+%.05,.765,.34,.85
+Fascicles
+Endoneurium
+Perineurium
+Axons
+Epineurium
+Myelin sheath
+Schwann cell
+## N12d | Spinal nerves and plexuses | 0,.2,1,.965
+Lesser occipital nerve
+Great auricular nerve
+Transverse cervical nerve
+Supraclavicular nerve
+Phrenic nerve
+Cervical plexus
+Brachial plexus
+Axillary nerve
+Musculocutaneous nerve
+Thoracic nerves
+Radial nerve
+Lumbar plexus
+Ulnar nerve
+Median nerve
+Iliohypogastric nerve
+Sacral plexus
+Ilioinguinal nerve
+## N12e | The base of the brain and the cranial nerves | 0,0,1,1
+Frontal lobe
+Olfactory bulb
+Olfactory tract
+Optic nerve (II)
+Optic chiasma
+Temporal lobe
+Optic tract
+Oculomotor nerve (III)
+Infundibulum
+Trochlear nerve (IV)
+Facial nerve (VII)
+Trigeminal nerve (V)
+Vestibulocochlear nerve (VIII)
+Abducens nerve (VI)
+Glossopharyngeal nerve (IX)
+Vagus nerve (X)
+Cerebellum
+Accessory nerve (XI)
+Medulla oblongata
+Hypoglossal nerve (XII)
+## N12f | The olfactory nerve | .03,.19,1,1
+Olfactory bulb
+Olfactory tract
+Cribriform plate
+Medial and lateral olfactory striae
+Olfactory filaments
+## N12g | The visual pathway, seen from below | 0,0,1,.97
+Nasal retina
+Temporal retina
+Optic chiasm
+Optic nerve
+Optic tract
+Lateral geniculate body
+Optic radiations
+Primary visual cortex
+## N12h | Base of the brain: the start of the visual pathway | 0,.1,1,.9
+Eyeball
+Optic nerve
+Optic chiasm @.16,.425
+Optic tract
+Pituitary gland
+## N12i | Visual pathway on the brain | .06,0,1,1
+Eye
+Olfactory tract
+Olfactory bulb
+CN 2 => Optic nerve (CN II)
+Pituitary gland
+Optic chiasm
+OPTIC TRACT => Optic tract
+Lat geniculate nucleus => Lateral geniculate nucleus
+Optic projections => Optic radiations
+Mesencephalon
+Visual cortex
+## N12j | Extraocular muscles, colour code | 0,.03,1,.98
+Levator palpebrae superioris
+Superior oblique
+Inferior oblique
+Superior rectus
+Medial rectus
+Lateral rectus
+Inferior rectus
+## N12k | The three nerves that move the eye | .05,.14,1,.985
+Trochlear nerve (CN IV)
+Oculomotor nerve (CN III)
+Brainstem
+Abducens nerve (CN VI)
+Ciliary muscle
+Lens
+## N12l | The trigeminal nerve | .01,.07,.96,.97
+Motor root
+Sensory root
+Opthalmic (V1) => Ophthalmic division (V1)
+Maxillary (V2) => Maxillary division (V2)
+Mandibular (V3) => Mandibular division (V3)
+Facial nerve
+Chorda tympani
+## N12m | Sensory territories of the trigeminal nerve | 0,.03,1,1
+Ophthalmic n. => Ophthalmic nerve (V1)
+Maxillary n. => Maxillary nerve (V2)
+Mandibular n. => Mandibular nerve (V3)
+!V1 #.515,.31,.565,.342
+!V2 #.45,.518,.5,.55
+!V3 #.362,.645,.412,.678
+## N12n | The facial nerve: nuclei, ganglia and branches | 0,.02,1,.985
+%.46,.025,.74,.085
+Lacrimatory N => Lacrimatory nucleus
+Sup.Salivatory N => Superior salivatory nucleus
+Mortor N => Motor nucleus
+Lacrimal gland
+Geniculate ganglion
+N tractus solitarius => Nucleus of the tractus solitarius
+Spinal N of V nerve => Spinal nucleus of the trigeminal nerve (V)
+Great petrosal nerve => Greater petrosal nerve
+Pterygopalatine ganglion
+Chorda tympani nerve
+External ear
+Lingual N => Lingual nerve
+Anterior 2/3rd of tongue => Anterior 2/3 of the tongue
+Stylomastoid foramen
+Submandibular ganglion
+Submandibular and sublingual glands
+Posterior auricular => Posterior auricular nerve
+Stylohoid M. and Post. Belly of digastric M => Stylohyoid and posterior belly of digastric
+Muscles of facial expression
+Parotid gland

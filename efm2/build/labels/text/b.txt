@@ -1,0 +1,338 @@
+## E5h | The arytenoid cartilage | 0,0,1,.83
+Apex
+Anterolateral surface @.21,.24 => Anterolateral surface
+Posterior surface
+Medial surface
+Vocal process
+Muscular process
+Anterolateral surface @.79,.34 => Anterolateral surface
+## E6a | Intrinsic muscles of the larynx, anterior and lateral views | 0,.08,.978,1
+Cricothyroid
+Thyroarytenoid
+Lateral cricoarytenoid
+## E6b | Intrinsic muscles of the larynx, posterior view | 0,.04,1,1
+Oblique arytenoid
+Transverse arytenoid
+Posterior cricoarytenoid
+## E6c | Spaces of the larynx | .05,.05,1,.98
+%.62,.05,1,.16
+Aryepiglottic fold
+Vestibule of larynx
+Vestibular fold
+Ventricle of larynx
+Vocal fold
+Infraglottic cavity
+## E6d | Laryngeal cavity, coronal section | 0,0,1,.81
+Hyoid bone
+Aryepiglottic fold
+Laryngeal inlet
+Thyrohyoid membrane
+Piriform fossa
+Quadrangular membrane
+Rima vestibuli
+Vestibular ligament
+Saccule
+Lamina of thyroid cartilage
+Rima glottidis
+Vocal ligament
+Cricoid cartilage
+Cricovocal membrane (conus elasticus)
+A #.415,.245,.443,.285 => Vestibule of the larynx (A)
+B #.415,.415,.443,.45 => Ventricle of the larynx (B)
+C #.415,.63,.443,.67 => Infraglottic compartment (C)
+## E6e | Nerves and muscles of the larynx, right lateral view | 0,0.03,1,1
+Middle pharyngeal constrictor muscle
+Superior laryngeal nerve @.38,.25
+Internal branch @.36,.283 => Internal branch of the superior laryngeal nerve
+External branch => External branch of the superior laryngeal nerve
+Thyrohyoid membrane
+Inferior pharyngeal constrictor muscle @.35,.475
+Cricothyroid muscle
+Right recurrent laryngeal nerve @.285,.82
+Internal branch of superior laryngeal nerve @.82,.14 => Internal branch of the superior laryngeal nerve
+Aryepiglottic part of oblique arytenoid muscle
+Thyroepiglottic part of thyroarytenoid muscle
+Transverse and oblique arytenoid muscles
+Thyroarytenoid muscle @.83,.48
+Vocalis muscle
+Lateral cricoarytenoid muscle
+Posterior cricoarytenoid muscle
+Right recurrent laryngeal nerve @.8,.845
+Cricopharyngeal part of inferior pharyngeal constrictor muscle => Cricopharyngeal part of the inferior constrictor
+## E6f | Nerves of the larynx, lateral view | 0,.05,1,.95
+Superior laryngeal n. => Superior laryngeal nerve
+Vagus n. => Vagus nerve
+Internal branch => Internal branch (superior laryngeal nerve)
+External branch => External branch (superior laryngeal nerve)
+Cricothyroid m => Cricothyroid muscle
+Recurrent laryngeal n. => Recurrent laryngeal nerve
+## E7a | Regions around the pharynx | .05,.03,1,.965
+Nasopharynx
+Oropharynx
+Larynx
+Trachea
+Esophagus
+## E7b | Layers of the pharyngeal wall | 0,0,1,.91
+Base of skull
+Pharyngotympanic tube
+Mucous membrane
+Buccopharyngeal fascia
+Pharyngobasilar fascia
+Superior => Superior constrictor
+Middle => Middle constrictor
+Inferior => Inferior constrictor
+## E7c | Constrictor muscles, closed posterior view of the pharynx | 0,.07,1,1
+Pharyngobasilar fascia
+Styloid process
+Superior pharyngeal constrictor
+Middle pharyngeal constrictor
+Median pharyngeal raphe
+Inferior pharyngeal constrictor (thyropharyngeus & cricopharyngeus) => Inferior pharyngeal constrictor
+Esophagus
+## E7d | Longitudinal muscles, opened posterior view of the pharynx | 0,.03,.975,.99
+%.63,.8,.94,.885
+Stylopharyngeus
+Styloid process
+Torus tubarius
+Salpingopharyngeus
+Palatopharyngeus
+## E7e | Muscles of the soft palate, opened posterior view | .03,.03,1,.975
+Torus tubarius
+Tensor veli palatini (not visible) => Tensor veli palatini
+Levator veli palatini
+Muscularis uvulae
+Palatopharyngeus
+## E7f | Nasopharynx, sagittal section | 0,.12,1,1
+Pharyngeal tonsil
+Torus tubarius
+Auditory tube (opening) => Opening of the auditory tube
+Salpingopharyngeal fold
+Soft Palate => Soft palate
+Oropharynx
+## E7g | Oropharynx, sagittal section | 0,.12,1,.99
+Palatoglossal arch
+Palatopharyngeal arch
+Superior pharyngeal constrictor m. => Superior pharyngeal constrictor muscle
+Palatine tonsil
+Lingual tonsil
+## E7h | Laryngopharynx, posterior view | .13,.05,.965,.975
+Laryngeal inlet
+Piriform recess => Piriform recess (fossa)
+## E7i | Around the piriform fossa, coronal section | 0,.03,1,.86
+Epiglottis
+Piriform fossa
+Aryepiglottic fold
+Hyoid bone
+Thyrohyoid membrane
+Internal laryngeal nerve
+Lamina of thyroid cartilage
+Saccule of larynx
+Sinus of larynx
+Cricoid cartilage
+## E7j | Innervation of the pharynx, posterior view | 0,0,1,.975
+Superior cervical ganglion
+Glossopharyngeal n. => Glossopharyngeal nerve (CN IX)
+Vagus n. => Vagus nerve (CN X)
+Pharyngeal plexus (CN IX, CN X, and sympathetic fibers) => Pharyngeal plexus
+## E7k | Sagittal section: nose, mouth, pharynx and larynx | 0,.03,1,.885
+Tubal opening
+Nasal cavity
+Tubal tonsil
+Oral cavity
+Body of sphenoid
+Nasopharyngeal bursa
+Pharyngeal tonsil
+Pharyngeal recess
+Basilar part of occipital bone
+Anterior arch of atlas
+Passavant's ridge
+Palatoglossal fold
+Tonsil @.72,.53 => Palatine tonsil
+Palatopharyngeal fold
+Epiglottis
+Laryngeal inlet
+Arytenoid cartilage
+Hyoid bone
+Thyroid cartilage
+Laryngeal cavity
+Cricoid cartilage (lamina)
+Cricoid cartilage (anterior arch)
+Rathke's pouch
+## E8a | The nasal septum and the bones around it | 0,0.01,1,.98
+%.74,0,.92,.025
+Frontal sinus
+Crista galli
+Cribriform plate
+Nasal bone
+Perpendicular plate @.62,.273 => Perpendicular plate of the ethmoid
+Vomer
+Sphenoidal sinus
+Septal cartilage
+Major alar cartilage (medial crus)
+Groove for nasopalatine nerve and vessels
+Basilar part of occipital bone
+Anterior nasal spine
+Incisive canal
+Palatine process
+Perpendicular plate @.84,.755 => Perpendicular plate of the palatine bone
+Horizontal plate
+Greater palatine foramen
+Lesser palatine foramen
+Posterior nasal spine
+## E8b | The external nose, anterolateral view | 0,.04,1,1
+Frontal bone
+Nasal bones
+Frontal process of maxillary bone
+Lateral process of septal nasal cartilages
+Septal nasal cartilage @.32,.43
+Minor alar cartilage
+Accessory nasal cartilage
+Lateral crus => Lateral crus (major alar cartilage)
+Medial crus => Medial crus (major alar cartilage)
+Septal nasal cartilage @.31,.787
+Anterior nasal spine of maxillary bone
+Alar fibrofatty tissue
+Infraorbital foramen
+## E8c | The lateral wall of the nasal cavity | .2,0,1,.88
+Frontal air sinus
+Superior nasal concha
+Sphenoethmoidal recess
+Sphenoidal air sinus
+Agger nasi
+Middle nasal concha
+Atrium
+Limen nasi
+Vestibule
+Vibrissae
+Inferior nasal concha
+Opening of pharyngotympanic tube
+## E8d | Openings in the lateral wall, conchae removed | .17,0,.9,.86
+Frontal air sinus
+Bulla ethmoidalis
+Opening of posterior ethmoidal air sinus
+Opening of sphenoidal air sinus
+Sphenoidal air sinus @.78,.285
+Opening of middle ethmoidal air sinus
+Frontonasal duct
+Infundibulum
+Opening of frontal air sinus
+Hiatus semilunaris
+Opening of maxillary air sinus
+Opening of nasolacrimal duct
+Opening of anterior ethmoid air sinus => Opening of anterior ethmoidal air sinus
+Opening of pharyngotympanic tube
+## E8e | Arterial supply of the nasal septum | 0,0,1,.89
+Sphenopalatine artery
+Posterior ethmoidal artery
+Anterior ethmoidal artery
+Little's area
+Greater palatine artery
+Superior labial branch of facial artery
+## E8f | The paranasal sinuses around the orbit | 0,0,1,.84
+Sphenoidal air sinuses
+Frontal air sinus
+Ethmoidal air sinuses
+Orbit
+Nasal septum
+Maxillary air sinus
+## E8g | Relations of the maxillary sinus | 0,0,1,.87
+Crista galli
+Ethmoidal air sinuses
+Zygomatic process of maxilla
+Antral ostium
+Maxillary antrum => Maxillary antrum (sinus)
+Alveolar process
+Hard palate
+## E8h | Formation of the nasal septum | .22,0,1,.88
+Perpendicular plate of ethmoid
+Sphenoidal crest (Rostrum of sphenoid) => Sphenoidal crest (rostrum)
+Nasal spine of frontal bone
+Nasal bone
+Sphenoidal air sinus
+Crest of nasal bones
+Septal cartilage
+Vomer
+Palatine bone @.54,.75
+Nasal crest of maxillary and palatine bone
+Septal process of major alar cartilage
+Occipital => Occipital bone
+## F4a | The external nose: bones and cartilages | 0,0,1,.953
+Nasal bone
+Lacrimal bone
+Nasolacrimal groove
+Frontal process of maxilla
+Lateral process of septal cartilage
+Superior margin of septal cartilage
+Major alar cartilage
+Septal cartilage @.55,.812
+Minor alar cartilages
+Naris
+## F4b | Nerves of the nasal cavity: lateral wall and septum | 0,.03,1,1
+Anterior ethmoid @.33,.115 => Anterior ethmoidal nerve
+Olfactory bulb
+Olfactory nerve [I] @.42,.22 => Olfactory nerve [I]
+Septal branch of anterior ethmoidal nerve
+Olfactory nerve [I] (septal branches) @.61,.205 => Olfactory nerve [I], septal branches
+External nasal branch of anterior ethmoid => External nasal branch of the anterior ethmoidal nerve
+Sphenopalatine foramen
+Posterior superior lateral nasal nerves
+Posterior inferior lateral nasal nerves
+Internal nasal branches of infra-orbital nerve
+Nasal branch of anterior superior alveolar nerve
+Nasopalatine nerve
+## F4c | Lateral nasal wall and sinuses, sagittal section | 0,.02,1,1
+Ethmoidal cells
+Frontal sinus
+Opening of sphenoidal sinus
+Opening of frontonasal duct
+Sphenoidal sinus @.92,.435
+Semilunar hiatus
+Uncinate process
+Middle nasal concha (cut away) => Middle nasal concha
+Opening of maxillary sinus
+Inferior nasal concha
+## F4d | Openings of the paranasal sinuses | 0,0,1,.99
+Orifice of sphenoidal sinus
+Cut edge of superior turbinate => Superior turbinate (cut edge)
+Orifices of posterior ethmoidal cells
+Cut edge of middle turbinate => Middle turbinate (cut edge)
+Orifice of frontal sinus
+Ethmoidal bulla
+Uncinate process
+Semilunar hiatus
+Orifices of ant. ethmoidal cells in infundibulum => Orifices of anterior ethmoidal cells (infundibulum)
+Orifices of middle ethmoidal cells
+Orifice of maxillary sinus
+Cut edge of inferior turbinate => Inferior turbinate (cut edge)
+Orifice of nasolacrimal duct
+Orifice of auditory (eustachian) tube
+Frontal sinus @.59,.095
+Sphenoidal sinus @.74,.15
+Cribriform plate of ethmoid
+## F4e | Sinuses and meatuses, coronal section | .08,0,1,1
+Frontal sinus
+Nasofrontal duct
+Ethmoid sinuses
+Nasal septum
+Middle meatus
+Infundibulum of maxillary sinus
+Uncinate process
+Natural ostium of maxillary sinus
+Maxillary sinus @.21,.787
+Middle turbinate
+Inferior meatus
+Ostiomeatal complex
+## F4f | Coronal section at the sella turcica | 0,0.01,1,1
+%.015,.85,.245,.985
+Cavernous sinus @.19,.08
+Optic chiasm
+Oculomotor nerve (III)
+Posterior communicating artery
+Trochlear nerve (IV)
+Internal carotid artery
+Abducens nerve (VI)
+Hypophysis (pituitary gland)
+Ophthalmic nerve (V1) #.07,.515,.262,.565 => Ophthalmic nerve (V1)
+Maxillary nerve (V2) #.09,.622,.262,.672 => Maxillary nerve (V2)
+Sphenoidal sinus
+Nasopharynx

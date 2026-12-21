@@ -48,3 +48,11 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - Words: `build/gloss/*.txt`, one line per word (`keys | simple English | French term : French definition`), then `node build/gloss/build.js` -> `gloss-data.js` (loaded once, when the browser is idle). A new chapter: add its new words there.
 - `gloss.js` finds the word under the pointer without adding any tag to the page. It knows plurals and US / UK spelling; other forms are written as extra keys. A key with capitals must be written with them in the text (ACTH, Graves). The longest term wins ("acute kidney injury"), so a double meaning is solved with a longer key ("cone shaped", "Cushing triad").
 - Test: `tests/gloss.js`.
+
+# Label the diagrams (December 2026)
+
+`#/lab/<module>[/<part>|/<part>-<chapter>|/<diagram>]`, `label.js`. The figures of the lectures (cropped from the PDFs in high resolution), their printed labels covered by numbered boxes. Name them from the word bank or from memory, then the covers lift. Each figure's last and best score are in `S.lab` (merged entry by entry between devices, dropped by a reset). Anatomy 3 only for now: 174 figures, 1,902 labels.
+- `labels/index.js` (figures and label counts per chapter) loads with the site; `labels/anat3.js` (boxes in 1/10000 of the image, answers) loads with the first diagram page. Images: `labels/<key>.webp`, thumbnails `labels/t/`. The service worker keeps them with the slides, in the limited cache.
+- Sources in `build/labels/`: `text/*.txt` one block per figure (`## key | title | cut`, then `printed text => answer`; `@x,y` which one of two equal texts, `#x0,y0,x1,y1` box by hand, `!` covered but not asked, `%x0,y0,x1,y1` painted white, `~` black border made white), `figs*.txt` (key, chapter, deck, slide, crop), `man.txt` and `fix.txt` (boxes corrected by eye), `boxes.json` (the result).
+- Steps, in a work folder `/tmp/lab` with the lecture PDFs: `crop.py` → `ocr2.py` (tesseract words) → `match.py` (label text → box) → `build.py` (images, thumbnails and review sheets `R_*.png`: look at every one) → `leak.py` (reads the covered figures again and lists answers still visible) → `emit.py` (writes `labels/`).
+- The printed names are the answers. When a printed label was wrong or ambiguous it is covered and not asked. Test: `build/tests/labels.js`.

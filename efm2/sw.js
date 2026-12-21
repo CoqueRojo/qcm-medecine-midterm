@@ -41,7 +41,7 @@ self.addEventListener('message', e => {
   if (d.t !== 'keep' || !Array.isArray(d.urls)) return;
   e.waitUntil(Promise.all(d.urls.map(async u => {
     try { const url = new URL(u, self.location); if (url.origin !== self.location.origin) return;
-      const req = new Request(url.href), name = /\/slides\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
+      const req = new Request(url.href), name = /\/(?:slides|labels|pics)\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
       if (await fromCache(name, req)) return;
       await keep(name, req, await fetch(req), e); } catch (err) { }
   })));
@@ -61,7 +61,7 @@ self.addEventListener('fetch', e => {
       .catch(async () => (await fromCache(CORE, new Request(url.origin + url.pathname), true)) || (await fromCache(CORE, new Request(new URL('index.html', self.location).href), true)) || (await fromCache(CORE, new Request(new URL('./', self.location).href), true)) || new Response('Offline', { status: 503 })));
     return;
   }
-  const name = /\/slides\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
+  const name = /\/(?:slides|labels|pics)\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
   // files with a version (?v=) never change: the saved copy first; without network, an older version of the file is better than nothing
   e.respondWith((async () => {
     const hit = await fromCache(name, req);

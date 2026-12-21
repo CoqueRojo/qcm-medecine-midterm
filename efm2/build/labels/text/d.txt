@@ -1,0 +1,252 @@
+## N7a | Circulation of the cerebrospinal fluid | 0,0,1,1
+Arachnoid Granulation => Arachnoid granulation
+Subarachnoid Space => Subarachnoid space
+Dura Mater => Dura mater
+Choroid Plexus => Choroid plexus
+Right Lateral Ventricle => Right lateral ventricle
+Interventricular Foramen => Interventricular foramen
+Third Ventricle => Third ventricle
+Cerebral Aqueduct => Cerebral aqueduct
+Lateral Aperture => Lateral aperture
+Median Aperture => Median aperture
+Fourth Ventricle => Fourth ventricle
+Central Canal => Central canal
+## N7b | The ventricular system, lateral view | .06,.05,.94,.9
+Cerebral hemispheres
+Lateral ventricle
+Interventricular foramen
+Third ventricle
+Aqueduct of midbrain => Cerebral aqueduct (aqueduct of the midbrain)
+Fourth ventricle
+Pons
+Medulla oblongata
+Spinal cord
+Central canal
+## N7c | Cast of the ventricles | 0,0,1,1
+Lateral ventricle
+Frontal horn
+Atrium
+Occipital horn
+Temporal horn
+Third ventricle
+Interthalamic adhesion
+Aqueduct of Sylvius
+Fourth ventricle
+Foramen of Magendie
+## N7d | The brain around the third ventricle, midsagittal section | .035,.11,.985,.85
+Fornix
+Thalamus lateral to third ventricle => Thalamus
+Septum pellucidum
+Roof of third ventricle => Roof of the third ventricle
+Pineal gland
+Splenium of corpus callosum => Splenium of the corpus callosum
+Genu of corpus callosum => Genu of the corpus callosum
+Superior and inferior colliculi
+Interventricular foramen of Monro
+Hypothalamus
+Posterior calcarine sulcus => Calcarine sulcus
+Cerebral aqueduct (of Sylvius)
+Fourth ventricle
+Optic chiasma
+Pituitary gland
+Cerebellum
+Mammillary body
+Medulla
+Pons
+## N7e | Pathway of the CSF, midsagittal section | .03,.03,.96,.99
+Lateral ventricles
+Arachnoidal villi => Arachnoid villi
+Foramen of Monro
+Third ventricle
+Tentorium cerebelli
+Aqueduct of Sylvius
+Fourth ventricle
+Foramen of Magendie
+## N7f | The floor of the fourth ventricle (rhomboid fossa) | .03,.11,1,.98
+%.74,.205,.96,.335
+%.74,.895,.95,.98
+1. Posterior surface of the pons => Posterior surface of the pons
+2. Cranial ½ of the medulla oblongata #.065,.53,.21,.695 => Cranial half of the medulla oblongata
+Medial sulcus
+Medial eminence
+Sulcus limitans
+Facial colliculus
+Stria medullaris => Stria medullaris
+Vagal triangle
+Hypoglossal triangle
+## N7h | From the skin to the brain: layers and meninges | .03,.04,.99,.95
+%.7,.29,.99,.378
+Skin
+Aponeurosis
+Periosteum
+Bone
+Dura mater
+Arachnoid @.82,.49 => Arachnoid
+Pia mater
+Arachnoid granulation
+Dural venous sinus
+## N7i | The meninges and their spaces | 0,.075,1,.41
+Bone of skull
+Epidural space
+Dura mater
+Subdural space
+Arachnoid mater
+Subarachnoid space
+Pia mater
+Brain @.82,.297
+## N7j | Meninges and superior sagittal sinus, coronal section | 0,.22,1,.77
+!Veins
+Superior sagittal sinus
+Bone
+Arachnoid mater
+Dura mater
+Subarachnoid space
+Subdural space
+Pia mater
+Arachnoid granulation villi => Arachnoid granulation (villi)
+Arachnoid trabeculae
+Longitudinal fissure
+Cerebral vein
+Cerebral cortex
+## N7k | The superior sagittal sinus, coronal section | 0,0,1,1
+Arachnoid granulation
+Superior sagittal sinus
+Emissary vein
+Skin
+Skull
+Cerebral artery
+Pia mater
+Superior cerebral vein
+Dura mater(falx cerebri) => Dura mater (falx cerebri)
+Subarachnoid space
+Arachnoid mater
+## N9a | The circle of Willis | .08,0,1,1
+%.365,.34,.555,.4
+ACOM (Anterior commnicating artery => Anterior communicating artery (ACOM)
+Internal carotid artery
+Anterior cerebral artery
+Middle cerebral artery
+PCOM (Posterior communicating artery => Posterior communicating artery (PCOM)
+Posterior cerebral artery
+Basilar artery
+Vertebral arteries => Vertebral artery
+## N9c | Segments of the internal carotid artery | 0,0,1,1
+Communicating => Communicating (C7)
+Opthalmic => Ophthalmic (C6)
+Clinoid => Clinoid (C5)
+Cavernous => Cavernous (C4)
+Lacerum => Lacerum (C3)
+Petrous => Petrous (C2)
+Cervical => Cervical (C1)
+## N9d | Course and branches of the internal carotid artery | 0,0,1,1
+ACA => Anterior cerebral artery (ACA)
+MCA => Middle cerebral artery (MCA)
+AChA => Anterior choroidal artery (AChA)
+P-comm => Posterior communicating artery
+ophthalmic a. => Ophthalmic artery
+anterior clinoid => Anterior clinoid process
+SHA #.395,.258,.5,.285 => Superior hypophyseal artery (SHA)
+IHA #.475,.285,.565,.312 => Inferior hypophyseal artery (IHA)
+petrolingual ligament => Petrolingual ligament
+meningo- hypophyseal trunk => Meningohypophyseal trunk
+pterygoid branch => Pterygoid branch
+foramen lacerum => Foramen lacerum
+carotid canal => Carotid canal
+ICA => Internal carotid artery (ICA)
+ECA => External carotid artery (ECA)
+CCA => Common carotid artery (CCA)
+## N9e | Arteries of the base of the brain | .01,0,1,1
+%.115,.005,.45,.085
+~
+Anterior cerebral A => Anterior cerebral artery
+Anterior communicating artery
+Ophthalmic A => Ophthalmic artery
+Middle cerebral A => Middle cerebral artery
+Internal carotid A => Internal carotid artery
+Anterior choroidal A => Anterior choroidal artery
+Posterior communicating A => Posterior communicating artery
+Superior cerebellar artery
+Posterior cerebral A => Posterior cerebral artery
+Pontine branches
+Basilar A => Basilar artery
+Anterior Inferior cerebellar A => Anterior inferior cerebellar artery (AICA)
+Labrynthine A => Labyrinthine artery
+Posterior Spinal A => Posterior spinal artery
+Posterior inferior cerebellar A => Posterior inferior cerebellar artery (PICA)
+Medullary branches
+Meningeal branch
+Vertebral A => Vertebral artery
+Anterior Spinal A => Anterior spinal artery
+## N9f | Parts and branches of the vertebral artery | 0,0,1,1
+Basilar a. => Basilar artery
+Posterior inferior cerebellar a. => Posterior inferior cerebellar artery
+Posterior meningeal branch
+Anterior meningeal branch
+Intracranial part of vertebral a. => Intracranial part of the vertebral artery
+Atlantal (suboccipital) part => Atlantal (suboccipital) part of the vertebral artery
+Vertebral a. @.32,.37 => Vertebral artery
+Vertebral part of vertebral a. => Vertebral part of the vertebral artery
+Muscular branches
+Spinal branch
+Prevertebral part of vertebral a. => Prevertebral part of the vertebral artery
+Vertebral a. @.655,.74 => Vertebral artery
+Common carotid a. => Common carotid artery
+Brachiocephalic trunk
+Thyrocervical trunk
+Subclavian a. => Subclavian artery
+## N9g | Vertebrobasilar system, front of the brainstem | 0,.03,1,1
+Posterior cerebral artery
+Superior cerebellar artery
+Posterolateral pontine artery
+Superolateral pontine artery
+Basilar artery
+Trigeminal arteries
+Anterior inferior cerebellar artery
+Inferolateral pontine artery
+Labyrinthine artery
+Posterior inferior cerebellar artery
+Vertebral artery
+Artery of hypoglossal nerve => Artery of the hypoglossal nerve
+Anterior spinal artery
+## N9h | Circle of Willis and vertebrobasilar arteries | .1,.1,.86,.9
+Anterior communicating artery
+Middle cerebral artery
+Anterior cerebral artery
+Ophthalmic artery
+Posterior communicating artery
+Anterior choroidal artery
+Posterior cerebral artery
+Superior cerebellar artery
+Pontine arteries
+Basilar artery
+Anterior inferior cerebellar artery
+Vertebral artery
+Anterior spinal artery
+Posterior inferior cerebellar artery
+## N9i | The arterial circle, enlarged | 0,.015,1,.95
+Anterior communicating artery
+Middle cerebral artery
+Anterior cerebral artery
+Internal carotid artery
+Posterior communicating artery
+Posterior cerebral artery
+Basilar artery
+## N9k | Cerebral veins and dural sinuses | 0,.01,1,1
+Thalamostriate and choroidal veins
+Superior anastomotic vein => Superior anastomotic vein (Trolard)
+Superior sagittal sinus
+Anterior cerebral vein
+Inferior sagittal sinus
+Internal cerebral vein
+Great cerebral vein => Great cerebral vein (Galen)
+Basal vein
+Superficial middle cerebral vein
+Straight sinus
+Deep middle cerebral vein
+Inferior anastomotic vein => Inferior anastomotic vein (Labbé)
+Cavernous sinus
+Transverse sinus
+Superior petrosal sinus
+Occipital sinus
+Inferior petrosal sinus
+Sigmoid sinus

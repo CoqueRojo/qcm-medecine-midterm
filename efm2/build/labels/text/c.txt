@@ -1,0 +1,322 @@
+## F4g | The region behind the nose, sagittal section | 0,0,1,.94
+Optic chiasm
+Diaphragma sellae
+Pituitary gland
+Sphenoidal sinus
+Nasal septum
+Nasopharynx
+## F4h | A paranasal sinus opened, lateral dissection | 0,0,1,1
+Frontal sinus
+Opening into middle nasal meatus => Opening into the middle nasal meatus
+Orbit
+Pterygopalatine fossa
+Maxillary sinus
+Roots of teeth
+## F5aa | The oral cavity, anterior view | .07,0,1,1
+Teeth
+Hard palate
+Soft palate
+Uvula
+Retromolar trigone
+Buccal mucosa
+Tonsil => Palatine tonsil
+Floor of mouth
+Tongue
+Lip
+## F5ab | The dorsum of the tongue | .012,0,.93,.935
+Epiglottis
+Lingual follicles
+Foramen cecum
+Palatopharyngeus
+Palatine tonsil
+Palatoglossus
+Sulcus terminalis
+Vallate => Vallate papillae
+Foliate => Foliate papillae
+Long filiform => Filiform papillae
+Conical => Conical papillae
+Fungiform => Fungiform papillae
+## F5ac | The oral cavity, tongue raised | .055,.01,.945,.955
+Superior lip
+Superior labial frenulum
+Gingivae (gums) @.19,.17 => Gingivae (gums)
+Palatine raphe
+Palatoglossal arch
+Hard palate
+Palato- pharyngeal arch => Palatopharyngeal arch
+Soft palate
+Posterior wall of oropharynx
+Uvula
+Palatine tonsil
+Plica fimbriata
+Sublingual gland
+Deep lingual vein
+Duct of submandibular gland
+Lingual frenulum
+Vestibule
+Inferior labial frenulum
+Inferior lip
+Gingivae (gums) @.82,.77 => Gingivae (gums)
+## F5ba | Nose and mouth, sagittal section | .025,.02,1,.965
+ethmoid bone => Ethmoid bone
+sphenoid sinus => Sphenoid sinus
+frontal sinus => Frontal sinus
+conchae => Nasal conchae
+oral cavity => Oral cavity
+soft palate => Soft palate
+nasal vestibule => Nasal vestibule
+anterior nasal spine => Anterior nasal spine
+tongue => Tongue
+## F5bb | The salivary glands and their ducts | 0,.01,1,.96
+duct of parotid gland => Duct of the parotid gland (Stensen)
+ducts of sublingual gland => Ducts of the sublingual gland
+parotid gland @.16,.44 => Parotid gland
+sublingual gland @.86,.71 => Sublingual gland
+submandibular duct => Submandibular duct (Wharton)
+submandibular gland => Submandibular gland
+## O4a | The extraocular muscles, right eye | .01,.03,.99,.83
+Superior oblique muscle => Superior oblique
+Trochlea @.52,.09 => Trochlea
+Superior oblique tendon
+Superior rectus muscle => Superior rectus
+Lateral rectus muscle => Lateral rectus
+Common tendinous ring
+Inferior rectus muscle => Inferior rectus
+Inferior oblique muscle => Inferior oblique
+Superior rectus @.665,.115
+Trochlea @.95,.095 => Trochlea
+Superior oblique @.95,.225
+Lateral rectus @.62,.495
+Medial rectus
+Inferior oblique @.65,.62
+Inferior rectus @.89,.62
+## O4b | The extraocular muscles, right eye, lateral view | 0,0,.935,.93
+%.885,0,1,.36
+Levator palpebrae superioris
+Superior oblique
+Superior rectus
+Sphenoid bone
+Inferior rectus
+Lateral rectus
+Medial rectus
+Inferior oblique
+## O4c | Anatomy of the eyeball | 0,0,1,.93
+Iris
+Pupil
+Cornea
+Aqueous humor in anterior chamber
+Zonule fibers
+Posterior chamber
+Ciliary muscle
+Lens
+Choroid
+Sclera
+Vitreous humor
+Retina
+Fovea
+Optic disk
+Optic nerve and retinal vessels
+## O4d | Section of the eyeball | .05,.04,1,.98
+Ciliary body
+Retina
+Iris
+Sclera
+Cornea
+Optic Nerve => Optic nerve
+Pupil
+Lens
+Blood Vessels => Retinal blood vessels
+Choroid
+Ora Serrata => Ora serrata
+Vitreous Body => Vitreous body
+## O4e | The optic pathway | .06,.03,.95,.85
+Retina
+Optic nerve
+Optic chiasma
+Optic tract
+Lateral geniculate body
+Visual cortex
+Optic radiation
+## O4f | The fundus of the eye | .06,.12,1,.9
+%0,0,.165,.37
+FOVEA => Fovea
+MACULA => Macula
+OPTIC DISC => Optic disc
+CENTRAL RETINAL VEIN => Central retinal vein
+CENTRAL RETINAL ARTERY => Central retinal artery
+RETINAL VENULES => Retinal venules
+RETINAL ARTERIOLES => Retinal arterioles
+## O5a | Course of the trochlear nerve | .015,.04,1,.965
+Trochlear nucleus
+Trochlear nerve CN IV => Trochlear nerve (CN IV)
+Midbrain—level of inferior colliculus => Midbrain (level of the inferior colliculus)
+Posterior cerebral artery
+Superior cerebellar artery
+CN III => Oculomotor nerve (CN III)
+Superior orbital fissure
+Levator palpebrae superioris muscle
+Superior rectus muscle
+Superior oblique muscle
+Trochlea @.47,.912
+## O5b | The two components of the oculomotor nerve | 0,0,1,1
+Edinger-Westphal nucleus (CN III)
+GSE component of CN III => GSE (somatic motor) component of CN III
+Red nucleus
+Substantia nigra
+Crus cerebri
+Ciliary muscle
+Ciliary ganglion
+Cornea
+Pupillary contrictor muscle => Pupillary constrictor muscle
+Superior oblique
+Superior rectus
+Medial rectus
+Lateral rectus
+Inferior oblique
+Inferior rectus
+## O5c | Visual pathway and pupillary light reflex | .08,.03,1,.995
+Nasal retina
+Pupillary constrictor muscle
+Temporal retina
+Optic nerve (CN II)
+Optic chiasm
+Ciliary ganglion
+Edinger- Westphal nucleus => Edinger-Westphal nucleus
+Oculomotor nerve (CN III)
+Lateral geniculate nucleus
+Pretectal nucleus
+## O5d | The eye in accommodation | 0,0.02,1,.85
+Cornea
+Meridional fibers
+Sclera
+Suspensory ligaments @.65,.29 => Suspensory ligaments (zonule)
+Choroid
+Sclerocorneal junction
+Circular fibers
+Ciliary muscle
+Lens
+Suspensory ligaments @.86,.67 => Suspensory ligaments (zonule)
+## O5e | Course of the oculomotor nerve: parasympathetic part | 0,0,1,.9
+Oculomotor nuclear complex: • Edinger-Westphal nucleus • Somatic motor nucleus #.255,.0,.47,.062 => Oculomotor nuclear complex
+Cerebral aqueduct
+Superior colliculus
+Interpeduncular fossa
+CN III @.185,.222 => Oculomotor nerve (CN III)
+Internal carotid artery
+Optic nerve @.085,.39
+Superior orbital fissure
+Optic nerve @.06,.567
+Middle cranial fossa
+Trigeminal ganglion
+Region of the cavernous sinus
+Ophthalmic nerve (V1) #.745,.573,.915,.603
+Inferior division of CN III
+Ciliary ganglion
+Short ciliary nerves (only 3 shown) => Short ciliary nerves
+to constrictor pupillae and ciliary muscles => Branches to constrictor pupillae and ciliary muscles
+## O5f | Course of the abducens nerve | .075,.02,1,.94
+Facial colliculus
+Abducens nucleus
+Pons
+Internal carotid artery
+Lateral rectus muscle @.13,.4 => Lateral rectus muscle
+Middle cranial fossa
+Region of cavernous sinus => Region of the cavernous sinus
+Superior orbital fissure
+CN VI => Abducens nerve (CN VI)
+Lateral @.81,.92 => Lateral rectus muscle
+## O5g | Course of the oculomotor nerve: somatic motor part | .03,.08,1,.92
+Red nucleus
+Superior colliculus
+Midbrain
+Oculomotor nuclear complex
+Pons
+Interpeduncular fossa
+Posterior communicating artery
+Posterior cerebral artery
+Superior cerebellar artery
+Region of the cavernous sinus
+Superior orbital fissure
+Superior division of CN III
+Levator palpebrae superioris muscle
+Superior rectus muscle
+Inferior division of CN III
+Inferior rectus muscle
+Medial rectus muscle
+Inferior oblique muscle
+## O6a | Branches of the ophthalmic artery | 0,0,1,1
+Supratrochlear => Supratrochlear artery
+Dorsal nasal => Dorsal nasal artery
+Supra-orbital => Supra-orbital artery
+Anterior ciliary => Anterior ciliary artery
+Anterior @.28,.345 => Anterior ethmoidal artery
+Posterior @.285,.43 => Posterior ethmoidal artery
+Zygomatico- facial/temporal => Zygomaticofacial / zygomaticotemporal arteries
+Muscular branches
+Lacrimal => Lacrimal artery
+Posterior ciliary => Posterior ciliary artery
+Central artery of retina => Central artery of the retina
+Internal carotid => Internal carotid artery
+Optic nerve passing through optic canal & tendinous ring with ophthalmic artery => Optic nerve, in the optic canal with the ophthalmic artery
+## O6b | The orbit from above: ophthalmic artery | .06,.03,1,1
+%0,0,.36,.27
+Dorsal nasal artery
+Supratrochlear artery
+Superior oblique muscles => Superior oblique muscle
+Eyeball
+Medial rectus muscle
+Optic nerve
+Ophthalmic artery
+Optic canal
+## O6c | Veins of the orbit and eyelids | 0,.01,.975,.95
+Supraorbital v. @.56,.03 => Supraorbital vein
+Supratrochlear v. @.8,.07 => Supratrochlear vein
+Superior palpebral v. @.185,.165 => Superior palpebral vein
+Inferior palpebral v. @.18,.21 => Inferior palpebral vein
+Angular v. @.77,.268 => Angular vein
+Infraorbital v. @.78,.3 => Infraorbital vein
+Lacrimal v. => Lacrimal vein
+Superior ophthalmic v. => Superior ophthalmic vein
+Central retinal v. => Central retinal vein
+Supraorbital v. @.795,.493 => Supraorbital vein
+Supratrochlear v. @.81,.523 => Supratrochlear vein
+Superior palpebral v. @.83,.612 => Superior palpebral vein
+Cavernous sinus
+Angular v. @.775,.67 => Angular vein
+Inferior palpebral v. @.82,.794 => Inferior palpebral vein
+Pterygoid plexus
+Infraorbital v. @.79,.834 => Infraorbital vein
+Vorticose v. => Vorticose vein
+Inferior ophthalmic v. => Inferior ophthalmic vein
+Facial v. => Facial vein
+## O6d | Visual pathway and sites of lesions | .05,.08,1,.84
+Retina
+Optic nerve
+Optic chiasm
+Optic tract
+Lateral geniculate nucleus
+Optic radiations
+Upper bank of the calcarine fissure
+Lower bank of the calcarine fissure
+## O6e | Bones and openings of the orbit | .185,.04,.985,.96
+%0,.77,.214,1
+Superior orbital fissure
+Supraorbital foramen
+Optic canal
+Lesser wing of sphenoid bone => Lesser wing of the sphenoid
+Orbital plate of frontal bone => Orbital plate of the frontal bone
+Sphenoid body => Body of the sphenoid
+Zygomatic process of frontal bone => Zygomatic process of the frontal bone
+Orbital plate of ethmoid bone => Orbital plate of the ethmoid
+Frontal process of maxilla => Frontal process of the maxilla
+Lacrimal bone
+Greater wing of sphenoid bone => Greater wing of the sphenoid
+Orbital surface of zygomatic bone => Orbital surface of the zygomatic bone
+Nasal bone
+Inferior orbital fissure
+Infraorbital groove
+Zygomatic bone @.3,.825
+Orbital process of palatine bone => Orbital process of the palatine bone
+Orbital surface of maxillary bone => Orbital surface of the maxilla
+Zygomatic bone @.85,.905
+Infraorbital foramen

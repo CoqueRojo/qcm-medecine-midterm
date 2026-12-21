@@ -30,6 +30,7 @@ const EFM2 = (() => {
   const midterm = id => MIDTERMS.find(x => x.id === id);
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
+  const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
@@ -511,7 +512,7 @@ const EFM2 = (() => {
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
     for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += finLink(mid) + picLink(mid) + eveLink(mid) + sheetLink(mid) + `<div class="subs">`;
+    h += finLink(mid) + picLink(mid) + eveLink(mid) + LAB.link(mid) + sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
@@ -543,7 +544,7 @@ const EFM2 = (() => {
           ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${finLink(mid)}${picLink(mid, sid)}${eveLink(mid, sid)}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
+      ${finLink(mid)}${picLink(mid, sid)}${eveLink(mid, sid)}${LAB.link(mid, m.subs.length > 1 ? sid : '')}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
@@ -858,7 +859,7 @@ const EFM2 = (() => {
         <p class="lead">${cards.length ? `${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it.` : 'No cards cut from this summary.'} Add your own with “+ my card”: they come back like the others. Each card comes back on its own day: soon if you missed it, later and later as you know it. <a href="#/cards">Cards due today</a></p><div class="deck" id="deck"></div><div class="myc" id="myc"></div>
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
-        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>${LAB.chLink(d.mod, d.sub + '-' + cid)}
         ${pv || nx ? `<nav class="tpn" aria-label="Other chapters">${pv ? `<a class="tnext tprev" href="${pv.ok ? base + '/summary/' + encodeURIComponent(pv.id) : base + '/summary'}">← Previous: <b>${esc(pv.id)} ${esc(pv.t)}</b>${pv.ok ? '' : ' (summary soon)'}</a>` : ''}${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'} →</a>` : ''}</nav>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;
@@ -2331,8 +2332,8 @@ const EFM2 = (() => {
     if (c.tm && typeof c.tm === 'object') { S.tm = S.tm || {};
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
-    // starred chapters and cards, my own cards, my CC marks, described pictures: entry by entry, the one changed last wins
-    for (const f of ['fav', 'mc', 'cc', 'pic']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    // diagrams labelled, pictures described, starred chapters and cards, my own cards, my CC marks: entry by entry, the one changed last wins
+    for (const f of ['lab', 'fav', 'mc', 'cc', 'pic']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
     // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
@@ -2350,6 +2351,7 @@ const EFM2 = (() => {
     if (Array.isArray(o.ex)) o.ex = o.ex.filter(e => e && (e.t || 0) >= r0);
     if (Array.isArray(o.log)) o.log = o.log.filter(x => Array.isArray(x) && x[0] >= r0);
     if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
+    if (o.lab && typeof o.lab === 'object') for (const [k, r] of Object.entries(o.lab)) if (!r || (r.t || 0) < r0) delete o.lab[k];
     if (o.pic && typeof o.pic === 'object') for (const [k, r] of Object.entries(o.pic)) if (!r || (r.t || 0) < r0) delete o.pic[k];
     if (o.plan && (o.plan.t || 0) < r0) delete o.plan;
     // revision time: the days before the day of the reset
@@ -2553,6 +2555,7 @@ const EFM2 = (() => {
     cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
     star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
     sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/>',
+    tag: '<path d="M3.5 5.5h9v6h-9zM12.5 8.5h4l4 4M6 8.5h4"/><circle cx="17.5" cy="16.5" r="3.5"/>',
     eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
@@ -2569,6 +2572,7 @@ const EFM2 = (() => {
     const cl = S.cal && Array.isArray(S.cal.it) ? calRead().rows.filter(x => x.late).length : 0;
     h += `<a href="#/cal">${sic('grid')}<span>Revision calendar</span>${n(cl ? cl + ' late' : '', 'lt')}</a>
       <a href="#/final">${sic('play')}<span>Final exam training</span></a>
+      <a href="#/lab">${sic('tag')}<span>Label the diagrams</span></a>
       <a href="#/mark">${sic('mark')}<span>My predicted marks</span></a>
       <a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
@@ -2580,7 +2584,7 @@ const EFM2 = (() => {
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
     const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
-    const cur = ((/^#\/(?:s3|radar|m|final)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/photos') ? PICMOD : '') || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
+    const cur = ((/^#\/(?:s3|radar|m|final|lab)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/photos') ? PICMOD : '') || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date), when = `${fmtDM(mm.date)}`;
       const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
@@ -2589,6 +2593,7 @@ const EFM2 = (() => {
       if (FIN.CFG[mm.id]) body += `<a class="side-all side-fx" href="#/final/${mm.id}">Final exam training${n(finAny(mm.id).length ? finAny(mm.id).length + ' done' : '')}</a>`;
       if (mm.id === PICMOD) body += `<a class="side-all" href="#/photos">Describe the picture${n(Object.keys(S.pic || {}).length ? Object.keys(S.pic).length + ' done' : '')}</a>`;
       if (eveOf(mm.id).length) body += `<a class="side-all" href="#/eve/${mm.id}">The morning sheet</a>`;
+      if (LAB.has(mm.id)) body += `<a class="side-all" href="#/lab/${mm.id}">Label the diagrams</a>`;
       if ((SHEETS[mm.id] || []).length) body += `<a class="side-all" href="#/sheet/${mm.id}">Formulas and normal values</a>`;
       for (const s of m.subs) {
         const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
@@ -2672,7 +2677,7 @@ const EFM2 = (() => {
     const hs = location.hash || '#/', live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod];
     const mid = $('#tabmid');
     if (mid) { mid.setAttribute('href', live ? '#/q' : '#/s3'); mid.querySelector('span').textContent = live ? 'Continue' : 'Modules'; mid.classList.toggle('live', !!live); }
-    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates|photos)/.test(hs) ? 'study' : '';
+    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates|photos|lab)/.test(hs) ? 'study' : '';
     tb.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   function tabInit() {
@@ -3299,6 +3304,7 @@ service cloud.firestore {
       else if (a === 'fav') favView();
       else if (a === 'sheet' && b) sheetView(b);
       else if (a === 'eve') eveView(b);
+      else if (a === 'lab') LAB.view(b, c && decodeURIComponent(c));
       else if (a === 'photos') picView(b);
       else if (a === 'dates') datesView();
       else if (a === 'cal') calView();
@@ -3336,7 +3342,7 @@ service cloud.firestore {
     if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
     navigator.serviceWorker.register('sw.js?v=' + (window.EFM2_V || '0')).then(() => navigator.serviceWorker.ready).then(reg => {
       // the files of this first visit were loaded before the worker: hand it their list (not the slides: they stay as they are opened)
-      const urls = performance.getEntriesByType('resource').map(r => r.name).filter(u => u.startsWith(location.origin) && !/\/slides\/[^/]+\/\d+\.webp/.test(u));
+      const urls = performance.getEntriesByType('resource').map(r => r.name).filter(u => u.startsWith(location.origin) && !/\/(?:slides|labels)\/.*\.webp/.test(u));
       if (reg.active) reg.active.postMessage({ t: 'keep', urls: [location.href.split('#')[0]].concat(urls) });
     }).catch(() => { });
     addEventListener('beforeinstallprompt', e => { e.preventDefault(); _install = e; if (location.hash.startsWith('#/stats')) route(); });
@@ -3359,6 +3365,7 @@ service cloud.firestore {
 
   function start() {
     load();
+    LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
     offlineInit();
     applyTheme();
     const tb = $('#themebtn');

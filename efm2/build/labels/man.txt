@@ -1,0 +1,110 @@
+E3c 0 1.14 160,187,205,203|Malleus
+E3e 1 1.14 1256,60,1460,80|Incudomalleolar joint
+E4c 2 1.14 34,718,112,767|Lateral semicircular duct
+E4e 3 1.14 1269,782,1323,818|Medial geniculate body
+E4e 3 1.14 1469,1103,1503,1118|CN VIII
+E7a 4 1.14 458,1532,629,1577|Nasopharynx
+E7a 4 1.14 453,1620,608,1665|Oropharynx
+F5aa 2 1 290,1212,383,1238|Tongue
+F5aa 2 1 318,1445,357,1470|Lip
+F5ac 0 1 659,618,838,674|Inferior labial frenulum
+F5bb 2 1 104,1066,184,1122|parotid gland
+O4c 2 1 265,1103,387,1125|Vitreous humor
+O5a 2 1 749,1111,796,1131|CN III
+O5b 3 1 1052,1177,1103,1211|Ciliary muscle
+O5c 0 1 366,285,462,329|Optic nerve (CN II)
+O5d 1 1 1317,39,1403,81|Meridional fibers
+O5e 2 1 136,921,173,940|CN III
+O5f 3 1 1838,961,1931,995|Middle cranial fossa
+O5g 0 1 527,572,605,603|Inferior rectus muscle
+O6c 3 1 1256,775,1351,795|Supraorbital v.|0
+O6c 3 1 1394,807,1504,827|Supratrochlear v.|0
+O6c 3 1 1137,1130,1224,1163|Superior ophthalmic v.
+O6c 3 1 1397,1125,1492,1144|Supraorbital v.|1
+O6c 3 1 1397,1148,1508,1167|Supratrochlear v.|1
+O6c 3 1 1028,1249,1102,1283|Cavernous sinus
+O6c 3 1 1045,1385,1110,1419|Pterygoid plexus
+O6c 3 1 1172,1425,1260,1458|Inferior ophthalmic v.
+O6c 3 1 1394,979,1478,999|Infraorbital v.|0
+O6c 3 1 1398,1382,1484,1402|Infraorbital v.|1
+O6c 3 1 1398,1405,1454,1425|Facial v.
+O6e 1 1 1202,321,1353,363|Zygomatic process of frontal bone
+O6e 1 1 1728,562,1867,604|Orbital surface of maxillary bone
+O6e 1 1 1728,510,1871,553|Orbital process of palatine bone
+O6e 1 1 1773,323,1899,366|Frontal process of maxilla
+O6e 1 1 1453,81,1563,127|Supraorbital foramen
+O6e 1 1 1515,605,1615,651|Infraorbital foramen
+O6e 1 1 1193,555,1336,579|Zygomatic bone|0
+O6e 1 1 1728,610,1858,633|Zygomatic bone|1
+O6e 1 1 1773,226,1894,249|Sphenoid body
+O6e 1 1 1773,376,1887,399|Lacrimal bone
+N7f 1 1 1309,637,1392,692|Vagal triangle
+N10aa 0 1 315,349,457,384|Thalamus
+N10bd 0 1 147,156,273,199|Medulla
+N10bd 0 1 92,560,273,604|Spinal cord
+N11c 3 1 1145,764,1183,780|Cortex
+N11c 3 1 1210,1051,1242,1068|Pons
+N11d 0 1 39,356,198,417|Anterior spinocerebellar tract
+N12e 2 1 739,1255,913,1294|Glossopharyngeal nerve (IX)
+N12g 0 1 629,344,737,418|Lateral geniculate body
+N12g 0 1 620,534,734,585|Optic radiations
+N12i 2 1 437,1454,604,1480|Visual cortex
+N12i 2 1 90,1023,214,1091|OPTIC TRACT
+N12i 2 1 220,905,276,929|CN 2
+N12l 1 1 1036,419,1151,474|Chorda tympani
+N12l 1 1 1091,64,1180,116|Motor root
+N12n 3 1 1645,1134,1924,1173|Anterior 2/3rd of tongue
+N12n 3 1 1331,1204,1488,1261|Submandibular ganglion
+N12n 3 1 1046,1275,1241,1313|Posterior auricular
+N12n 3 1 1105,1058,1255,1097|External ear
+N3a 0 1 264,433,368,460|Thalamus
+N3b 1 1 1272,679,1433,694|Lateral geniculate nucleus
+N3b 1 1 1272,661,1433,678|Medial geniculate nucleus
+N3d 3 1 1721,1186,1825,1205|Crus of fornix
+N4c 1 1 1377,349,1482,412|Dentate Nucleus
+N4d 2 1 89,1242,308,1285|Hypoglossal XII
+N4d 2 1 183,1346,366,1390|Accessory XI
+N4d 2 1 164,868,327,913|Olfactory I
+N4e 3 1 1064,799,1136,844|Raphe nucleus|0
+N4e 3 1 1069,1110,1138,1156|Raphe nucleus|1
+N5c 1 1 1119,73,1287,98|Roof of 4th ventricle
+N5g 1 1 997,589,1084,652|Inferior Olive
+N2az18b 2 1 849,1132,966,1207|Frontal pole
+N2az20a 0 1 84,617,152,661|Parietal lobe
+N2az20a 0 1 286,564,351,608|Frontal lobe
+N2az24b 1 1 1522,59,1720,85|Superior frontal g.
+N2az24b 1 1 976,71,1171,97|Superior frontal s.
+N2az24b 1 1 1541,110,1720,136|Middle frontal g.
+N2az24b 1 1 1540,160,1720,187|Inferior frontal g.
+N2az24b 1 1 976,192,1153,218|Inferior frontal s.
+N2az24b 1 1 1578,211,1720,237|Precentral g.
+N2az24b 1 1 976,314,1116,340|Precentral s.
+N2az24b 1 1 1566,313,1720,339|Postcentral g.
+N2az24b 1 1 976,357,1083,382|Central s.
+N2az24b 1 1 1595,374,1720,432|Supra- marginal g.
+N2az24b 1 1 976,399,1127,425|Postcentral s.
+N2az24b 1 1 976,442,1099,468|Marginal s.
+N2az24b 1 1 1604,469,1720,495|Angular g.
+N2az24b 1 1 976,526,1132,552|Interparietal s.
+N2az24b 1 1 976,595,1181,621|Parieto-occipital s.
+N2az24b 1 1 1565,633,1720,691|Superior parietal lobule
+N2az24b 1 1 1184,685,1405,712|Superior occipital g.
+N2az24b 1 1 1427,654,1550,712|Middle occipital g.
+N2az24b 1 1 1636,518,1720,604|Inferior parietal lobule
+N2az28a 0 1 621,623,724,712|Inferior temporal gyrus
+N2az51a 1 1 977,4,1126,39|Frontal lobe
+N2az51a 1 1 1729,4,1891,39|Parietal lobe
+N2az51a 1 1 1059,160,1202,247|Frontal association area
+N2az51a 1 1 1631,129,1824,215|Somatosensory association area
+N2az51a 1 1 1372,357,1515,442|Auditory association area
+N2az51a 1 1 1671,322,1814,408|Visual association area
+N2az51a 1 1 1643,430,1724,457|Vision
+N2bz38a 1 1 1090,193,1204,213|Ventriculus I|0
+N2bz38a 1 1 1090,483,1204,503|Ventriculus I|1
+O5g 0 1 551,528,676,547|Superior rectus muscle
+O6c 3 1 1216,1121,1288,1140|Lacrimal v.
+N2az18b 2 1 553,968,750,1006|Frontal lobe
+N2az20a 0 1 84,564,165,608|Temporal lobe
+E3c 0 1.14 280,187,312,203|Incus
+N2az24a 0 1 574,114,670,199|Superior parietal lobule
+E8f 0 1 712,263,775,291|Orbit

@@ -1,0 +1,228 @@
+## N12p | Nerve plexuses of the spinal cord | 0,0,1,1
+Cervical plexus
+Phrenic nerve
+Brachial plexus
+Axillary nerve
+Median nerve
+Radial nerve
+Ulnar nerve
+Lumbar plexus
+Femoral nerve
+Obturator nerve
+Sacral plexus
+Common fibular nerve
+Tibial nerve
+Sciatic nerve
+## N12r | The enteric nervous system in the gut wall | 0,0,1,1
+Vein
+Submucosal plexus (plexus of Meissner) => Submucosal plexus (Meissner)
+Mesentery
+Artery
+Glands in submucosa => Glands in the submucosa
+Nerve
+Submucosa @.19,.38
+Gland in mucosa => Gland in the mucosa
+Duct of gland outside tract => Duct of a gland outside the tract
+Myenteric plexus => Myenteric plexus (Auerbach)
+Lymphatic tissue
+Lumen
+Areolar connective tissue => Areolar connective tissue (serosa)
+Epithelium @.76,.82 => Epithelium (serosa)
+Epithelium @.06,.895 => Epithelium (mucosa)
+Lamina propria
+Muscularis mucosae
+Circular muscle
+Longitudinal muscle
+## N3a | The diencephalon and pituitary, midsagittal section | .03,.335,.98,.945
+%.76,.89,.975,.94
+Corpus callosum #.31,.375,.7,.455
+Thalamus
+Hypothalamus
+Pineal gland
+Anterior pituitary
+Posterior pituitary
+## N3b | Nuclei of the thalamus | .05,.525,.95,.995
+Anterior nucleus => Anterior nucleus
+Internal medullary lamina => Internal medullary lamina
+Dorsomedial nucleus => Dorsomedial nucleus
+Lateral dorsal nucleus => Lateral dorsal nucleus
+Lateral posterior nucleus => Lateral posterior nucleus
+Pulvinar nucleus => Pulvinar
+Ventral anterior nucleus => Ventral anterior nucleus
+Ventrolateral nucleus => Ventrolateral nucleus
+Ventral posteromedial nucleus => Ventral posteromedial nucleus
+Ventral posterolateral nucleus => Ventral posterolateral nucleus
+Medial geniculate nucleus => Medial geniculate nucleus
+Lateral geniculate nucleus => Lateral geniculate nucleus
+Reticular nucleus => Reticular nucleus
+## N3d | Deep nuclei of the brain, seen from above | 0,0,1,1
+Corpus callosum
+Anterior horn of lateral ventricle => Anterior horn of the lateral ventricle
+Caudate nucleus
+Septum pellucidum
+Pillar of fornix => Pillar of the fornix
+Lentiform nucleus @.93,.43
+Lentiform nucleus @.4,.48
+Interthalamic adhesion
+Thalamus
+Third ventricle
+Stria terminalis
+Corona radiata
+Pineal gland
+Crus of fornix => Crus of the fornix
+## N3e | The hypothalamus and its neighbours | .05,.1,.95,.84
+Interthalamic connexus => Interthalamic adhesion (connexus)
+Pineal body
+Optic chiasma
+Hypothalamic sulcus
+Infundibulum
+Hypophysis cerebri => Hypophysis cerebri (pituitary)
+Mammillary body
+Tuber cinerium => Tuber cinereum
+## N4a | Folds of the dura mater | .05,0,.9,1
+Falx cerebri
+!Falx cerebelli
+Tentorium cerebelli
+## N4c | Posterior view of the brainstem, half of the cerebellum removed | .1,.11,.96,1
+Superior Cerebellar Peduncle => Superior cerebellar peduncle
+Anterior Lobe #.69,.25,.905,.335 => Anterior lobe of the cerebellum
+Dentate Nucleus => Dentate nucleus
+Middle Cerebellar Peduncle => Middle cerebellar peduncle
+Inferior Cerebellar Peduncle => Inferior cerebellar peduncle
+Posterior Lobe => Posterior lobe of the cerebellum
+## N4d | The twelve cranial nerves, base of the brain | 0,0,1,1
+Olfactory I => Olfactory nerve (I)
+Optic II => Optic nerve (II)
+Oculomotor III => Oculomotor nerve (III)
+Trochlear IV => Trochlear nerve (IV)
+Trigeminal V => Trigeminal nerve (V)
+Abducens VI => Abducens nerve (VI)
+Facial VII => Facial nerve (VII)
+Vestibulocochlear VIII => Vestibulocochlear nerve (VIII)
+Glossopharyngeal IX => Glossopharyngeal nerve (IX)
+Hypoglossal XII => Hypoglossal nerve (XII)
+Vagus X => Vagus nerve (X)
+Accessory XI => Accessory nerve (XI)
+## N4e | The reticular formation, posterior view | 0,0,1,1
+Raphe nucleus @.18,.08
+Pedunculopontine nucleus
+Dorsal tegmental nucleus
+Locus ceruleus
+Pontine reticulotegmental nucleus
+Parabrachial area
+Nucleus reticularis points oralis => Nucleus reticularis pontis oralis
+Raphe nucleus @.19,.493
+Nucleus reticularis points caudalis => Nucleus reticularis pontis caudalis
+Paramedian reticular nucleus
+Nucleus raphe magnus
+Parvocellular reticular area
+Lateral reticular nucleus
+Nucleus gigantocellularis
+## N4f | Cross-section of the medulla | .02,.205,.985,.94
+Hypoglossal nucleus
+Dorsal motor nucleus of CN X => Dorsal motor nucleus of the vagus (CN X)
+Medial vestibular nucleus
+Lateral vestibular nucleus
+Solitary nucleus
+Medial longitudinal fasciculus
+Inferior cerebellar peduncle
+Tectospinal tract
+Spinal nucleus and tract of CN V => Spinal nucleus and tract of the trigeminal nerve (CN V)
+Lateral spinothalamic tract
+Inferior olivary nucleus
+Medial lemniscus
+Pyramid
+## N4g | Cross-section of the pons | 0,.22,1,.93
+Fourth ventricle
+Medial longitudinal bundle => Medial longitudinal fasciculus (bundle)
+Superior cerebellar peduncle
+Tectospinal tract
+Sensory nuclei of CN V => Sensory nucleus of the trigeminal nerve (CN V)
+Motor nuclei of CN V => Motor nucleus of the trigeminal nerve (CN V)
+Middle cerebellar peduncle
+Central tegmental tract
+Medial lemniscus
+Pontine nuclei
+Corticobulbar and corticospinal tracts
+## N5a | The cerebellum, superior view | .01,.08,1,.845
+Anterior lobe
+Cerebellar hemisphere
+Vermis
+Posterior lobe
+Primary fissure
+Folia
+## N5b | The cerebellum, real specimen, superior view | 0,0,1,1
+Vermis
+Cerebellar hemisphere
+Anterior lobe
+Primary fissure
+Posterior lobe
+## N5c | The cerebellum, anterior view | .05,.08,.985,.8
+Central lobule
+Roof of 4th ventricle => Roof of the fourth ventricle
+Superior cerebellar peduncle
+Middle cerebellar peduncle
+Flocculonodular lobe
+Flocculus
+Inferior cerebellar peduncle
+Nodule
+Vermis
+Cerebellar tonsil
+!Horizontal fissure
+!Posterolateral fissure
+## N5g | Cells and circuit of the cerebellar cortex | 0,0,1,1
+Molecular layer
+Dendritic tree
+Parallel fiber
+Purkinje cell layer
+Granule cell layer
+Climbing fiber
+Purkinje Axon => Purkinje cell axon
+Inferior Olive => Inferior olive
+Deep cerebellar nuclei
+Premotor areas
+## N6a | Development of the spinal cord | 0,0,1,1
+Marginal layer
+Fibre tracts (white matter) => Fibre tracts (white matter)
+Alar plate
+Dorsal horn
+Central canal
+Intermediate horn
+Sulcus limitans
+Ventral horn
+Basal plate
+Ventral median fissure
+## N6b | Segments and meninges of the spinal cord | .03,.09,.985,.955
+Cervical (8 nerve pairs) => Cervical (8 pairs of nerves)
+Thoracic (12 nerve pairs) => Thoracic (12 pairs of nerves)
+Lumbar (5 nerve pairs) => Lumbar (5 pairs of nerves)
+Sacral (5 nerve pairs) => Sacral (5 pairs of nerves)
+Cauda equina
+Spinal cord @.545,.51
+Pia mater
+Arachnoid mater
+Dura mater
+Spinal cord @.435,.123
+## N6d | Cross-section of the spinal cord | 0,0,1,.94
+Posterior median sulcus
+Central canal
+Grey commissure
+Posterior funiculus
+Posterior horn
+Lateral funiculus
+Lateral horn
+Anterior funiculus
+Anterior horn
+Anterior median fissure
+## N6e | Organization of the grey matter | .025,.095,.98,.735
+%.33,.718,.42,.74
+Dorsal root (sensory) => Dorsal root (sensory)
+Dorsal root ganglion
+Dorsal horn (interneurons)
+Somatic sensory neuron
+Visceral sensory neuron
+Visceral motor neuron
+Spinal nerve
+Ventral root (motor)
+Ventral horn (motor neurons)
+Somatic motor neuron
