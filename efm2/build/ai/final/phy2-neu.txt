@@ -1,0 +1,119 @@
+// New questions for the final (Dec 2026).
+STYLE Covasa
+
+# CH N1b
+Q: Which tract activates the extensor muscles and inhibits the flexors?
+- Rubrospinal | Flexors.
++ Lateral vestibulospinal | From Deiters' nucleus, same side.
+- Tectospinal | Neck muscles.
+- Medullary reticulospinal | General inhibition of both.
+E: Rubro = flexors; vestibulo = extensors.
+S: 24
+
+Q: Which receptor is the most sensitive to vibration?
+- Merkel | Edges and texture, slowly adapting.
+- Ruffini | Skin stretch.
++ Pacinian corpuscle, rapidly adapting, deep, with the largest receptive field | Right.
+- Free nerve endings | Pain and temperature.
+E: Merkel and Ruffini adapt slowly; Meissner and Pacinian adapt rapidly.
+S: 50, 51
+
+Q: Which sensation travels in the spinothalamic (anterolateral) tract?
+- Vibration | Posterior columns.
+- Conscious proprioception | Posterior columns.
+- Discriminative touch | Posterior columns.
++ Pain and temperature | The second neuron crosses in the cord.
+E: Posterior columns: fine touch, vibration, proprioception. Anterolateral: pain, temperature, crude touch.
+S: 56, 59
+
+Q: Rubbing a painful area lowers the pain. Which mechanism explains it?
+- Central sensitisation | It increases pain.
+- The "inflammatory soup" | It increases pain.
++ The gate theory: Aβ fibres excite inhibitory neurons of the dorsal horn | Less signal goes up.
+- The C fibres stop working | They are not blocked.
+E: Touch (Aβ) closes the gate for pain.
+S: 62
+
+# CH N3b
+Q: Pain fibres and fine touch fibres cross the midline:
+- Both in the medulla | Pain crosses in the cord.
+- Both in the thalamus | No.
++ Pain in the spinal cord, fine touch in the medulla | The second-order neuron crosses.
+- Pain in the medulla, fine touch in the spinal cord | The reverse.
+E: Pain, temperature, coarse touch: cord. Fine touch, vibration, proprioception: medulla.
+S: 66, 67
+
+Q: Which statement describes a monosynaptic reflex?
+- It has several interneurons | Polysynaptic.
+- The withdrawal reflex is an example | It has one interneuron.
++ One sensory neuron synapses directly with one motor neuron, as in the patellar reflex | The fastest reflexes.
+- It needs the cerebral cortex | It is integrated in the cord.
+E: Monosynaptic = fast; patellar reflex.
+S: 83, 85
+
+Q: Which cranial nerves carry taste?
+- I and II | Smell and vision.
+- VIII only | Hearing and balance.
++ VII, IX and X | Right.
+- III, IV and VI | Eye movements.
+E: Smell I, vision II, hearing and balance VIII, taste VII, IX, X.
+S: 76
+
+Q: In the withdrawal reflex of the hand, the effector is:
+- The quadriceps | Patellar reflex.
++ The biceps brachii, which contracts and removes the hand | One interneuron in the cord.
+- The triceps brachii | An extensor.
+- The diaphragm | No.
+E: Pain receptor → sensory neuron → interneuron → motor neuron → biceps brachii.
+S: 86
+
+# CH N7
+Q: Which structures detect linear acceleration and the position of the head relative to gravity?
+- The semicircular canals | Rotation.
+- The cochlea | Hearing.
++ The utricle and the saccule, through their maculae | With otoconia.
+- The muscle spindles | Muscle length.
+E: Canals = rotation; utricle and saccule = tilt and linear acceleration.
+S: 8, 9, 16
+
+# CH N8
+Q: Which tastes use a G-protein coupled receptor?
+- Salty and sour | Ion channels.
+- Sour and bitter | Sour is a channel.
++ Sweet, umami and bitter | PLC → IP₃ → TRPM5.
+- Salty and sweet | Salty is a channel.
+E: Salt and sour = channels; the three others = GPCR.
+S: 10, 11
+
+Q: Which second messenger is made in the olfactory receptor cells?
+- IP₃ | Sweet, umami, bitter.
+- cGMP | No.
++ cAMP, made by adenylate cyclase after activation of Golf | It opens a Na⁺/Ca²⁺ channel.
+- Diacylglycerol | No.
+E: Smell: odorant → GPCR → Golf → adenylate cyclase → cAMP.
+S: 20
+
+Q: What is hypogeusia?
+- A complete loss of taste | Ageusia.
++ A reduced sense of taste | Total or partial.
+- A distorted taste | Parageusia.
+- A taste without any stimulus | Phantogeusia.
+E: Ageusia: none; hypogeusia: less; parageusia: distorted; phantogeusia: without stimulus.
+S: 14
+
+# CH N9
+Q: Which zone of the adrenal gland makes aldosterone?
++ Zona glomerulosa, the outer zone of the cortex | Renin–angiotensin.
+- Zona fasciculata | Cortisol.
+- Zona reticularis | Androgens.
+- Medulla | Catecholamines.
+E: From outside in: aldosterone, cortisol, androgens; medulla: adrenaline.
+S: 7
+
+Q: What is the correct order of Selye's General Adaptation Syndrome?
+- Resistance, alarm, exhaustion | Alarm comes first.
+- Alarm, exhaustion, resistance | Exhaustion is last.
++ Alarm, resistance, exhaustion | Disease appears in exhaustion.
+- Exhaustion, alarm, resistance | No.
+E: Alarm = fight or flight; resistance = the body copes; exhaustion = disease.
+S: 4
