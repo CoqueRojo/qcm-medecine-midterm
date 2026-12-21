@@ -1,0 +1,446 @@
+## E1a | The front of the neck, anterior view | 0,0,1,.9
+Digastric (anterior belly)
+Mylohyoid
+External carotid artery in carotid sheath => External carotid artery (in the carotid sheath)
+Sternocleidomastoid (SCM)
+Thyroid cartilage
+Sternohyoid
+Cricoid cartilage
+Omohyoid (inferior belly)
+Inferior thyroid vein
+Hyoid => Hyoid bone
+Internal jugular vein (IJV)
+Superior thyroid vein
+Common carotid artery
+Left vagus nerve
+Middle thyroid vein
+Thyroid gland
+Recurrent laryngeal nerve
+Trachea
+Left brachiocephalic vein
+## E1b | Thyroid and parathyroid glands, front and back | 0,0,1,.98
+Cricothyroid ligament
+Right lobe
+Isthmus of thyroid gland
+Thyroid cartilage
+Pyramidal lobe
+Cricothyroid @.41,.61 => Cricothyroid muscle
+Left lobe
+Trachea
+Superior thyroid artery
+Parathyroid glands, superior pair
+Parathyroid glands, inferior pair
+Inferior thyroid artery
+## E1c | Transverse section of the neck at the thyroid isthmus | 0,0,1,.86
+Sternothyroid
+Sternohyoid
+Omohyoid (sup. belly) => Omohyoid (superior belly)
+Sternocleidomastoid
+Recurrent laryngeal nerve
+Internal jugular vein
+Common carotid artery
+Vagus nerve
+Trachea
+Esophagus
+Prevertebral fascia
+Sympathetic trunk
+Carotid sheath
+Parathyroid gland
+Pretracheal fascia
+Investing layer of deep cervical fascia
+Isthmus of thyroid gland
+## E1d | Arterial supply of the thyroid gland | 0.02,0,1,.87
+Superior laryngeal nerve
+External laryngeal nerve
+Recurrent laryngeal nerve
+External carotid artery
+Superior thyroid artery
+Anterior branch
+Posterior branch
+Thyroidea ima artery
+Inferior thyroid artery
+Thyrocervical trunk
+Subclavian artery
+Arch of aorta
+## E1e | Venous drainage of the thyroid gland | 0,0,1,.87
+Superior thyroid vein
+Internal jugular vein
+Inferior thyroid vein/veins => Inferior thyroid vein
+Middle thyroid vein
+Kocher's vein
+Right brachiocephalic vein
+Left brachiocephalic vein
+## E1f | Lymphatic drainage of the thyroid gland | 0,0,1,.91
+Prelaryngeal nodes
+Posterior belly of digastric muscle
+Jugulodigastric nodes
+Nodes along the recurrent laryngeal nerve
+Pretracheal nodes
+Jugulo-omohyoid nodes
+Recurrent laryngeal nerve @.84,.68
+Inferior belly of omohyoid muscle
+Retrosternal/ brachiocephalic nodes => Retrosternal / brachiocephalic nodes
+## E1g | Microscopic structure of the thyroid gland | 0,0,1,.92
+Parafollicular or C-cells => Parafollicular cells (C-cells)
+Follicular cells
+Blood capillaries
+Thyroid follicles
+Parafollicular cell @.14,.76 => Parafollicular cells (C-cells)
+## E1h | Infrahyoid muscles: origin and insertion | 0,0,1,.86
+Hyoid bone
+Superior belly of omohyoid
+Thyrohyoid
+Oblique line on lamina of thyroid cartilage
+Sternothyroid
+Fascial sling binding the intermediate tendon of omohyoid to clavicle => Fascial sling of the omohyoid tendon (to the clavicle)
+Intermediate tendon of omohyoid @.65,.3
+Inferior belly of omohyoid
+Superior border of scapula
+Suprascapular ligament
+Manubrium sterni
+## E1i | Thyroid, parathyroids and pharynx from behind | 0,0,1,1
+Superior laryngeal nerve
+Vagus nerve (CN X)
+Epiglottis
+Superior thyroid artery @.1,.355
+Superior parathyroid gland @.1,.535
+Left lobe of thyroid gland
+Inferior parathyroid gland @.1,.71
+Left recurrent laryngeal nerve
+Esophagus
+Trachea
+External carotid artery
+Internal carotid artery
+Superior laryngeal artery
+Cricopharyngeus muscle (part of inferior pharyngeal constrictor muscle) => Cricopharyngeus muscle
+Inferior thyroid artery
+Right recurrent laryngeal nerve
+Thyrocervical trunk
+Vertebral artery
+Brachiocephalic trunk
+!Superior thyroid artery
+!Superior parathyroid gland
+!Inferior parathyroid gland (may be more caudally located, even within mediastinum)
+## E2a | The ear and its three parts | 0,0,1,.93
+External ear
+Middle ear
+Internal ear
+Pinna
+Semicircular canals
+Internal acoustic meatus
+Vestibulocochlear nerve
+Cochlea
+Bony part @.755,.532 => Bony part of the auditory tube
+Cartilaginous part @.785,.638 => Cartilaginous part of the auditory tube
+Auditory tube
+Tympanic membrane
+Tympanic cavity
+Bony labyrinth
+Nasopharynx
+Concha
+Cartilaginous part @.265,.71 => Cartilaginous part of the external auditory meatus
+Bony part @.383,.71 => Bony part of the external auditory meatus
+External auditory meatus
+## E2b | The auricle: A, lateral surface · B, cartilage | 0,0.03,1,.9
+Crura of antihelix
+Scaphoid fossa
+Triangular fossa
+Darwin's tubercle
+Crus of helix
+Helix @.18,.26
+External acoustic meatus
+Cymba conchae
+Antihelix @.16,.35
+Tragus @.71,.37
+Concha
+Intertragic notch
+Lobule @.17,.418
+Antitragus @.74,.46
+Helix @.71,.504 => Helix
+Spine of helix
+Incisura terminalis
+Tragus @.71,.706 => Tragus
+Antitragus @.74,.79 => Antitragus
+Tail of helix
+Fibrofatty tissue of lobule
+## E2c | External auditory canal and tympanic cavity | 0,0.05,1,1
+Sebaceous and cerumen glands
+Bony part of external auditory canal
+Cartilaginous part of external auditory canal
+Malleus @.9,.283
+Incus
+Lateral ligament of malleus
+Stapes
+Handle (manubrium) => Handle of the malleus (manubrium)
+Tympanic membrane
+## E2d | Temporal bone, lateral surface | 0,0,1,.95
+Temporal squamosa
+Linea temporalis
+Articular tubercle
+Zygomatic arch #.6,.51,.74,.58
+Cribriform area
+Mastoid emissary
+Digastric groove
+Mastoid process
+Mastoid tip
+Tympanic bone
+Styloid process
+Glenoid fossa
+## E3a | Middle ear and mastoid, long axis section | 0,0,1,.77
+Aditus ad antrum
+Mastoid antrum
+Tegmen tympani
+Pharyngotympanic tube
+Mastoid air cells
+Mastoid process
+Middle ear (tympanic cavity)
+## E3b | The tympanic membrane | 0,.1,1,.94
+Malleolar prominence
+Tympanic incisure
+Posterior malleolar fold
+Pars flaccida
+Anterior malleolar fold
+Incus
+Stapes
+Pars tensa
+Umbo
+Malleolar stria
+Tympanic bone
+Cone of light
+## E3c | The six walls of the middle ear | 0,0,1,.845
+Prominence of facial canal (oblique part)
+Temporal lobe of cerebral hemisphere
+Prominence of lateral semicircular canal
+Aditus ad antrum
+Malleus
+Incus
+Tegmen tympani
+Semicanal for tensor tympani
+Tubal opening
+Internal carotid artery
+Carotid canal
+Tympanic branch of glossopharyngeal nerve
+Bulb of internal jugular vein
+Facial canal @.4,.655
+Medial aspect of tympanic membrane
+Chorda tympani nerve
+P #.456,.366,.47,.394 => Pyramid (P)
+O #.555,.372,.57,.4 => Oval window (O)
+R #.498,.51,.512,.54 => Round window (R)
+PM #.634,.43,.657,.46 => Promontory (PM)
+TP #.57,.392,.588,.42 => Tympanic plexus (TP)
+PC #.641,.376,.661,.403 => Processus cochleariformis (PC)
+S #.476,.455,.488,.482 => Sinus tympani (S)
+## E3d | Subdivisions of the middle ear | 0,0,1,.88
+Lateral attic wall
+Epitympanum
+Mesotympanum
+Tympanic membrane @.21,.53
+Secondary tympanic membrane
+Hypotympanum
+## E3e | The ear ossicles | 0,0,1,.88
+Malleus
+Incudomalleolar joint
+Body => Body of the incus
+Incus
+Short process => Short process of the incus
+Head @.12,.18 => Head of the malleus
+Neck @.12,.325 => Neck of the malleus
+Anterior process => Anterior process of the malleus
+Long process => Long process of the incus
+Lateral process => Lateral process of the malleus
+Handle (manubrium) => Handle of the malleus (manubrium)
+Lentiform nodule
+Incudostapedial joint
+Posterior crus => Posterior crus of the stapes
+Head @.68,.565 => Head of the stapes
+Neck @.685,.745 => Neck of the stapes
+Stapes
+Foot plate => Footplate of the stapes
+Anterior crus => Anterior crus of the stapes
+## E3f | The pharyngotympanic (auditory) tube | 0,0,1,.93
+External acoustic meatus
+Tympanic cavity
+Tympanic membrane
+Tympanic end
+Bony part #.74,.345,.785,.475
+Cartilaginous part #.74,.55,.785,.77
+Pharyngeal opening
+## E3g | Inside the tympanic cavity | .04,0.07,1,1
+Aditus (inlet) to mastoid antrum
+Malleus
+Incus
+Chorda tympani
+Tensor tympani
+Tendon of insertion of stapedius => Tendon of the stapedius
+Tympanic membrane
+External auditory canal
+Lesser petrosal nerve
+Facial nerve
+Prominence of lateral semicircular canal
+Prominence of facial canal
+Stapes
+Promontory
+Tympanic plexus
+Tympanic nerve
+## E4a | The bony labyrinth | 0,0,1,.88
+Anterior => Anterior semicircular canal
+Posterior => Posterior semicircular canal
+Lateral => Lateral semicircular canal
+Crus commune
+Fenestra vestibuli => Fenestra vestibuli (oval window)
+Vestibule
+Cochlea
+Fenestra cochleae => Fenestra cochleae (round window)
+## E4b | The cochlea unrolled: scalae and windows | 0,0,1,.78
+Helicotrema
+Oval window closed by foot plate of stapes => Oval window (closed by the footplate of the stapes)
+Scala vestibuli (filled with perilymph) => Scala vestibuli (perilymph)
+Stapes @.11,.262
+Round window closed by secondary tympanic membrane => Round window (closed by the secondary tympanic membrane)
+Aqueduct of cochlea
+Scala media/ cochlear duct (filled with endolymph) => Scala media / cochlear duct (endolymph)
+Scala tympani (filled with perilymph) => Scala tympani (perilymph)
+CSF
+## E4c | The membranous labyrinth | 0,.05,1,.97
+Lateral semicircular duct
+Posterior semicircular duct
+Anterior semicircular duct
+Endo- lymphatic sac => Endolymphatic sac
+Ampullary crests
+Endolymphatic duct
+Utricle @.83,.462
+Macula of utricle
+Macula of saccule
+Saccule @.83,.657
+Cochlea @.83,.705
+Oval window
+Stapes
+Round window
+Ductus reuniens
+Cochlear aqueduct
+Scala tympani
+Helico- trema => Helicotrema
+Scala vestibuli
+Cochlear duct
+## E4d | Cochlear canal and organ of Corti | 0,0,1,.89
+Osseous spiral lamina
+Vestibular (Reissner's) membrane
+Scala vestibuli
+Scala media (cochlear duct)
+Stria vascularis
+Spiral ganglion
+Membrana tectoria
+Spiral ligament
+Outer hair cells
+Basilar membrane
+Cochlear nerve
+Scala tympani
+Inner hair cells
+Tunnel of Corti bounded by inner and outer rod cells => Tunnel of Corti
+## E4e | Central auditory pathways | 0,0,1,.94
+Auditory cortex in transverse temporal gyrus => Auditory cortex (transverse temporal gyrus)
+Medial geniculate body
+Inferior colliculi
+Acoustic radiation
+Nuclei of lateral lemniscus
+Olivary nuclei
+Cochlear nuclei
+CN VIII => Vestibulocochlear nerve (CN VIII)
+Cochlea @.8,.754
+## E5a | Larynx: lateral view and sagittal section | 0,0.06,1,1
+Epiglottis
+Hyoepiglottic ligament
+Hyoid bone
+Triticeal cartilage
+Thyrohyoid membrane
+Thyroid cartilage lamina
+Oblique line
+Laryngeal prominence
+Corniculate cartilage
+Arytenoid cartilage
+Muscular process
+Vocal process
+Vocal ligament
+Thyroepiglottic ligament
+Cricothyroid ligament
+Cricoid cartilage
+Cricothyroid joint
+Trachea
+## E5b | Larynx: anterior and posterior views, cricoid and arytenoids | 0,.09,1,.985
+Epiglottis
+Hyoid bone
+Thyrohyoid membrane
+Superior horn of thyroid cartilage
+Corniculate cartilage @.5,.27
+Arytenoid cartilage @.5,.31
+Superior thyroid notch
+Thyroid cartilage lamina
+Vocal ligament
+Median cricothyroid ligament
+Inferior horn of thyroid cartilage
+Cricoid cartilage @.5,.536
+Trachea
+Arytenoid articular surface
+Lamina @.25,.846 => Lamina of the cricoid
+Arch => Arch of the cricoid
+Corniculate cartilage @.75,.776
+Muscular process
+Vocal process
+!Arytenoid cartilage @.87,.84
+!Cricoid cartilage @.165,.835
+## E5c | Cartilages and membranes of the larynx, anterior view | 0,.05,1,.93
+Epiglottis
+Hyoid bone
+Thyrohyoid membrane
+Superior horn
+Laryngeal prominence
+Oblique line
+Inferior horn
+Thyroid Cartilage => Thyroid cartilage
+Cricoid Cartilage => Cricoid cartilage
+Cricothyroid membrane
+Cricotracheal ligament
+Trachea
+## E5d | Cartilages of the larynx, posterior view | .05,.03,.98,.95
+Epiglottis
+Hyoid bone
+Thyroid Cartilage => Thyroid cartilage
+Cricoid Cartilage => Cricoid cartilage
+Trachea
+Corniculate cartilage
+Arytenoid cartilage
+Muscular process
+Vocal process
+## E5e | Joints of the larynx | 0,.02,1,.85
+Corniculate cartilage
+Arytenocorniculate joint
+Arytenoid cartilage
+Cricoarytenoid joint
+Cricothyroid joint
+Thyroid cartilage
+Cricoid cartilage
+## E5f | Ligaments and membranes of the larynx, sagittal section | 0,0,1,.83
+Fat in the pre-epiglottic space (pre-epiglottic body) => Fat of the pre-epiglottic space
+Hyoepiglottic ligament
+Epiglottis @.8,.11
+Hyoid bone
+Quadrangular (quadrate) membrane => Quadrangular membrane
+Subhyoid bursa
+Thyrohyoid membrane
+Thyroepiglottic ligament
+Cuneiform cartilage
+Corniculate cartilage
+Vestibular ligament
+Vocal ligament
+Arytenoid cartilage
+Cricovocal membrane
+Cricothyroid membrane
+Cricoid cartilage
+## E5g | The thyroid cartilage | 0,0,1,.92
+Superior cornu
+Superior tubercle
+Laminae
+Oblique line
+Laryngeal prominence (Adam's apple)
+Inferior cornu
