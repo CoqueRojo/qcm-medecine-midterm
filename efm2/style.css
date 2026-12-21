@@ -1521,6 +1521,7 @@ em.lt{font-style:normal;color:var(--bad);font-weight:600}
 .cw-x small{font:500 10.5px var(--sans);color:var(--muted)}
 .cw-x.s1{background:color-mix(in srgb,var(--cc) 16%,var(--card));border-color:var(--cc)}.cw-x.s1 small{color:var(--ink)}
 .cw-x.s2{opacity:.55;text-decoration:line-through}
+.cw-x.s3{background:color-mix(in srgb,var(--cc) 34%,var(--card));border-color:var(--cc)}.cw-x.s3 small{color:var(--ink)}
 .cw-mode{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;color:var(--muted)}
 .cw-mb{min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);font:600 13.5px var(--sans);cursor:pointer}
 .cw-mb.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
