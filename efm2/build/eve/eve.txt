@@ -1,0 +1,237 @@
+# The morning sheet (#/eve/<module>): what to know and the traps of each chapter, to read again the morning of the exam.
+# Written from the course summaries of the site (sum/*.js: exam radar, exam memo, traps, "in 3 lines"); nothing new.
+# "## <module>-<sub>-<chapter>" starts a chapter · "+ text" = must know · "! text" = trap · "*word*" = bold.
+# "@ <module>-<sub> | text" = a note under the part's title.
+# build.py checks that every number written here is in that chapter's summary, then writes efm2/eve.js.
+
+# ================= ANATOMY 3 =================
+## anat3-neuro-N1
++ *CNS* = cerebrum + brainstem + cerebellum + spinal cord. Cranial and spinal nerves = PNS.
++ *Meninges* = dura, arachnoid, pia. Myelin: oligodendrocytes in the CNS, Schwann cells in the PNS.
++ Plate → groove → tube; 3 vesicles → 5; the lumen of the tube becomes the ventricles.
++ Ventral (basal) plate = *motor*; dorsal (alar) plate = sensory.
+! Neuropores: *anterior ≈ day 25*, posterior ≈ day 27 (JAN23 key = day 25).
+! Cerebrum ≠ encephalon (the encephalon also has brainstem + cerebellum). The spinal cord is CNS, though outside the skull.
+
+## anat3-neuro-N2a
++ *Central sulcus* = frontal | parietal. *Lateral sulcus* = temporal | frontal + parietal.
++ *Insula* = at the bottom of the lateral sulcus.
++ Precentral gyrus = primary motor (frontal) · postcentral = sensory (parietal).
++ Falx = between the hemispheres · tentorium = cerebrum | cerebellum · Pacchioni = notch of the tentorium.
++ Left hemisphere = language in 92 %: Broca speaks, Wernicke understands. Right stroke → *left* weakness.
+! JAN23 Q49 red key says "central sulcus" for the insula: wrong, it is the *lateral* sulcus.
+! The cerebellum is not part of the cerebrum (= hemispheres + diencephalon).
+
+## anat3-neuro-N2b
++ *Corpus callosum*: rostrum, genu (front), body, *splenium (back)*.
++ *Fornix* = memory: hippocampus → mammillary bodies. Septum pellucidum = between fornix and corpus callosum.
++ Pallium (cortex) = grey. Grey = cortex + basal ganglia; white = centrum semiovale + capsules.
++ Corticospinal = voluntary, most fibres cross · extrapyramidal = involuntary.
+! Internal capsule = *medial* to the lentiform; external capsule = lateral, against the claustrum.
+! Commissures contain no grey matter.
+
+## anat3-neuro-N2c
++ 5 basal ganglia: caudate, putamen, pallidum, subthalamic nucleus, substantia nigra. *Never the thalamus*.
++ *Striatum* = caudate + putamen · *lentiform* = putamen + pallidum.
++ Role = fine-tuning of movement; dopamine at the input; nucleus accumbens = limbic (ventral striatum).
++ Head of caudate = *lateral* wall of the lateral ventricle. DBS target in Parkinson = *subthalamic nucleus*.
+! Striatum is NOT caudate + pallidum.
+! Substantia nigra (midbrain) and STN (diencephalon) are basal ganglia by function, not by place.
+
+## anat3-neuro-N3
++ Diencephalon = 4 parts around the 3rd ventricle: thalamus, hypothalamus, epithalamus, subthalamus.
++ *Thalamus* = lateral wall of V3, relays every sense *except smell* (LGB = vision, MGB = hearing); pulvinar = posterior.
++ *Hypothalamus* = floor of V3, homeostasis through the pituitary.
++ *Epithalamus* = habenula + *pineal* (melatonin in the dark), posterior wall of V3.
++ Subthalamic nucleus = extrapyramidal brake; lesion → hemiballismus (opposite side).
+! Pineal = epithalamus, NOT hypothalamus. The pons is brainstem, NOT diencephalon.
+! JAN23 Q39: hearing = medial geniculate body, NOT the pulvinar.
+
+## anat3-neuro-N4
++ Brainstem = midbrain (smallest) + pons (largest) + medulla, in the posterior fossa, in front of the cerebellum.
++ 10 cranial nerves leave it: all *except I and II*.
++ Midbrain: III in front (interpeduncular fossa), *IV behind* (the only dorsal one). V = side of the pons.
++ VI–VII–VIII at the pontomedullary junction (VII = cerebellopontine angle) · XII between pyramid and olive · IX–X–XI behind the olive.
++ Floor of the 4th ventricle = *rhomboid fossa* (facial colliculi). Pons ↔ cerebellum by the middle peduncle.
+! Thalamus, pulvinar, subthalamic nucleus = diencephalon, NOT brainstem.
+! The facial nerve is mixed, not "exclusively motor" (JAN23 red key looks wrong). Vagus → jugular foramen.
+
+## anat3-neuro-N5
++ Posterior fossa, behind the brainstem (V4 between them); from the *metencephalon*.
++ 2 hemispheres + *vermis* (joins the 2 cerebellar hemispheres). Primary fissure = anterior | posterior lobe.
++ Peduncles: superior = midbrain (output) · middle = pons (largest) · inferior = medulla.
++ White matter central (arbor vitae), grey peripheral. Purkinje cells = the only output; dentate = most lateral.
++ Archi- (balance, eyes) · paleo- · neocerebellum. Flocculonodular lesion → loss of balance.
+! 3 pairs of peduncles = *6* peduncles. 4 pairs of nuclei = 8, not 10.
+! Cerebellar signs are on the *same side* as the lesion. "Novocerebellum" does not exist.
+
+## anat3-neuro-N6
++ Adult cord ends at the *L1/L2 disc* (S1 in the fetus, L3 at birth) → cauda equina below.
++ 2 enlargements: cervical (C4–T1) and lumbar. Conus medullaris → filum terminale → Co1. 31 pairs of nerves.
++ Grey = central butterfly, white = peripheral.
++ CSF = subarachnoid space · fat + veins = epidural space. Spinal arteries from the vertebral artery.
+! The cavity of the cord is the central canal, NOT the 4th ventricle.
+! L1/L2 disc for the adult (CC key), NOT S1 or L3.
+
+## anat3-neuro-N7
++ Lateral → 3rd ventricle = *foramen of Monro* · 3rd → 4th = *aqueduct* · 4th → subarachnoid = Magendie + Luschka.
++ CSF made by the choroid plexus (400–600 mL/day), 150 mL present, renewed 4–5×/24 h.
++ Absorbed by the *arachnoid granulations* → superior sagittal sinus.
++ No plexus in the frontal and occipital horns and the aqueduct. Lumbar puncture at L3–L4 or L4–L5.
+! Monro, NOT the aqueduct, links lateral and 3rd ventricles.
+! The choroid plexus makes CSF; it does NOT absorb it. Temporal horn = largest horn.
+
+## anat3-neuro-N9
++ Brain = 2 *internal carotids* (front) + 2 *vertebrals* (back) → basilar → 2 PCAs.
++ Circle of Willis = AComm, PComm, ACA, PCA (+ ICA), around the optic chiasm.
++ Territories: *ACA = leg* · *MCA = face, arm, speech* · *PCA = vision*. Cerebellum = vertebrobasilar.
++ Aphasia + right face/arm weakness → *left MCA*.
++ Cord: 1 anterior spinal artery (front 2/3) + 2 posterior (back 1/3). All veins end in the internal jugular.
+! The basilar and the callosomarginal are NOT part of the circle. NOT the external carotids.
+
+## anat3-neuro-N10a
++ Voluntary movement = *pyramidal* tract (NOT lemniscal, NOT extrapyramidal).
++ Starts in area 4 (Betz cells, layer V) → *posterior limb* of the internal capsule → peduncle → pons → pyramid.
++ *90 %* cross at the bulbospinal junction → lateral CST; the anterior CST crosses later, segment by segment.
++ Corticobulbar = *genu* of the capsule → motor nuclei of III to XI.
++ UMN = spastic, brisk reflexes, Babinski · LMN = flaccid, wasting, fasciculations.
+! Central facial palsy *spares the forehead*; peripheral does not.
+
+## anat3-neuro-N10b
++ Extrapyramidal = automatic tone, balance, posture (basal ganglia, cerebellum, brainstem nuclei).
++ Crossed tracts: *rubrospinal + tectospinal* (midbrain). Vestibulo-, reticulo-, olivospinal stay on the same side.
++ Parkinson = dopamine ↓ from the substantia nigra.
++ Medial reticulospinal (pons) ↑ tone · lateral (medulla) ↓ tone. C1–C4 lesion = tetraplegia + breathing risk (phrenic C3–C5).
+! GABA = the main inhibitory neurotransmitter (one slide says dopamine).
+! Never asked yet: expect the 5 tracts and Parkinson.
+
+## anat3-neuro-N11
++ 3 neurons: dorsal root ganglion → cord or medulla (crosses) → thalamus *VPL* → postcentral gyrus.
++ *DCML* (fine touch, vibration, proprioception): Goll + Burdach, crosses in the *medulla* as the medial lemniscus.
++ *Spinothalamic* (pain, temperature, crude touch) crosses at once in the *cord* = extra-lemniscal pathway.
++ Gracilis = lower limb (below T6), cuneatus = T6 and above. Posterior spinocerebellar = lower limb.
++ Brown-Séquard: same side DCML + motor loss · opposite side pain and temperature.
+! "All ascending tracts cross" = false: the spinocerebellar tracts stay on the same side.
+! Medial lemniscus relay = VPL, NOT the pulvinar; hearing = *lateral* lemniscus.
+
+## anat3-neuro-N12
++ PNS = 12 cranial + 31 spinal nerves. Somatic = 1 motor neuron, autonomic = 2.
++ III (midbrain): most eye muscles + levator · IV crosses: superior oblique · VI (pons): lateral rectus.
++ Chiasm: only nasal fibres cross → pituitary tumour = *bitemporal hemianopia*.
++ V1 superior orbital fissure · V2 foramen rotundum · *V3 foramen ovale*.
++ Plexuses: phrenic C3–C5 · brachial C5–T1 · sciatic L4–S3. Sympathetic T1–L2 (ACh then NE) · parasympathetic III, VII, IX, X, S2–S4 (ACh + ACh).
+! Trochlear = eye *down and in* (one slide says "upward").
+! Light → nerve signal = photoreceptors, NOT ganglion cells. Horner = ptosis, miosis, no sweating.
+
+@ anat3-ent | ENT of Pr Hajij: the thyroid, the ear, the larynx, the pharynx and the nose.
+## anat3-ent-E1
++ Thyroid = median, unpaired, *infrahyoid*, *endocrine*; isthmus on tracheal rings 2–4.
++ *Right* recurrent nerve: in front of the inferior thyroid artery · *left*: from below the aortic arch, behind it.
++ Surgery risks (behind) = recurrent nerves + parathyroids (→ tetany).
++ Superior thyroid artery = 1st branch of the external carotid · inferior = thyrocervical trunk.
++ Middle vein → IJV · inferior veins → left brachiocephalic, NOT satellite of an artery.
+! "The right recurrent nerve arises below the aortic arch" = false (that is the left).
+! Recurrent = branch of X, NOT IX. Behind the thyroid = pharynx + oesophagus.
+
+## anat3-ent-E2
++ External canal = 25 × 8 mm, S-shaped: *outer 1/3 cartilage* (hairs, wax glands), *inner 2/3 bone*.
++ Lobule = skin fold without cartilage.
++ Both arteries (superficial temporal, posterior auricular) from the external carotid.
+! Any option "2/3 cartilaginous" or "entirely cartilaginous" is false. Glands in the *outer* part.
+! Ramsay Hunt = shingles of the geniculate ganglion: blisters in the concha + facial palsy.
+
+## anat3-ent-E3
++ 6 walls: roof = tegmen · floor = jugular bulb · front = carotid + tube · back = mastoid · medial = labyrinth · lateral = eardrum.
++ Medial wall: promontory, oval + round windows, facial canal.
++ Joints = *incudo-malleolar + incudo-stapedial*. Tensor tympani (V3), stapedius (VII).
++ Eustachian tube = *osseo-cartilaginous*, in the anterior wall, opens on swallowing.
++ Eardrum layers: cutaneous, fibrous, mucosal.
+! Medial wall is NOT the mastoid wall. No "malleo-stapedial" joint. Tube NOT fibro-cartilaginous.
+! Oval window = vestibular (stapes); *round window = cochlear*.
+
+## anat3-ent-E4
++ Bony labyrinth (perilymph) houses the membranous labyrinth (*endolymph*). Only 2 fluids.
++ Cochlea (2½ turns) = hearing, Corti in the *cochlear duct* · utricle + saccule = gravity · canals = rotation.
++ Scala vestibuli *above*, scala tympani *below*. Canals open into the utricle (5 openings).
++ Internal acoustic meatus carries *both* branches of VIII.
+! Utricle and saccule are membranous, NOT bony. Corti is in the membranous cochlea, NOT the bony one.
+! The inner ear does hearing AND balance.
+
+## anat3-ent-E5
++ Larynx = median, C4–C6, 4.5 cm, middle of the visceral sheath.
++ 9 cartilages: thyroid, cricoid (C6, the only full ring), epiglottis + pairs of arytenoids, corniculates, cuneiforms.
++ Arytenoid articulates with the *cricoid*; vocal process in front, muscular process on the side.
++ 2 joints: crico-arytenoid (opens/closes the glottis) and crico-thyroid (tension).
++ Functions: phonation, breathing, protection, deglutition.
+! NOT the hyoid, NOT the septal cartilage. Levels C4–C6, NOT C1–C6.
+
+## anat3-ent-E6
++ *Posterior crico-arytenoid* = the only opener ("safety muscle").
++ *Cricothyroid* = the only tensor, the only one on the external laryngeal nerve; all others = recurrent nerve.
++ Closers: lateral crico-arytenoid, arytenoid, superior + inferior thyro-arytenoid.
++ Internal superior laryngeal nerve = sensation *above* the cords; recurrent = below.
++ 3 floors: supraglottis, glottis, infraglottis. Vocal cords: squamous epithelium, no lymphatics.
+! Extrinsic muscles are both elevators AND depressors.
+
+## anat3-ent-E7
++ Pharynx = 12–14 cm, skull base → C6. Naso (adenoids, tube opening) · oro (palatine + lingual tonsils) · laryngo (piriform fossae).
++ 3 constrictors + 3 longitudinal muscles, all on *X* except *stylopharyngeus (IX)*; soft palate on X except *tensor veli palatini (V3)*.
++ Elevators = stylo-, salpingo-, palatopharyngeus.
++ Swallowing: stage 1 voluntary, stages 2 and 3 involuntary.
+! Palatine tonsils are NOT in the nasopharynx. Foreign bodies lodge in the piriform fossa.
+
+## anat3-ent-E8
++ Septum = perpendicular plate of the ethmoid + vomer + septal cartilage (NOT palatine).
++ Superior + middle conchae = ethmoid · inferior concha = its own bone.
++ Superior meatus: posterior ethmoid · *middle meatus: anterior ethmoid, maxillary, frontal* · inferior: nasolacrimal duct.
++ Sphenoid → spheno-ethmoidal recess. Nosebleeds = Little's area (both carotids).
+! A meatus lies *under* its concha: middle meatus = between middle and inferior conchae.
+
+@ anat3-mx | Only the chapters of the final (F4, F5a, F5b, O4, O5, O6): F1–F3 and O1–O3 are not on it.
+## anat3-mx-F4
++ 4 channels: inferior, middle, superior meatus + spheno-ethmoidal recess.
++ *Middle meatus* = frontal, maxillary, anterior + middle ethmoid · superior = posterior ethmoid · recess = sphenoid · inferior = nasolacrimal duct.
++ Maxillary sinus = the largest: roof = orbit floor, floor = alveolus (tooth roots → sinusitis).
++ Sphenoid sinus: pituitary above, cavernous sinus beside.
+! Middle meatus is between the middle and inferior conchae, NOT superior and middle.
+! Frontal sinuses = in the frontal bone above the orbits, NOT on the sides of the nasal cavity.
+
+## anat3-mx-F5a
++ Parotid duct opens opposite the *upper 2nd molar*. Floor of the mouth = *mylohyoid*; roof = hard + soft palate.
++ Tongue, anterior 2/3: touch = lingual (V3), taste = chorda tympani (VII) · posterior 1/3: IX · base: X.
++ Motor: *XII* for all except the *palatoglossus (X)*.
++ Protrusion = genioglossus · retraction = styloglossus + hyoglossus.
+! The lingual nerve gives touch, NOT taste. XII palsy: the tongue deviates to the *weak* side.
+
+## anat3-mx-F5b
++ Hard palate = palatine processes of the maxillae + horizontal plates of the palatines.
++ Tensor veli palatini = V3; the other 4 palate muscles = pharyngeal plexus.
++ Parotid = purely serous · submandibular = mixed, serous more · sublingual = mixed, mucous more.
++ Parotid secretion: *IX → otic ganglion*. Submandibular + sublingual: *VII → chorda tympani* → submandibular ganglion.
++ Stensen duct: crosses masseter, pierces buccinator, opens at the upper 2nd molar. Wharton → sublingual papilla.
+! The facial nerve crosses the parotid but gives it NO secretory fibres.
+! Submandibular is NOT purely mucous.
+
+## anat3-mx-O4
++ *LR6 SO4*, all the rest III.
++ SO: intorsion, down, out · IO: extorsion, up, out · SR and IR also adduct.
++ III palsy = eye *down and out* · VI palsy = eye turned in · IV palsy = diplopia looking down.
++ Nasal fibres cross at the chiasm. Chiasm = *bitemporal* hemianopia · tract or radiation = opposite half of both fields.
+! The superior oblique *depresses*, the inferior oblique elevates; both abduct.
+! The abducens nucleus is in the pons, NOT the midbrain.
+
+## anat3-mx-O5
++ Light reflex: *II → pretectal → both Edinger-Westphal → III* → ciliary ganglion → sphincter (direct + consensual).
++ Corneal reflex: *V1 in → VII out*, both eyes blink.
++ Near response = lens + pupil + convergence, through the cortex.
++ III nucleus = midbrain · VI nucleus = pons · IV crosses.
+! Only the lit eye fails to constrict → fault in its *III*, not its II.
+! Left trochlear nucleus lesion → *right* superior oblique palsy.
+
+## anat3-mx-O6
++ Ophthalmic artery = 1st branch of the ICA, through the *optic canal*. Central retinal artery enters the nerve 13 mm behind the globe.
++ Superior ophthalmic vein → SOF → cavernous sinus.
++ Blowout: *floor* breaks first, then medial wall; lateral = strongest.
++ Glaucoma = high eye pressure damages the optic nerve · papilloedema = high intracranial pressure.
+! Ptosis = III (levator), NOT VII; a VII palsy leaves the eye open.
+! Dry eye = tears (VII, blinking), NOT aqueous humour.
