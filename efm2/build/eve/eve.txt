@@ -235,3 +235,289 @@
 + Glaucoma = high eye pressure damages the optic nerve · papilloedema = high intracranial pressure.
 ! Ptosis = III (levator), NOT VII; a VII palsy leaves the eye open.
 ! Dry eye = tears (VII, blinking), NOT aqueous humour.
+
+# ================= VITAL FUNCTIONS & FIRST AID =================
+@ vf-vf | Raised ICP (A), circulation and shock (B), breathing (C), digestive (E), endocrine (F), renal (G).
+## vf-vf-A1
++ Normal ICP *5–15 mmHg*; raised ≥ 20 mmHg.
++ Brief harmless rises: movement, position, pain, fever, coughing, straining.
++ CSF made by the *choroid plexus*, absorbed by the arachnoid granulations; 500 mL/day made, ≈ 150 mL present.
+! "The granulations produce CSF" = false. Hypotension is NOT a cause of a transient ICP rise.
+
+## vf-vf-A2
++ *Monro–Kellie*: the skull = a fixed volume; brain, blood and CSF shift, the total cannot grow.
++ CSF and venous blood compensate first. More blood → less CSF.
++ The pressure–volume curve is *not linear*: flat, knee, then nearly exponential.
+! A normal ICP does not mean reserve: at the knee, the next millilitre is dangerous.
+
+## vf-vf-A3
++ *CPP = MAP − ICP*. *MAP = DBP + ⅓ (SBP − DBP)*.
++ Autoregulation keeps CBF constant for CPP *60–160 mmHg*; outside it, CBF follows CPP linearly.
++ CPP > 160 → hypertensive encephalopathy. CO₂ ↑ → vasodilation → ICP ↑.
+! Normal ICP + low blood pressure can still starve the brain. MAP is NOT (SBP + DBP) / 2.
+
+## vf-vf-A4
++ *Vasogenic* = leaky BBB (tight junctions) · *cytotoxic* = cells damaged, Na⁺/K⁺ pump fails.
++ *Interstitial* = CSF across the ependyma (hydrocephalus) · *osmotic* = osmolarity mismatch (fast correction of high Na⁺).
++ Hydrocephalus on CT: big ventricles, effaced sulci.
+! Hepatic failure and Reye syndrome → *cytotoxic*, NOT vasogenic.
+
+## vf-vf-A5
++ Raised ICP → CPP falls → ischaemia, tissue death, herniation.
++ Signs: seizures, altered mental status, irregular respiration, papilloedema.
++ *Cushing triad* = ↑ BP + *bradycardia* + irregular respiration.
++ CN VI palsy = early, false localising · dilated pupil (CN III) = uncal herniation, late and urgent.
+! Low blood pressure and lower-limb oedema are NOT signs of raised ICP. Septic shock is NOT a cause.
+
+## vf-vf-A6
++ DO: mannitol, hypertonic saline, propofol coma, acetazolamide, head of bed > 30°, surgery for a haematoma, anticonvulsants.
++ Monitors: transcranial Doppler, ventricular drain, ultrasound of the optic nerve sheath.
+! NOT hypoventilation (CO₂ ↑ → ICP ↑), NOT hypotonic fluids, NOT strict supine, NOT a shunt for a subdural haematoma.
+! Steroids help only *vasogenic* oedema (tumours). Hyperventilation *decreases* CBF.
+
+## vf-vf-B1
++ *Shock* = O₂ delivery too low for the cells, NOT "a low blood pressure".
++ DO₂ = CO × CaO₂ ≈ 1000 mL/min; VO₂ ≈ 250 mL/min. CO 5 L/min.
++ Veins hold ≈ ⅔ of the blood. Arterioles = resistance · capillaries = exchange · veins = capacitance.
+! Shock can have a normal blood pressure.
+
+## vf-vf-B2
++ CO = HR × SV; determinants: *heart rate, preload, contractility, afterload*.
++ Haemorrhage: ↓ venous return → ↓ preload → ↓ SV → ↓ CO.
++ Frank–Starling = moving along the curve; contractility = shifting the curve. Higher afterload → lower CO.
+! In haemorrhage the heart rate goes *up*. Respiratory rate is NOT a determinant of CO.
+
+## vf-vf-B3
++ Venous return ∝ Psf − RAP (Psf ≈ 7 mmHg). CO = where the cardiac and vascular curves cross.
++ Sympathetic: CO ↑, CVP ↓ · heart failure: CO ↓, CVP ↑.
+! A stronger heart *lowers* the CVP. Fluids in a failing heart → pulmonary oedema.
+
+## vf-vf-B4
++ MAP = CO × SVR. Early haemorrhage: CO ↓, SVR ↑↑, MAP normal.
++ Septic shock: SVR ↓↓, CO often ↑. Normal SvO₂ 70–75 %; low flow → low SvO₂.
+! A normal or high SvO₂ does NOT exclude shock: think sepsis.
+
+## vf-vf-B5
++ Shock acidosis = anaerobic metabolism → *lactic acid* (> 2 mmol/L); ≈ 2 ATP per glucose.
++ Compensation: baroreceptors → sympathetic vasoconstriction; RAAS + ADH keep salt and water → *oliguria*.
++ Hypotension (MAP < 65) is a *late* sign.
+! NOT ketoacids, NOT polyuria. Normal BP + high lactate = compensated shock.
+
+## vf-vf-B6
++ Hypovolaemic: CO ↓, CVP ↓, SVR ↑ · cardiogenic: CO ↓, CVP ↑, SVR ↑ · *only distributive has a low SVR*.
++ Hypovolaemia: tachycardia, hypotension, *cold* extremities, thirst, oliguria.
++ Cardiogenic causes: muscle (MI), rhythm (AV block), mechanics (valve, septum).
+! Cardiogenic vs obstructive: same numbers; crackles = cardiogenic, clear lungs = tamponade or tension pneumothorax.
+
+## vf-vf-B7
++ Distributive: SVR ↓, CO often ↑, warm skin early; most common = *sepsis*.
++ Obstructive: tamponade, massive PE, tension pneumothorax → remove the obstacle.
++ Anaphylaxis: *adrenaline IM (thigh)* at once, remove the allergen.
+! Tamponade = obstructive, NOT cardiogenic. MI = cardiogenic, NOT obstructive.
+
+## vf-vf-B8
++ *V-I-P* = Ventilate, Infuse, Pump.
++ Noradrenaline ↑ SVR · dobutamine ↑ contractility · adrenaline both.
++ Monitor: arterial line, CVP, echo, lactate, SvO₂, ABG. Support buys time; only fixing the cause stops shock.
+! Cardiogenic shock: cautious fluids, NOT large boluses. Dobutamine is NOT the vasoconstrictor.
+
+## vf-vf-C1
++ 4 links: pump, airways/alveoli, blood, control. PaO₂ ≈ 95, PaCO₂ ≈ 40 mmHg.
++ Pump failure → *PaCO₂ ↑* (hypoventilation) · alveolar failure → PaO₂ ↓ with a high A–a gradient.
++ Blood failure (anaemia, CO, shock) → hypoxia with normal lungs.
+! The same SpO₂ can hide very different problems.
+
+## vf-vf-C2
++ Inspiration: pleural −5 → −8 cmH₂O; quiet expiration is *passive*.
++ Compliance ≈ 200 mL/cmH₂O: *high in emphysema*, low in fibrosis, ARDS, oedema.
++ Surfactant = *type II* cells, lowers surface tension.
+! Emphysema fills easily; the problem is emptying. Obesity = stiff chest wall, normal lungs.
+
+## vf-vf-C3
++ R ∝ L / r⁴: radius ÷ 2 → resistance *× 16*; length × 2 → × 2 only.
++ Vagus (M3) → bronchoconstriction (ipratropium blocks it) · β2 → bronchodilation.
++ Higher lung volume → lower resistance.
+! Laminar flow in small airways, turbulent in the trachea. A silent chest in asthma = too little air.
+
+## vf-vf-C4
++ V̇E = R × VT = 7.5 L/min · V̇A = R × (VT − 150) = 5.25 L/min.
++ PiO₂ = 0.21 × (760 − 47) ≈ 150 mmHg (NOT 160).
++ Hypoventilation: PAO₂ 80, PACO₂ 60, A–a gradient normal.
+! Fast shallow breaths fill the dead space: normal V̇E does NOT mean normal V̇A.
+
+## vf-vf-C5
++ Fick: transfer ∝ A × D × ΔP / T. CO₂ diffuses ≈ 20× faster → diffusion problem = hypoxaemia first.
++ V/Q apex ≈ 3, base ≈ 0.6. Shunt (V/Q = 0) responds poorly to O₂; low V/Q improves with O₂.
++ Dead space (V/Q = ∞) = pulmonary embolism.
+! PE = dead space, NOT shunt. Zone 1 = apex, zone 3 = base.
+
+## vf-vf-C6
++ O₂: 98 % on Hb. Right shift: ↑T, ↑PCO₂, ↑2,3-DPG, ↓pH (CADET).
++ CO₂: 70 % HCO₃⁻, 20 % carbamino, 10 % dissolved.
++ Control: central + peripheral chemoreceptors → medulla, pons → muscles. Main drive = *CO₂*.
++ Metabolic acidosis → Kussmaul breathing, PaCO₂ ↓.
+! CO poisoning: SpO₂ falsely normal → 100 % O₂. COPD retainers: aim 88–92 %.
+
+## vf-vf-C7
++ *Stridor* = upper airway · *wheeze* = lower airways. Tachypnoea: RR > 20/min.
++ TLC ≈ 6 L · VC = IRV + VT + ERV · *FRC = ERV + RV* · IC = VT + IRV.
++ RV, FRC, TLC not measurable by simple spirometry. ETCO₂ 35–45 mmHg = ventilation.
+! FRC is NOT ERV + VT. SpO₂ says nothing about CO₂.
+
+## vf-vf-C8
++ Hypoxaemia: SaO₂ < 90 % ≈ PaO₂ 60 mmHg. Hypercapnia: PaCO₂ > 45.
++ *PAO₂ ≈ 150 − PaCO₂/0.8*; A–a normal < 10–15 mmHg.
++ Normal A–a = hypoventilation or altitude · increased = V/Q, shunt, diffusion. No response to O₂ = *shunt*.
+! Divide PaCO₂ by 0.8 first: with 40 you subtract 50, not 40.
+
+## vf-vf-C9
++ Obstruction: ↓ FEV₁/FVC, ↑ RV and FRC · restriction: ↓ TLC, ratio normal or ↑.
++ Reversibility ≥ 12 % and ≥ 200 mL → asthma. SpO₂ target 92–96 % (retainers 88–92 %).
+! Asthma with a normal or rising PaCO₂ = fatigue → escalate.
+
+## vf-vf-E1
++ Thirst: osmolarity +1–2 % or blood volume −12–15 %.
++ Lateral hypothalamus = appetite · ventromedial = satiety.
++ Coeliac → stomach, liver, pancreas · SMA → small bowel + right colon · IMA → left colon.
+! Thirst is far more sensitive to osmolarity than to volume.
+
+## vf-vf-E2
++ Liver damage = ALT, AST · biliary = GGT, ALP, bilirubin · *true function = PT and albumin*.
++ Amylase rises first (2–12 h) but *lipase* is the better test (normal in 8–14 d).
++ Common bile duct stone → MRCP.
+! Enzyme level = severity of damage, NOT how well the liver works.
+
+## vf-vf-E3
++ *Acetaminophen* = No. 1 cause of drug-induced liver injury and of ALF; remove the drug fast.
++ *NAC* = antidote for all at risk: ↓ NAPQI, repletes glutathione, oral and IV.
++ Other causes: viral hepatitis, shock, autoimmune hepatitis, herbal supplements (NOT brain injury).
++ ALF brain oedema: glutamine → astrocyte swelling + leaky BBB + vasodilation (↑ CBF).
+! NOT vasoconstriction or ↓ CBF. NAC is NOT only for a late stage.
+
+## vf-vf-E4
++ Acute mesenteric ischaemia = small bowel + right colon; *pain out of proportion* to the exam.
++ First imaging = *CT angiography*. No necrosis → endovascular · necrosis → resection.
++ Pancreatitis: 80 % alcohol or gallstones (gallstones slightly more). Biliary obstruction → ERCP.
+! A soft belly does NOT rule out early AMI.
+
+## vf-vf-F1
++ Anterior pituitary: TSH, ACTH, FSH/LH, prolactin, GH · posterior: ADH, oxytocin, *made in the hypothalamus*.
++ ADH ↑: high osmolality, low volume, low BP, angiotensin II, pain, nausea · ADH ↓: ANP, ethanol.
++ ADH inserts AQP2 in the collecting duct. GH acts through IGF-1.
+! Alcohol *lowers* ADH. Hypoglycaemia releases GH; glucose blocks it.
+
+## vf-vf-F2
++ Glomerulosa → aldosterone · fasciculata → cortisol · reticularis → androgens · medulla → catecholamines.
++ Aldosterone keeps Na⁺ and water, loses K⁺ and H⁺. Cortisol raises glucose and holds BP.
+! Hyperkalaemia directly stimulates aldosterone; ANP inhibits it.
+
+## vf-vf-F3
++ Adrenal crisis = refractory hypotension, looks like septic shock; often *no reflex tachycardia*.
++ Labs: Na⁺ ↓, K⁺ ↑, glucose ↓.
++ First hour: send cortisol + ACTH, *give hydrocortisone* without waiting.
+! Chronic steroid use is a cause, NOT a protection.
+
+## vf-vf-F4
++ α = glucagon · β = insulin · δ = somatostatin (inhibits both).
++ Insulin: glucose into cells, glycogen made, gluconeogenesis and lipolysis blocked → fewer ketones.
++ Glucagon: gluconeogenesis + glycogenolysis ↑, glycolysis inhibited.
+! Insulin does NOT stimulate gluconeogenesis.
+
+## vf-vf-F5
++ DKA = hyperglycaemia + ketones + acidosis; cells starve despite high glucose.
++ Serum K⁺ high but *whole-body K⁺ low*. Kussmaul breathing, fruity odour.
++ Treat: IV insulin, water and salt, electrolytes; avoid hypokalaemia and cerebral oedema.
+! Counter-regulatory hormones (cortisol, glucagon, adrenaline, GH) push glucose even higher.
+
+## vf-vf-F6
++ Storm: HR > 140, fever > 41 °C; high-output failure, AF, coma.
++ Drugs: β-blocker · PTU/methimazole (synthesis) · *dexamethasone (T₄ → T₃)* · iodine (release). Cool aggressively.
++ Triggers: iodine contrast, surgery, infection, neck trauma, noncompliance.
+! Dexamethasone blocks conversion, NOT synthesis. Iodine triggers AND treats.
+
+## vf-vf-G1
++ Renal blood flow = *20 %* of CO. Glomerulus = capillaries between two arterioles.
++ For filtration: Pgc ≈ 60 mmHg · against: Bowman hydrostatic + capillary oncotic.
++ GFR 120 (women) / 130 (men) mL/min/1.73 m², ≈ 180 L/day, measured by clearance (creatinine).
+! Capillary oncotic pressure *opposes* filtration.
+
+## vf-vf-G2
++ *Granular cells* make renin; macula densa senses NaCl (NKCC2). Autoregulation 80–180 mmHg.
++ Angiotensin II constricts the *efferent* > afferent → GFR kept.
++ Dilators: prostaglandins, kinins, ANP, NO.
+! Renin NOT from the macula densa. ANP is a dilator.
+
+## vf-vf-G3
++ Na⁺: *65 % proximal* · 25 % loop · 5 % distal · 3 % collecting. 90 % of HCO₃⁻ proximal.
++ Furosemide → loop (NKCC2) · thiazides → distal tubule · amiloride → ENaC.
++ Aldosterone = sodium · ADH = water. 99 % of water reabsorbed.
+! Most Na⁺ is NOT taken back in the collecting duct.
+
+## vf-vf-G4
++ Oliguria < 500 mL/24 h (< 0.5 mL/kg/h) · anuria < 100 mL/24 h.
++ *KDIGO 1*: creatinine 1.5–1.9 × or + > 0.3 mg/dL, or urine < 0.5 for 6–12 h.
++ *Prerenal* (40–55 %): haemorrhage, diarrhoea, overdiuresis, hypoalbuminaemia, cirrhosis, septic shock.
++ Intrinsic: ischaemic/septic ATN (commonest), haemoglobin, myoglobin, NSAIDs, ACE inhibitors.
++ Postrenal: bladder neck (commonest), retroperitoneal fibrosis, tumours, calculi.
+! One blocked ureter + two healthy kidneys = NO AKI. Hepatic failure is NOT postrenal.
+
+## vf-vf-G5
++ Distant organs: lung, heart, brain, liver, intestine, immune system.
++ Signs: oedema, *weight gain*, low urine output, confusion, anasarca, tachycardia.
++ No drug treats AKI; diuretics only for overload.
++ Dialysis: refractory overload · uraemic pericarditis · severe electrolytes · acid–base.
++ K⁺ ↑, phosphate ↑, *Ca²⁺ ↓*, acidosis.
+! NOT weight loss. Oliguria alone is NOT a dialysis indication.
+
+@ vf-fa | First Aid: the 8 lectures.
+## vf-fa-FA1
++ *3 Cs* = Check, Call, Care · *ABC* = Airway, Breathing, Circulation.
++ Aims: preserve life, prevent worsening, promote recovery (NOT definitive treatment).
++ Safety order: first aider → casualty → bystander. EMS Morocco = *15*.
++ Road accident: warn traffic on both sides, engines off, no smoking; leave a car on its side.
+! Care first, then call: choking, life-threatening bleeding, unresponsive child or baby. Unresponsive adult: call first.
+
+## vf-fa-FA2
++ Order: responsiveness → airway → breathing → recovery position.
++ Open the airway: head tilt, chin lift, remove a foreign object. Look, Listen, Feel.
++ *Recovery position* = unconscious AND breathing. Pregnant woman: left side.
++ Obstruction: anatomical (tongue) or mechanical (object).
+! Neck injury possible → *jaw thrust*, NO head tilt. Compressions do NOT open the airway.
+
+## vf-fa-FA3
++ Partial: *encourage coughing* · complete (can't speak or breathe): 5 back blows, then 5 abdominal thrusts.
++ Infant: 5 back blows + 5 chest thrusts · pregnant or obese: chest thrusts.
++ Unconscious → call 15 + CPR.
+! JAN23 key puts "hands clutching the throat" in partial choking; the slide gives it for complete.
+
+## vf-fa-FA4
++ Order: gloves → call → *direct pressure* → packing → tourniquet.
++ Tourniquet: just *above* the wound, never on a joint; band 7.5–10 cm; tighten until it stops, note the time.
++ Tourniquet risks: hyperkalaemia, kidney failure, metabolic acidosis. > 25% blood volume lost → shock.
+! "Below the injury" and "on the joint" are false. "Indirect pressure" is NOT in the key.
+
+## vf-fa-FA5
++ Unresponsive + abnormal breathing (gasping) = cardiac arrest. If in doubt, start CPR.
++ Depth *5–6 cm*, rate *100–120/min*, full recoil, firm surface, don't lean.
++ Chain: call → CPR → defibrillation. Each minute without CPR: survival − ~10%.
+! NOT one hand, NOT 80–100/min; hands-only CPR is allowed.
+
+## vf-fa-FA6
++ *30 : 2*, one breath ≈ 1 s, swap rescuers every 5 cycles ≈ 2 min.
++ Shockable = VF, pulseless VT · not shockable = asystole, PEA.
++ After a shock (or no shock): CPR 2 min, then the AED re-analyses. Pads never touching.
+! Endotracheal tube is NOT first aid. JAN23 "no shock advised" key = check breathing.
+
+## vf-fa-FA7
++ Trauma ABCDE: A + cervical spine · C + haemorrhage control · E + keep warm.
++ Pulse felt: radial 80 · femoral 70 · carotid 60 mmHg.
++ Hidden blood: chest, abdomen, retroperitoneum, thigh, outside.
++ Helmet off with 2 rescuers, neck held in line from below.
+! Neck pain or tingling during helmet removal = stop. New lecture, never asked yet.
+
+## vf-fa-FA8
++ Splint: joint above + joint below; check circulation before and after.
++ *RICE* (key): Rest, Immobilise, Compression, Elevation.
++ Amputated part: moist dressing → watertight bag → bag of ice-water.
++ Chemical burn: water ≥ 10 min · burn: cool ~30 min, rings off.
+! Never neutralise a chemical. Never put the part directly on ice.
