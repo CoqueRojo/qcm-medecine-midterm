@@ -2093,8 +2093,8 @@ const EFM2 = (() => {
     } catch (e) { }
   }
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') pullAccount();
-    else if (_ac && USER && USER.uid) { clearTimeout(_ac); _ac = null; pushAccount(); }   // phone locked, tab changed: save now
+    if (document.visibilityState === 'visible') { pullAccount(); ping(); }
+    else { ping(true); if (_ac && USER && USER.uid) { clearTimeout(_ac); _ac = null; pushAccount(); } }   // phone locked, tab changed: save now
   });
   function showMe() {
     const b = $('#me'); if (!b) return;
@@ -2107,7 +2107,7 @@ const EFM2 = (() => {
       if (!b.dataset.c) { b.dataset.c = 1; b.classList.add('ask'); b.insertAdjacentHTML('beforeend', `<em>${IC.out}Sign out?</em>`); setTimeout(() => { if (b) { b.dataset.c = ''; showMe(); } }, 3500); return; }
       if (USER.guest) { try { localStorage.removeItem('efm2-guest'); } catch (e) { } USER = null; showMe(); return loginView(); }
       clearTimeout(_ac);
-      pushAccount().finally(() => { forgetDevice(); window.EFM2Account.signOut(); });
+      ping(true); PR.start = Date.now(); pushAccount().finally(() => { forgetDevice(); window.EFM2Account.signOut(); });
     };
     const sb = $('#savebtn'); if (sb) { sb.hidden = !USER.uid; sb.onclick = saveNow; }
   }
@@ -2151,6 +2151,45 @@ const EFM2 = (() => {
     }, e => { authErr = e; if (!USER) loginView(signInError(e)); });
   }
 
+  /* ---------- who is online (SAM, 21 Dec 2026): each signed-in person leaves a small note presence/<uid>
+     (name, page, device, time) about once a minute while the site is in front; only the site owner may read them.
+     A note older than 2.5 min, or marked off (app sent to the background, signed out), means the person has left. ---------- */
+  const PR = { last: 0, t: null, start: Date.now(), wait: 0 };
+  const ONLINE_MS = 150000;
+  const device = () => { const u = navigator.userAgent || ''; return /iPad|Tablet/i.test(u) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) || (/Android/i.test(u) && !/Mobi/i.test(u)) ? 'tablet' : /Mobi|iPhone|iPod|Android/i.test(u) ? 'phone' : 'computer'; };
+  function whereNow() {
+    const [a, b, c, d, e] = location.hash.replace(/^#\/?/, '').split('/').map(x => { try { return decodeURIComponent(x || ''); } catch (_) { return x || ''; } });
+    const mt = id => modMeta(id).short || modMeta(id).title || id;
+    const st = (m, x) => { const z = subsOf(m).find(y => y.id === x); return z ? z.title : x; };
+    try {
+      if (a === 'q' && SESS && SESS.mod) return `QCM · ${mt(SESS.mod)} · ${SESS.done ? 'results' : 'question ' + ((SESS.i || 0) + 1) + '/' + (SESS.ids || []).length}`;
+      if ((a === 's3' || a === 'm') && b) {
+        const part = { exam: 'Prof questions', summary: 'Course summary', practice: 'AI questions', cases: 'Clinical cases', td: 'TD cases' }[d] || '';
+        let w = mt(b) + (c ? ' · ' + st(b, c) : '') + (part ? ' · ' + part : '');
+        if (e && DATA[b]) w += ' · ' + e + ' ' + (d === 'summary' ? sumTitle(b, c, e) : chapter(DATA[b], e).t);
+        return w;
+      }
+      if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
+      if (a === 's3') return 'Semester 3';
+      return { stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', online: 'Who is online' }[a] || 'Home';
+    } catch (_) { return a || 'Home'; }
+  }
+  // off = the person is leaving (phone locked, other tab, signed out)
+  function ping(off) {
+    const A = window.EFM2Account;
+    if (!USER || !USER.uid || !A || !A.ping || Date.now() < PR.wait) return;
+    if (!off && document.visibilityState === 'hidden') return;
+    PR.last = Date.now();
+    A.ping(USER.uid, { n: USER.name || '', e: USER.email || '', ph: USER.photo || '', t: PR.last, s: PR.start, w: whereNow().slice(0, 160), dv: device(), off: !!off })
+      // the Firestore rules do not allow the note yet: try again in 10 min, without filling the console
+      .catch(e => { if (/permission/i.test((e && e.code) || '')) PR.wait = Date.now() + 600000; });
+  }
+  // after a page change: a new note, at most one every 30 s
+  function pingSoon() { clearTimeout(PR.t); PR.t = setTimeout(() => ping(), Math.max(1500, 30000 - (Date.now() - PR.last))); }
+  setInterval(() => { if (Date.now() - PR.last > 50000) ping(); }, 60000);
+  addEventListener('pagehide', () => ping(true));
+  const isAdmin = () => { try { return !!(USER && USER.uid && localStorage.getItem('efm2-admin') === USER.uid); } catch (e) { return false; } };
+
   /* ---------- the menu on the left: every part of the site, docked on computers, a drawer on phones and tablets ---------- */
   const SI = {
     home: '<path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/>',
@@ -2161,6 +2200,7 @@ const EFM2 = (() => {
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
     cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
     star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
+    eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
   const SIDE_OPEN = new Set();   // modules the person opened in the menu
@@ -2179,7 +2219,8 @@ const EFM2 = (() => {
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
       <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
       <a href="#/fav">${sic('star')}<span>My favourites</span>${n(Object.values(S.q).filter(r => r && r.s).length + favList('').length || '')}</a>
-      <a href="#/stats">${sic('chart')}<span>My progress</span></a></nav>
+      <a href="#/stats">${sic('chart')}<span>My progress</span></a>${isAdmin() ? `
+      <a href="#/online">${sic('eye')}<span>Who is online</span>${n(ONL.n || '', 'cd')}</a>` : ''}</nav>
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
     const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
@@ -2756,6 +2797,68 @@ const EFM2 = (() => {
   }
 
   /* ---------- exam dates ---------- */
+  /* ---------- #/online: who is on the site now, and who came in the last 24 h (site owner only) ---------- */
+  const ONL = { m: {}, n: 0 };
+  const onlRules = uid => `rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /progress/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+    match /presence/{uid} {
+      allow write: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['n', 'e', 'ph', 't', 's', 'w', 'dv', 'off']);
+      allow read: if request.auth != null && request.auth.uid == '${uid}';
+    }
+  }
+}`;
+  function onlineView() {
+    setNav(''); crumbs([['Who is online', '#/online']]);
+    const A = window.EFM2Account;
+    $('#app').innerHTML = `<header class="phead"><h1>Who is online</h1><p>People signed in on the site now, and the page they are on. Updated every 20 seconds.</p></header><div id="onl"><p class="small">Loading…</p></div>`;
+    if (!USER || !USER.uid || !A || !A.seen) { $('#onl').innerHTML = '<p class="small">Sign in with Google to see this page.</p>'; return; }
+    const uid = USER.uid;
+    let busy = false;
+    const pull = since => {
+      if (busy || document.visibilityState === 'hidden') return; busy = true;
+      A.seen(since).then(list => {
+        busy = false; if (!location.hash.startsWith('#/online') || !USER || USER.uid !== uid) return;
+        list.forEach(x => { ONL.m[x.uid] = x; });
+        const was = isAdmin(); try { localStorage.setItem('efm2-admin', uid); } catch (e) { }
+        onlDraw(); if (!was) sideNav();
+      }, e => {
+        busy = false; if (!location.hash.startsWith('#/online')) return;
+        const el = $('#onl'); if (!el) return;
+        if (/permission/i.test((e && e.code) || '')) {
+          try { localStorage.removeItem('efm2-admin'); } catch (_) { }
+          el.innerHTML = `<section class="onl-lock"><h2>Only the owner of the site can see this</h2>
+            <p>If this is your site: open the <a href="https://console.firebase.google.com/project/efm2-revision/firestore/rules" target="_blank" rel="noopener">Firestore rules in Firebase</a>, replace everything with the rules below (they are made for your account), tap <b>Publish</b>, then reload this page.</p>
+            <pre class="onl-rules" id="onlrules">${esc(onlRules(uid))}</pre><button class="btn" id="onlcopy" type="button">Copy the rules</button>
+            <p class="small">Your account id: <code>${esc(uid)}</code> · ${esc(USER.email || '')}</p></section>`;
+          $('#onlcopy').onclick = () => { const t = onlRules(uid); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Rules copied'), () => toast('Select the rules and copy them', true)); };
+        } else el.innerHTML = '<p class="small">Could not reach the list. Check your connection; it will try again in 20 seconds.</p>';
+      });
+    };
+    ping();
+    pull(Date.now() - 86400000);   // the last 24 h once, then only the last 3 min (fewer reads on the free Firebase plan)
+    _tick = setInterval(() => pull(Date.now() - 180000), 20000);
+  }
+  function onlDraw() {
+    const el = $('#onl'); if (!el) return;
+    const now = Date.now(), all = Object.values(ONL.m).filter(x => x && x.t > now - 86400000).sort((a, b) => b.t - a.t);
+    const on = all.filter(x => !x.off && now - x.t < ONLINE_MS), rest = all.filter(x => on.indexOf(x) < 0);
+    ONL.n = on.length;
+    const ago = t => { const s = Math.max(0, Math.round((now - t) / 1000)); return s < 60 ? s + ' s ago' : s < 3600 ? Math.round(s / 60) + ' min ago' : casa({ hour: '2-digit', minute: '2-digit' }, t); };
+    const av = x => x.ph ? `<img src="${esc(x.ph)}" alt="" referrerpolicy="no-referrer">` : `<span>${esc((x.n || x.e || '?').trim().charAt(0).toUpperCase())}</span>`;
+    const row = (x, live) => `<li class="${live ? 'live' : ''}"><i class="onl-av">${av(x)}</i><span class="onl-who"><b>${esc(x.n || x.e || 'Someone')}${x.uid === (USER && USER.uid) ? ' <em>you</em>' : ''}</b><small>${esc(x.e || '')}</small></span>
+      <span class="onl-wh">${esc(x.w || '')}<small>${esc(x.dv || '')}${live ? ' · on since ' + casa({ hour: '2-digit', minute: '2-digit' }, x.s || x.t) + ' · active ' + ago(x.t) : ' · last seen ' + ago(x.t)}</small></span></li>`;
+    el.innerHTML = `<section class="onl-hero"><i class="onl-dot" aria-hidden="true"></i><b>${on.length}</b><span>${on.length === 1 ? 'person' : 'people'} online now<small>${all.length} in the last 24 h · Casablanca time</small></span></section>
+      ${on.length ? `<ul class="onl-list">${on.map(x => row(x, true)).join('')}</ul>` : '<p class="small">Nobody else is on the site right now.</p>'}
+      ${rest.length ? `<h2 class="sec">Earlier, in the last 24 h</h2><ul class="onl-list">${rest.map(x => row(x, false)).join('')}</ul>` : ''}
+      <p class="small">Only people signed in with Google are counted. Someone is online while the site is open in front on their screen; they leave the list 2 to 3 minutes after they close it or lock their phone.</p>`;
+    const sn = document.querySelector('#side a[href="#/online"] small'); if (sn) sn.textContent = on.length || '';
+  }
+
   function datesView() {
     setNav('dates'); crumbs([['Exam dates', '#/dates']]);
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
@@ -2805,8 +2908,10 @@ const EFM2 = (() => {
       else if (a === 'sheet' && b) sheetView(b);
       else if (a === 'dates') datesView();
       else if (a === 'cal') calView();
+      else if (a === 'online') onlineView();
       else home();
       sideNav();
+      pingSoon();
       document.body.classList.remove('side-open');
     };
     const want = pageNeeds(a, b).filter(x => DATA[x] && !extraOk(x) && !_xf[x]);

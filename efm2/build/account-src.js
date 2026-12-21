@@ -2,7 +2,7 @@
 // Bundled into ../vendor/account.js with: npx esbuild account-src.js --bundle --minify --format=iife --outfile=../vendor/account.js
 import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, onAuthStateChanged, signOut, setPersistence, browserLocalPersistence } from 'firebase/auth';
-import { getFirestore, doc, getDoc, setDoc } from 'firebase/firestore/lite';
+import { getFirestore, doc, getDoc, setDoc, collection, query, where, orderBy, getDocs } from 'firebase/firestore/lite';
 
 let auth = null, db = null;
 const provider = () => { const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' }); return p; };
@@ -31,4 +31,11 @@ window.EFM2Account = {
   signOut() { return signOut(auth); },
   async load(uid) { const s = await getDoc(doc(db, 'progress', uid)); return s.exists() ? s.data() : null; },
   save(uid, data) { return setDoc(doc(db, 'progress', uid), data); },
+  // "who is online": each signed-in person writes a small note presence/<uid> (name, page, time) about once a minute;
+  // only the site owner may read the notes (Firestore rules)
+  ping(uid, data) { return setDoc(doc(db, 'presence', uid), data); },
+  async seen(since) {
+    const r = await getDocs(query(collection(db, 'presence'), where('t', '>=', since), orderBy('t', 'desc')));
+    return r.docs.map(d => Object.assign({ uid: d.id }, d.data()));
+  },
 };
