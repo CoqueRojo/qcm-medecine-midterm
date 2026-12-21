@@ -99,7 +99,7 @@
   const inside = (r, x, y, p) => x >= r.left - p && x <= r.right + p && y >= r.top - p && y <= r.bottom + p;
   // where words answer: the page and the course panel; not the menus, not an exam, not an answer still hidden
   const AREA = '#app, #course';
-  const NO = 'input, textarea, select, nav, .evnav, [data-ex], .sec.hidden .bd, .fcardx:not(.flip) .fb';
+  const NO = 'input, textarea, select, nav, .lbx-b, .lbx-ws, .evnav, [data-ex], .sec.hidden .bd, .fcardx:not(.flip) .fb';
   function wordAt(x, y, target) {
     if (!ix || !target || !target.closest || !target.closest(AREA) || target.closest(NO)) return null;
     const svg = target.closest('svg');

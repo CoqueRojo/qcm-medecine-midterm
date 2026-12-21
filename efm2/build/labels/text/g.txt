@@ -1,0 +1,231 @@
+## N1z18a | The neuron | 0,0,1,1
+Dendrite
+Axon Terminal => Axon terminal
+Node of Ranvier
+Cell body
+Schwann cell
+Axon @.39,.8
+Myelin sheath
+Nucleus
+## N1z22a | The motor pathway to the arm | .24,.013,1,.94
+Primary motor cortex
+Internal capsule
+Upper motor neuron
+Medulla pyramid => Pyramid of the medulla
+Corticospinal tract
+## N1z24a | Neurulation, from neural plate to neural tube | 0,0,.555,1
+%.535,0,1,1
+Neural plate border
+Neural plate @.335,.015
+Ectoderm @.455,.015
+Mesoderm
+Notochord @.42,.19
+Convergence
+Neural crest @.45,.283
+Ectoderm @.435,.448
+Neural crest cells (form components of the PNS) => Neural crest
+Neural tube @.455,.672
+Notochord (mesoderm-derived) => Notochord
+Epidermis
+Neural tube @.45,.8
+Spinal ganglion
+Somites (mesoderm-derived) => Somites
+## N2az18b | Lobes and sulci of the brain, lateral view | 0,0,1,1
+%.795,.005,.89,.155
+Central sulcus
+Parieto-occipital sulcus
+Parietal lobe #.325,.195,.445,.54
+Occipital lobe #.195,.365,.258,.775
+Frontal lobe
+Occipital pole
+Preoccipital notch
+Temporal lobe #.385,.69,.62,.9
+Lateral fissure
+Temporal pole
+Frontal pole
+## N2az19a | Gyri and lobes, lateral view | .02,.03,1,.98
+Superior frontal gyrus
+Middle frontal gyrus
+Precentral sulcus
+Central sulcus @.69,.158
+Postcentral sulcus
+Precentral gyrus
+Postcentral gyrus
+Angular gyrus
+Inferior frontal gyrus
+Superior temporal gyrus
+Middle temporal gyrus
+Inferior temporal gyrus
+Frontal lobe
+Parietal lobe
+Temporal lobe
+Occipital lobe
+Insula
+Limbic lobe
+## N2az20a | Medial surface of the hemisphere | 0,0,1,1
+Superior frontal gyrus
+Paracentral lobule
+Cingulate gyrus
+Fornix
+Precuneus
+Corpus callosum
+Parieto-occipital fissure => Parieto-occipital fissure (sulcus)
+Cuneus
+Calcarine fissure => Calcarine fissure (sulcus)
+Lingual gyrus
+Uncus
+Parahippocampal gyrus
+Cut diencephalon => Diencephalon (cut)
+Fusiform (medial occipitotemporal) gyrus => Fusiform (medial occipitotemporal) gyrus
+Temporal lobe
+Frontal lobe
+Parietal lobe
+Occipital lobe
+## N2az23b | Gyri of the frontal lobe, lateral view | 0,.13,1,.83
+Superior frontal g. => Superior frontal gyrus
+Precentral g. => Precentral gyrus
+Middle frontal g. => Middle frontal gyrus
+Inferior frontal g. => Inferior frontal gyrus
+Frontal pole
+Orbital gyri
+## N2az24b | Gyri and sulci, superior view | 0,.06,1,.955
+Superior frontal g. => Superior frontal gyrus
+Superior frontal s. => Superior frontal sulcus
+Middle frontal g. => Middle frontal gyrus
+Inferior frontal g. => Inferior frontal gyrus
+Inferior frontal s. => Inferior frontal sulcus
+Precentral g. => Precentral gyrus
+Precentral s. => Precentral sulcus
+Postcentral g. => Postcentral gyrus
+Central s. @.07,.487 => Central sulcus
+Supra- marginal g. => Supramarginal gyrus
+Postcentral s. => Postcentral sulcus
+Marginal s. @.085,.602 => Marginal sulcus
+Angular g. => Angular gyrus
+Interparietal s. => Interparietal sulcus
+Inferior parietal lobule
+Parieto-occipital s. => Parieto-occipital sulcus
+Superior parietal lobule
+Superior occipital g. => Superior occipital gyrus
+Middle occipital g. => Middle occipital gyrus
+## N2az24a | The parietal lobe, lateral view | 0,.13,1,.86
+Postcentral g. => Postcentral gyrus
+Inferior parietal lobule
+Superior parietal lobule
+## N2az26a | Lobes and sulci of the medial surface | 0,.1,1,.92
+Cingulate gyrus
+Central sulcus
+Frontal lobe
+Parietal lobe
+Parieto-occipital sulcus
+Cingulate sulcus
+Corpus callosum
+Occipital lobe
+Callosal sulcus
+Sub parietal sulcus => Subparietal sulcus
+Temporal lobe
+Calcarine sulcus
+## N2az28a | Inner side of the temporal lobe | 0,.23,1,.955
+Temporal pole @.125,.667
+Entorhinal cortex
+Parahippocampal gyrus
+Colateral sulcus => Collateral sulcus
+Fusiform gyrus
+Occipito- temporal sulcus => Occipitotemporal sulcus
+Inferior temporal gyrus @.89,.885
+## N2az25a | The language areas | 0,0,1,.99
+Broca's area
+Motor area
+Primary auditory area
+Wernicke's area
+## N2az51a | Functional areas of the cortex | 0,0,1,1
+Frontal lobe
+Parietal lobe
+Motor cortex #.35,.12,.445,.41
+Somatosensory cortex #.415,.04,.555,.525
+Frontal association area
+Somatosensory association area
+Auditory association area
+Visual association area
+Vision
+Temporal lobe
+Occipital lobe
+## N2az65a | The brain on a sagittal MRI | .02,.13,.98,.9
+Corpus Callosum => Corpus callosum
+Optic Nerve/Chiasm => Optic nerve and chiasm
+Scalp with Fat => Scalp (with fat)
+Fornix
+Pituitary Gland => Pituitary gland
+4th Ventricle => Fourth ventricle
+## N2bz33a | The corpus callosum and the commissures | .05,.13,.95,.97
+body => Body of the corpus callosum
+lateral ventricule => Lateral ventricle
+corpus callosum => Corpus callosum
+genu => Genu of the corpus callosum
+cingulate gyrus => Cingulate gyrus
+fornix => Fornix
+rostrum => Rostrum of the corpus callosum
+splenium => Splenium of the corpus callosum
+thalamus => Thalamus
+anterior commissure => Anterior commissure
+posterior commissure => Posterior commissure
+## N2bz32b | The corpus callosum on MRI | 0,.04,1,.87
+Splenium
+Body
+Genu
+Rostrum
+## N2bz34a | The fornix and the hippocampus | 0,.02,1,.985
+Thalamus
+Fornix
+Septum pellucidum
+Stria medullaris of thalamus => Stria medullaris of the thalamus
+Corpus callosum
+Pineal gland
+Interthalamic adhesion
+Tectum of midbrain => Tectum of the midbrain
+Hypothalamic sulcus
+Red nucleus
+Anterior commissure
+Occipital horn of lateral ventricle => Occipital horn of the lateral ventricle
+Tegmentum of midbrain => Tegmentum of the midbrain
+Lateral ventricle @.86,.663
+Mammillary body
+Temporal horn of lateral ventricle => Temporal horn of the lateral ventricle
+Substantia nigra
+Fimbria of hippocampus => Fimbria of the hippocampus
+Hippocampus @.26,.97
+Dentate gyrus
+## N2bz38a | Capsules and nuclei, horizontal section | 0,0,1,.89
+Ventriculus I @.265,.267 => Lateral ventricle (anterior horn)
+Crus anterius => Anterior limb of the internal capsule
+Nucleus caudatus (Caput) => Head of the caudate nucleus
+Capsula externa => External capsule
+Capsula interna => Internal capsule
+Genu capsulae internae => Genu of the internal capsule
+Claustrum
+Putamen
+Insula
+Pallidum => Globus pallidus
+Crus posterius => Posterior limb of the internal capsule
+Thalamus
+Nucleus caudatus (Cauda) => Tail of the caudate nucleus
+Hippocampus
+Ventriculus I @.265,.653 => Lateral ventricle (posterior part)
+Radiatio optica => Optic radiation
+## N2cz43a | The basal nuclei inside the brain | 0,0,1,1
+Body of caudate nucleus => Body of the caudate nucleus
+Stria terminalis @.835,.09
+Thalamus
+Head of caudate nucleus => Head of the caudate nucleus
+Stria terminalis (to hypothalamus) => Stria terminalis
+Putamen
+Globus pallidus
+Amygdala
+Tail of caudate nucleus => Tail of the caudate nucleus
+## N2cz42a | The deep nuclei in space | 0,0,1,.92
+Caudate nucleus @.18,.045
+Thalamus @.12,.155
+Putamen @.11,.26
+Caudate nucleus @.81,.6
+Thalamus @.88,.695
+Putamen @.88,.795
