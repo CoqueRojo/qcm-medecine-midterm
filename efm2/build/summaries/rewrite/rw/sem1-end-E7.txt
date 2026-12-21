@@ -73,7 +73,6 @@ fig: S4.2
 | **tendon xanthomas** (extensor tendons of hands, Achilles, patellar insertions) | familial hypercholesterolaemia |
 | **orange palmar creases** | — |
 - [sg Other symptoms] asthenia · post-prandial sleepiness · abdominal cramps suggesting pancreatitis · hepatomegaly ± splenomegaly
-figrow: X1.1
 @sec The lab (slides 20–21)
 key: After a 12-hour fast: TC, TG, HDL; LDL by Friedewald if TG < 4 g/l. Normal values only for a patient without CV risk factors.
 cue: Friedewald? Its limit? | Normal values? | Fridge test?
@@ -125,6 +124,7 @@ flow: asymptomatic hyperuricaemia > acute gouty arthritis > intercritical period
 - [sg Tophaceous gout] multiple **tophi** (hands) · X-ray: !!punched-out erosions with overhanging edges!! + soft-tissue nodules
 - [sg Kidney] **uric acid stones** → can lead to !!kidney failure!!
 figrow: X1.2
+fig: P8
 @memo
 - Dyslipidaemia: 4 %, asymptomatic +++ · complications: CV events, rarely pancreatitis.
 - LDL = cholesterol 60 % + apo B100 · HDL = apo A-I, A-II · chylomicrons = TG 85 % + B48.
