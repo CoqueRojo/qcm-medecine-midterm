@@ -29,6 +29,7 @@ const EFM2 = (() => {
   const finB = (mid, cid) => finOf(mid, cid) ? FINB : '';
   const midterm = id => MIDTERMS.find(x => x.id === id);
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
+  const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
   const KEY = 'efm2-v1', SKEY = 'efm2-sess';
@@ -244,6 +245,7 @@ const EFM2 = (() => {
   function pageNeeds(a, b) {
     if ((a === 's3' || a === 'm') && b && DATA[b]) return [b];
     if (a === 'mt' && midterm(b)) return [midterm(b).mod];
+    if (a === 'final' && FIN.CFG[b]) return [b];
     if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
     if (a === 'fav' && Object.entries(S.q).some(([id, r]) => r && r.s && !QBY[id])) return Object.keys(EXTRA);   // a starred AI question
     return [];
@@ -407,6 +409,8 @@ const EFM2 = (() => {
       h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
     }
     h += todayCard() + calLine() + goalCard();
+    const nf = MODS.find(m => daysLeft(m.date) >= 0 && DATA[m.id] && FIN.CFG[m.id]);
+    if (nf) h += finLink(nf.id, true);
     for (const mt of liveMidterms()) h += mtBanner(mt);
     let more = '';
     // a small reading of the vitals, which opens the Progress page
@@ -502,7 +506,7 @@ const EFM2 = (() => {
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
     for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += eveLink(mid) + sheetLink(mid) + `<div class="subs">`;
+    h += finLink(mid) + eveLink(mid) + sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
@@ -534,7 +538,7 @@ const EFM2 = (() => {
           ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${eveLink(mid, sid)}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
+      ${finLink(mid)}${eveLink(mid, sid)}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
@@ -1013,6 +1017,96 @@ const EFM2 = (() => {
     });
   }
 
+  /* ---------- the final exam trainer (SAM, 21 Dec 2026): 50 questions in 60 min, in the parts of the module ----------
+     4 fixed papers per module (final-sets.js), new ones drawn from the whole bank, and papers on one part only.
+     What may come and how many questions each chapter gets: finals.js. */
+  const finPart = (mid, id) => (FIN.CFG[mid] || []).find(p => p.id === id) || { t: '' };
+  const finDone = (mid, k) => S.ex.filter(e => e.mod === mid && e.fx === k);
+  const finAny = mid => S.ex.filter(e => e.mod === mid && e.fx);
+  function finLink(mid, big) {
+    const mm = modMeta(mid), cf = FIN.CFG[mid]; if (!cf) return '';
+    const l = finAny(mid), best = l.length ? Math.max(...l.map(e => pct(e.p, e.n))) : 0;
+    return `<a class="fxlk${big ? ' big' : ''}" href="#/final/${mid}"><span class="fxi" aria-hidden="true">${EVI.doc}</span><span class="fxt"><b>${big ? esc(mm.short) + ' · final' : 'Final'} exam training</b><span>${FIN.N} questions in ${FIN.MIN} min${cf.length > 1 ? ', ' + cf.map(p => esc(p.t) + ' ' + p.n).join(' · ') : ''}${l.length ? `. ${l.length} done, best ${best / 5} / 20` : ''}</span></span><span class="go">Train</span></a>`;
+  }
+  // how much a question is wanted in a new paper: never seen first, then the missed ones; not the ones of these last days
+  function finWant(mid) {
+    const fixed = new Set((FIN.SETS[mid] || []).filter((s, i) => !finDone(mid, String(i + 1)).length).flatMap(s => s.ids)), now = Date.now();
+    return q => {
+      const r = S.q[q.id], w = fixed.has(q.id) ? .35 : 1;   // kept for the fixed papers not taken yet
+      if (!r || !r.a) return 3 * w;
+      const d = (now - (r.t || 0)) / 864e5;
+      return w * (r.p != null && r.p < 1 ? 2.4 : 1) * (d < 1 ? .05 : d < 3 ? .6 : 1);
+    };
+  }
+  // the questions answered these last 24 hours stay out of a new paper, as long as their chapter has enough others
+  function finToday(qs) {
+    const now = Date.now(), by = {}, out = new Set(), last = new Set(SESS && SESS.fx ? SESS.ids : []);   // last: the blank ones of the paper just taken too
+    for (const q of qs) if (FIN.usable(q)) { const r = S.q[q.id], c = by[q.sub + '|' + q.ch] = by[q.sub + '|' + q.ch] || { t: [], n: 0 }; if (last.has(q.id) || (r && r.a && now - (r.t || 0) < 864e5)) c.t.push(q.id); else c.n++; }
+    for (const c of Object.values(by)) if (c.n >= 8) c.t.forEach(id => out.add(id));
+    return out;
+  }
+  function finGo(mid, k) {
+    const m = DATA[mid], mm = modMeta(mid), all = m.q.concat(m.gq, m.cq);
+    let set, name;
+    if (/^[0-9]$/.test(k)) {
+      const s = (FIN.SETS[mid] || [])[+k - 1]; if (!s) return;
+      // a question taken off the site since: the part keeps the others
+      let at = 0; const parts = s.parts.map(([p, n]) => { const x = s.ids.slice(at, at + n).filter(id => QBY[id]); at += n; return [p, x]; });
+      set = { ids: parts.flatMap(x => x[1]), parts: parts.map(x => [x[0], x[1].length]) }; name = 'Final exam ' + k;
+    } else {
+      const part = k.startsWith('p-') ? k.slice(2) : null;
+      set = FIN.draw(mid, all, { part, weight: finWant(mid), avoid: finToday(all) }); name = part ? 'Final training · ' + finPart(mid, part).t : 'Final exam · new';
+    }
+    if (!set.ids.length) return;
+    const n = set.ids.length;
+    startSession(mid, set.ids, 'exam', `Exam · ${name} · ${mm.short}`, Math.round(FIN.MIN * n / FIN.N), '#/final/' + mid, prefs(mid).ev !== false, { k, pt: set.parts.map(([p, x]) => ({ p, n: x })) });
+  }
+  function finIndex() {
+    setNav('home'); crumbs([['Final exam training', '#/final']]);
+    const l = MODS.filter(x => DATA[x.id] && FIN.CFG[x.id]);
+    $('#app').innerHTML = `<header class="phead"><h1>Final exam training</h1><p>Papers like the real finals: ${FIN.N} questions in ${FIN.MIN} minutes, on every chapter of the exam. Pick a module; they are in exam order.</p></header>
+      <div class="fxall">${l.map(x => `<div style="--mc:${tc(x.color)}"><p class="when">${fmtDate(x.date)}${daysLeft(x.date) > 0 ? ` · ${daysLeft(x.date)} days left` : ''}</p>${finLink(x.id, true)}</div>`).join('')}</div>`;
+  }
+  function finView(mid) {
+    const m = DATA[mid], mm = modMeta(mid), cf = FIN.CFG[mid]; if (!m || !cf) return finIndex();
+    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Final exam', '#/final/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Final exam', '#/final/' + mid]]);
+    const p = prefs(mid), all = m.q.concat(m.gq, m.cq), can = new Set(FIN.chapters(mid));
+    const bank = all.filter(q => can.has(q.ch) && FIN.usable(q)), np = bank.filter(FIN.isProf).length, seen = bank.filter(q => (S.q[q.id] || {}).a).length;
+    const mark = l => { if (!l.length) return '<em class="fxs">Not taken yet</em>'; const b = l.reduce((x, e) => pct(e.p, e.n) > pct(x.p, x.n) ? e : x), z = l[l.length - 1];
+      return `<em class="fxs ok">Best ${fp(b.p)} / ${b.n}<small>${l.length > 1 ? `taken ${l.length} times, last ${fp(z.p)} / ${z.n}` : 'on ' + fmtDM(z.t)}</small></em>`; };
+    const dl = daysLeft(mm.date), noP = !np;
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : ''}</p><h1>Final exam training</h1>
+      <p>${FIN.N} questions in ${FIN.MIN} minutes, like the real final${cf.length > 1 ? `, in ${cf.length} parts` : ''}. Every chapter of the exam can come.</p></header>`;
+    if (SESS && !SESS.done && SESS.mode === 'exam' && SESS.fx && SESS.mod === mid) h += `<a class="resume" href="#/q"><span><b>Exam not finished</b><span>${esc(SESS.title.replace(/^Exam · /, ''))}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
+    if (cf.length > 1) h += `<ol class="fxparts" aria-label="The parts of the exam">${cf.map((x, i) => { const sb = m.subs.find(y => y.id === x.subs[0]); return `<li style="--pc:${tc((sb || {}).color || mm.color)};flex:${x.n}"><b>${x.n}</b><span>${esc(x.t)}</span></li>`; }).join('')}</ol>`;
+    const sets = FIN.SETS[mid] || [], next = sets.findIndex((s, i) => !finDone(mid, String(i + 1)).length);
+    h += `<h2 class="sec">The exams</h2><div class="fxsets" style="--mc:${tc(mm.color)}">${sets.map((s, i) => {
+      const qs = s.ids.map(id => QBY[id]).filter(Boolean), pr = qs.filter(FIN.isProf).length;
+      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (noP ? 'Other questions, same chapters' : `Other questions: ${pr} from the prof, ${qs.length - pr} AI`) : noP ? 'The most likely one' : `The most likely one: ${pr} prof questions, the most repeated first, and ${qs.length - pr} AI`}</span>${mark(finDone(mid, String(i + 1)))}</button>`; }).join('')}
+      <button type="button" class="fxset new" data-fx="new"><b>New exam</b><span>A different paper each time, drawn from ${bank.length} questions. The ones you have never seen and the ones you missed come first.</span>${mark(finDone(mid, 'new'))}</button></div>`;
+    if (cf.length > 1) h += `<h2 class="sec">One part only</h2><p class="lead">${FIN.N} questions on one part of the exam, new ones each time.</p><div class="fxone">${cf.map(x => { const sb = m.subs.find(y => y.id === x.subs[0]);
+      return `<button type="button" class="fxset one" data-fx="p-${x.id}" style="--mc:${tc((sb || {}).color || mm.color)}"><b>${esc(x.t)}</b><span>${esc(x.by)}</span>${mark(finDone(mid, 'p-' + x.id))}</button>`; }).join('')}</div>`;
+    const off = (FIN.OFF[mid] || []).map(c => chapter(m, c)).filter(c => c && c.t);
+    h += `<div class="fxopt"><span>Exam style</span><label class="chip ${p.ev !== false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="1"${p.ev !== false ? ' checked' : ''}>Evalbox, like the real exam</label><label class="chip ${p.ev === false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="0"${p.ev === false ? ' checked' : ''}>Free order</label></div>
+      <details class="fxhow"><summary>How these exams are made</summary>
+        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.length - np} written by AI in their style. You have done ${seen} of them.`} The number of questions per chapter follows ${noP ? 'the length of the chapters' : 'the real papers and the lectures'}. It is a training based on that: nobody knows the real paper.</p>
+        <table><thead><tr><th>Chapter</th><th>Questions per exam</th></tr></thead><tbody>${cf.map(x => { const tot = Object.values(x.ch).reduce((a, b) => a + b, 0); return (cf.length > 1 ? `<tr class="gp"><th colspan="2">${esc(x.t)}</th></tr>` : '') + Object.entries(x.ch).map(([c, w]) => { const v = w * x.n / tot; return `<tr><td><span class="code">${esc(c)}</span> ${esc(chapter(m, c).t)}</td><td>about ${v < 1.25 ? 1 : Math.round(v)}</td></tr>`; }).join(''); }).join('')}</tbody></table>
+        ${off.length ? `<p><b>Never asked here, not on the exam:</b> ${off.map(c => esc(c.id + ' ' + c.t)).join(' · ')}.</p>` : ''}</details>`;
+    $('#app').innerHTML = h;
+    document.querySelectorAll('[data-fx]').forEach(b => b.onclick = () => finGo(mid, b.dataset.fx));
+    document.querySelectorAll('[name=fxev]').forEach(b => b.onchange = () => { p.ev = b.dataset.ev === '1'; save(); finView(mid); });
+  }
+  // the result of a paper, part by part, and the chapters to work on
+  function finResult(seq) {
+    const fx = SESS.fx, m = DATA[SESS.mod], by = {}; let at = 0;
+    const rows = fx.pt.map(x => { const l = seq.slice(at, at + x.n); at += x.n; const pts = l.reduce((t, v) => t + (v || 0), 0); return { x, pts, n: l.length }; });
+    SESS.ids.forEach((id, k) => { const q = QBY[id]; if (!q) return; const c = by[q.ch] = by[q.ch] || { q, n: 0, p: 0 }; c.n++; c.p += seq[k] || 0; });
+    const weak = Object.values(by).filter(c => c.p < c.n * .6).sort((a, b) => (b.n - b.p) - (a.n - a.p)).slice(0, 8);
+    return `<section class="evcard fxres"><h3 class="evhd"><span class="evic">${EVI.shapes}</span>${rows.length > 1 ? 'Part by part' : 'Chapters to work on'}</h3>
+      ${rows.length > 1 ? `<ul class="fxr">${rows.map(r => { const sb = m.subs.find(y => y.id === finPart(SESS.mod, r.x.p).subs[0]); return `<li style="--pc:${tc((sb || {}).color)}"><span>${esc(finPart(SESS.mod, r.x.p).t)}</span><i><u style="width:${pct(r.pts, r.n)}%"></u></i><b>${fp(r.pts)} / ${r.n}</b></li>`; }).join('')}</ul>` : ''}
+      ${weak.length ? `${rows.length > 1 ? '<h4>Chapters to work on</h4>' : ''}<ul class="fxw">${weak.map(c => { const k = chSums(SESS.mod, c.q.sub, c.q.ch)[0]; return `<li><a href="${k && chReady(SESS.mod, c.q.sub, c.q.ch) ? subLink(SESS.mod, c.q.sub) + '/summary/' + encodeURIComponent(k) : subLink(SESS.mod, c.q.sub)}"><span class="code">${esc(c.q.ch)}</span><span>${esc(chapter(m, c.q.ch).t)}</span><b>${fp(c.p)} / ${c.n}</b></a></li>`; }).join('')}</ul>` : '<p class="small">No weak chapter in this paper.</p>'}</section>`;
+  }
+
   /* ---------- formulas and normal values (Biochemistry, Physiology 2): copied from the checked summaries (sheets.js) ---------- */
   const SHEETS = window.EFM2_SHEETS || {};
   function sheetLink(mid, sid) {
@@ -1337,13 +1431,14 @@ const EFM2 = (() => {
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
   }
   // ev: an exam in the Evalbox style (one way, a time for each question, a preparation page): SAM, 20 Dec 2026
-  function startSession(mid, ids, mode, title, min, back, ev) {
+  function startSession(mid, ids, mode, title, min, back, ev, fx) {
     title = title.split(' · ').filter((x, i, a) => a.indexOf(x) === i).join(' · ');
     ids = ids.filter(id => QBY[id]);   // a question taken off the site since
     const perm = {};
     for (const id of ids) { const q = QBY[id], base = q.o.map((_, k) => k); perm[id] = keepOrder(q) ? base : shuffle(base); }
     SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), made: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint, back: back || (SESS && SESS.back) || '#/m/' + mid };
     if (ev && mode === 'exam') Object.assign(SESS, { ev: 1, go: 0, qt: min ? Math.max(15, Math.floor(min * 60 / Math.max(1, ids.length))) : 0, lk: {}, cm: {} });
+    if (fx) SESS.fx = fx;   // a paper of the final exam trainer: { k: which paper, pt: [{ p: part, n: questions }] }
     saveSess();
     // the end screens are shown at #/q too: setting the same hash fires no hashchange, so draw the question directly
     if (location.hash === '#/q') route(); else location.hash = '#/q';
@@ -1394,10 +1489,16 @@ const EFM2 = (() => {
     const lv = f > .5 ? 'g' : f > .2 ? 'o' : 'r';
     return `<div class="ring ${lv}" id="qring" role="timer" aria-label="Time left for this question"><svg viewBox="0 0 60 60" aria-hidden="true"><circle class="bg" cx="30" cy="30" r="${r}"/><circle class="fg" cx="30" cy="30" r="${r}" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}"/></svg><b id="qrt">${mss(left)}</b></div>`;
   }
+  // a final exam paper: the part of the exam this question belongs to
+  function partTag() {
+    const fx = SESS && SESS.fx; if (!fx || fx.pt.length < 2) return '';
+    let k = 0, end = fx.pt[0].n; while (SESS.i >= end && k < fx.pt.length - 1) end += fx.pt[++k].n;
+    return `<span class="fxpt">Part ${k + 1} of ${fx.pt.length} · ${esc(finPart(SESS.mod, fx.pt[k].p).t)}</span>`;
+  }
   // the badge at the top of the question: who wrote it (prof or AI), in the place of Evalbox's QUESTION badge
   function evBadge(q) {
     const w = WHO[q.cat] || WHO.other;
-    return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span></div>`;
+    return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag()}</div>`;
   }
   // the Evalbox preparation page: what the exam is, then Start or Quit
   function evPrep() {
@@ -1411,6 +1512,7 @@ const EFM2 = (() => {
         <div class="evtype"><span class="evic">${EVI.doc}</span><b>Assessment type: Secured exam</b></div>
         <div class="evchips"><span>${EVI.doc}Exam no. ${evNo(s)}</span><span>${EVI.note}${n} question${n > 1 ? 's' : ''}</span>${s.qt ? `<span>${EVI.timer}Time per question: ${s.qt}s</span>` : ''}<span>${EVI.hash}Ref: ${evRef(s)}</span></div>
         <div class="evchips"><span class="open"><i></i>QCM open</span></div>
+        ${s.fx && s.fx.pt.length > 1 ? `<ol class="fxprep">${s.fx.pt.map((x, i) => `<li><b>Part ${i + 1}</b><span>${esc(finPart(s.mod, x.p).t)}</span><small>${x.n} questions</small></li>`).join('')}</ol>` : ''}
         <div class="evrules"><div class="evlight">${EVI.light}</div><div>
           <p>Max. attempts: 1</p><p>Subject: ${esc(s.title.replace(/^Exam · /, ''))}</p>
           ${min ? `<p class="evmax"><b>Max. duration: ${min >= 60 ? Math.floor(min / 60) + 'h' + (min % 60 ? String(min % 60).padStart(2, '0') : '') : min + ' min'}</b><span>The exam stops by itself after this time</span></p>` : ''}</div>
@@ -1637,7 +1739,7 @@ const EFM2 = (() => {
     let ok = 0, pts = 0;
     for (const id of SESS.ids) { const sl = SESS.sel[id] || [], p = points(QBY[id], SESS.perm[id], sl); if (p === 1) ok++; pts += p; if (sl.length) record(id, p === 1, p); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.pts = pts; SESS.i = 0; SESS.end = Date.now(); SESS.red = 0;
-    S.ex.push({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title });
+    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? { fx: SESS.fx.k } : {}));
     save(); saveSess(true); examResult();
   }
   let _cf = 0;
@@ -1663,11 +1765,11 @@ const EFM2 = (() => {
     if (SESS.away) info.push([EVI.eye, 'Exam window left', SESS.away + ' time' + (SESS.away > 1 ? 's' : '') + ' (red screen)']);
     const ncm = Object.keys(SESS.cm || {}).length;
     let h = endMon(SESS.title.replace(/^Exam · /, ''), seq, SCORING, { exam: 1, info, back: SESS.back || '#/m/' + SESS.mod }) + `
-      <p class="saved" id="savest" role="status"></p>
+      <p class="saved" id="savest" role="status"></p>${SESS.fx ? finResult(seq) : ''}
       <section class="evnext"><span class="evic soft">${EVI.rocket}</span><h2>Next steps</h2><p>What do you want to do now?</p>
         <div class="evcards"><button class="evcard2 a" id="rev"><span class="evic">${EVI.eye}</span><b>Review the answers</b><span>The correction of every question${ncm ? `, with your ${ncm} comment${ncm > 1 ? 's' : ''}` : ''}</span></button>
         ${bad ? `<button class="evcard2 b" id="redo"><span class="evic">${EVI.redo}</span><b>Redo the ${bad} mistake${bad > 1 ? 's' : ''}</b><span>Practice ${bad > 1 ? 'them' : 'it'} now, with the correction</span></button>` : ''}
-        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span><b>Back to the questions</b><span>The question bank of this module</span></a></div></section>
+        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span>${SESS.fx ? '<b>Another final exam</b><span>Back to the exam papers of this module</span>' : '<b>Back to the questions</b><span>The question bank of this module</span>'}</a></div></section>
       <h2 class="evlh">Every question</h2>
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
@@ -2254,6 +2356,7 @@ const EFM2 = (() => {
     if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;
     const cl = S.cal && Array.isArray(S.cal.it) ? calRead().rows.filter(x => x.late).length : 0;
     h += `<a href="#/cal">${sic('grid')}<span>Revision calendar</span>${n(cl ? cl + ' late' : '', 'lt')}</a>
+      <a href="#/final">${sic('play')}<span>Final exam training</span></a>
       <a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
       <a href="#/eve">${sic('sun')}<span>Morning sheet</span>${n(nx && eveOf(nx.id).length ? esc(nx.short) : '')}</a>
@@ -2264,12 +2367,13 @@ const EFM2 = (() => {
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
     const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
-    const cur = ((/^#\/(?:s3|radar|m)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
+    const cur = ((/^#\/(?:s3|radar|m|final)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date), when = `${fmtDM(mm.date)}`;
       const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
       if (!m) { h += `<div class="side-m off" style="--mc:${tc(mm.color)}"><div class="side-mh">${head}</div></div>`; continue; }
       let body = m.subs.length > 1 ? `<a class="side-all" href="#/s3/${mm.id}">All of ${esc(mm.short)}<small>${dl > 0 ? dl + ' days left' : dl === 0 ? 'today' : 'done'}</small></a>` : '';
+      if (FIN.CFG[mm.id]) body += `<a class="side-all side-fx" href="#/final/${mm.id}">Final exam training${n(finAny(mm.id).length ? finAny(mm.id).length + ' done' : '')}</a>`;
       if (eveOf(mm.id).length) body += `<a class="side-all" href="#/eve/${mm.id}">The morning sheet</a>`;
       if ((SHEETS[mm.id] || []).length) body += `<a class="side-all" href="#/sheet/${mm.id}">Formulas and normal values</a>`;
       for (const s of m.subs) {
@@ -2970,6 +3074,7 @@ service cloud.firestore {
       else if (a === 's3') semView();
       else if (a === 'm') modView(b);
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
+      else if (a === 'final') b ? finView(b) : finIndex();
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'radar') radar(b);

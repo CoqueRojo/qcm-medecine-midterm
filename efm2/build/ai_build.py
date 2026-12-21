@@ -18,6 +18,9 @@ Source: build/ai/<module>-<sub>.txt, one file per sub-module, written by hand:
 
 Questions inside a CASE get cat 'cas', the others cat 'gen'. Ids are <prefix><ch>-<n>,
 numbered in file order within a chapter: only ever add new questions at the END of a chapter.
+
+build/ai/final/<module>-<sub>.txt (same format) = the questions written for the final exam trainer (#/final/<module>).
+Their ids start with "fin" instead of "ai", so adding to one file never renumbers the other.
 """
 import json, re, sys, pathlib
 
@@ -36,7 +39,7 @@ def decks():
     return json.loads(s[s.index('= {') + 2:s.rindex('}') + 1])
 
 
-def parse(path, mod, sub, chapters, dk):
+def parse(path, mod, sub, chapters, dk, pre='ai'):
     qs, ch, style, case, cur, n = [], None, '', None, None, {}
     deck_of = {}
     for v in dk.values():
@@ -52,7 +55,7 @@ def parse(path, mod, sub, chapters, dk):
         assert q['a'], (path.name, q['q'], 'no right option')
         assert q.get('e'), (path.name, q['q'], 'no E: line')
         n[q['ch']] = n.get(q['ch'], 0) + 1
-        q['id'] = f"ai{mod}{q['ch']}-{n[q['ch']]:02d}"
+        q['id'] = f"{pre}{mod}{q['ch']}-{n[q['ch']]:02d}"
         sl, deck = q.pop('_s', []), q.pop('_d', None)
         key = f'{mod}-{sub}-{q["ch"]}'
         d = deck or deck_of.get(key) or next((v for c, v in deck_of.items() if c.startswith(key) and c[len(key):].isdigit()), None)
@@ -116,6 +119,10 @@ def main(mod):
             continue  # TD cases are built by td_build.py
         assert sub in subs, f
         out += parse(f, mod, sub, chapters, dk)
+    for f in sorted((HERE / 'ai' / 'final').glob(f'{mod}-*.txt')):
+        sub = f.stem.split('-', 1)[1]
+        assert sub in subs, f
+        out += parse(f, mod, sub, chapters, dk, 'fin')
     ids = [q['id'] for q in out]
     assert len(ids) == len(set(ids))
     js = '/* AI questions in the prof\'s style and clinical cases, written from the slides (build/ai_build.py, sources in build/ai/) */\n'
