@@ -31,6 +31,7 @@ const EFM2 = (() => {
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
+  const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
   const KEY = 'efm2-v1', SKEY = 'efm2-sess';
@@ -247,6 +248,7 @@ const EFM2 = (() => {
     if ((a === 's3' || a === 'm') && b && DATA[b]) return [b];
     if (a === 'mt' && midterm(b)) return [midterm(b).mod];
     if (a === 'final' && FIN.CFG[b]) return [b];
+    if (a === 'mark') return Object.keys(EXTRA);
     if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
     if (a === 'fav' && Object.entries(S.q).some(([id, r]) => r && r.s && !QBY[id])) return Object.keys(EXTRA);   // a starred AI question
     return [];
@@ -412,6 +414,7 @@ const EFM2 = (() => {
     h += todayCard() + calLine() + goalCard();
     const nf = MODS.find(m => daysLeft(m.date) >= 0 && DATA[m.id] && FIN.CFG[m.id]);
     if (nf) h += finLink(nf.id, true);
+    h += markCard();
     for (const mt of liveMidterms()) h += mtBanner(mt);
     let more = '';
     // a small reading of the vitals, which opens the Progress page
@@ -431,6 +434,7 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => planGo(+b.dataset.plan));
     const hmo = $('#hmore'); hmo.addEventListener('toggle', () => { try { localStorage.setItem('efm2-hmore', hmo.open ? '1' : '0'); } catch (e) { } });
     $('#goalsel').onchange = e => { S.gl = { n: +e.target.value, t: Date.now() }; save(); home(); };
+    markFresh();
   }
 
   function lastWhen() {
@@ -1079,6 +1083,7 @@ const EFM2 = (() => {
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : ''}</p><h1>Final exam training</h1>
       <p>${FIN.N} questions in ${FIN.MIN} minutes, like the real final${cf.length > 1 ? `, in ${cf.length} parts` : ''}. Every chapter of the exam can come.</p></header>`;
     if (SESS && !SESS.done && SESS.mode === 'exam' && SESS.fx && SESS.mod === mid) h += `<a class="resume" href="#/q"><span><b>Exam not finished</b><span>${esc(SESS.title.replace(/^Exam · /, ''))}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
+    h += mkLine(mid);
     if (cf.length > 1) h += `<ol class="fxparts" aria-label="The parts of the exam">${cf.map((x, i) => { const sb = m.subs.find(y => y.id === x.subs[0]); return `<li style="--pc:${tc((sb || {}).color || mm.color)};flex:${x.n}"><b>${x.n}</b><span>${esc(x.t)}</span></li>`; }).join('')}</ol>`;
     const sets = FIN.SETS[mid] || [], next = sets.findIndex((s, i) => !finDone(mid, String(i + 1)).length);
     h += `<h2 class="sec">The exams</h2><div class="fxsets" style="--mc:${tc(mm.color)}">${sets.map((s, i) => {
@@ -1097,6 +1102,15 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-fx]').forEach(b => b.onclick = () => finGo(mid, b.dataset.fx));
     document.querySelectorAll('[name=fxev]').forEach(b => b.onchange = () => { p.ev = b.dataset.ev === '1'; save(); finView(mid); });
   }
+  // a training kept part by part for the predicted mark: [part, questions, points, questions never done before, their points]
+  function finParts() {
+    let at = 0;
+    return SESS.fx.pt.map(x => {
+      const o = [x.p, x.n, 0, 0, 0];
+      for (const id of SESS.ids.slice(at, at + x.n)) { const p = points(QBY[id], SESS.perm[id] || [], SESS.sel[id] || []); o[2] += p; if (!(S.q[id] && S.q[id].a)) { o[3]++; o[4] += p; } }
+      at += x.n; return o;
+    });
+  }
   // the result of a paper, part by part, and the chapters to work on
   function finResult(seq) {
     const fx = SESS.fx, m = DATA[SESS.mod], by = {}; let at = 0;
@@ -1105,7 +1119,98 @@ const EFM2 = (() => {
     const weak = Object.values(by).filter(c => c.p < c.n * .6).sort((a, b) => (b.n - b.p) - (a.n - a.p)).slice(0, 8);
     return `<section class="evcard fxres"><h3 class="evhd"><span class="evic">${EVI.shapes}</span>${rows.length > 1 ? 'Part by part' : 'Chapters to work on'}</h3>
       ${rows.length > 1 ? `<ul class="fxr">${rows.map(r => { const sb = m.subs.find(y => y.id === finPart(SESS.mod, r.x.p).subs[0]); return `<li style="--pc:${tc((sb || {}).color)}"><span>${esc(finPart(SESS.mod, r.x.p).t)}</span><i><u style="width:${pct(r.pts, r.n)}%"></u></i><b>${fp(r.pts)} / ${r.n}</b></li>`; }).join('')}</ul>` : ''}
-      ${weak.length ? `${rows.length > 1 ? '<h4>Chapters to work on</h4>' : ''}<ul class="fxw">${weak.map(c => { const k = chSums(SESS.mod, c.q.sub, c.q.ch)[0]; return `<li><a href="${k && chReady(SESS.mod, c.q.sub, c.q.ch) ? subLink(SESS.mod, c.q.sub) + '/summary/' + encodeURIComponent(k) : subLink(SESS.mod, c.q.sub)}"><span class="code">${esc(c.q.ch)}</span><span>${esc(chapter(m, c.q.ch).t)}</span><b>${fp(c.p)} / ${c.n}</b></a></li>`; }).join('')}</ul>` : '<p class="small">No weak chapter in this paper.</p>'}</section>`;
+      ${weak.length ? `${rows.length > 1 ? '<h4>Chapters to work on</h4>' : ''}<ul class="fxw">${weak.map(c => { const k = chSums(SESS.mod, c.q.sub, c.q.ch)[0]; return `<li><a href="${k && chReady(SESS.mod, c.q.sub, c.q.ch) ? subLink(SESS.mod, c.q.sub) + '/summary/' + encodeURIComponent(k) : subLink(SESS.mod, c.q.sub)}"><span class="code">${esc(c.q.ch)}</span><span>${esc(chapter(m, c.q.ch).t)}</span><b>${fp(c.p)} / ${c.n}</b></a></li>`; }).join('')}</ul>` : '<p class="small">No weak chapter in this paper.</p>'}${mkLine(SESS.mod)}</section>`;
+  }
+
+  /* ---------- the predicted mark of each final (SAM, 21 Dec 2026): predict.js does the sum, #/mark shows it ----------
+     The AI questions of a module must be loaded (their chapter is in their file): the page loads them; the home page shows
+     the last marks worked out on this device (efm2-mark) and works them out again in the background when answers are newer.
+     S.cc = { module: { v: mark of the continuous assessment out of 20, t } }: typed by the person, never written in the site. */
+  const MK = 'efm2-mark', mkUid = () => (USER && USER.uid) || 'guest';
+  const mkLive = () => MODS.filter(mm => DATA[mm.id] && FIN.CFG[mm.id] && Date.now() < Date.parse(mm.date));
+  function mkLearned(mid) {
+    const st = (S.cal && S.cal.st) || {}, it = new Set(((S.cal && S.cal.it) || []).filter(x => x.x === 1).map(x => x.k)), m = DATA[mid];
+    return id => {
+      const c = chapter(m, id), k = [id, chBase(id)].map(x => `L|${mid}|${x}`), sums = chSums(mid, c.sub, id);
+      return k.some(x => st[x] === 1 || st[x] === 3 || it.has(x)) || (sums.length > 0 && sums.every(x => ((S.sum || {})[mid + '-' + c.sub + '-' + x] || {}).u));
+    };
+  }
+  function mkRead() { try { const c = JSON.parse(localStorage.getItem(MK) || 'null'); return c && c.u === mkUid() && c.m ? c.m : {}; } catch (e) { return {}; } }
+  function markOf(mid) {
+    const m = DATA[mid], now = Date.now();
+    const x = PRE.predict(mid, m.q.concat(m.gq, m.cq, m.tq || []), { q: S.q, ex: S.ex, log: S.log, learned: mkLearned(mid), mem: r => strength(r, now), now });
+    if (extraOk(mid)) { const c = mkRead(); c[mid] = x.ok ? { v: x.mark, lo: x.lo, hi: x.hi, t: now } : { t: now }; try { localStorage.setItem(MK, JSON.stringify({ u: mkUid(), m: c })); } catch (e) { } }
+    return x;
+  }
+  // the meter: 0 to 20, the likely range as a band, the mark as a line, a small tick at 10
+  const mkMeter = (v, lo, hi) => `<span class="mkm" role="img" aria-label="Predicted ${v} out of 20, likely between ${lo} and ${hi}"><i class="mkb" style="left:${lo * 5}%;width:${Math.max(2, (hi - lo) * 5)}%"></i><i class="mkv" style="left:${v * 5}%"></i><i class="mk10"></i></span>`;
+  function mkLine(mid) {
+    if (!PRE || !FIN.CFG[mid] || !extraOk(mid)) return '';
+    const x = markOf(mid); if (!x.ok) return '';
+    return `<a class="mkln" href="#/mark/${mid}"><span>Predicted mark for the final, if it was today</span><b>${x.mark} / 20</b></a>`;
+  }
+  // the home card: the last marks known, one line a module
+  function markCard() {
+    if (!PRE) return '';
+    const c = mkRead(), l = mkLive(); if (!l.length) return '';
+    const some = l.some(mm => c[mm.id] && c[mm.id].v != null);
+    return `<section class="mkhome" id="mkhome"><div class="mkh-t"><h2>My predicted marks</h2><a href="#/mark">${some ? 'Details' : 'Open'}</a></div>
+      ${some ? `<ul>${l.map(mm => { const x = c[mm.id] || {}; return `<li><a href="#/mark/${mm.id}"><span>${esc(mm.short)}</span>${x.v != null ? mkMeter(x.v, x.lo, x.hi) + `<b>${x.v}<small> / 20</small></b>` : '<em>not enough answers yet</em>'}</a></li>`; }).join('')}</ul><p class="small">If the exams were today. The band is the likely range.</p>`
+        : '<p class="small">Answer questions or take a final exam training, and your likely mark in each module shows here.</p>'}</section>`;
+  }
+  // answers newer than the marks shown (this device or another): worked out again once the home page is drawn
+  function markFresh() {
+    if (!PRE || !$('#mkhome')) return;
+    const c = mkRead(), n = Object.values(S.q).filter(r => r && r.a); if (!n.length && !S.ex.length) return;
+    const last = Math.max(+S.r0 || 0, ...S.ex.map(e => e.t || 0), n.reduce((t, r) => Math.max(t, r.t || 0), 0)), day = dayKey(Date.now());
+    const old = mkLive().filter(mm => { const x = c[mm.id]; return !x || x.t <= last || dayKey(x.t) !== day; });
+    if (!old.length) return;
+    setTimeout(async () => {
+      for (const mm of old) { if (!$('#mkhome')) return; try { await needMod(mm.id); } catch (e) { return; } }   // offline: the last marks stay
+      const el = $('#mkhome'); if (!el) return;
+      old.forEach(mm => markOf(mm.id)); el.outerHTML = markCard();
+    }, 1200);
+  }
+  const mkCC = mid => { const x = (S.cc || {})[mid]; return x && x.v != null && x.v >= 0 && x.v <= 20 ? +x.v : null; };
+  function mkFinal(mid, x) {
+    const cc = mkCC(mid); if (cc == null) return `<span class="small">Type it to see your module mark (assessment ${PRE.CC * 100}&nbsp;%, final ${100 - PRE.CC * 100}&nbsp;%).</span>`;
+    const nd = PRE.need(cc, 10), t = Math.round(PRE.total(cc, x.ok ? x.raw * 20 : 0) * 10) / 10;
+    return `${x.ok ? `<b>Module mark: about ${t} / 20</b>` : ''}<span class="small">You need ${nd} / 20 at the final to reach 10 in the module.</span>`;
+  }
+  function markView(focus) {
+    setNav('stats'); crumbs([['Predicted marks', '#/mark']]);
+    const l = MODS.filter(mm => DATA[mm.id] && FIN.CFG[mm.id]), CONF = ['Rough guess', 'Fair', 'Good'];
+    let h = `<header class="phead"><h1>My predicted marks</h1><p>What you would get at each final if it was today, from your final exam trainings first, then your QCM answers. It goes up as you revise.</p></header><div class="mks">`;
+    const X = {};
+    for (const mm of l) {
+      const m = DATA[mm.id], dl = daysLeft(mm.date), x = X[mm.id] = markOf(mm.id), nx = x.chs ? x.chs.filter(c => c.gain >= .1).slice(0, 4) : [], left = x.chapters - x.started;
+      h += `<article class="mk" id="mk-${mm.id}" style="--mc:${tc(mm.color)}"><header><h2><a href="#/s3/${mm.id}">${esc(mm.title)}</a></h2><span>${fmtDate(mm.date)}${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : ''}</span></header>`;
+      if (!x.ok) h += `<p class="mk0"><b>Not enough answers yet</b><span>${x.answers} question${x.answers === 1 ? '' : 's'} done on the chapters of the exam. The mark shows from 25, or after one final exam training.</span></p>`;
+      else h += `<div class="mk-n"><p class="mk-v"><b>${x.mark}</b><small> / 20</small></p><p class="mk-r"><b>Likely between ${x.lo} and ${x.hi}</b><span><i class="mkc c${x.conf}">${CONF[x.conf]}</i> from ${x.papers ? `${x.papers} final training${x.papers > 1 ? 's' : ''} and ` : ''}${x.answers} questions${x.papers ? '' : ', no final training yet'}</span></p></div>
+        <div class="mk-m">${mkMeter(x.mark, x.lo, x.hi)}<span class="mk-s" aria-hidden="true"><i>0</i><i>10</i><i>20</i></span></div>
+        ${left > 0 && x.known < .95 && x.startedMark != null ? `<p class="mk-l">${left} of ${x.chapters} chapters not started: they count as almost lost. On the ones you have worked on, you are at about <b>${x.startedMark} / 20</b>.</p>` : ''}
+        ${x.parts.length > 1 ? `<ul class="fxr">${x.parts.map(p => { const sb = m.subs.find(y => y.id === p.sub) || {}; return `<li style="--pc:${tc(sb.color || mm.color)}"><span>${esc(p.t)}</span><i><u style="width:${Math.round(100 * p.p)}%"></u></i><b>${Math.round(p.p * 40) / 2} / 20</b></li>`; }).join('')}</ul>` : ''}
+        ${nx.length ? `<h3>Where you can win the most</h3><ul class="fxw">${nx.map(c => { const ch = chapter(m, c.ch), k = chSums(mm.id, ch.sub, c.ch)[0]; return `<li><a href="${k ? subLink(mm.id, ch.sub) + '/summary/' + encodeURIComponent(k) : subLink(mm.id, ch.sub)}"><span class="code">${esc(c.ch)}</span><span>${esc(ch.t)}<small>${c.started ? (c.n ? `${c.n} question${c.n > 1 ? 's' : ''} done, about ${Math.round(100 * c.p)} % of the points` : 'learned, no question done yet') : 'not started'}</small></span><b>+${(Math.round(c.gain * 10) / 10).toFixed(1)}</b></a></li>`; }).join('')}</ul>` : ''}`;
+      const cc = mkCC(mm.id);
+      h += `<div class="mk-cc"><label>My CC mark <input type="text" inputmode="decimal" maxlength="5" size="5" data-cc="${mm.id}" value="${cc == null ? '' : cc}" placeholder="–" autocomplete="off"> / 20</label><p data-ccr="${mm.id}">${mkFinal(mm.id, x)}</p></div>
+        <a class="btn${x.papers ? '' : ' go'}" href="#/final/${mm.id}">Final exam training</a></article>`;
+    }
+    h += `</div><details class="fxhow"><summary>How the mark is worked out</summary>
+      <p><b>The final exam trainings lead.</b> A training of these last days weighs more than all your QCM together; it counts half as much after 5 days. A fixed exam taken again does not count, because you know its questions.</p>
+      <p><b>Then your QCM, chapter by chapter.</b> Your first answer to a question counts, not the ones after you saw the correction. Each chapter weighs what it weighs in the final. Questions you already did help only as much as each prof reuses old questions.</p>
+      <p><b>Chapters not started</b> count about 1 point in 5, what you get by guessing. The "+" next to a chapter is what it would add to your mark if you got 85 % of its points.</p>
+      <p><b>It is an estimate, not a promise.</b> The real mark should fall in the range about 8 times out of 10, if the exam is as hard as the questions here. It has not been compared with real marks yet.</p></details>`;
+    $('#app').innerHTML = h;
+    document.querySelectorAll('[data-cc]').forEach(b => {
+      b.oninput = () => {
+        const mid = b.dataset.cc, t = b.value.trim().replace(',', '.'), v = t === '' ? null : +t, bad = v != null && !(v >= 0 && v <= 20);
+        b.setAttribute('aria-invalid', bad ? 'true' : 'false');
+        if (bad) { document.querySelector(`[data-ccr="${mid}"]`).innerHTML = '<span class="small">A mark between 0 and 20.</span>'; return; }
+        (S.cc = S.cc || {})[mid] = { v, t: Date.now() }; save();
+        document.querySelector(`[data-ccr="${mid}"]`).innerHTML = mkFinal(mid, X[mid]);
+      };
+    });
+    if (focus) { const el = document.getElementById('mk-' + focus); if (el) el.scrollIntoView(); }
   }
 
   /* ---------- formulas and normal values (Biochemistry, Physiology 2): copied from the checked summaries (sheets.js) ---------- */
@@ -1598,7 +1703,7 @@ const EFM2 = (() => {
       else if (!prc && (SESS.sel[x] || []).length) cls += 'ans';
       return `<button class="${cls}" data-go="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`;
     }).join('')}</div></div>`;
-    h += `<div class="qcard evc ${checked ? 'done' : ''}" style="--cc:${tc(s.color)}">
+    h += `<div class="qcard evc ${checked ? 'done' : ''}"${SESS.mode === 'exam' && !checked ? ' data-ex' : ''} style="--cc:${tc(s.color)}">
       ${ev && SESS.qt ? ring(evQLeft(), SESS.qt) : ''}
       ${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : ''}
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
@@ -1715,7 +1820,7 @@ const EFM2 = (() => {
     r.p = p != null ? p : ok ? 1 : 0;   // points of the last answer: 1, 0.5 or 0
     r.a = (r.a || 0) + 1; r.c = (r.c || 0) + (ok ? 1 : 0); r.l = ok ? 1 : 0; r.t = Date.now();
     r.k = ok ? (r.k || 0) + 1 : 0;   // right answers in a row: memory fades slower
-    if (r.f == null) r.f = ok ? 1 : 0;
+    if (r.f == null) { r.f = ok ? 1 : 0; if (r.p === .5) r.fp = .5; }   // the first answer (fp: half a point), for the predicted mark
     countAnswer();
     const log = S.log = S.log || []; log.push([r.t, id, ok ? 1 : 0]); if (log.length > 2000) log.splice(0, log.length - 2000);
   }
@@ -1739,9 +1844,10 @@ const EFM2 = (() => {
   function submitExam(auto) {
     if (!auto && !confirmTwice()) return;
     let ok = 0, pts = 0;
+    const pt = SESS.fx ? finParts() : null;   // before record(): it still knows which questions are new
     for (const id of SESS.ids) { const sl = SESS.sel[id] || [], p = points(QBY[id], SESS.perm[id], sl); if (p === 1) ok++; pts += p; if (sl.length) record(id, p === 1, p); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.pts = pts; SESS.i = 0; SESS.end = Date.now(); SESS.red = 0;
-    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? { fx: SESS.fx.k } : {}));
+    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? { fx: SESS.fx.k, pt } : {}));
     save(); saveSess(true); examResult();
   }
   let _cf = 0;
@@ -2081,7 +2187,7 @@ const EFM2 = (() => {
       <div class="seg" role="radiogroup" aria-label="Theme">${[['light', 'Light'], ['dark', 'Black'], ['auto', 'Same as my device']].map(([k, l]) => `<button role="radio" aria-checked="${tp === k}" class="${tp === k ? 'on' : ''}" data-th="${k}">${l}</button>`).join('')}</div>
       <p class="small">Black is easier on the eyes at night and saves battery on phones.</p>
       ${installHtml()}
-      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards, the stars on chapters and cards, and your revision calendar stay.</span></div></section>`;
+      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards, the stars on chapters and cards, your CC marks and your revision calendar stay.</span></div></section>`;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
@@ -2090,7 +2196,7 @@ const EFM2 = (() => {
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
       // my settings, the stars on chapters and cards and my own cards stay
-      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
+      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, cc: S.cc, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
@@ -2123,8 +2229,8 @@ const EFM2 = (() => {
     if (c.tm && typeof c.tm === 'object') { S.tm = S.tm || {};
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
-    // diagrams labelled, starred chapters and cards, my own cards: entry by entry, the one changed last wins
-    for (const f of ['lab', 'fav', 'mc']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    // diagrams labelled, starred chapters and cards, my own cards, my CC marks: entry by entry, the one changed last wins
+    for (const f of ['lab', 'fav', 'mc', 'cc']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
     // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
@@ -2256,7 +2362,7 @@ const EFM2 = (() => {
   }
   function forgetDevice() {
     S = { q: {}, ex: [], pref: {} }; SESS = null;
-    try { [KEY, SKEY, 'efm2-owner'].forEach(k => localStorage.removeItem(k)); } catch (e) { }
+    try { [KEY, SKEY, 'efm2-owner', MK].forEach(k => localStorage.removeItem(k)); } catch (e) { }
   }
   function enter() { document.body.classList.remove('gate'); showMe(); route(); }
   // the version (set in index.html) makes every phone fetch the new files after an update, not an old copy
@@ -2314,7 +2420,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', online: 'Who is online' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', online: 'Who is online' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
@@ -2341,6 +2447,7 @@ const EFM2 = (() => {
     cal: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2.5M13.5 14H16M8 17h2.5"/>',
     hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
     chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
+    mark: '<path d="M4 16.5a8 8 0 1 1 16 0M12 16.5l3.6-5"/><circle cx="12" cy="16.5" r="1.3"/>',
     cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
     star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
     sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/>',
@@ -2362,6 +2469,7 @@ const EFM2 = (() => {
     h += `<a href="#/cal">${sic('grid')}<span>Revision calendar</span>${n(cl ? cl + ' late' : '', 'lt')}</a>
       <a href="#/final">${sic('play')}<span>Final exam training</span></a>
       <a href="#/lab">${sic('tag')}<span>Label the diagrams</span></a>
+      <a href="#/mark">${sic('mark')}<span>My predicted marks</span></a>
       <a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
       <a href="#/eve">${sic('sun')}<span>Morning sheet</span>${n(nx && eveOf(nx.id).length ? esc(nx.short) : '')}</a>
@@ -2400,6 +2508,7 @@ const EFM2 = (() => {
     }
     return h + `<button class="side-theme" id="sidetheme" type="button" aria-pressed="${DARK ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Dark mode</span><i class="sw2" aria-hidden="true"></i></button>
       <button class="side-theme" id="sidesw" type="button" aria-pressed="${window.EFM2SW && EFM2SW.shown() ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V10M10 3.5h4M12 3.5v3"/></svg><span>Stopwatch</span><i class="sw2" aria-hidden="true"></i></button>
+      <button class="side-theme" id="sidegl" type="button" aria-pressed="${window.EFM2GL && EFM2GL.on() ? 'true' : 'false'}" title="Point at a medical word, or tap it on a phone: simple English and French"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v15H7.5A2.5 2.5 0 0 0 5 20.5zM5 20.5A2.5 2.5 0 0 0 7.5 21H19v-3M9 7.5h6M9 11h4"/></svg><span>Word definitions</span><i class="sw2" aria-hidden="true"></i></button>
       <p class="side-foot">Every exam is at 11:00, Casablanca time.</p>`;
   }
   // the link of the page shown: the longest menu link the address starts with
@@ -2424,6 +2533,7 @@ const EFM2 = (() => {
     const x = $('#sidex'); if (x) x.onclick = () => sideOpen(false);
     const th = $('#sidetheme'); if (th) th.onclick = e => { e.stopPropagation(); setTheme(DARK ? 'light' : 'dark'); };
     const sw = $('#sidesw'); if (sw) sw.onclick = e => { e.stopPropagation(); if (window.EFM2SW) EFM2SW.toggle(); if (!docked()) sideOpen(false); };
+    const gl = $('#sidegl'); if (gl) gl.onclick = e => { e.stopPropagation(); if (window.EFM2GL) EFM2GL.toggle(); };
     tabMark();
     el.onclick = e => { if (e.target.closest('a') && !docked()) sideOpen(false); };
     const on = el.querySelector('a.on');
@@ -2462,7 +2572,7 @@ const EFM2 = (() => {
     const hs = location.hash || '#/', live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod];
     const mid = $('#tabmid');
     if (mid) { mid.setAttribute('href', live ? '#/q' : '#/s3'); mid.querySelector('span').textContent = live ? 'Continue' : 'Modules'; mid.classList.toggle('live', !!live); }
-    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : hs.startsWith('#/stats') ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates|lab)/.test(hs) ? 'study' : '';
+    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates|lab)/.test(hs) ? 'study' : '';
     tb.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   function tabInit() {
@@ -3081,6 +3191,7 @@ service cloud.firestore {
       else if (a === 'm') modView(b);
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'final') b ? finView(b) : finIndex();
+      else if (a === 'mark' && PRE) markView(b);
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'radar') radar(b);
@@ -3163,5 +3274,5 @@ service cloud.firestore {
     tabInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, mark: id => markOf(id), needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();
