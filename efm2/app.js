@@ -143,6 +143,7 @@ const EFM2 = (() => {
     const h = location.hash, m = /^#\/(?:s3|m|radar|sheet)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
     if (m && DATA[m[1]]) return m[1];
     if (mt && midterm(mt[1])) return midterm(mt[1]).mod;
+    if (h.startsWith('#/photos')) return PICMOD;
     if (h.startsWith('#/q') && SESS && DATA[SESS.mod]) return SESS.mod;
     return 'gen';   // home, progress, cards due… : counted, but in no module
   }
@@ -510,7 +511,7 @@ const EFM2 = (() => {
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
     for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += finLink(mid) + eveLink(mid) + sheetLink(mid) + `<div class="subs">`;
+    h += finLink(mid) + picLink(mid) + eveLink(mid) + sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
@@ -542,7 +543,7 @@ const EFM2 = (() => {
           ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${finLink(mid)}${eveLink(mid, sid)}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
+      ${finLink(mid)}${picLink(mid, sid)}${eveLink(mid, sid)}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
@@ -792,7 +793,7 @@ const EFM2 = (() => {
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, base]] : [C_S3, [s.title, base]];
     crumbs(pre.concat([['Summary', base + '/summary'], [code, '#']]));
     $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
-    loadSum(mid, sid, code).then(d => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
+    Promise.all([loadSum(mid, sid, code), mid === PICMOD ? loadPics().catch(() => { }) : 0]).then(([d]) => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
   }
   function renderSum(m, s, d, base) {
     const key = d.mod + '-' + d.sub + '-' + d.code;
@@ -812,7 +813,8 @@ const EFM2 = (() => {
     const sdecks = own.length ? own : chDecks(d.mod, d.sub, cid);
     const svids = chVids(d.mod, d.sub, cid);
     const book = sdecks.length && sdecks[0].u === 'Page';   // History and Art: the prof's booklet, page by page
-    const parts = [['u', 'Understand'], ['w', 'Video'], ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
+    const pics = picsOf(key);
+    const parts = [['u', 'Understand'], ['p', 'Describe'], ['w', 'Video'], ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'p' || pics.length) && (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : ''}<h1>${d.title}</h1>
         <p class="src">Source: ${d.src.url ? `<a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>` : esc(d.src.file)}${d.src.pages ? `, pages ${esc(d.src.pages)}` : d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
@@ -831,6 +833,7 @@ const EFM2 = (() => {
         ${(d.prof_said || []).length ? `<div class="prof"><h3 class="lb">${book ? 'In the booklet, the prof stressed' : 'On the slides, the prof stressed'}</h3><ul>${d.prof_said.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
+      ${pics.length ? `<section id="p" class="part"><h2 class="ph">Describe the picture</h2><p class="lead">${pics.length > 1 ? pics.length + ' real pictures' : 'One real picture'} of this chapter. Describe aloud what you see, in the order given, then open the answer.</p><div id="pbox"></div></section>` : ''}
       ${svids.length ? `<section id="w" class="part"><h2 class="ph">Video lesson</h2><p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p><div id="vview"></div></section>` : ''}
       ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">${book ? 'Course booklet' : 'Course slides'}</h2><p class="lead">${book ? "The prof's booklet, page by page, opened at this chapter. Use the arrows, swipe, or the slider." : "The prof's lecture, slide by slide. Use the arrows, swipe, or the slider. You can also open it on Drive or download it."}</p><div id="sview"></div></section>` : ''}
       ${book && !radar.length && !cq.length ? '' : `<section id="x" class="part"><h2 class="ph">Exam radar</h2>
@@ -883,10 +886,110 @@ const EFM2 = (() => {
     const redeck = () => { const it = deckItems(); if (it.length) deck($('#deck'), it); else $('#deck').innerHTML = ''; };
     redeck(); myCardsBox($('#myc'), key, redeck);
     bindFav(app.querySelector('.shead'));
+    if (pics.length) picBox($('#pbox'), pics, { key });
     if (svids.length) vidPlayer($('#vview'), svids, 0);
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
     if (sdecks.length) { const m0 = /(?:slides|pages) (\d+)\s*[–-]/.exec((d.src && d.src.pages ? 'pages ' + d.src.pages : '') || d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
+  }
+
+  /* ---------- describe the picture (SAM, 21 Dec 2026: "décrire les images", real photos instead of drawings) ----------
+     pics/pics.js (written by build/pics/build.py) = window.EFM2_PICS: [{id, ch: summary keys, k: kind, i: image, w, h, q: context,
+     n: name of the sign, say: model description, p: [[x, y, r, text]] in % of the image, m: meaning, x: trap, s: {by, lic, u}, b: beyond the slides in}].
+     S.pic[id] = {r: 1 described well or 0 missed, t}. Shown as a part of each Semiology summary, and mixed on #/photos. */
+  const PICMOD = 'sem1';
+  const PICHOW = {
+    'X-ray': ['Which film, which side', 'Where is it not normal', 'White or black, even or not, sharp edges or not', 'Are the trachea and the heart in place', 'Name the sign, then the disease'],
+    ECG: ['Rate', 'Regular or not', 'A P wave before each QRS', 'QRS narrow or wide', 'ST segment and T wave', 'Name it'],
+    Photo: ['Which part of the body', 'Where is the lesion, one side or both', 'Colour, shape, size, edges, how many', 'The skin around it', 'Name the sign, then the disease']
+  };
+  PICHOW['CT scan'] = PICHOW.MRI = ['Which exam, which cut', 'Which organ, which side', 'Darker or brighter than the tissue around', 'What is pushed or pulled', 'Name the sign, then the disease'];
+  PICHOW['Barium X-ray'] = ['What is the white column', 'Is it too wide, too narrow, in the wrong place', 'Smooth or irregular', 'Does it go down', 'Name the sign, then the disease'];
+  PICHOW.Endoscopy = ['Which organ', 'Flat, hollow or raised', 'Colour, edges, blood or not', 'The mucosa around, the lumen', 'Name the lesion, then what to do'];
+  const picHow = k => PICHOW[k] || PICHOW.Photo;
+  const loadPics = () => window.EFM2_PICS ? Promise.resolve() : loadScript('pics/pics.js');
+  const picsOf = key => (window.EFM2_PICS || []).filter(p => p.ch.includes(key));
+  const picRec = id => (S.pic || {})[id];
+  function picLink(mid, sid) {
+    if (mid !== PICMOD) return '';
+    const n = Object.keys(S.pic || {}).length;
+    return `<a class="shlk pclk" href="#/photos${sid ? '/' + sid : ''}"><b>Describe the picture</b><span>Real photos, X-rays and ECGs: say what you see, then check${n ? `. ${n} done` : ''}</span></a>`;
+  }
+  const picRings = p => p.p.map(([x, y, r], k) => `<i class="dpc-r" data-r="${k}" style="left:${x}%;top:${y}%;width:${r * 2}%"><b>${k + 1}</b></i>`).join('');
+  // list: the pictures in the order to show; o.key = the chapter of the page (else the link to each picture's chapter is shown)
+  function picBox(el, list, o = {}) {
+    let i = 0, open = false, run = {}, txt = '';
+    const stop = () => { const z = el.querySelector('.dpc-z'); if (z) { z.remove(); document.removeEventListener('keydown', esc1); } };
+    const esc1 = e => { if (e.key === 'Escape') stop(); };
+    const go = (k, reveal) => { i = k; open = !!reveal; txt = ''; draw(); const t = el.querySelector('.dpc-top'); if (t && t.getBoundingClientRect().top < 110) t.scrollIntoView({ block: 'start' }); };
+    function zoom() {
+      const p = list[i], z = document.createElement('div');
+      z.className = 'dpc-z'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-label', 'Large picture');
+      z.innerHTML = `<button class="dpc-zx" type="button" aria-label="Close">×</button><div class="dpc-zs"><div class="dpc-im" style="aspect-ratio:${p.w}/${p.h};--r:${p.w / p.h}"><img src="${esc(p.i)}" alt="">${open ? picRings(p) : ''}</div></div>`;
+      el.appendChild(z); document.addEventListener('keydown', esc1);
+      const im = z.querySelector('.dpc-im'); im.onclick = () => im.classList.toggle('x2');
+      z.onclick = e => { if (!e.target.closest('.dpc-im')) stop(); };
+      z.querySelector('.dpc-zx').focus();
+    }
+    function end() {
+      const miss = list.filter(p => run[p.id] === 0), ok = list.filter(p => run[p.id] === 1).length;
+      el.innerHTML = `<div class="dpc dpc-end"><p class="dpc-big">${ok} of ${list.length} described well</p>
+        <p>${miss.length ? 'Look again at: ' + miss.map(p => esc(p.n)).join(', ') + '.' : ok === list.length ? 'You can describe them all.' : ''}</p>
+        <div class="dpc-act">${miss.length ? '<button class="btn go" type="button" data-miss>Do the missed ones again</button>' : ''}<button class="btn" type="button" data-all>Start again</button>${o.key ? '<a class="btn" href="#/photos">All the pictures, mixed</a>' : ''}</div></div>`;
+      const m = el.querySelector('[data-miss]'); if (m) m.onclick = () => picBox(el, miss, o);
+      el.querySelector('[data-all]').onclick = () => { run = {}; go(0); };
+    }
+    function draw() {
+      const p = list[i], r = picRec(p.id), by = p.b && (o.key ? p.b.includes(o.key) : true);
+      const last = i === list.length - 1;
+      el.innerHTML = `<div class="dpc${open ? ' open' : ''}">
+        <div class="dpc-top"><span>Picture ${i + 1} of ${list.length}</span>${list.length <= 14 ? `<span class="dpc-dots">${list.map((x, k) => { const q = picRec(x.id); return `<button type="button" class="${k === i ? 'on ' : ''}${q ? q.r ? 'ok' : 'no' : ''}" data-k="${k}" aria-label="Picture ${k + 1}${q ? q.r ? ', described well' : ', missed' : ''}"></button>`; }).join('')}</span>` : ''}</div>
+        <div class="dpc-g">
+          <figure><div class="dpc-im" data-zoom style="aspect-ratio:${p.w}/${p.h};--r:${p.w / p.h};--mw:${Math.max(300, Math.round(p.w * 2.2))}px"><img src="${esc(p.i)}" width="${p.w}" height="${p.h}" alt="${open ? esc(p.say) : esc(p.k) + ' to describe'}">${open ? picRings(p) : ''}</div>
+            <div class="dpc-ft"><button class="lk" type="button" data-zoom>Enlarge</button>${open ? '<button class="lk" type="button" data-hide>Hide the circles</button>' : ''}</div></figure>
+          <div class="dpc-s"><p class="dpc-k">${esc(p.k)}</p><p class="dpc-q">${esc(p.q)}</p>
+          ${open ? `${txt ? `<div class="dpc-me"><b>You wrote</b><p>${esc(txt)}</p></div>` : ''}
+            <h3 class="dpc-n" tabindex="-1">${esc(p.n)}${by ? ' <span class="dpc-b">Beyond the slides</span>' : ''}</h3>
+            <p class="dpc-say"><b>Say it like this.</b> ${esc(p.say)}</p>
+            <ol class="dpc-l">${p.p.map((x, k) => `<li><button type="button" data-r="${k}"><i>${k + 1}</i><span>${esc(x[3])}</span></button></li>`).join('')}</ol>
+            <p class="dpc-m"><b>What it suggests</b>${esc(p.m)}</p><p class="dpc-x"><b>Trap</b>${esc(p.x)}</p>
+            <div class="dpc-act"><button class="btn go" type="button" data-ok="1">I described it well</button><button class="btn" type="button" data-ok="0">I missed something</button></div>`
+          : `<ol class="dpc-how">${picHow(p.k).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+            <textarea class="dpc-t" rows="3" maxlength="800" aria-label="Your description" placeholder="Say it aloud, or write it here"></textarea>
+            <div class="dpc-act"><button class="btn go" type="button" data-show>Show the answer</button>${last ? '' : '<button class="lk" type="button" data-skip>Skip</button>'}</div>`}</div>
+        </div>
+        ${open ? `<p class="dpc-src">${p.s ? `Real picture from a medical article, not from the prof's slides: <a href="${esc(p.s.u)}" target="_blank" rel="noopener">${esc(p.s.by)}</a>, ${esc(p.s.lic)}${p.s.c ? ', cropped' : ''}, via PubMed Central (NLM). Circles added here.` : "Picture from the prof's course. Circles added here."}${o.key ? '' : ` Chapter${p.ch.length > 1 ? 's' : ''}: ${p.ch.map(k => { const [m, s, c] = k.split('-'); return `<a href="${subLink(m, s)}/summary/${encodeURIComponent(c)}">${esc(c)}</a>`; }).join(', ')}.`}</p>` : ''}</div>`;
+      el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => go(+b.dataset.k));
+      el.querySelectorAll('[data-zoom]').forEach(b => b.onclick = zoom);
+      const sh = el.querySelector('[data-show]'); if (sh) sh.onclick = () => { txt = el.querySelector('.dpc-t').value.trim(); open = true; draw(); el.querySelector('.dpc-n').focus({ preventScroll: true }); };
+      const sk = el.querySelector('[data-skip]'); if (sk) sk.onclick = () => go(i + 1);
+      const hd = el.querySelector('[data-hide]'); if (hd) hd.onclick = () => { const on = el.querySelector('.dpc').classList.toggle('bare'); hd.textContent = on ? 'Show the circles' : 'Hide the circles'; };
+      el.querySelectorAll('.dpc-l button').forEach(b => b.onclick = () => { const on = b.classList.contains('hi'); el.querySelectorAll('.hi').forEach(x => x.classList.remove('hi')); if (!on) { b.classList.add('hi'); el.querySelector(`.dpc-g .dpc-r[data-r="${b.dataset.r}"]`).classList.add('hi'); } });
+      el.querySelectorAll('[data-ok]').forEach(b => b.onclick = () => { run[p.id] = +b.dataset.ok; (S.pic = S.pic || {})[p.id] = { r: +b.dataset.ok, t: Date.now() }; save(); sideNav(); last ? end() : go(i + 1); });
+    }
+    draw();
+  }
+  let PICF = '';   // the filter of the mixed page: '' all, 'm' the missed ones
+  function picView(sid) {
+    const m = DATA[PICMOD], mm = modMeta(PICMOD); if (!m) return home();
+    if (sid && !m.subs.some(s => s.id === sid)) sid = '';
+    setNav('home'); crumbs([C_S3, cMod(mm), ['Describe the picture', '#/photos']]);
+    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+    const tok = location.hash;
+    loadPics().then(() => { if (location.hash !== tok) return;
+      const inSub = (p, s) => p.ch.some(k => k.startsWith(PICMOD + '-' + s + '-')), all = window.EFM2_PICS.filter(p => !sid || inSub(p, sid));
+      const miss = all.filter(p => picRec(p.id) && !picRec(p.id).r), done = all.filter(p => picRec(p.id)).length;
+      if (PICF === 'm' && !miss.length) PICF = '';
+      // never seen first, then the missed ones, then the known ones; mixed inside each group
+      const rank = p => { const r = picRec(p.id); return !r ? 0 : r.r ? 2 : 1; };
+      const l = (PICF === 'm' ? miss : all).map(p => [rank(p) + Math.random(), p]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+      const chip = (href, t, n, on) => `<a class="dpc-c${on ? ' on' : ''}" href="${href}"${on ? ' aria-current="true"' : ''}>${esc(t)} <small>${n}</small></a>`;
+      $('#app').innerHTML = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Describe the picture</h1><p>Look, describe aloud in the order given, then open the answer. ${done} of ${all.length} done${miss.length ? `, ${miss.length} to see again` : ''}.</p></header>
+        <nav class="dpc-cs" aria-label="Which pictures">${chip('#/photos', 'All', window.EFM2_PICS.length, !sid)}${m.subs.map(s => { const n = window.EFM2_PICS.filter(p => inSub(p, s.id)).length; return n ? chip('#/photos/' + s.id, s.title, n, sid === s.id) : ''; }).join('')}${miss.length ? `<button class="dpc-c${PICF === 'm' ? ' on' : ''}" type="button" id="picmiss" aria-pressed="${PICF === 'm'}">Missed <small>${miss.length}</small></button>` : ''}</nav>
+        <div id="picbox"></div>`;
+      picBox($('#picbox'), l);
+      const mb = $('#picmiss'); if (mb) mb.onclick = () => { PICF = PICF === 'm' ? '' : 'm'; picView(sid); };
+    }).catch(() => { if (location.hash === tok) $('#app').innerHTML = '<div class="soonbox"><div><b>The pictures did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
   }
 
   // "+ my card": write, change or delete my own cards for one chapter (key = summary key)
@@ -2228,8 +2331,8 @@ const EFM2 = (() => {
     if (c.tm && typeof c.tm === 'object') { S.tm = S.tm || {};
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
-    // starred chapters and cards, my own cards, my CC marks: entry by entry, the one changed last wins
-    for (const f of ['fav', 'mc', 'cc']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    // starred chapters and cards, my own cards, my CC marks, described pictures: entry by entry, the one changed last wins
+    for (const f of ['fav', 'mc', 'cc', 'pic']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
     // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
@@ -2247,6 +2350,7 @@ const EFM2 = (() => {
     if (Array.isArray(o.ex)) o.ex = o.ex.filter(e => e && (e.t || 0) >= r0);
     if (Array.isArray(o.log)) o.log = o.log.filter(x => Array.isArray(x) && x[0] >= r0);
     if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
+    if (o.pic && typeof o.pic === 'object') for (const [k, r] of Object.entries(o.pic)) if (!r || (r.t || 0) < r0) delete o.pic[k];
     if (o.plan && (o.plan.t || 0) < r0) delete o.plan;
     // revision time: the days before the day of the reset
     if (o.tm && typeof o.tm === 'object') { const d0 = dayKey(r0); for (const D of Object.values(o.tm)) for (const day of Object.keys(D || {})) if (day < d0) delete D[day]; }
@@ -2476,13 +2580,14 @@ const EFM2 = (() => {
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
     const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
-    const cur = ((/^#\/(?:s3|radar|m|final)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
+    const cur = ((/^#\/(?:s3|radar|m|final)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/photos') ? PICMOD : '') || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date), when = `${fmtDM(mm.date)}`;
       const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
       if (!m) { h += `<div class="side-m off" style="--mc:${tc(mm.color)}"><div class="side-mh">${head}</div></div>`; continue; }
       let body = m.subs.length > 1 ? `<a class="side-all" href="#/s3/${mm.id}">All of ${esc(mm.short)}<small>${dl > 0 ? dl + ' days left' : dl === 0 ? 'today' : 'done'}</small></a>` : '';
       if (FIN.CFG[mm.id]) body += `<a class="side-all side-fx" href="#/final/${mm.id}">Final exam training${n(finAny(mm.id).length ? finAny(mm.id).length + ' done' : '')}</a>`;
+      if (mm.id === PICMOD) body += `<a class="side-all" href="#/photos">Describe the picture${n(Object.keys(S.pic || {}).length ? Object.keys(S.pic).length + ' done' : '')}</a>`;
       if (eveOf(mm.id).length) body += `<a class="side-all" href="#/eve/${mm.id}">The morning sheet</a>`;
       if ((SHEETS[mm.id] || []).length) body += `<a class="side-all" href="#/sheet/${mm.id}">Formulas and normal values</a>`;
       for (const s of m.subs) {
@@ -2565,7 +2670,7 @@ const EFM2 = (() => {
     const hs = location.hash || '#/', live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod];
     const mid = $('#tabmid');
     if (mid) { mid.setAttribute('href', live ? '#/q' : '#/s3'); mid.querySelector('span').textContent = live ? 'Continue' : 'Modules'; mid.classList.toggle('live', !!live); }
-    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates)/.test(hs) ? 'study' : '';
+    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates|photos)/.test(hs) ? 'study' : '';
     tb.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   function tabInit() {
@@ -3192,6 +3297,7 @@ service cloud.firestore {
       else if (a === 'fav') favView();
       else if (a === 'sheet' && b) sheetView(b);
       else if (a === 'eve') eveView(b);
+      else if (a === 'photos') picView(b);
       else if (a === 'dates') datesView();
       else if (a === 'cal') calView();
       else if (a === 'online') onlineView();

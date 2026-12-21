@@ -89,6 +89,7 @@ tags: [["ex", "asked 1×"]]
 | ECG | regular, one P before each QRS | **no distinct P waves**, **irregularly irregular** QRS |
 - [fc Fibrillation] __a rapid and irregular, out-of-phase contraction where the SA node is no longer controlling the heart rate__ (RT23)
 - [ts Pulse] only some of the chaotic impulses pass the AV node → the ventricles beat **irregularly irregular** {bs BEYOND THE SLIDES}
+fig: P5
 @sec Causes of AF (slides 17–18, 29)
 key: Structural heart disease: hypertension, coronary artery disease, valve disease (especially mitral), heart failure or cardiomyopathy.
 cue: 4 structural causes? | Which valve? | CAD → AF: 3 paths?
@@ -134,6 +135,7 @@ box clin IN CLASS:
   > Flutter: organised F waves, milder symptoms, but **not benign**: stroke risk almost as high, and it can turn into AF → treat it the same.
 box clin WHO SETS THE HEART RATE:
   > {bs BEYOND THE SLIDES} Sympathetic (noradrenaline) → the SA node fires faster → ↑ heart rate and contractility. Parasympathetic (vagus, acetylcholine) → ↓ heart rate, slower AV node. Pacemakers: SA node 60–100/min > AV node 40–60 > Purkinje 20–40: the fastest one leads.
+fig: P8
 @memo
 - Conduction: SA → atria → AV → His → Purkinje.
 - P = atria depolarise · QRS = ventricles depolarise, 0.08–0.12 s (longer = wide).
