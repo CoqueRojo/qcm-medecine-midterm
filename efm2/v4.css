@@ -677,46 +677,87 @@ button.evp:hover{background:rgba(255,255,255,.24)}
   .evn{font-size:9px}
 }
 
-/* ---------- stopwatch (stopwatch.js, SAM 21 Dec 2026): floats over every page, drag to move ---------- */
-.swatch{position:fixed;right:16px;bottom:24px;z-index:65;display:flex;align-items:center;gap:4px;padding:6px 6px 6px 14px;
-  background:var(--card);color:var(--ink);border:1px solid var(--line2);border-radius:999px;box-shadow:var(--sh3);
+/* ---------- stopwatch + Pomodoro (stopwatch.js, SAM 21 Dec 2026): floats over every page, drag to move ---------- */
+.swatch{position:fixed;right:16px;bottom:24px;z-index:65;display:flex;flex-direction:column;gap:6px;width:300px;padding:8px 8px 10px 12px;overflow:hidden;
+  background:var(--card);color:var(--ink);border:1px solid var(--line2);border-radius:20px;box-shadow:var(--sh3);
   touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
 .swatch[hidden]{display:none}
 .swatch.moved{right:auto;bottom:auto}
 .swatch.drag{cursor:grabbing;box-shadow:0 26px 50px -18px rgba(15,34,51,.45)}
-.sw-t{font:700 26px/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.01em;min-width:3.1em;margin-right:6px;color:var(--muted)}
+.sw-top{display:flex;align-items:center;gap:4px}
+.sw-seg{display:flex;flex:1;gap:2px;padding:3px;border-radius:999px;background:var(--card2);border:1px solid var(--line)}
+.sw-seg button{flex:1;border:0;background:none;border-radius:999px;padding:5px 8px;font:700 12.5px var(--sans);color:var(--muted);cursor:pointer}
+.sw-seg button.on{background:var(--card);color:var(--pri);box-shadow:var(--sh1)}
+.swatch.brk .sw-seg button.on{color:#c46a00}
+.sw-main{display:flex;align-items:center;gap:4px}
+.sw-tw{flex:1;min-width:0;display:flex;flex-direction:column}
+.sw-ph{font:700 11.5px var(--sans);letter-spacing:.02em;color:var(--pri);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sw-ph:empty{display:none}
+.swatch.brk .sw-ph{color:#c46a00}
+.sw-t{font:700 30px/1.05 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.01em;color:var(--muted)}
 .swatch.run .sw-t{color:var(--ink)}
-.swatch.long .sw-t{min-width:4.1em}
-.sw-b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:0;padding:0;background:var(--card2);color:var(--ink);cursor:pointer;flex:none}
-.sw-b svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sw-b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:0;padding:0;background:var(--card2);color:var(--ink);cursor:pointer;flex:none}
+.sw-b svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .sw-b svg .f{fill:currentColor;stroke:none}
+.sw-top .sw-b{width:30px;height:30px}.sw-top .sw-b svg{width:15px;height:15px}
 @media (hover:hover){.sw-b:not(:disabled):not(.sw-go):hover{color:var(--pri);background:var(--tint)}}
-.sw-b:disabled{opacity:.35;cursor:default;background:var(--card2);color:var(--ink)}
-.sw-go{width:44px;height:44px;background:var(--grad);color:#fff}
+.sw-b:disabled{opacity:.35;cursor:default}
+.sw-b.on{background:var(--tint);color:var(--pri)}
+.sw-go{width:46px;height:46px;background:var(--grad);color:#fff}
 @media (hover:hover){.sw-go:hover{filter:brightness(1.08)}}
 .swatch.run .sw-go{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line2)}
-.swatch.run::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);margin:0 2px 0 -4px;flex:none;animation:swp 2s ease-in-out infinite}
-@keyframes swp{50%{opacity:.35}}
-.swatch.min{padding:4px 4px 4px 12px;gap:2px}
-.swatch.min .sw-t{font-size:17px;min-width:2.9em;margin-right:2px;cursor:pointer}
+.swatch.brk:not(.run) .sw-go{background:linear-gradient(100deg,#d97a06,#f0a030)}
+.swatch:not(.po) .sw-sk,.swatch:not(.po) .sw-gr,.sw-ex{display:none}
+.sw-set{display:flex;flex-direction:column;gap:6px;padding:8px 2px 2px;border-top:1px solid var(--line)}
+.sw-set[hidden]{display:none}
+.sw-pr{display:flex;gap:5px}
+.sw-pr button{flex:1;border:1px solid var(--line2);background:var(--card);border-radius:10px;padding:6px 0;font:700 13px var(--sans);color:var(--ink);cursor:pointer;font-variant-numeric:tabular-nums}
+.sw-pr button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.sw-hint{margin:0;font-size:11.5px;color:var(--muted);text-align:center}
+.sw-snd{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;cursor:pointer}
+.sw-snd input{width:17px;height:17px;accent-color:var(--pri)}
+.sw-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:transparent}
+.swatch.po .sw-bar{background:var(--line)}
+.sw-bar b{display:block;height:100%;width:0;background:var(--grad);transition:width .25s linear}
+.swatch.brk .sw-bar b{background:linear-gradient(100deg,#d97a06,#f0a030)}
+.swatch.flash{animation:swf 1s ease-in-out 8}
+@keyframes swf{50%{box-shadow:0 0 0 6px rgba(21,128,182,.35),var(--sh3)}}
+.swatch.brk.flash{animation-name:swfb}
+@keyframes swfb{50%{box-shadow:0 0 0 6px rgba(240,160,48,.45),var(--sh3)}}
+/* small: the time, play and "bigger" only */
+.swatch.min{width:auto;flex-direction:row;padding:4px 4px 6px 12px;border-radius:999px}
+.swatch.min .sw-top,.swatch.min .sw-set,.swatch.min .sw-re,.swatch.min .sw-sk,.swatch.min .sw-gr{display:none}
+.swatch.min .sw-ex{display:grid}
+.swatch.min .sw-ph{font-size:10px}
+.swatch.min .sw-t{font-size:18px;cursor:pointer;min-width:2.9em}
 .swatch.min.long .sw-t{min-width:3.9em}
-.swatch.min .sw-re,.swatch.min .sw-x{display:none}
 .swatch.min .sw-b{width:30px;height:30px}.swatch.min .sw-b svg{width:15px;height:15px}
-.swatch.min .sw-go{width:32px;height:32px}
+.swatch.min .sw-go{width:34px;height:34px}
 body.gate .swatch{display:none}
 body.qmode .swatch:not(.moved){bottom:calc(84px + env(safe-area-inset-bottom))}
 @media (max-width:760px){
-  .swatch:not(.moved){right:12px;bottom:calc(88px + env(safe-area-inset-bottom))}
-  .sw-t{font-size:24px}
+  .swatch:not(.moved){right:10px;bottom:calc(88px + env(safe-area-inset-bottom))}
+  .swatch:not(.min){width:min(300px,calc(100vw - 20px))}
 }
-/* top bar button: lit while shown, a small running clock while hidden */
-.tb.swb[aria-pressed=true]{border-color:var(--pri);color:var(--pri);background:var(--tint)}
+/* top bar button: a blue pill with its name, easy to spot (SAM could not find the round icon) */
+.swb{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 15px 0 12px;margin-left:6px;border-radius:999px;border:0;
+  background:var(--grad);color:#fff;font:700 14.5px var(--sans);cursor:pointer;box-shadow:0 6px 16px -8px rgba(21,128,182,.8);flex:none;white-space:nowrap}
+.swb svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+@media (hover:hover){.swb:hover{filter:brightness(1.08)}}
+.swb[aria-pressed=true]{background:var(--tint);color:var(--pri);box-shadow:inset 0 0 0 1.5px var(--pri)}
+.swb.run{background:linear-gradient(100deg,#16955a,#2bb673);color:#fff;box-shadow:0 6px 16px -8px rgba(23,149,90,.8)}
+.swb.run .swb-l{display:none}
+.swb.run.brk{background:linear-gradient(100deg,#d97a06,#f0a030);box-shadow:0 6px 16px -8px rgba(217,122,6,.8)}
 .swb-t:empty{display:none}
-.tb.swb.run{width:auto;padding:0 10px 0 8px;gap:5px;display:flex;align-items:center;border-radius:999px;border-color:var(--ok);color:var(--ok)}
-.swb-t{font:700 13px var(--sans);font-variant-numeric:tabular-nums}
+.swb-t{font:700 14.5px var(--sans);font-variant-numeric:tabular-nums}
+.swb.new{animation:swn 1.8s ease-out infinite}
+@keyframes swn{0%{box-shadow:0 0 0 0 rgba(21,128,182,.55)}70%{box-shadow:0 0 0 10px rgba(21,128,182,0)}100%{box-shadow:0 0 0 0 rgba(21,128,182,0)}}
+@media (max-width:760px){.swb{height:44px;padding:0 14px 0 12px;font-size:14px}}
+@media (max-width:360px){.swb .swb-l{display:none}.swb{padding:0 11px}}
+.evi.swq.on{background:#fff;color:var(--pri)}
 .side-theme+.side-theme{margin-top:8px}
 .side-theme svg{stroke-linecap:round}
-@media print{.swatch,.tb.swb{display:none!important}}
+@media print{.swatch,.swb,.swq{display:none!important}}
 
 /* ---------- final exam training (#/final) ---------- */
 .fxlk{display:flex;align-items:center;gap:14px;margin:16px 0 0;padding:16px 18px;background:var(--card);border:1.5px solid var(--pri);border-radius:var(--r3);box-shadow:var(--sh2);color:var(--ink);text-decoration:none}
