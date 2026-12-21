@@ -2,7 +2,7 @@
 // Bundled into ../vendor/account.js with: npx esbuild account-src.js --bundle --minify --format=iife --outfile=../vendor/account.js
 import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, onAuthStateChanged, signOut, setPersistence, browserLocalPersistence } from 'firebase/auth';
-import { getFirestore, doc, getDoc, setDoc, collection, query, where, orderBy, getDocs } from 'firebase/firestore/lite';
+import { getFirestore, doc, getDoc, setDoc, collection, query, where, orderBy, limit, getDocs } from 'firebase/firestore/lite';
 
 let auth = null, db = null;
 const provider = () => { const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' }); return p; };
@@ -36,6 +36,12 @@ window.EFM2Account = {
   ping(uid, data) { return setDoc(doc(db, 'presence', uid), data); },
   async seen(since) {
     const r = await getDocs(query(collection(db, 'presence'), where('t', '>=', since), orderBy('t', 'desc')));
+    return r.docs.map(d => Object.assign({ uid: d.id }, d.data()));
+  },
+  // "everyone's progress": one small summary board/<uid> per person (people.js), read only by the site owner
+  share(uid, data) { return setDoc(doc(db, 'board', uid), data); },
+  async board() {
+    const r = await getDocs(query(collection(db, 'board'), orderBy('t', 'desc'), limit(300)));
     return r.docs.map(d => Object.assign({ uid: d.id }, d.data()));
   },
 };

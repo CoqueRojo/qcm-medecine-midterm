@@ -31,6 +31,7 @@ const EFM2 = (() => {
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
+  const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
@@ -376,6 +377,7 @@ const EFM2 = (() => {
         ${inApp ? `<div class="inapp"><b>Open this page in ${isIOS() ? 'Safari' : 'Chrome'} first.</b> You opened the link inside an app (Instagram, Snapchat…), and Google blocks sign-in there.
           ${isIOS() ? 'Tap ••• or the share button at the top or bottom, then “Open in Safari”. Or copy the link and paste it in Safari.' : `<a class="btn go" href="${esc(chromeIntent)}">Open in Chrome</a>`}
           <button class="lk" id="cplink" type="button">Copy the link</button></div>` : ''}
+        ${live ? `<p class="small">The owner of the site can see your name, when you are online and your progress (questions done, points, time). Your CC marks are not shown to them.</p>` : ''}
         ${err ? `<p class="err">${esc(err)}</p>` : ''}
         ${live ? '' : `<p class="note">Preview: Google sign-in is not switched on yet. The button lets you in without an account, and your progress stays on this device.</p>`}
         <ul class="what"><li>${IC.book}<span><b>Course summaries</b> chapter by chapter, with the source lecture of each one</span></li>
@@ -2288,7 +2290,8 @@ const EFM2 = (() => {
       <div class="seg" role="radiogroup" aria-label="Theme">${[['light', 'Light'], ['dark', 'Black'], ['auto', 'Same as my device']].map(([k, l]) => `<button role="radio" aria-checked="${tp === k}" class="${tp === k ? 'on' : ''}" data-th="${k}">${l}</button>`).join('')}</div>
       <p class="small">Black is easier on the eyes at night and saves battery on phones.</p>
       ${installHtml()}
-      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards, the stars on chapters and cards, your CC marks and your revision calendar stay.</span></div></section>`;
+      <div class="reset"><button class="lk" id="reset">Reset my progress</button><span class="small">Erases every answer saved on this device and in your account. Your own cards, the stars on chapters and cards, your CC marks and your revision calendar stay.</span></div>
+      ${USER && USER.uid ? `<p class="small">The owner of the site can see your name, when you are online and your progress (questions done, points, time). Your CC marks are not shown to them.</p>` : ''}</section>`;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
@@ -2463,7 +2466,7 @@ const EFM2 = (() => {
     const sb = $('#savebtn'); if (sb) { sb.hidden = !USER.uid; sb.onclick = saveNow; }
   }
   function forgetDevice() {
-    S = { q: {}, ex: [], pref: {} }; SESS = null;
+    S = { q: {}, ex: [], pref: {} }; SESS = null; PPL.forget();
     try { [KEY, SKEY, 'efm2-owner', MK].forEach(k => localStorage.removeItem(k)); } catch (e) { }
   }
   function enter() { document.body.classList.remove('gate'); showMe(); route(); }
@@ -2522,18 +2525,33 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', online: 'Who is online' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', online: 'Who is online', people: "Everyone's progress" }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
   function ping(off) {
     const A = window.EFM2Account;
+    share(off);
     if (!USER || !USER.uid || !A || !A.ping || Date.now() < PR.wait) return;
     if (!off && document.visibilityState === 'hidden') return;
     PR.last = Date.now();
     A.ping(USER.uid, { n: USER.name || '', e: USER.email || '', ph: USER.photo || '', t: PR.last, s: PR.start, w: whereNow().slice(0, 160), dv: device(), off: !!off })
       // the Firestore rules do not allow the note yet: try again in 10 min, without filling the console
       .catch(e => { if (/permission/i.test((e && e.code) || '')) PR.wait = Date.now() + 600000; });
+  }
+  /* the summary of my progress for the owner's page "Everyone's progress": board/<uid>, sent when it changed, at most every
+     4 min and when leaving. Only once the account was read (ACCT): a new device must not send an empty progress. */
+  const SH = { uid: null, j: '', t: 0, wait: 0 }, SHARE_MS = 240000;
+  function share(now) {
+    const A = window.EFM2Account, uid = USER && USER.uid;
+    if (!uid || ACCT !== uid || !A || !A.share || Date.now() < SH.wait) return Promise.resolve();
+    if (SH.uid !== uid) Object.assign(SH, { uid, j: '', t: 0 });
+    if (!now && Date.now() - SH.t < SHARE_MS) return Promise.resolve();
+    let j; try { j = JSON.stringify(PPL.build()); } catch (e) { console.warn('EFM2: no progress summary', e); return Promise.resolve(); }
+    if (j === SH.j) return Promise.resolve();
+    const old = SH.j; SH.j = j; SH.t = Date.now();
+    return A.share(uid, { n: (USER.name || '').slice(0, 200), e: USER.email || '', ph: USER.photo || '', t: SH.t, J: j })
+      .catch(e => { if (SH.uid !== uid) return; if (SH.j === j) SH.j = old; if (/permission/i.test((e && e.code) || '')) SH.wait = Date.now() + 600000; });
   }
   // after a page change: a new note, at most one every 30 s
   function pingSoon() { clearTimeout(PR.t); PR.t = setTimeout(() => ping(), Math.max(1500, 30000 - (Date.now() - PR.last))); }
@@ -2554,6 +2572,7 @@ const EFM2 = (() => {
     star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
     sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/>',
     tag: '<path d="M3.5 5.5h9v6h-9zM12.5 8.5h4l4 4M6 8.5h4"/><circle cx="17.5" cy="16.5" r="3.5"/>',
+    people: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c.4-3.6 2.8-5.4 6-5.4s5.6 1.8 6 5.4M15.5 5.6a3.2 3.2 0 0 1 0 5.8M17.5 14.2c2 .7 3.2 2.3 3.5 4.8"/>',
     eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
   };
   const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
@@ -2578,7 +2597,8 @@ const EFM2 = (() => {
       <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
       <a href="#/fav">${sic('star')}<span>My favourites</span>${n(Object.values(S.q).filter(r => r && r.s).length + favList('').length || '')}</a>
       <a href="#/stats">${sic('chart')}<span>My progress</span></a>${isAdmin() ? `
-      <a href="#/online">${sic('eye')}<span>Who is online</span>${n(ONL.n || '', 'cd')}</a>` : ''}</nav>
+      <a href="#/online">${sic('eye')}<span>Who is online</span>${n(ONL.n || '', 'cd')}</a>
+      <a href="#/people">${sic('people')}<span>Everyone's progress</span></a>` : ''}</nav>
       <p class="side-k">Modules, in exam order</p>`;
     // the module of the page shown opens in the menu
     const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
@@ -3213,12 +3233,27 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['n', 'e', 'ph', 't', 's', 'w', 'dv', 'off']);
       allow read: if request.auth != null && request.auth.uid == '${uid}';
     }
+    match /board/{uid} {
+      allow write: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['n', 'e', 'ph', 't', 'J'])
+        && request.resource.data.J is string && request.resource.data.J.size() < 40000;
+      allow read: if request.auth != null && request.auth.uid == '${uid}';
+    }
   }
 }`;
+  // the rules are missing, or older than the page: what the owner has to paste in Firebase
+  function rulesBox(el) {
+    const uid = USER.uid;
+    el.innerHTML = `<section class="onl-lock"><h2>Only the owner of the site can see this</h2>
+      <p>If this is your site: open the <a href="https://console.firebase.google.com/project/efm2-revision/firestore/rules" target="_blank" rel="noopener">Firestore rules in Firebase</a>, replace everything with the rules below (they are made for your account), tap <b>Publish</b>, then reload this page. The rules changed on 22 December for "Everyone's progress": publish them again even if you did it before.</p>
+      <pre class="onl-rules" id="onlrules">${esc(onlRules(uid))}</pre><button class="btn" id="onlcopy" type="button">Copy the rules</button>
+      <p class="small">Your account id: <code>${esc(uid)}</code> · ${esc(USER.email || '')}</p></section>`;
+    $('#onlcopy').onclick = () => { const t = onlRules(uid); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Rules copied'), () => toast('Select the rules and copy them', true)); };
+  }
   function onlineView() {
     setNav(''); crumbs([['Who is online', '#/online']]);
     const A = window.EFM2Account;
-    $('#app').innerHTML = `<header class="phead"><h1>Who is online</h1><p>People signed in on the site now, and the page they are on. Updated every 20 seconds.</p></header><div id="onl"><p class="small">Loading…</p></div>`;
+    $('#app').innerHTML = `<header class="phead"><h1>Who is online</h1><p>People signed in on the site now, and the page they are on. Updated every 20 seconds. <a href="#/people">See everyone's progress</a></p></header><div id="onl"><p class="small">Loading…</p></div>`;
     if (!USER || !USER.uid || !A || !A.seen) { $('#onl').innerHTML = '<p class="small">Sign in with Google to see this page.</p>'; return; }
     const uid = USER.uid;
     let busy = false;
@@ -3234,11 +3269,7 @@ service cloud.firestore {
         const el = $('#onl'); if (!el) return;
         if (/permission/i.test((e && e.code) || '')) {
           try { localStorage.removeItem('efm2-admin'); } catch (_) { }
-          el.innerHTML = `<section class="onl-lock"><h2>Only the owner of the site can see this</h2>
-            <p>If this is your site: open the <a href="https://console.firebase.google.com/project/efm2-revision/firestore/rules" target="_blank" rel="noopener">Firestore rules in Firebase</a>, replace everything with the rules below (they are made for your account), tap <b>Publish</b>, then reload this page.</p>
-            <pre class="onl-rules" id="onlrules">${esc(onlRules(uid))}</pre><button class="btn" id="onlcopy" type="button">Copy the rules</button>
-            <p class="small">Your account id: <code>${esc(uid)}</code> · ${esc(USER.email || '')}</p></section>`;
-          $('#onlcopy').onclick = () => { const t = onlRules(uid); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Rules copied'), () => toast('Select the rules and copy them', true)); };
+          rulesBox(el);
         } else el.innerHTML = '<p class="small">Could not reach the list. Check your connection; it will try again in 20 seconds.</p>';
       });
     };
@@ -3317,6 +3348,7 @@ service cloud.firestore {
       else if (a === 'dates') datesView();
       else if (a === 'cal') calView();
       else if (a === 'online') onlineView();
+      else if (a === 'people') PPL.view(b && decodeURIComponent(b));
       else home();
       sideNav();
       pingSoon();
@@ -3374,6 +3406,7 @@ service cloud.firestore {
   function start() {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
+    PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });
     offlineInit();
     applyTheme();
     const tb = $('#themebtn');
