@@ -629,3 +629,50 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 .onl-lock{background:var(--card);border:1px solid var(--line);border-radius:var(--r3);padding:18px 20px;box-shadow:var(--sh1)}
 .onl-lock h2{font-size:20px;margin:0 0 8px}
 .onl-rules{background:var(--card2);border:1px solid var(--line);border-radius:var(--r2);padding:12px 14px;font-size:12.5px;line-height:1.45;overflow:auto;white-space:pre;margin:12px 0}
+
+/* ---------- the morning sheet (#/eve/<module>) ---------- */
+.evbar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.evtog{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;color:var(--ink);cursor:pointer;min-height:44px}
+.evtog input{width:20px;height:20px;accent-color:var(--bad)}
+.evtop{margin:18px 0 6px}
+.evtop h2{font-size:15px;margin:0 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.evtop p{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.evtop a{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 7px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;min-height:44px;box-sizing:border-box}
+.evtop a:hover{border-color:var(--line2);background:var(--card2)}
+.evtop .code{font-size:12.5px;font-weight:700;background:var(--badtint);color:var(--bad);border-radius:999px;padding:3px 9px}
+.evtop small{color:var(--muted);font-weight:600}
+.evnote{margin:-2px 0 12px}
+.evv{columns:2 380px;column-gap:18px}
+.ev-ch{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--cc);border-radius:var(--r3);box-shadow:var(--sh2);padding:12px 16px 14px;margin:0 0 16px;scroll-margin-top:80px}
+.ev-ch h3{font-size:16.5px;margin:0 0 8px}
+.ev-ch h3 a{display:flex;gap:10px;align-items:baseline;color:var(--ink);text-decoration:none;min-height:32px}
+.ev-ch h3 a:hover .t{text-decoration:underline}
+.ev-ch h3 .t{flex:1}
+.ev-ch .code{font-size:13px;font-weight:700;color:color-mix(in srgb,var(--cc) 72%,#000);background:color-mix(in srgb,var(--cc) 13%,var(--card));border-radius:6px;padding:2px 8px;flex:none}
+[data-theme=dark] .ev-ch .code{color:color-mix(in srgb,var(--cc) 55%,#fff)}
+.evn{font-style:normal;font-size:12.5px;font-weight:700;color:var(--bad);background:var(--badtint);border-radius:999px;padding:2px 9px;flex:none;white-space:nowrap}
+.ev-k,.ev-t{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.5}
+.ev-k li{position:relative;padding:4px 0 4px 16px}
+.ev-k li+li{border-top:1px solid var(--line)}
+.ev-k li::before{content:"";position:absolute;left:2px;top:.85em;width:6px;height:6px;border-radius:50%;background:var(--cc)}
+.ev-k b,.ev-t b{font-weight:700}
+.ev-k b{color:color-mix(in srgb,var(--cc) 75%,var(--ink))}
+[data-theme=dark] .ev-k b{color:color-mix(in srgb,var(--cc) 45%,#fff)}
+.ev-t{margin-top:8px;background:var(--badtint);border-radius:var(--r1);padding:6px 10px}
+.ev-t li{padding:3px 0}
+.ev-t .k{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--bad);border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px}
+[data-theme=dark] .ev-t .k{color:#000}
+.tonly .ev-k{display:none}
+.tonly .ev-t{margin-top:0}
+.tonly .ev-ch:not(:has(.ev-t)){display:none}
+@media (max-width:760px),(pointer:coarse){.ev-ch h3 a{min-height:44px;align-items:center}.ev-ch{padding:12px 14px}}
+@media print{
+  .evtop,.evbar,#tabbar{display:none!important}
+  .evv{columns:2;column-gap:10px}
+  .ev-ch{border:1px solid #bbb;border-top:3px solid var(--cc);border-radius:4px;padding:5px 8px;margin:0 0 6px;box-shadow:none}
+  .ev-ch h3{font-size:12px;margin:0 0 2px}.ev-ch h3 a{min-height:0}
+  .ev-k,.ev-t{font-size:10px;line-height:1.35}.ev-k li{padding:1px 0 1px 10px}.ev-k li::before{top:.6em;width:4px;height:4px}
+  .ev-t{margin-top:3px;padding:2px 6px;background:#fdecec!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .ev-t .k{font-size:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .evn{font-size:9px}
+}

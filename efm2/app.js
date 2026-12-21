@@ -502,7 +502,7 @@ const EFM2 = (() => {
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
     for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += sheetLink(mid) + `<div class="subs">`;
+    h += eveLink(mid) + sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
@@ -534,7 +534,7 @@ const EFM2 = (() => {
           ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
+      ${eveLink(mid, sid)}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
@@ -1040,6 +1040,43 @@ const EFM2 = (() => {
     $('#shprint').onclick = () => window.print();
   }
 
+  /* ---------- the morning sheet: what to know and the traps of each chapter, to read again the morning of the exam (eve.js) ---------- */
+  const EVE = window.EFM2_EVE || { ch: {}, note: {} };
+  const eveOf = mid => (EVE.ch || {})[mid] || [];
+  function eveLink(mid, sid) {
+    const l = eveOf(mid).filter(x => !sid || x.sub === sid); if (!l.length) return '';
+    return `<a class="shlk evlk" href="#/eve/${mid}"><b>The morning sheet</b><span>What to know and the traps of ${l.length} chapter${l.length > 1 ? 's' : ''}, to read again the morning of the exam</span></a>`;
+  }
+  function eveView(mid) {
+    if (!mid) { const nx = MODS.find(m => daysLeft(m.date) >= 0 && eveOf(m.id).length) || MODS.find(m => eveOf(m.id).length); if (!nx) return home(); location.replace('#/eve/' + nx.id); return; }
+    const m = DATA[mid], mm = modMeta(mid), l = eveOf(mid); if (!m || !l.length) return home();
+    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['The morning sheet', '#/eve/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['The morning sheet', '#/eve/' + mid]]);
+    const n = {}; asked(mid).forEach(r => { n[r.c.sub + '|' + r.c.id] = r.n; });
+    const dl = daysLeft(mm.date), nk = l.reduce((t, c) => t + c.k.length, 0), nt = l.reduce((t, c) => t + c.t.length, 0);
+    const top = l.filter(c => n[c.sub + '|' + c.ch]).sort((a, b) => n[b.sub + '|' + b.ch] - n[a.sub + '|' + a.ch]).slice(0, 6);
+    let trapsOnly = false; try { trapsOnly = localStorage.getItem('efm2-evet') === '1'; } catch (e) { }
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : dl === 0 ? ' · today' : ''}</p><h1>The morning sheet</h1>
+      <p>Read it again the morning of the exam: for each chapter, what you must know (${nk} lines) and the traps to avoid (${nt}). Every line comes from the course summaries of this site; tap a chapter to open it.</p>
+      <p class="shp evbar"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label></p></header>`;
+    if (top.length) h += `<section class="evtop"><h2>Asked most by the profs</h2><p>${top.map(c => `<a href="#ev-${esc(c.sub)}-${esc(c.ch)}" data-evj="ev-${esc(c.sub)}-${esc(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(sumTitle(mid, c.sub, c.ch))}<small>${n[c.sub + '|' + c.ch]} q</small></a>`).join('')}</p></section>`;
+    h += `<div class="evall${trapsOnly ? ' tonly' : ''}" id="evall">`;
+    for (const s of m.subs) {
+      const cs = l.filter(x => x.sub === s.id); if (!cs.length) continue;
+      const note = ((EVE.note || {})[mid] || {})[s.id];
+      if (m.subs.length > 1 || note) h += `<h2 class="sec">${esc(s.title)} <small>${esc(s.prof)}</small></h2>${note ? `<p class="lead evnote">${note}</p>` : ''}`;
+      h += `<div class="evv" style="--cc:${tc(s.color || mm.color)}">${cs.map(c => { const k = n[s.id + '|' + c.ch];
+        return `<section class="ev-ch" id="ev-${esc(s.id)}-${esc(c.ch)}"><h3><a href="${subLink(mid, s.id)}/summary/${encodeURIComponent(c.ch)}"><span class="code">${esc(c.ch)}</span><span class="t">${esc(sumTitle(mid, s.id, c.ch))}</span>${k ? `<em class="evn" title="${k} questions in past papers and class tests">${k} q</em>` : ''}</a></h3>
+          <ul class="ev-k">${c.k.map(x => `<li>${x}</li>`).join('')}</ul>
+          ${c.t.length ? `<ul class="ev-t">${c.t.map(x => `<li><span class="k">Trap</span>${x}</li>`).join('')}</ul>` : ''}</section>`; }).join('')}</div>`;
+    }
+    h += `</div><p class="small sh-foot">EFM2 revision · ${esc(mm.title)} · the morning sheet, from the course summaries. When a line is not clear, open its chapter.</p>`;
+    $('#app').innerHTML = h;
+    $('#shprint').onclick = () => window.print();
+    $('#evtraps').onchange = e => { $('#evall').classList.toggle('tonly', e.target.checked); try { localStorage.setItem('efm2-evet', e.target.checked ? '1' : '0'); } catch (x) { } };
+    // the chips jump to their chapter without changing the page address
+    document.querySelectorAll('[data-evj]').forEach(a => a.onclick = e => { e.preventDefault(); const t = document.getElementById(a.dataset.evj); if (t) t.scrollIntoView({ block: 'start' }); });
+  }
+
   /* ---------- My favourites: starred questions, chapters and cards, and my own cards ---------- */
   const sumTitle = (mid, sid, k) => { const c = DATA[mid].chapters.find(x => x.id === k && x.sub === sid); return c ? c.t : ((SUMPARTS[mid + '-' + sid] || {})[k] || [])[1] || k; };
   const subColor = (mid, sid) => tc(((DATA[mid].subs.find(s => s.id === sid)) || {}).color || modMeta(mid).color);
@@ -1337,6 +1374,7 @@ const EFM2 = (() => {
     rocket: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4.5c2.5-1 5-1 5-1s0 2.5-1 5L12 15l-3-3z"/><path d="M9 12 6 11.5 8.5 8.5l3 .5M12 15l.5 3 3-2.5-.5-3"/><path d="M7 17c-1 .3-2 1.5-2 2 .5 0 1.7-1 2-2"/><circle cx="15.5" cy="8.5" r="1.3"/></svg>',
     home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/></svg>',
     redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2-5"/><path d="M5 4.5V8h3.5"/></svg>',
+    sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/>',
     eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.6"/></svg>',
     light: '<svg viewBox="0 0 48 72" aria-hidden="true"><rect x="6" y="2" width="36" height="58" rx="7" fill="#2b2f33"/><rect x="21" y="60" width="6" height="10" fill="#2b2f33"/><circle cx="24" cy="17" r="11" fill="#5b2420"/><path d="M21 12.5v8.5M24 11v9M27 12v8.5M20 20c1 3 7 3 8 0" stroke="#c0392b" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="24" cy="44" r="11" fill="#9bd08b"/><circle cx="24" cy="38.5" r="2" fill="#fff"/><path d="M24 41l-2.5 5 2 1.2-1 4.3M24 41.5l2.4 3.6 2.5.4M23.5 47l2.5 4.5" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>',
   };
@@ -2217,6 +2255,7 @@ const EFM2 = (() => {
     h += `<a href="#/cal">${sic('grid')}<span>Revision calendar</span>${n(cl ? cl + ' late' : '', 'lt')}</a>
       <a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
       <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
+      <a href="#/eve">${sic('sun')}<span>Morning sheet</span>${n(nx && eveOf(nx.id).length ? esc(nx.short) : '')}</a>
       <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
       <a href="#/fav">${sic('star')}<span>My favourites</span>${n(Object.values(S.q).filter(r => r && r.s).length + favList('').length || '')}</a>
       <a href="#/stats">${sic('chart')}<span>My progress</span></a>${isAdmin() ? `
@@ -2230,6 +2269,7 @@ const EFM2 = (() => {
       const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
       if (!m) { h += `<div class="side-m off" style="--mc:${tc(mm.color)}"><div class="side-mh">${head}</div></div>`; continue; }
       let body = m.subs.length > 1 ? `<a class="side-all" href="#/s3/${mm.id}">All of ${esc(mm.short)}<small>${dl > 0 ? dl + ' days left' : dl === 0 ? 'today' : 'done'}</small></a>` : '';
+      if (eveOf(mm.id).length) body += `<a class="side-all" href="#/eve/${mm.id}">The morning sheet</a>`;
       if ((SHEETS[mm.id] || []).length) body += `<a class="side-all" href="#/sheet/${mm.id}">Formulas and normal values</a>`;
       for (const s of m.subs) {
         const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
@@ -2906,6 +2946,7 @@ service cloud.firestore {
       else if (a === 'cards') cardsView();
       else if (a === 'fav') favView();
       else if (a === 'sheet' && b) sheetView(b);
+      else if (a === 'eve') eveView(b);
       else if (a === 'dates') datesView();
       else if (a === 'cal') calView();
       else if (a === 'online') onlineView();
