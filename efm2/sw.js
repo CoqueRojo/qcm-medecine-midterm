@@ -8,18 +8,32 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (![CORE, SLIDES, FONTS].includes(k)) await caches.delete(k);
   await self.clients.claim();
 })()));
-// one copy per file: a new version (?v=) replaces the old one
-async function keep(cacheName, req, res) {
+// one copy per file: a new version (?v=) replaces the old one.
+// Saving a copy must never break the page: the network answer is returned at once and saved on the side.
+// When the device is full (QuotaExceededError) every write fails, so without this the whole site said
+// "did not load / offline" while the network was fine. Full: the saved slides are dropped, then one more try.
+function keep(cacheName, req, res, ev) {
   if (!res || !res.ok || res.type === 'opaque' && cacheName !== FONTS) return res;
-  const c = await caches.open(cacheName);
-  if (cacheName !== FONTS) for (const old of await c.keys(req, { ignoreSearch: true })) if (old.url !== req.url) await c.delete(old);
-  await c.put(req, res.clone());
-  if (cacheName === SLIDES) { const ks = await c.keys(); for (let i = 0; i < ks.length - MAX_SLIDES; i++) await c.delete(ks[i]); }
+  const copy = res.clone(), spare = res.clone();
+  const job = save(cacheName, req, copy).catch(async err => {
+    if (!isFull(err)) return;
+    try { await caches.delete(SLIDES); await save(cacheName, req, spare); } catch (e) { }
+  });
+  if (ev && ev.waitUntil) try { ev.waitUntil(job); } catch (e) { }
   return res;
 }
-async function fromCache(cacheName, req, loose) {
+const isFull = err => !!err && (err.name === 'QuotaExceededError' || /quota/i.test(String(err.message || err)));
+async function save(cacheName, req, res) {
   const c = await caches.open(cacheName);
-  return (await c.match(req)) || (loose ? await c.match(req, { ignoreSearch: true }) : undefined);
+  if (cacheName !== FONTS) for (const old of await c.keys(req, { ignoreSearch: true })) if (old.url !== req.url) await c.delete(old);
+  await c.put(req, res);
+  if (cacheName === SLIDES) { const ks = await c.keys(); for (let i = 0; i < ks.length - MAX_SLIDES; i++) await c.delete(ks[i]); }
+}
+async function fromCache(cacheName, req, loose) {
+  try {
+    const c = await caches.open(cacheName);
+    return (await c.match(req)) || (loose ? await c.match(req, { ignoreSearch: true }) : undefined);
+  } catch (e) { return undefined; }   // storage broken or full: the network answers
 }
 // the page sends the files it loaded: cache them (the first visit happens before the worker controls the page)
 self.addEventListener('message', e => {
@@ -29,7 +43,7 @@ self.addEventListener('message', e => {
     try { const url = new URL(u, self.location); if (url.origin !== self.location.origin) return;
       const req = new Request(url.href), name = /\/slides\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
       if (await fromCache(name, req)) return;
-      await keep(name, req, await fetch(req)); } catch (err) { }
+      await keep(name, req, await fetch(req), e); } catch (err) { }
   })));
 });
 self.addEventListener('fetch', e => {
@@ -37,13 +51,13 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   // Google fonts: the same file forever
   if (/^fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) {
-    e.respondWith(fromCache(FONTS, req).then(r => r || fetch(req).then(res => keep(FONTS, req, res))).catch(() => new Response('', { status: 504 })));
+    e.respondWith(fromCache(FONTS, req).then(r => r || fetch(req).then(res => keep(FONTS, req, res, e))).catch(() => new Response('', { status: 504 })));
     return;
   }
   if (url.origin !== self.location.origin) return;   // Google sign-in, Firestore, Drive, YouTube: always the network
   // the page itself: the network first (a new version shows at once), the saved copy without network
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(res => keep(CORE, new Request(url.origin + url.pathname), res))
+    e.respondWith(fetch(req).then(res => keep(CORE, new Request(url.origin + url.pathname), res, e))
       .catch(async () => (await fromCache(CORE, new Request(url.origin + url.pathname), true)) || (await fromCache(CORE, new Request(new URL('index.html', self.location).href), true)) || (await fromCache(CORE, new Request(new URL('./', self.location).href), true)) || new Response('Offline', { status: 503 })));
     return;
   }
@@ -52,9 +66,9 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const hit = await fromCache(name, req);
     // a file without a version (images): the saved copy now, a fresh one saved for next time
-    if (hit && !url.searchParams.has('v') && name === CORE) { e.waitUntil(fetch(req).then(res => keep(name, req, res)).catch(() => { })); return hit; }
+    if (hit && !url.searchParams.has('v') && name === CORE) { e.waitUntil(fetch(req).then(res => keep(name, req, res, e)).catch(() => { })); return hit; }
     if (hit) return hit;
-    try { return await keep(name, req, await fetch(req)); }
+    try { return keep(name, req, await fetch(req), e); }
     catch (err) { const old = await fromCache(name, req, true); if (old) return old; throw err; }
   })());
 });

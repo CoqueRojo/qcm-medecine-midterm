@@ -598,10 +598,21 @@ const EFM2 = (() => {
       range.value = st.i; num.textContent = st.i; prevB.disabled = st.i <= 1; nextB.disabled = st.i >= d.n;
       const msg = stage.querySelector('.sv-msg');
       clearTimeout(slow); slow = setTimeout(() => { if (my === tok) stage.classList.add('busy'); }, 180);
-      const im = new Image();
-      im.onload = () => { if (my !== tok) return; clearTimeout(slow); img.src = src; img.alt = `${U(d)} ${st.i} of ${nm(d)}`; stage.classList.remove('busy'); msg.hidden = true; };
-      im.onerror = () => { if (my !== tok) return; clearTimeout(slow); stage.classList.remove('busy'); msg.hidden = false; msg.textContent = 'This slide did not load. Check the connection, or open the lecture on Drive.'; };
-      im.src = src;
+      // a slide that fails is tried again by itself (a short network blip), then a button tries once more
+      let tries = 0;
+      const load = () => {
+        const im = new Image();
+        im.onload = () => { if (my !== tok) return; clearTimeout(slow); img.src = src; img.alt = `${U(d)} ${st.i} of ${nm(d)}`; stage.classList.remove('busy'); msg.hidden = true; };
+        im.onerror = () => {
+          if (my !== tok) return;
+          if (++tries < 3) { setTimeout(() => { if (my === tok) load(); }, 700 * tries); return; }
+          clearTimeout(slow); stage.classList.remove('busy'); msg.hidden = false;
+          msg.innerHTML = 'This slide did not load. <button class="sv-retry" type="button">Try again</button>';
+          msg.querySelector('.sv-retry').onclick = ev => { ev.stopPropagation(); msg.hidden = true; stage.classList.add('busy'); tries = 0; load(); };
+        };
+        im.src = src;
+      };
+      load();
       for (const j of [st.i + 1, st.i - 1]) if (j >= 1 && j <= d.n) { const x = new Image(); x.src = url(d, j); }   // the next and the previous are ready before the tap
       if (FS && FS.owner === el) FS.draw();
     };
