@@ -676,3 +676,44 @@ button.evp:hover{background:rgba(255,255,255,.24)}
   .ev-t .k{font-size:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .evn{font-size:9px}
 }
+
+/* ---------- stopwatch (stopwatch.js, SAM 21 Dec 2026): floats over every page, drag to move ---------- */
+.swatch{position:fixed;right:16px;bottom:24px;z-index:65;display:flex;align-items:center;gap:4px;padding:6px 6px 6px 14px;
+  background:var(--card);color:var(--ink);border:1px solid var(--line2);border-radius:999px;box-shadow:var(--sh3);
+  touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.swatch[hidden]{display:none}
+.swatch.moved{right:auto;bottom:auto}
+.swatch.drag{cursor:grabbing;box-shadow:0 26px 50px -18px rgba(15,34,51,.45)}
+.sw-t{font:700 26px/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.01em;min-width:3.1em;margin-right:6px;color:var(--muted)}
+.swatch.run .sw-t{color:var(--ink)}
+.swatch.long .sw-t{min-width:4.1em}
+.sw-b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:0;padding:0;background:var(--card2);color:var(--ink);cursor:pointer;flex:none}
+.sw-b svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sw-b svg .f{fill:currentColor;stroke:none}
+@media (hover:hover){.sw-b:not(:disabled):not(.sw-go):hover{color:var(--pri);background:var(--tint)}}
+.sw-b:disabled{opacity:.35;cursor:default;background:var(--card2);color:var(--ink)}
+.sw-go{width:44px;height:44px;background:var(--grad);color:#fff}
+@media (hover:hover){.sw-go:hover{filter:brightness(1.08)}}
+.swatch.run .sw-go{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line2)}
+.swatch.run::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);margin:0 2px 0 -4px;flex:none;animation:swp 2s ease-in-out infinite}
+@keyframes swp{50%{opacity:.35}}
+.swatch.min{padding:4px 4px 4px 12px;gap:2px}
+.swatch.min .sw-t{font-size:17px;min-width:2.9em;margin-right:2px;cursor:pointer}
+.swatch.min.long .sw-t{min-width:3.9em}
+.swatch.min .sw-re,.swatch.min .sw-x{display:none}
+.swatch.min .sw-b{width:30px;height:30px}.swatch.min .sw-b svg{width:15px;height:15px}
+.swatch.min .sw-go{width:32px;height:32px}
+body.gate .swatch{display:none}
+body.qmode .swatch:not(.moved){bottom:calc(84px + env(safe-area-inset-bottom))}
+@media (max-width:760px){
+  .swatch:not(.moved){right:12px;bottom:calc(88px + env(safe-area-inset-bottom))}
+  .sw-t{font-size:24px}
+}
+/* top bar button: lit while shown, a small running clock while hidden */
+.tb.swb[aria-pressed=true]{border-color:var(--pri);color:var(--pri);background:var(--tint)}
+.swb-t:empty{display:none}
+.tb.swb.run{width:auto;padding:0 10px 0 8px;gap:5px;display:flex;align-items:center;border-radius:999px;border-color:var(--ok);color:var(--ok)}
+.swb-t{font:700 13px var(--sans);font-variant-numeric:tabular-nums}
+.side-theme+.side-theme{margin-top:8px}
+.side-theme svg{stroke-linecap:round}
+@media print{.swatch,.tb.swb{display:none!important}}
