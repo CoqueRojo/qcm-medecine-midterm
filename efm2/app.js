@@ -1586,6 +1586,7 @@ const EFM2 = (() => {
         <span class="evh-n qtitle">${esc(title)}</span><span class="sp"></span>
         ${hasV ? `<button class="evi cbtn ${paneOf() === 'v' ? 'on' : ''}" data-vid="1" title="Watch a video lesson on this chapter next to the question">${IC.play}<span class="hide-s">Video</span></button>` : ''}
         ${hasC ? `<button class="evi cbtn ${paneOf() === 's' ? 'on' : ''}" data-course="1" title="Open the lecture slides next to the question">${IC.book}<span class="hide-s">Course</span></button>` : ''}
+        <button class="evi cbtn swq${window.EFM2SW && EFM2SW.shown() ? ' on' : ''}" data-swq="1" type="button" title="Show or hide the stopwatch" aria-pressed="${window.EFM2SW && EFM2SW.shown() ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V10M10 3.5h4M12 3.5v3M18.2 6.8l1.3-1.3"/></svg><span class="hide-s">Stopwatch</span></button>
         ${ev ? '' : `<button class="evi star${rec.s ? ' on' : ''}" title="Star this question" aria-pressed="${rec.s ? 'true' : 'false'}" data-star="1">${rec.s ? '★' : '☆'}</button>`}
         ${right}</header>
       <div class="evbar" aria-hidden="true"><i style="width:${(100 * (ev ? SESS.i : doneIds.length) / N).toFixed(1)}%"></i></div>`;
