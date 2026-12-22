@@ -70,3 +70,11 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - `~cell` = shown but never asked (same or obvious in the quiz).
 - Not on the final, so no table: maxillofacial F1–F3b, O1–O3; biochemistry C12.
 - Last score of each chapter: `S.mix`, saved with the rest of the progress. Test: `build/tests/confuse.js`.
+
+## Virtual patient (22 Dec 2026)
+`#/patient[/<part>|/<case>]`, `patient.js` + `patient.css` (classes `vp-`). Semiology 1 only. A patient comes in with one sentence; the student has 20 minutes (a question or a gesture = 1, a test = 2), then two tries for the diagnosis. Mark /10: diagnosis 5 (2 on the second try) + key clues found /5. Then the case is read again: each clue, its meaning, its slide, and why not the other diagnoses.
+- Sources in `build/patients/`: `bank.txt` (the questions, gestures and tests, the SAME for every patient so that the list never helps to guess, with the normal answer used when a case says nothing) and `car.txt`, `res.txt`, `dig.txt`, `end.txt` (the cases, format at the top of `build.py`). Written by hand from the course summaries. A clue that is not on the slides says `beyond` and shows "Beyond the slides".
+- `python3 build/patients/build.py` writes `patients/sem1.js` (loaded on demand) and `patients/index.js` (how many, loaded with the site). It refuses an unknown id, a slide or a picture that does not exist, and clues that do not fit in the time. `--defaults` lists what each case leaves to the normal answers: read it after a change ("normal" must be true for that patient).
+- The slide numbers are the image numbers of the site (`slides/<deck>/<n>.webp`). In E7 they differ from the numbers in the summary (hidden slides).
+- Pictures: the ones of "Describe the picture" (`pics/pics.js`), shown without their name, as "the same sign in another person". The side in the text must match the side in the picture, and nothing written on the picture may give the diagnosis.
+- Marks: `S.vp[case] = {t, p: best, l: last, c: times}`, saved with the rest of the progress. The visit in progress is in sessionStorage. Test: `build/tests/patient.js`.
