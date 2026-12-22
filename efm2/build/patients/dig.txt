@@ -1,0 +1,573 @@
+# gerd | G2 | M 39 | Younes | call-centre agent
+open: After dinner I have a fire that goes up to my throat.
+start: Six months ago. Three or four evenings a week.
+like: It burns.
+where: It starts in the pit of the stomach and rises behind the breastbone to the throat.
+worse: Big meals, coffee, chocolate, bending down to tie my shoes, going to bed.
+better: Antacid tablets. And sleeping with two pillows.
+before: On and off for years, less often.
+weight: I have put on 8 kg in two years.
+flat: Not after dinner: the burning wakes me up.
+cough: A dry cough at night, sometimes.
+cpain: Only the burning. Not when I run.
+burn: Yes. And a hot, bitter liquid comes into my mouth without any effort.
+voice: A bit hoarse in the morning.
+smoke: Ten cigarettes a day. A beer at the weekend.
+look: Well, a little overweight.
+vital: Pulse 74, BP 128/78 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.75 m, 92 kg (BMI 30)
+feel: Soft. A little pain in the pit of the stomach.
+ogd: No erosion. A small hiatal hernia.
+mano: The lower oesophageal sphincter is weak. pH below 4 for 9 % of the day.
++ where/like/burn | Burning that rises from the epigastrium to the throat | Pyrosis: the most characteristic symptom | G2 7-9
++ burn | Hot bitter fluid in the mouth, without effort | Regurgitation. With heartburn = typical reflux | G2 7-9
++ worse | After meals, bending, lying down | Pressure pushes the acid up | G2 7-9
++ better | Relieved by antacids | It is acid | G2 7-9
++ cough/voice | Night cough, hoarse voice | Signs outside the digestive tract: they do not rule it out | G2 10-11
++ swallow/weight/black | No trouble swallowing, no weight loss, no bleeding | No alarm sign: the diagnosis is clinical, no endoscopy needed at his age | G2 11-14
++ bmi/smoke | Obesity, tobacco, alcohol | They weaken the barrier | G2 15
+= Gastro-oesophageal reflux disease
+- Stable angina | It squeezes on effort. His burning comes after meals and lying down.
+- Peptic ulcer | Pain in the epigastrium that does not rise to the throat, without regurgitation.
+- Oesophageal cancer | Progressive trouble swallowing and weight loss: he has neither.
+- Achalasia | Trouble swallowing solids and liquids from the start.
+say: A 39-year-old obese man has heartburn and regurgitation after meals and lying down, relieved by antacids, with no alarm sign: typical gastro-oesophageal reflux, a clinical diagnosis.
+trap: A normal endoscopy does not rule out reflux.
+
+# oes | G3 | M 68 | Miloud | retired docker
+open: Food gets stuck in my chest.
+start: Three months ago. First meat, then bread, now even soup is slow.
+like: It stops here, behind the breastbone. I have to drink to push it down.
+where: Behind the breastbone, low.
+worse: Solid food. It gets worse every week.
+better: Cutting everything very small.
+weight: I have lost 11 kg. I am not hungry any more.
+tired: No strength.
+swallow: Yes. First solids, now liquids too.
+vomit: The food comes back sometimes, just after I swallow.
+voice: Hoarse for two weeks.
+black: The stools were black once or twice.
+smoke: One pack a day for 50 years, and alcohol every day.
+look: Very thin, tired, pale.
+vital: Pulse 90, BP 110/65 mmHg, 36.8 °C, 16 breaths/min, SpO₂ 97 %
+bmi: 1.70 m, 50 kg (BMI 17)
+derm: Dry. The skin fold stays up.
+nodes: A hard node above the left collarbone.
+eyes: Pale conjunctiva. White sclera.
+mouth: Dry. No lesion of the throat.
+cbc: Haemoglobin 9.8 g/dl, small red cells.
+lft: Bilirubin normal. Albumin low.
+mano: The barium stops at an irregular narrowing in the lower oesophagus.
+ogd: A bleeding mass blocks the lower third of the oesophagus. Biopsies taken.
+ct: A mass of the lower oesophagus with large nodes around it.
+act: Two round spots in the liver.
+us: Two round spots in the liver.
++ swallow/start | Solids first, then liquids | The pipe closes little by little: organic obstruction | G3 8-10
++ worse/start | Worse every week for 3 months | Constant and progressive = organic lesion | G3 11-12
++ weight | 11 kg lost | More than 5 kg = red flag | G3 18-21
++ smoke | Tobacco and alcohol | The two risk factors | G3 8-10
++ nodes | Hard node above the left collarbone | Metastasis of a digestive cancer | G1 8
++ voice | Hoarse voice | The larynx or its nerve is involved | G3 8-10
++ ogd | Mass at endoscopy, with biopsies | The first-line test and the proof | G3 13-17
+= Cancer of the oesophagus
+- Achalasia | Solids AND liquids from the first day, on and off, general state preserved.
+- Peptic stricture | A long story of reflux, slow, mostly solids, no weight loss at first.
+- Throat (oropharyngeal) dysphagia | It is hard to START swallowing, with cough and food through the nose.
+- Globus | A lump in the throat, but food goes down well.
+say: A 68-year-old man who smokes and drinks has had progressive dysphagia for 3 months, solids then liquids, with an 11 kg weight loss and a hard left supraclavicular node: oesophageal cancer until proven otherwise.
+trap: The first test is the endoscopy with biopsies, not the barium swallow.
+
+# acha | G3 | F 34 | Hind | pharmacist
+open: I have trouble swallowing, and strangely, water is worse than bread.
+start: Three years ago. It has always been both, water and food.
+like: It stays in my chest, then it falls in one go.
+where: Behind the breastbone.
+worse: Very cold or very hot drinks, and stress.
+better: Standing up and stretching my back.
+before: It comes and goes. Good weeks and bad weeks.
+weight: The same as three years ago, more or less.
+cough: Sometimes at night, when food comes back up.
+swallow: Yes, solids and liquids, since the first day.
+burn: No burning. What comes back is not acid.
+vomit: Food from dinner comes back at night on my pillow, without effort.
+look: Well.
+vital: Pulse 70, BP 112/70 mmHg, 36.6 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.66 m, 58 kg (BMI 21)
+ogd: Food stays in a wide oesophagus. No tumour. The tube passes the narrow end with a small jump.
+mano: Wide oesophagus that ends in a thin point. No peristalsis, the lower sphincter does not relax. @achalasia
+ct: Wide oesophagus full of food. No mass.
++ swallow/start | Solids AND liquids from the first day | A motor disorder: the muscle does not push, the exit does not open | G3 8-10
++ open/swallow | Water is worse than bread | Paradoxical dysphagia | G3 8-10
++ before | It comes and goes | Intermittent = functional | G3 11-12
++ worse | Worse with hot or cold food | Typical of achalasia | G3 14-17
++ weight/look | General state preserved after 3 years | Against a cancer | G3 14-17
++ ogd | No tumour | The endoscopy comes first, to rule out a cancer | G3 13
++ mano | No peristalsis, the sphincter does not relax | Manometry makes the diagnosis | G3 14-17
+= Achalasia
+- Cancer of the oesophagus | Solids first, then liquids, over weeks, with weight loss.
+- Peptic stricture | After years of heartburn, mostly for solids.
+- Gastro-oesophageal reflux | What comes back is acid and burns.
+- Zenker's diverticulum | An older patient, food stuck high in the neck, bad breath.
+say: A 34-year-old woman has had intermittent dysphagia for solids and liquids from the start, for 3 years, worse with cold drinks, with a preserved general state: a motor dysphagia, achalasia.
+trap: Paradoxical dysphagia (liquids worse than solids) = motor, not cancer.
+
+# pyl | G4 | M 54 | Jamal | welder
+open: I vomit almost every evening. I can see what I ate the day before.
+start: Six weeks ago, more and more often.
+like: Large amounts. Old food, no green, no blood.
+where: The pain is in the pit of the stomach.
+worse: It comes four or five hours after I eat.
+better: Vomiting relieves me.
+before: No vomiting like this. The stomach pain, yes, for years.
+weight: I have lost 8 kg.
+tired: Weak, with cramps in my legs.
+thirst: Very thirsty, but I pass little urine.
+burn: My breath smells bad.
+vomit: Yes, almost every day, large amounts of old food.
+belly: A cramp and a fullness after meals.
+stool: Rare, for two weeks.
+nerve: Cramps in the calves.
+ill: A duodenal ulcer ten years ago. I stopped the treatment.
+meds: Ibuprofen when my back hurts.
+smoke: One pack a day.
+look: Thin, tired, sunken eyes.
+vital: Pulse 106, BP 98/60 mmHg, 36.6 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.73 m, 56 kg (BMI 19)
+stand: 98/60 lying, 80/50 standing, with dizziness.
+derm: Dry. The skin fold stays up.
+mouth: Dry tongue.
+binsp: The upper belly is swollen. You can see waves going from left to right.
+feel: The pit of the stomach is tense and tender.
+bowel: When you shake him gently, you hear water splash, five hours after his last meal.
+cbc: High haematocrit.
+elec: Potassium 2.9 mmol/l, sodium 131 mmol/l. Creatinine high.
+ecg: Flat T waves.
+ogd: The stomach is full of old food. The exit is almost closed by a scar.
+mano: Normal oesophagus. The barium stays in a very large stomach.
+us: The stomach is large and full.
+act: Very large stomach. The bowel after it is empty.
++ worse | Vomits 4 to 5 hours after meals | Late after meals = duodenal or pyloric obstruction | G4 8-10
++ like/vomit | Food of the day before, no bile | The stomach does not empty; the block is before the bile | G4 8-10
++ ill | Old, untreated duodenal ulcer | The scar narrows the exit | G4 23-26
++ derm/mouth/stand | Dry tongue, skin fold, BP falls on standing | Dehydration: look for it first | G4 11-13
++ bowel/binsp | Splash and visible waves | A full stomach that fights against the block | beyond
++ elec | Low potassium and low sodium | The salts are lost with the vomit | G4 28-31
++ ogd | Closed exit | It shows the block and allows biopsies: a gastric cancer can do the same | G4 14-19
+= Pyloroduodenal stenosis
+- Gastroparesis | The stomach is also slow, but in a long-standing diabetic, and the exit is open.
+- Low bowel obstruction | Distended belly, no gas, green then faecal vomit.
+- Gastroenteritis | It is short, with diarrhoea, and often sick people around.
+- Gastro-oesophageal reflux | Regurgitation is passive and small, without effort.
+say: A 54-year-old man with an old duodenal ulcer vomits large amounts of food from the day before, late after meals, without bile, with weight loss and dehydration: pyloroduodenal stenosis.
+trap: Read the content: food = stomach exit, bile = lower down, faecal = severe bowel obstruction.
+
+# var | G5 | M 57 | Khalid | former waiter
+open: I have just vomited a basin of red blood.
+start: One hour ago. I felt sick, then it came, twice.
+like: Red, with big clots.
+tired: I feel faint.
+vomit: Yes, blood, twice. Not after a lot of vomiting: the first one was already blood.
+belly: No real pain. It has been swollen for months.
+black: This evening the stool was black, sticky, and it smelled terrible.
+urine: Dark for some weeks.
+swell: The belly and the ankles.
+head: I see black spots when I sit up.
+skin: I bruise easily.
+sex: No desire for a long time.
+ill: "A sick liver". I did not go back.
+smoke: Half a litre of spirits a day for 25 years.
+look: Pale, restless, sweating.
+vital: Pulse 128, BP 85/50 mmHg, 36.3 °C, 26 breaths/min, SpO₂ 95 %
+bmi: 1.72 m, 70 kg (BMI 24, with the fluid)
+stand: Not now: he is in shock.
+eyes: Yellow sclera, pale conjunctiva. @jaundice
+face: Small red stars on the cheeks and the upper chest.
+hands: Cold. Red palms.
+tremor: No flapping. A fine tremor.
+genital: Enlarged breasts, little body hair.
+binsp: Large belly, bulging flanks. Wide veins around the umbilicus. @caput
+feel: Tense, no pain.
+liver: Hard liver with a sharp, irregular edge, no pain. The spleen is 3 cm below the ribs.
+dull: Dull flanks. The dullness moves when he turns.
+rectal: Black, sticky, foul stool on the glove.
+oedema: Pitting oedema of both ankles.
+cbc: Haemoglobin 7.6 g/dl. Platelets 68,000/mm³.
+elec: Urea high. Sodium 130 mmol/l.
+lft: Bilirubin high. Albumin 24 g/l. Prothrombin ratio 42 %.
+ecg: Fast sinus rhythm, 128/min.
+us: Small liver with an irregular outline, large portal vein, large spleen, fluid.
+act: The same: small irregular liver, wide veins around the oesophagus, fluid.
+atap: Clear yellow fluid, protein 12 g/l, 80 neutrophils/mm³.
+ogd: Once he is stable: large veins in the lower oesophagus, one of them bleeding.
++ vomit/like/open | Haematemesis with clots | Bleeding above the angle of Treitz | G5 3-8
++ black/rectal | Melena | Digested blood: it confirms an upper bleed | G5 6-8
++ vital/look/hands | Pulse 128, BP 85/50, cold, restless | Shock: two large IV lines before any other question | G5 9-11
++ smoke/ill | 25 years of alcohol, "a sick liver" | Cirrhosis | G5 12-15
++ binsp/liver | Veins around the umbilicus, large spleen | Portal hypertension | G10 27
++ liver | Hard liver with a sharp irregular edge, no pain | The liver of cirrhosis | G10 23
++ dull/face/hands/eyes | Ascites, red stars, red palms, jaundice | Signs of chronic liver disease | G11 30-31
++ ogd | Bleeding varices | First-line test, after stabilisation. It also treats | G5 12-15
+= Bleeding oesophageal varices in cirrhosis
+- Bleeding peptic ulcer | The first cause of upper bleeding, but everything here shows portal hypertension.
+- Mallory-Weiss tear | The blood comes after repeated vomiting. Here the first vomit was blood.
+- Haemoptysis | It comes with a cough, red and frothy.
+- Swallowed nosebleed | No blood in the nose or throat, and it does not put a man in shock with melena.
+say: A 57-year-old heavy drinker vomits red blood with clots and passes melena, in shock, with a hard irregular liver, splenomegaly, collateral veins and ascites: variceal bleeding from portal hypertension.
+trap: Severity first: stabilise, then endoscopy.
+
+# ulc | G5 | F 70 | Rahma | retired
+open: My stools have been black since yesterday, and my stomach burns.
+start: The burning, two weeks. The black stools, yesterday.
+like: Like tar, sticky, and the smell is awful.
+where: The pit of the stomach.
+worse: Soon after I eat.
+tired: I have no legs today.
+breath: When I climb the stairs, since yesterday.
+palp: My heart beats fast.
+burn: A burn in the stomach. It does not go up.
+vomit: This morning, once: brown, like coffee grounds.
+belly: Yes, here, in the middle, high up.
+stool: Three black ones since yesterday.
+black: Yes, black like tar.
+head: I feel dizzy when I get up.
+joint: My knees. That is why I take my tablets.
+ill: Arthritis of the knees. No liver disease.
+meds: Ibuprofen three times a day for a month, and a small aspirin every morning. No iron.
+look: Pale, sweating a little.
+vital: Pulse 110, BP 105/65 mmHg, 36.6 °C, 20 breaths/min, SpO₂ 97 %
+bmi: 1.58 m, 67 kg (BMI 27)
+stand: 105/65 lying, 80/50 standing, with dizziness.
+eyes: Very pale conjunctiva. White sclera.
+hands: Cold and pale.
+feel: Tender in the pit of the stomach. No guarding.
+rectal: Black, sticky, foul stool on the glove.
+cbc: Haemoglobin 8.9 g/dl.
+elec: Urea high, creatinine normal.
+ecg: Fast sinus rhythm, 110/min.
+ogd: An ulcer in the stomach, with a clean base. @ulcer
++ black/rectal | Melena: black, sticky, foul | Digested blood, usually from above | G5 6-8
++ vomit | Vomit like coffee grounds | Haematemesis can be black, not only red | G5 6-8
++ meds | Ibuprofen and aspirin for a month | They wound the stomach. No iron: the stools are truly black from blood | G5 12-17
++ where/belly/feel | Pain in the epigastrium | It points to an ulcer or a gastritis | G5 12-15
++ vital/stand | Fast pulse, BP falls on standing | She has already lost a lot of blood | G5 9-10
++ liver/binsp/eyes | No sign of liver disease | Varices are unlikely | G5 12-15
++ ogd | Ulcer at endoscopy | It finds the source in more than 90 % | G5 12-15
+= Bleeding peptic ulcer caused by anti-inflammatory drugs
+- Bleeding oesophageal varices | They need portal hypertension: no big spleen, no veins, no ascites here.
+- Black stools from iron tablets | She takes no iron, and iron does not lower the blood pressure.
+- Colon cancer | It gives red blood or a hidden loss, rarely tar-like stools with coffee-ground vomit.
+- Mallory-Weiss tear | It follows violent vomiting.
+say: A 70-year-old woman on ibuprofen and aspirin has epigastric pain, melena and coffee-ground vomit, with tachycardia and a fall in blood pressure on standing: a bleeding peptic ulcer.
+trap: A normal haemoglobin on arrival does not rule out a recent bleed.
+
+# coel | G6b | F 27 | Ghita | architect
+open: I have had diarrhoea for eight months, and I am always tired.
+start: Eight months ago, slowly.
+like: Large, pale, shiny stools. They float and they smell very bad.
+worse: Couscous, bread, pasta, I think. But I am not sure.
+better: I skipped meals for a day: it went on.
+weight: I eat a lot, but I have lost 7 kg.
+tired: Exhausted. I nearly fall asleep at work.
+breath: On the stairs, a little.
+belly: Bloated, no real pain.
+stool: Four or five a day, large, pale, greasy.
+nerve: Tingling and cramps in my fingers.
+joint: My bones ache, mostly the back.
+skin: My nails break, and I lose my hair.
+sex: They come every two or three months now.
+family: My sister is allergic to wheat, she says.
+look: Pale and thin.
+vital: Pulse 88, BP 102/62 mmHg, 36.6 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.65 m, 48 kg (BMI 18)
+eyes: Pale conjunctiva. White sclera.
+mouth: Smooth red tongue. Cracks at the corners of the mouth. @glossitis
+hands: Brittle nails with ridges.
+tetany: A slight twitch of the lip.
+binsp: Slightly swollen.
+rectal: Pale, greasy stool on the glove. No blood.
+oedema: A slight pit at both ankles.
+cbc: Haemoglobin 8.7 g/dl, small red cells, low ferritin. CRP normal.
+elec: Normal.
+lft: Bilirubin normal. Albumin 29 g/l.
+calc: Calcium low, PTH high. Vitamin D low.
+ttg: Strongly positive.
+ogd: Flat mucosa in the duodenum. Biopsies: the villi have disappeared.
++ start | 8 months of diarrhoea | More than 4 weeks = chronic | G6b 13
++ like/stool/rectal | Large, pale, greasy, foul stools | Steatorrhoea: the fat is not absorbed | G6b 17
++ better | It goes on when she fasts | Not osmotic, not motor | G6b 20
++ weight | Loses weight although she eats a lot | Malabsorption | G6b 17
++ eyes/cbc/mouth | Anaemia, smooth tongue, cracked lips | Iron and vitamins are missing | G1 5-7
++ joint/skin/hands/calc | Bone pain, brittle nails, low calcium | Vitamin D and calcium are missing | G6b 17
++ ttg/ogd | Positive antibodies, no villi in the duodenum | They prove it | G6b 16
+= Coeliac disease
+- Lactose intolerance | Watery stools after milk, which stop with fasting. No anaemia.
+- Irritable bowel syndrome | It never gives weight loss, anaemia or greasy stools.
+- Hyperthyroidism | Urgent small stools, but with a fast pulse, a tremor and a low TSH.
+- Pancreatic insufficiency | It also gives greasy stools, but in a heavy drinker with chronic pancreatitis, and without these antibodies.
+say: A 27-year-old woman has had large, pale, greasy stools for 8 months that go on with fasting, with weight loss, anaemia and bone pain: malabsorption, coeliac disease.
+trap: The rectal examination is mandatory in every chronic diarrhoea.
+
+# dys | G7 | M 31 | Soufiane | truck driver
+open: I run to the toilet twenty times a day, and almost nothing comes out.
+start: Six days ago, a week after I came back from Senegal.
+like: A little slime with blood. No real stool.
+where: Cramps all along the belly, worst at the lower left.
+worse: Eating. The cramp comes before each time.
+better: Going to the toilet, for a few minutes only.
+fever: Yes, 38.5 °C.
+weight: Three kilos in a week.
+tired: Weak.
+thirst: Yes, thirsty.
+belly: Yes, severe cramps.
+stool: Tiny, twenty times a day: slime, blood, pus. I still feel that I must go, but there is nothing.
+black: Red blood with the slime. Not black.
+expo: I drank well water during the trip. My co-driver has the same thing.
+look: Tired, holds his belly.
+vital: Pulse 104, BP 110/65 mmHg, 38.4 °C, 18 breaths/min, SpO₂ 98 %
+bmi: 1.78 m, 72 kg (BMI 23)
+mouth: Dry tongue.
+feel: Tender along the colon, most of all in the left iliac fossa. No guarding.
+bowel: Very active bowel sounds.
+rectal: Painful. No mass. Slime and blood on the glove.
+cbc: White cells high. CRP 80 mg/l.
+elec: Potassium 3.3 mmol/l.
+stoolx: Many red cells. Moving amoebae that have eaten red cells (Entamoeba histolytica).
+colo: Small ulcers on a red rectum and sigmoid. No tumour.
+act: Thick wall of the left colon. No abscess.
+us: Normal liver. No abscess.
++ stool/like | Small stools of slime, blood and pus | Non-faecal evacuations: the rectum reacts | G7 6-7
++ stool/open | An urge with an empty rectum | Tenesmus and false urges | G7 6-7
++ where/feel | Cramps along the colon, worst at the lower left | The pain of the dysenteric syndrome | G7 6-7
++ expo | Well water in a tropical country, a sick colleague | Contaminated water, contagion | G7 4-5
++ fever/vital | Fever, fast pulse | Infection and dehydration | G7 8-12
++ rectal | Slime and blood on the glove, no mass | Always do it | G7 8-12
++ stoolx | Entamoeba histolytica | The stool examination is the key test | G7 13-17
+= Amoebic dysentery
+- Watery diarrhoea from a toxin | Large watery stools, without blood, fever or tenesmus.
+- Ulcerative colitis | It gives the same syndrome, but over months, and the stool shows no germ.
+- Colorectal cancer | At 31, after a trip and with a sick colleague, infection comes first.
+- Haemorrhoids | Red blood on the paper, normal stools, no fever.
+say: A 31-year-old man back from Senegal has a dysenteric syndrome: cramps in the left iliac fossa, tenesmus, and 20 small stools of mucus and blood a day, with fever. The stool shows Entamoeba histolytica: amoebic dysentery.
+trap: Dysentery = small and bloody. Watery diarrhoea = large and clear.
+
+# crc | G8 | M 70 | Larbi | retired teacher
+open: For three months I have been constipated. I never was before.
+start: Three months ago. It gets worse.
+like: One small stool every four or five days, thin like a pencil.
+worse: Nothing special. Laxatives work less and less.
+weight: Six kilos less. I do not eat much.
+tired: More tired than last year.
+breath: On the stairs.
+belly: Cramps at the lower left, and I am bloated.
+stool: One every four or five days. Sometimes liquid for a day, then nothing.
+black: Red blood on the stool, several times.
+ill: High blood pressure.
+meds: One blood pressure tablet. No opioid, no iron.
+family: My brother had colon cancer at 62.
+look: Thinner than on his last photo. Pale.
+vital: Pulse 84, BP 135/80 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.69 m, 62 kg (BMI 22)
+eyes: Pale conjunctiva. White sclera.
+binsp: Slightly swollen.
+feel: A hard, fixed mass in the left iliac fossa.
+bowel: Active bowel sounds.
+rectal: No mass within reach. Red blood on the glove.
+cbc: Haemoglobin 9.6 g/dl, small red cells.
+colo: A mass that bleeds and narrows the sigmoid colon. Biopsies taken. @colon-cancer
+act: Thick wall of the sigmoid colon. Normal liver.
++ start | Recent constipation at 70 | Recent = secondary, until proven otherwise | G8 4-10
++ black/rectal | Blood on the stool | Red flag | G8 19-24
++ weight | 6 kg lost | Red flag | G8 19-24
++ eyes/cbc/tired | Anaemia | Red flag: the tumour bleeds a little every day | G8 19-24
++ family | A brother with colon cancer | Red flag | G8 19-24
++ feel | Mass in the left iliac fossa | The sigmoid colon | G8 15-18
++ colo | Tumour of the sigmoid | The test to ask for when there is a red flag | G8 19-24
+= Colorectal cancer
+- Slow-transit constipation | It is old and isolated: no blood, no weight loss, no anaemia.
+- Constipation from hypothyroidism | He would gain weight and feel cold. TSH is normal.
+- Outlet constipation | Hard to push out, often with a finger, but no general signs.
+- Irritable bowel syndrome | It never starts at 70 with blood and weight loss.
+say: A 70-year-old man has recent constipation with blood on the stool, weight loss, anaemia, a mass in the left iliac fossa and a brother with colon cancer: colorectal cancer until the colonoscopy says otherwise.
+trap: Do not give laxatives first: any red flag = colonoscopy.
+
+# chol | G9 | F 52 | Touria | cook
+open: I have a strong pain under my ribs on the right, and I am turning yellow.
+start: Two days ago: first the pain, then the shivers, then the colour.
+like: A cramp that does not let go.
+where: Under the right ribs. It goes to the right shoulder.
+worse: It started after a very fatty meal.
+before: Shorter attacks after couscous with butter, twice this year.
+fever: Yes, 39 °C with big shivers.
+weight: I have not eaten for two days.
+tired: Weak.
+vomit: Twice, yesterday.
+belly: Yes, on the right, very strong.
+stool: Pale, like clay.
+urine: Dark like tea. And I itch.
+skin: My husband says my eyes are yellow.
+ill: Stones in the gallbladder, seen three years ago. I refused the operation.
+family: My mother had gallstones.
+look: Yellow, sweating, shivering.
+vital: Pulse 112, BP 110/65 mmHg, 39.2 °C, 22 breaths/min, SpO₂ 97 %
+bmi: 1.58 m, 78 kg (BMI 31)
+eyes: Yellow sclera. @jaundice
+feel: Very painful under the right ribs. She stops breathing when you press.
+liver: Just felt, painful. The spleen is not enlarged.
+rectal: Clay-coloured stool on the glove.
+cbc: White cells 17,000/mm³. CRP 190 mg/l.
+lft: Bilirubin 95 µmol/l, mostly conjugated. GGT and ALP very high.
+strip: Bilirubin ++.
+culture: Escherichia coli in two bottles.
+us: Stones in the gallbladder. Wide bile ducts, with a stone at the lower end.
+act: Wide bile ducts, stone at the lower end. Normal pancreas.
++ belly/where/feel | Pain under the right ribs, to the right shoulder | 1st sign of the triad | G9 17-19
++ fever/vital | 39 °C with shivers | 2nd sign: the bile is infected | G9 17-19
++ eyes/skin | Jaundice | 3rd sign. Pain + fever + jaundice = cholangitis | G9 17-19
++ urine/stool/rectal | Dark urine, clay-coloured stools, itching | Cholestasis: the bile does not reach the gut | G9 14-16
++ ill/before | Known gallstones, attacks after fatty meals | The cause of the block | G9 22
++ lft | Conjugated bilirubin, GGT and ALP up | The biology of cholestasis | G9 14-16
++ us | Dilated ducts with a stone | Ultrasound first, not CT, not ERCP | G9 20-22
+= Acute cholangitis from a bile duct stone
+- Acute viral hepatitis | Jaundice after days of fatigue, without 39 °C shivers or dilated ducts.
+- Haemolysis | Unconjugated bilirubin, normal stools, no itching, no pain under the ribs.
+- Acute cholecystitis | Pain and fever, but the bile still flows: no jaundice as a rule.
+- Cancer of the head of the pancreas | A slow jaundice, usually without fever, with weight loss.
+say: A 52-year-old woman with known gallstones has right upper quadrant pain, then fever with chills, then jaundice with dark urine and pale stools: acute cholangitis from a common bile duct stone.
+trap: Jaundice is a clinical diagnosis. The first imaging is the ultrasound.
+
+# absc | G10 | M 42 | Hicham | construction worker
+open: I have a fever and a terrible pain on the right, under my ribs.
+start: Ten days ago, and it is worse every day.
+like: A deep pain, all the time.
+where: Under the right ribs, up to the right shoulder.
+worse: Coughing, walking, lying on my right side.
+better: Keeping still.
+fever: 39.5 °C, with sweats.
+weight: Four kilos in two weeks.
+tired: Very tired.
+cough: A little, dry.
+belly: Yes, on the right.
+stool: Normal now. Last month I had slime and blood for a week.
+black: Last month, a little red blood with slime.
+expo: On my last building site the water was not clean.
+look: Tired, bends to the right when he walks.
+vital: Pulse 108, BP 118/70 mmHg, 39.4 °C, 20 breaths/min, SpO₂ 97 %
+bmi: 1.74 m, 70 kg (BMI 23)
+cinsp: The right base moves less.
+cperc: A little dull at the right base.
+lungs: Weak breath sounds at the right base.
+feel: Very painful under the right ribs.
+liver: Large, regular, extremely painful. A blow on the ribs makes him shout. The spleen is not enlarged.
+cbc: White cells 19,000/mm³, mostly neutrophils. CRP 260 mg/l.
+lft: Bilirubin normal. ALP a little high.
+cxr: The right hemidiaphragm is high.
+stoolx: Some amoebic cysts.
+us: A round 8 cm pocket full of thick fluid in the right lobe of the liver. Thin bile ducts, no stone.
+act: One 8 cm abscess in the right lobe.
++ fever/vital | High fever for 10 days | Infection | G10 25
++ where/belly | Pain under the right ribs, to the shoulder | Right hypochondrium pain + fever = liver abscess in the class drill | G10 27
++ liver | Large liver, intense pain | Abscess = the most painful liver | G10 23
++ eyes/urine | No jaundice, normal urine | The bile flows: not a cholangitis | G9 14-19
++ stool/black/expo | Bloody slime last month, dirty water | An amoebic dysentery came first | beyond
++ us | A pocket of fluid in the liver | Ultrasound = first-line test | G10 19-21
+= Liver abscess
+- Acute cholangitis | It needs jaundice: his eyes are white and his bile ducts are thin.
+- Congestive liver of heart failure | Also painful, but smooth and soft, without fever, with full neck veins.
+- Liver cancer | Hard, irregular, nodular. No 39.5 °C fever.
+- Pneumonia of the right base | It can hurt there, but the pain is in the liver and the X-ray shows no opacity.
+say: A 42-year-old man has had a high fever and intense right upper quadrant pain for 10 days, after a dysentery, with a large, very painful liver and no jaundice: a liver abscess, probably amoebic.
+trap: How the liver feels tells the cause: abscess = intense pain, cirrhosis = hard and painless, heart = smooth and painful.
+
+# tbp | G11 | F 24 | Imane | seamstress
+open: My belly is getting bigger, but I am losing weight.
+start: Two months ago, slowly.
+like: Tight and heavy, like after a big meal.
+where: The whole belly.
+fever: Yes, in the evening. I sweat at night.
+weight: My face and arms are thin: I have lost 6 kg. I am not hungry.
+tired: Exhausted.
+belly: A dull pain everywhere.
+stool: Irregular.
+swell: Only the belly.
+sex: No periods for three months.
+expo: My grandmother had tuberculosis last year. I looked after her.
+look: Thin face and arms, big belly.
+vital: Pulse 98, BP 105/65 mmHg, 38 °C, 18 breaths/min, SpO₂ 98 %
+bmi: 1.62 m, 50 kg (BMI 19, with the fluid)
+nodes: Two small firm nodes in the neck.
+binsp: Round, symmetrical belly with bulging flanks. The umbilicus sticks out. No visible vein.
+feel: Slightly tender everywhere. A tap on one flank is felt on the other side.
+dull: Dull flanks, tympanic around the umbilicus. The dullness moves when she turns.
+cbc: Haemoglobin 10.8 g/dl. CRP 75 mg/l.
+lft: Normal liver tests. Albumin 33 g/l.
+sexh: βhCG negative. Other hormones normal.
+cxr: A small scar at the top of the right lung.
+us: A lot of fluid with thin threads inside. Normal liver, normal ovaries. No pregnancy.
+act: Fluid, thick peritoneum. No tumour. @ct-ascites
+atap: Clear yellow fluid. Protein 46 g/l, 900 cells/mm³, 85 % lymphocytes, no tumour cell. SAAG 7 g/l.
++ binsp/start | Belly grows, face gets thin | Ascites: weight and appetite go the other way | G11 10-16
++ dull | Shifting dullness | More than 500 ml of fluid | G11 10-16
++ feel | Fluid wave | Tap one flank, feel it on the other | G11 10-16
++ fever/expo | Evening fever, night sweats, contact with tuberculosis | The background of peritoneal tuberculosis | G11 32-39
++ liver/eyes/jvp | No sign of liver or heart disease | The two usual causes of a transudate are unlikely | G11 30-31
++ atap | Protein 46 g/l, many lymphocytes | Exudate (more than 25 g/l) rich in lymphocytes = tuberculosis | G11 24-36
++ sexh/us | No pregnancy, normal ovaries | In a woman, ultrasound before the first tap, always | G11 17-31
+= Tuberculosis of the peritoneum
+- Cirrhosis with ascites | The first cause, but the fluid is a transudate (less than 25 g/l) and the liver is abnormal.
+- Ovarian cancer with ascites | Also an exudate, but with tumour cells and a mass.
+- Pregnancy | Test negative, and the dullness would be in the middle.
+- Nephrotic syndrome | Swollen face and legs, and a lot of protein in the urine.
+say: A 24-year-old woman in contact with tuberculosis has ascites with evening fever, night sweats and weight loss. The fluid is an exudate rich in lymphocytes: peritoneal tuberculosis, confirmed by laparoscopy and biopsy.
+trap: Dull flanks = ascites. Dullness in the middle = bladder, uterus or ovarian cyst.
+
+# sbp | G11 | M 61 | Bouchaib | retired
+open: My belly hurts and I have a fever. My belly was already big.
+start: The big belly, six months. The pain and the fever, three days.
+like: A pain everywhere in the belly.
+where: The whole belly.
+worse: When you press.
+fever: Yes, 38.6 °C since Sunday.
+tired: I sleep all day, my son says.
+mood: I mix up day and night. I forget words.
+belly: Yes, for three days.
+stool: A little loose.
+urine: Dark. I itch a little.
+swell: Belly and ankles.
+skin: Bruises for nothing.
+ill: Cirrhosis from hepatitis C, known for five years.
+meds: A water tablet.
+look: Slow, answers late. Sweetish breath.
+vital: Pulse 104, BP 95/55 mmHg, 38.5 °C, 20 breaths/min, SpO₂ 96 %
+bmi: 1.70 m, 76 kg (BMI 26, with the fluid)
+face: Small red stars on the cheeks and the upper chest.
+eyes: Yellow sclera. @jaundice
+hands: Red palms.
+tremor: The hands flap like the wings of a bird.
+genital: Enlarged breasts, little body hair.
+binsp: Large belly, bulging flanks, wide veins. @caput
+feel: Tender everywhere.
+liver: Difficult to feel through the fluid. The edge is hard. The spleen is just felt.
+dull: Dull flanks. The dullness moves when he turns.
+bowel: Rare bowel sounds.
+oedema: Pitting oedema of both ankles.
+cbc: White cells 13,000/mm³, platelets 75,000/mm³. CRP 110 mg/l.
+elec: Sodium 128 mmol/l. Creatinine high.
+lft: Bilirubin 70 µmol/l. Albumin 23 g/l. Prothrombin ratio 40 %.
+us: Small irregular liver, large spleen, a lot of fluid. Normal bile ducts.
+act: Small irregular liver, large spleen, a lot of fluid. No hole in the gut.
+atap: Cloudy fluid. Protein 11 g/l, 620 neutrophils/mm³. SAAG 16 g/l.
+ogd: Small veins in the lower oesophagus. No bleeding.
++ ill | Known cirrhosis | The first cause of ascites | G11 7-9
++ dull/binsp | Ascites with collateral veins | Fluid and portal hypertension | G11 10-16
++ fever/belly | Fever and pain for 3 days | New in an old ascites: think of infection | G11 24-29
++ atap | More than 250 neutrophils/mm³, cloudy | The fluid is infected | G11 24-29
++ atap | SAAG 16 g/l, protein 11 g/l | 11 g/l or more = portal hypertension; low protein = transudate | G11 24-29
++ tremor/mood/look | Flapping hands, confusion | Hepatic encephalopathy, set off by the infection | G10 27
++ face/hands/eyes | Red stars, red palms, jaundice | Chronic liver disease | G11 30-31
+= Infected ascites in a patient with cirrhosis
+- Uninfected ascites from cirrhosis | No fever and fewer than 250 neutrophils/mm³.
+- Tuberculosis of the peritoneum | Exudate above 25 g/l, rich in lymphocytes, not neutrophils.
+- Acute cholangitis | Pain, fever and jaundice fit, but his bile ducts are normal and the fluid is infected.
+- Peritonitis from a hole in the gut | A belly hard as wood, and the scan shows no hole.
+say: A 61-year-old man with cirrhosis and ascites has fever, abdominal pain and asterixis. The fluid is cloudy with 620 neutrophils/mm³: infected ascites, with hepatic encephalopathy.
+trap: Fever or confusion in a patient with ascites: tap the fluid the same day.

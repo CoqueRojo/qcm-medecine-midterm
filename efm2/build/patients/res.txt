@@ -1,0 +1,495 @@
+# copd | R3b | M 64 | Omar | retired painter
+open: I cough every morning, and now I cannot follow my wife when we walk.
+start: The cough, at least ten years. The breath, two or three years, slowly worse.
+like: A wet cough. I need twenty minutes in the morning to clear my chest.
+worse: Winter, smoke, stairs.
+better: When I sit and lean forward, hands on my knees.
+before: Every winter. It lasts four or five months.
+weight: I have lost a few kilos over the years.
+tired: Short of breath before I am tired.
+breath: Yes. I walk slower than people of my age, and I have to stop.
+cough: Yes, every day in winter, with whitish sputum, about two spoons.
+smoke: One pack and a half a day since I was 17.
+expo: Paint and solvents all my life.
+look: Thin. He leans forward with his hands on his knees.
+vital: Pulse 88, BP 130/75 mmHg, 36.7 °C, 24 breaths/min, SpO₂ 91 %
+bmi: 1.75 m, 58 kg (BMI 19)
+hands: The finger tips are wide, the nails curved. @clubbing
+cinsp: The chest is deep from front to back, like a barrel. Pursed lips on breathing out.
+frem: Weak on both sides.
+cperc: Too resonant everywhere, on both sides.
+lungs: Weak breath sounds on both sides, a few snoring sounds.
+heart: Regular, faint sounds.
+cxr: Large, very black lungs. More air behind the sternum.
+ct: Large air spaces instead of alveoli, in both lungs.
+sputum: Mucus. No germ, no tuberculosis.
++ cough/before | Cough and sputum every winter, for years | At least 3 months a year for at least 2 years in a row = chronic bronchitis | R3b 54-55
++ breath | Breathless when he walks, slowly worse | Emphysema: the alveoli are destroyed | R3b 45-49
++ smoke | More than 45 years of smoking | The main cause of COPD | beyond
++ cinsp/look | Barrel chest, pursed lips, tripod position | The chest is distended, the patient uses extra muscles | R2a 6-16
++ cperc | Too resonant on both sides | Too much air in both lungs | R2b 33-35
++ frem/lungs | Weak fremitus and weak breath sounds on both sides | The bubbles of air carry the voice badly | R3b 45-49
++ cxr/ct | Large black lungs, more air behind the sternum | Distension | R3b 45-49
+= COPD: chronic bronchitis and emphysema
+- Asthma | It comes in attacks, often in the young, with a wheeze, and normal periods between them.
+- Bronchiectasis | It gives cupfuls of pus every morning, not two spoons of mucus.
+- Pulmonary fibrosis | Dry cough, fine "velcro" crackles, normal percussion.
+- Pneumothorax | Sudden pain, and one side only.
+say: A 64-year-old heavy smoker has a productive cough every winter for years and slowly worsening breathlessness, with a barrel chest, hyperresonance and weak breath sounds on both sides: COPD.
+trap: Both sides are too resonant: emphysema. One side only: pneumothorax.
+
+# hyd | R1a | F 29 | Khadija | shepherd
+open: This morning I coughed, and a lot of clear water came out of my chest.
+start: Suddenly, two hours ago. Before that I only had a small dry cough.
+like: Clear and salty, a full glass. With small white skins, like grape skins.
+worse: It came with a fit of coughing.
+fever: A little hot since this morning.
+breath: Yes, since it happened.
+cough: Yes. First the water, now a wet cough.
+blood: A few red streaks in the water.
+cpain: A sharp pain on the right when it burst.
+vomit: I felt sick, but I coughed it up. I did not vomit.
+skin: I have itched since this morning.
+ill: Nothing. Two years ago an X-ray showed a round ball in my right lung. I did not go back.
+expo: I live with sheep and dogs.
+look: Anxious, breathing fast.
+vital: Pulse 108, BP 110/70 mmHg, 37.9 °C, 24 breaths/min, SpO₂ 94 %
+bmi: 1.62 m, 55 kg (BMI 21)
+derm: A few red itchy patches on the arms.
+lungs: Wet crackles at the right base.
+cbc: Eosinophils high.
+sputum: White membranes. No tuberculosis. @hydatid
+cxr: Right base: a round hole with thick edges, air on top and fluid below.
+ct: Cavity in the right lower lobe, with a folded membrane floating in the fluid.
+us: Normal liver, no cyst.
++ start/like | About 200 ml coughed up at once | More than 100 ml at once: a massive vomica | R1a 30-34
++ like/sputum | Clear salty water with white membranes | Clear liquid = hydatid cyst. Pus = abscess | R1a 30-34
++ expo | Lives with sheep and dogs | The dog carries the parasite | beyond
++ ill | A round ball on an old X-ray | The cyst before it burst | beyond
++ cpain/breath | Sudden pain and breathlessness | They go with a massive vomica | R1a 30-34
++ cxr/ct | A hole with air above the fluid | Cavitary syndrome: the cyst has emptied into a bronchus | R3b 51-53
+= Ruptured hydatid cyst of the lung
+- Lung abscess | It empties too, but it gives foul pus after days of high fever.
+- Amoebic abscess | The pus is chocolate-coloured.
+- Acute pulmonary oedema | The foam is pink, on both sides, in a heart patient.
+- Bronchiectasis | Pus every morning for years, not one flood of clear water.
+say: A 29-year-old shepherd suddenly coughs up a glass of clear salty fluid with white membranes, with chest pain and breathlessness: a vomica from a ruptured hydatid cyst.
+trap: The colour names the cause: clear = hydatid, pus = abscess, pus and bile = liver abscess, chocolate = amoeba.
+
+# pe | R1b | F 38 | Nadia | accountant
+open: I suddenly have a pain in my side and I cannot breathe properly.
+start: This morning, all at once, when I got out of bed.
+like: Sharp, like a point.
+where: On the right side, low down.
+worse: Each deep breath, and coughing.
+better: Small breaths.
+fever: A little, 37.9 °C.
+breath: Yes, suddenly, since this morning.
+cough: A small dry cough.
+blood: Yes, a few threads of blood an hour ago.
+cpain: Yes, on the right, when I breathe in.
+palp: My heart is racing.
+swell: My left calf has been swollen and painful for two days.
+mood: I am frightened.
+ill: They operated on my knee ten days ago. I have been in bed since.
+meds: Painkillers, and the contraceptive pill.
+look: Anxious, breathing fast.
+vital: Pulse 116, BP 112/70 mmHg, 37.9 °C, 28 breaths/min, SpO₂ 90 %
+bmi: 1.65 m, 76 kg (BMI 28)
+stand: Not now: she feels faint.
+lungs: Normal breath sounds. A faint rub at the right base.
+heart: Fast and regular. No murmur.
+calf: The left calf is swollen, warm, hard and painful.
+feet: The left foot is a little swollen. Both are warm.
+oedema: The left ankle is swollen, the right one is not.
+cbc: CRP 38 mg/l. Blood count normal.
+trop: Slightly raised.
+ecg: Fast sinus rhythm, 116/min.
+echo: The right ventricle is a little large.
+cxr: Nearly normal. The right hemidiaphragm is a little high.
+ct: With contrast: a clot in the right lower pulmonary artery.
++ ill | Knee surgery ten days ago, bed rest | The two main risk factors on the slide | R1b 52-62
++ calf/swell | Swollen, warm, painful left calf | Phlebitis: the clot starts in the leg | R1b 52-62
++ start/breath | Sudden breathlessness | Acute dyspnoea of vascular origin | R1b 79-80
++ cpain/worse | Pleural-type pain | Sharp, worse on breathing in | R1b 52-62
++ blood | Threads of blood in the sputum | Haemoptysis: an emergency whatever the quantity | R1b 40-44
++ lungs | Almost normal lungs | Very breathless with normal lungs: think of the vessels | beyond
++ ct | Clot in a pulmonary artery | The proof | beyond
+= Pulmonary embolism
+- Pneumothorax | Also sudden, but one side would be too resonant, with no breath sounds.
+- Acute pneumonia | It gives high fever, chills and purulent sputum, with dullness and crackles.
+- Pericarditis | The pain is behind the sternum and is better leaning forward.
+- Muscle pain of the chest wall | It does not cause low oxygen, blood in the sputum or a swollen calf.
+say: A 38-year-old woman, in bed since knee surgery ten days ago, has sudden pleural pain, breathlessness and a little haemoptysis, with a painful swollen left calf: pulmonary embolism.
+trap: The lungs can sound normal. Always look at the calves of a breathless patient.
+
+# peri | R1b | M 26 | Yassine | student
+open: I have a sharp pain in the middle of my chest. It is unbearable when I lie down.
+start: Two days ago. I had a bad cold the week before.
+like: Sharp, like a knife.
+where: Behind the breastbone, and a little in the left shoulder.
+worse: Lying down, deep breaths, coughing, swallowing.
+better: Sitting and leaning forward.
+fever: Yes, 38 °C.
+tired: Weak since the cold.
+breath: Small breaths, because of the pain.
+cough: A little, since the cold.
+cpain: Yes. It does not change when I walk.
+swallow: It hurts in the chest when I swallow.
+joint: My muscles ached last week.
+look: Sits leaning forward and does not want to lie down.
+vital: Pulse 98, BP 122/75 mmHg, 38 °C, 20 breaths/min, SpO₂ 98 %
+bmi: 1.80 m, 74 kg (BMI 23)
+heart: Faint sounds. A scratching noise, heard even when he holds his breath.
+cbc: CRP 60 mg/l.
+trop: Not raised.
+ecg: ST elevation in almost every lead.
+echo: A thin layer of fluid around the heart.
+cxr: Normal lungs. The heart is slightly large.
+ct: A little fluid around the heart. No clot.
++ like/where/cpain | Sharp pain behind the sternum | Not a squeezing pain: think of a serous membrane | R1b 52-62
++ worse/swallow | Worse on breathing, coughing, swallowing | The inflamed layers rub | R1b 52-62
++ better/look | Better sitting and leaning forward | The key sign of pericarditis | R1b 52-62
++ heart | Faint heart sounds and a rub | Fluid muffles the sounds, inflamed layers scratch | R2b 43-44
++ start/fever | Fever after a cold | Most cases follow a virus | beyond
++ ecg/echo | ST elevation everywhere, fluid around the heart | Everywhere = not one coronary artery | beyond
+= Acute pericarditis
+- Myocardial infarction | A squeezing pain that does not change with position, in an older patient with risk factors.
+- Pneumothorax | A sudden stab on one side, with a silent and too resonant lung.
+- Pleurisy | The pain is on the side, with dullness at the base.
+- Gastro-oesophageal reflux | It burns and rises to the throat, without fever or rub.
+say: A 26-year-old man has sharp retrosternal pain after a viral infection, worse lying down and on breathing in, better leaning forward, with faint heart sounds and a rub: acute pericarditis.
+trap: A pericardial rub goes on when the patient holds his breath; a pleural rub stops.
+
+# pneu | R2b | M 44 | Mustapha | bus driver
+open: Since yesterday I have been shivering, and it hurts on the right when I breathe.
+start: Yesterday evening, all at once, with a big shiver.
+like: A stitch in the side, and a burning fever.
+where: The right side of the chest.
+worse: Breathing in, coughing.
+fever: 39.8 °C this morning, with chills.
+weight: I have not eaten since yesterday.
+tired: I cannot get up.
+breath: Yes, a little.
+cough: Dry yesterday. Today I bring up thick, rust-coloured sputum.
+blood: The sputum is the colour of rust, no real blood.
+cpain: Yes, on the right.
+head: A headache with the fever.
+skin: Small blisters on my lip since this morning.
+smoke: Ten cigarettes a day.
+look: Red cheeks, sweating, tired.
+vital: Pulse 112, BP 118/70 mmHg, 39.6 °C, 28 breaths/min, SpO₂ 92 %
+bmi: 1.73 m, 79 kg (BMI 26)
+face: Red right cheek. Small blisters around the lips.
+mouth: Dry tongue.
+cinsp: The right side moves less.
+frem: Stronger over the middle of the right side than on the left.
+cperc: Dull over the middle of the right side.
+lungs: Over the same area: loud bronchial breathing and coarse crackles, like rice krispies.
+heart: Fast and regular. No murmur.
+cbc: White cells 18,000/mm³, mostly neutrophils. CRP 240 mg/l.
+sputum: Many white cells and pneumococci. No tuberculosis.
+culture: Pneumococcus in one bottle.
+cxr: Dense white area on the right, with blurred edges and air-filled bronchi inside. @pneumonia
+ct: Consolidation of the right upper and middle lobes, with an air bronchogram. No fluid.
++ start/fever | Sudden onset with a big shiver and 39.8 °C | Acute infection | R1b 52-62
++ cough | Rust-coloured sputum | Purulent or rusty sputum = pneumonia | R1b 52-62
++ cpain/worse | Pleural-type pain on the right | The infection touches the pleura | R1b 52-62
++ frem | Fremitus INCREASED | Solid lung carries the voice better | R2b 30-32
++ cperc | Dullness | No more air in the lobe | R2b 33-35
++ lungs | Bronchial breathing and coarse crackles | Air passes in the bronchi through a solid lung | R2b 42
++ cxr/ct | Opacity with an air bronchogram | The alveoli are full, the bronchi are still open | R3b 38-43
+= Lobar pneumonia
+- Pleural effusion | Also dull, but fremitus and breath sounds are decreased, not increased.
+- Pulmonary embolism | It can give fever and pain, but not consolidation with rusty sputum and 39.8 °C.
+- Acute bronchitis | The chest X-ray is normal and percussion too.
+- Pulmonary tuberculosis | It starts over weeks, not in one evening.
+say: A 44-year-old man has a sudden high fever with chills, right pleural pain and rusty sputum. Over the right lung: increased fremitus, dullness, bronchial breathing and coarse crackles: lobar pneumonia.
+trap: Dull + fremitus up = consolidation. Dull + fremitus down = effusion.
+
+# eff | R3a | M 23 | Anas | apprentice cook
+open: I have had a pain in my left side for a month, and now I am short of breath.
+start: Little by little, over a month.
+like: First a pain when I breathed. Now less pain, but less air.
+where: The left side, at the bottom.
+worse: Lying on my right side, breathing in.
+better: Lying on my left side.
+fever: Every evening, around 38 °C. I sweat at night.
+weight: I have lost 5 kg.
+tired: Tired all the time.
+breath: Yes, when I walk.
+cough: Dry, mostly when I change position.
+cpain: Yes, on the left.
+expo: My uncle, who lives with us, is treated for tuberculosis.
+look: Thin, a little breathless.
+vital: Pulse 100, BP 115/70 mmHg, 38.1 °C, 24 breaths/min, SpO₂ 94 %
+bmi: 1.75 m, 57 kg (BMI 19)
+cinsp: The left side is fuller and moves less.
+frem: Abolished on the lower half of the left side.
+cperc: Completely dull on the lower half of the left side.
+lungs: No breath sound on the lower half of the left side. A rub just above.
+heart: Regular. No murmur, no rub.
+cbc: CRP 70 mg/l. White cells normal, mostly lymphocytes.
+sputum: No tuberculosis germ found.
+cxr: White left base, with a curved upper edge. No free costophrenic angle on that side.
+ct: Large fluid layer on the left. No mass.
+ptap: Clear yellow fluid. Albumin 38 g/l, many lymphocytes.
++ start | Slow start, over a month | Fluid builds up; air comes suddenly | R3a 2-5
++ cpain/cough/worse | Pleural pain and dry cough when he moves | The pleura is irritated | R3a 2-5
++ frem | Fremitus abolished | The fluid stops the vibrations | R3a 2-5
++ cperc | Dullness | Fluid, not air | R3a 2-5
++ lungs | No breath sounds, a rub above | Same reason; the rub is at the edge of the fluid | R3a 2-5
++ cxr | Opacity with a curved upper edge | The meniscus sign | R3a 6-9
++ ptap | Yellow fluid, albumin 38 g/l | Above 30 g/l = exudate, inflammatory | R3a 16-18
++ expo/fever | Uncle with tuberculosis, evening fever, night sweats | They point to a tuberculous pleurisy | beyond
+= Pleural effusion (pleurisy)
+- Lobar pneumonia | Also dull, but the fremitus is increased and you hear crackles.
+- Pneumothorax | Breath sounds are also absent, but the chest is too resonant, and it starts suddenly.
+- Collapse of a lobe (atelectasis) | The side shrinks and pulls the mediastinum. Here the side is fuller.
+- Pulmonary oedema | Both lungs, crackles, normal percussion.
+say: A 23-year-old man has had left pleural pain, a dry cough and evening fever for a month. On the lower left: fremitus, percussion note and breath sounds are gone: a pleural effusion, probably tuberculous.
+trap: In every pleurisy, write down three things: pericarditis, ascites, meningeal signs, present or absent.
+
+# ptx | R3a | M 21 | Mehdi | basketball player
+open: Something stabbed me in the chest and now I cannot get my breath.
+start: One hour ago, in one second. I was sitting on the bus.
+like: Like a knife.
+where: On the left, under the nipple, and in the shoulder blade.
+worse: Breathing in.
+breath: Yes, since the pain.
+cough: A small dry cough since then.
+cpain: Yes, on the left.
+smoke: A few cigarettes a day.
+look: Tall and thin. Holds his left side.
+vital: Pulse 104, BP 125/75 mmHg, 36.9 °C, 26 breaths/min, SpO₂ 94 %
+bmi: 1.93 m, 70 kg (BMI 19)
+cinsp: The left side is fuller and hardly moves.
+frem: Very weak on the left.
+cperc: Too resonant on the left, like a drum.
+lungs: No breath sound on the left. Normal on the right.
+ecg: Fast sinus rhythm.
+cxr: The left side is completely black, without any vessel. The lung is a small stump near the hilum. The heart is pushed to the right. @pneumothorax
+ct: Air around the left lung. A few small bubbles at the top.
+ptap: Air comes out, no fluid.
++ start | Sudden start, at rest | A small bubble of the lung bursts | R3a 26-32
++ like/cpain/where | Stabbing pain under the nipple or in the shoulder blade | "Like a stab": pneumothorax | R3a 26-32
++ breath | Breathless at once | The lung collapses | R3a 21-25
++ frem | Fremitus decreased | Air does not carry the voice | R3a 26-32
++ cperc | Too resonant on one side | Air, not fluid: the sign that decides | R3a 26-32
++ lungs | No breath sounds on that side | The lung is far from the wall | R3a 26-32
++ cxr | Black zone without vessels, small lung | When the lung is less collapsed, a thin white line shows its edge: the visceral pleura | R3a 26-32
+= Pneumothorax
+- Pleural effusion | Breath sounds are also absent, but it is dull and starts slowly.
+- Pulmonary embolism | Also sudden, but percussion and breath sounds stay normal.
+- Asthma attack | Both sides, with a wheeze on breathing out.
+- Acute pericarditis | Behind the sternum, better leaning forward, normal lungs.
+say: A tall thin 21-year-old man has a sudden stabbing pain on the left with breathlessness. On the left: weak fremitus, hyperresonance, no breath sounds: a spontaneous pneumothorax.
+trap: Silent side: percuss it. Drum = air. Dull = fluid.
+
+# bron | R3b | F 46 | Malika | cleaner
+open: Every morning I fill a cup with sputum. It has been like that for years.
+start: Since a bad whooping cough when I was six.
+like: Thick, green, and it smells bad.
+where: It comes when I lie on my left side.
+worse: On waking, and in winter.
+better: After I have emptied my chest, I am fine for hours.
+before: Every day. And three or four infections a year.
+fever: Only when I have an infection.
+tired: More and more.
+breath: When I walk uphill.
+cough: Yes, every morning, with about a cup, maybe 150 ml.
+blood: Twice this winter, a few spoons of red blood.
+ill: Whooping cough as a child. Many bronchitis.
+meds: Antibiotics, three times this year.
+look: Thin, coughs a wet cough during the visit.
+vital: Pulse 84, BP 115/70 mmHg, 37.2 °C, 20 breaths/min, SpO₂ 95 %
+bmi: 1.60 m, 50 kg (BMI 20)
+hands: Wide finger tips, curved nails, no pain. @clubbing
+lungs: Snoring sounds at both bases, which change after a cough.
+cbc: CRP 25 mg/l. White cells a little high.
+sputum: It settles in layers. Many white cells. No tuberculosis.
+cxr: Rings and lines at both bases.
+ct: Wide bronchi side by side, like a honeycomb. Each one is much wider than the vessel next to it. @bronchiectasis
++ cough/open | About 150 ml of sputum every morning | More than 100 ml a day = bronchorrhoea: the morning bronchial cleansing | R3b 56-60
++ start/before | For 40 years, every day | A permanent, irreversible widening of the bronchi | R3b 56-60
++ like | Thick, green, foul | Foul = anaerobes in the stagnant mucus | R1a 24-27
++ blood | Repeated small haemoptysis | One of the classic causes | R1b 40-44
++ hands | Digital clubbing | A long-lasting lung disease | R3b 56-60
++ lungs | Snoring rales at both bases | Secretions in wide bronchi | R3b 56-60
++ ct | Dilated, cystic bronchi | The CT proves it; the X-ray may show little | R3b 56-60
+= Bronchiectasis
+- Chronic bronchitis | A smoker with a little mucus. She never smoked and fills a cup with pus.
+- Lung abscess | One acute illness with high fever, not 40 years.
+- Asthma | Pearly sputum, wheeze, attacks.
+- Pulmonary tuberculosis | It can leave bronchiectasis, but the sputum shows no germ and she has no evening fever.
+say: A 46-year-old woman who has never smoked brings up about 150 ml of foul green sputum every morning since childhood, with small haemoptysis, clubbing and snoring rales: bronchiectasis.
+trap: Bronchiectasis is irreversible. Ask for the quantity: the cup makes the diagnosis.
+
+# svc | R3c | M 59 | Said | mechanic
+open: When I wake up my face is so swollen that I cannot close my collar.
+start: Three weeks ago. First headaches, then the swelling.
+like: Tight and heavy. My wife says I look purple.
+where: The face, the neck, and both arms. Not the legs.
+worse: Lying down, bending, coughing.
+better: Standing up. It goes down a little in the afternoon.
+weight: I have lost 7 kg in three months.
+tired: Tired.
+breath: Yes, a little, more at night.
+flat: Two pillows, because my head is bursting.
+cough: A dry cough for two months.
+swell: Face, neck, arms.
+head: Headaches, dizziness and a ringing in the ears.
+smoke: Two packs a day for 40 years.
+look: Red-purple, swollen face.
+vital: Pulse 92, BP 135/80 mmHg, 36.9 °C, 20 breaths/min, SpO₂ 94 %
+bmi: 1.72 m, 66 kg (BMI 22)
+face: Swollen, bluish. The colour gets darker when he coughs. @svc-face
+eyes: Swollen eyelids, red eyes. Equal pupils.
+jvp: The neck veins are full on both sides and do not beat.
+hands: Swollen, bluish. Wide finger tips.
+cinsp: Many wide veins under the skin of the upper chest. @svc-veins
+derm: Bluish above the chest, normal below.
+nodes: A hard node above the right collarbone.
+oedema: No pit on the legs. Both arms are swollen.
+cbc: Mild anaemia. CRP 30 mg/l.
+cxr: The upper mediastinum is wide. @mediastinum
+ct: A mass on the right of the trachea squeezes the superior vena cava.
+skin: Blue veins have appeared on my chest.
++ face/swell/where | Oedema of the face, neck and arms, not the legs | The blood of the upper body cannot go back to the heart | R3c 65-69
++ head | Headache, dizziness, ringing in the ears | The early signs | R3c 65-69
++ cinsp | Wide veins on the chest wall | The blood finds another way | R3c 65-69
++ jvp | Neck veins full on both sides | Blocked below | R3c 65-69
++ worse | Darker when he coughs, worse lying down | Late sign: cyanosis exaggerated by coughing | R3c 65-69
++ smoke/weight/nodes | Heavy smoker, weight loss, hard node | They point to a cancer | beyond
++ cxr/ct | Mass against the superior vena cava | The cause: most often a tumour or a thrombus | R3c 65-69
+= Superior vena cava syndrome from a mediastinal tumour
+- Right heart failure | The swelling is in the legs and the liver is big.
+- Inferior vena cava syndrome | Liver, ascites and legs: the lower half.
+- Allergic swelling of the face | It comes in minutes, itches, and leaves in a day.
+- Hypothyroidism | The face is puffy, but pale, without wide veins or headaches.
+say: A 59-year-old heavy smoker has swelling of the face, neck and arms with headaches, collateral veins on the chest and cyanosis worse on coughing. The mediastinum is wide: superior vena cava syndrome.
+trap: No opacity on the X-ray? Think of a thrombosis (Behçet's disease) or fibrous mediastinitis.
+
+# panc | R3c | M 62 | Lahcen | bricklayer
+open: My right shoulder has hurt for four months. Nothing works.
+start: Four months ago, and it gets worse.
+like: Deep, day and night.
+where: The shoulder, then down the inside of the arm to the little finger.
+worse: Night. Moving the shoulder does not change much.
+better: Nothing. Not even the injections.
+weight: I have lost 9 kg.
+tired: Tired, no appetite.
+cough: A dry cough for some weeks.
+cpain: Only the shoulder.
+head: My right eyelid falls. People tell me I look sleepy.
+nerve: My right hand is weak. I drop my trowel.
+joint: Only that shoulder.
+skin: The right side of my face does not sweat any more.
+meds: Anti-inflammatory tablets.
+smoke: One pack a day for 45 years.
+look: Thin, holds his right arm.
+vital: Pulse 84, BP 130/80 mmHg, 36.8 °C, 16 breaths/min, SpO₂ 96 %
+bmi: 1.71 m, 60 kg (BMI 21)
+face: The right half is dry, the left half is moist.
+eyes: On the right: the lid droops, the pupil is small, the eye looks sunken. @horner
+hands: The small muscles of the right hand are thin. Wide finger tips.
+nodes: A hard node above the right collarbone.
+cperc: Dull above the right collarbone.
+reflex: The triceps reflex is absent on the right. The others are present.
+cbc: CRP 28 mg/l. Mild anaemia.
+cxr: White top of the right lung. The first two ribs are eaten away.
+ct: A mass at the top of the right lung, which destroys two ribs.
+mood: I sleep badly, the pain wakes me up.
++ where/like | Shoulder pain going down the arm | The tumour invades the nerves of the arm | R3c 71-73
++ eyes | Small pupil, drooping lid, sunken eye on the right | Horner syndrome: the cervical sympathetic nerve is cut | R2a 28-29
++ skin/face | The right side of the face does not sweat | Anhidrosis: the 4th sign | R2a 28-29
++ nerve/hands/reflex | Weak, thin hand, absent reflex | Listed with Pancoast on the slide | R3c 71-73
++ smoke/weight | Heavy smoker, 9 kg lost | Think of a lung cancer | beyond
++ cxr/ct | Mass at the top of the lung with destroyed ribs | Horner + apex tumour + bone lysis | R3c 71-73
+= Pancoast-Tobias syndrome (cancer of the lung apex)
+- Rotator cuff tendinitis | Moving the shoulder would hurt, and the eye would be normal.
+- Superior vena cava syndrome | It gives a swollen face and veins on the chest.
+- Third nerve palsy | The lid also droops, but the pupil is large, not small.
+- Slipped disc in the neck | It can hurt the arm, but it does not change the pupil or the ribs.
+say: A 62-year-old heavy smoker has shoulder pain down the arm, a weak hand and a right Horner syndrome, with an apical opacity and rib destruction: Pancoast-Tobias syndrome.
+trap: Horner = SMALL pupil. A shoulder that hurts at night in a smoker: look at the eyes.
+
+# tb | R3b | M 33 | Karim | market porter
+open: I have been coughing for three months, and yesterday there was blood.
+start: Three months ago, slowly.
+like: A cough that brings up yellow sputum. Yesterday it was red.
+fever: Every evening. I change my shirt twice a night.
+weight: I have lost 8 kg. No appetite.
+tired: Exhausted.
+breath: On effort.
+cough: Yes, for three months, with yellow sputum.
+blood: Yes, half a glass, bright red and frothy, after coughing.
+cpain: A little, on the left, at the top.
+smoke: Ten cigarettes a day.
+expo: My cousin, in the same room, has been coughing for months.
+look: Very thin, pale, feverish eyes.
+vital: Pulse 102, BP 110/65 mmHg, 38.2 °C, 22 breaths/min, SpO₂ 95 %
+bmi: 1.74 m, 53 kg (BMI 18)
+eyes: Pale conjunctiva. Equal pupils.
+nodes: Two small firm nodes in the neck.
+frem: Stronger at the top of the left lung.
+cperc: Dull under the left collarbone.
+lungs: Crackles at the top of the left lung.
+cbc: Haemoglobin 10.5 g/dl. CRP 65 mg/l.
+sputum: Tuberculosis germs seen under the microscope.
+cxr: Holes with thick walls at the top of the left lung, which has shrunk. @tb-lung
+ct: Several cavities in the left upper lobe.
+mood: I sleep badly because of the sweats.
++ cough/start | Cough for 3 months | More than 8 weeks = chronic | R1a 7-8
++ blood | Haemoptysis: red, frothy, after a cough | First causes: cancer and tuberculosis | R1b 40-44
++ fever/weight | Evening fever, night sweats, weight loss | The general signs of tuberculosis | beyond
++ expo | A cousin who coughs in the same room | Contagion | beyond
++ frem/cperc/lungs | Dull, increased fremitus, crackles at the top | The physical signs of a cavity | R3b 51-53
++ cxr/ct | Cavities at the top of the lung | Loss of lung substance: a tuberculous cavern | R3b 51-53
++ sputum | Germs in the sputum | The proof, and he is contagious | beyond
+= Cavitary pulmonary tuberculosis
+- Lung cancer | It can also form a hole and bleed, but he is 33, feverish, and the germ is there.
+- Lung abscess | High fever over days, then one flood of foul pus.
+- Bronchiectasis | Cupfuls of pus every morning for years.
+- Vomiting of blood | That blood is dark, comes with vomiting and food, and has no bubbles.
+say: A 33-year-old man has had a productive cough, evening fever, night sweats and weight loss for 3 months, then haemoptysis, with signs of a cavity at the top of the left lung: pulmonary tuberculosis.
+trap: Haemoptysis is an emergency even when it is small.
+
+# asth | R1b | F 17 | Salma | high-school student
+open: At night I wake up coughing, and I whistle when I breathe.
+start: Since September. I also had it when I was a child.
+like: My chest is tight, and the air does not go out.
+worse: Dust, my cousin's cat, running, cold air, and laughing.
+better: It goes away in an hour, or with my brother's blue inhaler.
+before: Yes, attacks two or three times a week. Between them I am fine.
+breath: During the attacks, yes. More to breathe out.
+cough: Dry, at night. At the end, a few small sticky pearls.
+cpain: It is tight, not painful.
+skin: I have had eczema in the elbows since I was small.
+ill: Eczema. Sneezing every spring.
+family: My brother has asthma. My mother sneezes in spring.
+expo: A cat at my cousin's house.
+look: Speaks normally, a little breathless.
+vital: Pulse 96, BP 110/70 mmHg, 36.7 °C, 22 breaths/min, SpO₂ 96 %
+bmi: 1.64 m, 56 kg (BMI 21)
+derm: Dry, thick, red patches in the elbow folds.
+cinsp: Breathing out is longer than breathing in.
+lungs: Whistling on breathing out, on both sides.
+cbc: Eosinophils a little high.
+sputum: Small pearls of mucus with eosinophils. No germ.
+cxr: The lungs are a little too full of air. No opacity.
+mood: I sleep badly on the nights when I cough.
++ cough/start | Dry cough at night | Night cough = asthma or reflux | R1a 9-12
++ lungs/open | Wheeze on both sides, on breathing out | Narrow bronchi: a low obstruction | R2b 40-41
++ breath/cinsp | Breathing out is difficult | Expiratory dyspnoea = low obstruction | R1b 75-78
++ worse | Dust, cat, cold, exercise, laughing | The triggers on the slide | R1a 9-12
++ before/better | Attacks that go away, normal between them | The obstruction is reversible | beyond
++ ill/skin/family | Eczema, spring sneezing, a brother with asthma | An allergic background | R2a 17-20
++ cough/sputum | Small sticky pearls at the end | Laennec's pearly sputum | R1a 24-27
+= Asthma
+- COPD | Not at 17: it needs years of smoking.
+- Foreign body in the bronchus | It gives a wheeze on one side only, after choking.
+- Laryngeal obstruction | It is hard to breathe IN, with a stridor.
+- Panic attack | No wheeze, no trigger such as dust or cold, normal lungs.
+say: A 17-year-old girl with eczema has night cough and attacks of expiratory breathlessness with a wheeze on both sides, set off by dust, cats, cold and exercise: asthma.
+trap: A wheezy patient who becomes silent is not better: a silent chest is life-threatening.

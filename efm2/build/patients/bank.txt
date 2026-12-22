@@ -1,0 +1,122 @@
+# The questions, gestures and tests offered for EVERY patient, with the answer given when a case says nothing.
+# id | text on the button | default answer (F = woman, M = man, F50 = woman over 50)
+[ask] The problem
+start | When did it start, and how? | -
+like | Can you describe it? | -
+where | Where is it? Does it go anywhere else? | Nowhere special.
+worse | What brings it on or makes it worse? | Nothing special.
+better | What makes it better? | Nothing really.
+before | Has it happened before? | No, it is the first time.
+[ask] General state
+fever | Any fever, chills or night sweats? | No, nothing like that.
+weight | Any change in your weight or appetite? | No. I eat well and my weight is stable.
+tired | How is your energy? | Fine, as usual.
+thirst | Are you very thirsty? Do you pass a lot of urine? | No, that is normal.
+temp | Do you feel the heat or the cold more than others? | No, not specially.
+mood | How are your sleep, your mood, your memory? | Fine.
+[ask] Heart and lungs
+breath | Are you short of breath? | No, I breathe well.
+flat | Can you sleep lying flat? | Yes, flat, with one pillow.
+cough | Do you cough? Do you bring anything up? | No, I do not cough.
+blood | Have you coughed up blood? | No, never.
+cpain | Any pain in the chest? | No.
+palp | Do you feel your heart racing or jumping? | No.
+[ask] Digestion
+swallow | Any trouble swallowing? | No, food goes down well.
+burn | Any heartburn, or a sour taste? | No.
+vomit | Any nausea or vomiting? | No.
+belly | Any pain in the belly? | No.
+stool | How are your stools? | Normal, once a day.
+black | Any blood in the stools, or black stools? | No.
+urine | What colour is your urine? Any itching? | The usual colour, and no itching.
+[ask] Rest of the body
+swell | Any swelling? | No.
+head | Any headache, or trouble with your sight? | No.
+nerve | Any tingling, numbness, cramps or weakness? | No.
+joint | Any pain in the joints or the bones? | No.
+skin | Any change in your skin, hair or face? | No, nothing new.
+voice | Any change in your voice? | No.
+sex | F: Are your periods regular? M: Any change in desire or erections? | F: Yes, every month. F50: I have not had periods since the menopause. M: No, no change.
+[ask] Background
+ill | What illnesses or operations have you had? | None.
+meds | Do you take any medicine? | None.
+smoke | Do you smoke or drink alcohol? | No, neither.
+family | Any illness in your family? | Nothing special.
+expo | Any travel, animals, or sick people around you? | No.
+[exam] Whole body
+look | General look | Calm, good general state.
+vital | Pulse, blood pressure, temperature, breathing rate, oxygen | -
+bmi | Height and weight | -
+stand | Blood pressure lying, then standing | No fall in blood pressure on standing.
+derm | Skin | Normal colour. No spot, no swelling.
+nodes | Lymph nodes | No enlarged node.
+[exam] Head and neck
+face | Face | Nothing special.
+eyes | Eyes, eyelids and pupils | White sclera, pink conjunctiva, equal pupils.
+fundus | Back of the eye, with the ophthalmoscope | Normal retina.
+field | Visual field, with your finger | Full on both sides.
+mouth | Mouth, tongue and throat | Moist and pink. No lesion.
+thyroid | Thyroid: look, feel while swallowing, listen | Not visible, not enlarged, no bruit.
+jvp | Neck veins, head up at 45° | Not distended.
+[exam] Hands
+hands | Hands, fingers and nails | Warm and pink. Normal nails.
+tremor | Arms stretched out, fingers apart | No tremor.
+tetany | Tap in front of the ear, then keep a BP cuff inflated on the arm | No twitch of the lip, no spasm of the hand.
+[exam] Chest
+cinsp | Look at the chest and the breathing | Symmetrical chest that moves well on both sides.
+frem | Feel the voice through the chest wall (tactile fremitus) | Equal on both sides.
+cperc | Percuss the chest | Resonant on both sides.
+lungs | Listen to the lungs | Normal vesicular breathing on both sides. No added sound.
+heart | Listen to the heart | Regular. Normal S1 and S2, no murmur.
+pulses | Feel the pulses | All present on both sides.
+[exam] Belly
+binsp | Look at the belly | Flat, moves with breathing. No scar, no visible vein.
+feel | Feel the belly | Soft, no pain, no mass.
+liver | Feel the liver and the spleen | Neither is enlarged.
+dull | Percuss the belly, on the back then on the side | Tympanic. No dullness that moves.
+bowel | Listen to the belly | Normal bowel sounds.
+rectal | Rectal examination | Normal. Brown stool on the glove.
+genital | Breasts, body hair and genitals | Normal for the age.
+[exam] Legs and nerves
+oedema | Press on the shins and ankles | No pit.
+calf | Calves | Soft, equal, no pain.
+feet | Feet: skin, shape, temperature | Normal skin and shape, both warm.
+mono | Monofilament and tuning fork on the feet | Felt everywhere.
+reflex | Tendon reflexes | Present and equal, normal speed.
+[test] Blood
+cbc | Blood count and CRP | Normal.
+elec | Sodium, potassium, creatinine | Normal.
+gluc | Fasting glucose and HbA1c | Glucose 0.88 g/l, HbA1c 5.3 %.
+lft | Bilirubin and liver tests | Normal.
+lipid | Cholesterol, triglycerides, uric acid | Normal.
+trop | Troponin | Not raised.
+tsh | TSH and free T4 | Both normal.
+calc | Calcium, phosphate, PTH | All normal.
+cort | Cortisol and ACTH at 8 a.m. | Both normal.
+pitu | Prolactin and IGF-1 | Both normal.
+sexh | F: βhCG, LH, FSH, sex hormones M: LH, FSH, testosterone | F: βhCG negative. Hormones normal for the day of the cycle. F50: LH and FSH high, oestradiol low: usual after the menopause. M: Normal.
+ttg | Anti-transglutaminase antibodies | Negative.
+culture | Blood cultures | No germ.
+[test] Urine, stool, sputum
+strip | Urine strip: glucose, ketones, protein, blood | Negative.
+ucort | 24-hour urinary cortisol, 1 mg dexamethasone test | Normal cortisol, well suppressed by dexamethasone.
+aldo | Aldosterone/renin ratio | 18: normal (below 64).
+metan | Urinary metanephrines | Normal.
+stoolx | Stool microscopy and culture | No germ, no parasite, no red cells.
+sputum | Sputum: germs and tuberculosis | No sputum to send, or nothing found.
+[test] Heart and lungs
+ecg | ECG | Regular sinus rhythm. Normal tracing.
+echo | Echocardiography | Normal heart.
+corona | Coronary angiography | No stenosis.
+cxr | Chest X-ray | Normal.
+ct | CT scan of the chest | Normal.
+ptap | Pleural tap | There is no fluid to tap.
+[test] Belly and glands
+us | Ultrasound of the belly | Normal.
+act | CT scan of the belly | Normal.
+atap | Ascitic tap | There is no fluid to tap.
+ogd | Upper GI endoscopy | Normal.
+colo | Colonoscopy | Normal.
+mano | Barium swallow and manometry | Normal.
+nus | Ultrasound of the neck | Normal thyroid. Nothing behind it.
+mri | MRI of the pituitary | Normal pituitary.

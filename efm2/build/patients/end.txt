@@ -1,0 +1,803 @@
+# acro | E1a | M 46 | Aziz | butcher
+open: My wedding ring no longer goes on, and I have changed shoe size twice.
+start: Five years, maybe more. So slowly that I did not see it.
+like: Everything gets thicker: hands, feet, nose.
+tired: Tired in the morning, even after a full night.
+temp: I sweat a lot, even in winter.
+thirst: I drink more than before.
+mood: My wife says I snore and stop breathing at night.
+head: A headache, most days, for a year.
+nerve: My fingers tingle at night, the thumb and the next two.
+joint: My knees and my back.
+skin: Thick and oily. My friends say my face has changed.
+voice: Deeper than before.
+sex: Less desire for a year.
+ill: High blood pressure for two years.
+meds: One tablet for blood pressure.
+look: Big hands, heavy features. Sweaty handshake.
+vital: Pulse 78, BP 155/95 mmHg, 36.8 °C, 14 breaths/min, SpO₂ 97 %
+bmi: 1.80 m, 102 kg (BMI 31)
+face: Prominent forehead, large nose, thick lips, jaw that comes forward. @acro-face
+mouth: Large tongue, gaps between the teeth.
+hands: Broad hands, thick sausage-like fingers. @acro-hands
+thyroid: Slightly enlarged, moves on swallowing, no bruit.
+feet: Large and thick. Both warm.
+liver: The liver is slightly large, smooth, not painful.
+gluc: Glucose 1.21 g/l, HbA1c 6.2 %.
+lipid: Triglycerides high.
+pitu: IGF-1 very high. Prolactin slightly high. GH stays at 6 µg/l after 75 g of glucose.
+mri: A round mass in the sella turcica that goes up. @adenoma
+echo: Thick left ventricle.
+nus: Thyroid slightly large, small benign nodules.
+us: Liver a little large.
+sexh: Testosterone, LH and FSH a little low.
++ open/hands/feet | Rings and shoes too small | The hands and feet of an adult do not grow, except with too much GH | E1a 15-16
++ face/skin | Forehead, nose, lips, jaw forward | Acromegalic face. Compare with an old photo | E1a 15-16
++ temp | Sweats a lot, oily skin | The skin thickens | E1a 15-16
++ nerve | Tingling in the first three fingers at night | Carpal tunnel syndrome: up to half of the patients | E1a 17
++ mood/vital/gluc | Sleep apnoea, high blood pressure, glucose going up | The effects on the body | E1a 17
++ head | Daily headache | Mass effect of the adenoma | E1b 20-24
++ pitu | High IGF-1, GH not suppressed by glucose | GH stays above 0.4 µg/l: the proof. One GH value alone proves nothing | E1a 18
++ mri | Pituitary adenoma | The cause, looked for after the blood tests | E1a 18
+= Acromegaly
+- Gigantism | The same hormone, but in a child who is still growing. He is an adult.
+- Hypothyroidism | The face is also thick, but pale, with cold skin, a slow pulse and no sweating.
+- Cushing's syndrome | Fat trunk with THIN limbs, purple striae, not large bones.
+- Simple obesity | It does not change the shoe size or the jaw.
+say: A 46-year-old man has slowly enlarging hands and feet, a coarse face with a prominent jaw, sweating, carpal tunnel syndrome and hypertension: acromegaly, confirmed by a high IGF-1 and a GH that glucose does not suppress.
+trap: Never confirm with a single GH value: GH comes in pulses.
+
+# prl | E1a | M 37 | Reda | engineer
+open: It is not easy to say. I have had no desire for a year, and my wife wants a child.
+start: More than a year ago, slowly.
+like: No desire, and it does not work any more.
+tired: Less energy, but I sleep well.
+mood: A bit low because of all this.
+head: A headache behind the eyes for some months. And I bump into door frames.
+skin: I shave less often.
+sex: No desire, weak erections. No child after two years.
+ill: Nothing. Not depressed, no operation.
+look: Well, a little embarrassed.
+vital: Pulse 68, BP 122/76 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.77 m, 84 kg (BMI 27)
+field: He does not see your fingers on the outer side, with either eye. @hemianopia
+genital: Slightly enlarged breasts. A drop of milk when you press. Small soft testicles.
+cbc: Haemoglobin 12.4 g/dl. CRP normal.
+pitu: Prolactin 1,900 ng/ml (normal below 20). IGF-1 normal.
+sexh: Testosterone low. LH and FSH low.
+mri: A 24 mm mass that touches the optic chiasm.
++ sex/start | Low desire, then weak erections | In a man, low libido is the FIRST sign of a high prolactin | E1a 8-10
++ sex | No child after two years | Prolactin switches off GnRH, LH and FSH | E1a 8-10
++ genital | Enlarged breasts with a drop of milk | Gynaecomastia. Milk is rare in a man | E1a 8-10
++ head/field | Loses the outer half of the visual field | The mass presses on the optic chiasm: bitemporal hemianopia | E1b 20-24
++ meds | No medicine | Always read the drug list first: metoclopramide, haloperidol, risperidone | E1a 11
++ pitu | Prolactin 1,900 ng/ml | Drugs usually give 25 to 100 | E1a 11
++ sexh | Low testosterone with low LH and FSH | Central (secondary) hypogonadism | E5 11-14
++ mri | Mass of 24 mm | A macroprolactinoma | E1a 8-10
+= Prolactinoma (pituitary macroadenoma)
+- High prolactin caused by a drug | He takes nothing, and drugs do not remove half of the visual field.
+- Klinefelter syndrome | Primary: LH and FSH would be high, in a tall man since puberty.
+- Depression | It can lower desire, but not the visual field or the hormones.
+- Hypothyroidism | It can raise prolactin a little, but his TSH and free T4 are normal.
+say: A 37-year-old man has low libido, erectile dysfunction, infertility, headaches and bitemporal hemianopia. Prolactin is very high with low testosterone, LH and FSH: a macroprolactinoma.
+trap: Men come late: they do not talk about libido unless you ask.
+
+# hypo2 | E1b | F 34 | Latifa | mother of three
+open: Since my last baby I am not the same. I have no strength.
+start: After the birth, fourteen months ago.
+like: Empty. Everything is slow.
+worse: Not eating. I nearly faint if I skip a meal.
+weight: I am not hungry. I have lost 3 kg.
+tired: No strength from morning to night.
+temp: Always cold.
+mood: Slow. I forget things.
+stool: Once every four days.
+head: Dizzy when I get up. My sight is fine.
+skin: My skin is pale and dry. My armpit hair has gone.
+sex: They never came back after the birth.
+ill: I bled a lot at the birth. They gave me six bags of blood. And I never had any milk.
+look: Pale, slow, looks older than 34. Fine wrinkles.
+vital: Pulse 52, BP 92/58 mmHg, 36 °C, 12 breaths/min, SpO₂ 98 %
+bmi: 1.61 m, 54 kg (BMI 21)
+stand: 92/58 lying, 75/50 standing, with dizziness.
+face: Pale, with fine wrinkles around the eyes and the mouth. Thin eyebrows.
+mouth: Pale. No dark patch.
+hands: Pale, cold and dry. The palm creases are not dark.
+genital: Pale areolas. No armpit or pubic hair.
+reflex: Slow to relax.
+cbc: Haemoglobin 10.6 g/dl. CRP normal.
+elec: Sodium 131 mmol/l. Potassium normal.
+gluc: Glucose 0.62 g/l, HbA1c 5.0 %.
+tsh: Free T4 low. TSH "normal" (1.4 mIU/l).
+cort: Cortisol very low. ACTH low.
+pitu: Prolactin undetectable. IGF-1 low.
+sexh: βhCG negative. LH, FSH and oestradiol all low.
+mri: The sella turcica is almost empty.
+ecg: Slow sinus rhythm, 52/min.
++ ill/start | Massive bleeding at the birth, then no milk | The pituitary lost its blood supply (Sheehan). No milk = no prolactin | E1b 27-30
++ sex/genital | No periods, no armpit hair | LH and FSH are missing | E1b 27-30
++ temp/stool/vital/reflex | Cold, constipated, pulse 52 | TSH is missing | E1b 27-30
++ thyroid | No goitre | Without TSH the thyroid does not grow | E1b 27-30
++ tired/worse/stand/gluc | Weak, low blood pressure, low sugar | ACTH is missing | E1b 27-30
++ hands/mouth/genital/look | Pale skin and pale areolas | Pallor, depilation, depigmentation. No ACTH = no dark skin | E1b 31-33
++ tsh | Low T4 with a "normal" TSH | That normal is abnormal: central hypothyroidism | E1b 27-30
++ mri | Almost empty sella | Anterior hypopituitarism always leads to a pituitary MRI | E1b 31-33
+= Anterior hypopituitarism
+- Primary hypothyroidism | TSH would be very high, often with a goitre, and blood pressure would not be so low.
+- Addison's disease | Also tired and hypotensive, but the skin is DARK and potassium is high.
+- Postnatal depression | It does not lower hormones, sodium and glucose, or remove the body hair.
+- Anorexia nervosa | It can stop the periods, but armpit hair stays and she did not want to lose weight.
+say: A 34-year-old woman, since a birth with massive bleeding, has had no milk and no periods, with fatigue, cold intolerance, hypotension, pallor and loss of body hair, without goitre: anterior hypopituitarism.
+trap: A normal TSH with a low free T4 is not normal.
+
+# graves | E2 | F 28 | Houda | nurse
+open: My heart races, even when I do nothing, and I am losing weight.
+start: Four months ago.
+like: Like an engine that never stops.
+worse: Heat. I cannot stand warm rooms.
+weight: I eat for two, and I have lost 9 kg.
+tired: Exhausted but restless.
+thirst: A little thirsty.
+temp: I am always too hot.
+mood: I shout, I cry. I sleep four hours.
+breath: On the stairs.
+palp: Yes, all day, even in bed.
+stool: Soft, three times a day. Not real diarrhoea.
+head: My eyes burn, and I sometimes see double.
+nerve: My thighs are weak on the stairs.
+skin: Moist. My hair falls out.
+sex: Short and irregular.
+family: My aunt has thyroid trouble.
+smoke: Eight cigarettes a day.
+look: Thin, talks fast, cannot keep still.
+vital: Pulse 124 at rest, BP 145/65 mmHg, 37.3 °C, 18 breaths/min, SpO₂ 99 %
+bmi: 1.68 m, 49 kg (BMI 17)
+face: Bright, staring look.
+eyes: Eyes wide open and pushed forward. The white shows above the iris. @exophthalmos
+hands: Hot and moist. Fragile nails.
+tremor: A fine, fast tremor.
+thyroid: Enlarged all over, soft, no nodule, no pain. A bruit when you listen.
+heart: Fast and regular. A soft systolic murmur at the apex.
+reflex: Very brisk.
+cbc: Normal.
+lipid: Cholesterol low.
+tsh: TSH below 0.01. Free T4 four times normal. TSH-receptor antibodies positive.
+ecg: Fast sinus rhythm, 124/min.
+nus: Large gland, very rich in vessels. No nodule.
++ weight | Loses weight with a big appetite | The metabolism runs too fast | E2 19-24
++ palp/vital | Fast pulse even at rest | Thyrotoxicosis | E2 19-24
++ temp/hands/tremor | Heat intolerance, hot moist hands, fine tremor | Thyrotoxicosis again | E2 19-24
++ thyroid | Diffuse soft goitre with a bruit | The bruit means a very high blood flow | E2 25-33
++ eyes/head | Eyes pushed forward, double vision | Only Graves gives it, not a toxic nodule | E2 25-33
++ mood | Irritable, sleeps badly | Do not mistake it for anxiety | E2 19-24
++ tsh | TSH suppressed, T4 high, antibodies positive | TRAb are highly specific | E2 25-33
+= Graves' disease
+- Toxic adenoma | One nodule, and never any eye signs.
+- De Quervain thyroiditis | The neck hurts and there is fever, after a viral infection.
+- Panic disorder | The hands are cold, the weight is stable, the TSH is normal.
+- Phaeochromocytoma | It comes in attacks with headache, and there is no goitre.
+say: A 28-year-old woman has weight loss with a big appetite, tachycardia at rest, tremor and heat intolerance, with a diffuse vascular goitre and exophthalmos: Graves' disease.
+trap: The clinical triad is thyrotoxicosis + goitre + exophthalmos. A low TSH is a laboratory result, not part of it.
+
+# hashi | E2 | F 51 | Naima | secretary
+open: I am tired, I am cold, and I put on weight while eating nothing.
+start: Eight months, maybe a year.
+like: Everything is slow. I am wrapped in cotton wool.
+weight: Seven kilos more. I have little appetite.
+tired: I could sleep all day.
+temp: I wear a coat when the others are in T-shirts.
+mood: Sad. I forget names.
+breath: A little on the stairs.
+stool: Once every four or five days, hard.
+swell: My face and my eyelids, in the morning.
+nerve: My hands tingle at night. I have cramps.
+joint: My joints are stiff.
+skin: Dry like paper. My hair falls out.
+voice: Deeper and hoarse. On the phone people say "sir".
+sex: Heavy periods before, now they are stopping.
+family: My sister takes tablets for the thyroid.
+look: Slow, puffy, wears a coat in the room.
+vital: Pulse 50, BP 135/92 mmHg, 35.9 °C, 12 breaths/min, SpO₂ 98 %
+bmi: 1.60 m, 77 kg (BMI 30)
+derm: Dry, cold, thick, a little yellow.
+face: Puffy eyelids. The outer third of the eyebrows is missing.
+mouth: Large tongue.
+hands: Cold and dry.
+thyroid: Enlarged, firm, slightly bumpy, no pain, no bruit.
+heart: Slow and regular. Faint sounds.
+reflex: The ankle reflex is slow to relax.
+oedema: The legs are puffy, but the finger leaves no pit.
+sexh: βhCG negative. FSH a little high.
+cbc: Haemoglobin 11 g/dl, large red cells. CRP normal.
+elec: Sodium 133 mmol/l.
+lipid: Cholesterol 3.1 g/l.
+tsh: TSH 68 mIU/l. Free T4 very low. Anti-TPO antibodies very high.
+pitu: Prolactin a little high. IGF-1 normal.
+ecg: Slow sinus rhythm, 50/min.
+nus: Large gland, dark and uneven. No suspicious nodule.
+mri: Pituitary slightly large.
++ temp/tired/weight | Cold, tired, gains weight without eating | The metabolism slows down | E2 40-49
++ face/skin/derm/swell | Puffy face, dry skin, outer eyebrow lost | The typical face | E2 40-49
++ vital/heart | Pulse 50 | Bradycardia | E2 40-49
++ reflex | Slow relaxation of the reflexes | A very useful sign | E2 40-49
++ stool/voice | Constipation, hoarse voice | They belong to the syndrome | E2 40-51
++ thyroid | Firm goitre | The gland itself is sick: primary | E2 46-48
++ tsh | TSH very high, T4 low, anti-TPO | Primary hypothyroidism, autoimmune: Hashimoto | E2 40-48
+= Hypothyroidism from Hashimoto's thyroiditis
+- Central (pituitary) hypothyroidism | TSH would be low or normal, and there would be no goitre.
+- Depression | It explains the sadness and the fatigue, not the pulse of 50, the skin and the TSH.
+- Heart failure | It leaves a pit in the legs. Here the swelling keeps no pit.
+- Cushing's syndrome | Weight gain with thin limbs, purple striae and diabetes.
+say: A 51-year-old woman has fatigue, weight gain, cold intolerance, constipation and a hoarse voice, with a puffy face, bradycardia, slow reflexes and a firm goitre: primary hypothyroidism, Hashimoto's thyroiditis.
+trap: Constipation, sadness or high cholesterol can be the only complaint: ask for a TSH.
+
+# dq | E2 | F 42 | Karima | florist
+open: The front of my neck hurts so much that I cannot button my blouse.
+start: Ten days ago. I had a bad flu two weeks before.
+like: A deep, burning pain.
+where: The front of the neck, up to the jaw and the ears.
+worse: Touching it, swallowing, turning my head.
+fever: 38.5 °C, with aches.
+weight: Two kilos less.
+tired: Tired since the flu.
+temp: Hot, I sweat.
+palp: Yes, for a week.
+mood: Nervous.
+swallow: It hurts, but food goes down.
+joint: My muscles ache.
+look: Tired, one hand on her neck.
+vital: Pulse 106, BP 128/70 mmHg, 38.4 °C, 16 breaths/min, SpO₂ 99 %
+bmi: 1.64 m, 62 kg (BMI 23)
+hands: Warm and moist.
+tremor: A slight fine tremor.
+thyroid: Enlarged, firm, very painful, moves on swallowing. No bruit, no redness.
+heart: Fast and regular. No murmur.
+cbc: White cells normal. CRP 85 mg/l.
+tsh: TSH low, free T4 high. TSH-receptor antibodies negative.
+ecg: Fast sinus rhythm, 106/min.
+nus: Dark, blurred zones in both lobes, poor in vessels. No abscess.
++ where/like/open | Pain at the front of the neck, up to the ears | A painful thyroid is almost always De Quervain | E2 34-38
++ start | A viral infection two weeks before | Subacute thyroiditis follows a virus | E2 34-38
++ fever/joint | Fever and muscle aches | Inflammation | E2 34-38
++ thyroid | Firm, very tender gland | The key sign | E2 34-38
++ palp/tremor/temp | Fast heart, tremor, sweating | The damaged gland leaks its stock of hormone | E2 34-38
++ eyes | Normal eyes | Not Graves | E2 25-33
++ tsh | Low TSH, high T4 | Hyperthyroid phase, which then stops by itself | E2 34-38
+= De Quervain (subacute) thyroiditis
+- Graves' disease | A painless goitre with a bruit and eye signs.
+- Hashimoto's thyroiditis | A painless firm goitre, with a slow body, not a fast one.
+- Tonsillitis | The throat would be red and the thyroid painless.
+- Bleeding inside a nodule | A sudden pain in one lump, without fever or flu before.
+say: A 42-year-old woman, two weeks after a viral infection, has fever, neck pain up to the ears and a firm, very tender thyroid, with signs of thyrotoxicosis: De Quervain thyroiditis.
+trap: It is self-limited: too much hormone first, then too little, then normal.
+
+# hpt | E3 | F 58 | Saadia | tailor
+open: It is my fourth kidney stone. The urologist sent me to you.
+start: The first stone was six years ago. The last one, two weeks ago.
+like: That pain in the back that makes you roll on the floor.
+where: The left flank this time. The right one before.
+before: Four times, on both sides.
+weight: Less appetite.
+tired: Tired, no motivation.
+thirst: I drink and pass water a lot, also at night.
+mood: Low. I cannot concentrate.
+vomit: I often feel sick.
+belly: Vague pains.
+stool: I am constipated.
+nerve: My muscles are weak.
+joint: My back and my hips. I broke my wrist just by leaning on it.
+ill: Four stones, a broken wrist.
+meds: None. No vitamin D, no antacid.
+family: No stones, no thyroid or gland disease.
+look: Tired, no pain today.
+vital: Pulse 76, BP 150/88 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.59 m, 62 kg (BMI 25)
+mouth: A little dry.
+elec: Creatinine a little high.
+calc: Calcium 2.95 mmol/l (high) on three mornings. Phosphate low. PTH twice the normal. Calcium in the urine high.
+strip: Blood +.
+us: Small stones in both kidneys.
+act: Small stones in both kidneys.
+nus: A dark oval lump of 14 mm behind the lower left thyroid.
+ecg: Short QT interval.
++ open/before | Four stones, on both sides | Multiple, bilateral, recurrent stones: always measure the calcium | E3 9-12
++ joint | Bone pain, a fracture after almost nothing | PTH takes the calcium out of the bones | E3 9-12
++ stool/vomit/belly | Constipation, nausea, vague pain | "Groans" | E3 9-12
++ mood/tired/nerve | Low mood, poor concentration, weak muscles | "Moans" | E3 9-12
++ thirst | Drinks and passes a lot of water | Calcium stops the kidney from concentrating the urine | E3 9-12
++ calc | High calcium, low phosphate, high PTH | Primary. With a cancer, PTH would be low | E3 13-16
++ nus | A lump behind the thyroid | An adenoma. Localise only once the biology is certain | E3 17-20
+= Primary hyperparathyroidism
+- High calcium from a cancer | The PTH would be low.
+- Secondary hyperparathyroidism | PTH is high because calcium is LOW (kidney failure, no vitamin D).
+- Hypoparathyroidism | Low calcium, with cramps and tetany.
+- Diabetes | It also makes you thirsty, but the glucose is normal.
+say: A 58-year-old woman has recurrent bilateral kidney stones, bone pain with a fragility fracture, constipation, low mood and polyuria, with high calcium, low phosphate and high PTH: primary hyperparathyroidism.
+trap: Stones, bones, groans, moans. But most patients have nothing: the calcium is found by chance.
+
+# hypopt | E3 | F 47 | Meryem | teacher
+open: My fingers tingle and my hands close by themselves.
+start: Yesterday evening. I left the hospital the day before.
+like: Pins and needles, then the hand goes stiff and it hurts.
+where: Around the mouth, the fingertips, the toes.
+worse: When I breathe fast, or when I am upset.
+better: It goes away alone after a few minutes.
+mood: Very anxious.
+breath: Once my throat closed for a few seconds.
+nerve: Yes: tingling around the mouth, cramps in the hands and calves.
+voice: A little hoarse since the operation.
+ill: They removed my whole thyroid three days ago, for a big goitre.
+meds: Levothyroxine since the operation. Nothing else.
+look: Anxious. Her hand is stiff at the start of the visit.
+vital: Pulse 92, BP 120/75 mmHg, 36.9 °C, 20 breaths/min, SpO₂ 99 %
+bmi: 1.63 m, 66 kg (BMI 25)
+thyroid: A fresh clean scar. No swelling, no blood under it.
+hands: Bent wrists, straight fingers pressed together, thumb in the palm. @carpopedal
+tetany: Tapping in front of the ear makes the lip twitch. The hand closes after 2 minutes of cuff.
+reflex: Very brisk.
+elec: Sodium, potassium and creatinine normal.
+calc: Calcium 1.72 mmol/l (low). Phosphate high. PTH undetectable.
+tsh: Normal for now.
+ecg: Long QT interval.
+nus: No thyroid left. No blood collection.
++ ill | Thyroid removed three days ago | The first cause of low PTH is neck surgery | E3 26-33
++ nerve/where/open | Tingling around the mouth and in the fingers | The first sign of tetany | E3 26-33
++ hands | Hand cramped, thumb in the palm | Carpopedal spasm | E3 26-33
++ tetany | Lip twitch, spasm under the cuff | Chvostek and Trousseau signs: latent tetany | E3 26-33
++ breath | Throat that closed for a few seconds | Laryngospasm: this is why it is an emergency | E3 26-33
++ calc | Low calcium, high phosphate, no PTH | The proof | E3 26-33
++ ecg | Long QT | The heart suffers too | E3 26-33
+= Hypoparathyroidism after thyroid surgery
+- Panic attack | It gives tingling too, but the calcium is normal and there is no surgery.
+- Primary hyperparathyroidism | High calcium: stones and bones, never tetany.
+- Epilepsy | She is awake all the time and it starts with tingling on both sides.
+- Vitamin D deficiency | Low calcium also, but with a high PTH.
+say: A 47-year-old woman, three days after a total thyroidectomy, has perioral tingling, carpopedal spasm and positive Chvostek and Trousseau signs, with low calcium and undetectable PTH: post-surgical hypoparathyroidism.
+trap: Tetany = LOW calcium. Never hyperparathyroidism.
+
+# cush | E4a | F 36 | Loubna | bank clerk
+open: I do not recognise my body. My face is round and I bruise for nothing.
+start: Two years ago, slowly.
+like: My belly grows and my legs get thin.
+weight: Fourteen kilos, all on the face and the belly.
+tired: I cannot get up from a low chair without my hands.
+thirst: A little more than before.
+mood: I cry, I do not sleep. I have had dark thoughts.
+joint: My back hurts since I lifted a box.
+skin: Purple stripes on my belly, spots, hair on my chin. Small cuts take weeks to heal.
+nerve: My thighs are weak.
+sex: Every three months, if they come.
+ill: High blood pressure for a year. Three tablets are not enough.
+meds: Three tablets for blood pressure. No cortisone: no tablets, no creams, no injections.
+look: Round body on thin legs. Sad.
+vital: Pulse 84, BP 170/105 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.62 m, 80 kg (BMI 30)
+derm: Thin skin, several bruises. Wide purple stripes on the belly, more than 1 cm. @striae
+face: Round and red, with acne and hair on the chin. A fat pad behind the neck.
+binsp: Large belly with wide purple stripes.
+hands: Thin skin on the back of the hands. Warm.
+calf: Thin legs. No pain, equal.
+reflex: Present and equal. She cannot stand up from squatting.
+cbc: Haemoglobin 16.2 g/dl. Neutrophils high, lymphocytes low. CRP normal.
+elec: Potassium 3.3 mmol/l.
+gluc: Glucose 1.34 g/l, HbA1c 6.8 %.
+lipid: Triglycerides and LDL high.
+cort: Cortisol high. ACTH 78 pg/ml: not low, although cortisol is high.
+ucort: Urinary cortisol five times normal. Cortisol stays high after 1 mg of dexamethasone.
+sexh: βhCG negative. LH and FSH low.
+mri: A 6 mm spot in the pituitary.
+act: Both adrenal glands a little thick. No tumour.
++ weight/look | Fat on the face and trunk, thin legs | "An orange on toothpicks". Simple obesity has fat limbs | E4a 18-28
++ skin/derm/binsp | Purple stripes wider than 1 cm, bruises | Cortisol destroys the skin | E4a 18-28
++ tired/nerve/calf/reflex | Weak thighs | Proximal muscle wasting: it is not simple obesity | E4a 18-28
++ vital/ill | High blood pressure that resists three drugs | Salt and water retention | E4a 16-28
++ mood | Sadness and dark thoughts | Ask every time: risk of suicide | E4a 18-28
++ meds | No steroid treatment | The most common cause of all: ask about tablets, creams, injections | E4a 32
++ ucort | High urinary cortisol, not suppressed | Step 1: prove the excess | E4a 29-31
++ cort/mri | ACTH not low, spot in the pituitary | Step 2: ACTH says where. Not low = pituitary or ectopic | E4a 29-32
+= Cushing's syndrome (here, a pituitary adenoma)
+- Simple obesity | Fat arms and legs, thin pale stripes, strong muscles.
+- Polycystic ovary syndrome | Acne, hair and rare periods fit, but not the thin skin, the bruises and the weak thighs.
+- Hypothyroidism | Weight gain, but cold, slow, with a normal pressure and a high TSH.
+- Conn's adenoma | High pressure with low potassium, but a normal body shape.
+say: A 36-year-old woman without steroid treatment has trunk obesity with thin limbs, wide purple striae, bruises, proximal weakness, resistant hypertension and depression: Cushing's syndrome. ACTH is not low: a pituitary origin.
+trap: Two steps, in order: prove the cortisol excess, then read the ACTH. No MRI first.
+
+# addi | E4b | M 35 | Ismail | delivery driver
+open: I am worn out, and everyone asks me where I went on holiday.
+start: Six months ago. Worse this month.
+like: Fine in the morning, dead in the evening.
+worse: Effort, and the end of the day.
+weight: I have lost 9 kg. I am not hungry.
+tired: Exhausted, worst in the evening.
+mood: Low.
+vomit: I feel sick, and I vomit once or twice a week.
+belly: Pains here and there.
+stool: Sometimes loose.
+head: I see black when I get up.
+skin: I am darker, even where the sun never goes. The new scar on my hand has turned brown.
+sex: Less desire.
+ill: Appendix at 12. A cut on the hand this summer.
+family: My mother has a thyroid disease.
+expo: No tuberculosis around me.
+look: Thin, tired, very tanned.
+vital: Pulse 96, BP 92/55 mmHg, 36.4 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.78 m, 57 kg (BMI 18)
+stand: 92/55 lying, 68/45 after 2 minutes of standing, with dizziness.
+derm: Dark, more on the knuckles, the elbows and the knees. The new scar is brown, the old one is pale.
+mouth: Dark blue-grey patches on the palate and the gums. @addison-mouth
+hands: The creases of the palms are dark brown. @addison-palm
+genital: Dark areolas.
+cbc: Haemoglobin 11.4 g/dl. CRP normal.
+elec: Sodium 126 mmol/l, potassium 5.8 mmol/l. Creatinine a little high.
+gluc: Glucose 0.66 g/l, HbA1c 5.0 %.
+cort: Cortisol 2 µg/dl (very low). ACTH ten times normal.
+ecg: Tall T waves.
+act: Both adrenal glands are very small. No calcification.
+ucort: Urinary cortisol very low.
+aldo: Aldosterone low, renin high.
++ tired | Exhausted, worst in the evening | Asthenia: always there | E4b 39-47
++ weight | 9 kg lost, no appetite | The two other features that are always there | E4b 39-47
++ skin/derm/hands/mouth | Dark palm creases, gums, knuckles, new scar | High ACTH darkens the skin: the fundamental sign of a PRIMARY failure | E4b 39-47
++ stand/head | Blood pressure falls on standing | 20 mmHg or more = positive | E4b 39-47
++ vomit/belly/stool | Nausea, belly pain, loose stools | Do not send him to the surgeon | E4b 39-47
++ elec | Low sodium, high potassium | Aldosterone is missing too | E4b 48-58
++ cort | Cortisol under 5 µg/dl, very high ACTH | The adrenal gland is broken | E4b 48-56
+= Addison's disease (primary adrenal insufficiency)
+- Secondary adrenal insufficiency | The skin is PALE and the potassium is normal.
+- Haemochromatosis | The skin also darkens, but with a big liver and diabetes, not a low pressure and low sugar.
+- Anorexia nervosa | Weight loss too, but low potassium and no dark mouth.
+- Tuberculosis of the lungs | Weight loss and fatigue, but no cough, no fever and a normal X-ray.
+say: A 35-year-old man has evening asthenia, weight loss, anorexia and orthostatic hypotension, with dark palm creases and gums, low sodium and high potassium: primary adrenal insufficiency, Addison's disease.
+trap: If he collapses: hydrocortisone first, results later.
+
+# pheo | E4b | F 43 | Amal | notary
+open: I have attacks. My head explodes, I am soaked, and my heart goes mad.
+start: Seven months ago. Once a month at first, now twice a week.
+like: Always the same three things together, for twenty minutes.
+worse: Sometimes when I bend or when I press on my belly. Often for no reason.
+better: It stops alone. Then I am empty.
+before: About forty attacks.
+weight: Four kilos less.
+temp: I sweat during the attacks.
+mood: I think I am going to die. My doctor said it was stress.
+cpain: Tight during the attack.
+palp: Yes, very strong during the attack.
+vomit: Sometimes at the end.
+head: A violent headache in the attack.
+skin: My husband says I turn white.
+ill: High blood pressure for six months. No tablet works well.
+meds: Two tablets for blood pressure.
+look: Calm now. An attack starts during the visit: pale, sweating, shaking.
+vital: Between attacks: pulse 88, BP 155/95 mmHg. During the attack: pulse 134, BP 235/125 mmHg. 36.9 °C, 18 breaths/min, SpO₂ 98 %
+bmi: 1.67 m, 56 kg (BMI 20)
+stand: 155/95 lying, 128/85 standing.
+hands: Cold and white during the attack.
+tremor: A tremor during the attack.
+gluc: Glucose 1.19 g/l, HbA1c 5.9 %.
+metan: Eight times the normal value.
+ecg: Fast sinus rhythm during the attack.
+echo: Left ventricle slightly thick.
+act: A round 4 cm mass above the right kidney. @phaeo
+us: A round mass above the right kidney.
++ head/like | Violent headache | The triad: headache... | E4b 69-76
++ temp/open/look | Sweating | ...sweating... | E4b 69-76
++ palp | Palpitations | ...palpitations. All three in attacks | E4b 69-76
++ vital | 235/125 during the attack | The pressure jumps during the attacks | E4b 69-76
++ ill | High blood pressure that resists treatment | A curable cause of hypertension | E4b 69-76
++ skin/hands | Turns white, cold hands | Adrenaline closes the skin vessels (in Graves the skin is hot) | E4b 69-76
++ metan | High urinary metanephrines | The key test, not VMA | E4b 69-76
++ act | Mass of the right adrenal | Scan or MRI AFTER the biology | E4b 69-76
+= Phaeochromocytoma
+- Panic disorder | It can feel the same, but the pressure does not reach 235/125 and metanephrines are normal.
+- Graves' disease | Permanent signs, hot hands, a goitre. Her TSH is normal.
+- Menopause hot flushes | She turns red, not white, and still has her periods.
+- Conn's adenoma | Permanent hypertension with low potassium, no attacks.
+say: A 43-year-old woman has paroxysmal attacks of headache, sweating and palpitations with pallor and very high blood pressure: phaeochromocytoma, proved by the urinary metanephrines, then located by CT.
+trap: Pale, not red. And metanephrines, not VMA.
+
+# conn | E4b | M 40 | Tarik | IT technician
+open: My blood pressure stays high whatever I take, and I have cramps.
+start: High blood pressure for three years. The cramps, a few months.
+like: Cramps in the calves, and weak legs. One morning I could not get up for an hour.
+worse: After the water tablet my doctor gave me.
+tired: Tired.
+thirst: I get up three times a night to pass water, and I drink a lot.
+nerve: Cramps, tingling and weak legs.
+palp: A few extra beats.
+ill: High blood pressure since I was 37.
+meds: Two tablets for blood pressure. I stopped the water tablet. No liquorice, no laxative.
+look: Well, normal body shape.
+vital: Pulse 74, BP 172/108 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.79 m, 78 kg (BMI 24)
+reflex: Weak on both sides.
+elec: Potassium 2.8 mmol/l. Sodium 145 mmol/l. Creatinine normal.
+gluc: Glucose 1.04 g/l, HbA1c 5.6 %.
+ecg: Flat T waves, U waves.
+echo: Left ventricle a little thick.
+us: Normal kidneys. The adrenal glands are not seen.
+act: A 15 mm dark lump on the left adrenal gland.
+mood: I sleep badly because I get up to pass water.
+aldo: Aldosterone high, renin low, ratio 180.
++ vital/ill | High blood pressure at 37, resistant | Young and resistant: look for a cause | E4b 64-67
++ nerve | Cramps, tingling, weak legs | Signs of low potassium | E4b 64-67
++ thirst | Drinks and passes water at night | Low potassium stops the kidney from concentrating | E4b 64-67
++ elec | Potassium 2.8 mmol/l | Hypertension + hypokalaemia = think of aldosterone | E4b 64-67
++ aldo | Aldosterone/renin ratio 180 | More than 64: aldosterone is made without any order | E4b 64-67
++ face/skin/look | Normal face and skin | Not a Cushing's syndrome | E4a 18-28
++ act | 15 mm dark lump on one adrenal | The adenoma: 1 to 3 cm on CT | E4b 64-67
+= Conn's adenoma (primary hyperaldosteronism)
+- Essential hypertension | The most common, but potassium is normal and it answers to drugs.
+- Phaeochromocytoma | Attacks of headache, sweating and palpitations. Metanephrines are normal here.
+- Cushing's syndrome | It can lower potassium, but the body shape and the skin change.
+- Addison's disease | The mirror image: LOW pressure and HIGH potassium.
+say: A 40-year-old man has resistant hypertension since the age of 37 with cramps, weakness and polyuria. Potassium is low, aldosterone high and renin low: Conn's adenoma.
+trap: Ultrasound does not see small adrenal tumours. Ask for a CT.
+
+# kline | E5 | M 29 | Othmane | librarian
+open: We have been trying to have a baby for three years. The tests of my wife are normal.
+start: Three years without a child. But I have always been different from my brothers.
+like: No child, and little desire.
+tired: Not much energy, for years.
+mood: Shy. School was hard for me.
+joint: I broke my wrist in a small fall.
+skin: I shave once a week.
+sex: Little desire, for as long as I remember.
+ill: Late puberty, around 16. No mumps, no operation.
+family: My brothers have children.
+look: Tall, with long legs and wide hips.
+vital: Pulse 72, BP 125/78 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.93 m, 90 kg (BMI 24)
+face: Very little beard.
+genital: Enlarged breasts. Little body hair. Two small firm testicles, about 3 ml each. @gynaecomastia
+binsp: Fat around the waist. No vein.
+cbc: Haemoglobin 12.8 g/dl. CRP normal.
+gluc: Glucose 1.06 g/l, HbA1c 5.8 %.
+sexh: Testosterone low. LH and FSH very high. No sperm in the semen. Karyotype: 47,XXY.
++ open/start | No child for three years | Always examine both partners | E5 37-41
++ genital | Small firm testicles, 3 ml | The normal volume is 15 to 25 ml | E5 15-16
++ genital | Enlarged breasts, little body hair | Not enough testosterone | E5 17
++ look/bmi | Very tall, long legs, wide hips | The typical shape | E5 17
++ ill/sex/skin | Late puberty, little desire, shaves once a week | Testosterone has always been low | E5 8-18
++ sexh | Low testosterone with HIGH LH and FSH | Primary: the testicle is broken, the pituitary shouts | E5 11-14
++ head/field | No headache, normal sight | Nothing points to the pituitary | E1b 20-24
+= Klinefelter syndrome (47,XXY)
+- Kallmann syndrome | No sense of smell, and LH and FSH are LOW.
+- Prolactinoma | Low libido too, but the puberty was normal and LH and FSH are low.
+- Mumps orchitis | It destroys the testicles after a normal puberty, with a clear memory of mumps.
+- Marfan syndrome | Tall with long limbs, but normal testicles and hormones.
+say: A 29-year-old infertile man is tall, with gynaecomastia, sparse body hair and small firm testicles. Testosterone is low with high LH and FSH: primary hypogonadism, Klinefelter syndrome, 47,XXY.
+trap: LH and FSH high = the gonad. LH and FSH low = the brain.
+
+# pcos | E5 | F 24 | Sara | student
+open: My periods come when they want, and I have hair on my chin.
+start: Since my first periods, at 13. Worse since I put on weight.
+like: One period every two or three months.
+weight: Twelve kilos in four years.
+mood: I do not dare go out because of my skin.
+skin: Spots, hair on the chin and the belly. And my neck looks dirty, even after washing.
+sex: Five or six a year. Never regular.
+family: My mother has type 2 diabetes. My sister has the same periods.
+look: Well, overweight.
+vital: Pulse 76, BP 128/80 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.64 m, 86 kg (BMI 32)
+face: Acne. Thick dark hairs on the chin and the upper lip.
+nodes: No node. The skin of the neck and armpits is dark, thick, like velvet. @acanthosis
+binsp: Rounded. Thin pale stripes. Dark hairs below the umbilicus.
+genital: Normal breasts. Male-type hair on the belly.
+gluc: Glucose 1.09 g/l, HbA1c 5.9 %.
+lipid: Triglycerides high, HDL low.
+sexh: βhCG negative. Testosterone a little high. LH higher than FSH.
+us: Pelvis: many small cysts around both ovaries. Normal liver.
+act: Not needed. Normal adrenal glands.
++ sex/start | Five or six periods a year, since puberty | Criterion 1: irregular periods | E5 37-41
++ face/skin/genital | Hair on the chin and belly, acne | Criterion 2: too many androgens | E5 37-41
++ us | Many small cysts in the ovaries | Criterion 3. Two out of three are enough | E5 37-41
++ nodes/skin | Dark velvet skin on the neck | Acanthosis nigricans: insulin resistance | E5 37-41
++ bmi/family/gluc | Obesity, mother with diabetes, glucose going up | The metabolic side: screen for diabetes | E5 37-41
++ sexh | Negative pregnancy test | The first test in every woman without periods | E5 31-35
++ pitu/tsh/ucort | Normal prolactin, TSH or cortisol | The other causes are ruled out | E5 31-35
+= Polycystic ovary syndrome
+- Prolactinoma | Milk from the breasts, high prolactin, no hair on the chin.
+- Cushing's syndrome | Purple stripes wider than 1 cm, bruises, weak thighs, high cortisol.
+- Pregnancy | Always first, but the test is negative.
+- Hypothalamic amenorrhoea | In a thin girl who trains a lot or eats too little.
+say: A 24-year-old obese woman has had irregular periods since puberty, with hirsutism, acne and acanthosis nigricans, and multiple cysts in the ovaries: polycystic ovary syndrome.
+trap: 2 criteria out of 3 are enough: a normal ultrasound does not rule it out.
+
+# dka | E6a | M 16 | Ayoub | high-school student
+open: My belly hurts, I keep vomiting, and I am so thirsty.
+start: The thirst, three weeks. The belly, since last night.
+like: Pain all over the belly.
+where: Everywhere in the belly.
+weight: I eat a lot, but my jeans fall down: 7 kg less.
+tired: Very tired. I fall asleep in class.
+thirst: I drink five litres a day and get up four times a night.
+breath: I breathe fast, I do not know why.
+vomit: Six times since this morning.
+belly: Yes, everywhere.
+head: I see blurred.
+family: My aunt has had insulin since she was a child.
+expo: No. And I ate the same thing as my family.
+look: Sleepy, but answers. Deep, fast, regular breathing.
+vital: Pulse 124, BP 95/55 mmHg, 37 °C, 30 deep breaths/min, SpO₂ 99 %
+bmi: 1.74 m, 54 kg (BMI 18)
+stand: Not now: he is too weak to stand.
+derm: Dry. The skin fold stays up.
+eyes: Sunken eyes. White sclera.
+mouth: Very dry. His breath smells of apples.
+cinsp: Deep, fast, regular breathing, without effort of the neck muscles.
+feel: Painful everywhere, but soft.
+bowel: Rare bowel sounds.
+cbc: White cells 15,000/mm³. CRP 6 mg/l.
+elec: Sodium 131, potassium 5.4 mmol/l. Bicarbonate 8 mmol/l, pH 7.12. Creatinine a little high.
+gluc: Glucose 4.6 g/l, HbA1c 11.8 %.
+strip: Glucose ++++, ketones ++++.
+ecg: Fast sinus rhythm, 124/min.
+mood: Bad nights: I get up to drink and pass water.
++ thirst | Drinks and passes a lot of water | Above 1.8 g/l, glucose goes into the urine and pulls water | E6a 7-9
++ weight | Loses weight although he eats a lot | Without insulin the cells starve and burn fat | E6a 7-9
++ mouth | Breath that smells of apples | Acetone: ketosis | E6a 26-33
++ cinsp/look/vital/breath | Deep, fast, regular breathing | Kussmaul: the lungs throw out the acid | E6a 26-33
++ belly/vomit/feel | Belly pain and vomiting, soft belly | A false surgical belly | E6a 26-33
++ derm/eyes/mouth | Dry mouth, skin fold, sunken eyes | Dehydration | E6a 26-33
++ strip/gluc | Ketones ++++, glucose 4.6 g/l | A strip takes one minute: do it first | E6a 26-33
++ elec | pH 7.12, bicarbonate 8 | pH below 7.3, bicarbonate below 18 | E6a 26-33
+= Diabetic ketoacidosis, first sign of type 1 diabetes
+- Acute appendicitis | Pain at the lower right with a guarding belly. It does not give thirst and 7 kg lost.
+- Gastroenteritis | Diarrhoea and sick people around, no sugar in the urine.
+- Type 2 diabetes | After 40, overweight, silent, no ketones.
+- Pneumonia | He breathes fast, but the lungs are clear and there is no fever.
+say: A 16-year-old boy has had polyuria, polydipsia and a 7 kg weight loss for three weeks, then abdominal pain, vomiting, Kussmaul breathing and acetone breath: diabetic ketoacidosis revealing type 1 diabetes.
+trap: Belly pain and vomiting in a young patient: urine strip before the surgeon.
+
+# hypog | E6a | M 73 | Ahmed | retired, comes with his daughter
+open: (His daughter speaks) He was fine at noon. Now he talks nonsense and he is soaked.
+start: (Daughter) Half an hour ago.
+like: (Daughter) He shook, he was pale, then he did not know my name.
+worse: (Daughter) He did not have lunch today. He walked to the market.
+before: (Daughter) Last month he was shaky one morning. He ate a biscuit and it passed.
+weight: (Daughter) He eats little since his flu.
+tired: (Daughter) He was tired this morning.
+mood: (Daughter) His mind is clear, usually.
+palp: (Patient) It beats... fast.
+head: (Patient) I see... two of you.
+nerve: (Daughter) No weak arm, no crooked face.
+ill: (Daughter) Type 2 diabetes for 15 years, and weak kidneys.
+meds: (Daughter) Glibenclamide, a sulfonylurea. He took it this morning as usual.
+family: (Daughter) My uncle is diabetic too.
+sex: (Daughter) I do not know, doctor.
+look: Pale, soaked, confused, restless.
+vital: Pulse 112, BP 155/85 mmHg, 36.2 °C, 18 breaths/min, SpO₂ 98 %
+bmi: 1.69 m, 65 kg (BMI 23)
+stand: Not now: he cannot stand safely.
+derm: Cold and soaked with sweat.
+face: Pale. Symmetrical.
+eyes: Equal, large pupils.
+hands: Cold, moist. Normal nails.
+tremor: Both hands shake.
+mono: He is too confused to answer.
+reflex: Brisk, equal on both sides.
+elec: Creatinine high (known). Sodium and potassium normal.
+gluc: Finger prick in ten seconds: 0.41 g/l. After sugar, 1.10 g/l and he knows his name again. HbA1c 6.1 %.
+ecg: Fast sinus rhythm, 112/min.
+where: (Daughter) Nowhere. Just this strange state.
+better: (Daughter) Nothing yet. I called you at once.
+fever: (Daughter) No, he is cold and wet.
+thirst: (Daughter) No, he drinks as usual.
+temp: (Daughter) No, nothing special.
+breath: (Daughter) No, he breathes well.
+flat: (Daughter) Yes, with one pillow.
+cough: (Daughter) No.
+blood: (Daughter) No, never.
+cpain: (Daughter) He did not complain of it.
+swallow: (Daughter) No, he eats normally.
+burn: (Daughter) No.
+vomit: (Daughter) No.
+belly: (Daughter) No.
+stool: (Daughter) Normal.
+black: (Daughter) No.
+urine: (Daughter) I do not know.
+swell: (Daughter) No.
+joint: (Daughter) No.
+skin: (Daughter) No.
+voice: (Daughter) He speaks slowly since then.
+smoke: (Daughter) No, neither.
+expo: (Daughter) No.
++ gluc | Glucose 0.41 g/l | 0.70 or less = hypoglycaemia. The first gesture in any confused diabetic | E6a 34-38
++ meds | A sulfonylurea taken this morning | It pushes insulin out even without food. The weak kidneys keep it longer | E6a 34-38
++ worse | No lunch, a long walk | The usual triggers | E6a 34-38
++ look/derm/tremor/palp | Sweating, pale, shaking, fast heart | The alarm: adrenergic signs | E6a 34-38
++ head/open/like | Confused, sees double | The brain has no sugar: neuroglycopenic signs | E6a 34-38
++ nerve/face/reflex | No weak side | Against a stroke, but check the glucose anyway | E6a 34-38
++ gluc/before | Better after sugar | Whipple triad: signs + low glucose + better with sugar | E6a 34-38
+= Hypoglycaemia caused by a sulfonylurea
+- Stroke | One side would be weak. And you never say "stroke" before a finger prick.
+- Diabetic ketoacidosis | It takes days, with a dry skin, deep breathing and a high glucose.
+- Dementia | It does not start in half an hour.
+- Heart attack | He is sweating too, but the ECG shows only a fast rhythm and sugar cured him.
+say: A 73-year-old diabetic man on a sulfonylurea, who skipped lunch, is suddenly sweating, shaking and confused with a glucose of 0.41 g/l, and recovers with sugar: hypoglycaemia (Whipple triad).
+trap: Wet and fast = low sugar. Dry and slow to come = high sugar.
+
+# foot | E6b | M 61 | Moussa | gardener
+open: I found blood in my sock, but I felt nothing.
+start: I saw it yesterday. I do not know how long it has been there.
+like: A hole under the foot. No pain at all.
+where: Under the right foot, just behind the toes.
+better: Walking does not hurt.
+thirst: More than before.
+tired: Usual.
+head: My sight is less clear this year.
+nerve: Burning and pins and needles in both feet at night, for three years. The sheet bothers me.
+skin: My feet are dry and never sweat.
+sex: Erections have been weak for two years.
+ill: Type 2 diabetes for 14 years. I do not go to the check-ups.
+meds: Metformin, when I remember.
+smoke: Never.
+look: Well.
+vital: Pulse 96 at rest, BP 140/80 mmHg, 36.9 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.72 m, 86 kg (BMI 29)
+stand: 140/80 lying, 112/72 standing.
+fundus: Small red dots, dark blots and yellow shiny deposits. @fundus-dr
+feet: Both feet are warm and dry, with thick hard skin and claw toes. On the right sole, just behind the toes, a deep wound with yellow tissue and red edges. He feels nothing when you touch it. @foot-ulcer
+mono: The monofilament is not felt on either foot. The tuning fork is not felt at the ankles.
+reflex: Both ankle reflexes are absent.
+pulses: All present, also on both feet.
+cbc: CRP 12 mg/l.
+elec: Creatinine a little high.
+gluc: Glucose 1.94 g/l, HbA1c 9.6 %.
+strip: Glucose +++, protein +.
+lipid: LDL and triglycerides high.
++ open/like | A wound that does not hurt | The foot has lost its alarm | E6b 55-59
++ nerve | Burning and tingling in both feet at night | Sensory polyneuropathy: both sides, starts at the feet | E6b 46-49
++ feet | Warm, dry feet, thick skin, claw toes | Hot foot = nerve. Cold foot = artery | E6b 55-59
++ mono/reflex | No feeling, no ankle reflex | Monofilament, tuning fork, reflexes: the three tests | E6b 50-54
++ pulses | Pulses present | The arteries are open: not an ischaemic foot | E6b 55-68
++ sex/stand/vital | Weak erections, pressure falls on standing, pulse 96 at rest | The nerves of the organs are sick too | E6b 60
++ ill/gluc | Diabetes for 14 years, HbA1c 9.6 % | The cause | E6b 46-49
++ fundus/strip | Damaged retina, protein in the urine | The two other small-vessel complications: always look for them | E6b 40-66
+= Diabetic neuropathic foot ulcer
+- Ischaemic foot from arterial disease | Cold, pale, hairless foot, no pulse, and it hurts.
+- Vitamin B12 deficiency | It can take the feeling away, but it does not give a 14-year diabetes and warm, thick, deformed feet.
+- Gout | A red, hot joint that hurts so much that the sheet is unbearable.
+- Venous ulcer | Near the ankle, on a swollen brown leg, not under the foot.
+say: A 61-year-old man with poorly controlled diabetes has a painless ulcer under a warm, dry foot with claw toes and hyperkeratosis, no feeling, no ankle reflexes and present pulses: a neuropathic foot ulcer.
+trap: To prove the nerve: monofilament, tuning fork, reflexes. Pulses and ankle-brachial index test the arteries.
+
+# gout | E7 | M 55 | Abdelkader | restaurant owner
+open: Last night my big toe caught fire. I cannot even bear the sheet on it.
+start: Around 3 a.m., all at once. I went to bed fine.
+like: Like a dog biting it.
+where: The big toe of the left foot, at its base.
+worse: The lightest touch.
+better: Nothing yet.
+before: The same thing last year, on the same toe. It lasted a week.
+fever: A little shiver.
+joint: Only this toe.
+ill: High blood pressure. A kidney stone five years ago.
+meds: A water tablet for blood pressure, for six months.
+smoke: Three beers a day. Meat and seafood every day, it is my job.
+family: My father had gout.
+look: Limps, one shoe off.
+vital: Pulse 88, BP 150/92 mmHg, 37.8 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.73 m, 95 kg (BMI 32)
+feet: The base of the left big toe is red, hot, swollen, and too painful to touch. @tophus-mtp
+hands: Two small hard white lumps on the fingers, not painful.
+cbc: White cells 11,000/mm³. CRP 60 mg/l.
+elec: Creatinine a little high.
+gluc: Glucose 1.14 g/l, HbA1c 6.0 %.
+lipid: Uric acid 98 mg/l (9.8 mg/dl). Triglycerides high.
++ start/where | Sudden, at night, at the base of the big toe | The classic attack of gout | beyond
++ feet | Red, hot, swollen joint | Acute arthritis: crystals in the joint | E7 28
++ before | The same attack last year, then nothing | Attack, silence, attack: the intercritical period | E7 28
++ hands | Hard white lumps on the fingers | Tophi: chronic gout | E7 28-30
++ smoke/meds/bmi | Beer, meat, seafood, a diuretic, obesity | They raise uric acid. The diuretic stops the kidney from throwing it out | E7 27
++ ill | An old kidney stone | Uric acid also makes stones | E7 29
++ lipid | Uric acid 9.8 mg/dl | More than 7 in a man (6 in a woman) | E7 25
+= Acute gout attack
+- Infection of the joint (septic arthritis) | The dangerous look-alike: high fever and chills. When in doubt, tap the joint.
+- Diabetic neuropathic foot | It does not hurt. This hurts terribly.
+- Rheumatoid arthritis | Several small joints on both sides, for weeks, stiff in the morning.
+- Broken toe | There was no injury.
+say: A 55-year-old obese man who drinks beer and takes a diuretic wakes at night with a red, hot, extremely painful big toe joint, with tophi on the fingers and a uric acid of 9.8 mg/dl: acute gout.
+trap: Read the drug list: a diuretic keeps the uric acid in the body.

@@ -1,0 +1,369 @@
+# ie | C1 | M 35 | Driss | baker
+open: I have had a fever for three weeks. The tablets bring it down, then it comes back.
+start: Three weeks ago, slowly. I thought it was the flu.
+like: Fever, mostly in the evening. I shiver, then I am soaked.
+fever: Yes, almost every evening. 38.5 °C yesterday.
+weight: I have lost 3 kg. I am not hungry.
+tired: I have no strength. I had to stop working.
+breath: A little, when I climb stairs.
+skin: I have small red bumps on my fingers. They hurt when I knead the dough.
+ill: A heart valve that leaks, since I was a child. And a tooth pulled out last month.
+look: Pale and tired, but calm.
+vital: Pulse 104, BP 115/60 mmHg, 38.6 °C, 18 breaths/min, SpO₂ 97 %
+bmi: 1.76 m, 68 kg (BMI 22)
+eyes: Pale conjunctiva. White sclera.
+fundus: Two red spots on the retina, each with a white centre. @roth
+hands: Small raised red nodules on the finger pulps, painful when you press. Flat red spots on the palms and the soles that do not hurt. Short dark lines under three nails. @osler @janeway @splinter
+heart: Regular and fast. A blowing murmur at the apex, between S1 and S2.
+cbc: Haemoglobin 10 g/dl, white cells high, CRP 95 mg/l.
+elec: Normal.
+culture: The same streptococcus in three bottles.
+strip: Blood +.
+ecg: Sinus rhythm, 104/min. No other change.
+echo: Leaking mitral valve, with a small mobile mass on it.
++ fever/start | A fever of 3 weeks | A long fever in a patient with a sick valve: think of the valve first | beyond
++ ill | Known valve disease | The germ settles on a damaged valve | beyond
++ hands | Osler nodes, Janeway lesions, splinter haemorrhages | Osler = painful (immune complexes). Janeway = painless. Splinters = micro-emboli under the nails | C1 14-16
++ fundus | Roth spots | Red ring, white centre: a classic sign, seen in only about 2 % of patients | C1 10
++ heart | Systolic murmur at the apex | Mitral regurgitation: blood goes back to the left atrium in systole | C6
++ culture/echo | Germ in the blood, mass on the valve | Blood cultures and echocardiography prove it | beyond
+= Infective endocarditis
+- Pulmonary tuberculosis | It also gives a long fever and weight loss, but not Osler nodes, Janeway lesions or a new murmur. He does not cough.
+- Left heart failure | He can climb stairs, sleeps flat and has clear lungs.
+- Acute pneumonia | No cough, no sputum, normal lungs.
+- Lymphoma | Fever, sweats and weight loss fit, but he has no enlarged node, and the hand signs point to the heart.
+say: A 35-year-old man with a known valve disease has had a fever for 3 weeks. He has Osler nodes, Janeway lesions, splinter haemorrhages, Roth spots and a systolic murmur at the apex: infective endocarditis.
+trap: Osler nodes hurt, Janeway lesions do not. "Osler = ouch".
+
+# lhf | C2 | F 72 | Fatima | retired teacher
+open: Last night I woke up and I could not breathe. I thought I was drowning.
+start: For a month I have been breathless on the stairs. Last night was much worse.
+like: Like drowning. I had to sit on the edge of the bed and open the window.
+worse: Lying down, and any effort.
+better: Sitting up, with my legs hanging down.
+before: Twice this month, but shorter.
+tired: I am tired after making the bed.
+breath: Yes. Even talking is hard now.
+flat: No, I need three pillows. I woke up about two hours after falling asleep.
+cough: Since last night. I bring up a pink foam.
+blood: The foam is pink, but no clots.
+cpain: A weight on the chest, no real pain.
+palp: It beats fast.
+mood: I am scared. I could not go back to sleep.
+ill: High blood pressure for 20 years. I often forget my tablets.
+meds: A tablet for blood pressure, when I think of it.
+look: Sits upright, anxious, pale, sweating. She cannot finish her sentences.
+vital: Pulse 118, BP 185/100 mmHg, 36.8 °C, 30 breaths/min, SpO₂ 87 %
+bmi: 1.60 m, 70 kg (BMI 27)
+stand: Not now: she is too breathless to stand.
+hands: Cold, moist and a little blue.
+mouth: Moist. The lips are slightly blue.
+cinsp: Fast breathing. The neck muscles pull at each breath in.
+lungs: Fine crackles over both bases, up to the middle of the chest.
+heart: Regular and fast. No murmur.
+sputum: Pink foam. No germ. @frothy
+trop: Slightly raised, stable 3 hours later.
+ecg: Sinus rhythm, 118/min. Signs of a thick left ventricle.
+echo: Thick left ventricle that fills badly. Ejection fraction 55 %.
+cxr: Both lungs are hazy, more around the hila. The heart is large. @cxr-oedema
+ct: Fluid in the alveoli of both lungs. No clot in the pulmonary arteries.
++ flat | Orthopnoea and paroxysmal nocturnal dyspnoea | Lying flat brings more blood to the lungs. She wakes 1 to 2 hours after falling asleep, "drowning" | C2 24
++ cough/blood | Pink frothy sputum | Fluid and a little blood in the alveoli | C2 24
++ look | Anxious, sweating, cannot finish her sentences | Severe: she must go to hospital at once | C2 23-24
++ lungs | Crackles at both bases | Fluid in the alveoli = pulmonary congestion | C2 22
++ ill | Long-standing hypertension | The left ventricle pumps against a high pressure and becomes thick and stiff | C2 19-21
++ jvp/liver/oedema | No distended neck veins, no big liver, no leg oedema | The right heart still works: isolated left failure | C2 22-24
++ echo/cxr | Fluid in the lungs, ejection fraction 55 % | Only the echo tells diastolic (EF ≥ 50 %) from systolic failure | C2 3-7
+= Left heart failure with acute pulmonary oedema
+- Right heart failure | It congests the body, not the lungs: distended neck veins, big painful liver, swollen legs. She has none of them.
+- Biventricular heart failure | The lungs are congested, but nothing is congested in the body.
+- Acute pneumonia | No fever, and the crackles are on both sides.
+- Asthma | Asthma gives a wheeze on breathing out, not crackles and pink froth.
+say: A 72-year-old hypertensive woman has orthopnoea, paroxysmal nocturnal dyspnoea and pink frothy sputum, with crackles at both bases and no sign of right heart failure: acute pulmonary oedema from left heart failure.
+trap: Her ejection fraction is normal and she still has heart failure: the stiff ventricle does not fill (diastolic failure).
+
+# cor | C3 | M 67 | Hassan | retired mason
+open: My legs are swollen. In the evening I cannot put my shoes on.
+start: About two months ago. It goes up little by little.
+like: They are heavy and big, but they do not hurt.
+where: Both feet and both ankles, and my belly is bigger too.
+worse: Standing all day.
+better: A bit better in the morning.
+weight: I have gained 6 kg, but I am less hungry.
+tired: I get tired quickly.
+breath: Yes, for more than ten years, when I walk.
+cough: For years, every morning, with white sputum.
+belly: It feels heavy on the right side, under the ribs.
+swell: Yes, the legs, and my belt is too tight.
+ill: The doctor said "smoker's bronchitis" years ago.
+meds: An inhaler, sometimes.
+smoke: One pack a day for 45 years. No alcohol.
+look: Breathless when he undresses. Bluish lips.
+vital: Pulse 98, BP 130/80 mmHg, 36.7 °C, 24 breaths/min, SpO₂ 86 %
+bmi: 1.70 m, 81 kg (BMI 28)
+mouth: The lips and the tongue are blue. @cyanosis
+jvp: The right jugular vein is full up to 7 cm above the sternal angle. It rises when you press the liver.
+hands: Bluish, and warm. Enlarged finger tips with curved nails.
+cinsp: Barrel chest. He breathes out slowly through pursed lips.
+frem: Weak on both sides.
+cperc: Too resonant on both sides.
+lungs: Weak breath sounds on both sides. No crackles.
+heart: Faint, regular sounds.
+binsp: Rounded belly, full flanks.
+feel: Soft. Painful only under the right ribs.
+liver: The liver is 4 cm below the ribs: smooth, regular edge, painful. The spleen is just felt.
+dull: Dull flanks. The dullness moves when he turns on his side.
+oedema: Your finger leaves a 6 mm pit on both shins. No pain. @oedema
+cbc: Haemoglobin 18 g/dl (high). CRP normal.
+lft: Mild rise of the liver enzymes.
+ecg: Sinus rhythm. Signs of a large right ventricle.
+echo: Large, thick right ventricle. High pressure in the pulmonary artery. Normal left ventricle.
+cxr: Large black lungs, flat diaphragm. Clear bases.
+ct: Destroyed alveoli in both upper lobes. No fluid in the lungs.
+us: Large liver, wide hepatic veins, some fluid around it.
+atap: Clear yellow fluid, protein 18 g/l, few cells.
++ oedema/swell | Pitting oedema of both legs, painless | Fluid leaves the congested veins. 5 to 6 mm = grade 3 | C1 20-21
++ jvp | Jugular venous distention, more than 4 cm | High pressure in the right atrium: the right heart does not empty | C1 17-19
++ liver | Big, smooth, painful liver | Blood backs up into the liver | C3 15
++ dull/swell | Ascites | Fluid in the peritoneal space | C3 15
++ lungs | No crackles | The left heart works: the lungs are not congested | C3 18-20
++ smoke/cough/breath | 45 years of smoking, long-standing cough and breathlessness | Chronic lung disease: hypoxia constricts the pulmonary arterioles everywhere | C3 9-12
++ echo | High pulmonary pressure, normal left ventricle | The right ventricle fails against the pressure: cor pulmonale | C3 17
+= Right heart failure from chronic lung disease (cor pulmonale)
+- Left heart failure | It would give crackles and orthopnoea. He sleeps flat and his lung bases are clear.
+- Biventricular heart failure | You need lung crackles as well as the body signs.
+- Cirrhosis with ascites | The cirrhotic liver is hard, sharp and painless, and the neck veins are not distended.
+- Inferior vena cava syndrome | It gives a big liver, ascites and leg oedema, but the neck veins stay flat.
+say: A 67-year-old smoker with chronic lung disease has pitting oedema, jugular venous distention, a painful enlarged liver and ascites, without crackles: isolated right heart failure, cor pulmonale.
+trap: Chronic hypoxic lung disease causes RIGHT heart failure, never left.
+
+# biv | C3 | F 75 | Zohra | retired, widow
+open: I am swollen everywhere and I cannot breathe any more.
+start: I have had a weak heart for four years. The swelling came this winter.
+like: My shoes are too small, and at night I choke.
+worse: Walking and lying down.
+better: My armchair. I sleep in it.
+before: The breathlessness, yes. The swelling, no.
+weight: I have gained 8 kg in two months, and I hardly eat.
+tired: I cannot walk to the kitchen.
+breath: Yes, at the slightest effort.
+flat: Impossible. I wake up choking.
+cough: Yes, some white foam at night.
+belly: It is swollen, and it hurts under the right ribs.
+swell: Legs, belly, everything below.
+ill: A big heart attack four years ago. High blood pressure.
+meds: A water tablet and aspirin.
+look: Tired, sits up in bed, breathless when she speaks.
+vital: Pulse 102, BP 105/70 mmHg, 36.5 °C, 26 breaths/min, SpO₂ 90 %
+bmi: 1.58 m, 74 kg (BMI 30)
+stand: 105/70 lying, 95/65 standing.
+hands: Cold and bluish.
+jvp: The right jugular vein is full up to 8 cm above the sternal angle. @jvd
+cinsp: Fast breathing. She uses her neck muscles.
+lungs: Fine crackles over the lower half of both lungs.
+heart: Fast and regular. Faint sounds.
+binsp: Rounded belly, bulging flanks.
+feel: Painful under the right ribs.
+liver: Large, smooth, painful liver. The spleen is just felt.
+dull: Dull flanks. The dullness moves when she turns.
+oedema: A deep pit on the shins and over the sacrum. @oedema
+elec: Sodium a little low. Creatinine a little high.
+trop: Slightly raised, stable 3 hours later.
+lft: Mild rise of the liver enzymes.
+ecg: Sinus rhythm. Scar of the old infarction.
+echo: Large, thin left ventricle. Ejection fraction 28 %. High pressure in the pulmonary artery, large right ventricle.
+cxr: Very large heart, fluid in both lungs. @cxr-oedema
+ct: Fluid in both lungs, large heart. No clot.
+us: Large liver, wide hepatic veins, fluid around it.
+atap: Clear yellow fluid, protein 17 g/l.
++ flat | Orthopnoea, wakes up choking | Left side: the lungs are congested | C2 24
++ lungs | Crackles in both lungs | Left side again | C2 22
++ jvp | Jugular venous distention | Right side: the systemic veins are full | C3 15
++ liver/dull | Big painful liver, ascites | Right side | C3 15
++ oedema/swell | Pitting oedema of the legs and the sacrum | Right side. The sacrum is the lowest part when she lies down | C3 16
++ ill | Heart attack four years ago | Weak left ventricle first, then high pulmonary pressure, then the right ventricle fails | C3 4
++ echo | Ejection fraction 28 % | Systolic failure: 40 % or less | C2 3-7
+= Biventricular heart failure
+- Isolated left heart failure | It explains the lungs, not the neck veins, the liver, the ascites and the legs.
+- Isolated right heart failure | It explains the swelling, not the crackles and the orthopnoea.
+- Nephrotic syndrome | It gives oedema and ascites, but not distended neck veins.
+- Cirrhosis with ascites | The liver would be hard and painless, without distended neck veins.
+say: A 75-year-old woman with an old infarction has orthopnoea and crackles, plus jugular venous distention, a painful big liver, ascites and pitting oedema: both ventricles have failed.
+trap: Left heart failure is the most common cause of right heart failure. Lungs + body = both sides.
+
+# ang | C4 | M 58 | Rachid | taxi driver
+open: When I climb the stairs, something squeezes my chest.
+start: Five months ago. It is always the same, I know when it will come.
+like: A tight band. Heavy, not sharp.
+where: In the middle of the chest. It goes to my left arm and my jaw.
+worse: Stairs, cold wind, a big meal, an argument.
+better: I stop, and it goes away in three minutes.
+before: Two or three times a week, for five months.
+tired: Fine, except during the pain.
+breath: A little, during the pain.
+cpain: Yes, the squeezing. Never at rest, never at night.
+ill: High cholesterol. High blood pressure.
+meds: Nothing regular.
+smoke: One pack a day since I was 20.
+family: My father died of a heart attack at 60.
+look: Calm, no pain at the moment.
+vital: Pulse 76, BP 150/90 mmHg, 36.7 °C, 14 breaths/min, SpO₂ 98 %
+bmi: 1.74 m, 88 kg (BMI 29)
+eyes: Yellow, flat plaques near the inner corner of the eyelids. @xanthelasma
+lipid: Total cholesterol and LDL high.
+gluc: Glucose 1.08 g/l, HbA1c 5.9 %.
+ecg: Normal at rest. During the stress test the pain comes and the ST segment goes down (tracing B, V4 to V6). @ecg-st
+echo: Normal at rest.
+corona: A fixed plaque narrows the left anterior descending artery by 80 %.
++ like/where/cpain | Squeezing pain in the middle of the chest, to the arm and jaw | Typical pain of an ischaemic heart. It is central, not on the left | C4 2-5
++ worse | Brought on by effort, cold, meals, emotion | The narrow artery cannot give more oxygen | C4 6-8
++ better | Gone after 3 minutes of rest | Stable: the need falls, the pain stops | C4 6-8
++ start/before | Same pattern for 5 months | Predictable = stable | C4 13
++ smoke/family/ill | Smoking, cholesterol, hypertension, father | Risk factors of the plaque | beyond
++ ecg | ST depression during effort | Only the subendocardium lacks oxygen | C4 15-16
++ corona | Stenosis above 70 % | A fixed plaque, no clot | C4 13
+= Stable angina
+- Unstable angina | It comes at rest, lasts longer, gets worse and does not stop with rest.
+- Vasospastic (Prinzmetal) angina | It comes at rest, often at night, with ST elevation.
+- Pericarditis | Sharp pain, worse on a deep breath, better leaning forward.
+- Gastro-oesophageal reflux | A burning that rises to the throat, worse lying down, not on the stairs.
+say: A 58-year-old smoker has a squeezing pain in the middle of the chest on effort for 5 months, always the same, relieved by 3 minutes of rest: stable angina.
+trap: A normal ECG at rest does not rule out angina: the ST segment goes down only during the attack.
+
+# prinz | C4 | F 41 | Samira | hairdresser
+open: I wake up at night with a terrible pain in my chest.
+start: Three weeks ago. Four times now.
+like: Something crushes me. It lasts about ten minutes.
+where: Behind the breastbone, up to the throat.
+worse: It comes when I sleep, around 4 a.m. Never when I run after my children.
+better: The spray they gave me in the emergency room stopped it.
+before: Four nights in three weeks.
+mood: Very stressed at the moment. My salon is closing.
+cpain: Yes, that is my problem. Only at rest.
+palp: Sometimes, during the pain.
+smoke: Fifteen cigarettes a day, more these days.
+look: Worried, no pain at the moment.
+vital: Pulse 72, BP 118/75 mmHg, 36.8 °C, 14 breaths/min, SpO₂ 99 %
+bmi: 1.63 m, 60 kg (BMI 23)
+ecg: Normal now. The tracing recorded during the pain shows ST elevation, gone ten minutes later.
+corona: No plaque. The artery closes when acetylcholine is given, then opens again.
++ worse/cpain | Pain at rest, at night, never on effort | The need for oxygen is low: the artery itself closes | C4 20-21
++ like/where | Crushing pain behind the breastbone | The pain of ischaemia | C4 2-5
++ smoke/mood | Smoking and stress | Triggers of the spasm (cocaine too) | C4 20-21
++ better | The nitroglycerin spray works | A vasodilator opens the spasm | C4 22-25
++ ecg | ST elevation during the pain only | All the layers lack oxygen (transmural), then recover | C4 20-21
++ corona/trop | No stenosis, spasm with acetylcholine, normal troponin | A spasm, not a plaque and not an infarction | C4 20-21
+= Vasospastic (Prinzmetal) angina
+- Stable angina | It comes on effort and never at rest, with ST depression.
+- Unstable angina | A clot on a plaque: pain at rest too, but with ST depression and no answer to drugs.
+- Myocardial infarction | The ST elevation went away in ten minutes and the troponin is normal: no cell died.
+- Panic attack | It is a diagnosis made after ruling out the heart, and the ECG changed.
+say: A 41-year-old woman who smokes has crushing chest pain at night, at rest, with transient ST elevation and normal coronary arteries: vasospastic angina.
+trap: Prinzmetal is the only angina with ST elevation.
+
+# unst | C4 | M 63 | Abdellah | shopkeeper
+open: The pain in my chest is back, but this time it came while I was watching television.
+start: I have had chest pain on hills for two years. Since Monday it is different.
+like: The same squeezing, but stronger. This morning it lasted 25 minutes.
+where: The middle of the chest and both shoulders.
+worse: Before, only hills. Now it comes for nothing.
+better: Nothing. Rest does not help, and my spray hardly works.
+before: Yes, on effort for two years. Never sitting in a chair.
+breath: Yes, during the pain.
+cpain: Yes. Three times since yesterday, at rest.
+vomit: A bit of nausea with the pain.
+ill: Angina known for two years. Type 2 diabetes.
+meds: Aspirin, a spray under the tongue, metformin.
+smoke: I stopped two years ago. Thirty years before that.
+look: Pale, sweating, a hand flat on his chest.
+vital: Pulse 96, BP 140/85 mmHg, 36.7 °C, 20 breaths/min, SpO₂ 96 %
+bmi: 1.70 m, 82 kg (BMI 28)
+hands: Moist and cool.
+gluc: Glucose 1.52 g/l, HbA1c 7.4 %.
+lipid: LDL high.
+trop: Normal now, and still normal 3 hours later.
+ecg: ST depression from V4 to V6 during the pain (tracing B). @ecg-st
+echo: The front wall moves a little less.
+corona: A clot on a plaque almost closes the left anterior descending artery.
++ start/before/worse | The pain has changed: now at rest | Unpredictable = unstable | C4 18-19
++ like | Stronger and longer: 25 minutes | More severe, lasts longer | C4 18-19
++ better | Rest and the spray do not help | A clot blocks the flow, not only the effort | C4 18-19
++ ill | Angina known for two years | The old plaque has ruptured | C4 14
++ ecg | ST depression | Subendocardial ischaemia | C4 22-25
++ trop | Normal troponin twice | The muscle is suffering but still alive | beyond
+= Unstable angina
+- Stable angina | It was stable. Pain at rest that does not stop is no longer stable.
+- Myocardial infarction | It is close, but the troponin is still normal: no necrosis yet.
+- Vasospastic (Prinzmetal) angina | It gives ST elevation, and responds to the drugs.
+- Pericarditis | The pain does not change with breathing or position.
+say: A 63-year-old man with known angina now has chest pain at rest, stronger, longer, not relieved by nitroglycerin, with ST depression and a normal troponin: unstable angina, a medical emergency.
+trap: It is not "just his usual angina". Unstable angina often comes before a heart attack.
+
+# af | C5 | F 78 | Aicha | retired seamstress
+open: My heart is dancing in my chest, and I feel weak.
+start: About ten days ago, suddenly, while cooking.
+like: It flutters like a bird. No rhythm at all.
+better: Lying down helps a little.
+tired: Exhausted, even after a good night.
+breath: Yes, when I walk fast.
+palp: Yes, all the time. Fast and in disorder.
+head: I feel light-headed when I get up.
+nerve: Last week my right hand was weak for ten minutes. Then it came back.
+ill: High blood pressure for 25 years.
+meds: One tablet for blood pressure.
+look: Tired, speaks normally.
+vital: Pulse about 135 and irregular, BP 145/85 mmHg, 36.6 °C, 18 breaths/min, SpO₂ 96 %
+bmi: 1.57 m, 65 kg (BMI 26)
+heart: Fast and completely irregular. No two beats are alike. No murmur.
+pulses: All present. The pulse is irregularly irregular, some beats are weaker than others.
+ecg: No P waves. The QRS are narrow and never at the same distance. @ecg-af
+echo: Large left atrium. The left ventricle pumps well. No valve disease.
++ palp/like | Palpitations, a flutter in the chest | One of the 3 typical symptoms, with a fast and an irregular heart | C5 4-6
++ heart/pulses/vital | Irregularly irregular pulse | Only some of the chaotic impulses reach the ventricles | C5 15-16
++ ecg | No P waves, irregular QRS | The sinus node no longer controls the atria | C5 15-16
++ ill | 25 years of hypertension | The left atrium stretches and scars | C5 17-18
++ nerve | Weak hand for ten minutes | A small clot from the left atrium: the stroke risk is multiplied by 5 | C5 19-25
++ tired/breath | Tired, breathless | The atria no longer help to fill the ventricles | C5 19
+= Atrial fibrillation
+- Atrial flutter | It gives sawtooth waves and often a regular pulse.
+- Hyperthyroidism | It can race the heart, but TSH, weight and thyroid are normal.
+- Ventricular fibrillation | The heart no longer pumps: she would be unconscious.
+- Anxiety | Anxiety gives a fast but regular pulse, with P waves.
+say: A 78-year-old hypertensive woman has palpitations with an irregularly irregular pulse. The ECG has no P waves: atrial fibrillation, probably already complicated by a small embolus to the brain.
+trap: Atrial fibrillation does make clots. Always ask about a weak hand, a crooked face or lost words.
+
+# as | C6 | M 74 | Brahim | retired farmer
+open: I get a pain in my chest when I work in the garden, and last week I nearly fainted.
+start: Less than a year ago, and it gets worse.
+like: A weight on my chest. And my head spins.
+where: The middle of the chest.
+worse: Effort only: digging, climbing the hill.
+better: Sitting down for five minutes.
+before: Every time I make an effort.
+tired: I do half of what I did last year.
+breath: Yes, on effort.
+cpain: Yes, with effort.
+head: I see black when I push hard.
+look: Calm at rest.
+vital: Pulse 72, BP 110/85 mmHg, 36.5 °C, 14 breaths/min, SpO₂ 97 %
+bmi: 1.72 m, 71 kg (BMI 24)
+heart: A loud, rough murmur between S1 and S2. It is loudest at the 2nd right intercostal space and goes up to the neck.
+pulses: All present, but weak and slow to rise.
+ecg: Sinus rhythm. Signs of a thick left ventricle.
+echo: Hard aortic valve that hardly opens. Thick left ventricle, ejection fraction 60 %.
+cxr: Normal lungs. Calcium on the aortic valve.
+corona: No stenosis of the coronary arteries.
+ct: Calcium on the aortic valve. Normal aorta.
++ heart | Systolic murmur at the 2nd right intercostal space | The aortic focus. In systole the aortic valve should be open | C6
++ cpain/worse | Chest pain on effort | A thick wall needs more oxygen | C4 7-8
++ breath | Breathless on effort | The left ventricle becomes stiff and fills badly | C2 21
++ head/like | Nearly faints on effort | The flow cannot rise through a narrow valve | beyond
++ pulses | Weak, slow pulse | The blood leaves the ventricle slowly | beyond
++ echo | Valve that hardly opens, thick left ventricle | It proves the stenosis and shows its effect | C2 21
+= Aortic stenosis
+- Mitral regurgitation | Also systolic, but loudest at the apex: the valve leaks instead of blocking.
+- Aortic regurgitation | Its murmur is diastolic, after S2.
+- Mitral stenosis | Its murmur is diastolic, at the apex.
+- Stable angina from a coronary plaque | The pain is the same, but his coronary arteries are open and he has a murmur.
+say: A 74-year-old man has chest pain, breathlessness and near-fainting on effort, with a rough systolic murmur at the 2nd right intercostal space: aortic stenosis.
+trap: Stenosis = the valve does not open. Aortic stenosis and mitral regurgitation are systolic; the two others are diastolic.
