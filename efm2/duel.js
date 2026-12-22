@@ -190,7 +190,7 @@ window.EFM2DUEL = (() => {
   /* ---------- the pages ---------- */
   const cls = v => v === null ? 'blank' : v === 1 ? 'ok' : v ? 'half' : 'bad';
   const SAY = { ok: 'right', half: 'half a point', bad: 'wrong', blank: 'blank' };
-  const strip = v => `<span class="du-strip" role="img" aria-label="${v.filter(x => x === 1).length} right, ${v.filter(x => x === .5).length} half, ${v.filter(x => !x).length} missed">${v.map((x, k) => `<i class="${cls(x)}" title="Question ${k + 1}: ${SAY[cls(x)]}"></i>`).join('')}</span>`;
+  const strip = v => `<span class="du-strip" role="img" aria-label="${v.filter(x => x === 1).length} right, ${v.filter(x => x === .5).length} half, ${v.filter(x => !x).length} missed">${v.map((x, k) => `<i class="${x === null ? 'du-0' : cls(x)}" title="Question ${k + 1}: ${SAY[cls(x)]}"></i>`).join('')}</span>`;
   const board = l => `<ol class="du-board">${l.map((x, i) => `<li class="${x.me ? 'mine' : ''}"><span class="du-rk">${place(l, i)}</span><b>${X.esc(x.n)}</b><span class="du-tm">${mmss(x.s)}</span><strong>${X.fp(x.p)}<small> / ${l.n}</small></strong>${strip(x.v)}</li>`).join('')}</ol>`;
   // the box at the end of the exam (app.js, examResult)
   function result(id) {

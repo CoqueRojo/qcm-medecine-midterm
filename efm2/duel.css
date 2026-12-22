@@ -42,7 +42,7 @@
 .du-strip i.ok{background:var(--ok)}
 .du-strip i.half{background:linear-gradient(to top,var(--half) 50%,color-mix(in srgb,var(--half) 28%,var(--card)) 50%)}
 .du-strip i.bad{background:color-mix(in srgb,var(--bad) 16%,var(--card));box-shadow:inset 0 0 0 1.5px var(--bad)}
-.du-strip i.blank{background:none;box-shadow:inset 0 0 0 1.5px var(--line2)}
+.du-strip i.du-0{background:none;box-shadow:inset 0 0 0 1.5px var(--line2)}
 @media (prefers-reduced-motion:no-preference){.du.fresh .du-board .du-strip i{animation:du-in .3s both}@keyframes du-in{from{transform:scaleY(.1)}}}
 .du-h{font-size:18px;margin:24px 0 0}
 .du-h small{font-size:15px;color:var(--muted);font-weight:600;margin-left:4px}
