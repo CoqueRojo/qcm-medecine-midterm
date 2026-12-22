@@ -33,8 +33,7 @@ window.EFM2HOME = (() => {
 
   const greet = () => { const h = +X.casa({ hour: '2-digit', hour12: false }, Date.now()); return h < 5 ? 'Hello' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; };
   const when = dl => dl > 1 ? dl + ' days' : dl === 1 ? 'tomorrow' : dl === 0 ? 'today' : 'done';
-  // days between two calendar days in Casablanca, not blocks of 24 h: an exam at 11:00 tomorrow is "tomorrow" all day long
-  const gap = mm => X.dayGap(X.dayKey(Date.now()), X.dayKey(mm.date));
+  const gap = mm => X.daysLeft(mm.date);
 
   function view() {
     const u = X.user(), first = u && u.name ? u.name.split(' ')[0] : '', live = X.MODS.filter(mm => X.DATA[mm.id]), nx = live.find(mm => Date.now() < Date.parse(mm.date));

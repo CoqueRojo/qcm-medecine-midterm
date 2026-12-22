@@ -18,21 +18,28 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
 const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundingClientRect().left);
 (async () => {
   const b = await chromium.launch();
-  // computer
+  // computer: a rail of icons, and a panel for a module, the tools or the settings (SAM, 22 Dec 2026)
   let p = await open(b, { viewport: { width: 1440, height: 900 } }, '#/');
-  check('PC: menu docked on the left', await vis(p));
-  check('PC: page starts right of the menu', (await mainLeft(p)) >= 256, await mainLeft(p));
-  for (const h of ['#/dates', '#/radar', '#/stats']) check('PC: menu has ' + h, await p.isVisible(`#side a[href="${h}"]`));
+  const left = await mainLeft(p), flyOpen = () => p.isVisible('#fly');
+  check('PC: rail docked on the left, narrow', await vis(p) && (await p.evaluate(() => document.querySelector('#side').offsetWidth)) <= 100);
+  check('PC: page starts right of the rail', left >= 92, left);
+  check('PC: 6 modules, no panel at first', (await p.$$('#side .rail [data-fly]')).length === 8 && !(await flyOpen()));
+  check('PC: no private page in the menu', !(await p.$('#side a[href*="online"], #side a[href*="people"], #side a[href*="desk"]')));
+  await p.click('#side [data-fly="tools"]');
+  for (const h of ['#/dates', '#/radar', '#/final', '#/mark']) check('PC: Tools has ' + h, await p.isVisible(`#side a[href="${h}"]`));
   await p.click('#side a[href="#/dates"]'); await p.waitForTimeout(500);
-  check('PC: Exam dates page', /Exam dates/.test(await p.textContent('main h1')) && (await p.$$('ol.dates li')).length === 6);
-  check('PC: current page marked', (await p.getAttribute('#side a.on', 'href')) === '#/dates');
+  check('PC: Exam dates page, panel closed', /Exam dates/.test(await p.textContent('main h1')) && (await p.$$('ol.dates li')).length === 6 && !(await flyOpen()));
+  check('PC: Tools is lit', await p.isVisible('#side [data-fly="tools"].on'));
   await p.evaluate(() => location.hash = '#/s3/anat3/ent/exam/E3'); await p.waitForTimeout(500);
-  check('PC: module of the page opens, its link marked', await p.evaluate(() => document.querySelector('details[data-m=anat3]').open) && (await p.getAttribute('#side a.on', 'href')) === '#/s3/anat3/ent/exam');
-  await p.click('details[data-m=bioc]>summary'); await p.waitForTimeout(150);
-  await p.evaluate(() => location.hash = '#/radar'); await p.waitForTimeout(500);
-  check('PC: a module the person opened stays open, the others close', await p.evaluate(() => document.querySelector('details[data-m=bioc]').open && !document.querySelector('details[data-m=anat3]').open));
+  check('PC: the module of the page is lit', await p.isVisible('#side [data-fly="anat3"].on'));
+  await p.click('#side [data-fly="anat3"]'); await p.waitForTimeout(500);
+  check('PC: its panel marks the page', (await p.getAttribute('#fly a.on', 'href')) === '#/s3/anat3/ent/exam');
+  await p.click('#side [data-fly="bioc"]'); await p.waitForTimeout(300);
+  check('PC: another module replaces the panel', /Clinical Biochemistry/.test(await p.textContent('#fly h2')));
+  await p.keyboard.press('Escape'); check('PC: Escape closes the panel, focus back on its icon', !(await flyOpen()) && (await p.evaluate(() => document.activeElement.dataset.fly)) === 'bioc');
+  await p.click('#side [data-fly="set"]'); await p.mouse.click(1000, 500); check('PC: a click on the page closes the panel', !(await flyOpen()));
   await p.click('#sidebtn'); await p.waitForTimeout(300);
-  check('PC: menu button hides the menu', !(await vis(p)) && (await mainLeft(p)) < 256);
+  check('PC: menu button hides the menu', !(await vis(p)));
   await p.reload(); await p.waitForTimeout(700);
   check('PC: hidden menu stays hidden after reload', !(await vis(p)));
   await p.click('#sidebtn'); await p.waitForTimeout(300);
@@ -41,7 +48,7 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   await p.evaluate(() => location.hash = '#/s3/sem1/res/exam'); await p.waitForTimeout(500);
   await p.click('.btn.go'); await p.waitForTimeout(600);
   const navL = await p.evaluate(() => document.querySelector('.nav').getBoundingClientRect().left);
-  check('PC QCM: bottom bar starts right of the menu', navL >= 256, navL);
+  check('PC QCM: bottom bar starts right of the menu', navL >= 92, navL);
   const cb = await p.$('.cbtn'); if (cb) { await cb.click(); await p.waitForTimeout(600); }
   check('PC QCM + course: menu tucked away', !!cb && !(await vis(p)));
   await p.click('#sidebtn'); await p.waitForTimeout(300);
@@ -51,15 +58,22 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   // summaries have their own blocks named "side": they must stay in the page, not stick over the menu (bug seen by SAM, 16 Dec)
   await p.evaluate(() => location.hash = '#/s3/anat3/ent/summary/E1'); await p.waitForTimeout(700);
   const sb = await p.evaluate(() => { const s = [...document.querySelectorAll('main .side')]; return { n: s.length, fixed: s.filter(x => getComputedStyle(x).position === 'fixed').length }; });
-  check('PC: summary blocks stay in the page, menu intact', sb.n > 0 && sb.fixed === 0 && await p.isVisible('#side a[href="#/dates"]'), sb);
+  check('PC: summary blocks stay in the page, menu intact', sb.n > 0 && sb.fixed === 0 && await p.isVisible('#side a[href="#/cal"]'), sb);
   check('PC: no script error', !p.errs.length, p.errs);
-  // phones and tablet
-  for (const dev of ['iPhone 13', 'iPad (gen 7)', 'Galaxy S8']) {
+  // tablet: the rail is docked too
+  p = await open(b, { ...devices['iPad (gen 7)'] }, '#/s3/anat3/neuro/summary');
+  check('iPad: rail docked, page beside it', await vis(p) && (await mainLeft(p)) >= 92);
+  await p.tap('#side [data-fly="sem1"]'); await p.waitForTimeout(400); await p.tap('#fly a[href="#/s3/sem1/res/exam"]'); await p.waitForTimeout(600);
+  check('iPad: two taps to the questions of a part', (await p.evaluate(() => location.hash)) === '#/s3/sem1/res/exam' && !(await flyOpen()));
+  { const bad = []; for (const h of ['#/', '#/cal', '#/dates', '#/radar', '#/stats', '#/final', '#/s3/sem1/res/summary/R1b']) { await p.evaluate(x => location.hash = x, h); await p.waitForTimeout(450); if ((await wide(p)) > 0) bad.push(h); } check('iPad: nothing wider than the screen', !bad.length && !p.errs.length, bad.concat(p.errs)); }
+  // phones
+  for (const dev of ['iPhone 13', 'Galaxy S8']) {
     p = await open(b, { ...devices[dev] }, '#/s3/anat3/neuro/summary');
     check(dev + ': menu hidden at first', !(await vis(p)));
     await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#tabmenu'); await p.waitForTimeout(400);
     check(dev + ': menu button opens the drawer', await vis(p));
-    await p.click('#side a[href="#/radar"]'); await p.waitForTimeout(600);
+    check(dev + ': the drawer opens on the module of the page', /Anatomy 3/.test(await p.textContent('#fly h2')));
+    await p.click('#side [data-fly="tools"]'); await p.click('#side a[href="#/radar"]'); await p.waitForTimeout(600);
     check(dev + ': a tap on a link goes there and closes the drawer', (await p.evaluate(() => location.hash)) === '#/radar' && !(await vis(p)));
     await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#tabmenu'); await p.waitForTimeout(400);
     await p.mouse.click(devices[dev].viewport.width - 5, 300); await p.waitForTimeout(400);

@@ -40,7 +40,7 @@ for (const mid of Object.keys(PARTS)) {
 
     /* ---------- 2. the links and the pages ---------- */
     await p.goto(URL + '#/'); await p.waitForTimeout(900);
-    ok(await p.$('.fxlk'), `${tag} home: a button to the next final`);
+    ok(await p.isVisible('.st-a a[href^="#/final/"]'), `${tag} home: a button to the next final`);
     await go('#/final');
     ok((await p.$$('.fxall .fxlk')).length === 6, `${tag} #/final lists the 6 modules`);
     ok(await wide() <= 0, `${tag} #/final fits the screen`);

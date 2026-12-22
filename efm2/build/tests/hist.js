@@ -24,7 +24,7 @@ ok(['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'A0', 'A1', 'A2', 'A3', 'A4'
     const p = await ctx.newPage(); const errs = [], got = [];
     p.on('pageerror', e => errs.push(e.message)); p.on('request', r => { const m = /data\/(ai-hist)\.js/.exec(r.url()); if (m) got.push(m[1]); });
     await p.goto(URL + '#/'); await p.waitForTimeout(1000);
-    ok(!got.length && /History and Art of Medicine/.test(await p.textContent('body')), `${tag} home lists the module, ai-hist not loaded yet`);
+    ok(!got.length && await p.isVisible('[data-hm="hist"]'), `${tag} home lists the module, ai-hist not loaded yet`);
     // module page: two parts, AI questions counted because there is no past paper
     await p.goto(URL + '#/s3/hist'); await p.waitForTimeout(1200);
     const subs = await p.$$eval('.subt', l => l.map(e => e.innerText.replace(/\s+/g, ' ')));

@@ -26,7 +26,7 @@ const day = k => new Date(Date.now() - k * 864e5).toLocaleDateString('en-CA', { 
     ok(!(await p.$('.dplan, .dgoal, .board')) && await p.$('.hm-stage'), `${tag} home: no daily list of questions`);
     await p.goto(URL + '#/stats'); await p.waitForTimeout(700);
     const order = await p.evaluate(() => [...document.querySelectorAll('#app > section, #app > details, #app > a')].map(x => x.className.split(' ')[0]));
-    ok(order.indexOf('dplan') >= 0 && order.indexOf('dplan') < order.indexOf('dgoal') && order.indexOf('dgoal') < order.indexOf('hmore') && order.indexOf('board') < 0, `${tag} Progress order: ${order.join(' > ')}`);
+    ok(order.indexOf('dplan') >= 0 && order.indexOf('hmore') < order.indexOf('dplan') && order.indexOf('dplan') < order.indexOf('dgoal') && order.indexOf('board') < 0, `${tag} Progress order: ${order.join(' > ')}`);
     ok(!(await p.evaluate(() => document.querySelector('#hmore').open)) && await p.$('#hmore .board'), `${tag} the board of every chapter is folded`);
     ok((await p.textContent('.dg-n b')) === '3' && /Today: 7 of 20/.test(await p.textContent('.dg-b')), `${tag} streak 3 days, today 7 of 20`);
     ok((await p.$$('.dg-d i')).length === 14 && (await p.$$('.dg-d i.ok')).length === 3, `${tag} 14 days drawn, 3 with the goal reached`);
@@ -92,6 +92,7 @@ const day = k => new Date(Date.now() - k * 864e5).toLocaleDateString('en-CA', { 
   await p.goto(URL + '#/'); await p.waitForTimeout(1500);
   const m = await S(p);
   ok(m.fav['s:bioc-bc-C3'] && m.fav['s:bioc-bc-C2'] && m.mc.cl1 && m.dq.devX[day(0)] === 12 && m.dq.dev1[day(0)] === 3 && m.gl.n === 10, 'merge: stars, my cards, questions of the day of both devices, the goal changed last');
+  await p.goto(URL + '#/stats'); await p.waitForTimeout(600);
   ok(/Today: 15 of 10/.test(await p.textContent('.dg-b')), 'merge: today = 12 + 3 questions, goal 10 reached');
   // a reset keeps my cards and the stars on chapters and cards
   await p.goto(URL + '#/stats'); await p.waitForTimeout(600);

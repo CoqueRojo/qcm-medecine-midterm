@@ -109,7 +109,6 @@ main:has(>.hm){max-width:1140px;padding-top:34px}
 .nx-b i{width:16px;height:6px;border-radius:3px;background:var(--line2)}
 .nx-b i.ok{background:var(--ok)}
 .hm-next.all{grid-template-columns:1fr}
-[data-theme=dark] .hm .btn.go{background:var(--pri-d);border-color:var(--pri-d)}
 a.hm-next.new{padding:14px 16px;grid-template-columns:auto 1fr auto;font-weight:400}
 .hm-next.new .ic{width:34px;height:34px;color:var(--pri)}
 .hm-next.new .go{color:var(--pri);font-weight:700}
@@ -143,6 +142,7 @@ a.hm-next.new{padding:14px 16px;grid-template-columns:auto 1fr auto;font-weight:
 .hm-stage .ves{width:132px;height:132px;border-radius:34px;background:rgba(255,255,255,.17);color:#fff}
 .hm-stage .ves-f{background:#fff;color:var(--mc)}
 .st-t h2{margin:18px 0 0;font-size:27px;line-height:1.14;color:#fff}
+.st-t h2 a{display:inline-block;padding:11px 0;margin:-11px 0}
 .st-t h2 a:hover{text-decoration:underline}
 .st-t p{margin:6px 0 0;font-size:15.5px}
 .st-p{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px}
@@ -186,7 +186,8 @@ a.hm-next.new{padding:14px 16px;grid-template-columns:auto 1fr auto;font-weight:
 .hm-pr{margin-top:44px}
 .hm-pr header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
 .hm-pr h2{margin:0;font-size:24px}
-.hm-pr header a{font-weight:600;padding:10px 0}
+.hm-pr header a{font-weight:600;padding:12px 0;color:var(--pri-d)}
+[data-theme=dark] .hm-pr header a{color:var(--pri)}
 .hm-pr header a:hover{text-decoration:underline}
 .pr-g{display:grid;grid-template-columns:1fr 1fr auto;gap:28px 44px;align-items:start}
 .pr-g p{margin:0;font-size:16px}
@@ -251,3 +252,16 @@ a.hm-next.new{padding:14px 16px;grid-template-columns:auto 1fr auto;font-weight:
 }
 @media (prefers-reduced-motion:reduce){.st-in,.hp-c,.fly{animation:none!important}.ves-f,.hm-stage,.hm-path .ves{transition:none}}
 @media print{.rail,.fly{display:none!important}}
+
+/* white text on the main buttons in dark mode: the light blue was too pale to read (2.5:1) */
+[data-theme=dark] :is(.btn.go,.btn.pri,.nav .btn.pri,.resume .go,.fxlk .go,.evbadge,.seg .on,.me){background:#1c78a9;border-color:#1c78a9;color:#fff}
+[data-theme=dark] :is(.btn.go,.btn.pri):hover{background:#2283b8}
+
+/* tablets held upright: the rail takes 92 px, so three blocks take their phone layout a little sooner */
+@media (min-width:761px) and (max-width:900px){
+  body:not(.side-off) .radl li a{grid-template-columns:46px minmax(0,1fr) 90px}
+  body:not(.side-off) .radl .rb{grid-column:2/3;grid-row:2}body:not(.side-off) .radl .rn{grid-column:3;grid-row:1}body:not(.side-off) .radl .rm{grid-column:3;grid-row:2}
+  body:not(.side-off) .qtitle{display:none}
+  body:not(.side-off) .launch{grid-template-columns:1fr}
+  body:not(.side-off) .cal-d .exf{display:none}body:not(.side-off) .cal-d .exs{display:block}
+}

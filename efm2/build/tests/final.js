@@ -21,8 +21,9 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 (async () => {
   const b = await chromium.launch();
   const p = await open(b, { viewport: { width: 1440, height: 900 } }, '#/');
-  check('home: final banner', await p.isVisible('a.mtb[href="#/mt/anat3-final-mx"]'));
-  check('home: the 6 final squares marked', same(await codes(p, '.cell.fin span'), FIN), await codes(p, '.cell.fin span'));
+  await p.click('[data-hm="anat3"]'); check('home: final link in Anatomy 3', await p.isVisible('.st-a a[href="#/mt/anat3-final-mx"]'));
+  await go(p, '#/stats'); await p.click('#hmore summary');
+  check('Progress: the 6 final squares marked', same(await codes(p, '.cell.fin span'), FIN), await codes(p, '.cell.fin span'));
   await p.screenshot({ path: '/tmp/fin-home.png' });
   await go(p, '#/s3/anat3/mx/summary');
   check('summaries: box lists the 6 chapters', same(await codes(p, '.finbox .code'), FIN));

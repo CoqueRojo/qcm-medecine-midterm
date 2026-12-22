@@ -75,7 +75,8 @@ const EFM2 = (() => {
   const $ = s => document.querySelector(s);
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const daysLeft = d => Math.ceil((new Date(d) - Date.now()) / 864e5);
+  // calendar days in Casablanca: 0 all along the day of the exam, the same number on every page
+  const daysLeft = d => dayGap(dayKey(Date.now()), dayKey(d));
   // date formats in Casablanca time: one Intl formatter each, made once (making one at every call was slow on phones)
   const _fmtC = {};
   const casa = (o, t) => { const k = JSON.stringify(o); return (_fmtC[k] || (_fmtC[k] = new Intl.DateTimeFormat('en-GB', Object.assign({ timeZone: 'Africa/Casablanca' }, o)))).format(typeof t === 'string' ? Date.parse(t) : +t); };
@@ -418,7 +419,7 @@ const EFM2 = (() => {
   function modTools(mid) {
     const l = [];
     if (FIN.CFG[mid]) l.push(['#/final/' + mid, 'final', 'Final exam training']);
-    for (const x of liveMidterms().filter(x => x.mod === mid && x.fin)) l.push(['#/mt/' + x.id, 'star', x.short]);
+    for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short]);
     if (eveOf(mid).length) l.push(['#/eve/' + mid, 'eve', 'Morning sheet']);
     if (LAB.has(mid)) l.push(['#/lab/' + mid, 'lab', 'Label the diagrams']);
     if (mid === PICMOD) l.push(['#/photos', 'photos', 'Describe the picture']);
@@ -2245,7 +2246,7 @@ const EFM2 = (() => {
       <div class="st-strip">${last.length ? rhythm(last.map(x => x[2]).concat(Array(Math.max(0, 48 - last.length)).fill(null)), { h: 84 }) : rhythm(Array(48).fill(null), { h: 84 })}</div>
       <p class="st-cap">${last.length ? `Your last ${last.length} answers. A tall beat is a right answer, a dip is a mistake.` : 'Each answer will draw one beat here.'}</p>
     </section>`;
-    h += todayCard() + goalCard() + markCard();
+    h += markCard();
     // triage
     const tri = triage().slice(0, 5);
     if (tri.length) {
@@ -2275,7 +2276,7 @@ const EFM2 = (() => {
     }
     h += `</section>`;
     h += `<details class="hmore" id="hmore"><summary><b>Every chapter</b><span>One square per chapter: questions done, summaries read</span></summary>${board()}</details>`;
-    h += examsHtml();
+    h += examsHtml() + todayCard() + goalCard();
     // display + reset
     const tp = themePref();
     h += `<section class="setts"><div class="sec-h"><h2>Display</h2></div>
@@ -3398,7 +3399,7 @@ service cloud.firestore {
   function start() {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
-    HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), dayGap: (a, b) => dayGap(a, b), prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
+    HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
       markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: resumeHtml, calNext, tools: modTools, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });
     offlineInit();
