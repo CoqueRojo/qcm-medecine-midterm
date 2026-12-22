@@ -2794,6 +2794,11 @@ const EFM2 = (() => {
     return (C.it || []).filter(o => o.k.startsWith('L|') && !o.rm && (o.d === dPlus(d, -1) || o.d === dPlus(d, -7)) && T[o.k]).map(o => T[o.k]);
   }
   // done: ticked by hand, or seen on the site (summary read or most prof questions answered, revision questions redone, a mock exam)
+  // no day on purpose: not on the exam, or its pass was done before the calendar
+  function calNoDay(t, C) {
+    const st = calState2(C, t.lk || t.k);
+    return st === 2 || (t.kind === 'L' && (st === 1 || st === 3)) || (t.kind === 'V' && st === 3);
+  }
   function calDone(it, t, C) {
     if (it.x === 1) return true; if (it.x === 0) return false;
     if (t.k.startsWith('T|')) return false;
@@ -2848,7 +2853,11 @@ const EFM2 = (() => {
         the time left, a floor so that the modules with an earlier exam finish in time, at most three modules a day.
      3. what is left: the first free day before its exam (its own days included), else the lightest day (counted as too much).
      A chapter already learned (C.st = 1) has no learn task, only its review; a chapter not on the exam (2) has none. */
-  function calBuild(keep, catchUp) {
+  // fix (21 Dec, SAM: « un programme qui est fixe »): the tasks that already have a day to come keep it, only the tasks
+  // without a day are placed (fix.rel: days whose tasks are placed again, a rest day or fewer hours on that day;
+  // fix.lk: chapters whose passes are placed again, after a change in « Where I am »)
+  function calBuild(keep, catchUp, fix) {
+    const rel = (fix && fix.rel) || {}, relK = (fix && fix.lk) || {};
     const today = dayKey(Date.now()), C = Object.assign({ h: CAL_DEF.h, he: CAL_DEF.he, off: {}, made: Date.now(), s: today }, keep || {});
     C.off = Object.assign({}, C.off || {}); C.st = Object.assign({}, C.st || {}); C.hd = Object.assign({}, C.hd || {}); C.v = CAL_V;
     const old = {}; for (const o of (keep && keep.it) || []) old[o.k] = o;
@@ -2866,7 +2875,7 @@ const EFM2 = (() => {
       if (exDay(t.mm) <= today) { out[t.k] = old[t.k] || { k: t.k, d: '' }; continue; }        // its exam is today or over
       if (calDone(o, t, C)) { out[t.k] = Object.assign({}, o, { d: o.d || '' }); continue; }
       if (o.d && o.d < today && !catchUp && keep) { out[t.k] = o; continue; }                    // late: stays on its day
-      if (o.p && o.d >= today && o.d < exDay(t.mm)) { out[t.k] = o; add(o.d, t.min); continue; } // moved by hand
+      if ((o.p || (fix && !relK[t.lk || t.k])) && o.d >= today && o.d < exDay(t.mm) && !rel[o.d]) { out[t.k] = o; add(o.d, t.min); continue; } // moved by hand, or a fixed calendar
       out[t.k] = Object.assign({ k: t.k, d: '' }, keepX); free.push(t);
     }
     // own tasks still ahead take their time first
@@ -3031,7 +3040,7 @@ const EFM2 = (() => {
     else if (!calUp()) {
       // chapters added to the site since the last build, or tasks left without a day (a reset of the progress), get a day
       const by = {}, td = dayKey(Date.now()); S.cal.it.forEach(o => { by[o.k] = o; });
-      if (calTasks().some(t => exDay(t.mm) > td && (!by[t.k] || (!by[t.k].rm && !by[t.k].d && !calDone(by[t.k], t, S.cal))))) calSave(calBuild(S.cal, false));
+      if (calTasks().some(t => exDay(t.mm) > td && (!by[t.k] || (!by[t.k].rm && !by[t.k].d && !calNoDay(t, S.cal) && !calDone(by[t.k], t, S.cal))))) calSave(calBuild(S.cal, false, true));
     }
     const { C, rows, today } = calRead();
     const mods = calMods(), lastEx = exDay(mods[mods.length - 1]);
@@ -3107,7 +3116,7 @@ const EFM2 = (() => {
       b.ondragleave = () => b.classList.remove('drop');
       b.ondrop = e => { e.preventDefault(); b.classList.remove('drop'); calMove(e.dataTransfer.getData('text/plain'), b.dataset.cd); };
     });
-    const cc = $('#calcatch'); if (cc) cc.onclick = () => { calSave(calBuild(S.cal, true)); toast('The late tasks are on the coming days.'); calView(); };
+    const cc = $('#calcatch'); if (cc) cc.onclick = () => { calSave(calBuild(S.cal, true, true)); toast('The late tasks are on the coming days.'); calView(); };
     $('#calh').onchange = e => { S.cal.h = +e.target.value; reb(true); toast('Calendar placed again for ' + S.cal.h + ' hours a day.'); };
     $('#calhe').onchange = e => { S.cal.he = +e.target.value; reb(true); };
     const rb = $('#calrb'); rb.onclick = () => {
@@ -3115,7 +3124,7 @@ const EFM2 = (() => {
       const C2 = Object.assign({}, S.cal, { it: (S.cal.it || []).map(o => o.k.startsWith('T|') || o.rm || o.x === 1 ? o : { k: o.k, d: o.d, x: o.x }) });
       calSave(calBuild(C2, true)); toast('A new calendar from today.'); calView();
     };
-    document.querySelectorAll('[data-crs]').forEach(b => b.onclick = () => { const o = S.cal.it.find(x => x.k === b.dataset.crs); if (o) { delete o.rm; o.d = ''; delete o.p; } reb(true); });
+    document.querySelectorAll('[data-crs]').forEach(b => b.onclick = () => { const o = S.cal.it.find(x => x.k === b.dataset.crs); if (o) { delete o.rm; o.d = ''; delete o.p; } _calSet = true; calSave(calBuild(S.cal, false, true)); calView(); });
   }
   // where I am: the chapters already learned (only a review is planned) and those not on the exam (nothing planned)
   let _calW = null, _cwMode = 1;   // what a tap marks: 1 first pass done, 3 first and second passes done, 2 not on the exam
@@ -3143,13 +3152,14 @@ const EFM2 = (() => {
   function calWhereBind() {
     const w = $('#calwhere'); if (!w) return;
     w.addEventListener('toggle', () => { _calW = w.open; });
-    const go = msg => { const y = window.scrollY; _calW = true; calSave(calBuild(S.cal, true)); if (msg) toast(msg); calView(); window.scrollTo(0, y); };
+    // a chapter changed: only its passes are placed again; the fill-in of 20 Dec places the whole calendar again
+    const go = (msg, lk) => { const y = window.scrollY; _calW = true; calSave(lk ? calBuild(S.cal, false, { lk }) : calBuild(S.cal, true)); if (msg) toast(msg); calView(); window.scrollTo(0, y); };
     w.querySelectorAll('[data-cwm]').forEach(b => b.onclick = () => { _cwMode = +b.dataset.cwm; w.querySelectorAll('[data-cwm]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); }); });
     const sam = $('#calsam'); if (sam) sam.onclick = () => { S.cal.st = Object.assign({}, CAL_SAM.st); S.cal.hd = Object.assign({}, CAL_SAM.hd, S.cal.hd || {}); go('Filled in. Check it and tap a chapter to change it.'); };
-    w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw; if (st[k] === _cwMode) delete st[k]; else st[k] = _cwMode; go(); });
+    w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw; if (st[k] === _cwMode) delete st[k]; else st[k] = _cwMode; go('', { [k]: 1 }); });
     w.querySelectorAll('[data-cwall]').forEach(b => b.onclick = () => {
       const [mid, sid] = b.dataset.cwall.split('|'), st = S.cal.st = S.cal.st || {}, l = calTasks().filter(t => t.kind === 'L' && t.mm.id === mid && t.s.id === sid);
-      const back = l.every(t => st[t.k]); l.forEach(t => { if (back) delete st[t.k]; else if (st[t.k] !== 2) st[t.k] = 1; }); go();
+      const back = l.every(t => st[t.k]); l.forEach(t => { if (back) delete st[t.k]; else if (st[t.k] !== 2) st[t.k] = 1; }); go('', Object.fromEntries(l.map(t => [t.k, 1])));
     });
   }
   function calMove(k, d) {
@@ -3183,8 +3193,8 @@ const EFM2 = (() => {
       <select class="pick" id="calmn" aria-label="How long">${[15, 30, 45, 60, 90, 120, 180].map(x => `<option value="${x}"${x === 60 ? ' selected' : ''}>${hm2(x)}</option>`).join('')}</select><button class="btn" type="submit">Add</button></form>`;
     el.innerHTML = h;
     el.style.setProperty('--ec', ex ? tc(ex.color) : 'var(--line)');
-    const hd = $('#calhd'); if (hd) hd.onchange = () => { C.hd = C.hd || {}; if (hd.value === '') delete C.hd[d]; else C.hd[d] = +hd.value; calSave(calBuild(C, false)); toast('Placed again with ' + (hd.value === '' ? 'the usual hours' : hd.value + ' h') + ' on this day.'); calView(); };
-    const off = $('#caloff'); if (off) off.onclick = () => { if (C.off[d]) delete C.off[d]; else C.off[d] = 1; calSave(calBuild(C, false)); toast(C.off[d] ? 'Rest day: its tasks moved to other days.' : 'Work day again.'); calView(); };
+    const hd = $('#calhd'); if (hd) hd.onchange = () => { C.hd = C.hd || {}; if (hd.value === '') delete C.hd[d]; else C.hd[d] = +hd.value; const too = mins > calCap(C, d) + 15; calSave(calBuild(C, false, { rel: too ? { [d]: 1 } : {} })); toast((hd.value === '' ? 'The usual hours' : hd.value + ' h') + ' on this day.' + (too ? ' Its tasks were placed again.' : '')); calView(); };
+    const off = $('#caloff'); if (off) off.onclick = () => { if (C.off[d]) delete C.off[d]; else C.off[d] = 1; calSave(calBuild(C, false, { rel: { [d]: 1 } })); toast(C.off[d] ? 'Rest day: its tasks moved to other days.' : 'Work day again.'); calView(); };
     el.querySelectorAll('[data-ct]').forEach(b => b.onclick = () => { const x = rows.find(y => y.it.k === b.dataset.ct); if (!x) return; x.it.x = x.done ? 0 : 1; if (!x.done && !x.it.d) x.it.d = d; calSave(S.cal); calView(); });
     el.querySelectorAll('[data-cm]').forEach(s => s.onchange = () => calMove(s.dataset.cm, s.value));
     el.querySelectorAll('[data-cx]').forEach(b => b.onclick = () => { const o = S.cal.it.find(y => y.k === b.dataset.cx); if (!o) return; if (o.k.startsWith('T|')) S.cal.it = S.cal.it.filter(y => y !== o); else o.rm = 1; calSave(S.cal); toast('Removed. You can put it back under “Change the calendar”.'); calView(); });

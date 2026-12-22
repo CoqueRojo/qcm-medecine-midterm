@@ -82,8 +82,11 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('the mock exam is the last task of each module', Object.keys(EX).every(m => live.filter(o => mOf(o) === m).every(o => o.d <= mock(m).d)));
   check('a Physiology 2 task on 7 Jan, none of Physiology 2 on 5 Jan (Vital Functions day)', live.some(o => o.k.includes('|phy2') && o.d === '2027-01-07') && !live.some(o => o.k.includes('|phy2') && o.d === '2027-01-05'));
   // Where I am: a chapter goes learned, then not on the exam, then back
+  const cA = await pc.evaluate(() => EFM2._t.cal());
   await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   const c1 = await pc.evaluate(() => EFM2._t.cal());
+  { const dd = c => { const m = {}; for (const o of c.it) if (!/^D\|/.test(o.k)) m[o.k] = o.d || ''; return m; }, A = dd(cA), B = dd(c1), ch = Object.keys(A).filter(k => !/\|hist\|H1$/.test(k) && A[k] !== B[k]);
+    check('Where I am: a tap on a chapter moves no other task', !ch.length, ch.slice(0, 5).join(' ')); }
   check('Where I am: tap H1 → learned, its learn task leaves the days', c1.st['L|hist|H1'] === 1 && !c1.it.find(o => o.k === 'L|hist|H1').d && !!c1.it.find(o => o.k === 'V|hist|H1').d && /1st pass/.test(await pc.textContent('[data-cw="L|hist|H1"]')));
   await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   check('tap again → to learn', !(await pc.evaluate(() => EFM2._t.cal())).st['L|hist|H1']);
@@ -120,16 +123,23 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('the tick is saved in the account', cal() && cal().it.find(o => o.k === first).x === 1);
 
   // move a task to another day
+  const days = c => { const m = {}; for (const o of c.it) if (!/^D\|/.test(o.k)) m[o.k] = o.d || ''; return m; };
+  const moved = (a, b, skip) => Object.keys(a).filter(k => !skip(k) && a[k] !== b[k]);
+  const cB = await pc.evaluate(() => EFM2._t.cal());
   const k2 = await pc.$$eval('#calday [data-cm]', l => l[1] && l[1].dataset.cm);
   await pc.selectOption(`#calday [data-cm="${k2}"]`, '2026-12-21'); await pc.waitForTimeout(500);
   const c2 = await pc.evaluate(() => EFM2._t.cal());
   check('moving a task: it goes to the day, marked moved by hand', c2.it.find(o => o.k === k2).d === '2026-12-21' && c2.it.find(o => o.k === k2).p === 1);
+  const mv = moved(days(cB), days(c2), k => k === k2);
+  check('moving a task: no other task changes day (a fixed calendar, SAM 21 Dec)', !mv.length, mv.slice(0, 5).join(' '));
   check('the panel follows the moved task', /Monday 21 December/.test(await pc.textContent('#calday h2')));
   // rest day on 25 Dec
   await pc.click('[data-cd="2026-12-25"]'); await pc.waitForTimeout(300);
   await pc.click('#caloff'); await pc.waitForTimeout(500);
   const c3 = await pc.evaluate(() => EFM2._t.cal());
   check('rest day: nothing left on 25 Dec, the moved task stays', c3.off['2026-12-25'] && !c3.it.some(o => o.d === '2026-12-25' && !o.p) && c3.it.find(o => o.k === k2).d === '2026-12-21');
+  const mv3 = moved(days(c2), days(c3), k => days(c2)[k] === '2026-12-25');
+  check('rest day: only the tasks of 25 Dec change day', !mv3.length, mv3.slice(0, 5).join(' '));
   // own task
   await pc.click('[data-cd="2026-12-22"]'); await pc.waitForTimeout(300);
   await pc.fill('#caltx', 'TD biochemistry 3'); await pc.click('#caladd button'); await pc.waitForTimeout(400);
@@ -154,13 +164,18 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   await ip.screenshot({ path: `${SHOTS}/cal-ipad.png`, fullPage: true });
 
   // three days later with nothing done: late tasks stay in red, then spread over the coming days
+  const d4 = days(cal());
   const pc2 = await device(b, 'PC later', '2026-12-22T09:00:00+01:00');
   await pc2.goto(URL + '#/cal'); await pc2.waitForTimeout(1500);
+  const mv4 = moved(d4, days(await pc2.evaluate(() => EFM2._t.cal())), () => false);
+  check('a visit three days later: no task changes day by itself', !mv4.length, mv4.slice(0, 5).join(' '));
   const nLate = await pc2.$$eval('.cal-d.late', l => l.length);
   check('22 Dec: late days shown in red', nLate >= 2 && !!(await pc2.$('#calcatch')), nLate);
   await pc2.click('#calcatch'); await pc2.waitForTimeout(600);
   const c5 = await pc2.evaluate(() => EFM2._t.cal());
   check('after "Spread them": no task left before today (except done ones)', !(await pc2.$('#calcatch')) && c5.it.every(o => !o.d || o.d >= '2026-12-22' || o.x === 1 || /^[TD]\|/.test(o.k)), c5.it.filter(o => o.d && o.d < '2026-12-22' && o.x !== 1).map(o => o.k + ' ' + o.d).slice(0, 4).join(', '));
+  const mv5 = moved(d4, days(c5), k => !d4[k] || d4[k] < '2026-12-22');
+  check('"Spread them": only the late tasks move', !mv5.length, mv5.slice(0, 5).join(' '));
   await pc2.evaluate(() => location.hash = '#/'); await pc2.waitForTimeout(700);
   check('home: calendar line with today\'s tasks', /Calendar today/.test(await pc2.textContent('.cal-l')));
   await pc2.screenshot({ path: `${SHOTS}/cal-home.png` });
