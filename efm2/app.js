@@ -3210,7 +3210,7 @@ const EFM2 = (() => {
     const foot = `<a class="cal-l" href="#/cal"><span class="nx-b" aria-hidden="true">${r.slice(0, 12).map((_, k) => `<i class="${k < dn ? 'ok' : ''}"></i>`).join('')}</span><span>Calendar today: ${r.length ? `${dn} of ${r.length} done` : 'nothing planned'}${late.length ? `, <em class="lt">${late.length} late</em>` : ''}</span></a>`;
     if (!x) return `<div class="hm-next all"><span class="nx-t"><b>${r.length ? 'Today is done' : 'Nothing to do today'}</b><span>${r.length ? 'Every task of the day is ticked. Anything more is a bonus.' : 'Pick a module below, or plan more in the calendar.'}</span></span>${foot}</div>`;
     const L = calLabel(x.t, x.it), mm = x.t.mm;
-    return `<div class="hm-next" style="--cc:${mm ? tc(mm.color) : 'var(--muted)'}"><span class="code">${esc(L.code)}</span><span class="nx-t"><b>${esc(L.title)}</b><span>${esc(['Next' + (x.late ? ', late' : ''), mm ? mm.short : '', L.what, 'about ' + hm2(x.min)].filter(Boolean).join(' · '))}</span></span>
+    return `<div class="hm-next" style="--cc:${mm ? tc(mm.color) : 'var(--muted)'}"><span class="code">${esc(L.code)}</span><span class="nx-t"><b>${esc(L.title)}</b><span>${esc(['Next' + (x.late ? ', late' : ''), mm ? mm.short : '', L.what, ('about ' + hm2(x.min)).replace(/ /g, '\u00a0')].filter(Boolean).join(' · '))}</span></span>
       <span class="nx-d">${calLinks(x.t, x.it).slice(0, 3).map(([u, l], k) => `<a class="btn${k ? '' : ' go'}" href="${u}">${esc(l)}</a>`).join('')}</span>${foot}</div>`;
   }
 
