@@ -2,7 +2,7 @@
    Registered by app.js as sw.js?v=<version>. Nothing is downloaded in advance except what the page itself loads
    (the page sends that list once the worker is ready), so the 120 MB of slides are never cached at once. */
 const V = new URL(self.location).searchParams.get('v') || '0';
-const CORE = 'efm2-core', SLIDES = 'efm2-slides', FONTS = 'efm2-fonts', MAX_SLIDES = 700;
+const CORE = 'efm2-core', SLIDES = 'efm2-slides-2', FONTS = 'efm2-fonts', MAX_SLIDES = 700;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (![CORE, SLIDES, FONTS].includes(k)) await caches.delete(k);

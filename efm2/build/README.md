@@ -57,3 +57,5 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - Sources in `build/labels/`: `text/*.txt` one block per figure (`## key | title | cut`, then `printed text => answer`; `@x,y` which one of two equal texts, `#x0,y0,x1,y1` box by hand, `!` covered but not asked, `%x0,y0,x1,y1` painted white, `~` black border made white), `figs*.txt` (key, chapter, deck, slide, crop), `man.txt` and `fix.txt` (boxes corrected by eye), `boxes.json` (the result).
 - Steps, in a work folder `/tmp/lab` with the lecture PDFs: `crop.py` → `ocr2.py` (tesseract words) → `match.py` (label text → box) → `build.py` (images, thumbnails and review sheets `R_*.png`: look at every one) → `leak.py` (reads the covered figures again and lists answers still visible) → `emit.py` (writes `labels/`).
 - The printed names are the answers. When a printed label was wrong or ambiguous it is covered and not asked. Test: `build/tests/labels.js`.
+
+- Slides: the university logo, its name in the footer and the pale arrows were erased from every slide image (SAM, 21 Dec 2026). `slides.py` fetches the original files again, so clean new decks the same way before publishing.
