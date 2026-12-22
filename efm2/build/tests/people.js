@@ -13,6 +13,9 @@ const STUB = `
     ping() { return Promise.resolve(); }, seen() { return Promise.resolve([]); },
     share(uid, d) { return window.prShare(uid, d).then(r => { if (r === 'DENY') no(); }); },
     board() { return window.prBoard().then(r => { if (r === 'DENY') no(); return r; }); } };`;
+// the private link of the owner's pages: the test puts the SHA-256 of its own key in app.js (the real key is not in the repo)
+const KEY = 'test-key', HASH = require('crypto').createHash('sha256').update(KEY).digest('hex');
+const desk = p => p.route('**/app.js*', async r => { const x = await r.fetch(); await r.fulfill({ response: x, body: (await x.text()).replace(/const DESK = '[0-9a-f]{64}'/, `const DESK = '${HASH}'`) }); });
 async function open(browser, o) {
   const ctx = await browser.newContext(Object.assign({ serviceWorkers: 'block' }, o || {})), p = await ctx.newPage();
   p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
@@ -21,6 +24,7 @@ async function open(browser, o) {
   await p.exposeFunction('prLoad', async uid => { if (SLOW[uid]) await new Promise(r => setTimeout(r, SLOW[uid])); return CLOUD[uid] || null; });
   await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
   await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
+  await desk(p);
   await p.goto(URL); await p.waitForTimeout(400);
   return p;
 }
@@ -47,7 +51,8 @@ const progress = (p, mods, every, right) => p.evaluate(([mods, every, right]) =>
   for (const p of [sam, fr]) await p.evaluate(x => { window.TEST_IDS = x; }, ids);
   CLOUD.FRIEND = await progress(fr, ['anat3', 'sem1'], 2, .7);
   // 1. rules not published yet: refused quietly, the page says what to paste
-  await signIn(sam, 'SAM', 'Sam B'); await go(sam, '#/people', 600);
+  await signIn(sam, 'SAM', 'Sam B'); await go(sam, '#/people', 500); check('without the private link: home page', !(await sam.$('#ppl')) && !!(await sam.$('.hm-stage')));
+  await go(sam, '#/desk/' + KEY, 700); await go(sam, '#/people', 600);
   const lock = await sam.evaluate(() => (document.querySelector('#onlrules') || {}).textContent || '');
   check('without the rules: box with the rules for this account', lock.includes('match /board/{uid}') && lock.includes('match /presence/{uid}') && lock.includes("== 'SAM'"), lock);
   DENY = false;
@@ -64,9 +69,9 @@ const progress = (p, mods, every, right) => p.evaluate(([mods, every, right]) =>
   BOARD.EVIL = { n: '<img src=x onerror=window.HACK=1>', e: 'x', ph: 'javascript:1', t: Date.now() - 5 * day, J: '{"m":{"anat3":{"a":"<img src=x onerror=window.HACK=1>","n":-4}},"x":[["a","<i>",1,2,"<img src=x onerror=window.HACK=1>"],7],"c":[],"d":"z"}' };
   BOARD.BROKEN = { n: 'Broken note', e: '', ph: '', t: Date.now() - 6 * day, J: '{' };
   CLOUD.SAM = await progress(sam, ['anat3', 'vf', 'phy2'], 3, .8);
-  await sam.evaluate(() => localStorage.clear()); await sam.reload(); await sam.waitForTimeout(500); await signIn(sam, 'SAM', 'Sam B'); await go(sam, '#/online', 600); await go(sam, '#/people', 700);
+  await sam.evaluate(() => localStorage.clear()); await sam.reload(); await sam.waitForTimeout(500); await signIn(sam, 'SAM', 'Sam B'); await go(sam, '#/desk/' + KEY, 900); await go(sam, '#/people', 700);
   const l = await sam.evaluate(() => ({ rows: [...document.querySelectorAll('.ppl-l li')].map(x => x.textContent.replace(/\s+/g, ' ').trim()), link: !!document.querySelector('#side a[href="#/people"]'), hack: window.HACK, x: document.documentElement.scrollWidth - innerWidth }));
-  check('list: 6 people, me included, menu link', l.rows.length === 6 && l.rows.some(r => /Sam B you/.test(r)) && l.link, JSON.stringify(l));
+  check('list: 6 people, me included, no menu link', l.rows.length === 6 && l.rows.some(r => /Sam B you/.test(r)) && !l.link, JSON.stringify(l));
   check('names of others are shown as text, nothing runs', !l.hack && l.rows.some(r => r.includes('Lina <b>K</b>')));
   if (SHOTS) { delete BOARD.EVIL; delete BOARD.BROKEN; BOARD.FRIEND.n = 'Lina K'; await sam.evaluate(() => EFM2PEOPLE.forget()); await go(sam, '#/'); await go(sam, '#/people', 700); await sam.screenshot({ path: SHOTS + '/ordinateur-liste.png' }); }
   await sam.click('[data-ps="all"]'); const first = await sam.textContent('.ppl-l li .ppl-w b'); check('order by questions done', first === 'Yasmine A', first);
@@ -84,9 +89,9 @@ const progress = (p, mods, every, right) => p.evaluate(([mods, every, right]) =>
     if (SHOTS) await sam.screenshot({ path: `${SHOTS}/telephone-${h.includes('FRIEND') ? 'personne' : 'liste'}-${th}.png`, fullPage: th === 'light' });
   }
   // 5. someone else: no list, no menu link; signing out forgets the list
-  DENY = true; await go(fr, '#/people', 600);
+  DENY = true; await go(fr, '#/people', 400); const home = !!(await fr.$('.hm-stage')) && !(await fr.$('#ppl')); await go(fr, '#/desk/' + KEY, 700); await go(fr, '#/people', 600);
   const f = await fr.evaluate(() => ({ lock: !!document.querySelector('.onl-lock'), list: !!document.querySelector('.ppl-l'), link: !!document.querySelector('#side a[href="#/people"]') }));
-  check('not the owner: no list, no link', f.lock && !f.list && !f.link, JSON.stringify(f));
+  check('not the owner: no list, no link', home && f.lock && !f.list && !f.link, JSON.stringify(f));
   await go(fr, '#/stats', 500); check('everyone is told what the owner sees', /owner of the site can see/.test(await fr.textContent('#app')));
   for (const x of [sam, fr]) if (x.errs.length) check('no page error', false, x.errs.join(' | '));
   await b.close();

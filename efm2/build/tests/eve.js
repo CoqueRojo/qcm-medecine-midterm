@@ -19,6 +19,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const p = await open(b, { viewport: { width: 1440, height: 900 } }, '#/');
   const mods = await p.evaluate(() => Object.keys(window.EFM2_EVE.ch));
   check('eve.js has modules', mods.length > 0, mods.join(' '));
+  await p.click('#side [data-fly="tools"]');
   check('menu has the morning sheet', await p.isVisible('#side a[href="#/eve"]'));
   await p.click('#side a[href="#/eve"]'); await p.waitForTimeout(500);
   check('#/eve opens the next exam that has a sheet', /^#\/eve\/\w+/.test(await p.evaluate(() => location.hash)), await p.evaluate(() => location.hash));

@@ -22,19 +22,18 @@ const day = k => new Date(Date.now() - k * 864e5).toLocaleDateString('en-CA', { 
     let { ctx, p } = await open(dev, null, ([d0, d1, d2, d3]) => { try { if (sessionStorage.getItem('seeded')) return; sessionStorage.setItem('seeded', '1'); } catch (e) { return; } localStorage.setItem('efm2-dev', 'dev1');
       localStorage.setItem('efm2-v1', JSON.stringify({ q: {}, ex: [], pref: {}, dq: { dev1: { [d0]: 7, [d1]: 25, [d2]: 20, [d3]: 31 } } })); }, [day(0), day(1), day(2), day(3)]);
     await p.goto(URL + '#/'); await p.waitForTimeout(900);
-    // home: Today first, then the goal, the rest folded
+    // home: no list of questions to do; the plan, the goal and every chapter are on the Progress page (SAM, 22 Dec 2026)
+    ok(!(await p.$('.dplan, .dgoal, .board')) && await p.$('.hm-stage'), `${tag} home: no daily list of questions`);
+    await p.goto(URL + '#/stats'); await p.waitForTimeout(700);
     const order = await p.evaluate(() => [...document.querySelectorAll('#app > section, #app > details, #app > a')].map(x => x.className.split(' ')[0]));
-    ok(order.indexOf('dplan') >= 0 && order.indexOf('dplan') < order.indexOf('dgoal') && order.indexOf('dgoal') < order.indexOf('hmore') && order.indexOf('board') < 0, `${tag} home order: ${order.join(' > ')}`);
-    ok(!(await p.evaluate(() => document.querySelector('#hmore').open)) && await p.$('#hmore .board') && await p.$('#hmore .strip'), `${tag} calendar, most asked and board are folded under More`);
+    ok(order.indexOf('dplan') >= 0 && order.indexOf('dplan') < order.indexOf('dgoal') && order.indexOf('dgoal') < order.indexOf('hmore') && order.indexOf('board') < 0, `${tag} Progress order: ${order.join(' > ')}`);
+    ok(!(await p.evaluate(() => document.querySelector('#hmore').open)) && await p.$('#hmore .board'), `${tag} the board of every chapter is folded`);
     ok((await p.textContent('.dg-n b')) === '3' && /Today: 7 of 20/.test(await p.textContent('.dg-b')), `${tag} streak 3 days, today 7 of 20`);
     ok((await p.$$('.dg-d i')).length === 14 && (await p.$$('.dg-d i.ok')).length === 3, `${tag} 14 days drawn, 3 with the goal reached`);
     await p.screenshot({ path: `${OUT}/favs-${tag}-home.png` });
     await p.selectOption('#goalsel', '30'); await p.waitForTimeout(200);
     ok((await S(p)).gl.n === 30 && (await p.textContent('.dg-n b')) === '0' && /Today: 7 of 30/.test(await p.textContent('.dg-b')), `${tag} goal 30: yesterday (25) is under it, streak 0, today 7 of 30`);
     await p.selectOption('#goalsel', '20'); await p.waitForTimeout(200);
-    await p.click('#hmore summary'); await p.waitForTimeout(200);
-    await p.goto(URL + '#/stats'); await p.goto(URL + '#/'); await p.waitForTimeout(400);
-    ok(await p.evaluate(() => document.querySelector('#hmore').open), `${tag} More stays open after coming back`);
     // answering a question adds one to today
     await p.evaluate(() => EFM2._t.startSession('sem1', ['sr01'], 'practice', 'Goal test', 0)); await p.waitForTimeout(400);
     await p.click('.opt[data-o="0"]'); await p.click('[data-check]'); await p.waitForTimeout(200);

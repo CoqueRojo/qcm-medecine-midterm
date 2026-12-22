@@ -1063,7 +1063,7 @@ html,body{overflow-x:clip}                                                      
 .em-u{display:block;font:500 14px var(--sans);color:var(--panel-mut);text-shadow:none;margin-top:8px;letter-spacing:.02em}
 
 /* ---- the menu on the left (SAM, 16 Dec 2026): docked on computers, a drawer on phones and tablets ---- */
-:root{--sw:256px}
+:root{--sw:92px}
 .burger{flex:none;display:grid;place-items:center;width:36px;height:36px;margin-left:-6px;border:0;border-radius:4px;background:none;color:var(--ink);cursor:pointer;padding:0}
 .burger:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 .burger svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
@@ -1074,47 +1074,10 @@ body.side-open .lnav{transform:none;visibility:visible;transition:transform .22s
 body.side-open .side-bg{opacity:1;pointer-events:auto}
 body.side-open{overflow:hidden}
 .gate .lnav,.gate .side-bg,.gate .burger{display:none}
-.side-h{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;background:var(--card);padding:10px 4px 8px 8px;padding-top:max(10px,env(safe-area-inset-top));border-bottom:1px solid var(--line);margin:0 -10px 8px;padding-left:18px;padding-right:10px}
-.side-x{width:36px;height:36px;border:0;background:none;color:var(--muted);font:400 28px/1 var(--sans);cursor:pointer;border-radius:4px}
-.side-x:hover{background:var(--tint);color:var(--ink)}
-.lnav a{color:var(--ink);text-decoration:none}
-.side-main{display:grid;gap:2px;padding:6px 0 10px;border-bottom:1px solid var(--line)}
-.side-main a{display:flex;align-items:center;gap:11px;padding:9px 10px;border-radius:4px;font-size:15px;font-weight:500}
-.side-main a span{flex:1;min-width:0}
-.side-main svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--muted);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.lnav small{font:500 12px var(--sans);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-.lnav small.cd{color:var(--ok);font-weight:600}
-.side-main a:hover,.side-mb a:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
-.lnav a.on{background:var(--tint);color:var(--ink);font-weight:600}
-.side-main a.on svg{stroke:var(--acc)}
-.side-cont{color:var(--ok)!important}.side-cont svg{stroke:var(--ok)!important}
-.side-k{margin:14px 10px 6px;font:600 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.side-m{border-radius:4px;margin-bottom:2px}
-.side-mh{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:4px;cursor:pointer;list-style:none;font-size:15px;font-weight:600;color:var(--ink);user-select:none}
-.side-mh::-webkit-details-marker{display:none}
-.side-mh::after{content:"";flex:none;width:7px;height:7px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:rotate(-45deg);margin:0 3px 0 2px;transition:transform .15s}
-details[open]>.side-mh::after{transform:rotate(45deg) translate(-2px,-1px)}
-summary.side-mh:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
-.side-mh span{flex:1;min-width:0;line-height:1.25}
-.side-mh em{font:500 12px var(--sans);font-style:normal;color:var(--muted);white-space:nowrap}
-.side-m.next .side-mh em{color:var(--mc);font-weight:700}
-.dot{flex:none;width:10px;height:10px;border-radius:2px;background:var(--mc)}
-.side-m.off .side-mh{cursor:default;color:var(--muted);font-weight:500}.side-m.off .side-mh::after{display:none}
-.side-m.off .dot{opacity:.45}
-.side-mb{margin:2px 0 8px 15px;padding-left:12px;border-left:2px solid color-mix(in srgb,var(--mc) 45%,var(--card))}
-.side-mb a{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:6px 10px;border-radius:4px;font-size:14px;color:var(--muted)}
-.side-mb a.on{color:var(--ink)}
-.side-all{font-weight:500;color:var(--ink)!important}
-.side-s{margin-top:4px}
-a.side-st{font-weight:600;color:var(--ink)!important;font-size:14px}
-a.side-st::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--sc);margin-right:8px;flex:none;align-self:center}
-a.side-st{justify-content:flex-start}
-.side-s a:not(.side-st){padding-left:25px}
-.side-foot{margin:16px 10px 0;font-size:12.5px;color:var(--muted)}
 /* computers: the menu stays open on the left, the page moves right. Not while the course is open beside a QCM (no room) */
-@media (min-width:1100px){
+@media (min-width:761px){
   body:not(.side-off):not(.with-course) .lnav{top:var(--toph,57px);width:var(--sw);z-index:14;transform:none;visibility:visible;transition:none;box-shadow:none;padding-top:6px}
-  body:not(.side-off):not(.with-course) .side-h,body:not(.side-off):not(.with-course) .side-bg{display:none}
+  body:not(.side-off):not(.with-course) .side-x,body:not(.side-off):not(.with-course) .side-bg{display:none}
   body:not(.side-off):not(.with-course):not(.gate) main{margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - 960px)/2))}
   body:not(.side-off):not(.with-course) .nav{left:var(--sw)}
   body:not(.side-off):not(.with-course).side-open{overflow:auto}
@@ -1135,7 +1098,6 @@ ul.dpast{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
   ol.dates .r b{font-size:16px}
   .tools a[data-nav=stats]{display:none}
 }
-.side-h .brand b{display:inline}
 /* video lessons (videos.js): in the summary and in the panel next to the questions */
 .vframe{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
 .vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -1202,8 +1164,6 @@ ul.dpast{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
 .shead .finl{margin:0 0 6px;font-size:14px;color:var(--muted)}.shead .finl .finb{margin:0 6px 0 0}
 .shead .finl a{color:#7a5f00;font-weight:500}
 .lk.finbtn{color:#7a5f00;font-weight:600}
-a.side-fin{color:#7a5f00!important;font-weight:600}
-a.side-fin::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:#f5c518;margin-right:7px;flex:none;align-self:center}
 [data-theme=dark] .chl li.fin,[data-theme=dark] .chs li.fin{background:rgba(245,197,24,.10)}
 [data-theme=dark] .chl li.fin>a:hover{background:rgba(245,197,24,.16)}
 [data-theme=dark] .finbox{background:rgba(245,197,24,.08);border-color:rgba(245,197,24,.45)}
@@ -1325,9 +1285,6 @@ p.inst{display:flex;gap:8px;align-items:center}p.inst svg{width:18px;height:18px
 [data-theme=dark] .in3,[data-theme=dark] .in3 .lb,[data-theme=dark] .sum table th{color:#000}
 
 /* ---------- home, short (lot 3): daily goal, the rest folded ---------- */
-.monitor.short{padding:18px 22px 16px}
-.monitor.short .mon-sub{display:none}
-.monitor.short h1{font-size:clamp(28px,4.4vw,40px)}
 .dgoal{margin-top:16px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
 .dg-n{display:grid;justify-items:center;min-width:64px}
 .dg-n b{font:600 34px/1 var(--serif);color:var(--warn)}
@@ -1421,7 +1378,6 @@ p.inst{display:flex;gap:8px;align-items:center}p.inst svg{width:18px;height:18px
 
 /* revision calendar (#/cal, 19 Dec 2026) */
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.lnav small.lt{color:var(--bad);font-weight:600}
 em.lt{font-style:normal;color:var(--bad);font-weight:600}
 .cal-l{margin-top:10px}
 .cal-top{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 16px 10px;margin-bottom:18px}

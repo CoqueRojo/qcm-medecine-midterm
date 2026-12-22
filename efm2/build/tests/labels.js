@@ -51,13 +51,14 @@ const fill = (p, x, wrong) => p.evaluate(async ([a, asked, bad]) => {
   /* 2. where it is found, and the list */
   jobs.push((async () => {
     const p = await open(b, { viewport: { width: 1440, height: 900 } }, '#/');
+    await p.click('#side [data-fly="tools"]');
     check('menu has the page', await p.isVisible('#side a[href="#/lab"]'));
     check('the big data file waits for the page', !(await p.evaluate(() => window.EFM2_LABELS)));
     await p.click('#side a[href="#/lab"]'); await p.waitForSelector('.lbx-grid');
     check('list: every figure', (await p.$$('.lbx-grid li')).length === L.length);
     const dead = await p.evaluate(() => [...document.querySelectorAll('.lbx-ch h3 a')].filter(a => /^[A-Z]+\d+[a-z]?$/.test(a.lastChild.textContent.trim())).length);
     check('list: every chapter has its title', dead === 0);
-    check('list: menu line lit', /lab\/anat3/.test(await p.getAttribute('#side a.on', 'href')));
+    check('list: its module is lit in the menu', await p.isVisible('#side [data-fly="anat3"].on, #side [data-fly="tools"].on'));
     await to(p, '#/s3/anat3', 'a.lbx-lk'); check('module page links to it', await p.isVisible('a.lbx-lk[href="#/lab/anat3"]'));
     await to(p, '#/s3/anat3/ent', 'a.lbx-lk'); check('part page links to its figures', await p.isVisible('a.lbx-lk[href="#/lab/anat3/ent"]'));
     await p.click('a.lbx-lk'); await p.waitForSelector('.lbx-grid');

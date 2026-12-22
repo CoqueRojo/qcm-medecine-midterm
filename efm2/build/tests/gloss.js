@@ -42,9 +42,9 @@ const spot = (p, sel, word) => p.evaluate(([sel, word]) => {
   await p.keyboard.press('Escape'); ok(!(await box(p)), 'pc: Escape closes it');
   await p.check('#recall', { force: true }); s = await spot(p, '.sec .body', 'oedema');
   if (s) { await p.waitForTimeout(300); await p.mouse.move(s.x, s.y, { steps: 4 }); await p.waitForTimeout(500); ok(!(await box(p)), 'pc: nothing on an answer hidden by recall mode'); }
-  await p.click('#sidegl'); await p.uncheck('#recall', { force: true }); s = await spot(p, '.story p', 'orthopnoea'); await p.waitForTimeout(300); await p.mouse.move(s.x, s.y, { steps: 4 }); await p.waitForTimeout(500);
-  ok(!(await box(p)) && await p.getAttribute('#sidegl', 'aria-pressed') === 'false', 'pc: switched off in the menu');
-  await p.click('#sidegl'); ok(await p.getAttribute('#sidegl', 'aria-pressed') === 'true', 'pc: switched on again');
+  await p.click('#side [data-fly="set"]'); await p.click('#sidegl'); const off = await p.getAttribute('#sidegl', 'aria-pressed') === 'false'; await p.keyboard.press('Escape'); await p.uncheck('#recall', { force: true }); s = await spot(p, '.story p', 'orthopnoea'); await p.waitForTimeout(300); await p.mouse.move(s.x, s.y, { steps: 4 }); await p.waitForTimeout(500);
+  ok(!(await box(p)) && off, 'pc: switched off in the menu');
+  await p.click('#side [data-fly="set"]'); await p.click('#sidegl'); ok(await p.getAttribute('#sidegl', 'aria-pressed') === 'true', 'pc: switched on again');
   // a drawing (SVG text)
   await p.goto(URL + '#/s3/phy2/ren/summary/R1'); await p.waitForSelector('.story'); await p.waitForTimeout(500);
   const sv = await p.evaluate(() => { for (const x of document.querySelectorAll('#app svg text')) { const f = EFM2GL._find(x.textContent); if (f.length) { x.scrollIntoView({ block: 'center' }); const r = x.getExtentOfChar(f[0].a + 1), m = x.getScreenCTM(), q = new DOMPoint(r.x + r.width / 2, r.y + r.height / 2).matrixTransform(m); return { x: q.x, y: q.y, k: f[0].k }; } } return null; });

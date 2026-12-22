@@ -66,13 +66,13 @@ async function site(b, dev, theme) {
   const go = async h => { await p.evaluate(x => { location.hash = x; }, h); await p.waitForTimeout(700); };
   const wide = () => p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   await p.goto(URL + '#/'); await p.evaluate(t => localStorage.setItem('efm2-theme', t), theme); await p.waitForTimeout(1700);
-  ok(!got.length && /your likely mark/.test(await p.textContent('#mkhome')), `${tag} nothing answered: the home card says what to do, no extra file loaded`);
+  await go('#/stats'); ok(!got.length && /your likely mark/.test(await p.textContent('#mkhome')), `${tag} nothing answered: the card of the Progress page says what to do, no extra file loaded`);
   await go('#/mark'); await p.waitForSelector('.mk'); ok((await p.$$('.mk0')).length === 6, `${tag} nothing answered: no mark invented`);
-  await go('#/');
+  await go('#/stats');
   await p.evaluate(s => { localStorage.setItem('efm2-v1', s); localStorage.removeItem('efm2-mark'); }, JSON.stringify(seeded())); await p.reload();
   await p.waitForFunction(() => document.querySelectorAll('#mkhome .mkm').length === 5, null, { timeout: 9000 }).catch(() => { });
   const home = await p.$$eval('#mkhome li', l => l.map(x => x.innerText.replace(/\s+/g, ' ')));
-  ok(home.length === 6 && home.filter(x => /\/ 20/.test(x)).length === 5 && /not enough/.test(home[5]) && await wide() <= 0, `${tag} home: 5 marks, History not enough answers (${home.join(' | ')})`);
+  ok(home.length === 6 && home.filter(x => /\/ 20/.test(x)).length === 5 && /not enough/.test(home[5]) && await wide() <= 0, `${tag} Progress: 5 marks, History not enough answers (${home.join(' | ')})`);
   await (await p.$('#mkhome')).screenshot({ path: `${OUT}/predict-${f}-home.png` });
   await p.click('#mkhome .mkh-t a'); await p.waitForTimeout(700);
   const pg = await p.$$eval('.mk', l => l.map(x => (x.querySelector('.mk-v b') || {}).textContent || '-'));
@@ -84,7 +84,7 @@ async function site(b, dev, theme) {
   await p.reload(); await p.waitForTimeout(1500);
   ok(await p.inputValue('[data-cc="anat3"]') === '15.5', `${tag} the CC mark is kept`);
   await p.click('.fxhow summary'); await p.screenshot({ path: `${OUT}/predict-${f}.png`, fullPage: true });
-  ok(await p.$('.lnav a[href="#/mark"].on, .lnav a[href="#/mark"]'), `${tag} link in the menu`);
+  await p.click(dev ? '#tabmenu' : '#side [data-fly="tools"]'); await p.waitForTimeout(300); ok(await p.$('.lnav a[href="#/mark"]'), `${tag} link in the menu`);
   // a training saves its parts, with the questions never done apart, and moves the mark
   await go('#/final/sem1'); const m0 = await p.textContent('.mkln b');
   await p.click('[data-fx="new"]'); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(300);
