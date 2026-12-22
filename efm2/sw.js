@@ -2,10 +2,10 @@
    Registered by app.js as sw.js?v=<version>. Nothing is downloaded in advance except what the page itself loads
    (the page sends that list once the worker is ready), so the 120 MB of slides are never cached at once. */
 const V = new URL(self.location).searchParams.get('v') || '0';
-const CORE = 'efm2-core', SLIDES = 'efm2-slides-2', FONTS = 'efm2-fonts', MAX_SLIDES = 700;
+const CORE = 'efm2-core', SLIDES = 'efm2-slides-2', FONTS = 'efm2-fonts', AUDIO = 'efm2-audio', MAX_SLIDES = 700;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (![CORE, SLIDES, FONTS].includes(k)) await caches.delete(k);
+  for (const k of await caches.keys()) if (![CORE, SLIDES, FONTS, AUDIO].includes(k)) await caches.delete(k);
   await self.clients.claim();
 })()));
 // one copy per file: a new version (?v=) replaces the old one.
@@ -41,11 +41,22 @@ self.addEventListener('message', e => {
   if (d.t !== 'keep' || !Array.isArray(d.urls)) return;
   e.waitUntil(Promise.all(d.urls.map(async u => {
     try { const url = new URL(u, self.location); if (url.origin !== self.location.origin) return;
+      if (/\/audio\/.*\.mp3$/.test(url.pathname)) return;
       const req = new Request(url.href), name = /\/(?:slides|labels|pics)\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
       if (await fromCache(name, req)) return;
       await keep(name, req, await fetch(req), e); } catch (err) { }
   })));
 });
+// the audio lessons: only those the user has downloaded (audio.js puts them in the cache) play without network.
+// A player asks for a part of the file (Range), and Safari refuses an answer without it: the part is cut out of the saved copy.
+async function audio(req) {
+  let hit = await fromCache(AUDIO, req.url);
+  if (!hit) try { return await fetch(req); } catch (err) { hit = await fromCache(AUDIO, req.url, true); if (!hit) throw err; }   // no network: an older version of the lesson
+  const r = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range') || ''); if (!r || !(r[1] || r[2])) return hit;
+  const b = await hit.blob(), n = b.size, s = r[1] ? +r[1] : Math.max(0, n - r[2]), end = r[1] && r[2] ? Math.min(+r[2], n - 1) : n - 1;
+  if (s > end) return new Response('', { status: 416, headers: { 'Content-Range': `bytes */${n}` } });
+  return new Response(b.slice(s, end + 1), { status: 206, headers: { 'Content-Type': 'audio/mpeg', 'Accept-Ranges': 'bytes', 'Content-Range': `bytes ${s}-${end}/${n}`, 'Content-Length': String(end - s + 1) } });
+}
 self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
@@ -61,6 +72,7 @@ self.addEventListener('fetch', e => {
       .catch(async () => (await fromCache(CORE, new Request(url.origin + url.pathname), true)) || (await fromCache(CORE, new Request(new URL('index.html', self.location).href), true)) || (await fromCache(CORE, new Request(new URL('./', self.location).href), true)) || new Response('Offline', { status: 503 })));
     return;
   }
+  if (/\/audio\/.*\.mp3$/.test(url.pathname)) { e.respondWith(audio(req)); return; }
   const name = /\/(?:slides|labels|pics)\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
   // files with a version (?v=) never change: the saved copy first; without network, an older version of the file is better than nothing
   e.respondWith((async () => {
