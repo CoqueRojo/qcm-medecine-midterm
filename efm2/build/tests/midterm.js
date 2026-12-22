@@ -15,9 +15,10 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
     await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
     await p.addInitScript(() => { const T = Date.parse('2026-12-13T10:00:00+01:00'); const D = Date; Date.now = () => T; });
     await p.goto(URL); await p.waitForTimeout(400); await p.click('#gsign'); await p.waitForTimeout(500);
-    check(dev + ': home banner', await p.isVisible('a.mtb'), await p.textContent('a.mtb').catch(() => ''));
+    await p.click('[data-hm="sem1"]'); await p.waitForTimeout(300);
+    check(dev + ': home link to the midterm', await p.isVisible('.st-a a[href^="#/mt/"]'), await p.textContent('.st-a a[href^="#/mt/"]').catch(() => ''));
     await p.screenshot({ path: `/tmp/mt-home-${dev.replace(/ /g, '')}.png` });
-    await p.click('a.mtb'); await p.waitForTimeout(600);
+    await p.click('.st-a a[href^="#/mt/"]'); await p.waitForTimeout(600);
     const chs = await p.$$eval('li[data-ch]', l => l.map(x => [x.dataset.ch, x.getAttribute('aria-checked')]));
     check(dev + ': only midterm chapters', JSON.stringify(chs.map(x => x[0])) === JSON.stringify(['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'RX', 'C1', 'C2', 'C3']), JSON.stringify(chs));
     check(dev + ': old prof chapter off by default', chs.find(x => x[0] === 'RX')[1] === 'false' && chs.filter(x => x[1] === 'true').length === 10);
@@ -52,7 +53,7 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
   await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
   await p.addInitScript(() => { const T = Date.parse('2026-12-15T09:00:00+01:00'); Date.now = () => T; });
   await p.goto(URL); await p.waitForTimeout(400); await p.click('#gsign'); await p.waitForTimeout(400);
-  check('after the midterm: no banner', !(await p.isVisible('a.mtb[href="#/mt/sem1-mt-dec14"]')));
+  check('after the midterm: no banner', !(await p.isVisible('.st-a a[href^="#/mt/"][href="#/mt/sem1-mt-dec14"]')));
   await b.close();
   console.log(results.every(Boolean) ? 'ALL PASS' : 'SOME FAIL'); process.exit(results.every(Boolean) ? 0 : 1);
 })();

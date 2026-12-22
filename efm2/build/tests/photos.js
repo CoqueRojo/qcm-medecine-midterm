@@ -57,7 +57,7 @@ const saved = p => p.evaluate(() => (JSON.parse(localStorage.getItem('efm2-v1'))
 
   // 3. all mixed, and by part
   await go(p, '#/photos'); check('mixed page: all the pictures', (await p.textContent('.dpc-top')).includes(`Picture 1 of ${PICS.length}`), PICS.length);
-  check('the menu has the page', !!(await p.$('.lnav a[href="#/photos"]')));
+  await p.click('#side [data-fly="tools"]'); check('the menu has the page', !!(await p.$('.lnav a[href="#/photos"]'))); await p.keyboard.press('Escape');
   await p.click('.dpc-c[href="#/photos/end"]'); await p.waitForTimeout(500);
   const e = PICS.filter(x => x.ch.some(c => c.startsWith('sem1-end-'))).length;
   check('one part only', (await p.textContent('.dpc-top')).includes(`Picture 1 of ${e}`), e);

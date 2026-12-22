@@ -30,11 +30,11 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const b = await chromium.launch();
   // ---- 1. a new account on 17 Dec: a plan across the modules ----
   const pc = await device(b, 'PC', '2026-12-17T09:00:00+01:00');
-  await pc.goto(URL + '#/'); await pc.waitForTimeout(1500);
+  await pc.goto(URL + '#/stats'); await pc.waitForTimeout(1500);
   const r1 = await rows(pc), h1 = await head(pc);
   console.log('  17 Dec plan:', h1, '|', r1.map(r => r.mod + ' ' + r.code + ' ' + r.n).join(', '));
   const tot1 = +/(\d+) questions/.exec(h1)[1];
-  check('17 Dec: Today card on the home page', r1.length >= 3 && tot1 > 0 && /questions in \d+ chapter/.test(h1), h1);
+  check('17 Dec: Today card on the Progress page', r1.length >= 3 && tot1 > 0 && /questions in \d+ chapter/.test(h1), h1);
   check('17 Dec: the 5 modules with an exam ahead get a share', new Set(r1.map(r => r.mod)).size === 5, [...new Set(r1.map(r => r.mod))].join(', '));
   check('17 Dec: the total is the sum of the rows', tot1 === r1.reduce((a, r) => a + +/(\d+) q/.exec(r.n)[1], 0));
   const allNeeds = await pc.evaluate(() => EFM2._t.needs());
@@ -50,7 +50,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const meta = await pc.textContent('.qmeta').catch(() => ''), total = await pc.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess')).ids.length);
   check('Start opens the first planned chapter', meta.includes(r1[0].code) && total === +/(\d+) q/.exec(r1[0].n)[1], meta.slice(0, 60) + ' / ' + total);
   for (let i = 0; i < 3; i++) { await pc.click('.opt >> nth=0'); await pc.click('[data-check]'); await pc.waitForTimeout(120); const nx = await pc.$('[data-next]'); if (nx) { await nx.click(); await pc.waitForTimeout(120); } }
-  await pc.evaluate(() => location.hash = '#/'); await pc.waitForTimeout(700);
+  await pc.evaluate(() => location.hash = '#/stats'); await pc.waitForTimeout(700);
   const r2 = await rows(pc), h2 = await head(pc), s2 = await pc.textContent('#today .dp-s');
   check('after 3 answers: the row reads 3/n', r2[0].n.startsWith('3/'), r2[0].n);
   check('after 3 answers: the goal did not move', h2 === h1 && /3 done/.test(s2), h2 + ' · ' + s2);
@@ -58,7 +58,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
 
   // ---- 3. another device the same day: the same plan ----
   const tab = await device(b, 'iPad', '2026-12-17T15:00:00+01:00', 'iPad (gen 7)');
-  await tab.goto(URL + '#/'); await tab.waitForTimeout(1600);
+  await tab.goto(URL + '#/stats'); await tab.waitForTimeout(1600);
   const r3 = await rows(tab);
   check('iPad, same day: same plan as the PC', JSON.stringify(r3.map(r => r.code)) === JSON.stringify(r1.map(r => r.code)) && r3[0].n.startsWith('3/'), r3.map(r => r.code + ' ' + r.n).join(', '));
   check('iPad: nothing wider than the screen', (await wide(tab)) <= 0);
@@ -66,13 +66,13 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
 
   // ---- 4. the next morning: a new plan ----
   const pc2 = await device(b, 'PC next day', '2026-12-18T08:00:00+01:00');
-  await pc2.goto(URL + '#/'); await pc2.waitForTimeout(1600);
+  await pc2.goto(URL + '#/stats'); await pc2.waitForTimeout(1600);
   check('next morning: a new plan for 18 Dec', plan().d === '2026-12-18' && (await rows(pc2)).length > 0, plan().d);
 
   // ---- 5. the day before Anatomy 3: every Anatomy 3 chapter not in memory is in the plan ----
   STORE = {};
   const ph = await device(b, 'iPhone', '2027-01-03T09:00:00+01:00', 'iPhone 13');
-  await ph.goto(URL + '#/'); await ph.waitForTimeout(1600);
+  await ph.goto(URL + '#/stats'); await ph.waitForTimeout(1600);
   const r5 = await rows(ph), a35 = r5.filter(r => r.mod === 'Anatomy 3');
   const nA3 = await ph.evaluate(() => EFM2._t.needs().filter(x => x.m === 'anat3' && x.need >= .5).length);
   check('3 Jan: Anatomy 3 takes the whole of what is left (every chapter with prof questions)', a35.length > 20 && a35.length === nA3, a35.length + ' of ' + nA3 + ' chapters');
@@ -81,7 +81,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const card = await ph.$('#today'); if (card) await card.screenshot({ path: `${SHOTS}/plan-card-iphone.png` });
   // after the Anatomy 3 exam (4 Jan, 14:00): no more Anatomy 3
   const ph2 = await device(b, 'iPhone 4 Jan', '2027-01-04T14:00:00+01:00', 'iPhone 13');
-  STORE = {}; await ph2.goto(URL + '#/'); await ph2.waitForTimeout(1600);
+  STORE = {}; await ph2.goto(URL + '#/stats'); await ph2.waitForTimeout(1600);
   const r6 = await rows(ph2);
   check('4 Jan after the exam: Anatomy 3 left out, Vital Functions first', !r6.some(r => r.mod === 'Anatomy 3') && r6[0].mod === 'Vital F. & FA', r6.slice(0, 3).map(r => r.mod + ' ' + r.code).join(', '));
 

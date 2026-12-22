@@ -32,6 +32,7 @@ const EFM2 = (() => {
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
+  const HOME = window.EFM2HOME;   // the home page (home.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
@@ -49,7 +50,7 @@ const EFM2 = (() => {
     if (SESS && (typeof SESS !== 'object' || !Array.isArray(SESS.ids))) SESS = null;
     if (SESS) { SESS.perm = SESS.perm || {}; SESS.sel = SESS.sel || {}; SESS.chk = SESS.chk || {}; SESS.i = Math.min(Math.max(0, +SESS.i || 0), Math.max(0, SESS.ids.length - 1)); }
     if (!S.q || typeof S.q !== 'object') S.q = {}; if (!Array.isArray(S.ex)) S.ex = []; if (!S.pref || typeof S.pref !== 'object') S.pref = {};
-    try { localStorage.removeItem('efm2-sync'); } catch (e) { }   // the old jsonblob sync code (page removed on 17 Dec 2026)
+    try { ['efm2-sync', 'efm2-admin', 'efm2-hmore'].forEach(k => localStorage.removeItem(k)); } catch (e) { }   // keys of older versions
   }
   let _ac = null, _acAt = 0;
   // one account save soon: an earlier one already planned is kept, a later one is brought forward
@@ -74,7 +75,8 @@ const EFM2 = (() => {
   const $ = s => document.querySelector(s);
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const daysLeft = d => Math.ceil((new Date(d) - Date.now()) / 864e5);
+  // calendar days in Casablanca: 0 all along the day of the exam, the same number on every page
+  const daysLeft = d => dayGap(dayKey(Date.now()), dayKey(d));
   // date formats in Casablanca time: one Intl formatter each, made once (making one at every call was slow on phones)
   const _fmtC = {};
   const casa = (o, t) => { const k = JSON.stringify(o); return (_fmtC[k] || (_fmtC[k] = new Intl.DateTimeFormat('en-GB', Object.assign({ timeZone: 'Africa/Casablanca' }, o)))).format(typeof t === 'string' ? Date.parse(t) : +t); };
@@ -331,15 +333,14 @@ const EFM2 = (() => {
     // the strip scrolls sideways on a phone: it can be reached and scrolled with the keyboard too
     return `<div class="strip" tabindex="0" role="region" aria-label="Exam calendar, scroll sideways"><svg viewBox="0 0 ${W} 166" role="img" aria-label="Exam calendar, January 2027"><g class="grid">${ticks}</g><path class="trace${anim ? ' draw' : ''}" d="${path}" pathLength="1"/>${lab}</svg></div>`;
   }
-  function monitor(anim, user, short) {
+  function monitor(anim) {
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
-    const first = user && user.name ? user.name.split(' ')[0] : '';
-    return `<section class="monitor${short ? ' short' : ''}">
-      <div class="mon-top"><div>${short ? '' : '<p class="mon-k">Semester 3, 2026-27</p>'}
-        <h1>${first ? 'Hello ' + esc(first) + '.' : 'EFM2 revision'}</h1>
+    return `<section class="monitor">
+      <div class="mon-top"><div><p class="mon-k">Semester 3, 2026-27</p>
+        <h1>EFM2 revision</h1>
         <p class="mon-sub">Your course summaries and the profs' exam questions, for the January 2027 exams.</p></div>
         ${nx ? `<div class="vital"><span class="v-n">${daysLeft(nx.date)}</span><span class="v-l">days to<br>${esc(nx.title)}</span></div>` : ''}</div>
-      ${short ? '' : ecgStrip(anim)}
+      ${ecgStrip(anim)}
     </section>`;
   }
 
@@ -401,41 +402,30 @@ const EFM2 = (() => {
     };
   }
 
-  // home, short (SAM, 17 Dec 2026): where I stopped, today's plan and the daily goal; the rest folds away
-  function home() {
-    setNav('home'); crumbs([]);
-    let h = monitor(!SEEN, USER, true);
-    if (SESS && !SESS.done && DATA[SESS.mod]) {
-      h += `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}${lastWhen()}</span></span><span class="go">Continue</span></a>`;
-    } else if (SESS && SESS.done && DATA[SESS.mod]) {
-      const n = SESS.mode === 'exam' ? SESS.ids.length : SESS.ids.filter(x => SESS.chk[x]).length;
-      const p = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && QBY[x]).reduce((t, x) => t + points(QBY[x], SESS.perm[x] || [], SESS.sel[x] || []), 0);
-      h += `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
-    }
-    h += todayCard() + calLine() + goalCard();
-    const nf = MODS.find(m => daysLeft(m.date) >= 0 && DATA[m.id] && FIN.CFG[m.id]);
-    if (nf) h += finLink(nf.id, true);
-    h += markCard();
-    for (const mt of liveMidterms()) h += mtBanner(mt);
-    let more = '';
-    // a small reading of the vitals, which opens the Progress page
-    const v = vit(Object.values(DATA).flatMap(m => m.q.filter(q => q.cat !== 'other')));
-    if (v.ans) {
-      const last = answerLog().slice(-32).map(x => x[2]);
-      more += `<a class="pulse" href="#/stats"><span class="pl-n">${v.mem}<small>%</small></span><span class="pl-t"><b>in memory</b><span>${v.due ? `${v.due} answer${v.due > 1 ? 's are' : ' is'} fading. Open Progress to treat them` : 'Nothing is fading. Open Progress'}</span></span><span class="pl-s" aria-hidden="true">${rhythm(last.concat(Array(Math.max(0, 32 - last.length)).fill(null)), { h: 44 })}</span></a>`;
-    }
-    const nx = MODS.find(m => daysLeft(m.date) >= 0 && DATA[m.id]);
-    const top = nx ? asked(nx.id).slice(0, 3) : [];
-    if (top.length) more += `<section class="hotm"><div class="hot-h"><h2>Most asked in ${esc(nx.title)}</h2><a href="#/radar/${nx.id}">Every module</a></div><ol class="radl">${top.map(r => askedRow(nx.id, r, top[0].n)).join('')}</ol></section>`;
-    let open = false; try { open = localStorage.getItem('efm2-hmore') === '1'; } catch (e) { }
-    h += `<details class="hmore" id="hmore"${open ? ' open' : ''}><summary><b>More</b><span>Exam calendar${v.ans ? ', memory' : ''}${top.length ? ', most asked' : ''}, every chapter at a glance</span></summary>
-      <section class="monitor mon-cal">${ecgStrip(!SEEN && open)}</section>${more}${board()}</details>`;
-    SEEN = true;
-    $('#app').innerHTML = h;
-    document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => planGo(+b.dataset.plan));
-    const hmo = $('#hmore'); hmo.addEventListener('toggle', () => { try { localStorage.setItem('efm2-hmore', hmo.open ? '1' : '0'); } catch (e) { } });
-    $('#goalsel').onchange = e => { S.gl = { n: +e.target.value, t: Date.now() }; save(); home(); };
-    markFresh();
+  // the home page is in home.js (SAM, 22 Dec 2026); the plan of the day, the goal and the marks are on the Progress page
+  function home() { setNav('home'); crumbs([]); HOME.view(); SEEN = true; }
+  // the QCM in progress, or the last one done
+  function resumeHtml() {
+    if (!SESS || !DATA[SESS.mod]) return '';
+    if (!SESS.done) return `<a class="resume" href="#/q"><span><b>Continue where you stopped</b><span>${esc(SESS.title)}, question ${SESS.i + 1} of ${SESS.ids.length}${lastWhen()}</span></span><span class="go">Continue</span></a>`;
+    const n = SESS.mode === 'exam' ? SESS.ids.length : SESS.ids.filter(x => SESS.chk[x]).length;
+    const p = SESS.ids.filter(x => (SESS.mode === 'exam' || SESS.chk[x]) && QBY[x]).reduce((t, x) => t + points(QBY[x], SESS.perm[x] || [], SESS.sel[x] || []), 0);
+    return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
+  }
+  // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
+  const PAGES = [['#/final', 'final', 'Final exam training'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+    ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
+  // what trains one module, beside its chapters
+  function modTools(mid) {
+    const l = [];
+    if (FIN.CFG[mid]) l.push(['#/final/' + mid, 'final', 'Final exam training']);
+    for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short]);
+    if (eveOf(mid).length) l.push(['#/eve/' + mid, 'eve', 'Morning sheet']);
+    if (LAB.has(mid)) l.push(['#/lab/' + mid, 'lab', 'Label the diagrams']);
+    if (mid === PICMOD) l.push(['#/photos', 'photos', 'Describe the picture']);
+    if ((SHEETS[mid] || []).length) l.push(['#/sheet/' + mid, 'sheet', 'Formulas and normal values']);
+    if (asked(mid).length) l.push(['#/radar/' + mid, 'hot', 'Most asked']);
+    return l;
   }
 
   function lastWhen() {
@@ -1252,7 +1242,7 @@ const EFM2 = (() => {
     const x = markOf(mid); if (!x.ok) return '';
     return `<a class="mkln" href="#/mark/${mid}"><span>Predicted mark for the final, if it was today</span><b>${x.mark} / 20</b></a>`;
   }
-  // the home card: the last marks known, one line a module
+  // the card of the Progress page: the last marks known, one line a module
   function markCard() {
     if (!PRE) return '';
     const c = mkRead(), l = mkLive(); if (!l.length) return '';
@@ -1261,17 +1251,18 @@ const EFM2 = (() => {
       ${some ? `<ul>${l.map(mm => { const x = c[mm.id] || {}; return `<li><a href="#/mark/${mm.id}"><span>${esc(mm.short)}</span>${x.v != null ? mkMeter(x.v, x.lo, x.hi) + `<b>${x.v}<small> / 20</small></b>` : '<em>not enough answers yet</em>'}</a></li>`; }).join('')}</ul><p class="small">If the exams were today. The band is the likely range.</p>`
         : '<p class="small">Answer questions or take a final exam training, and your likely mark in each module shows here.</p>'}</section>`;
   }
-  // answers newer than the marks shown (this device or another): worked out again once the home page is drawn
+  // answers newer than the marks shown (this device or another): worked out again once the page is drawn
   function markFresh() {
-    if (!PRE || !$('#mkhome')) return;
+    const on = () => $('#mkhome') || $('#hmstage');
+    if (!PRE || !on()) return;
     const c = mkRead(), n = Object.values(S.q).filter(r => r && r.a); if (!n.length && !S.ex.length) return;
     const last = Math.max(+S.r0 || 0, ...S.ex.map(e => e.t || 0), n.reduce((t, r) => Math.max(t, r.t || 0), 0)), day = dayKey(Date.now());
     const old = mkLive().filter(mm => { const x = c[mm.id]; return !x || x.t <= last || dayKey(x.t) !== day; });
     if (!old.length) return;
     setTimeout(async () => {
-      for (const mm of old) { if (!$('#mkhome')) return; try { await needMod(mm.id); } catch (e) { return; } }   // offline: the last marks stay
-      const el = $('#mkhome'); if (!el) return;
-      old.forEach(mm => markOf(mm.id)); el.outerHTML = markCard();
+      for (const mm of old) { if (!on()) return; try { await needMod(mm.id); } catch (e) { return; } }   // offline: the last marks stay
+      if (!on()) return;
+      old.forEach(mm => markOf(mm.id)); const el = $('#mkhome'); if (el) el.outerHTML = markCard(); else HOME.marks();
     }, 1200);
   }
   const mkCC = mid => { const x = (S.cc || {})[mid]; return x && x.v != null && x.v >= 0 && x.v <= 20 ? +x.v : null; };
@@ -2255,6 +2246,7 @@ const EFM2 = (() => {
       <div class="st-strip">${last.length ? rhythm(last.map(x => x[2]).concat(Array(Math.max(0, 48 - last.length)).fill(null)), { h: 84 }) : rhythm(Array(48).fill(null), { h: 84 })}</div>
       <p class="st-cap">${last.length ? `Your last ${last.length} answers. A tall beat is a right answer, a dip is a mistake.` : 'Each answer will draw one beat here.'}</p>
     </section>`;
+    h += markCard();
     // triage
     const tri = triage().slice(0, 5);
     if (tri.length) {
@@ -2283,7 +2275,8 @@ const EFM2 = (() => {
         <div class="skw">${bars}</div>${ex.length ? `<p class="bex">Exam mode: ${ex.map(e => `<span title="${new Date(e.t).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })}">${fp(e.p != null ? e.p : e.ok)}/${e.n}</span>`).join(' → ')}</p>` : ''}</article>`;
     }
     h += `</section>`;
-    h += examsHtml();
+    h += `<details class="hmore" id="hmore"><summary><b>Every chapter</b><span>One square per chapter: questions done, summaries read</span></summary>${board()}</details>`;
+    h += examsHtml() + todayCard() + goalCard();
     // display + reset
     const tp = themePref();
     h += `<section class="setts"><div class="sec-h"><h2>Display</h2></div>
@@ -2294,6 +2287,9 @@ const EFM2 = (() => {
       ${USER && USER.uid ? `<p class="small">The owner of the site can see your name, when you are online and your progress (questions done, points, time). Your CC marks are not shown to them.</p>` : ''}</section>`;
     $('#app').innerHTML = h;
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
+    document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => planGo(+b.dataset.plan));
+    $('#goalsel').onchange = e => { S.gl = { n: +e.target.value, t: Date.now() }; save(); const y = window.scrollY; stats(); window.scrollTo(0, y); };
+    markFresh();
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
     const ib = $('#instbtn'); if (ib) ib.onclick = () => { const e = _install; _install = null; e.prompt(); e.userChoice.finally(() => route()); };
     const b = $('#reset');
@@ -2525,7 +2521,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', online: 'Who is online', people: "Everyone's progress" }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
@@ -2557,115 +2553,105 @@ const EFM2 = (() => {
   function pingSoon() { clearTimeout(PR.t); PR.t = setTimeout(() => ping(), Math.max(1500, 30000 - (Date.now() - PR.last))); }
   setInterval(() => { if (Date.now() - PR.last > 50000) ping(); }, 60000);
   addEventListener('pagehide', () => ping(true));
-  const isAdmin = () => { try { return !!(USER && USER.uid && localStorage.getItem('efm2-admin') === USER.uid); } catch (e) { return false; } };
-
-  /* ---------- the menu on the left: every part of the site, docked on computers, a drawer on phones and tablets ---------- */
-  const SI = {
-    home: '<path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/>',
-    play: '<circle cx="12" cy="12" r="8.5"/><path d="M10.2 8.8v6.4l5-3.2z"/>',
-    grid: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9.3 10v10M14.7 10v10M4 15h16M8.5 3v4M15.5 3v4"/>',
-    cal: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2.5M13.5 14H16M8 17h2.5"/>',
-    hot: '<path d="M12 3.5c.6 3.2 4.8 5.2 4.8 10a4.8 4.8 0 0 1-9.6 0c0-2.2 1-3.6 2.2-4.8.2 1.6 1 2.6 2 3 0-2.6-.6-5.2.6-8.2z"/>',
-    chart: '<path d="M4 19.5h16M7 16v-4M11 16V7M15 16v-6M19 16V9"/>',
-    mark: '<path d="M4 16.5a8 8 0 1 1 16 0M12 16.5l3.6-5"/><circle cx="12" cy="16.5" r="1.3"/>',
-    cards: '<rect x="4" y="7" width="12" height="13" rx="1.8"/><path d="M8 4h10.2A1.8 1.8 0 0 1 20 5.8V17"/>',
-    star: '<path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2l-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/>',
-    sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/>',
-    tag: '<path d="M3.5 5.5h9v6h-9zM12.5 8.5h4l4 4M6 8.5h4"/><circle cx="17.5" cy="16.5" r="3.5"/>',
-    people: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c.4-3.6 2.8-5.4 6-5.4s5.6 1.8 6 5.4M15.5 5.6a3.2 3.2 0 0 1 0 5.8M17.5 14.2c2 .7 3.2 2.3 3.5 4.8"/>',
-    eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
-  };
-  const sic = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SI[k]}</svg>`;
-  const SIDE_OPEN = new Set();   // modules the person opened in the menu
-  const wideMQ = window.matchMedia ? matchMedia('(min-width:1100px)') : { matches: false };
-  const docked = () => wideMQ.matches && !document.body.classList.contains('side-off') && !document.body.classList.contains('with-course') && !document.body.classList.contains('evfocus');
-  function sideHtml() {
-    const nx = MODS.find(m => daysLeft(m.date) >= 0);
-    const n = (x, cls) => x ? `<small class="${cls || ''}">${x}</small>` : '';
-    let h = `<div class="side-h"><a class="brand" href="#/"><b>EFM2</b></a><button class="side-x" id="sidex" type="button" aria-label="Close the menu">×</button></div>
-      <nav class="side-main" aria-label="Main">
-      <a href="#/">${sic('home')}<span>Home</span></a>`;
-    if (SESS && DATA[SESS.mod] && SESS.ids && SESS.ids.length) h += `<a href="#/q" class="side-cont">${sic('play')}<span>${SESS.done ? 'Last QCM' : 'Continue my QCM'}</span>${n(SESS.done ? 'done' : (SESS.i + 1) + '/' + SESS.ids.length)}</a>`;
-    const cl = S.cal && Array.isArray(S.cal.it) ? calRead().rows.filter(x => x.late).length : 0;
-    h += `<a href="#/cal">${sic('grid')}<span>Revision calendar</span>${n(cl ? cl + ' late' : '', 'lt')}</a>
-      <a href="#/final">${sic('play')}<span>Final exam training</span></a>
-      <a href="#/lab">${sic('tag')}<span>Label the diagrams</span></a>
-      <a href="#/mark">${sic('mark')}<span>My predicted marks</span></a>
-      <a href="#/dates">${sic('cal')}<span>Exam dates</span>${n(nx ? daysLeft(nx.date) + ' d' : '', 'cd')}</a>
-      <a href="#/radar">${sic('hot')}<span>Most asked in exams</span></a>
-      <a href="#/eve">${sic('sun')}<span>Morning sheet</span>${n(nx && eveOf(nx.id).length ? esc(nx.short) : '')}</a>
-      <a href="#/cards">${sic('cards')}<span>Cards due today</span>${n(dueCards().length || '')}</a>
-      <a href="#/fav">${sic('star')}<span>My favourites</span>${n(Object.values(S.q).filter(r => r && r.s).length + favList('').length || '')}</a>
-      <a href="#/stats">${sic('chart')}<span>My progress</span></a>${isAdmin() ? `
-      <a href="#/online">${sic('eye')}<span>Who is online</span>${n(ONL.n || '', 'cd')}</a>
-      <a href="#/people">${sic('people')}<span>Everyone's progress</span></a>` : ''}</nav>
-      <p class="side-k">Modules, in exam order</p>`;
-    // the module of the page shown opens in the menu
-    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs);
-    const cur = ((/^#\/(?:s3|radar|m|final|lab)\/([^/]+)/.exec(hs) || [])[1]) || (hs.startsWith('#/photos') ? PICMOD : '') || (hs.startsWith('#/q') && SESS ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
-    for (const mm of MODS) {
-      const m = DATA[mm.id], dl = daysLeft(mm.date), when = `${fmtDM(mm.date)}`;
-      const head = `<i class="dot"></i><span>${esc(mm.title)}</span><em>${when}</em>`;
-      if (!m) { h += `<div class="side-m off" style="--mc:${tc(mm.color)}"><div class="side-mh">${head}</div></div>`; continue; }
-      let body = m.subs.length > 1 ? `<a class="side-all" href="#/s3/${mm.id}">All of ${esc(mm.short)}<small>${dl > 0 ? dl + ' days left' : dl === 0 ? 'today' : 'done'}</small></a>` : '';
-      if (FIN.CFG[mm.id]) body += `<a class="side-all side-fx" href="#/final/${mm.id}">Final exam training${n(finAny(mm.id).length ? finAny(mm.id).length + ' done' : '')}</a>`;
-      if (mm.id === PICMOD) body += `<a class="side-all" href="#/photos">Describe the picture${n(Object.keys(S.pic || {}).length ? Object.keys(S.pic).length + ' done' : '')}</a>`;
-      if (eveOf(mm.id).length) body += `<a class="side-all" href="#/eve/${mm.id}">The morning sheet</a>`;
-      if (LAB.has(mm.id)) body += `<a class="side-all" href="#/lab/${mm.id}">Label the diagrams</a>`;
-      if ((SHEETS[mm.id] || []).length) body += `<a class="side-all" href="#/sheet/${mm.id}">Formulas and normal values</a>`;
-      for (const s of m.subs) {
-        const base = subLink(mm.id, s.id), chs = m.chapters.filter(c => c.sub === s.id);
-        const nsum = chs.filter(c => chReady(mm.id, s.id, c.id)).length, nq = m.q.filter(q => q.sub === s.id && q.cat !== 'other').length;
-        const ng = m.gq.filter(q => q.sub === s.id).length, nc = new Set(m.cq.filter(q => q.sub === s.id).map(q => q.case)).size, nt = new Set((m.tq || []).filter(q => q.sub === s.id && q.tdc).map(q => q.tdc)).size;
-        const fin = finSub(mm.id, s.id);
-        body += `<div class="side-s" style="--sc:${tc(s.color || mm.color)}"><a class="side-st" href="${base}">${esc(s.title)}</a>
-          ${fin ? `<a class="side-fin" href="#/mt/${fin.id}">On the final${n(fin.chs.length + ' ch.')}</a>` : ''}
-          ${nsum ? `<a href="${base}/summary">Course summary${n(nsum + ' ch.')}</a>` : ''}
-          ${nq ? `<a href="${base}/exam">Prof questions${n(nq)}</a>` : ''}
-          ${ng ? `<a href="${base}/practice">AI questions${n(ng)}</a>` : ''}
-          ${nc ? `<a href="${base}/cases">Clinical cases${n(nc)}</a>` : ''}
-          ${nt ? `<a href="${base}/td">TD cases${n(nt)}</a>` : ''}</div>`;
-      }
-      const open = SIDE_OPEN.has(mm.id) || cur === mm.id;
-      h += `<details class="side-m${nx && nx.id === mm.id ? ' next' : ''}" data-m="${mm.id}" style="--mc:${tc(mm.color)}"${open ? ' open' : ''}><summary class="side-mh">${head}</summary><div class="side-mb">${body}</div></details>`;
-    }
-    return h + `<button class="side-theme" id="sidetheme" type="button" aria-pressed="${DARK ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Dark mode</span><i class="sw2" aria-hidden="true"></i></button>
-      <button class="side-theme" id="sidesw" type="button" aria-pressed="${window.EFM2SW && EFM2SW.shown() ? 'true' : 'false'}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V10M10 3.5h4M12 3.5v3"/></svg><span>Stopwatch</span><i class="sw2" aria-hidden="true"></i></button>
-      <button class="side-theme" id="sidegl" type="button" aria-pressed="${window.EFM2GL && EFM2GL.on() ? 'true' : 'false'}" title="Point at a medical word, or tap it on a phone: simple English and French"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v15H7.5A2.5 2.5 0 0 0 5 20.5zM5 20.5A2.5 2.5 0 0 0 7.5 21H19v-3M9 7.5h6M9 11h4"/></svg><span>Word definitions</span><i class="sw2" aria-hidden="true"></i></button>
-      <p class="side-foot">Every exam is at 11:00, Casablanca time.</p>`;
+  /* the owner's pages (who is online, everyone's progress) have no link anywhere on the site (SAM, 22 Dec 2026). They open on a
+     device once its private link #/desk/<key> was opened there; without it #/online and #/people show the home page. Only the
+     SHA-256 of the key is here, because this file is public. The lists themselves are protected by the Firestore rules, not by this. */
+  const DESK = '98f05317e6f77ca9d90950228a7338c72997d3f445cf12ef8860e6a930f22b7c';
+  const deskOk = () => { try { return !!(USER && USER.uid && localStorage.getItem('efm2-desk') === USER.uid); } catch (e) { return false; } };
+  async function deskOpen(key) {
+    let ok = false;
+    try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key || '')); ok = [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('') === DESK; } catch (e) { }
+    if (!/^#\/desk/.test(location.hash)) return;
+    if (ok && USER && USER.uid) { try { localStorage.setItem('efm2-desk', USER.uid); } catch (e) { } }
+    location.replace(ok && USER && USER.uid ? '#/online' : '#/');
   }
-  // the link of the page shown: the longest menu link the address starts with
+
+  /* ---------- the menu on the left (SAM, 22 Dec 2026: icons, much less text) ----------
+     A rail of icons: the main pages, the six modules, the settings. A module, Tools or Settings opens a panel beside the rail.
+     Docked from 761 px; on phones the rail and its panel come together as a drawer. Only the panel open is worked out. */
+  const sic = k => EFM2IC(k);
+  let FLY = null;   // the panel open: null, 'tools', 'set' or a module
+  const RAIL = { anat3: 'Anatomy', vf: 'Vital', phy2: 'Physio', sem1: 'Semio', bioc: 'Biochem', hist: 'History' };
+  const wideMQ = window.matchMedia ? matchMedia('(min-width:761px)') : { matches: false };
+  const docked = () => wideMQ.matches && !document.body.classList.contains('side-off') && !document.body.classList.contains('with-course') && !document.body.classList.contains('evfocus');
+  // the module of the page shown
+  function curMod() {
+    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs), m = (/^#\/(?:s3|radar|m|final|lab|eve|sheet|mark)\/([^/]+)/.exec(hs) || [])[1];
+    return (m && DATA[m] ? m : '') || (hs.startsWith('#/photos') ? PICMOD : '') || (hs.startsWith('#/q') && SESS && DATA[SESS.mod] ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
+  }
+  function railHtml() {
+    const hs = location.hash || '#/', cur = curMod(), late = S.cal && Array.isArray(S.cal.it) ? calRead().rows.filter(x => x.late).length : 0, due = dueCards().length;
+    const on = x => x ? ' class="on"' : '', dot = (n, t) => n ? `<i class="rdot" title="${n} ${t}"><span class="vh">${n} ${t}</span></i>` : '';
+    const link = (h, k, t, act, more) => `<a href="${h}"${on(act)}${act ? ' aria-current="page"' : ''}>${sic(k)}<span>${t}</span>${more || ''}</a>`;
+    const btn = (id, k, t, act, more, st, full) => `<button type="button" data-fly="${id}" aria-expanded="${FLY === id}" aria-controls="fly"${on(act)}${st ? ` style="${st}"` : ''}${full ? ` title="${esc(full)}"` : ''}>${sic(k)}<span>${t}</span>${more || ''}</button>`;
+    const tool = !cur && PAGES.some(([h]) => hs === h || hs.startsWith(h + '/'));
+    const live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod] && !hs.startsWith('#/q');
+    return `<nav class="rail" aria-label="Main"><button class="side-x" id="sidex" type="button" aria-label="Close the menu">×</button>
+      ${live ? `<a href="#/q" class="side-cont" title="Continue my QCM, question ${SESS.i + 1} of ${SESS.ids.length}">${sic('play')}<span>Continue</span></a>` : ''}
+      ${link('#/', 'home', 'Home', hs === '#/' || hs === '#')}
+      ${link('#/cal', 'cal', 'Calendar', hs.startsWith('#/cal'), dot(late, 'late'))}
+      ${btn('tools', 'tools', 'Tools', tool, dot(due, 'cards due'))}
+      ${link('#/stats', 'chart', 'Progress', hs.startsWith('#/stats'))}
+      <hr>${MODS.filter(mm => DATA[mm.id]).map(mm => btn(mm.id, mm.id, RAIL[mm.id] || esc(mm.short), cur === mm.id, '', `--mc:${tc(mm.color)}`, `${mm.title}, exam ${fmtDM(mm.date)}`)).join('')}
+      <hr>${btn('set', 'gear', 'Settings')}</nav>`;
+  }
+  function flyHtml() {
+    if (!FLY) return '';
+    if (FLY === 'tools') {
+      const n = { '#/cards': dueCards().length, '#/fav': Object.values(S.q).filter(r => r && r.s).length + favList('').length };
+      return `<h2>Tools</h2><div class="ftiles">${PAGES.map(([h, k, t]) => `<a href="${h}">${sic(k)}<span>${t}</span>${n[h] ? `<small>${n[h]}</small>` : ''}</a>`).join('')}</div>`;
+    }
+    if (FLY === 'set') {
+      const sw = (id, k, t, v, tip) => `<button class="side-theme" id="${id}" type="button" aria-pressed="${v ? 'true' : 'false'}"${tip ? ` title="${tip}"` : ''}>${sic(k)}<span>${t}</span><i class="sw2" aria-hidden="true"></i></button>`;
+      return `<h2>Settings</h2>${sw('sidetheme', 'moon', 'Dark mode', DARK)}${sw('sidesw', 'timer', 'Stopwatch', window.EFM2SW && EFM2SW.shown())}${sw('sidegl', 'words', 'Word definitions', window.EFM2GL && EFM2GL.on(), 'Point at a medical word, or tap it on a phone: simple English and French')}`;
+    }
+    const mm = modMeta(FLY), m = DATA[FLY]; if (!m) return '';
+    const kinds = (s, base) => {
+      const chs = m.chapters.filter(c => c.sub === s.id), nt = (m.tq || []).some(q => q.sub === s.id && q.tdc);
+      return [[chs.some(c => chReady(mm.id, s.id, c.id)), '/summary', 'book', 'Course', 'Course summary'], [m.q.some(q => q.sub === s.id && q.cat !== 'other'), '/exam', 'prof', 'Prof', 'Prof questions'],
+        [m.gq.some(q => q.sub === s.id), '/practice', 'ai', 'AI', 'AI questions'], [m.cq.some(q => q.sub === s.id), '/cases', 'cases', 'Cases', 'Clinical cases'], [nt, '/td', 'td', 'TD', 'TD cases']]
+        .filter(x => x[0]).map(([, u, k, t, full]) => `<a href="${base + u}" aria-label="${esc(s.title)}: ${full}" title="${full}">${sic(k)}<span>${t}</span></a>`).join('');
+    };
+    return `<h2 style="--mc:${tc(mm.color)}"><a href="#/s3/${mm.id}">${esc(mm.title)}</a><small>${fmtDate(mm.date)}</small></h2>
+      ${m.subs.map(s => `<div class="fs" style="--sc:${tc(s.color || mm.color)}">${m.subs.length > 1 ? `<a class="side-st" href="${subLink(mm.id, s.id)}">${sic('s-' + s.id)}<span>${esc(s.title)}</span></a>` : ''}<div class="fk">${kinds(s, subLink(mm.id, s.id))}</div></div>`).join('')}
+      <div class="ft">${modTools(mm.id).map(([h, k, t]) => `<a href="${h}"${h.startsWith('#/mt/') ? ' class="side-fin"' : ''}>${sic(k)}<span>${esc(t)}</span></a>`).join('')}</div>`;
+  }
+  // the link of the page shown, in the panel: the longest one the address starts with
   function sideMark(el) {
-    const hs = location.hash || '#/';
-    let best = null, bl = 0;
-    el.querySelectorAll('a[href^="#/"]').forEach(a => {
-      const x = a.getAttribute('href'); a.classList.remove('on'); a.removeAttribute('aria-current');
-      const hit = x === '#/' ? hs === '#/' || hs === '#' : hs === x || hs.startsWith(x + '/');
-      if (hit && x.length > bl && !a.closest('.side-h')) { best = a; bl = x.length; }
-    });
+    const hs = location.hash || '#/'; let best = null, bl = 0;
+    el.querySelectorAll('a[href^="#/"]').forEach(a => { const x = a.getAttribute('href'); if ((hs === x || hs.startsWith(x + '/')) && x.length > bl) { best = a; bl = x.length; } });
     if (best) { best.classList.add('on'); best.setAttribute('aria-current', 'page'); }
   }
   function sideNav() {
     const el = $('#side'); if (!el) return;
-    const top = el.scrollTop;
-    el.innerHTML = sideHtml();
-    sideMark(el);
-    el.scrollTop = top;
-    // only what the person opens or closes is remembered (the module of the page opens by itself)
-    el.querySelectorAll('details.side-m>summary').forEach(sm => sm.addEventListener('click', () => { const d = sm.parentNode; setTimeout(() => { d.open ? SIDE_OPEN.add(d.dataset.m) : SIDE_OPEN.delete(d.dataset.m); if (d.open && !extraOk(d.dataset.m)) needMod(d.dataset.m).then(sideNav, () => { }); }, 0); }));
+    const rail = el.querySelector('.rail'), top = rail ? rail.scrollTop : 0;
+    el.innerHTML = railHtml() + `<div class="fly" id="fly"${FLY ? '' : ' hidden'}></div>`;
+    el.querySelector('.rail').scrollTop = top;
+    flyDraw(); tabMark();
+    el.querySelectorAll('[data-fly]').forEach(b => b.onclick = () => fly(FLY === b.dataset.fly && docked() ? null : b.dataset.fly));
     const x = $('#sidex'); if (x) x.onclick = () => sideOpen(false);
-    const th = $('#sidetheme'); if (th) th.onclick = e => { e.stopPropagation(); setTheme(DARK ? 'light' : 'dark'); };
-    const sw = $('#sidesw'); if (sw) sw.onclick = e => { e.stopPropagation(); if (window.EFM2SW) EFM2SW.toggle(); if (!docked()) sideOpen(false); };
-    const gl = $('#sidegl'); if (gl) gl.onclick = e => { e.stopPropagation(); if (window.EFM2GL) EFM2GL.toggle(); };
-    tabMark();
-    el.onclick = e => { if (e.target.closest('a') && !docked()) sideOpen(false); };
-    const on = el.querySelector('a.on');
-    if (on && on.closest('.side-m')) { const r = on.getBoundingClientRect(), b = el.getBoundingClientRect(); if (r.top < b.top || r.bottom > b.bottom) on.scrollIntoView({ block: 'center' }); }
+    el.onclick = e => { if (e.target.closest('a')) { if (docked()) fly(null); else sideOpen(false); } };
+  }
+  function flyDraw() {
+    const f = $('#fly'); if (!f) return;
+    f.hidden = !FLY; f.innerHTML = flyHtml(); if (FLY) sideMark(f);
+    document.body.classList.toggle('fly-open', !!FLY);
+    const th = $('#sidetheme'); if (th) th.onclick = () => { const k = FLY; setTheme(DARK ? 'light' : 'dark'); fly(k); };
+    const sw = $('#sidesw'); if (sw) sw.onclick = () => { if (window.EFM2SW) EFM2SW.toggle(); if (!docked()) sideOpen(false); };
+    const gl = $('#sidegl'); if (gl) gl.onclick = () => { if (window.EFM2GL) EFM2GL.toggle(); };
+  }
+  function fly(k) {
+    FLY = k;
+    document.querySelectorAll('#side [data-fly]').forEach(b => b.setAttribute('aria-expanded', String(b.dataset.fly === k)));
+    flyDraw();
+    // the AI questions, cases and TD of a module are in files loaded when it opens
+    if (k && DATA[k] && !extraOk(k)) needMod(k).then(() => { if (FLY === k) flyDraw(); }, () => { });
   }
   function sideOpen(v) {
     document.body.classList.toggle('side-open', v);
     const b = $('#sidebtn'); if (b) b.setAttribute('aria-expanded', String(v || docked()));
-    if (v) { const a = $('#side a.on') || $('#side a'); if (a) a.focus({ preventScroll: true }); }
+    if (v && !FLY) { FLY = curMod() || 'tools'; sideNav(); }
+    if (v) { const a = $('#side .rail .on') || $('#side a'); if (a) a.focus({ preventScroll: true }); }
   }
   function sideToggle() {
     if (wideMQ.matches && !document.body.classList.contains('with-course')) {
@@ -2680,6 +2666,9 @@ const EFM2 = (() => {
     try { if (localStorage.getItem('efm2-side') === 'off') document.body.classList.add('side-off'); } catch (e) { }
     const b = $('#sidebtn'); if (b) b.onclick = sideToggle;
     const bg = $('#sidebg'); if (bg) bg.onclick = () => sideOpen(false);
+    // the panel beside the docked menu closes on a click anywhere else
+    document.addEventListener('pointerdown', e => { if (FLY && docked() && !e.target.closest('#side')) fly(null); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && FLY && docked()) { const k = FLY; fly(null); const b = document.querySelector(`#side [data-fly="${k}"]`); if (b) b.focus(); } });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('side-open')) { sideOpen(false); const sb = $('#sidebtn'); if (sb) sb.focus(); } });
     const f = () => { if (docked()) sideOpen(false); else { const sb = $('#sidebtn'); if (sb) sb.setAttribute('aria-expanded', String(document.body.classList.contains('side-open'))); } };
     wideMQ.addEventListener ? wideMQ.addEventListener('change', f) : wideMQ.addListener && wideMQ.addListener(f);
@@ -2695,10 +2684,11 @@ const EFM2 = (() => {
     const hs = location.hash || '#/', live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod];
     const mid = $('#tabmid');
     if (mid) { mid.setAttribute('href', live ? '#/q' : '#/s3'); mid.querySelector('span').textContent = live ? 'Continue' : 'Modules'; mid.classList.toggle('live', !!live); }
-    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|radar|cards|fav|sheet|dates|photos|lab)/.test(hs) ? 'study' : '';
+    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|sheet)/.test(hs) ? 'study' : '';
     tb.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   function tabInit() {
+    document.querySelectorAll('#tabbar [data-ic]').forEach(b => b.insertAdjacentHTML('afterbegin', EFM2IC(b.dataset.ic)));
     const m = $('#tabmenu'); if (m) m.onclick = () => sideOpen(!document.body.classList.contains('side-open'));
   }
 
@@ -3212,11 +3202,16 @@ const EFM2 = (() => {
     el.querySelectorAll('[data-ck]').forEach(li => li.ondragstart = e => { e.dataTransfer.setData('text/plain', li.dataset.ck); e.dataTransfer.effectAllowed = 'move'; });
     const f = $('#caladd'); if (f) f.onsubmit = e => { e.preventDefault(); const tx = $('#caltx').value.trim(); if (!tx) return; S.cal.it.push({ k: 'T|' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), d, txt: tx, min: +$('#calmn').value, p: 1 }); calSave(S.cal); calView(); };
   }
-  // the line on the home page: today's tasks of the calendar
-  function calLine() {
-    if (!S.cal || !Array.isArray(S.cal.it)) return calMods().some(mm => exDay(mm) > dayKey(Date.now())) ? `<a class="dp-fc cal-l" href="#/cal"><span><b>Revision calendar</b> · every chapter on a day until the last exam</span><span class="go">Make it</span></a>` : '';
-    const { rows, today } = calRead(), r = rows.filter(x => x.it.d === today), late = rows.filter(x => x.late).length;
-    return `<a class="dp-fc cal-l" href="#/cal"><span><b>Calendar today</b> · ${r.length ? `${r.filter(x => x.done).length}/${r.length} tasks done` : 'nothing planned'}${late ? ` · <em class="lt">${late} late</em>` : ''}</span><span class="go">Open</span></a>`;
+  // on the home page: the next task of the calendar, its doors, and how much of the day is done
+  function calNext() {
+    if (!S.cal || !Array.isArray(S.cal.it)) return calMods().some(mm => exDay(mm) > dayKey(Date.now())) ? `<a class="hm-next cal-l new" href="#/cal">${EFM2IC('cal')}<span class="nx-t"><b>Revision calendar</b><span>Puts every chapter on a day before its exam</span></span><span class="go">Make it</span></a>` : '';
+    const { rows, today } = calRead(), r = rows.filter(x => x.it.d === today), late = rows.filter(x => x.late), dn = r.filter(x => x.done).length;
+    const x = r.find(x => !x.done) || late[0];
+    const foot = `<a class="cal-l" href="#/cal"><span class="nx-b" aria-hidden="true">${r.slice(0, 12).map((_, k) => `<i class="${k < dn ? 'ok' : ''}"></i>`).join('')}</span><span>Calendar today: ${r.length ? `${dn} of ${r.length} done` : 'nothing planned'}${late.length ? `, <em class="lt">${late.length} late</em>` : ''}</span></a>`;
+    if (!x) return `<div class="hm-next all"><span class="nx-t"><b>${r.length ? 'Today is done' : 'Nothing to do today'}</b><span>${r.length ? 'Every task of the day is ticked. Anything more is a bonus.' : 'Pick a module below, or plan more in the calendar.'}</span></span>${foot}</div>`;
+    const L = calLabel(x.t, x.it), mm = x.t.mm;
+    return `<div class="hm-next" style="--cc:${mm ? tc(mm.color) : 'var(--muted)'}"><span class="code">${esc(L.code)}</span><span class="nx-t"><b>${esc(L.title)}</b><span>${esc(['Next' + (x.late ? ', late' : ''), mm ? mm.short : '', L.what, ('about ' + hm2(x.min)).replace(/ /g, '\u00a0')].filter(Boolean).join(' · '))}</span></span>
+      <span class="nx-d">${calLinks(x.t, x.it).slice(0, 3).map(([u, l], k) => `<a class="btn${k ? '' : ' go'}" href="${u}">${esc(l)}</a>`).join('')}</span>${foot}</div>`;
   }
 
   /* ---------- exam dates ---------- */
@@ -3262,13 +3257,11 @@ service cloud.firestore {
       A.seen(since).then(list => {
         busy = false; if (!location.hash.startsWith('#/online') || !USER || USER.uid !== uid) return;
         list.forEach(x => { ONL.m[x.uid] = x; });
-        const was = isAdmin(); try { localStorage.setItem('efm2-admin', uid); } catch (e) { }
-        onlDraw(); if (!was) sideNav();
+        onlDraw();
       }, e => {
         busy = false; if (!location.hash.startsWith('#/online')) return;
         const el = $('#onl'); if (!el) return;
         if (/permission/i.test((e && e.code) || '')) {
-          try { localStorage.removeItem('efm2-admin'); } catch (_) { }
           rulesBox(el);
         } else el.innerHTML = '<p class="small">Could not reach the list. Check your connection; it will try again in 20 seconds.</p>';
       });
@@ -3290,7 +3283,6 @@ service cloud.firestore {
       ${on.length ? `<ul class="onl-list">${on.map(x => row(x, true)).join('')}</ul>` : '<p class="small">Nobody else is on the site right now.</p>'}
       ${rest.length ? `<h2 class="sec">Earlier, in the last 24 h</h2><ul class="onl-list">${rest.map(x => row(x, false)).join('')}</ul>` : ''}
       <p class="small">Only people signed in with Google are counted. Someone is online while the site is open in front on their screen; they leave the list 2 to 3 minutes after they close it or lock their phone.</p>`;
-    const sn = document.querySelector('#side a[href="#/online"] small'); if (sn) sn.textContent = on.length || '';
   }
 
   function datesView() {
@@ -3347,10 +3339,11 @@ service cloud.firestore {
       else if (a === 'photos') picView(b);
       else if (a === 'dates') datesView();
       else if (a === 'cal') calView();
-      else if (a === 'online') onlineView();
-      else if (a === 'people') PPL.view(b && decodeURIComponent(b));
+      else if (a === 'desk') { $('#app').innerHTML = ''; deskOpen(b && decodeURIComponent(b)); return; }
+      else if (a === 'online' && deskOk()) onlineView();
+      else if (a === 'people' && deskOk()) PPL.view(b && decodeURIComponent(b));
       else home();
-      sideNav();
+      FLY = null; sideNav();
       pingSoon();
       document.body.classList.remove('side-open');
     };
@@ -3406,6 +3399,8 @@ service cloud.firestore {
   function start() {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
+    HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
+      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: resumeHtml, calNext, tools: modTools, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });
     offlineInit();
     applyTheme();

@@ -16,12 +16,16 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     p.on('pageerror', e => errs.push(e.message)); p.on('request', r => { const m = /data\/((?:ai|td)-[a-z0-9]+)\.js/.exec(r.url()); if (m) got.push(m[1]); });
     await p.goto(URL + '#/'); await p.waitForTimeout(1000);
     ok(!got.length, `${tag} home: no AI / case / TD file loaded`);
+    const menu = async m => { if (tag !== 'pc') { if (!(await p.isVisible('#side'))) await p.click((await p.isVisible('#tabmenu')) ? '#tabmenu' : '#sidebtn'); await p.waitForTimeout(300); } await p.click(`#side [data-fly="${m}"]`); await p.waitForTimeout(300); };
     const side0 = await p.$$eval('.lnav a[href$="/practice"]', l => l.length);
     await p.goto(URL + '#/s3/sem1/res/practice'); await p.waitForTimeout(1200);
     ok(got.join() === 'ai-sem1', `${tag} opening Semiology AI questions loads ai-sem1 only (${got.join()})`);
     ok(/AI questions/.test(await p.textContent('#app')) && await p.$('[data-go="practice"]'), `${tag} the AI questions page is drawn`);
+    await menu('sem1');
     const side1 = await p.$$eval('.lnav a[href^="#/s3/sem1/"][href$="/practice"]', l => l.length);
     ok(side1 > 0, `${tag} the menu shows the AI questions of Semiology once loaded (${side0} → ${side1})`);
+    if (tag === 'pc') await p.click('#side [data-fly="sem1"]'); else if (await p.evaluate(() => document.body.classList.contains('side-open'))) await p.click('#sidex'); else await p.keyboard.press('Escape');
+    await p.waitForTimeout(350);
     // an AI QCM comes back after a reload
     await p.click('[data-go="practice"]'); await p.waitForTimeout(500);
     const id = await p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess')).ids[0]);
@@ -30,7 +34,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     ok(/^#\/q/.test(await p.evaluate(() => location.hash)) && await p.$('.opt') && got.includes('ai-sem1'), `${tag} after a reload the AI QCM opens again (${id})`);
     // the menu: opening another module loads its files
     if (tag === 'pc') {
-      got.length = 0; await p.click('.lnav details.side-m[data-m="bioc"] > summary'); await p.waitForTimeout(1200);
+      got.length = 0; await p.click('#side [data-fly="bioc"]'); await p.waitForTimeout(1200);
       ok(got.sort().join() === 'ai-bioc,td-bioc' && await p.$('.lnav a[href="#/s3/bioc/bc/td"]'), `pc opening Biochemistry in the menu loads its files and shows TD cases (${got.join()})`);
     }
     // My favourites with a starred AI question, on a fresh page

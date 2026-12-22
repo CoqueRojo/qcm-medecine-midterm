@@ -64,7 +64,7 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; 
     const inOrder = ids.every((id, k) => { const nx = ids[k + 1]; if (!nx) return true; const a = /^(td\d-\d)-(\d+)/.exec(id), c = /^(td\d-\d)-(\d+)/.exec(nx); return !(a && c && a[1] === c[1]) || +c[2] > +a[2]; });
     ok(ids.length === 117 && !split && inOrder, tag + ' shuffle keeps each patient together, in order');
     await go('#/s3/bioc/bc');
-    if (tag === 'pc') ok((await p.$$eval('#side a', x => x.map(e => e.textContent))).some(t => /TD cases\s*30/.test(t)), tag + ' sidebar link TD cases 30');
+    if (tag === 'pc') { await p.click('#side [data-fly="bioc"]'); await p.waitForTimeout(300); ok(await p.isVisible('#side a[href="#/s3/bioc/bc/td"]'), tag + ' menu: TD cases in Biochemistry'); }
     ok(!errs.length, tag + ' no page errors ' + errs.join('; '));
     ok(!miss.length, tag + ' no missing files ' + miss.join(' '));
     await ctx.close();

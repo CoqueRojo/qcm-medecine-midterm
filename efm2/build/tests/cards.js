@@ -23,7 +23,7 @@ const hash = (p, h) => p.evaluate(x => location.hash = x, h);
 const wide = p => p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 const sumOf = key => { const d = STORE.u1; return d ? (JSON.parse(d.J).sum || {})[key] || {} : {}; };
 async function answer(p, ok) { await p.click('#deck .fcardx'); await p.waitForTimeout(80); await p.click(ok ? '#deck .fbtn .got' : '#deck .fbtn .again'); await p.waitForTimeout(150); }
-const badge = p => p.$eval('#side a[href="#/cards"] small', x => x.textContent).catch(() => '');
+const badge = async p => { await p.click('#side [data-fly="tools"]'); const t = await p.$eval('#side a[href="#/cards"] small', x => x.textContent).catch(() => ''); await p.click('#side [data-fly="tools"]'); return t; };
 
 (async () => {
   const b = await chromium.launch();
@@ -46,8 +46,9 @@ const badge = p => p.$eval('#side a[href="#/cards"] small', x => x.textContent).
   // ---- 2. Cards due today: the missed card, in the menu, on the home page ----
   await hash(pc, '#/'); await pc.waitForTimeout(700);
   check('menu: Cards due today with 1', (await badge(pc)) === '1', await badge(pc));
+  await hash(pc, '#/stats'); await pc.waitForTimeout(600);
   const fcl = await pc.textContent('#today .dp-fc').catch(() => '');
-  check('home Today card: 1 flashcard due today', /1 flashcard/.test(fcl), fcl);
+  check('Today card: 1 flashcard due today', /1 flashcard/.test(fcl), fcl);
   await hash(pc, '#/cards'); await pc.waitForTimeout(1200);
   const h1 = await pc.textContent('.phead p:last-child');
   check('#/cards: 1 card from 1 chapter', /^1 card from 1 chapter/.test(h1), h1);
