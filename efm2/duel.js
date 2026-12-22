@@ -231,7 +231,7 @@ window.EFM2DUEL = (() => {
     const one = oth.length === 1 ? X.esc(oth[0].n) : null, T = [one ? `${one} got these, you did not` : 'Others got these, you did not', one ? 'You both missed these' : 'Everyone missed these', one ? `You got these, ${one} did not` : 'You got these, others did not'];
     const S = ['Ask how they knew.', 'Open the course on these first.', 'You can explain them.'];
     const both = qs.length - g[0].length - g[1].length - g[2].length;
-    return `<h2 class="sec">Question by question</h2>${g.map((x, i) => x.length ? `<h3 class="du-h">${T[i]} <small>${x.length}</small></h3><p class="small">${S[i]}</p><ul class="endlist du-l">${x.map(([q, k, who]) => `<li data-duk="${k}" tabindex="0" role="button" class="${cls(me.v[k])}"><span class="code">${k + 1}</span><span class="t">${X.esc(q.q)}</span><span class="du-who">${!one && who.length ? X.esc(who.map(y => y.n).join(', ')) : me.v[k] === .5 ? '½' : ''}</span></li>`).join('')}</ul>` : '').join('')}
+    return `<h2 class="sec">Question by question</h2>${g.map((x, i) => x.length ? `<h3 class="du-h">${T[i]} <small>${x.length}</small></h3><p class="small">${S[i]}</p><ul class="endlist du-l" role="group">${x.map(([q, k, who]) => `<li data-duk="${k}" tabindex="0" role="button" class="${cls(me.v[k])}"><span class="code">${k + 1}</span><span class="t">${X.esc(q.q)}</span><span class="du-who">${!one && who.length ? X.esc(who.map(y => y.n).join(', ')) : me.v[k] === .5 ? '½' : ''}</span></li>`).join('')}</ul>` : '').join('')}
       ${both ? `<p class="small">${one ? 'You both' : 'You all'} got the other ${plural(both, 'question')}.</p>` : ''}`;
   };
   function page(id, fresh) {

@@ -2,6 +2,7 @@
 // then with the results on the server. Run: python3 -m http.server 8765 from the repo root, then: node duel.js [folder for screenshots]
 const { chromium, devices } = require('playwright');
 const URL = 'http://localhost:8765/efm2/index.html', SHOTS = process.argv[2];
+const AXE = process.env.AXE || ['/tmp/axe/node_modules/axe-core/axe.min.js'].find(f => require('fs').existsSync(f));   // axe-core, optional
 let DENY = true, DB = {}, CLOUD = {};
 const STUB = `
   let cb, cur = JSON.parse(localStorage.getItem('stub-u') || 'null'); const no = () => { const e = new Error('no'); e.code = 'permission-denied'; throw e; };
@@ -128,7 +129,7 @@ const copied = async p => { await p.click('[data-duc]'); await p.waitForTimeout(
   const c = await open(b, { uid: 'UC', name: 'Chadi', email: 'c@example.com' }, l3.url, ph); await c.click('#duplay'); await c.waitForSelector('#evgo'); await run(c, k => k < 12, 3); await go(c, '#/duel/' + id2, 600);
   check('three people: ranking', (await board(c)).length === 3 && /You are 2nd of 3/.test(await c.textContent('.phead h1')), await c.textContent('.phead h1'));
   const wide = [];
-  for (const th of ['light', 'dark']) for (const h of ['#/duel', '#/duel/' + id2, '#/']) { await c.evaluate(t => { localStorage.setItem('efm2-theme', t); document.documentElement.dataset.theme = t; }, th); await go(c, h); const w = await c.evaluate(() => document.documentElement.scrollWidth); if (w > 390) wide.push(h + w); if (th === 'dark' && h !== '#/') await shot(c, 'telephone-sombre-' + (h === '#/duel' ? 'liste' : 'trois')); }
+  for (const th of ['light', 'dark']) for (const h of ['#/duel', '#/duel/' + id2, '#/']) { await c.evaluate(t => localStorage.setItem('efm2-theme', t), th); await go(c, h); await c.reload(); await c.waitForFunction(() => window.EFM2Account && !document.body.classList.contains('gate') && !document.querySelector('.splash')); await c.waitForTimeout(500); const w = await c.evaluate(() => document.documentElement.scrollWidth); if (w > 390) wide.push(h + w); if (AXE && h !== '#/') { await c.addScriptTag({ path: AXE }); const v = await c.evaluate(async () => (await axe.run('#app', { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa'] } })).violations.map(v => v.id + ' ' + v.nodes.slice(0, 3).map(n => n.target[0] + ' ' + (n.any[0] || {}).message).join(' | '))), s = await c.evaluate(() => [...document.querySelectorAll('#app button, #app .du a')].filter(e => e.offsetHeight && e.offsetHeight < 44).map(e => e.textContent)); check(`accessible: ${th} ${h}`, !v.length && !s.length, v.concat(s).join(' ; ')); } if (th === 'dark' && h !== '#/') await shot(c, 'telephone-sombre-' + (h === '#/duel' ? 'liste' : 'trois')); }
   check('phone: no sideways scroll', !wide.length, wide.join());
   for (const p of [a, a2, l, c]) check('no page error', !p.errs.length, p.errs.join(' | '));
   await b.close(); console.log(results.filter(Boolean).length + '/' + results.length); process.exit(results.every(Boolean) ? 0 : 1);
