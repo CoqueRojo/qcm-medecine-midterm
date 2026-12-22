@@ -84,6 +84,10 @@
     const rnd = o.rnd || Math.random, share = o.prof == null ? .5 : o.prof, avoid = o.avoid || new Set(), wt = o.weight || (() => 1);
     let parts = CFG[mid]; if (!parts) return { ids: [], parts: [] };
     if (o.part) parts = parts.filter(p => p.id === o.part).map(p => Object.assign({}, p, { n: o.n || N }));
+    else if (o.n) {   // a shorter paper on the whole module (a duel): each part keeps its share
+      let acc = 0, given = 0; const tot = parts.reduce((t, p) => t + p.n, 0);
+      parts = parts.map(p => { acc += p.n; const k = Math.round(acc * o.n / tot) - given; given += k; return Object.assign({}, p, { n: k }); });
+    }
     const ids = [], split = [], used = [];
     let cases = 0; const maxCas = Math.round(.16 * parts.reduce((t, p) => t + p.n, 0));
     for (const p of parts) {

@@ -44,4 +44,7 @@ window.EFM2Account = {
     const r = await getDocs(query(collection(db, 'board'), orderBy('t', 'desc'), limit(300)));
     return r.docs.map(d => Object.assign({ uid: d.id }, d.data()));
   },
+  // duels (duel.js): the result of each person, duels/<id>/p/<uid>; whoever has the id of a duel (its link) may read its results
+  duelPut(id, uid, data) { return setDoc(doc(db, 'duels', id, 'p', uid), data); },
+  async duelGet(id) { const r = await getDocs(query(collection(db, 'duels', id, 'p'), limit(30))); return r.docs.map(d => Object.assign({}, d.data(), { uid: d.id })); },
 };

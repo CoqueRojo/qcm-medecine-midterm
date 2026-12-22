@@ -33,6 +33,7 @@ const EFM2 = (() => {
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, link: () => '', fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
+  const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
   const HOME = window.EFM2HOME;   // the home page (home.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
@@ -254,6 +255,7 @@ const EFM2 = (() => {
     if (a === 'mt' && midterm(b)) return [midterm(b).mod];
     if (a === 'final' && FIN.CFG[b]) return [b];
     if (a === 'mark') return Object.keys(EXTRA);
+    if (a === 'duel') return DUEL.needs(b);
     if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
     if (a === 'fav' && Object.entries(S.q).some(([id, r]) => r && r.s && !QBY[id])) return Object.keys(EXTRA);   // a starred AI question
     return [];
@@ -373,7 +375,7 @@ const EFM2 = (() => {
     const chromeIntent = 'intent://' + here.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;end';
     $('#app').innerHTML = `<div class="login">${monitor(true)}
       <section class="signin">
-        <h2>Sign in to start revising</h2>
+        ${DUEL.invite()}<h2>Sign in to start revising</h2>
         <p>Use your Gmail account. Your progress is saved with it, so you find it again on your phone and on your computer.</p>
         <button class="gbtn" id="gsign"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.2l7.9 6.2C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.2C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.8l7.9-6.2z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.2C6.6 42.6 14.6 48 24 48z"/></svg>Continue with Google</button>
         ${inApp ? `<div class="inapp"><b>Open this page in ${isIOS() ? 'Safari' : 'Chrome'} first.</b> You opened the link inside an app (Instagram, Snapchat…), and Google blocks sign-in there.
@@ -414,7 +416,7 @@ const EFM2 = (() => {
     return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
-  const PAGES = [['#/final', 'final', 'Final exam training'], ['#/mix', 'mix', "Don't mix up"], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+  const PAGES = [['#/final', 'final', 'Final exam training'], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
   // what trains one module, beside its chapters
   function modTools(mid) {
@@ -1634,14 +1636,17 @@ const EFM2 = (() => {
     const w = WHO[q.cat] || WHO.other;
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
   }
+  // the order of the options: drawn at random, but the same for everyone in a duel
+  function permOf(q, du) { const base = q.o.map((_, k) => k); return keepOrder(q) ? base : du ? DUEL.order(du, q.id, base) : shuffle(base); }
   // ev: an exam in the Evalbox style (one way, a time for each question, a preparation page): SAM, 20 Dec 2026
-  function startSession(mid, ids, mode, title, min, back, ev, fx) {
+  function startSession(mid, ids, mode, title, min, back, ev, fx, more) {
     title = title.split(' · ').filter((x, i, a) => a.indexOf(x) === i).join(' · ');
     ids = ids.filter(id => QBY[id]);   // a question taken off the site since
     const perm = {};
-    for (const id of ids) { const q = QBY[id], base = q.o.map((_, k) => k); perm[id] = keepOrder(q) ? base : shuffle(base); }
+    for (const id of ids) perm[id] = permOf(QBY[id], more && more.du);
     SESS = { mod: mid, ids, i: 0, mode, title, perm, sel: {}, chk: {}, start: Date.now(), made: Date.now(), dur: min ? min * 60000 : 0, done: false, hint: prefs(mid).hint, back: back || (SESS && SESS.back) || '#/m/' + mid };
     if (ev && mode === 'exam') Object.assign(SESS, { ev: 1, go: 0, qt: min ? Math.max(15, Math.floor(min * 60 / Math.max(1, ids.length))) : 0, lk: {}, cm: {} });
+    if (more) Object.assign(SESS, more);   // du: the duel this exam belongs to
     if (fx) SESS.fx = fx;   // a paper of the final exam trainer: { k: which paper, pt: [{ p: part, n: questions }] }
     saveSess();
     // the end screens are shown at #/q too: setting the same hash fires no hashchange, so draw the question directly
@@ -1828,7 +1833,7 @@ const EFM2 = (() => {
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
       const how = SESS.lk && SESS.lk[id] === 2 ? 'Skipped · 0 points' : SESS.lk && SESS.lk[id] === 3 && !sel.length ? 'Time ran out · 0 points' : '';
-      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div><div class="expl">
+      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div>${SESS.du ? DUEL.pickLine(SESS.du, q, perm) : ''}<div class="expl">
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
@@ -1946,6 +1951,7 @@ const EFM2 = (() => {
     for (const id of SESS.ids) { const sl = SESS.sel[id] || [], p = points(QBY[id], SESS.perm[id], sl); if (p === 1) ok++; pts += p; if (sl.length) record(id, p === 1, p); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.pts = pts; SESS.i = 0; SESS.end = Date.now(); SESS.red = 0;
     S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? { fx: SESS.fx.k, pt } : {}));
+    if (SESS.du) DUEL.done(SESS);
     save(); saveSess(true); examResult();
   }
   let _cf = 0;
@@ -1970,12 +1976,12 @@ const EFM2 = (() => {
     if (used) info.push([EVI.clock, 'Time used', hms(used) + (SESS.dur ? ' of ' + hms(SESS.dur) : '')]);
     if (SESS.away) info.push([EVI.eye, 'Exam window left', SESS.away + ' time' + (SESS.away > 1 ? 's' : '') + ' (red screen)']);
     const ncm = Object.keys(SESS.cm || {}).length;
-    let h = endMon(SESS.title.replace(/^Exam · /, ''), seq, SCORING, { exam: 1, info, back: SESS.back || '#/m/' + SESS.mod }) + `
+    let h = endMon(SESS.title.replace(/^Exam · /, ''), seq, SCORING, { exam: 1, mid: SESS.du ? DUEL.result(SESS.du) : '', info, back: SESS.back || '#/m/' + SESS.mod }) + `
       <p class="saved" id="savest" role="status"></p>${SESS.fx ? finResult(seq) : ''}
       <section class="evnext"><span class="evic soft">${EVI.rocket}</span><h2>Next steps</h2><p>What do you want to do now?</p>
         <div class="evcards"><button class="evcard2 a" id="rev"><span class="evic">${EVI.eye}</span><b>Review the answers</b><span>The correction of every question${ncm ? `, with your ${ncm} comment${ncm > 1 ? 's' : ''}` : ''}</span></button>
         ${bad ? `<button class="evcard2 b" id="redo"><span class="evic">${EVI.redo}</span><b>Redo the ${bad} mistake${bad > 1 ? 's' : ''}</b><span>Practice ${bad > 1 ? 'them' : 'it'} now, with the correction</span></button>` : ''}
-        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span>${SESS.fx ? '<b>Another final exam</b><span>Back to the exam papers of this module</span>' : '<b>Back to the questions</b><span>The question bank of this module</span>'}</a></div></section>
+        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span>${SESS.fx ? '<b>Another final exam</b><span>Back to the exam papers of this module</span>' : SESS.du ? '<b>The duel</b><span>The scores, side by side</span>' : '<b>Back to the questions</b><span>The question bank of this module</span>'}</a></div></section>
       <h2 class="evlh">Every question</h2>
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
@@ -1983,7 +1989,7 @@ const EFM2 = (() => {
       h += `<li data-k="${k}" class="${p === null ? 'blank' : p === 1 ? 'ok' : p ? 'half' : 'bad'}" tabindex="0"><span class="code">${k + 1}</span><span class="t">${q.cat ? whoTag(q, 1) : ''}${esc(q.q)}</span><span class="mk" ${p === null ? 'title="Left blank"' : ''}>${p === null ? '—' : p === 1 ? '✓' : p ? '½' : '✗'}</span></li>`;
     });
     h += '</ul></div>';
-    $('#app').innerHTML = h; savedNote();
+    $('#app').innerHTML = h; savedNote(); if (SESS.du) DUEL.bindSend($('#du-res'), SESS.du);
     const review = k => { const s = SESS; startReview(s, k); };
     $('#rev').onclick = () => review(0);
     document.querySelectorAll('li[data-k]').forEach(li => { li.onclick = () => review(+li.dataset.k); li.onkeydown = e => { if (e.key === 'Enter') review(+li.dataset.k); }; });
@@ -2015,7 +2021,7 @@ const EFM2 = (() => {
         <div class="evtiles">${tile('t-ok', '✓', full, 'Right')}${half ? tile('t-half', '½', half, 'Half point') : ''}${tile('t-bad', '✗', zero, 'Wrong')}${blank ? tile('t-blank', '—', blank, 'Blank') : ''}${tile('t-tot', '#', n, 'Total')}</div>
         <p class="em-d">${parts.join(' · ')}</p>
         <div class="em-strip">${rhythm(seq, { h: 54 })}</div>${note ? `<p class="em-note">${esc(note)}</p>` : ''}</section>
-      ${o.info ? `<section class="evcard evinfo"><h3 class="evhd"><span class="evic">${EVI.info}</span>Exam information</h3><ul>${o.info.map(([ic, k, v]) => `<li><span class="evic soft">${ic}</span><span><small>${esc(k)}</small><b>${esc(v)}</b></span></li>`).join('')}</ul></section>` : ''}`;
+      ${o.mid || ''}${o.info ? `<section class="evcard evinfo"><h3 class="evhd"><span class="evic">${EVI.info}</span>Exam information</h3><ul>${o.info.map(([ic, k, v]) => `<li><span class="evic soft">${ic}</span><span><small>${esc(k)}</small><b>${esc(v)}</b></span></li>`).join('')}</ul></section>` : ''}`;
   }
   function summary() {
     const ids = SESS.ids.filter(id => SESS.chk[id]);
@@ -2342,6 +2348,8 @@ const EFM2 = (() => {
     // the revision calendar: the copy changed last wins
     if (c.cal && Array.isArray(c.cal.it) && (!S.cal || (c.cal.t || 0) > (S.cal.t || 0))) S.cal = c.cal;
     // the plan of the day: the same on every device, the one made first that day wins
+    // duels with friends: the results of both copies
+    if (c.du && typeof c.du === 'object') DUEL.merge(S.du = S.du || {}, c.du);
     const cp = c.plan; if (cp && cp.d && Array.isArray(cp.items) && (!S.plan || cp.d > S.plan.d || (cp.d === S.plan.d && (cp.t || 0) < (S.plan.t || 0)))) S.plan = cp;
     return keepSess ? false : mergeSess(cloud);
   }
@@ -2354,6 +2362,7 @@ const EFM2 = (() => {
     if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
     if (o.lab && typeof o.lab === 'object') for (const [k, r] of Object.entries(o.lab)) if (!r || (r.t || 0) < r0) delete o.lab[k];
     if (o.pic && typeof o.pic === 'object') for (const [k, r] of Object.entries(o.pic)) if (!r || (r.t || 0) < r0) delete o.pic[k];
+    if (o.du && typeof o.du === 'object') for (const [k, r] of Object.entries(o.du)) if (!r || (r.t || 0) < r0) delete o.du[k];
     if (o.plan && (o.plan.t || 0) < r0) delete o.plan;
     // revision time: the days before the day of the reset
     if (o.tm && typeof o.tm === 'object') { const d0 = dayKey(r0); for (const D of Object.values(o.tm)) for (const day of Object.keys(D || {})) if (day < d0) delete D[day]; }
@@ -2469,7 +2478,7 @@ const EFM2 = (() => {
     S = { q: {}, ex: [], pref: {} }; SESS = null; PPL.forget();
     try { [KEY, SKEY, 'efm2-owner', MK].forEach(k => localStorage.removeItem(k)); } catch (e) { }
   }
-  function enter() { document.body.classList.remove('gate'); showMe(); route(); }
+  function enter() { document.body.classList.remove('gate'); showMe(); route(); setTimeout(() => DUEL.check(), 1500); }
   // the version (set in index.html) makes every phone fetch the new files after an update, not an old copy
   function loadScript(src) { return new Promise((ok, ko) => { const x = document.createElement('script'); x.src = src + (window.EFM2_V ? '?v=' + window.EFM2_V : ''); x.onload = ok; x.onerror = ko; document.head.appendChild(x); }); }
   async function boot() {
@@ -2525,7 +2534,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
@@ -3238,13 +3247,21 @@ service cloud.firestore {
         && request.resource.data.J is string && request.resource.data.J.size() < 40000;
       allow read: if request.auth != null && request.auth.uid == '${uid}';
     }
+    match /duels/{duel}/p/{uid} {
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['n', 'a', 's', 't'])
+        && request.resource.data.n is string && request.resource.data.n.size() < 60
+        && request.resource.data.a is string && request.resource.data.a.size() < 61
+        && request.resource.data.s is number && request.resource.data.t is number;
+      allow read: if request.auth != null;
+    }
   }
 }`;
   // the rules are missing, or older than the page: what the owner has to paste in Firebase
-  function rulesBox(el) {
+  function rulesBox(el, title, why) {
     const uid = USER.uid;
-    el.innerHTML = `<section class="onl-lock"><h2>Only the owner of the site can see this</h2>
-      <p>If this is your site: open the <a href="https://console.firebase.google.com/project/efm2-revision/firestore/rules" target="_blank" rel="noopener">Firestore rules in Firebase</a>, replace everything with the rules below (they are made for your account), tap <b>Publish</b>, then reload this page. The rules changed on 22 December for "Everyone's progress": publish them again even if you did it before.</p>
+    el.innerHTML = `<section class="onl-lock"><h2>${title || 'Only the owner of the site can see this'}</h2>
+      <p>${why ? why + ' ' : ''}If this is your site: open the <a href="https://console.firebase.google.com/project/efm2-revision/firestore/rules" target="_blank" rel="noopener">Firestore rules in Firebase</a>, replace everything with the rules below (they are made for your account), tap <b>Publish</b>, then reload this page. The rules changed on 22 December for "Everyone's progress" and the duels: publish them again even if you did it before.</p>
       <pre class="onl-rules" id="onlrules">${esc(onlRules(uid))}</pre><button class="btn" id="onlcopy" type="button">Copy the rules</button>
       <p class="small">Your account id: <code>${esc(uid)}</code> · ${esc(USER.email || '')}</p></section>`;
     $('#onlcopy').onclick = () => { const t = onlRules(uid); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Rules copied'), () => toast('Select the rules and copy them', true)); };
@@ -3332,6 +3349,7 @@ service cloud.firestore {
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'final') b ? finView(b) : finIndex();
       else if (a === 'mark' && PRE) markView(b);
+      else if (a === 'duel') DUEL.view(b);
       else if (a === 'q') qView();
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'radar') radar(b);
@@ -3406,7 +3424,9 @@ service cloud.firestore {
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
-      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: resumeHtml, calNext, tools: modTools, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
+      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, tools: modTools, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
+    DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
+    DUEL.start();
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });
     offlineInit();
     applyTheme();
