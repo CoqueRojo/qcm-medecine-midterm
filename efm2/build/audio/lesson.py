@@ -14,6 +14,7 @@ CODE = re.compile(r'\b(?:JAN|JUN|MT|CC)\s?\d\d|\bQ\d')
 WORDS = dict(zip('zero one two three four five six seven eight nine ten eleven twelve'.split(), range(13)))
 nums = lambda t: {x.replace(',', '') for x in re.findall(r'\d+(?:[.,]\d+)*', t)}
 
+ORDER = ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist']   # the order of the exams: synth.py makes the files in this order
 def read(path):
     out = {}; cur = None; mod = os.path.basename(path)[:-4]
     for i, l in enumerate(open(path), 1):
@@ -26,7 +27,8 @@ def read(path):
 
 def main(chapters, out, src=None):
     D = json.load(open(chapters)); S = {}; n = 0
-    for f in sorted(glob.glob(H + '/lessons/*.txt')):
+    files = glob.glob(H + '/lessons/*.txt')
+    for f in sorted(files, key=lambda f: (ORDER.index(os.path.basename(f).split('-')[0]), f)):
         for k, L in read(f).items():
             if k not in D: print('NO CHAPTER', k); continue
             d = D[k]; a = (d['mod'], d['sub'], d['code'])

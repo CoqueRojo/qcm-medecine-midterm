@@ -27,7 +27,7 @@ ABBR = {   # read in full: the letters alone would not help the ear
     'ABG': 'arterial blood gas', 'ALF': 'acute liver failure', 'AMI': 'acute mesenteric ischemia', 'DBP': 'diastolic pressure', 'SBP': 'systolic pressure', 'RUQ': 'right upper quadrant',
     'GI': 'G I', 'CN': 'cranial nerve', 'UTIs': 'urinary infections', 'ECF': 'extracellular fluid', 'PE': 'pulmonary embolism', 'MI': 'myocardial infarction', 'NVC': 'nausea and vomiting centre',
     'MCQ': 'M C Q', 'MCQs': 'M C Qs', 'CKD': 'chronic kidney disease', 'TB': 'tuberculosis', 'UC': 'ulcerative colitis', 'MG': 'myasthenia gravis', 'V/Q': 'V Q', 'HA': 'H A',
-    'proBNP': 'pro BNP', 'NT-proBNP': 'N T pro BNP', 'HbA1c': 'H B A 1 C', 'hCG': 'H C G', 'βhCG': 'beta H C G', 'eGFR': 'estimated GFR', 'cAMP': 'cyclic A M P', 'cGMP': 'cyclic G M P',
+    'proBNP': 'pro BNP', 'IgA': 'I G A', 'IgG': 'I G G', 'IgM': 'I G M', 'IgE': 'I G E', 'NT-proBNP': 'N T pro BNP', 'HbA1c': 'H B A 1 C', 'hCG': 'H C G', 'βhCG': 'beta H C G', 'eGFR': 'estimated GFR', 'cAMP': 'cyclic A M P', 'cGMP': 'cyclic G M P',
     'nNOS': 'neuronal N O S', 'sTfR': 'soluble transferrin receptor', 'usTSH': 'ultrasensitive TSH', 'usCRP': 'ultrasensitive CRP', 'mMRC': 'modified M R C', 'nAChR': 'nicotinic receptor',
     'FEV₁/FVC': 'F E V 1 over F V C', 'FEV₁': 'F E V 1', 'PComm': 'posterior communicating artery', 'AComm': 'anterior communicating artery', 'AChE': 'acetylcholinesterase', 'ACh': 'acetylcholine',
     'ChAT': 'choline acetyltransferase', 'RyR': 'ryanodine receptor', 'AgRP': 'A G R P', 'EK': 'E K', 'ENa': 'E N A', 'Vm': 'membrane potential', 'HFrEF': 'heart failure with reduced ejection fraction',
