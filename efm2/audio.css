@@ -55,7 +55,7 @@
 .au-x h3{margin:30px 0 6px;font-size:20px}.au-x h3 button{border:0;padding:4px 0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .au-x h3 button:hover{text-decoration:underline}
 .au-x p{margin:0 -12px 4px;padding:8px 12px;border-radius:var(--r2);cursor:pointer;scroll-margin:120px}
-.au-x p.q{font-weight:750}.au-x p.a{color:var(--ok);font-weight:650;margin-bottom:14px}
+.au-x p.q{font-weight:750}.au-x p.a{color:color-mix(in srgb,var(--ok) 76%,var(--ink));font-weight:650;margin-bottom:14px}
 .au-x p.now{background:color-mix(in srgb,var(--cc) 15%,var(--card))}
 /* in a summary */
 .au-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:14px 0 0;font-size:15px}
@@ -84,3 +84,4 @@ body.au-on .swatch:not(.moved){bottom:104px}
 }
 @media print{.au-bar,.au-in,.au-dl,.au-big{display:none!important}}
 @media (max-width:400px){.au-b .au-s{width:46px}}
+.au .phead p a{color:color-mix(in srgb,var(--pri) 86%,var(--ink))}

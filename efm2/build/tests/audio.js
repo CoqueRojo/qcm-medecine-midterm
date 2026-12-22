@@ -25,7 +25,7 @@ const T = p => p.evaluate(() => { const { au, cur } = window.EFM2AUD._t; return 
 const bar = p => p.evaluate(() => { const b = document.querySelector('.au-bar'); return !!b && !b.hidden && getComputedStyle(b).display !== 'none'; });
 (async () => {
   const b = await chromium.launch({ args: ['--autoplay-policy=user-gesture-required'] });
-  const ix = eval(fs.readFileSync(path.join(DIR, 'index.js'), 'utf8').replace('window.EFM2_AUD_I=', 'global.IX=')) || global.IX, mid = Object.keys(ix)[0], sid = Object.keys(ix[mid])[0], chs = Object.keys(ix[mid][sid]), k0 = `${mid}-${sid}-${chs[0]}`, k1 = `${mid}-${sid}-${chs[1]}`;
+  const ix = eval(fs.readFileSync(path.join(DIR, 'index.js'), 'utf8').replace('window.EFM2_AUD_I=', 'global.IX=')) || global.IX, mid = Object.keys(ix)[0], sid = ix[mid].neuro ? 'neuro' : Object.keys(ix[mid])[0], chs = Object.keys(ix[mid][sid]), k0 = `${mid}-${sid}-${chs[0]}`, k1 = `${mid}-${sid}-${chs[1]}`;
   await Promise.all([
   // ---- computer ----
   (async () => {
