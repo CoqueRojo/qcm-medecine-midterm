@@ -12,6 +12,8 @@ const L = {
   's-res': 'wind', 's-car': 'heart', 's-end': 'syringe', 's-dig': 'bowl-food', 's-bc': 'flask', 's-his': 'books', 's-art': 'palette',
   // tools
   final: 'exam', lab: 'tag', photos: 'image', mark: 'gauge', dates: 'calendar-check', hot: 'fire', eve: 'sun-horizon', mix: 'not-equals', cards: 'cards', star: 'star', sheet: 'function', duel: 'sword', share: 'share-network', whatsapp: 'whatsapp-logo', copy: 'copy',
+  // audio lessons
+  audio: 'headphones', pause: 'pause', back: 'arrow-counter-clockwise', fwd: 'arrow-clockwise', prev: 'skip-back', skip: 'skip-forward', down: 'download-simple', trash: 'trash', close: 'x',
   // kinds of work
   book: 'book-open-text', prof: 'chalkboard-teacher', ai: 'sparkle', cases: 'user-focus', td: 'clipboard-text',
   // settings
