@@ -11,7 +11,7 @@ const L = {
   's-neuro': 'brain', 's-ent': 'ear', 's-mx': 'tooth', 's-vf': 'heartbeat', 's-fa': 'first-aid-kit', 's-ren': 'drop', 's-bio': 'lightning', 's-neu': 'pulse', 's-mus': 'barbell',
   's-res': 'wind', 's-car': 'heart', 's-end': 'syringe', 's-dig': 'bowl-food', 's-bc': 'flask', 's-his': 'books', 's-art': 'palette',
   // tools
-  final: 'exam', lab: 'tag', photos: 'image', mark: 'gauge', dates: 'calendar-check', hot: 'fire', eve: 'sun-horizon', cards: 'cards', star: 'star', sheet: 'function',
+  final: 'exam', lab: 'tag', photos: 'image', mark: 'gauge', dates: 'calendar-check', hot: 'fire', eve: 'sun-horizon', mix: 'not-equals', cards: 'cards', star: 'star', sheet: 'function',
   // kinds of work
   book: 'book-open-text', prof: 'chalkboard-teacher', ai: 'sparkle', cases: 'user-focus', td: 'clipboard-text',
   // settings

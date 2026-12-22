@@ -1,0 +1,555 @@
+# ANATOMY 3 · "Don't mix up" tables (format: see build.py)
+
+## anat3-neuro-N1
+= CNS or PNS?
+| | CNS | PNS
+| Parts | encephalon + spinal cord | 12 pairs of cranial nerves, 31 pairs of spinal nerves, ganglia
+| Myelin made by | oligodendrocytes | Schwann cells
+| Ganglia | none | sensory and autonomic
+> The spinal cord is outside the skull, but it is still CNS.
+= Cerebrum, encephalon, brainstem
+| | Cerebrum | Encephalon | Brainstem
+| Contains | the hemispheres + diencephalon only | cerebrum + brainstem + cerebellum | midbrain + pons + medulla
+> Encephalon = everything inside the skull. The cerebrum is only its largest part.
+= The two neuropores
+| | Anterior neuropore | Posterior neuropore
+| Closes | ≈ day 25 | ≈ day 27
+| Stays open | anencephaly | spina bifida
+> The front closes first. JAN23 key = day 25.
+= The brain vesicles
+| | Prosencephalon | Mesencephalon | Rhombencephalon
+| Gives | telencephalon + diencephalon | midbrain (does not divide) | metencephalon + myelencephalon
+| Cavity | lateral ventricles + 3rd ventricle | aqueduct | 4th ventricle
+
+## anat3-neuro-N2a
+= Central sulcus or lateral sulcus?
+| | Central sulcus (Rolando) | Lateral sulcus (Sylvius)
+| Separates | frontal from parietal | temporal from frontal + parietal
+| At its edge or bottom | precentral and postcentral gyri | the insula
+> The insula is at the bottom of the *lateral* sulcus (the red key of JAN23 Q49 is wrong).
+= Precentral or postcentral gyrus?
+| | Precentral gyrus | Postcentral gyrus
+| Lobe | frontal | parietal
+| Role | primary motor | primary sensory
+= Falx or tentorium?
+| | Falx cerebri | Tentorium cerebelli
+| Plane | vertical | horizontal
+| Separates | the 2 hemispheres | cerebrum above, cerebellum + brainstem below
+= Broca or Wernicke?
+| | Broca aphasia | Wernicke aphasia
+| Lesion | frontal lobe (F3) | posterior superior temporal
+| The patient | understands but cannot express | speaks but does not understand
+> Broca = Broken speech. Both are on the left in 92 % of people.
+
+## anat3-neuro-N2b
+= The three capsules
+| | Internal capsule | External capsule | Extreme capsule
+| On its medial side | thalamus + head of the caudate | lentiform nucleus | claustrum
+| On its lateral side | lentiform nucleus | claustrum | insular cortex
+> From the midline out: internal capsule, lentiform, external capsule, claustrum, extreme capsule, insula.
+= Grey or white matter?
+| | Grey matter | White matter
+| Where | cortex (pallium) + basal ganglia | centrum semiovale + capsules + commissures
+| Made of | neuron bodies | myelinated axons
+> A commissure never contains grey matter.
+= Corpus callosum or fornix?
+| | Corpus callosum | Fornix
+| Links | the 2 hemispheres | hippocampus → mammillary bodies
+| Think of | the biggest bridge, about 200 million fibres | the memory circuit
+= Anterior or posterior white commissure?
+| | Anterior commissure | Posterior commissure
+| Position | in front of the fornix | under the pineal gland
+
+## anat3-neuro-N2c
+= Striatum or lentiform nucleus?
+| | Dorsal striatum | Lentiform nucleus | Ventral striatum
+| Made of | caudate + putamen | putamen + globus pallidus | nucleus accumbens + olfactory tubercle
+> The putamen is in both groups. Striatum is never "caudate + pallidum".
+= Putamen or globus pallidus?
+| | Putamen | Globus pallidus
+| Position | the most lateral | medial
+| Just lateral to it | external capsule | the other part of the lentiform
+| Parts | one | two: external + internal
+= Subthalamic nucleus or substantia nigra?
+| | Subthalamic nucleus | Substantia nigra
+| Where | diencephalon | midbrain
+| Parkinson | target of deep brain stimulation | its compact part stops making dopamine
+> Both are basal ganglia by function, not by place. The thalamus is never a basal ganglion.
+
+## anat3-neuro-N3
+= Thalamus, hypothalamus, epithalamus, subthalamus
+| | Thalamus | Hypothalamus | Epithalamus | Subthalamus
+| Wall of the 3rd ventricle | lateral wall | floor | posterior wall | ~
+| Role | relay of every sense except smell | homeostasis, through the pituitary | melatonin in the dark | brake on movement
+| Typical part | pulvinar, geniculate bodies | mammillary bodies | habenula + pineal gland | nucleus whose lesion gives hemiballismus
+> The *pineal* is epithalamus, the *pituitary* hangs from the hypothalamus.
+= Lateral or medial geniculate body?
+| | Lateral geniculate (LGB) | Medial geniculate (MGB)
+| Sense | vision | hearing
+| Receives from | optic tract | inferior colliculus
+| Sends to | occipital cortex | temporal cortex
+> *L*ateral = *L*ight, *M*edial = *M*usic. The pulvinar is not the hearing relay.
+
+## anat3-neuro-N4
+= Midbrain, pons, medulla
+| | Midbrain | Pons | Medulla
+| Size | the smallest | the largest | ~
+| Cranial nerves | III, IV | V, VI, VII, VIII | IX, X, XI, XII
+| Peduncle to the cerebellum | superior | middle | inferior
+> Thalamus, pulvinar and subthalamic nucleus are diencephalon, not brainstem.
+= III or IV: where do they leave?
+| | III (oculomotor) | IV (trochlear)
+| Leaves the midbrain | in front, between the peduncles | behind, below the inferior colliculi
+> IV is the only cranial nerve that leaves from the back.
+= The two grooves of the medulla
+| | XII | IX, X, XI
+| Leaves | between pyramid and olive | behind the olive
+
+## anat3-neuro-N5
+= The three cerebellar peduncles
+| | Superior peduncle | Middle peduncle | Inferior peduncle
+| Joins | midbrain | pons | medulla
+| Main traffic | output to red nucleus + thalamus | largest input, from the pontine nuclei | input from the spinal cord
+> 3 pairs = *6* peduncles. 4 pairs of nuclei = 8.
+= The three functional parts
+| | Vestibulocerebellum (archi-) | Spinocerebellum (paleo-) | Cerebrocerebellum (neo-)
+| Where | flocculonodular lobe | vermis + intermediate zones | lateral hemispheres
+| Role | balance, eye movements | tone and posture | planning of skilled movement
+| Nuclei | vestibular nuclei | fastigial + interposed | dentate
+= The three fissures
+| | Primary fissure | Posterolateral fissure | Horizontal fissure
+| Separates | anterior and posterior lobes | posterior and flocculonodular lobes | superior and inferior surfaces
+= Which side are the signs?
+| | Lesion of the cerebellum | Lesion of the motor cortex
+| Signs | on the same side | on the opposite side
+
+## anat3-neuro-N6
+= Where the cord ends, by age
+| | Fetus (6 months) | Birth | Adult
+| Lower end | S1 vertebra | L3 vertebra | L1/L2 disc
+> The spine grows longer than the cord, so the cord seems to climb.
+= Epidural or subarachnoid space?
+| | Epidural space | Subarachnoid space
+| Between | bone and dura | arachnoid and pia
+| Contains | fat + venous plexus | CSF
+= Central canal or 4th ventricle?
+| | Central canal | 4th ventricle
+| Cavity of | the spinal cord | the pons + medulla
+= Cord or brain: where is the grey matter?
+| | Spinal cord | Cerebrum
+| Grey matter | central butterfly | cortex on the surface + basal ganglia
+= Alar or basal plate?
+| | Alar plate | Basal plate
+| Gives | sensory neurons | motor neurons
+
+## anat3-neuro-N7
+= The passages of the CSF
+| | Foramen of Monro | Aqueduct | Magendie + Luschka
+| From → to | lateral → 3rd ventricle | 3rd → 4th ventricle | 4th ventricle → subarachnoid space
+> Lateral and 3rd ventricles are joined by *Monro*, not by the aqueduct.
+= Choroid plexus or arachnoid granulations?
+| | Choroid plexus | Arachnoid granulations
+| Role | makes the CSF | absorb the CSF
+| Where | in the ventricles | at the superior sagittal sinus
+= Magendie or Luschka?
+| | Magendie | Luschka
+| Position | median, only one | lateral, two of them
+| Opens into | cisterna magna | cerebellopontine cistern
+= The two kinds of hydrocephalus
+| | Non-communicating | Communicating
+| Problem | the flow is blocked | poor absorption or too much production
+| Example | aqueduct stenosis | choroid plexus papilloma
+= Volume or daily production?
+| | CSF present | CSF made per day
+| Amount | 150 mL | about 500 mL
+
+## anat3-neuro-N9
+= ACA, MCA, PCA
+| | ACA | MCA | PCA
+| Territory | medial face: leg and foot | lateral face: face, arm, speech | occipital lobe
+| Sign of a stroke | weak leg | weak face + arm, aphasia | loss of vision
+| Comes from | internal carotid, runs along the corpus callosum | internal carotid, its largest terminal branch | basilar artery
+> Aphasia + weak right face and arm = *left* MCA.
+= In the circle of Willis or not?
+| | In the circle | NOT in the circle
+| Arteries | AComm, PComm, ACA, PCA | basilar, callosomarginal, external carotid
+= Arteries of the spinal cord
+| | Anterior spinal artery | Posterior spinal arteries
+| Number | 1 | 2
+| Feeds | the front 2/3 (motor, spinothalamic) | the back 1/3 (dorsal columns)
+
+## anat3-neuro-N10a
+= UMN lesion or LMN lesion?
+| | Upper motor neuron | Lower motor neuron
+| Weakness | spastic, a whole region | flaccid, muscles of one nerve or root
+| Reflexes | brisk, clonus | weak or absent
+| Wasting | mild and late | marked and early
+| Fasciculations | absent | present
+| Plantar reflex | Babinski: the toe goes up | flexor or absent
+> Upper = everything goes up: tone, reflexes, toe.
+= Central or peripheral facial palsy?
+| | Central facial palsy | Peripheral facial palsy
+| Cause | stroke, above the nucleus | lesion of nerve VII
+| Face | lower face only | the whole half-face
+| Forehead | can wrinkle | cannot wrinkle
+| Side | opposite to the lesion | same side as the lesion
+> Forehead spared = central. It gets orders from both hemispheres.
+= Lateral or anterior corticospinal tract?
+| | Lateral CST | Anterior CST
+| Fibres | 90 % | 10 %
+| Crosses | at the pyramidal decussation | later, at its own segment
+| Muscles | limbs | neck and trunk
+= Corticospinal or corticobulbar?
+| | Corticospinal | Corticobulbar
+| In the internal capsule | posterior limb | genu
+| Goes to | anterior horn of the cord | motor nuclei of the cranial nerves
+
+## anat3-neuro-N10b
+= Crossed or not?
+| | Crossed tracts | Same-side tracts
+| Which | rubrospinal + tectospinal | vestibulospinal, reticulospinal, olivospinal
+| Origin | midbrain | pons and medulla
+= The two reticulospinal tracts
+| | Medial reticulospinal | Lateral reticulospinal
+| Origin | pons | medulla
+| Muscle tone | increases it | decreases it
+= Dopamine, GABA, glutamate
+| | Dopamine | GABA | Glutamate
+| Role | smooth movement | main inhibitory | main excitatory
+| Clinic | falls in Parkinson | dysfunction gives chorea, dystonia | overactivity gives excitotoxicity
+> One slide calls dopamine the main inhibitory transmitter: learn GABA.
+= The alternating syndromes
+| | Weber | Millard-Gubler | Foville | Avellis
+| Level | midbrain | ventral pons | pons, tegmentum | lateral medulla
+| Nerve, same side | III | VII | VI | X
+> The body is weak on the opposite side in all four.
+= The three gaits
+| | Hemiplegic | Parkinsonian | Cerebellar
+| Looks like | stiff leg swung in an arc | small shuffling steps | wide-based, unsteady
+
+## anat3-neuro-N11
+= Dorsal columns or spinothalamic?
+| | DCML | Spinothalamic
+| Carries | fine touch, vibration, proprioception | pain, temperature, crude touch
+| Crosses | in the medulla | at once, in the cord
+| Cut in half a cord: loss | on the same side | on the opposite side
+> Both end in the *VPL* of the thalamus, not in the pulvinar.
+= Gracilis or cuneatus?
+| | Gracilis (Goll) | Cuneatus (Burdach)
+| Comes from | lower limb, below T6 | upper limb, T6 and above
+| In the dorsal column | medial | lateral
+= Medial or lateral lemniscus?
+| | Medial lemniscus | Lateral lemniscus
+| Carries | fine touch and proprioception | hearing
+= Lateral or anterior spinothalamic?
+| | Lateral spinothalamic | Anterior spinothalamic
+| Carries | pain + temperature | crude touch + pressure
+= Posterior or anterior spinocerebellar?
+| | Posterior spinocerebellar | Anterior spinocerebellar
+| Course | stays on the same side | crosses twice
+| Peduncle | inferior | superior
+> Spinocerebellar tracts end on the *same* side, so "all ascending tracts cross" is false.
+
+## anat3-neuro-N12
+= Sympathetic or parasympathetic?
+| | Sympathetic | Parasympathetic
+| Starts in | T1–L2 | III, VII, IX, X + S2–S4
+| Ganglia | beside the spine or in front of the aorta | near or in the organ
+| Last transmitter | noradrenaline | ACh
+| Pupil, heart | big pupil, fast heart | small pupil, slow heart
+> The first neuron uses ACh in both. Sweat glands: sympathetic, but ACh.
+= III, IV, VI
+| | III oculomotor | IV trochlear | VI abducens
+| Starts in | midbrain, leaves in front | back of the midbrain, crosses | pons
+| Muscle | most eye muscles + levator of the lid | superior oblique | lateral rectus
+> IV moves the eye *down and in*, not up.
+= V1, V2, V3
+| | V1 ophthalmic | V2 maxillary | V3 mandibular
+| Leaves by | superior orbital fissure | foramen rotundum | foramen ovale
+| Type | ~sensory | ~sensory | sensory + motor
+= Where is the visual lesion?
+| | Optic nerve | Chiasm | Optic tract | Occipital cortex
+| Defect | one blind eye | bitemporal hemianopia | opposite homonymous hemianopia | opposite hemianopia, macula spared
+= Somatic or autonomic motor system?
+| | Somatic | Autonomic
+| Motor neurons to the target | 1 | 2
+
+## anat3-ent-E1
+= Right or left recurrent nerve?
+| | Right recurrent nerve | Left recurrent nerve
+| Turns under | the right subclavian artery | the aortic arch
+| Course | neck only, oblique | chest, then vertical in the groove
+| Inferior thyroid artery | in front of its branches | behind its branches
+> Both are branches of *X*, not IX. Only the left one passes through the chest.
+= Superior or inferior thyroid artery?
+| | Superior thyroid artery | Inferior thyroid artery
+| From | external carotid (1st branch) | thyrocervical trunk (subclavian)
+| Reaches | the upper pole | the back border
+= The three thyroid veins
+| | Superior vein | Middle vein | Inferior veins
+| Drain into | internal jugular, by the thyro-linguo-facial trunk | internal jugular, directly | left brachiocephalic vein
+> The inferior veins follow no artery.
+= PTH or calcitonin?
+| | PTH | Calcitonin
+| Blood calcium | raises it | lowers it
+= In front or behind the thyroid?
+| | In front | Behind
+| Structures | larynx and trachea | pharynx, oesophagus, recurrent nerves, parathyroids
+
+## anat3-ent-E2
+= The two parts of the external canal
+| | Cartilaginous part | Bony part
+| Share | outer 1/3 | inner 2/3
+| Skin | thick, with hairs and wax glands | thin, no hair, no gland
+| Frame | cartilage of the auricle | temporal bone
+> Any option with "2/3 cartilaginous" is false.
+= External, middle, inner ear
+| | External ear | Middle ear | Inner ear
+| Content | auricle + auditory canal | tympanic cavity, mastoid cells, tube | bony + membranous labyrinth
+| Filled with | air, open to the outside | air, closed | fluids
+| Role | collects and localises sound | transmits and amplifies | hearing + balance
+
+## anat3-ent-E3
+= Oval or round window?
+| | Oval window | Round window
+| Other name | fenestra vestibuli | fenestra cochleae
+| Closed by | the stapes footplate | the secondary tympanic membrane
+= Tensor tympani or stapedius?
+| | Tensor tympani | Stapedius
+| Nerve | V3 | VII
+| Inserts on | the handle of the malleus | the neck of the stapes
+| Action | tightens the eardrum | tilts the stapes: acoustic reflex
+= The walls of the box
+| | Roof | Floor | Anterior | Posterior
+| Neighbour | middle cranial fossa | jugular bulb | carotid artery + auditory tube | mastoid
+> Medial wall = *labyrinth* (promontory, windows). Lateral wall = eardrum.
+= The ossicle joints
+| | Exists | Does NOT exist
+| Joint | incudo-malleolar, incudo-stapedial | malleo-stapedial
+= Pars tensa or pars flaccida?
+| | Pars flaccida | Rest of the eardrum
+| Fibrous layer | absent | present
+
+## anat3-ent-E4
+= Bony or membranous labyrinth?
+| | Bony labyrinth | Membranous labyrinth
+| Fluid | perilymph | endolymph
+| Parts | cochlea, vestibule, semicircular canals | cochlear duct, utricle, saccule, semicircular ducts
+> Utricle, saccule and the organ of Corti belong to the *membranous* labyrinth.
+= The three receptors
+| | Organ of Corti | Maculae | Ampullary crests
+| In | cochlear duct | utricle + saccule | semicircular ducts
+| Senses | hearing | gravity, static balance | rotation, kinetic balance
+= Scala vestibuli or scala tympani?
+| | Scala vestibuli | Scala tympani
+| Position | above the spiral lamina | below the spiral lamina
+= The two branches of VIII
+| | Cochlear nerve | Vestibular nerve
+| Position | in front | behind
+| Sense | hearing | balance
+> Both pass in the internal acoustic meatus.
+
+## anat3-ent-E5
+= Crico-arytenoid or crico-thyroid joint?
+| | Crico-arytenoid joint | Crico-thyroid joint
+| Movement | rotation + gliding | tilt of the cricoid
+| Result | opens and closes the glottis | tension of the vocal cords
+= The two processes of the arytenoid
+| | Vocal process | Muscular process
+| Position | in front | on the side
+| Attaches | ~the vocal ligament | the crico-arytenoid muscles
+> MOCK Q7 and EX21 Q27 D swap them.
+= Thyroid or cricoid cartilage?
+| | Thyroid cartilage | Cricoid cartilage
+| Shape | 2 plates, open behind | signet ring, the only complete ring
+= Unpaired or paired cartilages?
+| | Unpaired | Paired
+| Which | thyroid, cricoid, epiglottis | arytenoids, corniculates, cuneiforms
+> The hyoid and the septal cartilage are *not* cartilages of the larynx.
+= Vocal or vestibular ligament?
+| | Vocal ligament | Vestibular ligament
+| Level | lower | upper
+| From the thyroid angle to | ~the vocal process of the arytenoid | ~the arytenoid
+
+## anat3-ent-E6
+= Opener, closer, tensor
+| | Posterior crico-arytenoid | Lateral crico-arytenoid | Cricothyroid
+| Job | the only opener | closes the glottis | the only tensor
+| Nerve | ~recurrent | ~recurrent | external laryngeal
+> *P*osterior = o*P*ens. Every intrinsic muscle is on the recurrent nerve, except the cricothyroid.
+= Superior laryngeal or recurrent nerve?
+| | Internal laryngeal | External laryngeal | Recurrent
+| Gives | sensation above the cords | the cricothyroid muscle | all the other muscles + sensation below the cords
+= The three floors
+| | Supraglottis | Glottis | Infraglottis
+| Holds | vestibule, false cords, ventricle | true vocal cords, rima glottidis | inside of the cricoid ring
+| Lymph | internal jugular chain | none in the vocal cords | pre- and paratracheal nodes
+= Which nerve is cut?
+| | External laryngeal | One recurrent | Both recurrents
+| Cord | normal but slack | paramedian, one side | paramedian, right and left
+| Result | weak voice | voice little changed | lost voice + difficult breathing
+= Frequency or intensity?
+| | Frequency (Hz) | Intensity (dB)
+| Depends on | speed of vibration of the cords | subglottic pressure
+
+## anat3-ent-E7
+= Naso-, oro-, laryngopharynx
+| | Nasopharynx | Oropharynx | Laryngopharynx
+| Behind | the nasal cavity | the mouth | the larynx
+| Holds | adenoids, opening of the auditory tube | palatine and lingual tonsils | piriform fossae
+| Sensory nerve | V2 | IX | internal laryngeal (X)
+> The *palatine* tonsils are in the oropharynx. The *pharyngeal* tonsil (adenoids) is in the nasopharynx.
+= Constrictors or longitudinal muscles?
+| | Constrictors | Longitudinal muscles
+| Which | superior, middle, inferior | stylo-, salpingo-, palatopharyngeus
+| Action | push the bolus down | lift the pharynx and larynx
+= The two exceptions to nerve X
+| | Stylopharyngeus | Tensor veli palatini
+| Nerve | IX | V3
+| Belongs to | the pharynx | the soft palate
+= The stages of swallowing
+| | Stage 1, mouth | Stage 2, pharynx | Stage 3, oesophagus
+| Control | voluntary | ~involuntary | ~involuntary
+| What happens | the tongue pushes the bolus back | nose and larynx are closed | cricopharyngeus relaxes
+
+## anat3-ent-E8
+= The four openings of the lateral wall
+| | Superior meatus | Middle meatus | Inferior meatus | Spheno-ethmoidal recess
+| Receives | posterior ethmoid cells | anterior ethmoid, maxillary, frontal | nasolacrimal duct | sphenoid sinus
+> A meatus lies *under* its concha: the middle meatus is between the middle and inferior conchae.
+= The conchae
+| | Superior + middle conchae | Inferior concha
+| Bone | parts of the ethmoid | an independent bone
+= Bones of the septum or of the floor?
+| | Septum | Floor
+| Made of | perpendicular plate of the ethmoid, vomer, septal cartilage | palatine process of the maxilla, horizontal plate of the palatine
+> The palatine bone is not part of the septum.
+= Front or back opening?
+| | Piriform aperture | Choanae
+| Position | front | back
+
+## anat3-mx-F4
+= The four sinuses
+| | Frontal | Ethmoidal | Maxillary | Sphenoidal
+| Position | above the orbit | between orbit and nose | inside the maxilla, under the orbit | centre of the skull base
+| Size, shape | triangular, the highest | 3–18 thin cells each side | the largest, a pyramid | 2 cavities split by a septum
+| Opens into | middle meatus, by the frontonasal duct | middle meatus + superior meatus | middle meatus, by its ostium | spheno-ethmoidal recess
+= Anterior or posterior ethmoid?
+| | Anterior + middle cells | Posterior cells
+| Open into | ~middle meatus | superior meatus
+= Dangerous neighbours
+| | Maxillary sinus | Sphenoid sinus
+| Neighbour | tooth roots in the floor | pituitary above, internal carotid beside
+| Clinic | sinusitis from a tooth | route to the pituitary
+
+## anat3-mx-F5a
+= Touch or taste of the tongue?
+| | Anterior 2/3 | Posterior 1/3 | Base
+| Touch | lingual nerve (V3) | IX, for both senses | internal laryngeal (X)
+| Taste | chorda tympani (VII) | ~IX | X
+> The lingual nerve gives touch, *not* taste. Taste only travels with it.
+= XII or X for the muscles?
+| | XII | X
+| Moves | all the muscles except one | the palatoglossus only
+= The movements of the tongue
+| | Protrusion | Retraction | Elevation | Depression
+| Muscles | genioglossus, both sides | styloglossus + hyoglossus | styloglossus + palatoglossus | hyoglossus + genioglossus
+> XII palsy: the tongue deviates to the *weak* side.
+= Which duct opens where?
+| | Parotid duct | Submandibular duct | Sublingual ducts
+| Opens | cheek, opposite the upper 2nd molar | papilla beside the frenulum | ~along the sublingual fold
+= Lymph of the tongue
+| | Tip | Anterior 2/3 | Posterior 1/3
+| First nodes | submental, both sides | submandibular, same side | deep cervical, jugulodigastric
+
+## anat3-mx-F5b
+= The three salivary glands
+| | Parotid | Submandibular | Sublingual
+| Secretion | purely serous | mixed, serous more | mixed, mucous more
+| Duct | Stensen | Wharton | Rivinus
+| Size | the largest | 2nd | the smallest
+> The submandibular gland is *not* purely mucous.
+= IX or VII for the saliva?
+| | Parotid | Submandibular + sublingual
+| Nerve | IX | VII, by the chorda tympani
+| Ganglion | otic | ~submandibular
+> The facial nerve crosses the parotid but gives it no secretory fibre.
+= Tensor or levator veli palatini?
+| | Tensor veli palatini | Levator veli palatini
+| Nerve | V3 | pharyngeal plexus
+| Action | tenses the soft palate | raises the soft palate
+= The two parts of the hard palate
+| | Front | Back
+| Bone | palatine processes of the maxillae | horizontal plates of the palatine bones
+
+## anat3-mx-O4
+= Superior or inferior oblique?
+| | Superior oblique | Inferior oblique
+| Nerve | IV | III
+| Main action | intorsion | extorsion
+| Vertical action | depression | elevation
+> The names are misleading: the *superior* oblique looks down. Both abduct.
+= Superior or inferior rectus?
+| | Superior rectus | Inferior rectus
+| Vertical action | elevation | depression
+| Torsion | intorsion | extorsion
+> Both also adduct.
+= III, IV or VI palsy?
+| | III palsy | IV palsy | VI palsy
+| The eye | down and out, ptosis, big pupil | double vision looking down and in | turned in, cannot abduct
+| Muscle lost | levator, sphincter and most eye muscles | superior oblique | lateral rectus
+= Lesions of the visual path (left side)
+| | Left optic nerve | Chiasm | Left optic tract or radiation
+| Field lost | the whole left eye | both temporal fields | the right half of both fields
+| Name | ~ | bitemporal hemianopia | right homonymous hemianopia
+
+## anat3-mx-O5
+= Light reflex or corneal reflex?
+| | Light reflex | Corneal reflex
+| In | II | V1
+| Out | III | VII
+| Result | both pupils constrict | both eyes blink
+= Light reflex or near response?
+| | Light reflex | Near response
+| Trigger | ~light in one eye | ~looking at a near object
+| Visual cortex | not needed | needed
+| Result | the pupils constrict, nothing more | thicker lens + miosis + convergence
+= Nuclei of III, IV and VI
+| | III | IV | VI
+| Nucleus | midbrain, leaves in front | midbrain, its fibres cross before leaving | pons
+> Left trochlear nucleus lesion = *right* superior oblique palsy.
+= The roots of the ciliary ganglion
+| | Parasympathetic | Sympathetic | Sensory
+| Comes from | III, inferior division | internal carotid plexus | nasociliary (V1)
+| In the ganglion | makes a synapse | ~passes through | ~passes through
+| Goes to | sphincter pupillae + ciliary muscle | dilator pupillae | cornea, iris, ciliary body
+= Tears or movements?
+| | VII | III
+| Parasympathetic for | the lacrimal gland | pupil + lens
+
+## anat3-mx-O6
+= Ptosis or facial palsy?
+| | Ptosis | Facial palsy
+| Nerve | III (levator) | VII
+| The lid | droops | cannot close
+= Glaucoma or papilloedema?
+| | Glaucoma | Papilloedema
+| Pressure | high in the eye | high in the skull
+| Optic disc or nerve | nerve damaged | disc swollen
+= Glaucoma or cataract?
+| | Glaucoma | Cataract
+| Touches | the optic nerve | the lens
+= Open-angle or closed-angle glaucoma?
+| | Open-angle | Closed-angle
+| Pressure rise | small, slow | high, sudden
+= Blowout fracture: which wall?
+| | Floor | Medial wall | Lateral wall
+| Frequency | the first to break | 2nd | the rarest, the strongest
+| Falls into | maxillary sinus | ethmoid cells | ~
+= Stye or chalazion?
+| | Chalazion | Stye
+| Cause | blocked meibomian gland | infected gland at the lid edge
+= Artery or vein: which hole?
+| | Ophthalmic artery | Superior ophthalmic vein
+| Passes by | optic canal | ~superior orbital fissure
+| Other end | internal carotid | cavernous sinus

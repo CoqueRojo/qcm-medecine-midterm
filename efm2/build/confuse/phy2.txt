@@ -1,0 +1,669 @@
+# PHYSIOLOGY 2 · "Don't mix up" tables (format: see build.py)
+
+## phy2-ren-R1
+= Urea, uric acid, creatinine
+| | Urea | Uric acid | Creatinine
+| Comes from | proteins, by ammonia and the liver | nucleic acids | creatine phosphate of the muscle
+= Normal or abnormal in urine?
+| | Normal in urine | Abnormal in urine
+| Substances | urea, creatinine, uric acid, Na⁺ | glucose, albumin, red cells
+> Natriuria (sodium) is normal.
+= Kidney or lungs?
+| | Kidney | Lungs
+| Regulates | volume, osmolarity, electrolytes, H⁺/HCO₃⁻ | PaCO₂
+> In a kidney question, PaCO₂ is always the wrong option.
+= Albuminuria, haematuria, pyuria
+| | Haematuria | Pyuria | Acetonuria
+| In the urine | red cells | leukocytes | ketones
+
+## phy2-ren-R2
+= Afferent or efferent arteriole?
+| | Afferent | Efferent
+| Carries | all the plasma, before filtration | the 80 % not filtered
+| Size | larger | smaller
+= Filtered, reabsorbed, excreted
+| | Filtered | Reabsorbed | Excreted
+| Per minute | 120 mL | 119 mL | 1 mL
+= The units of GFR
+| | Per second | Per minute | Per day
+| GFR | 2 mL | 120 mL | ≈ 170 L
+> Check the unit before you tick.
+= No ADH or maximal ADH?
+| | No ADH (diabetes insipidus) | Maximal ADH (dehydration)
+| Urine per day | 22.5 L | 375 mL
+| Filtration | ~unchanged | ~unchanged
+> ADH changes the reabsorption of water, *not* the filtration.
+
+## phy2-ren-R3
+= What stops what?
+| | Endothelium | Basement membrane | Podocyte slits
+| Size | pores of 70–90 nm | cut-off 8 nm, negative | 30 nm, negative
+| Stops | blood cells | albumin | large anions
+> Albumin (≈ 7 nm) would pass by its size: its *negative charge* stops it.
+= Passes or not?
+| | Filtered freely | Not filtered
+| Substances | glucose, urea, creatinine, amino acids | protein-bound calcium, iron, thyroid hormone
+= The forces
+| | Blood hydrostatic | Colloid osmotic | Capsular hydrostatic
+| Value | 55 mmHg | 30 mmHg | 15 mmHg
+| Direction | out | ~back in | ~back in
+= GFR up or down?
+| | GFR up | GFR down
+| Afferent arteriole | dilates | constricts
+| Efferent arteriole | constricts | dilates
+> The same word gives the opposite result on the two arterioles.
+
+## phy2-ren-R4a
+= Myogenic or tubuloglomerular feedback?
+| | Myogenic (Bayliss) | Tubuloglomerular feedback
+| Senses | the stretch of the arteriole | NaCl at the macula densa
+| Slide name | intrinsic | extrinsic
+> Both act on the *afferent* arteriole.
+= Macula densa, granular, mesangial cells
+| | Macula densa | Granular cells | Mesangial cells
+| Role | chemoreceptor, senses NaCl | mechanoreceptor, stores renin | turns ATP into adenosine
+| Where | wall of the tubule | around the arterioles | between the capillaries
+= Afferent or efferent: who acts?
+| | Afferent arteriole | Efferent arteriole
+| Target of | myogenic mechanism, TGF | angiotensin II
+
+## phy2-ren-R4b
+= Renin or ACE?
+| | Renin | ACE
+| Made by | granular cells of the kidney | mainly the lungs
+| Transforms | angiotensinogen → angiotensin I | angiotensin I → angiotensin II
+= RAAS or ANP?
+| | Angiotensin II, aldosterone | ANP
+| Blood pressure | raise it | lowers it
+| Sodium | kept | lost in the urine
+> ACE raises the pressure. ACE *inhibitors* lower it. Inulin does nothing.
+= What raises aldosterone?
+| | High K⁺ | Low blood volume
+| Renin | unchanged | increased
+| Aldosterone | ~increased, directly | ~increased, by angiotensin II
+= Sympathetic α or β?
+| | α | β
+| Effect in the kidney | afferent constriction | renin secretion
+
+## phy2-ren-R5a
+= Primary or secondary active transport?
+| | Primary active | Secondary active
+| Example | Na⁺/K⁺ pump | SGLT, Na⁺–H⁺ exchange
+| ATP | uses it directly | uses the Na⁺ gradient
+= Cortical or juxtamedullary nephron?
+| | Cortical | Juxtamedullary
+| Share | 85 % | 15 %
+| Loop | short | very long, concentrates the urine
+| Around it | peritubular capillaries | vasa recta
+= Glucose, urea, Na⁺
+| | Glucose | Na⁺
+| Reabsorption | entirely, in health | almost all, a little stays in the urine
+> Filtered *and* entirely reabsorbed = glucose only.
+= Through or between the cells?
+| | Transcellular | Paracellular
+| Path | through the cytoplasm | through the leaky junctions
+
+## phy2-ren-R5b
+= Descending or ascending limb?
+| | Descending limb | Ascending limb
+| Water | goes out | cannot cross
+| NaCl | cannot cross | is pumped out
+| Fluid at its end | 1200–1400 mOsm | 100 mOsm
+> The *ascending* limb builds the gradient. The descending limb only follows.
+= Where does the water come back?
+| | PCT | Descending limb | Later segments
+| Water | 65 % | 20 % | 15 %
+| Control | follows the salt | unregulated | hormones
+= ADH or ANP?
+| | ADH | ANP
+| From | posterior pituitary | right atrium
+| Urine | less | more
+
+## phy2-ren-R6
+= Buffers, lungs, kidneys
+| | Buffers | Lungs | Kidneys
+| Speed | the fastest | ~intermediate | the slowest
+| Act on | H⁺, bound at once | PCO₂ | H⁺ out, HCO₃⁻ back
+= H⁺ or HCO₃⁻ in the tubule?
+| | H⁺ | HCO₃⁻
+| The kidney | secretes it | reabsorbs it
+> It does *not* secrete HCO₃⁻ into the urine.
+= PCT or DCT for H⁺?
+| | PCT | DCT
+| H⁺ secretion | Na⁺–H⁺ exchange, secondary active | H⁺ ATPase, primary active
+= Acidosis or alkalosis?
+| | Acidosis | Alkalosis
+| Blood pH | under 7.35 | over 7.45
+| K⁺ in the blood | rises: K⁺ leaves the cells | ~falls
+= Phosphate or ammonia?
+| | Phosphate buffer | Ammonia buffer
+| Origin | filtered | made from amino acids
+
+## phy2-ren-RX
+= Small or big stone?
+| | Small stone in the ureter | Big stone in the renal pelvis
+| Pain | very painful, spasms | may be painless
+= Cause of haematuria or not?
+| | Cause | NOT a cause
+| Which | kidney stones, prostate cancer | diabetes insipidus, gastric cancer
+= Risk of bladder cancer or not?
+| | Risk | NOT a risk
+| Factor | tobacco, chemotherapy | young age, beer potomania
+= ANP or ADH: what triggers it?
+| | ANP | ADH
+| Trigger | stretch of the heart | high osmolarity, low volume
+
+## phy2-bio-B1
+= Catabolism or anabolism?
+| | Catabolism | Anabolism
+| Does | breaks large molecules | builds large molecules
+| Energy | released: exergonic | used: endergonic
+| ATP | is made | is spent
+= Macro- or micronutrient?
+| | Macronutrients | Micronutrients
+| Which | water, carbohydrates, lipids, proteins | vitamins, minerals
+> Water *is* a macronutrient. CO₂ is not a nutrient.
+= Energy per gram
+| | Fat | Alcohol | Carbohydrate, protein
+| kcal/g | 9 | 7 | 4
+> 38 kJ/g = fat. Glucose ≈ 17 kJ/g.
+= Essential nutrient or RDA?
+| | Essential nutrient | RDA
+| Says | what must be eaten | how much is needed
+| Varies with age, sex | no | yes
+
+## phy2-bio-B2a
+= The three disaccharides
+| | Sucrose | Lactose | Maltose
+| Made of | glucose + fructose | glucose + galactose | glucose + glucose
+| Enzyme | sucrase | lactase | maltase
+= Starch or cellulose?
+| | Starch | Cellulose
+| Units | ~glucose | ~glucose
+| Digested by humans | yes | no, no enzyme
+= Glycolysis: made or kept?
+| | ATP made | ATP spent | Net ATP
+| Per glucose | 4 | 2 used first | 2 gained
+= NAD⁺ or FAD?
+| | NAD⁺ | FAD
+| From | niacin | riboflavin
+| Becomes | NADH + H⁺ | FADH₂
+
+## phy2-bio-B2b
+= Where does each step happen?
+| | Glycolysis | Krebs cycle | Electron transport
+| Place | cytosol | mitochondrial matrix | inner membrane
+| Needs a mitochondrion | no | ~yes | ~yes
+| Main product | pyruvate | CO₂, NADH, FADH₂ | most of the ATP + water
+= The words that look alike
+| | Glycogenesis | Glycogenolysis | Gluconeogenesis | Glycolysis
+| Does | glucose → glycogen | glycogen → glucose | makes new glucose | glucose → pyruvate
+| Stimulated by | insulin | glucagon, adrenaline | cortisol, glucagon | ~
+> *-genesis* = makes, *-lysis* = breaks. *neo* = new.
+= Glycogen of the muscle or of the liver?
+| | Muscle | Liver
+| Share of the glycogen | most of it, 75 % | the smaller part
+| Glucose to the blood | no, kept for itself | yes
+
+## phy2-bio-B3
+= The four lipoproteins
+| | Chylomicron | VLDL | LDL | HDL
+| Richest in | triglyceride 90 % | triglyceride 55 % | cholesterol | protein 50 %
+| Size | the biggest | 30–80 nm | 18–25 nm | the smallest, the densest
+> The density goes up with the *protein*, not with the fat.
+= LDL or HDL?
+| | LDL | HDL
+| Takes cholesterol | to the cells | back to the liver
+| A high level is | bad | good
+= Fatty acids or cholesterol?
+| | Fatty acids | Cholesterol
+| Energy | major fuel | never used for energy
+| Gives | eicosanoids | steroid hormones, vitamin D
+= Cis or trans?
+| | Cis | Trans
+| H atoms | same side | opposite sides
+| Chain | bent | straight
+
+## phy2-bio-B4
+= Na⁺ or K⁺?
+| | Na⁺ | K⁺
+| The pump moves | 3 out | 2 in
+| Mostly | outside: 140 / 15 | inside: 5 / 140
+= Relaxed muscle or rigor mortis?
+| | Relaxed muscle | Rigor mortis
+| Myosin head | cocked, ADP + Pi bound, not attached | stuck to actin
+| ATP | available | none
+> ATP is needed to *detach* the head.
+= ATP binds or ATP is split?
+| | ATP binds | ATP is hydrolysed
+| The head | detaches | is re-energised
+= Photosynthesis or respiration?
+| | Photosynthesis | Respiration
+| Makes | O₂ + NADPH | H₂O + ATP
+= Digoxin: pump and heart
+| | The Na⁺/K⁺ pump | The heartbeat
+| Digoxin | blocks it | makes it stronger, by more Ca²⁺
+
+## phy2-bio-B5a
+= Leptin, insulin, ghrelin
+| | Leptin | Insulin | Ghrelin
+| From | fat cells | pancreatic β cells | stomach
+| Effect | satiety, the main signal | satiety, weaker | hunger
+= Cyanide or DNP?
+| | Cyanide | DNP
+| Target | blocks complex IV | makes the membrane leak H⁺
+| O₂ use | falls | rises
+| Heat | ~not the main effect | rises a lot
+> ATP falls in both.
+= Short- or long-term signal?
+| | Short-term | Long-term
+| Time | minutes to hours | weeks to years
+| Example | ghrelin, PYY, CCK | leptin
+
+## phy2-bio-B5b
+= Neuropeptide Y or peptide YY?
+| | Neuropeptide Y (NPY) | Peptide YY (PYY)
+| From | the brain, arcuate nucleus | the gut, ileum and colon
+| Effect | hunger | satiety
+= NPY/AgRP neurons or POMC neurons?
+| | NPY / AgRP | POMC
+| Effect | stimulate appetite | inhibit eating
+| Product | ~AgRP | α-MSH
+| Stimulated by | ghrelin | leptin
+= PYY or CCK?
+| | PYY | CCK
+| Made in | ileum + colon | duodenum + jejunum
+| Also | proportional to the calories | bile and pancreatic enzymes
+= Rare or common obesity?
+| | Leptin gene mutation | Common obesity
+| Leptin level | absent | high, with resistance
+= BMI
+| | Optimal | Overweight | Obese
+| kg/m² | 20–25 | > 25 | > 30
+
+## phy2-mus-M1
+= Skeletal, cardiac, smooth
+| | Skeletal | Cardiac | Smooth
+| Nuclei | many, peripheral | ~one, central | ~one, central
+| Striations | ~yes | ~yes | none
+| Links | none between fibres | intercalated disks | gap junctions
+| Ca²⁺ binds | ~troponin | ~troponin | calmodulin
+| Speed | the fastest | intermediate | the slowest
+= A band, I band, H zone
+| | A band | I band | H zone
+| Contains | the whole thick filament | thin filaments only | thick filaments only
+= Fibre or myofibril?
+| | Fascicle | Fibre | Myofibril
+| Is | a bundle of fibres | one whole cell | a bundle of filaments inside the cell
+= Z disc or M line?
+| | Z disc | M line
+| Position | ends of the sarcomere | centre
+| Holds | thin filaments | thick filaments
+
+## phy2-mus-M2
+= Which band changes?
+| | Shortens | Stays the same
+| Band | I band, H zone | A band
+> The filaments themselves never change their length.
+= Troponin or tropomyosin?
+| | Troponin | Tropomyosin
+| Role | binds Ca²⁺ | covers the myosin-binding sites
+= Isotonic, isometric, eccentric
+| | Isotonic | Isometric | Eccentric
+| The muscle | shortens | keeps its length | lengthens under load
+= ATP binds or ATP splits?
+| | ATP binds | ATP splits | ADP + P leave
+| Myosin head | detaches | is cocked again | makes the power stroke
+
+## phy2-mus-M3
+= Myasthenia gravis or Lambert–Eaton?
+| | Myasthenia gravis | Lambert–Eaton
+| Side | postsynaptic | presynaptic
+| Target | nicotinic ACh receptors | voltage-gated Ca²⁺ channels
+= Curare or succinylcholine?
+| | Curare | Succinylcholine
+| On the receptor | antagonist | agonist
+| Relaxant | non-depolarising | depolarising
+= mEPP, EPP, AP
+| | mEPP | EPP
+| Size | 0.5 mV | ~50 mV
+= DHP receptor, RyR, SERCA
+| | DHP receptor | RyR | SERCA
+| Where | T tubule | SR membrane, releases Ca²⁺ | SR membrane, pumps Ca²⁺ back
+| Job | senses the voltage | lets Ca²⁺ out | ends the contraction
+= Two Ca²⁺, two places
+| | In the nerve terminal | In the muscle fibre
+| Ca²⁺ | releases ACh | uncovers the actin sites
+> ACh never reaches the SR or the T tubules.
+= Coupling: skeletal, cardiac, smooth
+| | Skeletal | Cardiac | Smooth
+| Ca²⁺ coupling | DHP–RyR, partly mechanical | Ca²⁺ releases Ca²⁺ | calmodulin → MLCK
+
+## phy2-mus-M4
+= Muscle spindle or Golgi tendon organ?
+| | Muscle spindle | Golgi tendon organ
+| Senses | length | tension
+| Where | ~inside the muscle | ~around the tendon
+| Effect | stretch reflex | inhibition, by Ib fibres
+= Incomplete or complete tetanus?
+| | Incomplete tetanus | Complete tetanus
+| Between two stimuli | partial relaxation | no relaxation
+= Treppe or fatigue?
+| | Treppe | Fatigue
+| Muscle | rested, each twitch gets stronger | tired, force falls
+= Slow or fast motor unit?
+| | Slow unit | Fast unit
+| Myosin | long cycle, saves ATP | rapid cycle
+| Use | posture, repetitive work | high power
+= The fibre or the whole muscle?
+| | One fibre | The whole muscle
+| Answer | all-or-none | graded, by recruitment
+
+## phy2-mus-M5
+= The three fibre types
+| | Slow oxidative (I) | Fast oxidative-glycolytic | Fast glycolytic
+| Colour | dark red | red | pale
+| Fatigue | resistant, the most enduring | resistant, but less | tires easily
+| Use | posture | standing, walking | jumping, sprint
+= The three sources of ATP
+| | Creatine phosphate | Glycolysis | Oxidation
+| Speed | the fastest | fast | slower
+| O₂ | ~no | ~no | needed
+| Note | ~ | ends in lactic acid | gives the most ATP
+= Fatigue or rigor?
+| | Fatigue | Rigor
+| ATP lost | ~30 % | 100 %
+| Cross-bridges | still able to detach | stuck
+= Strength or endurance training?
+| | Strength | Endurance
+| Main change | hypertrophy: larger fibres | more mitochondria and oxidative enzymes
+= Atrophy, hypertrophy: size or number?
+| | Changes | Does NOT change
+| The fibres | their size | their number
+
+## phy2-mus-M6
+= Duchenne or Becker?
+| | Duchenne | Becker
+| Dystrophin | none | partly works
+| Severity | severe | milder
+> Both are X-linked. Big calves = fat and fibrous tissue, not strength.
+= McArdle, Tarui, Pompe
+| | McArdle | Tarui | Pompe
+| Type | V | VII | II
+| Enzyme | phosphorylase | phosphofructokinase | acid maltase
+| Remember | second wind | cramps with strenuous exercise | big heart, death before 2 years
+= Myasthenia, Lambert–Eaton, ALS
+| | Myasthenia gravis | Lambert–Eaton | ALS
+| Where | ACh receptor | presynaptic Ca²⁺ channel | motor neuron
+= CK-M or biopsy?
+| | CK-M | Biopsy + dystrophin stain
+| In Duchenne | points to it, very high | confirms it
+
+## phy2-neu-N1a
+= Pre- or postganglionic?
+| | Preganglionic | Postganglionic sympathetic
+| Transmitter | ACh, always | noradrenaline, mostly
+| Receptor | nicotinic | adrenergic
+= The three sympathetic exceptions
+| | Sweat glands | Renal vessels | Adrenal gland
+| Special | release ACh | release dopamine | no ganglion
+= Sympathetic or parasympathetic?
+| | Sympathetic | Parasympathetic
+| Pupil | dilated | constricted
+| Bronchi | dilated airways | narrow airways
+| Digestion | slowed | stimulated
+| Bladder sphincter | contracted | relaxed
+= Dorsal or ventral root?
+| | Dorsal root | Ventral root
+| Carries | sensory, coming in | motor, going out
+= Nicotinic or muscarinic?
+| | Nicotinic | Muscarinic
+| Where | all the ganglia | organs of the parasympathetic
+| Type | ion channel | G-protein receptor
+
+## phy2-neu-N1b
+= The four mechanoreceptors
+| | Merkel | Meissner | Pacinian | Ruffini
+| Adapts | ~slowly | ~rapidly | ~rapidly | ~slowly
+| Senses | form, texture, edges | skin motion, grip | vibration | skin stretch
+> Slow = Merkel + Ruffini. Fast = Meissner + Pacinian.
+= First pain or second pain?
+| | First pain | Second pain
+| Fibre | Aδ, myelinated | C, unmyelinated
+= Posterior columns or spinothalamic?
+| | Posterior columns | Spinothalamic
+| Carry | fine touch, vibration, proprioception | pain, temperature, crude touch
+= Rubrospinal or vestibulospinal?
+| | Rubrospinal | Lateral vestibulospinal
+| Activates | flexors | extensors
+= Para-, tetra-, hemi-, diplegia
+| | Paraplegia | Tetraplegia | Hemiplegia | Monoplegia
+| Paralysed | both legs | all four limbs | one side of the body | one limb
+= Free or encapsulated ending?
+| | Free endings | Encapsulated
+| Threshold | high | low
+| Senses | pain, temperature | touch, pressure, vibration
+
+## phy2-neu-N2a
+= Dendrites or axon?
+| | Dendrites | Axon
+| Number | 0, 1 or many | exactly one
+| Nissl granules | present | absent
+| Potentials | graded, local | action potentials
+= Golgi type I or II?
+| | Golgi I | Golgi II
+| Axon | long, reaches a peripheral organ | short
+= Depolarise, repolarise, hyperpolarise
+| | Depolarisation | Repolarisation | Hyperpolarisation
+| Vm | becomes less negative | goes back to rest | becomes more negative than rest
+= Rest, K⁺, Na⁺
+| | Resting potential | EK | ENa
+| Value | −70 mV | −90 mV | +60 mV
+> Rest is close to EK, because the membrane mostly leaks K⁺.
+= Channel or pump?
+| | Channel | Pump
+| Energy | passive | uses ATP
+= Motor or sensory neuron?
+| | Motor neuron | Sensory neuron
+| Axon | long | short
+| Direction | CNS → effector | periphery → CNS
+
+## phy2-neu-N2b
+= Graded potential or action potential?
+| | Graded potential | Action potential
+| Size | follows the stimulus | all-or-none, constant
+| Travels | fades with distance | without loss
+| Channels | ligand- or mechanically gated | voltage-gated
+| Refractory period | none | yes
+= Up or down?
+| | Rising phase | Falling phase
+| Ion | Na⁺ goes in | K⁺ goes out
+| Feedback | positive | negative
+= Absolute or relative refractory period?
+| | Absolute | Relative
+| New AP | impossible | possible with a very large stimulus
+| When | during the spike | during the dip
+= Closed or inactivated Na⁺ channel?
+| | Closed (rest) | Inactivated
+| Can it open? | yes | no, it must reset first
+| Closed gate | the activation gate | the inactivation gate
+= A, B, C fibres
+| | A | B | C
+| Speed | 130 m/s | 15 m/s | 2 m/s
+| Myelin | ~yes | ~yes | none
+> A stronger stimulus gives *more* APs, never bigger ones.
+
+## phy2-neu-N3a
+= Temporal or spatial summation?
+| | Temporal | Spatial
+| Neurons | only one, firing faster | several, at the same time
+= EPSP or IPSP?
+| | EPSP | IPSP
+| Ion | Na⁺ in | Cl⁻ in
+| Effect | nearer to the threshold | farther from the threshold
+= Glutamate or GABA?
+| | Glutamate | GABA
+| In the brain | main excitatory | main inhibitory
+= Fast or slow synapse?
+| | Direct (ionotropic) | Indirect (metabotropic)
+| Works by | opening a channel | second messengers
+| Speed | rapid | slow, long-lasting
+= Ca²⁺ or Na⁺ at the synapse?
+| | Ca²⁺ | Na⁺
+| Enters | the presynaptic terminal | the postsynaptic cell
+| Causes | the release of the vesicles | the EPSP
+
+## phy2-neu-N3b
+= Habituation or sensitisation?
+| | Habituation | Sensitisation
+| Stimulus | harmless, repeated | strong or noxious
+| Response | becomes smaller | becomes bigger
+= Adaptation or habituation?
+| | Adaptation | Habituation
+| Happens in | the receptor | the neuron, at its synapse
+= Tonic or phasic receptor?
+| | Tonic | Phasic
+| Adapts | slowly or not | rapidly
+| Example | proprioceptors | touch, smell, temperature
+= The three neurons
+| | 1st order | 2nd order | 3rd order
+| Goes to | the cord or medulla | the thalamus, after crossing | the cortex
+= Mono- or polysynaptic reflex?
+| | Monosynaptic | Polysynaptic
+| Interneurons | none | one or more
+| Speed | the fastest | slower
+
+## phy2-neu-N4
+= Allodynia or hyperalgesia?
+| | Allodynia | Hyperalgesia
+| Stimulus | harmless, but it hurts | painful, and hurts more than normal
+= Fast or slow pain?
+| | Fast pain | Slow pain
+| Fibre | Aδ | C
+| Transmitter | glutamate only | glutamate + substance P
+| Dorsal horn | lamina I | laminae II–III
+| Localisation | precise | diffuse
+| Deep tissues | not felt there | felt there
+= Neo- or paleospinothalamic?
+| | Neospinothalamic | Paleospinothalamic
+| Ends mostly in | the thalamus | the brainstem
+= TRPV1, TRPV2, TRPM8
+| | TRPV1 | TRPV2 | TRPM8
+| Opens with | heat 45 °C and capsaicin | higher heat, 52 °C | cold
+= Pain or nociception?
+| | Pain | Nociception
+| Is | a conscious, emotional experience | an unconscious signal
+
+## phy2-neu-N5
+= Near or distance vision?
+| | Near | Distance
+| Ciliary muscle | contracts | relaxes
+| Zonules | relax | tighten
+| Lens | rounder, stronger | flatter, weaker
+> The muscle and the zonules always do the opposite.
+= Myopia, hyperopia, astigmatism
+| | Myopia | Hyperopia | Astigmatism
+| Image | in front of the retina | behind the retina | unequal in the different meridians
+| Lens | concave (−) | convex (+) | cylindrical
+= Rods or cones?
+| | Rods | Cones
+| Light | dim | daylight
+| Colour, detail | no colour, low detail | colour, fine detail
+= Light reflex or blink reflex?
+| | Light reflex | Blink reflex
+| In | CN II | CN V1
+| Out | CN III | CN VII
+= Glaucoma or papilledema?
+| | Glaucoma | Papilledema
+| Pressure | in the eye | in the skull
+= Dark or light?
+| | In the dark | In the light
+| Photoreceptor | depolarised, more glutamate | hyperpolarised, less glutamate
+= Cornea or lens?
+| | Cornea | Lens
+| Focusing power | most of it, fixed | the adjustable part
+
+## phy2-neu-N6
+= Inner or outer hair cells?
+| | Inner hair cells | Outer hair cells
+| Rows | 1 | 3
+| Role | send ~95 % of the signal | amplify and sharpen
+= Base or apex of the cochlea?
+| | Base | Apex
+| Pitch | high | low
+| Basilar membrane | narrow, stiff | wide, floppy
+= Endolymph or perilymph?
+| | Endolymph | Perilymph
+| Where | scala media | scala vestibuli + scala tympani
+| Rich in | K⁺ | ~
+= K⁺ or Ca²⁺ in the hair cell?
+| | K⁺ | Ca²⁺
+| Role | transduction: enters at the tips, depolarises | then releases glutamate
+= Frequency or amplitude?
+| | Frequency | Amplitude
+| We hear | the pitch | the loudness
+| Unit | Hz | dB
+
+## phy2-neu-N7
+= Canals or otolith organs?
+| | Semicircular canals | Utricle + saccule
+| Detect | rotation (angular) | tilt, linear acceleration
+| Receptor | crista, cupula | macula, otoconia
+> Both detect *acceleration*, not a steady speed.
+= Superior or inferior vestibular nerve?
+| | Superior | Inferior
+| Canals | anterior + lateral | posterior (singular nerve)
+| Also | utricle | saccule
+= Head turns right: which side fires?
+| | Right lateral canal | Left lateral canal
+| Firing | 180: excited | 10: inhibited
+= Internuclear ophthalmoplegia: which eye?
+| | Eye that adducts | Eye that abducts
+| Sign | slow or absent movement | nystagmus
+= Utricle or saccule?
+| | Utricle | Saccule
+| Plane of the macula | ≈ horizontal | ≈ vertical
+
+## phy2-neu-N8
+= Ion channel or GPCR?
+| | Ion channel | GPCR
+| Tastes | salty, sour | sweet, umami, bitter
+= Salty or sour?
+| | Salty | Sour
+| Ion | Na⁺ | H⁺
+= Ageusia or anosmia?
+| | Ageusia | Anosmia
+| Lost | taste | smell
+= Parosmia, phantosmia, cacosmia
+| | Parosmia | Phantosmia | Cacosmia
+| Smell | real, but distorted | felt without any odour | everything smells bad
+= Hypo-, hyper-, para-, phantogeusia
+| | Hypogeusia | Hypergeusia | Parageusia | Phantogeusia
+| Taste | reduced | enhanced | distorted | present with no stimulus
+= Ions of the smell signal
+| | Go in | Goes out | No role
+| Ion | Na⁺, Ca²⁺ | Cl⁻ | K⁺
+
+## phy2-neu-N9
+= Fast or slow stress system?
+| | SAM (fast) | HPA (slow)
+| Hormone | adrenaline | cortisol
+| Time | seconds | minutes to hours
+| Gland | adrenal medulla | adrenal cortex
+= Alarm, resistance, exhaustion
+| | Alarm | Resistance | Exhaustion
+| What happens | fight or flight | the body copes | disease appears
+> Disease = *exhaustion*, not alarm.
+= CRH, ACTH, cortisol
+| | CRH | ACTH | Cortisol
+| From | hypothalamus | anterior pituitary | adrenal cortex, zona fasciculata
+= Up or down in acute stress?
+| | Goes up | Goes down
+| What | cardiac output, glucose, sympathetic tone | digestive blood flow, parasympathetic tone
+= Acute or chronic stress?
+| | Acute | Chronic
+| Lasts | hours to a few weeks | > ~1 month
+| Effect | adaptive, protective | damages the organs
+= Eustress or distress?
+| | Eustress | Distress
+| Stress that | motivates | harms
