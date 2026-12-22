@@ -62,3 +62,10 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - The printed names are the answers. When a printed label was wrong or ambiguous it is covered and not asked. Test: `build/tests/labels.js`.
 
 - Slides: the university logo, its name in the footer and the pale arrows were erased from every slide image (SAM, 21 Dec 2026). `slides.py` fetches the original files again, so clean new decks the same way before publishing.
+
+## Don't mix up (22 Dec 2026)
+`#/mix/<module>[/<part>|/<part>-<chapter>]`, `confuse.js` + `confuse.css` (classes `cf-`). For each chapter, small tables with the look-alikes side by side, and a mini-quiz made from them (one line of a table is shown, choose its column). Also a part of every chapter summary ("Mix-ups", `EFM2CONF.fill`).
+- Sources: `build/confuse/<module>.txt`, written by hand from the course summaries (format at the top of `build/confuse/build.py`). `python3 build/confuse/build.py` writes `confuse/<module>.js` (loaded on demand) and `confuse/index.js` (loaded with the site). It refuses a number that is not in the summary of the chapter, the same answer in two columns, a cell that gives its column away, and a chapter without a table.
+- `~cell` = shown but never asked (same or obvious in the quiz).
+- Not on the final, so no table: maxillofacial F1–F3b, O1–O3; biochemistry C12.
+- Last score of each chapter: `S.mix`, saved with the rest of the progress. Test: `build/tests/confuse.js`.

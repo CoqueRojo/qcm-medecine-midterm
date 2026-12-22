@@ -1,0 +1,292 @@
+# CLINICAL BIOCHEMISTRY · "Don't mix up" tables (format: see build.py)
+
+## bioc-bc-C1
+= Long wait: what goes up, what goes down?
+| | Goes up | Goes down
+| Tube left too long | K⁺, transaminases | glucose
+= Vacuum system or syringe?
+| | Vacuum system | Syringe
+| Haemolysis | prevents it | causes it
+= 8 hours or 12 hours?
+| | 8 h | 12 h
+| Fasting needed for | glucose | triglycerides
+= CK or creatinine?
+| | CK | Creatinine
+| After exercise | rises, up to × 4 | does not rise
+= Pregnancy: up or down?
+| | Up | Down
+| In the pregnant woman | ALP | proteins, iron, ferritin
+> Low proteins in pregnancy = *haemodilution*, not a true lack.
+
+## bioc-bc-C2
+= Hyper- or hypothyroidism?
+| | Hyper | Hypo
+| Weight | loss, appetite kept | gain
+| Temperature | heat intolerance, sweating | feels cold
+| Heart | tachycardia | low rate
+| Mind | irritable, insomnia | slow, depressed
+> A goitre does *not* tell hyper from hypo.
+= Read FT4 and TSH
+| | Peripheral hyper | Peripheral hypo | Central hypo
+| FT4 | ~high | ~low | ~low
+| TSH | ~low | high | ~low
+| Example | Graves | Hashimoto | pituitary failure
+= Graves or Hashimoto: the antibody
+| | Graves | Hashimoto
+| Antibody | anti-TSH receptor | anti-Tg, anti-TPO
+= T4 or T3?
+| | T4 | T3
+| Share secreted | 90 % | the minor part
+| Power | less active | more active
+| Made from | DIT + DIT | deiodination of the other one, in the tissues
+= TPO or deiodinase?
+| | TPO | Deiodinase
+| Job | oxidises iodide, iodinates Tg, couples | makes the active hormone in the tissues
+
+## bioc-bc-C3
+= Phaeochromocytoma or neuroblastoma?
+| | Phaeochromocytoma | Neuroblastoma
+| Patient | adult | child
+| Nature | benign | malignant
+| Test | plasma metanephrines | urine dopamine + VMA
+> *P*heo = *P*lasma.
+= The four receptors
+| | β1 | β2 | α1 | α2
+| Effect | faster, stronger heart; lipolysis | bronchi and uterus relax, renin rises | vessels and sphincters contract | brake on noradrenaline release
+= Adrenaline or noradrenaline?
+| | Adrenaline | Noradrenaline
+| Most abundant in | the medulla, 80 % | the nerve endings
+= What triggers the release?
+| | Triggers | Does NOT trigger
+| Blood glucose | hypoglycaemia | hyperglycaemia
+= COMT or MAO?
+| | COMT | MAO
+| Share of the breakdown | 70 % | 20 %
+
+## bioc-bc-C4
+= A chain, B chain, C-peptide
+| | A chain | B chain | C-peptide
+| What it is | 21 amino acids | 30 amino acids | cut out of pro-insulin
+> 21-30-3: A, B, and 3 S–S bridges.
+= What insulin switches on and off
+| | Switched on | Switched off
+| Sugar | glycogenesis, glycolysis | gluconeogenesis, glycogenolysis
+| Fat | triglyceride synthesis, fatty acid entry | lipolysis
+= Two channels of the β cell
+| | K⁺ channels | Ca²⁺ channels
+| When glucose arrives | ATP closes them | depolarisation opens them
+= HbA1c or fructosamine?
+| | HbA1c | Fructosamine
+| Checked every | 2–3 months | 15 days
+| Use it when | haemoglobin is normal | haemoglobin is abnormal
+= α cell or β cell?
+| | α cell | β cell
+| Makes | glucagon | insulin
+
+## bioc-bc-C5a
+= The three zones
+| | Glomerulosa | Fasciculata | Reticularis
+| Hormone | aldosterone | cortisol | androgens
+| Word | salt | sugar | sex
+= Read the profile
+| | Addison | Central hypocorticism | Cushing, adrenal | 21-OH deficiency
+| Cortisol | ~low | ~low | high | ~low
+| ACTH | ~high | ~low | ~low | ~high
+| Clue | dark skin, high K⁺ | cortisol and ACTH both low | tumour that brakes ACTH | high 17-OH-progesterone, virilisation
+= Addison or Conn?
+| | Addison | Conn
+| Aldosterone | low | high
+| K⁺ | high | low
+= Cushing syndrome or disease?
+| | Adrenal Cushing | Cushing disease
+| Source | ~adrenal tumour | pituitary ACTH adenoma
+| ACTH | low | high
+= C18, C19, C21
+| | C18 | C19 | C21
+| Steroids | estrogens | androgens | progesterone, cortisol, aldosterone
+
+## bioc-bc-C5b
+= Which cell makes what: ovary
+| | Theca | Granulosa | Corpus luteum
+| Makes | androgens | estradiol | progesterone
+= Which cell does what: testis
+| | Leydig | Sertoli
+| Role | testosterone | sperm maturation
+= E1, E2, E3
+| | E1 estrone | E2 estradiol | E3 estriol
+| When | after menopause | active woman | pregnancy
+> E1 *E*lderly, E2 *E*veryday, E3 *E*xpecting.
+= Primary or secondary hypogonadism?
+| | Primary | Secondary
+| FSH, LH | high | low
+| Example | Klinefelter, castration | panhypopituitarism
+= Who brakes what?
+| | Progesterone | Estrogens
+| Brake on | LH | FSH
+= Estrogens in pregnancy
+| | 1st trimester | Later
+| Made by | the ovary, kept by hCG | the feto-placental unit
+
+## bioc-bc-C6
+= The four lipoproteins
+| | Chylomicrons | VLDL | LDL | HDL
+| Richest in | triglycerides, 86–94 % | triglycerides, 55–65 % | cholesterol esters | protein and phospholipids
+| Apo | B48 | B100 + C | B100 alone | AI, AII, no B
+| Role | fat from the gut | fat from the liver | cholesterol to the tissues | cholesterol back to the liver
+> HDL = the smallest but the *densest*.
+= Read the serum
+| | Clear | Creamy layer | Cloudy
+| Means | normal, or only LDL in excess | excess chylomicrons | excess VLDL or IDL
+> A clear serum does *not* exclude a high cholesterol.
+= Core or envelope?
+| | Core | Envelope
+| Contains | triglycerides, cholesterol esters | phospholipids, free cholesterol, apoproteins
+= Fredrickson: I, IIa, IIb, IV
+| | I | IIa | IIb | IV
+| In excess | chylomicrons | LDL | LDL + VLDL | VLDL
+= Friedewald: valid or not?
+| | Valid | Not valid
+| Triglycerides | < 3.5 g/L | ≥ 3.5 g/L: measure LDL directly
+= LDL target
+| | No risk factor | With risk factors
+| mmol/L | < 4 | < 2.6
+
+## bioc-bc-C7
+= The three liver syndromes
+| | Cytolysis | Cholestasis | Insufficiency
+| Problem | cells break | bile is held back | the liver no longer works
+| Tests | AST, ALT | ALP, GGT, bilirubin | ammonium, albumin, clotting factors
+= ALT or AST?
+| | ALT | AST
+| Found in | mostly the liver | also heart and muscle
+= ALP or GGT?
+| | ALP | GGT
+| High alone | child, pregnancy, bone | alcohol
+| Strong point | ~liver and bone | the most sensitive
+= Up or down in liver insufficiency?
+| | Goes up | Goes down
+| Blood | ammonium | albumin, clotting factors
+= Jaundice: eyes or skin?
+| | Eyes | Skin
+| Seen above | 30 µmol/L | 50 µmol/L
+
+## bioc-bc-C8
+= Creatinine, urea, cystatin C
+| | Creatinine | Urea | Cystatin C
+| Comes from | muscle | the liver, from ammonium | ~
+| Changes with | muscle mass | proteins eaten, water | ~
+| Best for | ~filtration | ~ | low muscle mass, early failure
+= Polyuria, oliguria, anuria
+| | Polyuria | Normal | Oliguria | Anuria
+| Per 24 h | > 2.5 L | 0.75–2 L | < 0.6 L | < 0.1 L
+= Microalbuminuria or proteinuria?
+| | Microalbuminuria | Proteinuria
+| Per 24 h | 30–300 mg | > 150 mg, all proteins
+| Means | early warning, diabetes | pathological if permanent
+= Chronic failure: up or down?
+| | Goes up | Goes down
+| Blood | K⁺, phosphate, PTH, uric acid | calcium, bicarbonate
+= Clearance or tubular tests?
+| | Creatinine clearance | Concentration and dilution tests
+| Explore | glomerular filtration | the tubules
+
+## bioc-bc-C9
+= Read the profile
+| | Inflammation | Nephrotic syndrome | Cirrhosis | Myeloma
+| Profile | α1 and α2 rise | α2 soars, albumin very low | β–γ block | narrow γ peak
+= Monoclonal or polyclonal?
+| | Monoclonal | Polyclonal
+| Shape in γ | narrow peak | dome
+| Think of | myeloma | infection
+| Next | immunofixation | ~
+= γ too high or too low?
+| | High | Low
+| Think of | infection, myeloma | immune deficiency, infant
+= Serum or plasma?
+| | Serum | Plasma
+| For electrophoresis | the right tube, dry | fibrinogen fakes a peak
+= Which artefact?
+| | Fibrinogen, CRP | Haemolysis
+| Effect | false peak in the γ zone | splits the α2 band
+
+## bioc-bc-C10
+= Troponin, BNP, usCRP
+| | Troponin | BNP, NT-proBNP | Ultrasensitive CRP
+| Question | infarction? | heart failure? | coronary risk?
+| How it reaches the blood | leaks from dying cells | secreted by cardiomyocytes | made by the liver
+> *T*hrombosis, *B*reathless, *C*oronary risk.
+= hs or classic troponin?
+| | Hypersensitive | Classic
+| Positive after | 2 h | 4 h
+= Troponin I or T?
+| | cTnI | cTnT
+| Stays high | 75–140 h | > 10 days
+= BNP or NT-proBNP?
+| | BNP | NT-proBNP
+| Kidney failure | preferred | disturbed
+= usCRP: which risk?
+| | Low | Moderate | High | Inflammation
+| mg/L | < 1 | 1–3 | 3–10 | > 10
+
+## bioc-bc-C11
+= PTH, calcitriol, calcitonin
+| | PTH | Calcitriol | Calcitonin
+| Calcium | ~up | ~up | down
+| Phosphate | ~down | up | ~down
+| Made by | parathyroids | the kidney, last step | C cells of the thyroid
+> PTH = *P*hosphate *T*rashing *H*ormone.
+= Calcium or phosphate: where is it absorbed?
+| | Calcium | Phosphate
+| Gut | duodenum | jejunum, ileum
+| In bone | 99 % | 85 %
+= The three forms of calcium in the blood
+| | Ionised | Complexed | Protein-bound
+| Share | 45 % | 5 % | 50 %
+= Regulates the balance or not?
+| | Regulates | Does NOT regulate
+| Hormone | PTH, calcitriol, calcitonin | estrogens, cortisol, thyroid hormones
+= Low calcium: true or false?
+| | True | False
+| Albumin | normal | low: correct it first
+
+## bioc-bc-C13
+= Na⁺ or K⁺?
+| | Na⁺ | K⁺
+| Place | outside the cell | inside the cell
+| Sets | hydration, osmotic pressure | excitability of the heart
+| Normal | 135–145 mmol/L | 3.5–5.5 mmol/L
+= ADH, aldosterone, ANP
+| | ADH | Aldosterone | ANP
+| Effect | keeps water | keeps water + sodium | loses water + sodium
+= Osmotic or oncotic pressure?
+| | Osmotic | Oncotic
+| Due to | all particles | proteins
+| Acts at | the cell membrane | the capillary
+= Water: which compartment?
+| | Intracellular | Interstitial | Plasma
+| Share of weight | 40–50 % | 15 % | 5 %
+= False results
+| | False high K⁺ | False low Na⁺
+| Cause | haemolysis, delayed tube | high triglycerides or proteins
+
+## bioc-bc-C14
+= The four simple disorders
+| | Metabolic acidosis | Metabolic alkalosis | Respiratory acidosis | Respiratory alkalosis
+| First change | HCO₃⁻ falls | HCO₃⁻ rises | PaCO₂ rises | PaCO₂ falls
+| pH | ~low | ~high | ~low | ~high
+| Compensation | hyperventilation | hypoventilation | the kidney keeps HCO₃⁻ | the kidney loses HCO₃⁻
+= Simple or mixed disorder?
+| | Simple | Mixed
+| PaCO₂ and HCO₃⁻ move | the same way | opposite ways
+= Buffers, lungs, kidneys
+| | Buffers | Lungs | Kidneys
+| Speed | immediate | minutes | slow, lasting
+= Lung or kidney: which acid?
+| | Lung | Kidney
+| Removes | CO₂ | fixed acids
+= Urinary H⁺
+| | NH₄⁺ | Titratable acid
+| Share | 2/3 | 1/3
+= Blood gas or simple bicarbonate?
+| | Right | Wrong
+| Blood gas tube | heparin, airtight, on ice | EDTA, air bubble
