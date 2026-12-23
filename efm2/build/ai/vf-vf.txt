@@ -4,17 +4,17 @@ STYLE Pr Haoudar
 
 # CH A
 Q: Regarding normal intracranial pressure (ICP):
-+ It ranges from 5 to 15 mmHg in healthy adults | Slide 7.
-+ It can rise transiently with coughing, straining, pain or fever | Slide 16.
++ It ranges from 5 to 15 mmHg in adults | Slide 7.
++ It can rise for a moment with a cough or fever | Slide 16. In full: It can rise transiently with coughing, straining, pain or fever.
 - Raised ICP is defined as a pressure ≥ 5 mmHg | ≥ 20 mmHg (slide 49).
 - The cranial vault is an expandable container | Rigid container: brain, CSF, blood.
 E: Neural function, slides 7, 16 and 49: normal ICP 5–15 mmHg; transient rises with movement, position, pain, fever, coughing, straining; raised ICP ≥ 20 mmHg.
 S: 7, 16
 
 Q: According to the Monro-Kellie doctrine:
-+ The cranium is a fixed-volume space containing brain, blood and CSF | Slide 17.
-+ The only way to lower ICP is to decrease the volume of brain, blood or CSF | Slide 17.
-- An increase in one component never changes ICP | Any increase raises ICP.
++ The cranium is a fixed-volume space | Slide 17. In full: The cranium is a fixed-volume space containing brain, blood and CSF.
++ Lowering ICP needs less brain, blood or CSF | Slide 17. In full: The only way to lower ICP is to decrease the volume of brain, blood or CSF.
+- An increase in one component never changes the ICP | Any increase raises ICP.
 - ΔV brain + ΔV blood + ΔV CSF + ΔV mass = ICP | The sum is 0 (slide 18).
 E: Neural function, slides 17–18: every ICP-lowering treatment works on this principle.
 S: 17, 18
@@ -23,39 +23,39 @@ Q: Regarding cerebral perfusion pressure (CPP):
 + CPP = MAP − ICP | Slide 19.
 + MAP = diastolic + 1/3 (systolic − diastolic) | Slide 21.
 - CPP = ICP − MAP | Inverted.
-- A rise of ICP increases CPP | It DECREASES CPP (slide 26).
+- A rise of ICP increases CPP and the flow | It DECREASES CPP (slide 26).
 E: Neural function, slides 19, 21 and 26: ↑ICP → ↓CPP → ischaemia, herniation.
 S: 19, 21, 26
 
 Q: Cerebral autoregulation:
-+ Keeps cerebral blood flow constant for CPP between 60 and 160 mmHg | Slide 20.
++ Works for CPP between 60 and 160 mmHg | Slide 20. In full: Keeps cerebral blood flow constant for CPP between 60 and 160 mmHg.
 - Works at any CPP | Out of the zone, CBF follows CPP linearly.
-+ CPP below 60 mmHg can lead to ischaemia | Slide 20.
-- CPP above 160 mmHg causes cerebral ischaemia | Hypertensive encephalopathy.
++ Fails when CPP is below 60 mmHg: ischaemia | Slide 20.
+- Fails when CPP is above 160 mmHg: ischaemia | Hypertensive encephalopathy.
 E: Neural function, slide 20.
 S: 20
 
 Q: Which of the following are functions of the blood–brain barrier?
 + Modulating the entry of metabolic substrates such as glucose | Slide 14.
-+ Preventing access of toxins and peripheral neurotransmitters to the CNS | Slide 14.
++ Keeping toxins of the blood out of the CNS | Slide 14. In full: Preventing access of toxins and peripheral neurotransmitters to the CNS.
 - Pumping potassium into the CSF | Na⁺ into the CSF, K⁺ out to the blood.
 - Making brain glucose vary exactly like blood glucose | Brain ECF glucose is MORE STABLE.
 E: Neural function, slides 14–15: BBB dysfunction is key to some forms of cerebral oedema, a major cause of raised ICP.
 S: 14, 15
 
 Q: Regarding the pressure–volume curve:
-+ CSF and venous blood have the greatest ability to change volume to compensate | Slide 24.
-+ When compensation is overwhelmed, ICP rises nearly exponentially | Slide 24.
++ CSF and venous blood are the best buffers | Slide 24. In full: CSF and venous blood have the greatest ability to change volume to compensate.
++ Once compensation is lost, ICP rises very fast | Slide 24. In full: When compensation is overwhelmed, ICP rises nearly exponentially.
 - ICP rises linearly from the first millilitre | Flat part first (compensation).
-- Arterial blood is the main buffer | CSF and venous blood.
+- Arterial blood is the main buffer of the skull | CSF and venous blood.
 E: Neural function, slides 24–25.
 S: 24, 25
 
 Q: Identify the true statements about the types of cerebral oedema:
-+ Vasogenic oedema results from an abnormally permeable blood–brain barrier | Slide 29.
-+ Cytotoxic oedema results from failure of the Na⁺/K⁺ pump | Slide 30.
-- Interstitial oedema results from a hyper-osmotic plasma | Bulk flow of CSF across the ependyma (hydrocephalus).
-- Osmotic oedema follows a hyper-osmotic plasma | A relatively HYPO-osmotic plasma.
++ Vasogenic oedema: abnormally permeable barrier | Slide 29. In full: Vasogenic oedema results from an abnormally permeable blood–brain barrier.
++ Cytotoxic oedema: failure of the Na⁺/K⁺ pump | Slide 30. In full: Cytotoxic oedema results from failure of the Na⁺/K⁺ pump.
+- Interstitial oedema: plasma that is hyper-osmotic | Bulk flow of CSF across the ependyma (hydrocephalus).
+- Osmotic oedema: plasma that is hyper-osmotic | A relatively HYPO-osmotic plasma.
 E: Neural function, slides 29–33: vasogenic (tumour, trauma, infection), cytotoxic (ischaemia, trauma, haemorrhage, liver failure), interstitial (hydrocephalus), osmotic (too-fast correction of hypernatraemia, hypotonic fluids, SIADH, dialysis).
 S: 29, 30, 31, 33
 
@@ -63,7 +63,7 @@ Q: Which of the following are causes of raised ICP?
 + Epidural and subdural haematoma | Slide 34: mass lesions.
 + Encephalitis and brain abscess | Slide 34: CNS infections.
 - Hypotension | Not listed.
-- Hyperventilation | Not a cause.
+- Hyperventilation with a low PaCO₂ | Not a cause.
 E: Neural function, slide 34: TBI, intracranial haemorrhage (aneurysm, AVM), mass lesions (tumour, haematoma), CNS infections, ischaemic stroke, vasculitis.
 S: 34
 
@@ -79,14 +79,14 @@ Q: The Cushing triad includes:
 + Elevated blood pressure | Slide 37.
 + Bradycardia | Slide 37.
 + Irregular respiration | Slide 37.
-- Fever | Not part of the triad.
+- Fever above 38.5 °C | Not part of the triad.
 E: Neural function, slide 37: Cushing triad, possibly due to brainstem compression.
 S: 37
 
 Q: Indicate the measures used to decrease raised ICP:
 + Elevating the head of the bed above 30° | Slide 40: promotes venous return.
 + Mannitol or hypertonic saline | Slide 40: osmotic gradient pulls fluid out of the brain.
-- Hypotonic fluids | AVOID them: they worsen brain oedema (slide 39).
+- Hypotonic fluids, such as glucose 5% | AVOID them: they worsen brain oedema (slide 39).
 + Acetazolamide | Slide 42: decreases CSF production.
 E: Neural function, slides 39–46: oxygenation and blood pressure, sedation, head up, osmotherapy, acetazolamide, propofol coma, anticonvulsants, antipyretics, steroids (vasogenic oedema), hypothermia, trephination, surgery.
 S: 39, 40, 42
@@ -109,14 +109,14 @@ E: Neural function, slides 34 and 37.
 S: 37, 34
 Q: Indicate the correct management steps:
 + Support oxygenation and blood pressure | Slide 39.
-+ Emergency skull trephination / surgical decompression | Slide 44: improves outcome in acute epidural haematoma with anisocoria or hemiparesis.
++ Emergency surgical decompression | Slide 44: improves outcome in acute epidural haematoma with anisocoria or hemiparesis. In full: Emergency skull trephination / surgical decompression.
 - Hypotonic saline infusion | Worsens brain oedema.
 - Lying the patient flat with the head down | Head up > 30°.
 E: Neural function, slides 39, 40, 44–46: operative management is the definitive treatment of a space-occupying lesion.
 S: 44, 39
 Q: His CPP with BP 180/100 and ICP 40 mmHg:
 - 140 mmHg | That is MAP − 0.
-+ About 87 mmHg | MAP = 100 + 80/3 ≈ 127; CPP = 127 − 40 ≈ 87.
++ 87 mmHg | MAP = 100 + 80/3 ≈ 127; CPP = 127 − 40 ≈ 87. In full: About 87 mmHg.
 - 40 mmHg | That is the ICP.
 - 167 mmHg | MAP + ICP.
 E: Neural function, slides 19 and 21: MAP = D + (S − D)/3; CPP = MAP − ICP.
@@ -136,7 +136,7 @@ ENDCASE
 # CH B
 Q: Regarding oxygen delivery (DO₂):
 + DO₂ = CO × CaO₂ | Slide 7.
-+ At rest it is about 1000 mL/min, of which about 250 mL/min is consumed | Slide 7: ~25% extracted.
++ About 25% of it is consumed at rest | Slide 7: ~25% extracted. In full: At rest it is about 1000 mL/min, of which about 250 mL/min is consumed.
 - Shock is defined by a low blood pressure | Shock = failure of perfusion: O₂ delivery < needs (slides 3, 7).
 - Normal adult cardiac output at rest is 10 L/min | ≈ 5 L/min.
 E: Cardiovascular function, slides 3 and 7: shock is the widespread failure of the circulation to oxygenate and nourish the body.
@@ -160,32 +160,32 @@ S: 13
 
 Q: Regarding blood pressure:
 + MAP = CO × SVR | Slide 15.
-+ In early haemorrhage, MAP can be maintained by a rise in SVR | Slide 15: vasoconstriction hides the loss of flow.
++ It can stay normal in early haemorrhage | Slide 15: vasoconstriction hides the loss of flow. In full: In early haemorrhage, MAP can be maintained by a rise in SVR.
 - A normal blood pressure rules out shock | Key message: it does NOT.
 - In septic shock, SVR rises | SVR falls ↓↓.
 E: Cardiovascular function, slide 15.
 S: 15
 
 Q: Oxygen content and extraction:
-+ CaO₂ = 1.34 × Hb × SaO₂ (+ a tiny dissolved part) | Slide 19.
++ CaO₂ depends mostly on Hb × SaO₂ | Slide 19. In full: CaO₂ = 1.34 × Hb × SaO₂ (+ a tiny dissolved part).
 + Normal venous saturation (SvO₂) is about 70–75% | Slide 19.
-- In septic shock, SvO₂ is always low | It can be normal or high: cells cannot use O₂.
+- In septic shock, venous saturation is always low | It can be normal or high: cells cannot use O₂.
 - VO₂ = CO × (CvO₂ − CaO₂) | VO₂ = CO × (CaO₂ − CvO₂).
 E: Cardiovascular function, slide 19: Fick principle.
 S: 19
 
 Q: When oxygen runs out at the cellular level:
-+ The cell switches to anaerobic metabolism and produces lactate | Slide 20.
-+ Lactate > 2 mmol/L signals under-perfusion, even with a normal BP | Slide 20.
++ The cell produces lactate | Slide 20. In full: The cell switches to anaerobic metabolism and produces lactate.
++ Lactate rises, even with a normal BP | Slide 20. In full: Lactate > 2 mmol/L signals under-perfusion, even with a normal BP.
 - ATP production rises to 30–36 per glucose | ≈ 2 ATP instead of 30–36.
 - pH rises | Lactic acidosis: pH falls.
 E: Cardiovascular function, slide 20.
 S: 20
 
 Q: Indicate the bedside signs of shock:
-+ Cold, mottled extremities with capillary refill > 3 s | Slide 22.
++ Cold skin with a slow capillary refill | Slide 22. In full: Cold, mottled extremities with capillary refill > 3 s.
 + Oliguria < 0.5 mL/kg/h | Slide 22.
-- Bradycardia as the first sign | Tachycardia (compensation).
+- Bradycardia as the first sign of shock | Tachycardia (compensation).
 - Hypotension is always early | Often LATE.
 E: Cardiovascular function, slide 22: three windows (skin, kidney, brain) + tachycardia, tachypnoea, MAP < 65 mmHg, lactate > 2 mmol/L.
 S: 22
@@ -194,7 +194,7 @@ Q: Regarding the haemodynamic fingerprint of shocks:
 + Hypovolemic shock: low CO, low CVP, high SVR | Slide 32.
 + Cardiogenic shock: low CO, high CVP, high SVR | Slide 32.
 - Distributive shock: high SVR | Only distributive shock has a LOW SVR.
-- Obstructive shock: low CVP | CVP ↑ (tamponade, PE, pneumothorax).
+- Obstructive shock: high CO, low CVP, low SVR | CVP ↑ (tamponade, PE, pneumothorax).
 E: Cardiovascular function, slide 32.
 S: 32
 
@@ -202,23 +202,23 @@ Q: Which of the following are causes of obstructive shock?
 + Cardiac tamponade | Slide 38.
 + Massive pulmonary embolism | Slide 38.
 + Tension pneumothorax | Slide 38.
-- Anaphylaxis | Distributive.
+- Anaphylaxis after a bee sting | Distributive.
 E: Cardiovascular function, slide 38: treatment = remove the obstacle (pericardiocentesis, needle decompression, chest drain, thrombolysis).
 S: 38, 41
 
 Q: Indicate the causes of distributive shock:
 + Sepsis | Slide 36: the most common.
 + Neurogenic shock after spinal cord injury | Slide 36.
-- Myocardial infarction | Cardiogenic.
+- Myocardial infarction with pump failure | Cardiogenic.
 - Severe diarrhoea | Hypovolemic.
 E: Cardiovascular function, slides 36–37: sepsis, anaphylaxis, neurogenic, severe pancreatitis or burns; vasodilation, capillary leak, relative hypovolaemia.
 S: 36, 37
 
 Q: Regarding the treatment of shock:
-+ Hypovolemic shock: fluids (blood in haemorrhage) and stop the losses | Slide 41.
++ Hypovolemic shock: fluids, and stop the losses | Slide 41. In full: Hypovolemic shock: fluids (blood in haemorrhage) and stop the losses.
 + Cardiogenic shock: dobutamine and cautious fluids | Slide 41.
 - A lot of fluid is always safe | It can drown a failing pump.
-- Septic shock: noradrenaline only, no antibiotics | Fluids + noradrenaline AND antibiotics + source control.
+- Septic shock: noradrenaline, without antibiotics | Fluids + noradrenaline AND antibiotics + source control.
 E: Cardiovascular function, slides 40–41: VIP (Ventilate, Infuse, Pump) + fix the cause.
 S: 40, 41
 
@@ -244,13 +244,13 @@ Q: Which of the following are correct?
 + This is distributive (septic) shock | Slide 39 case C.
 + SVR is low | Slide 32.
 - Warm hands exclude shock | Warm skin early in distributive shock.
-- Lactate 4.5 is normal | > 2 mmol/L = cellular hypoxia.
+- Lactate of 4.5 is a normal value | > 2 mmol/L = cellular hypoxia.
 E: Cardiovascular function, slides 32, 36, 39.
 S: 39, 32
 Q: Indicate the treatment:
 + Fluids and noradrenaline | Slide 41.
 + Antibiotics and source control | Slide 41.
-- Pericardiocentesis | Tamponade.
+- Pericardiocentesis under ultrasound | Tamponade.
 - Thrombolysis | PE.
 E: Cardiovascular function, slide 41.
 S: 41
@@ -266,8 +266,8 @@ E: Cardiovascular function, slides 38–41: fix the cause by pericardiocentesis.
 S: 38, 41
 Q: Its specific treatment is:
 + Pericardiocentesis | Slide 41.
-- Chest drain | Pneumothorax.
-- Antibiotics | Sepsis.
+- Chest drain on the left | Pneumothorax.
+- Broad-spectrum antibiotics | Sepsis.
 - Dobutamine | Cardiogenic.
 E: Cardiovascular function, slide 41.
 S: 41
@@ -275,24 +275,24 @@ ENDCASE
 
 # CH C
 Q: Regarding the mechanics of a quiet breath:
-+ During inspiration the diaphragm contracts and pleural pressure falls from about −5 to −8 cmH₂O | Slide 12.
++ Inspiration makes the pleural pressure fall | Slide 12. In full: During inspiration the diaphragm contracts and pleural pressure falls from about −5 to −8 cmH₂O.
 + Quiet expiration is passive, driven by lung recoil | Slide 12.
-- At the end of inspiration, alveolar pressure is strongly negative | It equals atmospheric pressure (flow is zero).
+- At the end of inspiration, alveolar pressure is very negative | It equals atmospheric pressure (flow is zero).
 - Air flows from low to high pressure | Always from high to low.
 E: Respiratory function, slide 12.
 S: 12
 
 Q: Which statements about compliance are correct?
 + Compliance = ΔV / ΔP | Slide 14.
-+ Pulmonary fibrosis, ARDS and pulmonary oedema decrease compliance | Slide 14.
-- Emphysema decreases compliance | It INCREASES it (loss of elastic recoil).
++ Pulmonary fibrosis and ARDS decrease it | Slide 14. In full: Pulmonary fibrosis, ARDS and pulmonary oedema decrease compliance.
+- Emphysema decreases it, as the lung is stiff | It INCREASES it (loss of elastic recoil).
 - Low compliance means less work to breathe | More work (stiff lung).
 E: Respiratory function, slides 14 and 19: normal ≈ 200 mL/cmH₂O.
 S: 14, 19
 
 Q: Surfactant:
 + Is made by type II alveolar cells | Slide 18.
-+ Lowers surface tension, increases compliance and keeps small alveoli open | Slide 18.
++ Keeps the small alveoli open | Slide 18. In full: Lowers surface tension, increases compliance and keeps small alveoli open.
 - Increases surface tension | Lowers it.
 - Its absence causes emphysema | Neonatal respiratory distress syndrome.
 E: Respiratory function, slide 18.
@@ -308,14 +308,14 @@ S: 22, 23, 24
 
 Q: Ventilation:
 + Tidal volume ≈ 500 mL and dead space ≈ 150 mL | Slide 25.
-+ Alveolar ventilation at 15 breaths/min = 15 × (500 − 150) = 5.25 L/min | Slide 25.
++ Alveolar ventilation = rate × (500 − 150) | Slide 25. In full: Alveolar ventilation at 15 breaths/min = 15 × (500 − 150) = 5.25 L/min.
 - Fast shallow breathing improves alveolar ventilation | 30 × (250 − 150) = only 3 L/min (slide 30).
 - Inspired PO₂ = 0.21 × 760 ≈ 160 mmHg in the airways | Subtract water vapour: 0.21 × (760 − 47) ≈ 150 mmHg.
 E: Respiratory function, slides 25, 28, 30.
 S: 25, 28, 30
 
 Q: Regarding gas diffusion:
-+ Gas transfer increases with a larger surface area and a larger pressure difference | Slide 32: Fick's law.
++ Gas transfer increases with the surface area | Slide 32: Fick's law. In full: Gas transfer increases with a larger surface area and a larger pressure difference.
 + CO₂ diffuses about 20 times faster than O₂ | Slide 32.
 - A thicker membrane speeds up diffusion | Slows it.
 - A diffusion problem raises PaCO₂ first | Hypoxaemia first; PaCO₂ normal or low.
@@ -323,7 +323,7 @@ E: Respiratory function, slides 31–34: fibrosis thickens the membrane, emphyse
 S: 32, 33
 
 Q: Ventilation–perfusion (V/Q):
-+ V/Q is high at the apex (≈ 3) and low at the base (≈ 0.6) | Slide 35.
++ V/Q is high at the apex and low at the base | Slide 35. In full: V/Q is high at the apex (≈ 3) and low at the base (≈ 0.6).
 + V/Q mismatch is the most common cause of hypoxaemia | Slide 38.
 - A shunt (V/Q = 0) corrects easily with oxygen | Responds POORLY to O₂.
 - Pulmonary embolism creates a shunt | Dead space (V/Q = ∞).
@@ -339,8 +339,8 @@ E: Respiratory function, slides 39–42.
 S: 39, 41, 42
 
 Q: Pulse oximetry and capnography:
-+ Normal ETCO₂ is 35–45 mmHg, a few mmHg below PaCO₂ | Slide 52.
-+ A patient on O₂ can have a normal SpO₂ and a rising PaCO₂ | Slide 52.
++ Normal ETCO₂ is a little below PaCO₂ | Slide 52. In full: Normal ETCO₂ is 35–45 mmHg, a few mmHg below PaCO₂.
++ PaCO₂ can rise with a normal SpO₂ on oxygen | Slide 52. In full: A patient on O₂ can have a normal SpO₂ and a rising PaCO₂.
 - SpO₂ measures ventilation | Oxygenation; ETCO₂ = ventilation.
 - SpO₂ is accurate in carbon monoxide poisoning | Falsely normal.
 E: Respiratory function, slide 52.
@@ -348,9 +348,9 @@ S: 52
 
 Q: Regarding the A–a gradient:
 + PAO₂ = FiO₂ × (760 − 47) − PaCO₂ / 0.8 | Slide 56.
-+ A normal gradient with hypoxaemia points to hypoventilation | Slide 56.
++ Hypoventilation leaves the gradient normal | Slide 56. In full: A normal gradient with hypoxaemia points to hypoventilation.
 - The normal gradient is 40–50 mmHg | < 10–15 mmHg.
-- An increased gradient points to hypoventilation | To V/Q mismatch, shunt or diffusion.
+- Hypoventilation increases the gradient a lot | To V/Q mismatch, shunt or diffusion.
 E: Respiratory function, slide 56: SaO₂ < 90% ≈ PaO₂ 60 mmHg = respiratory failure threshold.
 S: 56
 
@@ -364,24 +364,24 @@ S: 60, 62
 
 Q: Oxygen targets:
 + Most patients: SpO₂ 92–96% | Slide 64.
-+ Risk of CO₂ retention (COPD): 88–92% until the ABG | Slide 64.
-- Always aim for 100% in COPD | Too much O₂ worsens V/Q in COPD.
++ Risk of CO₂ retention: 88–92% | Slide 64. In full: Risk of CO₂ retention (COPD): 88–92% until the ABG.
+- Severe COPD: always aim for 100% | Too much O₂ worsens V/Q in COPD.
 - Oxygen treats the cause of hypoxaemia | "Oxygen treats the number, not the cause" (slide 66).
 E: Respiratory function, slides 64–66.
 S: 64, 66
 
 CASE: A 24-year-old man is found drowsy at home after taking opioids. RR 6/min, shallow breaths, pinpoint pupils. SpO₂ 85%. ABG: pH 7.13, PaCO₂ 75 mmHg, PaO₂ 52 mmHg.
 Q: Which of the following are correct?
-+ The failing component is the control of breathing (hypoventilation) | Slide 66.
-+ The A–a gradient is normal (≈ 4 mmHg) | PAO₂ = 150 − 75/0.8 ≈ 56.
++ The control of breathing is failing | Slide 66. In full: The failing component is the control of breathing (hypoventilation).
++ The A–a gradient is normal | PAO₂ = 150 − 75/0.8 ≈ 56. In full: The A–a gradient is normal (≈ 4 mmHg).
 - This is a shunt | Normal gradient.
-- PaCO₂ is low | High: 75 mmHg.
+- PaCO₂ is low (hyperventilation) | High: 75 mmHg.
 E: Respiratory function, slides 2, 56, 66.
 S: 66, 56
 Q: Indicate the first treatment:
-+ Open the airway and ventilate with a bag-mask | Slide 66.
++ Ventilate with a bag-mask | Slide 66. In full: Open the airway and ventilate with a bag-mask.
 + Naloxone | Slides 44 and 66.
-- Salbutamol | Asthma.
+- Salbutamol by nebuliser | Asthma.
 - Antibiotics | Pneumonia.
 E: Respiratory function, slide 66.
 S: 66
@@ -397,8 +397,8 @@ E: Respiratory function, slides 38, 60, 66.
 S: 66, 38
 Q: Indicate the treatment:
 + O₂ to 92–96% | Slide 66.
-+ Salbutamol + ipratropium and steroids | Slide 66.
-- Naloxone | Opioid.
++ Salbutamol and steroids | Slide 66. In full: Salbutamol + ipratropium and steroids.
+- Naloxone by slow IV route | Opioid.
 - Diuretics | Pulmonary oedema.
 E: Respiratory function, slide 66.
 S: 66
@@ -406,10 +406,10 @@ ENDCASE
 
 CASE: A 67-year-old man has fever 39.2 °C and a productive cough. RR 28/min, crackles at the right base, X-ray: right lower lobe consolidation. ABG: PaCO₂ 34 mmHg, PaO₂ 52 mmHg; PaO₂ rises little with oxygen.
 Q: Which of the following are correct?
-+ The mechanism is a shunt (alveoli filled with pus) | Slides 38 and 66.
++ The mechanism is a shunt | Slides 38 and 66. In full: The mechanism is a shunt (alveoli filled with pus).
 + The A–a gradient is high | ≈ 56 mmHg.
 - The A–a gradient is normal | High.
-- This is hypoventilation | PaCO₂ is low.
+- This is hypoventilation alone | PaCO₂ is low.
 E: Respiratory function, slides 38, 56, 66.
 S: 66, 38
 Q: Indicate the treatment:
@@ -424,25 +424,25 @@ ENDCASE
 # CH E
 Q: Which of the following are functions of the gastrointestinal tract?
 + Digestion, absorption and motility | Slides 9–10.
-+ Endocrine secretion and protection against ingested bacteria | Slide 9.
++ Endocrine secretion and protection | Slide 9. In full: Endocrine secretion and protection against ingested bacteria.
 - Production of erythropoietin | Kidney.
 - Regulation of plasma osmolarity by sweating | Not a GI function.
 E: Digestive function, slides 9–10: digestion, endocrine, expulsion, protection, motility, absorption, secretion, storage (stomach, large intestine).
 S: 9, 10
 
 Q: Regarding thirst:
-+ It is triggered by a small rise in plasma osmolarity (1–2%) | Slide 12.
-+ It can be triggered by a large fall in blood volume (12–15%) | Slide 12.
-- It is triggered by a 10% fall in osmolarity | A RISE in osmolarity.
-- It is sensed only by the kidneys | Hypothalamic osmoreceptors and arterial baroreceptors.
++ A small rise in osmolarity triggers it | Slide 12. In full: It is triggered by a small rise in plasma osmolarity (1–2%).
++ A large fall in blood volume triggers it | Slide 12. In full: It can be triggered by a large fall in blood volume (12–15%).
+- A 10% fall in osmolarity triggers it | A RISE in osmolarity.
+- Only the kidneys sense the need for it | Hypothalamic osmoreceptors and arterial baroreceptors.
 E: Digestive function, slides 11–12.
 S: 11, 12
 
 Q: Indicate the metabolic functions of the liver:
 + Storage and release of glucose (glycogen) | Slide 14.
 + Conversion of ammonia into urea | Slide 15.
-+ Drug metabolism by cytochrome P450 | Slide 14.
-- Synthesis of insulin | Pancreas.
++ Drug metabolism (cytochrome P450) | Slide 14.
+- Synthesis of insulin and glucagon | Pancreas.
 E: Digestive function, slides 14–15: glucose, cholesterol and proteins, drug metabolism, detoxification, bile.
 S: 14, 15
 
@@ -455,9 +455,9 @@ E: Digestive function, slides 16–17: "the true tests of liver function are PT 
 S: 16, 17
 
 Q: Regarding pancreatic enzymes in acute pancreatitis:
-+ Lipase is more sensitive and specific than amylase | Slide 18.
-+ Amylase can be normal in hypertriglyceridaemia-induced pancreatitis | Slide 18.
-- Amylase stays high for 8–14 days | 3–5 days; lipase 8–14 days.
++ Lipase is more specific than amylase | Slide 18. In full: Lipase is more sensitive and specific than amylase.
++ Amylase can be normal in some pancreatitis | Slide 18. In full: Amylase can be normal in hypertriglyceridaemia-induced pancreatitis.
+- Amylase stays high for 8–14 days in the blood | 3–5 days; lipase 8–14 days.
 - Amylase is specific to the pancreas | Also salivary disease, renal failure, gynaecology, intestinal ischaemia.
 E: Digestive function, slide 18.
 S: 18
@@ -466,7 +466,7 @@ Q: Indicate the drugs that can cause drug-induced acute liver failure:
 + Acetaminophen | Slide 25: the most common cause.
 + Antituberculosis drugs | Slide 25.
 + Antiepileptics and NSAIDs | Slide 25.
-- Insulin | Not listed.
+- Insulin at a high dose | Not listed.
 E: Digestive function, slide 25: also antibiotics, herbs and supplements; remove the offending drug fast.
 S: 25
 
@@ -479,7 +479,7 @@ E: Digestive function, slides 26–29: toxic metabolites, immune activation (P45
 S: 27, 29
 
 Q: Which of the following are involved in brain oedema in acute liver failure?
-+ Hyperammonaemia with glutamine accumulation | Slide 31.
++ Hyperammonaemia | Slide 31. In full: Hyperammonaemia with glutamine accumulation.
 + Astrocyte swelling | Slide 31.
 - Cerebral vasoconstriction | Cerebral VASODILATION, ↑ CBF.
 - Decreased cerebral blood flow | Increased.
@@ -487,17 +487,17 @@ E: Digestive function, slide 31: cytotoxic (astrocytes) and vasogenic (BBB) oede
 S: 31
 
 Q: Acute mesenteric ischaemia:
-+ Gives abdominal pain out of proportion to the examination findings | Slide 32.
++ Gives a pain out of proportion to the examination | Slide 32. In full: Gives abdominal pain out of proportion to the examination findings.
 + Is diagnosed first by CT angiography | Slide 36.
-- Is a common cause of acute abdomen | Rare / uncommon.
+- Is one of the most common causes of acute abdomen | Rare / uncommon.
 - Is always treated medically | Endovascular revascularisation; surgical resection if necrosis.
 E: Digestive function, slides 32–37 and 43.
 S: 32, 36, 43
 
 Q: Acute pancreatitis:
-+ Results from activation of digestive enzymes inside the gland | Slide 38.
++ Is a digestion of the gland by its own enzymes | Slide 38. In full: Results from activation of digestive enzymes inside the gland.
 + Is mostly due to gallstones or alcohol (80%) | Slide 38.
-- Is mostly due to drugs | Gallstones slightly more than alcohol.
+- Is mostly due to drugs, such as acetaminophen | Gallstones slightly more than alcohol.
 - Never causes organ failure | SIRS → MODS → MSOF (slide 40).
 E: Digestive function, slides 38–40 and 44: biliary obstruction → ERCP.
 S: 38, 40
@@ -505,15 +505,15 @@ S: 38, 40
 CASE: A 32-year-old man is treated for pulmonary tuberculosis. Three days after starting the treatment he becomes jaundiced, then confused and drowsy, and he has GI bleeding.
 Q: Which of the following are correct?
 + He most likely has drug-induced acute liver failure | Slides 2–3 and 25: antituberculosis drugs.
-+ His bleeding can be explained by the low synthesis of clotting factors | Slide 17.
++ His liver makes too few clotting factors | Slide 17. In full: His bleeding can be explained by the low synthesis of clotting factors.
 - His coma is unrelated to the liver | Hyperammonaemia → brain oedema (slide 31).
 - His prothrombin time is expected to be short | Prolonged.
 E: Digestive function, slides 2–3, 17, 25, 31.
 S: 3, 25, 31
 Q: Indicate the management principles:
 + Stop the offending drug as quickly as possible | Slide 25.
-+ Supportive care: oxygen, fluids, correct electrolytes and coagulation | Slide 41.
-- Hypotonic fluids to dilute ammonia | Not listed; hypotonic fluids worsen brain oedema.
++ Supportive care: oxygen and fluids | Slide 41. In full: Supportive care: oxygen, fluids, correct electrolytes and coagulation.
+- Hypotonic fluids to dilute the ammonia | Not listed; hypotonic fluids worsen brain oedema.
 + Consider liver transplantation | Slide 42.
 E: Digestive function, slides 41–42: N-acetylcysteine is the antidote for acetaminophen.
 S: 41, 42
@@ -531,9 +531,9 @@ ENDCASE
 
 # CH F
 Q: Which of the following are key functions of the endocrine system?
-+ Regulation of sodium and water balance, blood volume and pressure | Slide 2.
-+ Coordination of the haemodynamic and metabolic response to stress | Slide 3.
-- Direct conduction of nerve impulses | Nervous system.
++ Regulation of sodium and water balance | Slide 2. In full: Regulation of sodium and water balance, blood volume and pressure.
++ Coordination of the response to stress | Slide 3. In full: Coordination of the haemodynamic and metabolic response to stress.
+- Direct conduction of the nerve impulses | Nervous system.
 + Regulation of calcium and phosphate balance | Slide 2.
 E: Endocrine function, slides 2–3: also energy balance, reproduction, growth, senescence.
 S: 2, 3
@@ -547,9 +547,9 @@ E: Endocrine function, slides 11 and 16.
 S: 11, 16
 
 Q: Regarding adrenal insufficiency:
-+ Primary insufficiency (Addison) appears when about 90% of the gland is lost | Slide 18.
++ Primary insufficiency (Addison) needs a loss of about 90% | Slide 18. In full: Primary insufficiency (Addison) appears when about 90% of the gland is lost.
 + Secondary insufficiency comes from a lack of ACTH | Slide 19.
-- Primary insufficiency spares aldosterone | Both cortisol and aldosterone are lost.
+- Primary insufficiency spares the secretion of aldosterone | Both cortisol and aldosterone are lost.
 - Chronic steroid use protects against adrenal crisis | It is a common cause.
 E: Endocrine function, slides 17–20: causes: chronic steroids, HIV, tuberculosis, autoimmune, congenital, infiltrative, cancer, surgery.
 S: 18, 19, 20
@@ -557,40 +557,40 @@ S: 18, 19, 20
 Q: Indicate the causes of acute adrenal insufficiency:
 + Sepsis | Slide 21.
 + Adrenal haemorrhage | Slide 21.
-+ Postpartum pituitary necrosis (Sheehan syndrome) | Slide 21.
-- Hyperthyroidism | Not listed.
++ Postpartum pituitary necrosis | Slide 21. In full: Postpartum pituitary necrosis (Sheehan syndrome).
+- Hyperthyroidism (Graves) | Not listed.
 E: Endocrine function, slide 21: drugs (steroids, etomidate, ketoconazole), sepsis, adrenal or pituitary haemorrhage, Sheehan, trauma, liver failure, pancreatitis.
 S: 21
 
 Q: Indicate the features of adrenal crisis:
-+ Hypotension refractory to fluids and vasopressors | Slides 22–23.
++ Hypotension refractory to fluids | Slides 22–23. In full: Hypotension refractory to fluids and vasopressors.
 + Hyponatraemia and hyperkalaemia | Slide 24.
-- Hyperglycaemia | HYPOglycaemia (lack of cortisol).
+- Hyperglycaemia with ketones | HYPOglycaemia (lack of cortisol).
 - Marked reflex tachycardia | Its ABSENCE should raise concern.
 E: Endocrine function, slides 22–24.
 S: 22, 23, 24
 
 Q: Regarding the endocrine pancreas:
 + α cells make glucagon | Slide 27.
-+ δ cells make somatostatin, which inhibits insulin and glucagon | Slide 27.
-- β cells make glucagon | Insulin.
++ δ cells make somatostatin | Slide 27. In full: δ cells make somatostatin, which inhibits insulin and glucagon.
+- β cells make glucagon and somatostatin | Insulin.
 - Insulin stimulates gluconeogenesis | It INHIBITS it.
 E: Endocrine function, slides 27–30.
 S: 27, 28
 
 Q: Which of the following are actions of insulin?
 + Increasing glucose entry into cells | Slide 28.
-+ Inhibiting hormone-sensitive lipase (less lipolysis) | Slide 29.
-- Increasing ketone formation | It decreases fatty acid oxidation → fewer keto acids.
++ Inhibiting the lipolysis | Slide 29. In full: Inhibiting hormone-sensitive lipase (less lipolysis).
+- Increasing the formation of ketones | It decreases fatty acid oxidation → fewer keto acids.
 - Stimulating glycogenolysis | Inhibits it.
 E: Endocrine function, slides 28–29.
 S: 28, 29
 
 Q: Regarding diabetic ketoacidosis (DKA):
-+ Cells are starving despite hyperglycaemia | Slide 31.
++ Cells starve despite hyperglycaemia | Slide 31.
 + Osmotic diuresis leads to dehydration | Slide 31.
 - Total body potassium is high | Serum K⁺ may be high, but body K⁺ is DEPLETED.
-- Breathing is slow and shallow | Deep fast Kussmaul breathing, fruity odour.
+- Breathing is slow, shallow and irregular | Deep fast Kussmaul breathing, fruity odour.
 E: Endocrine function, slides 31–32.
 S: 31, 32
 
@@ -606,14 +606,14 @@ Q: Which of the following are precipitants of thyroid storm?
 + Infection or sepsis | Slide 40.
 + Surgery and neck trauma | Slide 40.
 + Iodine contrast | Slide 40.
-- Hypothermia | Not listed.
+- Hypothermia in winter | Not listed.
 E: Endocrine function, slide 40: also ACS, stroke, noncompliance, thyroid hormone ingestion.
 S: 40
 
 Q: Indicate the management of thyroid storm:
 + Beta-blockade | Slide 42.
 + Propylthiouracil or methimazole | Slide 42.
-- Warming the patient | Aggressive COOLING.
+- Warming the patient with blankets | Aggressive COOLING.
 + Dexamethasone to block T4 → T3 conversion | Slide 42.
 E: Endocrine function, slide 42: ABCs, fluids, control agitation, cooling, treat the trigger, iodine to block release.
 S: 42
@@ -621,7 +621,7 @@ S: 42
 CASE: A 58-year-old woman on prednisone 20 mg/day for 2 years stopped it suddenly one week ago. She now has vomiting, abdominal pain and fever. BP 75/40 mmHg despite 3 litres of saline and noradrenaline; heart rate 88/min. Na⁺ 126 mmol/L, glucose 3.0 mmol/L.
 Q: Which of the following are correct?
 + Adrenal crisis must be considered | Slides 22–23: refractory hypotension, steroid history.
-+ The relatively low heart rate fits a cortisol deficiency | Slide 23.
++ Her low heart rate fits a cortisol deficiency | Slide 23.
 - Her hyponatraemia excludes adrenal crisis | It is typical (slide 24).
 - Hyperglycaemia is expected | Hypoglycaemia (slide 24).
 E: Endocrine function, slides 22–24: think of it after > 7.5 mg/day prednisone for > 3 weeks.
@@ -638,7 +638,7 @@ ENDCASE
 CASE: A 19-year-old with type 1 diabetes has vomited for a day. He breathes deeply and fast with a fruity smell, is drowsy, glucose 28 mmol/L, pH 7.08.
 Q: Which of the following are correct?
 + This is diabetic ketoacidosis | Slides 31–32.
-+ His deep breathing is Kussmaul respiration compensating the acidosis | Slide 32.
++ His deep breathing is Kussmaul respiration | Slide 32. In full: His deep breathing is Kussmaul respiration compensating the acidosis.
 - His cells have plenty of glucose | They are starving (no insulin).
 - His whole-body potassium is increased | Depleted, even if serum K⁺ is high.
 E: Endocrine function, slides 31–32.
@@ -655,17 +655,17 @@ ENDCASE
 # CH G
 Q: Regarding the renal circulation:
 + Renal blood flow is about 20% of cardiac output | Slide 5.
-+ The glomerular capillary lies between two resistance vessels, the afferent and efferent arterioles | Slide 5.
++ The glomerulus lies between two arterioles | Slide 5. In full: The glomerular capillary lies between two resistance vessels, the afferent and efferent arterioles.
 - Renal blood flow is about 5% of cardiac output | 20%.
 - Arteriolar resistance has no effect on filtration | It changes glomerular pressure and filtration.
 E: Renal function, slide 5.
 S: 5
 
 Q: Which of the following are functions of the kidney?
-+ Filtration, reabsorption, secretion and excretion | Slide 7.
++ Filtration, reabsorption and secretion | Slide 7. In full: Filtration, reabsorption, secretion and excretion.
 + Production of erythropoietin and renin | Slide 7.
 + Activation of vitamin D | Slide 7.
-- Production of aldosterone | Adrenal cortex.
+- Production of aldosterone and cortisol | Adrenal cortex.
 E: Renal function, slide 7.
 S: 7
 
@@ -678,17 +678,17 @@ E: Renal function, slides 8 and 11: GFR = Pnet × area; hydraulic pressure ≈ 6
 S: 8, 11
 
 Q: Regarding autoregulation and the juxtaglomerular apparatus:
-+ Renal blood flow and GFR are stable for perfusion pressures of 80–180 mmHg | Slide 14.
-+ Renin is released by granular cells when perfusion falls or sympathetic tone rises | Slide 12.
-- More NaCl delivered to the macula densa stimulates renin | LESS NaCl → renin.
++ Blood flow is stable between 80 and 180 mmHg | Slide 14. In full: Renal blood flow and GFR are stable for perfusion pressures of 80–180 mmHg.
++ Renin is released when perfusion falls | Slide 12. In full: Renin is released by granular cells when perfusion falls or sympathetic tone rises.
+- More NaCl at the macula densa stimulates renin | LESS NaCl → renin.
 - Autoregulation works for any pressure | 80–180 mmHg.
 E: Renal function, slides 12–14.
 S: 12, 14
 
 Q: Tubular water reabsorption:
-+ Reduces urine volume to about 1% of the filtered volume | Slide 21.
-+ ADH-dependent reabsorption occurs mainly in the collecting duct | Slide 21.
-- ADH acts mainly in the proximal tubule | Collecting duct.
++ Reduces urine to about 1% of the filtrate | Slide 21. In full: Reduces urine volume to about 1% of the filtered volume.
++ Depends on ADH in the collecting duct | Slide 21. In full: ADH-dependent reabsorption occurs mainly in the collecting duct.
+- Depends on ADH mainly in the proximal tubule | Collecting duct.
 - All water reabsorption depends on ADH | Passive reabsorption also (proximal tubule, loop, distal).
 E: Renal function, slide 21.
 S: 21
@@ -710,8 +710,8 @@ E: Renal function, slides 31 and 53: also amphotericin B, cyclosporine, tacrolim
 S: 31, 53
 
 Q: Regarding intrinsic AKI:
-+ Ischaemic and septic acute tubular necrosis are the most common causes | Slide 31.
-+ Myoglobin, haemoglobin and uric acid crystals can injure the tubules | Slide 33.
++ Acute tubular necrosis is the most common cause | Slide 31. In full: Ischaemic and septic acute tubular necrosis are the most common causes.
++ Myoglobin can injure the tubules | Slide 33. In full: Myoglobin, haemoglobin and uric acid crystals can injure the tubules.
 - Bladder outlet obstruction is an intrinsic cause | Postrenal.
 - Haemolytic uraemic syndrome is a large vessel cause | Small vessel.
 E: Renal function, slides 31–34.
@@ -720,7 +720,7 @@ S: 31, 33, 34
 Q: Regarding postrenal AKI:
 + The most common cause is obstruction of the bladder neck | Slide 37.
 + A unilateral ureteric stone can cause it in a patient with a single kidney | Slide 35.
-- A unilateral ureteric obstruction always causes AKI | Needs bilateral, or a solitary kidney / CKD.
+- A stone on one side always causes AKI, even with two kidneys | Needs bilateral, or a solitary kidney / CKD.
 - Anticholinergic drugs protect against it | They can cause it.
 E: Renal function, slides 35–37: relief of obstruction usually brings prompt return of GFR.
 S: 35, 37
@@ -744,7 +744,7 @@ S: 46, 47, 48
 Q: Indications for renal replacement therapy include:
 + Refractory fluid overload | Slide 49.
 + Uraemic pericarditis | Slide 49.
-+ Severe electrolyte or acid–base disturbances | Slide 49.
++ Severe hyperkalaemia | Slide 49. In full: Severe electrolyte or acid–base disturbances.
 - Any rise in creatinine | No.
 E: Renal function, slide 49.
 S: 49
@@ -752,8 +752,8 @@ S: 49
 CASE: A 72-year-old man with prostate enlargement has not passed urine for 18 hours. He has lower abdominal pain and a palpable bladder. Creatinine has doubled.
 Q: Which of the following are correct?
 + This is postrenal AKI | Slides 35–37.
-+ The most common site of obstruction is the bladder neck | Slide 37.
-- It is intrinsic AKI | Obstruction.
++ The usual site is the bladder neck | Slide 37. In full: The most common site of obstruction is the bladder neck.
+- It is intrinsic AKI (tubular) | Obstruction.
 - Recovery is impossible | Prompt GFR recovery if the obstruction is short.
 E: Renal function, slides 35–37.
 S: 37
@@ -776,7 +776,7 @@ E: Renal function, slides 28–29 and 43.
 S: 28, 43
 Q: Indicate the management:
 + IV fluid resuscitation | Slide 48.
-+ Monitor kidney function and urine output | Slide 54.
++ Monitor kidney function | Slide 54. In full: Monitor kidney function and urine output.
 - Diuretics to raise urine output | Harmful without overload.
 + Avoid nephrotoxic drugs such as NSAIDs | Slide 53.
 E: Renal function, slides 47–48, 53–54.

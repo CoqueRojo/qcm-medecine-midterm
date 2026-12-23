@@ -19,10 +19,14 @@ Source: build/ai/<module>-<sub>.txt, one file per sub-module, written by hand:
 Questions inside a CASE get cat 'cas', the others cat 'gen'. Ids are <prefix><ch>-<n>,
 numbered in file order within a chapter: only ever add new questions at the END of a chapter.
 
+The right option must not be the longest by habit, and Pr Covasa has one right option: check_options.py stops the build.
+
 build/ai/final/<module>-<sub>.txt (same format) = the questions written for the final exam trainer (#/final/<module>).
 Their ids start with "fin" instead of "ai", so adding to one file never renumbers the other.
 """
 import json, re, sys, pathlib
+
+from check_options import problem
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -54,6 +58,7 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
         assert len(q['o']) == 4, (path.name, q['q'], len(q['o']))
         assert q['a'], (path.name, q['q'], 'no right option')
         assert q.get('e'), (path.name, q['q'], 'no E: line')
+        assert not problem(mod, q), (path.name, q['q'], problem(mod, q))
         n[q['ch']] = n.get(q['ch'], 0) + 1
         q['id'] = f"{pre}{mod}{q['ch']}-{n[q['ch']]:02d}"
         sl, deck = q.pop('_s', []), q.pop('_d', None)

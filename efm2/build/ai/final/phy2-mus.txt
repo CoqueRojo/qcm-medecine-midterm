@@ -4,25 +4,25 @@ STYLE Covasa
 # CH M1
 Q: Which protein senses the rise of Ca²⁺ in smooth muscle?
 - Troponin C | Skeletal and cardiac muscle.
-+ Calmodulin, because smooth muscle has no troponin | Slide 16.
++ Calmodulin | Slide 16. In full: Calmodulin, because smooth muscle has no troponin.
 - Tropomyosin | It does not bind Ca²⁺.
 - Titin | A structural protein.
 E: Skeletal and cardiac = troponin; smooth = calmodulin.
 S: 16
 
 Q: Which band of the sarcomere contains ONLY thick filaments?
-- The I band | Thin filaments only.
-- The A band | Thick filaments, with overlap at its ends.
+- The I band, on each side of the Z disc | Thin filaments only.
+- The A band, over its whole length | Thick filaments, with overlap at its ends.
 + The H zone, in the centre of the A band | No overlap there.
-- The Z disc | It anchors the thin filaments.
+- The Z disc, at the end of the sarcomere | It anchors the thin filaments.
 E: I = thin only; H = thick only; A = whole length of the thick filaments.
 S: 23, 24
 
 # CH M2
 Q: During a full contraction of the sarcomere, which band keeps the same length?
-- The I band | It narrows.
-- The H zone | It disappears.
-+ The A band, because the thick filaments do not change length | Right.
+- The I band, made of thin filaments | It narrows.
+- The H zone, in the centre | It disappears.
++ The A band | Right. In full: The A band, because the thick filaments do not change length.
 - The distance between two Z discs | It shortens.
 E: H and I shrink, A stays constant.
 S: 32
@@ -30,24 +30,24 @@ S: 32
 Q: What makes the myosin head detach from actin?
 - The release of ADP and phosphate | This goes with the power stroke.
 - The binding of Ca²⁺ to troponin | This uncovers the sites.
-+ The binding of a new ATP molecule to the myosin head | Without ATP the heads stay attached (rigor).
++ The binding of a new ATP to the myosin head | Without ATP the heads stay attached (rigor).
 - The binding of acetylcholine to its receptor | This starts the muscle action potential.
 E: ATP binds → the head lets go; ATP is split → the head is re-cocked.
 S: 45, 47
 
 Q: Which sequence of excitation–contraction coupling is correct?
-- Ca²⁺ binds tropomyosin, then troponin moves, then the T tubule depolarises | The order is wrong.
-- Myosin binds actin, then Ca²⁺ leaves the SR, then the AP spreads | The order is reversed.
-+ AP along the T tubules, Ca²⁺ leaves the SR, Ca²⁺ binds troponin, tropomyosin moves, myosin binds actin | Right.
-- AP along the T tubules, Ca²⁺ binds myosin, ATP leaves the SR | Ca²⁺ binds troponin.
+- AP along the T tubules, Ca²⁺ binds tropomyosin, troponin moves, Ca²⁺ leaves the SR | The order is wrong.
+- Myosin binds actin, Ca²⁺ leaves the SR, AP along the T tubules, Ca²⁺ binds troponin | The order is reversed.
++ AP along the T tubules, Ca²⁺ leaves the SR, Ca²⁺ binds troponin, myosin binds actin | Right.
+- AP along the T tubules, Ca²⁺ binds the myosin head, ATP leaves the SR, actin moves | Ca²⁺ binds troponin.
 E: AP → SR → Ca²⁺ → troponin → tropomyosin → cross-bridges.
 S: 41, 84
 
 Q: A man lowers a heavy dumbbell slowly. His biceps is:
-- Relaxed, only the triceps works | The same flexors control the way down.
-- In isometric contraction | The length changes.
-+ In eccentric contraction: it makes tension while it lengthens | The same muscles as for raising it.
-- In concentric contraction | It would shorten.
+- Relaxed, because only the triceps works | The same flexors control the way down.
+- In isometric contraction, at constant length | The length changes.
++ In eccentric contraction | The same muscles as for raising it. In full: In eccentric contraction: it makes tension while it lengthens.
+- In concentric contraction, as it shortens | It would shorten.
 E: Raising = shortening; lowering = eccentric, with the same muscles.
 
 # CH M4
@@ -62,7 +62,7 @@ S: 73, 75
 Q: Complete tetanus is:
 - A single contraction after one stimulus | A twitch.
 - A series of contractions with partial relaxation | Incomplete tetanus.
-+ A sustained contraction without relaxation, because Ca²⁺ stays high between the action potentials | Until stimulation stops or fatigue.
++ A sustained contraction without any relaxation | Until stimulation stops or fatigue. In full: A sustained contraction without relaxation, because Ca²⁺ stays high between the action potentials.
 - A stronger and stronger response of a rested muscle | Treppe.
 E: Incomplete = partial relaxation; complete = none.
 S: 92
@@ -70,54 +70,54 @@ S: 92
 Q: What does the Golgi tendon organ sense?
 - The length of the muscle | The spindle.
 - The velocity of the stretch | The nuclear bag fibres of the spindle.
-+ Small changes in tension, through Ib fibres that inhibit the muscle | Around the tendon.
-- Pain in the tendon | Free nerve endings.
++ Changes in the tension of the muscle | Around the tendon. In full: Small changes in tension, through Ib fibres that inhibit the muscle.
+- Pain when the tendon is overstretched | Free nerve endings.
 E: Spindle = length; Golgi tendon organ = tension.
 
 Q: The nerve of a fast muscle is connected to the soleus (a slow muscle). What happens?
-- Nothing, the type is fixed at birth | The type can change.
-+ The soleus becomes fast-like, because the motor neuron sets the type of its fibres | Crossed innervation.
+- Nothing changes, as the fibre type is fixed at birth | The type can change.
++ The soleus becomes fast-like | Crossed innervation. In full: The soleus becomes fast-like, because the motor neuron sets the type of its fibres.
 - The soleus disappears | No.
-- The nerve becomes slow | The nerve decides, not the muscle.
+- The nerve becomes slow, like the muscle it reaches | The nerve decides, not the muscle.
 E: Soleus with a fast nerve → fast-like; gastrocnemius with a slow nerve → slow-like.
 S: 104
 
 Q: A stimulus above the maximal stimulus (supramaximal) gives:
 - A stronger contraction than the maximal stimulus | All units already work.
-+ The same force as the maximal stimulus, since all motor units already respond | No further gain.
-- No contraction | Subthreshold.
-- Only one motor unit | Threshold stimulus.
++ The same force as the maximal stimulus | No further gain. In full: The same force as the maximal stimulus, since all motor units already respond.
+- No contraction, because the fibres become refractory | Subthreshold.
+- The contraction of only one motor unit | Threshold stimulus.
 E: Subthreshold: none. Threshold: one. Submaximal: more and more. Maximal: all.
 S: 90
 
 # CH M5
 Q: Which source gives ATP the fastest after the stored ATP is used?
 - Oxidation of fatty acids | The slowest, needs O₂.
-- Anaerobic glycolysis | Fast, but after creatine phosphate.
-+ Creatine phosphate, through creatine kinase, without oxygen | About 10 seconds of effort.
-- Liver gluconeogenesis | Late, long efforts.
+- Anaerobic glycolysis, which makes lactate | Fast, but after creatine phosphate.
++ Creatine phosphate, through creatine kinase | About 10 seconds of effort. In full: Creatine phosphate, through creatine kinase, without oxygen.
+- Gluconeogenesis in the liver | Late, long efforts.
 E: ATP → creatine phosphate → glycolysis → oxidation.
 S: 70, 103
 
 Q: "White meat" muscles used for jumping are made of:
-- Slow oxidative fibres | Red, for posture.
-- Smooth muscle fibres | No.
-+ Fast glycolytic fibres: large, pale, with few mitochondria, easily fatigued | Table 12-2.
-- Fast oxidative-glycolytic fibres | Red, fatigue resistant.
+- Slow oxidative fibres, rich in myoglobin | Red, for posture.
+- Smooth muscle fibres, without sarcomeres | No.
++ Fast glycolytic fibres, easily fatigued | Table 12-2. In full: Fast glycolytic fibres: large, pale, with few mitochondria, easily fatigued.
+- Fast oxidative-glycolytic fibres, rich in mitochondria | Red, fatigue resistant.
 E: Fast glycolytic = white; slow oxidative = red ("dark meat").
 S: 101, 102
 
 Q: During the last part of a 2-hour jog, the main source of ATP for the muscle is:
 - Creatine phosphate | About 10 seconds only.
-- Stored ATP | A few seconds.
+- The ATP stored in the sarcoplasm | A few seconds.
 + Fatty acids, with glucose made by the liver | Type I fibres.
-- Lactic fermentation only | Short intense efforts.
+- Lactic fermentation only, without oxygen | Short intense efforts.
 E: Short and intense = anaerobic, type II; long and moderate = fatty acids, type I.
 
 Q: Synaptic fatigue is due to:
-+ A lack of acetylcholine at the neuromuscular junction | One of the 3 types.
++ A lack of acetylcholine at the junction | One of the 3 types. In full: A lack of acetylcholine at the neuromuscular junction.
 - The emotional state of the subject | Psychological fatigue.
-- ATP depletion in the muscle | Muscular fatigue.
+- Complete ATP depletion inside the muscle | Muscular fatigue.
 - The death of the muscle fibres | No.
 E: Psychological, muscular (ATP), synaptic (ACh).
 S: 95
@@ -125,40 +125,40 @@ S: 95
 # CH M6
 Q: Which match is correct?
 - Myasthenia gravis: antibodies against presynaptic Ca²⁺ channels | Lambert–Eaton.
-+ Myasthenia gravis: loss of post-synaptic nicotinic receptors, treated with acetylcholinesterase inhibitors | Right.
++ Myasthenia gravis: loss of postsynaptic nicotinic receptors | Right. In full: Myasthenia gravis: loss of post-synaptic nicotinic receptors, treated with acetylcholinesterase inhibitors.
 - Lambert–Eaton: antibodies against acetylcholinesterase | Ca²⁺ channels.
-- Lambert–Eaton: absence of dystrophin | Duchenne.
+- Lambert–Eaton: absence of dystrophin under the membrane | Duchenne.
 E: MG = post-synaptic; LEMS = presynaptic.
 S: 107
 
 Q: A young man has cramps a few minutes after he starts running, dark urine, and no rise of venous lactate. After a short rest he can run again ("second wind"). Which enzyme is missing?
-- Acid maltase | Pompe: the heart, in infants.
-- Glucose-6-phosphatase | von Gierke: the liver.
-+ Muscle glycogen phosphorylase (McArdle disease, type V) | Glycogen cannot be used.
-- Creatine kinase | It rises in Duchenne.
+- Lysosomal acid maltase (Pompe disease, type II) | Pompe: the heart, in infants.
+- Glucose-6-phosphatase (von Gierke disease, type I) | von Gierke: the liver.
++ Muscle phosphorylase (McArdle disease, type V) | Glycogen cannot be used.
+- Phosphofructokinase (Tarui disease, type VII) | Its patients have no "second wind".
 E: McArdle: cramps, myoglobinuria, no lactate, second wind.
 S: 113
 
 Q: An infant has a massive heart, hypotonia and dies of cardiorespiratory failure before 2 years. Which enzyme is missing?
 + Lysosomal acid maltase (Pompe disease, type II) | The generalised form.
-- Muscle phosphofructokinase | Tarui: cramps with exercise.
-- Muscle phosphorylase | McArdle.
-- Dystrophin | Not an enzyme, and signs start around 3 years.
+- Muscle phosphofructokinase (Tarui disease) | Tarui: cramps with exercise.
+- Muscle phosphorylase (McArdle disease) | McArdle.
+- Dystrophin (Duchenne muscular dystrophy) | Not an enzyme, and signs start around 3 years.
 E: Pompe = acid maltase, big heart.
 S: 113
 
 Q: Why is Becker dystrophy less severe than Duchenne dystrophy?
 - Because the gene is on an autosome | Same X-linked gene.
 - Because dystrophin is completely absent | That is Duchenne.
-+ Because a partially functional dystrophin is still made | Some exons are not essential.
++ Because some working dystrophin is made | Some exons are not essential.
 - Because only smooth muscle is affected | Skeletal muscle.
 E: Duchenne: no dystrophin; Becker: dystrophin partly works.
 S: 112, 114
 
 Q: The large calves of a boy with Duchenne dystrophy are explained by:
-- Strong muscles that compensate | The muscles are weak.
+- Strong muscles that compensate for the weak ones | The muscles are weak.
 - An increase in the number of muscle fibres | Fibres are lost.
-+ Fat and fibrous tissue that replace the muscle fibres | Shown by the histology.
-- Oedema | No.
++ Fat and fibrous tissue replacing the fibres | Shown by the histology.
+- Oedema due to the failure of the heart | No.
 E: Big calves, but weak ones.
 S: 109, 111

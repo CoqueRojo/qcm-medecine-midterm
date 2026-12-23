@@ -27,6 +27,8 @@ file order inside a case: only ever add new questions at the END of a case.
 """
 import json, sys, pathlib
 
+from check_options import problem
+
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 
@@ -58,6 +60,7 @@ def parse(path, mod, sub):
         assert len(q['o']) == 4, (q['_tag'], q['q'], len(q['o']))
         assert 1 <= len(q['a']) <= 3, (q['_tag'], q['q'], 'right options', len(q['a']))
         assert q.get('e'), (q['_tag'], q['q'], 'no E: line')
+        assert not problem(mod, q), (q['_tag'], q['q'], problem(mod, q))
         assert q['ks'] in ('td', 'sl', 'warn'), (q['_tag'], q['ks'])
         k = (td['n'], case['n'] if case else 'q')
         st[k] = st.get(k, 0) + 1

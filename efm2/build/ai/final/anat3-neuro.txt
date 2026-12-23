@@ -11,9 +11,9 @@ E: The third ventricle is a median slit between the two thalami.
 S: 24
 
 Q: The fourth ventricle is located:
-- Between the two thalami | Third ventricle.
-- In the midbrain | The aqueduct.
-+ Behind the pons and medulla, in front of the cerebellum | Tent-shaped cavity.
+- Between the two thalami, on the midline | Third ventricle.
+- In the midbrain, behind the peduncles | The aqueduct.
++ Behind the pons and medulla | Tent-shaped cavity. In full: Behind the pons and medulla, in front of the cerebellum.
 - In the centre of the spinal cord | Central canal.
 E: Its floor is the rhomboid fossa, its roof the medullary vela.
 S: 30
@@ -106,10 +106,10 @@ Q: A central facial palsy differs from a peripheral one because:
 E: Central = lower face only, opposite side to the lesion.
 
 Q: Which sign belongs to a lower motor neuron lesion?
-- Babinski sign | Upper motor neuron.
+- Babinski sign, on the paralysed side | Upper motor neuron.
 - Hyperreflexia with clonus | Upper motor neuron.
-+ Fasciculations with marked and early wasting | Flaccid paralysis.
-- Spasticity | Upper motor neuron.
++ Fasciculations with early wasting | Flaccid paralysis. In full: Fasciculations with marked and early wasting.
+- Spasticity of the limb | Upper motor neuron.
 E: UMN = spastic and brisk; LMN = flaccid and wasted.
 S: 59
 
@@ -124,7 +124,7 @@ S: 60
 Q: The fibres of the anterior corticospinal tract:
 - Cross in the pyramidal decussation | The lateral tract, 90%.
 - Never cross | They cross at their level.
-+ Cross at the level of their segment and supply the neck and trunk muscles | About 10% of the fibres.
++ Cross at the level of their segment | About 10% of the fibres. In full: Cross at the level of their segment and supply the neck and trunk muscles.
 - End in the cranial nerve nuclei | Corticobulbar tract.
 E: 90% cross at once for the limbs, 10% later for the trunk.
 S: 31
@@ -180,16 +180,16 @@ E: Gracilis (Goll) = lower limb, medial; cuneatus (Burdach) = upper limb, latera
 S: 37
 
 Q: The third neuron of the conscious ascending pathways is located in the:
-- Dorsal root ganglion | First neuron.
+- Dorsal root ganglion of the spinal nerve | First neuron.
 - Dorsal horn or medulla | Second neuron.
-+ Ventral posterolateral (VPL) nucleus of the thalamus | Then the postcentral gyrus.
-- Precentral gyrus | Motor cortex.
++ Ventral posterolateral nucleus | Then the postcentral gyrus. In full: Ventral posterolateral (VPL) nucleus of the thalamus.
+- Precentral gyrus of the frontal lobe | Motor cortex.
 E: Ganglion → cord or medulla → VPL → internal capsule → postcentral gyrus.
 S: 10
 
 Q: A hemisection of the right half of the spinal cord gives, below the lesion:
 - A loss of pain on the right and a loss of vibration on the left | The reverse.
-+ A loss of vibration and position sense on the right, and of pain and temperature on the left | Brown-Séquard syndrome.
++ A loss of vibration on the right and a loss of pain on the left | Brown-Séquard syndrome. In full: A loss of vibration and position sense on the right, and of pain and temperature on the left.
 - A loss of all sensations on the right only | The spinothalamic fibres come from the left side.
 - A loss of pain and temperature on both sides | Syringomyelia.
 E: The dorsal columns cross in the medulla, the spinothalamic tract crosses in the cord.
@@ -221,9 +221,9 @@ E: V1 superior orbital fissure, V2 foramen rotundum, V3 foramen ovale.
 S: 20
 
 Q: Which of these cranial nerves is purely sensory?
-- Trigeminal nerve | Mixed.
-- Facial nerve | Mixed.
-- Accessory nerve | Motor.
+- Trigeminal nerve (V) | Mixed.
+- Facial nerve (VII) | Mixed.
+- Accessory nerve (XI) | Motor.
 + Vestibulocochlear nerve | Like I and II.
 E: Sensory: I, II, VIII. Mixed: V, VII, IX, X. The others are motor.
 S: 10
@@ -237,9 +237,9 @@ E: Behind the chiasm, the opposite half of the visual field is lost.
 S: 17
 
 Q: The parasympathetic system originates from:
-+ The nuclei of III, VII, IX and X, and the segments S2 to S4 | Craniosacral.
-- The lateral horn from T1 to L2 | Sympathetic system.
-- The anterior horn from C5 to T1 | Brachial plexus.
++ The nuclei of III, VII, IX, X, and S2 to S4 | Craniosacral. In full: The nuclei of III, VII, IX and X, and the segments S2 to S4.
+- The lateral horn of the cord, from T1 to L2 | Sympathetic system.
+- The anterior horn of the cord, from C5 to T1 | Brachial plexus.
 - The dorsal root ganglia | Sensory neurons.
 E: Parasympathetic = craniosacral; sympathetic = thoracolumbar.
 S: 44
@@ -253,7 +253,7 @@ E: Biceps C5-C6, triceps C7-C8, patellar L3-L4, Achilles S1-S2.
 S: 36
 
 Q: The sciatic nerve divides near the knee into the:
-- Femoral and obturator nerves | Lumbar plexus.
+- Femoral and obturator nerves of the thigh | Lumbar plexus.
 + Tibial and common fibular nerves | After the back of the thigh.
 - Saphenous and femoral nerves | Lumbar plexus.
 - Median and ulnar nerves | Upper limb.

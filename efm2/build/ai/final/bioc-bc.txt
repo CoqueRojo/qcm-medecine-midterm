@@ -4,7 +4,7 @@ STYLE Pr Kamal
 # CH C3
 Q: Breakdown of catecholamines:
 + COMT mainly acts on the circulating hormones | Methylation, 70%.
-+ MAO mainly acts on noradrenaline in the nerve endings | Deamination, 20%.
++ MAO mainly acts in the nerve endings | Deamination, 20%. In full: MAO mainly acts on noradrenaline in the nerve endings.
 - Adrenaline is the main form in 24 h urine | Only about 5% leave as free adrenaline and noradrenaline.
 + Metanephrine comes from adrenaline | Normetanephrine comes from noradrenaline.
 E: VMA is about 80% of the urinary products.
@@ -19,19 +19,19 @@ E: No PNMT → no adrenaline; dopamine and VMA in 24 h urine.
 S: 18
 
 Q: Alpha receptors:
-+ α1 receptors cause vasoconstriction of the skin and viscera | Slide 9.
++ α1 receptors cause vasoconstriction of the skin | Slide 9. In full: α1 receptors cause vasoconstriction of the skin and viscera.
 + α2 receptors inhibit the release of noradrenaline | On the axon terminals.
 - α1 receptors cause bronchodilation | β2.
-- α2 receptors increase the heart rate | β1.
+- α2 receptors increase the rate and force of the heart | β1.
 E: β1 = heart and lipolysis; β2 = bronchi, uterus, renin; α1 = vessels; α2 = brake.
 S: 8, 9
 
 # CH C4
 Q: Entry of glucose into the β cell: indicate the correct order:
 - Calcium enters, ATP rises, potassium channels open, exocytosis | The order is wrong.
-+ ATP rises, potassium channels close, the membrane depolarises, calcium enters, exocytosis | Right.
++ ATP rises, potassium channels close, calcium enters, exocytosis | Right. In full: ATP rises, potassium channels close, the membrane depolarises, calcium enters, exocytosis.
 - ATP rises, potassium channels open, hyperpolarisation, exocytosis | The channels close.
-- Potassium channels close, ATP falls, calcium leaves the cell | ATP rises first and calcium enters.
+- Potassium channels close, ATP falls, calcium leaves, exocytosis | ATP rises first and calcium enters.
 E: ATP closes the K⁺ channels; depolarisation opens the Ca²⁺ channels.
 S: 8
 
@@ -77,7 +77,7 @@ E: Theca → androgens; granulosa → E2.
 S: 10, 37
 
 Q: The most active androgen, with the strongest binding to the androgen receptor:
-- DHEA | Weak precursor.
+- Dehydroepiandrosterone | Weak precursor.
 - Androstenedione | Weak.
 - Testosterone | Less potent than its metabolite.
 + Dihydrotestosterone (DHT) | Made from testosterone.
@@ -111,9 +111,9 @@ S: 66
 # CH C6
 Q: Lipoprotein lipase:
 + Is on the endothelium of the capillaries | Slide 17.
-+ Breaks triglycerides down into glycerol and fatty acids | Energy or storage.
++ Breaks triglycerides down | Energy or storage. In full: Breaks triglycerides down into glycerol and fatty acids.
 - Esterifies the cholesterol of HDL | LCAT.
-- Transforms IDL into LDL | Hepatic triglyceride lipase.
+- Transforms IDL into LDL in the liver | Hepatic triglyceride lipase.
 E: LPL empties chylomicrons and VLDL.
 S: 16, 17
 
@@ -160,15 +160,15 @@ S: 7, 20
 
 Q: Acute inflammatory syndrome on the proteinogram:
 + α1 and α2 globulins are increased | Acute-phase proteins.
-+ CRP can give a small peak in the γ zone if it is very high | It disappears with the inflammation.
++ A very high CRP can give a small peak | It disappears with the inflammation. In full: CRP can give a small peak in the γ zone if it is very high.
 - A narrow γ peak proves an infection | A monoclonal gammopathy.
-- Albumin is strongly increased | It tends to fall.
+- Albumin is strongly increased, like the α2 | It tends to fall.
 E: Inflammation: α1 and α2 up, albumin down.
 S: 18, 23
 
 Q: Low α2 globulins can be explained by:
-- Nephrotic syndrome | α2 is high.
-- Inflammation | α2 is high.
+- Nephrotic syndrome, by urine loss | α2 is high.
+- Acute inflammatory syndrome | α2 is high.
 + Intravascular haemolysis | Haptoglobin falls.
 - Multiple myeloma | A peak in the γ zone.
 E: Haptoglobin binds free haemoglobin and is consumed.
@@ -177,7 +177,7 @@ S: 24
 Q: Bisalbuminaemia:
 + Is a split albumin peak | Two albumins.
 + Can be hereditary and harmless | Permanent form.
-+ Can be temporary, with β-lactams in renal failure | Acquired form.
++ Can be temporary, with β-lactams | Acquired form. In full: Can be temporary, with β-lactams in renal failure.
 - Is a sign of multiple myeloma | A γ peak.
 E: Two albumins that do not migrate at the same speed.
 S: 21
@@ -219,7 +219,7 @@ Q: BNP can be high without heart failure in:
 + Renal insufficiency | Slide 10.
 + Cirrhosis | Slide 10.
 + Pulmonary insufficiency | Slide 10.
-- Obesity | BNP is lower in obese people.
+- Obesity, even without diabetes | BNP is lower in obese people.
 E: BNP rises with age and in women, and falls with the body mass index.
 S: 10
 
@@ -251,7 +251,7 @@ S: 25
 Q: A patient vomits a lot for days: pH 7.50, HCO₃⁻ 34 mmol/L, PaCO₂ 48 mmHg. Indicate the correct answers:
 + It is a metabolic alkalosis | HCO₃⁻ is high.
 + The high PaCO₂ is the compensation by hypoventilation | The lung keeps CO₂.
-- It is a respiratory acidosis | The pH is high.
+- It is a respiratory acidosis with a high PaCO₂ | The pH is high.
 - The kidney is the first to answer | Slow response.
 E: Metabolic alkalosis: HCO₃⁻ up, PaCO₂ up.
 S: 25
@@ -265,32 +265,32 @@ E: Buffers act at once, the lung in a short time, the kidney for longer.
 S: 6
 
 Q: Fixed acids:
-+ Lactic acid and ketone bodies are examples | Organic.
++ Lactic acid is one of them | Organic. In full: Lactic acid and ketone bodies are examples.
 + They are eliminated by the kidneys | The lung cannot remove them.
 - CO₂ is a fixed acid | A volatile acid.
-- They are eliminated by the lungs | Only CO₂.
+- They are eliminated by the lungs, as a gas | Only CO₂.
 E: Volatile = CO₂, lung; fixed = kidney.
 S: 5
 
 Q: Errors when taking a blood gas sample:
 + An air bubble in the syringe | It must be airtight.
-+ Analysis after 3 hours at room temperature | Within 1 h, on ice.
++ Analysis after a delay of 3 hours | Within 1 h, on ice. In full: Analysis after 3 hours at room temperature.
 + Use of an EDTA tube | Heparin.
-- Use of a heparinised syringe | This is the right material.
+- Use of a syringe with heparin | This is the right material.
 E: Arterial blood, heparin, airtight, on ice, less than 1 h.
 S: 21, 22
 
 Q: Urine pH cannot fall below 4.4. The kidney still removes large amounts of H⁺ as:
 + Ammonium (NH₄⁺) | Two thirds.
-+ Titratable acidity (phosphate) | One third.
-- Free H⁺ mostly | A very small part.
++ Titratable acidity | One third. In full: Titratable acidity (phosphate).
+- Free H⁺, for the largest part | A very small part.
 - Lactate | Not a form of H⁺ excretion.
 E: H⁺ is excreted bound: 2/3 NH₄⁺, 1/3 titratable acid.
 S: 17, 18, 19
 
 Q: Haemoglobin as a buffer:
 + Is the main buffer of the red cells | High capacity.
-+ Binds H⁺ in the tissues when it releases O₂ | Slide 11.
++ Binds H⁺ when it releases O₂ | Slide 11. In full: Binds H⁺ in the tissues when it releases O₂.
 - Acts mainly in the urine | Phosphate.
 - Is the main extracellular buffer | Bicarbonate.
 E: Red cells = haemoglobin; extracellular = bicarbonate; urine = phosphate.

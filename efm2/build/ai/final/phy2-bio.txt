@@ -5,16 +5,16 @@ STYLE Pr Dinh-Xuan
 Q: Indicate the correct answer(s) regarding anabolism:
 + It builds large molecules from small ones | Synthesis.
 + It consumes more energy than it provides | Endergonic.
-- It is an exergonic process | This is catabolism.
+- It is an exergonic process, which releases heat | This is catabolism.
 - It does not need ATP | It uses the ATP made by catabolism.
 E: Catabolism gives energy, anabolism uses it, ATP links them.
 S: 4, 8
 
 Q: Indicate the ONLY correct classification of nutrients by the energy they give (kcal/g):
-- Carbohydrates 9, lipids 4, alcohol 7 | Reversed.
+- Carbohydrates 9, lipids 4, alcohol and proteins 7 | Reversed.
 + Lipids 9, alcohol 7, carbohydrates and proteins 4 | Slides 18 to 20.
-- Proteins 9, lipids 7, carbohydrates 4 | No.
-- Lipids 7, alcohol 9, proteins 4 | No.
+- Proteins 9, lipids 7, carbohydrates and alcohol 4 | No.
+- Lipids 7, alcohol 9, carbohydrates and proteins 4 | No.
 E: Fat gives more than twice the energy of carbohydrates.
 S: 18, 19
 
@@ -38,7 +38,7 @@ Q: Indicate the substance(s) which is (are) NOT nutrient(s):
 + Carbon dioxide | A waste of metabolism.
 - Water | A macronutrient, needed in large amounts.
 - Sodium | A mineral: micronutrient.
-- Vitamin C | A micronutrient.
+- Vitamin C (ascorbic acid) | A micronutrient.
 E: A nutrient is ingested and used for growth, repair or maintenance.
 S: 5, 12
 
@@ -53,9 +53,9 @@ S: 7, 8
 
 Q: Indicate the correct answer(s) regarding lactose intolerance:
 + It is due to a lack of lactase | Enzyme of the small intestine.
-+ Lactose is fermented by the bacteria of the large intestine | Gas and acids.
++ Lactose is fermented by intestinal bacteria | Gas and acids. In full: Lactose is fermented by the bacteria of the large intestine.
 - It causes constipation | Diarrhoea, bloating, flatulence and cramps.
-- It is an allergy to milk proteins | It concerns a sugar.
+- It is an allergy to the proteins of cow's milk | It concerns a sugar.
 E: No enzyme → lactose reaches the colon → fermentation.
 S: 12
 
@@ -63,7 +63,7 @@ Q: Indicate the ONLY WRONG answer regarding cellulose:
 - It is a polymer of glucose | True.
 - It cannot be digested by human enzymes | True.
 - It prevents constipation | True.
-+ It is an important source of glucose for the body | Humans have no enzyme to digest it.
++ It is a good source of glucose for us | Humans have no enzyme to digest it. In full: It is an important source of glucose for the body.
 E: Starch, glycogen and cellulose are all chains of glucose; only cellulose is not digested.
 S: 9, 8
 
@@ -109,10 +109,10 @@ E: Muscle keeps its glycogen for itself, the liver feeds the blood.
 S: 39, 40
 
 Q: Indicate the correct answer(s) regarding the Krebs cycle, for one molecule of glucose:
-+ It takes place in the mitochondrial matrix | Right.
++ It takes place in the matrix | Right. In full: It takes place in the mitochondrial matrix.
 + It gives 6 NADH and 2 FADH₂ | With 2 ATP and 4 CO₂.
 - It gives 25 ATP directly | 2 ATP.
-- It takes place in the cytoplasm | Glycolysis.
+- It takes place in the cytoplasm of the cell | Glycolysis.
 E: The Krebs cycle mainly makes reduced coenzymes for the electron transport chain.
 S: 35, 30
 
@@ -150,9 +150,9 @@ E: Fatty acids = fuel; cholesterol = structure and regulation.
 S: 13
 
 Q: Indicate the correct answer(s) regarding chylomicrons:
-+ They come from the intestine and pass into the lymph | Right.
++ They come from the intestine, through the lymph | Right.
 + They are the largest lipoproteins | 75 to 1200 nm.
-- They are made by the liver | VLDL are.
+- They are made by the liver, from an excess of glucose | VLDL are.
 + They are rich in triglycerides | About 90%.
 E: Lipoprotein lipase unloads them into adipocytes, the liver takes the remnants.
 S: 9, 14
@@ -227,7 +227,7 @@ Q: Indicate the correct answer(s) regarding insulin in the control of body weigh
 + It is secreted by the beta cells of the pancreas | Right.
 + It has a satiety effect in the brain | Weaker than that of leptin.
 - It stimulates hunger like ghrelin | Ghrelin is the hunger hormone.
-- It stimulates the breakdown of fat | It inhibits it.
+- It stimulates the breakdown of the fat stores | It inhibits it.
 E: Leptin and insulin both inform the brain of the fat stores.
 S: 16, 17
 
@@ -260,15 +260,15 @@ Q: Indicate the correct answer(s) regarding the neurons which secrete NPY and Ag
 + They are located in the arcuate nucleus | Near the median eminence.
 + They are stimulated by ghrelin | Right.
 - They are stimulated by leptin | Leptin inhibits them.
-- They reduce food intake | They are potent stimulants of appetite.
+- They reduce food intake and body weight | They are potent stimulants of appetite.
 E: NPY/AgRP = hunger; POMC (alpha-MSH) = satiety.
 S: 23, 32
 
 Q: Indicate the correct answer(s) regarding cholecystokinin (CCK):
 + It is secreted by the duodenum and the jejunum | Right.
 + It stops eating | Brain and vagal fibres.
-+ It increases the secretion of bile and pancreatic enzymes | Right.
-- It is secreted by adipocytes | Leptin.
++ It increases bile and pancreatic secretion | Right. In full: It increases the secretion of bile and pancreatic enzymes.
+- It is secreted by the adipocytes, like leptin | Leptin.
 E: Short-term satiety signal, released when food arrives.
 S: 27, 29
 
@@ -283,7 +283,7 @@ Q: A patient weighs 100 kg and is 2 m tall. Indicate the correct answer(s):
 + The BMI is 25 kg/m² | 100 / (2 × 2).
 - The BMI is 50 kg/m² | The height must be squared.
 - The patient is obese according to the BMI | Obesity is above 30.
-+ The BMI is weight divided by the square of the height | kg/m².
++ The BMI is weight / height squared | kg/m². In full: The BMI is weight divided by the square of the height.
 E: Optimal 20 to 25, overweight above 25, obese above 30.
 
 Q: Indicate the molecule(s) derived from pro-opiomelanocortin (POMC):

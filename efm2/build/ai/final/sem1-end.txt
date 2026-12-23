@@ -4,14 +4,14 @@ STYLE Pr Hristov
 # CH E3
 Q: The day after a total thyroidectomy, a patient has tingling around the mouth and carpal spasm when the blood pressure cuff is inflated. Which statements are correct?
 + The sign described is Trousseau's sign | Spasm of the hand under the cuff.
-+ Serum calcium must be measured: hypoparathyroidism is likely | Post-surgical, the first cause.
++ Hypoparathyroidism is a likely cause | Post-surgical, the first cause. In full: Serum calcium must be measured: hypoparathyroidism is likely.
 - She has primary hyperparathyroidism | Tetany means a LOW calcium.
 - The ECG will show a short QT interval | Long QT in hypocalcaemia.
 E: Neck surgery + tetany = hypocalcaemia from hypoparathyroidism.
 S: 29, 33
 
 Q: Tertiary hyperparathyroidism:
-+ Appears after a long-standing secondary hyperparathyroidism | The glands become autonomous.
++ Appears after a long secondary form | The glands become autonomous. In full: Appears after a long-standing secondary hyperparathyroidism.
 + Gives a high PTH with a high calcium | Unlike secondary hyperparathyroidism.
 - Is due to a single adenoma in 90% of cases | Primary.
 - Is the first cause of low PTH | PTH is very high.
@@ -19,9 +19,9 @@ E: Primary = sick gland; secondary = reaction to a low calcium; tertiary = auton
 S: 6, 7
 
 Q: Calcium 118 mg/l (high), PTH very low, phosphate normal. Which causes are possible?
-+ Humoral hypercalcaemia of malignancy | PTH is suppressed.
++ A cancer (humoral hypercalcaemia) | PTH is suppressed.
 + Milk-alkali syndrome | PTH is suppressed.
-- Parathyroid adenoma | PTH high or inappropriately normal.
+- A parathyroid adenoma that secretes PTH | PTH high or inappropriately normal.
 - Vitamin D deficiency | Calcium is low or normal, PTH high.
 E: High calcium + low PTH = not the parathyroid.
 S: 15
@@ -37,7 +37,7 @@ S: 56, 57
 
 Q: A patient with known Addison's disease stopped the treatment. He arrives with collapse, vomiting and confusion. What do you do first?
 - Wait for the cortisol result before treating | Never wait.
-+ Give high-dose hydrocortisone at once, and take samples without delaying it | It is an acute adrenal insufficiency.
++ Give hydrocortisone at once, by injection | It is an acute adrenal insufficiency. In full: Give high-dose hydrocortisone at once, and take samples without delaying it.
 - Give a diuretic | It would worsen the dehydration.
 - Do a Synacthen test the next day | A test for the slow form.
 E: Adrenal crisis: treat first, the response confirms the diagnosis.
@@ -46,15 +46,15 @@ S: 60
 # CH E6b
 Q: A diabetic patient has cold feet, no hair on the legs, and no dorsalis pedis pulse. Which statements are correct?
 + This is peripheral artery disease | An ischaemic foot.
-+ The ankle-brachial index and arterial Doppler confirm it | They test the arteries.
++ The ankle-brachial index confirms it | They test the arteries. In full: The ankle-brachial index and arterial Doppler confirm it.
 - The 10 g monofilament confirms it | It tests the nerves.
 - The foot is typically warm with dry skin | Neuropathic foot.
 E: Warm foot = nerve; cold foot = artery.
 S: 67, 68
 
 Q: Diabetic retinopathy: a patient with normal vision asks whether an eye exam is useful. Your answer:
-- No, normal vision rules out retinopathy | False.
-+ Yes, vision is usually normal until a haemorrhage or a retinal detachment | So the fundus is needed.
+- No, a normal vision rules out any retinopathy | False.
++ Yes, vision often stays normal until late | So the fundus is needed. In full: Yes, vision is usually normal until a haemorrhage or a retinal detachment.
 - No, retinopathy exists only in type 1 diabetes | Both types.
 - Yes, but only if there is pain | It is silent.
 E: Screen with the fundus after pupil dilation.
@@ -79,8 +79,8 @@ S: 7
 
 Q: Hyperuricaemia by overproduction is seen in:
 + Tumour lysis syndrome | Many cells release purines.
-+ A diet rich in meat, seafood and beer | Purines.
-- Treatment with diuretics | Under-excretion.
++ A diet rich in meat and beer | Purines. In full: A diet rich in meat, seafood and beer.
+- Treatment with thiazide diuretics | Under-excretion.
 - Renal failure | Under-excretion.
 E: 10% overproduction, 90% under-excretion.
 S: 27

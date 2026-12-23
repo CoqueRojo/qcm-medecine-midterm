@@ -60,9 +60,9 @@ S: 14
 
 Q: Concerning the growth of the paranasal sinuses:
 - They reach their adult size at birth | They are rudimentary or absent at birth.
-- They stop growing at 2 years | They grow fast at 6 to 7 years, then after puberty.
-+ They are rudimentary or absent at birth and grow fast at 6 to 7 years, then after puberty | Right.
-- They become smaller in old age | They enlarge by bone resorption.
+- They stop growing at the age of 2 years | They grow fast at 6 to 7 years, then after puberty.
++ They grow fast at 6 to 7 years | Right. In full: They are rudimentary or absent at birth and grow fast at 6 to 7 years, then after puberty.
+- They become smaller after puberty and in old age | They enlarge by bone resorption.
 E: The sinuses are outgrowths of the nasal cavity which appear late.
 S: 11, 12
 
@@ -118,7 +118,7 @@ Q: The foramen caecum of the tongue is:
 - The opening of the submandibular duct | It opens on the sublingual papilla.
 - The entry of the lingual artery | No.
 - A lymphatic nodule of the lingual tonsil | The tonsil lies behind it.
-+ The upper end of the thyroglossal duct, at the apex of the sulcus terminalis | Slide 9.
++ The upper end of the thyroglossal duct | Slide 9. In full: The upper end of the thyroglossal duct, at the apex of the sulcus terminalis.
 E: Slides 9 and 10: the V-shaped sulcus terminalis points back to the foramen caecum.
 S: 9, 10
 
@@ -131,10 +131,10 @@ E: Slides 10 and 11: front = papillae, back = lymphatic nodules.
 S: 10, 11
 
 Q: The lymph of the posterior third of the tongue drains mainly to the:
-- Submental nodes | The tip.
-- Submandibular nodes | Anterior two thirds.
-+ Deep cervical nodes, mainly the jugulodigastric node | Right.
-- Parotid nodes | No.
+- Submental nodes, under the chin | The tip.
+- Submandibular nodes of the same side | Anterior two thirds.
++ Deep cervical nodes | Right. In full: Deep cervical nodes, mainly the jugulodigastric node.
+- Parotid nodes, in front of the ear | No.
 E: Tip = submental, anterior 2/3 = submandibular, posterior 1/3 = deep cervical.
 S: 17
 
@@ -157,8 +157,8 @@ S: 7
 # CH F5b
 Q: The posterior part of the hard palate is formed by:
 - The palatine processes of the maxillae | They make the front part.
-- The perpendicular plate of the ethmoid | Nasal septum.
-+ The horizontal plates of the palatine bones | Slide 20.
+- The perpendicular plate of the ethmoid bone | Nasal septum.
++ The plates of the palatine bones | Slide 20. In full: The horizontal plates of the palatine bones.
 - The pterygoid plates of the sphenoid | Behind the palate.
 E: Slide 20: front = maxillae, back = palatine bones.
 S: 20
@@ -172,9 +172,9 @@ E: Slide 23: Tensor = Trigeminal; the four others = pharyngeal plexus.
 S: 23
 
 Q: The levator veli palatini:
-+ Raises the soft palate and is supplied by the pharyngeal plexus | Slide 23.
-- Tenses the soft palate and is supplied by V3 | That is the tensor.
-- Pulls the root of the tongue upward | Palatoglossus.
++ Raises the soft palate (pharyngeal plexus) | Slide 23. In full: Raises the soft palate and is supplied by the pharyngeal plexus.
+- Tenses the soft palate, as it is supplied by V3 | That is the tensor.
+- Pulls the root of the tongue upward and backward | Palatoglossus.
 - Inserts on the thyroid cartilage | Palatopharyngeus.
 E: Slide 23: levator = raises, tensor = tenses.
 S: 23
@@ -230,7 +230,7 @@ S: 30
 # CH O4
 Q: A lesion of the optic chiasm by a pituitary tumour cuts:
 - The temporal fibres of the two retinas | They do not cross.
-+ The crossing nasal fibres of the two retinas | The outer half of each visual field is lost.
++ The crossing fibres of the two retinas | The outer half of each visual field is lost.
 - All the fibres of the right eye | Lesion of the right optic nerve.
 - The left halves of the two retinas | Lesion of the left optic tract.
 E: Only the nasal fibres cross in the chiasm: bitemporal hemianopia.
@@ -263,7 +263,7 @@ S: 34
 Q: In the ciliary ganglion, the fibres which synapse are the:
 - Sympathetic fibres from the carotid plexus | They pass through.
 - Sensory fibres of the nasociliary nerve | They pass through.
-+ Parasympathetic fibres from the Edinger-Westphal nucleus | Then the short ciliary nerves.
++ Parasympathetic fibres of CN III | Then the short ciliary nerves. In full: Parasympathetic fibres from the Edinger-Westphal nucleus.
 - Motor fibres for the levator palpebrae superioris | They do not enter the ganglion.
 E: Slide 31: only the parasympathetic root has its synapse here.
 S: 31, 33
@@ -285,9 +285,9 @@ E: Slides 13 and 14: lateral rectus on one side with the medial rectus on the ot
 S: 13, 14
 
 Q: The near response (accommodation) includes:
-- Dilation of the pupils and divergence | The opposite.
-- Constriction of one pupil only | Both pupils.
-+ Thickening of the lens, constriction of the pupils and convergence | Slide 22.
+- Dilation of the pupils, with divergence | The opposite.
+- Constriction of one pupil only, the nearer one | Both pupils.
++ Thickening of the lens and convergence | Slide 22. In full: Thickening of the lens, constriction of the pupils and convergence.
 - Flattening of the lens and convergence | The lens becomes more convex.
 E: Slide 22: lens + pupil + convergence.
 S: 22, 23
@@ -320,7 +320,7 @@ Q: Which muscle is supplied by the superior division of the oculomotor nerve?
 - Medial rectus | Inferior division.
 - Inferior oblique | Inferior division.
 - Inferior rectus | Inferior division.
-+ Levator palpebrae superioris | With the superior rectus.
++ Levator palpebrae | With the superior rectus. In full: Levator palpebrae superioris.
 E: Superior division = superior rectus + levator; the inferior one also carries the pupil fibres.
 S: 9, 15
 
@@ -334,16 +334,16 @@ E: Slide 3: first branch of the internal carotid artery, then the optic canal.
 S: 3
 
 Q: A complete ptosis is explained by the paralysis of the:
-- Orbicularis oculi (VII) | The eye stays open.
+- Orbicularis oculi, by a facial palsy | The eye stays open.
 - Superior tarsal muscle alone | A slight ptosis.
-+ Levator palpebrae superioris (III) | Slide 21.
++ Levator palpebrae superioris | Slide 21.
 - Superior oblique (IV) | It moves the eyeball.
 E: Slide 21: III opens the eye, VII closes it.
 S: 21
 
 Q: In a facial nerve (VII) palsy:
 - The upper lid falls and covers the pupil | III palsy.
-+ The eye cannot be closed and the forehead cannot be wrinkled | Slide 22.
++ The eye on that side cannot be closed | Slide 22. In full: The eye cannot be closed and the forehead cannot be wrinkled.
 - The pupil is dilated | III palsy.
 - The eyeball is turned inward | VI palsy.
 E: Slide 22: the eye stays open and dries, the mouth droops.
@@ -360,16 +360,16 @@ S: 18
 Q: Glaucoma is:
 - A cloudy lens due to a breakdown of its proteins | Cataract.
 - A detachment of the retina from its vascular layer | Retinal detachment.
-+ A progressive damage of the optic nerve, mostly linked to a high intraocular pressure | Slides 32 and 33.
++ A progressive damage of the optic nerve | Slides 32 and 33. In full: A progressive damage of the optic nerve, mostly linked to a high intraocular pressure.
 - An inflammation of the uvea | Uveitis.
 E: Slides 32 and 33: blocked drainage of the aqueous humour, loss of the visual field.
 S: 32, 33
 
 Q: Flashes of light and floaters, then a loss of vision, suggest:
 + A retinal detachment | An emergency.
-- A conjunctivitis | A red surface.
-- A chalazion | A blocked meibomian gland.
-- A ptosis | A drooping lid.
+- A viral conjunctivitis | A red surface.
+- A chalazion of the lid | A blocked meibomian gland.
+- A corneal ulcer | It gives pain, redness and tears.
 E: The retina is pulled off its vascular layer: vitrectomy, scleral buckling or pneumatic retinopexy.
 S: 28, 29
 
