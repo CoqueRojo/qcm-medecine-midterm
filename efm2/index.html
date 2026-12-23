@@ -14,16 +14,52 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261222h">
-<link rel="stylesheet" href="v4.css?v=20261222h">
-<link rel="stylesheet" href="v5.css?v=20261222h">
-<link rel="stylesheet" href="confuse.css?v=20261222h">
-<link rel="stylesheet" href="patient.css?v=20261222h">
-<link rel="stylesheet" href="duel.css?v=20261222h">
 <script>try{var t=localStorage.getItem('efm2-theme')||'auto';if(t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<style>
+/* the loading bar (load.js): written here so that it shows before any other file has come */
+.ld{--c1:#1278ac;--c2:#3fb0e4;--tr:#dbe5ed;--in:#0f2233;--mu:#5b6c7c;--p:0;box-sizing:border-box;font-family:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--in);animation:ldin .3s ease .25s both}
+[data-theme=dark] .ld,.sv-stage .ld,.svfs .ld{--c1:#2c8fc4;--c2:#7fd0f7;--tr:#22313f;--in:#e6eef5;--mu:#93a4b4}
+.ld p{margin:0}
+.ld-m{width:min(400px,84vw)}
+.ld-h{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.ld-l{padding-bottom:5px;font-size:17px;line-height:1.3;font-weight:600}
+.ld-c{flex:none;font-size:20px;line-height:1;font-weight:700;color:var(--mu)}
+.ld-n{margin-right:2px;font-size:52px;letter-spacing:-.04em;font-weight:800;font-variant-numeric:tabular-nums;color:var(--in)}
+.ld-t{position:relative;height:18px;margin-top:12px;overflow:hidden;border-radius:9px;background:var(--tr)}
+.ld-t i{position:absolute;inset:0;overflow:hidden;border-radius:9px;background:linear-gradient(90deg,var(--c1),var(--c2));transform:translateX(calc(var(--p)*100% - 100%))}
+.ld-t i::before{content:"";position:absolute;left:9px;right:9px;top:4px;height:3px;border-radius:2px;background:rgba(255,255,255,.42)}
+.ld-t i::after{content:"";position:absolute;top:0;bottom:0;right:0;width:130px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);animation:ldgo 1.7s ease-in-out infinite}
+.ld .ld-s{min-height:42px;margin-top:12px;font-size:15px;line-height:1.4;color:var(--mu)}
+.ld-i{position:absolute;left:50%;top:50%;z-index:1;width:min(230px,64%);padding:12px 14px 14px;border-radius:14px;background:#fff;box-shadow:0 10px 30px -12px rgba(15,34,51,.45);translate:-50% -50%;pointer-events:none;animation-delay:0s}
+[data-theme=dark] .ld-i,.sv-stage .ld-i,.svfs .ld-i{background:#142230}
+.ld-i .ld-l{padding:0;font-size:15px}.ld-i .ld-c{font-size:14px}.ld-i .ld-n{margin-right:1px;font-size:20px;letter-spacing:-.02em}
+.ld-i .ld-t{height:10px;margin-top:8px}.ld-i .ld-t i::before{top:2px;height:2px}
+.ld-box{position:relative;height:120px}
+@keyframes ldin{from{opacity:0}}
+@keyframes ldgo{from{transform:translateX(-260px)}to{transform:translateX(130px)}}
+@media (prefers-reduced-motion:reduce){.ld-t i::after{animation:none;opacity:0}}
+/* the opening screen */
+#boot{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:#f2f5f8;transition:opacity .22s ease .24s}
+[data-theme=dark] #boot{background:#0b1219}
+#boot.out{opacity:0;pointer-events:none}
+.ld-e{max-width:340px;padding:24px;text-align:center;font:16px/1.5 Figtree,system-ui,sans-serif;color:#0f2233}
+[data-theme=dark] .ld-e{color:#e6eef5}
+.ld-e b{font-size:21px}.ld-e p{margin:6px 0 18px}
+.ld-e button{min-height:48px;padding:0 26px;border:0;border-radius:12px;background:#1278ac;color:#fff;font:600 16px Figtree,system-ui,sans-serif;cursor:pointer}
+</style>
 </head>
 <body>
+<div id="boot"><div class="ld ld-m" role="progressbar" aria-label="Opening EFM2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <p class="ld-h"><span class="ld-l">Opening EFM2</span><span class="ld-c"><b class="ld-n">0</b>%</span></p><div class="ld-t"><i></i></div><p class="ld-s" role="status"></p></div></div>
+<script src="load.js?v=20261223a"></script>
+<!-- the styles come after the opening screen on purpose: in the head they would keep the screen white until the last one is there -->
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261223a">
+<link rel="stylesheet" href="v4.css?v=20261223a">
+<link rel="stylesheet" href="v5.css?v=20261223a">
+<link rel="stylesheet" href="confuse.css?v=20261223a">
+<link rel="stylesheet" href="patient.css?v=20261223a">
+<link rel="stylesheet" href="duel.css?v=20261223a">
 <header class="top" id="top">
   <button class="burger" id="sidebtn" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
   <a class="brand" href="#/" aria-label="EFM2 home"><b>EFM2</b></a>
@@ -45,36 +81,36 @@
   <a href="#/stats" data-tab="stats" data-ic="chart"><span>Progress</span></a>
   <button type="button" id="tabmenu" data-tab="menu" data-ic="tools" aria-controls="side"><span>Menu</span></button>
 </nav>
-<script>window.EFM2_V='20261222h'</script>
-<script src="firebase-config.js?v=20261222h"></script>
-<script src="sum/ready.js?v=20261222h"></script>
-<script src="sum/src.js?v=20261222h"></script>
-<script src="slides/decks.js?v=20261222h"></script>
-<script src="videos.js?v=20261222h"></script>
-<script src="sheets.js?v=20261222h"></script>
-<script src="eve.js?v=20261222h"></script>
-<script src="stopwatch.js?v=20261222h"></script>
-<script src="gloss.js?v=20261222h"></script>
-<script src="finals.js?v=20261222h"></script>
-<script src="final-sets.js?v=20261222h"></script>
-<script src="predict.js?v=20261222h"></script>
-<script src="labels/index.js?v=20261222h"></script>
-<script src="label.js?v=20261222h"></script>
-<script src="confuse/index.js?v=20261222h"></script>
-<script src="confuse.js?v=20261222h"></script>
-<script src="patients/index.js?v=20261222h"></script>
-<script src="patient.js?v=20261222h"></script>
-<script src="icons.js?v=20261222h"></script>
-<script src="home.js?v=20261222h"></script>
-<script src="people.js?v=20261222h"></script>
-<script src="duel.js?v=20261222h"></script>
-<script src="app.js?v=20261222h"></script>
-<script src="data/anat3.js?v=20261222h"></script>
-<script src="data/vf.js?v=20261222h"></script>
-<script src="data/phy2.js?v=20261222h"></script>
-<script src="data/sem1.js?v=20261222h"></script>
-<script src="data/bioc.js?v=20261222h"></script>
-<script src="data/hist.js?v=20261222h"></script>
+<script>window.EFM2_V='20261223a'</script>
+<script src="firebase-config.js?v=20261223a"></script>
+<script src="sum/ready.js?v=20261223a"></script>
+<script src="sum/src.js?v=20261223a"></script>
+<script src="slides/decks.js?v=20261223a"></script>
+<script src="videos.js?v=20261223a"></script>
+<script src="sheets.js?v=20261223a"></script>
+<script src="eve.js?v=20261223a"></script>
+<script src="stopwatch.js?v=20261223a"></script>
+<script src="gloss.js?v=20261223a"></script>
+<script src="finals.js?v=20261223a"></script>
+<script src="final-sets.js?v=20261223a"></script>
+<script src="predict.js?v=20261223a"></script>
+<script src="labels/index.js?v=20261223a"></script>
+<script src="label.js?v=20261223a"></script>
+<script src="confuse/index.js?v=20261223a"></script>
+<script src="confuse.js?v=20261223a"></script>
+<script src="patients/index.js?v=20261223a"></script>
+<script src="patient.js?v=20261223a"></script>
+<script src="icons.js?v=20261223a"></script>
+<script src="home.js?v=20261223a"></script>
+<script src="people.js?v=20261223a"></script>
+<script src="duel.js?v=20261223a"></script>
+<script src="app.js?v=20261223a"></script>
+<script src="data/anat3.js?v=20261223a"></script>
+<script src="data/vf.js?v=20261223a"></script>
+<script src="data/phy2.js?v=20261223a"></script>
+<script src="data/sem1.js?v=20261223a"></script>
+<script src="data/bioc.js?v=20261223a"></script>
+<script src="data/hist.js?v=20261223a"></script>
 <script>EFM2.start()</script>
 </body>
 </html>

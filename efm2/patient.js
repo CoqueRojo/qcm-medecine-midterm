@@ -29,10 +29,7 @@ window.EFM2VP = (() => {
     BANK = d.bank; CASES = d.cases; Q = {};
     BANK.forEach(([k, g, l]) => l.forEach(([id, t, a]) => { Q[id] = [t, a, k, g]; }));
   }
-  const load = src => new Promise((ok, no) => {
-    const s = document.createElement('script'); s.src = `${src}?v=${V()}`;
-    s.onload = ok; s.onerror = () => { s.remove(); no(new Error(src)); }; document.head.appendChild(s);
-  });
+  const load = src => window.EFM2LOAD.script(`${src}?v=${V()}`);
   // the pictures of the patients are the ones of "Describe the picture" (pics/pics.js)
   const need = () => _p = _p || Promise.all([CASES || load(`patients/${MOD}.js`), window.EFM2_PICS || load('pics/pics.js')]).catch(e => { _p = null; throw e; });
   const keep = () => { try { sessionStorage.setItem('efm2-vp', JSON.stringify(R)); } catch (e) { } };
@@ -243,8 +240,8 @@ window.EFM2VP = (() => {
       if (id && !IX[id]) { location.replace('#/patient'); return; }
       return room(id);
     }
-    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
-    need().then(() => { if (location.hash === tok) view(id); }, () => {
+    $('#app').innerHTML = window.EFM2LOAD.html('Opening the waiting room');
+    window.EFM2LOAD.wait(need()).then(() => { if (location.hash === tok) view(id); }, () => {
       if (location.hash !== tok) return;
       $('#app').innerHTML = '<div class="soonbox"><div><b>The patients did not load.</b><p>Check your connection.</p><p><button class="btn go" type="button">Try again</button></p></div></div>';
       $('#app .btn').onclick = () => view(id);

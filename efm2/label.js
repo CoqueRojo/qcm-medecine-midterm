@@ -20,10 +20,7 @@ window.EFM2LAB = (() => {
   const _p = {};
   function need(mid) {
     if ((window.EFM2_LABELS || {})[mid]) return Promise.resolve();
-    return _p[mid] = _p[mid] || new Promise((ok, no) => {
-      const s = document.createElement('script'); s.src = `labels/${mid}.js?v=${V()}`;
-      s.onload = ok; s.onerror = () => { delete _p[mid]; s.remove(); no(new Error(mid)); }; document.head.appendChild(s);
-    });
+    return _p[mid] = _p[mid] || window.EFM2LOAD.script(`labels/${mid}.js?v=${V()}`).catch(e => { delete _p[mid]; throw e; });
   }
   const all = mid => (window.EFM2_LABELS || {})[mid] || [];
   const mode = () => { try { return localStorage.getItem('efm2-labm') === 'mem' ? 'mem' : 'bank'; } catch (e) { return 'bank'; } };
@@ -42,7 +39,7 @@ window.EFM2LAB = (() => {
   }
 
   /* ---------- pages ---------- */
-  function wait() { $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>'; }
+  function wait() { $('#app').innerHTML = window.EFM2LOAD.html('Opening the diagrams'); }
   function view(mid, f) {
     stop();
     const mods = Object.keys(IX).filter(m => X.DATA[m]);
@@ -52,7 +49,7 @@ window.EFM2LAB = (() => {
     if (fig && !list(mid).some(x => x[0] === f)) { location.replace('#/lab/' + mid); return; }
     if (!all(mid).length) {
       wait();
-      return need(mid).then(() => { if (location.hash === tok) view(mid, f); }, () => {
+      return window.EFM2LOAD.wait(need(mid)).then(() => { if (location.hash === tok) view(mid, f); }, () => {
         if (location.hash !== tok) return;
         $('#app').innerHTML = '<div class="lbx-err"><p>The diagrams did not load. Check the connection.</p><button class="btn go" type="button">Try again</button></div>';
         $('#app .btn').onclick = () => view(mid, f);
@@ -110,12 +107,24 @@ window.EFM2LAB = (() => {
     $('#app').innerHTML = `<article class="lbx" style="--cc:${X.tc(sb.color)}">
       <header class="lbx-h"><div><p class="lbx-k"><a href="#/lab/${mid}/${x.c}"><i aria-hidden="true">‹</i><span class="code">${esc(chCode(x.c))}</span><span>${esc(X.sumTitle(mid, sb.id, chCode(x.c)))}</span></a></p><h1>${esc(x.t)}</h1></div>
         <nav class="lbx-pn" aria-label="Other diagrams">${p > 0 ? `<a class="btn" href="#/lab/${mid}/${F[p - 1].k}" aria-label="Previous diagram">←</a>` : ''}${p < F.length - 1 ? `<a class="btn" href="#/lab/${mid}/${F[p + 1].k}" aria-label="Next diagram">→</a>` : ''}</nav></header>
-      <div class="lbx-w"><div class="lbx-l"><div class="lbx-st" id="lbxst" tabindex="-1"><div class="lbx-im" id="lbxim" style="--ar:${x.w / x.h}"><img src="labels/${x.k}.webp?v=${V()}" width="${x.w}" height="${x.h}" alt="${esc(x.t)}, labels covered" draggable="false">${x.b.map((b, i) => `<button type="button" class="lbx-b" data-i="${i}" style="left:${b[0] / 100}%;top:${b[1] / 100}%;width:${b[2] / 100}%;height:${b[3] / 100}%"></button>`).join('')}</div></div>
+      <div class="lbx-w"><div class="lbx-l"><div class="lbx-st" id="lbxst" tabindex="-1"><div class="lbx-im" id="lbxim" style="--ar:${x.w / x.h}"><img width="${x.w}" height="${x.h}" alt="${esc(x.t)}, labels covered" draggable="false">${x.b.map((b, i) => `<button type="button" class="lbx-b" data-i="${i}" style="left:${b[0] / 100}%;top:${b[1] / 100}%;width:${b[2] / 100}%;height:${b[3] / 100}%"></button>`).join('')}</div></div>
         <div class="lbx-bar"><div class="lbx-n" id="lbxn"></div><div class="lbx-zm"><button class="btn" type="button" data-z="-1" aria-label="Zoom out">−</button><button class="btn" type="button" data-z="1" aria-label="Zoom in">+</button></div></div></div>
       <div class="lbx-p" id="lbxp"></div></div>
       </article>`;
     const im = $('#lbxim img');
-    im.onerror = () => { if (im.dataset.r) { $('#lbxp').innerHTML = '<div class="lbx-err"><p>The figure did not load. Check the connection.</p><button class="btn go" type="button">Try again</button></div>'; $('#lbxp .btn').onclick = () => view(mid, x.k); return; } im.dataset.r = 1; setTimeout(() => { if (im.isConnected) im.src = im.src + '&r=1'; }, 900); };
+const src = `labels/${x.k}.webp?v=${V()}`;
+    // the figure: a bar over its place while it comes; one more try by itself, then a button
+    const pic = (u, again) => {
+      const r = window.EFM2LOAD.img(u), show = () => { im.src = u; };
+      if (r.ok) return show();
+      let off = null; const t = setTimeout(() => { if (im.isConnected) off = window.EFM2LOAD.mini($('#lbxim'), () => r.p, 'Figure'); }, 200), end = () => { clearTimeout(t); if (off) off(); };
+      r.done.then(() => { end(); show(); }, () => {
+        end(); if (!im.isConnected) return;
+        if (!again) { setTimeout(() => { if (im.isConnected) pic(u + '&r=1', true); }, 900); return; }
+        $('#lbxp').innerHTML = '<div class="lbx-err"><p>The figure did not load. Check the connection.</p><button class="btn go" type="button">Try again</button></div>'; $('#lbxp .btn').onclick = () => view(mid, x.k);
+      });
+    };
+    pic(src);
     $$('.lbx-b').forEach(b => b.onclick = () => tap(+b.dataset.i));
     $$('[data-z]').forEach(b => b.onclick = () => zoom(Q.z * (b.dataset.z > 0 ? 1.35 : 1 / 1.35), true));
     pinch($('#lbxst'));
