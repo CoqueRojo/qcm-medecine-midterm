@@ -7,7 +7,7 @@ Q: Pre-analytical phase:
 + Includes all the steps before the analysis of the sample in the laboratory | Slide 16.
 + Is the source of about 68% of errors in results | Slide 16.
 - Is controlled entirely by the biologist inside the laboratory | Many steps happen outside the lab.
-+ Includes prescription, patient preparation, equipment, sampling and transport | Slides 17–19.
++ Includes prescription, preparation, sampling and transport | Slides 17–19. In full: Includes prescription, patient preparation, equipment, sampling and transport.
 E: Pre-analytical phase, slides 12, 16–19.
 S: 16, 19
 
@@ -15,7 +15,7 @@ Q: Clinical information to write on the prescription, because the parameter vari
 + Time of sampling, for cortisol | Slides 22–24.
 + Pregnancy, for proteins, iron and ferritin | Slide 27.
 + Age, for alkaline phosphatases | Slide 26: higher in children.
-- Blood group, for glucose | Not listed.
+- Blood group, for glucose and for creatinine | Not listed.
 E: Pre-analytical phase, slides 22–27.
 S: 22, 26, 27
 
@@ -30,16 +30,16 @@ S: 28
 Q: Patient precautions before sampling:
 + About 15 minutes of rest in the same position | Slide 31.
 + 12 hours of rest after physical activity | Slides 32–33.
-+ Respect the fasting period, as lipids can rise by 21% after a meal | Slide 35.
-- Running to the laboratory has no effect | It changes several parameters.
++ Respect the fasting period, as a meal raises the lipids | Slide 35.
+- Running to the laboratory has no effect on the results | It changes several parameters.
 E: Pre-analytical phase, slides 29–36.
 S: 31, 32, 35
 
 Q: The parameter most affected by a jog before sampling:
-- Glucose | Little change.
+- Glucose, by exercise | Little change.
 - Albumin | Little change.
-+ Creatine kinase, multiplied by about 4 | Slide 33.
-- Bilirubin | Little change.
++ Creatine kinase | Slide 33. In full: Creatine kinase, multiplied by about 4.
+- Bilirubin, by haemolysis | Little change.
 E: Pre-analytical phase, slide 33.
 S: 33
 
@@ -61,7 +61,7 @@ S: 41, 42
 
 Q: Sampling tubes:
 + The order of tubes must be respected | Slides 43–44.
-- Blood may be transferred from one tube to another | Never.
+- Blood may be transferred from one tube to another if a tube is too full | Never.
 + The citrate tube needs 1 volume of anticoagulant for 4 volumes of blood | Slide 49.
 + Separator gel tubes isolate serum/plasma from blood cells | Slide 45.
 E: Pre-analytical phase, slides 43–49.
@@ -79,13 +79,13 @@ Q: Haemolysis of the sample:
 + Falsely raises potassium and intracellular enzymes | Slide 59.
 + Can be caused by a tight or prolonged tourniquet | Slide 58.
 + Can be caused by turbulence through a syringe and needle | Slide 58.
-- Has no effect on results | It does.
+- Has no effect on results if the tube is centrifuged | It does.
 E: Pre-analytical phase, slides 57–59.
 S: 58, 59
 
 CASE: A nurse takes blood from the arm with a glucose infusion running, keeps the tourniquet on for 3 minutes, and leaves the tube on a sunny window for 5 hours before sending it.
 Q: Which errors are expected?
-+ A falsely high glucose from contamination by the infusion | Slide 28.
++ A falsely high glucose from the infusion | Slide 28. In full: A falsely high glucose from contamination by the infusion.
 + A falsely low bilirubin from light exposure | Slide 56.
 + A falsely high potassium if haemolysis occurred | Slides 58–59.
 - No error, as the analysis phase is controlled | Pre-analytical errors.
@@ -104,24 +104,24 @@ S: 4, 5
 
 Q: Biosynthesis of thyroid hormones:
 + Iodide is captured from the blood by active transport | Slide 6.
-+ Thyroid peroxidase (TPO) oxidises iodide and iodinates tyrosines of thyroglobulin | Slides 6, 9.
-- DIT + DIT gives T3 | 2 DIT give T4.
++ Thyroid peroxidase (TPO) oxidises iodide | Slides 6, 9. In full: Thyroid peroxidase (TPO) oxidises iodide and iodinates tyrosines of thyroglobulin.
+- DIT + DIT gives T3, the most active hormone | 2 DIT give T4.
 + DIT + MIT gives T3 | Slide 10.
 E: Thyroid hormones, slides 6–10.
 S: 6, 9, 10
 
 Q: Thyroid hormones secreted into the blood:
-+ T4, about 90% of secretion | Slides 11–12.
++ T4, the main one | Slides 11–12. In full: T4, about 90% of secretion.
 + T3 | Slide 11.
-- MIT and DIT | Their iodine is recycled by deiodinase.
+- MIT and DIT, in large amounts | Their iodine is recycled by deiodinase.
 + Reverse T3, which is inactive | Slides 10–11.
 E: Thyroid hormones, slides 10–12.
 S: 11, 12
 
 Q: Transport of thyroid hormones:
-+ TBG, made by the liver, binds T4 with very high affinity | Slide 14.
++ TBG, made by the liver, binds T4 with high affinity | Slide 14.
 + Only the free fraction is active | Slides 13–14.
-- Bound hormones are the active form | Bound = inactive.
+- Hormones bound to proteins are the active form | Bound = inactive.
 - TBPA binds mainly T4 | Mainly T3.
 E: Thyroid hormones, slides 13–14.
 S: 14, 13
@@ -130,15 +130,15 @@ Q: T3 compared to T4:
 + T3 is about 10 times more active | Slide 16.
 + Most T3 is produced in peripheral tissues from T4 by deiodinase | Slide 16.
 + T3 has a shorter half-life (1 day vs 1 week) | Slide 37.
-- T3 is the main hormone secreted by the thyroid | T4.
+- T3 is the main hormone secreted by the thyroid itself | T4.
 E: Thyroid hormones, slides 12, 16, 37.
 S: 16, 37
 
 Q: TSH:
 + Is an anterior pituitary glycoprotein | Slide 18.
-+ Has an α chain common to LH, FSH and hCG and a specific β chain | Slide 18.
++ Has an α chain common to LH, FSH and hCG | Slide 18. In full: Has an α chain common to LH, FSH and hCG and a specific β chain.
 + Activates all steps of thyroid hormone synthesis | Slide 18.
-- Is stimulated by high T4 | High T4 gives negative feedback.
+- Is stimulated by a high level of T4 in the blood | High T4 gives negative feedback.
 E: Thyroid hormones, slides 17–18.
 S: 18, 17
 
@@ -146,7 +146,7 @@ Q: Cellular actions of thyroid hormones:
 + Heat production with more O2 consumption | Slide 24.
 + Increased lipolysis | Slide 24.
 + Proteolysis with a negative nitrogen balance | Slide 24.
-- Decreased glycogenolysis | Increased.
+- Decreased glycogenolysis in the liver | Increased.
 E: Thyroid hormones, slides 21–24.
 S: 24
 
@@ -162,14 +162,14 @@ Q: Hashimoto's thyroiditis:
 + Is autoimmune | Slide 34.
 + Has anti-thyroglobulin and anti-peroxidase antibodies | Slide 34.
 + Gives goitrogenic hypothyroidism | Slide 34.
-- Gives hyperthyroidism | Hypothyroidism.
+- Gives hyperthyroidism by stimulating the TSH receptor | Hypothyroidism.
 E: Thyroid hormones, slide 34.
 S: 34
 
 Q: Biological exploration of the thyroid:
-+ FT4 gives the positive diagnosis of hyper- or hypothyroidism | Slide 36.
-+ Ultrasensitive TSH locates the problem (central or peripheral) | Slide 36.
-- Total T4 is preferred to FT4 | Free hormone is measured.
++ FT4 confirms hyper- or hypothyroidism | Slide 36. In full: FT4 gives the positive diagnosis of hyper- or hypothyroidism.
++ TSH locates the problem, central or peripheral | Slide 36. In full: Ultrasensitive TSH locates the problem (central or peripheral).
+- Total T4 is preferred to FT4 for the diagnosis | Free hormone is measured.
 - TSH cannot detect small changes | TSHus is very sensitive.
 E: Thyroid hormones, slide 36.
 S: 36
@@ -177,9 +177,9 @@ S: 36
 CASE: A 32-year-old woman has weight loss despite a good appetite, sweating, hand tremor and proptosis. FT4 is high; TSHus is very low.
 Q: This biological result points towards:
 - Central hyperthyroidism | TSH would be normal/high.
-+ Peripheral (primary) hyperthyroidism | Slides 26, 36.
-- Hypothyroidism | FT4 high.
-- Euthyroidism | No.
++ Primary hyperthyroidism | Slides 26, 36. In full: Peripheral (primary) hyperthyroidism.
+- Peripheral hypothyroidism | FT4 high.
+- Euthyroidism, with a normal TSH | No.
 E: Thyroid hormones, slides 26, 30, 36.
 S: 26, 36
 Q: Which pathology would you suggest first?
@@ -203,7 +203,7 @@ Q: Which statements are correct?
 + Amiodarone contains iodine and can cause hyperthyroidism | Slide 32.
 + A thyroid assessment is needed before starting it | Slide 32.
 + A thyroid check-up every 6 months is needed in a euthyroid patient | Slide 32.
-- It is safe in any patient with dysthyroidism | Contraindicated.
+- It is safe in any patient, even one with a thyroid disease | Contraindicated.
 E: Thyroid hormones, slide 32.
 S: 32
 ENDCASE
@@ -219,9 +219,9 @@ S: 3
 
 Q: Regarding the adrenal medulla:
 + It derives from the neural crest | Slide 4.
-+ It is considered a sympathetic ganglion with endocrine evolution | Slide 4.
++ It is like a sympathetic ganglion | Slide 4. In full: It is considered a sympathetic ganglion with endocrine evolution.
 + Its chromaffin cells are grouped around capillaries | Slide 4.
-- It secretes aldosterone | Cortex.
+- It secretes aldosterone under the control of renin | Cortex.
 E: Adrenal medulla, slide 4.
 S: 4
 
@@ -229,12 +229,12 @@ Q: Biosynthesis of catecholamines:
 + The precursor is phenylalanine | Slide 5.
 + Tyrosine hydroxylase gives DOPA, the step under feedback control | Slides 5, 7.
 - Adrenaline is the first catecholamine formed | Dopamine first, adrenaline last.
-- Dopamine β-hydroxylase gives adrenaline | It gives noradrenaline.
+- Dopamine β-hydroxylase gives adrenaline from dopamine | It gives noradrenaline.
 E: Adrenal medulla, slide 5.
 S: 5
 
 Q: Stimuli for catecholamine secretion:
-- High blood pressure | Low BP.
+- High blood pressure, via the baroreceptors | Low BP.
 + Low blood pressure, via the baroreceptors | Slide 6.
 + Hypoxia or hypercapnia | Slide 6.
 + Cortisol and ACTH, acting on synthesis enzymes | Slide 7.
@@ -251,8 +251,8 @@ S: 8, 11
 
 Q: Cardiovascular actions of catecholamines:
 + Positive chronotropic and inotropic effects | Slide 10.
-+ Vasodilation in muscles and coronaries, vasoconstriction in skin and viscera | Slide 10.
-- Decrease in cardiac output | Increase.
++ Vasodilation in muscles and coronaries | Slide 10. In full: Vasodilation in muscles and coronaries, vasoconstriction in skin and viscera.
+- Decrease in cardiac output by a slower heart rate | Increase.
 + Increased myocardial O2 consumption | Slide 10.
 E: Adrenal medulla, slide 10.
 S: 10
@@ -260,13 +260,13 @@ S: 10
 Q: Metabolic actions of catecholamines:
 + Lipolysis | Slide 13.
 + Inhibition of insulin secretion | Slide 13.
-- Hypokalaemia | Hyperkalaemia.
+- Hypokalaemia with cramps | Hyperkalaemia.
 + Thermogenesis | Slide 13.
 E: Adrenal medulla, slide 13.
 S: 13
 
 Q: Catecholamine metabolism:
-+ COMT methylates circulating catecholamines into methoxylated derivatives | Slide 14.
++ COMT methylates the circulating catecholamines | Slide 14. In full: COMT methylates circulating catecholamines into methoxylated derivatives.
 + VMA represents about 80% of urinary metabolites | Slide 15.
 - Free catecholamines are the main urinary form | 5%.
 - No reuptake by nerve endings exists | "Uptake" inactivation exists.
@@ -276,16 +276,16 @@ S: 14, 15
 Q: Neuroblastoma:
 + Is malignant | Slide 17.
 + Occurs in early childhood | Slide 17.
-- Is benign in 90% of cases | Pheochromocytoma.
+- Is benign in 90% of cases, like phaeochromocytoma | Pheochromocytoma.
 + Is explored by 24 h urinary dopamine and VMA, and plasma NSE | Slide 18.
 E: Adrenal medulla, slides 17–18.
 S: 17, 18
 
 CASE: A 38-year-old man has attacks of headache, sweating and palpitations with very high blood pressure.
 Q: The first-line biological test is:
-+ Plasma metanephrine and normetanephrine | Slide 18.
++ Plasma metanephrines | Slide 18. In full: Plasma metanephrine and normetanephrine.
 - 24 h urinary dopamine only | Neuroblastoma.
-- Plasma NSE | Neuroblastoma marker.
+- Plasma neuron-specific enolase | Neuroblastoma marker.
 - Plasma cortisol | No.
 E: Adrenal medulla, slides 16–18.
 S: 18, 17
@@ -300,15 +300,15 @@ ENDCASE
 
 # CH C4
 Q: Insulin:
-+ Is secreted by the β cells of the islets of Langerhans | Slide 3.
++ Is secreted by the β cells of the pancreas | Slide 3. In full: Is secreted by the β cells of the islets of Langerhans.
 + Is the only hypoglycaemic hormone | Slides 3, 10.
-- Is a steroid hormone | Peptide.
-+ Has an A chain (21 amino acids) and a B chain (30 amino acids) | Slide 5.
+- Is a steroid hormone made from cholesterol | Peptide.
++ Has two chains, A and B | Slide 5. In full: Has an A chain (21 amino acids) and a B chain (30 amino acids).
 E: Insulin, slides 3–5.
 S: 3, 5
 
 Q: C-peptide:
-- Is part of mature insulin | It is cleaved off.
+- Is part of the mature insulin molecule | It is cleaved off.
 - Is stored without insulin | Secreted with it.
 + Comes from the cleavage of proinsulin | Slides 6–7.
 + Is secreted into the blood with insulin | Slide 7.
@@ -317,8 +317,8 @@ S: 7, 6
 
 Q: Consequences of glucose entry into the β cell after a meal:
 + More ATP production | Slide 8.
-- Opening of K⁺ channels | K⁺ release is inhibited.
-+ Membrane depolarisation and opening of voltage-gated Ca²⁺ channels | Slide 8.
+- Opening of K⁺ channels and hyperpolarisation | K⁺ release is inhibited.
++ Depolarisation and entry of Ca²⁺ | Slide 8. In full: Membrane depolarisation and opening of voltage-gated Ca²⁺ channels.
 + Exocytosis of insulin granules | Slides 8–9.
 E: Insulin, slides 8–9.
 S: 8, 9
@@ -333,8 +333,8 @@ S: 10
 
 Q: Regarding lipid metabolism, insulin:
 + Activates triglyceride synthesis in the adipocyte | Slide 11.
-- Activates lipolysis | Inhibits it.
-+ Promotes conversion of glucose into acetyl-CoA for fatty acid synthesis | Slide 11.
+- Activates lipolysis and the release of fatty acids | Inhibits it.
++ Promotes conversion of glucose into acetyl-CoA | Slide 11. In full: Promotes conversion of glucose into acetyl-CoA for fatty acid synthesis.
 + Increases fatty acid entry into the adipocyte | Slide 11.
 E: Insulin, slide 11.
 S: 11
@@ -351,16 +351,16 @@ Q: Monitoring of diabetes treatment:
 + HbA1c every 2–3 months | Slide 14.
 + Fructosamine when a haemoglobinopathy prevents HbA1c | Slide 14.
 + Microalbuminuria and serum creatinine | Slide 14.
-- HbA1c every day | Every 2–3 months.
+- HbA1c every day, before each injection of insulin | Every 2–3 months.
 E: Insulin, slide 14.
 S: 14
 
 CASE: A diabetic patient with sickle cell disease needs follow-up of glycaemic control.
 Q: Which test is preferred to monitor his control?
-- HbA1c | Unreliable with a haemoglobinopathy.
-+ Fructosamine, every 15 days | Slide 14.
+- HbA1c, every 3 months | Unreliable with a haemoglobinopathy.
++ Fructosamine | Slide 14. In full: Fructosamine, every 15 days.
 - C-peptide | Not for monitoring control.
-- Urinary glucose alone | Not enough.
+- Urinary glucose alone, every day | Not enough.
 E: Insulin, slide 14.
 S: 14
 ENDCASE
@@ -378,7 +378,7 @@ Q: Regarding steroid hormone biosynthesis:
 + The common precursor is cholesterol | Slide 4.
 + The first step gives pregnenolone | Slides 19–20.
 + The first step takes place in the mitochondria | 20-22 desmolase, slide 20.
-- The first step is done by aromatase | Desmolase; aromatase makes oestrogens.
+- The first step is done by aromatase in the cytosol | Desmolase; aromatase makes oestrogens.
 E: Steroid hormones, slides 4, 19–20.
 S: 19, 20, 4
 
@@ -401,7 +401,7 @@ S: 25, 26
 Q: 21-hydroxylase deficiency:
 + Increases 17-OH progesterone | Slide 29.
 + Increases adrenal androgens | Slide 29.
-- Decreases ACTH | No cortisol feedback → ACTH rises.
+- Decreases ACTH by a strong negative feedback | No cortisol feedback → ACTH rises.
 + Can cause ambiguous genitalia in a girl | CAH, slide 29.
 E: 21-hydroxylase deficiency, slides 29, 64.
 S: 29, 64
@@ -418,7 +418,7 @@ Q: Cortisol actions:
 + It is a stress hormone | Slide 43.
 + Its secretion is maximal in the morning | Slide 43.
 + It has anti-inflammatory action | Slide 43.
-- It strengthens bone | It demineralises bone, slide 43.
+- It strengthens bone by increasing its mass | It demineralises bone, slide 43.
 E: Cortisol actions, slide 43.
 S: 43, 44
 
@@ -442,12 +442,12 @@ Q: Addison's disease:
 + Can be caused by tuberculosis | Slide 59.
 + Can be autoimmune | Slide 59.
 + Gives skin pigmentation | MSH shares the ACTH precursor, slides 59–60.
-- Gives hypertension | Hypotension.
+- Gives hypertension and weight gain | Hypotension.
 E: Adrenal insufficiency, slide 59.
 S: 59, 60
 
 Q: Cushing's disease:
-- Is due to an adrenal cortical tumour | That is Cushing's syndrome (adrenal origin).
+- Is due to a cortisol-secreting adrenal cortical tumour | That is Cushing's syndrome (adrenal origin).
 + Is due to an ACTH-secreting pituitary adenoma | Slide 63.
 + Gives high cortisol | Slide 63.
 + Gives high ACTH | Slide 63.
@@ -466,26 +466,26 @@ S: 64, 29
 Q: Which biological parameter is increased?
 + 17-OH progesterone | Blocked before 21-hydroxylase, slide 29.
 - Cortisol | Low.
-- Aldosterone | Not increased.
-- Glucose | Not a marker here.
+- Aldosterone in the plasma | Not increased.
+- Glucose, after fasting | Not a marker here.
 E: 21-hydroxylase deficiency, slide 29.
 S: 29
 
 Q: Why is ACTH high?
 - Positive feedback of androgens | No.
-+ Loss of the negative feedback of cortisol | Slides 29, 54.
++ Loss of cortisol feedback | Slides 29, 54. In full: Loss of the negative feedback of cortisol.
 - ACTH-secreting adenoma | Not in a newborn with CAH.
-- Excess aldosterone | No.
+- Excess of aldosterone | No.
 E: CAH, slide 29.
 S: 29
 ENDCASE
 
 CASE: A 40-year-old man has asthenia, low blood pressure, hypoglycaemia and dark skin on the knuckles and gums. He had tuberculosis.
 Q: What do you suspect?
-+ Primary adrenal insufficiency (Addison's disease) | Slide 59.
++ Addison's disease | Slide 59. In full: Primary adrenal insufficiency (Addison's disease).
 - Cushing's syndrome | Opposite picture.
 - Conn's syndrome | Gives hypertension.
-- Central hypocorticism | No pigmentation (ACTH low).
+- Central hypocorticism, by lack of ACTH | No pigmentation (ACTH low).
 E: Addison, slides 59, 61.
 S: 59
 
@@ -503,7 +503,7 @@ Q: Regarding oestrogens:
 + They are C18 steroids | Slide 15.
 + Oestradiol (E2) dominates in genitally active women | Slide 15.
 + Oestriol (E3) dominates in pregnancy | Slide 15.
-- Oestrone (E1) dominates in pregnancy | After menopause.
+- Oestrone (E1) dominates in pregnancy, not oestriol | After menopause.
 E: Oestrogens, slide 15.
 S: 15
 
@@ -543,14 +543,14 @@ Q: Progesterone actions:
 + Prepares the endometrium for implantation | Slide 48.
 + Lowers the excitability of uterine smooth muscle | Slide 48.
 + Has an anti-oestrogenic effect | Slide 48.
-- Stimulates lactogenesis | Opposes it.
+- Stimulates lactogenesis at the end of pregnancy | Opposes it.
 E: Progesterone, slide 48.
 S: 48
 
 Q: Regulation of gonadal steroids:
 + GnRH stimulates LH and FSH | Slides 56, 58.
 + Testosterone exerts a negative feedback on LH | Slide 58.
-+ Above a threshold, oestrogens raise LH (positive feedback) | Coincides with ovulation, slide 56.
++ Above a threshold, oestrogens raise LH | Coincides with ovulation, slide 56. In full: Above a threshold, oestrogens raise LH (positive feedback).
 - Progesterone exerts a positive feedback on LH | Negative, slide 56.
 E: Regulation, slides 56–58.
 S: 56, 58
@@ -559,7 +559,7 @@ Q: Regarding obesity and steroids:
 + Fat tissue aromatises androgens into oestrogens | Slides 37–38.
 + After menopause, oestrone (E1) makes up 99 % of the oestrogens | Slide 38: it is made by fat tissue.
 + Obesity is a risk factor for hormone-dependent cancers | Slide 38.
-- Fat tissue makes progesterone | Not in the course.
+- Fat tissue makes progesterone from cholesterol after menopause | Not in the course.
 E: Peripheral oestrogens, slide 38.
 S: 38
 
@@ -591,7 +591,7 @@ S: 67
 Q: Why are LH and FSH high?
 + Loss of the negative feedback of testosterone | Slide 58.
 - Positive feedback of testosterone | No.
-- Pituitary adenoma | Not here.
+- Pituitary adenoma that secretes LH and FSH | Not here.
 - Excess oestrogen | No.
 E: Regulation, slide 58.
 S: 58
@@ -599,9 +599,9 @@ ENDCASE
 
 CASE: A 30-year-old woman has heavy, prolonged bleeding outside her periods (menometrorrhagia). The doctor suspects an ovarian cause.
 Q: Which hormone deficiency do you suspect?
-+ Progesterone (luteal insufficiency) | Slide 66.
++ Progesterone | Slide 66. In full: Progesterone (luteal insufficiency).
 - Oestriol | Pregnancy hormone.
-- Testosterone | No.
+- Testosterone, from the ovary | No.
 - Cortisol | No.
 E: Ovarian pathology, slides 48, 66.
 S: 66, 48
@@ -627,7 +627,7 @@ S: 5
 Q: Regarding cholesterol:
 + Two thirds are of hepatic origin | Slide 7.
 + It is used to make steroid hormones and bile acids | Slide 7.
-- It is mostly of dietary origin | Only 1/3.
+- It is mostly of dietary origin, from animal fat | Only 1/3.
 + It is eliminated in the bile | Slide 7.
 E: Cholesterol, slide 7.
 S: 7
@@ -643,7 +643,7 @@ S: 9
 Q: Regarding lipoprotein classes:
 + Chylomicrons are the richest in triglycerides | Slide 11.
 + HDL are the densest | Slide 13.
-- LDL are the largest | Chylomicrons.
+- LDL are the largest and the lightest of all classes | Chylomicrons.
 + From chylomicrons to HDL, lipoproteins get smaller | Slide 12.
 E: Classification, slides 11–13.
 S: 11, 12, 13
@@ -652,7 +652,7 @@ Q: Chylomicrons:
 + Are made by the intestine after a meal | Slide 16.
 + Are released into the lymph, then the blood | Slide 16.
 + Their triglycerides are degraded by lipoprotein lipase | Slide 16.
-- Are made by the liver | That is VLDL.
+- Are made by the liver from an excess of glucose | That is VLDL.
 E: Triglyceride-rich lipoproteins, slides 16–17.
 S: 16, 17
 
@@ -660,7 +660,7 @@ Q: Fate of VLDL:
 + They are made mainly by the liver | Slide 16.
 + Lipoprotein lipase transforms them into IDL | Slide 17.
 + Hepatic triglyceride lipase transforms IDL into LDL | Slide 17.
-- They become HDL | No.
+- They become HDL after the loss of their triglycerides | No.
 E: VLDL, slides 16–17.
 S: 17, 16
 
@@ -682,16 +682,16 @@ S: 24
 
 Q: Appearance of the serum:
 + A clear serum does not exclude hypercholesterolaemia | Slide 25.
-+ A lactescent serum or creamy layer means excess chylomicrons | Slide 25.
++ A creamy layer on the top means excess chylomicrons | Slide 25.
 + A cloudy serum means excess VLDL or IDL | Slide 25.
-- A clear serum means hypertriglyceridaemia | It is normal.
+- A clear serum always means hypertriglyceridaemia | It is normal.
 E: Serum aspect, slide 25.
 S: 25
 
 Q: Friedewald's formula:
 + LDL = TC − HDL − TG/5 (g/L) | Slide 26.
-+ Can be used only if triglycerides are below 3.5 g/L | Slide 26.
-- Can be used whatever the triglycerides | No.
++ Is valid only if triglycerides are below 3.5 g/L | Slide 26.
+- Is valid whatever the level of the triglycerides | No.
 - Measures HDL | It calculates LDL.
 E: LDL calculation, slide 26.
 S: 26
@@ -705,9 +705,9 @@ E: Reference values, slide 26.
 S: 26
 
 Q: Apoproteins A1 and B:
-+ Their assay is the most accurate way to assess atherogenic risk | Slide 28.
++ Their assay is an accurate way to assess risk | Slide 28. In full: Their assay is the most accurate way to assess atherogenic risk.
 + The risk rises with apo B | Slide 28.
-- The risk rises with apo A1 | Inversely proportional.
+- The risk rises when apo A1 rises in the blood | Inversely proportional.
 + A high apo B/apo A1 ratio means a high risk | Slide 28.
 E: Apoproteins A1 and B, slide 28.
 S: 28
@@ -738,7 +738,7 @@ E: Interpretation, slide 27.
 S: 27
 
 Q: His total/HDL cholesterol ratio:
-+ Is 6.5, above the limit for men | 2.6/0.40; limit 4.9, slide 26.
++ Is 6.5, above the limit | 2.6/0.40; limit 4.9, slide 26. In full: Is 6.5, above the limit for men.
 - Is normal | Above 4.9.
 - Is 4.0 | Wrong.
 - Is not used for risk | It is, slide 26.
@@ -750,7 +750,7 @@ CASE: A fasting serum sample left in the fridge shows a creamy layer on top and 
 Q: Which lipoproteins are in excess?
 + VLDL and chylomicrons | Slide 25.
 - HDL only | Would not change the aspect.
-- LDL only | Serum stays clear.
+- LDL only (type IIa) | Serum stays clear.
 - None | No.
 E: Serum aspect, slide 25.
 S: 25
@@ -768,7 +768,7 @@ S: 5, 6
 Q: Biochemical liver tests:
 + Are non-invasive compared with biopsy | Slide 3.
 + Are generally sensitive | Slide 4.
-- Are very specific | They are non-specific.
+- Are very specific of one liver disease | They are non-specific.
 + Are interpreted together | Slide 4.
 E: Introduction, slides 3–4.
 S: 3, 4
@@ -784,7 +784,7 @@ S: 11
 Q: Regarding bilirubin metabolism:
 + Free bilirubin comes from senescent red cells | Slide 12.
 + The liver conjugates it with glucuronic acid | Slide 12.
-+ It is mainly eliminated in stools as stercobilinogen | Slide 13.
++ It is mainly eliminated in the stools | Slide 13. In full: It is mainly eliminated in stools as stercobilinogen.
 - Free bilirubin is harmless to the brain | Very toxic.
 E: Bilirubin, slides 12–13.
 S: 12, 13
@@ -809,14 +809,14 @@ Q: Transaminases rise markedly in:
 + Acute viral hepatitis | Slide 22.
 + Toxic or drug-induced hepatitis | Slide 22.
 + Ischaemic hepatitis | Slide 22.
-- Chronic hepatitis | Only moderate rise.
+- Inactive chronic hepatitis | Only moderate rise.
 E: Transaminases, slide 22.
 S: 22
 
 Q: Lactate dehydrogenase (LDH):
 + Is a cytoplasmic enzyme | Slide 23.
-+ Is present in heart, red cells, muscle and liver | Slide 23.
-- Is liver-specific | Non-specific.
++ Is present in heart, muscle and liver | Slide 23. In full: Is present in heart, red cells, muscle and liver.
+- Is specific to the liver, like ALT | Non-specific.
 + LDH5 predominates in the liver | Slide 24.
 E: LDH, slides 23–24.
 S: 23, 24
@@ -825,7 +825,7 @@ Q: Consequences of cholestasis:
 + Steatorrhoea | Slide 26.
 + Malabsorption of vitamins A, D, E, K | Slide 26.
 + Pruritus from bile acids in the blood | Slide 27.
-- Pale skin without jaundice | Conjugated bilirubin → jaundice.
+- Pale skin without any jaundice or itching | Conjugated bilirubin → jaundice.
 E: Cholestasis, slides 26–27.
 S: 26, 27
 
@@ -838,8 +838,8 @@ E: ALP, slides 30–31.
 S: 31, 30
 
 Q: Gamma-glutamyl transferase (GGT):
-+ An isolated high GGT suggests chronic alcoholism | Slide 34.
-+ It is the most sensitive marker of liver and bile duct disease | Slide 34.
++ An isolated rise suggests chronic alcoholism | Slide 34.
++ It is a very sensitive marker of cholestasis | Slide 34. In full: It is the most sensitive marker of liver and bile duct disease.
 + It rises with ALP in cholestasis | Slide 34.
 - It is lower in newborns than in adults | 7–8× higher.
 E: GGT, slides 33–34.
@@ -857,7 +857,7 @@ Q: Ammonium (NH4⁺):
 + Comes from protein catabolism in most cells | Slide 40.
 + Is also produced by intestinal bacteria | Slide 40.
 + Is eliminated only by the liver, as urea | Slide 40.
-- Rises in cholestasis | Rises in severe hepatocellular insufficiency.
+- Rises in cholestasis, as the bile is blocked | Rises in severe hepatocellular insufficiency.
 E: Ammonium, slide 40.
 S: 40
 
@@ -865,7 +865,7 @@ Q: Albumin:
 + Is synthesised only by the liver | Slide 41.
 + Maintains the plasma oncotic pressure | Slide 41.
 + Transports bilirubin and some drugs | Slide 41.
-- Its normal value is 10–20 g/L | 35–50 g/L.
+- Its normal value is 10–20 g/L in adults | 35–50 g/L.
 E: Albumin, slide 41.
 S: 41
 
@@ -881,7 +881,7 @@ Q: Specific markers of liver disease:
 + Alpha-fetoprotein rises in hepatocellular carcinoma | Slide 45.
 + Alpha-1-antitrypsin deficiency can progress to cirrhosis | Slide 45.
 + Ceruloplasmin collapses in Wilson's disease | Slide 46.
-- Ceruloplasmin transports iron | Copper.
+- Ceruloplasmin carries iron to the bone marrow | Copper.
 E: Other explorations, slides 45–46.
 S: 45, 46
 
@@ -903,7 +903,7 @@ E: Cholestasis, slides 27–28.
 S: 28, 27
 
 Q: His prothrombin time is long. Why?
-+ No intestinal absorption of vitamin K | Slides 26, 42.
++ Vitamin K is not absorbed | Slides 26, 42. In full: No intestinal absorption of vitamin K.
 - Excess bile in the gut | No.
 - Excess albumin | No.
 - Haemolysis | No.
@@ -926,7 +926,7 @@ Q: Which syndrome do these results show?
 + Hepatocellular insufficiency | Slides 39, 41–42.
 - Isolated cholestasis | No.
 - Haemolysis | No.
-- Normal liver function | No.
+- Normal liver function (steatosis) | No.
 E: Hepatocellular insufficiency, slide 39.
 S: 39, 41
 
@@ -952,7 +952,7 @@ Q: Endocrine and metabolic functions of the kidney:
 + Synthesis of renin | Slide 4.
 + Synthesis of erythropoietin | Slide 4.
 + Synthesis of active vitamin D | Slide 4.
-- Synthesis of urea | The liver makes urea.
+- Synthesis of urea from ammonia | The liver makes urea.
 E: Nephron roles, slide 4.
 S: 4
 
@@ -1000,7 +1000,7 @@ Q: Phospho-calcic balance in chronic renal failure:
 + Serum calcium usually decreases | Slide 11.
 + Phosphate increases | Slide 11.
 + PTH increases | Secondary hyperparathyroidism, slide 11.
-- Serum calcium increases | Decreases.
+- Serum calcium increases with phosphate | Decreases.
 E: Calcium–phosphate, slide 11.
 S: 11
 
@@ -1016,7 +1016,7 @@ Q: Proteinuria:
 + Can be the only sign of kidney damage | Slide 13.
 + Can be screened with reagent strips | Slide 13.
 + Is pathological above 150 mg/24 h and permanent | Slide 13.
-- Functional proteinuria is permanent | Intermittent.
+- Functional proteinuria is permanent and serious | Intermittent.
 E: Proteinuria, slide 13.
 S: 13
 
@@ -1024,15 +1024,15 @@ Q: Microalbuminuria:
 + Lies between 30 and 300 mg/24 h | Slide 14.
 + Is a sign of glomerular damage | Slide 14.
 + Predicts nephropathy in diabetes | Slide 14.
-- Is above 300 mg/24 h | That is frank proteinuria.
+- Is above 300 mg/24 h in every case | That is frank proteinuria.
 E: Microalbuminuria, slide 14.
 S: 14
 
 Q: Regarding clearance:
-+ It is the volume of plasma cleared of a substance per unit of time | Slide 17.
++ It is the volume of plasma cleared per unit of time | Slide 17. In full: It is the volume of plasma cleared of a substance per unit of time.
 + Clearance = U × V / P | Slide 17.
-+ For a substance neither reabsorbed nor secreted, it equals the GFR | Slide 17.
-- It is expressed in mmol/L | In mL/min.
++ For inulin, it is equal to the GFR | Slide 17. In full: For a substance neither reabsorbed nor secreted, it equals the GFR.
+- It is expressed in mmol/L, like the plasma level | In mL/min.
 E: Clearance, slide 17.
 S: 17
 
@@ -1070,9 +1070,9 @@ E: Creatinine clearance, slides 17, 19.
 S: 19, 17
 
 Q: The result is lower than expected. What is the most frequent cause of error?
-+ Incomplete 24-hour urine collection | Slide 20.
-- High muscle mass | Not the main error.
-- Fasting | No.
++ Incomplete urine collection | Slide 20. In full: Incomplete 24-hour urine collection.
+- High muscle mass of the patient | Not the main error.
+- Fasting before the blood sample | No.
 - Haemolysis | Not the main error.
 E: Clearance errors, slide 20.
 S: 20
@@ -1091,7 +1091,7 @@ Q: Expected biological disorders:
 + Hypocalcaemia and hyperphosphataemia | Slide 11.
 + High PTH | Slide 11.
 + Low bicarbonates | Slide 10.
-- Low uric acid | It increases.
+- Low uric acid and low creatinine | It increases.
 E: Renal failure, slides 8–11.
 S: 11, 10
 
@@ -1106,10 +1106,10 @@ ENDCASE
 
 # CH C9
 Q: Regarding serum proteins:
-+ The liver synthesises all of them except gamma globulins | Slide 3.
++ The liver synthesises most of them | Slide 3. In full: The liver synthesises all of them except gamma globulins.
 + Gamma globulins are made by lymphoid tissue | Slide 3.
-- Albumin is made by plasma cells | By the liver.
-- The liver synthesises immunoglobulins | Lymphoid tissue.
+- Albumin is made by the plasma cells of the bone marrow | By the liver.
+- The liver synthesises the immunoglobulins (gamma) | Lymphoid tissue.
 E: Introduction, slide 3.
 S: 3
 
@@ -1117,15 +1117,15 @@ Q: Principle of serum protein electrophoresis:
 + Serum is placed in an alkaline buffer (pH 8.2–8.6) | Slide 6.
 + At this pH all serum proteins are negatively charged | Slide 6.
 + They all migrate towards the anode | Slide 6.
-- They migrate towards the cathode | Anode (+).
+- They migrate towards the cathode, as they are positive | Anode (+).
 E: Principle, slides 5–6.
 S: 6, 5
 
 Q: Pre-analytical precautions for electrophoresis:
 + Use a dry tube or a clot-activator tube | Slide 7.
-- Use a tube with anticoagulant | Fibrinogen would appear.
+- Use a tube with an anticoagulant, to keep fibrinogen | Fibrinogen would appear.
 + Avoid haemolysis | Haemoglobin would appear, slide 7.
-+ The blood can be kept at 4 °C for up to one week | Slide 7.
++ The blood can be kept at 4 °C for a week | Slide 7.
 E: Pre-analytical, slide 7.
 S: 7
 
@@ -1133,7 +1133,7 @@ Q: Electrophoresis on agarose gel:
 + Separates serum proteins into 5 fractions | Slide 8.
 + Needs only 0.1 mL of serum | Slide 9.
 + Bands are read with a densitometer | Slide 11.
-- Is fully automated | Semi-automated; capillary is fully automated.
+- Is a fully automated method, unlike capillary | Semi-automated; capillary is fully automated.
 E: Gel technique, slides 8–11.
 S: 8, 11, 9
 
@@ -1180,8 +1180,8 @@ S: 22
 Q: The alpha-2 globulin fraction:
 + Increases in inflammatory syndrome | Slide 24.
 + Increases in nephrotic syndrome (α2-macroglobulin) | Slide 24.
-+ Decreases in intravascular haemolysis (haptoglobin) | Slide 24.
-- Decreases in nephrotic syndrome | Increases.
++ Decreases in intravascular haemolysis | Slide 24. In full: Decreases in intravascular haemolysis (haptoglobin).
+- Decreases in nephrotic syndrome with albumin | Increases.
 E: Alpha-2 globulins, slide 24.
 S: 24
 
@@ -1189,15 +1189,15 @@ Q: Gamma globulin fraction changes:
 + A dome-shaped rise is polyclonal (infection) | Slide 27.
 + A narrow peak is monoclonal | Slide 27.
 + Low gamma globulins suggest immune deficiency | Slide 26.
-- A monoclonal peak is always benign | Can be malignant (myeloma).
+- A monoclonal peak is always benign in old age | Can be malignant (myeloma).
 E: Gamma globulins, slides 26–27.
 S: 27, 26
 
 Q: Immunofixation:
 + Identifies the type of a monoclonal immunoglobulin | Slide 28.
 + Uses anti-G, A, M, kappa and lambda antibodies | Slide 28.
-- Is replaced by the electrophoresis itself | PEP cannot type the Ig.
-+ Helps choose between Kahler's and Waldenström's disease | Slide 29.
+- Is less sensitive than the electrophoresis itself | PEP cannot type the Ig.
++ Helps to identify Waldenström's disease | Slide 29. In full: Helps choose between Kahler's and Waldenström's disease.
 E: Immunofixation, slides 28–29.
 S: 28, 29
 
@@ -1205,13 +1205,13 @@ Q: Indications for serum protein electrophoresis:
 + Unexplained rise of the sedimentation rate | Slide 30.
 + Recurrent bacterial infections | Slide 30.
 + Bone pain with hypercalcaemia | Slide 30.
-- Confirming a diagnosis on its own | It only orients, slide 31.
+- Confirming the type of a monoclonal protein | It only orients, slide 31.
 E: Conclusion, slides 30–31.
 S: 30, 31
 
 CASE: A 68-year-old man has bone pain and hypercalcaemia. His sedimentation rate is very high.
 Q: What do you expect on the electrophoresis?
-+ A narrow peak in the gamma globulin region | Monoclonal, slide 27.
++ A narrow gamma peak | Monoclonal, slide 27. In full: A narrow peak in the gamma globulin region.
 - A dome-shaped gamma rise | Polyclonal.
 - A beta-gamma block | Cirrhosis.
 - A high alpha-2 fraction only | Inflammation.
@@ -1273,18 +1273,18 @@ E: Previous markers, slide 5.
 S: 5
 
 Q: Kinetics of troponins after myocardial infarction:
-+ They rise 2 hours after pain with the hypersensitive test | Slide 6.
++ They rise 2 hours after pain with the sensitive test | Slide 6.
 + They rise 4 hours after pain with the classic test | Slide 6.
 + They peak around the 14th hour | Slide 6.
-- cTnT returns to normal within 24 hours | Stays high > 10 days.
+- cTnT returns to its normal value within 24 hours | Stays high > 10 days.
 E: Troponin kinetics, slide 6.
 S: 6
 
 Q: Regarding troponins:
 + They are structural proteins of the contractile system | Slide 7.
 + Troponin T and I have cardiac-specific isoforms | Slide 7.
-- Troponin C is the cardiac marker | No interest in cardiology.
-+ Assays are not standardised: follow the patient in the same laboratory | Slide 8.
+- Troponin C is the most specific of the cardiac markers | No interest in cardiology.
++ Assays are not standardised between laboratories | Slide 8. In full: Assays are not standardised: follow the patient in the same laboratory.
 E: Troponins, slides 7–8.
 S: 7, 8
 
@@ -1316,7 +1316,7 @@ Q: C-reactive protein (CRP):
 + Is produced mainly by the liver | Slide 11.
 + Rises 6–7 hours after the start of inflammation | Slide 11.
 + Peaks at 48–72 hours | Slide 11.
-- Is secreted by cardiomyocytes | Liver.
+- Is secreted by the stretched cardiomyocytes | Liver.
 E: CRP, slide 11.
 S: 11
 
@@ -1331,9 +1331,9 @@ S: 12
 CASE: A 58-year-old man arrives 2 hours after the start of a crushing chest pain. The ECG is abnormal.
 Q: Which test is best now?
 + Hypersensitive troponin | Positive from 2 h, slide 8.
-- Classic troponin | Positive only after 4 h.
+- Classic troponin, at once | Positive only after 4 h.
 - BNP | Chronic heart failure.
-- CRPus | Prognosis, not diagnosis.
+- CRPus, for inflammation | Prognosis, not diagnosis.
 E: Troponins, slides 6, 8.
 S: 8, 6
 
@@ -1356,7 +1356,7 @@ E: Natriuretic peptides, slide 9.
 S: 9
 
 Q: Why prefer BNP to NT-proBNP in her?
-+ NT-proBNP has interferences in renal insufficiency | Slide 10.
++ NT-proBNP rises in renal insufficiency | Slide 10. In full: NT-proBNP has interferences in renal insufficiency.
 - BNP does not change with age | It does.
 - NT-proBNP is not secreted by the heart | It is.
 - BNP is cheaper | Not in the course.
@@ -1369,7 +1369,7 @@ Q: Roles of phosphorus:
 + Energy storage as ATP | Slide 3.
 + Composition of phospholipids and nucleic acids | Slide 3.
 + Acid-base buffer | Slide 3.
-- Blood clotting | That is calcium.
+- Blood clotting, as factor IV of the cascade | That is calcium.
 E: Introduction, slide 3.
 S: 3
 
@@ -1384,7 +1384,7 @@ S: 4, 13
 Q: Calcium distribution:
 + The body holds about 1 kg of calcium | Slide 5.
 + 99 % is in bone | Slide 5.
-+ About half of serum calcium is bound to proteins, mainly albumin | Slide 6.
++ About half of serum calcium is bound to proteins | Slide 6. In full: About half of serum calcium is bound to proteins, mainly albumin.
 - Ionised calcium is about 90 % of serum calcium | 45 %.
 E: Distribution, slides 5–6.
 S: 5, 6
@@ -1393,7 +1393,7 @@ Q: Intestinal absorption of calcium:
 + Takes place mainly in the duodenum | Slide 7.
 + Active transport depends on 1,25-dihydroxy vitamin D3 | Slide 7.
 + Passive transport takes over at high intake | Slide 7.
-- Is reduced by an acidic medium | Acidity helps it.
+- Is reduced by an acidic medium and by lactose | Acidity helps it.
 E: Absorption, slide 7.
 S: 7
 
@@ -1401,23 +1401,23 @@ Q: Renal elimination of calcium:
 + Only ultrafiltrable calcium is filtered | Slide 8.
 + About 95 % of filtered calcium is reabsorbed | Slide 8.
 + When serum calcium is low, all of it is reabsorbed | Slide 8.
-- Protein-bound calcium is filtered | Not ultrafiltrable.
+- Protein-bound calcium is filtered by the glomerulus | Not ultrafiltrable.
 E: Elimination, slide 8.
 S: 8
 
 Q: Regarding phosphorus:
 + 85 % is in bone | Slide 11.
 + It is absorbed in the jejunum and ileum | Slide 10.
-+ 90 % of filtered phosphorus is reabsorbed in the proximal tubule | Slide 12.
-- Adult needs are 10 g/day | 1 g/day.
++ Most of the filtered phosphorus is reabsorbed | Slide 12. In full: 90 % of filtered phosphorus is reabsorbed in the proximal tubule.
+- The needs of an adult are about 10 g/day | 1 g/day.
 E: Phosphorus, slides 10–12.
 S: 11, 10, 12
 
 Q: Parathyroid hormone (PTH):
 + Is secreted by the parathyroid cells | Slide 15.
 + Has 84 amino acids | Slide 15.
-+ Its N-terminal fragment carries all the activity | Slide 15.
-- Is hypocalcaemic | Hypercalcaemic.
++ Its N-terminal fragment is the active part | Slide 15.
+- Is hypocalcaemic, by an action on bone | Hypercalcaemic.
 E: PTH, slides 15–16.
 S: 15, 16
 
@@ -1440,8 +1440,8 @@ S: 17
 Q: Calcitriol:
 + Is the most active metabolite of vitamin D | Slide 18.
 + Needs a hydroxylation in the liver, then in the kidney | Slide 18.
-+ Increases intestinal absorption of calcium and phosphorus | Slide 18.
-- Is hypophosphataemic | Hypercalcaemic and hyperphosphataemic.
++ Increases the intestinal absorption of calcium | Slide 18.
+- Is hypophosphataemic, by its action on the kidney | Hypercalcaemic and hyperphosphataemic.
 E: Calcitriol, slide 18.
 S: 18
 
@@ -1455,8 +1455,8 @@ S: 19
 
 Q: Serum calcium assay:
 + Is done in the morning, fasting | Slide 20.
-+ A tourniquet kept too long falsely raises calcium | Slide 20.
-- EDTA tubes are recommended | EDTA, citrate, oxalate bind calcium.
++ A tight tourniquet falsely raises calcium | Slide 20.
+- EDTA tubes are recommended for this assay | EDTA, citrate, oxalate bind calcium.
 + Normal values are 85–105 mg/L (2.25–2.60 mmol/L) | Slide 20.
 E: Calcium assay, slide 20.
 S: 20
@@ -1482,16 +1482,16 @@ Q: Interpretation:
 + Her calcium is normal once corrected | 2.25–2.60 mmol/L, slide 20.
 - She has true hypocalcaemia | Low albumin explains it.
 - She has hypercalcaemia | No.
-- Albumin has no effect on calcium | 50 % is protein-bound.
+- Albumin has no effect on her calcium | 50 % is protein-bound.
 E: Calcium assay, slides 20–21.
 S: 21, 20
 ENDCASE
 
 CASE: A 60-year-old smoker with lung cancer has hypercalcaemia.
 Q: Which hormone test is useful?
-+ PTH (paraneoplastic PTH-like secretion) | Slide 22.
-- Vitamin D | Useful in hypocalcaemia.
-- Calcitonin | Not in the course for this.
++ PTH and PTH-like peptide | Slide 22. In full: PTH (paraneoplastic PTH-like secretion).
+- Vitamin D (25-OH) in the serum | Useful in hypocalcaemia.
+- Calcitonin, from the thyroid | Not in the course for this.
 - Cortisol | No.
 E: Hormonal assays, slide 22.
 S: 22
@@ -1526,7 +1526,7 @@ Q: The soluble transferrin receptor (sTfR):
 + Comes from erythroblast transferrin receptors | Slide 12.
 + Correlates with marrow proliferative activity | Slide 12.
 + Increases in iron deficiency | Slide 21.
-- Decreases in iron deficiency | Increases.
+- Decreases in iron deficiency, like ferritin | Increases.
 E: sTfR, slides 12, 21.
 S: 12, 21
 
@@ -1550,7 +1550,7 @@ Q: Calculations of the iron balance:
 + TIBC (µmol/L) = transferrin (g/L) × 25 | Slide 20.
 + TS (%) = iron / TIBC × 100 | Slide 20.
 + Normal TS in men is 20–40 % | Slide 20.
-- Normal TS in men is 60–80 % | 20–40 %.
+- Normal TS in men is 60–80 % in the morning | 20–40 %.
 E: TIBC and TS, slide 20.
 S: 20
 
@@ -1558,7 +1558,7 @@ Q: Hepcidin:
 + Is secreted by liver cells | Slide 23.
 + Is induced by excess circulating iron | Slide 23.
 + Blocks iron in macrophages and enterocytes | Slide 23.
-- Increases plasma iron | Reduces it.
+- Increases plasma iron by opening ferroportin | Reduces it.
 E: Hepcidin, slide 23.
 S: 23
 
@@ -1566,13 +1566,13 @@ Q: Iron deficiency anaemia (WHO):
 + Hb < 120 g/L in women | Slide 26.
 + Microcytic (MCV < 80 fL) | Slide 26.
 + Hypochromic | Slide 26.
-- Macrocytic | Microcytic.
+- Macrocytic (MCV > 100 fL) | Microcytic.
 E: Iron deficiency, slide 26.
 S: 26
 
 Q: Biological diagnosis of iron deficiency (HAS 2011):
 + Ferritin is the first-line test | Slide 27.
-+ Ferritin < 30 µg/L with anaemia is enough for the diagnosis | Slide 27.
++ Ferritin < 30 µg/L with anaemia is enough | Slide 27. In full: Ferritin < 30 µg/L with anaemia is enough for the diagnosis.
 + TS is a poor marker for the diagnosis | Slide 27.
 - A low ferritin must always be confirmed by TS | Not needed.
 E: Diagnosis, slide 27.
@@ -1582,7 +1582,7 @@ Q: Primary haemochromatosis:
 + Is autosomal recessive | Slide 29.
 + Most cases come from a mutation of the HFE gene | Slide 30.
 + Is screened with a TS above 45 % | Slide 31.
-- Transferrin synthesis is increased | Reduced.
+- Goes with a high synthesis of transferrin | Reduced.
 E: Haemochromatosis, slides 29–31.
 S: 29, 30, 31
 
@@ -1590,7 +1590,7 @@ Q: Causes of secondary iron overload:
 + Repeated transfusions | Slide 32.
 + Haemolytic anaemias | Slide 32.
 + Iron supplementation in haemodialysis | Slide 32.
-- Chronic digestive bleeding | Causes deficiency.
+- Chronic digestive bleeding from an ulcer | Causes deficiency.
 E: Secondary overload, slide 32.
 S: 32
 
@@ -1632,13 +1632,13 @@ S: 20
 Q: Which diagnosis do you suspect?
 + Primary haemochromatosis | Melanoderma, liver, diabetes, slide 29.
 - Iron deficiency | No.
-- Inflammatory anaemia | No.
+- Anaemia of chronic inflammation | No.
 - Hypothyroidism | No.
 E: Haemochromatosis, slide 29.
 S: 29
 
 Q: Which test confirms it?
-+ Search for HFE gene mutation | Slide 30.
++ HFE gene analysis | Slide 30. In full: Search for HFE gene mutation.
 - Ferritin alone | Cannot diagnose overload alone, slide 31.
 - sTfR | Iron deficiency.
 - Hepcidin | Not established.
@@ -1657,9 +1657,9 @@ S: 4, 5
 
 Q: Daily water balance:
 + Total intake is about 2.5 L/day | Slide 6.
-+ Endogenous water from metabolism is about 0.3 L/day | Slide 6.
-+ Insensible losses (skin, lungs) are about 0.9 L/day | Slide 6.
-- Most water is lost in the stools | Mainly urine (1.5 L/day).
++ Metabolism makes about 0.3 L of water a day | Slide 6.
++ Insensible losses are about 0.9 L/day | Slide 6. In full: Insensible losses (skin, lungs) are about 0.9 L/day.
+- Most of the water is lost in the stools | Mainly urine (1.5 L/day).
 E: Water balance, slide 6.
 S: 6
 
@@ -1667,7 +1667,7 @@ Q: Body fluid compartments:
 + The intracellular compartment is 40–50 % of body weight | Slide 8.
 + The extracellular compartment is about 20 % of body weight | Slide 8.
 + Plasma is about 5 % of body weight | Slide 8.
-- Interstitial fluid is rich in proteins | Plasma ultrafiltrate, low in protein.
+- Interstitial fluid is rich in proteins, like plasma | Plasma ultrafiltrate, low in protein.
 E: Compartments, slides 7–8.
 S: 8, 7
 
@@ -1699,7 +1699,7 @@ Q: Exchanges between plasma and interstitial fluid (Starling):
 + The capillary membrane is poorly permeable to proteins | Slide 15.
 + Hydrostatic pressure dominates at the arterial end | Water leaves, slide 16.
 + Oncotic pressure dominates at the venous end | Water returns, slide 16.
-- Oncotic pressure comes from plasma sodium | From plasma proteins.
+- Oncotic pressure comes from the sodium of the plasma | From plasma proteins.
 E: Starling's law, slides 15–16.
 S: 15, 16
 
@@ -1714,7 +1714,7 @@ S: 17
 Q: Pre-analytical conditions for the ionogram:
 + Avoid haemolysis | False high K⁺, slide 19.
 + Avoid delays before reaching the laboratory | Slide 19.
-- Use EDTA tubes | False potassium result.
+- Use EDTA tubes, to keep the potassium stable | False potassium result.
 + Hypertriglyceridaemia can give a false hyponatraemia | Slide 19.
 E: Pre-analytical, slide 19.
 S: 19
@@ -1722,8 +1722,8 @@ S: 19
 Q: Causes of hypokalaemia:
 + Vomiting and diarrhoea | Slide 23.
 + Hyperaldosteronism | Slide 23.
-+ Parenteral nutrition without supplementation | Slide 23.
-- Renal failure | Causes hyperkalaemia.
++ Parenteral nutrition without potassium | Slide 23.
+- Renal failure with a low urine output | Causes hyperkalaemia.
 E: Hypokalaemia, slide 23.
 S: 23
 
@@ -1731,7 +1731,7 @@ Q: Hyperkalaemia:
 + Is a serum potassium above 5.5 mmol/L | Slide 24.
 + Is life-threatening above 6.5 mmol/L | Slide 24.
 + Can be due to cell lysis in burns | Slide 24.
-- Is mainly digestive in origin | Renal failure, overload, lysis.
+- Is mainly digestive in origin (diarrhoea) | Renal failure, overload, lysis.
 E: Hyperkalaemia, slide 24.
 S: 24
 
@@ -1739,7 +1739,7 @@ Q: Causes of hyponatraemia:
 + Renal or digestive sodium losses | Slide 21.
 + Excess intake of pure water | Slide 21.
 + ADH hypersecretion | Slide 21.
-- Water intake deficit | Causes hypernatraemia.
+- Water intake deficit in an old person | Causes hypernatraemia.
 E: Sodium, slide 21.
 S: 21
 
@@ -1787,9 +1787,9 @@ ENDCASE
 
 CASE: A patient in renal failure has a serum potassium of 7 mmol/L.
 Q: What is the main danger?
-+ Cardiac conduction disturbances | Slide 24.
-- Constipation | Hypokalaemia.
-- Polyuria | No.
++ Cardiac arrhythmia | Slide 24. In full: Cardiac conduction disturbances.
+- Severe constipation | Hypokalaemia.
+- Polyuria and thirst | No.
 - Oedema | No.
 E: Hyperkalaemia, slide 24.
 S: 24
@@ -1799,8 +1799,8 @@ ENDCASE
 Q: Regarding acid-base balance:
 + Normal plasma pH is 7.37–7.43 | Slide 3.
 + Daily acids come mainly from protein metabolism | Slide 3.
-+ It is regulated by buffers, the lungs and the kidneys | Slides 3, 6.
-- Intracellular pH is higher than plasma pH | About 7.
++ It is regulated by buffers, lungs and kidneys | Slides 3, 6.
+- Intracellular pH is higher than that of plasma | About 7.
 E: Introduction, slides 3–4.
 S: 3, 4
 
@@ -1808,7 +1808,7 @@ Q: Origin of protons:
 + CO₂ is a volatile acid eliminated by the lungs | Slide 5.
 + Lactic acid and ketone bodies are organic fixed acids | Slide 5.
 + Fixed acids are eliminated by the kidneys | Slide 5.
-- Plant foods are mostly acidic | Mostly alkaline.
+- Plant foods are mostly acidic, unlike animal proteins | Mostly alkaline.
 E: Proton origin, slide 5.
 S: 5
 
@@ -1832,7 +1832,7 @@ Q: Other buffer systems:
 + Haemoglobin is an erythrocyte buffer with a high capacity | Slide 12.
 + Phosphates have an important role in urine | Slide 11.
 + Bone phosphates and carbamates help in acidosis | Slide 12.
-- Proteinate has a high buffering capacity | Low, slide 11.
+- Plasma proteinate has the highest buffering capacity | Low, slide 11.
 E: Buffers, slides 11–12.
 S: 11, 12
 
@@ -1840,15 +1840,15 @@ Q: Respiratory regulation:
 + Its response is rapid | Slide 13.
 + Metabolic acidosis causes alveolar hyperventilation | Slide 13.
 + Metabolic alkalosis causes hypoventilation | Slide 13.
-- It is unlimited | Limited, slide 13.
+- It is unlimited, even in severe lung disease | Limited, slide 13.
 E: Lung, slide 13.
 S: 13
 
 Q: Renal regulation:
-+ Is delayed but more effective and long-lasting | Slide 15.
++ Is delayed but long-lasting | Slide 15. In full: Is delayed but more effective and long-lasting.
 + Filtered bicarbonate is reabsorbed in the proximal tubule | Slide 15.
 + Above 28 mmol/L, the kidney excretes bicarbonate | Slide 15.
-- Acts only against acidosis | Against both.
+- Acts only against acidosis, never against alkalosis | Against both.
 E: Kidney, slide 15.
 S: 15
 
@@ -1856,7 +1856,7 @@ Q: Renal excretion of H⁺:
 + Two thirds are eliminated as ammonium (NH₄⁺) | Slide 18.
 + One third is eliminated as titratable acidity | Slide 18.
 + Each H⁺ eliminated regenerates one HCO₃⁻ | Slide 18.
-- Free H⁺ is the largest part | Small quantity, slide 17.
+- Free H⁺ is the largest part of the acid excreted | Small quantity, slide 17.
 E: H⁺ excretion, slides 17–18.
 S: 18, 17
 
@@ -1872,7 +1872,7 @@ Q: Normal values of blood gases:
 + pCO₂ 37–43 mmHg | Slide 23.
 + Plasma bicarbonate 22–26 mmol/L | Slide 23.
 + pO₂ 75–100 mmHg | Slide 23.
-- SaO₂ 70–80 % | 95–99 %, slide 24.
+- SaO₂ 70–80 % in arterial blood | 95–99 %, slide 24.
 E: Analytical phase, slides 23–24.
 S: 23, 24
 
@@ -1880,7 +1880,7 @@ Q: The anion gap:
 + = (Na⁺ + K⁺) − (Cl⁻ + HCO₃⁻) | Slide 24.
 + Normal is 12 ± 2 mEq/L | Slide 24.
 + Reveals unmeasured anions | Slide 24.
-- Includes calcium | No.
+- Includes the calcium and magnesium | No.
 E: Anion gap, slide 24.
 S: 24
 
@@ -1888,7 +1888,7 @@ Q: Acid-base disorders and compensation:
 + Metabolic acidosis: ↓HCO₃⁻, compensation ↓PaCO₂ | Slide 25.
 + Respiratory acidosis: ↑PaCO₂, compensation ↑HCO₃⁻ | Slide 25.
 + Metabolic alkalosis: ↑HCO₃⁻, compensation ↑PaCO₂ | Slide 25.
-- Respiratory alkalosis: ↑PaCO₂ | ↓PaCO₂.
+- Respiratory alkalosis: ↑PaCO₂, compensation ↑HCO₃⁻ | ↓PaCO₂.
 E: Post-analytical, slide 25.
 S: 25
 
@@ -1902,9 +1902,9 @@ S: 17, 18
 
 CASE: A young type 1 diabetic is drowsy and breathes fast and deep. pH 7.20, PaCO₂ 25 mmHg, HCO₃⁻ 10 mmol/L. Na 140, K 5, Cl 100 mmol/L.
 Q: Which disorder is it?
-+ Metabolic acidosis with respiratory compensation | ↓HCO₃⁻, ↓PaCO₂, slide 25.
++ Compensated metabolic acidosis | ↓HCO₃⁻, ↓PaCO₂, slide 25. In full: Metabolic acidosis with respiratory compensation.
 - Respiratory acidosis | PaCO₂ would be high.
-- Metabolic alkalosis | pH is low.
+- Metabolic alkalosis, by vomiting | pH is low.
 - Respiratory alkalosis | pH is low.
 E: Acid-base disorders, slide 25.
 S: 25
@@ -1926,9 +1926,9 @@ E: Fixed acids, slides 5, 24.
 S: 24, 5
 
 Q: Why does he breathe fast and deep?
-+ Hyperventilation lowers PaCO₂ to correct the pH | Slide 13.
-- To raise PaCO₂ | No.
-- Because of alkalosis | Acidosis.
++ To lower PaCO₂ and correct the pH | Slide 13. In full: Hyperventilation lowers PaCO₂ to correct the pH.
+- To raise PaCO₂ and keep bicarbonate | No.
+- Because of alkalosis in the brainstem | Acidosis.
 - Because the kidney has failed | No.
 E: Lung, slide 13.
 S: 13
@@ -1936,9 +1936,9 @@ ENDCASE
 
 CASE: A patient with severe COPD is drowsy. pH 7.30, PaCO₂ 60 mmHg, HCO₃⁻ 30 mmol/L.
 Q: Which disorder is it?
-+ Respiratory acidosis with metabolic (renal) compensation | ↑PaCO₂, ↑HCO₃⁻, slide 25.
-- Metabolic acidosis | HCO₃⁻ would be low.
-- Metabolic alkalosis | pH is low.
++ Compensated respiratory acidosis | ↑PaCO₂, ↑HCO₃⁻, slide 25. In full: Respiratory acidosis with metabolic (renal) compensation.
+- Metabolic acidosis, by ketone bodies | HCO₃⁻ would be low.
+- Metabolic alkalosis, by diuretics | pH is low.
 - Respiratory alkalosis | PaCO₂ is high.
 E: Acid-base disorders, slide 25.
 S: 25

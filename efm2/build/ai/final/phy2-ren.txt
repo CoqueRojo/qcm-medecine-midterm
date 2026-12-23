@@ -19,9 +19,9 @@ E: 100% enters, 20% filtered, more than 19% reabsorbed, less than 1% excreted.
 S: 14
 
 Q: Indicate the correct order of the filtration barrier, from the blood to the capsule:
-- Podocytes, basement membrane, endothelium | Reverse order.
-+ Fenestrated endothelium, basement membrane, podocytes | Slides 9 to 11.
-- Basement membrane, endothelium, podocytes | No.
+- Podocytes, basement membrane, fenestrated endothelium | Reverse order.
++ Endothelium, basement membrane, podocytes | Slides 9 to 11. In full: Fenestrated endothelium, basement membrane, podocytes.
+- Basement membrane, fenestrated endothelium, podocytes | No.
 - Mesangial cells, podocytes, endothelium | Mesangial cells are between the capillaries.
 E: Pores, membrane, filtration slits.
 S: 9, 11
@@ -35,7 +35,7 @@ E: No ADH → no aquaporins in the collecting duct.
 S: 20, 23
 
 Q: Indicate the ONLY correct answer regarding maximal ADH (severe dehydration):
-- The urine output is 15 mL/min | Without ADH.
+- The urine output is about 15 mL/min | Without ADH.
 - The urine output is 1 mL/min | Normal ADH.
 + The urine output is about 0.25 mL/min | About 375 mL a day.
 - The GFR falls to zero | No.
@@ -43,7 +43,7 @@ E: 119.75 of the 120 mL/min are reabsorbed.
 S: 22
 
 Q: Indicate the segment(s) of the nephron and its (their) role:
-+ Proximal convoluted tubule: reabsorption of ions, water and nutrients | Right.
++ Proximal tubule: reabsorption of nutrients | Right. In full: Proximal convoluted tubule: reabsorption of ions, water and nutrients.
 + Descending limb of Henle: exit of water through aquaporins | Right.
 - Ascending limb of Henle: exit of water without ions | Na⁺ and Cl⁻ leave, water stays.
 + Glomerulus: filtration of small solutes | Right.
@@ -60,7 +60,7 @@ E: 120 mL/min filtered, 119 reabsorbed, 1 excreted.
 S: 16
 
 Q: Indicate the change(s) which decrease(s) the glomerular filtration pressure:
-+ A fall of the hydrostatic pressure in the glomerular capillaries | The main force.
++ A fall of the capillary hydrostatic pressure | The main force. In full: A fall of the hydrostatic pressure in the glomerular capillaries.
 + An obstruction of the ureter by a stone | The pressure in the capsule rises.
 - A fall of the concentration of plasma proteins | The oncotic pressure falls: filtration increases.
 - A constriction of the efferent arteriole | It raises the pressure in the glomerulus.
@@ -77,8 +77,8 @@ S: 9, 10
 
 Q: Indicate the correct answer(s) regarding renal autoregulation:
 + It works without nerves or hormones | The nephron adjusts itself.
-+ It includes the myogenic mechanism and the tubuloglomerular feedback | Right.
-- It works at any arterial pressure, even 40 mmHg | About 70 to 175 mmHg.
++ It includes the tubuloglomerular feedback | Right. In full: It includes the myogenic mechanism and the tubuloglomerular feedback.
+- It works at any arterial pressure, even at 40 mmHg | About 70 to 175 mmHg.
 - Its main effector is the efferent arteriole | The afferent arteriole.
 E: The efferent arteriole is the target of angiotensin II.
 S: 3, 9
@@ -150,10 +150,10 @@ E: Reabsorption has a maximum, filtration does not.
 
 # CH R5b
 Q: Indicate the osmolarity (mOsm) reached by the fluid at the tip of the long loops of Henle:
-- About 100 | At the top of the ascending limb.
-- About 300 | At the entry of the loop.
+- About 100, as in very dilute urine | At the top of the ascending limb.
+- About 300, as in the plasma | At the entry of the loop.
 + About 1,200 to 1,400 | Water has left the descending limb.
-- About 5,000 | Never.
+- About 5,000, as in sea water | Never.
 E: 300 at the entry, 1,200 to 1,400 at the tip, 100 at the end of the ascending limb.
 S: 18, 21
 
@@ -177,7 +177,7 @@ Q: Indicate the correct answer(s) regarding the nephrons which concentrate the u
 + They are juxtamedullary nephrons | About 15% of the nephrons.
 + They have very long loops | Deep in the medulla.
 + They are surrounded by the vasa recta | Right.
-- They are the most numerous | Cortical nephrons are 85%.
+- They are the most numerous in the kidney | Cortical nephrons are 85%.
 E: Long loop + vasa recta = medullary gradient.
 
 # CH R6
@@ -209,6 +209,6 @@ Q: Indicate the ONLY WRONG answer regarding blood pH:
 - The normal value is between 7.35 and 7.45 | True.
 - A pH of 7.25 is an acidosis | True.
 - A pH above 7.8 is not compatible with life | True.
-+ The normal pH of urine is the same as that of blood | Urine: about 5 to 8.
++ The normal pH of urine is that of blood | Urine: about 5 to 8. In full: The normal pH of urine is the same as that of blood.
 E: The urine pH varies because the kidneys excrete the acids.
 S: 2, 4

@@ -79,3 +79,7 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - The slide numbers are the image numbers of the site (`slides/<deck>/<n>.webp`). In E7 they differ from the numbers in the summary (hidden slides).
 - Pictures: the ones of "Describe the picture" (`pics/pics.js`), shown without their name, as "the same sign in another person". The side in the text must match the side in the picture, and nothing written on the picture may give the diagnosis.
 - Marks: `S.vp[case] = {t, p: best, l: last, c: times}`, saved with the rest of the progress. The visit in progress is in sessionStorage. Test: `build/tests/patient.js`.
+
+# Options that do not give the answer away (23 Dec 2026)
+
+`build/check_options.py`: the right option must not be the longest by habit (its details go in the reason after the `|`), and Pr Covasa (`phy2`, `neu` and `mus`) has exactly one right option per question. `ai_build.py` and `td_build.py` stop on a question that breaks this; run the script alone to see the balance of the whole site. Write the four options with the same length and the same amount of detail: vary which one is the longest, and do not make the right one always the shortest either. Two class / exam questions of Pr Covasa with two right options (`pc13`, `pc16`) were changed to one directly in `data/phy2.js`; their note says so.

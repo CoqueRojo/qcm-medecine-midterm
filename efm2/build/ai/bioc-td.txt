@@ -9,7 +9,7 @@ PROF Pr F.Z. Lahlou
 APP
 Q: This biological analysis request form is incomplete. Which information is missing and must be written on it?
 FIG: slides/td/1-2.webp
-+ The tests requested, with the clinical information (pregnancy, treatment, infusion) | Slides 21–28: the clinician writes the clinical information so the result can be read correctly.
++ The tests requested, with the clinical information | Slides 21–28: the clinician writes the clinical information so the result can be read correctly. In full: The tests requested, with the clinical information (pregnancy, treatment, infusion).
 + The date and the time of sampling | Slide 23: the time matters (cortisol, nycthemeral rhythm); slide 54: trace the time of the sample.
 + The ward (service) and the stamp of the prescriber | Slide 51: no ward and no stamp is a non-conformity.
 - Nothing: name, ID number and physician are enough | The form has only identity data: the lab cannot interpret or trace the sample.
@@ -20,8 +20,8 @@ LS: 21, 28, 51
 Q: Why is a well-written prescription (analysis request form) useful?
 + It allows a correct interpretation of the results | Slide 21.
 + It avoids identity errors, which lead to the rejection of the sample | Slide 50: any identification error = sample rejected.
-+ It avoids a second sampling and a delay in the patient's care | Slides 51–52 and 59: non-conformities cost time and money.
-- It makes the pre-analytical phase easy to manage | Slide 16: the pre-analytical phase is complex.
++ It avoids a second sampling and a delay | Slides 51–52 and 59: non-conformities cost time and money. In full: It avoids a second sampling and a delay in the patient's care.
+- It makes the pre-analytical phase short and easy to manage | Slide 16: the pre-analytical phase is complex.
 E: The prescription is the first of the 5 steps of the pre-analytical phase (slides 17–21). No TD correction: answer from the lecture.
 KEY sl
 LS: 21, 50, 52
@@ -31,7 +31,7 @@ FIG: slides/td/1-3.webp
 + Sky blue cap: citrate tube, for haemostasis tests | Slide 44, tube 2.
 + Mauve (purple) cap: EDTA tube | Slide 44, tube 5.
 + Green cap: heparin tube | Slide 44, tube 4.
-- Red cap: tube with an anticoagulant | Slide 44, tube 1: red = dry tube without additive (serum).
+- Red cap: tube with an anticoagulant, for coagulation | Slide 44, tube 1: red = dry tube without additive (serum).
 E: Each tube holds its own additive; citrate and EDTA bind calcium, heparin blocks thrombin (beyond the slides). No TD correction: answer from slide 44.
 KEY sl
 LS: 44
@@ -48,7 +48,7 @@ LS: 43, 44
 Q: Examples of sampling errors:
 + A tourniquet too tight, or left more than 1 minute | Slides 41–42: results can rise by up to 10%.
 + Pouring blood from one tube into another | Slides 43 and 47.
-+ Not respecting the filling volume (citrate tube: 1 volume of citrate for 4 volumes of blood) | Slide 49.
++ Not filling the citrate tube up to its line | Slide 49. In full: Not respecting the filling volume (citrate tube: 1 volume of citrate for 4 volumes of blood).
 - Labelling the tubes right after the sampling | This is the right practice (slide 50).
 E: Methodology of blood sampling: tourniquet, tubes, compliance (slides 40–50). No TD correction.
 KEY sl
@@ -58,7 +58,7 @@ Q: The risk of a sampling error is:
 + A false result, so a wrong diagnosis or treatment | Slides 6 and 16: risks for the patient.
 + The rejection of the sample, a new sampling and a delay in care | Slides 50 and 59.
 + Useless extra tests and extra cost | Slides 16 and 59.
-- None: the laboratory can correct a damaged sample | A damaged sample gives a false result; it cannot be corrected.
+- None: the laboratory can always correct a damaged sample | A damaged sample gives a false result; it cannot be corrected.
 E: 68% of the errors in results come from the pre-analytical phase (slide 16). No TD correction.
 KEY sl
 LS: 16, 59
@@ -67,7 +67,7 @@ Q: Factors that make analysis results vary (variability factors):
 + The time of day of the sampling (cortisol, thyroid hormones) | Slides 23–24.
 + The posture of the patient and recent physical activity | Slides 30–33.
 + The length of the fast and the stress of the patient | Slides 34–36.
-- The day of the week of the analysis | Not a factor in the course.
+- The day of the week and the name of the laboratory | Not a factor in the course.
 E: Patient factors (slides 29–36) and clinical context: age, sex, pregnancy (slides 22–27). No TD correction.
 KEY sl
 LS: 22, 29
@@ -76,15 +76,15 @@ Q: Storage and transport conditions of the sample depend on:
 + The time between sampling and analysis (no more than 2 hours) | Slide 54: glucose falls, potassium and transaminases rise.
 + The temperature (keep at 4–8 °C if the analysis is delayed) | Slide 55.
 + The light, for bilirubin (protect the tube) | Slide 56.
-- Nothing about the tube position | Slide 54: tubes travel upright.
+- Nothing: a closed tube keeps the sample stable for days | Time, temperature and light all matter; tubes also travel upright (slide 54).
 E: Transport and storage of the sample (slides 53–56). No TD correction.
 KEY sl
 LS: 54, 55, 56
 
 CASE 1 | A 65-year-old woman has been taking a thiazide diuretic for a while. To check her blood potassium, the doctor takes a venous blood sample, then leaves it in his car until the next day, when he brings it to the lab. Results: urea 11.8 mmol/L (3–7.5), sodium 130 mmol/L (135–145), potassium 6.7 mmol/L (3.5–5).
 Q: Why did the biochemist call the doctor immediately after the analysis?
-+ Potassium above 6.5 mmol/L can threaten life: it is a critical value | Kidney lecture C8, slide 9: above 6.5 mmol/L the vital prognosis is involved.
-+ The sample waited much more than 2 hours: potassium leaks out of the blood cells, so the result may be falsely high | Slides 54–55: potassium rises with time and with heat.
++ Potassium above 6.5 mmol/L is a critical value | Kidney lecture C8, slide 9: above 6.5 mmol/L the vital prognosis is involved. In full: Potassium above 6.5 mmol/L can threaten life: it is a critical value.
++ The sample waited more than 2 hours, so the value may be false | Slides 54–55: potassium rises with time and with heat. In full: The sample waited much more than 2 hours: potassium leaks out of the blood cells, so the result may be falsely high.
 + A thiazide diuretic usually lowers potassium: a high value does not fit the patient | Beyond the slides: thiazides make the kidney lose potassium.
 - The result is reliable: treat the hyperkalaemia without a new sample | The sample is not compliant (time, heat): check with a new sample first.
 E: Two reasons together: a dangerous value AND a sample that is not reliable. No TD correction: answer from the lectures, marked ⚠.
@@ -94,8 +94,8 @@ LS: 54, 55
 
 Q: What should be done now?
 + Take a new sample and analyse it within 2 hours | Slide 54.
-+ If the analysis must wait, keep the tube at 4–8 °C, not in a hot car | Slide 55.
-+ Write the time of sampling and the diuretic treatment on the request | Slides 21–23: clinical information and time.
++ If the analysis must wait, keep the tube at 4–8 °C | Slide 55. In full: If the analysis must wait, keep the tube at 4–8 °C, not in a hot car.
++ Write the time of sampling on the request | Slides 21–23: clinical information and time. In full: Write the time of sampling and the diuretic treatment on the request.
 - Measure the potassium again on the same tube | The same tube gives the same false value.
 E: A non-compliant sample is taken again; the lab and the clinician talk to each other (slide 7). No TD correction.
 KEY warn
@@ -115,7 +115,7 @@ Q: The sampling equipment:
 + Must have a CE marking | Slide 38: conformity marking (CE, or FDA in the USA).
 + Its use requires respecting the conditions and limits of use | Slide 39: written on the leaflet (expiry date...).
 - Has no required standard for its use | Slide 39: standard EN/MN 14820.
-- Is made of "multi-use containers" | Slide 39: single-use equipment.
+- Is made of containers that can be washed and used again | Slide 39: single-use equipment.
 E: In vitro diagnostic medical devices: marking, standard, conditions of use (slides 38–39). No TD correction.
 KEY sl
 LS: 38, 39
@@ -134,7 +134,7 @@ PROF Pr F.Z. Lahlou
 
 CASE 1 | A 50-year-old woman going through menopause has low blood pressure, weight gain, sensitivity to cold and constipation. Blood tests: total cholesterol 400 mg/dL (200–239). FT3 1 pmol/L (3–9), FT4 5 pmol/L (9–25), us-TSH 0.1 µUI/mL (0.3–6).
 Q: Which pathology does this blood assessment suggest?
-+ Central hypothyroidism (pituitary or hypothalamic) | FT4 low AND TSH low: the centre does not drive the thyroid.
++ Central hypothyroidism | FT4 low AND TSH low: the centre does not drive the thyroid. In full: Central hypothyroidism (pituitary or hypothalamic).
 - Primary (peripheral) hypothyroidism | Then the feedback would make TSH HIGH.
 - Peripheral hyperthyroidism | FT4 would be high.
 - Graves' disease | It is a hyperthyroidism: FT4 high.
@@ -145,7 +145,7 @@ LS: 27, 35, 36
 
 Q: The cause of the hypercholesterolaemia is:
 + A lower basal metabolic rate | TD correction.
-+ Acetyl-CoA is less used in the Krebs cycle and, in excess, goes to cholesterol synthesis | TD correction.
++ An excess of acetyl-CoA that goes to cholesterol synthesis | TD correction. In full: Acetyl-CoA is less used in the Krebs cycle and, in excess, goes to cholesterol synthesis.
 - Thyroid hormones block the intestinal absorption of cholesterol | Not in the TD or the course.
 - Menopause alone | The TD explains it by the hypothyroidism.
 E: Thyroid hormones speed up metabolism (slide 24); when they are missing, acetyl-CoA piles up and makes cholesterol.
@@ -174,10 +174,10 @@ TS: 6
 LS: 26, 30
 
 Q: Explain the symptoms by the metabolic changes:
-+ Heat intolerance: excess thyroid hormones uncouple oxidative phosphorylation, so energy is lost as heat instead of being stored as ATP | TD correction.
++ Heat intolerance: energy is lost as heat, not stored as ATP | TD correction. In full: Heat intolerance: excess thyroid hormones uncouple oxidative phosphorylation, so energy is lost as heat instead of being stored as ATP.
 + Tachycardia: more pulse, systolic pressure and O2 consumption | TD correction; slide 23.
 + Proptosis: contraction of the muscles around the orbit | TD correction; slide 26.
-- Weight loss: decreased lipolysis | Lipolysis INCREASES (slide 24).
+- Weight loss: decreased lipolysis with a normal appetite | Lipolysis INCREASES (slide 24).
 E: Hyperthyroidism = hypermetabolism + nervous hyperexcitability (slide 26).
 PC: Thermophobia: excess thyroid hormones uncouple oxidative phosphorylation; the energy is not stored as ATP but released as heat. Tachycardia: increased pulse, systolic pressure, O2 consumption. Exophthalmos: contraction of the muscles around the orbit. Weight loss: increased lipolysis.
 TS: 6
@@ -185,7 +185,7 @@ LS: 24, 26
 
 Q: Other signs of this patient:
 + Goitre: overactive synthesis in the thyroid (colloid hypertrophy) | TD correction.
-+ Tremor: thyroid hormones stimulate the central and peripheral nervous system (irritability) | TD correction.
++ Tremor: stimulation of the nervous system | TD correction. In full: Tremor: thyroid hormones stimulate the central and peripheral nervous system (irritability).
 + Physical fatigue: lack of energy (ATP) formation | TD correction.
 - Sweating: a direct effect of the low TSH on sweat glands | It is thermoregulation, to get rid of the extra heat.
 E: Each sign comes from too much hormone action. BMI = 49 / 1.65² ≈ 18 kg/m²: thin.
@@ -205,19 +205,19 @@ TS: 8
 LS: 36
 
 Q: The diagnosis is:
-+ Congenital (peripheral) hypothyroidism, from agenesis or ectopia of the thyroid | TD correction; slide 35.
++ Congenital peripheral hypothyroidism | TD correction; slide 35. In full: Congenital (peripheral) hypothyroidism, from agenesis or ectopia of the thyroid.
 - Central hypothyroidism from a pituitary tumour | TSH is high, so the problem is in the thyroid.
 - Graves' disease | Hyperthyroidism.
-- Iodine excess | Not the cause given in the TD.
+- Iodine excess during the pregnancy | Not the cause given in the TD.
 E: Congenital hypothyroidism starts in fetal life: cretinism and dwarfism (slide 35).
 PC: Congenital hypothyroidism (peripheral: due to agenesis or ectopia of the thyroid), responsible for cretinism and disharmonious dwarfism.
 TS: 8
 LS: 35
 
 Q: Explain the growth delay and the mental delay:
-+ Thyroid hormones activate the transcription of GH, which forms the growth plate | TD correction.
-+ Thyroid hormones mature the bone by activating its mineralisation | TD correction; slide 23.
-+ They act on the brain from fetal life (neurons, maturation) and on nerves (myelination, connections) | TD correction.
++ Thyroid hormones activate the transcription of GH | TD correction. In full: Thyroid hormones activate the transcription of GH, which forms the growth plate.
++ Thyroid hormones activate the mineralisation of bone | TD correction; slide 23.
++ They act on the maturation of the brain from fetal life | TD correction. In full: They act on the brain from fetal life (neurons, maturation) and on nerves (myelination, connections).
 - Thyroid hormones block GH, so their lack speeds growth | They act in synergy with GH (slide 23).
 E: Dwarfism = GH + bone mineralisation; cretinism = brain and nerve maturation.
 PC: Dwarfism: thyroid hormones activate the transcription of GH, responsible for the formation of the growth plate, and act on bone maturation by activating its mineralisation. Cretinism: they act on the central nervous system (from fetal age, formation of neurons and maturation of the brain) and the peripheral one (myelination and connections).
@@ -237,7 +237,7 @@ LS: 36
 
 MORE: Results: FT4 89 pg/mL (6.5–20); us-TSH < 0.02 mU/L.
 Q: Your diagnosis:
-+ Peripheral (primary) hyperthyroidism | FT4 very high, TSH collapsed.
++ Peripheral hyperthyroidism | FT4 very high, TSH collapsed. In full: Peripheral (primary) hyperthyroidism.
 - Central hyperthyroidism | TSH would be high.
 - Hypothyroidism | FT4 is high.
 - A normal thyroid check | Both results are abnormal.
@@ -270,15 +270,15 @@ Q: The contributing factors of this pathology are:
 + Female sex and a recent childbirth | TD correction.
 + Smoking | TD correction.
 + An autoimmune background (vitiligo) | TD correction.
-- Her blood pressure of 13/8 | Not a factor.
+- Her blood pressure of 13/8 at rest | Not a factor.
 E: Graves' disease is autoimmune and more frequent in women (slide 30).
 PC: Female gender, smoking, autoimmune context (vitiligo), recent childbirth.
 TS: 10
 
 Q: What do you think of her urticaria?
 + It may be of allergic origin | TD correction.
-+ It can also be a rare sign of hyperthyroidism | TD correction.
-- It proves Hashimoto's thyroiditis | Not linked in the TD.
++ It can be a rare sign of hyperthyroidism | TD correction.
+- It proves an autoimmune Hashimoto's thyroiditis | Not linked in the TD.
 - It rules out Graves' disease | No.
 E: Two possible readings, given in the TD correction.
 PC: Possible allergy origin but also a rare sign of hyperthyroidism.
@@ -299,7 +299,7 @@ MORE: After 18 months of amiodarone: tired for 3 months, lost 4 kg, no appetite;
 Q: This new assessment shows:
 + A peripheral hyperthyroidism | FT4 high, TSH collapsed.
 + An iatrogenic cause: the iodine of amiodarone | Slide 32.
-- A central hyperthyroidism | TSH would be high.
+- A central hyperthyroidism (pituitary) | TSH would be high.
 - A hypothyroidism | FT4 is high.
 E: Iatrogenic hyperthyroidism from an iodine-containing drug (slide 32).
 PC: Amiodarone risks dysthyroidism (hyper or hypo) as a side effect.
@@ -317,7 +317,7 @@ TS: 12
 
 APP
 Q: Concerning the iodides circulating in the blood:
-+ They are oxidised in the thyrocyte by the enzyme thyroid peroxidase | Slide 6.
++ They are oxidised in the thyrocyte by an enzyme | Slide 6. In full: They are oxidised in the thyrocyte by the enzyme thyroid peroxidase.
 + They are transformed in the thyrocyte into active organic iodine | Slide 6: oxidised to active iodine (I2) at the top of the cell.
 - They are not provided by food | Slide 6: iodine is provided by food.
 - They enter the follicular cells by passive transport | Slide 6: ACTIVE transport (30 times more iodine inside).
@@ -403,7 +403,7 @@ LS: 59
 
 Q: The biological cause of the hyperpigmentation:
 + Low cortisol removes the feedback, so ACTH rises | TD correction.
-+ ACTH comes from the same precursor (POMC) as α-MSH, the melanocyte-stimulating hormone | TD correction; POMC diagram.
++ ACTH comes from the same precursor as α-MSH | TD correction; POMC diagram. In full: ACTH comes from the same precursor (POMC) as α-MSH, the melanocyte-stimulating hormone.
 - Low aldosterone darkens the skin | Not the mechanism.
 - High cortisol stimulates the melanocytes | Cortisol is low.
 E: POMC is cut into ACTH and α-MSH: more ACTH means more MSH, so more melanin.
@@ -412,9 +412,9 @@ TS: 8, 9
 
 CASE 3 | A 15-year-old girl consults for amenorrhoea (no periods) and hirsutism. Her mother reports enlarged external genitalia. Abdominal ultrasound: the uterus is in place.
 Q: Which pathology is it?
-+ A congenital disease: virilising adrenal tumour or adrenogenital syndrome | TD correction.
++ It is a congenital disease of the adrenal gland | TD correction. In full: A congenital disease: virilising adrenal tumour or adrenogenital syndrome.
 + It is caused by a lack of 21-hydroxylase | TD correction: this enzyme makes glucocorticoids and mineralocorticoids.
-- It is caused by a lack of aromatase | Not in the TD.
+- It is caused by a lack of aromatase in the ovary | Not in the TD.
 - An ovarian tumour secreting oestrogens | Androgens are in excess, not oestrogens.
 E: 21-hydroxylase deficiency = congenital adrenal hyperplasia: ambiguous genitalia at birth, then amenorrhoea and hirsutism (lecture slides 28–29).
 PC: It is a congenital disease: virilising tumour of the adrenal gland or atypical adrenogenital syndrome. The cause is the lack of 21-hydroxylase, which acts in the biosynthesis of glucocorticoids and mineralocorticoids. Aldosterone and cortisol: collapsed.
@@ -422,9 +422,9 @@ TS: 12, 13
 LS: 28, 29
 
 Q: Which biological assay diagnoses the disease?
-+ 17-hydroxyprogesterone (17-OHP), abnormally high | TD correction: precursors pile up upstream of the block.
-+ Genetic analysis of the 21-hydroxylase gene confirms it | TD correction.
-- DHEA, which is low | Adrenal androgens are HIGH.
++ 17-hydroxyprogesterone, which is high | TD correction: precursors pile up upstream of the block. In full: 17-hydroxyprogesterone (17-OHP), abnormally high.
++ Analysis of the 21-hydroxylase gene | TD correction. In full: Genetic analysis of the 21-hydroxylase gene confirms it.
+- DHEA, which is low in this disease | Adrenal androgens are HIGH.
 - Cortisol, which is high | Cortisol is collapsed.
 E: Look for the precursor just before the missing enzyme (diagram: 17-OH progesterone → 21-hydroxylase → 11-deoxycortisol).
 PC: The dosage of the precursor 17-hydroxyprogesterone (17-OHP) diagnoses the disease (accumulation of precursors upstream of the obstacle). If 17-OHP is abnormally high, the diagnosis is strongly suspected; genetic analysis of the 21-hydroxylase gene confirms it.
@@ -432,9 +432,9 @@ TS: 12, 13
 LS: 27
 
 Q: The biochemical mechanisms of the main symptoms:
-+ Without cortisol, ACTH rises and keeps stimulating the adrenal: the cortex grows (hyperplasia) | TD correction.
-+ The blocked pathways send the precursors to too much adrenal androgen | TD correction.
-- Androgens give a negative feedback on ACTH | Androgens feed back only on FSH and LH.
++ Without cortisol, ACTH rises and the adrenal cortex grows | TD correction. In full: Without cortisol, ACTH rises and keeps stimulating the adrenal: the cortex grows (hyperplasia).
++ The precursors are sent to the making of androgens | TD correction. In full: The blocked pathways send the precursors to too much adrenal androgen.
+- Androgens give a strong negative feedback on ACTH | Androgens feed back only on FSH and LH.
 - Too much aldosterone causes the hirsutism | Aldosterone is collapsed.
 E: Block + no feedback = more ACTH = more precursors = more androgens (lecture slide 28).
 PC: As androgens exert their feedback only on FSH and LH, ACTH increases and continuously stimulates the adrenal gland to remedy the hypocorticism, hence the hypertrophy of the adrenal cortex. Because of the block in mineralocorticoid and glucocorticoid synthesis, the pathway is directed towards an exaggerated synthesis of adrenal androgens.
@@ -443,8 +443,8 @@ LS: 28
 
 Q: What advice will you give to the mother?
 + The disease is inherited: families at risk must be identified | Lecture slide 29.
-+ In a future pregnancy, corticosteroid therapy started before the 6th week of amenorrhoea prevents very high androgen levels | Lecture slide 29.
-- Nothing can be done before birth | Slide 29 says the opposite.
++ Early corticosteroid therapy is possible in a future pregnancy | Lecture slide 29. In full: In a future pregnancy, corticosteroid therapy started before the 6th week of amenorrhoea prevents very high androgen levels.
+- Nothing can be done before the birth of the next child | Slide 29 says the opposite.
 - The other children cannot be affected | It is inherited: they may be.
 E: The TD gives no correction for this question: answer from the lecture (slide 29).
 KEY sl
@@ -452,18 +452,18 @@ LS: 29
 
 CASE 4 | After a kidney transplant, a patient receives corticosteroids.
 Q: Explain why:
-+ Low-dose corticosteroids, for life, act as immunosuppressants so the graft is not rejected | TD correction.
-+ They reduce the lymphoid tissue (death of lymphocytes), so fewer plasma cells and fewer antibodies | TD correction.
++ Low-dose corticosteroids act as immunosuppressants | TD correction. In full: Low-dose corticosteroids, for life, act as immunosuppressants so the graft is not rejected.
++ They reduce the lymphoid tissue and the antibodies | TD correction. In full: They reduce the lymphoid tissue (death of lymphocytes), so fewer plasma cells and fewer antibodies.
 - They lower blood glucose | They raise it.
-- They increase antibody production | They decrease it.
+- They increase the production of antibodies by plasma cells | They decrease it.
 E: The anti-immune action of glucocorticoids protects the graft.
 PC: After an organ transplant, the patient must receive low-dose corticosteroids (immunosuppressants) for life so as not to reject the graft. Glucocorticoids decrease the lymphoid tissue, very sensitive to the decrease in glucose consumption (death of lymphocytes), and thus decrease the number of plasma cells and the production of antibodies.
 TS: 15
 
 Q: Glucocorticoids are hyperglycaemic (hence their name) because they:
-+ Make glucose in the liver from proteins (neoglucogenesis) | TD correction.
++ Make glucose in the liver from proteins | TD correction. In full: Make glucose in the liver from proteins (neoglucogenesis).
 + Lower glucose uptake by peripheral tissues | TD correction.
-- Mainly increase insulin secretion | Not the mechanism.
+- Mainly increase the secretion of insulin | Not the mechanism.
 - Have no effect on blood glucose | They raise it: watch the glucose under corticosteroids.
 E: More glucose made, less glucose used.
 PC: Glucocorticoids have a hyperglycaemic action, by increasing glucose production (formation of glucose in the liver at the expense of proteins: neoglucogenesis) and by decreasing glucose uptake by peripheral tissues.
@@ -472,19 +472,19 @@ TS: 15
 CASE 5 | The mammogram of a 35-year-old woman shows a tumour in the right breast. A biopsy is done to find the cause. One treatment of breast carcinoma was oophorectomy (removal of the ovaries).
 CH C5b
 Q: The biochemical bases of this treatment:
-+ It removes the ovarian oestrogens that stimulate the tumour cells | TD correction.
-+ About 70% of breast cancers have oestrogen receptors: they are hormone-dependent | TD correction.
++ It removes the oestrogens that stimulate the tumour | TD correction. In full: It removes the ovarian oestrogens that stimulate the tumour cells.
++ Most breast cancers are hormone-dependent | TD correction. In full: About 70% of breast cancers have oestrogen receptors: they are hormone-dependent.
 + The biopsy looks for oestrogen receptors in the tumour | TD correction.
-- Oophorectomy is the treatment used most today | TD correction: no longer used, because it is traumatic.
+- Oophorectomy is the treatment used most often today | TD correction: no longer used, because it is traumatic.
 E: A hormone-dependent tumour grows with oestrogen; remove or block the oestrogen.
 PC: Oophorectomy reduces the stimulation of breast tumour cells by ovarian estrogen. About 70% of breast cancers have estrogen receptors: they are hormone-dependent. The biopsy searches for estrogen receptors in the tumour. Today oophorectomy is no longer used because it is traumatic.
 TS: 17
 
 Q: Oestrogen after menopause and the drugs against it:
-+ After menopause, a small amount of oestrogen is still made by the enzyme aromatase | TD correction; lecture slide 38: fat cells take over.
++ Aromatase still makes some oestrogen after menopause | TD correction; lecture slide 38: fat cells take over. In full: After menopause, a small amount of oestrogen is still made by the enzyme aromatase.
 + Anti-aromatases block the making of oestrogens from androgens | TD correction.
 + SERMs bind the oestrogen receptors and stop them working | TD correction.
-- LH-RH analogues increase FSH and LH | They block FSH-LH: artificial menopause.
+- LH-RH analogues give a lasting increase of FSH and LH | They block FSH-LH: artificial menopause.
 E: Hormone therapy opposes the effects of oestrogen (TD slide 18).
 PC: After menopause, the ovaries stop producing estrogen, but the body continues to make a small amount through an enzyme called aromatase. Anti-estrogen drugs: SERMs (attach to estrogen receptors and prevent them from working) and anti-aromatases (prevent the production of estrogens from androgens by blocking aromatase).
 TS: 17, 18
@@ -493,8 +493,8 @@ LS: 38
 Q: Other hormone treatments of breast cancer:
 + Progestins | TD correction.
 + Androgens (e.g. testosterone) | TD correction.
-+ LH-RH analogues: they block FSH-LH and give an artificial menopause (ovarian rest) | TD correction (e.g. Decapeptil, 1 injection a month).
-- Oestrogen supplements | They would feed the tumour.
++ LH-RH analogues | TD correction (e.g. Decapeptil, 1 injection a month). In full: LH-RH analogues: they block FSH-LH and give an artificial menopause (ovarian rest).
+- Oestrogens, at a low dose | They would feed the tumour.
 E: Drugs with a negative feedback on the hypothalamus and pituitary, and anti-oestrogens (TD slide 18).
 PC: Drugs exerting a negative feedback on the hypothalamus and FSH-LH (pituitary): progestins, androgens (e.g. testosterone). LH-RH analogues bind the pituitary LH-RH receptor and prevent the formation of FSH-LH, leading to an artificial menopause (ovarian rest).
 TS: 18
@@ -553,9 +553,9 @@ LS: 19, 20
 
 Q: When should a serum PEP be done?
 + An unexplained rise of the sedimentation rate | TD slide 4.
-+ Recurrent bacterial infections (immune deficiency suspected) | TD slide 4: hypogammaglobulinaemia.
-+ Bone pain or hypercalcaemia (myeloma suspected) | TD slide 4: monoclonal gammopathy.
-- To check the blood glucose | Not an indication.
++ Recurrent bacterial infections | TD slide 4: hypogammaglobulinaemia. In full: Recurrent bacterial infections (immune deficiency suspected).
++ Bone pain or hypercalcaemia | TD slide 4: monoclonal gammopathy. In full: Bone pain or hypercalcaemia (myeloma suspected).
+- The follow-up of a high blood glucose | Not an indication.
 E: Also: high blood protein, suspected inflammation, suspected cirrhosis (TD slide 4 = lecture slide 30).
 PC: 1) High level of protein in the blood. 2) Unexplained increase in sedimentation rate. 3) Recurrent infections, in particular bacterial. 4) Bone pain or hypercalcaemia (multiple myeloma). 5) Suspected inflammatory syndrome. 6) Suspected cirrhosis.
 TS: 4
@@ -564,8 +564,8 @@ LS: 30
 CASE 1 | Mr B, 72, is hospitalised in gastroenterology for pallor, fatigue, abdominal pain, diarrhoea and vomiting. A serum protein electrophoresis is done (graph 1, normal profile beside it).
 Q: Direction of the electrophoretic migration on this profile:
 FIG: img/td/td4-c1.webp
-+ At pH 8.6 serum proteins are negatively charged and migrate toward the anode (+) | Lecture slides 6 and 9.
-+ Albumin migrates the fastest: its peak is the farthest toward the anode (the big peak on the left) | Lecture slide 13.
++ At pH 8.6 serum proteins migrate toward the anode (+) | Lecture slides 6 and 9. In full: At pH 8.6 serum proteins are negatively charged and migrate toward the anode (+).
++ Albumin is the big peak, the farthest toward the anode | Lecture slide 13. In full: Albumin migrates the fastest: its peak is the farthest toward the anode (the big peak on the left).
 - Gamma-globulins migrate the farthest toward the anode | They are the slowest, at the other end.
 - Proteins migrate toward the cathode (−) | They are anions.
 E: Read a profile from the anode: albumin, α1, α2, β1, β2, γ. The TD has no correction for this question (nor for "which support": agarose gel is the most used, capillary electrophoresis is the new technique, lecture slides 8 and 12).
@@ -584,8 +584,8 @@ TS: 6, 3
 
 Q: Which proteins can be disturbed?
 + Transferrin (it migrates in β1) | TD correction.
-+ Complement C3 and C4 (they migrate in β2) | TD correction.
-- Haptoglobin | It migrates in α2.
++ Complement C3 and C4 (β2) | TD correction. In full: Complement C3 and C4 (they migrate in β2).
+- Haptoglobin (it migrates in α2) | It migrates in α2.
 - IgG | They migrate in γ.
 E: Know which protein lives in which fraction (TD slide 3).
 PC: Elevation of β1, probably related to an anomaly of iron metabolism (by elevation of transferrin). In β2 migrate complement C3 and C4.
@@ -595,8 +595,8 @@ LS: 25
 Q: Which analyses should be proposed first?
 + Transferrin | TD correction.
 + Ferritin | TD correction: with transferrin, it explores iron.
-+ C3 and C4 fractions of complement | TD correction.
-- Immunotyping | There is no monoclonal peak.
++ Complement C3 and C4 | TD correction. In full: C3 and C4 fractions of complement.
+- Immunotyping of the serum | There is no monoclonal peak.
 E: Each abnormal fraction leads to the assay of its own proteins.
 P: The TD had 6 options: free light chains and haptoglobin (not proposed in the correction) are left out here.
 PC: We recommend the dosage of ferritin and transferrin. Decrease in the β2-globulin fraction: recommended dosage of the C3 and C4 fractions of complement.
@@ -605,9 +605,9 @@ TS: 6
 CASE 2 | Mr Z, 49, consults for fatigue and abdominal pain. The abdominal exam finds a large spleen (splenomegaly). A serum protein electrophoresis is done (graph 2).
 Q: Interpret this profile:
 FIG: img/td/td4-g2.webp
-+ The α2-globulin fraction is decreased (arrow) | TD correction: it leads to the haptoglobin assay.
++ The α2-globulin fraction is decreased | TD correction: it leads to the haptoglobin assay.
 - The α2-globulin fraction is increased | It is low on the graph.
-- A monoclonal peak in the gamma zone | No.
+- A monoclonal peak is present in the gamma zone | No.
 - Albumin is collapsed | The albumin peak is normal.
 E: A low α2 points to intravascular haemolysis (low haptoglobin) or a general protein loss (lecture slide 24).
 PC: In α2 migrate α2-macroglobulin and haptoglobin.
@@ -637,7 +637,7 @@ MORE: Haptoglobin < 0.1 g/L (reference 0.3–2.0).
 Q: Which diagnosis does this result suggest?
 + Intravascular haemolysis | TD correction: haptoglobin binds the free haemoglobin and is used up.
 - Nephrotic syndrome | α2 would rise (α2-macroglobulin).
-- Acute inflammation | Haptoglobin would rise.
+- Acute inflammatory syndrome | Haptoglobin would rise.
 - Multiple myeloma | No monoclonal peak.
 E: Collapsed haptoglobin = intravascular haemolysis (lecture slide 24).
 PC: The haptoglobin is < 0.1 g/L (ref. value 0.3–2.0), indicating intravascular haemolysis.
@@ -647,9 +647,9 @@ LS: 24
 CASE 3 | Mr MS, 31, is hospitalised in the infectious diseases department for the follow-up of a disseminated tuberculosis. A serum protein electrophoresis is done (graph 3).
 Q: Interpret this profile:
 FIG: img/td/td4-g3.webp
-+ A narrow extra peak (arrow) that can be CRP: it becomes visible when CRP reaches about 100–150 mg/L | TD correction; lecture slide 18.
-+ It fits a strong inflammatory and infectious process (the tuberculosis) | Lecture slide 18.
-- It proves a multiple myeloma | A narrow peak may also be a malignant haemopathy, but here CRP comes first; it must be checked, not assumed.
++ A narrow extra peak (arrow) that can be CRP | TD correction; lecture slide 18. In full: A narrow extra peak (arrow) that can be CRP: it becomes visible when CRP reaches about 100–150 mg/L.
++ It fits a strong inflammatory process | Lecture slide 18. In full: It fits a strong inflammatory and infectious process (the tuberculosis).
+- It proves a multiple myeloma of IgG type | A narrow peak may also be a malignant haemopathy, but here CRP comes first; it must be checked, not assumed.
 - The profile is normal | There is an extra peak.
 E: An inflammatory peak must disappear when the inflammation goes; if it stays, think of a monoclonal Ig (lecture slide 18).
 PC: CRP: visible from 100–150 mg/L at the level of the gamma-globulin fraction. DO NOT DEPRIVE THE IMMUNOGLOBULINS ASSAY!
@@ -657,9 +657,9 @@ TS: 10
 LS: 18
 
 Q: Which analyses should be proposed first?
-+ C-reactive protein (CRP) | TD correction.
++ C-reactive protein | TD correction. In full: C-reactive protein (CRP).
 + Immunotyping | TD correction: "do not deprive the immunoglobulins assay".
-- Orosomucoid | An inflammation protein of α1, but not the one the TD asks first.
+- Orosomucoid (α1) | An inflammation protein of α1, but not the one the TD asks first.
 - Haptoglobin | Not the first test here.
 E: Confirm the CRP, and type the immunoglobulins so a monoclonal peak is not missed.
 P: The TD had 5 options: α2-macroglobulin is left out here.
@@ -673,8 +673,8 @@ CASE 4 | A 50-year-old man consults for ascites and spider angiomas. He has a lo
 Q: Interpret this profile:
 FIG: img/td/td4-g4.webp
 + Hypoalbuminaemia | TD correction: the albumin peak is low.
-+ A β-γ block: no valley between β and γ | TD correction.
-- A narrow monoclonal peak | The γ rise is wide (polyclonal).
++ A β-γ block, without any valley | TD correction.
+- A narrow monoclonal peak in γ | The γ rise is wide (polyclonal).
 - An isolated rise of α2 | Not the main sign here.
 E: Low albumin + β-γ block = cirrhosis (lecture slide 25).
 PC: Hypoalbuminaemia, β-γ block.
@@ -683,9 +683,9 @@ LS: 22, 25
 
 Q: Which proteins are disturbed?
 + Albumin, less made by the sick liver | Lecture slide 22: insufficient hepatic synthesis in cirrhosis.
-+ Polyclonal IgA, which fill the valley between β and γ | Lecture slide 25.
++ Polyclonal IgA, between β and γ | Lecture slide 25. In full: Polyclonal IgA, which fill the valley between β and γ.
 - A monoclonal IgG | It would give a narrow peak.
-- Haptoglobin only | Not the cause of the block.
+- Haptoglobin only, in the α2 zone | Not the cause of the block.
 E: The block is made by many clones of plasma cells (polyclonal IgA) against the fibrous liver tissue (slide 25).
 PC: Hypoalbuminaemia, β-γ block.
 TS: 12
@@ -703,20 +703,20 @@ TS: 12
 CASE 5 | A 65-year-old woman has acute low back pain and insomnia, with a half-belt radiation. She has a history of osteoarthritis with old lumbar pain, worse for 3 months, with pain in the ribs and the whole spine. A serum protein electrophoresis is done.
 Q: Interpret this profile:
 FIG: img/td/td4-g5.webp
-+ A clear, narrow peak in the gamma-globulins: a monoclonal component | TD correction.
-+ The other (polyclonal) immunoglobulins are decreased | TD correction.
-- A β-γ block | No, the peak is narrow and the rest of γ is low.
-- A wide dome-shaped (polyclonal) rise of γ | That is infection; here the base is narrow.
++ A narrow peak in the gamma-globulins | TD correction. In full: A clear, narrow peak in the gamma-globulins: a monoclonal component.
++ The other immunoglobulins are decreased | TD correction. In full: The other (polyclonal) immunoglobulins are decreased.
+- A β-γ block, without any valley | No, the peak is narrow and the rest of γ is low.
+- A wide dome-shaped rise of γ globulins | That is infection; here the base is narrow.
 E: Narrow-based peak = one clone of plasma cells = monoclonal gammopathy (lecture slide 27).
 PC: Presence of a clear peak in gamma-globulins. Decrease in polyclonal immunoglobulins. Monoclonal component.
 TS: 14
 LS: 27
 
 Q: Which diagnoses do you suggest?
-+ Multiple myeloma, if the monoclonal Ig is IgG, IgA, or light chains alone | TD correction; bone pain fits.
-+ Waldenström disease or non-Hodgkin lymphoma, if it is IgM | TD correction.
++ Multiple myeloma | TD correction; bone pain fits. In full: Multiple myeloma, if the monoclonal Ig is IgG, IgA, or light chains alone.
++ Waldenström disease, if it is IgM | TD correction. In full: Waldenström disease or non-Hodgkin lymphoma, if it is IgM.
 - Liver cirrhosis | β-γ block expected.
-- Nephrotic syndrome | Low γ and high α2 expected.
+- Nephrotic syndrome, with a protein loss | Low γ and high α2 expected.
 E: The isotype of the monoclonal Ig gives the disease, so it must be typed.
 PC: Monoclonal Ig isotype: IgG, IgA, light chains alone: myeloma. IgM: Waldenström disease or non-Hodgkin lymphoma.
 TS: 14
@@ -724,7 +724,7 @@ LS: 27, 29
 
 Q: Which analysis should be proposed next?
 + Immunofixation (immunotyping) of the monoclonal immunoglobulin | Lecture slide 28.
-+ It identifies the heavy chain (G, A, M) and the light chain (kappa, lambda) | Lecture slide 28: 6 lanes on the same gel.
++ A test that identifies the heavy and light chains | Lecture slide 28: 6 lanes on the same gel. In full: It identifies the heavy chain (G, A, M) and the light chain (kappa, lambda).
 - PEP alone is enough to name the immunoglobulin type | Slide 28: it is not.
 - Transferrin | Not linked.
 E: The TD gives no answer for this question: answer from the lecture (slides 28–29).
@@ -736,10 +736,10 @@ PROF Pr N. Kamal / Pr F.Z. Lahlou
 
 APP
 Q: The lipid profile (exploration of a lipid anomaly), sampling and calculation:
-+ Sample after at least 12 hours of fasting and 15 minutes of rest | TD slide 3; lecture slide 24.
-+ Friedewald: LDL = total cholesterol − HDL − TG/5 (in g/L; TG/2.2 in mmol/L) | TD slide 3.
-+ Friedewald can be used only if triglycerides are below 3.5 g/L (4 mmol/L) | TD slide 3; lecture slide 26.
-- A haemolysed sample is fine for lipids | TD slide 3: avoid haemolysis.
++ Sample after at least 12 hours of fasting | TD slide 3; lecture slide 24. In full: Sample after at least 12 hours of fasting and 15 minutes of rest.
++ Friedewald: LDL = total cholesterol − HDL − TG/5 (in g/L) | TD slide 3. In full: Friedewald: LDL = total cholesterol − HDL − TG/5 (in g/L; TG/2.2 in mmol/L).
++ Friedewald is valid only if TG are below 3.5 g/L | TD slide 3; lecture slide 26. In full: Friedewald can be used only if triglycerides are below 3.5 g/L (4 mmol/L).
+- A haemolysed sample is fine for the lipids of the serum | TD slide 3: avoid haemolysis.
 E: Normal values: TG 0.5–1.5 g/L, total cholesterol 1.50–2 g/L, HDL 0.35–0.65 g/L, LDL 0.7–1.6 g/L (TD slide 2).
 PC: Normal range: TG 0.5–1.5 g/L; TC 1.50–2 g/L; HDL-C 0.35–0.65 g/L; LDL-C 0.7–1.6 g/L. Friedewald's formula: LDL = TC − HDL − TG/5 in g/L (TG/2.2 in mmol/L); TG must be less than 4 mmol/L (3.5 g/L). Sample after a fast of at least 12 hours, rest of at least 15 minutes, dry or heparinised tube, avoid haemolysis.
 TS: 2, 3
@@ -748,9 +748,9 @@ LS: 24, 26
 CASE 1 | A 49-year-old patient comes for a routine check-up. No symptoms, sedentary. Smokes 20 cigarettes a day. No family history. Weight 85 kg, height 170 cm, waist 93 cm, BP 135/70, pulses felt. Biology: fasting glucose 1.25 g/L, total cholesterol 2.1 g/L, LDL-c 1.35 g/L, HDL-c 0.45 g/L, triglycerides 1.7 g/L.
 Q: Which cardiovascular risk factors do you find?
 + Smoking | TD correction.
-+ A non-diabetic hyperglycaemia (fasting glucose 1.25 g/L) | TD correction: above normal, below the diabetes threshold of 1.26 g/L.
++ A fasting glucose of 1.25 g/L | TD correction: above normal, below the diabetes threshold of 1.26 g/L. In full: A non-diabetic hyperglycaemia (fasting glucose 1.25 g/L).
 + A sedentary life and overweight | TD correction.
-- His LDL-c of 1.35 g/L | It is within 0.7–1.6 g/L.
+- His LDL-cholesterol of 1.35 g/L | It is within 0.7–1.6 g/L.
 E: Count the risk factors, then judge the global risk.
 PC: Smoking + non-diabetic hyperglycaemia, sedentary, overweight.
 TS: 5
@@ -777,8 +777,8 @@ TS: 5
 Q: If he stops smoking:
 + His overall risk falls from 10% to 5% | TD correction.
 + He keeps fewer risk factors | TD correction.
-+ Stopping between 35 and 45 years gives the life expectancy of a non-smoker | TD correction.
-- Nothing changes, because his lipids are normal | Smoking is a major risk factor on its own.
++ His life expectancy improves | TD correction. In full: Stopping between 35 and 45 years gives the life expectancy of a non-smoker.
+- Nothing changes, as his lipids are normal | Smoking is a major risk factor on its own.
 E: Stopping smoking is the strongest measure here.
 PC: Decrease in the number of risk factors. Reduction of overall risk from 10 to 5%. If quitting smoking between 35–45 years, reaches the life expectancy of a non-smoker.
 TS: 5
@@ -794,17 +794,17 @@ TS: 5
 
 CASE 2 | A 35-year-old man: a routine check-up found a hyperlipidaemia. No symptoms. He does 2 hours of sport a week, no other vascular risk factor. No family history of early vascular disease or dyslipidaemia (his mother may have "borderline" cholesterol). Normal exam: 78 kg, 1.75 m, BP 130/80, no lipid deposits outside the vessels. Lipids: total cholesterol 2.75 g/L, TG 1.40 g/L, HDL-c 0.50 g/L, LDL-c 1.97 g/L (calculated), apolipoprotein B 1.40 g/L. Diet survey: 3,200 kcal a day, 40% fat (more than half saturated).
 Q: His LDL-c of 1.97 g/L:
-+ Is 2.75 − 0.50 − 1.40/5 = 1.97 g/L (Friedewald) | TD slide 3.
++ Is 2.75 − 0.50 − 1.40/5 = 1.97 g/L | TD slide 3. In full: Is 2.75 − 0.50 − 1.40/5 = 1.97 g/L (Friedewald).
 + Can be calculated because TG are below 3.5 g/L | TD slide 3.
 - Is 2.75 − 0.50 − 1.40 = 0.85 g/L | TG must be divided by 5.
-- Is within the normal range | Normal LDL is 0.7–1.6 g/L.
+- Is within the normal range for his age | Normal LDL is 0.7–1.6 g/L.
 E: Always check the Friedewald condition (TG < 3.5 g/L) before using it.
 KEY sl
 TS: 3
 
 Q: Which diagnosis do you suggest?
-+ A moderate type IIa hypercholesterolaemia: only LDL-cholesterol is raised | TD correction.
-+ Polygenic, because it is frequent and there is no clear family history | TD correction.
++ A moderate type IIa hypercholesterolaemia | TD correction. In full: A moderate type IIa hypercholesterolaemia: only LDL-cholesterol is raised.
++ A polygenic hypercholesterolaemia | TD correction. In full: Polygenic, because it is frequent and there is no clear family history.
 - A type IIb (mixed) hyperlipidaemia | TG are normal.
 - A familial hypercholesterolaemia | No xanthomas, no early family history.
 E: Polygenic hypercholesterolaemia is atherogenic but reacts well to lifestyle and diet changes.
@@ -813,10 +813,10 @@ TS: 8
 LS: 30
 
 Q: What is the conduct to hold?
-+ Target LDL-cholesterol of 1.60 g/L, as he has no other risk factor | TD correction.
-+ Diet: lipids 30–35% of the total energy, less dietary cholesterol and saturated (animal) fats | TD correction.
-+ A drug only after 3 months of well-followed diet, if LDL stays above 1.90 g/L | TD correction.
-- A lipid-lowering drug at once | Diet comes first.
++ Target LDL-cholesterol of 1.60 g/L | TD correction. In full: Target LDL-cholesterol of 1.60 g/L, as he has no other risk factor.
++ Diet with less cholesterol and saturated fat | TD correction. In full: Diet: lipids 30–35% of the total energy, less dietary cholesterol and saturated (animal) fats.
++ A drug only if 3 months of diet fail | TD correction. In full: A drug only after 3 months of well-followed diet, if LDL stays above 1.90 g/L.
+- A lipid-lowering drug at once, before any diet | Diet comes first.
 E: Recommended fatty acids: about 10% saturated, 20% monounsaturated, 5–7% polyunsaturated.
 PC: Moderate objectives because there is no other risk factor: desirable LDL-cholesterol 1.60 g/L. Reduce the calories of lipid origin (30% to 35% of total energy), dietary cholesterol and saturated fats. Drug treatment only after 3 months of these measures, if LDL-cholesterol > 1.90 g/L.
 TS: 9
@@ -824,7 +824,7 @@ TS: 9
 CASE 3 | Mrs ..., 33, consults because her father had a myocardial infarction at 55. No personal history; two children (10 and 8); intrauterine device for contraception. Years ago, when starting the pill, a lipid check showed a high cholesterol; she took a few dietary precautions. Never smoked; BP 135/75; 60 kg, 1.66 m. No clinical sign of atherosclerosis, but discreet Achilles tendon xanthomas and xanthomas on the extensor tendons of the 2nd and 3rd fingers of both hands. Biology: cholesterol 3.95 g/L, triglycerides 1.20 g/L.
 Q: Which diagnosis do you suggest?
 + A familial hypercholesterolaemia | TD correction.
-+ Because of: high cholesterol, tendon xanthomas and an early family history of atherosclerosis | TD correction.
++ A type IIa with an early family history | TD correction. In full: Because of: high cholesterol, tendon xanthomas and an early family history of atherosclerosis.
 - A polygenic diet-related hypercholesterolaemia | That one stays moderate (rarely above 3 g/L) and gives no xanthomas.
 - A mixed type IIb hyperlipidaemia | TG are normal.
 E: Young woman + very high cholesterol + extravascular lipid deposits + father's infarction before 60 + no other risk factor.
@@ -834,7 +834,7 @@ TS: 12
 MORE: A second check 2–4 weeks later: total cholesterol 3.85 g/L, TG 1.05 g/L, HDL-c 0.45 g/L.
 Q: Her LDL-cholesterol:
 + 3.85 − 0.45 − 1.05/5 = 3.19 g/L | TD correction.
-+ It is markedly high, above the 1.90 g/L treatment threshold | TD correction.
++ It is above the 1.90 g/L threshold | TD correction. In full: It is markedly high, above the 1.90 g/L treatment threshold.
 - 3.85 − 0.45 − 1.05 = 2.35 g/L | TG must be divided by 5.
 - It cannot be calculated: TG are too high | TG 1.05 g/L, far below 3.5 g/L.
 E: LDL is the main criterion for treatment, so it must be known; the second check also confirms the first one.
@@ -843,7 +843,7 @@ TS: 13
 
 Q: What is the conduct to hold?
 + Treatment is essential, because LDL is above 1.90 g/L | TD correction.
-+ Target LDL 1.60 g/L: she has only one risk factor (family history) | TD correction.
++ Target LDL 1.60 g/L, with only one risk factor | TD correction. In full: Target LDL 1.60 g/L: she has only one risk factor (family history).
 + Diet first, then drugs | TD correction.
 - No treatment: she is young and has no symptoms | Familial hypercholesterolaemia must be treated.
 E: The target is set by the number of risk factors.
@@ -852,19 +852,19 @@ TS: 14
 
 CASE 4 | Mr F., 52, engineer, sees his doctor for fatigue. No cardiovascular symptoms. He never had a lipid profile. No family history of dyslipidaemia or early atherosclerosis. Risk factors: smoking (10 cigarettes a day) and sedentary life. Height 1.78 m, weight 80 kg (BMI 25), BP 13/8, normal heart and lungs, all pulses felt, no skin or eye lipid deposits. Lipid profile after 12 hours of fasting: clear serum, total cholesterol 2.45 g/L, TG 1.10 g/L, HDL 0.42 g/L, LDL 1.81 g/L (calculated). Diet survey: 150 g of meat a day, fish once a week, chicken twice a week, 4 eggs a week, a quarter of camembert per meal, cold meats once a week, 2 glasses of soft drink a week.
 Q: Which diagnosis do you suggest?
-+ A non-familial, polygenic, pure hypercholesterolaemia | TD correction.
-+ Linked to diet errors, it stays moderate and rarely goes above 3 g/L of total cholesterol | TD correction.
-- A familial hypercholesterolaemia | No family history, no xanthomas.
++ A pure, polygenic hypercholesterolaemia | TD correction. In full: A non-familial, polygenic, pure hypercholesterolaemia.
++ A moderate anomaly linked to diet errors | TD correction. In full: Linked to diet errors, it stays moderate and rarely goes above 3 g/L of total cholesterol.
+- A familial hypercholesterolaemia (type IIa) | No family history, no xanthomas.
 - A hypertriglyceridaemia | TG are normal and the serum is clear.
 E: Clear serum + only cholesterol/LDL raised + rich diet = pure polygenic hypercholesterolaemia.
 PC: This is a man with non-familial polygenic pure hypercholesterolaemia. This type, linked to dietary errors, remains moderate and rarely exceeds 3 g/L of total cholesterol.
 TS: 17
 
 Q: What is the conduct to hold?
-+ Less saturated fat (meat, cheese, butter) and cholesterol (eggs: two a week) | TD correction.
-+ More fish (2–3 times a week), olive oil, vegetables and fruit | TD correction.
-+ Stop smoking and more physical activity: both raise HDL | TD correction.
-- Drugs first, then diet | Treatment always begins with lifestyle and diet rules.
++ Less saturated fat and less cholesterol | TD correction. In full: Less saturated fat (meat, cheese, butter) and cholesterol (eggs: two a week).
++ More fish, olive oil, vegetables and fruit | TD correction. In full: More fish (2–3 times a week), olive oil, vegetables and fruit.
++ Stop smoking and more physical activity | TD correction. In full: Stop smoking and more physical activity: both raise HDL.
+- Drugs first, then a diet if the drugs fail | Treatment always begins with lifestyle and diet rules.
 E: The goal is to lower total and LDL cholesterol to prevent atherosclerosis.
 PC: Change eating habits: reduce saturated fats (meat, cheese, butter) and cholesterol (eggs: two per week), increase polyunsaturated fats (two or three fish dishes per week) and monounsaturated fats (olive oil), more vegetables and fruit. Stop smoking. Promote physical activity. These two measures can increase HDL cholesterol.
 TS: 17, 18
@@ -882,8 +882,8 @@ LS: 28
 
 CASE 5 | A 51-year-old woman is six months after menopause (no periods, low oestradiol, high FSH). Her gynaecologist says she can receive hormone treatment, which surprises her: she has been treated for 20 years for a hypercholesterolaemia, which stopped her from taking the pill. Under diet and lipid-lowering drugs (a fibrate, then an HMG-CoA reductase inhibitor), one year before menopause: cholesterol 2.40 g/L, HDL-c 0.45 g/L, TG 0.80 g/L; never high TG. Maternal family: hypercholesterolaemia; her grandmother died of a heart attack after menopause; her 22-year-old daughter has a cholesterol of 3 g/L. No xanthelasma or xanthoma, no angina, normal heart. With the same diet and treatment, today: total cholesterol 2.80 g/L, HDL-c 0.35 g/L. A cardiologist has doubts about the hormone treatment.
 Q: Which diagnosis do you suggest?
-+ A well-controlled type IIa hypercholesterolaemia that worsens at menopause | TD correction.
-+ The worsening comes from the lack of oestrogen (hypo-oestrogenia) | TD correction.
++ A type IIa that worsens at menopause | TD correction. In full: A well-controlled type IIa hypercholesterolaemia that worsens at menopause.
++ An effect of the lack of oestrogen | TD correction. In full: The worsening comes from the lack of oestrogen (hypo-oestrogenia).
 - A new type IIb hyperlipidaemia | TG were never high.
 - A failure of the lipid-lowering drug | Diet and treatment are unchanged; menopause is the cause.
 E: During genital activity, oestrogen protects the woman; after menopause her risk rises.
@@ -892,9 +892,9 @@ TS: 21
 
 Q: Oestradiol protects the woman because it:
 + Lowers LDL-cholesterol and raises HDL-cholesterol | TD correction.
-+ Acts on the arterial endothelium: better flow and vasodilation | TD correction.
++ Acts on the endothelium: vasodilation | TD correction. In full: Acts on the arterial endothelium: better flow and vasodilation.
 + Forms with lipoproteins a complex that resists peroxidation | TD correction.
-- Raises LDL-cholesterol | It lowers it.
+- Raises LDL-cholesterol and lowers HDL-cholesterol | It lowers it.
 E: Women need oestrogen to protect themselves from atherothrombosis (TD correction).
 PC: Estradiol promotes lower LDL cholesterol and higher HDL-C. It acts on the endothelium of arterial vessels and promotes vascular flow and vasodilation. It forms with circulating lipoproteins a complex that is not very sensitive to peroxidation.
 TS: 21
@@ -902,8 +902,8 @@ LD: 1G7y2TsKLLfj
 LS: 47
 
 Q: What is the conduct to hold?
-+ Oestradiol through the skin (cream or patch), to best mimic the body's own secretion | TD correction.
-+ Oral oestradiol also lowers LDL and raises HDL, but tends to raise triglycerides | TD correction.
++ Oestradiol through the skin, like the natural secretion | TD correction. In full: Oestradiol through the skin (cream or patch), to best mimic the body's own secretion.
++ Oral oestradiol is possible but tends to raise TG | TD correction. In full: Oral oestradiol also lowers LDL and raises HDL, but tends to raise triglycerides.
 - Hormone treatment is always forbidden with a hypercholesterolaemia | The TD advises it.
 - Stop the lipid-lowering treatment | Nothing in the TD says so.
 E: Percutaneous route = physiological, without the TG rise of the oral route.
@@ -912,20 +912,20 @@ TS: 22
 
 CASE 6 | A 44-year-old man comes to renew his sports licence. He does 2 to 3 hours of sport a week. He smokes 20 cigarettes a day. Family: his brother had a myocardial infarction at 50 and his father died suddenly at 61. Weight 65 kg for 1.70 m. Cardiovascular exam: a murmur along the left femoral artery and weak distal pulses on that side. No extravascular lipid deposit. Lipids: total cholesterol 2.75 g/L, TG 2.60 g/L, HDL-c 0.36 g/L, LDL-c 1.87 g/L (calculated), blood glucose 1 g/L, opalescent fasting serum.
 Q: Which diagnosis do you suggest?
-+ A mixed hyperlipidaemia: cholesterol and triglycerides both raised (type IIb of Fredrickson) | TD correction.
-+ The serum is slightly opalescent because of the hypertriglyceridaemia (above 2 g/L) | TD correction.
-+ The low HDL is usual with high TG (cholesterol moves from HDL to TG-rich lipoproteins) | TD correction.
-- A pure type IIa hypercholesterolaemia | TG are high.
++ A mixed hyperlipidaemia (IIb) | TD correction. In full: A mixed hyperlipidaemia: cholesterol and triglycerides both raised (type IIb of Fredrickson).
++ Hypertriglyceridaemia, seen in the opalescent serum | TD correction. In full: The serum is slightly opalescent because of the hypertriglyceridaemia (above 2 g/L).
++ A low HDL, as is usual with high TG | TD correction. In full: The low HDL is usual with high TG (cholesterol moves from HDL to TG-rich lipoproteins).
+- A pure type IIa hypercholesterolaemia, without high TG | TG are high.
 E: A genetic origin is strongly suspected (brother and father): it is useful to know the dyslipidaemia of the parents.
 PC: This is a mixed hyperlipidaemia: joint elevation of cholesterol and triglycerides (type IIb of the Fredrickson classification). The serum is slightly opalescent due to hypertriglyceridaemia (> 2 g/L). The low HDL cholesterol is usual with hypertriglyceridaemia (transfer of cholesterol from HDL to triglyceride-rich lipoproteins). The genetic nature is strongly suspected because of the family history.
 TS: 25
 LS: 25, 30
 
 Q: Regarding his arteries, what do you do?
-+ A stage I arteriopathy of the lower limbs: ultrasound of the legs and the carotids, and an ECG | TD correction.
++ Ultrasound of the legs and the carotids, and an ECG | TD correction. In full: A stage I arteriopathy of the lower limbs: ultrasound of the legs and the carotids, and an ECG.
 + Stopping smoking is imperative | TD correction.
 + Prescribe a platelet aggregation inhibitor | TD correction.
-- Nothing, because he plays sport | The femoral murmur and weak pulses show arterial damage.
+- Nothing, because he plays sport and has little pain | The femoral murmur and weak pulses show arterial damage.
 E: An athlete with an arteriopathy needs an ECG before sport.
 PC: There is a stage I arteriopathy of the lower limbs. An arterial assessment with ultrasound of the lower limbs and the carotids is desirable; an ECG is indicated, especially as he is an athlete. Stopping smoking is imperative. A platelet aggregation inhibitor is indicated.
 TS: 26
@@ -946,8 +946,8 @@ CASE 1 | A 50-year-old consults for pain in the right hypochondrium, fatigue and
 Q: Tissue and cell location of the transaminases:
 + AST: liver, heart, muscle and kidney | TD correction.
 + ALT: liver | TD correction: more liver-specific.
-+ In the cell, AST is in the cytoplasm and the mitochondria; ALT is in the cytoplasm | TD correction.
-- ALT is mainly in the heart muscle | No: in the liver.
++ AST is also in the mitochondria | TD correction. In full: In the cell, AST is in the cytoplasm and the mitochondria; ALT is in the cytoplasm.
+- ALT: mainly in the heart muscle | No: in the liver.
 E: ALT is the liver enzyme; AST also rises in heart and muscle damage (lecture slides 20, 22).
 PC: Tissue: AST: liver, heart, muscle and kidney. ALT: liver. Cellular: AST: cytoplasm + mitochondria. ALT: cytoplasm.
 TS: 3
@@ -976,8 +976,8 @@ TS: 5
 LS: 45
 
 Q: Alpha-fetoprotein (AFP):
-+ Is a tumour marker: it rises again in hepatocellular carcinoma | Lecture slide 45.
-+ Is followed in cirrhosis and chronic hepatitis to screen for liver cancer | Lecture slide 45.
++ Rises again in hepatocellular carcinoma | Lecture slide 45. In full: Is a tumour marker: it rises again in hepatocellular carcinoma.
++ Is followed in cirrhosis to screen for cancer | Lecture slide 45. In full: Is followed in cirrhosis and chronic hepatitis to screen for liver cancer.
 - Is a marker of cholestasis | ALP and GGT are.
 - When normal, it proves there is no liver disease | It only argues against a liver cancer.
 E: AFP is the main plasma protein of fetal life, then falls after birth (slide 45).
@@ -997,9 +997,9 @@ TS: 9
 
 Q: In this patient, the signs of cholestasis are:
 + GGT 30 times the normal | Lecture slide 34: GGT is the most sensitive marker.
-+ Itching: bile acids go back into the blood | Lecture slide 27.
-+ Conjugated bilirubin and high cholesterol | Lecture slide 27: bile constituents flow back into the blood.
-- ALT 5 times the normal | ALT is a marker of cytolysis.
++ Itching, due to the bile acids | Lecture slide 27. In full: Itching: bile acids go back into the blood.
++ The high conjugated bilirubin | Lecture slide 27: bile constituents flow back into the blood. In full: Conjugated bilirubin and high cholesterol.
+- ALT 5 times above the normal | ALT is a marker of cytolysis.
 E: The TD does not ask this directly: answer from the lecture (slides 27, 34).
 KEY sl
 LS: 27, 34
@@ -1045,7 +1045,7 @@ PC: Jaundice with conjugated bilirubin. Gamma-GT dosage or assay.
 TS: 13
 
 Q: Which syndrome does this patient have?
-+ A cholestasis syndrome, since the transaminases are normal | TD correction.
++ A cholestasis syndrome | TD correction. In full: A cholestasis syndrome, since the transaminases are normal.
 - A cytolysis syndrome | Transaminases are normal.
 - A hepatocellular insufficiency syndrome | Not shown here.
 - A haemolysis | Free bilirubin is normal.
@@ -1056,10 +1056,10 @@ LS: 25, 29
 
 MORE: After imaging, an obstruction of the extrahepatic bile ducts is found.
 Q: Which diagnoses should be evoked?
-+ Common bile duct stones (choledochal lithiasis) | TD correction.
++ Common bile duct stones | TD correction. In full: Common bile duct stones (choledochal lithiasis).
 + Cancer of the bile ducts | TD correction.
 + Cancer of the head of the pancreas | TD correction.
-- Viral hepatitis | It gives an intrahepatic cholestasis.
+- Acute viral hepatitis A or B | It gives an intrahepatic cholestasis.
 E: Extrahepatic causes of cholestasis (lecture slide 25).
 PC: Common bile duct (choledochal) lithiasis, cancer of the bile ducts, pancreatic head cancer.
 TS: 15
@@ -1067,7 +1067,7 @@ LS: 25
 
 CASE 4 | A 65-year-old with no personal or family history has had, for a month, jaundice of the skin and mucosa, pain in the right hypochondrium and dark urine, without fever. Exam: hepatomegaly and right flank tenderness. Results: fasting glucose 0.95 g/L, urea 0.40 g/L, total bilirubin 85 mg/L, free bilirubin 35 mg/L, AST 240 IU/L, ALT 450 IU/L, LDH 650 IU/L (100–240).
 Q: The conjugated bilirubin is:
-+ 50 mg/L (85 − 35) | TD correction.
++ 50 mg/L | TD correction. In full: 50 mg/L (85 − 35).
 - 120 mg/L | That is total + free.
 - 35 mg/L | That is the free bilirubin.
 - 2.4 mg/L | That is a ratio, not a concentration.
@@ -1077,10 +1077,10 @@ TS: 17
 LS: 35
 
 Q: Type of jaundice and syndrome:
-+ A mixed bilirubin jaundice: free and conjugated are both high | TD correction.
++ A mixed bilirubin jaundice | TD correction. In full: A mixed bilirubin jaundice: free and conjugated are both high.
 + A cytolysis syndrome: transaminases and LDH are increased | TD correction.
 - A pure free-bilirubin jaundice | Conjugated is high too.
-- A pure cholestasis syndrome | Transaminases are very high.
+- A pure cholestasis syndrome, without cytolysis | Transaminases are very high.
 E: Cytolysis: AST, ALT and LDH leave the damaged liver cells (lecture slides 19–24).
 PC: Patient presents with mixed bilirubin jaundice. Patient presents a cytolysis syndrome because transaminases and lactic dehydrogenase are increased.
 TS: 17
@@ -1099,8 +1099,8 @@ LS: 22
 CASE 5 | A 45-year-old has: AST 105 IU/L, ALT 95 IU/L, ALP 450 IU/L, GGT 520 IU/L.
 Q: Which pathology does this assessment suggest?
 + A jaundice by obstruction | TD correction.
-+ ALP and GGT rising together point to a cholestasis | Lecture slide 34.
-- An acute viral hepatitis | Transaminases would be much higher.
++ A cholestasis, with high ALP and GGT | Lecture slide 34. In full: ALP and GGT rising together point to a cholestasis.
+- An acute viral hepatitis with cytolysis | Transaminases would be much higher.
 - A bone disease alone | GGT would be normal.
 E: Very high ALP + GGT with moderately raised transaminases = cholestasis.
 PC: Jaundice by obstruction.
@@ -1110,9 +1110,9 @@ LS: 34
 CASE 6 | A patient who takes no hepatotoxic drug has: AST 320 IU/L, ALT 105 IU/L, CK 18 IU/L, GGT 800 IU/L.
 Q: Which pathology does this assessment suggest?
 + An acute alcoholic hepatitis | TD slide 20.
-+ AST much higher than ALT (about 3 times), with a very high GGT, points to alcohol | Lecture slides 21 and 34: alcohol raises transaminases and GGT.
++ A cause suggested by AST much higher than ALT | Lecture slides 21 and 34: alcohol raises transaminases and GGT. In full: AST much higher than ALT (about 3 times), with a very high GGT, points to alcohol.
 + A normal CK shows the AST does not come from muscle | AST is also a muscle enzyme (slide 20).
-- A myocardial infarction | No context; AST alone would rise, and CK too.
+- A myocardial infarction, since AST is very high | No context; AST alone would rise, and CK too.
 E: The TD has two correction slides that disagree: slide 20 says acute alcoholic hepatitis, slide 21 says jaundice by obstruction. The figures fit alcohol best.
 P: CHECK WITH PROF: no ALP is given, so an obstruction cannot be shown; in medical references AST/ALT above 2 with high GGT is typical of alcoholic hepatitis.
 PC: Slide 20: acute alcoholic hepatitis. Slide 21: jaundice by obstruction.
@@ -1126,16 +1126,16 @@ Q: Interpret the results:
 + Blood glucose is high | TD correction.
 + Sodium is high | TD correction.
 + Bicarbonate is low and urea is high | TD correction.
-- Potassium is high | 4.8 mmol/L is normal.
+- Potassium is low and glucose is normal | 4.8 mmol/L is normal.
 E: Read each value against its range first.
 PC: Disturbed parameters: glycaemia, sodium, bicarbonates and urea.
 TS: 23
 
 Q: The plasma osmolarity formula (TD):
-+ (Na+ + K+) × 2 + glucose + urea, all in mmol/L | TD correction; lecture C8 slide 10.
-- Na+ + K+ + glucose + urea | Cations must be doubled (their anions).
++ (Na+ + K+) × 2 + glucose + urea | TD correction; lecture C8 slide 10. In full: (Na+ + K+) × 2 + glucose + urea, all in mmol/L.
+- (Na+ + K+) + glucose + urea, in g/L | Cations must be doubled (their anions).
 - (Na+ + K+) × 2 − glucose | Glucose is added.
-- (Na+ + K+) × 2 + glucose in g/L | All values must be in mmol/L.
+- (Na+ + K+) × 2 + glucose − urea | All values must be in mmol/L.
 E: Each cation comes with an anion, hence the × 2.
 PC: Plasma osmolarity = (Na+ + K+) × 2 + glycaemia (mmol) + urea (mmol).
 TS: 23
@@ -1153,9 +1153,9 @@ TS: 23
 
 Q: Interpret her osmolarity:
 + It is higher than normal | TD correction.
-+ It is explained by the hyperglycaemia and the hypernatraemia | TD correction.
++ It is due to glucose and sodium | TD correction. In full: It is explained by the hyperglycaemia and the hypernatraemia.
 - It is explained by a hyperkalaemia | Potassium is normal.
-- It is normal | 337.6 is well above normal.
+- It is normal for her age | 337.6 is well above normal.
 E: The TD gives a normal osmolarity of 300–310 mmol/L; the lectures give 290 ± 5 (kidney, slide 10) and 280–295 mOsm/L (water, slide 28). Above normal in every case.
 P: CHECK WITH PROF: normal value 300–310 in the TD, 280–295 or 290 ± 5 in the lectures.
 PC: Calculated osmolarity is higher than normal osmolarity (300–310 mmol/L): this can be explained by hyperglycaemia and hypernatraemia.
@@ -1166,10 +1166,10 @@ LS: 27, 28
 CASE 8 | A 50-year-old man has: fasting blood glucose 3.0 g/L (0.7–1.1), urea 1.0 g/L (0.15–0.50), Na+ 145 mEq/L (135–145), K+ 6 mEq/L (3.5–5), Cl− 100 mEq/L (100–105), HCO3− 10 mEq/L (22–26), creatinine 30 mg/L (6–12), urine creatinine 900 mg/L, diuresis 180 mL/24 h.
 CH C8
 Q: Creatinine clearance (definition, formula, interest):
-+ The volume of plasma, in mL, completely cleared of the substance per minute | TD correction.
-+ Clearance = U × V / P (U urine creatinine, V urine flow, P plasma creatinine) | TD correction.
-+ It gives the glomerular filtration rate, so it classifies renal failure | TD correction.
-- Clearance = P × V / U | The urine value is on top.
++ The volume of plasma cleared per minute | TD correction. In full: The volume of plasma, in mL, completely cleared of the substance per minute.
++ Clearance = U × V / P | TD correction. In full: Clearance = U × V / P (U urine creatinine, V urine flow, P plasma creatinine).
++ An estimate of the glomerular filtration rate | TD correction. In full: It gives the glomerular filtration rate, so it classifies renal failure.
+- Clearance = P × V / U, in mmol per minute | The urine value is on top.
 E: Lecture slides 17–19: creatinine clearance measures glomerular filtration.
 PC: Volume of plasma expressed in mL completely purified of this substance per minute. CL = (U/P) × V; V: urine flow; U: creatinine in urine; P: creatinine in plasma. Creatinine clearance gives information on renal glomerular filtration and so classifies renal failure.
 TS: 25
@@ -1187,9 +1187,9 @@ TS: 25
 
 Q: Interpret this clearance:
 + Severe renal failure: clearance below 10 mL/min | TD correction.
-+ Below 5 mL/min the kidney can no longer keep water and sodium balance: dialysis or transplant | TD slide 26; lecture slide 21.
-- Moderate chronic renal failure | It is between 20 and 50 mL/min (TD) or 50 and 70 (lecture).
-- A normal value | Normal is about 110–130 mL/min.
++ A stage that needs dialysis or a graft | TD slide 26; lecture slide 21. In full: Below 5 mL/min the kidney can no longer keep water and sodium balance: dialysis or transplant.
+- Moderate chronic renal failure, stage 3 | It is between 20 and 50 mL/min (TD) or 50 and 70 (lecture).
+- A normal value for an old patient | Normal is about 110–130 mL/min.
 E: The TD and the lecture name the stages differently. TD: discrete 50–70, moderate 20–50, severe < 20 mL/min. Lecture slide 21: moderate 50–70, significant 20–50, severe 20–5, below 5 = dialysis.
 PC: Creatinine clearance is lower than 10 mL/min: this is severe renal failure.
 TS: 25, 26
@@ -1198,9 +1198,9 @@ LS: 19, 21
 
 Q: The anion gap (TA) of this patient:
 + It is the sum of the unmeasured anions of the ionogram | TD correction.
-+ (Na+ + K+) − (Cl− + HCO3−) = 151 − 110 = 41 mmol/L | TD correction.
++ (Na+ + K+) − (Cl− + HCO3−) = 41 mmol/L | TD correction. In full: (Na+ + K+) − (Cl− + HCO3−) = 151 − 110 = 41 mmol/L.
 + It is increased and explained by a diabetic acidosis | TD correction: glucose 3 g/L, HCO3− 10.
-- 41 mmol/L is a normal anion gap | The TD gives about 15 mmol/L as normal.
+- It is normal, as it should be close to 40 mmol/L | The TD gives about 15 mmol/L as normal.
 E: A big anion gap means acids that are not measured (here ketone bodies). The acid-base lecture gives a normal of 12 ± 2 mEq/L (slide 24).
 PC: Sum of unmeasured anions in an ionogram. TA = (Na+ + K+) − (Cl− + HCO3−) = 151 − 110 = 41 mmol/L. Higher than the normal value (15 mmol/L): enlarged anion gap, explained by diabetic acidosis.
 TS: 25

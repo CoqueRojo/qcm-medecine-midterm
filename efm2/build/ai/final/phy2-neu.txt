@@ -11,10 +11,10 @@ E: Rubro = flexors; vestibulo = extensors.
 S: 24
 
 Q: Which receptor is the most sensitive to vibration?
-- Merkel | Edges and texture, slowly adapting.
-- Ruffini | Skin stretch.
-+ Pacinian corpuscle, rapidly adapting, deep, with the largest receptive field | Right.
-- Free nerve endings | Pain and temperature.
+- Merkel disc, slowly adapting | Edges and texture, slowly adapting.
+- Ruffini ending, sensitive to skin stretch | Skin stretch.
++ Pacinian corpuscle, rapidly adapting | Right. In full: Pacinian corpuscle, rapidly adapting, deep, with the largest receptive field.
+- Free nerve ending, for pain and temperature | Pain and temperature.
 E: Merkel and Ruffini adapt slowly; Meissner and Pacinian adapt rapidly.
 S: 50, 51
 
@@ -27,10 +27,10 @@ E: Posterior columns: fine touch, vibration, proprioception. Anterolateral: pain
 S: 56, 59
 
 Q: Rubbing a painful area lowers the pain. Which mechanism explains it?
-- Central sensitisation | It increases pain.
-- The "inflammatory soup" | It increases pain.
-+ The gate theory: Aβ fibres excite inhibitory neurons of the dorsal horn | Less signal goes up.
-- The C fibres stop working | They are not blocked.
+- Central sensitisation of the dorsal horn neurons | It increases pain.
+- The "inflammatory soup" released by the tissue | It increases pain.
++ The gate theory, through the Aβ fibres | Less signal goes up. In full: The gate theory: Aβ fibres excite inhibitory neurons of the dorsal horn.
+- The C fibres stop working for a few minutes | They are not blocked.
 E: Touch (Aβ) closes the gate for pain.
 S: 62
 
@@ -44,10 +44,10 @@ E: Pain, temperature, coarse touch: cord. Fine touch, vibration, proprioception:
 S: 66, 67
 
 Q: Which statement describes a monosynaptic reflex?
-- It has several interneurons | Polysynaptic.
-- The withdrawal reflex is an example | It has one interneuron.
-+ One sensory neuron synapses directly with one motor neuron, as in the patellar reflex | The fastest reflexes.
-- It needs the cerebral cortex | It is integrated in the cord.
+- Several interneurons link the sensory and motor neurons | Polysynaptic.
+- The withdrawal reflex of the hand is a good example | It has one interneuron.
++ One sensory neuron synapses directly with a motor neuron | The fastest reflexes. In full: One sensory neuron synapses directly with one motor neuron, as in the patellar reflex.
+- The order to contract comes from the cerebral cortex | It is integrated in the cord.
 E: Monosynaptic = fast; patellar reflex.
 S: 83, 85
 
@@ -60,36 +60,36 @@ E: Smell I, vision II, hearing and balance VIII, taste VII, IX, X.
 S: 76
 
 Q: In the withdrawal reflex of the hand, the effector is:
-- The quadriceps | Patellar reflex.
-+ The biceps brachii, which contracts and removes the hand | One interneuron in the cord.
-- The triceps brachii | An extensor.
-- The diaphragm | No.
+- The quadriceps, which extends the knee | Patellar reflex.
++ The biceps brachii, which flexes the elbow | One interneuron in the cord. In full: The biceps brachii, which contracts and removes the hand.
+- The triceps brachii, which extends the elbow | An extensor.
+- The diaphragm, which contracts with the pain | No.
 E: Pain receptor → sensory neuron → interneuron → motor neuron → biceps brachii.
 S: 86
 
 # CH N7
 Q: Which structures detect linear acceleration and the position of the head relative to gravity?
 - The semicircular canals | Rotation.
-- The cochlea | Hearing.
-+ The utricle and the saccule, through their maculae | With otoconia.
-- The muscle spindles | Muscle length.
+- The cochlea and its organ of Corti | Hearing.
++ The utricle and the saccule | With otoconia. In full: The utricle and the saccule, through their maculae.
+- The muscle spindles of the neck | Muscle length.
 E: Canals = rotation; utricle and saccule = tilt and linear acceleration.
 S: 8, 9, 16
 
 # CH N8
 Q: Which tastes use a G-protein coupled receptor?
-- Salty and sour | Ion channels.
-- Sour and bitter | Sour is a channel.
+- Salty, sour and bitter | Ion channels.
+- Sour, sweet and salty | Sour is a channel.
 + Sweet, umami and bitter | PLC → IP₃ → TRPM5.
-- Salty and sweet | Salty is a channel.
+- Salty, sweet and umami | Salty is a channel.
 E: Salt and sour = channels; the three others = GPCR.
 S: 10, 11
 
 Q: Which second messenger is made in the olfactory receptor cells?
-- IP₃ | Sweet, umami, bitter.
-- cGMP | No.
-+ cAMP, made by adenylate cyclase after activation of Golf | It opens a Na⁺/Ca²⁺ channel.
-- Diacylglycerol | No.
+- IP₃, made by phospholipase C | Sweet, umami, bitter.
+- cGMP, made by guanylate cyclase | No.
++ cAMP, made by adenylate cyclase | It opens a Na⁺/Ca²⁺ channel. In full: cAMP, made by adenylate cyclase after activation of Golf.
+- Diacylglycerol, made by phospholipase C | No.
 E: Smell: odorant → GPCR → Golf → adenylate cyclase → cAMP.
 S: 20
 
@@ -103,10 +103,10 @@ S: 14
 
 # CH N9
 Q: Which zone of the adrenal gland makes aldosterone?
-+ Zona glomerulosa, the outer zone of the cortex | Renin–angiotensin.
-- Zona fasciculata | Cortisol.
-- Zona reticularis | Androgens.
-- Medulla | Catecholamines.
++ Zona glomerulosa | Renin–angiotensin. In full: Zona glomerulosa, the outer zone of the cortex.
+- Zona fasciculata, the middle zone | Cortisol.
+- Zona reticularis, the inner zone | Androgens.
+- The medulla, with its chromaffin cells | Catecholamines.
 E: From outside in: aldosterone, cortisol, androgens; medulla: adrenaline.
 S: 7
 

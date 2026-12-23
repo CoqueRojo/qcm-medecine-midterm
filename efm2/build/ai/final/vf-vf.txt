@@ -28,7 +28,7 @@ S: 22
 
 Q: In acute liver failure, the plasma ammonia rises because:
 - The kidneys make more urea | Urea is made by the liver.
-+ The liver no longer converts ammonia into urea | Ammonia then reaches the brain.
++ The liver makes less urea | Ammonia then reaches the brain. In full: The liver no longer converts ammonia into urea.
 - The intestine stops absorbing proteins | This would lower ammonia.
 - The muscles use all the glucose | Not the mechanism.
 E: Proteins → ammonia → liver → urea → kidneys. The first step is lost: astrocytes make glutamine and swell.
@@ -39,7 +39,7 @@ Q: Which of the following increase the secretion of ADH?
 + A rise in plasma osmolality | Detected by the osmoreceptors.
 + A fall in blood volume | Detected by the baroreceptors.
 + Pain and nausea | Stress stimuli.
-- Ethanol | It inhibits ADH, like the atrial natriuretic peptide.
+- Ethanol in the blood | It inhibits ADH, like the atrial natriuretic peptide.
 E: ADH answers concentrated blood, low volume, angiotensin II, pain, stress and nausea.
 S: 8
 
@@ -53,7 +53,7 @@ S: 5, 8
 
 Q: Regarding the actions of cortisol:
 + It increases the blood glucose | Gluconeogenesis, less uptake by muscle and fat.
-+ It maintains the arterial tone together with noradrenaline | So its absence gives a refractory shock.
++ It maintains the arterial tone | So its absence gives a refractory shock. In full: It maintains the arterial tone together with noradrenaline.
 - It stimulates the inflammatory response | It is anti-inflammatory.
 - It increases the muscle mass | It causes muscle wasting.
 E: Sugar up, pressure held, inflammation down.
@@ -79,7 +79,7 @@ Q: In diabetic ketoacidosis, regarding potassium:
 + Serum potassium can be high at admission | Acidosis moves it out of the cells.
 + The total body potassium is low | It is lost in the urine.
 - Insulin increases the serum potassium | It drives potassium into the cells.
-+ Hypokalaemia must be prevented during the treatment | Insulin and fluids lower the serum potassium.
++ Its fall must be prevented during treatment | Insulin and fluids lower the serum potassium.
 E: High in the blood, empty in the body.
 S: 31, 35
 
@@ -100,7 +100,7 @@ E: Effect, synthesis, conversion, release.
 S: 42
 
 Q: Which of the following are signs of thyroid storm?
-+ Tachycardia often above 140 per minute | With a risk of atrial fibrillation.
++ Tachycardia, often above 140 | With a risk of atrial fibrillation. In full: Tachycardia often above 140 per minute.
 + High fever with sweating | Sometimes above 41 °C.
 + Agitation, confusion or delirium | Then coma or seizure.
 - Hypothermia with bradycardia | The opposite: a lack of thyroid hormone.
@@ -117,7 +117,7 @@ E: 65% proximal, 25% loop, 5% distal, 3% collecting duct.
 S: 16, 17
 
 Q: Which of the following pairs (diuretic, site of action) are correct?
-+ Furosemide: thick ascending limb of the loop of Henle | Na/K/2Cl symporter.
++ Furosemide: loop of Henle | Na/K/2Cl symporter. In full: Furosemide: thick ascending limb of the loop of Henle.
 + Thiazides: distal tubule | Na/Cl symporter.
 - Amiloride: proximal tubule | Sodium channel of the collecting duct.
 - Furosemide: collecting duct | Loop of Henle.

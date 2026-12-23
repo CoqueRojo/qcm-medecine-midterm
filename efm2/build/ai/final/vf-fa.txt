@@ -5,8 +5,8 @@ STYLE Pr Haoudar
 Q: You are alone and an adult collapses in the street near traffic. What is your first action?
 - Start chest compressions immediately | Not before the scene is safe.
 - Give two rescue breaths | Not the first step.
-+ Make sure that the scene is safe for you and the victim | Protect first.
-- Move the victim to the hospital in your car | Call the EMS.
++ Make sure that the scene is safe | Protect first. In full: Make sure that the scene is safe for you and the victim.
+- Move the victim to the hospital by car | Call the EMS.
 E: Protect, alert, then assess and care.
 
 Q: On the AVPU scale, a victim who opens the eyes only when you pinch the shoulder is:
@@ -17,9 +17,9 @@ Q: On the AVPU scale, a victim who opens the eyes only when you pinch the should
 E: Alert, Voice, Pain, Unresponsive.
 
 Q: In the ABCDE approach, the letter D is for:
-- Danger of the scene | Checked before the assessment.
+- Danger around the victim | Checked before the assessment.
 - Defibrillation | Part of the chain of survival.
-+ Disability (neurological status) | Consciousness, movements.
++ Disability | Consciousness, movements. In full: Disability (neurological status).
 - Drugs | Not in the approach.
 E: Airway, Breathing, Circulation, Disability, Exposure.
 S: 14
@@ -42,10 +42,10 @@ E: A fall from a height = possible neck injury.
 S: 19, 29
 
 Q: Regarding the pregnant victim, unconscious but breathing:
-+ She is placed in the recovery position on her left side | The uterus does not press on the vena cava.
-- She is placed on her back | Risk of aspiration and compression of the vena cava.
++ She is placed on her left side | The uterus does not press on the vena cava. In full: She is placed in the recovery position on her left side.
+- She is placed flat on her back | Risk of aspiration and compression of the vena cava.
 - She is placed on her right side | Left side.
-+ Her breathing is checked until the EMS arrives | As for every victim.
++ Her breathing is checked often | As for every victim. In full: Her breathing is checked until the EMS arrives.
 E: Pregnant woman: left side.
 S: 34
 
@@ -59,9 +59,9 @@ S: 20, 21
 
 # CH FA3
 Q: A 40-year-old man clutches his throat during a meal but coughs loudly and can say a few words. You should:
-- Perform abdominal thrusts at once | Only if the choking is complete.
+- Perform 5 abdominal thrusts at once | Only if the choking is complete.
 - Give 5 back blows at once | Only if the choking is complete.
-+ Encourage him to keep coughing and watch him | Partial obstruction.
++ Encourage him to keep coughing | Partial obstruction. In full: Encourage him to keep coughing and watch him.
 - Lay him down and start CPR | He is conscious.
 E: He can speak and cough = partial choking.
 S: 36
@@ -84,9 +84,9 @@ S: 45
 # CH FA4
 Q: Put in order the first aid for a limb which bleeds a lot:
 - Tourniquet, then direct pressure, then gloves | The tourniquet is the last resort.
-- Wound packing, then call, then gloves | Protection first.
-+ Gloves, call 15, direct pressure, then packing or tourniquet if it fails | From the simplest to the last resort.
-- Elevation, then tourniquet below the wound | The tourniquet is placed above the wound.
+- Wound packing, then call 15, then gloves, then pressure | Protection first.
++ Gloves, call 15, direct pressure, then packing if needed | From the simplest to the last resort. In full: Gloves, call 15, direct pressure, then packing or tourniquet if it fails.
+- Elevation, then a tourniquet placed below the wound | The tourniquet is placed above the wound.
 E: Protect, call, press, pack, tourniquet.
 S: 6, 10
 
@@ -107,8 +107,8 @@ E: Think also of the internal bleeding.
 S: 4
 
 Q: Wound packing consists of:
-- Putting a gauze on the surface of a deep wound | The deep vessel continues to bleed.
-+ Filling the whole depth of the wound with gauze, then pressing | Slide 7.
+- Putting a gauze on the surface of the wound | The deep vessel continues to bleed.
++ Filling the depth of the wound with gauze | Slide 7. In full: Filling the whole depth of the wound with gauze, then pressing.
 - Washing the wound with alcohol | It does not stop the bleeding.
 - Closing the wound with adhesive tape | The blood collects inside.
 E: Fill the cavity to the bottom, then firm direct pressure.
@@ -132,7 +132,7 @@ E: 5 to 6 cm, 100 to 120 per minute, with a full recoil.
 S: 14
 
 Q: The most frequent cause of sudden cardiac death in a young athlete is:
-- Coronary artery disease | The main cause in older people.
+- Coronary artery atherosclerosis | The main cause in older people.
 + Hypertrophic cardiomyopathy | With abnormal origins of a coronary artery.
 - Drowning | Not a cardiac cause.
 - Pneumonia | No.
@@ -160,7 +160,7 @@ Q: Just after the shock of the AED, you should:
 - Check the pulse for one minute | It delays CPR.
 - Give a second shock at once | The AED analyses again after 2 minutes.
 - Remove the pads | They stay in place.
-+ Resume chest compressions for 2 minutes | Then the AED analyses again.
++ Resume chest compressions | Then the AED analyses again. In full: Resume chest compressions for 2 minutes.
 E: Shock, CPR for 2 minutes, new analysis.
 S: 26, 28
 
@@ -175,7 +175,7 @@ S: 24, 25
 Q: In an infant, chest compressions are done with:
 - The heel of two hands | Adult.
 - The heel of one hand | Child.
-+ Two fingers or two thumbs | On the lower part of the sternum.
++ Two fingers | On the lower part of the sternum. In full: Two fingers or two thumbs.
 - The fist | Never.
 E: Smaller hands and gentler breaths, over the mouth and nose.
 S: 30
@@ -190,7 +190,7 @@ E: Radial 80, femoral 70, carotid 60 mmHg.
 S: 5
 
 Q: During the primary survey of a trauma victim, the letter E means:
-- Elevate the legs | Not in the survey.
+- Elevate the legs of the victim | Not in the survey.
 + Undress the victim completely | Exposure, to see all the lesions.
 + Prevent hypothermia | Cover the victim after the examination.
 - Evacuate at once | After the first care.
@@ -200,7 +200,7 @@ S: 4
 Q: A conscious diver complains of neck pain after a dive in shallow water. You should:
 - Force the neck to the straight position | Never force: the injury may become worse.
 - Ask the victim to turn the head to check | No movement.
-+ Ask the victim to keep the neck still in a comfortable position | Minimal movement.
++ Ask the victim to keep the neck still | Minimal movement. In full: Ask the victim to keep the neck still in a comfortable position.
 - Make the victim walk to the car | The spine must not move.
 E: A dive = suspected cervical spine injury.
 S: 6
@@ -216,7 +216,7 @@ S: 20, 22
 Q: Which areas can hide a major bleeding after a trauma?
 + The retroperitoneum | One of the five areas.
 + The thigh | Fracture of the femur.
-- The hand | Visible and small.
+- The hand and the wrist | Visible and small.
 + The abdomen | With the chest and the outside.
 E: Chest, abdomen, retroperitoneum, thigh and outside (on the ground).
 S: 5
@@ -225,30 +225,30 @@ S: 5
 Q: Regarding a chemical burn:
 + Rinse with a large amount of water | At least 10 minutes.
 - Neutralise an acid with an alkali | The reaction makes heat and worsens the burn.
-+ Remove the contaminated clothes and jewellery | It stops the contact.
++ Remove the contaminated clothes | It stops the contact. In full: Remove the contaminated clothes and jewellery.
 - Cover it with butter or toothpaste | Never.
 E: Water, a lot of water, and no neutralising agent.
 S: 25
 
 Q: An amputated finger should be:
 - Placed directly on ice | Risk of frostbite.
-- Frozen | The tissues are destroyed.
-- Put in alcohol | It destroys the tissues.
-+ Wrapped in a moist clean dressing, in a watertight bag, itself in ice-water | Cold without freezing.
+- Frozen as soon as possible | The tissues are destroyed.
+- Put in a glass of alcohol | It destroys the tissues.
++ Wrapped in a moist dressing | Cold without freezing. In full: Wrapped in a moist clean dressing, in a watertight bag, itself in ice-water.
 E: Moist dressing → bag → bag of ice and water.
 S: 24
 
 Q: When you splint a broken limb:
 - Immobilise only the broken bone | The two joints must be locked.
 + Immobilise the joint above and the joint below | Right.
-+ Check the pulse, the movement and the feeling before and after | Neurovascular status.
-- Put the splint directly on an open wound | Cover it first with a dry sterile dressing.
++ Check the pulse before and after | Neurovascular status. In full: Check the pulse, the movement and the feeling before and after.
+- Put the splint directly on the open wound | Cover it first with a dry sterile dressing.
 E: Look, check, cover, lock the joints, recheck.
 S: 15
 
 Q: Why should rings be removed from a burned hand?
-- To disinfect them | Not the reason.
-+ Because the swelling turns them into a tourniquet | Slide 25.
+- To disinfect them with alcohol | Not the reason.
++ Because the hand will swell | Slide 25. In full: Because the swelling turns them into a tourniquet.
 - Because gold prevents the healing | No.
 - To avoid an allergy | No.
 E: Take off jewellery early, before the oedema.

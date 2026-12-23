@@ -27,9 +27,9 @@ E: Angina = reversible injury; infarction = necrosis.
 S: 5
 
 Q: Indicate the drug that treats the attack in all three types of angina:
-- Aspirin | An antiplatelet drug, not for the attack.
+- Aspirin by mouth, 500 mg | An antiplatelet drug, not for the attack.
 - Calcium-channel blockers | Added in vasospastic angina.
-+ Nitroglycerin under the tongue | A vasodilator, donor of NO.
++ Sublingual nitroglycerin | A vasodilator, donor of NO.
 - Beta-blockers | They lower the heart rate, long-term treatment.
 E: Nitroglycerin treats the three types; calcium-channel blockers are added in Prinzmetal angina.
 S: 25, 27
@@ -76,9 +76,9 @@ E: Flutter: organised circuit, 250–350/min, sawtooth. Fibrillation: chaotic, 3
 S: 26, 27
 
 Q: Indicate the correct path of a clot formed in atrial fibrillation that causes a stroke:
-- Right atrium, pulmonary artery, brain | This gives a pulmonary embolism.
-+ Left atrium, aorta, carotid artery, cerebral artery | The left atrial appendage is the source.
-- Left atrium, vena cava, brain | The vena cava returns to the right heart.
+- Right atrium, pulmonary artery, lung, brain | This gives a pulmonary embolism.
++ Left atrium, aorta, carotid artery, brain | The left atrial appendage is the source.
+- Left atrium, superior vena cava, jugular vein, brain | The vena cava returns to the right heart.
 - Leg vein, right ventricle, brain | Venous thrombosis goes to the lung.
 E: Left atrial appendage → aorta → carotid → cerebral artery.
 S: 20, 23
@@ -110,7 +110,7 @@ E: AS and MR = systolic; AR and MS = diastolic.
 Q: Indicate the correct propositions regarding the heart sounds:
 + S1 is the closure of the mitral and tricuspid valves | Start of systole.
 + S2 is the closure of the aortic and pulmonary valves | Start of diastole.
-- S1 is the opening of the aortic valve | Valve closure makes the sound.
+- S1 is the opening of the aortic and pulmonary valves | Valve closure makes the sound.
 - Systole is between S2 and S1 | Between S1 and S2.
 E: S1 = atrioventricular valves close; S2 = arterial valves close.
 
@@ -123,13 +123,13 @@ E: Poiseuille: R = 8ηL / πr⁴, so 2⁴ = 16.
 
 Q: Indicate the correct proposition regarding valvular regurgitation:
 - The valve does not open fully | Stenosis.
-+ The valve does not close completely and blood flows backward | Also called insufficiency.
++ The valve does not close completely | Also called insufficiency. In full: The valve does not close completely and blood flows backward.
 - The blood flow stays silent | Turbulence gives a murmur.
 - It exists only on the aortic valve | On any valve.
 E: Stenosis = does not open; regurgitation = does not close.
 
 Q: Indicate the effect of acetylcholine on an artery that has lost its endothelium:
-- Relaxation, through nitric oxide | This needs the endothelium.
+- Relaxation, through the release of nitric oxide | This needs the endothelium.
 + Contraction, by a direct action on the smooth muscle | Calcium rises in the muscle cell.
 - No effect at all | It contracts.
 - Rupture of the plaque | No.
@@ -138,8 +138,8 @@ S: 19, 20
 
 Q: Indicate the factors that increase vascular resistance:
 + Vasoconstriction | The main minute-to-minute control.
-+ Polycythaemia (more red cells) | Blood viscosity goes up.
-- Vasodilation | It lowers the resistance.
++ Polycythaemia | Blood viscosity goes up. In full: Polycythaemia (more red cells).
+- Vasodilation by heat | It lowers the resistance.
 - A shorter vessel | Resistance rises with length.
 E: Viscosity, length and, above all, diameter.
 

@@ -44,9 +44,9 @@ E: Reflux for years + slow dysphagia for solids = peptic stricture; endoscopy st
 S: 15
 
 Q: Manometry in dysphagia is used to:
-- Take biopsies of a tumour | Endoscopy.
+- Take biopsies of a tumour of the oesophagus | Endoscopy.
 - Stage a cancer | CT and endoscopic ultrasound.
-+ Study peristalsis and the relaxation of the lower oesophageal sphincter | Motor disorders.
++ Study peristalsis and the lower sphincter | Motor disorders. In full: Study peristalsis and the relaxation of the lower oesophageal sphincter.
 - See the vocal cords | Laryngoscopy.
 E: Manometry = motor disorders (achalasia).
 S: 13
@@ -62,14 +62,14 @@ S: 4
 
 Q: Fever, abdominal cramps, tenesmus and bloody mucous stools suggest:
 - Secretory diarrhoea caused by a toxin | Watery, no blood.
-+ Invasive diarrhoea (Shigella, Salmonella, Campylobacter) | The germ enters the mucosa.
++ Invasive diarrhoea | The germ enters the mucosa. In full: Invasive diarrhoea (Shigella, Salmonella, Campylobacter).
 - Osmotic diarrhoea | No blood.
-- False diarrhoea of constipation | Hard stools.
+- False diarrhoea of a constipation | Hard stools.
 E: Blood + fever = invasive.
 S: 8
 
 Q: False diarrhoea of constipation is:
-+ Liquid stools around hard stools, in a constipated patient | The total stool weight is not increased.
++ Liquid stools around hard stools | The total stool weight is not increased. In full: Liquid stools around hard stools, in a constipated patient.
 - Involuntary loss of liquid stools | Anal incontinence.
 - Blood and mucus without faeces | Non-faecal discharge.
 - Watery stools with a toxin | Secretory diarrhoea.
@@ -86,10 +86,10 @@ S: 11
 
 # CH G6b
 Q: Profuse watery diarrhoea that continues during fasting suggests:
-- Osmotic diarrhoea | It stops with fasting.
+- Osmotic diarrhoea, by a laxative | It stops with fasting.
 - Motor diarrhoea | It improves with fasting.
-+ Secretory diarrhoea, as in a VIPoma | The gut secretes water actively.
-- Lactose intolerance | Osmotic.
++ Secretory diarrhoea | The gut secretes water actively. In full: Secretory diarrhoea, as in a VIPoma.
+- Lactose intolerance in an adult | Osmotic.
 E: Fasting test: osmotic stops; secretory goes on.
 S: 19, 20
 
@@ -105,21 +105,21 @@ Q: Osmotic diarrhoea — all true EXCEPT:
 - It stops with fasting | True.
 - Lactase deficiency is a cause | True.
 - Lactulose and mannitol are causes | True.
-+ The stools are bloody, with a bad general state | No blood, no deterioration.
++ The stools are bloody | No blood, no deterioration. In full: The stools are bloody, with a bad general state.
 E: A substance pulls water into the lumen; stop it and the diarrhoea stops.
 S: 20
 
 Q: The examination of a patient with chronic diarrhoea — which are TRUE?
 + The digital rectal examination is mandatory | Slide 15.
 + The thyroid, skin, joints and eyes must be examined | Signs outside the gut.
-- Family history is useless | IBD, cancer, coeliac disease.
+- Family history is useless in an adult patient | IBD, cancer, coeliac disease.
 - Drugs do not cause diarrhoea | NSAIDs, laxatives, antibiotics.
 E: History, abdomen, rectum, and the rest of the body.
 S: 14, 15
 
 # CH G7
 Q: The stools of the dysenteric syndrome are:
-+ Small, frequent, with mucus, blood and pus | Little faecal matter.
++ Small, with mucus, blood and pus | Little faecal matter. In full: Small, frequent, with mucus, blood and pus.
 - Large, watery and clear | Watery diarrhoea.
 - Greasy, pale and foul-smelling | Malabsorption.
 - Hard and rare | Constipation.
@@ -136,7 +136,7 @@ S: 15, 18
 
 Q: Dysenteric syndrome 5 days after starting antibiotics. The test to ask for is:
 - Anti-transglutaminase antibodies | Coeliac disease.
-+ Clostridium difficile toxin in the stools | Recent antibiotics.
++ Clostridium difficile toxin | Recent antibiotics. In full: Clostridium difficile toxin in the stools.
 - Colonic transit study | Constipation.
 - TSH | Motor diarrhoea.
 E: Antibiotics + diarrhoea = C. difficile.
