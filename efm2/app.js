@@ -35,6 +35,7 @@ const EFM2 = (() => {
   const PAT = window.EFM2VP || { init() { }, view() { home(); }, link: () => '', has: () => false };   // the virtual patients (patient.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
+  const LOAD = window.EFM2LOAD;   // the loading bar, 0 to 100 % (load.js)
   const HOME = window.EFM2HOME;   // the home page (home.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
@@ -243,10 +244,7 @@ const EFM2 = (() => {
   const extraOk = mid => !EXTRA[mid] || !!_xd[mid];
   function needMod(mid) {
     if (extraOk(mid)) return Promise.resolve();
-    return _xp[mid] = _xp[mid] || Promise.all(EXTRA[mid].map(f => new Promise((ok, no) => {
-      const sc = document.createElement('script'); sc.src = 'data/' + f + '.js?v=' + encodeURIComponent(window.EFM2_V || '');
-      sc.onload = ok; sc.onerror = () => no(new Error(f)); document.head.appendChild(sc);
-    }))).then(() => { _xd[mid] = true; }, e => { delete _xp[mid]; _xf[mid] = 1; throw e; });
+    return _xp[mid] = _xp[mid] || Promise.all(EXTRA[mid].map(f => LOAD.script('data/' + f + '.js?v=' + encodeURIComponent(window.EFM2_V || '')))).then(() => { _xd[mid] = true; }, e => { delete _xp[mid]; _xf[mid] = 1; throw e; });
   }
   addEventListener('online', () => { for (const k in _xf) delete _xf[k]; });
   const needAll = () => Promise.all(Object.keys(EXTRA).filter(x => DATA[x]).map(needMod));
@@ -579,7 +577,8 @@ const EFM2 = (() => {
     const nm = x => x.f.replace(/\.(pdf|pptx)$/i, '');
     const url = (d, i) => `slides/${d.d}/${i}.webp`;
     const U = d => d.u || 'Slide';   // a booklet counts pages
-    let img, stage, range, num, prevB, nextB, tok = 0, slow;
+    let img, stage, range, num, prevB, nextB, tok = 0, slow, off = null;
+    const unbar = () => { if (off) off(); off = null; if (stage) stage.classList.remove('busy'); };
     const build = () => {
       const d = decks[st.k]; st.i = Math.max(1, Math.min(d.n, +st.i || 1));
       el.innerHTML = `<div class="sv">
@@ -603,23 +602,25 @@ const EFM2 = (() => {
       const d = decks[st.k], my = ++tok, src = url(d, st.i);
       range.value = st.i; num.textContent = st.i; prevB.disabled = st.i <= 1; nextB.disabled = st.i >= d.n;
       const msg = stage.querySelector('.sv-msg');
-      clearTimeout(slow); slow = setTimeout(() => { if (my === tok) stage.classList.add('busy'); }, 180);
+      clearTimeout(slow); unbar();
+      const good = () => { clearTimeout(slow); unbar(); img.src = src; img.alt = `${U(d)} ${st.i} of ${nm(d)}`; msg.hidden = true; if (FS && FS.owner === el) FS.draw(); };
       // a slide that fails is tried again by itself (a short network blip), then a button tries once more
-      let tries = 0;
+      let tries = 0, rec;
+      const busy = () => { unbar(); const l = [stage].concat(FS && FS.owner === el ? [FS.o.querySelector('.svfs-img')] : []).map(x => LOAD.mini(x, () => rec.p, U(d) + ' ' + st.i)); off = () => l.forEach(f => f()); stage.classList.add('busy'); };
       const load = () => {
-        const im = new Image();
-        im.onload = () => { if (my !== tok) return; clearTimeout(slow); img.src = src; img.alt = `${U(d)} ${st.i} of ${nm(d)}`; stage.classList.remove('busy'); msg.hidden = true; };
-        im.onerror = () => {
+        rec = LOAD.img(src);
+        if (rec.ok) return good();
+        rec.done.then(() => { if (my === tok) good(); }, () => {
           if (my !== tok) return;
           if (++tries < 3) { setTimeout(() => { if (my === tok) load(); }, 700 * tries); return; }
-          clearTimeout(slow); stage.classList.remove('busy'); msg.hidden = false;
+          clearTimeout(slow); unbar(); msg.hidden = false;
           msg.innerHTML = 'This slide did not load. <button class="sv-retry" type="button">Try again</button>';
-          msg.querySelector('.sv-retry').onclick = ev => { ev.stopPropagation(); msg.hidden = true; stage.classList.add('busy'); tries = 0; load(); };
-        };
-        im.src = src;
+          msg.querySelector('.sv-retry').onclick = ev => { ev.stopPropagation(); msg.hidden = true; tries = 0; load(); busy(); };
+        });
       };
+      slow = setTimeout(() => { if (my === tok) busy(); }, 180);
       load();
-      for (const j of [st.i + 1, st.i - 1]) if (j >= 1 && j <= d.n) { const x = new Image(); x.src = url(d, j); }   // the next and the previous are ready before the tap
+      for (const j of [st.i + 1, st.i - 1]) if (j >= 1 && j <= d.n) LOAD.img(url(d, j));   // the next and the previous are ready before the tap
       if (FS && FS.owner === el) FS.draw();
     };
     const go = i => { const d = decks[st.k]; i = Math.max(1, Math.min(d.n, i)); if (i === st.i) return; st.i = i; show(); onMove && onMove(); };
@@ -631,7 +632,7 @@ const EFM2 = (() => {
         <div class="svfs-img"><img alt="" draggable="false"></div>
         <div class="svfs-bar"><button class="sv-b" type="button" data-f="-1" aria-label="Previous slide">‹</button><button class="sv-b" type="button" data-f="1" aria-label="Next slide">›</button></div>`;
       document.body.appendChild(o); document.body.classList.add('fs-open');
-      FS = { owner: el, o, draw: () => { const d = decks[st.k]; o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = `${U(d)} ${st.i} / ${d.n}`;
+      FS = { owner: el, o, draw: () => { const d = decks[st.k]; if (LOAD.img(url(d, st.i)).ok) o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = `${U(d)} ${st.i} / ${d.n}`;
         o.querySelector('[data-f="-1"]').disabled = st.i <= 1; o.querySelector('[data-f="1"]').disabled = st.i >= d.n; } };
       o.querySelector('.svfs-x').onclick = closeFull;
       o.querySelector('[data-f="-1"]').onclick = () => go(st.i - 1); o.querySelector('[data-f="1"]').onclick = () => go(st.i + 1);
@@ -789,8 +790,8 @@ const EFM2 = (() => {
     const base = subLink(mid, sid);
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, base]] : [C_S3, [s.title, base]];
     crumbs(pre.concat([['Summary', base + '/summary'], [code, '#']]));
-    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
-    Promise.all([loadSum(mid, sid, code), mid === PICMOD ? loadPics().catch(() => { }) : 0]).then(([d]) => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
+    $('#app').innerHTML = LOAD.html('Opening ' + esc(sumTitle(mid, sid, code)));
+    LOAD.wait(Promise.all([loadSum(mid, sid, code), mid === PICMOD ? loadPics().catch(() => { }) : 0])).then(([d]) => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
   }
   function renderSum(m, s, d, base) {
     const key = d.mod + '-' + d.sub + '-' + d.code;
@@ -973,9 +974,9 @@ const EFM2 = (() => {
     const m = DATA[PICMOD], mm = modMeta(PICMOD); if (!m) return home();
     if (sid && !m.subs.some(s => s.id === sid)) sid = '';
     setNav('home'); crumbs([C_S3, cMod(mm), ['Describe the picture', '#/photos']]);
-    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+    $('#app').innerHTML = LOAD.html('Opening the pictures');
     const tok = location.hash;
-    loadPics().then(() => { if (location.hash !== tok) return;
+    LOAD.wait(loadPics()).then(() => { if (location.hash !== tok) return;
       const inSub = (p, s) => p.ch.some(k => k.startsWith(PICMOD + '-' + s + '-')), all = window.EFM2_PICS.filter(p => !sid || inSub(p, sid));
       const miss = all.filter(p => picRec(p.id) && !picRec(p.id).r), done = all.filter(p => picRec(p.id)).length;
       if (PICF === 'm' && !miss.length) PICF = '';
@@ -1105,8 +1106,8 @@ const EFM2 = (() => {
     const head = n => `<header class="phead"><p class="when">Flashcards · ${fmtDay(Date.now())} ${fmtDM(Date.now())}</p><h1>Cards due today</h1>
       <p>${n ? `${n} card${n > 1 ? 's' : ''} from ${keys.length} chapter${keys.length > 1 ? 's' : ''} come back today. A card you knew comes back after 1, 3, 7, 14, then 30 days; a card you missed comes back the same day.` : 'No card is due today. Cards come back on their day once you have seen them in a summary (part Flashcards).'}</p></header>`;
     if (!list.length) { $('#app').innerHTML = head(0) + `<p><a class="btn" href="#/">Back home</a></p>`; return; }
-    $('#app').innerHTML = head(list.length) + '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
-    Promise.all(keys.map(key => { const [mid, sid, code] = key.split('-'); return loadSum(mid, sid, code).catch(() => null); })).then(ds => {
+    $('#app').innerHTML = head(list.length) + LOAD.html('Opening your cards');
+    LOAD.wait(Promise.all(keys.map(key => { const [mid, sid, code] = key.split('-'); return loadSum(mid, sid, code).catch(() => null); }))).then(ds => {
       if (!location.hash.startsWith('#/cards')) return;
       const items = [], by = {};
       keys.forEach((key, i) => { const d = ds[i]; if (!d) return; by[key] = d;
@@ -2482,14 +2483,14 @@ const EFM2 = (() => {
   }
   function enter() { document.body.classList.remove('gate'); showMe(); route(); setTimeout(() => DUEL.check(), 1500); }
   // the version (set in index.html) makes every phone fetch the new files after an update, not an old copy
-  function loadScript(src) { return new Promise((ok, ko) => { const x = document.createElement('script'); x.src = src + (window.EFM2_V ? '?v=' + window.EFM2_V : ''); x.onload = ok; x.onerror = ko; document.head.appendChild(x); }); }
+  function loadScript(src) { return LOAD.script(src + (window.EFM2_V ? '?v=' + window.EFM2_V : '')); }
   async function boot() {
     if (!CFG) {
       let g = null; try { g = localStorage.getItem('efm2-guest'); } catch (e) { }
       if (g) { USER = { guest: true, name: '' }; return enter(); }
       return loginView();
     }
-    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+    $('#app').innerHTML = LOAD.html('Opening EFM2', { a: .72, b: .88 });
     try { await loadScript('vendor/account.js'); } catch (e) { return loginView('Could not reach Google. Check your connection and reload.'); }
     let first = true, authErr = null;
     // the first answer of Firebase never comes on some blocked browsers: show the sign-in screen after a while
@@ -2502,7 +2503,7 @@ const EFM2 = (() => {
       if (owner && owner !== u.uid) forgetDevice();
       try { localStorage.setItem('efm2-owner', u.uid); } catch (e) { }
       USER = u; ACCT = null;
-      if (document.body.classList.contains('gate')) $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+      if (document.body.classList.contains('gate')) $('#app').innerHTML = LOAD.html('Reading your progress', { guess: true });
       // read the saved progress; on a slow network, open the site after 6 s and merge it when it arrives
       const read = window.EFM2Account.load(u.uid).then(c => ({ ok: true, c }), () => ({ ok: false }));
       const got = cloud => {
@@ -3375,10 +3376,12 @@ service cloud.firestore {
     };
     const want = pageNeeds(a, b).filter(x => DATA[x] && !extraOk(x) && !_xf[x]);
     if (want.length) {
-      const tok = location.hash;
-      if (a !== 'q') $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
+      const tok = location.hash, sum = a === 's3' && d === 'summary' && e && hasSum(b, c, decodeURIComponent(e)) ? decodeURIComponent(e) : '';
+      if (a !== 'q') $('#app').innerHTML = LOAD.html('Opening ' + (sum ? esc(sumTitle(b, c, sum)) : want.length > 1 ? 'all the modules' : esc(modMeta(want[0]).short)));
       // offline and never opened: the page is drawn with the prof questions only
-      return Promise.all(want.map(needMod)).catch(() => { }).then(() => { if (location.hash === tok) route(); });
+      // a chapter: its summary comes at the same time as its module, one bar for both
+      const files = want.map(needMod); if (sum) files.push(loadSum(b, c, sum).catch(() => { }), b === PICMOD ? loadPics().catch(() => { }) : 0);
+      return LOAD.wait(Promise.all(files)).catch(() => { }).then(() => { if (location.hash === tok) route(); });
     }
     // no cross-fade between pages (SAM, 20 Dec 2026: the site felt slow on a tap): the new page is drawn at once
     go();

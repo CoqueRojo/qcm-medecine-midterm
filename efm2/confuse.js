@@ -24,10 +24,7 @@ window.EFM2CONF = (() => {
   const D = mid => (window.EFM2_CONF_D || {})[mid];
   function need(mid) {
     if (D(mid)) return Promise.resolve();
-    return _p[mid] = _p[mid] || new Promise((ok, no) => {
-      const s = document.createElement('script'); s.src = `confuse/${mid}.js?v=${V()}`;
-      s.onload = ok; s.onerror = () => { delete _p[mid]; s.remove(); no(new Error(mid)); }; document.head.appendChild(s);
-    });
+    return _p[mid] = _p[mid] || window.EFM2LOAD.script(`confuse/${mid}.js?v=${V()}`).catch(e => { delete _p[mid]; throw e; });
   }
   const tabs = (mid, s, c) => ((D(mid) || {})[s] || {})[c] || [];
 
@@ -64,7 +61,8 @@ window.EFM2CONF = (() => {
   // in a chapter summary: the box is filled when the tables have come
   function fill(box, mid, s, c) {
     if (!box) return;
-    box.innerHTML = '<p class="small">Loading…</p>';
+    box.innerHTML = '<div class="ld-box"></div>';
+    const it = window.EFM2LOAD.follow(need(mid), `confuse/${mid}.js`); window.EFM2LOAD.mini(box.firstChild, it, 'Tables');
     need(mid).then(() => { if (box.isConnected) chapter(box, mid, s, c); }, () => {
       if (!box.isConnected) return;
       box.innerHTML = '<p>The tables did not load. Check the connection.</p><p><button class="btn go" type="button">Try again</button></p>';
@@ -132,8 +130,8 @@ window.EFM2CONF = (() => {
     if (f && !has(mid, f)) { location.replace('#/mix/' + mid); return; }
     const tok = location.hash;
     if (D(mid)) return page(mid, f);
-    $('#app').innerHTML = '<div class="splash"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h7l2-3 3 9 3-17 3 11h10"/></svg></div>';
-    need(mid).then(() => { if (location.hash === tok) page(mid, f); }, () => {
+    $('#app').innerHTML = window.EFM2LOAD.html('Opening the tables');
+    window.EFM2LOAD.wait(need(mid)).then(() => { if (location.hash === tok) page(mid, f); }, () => {
       if (location.hash !== tok) return;
       $('#app').innerHTML = '<div class="soonbox"><div><b>The tables did not load.</b><p>Check your connection.</p><p><button class="btn go" type="button">Try again</button></p></div></div>';
       $('#app .btn').onclick = () => view(mid, f);
