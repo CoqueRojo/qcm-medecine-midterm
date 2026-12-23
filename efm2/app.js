@@ -2804,6 +2804,8 @@ const EFM2 = (() => {
     return l;
   }
   const focusOf = d => calMods().find(mm => focusDays(mm).includes(d)) || null;
+  // cram only (23 Dec, SAM: History): every pass of the module in its own last days, none on the mixed days, no 3rd pass
+  const calCram = (C, t) => !!(C && C.cram && t.mm && C.cram[t.mm.id]);
   const calState2 = (C, k) => (C && C.st && C.st[k]) || 0;   // 0 to learn, 1 already learned, 2 not on the exam
   // the daily recall: the chapters learned the day before and a week before
   function recallOf(C, d) {
@@ -2814,7 +2816,7 @@ const EFM2 = (() => {
   // no day on purpose: not on the exam, or its pass was done before the calendar
   function calNoDay(t, C) {
     const st = calState2(C, t.lk || t.k);
-    return st === 2 || (t.kind === 'L' && (st === 1 || st === 3)) || (t.kind === 'V' && st === 3);
+    return st === 2 || (t.kind === 'L' && (st === 1 || st === 3)) || (t.kind === 'V' && st === 3) || (t.kind === 'W' && calCram(C, t));
   }
   function calDone(it, t, C) {
     if (it.x === 1) return true; if (it.x === 0) return false;
@@ -2876,7 +2878,7 @@ const EFM2 = (() => {
   function calBuild(keep, catchUp, fix) {
     const rel = (fix && fix.rel) || {}, relK = (fix && fix.lk) || {};
     const today = dayKey(Date.now()), C = Object.assign({ h: CAL_DEF.h, he: CAL_DEF.he, off: {}, made: Date.now(), s: today }, keep || {});
-    C.off = Object.assign({}, C.off || {}); C.st = Object.assign({}, C.st || {}); C.hd = Object.assign({}, C.hd || {}); C.v = CAL_V;
+    C.off = Object.assign({}, C.off || {}); C.st = Object.assign({}, C.st || {}); C.hd = Object.assign({}, C.hd || {}); C.cram = Object.assign({}, C.cram || {}); C.v = CAL_V;
     const old = {}; for (const o of (keep && keep.it) || []) old[o.k] = o;
     const up = calMods().filter(mm => exDay(mm) > today), FD = {}; for (const mm of calMods()) for (const d of focusDays(mm)) FD[d] = mm;
     const used = {}, cap = d => calCap(C, d), add = (d, n) => { used[d] = (used[d] || 0) + n; }, room = d => Math.max(0, cap(d) - (used[d] || 0));
@@ -2887,7 +2889,7 @@ const EFM2 = (() => {
       const o = old[t.k] || { k: t.k }, keepX = o.x === 0 ? { x: 0 } : o.x === 1 ? { x: 1 } : {};
       const st = calState2(C, t.lk || t.k);
       if (o.rm) { out[t.k] = o; continue; }
-      if (st === 2) { out[t.k] = Object.assign({}, o, { d: '' }); continue; }                         // not on the exam
+      if (st === 2 || (t.kind === 'W' && calCram(C, t))) { out[t.k] = Object.assign({}, o, { d: '' }); continue; }   // not on the exam, or no 3rd pass (cram only)
       if ((t.kind === 'L' && (st === 1 || st === 3)) || (t.kind === 'V' && st === 3)) { out[t.k] = Object.assign({}, o, { d: '' }); continue; }   // passes done before the calendar
       if (exDay(t.mm) <= today) { out[t.k] = old[t.k] || { k: t.k, d: '' }; continue; }        // its exam is today or over
       if (calDone(o, t, C)) { out[t.k] = Object.assign({}, o, { d: o.d || '' }); continue; }
@@ -2905,7 +2907,7 @@ const EFM2 = (() => {
     // « Spread them » (23 Dec, SAM): the late tasks over the coming week, each on the lightest of the 7 days from today
     // (the longest first), so that no day gets all of them; before its exam and before the next pass of its chapter
     if (late.length) {
-      const ok = (t, x) => cap(x) > 0 && x < exDay(t.mm) && (!FD[x] || (FD[x] === t.mm && t.kind !== 'L'));
+      const ok = (t, x) => cap(x) > 0 && x < exDay(t.mm) && (C.cram[t.mm.id] ? FD[x] === t.mm : !FD[x] || (FD[x] === t.mm && t.kind !== 'L'));
       const nxt = t => { const n = { L: 'V', V: 'W', W: 'X' }[t.kind]; return n ? out[n + t.k.slice(1)] : null; };
       late.sort((a, b) => b.min - a.min);
       for (const t of late) {
@@ -2927,6 +2929,16 @@ const EFM2 = (() => {
     const left = [], own1 = {};
     for (const mm of up) {
       own1[mm.id] = focusDays(mm).filter(d => d >= today);
+      if (C.cram[mm.id]) {
+        // cram only: the cram and the mock exam on the eve, the 1st passes from the first of its days, then the 2nd passes
+        // on a later day than their 1st pass; what does not fit stays in these days (step 3)
+        const F = own1[mm.id], rest = alap(free.filter(t => t.mm === mm && (t.kind === 'X' || t.kind === 'M')), F);
+        for (const t of free.filter(t => t.mm === mm && t.kind === 'L').concat(free.filter(t => t.mm === mm && t.kind === 'V'))) {
+          const l = t.kind === 'V' ? out[t.lk] : null, x = F.find(d => fits(d, t.min) && (!l || !l.d || d > l.d));
+          if (x) { out[t.k].d = x; add(x, t.min); } else rest.push(t);
+        }
+        own1[mm.id].rest = []; left.push(...rest); continue;
+      }
       // the 4th passes (cram) and the mock exam from the eve backwards; then from the first of these days forwards, the 3rd
       // passes, after as many 2nd passes as leave room for all the 3rd passes (what does not fit goes to the mixed days)
       const F = own1[mm.id], rest = alap(free.filter(t => t.mm === mm && (t.kind === 'X' || t.kind === 'M')), F);
@@ -2948,7 +2960,7 @@ const EFM2 = (() => {
     const mixed = []; for (let x = today; x <= lastDay; x = dPlus(x, 1)) if (!FD[x]) mixed.push(x);
     const L = {}, credit = {}, work = mm => L[mm.id].reduce((a, t) => a + t.min, 0), end = {};
     for (const mm of up) {
-      L[mm.id] = free.filter(t => t.mm === mm && t.kind === 'L').concat(own1[mm.id].rest); credit[mm.id] = 0;
+      L[mm.id] = C.cram[mm.id] ? [] : free.filter(t => t.mm === mm && t.kind === 'L').concat(own1[mm.id].rest); credit[mm.id] = 0;
       const f = own1[mm.id][0] || exDay(mm); end[mm.id] = mixed.filter(x => x < f).pop() || '';
     }
     for (const x of mixed) {
@@ -2986,7 +2998,7 @@ const EFM2 = (() => {
     const order = calTasks(), lastOf = t => { let d = today; for (const u of order) { if (u === t) break; if (u.mm === t.mm && u.kind === t.kind && out[u.k] && out[u.k].d > d && !left.includes(u)) d = out[u.k].d; } return d; };
     for (const t of order.filter(t => left.includes(t))) {
       // a 1st pass stays on a mixed day (never in the last days of its own module, after its reviews)
-      const eve = dPlus(exDay(t.mm), -1), from = lastOf(t) > eve ? today : lastOf(t), ok = x => !FD[x] || (FD[x] === t.mm && t.kind !== 'L');
+      const eve = dPlus(exDay(t.mm), -1), from = lastOf(t) > eve ? today : lastOf(t), ok = x => C.cram[t.mm.id] ? FD[x] === t.mm : !FD[x] || (FD[x] === t.mm && t.kind !== 'L');
       let d = null;
       for (let x = from; x <= eve; x = dPlus(x, 1)) if (ok(x) && fits(x, t.min)) { d = x; break; }
       if (!d) {
@@ -3014,7 +3026,7 @@ const EFM2 = (() => {
       let t = T[it.k];
       if (!t && it.k.startsWith('T|')) t = { k: it.k, kind: 'T', min: it.min || 0 };
       if (!t && it.k.startsWith('D|')) t = { k: it.k, kind: 'D', min: REC_MIN };
-      if (!t || (t.mm && calState2(C, t.lk || t.k) === 2)) continue;
+      if (!t || (t.mm && (calState2(C, t.lk || t.k) === 2 || (t.kind === 'W' && calCram(C, t))))) continue;
       // passes done before the calendar: not tasks of the plan
       if (it.x !== 0 && ((t.kind === 'L' && [1, 3].includes(calState2(C, t.k))) || (t.kind === 'V' && calState2(C, t.lk) === 3))) continue;
       const done = calDone(it, t, C), late = !done && it.d && it.d < today && t.kind !== 'D';   // a missed recall is not carried over
@@ -3173,7 +3185,9 @@ const EFM2 = (() => {
       <p class="small">Every chapter gets three passes, each shorter: the 1st (summary and every prof question), the 2nd two days later at least, the 3rd on the last days before its exam. Mark what you have already done; tap again to put it back to learn. The calendar is placed again at once.</p>`;
     if (empty) h += `<p><button class="btn go" id="calsam">Fill it in with what I told Claude on 20 December</button></p>`;
     for (const mm of mods) {
-      h += `<div class="cw-m" style="--cc:${tc(mm.color)}"><p class="cw-t"><b>${esc(mm.short)}</b><small>${fmtDay(mm.date)} ${fmtDM(mm.date)}</small></p>`;
+      const cr = !!(C.cram && C.cram[mm.id]), fd = focusDays(mm);
+      h += `<div class="cw-m" style="--cc:${tc(mm.color)}"><p class="cw-t"><b>${esc(mm.short)}</b><small>${fmtDay(mm.date)} ${fmtDM(mm.date)}</small>
+        <button type="button" class="cw-mb cw-cram${cr ? ' on' : ''}" data-cram="${mm.id}" aria-pressed="${cr}" title="Every chapter of ${esc(mm.short)} only in its last days, ${dShort(fd[0])} to ${dShort(fd[fd.length - 1])}: its time on the other days goes to the other modules">${cr ? '✓ Only in its last days' : 'Only in its last days'}</button></p>`;
       for (const s of DATA[mm.id].subs) {
         const l = T.filter(t => t.mm === mm && t.s === s); if (!l.length) continue;
         h += `<div class="cw-s"><p class="cw-sn"><span>${esc(s.title)}</span><button type="button" class="lk" data-cwall="${mm.id}|${s.id}">${l.every(t => st[t.k]) ? 'all back to learn' : 'all learned'}</button></p><div class="cw-c">${l.map(t => { const v = st[t.k] || 0; return `<button type="button" class="cw-x s${v}" data-cw="${esc(t.k)}" title="${esc(t.code + ' · ' + t.title)}" aria-label="${esc(t.code + ' ' + t.title + ': ' + CW[v])}"><b>${esc(t.code)}</b><small>${CW[v]}</small></button>`; }).join('')}</div></div>`;
@@ -3188,6 +3202,13 @@ const EFM2 = (() => {
     // a chapter changed: only its passes are placed again; the fill-in of 20 Dec places the whole calendar again
     const go = (msg, lk) => { const y = window.scrollY; _calW = true; calSave(lk ? calBuild(S.cal, false, { lk }) : calBuild(S.cal, true)); if (msg) toast(msg); calView(); window.scrollTo(0, y); };
     w.querySelectorAll('[data-cwm]').forEach(b => b.onclick = () => { _cwMode = +b.dataset.cwm; w.querySelectorAll('[data-cwm]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); }); });
+    // cram only: the whole calendar is placed again, so that the time freed goes to the other modules
+    w.querySelectorAll('[data-cram]').forEach(b => b.onclick = () => {
+      const id = b.dataset.cram, cr = S.cal.cram = Object.assign({}, S.cal.cram || {}), mm = calMods().find(x => x.id === id);
+      if (cr[id]) delete cr[id]; else cr[id] = 1;
+      const y = window.scrollY; _calW = true; calSave(calBuild(S.cal, false));
+      toast(cr[id] ? `${mm.short}: everything in its last days. The other modules got its time.` : `${mm.short}: back on the mixed days too.`); calView(); window.scrollTo(0, y);
+    });
     const sam = $('#calsam'); if (sam) sam.onclick = () => { S.cal.st = Object.assign({}, CAL_SAM.st); S.cal.hd = Object.assign({}, CAL_SAM.hd, S.cal.hd || {}); go('Filled in. Check it and tap a chapter to change it.'); };
     w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw; if (st[k] === _cwMode) delete st[k]; else st[k] = _cwMode; go('', { [k]: 1 }); });
     w.querySelectorAll('[data-cwall]').forEach(b => b.onclick = () => {
