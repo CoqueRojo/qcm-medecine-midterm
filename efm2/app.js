@@ -2882,7 +2882,7 @@ const EFM2 = (() => {
     const used = {}, cap = d => calCap(C, d), add = (d, n) => { used[d] = (used[d] || 0) + n; }, room = d => Math.max(0, cap(d) - (used[d] || 0));
     // a task fits when the day keeps under its hours (15 min of slack); a task longer than a whole day takes a free full day
     const fits = (d, n) => cap(d) > 0 && ((used[d] || 0) + n <= cap(d) + 15 || (!(used[d] || 0) && cap(d) >= C.h * 60));
-    const out = {}, free = [];
+    const out = {}, free = [], late = [];
     for (const t of calTasks()) {
       const o = old[t.k] || { k: t.k }, keepX = o.x === 0 ? { x: 0 } : o.x === 1 ? { x: 1 } : {};
       const st = calState2(C, t.lk || t.k);
@@ -2893,7 +2893,7 @@ const EFM2 = (() => {
       if (calDone(o, t, C)) { out[t.k] = Object.assign({}, o, { d: o.d || '' }); continue; }
       if (o.d && o.d < today && !catchUp && keep) { out[t.k] = o; continue; }                    // late: stays on its day
       if ((o.p || (fix && !relK[t.lk || t.k])) && o.d >= today && o.d < exDay(t.mm) && !rel[o.d]) { out[t.k] = o; add(o.d, t.min); continue; } // moved by hand, or a fixed calendar
-      out[t.k] = Object.assign({ k: t.k, d: '' }, keepX); free.push(t);
+      out[t.k] = Object.assign({ k: t.k, d: '' }, keepX); (fix && catchUp && o.d && o.d < today ? late : free).push(t);
     }
     // own tasks still ahead take their time first
     const own = ((keep && keep.it) || []).filter(o => o.k.startsWith('T|'));
@@ -2902,6 +2902,22 @@ const EFM2 = (() => {
     const rec = ((keep && keep.it) || []).filter(o => o.k.startsWith('D|') && o.d < today);
     const lastDay = up.length ? dPlus(exDay(up[up.length - 1]), -1) : today;
     for (let x = today; x <= lastDay; x = dPlus(x, 1)) if (!FD[x] && cap(x) >= 60) { const o = old['D|' + x] || {}; rec.push(Object.assign({ k: 'D|' + x, d: x }, o.x != null ? { x: o.x } : {}, o.rm ? { rm: 1 } : {})); if (!o.rm) add(x, REC_MIN); }
+    // « Spread them » (23 Dec, SAM): the late tasks over the coming week, each on the lightest of the 7 days from today
+    // (the longest first), so that no day gets all of them; before its exam and before the next pass of its chapter
+    if (late.length) {
+      const ok = (t, x) => cap(x) > 0 && x < exDay(t.mm) && (!FD[x] || (FD[x] === t.mm && t.kind !== 'L'));
+      const nxt = t => { const n = { L: 'V', V: 'W', W: 'X' }[t.kind]; return n ? out[n + t.k.slice(1)] : null; };
+      late.sort((a, b) => b.min - a.min);
+      for (const t of late) {
+        const n = nxt(t), lim = n && n.d && n.d >= today ? dPlus(n.d, t.kind === 'W' ? 0 : -1) : '';
+        const days = []; for (let x = today, i = 0; i < 7; x = dPlus(x, 1), i++) if (ok(t, x) && (!lim || x <= lim)) days.push(x);
+        if (!days.length) for (let x = today; x < exDay(t.mm); x = dPlus(x, 1)) if (ok(t, x)) days.push(x);
+        if (!days.length) { free.push(t); continue; }
+        let d = days.reduce((a, x) => ((used[x] || 0) + t.min) / cap(x) < ((used[a] || 0) + t.min) / cap(a) ? x : a);
+        if (!fits(d, t.min)) for (let x = dPlus(days[days.length - 1], 1); x < exDay(t.mm) && (!lim || x <= lim); x = dPlus(x, 1)) if (ok(t, x) && fits(x, t.min)) { d = x; break; }   // the week is full: a later day with room
+        out[t.k].d = d; add(d, t.min);
+      }
+    }
     const alap = (seq, days) => {
       let i = seq.length - 1;
       for (let j = days.length - 1; j >= 0 && i >= 0; j--) while (i >= 0 && fits(days[j], seq[i].min)) { out[seq[i].k].d = days[j]; add(days[j], seq[i].min); i--; }
@@ -3074,7 +3090,7 @@ const EFM2 = (() => {
         <div class="cal-sum"><div class="cal-big"><b>${pct(dn, tot)}<small>%</small></b><span>done</span></div>
           <div class="cal-st ${late.length ? 'lo' : 'hi'}"><b>${st}</b><span>${hm2(dn)} of ${hm2(tot)} planned${ahead ? ` · ${ahead} done early` : ''}</span></div></div>
         <div class="cal-bar" role="img" aria-label="${pct(dn, tot)}% done, ${pct(due, tot)}% planned until yesterday"><i class="dn" style="width:${(100 * dn / Math.max(1, tot)).toFixed(1)}%"></i><i class="due" style="left:${(100 * due / Math.max(1, tot)).toFixed(1)}%"></i></div>
-        ${late.length ? `<div class="cal-late"><span><b>${late.length} late task${late.length > 1 ? 's' : ''}</b> stay on their day in red until you move them.</span><button class="btn go" id="calcatch">Spread them over the coming days</button></div>` : ''}
+        ${late.length ? `<div class="cal-late"><span><b>${late.length} late task${late.length > 1 ? 's' : ''}</b> stay on their day in red until you move them.</span><button class="btn go" id="calcatch">Spread them over the coming week</button></div>` : ''}
         ${C.over ? `<p class="cal-warn">Too much for ${C.h} hours a day: ${hm2(C.over)} did not fit and went on the lightest days. Add an hour a day, or mark the chapters you already know in “Where I am”.</p>` : ''}
         <ul class="cal-mods">${mods.map(mm => {
           const mr = rows.filter(r => r.t.mm === mm), md = mr.filter(r => r.done).length, ml = mr.filter(r => r.late).length, dl = daysLeft(mm.date);
@@ -3133,7 +3149,7 @@ const EFM2 = (() => {
       b.ondragleave = () => b.classList.remove('drop');
       b.ondrop = e => { e.preventDefault(); b.classList.remove('drop'); calMove(e.dataTransfer.getData('text/plain'), b.dataset.cd); };
     });
-    const cc = $('#calcatch'); if (cc) cc.onclick = () => { calSave(calBuild(S.cal, true, true)); toast('The late tasks are on the coming days.'); calView(); };
+    const cc = $('#calcatch'); if (cc) cc.onclick = () => { calSave(calBuild(S.cal, true, true)); toast('The late tasks are spread over the coming week.'); calView(); };
     $('#calh').onchange = e => { S.cal.h = +e.target.value; reb(true); toast('Calendar placed again for ' + S.cal.h + ' hours a day.'); };
     $('#calhe').onchange = e => { S.cal.he = +e.target.value; reb(true); };
     const rb = $('#calrb'); rb.onclick = () => {
