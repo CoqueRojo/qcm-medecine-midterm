@@ -185,6 +185,22 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   await pc2.evaluate(() => { localStorage.setItem('efm2-theme', 'dark'); location.hash = '#/cal'; }); await pc2.reload(); await pc2.waitForTimeout(1500);
   await pc2.screenshot({ path: `${SHOTS}/cal-dark.png` });
 
+  // History only in its last days (SAM 23 Dec): none on the mixed days, its time to the other modules
+  const before = await pc2.evaluate(() => EFM2._t.cal());
+  await pc2.evaluate(() => { const w = document.querySelector('#calwhere'); if (w) w.open = true; });
+  await pc2.click('[data-cram="hist"]'); await pc2.waitForTimeout(600);
+  const cr = await pc2.evaluate(() => EFM2._t.cal()), TK = {}; for (const t of tasks) TK[t.k] = t;
+  const hs = cr.it.filter(o => /^[LVWXM]\|hist\|/.test(o.k) || o.k === 'M|hist');
+  const hd = hs.filter(o => o.d).map(o => o.d);
+  check('History only in its last days: every History task on 15-17 Jan, none on the other days', hd.length && hd.every(d => d >= '2027-01-15' && d <= '2027-01-17'), [...new Set(hd)].sort().join(' '));
+  check('History only in its last days: every 1st pass has a day, no 3rd pass', hs.filter(o => /^L\|/.test(o.k)).every(o => o.d) && hs.filter(o => /^W\|/.test(o.k)).every(o => !o.d) && !!hs.find(o => o.k === 'M|hist' && o.d === '2027-01-17'), '');
+  const ld2 = {}; for (const o of cr.it) if (o.d && !o.rm && o.x !== 1) ld2[o.d] = (ld2[o.d] || 0) + (TK[o.k] ? TK[o.k].min : o.k[0] === 'D' ? 30 : o.min || 0);
+  check('History only in its last days: 15 Jan holds 4 h at most, 16 and 17 Jan 6 h', (ld2['2027-01-15'] || 0) <= 255 && (ld2['2027-01-16'] || 0) <= 375 && (ld2['2027-01-17'] || 0) <= 375, [ld2['2027-01-15'], ld2['2027-01-16'], ld2['2027-01-17']].join(' '));
+  const pre = before.it.filter(o => /\|hist\|/.test(o.k) && o.d && o.d < '2027-01-15' && o.d >= '2026-12-22').length;
+  check('History only in its last days: it had days before (the test means something), the button shows it is on', pre > 0 && /✓/.test(await pc2.textContent('[data-cram="hist"]')), pre);
+  await pc2.click('[data-cram="hist"]'); await pc2.waitForTimeout(600);
+  check('History back on the mixed days too', (await pc2.evaluate(() => EFM2._t.cal())).it.some(o => /^L\|hist\|/.test(o.k) && o.d && o.d < '2027-01-15'));
+
   // a calendar of the first version (19 Dec, 6 h, one task a part): placed again at 5 h, one task a chapter, the ticks kept
   const v1 = { t: Date.parse('2026-12-19T12:00:00Z'), made: Date.parse('2026-12-19T09:00:00Z'), s: '2026-12-19', h: 6, he: 3, off: {},
     it: ['A1', 'A2', 'A3', 'A4', 'A5', 'A6'].map(p => ({ k: 'L|vf|A|' + p, d: '2026-12-20', x: 1 })).concat(['N2a', 'N2b', 'N2c'].map(c => ({ k: 'L|anat3|' + c, d: '2026-12-21', x: c === 'N2c' ? undefined : 1 })),
