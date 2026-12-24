@@ -1,0 +1,33 @@
+!title: The larynx: the framework
+!sub: Anatomy 3 · ENT
+!ac: #1278ac
+@open E5c c=.07,0,1,1
+What is the first job of the larynx? The voice? No. >> T The first job of the larynx: the *voice*?
+It is a door. It stops the food from falling into your lungs. >> T@"door" No. It is a *door* for your lungs.
+Let's build this door, piece by piece. >> T TITLE
+@fig E5c cut c=.07,0,1,1 | Three big pieces
+The larynx is in the middle of the neck, from C4 to C6. >> N@"C4" From *C4 to C6*
+Start with the cricoid. It is the only complete ring of the airway. >> H Cricoid Cartilage && N@"only" *Cricoid*: the only full ring
+Above it, the thyroid cartilage. It is like an open book. Its front edge is your Adam's apple. >> H@"thyroid" Thyroid Cartilage && H@"front" Laryngeal prominence && N *Thyroid*: open at the back
+Then the epiglottis, like a leaf, behind the tongue. >> H Epiglottis
+But be careful. The hyoid bone is above. The larynx hangs from it, but it is not a part of the larynx. >> H Hyoid bone && N@"not" The hyoid is *not* a part of it
+@fig E5d | Three small pairs
+Now, look from behind. Two small pyramids sit on the cricoid. They are the arytenoids. >> H@"pyramids" Arytenoid cartilage && N@"sit" *Arytenoids*: on the cricoid
+On their top, the corniculates. And in the fold next to them, the cuneiforms. >> H Corniculate cartilage && N *Corniculates*, *cuneiforms*
+Three alone, and three pairs. It makes nine cartilages. >> N@"nine" 3 + 3 pairs = *9* cartilages
+@fig E5h | The arytenoid has two arms
+The vocal process points to the front. The vocal cord is attached to it. >> H Vocal process && N *Vocal* process: front, the cord
+The muscular process points to the side. The muscles pull on it. >> H Muscular process && N *Muscular* process: side, the muscles
+@fig E5e | Two joints, two movements
+The joint between the cricoid and the arytenoid opens and closes the cords. >> H@"joint" Cricoarytenoid joint && N@"opens" *Crico-arytenoid*: open, close
+The joint between the cricoid and the thyroid stretches the cords, like the string of a guitar. >> H@"joint" Cricothyroid joint && N@"stretches" *Crico-thyroid*: stretch
+@fig E5f | The strings
+The vocal ligament goes from the thyroid cartilage, in front, to the arytenoid, behind. >> H Vocal ligament;Arytenoid cartilage && N *Vocal ligament*: thyroid to arytenoid
+Just above it, there is the vestibular ligament, in the false cord. >> H Vestibular ligament && N *Vestibular* ligament: false cord
+@quiz
+The arytenoid sits on which cartilage? The thyroid, or the cricoid? >> ? The *arytenoid* sits on: the thyroid, or the cricoid?
+The cricoid. This question comes back very often. >> = On the *cricoid*
+@recap
+Keep three things. Nine cartilages, and the hyoid is not one of them. >> +@"Nine" *9* cartilages, without the hyoid
+Vocal process in front, muscular process on the side. >> + *Vocal* process: front. *Muscular*: side
+One joint opens and closes, the other one stretches. >> + Crico-*arytenoid*: opens. Crico-*thyroid*: stretches

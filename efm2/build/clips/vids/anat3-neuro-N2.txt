@@ -1,0 +1,49 @@
+!title: The cerebrum
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #5b4bb3
+@open N2az51a
+A patient wakes up. The left arm and the left leg do not move. >> T The left arm and the left leg do not move.
+Where is the lesion? At the end of this video, you will know. >> T TITLE
+@fig N4a | Two walls of dura
+First, the box. Two folds of dura divide the skull. >> F
+The falx is vertical, between the two hemispheres. >> H Falx cerebri && N *Falx*: between the hemispheres
+The tentorium is horizontal. The cerebrum is above, the cerebellum is under. >> H Tentorium cerebelli && N *Tentorium*: the floor under the cerebrum
+It has an opening for the brainstem, the foramen of {Pacchioni|Pakkioni}. >> N its opening: *Pacchioni* && O .6,.5,.09,.08
+@fig N2az18b | Two grooves to know
+On the surface, find two grooves. The central sulcus. >> H Central sulcus && W .44,.02 .45,.17 .52,.3 .55,.45 .56,.56
+In front of it, the frontal lobe. Behind it, the parietal lobe. >> H Frontal lobe;Parietal lobe && N *Central*: frontal / parietal
+And the lateral sulcus. The temporal lobe is under it. >> H Lateral fissure && W #1278ac .45,.45 .47,.57 .57,.64 .66,.7 .7,.78 && N *Lateral*: temporal lobe is under it
+Open it with your fingers, and at the bottom, you find a hidden lobe, the insula. >> O .57,.65,.07,.07 && N *Insula*: at its bottom
+@fig N2az51a | One strip moves, one strip feels
+Just in front of the central sulcus is the motor strip. The order to move your hand leaves from here. >> H Motor cortex && N precentral gyrus = *motor*
+Just behind it is the sensory strip. >> H Somatosensory cortex && N postcentral gyrus = *sensory*
+The temporal lobe hears. >> O .5,.55,.09,.06
+And the occipital lobe sees. >> H Vision
+@fig N2az25a | Speaking, understanding
+Broca's area lets you speak. With a lesion here, the patient understands, but cannot find the words. >> H Broca's area && O .23,.42,.1,.12 && N *Broca*: understands, cannot speak
+Wernicke's area lets you understand. With a lesion here, the patient talks a lot, but it makes no sense. >> H Wernicke's area && O .52,.5,.08,.1 && N *Wernicke*: speaks, does not understand
+@fig N2bz33a | The bridges, seen from inside
+Now cut the brain in the middle. The two hemispheres are joined by a big bridge, the corpus callosum. >> H corpus callosum && N *Corpus callosum*: the big bridge
+From front to back. Genu, the knee. Body. And splenium, at the back. >> H genu;body;splenium && N genu → body → *splenium* (back)
+Under it, a smaller arch, the fornix. It is the cable of memory. >> H fornix && N *Fornix*: memory. Hippocampus → mammillary bodies
+@fig N10aa | The deep grey islands
+Inside, there are grey islands, the basal ganglia. They do not give the order to move. They make it smooth. >> F && N they make movement *smooth*
+Caudate and putamen together are the striatum. >> H Caudate nucleus (body);Putamen && N caudate + putamen = *striatum*
+Putamen and pallidum together are the lentiform nucleus. The two P's. >> H Putamen;Globus palidus (ext. segment);Globus palidus (int. segment) && N putamen + pallidum = *lentiform*
+And the thalamus? It is their neighbour, but it is not a basal ganglion. >> O .4,.52,.09,.1 && N the thalamus is *not* one of them
+@fig N10aa | The motorway
+Between the thalamus and the lentiform nucleus, there is a white band, the internal capsule. >> H Internal capsule && O .485,.54,.02,.09 && N *Internal capsule*: thalamus / lentiform
+All the orders to move pass here, squeezed together. >> w .6,.07 .56,.24 .53,.38 .487,.5 .46,.66 && w .73,.3 .6,.35 .54,.42 .489,.51 .462,.66
+So a tiny stroke here paralyses the face, the arm and the leg, all equally. >> N a tiny stroke: face, arm, leg *equally*
+@quiz
+So, our patient. The left arm and the left leg are weak. Which side is the stroke? >> ? Left arm and left leg are weak. Which *side* is the stroke?
+On the right. Most motor fibres cross to the other side. >> = On the *right*: the motor fibres cross
+@list | Parkinson, in one line
+The basal ganglia need dopamine. It is made in the substantia nigra. >> + *Substantia nigra* makes dopamine | in the midbrain
+Less dopamine, and movement becomes stiff, slow, and shaky. It is Parkinson's disease. >> + Less dopamine = *Parkinson* | stiff, slow, tremor
+But there is no paralysis. >> x Paralysis | the motor path is intact
+And the electrode of the surgeon goes into the subthalamic nucleus, not into the thalamus. >> y The electrode goes in the *subthalamic nucleus* | not the thalamus
+@recap
+Keep three things. The insula is at the bottom of the lateral sulcus. >> +@.4 *Insula* = bottom of the *lateral* sulcus
+Striatum is caudate and putamen. Lentiform is the two P's. >> + Striatum = caudate + putamen. Lentiform = *2 P's*
+And one side of the brain moves the other side of the body. >> + A *right* stroke gives a *left* weakness

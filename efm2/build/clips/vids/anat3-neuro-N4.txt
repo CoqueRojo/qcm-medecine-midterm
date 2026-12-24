@@ -1,0 +1,43 @@
+!title: The brainstem
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #5b4bb3
+@open N4d bk=#000
+You can live without a piece of cortex. You cannot live without the brainstem. >> T You cannot live without *this*
+And if you know which nerve comes out of which floor, you have most of the points. >> T TITLE
+@draw tower | A tower with three floors
+Think of a tower with three floors. >> 1
+At the top, the midbrain. It is the smallest. >> 2
+In the middle, the pons. It is the largest. >> 3
+At the bottom, the medulla. >> 4
+Behind the tower, there is the cerebellum. And each floor has its bridge to it. >> 5
+Superior, middle and inferior peduncles. Same order, top to bottom. >> 6
+@fig N4c | The same thing, seen from behind
+Here is the real one, from behind, with half of the cerebellum cut away. >> F
+At the top, you see four little hills, the colliculi. The upper two are for vision, the lower two are for hearing. >> F && O@"hills" .4,.145,.12,.08 && N *colliculi*: up = vision, down = hearing
+The three peduncles are cut here. The middle one is the largest. >> H Superior Cerebellar Peduncle;Middle Cerebellar Peduncle;Inferior Cerebellar Peduncle && N middle peduncle = the *largest*
+And this diamond is the floor of the fourth ventricle, the rhomboid fossa. >> O .4,.48,.12,.2 && N floor of the 4th ventricle = *rhomboid fossa*
+@big | The phone number of the nerves
+Now the twelve cranial nerves. One and two do not come from the brainstem. Ten are left. >> T 12 nerves, but *I and II* are not from the brainstem
+Two for the midbrain, four for the pons, four for the medulla. Say it like a phone number. Two, four, four. >> T *2 · 4 · 4* | midbrain · pons · medulla
+@fig N4d cut c=0,0,.985,1 dk bk=#000 | Which nerve, which floor
+The midbrain gives the third and the fourth. >> H Oculomotor III;Trochlear IV && N *Midbrain*: III, IV
+The fourth is the only one that leaves from the back. >> H Trochlear IV && N *IV* is the only one at the back
+The pons gives the fifth, on its side. It is thick. >> H Trigeminal V && N *Pons*: V, VI, VII, VIII
+Then, in the groove under the pons, the sixth, the seventh and the eighth, from the middle to the side. >> H Abducens VI;Facial VII;Vestibulocochlear VIII
+And the medulla gives the last four. Nine, ten, eleven and twelve. >> H Glossopharyngeal IX;Vagus X;Accessory XI;Hypoglossal XII && N *Medulla*: IX, X, XI, XII
+@fig N4f | The medulla: pyramid and olive
+Cut the medulla. In front, the pyramid. The orders to move go down here, and most of them cross just below. >> H Pyramid && O .55,.8,.06,.1 && N *Pyramid*: 75 to 90 % of fibres cross below
+Next to it, the olive. >> H Inferior olivary nucleus && O .61,.7,.09,.13
+The twelfth nerve comes out between the pyramid and the olive. >> F && O@"between" .375,.83,.022,.04 && O@"between" .632,.83,.022,.04 && N between pyramid and olive: *XII*
+Behind the olive come out the ninth, the tenth and the eleventh. >> O .317,.7,.022,.05 && O .69,.7,.022,.05 && N behind the olive: *IX, X, XI*
+@quiz
+The right arm is paralysed, and a nerve of the face does not work on the left. Where is the lesion? >> ? Right arm paralysed + *left* cranial nerve lost. Where is the lesion?
+In the brainstem, on the left. A nerve on one side and the body on the other side, it is always the brainstem. >> = In the *brainstem*, on the side of the nerve
+@list | Why both sides at once?
+The motor path has not crossed yet. So the body is weak on the other side. >> + Motor path: *not crossed yet* | body: opposite side
+But the nerve goes out on its own side. >> + Cranial nerve: *same side* as the lesion
+And the nerve tells you the floor. Third, midbrain. Seventh, pons. Twelfth, medulla. >> + The nerve gives the floor | III midbrain · VII pons · XII medulla
+@recap
+Keep three things. The nerves are two, four, four. >> +@.4 Nerves: *2 · 4 · 4*
+The fourth is the only one at the back. >> + The *IV* is the only one at the back
+And nerve on one side, body on the other side, means brainstem. >> + Nerve one side, body the other = *brainstem*

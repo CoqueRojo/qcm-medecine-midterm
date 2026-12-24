@@ -1,0 +1,43 @@
+!title: The pharynx
+!sub: Anatomy 3 · ENT
+!ac: #0d7a5f
+@open E7a c=0,0,.83,1
+You laugh while you drink, and the water comes out of your nose. >> T@"water" You laugh, and the *water* comes out of your nose
+In your throat, the road of the air and the road of the food cross. >> T Two *roads* cross in your throat
+This crossroads is the pharynx. >> T TITLE
+@fig E7a | Two roads cross
+The air goes from the nose to the larynx, in front. >> W@"air" #1278ac .06,.29 .2,.27 .33,.27 .395,.31 .405,.42 .4,.53 .385,.64 .385,.78 .42,.95 && N@"air" *Air*: nose to larynx, in front
+The food goes from the mouth to the esophagus, behind. >> W@"food" #c2410c .1,.46 .17,.37 .28,.365 .35,.42 .385,.5 .425,.58 .445,.72 .475,.85 .5,.98 && N@"food" *Food*: mouth to esophagus, behind
+@fig E7a | A chimney behind three rooms
+The pharynx goes from the base of the skull to C6. >> N@"base" Base of the skull to *C6*
+Behind the nose, the nasopharynx. >> H Nasopharynx
+Behind the mouth, the oropharynx. >> H Oropharynx
+Behind the larynx, the laryngopharynx. >> O@"laryngopharynx" .438,.66,.03,.12 && N *Laryngo*pharynx: behind the larynx
+@fig E7f | The nasopharynx
+Here you find the pharyngeal tonsil, the adenoids. And the opening of the tube that goes to the ear. >> H@"pharyngeal" Pharyngeal tonsil && H@"opening" Auditory tube (opening) && N@"adenoids" *Adenoids*, and the tube of the ear
+@fig E7g | The oropharynx
+Here are the tonsils that you see in a mirror. The palatine tonsil, and the lingual tonsil. >> H@"palatine" Palatine tonsil && H@"lingual" Lingual tonsil && N@"mirror" *Palatine* and *lingual* tonsils
+@fig E7h | The laryngopharynx
+On each side of the larynx, there is a deep pocket. The piriform fossa. >> H@"pocket" Piriform recess && N@"piriform" *Piriform* fossa: a deep pocket
+A fish bone can stop here. And just under it runs the nerve that feels the larynx. >> H Piriform recess && N@"fish" A *fish bone* can stop here
+@fig E7c | Three rings
+Three constrictors push the food down. Superior, middle, and inferior. >> H@"superior" Superior pharyngeal constrictor && H@"middle" Middle pharyngeal constrictor && H@"inferior" Inferior pharyngeal constrictor (thyropharyngeus & cricopharyngeus) && N@"push" 3 *constrictors*: they push down
+@fig E7d | Three ropes
+Three long muscles pull the pharynx up. >> N@"pull" 3 *long* muscles: they pull up
+Stylopharyngeus, salpingopharyngeus, and palatopharyngeus. >> H Stylopharyngeus && H Salpingopharyngeus && H Palatopharyngeus
+@list | One nerve, two exceptions
+The tenth nerve moves the muscles of the pharynx and of the soft palate. >> + Nerve *X* | pharynx and soft palate
+But the stylopharyngeus is moved by the ninth. >> +@"stylopharyngeus" *Stylopharyngeus* | nerve IX
+And the tensor veli palatini by the mandibular nerve. >> +@"tensor" *Tensor veli palatini* | nerve V3
+@list steps | You swallow
+One. The tongue pushes the food back. You decide. >> + *Mouth* | voluntary
+Two. The palate closes the nose, and the larynx closes. Now you cannot stop. >> + *Pharynx*: two doors close | automatic
+Three. The esophagus takes the food down. >> + *Esophagus* | automatic
+If the upper door is late, the water comes out of your nose. >> x@"upper" The *upper door* is late | water in the nose
+@quiz
+The digastric muscle. Does it pull the pharynx up? >> ? Is the *digastric* an elevator of the pharynx?
+No. Only the three long muscles. >> = *No*: stylo-, salpingo-, palatopharyngeus
+@recap
+Keep three things. The palatine tonsils are in the oropharynx, not in the nasopharynx. >> +@"palatine" *Palatine* tonsils: oropharynx
+The nerve is the tenth, except the stylopharyngeus, by the ninth. >> + Nerve X, except *stylopharyngeus*: IX
+Only the first stage of swallowing is voluntary. >> + Swallowing: only stage *1* is voluntary

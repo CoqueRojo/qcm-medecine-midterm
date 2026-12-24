@@ -1,0 +1,53 @@
+!title: Introduction and embryology
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #5b4bb3
+@open N7b c=0,0,.65,1
+How does a flat sheet of cells become a brain? >> T A flat sheet of cells becomes a *brain*. How?
+If you know that, most of neuroanatomy becomes easy. >> T TITLE
+@fig N7b cut c=0,0,.645,1 | Head office and cables
+The central nervous system is the head office. >> N *CNS* = the head office
+It has the cerebrum, which thinks. >> H Cerebral hemispheres && N cerebrum
+The brainstem, which keeps you alive. >> F && O .41,.72,.05,.14 && N brainstem
+The cerebellum, at the back, which makes movements smooth. >> F && O .525,.68,.085,.11 && N cerebellum
+And the spinal cord. >> F && H Spinal cord && N spinal cord
+@vs CNS or PNS? | Central (CNS) | Peripheral (PNS)
+The spinal cord looks like a cable, but it is central. >> L brain *and spinal cord*
+The peripheral system is the nerves and the ganglia. >> R nerves and ganglia
+12 pairs of cranial nerves, and 31 pairs of spinal nerves. >> R *12* pairs of cranial nerves && R@.5 *31* pairs of spinal nerves
+And the myelin is not made by the same cell. Oligodendrocyte in the centre, Schwann cell in the nerves. >> L@.45 myelin: *oligodendrocyte* && R@.7 myelin: *Schwann cell*
+@fig N1z18a | The neuron
+Look at one neuron. The message enters by the dendrites. >> H Dendrite && w #1f9d55 .13,.27 .17,.45 .23,.58
+Then it leaves by the axon. Always in this direction. >> H Axon && W #1f9d55 .23,.6 .33,.62 .42,.66 .5,.7 .6,.69 .68,.6 .73,.46 .8,.42 .87,.43
+Where the cell bodies are packed, the tissue is grey. Here, we think. >> H Cell body && N *Grey* = cell bodies: we think
+Where the axons run in their myelin, it is white. Here, we transmit. >> H Myelin sheath && N *White* = myelin: we transmit
+@fig N1z24a | Plate, groove, tube
+Now, the embryo. In the third week, its back is flat. This is the neural plate, made from the ectoderm. >> Z 0,0,1,.2 && N *Ectoderm* makes the neural plate
+The two edges rise. In the middle you get a groove. >> Z 0,.2,1,.25 && N the edges rise: *groove*
+Then they touch and close. You have a tube. >> Z 0,.44,1,.29 && N they close: *tube*
+The small pieces left at the edges are the neural crest. They make the ganglia. >> H Neural crest cells (form components of the PNS) && N the *neural crest* makes the ganglia
+@list | The two ends close last
+The front end closes around day 25. >> + Front end closes: *day 25* | anterior neuropore
+If it stays open, the brain cannot form. It is anencephaly. >> x Stays open: *anencephaly* | no brain
+The back end closes around day 27. >> + Back end closes: *day 27* | posterior neuropore
+If it stays open, it is spina bifida. >> x Stays open: *spina bifida* | the cord is exposed
+@draw wall | Behind feels, in front moves
+Cut the tube, and look at its wall. >> 1
+The back half becomes sensory. It is the alar plate. >> 2
+The front half becomes motor. It is the basal plate. >> 3
+Keep this rule all year. Behind is sensory, in front is motor. >> 4
+@draw vesicles | Three bubbles, then five
+In week 4, the front of the tube makes three bubbles. Forebrain, midbrain, hindbrain. >> 1
+In week 5, the first one splits in two, and the last one splits in two. The middle one never splits. >> 2
+So you get five. The first makes the hemispheres. >> 3
+The second, the thalamus and the hypothalamus. >> 4
+The third is the midbrain. >> 5
+The fourth, the pons and the cerebellum. >> 6
+And the last, the medulla. >> 7
+And the hole inside the tube? It becomes the ventricles. >> 8
+@quiz
+Which of the three first bubbles does not split? >> ? Which of the 3 first bubbles does *not* split?
+The middle one. The mesencephalon, which becomes the midbrain. >> = The *mesencephalon*: it becomes the midbrain
+@recap
+Keep three things. The spinal cord is central. >> +@.45 The *spinal cord* is central (CNS)
+Behind is sensory, in front is motor. >> + Behind = *sensory*, in front = *motor*
+Three bubbles become five, and the hole becomes the ventricles. >> + *3 bubbles → 5*, and the hole = the ventricles

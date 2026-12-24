@@ -1,0 +1,34 @@
+!title: The external ear
+!sub: Anatomy 3 · ENT
+!ac: #b4531d
+@open E2b c=.05,0,.95,.51
+Never push a cotton stick into your ear. Do you know why? >> T Never push a *cotton stick* into your ear. Why?
+The answer is in the anatomy of the external ear. >> T TITLE
+@fig E2a | Three rooms for a sound
+The sound crosses three rooms. The external ear, the middle ear, and the internal ear. >> H External ear;Middle ear;Internal ear
+Air in the first, air in the second, liquid in the third. >> N Air, air, *liquid*
+Today, we stay in the first one. >> H External ear && N@"first" External ear = *auricle + canal*
+@fig E2b cut c=0,0,1,.51 | The part you can touch
+The auricle is cartilage, with the skin on it. The outer rim is the helix. Inside it, the antihelix. >> H Helix;Antihelix && N Auricle = *cartilage* and skin
+In front of the canal, the tragus. And facing it, the antitragus. >> H Tragus;Antitragus
+The bowl in the middle is the concha. >> H Concha
+And the lobule, for earrings, has no cartilage at all. >> H Lobule && N@"no cartilage" *Lobule*: no cartilage
+@fig E2c | The tunnel
+The canal is a tunnel of 25 mm. It has two parts, and this is the question of every year. >> Z .03,.02,.72,.96 && N@"tunnel" Canal: *25 mm* long
+The outer third is soft. It is cartilage, with hairs, and glands that make the wax. >> Z .03,.02,.72,.96 && H@"cartilage" Cartilaginous part of external auditory canal && H@"glands" Sebaceous and cerumen glands && N@"outer" Outer *1/3*: cartilage, hairs, wax
+The inner two thirds are hard. It is bone, with no hair and no gland. >> Z .03,.02,.72,.96 && H@"bone" Bony part of external auditory canal && N@"inner" Inner *2/3*: bone, nothing on it
+So the wax is made at the entrance, and it goes out by itself. A cotton stick pushes it to the bottom. >> Z .03,.02,.72,.96 && N@"cotton" A cotton stick pushes the wax *inside*
+@list | How to see the eardrum
+The tunnel is not straight. It is like the letter S. >> + The canal is an *S* | so you see the wall, not the eardrum
+But the outer part is soft. So in an adult, pull the ear up, back, and out. >> y@"pull" Pull *up, back and out* | the canal becomes straight
+@fig E2b cut c=0,0,1,.51 | One nerve, two signs
+A patient has small blisters here, in the concha. And half of the face is paralysed. >> H Concha && O@"here" .53,.36,.055,.045
+It is one single nerve, the seventh. The virus of shingles woke up in its ganglion. >> N@"seventh" Skin of the concha + face = *nerve VII*
+It is the Ramsay Hunt syndrome. So, when a face is paralysed, look inside the ear. >> N *Ramsay Hunt* syndrome
+@quiz
+True or false? Two thirds of the canal are cartilage. >> ? *True or false?* Two thirds of the canal are cartilage
+False. One third is cartilage, outside. Two thirds are bone, inside. >> = *False*: 1/3 cartilage, 2/3 bone
+@recap
+Keep three things. One third of cartilage outside, two thirds of bone inside. >> +@"One" Canal: *1/3* cartilage outside, *2/3* bone inside
+Hairs and wax are only in the outer part. >> + Hairs and wax: only in the *outer* part
+And the lobule has no cartilage. >> + The *lobule* has no cartilage

@@ -1,0 +1,41 @@
+!title: The diencephalon
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #5b4bb3
+@open N3a
+Imagine a hotel built around a lobby. >> T A *hotel* built around a lobby
+The lobby is the third ventricle, and four rooms are around it. This is the diencephalon. >> T TITLE
+@fig N3a | Four rooms around the 3rd ventricle
+On the two sides, the thalamus. >> O .5,.33,.24,.17 && N *Thalamus*: the side walls
+On the floor, the hypothalamus. Hypo means under. >> O .4,.56,.15,.13 && N *Hypothalamus*: the floor
+At the back, the epithalamus, with the pineal gland. >> O .825,.475,.055,.05 && N *Epithalamus*: at the back
+And below the thalamus, a little to the side, the subthalamus. You do not see it on this cut. >> N *Subthalamus*: below, to the side
+@fig N3d cut c=.311,0,1,1 | The most asked relation
+Look from above. The slit in the middle is the third ventricle. >> H Third ventricle
+Its side wall is the thalamus. Not the caudate, and not the putamen. >> H Third ventricle && O .605,.66,.05,.2 && O .73,.66,.05,.2 && N Side wall of the 3rd ventricle = *thalamus*
+The caudate is the neighbour of the lateral ventricle. >> F && H Caudate nucleus;Anterior horn of lateral ventricle && N Caudate: *lateral* ventricle
+@big | The reception desk
+The thalamus is like a reception desk. Everything you see, hear and feel stops there, before it goes up to the cortex. >> T See, hear, feel: all stop at the *thalamus* | then they go up to the cortex
+There is only one exception. Smell. >> T Only *smell* does not stop there | the exception they ask
+@fig N3b c=0,0,.5,1 | Two small bumps
+At the back of the thalamus there is a cushion, the pulvinar. And next to it, two small bumps. >> Z 0,.02,.5,.5 && O@"cushion" .365,.2,.035,.05
+The lateral geniculate body is for vision. L, like light. >> Z .1,.02,.4,.45 && O .418,.29,.024,.03 && N *L*ateral = *L*ight (vision)
+The medial geniculate body is for hearing. M, like music. >> Z .1,.02,.4,.45 && O .425,.24,.024,.03 && N *M*edial = *M*usic (hearing)
+@fig N3e | The engine room
+The hypothalamus is very small, but it keeps you alive. >> O .52,.55,.09,.14
+Hunger, thirst, temperature, blood pressure. It keeps everything stable. This is homeostasis. >> N *Homeostasis*: hunger, thirst, temperature, pressure
+At its end hangs the pituitary gland. So here, the nervous system speaks to the hormones. >> H Hypophysis cerebri && O .57,.77,.035,.05 && N the *pituitary* hangs from its floor
+@fig N3a | The clock
+Behind, the pineal gland. It is small, but it is asked very often. >> O .825,.475,.055,.05
+In the dark, it makes melatonin. This is your day and night rhythm. >> O .825,.475,.055,.05 && N dark → *melatonin* → sleep
+@quiz
+The pineal gland. Hypothalamus, or epithalamus? >> ? The pineal gland: *hypothalamus* or *epithalamus*?
+Epithalamus. The gland of the hypothalamus is the pituitary. >> = *Epithalamus*. The hypothalamus has the pituitary.
+@list steps | The subthalamus is a brake
+The subthalamic nucleus excites the internal pallidum. >> + Subthalamic nucleus *excites* the internal pallidum
+The pallidum holds back the thalamus. >> + The pallidum *holds back* the thalamus
+So the cortex receives less, and there is less movement. A brake. >> + Less movement: a *brake*
+Now cut the brake. An arm is thrown violently, on the other side. It is hemiballismus. >> x Brake destroyed: *hemiballismus* | arm thrown, opposite side
+@recap
+Keep three things. The thalamus is the side wall of the third ventricle. >> +@.35 Side wall of the 3rd ventricle = *thalamus*
+Every sense stops there, except smell. >> + Every sense relays there, except *smell*
+The pineal gland is epithalamus, and it makes melatonin in the dark. >> + Pineal = *epithalamus* = melatonin in the dark

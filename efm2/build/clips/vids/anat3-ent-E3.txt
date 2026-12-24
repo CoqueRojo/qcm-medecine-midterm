@@ -1,0 +1,40 @@
+!title: The middle ear
+!sub: Anatomy 3 · ENT
+!ac: #7048a8
+@open E3d
+Under water, you hear almost nothing. Sound in the air does not enter a liquid well. >> T Under *water*, you hear almost nothing
+But your inner ear is full of liquid. So, how do you hear me now? >> T Your inner ear is full of *liquid*. How do you hear?
+The middle ear is the machine that solves this problem. >> T TITLE
+@fig E3c | A box with six walls
+The middle ear is a small box, full of air. Stand inside, and look around. >> Z .13,.02,.8,.96
+Up, the tegmen, a thin bone. Just above, the brain. >> Z .13,.02,.8,.96 && H Tegmen tympani;Temporal lobe of cerebral hemisphere && N *Up*: tegmen, then the brain
+Down, the jugular vein. >> Z .13,.02,.8,.96 && H Bulb of internal jugular vein && N *Down*: jugular vein
+In front, the carotid artery, and the opening of the tube. >> Z .13,.02,.8,.96 && H@"carotid" Internal carotid artery && H@"tube" Tubal opening && N *Front*: carotid and tube
+Behind, the mastoid. >> Z .13,.02,.8,.96 && H Aditus ad antrum && N *Back*: mastoid
+Outside, the eardrum. >> Z .13,.02,.8,.96 && H Medial aspect of tympanic membrane && N *Outside*: eardrum
+And inside, the inner ear. This wall has two windows. >> Z .13,.02,.8,.96 && O@"windows" .525,.45,.035,.045 && O@"windows" .505,.585,.022,.045 && N *Inside*: labyrinth, with 2 windows
+@fig E3e | A chain of three bones
+Malleus, incus, and stapes. The stapes closes the oval window. >> H Malleus;Incus;Stapes && N@"stapes closes" *Stapes*: closes the oval window
+Three bones, so two joints. Malleus with incus, and incus with stapes. >> H@"Malleus" Incudomalleolar joint && H@"incus with" Incudostapedial joint && N@"two" 3 bones, *2 joints*
+The malleus never touches the stapes. The exam often invents this joint. >> N@"invents" Trap: *no* malleus-stapes joint
+@fig E3d | The machine
+The sound pushes the big eardrum. The bones carry the push to a very small window. >> H@"eardrum" Tympanic membrane && O@"window" .625,.48,.045,.07 && N@"small" Big surface to *small* surface
+It is like a heel. The same weight on a small point is much stronger. So the sound can enter the liquid. >> N@"stronger" The push becomes *stronger*
+@list | Two small muscles
+The tensor tympani pulls the malleus. Its nerve is the mandibular nerve. >> + *Tensor tympani* | the malleus, nerve V3
+The stapedius holds the stapes, when a sound is too loud. Its nerve is the seventh. >> + *Stapedius* | the stapes, nerve VII
+So if the facial nerve is paralysed, normal sounds become too loud. >> x@"paralysed" Nerve VII lost | normal sounds are *too loud*
+@fig E3b | The eardrum
+It has three layers. Skin outside, a fibrous layer, and mucosa inside. >> H Pars tensa && N@"Skin" *3* layers: skin, fibrous, mucosa
+But a small part at the top has no fibrous layer. It is loose. >> H@"small part" Pars flaccida && N@"fibrous" *Pars flaccida*: no fibrous layer
+@fig E3f | The tube
+In a plane, your ears are blocked. You swallow, you hear a click, and it is better. The tube has opened. >> N@"tube" *Swallow*: the tube opens
+It goes from the front wall to the back of the nose. First bone, then cartilage. >> H@"back of" Pharyngeal opening && N@"bone" *Osseo*-cartilaginous, 31 to 38 mm
+So when a child has a cold, the infection can climb to the ear. >> W #e8272c .605,.93 .585,.75 .565,.6 .555,.42 .54,.3 && N@"infection" A cold can climb to the *ear*
+@quiz
+The inside wall of the box. Is it the mastoid, or the labyrinth? >> ? The *medial* wall: mastoid or labyrinth?
+The labyrinth. The mastoid is behind. >> = The *labyrinth*. The mastoid is behind.
+@recap
+Keep three things. Up the brain, down the jugular, inside the labyrinth. >> +@"Up" Up: *brain*. Down: *jugular*. Inside: *labyrinth*
+Three bones, two joints. >> + *3* bones, *2* joints
+And the tube is bone and cartilage, in the front wall. >> + The tube: *osseo*-cartilaginous, in the *front* wall

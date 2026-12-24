@@ -1,0 +1,35 @@
+!title: The muscles of the face and the jaw joint
+!sub: Anatomy 3 · Maxillofacial
+!ac: #b3372f
+@open mx/f2_face.jpg c=.275,.045,.755,.83
+Smile. Now frown. You moved many muscles, but not one bone. >> T Smile. Now *frown*.
+The muscles of the face end in the skin. That is why the skin folds. >> T@"skin" They end in the *skin*, so the skin folds
+Today, the face moves, and the jaw opens. >> T TITLE
+@vs Two nerves for one face | Nerve VII: it moves | Nerve V: it feels
+The seventh nerve moves all these muscles. It opens like a hand, in five branches. >> L@"moves" Moves *all* the muscles of the face && L@"five" *5 branches*: temporal, zygomatic, buccal, marginal mandibular, cervical
+The fifth nerve feels the skin of the face. So when the dentist makes your cheek numb, you can still smile. >> R@"feels" Feels the *skin* of the face && R@"dentist" The dentist puts it to sleep: you can *still smile*
+@fig mx/f2_face.jpg | Make faces
+Raise your eyebrows. It is the frontalis. >> O .47,.17,.11,.1 && N@"frontalis" *Frontalis*: raises the eyebrows
+Close your eyes very tightly. It is the orbicularis oculi. >> O .5,.445,.115,.085 && N@"orbicularis" *Orbicularis oculi*: closes the eye
+Smile. It is the zygomaticus major. >> O .445,.59,.075,.055 && N@"zygomaticus" *Zygomaticus major*: the smile
+The buccinator presses the cheek, and keeps the food between the teeth. But it is not a chewing muscle. >> O .435,.66,.05,.035 && N@"not" *Buccinator*: the cheek, nerve VII. Not a chewing muscle
+@fig mx/f2_tmj.jpg | The jaw joint has two rooms
+The jaw meets the temporal bone. Between them, a disc makes two rooms. >> O@"disc" .435,.375,.055,.05 && N@"disc" A *disc* makes 2 rooms
+In the lower room, the bone turns, like a lid. The mouth opens and closes. >> O@"lower" .455,.44,.05,.05 && N@"lower" *Lower* room: it turns. Open, close
+In the upper room, everything slides, like a drawer. Forward, and backward. >> O@"upper" .415,.32,.06,.045 && N@"upper" *Upper* room: it slides. Forward, backward
+@list | Four chewing muscles
+Three muscles close the mouth. The temporalis, the masseter, and the medial pterygoid. >> + *Close* the mouth | temporalis, masseter, medial pterygoid
+The lateral pterygoid pulls the jaw forward. >> + Pull it *forward* | lateral pterygoid
+And who opens it? Mostly gravity. >> + *Open* it | mostly gravity
+All four have the mandibular nerve, from the fifth. Not the seventh. >> y@"mandibular" All four: nerve *V3* | not VII
+@fig mx/f2_disloc.jpg cut c=0,.285,1,.97 | The jaw that stays open
+Mouth closed. The condyle sits in its hollow. >> O@"condyle" .135,.6,.055,.13 && N *Closed*: in the hollow
+Mouth open. It slides forward, onto the hill. >> O@"slides" .455,.62,.055,.13 && N *Open*: on the hill
+A very big yawn, and it goes too far, in front of the hill. It is locked, and the mouth cannot close. >> O@"front" .855,.6,.055,.13 && N@"front" *Dislocated*: in front of the hill, locked open
+@quiz
+Your chin goes forward. Which muscle is it? >> ? Your *chin goes forward*. Which muscle is it?
+The lateral pterygoid. The three others close the mouth. >> = The *lateral pterygoid*
+@recap
+Keep three things. The seventh moves the face, the fifth feels it. >> +@"seventh" *VII* moves the face, *V* feels it
+The four chewing muscles have the fifth, V3. The buccinator has the seventh. >> + Chewing: *V3*. Buccinator: *VII*
+The jaw turns below, and slides above. It dislocates to the front. >> + It *turns* below, *slides* above, dislocates to the *front*

@@ -1,0 +1,38 @@
+!title: The mouth, the tongue and the salivary glands
+!sub: Anatomy 3 · Maxillofacial
+!ac: #b0305c
+@open F5aa
+You ask a patient to put out the tongue. It turns to the left. >> T@"tongue" The tongue *turns to the left*
+Where is the problem? On the left, or on the right? >> T Is the problem on the *left*, or on the *right*?
+One look in the mouth can answer. >> T TITLE
+@fig F5aa | Open the mouth
+The roof is the palate. In front it is bone, the maxilla and the palatine bone. >> H Hard palate && N@"bone" *Hard* palate: maxilla + palatine bone
+Behind, it is soft. It goes up when you swallow, and it closes the nose. >> H Soft palate && N@"closes" *Soft* palate: closes the nose
+The floor is a muscle, the mylohyoid. >> H Floor of mouth && N@"mylohyoid" Floor: the *mylohyoid*
+@list | The soft palate: one rebel
+The soft palate has five muscles. Four of them have the pharyngeal plexus. >> + *4 muscles* | pharyngeal plexus
+One is a rebel. The tensor veli palatini has the mandibular nerve. >> +@"tensor" *Tensor* veli palatini | nerve V3
+@draw tongue | The tongue: who feels what?
+A groove cuts the tongue. Two thirds in front, one third behind. >> 1
+In front, the touch goes by the lingual nerve, from the fifth. >> 2
+But the taste goes by the chorda tympani, from the seventh. This is the classic trap. >> 3
+Behind, one nerve does both. The ninth. >> 4
+@draw deviate | The tongue: who moves it?
+The genioglossus pushes the tongue out. There is one on each side. Two equal pushes, and the tongue is straight. >> 1
+Now the left one is dead. The right one pushes alone. So the tongue turns to the left, the sick side. >> 2
+The nerve is the twelfth, for all the muscles except the palatoglossus. >> 3
+@fig F5bb cut c=.02,.01,1,.985 | Three glands, three salivas
+The parotid is the largest. Its saliva is like water. It is purely serous. >> H@"parotid" parotid gland && N@"purely" *Parotid*: purely serous
+Its duct opens next to the second upper molar. >> H duct of parotid gland && N@"second" Its duct: *upper 2nd molar*
+The submandibular is mixed, with more serous. The sublingual is mixed, with more mucous. >> H@"submandibular" submandibular gland && H@"sublingual" sublingual gland && N@"submandibular" *Submandibular*: mixed, more serous && N@"sublingual" *Sublingual*: mixed, more mucous
+@list | Who opens the taps?
+For the parotid, it is the ninth nerve. >> + *Parotid* | nerve IX, otic ganglion
+For the two others, it is the seventh, by the chorda tympani. >> + *Submandibular, sublingual* | nerve VII, chorda tympani
+The facial nerve goes through the parotid, but it does not command it. It is like a train that does not stop. >> x@"through" The *facial nerve* crosses the parotid | it does not stop
+@quiz
+No taste on the front of the tongue, but the patient feels a hot spoon. Which nerve? >> ? No *taste* in front, but the patient *feels* a hot spoon. Which nerve?
+The seventh, by the chorda tympani. The touch is fine. >> = The *seventh*: the chorda tympani
+@recap
+Keep three things. In front, touch is the fifth, and taste is the seventh. Behind, the ninth does both. >> +@"front" Front: touch *V3*, taste *VII*. Back: *IX*
+The tongue points to the sick side. >> + The tongue points to the *sick side*
+The parotid obeys the ninth, not the seventh. >> + The parotid obeys *IX*, not VII

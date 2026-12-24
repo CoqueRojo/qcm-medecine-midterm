@@ -1,0 +1,41 @@
+!title: The vessels of the face
+!sub: Anatomy 3 · Maxillofacial
+!ac: #a3202b
+@open mx/f3_facvein.jpg
+Do not squeeze a spot next to your nose. >> T Do not squeeze a spot *next to your nose*
+Why is this small place so dangerous? >> T *Why* is it dangerous?
+The answer is in the vessels. >> T TITLE
+@fig mx/f3_eca.jpg | One tree for the face
+At the upper border of the thyroid cartilage, the common carotid divides in two. >> O@"divides" .497,.69,.035,.045 && N@"thyroid" It divides at the *thyroid cartilage*, upper border
+The internal carotid goes to the brain. It gives no branch in the neck. >> O@"internal" .11,.525,.115,.055 && N@"internal" *Internal*: no branch in the neck
+The external carotid feeds the face. It has eight branches. >> O .49,.52,.035,.13 && N@"external" *External*: 8 branches for the face
+@list | Eight branches: three, two, one, two
+Three go forward. The superior thyroid, the lingual, and the facial. >> + *3* forward | superior thyroid, lingual, facial
+Two go backward. The occipital, and the posterior auricular. >> + *2* backward | occipital, posterior auricular
+One goes inside. The ascending pharyngeal. >> + *1* inside | ascending pharyngeal
+And two are at the end, in the parotid. The superficial temporal, and the maxillary, the larger one. >> + *2* at the end | superficial temporal, maxillary
+@fig mx/f3_facial.jpg | The artery that you can feel
+The facial artery crosses the jaw in front of the masseter. Put a finger there, and you feel a pulse. >> O@"crosses" .565,.72,.045,.055 && N@"crosses" *Facial artery*: crosses the jaw in front of the masseter
+It goes up next to the nose, to the corner of the eye. There, its name is the angular artery. >> W@"goes" #1f9d55 .597,.655 .625,.62 .66,.585 .685,.55 .699,.5 .701,.44 .697,.38 && N@"angular" It ends as the *angular* artery
+@fig mx/f3_maxbr.jpg | The deep artery
+The maxillary artery goes deep, in three parts. The first part gives the middle meningeal artery. >> O@"middle" .648,.41,.02,.085 && O@"middle" .883,.066,.09,.034 && N@"first" *Maxillary*, 1st part: middle meningeal artery
+It runs under the thin bone of the temple. After a blow there, it can bleed. >> N@"bleed" A blow on the temple: it can *bleed*
+@draw rmv | The veins: one vein, two jugulars
+In the parotid, two veins join. The superficial temporal, and the maxillary. They make the retromandibular vein. >> 1
+Then it divides. The front branch joins the facial vein, and goes to the internal jugular. >> 2
+The back branch goes to the external jugular. >> 3
+@fig mx/f3_facvein.jpg | The back door
+At the corner of the eye, the angular vein meets the veins of the orbit. >> O@"corner" .335,.37,.05,.08 && N@"angular" *Angular vein*: corner of the eye
+And these veins go into the skull, to the cavernous sinus. >> W@"these" #e8272c .335,.35 .38,.295 .44,.285 .5,.31 .55,.365 .65,.405 .73,.44 .79,.49 .87,.505 && N@"cavernous" Ophthalmic veins, then the *cavernous sinus*
+They have no valves. So an infection near the nose can go up to the brain. >> N@"infection" *No valves*: an infection can go up
+@fig mx/f3_lymphface.jpg | The lymph: three zones
+The forehead goes to the nodes in front of the ear. >> O@"nodes" .52,.44,.06,.14 && N *Forehead*: in front of the ear
+The cheek and the nose go to the submandibular nodes. >> O@"submandibular" .555,.665,.08,.06 && N *Cheek, nose*: submandibular
+The chin goes to the submental nodes. >> O@"submental" .675,.683,.035,.03 && N *Chin*: submental
+@quiz
+The lingual artery. Does it come from the internal, or from the external carotid? >> ? The *lingual* artery: from the *internal* or the *external* carotid?
+The external. The internal gives nothing in the neck. >> = The *external* carotid
+@recap
+Keep three things. The external carotid feeds the face, and it ends with two arteries, the superficial temporal and the maxillary. >> +@"external" *External carotid* ends: superficial temporal + maxillary
+The retromandibular vein goes to both jugulars. Front, internal. Back, external. >> + *Front* branch: internal jugular. *Back*: external
+And the veins of the face open into the skull. >> + *Veins of the face*: a door into the skull
