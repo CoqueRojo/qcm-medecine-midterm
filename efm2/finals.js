@@ -15,7 +15,7 @@
       { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 16, ch: { E1: 3.2, E2: .9, E3: 2.8, E4: 1.8, E5: 2.9, E6: 1.5, E7: 1.5, E8: 1.4 } },
       { id: 'mx', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 17, ch: { F4: 3, F5a: 2.6, F5b: 2.6, O4: 3.4, O5: 2.8, O6: 2.6 } }],
     vf: [
-      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 25, ch: { A: 5, B: 4.5, C: 4.5, E: 4, F: 3, G: 4 } },
+      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 25, ch: { A: 4.4, B: 4, C: 4, E: 3.6, F: 2.6, G: 3.4, H: 3 } },
       { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 25, ch: { FA1: 5, FA2: 3.5, FA3: 3, FA4: 2.5, FA5: 3.2, FA6: 3.3, FA7: 2.2, FA8: 2.3 } }],
     phy2: [
       { id: 'dx', t: 'Renal and Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['ren', 'bio'], n: 25, ch: { R1: 2.3, R2: 1, R3: 2.4, R4a: .9, R4b: 1.8, R5a: 1.4, R5b: 1.4, R6: 1.2, RX: .6, B1: 2, B2a: 2.3, B2b: 1.8, B3: 1.7, B4: 1.7, B5a: 1.2, B5b: 1.3 } },
@@ -33,7 +33,7 @@
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C12'] };   // told on the page
   const N = 50, MIN = 60;
-  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
+  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat) && !q.im;   // im: Immunology module, other profs
 
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so

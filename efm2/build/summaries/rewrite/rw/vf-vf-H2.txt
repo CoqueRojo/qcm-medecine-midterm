@@ -1,0 +1,131 @@
+@meta {"mod": "vf", "sub": "vf", "code": "H2", "ch": "H", "title": "How innate immunity attacks: complement, cytokines, inflammation", "prof": "Pr A. Haoudar", "sub_t": "Complement, cytokines, acute inflammation, phagocytosis · Slides 18–23 · Part H, Immune", "src": {"file": "Immune System Functions.pdf", "url": ""}, "tags": [], "slides": [], "radar": []}
+@where In H1 the danger was seen. Here the innate arm strikes: complement in the plasma, cytokines as messages, leukocytes that leave the blood, and phagocytosis. The last slide gives the bridge to H3: the two signals that a lymphocyte needs.
+@figs F1
+@story
+# A cascade in the plasma
+[[Complement]] is a set of plasma proteins that switch each other on. Three ways can start it: the **alternative** pathway (the microbe's surface), the **classical** pathway (an antibody) and the **lectin** pathway (mannose-binding lectin). All meet at ==C3== (s18).
+# Three effects
+**C3a** and **C5a** cause inflammation. **C3b** coats the microbe so that phagocytes eat it better ([[opsonisation]]). **C5b to C9** build the ==membrane attack complex== (MAC), which bursts the microbe (s18).
+# Messages
+Cytokines are the messages between the cells. **TNF** and **IL-1** open the endothelium and give fever. **IL-12** calls for **IFN-γ**, and IFN-γ activates macrophages. [[IL-10]] and [[TGF-β]] calm everything down (s19).
+# Leaving the blood
+Leukocytes follow four steps: ==rolling== on selectins, **integrin activation** by chemokines, **stable adhesion** by integrins, then **migration** through the endothelium (s21).
+# Eating and killing
+The phagocyte binds the microbe, engulfs it in a **phagosome**, and fuses it with a **lysosome**: the [[phagolysosome]]. There, **ROS**, **NO** and lysosomal **enzymes** kill it (s22).
+# The bridge
+A lymphocyte needs ==two signals==: signal 1 is the **antigen**, signal 2 is a molecule that the innate response puts on the cell. Without danger there is no signal 2, so no useless adaptive response (s23).
+@chain Acute inflammation after an injury (s20)
+- barrier broken, microbes **enter**
+- **sentinel cells** are activated and secrete mediators
+- vessels leak: **vascular permeability ↑**
+- **complement**, antibodies and antimicrobial proteins reach the tissue and kill
+- **leukocytes** stick, migrate, eat and kill
+@picture A **fire alarm**: the detector (sentinel cell) rings, sprinklers open at once (complement), the radio calls for help (cytokines), and the fire engine slows down, parks and sends the crew inside (rolling, adhesion, migration).
+@cya
+- What starts each of the three complement pathways? Where do they meet?
+- Give the role of C3a, C3b, C5a and C5b–9.
+- Which cytokines raise the alarm and which ones switch it off?
+- Put the four steps of leukocyte recruitment in order, with the molecule of each.
+- What kills the microbe inside the phagolysosome?
+- Signal 1 and signal 2: what are they?
+@prof
+- "Cytokines: know their role and where they act" (class notes, s19): learn the table below.
+- Too many cytokines at once (**inflammatory storm**) damage the tissues, such as the lungs, and can lead to ischaemia (class notes, s19).
+@goal explain the three complement pathways and their effects, give the role of each main cytokine, and follow a leukocyte from the blood to the killing of the microbe.
+@sec Complement: three starts, one meeting point
+key: Three pathways meet at C3; C3b coats, C3a and C5a inflame, the MAC bursts.
+cue: What starts each pathway? | Role of C3b? C3a? C5a? | What is the MAC made of?
+tags: []
+| Pathway (slide 18) | Started by | First proteins |
+| **Alternative** | the **surface of the microbe** | C3, factor B |
+| **Classical** | an **antibody** bound to the microbe | C4, C2 |
+| **Lectin** | **mannose-binding lectin** | C4, C2 |
+---
+| Piece | Effect |
+| **C3a**, **C5a** | ==inflammation== |
+| **C3b** | ==opsonisation== and phagocytosis |
+| **C5b + C6, C7, C8, C9** | membrane attack complex → ==lysis of the microbe== |
+- {tp TRAP} Only the **classical** pathway needs an antibody. The other two are pure innate immunity.
+box mn MNEMONIC:
+  > C3**a** and C5**a**: **a** for **alarm**. C3**b**: **b** for **bind** (it coats the microbe).
+@sec Cytokines: who shouts what
+key: TNF, IL-1, IL-6 = alarm and fever; IL-12 + IFN-γ = activate; IFN-I = antiviral; IL-10, TGF-β = brake.
+cue: Fever: which cytokines? | Who makes IFN-γ? | Which ones inhibit?
+tags: []
+| Cytokine (slide 19) | Main source | Main effect |
+| **TNF** | macrophages, T cells, mast cells | activates endothelium and neutrophils, **fever**, acute-phase proteins, **cachexia** |
+| **IL-1** | macrophages, dendritic and endothelial cells | activates endothelium, **fever**, acute-phase proteins, Th17 |
+| **IL-6** | macrophages, endothelium, T cells | **acute-phase proteins** (liver), B-cell proliferation |
+| **Chemokines** | many cells | chemotaxis, ↑ integrin affinity |
+| **IL-12** | dendritic cells, macrophages | NK and T cells make **IFN-γ**; Th1 |
+| **IFN-γ** | **NK cells, T cells** | ==activates macrophages== |
+| **Type I IFN** (α, β) | IFN-α: dendritic cells, macrophages · IFN-β: fibroblasts, epithelium | ==antiviral state==, ↑ MHC I, activates NK cells |
+| **IL-15** · **IL-18** | macrophages and others | IL-15: NK and T proliferation · IL-18: IFN-γ |
+| **IL-10** | macrophages, dendritic cells, T cells | ==inhibits== macrophages and dendritic cells |
+| **TGF-β** | many cells | ==inhibits== inflammation, makes regulatory T cells |
+- {tp TRAP} **IFN-γ** is not a type I interferon. Type I (α, β) = antiviral; IFN-γ = activates macrophages.
+note: The subtitle of slide 19 still says "Pathways of complement activation". It is a copy of slide 18; the table is about cytokines.
+@sec Acute inflammation and leukocyte recruitment
+key: Roll, activate, stick, cross: selectins first, integrins second.
+cue: The 7 steps of slide 20? | Selectin or integrin: which first? | What do TNF and IL-1 do here?
+tags: []
+flow: **Rolling** on selectins > **Integrin activation** by chemokines > **Stable adhesion** by integrins > !**Migration** through the endothelium
+- [fc Start] macrophages that met the microbe secrete **TNF and IL-1**: the endothelium shows its selectins and integrin ligands (s21)
+- [fc Switch] **chemokines** change the integrins from low to **high affinity** (s21)
+- [fc The 7 steps (s20)] 1 microbes enter · 2 sentinel cells activated · 3 mediators secreted · 4 permeability ↑ · 5 complement, antibodies and antimicrobial proteins kill · 6 adhesion molecules and chemokines bring leukocytes · 7 **phagocytosis** and killing
+- {tp TRAP} Selectins give weak, rolling contact. ✗NOT the stable adhesion, which is the job of the integrins.
+@sec Phagocytosis: eat, fuse, kill
+key: Phagosome + lysosome = phagolysosome; ROS, NO and enzymes kill.
+cue: Steps in order? | Which enzyme makes ROS? NO?
+tags: []
+flow: **Bind** (lectin or C3 receptor) > **Engulf** > **Phagosome** > **+ lysosome** = phagolysosome > !**Kill**
+| Weapon (slide 22) | Made by |
+| **ROS** (reactive oxygen species) | **phagocyte oxidase**, from O₂ |
+| **NO** (nitric oxide) | **iNOS**, from **arginine** (gives citrulline) |
+| **Lysosomal enzymes** | brought by the lysosome |
+@sec Two signals: the bridge to adaptive immunity
+key: Signal 1 = antigen, signal 2 = danger. Both are needed.
+cue: What is signal 2? | Why is it a safety lock?
+tags: []
+| Signal (slide 23) | What it is |
+| **Signal 1** | the **antigen**, seen by the lymphocyte |
+| **Signal 2** | a molecule **induced by the innate response** (or a piece of complement) |
+- [fc Result] both together → **proliferation and differentiation** of the lymphocyte.
+- [fc Why] signal 2 appears only when there is danger, so the body does not attack its own healthy cells.
+@memo
+- Classical = antibody · alternative = microbe surface · lectin = mannose-binding lectin. All meet at **C3**.
+- C3b **opsonises** · C3a, C5a **inflame** · C5b–C9 = **MAC** (lysis).
+- Fever: **TNF, IL-1** (and IL-6 for the acute phase). Brakes: **IL-10, TGF-β**.
+- **Selectins** roll, **integrins** stick, **chemokines** switch the integrins on.
+- ROS: phagocyte oxidase · NO: iNOS, from arginine.
+@trap
+- {tp TRAP} Opsonisation is C3**b**. C3**a** is an inflammation signal.
+- {tp TRAP} The microbe is killed in the **phagolysosome**, not in the phagosome alone.
+@in3 Complement can start on the microbe's surface (alternative), on an antibody (classical) or on mannose-binding lectin (lectin); all meet at C3, then C3b opsonises, C3a and C5a inflame, and C5b–C9 burst the microbe. Sentinel cells send cytokines: TNF, IL-1 and IL-6 raise the alarm, type I interferons block viruses, IFN-γ activates macrophages, IL-10 and TGF-β calm down; leukocytes roll on selectins, stick with integrins and cross. They eat the microbe and kill it in the phagolysosome with ROS, NO and enzymes, and the innate response gives lymphocytes their second signal.
+@cards
+# Complement
+- The classical pathway is started by an {{antibody}}.
+- The alternative pathway is started by the {{surface}} of the microbe.
+- The three complement pathways meet at {{C3}}.
+- The fragment that opsonises the microbe is {{C3b}}.
+- C3a and C5a cause {{inflammation}}.
+- C5b to C9 form the membrane {{attack}} complex.
+# Cytokines
+- TNF and {{IL-1}} give fever and activate the endothelium.
+- IFN-γ is made by T cells and {{NK}} cells.
+- IFN-γ activates {{macrophages}}.
+- IL-12 makes NK and T cells secrete {{IFN-γ}}.
+- The antiviral state is given by type {{I}} interferons.
+- The two calming cytokines are IL-10 and {{TGF-β}}.
+# Recruitment
+- Leukocytes roll on the endothelium thanks to {{selectins}}.
+- Stable adhesion is the job of {{integrins}}.
+- Integrins get a high affinity because of {{chemokines}}.
+- Early in inflammation, vascular {{permeability}} increases.
+# Killing
+- Phagosome + lysosome = {{phagolysosome}}.
+- The phagocyte oxidase makes {{ROS}}.
+- iNOS makes NO from {{arginine}}.
+# Two signals
+- Signal 1 for a lymphocyte is the {{antigen}}.
+- Signal 2 is a molecule induced by the {{innate}} response.

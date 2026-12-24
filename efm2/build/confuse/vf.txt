@@ -663,3 +663,108 @@
 | | Prerenal | Postrenal | Interstitial nephritis
 | Treatment | fluids | catheter, stent, nephrostomy | stop the drug
 > No drug treats AKI. Diuretics are only for overload.
+
+## vf-vf-H1
+= Innate or adaptive?
+| | Innate | Adaptive
+| Ready in | hours | days
+| Cells | phagocytes, NK cells, mast cells | B and T lymphocytes
+| Keeps a memory | no | yes
+= PAMP or DAMP?
+| | PAMP | DAMP
+| Comes from | a microbe | a damaged cell
+> Both are seen by the same family of receptors, the PRRs.
+= Neutrophil or macrophage?
+| | Neutrophil | Macrophage
+| Life in the tissue | 1–2 days | weeks to years
+| ROS | rapid burst | less prominent
+| NO | low or none | made by iNOS
+| Cytokines | few per cell | major activity
+= Two innate reactions
+| | Inflammation | Antiviral defence
+| Against | extracellular microbes | viruses inside cells
+| By | leukocytes, plasma proteins | NK cells, type I interferons
+
+## vf-vf-H2
+= Three ways to start complement
+| | Classical | Alternative | Lectin
+| Started by | an antibody | the surface of the microbe | mannose on the microbe
+> They all meet at *C3*.
+= C3a, C3b or C5b–C9?
+| | C3a, C5a | C3b | C5b–C9
+| Effect | inflammation | opsonisation | lysis of the microbe
+= Alarm or brake?
+| | Alarm cytokines | Calming cytokines
+| Names | TNF, IL-1, IL-6 | IL-10, TGF-β
+= Which interferon?
+| | Type I (α, β) | IFN-γ
+| Made by | dendritic cells, fibroblasts | NK cells, T cells
+| Main effect | antiviral state | activates macrophages
+= Selectin or integrin?
+| | Selectins | Integrins
+| Job | rolling | stable adhesion
+= ROS or NO?
+| | ROS | NO
+| Enzyme | phagocyte oxidase | iNOS
+| Made from | oxygen | arginine
+
+## vf-vf-H3
+= Humoral or cell-mediated?
+| | Humoral | Cell-mediated
+| Cell | B lymphocyte | T lymphocyte
+| Microbes | extracellular | inside cells
+| Weapon | antibodies | cytokines or direct killing
+= CD4 or CD8?
+| | CD4 T cell | CD8 T cell
+| Role | helps with cytokines | kills the infected cell
+| Reads | MHC II | MHC I
+= First or second contact?
+| | Primary response | Secondary response
+| Speed | slow | fast
+| Antibodies | low level | high level
+= CD8 cell or NK cell?
+| | CD8 T cell | NK cell
+| MHC I on the target | must be present | must be absent
+| Arm | adaptive | innate
+
+## vf-vf-H4
+= Primary or secondary deficiency?
+| | Primary | Secondary
+| Origin | genetic | acquired
+| Seen | in early childhood | at any age
+| Examples | SCID, IgA deficiency | HIV, chemotherapy, diabetes
+= IgA deficiency or SCID?
+| | IgA deficiency | SCID
+| Missing | secretory antibody of the mucosa | T and B lymphocytes
+| Severity | often no symptom | emergency in the first months
+= First or second contact with the allergen?
+| | First contact | Second contact
+| What happens | IgE is made | mast cells degranulate
+| Signs | none | within minutes
+= Allergy or autoimmunity?
+| | Allergy | Autoimmunity
+| Target | harmless foreign antigen | the patient's own tissue
+= Anaphylaxis: which drug does what?
+| | Adrenaline | Antihistamines | Corticosteroids
+| Effect | constricts vessels, saves life | relieve the skin only | act after hours
+| Order | ~first, IM in the thigh | ~after | ~after
+= Lupus or multiple sclerosis?
+| | Lupus | Multiple sclerosis
+| Mechanism | anti-DNA autoantibodies | T lymphocytes
+| Target | skin, kidneys, joints | myelin of the CNS
+
+## vf-vf-H5
+= Three rejections
+| | Hyperacute | Acute | Chronic
+| Time | minutes to hours | days to weeks | months to years
+| Mechanism | preformed antibodies | T lymphocytes | inflammation and fibrosis
+= M1 or M2 macrophage?
+| | M1 | M2
+| Tumour | fights it | protects it
+= Which immunosuppressant?
+| | Calcineurin inhibitors | Antiproliferative agents
+| Examples | cyclosporine, tacrolimus | azathioprine, mycophenolate
+| Block | T-cell activation | lymphocyte division
+= Vaccine or booster?
+| | First vaccine | Booster
+| Effect | creates memory cells | wakes up the memory

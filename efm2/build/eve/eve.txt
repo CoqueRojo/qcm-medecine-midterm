@@ -237,7 +237,7 @@
 ! Dry eye = tears (VII, blinking), NOT aqueous humour.
 
 # ================= VITAL FUNCTIONS & FIRST AID =================
-@ vf-vf | Raised ICP (A), circulation and shock (B), breathing (C), digestive (E), endocrine (F), renal (G).
+@ vf-vf | Raised ICP (A), circulation and shock (B), breathing (C), digestive (E), endocrine (F), renal (G), immune (H).
 ## vf-vf-A1
 + Normal ICP *5–15 mmHg*; raised ≥ 20 mmHg.
 + Brief harmless rises: movement, position, pain, fever, coughing, straining.
@@ -468,6 +468,41 @@
 + Dialysis: refractory overload · uraemic pericarditis · severe electrolytes · acid–base.
 + K⁺ ↑, phosphate ↑, *Ca²⁺ ↓*, acidosis.
 ! NOT weight loss. Oliguria alone is NOT a dialysis indication.
+
+## vf-vf-H1
++ Innate = hours (0–12 h) · adaptive = days (1–5). NK cells and complement = *innate*.
++ Lines: epithelium + mucus → macrophages, dendritic and mast cells → plasma proteins.
++ Inflammation → extracellular microbes · NK + type I IFN → viruses.
++ *PAMP* = microbe, *DAMP* = damaged cell; PRRs on the surface, in endosomes, in the cytosol.
+! Macrophages are in tissues, NOT in blood. Neutrophil 1–2 days, ROS · macrophage: cytokines, NO.
+
+## vf-vf-H2
++ Classical = antibody · alternative = microbe surface · lectin = mannose-binding lectin → *C3*.
++ *C3b* opsonises · C3a, C5a inflame · C5b–C9 = MAC, lysis.
++ Fever: TNF, IL-1. IFN-γ activates macrophages. Brakes: *IL-10, TGF-β*.
++ Rolling (selectins) → chemokines → adhesion (integrins) → migration. Killing in the phagolysosome: ROS, NO, enzymes.
+! IFN-γ is NOT a type I interferon. Signal 2 comes from the innate response, NOT from the antigen.
+
+## vf-vf-H3
++ B → antibodies → extracellular · CD4 (MHC II) helps · CD8 (MHC I) kills infected cells.
++ Specificity, diversity, *memory*, non-reactivity to self. Secondary response = faster, higher.
++ Dead cells: silent phagocytosis, *IL-10 + TGF-β*; NK → perforin + granzyme → apoptosis.
+! NK cells look for the ABSENCE of MHC I; CD8 cells need it present.
+
+## vf-vf-H4
++ Primary = genetic: *IgA deficiency* most common, *SCID* = emergency, bone marrow transplantation.
++ Secondary = acquired: HIV (CD4), chemotherapy, corticosteroids, diabetes, renal or hepatic failure.
++ Type I: 1st contact = IgE; 2nd = mast cells and basophils → histamine, leukotrienes, in minutes.
++ Anaphylaxis: *IM adrenaline in the thigh first*, legs raised, O₂, fluids.
++ Lupus = anti-DNA, multisystem · MS = T cells, CNS myelin.
+! The first exposure gives NO reaction. Antihistamines and corticosteroids never come first.
+
+## vf-vf-H5
++ Surveillance: NK (no MHC I), CD8 (MHC I), Th1, *M1*. Escape: MHC I lost, inhibitory molecules, regulatory T cells, M2.
++ Vaccine = antigen without disease → memory cells. Booster: immunity wanes or the pathogen evolves.
++ Rejection: hyperacute = *antibodies*, minutes · acute = *T cells*, days to weeks · chronic = *fibrosis*, years.
++ Tacrolimus, cyclosporine → activation · azathioprine, mycophenolate → proliferation.
+! DTP: P = poliomyelitis. Risks of immunosuppression: infections, lymphomas, skin cancers.
 
 @ vf-fa | First Aid: the 8 lectures.
 ## vf-fa-FA1

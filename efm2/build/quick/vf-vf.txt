@@ -2117,3 +2117,317 @@
 = 0.5–1 | 0.05–0.1 | 5–10 | 10–20
 > Titrated to volume and haemodynamics.
 @ 47
+
+## vf-vf-H1
+? Which arm of immunity acts within hours?
+= Innate | Adaptive | Humoral | Both arms
+> Innate 0–12 h, adaptive 1–5 days.
+@ 7
+? Why does the adaptive response take days?
+= Lymphocytes must multiply | Neutrophils move too slowly | The skin must heal first | The marrow must rest
+> Antigen → proliferation → differentiation.
+@ 24
+? NK cells belong to which arm?
+= Innate | Adaptive | Humoral | None
+> They are lymphocytes, but innate: they kill infected cells early.
+@ 7
+? The earliest defence at the portal of entry is:
+= Epithelium and mucus | Circulating antibodies | T lymphocytes | The spleen
+> A physical barrier plus antimicrobial molecules.
+@ 11
+? A microbe crosses the skin. Which sentinel meets it in the tissue?
+= Mast cell | Plasma cell | Red blood cell | Platelet
+> With the resident macrophages and the dendritic cells.
+@ 12
+? In the blood, the innate plasma proteins that attack microbes are the:
+= Complement | Hormones | Clotting factors | Albumin
+> In the plasma, complement reacts against microbes.
+@ 13
+? Inflammation mainly kills which microbes?
+= Extracellular | Viruses in a cell | Prions | None
+> Viruses inside cells: NK cells and type I interferons.
+@ 10
+? Which molecule blocks viral replication inside the cell?
+= Type I interferon | C3b of complement | TNF | Histamine
+> Antiviral defence = type I IFN + NK cells.
+@ 10
+? What does a DAMP come from?
+= A damaged cell | A bacterium | A virus | An allergen
+> D for damage. The microbial pattern is the PAMP.
+@ 14
+? PRRs in the endosome (TLR) detect microbial:
+= Nucleic acids | Cell wall sugars | Hormones | Proteases
+> The microbe has been ingested: its nucleic acids are exposed.
+@ 14
+? Which cytosolic sensor sees viral RNA?
+= RLR | NLR | C-type lectin | Fc receptor
+> RLR = RNA, CDS = DNA, NLR = cell wall lipid and damage.
+@ 14
+? How long does a neutrophil live in the tissue?
+= 1–2 days | 1–2 hours | Months | Years
+> Tissue-resident macrophages live for years.
+@ 16
+? Which cell makes the most cytokines?
+= Macrophage | Neutrophil | Platelet | Red blood cell
+> A neutrophil makes only a small amount per cell.
+@ 16
+? The resident macrophage of the liver is called:
+= Kupffer cell | Microglia | Alveolar cell | Podocyte
+> Microglia = brain, alveolar = lung.
+@ 15
+? Which enzyme gives the macrophage its nitric oxide?
+= iNOS | Phagocyte oxidase | Lipase | Renin
+> The oxidase makes ROS.
+@ 16,17
+? High neutrophils and fever on a blood count point mostly to:
+= A bacterial infection | A viral infection | An allergy | Lupus
+> Neutrophils are the first line; in viral infection they are usually normal.
+@ 15
+
+## vf-vf-H2
+? What starts the classical pathway of complement?
+= An antibody | Bare microbe surface | Mannose-binding lectin | Histamine
+> Alternative = microbe surface, lectin = mannose-binding lectin.
+@ 18
+? All three complement pathways meet at:
+= C3 | C1 | C9 | IgE
+> Then C3b, C3a and C5 do the work.
+@ 18
+? Which piece of complement coats the microbe?
+= C3b | C3a | C5a | C9
+> Opsonisation: the phagocyte holds the microbe better.
+@ 18
+? C3a and C5a mainly cause:
+= Inflammation | Opsonisation | Tolerance | Memory
+> a for alarm.
+@ 18
+? C5b to C9 together form the:
+= Membrane attack complex | Major histocompatibility gene | Phagolysosome | T-cell receptor
+> It lyses the microbe.
+@ 18
+? Which cytokine gives fever?
+= IL-1 | IL-10 | TGF-β | IL-15
+> With TNF. IL-10 and TGF-β are brakes.
+@ 19
+? Which cytokine switches macrophages on?
+= IFN-γ | IL-10 | TGF-β | IFN-β
+> It comes from NK and T cells.
+@ 19
+? IL-12 makes NK and T cells secrete:
+= IFN-γ | IL-10 | Histamine | IgE
+> IL-12 → IFN-γ → active macrophages.
+@ 19
+? Which cytokine is a brake on inflammation?
+= IL-10 | IL-6 | IL-1 | TNF
+> With TGF-β.
+@ 19
+? First step of the exit of a leukocyte from the vessel:
+= Rolling | Stable adhesion | Migration | Phagocytosis
+> Rolling → integrins activated → adhesion → migration.
+@ 21
+? Which molecules make leukocytes roll?
+= Selectins | Integrins | Chemokines | Antibodies
+> Integrins come after, for stable adhesion.
+@ 21
+? What raises the affinity of integrins?
+= Chemokines | Selectins | Histamine | Cortisol
+> Low affinity becomes high affinity.
+@ 21
+? Phagosome + lysosome gives a:
+= Phagolysosome | Granuloma | Plasma cell | Memory cell
+> There, ROS, NO and enzymes kill the microbe.
+@ 22
+? Which enzyme makes the ROS that kill the microbe?
+= Phagocyte oxidase | Nitric oxide synthase | Amylase | Granzyme
+> iNOS makes NO from arginine.
+@ 22
+? Signal 2 for a lymphocyte is given by:
+= The innate response | The antigen itself | A memory cell | The liver
+> Signal 1 = antigen. Signal 2 appears only when there is danger.
+@ 23
+? In acute inflammation, vascular permeability:
+= Increases | Decreases | Does not change | Falls to zero
+> Plasma proteins such as complement can reach the tissue.
+@ 20
+
+## vf-vf-H3
+? Which cells carry humoral immunity?
+= B lymphocytes | CD8 T lymphocytes | NK cells | Neutrophils
+> They give plasma cells, which secrete antibodies.
+@ 24
+? Which microbes do antibodies fight best?
+= Extracellular | Hidden in a cell | Only fungi | Only parasites
+> An antibody does not enter a cell.
+@ 24
+? A virus is inside a cell. Which cell kills that cell?
+= CD8 T lymphocyte | Plasma cell | Mast cell | Red blood cell
+> It removes the reservoir of infection.
+@ 24
+? What do helper T cells do for a macrophage?
+= Activate it with cytokines | Kill it | Coat it with IgE | Turn it into a B cell
+> The macrophage can then kill what it has eaten.
+@ 24
+? CD4 T cells read the antigen on:
+= MHC II | MHC I | IgE | C3b
+> CD8 = MHC I.
+@ 27
+? Which is NOT a property of adaptive immunity?
+= Attack of self | Memory | Specificity | Diversity
+> The fourth property is non-reactivity to self.
+@ 25
+? Compared with the first, the second response to an antigen is:
+= Faster and higher | Slower and lower | The same | Slower but higher
+> Thanks to memory cells.
+@ 26
+? Immune to X, injected with X and Y. The response to Y is:
+= Primary | Secondary | Absent | Allergic
+> Memory is specific: Y is seen for the first time.
+@ 26
+? In type 1A diabetes, which cells destroy the β cells?
+= CD8 T cells | Neutrophils | Mast cells | Platelets
+> Activated in the pancreatic lymph node, with CD4 help.
+@ 27
+? Who carries the β-cell antigen to the lymph node?
+= Dendritic cell | Plasma cell | Mast cell | Hepatocyte
+> It presents it to CD4 T cells on MHC II.
+@ 27
+? Macrophages that clear dead cells secrete:
+= IL-10 and TGF-β | TNF and IL-1 | Histamine | IgE
+> Silent phagocytosis: tolerance and repair.
+@ 28
+? An NK cell kills a cell that has lost:
+= MHC I | MHC II | CD4 | Its nucleus
+> A CD8 T cell needs MHC I to be present.
+@ 28
+? Perforin and granzyme lead to:
+= Apoptosis | Opsonisation | Fibrosis | Degranulation
+> The clean death of the target cell.
+@ 28
+? Which piece of complement helps to clear debris?
+= C3b | C5a | C9 | C3a
+> Opsonisation again, without noise.
+@ 28
+
+## vf-vf-H4
+? The most common primary immunodeficiency is:
+= IgA deficiency | SCID | AIDS | Neutropenia
+> Often asymptomatic; ENT and digestive infections.
+@ 30
+? A 2-month-old, severe infections, no T or B lymphocytes:
+= SCID | IgA deficiency | AIDS | Atopy
+> Emergency: bone marrow transplantation.
+@ 30
+? Essential treatment of SCID:
+= Bone marrow graft | Corticosteroids | Antihistamines | Live vaccine
+> A live attenuated vaccine would be dangerous.
+@ 30
+? HIV destroys which cells?
+= CD4 T cells | Neutrophils | Mast cells | Platelets
+> Adaptive immunity collapses.
+@ 31
+? Which deficiency is secondary?
+= After chemotherapy | SCID | IgA deficiency | A genetic one
+> Secondary = acquired: virus, treatment, chronic disease.
+@ 31
+? Prophylaxis cited for HIV patients:
+= Cotrimoxazole | Tacrolimus | Adrenaline | Azathioprine
+> The treatment itself is antiretroviral therapy.
+@ 32
+? Personal or family tendency to make IgE:
+= Atopy | Anergy | Autoimmunity | Tolerance
+> Asthma, eczema, dermatitis.
+@ 33
+? What happens at the first contact with an allergen?
+= Sensitisation, no sign | Shock in minutes | Fibrosis | Tolerance for life
+> IgE is made. The reaction comes at the second contact.
+@ 34
+? Which cells degranulate in type I hypersensitivity?
+= Mast cells and basophils | B and T lymphocytes | Red cells and platelets | NK cells and CD8 cells
+> Histamine and leukotrienes are released.
+@ 34
+? Anaphylaxis: first drug and route?
+= Adrenaline, IM | Cortisone, IV | Antihistamine, oral | Adrenaline, oral
+> In the thigh, without delay.
+@ 35
+? Position of a patient in anaphylactic shock:
+= Lying, legs raised | Sitting, legs down | Standing | Head up, 45°
+> It brings the blood back to the heart.
+@ 35
+? Why not wait for corticosteroids in anaphylaxis?
+= They act after hours | They cause urticaria | They raise histamine | They close the bronchi
+> Adrenaline acts at once on vessels and bronchi.
+@ 35
+? Autoantibodies of lupus:
+= Anti-DNA | Anti-IgE | Anti-CD3 | Anti-insulin
+> Skin, kidneys, joints: multisystem.
+@ 37
+? Multiple sclerosis is mediated by:
+= T lymphocytes | IgE | Neutrophils | Mast cells
+> They attack the myelin of the CNS.
+@ 37
+? In which hyperactivity is the target self?
+= Autoimmunity | Allergy | Anaphylaxis | Atopy
+> Allergy targets a harmless foreign antigen.
+@ 33,36
+
+## vf-vf-H5
+? NK cells detect tumour cells that lack:
+= MHC I | MHC II | IgE | DNA
+> CD8 T cells need MHC I to see the tumour antigen.
+@ 38
+? Which macrophages help the tumour?
+= M2 | M1 | Kupffer | Microglia
+> M1 fight the tumour, M2 are immunosuppressive.
+@ 38,39
+? A tumour loses MHC I. Which cell can no longer see it?
+= CD8 T cell | NK cell | Neutrophil | Mast cell
+> But NK cells look for exactly that.
+@ 39
+? Immunotherapy antibodies are directed against:
+= Inhibitory molecules | Red blood cells | Histamine | Insulin
+> They take the brake off the T cells.
+@ 39
+? A vaccine gives an antigen without:
+= The disease | Memory | Antibodies | T cells
+> Controlled and safe exposure.
+@ 40
+? The long protection of a vaccine is due to:
+= Memory cells | Neutrophils | Complement | Mucus
+> B and T: a faster and better answer next time.
+@ 40
+? A booster is needed when immunity:
+= Wanes | Is too strong | Causes allergy | Attacks self
+> Or when the pathogen evolves.
+@ 41
+? Why repeat the influenza vaccine?
+= The virus evolves | It has no antigen | It is a bacterium | IgE disappears
+> Memory is specific to the old virus.
+@ 41
+? In DTP on the slide, P stands for:
+= Poliomyelitis | Pneumonia | Pertussis | Plague
+> Diphtheria, Tetanus, Poliomyelitis.
+@ 41
+? A graft thromboses within the hour. This is:
+= Hyperacute rejection | Acute rejection | Chronic rejection | Infection
+> Preformed antibodies.
+@ 42
+? Rejection at day 12 is driven by:
+= T lymphocytes | Preformed antibodies | IgE | Fibroblasts
+> Acute rejection: against the donor's MHC.
+@ 42
+? Chronic rejection ends in:
+= Fibrosis | Thrombosis in minutes | Oedema of the skin | Necrosis in a day
+> Months to years, loss of graft function.
+@ 42
+? Cyclosporine and tacrolimus inhibit:
+= Calcineurin | Histamine | Selectins | DNA repair
+> T-cell activation is blocked.
+@ 43
+? Which drug blocks lymphocyte proliferation?
+= Mycophenolate | Tacrolimus | Adrenaline | Cotrimoxazole
+> With azathioprine.
+@ 43
+? Which cancers are favoured by immunosuppression?
+= Lymphomas, skin cancers | Bone, brain cancers | Only leukaemia | None
+> Also opportunistic infections and drug toxicity.
+@ 43

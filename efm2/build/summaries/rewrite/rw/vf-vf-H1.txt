@@ -1,0 +1,134 @@
+@meta {"mod": "vf", "sub": "vf", "code": "H1", "ch": "H", "title": "Innate immunity: the first line and its sensors", "prof": "Pr A. Haoudar", "sub_t": "Overview, barriers, receptors, phagocytes · Slides 2–17 · Part H, Immune", "src": {"file": "Immune System Functions.pdf", "url": ""}, "tags": [], "slides": [], "radar": []}
+@where New part: after the organs, the system that protects them all. This first immune chapter shows the two arms of immunity and how the **innate** arm sees danger. H2 then shows how it attacks (complement, cytokines, inflammation, phagocytosis), H3 the adaptive arm.
+@figs F1
+@story
+# Four jobs
+The immune system is a ==dynamic network== with four jobs: [[recognise danger]], tolerate self, eliminate threats and repair tissues (s2). When its control fails, we get **immunodeficiency**, **hypersensitivity**, **autoimmunity** or poor **tumour surveillance** (s3).
+# Two arms, two speeds
+**Innate** immunity is ready before the infection: it acts within ==hours== (0–12 h). **Adaptive** immunity needs ==days== (1–5 days), because its lymphocytes must first multiply (s7, s24). The two arms are intertwined: the innate one also **starts** the adaptive one (s3, s9).
+# At the door
+Most infections enter through the epithelia of the skin and of the gastrointestinal, respiratory and genitourinary tracts. The earliest defence is the [[epithelium and its mucus]]: a physical barrier plus antimicrobial molecules (s11).
+# In the tissue
+If a microbe crosses, it meets the **sentinels** that live in the tissue: [[macrophages]], [[dendritic cells]] and [[mast cells]]. Some of them secrete **cytokines**, which start inflammation. Phagocytes, resident or called from the blood, then eat the microbe (s12).
+# In the blood
+If the microbe reaches the circulation, **plasma proteins** wait for it, above all the ==complement== system (s13).
+# How do they see it?
+Innate cells carry **pattern recognition receptors** (PRRs). They detect [[PAMPs]], patterns shared by many microbes, and [[DAMPs]], products of damaged cells. PRRs sit in three places: the cell **surface**, the **endosome** and the **cytosol** (s14).
+@chain A bacterium enters through a cut
+- the **epithelium** is broken
+- **macrophages, dendritic and mast cells** detect it with their PRRs
+- they secrete **cytokines**
+- **neutrophils**, then monocytes, arrive from the blood
+- the microbe is eaten and killed, and the **adaptive** arm is switched on
+@picture A **castle**: the wall (epithelium), the guards who live inside (macrophages, dendritic and mast cells), the patrol called from outside (neutrophils), and a moat of acid in the blood (complement). The trained archers (lymphocytes) need days to get ready.
+@cya
+- Give the four jobs of the immune system and the four consequences of its dysregulation.
+- Innate or adaptive: which acts in hours, which in days? Name the actors of each.
+- What are the two principal reactions of innate immunity, and which microbes does each fight?
+- What stops a microbe at the door, in the tissue, in the blood?
+- PAMP or DAMP: what is each? Where in the cell are the PRRs?
+- Compare the neutrophil and the macrophage: lifespan, ROS, NO, cytokines.
+@prof
+- High neutrophils on a blood count, with fever and signs of infection, point mostly to a **bacterial** infection: neutrophils are the first line (class notes, s15).
+- In a **viral** infection the neutrophils are usually normal and the lymphocytes can fall (class notes, s15).
+- **Macrophages are not in the blood**: they belong to tissues. In blood the cell is the monocyte (class notes, s15).
+@goal compare the innate and adaptive arms, follow a microbe through the three lines of defence, place each PRR in the cell and separate a neutrophil from a macrophage.
+@sec Two arms: innate and adaptive
+key: Innate = hours and ready-made; adaptive = days and made to measure.
+cue: The 4 jobs? | Actors and timing of each arm? | Which organs hold most lymphocytes?
+tags: []
+| | Innate (s7, s9) | Adaptive (s7, s24) |
+| **Timing** | hours (**0–12 h**) | days (**1–5 days**) |
+| **Place** | first line of defence | after antigen stimulation, proliferation and differentiation |
+| **Actors** | epithelial barriers, phagocytes, dendritic cells, mast cells, **complement**, **NK cells** and ILCs | **B lymphocytes** → plasma cells → antibodies; **T lymphocytes** → effector T cells |
+| **Also does** | clears dead cells, repairs tissue, ==stimulates the adaptive response== | keeps a memory |
+- [fc Lymphocytes (s8)] in billions (× 10⁹): **lymph nodes 190** · spleen 70 · bone marrow 50 · intestines 50 · lungs 30 · skin 20 · blood only 10 · liver 10
+- {tp TRAP} NK cells are lymphocytes, but they belong to the **innate** arm.
+@sec Why it matters: health and disease
+key: The same system protects, repairs, harms and rejects.
+cue: One clinical example for each role?
+tags: []
+| Role (slide 4) | What it means for the patient |
+| Defence against **infections** | deficient immunity = more infections (AIDS); vaccination boosts defences |
+| Defence against **tumours** | potential for **immunotherapy** |
+| **Repair**: regeneration and scarring | repair of damaged tissues |
+| Can **injure cells** and cause inflammation | allergic, autoimmune and inflammatory diseases |
+| Recognises **grafts** and new proteins | barrier to **transplantation** and gene therapy |
+@sec Three lines of defence, two reactions
+key: Door, tissue, blood; then inflammation for outside microbes, interferon and NK cells for viruses.
+cue: What stops microbes at the door? | Which cells are the sentinels? | Inflammation vs antiviral defence?
+tags: []
+| Line (slides 11–13) | What waits there |
+| **Door: epithelia** | physical barrier + mucus · locally made **antibiotic peptides** · **intraepithelial lymphocytes** |
+| **Tissue** | resident **macrophages, dendritic cells, mast cells** → cytokines → inflammation; phagocytes eat |
+| **Blood** | plasma proteins, including **complement** |
+---
+| Reaction (slide 10) | Against | By |
+| **Inflammation** | mainly ==extracellular== microbes, damaged tissue | leukocytes and plasma proteins that accumulate at the site |
+| **Antiviral defence** | ==intracellular== viruses | **NK cells** kill infected cells; **type I interferons** block viral replication |
+@sec How danger is seen: the PRRs
+key: PAMP = microbe, DAMP = damage; receptors wait on the surface, in the endosome and in the cytosol.
+cue: PAMP vs DAMP? | The 3 places of the PRRs? | Which receptor for viral RNA?
+tags: []
+| Place (slide 14) | Receptor | What it detects |
+| **Cell surface** (extracellular microbes) | **TLR** · C-type **lectin** receptor | bacterial cell wall lipid · microbial polysaccharide |
+| **Endosome** (ingested microbes) | **TLR** | microbial **nucleic acids** |
+| **Cytosol** (inside the cell) | **NLR** | bacterial cell wall lipid, products of **damaged cells** |
+| **Cytosol** | **RLR** | viral **RNA** |
+| **Cytosol** | **CDS** (cytosolic DNA sensor) | microbial **DNA** |
+- [fc PAMP] a pattern **common and conserved** in many microbes · [fc DAMP] a product of **damaged** cells
+- {tp TRAP} PRRs are on phagocytes and dendritic cells, but also on **epithelial** cells. They see patterns, ✗NOT one precise antigen as a lymphocyte does.
+note: Slide 14 writes "PAMPS ANA DAMPS": read "PAMPs and DAMPs".
+@sec Phagocytes: neutrophil or macrophage?
+key: Neutrophil = fast, short, enzymes and ROS; macrophage = slower, long, cytokines and NO.
+cue: Where does each come from? | Lifespan? | ROS vs NO? | The local names of the macrophages?
+tags: []
+| | **Neutrophil** | **Macrophage** (slide 16) |
+| **Origin** | stem cells of the bone marrow | marrow (inflammation); **yolk sac** or fetal liver (tissue-resident) |
+| **Lifespan in tissue** | **1–2 days** | inflammatory: days or weeks; resident: **years** |
+| **Response** | rapid, short, mostly enzymes | slower, prolonged, needs **new genes** |
+| **ROS** | rapid (**respiratory burst**) | less prominent |
+| **Nitric oxide** | low or none | induced by **iNOS** |
+| **Degranulation** | **major** | not prominent |
+| **Cytokines** | small amount per cell | **major** activity |
+| **Extracellular traps** | rapid | little |
+- [fc Local names (s15)] brain **microglia** · liver **Kupffer** cells · lung **alveolar** macrophages · spleen **sinusoidal** macrophages; also heart, skin, intestine
+- [fc Receptors that wake a macrophage (s17)] TLR · **IFN-γ** receptor · complement receptor · **IgG Fc** receptor → cytokines (TNF, IL-1, IL-6, IL-12), ROS, NO, phagocytosis
+@memo
+- Innate = **hours**, adaptive = **days**. NK cells and complement = innate.
+- Inflammation → extracellular microbes · NK cells + type I IFN → viruses.
+- **PAMP** = microbe, **DAMP** = damaged cell. Both are seen by **PRRs**.
+- Surface: TLR, lectin · endosome: TLR for nucleic acids · cytosol: NLR, RLR (RNA), CDS (DNA).
+- Neutrophil: 1–2 days, ROS, degranulation · macrophage: long life, cytokines, NO.
+@trap
+- {tp TRAP} Lymph nodes hold the most lymphocytes (190 × 10⁹); the blood holds very few (10 × 10⁹).
+- {tp TRAP} Blood carries monocytes. Macrophages live in tissues.
+- {tp TRAP} NO is the weapon of the macrophage (iNOS); the fast respiratory burst is the weapon of the neutrophil.
+@in3 The immune system recognises danger, tolerates self, eliminates threats and repairs tissues, with a fast innate arm (0–12 h) and a slower adaptive arm (1–5 days). Innate defence works in three lines (epithelia, tissue sentinels, plasma proteins) and two reactions: inflammation against extracellular microbes, NK cells and type I interferons against viruses. Its cells see PAMPs and DAMPs with PRRs on the surface, in endosomes and in the cytosol; neutrophils answer fast and die in 1–2 days, macrophages live long and make cytokines and NO.
+@cards
+# Two arms
+- Innate immunity acts within {{hours}}.
+- Adaptive immunity needs {{days}} to develop.
+- NK cells belong to the {{innate}} arm.
+- The organ group with the most lymphocytes is the {{lymph nodes}} (190 × 10⁹).
+- B lymphocytes become {{plasma cells}}, which make antibodies.
+# Lines of defence
+- The earliest defence at the portals of entry is the {{epithelium}} and its mucus.
+- The three sentinel cells of the tissue are macrophages, dendritic cells and {{mast cells}}.
+- In the blood, microbes meet plasma proteins such as the {{complement}} system.
+- Inflammation kills mainly {{extracellular}} microbes.
+- Viral replication is blocked by type I {{interferons}}.
+- Virus-infected cells are killed by {{NK}} cells.
+# Receptors
+- Patterns shared by many microbes are called {{PAMPs}}.
+- Products of damaged cells are called {{DAMPs}}.
+- Innate cells see them with pattern {{recognition}} receptors.
+- In the endosome, TLRs detect microbial {{nucleic acids}}.
+- The cytosolic sensor of viral RNA is the {{RLR}}.
+# Phagocytes
+- A neutrophil lives {{1–2}} days in the tissue.
+- The macrophage of the liver is the {{Kupffer}} cell.
+- The macrophage of the brain is the {{microglia}}.
+- The respiratory burst of the neutrophil makes {{ROS}}.
+- Macrophages make NO with the enzyme {{iNOS}}.
+- The cell that makes the most cytokines is the {{macrophage}}, not the neutrophil.

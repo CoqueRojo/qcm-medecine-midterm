@@ -1,0 +1,128 @@
+@meta {"mod": "vf", "sub": "vf", "code": "H5", "ch": "H", "title": "Cancer, vaccines and transplantation", "prof": "Pr A. Haoudar", "sub_t": "Tumour surveillance and escape, vaccination, graft rejection · Slides 38–44 · Part H, Immune", "src": {"file": "Immune System Functions.pdf", "url": ""}, "tags": [], "slides": [], "radar": []}
+@where Last immune chapter: three places where doctors play with immunity. Against **cancer** we want to wake it up, with a **vaccine** we train it, after a **transplantation** we must calm it down. Everything uses the cells of H1 to H3.
+@figs none
+@story
+# The daily patrol
+Transformed cells appear, and the immune system removes them early: this is ==immune surveillance==. [[NK cells]] look for cells without MHC I, **CD8** T cells read tumour antigens on MHC I, **CD4 Th1** cells reinforce them, **M1 macrophages** and dendritic cells present antigens and secrete cytokines (s38).
+# How the tumour hides
+A tumour can [[escape]]: it loses MHC I, shows **inhibitory molecules**, secretes immunosuppressive cytokines, calls **regulatory T cells** and **M2 macrophages**, or exhausts the T cells (s39).
+# Taking the brake off
+Hence immunotherapy: **monoclonal antibodies** against the inhibitory molecules, therapeutic vaccines, genetically engineered T cells (s39).
+# A safe rehearsal
+[[Vaccination]] is a controlled and safe exposure to an antigen (inactivated or attenuated microbe, protein, RNA). The goal: stimulate the response ==without the disease==, and leave **memory cells** (s40).
+# Boosters
+A **booster** wakes the memory when immunity wanes or when the pathogen changes, like influenza. Example: **DTP** (s41).
+# The unwanted stranger
+A graft is "non-self". [[Rejection]] is hyperacute (preformed antibodies, minutes to hours), acute (T cells, days to weeks) or chronic (fibrosis, months to years). **Immunosuppressants** prevent it, at the price of infections and cancers (s42, s43).
+@chain A kidney graft
+- donor **MHC** is seen as non-self
+- the recipient's **T cells** are activated (acute rejection)
+- **tacrolimus** + mycophenolate + corticosteroids block them
+- the graft survives, but defences fall
+- **opportunistic infections**, skin cancers and lymphomas must be watched for
+@picture A **radio volume button**: turn it up against cancer, rehearse the song with a vaccine, turn it down for a graft. Too low and infections enter; too high and the graft is lost.
+@cya
+- Which cells patrol against tumours, and what does each one look for?
+- Name five ways for a tumour to escape. Which one hides it from CD8 cells?
+- What is the principle of a vaccine? Why do we need boosters?
+- Hyperacute, acute, chronic: time, mechanism, result?
+- Which drug blocks T-cell activation? Which one blocks proliferation?
+- What are the three risks of immunosuppression?
+@prof
+- Immunosuppressive drugs are harmful too: **assess how the patient tolerates** the treatment (class notes, s43).
+@goal explain tumour surveillance and escape, the principle of vaccines and boosters, the three types of graft rejection and the drugs that prevent them.
+@sec Immune surveillance of tumours
+key: NK for cells without MHC I, CD8 for cells with a tumour antigen on MHC I.
+cue: 4 actors and their job? | NK vs CD8: what do they look for?
+tags: []
+| Actor (slide 38) | Job |
+| **NK cells** | detect the ==absence of MHC I== |
+| **CD8** cytotoxic T cells | see tumour antigens **on MHC I** |
+| **CD4 Th1** cells | enhance cellular immunity |
+| **M1 macrophages, dendritic cells** | present antigens, secrete cytokines |
+- {tp TRAP} **M1** = against the tumour; **M2** = helps the tumour (immunosuppressive).
+@sec How tumours escape, and what we do about it
+key: Hide, brake, calm, recruit, exhaust.
+cue: The 5 tricks? | Which treatment takes the brake off?
+tags: []
+| Trick (slide 39) | Effect |
+| **Hide**: MHC I lost or changed | CD8 T cells cannot see the tumour |
+| **Brake**: inhibitory molecules | T-cell activation is suppressed |
+| **Calm**: immunosuppressive cytokines | the response falls |
+| **Recruit**: regulatory T cells, **M2** macrophages | immunosuppressive neighbourhood |
+| **Exhaust**: anergy or exhaustion of T cells | T cells stop working |
+- [fc Immunotherapy (s39)] **monoclonal antibodies** against inhibitory molecules · therapeutic vaccines · genetically engineered T cells
+- {bs BEYOND THE SLIDES} The best-known inhibitory molecule is PD-L1. The antibodies against this brake are the "immune checkpoint inhibitors" of slide 3.
+@sec Vaccination and boosters
+key: Show the antigen, not the disease; keep the memory; wake it up with a booster.
+cue: What can a vaccine contain? | Which cells keep the memory? | When is a booster needed?
+tags: []
+- [fc Principle (s40)] controlled and safe exposure to an antigen: **inactivated** or **attenuated** microbe, **protein**, **RNA**
+- [fc Memory (s40)] **B** lymphocytes → antibodies · **T** lymphocytes → cellular memory · **memory cells** → faster, more effective answer, long protection (sometimes lifelong)
+- [fc Booster (s41)] needed when immunity **wanes** or when the pathogen **evolves** (influenza)
+- [fc Example (s41)] **DTP**: Diphtheria, Tetanus, Poliomyelitis
+- {tp TRAP} In DTP, the P of slide 41 is **poliomyelitis**, ✗NOT pertussis.
+- {cl CLINIC} Attenuated = alive but weakened: not for a patient with a severe cellular deficiency (H4).
+@sec Graft rejection: three clocks
+key: Hyperacute = antibodies, minutes; acute = T cells, days; chronic = fibrosis, months.
+cue: Time of each? | Mechanism of each? | What does the graft look like?
+tags: []
+fig: S4.1
+| Type (slide 42) | Time | Mechanism |
+| **Hyperacute** | minutes to **hours** | **preformed antibodies** → immediate **thrombosis** |
+| **Acute** | days to **weeks** | **T lymphocytes** against the donor antigens (**MHC**) |
+| **Chronic** | months to **years** | progressive inflammation and **fibrosis** → loss of function |
+@sec Immunosuppressive drugs and their price
+key: Prevent the rejection, keep enough defence.
+cue: 4 families and their action? | 3 groups of risks?
+tags: []
+| Family (slide 43) | Examples | Action |
+| **Corticosteroids** | | anti-inflammatory |
+| **Calcineurin inhibitors** | **cyclosporine, tacrolimus** | block T-cell ==activation== |
+| **Antiproliferative agents** | **azathioprine, mycophenolate** | block lymphocyte ==proliferation== |
+| **Targeted biotherapies** | monoclonal antibodies | against **IL-2R**, **CD3** |
+- [fc Risks (s43)] **opportunistic infections** · **secondary cancers** (lymphomas, skin cancers) · renal, hepatic and metabolic **toxicity**
+@sec The message of the lecture
+key: A balance: protect against non-self, tolerate self.
+cue: What does each arm bring? | Which diseases if the balance breaks?
+tags: []
+| Balance lost (slide 44) | Disease |
+| too little | **deficiencies**, opportunistic infections |
+| too much | **allergies**, chronic inflammation |
+| against self | **autoimmunity** |
+- [fc Two arms] innate = **alarm** and early containment · adaptive = **specificity and memory**
+@memo
+- NK: **no MHC I** · CD8: antigen **on MHC I**. A tumour without MHC I escapes the CD8.
+- **M1** fights, **M2** protects the tumour.
+- Booster: immunity **wanes** or the pathogen **evolves**. DTP = Diphtheria, Tetanus, **Polio**.
+- Hyperacute = antibodies, thrombosis · acute = T cells · chronic = fibrosis.
+- Tacrolimus, cyclosporine → activation · azathioprine, mycophenolate → proliferation.
+@trap
+- {tp TRAP} Hyperacute rejection needs antibodies that were there **before** the graft; it is not a T-cell reaction.
+- {tp TRAP} Losing MHC I hides the tumour from CD8 cells, but it is exactly what NK cells look for.
+@in3 NK cells, CD8 and Th1 cells, M1 macrophages and dendritic cells remove young tumours; a tumour escapes by losing MHC I, showing inhibitory molecules, or recruiting regulatory T cells and M2 macrophages, and immunotherapy takes the brake off. A vaccine shows an antigen without the disease and leaves memory cells; boosters are needed when immunity wanes or the pathogen evolves. A graft is non-self: rejection is hyperacute (preformed antibodies), acute (T cells) or chronic (fibrosis), prevented by immunosuppressants that expose to infections, cancers and toxicity.
+@cards
+# Cancer
+- NK cells detect tumour cells that lack {{MHC I}}.
+- CD8 T cells see tumour antigens presented by {{MHC I}}.
+- The macrophages that help the tumour are the {{M2}} type.
+- A tumour that loses MHC I escapes from {{CD8}} T cells.
+- Immunotherapy can use monoclonal antibodies against {{inhibitory}} molecules.
+- Tumours can recruit {{regulatory}} T cells.
+# Vaccines
+- A vaccine stimulates the immune response without causing the {{disease}}.
+- The long protection of a vaccine comes from {{memory}} cells.
+- A dose given to reactivate the memory is a {{booster}}.
+- Influenza needs new doses because the virus {{evolves}}.
+- DTP: diphtheria, tetanus, {{poliomyelitis}}.
+# Rejection
+- Hyperacute rejection is due to preformed {{antibodies}}.
+- Hyperacute rejection leads to immediate {{thrombosis}}.
+- Acute rejection takes days to {{weeks}}.
+- Acute rejection is driven by {{T}} lymphocytes.
+- Chronic rejection ends in {{fibrosis}}.
+# Drugs
+- Cyclosporine and tacrolimus are {{calcineurin}} inhibitors.
+- Azathioprine and mycophenolate block lymphocyte {{proliferation}}.
+- Targeted antibodies act against CD3 and {{IL-2R}}.
+- Cancers favoured by immunosuppression: lymphomas and {{skin}} cancers.
