@@ -1,0 +1,117 @@
+@meta {"mod": "vf", "sub": "vf", "code": "H3", "ch": "H", "title": "Adaptive immunity, memory and homeostasis", "prof": "Pr A. Haoudar", "sub_t": "Humoral and cellular immunity, memory, clearing dead cells · Slides 24–28 · Part H, Immune", "src": {"file": "Immune System Functions.pdf", "url": ""}, "tags": [], "slides": [], "radar": []}
+@where The innate arm (H1, H2) gave the alarm and the second signal. Now the lymphocytes answer: slower, but precise and with a memory. The end of the chapter shows why immunity is a **vital function**: every day it clears our dead cells in silence. H4 shows what happens when all this goes wrong.
+@figs none
+@story
+# Slow, because it must multiply
+An adaptive response needs an **antigen** that stimulates the right lymphocytes. They proliferate, then differentiate: that is why it takes ==several days== (s24).
+# Two weapons
+[[Humoral immunity]]: **B lymphocytes** secrete **antibodies** that block and eliminate ==extracellular== microbes. [[Cell-mediated immunity]]: **T lymphocytes** deal with microbes ==inside== cells (s24).
+# Two kinds of T cells
+**Helper T cells** (CD4) send cytokines that activate macrophages to kill what they have eaten. **Cytotoxic T cells** (CTL, CD8) kill the infected cell and remove the **reservoir** of infection (s24).
+# Four properties
+The adaptive response has [[specificity]], [[diversity]], [[memory]] and [[non-reactivity to self]] (s25). Memory was "a huge discovery": it is what makes **vaccines** possible.
+# When the target is self
+In **type 1A diabetes**, a dendritic cell carries an antigen of the **β cell** to the pancreatic lymph node. CD4 cells help, CD8 cells are activated, and they destroy the β cells (s27).
+# The silent work
+Every day dead or altered cells are removed ==without inflammation==: macrophages eat them and secrete IL-10 and TGF-β, dendritic cells teach tolerance, NK cells kill cells that have lost MHC I, and C3b marks the debris (s28).
+@chain Second meeting with the same microbe
+- first contact: slow **primary** response
+- **memory cells** stay
+- the same antigen comes back
+- **secondary** response: ==faster and stronger==
+- often no disease: the principle of **vaccination**
+@picture **Two armies**: archers who shoot from afar (B cells and antibodies, for enemies outside), and soldiers who enter the houses (T cells, for enemies inside). The veterans (memory cells) stay in the barracks.
+@cya
+- Humoral or cell-mediated: which cells, which weapon, which microbes?
+- What does a helper T cell do? A cytotoxic T cell?
+- Name the four properties of the adaptive response.
+- Compare the primary and secondary responses. What does the graph with antigens X and Y prove?
+- In type 1A diabetes, which cell presents the antigen, and which cell kills?
+- Who clears dead cells, and why is there no inflammation?
+@prof
+- Memory is carried **by antibodies or by T cells**. "Huge discovery": it allows us to produce **vaccines** (class notes, s25).
+@goal compare humoral and cell-mediated immunity, name the four properties of adaptive immunity, read the primary/secondary response graph and explain how dead cells are removed in silence.
+@sec Humoral or cell-mediated?
+key: Antibodies for what is outside the cell, T cells for what is inside.
+cue: Who fights extracellular microbes? | Helper T vs cytotoxic T? | What is the reservoir?
+tags: []
+| (slide 24) | **Humoral** | **Cell-mediated: helper T** | **Cell-mediated: cytotoxic T** |
+| **Microbe** | ==extracellular== | eaten by a macrophage, still alive | inside an infected cell (virus) |
+| **Cell** | **B lymphocyte** | **CD4** T lymphocyte | **CD8** T lymphocyte (CTL) |
+| **Weapon** | secreted **antibodies** | **cytokines** that activate macrophages | kills the infected cell |
+| **Result** | blocks infection, eliminates the microbe | the macrophage kills its microbe | removes the **reservoir** of infection |
+- [fc Presentation] CD4 reads **MHC II**, CD8 reads **MHC I** (drawn on s27).
+- {tp TRAP} An antibody cannot enter a cell: a virus already inside needs a **cytotoxic T cell** or an NK cell.
+@sec The four properties
+key: Specific, diverse, with memory, and tolerant to self.
+cue: The 4 properties in one word each?
+tags: []
+| Property (slide 25) | What it means |
+| **Specificity** | each antigen gets its own response |
+| **Diversity** | the lymphocytes can answer a very large variety of antigens |
+| **Memory** | a repeated exposure gives a stronger response |
+| **Non-reactivity to self** | no attack on our own tissues |
+box mn MNEMONIC:
+  > **"Special Doctors Memorise Names"**: Specificity, Diversity, Memory, Non-reactivity to self.
+@sec Primary and secondary responses
+key: The second time is faster and higher, but only for the same antigen.
+cue: Primary vs secondary? | Why inject Y with X at the second time?
+tags: []
+fig: S3.1
+| (slide 26) | Primary | Secondary |
+| **When** | first contact with the antigen | the same antigen again |
+| **Speed** | slow | ==faster== |
+| **Level of antibodies** | low | ==higher== |
+| **Thanks to** | naive lymphocytes | **memory cells** |
+- [fc The experiment] antigen X first, then X **and** Y together. Anti-X rises fast and high (secondary); anti-Y stays slow and low (primary). It proves **memory** and **specificity** at once.
+- {tp TRAP} At the second injection, the answer to Y is a **primary** response.
+@sec When tolerance fails: type 1A diabetes
+key: Dendritic cell presents, CD4 helps, CD8 kills the β cell.
+cue: Which cell presents? | Which one kills? | Where does it happen?
+tags: []
+flow: β-cell **antigen** released > **Dendritic cell** carries it to the pancreatic **lymph node** > **CD4** T cell helps (MHC II, CD40–CD40L) > **CD8** T cell activated > !**β cells destroyed**
+- [fc So] type 1A diabetes is an **autoimmune** disease (s27); the lack of insulin is treated in F4 and F5.
+@sec Immune homeostasis: the silent cleaning
+key: Dead cells go without noise: IL-10, TGF-β, tolerance.
+cue: 4 effectors and their role? | Which cytokines keep it silent? | What does an NK cell look for?
+tags: []
+| Effector (slide 28) | What it does |
+| **Macrophages** | ==silent phagocytosis== + **IL-10, TGF-β** → tolerance and tissue repair |
+| **Dendritic cells** | eat debris; induce **self-tolerance** when there is no danger signal |
+| **NK cells** | target without **MHC I** → **perforin + granzyme** → ==apoptosis== |
+| **Complement** | **C3b** opsonises debris → easier phagocytosis |
+- {tp TRAP} An NK cell is triggered by the **absence** of MHC I. A CD8 T cell needs MHC I **present**.
+@memo
+- B cells → antibodies → **extracellular** · T cells → **intracellular**.
+- CD4 helps (MHC II) · CD8 kills (MHC I).
+- Properties: **specificity, diversity, memory, non-reactivity to self**.
+- Secondary response = **faster and higher**, only for the same antigen.
+- Dead cells: IL-10 + TGF-β = no inflammation. NK cells kill cells without **MHC I**.
+@trap
+- {tp TRAP} Memory belongs to the **adaptive** arm: B and T lymphocytes. ✗NOT neutrophils or macrophages.
+- {tp TRAP} Perforin makes the way in, granzyme starts **apoptosis**; it is not an inflammation.
+@in3 Adaptive immunity takes days because lymphocytes must proliferate and differentiate: B cells make antibodies against extracellular microbes, helper T cells activate macrophages, cytotoxic T cells kill infected cells. It is specific, diverse, keeps a memory (a second contact gives a faster and higher response, the basis of vaccines) and does not react to self; when this tolerance fails, CD8 cells can destroy β cells (type 1A diabetes). In normal life the immune system also clears dead cells in silence with macrophages (IL-10, TGF-β), dendritic cells, NK cells and C3b.
+@cards
+# Two weapons
+- Humoral immunity uses {{antibodies}}, secreted by the B lineage.
+- Antibodies fight {{extracellular}} microbes.
+- Helper T cells carry the marker {{CD4}}.
+- Helper T cells activate {{macrophages}} with their cytokines.
+- Cytotoxic T cells carry the marker {{CD8}}.
+- CTLs kill infected cells and remove the {{reservoir}} of infection.
+- CD8 T cells recognise antigen on {{MHC I}}.
+# Properties
+- The four properties: specificity, diversity, {{memory}}, non-reactivity to self.
+- The secondary response is faster and {{higher}} than the primary one.
+- The first contact with antigen Y gives a {{primary}} response, even in a person immune to X.
+- The property that makes vaccines possible is {{memory}}.
+# Type 1A diabetes
+- The antigen of the β cell is carried to the lymph node by the {{dendritic}} cell.
+- The β cells are destroyed by {{CD8}} T cells.
+# Silent cleaning
+- Macrophages that eat dead cells secrete IL-10 and {{TGF-β}}.
+- Dendritic cells induce self-tolerance when there is no {{danger}} signal.
+- NK cells kill targets that have lost {{MHC I}}.
+- NK cells kill with perforin and {{granzyme}}.
+- Perforin and granzyme lead to {{apoptosis}}.
+- Debris is opsonised by {{C3b}}.

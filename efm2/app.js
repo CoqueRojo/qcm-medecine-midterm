@@ -849,6 +849,7 @@ const EFM2 = (() => {
     const key = d.mod + '-' + d.sub + '-' + d.code;
     const cid = d.ch || d.code;                     // the site chapter (a part like E3 belongs to chapter E)
     const cq = m.q.filter(q => q.ch === cid && q.cat !== 'other'), cs = qStats(cq);
+    const imo = cq.length > 0 && cq.every(q => q.im);   // only questions of the Immunology module: other profs
     const units = sumUnits(d.mod, d.sub, m.chapters.filter(c => c.sub === s.id)), i = units.findIndex(c => c.id === d.code), nx = units[i + 1], pv = i > 0 ? units[i - 1] : null;
     S.sum = S.sum || {}; const st = S.sum[key] || {};
     const tag = t => Array.isArray(t) ? `<span class="tg ${esc(t[0])}">${t[1]}</span>` : t;
@@ -888,11 +889,11 @@ const EFM2 = (() => {
       </section>
       ${pics.length ? `<section id="p" class="part"><h2 class="ph">Describe the picture</h2><p class="lead">${pics.length > 1 ? pics.length + ' real pictures' : 'One real picture'} of this chapter. Describe aloud what you see, in the order given, then open the answer.</p><div id="pbox"></div></section>` : ''}
       ${clip ? '' : vsec}
-      ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">${book ? 'Course booklet' : 'Course slides'}</h2><p class="lead">${book ? "The prof's booklet, page by page, opened at this chapter. Use the arrows, swipe, or the slider." : "The prof's lecture, slide by slide. Use the arrows, swipe, or the slider. You can also open it on Drive or download it."}</p><div id="sview"></div></section>` : ''}
+      ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">${book ? 'Course booklet' : 'Course slides'}</h2><p class="lead">${book ? "The prof's booklet, page by page, opened at this chapter. Use the arrows, swipe, or the slider." : "The prof's lecture, slide by slide. Use the arrows, swipe, or the slider." + (sdecks.every(x => x.nd) ? '' : ' You can also open it on Drive or download it.')}</p><div id="sview"></div></section>` : ''}
       ${book && !radar.length && !cq.length ? '' : `<section id="x" class="part"><h2 class="ph">Exam radar</h2>
         <p class="lead">What the profs' papers asked on this chapter, most asked first. The bar is the number of past questions on that point.</p>
-        ${rsorted.length ? `<ol class="radar">${rsorted.map(r => `<li class="${r.n ? '' : 'nn'}"><span class="rb" style="--w:${r.n ? Math.max(8, Math.round(100 * r.n / rmax)) : 0}%"><b>${r.n ? r.n + '×' : esc(r.tag || 'new')}</b></span><div><p>${r.t}</p>${r.s ? `<span class="rs">${esc(r.s)}</span>` : ''}</div></li>`).join('')}</ol>` : '<p class="small">No hot list for this chapter.</p>'}
-        <div class="papers"><b>${cq.length ? `${cq.length} prof exam question${cq.length > 1 ? 's' : ''} on ${d.ch ? 'chapter ' : ''}${esc(cid)}` : 'No prof question on this chapter in the papers we have yet'}</b>
+        ${rsorted.length ? `<ol class="radar">${rsorted.map(r => `<li class="${r.n ? '' : 'nn'}"><span class="rb" style="--w:${r.n ? Math.max(8, Math.round(100 * r.n / rmax)) : 0}%"><b>${r.n ? r.n + '×' : esc(r.tag || 'new')}</b></span><div><p>${r.t}</p>${r.s ? `<span class="rs">${esc(r.s)}</span>` : ''}</div></li>`).join('')}</ol>` : `<p class="small">${imo ? 'No question of your prof on this lecture in the papers we have. These come from the exams of the Immunology module (other profs): same facts, but not a sign of what your prof will ask.' : 'No hot list for this chapter.'}</p>`}
+        <div class="papers"><b>${cq.length ? `${cq.length} ${imo ? 'real' : 'prof'} exam question${cq.length > 1 ? 's' : ''} on ${d.ch ? 'chapter ' : ''}${esc(cid)}` : 'No prof question on this chapter in the papers we have yet'}</b>
           ${plist.length ? `<p>${plist.map(([p, n]) => `<span class="pp">${esc(p)} <i>${n}</i></span>`).join('')}</p>` : ''}
           ${cq.length ? `<a class="mini" href="${base}/exam/${encodeURIComponent(cid)}">Practise them</a>` : ''}</div>
       </section>`}
@@ -912,7 +913,7 @@ const EFM2 = (() => {
         <p class="lead">${cards.length ? `${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it.` : 'No cards cut from this summary.'} Add your own with “+ my card”: they come back like the others. Each card comes back on its own day: soon if you missed it, later and later as you know it. <a href="#/cards">Cards due today</a></p><div class="deck" id="deck"></div><div class="myc" id="myc"></div>
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
-        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>${QUICK.link(d.mod, d.sub + '-' + d.code)}${LAB.chLink(d.mod, d.sub + '-' + cid)}
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} ${imo ? 'real' : 'prof'} exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>${imo ? `<a class="tbig" href="${base}/practice/${encodeURIComponent(cid)}"><b>AI questions on chapter ${esc(cid)}</b><span>Written in the style of your prof, from these slides</span></a>` : ''}${QUICK.link(d.mod, d.sub + '-' + d.code)}${LAB.chLink(d.mod, d.sub + '-' + cid)}
         ${pv || nx ? `<nav class="tpn" aria-label="Other chapters">${pv ? `<a class="tnext tprev" href="${pv.ok ? base + '/summary/' + encodeURIComponent(pv.id) : base + '/summary'}">← Previous: <b>${esc(pv.id)} ${esc(pv.t)}</b>${pv.ok ? '' : ' (summary soon)'}</a>` : ''}${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'} →</a>` : ''}</nav>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;
@@ -1676,8 +1677,10 @@ const EFM2 = (() => {
   // who wrote the question, at the top of every question (SAM, 20 Dec 2026: to know what matters when prof and AI are mixed)
   const WHO = { exam: ['prof', 'Prof question', 'real exam'], class: ['prof', 'Prof question', 'class test'], bank: ['prof', 'Prof question', "prof's training bank"], td: ['prof', 'Prof question', 'TD correction'],
     set: ['oth', 'Shared question set', 'not from a prof paper'], other: ['oth', 'Mock or student question', 'not from the prof'], gen: ['ai', 'AI question', "written by AI in the prof's style"], cas: ['ai', 'AI clinical case', 'written by AI from the slides'] };
+  // im: a real exam question of the Immunology module, asked by other profs (Vital Functions, chapter H)
+  const whoOf = q => q.im ? ['oth', 'Immunology exam', 'real exam of another module, other profs'] : WHO[q.cat] || WHO.other;
   function whoTag(q, short) {
-    const w = WHO[q.cat] || WHO.other;
+    const w = whoOf(q);
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
   }
   // the order of the options: drawn at random, but the same for everyone in a duel
@@ -1750,7 +1753,7 @@ const EFM2 = (() => {
   }
   // the badge at the top of the question: who wrote it (prof or AI), in the place of Evalbox's QUESTION badge
   function evBadge(q) {
-    const w = WHO[q.cat] || WHO.other;
+    const w = whoOf(q);
     return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag()}</div>`;
   }
   // the Evalbox preparation page: what the exam is, then Start or Quit
@@ -2095,8 +2098,8 @@ const EFM2 = (() => {
       for (const c of m.chapters) {
         if (skip.includes(c.id)) continue;
         const qs = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); if (!qs.length) continue;
-        const v = vit(qs), s = sub(m, c.sub), need = qs.length * (1 - v.mem / 100), w = finOf(mm.id, c.id) ? 2 : 1;
-        const why = !v.ans ? `not started, ${qs.length} prof question${qs.length > 1 ? 's' : ''}` : v.due ? `${v.due} fading, ${v.mem}% in memory` : v.ans < v.n ? `${v.n - v.ans} not done yet, ${ptsTxt(v.pts, v.ans)}` : ptsTxt(v.pts, v.ans);
+        const v = vit(qs), s = sub(m, c.sub), im = qs.every(q => q.im), need = qs.length * (im ? .3 : 1) * (1 - v.mem / 100), w = finOf(mm.id, c.id) ? 2 : 1;
+        const why = !v.ans ? `not started, ${qs.length} ${im ? 'exam' : 'prof'} question${qs.length > 1 ? 's' : ''}` : v.due ? `${v.due} fading, ${v.mem}% in memory` : v.ans < v.n ? `${v.n - v.ans} not done yet, ${ptsTxt(v.pts, v.ans)}` : ptsTxt(v.pts, v.ans);
         out.push({ mm, m, c, s, qs, v, need, w, fin: w > 1, dl, score: need * w * (1 + 12 / (dl + 4)), why });
       }
     }
@@ -2833,7 +2836,7 @@ const EFM2 = (() => {
         }
         for (const g of groups) {
           let qs = [], sums = [], nq = 0;
-          for (const c of g.cs) { const cq = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); qs = qs.concat(cq); sums = sums.concat(chSums(mm.id, s.id, c.id)); nq += Math.min(cq.length, 40); }
+          for (const c of g.cs) { const cq = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); qs = qs.concat(cq); sums = sums.concat(chSums(mm.id, s.id, c.id)); nq += Math.min(cq.filter(q => !q.im).length + Math.round(cq.filter(q => q.im).length / 4), 40); }   // im (other profs): a quarter of the time
           if (!qs.length && !sums.length) continue;
           const np = Math.max(1, sums.length), base = { mm, m, s, c: g.cs[0], cs: g.cs, code: g.b, title: lecTitle(g.cs), qs, sums, lk: `L|${mm.id}|${g.b}` };
           // 1st pass: about 20 min a summary part (a whole chapter when it has no parts) and 1.5 min a prof question (40 a chapter at most)

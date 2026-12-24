@@ -1,0 +1,145 @@
+@meta {"mod": "vf", "sub": "vf", "code": "H4", "ch": "H", "title": "Immunodeficiency, allergy, anaphylaxis, autoimmunity", "prof": "Pr A. Haoudar", "sub_t": "Too weak, too strong, or against self · Slides 29–37 · Part H, Immune", "src": {"file": "Immune System Functions.pdf", "url": ""}, "tags": [], "slides": [], "radar": []}
+@where The heart of the lecture for the clinic. The immune system can fail in three ways: too **weak** (immunodeficiency), too **strong** against something harmless (allergy), or turned against **self** (autoimmunity). Anaphylaxis also belongs to the shocks of part B (distributive shock).
+@figs F1
+@story
+# Too weak, from birth
+[[Primary immunodeficiencies]] are ==genetic== and present from birth: recurrent, severe or opportunistic infections, slow growth, sometimes autoimmunity. **IgA deficiency** is the most common, often without symptoms. [[SCID]] is the gravest: no T and no B lymphocytes, severe infections in the first months of life (s29, s30).
+# Too weak, later in life
+[[Secondary immunodeficiencies]] are ==acquired==: **HIV** (destroys CD4 T cells), treatments (**chemotherapy**, long corticosteroids, immunosuppressants), diabetes, kidney or liver failure, blood cancers. Old infections wake up: tuberculosis, herpes (s31, s32).
+# Too strong
+An [[allergy]] is a hypersensitivity started by an immune mechanism, against an antigen that is normally ==harmless==. **Atopy** is the personal or family tendency to make **IgE** (s33).
+# Two meetings
+In type I hypersensitivity, the first contact only **sensitises**: IgE is made. At the ==second contact==, mast cells and basophils **degranulate** within minutes: histamine and leukotrienes give vasodilation, bronchospasm, itching and oedema (s34).
+# The emergency
+[[Anaphylaxis]] is the severe form: skin, breathing, gut, circulation, consciousness. The first treatment is ==intramuscular adrenaline in the thigh, without delay== (s35).
+# Against self
+In [[autoimmunity]], tolerance is lost: autoantibodies and/or self-reactive T cells cause chronic inflammation. **Lupus** touches many organs; **multiple sclerosis** destroys myelin in the CNS (s36, s37).
+@chain Peanut, second time
+- IgE already sits on the **mast cells** (sensitised)
+- the allergen comes back
+- mast cells and basophils **degranulate**
+- **histamine, leukotrienes**: vessels dilate and leak, bronchi close
+- **hypotension + asphyxia** → IM adrenaline **now**
+@picture A **guard dog**: asleep (immunodeficiency), barking at the postman (allergy: harmless visitor), or biting its own family (autoimmunity).
+@cya
+- Primary or secondary: what is the difference? Give two examples of each.
+- What is missing in SCID, and what is the treatment?
+- How is HIV-related immunodeficiency managed and prevented?
+- Define hypersensitivity, allergy and atopy.
+- What happens at the first contact, and at the second, in type I hypersensitivity?
+- Anaphylaxis: signs in 5 systems, and the treatment in order.
+- Lupus or multiple sclerosis: which mechanism, which organs?
+@prof
+- Primary deficiencies are normally **discovered in childhood** (class notes, s29).
+- **No live attenuated vaccine** in severe cellular (T) deficiencies: the attenuated microbe can cause the disease (class notes, s30).
+- After chemotherapy, look at the **blood count**: neutrophils fall (**neutropenia**) (class notes, s31).
+- **Adrenaline** reverses the effects of histamine: it constricts the vessels (α), acts on β1 and β2, and slows mast-cell degranulation. Antihistamines only relieve the skin signs; corticosteroids take **hours** (class notes, s35).
+- IM route: rapid rise of adrenaline in plasma and tissue. Legs up: blood returns to the heart when the vessels are dilated (class notes, s35).
+- Allergy and autoimmunity are both hyperactivity: allergy targets a **harmless foreign** antigen, autoimmunity targets **self**. Its treatment, immunosuppression, creates a **secondary immunodeficiency** (class notes, s36).
+@goal classify an immune disorder (deficiency, allergy, autoimmunity), explain the two contacts of type I hypersensitivity and treat an anaphylaxis in the right order.
+@sec Primary immunodeficiencies
+key: Genetic, from birth. IgA deficiency = most common; SCID = emergency.
+cue: Definition? | IgA deficiency vs SCID? | How to diagnose and treat?
+tags: []
+| (slide 30) | **IgA deficiency** | **SCID** |
+| **How often** | ==the most common== | rare and severe |
+| **What is missing** | **secretory IgA** (mucosa) | **T and B** lymphocytes (± NK cells) |
+| **Signs** | recurrent ENT and gut infections, often none | severe infections in the **first months** of life |
+| **Action** | treat the infections | ==emergency==: **bone marrow transplantation** |
+- [fc Definition (s29)] genetic diseases of the development or function of immune cells; innate, adaptive or both; from birth
+- [fc Signs (s29)] respiratory, ENT or digestive infections · **growth and weight delay** · chronic inflammation or autoimmunity
+- [fc Diagnosis (s30)] lymphocyte count · immunoglobulin dosage · **lymphocyte typing** · genetic analyses
+- [fc Treatment (s30)] immunoglobulins (IV or SC) · bone marrow transplantation · gene therapy · antibiotic prophylaxis · **adapted** vaccination
+@sec Secondary immunodeficiencies
+key: Acquired: HIV, drugs, chronic diseases. Look for a cause that can be removed.
+cue: 3 groups of causes? | Which cell does HIV destroy? | Prevention?
+tags: []
+| Cause (slide 31) | Examples |
+| **Viral** | **HIV/AIDS**: destroys **CD4** T cells → adaptive immunity collapses |
+| **Iatrogenic** | chemotherapy, prolonged corticosteroids, immunosuppressive drugs |
+| **Other** | diabetes, chronic **renal or hepatic** failure, haematologic cancers |
+- [fc Consequences (s32)] frequent, unusual or severe infections · **reactivation** of latent ones (tuberculosis, herpes) · higher mortality
+- [fc Diagnosis (s32)] history (treatments, nutrition, chronic diseases) · lymphocyte count, viral serologies, immunoglobulins · **reversible causes**
+- [fc Management (s32)] treat the cause (**antiretrovirals**, change the drugs) · vaccination · **cotrimoxazole** prophylaxis in HIV · regular follow-up
+- {tp TRAP} Secondary = acquired, ✗NOT hereditary. AIDS is secondary, SCID is primary.
+@sec Allergy: the words
+key: Every allergy is a hypersensitivity; not every hypersensitivity is an allergy.
+cue: Hypersensitivity? Allergy? Atopy?
+tags: []
+| Word (slide 33) | Meaning |
+| **Hypersensitivity** | reproducible signs after a stimulus, at a dose that normal people **tolerate** |
+| **Allergy** | a hypersensitivity started by an **immunological** mechanism (humoral or cellular) |
+| **Atopy** | personal or family **tendency** to make **IgE** to low doses of allergens → asthma, eczema, dermatitis |
+@sec Type I hypersensitivity, in two contacts
+key: First contact sensitises (IgE), second contact explodes (mast cells).
+cue: 1st vs 2nd exposure? | Which cells, which mediators? | Which effects?
+tags: []
+| (slide 34) | **First exposure** | **Second exposure** |
+| **What happens** | ==sensitisation==: IgE is made | ==degranulation== of **mast cells and basophils** |
+| **Signs** | none | within **minutes** |
+- [fc Mediators] **histamine** and **leukotrienes** → vasodilation, **bronchospasm**, itching, **oedema** (vessels leak)
+- [fc Allergens] pollen, dust, foods
+- [fc Examples] allergic rhinitis · allergic asthma · urticaria · **anaphylaxis**
+- {tp TRAP} The antibody is **IgE**, ✗NOT IgA or IgG. The first contact gives no reaction.
+@sec Anaphylaxis: recognise and treat
+key: Adrenaline IM in the thigh first. Everything else comes after.
+cue: Signs in 5 systems? | Treatment in order? | Why not antihistamines first?
+tags: []
+| System (slide 35) | Signs |
+| **Skin** | urticaria, oedema, itching |
+| **Respiratory** | dyspnoea, bronchospasm, **laryngeal oedema** (asphyxia) |
+| **Digestive** | nausea, abdominal pain |
+| **Cardiovascular** | **hypotension, shock** |
+| **Neurological** | loss of consciousness |
+---
+flow: !**Adrenaline IM**, thigh, without delay > **Lying down**, legs raised > **Oxygen** + **fluids** > Antihistamines, corticosteroids > **Hospital** monitoring
+- {cl CLINIC} Antihistamines only help the skin, corticosteroids act after hours: neither saves the airway or the blood pressure.
+@sec Autoimmune diseases
+key: Tolerance is lost: autoantibodies and/or self-reactive T cells.
+cue: Definition? | Lupus vs multiple sclerosis? | Treatment and its price?
+tags: []
+| (slide 37) | **Systemic lupus erythematosus** | **Multiple sclerosis** |
+| **Mechanism** | **anti-DNA** autoantibodies | **T lymphocytes** |
+| **Target** | multisystem: skin, kidneys, joints | ==myelin of the CNS== |
+| **Type** | systemic | organ-specific |
+- [fc Causes (s36)] multifactorial: **genetic** predisposition + **environment**
+- [fc Treatment (s37)] immunosuppressive therapy, targeted **biologics** (anti-TNF, anti-IL-6), regular follow-up
+- {bs BEYOND THE SLIDES} The biologics of slide 37 are given for autoimmune diseases in general. Anti-TNF drugs are avoided in multiple sclerosis because they can worsen it.
+@memo
+- Primary = **genetic, childhood** · secondary = **acquired** (HIV, drugs, diabetes, renal or hepatic failure).
+- Most common primary deficiency: **IgA**. Emergency: **SCID** → bone marrow transplantation.
+- Type I: **IgE** → mast cells and basophils → histamine, leukotrienes → **minutes**.
+- Anaphylaxis: **IM adrenaline, thigh, first**.
+- Lupus = anti-DNA, many organs · MS = T cells, CNS myelin.
+@trap
+- {tp TRAP} Cotrimoxazole in HIV is a **prophylaxis**, the treatment is antiretroviral therapy.
+- {tp TRAP} Atopy is a tendency, not a disease by itself.
+- {tp TRAP} Lupus is antibody-driven and systemic; multiple sclerosis is T-cell-driven and stays in the CNS.
+@in3 A weak immune system is primary (genetic, seen in childhood: IgA deficiency is the most common, SCID needs a bone marrow transplantation) or secondary (HIV, chemotherapy, corticosteroids, diabetes, renal or hepatic failure). Allergy is an immune reaction to a harmless antigen: in type I, the first contact makes IgE and the second makes mast cells and basophils degranulate in minutes; its severe form, anaphylaxis, is treated first with intramuscular adrenaline in the thigh. In autoimmunity tolerance to self is lost: lupus (anti-DNA, many organs) and multiple sclerosis (T cells, CNS myelin) are treated with immunosuppression.
+@cards
+# Weak
+- Primary immunodeficiencies are {{genetic}} and present from birth.
+- The most common primary immunodeficiency is {{IgA}} deficiency.
+- In SCID, {{T and B}} lymphocytes are missing.
+- The essential treatment of SCID is {{bone marrow}} transplantation.
+- HIV destroys the {{CD4}} T lymphocytes.
+- Prophylaxis given to HIV patients on the slide: {{cotrimoxazole}}.
+- Latent infections that can wake up: herpes and {{tuberculosis}}.
+# Allergy
+- An allergy is a reaction to a normally {{harmless}} antigen.
+- The tendency to produce IgE to low doses of allergens is {{atopy}}.
+- Type I hypersensitivity is mediated by {{IgE}}.
+- The first exposure to an allergen gives {{sensitisation}}.
+- At the second exposure, mast cells and {{basophils}} degranulate.
+- The main mediators are histamine and {{leukotrienes}}.
+# Anaphylaxis
+- The first treatment of anaphylaxis is {{adrenaline}}.
+- It is given by the {{intramuscular}} route.
+- The place of the injection is the {{thigh}}.
+- The patient lies down with the {{legs}} raised.
+- The airway sign that can kill is {{laryngeal}} oedema.
+# Against self
+- Autoimmunity is a loss of immune {{tolerance}}.
+- The autoantibodies of lupus are {{anti-DNA}}.
+- Multiple sclerosis is mediated by {{T}} lymphocytes.
+- Multiple sclerosis destroys {{myelin}} in the CNS.

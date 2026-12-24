@@ -2,6 +2,7 @@
 /* The 4 fixed "Final exam" papers of each module -> ../final-sets.js
    node build/finals_build.js            write the papers that do not exist yet (the others never change: SAM compares his marks)
    node build/finals_build.js --new anat3 [...]   draw the papers of these modules again
+   node build/finals_build.js --swap vf H 3   a chapter added late: 3 questions of each fixed paper give their place to 3 of chapter H, the rest stays
    Exam 1 = the most likely one: the questions the profs repeat most, about 2 out of 3 from the profs when there are enough.
    No question comes in two papers of a module. Rules and weights: ../finals.js */
 const fs = require('fs'), path = require('path'), vm = require('vm');
@@ -26,9 +27,25 @@ function check(mid, sets, qs) {
   });
   return err;
 }
+// a new chapter in the papers that exist: the questions leave from the chapters that are the most above their weight (AI questions
+// first, never one half of a clinical case), and the new ones take their places
+function swap(mid, sets, qs, ch, n) {
+  const by = Object.fromEntries(qs.map(q => [q.id, q])), part = F.CFG[mid].find(p => ch in p.ch), used = new Set(sets.flatMap(s => s.ids));
+  const fresh = qs.filter(q => q.ch === ch && F.usable(q) && !q.case && !used.has(q.id)).sort((a, b) => /^fin/.test(b.id) - /^fin/.test(a.id));
+  sets.forEach((s, k) => {
+    const rnd = rng(`${mid} ${k + 1} ${ch} swap`);
+    for (let i = s.ids.filter(id => by[id].ch === ch).length; i < n; i++) {
+      const inP = s.ids.map(id => by[id]).filter(q => q.ch in part.ch && q.ch !== ch), cnt = {}; inP.forEach(q => { cnt[q.ch] = (cnt[q.ch] || 0) + 1; });
+      const out = inP.filter(q => !q.case).map(q => [cnt[q.ch] - part.ch[q.ch] - (F.isProf(q) ? 1 : 0) + rnd() * .5, q]).sort((a, b) => b[0] - a[0])[0][1];
+      const x = fresh.findIndex(q => !s.ids.some(id => id !== out.id && by[id].sub === q.sub && F.twin(by[id], q)));
+      s.ids[s.ids.indexOf(out.id)] = fresh.splice(x, 1)[0].id;
+    }
+  });
+}
 module.exports = { bank, check };
 if (require.main === module) {
-  const again = process.argv.slice(2).filter(x => x !== '--new'), M = bank();
+  const sw = process.argv.indexOf('--swap'), SWAP = sw > 0 ? { mid: process.argv[sw + 1], ch: process.argv[sw + 2], n: +process.argv[sw + 3] } : null;
+  const again = SWAP ? [] : process.argv.slice(2).filter(x => x !== '--new'), M = bank();
   let old = {}; if (fs.existsSync(OUT)) { const w = { window: { EFM2_FINALS: { SETS: {} } } }; vm.runInNewContext(fs.readFileSync(OUT, 'utf8'), w); old = w.window.EFM2_FINALS.SETS; }
   const all = {};
   for (const mid of Object.keys(F.CFG)) {
@@ -41,6 +58,7 @@ if (require.main === module) {
         s.ids.forEach(id => avoid.add(id)); sets.push(s);
       }
     }
+    if (SWAP && SWAP.mid === mid) swap(mid, sets, qs, SWAP.ch, SWAP.n);
     const err = check(mid, sets, qs); if (err.length) { console.error(err.join('\n')); process.exitCode = 1; }
     all[mid] = sets;
     const by = Object.fromEntries(qs.map(q => [q.id, q]));

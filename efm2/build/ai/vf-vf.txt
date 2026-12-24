@@ -782,3 +782,373 @@ Q: Indicate the management:
 E: Renal function, slides 47–48, 53–54.
 S: 48, 53
 ENDCASE
+
+# CH H
+STYLE Pr Haoudar
+Q: Which of the following belong to innate immunity?
++ Epithelial barriers | Slides 7, 11.
++ NK cells | Slides 7, 10.
+- Plasma cells | They come from B lymphocytes: adaptive.
+- Effector T lymphocytes | Adaptive immunity (slide 7).
+E: Immune system, slide 7: innate = epithelial barriers, phagocytes, dendritic cells, mast cells, complement, NK cells.
+S: 7
+
+Q: Regarding the timing of the immune responses:
++ Innate immunity acts within hours | Slide 7. In full: between 0 and 12 hours.
+- Adaptive immunity acts within minutes | It needs days.
++ Adaptive immunity takes several days | Slides 7, 24: lymphocytes must proliferate and differentiate.
+- Both arms start at the same speed | Innate first.
+E: Immune system, slides 7 and 24: hours for the innate arm, days (1–5) for the adaptive arm.
+S: 7, 24
+
+Q: Indicate the two principal reactions of innate immunity:
++ Inflammation | Slide 10: against extracellular microbes and damaged tissue.
++ Antiviral defence | Slide 10: NK cells and type I interferons.
+- Antibody production | Humoral, adaptive.
+- Immunological memory | A property of the adaptive arm (slide 25).
+E: Immune system, slide 10.
+S: 10
+
+Q: In the tissues, microbes that cross the epithelium are first detected by:
++ Macrophages | Slide 12: the resident ones.
+- Memory B lymphocytes | They belong to the adaptive arm.
++ Dendritic cells | Slide 12.
++ Mast cells | Slide 12.
+E: Immune system, slide 12: these sentinels secrete the cytokines that start inflammation.
+S: 12
+
+Q: Which of the following statements about pattern recognition receptors (PRRs) are correct?
++ They detect microbes and damaged cells | Slide 14: PAMPs and DAMPs.
++ Some are found in the cytosol | Slide 14: NLR, RLR, CDS.
+- They exist only on the cell surface | Also in endosomes and in the cytosol.
+- They are found only on T lymphocytes | On phagocytes, dendritic and epithelial cells.
+E: Immune system, slide 14.
+S: 14
+
+Q: Compared with macrophages, neutrophils:
++ Live only 1–2 days in the tissue | Slide 16.
++ Produce ROS very rapidly | Slide 16: the respiratory burst.
+- Produce more cytokines per cell | Major activity of the macrophage.
+- Can stay in the tissue for years | Tissue-resident macrophages.
+E: Immune system, slide 16.
+S: 16
+
+Q: Identify the correct pairs of organ and resident macrophage:
++ Liver – Kupffer cell | Slide 15.
++ Brain – microglia | Slide 15.
+- Lung – Kupffer cell | Alveolar macrophage.
+- Brain – alveolar macrophage | Microglia.
+E: Immune system, slide 15: tissue-resident macrophages come from the yolk sac or the fetal liver.
+S: 15
+
+Q: The classical pathway of complement is activated by:
+- The surface of the microbe alone | Alternative pathway.
+- Mannose-binding lectin | Lectin pathway.
++ An antibody bound to the microbe | Slide 18.
+- Histamine released by mast cells | Not a trigger of complement.
+E: Immune system, slide 18.
+S: 18
+
+Q: Which of the following effects of complement are correct?
++ C3b: opsonisation | Slide 18. In full: opsonisation and phagocytosis of the microbe.
++ C5b to C9: lysis of the microbe | Slide 18: the membrane attack complex.
++ C5a: inflammation | Slide 18.
+- C3a: lysis of the microbe | C3a causes inflammation.
+E: Immune system, slide 18.
+S: 18
+
+Q: Which cytokines are able to cause fever?
++ TNF | Slide 19.
++ IL-1 | Slide 19.
+- IL-10 | It inhibits the response.
+- TGF-β | It inhibits inflammation.
+E: Immune system, slide 19: TNF and IL-1 act on the hypothalamus and give fever.
+S: 19
+
+Q: Identify the anti-inflammatory cytokines:
+- IL-12 | It stimulates NK and T cells.
++ IL-10 | Slides 19, 28.
+- TNF | Pro-inflammatory.
++ TGF-β | Slides 19, 28.
+E: Immune system, slides 19 and 28: macrophages that clear dead cells secrete IL-10 and TGF-β.
+S: 19, 28
+
+Q: Regarding the migration of leukocytes to a site of infection:
++ Rolling depends on selectins | Slide 21.
++ Stable adhesion depends on integrins | Slide 21.
+- Chemokines lower the affinity of integrins | They raise it.
+- Leukocytes cross the endothelium before rolling | Rolling is the first step.
+E: Immune system, slide 21: rolling → integrin activation by chemokines → stable adhesion → migration.
+S: 21
+
+Q: Inside the phagolysosome, the microbe is killed by:
++ Reactive oxygen species | Slide 22: phagocyte oxidase.
++ Nitric oxide | Slide 22: iNOS.
++ Lysosomal enzymes | Slide 22.
+- Antibodies made by the phagocyte | Antibodies come from plasma cells.
+E: Immune system, slide 22.
+S: 22
+
+Q: Regarding the two signals needed to activate a lymphocyte:
++ Signal 1 is the antigen | Slide 23.
+- Signal 2 is a second dose of antigen | It is a molecule, not the antigen.
++ Signal 2 is induced by the innate response | Slide 23.
+- Signal 1 alone gives full activation | Both are required.
+E: Immune system, slide 23.
+S: 23
+
+Q: Which of the following statements about humoral immunity are correct?
++ It is carried by B lymphocytes | Slide 24.
++ It uses secreted antibodies | Slide 24.
+- It mainly kills infected cells | Role of cytotoxic T lymphocytes.
++ It targets extracellular microbes | Slide 24.
+E: Immune system, slide 24.
+S: 24
+
+Q: Indicate the properties of adaptive immune responses:
++ Specificity | Slide 25.
++ Memory | Slide 25.
++ Diversity | Slide 25.
+- Attack of self tissues | Slide 25: non-reactivity to self.
+E: Immune system, slide 25: specificity, diversity, memory, non-reactivity to self.
+S: 25
+
+Q: Compared with the primary response, the secondary response to the same antigen is:
++ Faster | Slide 26.
++ Stronger | Slide 26: more antibodies.
+- Slower because of memory cells | Memory cells make it faster.
+- Identical for all antigens | It is specific: a new antigen Y gives a primary response.
+E: Immune system, slide 26.
+S: 26
+
+Q: Regarding the elimination of dead or altered cells:
++ Macrophages secrete IL-10 and TGF-β | Slide 28: silent phagocytosis.
++ NK cells kill targets without MHC I | Slide 28: perforin and granzyme → apoptosis.
+- It always causes acute inflammation | It is silent.
+- Complement C5a opsonises the debris | The opsonin is C3b.
+E: Immune system, slide 28.
+S: 28
+
+Q: Primary immunodeficiencies:
++ Are genetic diseases | Slide 29.
+- Are caused by chemotherapy | Secondary deficiency (slide 31).
++ Often appear in childhood | Slide 29.
+- Never affect innate immunity | Innate, adaptive or both.
+E: Immune system, slide 29.
+S: 29
+
+Q: Which of the following are causes of secondary immunodeficiency?
++ HIV infection | Slide 31: destruction of CD4 T lymphocytes.
++ Prolonged corticosteroids | Slide 31: iatrogenic.
++ Chronic renal failure | Slide 31.
+- Selective IgA deficiency | Primary, genetic (slide 30).
+E: Immune system, slide 31.
+S: 31
+
+Q: Indicate the correct statements about selective IgA deficiency:
++ It is the most common primary deficiency | Slide 30.
++ It is often asymptomatic | Slide 30.
+- It is treated by urgent bone marrow transplantation | That is SCID.
+- T and B lymphocytes are absent | That is SCID.
+E: Immune system, slide 30: secretory IgA is missing from the mucosa; recurrent ENT and gastrointestinal infections.
+S: 30
+
+Q: In the management of a patient with HIV, the lecture recommends:
++ Antiretroviral therapy | Slide 32: treatment of the cause.
++ Cotrimoxazole prophylaxis | Slide 32.
+- Long-term corticosteroids | They weaken immunity further.
++ Regular immunological follow-up | Slide 32.
+E: Immune system, slide 32.
+S: 32
+
+Q: Which of the following definitions are correct?
++ Atopy: a tendency to produce IgE | Slide 33. In full: a personal or familial tendency to produce IgE to low doses of allergens.
++ Allergy: an immunological hypersensitivity | Slide 33.
+- Autoimmunity: a reaction to pollen | Reaction against self (slide 36).
+- Hypersensitivity: a loss of all immune functions | That would be a deficiency.
+E: Immune system, slides 33 and 36.
+S: 33, 36
+
+Q: In immediate (type I) hypersensitivity:
++ The antibody involved is IgE | Slide 34.
+- The first exposure causes shock | It only sensitises.
++ Mast cells and basophils degranulate | Slide 34: at the second exposure.
++ The reaction starts within minutes | Slide 34.
+E: Immune system, slide 34.
+S: 34
+
+Q: Histamine and leukotrienes released in an allergic reaction cause:
++ Vasodilation | Slide 34.
++ Bronchospasm | Slide 34.
+- Bronchodilation | The bronchi close.
+- Hypertension | The pressure falls (slide 35).
+E: Immune system, slides 34–35: vasodilation, bronchospasm, itching, oedema.
+S: 34, 35
+
+Q: What is the first treatment of anaphylaxis?
+- Intravenous corticosteroids | They act after hours.
+- Oral antihistamines | They only relieve the skin signs.
++ Intramuscular adrenaline | Slide 35: in the thigh, without delay.
+- Bronchodilators alone | They do not correct the shock.
+E: Immune system, slide 35. Then: supine position with legs elevated, oxygen, fluids, antihistamines, corticosteroids.
+S: 35
+
+Q: Regarding autoimmune diseases:
++ They result from a loss of immune tolerance | Slide 36.
++ They may involve autoantibodies | Slide 36: and/or self-reactive T lymphocytes.
+- They have a single genetic cause | Multifactorial: genes and environment.
+- They are treated by stimulating immunity | Immunosuppressive therapy (slide 37).
+E: Immune system, slides 36–37.
+S: 36, 37
+
+Q: Which statements about lupus (SLE) and multiple sclerosis (MS) are correct?
++ SLE: anti-DNA autoantibodies | Slide 37.
++ MS: demyelination of the CNS | Slide 37.
+- MS: skin, kidneys and joints | That is SLE.
++ MS: mediated by T lymphocytes | Slide 37.
+E: Immune system, slide 37.
+S: 37
+
+Q: Identify the cells of anti-tumour surveillance and their role:
++ NK cells detect the absence of MHC I | Slide 38.
+- NK cells need MHC II on the tumour | They look for missing MHC I.
++ CD8 cells see tumour antigens on MHC I | Slide 38.
+- M2 macrophages destroy the tumour | M2 = immunosuppressive (slide 39).
+E: Immune system, slide 38.
+S: 38, 39
+
+Q: Tumour cells escape the immune system by:
++ Losing MHC class I | Slide 39: no recognition by CD8.
++ Expressing inhibitory molecules | Slide 39.
++ Recruiting regulatory T cells | Slide 39: and M2 macrophages.
+- Presenting more tumour antigens to CD8 cells | They would be destroyed.
+E: Immune system, slide 39.
+S: 39
+
+Q: Regarding vaccination:
++ It is a controlled exposure to an antigen | Slide 40.
++ It creates memory cells | Slide 40.
+- It must cause the disease to protect | Without causing the disease.
+- It only uses live microbes | Inactivated, attenuated, protein or RNA.
+E: Immune system, slide 40.
+S: 40
+
+Q: A booster vaccination is necessary when:
++ Immunity wanes over time | Slide 41.
++ The pathogen evolves | Slide 41: influenza.
+- The first dose created memory cells | That alone is not a reason.
+- The patient has never been vaccinated | A booster reactivates a memory that exists.
+E: Immune system, slide 41.
+S: 41
+
+Q: Hyperacute graft rejection:
++ Occurs within minutes to hours | Slide 42.
++ Is due to preformed antibodies | Slide 42.
+- Is a slow fibrosis of the graft | Chronic rejection.
++ Leads to immediate thrombosis | Slide 42.
+E: Immune system, slide 42.
+S: 42
+
+Q: Identify the correct pairs of drug and action:
++ Tacrolimus – blocks T-cell activation | Slide 43: calcineurin inhibitor, like cyclosporine.
++ Azathioprine – blocks proliferation | Slide 43: antiproliferative, like mycophenolate.
+- Mycophenolate – calcineurin inhibitor | Antiproliferative.
+- Cyclosporine – antibody against CD3 | Calcineurin inhibitor.
+E: Immune system, slide 43.
+S: 43
+
+Q: The risks of immunosuppressive therapy include:
++ Opportunistic infections | Slide 43.
++ Lymphomas | Slide 43: and skin cancers.
++ Renal toxicity | Slide 43: also hepatic and metabolic.
+- Stronger rejection of the graft | They prevent it.
+E: Immune system, slide 43.
+S: 43
+
+CASE: A 19-year-old student eats a cake with nuts. Within 5 minutes: urticaria, lip swelling, hoarse voice, wheezing. BP 75/40 mmHg, HR 130/min. A year ago, nuts gave the student a mild rash.
+Q: Which of the following are correct?
++ This is an anaphylaxis | Slide 35: skin, respiratory and cardiovascular signs.
++ The student was already sensitised | Slide 34: IgE was made at an earlier exposure.
+- The reaction is mediated by IgA | IgE.
+- It is an autoimmune disease | The antigen is foreign and harmless.
+E: Immune system, slides 34–35.
+S: 34, 35
+Q: Indicate what to do immediately:
++ Inject adrenaline into the thigh muscle | Slide 35: without delay.
++ Lay the patient down, legs raised | Slide 35.
+- Wait for the effect of antihistamines | They only relieve the skin signs.
++ Give oxygen and fluids | Slide 35.
+E: Immune system, slide 35. Then antihistamines, corticosteroids and hospital monitoring.
+S: 35
+ENDCASE
+
+CASE: A 3-month-old baby has had two severe pneumonias, chronic diarrhoea and does not gain weight. The blood count shows almost no lymphocytes. Typing: no T and no B lymphocytes.
+Q: What is the most likely diagnosis?
+- Selective IgA deficiency | T and B lymphocytes are present.
++ SCID | Slide 30: absence of T and B lymphocytes, first months of life.
+- Allergic asthma | No link with the lymphocyte count.
+- Lupus | An autoimmune disease.
+E: Immune system, slide 30.
+S: 30
+Q: Which of the following are correct for this baby?
++ It is a medical emergency | Slide 30.
++ Bone marrow transplantation is essential | Slide 30.
+- A live attenuated vaccine will protect the baby | Dangerous in severe cellular deficiency.
+- The disease was acquired after birth | Primary = genetic.
+E: Immune system, slides 29–30.
+S: 29, 30
+ENDCASE
+
+CASE: A 41-year-old man with untreated HIV has fever, weight loss and a cough for 6 weeks. CD4 count: very low. The chest image and the sputum show tuberculosis.
+Q: Which of the following are correct?
++ HIV destroys CD4 T lymphocytes | Slide 31.
++ Tuberculosis is a possible reactivation | Slide 32: latent infections such as tuberculosis and herpes.
+- This is a primary immunodeficiency | Acquired = secondary.
+- Only innate immunity has collapsed | Adaptive immunity collapses.
+E: Immune system, slides 31–32.
+S: 31, 32
+ENDCASE
+
+CASE: Ten days after chemotherapy for a lymphoma, a 58-year-old woman has a fever of 39 °C and chills. Neutrophils are very low.
+Q: Which of the following are correct?
++ Her immunodeficiency is iatrogenic | Slide 31: chemotherapy.
++ Neutropenia exposes her to bacterial infection | Neutrophils are the first line against bacteria (slides 15, 31).
+- Neutrophils are cells of adaptive immunity | Innate.
+- Her deficiency is hereditary | Acquired = secondary.
+E: Immune system, slides 15 and 31.
+S: 15, 31
+ENDCASE
+
+CASE: A 45-year-old man received a kidney 12 days ago. Creatinine rises and the graft is swollen. The biopsy shows many T lymphocytes in the graft.
+Q: Which of the following are correct?
++ This is an acute rejection | Slide 42: days to weeks.
+- This is a hyperacute rejection | Minutes to hours, preformed antibodies.
++ T lymphocytes attack the donor's MHC | Slide 42.
+- Fibrosis is the main mechanism | Chronic rejection.
+E: Immune system, slide 42.
+S: 42
+Q: Which drugs block the activation of these T lymphocytes through calcineurin?
++ Tacrolimus | Slide 43.
++ Cyclosporine | Slide 43.
+- Azathioprine | Antiproliferative.
+- Mycophenolate | Antiproliferative.
+E: Immune system, slide 43.
+S: 43
+ENDCASE
+
+CASE: A 27-year-old woman has painful joints, a rash on the face and protein in the urine. Anti-DNA autoantibodies are positive.
+Q: Which of the following are correct?
++ The most likely diagnosis is lupus (SLE) | Slide 37.
++ It is a multisystem disease | Slide 37: skin, kidneys, joints.
+- It is an immediate hypersensitivity | Autoimmunity.
+- Immunosuppressants are contraindicated | They are the treatment (slide 37).
+E: Immune system, slides 36–37.
+S: 36, 37
+Q: Her treatment will expose her to:
++ A secondary immunodeficiency | Slide 31: immunosuppressive drugs.
++ Opportunistic infections | Slide 43.
+- A primary immunodeficiency | Genetic, from birth.
+- A sensitisation by IgE | Mechanism of allergy.
+E: Immune system, slides 31, 37 and 43.
+S: 31, 43
+ENDCASE

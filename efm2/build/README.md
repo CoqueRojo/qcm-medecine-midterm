@@ -117,3 +117,10 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 # Options that do not give the answer away (23 Dec 2026)
 
 `build/check_options.py`: the right option must not be the longest by habit (its details go in the reason after the `|`), and Pr Covasa (`phy2`, `neu` and `mus`) has exactly one right option per question. `ai_build.py` and `td_build.py` stop on a question that breaks this; run the script alone to see the balance of the whole site. Write the four options with the same length and the same amount of detail: vary which one is the longest, and do not make the right one always the shortest either. Two class / exam questions of Pr Covasa with two right options (`pc13`, `pc16`) were changed to one directly in `data/phy2.js`; their note says so.
+
+# Vital Functions, chapter H: immune system (24 December 2026)
+
+- A lecture given late (Pr Haoudar, 44 slides, not on Drive): deck `slides/vf-immune` (`nd: 1`), cleaned by `build/immune/slides.py PDF OUT_DIR` (no logo, no name of the school, no typed notes).
+- Summaries H1 to H5: `build/summaries/rewrite/rw/vf-vf-H*.txt`. AI questions and cases: `# CH H` in `build/ai/vf-vf.txt` and `build/ai/final/vf-vf.txt`.
+- Real questions: `build/immune/questions.txt` -> `python3 build/immune/build.py` -> `data/vf.js`. They come from the exams of the Immunology module (other profs) and carry `im: 1`: the question says so, "Most asked", the final papers, the duels and the predicted mark do not count them as questions of the prof.
+- `node build/finals_build.js --swap vf H 3` put 3 questions of the chapter in each fixed final paper; the other 47 did not move.

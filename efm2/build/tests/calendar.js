@@ -196,8 +196,12 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('after "Spread them": no task left before today (except done ones)', !(await pc2.$('#calcatch')) && c5.it.every(o => !o.d || o.d >= '2026-12-22' || o.x === 1 || /^[TD]\|/.test(o.k)), c5.it.filter(o => o.d && o.d < '2026-12-22' && o.x !== 1).map(o => o.k + ' ' + o.d).slice(0, 4).join(', '));
   const mv5 = moved(d4, days(c5), k => !d4[k] || d4[k] < '2026-12-22');
   check('"Spread them": only the late tasks move', !mv5.length, mv5.slice(0, 5).join(' '));
-  { const ld = new Set(Object.keys(d4).filter(k => !/^[TD]\|/.test(k) && d4[k] && d4[k] < '2026-12-22' && c5.it.find(o => o.k === k && o.x !== 1)).map(k => c5.it.find(o => o.k === k).d));
-    check('"Spread them": the late tasks go over the week, not all on one day (SAM 23 Dec)', ld.size >= 4 && [...ld].every(d => d >= '2026-12-22' && d <= '2026-12-31'), [...ld].sort().join(' ')); }
+  { const mins = await pc2.evaluate(() => Object.fromEntries(EFM2._t.calTasks().map(t => [t.k, t]))), sum = {};
+    c5.it.forEach(o => { if (o.d && !o.rm && o.x !== 1) sum[o.d] = (sum[o.d] || 0) + (/^D/.test(o.k) ? 20 : o.min || (mins[o.k] || {}).min || 0); });
+    const late = Object.keys(d4).filter(k => !/^[TD]\|/.test(k) && d4[k] && d4[k] < '2026-12-22').map(k => c5.it.find(o => o.k === k)).filter(o => o && o.x !== 1), week = [...new Set(late.map(o => o.d))].filter(d => d <= '2026-12-31');
+    // a task goes after the week only when no day of the week has room for it, and still before its exam
+    const after = late.filter(o => o.d > '2026-12-31'), bad = after.filter(o => o.d >= EX[mins[o.k].m] || week.some(d => d <= '2026-12-28' && sum[d] + mins[o.k].min <= 360));
+    check('"Spread them": the late tasks go over the week, not all on one day (SAM 23 Dec)', week.length >= 4 && late.every(o => o.d >= '2026-12-22') && after.length * 2 < late.length && !bad.length, week.sort().join(' ') + (after.length ? ' · after a full week: ' + after.map(o => `${o.k} ${o.d} ${mins[o.k].min} min`).join(', ') + ' ' + JSON.stringify(sum) : '')); }
   await pc2.evaluate(() => location.hash = '#/'); await pc2.waitForTimeout(700);
   check('home: calendar line with today\'s tasks', /Calendar today/.test(await pc2.textContent('.cal-l')));
   await pc2.screenshot({ path: `${SHOTS}/cal-home.png` });
