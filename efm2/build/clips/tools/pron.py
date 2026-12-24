@@ -32,6 +32,12 @@ salpingopharyngeus sælpˌɪŋɡOfəɹˈɪnʤiəs
 glossopharyngeal ɡlˌɔsOfəɹˈɪnʤiəl
 nasolacrimal nˌAzOlˈækɹɪmᵊl
 cricothyroid kɹˌIkOθˈIɹYd
+cricoarytenoid kɹˌIkOˌæɹətˈinYd
+cricoarytenoids kɹˌIkOˌæɹətˈinYdz
+thyroarytenoid θˌIɹOˌæɹətˈinYd
+stapedius stəpˈidiəs
+temporalis tˌɛmpəɹˈAləs
+conjunctiva kˌɑnʤˌʌŋktˈIvə
 arytenoid ˌæɹətˈinYd
 arytenoids ˌæɹətˈinYdz
 crico kɹˈIkO
