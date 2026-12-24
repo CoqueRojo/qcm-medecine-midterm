@@ -4,12 +4,12 @@
 @open N7b c=0,0,.65,1
 How does a flat sheet of cells become a brain? >> T A flat sheet of cells becomes a *brain*. How?
 If you know that, most of neuroanatomy becomes easy. >> T TITLE
-@fig N7b c=0,0,.66,1 | Head office and cables
+@fig N7b cut c=0,0,.645,1 | Head office and cables
 The central nervous system is the head office. >> N *CNS* = the head office
 It has the cerebrum, which thinks. >> H Cerebral hemispheres && N cerebrum
-The brainstem, which keeps you alive. >> Z .2,.45,.45,.5 && O .41,.72,.05,.14 && N brainstem
-The cerebellum, at the back, which makes movements smooth. >> Z .2,.45,.45,.5 && O .525,.68,.085,.11 && N cerebellum
-And the spinal cord. >> H Spinal cord && N spinal cord
+The brainstem, which keeps you alive. >> F && O .41,.72,.05,.14 && N brainstem
+The cerebellum, at the back, which makes movements smooth. >> F && O .525,.68,.085,.11 && N cerebellum
+And the spinal cord. >> F && H Spinal cord && N spinal cord
 @vs CNS or PNS? | Central (CNS) | Peripheral (PNS)
 The spinal cord looks like a cable, but it is central. >> L brain *and spinal cord*
 The peripheral system is the nerves and the ganglia. >> R nerves and ganglia

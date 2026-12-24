@@ -6,16 +6,16 @@ A patient suddenly cannot speak. The right side of the face falls, and the right
 Which artery is blocked? At the end, you will know, without a scan. >> T Which *artery* is blocked?
 The blood supply of the brain. >> T TITLE
 @fig N9h | Two in front, two behind
-Four arteries go up to the brain. >> N@"Four" *4* arteries for the brain
-In front, two internal carotids. You see them cut here. >> Z 0,.02,1,.42 && O@"two" .365,.24,.06,.045 && O@"two" .655,.24,.06,.045 && N In front: 2 *internal carotids*
-Behind, two vertebrals. They meet, and they make one artery, the basilar. >> Z 0,.4,1,.6 && H Vertebral artery;Basilar artery && N Behind: 2 *vertebrals* make the *basilar*
-Everything at the back is fed from the back. The brainstem, the cerebellum, and the occipital lobe. >> Z 0,.4,1,.6 && N@"brainstem" Vertebrals: *brainstem, cerebellum*, occipital lobe
+Four arteries go up to the brain. >> F && N@"Four" *4* arteries for the brain
+In front, two internal carotids. You see them cut here. >> F && O@"two" .365,.24,.06,.045 && O@"two" .655,.24,.06,.045 && N In front: 2 *internal carotids*
+Behind, two vertebrals. They meet, and they make one artery, the basilar. >> F && H Vertebral artery;Basilar artery && N Behind: 2 *vertebrals* make the *basilar*
+Everything at the back is fed from the back. The brainstem, the cerebellum, and the occipital lobe. >> F && N@"brainstem" Vertebrals: *brainstem, cerebellum*, occipital lobe
 @fig N9i | The roundabout
-Front and back are joined in a ring, the circle of Willis. It is like a roundabout. If one road is closed, the blood can turn. >> W@"ring" #1278ac .47,.17 .56,.19 .68,.26 .71,.33 .68,.45 .63,.57 .57,.67 .47,.71 .37,.67 .31,.56 .27,.43 .23,.33 .28,.25 .39,.19 .47,.17 && N *Circle of Willis*: a roundabout
-In front, two anterior cerebral arteries, and one small bridge between them, the anterior communicating. >> H Anterior cerebral artery;Anterior communicating artery
-On each side, the posterior communicating joins the front to the back. >> H Posterior communicating artery
-A trap. The basilar brings blood to the ring, but it is not in the ring. >> H@"basilar" Basilar artery && N@"basilar" Trap: the *basilar* is not in the circle
-And ninety percent of the aneurysms are on this circle. >> N@"ninety" *90 %* of aneurysms are here
+Front and back are joined in a ring, the circle of Willis. It is like a roundabout. If one road is closed, the blood can turn. >> F && W@"ring" #1278ac .47,.17 .56,.19 .68,.26 .71,.33 .68,.45 .63,.57 .57,.67 .47,.71 .37,.67 .31,.56 .27,.43 .23,.33 .28,.25 .39,.19 .47,.17 && N *Circle of Willis*: a roundabout
+In front, two anterior cerebral arteries, and one small bridge between them, the anterior communicating. >> F && H Anterior cerebral artery;Anterior communicating artery
+On each side, the posterior communicating joins the front to the back. >> F && H Posterior communicating artery
+A trap. The basilar brings blood to the ring, but it is not in the ring. >> F && H@"basilar" Basilar artery && N@"basilar" Trap: the *basilar* is not in the circle
+And ninety percent of the aneurysms are on this circle. >> F && N@"ninety" *90 %* of aneurysms are here
 @list | After the ring, dead ends
 After the ring, each artery is alone in its land. If it is blocked, nobody helps. >> x@"alone" *Terminal* arteries | blocked = the land dies
 The anterior cerebral feeds the inner face. The leg lives there. >> +@"anterior" *Anterior* cerebral | LEG
@@ -25,8 +25,8 @@ The posterior cerebral goes to the back. Vision. >> +@"posterior" *Posterior* ce
 So, our patient. No speech, right face and right arm weak. Which artery? >> ? No speech, weak right *face* and *arm*. Which artery?
 The left middle cerebral artery. Face, arm and speech is middle. And weakness on the right is the left brain. >> = The *left middle* cerebral artery
 @fig N9k | The way back
-The veins do not follow the arteries. They go into the big sinuses of the dura. >> H@"sinuses" Superior sagittal sinus;Straight sinus;Transverse sinus;Sigmoid sinus && N@"sinuses" Veins → *sinuses* of the dura
-And all the sinuses end in one place, the internal jugular vein. >> N@"internal" All end in the *internal jugular* vein
+The veins do not follow the arteries. They go into the big sinuses of the dura. >> F && H@"sinuses" Superior sagittal sinus;Straight sinus;Transverse sinus;Sigmoid sinus && N@"sinuses" Veins → *sinuses* of the dura
+And all the sinuses end in one place, the internal jugular vein. >> F && N@"internal" All end in the *internal jugular* vein
 @list | And the spinal cord?
 One artery in front feeds two thirds of the cord. >> +@"One" *1* anterior spinal artery | front 2/3 of the cord
 Two arteries behind feed the last third. >> +@"Two" *2* posterior spinal arteries | back 1/3

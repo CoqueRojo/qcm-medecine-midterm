@@ -12,7 +12,7 @@ And below the thalamus, a little to the side, the subthalamus. You do not see it
 @fig N3d cut c=.311,0,1,1 | The most asked relation
 Look from above. The slit in the middle is the third ventricle. >> H Third ventricle
 Its side wall is the thalamus. Not the caudate, and not the putamen. >> H Third ventricle && O .605,.66,.05,.2 && O .73,.66,.05,.2 && N Side wall of the 3rd ventricle = *thalamus*
-The caudate is the neighbour of the lateral ventricle. >> H Caudate nucleus;Anterior horn of lateral ventricle && N Caudate: *lateral* ventricle
+The caudate is the neighbour of the lateral ventricle. >> F && H Caudate nucleus;Anterior horn of lateral ventricle && N Caudate: *lateral* ventricle
 @big | The reception desk
 The thalamus is like a reception desk. Everything you see, hear and feel stops there, before it goes up to the cortex. >> T See, hear, feel: all stop at the *thalamus* | then they go up to the cortex
 There is only one exception. Smell. >> T Only *smell* does not stop there | the exception they ask

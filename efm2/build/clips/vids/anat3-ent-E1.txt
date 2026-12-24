@@ -14,8 +14,8 @@ In the embryo, it starts at the back of the tongue, in the foramen {caecum|seeku
 Then it walks down the neck, along a duct. >> + It walks *down* the neck | along the thyroglossal duct
 If the duct stays, you find a cyst, exactly on the midline of the neck. >> x@"cyst" The duct stays: a *cyst* | on the midline of the neck
 @fig E1i | Behind it, the danger
-Now, look from behind. On the back of the lobes, there are four tiny glands, the parathyroids. They keep the calcium up. >> H@"parathyroids" Superior parathyroid gland && H@"parathyroids" Inferior parathyroid gland && N@"calcium" 4 *parathyroids*: they raise calcium
-And along the trachea climb the recurrent laryngeal nerves. They move the vocal cords. >> H@"recurrent" Left recurrent laryngeal nerve && H@"recurrent" Right recurrent laryngeal nerve && N@"vocal" *Recurrent* nerves (from X): the voice
+Now, look from behind. On the back of the lobes, there are four tiny glands, the parathyroids. They keep the calcium up. >> F && H@"parathyroids" Superior parathyroid gland && H@"parathyroids" Inferior parathyroid gland && N@"calcium" 4 *parathyroids*: they raise calcium
+And along the trachea climb the recurrent laryngeal nerves. They move the vocal cords. >> F && H@"recurrent" Left recurrent laryngeal nerve && H@"recurrent" Right recurrent laryngeal nerve && N@"vocal" *Recurrent* nerves (from X): the voice
 @fig E1d | Right is short, left is long
 On the right, the nerve turns around the subclavian artery. Then it passes in front of the inferior thyroid artery. >> W@"nerve" #1f9d55 .262,.65 .275,.74 .29,.79 .325,.8 .345,.75 .355,.68 .37,.6 .385,.52 && N@"subclavian" *Right*: around the subclavian, *in front* of the artery
 On the left, it goes down into the chest. It turns under the arch of the aorta, and it passes behind the artery. >> W@"goes" #7048e8 .69,.48 .675,.62 .64,.75 .585,.83 .565,.885 .535,.875 .525,.8 .53,.7 .55,.55 && N@"arch" *Left*: under the aortic arch, *behind* the artery

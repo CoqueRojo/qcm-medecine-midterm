@@ -13,7 +13,7 @@ Behind the tower, there is the cerebellum. And each floor has its bridge to it. 
 Superior, middle and inferior peduncles. Same order, top to bottom. >> 6
 @fig N4c | The same thing, seen from behind
 Here is the real one, from behind, with half of the cerebellum cut away. >> F
-At the top, you see four little hills, the colliculi. The upper two are for vision, the lower two are for hearing. >> Z .1,0,.65,.38 && O@"hills" .4,.145,.12,.08 && N *colliculi*: up = vision, down = hearing
+At the top, you see four little hills, the colliculi. The upper two are for vision, the lower two are for hearing. >> F && O@"hills" .4,.145,.12,.08 && N *colliculi*: up = vision, down = hearing
 The three peduncles are cut here. The middle one is the largest. >> H Superior Cerebellar Peduncle;Middle Cerebellar Peduncle;Inferior Cerebellar Peduncle && N middle peduncle = the *largest*
 And this diamond is the floor of the fourth ventricle, the rhomboid fossa. >> O .4,.48,.12,.2 && N floor of the 4th ventricle = *rhomboid fossa*
 @big | The phone number of the nerves

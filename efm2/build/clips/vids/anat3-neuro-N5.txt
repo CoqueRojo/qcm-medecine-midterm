@@ -26,7 +26,7 @@ Deep in the white matter, there are four nuclei. From the outside to the middle.
 You can say. Don't eat greasy food. >> y *D*on't *E*at *G*reasy *F*ood
 @fig N5g c=0,0,1,.56 | One way out
 In the cortex of the cerebellum, look for these big cells. They are the Purkinje cells. >> H Purkinje cell layer && O .42,.345,.05,.04
-Many cells talk here, but only the Purkinje cell goes out. And its message is always to inhibit. >> Z 0,.28,1,.65 && W #5b4bb3 .42,.36 .43,.55 .455,.7 .44,.78 .42,.87 && N *Purkinje* = the only output. It inhibits.
+Many cells talk here, but only the Purkinje cell goes out. And its message is always to inhibit. >> F && W #5b4bb3 .42,.36 .43,.55 .455,.7 .44,.78 .42,.87 && N *Purkinje* = the only output. It inhibits.
 @vs When it breaks | Cortex lesion | Cerebellum lesion
 A lesion of the motor cortex gives signs on the opposite side. >> L signs on the *opposite* side && L@.5 paralysis
 But a lesion of the cerebellum gives signs on the same side, because the path crosses twice. >> R signs on the *same* side && R@.6 the path crosses *twice*
