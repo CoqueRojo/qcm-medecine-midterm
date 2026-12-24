@@ -2,764 +2,1028 @@
 ? Which phase causes most of the laboratory errors?
 = Pre-analytical | Analytical | Post-analytical | None
 > 68 %.
+@ 16
 ? The pre-analytical phase is everything that happens:
 = Before the assay | During the assay | After the result | Only in the lab
 > Prescription, patient, tube, transport.
+@ 12,16
 ? The FIRST tube of the draw is the:
 = Dry tube | EDTA tube | Heparin tube | Fluoride tube
 > Then citrate.
+@ 44
 ? The tube for glucose contains:
 = Fluoride | EDTA | Citrate | Heparin
 > It stops the cells from eating the glucose.
+@ 44
 ? The patient has a drip in the left arm. You sample the:
 = Right arm | Left arm, above it | Left arm, same vein | Bag of the drip
 > And you write "infused".
+@ 28
 ? The fast before a triglyceride test is:
 = 12 h | 2 h | 4 h | 24 h
 > 8 h is enough for glucose.
+@ 34
 ? A tube must reach the lab and be analysed within:
 = 2 h | 12 h | 24 h | 48 h
 > Upright, cool, in the dark.
+@ 54
 ? If the tube waits too long, the glucose:
 = Falls | Rises | Stays stable | Doubles
 > The living cells consume it.
+@ 45,55
 ? If the tube waits too long, the potassium:
 = Rises | Falls | Stays stable | Disappears
 > It leaks out of the cells.
+@ 45,55
 ? Haemolysis falsely raises the:
 = Potassium | Sodium | Glucose | Bicarbonate
 > And the intracellular enzymes: LDH, AST.
+@ 59
 ? Which tube must be protected from light?
 = Bilirubin | Glucose | Sodium | Creatinine
 > It is photosensitive.
+@ 56
 ? What helps to AVOID haemolysis?
 = The vacuum system | A syringe | A tight tourniquet | A small distal vein
 > The syringe makes turbulence.
+@ 58
 ? The tourniquet is removed within:
 = 1 min | 5 min | 10 min | 15 min
 > 7–10 cm above the site.
+@ 41
 ? A run before the test raises the:
 = Creatine kinase | Creatinine | Bilirubin | Albumin only
 > CK × 4: do not confuse it with creatinine.
+@ 33
 ? The hormone that doubles between night and morning is:
 = Cortisol | Insulin | Testosterone | Oestradiol
 > Write the time of the sample.
+@ 24
 ? In a pregnant woman, low proteins are due to:
 = Haemodilution | Liver failure | Malnutrition | Haemolysis
 > A normal finding.
+@ 27
 ? An unlabelled tube must be:
 = Rejected | Guessed | Mixed with another | Analysed first
 > A non-conformity.
+@ 50,51
+
 ## bioc-bc-C2
 ? Iodide enters the thyroid cell by:
 = Active transport | Diffusion | Osmosis | Endocytosis
 > 30 times the blood level.
+@ 6
 ? The enzyme that fixes iodine on thyroglobulin is:
 = TPO | Deiodinase | PNMT | Aromatase
 > It also couples MIT and DIT.
+@ 6,9
 ? DIT + DIT gives:
 = T4 | T3 | Reverse T3 | TSH
 > DIT + MIT = T3.
+@ 10
 ? DIT + MIT gives:
 = T3 | T4 | TSH | Thyroglobulin
 > The more active hormone.
+@ 10
 ? The thyroid secretes mostly:
 = T4 | T3 | MIT | DIT
 > 90 %.
+@ 12
 ? T4 becomes T3 in the tissues by the:
 = Deiodinase | TPO | COMT | Desmolase
 > It removes one iodine.
+@ 16
 ? The most ACTIVE hormone is:
 = T3 | T4 | Reverse T3 | DIT
 > About 10 times more than T4.
+@ 16
 ? The main carrier of T4 in the blood is:
 = TBG | Albumin | Transferrin | CBG
 > Made by the liver.
+@ 14
 ? Only one form of the hormone acts. Which one?
 = Free | Bound to TBG | Bound to albumin | Stored in the colloid
 > So we measure FT4 and FT3.
+@ 13
 ? TSH is made by the:
 = Anterior pituitary | Hypothalamus | Thyroid | Posterior pituitary
 > TRH comes from the hypothalamus.
+@ 18
 ? High FT4 + very low TSH: the problem is in the:
 = Thyroid | Pituitary | Hypothalamus | Liver
 > Negative feedback works.
+@ 36
 ? Low FT4 + LOW TSH: the problem is in the:
 = Pituitary | Thyroid | Kidney | Gut
 > Central hypothyroidism.
+@ 36,35
 ? The antibody that causes Graves' disease is anti-:
 = TSH receptor | TPO | Thyroglobulin | Insulin
 > It stimulates the gland.
+@ 30
 ? Which antibodies suggest Hashimoto?
 = Anti-TPO | Anti-TSH receptor | Anti-DNA | Anti-insulin
 > And anti-thyroglobulin.
+@ 34
 ? Which heart drug can disturb the thyroid?
 = Amiodarone | Aspirin | Digoxin | Furosemide
 > Rich in iodine: test before and every 6 months.
+@ 32
 ? Hypothyroidism is treated with T4 once a day because T4:
 = Has a long half-life | Is the most active | Is free of iodine | Acts in one minute
 > 1 week against 1 day for T3.
+@ 37
 ? A goitre means:
 = Only a big thyroid | Always hyperthyroidism | Always hypothyroidism | Always a cancer
 > The shape does not tell the function.
+@ 28
+
 ## bioc-bc-C3
 ? The adrenal medulla secretes mostly:
 = Adrenaline | Noradrenaline | Dopamine | Cortisol
 > 80 %.
+@ 3
 ? Which one is NOT a catecholamine?
 = Phenylalanine | Dopamine | Adrenaline | Noradrenaline
 > It is the precursor amino acid.
+@ 5,3
 ? Catecholamines come from an amino acid, but cortical hormones from:
 = Cholesterol | Glucose | Tyrosine | Albumin
 > Steroids.
+@ C5a:3
 ? Which enzyme turns noradrenaline into adrenaline?
 = PNMT | COMT | MAO | TPO
 > A methylation.
+@ 5
 ? The first catecholamine made is:
 = Dopamine | Adrenaline | Noradrenaline | Metanephrine
 > From DOPA.
+@ 5
 ? The step that limits the synthesis is tyrosine:
 = Hydroxylase | Decarboxylase | Methylase | Kinase
 > Feedback acts here.
+@ 5
 ? Which one STIMULATES the medulla?
 = Hypoglycaemia | Hyperglycaemia | High blood pressure | Heat
 > Hypoxia, hypercapnia, pain, cold too.
+@ 6
 ? β1 stimulation acts on the heart and makes it beat:
 = Faster and stronger | Slower and weaker | Irregularly | Slower only
 > Positive chronotropic and inotropic.
+@ 10,8
 ? β2 stimulation makes the bronchi:
 = Dilate | Constrict | Secrete | Swell
 > Used in asthma.
+@ 11
 ? β2 stimulation makes the uterus:
 = Relax | Contract | Bleed | Grow
 > Used in threatened premature labour.
+@ 11
 ? α1 stimulation makes the vessels:
 = Constrict | Dilate | Leak | Grow
 > In the skin, kidney and gut.
+@ 9
 ? The main catecholamine product in the urine is:
 = VMA | Dopamine | MHPG | Creatinine
 > 80 %.
+@ 15
 ? The enzyme that breaks down most catecholamines is:
 = COMT | MAO | PNMT | ACE
 > 70 %, against 20 % for MAO.
+@ 14
 ? The best test for a phaeochromocytoma is the plasma:
 = Metanephrines | VMA | Cortisol | Dopamine
 > Adult, hypertension, usually benign.
+@ 18
 ? Child + abdominal mass + high dopamine and VMA =
 = Neuroblastoma | Phaeochromocytoma | Conn adenoma | Nephroblastoma
 > Malignant.
+@ 17
 ? The tumour marker of neuroblastoma is:
 = NSE | PSA | AFP | Calcitonin
 > Neuron-specific enolase.
+@ 18
 ? The adrenal medulla comes from the:
 = Neural crest | Mesoderm | Endoderm | Notochord
 > Like a sympathetic ganglion.
+@ 4
+
 ## bioc-bc-C4
 ? Insulin is made by which cells?
 = β | α | δ | Acinar
 > α cells make glucagon.
+@ 3,4
 ? Insulin is the only hormone that lowers the:
 = Blood glucose | Blood pressure | Calcium | Body heat
 > The only hypoglycaemic one.
+@ 3,10
 ? How many disulphide bridges does insulin have?
 = 3 | 1 | 2 | 6
 > 2 between the chains and 1 inside A.
+@ 5
 ? The C-peptide is:
 = Cut out of pro-insulin | A part of insulin | Made by α cells | A liver enzyme
 > It is secreted with insulin.
+@ 7
 ? In a patient who injects insulin, his OWN secretion is measured by:
 = C-peptide | Insulin | Glucose | Glucagon
 > The injected insulin has none.
+@ 7
 ? In the β cell, ATP makes the K⁺ channels:
 = Close | Open | Break | Move
 > So the membrane depolarises.
+@ 8
 ? The ion that triggers the release of insulin is:
 = Ca²⁺ | Na⁺ | Cl⁻ | Mg²⁺
 > Exocytosis of the granules.
+@ 9,8
 ? In the liver, insulin inhibits:
 = Gluconeogenesis | Glycolysis | Glycogenesis | Lipogenesis
 > It stores, it does not produce.
+@ 10
 ? In the adipocyte, insulin inhibits:
 = Lipolysis | Triglyceride synthesis | Glucose entry | Fatty acid entry
 > The fat is kept.
+@ 11
 ? In the muscle, insulin makes the protein synthesis:
 = Rise | Fall | Stop | Unchanged
 > More amino acids enter.
+@ 12
 ? HbA1c is checked every:
 = 2–3 months | 2 weeks | 1 week | 12 months
 > Fructosamine: every 15 days.
+@ 14
 ? A diabetic with an abnormal haemoglobin is followed by:
 = Fructosamine | HbA1c | C-peptide | Urine glucose only
 > HbA1c is not reliable.
+@ 14
 ? After its release, insulin acts on its own β cell to:
 = Refill the reserves | Stop its own gene | Destroy the cell | Make glucagon
 > An autocrine effect.
+@ 9
 ? The longer chain of insulin is the:
 = B chain | A chain | C-peptide | Both are equal
 > 30 against 21 amino acids.
+@ 5
 ? Before being cut, insulin waits in the granules as:
 = Pro-insulin | Glucagon | Free amino acids | Insulin receptor
 > A folded A-B-C molecule.
+@ 6
+
 ## bioc-bc-C5a
 ? All steroid hormones come from:
 = Cholesterol | Triglycerides | Amino acids | Glucose
 > Through pregnenolone.
+@ 3
 ? The first common precursor of all steroids is:
 = Pregnenolone | Progesterone | Cortisol | DHEA
 > Made in the mitochondria.
+@ 3,19
 ? The KEY enzyme of steroid synthesis is:
 = 20-22 desmolase | 21-hydroxylase | Aromatase | 11β-hydroxylase
 > Stimulated by ACTH.
+@ 19
 ? Aldosterone is made only in the zone:
 = Glomerular | Fascicular | Reticular | Medullary
 > Salt.
+@ 7,30
 ? Adrenal androgens are made mainly in the zone:
 = Reticular | Glomerular | Fascicular | Medullary
 > Sex.
+@ 7,33
 ? Aldosterone acts on the distal tubule and keeps:
 = Na⁺ | K⁺ | H⁺ | Ca²⁺
 > And throws out K⁺.
+@ 45
 ? Cortisol brakes its own secretion by lowering:
 = ACTH | Renin | Insulin | LH
 > And CRF.
+@ 54
 ? Cortisol is highest in the:
 = Morning | Evening | Night | Afternoon
 > Always write the time.
+@ 43
 ? In a premature baby, cortisol helps the lungs to make:
 = Surfactant | Mucus | Collagen | Haemoglobin
 > Without it: hyaline membrane disease.
+@ 44
 ? In 21-hydroxylase deficiency, what piles up?
 = 17-OH progesterone | Cortisol | Aldosterone | Corticosterone
 > The marker of the disease.
+@ 27
 ? In 21-hydroxylase deficiency, ACTH is:
 = High | Low | Normal in all | Absent
 > No cortisol, no brake.
+@ 28
 ? A newborn girl with ambiguous genitals: think of a lack of:
 = 21-hydroxylase | Aromatase only | Insulin | TPO
 > The precursors become androgens.
+@ 29
 ? Low cortisol + HIGH ACTH + dark skin =
 = Addison's disease | Cushing's disease | Conn adenoma | Sheehan syndrome
 > The adrenal is sick.
+@ 59,60
 ? Low cortisol + LOW ACTH: the problem is in the:
 = Pituitary | Adrenal | Kidney | Liver
 > Sheehan syndrome for example.
+@ 61
 ? High Na⁺ + low K⁺ + hypertension =
 = Conn adenoma | Addison's disease | Sheehan syndrome | 21-OH deficiency
 > Too much aldosterone.
+@ 62
 ? Angiotensin II is made from angiotensin I by:
 = ACE | Renin | PNMT | Aldosterone
 > Renin makes angiotensin I.
+@ 46
 ? Which one is a steroid HORMONE?
 = Aldosterone | Cholesterol | Angiotensin | Adrenaline
 > Cholesterol is only the source.
+@ 3,17
+
 ## bioc-bc-C5b
 ? Estrogens are made from:
 = Androgens | Cortisol | Aldosterone | Progesterone receptors
 > By the aromatase.
+@ 37
 ? The main estrogen of the active woman is:
 = Estradiol (E2) | Estrone (E1) | Estriol (E3) | Testosterone
 > Made by the ovary.
+@ 15
 ? The main estrogen after menopause is:
 = Estrone (E1) | Estradiol (E2) | Estriol (E3) | Progesterone
 > From the fat tissue.
+@ 38,15
 ? The estrogen of pregnancy is:
 = Estriol (E3) | Estrone (E1) | Estradiol (E2) | DHEA
 > The feto-placental unit.
+@ 15,41
 ? The theca cells make:
 = Androgens | Estradiol | FSH | hCG
 > The granulosa converts them.
+@ 10
 ? The granulosa cells make:
 = Estradiol | Testosterone | LH | Cortisol
 > From the androgens of the theca.
+@ 10
 ? After ovulation, the corpus luteum makes:
 = Progesterone | FSH | Testosterone only | Prolactin
 > It prepares the implantation.
+@ 9,48
 ? Testosterone is made by the cells of:
 = Leydig | Sertoli | The theca only | The prostate
 > 95 % of the blood testosterone.
+@ 13
 ? Sertoli cells help the:
 = Maturation of sperm | Secretion of LH | Making of DHT | Growth of the prostate
 > Inside the tubules.
+@ 12,13
 ? The most potent androgen is:
 = DHT | DHEA | Androstenedione | Testosterone
 > It binds the receptor more strongly.
+@ 16
 ? Ovulation is triggered by the surge of:
 = LH | FSH | Prolactin | hCG
 > After the estrogen peak.
+@ 57,56
 ? In the first trimester, the estrogens come from the:
 = Ovary | Placenta | Fetal liver | Adrenal
 > The corpus luteum, kept alive by hCG.
+@ 40,42
 ? Testosterone low + FSH and LH HIGH: the problem is in the:
 = Testis | Pituitary | Hypothalamus | Adrenal
 > Primary: Klinefelter.
+@ 67
 ? Estrogens act on bone by stimulating the:
 = Osteoblasts | Osteoclasts | Chondrocytes | Marrow fat
 > So menopause weakens the bone.
+@ 47
 ? Progesterone makes the uterine muscle:
 = Calm | Contract | Bleed | Die
 > It protects the pregnancy.
+@ 48
 ? Obesity raises the risk of breast cancer because fat makes:
 = Estrogens | Progesterone | Prolactin | Insulin
 > A hormone-dependent cancer.
+@ 38
 ? After birth, the fall of estrogens stimulates:
 = Prolactin | Oxytocin only | LH | FSH
 > The milk comes.
+@ 47
+
 ## bioc-bc-C6
 ? The core of a lipoprotein contains cholesterol esters and:
 = Triglycerides | Phospholipids | Albumin | Free cholesterol
 > The fat part is inside.
+@ 5
 ? Which one is in the ENVELOPE of a lipoprotein?
 = Free cholesterol | Cholesterol esters | Triglycerides | Glycogen
 > With phospholipids and apoproteins.
+@ 5
 ? Most of the cholesterol of the body comes from the:
 = Liver | Food | Gut bacteria | Muscle
 > Two thirds.
+@ 7
 ? The richest in triglycerides is the:
 = Chylomicron | VLDL remnant | LDL | HDL
 > It carries the fat of the meal.
+@ 11
 ? Which particle brings cholesterol to the tissues?
 = LDL | HDL | Chylomicron | VLDL
 > Apo B100.
+@ 19
 ? Which particle brings cholesterol BACK to the liver?
 = HDL | LDL | VLDL | IDL
 > The reverse transport.
+@ 21
 ? HDL esterifies cholesterol with the enzyme:
 = LCAT | LPL | ACE | TPO
 > Activated by Apo AI.
+@ 21
 ? VLDL loses its fat, becomes IDL, then:
 = LDL | HDL | Chylomicron | Albumin
 > By the lipases.
+@ 17
 ? Friedewald: LDL = total cholesterol − HDL −
 = TG/5 | TG × 5 | TG/2 | TG
 > In g/L.
+@ 26
 ? The Friedewald formula fails when the triglycerides are:
 = Too high | Too low | Normal | Below 1
 > Above 3.5 g/L: measure the LDL directly.
+@ 26
 ? A CLEAR serum:
 = Does not exclude high LDL | Excludes high cholesterol | Means low HDL | Means no fasting
 > LDL does not make the serum cloudy.
+@ 25
 ? A creamy layer on the serum means too many:
 = Chylomicrons | LDL | HDL | Red cells
 > Type I or V, or no fasting.
+@ 25
 ? Fredrickson type IIa is a rise of:
 = LDL | VLDL | Chylomicrons | HDL
 > Familial hypercholesterolaemia.
+@ 30
 ? Fredrickson type IIb is a rise of LDL and:
 = VLDL | HDL | Chylomicrons | IDL only
 > Cholesterol and triglycerides.
+@ 30
 ? After an infarction, the lipid profile is done after:
 = 3–4 months | 1 day | 1 week | 2 years
 > The acute illness changes the values.
+@ 24
 ? Which one is NOT part of the basic lipid profile?
 = VLDL-cholesterol | HDL-cholesterol | LDL-cholesterol | Triglycerides
 > The fourth one is the total cholesterol.
+@ 23
 ? The best measure of the atherogenic risk is the ratio:
 = Apo B / Apo AI | TG / glucose | Albumin / globulin | Na / K
 > Bad particles against good ones.
+@ 28
+
 ## bioc-bc-C7
 ? Which enzyme is more specific of the liver?
 = ALT | AST | LDH | CK
 > AST is also in the heart and muscle.
+@ 20
 ? A big rise of AST and ALT means:
 = Cytolysis | Cholestasis | Liver insufficiency | A bone disease
 > Acute hepatitis.
+@ 20,22
 ? Which couple rises in cholestasis?
 = ALP and GGT | AST and LDH | CK and AST | Lipase and LDH
 > With conjugated bilirubin.
+@ 28,34
 ? An isolated high GGT suggests:
 = Chronic alcohol use | Growth of the bones | Infarction | Pregnancy
 > The most sensitive liver marker.
+@ 34
 ? A high ALP is NORMAL in a:
 = Growing child | Man of 50 | Fasting adult | Newborn's mother after a year
 > The bone fraction. In pregnancy too.
+@ 31
 ? Ammonium is removed by the:
 = Liver | Kidney alone | Lung | Muscle
 > As urea.
+@ 40
 ? Confusion in a cirrhotic: which test rises?
 = Ammonium | Glucose | Calcium | Albumin
 > Toxic for the brain.
+@ 40
 ? Which one FALLS in liver insufficiency?
 = Albumin | Ammonium | Bilirubin | Prothrombin time
 > The liver makes it.
+@ 41
 ? In liver insufficiency, the prothrombin time gets:
 = Longer | Shorter | Normal | Unmeasurable
 > Fewer clotting factors.
+@ 42
 ? Cholestasis also prolongs the prothrombin time, by a lack of:
 = Vitamin K | Vitamin C | Iron | Calcium
 > The fat-soluble vitamins are not absorbed.
+@ 42,26
 ? Conjugated bilirubin is linked to:
 = Glucuronic acid | Serum albumin | Taurine | Glycine
 > It becomes soluble.
+@ 12
 ? Which bilirubin is toxic for the brain?
 = Free | Conjugated | Both | Neither
 > The unconjugated one crosses the membranes.
+@ 12,35
 ? Jaundice is first visible in the:
 = Conjunctiva | Palms of hands | Belly | Nails
 > Above 30 µmol/L.
+@ 37
 ? The pH of bile is:
 = Alkaline | Acidic | Neutral | Variable from 1 to 3
 > It neutralises the acid chyme.
+@ 15
 ? Bile is released during a meal thanks to:
 = CCK | Insulin | Gastrin | Glucagon
 > The gallbladder contracts.
+@ 14
 ? The marker of hepatocellular carcinoma is:
 = AFP | PSA | CEA | Troponin
 > Alpha-fetoprotein.
+@ 45
 ? Low ceruloplasmin suggests:
 = Wilson disease | Hepatitis A | Gallstones | Gilbert syndrome
 > Copper builds up.
+@ 46
+
 ## bioc-bc-C8
 ? Creatinine comes from the:
 = Muscle | Liver | Kidney | Food only
 > It reflects the muscle mass and the GFR.
+@ 5
 ? Urea is made by the:
 = Liver | Kidney | Muscle | Gut
 > From ammonia.
+@ 6
 ? Which one changes with the protein of the diet?
 = Urea | Creatinine | Cystatin C | Sodium
 > And with the water intake.
+@ 6
 ? Which marker is best when the muscle mass is LOW?
 = Cystatin C | Creatinine | Urea | Uric acid
 > Children, elderly, cirrhotics.
+@ 7
 ? Clearance is calculated by:
 = U × V / P | U × P / V | P × V / U | U / (P × V)
 > Urine, volume, plasma.
+@ 17,19
 ? The best overall index of the kidney function is the:
 = GFR | Urea | Diuresis | Urine colour
 > Measured by the creatinine clearance.
+@ 17,18
 ? The most frequent error in a 24 h clearance is an:
 = Incomplete urine collection | Expired reagent for the blood | Overweight patient | Excess of coffee
 > So we use formulas.
+@ 20
 ? In chronic kidney failure, calcium is low and phosphate is:
 = High | Low | Normal | Undetectable
 > The PTH rises.
+@ 11
 ? In kidney failure, the potassium becomes:
 = High | Low | Normal | Useless
 > Above 6.5 mmol/L: vital danger.
+@ 9
 ? The acid–base trouble of chronic kidney failure is an:
 = Acidosis | Alkalosis | Isotonia | Absence of change
 > Bicarbonate is lost.
+@ 10
 ? The normal diuresis in 24 h is:
 = 0.75–2 L | 0.1–0.4 L | 2.5–4 L | 5–6 L
 > Above 2.5 L: polyuria.
+@ 12
 ? The early sign of diabetic kidney damage is:
 = Microalbuminuria | High blood urea | Anuria | Haematuria
 > 30–300 mg/24 h.
+@ 14
 ? Which hormone is made by the kidney?
 = Erythropoietin | Aldosterone | ADH | PTH
 > Renin too, and it activates vitamin D.
+@ 4
 ? A clearance of 5–20 mL/min is a renal failure that is:
 = Severe | Moderate | Mild | Normal for age
 > 50–70 is moderate.
+@ 21
 ? Which proteinuria is pathological?
 = Permanent, > 150 mg/24 h | Only after a long effort | On standing only | 50 mg/24 h
 > Functional proteinuria comes and goes.
+@ 13
 ? A normal urine volume:
 = Does not prove a healthy kidney | Excludes a chronic renal failure | Proves a high GFR | Means low creatinine
 > Quantity is not quality.
+@ 12
+
 ## bioc-bc-C9
 ? The fastest protein in electrophoresis is:
 = Albumin | α1 | β | γ
 > The biggest peak too.
+@ 13
 ? At alkaline pH, the serum proteins move to the:
 = Anode | Cathode | Middle | Gel surface
 > They are negative.
+@ 6
 ? Which tube is used for electrophoresis?
 = Dry | EDTA | Citrate | Heparin
 > Plasma would bring fibrinogen.
+@ 7
 ? Fibrinogen makes a false peak near the:
 = γ zone | Albumin | α1 zone | α2 zone
 > It imitates a monoclonal peak.
+@ 20
 ? Haemolysis disturbs the fraction:
 = α2 | Albumin | γ | α1
 > The band is split.
+@ 19
 ? The γ fraction contains the:
 = Antibodies | Albumin | Haptoglobin | Transferrin
 > The immunoglobulins.
+@ 15
 ? Which proteins are NOT made by the liver?
 = γ globulins | Albumin | α1 globulins | β globulins
 > By the plasma cells.
+@ 3
 ? A NARROW γ peak means:
 = Monoclonal | Polyclonal | Normal | Deficiency
 > Think of a myeloma.
+@ 27
 ? A DOME-shaped γ rise means:
 = Polyclonal | Monoclonal | An artefact | Deficiency
 > An infection.
+@ 27
 ? After a monoclonal peak, you ask for an:
 = Immunofixation | Endoscopy | ECG | HbA1c
 > It names the type of immunoglobulin.
+@ 28
 ? A β–γ block is typical of:
 = Alcoholic cirrhosis | Myeloma | Nephrotic syndrome | Malnutrition
 > By polyclonal IgA.
+@ 25
 ? Very low albumin + huge α2 =
 = Nephrotic syndrome | Alcoholic cirrhosis | Myeloma | Pregnancy
 > The big α2-macroglobulin is kept.
+@ 24,22
 ? In acute inflammation, which fractions rise?
 = α1 and α2 | Albumin and γ | β only | Albumin only
 > Albumin falls.
+@ 23,24
 ? Low γ globulins are normal in:
 = Infants | Adult men | Athletes | Pregnant women only
 > Otherwise: an immune deficiency.
+@ 26
 ? A low α2 can reveal:
 = Haemolysis | Infection | Myeloma | Dehydration
 > Haptoglobin is consumed.
-? The total protein is normally:
-= 60–80 g/L | 20–40 g/L | 100–120 g/L | 7–15 g/L
-> Albumin is more than half.
+@ 24
+? The normal albumin/globulin ratio is:
+= 1.2–1.8 | 0.2–0.8 | 2.5–3.5 | 5–7
+> Albumin alone weighs more than all the globulins.
+@ 14
 ? A dry-tube serum can wait at 4 °C for up to:
 = 1 week | 1 month | 1 hour | 1 year
 > In the fridge.
+@ 7
+
 ## bioc-bc-C10
 ? The best marker of a heart attack is:
 = Troponin | AST | BNP | Myoglobin
 > The most sensitive and specific.
+@ 4
 ? The marker of heart failure is:
 = BNP | Troponin | LDH | CRP
 > Or NT-proBNP.
+@ 4
 ? The marker of the coronary RISK is:
 = Ultrasensitive CRP | Classic troponin T | NT-proBNP | CK-MB
 > A low level that lasts.
+@ 4,11
 ? The hypersensitive troponin is positive after:
 = 2 h | 14 h | 24 h | 3 days
 > The classic test: 4 h.
+@ 6,8
 ? The troponin peak is at about:
 = 14 h | 1 h | 4 h | 10 days
 > Then it stays high for days.
+@ 6
 ? Which troponin stays high the longest?
 = cTnT | cTnI | Troponin C | All the same
 > More than 10 days.
+@ 6
 ? Which troponin has NO interest in cardiology?
 = Troponin C | Troponin T | Troponin I | All are useful
 > The same in all striated muscles.
+@ 7
 ? BNP is secreted by the:
 = Heart cells | Kidney | Liver | Lung
 > When they are stretched.
+@ 9
 ? BNP makes the kidney:
 = Lose salt and water | Keep salt and water | Make renin | Stop filtering
 > Diuretic, natriuretic, vasodilator.
+@ 9
 ? In renal failure, which one is NOT reliable?
 = NT-proBNP | BNP | Troponin | Sodium
 > Prefer the BNP.
+@ 10
 ? BNP is lower than expected in patients who are:
 = Obese | Old | Female | Hypertensive
 > A normal value may hide a heart failure.
+@ 10
 ? Troponin can also rise in:
 = Myocarditis | Gastritis | Cystitis | Asthma
 > Pericarditis and chemotherapy too.
+@ 7
 ? Why always the same lab for troponin?
 = The assays are not standardised | The law forbids other labs | The tube is special | The price changes
 > Values from two labs cannot be compared.
+@ 8
 ? CRP is made by the:
 = Liver | Heart | Kidney | Bone marrow
 > Under interleukin-6.
+@ 11
 ? A CRP > 10 mg/L when you look for the coronary risk:
 = Repeat after 2 weeks | High risk for sure | No risk at all | Give a statin at once
 > An acute inflammation is possible.
+@ 12
 ? CK-MB, myoglobin, AST and LDH are now:
 = Dropped | First choice | Used for the risk | Used for heart failure
 > Not specific enough.
+@ 5
+
 ## bioc-bc-C11
 ? PTH makes calcium rise and phosphate:
 = Fall | Rise | Stay stable | Precipitate
 > "Phosphate Trashing Hormone".
+@ 16
 ? Calcitriol makes calcium and phosphate:
 = Both rise | Both fall | Rise and fall | Fall and rise
 > It helps the gut to absorb both.
+@ 18
 ? Calcitonin makes calcium and phosphate:
 = Both fall | Both rise | Rise and fall | Stay stable
 > The bone fixes them.
+@ 17
 ? Calcitonin is made by the:
 = Thyroid C cells | Parathyroids | Kidney | Liver
 > The parafollicular cells.
+@ 17
 ? The last activation of vitamin D takes place in the:
 = Kidney | Liver | Skin | Gut
-> 25-OH in the liver, then 1,25-(OH)₂.
+> 25-OH in the liver, then 1,25-(OH)₂. Slide 18 swaps the two carbon numbers.
+@ 18
 ? Where is 99 % of the body calcium?
 = Bone | Blood | Muscle | Liver
 > About 1 kg.
+@ 5
 ? What part of the serum calcium is bound to proteins?
 = 50 % | 5 % | 20 % | 99 %
 > Mostly to albumin.
+@ 6
 ? Low calcium + low albumin: first you:
 = Correct the calcium | Give calcium IV | Measure the PTH | Remove the parathyroids
 > It may be normal after correction.
+@ 21
 ? Which tube is FORBIDDEN for calcium?
 = EDTA | Dry tube | Serum gel | Tube without additive
 > EDTA, citrate and oxalate bind calcium.
+@ 20
 ? Calcium is absorbed mainly in the:
 = Duodenum | Jejunum | Ileum | Colon
 > The acid helps.
+@ 7
 ? Which one is NOT a target of the calcium hormones?
 = Liver | Kidney | Gut | Bone
 > Three organs: gut, bone, kidney.
+@ 13,4
 ? Which role belongs to PHOSPHORUS, not calcium?
 = Making ATP | Blood clotting | Nerve excitability | Muscle contraction
 > Energy storage.
+@ 3
 ? High calcium in a cancer patient can come from a:
 = PTH-like substance | Calcitonin excess | Lack of vitamin D | High albumin only
 > A paraneoplastic syndrome.
+@ 22
 ? In chronic kidney disease, calcium falls because of a lack of:
 = Calcitriol | PTH | Calcitonin | Cortisol
 > The kidney no longer activates vitamin D.
+@ C8:11
 ? Cortisone for a long time makes the bone:
 = Weaker | Stronger | Longer | Denser
 > Less absorption, less mineralisation.
+@ 19
+
 ## bioc-bc-C12
 ? The first test for iron DEFICIENCY is:
 = Ferritin | Serum iron | Transferrin | Hepcidin
 > F for Few.
+@ 27
 ? The first test for iron OVERLOAD is the:
 = Transferrin saturation | Haemosiderin staining | Ferritin | MCV
 > Above 45 %.
+@ 31
 ? Most of the iron of the body is in the:
 = Haemoglobin | Ferritin | Transferrin | Myoglobin
 > 60 %.
+@ 4
 ? Iron is absorbed mainly in the:
 = Duodenum | Stomach | Ileum | Colon
 > About 10 % of what we eat.
+@ 9
 ? Which vitamin helps the absorption of iron?
 = C | D | K | B12
 > And an acid medium.
+@ 9
 ? Which iron is best absorbed?
 = From meat | From spinach | From lentils | From cereals
 > Haem iron.
+@ 10
 ? The protein that carries iron in the blood is:
 = Transferrin | Ferritin | Albumin | Hepcidin
 > Made by the liver.
+@ 11
 ? When the iron stores fall, transferrin:
 = Rises | Falls | Stays stable | Disappears
 > The body looks for more iron.
+@ 11
 ? The easy, quickly available store of iron is:
 = Ferritin | Haemosiderin | Transferrin | Haemoglobin
 > Haemosiderin is slow.
+@ 14
 ? Hepcidin, when it rises, makes plasma iron:
 = Fall | Rise | Double | Stay stable
 > It locks iron inside the cells.
+@ 23
 ? Serum iron measured alone is:
 = Useless | The best test | Enough in children | Enough in men
 > Always with transferrin.
+@ 18,33
 ? Inflammation makes ferritin:
 = Rise | Fall | Stay stable | Undetectable
 > It can hide a deficiency: use sTfR.
+@ 31,33
 ? Iron deficiency anaemia has red cells that are:
 = Small and pale | Large and dark | Normal | Sickle-shaped
 > Microcytic, hypochromic.
+@ 26
 ? Iron deficiency in an elderly man: look for a:
 = Colon cancer | Hepatitis | Thalassaemia | Kidney stone
 > A chronic bleeding.
+@ 25
 ? Dark skin + diabetes + big liver =
 = Haemochromatosis | Addison's disease | Wilson disease | Iron deficiency
 > Iron overload.
+@ 29
 ? Haemochromatosis is confirmed by the gene:
 = HFE | BRCA | CFTR | FMR1
 > Autosomal recessive.
+@ 30
 ? Who needs the most iron?
 = A woman at 8 months of pregnancy | An adult man | A retired man | A woman after menopause of 60 years
 > 10 mg a day in the third trimester.
+@ 8
+
 ## bioc-bc-C13
 ? Water is what part of an adult's weight?
 = 60 % | 20 % | 40 % | 90 %
 > 42 L at 70 kg.
+@ 4
 ? Who has the highest percentage of water?
 = Infants | Women | Elderly people | Obese people
 > 75 %.
+@ 4
 ? The main cation OUTSIDE the cells is:
 = Na⁺ | K⁺ | Ca²⁺ | Mg²⁺
 > It controls the water.
+@ 20,10
 ? The main cation INSIDE the cells is:
 = K⁺ | Na⁺ | Ca²⁺ | H⁺
 > Kept inside by the pump.
+@ 22,10
 ? Water moves toward the side that is:
 = More concentrated | Less concentrated | Warmer | Colder
 > Osmosis.
+@ 14
 ? What pulls water back into the capillary?
 = Oncotic pressure | Hydrostatic pressure | Gravity | Active pumping
 > The plasma proteins.
+@ 16
 ? ADH makes the kidney keep:
 = Water only | Water and sodium | Sodium only | Potassium
 > In the collecting tubes.
+@ 17
 ? Aldosterone makes the kidney keep:
 = Water and sodium | Water, not sodium | Potassium | Acid
 > ANP does the opposite.
+@ 17
 ? The normal sodium of the blood is:
 = 135–145 mmol/L | 95–108 mmol/L | 3.5–5.5 mmol/L | 22–26 mmol/L
 > 95–108 = chloride.
+@ 20
 ? The normal potassium of the blood is:
 = 3.5–5.5 mmol/L | 1–2 mmol/L | 7–9 mmol/L | 22–26 mmol/L
 > A small margin.
+@ 22
 ? Potassium becomes a vital danger above:
 = 6.5 mmol/L | 4.5 mmol/L | 5 mmol/L | 3.5 mmol/L
 > Cardiac conduction trouble.
+@ 24
 ? A haemolysed tube falsely raises:
 = Potassium | Sodium | Chloride | Osmolarity only
 > It comes out of the red cells.
+@ 19
 ? Plasma osmolarity is mostly reflected by:
 = Sodium | Potassium | Albumin | Calcium
 > (Na + K) × 2 + urea + glucose.
+@ 27
 ? High triglycerides can cause a FALSE:
 = Hyponatraemia | Hypernatraemia | Hyperkalaemia | Acidosis
 > High proteins too.
+@ 19
 ? Diarrhoea and vomiting in a child cause a dehydration that is:
 = Extracellular | Intracellular | Purely cerebral | Impossible
 > Loss of water AND salt.
+@ 29
 ? No ADH (diabetes insipidus) causes a dehydration that is:
 = Intracellular | Extracellular | Interstitial only | Absent
 > Loss of water alone.
+@ 29
 ? Hypokalaemia is often caused by:
 = Vomiting | Renal failure | Burns | Haemolysis
 > Digestive losses.
+@ 23
+
 ## bioc-bc-C14
 ? The FIRST defence against an acid is the:
 = Buffers | Lungs | Kidneys | Liver
 > Immediate.
+@ 9
 ? The most powerful and lasting defence is the:
 = Kidneys | Lungs | Buffers | Skin
 > But slow.
+@ 15
 ? The main buffer outside the cells is:
 = Bicarbonate | Phosphate | Haemoglobin | Ammonia
 > pKa 6.1.
+@ 9
 ? The main buffer in the red cell is:
 = Haemoglobin | Bicarbonate | Phosphate | Albumin
 > It binds H⁺ when it gives its O₂.
+@ 12
 ? The volatile acid is:
 = CO₂ | Lactic acid | Sulfuric acid | Phosphoric acid
 > The lungs remove it.
+@ 5
 ? In a metabolic acidosis, the breathing gets:
 = Deeper and faster | Slow and shallow | Irregular | Normal
 > PaCO₂ falls.
+@ 13
 ? Low pH + low HCO₃⁻ =
 = Metabolic acidosis | Respiratory acidosis | Metabolic alkalosis | Respiratory alkalosis
 > HCO₃⁻ moved first.
+@ 25
 ? Low pH + high PaCO₂ =
 = Respiratory acidosis | Metabolic acidosis | Metabolic alkalosis | Respiratory alkalosis
 > The lungs keep the CO₂.
+@ 25
 ? High pH + low PaCO₂ =
 = Respiratory alkalosis | Metabolic alkalosis | Respiratory acidosis | Metabolic acidosis
 > Hyperventilation.
+@ 25
 ? High pH + high HCO₃⁻ =
 = Metabolic alkalosis | Respiratory alkalosis | Metabolic acidosis | Respiratory acidosis
 > After much vomiting, for example.
+@ 25
 ? High PaCO₂ AND low HCO₃⁻ =
 = Mixed acidosis | Compensated acidosis | Mixed alkalosis | Normal state
 > They move in opposite ways: two disorders.
+@ 25
 ? Acidosis makes the blood potassium:
 = Rise | Fall | Stay stable | Precipitate
 > H⁺ enters the cells, K⁺ leaves.
+@ 17
 ? Most of the H⁺ leaves in the urine as:
 = NH₄⁺ | Free H⁺ | H₂PO₄⁻ | HCO₃⁻
 > 2/3. Titratable acid: 1/3.
+@ 18
 ? Blood gases are measured on blood that is:
 = Arterial | Venous | Capillary in every adult | Coagulated
 > Radial or femoral.
+@ 21
 ? The syringe for blood gases contains:
 = Heparin | EDTA | Citrate | Fluoride
 > Airtight and on ice.
+@ 21
 ? The normal HCO₃⁻ is:
 = 22–26 mmol/L | 37–43 mmol/L | 12–16 mmol/L | 95–108 mmol/L
 > 37–43 is the PaCO₂, in mmHg.
+@ 23
 ? The normal PaCO₂ is:
 = 37–43 mmHg | 22–26 mmHg | 75–100 mmHg | 7–14 mmHg
 > 75–100 is the PaO₂.
+@ 23
 ? The anion gap is (Na⁺ + K⁺) minus:
 = Cl⁻ and HCO₃⁻ | Ca²⁺ and Mg²⁺ | Urea and glucose | Proteins and lactate
 > The anions that we do not measure.
+@ 24

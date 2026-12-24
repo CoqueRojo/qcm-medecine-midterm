@@ -3,7 +3,7 @@
    then on the next days; a known one comes back later and later.
    Data: quick/index.js (how many questions per chapter, loaded with the site) and quick/<module>.js (the questions, loaded with the first
    page that needs them), written by build/quick/build.py. A question: [code, question, options (the first is right), why, slides].
-   Slides: "12", "8,12" (the deck of the chapter) or "N7:13" (another chapter of the part); nothing = on no slide.
+   Slides: "12", "8,12" (the deck of the chapter) or "N7:13" (another chapter of the part), "exam" (past exam, on no slide); nothing = on no slide.
    app.js calls EFM2QUICK.init() with its helpers, routes #/quick/... to view(), and merges two devices with merge().
    Progress: S.qf["<module>-<part>-<chapter>"] = { t, q: { code: [level, minute of the last answer] } }. Level 0 = missed. */
 window.EFM2QUICK = (() => {
@@ -51,6 +51,7 @@ window.EFM2QUICK = (() => {
   /* ---------- the slides that say it: buttons, opened full screen over the round ---------- */
   function source(key, sl) {
     if (!sl) return '';
+    if (sl === 'exam') return '<span class="qf-src"><span>From a past exam, not on a slide</span></span>';
     const [mid, sid, cid] = key.split('-');
     return `<span class="qf-src">${sl.split(',').map(s => {
       const [a, b] = s.split(':'), c = b ? a : cid, i = b || a, d = X.deck(mid, sid, c), t = `${d && d.u || 'Slide'} ${i}${b ? ' of ' + X.esc(c) : ''}`;
