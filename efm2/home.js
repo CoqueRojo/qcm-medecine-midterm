@@ -87,7 +87,8 @@ window.EFM2HOME = (() => {
   function doorsOf(mid, sid, c, z) {
     const M = X.DATA[mid], base = X.subLink(mid, sid), id = encodeURIComponent(c.id);
     const nAi = (M.gq || []).filter(q => q.ch === c.id && q.sub === sid).length, nCase = new Set((M.cq || []).filter(q => q.ch === c.id && q.sub === sid).map(q => q.case)).size;
-    const doors = [];
+    const doors = [], v = X.clip(mid, sid, c.id);
+    if (v) doors.push([v[0], 'play', 'Video', v[1] + ' min', 'vd']);
     if (z.sums.length) doors.push([base + '/summary/' + encodeURIComponent(z.sums[0]), 'book', 'Course', z.all ? 'read' : '']);
     if (z.st.n) doors.push([base + '/exam/' + id, 'prof', 'Prof questions', z.st.ans + '/' + z.st.n]);
     if (nAi || !X.extraOk(mid)) doors.push([base + '/practice/' + id, 'ai', 'AI questions', nAi || '']);
@@ -96,7 +97,7 @@ window.EFM2HOME = (() => {
     if (nCase) doors.push([base + '/cases/' + id, 'cases', 'Clinical cases', nCase]);
     return doors;
   }
-  const doorsHtml = l => l.map(([h, i, t, n]) => `<a href="${h}">${ic(i)}<span>${t}</span>${n !== '' ? `<small>${n}</small>` : ''}</a>`).join('');
+  const doorsHtml = l => l.map(([h, i, t, n, k]) => `<a href="${h}"${k ? ` class="${k}"` : ''}>${ic(i)}<span>${t}</span>${n !== '' ? `<small>${n}</small>` : ''}</a>`).join('');
   // the chapters as chips; the one picked shows its doors. At first: the first chapter not finished
   function chapters(mid, s, a) {
     const k = mid + s.id, cur = a.l.find(r => r.c.id === U.ch[k]) || a.l.find(r => r.p < .99) || a.l[0], c = cur.c, z = cur.z;
