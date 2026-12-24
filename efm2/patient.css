@@ -1,6 +1,5 @@
 /* EFM2 · "Virtual patient" (patient.js): the waiting room, the visit, the case read again. Every class starts with vp- */
 .vp{--gown:#a9cfe0;--gown2:#8fbbd0;--gown3:#7aa9c0}
-.vp-lk{margin-top:10px}
 .vp-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
 .vp .btn{min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;box-sizing:border-box;justify-content:center;text-decoration:none}
 .vp .btn.go{background:var(--pri-d);border-color:var(--pri-d);color:#fff}

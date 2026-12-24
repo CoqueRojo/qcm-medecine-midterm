@@ -13,7 +13,7 @@ const STUB = `let cb,cur={uid:'T',name:'Tester',email:'t@example.com'};window.EF
     await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
     const shot = async (h, n) => { await p.goto(URL + h); await p.waitForTimeout(600); await p.screenshot({ path: `${OUT}/${tag}-${n}.png` }); };
     await shot(`#/s3/${MOD}/${PS}`, 'sub');
-    console.log(tag, 'doors:', await p.$$eval('.opt2 b', x => x.map(e => e.textContent)));
+    console.log(tag, 'doors:', await p.$$eval('.dr b', x => x.map(e => e.textContent)));
     await shot(`#/s3/${MOD}/${PS}/practice`, 'practice');
     console.log(tag, 'practice start:', await p.textContent('[data-go=practice]'));
     await shot(`#/s3/${MOD}/${CS}/cases`, 'cases');

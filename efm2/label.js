@@ -26,11 +26,6 @@ window.EFM2LAB = (() => {
   const mode = () => { try { return localStorage.getItem('efm2-labm') === 'mem' ? 'mem' : 'bank'; } catch (e) { return 'bank'; } };
 
   /* ---------- links from the other pages ---------- */
-  function link(mid, f) {
-    if (!has(mid, f)) return '';
-    const s = sum(mid, f);
-    return `<a class="shlk lbx-lk" href="#/lab/${mid}${f ? '/' + f : ''}"><b>Label the diagrams</b><span>${s.n} figure${s.n > 1 ? 's' : ''} from the lectures with the ${s.labels} labels covered: name them all${s.done ? `. ${s.done} of ${s.n} done` : ''}</span></a>`;
-  }
   // in a chapter, next to its questions
   function chLink(mid, c) {
     if (!has(mid, c)) return '';
@@ -273,5 +268,5 @@ const src = `labels/${x.k}.webp?v=${V()}`;
     if (!Q || Q.done || !$('#lbxst') || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || document.body.classList.contains('side-open')) return;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1); }
   }
-  return { init(h) { X = h; }, view, stop, link, chLink, has, sum };
+  return { init(h) { X = h; }, view, stop, chLink, has, sum };
 })();

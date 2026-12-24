@@ -47,7 +47,7 @@ for (const mid of Object.keys(PARTS)) {
     await p.screenshot({ path: `${OUT}/finals-${tag}-index.png`, fullPage: true });
     for (const mid of Object.keys(PARTS)) {
       await go('#/s3/' + mid);
-      const link = await p.$(`#app a.fxlk[href="#/final/${mid}"]`);
+      const link = await p.$(`#app a[href="#/final/${mid}"]`);
       await go('#/final/' + mid);
       const v = await p.evaluate(() => ({ sets: document.querySelectorAll('.fxsets [data-fx]').length, parts: document.querySelectorAll('.fxparts li').length, one: document.querySelectorAll('.fxone [data-fx]').length }));
       const want = PARTS[mid] > 1 ? PARTS[mid] : 0;

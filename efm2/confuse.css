@@ -2,7 +2,6 @@
 .cf,#mbox{--k1:#0f6b99;--k2:#b8560a;--k3:#147a4c;--k4:#7443b5}
 [data-theme=dark] :is(.cf,#mbox){--k1:#6cc0ec;--k2:#f2a65a;--k3:#5fd39a;--k4:#c3a0f5}
 .cf .k1,#mbox .k1{--k:var(--k1)}.cf .k2,#mbox .k2{--k:var(--k2)}.cf .k3,#mbox .k3{--k:var(--k3)}.cf .k4,#mbox .k4{--k:var(--k4)}
-.cf-lk{margin-top:10px}
 .cf-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 16px}
 .cf-s{color:var(--muted);font-size:14.5px;font-variant-numeric:tabular-nums}
 .cf-tip{margin:-6px 0 14px}

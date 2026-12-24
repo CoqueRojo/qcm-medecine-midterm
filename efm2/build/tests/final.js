@@ -38,7 +38,7 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   await go(p, '#/s3/anat3/mx/summary/O3');
   check('summary page O3: no badge', !(await p.$('.shead .finl')));
   await go(p, '#/s3/anat3/mx');
-  check('sub page: box + lit rows', !!(await p.$('.finbox')) && (await p.$$('ul.chl li.fin')).length === 6);
+  check('sub page: button to the final + 6 chapters with a star', !!(await p.$('a.mp-f[href="#/mt/anat3-final-mx"]')) && (await p.$$('.chg li.fin')).length === 6);
   await go(p, '#/s3/anat3/mx/exam');
   check('QCM: final chapters lit', same(await codes(p, '.chs li.fin .code'), FIN), await codes(p, '.chs li.fin .code'));
   await p.click('[data-fin]'); await p.waitForTimeout(500);
