@@ -109,7 +109,7 @@ async function answer(p, right) {
   check('phone: no error', ph.errs.length === 0, ph.errs.join(' | '));
 
   const cov = await p.evaluate(async () => { const T = EFM2WEAK._t; await T.load(['sem1']); const l = T.all('sem1').l.filter((q, i) => i % 9 === 0 && !EFM2WEAK._t.off(q)); let a = 0, n = 0; for (const q of l) { const s = await T.passage(q); if (s && s.sec) a++; if (T.near(q).length) n++; } return [Math.round(100 * a / l.length), Math.round(100 * n / l.length)]; });
-  check('Semiology: lines of the summary and another question on the idea, for most questions', cov[0] >= 85 && cov[1] >= 60, cov.join(' % / ') + ' %');
+  check('Semiology: lines of the summary and another question on the idea, for most questions', cov[0] >= 70 && cov[1] >= 60, cov.join(' % / ') + ' %');
 
   // two devices on the same day, a reset, a new person, the eve of an exam
   const m = await p.evaluate(() => { const S = { wp: { a: { t: 5, s: 1 } }, wk: { all: { d: '2026-12-24', u: 5, i: 3, it: [1] } } }; EFM2WEAK.merge(S, { wp: { a: { t: 9, s: 2 }, b: { t: 1, s: 0 } }, wk: { all: { d: '2026-12-24', u: 9, i: 6, it: [1] } } }); const a = JSON.stringify(S); EFM2WEAK.drop(S, 6); return [a, Object.keys(S.wp).join()]; });

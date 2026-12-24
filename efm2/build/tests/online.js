@@ -1,7 +1,8 @@
 // "Who is online" (#/online, SAM 21 Dec 2026), with a stubbed Firebase: notes presence/<uid> kept here in Node.
-// Run: python3 -m http.server 8765 from the repo root, then: node online.js  (needs playwright)
+// Run: python3 -m http.server 8765 from the repo root, then: node online.js [folder for screenshots]  (needs playwright)
 const { chromium } = require('playwright');
 const URL = 'http://localhost:8765/efm2/index.html';
+const SHOTS = process.argv[2];
 let PRES = {}, DENY = true;
 const STUB = `
   let cb, cur = null;
@@ -14,7 +15,9 @@ const STUB = `
     seen(since) { return window.prSeen(since).then(r => { if (r === 'DENY') { const e = new Error('no'); e.code = 'permission-denied'; throw e; } return r; }); } };`;
 // the private link of the owner's pages: the test puts the SHA-256 of its own key in app.js (the real key is not in the repo)
 const KEY = 'test-key', HASH = require('crypto').createHash('sha256').update(KEY).digest('hex');
-const desk = p => p.route('**/app.js*', async r => { const x = await r.fetch(); await r.fulfill({ response: x, body: (await x.text()).replace(/const DESK = '[0-9a-f]{64}'/, `const DESK = '${HASH}'`) }); });
+// the same for the code asked by "Online" in Tools
+const CODE = require('crypto').createHash('sha256').update('efm2-online:testcode').digest('hex');
+const desk = p => p.route('**/app.js*', async r => { const x = await r.fetch(); await r.fulfill({ response: x, body: (await x.text()).replace(/const DESK = '[0-9a-f]{64}'/, `const DESK = '${HASH}'`).replace(/const DESK_CODES = \['[0-9a-f]{64}'/, `const DESK_CODES = ['${CODE}'`) }); });
 async function open(browser, ua) {
   const ctx = await browser.newContext(Object.assign({ serviceWorkers: 'block' }, ua ? { userAgent: ua } : {})), p = await ctx.newPage();
   p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
@@ -67,7 +70,25 @@ const check = (name, ok, info) => { results.push(ok); console.log((ok ? 'PASS ' 
   DENY = true; await go(fr, '#/online', 400); const home = !!(await fr.$('.hm-stage')) && !(await fr.$('#onl')); await go(fr, '#/desk/' + KEY, 900); DENY = false;
   const f = await fr.evaluate(() => ({ lock: !!document.querySelector('.onl-lock'), list: !!document.querySelector('.onl-list'), link: !!document.querySelector('#side a[href="#/online"]') }));
   check('not the owner: no list, no link', home && f.lock && !f.list && !f.link, JSON.stringify(f));
-  for (const x of [sam, fr]) if (x.errs.length) check('no page error', false, x.errs.join(' | '));
+  // 6. "Online" at the bottom of Tools asks for the code, once per device (SAM, 24 Dec 2026), on a computer and on a phone
+  const pc = await open(b), ph = await open(b, 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1');
+  await ph.setViewportSize({ width: 390, height: 844 });
+  for (const [w, p] of [['computer', pc], ['phone', ph]]) {
+    await signIn(p, 'SAM');
+    const tools = async () => { if (w === 'phone') await p.click('#tabmenu'); if (!(await p.isVisible('#deskbtn'))) await p.click('#side [data-fly="tools"]'); await p.waitForTimeout(300); };
+    await tools(); check(w + ': the code is not asked before a tap', await p.isVisible('#deskbtn') && !(await p.isVisible('#deskcode')));
+    await p.click('#deskbtn'); check(w + ': the field is ready to type in', await p.evaluate(() => document.activeElement.id === 'deskcode'));
+    await p.fill('#deskcode', 'nope'); await p.keyboard.press('Enter'); await p.waitForTimeout(200);
+    check(w + ': a wrong code opens nothing', (await p.textContent('#deskerr')) === 'Wrong code.' && !(await p.evaluate(() => localStorage.getItem('efm2-desk'))) && !(await p.$('#onl')));
+    if (SHOTS) await p.screenshot({ path: `${SHOTS}/${w}.png` });
+    await p.fill('#deskcode', ' TEST, code'); await p.click('#deskform button'); await p.waitForTimeout(900);
+    check(w + ': the code opens Who is online, menu closed', (await p.evaluate(() => location.hash)) === '#/online' && !!(await p.$('.onl-hero')) && !(await p.isVisible('#deskbtn')));
+    await go(p, '#/'); await tools(); await p.click('#deskbtn'); await p.waitForTimeout(600);
+    check(w + ': next time it opens straight away', !!(await p.$('.onl-hero')) && !(await p.isVisible('#deskbtn')));
+    await tools(); await p.click('#deskbtn'); await p.waitForTimeout(300); check(w + ': on the page already, it closes the menu', !(await p.isVisible('#deskbtn')) && !!(await p.$('.onl-hero')));
+    check(w + ': no sideways scroll', (await p.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0);
+  }
+  for (const x of [sam, fr, pc, ph]) if (x.errs.length) check('no page error', false, x.errs.join(' | '));
   await b.close();
   process.exit(results.every(Boolean) ? 0 : 1);
 })();

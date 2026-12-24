@@ -13,7 +13,7 @@
 window.EFM2WEAK = (() => {
   let X = null, AUTO = false, STOP = null;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
-  const FIXED = 3, WAIT = [1, 1, 2], NS = [10, 15, 25], NEAR = .34, TWIN = .5, MIN = 35;   // MIN: seconds a question takes, for "about 9 min"
+  const FIXED = 3, WAIT = [1, 1, 2], NS = [10, 15, 25], NEAR = .34, TWIN = .5, SURE = 1, MIN = 35;   // MIN: seconds a question takes, for "about 9 min"
   const many = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
   const split = f => { const i = (f || '').indexOf('-'); return i < 0 ? [f || '', ''] : [f.slice(0, i), f.slice(i + 1)]; };
   const today = () => X.dayKey(Date.now());
@@ -135,15 +135,17 @@ window.EFM2WEAK = (() => {
       const L = ds.filter(Boolean).flatMap(lines); if (!L.length) return null;
       const df = {}; L.forEach(l => { for (const k in l.v) df[k] = (df[k] || 0) + 1; }); const idf = k => Math.log(1 + L.length / (df[k] || .3));
       const v = vec([[q.q, .8], [good(q), 1], [q.e, .7], [q.case, .2]]), m = /\b(?:slides?|pages?)\s*(\d{1,3})/i.exec(q.e || ''), n = m ? +m[1] : 0;
-      const R = L.map(l => { let s = 0, y = 0; for (const k in l.v) { const w = l.v[k] * idf(k); y += w * w; if (v[k]) s += v[k] * w * idf(k); } s /= Math.sqrt(y + 200); if (n && l.rg.some(r => n >= r[0] && n <= r[1])) s *= 1.35; return [s, l]; }).sort((a, b) => b[0] - a[0]);
+      // the lines must hold the right answer: a line about the same subject without it counts much less
+      const an = q.a.map(i => [...new Set(words(q.o[i]))]).filter(w => w.length), holds = l => Math.max(0, ...an.map(w => { const t = w.reduce((x, k) => x + idf(k), 0); return w.reduce((x, k) => x + (l.v[k] === 1 ? idf(k) : 0), 0) / t; }));
+      const R = L.map(l => { let s = 0, y = 0; for (const k in l.v) { const w = l.v[k] * idf(k); y += w * w; if (v[k]) s += v[k] * w * idf(k); } s /= Math.sqrt(y + 200); if (n && l.rg.some(r => n >= r[0] && n <= r[1])) s *= 1.35; return [s * (an.length ? .45 + .9 * holds(l) : 1), l]; }).sort((a, b) => b[0] - a[0]);
       const [top, l] = R[0];
-      // not sure of the lines: the one sentence of the section, or only the way to the summary (checked on 860 questions, 24 Dec 2026)
-      if (top < .85) return { d: l.d, sec: top > .5 && l.sec.key ? l.sec : null, html: top > .5 && l.sec.key ? `<p class="key">${l.sec.key}</p>` : '' };
+      // not sure of the lines: only the way to the summary, a wrong passage would mislead
+      if (top < SURE) return { d: l.d, sec: null, html: '', top };
       const also = R.slice(1, 6).filter(x => x[0] > top * .62 && x[1].sec === l.sec).slice(0, 2).map(x => x[1]), h = [];
       // rows of one table stay in one table
       for (const y of [l, ...also]) { if (!y.tr) { h.push(y.h); continue; } const o = h.find(z => z.t === y.t); if (o) o.r.push(y.tr); else h.push({ t: y.t, hd: y.hd, r: [y.tr] }); }
       const html = h.map(z => typeof z === 'string' ? z : `<table class="t">${z.hd}${[...z.t.rows].filter(r => z.r.includes(r)).map(r => r.outerHTML).join('')}</table>`).join('');
-      return { d: l.d, sec: l.sec, html };
+      return { d: l.d, sec: l.sec, html, top };
     });
   }
 
