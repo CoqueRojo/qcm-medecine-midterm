@@ -38,6 +38,15 @@
 .ftiles small{position:absolute;top:12px;right:12px;min-width:22px;padding:2px 6px;border-radius:999px;background:var(--pri-d);color:#fff;font:700 12px/18px var(--sans);text-align:center}
 [data-theme=dark] .ftiles small{background:#1c6f9d}
 .ftiles a:hover,.fk a:hover,.ft a:hover{background:var(--tint)}
+/* "Online", at the bottom of Tools: quiet on purpose, it asks for a code */
+.desk{margin-top:14px}
+#deskbtn{min-height:44px;padding:4px 8px;margin:0 -8px;border:0;border-radius:10px;background:none;color:var(--muted);font:500 13px var(--sans);cursor:pointer}
+#deskbtn:hover{color:var(--ink)}
+#deskform{display:flex;flex-wrap:wrap;gap:8px}
+#deskform[hidden]{display:none}
+#deskform .txt{flex:1 1 0;min-width:0;-webkit-text-security:disc}
+#deskform .txt:placeholder-shown{-webkit-text-security:none}
+#deskerr{flex:1 0 100%;min-height:20px;margin:0;color:var(--bad);font:600 14px/20px var(--sans)}
 .fly a.on{background:var(--tint);color:var(--pri-d)}
 [data-theme=dark] .fly a.on{color:var(--pri)}
 .fs{padding:10px 0 12px;border-top:1px solid var(--line)}
