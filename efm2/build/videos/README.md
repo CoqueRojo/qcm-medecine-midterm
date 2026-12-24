@@ -15,3 +15,5 @@ played inside the site, also while doing the questions.
   each question that opens the side panel (PC, iPad sideways) or the bottom sheet (phone, iPad upright).
   The lesson keeps playing from one question to the next; Slides / Video tabs when the chapter has both.
 - Test: `build/tests/videos.js` (YouTube is stubbed; it checks the page, not the video).
+- 24 Dec 2026 (SAM): the chapters left without a video were done, and History and Art of Medicine (Crash Course,
+  TED-Ed, TEDx). Still none, on purpose: the pages of old papers that mix many topics (vf X, phy2 X0, sem1 RX, CX, OLD).
