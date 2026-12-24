@@ -56,8 +56,13 @@ const shots = process.argv[2];
     } else check(n + ': Slides/Video tabs', false, 'no tabs');
     await p.click('#course [data-close]'); await p.waitForTimeout(300);
     check(n + ': close removes the panel', !(await p.$('#course')) && !(await p.evaluate(() => document.querySelector('[data-vid]').classList.contains('on'))));
+    // lessons added on 24 Dec 2026: History and Art of Medicine, and a chapter that had none before
+    for (const [r, vid] of [['hist/his/summary/H7', 'fGPPy__YnrI'], ['hist/art/summary/A2', '24kHX2HtU3o'], ['bioc/bc/summary/C9', 'EBf97p7AeZc']]) {
+      await p.goto(URL + '#/s3/' + r); await p.waitForTimeout(900);
+      check(n + ': video in ' + r, ((await p.$('#w iframe')) ? await p.getAttribute('#w iframe', 'src') : '').includes(vid));
+    }
     // a chapter without a video has no Video button
-    await p.goto(URL + '#/s3/anat3/mx/exam/O2'); await p.waitForTimeout(600);
+    await p.goto(URL + '#/s3/sem1/car/exam/CX'); await p.waitForTimeout(600);
     const st = await p.$('[data-go=practice]:not([disabled])');
     if (st) { await st.click(); await p.waitForTimeout(500); check(n + ': no Video button without a video', !(await p.$('[data-vid]'))); }
     check(n + ': no page error', errs.length === 0, errs.join('; '));
