@@ -2573,17 +2573,36 @@ const EFM2 = (() => {
   function pingSoon() { clearTimeout(PR.t); PR.t = setTimeout(() => ping(), Math.max(1500, 30000 - (Date.now() - PR.last))); }
   setInterval(() => { if (Date.now() - PR.last > 50000) ping(); }, 60000);
   addEventListener('pagehide', () => ping(true));
-  /* the owner's pages (who is online, everyone's progress) have no link anywhere on the site (SAM, 22 Dec 2026). They open on a
-     device once its private link #/desk/<key> was opened there; without it #/online and #/people show the home page. Only the
-     SHA-256 of the key is here, because this file is public. The lists themselves are protected by the Firestore rules, not by this. */
+  /* the owner's pages (who is online, everyone's progress) open on a device once its private link #/desk/<key> was opened there, or
+     once the code was typed under "Online" at the bottom of Tools (SAM, 24 Dec 2026); without it #/online and #/people show the home
+     page. Only SHA-256 sums are here, because this file is public: never write the key or the code in the repo. A code is easy to
+     guess and hides the pages, no more: the lists themselves are protected by the Firestore rules, which only let the owner read them. */
   const DESK = '98f05317e6f77ca9d90950228a7338c72997d3f445cf12ef8860e6a930f22b7c';
+  const DESK_CODES = ['04de4c8ac145bbb3231a3b8ae0e74c98e69cfbb553564ab6e9d27624ec62ff58', '301f870b755baa436a80b9a6c7ce5eb508e78897fe90120c89e68181063abc1b'];   // of 'efm2-online:' + the code, in small letters without spaces
   const deskOk = () => { try { return !!(USER && USER.uid && localStorage.getItem('efm2-desk') === USER.uid); } catch (e) { return false; } };
+  const sha = async t => { try { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, '0')).join(''); } catch (e) { return ''; } };
+  const deskKeep = () => { if (!USER || !USER.uid) return false; try { localStorage.setItem('efm2-desk', USER.uid); } catch (e) { } return deskOk(); };
   async function deskOpen(key) {
-    let ok = false;
-    try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key || '')); ok = [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('') === DESK; } catch (e) { }
+    const ok = await sha(key || '') === DESK;
     if (!/^#\/desk/.test(location.hash)) return;
-    if (ok && USER && USER.uid) { try { localStorage.setItem('efm2-desk', USER.uid); } catch (e) { } }
-    location.replace(ok && USER && USER.uid ? '#/online' : '#/');
+    location.replace(ok && deskKeep() ? '#/online' : '#/');
+  }
+  // "Online" at the bottom of Tools: asks for the code once on this device, then opens the page straight away
+  function deskBind(f) {
+    const b = f.querySelector('#deskbtn'), fm = f.querySelector('#deskform'); if (!b) return;
+    const open = () => { if (docked()) fly(null); else sideOpen(false); location.hash = '#/online'; };
+    b.onclick = () => {
+      if (deskOk()) return open();
+      fm.hidden = !fm.hidden; b.setAttribute('aria-expanded', String(!fm.hidden));
+      if (!fm.hidden) { fm.scrollIntoView({ block: 'nearest' }); $('#deskcode').focus(); }
+    };
+    fm.onsubmit = async e => {
+      e.preventDefault();
+      const i = $('#deskcode'), er = $('#deskerr'), ok = DESK_CODES.includes(await sha('efm2-online:' + i.value.toLowerCase().replace(/[^a-z0-9]/g, '')));
+      if (!i.isConnected) return;
+      if (ok && deskKeep()) return open();
+      er.textContent = ok ? 'Sign in with Google first.' : 'Wrong code.'; i.setAttribute('aria-invalid', 'true'); i.select();
+    };
   }
 
   /* ---------- the menu on the left (SAM, 22 Dec 2026: icons, much less text) ----------
@@ -2619,7 +2638,9 @@ const EFM2 = (() => {
     if (!FLY) return '';
     if (FLY === 'tools') {
       const n = { '#/cards': dueCards().length, '#/fav': Object.values(S.q).filter(r => r && r.s).length + favList('').length };
-      return `<h2>Tools</h2><div class="ftiles">${PAGES.map(([h, k, t]) => `<a href="${h}">${sic(k)}<span>${t}</span>${n[h] ? `<small>${n[h]}</small>` : ''}</a>`).join('')}</div>`;
+      return `<h2>Tools</h2><div class="ftiles">${PAGES.map(([h, k, t]) => `<a href="${h}">${sic(k)}<span>${t}</span>${n[h] ? `<small>${n[h]}</small>` : ''}</a>`).join('')}</div>
+        <div class="desk"><button type="button" id="deskbtn"${deskOk() ? '' : ' aria-expanded="false" aria-controls="deskform"'}>Online</button>
+          <form id="deskform" hidden><label class="vh" for="deskcode">Code</label><input class="txt" id="deskcode" maxlength="40" placeholder="Code" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="deskerr"><button class="btn" type="submit">Open</button><p id="deskerr" role="alert"></p></form></div>`;
     }
     if (FLY === 'set') {
       const sw = (id, k, t, v, tip) => `<button class="side-theme" id="${id}" type="button" aria-pressed="${v ? 'true' : 'false'}"${tip ? ` title="${tip}"` : ''}>${sic(k)}<span>${t}</span><i class="sw2" aria-hidden="true"></i></button>`;
@@ -2654,7 +2675,7 @@ const EFM2 = (() => {
   }
   function flyDraw() {
     const f = $('#fly'); if (!f) return;
-    f.hidden = !FLY; f.innerHTML = flyHtml(); if (FLY) sideMark(f);
+    f.hidden = !FLY; f.innerHTML = flyHtml(); if (FLY) sideMark(f); deskBind(f);
     document.body.classList.toggle('fly-open', !!FLY);
     const th = $('#sidetheme'); if (th) th.onclick = () => { const k = FLY; setTheme(DARK ? 'light' : 'dark'); fly(k); };
     const sw = $('#sidesw'); if (sw) sw.onclick = () => { if (window.EFM2SW) EFM2SW.toggle(); if (!docked()) sideOpen(false); };
