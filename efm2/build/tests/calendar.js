@@ -99,9 +99,9 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('Where I am: tap H1 → learned, its learn task leaves the days', c1.st['L|hist|H1'] === 1 && !c1.it.find(o => o.k === 'L|hist|H1').d && !!c1.it.find(o => o.k === 'V|hist|H1').d && /1st pass/.test(await pc.textContent('[data-cw="L|hist|H1"]')));
   await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   check('tap again → to learn', !(await pc.evaluate(() => EFM2._t.cal())).st['L|hist|H1']);
-  await pc.click('[data-cwm="3"]'); await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
+  await pc.click('[data-cwm="3"]'); await pc.waitForSelector('[data-cwm="3"][aria-pressed="true"]'); await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   const c13 = await pc.evaluate(() => EFM2._t.cal());
-  check('mode "2nd pass done": only the 3rd and 4th passes are left', c13.st['L|hist|H1'] === 3 && !c13.it.find(o => o.k === 'V|hist|H1').d && !!c13.it.find(o => o.k === 'W|hist|H1').d);
+  check('mode "2nd pass done": only the 3rd and 4th passes are left', c13.st['L|hist|H1'] === 3 && !c13.it.find(o => o.k === 'V|hist|H1').d && !!c13.it.find(o => o.k === 'W|hist|H1').d, JSON.stringify([c13.st['L|hist|H1'], c13.it.filter(o => /\|hist\|H1$/.test(o.k))]));
   await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   await pc.click('[data-cwm="2"]'); await pc.click('[data-cw="L|hist|H1"]'); await pc.waitForTimeout(500);
   const c1b = await pc.evaluate(() => EFM2._t.cal());
@@ -209,6 +209,20 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('History only in its last days: it had days before (the test means something), the button shows it is on', pre > 0 && /✓/.test(await pc2.textContent('[data-cram="hist"]')), pre);
   await pc2.click('[data-cram="hist"]'); await pc2.waitForTimeout(600);
   check('History back on the mixed days too', (await pc2.evaluate(() => EFM2._t.cal())).it.some(o => /^L\|hist\|/.test(o.k) && o.d && o.d < '2027-01-15'));
+  // a pass ticked in the calendar shows in « Where I am » (SAM 24 Dec: the 2nd passes done did not show)
+  { const ow = () => pc2.evaluate(() => { const w = document.querySelector('#calwhere'); if (w) w.open = true; });
+    const c = await pc2.evaluate(() => EFM2._t.cal()), v = c.it.filter(o => /^V\|phy2\|/.test(o.k) && o.d >= '2026-12-22' && o.x !== 1).sort((a, b) => a.d < b.d ? -1 : 1)[0];
+    const lk = 'L' + v.k.slice(1), wk = 'W' + v.k.slice(1);
+    await pc2.click(`[data-cd="${v.d}"]`); await pc2.waitForTimeout(300); await pc2.click(`#calday [data-ct="${v.k}"]`); await pc2.waitForTimeout(600); await ow();
+    check('2nd pass ticked in the calendar: Where I am shows the chapter « 2nd pass »', /2nd pass/.test(await pc2.textContent(`[data-cw="${lk}"]`)), await pc2.textContent(`[data-cw="${lk}"]`));
+    const w = (await pc2.evaluate(() => EFM2._t.cal())).it.find(o => o.k === wk);
+    if (w && w.d) { await pc2.click(`[data-cd="${w.d}"]`); await pc2.waitForTimeout(300); await pc2.click(`#calday [data-ct="${wk}"]`); await pc2.waitForTimeout(600); await ow(); }
+    check('3rd pass ticked too: « 3rd pass »', w && w.d && /3rd pass/.test(await pc2.textContent(`[data-cw="${lk}"]`)), w && w.d);
+    await pc2.click('[data-cwm="1"]'); await pc2.click(`[data-cw="${lk}"]`); await pc2.waitForTimeout(600); await ow();
+    const c2 = await pc2.evaluate(() => EFM2._t.cal());
+    check('a tap in « 1st pass done » mode: the chapter shows « 1st pass », the later ticks go', /1st pass/.test(await pc2.textContent(`[data-cw="${lk}"]`)) && c2.st[lk] === 1 && c2.it.find(o => o.k === v.k).x !== 1 && c2.it.find(o => o.k === wk).x !== 1);
+    await pc2.click(`[data-cw="${lk}"]`); await pc2.waitForTimeout(600); await ow();
+    check('tapped again: back to learn', /to learn/.test(await pc2.textContent(`[data-cw="${lk}"]`)) && !(await pc2.evaluate(() => EFM2._t.cal())).st[lk]); }
 
   // a calendar of the first version (19 Dec, 6 h, one task a part): placed again at 5 h, one task a chapter, the ticks kept
   const v1 = { t: Date.parse('2026-12-19T12:00:00Z'), made: Date.parse('2026-12-19T09:00:00Z'), s: '2026-12-19', h: 6, he: 3, off: {},
