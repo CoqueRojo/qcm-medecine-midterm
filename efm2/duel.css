@@ -46,7 +46,7 @@
 @media (prefers-reduced-motion:no-preference){.du.fresh .du-board .du-strip i{animation:du-in .3s both}@keyframes du-in{from{transform:scaleY(.1)}}}
 .du-h{font-size:18px;margin:24px 0 0}
 .du-h small{font-size:15px;color:var(--muted);font-weight:600;margin-left:4px}
-.du-who{max-width:calc(34*var(--vw));overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-weight:600;font-size:14.5px}
+.du-who{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-weight:600;font-size:14.5px}
 html:not([data-theme=dark]) .du-l li.ok .code{background:color-mix(in srgb,var(--ok) 82%,#000)}
 .endlist.du-l li{min-height:44px;box-sizing:border-box}
 

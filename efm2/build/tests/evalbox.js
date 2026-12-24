@@ -1,7 +1,7 @@
 // Exam in the Evalbox style (SAM, 20 Dec 2026): a preparation page (Start / Quit), then one question at a time with
 // its own countdown ring; Validate or Skip moves on and the question cannot be opened again; when a question's time
 // runs out, what is ticked is validated; leaving the window shows the red screen and is written on the result;
-// a comment typed during the exam is shown in the correction. Phone: the three buttons fit the screen.
+// a comment typed during the exam is shown in the correction. Phone: the three buttons and the clock fit the screen.
 // Run: python3 -m http.server 8765 from the repo root, then: node evalbox.js [outdir]  (needs playwright)
 const { chromium, devices } = require('playwright');
 const URL = 'http://localhost:8765/efm2/index.html', OUT = process.argv[2] || '/tmp';
@@ -35,8 +35,8 @@ const sess = p => p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess'))
     ok(!scr.prev && !scr.grid && !scr.meta, `${tag} no way back, no question map, the source stays hidden until the correction`);
     ok(scr.btns.join('|') === 'Comment|Validate|Skip', `${tag} buttons: ${scr.btns.join(' · ')}`);
     if (tag === 'phone') {
-      const fit = await p.evaluate(() => [...document.querySelectorAll('.evnav .evbtn')].every(x => { const r = x.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }));
-      ok(fit, `${tag} the three buttons fit the screen`);
+      const fit = await p.evaluate(() => [...document.querySelectorAll('.evnav .evbtn,.evh>*')].every(x => { const r = x.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }));
+      ok(fit, `${tag} the three buttons and the clock fit the screen`);
       await p.screenshot({ path: `${OUT}/evalbox-${tag}-question.png` });
     }
 
