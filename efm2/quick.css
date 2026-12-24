@@ -40,7 +40,7 @@
 .qf-w em{font-style:normal;font-weight:700;font-size:14px;color:var(--warn)}
 .qf-n{margin-left:auto;font-size:26px;line-height:1;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
 .qf-n.low{color:var(--bad)}
-.qf-q{margin:0 0 22px;min-height:2.5em;font-size:clamp(21px,3vw,28px);line-height:1.25;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+.qf-q{margin:0 0 22px;min-height:2.5em;font-size:clamp(21px,calc(3*var(--vw)),28px);line-height:1.25;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
 .qf-o{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .qf-o button{display:flex;align-items:center;gap:12px;min-height:68px;padding:10px 14px;text-align:left;font:650 17px/1.25 var(--sans);color:var(--ink);background:var(--card2);border:1.5px solid var(--line2);border-radius:var(--r2);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .qf-o span{min-width:0;overflow-wrap:break-word}
