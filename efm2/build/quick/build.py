@@ -8,7 +8,8 @@ Format:
   > why, in one line (shown when the answer was wrong)
   @ 12 or 8,12        the slides that say it, in the deck of the chapter (as numbered in slides/<deck>/)
   @ N7:13             a slide of another chapter of the same part
-  @ -                 on no slide (past exam, course summary)
+  @ exam              on no slide, but asked in a past exam
+  @ -                 on no slide
 Each question is known by a code made from its words (4 letters): questions can be added or moved freely; changing the words of a question
 makes it new for everybody.
 The build refuses: a number of the question, the right answer or the reason that is not in the course summary (sum/<key>.js; only a
@@ -92,7 +93,9 @@ for f in sorted(glob.glob('build/quick/*.txt')):
             if len(v) > MAXE: err(f'reason too long ({len(v)}): {v}')
         elif k == '@' and q and len(q) == 4:
             if v == '-': slides[1] += 1; continue
-            slides[0] += 1; q.append(v)
+            q.append(v)
+            if v == 'exam': slides[1] += 1; continue
+            slides[0] += 1
             for s in v.split(','):
                 m = re.fullmatch(r'(?:(\w+):)?(\d+)', s); dk = m and deck.get(f'{mod}-{sub}-{m[1] or ch}')
                 if not m or m[1] and not dk or dk and not 1 <= int(m[2]) <= dk['n']: err(f'no such slide: {s}')
