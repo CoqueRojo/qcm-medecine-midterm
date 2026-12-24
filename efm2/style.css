@@ -1410,6 +1410,7 @@ em.lt{font-style:normal;color:var(--bad);font-weight:600}
 .cd-l li.late{background:color-mix(in srgb,var(--bad) 6%,transparent)}
 .cd-go{display:flex;gap:5px 13px;flex-wrap:wrap;margin-top:3px}.cd-go a{font-size:14px;font-weight:600;padding:5px 0}
 .cd-a{display:flex;align-items:center;gap:5px;padding-top:5px}.cd-a .pick{margin:0;max-width:150px}
+.cd-rnd{width:40px;height:40px;border:1px solid var(--line);border-radius:4px;background:var(--card);font-size:18px;line-height:1;cursor:pointer}.cd-rnd:hover{border-color:var(--ink)}
 .cd-del{width:40px;height:40px;border:1px solid transparent;border-radius:4px;background:none;color:var(--muted);font-size:22px;line-height:1;cursor:pointer}.cd-del:hover{border-color:var(--line);color:var(--bad)}
 .cd-add{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:13px 5px 5px;border-top:1px solid var(--line)}
 .cd-add .txt{flex:1 1 220px;width:auto;padding:8px 13px;background:var(--card);color:var(--ink);border-color:var(--line)}.cd-add .pick{margin:0}
