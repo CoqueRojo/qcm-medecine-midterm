@@ -1,0 +1,34 @@
+!title: The nose and the sinuses
+!sub: Anatomy 3 · Maxillofacial
+!ac: #b3372f
+@open F4h
+A patient has pain in the cheek. The dentist finds nothing. >> T@"cheek" Pain in the *cheek*. The dentist finds nothing.
+Is it a tooth, or is it a sinus? >> T A *tooth*, or a *sinus*?
+To answer, look at the neighbors. >> T TITLE
+@fig F4h | The biggest room
+This is the maxillary sinus. It is the largest one. >> H Maxillary sinus && N@"largest" *Maxillary*: the largest
+Its roof is the floor of the orbit. >> H@"orbit" Orbit && N@"roof" Roof: the *orbit*
+Its floor is just above the roots of the upper teeth. So a bad tooth can infect the sinus. >> H@"roots" Roots of teeth && N@"tooth" Floor: the *upper teeth*
+Its door is high. So the mucus does not flow out by itself, and it is often infected. >> H@"door" Opening into middle nasal meatus && N@"high" Its *door is high*
+@fig F4c | Above, and between the eyes
+The frontal sinus is above the orbits. Not on the sides of the nose. >> H@"frontal" Frontal sinus && N@"above" *Frontal*: above the orbits
+Between the eyes, the ethmoidal cells are like a honeycomb. >> H Ethmoidal cells && N@"honeycomb" *Ethmoid*: a honeycomb
+@fig F4f | The deep room
+The sphenoidal sinus is behind the nose, in the center of the skull. >> H Sphenoidal sinus && N@"center" *Sphenoid*: the center
+Just above it, the pituitary gland. On the sides, the cavernous sinus. >> F && H@"pituitary" Hypophysis (pituitary gland) && H@"cavernous" Cavernous sinus && N@"pituitary" Above: *pituitary*. Sides: *cavernous sinus*
+@fig F4g | The way of the surgeon
+So the surgeon can go through the nose, then through this sinus, to reach the pituitary. >> W@"through" #0f8f5f .2,.6 .4,.53 .6,.43 .76,.35 .82,.31 .87,.25 && H@"pituitary" Pituitary gland && N@"nose" Nose, *sphenoid*, pituitary
+@fig F4d | Where is each door?
+Start at the bottom. The inferior meatus has no sinus. Only the tears. >> F && H@"tears" Orifice of nasolacrimal duct && N@"inferior" *Inferior* meatus: tears only
+The middle meatus has the crowd. Frontal, maxillary, anterior and middle ethmoid. >> F && H@"frontal" Orifice of frontal sinus && H@"maxillary" Orifice of maxillary sinus && H@"anterior" Orifices of ant. ethmoidal cells in infundibulum && H@"middle ethmoid" Orifices of middle ethmoidal cells && N@"middle" *Middle*: frontal, maxillary, anterior and middle ethmoid
+The superior meatus has the posterior ethmoid. >> H@"posterior" Orifices of posterior ethmoidal cells && N@"superior" *Superior*: posterior ethmoid
+And the highest corner, the sphenoethmoidal recess, has the sphenoid. >> H@"has" Orifice of sphenoidal sinus && N@"recess" *Recess*: sphenoid
+@big
+The front rooms open in the middle. The back rooms open at the top. >> T *Front* rooms: the middle meatus | *Back* rooms: the top
+@quiz
+The middle meatus is between which two conchae? >> ? The *middle meatus* is between which two conchae?
+The middle and the inferior. A meatus is always under its concha. >> = The *middle* and the *inferior*
+@recap
+Keep three things. The maxillary sinus is between the orbit and the teeth. >> +@"maxillary" *Maxillary*: between the orbit and the teeth
+The posterior ethmoid goes to the superior meatus, not to the middle one. >> + *Posterior ethmoid*: superior meatus
+And above the sphenoid sinus, there is the pituitary. >> + Above the *sphenoid*: the pituitary

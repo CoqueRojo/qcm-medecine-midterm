@@ -1,0 +1,37 @@
+!title: The inner ear
+!sub: Anatomy 3 · ENT
+!ac: #7048a8
+@open E4a
+You turn on yourself, very fast, and you stop. But the room is still turning. >> T@"stop" You stop. But the room is *still turning*.
+Why? The answer is in a tunnel of a few millimeters. >> T *Why?*
+The inner ear. >> T TITLE
+@fig E4a | A tunnel in the rock
+It is a tunnel dug in the petrous bone. We call it the bony labyrinth. >> N@"bony" *Bony* labyrinth: in the petrous bone
+In front, the cochlea, which means snail. It is for hearing. >> H Cochlea && N@"hearing" *Cochlea*: hearing
+In the middle, the vestibule. >> H Vestibule
+Behind, three semicircular canals. One for each direction of space. >> H@"three" Anterior && H@"three" Posterior && H@"three" Lateral && N@"three" 3 *canals*: balance
+Three canals, but only five openings, because two of them share one end. >> H@"share" Crus commune && N@"five" 3 canals, *5 openings*
+@fig E4c | A balloon in the tunnel
+Now, put a long balloon in this tunnel. It is the membranous labyrinth. >> N@"membranous" *Membranous* labyrinth = the balloon
+Inside the balloon, the endolymph. Around it, the perilymph. Two fluids, and no air. >> Z 0,.24,1,.56 && N@"endolymph" *Endo*lymph inside, *peri*lymph around
+The utricle and the saccule are parts of the balloon. So they are membranous, not bony. >> Z 0,.24,1,.56 && H@"utricle" Utricle && H@"saccule" Saccule && N@"membranous" Utricle, saccule: *membranous*
+And the semicircular ducts open into the utricle. >> Z 0,.24,1,.56 && H Utricle && N@"open" The ducts open in the *utricle*
+@fig E4b | The road of the sound
+The stapes pushes the oval window. The wave goes up, in the scala vestibuli. >> H@"stapes" Stapes && H@"scala" Scala vestibuli (filled with perilymph) && W@"wave" #e8272c .31,.44 .5,.45 .65,.44 .76,.39 .79,.28 .815,.19 .85,.17 && N@"up" Up: *scala vestibuli*
+At the top, it turns. It comes back down in the scala tympani, to the round window. >> H@"scala" Scala tympani (filled with perilymph) && W@"turns" #7048e8 .85,.17 .895,.2 .925,.32 .9,.46 .82,.57 .7,.6 .5,.6 .3,.59 && N@"down" Down: *scala tympani*
+Between the two, there is the cochlear duct, with the endolymph. >> H@"cochlear" Scala media/ cochlear duct (filled with endolymph)
+@fig E4d c=.1,0,.93,1 | The organ of Corti
+In the cochlear duct sits the organ of Corti. So it is in the balloon, not in the bone. >> O@"organ" .53,.455,.1,.075 && N@"organ" *Corti*: in the membranous cochlea
+The hairs of these cells bend. A movement becomes a nerve signal. >> Z .26,.34,.64,.56 && H@"cells" Inner hair cells && H@"cells" Outer hair cells && N@"signal" Hairs bend: *signal* in nerve VIII
+@list | Three receptors, three jobs
+Corti is for hearing. >> + Organ of *Corti* | hearing
+The maculae, in the utricle and the saccule, feel gravity, and movement in a straight line. >> + The *maculae* | gravity, straight line
+And the crests, at the end of the canals, feel rotation. >> + The ampullary *crests* | rotation
+When you stop, the fluid still moves in the canals. So your brain believes that you are still turning. >> y@"fluid" You stop, the *fluid* does not | the room turns
+@quiz
+You are in a lift, and it starts to go up. Which receptor feels it? >> ? A lift *starts to go up*. Which receptor feels it?
+The maculae. It is a straight line, not a rotation. >> = The *maculae*: a straight line
+@recap
+Keep three things. Endolymph inside the balloon, perilymph around it. >> +@"Endolymph" *Endo*lymph inside, *peri*lymph around
+Corti hears, maculae feel gravity, crests feel rotation. >> + *Corti*: sound. *Maculae*: gravity. *Crests*: rotation
+And the utricle, the saccule and Corti are membranous. >> + Utricle, saccule, Corti: *membranous*

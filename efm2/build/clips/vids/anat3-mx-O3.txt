@@ -1,0 +1,34 @@
+!title: The eyeball
+!sub: Anatomy 3 · Maxillofacial
+!ac: #0f7a5a
+@open mx/o3_eye.jpg c=.203,.075,.7,.715
+Look at your finger, very close. Now look at the wall. >> T@"finger" Look at your *finger*. Now, at the *wall*.
+Your eye changed the shape of its lens. How does it do that? >> T@"lens" Your *lens* changed its shape. How?
+Let's open the camera. >> T TITLE
+@fig mx/o3_eye.jpg | Three coats
+The outer coat protects. White behind, it is the sclera. Clear in front, it is the cornea. >> O@"sclera" .675,.895,.065,.045 && O@"cornea" .088,.545,.075,.045 && N@"protects" *Outside*: sclera, cornea. It protects
+The middle coat feeds. It is the uvea. The choroid, the ciliary body, and the iris. >> O@"ciliary" .12,.765,.13,.045 && O@"iris" .148,.65,.045,.045 && N@"feeds" *Middle*, the uvea: choroid, ciliary body, iris. It feeds
+The inner coat sees. It is the retina. >> O@"retina" .765,.765,.07,.045 && N@"sees" *Inside*: retina. It sees
+@list | The window: the cornea
+The cornea has no blood vessels. The tears feed it in front, and the aqueous humor behind. >> + *No vessels* | fed by the tears and the aqueous humor
+It is very sensitive. Its nerve is the fifth. >> + *Very sensitive* | nerve V1
+And it bends the light the most. More than the lens. >> + It *bends the light the most* | more than the lens
+@draw lens | Look far, look near
+You look far away. The ring of muscle is relaxed, and wide. The strings are tight, and the lens is flat. >> 1
+You look near. The third nerve contracts the muscle, and the ring becomes smaller. >> 2
+So the strings become loose, and the lens becomes thicker. >> 3
+@draw aqueous | The water that never stops
+The ciliary body makes the aqueous humor, behind the iris. It has almost no protein. >> 1
+It passes through the pupil, and it arrives in front of the iris. >> 2
+It leaves at the corner, by a filter, the trabecular meshwork, and then the canal of Schlemm. >> 3
+If this drain is blocked, the pressure rises, and it hurts the optic nerve. This is glaucoma. >> 4
+@vs The film: two kinds of cells | Rods | Cones
+The rods. 120 million. They work in dim light, without color. >> L@"120" *120 million* && L@"dim" *Dim* light && L@"without" *No* color
+The cones. Only 6 million. They need bright light, and they see color. In the fovea, there are only cones. >> R@"6" *6 million* && R@"bright" *Bright* light && R@"color" They see *color* && R@"fovea" The *fovea*: only cones
+@quiz
+You read a book. The ciliary muscle contracts. And the strings of the lens? >> ? You *read a book*. The ciliary muscle contracts. And the strings of the lens?
+They become loose. So the lens is thicker. >> = They become *loose*. The lens is thicker
+@recap
+Keep three things. The cornea has no vessels, and it bends the light the most. >> +@"cornea" *Cornea*: no vessels, bends the light the most
+The aqueous humor goes behind the iris, through the pupil, and out at the corner. >> + *Aqueous*: behind the iris, pupil, out at the corner
+The muscle contracts, the strings relax, and the lens gets thicker. >> + Near: muscle *contracts*, strings *relax*, lens *thicker*

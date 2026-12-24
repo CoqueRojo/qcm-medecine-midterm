@@ -1,0 +1,38 @@
+!title: The thyroid gland
+!sub: Anatomy 3 · ENT
+!ac: #b3372f
+@open E1b c=.05,0,.49,1
+Put two fingers on your neck, under the Adam's apple, and swallow. Something moves. >> T *Swallow*. What moves under your fingers?
+It is the thyroid. And when surgeons touch it, they think of two things. The voice, and calcium. >> T@"voice" The *voice*, and *calcium*. Why?
+The thyroid gland. >> T TITLE
+@fig E1b cut c=.05,0,.49,1 | A butterfly on the windpipe
+Two lobes. And between them, the isthmus, on the rings two to four of the trachea. >> H@"lobes" Right lobe && H@"lobes" Left lobe && H@"isthmus" Isthmus of thyroid gland && N@"isthmus" *Isthmus*: tracheal rings 2 to 4
+It is in the middle, there is only one, and it is under the hyoid bone. >> N@"middle" *Median, unpaired*, below the hyoid
+It sends its hormones into the blood. So it is endocrine. >> N@"endocrine" *Endocrine*, not exocrine
+@list steps | Born in the tongue
+In the embryo, it starts at the back of the tongue, in the foramen {caecum|seekum}. >> +@"back" It starts in the *tongue* | foramen caecum
+Then it walks down the neck, along a duct. >> + It walks *down* the neck | along the thyroglossal duct
+If the duct stays, you find a cyst, exactly on the midline of the neck. >> x@"cyst" The duct stays: a *cyst* | on the midline of the neck
+@fig E1i | Behind it, the danger
+Now, look from behind. On the back of the lobes, there are four tiny glands, the parathyroids. They keep the calcium up. >> H@"parathyroids" Superior parathyroid gland && H@"parathyroids" Inferior parathyroid gland && N@"calcium" 4 *parathyroids*: they raise calcium
+And along the trachea climb the recurrent laryngeal nerves. They move the vocal cords. >> H@"recurrent" Left recurrent laryngeal nerve && H@"recurrent" Right recurrent laryngeal nerve && N@"vocal" *Recurrent* nerves (from X): the voice
+@fig E1d | Right is short, left is long
+On the right, the nerve turns around the subclavian artery. Then it passes in front of the inferior thyroid artery. >> W@"nerve" #1f9d55 .262,.65 .275,.74 .29,.79 .325,.8 .345,.75 .355,.68 .37,.6 .385,.52 && N@"subclavian" *Right*: around the subclavian, *in front* of the artery
+On the left, it goes down into the chest. It turns under the arch of the aorta, and it passes behind the artery. >> W@"goes" #7048e8 .69,.48 .675,.62 .64,.75 .585,.83 .565,.885 .535,.875 .525,.8 .53,.7 .55,.55 && N@"arch" *Left*: under the aortic arch, *behind* the artery
+@list | If the surgeon touches them
+Cut the nerve, and the voice becomes hoarse. >> x Nerve cut | the *voice* is hoarse
+Remove the parathyroids, and the calcium falls. The muscles cramp by themselves. It is tetany. >> x Parathyroids removed | *calcium* falls: tetany
+@fig E1e | The veins
+Three veins on each side. The superior and the middle go to the internal jugular. >> H Superior thyroid vein;Middle thyroid vein;Internal jugular vein
+The inferior veins go down to the brachiocephalic vein. And here is the trap, they follow no artery. >> H Inferior thyroid vein/veins;Left brachiocephalic vein && N@"trap" *Inferior* veins: satellites of *no* artery
+@list | When it grows: three D
+A big thyroid is a goitre. It presses on its neighbours. The trachea, and it is hard to breathe. >> +@"trachea" *D*yspnoea | the trachea
+The oesophagus, and it is hard to swallow. >> + *D*ysphagia | the oesophagus
+And the nerve, so the voice changes. >> + *D*ysphonia | the recurrent nerve
+@quiz
+A tumour in the chest, near the aorta. The patient loses the voice. Which recurrent nerve? >> ? A tumour near the *aorta*. The voice is lost. Which recurrent nerve?
+The left one. Only the left nerve goes down into the chest. >> = The *left*: only this one goes into the chest
+@recap
+Keep three things. Right nerve, in front of the artery. Left nerve, under the arch, and behind. >> +@"Right" *Right*: in front. *Left*: under the arch, behind
+Surgery can hurt the voice and the calcium. >> + Two risks: the *voice* and the *calcium*
+And the inferior veins follow no artery. >> + *Inferior* veins: no artery with them

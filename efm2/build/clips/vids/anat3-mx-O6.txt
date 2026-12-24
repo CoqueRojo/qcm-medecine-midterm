@@ -1,0 +1,36 @@
+!title: The eye: vessels and diseases
+!sub: Anatomy 3 · Maxillofacial
+!ac: #b3372f
+@open O4f
+One morning, a patient wakes up. One eye is blind. There is no pain. >> T@"blind" One eye is *blind*. No pain.
+One small artery is closed. >> T One small *artery* is closed
+Let's follow the blood in the eye. >> T TITLE
+@fig O6a | One pipe comes in
+The internal carotid gives the ophthalmic artery. It is its first branch. >> H@"carotid" Internal carotid && N@"first" *Ophthalmic* artery: 1st branch of the internal carotid
+It enters by the optic canal, with the optic nerve. >> H Optic nerve passing through optic canal & tendinous ring with ophthalmic artery && N@"canal" By the *optic canal*
+Its precious branch is the central artery of the retina. If it closes, the eye is blind, in a few minutes. >> H@"central" Central artery of retina && N@"blind" *Central artery* closed: blind eye
+@fig O6c c=0,.5,1,1 | One pipe goes out
+The superior ophthalmic vein goes to the cavernous sinus, inside the skull. >> H@"superior" Superior ophthalmic v. && H@"cavernous" Cavernous sinus && N@"cavernous" To the *cavernous sinus*
+It also meets the veins of the face. So an infection of the face can go to the brain. >> H@"face" Facial v. && N@"infection" Infection of the *face*: danger
+@fig O6e | A ball in the eye
+The pressure rises, and the orbit breaks at its thin place. The floor breaks first. >> O@"floor" .6,.76,.1,.07 && N@"floor" The *floor* breaks first
+Then the medial wall. The lateral wall is the strongest. >> O@"medial" .655,.56,.03,.09 && N@"lateral" The *lateral* wall is the strongest
+@draw lids | Two opposite eyelids
+This eyelid falls. The levator is weak. Its nerve is the third. >> 1
+This eye cannot close. The orbicularis is weak. Its nerve is the seventh. >> 2
+@vs Two pressures | Glaucoma | Papilledema
+In glaucoma, the pressure is high in the eye. >> L@"high" High pressure in the *eye*
+It destroys the optic nerve. >> L@"destroys" It destroys the *optic nerve*
+In papilledema, the pressure is high in the skull. >> R@"high" High pressure in the *skull*
+And the optic disc swells. >> R@"swells" The *optic disc* swells
+@list | Which layer is sick?
+The lens becomes cloudy. It is a cataract. >> + The *lens* is cloudy | cataract
+The retina comes off. The patient sees flashes and black spots. It is an emergency. >> x@"flashes" *Flashes* and black spots | retinal detachment
+A dry eye? There are not enough tears. It is not the aqueous humor. >> + *Dry eye* | not enough tears
+@quiz
+The eyelid falls. Is it the third nerve, or the seventh? >> ? The *eyelid falls*: the third nerve, or the seventh?
+The third. With the seventh, the eye stays open. >> = The *third*. With VII, the eye stays open.
+@recap
+Keep three things. The third opens the eye, the seventh closes it. >> +@"third" *III* opens the eye, *VII* closes it
+In a ball accident, the floor of the orbit breaks first. >> + The *floor* of the orbit breaks first
+Glaucoma is the pressure of the eye. Papilledema is the pressure of the skull. >> + *Glaucoma*: eye. *Papilledema*: skull

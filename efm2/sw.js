@@ -40,7 +40,7 @@ self.addEventListener('message', e => {
   const d = e.data || {};
   if (d.t !== 'keep' || !Array.isArray(d.urls)) return;
   e.waitUntil(Promise.all(d.urls.map(async u => {
-    try { const url = new URL(u, self.location); if (url.origin !== self.location.origin) return;
+    try { const url = new URL(u, self.location); if (url.origin !== self.location.origin || /\/clips\//.test(url.pathname)) return;
       const req = new Request(url.href), name = /\/(?:slides|labels|pics)\/.*\.webp$/.test(url.pathname) ? SLIDES : CORE;
       if (await fromCache(name, req)) return;
       await keep(name, req, await fetch(req), e); } catch (err) { }
@@ -55,6 +55,7 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.origin !== self.location.origin) return;   // Google sign-in, Firestore, Drive, YouTube: always the network
+  if (/\/clips\//.test(url.pathname)) return;   // the short videos: read piece by piece (Range), never saved on the device
   // the page itself: the network first (a new version shows at once), the saved copy without network
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(res => keep(CORE, new Request(url.origin + url.pathname), res, e))

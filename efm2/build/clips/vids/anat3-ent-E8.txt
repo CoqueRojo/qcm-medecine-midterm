@@ -1,0 +1,40 @@
+!title: The nasal cavity
+!sub: Anatomy 3 · ENT
+!ac: #b4531d
+@open E8c
+Why does your nose run when you cry? >> T Why does your nose *run* when you cry?
+And why does a cold close your sinuses? >> T Why does a cold close your *sinuses*?
+Everything is on one wall of the nose. >> T TITLE
+@fig E8h | The wall in the middle
+The nose has two corridors. The septum is between them. It is made of three pieces. >> N@"three" *Septum* = 3 pieces
+In front, the septal cartilage. >> H Septal cartilage
+Behind and above, the perpendicular plate of the ethmoid. >> H Perpendicular plate of ethmoid
+Behind and below, the vomer. >> H Vomer
+The palatine bone is in the floor. It is not a piece of the septum. >> H@"palatine" Palatine bone && N@"not" *Palatine* bone: not in the septum
+@fig E8c | Three shelves
+Now, the lateral wall. Three shelves warm the air. We call them the conchae. >> N@"warm" 3 *conchae*: they warm the air
+The superior and the middle conchae are parts of the ethmoid. >> H@"superior" Superior nasal concha && H@"middle" Middle nasal concha && N@"ethmoid" Superior, middle: *ethmoid*
+The inferior concha is a bone of its own. >> H Inferior nasal concha && N@"own" Inferior: its *own bone*
+@draw meatus | Under each shelf, a gutter
+Under each concha there is a gutter, the meatus. It has the name of the shelf above it. >> 1
+So the middle meatus is between the middle and the inferior conchae. This is a classic trap. >> 2
+In the inferior meatus, only the tears arrive. That is why your nose runs when you cry. >> 3
+In the middle meatus, three things. The frontal sinus, the anterior ethmoid, and the maxillary sinus. >> 4
+At the top, the posterior ethmoid. And the sphenoid opens just behind, in its own corner. >> 5
+@fig E8d | On the real wall
+Here is the opening of the maxillary sinus, under the middle concha. >> H Opening of maxillary air sinus && N@"maxillary" *Maxillary*: middle meatus
+And here is the opening for the tears, under the inferior concha. >> H Opening of nasolacrimal duct && N@"tears" *Tears*: inferior meatus
+@list steps | A cold becomes a sinusitis
+You have a cold. The lining of the nose swells. >> + *A cold* | the lining swells
+The small opening of the sinus closes. >> + The *opening* closes
+The mucus stays inside. This is a sinusitis. >> + The *mucus* stays inside | sinusitis
+@fig E8e | The nosebleed
+Arteries from the two carotids meet in front, on the septum. It is Little's area. >> H@"Little" Little's area && N@"two" *Little's area*: the 2 carotids meet
+Your finger can touch it. So most nosebleeds come from here. >> H Little's area && N@"nosebleeds" Most *nosebleeds* come from here
+@quiz
+The posterior ethmoid. Does it open into the middle meatus? >> ? Does the *posterior* ethmoid open into the middle meatus?
+No, into the superior meatus. The anterior ethmoid opens into the middle one. >> = No: into the *superior* meatus
+@recap
+Keep three things. The septum is cartilage, ethmoid and vomer. >> +@"septum" *Septum*: cartilage, ethmoid, vomer
+A meatus is always under its concha. >> + A *meatus* is under its concha
+Tears go to the inferior meatus. Frontal, anterior ethmoid and maxillary go to the middle one. >> + *Tears*: inferior. *Frontal, anterior ethmoid, maxillary*: middle

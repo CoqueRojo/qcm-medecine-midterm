@@ -1,0 +1,45 @@
+!title: The spinal cord
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #5b4bb3
+@open N6e
+You want to take some fluid from the back of a patient. You have a needle. >> T A needle in the back, to take some *fluid*
+Where can you push it, and never touch the spinal cord? >> T Where is it *safe*?
+Today, the spinal cord. >> T TITLE
+@draw race | A cord that is too short
+The cord lives in a canal, like a motorway in a tunnel. >> 1
+But the bones grow more than the cord. So the end of the cord seems to climb. >> 2
+At six months of fetal life, it ends at S1. >> 3
+At birth, at L3. >> 4
+And in the adult, at the disc between L1 and L2. This one is always asked. >> 5
+Under it, there are only roots. They look like the tail of a horse. It is the {cauda equina|cauda equina}. >> 6
+So the needle goes under L3. The roots just move away. >> 7
+@fig N6b | One floor, one pair of nerves
+The cord gives thirty-one pairs of nerves. >> N@"thirty" *31* pairs of spinal nerves
+Eight cervical, twelve thoracic, five lumbar, five sacral, and one coccygeal. >> H Cervical (8 nerve pairs);Thoracic (12 nerve pairs);Lumbar (5 nerve pairs);Sacral (5 nerve pairs) && N 8 + 12 + 5 + 5 + 1
+Be careful. There are eight cervical nerves, but only seven cervical vertebrae. >> H Cervical (8 nerve pairs) && N@"eight" Trap: *8* cervical nerves, *7* cervical vertebrae
+The cord is thicker in two places, for the arms and for the legs. >> N *2* enlargements: arms (C4 to T1), legs (L1 to S3)
+@fig N6e | Behind you feel, in front you move
+The dorsal root, behind, brings the sensation in. >> H Dorsal root (sensory) && W #1278ac .19,.585 .29,.565 .35,.45 .42,.31 .48,.275 .53,.3 .565,.42 && N *Dorsal* root: sensory
+Its cell bodies are in a small swelling, the ganglion. >> H Dorsal root ganglion && O@"swelling" .35,.45,.04,.09
+The ventral root, in front, takes the order out, to the muscles. >> H Ventral root (motor) && W #c2255c .565,.53 .55,.62 .51,.7 .46,.735 .39,.71 .32,.65 .25,.635 .16,.655 && N *Ventral* root: motor
+@fig N6d | The grey butterfly
+Cut the cord. The grey matter is in the center, like a butterfly. The white matter is around it. >> O@"butterfly" .515,.44,.2,.27 && N Cord: grey *inside*, white *outside*
+The brain is the opposite.
+The back wings feel. >> H Posterior horn && N *Posterior* horn: sensory
+The front wings move the muscles. They are thick. >> H Anterior horn && N *Anterior* horn: motor
+And the small wing on the side is for the autonomic system. >> H Lateral horn && N *Lateral* horn: autonomic
+@fig N6b cut c=.34,.44,1,.92 | Three wrappings
+On the cord, the pia. Then the arachnoid. Then the dura, outside. >> H Pia mater;Arachnoid mater;Dura mater
+Outside the dura, you find fat and veins. It is the epidural space, for a birth without pain. >> N@"epidural" *Epidural* space: fat and veins
+Under the arachnoid, you find the fluid. Your needle stops here. >> N@"fluid" *Subarachnoid* space: the CSF
+@list | Something presses on the cord
+A tumour, a disc, or a broken bone can press on the cord. >> + A tumour, a disc, a *broken bone*
+You find signs at the level of the lesion, and signs below it. >> + Signs *at* the level, and *below* it
+Call the neurosurgeon now, not tomorrow. >> x Cord compression = *emergency* | call the neurosurgeon now
+@quiz
+In an adult, where does the spinal cord end? >> ? Adult: where does the spinal cord *end*?
+Between L1 and L2. S1 is the fetus, and L3 is the birth. >> = Disc *L1/L2*. (S1 = fetus, L3 = birth)
+@recap
+Keep three things. The adult cord ends between L1 and L2, so the needle goes under L3. >> +@.3 Ends at *L1/L2*. The needle goes *below L3*
+Behind you feel, in front you move. >> + Behind: *sensory*. In front: *motor*
+And in the cord, the grey matter is inside. >> + Grey matter *inside*, white matter *outside*

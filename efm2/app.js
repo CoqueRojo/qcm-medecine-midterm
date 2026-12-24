@@ -685,18 +685,18 @@ const EFM2 = (() => {
     if (e.key === 'Escape') { closeFull(); e.preventDefault(); e.stopPropagation(); }
     else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const b = FS.o.querySelector(`[data-f="${e.key === 'ArrowRight' ? 1 : -1}"]`); if (b && !b.disabled) b.click(); e.preventDefault(); e.stopPropagation(); }
   }, true);
-  /* ---------- video lessons: one YouTube lesson per chapter, played inside the site (videos.js) ---------- */
+  /* ---------- video lessons: the short video made for the chapter (clips/), else a YouTube lesson; played inside the site (videos.js) ---------- */
   const VIDS = window.EFM2_VIDS || {};
   function chVids(mid, sid, ch) { return VIDS[mid + '-' + sid + '-' + ch] || []; }
   // youtube-nocookie: no YouTube cookie until the student presses play; enablejsapi lets the site pause it
   const ytSrc = id => 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
-  function ytPause(el) { const f = el && el.querySelector('iframe'); try { if (f) f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'); } catch (e) {} }
+  function ytPause(el) { const f = el && el.querySelector('iframe'), own = el && el.querySelector('.vframe video'); if (own) own.pause(); try { if (f) f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'); } catch (e) {} }
   // one player: the frame, the parts when the lesson has more than one video, its title and channel
   function vidPlayer(el, vids, k) {
     k = Math.max(0, Math.min(k || 0, vids.length - 1)); const v = vids[k];
-    el.innerHTML = `<div class="vplay"><div class="vframe"><iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    el.innerHTML = `<div class="vplay"><div class="vframe">${v.clip ? `<video src="clips/${esc(v.clip)}.mp4?v=${v.v}" poster="clips/${esc(v.clip)}.webp?v=${v.v}" controls playsinline preload="metadata" aria-label="${esc(v.t)}"></video>` : `<iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}</div>
       ${vids.length > 1 ? `<div class="vparts">${vids.map((x, j) => `<button class="vpart ${j === k ? 'on' : ''}" data-vk="${j}" title="${esc(x.t)}">Part ${j + 1}</button>`).join('')}</div>` : ''}
-      <p class="vt"><b>${esc(v.t)}</b><span>${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a></span></p></div>`;
+      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Short video of the whole chapter · ${v.min} min` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>`}</span></p></div>`;
     el.querySelectorAll('[data-vk]').forEach(b => b.onclick = () => vidPlayer(el, vids, +b.dataset.vk));
   }
   // the course next to the questions: a panel that stays open from one question to the next.
@@ -855,7 +855,7 @@ const EFM2 = (() => {
         <button class="pass ${st.u ? 'on' : ''}" data-pass="u">${st.u ? '✓ Understood' : 'I understood this chapter'}</button>
       </section>
       ${pics.length ? `<section id="p" class="part"><h2 class="ph">Describe the picture</h2><p class="lead">${pics.length > 1 ? pics.length + ' real pictures' : 'One real picture'} of this chapter. Describe aloud what you see, in the order given, then open the answer.</p><div id="pbox"></div></section>` : ''}
-      ${svids.length ? `<section id="w" class="part"><h2 class="ph">Video lesson</h2><p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p><div id="vview"></div></section>` : ''}
+      ${svids.length ? `<section id="w" class="part"><h2 class="ph">Video lesson</h2><p class="lead">${svids[0].clip ? `The key ideas of the chapter in ${svids[0].min} minutes, with the pictures of the course: one idea at a time, the exam traps, and one question to answer.` : `A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win.`} You can also play it next to the questions with the Video button.</p><div id="vview"></div></section>` : ''}
       ${sdecks.length ? `<section id="v" class="part"><h2 class="ph">${book ? 'Course booklet' : 'Course slides'}</h2><p class="lead">${book ? "The prof's booklet, page by page, opened at this chapter. Use the arrows, swipe, or the slider." : "The prof's lecture, slide by slide. Use the arrows, swipe, or the slider. You can also open it on Drive or download it."}</p><div id="sview"></div></section>` : ''}
       ${book && !radar.length && !cq.length ? '' : `<section id="x" class="part"><h2 class="ph">Exam radar</h2>
         <p class="lead">What the profs' papers asked on this chapter, most asked first. The bar is the number of past questions on that point.</p>
@@ -3525,7 +3525,7 @@ service cloud.firestore {
     if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
     navigator.serviceWorker.register('sw.js?v=' + (window.EFM2_V || '0')).then(() => navigator.serviceWorker.ready).then(reg => {
       // the files of this first visit were loaded before the worker: hand it their list (not the slides: they stay as they are opened)
-      const urls = performance.getEntriesByType('resource').map(r => r.name).filter(u => u.startsWith(location.origin) && !/\/(?:slides|labels)\/.*\.webp/.test(u));
+      const urls = performance.getEntriesByType('resource').map(r => r.name).filter(u => u.startsWith(location.origin) && !/\/(?:slides|labels)\/.*\.webp|\/clips\//.test(u));
       if (reg.active) reg.active.postMessage({ t: 'keep', urls: [location.href.split('#')[0]].concat(urls) });
     }).catch(() => { });
     addEventListener('beforeinstallprompt', e => { e.preventDefault(); _install = e; if (location.hash.startsWith('#/stats')) route(); });

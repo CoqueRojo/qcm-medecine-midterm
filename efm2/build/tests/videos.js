@@ -21,17 +21,28 @@ const shots = process.argv[2];
     await p.route('**fonts.g**', r => r.abort());
     await p.route('**youtube**', r => r.fulfill({ contentType: 'text/html', body: '<body style="margin:0;background:#222;color:#fff;font:20px sans-serif;display:grid;place-items:center;height:100vh">YouTube video</body>' }));
     await p.goto(URL); await p.waitForTimeout(400); await p.click('#gsign'); await p.waitForTimeout(500);
-    // summary: the Video part
-    await p.goto(URL + '#/s3/anat3/neuro/summary/N4'); await p.waitForTimeout(900);
+    // our short video of the chapter (clips/): in the summary of each part, next to the questions; no YouTube there
+    await p.goto(URL + '#/s3/anat3/neuro/summary/N2b'); await p.waitForTimeout(900);
+    const clip = await p.evaluate(() => { const v = document.querySelector('#w #vview video'); return v ? { src: v.getAttribute('src'), poster: v.getAttribute('poster'), yt: !!document.querySelector('#w iframe'), lead: document.querySelector('#w .lead').textContent, w: v.getBoundingClientRect().width } : null; });
+    check(n + ': short video in the summary, no YouTube', !!clip && /^clips\/anat3-neuro-N2\.mp4\?v=/.test(clip.src) && !clip.yt && clip.w > 250, clip && clip.src);
+    check(n + ': the short video loads and moves', await p.evaluate(async () => { const v = document.querySelector('#w video'); v.muted = true; if (!v.canPlayType('video/mp4; codecs="avc1.64002a"')) return (await fetch(v.src, { headers: { Range: 'bytes=0-99' } })).ok && (await fetch(v.poster)).ok; await v.play(); await new Promise(r => setTimeout(r, 900)); return v.currentTime > .2 && v.videoWidth === 1920; }));
+    if (shots) { await p.evaluate(() => document.getElementById('w').scrollIntoView()); await p.waitForTimeout(200); await p.screenshot({ path: `${shots}/clip-${n.replace(/ /g, '_')}.png` }); }
+    await p.goto(URL + '#/s3/anat3/neuro/exam/N1'); await p.waitForTimeout(600);
+    await p.click('[data-go=practice]'); await p.waitForTimeout(600); await p.click('[data-vid]'); await p.waitForTimeout(400);
+    check(n + ': short video next to the questions', /^clips\/anat3-neuro-N1\.mp4/.test(await p.getAttribute('#course .vframe video', 'src') || ''));
+    if (shots) await p.screenshot({ path: `${shots}/clipq-${n.replace(/ /g, '_')}.png` });
+    await p.click('#course [data-close]'); await p.waitForTimeout(200);
+    // a chapter with YouTube lessons in several parts
+    await p.goto(URL + '#/s3/sem1/end/summary/E2'); await p.waitForTimeout(900);
     check(n + ': summary has a Video part', await p.isVisible('#w #vview iframe'));
-    check(n + ': 3 parts for the brainstem', (await p.$$('#w .vpart')).length === 3);
+    check(n + ': 2 parts for the thyroid', (await p.$$('#w .vpart')).length === 2);
     const src0 = await p.getAttribute('#w iframe', 'src');
     await p.click('#w .vpart[data-vk="1"]'); await p.waitForTimeout(200);
     const src1 = await p.getAttribute('#w iframe', 'src');
-    check(n + ': part 2 loads another video', src1 !== src0 && /youtube-nocookie\.com\/embed\/Xi9_WRVoynM/.test(src1), src1);
+    check(n + ': part 2 loads another video', src1 !== src0 && /youtube-nocookie\.com\/embed\/hLNXJWLsjAE/.test(src1), src1);
     if (shots) { await p.evaluate(() => document.getElementById('w').scrollIntoView()); await p.waitForTimeout(200); await p.screenshot({ path: `${shots}/sum-${n.replace(/ /g, '_')}.png` }); }
     // questions: the Video button
-    await p.goto(URL + '#/s3/anat3/neuro/exam/N4'); await p.waitForTimeout(600);
+    await p.goto(URL + '#/s3/sem1/end/exam/E2'); await p.waitForTimeout(600);
     await p.click('[data-go=practice]'); await p.waitForTimeout(600);
     check(n + ': Video button on the question', await p.isVisible('[data-vid]'));
     await p.click('[data-vid]'); await p.waitForTimeout(500);

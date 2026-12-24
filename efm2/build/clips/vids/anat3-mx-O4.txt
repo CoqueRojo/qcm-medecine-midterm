@@ -1,0 +1,37 @@
+!title: The eye: muscles and visual path
+!sub: Anatomy 3 · Maxillofacial
+!ac: #1278ac
+@open O4b
+A patient walks up the stairs. No problem. >> T@"up" *Up* the stairs: no problem
+But on the way down, every step is double. >> T *Down* the stairs: every step is double
+One small nerve is lost. Let's find it. >> T TITLE
+@fig O4b | Six strings and a curtain
+Six muscles move the eye, like the strings of a puppet. >> N@"Six" *6* muscles move the eye
+A seventh one lifts the eyelid, the levator. >> H Levator palpebrae superioris && N@"lifts" The *levator* lifts the eyelid
+Four are straight. Superior, inferior, medial, and lateral rectus. >> H@"superior" Superior rectus && H@"inferior" Inferior rectus && H@"medial" Medial rectus && H@"lateral" Lateral rectus && N@"straight" 4 *rectus*: straight
+Two are oblique. They pull from the front. >> H@"oblique" Superior oblique && H@"oblique" Inferior oblique && N@"oblique" 2 *obliques*: from the front
+@fig O4a cut c=.572,.02,.992,1 mask=.565,.05,.608,.55 | The right eye, seen from the front
+The medial rectus pulls the eye in, toward the nose. The lateral rectus pulls it out. >> H@"medial" Medial rectus && H@"lateral" Lateral rectus && N@"medial" *Medial*: in. *Lateral*: out
+Now the trap. The superior oblique pulls the eye down. >> H Superior oblique && N *Superior* oblique: down
+And the inferior oblique pulls it up. The opposite of their names. >> H Inferior oblique && N *Inferior* oblique: up
+@big
+Three nerves, and one formula. {LR6, SO4|L R six, S O four}, all the rest three. >> T@"formula" *LR6*, *SO4*, all the rest *3* | lateral rectus: VI · superior oblique: IV
+@draw palsy | When a nerve is lost (right eye)
+The sixth is lost. The medial rectus pulls alone. So the eye turns in. >> 1
+The fourth is lost. The eye does not go down well. So the patient sees double on the stairs. >> 2
+The third is lost. Only two muscles still pull. The eye goes down and out, the eyelid falls, and the pupil is large. >> 3
+@fig O4e cut c=.015,.02,.985,.985 | The road of the image
+The image goes from the retina to the optic nerve, and then to the chiasm. >> H@"retina" Retina && H@"nerve" Optic nerve && H@"chiasm" Optic chiasma
+There, the nasal fibers cross. The temporal fibers do not. >> O@"cross" .5,.29,.05,.05 && N@"nasal" *Nasal* fibers cross
+Then the tract, the lateral geniculate body, the radiation, and the visual cortex. >> H@"tract" Optic tract && H@"geniculate" Lateral geniculate body && H@"radiation" Optic radiation && H@"cortex" Visual cortex
+@draw fields | Cut the road
+Cut one optic nerve, and one eye is blind. >> 1
+A tumour of the pituitary presses on the chiasm. The two outer sides are lost. >> 2
+Cut behind the chiasm, on the right. The left half is lost, in both eyes. >> 3
+@quiz
+The eye is down and out, and the eyelid is closed. Which nerve is lost? >> ? The eye is *down and out*, the eyelid is *closed*. Which nerve?
+The third. The sixth and the fourth still pull. >> = The *third*: VI and IV still pull
+@recap
+Keep three things. The superior oblique pulls down, the inferior oblique pulls up. >> +@"superior" *Superior* oblique: down. *Inferior*: up
+{LR6, SO4|L R six, S O four}, all the rest three. >> + *LR6*, *SO4*, all the rest *3*
+And the chiasm takes the two outer halves of the vision. >> + *Chiasm*: the two outer halves are lost

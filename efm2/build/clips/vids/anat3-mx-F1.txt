@@ -1,0 +1,38 @@
+!title: The bones of the face
+!sub: Anatomy 3 · Maxillofacial
+!ac: #1c7c8c
+@open mx/f1_bones.jpg c=0,0,.635,1
+Put your hands on your face. Under your fingers, there are fourteen bones. >> T@"fourteen" *14 bones* under your fingers
+Which ones come in pairs, and which ones are alone? >> T Which ones are *in pairs*? Which ones are *alone*?
+Touch your face, and let's go. >> T TITLE
+@fig mx/f1_bones.jpg | Fourteen bones
+Six bones come in pairs. The maxilla, the zygomatic, the nasal, the lacrimal, the palatine, and the inferior concha. >> O@"maxilla" .45,.62,.065,.07 && O@"zygomatic" .13,.56,.065,.12 && O@"nasal" .322,.5,.035,.07 && O@"lacrimal" .257,.505,.022,.04 && N@"Six" *6 pairs*: maxilla, zygomatic, nasal, lacrimal, palatine, inferior concha
+Two are alone, because they sit on the midline. The mandible, and the vomer. >> O@"mandible" .32,.885,.2,.085 && N@"alone" *2 alone*: mandible and vomer
+The frontal bone belongs to the skull. Do not count it. >> O .32,.25,.2,.17 && N@"frontal" *Frontal*: not one of the 14
+@draw arch | The cheekbone and its bridge
+Slide your finger from the cheekbone to the ear. This thin bridge is the zygomatic arch. >> 1
+The zygomatic bone sends an arm backward. It is called the temporal process. >> 2
+The temporal bone sends an arm forward. It is called the zygomatic process. >> 3
+So each arm has the name of the bone that it goes to meet. >> 4
+@fig mx/f1_ethmoid.jpg | The hidden bone
+Between your eyes, there is the ethmoid. On top, it has a plate full of holes, for the nerves of smell. >> O@"plate" .24,.455,.045,.035 && N@"holes" *Cribriform plate*: smell
+A vertical plate goes down, in the middle. With the vomer and the cartilage, it makes the nasal septum. >> O@"vertical" .21,.76,.03,.16 && N@"vomer" *Septum*: ethmoid, vomer, cartilage
+On the sides, it gives the superior concha and the middle concha. But the inferior concha is a separate bone. >> O@"superior" .258,.61,.03,.05 && O@"middle" .262,.765,.03,.05 && N@"inferior" *Inferior concha*: a separate bone
+@fig mx/f1_mandible.jpg | The only bone that moves
+The mandible has a body, with the teeth, and two rami. >> O@"body" .66,.74,.2,.17 && O@"rami" .385,.42,.09,.25 && N@"body" *Body* + 2 *rami*
+Each ramus ends with two points. In front, the coronoid process. The temporalis pulls on it. >> O@"coronoid" .425,.11,.05,.13 && N@"coronoid" *Coronoid*: the temporalis
+Behind, the condyle, with a round head. >> O@"condyle" .195,.1,.075,.13 && N@"condyle" *Condyle*: the joint
+@fig mx/f1_tmj.jpg | Just in front of your ear
+Put a finger in front of your ear, and open your mouth. You feel the condyle move. >> O@"condyle" .53,.5,.15,.19 && N@"feel" The *condyle* moves
+It sits in a hollow of the temporal bone, the mandibular fossa. >> O@"hollow" .52,.27,.16,.09 && N@"fossa" In the *mandibular fossa*
+@list | A weak point on the side of the skull
+Four bones meet at the pterion. The frontal, the parietal, the temporal, and the sphenoid. >> +@"pterion" *Pterion*: 4 bones meet | frontal, parietal, temporal, sphenoid
+The bone is thin, and an artery runs just under it. >> + *Thin bone* | the middle meningeal artery is just under
+So a blow here can cause bleeding inside the skull. >> +@"blow" *A blow here* | bleeding inside the skull
+@quiz
+Which two bones make the zygomatic arch? >> ? Which *two bones* make the zygomatic arch?
+The zygomatic and the temporal. Not the maxilla. >> = The *zygomatic* and the *temporal*
+@recap
+Keep three things. Fourteen bones. Six pairs, plus the mandible and the vomer. >> +@"Fourteen" *14* = 6 pairs + mandible + vomer
+The arch is half zygomatic, half temporal. >> + *Arch*: half zygomatic, half temporal
+The inferior concha is a separate bone. The two others belong to the ethmoid. >> + *Inferior concha*: separate. The others: ethmoid

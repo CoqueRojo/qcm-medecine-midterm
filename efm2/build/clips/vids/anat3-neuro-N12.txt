@@ -1,0 +1,48 @@
+!title: The peripheral nerves
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #17805a
+@open N12h
+A patient bumps into doors, on the left and on the right. The eyes are healthy. >> T A patient bumps into doors, on *both* sides
+Where do you look? >> T *Where* do you look?
+Follow the cables, and you will find the answer. >> T TITLE
+@list | Twelve cranial nerves
+Three only feel. One, two, and eight. >> + *3* only feel | I, II, VIII
+Five only move. Three, four, six, eleven, and twelve. >> + *5* only move | III, IV, VI, XI, XII
+Four do both. Five, seven, nine, and ten. >> + *4* do both | V, VII, IX, X
+And four carry the parasympathetic. Three, seven, nine, and ten. >> +@"parasympathetic" *4* carry parasympathetic | III, VII, IX, X
+@fig N12g | The road of the light
+The light arrives on the retina, and the optic nerve takes the signal. >> H@"optic nerve" Optic nerve
+At the chiasm, only the nasal fibers cross. The others stay on their side. >> H@"chiasm" Optic chiasm && O@"chiasm" .49,.405,.06,.05 && N@"nasal" Chiasm: only the *nasal* fibers cross
+Then the optic tract, the lateral geniculate body, and the visual cortex. >> H Optic tract;Lateral geniculate body;Primary visual cortex
+So the right brain sees the left side of the world. >> N@"right" The right brain sees the *left* side
+@draw fields | Now, cut the cable
+Cut one optic nerve, and one eye is blind. >> 1
+A tumour of the pituitary presses on the chiasm. The two outer sides are lost. >> 2
+Cut behind the chiasm, on the right. The left half is lost, in both eyes. >> 3
+@fig N12k | Three nerves move the eye
+The sixth nerve turns the eye out. >> H Abducens nerve (CN VI) && N *VI*: turns the eye out
+The fourth turns it down and in. >> H Trochlear nerve (CN IV) && N *IV*: down and in
+And the third does all the rest. It also opens the eyelid. >> H Oculomotor nerve (CN III) && N *III*: all the rest, and it opens the eyelid
+@fig N12m | The face
+The fifth nerve feels the face. It has three branches, and each one has its own hole. >> N@"fifth" *V* feels the face
+The ophthalmic, by the superior orbital fissure. >> H Ophthalmic n. && N *V1*: superior orbital fissure
+The maxillary, by the foramen rotundum. >> H Maxillary n. && N *V2*: foramen rotundum
+The mandibular, by the foramen ovale. It also moves the muscles for chewing. >> H Mandibular n. && N *V3*: foramen ovale, and chewing
+And the seventh nerve moves the face. >> N *VII* moves the face
+@fig N12d | The junction boxes
+The nerves of the limbs mix in networks. They are the plexuses. >> N@"plexuses" *Plexus* = junction box
+The cervical plexus gives the phrenic nerve. C three, four, five, keeps the diaphragm alive. >> H Cervical plexus;Phrenic nerve && N@"C three" *Phrenic*: C3, C4, C5, the diaphragm
+The brachial plexus is for the arm. >> H Brachial plexus && N@"arm" *Brachial*, C5 to T1: the arm
+The lumbar plexus gives the femoral nerve. The sacral plexus gives the sciatic, the largest nerve of the body. >> H Lumbar plexus;Sacral plexus && N@"femoral" *Lumbar*: femoral. *Sacral*: sciatic
+@vs Action or rest | Sympathetic | Parasympathetic
+The sympathetic is for action. The heart goes fast, and the pupils open. >> L@"action" *action*: fast heart, open pupils
+It leaves the cord from T1 to L2. At the organ, it uses noradrenaline. >> L@"leaves" from *T1 to L2* && L@"noradrenaline" *noradrenaline* at the organ
+The parasympathetic is for rest. The heart slows down, and the gut works. >> R@"rest" *rest*: slow heart, the gut works
+It leaves from both ends, four cranial nerves, and S2 to S4. At the organ, it uses acetylcholine. >> R@"four" from *III, VII, IX, X* and *S2 to S4* && R@"acetylcholine" *acetylcholine* at the organ
+@quiz
+Our patient bumps into doors on both sides. Where is the problem? >> ? Bumps into doors on *both* sides. Where is the problem?
+At the chiasm. Think of a tumour of the pituitary gland. >> = At the *chiasm*: think of a pituitary tumour
+@recap
+Keep three things. A lesion of the chiasm takes the two outer sides. >> +@"chiasm" *Chiasm*: the two outer sides are lost
+Six out, four down and in, three all the rest. >> + *VI* out, *IV* down and in, *III* all the rest
+Sympathetic, T1 to L2. Parasympathetic, both ends. >> + Sympathetic: *T1 to L2*. Parasympathetic: *both ends*

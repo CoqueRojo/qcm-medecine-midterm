@@ -1,0 +1,40 @@
+!title: The ventricles and the CSF
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #1278ac
+@open N7e
+Your brain is heavy, more than one kilo. But you do not feel it, because it floats. >> T Why don't you feel the *weight* of your brain?
+Follow one drop of this water, from the factory to the drain, and you know the chapter. >> T TITLE
+@fig N7a | The road of the drop
+The factory is the choroid plexus, inside the ventricles. >> H Choroid Plexus && N Factory: the *choroid plexus*
+Our drop starts in a lateral ventricle. There is one on each side. >> H Right Lateral Ventricle && N 2 *lateral* ventricles
+It passes a small door, the foramen of Monro, and it enters the third ventricle. >> H@"Monro" Interventricular Foramen && H@"third" Third Ventricle && N *Monro*: lateral to 3rd
+Then, a thin pipe in the midbrain, the aqueduct. It is very narrow, so it is often the place that blocks. >> H Cerebral Aqueduct && N *Aqueduct*: 3rd to 4th, often blocked
+At the end of the pipe, the fourth ventricle, in front of the cerebellum. >> H Fourth Ventricle
+And now, the exits. Magendie in the middle, and Luschka on the sides. >> H@"Magendie" Median Aperture && H@"Luschka" Lateral Aperture && N *M*agendie: *m*iddle. *L*uschka: *l*ateral
+@fig N7e | Again, in one go
+So, the drop leaves the lateral ventricle by Monro. It goes down the aqueduct, and it leaves the fourth ventricle by Magendie. >> W #e8272c .46,.36 .38,.38 .37,.44 .405,.49 .46,.5 .5,.545 .535,.63 .565,.7 .6,.765
+Then it flows around the brain, in the subarachnoid space. >> W #e8272c .6,.765 .66,.765 .73,.7 .78,.6 .805,.5 .785,.37 .74,.25 .685,.17 && N@"subarachnoid" Around the brain: *subarachnoid* space
+@fig N7j c=.2,0,1,.86 | The drain
+At the top of the head, small buds push into a big vein. They are the arachnoid granulations. >> H@"granulations" Arachnoid granulation villi && O@"buds" .455,.31,.028,.06 && O@"buds" .545,.33,.028,.06 && N@"granulations" Drain: *arachnoid granulations*
+The fluid goes back to the blood here, in the superior sagittal sinus. >> H Superior sagittal sinus && N Into the *superior sagittal sinus*
+Exams love to exchange the two. The plexus makes the fluid. The granulations take it back. >> N@"plexus" Plexus *makes*, granulations *take back*
+@list | The numbers
+You have one hundred and fifty milliliters of fluid. >> + *150 ml* | present at one time
+But you make five hundred every day. >> + *500 ml* | made every day
+So it is new again, four to five times a day. The factory never stops. >> + New again *4 to 5 times* a day | the factory never stops
+@fig N7b | When a pipe is blocked
+The aqueduct is blocked. But the factory does not know it. >> H Aqueduct of midbrain && O .395,.6,.035,.05 && N Aqueduct *blocked*
+The water rises in the tanks before the block, and it presses on the brain. It is hydrocephalus. >> H@"tanks" Lateral ventricle && H@"tanks" Third ventricle && O .395,.6,.035,.05 && N@"hydrocephalus" *Hydrocephalus*: too much water
+@vs Two types | Non-communicating | Communicating
+If the road is blocked inside, often at the aqueduct, it is non-communicating. >> L the road is *blocked* inside && L@"aqueduct" often at the *aqueduct*
+If the road is open, but the drain works badly, it is communicating. >> R the road is *open* && R@"drain" the *drain* works badly, or too much is made
+@list | How to help
+A tube can take the fluid from the ventricle to the belly. It is a shunt. >> y@"tube" The *shunt* | a tube from the ventricle to the belly
+Or the surgeon makes a small hole in the floor of the third ventricle. The water goes around the block. >> y@"hole" A *new door* | a hole in the floor of the 3rd ventricle
+@quiz
+A baby has a blocked aqueduct. Which ventricles become big? >> ? The *aqueduct* is blocked. Which ventricles become big?
+The two lateral, and the third. All the tanks before the block. >> = The 2 *lateral* and the *3rd*: all the tanks before the block
+@recap
+Keep three things. Lateral, Monro, third, aqueduct, fourth, Magendie and Luschka. >> +@"Lateral" Monro, *aqueduct*, Magendie and Luschka
+The plexus makes it, the granulations take it back. >> + *Plexus* makes, *granulations* take back
+And a blocked aqueduct gives a non-communicating hydrocephalus. >> + Blocked aqueduct: *non-communicating* hydrocephalus

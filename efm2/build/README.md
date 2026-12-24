@@ -57,6 +57,17 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - `gloss.js` finds the word under the pointer without adding any tag to the page. It knows plurals and US / UK spelling; other forms are written as extra keys. A key with capitals must be written with them in the text (ACTH, Graves). The longest term wins ("acute kidney injury"), so a double meaning is solved with a longer key ("cone shaped", "Cushing triad").
 - Test: `tests/gloss.js`.
 
+# Short videos, one per big chapter (24 December 2026)
+
+SAM asked for our own short videos (one for a whole chapter, not one per part) in place of the YouTube ones. When a chapter has a clip, the `#w` part of its summary and the "Video" panel beside the questions show the clip; the YouTube lines stay in `picks.tsv` and still serve the chapters without a clip.
+- Files: `clips/<module>-<part>-<chapter>.mp4` (1080p, 60 frames per second, H.264 + AAC, about 9 to 16 MB) and a `.webp` poster. The service worker never handles nor keeps `/clips/` (a video player asks for byte ranges). GitHub Pages limits the site to 1 GB: check the total before adding a subject.
+- `build/clips/publish.py <work folder> <key>…` copies a finished clip here, writes `build/videos/clips.tsv` and rebuilds `videos.js`. Test: `build/tests/videos.js`.
+- Making a clip: `build/clips/setup.sh <work folder>`, put the two Kokoro files there, `pip install kokoro-onnx misaki[en] sherpa-onnx soundfile`, then in the work folder:
+  1. `vids/<key>.txt` is the script: one sentence per line, `>>` then what happens on the picture. Scenes: `@open`, `@fig <figure of build/labels or mx/file> | title`, `@list`, `@vs`, `@draw <function of src/draws.js>`, `@big`, `@quiz`, `@recap`. Actions: `H` lights a printed label, `O x,y,rx,ry` a ring, `W` a way drawn on the picture, `N` a note, `Z x,y,w,h` a view by hand, `F` the full view; `X@"word"` starts when the voice says the word. Facts come from the summaries only.
+  2. `python make.py --dry vids/<key>.txt` then `./look1.sh <key>`: one still per sentence in `out/st/<key>.jpg`, and `{}` when no text overlaps. Look at every picture.
+  3. `python make.py vids/<key>.txt` (voice, one file per sentence, only changed sentences are spoken again), `python listen.py <key>` reads the voice back and prints the sentences that sound different.
+  4. `./queue.sh <key>…` records (`film.js`, `enc.js`), reads the finished file again and compares every frame with the drawing at that time, then `flash.py` looks for single wrong frames. The first sample stuttered because several writers sent frames to ffmpeg out of order: keep the single writer.
+
 # Label the diagrams (December 2026)
 
 `#/lab/<module>[/<part>|/<part>-<chapter>|/<diagram>]`, `label.js`. The figures of the lectures (cropped from the PDFs in high resolution), their printed labels covered by numbered boxes. Name them from the word bank or from memory, then the covers lift. Each figure's last and best score are in `S.lab` (merged entry by entry between devices, dropped by a reset). Anatomy 3 only for now: 174 figures, 1,902 labels.

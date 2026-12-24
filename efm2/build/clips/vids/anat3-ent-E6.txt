@@ -1,0 +1,36 @@
+!title: The larynx: muscles, nerves and voice
+!sub: Anatomy 3 · ENT
+!ac: #b3372f
+@open E6b
+There is a door at the entrance of your lungs. Many guards close it. >> T@"Many" A door to your lungs. *Many* guards close it.
+Only one guard opens it. If you lose this guard, you cannot breathe. >> T Only *one* guard opens it
+Learn the name of this guard. >> T TITLE
+@draw glottis | The two vocal cords, seen from above
+This door is the glottis, the space between the two vocal cords. >> 1
+One muscle opens it. The posterior cricoarytenoid. >> 2
+Several muscles close it. The lateral cricoarytenoid, the arytenoid, and the thyroarytenoid. >> 3
+And one muscle stretches the cords, for the high notes. The cricothyroid. >> 4
+@fig E6b | The guard who opens
+Here it is, on the back of the cricoid. The posterior cricoarytenoid. The only one that opens. >> H@"posterior" Posterior cricoarytenoid && N@"only" *Posterior cricoarytenoid*: the only opener
+@fig E6a | The one who is different
+And here is the cricothyroid. It is the only one outside the larynx, and the only one that stretches. >> H@"cricothyroid" Cricothyroid && N@"outside" *Cricothyroid*: outside, it stretches
+It also has its own nerve. So if a question says except, think of the cricothyroid. >> H Cricothyroid && N@"own" It has its *own* nerve
+@fig E6f | The nerves come from the vagus
+The internal branch of the superior laryngeal nerve feels everything above the cords. >> H Internal branch && N@"feels" *Internal* branch: feels above the cords
+The external branch moves only the cricothyroid. >> H External branch;Cricothyroid m && N *External* branch: the cricothyroid
+The recurrent nerve moves all the other muscles, and it feels below the cords. >> H Recurrent laryngeal n. && N *Recurrent*: all the others, feels below
+@draw nerves | When the recurrent nerve is cut
+One nerve is cut. One cord stops, near the middle. The voice is hoarse. But the other cord can come to meet it. >> 1
+Both nerves are cut. Both cords stop near the middle. The door is almost closed. It is an emergency. >> 2
+@fig E6c | Three floors
+The middle floor is the glottis, with the vocal folds. >> Z 0,.36,1,.64 && H Vocal fold && N *Glottis*: the vocal cords
+Above it, the supraglottis, with the false cords, and a small pocket, the ventricle. >> Z 0,.36,1,.64 && H Vestibular fold;Ventricle of larynx && N *Supraglottis*: false cords, ventricle
+Below it, the infraglottis, inside the ring of the cricoid. >> Z 0,.36,1,.64 && H Infraglottic cavity && N *Infraglottis*: inside the cricoid
+This ring cannot get larger. So in a small child, a little swelling can close it. >> Z 0,.36,1,.64 && N@"child" In a child, *swelling* is dangerous
+@quiz
+The right recurrent nerve is cut. Which muscle still works on the right? >> ? The right *recurrent* nerve is cut. Which muscle still works on the right?
+The cricothyroid. Its nerve is the external branch of the superior laryngeal nerve. >> = The *cricothyroid*: it has another nerve
+@recap
+Keep three things. Only the posterior cricoarytenoid opens the glottis. >> +@"posterior" *Posterior cricoarytenoid*: the only opener
+All the muscles by the recurrent nerve, except the cricothyroid. >> + *Recurrent* nerve: all, except the cricothyroid
+And two recurrent nerves cut is an emergency. >> + *2* recurrent nerves cut = emergency

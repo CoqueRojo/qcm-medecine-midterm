@@ -1,0 +1,32 @@
+!title: The bony orbit
+!sub: Anatomy 3 · Maxillofacial
+!ac: #8a5a14
+@open mx/o1_walls.jpg c=.235,.12,.722,.815
+Your eye sits in a cone of bone. The opening is in front, and the tip is behind, near the brain. >> T@"cone" Your eye sits in a *cone of bone*
+What are the walls made of? And what passes in the holes? >> T@"walls" The *walls*? The *holes*?
+Four walls, and three doors. >> T TITLE
+@fig mx/o1_axes.jpg | Two cones that open outward
+The eyes look straight ahead. But the orbits do not. They open outward. >> N@"straight" The *eyes* look straight ahead && N@"outward" The *orbits* open outward
+The medial walls are parallel. The lateral walls make an angle of 90 degrees. >> O@"90" .5,.935,.08,.05 && N@"medial" Medial walls: *parallel* && N@"lateral" Lateral walls: *90°*
+@fig mx/o1_scheme.jpg | Seven bones, four walls
+The roof is the frontal bone, and behind, the lesser wing of the sphenoid. >> O .46,.29,.17,.08 && N *Roof*: frontal + lesser wing
+The floor is mostly the maxilla. Under it, there is the maxillary sinus. >> O .47,.71,.17,.075 && N *Floor*: maxilla, above the sinus
+The lateral wall is the zygomatic, and the greater wing. It is the strongest. >> O .295,.5,.075,.18 && N *Lateral*: zygomatic + greater wing. Strongest
+The medial wall has four pieces. The maxilla, the lacrimal, the ethmoid, and the sphenoid. The ethmoid is as thin as paper. >> O .625,.48,.09,.18 && N *Medial*: maxilla, lacrimal, ethmoid, sphenoid. Thinnest
+@list | The classic trap: two wings
+The lesser wing is in the roof. >> + *Lesser* wing | roof
+The greater wing is in the lateral wall. >> + *Greater* wing | lateral wall
+It is never in the medial wall. >> x@"never" Greater wing in the medial wall | never
+@fig mx/o1_walls.jpg cut c=.235,.12,.722,.815 | Three doors at the back
+The first door is round. It is the optic canal. The optic nerve passes there, with the ophthalmic artery. >> O@"round" .573,.375,.022,.032 && N@"optic" *Optic canal*: nerve II + ophthalmic artery
+The second is a slit, the superior orbital fissure. The third, the fourth, and the sixth nerves pass there, with the first branch of the fifth. >> O@"slit" .528,.395,.035,.09 && N@"superior" *Superior fissure*: III, IV, VI and V1
+The third is lower. It is the inferior orbital fissure. It has the second branch of the fifth. >> O@"lower" .47,.537,.055,.035 && N@"inferior" *Inferior fissure*: V2
+@big
+First branch, upper slit. Second branch, lower slit. >> T *V1*: the upper slit | *V2*: the lower slit
+@quiz
+Does the optic nerve pass in the superior orbital fissure? >> ? Does the *optic nerve* pass in the superior orbital fissure?
+No. It has its own canal. >> = *No*. It has its own canal
+@recap
+Keep three things. Seven bones. Three from the skull, and four from the face. >> +@"Seven" *7 bones*: 3 of the skull, 4 of the face
+The lateral wall is the strongest. The medial wall is the thinnest. >> + *Lateral*: strongest. *Medial*: thinnest
+The superior fissure has the nerves that move the eye. The second nerve has its own canal. >> + *Superior fissure*: III, IV, VI, V1. Not II

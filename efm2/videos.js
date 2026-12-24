@@ -1,17 +1,17 @@
-// Video lessons: one YouTube lesson per chapter (several = its parts). Built by build/videos/build.py from picks.tsv.
+// Video lessons: our short video of the chapter (clip), or a YouTube lesson (several = its parts). Built by build/videos/build.py from clips.tsv and picks.tsv.
 window.EFM2_VIDS = {
-"anat3-neuro-N2a":[{"id":"2LzZMWGQe1k","t":"Cerebral Cortex Anatomy & Function: Overview","by":"Ninja Nerd"}],
-"anat3-neuro-N2c":[{"id":"hxvep2Y8ShI","t":"Basal Ganglia Anatomy & Function | Direct & Indirect Pathways","by":"Ninja Nerd"}],
+"anat3-neuro-N2a":[{"clip":"anat3-neuro-N2","v":"cc44e2ca","min":3,"t":"The cerebrum"}],
+"anat3-neuro-N2c":[{"clip":"anat3-neuro-N2","v":"cc44e2ca","min":3,"t":"The cerebrum"}],
 "anat3-neuro-N5":[{"id":"NVsrexn3pT8","t":"Cerebellum Anatomy & Function","by":"Ninja Nerd"}],
 "anat3-neuro-N6":[{"id":"6XtPzcXAqBc","t":"Gross Anatomy of the Spinal Cord and Spinal Nerves","by":"Ninja Nerd"}],
 "anat3-neuro-N9":[{"id":"6VMiKeAvvTY","t":"Circle of Willis Circulation","by":"Ninja Nerd"}],
 "anat3-neuro-N10a":[{"id":"zKA8iaxfEww","t":"Descending Tracts: Corticospinal Tract","by":"Ninja Nerd"}],
-"anat3-neuro-N1":[{"id":"bhg_VmlbpAA","t":"Brain Embryology: Neural Tube to Primary Brain Vesicles | Animated Embryology Series (Part 2.1)","by":"Kaleab Afework"}],
-"anat3-neuro-N3":[{"id":"3dGIYqePQOM","t":"Diencephalon Anatomy (Thalamus, Epithalamus, Subthalamus, Metathalamus, Hypothalamus)","by":"Taim Talks Med"}],
-"anat3-neuro-N4":[{"id":"-3Pj5sNqf-Y","t":"Midbrain Anatomy & Function","by":"Ninja Nerd"},{"id":"Xi9_WRVoynM","t":"Pons Anatomy & Function","by":"Ninja Nerd"},{"id":"fMF04LiaLFY","t":"Medulla Anatomy & Function","by":"Ninja Nerd"}],
+"anat3-neuro-N1":[{"clip":"anat3-neuro-N1","v":"4e298884","min":2,"t":"Introduction and embryology"}],
+"anat3-neuro-N3":[{"clip":"anat3-neuro-N3","v":"ce271e71","min":2,"t":"The diencephalon"}],
+"anat3-neuro-N4":[{"clip":"anat3-neuro-N4","v":"17e673a8","min":2,"t":"The brainstem"}],
 "anat3-neuro-N10b":[{"id":"ZsFVAmCaCkU","t":"Descending Tracts: Overview","by":"Ninja Nerd"}],
 "anat3-neuro-N11":[{"id":"MRl9akfrGQ4","t":"Ascending Tracts | Dorsal Column: Medial Lemniscus Pathway","by":"Ninja Nerd"},{"id":"Xy2J_zzRjDI","t":"Ascending Tracts | Spinothalamic Tract","by":"Ninja Nerd"},{"id":"6gqJMcNpNgA","t":"Ascending Tracts | Spinocerebellar Tract","by":"Ninja Nerd"}],
-"anat3-neuro-N2b":[{"id":"84y05tkjDqM","t":"Internal Cerebrum (Association, Commissural, Projection Fibers, Basal Ganglion)","by":"Taim Talks Med"}],
+"anat3-neuro-N2b":[{"clip":"anat3-neuro-N2","v":"cc44e2ca","min":3,"t":"The cerebrum"}],
 "anat3-ent-E1":[{"id":"ldkPHO9Ubks","t":"Anatomy of the thyroid and parathyroid glands","by":"Kenhub"}],
 "anat3-ent-E2":[{"id":"P-5FpxkX5mo","t":"External Ear | Anatomy Tutorial","by":"AnatomyZone"}],
 "anat3-ent-E3":[{"id":"-OuFKmZSZoY","t":"Anatomy - Middle Ear","by":"Armando Hasudungan"}],
@@ -147,5 +147,6 @@ window.EFM2_VIDS = {
 "hist-art-A1":[{"id":"ubEadhXWwV4","t":"How art can help you analyze (Amy E. Herman)","by":"TED-Ed"}],
 "hist-art-A2":[{"id":"24kHX2HtU3o","t":"Honoring the stories of illness (Dr. Rita Charon)","by":"TEDx Talks"}],
 "hist-art-A3":[{"id":"Fq5GLhMWx2g","t":"How Listening Could Revolutionize Healthcare (Beth Krause)","by":"TEDx Talks"},{"id":"qx6KK-eT4qw","t":"Between music and medicine (Robert Gupta)","by":"TED"}],
-"hist-art-A4":[{"id":"erfgEHHfFkU","t":"The 4 domains of emotional intelligence (Daniel Goleman)","by":"Big Think"}]
+"hist-art-A4":[{"id":"erfgEHHfFkU","t":"The 4 domains of emotional intelligence (Daniel Goleman)","by":"Big Think"}],
+"anat3-neuro-N2":[{"clip":"anat3-neuro-N2","v":"cc44e2ca","min":3,"t":"The cerebrum"}]
 };

@@ -1,0 +1,37 @@
+!title: The motor pathways
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #b3372f
+@open N10ae
+Two patients. Both have a mouth that falls on one side. >> T Two patients. The *mouth* falls on one side.
+One has a stroke. The other one has a sick nerve. How do you know who is who? >> T A *stroke*, or a sick *nerve*?
+The motor pathways. >> T TITLE
+@fig N10ad | A general and a soldier
+You want to move your hand. Only two neurons do it.
+The first one is the general. It sits in the motor cortex. >> O@"motor" .6,.075,.12,.075 && N *General* = upper motor neuron, area 4
+The order goes down in the internal capsule, in its posterior limb. >> H Internal capsule && W #1278ac .58,.14 .575,.19 .56,.25 .525,.32 .505,.4 .5,.5 && N Internal *capsule*: posterior limb
+At the bottom of the medulla, ninety percent of the fibers cross. >> O@"cross" .47,.605,.05,.045 && W@"cross" #1278ac .5,.5 .49,.57 .455,.61 .435,.66 .43,.74 && N *90 %* cross at the bottom of the medulla
+So the left brain moves the right hand.
+The big lateral tract goes to the limbs. The small anterior tract goes to the trunk. >> H Lateral corticospinal tract;Anterior corticospinal tract && N@"limbs" *L*ateral tract = *l*imbs
+In the cord, the order meets the soldier, the lower motor neuron. And the soldier moves the muscle. >> H@"lower" Lower motor neurone && N@"soldier" *Soldier* = lower motor neuron, in the cord
+@vs General or soldier? | General lost (upper) | Soldier lost (lower)
+If you lose the general, nobody keeps the soldier calm. The muscle is stiff, the reflexes are strong, and the big toe goes up. >> L@"stiff" *stiff* muscle (spastic) && L@"reflexes" *strong* reflexes && L@"toe" big toe *up*: Babinski
+If you lose the soldier, nobody speaks to the muscle. It is soft, the reflexes are gone, and it becomes thin. >> R@"soft" *soft* muscle (flaccid) && R@"reflexes" *no* reflexes && R@"thin" thin muscle, small twitches
+@draw faces | Look at the forehead
+Now, our two patients. Ask them to raise the eyebrows. >> 1
+This one can do it. The forehead takes orders from the two sides of the brain. So the nerve is fine, and the lesion is in the brain. >> 2
+This one cannot do it, and the eye does not close. The lesion is in the nerve. >> 3
+@fig N10bd | The automatic system
+Another system is automatic. Tone, balance, posture. It is the extrapyramidal system. >> N@"automatic" *Extrapyramidal*: tone, balance, posture
+Three of its tracts stay on their side. They start here, in the vestibular nuclei, the reticular formation, and the olive. >> H@"vestibular" Lateral vestibular nucleus && H@"reticular" Reticular formation && H@"olive" Inferior olivary nucleus && N@"Three" *3* stay on their side
+And two tracts cross. The {rubrospinal|roobrospinal}, and the tectospinal. Both come from the midbrain. >> N@"two" *2* cross, from the midbrain: *rubrospinal, tectospinal*
+@draw scale | Parkinson's disease
+Inside the brain, two molecules are in balance. Dopamine, and acetylcholine. >> 1
+In Parkinson's disease, the substantia nigra dies. Dopamine goes down. >> 2
+And the patient is stiff, slow, and trembles. >> 3
+@quiz
+A weak leg. Strong reflexes. The big toe goes up. Who is lost? >> ? Weak leg, *strong* reflexes, big toe *up*. General or soldier?
+The general. It is the upper motor neuron. >> = The *general*: upper motor neuron
+@recap
+Keep three things. Ninety percent of the fibers cross at the bottom of the medulla. >> +@"Ninety" *90 %* cross at the bottom of the medulla
+General lost, everything goes up. Soldier lost, everything goes down. >> + General lost: all *up*. Soldier lost: all *down*
+And if the forehead still moves, think of the brain. >> + The forehead moves: the lesion is in the *brain*

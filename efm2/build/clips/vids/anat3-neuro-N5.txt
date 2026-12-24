@@ -1,0 +1,40 @@
+!title: The cerebellum
+!sub: Anatomy 3 · Neuroanatomy
+!ac: #5b4bb3
+@open N5a
+Close your eyes, and touch your nose. Who checked the speed and the direction? >> T Close your eyes, touch your *nose*. Who checked?
+The cerebellum. >> T TITLE
+@list steps | The quality office
+It works like a quality office. It receives the plan from the cortex. >> + The *plan* arrives | from the cortex
+It receives the report from the muscles and the joints. >> + The *report* arrives | from muscles and joints
+It compares them, and it sends a correction. >> + It compares, then *corrects*
+So it never decides to move. It is automatic. Tone, balance, coordination. >> x It never *decides* to move | automatic: tone, balance, coordination
+@fig N5a | From above
+Two hemispheres. And between them, the vermis, which means worm. >> H Cerebellar hemisphere;Vermis && N *Vermis* joins the two cerebellar hemispheres
+The primary fissure separates the anterior lobe from the posterior lobe. >> H Primary fissure;Anterior lobe;Posterior lobe && N *Primary fissure*: anterior / posterior lobe
+@fig N5c c=0,0,1,.95 | From the front
+In front and below, there is a third, very small lobe, the flocculonodular lobe. It is for balance. >> H Flocculonodular lobe && O .44,.42,.13,.13 && N *Flocculonodular* lobe: balance
+And here, the tonsil, just above the big hole of the skull. >> H Cerebellar tonsil && O .52,.77,.035,.12
+If the pressure in the skull rises, the tonsils are pushed down into the hole, and they press on the medulla. The patient can stop breathing. >> H Cerebellar tonsil && N *Tonsils* pushed down = the patient can stop breathing
+@fig N4c | Three bridges, six peduncles
+Three pairs of peduncles, so six in all. >> N 3 pairs = *6* peduncles
+The middle one is the biggest. It brings the plan, from the pons. >> H Middle Cerebellar Peduncle && N *Middle*: the plan comes in (pons)
+The inferior one brings the report, from the medulla. >> H Inferior Cerebellar Peduncle && N *Inferior*: the report comes in (medulla)
+The superior one is the way out, to the midbrain. >> H Superior Cerebellar Peduncle && N *Superior*: the correction goes out (midbrain)
+@list num | Inside: four nuclei on each side
+Deep in the white matter, there are four nuclei. From the outside to the middle. Dentate, emboliform, globose, fastigial. >> +@.52 *D*entate | the largest, the most lateral && +@.65 *E*mboliform && +@.77 *G*lobose && +@.88 *F*astigial | the closest to the midline
+You can say. Don't eat greasy food. >> y *D*on't *E*at *G*reasy *F*ood
+@fig N5g c=0,0,1,.56 | One way out
+In the cortex of the cerebellum, look for these big cells. They are the Purkinje cells. >> H Purkinje cell layer && O .42,.345,.05,.04
+Many cells talk here, but only the Purkinje cell goes out. And its message is always to inhibit. >> Z 0,.28,1,.65 && W #5b4bb3 .42,.36 .43,.55 .455,.7 .44,.78 .42,.87 && N *Purkinje* = the only output. It inhibits.
+@vs When it breaks | Cortex lesion | Cerebellum lesion
+A lesion of the motor cortex gives signs on the opposite side. >> L signs on the *opposite* side && L@.5 paralysis
+But a lesion of the cerebellum gives signs on the same side, because the path crosses twice. >> R signs on the *same* side && R@.6 the path crosses *twice*
+There is no paralysis. The hand misses the target. It is dysmetria. >> R no paralysis && R@.4 the hand misses: *dysmetria*
+@quiz
+The right hand misses the glass. Which side is the lesion of the cerebellum? >> ? The *right* hand misses the glass. Which side of the cerebellum?
+The right side. The same side. >> = The *right*: same side
+@recap
+Keep three things. The vermis joins the two cerebellar hemispheres. >> +@.35 *Vermis* joins the 2 cerebellar hemispheres
+The middle peduncle is the biggest, and the superior one is the way out. >> + Middle peduncle: *biggest*. Superior: *way out*
+And the signs are on the same side as the lesion. >> + Signs on the *same side* as the lesion

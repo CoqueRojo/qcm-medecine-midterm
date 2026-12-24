@@ -1,0 +1,37 @@
+!title: The eye: nerves and reflexes
+!sub: Anatomy 3 · Maxillofacial
+!ac: #7048a8
+@open O5c c=0,0,1,.97
+A doctor puts a light in your right eye, and looks at your left eye. >> T@"light" A light in the *right* eye. The doctor looks at the *left* eye.
+In ten seconds, this tests two nerves and the midbrain. >> T@"two" 2 *nerves* and the *midbrain*, in 10 seconds
+Here is how it works. >> T TITLE
+@draw reflex | The light reflex: a bell and two doors
+The light rings a bell. The signal goes in by the optic nerve, the second. >> 1
+It arrives in the midbrain. There, it goes to the two sides. >> 2
+So two doors open. The third nerve goes out on both sides, and both pupils become small. >> 3
+@fig O5c | The same thing, on the real map
+From the optic nerve, to the pretectal nucleus. >> H@"pretectal" Pretectal nucleus && N@"optic" In: *II*, then pretectal nucleus
+Then the two Edinger-Westphal nuclei, the third nerve, the ciliary ganglion, and the pupil. >> H@"Edinger" Edinger- Westphal nucleus && H@"third" Oculomotor nerve (CN III) && H@"ciliary" Ciliary ganglion && H@"pupil" Pupillary constrictor muscle && N@"third" Out: *III*, ciliary ganglion, pupil
+It does not go through the cortex. >> N@"not" *Not* through the cortex
+@draw cases | Be the detective
+You light the right eye, and nothing moves. You light the left eye, and both pupils move. So the right bell is broken. The right second nerve. >> 1
+You light the right eye, and only the left pupil moves. The bell works, but the right door is broken. The right third nerve. >> 2
+@list | Look at something near
+Three things happen. The eyes turn in. >> + The eyes *turn in* | convergence
+The pupils become small. >> + The *pupils* become small
+And the lens becomes thicker. >> + The *lens* becomes thicker | accommodation
+This one goes through the cortex. >> y@"cortex" Through the *cortex* | the light reflex is not
+@list | Touch the cornea
+The fifth nerve feels it. >> + *V1* feels the cornea | in
+The seventh nerve closes the eyelids, on both sides. >> + *VII* closes both eyes | out
+@fig O5a | Two special nerves
+The fourth nerve crosses. So a lesion of the left nucleus gives a problem in the right eye. >> H@"fourth" Trochlear nerve CN IV && N@"crosses" *IV* crosses: left nucleus, right eye
+@fig O5f | Two special nerves
+The sixth nerve starts in the pons. It stays on its side. >> F && H@"sixth" CN VI && H@"pons" Pons && N@"stays" *VI*: from the pons, same side
+@quiz
+You light the left eye. Only the right pupil moves. What is broken? >> ? You light the *left* eye. Only the *right* pupil moves. What is broken?
+The left third nerve. The bell works, because the right side answered. >> = The left *third* nerve
+@recap
+Keep three things. Light reflex, in by the second, out by the third. >> +@"Light" *Light*: in by II, out by III
+Cornea, in by the fifth, out by the seventh. >> + *Cornea*: in by V1, out by VII
+And the fourth nerve crosses. >> + Nerve *IV* crosses
