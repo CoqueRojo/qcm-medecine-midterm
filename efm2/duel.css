@@ -1,58 +1,58 @@
 /* EFM2 · duel with a friend (duel.js), after v5.css. The tokens are those of v4.css. */
-.du .btn,.du-res .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;box-sizing:border-box}
+.du .btn,.du-res .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 21px;border-radius:999px;font-weight:700;box-sizing:border-box}
 .du .btn .ic,.du-res .btn .ic{width:21px;height:21px;flex:none}
 .du .btn.go,.du-res .btn.go{background:var(--pri);border-color:var(--pri);color:#fff}
 .du .btn:disabled{opacity:.55}
-.du .small{margin:6px 0 12px}
-.du-go{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
-.du-send{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 20px}
+.du .small{margin:5px 0 13px}
+.du-go{display:flex;flex-wrap:wrap;gap:8px;margin:21px 0}
+.du-send{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 21px}
 
 /* new duel */
-.du-new{background:var(--card);border:1px solid var(--line);border-radius:var(--r3);box-shadow:var(--sh1);padding:22px}
-.du-new h2{margin:0 0 14px;font-size:21px}
-.du-mods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:18px}
-.du-mods button{display:grid;justify-items:center;gap:7px;font:600 14px/1.25 var(--sans);color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:var(--r2);padding:14px 6px;cursor:pointer;min-width:0}
+.du-new{background:var(--card);border:1px solid var(--line);border-radius:var(--r3);box-shadow:var(--sh1);padding:21px}
+.du-new h2{margin:0 0 13px;font-size:21px}
+.du-mods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:21px}
+.du-mods button{display:grid;justify-items:center;gap:8px;font:600 14px/1.25 var(--sans);color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:var(--r2);padding:13px 5px;cursor:pointer;min-width:0}
 .du-mods .ic{width:32px;height:32px;color:var(--mc)}
 .du-mods button[aria-checked=true]{border-color:var(--mc);background:color-mix(in srgb,var(--mc) 10%,var(--card));box-shadow:inset 0 0 0 1px var(--mc)}
-.du-row{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:8px 12px;margin-bottom:14px}
+.du-row{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:8px 13px;margin-bottom:13px}
 .du-row>span{font-weight:600;color:var(--muted);font-size:15px}
 .du-row .seg{justify-self:start;max-width:100%;flex-wrap:wrap;border-radius:23px}
 .du-new>.btn{margin-top:8px}
 
 /* the duel before playing */
-.du-in{display:flex;align-items:center;gap:12px;background:var(--oktint);border-radius:var(--r2);padding:13px 16px;margin:0 0 6px}
+.du-in{display:flex;align-items:center;gap:13px;background:var(--oktint);border-radius:var(--r2);padding:13px 13px;margin:0 0 5px}
 .du-in .ic{width:22px;height:22px;color:var(--ok);flex:none}
 .du-lost{max-width:60ch}
 
 /* the scores: one line for each person, one square for each question */
 .du-hd.w h1{color:var(--ok)}
-.du-board{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
-.du-board li{display:grid;grid-template-columns:34px minmax(0,1fr) auto auto;align-items:center;gap:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r3);padding:16px 18px}
-.du-board li.mine{border:2px solid var(--pri);padding:15px 17px}
+.du-board{list-style:none;margin:0 0 21px;padding:0;display:grid;gap:8px}
+.du-board li{display:grid;grid-template-columns:34px minmax(0,1fr) auto auto;align-items:center;gap:8px 13px;background:var(--card);border:1px solid var(--line);border-radius:var(--r3);padding:13px 21px}
+.du-board li.mine{border:2px solid var(--pri);padding:13px 21px}
 .du-rk{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--card2);border:1px solid var(--line);font-weight:800;color:var(--muted);box-sizing:border-box}
 .du-board li:first-child .du-rk{background:#f5c518;border-color:#f5c518;color:#2b2200}
-.du-board:has(li:only-child) .du-rk{visibility:hidden;width:0;margin-right:-14px}
+.du-board:has(li:only-child) .du-rk{visibility:hidden;width:0;margin-right:-13px}
 .du-board:has(li:only-child) li{grid-template-columns:0 minmax(0,1fr) auto auto}
 .du-board b{font-size:18px;font-weight:750;overflow-wrap:anywhere}
 .du-tm{color:var(--muted);font-size:14.5px;font-variant-numeric:tabular-nums}
 .du-board strong{font-size:27px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .du-board strong small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0}
-.du-strip{grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px}
+.du-strip{grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px}
 .du-strip i{height:22px;border-radius:5px;background:var(--bad)}
 .du-strip i.ok{background:var(--ok)}
 .du-strip i.half{background:linear-gradient(to top,var(--half) 50%,color-mix(in srgb,var(--half) 28%,var(--card)) 50%)}
 .du-strip i.bad{background:color-mix(in srgb,var(--bad) 16%,var(--card));box-shadow:inset 0 0 0 1.5px var(--bad)}
 .du-strip i.du-0{background:none;box-shadow:inset 0 0 0 1.5px var(--line2)}
 @media (prefers-reduced-motion:no-preference){.du.fresh .du-board .du-strip i{animation:du-in .3s both}@keyframes du-in{from{transform:scaleY(.1)}}}
-.du-h{font-size:18px;margin:24px 0 0}
-.du-h small{font-size:15px;color:var(--muted);font-weight:600;margin-left:4px}
+.du-h{font-size:18px;margin:21px 0 0}
+.du-h small{font-size:15px;color:var(--muted);font-weight:600;margin-left:5px}
 .du-who{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-weight:600;font-size:14.5px}
 html:not([data-theme=dark]) .du-l li.ok .code{background:color-mix(in srgb,var(--ok) 82%,#000)}
 .endlist.du-l li{min-height:44px;box-sizing:border-box}
 
 /* the duels already made */
-.du-mine{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:8px}
-.du-mine a{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;gap:14px;padding:13px 16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);color:var(--ink);text-decoration:none}
+.du-mine{list-style:none;margin:0 0 21px;padding:0;display:grid;gap:8px}
+.du-mine a{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;gap:13px;padding:13px 13px;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);color:var(--ink);text-decoration:none}
 .du-mine .ic{width:28px;height:28px;color:var(--mc)}
 .du-mine b,.du-mine small{display:block}
 .du-mine small{color:var(--muted);font-size:14px;overflow-wrap:anywhere}
@@ -63,21 +63,21 @@ html:not([data-theme=dark]) .du-l li.ok .code{background:color-mix(in srgb,var(-
 
 /* the end of the exam, the correction, the sign-in page, the home page */
 .du-res .evic .ic{width:22px;height:22px;fill:#fff;stroke:none}
-.du-res .du-board{margin-top:14px}
-.du-pick{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
-.du-pick li{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;padding:9px 14px;border-radius:var(--r2);background:var(--card2);border:1px solid var(--line);font-size:15px}
+.du-res .du-board{margin-top:13px}
+.du-pick{list-style:none;margin:13px 0 0;padding:0;display:grid;gap:5px}
+.du-pick li{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:baseline;padding:8px 13px;border-radius:var(--r2);background:var(--card2);border:1px solid var(--line);font-size:15px}
 .du-pick em{font-style:normal;margin-left:auto;color:var(--muted);font-weight:600}
 .du-pick .ok em{color:var(--ok)}
-.du-inv{display:flex;gap:12px;align-items:center;text-align:left;background:var(--tint);border-radius:var(--r2);padding:13px 16px;margin:0 0 18px}
+.du-inv{display:flex;gap:13px;align-items:center;text-align:left;background:var(--tint);border-radius:var(--r2);padding:13px 13px;margin:0 0 21px}
 .du-inv .ic{width:28px;height:28px;color:var(--pri);flex:none}
 
 @media (max-width:760px){
-  .du-new{padding:18px 16px}
+  .du-new{padding:21px 13px}
   .du-mods{grid-template-columns:repeat(3,minmax(0,1fr))}
   .du-row{grid-template-columns:minmax(0,1fr)}
   .du-new>.btn,.du-go .btn,.du-send .btn{flex:1 1 100%;width:100%}
-  .du-board li,.du-board li.mine{padding:14px}
-  .du-board li{gap:10px}
+  .du-board li,.du-board li.mine{padding:13px}
+  .du-board li{gap:8px}
   .du-strip{gap:2px}
   .du-strip i{border-radius:3px}
   .du-mine a{grid-template-columns:28px minmax(0,1fr)}
