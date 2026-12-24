@@ -44,7 +44,7 @@ window.EFM2HOME = (() => {
       <header class="hm-h"><div><h1>${greet()}${first ? ', ' + X.esc(first) : ''}</h1>
         <p>${nx ? (g > 1 ? `${g} days before ${X.esc(nx.title)}` : `${X.esc(nx.title)} is ${g === 1 ? 'tomorrow' : 'today'}, at 11:00`) : 'Every exam is over'}</p></div>
         <div class="hm-q" role="search"><label for="hmq">${ic('search')}<span class="vh">Find a chapter or a page</span></label><input id="hmq" type="search" placeholder="Find a chapter" autocomplete="off" spellcheck="false" aria-controls="hmr"><div class="hm-r" id="hmr" hidden></div></div></header>
-      <div class="hm-now">${X.resume()}${X.calNext()}</div>
+      <div class="hm-now">${X.resume()}${X.calNext()}</div>${X.weak()}
       <div class="hm-path" role="tablist" aria-label="Modules, in exam order">${live.map(mm => tab(mm)).join('')}</div>
       <section class="hm-stage" id="hmstage" role="tabpanel" tabindex="-1"></section>
       ${progress(live)}</div>`;

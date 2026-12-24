@@ -937,7 +937,7 @@ main:has(>.lbx){max-width:1320px}
 
 /* ---------- the predicted marks (#/mark, SAM 21 Dec 2026): one card a module, a 0-20 meter with the likely range ---------- */
 .mks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px;align-items:start}
-.mk{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--mc);border-radius:var(--r3);box-shadow:var(--sh2);padding:18px 20px 20px;scroll-margin-top:calc(var(--toph,60px) + 12px)}
+article.mk{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--mc);border-radius:var(--r3);box-shadow:var(--sh2);padding:18px 20px 20px;scroll-margin-top:calc(var(--toph,60px) + 12px)}
 .mk header{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;justify-content:space-between}
 .mk h2{margin:0;font-size:19px;line-height:1.25}
 .mk h2 a{display:inline-block;padding:10px 0;margin:-10px 0;color:var(--ink);text-decoration:none}

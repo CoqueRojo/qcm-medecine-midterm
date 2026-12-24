@@ -51,16 +51,17 @@
 <body>
 <div id="boot"><div class="ld ld-m" role="progressbar" aria-label="Opening EFM2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
   <p class="ld-h"><span class="ld-l">Opening EFM2</span><span class="ld-c"><b class="ld-n">0</b>%</span></p><div class="ld-t"><i></i></div><p class="ld-s" role="status"></p></div></div>
-<script src="load.js?v=20261224d"></script>
+<script src="load.js?v=20261224e"></script>
 <!-- the styles come after the opening screen on purpose: in the head they would keep the screen white until the last one is there -->
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261224d">
-<link rel="stylesheet" href="v4.css?v=20261224d">
-<link rel="stylesheet" href="v5.css?v=20261224d">
-<link rel="stylesheet" href="confuse.css?v=20261224d">
-<link rel="stylesheet" href="quick.css?v=20261224d">
-<link rel="stylesheet" href="patient.css?v=20261224d">
-<link rel="stylesheet" href="duel.css?v=20261224d">
+<link rel="stylesheet" href="style.css?v=20261224e">
+<link rel="stylesheet" href="v4.css?v=20261224e">
+<link rel="stylesheet" href="v5.css?v=20261224e">
+<link rel="stylesheet" href="confuse.css?v=20261224e">
+<link rel="stylesheet" href="quick.css?v=20261224e">
+<link rel="stylesheet" href="weak.css?v=20261224e">
+<link rel="stylesheet" href="patient.css?v=20261224e">
+<link rel="stylesheet" href="duel.css?v=20261224e">
 <header class="top" id="top">
   <button class="burger" id="sidebtn" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
   <a class="brand" href="#/" aria-label="EFM2 home"><b>EFM2</b></a>
@@ -82,38 +83,39 @@
   <a href="#/stats" data-tab="stats" data-ic="chart"><span>Progress</span></a>
   <button type="button" id="tabmenu" data-tab="menu" data-ic="tools" aria-controls="side"><span>Menu</span></button>
 </nav>
-<script>window.EFM2_V='20261224d'</script>
-<script src="firebase-config.js?v=20261224d"></script>
-<script src="sum/ready.js?v=20261224d"></script>
-<script src="sum/src.js?v=20261224d"></script>
-<script src="slides/decks.js?v=20261224d"></script>
-<script src="videos.js?v=20261224d"></script>
-<script src="sheets.js?v=20261224d"></script>
-<script src="eve.js?v=20261224d"></script>
-<script src="stopwatch.js?v=20261224d"></script>
-<script src="gloss.js?v=20261224d"></script>
-<script src="finals.js?v=20261224d"></script>
-<script src="final-sets.js?v=20261224d"></script>
-<script src="predict.js?v=20261224d"></script>
-<script src="labels/index.js?v=20261224d"></script>
-<script src="label.js?v=20261224d"></script>
-<script src="confuse/index.js?v=20261224d"></script>
-<script src="confuse.js?v=20261224d"></script>
-<script src="quick/index.js?v=20261224d"></script>
-<script src="quick.js?v=20261224d"></script>
-<script src="patients/index.js?v=20261224d"></script>
-<script src="patient.js?v=20261224d"></script>
-<script src="icons.js?v=20261224d"></script>
-<script src="home.js?v=20261224d"></script>
-<script src="people.js?v=20261224d"></script>
-<script src="duel.js?v=20261224d"></script>
-<script src="app.js?v=20261224d"></script>
-<script src="data/anat3.js?v=20261224d"></script>
-<script src="data/vf.js?v=20261224d"></script>
-<script src="data/phy2.js?v=20261224d"></script>
-<script src="data/sem1.js?v=20261224d"></script>
-<script src="data/bioc.js?v=20261224d"></script>
-<script src="data/hist.js?v=20261224d"></script>
+<script>window.EFM2_V='20261224e'</script>
+<script src="firebase-config.js?v=20261224e"></script>
+<script src="sum/ready.js?v=20261224e"></script>
+<script src="sum/src.js?v=20261224e"></script>
+<script src="slides/decks.js?v=20261224e"></script>
+<script src="videos.js?v=20261224e"></script>
+<script src="sheets.js?v=20261224e"></script>
+<script src="eve.js?v=20261224e"></script>
+<script src="stopwatch.js?v=20261224e"></script>
+<script src="gloss.js?v=20261224e"></script>
+<script src="finals.js?v=20261224e"></script>
+<script src="final-sets.js?v=20261224e"></script>
+<script src="predict.js?v=20261224e"></script>
+<script src="labels/index.js?v=20261224e"></script>
+<script src="label.js?v=20261224e"></script>
+<script src="confuse/index.js?v=20261224e"></script>
+<script src="confuse.js?v=20261224e"></script>
+<script src="quick/index.js?v=20261224e"></script>
+<script src="quick.js?v=20261224e"></script>
+<script src="weak.js?v=20261224e"></script>
+<script src="patients/index.js?v=20261224e"></script>
+<script src="patient.js?v=20261224e"></script>
+<script src="icons.js?v=20261224e"></script>
+<script src="home.js?v=20261224e"></script>
+<script src="people.js?v=20261224e"></script>
+<script src="duel.js?v=20261224e"></script>
+<script src="app.js?v=20261224e"></script>
+<script src="data/anat3.js?v=20261224e"></script>
+<script src="data/vf.js?v=20261224e"></script>
+<script src="data/phy2.js?v=20261224e"></script>
+<script src="data/sem1.js?v=20261224e"></script>
+<script src="data/bioc.js?v=20261224e"></script>
+<script src="data/hist.js?v=20261224e"></script>
 <script>EFM2.start()</script>
 </body>
 </html>
