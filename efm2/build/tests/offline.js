@@ -38,7 +38,7 @@ const answered = () => STORE.u1 ? Object.values(JSON.parse(STORE.u1.J).q).filter
     // open one summary and its slides (the worker now controls the page)
     await hash(p, '#/s3/bioc/bc/summary/C1'); await p.waitForTimeout(1800);
     await p.click('[data-j="v"]').catch(() => { }); await p.waitForTimeout(1200);
-    const slides0 = await p.evaluate(async () => (await (await caches.open('efm2-slides-2')).keys()).length);
+    const slides0 = await p.evaluate(async () => (await (await caches.open('efm2-slides-3')).keys()).length);
     const allSlides = await p.evaluate(() => Object.keys(window.EFM2_DECKS || {}).length);
     check(dev + ': slides are kept only when seen (not the whole 120 MB)', slides0 > 0 && slides0 < 40, slides0 + ' slides kept');
 
