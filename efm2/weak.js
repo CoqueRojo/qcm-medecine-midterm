@@ -76,7 +76,7 @@ window.EFM2WEAK = (() => {
 
   /* ---------- the questions, in one shape ---------- */
   const text = h => String(h || '').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<\/?(?:b|r|g|y|u|i|em|strong|sub|sup|span)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' ').replace(/\{\{[A-H]\}\}/g, ' ').replace(/&\w+;/g, ' ');
-  function quickQ(mid, sid, c, x) { return { id: `qf:${mid}-${sid}-${c}:${x[0]}`, mod: mid, sub: sid, ch: X.sumCh(mid, sid, c), sc: c, cat: 'qf', q: x[1], o: x[2], a: [0], e: x[3] }; }
+  function quickQ(mid, sid, c, x) { return { id: `qf:${mid}-${sid}-${c}:${x[0]}`, mod: mid, sub: sid, ch: X.sumCh(mid, sid, c), sc: c, cat: 'qf', q: x[1], o: x[2], a: [0], e: x[3], sl: x[4] }; }
   const _all = {};
   function all(mid) {
     const D = X.quick.data(mid), n = X.bank(mid).length + (D ? 1e6 : 0);
@@ -273,7 +273,7 @@ window.EFM2WEAK = (() => {
         const more = x.a ? '' : ok ? x.c !== 'm' ? 'Back in memory.' : fixed ? 'Right on 3 different days: fixed.' : `It comes back ${w.d === plus(today(), 1) ? 'tomorrow' : 'on ' + X.fmtDay(Date.parse(w.d + 'T12:00:00Z'))}.` : 'It comes back in this round, then tomorrow.';
         $('#wkf').innerHTML = `<div class="verdict ${ok ? 'ok' : p ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${ok ? '✓' : p ? '½' : '✗'}</span><div><b>${ok ? 'Right' : p ? 'Half: one right option missing' : 'Not this time'}</b><span>${more}</span></div>${!x.a && x.c === 'm' ? pips(w.s) : ''}</div>
           ${ok ? '' : '<div id="wks"></div>'}
-          ${q.e ? `<div class="expl"><p>${qf ? q.e : X.tokens(X.cap(q.e), perm)}</p></div>` : ''}`;
+          ${q.e ? `<div class="expl"><p>${qf ? q.e : X.tokens(X.cap(q.e), perm)}</p>${qf ? X.quick.source(q.id.split(':')[1], q.sl) : ''}</div>` : ''}`;
         go('wkn', open(r) ? 'Next' : 'Finish', ask);
         $('#wkn').focus({ preventScroll: true });
         const v = $('#wkf').getBoundingClientRect(), low = innerHeight - 90; if (v.top > low - 220) scrollBy({ top: v.top - Math.max(90, low - 420), behavior: 'smooth' });
