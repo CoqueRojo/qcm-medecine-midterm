@@ -34,6 +34,8 @@ window.EFM2QUICK = (() => {
   function known(mid, f) {
     return list(mid, f).reduce((t, [s, c, n]) => { const r = recs(`${mid}-${s}-${c}`), d = D(mid), ids = d ? d[s][c].map(q => q[0]) : Object.keys(r); return t + Math.min(n, ids.filter(i => r[i] && r[i][0] > 0).length); }, 0);
   }
+  // an answer given on another page (weak.js): same levels as in a round
+  function mark(key, code, good) { const r = recs(key)[code], lv = r ? r[0] : -1; if (!good || lv < 1 || due(r)) note(key, code, !good ? 0 : lv < 0 ? 2 : Math.min(5, lv + 1)); }
   // two devices: question by question, the last answer wins
   function merge(A, B) {
     for (const [k, b] of Object.entries(B || {})) {
@@ -185,5 +187,5 @@ window.EFM2QUICK = (() => {
     $('[data-go]', app).onclick = () => round(mid, f, pick(mid, f, P.n));
   }
 
-  return { init(x) { X = x; }, view, stop, busy, link, has, count, merge, drop };
+  return { init(x) { X = x; }, view, stop, busy, link, has, count, merge, drop, need, data: D, due, mark };
 })();

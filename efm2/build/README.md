@@ -91,6 +91,15 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 - A missed question comes back a few questions later in the round, then after 1, 3, 7, 14 and 30 days.
 - Test: `build/tests/quick.js`.
 
+## My weak points (24 Dec 2026)
+
+`#/weak[/<module>[/<part>|/<part>-<chapter>]]`, `weak.js` + `weak.css` (classes `wk-`). SAM starts a chapter with its summary, skips a missed question until it comes back, ends up learning the answer of that one question, and loses points by forgetting. So one short round a day (10, 15 or 25 questions) from everything missed on the site: `S.log`, `S.q`, and the Quick fire questions at level 0 or 1.
+
+- A missed idea comes back on 3 different days (the next day, then 2 days later, never after the eve of its exam): twice with another question of the chapter on the same idea, then with the missed question itself, its options hidden first when it can be answered in the head (`alone`). One wrong answer: back to 0.
+- One question in five is a right answer that fades (`isDue`). Half of the round comes from the module chosen under "Most questions from" (`S.wf`; Semiology on SAM's own calendar), then the next exam; the day before an exam, only that exam. Chapters off the exam and modules already sat are left out.
+- After a mistake, the lines of the summary on that idea show in place. "Same idea" (`near`) and "lines of the summary" (`passage`) have no data file: they are found by the words two texts share, rare words counting more, so new questions and summaries work at once. Limits set on samples read by eye: `NEAR` .34, and .85 for the lines (under it, only the key sentence of the section, or a link).
+- An answer counts for its question everywhere (`record`, `QUICK.mark`). Progress: `S.wp`, `S.wk` (the round of the day, goes on on another device), format at the top of `weak.js`. Test: `tests/weak.js`.
+
 # Options that do not give the answer away (23 Dec 2026)
 
 `build/check_options.py`: the right option must not be the longest by habit (its details go in the reason after the `|`), and Pr Covasa (`phy2`, `neu` and `mus`) has exactly one right option per question. `ai_build.py` and `td_build.py` stop on a question that breaks this; run the script alone to see the balance of the whole site. Write the four options with the same length and the same amount of detail: vary which one is the longest, and do not make the right one always the shortest either. Two class / exam questions of Pr Covasa with two right options (`pc13`, `pc16`) were changed to one directly in `data/phy2.js`; their note says so.
