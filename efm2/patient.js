@@ -42,10 +42,6 @@ window.EFM2VP = (() => {
   const fresh = id => ({ id, d: [], o: mix([0, 1, 2, 3, 4]), w: [], e: 0, k: 'ask', g: {} });
 
   /* ---------- links from the other pages ---------- */
-  function link(mid, s) {
-    if (!has(mid, s)) return '';
-    return `<a class="shlk vp-lk" href="#/patient${s ? '/' + s : ''}"><b>Virtual patient</b><span>${total(s)} patients to question and examine. You choose, then you find the diagnosis</span></a>`;
-  }
 
   /* ---------- the drawn patient ---------- */
   const SKIN = [['#e9bd98', '#cf9a72'], ['#d9a67c', '#b98256'], ['#c48d63', '#9f6b43']];
@@ -247,5 +243,5 @@ window.EFM2VP = (() => {
       $('#app .btn').onclick = () => view(id);
     });
   }
-  return { init(x) { X = x; }, data, view, link, has, count: total, _t: { cases: () => CASES, run: () => R, q: () => Q } };
+  return { init(x) { X = x; }, data, view, has, count: total, _t: { cases: () => CASES, run: () => R, q: () => Q } };
 })();

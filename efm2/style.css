@@ -126,34 +126,9 @@ a.mod:hover{border-color:var(--mc);transform:translateX(3px)}
 .mod.off .t{color:var(--muted)}
 
 /* module: sub-module tiles */
-.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.subt{display:grid;gap:6px;align-content:start;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--sc);border-radius:4px;padding:18px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
-.subt:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px var(--sc)}
-.subt .t{font:600 23px var(--serif);color:var(--sc)}
-.subt .p{color:var(--muted);font-size:14.5px}
-.subt .nums{display:flex;gap:16px;font-size:14px;color:var(--muted);margin:8px 0 4px}
-.subt .nums b{color:var(--ink);font-size:17px}
 
 /* sub-module: two doors */
-.doors{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.door{display:grid;align-content:start;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px;text-decoration:none;color:var(--ink);position:relative}
-a.door{transition:border-color .15s,transform .15s}
-a.door:hover{border-color:var(--sc);transform:translateY(-2px)}
-.door>svg{width:44px;height:44px;fill:none;stroke:var(--sc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
-.door>b{font:600 23px var(--serif)}
-.door>span{color:var(--muted);font-size:15px}
-.door>.soon{position:absolute;top:20px;right:20px}
-.door .noexam{margin:8px 0 2px;padding:10px 12px;border-left:3px solid var(--sc);background:color-mix(in srgb,var(--sc) 7%,transparent);color:var(--muted)}
-.pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
-.pills i{font:600 12px var(--sans);font-style:normal;color:var(--sc);background:color-mix(in srgb,var(--sc) 10%,var(--card));border-radius:6px;padding:3px 7px}
 em.soon{font-style:normal;font-size:12.5px;font-weight:600;color:#7a5a12;background:var(--warntint);border-radius:4px;padding:3px 10px;white-space:nowrap;align-self:center}
-.opt2{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;margin-top:8px;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;text-decoration:none;color:var(--ink);transition:border-color .15s,background .15s}
-.opt2:first-of-type{margin-top:12px}
-.opt2:hover{border-color:var(--sc);background:#fafcfd}
-.opt2>span{display:grid}
-.opt2>span b{font-weight:600}
-.opt2>span span{font-size:13.5px;color:var(--muted)}
-.opt2 .bar{grid-column:1/-1}
 ul.chl{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:4px}
 .chl li{border-top:1px solid var(--line)}
 .chl li:first-child{border-top:0}
@@ -279,7 +254,6 @@ input.txt,textarea.txt{width:100%;padding:11px;border-radius:4px;border:1px soli
 
 /* ---------- course summary (interactive chapter) ---------- */
 em.soon.ok{color:var(--ok);background:var(--oktint)}
-.pills i.ok{color:#fff;background:var(--sc)}
 .sum{--red:#c62828;--grn:#2e7d32;--blu:#1f5fa8;--org:#c2620a;--vio:#6a3d9a;--acl:color-mix(in srgb,var(--ac) 9%,var(--card));--acm:color-mix(in srgb,var(--ac) 28%,var(--card))}
 .sum r{color:var(--red);font-weight:500}
 .sum g{color:var(--grn);font-weight:500}
@@ -410,7 +384,6 @@ section.sec{display:grid;grid-template-columns:200px minmax(0,1fr);background:va
   .login .monitor{padding:34px 22px 18px}
   .login .strip{margin:26px -22px 0}
   .signin{padding:30px 22px 46px;max-width:none}
-  .doors{grid-template-columns:1fr}
   .sems{grid-template-columns:1fr}
 }
 @media (max-width:560px){
@@ -911,7 +884,7 @@ i.mm{display:inline-block;width:40px;height:6px;border-radius:3px;margin:0 6px 1
 [data-theme=dark] .gbtn{background:#fff}
 [data-theme=dark] .resume .go{background:var(--go);color:var(--on-go)}
 [data-theme=dark] .cell{border-color:color-mix(in srgb,var(--sc) 45%,#000)}
-[data-theme=dark] .chl li>a:hover,[data-theme=dark] .opt2:hover{background:#0e1416}
+[data-theme=dark] .chl li>a:hover{background:#0e1416}
 [data-theme=dark] .sv-stage{background:#000}
 [data-theme=dark] .cbtn.on{background:var(--ink);color:#000}
 [data-theme=dark] .course-h{background:var(--card)}
@@ -1241,10 +1214,8 @@ p.inst{display:flex;gap:8px;align-items:center}p.inst svg{width:18px;height:18px
 
 /* ---- accessibility (audit of 17 Dec 2026): chapter codes at 4.5:1 or more, 44 px tap targets on phones ---- */
 /* the chapter code keeps its colour, darker on light and lighter on black, so the text reads at 4.5:1 or more */
-.chl .code,.chbox .chs .code,.tri .code,.radl .code,.dp-l .code,.pills i{color:color-mix(in srgb,var(--cc,var(--sc)) 72%,#000)}
-[data-theme=dark] .chl .code,[data-theme=dark] .chbox .chs .code,[data-theme=dark] .tri .code,[data-theme=dark] .radl .code,[data-theme=dark] .dp-l .code,[data-theme=dark] .pills i{color:color-mix(in srgb,var(--cc,var(--sc)) 70%,#fff)}
-.pills i{color:color-mix(in srgb,var(--sc) 72%,#000)}[data-theme=dark] .pills i{color:color-mix(in srgb,var(--sc) 70%,#fff)}
-.pills i.ok{color:#fff;background:color-mix(in srgb,var(--sc) 85%,#000)}[data-theme=dark] .pills i.ok{color:#000;background:var(--sc)}
+.chl .code,.chbox .chs .code,.tri .code,.radl .code,.dp-l .code{color:color-mix(in srgb,var(--cc,var(--sc)) 72%,#000)}
+[data-theme=dark] .chl .code,[data-theme=dark] .chbox .chs .code,[data-theme=dark] .tri .code,[data-theme=dark] .radl .code,[data-theme=dark] .dp-l .code{color:color-mix(in srgb,var(--cc,var(--sc)) 70%,#fff)}
 /* a chapter with no question: shown pale, but its text still readable */
 .chbox .chs li.off{opacity:1}.chbox .chs li.off .t,.chbox .chs li.off .n{color:var(--muted)}.chbox .chs li.off .code{color:var(--muted);background:var(--card2)}
 .dp-l .tt .finb,.tri .tt .finb{color:#2b2200}

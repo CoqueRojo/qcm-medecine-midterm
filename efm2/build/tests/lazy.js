@@ -54,7 +54,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
       ok(hid.every(Boolean), 'pc print: header, menu and button hidden');
       await p.pdf({ path: `${OUT}/sheet-phy2.pdf`, format: 'A4' }); await p.emulateMedia({ media: 'screen' });
       await p.goto(URL + '#/s3/bioc/bc'); await p.waitForTimeout(700);
-      ok(await p.$('a.shlk[href="#/sheet/bioc"]'), 'pc the Biochemistry page links to its sheet');
+      ok(await p.$('a.tl[href="#/sheet/bioc"]'), 'pc the Biochemistry page links to its sheet');
     }
     await p.screenshot({ path: `${OUT}/lazy-${tag}-sheet.png` });
     ok(!errs.length, `${tag} no page error ${errs.join(' | ')}`);

@@ -27,7 +27,7 @@ ok(['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'A0', 'A1', 'A2', 'A3', 'A4'
     ok(!got.length && await p.isVisible('[data-hm="hist"]'), `${tag} home lists the module, ai-hist not loaded yet`);
     // module page: two parts, AI questions counted because there is no past paper
     await p.goto(URL + '#/s3/hist'); await p.waitForTimeout(1200);
-    const subs = await p.$$eval('.subt', l => l.map(e => e.innerText.replace(/\s+/g, ' ')));
+    const subs = await p.$$eval('.pt-a', l => l.map(e => e.innerText.replace(/\s+/g, ' ')));
     ok(got.includes('ai-hist') && subs.length === 2 && /History of Medicine.*8 chapters.*\d+ AI questions/.test(subs[0]) && /Art & Medicine.*5 chapters.*\d+ AI questions/.test(subs[1]), `${tag} module page: 2 parts with chapters and AI questions (${subs.join(' / ')})`);
     // every question of the module: 4 options, 1 to 3 right, a booklet page
     const nAI = subs.reduce((t, x) => t + +(/(\d+) AI questions/.exec(x) || [0, 0])[1], 0);
@@ -35,7 +35,7 @@ ok(['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'A0', 'A1', 'A2', 'A3', 'A4'
     for (const sid of ['his', 'art']) {
       // part page: no "Prof exam questions" door, no "Clinical cases: Coming", chapters open the AI questions
       await p.goto(URL + `#/s3/hist/${sid}`); await p.waitForTimeout(700);
-      const sp = await p.evaluate(sid => ({ note: !!document.querySelector('.noexam'), exam: !!document.querySelector(`a[href$="/${sid}/exam"]`), cases: !!document.querySelector('a[href$="/cases"]'), from: /written from the booklet/.test(document.querySelector('.door.q').innerText), rows: [...document.querySelectorAll('.chl a')].map(a => a.getAttribute('href')) }), sid);
+      const sp = await p.evaluate(sid => ({ note: !!document.querySelector('.noexam'), exam: !!document.querySelector(`a[href$="/${sid}/exam"]`), cases: !!document.querySelector('a[href$="/cases"]'), from: /written from the booklet/.test(document.querySelector('.noexam').innerText), rows: [...document.querySelectorAll('[data-cho]')].map((_, i) => { document.querySelectorAll('[data-cho]')[i].click(); return document.querySelector('#chd a[href*="/practice/"]').getAttribute('href'); }) }), sid);
       ok(sp.note && !sp.exam && !sp.cases && sp.from && sp.rows.length === (sid === 'his' ? 8 : 5) && sp.rows.every(h => /\/practice\/[AH]\d$/.test(h)), `${tag} ${sid}: no exam/cases doors, "from the booklet", ${sp.rows.length} chapters open their AI questions`);
       if (sid === 'art') await p.screenshot({ path: `${OUT}/hist-${tag}-art.png` });
       // summary list: the booklet file and the pages of each chapter

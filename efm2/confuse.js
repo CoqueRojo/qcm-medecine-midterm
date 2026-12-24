@@ -29,10 +29,6 @@ window.EFM2CONF = (() => {
   const tabs = (mid, s, c) => ((D(mid) || {})[s] || {})[c] || [];
 
   /* ---------- links from the other pages ---------- */
-  function link(mid, f) {
-    const l = list(mid, f); if (!l.length) return '';
-    return `<a class="shlk cf-lk" href="#/mix/${mid}${f ? '/' + f : ''}"><b>Don't mix up</b><span>${count(l)} small tables that put the look-alikes side by side, chapter by chapter, with a mini-quiz</span></a>`;
-  }
 
   /* ---------- one table ---------- */
   function table(t) {
@@ -163,5 +159,5 @@ window.EFM2CONF = (() => {
     draw();
   }
 
-  return { init(x) { X = x; }, view, link, fill, has, count: (mid, f) => count(list(mid, f)) };
+  return { init(x) { X = x; }, view, fill, has, count: (mid, f) => count(list(mid, f)) };
 })();

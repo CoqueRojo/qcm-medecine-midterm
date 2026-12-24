@@ -102,8 +102,8 @@ main{padding:26px 22px 110px}
 }
 
 /* ---------- shared surfaces ---------- */
-.card,.dplan,.dgoal,.hmore,.resume,.chbox,.opts-box,.endlist,.bed,.tri ol,.setts,.cal-top,.cal-day,.cal-set,ul.chl,.subt,.door,.mod,.sem,.soonbox,.hotm,.qgrid,.hx-k>div,.hx-f,.hx-m,.hx-w,.sh-ch,.myc-l,.myc-f,.fdone,.inst,.radar li,.extra,.slides figure,.fcard,.sv,.stp,.prof,.cya,section.sec,.where,.goal,.tbig{border-radius:var(--r3);border-color:var(--line)}
-.card,.dplan,.dgoal,.hmore,.resume,.chbox,.opts-box,.endlist,.bed,.tri ol,.setts,.cal-top,.cal-day,.cal-set,ul.chl,.subt,.door,.mod,.sem,.soonbox,.hotm,.hx-k>div,.hx-f,.hx-m,.sh-ch,section.sec{box-shadow:var(--sh2)}
+.card,.dplan,.dgoal,.hmore,.resume,.chbox,.opts-box,.endlist,.bed,.tri ol,.setts,.cal-top,.cal-day,.cal-set,ul.chl,.mod,.sem,.soonbox,.hotm,.qgrid,.hx-k>div,.hx-f,.hx-m,.hx-w,.sh-ch,.myc-l,.myc-f,.fdone,.inst,.radar li,.extra,.slides figure,.fcard,.sv,.stp,.prof,.cya,section.sec,.where,.goal,.tbig{border-radius:var(--r3);border-color:var(--line)}
+.card,.dplan,.dgoal,.hmore,.resume,.chbox,.opts-box,.endlist,.bed,.tri ol,.setts,.cal-top,.cal-day,.cal-set,ul.chl,.mod,.sem,.soonbox,.hotm,.hx-k>div,.hx-f,.hx-m,.sh-ch,section.sec{box-shadow:var(--sh2)}
 .btn{border-radius:999px;padding:10px 18px;font-weight:700;border-color:var(--line2);background:var(--card);color:var(--ink);transition:border-color .15s,background .15s,transform .1s}
 .btn:hover{border-color:var(--pri);color:var(--pri)}
 .btn:active{transform:scale(.98)}
@@ -219,14 +219,9 @@ h2.sec{font-size:22px}
 /* semester, module and sub-module pages */
 .mod{padding:16px 18px 16px 18px}
 .mod::before{width:5px;border-radius:0}
-.mod .d b,.mod .t,.sem-b b,.subt .t,.door>b,.soonbox b,.bt,.tbig b{font-family:var(--sans);font-weight:800;letter-spacing:-.02em}
+.mod .d b,.mod .t,.sem-b b,.soonbox b,.bt,.tbig b{font-family:var(--sans);font-weight:800;letter-spacing:-.02em}
 .sem-n{border-radius:var(--r3);background:var(--grad);color:#fff;font-family:var(--sans);font-weight:800}
-.subt{border-top:0;position:relative;overflow:hidden;padding:20px}
-.subt::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--sc)}
-.subt:hover,a.door:hover,a.sem:hover,a.mod:hover{box-shadow:var(--sh3)}
-.door>svg{stroke:var(--sc);width:46px;height:46px;padding:9px;border-radius:14px;background:color-mix(in srgb,var(--sc) 10%,var(--card));box-sizing:content-box}
-.opt2{border-radius:var(--r2)}
-.opt2:hover{background:var(--card2)}
+a.sem:hover,a.mod:hover{box-shadow:var(--sh3)}
 .chl .code{border-radius:8px;padding:4px 0}
 .chl li>a:hover{background:var(--card2)}
 .chl li:first-child>a{border-radius:var(--r3) var(--r3) 0 0}.chl li:last-child>a{border-radius:0 0 var(--r3) var(--r3)}
@@ -803,7 +798,6 @@ body.qmode .swatch:not(.moved){bottom:calc(84px + env(safe-area-inset-bottom))}
 }
 
 /* ---------- label the diagrams (#/lab, label.js, SAM 21 Dec 2026) ---------- */
-.lbx-lk{margin-top:10px}
 .lbx-tb{margin-top:12px}
 .lbx-go{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px!important}
 .lbx-subs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}

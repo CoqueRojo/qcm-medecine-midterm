@@ -83,21 +83,28 @@ window.EFM2HOME = (() => {
     return `<div class="hp${open ? ' open' : ''}">${only ? '' : `<button type="button" class="hp-h" data-hs="${s.id}" aria-expanded="${open}">${ic('s-' + s.id)}<b>${X.esc(s.title)}</b>
       <span class="hp-b" aria-hidden="true"><i style="width:${pc(a.p)}%"></i></span><em>${pc(a.p)}%</em></button>`}${open ? chapters(mid, s, a) : ''}</div>`;
   }
-  // the chapters as chips; the one picked shows its doors. At first: the first chapter not finished
-  function chapters(mid, s, a) {
-    const k = mid + s.id, cur = a.l.find(r => r.c.id === U.ch[k]) || a.l.find(r => r.p < .99) || a.l[0], c = cur.c, z = cur.z, M = X.DATA[mid], base = X.subLink(mid, s.id), id = encodeURIComponent(c.id);
-    const nAi = (M.gq || []).filter(q => q.ch === c.id && q.sub === s.id).length, nCase = new Set((M.cq || []).filter(q => q.ch === c.id && q.sub === s.id).map(q => q.case)).size;
+  // the doors of a chapter, here and on the page of its part: [address, icon, name, count]
+  function doorsOf(mid, sid, c, z) {
+    const M = X.DATA[mid], base = X.subLink(mid, sid), id = encodeURIComponent(c.id);
+    const nAi = (M.gq || []).filter(q => q.ch === c.id && q.sub === sid).length, nCase = new Set((M.cq || []).filter(q => q.ch === c.id && q.sub === sid).map(q => q.case)).size;
     const doors = [];
     if (z.sums.length) doors.push([base + '/summary/' + encodeURIComponent(z.sums[0]), 'book', 'Course', z.all ? 'read' : '']);
     if (z.st.n) doors.push([base + '/exam/' + id, 'prof', 'Prof questions', z.st.ans + '/' + z.st.n]);
     if (nAi || !X.extraOk(mid)) doors.push([base + '/practice/' + id, 'ai', 'AI questions', nAi || '']);
-    const nQ = z.sums.reduce((t, x) => t + X.quick(mid, s.id + '-' + x), 0);
-    if (nQ) doors.push([`#/quick/${mid}/${s.id}${z.sums.length === 1 ? '-' + encodeURIComponent(z.sums[0]) : ''}`, 'quick', 'Quick fire', z.sums.length === 1 ? nQ : '']);
+    const nQ = z.sums.reduce((t, x) => t + X.quick(mid, sid + '-' + x), 0);
+    if (nQ) doors.push([`#/quick/${mid}/${sid}${z.sums.length === 1 ? '-' + encodeURIComponent(z.sums[0]) : ''}`, 'quick', 'Quick fire', z.sums.length === 1 ? nQ : '']);
     if (nCase) doors.push([base + '/cases/' + id, 'cases', 'Clinical cases', nCase]);
+    return doors;
+  }
+  const doorsHtml = l => l.map(([h, i, t, n]) => `<a href="${h}">${ic(i)}<span>${t}</span>${n !== '' ? `<small>${n}</small>` : ''}</a>`).join('');
+  // the chapters as chips; the one picked shows its doors. At first: the first chapter not finished
+  function chapters(mid, s, a) {
+    const k = mid + s.id, cur = a.l.find(r => r.c.id === U.ch[k]) || a.l.find(r => r.p < .99) || a.l[0], c = cur.c, z = cur.z;
+    const doors = doorsOf(mid, s.id, c, z);
     return `<div class="hp-c"><div class="hcs" role="group" aria-label="${X.esc(s.title)}: chapters">${a.l.map(r => { const w = pc(r.p);
       return `<button type="button" class="hc${w === 100 ? ' ok' : ''}${r.weak ? ' weak' : ''}" data-hc="${X.esc(r.c.id)}" data-s="${s.id}" aria-pressed="${r === cur}" title="${X.esc(r.c.t)}" aria-label="${X.esc(r.c.id + ' ' + r.c.t)}, ${w}% done${r.weak ? ', under half the points' : ''}">${X.esc(r.c.id)}<i style="width:${w}%"></i></button>`; }).join('')}</div>
       <div class="hd"><p><b>${X.esc(c.t)}</b>${X.finB(mid, c.id)}${cur.weak ? '<span class="hd-w">Under half the points: do it again</span>' : ''}</p>
-        <div class="hd-d">${doors.map(([h, i, t, n]) => `<a href="${h}">${ic(i)}<span>${t}</span>${n !== '' ? `<small>${n}</small>` : ''}</a>`).join('')}</div></div></div>`;
+        <div class="hd-d">${doorsHtml(doors)}</div></div></div>`;
   }
 
   /* ---------- my progress ---------- */
@@ -175,5 +182,5 @@ window.EFM2HOME = (() => {
   }
   // the marks were worked out again after the page was drawn
   function marks() { if ($('#hmstage')) { const a = document.activeElement; if (!a || !a.closest('#hmstage')) stage(); } }
-  return { init(x) { X = x; }, view, marks, advance, pc, ic };
+  return { init(x) { X = x; }, view, marks, advance, pc, ic, vessel, doorsOf, doorsHtml };
 })();

@@ -40,7 +40,7 @@ const results = []; const check = (n, ok, i) => { results.push(ok); console.log(
     await p.goto(URL + '#/s3/sem1'); await p.waitForTimeout(400);
     check(dev + ': module hub banner', await p.isVisible('a.mtb'));
     await p.goto(URL + '#/s3/sem1/res'); await p.waitForTimeout(400);
-    const rows = await p.$$eval('.chl li', l => l.map(x => x.textContent.replace(/\s+/g, ' ').trim()));
+    const rows = await p.$$eval('.chg li', l => l.map(x => x.textContent.replace(/\s+/g, ' ').trim()));
     check(dev + ': respiratory chapters list', rows.length === 8 && /RX/.test(rows[7]), rows.join(' | '));
     await p.goto(URL + '#/radar'); await p.waitForTimeout(400);
     check(dev + ': radar has no RX', !(await p.content()).includes('Old prof (Pr Dinh-Xuan'));

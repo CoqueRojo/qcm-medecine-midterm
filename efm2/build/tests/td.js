@@ -17,7 +17,7 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; 
     await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
     const go = async h => { await p.goto(URL + h); await p.waitForTimeout(600); };
     await go('#/s3/bioc/bc');
-    ok((await p.$$eval('.opt2 b', x => x.map(e => e.textContent))).includes('TD · clinical cases'), tag + ' door "TD · clinical cases" on the sub-module');
+    ok((await p.$$eval('.dr b', x => x.map(e => e.textContent))).includes('TD · clinical cases'), tag + ' door "TD · clinical cases" on the sub-module');
     await p.screenshot({ path: `${OUT}/${tag}-td-door.png` });
     await go('#/s3/bioc/bc/td');
     const tds = await p.$$eval('.tdl li', x => x.map(e => e.textContent.replace(/\s+/g, ' ').trim()));

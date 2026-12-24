@@ -30,10 +30,10 @@ const EFM2 = (() => {
   const midterm = id => MIDTERMS.find(x => x.id === id);
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
-  const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
-  const CONF = window.EFM2CONF || { init() { }, view() { home(); }, link: () => '', fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
+  const LAB = window.EFM2LAB || { init() { }, view() { home(); }, chLink: () => '', has: () => false };   // label the diagrams (label.js)
+  const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
   const QUICK = window.EFM2QUICK || { init() { }, view() { home(); }, stop() { }, busy: () => false, link: () => '', has: () => false, count: () => 0, merge() { }, drop() { } };   // short questions against the clock (quick.js)
-  const PAT = window.EFM2VP || { init() { }, view() { home(); }, link: () => '', has: () => false };   // the virtual patients (patient.js)
+  const PAT = window.EFM2VP || { init() { }, view() { home(); }, has: () => false };   // the virtual patients (patient.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
   const LOAD = window.EFM2LOAD;   // the loading bar, 0 to 100 % (load.js)
@@ -418,19 +418,21 @@ const EFM2 = (() => {
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
   const PAGES = [['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
-  // what trains one module, beside its chapters
-  function modTools(mid) {
-    const l = [];
-    if (QUICK.has(mid)) l.push(['#/quick/' + mid, 'quick', 'Quick fire']);
-    if (FIN.CFG[mid]) l.push(['#/final/' + mid, 'final', 'Final exam training']);
-    for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short]);
-    if (eveOf(mid).length) l.push(['#/eve/' + mid, 'eve', 'Morning sheet']);
-    if (CONF.has(mid)) l.push(['#/mix/' + mid, 'mix', "Don't mix up"]);
-    if (PAT.has(mid)) l.push(['#/patient', 'patient', 'Virtual patient']);
-    if (LAB.has(mid)) l.push(['#/lab/' + mid, 'lab', 'Label the diagrams']);
-    if (mid === PICMOD) l.push(['#/photos', 'photos', 'Describe the picture']);
-    if ((SHEETS[mid] || []).length) l.push(['#/sheet/' + mid, 'sheet', 'Formulas and normal values']);
-    if (asked(mid).length) l.push(['#/radar/' + mid, 'hot', 'Most asked']);
+  // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
+  function modTools(mid, sid) {
+    const l = [], one = subsOf(mid).length < 2, f = one ? '' : sid || '', to = f ? '/' + f : '', many = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
+    if (QUICK.has(mid, f)) l.push(['#/quick/' + mid + to, 'quick', 'Quick fire', many(QUICK.count(mid, f), 'question'), 'qf-lk']);
+    if (FIN.CFG[mid]) { const d = finAny(mid); l.push(['#/final/' + mid, 'final', 'Final exam training', d.length ? `best ${Math.max(...d.map(e => pct(e.p, e.n))) / 5} / 20` : `${FIN.N} questions, ${FIN.MIN} min`]); }
+    if (!f) for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short, `${DATA[mid].q.filter(q => x.def.includes(q.ch)).length} prof questions`, 'mtb']);
+    const ev = eveOf(mid).filter(x => !f || x.sub === f).length;
+    if (ev) l.push(['#/eve/' + mid, 'eve', 'Morning sheet', many(ev, 'chapter'), 'evlk']);
+    if (CONF.has(mid, f)) l.push(['#/mix/' + mid + to, 'mix', "Don't mix up", many(CONF.count(mid, f), 'table'), 'cf-lk']);
+    if (PAT.has(mid, f)) l.push(['#/patient' + to, 'patient', 'Virtual patient', many(PAT.count(f), 'patient'), 'vp-lk']);
+    if (LAB.has(mid, f)) { const s = LAB.sum(mid, f); l.push(['#/lab/' + mid + to, 'lab', 'Label the diagrams', s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram'), 'lbx-lk']); }
+    if (mid === PICMOD) l.push(['#/photos' + to, 'photos', 'Describe the picture', 'photos, X-rays, ECGs', 'pclk']);
+    const sh = (SHEETS[mid] || []).filter(x => !f || x.sub === f).reduce((t, x) => t + x.items.length, 0);
+    if (sh) l.push(['#/sheet/' + mid, 'sheet', 'Formulas and normal values', many(sh, 'line')]);
+    if (asked(mid).length) l.push(['#/radar/' + mid, 'hot', 'Most asked', 'in past exams']);
     return l;
   }
 
@@ -489,10 +491,6 @@ const EFM2 = (() => {
     $('#app').innerHTML = h + '</ol>';
   }
 
-  function mtBanner(mt) {
-    const qs = DATA[mt.mod].q.filter(q => mt.def.includes(q.ch)), st = qStats(qs);
-    return `<a class="resume mtb${mt.fin ? ' fin' : ''}" href="#/mt/${mt.id}"><span><b>${esc(mt.title)}</b><span>${esc(mt.what)}. ${qs.length} prof questions${st.ans ? `, ${st.ans} done` : ''}.</span></span><span class="go">Train</span></a>`;
-  }
   // the box at the top of a sub-module page: which of its chapters are on the final
   function finBox(mid, sid, to) {
     const f = finSub(mid, sid); if (!f) return '';
@@ -502,54 +500,70 @@ const EFM2 = (() => {
       <ul>${f.chs.map(id => chapter(m, id)).map(c => `<li><a href="${href(c)}"><span class="code">${esc(c.id)}</span>${esc(c.t)}</a></li>`).join('')}</ul>
       <a class="btn go" href="#/mt/${f.id}">Train on these chapters</a></section>`;
   }
+  /* ---------- the page of a module and the page of one of its parts (SAM, 24 Dec 2026: buttons, not a long list) ---------- */
+  const trainHtml = (l, t) => l.length ? `<section class="mp-s"><h2>${t}</h2><nav class="tls" style="--n:${l.length}" aria-label="${t}">${l.map(([h, k, n, s, c]) => `<a href="${h}" class="tl${c ? ' ' + c : ''}">${EFM2IC(k)}<b>${esc(n)}</b><small>${esc(s)}</small></a>`).join('')}</nav></section>` : '';
+  const heroHtml = (o) => `<header class="mp-h" style="--mc:${o.color}">${HOME.vessel(o.icon, o.p)}<div class="mp-t"><h1>${esc(o.title)}</h1><p>${o.sub}</p><p class="mp-p"><span><b>${HOME.pc(o.p)}%</b> done</span>${o.more || ''}</p></div>${o.go || ''}</header>`;
   function modHub(mid) {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     if (m.subs.length === 1) { location.replace(subLink(mid, m.subs[0].id)); return; }
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
-    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
-    for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += QUICK.link(mid) + finLink(mid) + picLink(mid) + eveLink(mid) + CONF.link(mid) + PAT.link(mid) + LAB.link(mid) + sheetLink(mid) + `<div class="subs">`;
+    const A = HOME.advance(mid), dl = daysLeft(mm.date), mk = (mkRead()[mid] || {}).v, tools = modTools(mid), fin = tools.find(x => x[1] === 'final');
+    let h = `<div class="mp" style="--mc:${tc(mm.color)}">${heroHtml({ color: mm.color, icon: mid, p: A.p, title: mm.title, sub: `${fmtDate(mm.date)}, 11:00${dl > 0 ? `, ${dl} day${dl > 1 ? 's' : ''} left` : dl === 0 ? ', today' : ''}`,
+      more: mk != null ? `<a href="#/mark/${mid}">Predicted mark <b>${mk} / 20</b></a>` : '',
+      go: fin ? `<a class="mp-go" href="${fin[0]}">${EFM2IC('final')}<span><b>${fin[2]}</b><small>${fin[3]}</small></span></a>` : '' })}<div class="pts n${m.subs.length}">`;
     for (const s of m.subs) {
-      const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
-      const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
-      h += `<a class="subt" href="${subLink(mid, s.id)}" style="--sc:${tc(s.color)}"><b class="t">${esc(s.title)}</b><span class="p">${esc(s.prof)}</span>
-        <span class="nums"><span><b>${nch}</b> chapters</span>${ngq ? `<span><b>${ngq}</b> AI questions</span>` : `<span><b>${qs.length}</b> exam questions</span>`}</span>${bar(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st, true)}
-        <span class="small">${(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st).ans ? (x => `${x.ans} done, ${ptsTxt(x.pts, x.ans)}`)(ngq ? qStats(m.gq.filter(q => q.sub === s.id)) : st) : 'Not started'}</span></a>`;
+      const a = A.subs[s.id] || { p: 0 }, nch = m.chapters.filter(c => c.sub === s.id).length, base = subLink(mid, s.id), nq = QUICK.count(mid, s.id);
+      const n = m.q.filter(q => q.sub === s.id && q.cat !== 'other').length, ng = n ? 0 : m.gq.filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
+      h += `<section class="pt" style="--mc:${tc(s.color)}"><a class="pt-a" href="${base}">${HOME.vessel('s-' + s.id, a.p)}<span class="pt-t"><b>${esc(s.title)}</b><span>${esc(s.prof)}</span></span>
+          <span class="pt-n">${nch} chapters, ${ng ? ng + ' AI' : n + ' exam'} questions</span><span class="pt-b"><i style="width:${HOME.pc(a.p)}%"></i></span><em>${HOME.pc(a.p)}%</em></a>
+        <nav class="pt-d" aria-label="${esc(s.title)}"><a href="${base}/summary">${EFM2IC('book')}Course</a><a href="${base}/${ng ? 'practice' : 'exam'}">${EFM2IC(ng ? 'ai' : 'prof')}Questions</a>${nq ? `<a href="#/quick/${mid}/${s.id}">${EFM2IC('quick')}Quick fire</a>` : ''}</nav></section>`;
     }
-    $('#app').innerHTML = h + '</div>';
+    $('#app').innerHTML = h + `</div>${trainHtml(tools.filter(x => x !== fin), 'Train on the whole module')}</div>`;
   }
 
+  const CHOPEN = {};   // the chapter opened on each part page, found again when coming back
   function subView(mid, sid) {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     const s = m.subs.find(x => x.id === sid); if (!s) return modHub(mid);
+    const one = m.subs.length === 1, base = subLink(mid, sid), enc = encodeURIComponent;
     setNav('home');
-    crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, sid)]] : [C_S3, [s.title, subLink(mid, sid)]]);
-    const chs = m.chapters.filter(c => c.sub === sid), qs = m.q.filter(q => q.sub === sid && q.cat !== 'other'), st = qStats(qs);
-    const nOther = m.q.filter(q => q.sub === sid && q.cat === 'other').length, gq = m.gq.filter(q => q.sub === sid), cq = m.cq.filter(q => q.sub === sid);
-    const book = chs.some(c => (chDecks(mid, sid, c.id)[0] || {}).u === 'Page'), from = book ? 'the booklet' : 'the slides';   // History & Art: a booklet, no past paper
-    const noPaper = book && !qs.length && !nOther && gq.length;   // then the chapter list opens the AI questions
-    const ncase = new Set(cq.map(q => q.case)).size, tq = (m.tq || []).filter(q => q.sub === sid), ntd = new Set(tq.map(q => q.src[0])).size, ntc = new Set(tq.filter(q => q.tdc).map(q => q.tdc)).size;
-    const base = subLink(mid, sid);
-    let h = `<header class="phead sub" style="--mc:${tc(s.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>${esc(s.title)}</h1><p>${esc(s.prof)}, ${chs.length} chapters</p></header>
-      <div class="doors" style="--sc:${tc(s.color)}">
-        <a class="door" href="${base}/summary">${IC.book}<b>Course summary</b><span>${book ? "Read the course chapter by chapter, with the prof's booklet page by page." : 'Read the course chapter by chapter, with drawings and the source lecture.'}</span>${chs.some(c => chReady(mid, sid, c.id)) ? `<em class="soon ok">${chs.filter(c => chReady(mid, sid, c.id)).length} of ${chs.length} ready</em>` : '<em class="soon">Being written</em>'}
-          <span class="pills">${chs.map(c => `<i class="${chReady(mid, sid, c.id) ? 'ok' : ''}" title="${esc(c.t)}">${esc(c.id)}</i>`).join('')}</span></a>
-        <div class="door q">${IC.quiz}<b>Questions</b><span>Test yourself, then see why each answer is right.</span>
-          ${book && !qs.length && !nOther ? `<p class="small noexam">No past exam paper of ${esc(s.prof)} has been found yet, so every question below is written from the booklet.</p>` : `<a class="opt2" href="${base}/exam"><span><b>Prof exam questions</b><span>${qs.length} questions from past papers and class tests${nOther ? `, plus ${nOther} from mock exams and student banks` : ''}</span></span>${bar(st, true)}</a>`}
-          ${gq.length ? `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>${gq.length} questions written from ${from}, the way ${esc(s.prof)} asks</span></span>${bar(qStats(gq), true)}</a>` : `<a class="opt2" href="${base}/practice"><span><b>AI questions in the prof's style</b><span>Written from ${from}, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
-          ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
-          ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
-      </div>
-      ${QUICK.link(mid, m.subs.length > 1 ? sid : '')}${finLink(mid)}${picLink(mid, sid)}${eveLink(mid, sid)}${CONF.link(mid, m.subs.length > 1 ? sid : '')}${PAT.link(mid, sid)}${LAB.link(mid, m.subs.length > 1 ? sid : '')}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
-    for (const c of chs) {
-      let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
-      const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
-      const cs = qStats(cq);
-      const row = `<span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${finB(mid, c.id)}</span><span class="n">${cq.length ? cq.length + (noPaper ? ' AI question' : onlyOther ? ' mock question' : ' exam question') + (cq.length > 1 ? 's' : '') + (cs.ans ? ', ' + ptsTxt(cs.pts, cs.ans) : '') : 'no exam question yet'}</span>`;
-      const fc = finOf(mid, c.id) ? ' fin' : '';
-      h += cq.length ? `<li class="${fc.trim()}" style="--cc:${tc(s.color)}"><a href="${base}/${noPaper ? 'practice' : 'exam'}/${encodeURIComponent(c.id)}">${row}</a></li>` : `<li class="off${fc}" style="--cc:${tc(s.color)}"><div>${row}</div></li>`;
-    }
-    $('#app').innerHTML = h + '</ul>';
+    crumbs(one ? [C_S3, [s.title, base]] : [C_S3, cMod(mm), [s.title, base]]);
+    const chs = m.chapters.filter(c => c.sub === sid), of = (l, f) => (l || []).filter(q => q.sub === sid && (!f || f(q)));
+    const qs = of(m.q, q => q.cat !== 'other'), nOther = of(m.q, q => q.cat === 'other').length, gq = of(m.gq), cq = of(m.cq), tq = of(m.tq);
+    const book = chs.some(c => (chDecks(mid, sid, c.id)[0] || {}).u === 'Page');   // History & Art: a booklet, no past paper
+    const A = HOME.advance(mid), a = A.subs[sid] || { p: 0, l: [] }, rows = chs.map(c => A.ch[c.id] || { c, z: chState(mid, sid, c.id), p: 0, off: true });
+    // the main button: the first chapter not finished, its course first, then its questions
+    const nx = a.l.find(r => r.p < .99), unread = nx && !nx.seen && nx.z.sums.find(k => !((S.sum || {})[mid + '-' + sid + '-' + k] || {}).u);
+    const go = nx ? `<a class="mp-go" href="${base}/${unread ? 'summary/' + enc(unread) : 'exam/' + enc(nx.c.id)}">${EFM2IC(unread ? 'book' : 'prof')}<span><b>${a.p ? 'Continue' : 'Start'} with ${esc(nx.c.id)}</b><small>${esc(nx.c.t)}</small></span></a>` : '';
+    const ready = chs.filter(c => chReady(mid, sid, c.id)), read = rows.filter(r => r.z.all || r.seen).length, ncase = new Set(cq.map(q => q.case)).size, ntd = new Set(tq.map(q => q.src[0])).size;
+    const done = l => { const t = qStats(l); return [t.ans ? `${t.ans} of ${t.n} done` : `${t.n} questions`, t.ans / t.n]; };
+    const D = [['summary', 'book', 'Course', ready.length ? (read ? `${read} of ${ready.length} chapters read` : `${ready.length} chapters`) : 'Being written', ready.length ? Math.min(1, read / ready.length) : 0]];
+    if (qs.length || nOther || !book) D.push(['exam', 'prof', 'Prof exam questions', ...(qs.length ? done(qs) : [nOther ? nOther + ' from mock exams' : 'None found yet', 0])]);
+    D.push(['practice', 'ai', 'AI questions', ...(gq.length ? done(gq) : ['Coming', 0])]);
+    if (cq.length || !book) D.push(['cases', 'cases', 'Clinical cases', ...(cq.length ? [`${ncase} patient${ncase > 1 ? 's' : ''}, ${done(cq)[0]}`, done(cq)[1]] : ['Coming', 0])]);
+    if (tq.length) D.push(['td', 'td', 'TD · clinical cases', `${ntd} tutorials, ${done(tq)[0]}`, done(tq)[1]]);
+    const f = finSub(mid, sid);
+    const mk = one ? (mkRead()[mid] || {}).v : null;
+    $('#app').innerHTML = `<div class="mp" style="--mc:${tc(s.color)}">${heroHtml({ color: s.color, icon: 's-' + sid, p: a.p, title: s.title, sub: `${esc(s.prof)}, exam ${fmtDate(mm.date)}`, more: mk != null ? `<a href="#/mark/${mid}">Predicted mark <b>${mk} / 20</b></a>` : '', go })}
+      <nav class="drs n${D.length}" aria-label="${esc(s.title)}">${D.map(([h, k, t, n, p]) => `<a class="dr" href="${base}/${h}">${EFM2IC(k)}<b>${t}</b><small>${n}</small><span class="pt-b"><i style="width:${HOME.pc(p || 0)}%"></i></span></a>`).join('')}</nav>
+      ${book && !qs.length && !nOther ? `<p class="small noexam">No past exam paper of ${esc(s.prof)} has been found yet: every question is written from the booklet.</p>` : ''}
+      ${f ? `<a class="mp-f" href="#/mt/${f.id}">${EFM2IC('star')}<span><b>On the final</b><small>${esc(f.what)}. The ${f.chs.length} chapters with a star below.</small></span><span class="go">Train on them</span></a>` : ''}
+      <section class="mp-s"><h2>Chapters</h2><p class="lead">Tap a chapter to open its course and its questions.</p><ul class="chg" id="chg"></ul></section>
+      ${trainHtml(modTools(mid, sid), one ? 'Train on the whole module' : 'More training')}</div>`;
+    const key = mid + '-' + sid, draw = () => {
+      $('#chg').innerHTML = rows.map(r => {
+        const c = r.c, w = HOME.pc(r.p), open = CHOPEN[key] === c.id, fin = finOf(mid, c.id);
+        let dr = '';
+        if (open) {
+          const l = HOME.doorsOf(mid, sid, c, r.z), mock = r.z.st.n ? 0 : of(m.q, q => q.ch === c.id).length;
+          if (mock) l.push([base + '/exam/' + enc(c.id), 'prof', 'Mock questions', mock]);
+          dr = `<li class="chd" id="chd"><div class="hd-d">${l.length ? HOME.doorsHtml(l) : 'Nothing in this chapter yet.'}</div></li>`;
+        }
+        return `<li class="${[fin && 'fin', w === 100 && 'ok', r.weak && 'weak', open && 'open'].filter(Boolean).join(' ')}"><button type="button" data-cho="${esc(c.id)}" aria-expanded="${open}"${open ? ' aria-controls="chd"' : ''}><span class="chc">${esc(c.id)}</span>${fin ? `<span class="chf" title="On the final">${EFM2IC('star')}<span class="vh">On the final</span></span>` : ''}<span class="chp">${w === 100 ? EFM2IC('check') + '<span class="vh">finished</span>' : w ? w + '%' : ''}</span><b>${esc(c.t)}</b>${r.weak ? '<small>Under half the points</small>' : ''}<i style="width:${w}%"></i></button></li>${dr}`;
+      }).join('');
+      document.querySelectorAll('[data-cho]').forEach(b => b.onclick = () => { const id = b.dataset.cho; CHOPEN[key] = CHOPEN[key] === id ? '' : id; draw(); const x = [...document.querySelectorAll('[data-cho]')].find(y => y.dataset.cho === id); if (x) x.focus({ preventScroll: true }); });
+    };
+    draw();
   }
 
   /* ---------- course slides: the lecture decks, one image per slide (slides/decks.js) ---------- */
@@ -912,11 +926,6 @@ const EFM2 = (() => {
   const loadPics = () => window.EFM2_PICS ? Promise.resolve() : loadScript('pics/pics.js');
   const picsOf = key => (window.EFM2_PICS || []).filter(p => p.ch.includes(key));
   const picRec = id => (S.pic || {})[id];
-  function picLink(mid, sid) {
-    if (mid !== PICMOD) return '';
-    const n = Object.keys(S.pic || {}).length;
-    return `<a class="shlk pclk" href="#/photos${sid ? '/' + sid : ''}"><b>Describe the picture</b><span>Real photos, X-rays and ECGs: say what you see, then check${n ? `. ${n} done` : ''}</span></a>`;
-  }
   const picRings = p => p.p.map(([x, y, r], k) => `<i class="dpc-r" data-r="${k}" style="left:${x}%;top:${y}%;width:${r * 2}%"><b>${k + 1}</b></i>`).join('');
   // list: the pictures in the order to show; o.key = the chapter of the page (else the link to each picture's chapter is shown)
   function picBox(el, list, o = {}) {
@@ -1320,11 +1329,6 @@ const EFM2 = (() => {
 
   /* ---------- formulas and normal values (Biochemistry, Physiology 2): copied from the checked summaries (sheets.js) ---------- */
   const SHEETS = window.EFM2_SHEETS || {};
-  function sheetLink(mid, sid) {
-    const l = (SHEETS[mid] || []).filter(x => !sid || x.sub === sid); if (!l.length) return '';
-    const n = l.reduce((t, x) => t + x.items.length, 0);
-    return `<a class="shlk" href="#/sheet/${mid}"><b>Formulas and normal values</b><span>${n} lines from ${l.length} chapter${l.length > 1 ? 's' : ''} of ${esc(modMeta(mid).title)}, on one page you can print</span></a>`;
-  }
   function sheetView(mid) {
     const m = DATA[mid], mm = modMeta(mid), l = SHEETS[mid] || []; if (!m || !l.length) return home();
     setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Formulas and normal values', '#/sheet/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Formulas and normal values', '#/sheet/' + mid]]);
@@ -1348,10 +1352,6 @@ const EFM2 = (() => {
   /* ---------- the morning sheet: what to know and the traps of each chapter, to read again the morning of the exam (eve.js) ---------- */
   const EVE = window.EFM2_EVE || { ch: {}, note: {} };
   const eveOf = mid => (EVE.ch || {})[mid] || [];
-  function eveLink(mid, sid) {
-    const l = eveOf(mid).filter(x => !sid || x.sub === sid); if (!l.length) return '';
-    return `<a class="shlk evlk" href="#/eve/${mid}"><b>The morning sheet</b><span>What to know and the traps of ${l.length} chapter${l.length > 1 ? 's' : ''}, to read again the morning of the exam</span></a>`;
-  }
   function eveView(mid) {
     if (!mid) { const nx = MODS.find(m => daysLeft(m.date) >= 0 && eveOf(m.id).length) || MODS.find(m => eveOf(m.id).length); if (!nx) return home(); location.replace('#/eve/' + nx.id); return; }
     const m = DATA[mid], mm = modMeta(mid), l = eveOf(mid); if (!m || !l.length) return home();
