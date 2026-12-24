@@ -34,9 +34,18 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('the calendar is made on the first visit (v5, 6 h, 4 h after an exam)', C0 && C0.it.filter(o => !/^D\|/.test(o.k)).length === tasks.length && C0.h === 6 && C0.he === 4 && C0.v === 5, C0 && C0.it.length + ' items');
   check('Where I am: open, with the button to fill in what SAM told Claude', !!(await pc.$('#calwhere[open] #calsam')));
   await pc.click('#calsam'); await pc.waitForTimeout(700);
-  const C = await pc.evaluate(() => EFM2._t.cal());
+  let C = await pc.evaluate(() => EFM2._t.cal());
   check('filled in: First Aid learned, Biochemistry C12 not on the exam, 31 Dec at 4 h', C.st['L|vf|FA1'] === 1 && C.st['L|bioc|C12'] === 2 && C.hd['2026-12-31'] === 4 && !C.st['L|hist|H1']);
   check('filled in: endocrine all on the final (parathyroid to learn), thyroid learned', !C.st['L|sem1|E3'] && C.st['L|sem1|E2'] === 1);
+  // SAM (23 Dec, twice): his calendar puts History only in its last days by itself, once
+  { const hd = C.it.filter(o => /\|hist\|/.test(o.k) || o.k === 'M|hist').map(o => o.d).filter(Boolean);
+    check('filled in: History only in its last days by itself (15-17 Jan), the button on', C.cram && C.cram.hist === 1 && C.cramA === 1 && hd.length && hd.every(d => d >= '2027-01-15' && d <= '2027-01-17') && /✓/.test(await pc.textContent('[data-cram="hist"]')), [...new Set(hd)].sort().join(' ')); }
+  // turned off by hand: it stays off (the rest of this test uses History on the mixed days)
+  await pc.click('[data-cram="hist"]'); await pc.waitForTimeout(600);
+  await pc.reload(); await pc.waitForTimeout(1500);
+  await pc.evaluate(() => { const w = document.querySelector('#calwhere'); if (w) w.open = true; }); await pc.waitForTimeout(200);
+  { const c = await pc.evaluate(() => EFM2._t.cal());
+    check('History back on the mixed days by hand, and it stays so after a reload', !c.cram.hist && c.it.some(o => /^L\|hist\|/.test(o.k) && o.d && o.d < '2027-01-08')); C = c; }
   check('percentages: nothing done yet = 0 %, learned chapters are not counted as done', (await pc.textContent('.cal-big b')).trim().startsWith('0'), await pc.textContent('.cal-big b'));
   const T = {}; tasks.forEach(t => T[t.k] = t);
   const minOf = o => T[o.k] ? T[o.k].min : 30, mOf = o => T[o.k] ? T[o.k].m : null;

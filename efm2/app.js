@@ -3015,7 +3015,16 @@ const EFM2 = (() => {
   }
   function calSave(C) { C.t = Date.now(); S.cal = C; save(); }
   // a calendar of the first version (19 Dec, also from another device): placed again with one task a chapter
-  function calUp() { if (S.cal && Array.isArray(S.cal.it) && (S.cal.v || 1) < CAL_V) { calSave(calMigrate(S.cal)); return true; } return false; }
+  function calUp() {
+    if (S.cal && Array.isArray(S.cal.it) && (S.cal.v || 1) < CAL_V) { calSave(calMigrate(S.cal)); return true; }
+    // 23 Dec, SAM (twice): History only in its last days, without a tap. Once, on the calendar filled in with what SAM told
+    // Claude (its marks of 20 Dec); the button in « Where I am » still turns it off
+    const st = S.cal && S.cal.st;
+    if (st && !S.cal.cramA && st['L|bioc|C12'] === 2 && st['L|vf|FA1'] === 1 && st['L|anat3|F1'] === 2) {
+      S.cal.cramA = 1; S.cal.cram = Object.assign({}, S.cal.cram || {}, { hist: 1 }); calSave(calBuild(S.cal, false)); return true;
+    }
+    return false;
+  }
   // the calendar as it reads now: every item with its task, its state and its minutes
   function calRead() {
     calUp();
