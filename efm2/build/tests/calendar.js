@@ -149,6 +149,17 @@ const EX = { anat3: '2027-01-04', vf: '2027-01-06', phy2: '2027-01-08', sem1: '2
   check('rest day: nothing left on 25 Dec, the moved task stays', c3.off['2026-12-25'] && !c3.it.some(o => o.d === '2026-12-25' && !o.p) && c3.it.find(o => o.k === k2).d === '2026-12-21');
   const mv3 = moved(days(c2), days(c3), k => days(c2)[k] === '2026-12-25');
   check('rest day: only the tasks of 25 Dec change day', !mv3.length, mv3.slice(0, 5).join(' '));
+  // a random day (SAM 24 Dec): another day before its exam, after its pass before and before its pass after; nothing else moves
+  { await pc.click('[data-cd="2026-12-22"]'); await pc.waitForTimeout(300);
+    const kr = await pc.$$eval('#calday [data-cr]', l => (l.find(b => /^[LV]\|/.test(b.dataset.cr)) || {}).dataset.cr);
+    const before = await pc.evaluate(() => EFM2._t.cal());
+    await pc.click(`#calday [data-cr="${kr}"]`); await pc.waitForTimeout(500);
+    const after = await pc.evaluate(() => EFM2._t.cal()), o = after.it.find(x => x.k === kr), m = kr.split('|')[1];
+    const nx = kr[0] === 'L' ? 'V' + kr.slice(1) : 'W' + kr.slice(1), nd = (after.it.find(x => x.k === nx) || {}).d;
+    const pv = kr[0] === 'V' ? (after.it.find(x => x.k === 'L' + kr.slice(1)) || {}).d : '';
+    const mvR = moved(days(before), days(after), k => k === kr);
+    check('random day: the chapter goes to another day before its exam, in the order of its passes, marked moved', o.d && o.d !== '2026-12-22' && o.d >= '2026-12-19' && o.d < EX[m] && o.p === 1 && (!nd || o.d < nd) && (!pv || o.d > pv), kr + ' ' + o.d);
+    check('random day: no other task moves, the panel stays on the day', !mvR.length && /Tuesday 22 December/.test(await pc.textContent('#calday h2')), mvR.slice(0, 3).join(' ')); }
   // own task
   await pc.click('[data-cd="2026-12-22"]'); await pc.waitForTimeout(300);
   await pc.fill('#caltx', 'TD biochemistry 3'); await pc.click('#caladd button'); await pc.waitForTimeout(400);

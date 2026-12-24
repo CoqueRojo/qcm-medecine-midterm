@@ -3305,6 +3305,7 @@ const EFM2 = (() => {
         <span class="tt"><b>${esc(L.title)}</b>${x.t.kind === 'L' ? finB(mm.id, x.t.c.id) : ''}<span>${esc([mm ? mm.short : '', L.what, '~' + hm2(x.min)].filter(Boolean).join(' · '))}${x.late ? ' · <em class="lt">late</em>' : ''}${x.it.p ? ' · moved by you' : ''}${x.it.x != null && !x.t.k.startsWith('T|') ? ' · ticked by you' : ''}</span>${st ? `<span class="st">${esc(st)}</span>` : ''}
           ${links.length ? `<span class="cd-go">${links.map(([u, l]) => `<a href="${u}">${esc(l)}</a>`).join('')}</span>` : ''}</span>
         <span class="cd-a"><label class="mv"><span class="vh">Move to</span><select class="pick" data-cm="${esc(x.it.k)}" aria-label="Move ${esc(L.title)} to another day"><option value="">Move to…</option>${allowed.filter(y => y !== d).map(y => `<option value="${y}">${dShort(y)}${y === today ? ' (today)' : ''}</option>`).join('')}</select></label>
+          ${x.t.kind !== 'D' ? `<button type="button" class="cd-rnd" data-cr="${esc(x.it.k)}" aria-label="Move ${esc(L.title)} to a random day" title="A random day">🎲</button>` : ''}
           <button type="button" class="cd-del" data-cx="${esc(x.it.k)}" aria-label="Remove ${esc(L.title)} from the calendar" title="Remove from the calendar">×</button></span></li>`;
     }).join('')}</ol>`;
     if (d < lastEx && (!r.length || d >= today)) h += `<form class="cd-add" id="caladd"><label class="vh" for="caltx">A task of your own</label><input class="txt" id="caltx" maxlength="120" placeholder="Add a task of your own (TD, a book chapter…)" autocomplete="off">
@@ -3315,6 +3316,20 @@ const EFM2 = (() => {
     const off = $('#caloff'); if (off) off.onclick = () => { if (C.off[d]) delete C.off[d]; else C.off[d] = 1; calSave(calBuild(C, false, { rel: { [d]: 1 } })); toast(C.off[d] ? 'Rest day: its tasks moved to other days.' : 'Work day again.'); calView(); };
     el.querySelectorAll('[data-ct]').forEach(b => b.onclick = () => { const x = rows.find(y => y.it.k === b.dataset.ct); if (!x) return; x.it.x = x.done ? 0 : 1; if (!x.done && !x.it.d) x.it.d = d; calSave(S.cal); calView(); });
     el.querySelectorAll('[data-cm]').forEach(s => s.onchange = () => calMove(s.dataset.cm, s.value));
+    // 24 Dec, SAM: a chapter to a random day: before its exam, after its pass before and before its pass after, on a day
+    // that still has room for it (else any day before its exam); the panel stays on this day
+    el.querySelectorAll('[data-cr]').forEach(b => b.onclick = () => {
+      const x = rows.find(y => y.it.k === b.dataset.cr); if (!x) return;
+      const t = x.t, ex = t.mm ? exDay(t.mm) : lastEx, by = {}; for (const o of C.it || []) by[o.k] = o;
+      const pv = { V: 'L', W: 'V', X: 'W' }[t.kind], nx = { L: 'V', V: 'W', W: 'X' }[t.kind];
+      const lo = pv && by[pv + t.k.slice(1)] && by[pv + t.k.slice(1)].d, hi = nx && by[nx + t.k.slice(1)] && by[nx + t.k.slice(1)].d;
+      const load = y => (byDay[y] || []).filter(z => !z.done).reduce((a, z) => a + z.min, 0);
+      const ok = days.filter(y => y !== d && y < ex && !C.off[y] && calCap(C, y) > 0);
+      const fit = ok.filter(y => (!lo || y > lo) && (!hi || y < hi) && load(y) + x.min <= calCap(C, y) + 15);
+      const pool = fit.length ? fit : ok; if (!pool.length) { toast('No other day before its exam.', true); return; }
+      const y = pool[Math.floor(Math.random() * pool.length)];
+      x.it.d = y; x.it.p = 1; calSave(S.cal); toast('Moved to ' + dLong(y) + '.'); calView();
+    });
     el.querySelectorAll('[data-cx]').forEach(b => b.onclick = () => { const o = S.cal.it.find(y => y.k === b.dataset.cx); if (!o) return; if (o.k.startsWith('T|')) S.cal.it = S.cal.it.filter(y => y !== o); else o.rm = 1; calSave(S.cal); toast('Removed. You can put it back under “Change the calendar”.'); calView(); });
     el.querySelectorAll('[data-ck]').forEach(li => li.ondragstart = e => { e.dataTransfer.setData('text/plain', li.dataset.ck); e.dataTransfer.effectAllowed = 'move'; });
     const f = $('#caladd'); if (f) f.onsubmit = e => { e.preventDefault(); const tx = $('#caltx').value.trim(); if (!tx) return; S.cal.it.push({ k: 'T|' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), d, txt: tx, min: +$('#calmn').value, p: 1 }); calSave(S.cal); calView(); };
