@@ -32,6 +32,7 @@ const EFM2 = (() => {
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, link: () => '', chLink: () => '', has: () => false };   // label the diagrams (label.js)
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, link: () => '', fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
+  const QUICK = window.EFM2QUICK || { init() { }, view() { home(); }, stop() { }, busy: () => false, link: () => '', has: () => false, count: () => 0, merge() { }, drop() { } };   // short questions against the clock (quick.js)
   const PAT = window.EFM2VP || { init() { }, view() { home(); }, link: () => '', has: () => false };   // the virtual patients (patient.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
@@ -148,7 +149,7 @@ const EFM2 = (() => {
     try { let d = localStorage.getItem('efm2-dev'); if (!d) { d = Math.random().toString(36).slice(2, 10); localStorage.setItem('efm2-dev', d); } return d; } catch (e) { return 'x'; }
   }
   function pageMod() {
-    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
+    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet|quick)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
     if (m && DATA[m[1]]) return m[1];
     if (mt && midterm(mt[1])) return midterm(mt[1]).mod;
     if (h.startsWith('#/photos')) return PICMOD;
@@ -415,11 +416,12 @@ const EFM2 = (() => {
     return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
-  const PAGES = [['#/final', 'final', 'Final exam training'], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+  const PAGES = [['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
   // what trains one module, beside its chapters
   function modTools(mid) {
     const l = [];
+    if (QUICK.has(mid)) l.push(['#/quick/' + mid, 'quick', 'Quick fire']);
     if (FIN.CFG[mid]) l.push(['#/final/' + mid, 'final', 'Final exam training']);
     for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short]);
     if (eveOf(mid).length) l.push(['#/eve/' + mid, 'eve', 'Morning sheet']);
@@ -506,7 +508,7 @@ const EFM2 = (() => {
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${fmtDate(mm.date)}, 11:00 · ${Math.max(0, daysLeft(mm.date))} days left</p><h1>${esc(m.title)}</h1><p>Pick a part of the module.</p></header>`;
     for (const mt of liveMidterms().filter(x => x.mod === mid)) h += mtBanner(mt);
-    h += finLink(mid) + picLink(mid) + eveLink(mid) + CONF.link(mid) + PAT.link(mid) + LAB.link(mid) + sheetLink(mid) + `<div class="subs">`;
+    h += QUICK.link(mid) + finLink(mid) + picLink(mid) + eveLink(mid) + CONF.link(mid) + PAT.link(mid) + LAB.link(mid) + sheetLink(mid) + `<div class="subs">`;
     for (const s of m.subs) {
       const qs = m.q.filter(q => q.sub === s.id && q.cat !== 'other'), st = qStats(qs), nch = m.chapters.filter(c => c.sub === s.id).length;
       const ngq = qs.length ? 0 : (m.gq || []).filter(q => q.sub === s.id).length;   // no past paper (History & Art): count the AI questions
@@ -538,7 +540,7 @@ const EFM2 = (() => {
           ${book && !cq.length ? '' : cq.length ? `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>${ncase} patient${ncase > 1 ? 's' : ''}, ${cq.length} questions: read the case, find the signs</span></span>${bar(qStats(cq), true)}</a>` : `<a class="opt2" href="${base}/cases"><span><b>Clinical cases</b><span>Patients to work on, chapter by chapter</span></span><em class="soon">Coming</em></a>`}
           ${tq.length ? `<a class="opt2 tdo" href="${base}/td"><span><b>TD · clinical cases</b><span>The ${ntd} tutorials done in class: ${ntc} patients and ${tq.length} questions, corrected with the TD key</span></span>${bar(qStats(tq), true)}</a>` : ''}</div>
       </div>
-      ${finLink(mid)}${picLink(mid, sid)}${eveLink(mid, sid)}${CONF.link(mid, m.subs.length > 1 ? sid : '')}${PAT.link(mid, sid)}${LAB.link(mid, m.subs.length > 1 ? sid : '')}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
+      ${QUICK.link(mid, m.subs.length > 1 ? sid : '')}${finLink(mid)}${picLink(mid, sid)}${eveLink(mid, sid)}${CONF.link(mid, m.subs.length > 1 ? sid : '')}${PAT.link(mid, sid)}${LAB.link(mid, m.subs.length > 1 ? sid : '')}${sheetLink(mid, sid)}${finBox(mid, sid, 'summary')}<h2 class="sec">Chapters</h2><p class="lead">Tap a chapter to do its ${noPaper ? 'AI questions' : 'exam questions'}.</p><ul class="chl">`;
     for (const c of chs) {
       let cq = (noPaper ? gq : qs).filter(q => q.ch === c.id); const oq = noPaper ? [] : m.q.filter(q => q.ch === c.id && q.cat === 'other');
       const onlyOther = !cq.length && oq.length; if (onlyOther) cq = oq;
@@ -857,7 +859,7 @@ const EFM2 = (() => {
         <p class="lead">${cards.length ? `${cards.length} cards cut from this summary. Find the missing word, tap the card, then say if you knew it.` : 'No cards cut from this summary.'} Add your own with “+ my card”: they come back like the others. Each card comes back on its own day: soon if you missed it, later and later as you know it. <a href="#/cards">Cards due today</a></p><div class="deck" id="deck"></div><div class="myc" id="myc"></div>
       </section>
       <section id="t" class="part test"><h2 class="ph">Test yourself</h2>
-        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>${LAB.chLink(d.mod, d.sub + '-' + cid)}
+        <a class="tbig" href="${base}/exam/${encodeURIComponent(cid)}"><b>${cq.length} prof exam question${cq.length > 1 ? "s" : ""} on ${d.ch ? 'chapter ' : ''}${esc(cid)}</b><span>${cs.ans ? `${cs.ans} done, ${ptsTxt(cs.pts, cs.ans)}` : 'Not started'}</span>${bar(cs, true)}</a>${QUICK.link(d.mod, d.sub + '-' + d.code)}${LAB.chLink(d.mod, d.sub + '-' + cid)}
         ${pv || nx ? `<nav class="tpn" aria-label="Other chapters">${pv ? `<a class="tnext tprev" href="${pv.ok ? base + '/summary/' + encodeURIComponent(pv.id) : base + '/summary'}">← Previous: <b>${esc(pv.id)} ${esc(pv.t)}</b>${pv.ok ? '' : ' (summary soon)'}</a>` : ''}${nx ? `<a class="tnext" href="${nx.ok ? base + '/summary/' + encodeURIComponent(nx.id) : base + '/summary'}">Next: <b>${esc(nx.id)} ${esc(nx.t)}</b>${nx.ok ? '' : ' (summary soon)'} →</a>` : ''}</nav>` : ''}
       </section></article>`;
     $('#app').innerHTML = h;
@@ -2352,6 +2354,7 @@ const EFM2 = (() => {
     if (c.cal && Array.isArray(c.cal.it) && (!S.cal || (c.cal.t || 0) > (S.cal.t || 0))) S.cal = c.cal;
     // the plan of the day: the same on every device, the one made first that day wins
     // duels with friends: the results of both copies
+    if (c.qf && typeof c.qf === 'object') QUICK.merge(S.qf = S.qf || {}, c.qf);
     if (c.du && typeof c.du === 'object') DUEL.merge(S.du = S.du || {}, c.du);
     const cp = c.plan; if (cp && cp.d && Array.isArray(cp.items) && (!S.plan || cp.d > S.plan.d || (cp.d === S.plan.d && (cp.t || 0) < (S.plan.t || 0)))) S.plan = cp;
     return keepSess ? false : mergeSess(cloud);
@@ -2366,6 +2369,7 @@ const EFM2 = (() => {
     for (const f of ['lab', 'mix', 'vp']) if (o[f] && typeof o[f] === 'object') for (const [k, r] of Object.entries(o[f])) if (!r || (r.t || 0) < r0) delete o[f][k];
     if (o.pic && typeof o.pic === 'object') for (const [k, r] of Object.entries(o.pic)) if (!r || (r.t || 0) < r0) delete o.pic[k];
     if (o.du && typeof o.du === 'object') for (const [k, r] of Object.entries(o.du)) if (!r || (r.t || 0) < r0) delete o.du[k];
+    if (o.qf && typeof o.qf === 'object') QUICK.drop(o.qf, r0);
     if (o.plan && (o.plan.t || 0) < r0) delete o.plan;
     // revision time: the days before the day of the reset
     if (o.tm && typeof o.tm === 'object') { const d0 = dayKey(r0); for (const D of Object.values(o.tm)) for (const day of Object.keys(D || {})) if (day < d0) delete D[day]; }
@@ -2455,7 +2459,7 @@ const EFM2 = (() => {
       const before = JSON.stringify(S.q), had = SESS;
       const took = mergeProgress(cloud); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
       if (location.hash.startsWith('#/q')) { if (took || SESS !== had) { PANEL = null; qView(); } }
-      else if (took || JSON.stringify(S.q) !== before) route();
+      else if ((took || JSON.stringify(S.q) !== before) && !QUICK.busy()) route();
     } catch (e) { }
   }
   document.addEventListener('visibilitychange', () => {
@@ -2512,7 +2516,7 @@ const EFM2 = (() => {
       };
       const r = await Promise.race([read, new Promise(ok => setTimeout(() => ok(null), 6000))]);
       if (USER !== u) return;
-      if (r) got(r); else read.then(x => { got(x); if (USER === u && x.ok && !document.body.classList.contains('gate') && !location.hash.startsWith('#/q')) route(); });
+      if (r) got(r); else read.then(x => { got(x); if (USER === u && x.ok && !document.body.classList.contains('gate') && !location.hash.startsWith('#/q') && !QUICK.busy()) route(); });
       if (first || document.body.classList.contains('gate')) { first = false; enter(); }
     }, e => { authErr = e; if (!USER) loginView(signInError(e)); });
   }
@@ -2592,7 +2596,7 @@ const EFM2 = (() => {
   const docked = () => wideMQ.matches && !document.body.classList.contains('side-off') && !document.body.classList.contains('with-course') && !document.body.classList.contains('evfocus');
   // the module of the page shown
   function curMod() {
-    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs), m = (/^#\/(?:s3|radar|m|final|lab|eve|sheet|mark)\/([^/]+)/.exec(hs) || [])[1];
+    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs), m = (/^#\/(?:s3|radar|m|final|lab|eve|sheet|mark|quick)\/([^/]+)/.exec(hs) || [])[1];
     return (m && DATA[m] ? m : '') || (hs.startsWith('#/photos') ? PICMOD : '') || (hs.startsWith('#/q') && SESS && DATA[SESS.mod] ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
   }
   function railHtml() {
@@ -3376,11 +3380,14 @@ service cloud.firestore {
   }
 
   /* ---------- router ---------- */
+  let ROUND = '';
   function route() {
     clearInterval(_tick);
     if (!USER) return CFG ? loginView() : boot();
     const h = location.hash.replace(/^#\/?/, '');
     const [a, b, c, d, e] = h.split('/');
+    if (QUICK.busy() && ROUND === location.hash) return;   // a save or a new theme does not end a round
+    QUICK.stop(); ROUND = location.hash;
     const go = () => {
       closeFull();
       if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; VP = null; _qShown = null; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course', 'qmode', 'evfocus'); }
@@ -3407,6 +3414,7 @@ service cloud.firestore {
       else if (a === 'sheet' && b) sheetView(b);
       else if (a === 'eve') eveView(b);
       else if (a === 'lab') LAB.view(b, c && decodeURIComponent(c));
+      else if (a === 'quick') QUICK.view(b, c && decodeURIComponent(c));
       else if (a === 'mix') CONF.view(b, c && decodeURIComponent(c));
       else if (a === 'patient') PAT.view(b);
       else if (a === 'photos') picView(b);
@@ -3475,9 +3483,10 @@ service cloud.firestore {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
+    QUICK.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
     HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
-      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, tools: modTools, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
+      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, tools: modTools, quick: QUICK.count, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });

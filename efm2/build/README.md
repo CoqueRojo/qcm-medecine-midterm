@@ -80,6 +80,16 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - Pictures: the ones of "Describe the picture" (`pics/pics.js`), shown without their name, as "the same sign in another person". The side in the text must match the side in the picture, and nothing written on the picture may give the diagnosis.
 - Marks: `S.vp[case] = {t, p: best, l: last, c: times}`, saved with the rest of the progress. The visit in progress is in sessionStorage. Test: `build/tests/patient.js`.
 
+## Quick fire (24 Dec 2026)
+
+SAM asked for a separate category like the Gizmo app: one right answer out of four, a few seconds to answer, the options in a new order each time, the important facts of every chapter.
+
+- Questions: `build/quick/<module>-<part>.txt`, written by hand from `sum/*.js` (`## key`, `? question`, `= right | wrong | wrong | wrong`, `> why`). `python3 build/quick/build.py` writes `quick/<module>.js` and `quick/index.js`; `--all` also refuses a chapter without questions.
+- The builder refuses: a number that is not in the summary of the chapter, a right answer clearly longer than the others, a word of the question that is only in the right answer, two questions alike, fewer than 12 questions in a chapter.
+- Page `#/quick/<module>[/<part>|/<part>-<chapter>]`: `quick.js`, `quick.css` (classes `qf-`). Progress in `S.qf["<module>-<part>-<chapter>"] = {t, q: {code: [level, minute]}}`; a code is a hash of the question, so rewording a question starts it again.
+- A missed question comes back a few questions later in the round, then after 1, 3, 7, 14 and 30 days.
+- Test: `build/tests/quick.js`.
+
 # Options that do not give the answer away (23 Dec 2026)
 
 `build/check_options.py`: the right option must not be the longest by habit (its details go in the reason after the `|`), and Pr Covasa (`phy2`, `neu` and `mus`) has exactly one right option per question. `ai_build.py` and `td_build.py` stop on a question that breaks this; run the script alone to see the balance of the whole site. Write the four options with the same length and the same amount of detail: vary which one is the longest, and do not make the right one always the shortest either. Two class / exam questions of Pr Covasa with two right options (`pc13`, `pc16`) were changed to one directly in `data/phy2.js`; their note says so.

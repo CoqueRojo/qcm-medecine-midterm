@@ -91,6 +91,8 @@ window.EFM2HOME = (() => {
     if (z.sums.length) doors.push([base + '/summary/' + encodeURIComponent(z.sums[0]), 'book', 'Course', z.all ? 'read' : '']);
     if (z.st.n) doors.push([base + '/exam/' + id, 'prof', 'Prof questions', z.st.ans + '/' + z.st.n]);
     if (nAi || !X.extraOk(mid)) doors.push([base + '/practice/' + id, 'ai', 'AI questions', nAi || '']);
+    const nQ = z.sums.reduce((t, x) => t + X.quick(mid, s.id + '-' + x), 0);
+    if (nQ) doors.push([`#/quick/${mid}/${s.id}${z.sums.length === 1 ? '-' + encodeURIComponent(z.sums[0]) : ''}`, 'quick', 'Quick fire', z.sums.length === 1 ? nQ : '']);
     if (nCase) doors.push([base + '/cases/' + id, 'cases', 'Clinical cases', nCase]);
     return `<div class="hp-c"><div class="hcs" role="group" aria-label="${X.esc(s.title)}: chapters">${a.l.map(r => { const w = pc(r.p);
       return `<button type="button" class="hc${w === 100 ? ' ok' : ''}${r.weak ? ' weak' : ''}" data-hc="${X.esc(r.c.id)}" data-s="${s.id}" aria-pressed="${r === cur}" title="${X.esc(r.c.t)}" aria-label="${X.esc(r.c.id + ' ' + r.c.t)}, ${w}% done${r.weak ? ', under half the points' : ''}">${X.esc(r.c.id)}<i style="width:${w}%"></i></button>`; }).join('')}</div>

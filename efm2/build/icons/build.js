@@ -15,6 +15,7 @@ const L = {
   // kinds of work
   book: 'book-open-text', prof: 'chalkboard-teacher', ai: 'sparkle', cases: 'user-focus', td: 'clipboard-text',
   // settings
+  quick: 'lightning',
   moon: 'moon', timer: 'timer', words: 'translate',
 };
 const out = {};
