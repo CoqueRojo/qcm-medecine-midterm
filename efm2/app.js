@@ -3216,9 +3216,21 @@ const EFM2 = (() => {
   }
   // where I am: the chapters already learned (only a review is planned) and those not on the exam (nothing planned)
   let _calW = null, _cwMode = 1;   // what a tap marks: 1 first pass done, 3 first and second passes done, 2 not on the exam
-  const CW = ['to learn', '✓ 1st pass', 'not on exam', '✓✓ 2nd pass'];
+  const CW = ['to learn', '✓ 1st pass', 'not on exam', '✓✓ 2nd pass', '✓✓✓ 3rd pass', '4th pass done'];
+  // what a chapter shows in « Where I am » (24 Dec, SAM: the 2nd passes done in the calendar did not show): its mark there,
+  // or the last pass done in the calendar (ticked, or its questions answered), whichever is further
+  const CW_L = { L: 1, V: 3, W: 4, X: 5 }, CW_N = { 0: 0, 1: 1, 3: 2, 4: 3, 5: 4 };
+  function calWhereLv(C) {
+    const by = {}, lv = {}; for (const o of C.it || []) by[o.k] = o;
+    for (const t of calTasks()) {
+      const v = CW_L[t.kind], o = by[t.k]; if (!v || !o || o.rm) continue;
+      const k = t.lk || t.k; if (CW_N[v] > CW_N[lv[k] || 0] && calDone(o, t, C)) lv[k] = v;
+    }
+    const st = C.st || {}; for (const k in st) if (st[k] === 2 || CW_N[st[k]] >= CW_N[lv[k] || 0]) lv[k] = st[k];
+    return lv;
+  }
   function calWhere(C) {
-    const st = C.st || {}, today = dayKey(Date.now()), mods = calMods().filter(mm => exDay(mm) > today), T = calTasks().filter(t => t.kind === 'L');
+    const st = C.st || {}, lv = calWhereLv(C), today = dayKey(Date.now()), mods = calMods().filter(mm => exDay(mm) > today), T = calTasks().filter(t => t.kind === 'L');
     const n1 = Object.values(st).filter(v => v === 1 || v === 3).length, empty = !Object.keys(st).length;
     let h = `<details class="cal-where" id="calwhere"${(_calW == null ? empty : _calW) ? ' open' : ''}><summary><b>Where I am</b><span>${n1 ? n1 + ' chapters already started: they only get the passes left' : 'Tick the chapters you have already learned'}</span></summary><div class="cw-b">
       <div class="cw-mode" role="group" aria-label="What a tap marks"><span>A tap marks a chapter</span>
@@ -3233,7 +3245,7 @@ const EFM2 = (() => {
         <button type="button" class="cw-mb cw-cram${cr ? ' on' : ''}" data-cram="${mm.id}" aria-pressed="${cr}" title="Every chapter of ${esc(mm.short)} only in its last days, ${dShort(fd[0])} to ${dShort(fd[fd.length - 1])}: its time on the other days goes to the other modules">${cr ? '✓ Only in its last days' : 'Only in its last days'}</button></p>`;
       for (const s of DATA[mm.id].subs) {
         const l = T.filter(t => t.mm === mm && t.s === s); if (!l.length) continue;
-        h += `<div class="cw-s"><p class="cw-sn"><span>${esc(s.title)}</span><button type="button" class="lk" data-cwall="${mm.id}|${s.id}">${l.every(t => st[t.k]) ? 'all back to learn' : 'all learned'}</button></p><div class="cw-c">${l.map(t => { const v = st[t.k] || 0; return `<button type="button" class="cw-x s${v}" data-cw="${esc(t.k)}" title="${esc(t.code + ' · ' + t.title)}" aria-label="${esc(t.code + ' ' + t.title + ': ' + CW[v])}"><b>${esc(t.code)}</b><small>${CW[v]}</small></button>`; }).join('')}</div></div>`;
+        h += `<div class="cw-s"><p class="cw-sn"><span>${esc(s.title)}</span><button type="button" class="lk" data-cwall="${mm.id}|${s.id}">${l.every(t => lv[t.k]) ? 'all back to learn' : 'all learned'}</button></p><div class="cw-c">${l.map(t => { const v = lv[t.k] || 0; return `<button type="button" class="cw-x s${v}" data-cw="${esc(t.k)}" title="${esc(t.code + ' · ' + t.title)}" aria-label="${esc(t.code + ' ' + t.title + ': ' + CW[v])}"><b>${esc(t.code)}</b><small>${CW[v]}</small></button>`; }).join('')}</div></div>`;
       }
       h += `</div>`;
     }
@@ -3253,10 +3265,19 @@ const EFM2 = (() => {
       toast(cr[id] ? `${mm.short}: everything in its last days. The other modules got its time.` : `${mm.short}: back on the mixed days too.`); calView(); window.scrollTo(0, y);
     });
     const sam = $('#calsam'); if (sam) sam.onclick = () => { S.cal.st = Object.assign({}, CAL_SAM.st); S.cal.hd = Object.assign({}, CAL_SAM.hd, S.cal.hd || {}); go('Filled in. Check it and tap a chapter to change it.'); };
-    w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw; if (st[k] === _cwMode) delete st[k]; else st[k] = _cwMode; go('', { [k]: 1 }); });
+    w.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => {
+      const st = S.cal.st = S.cal.st || {}, k = b.dataset.cw, shown = calWhereLv(S.cal)[k] || 0;
+      // a 3rd or 4th pass done counts as « 2nd pass done » for the buttons
+      const back = _cwMode === 2 ? shown === 2 : (shown === 2 ? 0 : Math.min(shown, 3)) === _cwMode;
+      if (back) delete st[k]; else st[k] = _cwMode;
+      // the ticks of the passes after the one marked go (all of them when it goes back to learn)
+      const keep = back || _cwMode === 2 ? 0 : CW_N[_cwMode];
+      for (const o of S.cal.it || []) { const m = /^([LVWX])(\|.*)$/.exec(o.k); if (m && 'L' + m[2] === k && o.x === 1 && CW_N[CW_L[m[1]]] > keep) delete o.x; }
+      go('', { [k]: 1 });
+    });
     w.querySelectorAll('[data-cwall]').forEach(b => b.onclick = () => {
       const [mid, sid] = b.dataset.cwall.split('|'), st = S.cal.st = S.cal.st || {}, l = calTasks().filter(t => t.kind === 'L' && t.mm.id === mid && t.s.id === sid);
-      const back = l.every(t => st[t.k]); l.forEach(t => { if (back) delete st[t.k]; else if (st[t.k] !== 2) st[t.k] = 1; }); go('', Object.fromEntries(l.map(t => [t.k, 1])));
+      const lv = calWhereLv(S.cal), back = l.every(t => lv[t.k]); l.forEach(t => { if (back) delete st[t.k]; else if (st[t.k] !== 2 && !lv[t.k]) st[t.k] = 1; }); go('', Object.fromEntries(l.map(t => [t.k, 1])));
     });
   }
   function calMove(k, d) {
