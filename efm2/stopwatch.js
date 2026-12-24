@@ -19,7 +19,7 @@
   const blank = () => ({ show: 0, min: 0, x: null, y: null, used: 0, mode: 'sw', t0: 0, acc: 0, pw: 45, pb: 10, ph: 'w', p0: 0, pacc: 0, pn: 0, pd: '', snd: 1 });
   let st = read(), el = null, tick = 0, big = false, setOpen = false, flash = '';
   // on a phone, on a question or an exam, it starts small so it covers less of the options (a tap on it opens it)
-  const phone = window.matchMedia ? matchMedia('(max-width:760px)') : { matches: false };
+  const phone = EFM2FIT.mq('(max-width:760px)');
   const auto = () => phone.matches && document.body.classList.contains('qmode');
   const isMin = () => !!st.min || (auto() && !big);
   function read() {
@@ -152,7 +152,7 @@
     let p = null;
     el.addEventListener('pointerdown', e => {
       if (e.button > 0 || e.target.closest('button,input,label')) return;
-      const r = el.getBoundingClientRect();
+      const r = EFM2FIT.rect(el);
       p = { id: e.pointerId, sx: e.clientX, sy: e.clientY, l: r.left, t: r.top, moved: false };
       try { el.setPointerCapture(e.pointerId); } catch (er) { }
     });
@@ -161,7 +161,7 @@
       const dx = e.clientX - p.sx, dy = e.clientY - p.sy;
       if (!p.moved && Math.abs(dx) + Math.abs(dy) < 5) return;
       p.moved = true; el.classList.add('drag');
-      st.x = p.l + dx; st.y = p.t + dy; place(true);
+      st.x = p.l + EFM2FIT.x(dx); st.y = p.t + EFM2FIT.x(dy); place(true);
       e.preventDefault();
     });
     const end = e => {
@@ -177,7 +177,7 @@
   function place(live) {
     if (!el) return;
     if (st.x == null || st.y == null) { el.style.left = el.style.top = ''; el.classList.remove('moved'); return; }
-    const w = el.offsetWidth || 200, h = el.offsetHeight || 50, vw = document.documentElement.clientWidth, vh = innerHeight;
+    const w = el.offsetWidth || 200, h = el.offsetHeight || 50, vw = EFM2FIT.w(), vh = EFM2FIT.h();
     const x = Math.min(Math.max(6, st.x), Math.max(6, vw - w - 6)), y = Math.min(Math.max(6, st.y), Math.max(6, vh - h - 6));
     if (!live) { st.x = x; st.y = y; }
     el.style.left = x + 'px'; el.style.top = y + 'px'; el.classList.add('moved');

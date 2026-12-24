@@ -34,7 +34,7 @@ section.cf-t.cf-t td.no{color:var(--muted)}
 .cf-qt{color:var(--muted);font-weight:650;margin:0 0 14px;font-size:15.5px}
 .cf-qt .code{margin-right:8px}
 .cf-qk{margin:0;font-weight:700;font-size:16px;color:var(--muted)}
-.cf-qv{margin:2px 0 20px;font-size:clamp(20px,2.6vw,26px);line-height:1.28;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+.cf-qv{margin:2px 0 20px;font-size:clamp(20px,calc(2.6*var(--vw)),26px);line-height:1.28;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
 .cf-o{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .cf-o.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cf-o button{font:700 16px/1.25 var(--sans);min-height:58px;padding:10px 12px;color:var(--ink);background:var(--card2);border:1.5px solid var(--line2);border-top:4px solid var(--k);border-radius:var(--r2);cursor:pointer;overflow-wrap:break-word;transition:background .15s}

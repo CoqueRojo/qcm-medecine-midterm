@@ -2620,7 +2620,7 @@ const EFM2 = (() => {
   const sic = k => EFM2IC(k);
   let FLY = null;   // the panel open: null, 'tools', 'set' or a module
   const RAIL = { anat3: 'Anatomy', vf: 'Vital', phy2: 'Physio', sem1: 'Semio', bioc: 'Biochem', hist: 'History' };
-  const wideMQ = window.matchMedia ? matchMedia('(min-width:761px)') : { matches: false };
+  const wideMQ = EFM2FIT.mq('(min-width:761px)');
   const docked = () => wideMQ.matches && !document.body.classList.contains('side-off') && !document.body.classList.contains('with-course') && !document.body.classList.contains('evfocus');
   // the module of the page shown
   function curMod() {
