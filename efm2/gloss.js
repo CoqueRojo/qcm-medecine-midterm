@@ -132,9 +132,9 @@
     box.innerHTML = `<p class="gl-t">${esc(h.k[0].toUpperCase() + h.k.slice(1))}</p><p class="gl-l"><i>EN</i><span lang="en">${esc(d[1])}</span></p><p class="gl-l"><i>FR</i><span lang="fr">${fr}</span></p>`;
     box.classList.toggle('touch', !!touch); box.hidden = false;
     // under the word, or above it when there is no room; always inside the window
-    const vw = EFM2FIT.w(), vh = EFM2FIT.h(), r = EFM2FIT.box(h.r), w = box.offsetWidth, hh = box.offsetHeight, bar = touch ? 76 : 8;
-    const below = r.bottom + 8 + hh <= vh - bar, y = below ? r.bottom + 8 : Math.max(8, r.top - hh - 8);
-    box.style.left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), Math.max(8, vw - w - 8)) + 'px';
+    const vw = document.documentElement.clientWidth, vh = innerHeight, w = box.offsetWidth, hh = box.offsetHeight, bar = touch ? 76 : 8;
+    const below = h.r.bottom + 8 + hh <= vh - bar, y = below ? h.r.bottom + 8 : Math.max(8, h.r.top - hh - 8);
+    box.style.left = Math.min(Math.max(8, h.r.left + h.r.width / 2 - w / 2), Math.max(8, vw - w - 8)) + 'px';
     box.style.top = y + 'px';
     if (window.Highlight && CSS.highlights) { if (h.range) CSS.highlights.set('gloss', new Highlight(h.range)); else CSS.highlights.delete('gloss'); }
   }

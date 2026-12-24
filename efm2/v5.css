@@ -6,7 +6,7 @@
 .ic{width:24px;height:24px;flex:none;display:block}
 
 /* ---------- the rail ---------- */
-.lnav{padding:0;overflow:visible;width:min(384px,calc(94*var(--vw)));display:grid;grid-template-columns:var(--sw) 1fr}
+.lnav{padding:0;overflow:visible;width:min(384px,94vw);display:grid;grid-template-columns:var(--sw) 1fr}
 .lnav a{text-decoration:none;color:var(--ink)}
 .rail{display:flex;flex-direction:column;gap:2px;padding:10px 8px calc(12px + env(safe-area-inset-bottom));padding-top:max(10px,env(safe-area-inset-top));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;min-height:0}
 .rail::-webkit-scrollbar{display:none}
@@ -75,11 +75,11 @@ h2+.fs{border-top:0;padding-top:0}
 .tabbar a.mid .ic{fill:#fff;stroke:none}
 
 /* ---------- home ---------- */
-@media (min-width:761px){body:not(.side-off):not(.with-course):not(.gate) main:has(>.hm){margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - var(--page2))/2))}}
-main:has(>.hm){max-width:var(--page2);padding-top:34px}
+@media (min-width:761px){body:not(.side-off):not(.with-course):not(.gate) main:has(>.hm){margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - 1140px)/2))}}
+main:has(>.hm){max-width:1140px;padding-top:34px}
 .hm a{text-decoration:none}
 .hm-h{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
-.hm-h h1{margin:0;font-size:clamp(30px,calc(4*var(--vw)),42px);line-height:1.08;letter-spacing:-.034em}
+.hm-h h1{margin:0;font-size:clamp(30px,4vw,42px);line-height:1.08;letter-spacing:-.034em}
 .hm-h p{margin:6px 0 0;font-size:17px;color:var(--muted)}
 .hm-q{position:relative;flex:0 1 330px}
 .hm-q label{position:absolute;left:14px;top:12px;color:var(--muted);pointer-events:none}
@@ -277,8 +277,8 @@ a.hm-next.new{padding:14px 16px;grid-template-columns:auto 1fr auto;font-weight:
 
 /* ---------- the page of a module and of its parts (SAM, 24 Dec 2026): buttons to press, not a list to read ----------
    Same idea as the home page: one full block of colour, with the icon that fills up. Under it, everything is a button. */
-@media (min-width:761px){body:not(.side-off):not(.with-course):not(.gate) main:has(>.mp){margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - var(--page2))/2))}}
-main:has(>.mp){max-width:var(--page2)}
+@media (min-width:761px){body:not(.side-off):not(.with-course):not(.gate) main:has(>.mp){margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - 1140px)/2))}}
+main:has(>.mp){max-width:1140px}
 .mp a{text-decoration:none}
 .mp h2{margin:0 0 14px;font-size:24px}
 .mp .lead{margin:-8px 0 14px;color:var(--muted)}
@@ -286,7 +286,7 @@ main:has(>.mp){max-width:var(--page2)}
 .mp-h{display:grid;grid-template-columns:auto 1fr auto;gap:18px 26px;align-items:center;padding:26px 28px;border-radius:26px;background:var(--mc);color:#fff}
 .mp-h .ves{width:112px;height:112px;border-radius:30px;background:rgba(255,255,255,.17);color:#fff}
 .mp-h .ves-f{background:#fff;color:var(--mc)}
-.mp-h h1{margin:0;font-size:clamp(28px,calc(4.2*var(--vw)),42px);line-height:1.08;letter-spacing:-.034em;color:#fff}
+.mp-h h1{margin:0;font-size:clamp(28px,4.2vw,42px);line-height:1.08;letter-spacing:-.034em;color:#fff}
 .mp-t p{margin:7px 0 0;font-size:16px}
 .mp-p{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 20px}
 .mp-p b{font-weight:800}
@@ -401,3 +401,19 @@ main:has(>.mp){max-width:var(--page2)}
   .tl b{font-size:14px}.tl small{font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){.chg .chd{animation:none}}
+
+/* ---------- repairs without any change of size (24 Dec 2026). SAM did not want the page scaled to the screen: never put it back ---------- */
+/* the sign-in page has no menu: on a computer an empty white band covered the left of it */
+body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
+/* phones: the clock and the marks of the question bar were cut on the right */
+@media (max-width:480px){
+  .evh{gap:5px;padding-left:8px;padding-right:8px}
+  .evh>*{flex:none}
+  .evh>.sp{flex:1 1 0}
+  .evh .evb{width:40px}
+  .evh .evi{flex:0 1 44px;min-width:30px;padding:0}
+  .evh .evp{padding:0 10px}
+  .evh .evp svg{display:none}
+  .evnav .in>.evbtn{padding:0 6px;gap:5px}
+}
+@media (max-width:400px){.evnav .in>.evbtn:not(.ico):not(.pri) svg{display:none}}

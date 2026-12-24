@@ -135,7 +135,7 @@ const src = `labels/${x.k}.webp?v=${V()}`;
     return Math.min(w, maxH() * ar);
   }
   // the same limits as in v4.css: one screen on a phone, side by side when it is turned
-  const maxH = () => { const w = EFM2FIT.w(), h = EFM2FIT.h(); return h <= 520 ? Math.max(170, h - 112) : w < 900 ? Math.max(200, h * .4) : Math.max(320, h - 250); };
+  const maxH = () => innerHeight <= 520 ? Math.max(170, innerHeight - 112) : innerWidth < 900 ? Math.max(200, innerHeight * .4) : Math.max(320, innerHeight - 250);
   function size() {
     if (!Q || !$('#lbxst')) return;
     const f = fit(); Q.f = f;
