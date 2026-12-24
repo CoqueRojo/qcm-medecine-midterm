@@ -35,7 +35,7 @@ const qf = p => p.evaluate(() => JSON.parse(localStorage.getItem('efm2-v1')).qf)
     await go(p, '#/quick/' + mid);
     const want = Object.values(ix[mid]).reduce((t, s) => t + Object.keys(s).length, 0), got = (await p.$$('.qf-i li')).length;
     check(`${mid}: every chapter is listed`, got === want, `${got}/${want}`);
-    const bad = await p.evaluate(m => { let n = 0; const ids = new Set(); for (const [s, S] of Object.entries(window.EFM2_QUICK_D[m])) for (const [c, C] of Object.entries(S)) for (const q of C) { if (q.length !== 4 || new Set(q[2]).size !== 4 || ids.has(s + c + q[0])) n++; ids.add(s + c + q[0]); } return n; }, mid);
+    const bad = await p.evaluate(m => { let n = 0; const ids = new Set(); for (const [s, S] of Object.entries(window.EFM2_QUICK_D[m])) for (const [c, C] of Object.entries(S)) for (const q of C) { if (q.length < 4 || q.length > 5 || new Set(q[2]).size !== 4 || ids.has(s + c + q[0])) n++; ids.add(s + c + q[0]); } return n; }, mid);
     check(`${mid}: 4 different options, one code each`, bad === 0, bad);
     const dead = await p.evaluate(() => [...document.querySelectorAll('.qf-i .t b')].filter(x => /^[A-Z]+\d+[a-z]?$/.test(x.textContent.trim())).length);
     check(`${mid}: titles`, dead === 0, dead);
@@ -78,6 +78,15 @@ const qf = p => p.evaluate(() => JSON.parse(localStorage.getItem('efm2-v1')).qf)
   check('it says so', await p.isVisible('.qf-w em')); await p.keyboard.press(String(q.at + 1)); await next(p);
   const lv = Object.values(await qf(p)).flatMap(x => Object.entries(x.q)).find(x => x[0] === miss); check('it returns tomorrow (level 1)', lv && lv[1][0] === 1, JSON.stringify(lv));
   await p.click('[data-x]'); check('Stop shows the result and the missed one', (await p.$$('.qf-l li')).length === 1, await p.textContent('.qf-sc b')); await shot(p, 'pc-5-result');
+  // the slide of the answer: after a miss, after a right answer, in the list
+  const [dm, ds, dc] = await p.evaluate(() => { for (const [m, S] of Object.entries(window.EFM2_QUICK_D)) for (const [s, C] of Object.entries(S)) for (const [c, L] of Object.entries(C)) if (L.every(x => x[4] && !/:/.test(x[4])) && Object.values(window.EFM2_DECKS).some(d => d.c.includes(`${m}-${s}-${c}`))) return [m, s, c]; });
+  const said = () => p.evaluate(() => { const b = document.querySelector('.qf-f [data-qfs]'); return b && b.dataset.qfs.split('|')[3]; }), sheet = () => p.evaluate(() => { const o = document.querySelector('.svfs'); return o && /\d+/.exec(o.querySelector('.svfs-n').textContent)[0]; });
+  await go(p, `#/quick/${dm}/${ds}-${dc}`); await p.click('[data-go]'); q = await read(p); await p.keyboard.press(String((q.at + 1) % 4 + 1));
+  let no = await said(); await p.click('.qf-f [data-qfs]'); await p.waitForTimeout(500); check('a miss: its slide opens full screen', no && await sheet() === no, no); await shot(p, 'pc-6-slide');
+  await p.keyboard.press('Escape'); check('closing it: the round is still there', !(await sheet()) && await p.isVisible('.qf-z')); await p.click('[data-n]');
+  q = await read(p); await p.keyboard.press(String(q.at + 1)); no = await said(); await p.click('.qf-f [data-qfs]'); await p.waitForTimeout(1200);
+  check('right: the slide opens too, the round waits', no && await sheet() === no && (await p.isVisible('.qf-y'))); await p.keyboard.press('Escape'); await p.click('[data-n]'); check('then it goes on', !(await p.$('.qf-y')) && !!(await p.$('.qf-q')));
+  await p.click('[data-x]'); check('the slide is in the list of missed questions', !!(await p.$('.qf-l [data-qfs]')));
   // the clock
   await p.click('[data-b]'); await p.click('[data-sp="fast"]'); await p.click('[data-go]');
   const t = +(await p.textContent('.qf-n')); await p.waitForSelector('.qf-z', { timeout: 20000 });

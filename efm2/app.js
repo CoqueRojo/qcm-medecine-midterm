@@ -674,7 +674,12 @@ const EFM2 = (() => {
     if (onTap) node.addEventListener('click', () => onTap());
   }
   let FS = null;
-  function closeFull() { if (FS) { FS.o.remove(); FS = null; } document.body.classList.remove('fs-open'); }
+  function closeFull() { const b = FS && FS.back; if (FS) { FS.o.remove(); FS = null; } document.body.classList.remove('fs-open'); if (b && b.isConnected) b.focus({ preventScroll: true }); }
+  // one slide of a chapter, full screen over the page (Quick fire answers)
+  function openSlide(mid, sid, ch, i) {
+    const l = chDecks(mid, sid, ch), back = document.activeElement; if (!l.length) return;
+    const el = document.createElement('div'); slideViewer(el, l, { k: 0, i }); el.querySelector('.sv-fs').click(); if (FS) FS.back = back;
+  }
   document.addEventListener('keydown', e => {
     if (!FS) return;
     if (e.key === 'Escape') { closeFull(); e.preventDefault(); e.stopPropagation(); }
@@ -3530,7 +3535,7 @@ service cloud.firestore {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
-    QUICK.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
+    QUICK.init({ deck: (m, s, c) => chDecks(m, s, c)[0], slide: openSlide, S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     WEAK.init({ S: () => S, save, esc, tc, MODS, DATA, LOAD, crumbs, setNav, modMeta, subLink, daysLeft, dayKey: t => dayKey(t), fmtDay, fmtDM, isDue, strength, toast, points, record, chSums, sumCh, loadSum, needMod,
       q: id => QBY[id], bank: mid => { const m = DATA[mid]; return m.q.concat(m.gq, m.cq, m.tq || []); }, skip: mid => (NOPLAN[mid] || []).concat(FIN.OFF[mid] || []),
       // Semiology worries SAM most (24 Dec 2026): on the calendar filled in with what SAM told Claude, until another module is picked on the page
