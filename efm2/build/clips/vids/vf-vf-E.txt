@@ -1,22 +1,87 @@
 !title: The food factory, and three disasters
 !sub: Vital Functions · Digestive function
 !ac: #6b7418
+!parts: The factory | Thirst and hunger | The liver | The tests | The liver stops | The gut dies | The pancreas burns | At the exam
 @open ef/slides/1JyWnO5VoU5z/2.webp c=.545,.405,.745,.825
 A young man starts treatment for tuberculosis. >> T A treatment for *tuberculosis* starts
 Three days later, his eyes are yellow. He bleeds. Then he falls into a coma. >> T Yellow eyes. Bleeding. *Coma*.
 What happened to him? >> T TITLE
+@part 1
+Part one. The factory.
 @fig vf-vf-E1-0 w | The gut is a factory
 Food enters a long tube. The mouth cuts it. The stomach mixes it, and kills germs with acid. >> F && H@"mouth" Mouth && H@"stomach" Stomach && N@"acid" Stomach: *blender* and *acid*
 In the duodenum, bile and pancreatic juice arrive. Bile is the soap. >> F && H@"duodenum" Duodenum && H@"bile" Liver + gallbladder && H@"pancreatic" Pancreas && N@"duodenum" Duodenum: *bile* + *enzymes*
 The small intestine takes the food into the blood. This is the goal, absorption. The colon dries the rest. >> F && H@"small" Small intestine && H@"colon" Colon && N@"goal" The goal: *absorption*
+@flow | A gate between each workshop
+Between two workshops, there is always a gate. The oesophagus has two. >> + door: Oesophagus | *upper* and *lower* sphincter
+At the end of the stomach, the pylorus. >> + stomach: *Pylorus* | stomach → duodenum
+For the bile, the sphincter of Oddi. >> + drop;c=#7a9a2a: *Oddi* | bile + pancreatic juice
+And before the colon, the ileocaecal valve. >> + colon: *Ileocaecal* valve | one way only
+@list num | Eight jobs, one goal
+The gut has eight jobs. It moves the food, and it makes juices. >> + *Move* and *secrete* | motility, secretion
+It cuts the food, and it absorbs it. This is the goal. >> + *Digest* and *absorb* | absorption is the goal
+It stores, in the stomach, and in the large intestine. >> + *Store* | stomach *and* large intestine
+It sends hormones, it kills germs, and it throws the rest away. >> + *Hormones, protection, expulsion* | the acid kills the germs
+@stage | Three arteries feed the gut
+Three arteries come from the aorta. The coeliac trunk feeds the stomach, the liver, and the pancreas. >> t 50,10,38 from the *aorta* && I a:stomach 18,40,1.2 | *Coeliac trunk*
+The superior mesenteric feeds the small intestine, and the right colon. >> I b:gut 50,40,1.2 | *SMA* && t@"right" 50,75,30 small intestine + right colon
+The inferior mesenteric feeds the left colon. >> I c:colon 82,40,1.2 | *IMA* && t@"left" 82,75,30 left colon
+Between two territories, the blood is weak. Griffiths, and Sudeck. Here the colon suffers first. >> P c && t@"Griffiths" 50,89,36 weak points: *Griffiths* and *Sudeck*
+@part 2
+Part two. Thirst, and hunger.
 @big | Why are you thirsty?
 Thirst has two alarms. Salty blood, plus one or two percent, is enough. >> T *Salty* blood: +1 to 2 % is enough
 Low blood volume needs much more. Minus twelve to fifteen percent. >> T *Low volume*: −12 to 15 % | thirst feels salt first
+@vs Who makes you thirsty? | brain: Salty blood | kidney: Low volume
+For the salt, the sensors are in the hypothalamus. >> L@"sensors" osmoreceptors, *hypothalamus*
+For the volume, they are in the arteries, and in the kidney. Renin, then angiotensin two. >> R@"arteries" *baroreceptors* && R@"Renin" kidney: *renin* → angiotensin II
+@vs Hunger is in the hypothalamus too | food: Lateral | stop: Ventromedial
+The lateral part says, eat. >> L@"eat" *appetite* centre: eat
+The ventromedial part says, stop. >> R@"stop" *satiety* centre: stop
+@part 3
+Part three. The liver.
+@fig vf-vf-E2-0 w | The liver cleans the blood
+Proteins give ammonia. It is toxic. The liver turns it into urea, and the kidney throws it away. >> F && H@"ammonia" Ammonia && H@"liver" LIVER && H@"kidney" kidney && N@"urea" Liver: ammonia → *urea*
+@list | The liver does everything
+The liver keeps the sugar, and gives it back when you need it. >> + food: *Sugar* | glycogen: stored, then released
+It makes albumin, and the clotting factors. >> + factory: *Proteins* | albumin, clotting factors
+It makes the bile, for the fat. >> + drop;c=#7a9a2a: *Bile* | digests the fat
+It changes the drugs, and it cleans the bacteria. >> + pill: *Drugs, toxins* | cytochrome P450
+And it is a reserve of blood, if you bleed. >> + drop: *Blood* reserve | released when you bleed
+@part 4
+Part four. The tests.
 @vs Read the liver tests | Damage | Function
 Now the liver. When liver cells break, enzymes go out into the blood. {ALT and AST|A L T and A S T} show the damage. >> L@"enzymes" enzymes *leak out* && L@"A L T" *ALT, AST* && L@"damage" how much is broken
 But is the liver still working? Look at what it makes. Albumin, and the clotting factors. >> R@"makes" what the liver *makes* && R@"Albumin" *albumin* && R@"clotting" *PT* (clotting factors)
-@fig vf-vf-E2-0 w | The liver cleans the blood
-Proteins give ammonia. It is toxic. The liver turns it into urea, and the kidney throws it away. >> F && H@"ammonia" Ammonia && H@"liver" LIVER && H@"kidney" kidney && N@"urea" Liver: ammonia → *urea*
+@table w=.3 | Three questions for the blood test | Question | Look at
+So, three questions. Is something broken? >> + Is it *broken*? | *ALT, AST*, GLDH
+Is the bile blocked? >> + Is the *bile* blocked? | *GGT, ALP*, bilirubin
+Does it still work? >> + Does it still *work*? | *PT, albumin*
+@table w=.26 | And the pancreas? | | Amylase | Lipase
+For the pancreas, two enzymes. Amylase goes up first. >> + Goes up | *2–12 h* | 4–8 h
+Both are at the top after one day. >> + Top | 24 h | 24 h
+But amylase falls fast. Lipase stays, eight to fourteen days. >> + Normal again | 3–5 days | *8–14 days*
+And lipase is more specific. Amylase also goes up with a sick salivary gland, or a sick kidney. >> + Specific? | no: saliva, kidney… | *yes*
+@table w=.32 | Which image? | Image | For what?
+To see inside. The upper endoscopy, for bad digestion, black stools, or if swallowing is hard. >> + *Upper* endoscopy | dysphagia, haematemesis, melaena
+The colonoscopy, for red blood, or if the habits change. >> + *Colonoscopy* | red blood, change of habits
+Ultrasound for the gallbladder. {CT|C T} for the emergencies. >> + *Ultrasound* | gallstones && +@"C T" *CT* | obstruction, ischaemia, trauma
+And {MRCP|M R C P} for a stone in the bile duct. >> + *MRCP* | stone in the common bile duct
+@part 5
+Part five. Disaster one. The liver stops.
+@list | Three jobs stop together
+Three jobs stop together. No more cleaning. So drugs become poison. >> + pill: No *cleaning* | drugs and alcohol become toxic
+No more proteins. Without albumin, water leaves the vessels. >> + drop;c=#3a9dcb: No *albumin* | water leaves the vessels
+And no more bile. The food is not digested. >> + food: No *bile* | malnutrition
+@list | Who can kill a liver?
+Who can kill a liver? Drugs, first. >> + pill: *Drugs* | acetaminophen, anti-TB, herbs, mushrooms
+Then the hepatitis viruses. >> + virus: *Viruses* | hepatitis A to E
+Shock, alcohol, or the immune system. >> + *Shock*, alcohol, autoimmune | the liver without blood
+@list num | How does a drug kill the cell?
+How? Three ways. The drug becomes a toxic product. >> + *Toxic* product | the membrane breaks
+The mitochondria stop. No more energy. >> + Sick *mitochondria* | less ATP, more lactate, fat stays
+Or the immune system attacks the cell. >> + *Immune* attack | T cells see the drug on the cell
+@fig vf-vf-E2-0 w | If the liver stops
 If the liver stops, ammonia goes up. And the brain is in danger. >> F && H@"stops" liver fails && N@"brain" Liver stops → ammonia *up*
 @fig vf-vf-E3-0 | Why our patient is in a coma
 Ammonia goes into the brain. Glutamine collects in the astrocytes, and they swell. >> F && H@"Ammonia" HYPERAMMONAEMIA && H@"Glutamine" glutamine accumulates && H@"swell" astrocyte swelling && N@"Glutamine" *Glutamine* → astrocytes *swell*
@@ -26,17 +91,50 @@ The end is a swollen brain, inside a closed skull. >> F && H@"swollen" CEREBRAL 
 Many drugs can do this. But the number one is acetaminophen. >> x@"number" No. 1 cause: *acetaminophen* | overdose; also anti-TB drugs, antibiotics
 Stop the drug, as fast as you can. >> + *Stop* the drug | as fast as possible
 The antidote for acetaminophen is {NAC|N acetyl cysteine}. Give it to everyone at risk. Not only at the end. >> y@"antidote" *NAC* (N-acetylcysteine) | for everyone at risk, not only late
+@list | And while you wait
+And you support the patient. Oxygen, fluid, drugs for the pressure, and salts. >> + *Support* | oxygen, fluids, vasopressors, electrolytes
+If the liver does not come back, transplantation. >> + *Transplantation* | when the liver does not recover
+@part 6
+Part six. Disaster two. The gut dies.
 @fig ef/slides/1JyWnO5VoU5z/36.webp c=.1,.325,.9,.718 cut bk=#000 | Disaster two: a gut without blood
 Here, a clot blocks the artery of the small intestine. >> F && O@"clot" .69,.475,.045,.05 && N@"artery" A clot in the *SMA* (yellow arrow, B)
 The clue is strange. The pain is terrible, but the belly is soft. >> F && N@"terrible" Terrible pain, *soft belly*
 First image, a {CT|C T} angiography. Every hour counts. >> F && N@"angiography" First image: *CT angiography*
+@flow | From cramps to death
+First, the inside layer hurts. Only cramps. The belly is soft. >> + face;m=pain: *Cramps* | soft belly, terrible pain
+Then all the wall. Now the belly is hard in one place. >> + gut: All the *wall* | hard in one place
+Then it dies. It opens, and the infection is everywhere. >> + bacteria: *Necrosis* | rigid belly, sepsis
+@list | Open the road again
+The treatment. Bring the blood back, very fast. By the artery, if nothing is dead. >> + *Blood* back, fast | by the artery if no necrosis
+Cut what is dead. Keep all the rest. >> + *Cut* the dead part | keep as much bowel as possible
+But be careful. When the blood comes back, it brings toxins everywhere. >> x *Reperfusion* injury | toxins, SIRS, organ failure
+@part 7
+Part seven. Disaster three. The pancreas burns.
 @fig vf-vf-E4-0 | Disaster three: the pancreas eats itself
 A gallstone stops at the exit. The juice cannot leave. The enzymes wake up inside the gland, and digest it. >> F && H@"gallstone" gallstone && N@"stops" A stone blocks the *ampulla of Vater* && H@"enzymes" juice backs up && N@"digest" The gland *digests itself*
 Eighty percent come from alcohol or gallstones. And lipase is the best blood test. >> F && N@"alcohol" 80 %: *gallstones* or alcohol && N@"lipase" Best test: *lipase*
-@quiz
-{ALT|A L T} is very high. Does it tell you how the liver works? >> ? ALT is very high. Does it measure the liver *function*?
-No. It shows damage only. For the function, ask for albumin and prothrombin time. >> = No: *damage* only. Function = albumin + PT
-@recap
-Keep three things. The liver turns ammonia into urea. No liver, and the brain swells. >> +@"ammonia" Liver fails → *ammonia* up → brain *swells*
-Acetaminophen, the number one cause. {NAC|N acetyl cysteine}, the antidote. >> + *Acetaminophen* → *NAC*, early
-Terrible pain with a soft belly. Think of a gut without blood. >> + *Terrible pain, soft belly* → CT angiography
+@flow | One gland, then the whole body
+The gland burns. >> + pancreas: *Pancreas* | digests itself
+The fire goes into the blood. >> + fire: *SIRS* | inflammation everywhere
+And the organs stop, one by one. >> + lungs: *Organ failure* | MODS, then MSOF
+@big | And the stone?
+If a stone blocks the exit, we take it out, by endoscopy. It is {ERCP|E R C P}. >> T Stone in the exit → *ERCP* | an endoscope takes it out
+@big | The same end
+Liver, gut, pancreas. Three disasters, but the same end. Leaking capillaries, and organ failure. >> T Liver, gut, pancreas: *same end* && T@"Leaking" Inflammation → *leaky capillaries* → organ failure
+@part 8
+Last part. At the exam.
+@tf | True or false?
+High {ALT|A L T} means that the liver does not work. >> ? High *ALT* = the liver does not work
+False. It is damage. For the function, {PT|P T} and albumin. >> f False: it is damage. Function = *PT, albumin*
+In liver failure, the brain vessels close. >> ? In acute liver failure, the brain vessels *close*
+False. They open. More blood, more pressure. >> f False: they *open*, more blood, more pressure
+A soft belly excludes a gut without blood. >> ? A *soft* belly excludes mesenteric ischaemia
+False. At the start, it is soft. >> f False: at the start, it is *soft*
+In pancreatitis, gallstones are a little more common than alcohol. >> ? Pancreatitis: *gallstones* a little more common than alcohol
+True. Together, eighty per cent. >> v True: together, *80 %*
+@recap | Keep five things
+Keep five things. Thirst feels salt first. One to two per cent. >> +@"Thirst" Thirst: salt *+1–2 %*, volume *−12–15 %*
+Enzymes are the damage. {PT|P T} and albumin are the function. >> + ALT, AST = damage · *PT, albumin* = function
+The liver stops, ammonia goes up, the brain swells. >> + Liver fails → *ammonia* up → brain *swells*
+Acetaminophen, number one. {NAC|N acetyl cysteine}, early. >> + *Acetaminophen* → *NAC*, early
+Terrible pain, soft belly. {CT|C T} angiography, now. >> + *Terrible pain, soft belly* → CT angiography

@@ -1,13 +1,22 @@
 !title: The four shocks
 !sub: Vital Functions · Cardiovascular function
 !ac: #b3372f
+!parts: The oxygen | The pump | What comes back | Pressure and flow | The body defends | The four shocks | The treatment | At the exam
 @open ef/slides/1JovKdT1OPgX/28.webp c=.04,.21,.79,.895 bk=#000
 A young man breaks his leg on a motorbike. His blood pressure is normal. >> T A broken leg. The blood pressure is *normal*.
 But he is pale and cold, and his heart runs at one hundred twenty eight. >> T Pale, cold, heart rate *128*
 Is he in shock? Yes. And you will see why. >> T TITLE
+@part 1
+Part one. The oxygen.
 @big | Shock is about oxygen
 Shock is not a low blood pressure. Shock is when the cells do not get enough oxygen. >> T Not "low blood pressure"… && T@"cells" The *cells* do not get enough *oxygen*
 The heart gives one thousand millilitres of oxygen a minute. The cells use two hundred fifty. The rest is the reserve. >> T@"thousand" *1000 mL* given, *250 mL* used | each minute; the rest is the reserve
+@list | What carries the oxygen?
+How much oxygen do we give? Two things. The flow of the heart. >> + heart: The *flow* | cardiac output, *5 L/min*
+And what the blood carries. The hemoglobin, and its saturation. >> + rbc: What the blood *carries* | hemoglobin × saturation
+So a patient who bleeds loses two times. Less flow, and less hemoglobin. >> x *Bleeding* | less flow *and* less hemoglobin
+@part 2
+Part two. The pump.
 @fig ef/slides/1JovKdT1OPgX/10.webp c=.025,.235,.6,.985 cut | What decides the output
 Cardiac output is the heart rate, times the volume of one beat. >> F && N@"output" *CO = HR × SV*
 And four things decide it. The rate. The preload, how full the heart is. The contractility, how strong it is. The afterload, what it pushes against. >> F && O@"rate" .16,.315,.085,.09 && O@"preload" .5,.315,.085,.07 && O@"contractility" .153,.87,.11,.09 && O@"afterload" .5,.842,.09,.07 && N@"preload" *Preload*: how full && N@"contractility" *Contractility*: how strong && N@"afterload" *Afterload*: against what
@@ -15,26 +24,88 @@ And four things decide it. The rate. The preload, how full the heart is. The con
 The more you fill the heart, the stronger it beats. This is Frank Starling. You move along the curve. >> F && N@"Frank" *Frank–Starling*: along the curve
 With adrenaline, it is a new curve, higher. >> F && H@"higher" ↑ contractility && N@"new" *Contractility*: a new curve
 In heart failure the curve is low and flat. If you give fluid, you only flood the lungs. >> F && H@"failure" heart failure && N@"flood" Failure: fluid *floods the lungs*
+@part 3
+Part three. The heart pumps what comes back.
+@stage | A bathtub
+Think of a bathtub. The tap is the blood that comes back, from the veins. >> I v:drop 14,42,1.1 | venous *return* && I@"bathtub" t:glass;f=.55 50,42,1.7 | right *atrium* && A@"comes" v t
+The drain is the heart. >> I h:heart 86,42,1.2 | the *heart*, the drain && A@"heart" t h
+A strong heart empties the bath. So the level goes down. >> P h && V@"level" t f=.25 && t@"level" 50,82,36 strong heart: the level (CVP) *falls*
+A weak heart lets it fill. The level goes up. >> V@"level" t f=.9 && t@"weak" 50,93,36 weak heart: the level *rises*
+@table w=.32 | What changes the return? | Change | Venous return
+You lose blood. Less comes back. >> + *Bleeding* | *less*
+You give blood, or the veins squeeze. More comes back. >> + *Transfusion*, tight veins | *more*
+Something blocks the door of the heart. Less comes back. >> + *Tamponade*, pneumothorax | *less*: the door is blocked
+@part 4
+Part four. Pressure, and flow.
+@big | The trap: a normal pressure
+Why was his pressure normal? Because pressure is flow, times resistance. >> T@"pressure is" *MAP = CO × SVR* | pressure = flow × resistance
+He lost blood, so the flow is low. But his vessels are tight. The number looks good, and the cells are hungry. >> T@"flow" Flow low × resistance high = *normal* pressure && T@"cells" The *cells* are hungry | lactate goes above 2
+@table w=.32 | The oxygen that comes back (SvO₂) | Situation | SvO₂
+Now look at the blood that comes back to the heart. Normally, it still has seventy per cent of its oxygen. >> + Normal | *70–75 %*
+If the flow is low, the cells take more. So it falls. >> + Low flow, or *bleeding* | *low*: the cells take more
+In sepsis, the cells cannot take it. So it stays high. It is a trap. >> + *Sepsis* | normal or *high*: the cells cannot use it
+@part 5
+Part five. The body defends itself.
+@flow | In a few seconds
+You bleed. The pressure falls. The sensors in the neck feel it. >> + wave: Baroreceptors | carotid, aorta
+They wake up the sympathetic system. >> + bolt: Sympathetic | in *seconds*
+The heart runs. >> + heart: Heart | *faster*, stronger
+And the vessels close in the skin, and in the gut. The brain and the heart are served first. >> + brain: Vessels close | *brain* and *heart* first
+@list | Look, do not wait for the pressure
+So look at three windows. The skin. Cold, pale, slow to refill. >> + hand: *Skin* | cold, pale, refill > 3 s
+The kidney. Little urine. >> + kidney: *Kidney* | little urine
+The brain. Confusion. >> + brain: *Brain* | confusion, sleepy
+And the lactate. The cell without oxygen makes acid. >> + mol: *Lactate* > 2 | glucose without oxygen
+@list steps | Three stages
+Three stages. First, the body holds. The pressure can be normal. >> + *Compensated* | pressure normal, fast heart
+Then it cannot hold any more. The pressure falls. >> + *Decompensated* | the pressure falls
+Then the organs die, even if you repair the circulation. >> x *Irreversible* | the organs die
+@part 6
+Part six. The four shocks.
 @draw four | Four parts, four shocks
 The circulation needs four things. First, a full tank. If the blood is lost, it is hypovolemic shock. >> 1
 A good pump. If the heart is weak, it is cardiogenic shock. >> 2
 Pipes with some tone. If they open too wide, it is distributive shock. The most common cause is sepsis. >> 3
 And a free path. If something blocks it, it is obstructive shock. Like blood around the heart, or a big clot in the lung. >> 4
+@table w=.24 | The fingerprint | Shock | Output (CO) | Filling (CVP) | Vessels (SVR)
+Each shock has a fingerprint. Hypovolemic. Low output, empty veins, tight vessels. >> + *Hypovolemic* | ↓ | *↓* | ↑
+Cardiogenic. Low output, full veins, tight vessels. >> + *Cardiogenic* | ↓ | *↑* | ↑
+Obstructive. The same numbers. But the lungs are clear. >> + *Obstructive* | ↓ | *↑* | ↑
+Distributive. The vessels are open. The output can be high. >> + *Distributive* | ↑ or normal | ↓ or normal | *↓*
 @list | Read the shock with your eyes
 Look at the neck veins. Flat? The tank is empty. >> +@"Flat" Neck veins *flat* | the tank is empty
 Full veins, and water in the lungs? The pump is failing. >> +@"water" Veins *full*, crackles in the lungs | the pump fails
 Full veins, but clear lungs? The path is blocked. >> +@"clear" Veins *full*, *clear* lungs | the path is blocked
 Warm hands, and fever? The pipes are too wide. It is sepsis. >> +@"Warm" *Warm* hands, fever | the pipes are too wide
-@big | The trap: a normal pressure
-Why was his pressure normal? Because pressure is flow, times resistance. >> T@"pressure is" *MAP = CO × SVR* | pressure = flow × resistance
-He lost blood, so the flow is low. But his vessels are tight. The number looks good, and the cells are hungry. >> T@"flow" Flow low × resistance high = *normal* pressure && T@"cells" The *cells* are hungry | lactate goes above 2
 @quiz
 In three shocks, the vessels are tight. In which one is the resistance low? >> ? In which shock is the *SVR low*?
 Distributive shock. Only this one. >> = *Distributive* shock, only this one
+@part 7
+Part seven. The treatment.
 @list | Treat with two hands
 One hand supports. {V, I, P|V. I. P}. Ventilate, infuse, pump. >> +@"supports" Support: *V-I-P* | ventilate, infuse, pump
 The other hand fixes the cause. Stop the bleeding, open the artery, give antibiotics, or remove the block. >> + Fix the *cause* | the only thing that stops the shock
-@recap
-Keep three things. Shock is not enough oxygen for the cells, even with a normal pressure. >> +@"oxygen" Shock = not enough *oxygen*, even if the BP is normal
+@table w=.28 | Each shock has its key | Shock | The key
+Hypovolemic. Fluid, blood, and stop the bleeding. >> + *Hypovolemic* | fluid, blood, *stop the bleeding*
+Cardiogenic. Be careful with fluid. Dobutamine, and open the artery. >> + *Cardiogenic* | little fluid, *dobutamine*, open the artery
+Distributive. Noradrenaline, and antibiotics. In allergy, adrenaline in the thigh, at once. >> + *Distributive* | *noradrenaline*, antibiotics · allergy: *adrenaline*
+Obstructive. A needle in the chest, or a drug for the clot. >> + *Obstructive* | *remove* the block: needle, drain, thrombolysis
+@list | Is it working?
+Is it working? The mean pressure is above sixty five. >> y Mean pressure | *≥ 65*
+The urine comes back. >> y Urine | *≥ 0.5 mL/kg/h*
+And the lactate falls. >> y Lactate | it *falls*
+@part 8
+Last part. At the exam.
+@tf | True or false?
+A normal blood pressure excludes a shock. >> ? A *normal* blood pressure excludes a shock
+False. The vessels can hide the loss. >> f False: tight vessels *hide* the loss
+In a haemorrhage, the heart rate falls. >> ? In a haemorrhage, the heart rate *falls*
+False. It rises. The volume of the beat falls. >> f False: it *rises*. The stroke volume falls
+Tamponade is an obstructive shock. >> ? *Tamponade* is an obstructive shock
+True. The heart muscle is healthy. >> v True: the heart muscle is healthy
+@recap | Keep five things
+Keep five things. Shock is not enough oxygen for the cells, even with a normal pressure. >> +@"oxygen" Shock = not enough *oxygen*, even if the BP is normal
+Four things decide the output. >> + *Rate, preload, contractility, afterload*
 Tank, pump, pipes, path. >> + *Tank*, *pump*, *pipes*, *path*
-And only distributive shock has a low resistance. >> + Low *SVR* = distributive only
+Only distributive shock has a low resistance. >> + Low *SVR* = distributive only
+Support the patient, but fix the cause. >> + *V-I-P* helps, the *cause* heals

@@ -1,30 +1,90 @@
 !title: He does not answer: open the airway
 !sub: First Aid · Unresponsive victim
 !ac: #2c6b3f
+!parts: Does he answer? | Why the airway closes | Open it | Does he breathe? | On the side | At the exam
 @open ef/sum/img/fa/ca_mask.jpg
 A man is on his back. He does not answer. >> T On his back. He does *not answer*.
 In a few minutes, he can die. And the killer is in his own mouth. >> T The killer is in his *own mouth*
 It is his tongue. >> T TITLE
+@part 1
+Part one. Does he answer?
+@stage | Tap, and speak
+Tap his shoulders. Speak loudly. >> I p:person 25,45,1.7 | the victim && I h:hand 50,45,1.2 | *tap* and speak && A h p
+Three questions. Can you hear me? Open your eyes. What is your name? >> t@"Can" 78,30,38 *C*an you hear me? && t@"Open" 78,45,38 *O*pen your eyes && t@"What" 78,60,38 *W*hat is your name?
+The first letters make a word. Cow. >> t 78,76,46 = *COW*
+@list | No answer?
+No answer, no movement, the eyes stay closed? >> x *No answer* | no movement, eyes closed
+Shout for help. Someone calls fifteen, and brings the defibrillator. >> + phone: *Shout* for help | someone calls 15, and brings the AED
+And you, you open the airway. >> y You *open* the airway | now
+@part 2
+Part two. Why does the airway close?
 @fig vf-fa-FA2-0 | The tongue closes the door
 He is not awake, so his muscles are soft. The tongue falls back, and it closes the throat. >> F && H@"tongue falls" Tongue falls back && N@"tongue falls" The *tongue* falls back
+@vs Two kinds of block | tongue: Anatomical | tooth: Mechanical
+There are two kinds. Anatomical. It is his own body, like the tongue. >> L@"tongue" the *tongue* && L@"tongue" the epiglottis
+Mechanical. It is an object. Food, a tooth, false teeth. >> R@"Food" *food* && R@"tooth" a tooth, *false teeth*
+@list | He cannot protect his lungs
+And there is a second danger. He cannot cough, and he cannot swallow. >> + He cannot *cough* or swallow | he is not awake
+If he vomits, it goes down, into his lungs. >> x Vomit goes to the *lungs* | this is aspiration
+@part 3
+Part three. Open it.
+@fig vf-fa-FA2-0 | Head tilt, chin lift
 So open the door. One hand on the forehead, tilt the head back. >> F && H@"forehead" hand on forehead && N@"tilt" *Head tilt*
 Two fingers under the chin, and lift. The tongue comes up, and the air can pass. >> F && H@"fingers" fingertips && H@"air" Head tilt + chin lift && N@"lift" *Chin lift*
 @fig ef/sum/img/fa/fa_jaw.jpg | And if the neck is broken?
 He fell from a roof. Do not tilt the head! Push the jaw forward, with the head still. It is the jaw thrust. >> F && N@"tilt" Fall, big trauma: *no head tilt* && N@"jaw" *Jaw thrust*, the head stays still
-@list | The order, every time
-One. Tap the shoulders, and speak loudly. No answer? Shout for help. >> +@"Tap" *Tap* and *speak* | no answer → shout for help, 15
-Two. Open the airway. If you see blood or broken teeth, take them out with two fingers. Do not push. >> +@"Open" *Open* the airway | sweep what you can see, never push deeper
-Three. Look, listen, and feel. For ten seconds, not more. >> +@"Look" *Look, listen, feel* | 10 seconds maximum
-Four. If he breathes, put him on his side. >> y@"breathes" He breathes → *on his side*
+@table w=.36 | Which one? | Situation | You do
+So, which one? For most people, tilt and lift. >> + *Most* people | head tilt + chin lift
+A fall, or a big trauma. Jaw thrust. >> + *Fall*, big trauma | jaw thrust, no tilt
+@list | Clean the mouth
+Look in the mouth. Blood, vomit, false teeth? Take them out with two fingers. >> y *Two fingers* | blood, vomit, false teeth
+But never push deeper. >> x Never *push* it deeper | take only what you can see
+@fig ef/sum/img/fa/fa_npa.jpg | A tube in the nose
+If you are trained, a small tube can keep the way open. In the nose, or in the mouth. >> F && N@"tube" A small *tube* keeps the way open && N@"mouth" Nose or mouth, for *trained* people
+@part 4
+Part four. Does he breathe?
+@flow | Ten seconds, not more
+Put your ear near his mouth. Look. Does the chest move? >> + eye: *Look* | the chest goes up and down
+Listen. Is there air? >> + ear: *Listen* | air, a whistle?
+Feel. Is there air on your cheek? >> + face: *Feel* | air on your cheek
+Ten seconds, not more. >> + clock: *10 seconds* | maximum
+@list | Be careful
+Be careful. Blue lips mean no oxygen. >> x *Blue* lips and nails | no oxygen
+And slow, strange gasps are not breathing. >> x *Gasps* | this is not normal breathing
+@part 5
+Part five. On the side.
 @fig ef/sum/img/fa/fa_rec.jpg | The recovery position
 Why on the side? If he vomits, it goes out. It does not go to the lungs. >> F && N@"vomits" Vomit and blood go *out*, not to the lungs
 Only for someone who is unconscious, and breathing. >> F && N@"unconscious" Only if *unconscious + breathing*
 @fig ef/sum/img/fa/fa_preg.jpg | A pregnant woman
 A pregnant woman goes on her left side. Never the right. >> F && N@"left" Pregnant: *left* side
+@list | How do you put him?
+How do you put him? On his side, or almost on his belly. >> + On the *side* | or almost on the belly
+The lower arm can be bent, or straight. Both are right. >> + The lower *arm* | bent or straight, both are right
+The mouth looks at the ground. So the liquid can fall out. >> y *Mouth* to the ground | the liquid falls out
+And never on his back, if you leave him alone. >> x Never on his *back* | the tongue falls again
+@flow | The full order
+Now the full order. The exam loves it. Does he answer? >> + ear: *Answer?* | tap, speak
+Open the airway. >> + mouth: *Airway* | tilt, lift, clean
+Does he breathe? >> + lungs: *Breathing?* | 10 seconds
+And if he breathes, on his side. Then check again, until the ambulance comes. >> + bed: On his *side* | keep checking
 @quiz
 He is unconscious, and he does not breathe. Recovery position? >> ? Unconscious and *not breathing*. Recovery position?
 No! Start {CPR|C P R}. >> = *No*: start CPR
-@recap
-Keep three things. The tongue closes the airway. Head tilt, chin lift. >> +@"tongue" *Tongue* → head tilt, chin lift
-Neck injury? Jaw thrust. >> + Neck injury → *jaw thrust*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+Pushing on the chest opens the airway. >> ? *Chest compressions* open the airway
+False. Tilt the head, and lift the chin. >> f False: *head tilt, chin lift*
+The recovery position is for someone unconscious, who breathes. >> ? The recovery position: unconscious *and breathing*
+True. You need both. >> v True: you need *both*
+A pregnant woman goes on her right side. >> ? A *pregnant* woman goes on her right side
+False. On the left. >> f False: on the *left*, to free the big vein
+You check the breathing for one minute. >> ? You check the breathing for *one minute*
+False. Ten seconds, not more. >> f False: *10 seconds* maximum
+@recap | Keep five things
+Keep five things. The tongue closes the airway. >> +@"tongue" The *tongue* closes the airway
+Head tilt, chin lift. If the neck is hurt, jaw thrust. >> + *Head tilt, chin lift*. Neck hurt → *jaw thrust*
+Two fingers to clean, and never push. >> + *Two fingers*, never push deeper
+Look, listen, feel. Ten seconds. >> + *Look, listen, feel*: 10 seconds
 Breathing? On the side. Not breathing? {CPR|C P R}. >> + Breathing → *side*. Not breathing → *CPR*

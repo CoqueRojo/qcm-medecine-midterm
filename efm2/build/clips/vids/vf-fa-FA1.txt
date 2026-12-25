@@ -1,34 +1,102 @@
 !title: The first minute: protect, alert, check
 !sub: First Aid · The scene
 !ac: #2c6b3f
+!parts: What is first aid? | Protect | On the road | Check, call, care | The five letters | At the exam
 @open ef/slides/1wDz9vMLocan/2.webp c=.52,.6,.94,.92
 You see a car accident. A man is on the road. You want to run to him. >> T A car accident. A man is on the road.
 Stop. If you run, you can be the second victim. >> T *Stop.* Do not be the second victim.
 So what do you do in the first minute? >> T TITLE
+@part 1
+Part one. What is first aid?
+@big | Before the ambulance
+First aid is simple help, at once, before the professionals arrive. >> T Simple *help*, at once | before the professionals arrive
+@list num | Three aims, three P
+It has three aims. Keep him alive. >> + *Preserve* life | keep him alive
+Stop it from getting worse. >> + Prevent *worsening* | stop the damage
+And help him recover. >> + *Promote* recovery | help him get better
+But it is not the final treatment. The hospital does that. >> x The *final* treatment | not you: the hospital
+@list | Who can do it?
+Who can do it? Everyone. A doctor, a student, your neighbour. >> y *Everyone* | professionals, trained people, neighbours
+Four duties. Stay calm. >> + Stay *calm* | first control yourself
+Do only what you know. >> + Do what you *know* | act within your training
+Call the professionals, and make the place safe. >> + *Call*, and make it *safe* | before you act
+@part 2
+Part two. Protect.
 @list | Who comes first?
 Safety has an order. You first. Yes, you. >> +@"You" *You*
 Then your team. Then the victim. >> +@"team" Your *team* && +@"victim" The *victim*
 Before you move, look. Fire, smoke, electricity, cars. Then put your gloves on. >> +@"look" Look for *hazards* | fire, smoke, electricity, traffic, glass && +@"gloves" Put on *gloves*, mask, glasses
+@stage | What can hurt you?
+Look for what can hurt you. Fire, and smoke. >> I f:fire 15,34,1.1 | *fire*, smoke
+Electricity. A cable on the ground. >> I e:bolt 38,34,1.1 | *electricity*
+The other cars. >> I c:car 62,34,1.1 | *traffic*
+Chemicals, and blood. >> I b:virus 85,34,1.1 | *blood*, chemicals
+And people. Some are angry, or armed. >> I p:face;m=pain 50,78,.95 | *angry* or armed people
+@list | Four rules
+So, four rules. Do not run in. >> x Do not *run* in | look first
+Remove the danger, if you can. >> + *Remove* the danger | or keep away
+Do not guess how bad it is, before you look. >> x Do not *assume* | examine first
+And protect your hands, your mouth, and your eyes. >> y *Gloves, mask, glasses* | this is called PPE
+@part 3
+Part three. On the road.
 @fig vf-fa-FA1-0 w | On the road
 Put a warning sign on both sides. Not only one. >> F && H@"sides" both sides
 Turn the engine off. Pull the handbrake, and block the wheels. >> F && H@"engine" engine OFF && H@"wheels" blocks under
 Nobody smokes. Move the victim to safety, and call fifteen. Say where, and what. >> F && H@"smokes" no smoking && H@"victim" Victim moved && H@"where" Call 15
 And if the car is on its side, leave it. Never turn it back on its wheels. >> F
+@vs On the road | ok: Do | no: Never
+So, on the road. Engines off, handbrake, blocks. >> L@"Engines" *engines* off, handbrake, blocks
+Warn the cars, on both sides. >> L@"both" warn on *both* sides
+Never turn a car back on its wheels. >> R@"turn" turn a car back on its wheels
+And never a cigarette. >> R@"cigarette" *smoke* near the cars
+@part 4
+Part four. Check, call, care.
 @big | The 3 Cs
 Then, three words. Check. Call. Care. >> T@"Check" *Check* → *Call* → *Care* | the victim, the EMS (15), the victim
 Not circulate. This is the exam trap. >> T Not "circulate"
+@flow | The call
+You call fifteen. What do you say? Where you are. Be exact. >> + phone;c=#2c6b3f: *Where* | map, street, a big building
+What happened. >> + car: *What* | accident, fall, fire
+How many people, and how they are. >> + person: *How* they are | how many, awake or not
+And you send someone, for the first aid kit, and the defibrillator. >> + aed: *Send* someone | first aid kit, AED
+@vs Call first, or care first? | Call first | Care first
+An adult who does not answer. Call first. >> L@"adult" an *adult* who does not answer
+But for choking, big bleeding, or a child who does not answer, you care first. Then you call. >> R@"choking" *choking* && R@"bleeding" big *bleeding* && R@"child" a *child* or a baby who does not answer
+@part 5
+Part five. The five letters.
 @fig vf-fa-FA1-1 | Check: in the order they kill
 Now the check. Five letters, in the order they kill. >> F && N@"order" The order in which they *kill*
 A, the airway. B, the breathing. C, the circulation, and the bleeding. >> F && H@"airway" Airway && H@"breathing" Breathing && H@"circulation" Circulation
 D, does he answer? E, look at the whole body, and keep it warm. >> F && H@"answer" Disability && H@"whole" Exposure
 If you find a problem, stop, fix it, and then go on. >> F && H@"stop" problem found && N@"fix" Problem? *Fix it*, then go on
-@vs Call first, or care first? | Call first | Care first
-An adult who does not answer. Call first. >> L@"adult" an *adult* who does not answer
-But for choking, big bleeding, or a child who does not answer, you care first. Then you call. >> R@"choking" *choking* && R@"bleeding" big *bleeding* && R@"child" a *child* or a baby who does not answer
+@table w=.24 | What do you look for? | Letter | You check
+Let's see them again. A. Is the way open? After a fall, think of the neck. >> + *A* irway | open? after a fall, think of the *neck*
+B. Look, listen, feel. Ten seconds. >> + *B* reathing | look, listen, feel, *10 seconds* maximum
+C. The pulse, the skin, the blood on the ground. >> + *C* irculation | pulse, skin, *bleeding*
+D. Does he answer? >> + *D* isability | does he *answer*?
+E. Undress him, look everywhere, and cover him. >> + *E* xposure | look everywhere, keep *warm*
+@table w=.3 | A quick scale: AVPU | Letter | He…
+For D, a quick scale. Is he alert? >> + *A* lert | is awake
+Does he answer to your voice? >> + *V* oice | answers when you speak
+Or only to pain? >> + *P* ain | answers only to pain
+Or not at all? >> + *U* nresponsive | does not answer
 @quiz
 Is first aid the definitive treatment? >> ? Is first aid the *definitive* treatment?
 No. Three aims. Keep him alive, stop it from getting worse, and help him recover. >> = *No*: preserve life, prevent worsening, promote recovery
-@recap
-Keep three things. Your safety first. >> +@"safety" *Your* safety first
-Check, call, care. >> + *Check, call, care*. EMS = 15
-A, B, C, D, E. In the order they kill. >> + *A B C D E*: fix each problem before the next
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The three {Cs|seas} are check, circulate, care. >> ? The 3 Cs are check, *circulate*, care
+False. Check, call, care. >> f False: check, *call*, care
+On the road, one warning sign is enough. >> ? On the road, *one* warning sign is enough
+False. Both sides. >> f False: *both* sides
+A child who does not answer. Care first, then call. >> ? A *child* who does not answer: care first, then call
+True. For an adult, call first. >> v True: for an *adult*, call first
+In Morocco, the number on the slides is fifteen. >> ? In Morocco, the number on the slides is *15*
+True. >> v True: say *where*, and *what*
+@recap | Keep five things
+Keep five things. Three P. Preserve life, prevent worsening, promote recovery. >> +@"Preserve" *Preserve, prevent, promote*
+Your safety first. Then the victim. >> + *Your* safety first
+On the road, both sides, engines off, no smoking. >> + Road: *both sides*, engines off, no smoking
+Check, call, care. The number is fifteen. >> + *Check, call, care*. EMS = 15
+A, B, C, D, E. Fix each problem before the next. >> + *A B C D E*: fix each problem before the next

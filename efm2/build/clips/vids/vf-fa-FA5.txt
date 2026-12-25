@@ -1,25 +1,73 @@
 !title: Cardiac arrest: the hands that save
 !sub: First Aid · Recognise, call, compress
 !ac: #b3372f
+!parts: What is it? | How do you know? | The chain | Push | The mistakes | At the exam
 @open ef/sum/img/fa/ca_agonal.jpg c=0,0,.47,1
 A man falls. He does not answer. But from time to time, he takes a strange breath. >> T He falls. He makes *strange breaths*.
 So he is alive? No. His heart has stopped. >> T Alive? *No.* His heart has stopped.
 Every minute, he loses ten percent of his chance. >> T TITLE
+@part 1
+Part one. What is it?
+@stage | The pump stops
+The heart is a pump. When it stops, the blood does not move. >> I h:heart;stop=1 22,40,1.3 | the *pump* stops
+The brain has no more oxygen. In a few seconds, he falls. >> I b:brain 55,40,1.3 | no *oxygen* && B h b
+Then the breathing stops too. >> I l:lungs;stop=1 86,40,1.2 | no *breathing*
+No pulse, no breathing, no answer. >> t 50,82,42 no *pulse*, no *breathing*, no *answer*
+@table w=.34 | Four rhythms | Rhythm | What you see
+Four rhythms can do this. Fibrillation. The heart shakes. It is the most common. >> + *VF* | the heart *shakes*
+Tachycardia without a pulse. Too fast to fill. >> + *Pulseless VT* | too fast to fill
+{PEA|P E A}. There is electricity, but no pulse. >> + *PEA* | electricity, but *no pulse*
+And asystole. The line is flat. >> + *Asystole* | a *flat* line
+@table w=.34 | Who? | Age | The usual cause
+Who? After thirty five, it is often the coronary arteries. >> + *Older* people | coronary arteries
+Before thirty five, the heart muscle, or its electricity. >> + *35 or under* | cardiomyopathy, channel disease
+Young athletes. A heart muscle that is too thick. >> + Young *athletes* | hypertrophic cardiomyopathy
+Or it is not the heart at all. A trauma, a poison, no air. >> + *Not* the heart | trauma, poison, no air
+@big | The first sign
+And for one patient in two, it is the first sign of a heart disease. >> T For *1 in 2*, it is the *first* sign | of a heart disease
+@part 2
+Part two. How do you know?
 @big | How do you know?
 Two signs are enough. He does not answer. And he does not breathe normally. >> T *No answer* + *no normal breathing* | = cardiac arrest
 Slow, strange gasps are not breathing. They are a sign of arrest. >> T *Gasping* is not breathing
 If you are not sure, start. You can only help. >> T In doubt? *Start.*
+@flow | In ten seconds
+So, in ten seconds. Tap, and shout. Are you {OK|okay}? >> + hand: *Tap*, shout | "Are you OK?"
+Open the airway, and look at the chest. >> + lungs: *Look* | open the airway first
+The pulse is only for professionals. Ten seconds, not more. >> + clock: *Pulse?* | professionals only, 10 seconds
+@list | Two traps
+Two traps. At the start, his body can shake a little. It looks like epilepsy. When it stops, check the breathing. >> x A short *seizure* | when it stops, check the breathing
+And the gasps. Slow, strange, with noise. >> x *Gasps* | slow, irregular: it is an arrest
+@part 3
+Part three. The chain.
 @list | The chain that saves
 Survival is a chain. First, call fifteen, and ask for a defibrillator. >> +@"call" *Call* 15 | and ask for an AED
 Then push on the chest. >> + *CPR* | push on the chest
 Then the shock, as early as possible. >> + *Defibrillation* | as early as possible
 These three links are yours. The hospital does the rest. >> y@"yours" These three are *yours*
+@bars % 100 | Every minute counts
+Look at his chances. If you do nothing, he loses ten per cent every minute. After one minute, ninety. >> + After 1 minute | 90
+After five minutes, fifty. >> + After 5 minutes | 50
+After nine minutes, almost nothing. >> + After 9 minutes | 10
+@vs You are alone | person: An adult | baby: A child
+You are alone? For an adult, call first, then push. >> L@"call" *call* first && L@"push" then push
+For a child, or a baby, help first, then call. >> R@"help" *help* first && R@"call" then call
+@part 4
+Part four. Push.
 @fig vf-fa-FA5-0 w | Push hard, push fast
 Where? The heel of your hand, on the lower half of the breastbone. >> F && H@"heel" Heel of the hand && N@"lower" *Lower half* of the sternum
 Not on the very tip. >> F && H@"tip" not on the xiphoid
 How deep? Five to six centimeters. It is a lot. >> F && H@"Five" 5–6 cm && N@"Five" Deep: *5–6 cm*
 How fast? One hundred to one hundred twenty a minute. Your arms are straight. >> F && H@"fast" 100–120 && H@"straight" Arms straight && N@"fast" Fast: *100–120* a minute
 Then let the chest come up, fully. If you lean on it, the heart cannot fill again. >> F && N@"come up" Let it come *up* fully
+@list | And the place?
+He must be on something hard. On a bed, you push the bed. >> y A *hard* place | on a bed, you push the bed
+And stop as little as possible. Each stop, the brain has nothing. >> x No *pause* | each stop, the brain has nothing
+@stage | Your hands are the heart
+Remember. When you push, the blood goes to the brain. >> I c:cpr 20,42,1.5 && I b:brain 54,42,1.2 | *push*: blood to the brain && A c b
+When you let it come up, the heart fills again. >> I h:heart 86,42,1.1 | *up*: the heart fills && A@"fills" b h
+@part 5
+Part five. The mistakes.
 @list | The exam mistakes
 One hand on an adult? No. Two hands. >> x@"One" *One hand* on an adult | two hands
 Eighty a minute? Too slow. >> x@"Eighty" *80* a minute | 100 to 120
@@ -27,7 +75,20 @@ Is mouth to mouth obligatory? No. Hands only is allowed. >> x@"obligatory" Mouth
 @quiz
 You are alone, with an adult. What do you do first. Push, or call? >> ? Alone, with an adult: *push* or *call* first?
 Call first. Then push. >> = *Call* first, then push
-@recap
-Keep three things. No answer, no normal breathing. It is an arrest. >> +@"answer" No answer + *no normal breathing* = arrest
+@part 6
+Last part. At the exam.
+@tf | True or false?
+Gasping means that he breathes. >> ? *Gasping* means that he breathes
+False. It is a sign of cardiac arrest. >> f False: it is a sign of *cardiac arrest*
+The speed is eighty to one hundred a minute. >> ? The speed is *80 to 100* a minute
+False. One hundred, to one hundred twenty. >> f False: *100 to 120* a minute
+You must let the chest come up fully. >> ? Let the chest come *up* fully each time
+True. The heart fills. >> v True: the heart *fills*
+The order is shock, call, push. >> ? The order: shock, call, push
+False. Call, push, shock. >> f False: *call, push, shock*
+@recap | Keep five things
+Keep five things. No answer, no normal breathing. It is an arrest. >> +@"answer" No answer + *no normal breathing* = arrest
+In doubt, start. >> + In doubt → *start*
 Call, push, shock. >> + *Call, push, shock*
-Five to six centimeters, one hundred to one hundred twenty, and let it come up. >> + *5–6 cm*, *100–120*/min, full recoil
+Five to six centimeters, one hundred to one hundred twenty. >> + *5–6 cm*, *100–120* a minute
+Let it come up, on a hard place, without stopping. >> + Let it come *up*, hard surface, no pause
