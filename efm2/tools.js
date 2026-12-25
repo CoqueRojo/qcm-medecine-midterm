@@ -61,7 +61,7 @@ window.EFM2TOOLS = (() => {
   const NEWS = [
     ['2026-12-25', '#/s3/anat3', 'A new look for the whole site. At the top of each module, a trace that lights up as you advance'],
     ['2026-12-25', '#/s3', '28 more real questions in Digestive and Endocrine Semiology, 20 of them from the final 2025, and new final exams of Semiology'],
-    ['2026-12-25', '#/signs', 'Key signs: what makes you recognise each disease (Semiology 1), each structure (Anatomy 3) and each idea (Vital Functions), to know by heart, with a quiz'],
+    ['2026-12-25', '#/signs', 'Key signs: what makes you recognise each disease (Semiology 1), each structure (Anatomy 3) and each idea (Vital Functions, Physiology 2), to know by heart, with a quiz'],
     ['2026-12-25', '#/sheet/bioc', 'Values to remember: the few numbers that count, in Clinical Biochemistry and Physiology 2'],
     ['2026-12-25', '#/s3', 'A hint before the answer, and a "Why?" to say out loud after it, on the questions'],
     ['2026-12-25', '#/traps', "The professor's traps: how each professor asks, with real questions"],

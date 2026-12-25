@@ -1,0 +1,982 @@
+# PHYSIOLOGY 2 · "Key signs" (format: see build.js)
+
+## phy2-ren-R1
+= Urea
+! from PROTEINS: the LIVER makes it from ammonia
+x Creatinine: from the muscle
+= Uric acid
+! from NUCLEIC ACIDS; too much: gout and stones
+x Urea: from proteins
+? pr01
+= Creatinine
+! from creatine PHOSPHATE, in the MUSCLE
+x Urea: made by the liver
+? pr01
+= What the kidney removes
+! WASTES, hormones in EXCESS, toxins, drugs
+x Glucose, albumin, red cells: they stay in the blood
+? pr01 pr02 pr17
+= Abnormal urine
+~ Glucosuria
+! GLUCOSE, ALBUMIN, blood CELLS, ketones
+x Urea, creatinine, uric acid, sodium: normal
+? pr07 pr27 pr06
+= What the kidney does NOT control
+! PaCO₂: the LUNGS do it
+x Volume, pressure, osmolarity, electrolytes, pH: the kidney
+? pr05 pr19
+= Erythropoietin (EPO)
+! rises when O₂ is LOW: more RED CELLS
+x Renin: rises when the blood PRESSURE is low
+= Calcitriol
+! the LIVER adds the 1st OH, the KIDNEY the 2nd (1-alpha)
+x PTH: more calcium taken back by the kidney
+
+## phy2-ren-R2
+= Glomerulus
+! ONLY filters
+x Tubule: reabsorbs and secretes
+= Afferent arteriole
+! the WIDE one, the ENTRY: 20 % of the plasma is filtered
+x Efferent: narrow, the exit
+= Efferent arteriole
+! the NARROW one, the EXIT: it keeps the pressure high
+x Afferent: wide, the entry
+= Podocytes
+! their feet make the filtration SLITS
+x Mesangial cells: contract and engulf
+= Mesangial cells
+! CONTRACT like muscle and ENGULF what is trapped
+x Podocytes: the slits
+= Collecting duct
+! NOT a part of the nephron; ADH opens it to WATER
+x Distal tubule: part of the nephron
+= ADH
+~ Collecting duct
+! AQUAPORIN-2 → more water taken back, LESS urine
+x It does not touch the filtration
+? pr00 pr20 pr21
+= Central diabetes insipidus
+! NO ADH: 22.5 L of urine a day
+x Diabetes mellitus: glucose in the urine
+
+## phy2-ren-R3
+= Normal GFR
+~ What is filtered in one day
+! 2 mL per SECOND = 120 mL/min
+x Urine: 1 mL/min
+? pr00 pr21
+= What is filtered in one day
+~ Normal GFR
+! ALL the body water, 4 times; 99 % is taken back
+x The plasma alone: 50 to 60 times
+? pr00 pr20 pr21
+= Basement membrane
+! NEGATIVE: it repels ALBUMIN, 8 nm
+x Endothelium: pores of 70 to 90 nm
+= Net filtration pressure
+! 55 − 30 − 15 = 10 mmHg
+x 55 pushes out; 30 (proteins) and 15 (capsule) push back
+= GFR goes UP
+! squeeze the EXIT (efferent) or open the ENTRY (afferent)
+x Squeeze the entry: it goes down
+= GFR goes DOWN
+! squeeze the ENTRY (afferent) or open the EXIT (efferent)
+x Squeeze the exit: it goes up
+= Inulin
+! filtered, NOT reabsorbed, NOT secreted
+x Glucose: filtered, then ALL taken back
+? pr24
+= End-stage renal failure
+! GFR below 15 mL/min
+- tiredness, oedema, nausea
+x Below 60 is not the end stage
+? pr28
+
+## phy2-ren-R4a
+= Autoregulation of the kidney
+~ Myogenic mechanism; Tubuloglomerular feedback
+! WITHOUT nerves, WITHOUT hormones, from 70 to 175 mmHg
+x Renin and ANP: hormonal control
+= Myogenic mechanism
+! the afferent arteriole is STRETCHED, so it CONTRACTS (Bayliss)
+x Tubuloglomerular feedback: senses the salt
+= Tubuloglomerular feedback
+~ Macula densa
+! too much NaCl → ATP → ADENOSINE → the afferent arteriole closes
+x Myogenic: senses the stretch
+= Macula densa
+! SENSES the NaCl in the tubule (chemoreceptor)
+x Granular cells: sense the pressure
+= Granular cells
+~ Renin
+! hold the RENIN and sense the PRESSURE
+x Macula densa: senses the salt
+
+## phy2-ren-R4b
+= Renin
+~ Granular cells
+! cuts ANGIOTENSINOGEN (from the liver) into angiotensin I
+x ACE: angiotensin I into II
+? pr36 pr41
+= ACE (converting enzyme)
+! in the LUNGS: angiotensin I → II
+x Renin: the first cut, the regulated step
+= Angiotensin II
+! squeezes ALL vessels + the EFFERENT arteriole; aldosterone, ADH, THIRST
+x ANP: does the opposite
+? pr35 pr41
+= Aldosterone
+! keeps SODIUM (and water follows), throws out K⁺
+x ADH: keeps water only
+? pr36 pr41
+= High potassium
+! ALDOSTERONE goes up, RENIN does not change
+x Low blood volume: both go up
+= ANP
+! from the heart ATRIA: DILATES, sodium leaves, the pressure FALLS
+x Renin, angiotensin II, aldosterone, ADH: raise the pressure
+? pr35
+= ACE inhibitors
+~ ANP
+! LOWER the pressure: no angiotensin II is made
+x Renin, ADH, aldosterone: raise it
+? pr35 pr36
+= Inulin
+! NO effect on the blood pressure
+x Aldosterone, ADH, angiotensin II: raise it
+? pr40 pr41
+
+## phy2-ren-R5a
+= Proximal tubule
+! takes back 65 % and ALL the glucose; full of MITOCHONDRIA
+x Loop of Henle: water in one limb, salt in the other
+= Glucose
+! filtered, then ENTIRELY taken back, with Na⁺ (SGLT)
+x Urea, creatinine: stay in part in the urine
+? pr22 pr23 pr42
+= Glucosuria
+~ Glucose; Abnormal urine
+! too MUCH glucose in the blood: the tubule cannot take it all
+x LOW blood glucose never gives it
+? pr22 pr42
+= Na⁺/K⁺ pump
+! at the BASE of the cell, uses ATP: PRIMARY active transport
+x SGLT: secondary, no direct ATP
+= SGLT
+~ Glucose
+! Na⁺ enters and brings its FRIEND: SECONDARY active transport
+x Na⁺/K⁺ pump: uses ATP itself
+? pr22 pr42
+= Juxtamedullary nephron
+! 15 %, LONG loop, vasa recta: CONCENTRATED urine
+x Cortical: 85 %, short loop
+= Cortical nephron
+! 85 %, SHORT loop, peritubular capillaries
+x Juxtamedullary: 15 %, long loop
+
+## phy2-ren-R5b
+= Descending limb
+! WATER leaves, salt stays: 300 → 1200
+x Ascending: salt leaves, water stays
+= Ascending limb
+! SALT leaves, WATER cannot: it builds the gradient
+x Descending: water leaves
+= Countercurrent
+! two tubes side by side, OPPOSITE flows
+x Multiplier: the gradient grows at each turn
+= ADH
+! POSTERIOR pituitary → COLLECTING DUCT, aquaporins; also squeezes the VESSELS
+x Not the proximal tubule, not the atrium, not a vasodilator
+? pr04 pr25 pr26
+= Top of the ascending limb
+~ Ascending limb
+! the most DILUTE fluid: 100 mOsm
+x Tip of the loop: 1200 to 1400
+
+## phy2-ren-R6
+= Normal blood pH
+! 7.35 to 7.45
+x Urine: 5 to 8
+= Acidosis
+! pH below 7.35: K⁺ LEAVES the cells → hyperkalaemia → ARRHYTHMIA
+- weakness, nausea
+x Alkalosis: pH above 7.45
+= Buffers
+! the FASTEST: they hide the H⁺; bicarbonate is the main one
+x Kidney: the slowest
+= Lungs
+! breathe out CO₂: faster breathing RAISES the pH
+x Kidney: works on HCO₃⁻
+= Kidney and pH
+! SECRETES H⁺, takes BACK HCO₃⁻; slow, but the only way out for the other acids
+x "It secretes HCO₃⁻ into the urine" is FALSE
+? pr43
+= Carbonic anhydrase
+~ Kidney and pH
+! CO₂ + H₂O ↔ HCO₃⁻ + H⁺
+x HCO₃⁻ alone cannot cross the tubule wall
+? pr43
+= Urine buffers
+! PHOSPHATES and AMMONIA: the pH cannot go below 4.5
+x Blood: bicarbonate
+
+## phy2-ren-RX
+= Stone in the ureter
+~ Haematuria
+! SUDDEN severe pain in the lower BACK + BLOOD in the urine
+- fever and chills if infected
+x Polyuria is not a sign
+? pr30 pr32
+= Silent stone
+~ Stone in the ureter
+! in the renal PELVIS, or tiny in the bladder: no spasm
+x Ureter: the muscle squeezes, it hurts
+? pr32
+= Risks of stones
+! high CALCIUM, high URIC ACID, urine INFECTIONS, DEHYDRATION
+x Tobacco: bladder cancer
+? pr31
+= Bladder cancer
+! TOBACCO and CHEMOTHERAPY
+- blood in the urine
+x Young age, beer: false
+? pr33
+= Haematuria
+! kidney STONES or PROSTATE cancer
+x Diabetes insipidus, gastric cancer: no blood in the urine
+? pr29
+= Urinary incontinence
+! INVOLUNTARY loss of urine, more frequent with AGE, taboo
+x "Bladder weakness" is the same thing
+? pr34
+
+## phy2-bio-B1
+= Catabolism
+! BREAKS big molecules: GIVES energy (exergonic)
+x Anabolism: builds, costs energy
+= Anabolism
+! BUILDS big molecules: COSTS energy (endergonic)
+x Catabolism: breaks, gives energy
+= Macronutrients
+~ Lipids
+! CARBOHYDRATES, LIPIDS, PROTEINS, WATER
+x Vitamins and minerals: micro. CO₂: not a nutrient
+? pb09
+= Micronutrients
+! VITAMINS and MINERALS: needed every day, in SMALL amounts
+x Water, fats, carbohydrates: macro
+? pb11
+= Fat
+! 9 kcal per gram: the RICHEST
+x Alcohol 7, carbohydrate 4, protein 4
+= Glucose
+! 17 kJ per gram (4 kcal)
+x Fat: 38 kJ per gram
+? pb16
+= Essential nutrients
+! the body CANNOT make them: WHICH ones we need
+x RDA: HOW MUCH we need
+= RDA
+! HOW MUCH per day: changes with age, sex, pregnancy
+x Essential: which ones, the same for all humans
+
+## phy2-bio-B2a
+= Carbohydrates
+! main source of ENERGY + backbone of NUCLEIC ACIDS + cell structure
+x Vitamin D: from cholesterol, not from them
+? pb08
+= Sucrose
+! glucose + FRUCTOSE
+x Lactose: glucose + galactose
+? pb13
+= Lactose
+! glucose + GALACTOSE: milk
+x Maltose: glucose + glucose
+= Maltose
+! glucose + GLUCOSE
+x Sucrose: glucose + fructose
+? pb13
+= Cellulose
+! made of glucose, but humans CANNOT digest it
+x Starch: digested
+? pb13
+= Lactose intolerance
+! no LACTASE: BACTERIA make gas in the large intestine
+- bloating, diarrhoea, cramps
+x Cellulose: nobody has the enzyme
+= Glycolysis
+! in the CYTOPLASM: net 2 ATP, 2 NADH, 2 pyruvate
+x Krebs: in the matrix
+? pb10 pb12
+= Steps of cellular respiration
+~ Glycolysis; Krebs cycle; Electron transport chain
+! glycolysis → acetyl-CoA → KREBS → ELECTRON chain
+x Glycogenesis is NOT one of them
+? pb10
+= FAD
+! takes 2 electrons AND 2 protons; from RIBOFLAVIN
+x NAD⁺: 2 electrons, 1 proton; from niacin
+
+## phy2-bio-B2b
+= Krebs cycle
+~ Steps of cellular respiration; Electron transport chain
+! in the MATRIX: 2 ATP, 4 CO₂, 6 NADH, 2 FADH₂
+x Electron chain: inner membrane
+? pb12 pb10
+= Electron transport chain
+~ Steps of cellular respiration; Krebs cycle
+! on the INNER MEMBRANE: pumps H⁺, makes MOST of the ATP
+x Krebs: matrix. Glycolysis: cytosol
+? pb12 pb10 pb15
+= Oxygen
+! the FINAL electron acceptor: becomes WATER
+x CO₂ comes from the Krebs cycle
+? pb15
+= Two steps of aerobic respiration
+! MATRIX, then MEMBRANE
+x "Three steps: cytosol, matrix, membrane" is false
+? pb15
+= Glycolysis
+! NOT in the mitochondria: makes the PYRUVATE in the cytosol
+x Krebs and electron chain: in the mitochondria
+? pb12
+= Glycogenesis
+! STORES glucose: INSULIN
+x Glycogenolysis: breaks the store
+= Glycogenolysis
+! BREAKS the store: GLUCAGON and ADRENALINE
+x Glycogenesis: insulin
+= Gluconeogenesis
+! makes NEW glucose from lactate, amino acids, glycerol: CORTISOL, fasting
+x Glycogenolysis: from the store
+
+## phy2-bio-B3
+= Lipids
+~ Macronutrients
+! GLYCEROL, FATTY ACIDS, TRIGLYCERIDES, CHOLESTEROL: all of them
+x Fats = only the triglycerides
+? pb14
+= Chylomicrons
+! the BIGGEST, from the GUT, 90 % triglyceride
+x HDL: the smallest
+= VLDL
+! made by the LIVER, carries TRIGLYCERIDES to the fat cells
+x Chylomicrons: from the gut
+= LDL
+! brings CHOLESTEROL to the CELLS and arteries: high = BAD
+x HDL: takes it back
+= HDL
+! takes cholesterol BACK to the LIVER: high = GOOD; smallest, most PROTEIN
+x LDL: brings it to the cells
+= Triglyceride
+~ Lipids
+! 1 glycerol + 3 FATTY ACIDS
+x Cholesterol: not a source of energy
+= Saturated fatty acid
+! only SINGLE bonds: straight, rigid
+x Cis: double bond, bent
+= Cis fatty acid
+! double bond, H on the SAME side: BENT
+x Trans: opposite sides, straight
+
+## phy2-bio-B4
+= Na⁺/K⁺ pump
+! 3 Na⁺ OUT, 2 K⁺ IN
+x "2 Na⁺, 3 K⁺" is false
+= Rigor mortis
+! NO ATP: the myosin heads stay LOCKED on actin
+- stiff muscle
+x Not too much calcium
+? pb40
+= Relaxed muscle
+~ ATP on the myosin head
+! the myosin head is READY: ADP + Pi bound, NOT on actin
+x ATP bound: the moment it lets go
+? pb41
+= Digoxin
+! blocks the Na⁺/K⁺ pump → more CALCIUM in the cell → stronger heart
+x SGLT2 inhibitors: glucose in the urine
+= SGLT2 inhibitors
+! glucose stays in the URINE
+x Digoxin: acts on the heart
+= ATP on the myosin head
+~ Relaxed muscle
+! makes it LET GO of actin
+x Calcium: lets it bind
+
+## phy2-bio-B5a
+= Cyanide
+! blocks COMPLEX IV: O₂ is no longer used
+x DNP: O₂ use goes UP
+= DNP
+! H⁺ LEAK: O₂ use UP, ATP DOWN, HEAT
+x Cyanide: O₂ use down
+= Leptin
+! from the FAT cells, in proportion to the fat: SATIETY
+x Ghrelin: stomach, hunger
+= Ghrelin
+! from the EMPTY STOMACH: HUNGER; stops within 1 h of eating
+x Leptin: fat, satiety
+= Insulin and appetite
+! β cells: satiety, WEAKER than leptin
+x Leptin: the main signal of the fat stores
+= Short-term regulators
+! MINUTES to HOURS: start and stop a meal
+x Long-term: weeks to years
+
+## phy2-bio-B5b
+= PYY
+! from the ILEUM and COLON: STOP eating
+x NPY: in the brain, hunger
+= CCK
+! from the DUODENUM: satiety + BILE and pancreatic enzymes
+x PYY: ileum and colon
+= NPY and AgRP
+! the ACCELERATOR in the brain: HUNGER; ghrelin turns them on
+x α-MSH: the brake
+= POMC and α-MSH
+! the BRAKE in the brain: SATIETY; leptin turns them on
+x NPY, AgRP: the accelerator
+= Arcuate nucleus
+~ NPY and AgRP; POMC and α-MSH
+! reads ALL 5 signals: ghrelin, PYY, CCK, insulin, leptin
+x Paraventricular nucleus: the output
+= Common obesity
+! HIGH leptin that does not work: RESISTANCE
+x ob gene mutation: NO leptin
+= ob gene mutation
+! NO leptin: a child who is ALWAYS hungry
+- obesity
+x Common obesity: leptin is high
+= BMI
+! weight / height²; above 30 = obese
+x Above 25: overweight
+
+## phy2-neu-N1a
+= Preganglionic autonomic neurons
+~ Parasympathetic, at the organ
+! ALL release ACETYLCHOLINE, on NICOTINIC receptors
+x Norepinephrine: after the ganglion, sympathetic
+? pc01
+= Parasympathetic, at the organ
+! ACETYLCHOLINE on MUSCARINIC receptors
+x Sympathetic: norepinephrine on α, β
+= Sympathetic, at the organ
+! NOREPINEPHRINE on α and β receptors
+x Sweat glands: acetylcholine
+= Sweat glands
+~ Parasympathetic, at the organ
+! SYMPATHETIC, but with ACETYLCHOLINE
+x The other sympathetic targets: norepinephrine
+= Adrenal medulla
+~ Fast response to stress
+! EPINEPHRINE and norepinephrine, 4 to 1, straight into the BLOOD
+x No second neuron
+= Cerebrospinal fluid
+! PROTECTS, makes the brain FLOAT, clears WASTE, carries hormones
+x Makes hormones, makes myelin, carries O₂: false
+? pc00
+= Dorsal root
+! SENSORY, goes in
+x Ventral: motor, goes out
+
+## phy2-neu-N1b
+= Rubrospinal tract
+! FLEXORS
+x Lateral vestibulospinal: extensors
+= Lateral vestibulospinal tract
+! EXTENSORS
+x Rubrospinal: flexors
+= Posterior columns
+~ Meissner and Pacinian
+! FINE touch, VIBRATION, joint position
+x Spinothalamic: pain, temperature
+= Spinothalamic tract
+~ Aδ fibre; C fibre
+! PAIN, TEMPERATURE, itch
+x Posterior columns: vibration
+= Merkel and Ruffini
+~ Tonic receptor
+! adapt SLOWLY
+x Meissner and Pacinian: fast
+= Meissner and Pacinian
+~ Phasic receptor; Posterior columns
+! adapt FAST; the second one feels VIBRATION
+x Merkel and Ruffini: slow
+= Dermatome
+! the SKIN of one level of the cord
+x Myotome: the muscles of one level
+
+## phy2-neu-N2a
+= Nissl granules
+! in the SOMA and the DENDRITES, NEVER in the axon
+x Mitochondria, neurofibrils, vesicles: also in the axon
+? pc02 pc03
+= Dendrites
+~ Nissl granules
+! bring signals TO the cell body; only GRADED potentials
+x Axon: carries away, action potentials
+? pc02
+= Axon
+! ONE and only one per neuron, carries the signal AWAY
+x Dendrites: none, one or many
+= Axon hillock
+! the action potential STARTS here
+x Dendrites: only graded potentials
+? pc06
+= Golgi type I
+! LONG axon, from the CNS to an organ
+x Type II: short axon in the cortex
+? pc04
+= Golgi type II
+! SHORT axon, stays in the cortex
+x Type I: long axon
+? pc04
+= Mechanically gated channel
+! opens when it is STRETCHED
+x Ligand-gated: a transmitter. Voltage-gated: the potential
+? pc05
+= Resting potential
+! −70 mV: K⁺ leaks OUT
+x K⁺ alone: −90. Na⁺ alone: +60
+
+## phy2-neu-N2b
+= Rising phase
+~ Depolarisation; EPSP; Fewer Na⁺ channels
+! Na⁺ comes IN
+x Falling phase: K⁺ goes out
+? pc07 pc08
+= Falling phase
+! K⁺ goes OUT
+x Rising phase: Na⁺ comes in
+= Graded potential
+! PROPORTIONAL to the stimulus, fades with distance
+x Action potential: all or none
+? pc09
+= Action potential
+! ALL OR NONE: same size to the end, even in every branch
+x Graded potential: changes with the stimulus
+? pc12
+= Depolarisation
+~ Rising phase
+! POSITIVE feedback: Na⁺ opens more Na⁺ channels
+x Repolarisation: negative feedback
+? pc13 pc08
+= Fewer Na⁺ channels
+~ Rising phase; EPSP
+! a SMALLER action potential: less Na⁺ enters
+x Not because of K⁺
+? pc10
+= Shock in the middle of an axon
+! the potential runs in BOTH directions
+x Normal start at the hillock: one way only
+? pc11
+*
+= Absolute refractory period
+! NO new spike, whatever the stimulus
+x Relative: possible with a very strong stimulus
+= Fast conduction
+! a LARGE axon with MYELIN: jumps from node to node
+x A stronger stimulus does NOT go faster
+
+## phy2-neu-N3a
+= Calcium in the terminal
+! its ENTRY makes the vesicles FUSE: the transmitter is released
+x Na⁺, K⁺, Cl⁻: not the trigger
+? pc14 pc15
+= Temporal summation
+! ONE neuron fires FAST
+x Spatial: SEVERAL neurons at the same time
+? pc16
+= Spatial summation
+! SEVERAL neurons at the SAME time
+x Temporal: one neuron, fast
+? pc16
+= End of the transmitter
+! ENZYME, or REUPTAKE into the presynaptic terminal
+x Lysosomes, postsynaptic cell: false
+? pc17
+= EPSP
+~ Rising phase; Fewer Na⁺ channels
+! Na⁺ in: pushes TOWARD the threshold
+x IPSP: Cl⁻ in, away from it
+= IPSP
+! Cl⁻ in: AWAY from the threshold
+x EPSP: Na⁺ in
+= Glutamate
+! main EXCITATORY transmitter of the brain
+x GABA: main inhibitory
+= GABA
+! main INHIBITORY transmitter of the brain
+x Glutamate: excitatory
+= Tetanus toxin
+! blocks the release of GABA
+- spasms
+x SSRI: block the reuptake of serotonin
+
+## phy2-neu-N3b
+= Receptor potential
+! GRADED, no refractory period; trigger zone on the DENDRITE
+x Other neurons: axon hillock
+= Strong stimulus
+! MORE action potentials + MORE receptors
+x Never BIGGER action potentials
+= Tonic receptor
+~ Merkel and Ruffini
+! adapts SLOWLY: reports a steady state (body position)
+x Phasic: fast, reports a change
+= Phasic receptor
+~ Meissner and Pacinian
+! adapts FAST: reports a CHANGE (touch, smell)
+x Tonic: slow
+= Habituation
+! REPEATED stimulus: LESS response
+x Sensitisation: strong or painful stimulus, more response
+= Sensitisation
+! NOXIOUS stimulus: MORE response (serotonin, cAMP)
+x Habituation: less response
+= Second-order neuron
+! CROSSES, then goes to the THALAMUS
+x First: to the cord. Third: to the cortex
+
+## phy2-neu-N4
+= TRPV1
+! HOT water (45 °C) and CHILI (capsaicin)
+x TRPM8: cold. TRPV2: 52 °C
+? pc18
+= Aδ fibre
+~ Spinothalamic tract; C fibre
+! FAST pain: sharp, well localised
+x C: slow. Aβ: touch
+? pc19
+= C fibre
+~ Second pain; Spinothalamic tract; Aδ fibre
+! SLOW pain: burning, diffuse; substance P
+x Aδ: fast, sharp
+? pc21
+= Second pain
+~ C fibre
+! DELAYED and DIFFUSE
+x First: sharp, at once
+? pc21
+= Enkephalin
+! LESS Ca²⁺ in, LESS transmitter, second neuron HYPERPOLARISED: all three
+x Substance P: makes pain stronger
+? pc20
+= Bradykinin
+! the MOST painful substance
+x Prostaglandins, substance P: only sensitise
+= Referred pain
+! two inputs CONVERGE on the same second-order neuron
+x Phantom pain: the limb is gone
+= Rubbing the skin
+! touch fibres (Aβ) close the GATE
+x Aδ, C: open it
+
+## phy2-neu-N5
+= Near vision (accommodation)
+! ciliary muscle CONTRACTS, zonules RELAX, lens ROUNDER
+x Far: the opposite
+? pc22
+= Light on a photoreceptor
+! HYPERPOLARISES it: cGMP falls, less glutamate
+x In the dark: depolarised
+= Ganglion cells
+! send ACTION POTENTIALS to the brain: their axons make the OPTIC NERVE
+x Rods, cones, bipolar cells: graded potentials
+= Rods
+! DIM light, no colour
+x Cones: colour and detail
+= Cones
+! COLOUR and DETAIL, in daylight
+x Rods: dim light
+= Light reflex
+! in by nerve II, out by nerve III, BOTH pupils
+x Blink: in by V1, out by VII
+= Myopia
+! CONCAVE lens (−)
+- blurred vision
+x Hyperopia: convex (+)
+= Hyperopia
+! CONVEX lens (+)
+- blurred vision
+x Myopia: concave (−)
+= Miosis
+! PARASYMPATHETIC: small pupil
+x Mydriasis: sympathetic, large pupil
+
+## phy2-neu-N6
+= Potassium
+! enters the tips of the HAIR cells: the first ion of hearing
+x Calcium: comes second, lets the glutamate out
+? pc23
+= Endolymph
+! RICH in K⁺: the battery of the cochlea
+x Perilymph: in the two other channels
+= Inner hair cells
+! ONE row, 95 % of the signal
+x Outer: 3 rows, amplify
+= Outer hair cells
+! THREE rows: AMPLIFY and sharpen
+x Inner: send the signal
+= Base of the cochlea
+! STIFF: HIGH pitch
+x Apex: floppy, low pitch
+= Apex of the cochlea
+! FLOPPY: LOW pitch
+x Base: stiff, high pitch
+= Middle ear
+! pressure × 20: lever + large eardrum on a small window
+x Cochlea: turns the wave into a signal
+= Stapedius and tensor tympani
+~ Middle ear
+! protect from LOUD sounds
+x Ossicles: amplify
+
+## phy2-neu-N7
+= Semicircular canals
+! ROTATION of the head
+x Utricle, saccule: tilt and straight movement
+= Utricle and saccule
+! TILT and STRAIGHT movement: crystals (otoconia)
+x Canals: rotation
+= Constant speed
+! the canals feel NOTHING
+x They feel a change of speed
+= Head turns to the right
+! the RIGHT side is EXCITED, the left inhibited
+x The left turn: the opposite
+= Vestibulo-ocular reflex
+! the eyes go OPPOSITE to the head: MLF → III, IV, VI
+x A lesion of the MLF: internuclear ophthalmoplegia
+= Internuclear ophthalmoplegia
+! lesion of the MLF, typical of MULTIPLE SCLEROSIS
+- double vision
+x Third nerve palsy: another place
+= Inferior vestibular nerve
+! POSTERIOR canal + SACCULE
+x Superior: anterior and lateral canals + utricle
+
+## phy2-neu-N8
+= Sweet, umami, bitter
+! G-PROTEIN receptors
+x Salty, sour: ion channels
+? pc26
+= Salty and sour
+! ION CHANNELS: Na⁺ and H⁺
+x Sweet, umami, bitter: G-protein
+? pc26
+= Transduction of smell
+! cAMP → Na⁺ and Ca²⁺ in → Cl⁻ out
+x K⁺ has NO role
+? pc27
+= First relay of smell
+~ Loss of smell
+! OLFACTORY BULB
+x Taste: brainstem first
+= Loss of smell
+~ First relay of smell
+! EARLY sign of PARKINSON and ALZHEIMER
+x Nose disease: the only kind with a causal treatment
+
+## phy2-neu-N9
+= Acute stress
+! SYMPATHETIC up, blood flow to the GUT DOWN
+- fast heart, sweating
+x Cardiac output, cortisol, glucose: all go UP
+? pc28 pc30
+= HPA axis
+~ Slow response to stress
+! CRH → ACTH → CORTISOL
+x Hypothalamus, anterior pituitary, adrenal cortex: in this order
+? pc29
+= Fast response to stress
+~ Acute stress; Alarm stage; Adrenal medulla
+! SECONDS: ADRENALINE from the medulla
+x Slow: cortisol
+= Slow response to stress
+~ HPA axis
+! MINUTES to hours: CORTISOL
+x Fast: adrenaline
+= Alarm stage
+~ Acute stress
+! 1st: fight or flight
+x Resistance, then exhaustion
+= Exhaustion stage
+! the last one: DISEASE appears
+x Resistance: the body still adapts
+
+## phy2-mus-M1
+= Order of the muscle
+! FASCICLE → FIBRE → MYOFIBRIL, from large to small
+x Fibre before fascicle: false
+? pc31
+= Sarcomere
+! the space between two Z LINES
+x Sarcolemma: the membrane
+? pc32
+= Sarcolemma
+! the MEMBRANE of the fibre
+x Sarcoplasm: the cytoplasm
+? pc32
+= Skeletal muscle
+! MANY nuclei at the EDGE, striated, voluntary, FAST
+x Cardiac: one nucleus, striated
+= Cardiac muscle
+! INTERCALATED DISKS, striated, pacemaker
+x Smooth: no striations
+= Smooth muscle
+! NO striations, one central nucleus, the SLOWEST
+x Cardiac: striated
+= Triad
+! 1 T TUBULE + 2 terminal cisternae
+x Sarcomere: from Z to Z
+= A band
+~ A band in a contraction
+! the whole THICK filament: never changes
+x I band: thin only
+
+## phy2-mus-M2
+= Tropomyosin
+! COVERS the binding sites: STOPS myosin
+x Troponin: binds the calcium
+? pc33
+= Troponin
+! binds CALCIUM, then moves the cover away
+x Tropomyosin: the cover
+? pc33
+= A band in a contraction
+~ A band
+! does NOT change
+x H zone and I band: get shorter
+= I band and H zone
+! get SHORTER in a contraction
+x A band: does not change
+= ATP on the myosin head
+~ Relaxed muscle
+! the head LETS GO
+x ADP + Pi leave: the power stroke
+= Isometric contraction
+! TENSION, but NO shortening
+x Isotonic: the muscle shortens
+= Isotonic contraction
+! the muscle SHORTENS
+x Isometric: same length
+= Maximum tension
+! the BEST OVERLAP of thick and thin filaments
+x Too short or too long: less force
+
+## phy2-mus-M3
+= Acetylcholine at the muscle
+! opens ion channels → action potential → contraction
+x It never touches the T tubules or the reticulum
+? pc34
+= Shock far from the end plate
+! the action potential runs in ALL directions
+x "Nothing happens" is false
+? pc35
+*
+= DHP receptor
+! in the T TUBULE: feels the VOLTAGE
+x Ryanodine: lets the calcium out
+= Ryanodine receptor
+! lets the CALCIUM out of the RETICULUM
+x DHP: feels the voltage
+= SERCA
+! pumps the calcium BACK: relaxation
+x Ryanodine: lets it out
+= Low blood calcium
+! TETANY: Na⁺ channels open too easily
+- cramps
+x Not weakness
+= Calmodulin
+! SMOOTH muscle: takes the place of troponin
+x Troponin: skeletal and cardiac
+
+## phy2-mus-M4
+= Motor unit
+! ONE neuron + ALL its fibres, all of the SAME type
+x One fibre: only one neuron
+= Recruitment
+! the MAIN way to make more force: more MOTOR UNITS
+x Frequency: the second way
+= Fine movement
+! FEW fibres per neuron
+x Strong movement: many fibres per neuron
+= One muscle fibre
+! ALL OR NONE
+x The whole muscle: graded
+= Complete tetanus
+! NO relaxation between the twitches
+x Incomplete: a partial relaxation
+= Incomplete tetanus
+! PARTIAL relaxation between the twitches
+x Complete: none
+= Muscle spindle
+! feels the LENGTH
+x Golgi tendon organ: the tension
+= Golgi tendon organ
+! feels the TENSION
+x Spindle: the length
+
+## phy2-mus-M5
+= Slow fibres (type I)
+! RED, many MITOCHONDRIA, do NOT tire: posture, marathon
+x Type II: white, fast
+= Fast glycolytic fibres
+~ Muscle fatigue
+! WHITE, LARGE, tire QUICKLY: jump, sprint
+x Type I: red, slow
+= Creatine phosphate
+! the FASTEST reserve: about 10 seconds
+x Glycolysis: comes next, gives lactate
+= Muscle fatigue
+~ Fast glycolytic fibres
+! about 30 % of the ATP is lost
+- weakness
+x Rigor: 100 %
+= Rigor mortis
+! 100 % of the ATP is lost: the heads CANNOT let go
+- stiffness
+x Fatigue: 30 %
+= Strength training
+! BIGGER fibres, not MORE fibres
+x Endurance: more mitochondria
+= Endurance training
+! more MITOCHONDRIA, little change in size
+x Strength: bigger fibres
+= Atrophy
+! MYOFIBRILS are lost, the FIBRES stay; reversible
+- weakness
+x Duchenne: the fibres are destroyed
+
+## phy2-mus-M6
+= Myasthenia gravis
+! antibodies on the ACh RECEPTOR, POSTSYNAPTIC: treat with AChE inhibitors
+- weakness
+x Lambert-Eaton: calcium channels, presynaptic
+= Lambert-Eaton syndrome
+! PRESYNAPTIC CALCIUM channels: less ACh is released
+- weakness
+x Myasthenia: the receptor
+= Duchenne dystrophy
+! BOY who falls, climbs up on his ARMS, BIG CALVES, very high CK; NO dystrophin
+- weakness
+x Becker: some dystrophin works, milder
+= Becker dystrophy
+! dystrophin works a LITTLE: milder
+- weakness
+x Duchenne: none at all
+= Amyotrophic lateral sclerosis
+! the MOTOR NEURONS die: the muscles waste
+- weakness
+x Duchenne: the muscle itself
+= McArdle disease
+! SECOND WIND; no muscle PHOSPHORYLASE, lactate does not rise
+- cramps on exercise
+x Tarui: phosphofructokinase
+= Tarui disease
+! no PHOSPHOFRUCTOKINASE
+- cramps on exercise
+x McArdle: second wind
