@@ -1,0 +1,457 @@
+# CLINICAL BIOCHEMISTRY · "Key signs" (format: see build.js). C6 C9 C12 C14 are not on the final.
+
+## bioc-bc-C1
+= Pre-analytical phase
+! ALL steps BEFORE the assay: complex, 68 % of the ERRORS
+x "No risk for the patient" is false
+? bc07
+= Haemolysis
+! POTASSIUM, TRANSAMINASES and the enzymes of the cells look too HIGH
+x Sodium, glucose, chloride: not raised
+? bc02 bn02 bk02
+= Causes of haemolysis
+! SYRINGE, SMALL vein, tourniquet too TIGHT or too CLOSE
+x Vacuum system: it prevents it
+? bc01 bk01 bn04
+= Bilirubin
+! the tube is kept away from LIGHT
+x Glucose, potassium, creatinine: not the problem of light
+? bk03 bn01
+= Creatine kinase
+! goes up with SPORT in the 12 h before (× 4)
+x Creatinine, calcium, bilirubin: not this one
+? bc03
+= Transport of the tubes
+! UPRIGHT, within 2 HOURS, in the DARK, no shaking
+x Lying, 24 h, room temperature, daylight: false
+? bc00 bc09 bn05 bm03
+= Pregnancy in the lab
+! ALP goes UP; IRON and PROTEINS go DOWN
+x Glucose is not in this list
+? bk04 bn03
+= Sampling material
+! SINGLE use, CE marking, respect its limits
+x Multiple use: false
+? bm02
+
+## bioc-bc-C2
+= Peripheral hyperthyroidism
+~ Graves disease
+! FT4 HIGH + TSH LOW
+- fast heart, tremor, weight loss
+x Central: both are high
+? bc11 bc14
+= Central hyperthyroidism
+! FT4 HIGH + TSH HIGH too: the pituitary
+- fast heart, tremor
+x Peripheral: TSH is low
+? bc11
+= Graves disease
+~ Peripheral hyperthyroidism
+! antibodies against the TSH RECEPTOR + proptosis
+- fast heart, tremor, weight loss
+x Hashimoto: anti-TPO
+? bc12 bc13 bn10
+= Hashimoto thyroiditis
+! anti-TPO and anti-thyroglobulin antibodies
+- tiredness, weight gain, cold
+x Graves: TSH receptor
+? bc13 bn10
+= Thyroid peroxidase (TPO)
+! OXIDISES the iodide, puts it on thyroglobulin, couples
+x Deiodinase: T4 → T3 in the tissues
+? bc16 bk05
+= Deiodinase
+! T4 → T3 in the TISSUES
+x TPO: works inside the thyroid
+? bc16
+= T3
+! the most ACTIVE, made mostly in the TISSUES
+x T4: 90 % of what the gland secretes
+? bc19 bm07 bk08
+= T4
+! 90 % of what the thyroid SECRETES
+x T3: 10 times more active
+? bc19 bm07
+= TSH
+! from the PITUITARY: turns on every step in the thyroid
+x TRH: from the hypothalamus
+? bc17 bn06
+= Thyroglobulin
+! made and stored in the FOLLICLE: carries TYROSINE and iodine
+x Not made by the liver
+? bm06 bn07
+= MIT and DIT
+! pieces: they stay in the gland, NOT secreted
+x Secreted: T3 and T4
+? bc20
+
+## bioc-bc-C3
+= Catecholamines
+! ADRENALINE, NORADRENALINE, DOPAMINE: the immediate answer to STRESS
+x Phenylalanine: only the precursor. Renin: no
+? bc21 bc22 bc25 bn18 bc27
+= Phenylalanine
+~ Catecholamines
+! the PRECURSOR: → tyrosine → DOPA → dopamine
+x Cholesterol: precursor of the steroids
+? bc22 bn18
+= Adrenaline
+! 80 % of what the adrenal MEDULLA secretes
+x Noradrenaline: mostly in the nerve endings
+? bn17 bc25
+= Tyrosine hydroxylase
+! the step that is BRAKED by the feedback: it makes DOPA
+x PNMT: the last step, makes adrenaline
+? bk09
+= PNMT
+! noradrenaline → ADRENALINE
+x Missing in the neuroblastoma
+= Triggers of catecholamines
+~ Catecholamines
+! LOW pressure, low O₂, HIGH CO₂, LOW glucose, cold, PAIN
+x High glucose, high pressure: no
+? bc26 bm14
+= β2 receptors
+! the bronchi OPEN; uterus and bladder wall RELAX
+x "They block renin" is false
+? bk10 bm15
+= Neuroblastoma
+! CHILD, MALIGNANT: DOPAMINE, VMA in the urine
+x Pheochromocytoma: adult, benign in 90 %
+? bc23 bn20 bm16 bk12
+= Pheochromocytoma
+! ADULT, 90 % BENIGN: HYPERTENSION, plasma METANEPHRINES
+- headache, sweating
+x Neuroblastoma: child, no adrenaline
+? bk12
+
+## bioc-bc-C4
+= Insulin
+! the ONLY hormone that LOWERS the glucose; from the β cells
+x α cells: glucagon
+? bc29 bc37 bm17
+= C-peptide
+! cut from pro-insulin, leaves the cell WITH insulin
+x Not recycled, not from the liver
+? bc35 bm19 bc29 bn22
+= Structure of insulin
+~ Insulin
+! chains A (21) and B (30) + 3 disulphide BRIDGES
+x The C-peptide is not in it
+= Glucose enters the β cell
+! ATP → K⁺ channels CLOSE → Ca²⁺ in → the granules go OUT
+x It never inhibits the secretion
+? bc32 bn21 bm20
+= Insulin on its own β cell
+~ Glucose enters the β cell; Insulin
+! turns on its own GENE: the reserves are filled again
+x "It inhibits its gene" is false
+? bk18 bc32 bn21 bm20
+= What insulin turns ON
+! GLYCOGEN, GLYCOLYSIS, TRIGLYCERIDES, proteins: storage
+x Gluconeogenesis, lipolysis: turned off
+? bc30 bc31 bn23 bm18
+= What insulin turns OFF
+! GLUCONEOGENESIS, GLYCOGENOLYSIS, LIPOLYSIS
+x Glycolysis, lipogenesis: turned on
+? bk19 bc30 bc31
+= HbA1c
+! control of the last 3 MONTHS
+x Fructosamine: 15 days. Fasting glucose: today
+? bn24
+= Fructosamine
+! control over 15 days, when the HAEMOGLOBIN is abnormal
+x HbA1c: 3 months
+
+## bioc-bc-C5a
+= Steroid hormones
+! all from CHOLESTEROL: cortisol, aldosterone, testosterone, estradiol
+x Adrenaline, angiotensin, cholesterol itself: no
+? bc38 bc43 bk13 bn11
+= Pregnenolone
+! the common PRECURSOR of all steroid hormones
+x Progesterone, DHEA: later
+? bk14 bn11
+= 20-22 desmolase
+! the KEY enzyme: cholesterol → pregnenolone; ACTH drives it
+x 21-hydroxylase: a later step
+= Zona glomerulosa
+! ALDOSTERONE: salt
+x Fasciculata: cortisol
+= Zona fasciculata
+! CORTISOL: sugar
+x Reticularis: androgens
+= Zona reticularis
+! ANDROGENS: sex
+x Glomerulosa: aldosterone
+? bc45
+= 21-hydroxylase deficiency
+! AMBIGUOUS genitalia in a girl, no periods, male HAIR; 17-OH-PROGESTERONE high
+- dehydration
+x Cortisol and aldosterone are LOW
+? bc40 bc41 bc44 bn16
+= Cortisol in the fetus
+! matures the LIVER (glycogen) and the LUNG
+x Not the heart, not the kidney
+? bk17 bn13 bm12
+= Addison disease
+! DARK skin, LOW pressure, HIGH potassium
+- tiredness
+x Conn: high pressure, low potassium
+= Conn syndrome
+! HYPERTENSION + LOW potassium: too much ALDOSTERONE
+- headache
+x Cushing: cortisol, fat face and trunk
+= Cushing syndrome
+! FAT face and trunk, hypertension, DIABETES: too much CORTISOL
+- high pressure
+x Conn: aldosterone, low potassium
+
+## bioc-bc-C5b
+= Estradiol (E2)
+! the main one of the ACTIVE woman: from TESTOSTERONE, protects BONE
+x Estrone: menopause. Estriol: pregnancy
+? bc48 bp16 bn14
+= Estrone (E1)
+! MENOPAUSE: made by the FAT cells
+x Estradiol: active woman
+? bc48 bp16
+= Estriol (E3)
+! PREGNANCY: from the feto-placental unit
+x Estradiol: from the ovary
+? bc48
+= Theca
+! makes ANDROGENS
+x Granulosa: turns them into estradiol
+= Granulosa
+! turns androgens into ESTRADIOL
+x Theca: makes the androgens
+= Corpus luteum
+! PROGESTERONE, in the SECOND part of the cycle
+x First part: estrogens
+? bn14
+= Ovary in the 1st trimester
+! the MAIN source of estrogens, kept alive by hCG
+x Placenta: from the 2nd trimester
+? bc39 bc42
+= Leydig cells
+! TESTOSTERONE
+x Sertoli: help the sperm mature
+= Sertoli cells
+! help the SPERM mature
+x Leydig: testosterone
+= GnRH
+! makes the pituitary release FSH and LH
+x Not GH, not ACTH
+? bn15
+= LH surge
+! OVULATION, then progesterone
+x FSH: the estrogens
+
+## bioc-bc-C7
+= Cytolysis
+! AST, ALT, LDH go UP: the cells are BROKEN
+- tiredness
+x Cholestasis: ALP and GGT
+? bk28 bc56
+= Cholestasis
+! ALP, GGT, CONJUGATED bilirubin go UP: itching, PALE stools
+- jaundice
+x Cytolysis: AST and ALT
+? bc55 bn33
+= Liver insufficiency
+! ALBUMIN and clotting factors DOWN, AMMONIUM UP
+- jaundice, tiredness
+x Cytolysis: the enzymes go up
+? bn34
+= ALT
+! the most LIVER-specific transaminase
+x AST: also in the heart and the muscle
+? bc56 bn30
+= AST
+! also in the HEART and the MUSCLE
+x ALT: more specific of the liver
+? bc56 bn30
+= Acute hepatitis
+~ Cytolysis
+! transaminases VERY high
+- jaundice, tiredness
+x Chronic hepatitis, cholestasis: only moderate
+? bk28 bc56
+= High ALP without disease
+! CHILD who grows, PREGNANCY
+x Adults are not higher than children
+? bn31
+= Ammonium
+! made by most cells, TOXIC for the BRAIN, removed ONLY by the LIVER as urea
+x Not from carbohydrates
+? bc54 bn34 bk24
+= Bile
+! NEUTRALISES the acid of the stomach, helps to absorb FAT
+x Not carbohydrates, not proteins
+? bc61 bk27
+= Isolated high GGT
+! ALCOHOL
+x With ALP: cholestasis
+= What the liver does NOT make
+! INSULIN and IMMUNOGLOBULINS
+x Albumin, transferrin, clotting factors, bile: it makes them
+? bc57 bk25 bn29
+
+## bioc-bc-C8
+= Creatinine
+! waste of the MUSCLE: follows the muscle mass and the GFR
+x Urea: changes with food and water
+? bn35
+= Urea
+! made by the LIVER: changes with PROTEINS eaten and WATER
+x Creatinine: does not depend on food
+? bc63
+= Cystatin C
+! more ACCURATE, EARLY, good when the MUSCLE mass is LOW
+x Creatinine: depends on the muscle
+? bc64
+= Uric acid
+! end of the PURINE bases; UP in kidney failure
+x Urea: end of the proteins
+? bk32 bn36
+= Creatinine clearance
+! U × V / P: gives the GRADE of the chronic kidney failure
+x It does not test the tubules
+? bk31 bn37
+= Microalbuminuria
+! 30 to 300 mg in 24 h: EARLY damage of the GLOMERULUS in DIABETES
+- no sign
+x Not a sign of the tubules
+? bk30 bn39
+= Chronic kidney failure
+! ACIDOSIS, potassium UP, calcium DOWN, phosphate and PTH UP
+- tiredness
+x Glucose, iron: not the markers
+? bc65 bn38
+= Bone disease of the kidney
+~ Chronic kidney failure
+! VITAMIN D is no longer activated: PTH goes UP
+- bone pain
+x "Low PTH" is false
+? bk29
+= Oliguria
+! below 0.6 L in 24 h
+x Anuria: below 0.1 L
+= Anuria
+! below 0.1 L in 24 h
+x Oliguria: below 0.6 L
+
+## bioc-bc-C10
+= Myocardial infarction
+~ Troponin
+! TROPONIN: the most sensitive and SPECIFIC marker
+- chest pain
+x BNP: heart failure. AST: not specific
+? bc74
+= Troponin
+~ Myocardial infarction
+! positive 2 h after the pain (hypersensitive test); protein of the CONTRACTION
+x BNP: a hormone of the stretched heart
+? bk22 bn25
+= Chronic heart failure
+~ BNP
+! BNP and NT-proBNP
+- dyspnoea, oedema
+x Troponin, CK-MB: infarction
+? bc75 bn27 bc76
+= BNP
+~ Chronic heart failure
+! from the STRETCHED heart: DIURETIC, opens the vessels
+x Aldosterone: does the opposite
+? bp28 bc76
+= NT-proBNP
+~ Chronic heart failure; BNP
+! more practical, but DISTURBED in KIDNEY failure
+x BNP: more constraints
+? bc76
+= Coronary risk
+! ULTRASENSITIVE CRP: low but LASTING
+- no sign
+x Classic CRP: inflammation
+? bc77 bk21
+= CK-MB, myoglobin, LDH, AST
+! OLD markers: NOT specific of the heart
+x Troponin: specific
+? bk20
+
+## bioc-bc-C11
+= PTH
+! CALCIUM UP, PHOSPHATE DOWN; from the PARATHYROIDS
+x Calcitriol: both up. Calcitonin: both down
+? bc79 bk48 bn43
+= Calcitriol
+! CALCIUM UP and PHOSPHATE UP; LIVER, then KIDNEY
+x PTH: phosphate down
+? bc80 bk47 bn44
+= Calcitonin
+! CALCIUM DOWN, PHOSPHATE DOWN; C cells of the THYROID
+x PTH: calcium up
+? bn45 bc79
+= Organs of the calcium balance
+! KIDNEY, INTESTINE, BONE
+x NOT the liver, NOT the thyroid
+? bc82 bk49
+= Role of calcium
+! SKELETON, transport, CLOTTING
+x ATP: phosphorus
+? bc81
+= Role of phosphorus
+! ATP, phospholipids, NUCLEIC acids
+x Clotting: calcium
+? bc81 bn42
+= Low albumin
+! the total CALCIUM looks LOW: correct it
+x Glucose, cholesterol, iron: no effect
+? bk50 bn41
+= Where calcium is absorbed
+! DUODENUM
+x Phosphorus: jejunum and ileum
+? bn40
+
+## bioc-bc-C13
+= Sodium
+! main cation OUTSIDE the cell: WATER balance and osmolarity
+x Potassium: inside
+? bn50 bn48 bc90
+= Potassium
+! main cation INSIDE the cell: EXCITABILITY
+x Sodium: outside
+? bc88 bn48
+= High potassium
+~ Potassium
+! above 6.5 mmol/L: DANGER for the HEART
+- weakness
+x Falsely high if the tube is haemolysed
+? bc88
+= Osmosis
+! WATER goes to the MOST concentrated side
+x "From more to less concentrated" is false
+? bc91 bk40
+= Osmolarity
+! PARTICLES per litre: Na⁺, K⁺, GLUCOSE; mOsm/L
+x Not g/L, no creatinine, no bicarbonate
+? bc90 bk41 bn49
+= Hypertonic
+! MORE concentrated than the plasma
+x Isotonic: the same
+? bn49
+= Water in the body
+! 60 % of the weight; MORE in INFANTS (75 %)
+x Less in women and in the elderly
+? bc89 bn46
+= ADH
+! takes back WATER only
+x Aldosterone: water AND sodium
+= Aldosterone
+! takes back WATER and SODIUM
+x ANP: loses both
+= ANP
+! LOSES water and sodium, opens the vessels
+x Aldosterone: keeps them
