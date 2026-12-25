@@ -30,11 +30,11 @@ window.EFM2SIGN = (() => {
 
   /* ---------- one sign ---------- */
   const INTRO = {
-    all: 'In yellow, what tells you the answer at once: learn it by heart. In grey, what you find in many diseases: it never decides.',
-    anat3: 'In yellow, what is true of this one only: learn it by heart. Below, the one it is confused with.',
-    vf: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.',
-    phy2: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.'
+    all: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.',
+    sem1: 'In yellow, what tells you the answer at once: learn it by heart. In grey, what you find in many diseases: it never decides.',
+    anat3: 'In yellow, what is true of this one only: learn it by heart. Below, the one it is confused with.'
   };
+  const SHORT = { anat3: 'Anatomy', vf: 'Vital', phy2: 'Physio', sem1: 'Semio', bioc: 'Biochem', hist: 'History' }; // same names as the menu
   const ASK = ['', 'In an older exam', 'Probably by the prof', 'Asked by the prof'], hot = x => x.a > 0;
   const asked = x => x.a ? `<span class="ks-a${x.a === 3 ? '' : ' o'}">${ASK[x.a]}</span>` : '';
   const card = (x, tag) => `<li class="ks-c${hot(x) ? ' ks-top' : ''}"><${tag} class="ks-h"><span>${x.n}</span>${asked(x)}</${tag}>
@@ -152,7 +152,7 @@ window.EFM2SIGN = (() => {
     }
     const subs = m.subs.filter(x => has(mid, x.id)), mods = Object.keys(IX).filter(k => X.DATA[k]);
     $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ' · ' + esc(sb.title) : ''}</p><h1>Key signs</h1><p>${INTRO[mid] || INTRO.all}</p>
-        ${mods.length > 1 ? `<nav class="ks-mods" aria-label="Modules">${mods.map(k => `<a href="#/signs/${k}"${k === mid ? ' aria-current="true"' : ''}>${esc(X.modMeta(k).title)}</a>`).join('')}</nav>` : ''}</header>
+        ${mods.length > 1 ? `<nav class="ks-mods" aria-label="Modules">${mods.map(k => `<a href="#/signs/${k}"${k === mid ? ' aria-current="true"' : ''}>${SHORT[k] || esc(X.modMeta(k).title)}</a>`).join('')}</nav>` : ''}</header>
       ${subs.length > 1 ? `<nav class="cf-subs" aria-label="Parts">${[['', 'All']].concat(subs.map(x => [x.id, x.title, x.color])).map(([k, t, c]) => `<a href="#/signs/${mid}${k ? '/' + k : ''}"${k === sid ? ' class="on" aria-current="true"' : ''} style="--cc:${X.tc(c || mm.color)}">${esc(t)}</a>`).join('')}</nav>` : ''}
       <div class="ks-box cf" id="ksbox" style="--cc:${col}"></div>`;
     const box = $('#ksbox'), nTop = list(mid, sid).filter(x => !X.notFin(mid, x[1])).reduce((t, x) => t + x[3], 0);
