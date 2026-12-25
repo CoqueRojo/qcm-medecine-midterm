@@ -10,7 +10,7 @@ import glob
 SF={}
 for p in glob.glob('sf/*.json'):
     for i,L in json.load(open(p)).items(): SF[os.path.basename(p)[:-5]+'-'+i]={l[0]:{'box':l[1:5],'n':l[5]} for l in reversed(L)}
-SP=[(r'rrhoea','rrhea'),(r'umour','umor'),(r'olour','olor'),(r'entre\b','enter'),(r'aemi','emi'),(r'ischaem','ischem'),(r'oedema','edema'),(r'pnoea','pnea'),(r'haem','hem'),(r'(\d) ?%',r'\1 percent'),(r'(\d) ?mm\b',r'\1 millimeters'),(r'(\d) ?cm\b',r'\1 centimeters'),(r'(\d) ?ml\b',r'\1 milliliters'),(r'(\d) ?°',r'\1 degrees'),(r'litres',r'liters'),(r'\bfibres?\b',lambda m:m[0].replace('fibre','fiber'))]
+SP=[(r'rrhoea','rrhea'),(r'umour','umor'),(r'olour','olor'),(r'entre\b','enter'),(r'aemi','emi'),(r'ischaem','ischem'),(r'oedema','edema'),(r'pnoea','pnea'),(r'haem','hem'),(r'Haem','Hem'),(r'haeo','heo'),(r'ynaec','ynec'),(r'(\d) ?%',r'\1 percent'),(r'(\d) ?mm\b',r'\1 millimeters'),(r'(\d) ?cm\b',r'\1 centimeters'),(r'(\d) ?ml\b',r'\1 milliliters'),(r'(\d) ?°',r'\1 degrees'),(r'litres',r'liters'),(r'\bfibres?\b',lambda m:m[0].replace('fibre','fiber'))]
 ROM={'I':'one','II':'two','III':'three','IV':'four','V':'five','VI':'six','VII':'seven','VIII':'eight','IX':'nine','X':'ten','XI':'eleven','XII':'twelve'}
 def spoken(s):
     s=re.sub(r'\{([^|}]*)\|([^}]*)\}',r'\2',s)

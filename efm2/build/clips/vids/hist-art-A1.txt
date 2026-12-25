@@ -26,7 +26,7 @@ Big eyes. But the face is tense, and pale. Fear. >> F && N@"tense" Tense, *pale*
 Big eyes too. But the eyebrows go very high, and the mouth is open. Surprise! >> F && N@"eyebrows" *Eyebrows* very high && N@"Surprise" *Surprise*, dilated pupils
 @fig img/h/disgust.png | Look at the nose
 The nose wrinkles. The lip goes up. Disgust. >> F && O@"nose" .345,.44,.06,.08 && N@"Disgust" *Disgust* = wrinkled nose
-Contempt is different. One eyebrow up, and I look down on you. >> F && N@"Contempt" *Contempt* = one eyebrow raised
+Contempt is different. One eyebrow up. I look down on you. >> F && N@"Contempt" *Contempt* = one eyebrow raised
 @big | A clue, not a proof
 He smiles. Is he well? Not always. >> T@"Not always" A face = a *clue* | ✗ NOT a proof
 @quiz
