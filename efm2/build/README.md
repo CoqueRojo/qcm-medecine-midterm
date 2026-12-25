@@ -107,6 +107,15 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 - A missed question comes back a few questions later in the round, then after 1, 3, 7, 14 and 30 days.
 - Test: `build/tests/quick.js`.
 
+## Essentials (25 Dec 2026)
+
+SAM asked for a button that keeps, in a chapter summary, only the sentences that come up in the exam. "Full chapter | Essentials" under the title; the choice stays on the device (`localStorage efm2-ess`). Essentials shows the kept lines and the test, nothing else.
+
+- Lines: `build/essential/<module>-<part>.txt`, chosen by hand: `## <chapter> title`, then full lines of the summary, `a ` = asked in a real paper of the prof (red bar), `l ` = likely (exam radar, what the prof stressed). About a third of the summary. `node build/essential/build.js` writes `essential/<module>.js`; `--show N4` prints every line of a chapter with its mark, to choose again.
+- **Run it after any change of a summary.** A line is found by a hash of its words: a rewritten line leaves the essentials, and the builder stops and shows the closest line of today. A new past question or a new hint on the exam = also mark its line `a` or `l` here.
+- Chapters that are not on the final (`FIN.OFF`) have no lines and no switch.
+- `essential.js` (reading the lines, hiding the rest, the switch), `essential.css` (classes `es-`), loaded by `sumView` in `app.js`. Test: `build/tests/essential.js`.
+
 ## My weak points (24 Dec 2026)
 
 `#/weak[/<module>[/<part>|/<part>-<chapter>]]`, `weak.js` + `weak.css` (classes `wk-`). SAM starts a chapter with its summary, skips a missed question until it comes back, ends up learning the answer of that one question, and loses points by forgetting. So one short round a day (10, 15 or 25 questions) from everything missed on the site: `S.log`, `S.q`, and the Quick fire questions at level 0 or 1.

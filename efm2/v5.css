@@ -474,6 +474,7 @@ body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
 [data-theme=dark] .kv .code{color:color-mix(in srgb,var(--cc) 70%,#fff)}
 [data-theme=dark] .kv mark{background:#f2c531}
 .kvbox{margin:0 0 21px}
+.sum.es .kvbox{display:none}
 .kvbox .kvs{margin-bottom:5px}
 .shall{margin:21px 0 0}
 .shall>summary{min-height:44px;padding:8px 0;font:700 18px/1.5 var(--sans);cursor:pointer}
