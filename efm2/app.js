@@ -843,6 +843,8 @@ const EFM2 = (() => {
     }
     $('#app').innerHTML = h + '</ul>';
   }
+  // the lines of Essentials (essential.js); without them the chapter still opens, only without the switch
+  const _ess = {}, loadEss = mid => _ess[mid] || (_ess[mid] = loadScript('essential/' + mid + '.js').catch(() => { _ess[mid] = null; }));
   function sumView(mid, sid, code) {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     const s = m.subs.find(x => x.id === sid); if (!s || !hasSum(mid, sid, code)) return sumIndex(mid, sid);
@@ -851,7 +853,7 @@ const EFM2 = (() => {
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, base]] : [C_S3, [s.title, base]];
     crumbs(pre.concat([['Summary', base + '/summary'], [code, '#']]));
     $('#app').innerHTML = LOAD.html('Opening ' + esc(sumTitle(mid, sid, code)));
-    LOAD.wait(Promise.all([loadSum(mid, sid, code), mid === PICMOD ? loadPics().catch(() => { }) : 0])).then(([d]) => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
+    LOAD.wait(Promise.all([loadSum(mid, sid, code), mid === PICMOD ? loadPics().catch(() => { }) : 0, loadEss(mid)])).then(([d]) => d ? renderSum(m, s, d, base) : sumIndex(mid, sid)).catch(() => { $('#app').innerHTML = '<div class="soonbox"><div><b>This chapter did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
   }
   function renderSum(m, s, d, base) {
     const key = d.mod + '-' + d.sub + '-' + d.code;
@@ -954,6 +956,7 @@ const EFM2 = (() => {
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
     if (sdecks.length) { const m0 = /(?:slides|pages) (\d+)\s*[–-]/.exec((d.src && d.src.pages ? 'pages ' + d.src.pages : '') || d.sub_t || ''); slideViewer($('#sview'), sdecks, { k: 0, i: m0 ? +m0[1] : 1 }); }
     app.querySelectorAll('.snav a:not([hidden]) i').forEach((x, k) => x.textContent = k + 1);
+    if (!notFin(d.mod, cid)) EFM2ESS.mount(app.querySelector('.sum'), key);
   }
 
   /* ---------- describe the picture (SAM, 21 Dec 2026: "décrire les images", real photos instead of drawings) ----------
