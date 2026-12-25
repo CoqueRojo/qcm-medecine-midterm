@@ -1,4 +1,4 @@
-import warnings; warnings.filterwarnings('ignore')
+import re, warnings; warnings.filterwarnings('ignore')
 from misaki import en, espeak
 from pron import P
 def make(log=None):
@@ -15,4 +15,4 @@ def make(log=None):
     for k, v in P.items():   # the voice's own dictionary must not win over ours
         for form in (k, k.capitalize()):
             for lex in (g.lexicon.golds, g.lexicon.silvers): lex.pop(form, None)
-    return lambda t: g(t)
+    return lambda t: g(re.sub(r'(?<=[a-z] )A\b(?!\.)|\bA(?= (?:band|fibres?|fibers?|wave|chain|delta)\b)', '[A](/ˈA/)', t))   # the letter, not the article
