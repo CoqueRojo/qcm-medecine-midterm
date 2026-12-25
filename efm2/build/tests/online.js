@@ -75,7 +75,7 @@ const check = (name, ok, info) => { results.push(ok); console.log((ok ? 'PASS ' 
   await ph.setViewportSize({ width: 390, height: 844 });
   for (const [w, p] of [['computer', pc], ['phone', ph]]) {
     await signIn(p, 'SAM');
-    const tools = async () => { if (w === 'phone') await p.click('#tabmenu'); if (!(await p.isVisible('#deskbtn'))) await p.click('#side [data-fly="tools"]'); await p.waitForTimeout(300); };
+    const tools = async () => { if (w === 'phone') await p.click('#sidebtn'); if (!(await p.isVisible('#deskbtn'))) await p.click('#side [data-fly="tools"]'); await p.waitForTimeout(300); };
     await tools(); check(w + ': the code is not asked before a tap', await p.isVisible('#deskbtn') && !(await p.isVisible('#deskcode')));
     await p.click('#deskbtn'); check(w + ': the field is ready to type in', await p.evaluate(() => document.activeElement.id === 'deskcode'));
     await p.fill('#deskcode', 'nope'); await p.keyboard.press('Enter'); await p.waitForTimeout(200);

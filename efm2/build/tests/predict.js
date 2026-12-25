@@ -84,7 +84,7 @@ async function site(b, dev, theme) {
   await p.reload(); await p.waitForTimeout(1500);
   ok(await p.inputValue('[data-cc="anat3"]') === '15.5', `${tag} the CC mark is kept`);
   await p.click('.fxhow summary'); await p.screenshot({ path: `${OUT}/predict-${f}.png`, fullPage: true });
-  await p.click(dev ? '#tabmenu' : '#side [data-fly="tools"]'); await p.waitForTimeout(300); ok(await p.$('.lnav a[href="#/mark"]'), `${tag} link in the menu`);
+  await p.click(dev ? '#sidebtn' : '#side [data-fly="tools"]'); await p.waitForTimeout(300); ok(await p.$('.lnav a[href="#/mark"]'), `${tag} link in the menu`);
   // a training saves its parts, with the questions never done apart, and moves the mark
   await go('#/final/sem1'); const m0 = await p.textContent('.mkln b');
   await p.click('[data-fx="new"]'); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(300);

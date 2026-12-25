@@ -100,7 +100,7 @@ const overlap = (a, b) => a && b && a.x < b.x + b.width && b.x < a.x + a.width &
     ok(await p.isHidden('#swatch') && /^\d\d:\d\d$/.test((await p.textContent('#swbtn .swb-t')).trim()) && await p.$('#swbtn.run'), `${tag} hidden while counting: top bar shows ${await p.textContent('#swbtn .swb-t')}`);
     await p.screenshot({ path: `${OUT}/stopwatch-${tag}-hidden.png`, clip: { x: 0, y: 0, width: vw[0], height: 80 } });
     // the menu switch
-    if (dev) await tap('#tabmenu'); else await p.evaluate(() => document.body.classList.contains('side-off') && document.getElementById('sidebtn').click());
+    if (dev) await tap('#sidebtn'); else await p.evaluate(() => document.body.classList.contains('side-off') && document.getElementById('sidebtn').click());
     await p.waitForTimeout(300);
     await p.click('#side [data-fly="set"]'); await p.waitForTimeout(200);
     ok(await p.getAttribute('#sidesw', 'aria-pressed') === 'false', `${tag} menu switch off`);

@@ -70,12 +70,12 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   for (const dev of ['iPhone 13', 'Galaxy S8']) {
     p = await open(b, { ...devices[dev] }, '#/s3/anat3/neuro/summary');
     check(dev + ': menu hidden at first', !(await vis(p)));
-    await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#tabmenu'); await p.waitForTimeout(400);
+    await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#sidebtn'); await p.waitForTimeout(400);
     check(dev + ': menu button opens the drawer', await vis(p));
     check(dev + ': the drawer opens on the module of the page', /Anatomy 3/.test(await p.textContent('#fly h2')));
     await p.click('#side [data-fly="tools"]'); await p.click('#side a[href="#/radar"]'); await p.waitForTimeout(600);
     check(dev + ': a tap on a link goes there and closes the drawer', (await p.evaluate(() => location.hash)) === '#/radar' && !(await vis(p)));
-    await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#tabmenu'); await p.waitForTimeout(400);
+    await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#sidebtn'); await p.waitForTimeout(400);
     await p.mouse.click(devices[dev].viewport.width - 5, 300); await p.waitForTimeout(400);
     check(dev + ': tap beside the drawer closes it', !(await vis(p)));
     const bad = [];

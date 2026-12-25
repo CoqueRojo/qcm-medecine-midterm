@@ -16,7 +16,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     p.on('pageerror', e => errs.push(e.message)); p.on('request', r => { const m = /data\/((?:ai|td)-[a-z0-9]+)\.js/.exec(r.url()); if (m) got.push(m[1]); });
     await p.goto(URL + '#/'); await p.waitForTimeout(1000);
     ok(!got.length, `${tag} home: no AI / case / TD file loaded`);
-    const menu = async m => { if (tag !== 'pc') { if (!(await p.isVisible('#side'))) await p.click((await p.isVisible('#tabmenu')) ? '#tabmenu' : '#sidebtn'); await p.waitForTimeout(300); } await p.click(`#side [data-fly="${m}"]`); await p.waitForTimeout(300); };
+    const menu = async m => { if (tag !== 'pc') { if (!(await p.isVisible('#side'))) await p.click((await p.isVisible('#sidebtn')) ? '#sidebtn' : '#sidebtn'); await p.waitForTimeout(300); } await p.click(`#side [data-fly="${m}"]`); await p.waitForTimeout(300); };
     const side0 = await p.$$eval('.lnav a[href$="/practice"]', l => l.length);
     await p.goto(URL + '#/s3/sem1/res/practice'); await p.waitForTimeout(1200);
     ok(got.join() === 'ai-sem1', `${tag} opening Semiology AI questions loads ai-sem1 only (${got.join()})`);

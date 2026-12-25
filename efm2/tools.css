@@ -1,0 +1,77 @@
+/* ==============================================================
+   EFM2 · the tools (SAM, 25 Dec 2026): the row of the home page and the page #/tools (tools.js, classes tl-).
+   Each tool shows a small picture of what it does; the pictures are the only thing with colour, no card around them.
+   Blue and the yellow of the videos everywhere, green and red only for right and wrong.
+   ===================================================================== */
+.tl-m{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:10/7;border-radius:16px;background:#dcebf5;color:var(--pri)}
+.tl-m svg,.tl-m img{grid-area:1/1;display:block;width:100%;height:100%}
+.tl-m img{object-fit:cover}
+.tl-m .ic{width:34px;height:34px}
+.tl-m .w{fill:#fff}.tl-m .t{fill:#b5cfdf}.tl-m .p{fill:#1278ac}.tl-m .y{fill:#ffd23f}.tl-m .k{fill:#17955a}.tl-m .b{fill:#d4393b}.tl-m .s{fill:#eec39f}.tl-m .i{fill:#0f2233}
+.tl-m .tw,.tl-m .tc,.tl-m .tt,.tl-m .wt,.tl-m .pt,.tl-m .yt,.tl-m .ry{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.tl-m .tw,.tl-m .tc{stroke:#fff;stroke-width:3}.tl-m .tc{stroke-width:2.4}
+.tl-m .tt{stroke:#b5cfdf;stroke-width:5}.tl-m .wt{stroke:#fff;stroke-width:8}.tl-m .pt{stroke:#1278ac;stroke-width:8}.tl-m .yt{stroke:#f0b400;stroke-width:3.5}.tl-m .ry{stroke:#ffd23f;stroke-width:4}
+.tl-m text{fill:#0f2233;font:800 17px var(--sans);text-anchor:middle}
+.tl-m .sm{font:600 9.5px var(--sans)}
+.tl-m .tr{font:800 12px var(--sans);letter-spacing:.04em}
+.tl-m .onP{fill:#fff}.tl-m .onY{fill:#1a1a1a}
+[data-theme=dark] .tl-m{background:#1b3345}
+[data-theme=dark] .tl-m .w{fill:#dfeaf2}[data-theme=dark] .tl-m .wt{stroke:#3a5568}[data-theme=dark] .tl-m .t{fill:#7f9db0}[data-theme=dark] .tl-m .tt{stroke:#54758a}
+[data-theme=dark] .tl-m .tx{fill:#e6eef5}
+[data-theme=dark] .tl-m .p{fill:#2c8fc4}[data-theme=dark] .tl-m .pt{stroke:#47aee2}
+.tl-n{padding:2px 8px;border-radius:999px;background:#ffd23f;color:#1a1a1a;font:700 12px/18px var(--sans)}
+
+/* ---------- the row of the home page ---------- */
+.tl-dock{margin:0 0 34px}
+.tl-dock header{display:flex;align-items:baseline;justify-content:space-between;gap:13px;margin-bottom:8px}
+.tl-dock h2{margin:0;font-size:24px}
+.tl-dock header a{padding:13px 0;font-weight:600;color:var(--pri-d);text-align:right}
+[data-theme=dark] .tl-dock header a{color:var(--pri)}
+.tl-dock header a:hover{text-decoration:underline}
+.tl-row{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:13px}
+.tl-row a{position:relative;display:grid;gap:8px;align-content:start;color:var(--ink);text-align:center;border-radius:16px;-webkit-tap-highlight-color:transparent}
+.tl-row b{font-size:14px;line-height:1.25;font-weight:650;text-wrap:balance}
+.tl-row .tl-n{position:absolute;top:-8px;right:-5px;box-shadow:0 0 0 3px var(--bg)}
+@media (hover:hover){.tl-row .tl-m{transition:transform .18s ease}.tl-row a:hover .tl-m{transform:translateY(-3px)}.tl-row a:hover b{color:var(--pri-d)}[data-theme=dark] .tl-row a:hover b{color:var(--pri)}}
+@media (max-width:1199px){.tl-row{grid-template-columns:repeat(5,minmax(0,1fr));gap:21px 13px}}
+@media (max-width:760px){
+  .tl-dock{margin-bottom:21px}
+  .tl-dock h2{font-size:21px}
+  .tl-dock header{margin-bottom:0}
+  /* a shelf that slides under the thumb: the fourth tool is cut, so one sees that there are more */
+  .tl-row{display:flex;gap:13px;margin:0 -13px;padding:8px 13px 5px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding:0 13px;overscroll-behavior-x:contain}
+  .tl-row::-webkit-scrollbar{display:none}
+  .tl-row a{flex:0 0 104px;scroll-snap-align:start}
+}
+
+/* ---------- the page #/tools ---------- */
+main:has(>.tlp){max-width:1140px}
+@media (min-width:761px){body:not(.side-off):not(.with-course):not(.gate) main:has(>.tlp){margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - 1140px)/2))}}
+.tlp a{text-decoration:none}
+.tlp h2{margin:0 0 13px;font-size:24px}
+.tl-g{display:grid;gap:34px}
+.tl-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 34px}
+.tl-t{display:grid;grid-template-columns:150px minmax(0,1fr);gap:21px;align-items:center;padding:8px;margin:0 -8px;border-radius:21px;color:var(--ink)}
+.tl-w{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
+.tl-w b{font-size:18px;line-height:1.25;font-weight:700}
+.tl-w>span{flex:1 0 100%;font-size:15px;line-height:1.4;color:var(--muted)}
+.tl-w small{flex:1 0 100%;margin-top:3px;font-size:13.5px;font-weight:600;color:var(--ink)}
+@media (hover:hover){.tl-t:hover{background:var(--card)}}
+.tl-new{margin-top:55px}
+.tl-new ul{list-style:none;margin:0;padding:0}
+.tl-new li{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:baseline;border-top:1px solid var(--line)}
+.tl-new time{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl-new li a{padding:13px 0;font-weight:600;color:var(--ink)}
+.tl-new li a:hover{color:var(--pri);text-decoration:underline}
+.tl-new summary{min-height:44px;padding:13px 0;box-sizing:border-box;border-top:1px solid var(--line);font-weight:600;color:var(--pri-d);cursor:pointer}
+[data-theme=dark] .tl-new summary{color:var(--pri)}
+@media (max-width:1020px){.tl-l{grid-template-columns:1fr;gap:5px}}
+@media (max-width:760px){
+  .tlp h2{font-size:21px;margin-bottom:8px}
+  .tl-t{grid-template-columns:104px minmax(0,1fr);gap:13px}
+  .tl-w b{font-size:17px}
+  .tl-w>span{font-size:14.5px}
+}
+/* the menu of phones is the button on the left of the top bar, as on a computer: its place below went to the tools */
+@media (max-width:760px){body:not(.gate) .burger{display:grid!important}}
+@media (prefers-reduced-motion:reduce){.tl-row .tl-m{transition:none}}
