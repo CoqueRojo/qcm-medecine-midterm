@@ -33,7 +33,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const chip = c => p.getAttribute(`[data-hc="${c}"]`, 'aria-label');
   ok(s.t === 'Clinical Biochemistry' && /100% done/.test(await chip('C1')) && await p.isVisible('.hc.ok[data-hc="C1"]'), 'a chapter read and with every question done is finished', await chip('C1'));
   ok(/ 50% done/.test(await chip('C2')) && / 0% done/.test(await chip('C3')), 'summary read only: half; nothing: 0', [await chip('C2'), await chip('C3')]);
-  ok(s.pc >= 8 && s.pc <= 12, 'module: the mean of its chapters', s.pc);
+  ok(s.pc >= 12 && s.pc <= 15, 'module: the mean of its 11 chapters on the final', s.pc);
   await p.focus('[data-hm="bioc"]'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(300); s = await stage(p);
   ok(/History/.test(s.t) && await p.evaluate(() => document.activeElement.dataset.hm === 'hist'), 'arrow keys change the module and keep the focus');
   // parts and chapters open in place; every door leads to a real page

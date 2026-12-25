@@ -14,8 +14,10 @@ window.EFM2QUICK = (() => {
   const split = f => { const i = (f || '').indexOf('-'); return i < 0 ? [f || '', ''] : [f.slice(0, i), f.slice(i + 1)]; };   // "neuro-N3" → part, chapter
   // the chapters of a module, a part or one chapter: [part, chapter, questions]
   const list = (mid, f) => { const [s, c] = split(f); return Object.entries(IX[mid] || {}).filter(([k]) => !s || k === s).flatMap(([k, o]) => Object.entries(o).filter(([h]) => !c || h === c).map(([h, n]) => [k, h, n])); };
+  // the same without the chapters that are not on the final, unless one of them is asked for by name
+  const live = (mid, f) => split(f)[1] ? list(mid, f) : list(mid, f).filter(x => !X.notFin(mid, x[1]));
   const has = (mid, f) => list(mid, f).length > 0;
-  const count = (mid, f) => list(mid, f).reduce((t, x) => t + x[2], 0);
+  const count = (mid, f) => live(mid, f).reduce((t, x) => t + x[2], 0);
   const many = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 
   /* ---------- the questions of a module, loaded once ---------- */
@@ -33,7 +35,7 @@ window.EFM2QUICK = (() => {
   function note(key, code, lv) { const S = X.S(), Q = S.qf = S.qf || {}, k = Q[key] = Q[key] || { q: {} }; k.t = Date.now(); k.q[code] = [lv, now()]; X.save(); }
   // known = the last answer was right (a question whose words were changed since is not counted when the questions are loaded)
   function known(mid, f) {
-    return list(mid, f).reduce((t, [s, c, n]) => { const r = recs(`${mid}-${s}-${c}`), d = D(mid), ids = d ? d[s][c].map(q => q[0]) : Object.keys(r); return t + Math.min(n, ids.filter(i => r[i] && r[i][0] > 0).length); }, 0);
+    return live(mid, f).reduce((t, [s, c, n]) => { const r = recs(`${mid}-${s}-${c}`), d = D(mid), ids = d ? d[s][c].map(q => q[0]) : Object.keys(r); return t + Math.min(n, ids.filter(i => r[i] && r[i][0] > 0).length); }, 0);
   }
   // an answer given on another page (weak.js): same levels as in a round
   function mark(key, code, good) { const r = recs(key)[code], lv = r ? r[0] : -1; if (!good || lv < 1 || due(r)) note(key, code, !good ? 0 : lv < 0 ? 2 : Math.min(5, lv + 1)); }
@@ -78,7 +80,7 @@ window.EFM2QUICK = (() => {
   // the chapters take turns, so that a long one does not fill the round
   const turns = l => { const by = new Map(); l.forEach(x => { by.has(x.key) ? by.get(x.key).push(x) : by.set(x.key, [x]); }); const L = mix([...by.values()]), out = []; for (let k = 0; L.some(g => g.length > k); k++) for (const g of L) if (g[k]) out.push(g[k]); return out; };
   function pick(mid, f, n) {
-    const all = mix(list(mid, f).flatMap(([s, c]) => { const key = `${mid}-${s}-${c}`, r = recs(key); return D(mid)[s][c].map(q => ({ key, s, c, q, r: r[q[0]] })); }));
+    const all = mix(live(mid, f).flatMap(([s, c]) => { const key = `${mid}-${s}-${c}`, r = recs(key); return D(mid)[s][c].map(q => ({ key, s, c, q, r: r[q[0]] })); }));
     const back = turns(all.filter(x => x.r && due(x.r) && !x.r[0])).concat(turns(all.filter(x => x.r && due(x.r) && x.r[0]))), fresh = turns(all.filter(x => !x.r));
     const rest = all.filter(x => x.r && !due(x.r)).sort((a, b) => (a.r[1] + DAYS[Math.min(a.r[0], 5)] * 1440) - (b.r[1] + DAYS[Math.min(b.r[0], 5)] * 1440));
     // at most 60 % of old ones while there are new ones: the chapter goes on
