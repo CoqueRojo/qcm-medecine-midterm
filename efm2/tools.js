@@ -39,7 +39,7 @@ window.EFM2TOOLS = (() => {
     patient: ['do', 'Question and examine a patient, then find the diagnosis.', '2026-12-22', () => { const n = X.patients(), d = Object.keys(X.S().vp || {}).length; return (d ? `${d} of ${n} seen` : many(n, 'patient')) + ', ' + X.modMeta('sem1').title; }],
     duel: ['do', 'You and a friend get the same 20 questions. Send the link and compare.', '2026-12-22', () => ''],
     cards: ['do', 'The flashcards to see again today.', '', () => { const n = X.due(); return n ? many(n, 'card') : 'none today'; }],
-    videos: ['see', 'One short lesson for each big chapter, with drawings and a voice.', '2026-12-24', () => many(all(X.clips), 'video') + ', ' + names(m => X.clips(m))],
+    videos: ['see', 'One short lesson for each big chapter, with drawings and a voice.', '2026-12-25', () => many(all(X.clips), 'video') + ', ' + names(m => X.clips(m))],
     lab: ['see', 'The figures of the lectures with their labels hidden: put the names back.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
     photos: ['see', 'Real photos, X-rays and ECGs to describe, then check.', '2026-12-21', () => X.modMeta('sem1').title],
     mix: ['see', 'What looks alike, side by side in small tables, then a short quiz.', '2026-12-22', () => many(all(X.mix), 'table')],
@@ -55,11 +55,11 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
-    ['2026-12-25', '#/videos/vf', 'Vital Functions and First Aid: a short video for each big chapter'],
+    ['2026-12-25', '#/quick', 'Report a mistake: a button on every question, to say what is wrong in it'],
+    ['2026-12-25', '#/videos', 'Short videos: one for each big chapter, now in every module'],
     ['2026-12-25', '#/final', 'Final exam training: the questions are balanced between all the chapters of the exam'],
     ['2026-12-25', '#/s3/bioc', 'Clinical Biochemistry: the four chapters that are not on the final are marked and left out of the training'],
     ['2026-12-24', '#/s3/vf/vf', 'Vital Functions: a new chapter, Immune system'],
-    ['2026-12-24', '#/videos', 'Short videos: one lesson for each chapter of Anatomy 3'],
     ['2026-12-24', '#/quick', 'Quick fire: fast questions on every chapter'],
     ['2026-12-24', '#/weak', 'My weak points: what you missed comes back'],
     ['2026-12-22', '#/patient', 'Virtual patient: 52 cases of Semiology 1'],

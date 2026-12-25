@@ -1,0 +1,47 @@
+/* "Report a mistake" (report.js): the button under a question, its form, and the owner's page #/reports */
+.flag{display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:0;padding:0 8px;border:0;border-radius:99px;background:none;color:var(--muted);font:600 14px/1.2 var(--sans);cursor:pointer}
+.flag svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.flag:hover{color:var(--ink);background:var(--card2)}
+.flag.on{color:var(--ink)}.flag.on svg path{fill:var(--warntint)}
+.fl-at{display:flex;justify-content:flex-end;margin:8px 0 0}
+.evc .fl-at{margin-bottom:-8px}
+.qf-f .fl-at,.cf-f .fl-at{justify-content:flex-start}
+
+.fl-d{width:min(480px,calc(100vw - 26px));max-height:calc(100dvh - 26px);overflow:auto;box-sizing:border-box;padding:21px;border:0;border-radius:var(--r3);background:var(--card);color:var(--ink);box-shadow:var(--sh3)}
+.fl-d::backdrop{background:rgba(6,14,22,.66)}
+.fl-d h2{margin:0;font-size:21px}
+.fl-q{margin:5px 0 0;color:var(--muted);font-size:14.5px;line-height:1.45}
+.fl-r{display:grid;margin:13px 0}
+.fl-r label{display:flex;align-items:center;gap:13px;min-height:44px;padding:0 13px;border:1px solid var(--line2);cursor:pointer;font-weight:600}
+.fl-r label+label{margin-top:-1px}
+.fl-r label:first-child{border-radius:var(--r2) var(--r2) 0 0}.fl-r label:last-child{border-radius:0 0 var(--r2) var(--r2)}
+.fl-r label:hover{background:var(--card2)}
+.fl-r label:has(:checked){background:var(--tint)}
+.fl-r input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--pri)}
+.fl-l{display:block;margin:0 0 5px;font-weight:600}
+.fl-d textarea{display:block;width:100%;box-sizing:border-box;font:16px/1.45 var(--sans);resize:vertical}
+.fl-e{margin:5px 0 0;color:var(--bad);font-weight:600}.fl-e:empty{display:none}
+.fl-b{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:13px 0 0}
+.fl-b .btn{min-height:44px;text-decoration:none}
+.fl-u{min-height:44px;margin-left:auto;padding:0 8px;border:0;background:none;color:var(--ink);font:600 14px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.fl-d .small{margin:13px 0 0}
+
+.fl-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:13px;margin:0 0 13px}
+.fl-top .seg button,.fl-top .btn{min-height:44px}
+.fl-ul{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.fl-c{min-width:0;padding:21px;border:1px solid var(--line);border-radius:var(--r3);background:var(--card);box-shadow:var(--sh1)}
+.fl-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 13px}
+.fl-h b{font-size:18px}.fl-h span{color:var(--muted);font-size:14px}
+.fl-c blockquote{margin:8px 0 0;padding:8px 13px;border-radius:var(--r1);background:var(--warntint);overflow-wrap:anywhere}
+.fl-w{margin:13px 0 0;color:var(--muted);font-size:14px}.fl-w strong{color:var(--ink)}
+.fl-s{margin:5px 0 0;font-weight:600;overflow-wrap:anywhere}
+.fl-o{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
+.fl-o li{display:grid;grid-template-columns:21px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:5px 8px;border-radius:var(--r1)}
+.fl-o i{font-style:normal;font-weight:700;color:var(--muted)}
+.fl-o li.ok{background:var(--oktint)}.fl-o em{font-style:normal;font-size:13px;font-weight:600}
+.fl-a{margin:8px 0 0}
+.fl-c details{margin:5px 0 0}.fl-c summary{min-height:44px;line-height:44px;cursor:pointer;font-weight:600}.fl-c details p{margin:0 0 8px}
+.fl-c code{margin-left:auto;color:var(--muted);font-size:12.5px;overflow-wrap:anywhere}
+.fl-lk.on{font-weight:700}
+@media (max-width:640px){.fl-c,.fl-d{padding:13px}}
+@media print{.flag{display:none}}

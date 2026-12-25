@@ -29,6 +29,82 @@ anat3-neuro-N9	dfd240c7	2	The blood supply of the brain	anat3-neuro-N9
 anat3-neuro-N10	8c93a941	2	The motor pathways	anat3-neuro-N10 anat3-neuro-N10a anat3-neuro-N10b
 anat3-neuro-N11	8f76e992	2	The sensory pathways	anat3-neuro-N11
 anat3-neuro-N12	edb4c981	2	The peripheral nerves	anat3-neuro-N12
+bioc-bc-C1	1445ff1e	1	A wrong result, before the machine	bioc-bc-C1
+bioc-bc-C2	ea006bd9	1	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
+bioc-bc-C3	1f1a5c3b	1	Adrenaline: the hormone of the lion	bioc-bc-C3
+bioc-bc-C4	f68ae6a8	1	Insulin: the hormone that stores	bioc-bc-C4
+bioc-bc-C5	9d16a00c	1	Steroid hormones: one cholesterol, many jobs	bioc-bc-C5 bioc-bc-C5a bioc-bc-C5b
+bioc-bc-C7	1072af0b	1	The liver: read three stories in the blood	bioc-bc-C7
+bioc-bc-C8	97470af7	1	The kidney: is the filter working?	bioc-bc-C8
+bioc-bc-C10	40e88556	1	The heart: which marker, and when?	bioc-bc-C10
+bioc-bc-C11	154ed120	1	Calcium: three hormones, three organs	bioc-bc-C11
+bioc-bc-C13	48814280	1	Water and salts: where does the water go?	bioc-bc-C13
+hist-art-A0	b0465c9d	1	Why study art in medicine?	hist-art-A0
+hist-art-A1	89ef0ee8	1	The art of observation	hist-art-A1
+hist-art-A2	722f3c50	1	The art of storytelling	hist-art-A2
+hist-art-A3	c93e5267	1	The art of listening	hist-art-A3
+hist-art-A4	6f664c50	1	Emotional intelligence	hist-art-A4
+hist-his-H0	9217bf53	1	Why study the history of medicine?	hist-his-H0
+hist-his-H1	df570f59	1	Anatomy: who opened the body, and why?	hist-his-H1
+hist-his-H2	5f649fb4	1	Physiology: how does life work?	hist-his-H2
+hist-his-H3	e21b75c8	2	Pathology: from gods to genes	hist-his-H3
+hist-his-H4	852b295c	2	Pharmacology: remedy, or poison?	hist-his-H4
+hist-his-H5	9739699d	2	Epidemics: when fear spreads too	hist-his-H5
+hist-his-H6	71c70e29	1	Machines: seeing the invisible	hist-his-H6
+hist-his-H7	20a0a751	2	Surgery: the work of the hand	hist-his-H7
+phy2-bio-B1	3c334f0b	1	Food, energy and the ATP coin	phy2-bio-B1
+phy2-bio-B2	5e0e78b4	2	From one glucose to 32 ATP	phy2-bio-B2 phy2-bio-B2a phy2-bio-B2b
+phy2-bio-B3	d06d9f90	2	Fat, and its four trucks	phy2-bio-B3
+phy2-bio-B4	99fca78f	1	ATP at work: the pump and the muscle	phy2-bio-B4
+phy2-bio-B5	33f2d540	2	Who says eat, who says stop?	phy2-bio-B5 phy2-bio-B5a phy2-bio-B5b
+phy2-mus-M1	f41d8b01	1	Inside a muscle: down to the sarcomere	phy2-mus-M1
+phy2-mus-M2	d3c8b7f3	1	How a muscle pulls	phy2-mus-M2
+phy2-mus-M3	8c961235	2	From the nerve to the muscle	phy2-mus-M3
+phy2-mus-M4	85fe259b	1	One pencil or ten kilos: how do you choose?	phy2-mus-M4
+phy2-mus-M5	b6ea2df1	2	Sprint or marathon: which fuel?	phy2-mus-M5
+phy2-mus-M6	00a73f23	2	The boy who climbs up his own legs	phy2-mus-M6
+phy2-neu-N1	e54bc71b	2	The big map of the nervous system	phy2-neu-N1 phy2-neu-N1a phy2-neu-N1b
+phy2-neu-N2	5da26919	2	The action potential, step by step	phy2-neu-N2 phy2-neu-N2a phy2-neu-N2b
+phy2-neu-N3	c1b68ae6	2	How neurons talk to each other	phy2-neu-N3 phy2-neu-N3a phy2-neu-N3b
+phy2-neu-N4	93b3497a	2	Pain: from the chili to the brain	phy2-neu-N4
+phy2-neu-N5	51eae9b2	2	How the eye makes a picture	phy2-neu-N5
+phy2-neu-N6	04897d49	1	From the air to the brain: hearing	phy2-neu-N6
+phy2-neu-N7	afaac831	2	Balance: why the room turns	phy2-neu-N7
+phy2-neu-N8	dedccd56	1	Taste and smell	phy2-neu-N8
+phy2-neu-N9	c44c4f72	1	Stress: the fast way and the slow way	phy2-neu-N9
+phy2-ren-R1	ee43223f	2	What do the kidneys do all day?	phy2-ren-R1
+phy2-ren-R2	ef0ab909	2	The nephron: a walk along the tube	phy2-ren-R2
+phy2-ren-R3	ca0a4dce	2	The filter: who passes, who stays?	phy2-ren-R3
+phy2-ren-R4	dbc2c5c5	2	When the blood pressure moves	phy2-ren-R4 phy2-ren-R4a phy2-ren-R4b
+phy2-ren-R5	0c5fb3b1	2	Take it back! Water, salt and sugar	phy2-ren-R5 phy2-ren-R5a phy2-ren-R5b
+phy2-ren-R6	9364037e	2	Keep the pH: buffers, lungs, kidneys	phy2-ren-R6
+sem1-car-C1	82155d9d	2	Two minutes with your eyes	sem1-car-C1
+sem1-car-C2	64fbabeb	1	Left heart failure: water in the lungs	sem1-car-C2
+sem1-car-C3	31e38fba	1	Right heart failure: water in the body	sem1-car-C3
+sem1-car-C4	a484bbf5	1	Angina: the heart is hungry	sem1-car-C4
+sem1-car-C5	4f52c4ea	1	Atrial fibrillation: the heart that trembles	sem1-car-C5
+sem1-car-C6	dd6be1b6	2	Murmurs: listen to the doors	sem1-car-C6
+sem1-dig-G1	12c3ec6a	1	Examine a belly, from mouth to rectum	sem1-dig-G1
+sem1-dig-G2	1c07afc3	1	GERD: the acid goes up	sem1-dig-G2
+sem1-dig-G3	1713dc3d	1	Dysphagia: the food is stuck	sem1-dig-G3
+sem1-dig-G4	8548a34e	1	Vomiting: who pushed the button?	sem1-dig-G4
+sem1-dig-G5	e04f60dd	1	He vomits blood: what do you do?	sem1-dig-G5
+sem1-dig-G6	ed3e781b	1	Diarrhoea: ask him to stop eating	sem1-dig-G6 sem1-dig-G6a sem1-dig-G6b
+sem1-dig-G7	94c651a9	1	Dysentery: the rectum is angry	sem1-dig-G7
+sem1-dig-G8	89f865da	1	Constipation: slow road, or closed door?	sem1-dig-G8
+sem1-dig-G9	9f5e3d71	1	The yellow patient	sem1-dig-G9
+sem1-dig-G10	7370445d	1	The big liver: touch and guess	sem1-dig-G10
+sem1-dig-G11	72a6f0a7	1	Ascites: water in the belly	sem1-dig-G11
+sem1-end-E1	df46caad	2	The pituitary: a tumour that speaks, presses, or stops	sem1-end-E1 sem1-end-E1a sem1-end-E1b
+sem1-end-E2	5eb83605	1	Thyroid: the fast patient, the slow patient	sem1-end-E2
+sem1-end-E3	6b609d64	1	Parathyroid: the calcium guards	sem1-end-E3
+sem1-end-E4	ff84aa33	1	Adrenals: too much, or not enough	sem1-end-E4 sem1-end-E4a sem1-end-E4b
+sem1-end-E5	df839f51	1	Testis and ovary: who is broken?	sem1-end-E5
+sem1-end-E6	96cc9da1	2	Diabetes: the sugar that stays outside	sem1-end-E6 sem1-end-E6a sem1-end-E6b
+sem1-end-E7	319f0bfc	2	Fat and uric acid: read the skin	sem1-end-E7
+sem1-res-R1	3dc166c9	2	Cough, blood and breath	sem1-res-R1 sem1-res-R1a sem1-res-R1b
+sem1-res-R2	81ca3f94	2	Examine a chest: four steps	sem1-res-R2 sem1-res-R2a sem1-res-R2b
+sem1-res-R3	1ffb5d3a	2	Read a chest X-ray like a detective	sem1-res-R3 sem1-res-R3a sem1-res-R3b sem1-res-R3c
 vf-fa-FA1	cfcbd78c	1	The first minute: protect, alert, check	vf-fa-FA1
 vf-fa-FA2	60f9c745	1	He does not answer: open the airway	vf-fa-FA2
 vf-fa-FA3	f1fa6ed5	1	Choking: cough or hit?	vf-fa-FA3
