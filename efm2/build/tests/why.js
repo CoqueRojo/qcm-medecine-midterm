@@ -37,6 +37,7 @@ async function toWhy(p) { for (let k = 0; k < 40; k++) { if ((await has(p, await
     ok(!(await p.$('[data-wyh]')), `${tag}: no hint after the answer`);
     ok(await vis(p, '.verdict') && (await p.textContent('.wy-q')) === q, `${tag}: the why is asked under the verdict`);
     ok(!(await vis(p, '.wy-a')) && !(await vis(p, '.expl')), `${tag}: its answer and the explanation are hidden`);
+    ok(await p.evaluate(() => { const b = document.querySelector('[data-wyw]').getBoundingClientRect(), n = document.querySelector('.evnav'); return b.top > 0 && b.bottom <= (n ? n.getBoundingClientRect().top : innerHeight); }), `${tag}: the button Show the answer is in view, above the bottom bar`);
     await p.screenshot({ path: `${OUT}/why-${tag}-2-asked.png` });
     await p.click('[data-wyw]'); await p.waitForTimeout(200);
     ok((await p.textContent('.wy-a')) === a && await vis(p, '.wy-a') && await vis(p, '.expl') && !(await vis(p, '[data-wyw]')), `${tag}: Show the answer opens both`);

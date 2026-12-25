@@ -1999,8 +1999,8 @@ const EFM2 = (() => {
     if (v) {
       const nav = document.querySelector('.nav'), cp = document.getElementById('course');
       const low = innerHeight - (nav ? nav.offsetHeight : 0) - (cp && cp.getBoundingClientRect().width > innerWidth * 0.9 ? cp.offsetHeight : 0);
-      const r = v.getBoundingClientRect(), wy = document.querySelector('.wy'), end = wy ? wy.getBoundingClientRect().bottom - 120 : r.bottom;   // the "Why?" and its button come into view too
-      if (end > low - 40) window.scrollBy({ top: Math.min(r.top - 90, end - low + 160), behavior: 'smooth' });
+      const r = v.getBoundingClientRect(), wy = document.querySelector('.wy'), end = wy ? wy.getBoundingClientRect().bottom : r.bottom;   // the "Why?" and its button come into view too
+      if (end > low - (wy ? 21 : 40)) window.scrollBy({ top: Math.min(r.top - 90, end - low + (wy ? 34 : 160)), behavior: 'smooth' });
     }
   }
   function next() { if (isEv(SESS)) return; if (SESS.i < SESS.ids.length - 1) { SESS.i++; saveSess(); qView(); } }
