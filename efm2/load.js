@@ -7,7 +7,7 @@
    - script(src), img(src): load a file and follow it. mini(box, get): the small bar over a slide or a figure. */
 window.EFM2LOAD = (() => {
   const HIDE = 250, END = 240;                         // ms before a bar shows; ms to fill the last part
-  const BOOT_BYTES = 1560000;                          // scripts and styles of index.html, unpacked (checked by build/tests/loading.js)
+  const BOOT_BYTES = 1700000;                          // scripts and styles of index.html, unpacked (checked by build/tests/loading.js)
   const PACK = 3.7;                                    // our .js files are about 3.7 times bigger once unpacked (gzip)
   const now = () => performance.now(), web = /^https?:$/.test(location.protocol);
   const boot = document.getElementById('boot');

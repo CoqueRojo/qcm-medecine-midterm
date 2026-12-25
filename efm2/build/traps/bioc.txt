@@ -1,0 +1,114 @@
+@part bc
+@who Pr N. Kamal
+@papers Exam Jun 2023|Final 2023-24|Midterm 2025 (recalled)|Final 2025-26|Midterm 2026-27
+@note The chapters that are not on the final (lipids, electrophoresis, iron, acid-base) are left out.
+= Haemolysis and transport of the tubes | C1 | bc00 bc01 bc02 bk01 bk02 bn02 bn04 bn05 bm03 bc09 | Potassium and enzymes go up. Upright, dark, cool, under two hours.
+= T3, T4 and TSH | C2 | bc17 bc19 bc20 bk07 bk08 bn06 bm07 | T4 is the most secreted, T3 the most active and made in the tissues.
+= Thyroid synthesis | C2 | bc16 bk05 bk06 bm06 bn07 | Active pump, thyroperoxidase, thyroglobulin in the colloid.
+= Catecholamines and neuroblastoma | C3 | bc22 bc23 bc25 bc26 bm14 bm16 bn18 bn20 bk12 | Medulla, tyrosine, stress. Neuroblastoma = child.
+= Insulin and C-peptide | C4 | bc29 bc32 bc37 bm17 bm19 bm20 bn21 bn22 bc35 | Beta cells, together with C-peptide.
+= Cortisol, steroids, 21-hydroxylase | C5a | bn13 bm12 bc42 bc44 bn16 bk13 bn11 | From cholesterol, in the CORTEX.
+= Heart markers | C10 | bc74 bc75 bk20 bk21 bk22 bn25 bn27 | Troponin = infarction. BNP = heart failure. usCRP = risk.
+= Kidney: creatinine and microalbuminuria | C8 | bk30 bk31 bn35 bn37 bn39 bc64 | Glomerulus, not tubule.
+= Calcium, PTH, vitamin D | C11 | bc79 bk48 bn43 bk47 bn44 bn45 bc80 | PTH raises calcium and lowers phosphate.
+# Medulla or cortex
+> The hormone is right, the layer of the adrenal gland is wrong.
+x bn13 "adrenal medullary hormone" | Cortisol = CORTEX (fasciculata).
+x bn18 "secreted by the adrenal cortex" | Catecholamines = MEDULLA.
+x bc42 "layers of the adrenal medulla" | The three layers are in the CORTEX.
+x bn12 "The adrenal medulla" | The medulla makes no steroid.
+! Steroid = cortex, from cholesterol. Catecholamine = medulla, from tyrosine.
+~ C3 C5a C5b : medulla|cortex|cortical|glomerul|fascic|reticul
+a aibiocC5a-03 finbiocC5a-01 aibiocC5a-11 aibiocC5a-04
+# T3 and T4 exchanged
+> The sentence is true for T4 and written for T3, or the contrary.
+x bk08 "mainly secreted by the thyroid" | T4 is the most secreted.
+x bm07 "T4 is more active than T3" | T3 is the active one.
+x bk08 "converted to thyroxine" | T4 becomes T3, never the reverse.
+x bk07 "circulate in the blood in free form" | Mostly BOUND to proteins. The free part is the active part.
+! T4 = the stock, T3 = the action. The arrow goes from 4 to 3.
+~ C2 : T3|T4|thyrox|free|TSH|TRH
+a aibiocC2-05 finbiocC2-01 aibiocC2-04 finbiocC2-02
+# The wrong enzyme, the wrong transport
+> In the synthesis of thyroid hormones, the step is true but the tool is wrong.
+x bk05 "passive transport" | ACTIVE, with sodium.
+x bc16 "Oxidation of iodides by deiodase" | THYROPEROXIDASE. The deiodinase works in the tissues (T4 to T3).
+x bk06 "synthesized by the liver" | Thyroglobulin is made in the thyroid. The liver makes the carrier, TBG.
+x bm06 "21-hydroxylase" | That is an enzyme of cortisol.
+! TPO does everything in the thyroid (oxidise, iodinate, couple). Deiodinase does one thing, outside.
+~ C2 C3 C5a : peroxid|deiod|passive|active|enzyme|hydroxyl|liver
+a aibiocC2-02 finbiocC3-05 finbiocC3-02 aibiocC3-03
+# The direction turned over
+> Hyper becomes hypo, increase becomes decrease.
+x bc26 "Hyperglycemia" | HYPOglycaemia calls the catecholamines.
+x bm14 "High blood pressure" | LOW pressure calls them.
+x bk29 "hypoparathyroidism" | In kidney failure calcium falls, so PTH rises: secondary HYPERparathyroidism.
+x bn36 "decreases in cases of kidney failure" | Uric acid stays in the blood: it INCREASES.
+x bk48 "hyperphosphatemic" | PTH throws the phosphate away.
+! Ask "what is the body trying to repair?". Stress hormones answer to something too LOW.
+~ C2 C3 C4 C7 C8 C11 C13 : increas|decreas|hyper|hypo|high|low
+a aibiocC3-04 aibiocC8-07 finbiocC8-04 finbiocC11-01 aibiocC11-07 finbiocC2-05
+# The wrong starting molecule
+> Tyrosine, cholesterol, triglycerides: the precursor is taken from another chapter.
+x bc25 "precursor is cholesterol" | Catecholamines come from TYROSINE (from phenylalanine).
+x bc39 "triglyceride metabolism" | Steroids come from CHOLESTEROL.
+x bn34 "carbohydrate" | Ammonium comes from PROTEINS (amino acids).
+x bk14 "Tyrosine" | For steroids: cholesterol, then pregnenolone.
+! Three lines to learn: steroids from cholesterol, catecholamines and T3-T4 from tyrosine, urea from proteins.
+~ C2 C3 C5a C5b C7 C8 : precursor|cholesterol|triglycer|tyrosin|phenylal|carbohydr|protein|derive
+a aibiocC5b-03 aibiocC3-03
+# Alpha or beta, insulin or glucagon
+> Insulin gets the cell or the effects of glucagon.
+x bc29 "alpha cells" | BETA cells.
+x bn23 "Gluconeogenesis" | Insulin stops it. It stores: glycogen, fat, proteins.
+x bc31 "outflow of free glucose from the liver" | It keeps the glucose IN the liver.
+x bn22 "circulates in the blood as proinsulin" | It is cut before: insulin + C-peptide, together.
+! Insulin = store. If the option takes something OUT of a stock, it is glucagon or adrenaline. ⚠ "only hypoglycaemic hormone" is true, "a" or "the group of" hypoglycaemic hormones is false.
+~ C4 : alpha|glucagon|glycogenolysis|gluconeo|lipolysis|proinsulin|liver
+a aibiocC4-04 aibiocC4-05 finbiocC4-02 finbiocC4-03
+# The marker of another disease
+> Heart markers: one for the infarction, one for the failure, one for the risk. The options mix them.
+x bc75 "Troponin" | Infarction. Chronic heart failure = BNP and NT-proBNP.
+x bk21 "Natriuretic peptides" | Failure. Risk = ultrasensitive CRP.
+x bc77 "C-reactive protein (CRP)" | Only the ULTRASENSITIVE CRP.
+x bn33 "Unconjugated bilirubin" | Cholestasis = CONJUGATED bilirubin, ALP, GGT.
+! Troponin = attack. BNP = pump. usCRP = future.
+~ C10 C7 : troponin|BNP|CRP|CK|ALP|GGT|bilirubin|AST|ALT|LDH
+a aibiocC10-11 aibiocC10-09 finbiocC10-10 aibiocC7-18
+# Glomerulus or tubule, jejunum or duodenum
+> The place is the next one in the organ.
+x bk30 "damage to the renal tubules" | Microalbuminuria = the GLOMERULUS lets albumin pass.
+x bn37 "tubular function" | Creatinine clearance = GLOMERULAR filtration.
+x bn40 "jejunum" | Calcium is absorbed mostly in the DUODENUM.
+x bk48 "parafollicular thyroid cells" | They make calcitonin. PTH = parathyroid glands.
+! For each test, one place. For each hormone, one cell.
+~ C8 C11 C2 C5a C13 : tubul|glomerul|jejun|duoden|parafollic|kidney|cell
+a aibiocC8-03 aibiocC11-05 aibiocC11-10
+# A unit, a time, a number
+> The sentence is right until the number.
+x bm03 "24 hours" | Two hours between the sample and the analysis.
+x bk31 "per kilogram of weight" | Volume of plasma cleared per unit of TIME.
+x bk22 "From the fourth hour" | The ultrasensitive troponin rises from the SECOND hour.
+x bc90 "grams per liter" | Osmolarity counts particles: mosmol per litre.
+x bn46 "30%" | About 60 % of water in a man.
+! List: 2 h for the tube, 2 h for troponin, 3 months for HbA1c, 60 % of water.
+~ C1 C4 C8 C10 C11 C13 C7 : \d
+a finbiocC10-09 aibiocC10-02 finbiocC8-05 aibiocC13-01
+# Inside or outside the cell
+> Sodium and potassium change places.
+x bn48 "rich in sodium" | Inside = potassium. Outside = sodium and chloride.
+x bk40 "Potassium is released extracellularly by active transport" | The pump brings K+ IN and sends Na+ OUT.
+x bn50 "intracellular osmotic pressure" | Sodium holds the water OUTSIDE.
+x bn47 "oncotic" | Oncotic = proteins. Ions make the OSMOTIC pressure.
+! K+ in, Na+ out: write it at the top of the page.
+~ C13 : intracell|extracell|sodium|potassium|oncotic|osmot
+a finbiocC13-02 aibiocC13-07 aibiocC13-14
+# Only, exclusively, never, all
+> A strong word in a long sentence.
+x bc22 "only by the adrenal medulla" | Nerve endings make noradrenaline too.
+x bn11 "all secreted by the adrenal cortex" | Ovary, testis and placenta too.
+x bn25 "never increase" | Troponin can rise in other diseases that hurt the heart.
+x bk30 "Always corresponds" | It can be the first sign of a kidney disease in diabetes.
+! One exception from the lecture is enough to refuse the option.
+~ C1 C2 C3 C4 C5a C5b C7 C8 C10 C11 C13 : only|exclusiv|never|always|all |solely
+a finbiocC5b-06 aibiocC8-05 aibiocC3-11
