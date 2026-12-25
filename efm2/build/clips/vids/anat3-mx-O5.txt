@@ -1,10 +1,25 @@
 !title: The eye: nerves and reflexes
 !sub: Anatomy 3 · Maxillofacial
 !ac: #7048a8
+!parts: Who does what? | The light reflex | Be the detective | Near, and the cornea | Follow the nerves | At the exam
 @open O5c c=0,0,1,.97
 A doctor puts a light in your right eye, and looks at your left eye. >> T@"light" A light in the *right* eye. The doctor looks at the *left* eye.
 In ten seconds, this tests two nerves and the midbrain. >> T@"two" 2 *nerves* and the *midbrain*, in 10 seconds
 Here is how it works. >> T TITLE
+@part 1
+Part one. Who does what?
+@table w=.2 | Six nerves for one eye | Nerve | Job
+Six nerves work for the eye. The second sees. >> + *II* | it *sees*
+The third, the fourth, and the sixth move the eye. >> + *III, IV, VI* | they *move* the eye
+The third also closes the pupil, and lifts the eyelid. >> + *III* again | *pupil*, lens, eyelid up
+The fifth feels the cornea. >> + *V1* | it *feels* the cornea
+And the seventh closes the eyelids, and makes the tears. >> + *VII* | *blink* and tears
+@stage | The second nerve is a piece of the brain
+The optic nerve is made by the axons of the ganglion cells. It leaves the eye at the disc. >> I e:eye 16,42,1.3 && I b:brain 84,42,1.3 && A@"leaves" e b | optic nerve
+Around it, there are the three coats of the brain. Dura, arachnoid, and pia. With the same liquid, the {CSF|C S F}. >> t@"three" 50,72,34 *dura*, *arachnoid*, *pia* + CSF
+So if the pressure rises in the skull, it pushes on the disc. The doctor sees it, in the eye. >> P b && t@"pushes" 50,88,36 pressure in the skull → the *disc* swells
+@part 2
+Part two. The light reflex.
 @draw reflex | The light reflex: a bell and two doors
 The light rings a bell. The signal goes in by the optic nerve, the second. >> 1
 It arrives in the midbrain. There, it goes to the two sides. >> 2
@@ -13,25 +28,71 @@ So two doors open. The third nerve goes out on both sides, and both pupils becom
 From the optic nerve, to the pretectal nucleus. >> H@"pretectal" Pretectal nucleus && N@"optic" In: *II*, then pretectal nucleus
 Then the two Edinger-Westphal nuclei, the third nerve, the ciliary ganglion, and the pupil. >> H@"Edinger" Edinger- Westphal nucleus && H@"third" Oculomotor nerve (CN III) && H@"ciliary" Ciliary ganglion && H@"pupil" Pupillary constrictor muscle && N@"third" Out: *III*, ciliary ganglion, pupil
 It does not go through the cortex. >> N@"not" *Not* through the cortex
+@flow | Five stops to know
+Let us count the stops of the exit road. First, the Edinger Westphal nucleus, in the midbrain. >> + brain: Edinger-Westphal | midbrain, *both* sides
+Then the third nerve, its inferior division. >> + neuron: Nerve III | *inferior* division
+Then the ciliary ganglion, behind the eye. Here, it changes cell. >> + synapse: Ciliary ganglion | the *synapse*
+Then the short ciliary nerves, and the sphincter of the pupil. >> + eye;pupil=.25: Sphincter | *short ciliary* nerves
+@part 3
+Part three. Be the detective.
 @draw cases | Be the detective
 You light the right eye, and nothing moves. You light the left eye, and both pupils move. So the right bell is broken. The right second nerve. >> 1
 You light the right eye, and only the left pupil moves. The bell works, but the right door is broken. The right third nerve. >> 2
+@vs Two words for the exam | eye: Direct | ear: Consensual
+Two words for the exam. Direct. The pupil that receives the light closes. >> L@"receives" the pupil *with* the light closes
+Consensual. The other pupil closes too. >> R@"other" the *other* pupil closes too
+Why both? Because each pretectal nucleus speaks to the two Edinger Westphal nuclei. >> R@"each" each *pretectal* nucleus → *2* Edinger-Westphal
+@quiz
+You light the left eye. Only the right pupil moves. What is broken? >> ? You light the *left* eye. Only the *right* pupil moves. What is broken?
+The left third nerve. The bell works, because the right side answered. >> = The left *third* nerve
+@part 4
+Part four. Look near, and touch the cornea.
 @list | Look at something near
 Three things happen. The eyes turn in. >> + The eyes *turn in* | convergence
 The pupils become small. >> + The *pupils* become small
 And the lens becomes thicker. >> + The *lens* becomes thicker | accommodation
 This one goes through the cortex. >> y@"cortex" Through the *cortex* | the light reflex is not
+@table w=.24 | Light or near? | | Light | Near
+Let us compare. The light reflex starts with a light. The other one, with a near object. >> + Starts with | a *light* | a *near* object
+Light stops in the midbrain. Near goes to the cortex. >> + Goes to | pretectal nucleus, *no* cortex | visual *cortex*
+Light gives a small pupil. Near gives three things. >> + Gives | small pupils | small pupils + thick lens + *convergence*
 @list | Touch the cornea
 The fifth nerve feels it. >> + *V1* feels the cornea | in
 The seventh nerve closes the eyelids, on both sides. >> + *VII* closes both eyes | out
+@list | When the cornea does not answer
+If one side does not blink, there is a lesion of the fifth, or of the seventh. >> + One side | lesion of *V* or *VII*
+If nothing blinks, on both sides, think of a deep coma. >> + Both sides | deep *coma*
+@part 5
+Part five. Follow the nerves.
 @fig O5a | Two special nerves
 The fourth nerve crosses. So a lesion of the left nucleus gives a problem in the right eye. >> H@"fourth" Trochlear nerve CN IV && N@"crosses" *IV* crosses: left nucleus, right eye
 @fig O5f | Two special nerves
 The sixth nerve starts in the pons. It stays on its side. >> F && H@"sixth" CN VI && H@"pons" Pons && N@"stays" *VI*: from the pons, same side
-@quiz
-You light the left eye. Only the right pupil moves. What is broken? >> ? You light the *left* eye. Only the *right* pupil moves. What is broken?
-The left third nerve. The bell works, because the right side answered. >> = The left *third* nerve
-@recap
-Keep three things. Light reflex, in by the second, out by the third. >> +@"Light" *Light*: in by II, out by III
+@table w=.2 | Where do they start? | Nerve | Start | Remember
+The third starts in the midbrain. It has two branches. Up, the superior rectus and the levator. Down, all the others, and the pupil. >> + *III* | *midbrain* | superior: SR, levator · inferior: the others + pupil
+The fourth starts in the midbrain too, and it crosses. >> + *IV* | *midbrain* | it *crosses*
+The sixth starts in the pons. >> + *VI* | *pons* | same side
+@stage | Why do the two eyes move together?
+You look to the left. The left sixth nerve pulls the left eye out. But who pulls the right eye in? >> I a:eye;gx=-.5 24,36,1.2 | left eye: *VI* && I b:eye 76,36,1.2 | right eye: *III* && t@"who" 50,72,36 Who pulls the right eye in?
+A cable joins them. It is the {MLF|M L F}. It tells the other third nerve, now, pull. >> V@"tells" b gx=-.5 && A@"cable" a b | *MLF* && X t0 && t@"tells" 50,76,36 the *medial longitudinal fasciculus*
+@list | One station, three trains
+In the ciliary ganglion, three trains arrive. The parasympathetic stops, and changes. >> + *Parasympathetic* (III) | *stops*: sphincter, ciliary muscle
+The sympathetic goes through. >> + *Sympathetic* | goes *through*: dilator, vessels
+And the sensory goes through too. >> + *Sensory* (V1) | goes *through*: cornea, iris
+@part 6
+Last part. At the exam.
+@tf | True or false?
+A light in the right eye closes only the right pupil. >> ? A light in the *right* eye closes only the right pupil
+False. Both pupils. >> f False: *both* pupils
+The third nerve lifts the eyelid. >> ? The *III* lifts the eyelid
+True. By the levator. >> v True: by the levator palpebrae
+The fifth nerve makes you blink. >> ? The *V* makes you blink
+False. The fifth feels. The seventh blinks. >> f False: V feels, *VII* blinks
+A lesion of the left fourth nucleus touches the right eye. >> ? A lesion of the *left* IV nucleus touches the right eye
+True. The fourth nerve crosses. >> v True: the IV *crosses*
+@recap | Keep five things
+Keep five things. Light reflex, in by the second, out by the third. >> +@"Light" *Light*: in by II, out by III
+One light, two pupils. >> + *One* light, *two* pupils
 Cornea, in by the fifth, out by the seventh. >> + *Cornea*: in by V1, out by VII
+Near passes through the cortex. Light does not. >> + *Near*: through the cortex · *light*: no
 And the fourth nerve crosses. >> + Nerve *IV* crosses

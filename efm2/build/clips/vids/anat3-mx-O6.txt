@@ -1,36 +1,91 @@
 !title: The eye: vessels and diseases
 !sub: Anatomy 3 · Maxillofacial
 !ac: #b3372f
+!parts: The blood comes in | The blood goes out | The broken orbit | The eyelids and the muscles | The sick layers | At the exam
 @open O4f
 One morning, a patient wakes up. One eye is blind. There is no pain. >> T@"blind" One eye is *blind*. No pain.
 One small artery is closed. >> T One small *artery* is closed
 Let's follow the blood in the eye. >> T TITLE
+@part 1
+Part one. The blood comes in.
 @fig O6a | One pipe comes in
 The internal carotid gives the ophthalmic artery. It is its first branch. >> H@"carotid" Internal carotid && N@"first" *Ophthalmic* artery: 1st branch of the internal carotid
 It enters by the optic canal, with the optic nerve. >> H Optic nerve passing through optic canal & tendinous ring with ophthalmic artery && N@"canal" By the *optic canal*
 Its precious branch is the central artery of the retina. If it closes, the eye is blind, in a few minutes. >> H@"central" Central artery of retina && N@"blind" *Central artery* closed: blind eye
+@table w=.34 | Two families of branches | For the eyeball | It feeds
+The ophthalmic artery has two families of branches. First, for the eyeball. The central artery, for the retina. >> + *Central retinal* | the *retina*. It enters the nerve, 13 mm behind the eye
+The short ciliary arteries, for the choroid. >> + *Short* ciliary | *choroid*, ciliary processes
+The long ones, for the front of the eye. >> + *Long* ciliary | the *front* of the eye
+And the muscular arteries. >> + *Muscular* | the eye muscles
+@list | And for the rest of the orbit
+Then, for the orbit. Each artery has the name of the place where it goes. Lacrimal, for the gland. >> + drop;c=#3a9dcb: *Lacrimal* | gland, lateral eyelids
+Supraorbital, for the forehead. >> + face: *Supraorbital* | eyebrow, forehead
+The two ethmoidal arteries, for the nose and the sinuses. >> + nose: *Ethmoidal*, anterior and posterior | sinuses, nose
+And the palpebral, for the eyelids. >> + eye;lid=.4: *Medial palpebral* | eyelids, lacrimal sac
+@part 2
+Part two. The blood goes out.
 @fig O6c c=0,.5,1,1 | One pipe goes out
 The superior ophthalmic vein goes to the cavernous sinus, inside the skull. >> H@"superior" Superior ophthalmic v. && H@"cavernous" Cavernous sinus && N@"cavernous" To the *cavernous sinus*
 It also meets the veins of the face. So an infection of the face can go to the brain. >> H@"face" Facial v. && N@"infection" Infection of the *face*: danger
+@list | Two veins, one lake
+The superior vein is the main one. It leaves by the superior fissure. >> + *Superior* ophthalmic | the main one, superior fissure → cavernous sinus
+The inferior vein is on the floor. It can also go to the pterygoid plexus. >> + *Inferior* ophthalmic | cavernous sinus, or *pterygoid* plexus
+@part 3
+Part three. The broken orbit.
 @fig O6e | A ball in the eye
 The pressure rises, and the orbit breaks at its thin place. The floor breaks first. >> O@"floor" .6,.76,.1,.07 && N@"floor" The *floor* breaks first
 Then the medial wall. The lateral wall is the strongest. >> O@"medial" .655,.56,.03,.09 && N@"lateral" The *lateral* wall is the strongest
+@table w=.2 | Four walls, four accidents | Wall | How often | What happens
+The floor is the first. The fat, and the inferior rectus, fall into the maxillary sinus. >> + *Floor* | *1st* | fat, inferior rectus → *maxillary sinus*
+The medial wall is second. The medial rectus goes into the ethmoid. >> + *Medial* | 2nd | medial rectus → *ethmoid* cells
+The roof is rare. But here, the liquid of the brain can leak. >> + *Roof* | rare | leak of *CSF*
+And the lateral wall is the rarest. >> + *Lateral* | rarest | thick bone
+@part 4
+Part four. The eyelids, and the muscles.
 @draw lids | Two opposite eyelids
 This eyelid falls. The levator is weak. Its nerve is the third. >> 1
 This eye cannot close. The orbicularis is weak. Its nerve is the seventh. >> 2
+@table w=.3 | Small problems, big questions | Name | What is it?
+Strabismus. The two eyes do not look at the same place. One child in twenty has it. >> + *Strabismus* | the eyes look in *2 directions* (1 child in 20)
+Nystagmus. The eyes dance, alone. >> + *Nystagmus* | eyes that *dance*, often a brain problem
+Chalazion. A gland of the eyelid is blocked. Stye, it is infected. >> + *Chalazion*, stye | *blocked* gland · *infected* gland
+And a scratch of the cornea heals in a few days. >> + Corneal *abrasion* | a scratch, heals in days
+@quiz
+The eyelid falls. Is it the third nerve, or the seventh? >> ? The *eyelid falls*: the third nerve, or the seventh?
+The third. With the seventh, the eye stays open. >> = The *third*. With VII, the eye stays open.
+@part 5
+Part five. Which layer is sick?
+@table w=.24 | From outside to inside | Layer | Disease
+Let us go from outside to inside. On the conjunctiva, a pink eye. It is an infection. >> + *Conjunctiva* | conjunctivitis: *infection*, pink eye
+In the uvea, the uveitis. It is often autoimmune. >> + *Uvea* | uveitis: often *autoimmune*
+In the lens, the cataract. >> + *Lens* | *cataract*: cloudy
+And the retina can come off. The patient sees flashes and black spots. It is an emergency. >> + *Retina* | *detachment*: flashes, black spots, emergency
 @vs Two pressures | Glaucoma | Papilledema
 In glaucoma, the pressure is high in the eye. >> L@"high" High pressure in the *eye*
 It destroys the optic nerve. >> L@"destroys" It destroys the *optic nerve*
 In papilledema, the pressure is high in the skull. >> R@"high" High pressure in the *skull*
 And the optic disc swells. >> R@"swells" The *optic disc* swells
-@list | Which layer is sick?
-The lens becomes cloudy. It is a cataract. >> + The *lens* is cloudy | cataract
-The retina comes off. The patient sees flashes and black spots. It is an emergency. >> x@"flashes" *Flashes* and black spots | retinal detachment
-A dry eye? There are not enough tears. It is not the aqueous humor. >> + *Dry eye* | not enough tears
-@quiz
-The eyelid falls. Is it the third nerve, or the seventh? >> ? The *eyelid falls*: the third nerve, or the seventh?
-The third. With the seventh, the eye stays open. >> = The *third*. With VII, the eye stays open.
-@recap
-Keep three things. The third opens the eye, the seventh closes it. >> +@"third" *III* opens the eye, *VII* closes it
+@vs Two kinds of glaucoma | clock: Open angle | warn: Closed angle
+And there are two glaucomas. With an open angle, the pressure rises slowly. >> L@"slowly" *slow*, small rise
+With a closed angle, it rises suddenly, and very high. >> R@"suddenly" *sudden*, high pressure
+@list | The dry eye
+A last trap, the dry eye. It is a problem of tears. >> + drop;c=#3a9dcb: *Dry eye* | not enough tears
+The cause can be the seventh nerve, poor blinking, hormones, or drugs. >> + *Causes* | *VII*, poor blinking, hormones, drugs
+It is not the aqueous humor. The pressure of the eye is normal. >> x@"not" The aqueous humor | no: the pressure is *normal*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The ophthalmic artery is a branch of the external carotid. >> ? The ophthalmic artery comes from the *external* carotid
+False. It is the first branch of the internal carotid. >> f False: 1st branch of the *internal* carotid
+The floor of the orbit breaks first. >> ? The *floor* of the orbit breaks first
+True. Then the medial wall. >> v True: then the medial wall
+A lesion of the seventh gives a ptosis. >> ? A *VII* palsy gives a ptosis
+False. The ptosis is the third. >> f False: the ptosis is *III*
+A swollen disc can come from the pressure of the brain. >> ? A swollen *disc* can come from the brain
+True. This is papilledema. >> v True: *papilledema*
+@recap | Keep five things
+Keep five things. The ophthalmic artery is the first branch of the internal carotid. >> +@"ophthalmic" *Ophthalmic* artery: 1st branch of the internal carotid
+Its veins go to the cavernous sinus. >> + Veins: *cavernous sinus*
 In a ball accident, the floor of the orbit breaks first. >> + The *floor* of the orbit breaks first
-Glaucoma is the pressure of the eye. Papilledema is the pressure of the skull. >> + *Glaucoma*: eye. *Papilledema*: skull
+The third opens the eye, the seventh closes it. >> + *III* opens the eye, *VII* closes it
+Glaucoma is the pressure of the eye. Papilledema is the pressure of the skull. >> + *Glaucoma*: eye · *papilledema*: skull

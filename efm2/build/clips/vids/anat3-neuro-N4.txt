@@ -1,9 +1,12 @@
 !title: The brainstem
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #5b4bb3
+!parts: Three floors | The nerves | The midbrain and the pons | The medulla | What it does | At the exam
 @open N4d bk=#000
 You can live without a piece of cortex. You cannot live without the brainstem. >> T You cannot live without *this*
 And if you know which nerve comes out of which floor, you have most of the points. >> T TITLE
+@part 1
+Part one. Three floors.
 @draw tower | A tower with three floors
 Think of a tower with three floors. >> 1
 At the top, the midbrain. It is the smallest. >> 2
@@ -16,6 +19,12 @@ Here is the real one, from behind, with half of the cerebellum cut away. >> F
 At the top, you see four little hills, the colliculi. The upper two are for vision, the lower two are for hearing. >> F && O@"hills" .4,.145,.12,.08 && N *colliculi*: up = vision, down = hearing
 The three peduncles are cut here. The middle one is the largest. >> H Superior Cerebellar Peduncle;Middle Cerebellar Peduncle;Inferior Cerebellar Peduncle && N middle peduncle = the *largest*
 And this diamond is the floor of the fourth ventricle, the rhomboid fossa. >> O .4,.48,.12,.2 && N floor of the 4th ventricle = *rhomboid fossa*
+@list | Where is this tower?
+Where is this tower? In the posterior fossa. It lies on a slope of bone, the clivus. >> + skull: *Posterior fossa* | on the *clivus*
+Above, the diencephalon. Below, the spinal cord, at the foramen magnum. >> + Above · below | diencephalon · cord (*foramen magnum*)
+Trap. The brainstem does not come from the first bubble, the prosencephalon. >> x From the *prosencephalon* | no: mesencephalon + rhombencephalon
+@part 2
+Part two. The nerves.
 @big | The phone number of the nerves
 Now the twelve cranial nerves. One and two do not come from the brainstem. Ten are left. >> T 12 nerves, but *I and II* are not from the brainstem
 Two for the midbrain, four for the pons, four for the medulla. Say it like a phone number. Two, four, four. >> T *2 · 4 · 4* | midbrain · pons · medulla
@@ -25,11 +34,40 @@ The fourth is the only one that leaves from the back. >> H Trochlear IV && N *IV
 The pons gives the fifth, on its side. It is thick. >> H Trigeminal V && N *Pons*: V, VI, VII, VIII
 Then, in the groove under the pons, the sixth, the seventh and the eighth, from the middle to the side. >> H Abducens VI;Facial VII;Vestibulocochlear VIII
 And the medulla gives the last four. Nine, ten, eleven and twelve. >> H Glossopharyngeal IX;Vagus X;Accessory XI;Hypoglossal XII && N *Medulla*: IX, X, XI, XII
+@part 3
+Part three. The midbrain, and the pons.
+@table w=.2 | The midbrain, from back to front | Where | What
+Cut the midbrain. At the back, the tectum, the roof. These are the four hills. >> + *Back* | tectum: the 4 *colliculi*
+Then a thin canal, the aqueduct. >> + Canal | the *aqueduct*
+Then the tegmentum, and the substantia nigra. >> + Middle | tegmentum, *substantia nigra*
+And in front, the two peduncles. The third nerve comes out between them. >> + *Front* | 2 cerebral peduncles, *III* between them
+@list | The pons is a bridge
+Pons means bridge. Its fibres go across, to the cerebellum. >> + *Bridge* | transverse fibres → *middle* peduncle
+In front, there is a groove. The basilar artery lies in it. >> + drop: *Basilar* groove | the basilar artery
+On the side, there is an angle, between the pons and the cerebellum. The seventh and the eighth pass here. >> + ear: Cerebellopontine *angle* | VII and VIII
+@quiz
+A tumour grows in this angle. The patient does not hear well, and the face falls. Why? >> ? A tumour in the *cerebellopontine angle*. Which 2 signs?
+The eighth hears, and the seventh moves the face. >> = *VIII*: deaf ear. *VII*: the face falls
+@part 4
+Part four. The medulla.
 @fig N4f | The medulla: pyramid and olive
 Cut the medulla. In front, the pyramid. The orders to move go down here, and most of them cross just below. >> H Pyramid && O .55,.8,.06,.1 && N *Pyramid*: 75 to 90 % of fibres cross below
 Next to it, the olive. >> H Inferior olivary nucleus && O .61,.7,.09,.13
 The twelfth nerve comes out between the pyramid and the olive. >> F && O@"between" .375,.83,.022,.04 && O@"between" .632,.83,.022,.04 && N between pyramid and olive: *XII*
 Behind the olive come out the ninth, the tenth and the eleventh. >> O .317,.7,.022,.05 && O .69,.7,.022,.05 && N behind the olive: *IX, X, XI*
+@list | The floor behind
+Behind, the floor of the fourth ventricle has two marks to know. The facial colliculus. The seventh nerve turns around the nucleus of the sixth. >> + *Facial colliculus* | VII turns around the nucleus of *VI*
+And the stria medullaris. It is the border between the pons and the medulla. >> + *Stria medullaris* | border *pons / medulla*
+The liquid goes out by three holes. One in the middle, Magendie. Two on the sides, Luschka. >> + drop;c=#3a9dcb: 3 holes | *Magendie* (middle) · 2 *Luschka* (sides)
+@part 5
+Part five. What does it do?
+@stage | Three things pass or live here
+Everything passes here. The orders go down. >> I b:brain 50,16,.9 && I c:person 50,80,.9 && A@"down" b c | orders
+The nuclei of the nerves live here. >> t@"nuclei" 18,40,36 *nuclei* of nerves III to XII
+And a net, the reticular formation. It keeps you awake, and it makes your heart and your lungs work. >> t@"net" 82,36,36 *reticular formation* && I@"heart" h:heart 74,62,.6 && I@"lungs" l:lungs 91,62,.6
+@vs When it is broken | bed: Coma | person: Alternating syndrome
+So a big lesion here gives a coma, and the breathing stops. >> L@"coma" *reticular* formation lost && L@"breathing" breathing can *stop*
+And a small lesion on one side gives something strange. >> R@"strange" one nerve + the *opposite* body
 @quiz
 The right arm is paralysed, and a nerve of the face does not work on the left. Where is the lesion? >> ? Right arm paralysed + *left* cranial nerve lost. Where is the lesion?
 In the brainstem, on the left. A nerve on one side and the body on the other side, it is always the brainstem. >> = In the *brainstem*, on the side of the nerve
@@ -37,7 +75,20 @@ In the brainstem, on the left. A nerve on one side and the body on the other sid
 The motor path has not crossed yet. So the body is weak on the other side. >> + Motor path: *not crossed yet* | body: opposite side
 But the nerve goes out on its own side. >> + Cranial nerve: *same side* as the lesion
 And the nerve tells you the floor. Third, midbrain. Seventh, pons. Twelfth, medulla. >> + The nerve gives the floor | III midbrain · VII pons · XII medulla
-@recap
-Keep three things. The nerves are two, four, four. >> +@.4 Nerves: *2 · 4 · 4*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+All the cranial nerves leave from the front, except the fourth. >> ? All the nerves of the brainstem leave in front, except *IV*
+True. It leaves from the back. >> v True: IV leaves at the *back*
+The optic nerve comes from the brainstem. >> ? The *optic* nerve comes from the brainstem
+False. Not the first, not the second. >> f False: not *I*, not *II*
+The midbrain is the largest floor. >> ? The *midbrain* is the largest floor
+False. It is the smallest. The largest is the pons. >> f False: the largest is the *pons*
+The vagus leaves behind the olive. >> ? The *vagus* leaves behind the olive
+True. With the ninth and the eleventh. >> v True: with IX and XI
+@recap | Keep five things
+Keep five things. Three floors. Midbrain, pons, medulla. >> +@"Three" *Midbrain*, *pons*, *medulla*
+The nerves are two, four, four. >> + Nerves: *2 · 4 · 4*
 The fourth is the only one at the back. >> + The *IV* is the only one at the back
+The twelfth is between the pyramid and the olive. >> + *XII*: between pyramid and olive
 And nerve on one side, body on the other side, means brainstem. >> + Nerve one side, body the other = *brainstem*

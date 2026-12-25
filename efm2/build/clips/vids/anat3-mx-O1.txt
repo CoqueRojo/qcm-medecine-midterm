@@ -1,13 +1,25 @@
 !title: The bony orbit
 !sub: Anatomy 3 · Maxillofacial
 !ac: #8a5a14
+!parts: A cone that opens outward | Seven bones | The rim | The three doors | The small holes | The muscles start here | At the exam
 @open mx/o1_walls.jpg c=.235,.12,.722,.815
 Your eye sits in a cone of bone. The opening is in front, and the tip is behind, near the brain. >> T@"cone" Your eye sits in a *cone of bone*
 What are the walls made of? And what passes in the holes? >> T@"walls" The *walls*? The *holes*?
 Four walls, and three doors. >> T TITLE
+@part 1
+Part one. A cone that opens outward.
 @fig mx/o1_axes.jpg | Two cones that open outward
 The eyes look straight ahead. But the orbits do not. They open outward. >> N@"straight" The *eyes* look straight ahead && N@"outward" The *orbits* open outward
 The medial walls are parallel. The lateral walls make an angle of 90 degrees. >> O@"90" .5,.935,.08,.05 && N@"medial" Medial walls: *parallel* && N@"lateral" Lateral walls: *90°*
+@list | What is inside the cone?
+Inside the cone, there is the eye. But also muscles, nerves, vessels, and fat. >> + eye: The *eye* | + muscles, nerves, vessels, fat
+On the inner side, the wall goes far to the front. On the outer side, it stops early. >> + shield: Medial wall | goes *farther* to the front
+So the outer side of the eye is not well protected. >> + warn: Lateral side | the eye is more *exposed*
+@part 2
+Part two. Seven bones.
+@vs Seven bones | skull: Three of the skull | face: Four of the face
+Three bones come from the skull. Frontal, sphenoid, and ethmoid. >> L@"Frontal" *frontal* && L@"sphenoid" *sphenoid* && L@"ethmoid" *ethmoid*
+And four come from the face. Maxilla, zygomatic, lacrimal, and palatine. >> R@"Maxilla" *maxilla* && R@"zygomatic" *zygomatic* && R@"lacrimal" *lacrimal* && R@"palatine" *palatine*
 @fig mx/o1_scheme.jpg | Seven bones, four walls
 The roof is the frontal bone, and behind, the lesser wing of the sphenoid. >> O .46,.29,.17,.08 && N *Roof*: frontal + lesser wing
 The floor is mostly the maxilla. Under it, there is the maxillary sinus. >> O .47,.71,.17,.075 && N *Floor*: maxilla, above the sinus
@@ -17,16 +29,61 @@ The medial wall has four pieces. The maxilla, the lacrimal, the ethmoid, and the
 The lesser wing is in the roof. >> + *Lesser* wing | roof
 The greater wing is in the lateral wall. >> + *Greater* wing | lateral wall
 It is never in the medial wall. >> x@"never" Greater wing in the medial wall | never
+@list | Behind each wall, a neighbour
+Behind each wall, there is a neighbour. Above the roof, the brain. >> + brain: *Roof* | anterior cranial fossa
+Under the floor, the maxillary sinus. >> + house: *Floor* | maxillary sinus
+Behind the thin medial wall, the ethmoid cells, and the nose. >> + sponge: *Medial* | ethmoid cells, nose
+After a blow on the eye, the thin floor breaks first. >> x@"blow" *A blow on the eye* | the floor breaks first
+@part 3
+Part three. The rim.
+@table w=.24 | Four borders to touch | Border | Made by
+Touch the rim of your orbit. The upper border is the frontal bone. >> + *Upper* | *frontal*
+Here you can feel a small notch. It is not in the middle. It is at one third from the nose. >> + Notch | *supraorbital*: lateral 2/3, medial 1/3
+The lower border is the zygomatic, and the maxilla. >> + *Lower* | *zygomatic* + *maxilla*
+The lateral border protects the least. So in squash, players wear glasses. >> + *Lateral* | frontal + zygomatic: *least* protection
+@part 4
+Part four. The three doors.
 @fig mx/o1_walls.jpg cut c=.235,.12,.722,.815 | Three doors at the back
 The first door is round. It is the optic canal. The optic nerve passes there, with the ophthalmic artery. >> O@"round" .573,.375,.022,.032 && N@"optic" *Optic canal*: nerve II + ophthalmic artery
 The second is a slit, the superior orbital fissure. The third, the fourth, and the sixth nerves pass there, with the first branch of the fifth. >> O@"slit" .528,.395,.035,.09 && N@"superior" *Superior fissure*: III, IV, VI and V1
 The third is lower. It is the inferior orbital fissure. It has the second branch of the fifth. >> O@"lower" .47,.537,.055,.035 && N@"inferior" *Inferior fissure*: V2
 @big
 First branch, upper slit. Second branch, lower slit. >> T *V1*: the upper slit | *V2*: the lower slit
+@table w=.3 | Who takes which door? | Door | Passengers
+Now, the list of passengers. It is a question of every year. >> + *Optic canal* | *II* + ophthalmic artery
+In the superior fissure, three, four, six, {V1|V one}, and the superior ophthalmic vein. >> +@"superior" *Superior* fissure | *III, IV, VI, V1* + superior ophthalmic vein
+In the inferior fissure, the infraorbital and the zygomatic nerves. They come from {V2|V two}. >> +@"inferior" *Inferior* fissure | *V2*: infraorbital, zygomatic nerves
 @quiz
 Does the optic nerve pass in the superior orbital fissure? >> ? Does the *optic nerve* pass in the superior orbital fissure?
 No. It has its own canal. >> = *No*. It has its own canal
-@recap
-Keep three things. Seven bones. Three from the skull, and four from the face. >> +@"Seven" *7 bones*: 3 of the skull, 4 of the face
-The lateral wall is the strongest. The medial wall is the thinnest. >> + *Lateral*: strongest. *Medial*: thinnest
-The superior fissure has the nerves that move the eye. The second nerve has its own canal. >> + *Superior fissure*: III, IV, VI, V1. Not II
+@part 5
+Part five. The small holes.
+@list | Four small roads
+There are smaller roads. On the medial wall, two holes for the ethmoidal vessels. >> + *Ethmoidal* foramina | anterior, posterior: vessels and nerves
+In front, the canal of the tears goes down to the nose. >> + drop;c=#3a9dcb: *Nasolacrimal* canal | tears → inferior meatus
+On the floor, a groove, then a canal, then a hole under the eye. It is the road of the infraorbital nerve. >> + *Infraorbital* groove | canal, then foramen
+And two hollows with almost the same name. The gland of the tears is in the frontal bone. The sac is in the lacrimal bone. >> + *2 lacrimal fossae* | gland: *frontal* bone · sac: *lacrimal* bone
+@part 6
+Part six. The muscles start here.
+@table w=.36 | Where do the eye muscles start? | Muscle | Start
+Around the optic canal, there is a ring of tendon. Four muscles start here. They are the four recti. >> + 4 *recti* | common *ring*, around the optic canal
+The levator of the eyelid starts just above, from the lesser wing. >> + *Levator* of the eyelid | *lesser wing* of the sphenoid
+The superior oblique starts from the body of the sphenoid. >> + *Superior* oblique | *body* of the sphenoid
+And one is different. The inferior oblique starts in front, on the floor. >> + *Inferior* oblique | the *floor*, in front (maxilla)
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The greater wing of the sphenoid is in the medial wall. >> ? The *greater* wing is in the medial wall
+False. It is in the lateral wall. >> f False: the *lateral* wall
+The lacrimal bone is in the medial wall. >> ? The *lacrimal* bone is in the medial wall
+True. It holds the lacrimal sac. >> v True: with the lacrimal sac
+The ophthalmic artery goes through the optic canal. >> ? The *ophthalmic artery* goes through the optic canal
+True. With the second nerve. >> v True: with nerve II
+The roof of the orbit is the cribriform plate. >> ? The roof is the *cribriform plate*
+False. It is the frontal bone. >> f False: the *frontal* bone
+@recap | Keep five things
+Keep five things. Seven bones. Three from the skull, and four from the face. >> +@"Seven" *7 bones*: 3 of the skull, 4 of the face
+The lateral wall is the strongest. The medial wall is the thinnest. >> + *Lateral*: strongest · *medial*: thinnest
+Greater wing, lateral wall. Lesser wing, roof. >> + *Greater* wing: lateral wall · *lesser* wing: roof
+The superior fissure has the nerves that move the eye. The second nerve has its own canal. >> + *Superior fissure*: III, IV, VI, V1 · not II
+And {V2|V two} goes by the inferior fissure. >> + *Inferior fissure*: V2

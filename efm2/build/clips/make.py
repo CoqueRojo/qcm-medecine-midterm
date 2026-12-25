@@ -49,6 +49,7 @@ def when(spk,n,q,cap=1):
     if i<0: return None
     f=i/len(spk) if dry else W8(g2(spk[:i].strip()+' ') if spk[:i].strip() else '')/max(1,W8(g2(spk)))
     return min(f,cap)*n/SR
+CRED={'ef/'+k:v for k,v in json.load(open('cred.json')).items()} if os.path.exists('cred.json') else {}
 def build(f):
     key=os.path.basename(f)[:-4]; D={'k':key,'S':[]}; buf=[np.zeros(int(.6*SR),np.float32)]; pos=[len(buf[0])]; S=None; words=0; PN=[0]
     def put(a): buf.append(a); pos[0]+=len(a)
@@ -76,7 +77,7 @@ def build(f):
                 S['rg']=[float(q) for q in w[1].split(',')]; S['xn']=m[2].strip(); S['yn']=m[3].strip()
                 if 'str' in w: S['str']=1
                 continue
-            if S['k'] in('stage','flow'): continue
+            if S['k'] in('stage','flow','tf'): continue
             for x in w[1:]:
                 if x.startswith('c='): S['c']=[float(q) for q in x[2:].split(',')]
                 elif x.startswith('mask='): S['mk']=[float(q) for q in x[5:].split(',')]
@@ -87,6 +88,7 @@ def build(f):
                     S['im']=x if '/' in x else f'sf/{x}.png' if x in SF else f'labels/{x}.webp'; b=SF.get(x) or BX.get(x)
                     if '/' not in x: assert x in SF or b,(key,n,'no figure',x)
                     S['_b']=b or {}
+            if S.get('im') in CRED: S['cr']='Photo: '+CRED[S['im']]
             continue
         text,*ac=r.split(' >> '); ac=[a.strip() for a in ' >> '.join(ac).split(' && ')] if ac else []; acts=[]; spk=spoken(text); words+=len(spk.split())
         a=say(spk); t=pos[0]/SR; put(a)
@@ -121,7 +123,7 @@ def build(f):
                 if d is None: d=next((p[2] if len(p)>2 else 0 for p in acts if p[0]=='N'),0)
                 if d: q.append(d)
         S['L'].append({'t':round(t,2),'e':round(pos[0]/SR,2),'x':shown(text),'a':acts,'c':len(S['L'])})
-        put(np.zeros(int((3.2 if S['k']=='quiz' and any(q[0]=='?' for q in acts) else .8 if text.endswith('?') else .36)*SR),np.float32))
+        put(np.zeros(int((3.2 if S['k']=='quiz' and any(q[0]=='?' for q in acts) else 2.2 if S['k']=='tf' and any(q[0]=='?' for q in acts) else .8 if text.endswith('?') else .7 if S['k']=='tf' else .44)*SR),np.float32))
     put(np.zeros(int(2*SR),np.float32)); x=np.concatenate(buf); D['dur']=round(len(x)/SR,2)
     for S in D['S']: S.pop('_b',None)
     json.dump(D,open(f'out/{key}.json','w'),ensure_ascii=False,separators=(',',':'))

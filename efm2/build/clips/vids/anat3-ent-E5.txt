@@ -1,16 +1,32 @@
 !title: The larynx: the framework
 !sub: Anatomy 3 · ENT
 !ac: #1278ac
-@open E5c c=.07,0,1,1
-What is the first job of the larynx? The voice? No. >> T The first job of the larynx: the *voice*?
-It is a door. It stops the food from falling into your lungs. >> T@"door" No. It is a *door* for your lungs.
-Let's build this door, piece by piece. >> T TITLE
+!parts: Where, and for what? | The nine cartilages | The two joints | Ligaments and membranes | The lining and the neighbours | At the exam
+@stage
+What is the first job of the larynx? The voice? No. >> I l:larynx;on=1 34,42,1.7 && I n:no@"No" 66,42,1.2 && t 50,90,44 The first job of the larynx: the *voice*?
+It is a door. It stops the food from falling into your lungs. >> X n t0 && I f:food 66,20,1 && I g:lungs 66,72,.95 && B@"falling" f g && t@"door" 34,92,40 a *door* for your lungs
+Let's build this door, piece by piece. >> X f g f>g t1 && M l 50,36,1.6 && t 50,86,60 *The larynx: the framework*
+@part 1
+Part one. Where is it, and for what?
+@stage | A small tube in the middle of the neck
+In the adult, the larynx goes from {C4 to C6|C four, to C six}. It is small. Four and a half centimetres long, four wide, three and a half deep. >> I l:larynx 22,46,1.8 && t@"C four" 66,24,42 adult: *C4 to C6* && t@"Four and" 66,46,34 4.5 × 4 × 3.5 cm
+In the child, it is higher, at {C2 and C3|C two, and C three}. This is why a newborn breathes through the nose, until four months. >> I b:baby@"child" 56,76,1 && t@"higher" 80,70,34 child: *C2–C3* && t@"nose" 80,86,30 breathes by the *nose*
+@list | Four functions
+It has four functions. The voice. >> + mouth: *Phonation*
+The breathing. >> + lungs: *Breathing*
+The protection of the lungs. >> + shield: *Protection* of the airway
+And the swallowing. But digestion? No. >> + food: *Deglutition* | but not digestion
+@part 2
+Part two. Nine cartilages, and no bone.
 @fig E5c cut c=.07,0,1,1 | Three big pieces
 The larynx is in the middle of the neck, from C4 to C6. >> N@"C4" From *C4 to C6*
 Start with the cricoid. It is the only complete ring of the airway. >> H Cricoid Cartilage && N@"only" *Cricoid*: the only full ring
 Above it, the thyroid cartilage. It is like an open book. Its front edge is your Adam's apple. >> H@"thyroid" Thyroid Cartilage && H@"front" Laryngeal prominence && N *Thyroid*: open at the back
 Then the epiglottis, like a leaf, behind the tongue. >> H Epiglottis
 But be careful. The hyoid bone is above. The larynx hangs from it, but it is not a part of the larynx. >> H Hyoid bone && N@"not" The hyoid is *not* a part of it
+@stage | Two shapes to see
+The cricoid is a signet ring. Thin in front, and high behind. It is the foundation stone of the larynx. >> t@"signet" 28,22,38 *Cricoid* = a signet ring && t@"Thin" 28,46,34 thin *arch* in front && t@"high" 28,64,34 high *lamina* behind && t@"foundation" 28,84,34 the *only complete* ring
+The epiglottis is a tennis racket. Its handle is fixed in the angle of the thyroid cartilage. >> t@"tennis" 74,22,38 *Epiglottis* = a racket && t@"handle" 74,46,34 handle: in the *thyroid angle* && t@"handle" 74,64,34 front face: base of the *tongue*
 @fig E5d | Three small pairs
 Now, look from behind. Two small pyramids sit on the cricoid. They are the arytenoids. >> H@"pyramids" Arytenoid cartilage && N@"sit" *Arytenoids*: on the cricoid
 On their top, the corniculates. And in the fold next to them, the cuneiforms. >> H Corniculate cartilage && N *Corniculates*, *cuneiforms*
@@ -18,16 +34,54 @@ Three alone, and three pairs. It makes nine cartilages. >> N@"nine" 3 + 3 pairs 
 @fig E5h | The arytenoid has two arms
 The vocal process points to the front. The vocal cord is attached to it. >> H Vocal process && N *Vocal* process: front, the cord
 The muscular process points to the side. The muscles pull on it. >> H Muscular process && N *Muscular* process: side, the muscles
+@quiz
+Which one is not a cartilage of the larynx? Cuneiform, epiglottis, or hyoid? >> ? Not a cartilage of the larynx: *cuneiform*, *epiglottis*, or *hyoid*?
+The hyoid. It is a bone, and it is outside the larynx. >> = The *hyoid*: a bone, above the larynx
+@part 3
+Part three. Two joints. Everything moves here.
 @fig E5e | Two joints, two movements
 The joint between the cricoid and the arytenoid opens and closes the cords. >> H@"joint" Cricoarytenoid joint && N@"opens" *Crico-arytenoid*: open, close
 The joint between the cricoid and the thyroid stretches the cords, like the string of a guitar. >> H@"joint" Cricothyroid joint && N@"stretches" *Crico-thyroid*: stretch
-@fig E5f | The strings
-The vocal ligament goes from the thyroid cartilage, in front, to the arytenoid, behind. >> H Vocal ligament;Arytenoid cartilage && N *Vocal ligament*: thyroid to arytenoid
-Just above it, there is the vestibular ligament, in the false cord. >> H Vestibular ligament && N *Vestibular* ligament: false cord
+@table w=.22 | Two joints, two jobs | | Crico-arytenoid | Crico-thyroid
+Let us compare. The first joint is between the arytenoid and the top of the cricoid. The second is between the thyroid and the side of the cricoid. >> + Between | arytenoid + *top* of the cricoid | thyroid horn + *side* of the cricoid
+In the first, the arytenoid turns, and slides. In the second, the cricoid tilts. >> + Movement | *rotation* + gliding | *tilt*
+So the first opens and closes. The second stretches. >> + Result | *opens, closes* the glottis | *tension* of the cords
+The first one is the most important for the life. >> + Remember | the *most important* one | the guitar string
 @quiz
 The arytenoid sits on which cartilage? The thyroid, or the cricoid? >> ? The *arytenoid* sits on: the thyroid, or the cricoid?
 The cricoid. This question comes back very often. >> = On the *cricoid*
-@recap
-Keep three things. Nine cartilages, and the hyoid is not one of them. >> +@"Nine" *9* cartilages, without the hyoid
-Vocal process in front, muscular process on the side. >> + *Vocal* process: front. *Muscular*: side
-One joint opens and closes, the other one stretches. >> + Crico-*arytenoid*: opens. Crico-*thyroid*: stretches
+@part 4
+Part four. The strings and the sails.
+@fig E5f | The strings
+The vocal ligament goes from the thyroid cartilage, in front, to the arytenoid, behind. >> H Vocal ligament;Arytenoid cartilage && N *Vocal ligament*: thyroid to arytenoid
+Just above it, there is the vestibular ligament, in the false cord. >> H Vestibular ligament && N *Vestibular* ligament: false cord
+@list | Outside, it hangs
+Outside, ligaments tie the larynx to its neighbours. The thyrohyoid membrane hangs it from the hyoid bone. >> + hyoid: *Thyrohyoid* membrane | thyroid cartilage → hyoid
+The cricotracheal ligament ties it to the first ring of the trachea. >> + larynx: *Cricotracheal* ligament | cricoid → 1st ring
+And the epiglottis has two ligaments. One to the hyoid, and one to the thyroid cartilage. >> + tongue: *Hyo-* and *thyro-epiglottic* | they hold the epiglottis
+@part 5
+Part five. The lining, and the neighbours.
+@vs Two kinds of lining | wave: Respiratory | shield: Squamous
+Inside, the skin of the larynx is respiratory, almost everywhere. >> L@"respiratory" almost *everywhere*
+But the vocal cords hit each other all day. So they need a stronger lining. It is squamous. The same on the upper half of the epiglottis, where the food passes. >> R@"vocal" the *vocal cords* && R@"upper" the *upper half* of the epiglottis
+@list | The neighbours
+Above, the base of the tongue. Below, the trachea. >> + tongue: *Above* | base of the tongue && +@"Below" larynx: *Below* | the trachea
+In front, only thin muscles. So you can touch it. Behind, the pharynx, then the spine. >> + hand: *In front* | infrahyoid muscles: superficial && +@"Behind" vertebra: *Behind* | hypopharynx, then the spine
+On the sides, the piriform sinus, the thyroid lobes, and the carotid. >> + thyroid: *Sides* | piriform sinus, thyroid, carotid sheath
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The arytenoid has a joint with the thyroid cartilage. >> ? The arytenoid articulates with the *thyroid*
+False. With the cricoid. It comes back almost every year. >> f False: with the *cricoid*
+The hyoid is a cartilage of the larynx. >> ? The *hyoid* is a cartilage of the larynx
+False. It is a bone, and it is outside. >> f False: a *bone*, outside
+The larynx goes from {C4 to C6|C four, to C six}. >> ? The larynx goes from *C4 to C6*
+True, in the adult. >> v True: in the adult
+Digestion is a function of the larynx. >> ? *Digestion* is a function of the larynx
+False. Deglutition, yes. Digestion, no. >> f False: *deglutition*
+@recap | Keep five things
+Keep five things. Nine cartilages, and the hyoid is not one of them. >> +@"Nine" *9* cartilages, without the hyoid
+{C4 to C6|C four, to C six}, and the cricoid is the only full ring. >> + *C4–C6* · cricoid = the only full ring
+Vocal process in front, muscular process on the side. >> + *Vocal* process: front · *muscular*: side
+One joint opens and closes, the other one stretches. >> + Crico-*arytenoid*: opens · crico-*thyroid*: stretches
+And the vocal cords have a squamous lining. >> + Vocal cords: *squamous* epithelium

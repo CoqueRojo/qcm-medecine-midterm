@@ -1,28 +1,64 @@
 !title: The sensory pathways
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #1278ac
+!parts: Three neurons | The express letter | The alarm | The report | When it is cut | At the exam
 @open N11d
 A knife cuts the right half of the spinal cord. The right leg does not move. And the left leg does not feel pain. >> T@"right leg" The *right* leg does not move. The *left* leg does not feel pain.
 How is it possible? >> T How is it *possible*?
 Two roads go up to the brain, and they do not cross at the same place. >> T TITLE
+@part 1
+Part one. Three neurons.
 @list steps | Always three neurons
 The first neuron is in the ganglion, next to the cord. >> + The *1st* | in the dorsal root ganglion
 The second one is in the cord, or in the medulla. It is the one that crosses. >> + The *2nd* crosses | in the cord or in the medulla
 The third one is in the thalamus, in the VPL. Then, the sensory cortex. >> + The *3rd* | in the thalamus (VPL), then the cortex
+@table w=.3 | What do you feel? | Family | Example
+What do you feel? The skin. Touch, pain, and temperature. >> + From the *skin* | touch, *pain*, temperature
+The muscles and the joints. The position. Close your eyes, you know where your hand is. >> + From *muscles, joints* | *position*, vibration
+The organs. Hunger, or a full bladder. >> + From the *organs* | hunger, a full *bladder*
+And the eyes and the ears? They do not use the cord. They use the cranial nerves. >> + *Special* senses | *cranial nerves*, not the cord
+@part 2
+Part two. The express letter.
 @fig N11a cut c=0,0,.645,1 | The express letter
 The first road is very precise. Fine touch, vibration, and the position of your joints. >> N@"touch" *Fine touch*, vibration, position
 It climbs at the back of the cord, on the same side. It does not stop. >> W #8a3f1f .33,.855 .275,.85 .267,.8 .266,.7 .266,.6 && N@"same" It climbs on the *same* side
 It crosses in the medulla. >> O .245,.565,.035,.05 && W #c08a00 .266,.595 .24,.54 .226,.45 .224,.35 .222,.26 && N@"crosses" It crosses in the *medulla*
 Then the thalamus, and the cortex. >> F && H Thalamus && W #1278ac .222,.24 .205,.17 .17,.08
 Gracilis is for the leg. Cuneatus is for the arm. >> H Nucleus gracilis;Nucleus cuneatus && N *Gracilis*: leg. *Cuneatus*: arm
+@list | Two lanes, legs and arms
+Behind, there are two lanes. The inner one is gracilis, or {Goll|Goll}. The leg. >> + foot: *Gracilis* (Goll), medial | the *leg*, below T6
+The outer one is cuneatus, or {Burdach|Boordak}. The arm. >> + hand: *Cuneatus* (Burdach), lateral | the *arm*, T6 and above
+After the crossing, the road has a new name, the medial lemniscus. >> + After the crossing | the *medial lemniscus*
+@part 3
+Part three. The alarm.
 @fig N11b | The alarm
 The second road is an alarm. Pain and temperature. >> N@"Pain" *Pain* and *temperature*
 An alarm does not wait. It enters the cord, and it crosses at once, at the same level. >> W@"enters" #e8272c .3,.935 .225,.87 .23,.81 .29,.765 .37,.735 .43,.745 .45,.775 .5,.785 .54,.825 && O@"crosses" .5,.785,.075,.045 && N@"crosses" It crosses *at once*, in the cord
 Then it climbs on the other side, to the thalamus and the cortex. >> F && H Thalamus && W #e8272c .54,.825 .575,.8 .583,.7 .583,.5 .57,.43 .525,.38 .52,.3 .52,.23 .6,.16 .65,.07
 So, touch crosses high, and pain crosses low. >> N@"touch" Touch crosses *high*, pain crosses *low*
+@vs Two alarm lanes | fire: Lateral | hand: Anterior
+The alarm has two lanes. The lateral one. Pain, and temperature. >> L@"Pain" *pain* && L@"temperature" *temperature*
+The anterior one. Simple touch, and pressure. >> R@"touch" *crude* touch && R@"pressure" *pressure*
+It is also called the extra-lemniscal way. The exam likes this name. >> R@"extra" both = *extra-lemniscal* way
+@table w=.26 | Compare the two roads | | Touch | Pain
+Put them side by side. The letter crosses high, in the medulla. The alarm crosses low, at once. >> + It crosses | in the *medulla* | *at once*, in the cord
+In the cord, the letter climbs behind. The alarm climbs on the side and in front. >> + In the cord | *behind* | *side* and front
+And both arrive at the same place. The {VPL|V P L} of the thalamus, and the postcentral gyrus. >> + They arrive | *VPL*, postcentral gyrus | *VPL*, postcentral gyrus
+@part 4
+Part four. The report to the cerebellum.
 @fig N11d | Inside the cord
 Touch is at the back. Pain is on the side, and in front. >> H@"Touch" DCML Pathway && H@"Pain" Lateral spinothalamic tract && H@"front" Anterior spinothalamic tract && N@"back" Touch: *back*. Pain: *side and front*
 And on the edge, a report goes to the cerebellum. You never feel it, and it ends on the same side. >> H@"edge" Posterior spinocerebellar tract && H@"edge" Anterior spinocerebellar tract && N@"cerebellum" *Spinocerebellar*: ends on the same side
+@table w=.3 | Four reports to the cerebellum | Tract | From
+Four reports go to the cerebellum. Two from the leg. The posterior goes straight. >> + *Posterior* spinocerebellar | the *leg*, same side
+The anterior one crosses two times. So it comes back to the same side. >> + *Anterior* spinocerebellar | the *leg*, it crosses *twice*
+And two from the arm. >> + *Cuneo*cerebellar, *rostral* | the *arm*
+@flow | What does it do with the report?
+The muscle sends its report. >> + muscle: Report | what the muscle *did*
+The cerebellum compares it with the plan. >> + balance: Compare | with the *plan*
+And it corrects the motor cortex, by the thalamus. >> + brain: Correct | thalamus → motor *cortex*
+@part 5
+Part five. When it is cut.
 @draw half | Our patient: the right half is cut
 The knife cuts the right half. Now, think slowly. >> 1
 Touch climbs on the same side. So it is lost on the right. >> 2
@@ -32,7 +68,24 @@ It is the {Brown-Séquard|Brown Saykar} syndrome. >> 5
 @quiz
 Now, the left half is cut. On which side is pain lost? >> ? The *left* half of the cord is cut. Where is *pain* lost?
 On the right. Pain is always on the other side. >> = On the *right*: the other side
-@recap
-Keep three things. The second neuron is the one that crosses. >> +@"second" The *2nd* neuron crosses
+@list | Three other lesions
+Three other lesions. Only the back of the cord is sick. The patient cannot walk in the dark, because the feet are not felt. >> + *Back* of the cord | no position sense: *sensory ataxia*
+Only the side. No pain, on the opposite side. >> + *Side* of the cord | no pain, *opposite* side
+And a hole in the middle of the cord. It cuts the fibres that cross. So, pain is lost on both sides. >> x@"hole" *Hole* in the middle: syringomyelia | no pain on *both* sides
+@part 6
+Last part. At the exam.
+@tf | True or false?
+Fine touch crosses in the medulla. >> ? *Fine touch* crosses in the medulla
+True. And then, it is the medial lemniscus. >> v True: then it is the medial lemniscus
+All the ascending tracts cross. >> ? *All* the ascending tracts cross
+False. The spinocerebellar tracts end on the same side. >> f False: *spinocerebellar* = same side
+Pain takes the lemniscal way. >> ? *Pain* takes the lemniscal way
+False. The extra-lemniscal way. >> f False: the *extra*-lemniscal way
+The gracilis carries the arm. >> ? The *gracilis* carries the arm
+False. The leg. >> f False: the *leg*
+@recap | Keep five things
+Keep five things. Three neurons. The second one is the one that crosses. >> +@"second" 3 neurons. The *2nd* crosses
 Touch crosses in the medulla. Pain crosses in the cord. >> + Touch: *medulla*. Pain: *cord*, at once
+Gracilis, the leg. Cuneatus, the arm. >> + *Gracilis*: leg. *Cuneatus*: arm
+The report to the cerebellum stays on the same side. >> + *Spinocerebellar*: same side
 And half a cord: touch and movement on the same side, pain on the other side. >> + Half a cord: touch and movement *same side*, pain *other side*

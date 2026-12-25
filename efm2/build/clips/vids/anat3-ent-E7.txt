@@ -1,15 +1,32 @@
 !title: The pharynx
 !sub: Anatomy 3 · ENT
 !ac: #0d7a5f
+!parts: A soft funnel | The three rooms | Rings and ropes | Nerves and vessels | You swallow | At the exam
 @open E7a c=0,0,.83,1
 You laugh while you drink, and the water comes out of your nose. >> T@"water" You laugh, and the *water* comes out of your nose
 In your throat, the road of the air and the road of the food cross. >> T Two *roads* cross in your throat
 This crossroads is the pharynx. >> T TITLE
+@part 1
+Part one. A soft funnel.
 @fig E7a | Two roads cross
 The air goes from the nose to the larynx, in front. >> W@"air" #1278ac .06,.29 .2,.27 .33,.27 .395,.31 .405,.42 .4,.53 .385,.64 .385,.78 .42,.95 && N@"air" *Air*: nose to larynx, in front
 The food goes from the mouth to the esophagus, behind. >> W@"food" #c2410c .1,.46 .17,.37 .28,.365 .35,.42 .385,.5 .425,.58 .445,.72 .475,.85 .5,.98 && N@"food" *Food*: mouth to esophagus, behind
 @fig E7a | A chimney behind three rooms
 The pharynx goes from the base of the skull to C6. >> N@"base" Base of the skull to *C6*
+@list | Size and neighbours
+It is twelve to fourteen centimetres long. Wide at the top, and very narrow at the bottom. >> + filter: *12–14 cm* long | 3.5 cm at the top, *1.5 cm* at the bottom
+Behind it, there is loose tissue, in front of the spine. So it can slide when you swallow. >> + vertebra: *Behind* | prevertebral fascia: it *slides*
+In front, there is no wall. It opens into the nose, the mouth, and the larynx. >> + door: *In front* | no wall, 3 doors
+On the sides, the big vessels and nerves of the neck. >> + vessel: *Sides* | the neurovascular bundle, the styloid
+At the lower border of {C6|C six}, it becomes the esophagus. >> + stomach: *End* | cricoid = *C6* → oesophagus
+@list steps | The wall has four layers
+Its wall has four layers. We start from the outside. The {peripharyngeal|peri fa rin jial} fascia. >> + *Peripharyngeal* fascia | outside
+The muscles. They overlap, like cups in a pile. They meet behind, on a line called the raphe. >> + *Muscles* | stacked cups, median raphe
+The {pharyngobasilar|fa ringo basilar} fascia. It hangs the pharynx from the skull. >> + *Pharyngobasilar* fascia | fixed to the skull
+And the mucosa, inside. >> + *Mucosa* | inside
+@part 2
+Part two. Three rooms, one above the other.
+@fig E7a | A chimney behind three rooms
 Behind the nose, the nasopharynx. >> H Nasopharynx
 Behind the mouth, the oropharynx. >> H Oropharynx
 Behind the larynx, the laryngopharynx. >> O@"laryngopharynx" .438,.66,.03,.12 && N *Laryngo*pharynx: behind the larynx
@@ -20,24 +37,66 @@ Here are the tonsils that you see in a mirror. The palatine tonsil, and the ling
 @fig E7h | The laryngopharynx
 On each side of the larynx, there is a deep pocket. The piriform fossa. >> H@"pocket" Piriform recess && N@"piriform" *Piriform* fossa: a deep pocket
 A fish bone can stop here. And just under it runs the nerve that feels the larynx. >> H Piriform recess && N@"fish" A *fish bone* can stop here
+@table w=.26 | Where do I find it? | Room | Inside
+The exam mixes the rooms. So, once more. Upstairs, the adenoids and the tube. >> + *Naso*pharynx | *adenoids*, tube, torus tubarius
+In the middle, the palatine tonsils, between two arches. And the lingual tonsil. >> + *Oro*pharynx | *palatine* and lingual tonsils, 2 arches
+Downstairs, the entrance of the larynx, and the piriform fossa. >> + *Laryngo*pharynx | laryngeal inlet, *piriform fossa*
+@quiz
+The palatine tonsil. Is it in the nasopharynx? >> ? Is the *palatine* tonsil in the *nasopharynx*?
+No. It is in the oropharynx. You see it when you open your mouth. >> = *No*: oropharynx. You see it in a mirror.
+@part 3
+Part three. Rings push down. Ropes pull up.
 @fig E7c | Three rings
 Three constrictors push the food down. Superior, middle, and inferior. >> H@"superior" Superior pharyngeal constrictor && H@"middle" Middle pharyngeal constrictor && H@"inferior" Inferior pharyngeal constrictor (thyropharyngeus & cricopharyngeus) && N@"push" 3 *constrictors*: they push down
 @fig E7d | Three ropes
 Three long muscles pull the pharynx up. >> N@"pull" 3 *long* muscles: they pull up
 Stylopharyngeus, salpingopharyngeus, and palatopharyngeus. >> H Stylopharyngeus && H Salpingopharyngeus && H Palatopharyngeus
+@table w=.3 | Where are they attached? | Muscle | Starts from
+Where do they start? The superior constrictor, from the pterygoid hook and the mandible. >> + *Superior* | pterygoid hamulus, mylohyoid line
+The middle one, from the hyoid bone. >> + *Middle* | *hyoid*, stylohyoid ligament
+The inferior one has two parts. One from the thyroid cartilage, one from the cricoid. >> + *Inferior* | *thyro*pharyngeus + *crico*pharyngeus
+And the ropes? Stylo means the styloid process. Salpingo means the tube. Palato means the palate. >> + The 3 ropes | *styloid* · auditory *tube* · *palate*
+@quiz
+The digastric muscle. Does it pull the pharynx up? >> ? Is the *digastric* an elevator of the pharynx?
+No. Only the three long muscles. >> = *No*: stylo-, salpingo-, palatopharyngeus
+@part 4
+Part four. Nerves and vessels.
 @list | One nerve, two exceptions
 The tenth nerve moves the muscles of the pharynx and of the soft palate. >> + Nerve *X* | pharynx and soft palate
 But the stylopharyngeus is moved by the ninth. >> +@"stylopharyngeus" *Stylopharyngeus* | nerve IX
 And the tensor veli palatini by the mandibular nerve. >> +@"tensor" *Tensor veli palatini* | nerve V3
+@stage | Who feels what?
+The pharynx has three rooms, and three nerves to feel them. Upstairs, the maxillary nerve. >> I a:nose 16,18,.8 && t@"maxillary" 60,18,38 *naso*pharynx: *V2*
+In the middle, the ninth. >> I b:mouth 16,48,.8 && t 60,48,38 *oro*pharynx: *IX*
+Downstairs, the internal laryngeal nerve, a branch of the tenth. >> I c:larynx 16,78,.8 && t 60,78,38 *laryngo*pharynx: internal laryngeal (*X*)
+@list | Blood and lymph
+The blood comes from branches of the external carotid. The first name to know is the ascending pharyngeal artery. >> + vessel: Arteries | *ascending pharyngeal* + facial, maxillary, lingual
+The veins go to the internal jugular. >> + vessel;v=1: Veins | plexus → *internal jugular*
+And the lymph goes to the jugulodigastric node. When you have a sore throat, it is the node of the tonsil. >> + drop;c=#d9b13b: Lymph | *jugulodigastric* node
+@part 5
+Part five. You swallow.
 @list steps | You swallow
 One. The tongue pushes the food back. You decide. >> + *Mouth* | voluntary
 Two. The palate closes the nose, and the larynx closes. Now you cannot stop. >> + *Pharynx*: two doors close | automatic
 Three. The esophagus takes the food down. >> + *Esophagus* | automatic
 If the upper door is late, the water comes out of your nose. >> x@"upper" The *upper door* is late | water in the nose
-@quiz
-The digastric muscle. Does it pull the pharynx up? >> ? Is the *digastric* an elevator of the pharynx?
-No. Only the three long muscles. >> = *No*: stylo-, salpingo-, palatopharyngeus
-@recap
-Keep three things. The palatine tonsils are in the oropharynx, not in the nasopharynx. >> +@"palatine" *Palatine* tonsils: oropharynx
-The nerve is the tenth, except the stylopharyngeus, by the ninth. >> + Nerve X, except *stylopharyngeus*: IX
+@flow | The second stage, in slow motion
+Let us see the second stage in slow motion. The soft palate goes up. The nose is closed. >> + nose: Palate up | *nose* closed
+The folds of the larynx come together. The lungs are safe. >> + larynx: Folds shut | *larynx* closed
+The ropes lift, and the rings push. >> + muscle: Lift, push | ropes, then rings
+And the last ring, the cricopharyngeus, relaxes. The door to the esophagus is open. >> + lock;open=1: Open | *cricopharyngeus* relaxes
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The digastric lifts the pharynx. >> ? The *digastric* lifts the pharynx
+False. Only the three pharyngeus muscles. >> f False: *stylo-, salpingo-, palatopharyngeus*
+The torus tubarius is in the nasopharynx. >> ? The *torus tubarius* is in the nasopharynx
+True. It is the rim above the opening of the tube. >> v True: above the opening of the tube
+The tenth nerve moves the stylopharyngeus. >> ? The stylopharyngeus has the nerve *X*
+False. It is the ninth. >> f False: the nerve *IX*
+@recap | Keep five things
+Keep five things. The palatine tonsils are in the oropharynx. >> +@"palatine" *Palatine* tonsils: oropharynx
+Three rings push, three ropes pull up. >> + 3 *constrictors* push · 3 *long* muscles lift
+The nerve is the tenth, except the stylopharyngeus, by the ninth. And the tensor veli palatini, by {V3|V three}. >> + Nerve *X*, except *stylopharyngeus* IX, *tensor veli* V3
+A fish bone stops in the piriform fossa. >> + Fish bone: *piriform fossa*
 Only the first stage of swallowing is voluntary. >> + Swallowing: only stage *1* is voluntary

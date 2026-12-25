@@ -1,34 +1,82 @@
 !title: The external ear
 !sub: Anatomy 3 · ENT
 !ac: #b4531d
-@open E2b c=.05,0,.95,.51
-Never push a cotton stick into your ear. Do you know why? >> T Never push a *cotton stick* into your ear. Why?
-The answer is in the anatomy of the external ear. >> T TITLE
+!parts: Three ears in one | The auricle | The canal | Vessels, nerves, and one syndrome | What is it for? | At the exam
+@stage
+Never push a cotton stick into your ear. Do you know why? >> I e:ear 34,42,1.9 && I n:no@"push" 66,42,1.2 && t 50,90,44 Never push a *cotton stick* into your ear. Why?
+The answer is in the anatomy of the external ear. >> X n t0 && M e 50,36,1.7 && t 50,86,64 *The external ear*
+@part 1
+Part one. Three ears in one.
 @fig E2a | Three rooms for a sound
 The sound crosses three rooms. The external ear, the middle ear, and the internal ear. >> H External ear;Middle ear;Internal ear
 Air in the first, air in the second, liquid in the third. >> N Air, air, *liquid*
-Today, we stay in the first one. >> H External ear && N@"first" External ear = *auricle + canal*
+Air in the first two, liquid in the third. The first collects the sound. The second makes it stronger. The third hears, and keeps your balance. >> F && N@"collects" 1. *collects* && N@"second makes" 2. *amplifies* (ossicles) && N@"third hears" 3. *hears* + balance
+@stage | The house of the ear: the temporal bone
+Where is all this? In the temporal bone, on the side of the skull. >> I s:skull 20,48,1.8 | temporal bone
+This bone has four parts. The squamous part is flat. The petromastoid part holds the middle ear and the inner ear. The tympanic part is around the canal. And the styloid process is a needle. >> t@"squamous" 68,20,36 *Squamous*: flat && t@"petromastoid" 68,42,36 *Petromastoid*: middle + inner ear && t@"tympanic" 68,64,36 *Tympanic*: around the canal && t@"styloid" 68,86,36 *Styloid* process: a needle
+The petrous part is like a wall. It separates the middle fossa from the posterior fossa of the skull. >> P s
+@part 2
+Part two. The auricle, the part you can touch.
 @fig E2b cut c=0,0,1,.51 | The part you can touch
 The auricle is cartilage, with the skin on it. The outer rim is the helix. Inside it, the antihelix. >> H Helix;Antihelix && N Auricle = *cartilage* and skin
 In front of the canal, the tragus. And facing it, the antitragus. >> H Tragus;Antitragus
 The bowl in the middle is the concha. >> H Concha
 And the lobule, for earrings, has no cartilage at all. >> H Lobule && N@"no cartilage" *Lobule*: no cartilage
+Between the helix and the antihelix, there is a small valley, the scaphoid fossa. >> H Helix;Antihelix && N@"valley" *Scaphoid fossa*: between helix and antihelix
+The front third is fixed to the head. The back two thirds are free. >> F && N@"front" Front *1/3* fixed, back *2/3* mobile
+@list | Its neighbours, its muscles
+In front of the auricle, you find the joint of the jaw, and the parotid gland. Behind it, the mastoid. >> +@"front" bone: *In front* | jaw joint (TMJ), parotid && +@"Behind" skull: *Behind* | the mastoid
+It has muscles too. But in humans, they are very weak. >> + muscle: *Muscles* | anterior, superior, posterior: rudimentary
+@part 3
+Part three. The canal.
 @fig E2c | The tunnel
-The canal is a tunnel of 25 mm. It has two parts, and this is the question of every year. >> Z .03,.02,.72,.96 && N@"tunnel" Canal: *25 mm* long
+The canal is a tunnel of 25 mm, and 8 mm wide. It has two parts, and this is the question of every year. >> Z .03,.02,.72,.96 && N@"tunnel" Canal: *25 mm* long, 8 mm wide
 The outer third is soft. It is cartilage, with hairs, and glands that make the wax. >> Z .03,.02,.72,.96 && H@"cartilage" Cartilaginous part of external auditory canal && H@"glands" Sebaceous and cerumen glands && N@"outer" Outer *1/3*: cartilage, hairs, wax
 The inner two thirds are hard. It is bone, with no hair and no gland. >> Z .03,.02,.72,.96 && H@"bone" Bony part of external auditory canal && N@"inner" Inner *2/3*: bone, nothing on it
 So the wax is made at the entrance, and it goes out by itself. A cotton stick pushes it to the bottom. >> Z .03,.02,.72,.96 && N@"cotton" A cotton stick pushes the wax *inside*
+@table w=.24 | One canal, two worlds | | Outer third | Inner two thirds
+Let us compare. Outside, eight millimetres of cartilage. Inside, sixteen millimetres of bone. >> +@"Outside" Wall | *cartilage*, 8 mm | *bone*, 16 mm
+The skin outside is thick. The skin inside is thin, and it continues on the eardrum. >> + Skin | thick | *thin*, continues on the eardrum
+Hairs and wax are outside. Inside, nothing. >> + Hairs, wax | *yes* | *no*
+And the canal has a narrow point, the isthmus. >> + Trap | | after the *isthmus*, the narrow point
 @list | How to see the eardrum
 The tunnel is not straight. It is like the letter S. >> + The canal is an *S* | so you see the wall, not the eardrum
 But the outer part is soft. So in an adult, pull the ear up, back, and out. >> y@"pull" Pull *up, back and out* | the canal becomes straight
+@quiz
+True or false? Two thirds of the canal are cartilage. >> ? *True or false?* Two thirds of the canal are cartilage
+False. One third is cartilage, outside. Two thirds are bone, inside. >> = *False*: 1/3 cartilage, 2/3 bone
+@part 4
+Part four. Vessels and nerves.
+@stage | Two arteries, one mother
+Two arteries feed the auricle. The superficial temporal, and the posterior auricular. Both are children of the external carotid. >> I c:vessel 16,46,1 | *external carotid* && I e:ear 84,46,1.5 | auricle && A@"superficial" 26,40 74,30 | superficial temporal && A@"posterior" 26,54 74,66 && t@"posterior" 50,76,28 posterior auricular
+@fig ef/sum/img/ent/ee_nerves.jpg | Three nerves for one ear
+For the skin, three nerves. The cervical plexus, for the back and the lobule. >> N@"cervical" *Cervical plexus*: back and lobule
+The trigeminal, number five, for the front. >> N@"trigeminal" *V*: the front
+And a small branch of the facial nerve, the seven bis, for the concha. Remember this one. >> N@"seven" *VII bis*: the *concha*
 @fig E2b cut c=0,0,1,.51 | One nerve, two signs
 A patient has small blisters here, in the concha. And half of the face is paralysed. >> H Concha && O@"here" .53,.36,.055,.045
 It is one single nerve, the seventh. The virus of shingles woke up in its ganglion. >> N@"seventh" Skin of the concha + face = *nerve VII*
 It is the Ramsay Hunt syndrome. So, when a face is paralysed, look inside the ear. >> N *Ramsay Hunt* syndrome
-@quiz
-True or false? Two thirds of the canal are cartilage. >> ? *True or false?* Two thirds of the canal are cartilage
-False. One third is cartilage, outside. Two thirds are bone, inside. >> = *False*: 1/3 cartilage, 2/3 bone
-@recap
+@part 5
+Part five. What is it for?
+@flow | Four jobs
+The auricle is a satellite dish. It catches the sound. >> + ear: Collect | like a satellite dish
+Its shape tells the brain where the sound comes from. >> + brain: Localise | where is the sound?
+The canal makes the voice stronger, between two thousand, and five thousand hertz. >> + wave: Amplify | *2000–5000 Hz*, speech
+And the wax is a guard. It stops the dust before the eardrum. >> + shield: Protect | *wax* traps the dust
+And the auricle matters for the face. So surgeons can rebuild it.
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The facial nerve feels the whole auricle. >> ? The facial nerve feels the *whole* auricle
+False. Only the concha. >> f False: only the *concha*
+The lobule has no cartilage. >> ? The *lobule* has no cartilage
+True. Only skin and fat. >> v True: skin and fat
+The external ear is full of liquid. >> ? The external ear is full of *liquid*
+False. It is full of air. The liquid is in the inner ear. >> f False: *air*. Liquid is in the inner ear
+@recap | Keep five things
 Keep three things. One third of cartilage outside, two thirds of bone inside. >> +@"One" Canal: *1/3* cartilage outside, *2/3* bone inside
 Hairs and wax are only in the outer part. >> + Hairs and wax: only in the *outer* part
 And the lobule has no cartilage. >> + The *lobule* has no cartilage
+Pull the ear up, back, and out, to see the eardrum. >> + Pull *up, back, out* to see the eardrum
+Blisters in the concha, and a paralysed face. It is Ramsay Hunt. The nerve is number seven. >> + Concha blisters + facial palsy = *Ramsay Hunt*, VII

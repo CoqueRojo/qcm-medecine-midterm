@@ -1,14 +1,24 @@
 !title: The cerebellum
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #5b4bb3
+!parts: The quality office | The outside | The three bridges | The inside | Three offices, three jobs | When it breaks | At the exam
 @open N5a
 Close your eyes, and touch your nose. Who checked the speed and the direction? >> T Close your eyes, touch your *nose*. Who checked?
 The cerebellum. >> T TITLE
+@part 1
+Part one. The quality office.
 @list steps | The quality office
 It works like a quality office. It receives the plan from the cortex. >> + The *plan* arrives | from the cortex
 It receives the report from the muscles and the joints. >> + The *report* arrives | from muscles and joints
 It compares them, and it sends a correction. >> + It compares, then *corrects*
 So it never decides to move. It is automatic. Tone, balance, coordination. >> x It never *decides* to move | automatic: tone, balance, coordination
+@list | Where is the office?
+The office is in the posterior fossa. Above it, there is a roof of dura, the tentorium. >> + *Posterior fossa* | under the *tentorium*
+In front, the fourth ventricle, and then the brainstem. >> + In front | 4th ventricle, pons, medulla
+Below, the big hole of the skull, the foramen magnum. >> + Below | the *foramen magnum*
+In the embryo, it comes from the same bubble as the pons. >> + Embryo | *metencephalon*, with the pons
+@part 2
+Part two. The outside.
 @fig N5a | From above
 Two hemispheres. And between them, the vermis, which means worm. >> H Cerebellar hemisphere;Vermis && N *Vermis* joins the two cerebellar hemispheres
 The primary fissure separates the anterior lobe from the posterior lobe. >> H Primary fissure;Anterior lobe;Posterior lobe && N *Primary fissure*: anterior / posterior lobe
@@ -16,25 +26,69 @@ The primary fissure separates the anterior lobe from the posterior lobe. >> H Pr
 In front and below, there is a third, very small lobe, the flocculonodular lobe. It is for balance. >> H Flocculonodular lobe && O .44,.42,.13,.13 && N *Flocculonodular* lobe: balance
 And here, the tonsil, just above the big hole of the skull. >> H Cerebellar tonsil && O .52,.77,.035,.12
 If the pressure in the skull rises, the tonsils are pushed down into the hole, and they press on the medulla. The patient can stop breathing. >> H Cerebellar tonsil && N *Tonsils* pushed down = the patient can stop breathing
+@table w=.32 | Three cuts, three lobes | Fissure | It separates
+Remember the three fissures. The primary. Anterior and posterior lobes. >> + *Primary* | anterior / posterior lobe
+The posterolateral. Posterior and flocculonodular lobes. >> + *Posterolateral* | posterior / flocculonodular lobe
+And the horizontal one? It does not make a lobe. It only separates the top from the bottom. >> + *Horizontal* | top / bottom surface: *no lobe*
+@part 3
+Part three. The three bridges.
 @fig N4c | Three bridges, six peduncles
 Three pairs of peduncles, so six in all. >> N 3 pairs = *6* peduncles
 The middle one is the biggest. It brings the plan, from the pons. >> H Middle Cerebellar Peduncle && N *Middle*: the plan comes in (pons)
 The inferior one brings the report, from the medulla. >> H Inferior Cerebellar Peduncle && N *Inferior*: the report comes in (medulla)
 The superior one is the way out, to the midbrain. >> H Superior Cerebellar Peduncle && N *Superior*: the correction goes out (midbrain)
+@part 4
+Part four. The inside.
+@fig N4c | A tree in the middle
+Look at the cut half. In the middle, the white matter looks like a tree. It is the arbor vitae, the tree of life. >> F && N *White*, in the middle: arbor vitae
+The grey matter is outside. Like in the brain. >> N@"grey" *Grey* cortex, outside
+And deep in the white, there are small grey nuclei. The biggest is the dentate. >> H Dentate Nucleus && N@"nuclei" Deep *nuclei*: dentate
 @list num | Inside: four nuclei on each side
 Deep in the white matter, there are four nuclei. From the outside to the middle. Dentate, emboliform, globose, fastigial. >> +@.52 *D*entate | the largest, the most lateral && +@.65 *E*mboliform && +@.77 *G*lobose && +@.88 *F*astigial | the closest to the midline
 You can say. Don't eat greasy food. >> y *D*on't *E*at *G*reasy *F*ood
 @fig N5g c=0,0,1,.56 | One way out
 In the cortex of the cerebellum, look for these big cells. They are the Purkinje cells. >> H Purkinje cell layer && O .42,.345,.05,.04
 Many cells talk here, but only the Purkinje cell goes out. And its message is always to inhibit. >> F && W #5b4bb3 .42,.36 .43,.55 .455,.7 .44,.78 .42,.87 && N *Purkinje* = the only output. It inhibits.
+@table w=.26 | Who enters, who goes out? | Fibre | Story
+Two kinds of fibres enter. The mossy fibres come from everywhere. >> + *Mossy* | from the cord, the vestibule, the pons → *granule* cells
+The climbing fibres come only from the inferior olive, on the other side. They say, there is a mistake. You learn. >> + *Climbing* | only the *opposite inferior olive*: learning
+And one cell goes out. Purkinje. >> + *Purkinje* | the only *exit*, it inhibits
+@part 5
+Part five. Three offices, three jobs.
+@table w=.24 | Old, middle, new | Office | Place | Job
+The oldest is the vestibular one. It is the flocculonodular lobe. Balance, and the eyes. >> + *Vestibulo-* (oldest) | flocculonodular lobe | *balance*, eyes
+Then the spinal one. The vermis, and the zone next to it. Tone and posture. >> + *Spino-* | vermis + intermediate zone | *tone*, posture, walking
+And the newest talks with the cortex. The big sides. It plans the fine movements. >> + *Cerebro-* (newest) | lateral hemispheres | *planning*, fine movements
+@list | Three arteries
+Three arteries feed the cerebellum. The superior one, and the anterior inferior one, from the basilar. >> + drop: *SCA*, *AICA* | from the *basilar* artery
+And the posterior inferior one, from the vertebral. >> + drop: *PICA* | from the *vertebral* artery
+@part 6
+Part six. When it breaks.
 @vs When it breaks | Cortex lesion | Cerebellum lesion
 A lesion of the motor cortex gives signs on the opposite side. >> L signs on the *opposite* side && L@.5 paralysis
 But a lesion of the cerebellum gives signs on the same side, because the path crosses twice. >> R signs on the *same* side && R@.6 the path crosses *twice*
 There is no paralysis. The hand misses the target. It is dysmetria. >> R no paralysis && R@.4 the hand misses: *dysmetria*
+@list | The place gives the sign
+The place of the lesion gives the sign. The flocculonodular lobe. The patient falls, and walks badly. >> + *Flocculonodular* | loss of *balance*
+The vermis. The trunk moves badly. >> + *Vermis* | the trunk, the whole body
+The hemisphere. The hand is clumsy. >> + *Hemisphere* | clumsy hand, *skilled* movements
 @quiz
 The right hand misses the glass. Which side is the lesion of the cerebellum? >> ? The *right* hand misses the glass. Which side of the cerebellum?
 The right side. The same side. >> = The *right*: same side
-@recap
-Keep three things. The vermis joins the two cerebellar hemispheres. >> +@.35 *Vermis* joins the 2 cerebellar hemispheres
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The cerebellum decides the voluntary movement. >> ? The cerebellum *decides* the voluntary movement
+False. It only corrects it. >> f False: it only *corrects*
+There are four cerebellar peduncles. >> ? There are *4* cerebellar peduncles
+False. Six. Three pairs. >> f False: *6*, three pairs
+The dentate nucleus is the most lateral. >> ? The *dentate* nucleus is the most lateral
+True. Don't eat greasy food. >> v True: *D*on't *E*at *G*reasy *F*ood
+A right lesion gives signs on the left. >> ? A *right* lesion gives signs on the left
+False. On the right. The same side. >> f False: on the *right*, same side
+@recap | Keep five things
+Keep five things. It corrects, it never decides. >> +@"corrects" It *corrects*, it never decides
+The vermis joins the two hemispheres. >> + *Vermis* joins the 2 cerebellar hemispheres
 The middle peduncle is the biggest, and the superior one is the way out. >> + Middle peduncle: *biggest*. Superior: *way out*
+Purkinje is the only exit, and it inhibits. >> + *Purkinje*: the only exit, it inhibits
 And the signs are on the same side as the lesion. >> + Signs on the *same side* as the lesion

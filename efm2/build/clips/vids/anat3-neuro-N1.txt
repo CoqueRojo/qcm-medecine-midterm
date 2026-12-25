@@ -1,9 +1,12 @@
 !title: Introduction and embryology
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #5b4bb3
+!parts: Head office and cables | The helmet | The cells | The tube | The five bubbles | At the exam
 @open N7b c=0,0,.65,1
 How does a flat sheet of cells become a brain? >> T A flat sheet of cells becomes a *brain*. How?
 If you know that, most of neuroanatomy becomes easy. >> T TITLE
+@part 1
+Part one. The head office, and the cables.
 @fig N7b cut c=0,0,.645,1 | Head office and cables
 The central nervous system is the head office. >> N *CNS* = the head office
 It has the cerebrum, which thinks. >> H Cerebral hemispheres && N cerebrum
@@ -15,11 +18,42 @@ The spinal cord looks like a cable, but it is central. >> L brain *and spinal co
 The peripheral system is the nerves and the ganglia. >> R nerves and ganglia
 12 pairs of cranial nerves, and 31 pairs of spinal nerves. >> R *12* pairs of cranial nerves && R@.5 *31* pairs of spinal nerves
 And the myelin is not made by the same cell. Oligodendrocyte in the centre, Schwann cell in the nerves. >> L@.45 myelin: *oligodendrocyte* && R@.7 myelin: *Schwann cell*
+@vs And the cables? | hand: Somatic | heart: Autonomic
+The cables have two jobs. Somatic. You decide. You move your hand. >> L@"decide" *voluntary*: you decide
+Autonomic. You do not decide. Your heart beats alone. >> R@"not" *automatic*: heart, gut, vessels
+Sympathetic, to fight or to run. Parasympathetic, to rest and to digest. >> R@"Sympathetic" sympathetic: *fight or flight* && R@"Parasympathetic" parasympathetic: *rest and digest*
+@part 2
+Part two. The helmet.
+@flow | From the skin to the brain
+The brain is soft. So it wears a helmet. First, the scalp and the bone. >> + skull: Bone | skull, vertebral column
+Then three coats. The dura mater, hard, against the bone. >> + shield;c=#8a6a3a: Dura mater | *hard*, outside
+The arachnoid, thin, like a spider web. >> + filter: Arachnoid | *thin*, in the middle
+And the pia mater, glued to the brain. >> + brain: Pia mater | *glued* to the brain
+@list | How to remember it
+From inside to outside, the coats {PAD|pad} the brain. Pia, arachnoid, dura. >> + shield: *P A D* | Pia, Arachnoid, Dura (from inside)
+Between the arachnoid and the pia, there is a liquid, the {CSF|C S F}. The brain floats in it. >> + drop;c=#3a9dcb: *CSF* | under the arachnoid: the brain floats
+Trap. The periosteum is not a meninx. It belongs to the bone. >> x Periosteum | *not* a meninx
+@part 3
+Part three. The cells.
 @fig N1z18a | The neuron
 Look at one neuron. The message enters by the dendrites. >> H Dendrite && w #1f9d55 .13,.27 .17,.45 .23,.58
 Then it leaves by the axon. Always in this direction. >> H Axon && W #1f9d55 .23,.6 .33,.62 .42,.66 .5,.7 .6,.69 .68,.6 .73,.46 .8,.42 .87,.43
 Where the cell bodies are packed, the tissue is grey. Here, we think. >> H Cell body && N *Grey* = cell bodies: we think
 Where the axons run in their myelin, it is white. Here, we transmit. >> H Myelin sheath && N *White* = myelin: we transmit
+@table w=.3 | Where is the grey? | | Grey | White
+Where is the grey? In the brain, it is outside. It is the cortex. >> + Brain | *outside*: the cortex | inside
+In the cord, it is the opposite. The grey is inside, like a butterfly. >> + Spinal cord | *inside*: the butterfly | outside
+Grey thinks. White transmits. >> + Job | *process* | *transmit* fast
+@table w=.3 | The support team: the glia | Cell | Job
+Around the neurons, there is a support team, the glia. The astrocyte feeds, and guards the door of the blood. >> + *Astrocyte* | support, *blood–brain barrier*
+The microglia eats the germs. >> + *Microglia* | the *police*: it eats germs
+The ependymal cell makes the {CSF|C S F}. >> + *Ependymal* cell | lines the ventricles, *CSF*
+The oligodendrocyte makes the myelin in the centre. And outside, it is the Schwann cell. >> + *Oligodendrocyte* · *Schwann* | *myelin*: CNS · PNS
+@quiz
+A nerve of the arm loses its myelin. Which cell is sick? >> ? A nerve of the *arm* loses its myelin. Which cell is sick?
+The Schwann cell. The arm is peripheral. >> = The *Schwann* cell: the arm is peripheral
+@part 4
+Part four. A sheet becomes a tube.
 @fig N1z24a | Plate, groove, tube
 Now, the embryo. In the third week, its back is flat. This is the neural plate, made from the ectoderm. >> Z 0,0,1,.2 && N *Ectoderm* makes the neural plate
 The two edges rise. In the middle you get a groove. >> Z 0,.2,1,.25 && N the edges rise: *groove*
@@ -35,6 +69,8 @@ Cut the tube, and look at its wall. >> 1
 The back half becomes sensory. It is the alar plate. >> 2
 The front half becomes motor. It is the basal plate. >> 3
 Keep this rule all year. Behind is sensory, in front is motor. >> 4
+@part 5
+Part five. Three bubbles, then five.
 @draw vesicles | Three bubbles, then five
 In week 4, the front of the tube makes three bubbles. Forebrain, midbrain, hindbrain. >> 1
 In week 5, the first one splits in two, and the last one splits in two. The middle one never splits. >> 2
@@ -44,10 +80,27 @@ The third is the midbrain. >> 5
 The fourth, the pons and the cerebellum. >> 6
 And the last, the medulla. >> 7
 And the hole inside the tube? It becomes the ventricles. >> 8
+@table w=.24 | The tube bends three times | Fold | Where, and why
+The tube grows fast in a small box. So it bends, three times. The cephalic fold, at the midbrain. It is the biggest. >> + *Cephalic* | *midbrain*, weeks 3–4: the biggest
+The cervical fold, between the brain and the cord. It disappears later. >> + *Cervical* | brain / cord, week 4: it *disappears*
+And the pontine fold. It makes a place for the cerebellum. >> + *Pontine* | week 5: a place for the *cerebellum*
 @quiz
 Which of the three first bubbles does not split? >> ? Which of the 3 first bubbles does *not* split?
 The middle one. The mesencephalon, which becomes the midbrain. >> = The *mesencephalon*: it becomes the midbrain
-@recap
-Keep three things. The spinal cord is central. >> +@.45 The *spinal cord* is central (CNS)
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The spinal cord belongs to the peripheral system. >> ? The *spinal cord* belongs to the PNS
+False. It is central. >> f False: it is *central*
+The periosteum is one of the three meninges. >> ? The *periosteum* is a meninx
+False. Dura, arachnoid, and pia. >> f False: *dura, arachnoid, pia*
+The front end of the tube closes around day twenty five. >> ? The *front* end of the tube closes around day 25
+True. And the back end, around day twenty seven. >> v True: and the back end, day 27
+The basal plate gives the motor neurons. >> ? The *basal* plate gives the motor neurons
+True. In front, it moves. >> v True: in front, *motor*
+@recap | Keep five things
+Keep five things. The spinal cord is central. >> +@.45 The *spinal cord* is central (CNS)
+Dura, arachnoid, pia. From outside to inside. >> + *Dura, arachnoid, pia*: from outside
+Myelin. Oligodendrocyte in the centre, Schwann outside. >> + Myelin: *oligodendrocyte* CNS, *Schwann* PNS
 Behind is sensory, in front is motor. >> + Behind = *sensory*, in front = *motor*
 Three bubbles become five, and the hole becomes the ventricles. >> + *3 bubbles → 5*, and the hole = the ventricles

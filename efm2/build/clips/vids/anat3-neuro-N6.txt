@@ -1,10 +1,13 @@
 !title: The spinal cord
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #5b4bb3
+!parts: Too short | The floors | The butterfly | The wrappings | What it does | At the exam
 @open N6e
 You want to take some fluid from the back of a patient. You have a needle. >> T A needle in the back, to take some *fluid*
 Where can you push it, and never touch the spinal cord? >> T Where is it *safe*?
 Today, the spinal cord. >> T TITLE
+@part 1
+Part one. A cord that is too short.
 @draw race | A cord that is too short
 The cord lives in a canal, like a motorway in a tunnel. >> 1
 But the bones grow more than the cord. So the end of the cord seems to climb. >> 2
@@ -13,6 +16,12 @@ At birth, at L3. >> 4
 And in the adult, at the disc between L1 and L2. This one is always asked. >> 5
 Under it, there are only roots. They look like the tail of a horse. It is the {cauda equina|cauda equina}. >> 6
 So the needle goes under L3. The roots just move away. >> 7
+@table w=.34 | What is at the end? | Name | What is it?
+Three names at the end. The conus. It is the pointed end of the cord. >> + *Conus medullaris* | the pointed *end*, at L1/L2
+The filum. A thin thread, down to the coccyx. It holds the cord. >> + *Filum terminale* | a thin *thread* to the coccyx: an anchor
+And the cauda equina. These are roots. >> + *Cauda equina* | *roots*: lumbar, sacral, coccygeal
+@part 2
+Part two. The floors.
 @fig N6b | One floor, one pair of nerves
 The cord gives thirty-one pairs of nerves. >> N@"thirty" *31* pairs of spinal nerves
 Eight cervical, twelve thoracic, five lumbar, five sacral, and one coccygeal. >> H Cervical (8 nerve pairs);Thoracic (12 nerve pairs);Lumbar (5 nerve pairs);Sacral (5 nerve pairs) && N 8 + 12 + 5 + 5 + 1
@@ -22,24 +31,68 @@ The cord is thicker in two places, for the arms and for the legs. >> N *2* enlar
 The dorsal root, behind, brings the sensation in. >> H Dorsal root (sensory) && W #1278ac .19,.585 .29,.565 .35,.45 .42,.31 .48,.275 .53,.3 .565,.42 && N *Dorsal* root: sensory
 Its cell bodies are in a small swelling, the ganglion. >> H Dorsal root ganglion && O@"swelling" .35,.45,.04,.09
 The ventral root, in front, takes the order out, to the muscles. >> H Ventral root (motor) && W #c2255c .565,.53 .55,.62 .51,.7 .46,.735 .39,.71 .32,.65 .25,.635 .16,.655 && N *Ventral* root: motor
+@stage | One floor, three jobs
+One floor of the cord is a segment. It gives one pair of nerves. >> I c:vertebra 50,24,1.2 | 1 *segment*
+This pair feels one band of skin. It is the dermatome. >> I h:hand 20,66,1 | *dermatome*: skin && A@"band" c h
+And it moves a few muscles. It is the myotome. >> I m:muscle 80,66,1 | *myotome*: muscles && A@"moves" c m
+@part 3
+Part three. The butterfly.
 @fig N6d | The grey butterfly
 Cut the cord. The grey matter is in the center, like a butterfly. The white matter is around it. >> O@"butterfly" .515,.44,.2,.27 && N Cord: grey *inside*, white *outside*
 The brain is the opposite.
 The back wings feel. >> H Posterior horn && N *Posterior* horn: sensory
 The front wings move the muscles. They are thick. >> H Anterior horn && N *Anterior* horn: motor
 And the small wing on the side is for the autonomic system. >> H Lateral horn && N *Lateral* horn: autonomic
+@list | Where does the small wing live?
+The small wing on the side is not everywhere. From {T1|T one} to {L2|L two}, it is sympathetic. >> + bolt: *T1 to L2* | *sympathetic*
+From {S2|S two} to {S4|S four}, it is parasympathetic. >> + moon: *S2 to S4* | *parasympathetic*
+@table w=.32 | The white matter: up and down | Road | It carries
+The white matter is full of roads. Up, behind. The fine touch, and the position. >> + ↑ *Dorsal columns* | fine *touch*, position
+Up, on the side. The pain, and the temperature. >> + ↑ *Spinothalamic* | *pain*, temperature
+Down. The voluntary movement. >> + ↓ *Corticospinal* | voluntary *movement*
+And down again, the balance. >> + ↓ *Vestibulospinal* | *balance*
+@part 4
+Part four. The wrappings.
 @fig N6b cut c=.34,.44,1,.92 | Three wrappings
 On the cord, the pia. Then the arachnoid. Then the dura, outside. >> H Pia mater;Arachnoid mater;Dura mater
 Outside the dura, you find fat and veins. It is the epidural space, for a birth without pain. >> N@"epidural" *Epidural* space: fat and veins
 Under the arachnoid, you find the fluid. Your needle stops here. >> N@"fluid" *Subarachnoid* space: the CSF
+@list | How is it held, how is it fed?
+The cord does not float freely. Small teeth of pia hold it to the dura. The denticulate ligament. >> + tooth: *Denticulate* ligament | pia → dura, between the roots
+Its blood comes from the vertebral artery. One spinal artery in front, and two behind. >> + drop: *Vertebral* artery | anterior + posterior *spinal* arteries
+On the way, thirty one pairs of radicular arteries help. >> + drop: *Radicular* arteries | 31 pairs of helpers
+@part 5
+Part five. What does it do?
+@stage | You touch a hot pan
+You touch a hot pan. Your hand leaves before you feel the pain. How? >> I f:fire 11,52,1 && I h:hand 30,58,1.2
+The message arrives at the cord. >> I c:vertebra 58,58,1.3 | *spinal cord* && A@"arrives" h c | in
+The cord answers alone. It does not ask the brain. This is a reflex. >> I m:muscle 88,58,1.2 | *reflex* && A@"answers" c m | out
+The brain learns it later. >> I b:brain 58,8,.7 && A@"later" c b
 @list | Something presses on the cord
 A tumour, a disc, or a broken bone can press on the cord. >> + A tumour, a disc, a *broken bone*
 You find signs at the level of the lesion, and signs below it. >> + Signs *at* the level, and *below* it
 Call the neurosurgeon now, not tomorrow. >> x Cord compression = *emergency* | call the neurosurgeon now
+@list | Three groups of signs
+At the level of the lesion, one root hurts. >> + *Lesional* | at the level: one *root*
+Below it, the legs do not move well. >> + *Sublesional* | *below*: movement, feeling
+And the spine itself is painful and stiff. >> + *Spinal* | back pain, *stiffness*
 @quiz
 In an adult, where does the spinal cord end? >> ? Adult: where does the spinal cord *end*?
 Between L1 and L2. S1 is the fetus, and L3 is the birth. >> = Disc *L1/L2*. (S1 = fetus, L3 = birth)
-@recap
-Keep three things. The adult cord ends between L1 and L2, so the needle goes under L3. >> +@.3 Ends at *L1/L2*. The needle goes *below L3*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+At birth, the cord ends at {S1|S one}. >> ? At *birth*, the cord ends at S1
+False. {L3|L three}. {S1|S one} is the fetus. >> f False: *L3*. S1 = fetus of 6 months
+There are thirty one pairs of spinal nerves. >> ? There are *31* pairs of spinal nerves
+True. Eight, twelve, five, five, one. >> v True: 8 + 12 + 5 + 5 + 1
+The epidural space contains the {CSF|C S F}. >> ? The *epidural* space contains the CSF
+False. Fat and veins. The {CSF|C S F} is under the arachnoid. >> f False: fat and veins. CSF = *subarachnoid*
+The grey matter of the cord is outside. >> ? The *grey* matter of the cord is outside
+False. It is inside. >> f False: *inside*, the butterfly
+@recap | Keep five things
+Keep five things. The adult cord ends between L1 and L2, so the needle goes under L3. >> +@"ends" Ends at *L1/L2*. The needle goes *below L3*
+Thirty one pairs. Eight cervical nerves for seven vertebrae. >> + *31* pairs · *8* cervical nerves, 7 vertebrae
 Behind you feel, in front you move. >> + Behind: *sensory*. In front: *motor*
-And in the cord, the grey matter is inside. >> + Grey matter *inside*, white matter *outside*
+The grey matter is inside. >> + Grey matter *inside*, white matter *outside*
+And a compression is an emergency. >> + Compression = *emergency*

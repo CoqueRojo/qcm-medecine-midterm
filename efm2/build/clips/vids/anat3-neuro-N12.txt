@@ -1,15 +1,25 @@
 !title: The peripheral nerves
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #17805a
+!parts: Twelve and thirty-one | The road of the light | The eye and the face | The junction boxes | The reflexes | Action or rest | At the exam
 @open N12h
 A patient bumps into doors, on the left and on the right. The eyes are healthy. >> T A patient bumps into doors, on *both* sides
 Where do you look? >> T *Where* do you look?
 Follow the cables, and you will find the answer. >> T TITLE
+@part 1
+Part one. Twelve, and thirty one.
+@list | What is a nerve?
+Outside the brain and the cord, everything is peripheral. Twelve pairs of cranial nerves, and thirty one pairs of spinal nerves. >> + *12* + *31* pairs | cranial + spinal
+A nerve is like a cable. Many small wires, and a wrapping around them. >> + neuron: A *cable* | axons, in bundles
+The Schwann cell makes the myelin. One cell, one piece. >> + *Schwann* cell | 1 cell = 1 piece of myelin
+Between two pieces, there is a gap, the node of {Ranvier|Ranvyay}. >> + The gap | node of *Ranvier*
 @list | Twelve cranial nerves
 Three only feel. One, two, and eight. >> + *3* only feel | I, II, VIII
 Five only move. Three, four, six, eleven, and twelve. >> + *5* only move | III, IV, VI, XI, XII
 Four do both. Five, seven, nine, and ten. >> + *4* do both | V, VII, IX, X
 And four carry the parasympathetic. Three, seven, nine, and ten. >> +@"parasympathetic" *4* carry parasympathetic | III, VII, IX, X
+@part 2
+Part two. The road of the light.
 @fig N12g | The road of the light
 The light arrives on the retina, and the optic nerve takes the signal. >> H@"optic nerve" Optic nerve
 At the chiasm, only the nasal fibers cross. The others stay on their side. >> H@"chiasm" Optic chiasm && O@"chiasm" .49,.405,.06,.05 && N@"nasal" Chiasm: only the *nasal* fibers cross
@@ -19,6 +29,8 @@ So the right brain sees the left side of the world. >> N@"right" The right brain
 Cut one optic nerve, and one eye is blind. >> 1
 A tumour of the pituitary presses on the chiasm. The two outer sides are lost. >> 2
 Cut behind the chiasm, on the right. The left half is lost, in both eyes. >> 3
+@part 3
+Part three. The eye, and the face.
 @fig N12k | Three nerves move the eye
 The sixth nerve turns the eye out. >> H Abducens nerve (CN VI) && N *VI*: turns the eye out
 The fourth turns it down and in. >> H Trochlear nerve (CN IV) && N *IV*: down and in
@@ -29,20 +41,67 @@ The ophthalmic, by the superior orbital fissure. >> H Ophthalmic n. && N *V1*: s
 The maxillary, by the foramen rotundum. >> H Maxillary n. && N *V2*: foramen rotundum
 The mandibular, by the foramen ovale. It also moves the muscles for chewing. >> H Mandibular n. && N *V3*: foramen ovale, and chewing
 And the seventh nerve moves the face. >> N *VII* moves the face
+@flow | The long tunnel of the seventh
+The seventh nerve has a long road in the bone. It enters with the eighth, by the internal auditory canal. >> + door: Internal auditory canal | with *VIII*
+It passes near the ear. >> + ear: Temporal bone | near the *ear*
+It comes out by the stylomastoid foramen. >> + bone: Stylomastoid foramen | the *exit*
+And it opens in five branches, in the parotid. To Zanzibar, by motor car. >> + face: 5 branches | *T*o *Z*anzibar *B*y *M*otor *C*ar
+@part 4
+Part four. The junction boxes.
 @fig N12d | The junction boxes
 The nerves of the limbs mix in networks. They are the plexuses. >> N@"plexuses" *Plexus* = junction box
 The cervical plexus gives the phrenic nerve. C three, four, five, keeps the diaphragm alive. >> H Cervical plexus;Phrenic nerve && N@"C three" *Phrenic*: C3, C4, C5, the diaphragm
 The brachial plexus is for the arm. >> H Brachial plexus && N@"arm" *Brachial*, C5 to T1: the arm
 The lumbar plexus gives the femoral nerve. The sacral plexus gives the sciatic, the largest nerve of the body. >> H Lumbar plexus;Sacral plexus && N@"femoral" *Lumbar*: femoral. *Sacral*: sciatic
+@table w=.26 | Four boxes | Plexus | Roots | The nerves to know
+Let us put the roots. The cervical. {C1|C one} to {C4|C four}. >> + *Cervical* | C1–C4 | *phrenic* (C3–C5)
+The brachial. {C5|C five} to {T1|T one}. Five nerves for the arm. >> + *Brachial* | C5–T1 | radial, axillary, ulnar, median, musculocutaneous
+The lumbar. >> + *Lumbar* | lumbar | *femoral*, front of the thigh
+The sacral. The sciatic goes behind the thigh, and it divides near the knee. >> + *Sacral* | L4–S4 | *sciatic* → tibial + common fibular
+@part 5
+Part five. The reflexes.
+@flow | Five parts in a reflex
+A hammer on your knee, and the leg jumps. Five parts. The receptor. >> + hammer: Receptor | in the *muscle*
+The sensory neuron. >> + neuron: Sensory neuron | *in*
+The centre, in the cord. >> + vertebra: Centre | the *cord*
+The motor neuron. >> + neuron: Motor neuron | *out*
+And the muscle. >> + muscle: Effector | the leg *jumps*
+@table w=.34 | One reflex, one floor | Reflex | Floor | Nerve
+Each reflex tests one floor. The biceps. >> + *Biceps* | C5–C6 | musculocutaneous
+The triceps. >> + *Triceps* | C7–C8 | radial
+The knee. {L3|L three}, {L4|L four}. >> + *Knee* | *L3–L4* | femoral
+The heel. {S1|S one}, {S2|S two}. >> + *Heel* (Achilles) | *S1–S2* | tibial
+@part 6
+Part six. Action, or rest.
+@vs One wire, or two? | muscle: Somatic | heart: Autonomic
+To move a muscle, one neuron is enough. >> L@"one" *1* neuron: cord → muscle && L acetylcholine
+For an organ, you need two. They meet in a ganglion. >> R@"two" *2* neurons && R@"ganglion" they meet in a *ganglion*
 @vs Action or rest | Sympathetic | Parasympathetic
 The sympathetic is for action. The heart goes fast, and the pupils open. >> L@"action" *action*: fast heart, open pupils
 It leaves the cord from T1 to L2. At the organ, it uses noradrenaline. >> L@"leaves" from *T1 to L2* && L@"noradrenaline" *noradrenaline* at the organ
 The parasympathetic is for rest. The heart slows down, and the gut works. >> R@"rest" *rest*: slow heart, the gut works
 It leaves from both ends, four cranial nerves, and S2 to S4. At the organ, it uses acetylcholine. >> R@"four" from *III, VII, IX, X* and *S2 to S4* && R@"acetylcholine" *acetylcholine* at the organ
+@list | When the sympathetic of the head is lost
+The sympathetic of the head is cut. Three signs on the same side of the face. The lid falls a little. >> + eye;lid=.4: The lid *falls* a little | ptosis
+The pupil is small. >> + eye;pupil=.2: *Small* pupil | miosis
+And the skin does not sweat. It is the syndrome of {Horner|Horner}. >> + face: *No sweat* | Horner syndrome
 @quiz
 Our patient bumps into doors on both sides. Where is the problem? >> ? Bumps into doors on *both* sides. Where is the problem?
 At the chiasm. Think of a tumour of the pituitary gland. >> = At the *chiasm*: think of a pituitary tumour
-@recap
-Keep three things. A lesion of the chiasm takes the two outer sides. >> +@"chiasm" *Chiasm*: the two outer sides are lost
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The optic nerve is a sensory nerve. >> ? The *optic* nerve is a sensory nerve
+True. With the first, and the eighth. >> v True: with I and VIII
+The right sixth is lost. The left eye cannot go out. >> ? *Right* VI nucleus lost: the *left* eye cannot go out
+False. The right eye. The same side. >> f False: the *right* eye, the same side
+The mandibular nerve passes in the foramen rotundum. >> ? The *mandibular* nerve passes in the foramen rotundum
+False. The foramen ovale. >> f False: the foramen *ovale*
+The parasympathetic comes from the thoracic cord. >> ? The *parasympathetic* comes from the thoracic cord
+False. From the brainstem, and from the sacral cord. >> f False: *brainstem* and *sacral* cord
+@recap | Keep five things
+Keep five things. Three nerves feel, five move, four do both. >> +@"Three" *3* feel, *5* move, *4* do both
+A lesion of the chiasm takes the two outer sides. >> + *Chiasm*: the two outer sides are lost
 Six out, four down and in, three all the rest. >> + *VI* out, *IV* down and in, *III* all the rest
+The phrenic, C three, four, five. >> + *Phrenic*: C3, C4, C5
 Sympathetic, T1 to L2. Parasympathetic, both ends. >> + Sympathetic: *T1 to L2*. Parasympathetic: *both ends*

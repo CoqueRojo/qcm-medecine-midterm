@@ -1,34 +1,91 @@
 !title: The eyeball
 !sub: Anatomy 3 · Maxillofacial
 !ac: #0f7a5a
+!parts: Three coats | The window and the wall | The pupil and the lens | The water | The film | At the exam
 @open mx/o3_eye.jpg c=.203,.075,.7,.715
 Look at your finger, very close. Now look at the wall. >> T@"finger" Look at your *finger*. Now, at the *wall*.
 Your eye changed the shape of its lens. How does it do that? >> T@"lens" Your *lens* changed its shape. How?
 Let's open the camera. >> T TITLE
+@part 1
+Part one. Three coats.
 @fig mx/o3_eye.jpg | Three coats
 The outer coat protects. White behind, it is the sclera. Clear in front, it is the cornea. >> O@"sclera" .675,.895,.065,.045 && O@"cornea" .088,.545,.075,.045 && N@"protects" *Outside*: sclera, cornea. It protects
 The middle coat feeds. It is the uvea. The choroid, the ciliary body, and the iris. >> O@"ciliary" .12,.765,.13,.045 && O@"iris" .148,.65,.045,.045 && N@"feeds" *Middle*, the uvea: choroid, ciliary body, iris. It feeds
 The inner coat sees. It is the retina. >> O@"retina" .765,.765,.07,.045 && N@"sees" *Inside*: retina. It sees
+@list | Around the three coats
+Around the eye, there is a thin bag, the capsule of Tenon. It goes from the optic nerve to the cornea. >> + shield: *Tenon capsule* | from the optic nerve to the limbus
+It separates the eye from the fat. The eye turns inside it, like a ball in a cup. >> + eye: A *socket* | the eye turns in it
+And inside the eye? Eighty per cent of the ball is a jelly, the vitreous. It holds the retina and the lens in place. >> + dots;c=#9ec9de: *Vitreous* | about *80 %* of the eyeball
+@part 2
+Part two. The window, and the wall.
 @list | The window: the cornea
 The cornea has no blood vessels. The tears feed it in front, and the aqueous humor behind. >> + *No vessels* | fed by the tears and the aqueous humor
 It is very sensitive. Its nerve is the fifth. >> + *Very sensitive* | nerve V1
 And it bends the light the most. More than the lens. >> + It *bends the light the most* | more than the lens
+@table w=.24 | One coat, two faces | | Cornea | Sclera
+Let us compare the window and the wall. The cornea is the front, fifteen per cent. The sclera is the white of the eye, more than eighty per cent. >> + Share | about *15 %*, clear | more than *80 %*, white
+The cornea has no vessels at all. The sclera has only a few. >> + Vessels | *none* | few
+The cornea bends the light. The sclera holds the muscles. >> + Role | *refraction* | the eye *muscles* insert here
+Their border is the limbus. The surgeon enters here, for a cataract. >> + Border | *limbus*: the surgeon enters here | yellow in liver disease (*icterus*)
+@part 3
+Part three. The pupil, and the lens.
+@stage | The iris is a curtain
+The iris is a curtain, with a hole. The hole is the pupil. >> I e:eye;pupil=.5 50,46,2.2
+In strong light, a ring of muscle closes it. This is the sphincter. It is parasympathetic. The pupil is small, it is called miosis. >> I s:sun 15,34,.9 && V@"closes" e pupil=.22 && t@"sphincter" 16,68,32 *sphincter*, parasympathetic && t@"miosis" 16,80,34 *miosis*
+In the dark, other fibres open it. This is the dilator. It is sympathetic. The pupil is large, it is mydriasis. >> I m:moon 85,34,.9 && V@"open" e pupil=.85 && t@"dilator" 84,68,32 *dilator*, sympathetic && t@"mydriasis" 84,80,34 *mydriasis*
 @draw lens | Look far, look near
 You look far away. The ring of muscle is relaxed, and wide. The strings are tight, and the lens is flat. >> 1
 You look near. The third nerve contracts the muscle, and the ring becomes smaller. >> 2
 So the strings become loose, and the lens becomes thicker. >> 3
+@quiz
+You read a book. The ciliary muscle contracts. And the strings of the lens? >> ? You *read a book*. The ciliary muscle contracts. And the strings of the lens?
+They become loose. So the lens is thicker. >> = They become *loose*. The lens is thicker
+@list | Two things that happen with age
+With age, the lens becomes hard. It cannot get thicker. So we need glasses to read. >> + book: *Accommodation* is lost | we need glasses to read
+And its proteins can become cloudy. This is the cataract. The vision is blurred. >> + eye: *Cataract* | cloudy lens, blurred vision
+@part 4
+Part four. The water of the eye.
 @draw aqueous | The water that never stops
 The ciliary body makes the aqueous humor, behind the iris. It has almost no protein. >> 1
 It passes through the pupil, and it arrives in front of the iris. >> 2
 It leaves at the corner, by a filter, the trabecular meshwork, and then the canal of Schlemm. >> 3
 If this drain is blocked, the pressure rises, and it hurts the optic nerve. This is glaucoma. >> 4
+@fig mx/o3_ciliary.jpg | Look closer at the factory
+This is the factory. The ciliary processes make the water. >> O@"processes" .47,.47,.06,.06 && N *Ciliary processes*: they make the aqueous
+Next to them, the ciliary muscle, and the strings of the lens, the zonules. >> O@"muscle" .36,.5,.1,.13 && O@"zonules" .58,.6,.09,.1 && N@"muscle" *Ciliary muscle* + *zonules*
+@table w=.26 | Two exits | | Trabecular | Uveoscleral
+There are two exits. The main one is the trabecular meshwork. Fifty to seventy five per cent. >> + How much | *50–75 %* | the rest
+Its road is the canal of Schlemm, then the veins. The other exit goes between the fibres of the muscle. >> + Road | *Schlemm* canal → episcleral veins | through the ciliary *muscle*
+When the pressure rises, the first exit works more. The second one never changes. >> + Pressure | *sensitive* | *constant*
+@vs What is in this water? | glass: More than in plasma | empty: Less than in plasma
+And what is in this water? It is made from plasma. More vitamin C, more lactate, more chloride. >> L@"vitamin" *ascorbate* && L@"lactate" *lactate* && L@"chloride" *chloride*
+But very few proteins, and less glucose. This question came twice. >> R@"proteins" *proteins*: almost zero && R@"glucose" *glucose*, bicarbonate
+@part 5
+Part five. The film.
+@flow | Three cells in a line
+Light touches the photoreceptors. They change it into a signal. >> + sun: Photoreceptors | light → *signal*
+Then the bipolar cells. >> + synapse: Bipolar cells | the *middle*
+Then the ganglion cells. Their long arms make the optic nerve. >> + neuron: Ganglion cells | axons = *optic nerve*
 @vs The film: two kinds of cells | Rods | Cones
 The rods. 120 million. They work in dim light, without color. >> L@"120" *120 million* && L@"dim" *Dim* light && L@"without" *No* color
 The cones. Only 6 million. They need bright light, and they see color. In the fovea, there are only cones. >> R@"6" *6 million* && R@"bright" *Bright* light && R@"color" They see *color* && R@"fovea" The *fovea*: only cones
-@quiz
-You read a book. The ciliary muscle contracts. And the strings of the lens? >> ? You *read a book*. The ciliary muscle contracts. And the strings of the lens?
-They become loose. So the lens is thicker. >> = They become *loose*. The lens is thicker
-@recap
-Keep three things. The cornea has no vessels, and it bends the light the most. >> +@"cornea" *Cornea*: no vessels, bends the light the most
+@list | Two special places
+Two places to know. The macula, with the fovea. It is the sharpest vision. >> + eye: *Fovea* | only cones, the sharpest vision
+And the optic disc, where the nerve leaves. There is no receptor here. It is the blind spot. >> + no: *Optic disc* | no receptor: the *blind spot*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The aqueous humor has more proteins than plasma. >> ? The aqueous has *more proteins* than plasma
+False. Almost no proteins. >> f False: almost *no* proteins
+The ganglion cells make the optic nerve. >> ? The *ganglion cells* make the optic nerve
+True. With their axons. >> v True: with their axons
+There are more cones than rods. >> ? There are more *cones* than rods
+False. Six million cones, and one hundred and twenty million rods. >> f False: *6* million cones, *120* million rods
+To read, the zonules become tight. >> ? To read, the *zonules* become tight
+False. They become loose, and the lens gets thicker. >> f False: *loose*, so the lens is thicker
+@recap | Keep five things
+Keep five things. Outside, sclera and cornea. In the middle, the uvea. Inside, the retina. >> +@"Outside" *Sclera, cornea* · *uvea* · *retina*
+The cornea has no vessels, and it bends the light the most. >> + *Cornea*: no vessels, bends the light the most
+Near vision. The muscle contracts, the strings relax, and the lens gets thicker. >> + Near: muscle *contracts*, strings *relax*, lens *thicker*
 The aqueous humor goes behind the iris, through the pupil, and out at the corner. >> + *Aqueous*: behind the iris, pupil, out at the corner
-The muscle contracts, the strings relax, and the lens gets thicker. >> + Near: muscle *contracts*, strings *relax*, lens *thicker*
+Rods for the dark, cones for the color. >> + *Rods*: dark · *cones*: color, fovea
