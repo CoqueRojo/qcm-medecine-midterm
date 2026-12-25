@@ -490,3 +490,33 @@ body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
 }
 .rbar{top:calc(var(--toph,60px) + 53px)}
 .part{scroll-margin-top:calc(var(--toph,60px) + 60px)}
+
+/* ---------- values to remember (#/sheet/<module>, and the box of a chapter summary): the value under a yellow marker ---------- */
+.kvs{list-style:none;margin:0 0 21px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:13px}
+.kv{display:flex;flex-direction:column;gap:5px;padding:13px;border:1px solid var(--line);border-radius:var(--r3);background:var(--card)}
+.kv b{font:600 15px/1.3 var(--sans);color:var(--muted)}
+.kv p{margin:0;line-height:1.7}
+.kv p span{display:block}
+.kv mark{padding:1px 5px;border-radius:5px;background:#ffe27a;color:#1a1a1a;font-weight:700;font-size:19px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kv.f mark{font-size:17px}
+.kv small{margin-top:auto;font-size:13.5px;line-height:1.4;color:var(--muted)}
+.kv a{display:flex;gap:8px;align-items:center;min-height:34px;font:500 14px/1.3 var(--sans);color:var(--ink);text-decoration:none}
+.kv a:hover{text-decoration:underline}
+.kv .code{flex:none;padding:2px 8px;border-radius:5px;font:600 13px var(--sans);color:color-mix(in srgb,var(--cc) 72%,#000);background:color-mix(in srgb,var(--cc) 12%,var(--card))}
+[data-theme=dark] .kv .code{color:color-mix(in srgb,var(--cc) 70%,#fff)}
+[data-theme=dark] .kv mark{background:#f2c531}
+.kvbox{margin:0 0 21px}
+.sum.es .kvbox{display:none}
+.kvbox .kvs{margin-bottom:5px}
+.shall{margin:21px 0 0}
+.shall>summary{min-height:44px;padding:8px 0;font:700 18px/1.5 var(--sans);cursor:pointer}
+.shall>summary small{font-size:14.5px;font-weight:500;color:var(--muted)}
+@media (max-width:760px),(pointer:coarse){.kv a{min-height:44px}}
+@media print{
+  .kvs{grid-template-columns:repeat(3,1fr);gap:5px;margin:0 0 5px}
+  .kv{padding:5px 8px;gap:2px;break-inside:avoid;border-color:#bbb;border-radius:5px}
+  .kv b,.kv small,.kv a{font-size:10px}.kv a{min-height:0}
+  .kv mark{padding:0 3px;font-size:12.5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .kv.f mark{font-size:11.5px}
+  .shall:not([open]){display:none}
+}

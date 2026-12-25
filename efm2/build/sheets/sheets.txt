@@ -1,6 +1,14 @@
 # Formulas and normal values, copied from the course summaries of the site (sum/*.js), one block per chapter.
 # "## <module>-<sub>-<chapter>" starts a chapter; "label | value" is a normal value; "= label | formula" is a formula.
+# "* label | value | why @ ids" is one of the few values to remember, shown first and lit up ("*= " for a formula). Only what a paper,
+# a class test or a TD asked without giving the normal range (ids of those questions), or what the prof stressed (why).
 # build.py checks that every number written here is in that chapter's summary, then writes efm2/sheets.js.
+
+## bioc-bc-C1
+* Lab errors made before the analysis | 68 % @ bc07
+* From sampling to analysis | 2 h at most, not 24 h @ bc00 bc09 bm03
+* No sport before the sample | 12 h, or creatine kinase rises @ bc03
+* Tourniquet | 7–10 cm above the site · off within 1 min @ bn04 td1-q-05
 
 ## bioc-bc-C6
 Triglycerides | 0.5–1.5 g/L
@@ -12,24 +20,25 @@ LDL target | no risk factor: < 4 mmol/L · any risk factor: < 2.6 mmol/L
 = Friedewald (g/L) | LDL = TC − HDL − TG/5, valid if TG < 3.5 g/L
 
 ## bioc-bc-C7
+*= Conjugated bilirubin | total − unconjugated (free) @ td6-3-02 td6-4-01
 Transaminases (AST, ALT) | men < 45 IU/L · women < 35 IU/L
 GGT (fasting) | men < 50 IU/L · women < 30 IU/L
 Total bilirubin | 2–10 mg/L (3.4–17.1 µmol/L)
 Conjugated bilirubin | 0–2 mg/L
-Unconjugated bilirubin | total − conjugated: 2–8 mg/L
+Unconjugated bilirubin | 2–8 mg/L
 Ammonium | 0.3–0.7 mg/L
 Albumin | 35–50 g/L
 
 ## bioc-bc-C8
+* Urine in 24 h | normal 0.75–2 L · oliguria < 0.6 L · anuria < 0.1 L · polyuria > 2.5 L @ bc67 bp39
+* Permanent proteinuria | pathological above 150 mg/24 h @ bp36
+* Microalbuminuria, early sign in a diabetic | 30–300 mg/24 h @ bn39
+*= Clearance | U × V / P (U urine, P plasma concentration, V urine flow in mL/min) @ td6-8-01 td6-8-02
 Creatinine | men 9–12 · women 6–11 · child 3–8 mg/L
 Urea | 0.15–0.45 g/L
-Diuresis | 0.75–2 L/24 h · oliguria < 0.6 L · anuria < 0.1 L · polyuria > 2.5 L
-Proteinuria | pathological above 150 mg/24 h (permanent)
-Microalbuminuria | 30–300 mg/24 h
 Urinary creatinine | 1–2 g/24 h (8.8–17.5 mmol)
 Creatinine clearance | women 110 ± 20 · men 130 ± 20 mL/min (for 1.73 m²)
 Chronic kidney disease (clearance) | 50–70 moderate · 20–50 significant · 5–20 severe · < 5 dialysis or transplant
-= Clearance | U × V / P (U urine, P plasma concentration, V urine flow in mL/min)
 
 ## bioc-bc-C9
 Total protein | 60–80 g/L · A/G ratio 1.2–1.8
@@ -40,13 +49,15 @@ Albumin | 32–50 g/L · 58 ± 5 %
 γ globulins | 7–15 g/L · 16 ± 4 %
 
 ## bioc-bc-C10
+* Troponin after the chest pain | hypersensitive test: from 2 h · classic test: 4 h @ bk22 bn25 bc78
+* Ultrasensitive CRP (heart risk) | < 1 low · 1–3 moderate · 3–10 high · > 10 mg/L: repeat after 2 weeks @ bp26
 CRP | normal < 6 mg/L
-Ultrasensitive CRP (risk) | < 1 low · 1–3 moderate · 3–10 high · > 10 mg/L: repeat after 2 weeks
 
 ## bioc-bc-C11
+* Calcium needs of an adult | 800–1000 mg/day @ bn40
+* Calcium in the blood | 50 % free (diffusible) · 50 % bound to proteins @ bn41
 Serum calcium | 85–105 mg/L (2.25–2.60 mmol/L)
 Phosphate (adult) | 30–40 mg/L
-Calcium needs | adult 800–1000 mg/day
 = Corrected calcium | measured Ca (mmol/L) + (40 − albumin g/L) / 40
 
 ## bioc-bc-C12
@@ -58,12 +69,12 @@ WHO anaemia | Hb < 120 g/L (women) · < 130 g/L (men)
 = TIBC | transferrin (g/L) × 25 (µmol/L)
 
 ## bioc-bc-C13
+* Water in the body | 60 % of the weight (42 L at 70 kg) · women 50 % · infants 75 % @ bc89 bn46 bp46
+* Potassium | normal 3.5–5.5 mmol/L · above 6.5: danger for the heart @ bc88 td1-1-01
+*= Plasma osmolality | (Na + K) × 2 + urea + glucose = 280–300 mOsm/kg H₂O @ bk41 td6-7-02 td6-7-03
 Sodium | 135–145 mmol/L
-Potassium | 3.5–5.5 mmol/L
 Chloride | 95–108 mmol/L
 Plasma osmolarity | 280–295 mOsm/L
-Body water | 60 % of body weight (42 L at 70 kg) · women 50 % · infants 75 %
-= Calculated osmolality | (Na + K) × 2 + urea + glucose = 280–300 mOsm/kg H₂O
 
 ## bioc-bc-C14
 pH | 7.37–7.43
@@ -78,8 +89,11 @@ Lactate | 1–2 mmol/L
 = Temperature correction | corrected pH = pH − 0.014 (T − 37)
 
 ## phy2-bio-B1
-Energy | fat 9 · alcohol 7 · carbohydrates and protein 4 kcal/g
+* Energy per gram | fat 9 kcal (38 kJ) · carbohydrate 4 kcal (glucose 17 kJ) · protein 4 kcal · alcohol 7 kcal @ pb16
 = Calorie | 1 kcal = 1 Calorie = 4.18 kJ
+
+## phy2-bio-B2a
+* Blood glucose | about 1 g/L (0.7–1.1 g/L) | stressed by the prof
 
 ## phy2-bio-B4
 Na⁺/K⁺-ATPase | 3 Na⁺ out, 2 K⁺ in per ATP
@@ -93,20 +107,22 @@ BMI | 20–25 optimal · > 25 overweight · > 30 obese
 Neuromuscular junction | ~1000 ACh per vesicle · cleft ~50 nm · ACh diffusion ~0.5 ms
 End-plate potentials | 1 vesicle → mEPP ~0.5 mV · ~100 vesicles → EPP ~50 mV
 
+## phy2-mus-M5
+* ATP lost in the muscle | fatigue at 30 % · rigor mortis at 100 % | stressed by the prof
+
 ## phy2-neu-N2a
-Equilibrium potentials | E_K ≈ −90 mV · E_Na ≈ +60 mV
-Resting potential | about −70 mV, inside negative
+* Neuron at rest | −70 mV · E of K⁺ −90 mV · E of Na⁺ +60 mV | stressed by the prof
 
 ## phy2-neu-N2b
-Action potential | rest ≈ −70 mV · threshold ≈ −55 mV · peak ≈ +30 mV
+* Action potential | threshold −50 to −55 mV · peak +30 mV | the threshold is stressed by the prof
 Nerve fibres | A 5–20 µm, 130 m/s · B 2–3 µm, 15 m/s · C 0.5–1.5 µm, 2 m/s
 
 ## phy2-neu-N3a
-Postsynaptic potentials | each PSP ≈ ± 10 mV · threshold −50 to −55 mV
+* One EPSP or IPSP | ± 10 mV, so one alone never reaches the threshold | stressed by the prof
 
 ## phy2-neu-N4
+* TRPV1, the hot receptor | 45 °C, and capsaicin (chili) @ pc18
 Pain fibres | Aδ 6–30 m/s · C 0.5–2 m/s
-TRPV1 | moderate heat (45 °C) and capsaicin
 
 ## phy2-neu-N5
 Visible light | 400–700 nm
@@ -117,29 +133,36 @@ Hearing | 20–20,000 Hz
 Loudness | 0 dB faintest · 65 dB normal talk · 100 dB damages hair cells · 120 dB pain
 
 ## phy2-ren-R2
-Urine flow | normal 1 mL/min (1.5 L/day) · no ADH 15 mL/min (22.5 L) · maximal ADH 0.25 mL/min (375 mL)
+* Urine made | normal 1 mL/min (1.5 L/day) · without ADH more than 20 L/day | stressed by the prof
+Urine flow and ADH | no ADH 15 mL/min (22.5 L/day) · maximal ADH 0.25 mL/min (375 mL/day)
 
 ## phy2-ren-R3
+* Glomerular filtration (GFR) | 2 mL/s = 120 mL/min = about 170 L/day @ pr00 pr21
+* Taken back by the tubules | 99 % of the filtrate @ pr00 pr20 pr21
+* Body water filtered | 42 L, 4 times a day @ pr00 pr20 pr21
+* Albumin in the urine | abnormal above 300 mg/24 h @ pr27
 GFR | men ≈ 125 mL/min, 180 L/day · women ≈ 105 mL/min, 150 L/day
 Filtration barrier | passes freely < 3 nm · basement membrane excludes > 8 nm
 = GFR | GFR = NFP × Kf
 = Net filtration pressure | NFP = 55 − 30 − 15 = 10 mmHg
 
 ## phy2-ren-R4a
-Autoregulation of GFR | mean arterial pressure ≈ 70–175 mmHg
+* GFR stays stable | mean arterial pressure 70–175 mmHg | stressed by the prof
 
 ## phy2-ren-R5a
 Filtered and reabsorbed | 120 mL/min filtered · 119 reabsorbed · 120 − 119 = 1 mL/min ≈ 1.5 L/day of urine
 
 ## phy2-ren-R5b
+* Down the loop of Henle | 300 → 1200–1400 mOsm at the tip | the prof: learn this one, not every figure
 Plasma osmolarity | 300 mOsm
-Loop of Henle | 1200–1400 mOsm at the tip · 100 mOsm at the top of the ascending limb
+Ascending limb | 100 mOsm at the top
 
 ## phy2-ren-R6
-Arterial pH | 7.35–7.45 (7.40) · < 7.35 acidosis · > 7.45 alkalosis · < 7.0 or > 7.8 death
+* Blood pH | 7.35–7.45 · below: acidosis · above: alkalosis | stressed by the prof
 Urine pH | 5.0–8.0
+Blood pH not compatible with life | < 7.0 or > 7.8
 = Henderson–Hasselbalch | pH = pKa + log [A⁻]/[HA]
 = Bicarbonate buffer | pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)
 
 ## phy2-ren-RX
-End-stage renal failure | GFR < 15 mL/min
+* End-stage renal failure | GFR below 15 mL/min @ pr28
