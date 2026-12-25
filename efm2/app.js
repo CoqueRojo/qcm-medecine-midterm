@@ -43,6 +43,7 @@ const EFM2 = (() => {
   const WEAK = window.EFM2WEAK || { init() { }, view() { home(); }, stop() { }, busy: () => false, count: () => ({ all: 0 }), homeCard: () => '', merge() { }, drop() { } };   // what was missed comes back, with other questions (weak.js)
   const PAT = window.EFM2VP || { init() { }, view() { home(); }, has: () => false };   // the virtual patients (patient.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
+  const FLAG = window.EFM2FLAG;   // "Report a mistake" and the owner's list of reports (report.js)
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
   const LOAD = window.EFM2LOAD;   // the loading bar, 0 to 100 % (load.js)
   const HOME = window.EFM2HOME;   // the home page (home.js)
@@ -1018,7 +1019,7 @@ const EFM2 = (() => {
             <textarea class="dpc-t" rows="3" maxlength="800" aria-label="Your description" placeholder="Say it aloud, or write it here"></textarea>
             <div class="dpc-act"><button class="btn go" type="button" data-show>Show the answer</button>${last ? '' : '<button class="lk" type="button" data-skip>Skip</button>'}</div>`}</div>
         </div>
-        ${open ? `<p class="dpc-src">${p.s ? `Real picture from a medical article, not from the prof's slides: <a href="${esc(p.s.u)}" target="_blank" rel="noopener">${esc(p.s.by)}</a>, ${esc(p.s.lic)}${p.s.c ? ', cropped' : ''}, via PubMed Central (NLM). Circles added here.` : "Picture from the prof's course. Circles added here."}${o.key ? '' : ` Chapter${p.ch.length > 1 ? 's' : ''}: ${p.ch.map(k => { const [m, s, c] = k.split('-'); return `<a href="${subLink(m, s)}/summary/${encodeURIComponent(c)}">${esc(c)}</a>`; }).join(', ')}.`}</p>` : ''}</div>`;
+        ${open ? `<p class="dpc-src">${p.s ? `Real picture from a medical article, not from the prof's slides: <a href="${esc(p.s.u)}" target="_blank" rel="noopener">${esc(p.s.by)}</a>, ${esc(p.s.lic)}${p.s.c ? ', cropped' : ''}, via PubMed Central (NLM). Circles added here.` : "Picture from the prof's course. Circles added here."}${o.key ? '' : ` Chapter${p.ch.length > 1 ? 's' : ''}: ${p.ch.map(k => { const [m, s, c] = k.split('-'); return `<a href="${subLink(m, s)}/summary/${encodeURIComponent(c)}">${esc(c)}</a>`; }).join(', ')}.`}</p><div class="fl-at">${FLAG.btn('pic:' + p.id, { m: p.ch[0].split('-')[0], c: p.ch[0].split('-')[2], q: p.k, a: p.n, k: 'Describe the picture', h: '#/photos' })}</div>` : ''}</div>`;
       el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => go(+b.dataset.k));
       el.querySelectorAll('[data-zoom]').forEach(b => b.onclick = zoom);
       const sh = el.querySelector('[data-show]'); if (sh) sh.onclick = () => { txt = el.querySelector('.dpc-t').value.trim(); open = true; draw(); const n = el.querySelector('.dpc-n'); n.focus({ preventScroll: true }); if (n.getBoundingClientRect().top < 130) n.scrollIntoView({ block: 'start' }); };
@@ -1902,6 +1903,8 @@ const EFM2 = (() => {
         ${q.img ? `<details class="im"><summary>${q.cat === 'td' ? ((q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' slides: TD correction and course' : 'Show the TD correction slide') : q.img.og ? 'Show the original question and the course slide' : (q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' course slides' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
       </div>`;
     }
+    // not during an exam in the Evalbox style: there, once the correction is on the screen
+    if (!ev) h += `<div class="fl-at">${FLAG.bank(q, perm)}</div>`;
     h += '</div>';
     const last = SESS.i === N - 1;
     const B = (attr, cls, icon, txt, after) => `<button class="evbtn ${cls}" ${attr}>${after ? '' : icon}<span>${txt}</span>${after ? icon : ''}</button>`;
@@ -2366,7 +2369,7 @@ const EFM2 = (() => {
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
       // my settings, the stars on chapters and cards and my own cards stay
-      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, cc: S.cc, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
+      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, cc: S.cc, rp: S.rp, rpd: S.rpd, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
@@ -2399,8 +2402,8 @@ const EFM2 = (() => {
     if (c.tm && typeof c.tm === 'object') { S.tm = S.tm || {};
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
-    // diagrams labelled, look-alikes, virtual patients, pictures described, starred chapters and cards, my own cards, my CC marks: entry by entry, the one changed last wins
-    for (const f of ['lab', 'mix', 'vp', 'fav', 'mc', 'cc', 'pic']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    // diagrams labelled, look-alikes, virtual patients, pictures described, starred chapters and cards, my own cards, my CC marks, mistakes reported (and the ones the owner has done): entry by entry, the one changed last wins
+    for (const f of ['lab', 'mix', 'vp', 'fav', 'mc', 'cc', 'pic', 'rp', 'rpd']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
     // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
@@ -2598,7 +2601,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
@@ -2615,15 +2618,16 @@ const EFM2 = (() => {
   /* the summary of my progress for the owner's page "Everyone's progress": board/<uid>, sent when it changed, at most every
      4 min and when leaving. Only once the account was read (ACCT): a new device must not send an empty progress. */
   const SH = { uid: null, j: '', t: 0, wait: 0 }, SHARE_MS = 240000;
+  // the answer is true once the summary is in the account of the site (a report of a mistake waits for it)
   function share(now) {
     const A = window.EFM2Account, uid = USER && USER.uid;
     if (!uid || ACCT !== uid || !A || !A.share || Date.now() < SH.wait) return Promise.resolve();
     if (SH.uid !== uid) Object.assign(SH, { uid, j: '', t: 0 });
     if (!now && Date.now() - SH.t < SHARE_MS) return Promise.resolve();
     let j; try { j = JSON.stringify(PPL.build()); } catch (e) { console.warn('EFM2: no progress summary', e); return Promise.resolve(); }
-    if (j === SH.j) return Promise.resolve();
+    if (j === SH.j) return Promise.resolve(true);
     const old = SH.j; SH.j = j; SH.t = Date.now();
-    return A.share(uid, { n: (USER.name || '').slice(0, 200), e: USER.email || '', ph: USER.photo || '', t: SH.t, J: j })
+    return A.share(uid, { n: (USER.name || '').slice(0, 200), e: USER.email || '', ph: USER.photo || '', t: SH.t, J: j }).then(() => true)
       .catch(e => { if (SH.uid !== uid) return; if (SH.j === j) SH.j = old; if (/permission/i.test((e && e.code) || '')) SH.wait = Date.now() + 600000; });
   }
   // after a page change: a new note, at most one every 30 s
@@ -3443,7 +3447,7 @@ service cloud.firestore {
   function onlineView() {
     setNav(''); crumbs([['Who is online', '#/online']]);
     const A = window.EFM2Account;
-    $('#app').innerHTML = `<header class="phead"><h1>Who is online</h1><p>People signed in on the site now, and the page they are on. Updated every 20 seconds. <a href="#/people">See everyone's progress</a></p></header><div id="onl"><p class="small">Loading…</p></div>`;
+    $('#app').innerHTML = `<header class="phead"><h1>Who is online</h1><p>People signed in on the site now, and the page they are on. Updated every 20 seconds. <a href="#/people">See everyone's progress</a> · <a class="fl-lk" id="onlfl" href="#/reports">Mistakes reported</a></p></header><div id="onl"><p class="small">Loading…</p></div>`;
     if (!USER || !USER.uid || !A || !A.seen) { $('#onl').innerHTML = '<p class="small">Sign in with Google to see this page.</p>'; return; }
     const uid = USER.uid;
     let busy = false;
@@ -3461,7 +3465,7 @@ service cloud.firestore {
         } else el.innerHTML = '<p class="small">Could not reach the list. Check your connection; it will try again in 20 seconds.</p>';
       });
     };
-    ping();
+    ping(); FLAG.badge($('#onlfl'));
     pull(Date.now() - 86400000);   // the last 24 h once, then only the last 3 min (fewer reads on the free Firebase plan)
     _tick = setInterval(() => pull(Date.now() - 180000), 20000);
   }
@@ -3547,6 +3551,7 @@ service cloud.firestore {
       else if (a === 'cal') calView();
       else if (a === 'desk') { $('#app').innerHTML = ''; deskOpen(b && decodeURIComponent(b)); return; }
       else if (a === 'online' && deskOk()) onlineView();
+      else if (a === 'reports' && deskOk()) FLAG.view();
       else if (a === 'people' && deskOk()) PPL.view(b && decodeURIComponent(b));
       else home();
       FLY = null; sideNav();
@@ -3619,7 +3624,8 @@ service cloud.firestore {
       markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();
-    PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });
+    PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true), reports: FLAG.out, readReports: FLAG.read });
+    FLAG.init({ S: () => S, save, esc, toast, crumbs, setNav, modMeta, tokens, cap, DATA, needMod, rulesBox, q: id => QBY[id], send: () => share(true), people: PPL.people, when: t => PPL.ago(t) });
     offlineInit();
     applyTheme();
     const tb = $('#themebtn');
