@@ -166,3 +166,258 @@ Q: What directly stimulates the secretion of aldosterone?
 - Dopamine | It is an inhibitor.
 E: Low renal pressure, renin, angiotensin II, aldosterone; potassium also acts directly.
 S: 8
+
+// 25 December 2026: the four lectures to work on first according to the class delegate (thyroid, parathyroid, adrenal, diabetes).
+# CH E2
+Q: Subclinical (early) thyroid disorders on the blood tests:
++ High TSH with a normal T4 = hypothyroidism | The pituitary already pushes harder, T4 still holds.
++ Low TSH with a normal T4 = hyperthyroidism | The pituitary is already held back, T4 is still normal.
+- High TSH with a low T4 = subclinical form | T4 has fallen: this is overt hypothyroidism.
+- Low TSH with a high T4 = subclinical form | T4 has risen: this is overt hyperthyroidism.
+E: Subclinical = TSH has moved, T4 is still normal.
+S: 50
+
+Q: Toxic multinodular goitre:
++ Is seen in older patients with an old goitre | It turns toxic slowly, after years of a silent goitre.
++ May extend behind the sternum | Look for signs of compression.
++ Can show an irregular, patchy uptake | Or several functioning nodules on the scintigraphy.
+- Is caused by TSH-receptor antibodies | Those antibodies are the ones of Graves disease.
+E: Older patient + old big goitre + thyrotoxicosis without eye disease.
+S: 36
+
+Q: Which drugs can cause hypothyroidism?
++ Amiodarone | Named on the slide with the antithyroid drugs.
++ Lithium | Named on the slide with the antithyroid drugs.
+- Paracetamol | No effect on the thyroid.
+- Metformin | It does not cause hypothyroidism.
+E: Always read the prescription of a patient with hypothyroidism: amiodarone, lithium, antithyroid drugs, TKI, checkpoint inhibitors.
+S: 43
+
+Q: Fine-needle aspiration of a thyroid nodule is indicated when the ultrasound score is:
+- U1 | Normal gland: no aspiration.
+- U2, in a patient without any risk factor | Benign: only if the risk of cancer is high.
++ U3 | Indeterminate: the needle decides.
++ U5 | Malignant look: the needle confirms.
+E: Aspiration for every U3, U4 and U5 lesion.
+S: 54
+
+Q: Cardiovascular signs of hyperthyroidism include:
++ Tachycardia that persists at rest | The heart never slows down, even at rest.
++ An increased systolic blood pressure | With loud, ringing heart sounds.
+- Bradycardia with muffled heart sounds | That is the slow heart of hypothyroidism.
+- Pericardial effusion with a slow pulse | A complication of hypothyroidism (myxoedema).
+E: Too much thyroid hormone makes the heart beat fast and strong.
+S: 20
+
+# CH E3
+Q: Which digestive or mental signs can chronic hypercalcaemia give?
++ Constipation | One of the "groans", with abdominal pain and nausea.
++ Depression | One of the "moans", with confusion.
++ Pancreatitis | One of the "groans".
+- Carpopedal spasm | A sign of LOW calcium.
+E: Stones, bones, groans and moans: high calcium slows down nerves and muscles.
+S: 12
+
+Q: In advanced chronic kidney disease with secondary hyperparathyroidism, which blood levels rise?
++ PTH | The normal glands react to the low calcium and vitamin D.
++ Phosphate | The sick kidney no longer removes it.
+- Active vitamin D (1,25(OH)₂ D₃) | It falls: the kidney no longer activates vitamin D.
+- Klotho | It falls early in kidney disease.
+E: Kidney failure: phosphate, FGF-23 and PTH go up; active vitamin D and Klotho go down.
+S: 22
+
+Q: Hyperparathyroidism can be part of which syndromes?
++ MEN 1 | With pituitary and pancreatic tumours.
++ MEN 2A | With medullary thyroid carcinoma and phaeochromocytoma.
+- MEN 2B | Medullary carcinoma, phaeochromocytoma, mucosal neuromas: no parathyroid disease.
+- Cushing's syndrome | Cortisol excess: the parathyroids are not part of it.
+E: The parathyroids are touched in MEN 1 and MEN 2A, not in MEN 2B.
+S: 6
+
+Q: Which ECG sign goes with the hypocalcaemia of hypoparathyroidism?
+- A short QT interval | Seen when the calcium is high.
+- Tall and peaked T waves | Seen when the potassium is high.
++ A prolonged QT interval | Low calcium makes the QT longer.
+- A short PR interval | Not a sign of low calcium.
+E: Low calcium = long QT, with Chvostek and Trousseau signs.
+S: 33
+
+Q: A patient has a high calcium and a PTH in the normal range. Which statements are correct?
++ This PTH is inappropriate: it should be low | A high calcium should switch the glands off.
++ Primary hyperparathyroidism is possible | About 20% of the cases look like this.
+- This normal PTH rules out a parathyroid cause | The trap: PTH must be read together with the calcium.
+- These results prove a vitamin D deficiency | There, calcium is low or normal and PTH high.
+E: PTH is high in 80% of primary hyperparathyroidism, and "normal but inappropriate" in 20%.
+S: 14
+
+# CH E4a
+Q: Which signs point to Cushing's syndrome rather than to a simple obesity?
++ Purple stretch marks wider than 1 cm | Cortisol makes the skin thin and it tears.
++ Wasting and weakness of the thighs | Proximal muscle wasting, mostly in the lower limbs.
++ Bruises without any injury | Fragile skin and vessels.
+- Excess fat in the arms and the legs | In Cushing's syndrome the limbs stay thin.
+E: Cushing's syndrome: fat on the trunk, thin limbs, fragile skin.
+S: 18, 26
+
+Q: What is the most common cause of Cushing's syndrome when all causes are counted?
+- A pituitary adenoma that secretes ACTH | The first ENDOGENOUS cause only (60–70%).
++ A long-term treatment with corticosteroids | Exogenous: given for immune and inflammatory diseases.
+- A carcinoma of the adrenal cortex | Rare (5–7% of endogenous causes).
+- A small-cell carcinoma of the lung | Ectopic ACTH: 5–10% of endogenous causes.
+E: Before any hormone test, ask about corticosteroid tablets, injections and creams.
+S: 19
+
+Q: Which tumours give a Cushing's syndrome that depends on ACTH?
++ A corticotropic pituitary adenoma | It secretes ACTH: Cushing's disease.
++ A small-cell lung carcinoma | It can secrete ACTH outside the pituitary (ectopic).
+- An adenoma of the adrenal cortex | It makes cortisol alone, and ACTH falls.
+- A carcinoma of the adrenal cortex | It makes cortisol alone, and ACTH falls.
+E: ACTH-dependent = the tumour makes ACTH. Adrenal tumours make cortisol and ACTH is low.
+S: 19
+
+Q: Imaging of the adrenal glands:
++ On CT, a normal gland looks like an inverted Y | CT or MRI is the examination of choice.
++ Ultrasound only detects tumours above 5 cm | Its resolution is bad for the adrenals.
+- Ultrasound shows the normal glands very well | It does not see normal adrenals.
+- A plain X-ray is the examination of choice | It only shows calcifications.
+E: CT or MRI first; ultrasound misses normal glands and small tumours.
+S: 11, 13
+
+Q: Cortisol secretion:
++ Is stimulated by the ACTH of the pituitary | CRH, then ACTH, then cortisol.
++ Rises during a stress such as surgery | Also with fever, trauma, low glucose or low blood pressure.
+- Is normally at its highest at midnight | It is low at midnight: a high value there suggests Cushing's syndrome.
+- Is mainly controlled by the blood potassium | Potassium controls aldosterone.
+E: Cortisol follows ACTH, a daily rhythm and stress.
+S: 8, 30
+
+# CH E4b
+Q: The Synacthen test:
++ Measures cortisol at T0 and 60 minutes later | After an intramuscular injection of 250 µg of tetracosactide.
++ Confirms the insufficiency if the peak is < 18 µg/dl | The adrenals do not answer the stimulation.
+- Uses 1 mg of dexamethasone taken in the evening | That is the screening test for Cushing's syndrome.
+- Shows on which side an adrenal tumour is located | Imaging does that.
+E: Synacthen stimulates the adrenals; dexamethasone holds them back.
+S: 49
+
+Q: The asthenia of chronic adrenal insufficiency:
++ Increases during the day | It is at its maximum in the evening.
++ Is physical, psychological and sexual | A general weakness.
+- Is at its maximum on waking up | The opposite: the evening is worse.
+- Disappears with physical effort | Effort makes it worse.
+E: Asthenia, weight loss and anorexia are the three invariable features.
+S: 40
+
+Q: The clinical picture of acute adrenal insufficiency includes:
++ Cardiovascular collapse | Major hypotension, pallor, cold extremities, thready pulse.
++ Severe abdominal pain | With vomiting: it can look like a surgical emergency.
++ Confusion, or even coma | In the severe forms.
+- A hypertensive crisis | Blood pressure falls.
+E: Collapse + abdominal pain + confusion + dehydration: give hydrocortisone at once.
+S: 59
+
+Q: Under which conditions is the aldosterone/renin ratio measured?
++ In the morning, fasting | Standard conditions of the test.
++ On a normal-sodium diet | Too little salt raises renin and aldosterone.
++ Without drugs acting on renin | Stop them before the test: some antihypertensive drugs change the result.
+- During a strict salt-free diet | It would raise renin and aldosterone.
+E: Normal salt, fasting morning sample, no drug acting on the renin–angiotensin system. Above 64: think of Conn.
+S: 68
+
+Q: A 35-year-old has hypertension, muscle cramps and a potassium of 3.0 mmol/l. Which test do you ask for first?
+- Urinary metanephrines | For attacks of headache, sweating and palpitations.
+- A Synacthen test | For adrenal insufficiency, where blood pressure is low.
++ The aldosterone/renin ratio | Hypertension + low potassium = look for a Conn adenoma.
+- A midnight salivary cortisol | For Cushing's syndrome: no sign of it here.
+E: Hypertension with hypokalaemia: aldosterone excess until proven otherwise.
+S: 67, 68
+
+Q: In phaeochromocytoma, MIBG scintigraphy is useful to find:
++ Metastases | It explores the whole body.
++ Ectopic or multiple tumours | Outside the adrenal glands too.
+- The level of urinary metanephrines | A laboratory test, done before the imaging.
+- An autoimmune adrenal atrophy | Seen on CT, in Addison's disease.
+E: Metanephrines prove it, CT or MRI locates it, MIBG searches the whole body.
+S: 77
+
+# CH E6a
+Q: Which laboratory results fit with a diabetic ketoacidosis?
++ Ketonaemia of 5 mmol/l | The threshold is 3 mmol/l.
++ Blood pH of 7.15 | Acidosis: below 7.3.
++ Bicarbonate of 10 mmol/l | Low: used up by the acids (below 18).
+- Blood glucose of 0.60 g/l | That is hypoglycaemia; here glucose is above 2.50 g/l.
+E: Ketones ≥ 3 mmol/l + glucose > 2.50 g/l (or known diabetes) + acidosis.
+S: 24, 33
+
+Q: What can trigger a diabetic ketoacidosis?
++ Omission of the insulin injections | The first risk factor on the slide.
++ An infection that is badly managed | Stress hormones raise glucose and ketones.
+- An overdose of a sulfonylurea | It gives hypoglycaemia.
+- An excess of rapid insulin | It gives hypoglycaemia.
+E: Ketoacidosis = not enough insulin for the needs. It can also reveal the diabetes.
+S: 24
+
+Q: A severe (level 3) hypoglycaemia:
++ Requires the help of another person | The patient can no longer treat himself or herself.
++ Can cause seizures or a coma | Severe suffering of the brain.
+- Is defined by a glucose below 0.54 g/l | That is level 2; level 3 has no glucose threshold.
+- Gives only hunger and sweating | Those are the early alarm signs.
+E: Level 3 is defined by the state of the brain, not by a number. Treatment: glucose or glucagon by injection.
+S: 39
+
+Q: When do you start to look for the chronic complications of diabetes?
++ At the diagnosis in type 2 | It is often discovered years late.
++ After 5 years in type 1 | Its onset is acute, so the start date is known.
+- After 10 years in type 2 | Too late: they may be there on the first day.
+- Only when symptoms appear | They stay silent for a long time.
+E: Type 2 is silent: complications can be present on the day of the diagnosis.
+S: 17, 22
+
+Q: The polyuria of diabetes:
++ Is an osmotic diuresis | Glucose in the urine pulls water with it.
++ Appears above a glycaemia of about 1.8 g/l | The threshold of tubular reabsorption of glucose.
+- Is due to a lack of antidiuretic hormone | That is diabetes insipidus.
+- Appears above a glycaemia of about 1.1 g/l | The kidney still takes back all the glucose.
+E: Glucose above 1.8 g/l passes into the urine, takes water with it, and the patient drinks.
+S: 10
+
+# CH E6b
+Q: With the DN4 questionnaire, pain is neuropathic from a score of:
+- 1/10 | Too low.
+- 2/10 | Too low.
++ 4/10 | The cut-off value on the slide.
+- 8/10 | Far above the cut-off: many patients would be missed.
+E: DN4 = 10 items (7 asked, 3 examined), cut-off 4/10.
+S: 53
+
+Q: Stroke in the diabetic patient:
++ Is most often ischaemic | Atherosclerosis of the large arteries.
++ Can reveal an unknown diabetes | Directly, or through a ketoacidosis.
+- Is a microvascular complication | It is a macrovascular one.
+- Is less frequent than in other people | It is more frequent.
+E: Large vessels: heart, brain, legs.
+S: 77, 78
+
+Q: Proliferative diabetic retinopathy:
++ Shows the growth of abnormal new vessels | They define this stage.
++ Is a reaction to the ischaemia of the retina | The retinal vessels are occluded.
+- Is the first stage of the retinopathy | The first is non-proliferative: aneurysms, haemorrhages, exudates.
+- Is ruled out when the patient sees well | Vision may stay normal for a long time.
+E: Occluded vessels, ischaemia, then fragile new vessels that can bleed.
+S: 42, 43
+
+Q: Charcot arthropathy (the diabetic foot):
++ Is a foot deformity with bone fractures | A gross deformity called the cubic foot.
++ Starts after an injury on an insensitive foot | Severe neuropathy in a long-standing diabetes.
+- Is caused by the occlusion of a leg artery | That is peripheral artery disease.
+- Appears in the first months of the diabetes | It needs a long-standing diabetes.
+E: Severe old neuropathy + an injury = fractures and a cubic foot.
+S: 58
+
+Q: Which advice do you give to a diabetic with a neuropathy of the feet?
++ Look at the soles every day, with a mirror | To find redness, cuts, swelling and blisters.
++ Check the inside of the shoes for sharp edges | The foot no longer feels them.
++ Wash the feet daily and use a moisturising lotion | The skin is dry and cracks.
+- Wait for pain before showing a wound to a doctor | The wound does not hurt: that is the danger.
+E: The foot no longer feels: the eyes must replace the pain.
+S: 55
