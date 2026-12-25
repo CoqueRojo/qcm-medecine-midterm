@@ -113,15 +113,19 @@ a finsem1C6-01 finsem1C6-04 finsem1C6-02
 
 @part end
 @who Pr I. Hristov
-@papers Midterm 2025|Class 2026
-@note Only 12 questions: the midterm 2025-26, written down by students without a key, and two cases asked in class. The papers of 2022-23 are from another teacher and are not used here.
+@papers Midterm 2025|Final 2025|Class 2026
+@note 21 questions: the final 2025 (no name and no official key on the copy, but its words are those of Pr Hristov's slides), the midterm 2025-26, written down by students without a key, and two cases asked in class. The papers of 2022-23 are from another teacher and are not used here.
 = Type 1 diabetes and the criteria of diabetes | E6a | me16 me17 me19 | 1.26 g/l fasting twice, 2 g/l after glucose, HbA1c 6.5 %.
 = Acromegaly | E1a | me18 se02 | Face, hands and feet grow; GH excess in an adult.
 = Low or high function of the same gland | E2 | me13 me15 se24 | Parathyroid and thyroid: know both lists of signs.
-= Adrenal gland | E4b | me12 me14 | Addison = not enough cortisol. Phaeochromocytoma = attacks of hypertension.
+= Phaeochromocytoma and Addison | E4b | me12 me14 sf26 | Attacks of hypertension, headache and sweating. Addison = not enough cortisol.
+= Cushing | E4a | sf23 sf24 | Moon face, purple striae, thin limbs; Cushing DISEASE depends on ACTH.
+= Prolactinoma | E1a | me20 sf21 | A pituitary tumour: galactorrhoea, gynaecomastia, infertility, and the optic chiasm.
 # The opposite disease of the same gland
 > The wrong option is a true sign, but of the disease where the hormone goes the other way.
 x me13 "Tetanic crisis" | Tetany = LOW calcium = HYPOparathyroidism.
+x sf27 "Polyuria" | High calcium. LOW calcium = tingling, Chvostek sign, cramps.
+x sf23 "Weight loss" | Cushing makes the face and trunk fat. Only the limbs are thin.
 x me15 "Dry skin" | Hypothyroidism. In hyperthyroidism the skin is hot and moist.
 x me12 "excess cortisol" | That is Cushing. Addison = not enough.
 ! For each gland, say the two lists: too much, not enough. Every sign goes in one list only.
@@ -152,6 +156,23 @@ x me16 "usually obese" | Type 2. Type 1 is young and thin, and starts suddenly.
 ~ E6a : \d|obes|overweight|slow|progressive|insulin resist|family|ketos
 a aisem1E6a-02 aisem1E6a-03 aisem1E6a-07 aisem1E6a-10
 
+# "The following are FALSE"
+> The question asks for the FALSE sentences. A true sentence looks right, and you tick it by habit.
+x sf21 "gynaecomastia" | TRUE of a prolactinoma, so do not tick it here.
+x sf21 "galactorrhoea" | TRUE too: prolactin makes milk.
+! Underline FALSE, write T or F in front of each option, then tick only the F.
+~ E1a E2 E4a E4b E5 : false|except|not true|incorrect
+
+# Acute or late, disease or syndrome
+> Two close words, two lists. The options mix them.
+x sf22 "Polyneuropathy" | A LATE complication. Acute = hypoglycaemia, ketoacidosis, hyperosmolar state.
+x sf22 "Macroangiopathy" | Late too: it takes years.
+x sf24 "cortisol-producing adrenal adenoma" | Cushing SYNDROME. The disease comes from the pituitary.
+x sf24 "low ACTH" | Low ACTH = the adrenal gland. In Cushing disease, ACTH is not low.
+! Before the options, say the word of the question again: ACUTE? DISEASE?
+~ E6a E6b E4a : acute|chronic|neuropathy|retinopathy|macroangio|adenoma|ACTH
+a aisem1E6a-05 aisem1E6b-02 aisem1E4a-11 aisem1E4a-07
+
 # The same excess, another age
 > The class case describes an adult. Gigantism has the same hormone, but in a child.
 x se02 "Gigantism" | GH excess BEFORE the end of growth. At 40 it is acromegaly.
@@ -162,18 +183,19 @@ a aisem1E2-16 aisem1E1a-12 aisem1E2-14
 
 @part dig
 @who Pr Bahlaoui · Pr Khannoussi · Pr Taymi
-@papers Midterm 2025|Class 2026
-@note The midterm 2025-26 was written down by students, without a key; the rest are the quizzes of the lectures. The papers of 2022-23 are from another professor ("all true EXCEPT" questions) and are not used here.
-= Jaundice: clinical, and bilirubin | G9 | sd21 sd22 sd24 sd25 sd27 | You SEE it. The cause of the colour is total bilirubin.
+@papers Midterm 2025|Final 2025|Class 2026
+@note The final 2025 has no name and no official key on the copy, but its words are those of the slides of this year's professors. The midterm 2025-26 was written down by students, without a key; the rest are the quizzes of the lectures. The papers of 2022-23 are from another professor ("all true EXCEPT" questions) and are not used here.
+= Jaundice: clinical, and bilirubin | G9 | sd21 sd22 sd24 sd25 sd27 sf11 sf13 | You SEE it. The cause of the colour is total bilirubin. If it is cholestatic: ultrasound first.
 = Ascites | G11 | sd36 sd37 sd38 sd39 | Dull flanks that move, fluid wave; cirrhosis first.
 = Hepatomegaly | G10 | sd29 sd31 sd32 | A big liver, found with your hands.
 = Definitions of the symptoms | G4 | sd08 sd16 sd18 sd24 sd29 sd37 | Each lecture starts with a definition, and it is asked.
-= GERD and dysphagia | G2 | sd03 sd05 | Alarm signs, and solid or liquid food.
+= GERD and dysphagia | G2 | sd03 sd05 sf07 sf17 | Alarm signs (bleeding, dysphagia), and solid or liquid food.
 # Always, only, excludes, systematically
 > One strong word makes a good sentence false.
 x sd15 "always benign" | Often benign, not always: think of dehydration.
 x sd22 "conjugated bilirubin only" | Conjugated or not: TOTAL bilirubin.
 x sd03 "excludes GERD definitely" | The endoscopy is often normal in GERD.
+x sf16 "systematic" | Additional tests only when there are red flags.
 x sd15 "systematically required" | Only when there are red flags.
 ! Circle always, only, never, excludes, definitely, systematically. The slide almost never speaks like that.
 ~ G2 G3 G5 G6a G6b G7 G9 G11 G8 : always|only|never|exclude|systematic|definite|all patients|every
@@ -210,3 +232,20 @@ x sd37 "a normal fluid" | Abnormal, by definition.
 ! Make the drawing: water at the bottom, air on top. Then read the options.
 ~ G11 G10 G1 G9 : tympan|retract|dull|flat|normal|pale|dark
 a aisem1G11-04 aisem1G11-01 aisem1G1-06 aisem1G9-03
+# An ordinary sign among the ALARM signs
+> The question wants the red flags. The wrong option is a true but harmless sign of the same disease.
+x sf17 "Epigastric pain" | Common in GERD. Alarm = bleeding, dysphagia, weight loss, anaemia.
+x sf17 "Dyspepsia" | Common and harmless alone.
+x sf14 "Bloating" | Most constipated patients have it. Rectal bleeding is the red flag.
+x sf14 "Young age" | Cancer is rare in the young. Alarm = family history, bleeding, weight loss, anaemia.
+! Ask: does this sign make me think of cancer or bleeding? If not, it is not an alarm.
+~ G2 G7 G6a G6b G1 : alarm|red flag|warning|bloat|dyspepsia|young|heartburn
+a aisem1G2-06
+# The right organ, the wrong place
+> The disease exists, but it is too high, too low, or on another duct.
+x sf07 "antrum" | The antrum is at the END of the stomach: food already passed the oesophagus.
+x sf13 "Viral hepatitis" | A disease of the liver cells: the bile duct is not dilated.
+x sf20 "Haemorrhoids" | Bright red blood. Melaena is black, digested blood, from higher up.
+! Follow the way of the food, of the blood or of the bile with your finger, and stop where the sign starts.
+~ G3 G8 G9 G1 G2 : antrum|duoden|sigmoid|haemorrhoid|hepatitis|pancrea|bile duct|rect
+a finsem1G1-03 aisem1G9-09 aisem1G9-07

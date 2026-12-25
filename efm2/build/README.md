@@ -117,7 +117,7 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 - The builder stops when an example is not in the papers, is a right option, or belongs to a chapter that is not on the final; the counts are never written by hand.
 - No progress of its own: it reads `S.q`. Test: `build/tests/traps.js`.
 
-`build/mid25.py` → `data/mid25.js`: 25 real questions of the midterm 2025-26 added on 25 Dec 2026 (15 History, 10 Endocrine), no official key, answers checked on the booklet and the slides.
+`build/mid25.py` → `data/mid25.js`: 25 real questions of the midterm 2025-26 added on 25 Dec 2026 (15 History, 10 Endocrine), no official key, answers checked on the booklet and the slides. It also holds 28 Semiology questions (Digestive, Endocrine): 20 of the final 2025 (`exam`, students' copy, no official key) and 8 of the mock of December 2024 (`other`). Two answers of the students' copy were wrong and are corrected here (sf21, sf28).
 
 ## Essentials (25 Dec 2026)
 

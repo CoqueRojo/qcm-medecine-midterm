@@ -28,8 +28,8 @@
     sem1: [
       { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 12, r: [7, 79, 14], cas: 1, ch: { R1a: 1.9, R1b: 1.9, R2a: 1.7, R2b: 1.7, R3a: 1.8, R3b: 1.6, R3c: 1.4 } },
       { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 13, r: [11, 39, 50], cas: 1, ch: { C1: 2.3, C2: 2.3, C3: 2.2, C4: 2.1, C5: 2, C6: 2.1 } },
-      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [25, 35, 40], cas: 4, ch: { E1a: 1, E1b: 1, E2: 1.6, E3: 1.4, E4a: 1.1, E4b: 1, E5: 1.2, E6a: 1.4, E6b: 1.1, E7: 1.2 } },
-      { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [69, 28, 3], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
+      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, ch: { E1a: 1, E1b: 1, E2: 1.6, E3: 1.4, E4a: 1.1, E4b: 1, E5: 1.2, E6a: 1.4, E6b: 1.1, E7: 1.2 } },
+      { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 53, 13], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
       { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [

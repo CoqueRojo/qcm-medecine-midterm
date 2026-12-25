@@ -68,6 +68,22 @@ Q: An albumin/creatinine ratio of 120 mg/g in a diabetic means:
 E: A1 < 30, A2 30–300, A3 > 300 mg/g.
 S: 66
 
+Q: A diabetic with a known retinopathy suddenly loses vision in one eye. Which two events explain it best?
++ Vitreous haemorrhage | A fragile new vessel bleeds in front of the retina.
++ Retinal detachment | The new vessels pull on the retina.
+- A few microaneurysms | Early stage: the patient sees normally.
+- Isolated hard exudates | Seen on the fundus in the non-proliferative stage. In full: Isolated hard exudates, far from the macula.
+E: Vision is usually normal until a vitreous haemorrhage or a retinal detachment.
+S: 43, 44
+
+Q: Which tests look for arterial disease, not nerve damage, in a diabetic foot?
++ Palpation of the foot pulses | Lost pulses = artery.
++ Ankle-brachial index | It compares the pressure of the ankle and the arm.
+- The 10 g monofilament test | It tests touch, so the nerves.
+- The 128 Hz tuning fork | It tests vibration, so the nerves.
+E: Arteries: pulses, ankle-brachial index, Doppler. Nerves: monofilament, tuning fork, reflexes.
+S: 68
+
 # CH E7
 Q: In the classification of dyslipidaemias, which types carry a risk of pancreatitis but NOT a raised risk of atherosclerosis?
 + Type I (chylomicrons) | Very high triglycerides.
@@ -100,3 +116,53 @@ Q: Which protein is on the LDL particle?
 - Apolipoprotein A-II | HDL.
 E: LDL = cholesterol 60% + apo B100.
 S: 5
+
+# CH E6a
+Q: Which signs of hypoglycaemia are neuroglycopenic (the brain lacks glucose)?
++ Confusion | The brain has no reserve of glucose.
++ Convulsions | A late and severe brain sign.
+- Sweating | Adrenergic: the alarm signal.
+- Tremor | Adrenergic: the alarm signal.
+E: Alarm first (tremor, palpitations, anxiety, sweating, hunger), then the brain.
+S: 37
+
+Q: Which results are in the prediabetes range?
++ HbA1c 6.0% | Prediabetes = 5.7 to 6.4%.
++ Fasting glucose 1.15 g/l | Prediabetes = 1.00 to 1.25 g/l.
+- 2-hour OGTT glucose 2.10 g/l | Diabetes from 2.00 g/l.
+- HbA1c 6.8% | Diabetes from 6.5%.
+E: Diabetes starts at 1.26 g/l fasting, 2.00 g/l at 2 hours and 6.5% for HbA1c.
+S: 11, 12
+
+Q: Which situations expose a diabetic to hypoglycaemia?
++ A delayed meal after the insulin | The insulin works but no sugar comes in.
++ Intense physical activity | The muscles use the glucose.
+- Missed insulin injections | This gives hyperglycaemia and ketoacidosis.
+- Long-term corticosteroid treatment | Cortisol raises the glucose.
+E: Too much insulin or sulfonylurea, too little food, or a lot of exercise.
+S: 35
+
+# CH E4a
+Q: Which hormones are made by the adrenal medulla?
++ Adrenaline | 80% of what the medulla makes.
++ Noradrenaline | 20%.
+- Aldosterone | Cortex, zona glomerulosa.
+- Weak androgens | Cortex, zona reticularis.
+E: Medulla = catecholamines; cortex = steroids.
+S: 5
+
+Q: A Cushing's syndrome with a low ACTH can be caused by:
++ An adrenal adenoma | It makes cortisol alone, so the ACTH falls.
++ An adrenal carcinoma | Same mechanism: ACTH-independent.
+- A corticotropic pituitary adenoma | ACTH normal or high.
+- A small-cell lung carcinoma | Ectopic ACTH: high.
+E: Low ACTH = the adrenal itself. Normal or high ACTH = the pituitary or an ectopic source.
+S: 31, 33
+
+Q: What directly stimulates the secretion of aldosterone?
++ Angiotensin II | The end of the renin chain.
++ A rise in blood potassium | Aldosterone then removes potassium in the urine.
+- Atrial natriuretic peptide (ANP) | It is an inhibitor.
+- Dopamine | It is an inhibitor.
+E: Low renal pressure, renin, angiotensin II, aldosterone; potassium also acts directly.
+S: 8
