@@ -1,0 +1,12 @@
+/* the lines kept by "Essentials" (build/essential/build.js) */
+Object.assign(window.EFM2_ESS_D=window.EFM2_ESS_D||{},{"bioc-bc-C1":"a:1yalv37 o9oiop 1ez4oie 5e5sbd ht36ri bg9a8n 1dd8dlx 67o3yw 1l0s079 1f06zev 1rpffm2 4be2em c7oamc crhgqf 1ra1wd4 jyw0h8 1vvncfn okf9lm 104q2dv 8hqk1n 1ihx9h8 14dn81k e44bx3 17x0o6e 1v30c23 fp6kgw 1ygjomg l:",
+"bioc-bc-C2":"a:bqky0a 1s1uu9s 3frhlc 1vts8pj 6wwfaa q9uhwo 1tw7upc 2zq4fz n38c1w u2fvac hlqc98 166ysss 1mt9o15 1m713k9 fqfpr0 c4ddri hnlwoe 1fyipq3 1hl10m1 tidv7d 1cqd608 1gc7gl8 1o28ads xvs4r1 2f84k 1ww884d l:",
+"bioc-bc-C3":"a:3sp9a5 1d0bt43 1m33gfj c172dy wvg4h0 1vwivyn 1pakddt 9z9m10 1rbtey3 1qvitr0 14u0wbv 1ubf4oy 1brtx9y 3mncau 1euy9af 1kwgcs2 pyde7k lbsrbg 1ksgfxl bs2law 1cf0gex l7tqiw fo89xb xrvlwa kh2i9n t5b8dq 1qpdbfg 1l6z4jh 16gdo83 1vyek1g l:mraa7p yhoj7p",
+"bioc-bc-C4":"a:482g1d 1wev22r 1st4idt re6kc8 40xm7 ovzi6g 1utgy9y esekyc 11dvs9 m3fo84 1e72qwo 1mhyrd3 15ylqv6 669kqw xf87jo 12mrnh9 7lr1md 1a2203j 1wcr2p8 jshfdp 1310m9x o6w99v x8hwsw 1kx7wgj l:j8t4ci agoi3y 1ims2tu",
+"bioc-bc-C5a":"a:1cjpp9u aufult q7tj5z xf25zg 1j7kupj 1jv8fzv ebf316 d6lny3 jy5043 1e00upe 1racwd2 btmv1s 1505qhp 1325p9v xipsf0 s5dnsd 1kdxdl9 hg4ws2 m4ngzj 1k3l24a 1j839ou 1d8jj3u 1lvovot 1mui6jq 199ejkm l:1bxd3e2 1sbar2",
+"bioc-bc-C5b":"a:1suxz16 f2jxkr wvscvu 3ttuud 17lwspu 13ucuvv 15x5yg3 157uxax 1nidvgm 18iiltr ui0lsh 10rp9p9 11unrp3 y1nomh 1mcf9by l:1ocrl3a kja16c yigslf h77cf3 qi222a",
+"bioc-bc-C7":"a:ds4tk2 11g7h9z 5hvgfu 1edlfzb 9ajuo 12kw7a i9jfy1 ecsfyk 1thr0pi 1si6acu venoxf 14glrl0 4lrz7v 1kfw72n 13isbqv 113zf2c bm3839 u99jlj 67grrp g1o5id voq2dg 13ukvnu 1my3g5t 1npt1ba 1kxnnhf 1wclk47 l:cfwru5 hl3zn6 13eumhw siy56m",
+"bioc-bc-C8":"a:cda9f7 u6o34k mu1x0b 1c7789w 15ahyix xolars 1p8pcc 157osfh 12qig6l 194xp6g fukf7u 5slxg0 rgjxua 1oavwur 4zcmcv 1ro784t avhvhr 366k1y 1tliq0u ahq4ys 1i29nwl 761es5 l:lv02gc",
+"bioc-bc-C10":"a:a4in2q r1a9rj 1qljend 1lkqw44 1byq7x1 nzrh4e 1gtm7os rzeahr jqq22a 12o3qzp areaq3 5tdpk3 jonlxo 1j9io4b 10gph9b 12doneg dxvv7h xlpxns l:",
+"bioc-bc-C11":"a:1cpxu1i a9viu5 zdtvps 2dleh0 qr6pge 1kwa22 o5w9rk 1cogarj xpdza6 10pflfb r8m9ze 145fha2 1wcjpqd 1m084ir 10hb4bh 1adkvsx 1n1d61a ydd5sw 1he69cg 1kx6toq 1np14sv 6vdp9j 1awvqm2 1b7liip 1ohkp5r de5ag8 14puj7j 151vze9 l:",
+"bioc-bc-C13":"a:1lbdk9f 445uos 1iw4p39 7jd4dn 17ws1ky 4byguu 1as4dly 13yc6te 1qapejc 1xkyx6u 1kcj94c 14jcrul 1ewhl18 9n5218 15k21jr 7e0fr5 1cln9lz 38k6ea 1mydubu 10jidi7 l:1l71ncz 1304nsh 1mwraf0 kyfs1h"});

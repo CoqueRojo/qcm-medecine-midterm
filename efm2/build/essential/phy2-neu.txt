@@ -1,0 +1,305 @@
+## N1a Organisation, CSF and the ANS
+l afferent (sensory) receptor → CNS A = arriving
+l efferent (motor) CNS → effector E = exiting
+l ANS sympathetic = "fight or flight" · parasympathetic = "rest and digest" (s14)
+l central sulcus (about halfway along) frontal (in front) from parietal (behind)
+l lateral (Sylvian) fissure temporal (below) from frontal and parietal
+l Dorsal root input: sensory fibres into the cord · cell bodies in the dorsal root ganglion (DRG), outside the cord
+l Ventral root output: motor fibres out of the cord
+l Pia mater delicate layer stuck to the brain, following every fold · where the arachnoid does not follow, the subarachnoid space widens into cisterns, large collections of CSF
+l choroid plexus › lateral ventricles › foramen of Monro › 3rd ventricle › cerebral aqueduct › 4th ventricle › foramen of Magendie › subarachnoid space › arachnoid granulations › superior sagittal sinus (venous blood)
+a protection "buffers" the brain: cushions a blow to the head
+a buoyancy the brain floats: net weight ~1,400 g → ~50 g → less pressure at the base of the brain
+a waste removal one-way flow from CSF to blood carries metabolites and drugs away
+a endocrine medium carries hormones to other, remote brain regions
+l Hydrocephalus abnormal accumulation of CSF in the ventricles → ↑ intracranial pressure → progressive enlargement of the head in a child, convulsions, tunnel vision, mental disability
+a all autonomic ganglia (both branches) ACh → nicotinic (ion channel)
+l parasympathetic → organ (all) ACh → muscarinic receptor (G protein)
+l sympathetic → organ (most) NE → adrenergic receptor α or β (G protein)
+l sweat glands postganglionic neurons release ACh: sympathetic cholinergic neurons
+l kidney postganglionic neurons to the renal vascular smooth muscle release dopamine
+a adrenal gland preganglionic neurons do not synapse in a paravertebral ganglion: they release ACh on nicotinic receptors of the gland, which secretes epinephrine + NE (4:1) into the blood
+l bladder sphincter contracted relaxed
+l coronary arteries dilated constricted
+l bronchi dilated constricted
+a CSF protects, floats (1,400 → 50 g), clears waste, carries hormones.
+l TRAP The adrenal gland gets a preganglionic fibre: there is no ganglion, and it releases ACh on nicotinic receptors.
+
+## N1b Motor tracts, dermatomes, receptors
+l pyramidal: lateral + anterior corticospinal, corticobulbar cortex, through the medullary pyramids voluntary movement of skeletal muscle
+l rubrospinal red nucleus activates flexors, inhibits extensors
+l lateral vestibulospinal lateral vestibular (Deiters') nucleus activates extensors, inhibits flexors (same side)
+l MNEMONIC Rubro = Raise the arm (flexors). Vestibulo = Vertical, standing tall (extensors).
+l stimulus › sensory fibre › spinal cord (direct or via interneuron) › motor fibre › muscle contracts
+l Dermatome area of skin supplied mainly by one dorsal root (one spinal level) · its fibres may reach the cord through different cutaneous nerves · key to locate spinal lesions
+l Myotome the set of muscles innervated by one level → test them to assess nerve damage
+l hemiplegia one side of the body (arm + leg)
+l Cord section sensory loss in the dermatomes below the lesion (s52)
+l threshold high low
+l senses pain and temperature touch, pressure, vibration, stretch
+l Merkel slowly form, texture, edges · ~25 % of hand afferents · only afferents sampling the epidermis
+l Meissner rapidly skin motion, grip control · densest, ~40 % of the hand
+l Pacinian rapidly vibration · deep dermis or subcutis · 10–15 % · largest receptive field
+l Ruffini slowly skin stretch · deep, spindle-shaped · least understood
+l posterior columns (gracile + cuneate fasciculi) discriminative touch, light pressure, vibration, conscious proprioception
+l spinothalamic tract (anterolateral system) pain, warmth, coolness, itch, tickle, deep pressure, crude touch
+l First pain sharp, early → myelinated Aδ · blocking Aδ removes it (s58)
+l Second pain dull, burning, later → unmyelinated C · blocking C removes it
+l Gate theory activation of mechanoreceptors (Aβ) excites inhibitory local neurons in the dorsal horn → less nociceptive signal goes up · descending systems (periaqueductal grey, raphe, locus coeruleus) and enkephalin neurons do the same (s62) · see N4
+l TRAP Free endings have a high threshold; encapsulated ones a low one.
+l TRAP Merkel is the only one that samples the epidermis; Pacinian sits deepest.
+
+## N2a Neuron, channels, resting Vm
+l II Nissl granules ("tigroid substance": basophilic clumps, named after Franz Nissl) and neurofibrils (microtubules + microfilaments): found only in nerve cells
+l soma (perikaryon) one central nucleus; maintains the whole neuron (processes die without it); with dendrites = input zone Nissl, neurofibrils, mitochondria, Golgi
+a dendrites carry impulses towards the soma; make local potentials, not APs; integrate Nissl granules + neurofibrils; spines in cerebral and cerebellar cortex
+a axon one per neuron, from the axon hillock; carries impulses away; cannot make its own protein; electrical → chemical signal mitochondria, neurofibrils, vesicles · no Nissl
+a Zones input (dendrites) · trigger zone at the axon hillock, where APs start · conducting zone (axon, 1 mm to > 1 m) · output zone (terminals) (s7)
+l number of poles multipolar: many dendrites, one axon (most CNS neurons) · bipolar: one dendrite, one axon (special senses: retina, olfactory mucosa) · unipolar / pseudounipolar: one process (ganglia of cranial and spinal nerves)
+l function motor (efferent): CNS → effectors, long axon, short dendrites · sensory (afferent): periphery → CNS, short axon, long dendrites
+a axon length Golgi type I: long axon, cell body in the CNS, axon reaches remote peripheral organs · Golgi type II: short axon (cerebral cortex, spinal cord)
+l voltage-gated membrane potential changes the action potential (N2b)
+a mechanically gated stretch or pressure touch, hearing (N6)
+l non-gated (leak) always open resting potential
+l K⁺ (high inside) pushes K⁺ out keeps K⁺ in EK ≈ −90 mV
+l Na⁺ (high outside) pushes Na⁺ in also pulls Na⁺ in ENa ≈ +60 mV
+l 3 factors many negatively charged proteins (A⁻) inside, which cannot cross · moderate K⁺ inside · high Na⁺ outside (s50)
+a depolarisation Vm becomes less negative positive ions (Na⁺) move in
+a hyperpolarisation Vm more negative than rest positive ions (K⁺) move out, Cl⁻ moves in
+l distance local, dies out with distance long distance
+a Nissl granules: soma + dendrites, ✗ NOT axon or axon hillock. Dendrites make graded potentials, ✗ NOT APs.
+a Stretch opens mechanically gated channels; leak channels set the resting Vm.
+l Cations in → depolarise. K⁺ out or Cl⁻ in → hyperpolarise.
+l TRAP Resting Vm is near EK, not ENa: rest is mostly K⁺ leak.
+
+## N2b The action potential and conduction
+l Summation GPs converge on the axon hillock and are summed · sum > threshold (usually ≈ −55 mV) → AP in the trigger zone (s63)
+l 2 threshold graded potentials reach threshold ≈ −55 mV (slide 68 draws −50)
+a 3 rising phase: depolarisation voltage-gated Na⁺ channels open rapidly; Na⁺ rushes IN up to ≈ +30 mV
+l 4 falling phase: repolarisation Na⁺ channels inactivate; voltage-gated K⁺ open (delayed); K⁺ OUT falls back
+a Rising phase positive feedback: depolarisation → more Na⁺ channels open → more Na⁺ in → more depolarisation
+a Falling phase K⁺ efflux pulls Vm back: negative feedback (quiz key)
+a Fewer Na⁺ channels smaller amplitude, because less Na⁺ can enter (quiz Q5)
+l absolute refractory period rising phase + repolarisation Na⁺ channels maximally open or inactive nothing
+l Consequence 2 the inactivated patch behind the AP cannot refire → one-way propagation down the axon (s77)
+a No fading the AP regenerates at each patch → same size all the way · in a branching axon a normal full AP enters every branch
+a Both ways stimulated in the middle of a resting axon, the AP spreads in both directions (both electrodes record it) (class quiz Q6)
+l Diameter large axons = low resistance, up to 120 m/s (to skeletal muscle) · small axons = high resistance, as low as 0.7 m/s (to digestive organs) (s83)
+l Saltatory voltage-gated Na⁺ and K⁺ channels concentrated at the nodes → charge moves only there → the AP jumps node to node · faster, and fewer Na⁺/K⁺ pumps needed · unmyelinated axons: continuous conduction, patch by patch (s85)
+l origin dendrites and cell bodies only the trigger zone on the axon hillock
+l channels ligand- or mechanically gated voltage-gated
+a amplitude varies with stimulus strength constant (all-or-none)
+l refractory period none yes, because of the voltage-gated channels
+a Rising phase = Na⁺ in. ✗ NOT Ca²⁺ out, Na⁺ out or Cl⁻ in. Falling phase = K⁺ out.
+a GP = proportional to the stimulus. ✗ NOT all-or-none, constant or self-propagating.
+a TRAP At a branch point the AP does not split: each branch gets a full AP.
+
+## N3a Synapses and neurotransmitters
+a 2 Ca²⁺ entry (pre) the AP opens voltage-gated Ca²⁺ channels in the terminal; Ca²⁺ flows in
+a 3 transmitter release (pre) Ca²⁺ entry causes exocytosis of the synaptic vesicles
+l 4 receptor activation (post) transmitter diffuses across the cleft and binds receptors
+l 6 graded potential (post) ions entering cause a graded potential at the dendrite (can lead to an AP)
+l Decides the ion channel opened depends on both the transmitter and the receptor type (s20)
+l Summation a single EPSP cannot induce an AP, but EPSPs can be summed · the axon hillock keeps score of all graded potentials received (s24)
+a temporal summation one presynaptic neuron raises the frequency of its impulses; more transmitter in quick succession same location, more timing
+a spatial summation several presynaptic neurons stimulate the cell at the same time same timing, more locations
+l Cancelling EPSPs and IPSPs are summed together and can cancel each other out (s26–27)
+l biogenic amines catecholamines (dopamine, norepinephrine), serotonin
+l amino acids glutamate, glycine, GABA
+l GABA main inhibitory transmitter in the brain (glycine also inhibits)
+l Both effects set by the receptor: ACh excites skeletal muscle (nicotinic) but inhibits cardiac muscle (muscarinic) (s30)
+l speed rapid: "fast synapses" long-lasting: "slow synapses"
+l examples ACh, amino acids biogenic amines, peptides, dissolved gases
+a Active transport transmitter pumped back into the presynaptic cell (reuse) or into nearby glia
+a Enzymes enzymes in the cleft break it down quickly, e.g. acetylcholinesterase
+l SSRIs selective serotonin reuptake inhibitors keep serotonin longer at the synapse → treat depression
+l Tetanus toxin prevents GABA release from inhibitory neurons at neuromuscular synapses → too much excitation: muscle spasms, lockjaw
+a Release trigger = Ca²⁺ influx into the presynaptic terminal. ✗ NOT Na⁺/K⁺ pumps, K⁺ channels or transmitter binding.
+a Vesicle fusion needs Ca²⁺. ✗ NOT Na⁺, K⁺, Cl⁻.
+a Action ends by enzymes or reuptake into the presynaptic terminal. ✗ NOT lysosomes or transport into the postsynaptic cell.
+l TRAP Temporal and spatial summation are often swapped in the options: read "one neuron" vs "several neurons".
+l TRAP Ca²⁺ enters the presynaptic terminal, not the postsynaptic cell.
+
+## N3b Sensory receptors and reflexes
+l Receptor potential depolarising graded potential · no refractory period → summation of rapid stimuli · converted into APs in the sensory neuron (s50)
+l Trigger zone in sensory neurons it is on the dendrite, not the axon hillock (s50)
+l mechanoreceptors muscle stretch, touch, sound, blood pressure
+l Adequate stimulus the specific stimulus a receptor is most sensitive to · some respond weakly to others: pressing the eye → "perception" of light (s55)
+l Frequency stronger stimuli → larger receptor potential → higher AP frequency (never a bigger AP)
+l neuron habituation less response to a repeated stimulus, by depressing synaptic activity changes in presynaptic voltage-gated Ca²⁺ channels
+l neuron sensitisation more response after a strong or noxious stimulus serotonin → cAMP cascade → blocks K⁺ channels → longer presynaptic APs
+l examples proprioceptors, muscle stretch temperature, smell, touch (a ring or a watch is soon not felt)
+l first receptor → dorsal horn of the cord or medullary nuclei receptor level
+l second synapses with the first, crosses to the other side → thalamus circuit level
+l third thalamus → cerebral cortex perception level
+l Where they cross pain, temperature and coarse touch cross in the spinal cord · fine touch, vibration and proprioception cross in the medulla (s66–67)
+l taste chemicals dissolved in saliva taste buds CN VII, IX, X, medulla, thalamus, gustatory cortex
+l hearing sound → fluid vibration in the inner ear hair cells of the cochlea CN VIII, thalamus, auditory cortex
+l spinal / cranial integrated in the cord, independent of the brain / integrated in the brain
+l monosynaptic / polysynaptic one sensory → motor synapse (fast) / interneurons in between (slower)
+l Patellar hammer stretches the quadriceps muscle spindles → sensory neurons → spinal motor neurons → quadriceps contracts: a kick (s83)
+l Withdrawal pain receptor in the hand → sensory neuron → single interneuron in the cord → motor neuron → biceps brachii contracts to remove the hand (s86)
+l Withdrawal reflex: one interneuron, effector biceps brachii.
+l TRAP Habituation follows a harmless repeated stimulus; sensitisation follows a noxious one.
+l TRAP The second-order neuron crosses the midline, not the first.
+
+## N4 Physiology of pain
+l pain (IASP) unpleasant sensory and emotional experience associated with actual or potential tissue damage
+l nociception unconscious activity induced by a noxious stimulus applied to sense receptors
+l hyperalgesia increased pain in response to a painful stimulus
+l timing felt within ~0.1 s begins after 1 s or more, grows over seconds to minutes
+a names sharp, pricking, acute, electric burning, aching, throbbing, nauseous, chronic
+a fibre Aδ, small myelinated, 6–30 m/s C, unmyelinated, 0.5–2 m/s
+l transmitter glutamate (acts for a few ms) glutamate + substance P (builds up over seconds to minutes)
+l where felt skin, not deep tissues skin and almost any deep tissue or organ
+a TRPV1 (VR-1) on C and Aδ fibres: moderate heat (45 °C) AND capsaicin
+l TRPV2 (VRL-1) on Aδ fibres: higher heat (52 °C), not capsaicin
+l Chemicals that excite bradykinin, serotonin, histamine, K⁺, acids, acetylcholine, proteolytic enzymes · prostaglandins and substance P only enhance sensitivity, they do not excite directly (s14)
+l No adaptation pain receptors adapt very little or not at all · excitation can grow while the stimulus continues (hyperalgesia) → keeps the person warned (s18)
+l Modulation the signal is turned down or up at every relay (sensory neuron, dorsal horn, brain) → different responses to the same stimulus (s15)
+l fibres Aδ: mechanical and acute thermal pain C: slow-chronic pain (a much older system)
+l dorsal horn lamina I (lamina marginalis) laminae II and III = substantia gelatinosa
+l ends a few fibres in reticular areas; most go straight to the thalamus (ventrobasal complex) → somatosensory cortex widely in the brainstem: reticular nuclei, tectal area, periaqueductal grey; only 1/10 to 1/4 reach the thalamus
+l 2 raphe magnus nucleus (thin midline nucleus, lower pons) sends signals down the dorsolateral columns; serotonin
+l 3 pain-inhibitory complex in the dorsal horns serotonin makes local neurons release enkephalin → pain blocked before relay to the brain
+a Enkephalin and opioids 1 ↓ Ca²⁺ influx in the DRG neuron → shorter AP, less transmitter from the 1st-order neuron · 2 hyperpolarise the 2nd-order neuron by ↑ K⁺ conductance · 3 ↓ EPSP amplitude → presynaptic and postsynaptic inhibition (s37, s53)
+l Gate control large Aβ touch fibres activate inhibitory interneurons that block transmission from C fibres to the 2nd-order neuron → rubbing the skin, liniments, acupuncture, TENS (s38, s51)
+l MNEMONIC "Please Relieve Everyone": PAG → Raphe magnus → Enkephalin.
+l Mechanism visceral pain fibres synapse on the same 2nd-order neurons that receive skin pain → the brain feels it in the skin: convergence–projection (s40, s42)
+a Hot water → TRPV1. ✗ NOT TRPM8 (cold) or P2X.
+a Fast pain → Aδ. ✗ NOT C, Aβ, Aα. Delayed, diffuse pain = second pain (C).
+a PAG → raphe magnus (serotonin) → enkephalin. Enkephalin: ↓ Ca²⁺, ↑ K⁺, ↓ release, hyperpolarisation → all of the above.
+l TRAP Pain receptors do not adapt (unlike most receptors).
+
+## N5 Physiology of vision
+l lens adjustable focusing power
+l ciliary processes › posterior chamber › pupil › anterior chamber › trabecular meshwork › Schlemm's canal
+l Pupil miosis = constriction: parasympathetic → iris sphincter · mydriasis = dilation: sympathetic → iris dilator · a smaller pupil reduces light entry and increases depth of focus (s12)
+l pupillary light reflex retina → optic nerve (II) midbrain, both sides oculomotor (III) → ciliary ganglion → iris sphincter direct (lit pupil) + consensual (other pupil) constriction
+l corneal (blink) reflex trigeminal, ophthalmic division (V1) trigeminal sensory → facial motor nucleus facial (VII) closes the eyelids both eyes blink
+a ciliary muscle contracts relaxes
+a zonules relax tighten
+a lens rounder → power increases flatter → power decreases
+l Near response accommodation (more lens power) + convergence (both eyes turn toward the object) + miosis (depth of focus) · accommodation and miosis are parasympathetic; convergence uses somatic motor fibres in CN III (s17)
+l Presbyopia the ageing lens is less able to change shape → accommodation falls, near work becomes hard · a converging lens helps · presbyopia ≠ hyperopia, although both may need positive lenses (s18)
+l myopia in front of the retina concave (−) lens
+l hyperopia behind the retina (the young compensate by accommodating) convex (+) lens
+l astigmatism unequal refractive power in different meridians, often corneal curvature cylindrical lens
+l sensitivity highly sensitive: dim-light vision daylight vision
+l colour none colour: S, M, L cones prefer short, medium, long wavelengths; the brain compares them
+l Fovea centre of the macula · densely packed with cones · inner layers displaced aside → better light access, highest acuity (s23)
+l Optic disc ganglion-cell axons leave the eye · no photoreceptors → the physiological blind spot, hidden by binocular overlap and perceptual filling-in (s24)
+l light activates photopigment › cGMP falls › cation channels close › photoreceptor hyperpolarises › less glutamate released
+l ganglion generates action potentials; axons form the optic nerve; channels for detail, contrast, motion
+l Crossing nasal retinal fibres cross at the chiasm, temporal fibres do not → the left visual field of both eyes reaches the right hemisphere (s29)
+l macular degeneration central retinal damage → loss of detailed vision
+l Light hyperpolarises photoreceptors (cGMP ↓). ✗ NOT depolarises, ✗ NOT an AP.
+l Ganglion cells send the APs; nasal fibres cross → opposite visual field.
+l TRAP The cornea, not the lens, gives most of the focusing power; the lens only adjusts.
+
+## N6 Physiology of hearing
+l 0 dB faintest sound
+l 65 dB normal talk
+l 100 dB damages hair cells
+l 120 dB pain, injury
+l ① Ossicular lever malleus → incus → stapes act as a lever, gaining force at each joint
+l ② Area ratio large eardrum → small oval window: same force on a smaller area → pressure ↑
+l Result pressure gain ~20× at the oval window → little energy is lost: impedance matching
+l scala media (cochlear duct, middle) endolymph: rich in K⁺
+l Battery the K⁺-rich endolymph creates the endocochlear potential, the "battery" that drives hair-cell transduction (s8)
+l rows 1 3
+l role ~95 % of the afferent signal amplify and sharpen
+l 1 · bend stereocilia bend toward the tallest → mechanically gated K⁺ channels at the tips open
+a 2 · K⁺ in K⁺ rushes in from the K⁺-rich endolymph → the cell depolarises
+l base (near the oval window) narrow, stiff high (up to ~20 kHz)
+l apex (helicotrema) wide, floppy low (down to ~20 Hz)
+l Tonotopy preserved at every relay: the cortex holds its own frequency map
+l Bilateral above the cochlear nuclei the pathways are bilateral → a one-sided central lesion rarely causes deafness BEYOND THE SLIDES
+a Relays trapezoid body, superior olive, lateral lemniscus, inferior colliculus, then the medial geniculate body (MGB); the auditory radiation runs after the MGB, to the cortex (JUN23 Q19, other prof) BEYOND THE SLIDES
+a Ion that enters at the stereocilia tips = K⁺. ✗ NOT Na⁺ or Ca²⁺ (Ca²⁺ comes second).
+l TRAP Inner hair cells (1 row) send the signal; outer hair cells (3 rows) only amplify.
+a TRAP The auditory radiation runs from the MGB to the cortex, so it is not between the cochlear nuclei and the MGB.
+
+## N7 The vestibular system
+l vestibular (inner ear) head position and movement: the sense of equilibrium; left and right labyrinths are a symmetrical pair
+l proprioception (kinesthesis: *kinein* "to move" + *esthesis* "sensation") where body parts are and how they move relative to each other
+l vision the visual reference point; keeps the gaze steady while the head moves
+l Conflict if these signals disagree (on a boat) → dizziness or motion sickness (s4)
+l 1 · rotation semicircular canals (cristae) angular acceleration or deceleration shaking your head "no", turning to look over your shoulder
+l 2 · position utricle + saccule (maculae) head position relative to gravity and linear acceleration tilting your head, speeding up in a car or lift
+l 1 · head rotates angular acceleration or deceleration of the head
+l 2 · endolymph lags fluid in the canal flows the opposite way (inertia)
+l 3 · cupula deflects moving fluid bends the cupula of each crista
+l 4 · hair cells bend stereocilia and kinocilia bend → nerve signal fires
+l Steady velocity the endolymph adopts the same velocity as the canal by friction with the canal walls → cupula and receptor cells return to rest → no signal (s13)
+l head turns right 10 (inhibited) 180 (excited)
+l head turns left 180 (excited) 10 (inhibited)
+l SUPERIOR (the larger one) anterior ampullary → crista of the anterior canal · lateral ampullary → crista of the lateral canal · utricular → most of the utricular macula · small branches → part of the utricle and saccule
+l INFERIOR saccular → the rest of the saccule · singular nerve → crista of the posterior canal (via the foramen singulare)
+l VOR keeps the gaze fixed while the head moves: the eyes rotate the opposite way · vestibular nuclei → medial longitudinal fasciculus (MLF) → eye-movement nuclei CN III, IV, VI · vestibulospinal tracts handle neck and trunk (s21)
+l internuclear ophthalmoplegia MLF lesion → slowed or absent adduction of the ipsilateral eye + nystagmus of the abducting eye
+l Canals detect acceleration, not steady velocity. ✗ NOT constant speed.
+l TRAP The posterior canal belongs to the inferior division (singular nerve), unlike the other two canals.
+l TRAP In INO the adducting eye fails; the abducting eye shows the nystagmus.
+
+## N8 Taste and smell
+l sweet sugars (sucrose, glucose), sweeteners, some proteins energy-rich food → pleasant
+l umami ("savoury") glutamate: monosodium glutamate (MSG) protein → pleasant
+l salty sodium chloride sodium, osmotic balance
+l sour acids (hydrochloric, tartaric acid) acid → aversive
+l bitter toxic molecules (quinine) poison → aversive
+l Taste bud the sense organ of taste: ~100 taste receptor cells; on the tongue they sit within papillae: fungiform, foliate, circumvallate
+l Nerves chorda tympani (anterior tongue) · glossopharyngeal nerve (posterior tongue) · greater superficial petrosal nerve (palate) · superior laryngeal nerve (epiglottis) · i.e. CN VII, IX, X BEYOND THE SLIDES
+a salty Na⁺ enters through a selective Na⁺ channel (lets in only Li⁺ and Na⁺), blocked by the diuretic amiloride → generator potential → voltage-gated Na⁺ channels of the basolateral domain open
+a sour H⁺ enters a proton channel, PKD2L1, a type of TRP channel
+a sweet GPCR T1R2 + T1R3 → G-protein → PLC → IP₃ → TRPM5
+a umami GPCR T1R1 + T1R3 (amino acids) → same pathway
+a bitter GPCR T2R + gustducin → PLC → IP₃ → TRPM5
+l Endpoint every taste ends in an influx of Ca²⁺ → vesicles bind the membrane → transmitter release
+l ageusia complete loss of taste (NOT anosmia) · total (whole mouth) or partial (one or more qualities)
+l parageusia inadequate, distorted or wrong taste
+l phantogeusia persistent, unpleasant taste with no stimulus
+l olfactory bulb first central relay: axons end in glomeruli on mitral and tufted cells; periglomerular and granule cells modulate
+l Neurons olfactory receptor cells are neurons that are replaced from basal cells
+l No thalamus the olfactory cortex receives the bulb's output without a thalamic relay first BEYOND THE SLIDES
+l odorant › receptor (GPCR) › olfactory G-protein › adenylate cyclase › cAMP › Na⁺/Ca²⁺ channel › Ca²⁺-gated Cl⁻ › depolarisation
+a Amplifier Ca²⁺ opens a Ca²⁺-gated Cl⁻ channel → Cl⁻ leaves → more depolarisation → action potentials to the bulb
+a Contrast smell = cAMP; sweet, umami, bitter = PLC → IP₃ → TRPM5 · both use Ca²⁺ · K⁺ plays no part
+l qualitative parosmia a familiar smell is distorted (a pleasant smell now smells foul)
+l qualitative phantosmia smell sensation with no odour
+l quantitative anosmia complete or partial inability to detect odours · acquired or congenital
+l Ageing (s23–25) sensitivity and discrimination decline → poorer quality of life, appetite and nutrition · peripheral and central deficits · glomerular diameter stays stable · fewer new cells are produced
+l Key messages (s26) disorders are common and rise with age · causes: sinonasal disease, viral infection, head injury, toxins, drugs, autoimmune and neurodegenerative disease · early symptom of Parkinson's and Alzheimer's · causal treatment only for nasal causes: surgery or corticosteroids
+a Sweet, umami, bitter = GPCR → TRPM5. Salty, sour = ion channel. ✗ NOT sour GPCR, ✗ NOT umami channel.
+a Smell: Golf → cAMP → Na⁺/Ca²⁺ in → Cl⁻ out. ✗ NOT K⁺.
+l TRAP Ageusia is loss of taste; anosmia is loss of smell. Do not swap them.
+l TRAP Parosmia distorts a real smell; phantosmia is a smell with no odour present.
+
+## N9 Physiology of stress
+l stress the body's response, physical or psychological, to that stressor
+l 2 · resistance the body adapts and copes while the stressor continues; defences stay raised
+l 3 · exhaustion stress lasts too long, resources run out → disease appears here
+l system sympathetic nerves + adrenal medulla (SN + SAM, sympatho-adrenomedullary) HPA axis: hypothalamus → pituitary → adrenal cortex
+l chemical adrenaline (epinephrine) + noradrenaline cortisol
+l heart + vessels ↑ heart rate and force, ↑ cardiac output, ↑ BP; blood redirected to muscles
+l metabolism ↑ metabolic rate, ↑ blood glucose (liver and muscle glycolysis)
+a "rest" functions shut down for now: digestion suppressed, ↓ blood flow to the GI tract
+l zona fasciculata glucocorticoids: cortisol + androgens ACTH
+l zona reticularis (inner cortex) androgens (DHEAS) + glucocorticoids ACTH
+l medulla (inner) epinephrine, norepinephrine, dopamine = the fast SAM response preganglionic sympathetic fibres
+a 1 hypothalamus CRH, corticotropin-releasing hormone
+a 2 anterior pituitary ACTH, adrenocorticotropic hormone
+a 3 adrenal cortex CORTISOL, the main stress hormone
+l Negative feedback cortisol loops back to switch off CRH and ACTH → the response is self-limiting
+l metabolism raises blood glucose: anti-insulin, and "permits" glucagon and adrenaline to work · mobilises energy
+l immune system anti-inflammatory (the basis of steroid drugs) · with chronic stress it dysregulates immunity
+l Permissive cortisol does not raise BP or glucose much alone: it lets other hormones (catecholamines, glucagon) work fully
+l outcome resolves when the stressor is removed drives disease across many organ systems
+l ① Negative feedback cortisol loops back to the hypothalamus and pituitary → CRH and ACTH switch off → self-limiting
+l ② Hippocampus brake cortisol acts on the hippocampus, which signals the hypothalamus (PVN, paraventricular nucleus) to shut the HPA axis down · damage to this circuit → the response runs on too long
+a Acute stress: the sympathetic system is enhanced.
+a Acute stress DECREASES GI blood flow. ✗ NOT cardiac output, glucose, cortisol or adrenaline: all go up.
+a HPA order: CRH → ACTH → cortisol.
+l TRAP The adrenal cortex makes cortisol; the adrenal medulla makes adrenaline. Do not swap them.
+l TRAP Disease appears in the exhaustion stage, not in alarm.
+

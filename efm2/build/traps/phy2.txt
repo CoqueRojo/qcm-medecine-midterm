@@ -1,0 +1,150 @@
+@part dx
+@subs ren bio
+@who Pr A.T. Dinh-Xuan
+@papers Midterm 2025|Exam Jun 2023|Final (old paper)|Resit 2023|Class 2026
+@note A lot of repeats: about two questions out of three came in more than one paper. No official key was found.
+= What the kidney removes and what it keeps | R1 | pr01 pr02 pr17 pr07 pr06 pr27 | Out: urea, creatinine, uric acid. Kept: glucose, albumin, red cells.
+= Homeostasis: what the kidney controls | R1 | pr05 pr18 pr19 | Ions, osmolarity, volume, pressure, pH. Never PaCO2.
+= Role of ADH | R5b | pr04 pr25 pr26 pr00 | More water taken back in the COLLECTING duct.
+= Glucose: filtered, then all taken back | R5a | pr22 pr23 pr42 | SGLT with sodium, in the proximal tubule.
+= Substances that raise or lower the pressure | R4b | pr35 pr36 pr40 pr41 | Up: renin, angiotensin II, aldosterone, ADH. Down: ANP, ACE inhibitors.
+= Glomerular filtration, inulin | R3 | pr00 pr20 pr21 pr24 | 2 ml per second, 99 % taken back.
+= Nutrients and carbohydrates | B1 | pb08 pb09 pb11 pb13 pb16 | Macro, micro, and what we can digest.
+= Where each step makes ATP | B2b | pb10 pb12 pb15 | Glycolysis in the cytosol, the rest in the mitochondria.
+# ADH does the right thing by the wrong way
+> "ADH reduces the urine" is true. The end of the sentence is false.
+x pr00 "by inhibiting glomerular filtration" | ADH does not touch the filter. It takes water back.
+x pr04 "in the PCT" | In the COLLECTING duct, with aquaporins.
+x pr25 "potent vasodilator" | VasoCONSTRICTOR: its other name is vasopressin.
+x pr26 "secreted by the right atrium" | That is ANP. ADH comes from the posterior pituitary.
+! Read to the last word. The false part is after "by" or "in".
+~ R5b R3 R4b R5a : ADH|antidiuretic|aquaporin|collecting|proximal
+a finphy2R5b-02 finphy2R5b-03 aiphy2R4b-05
+# Low instead of high
+> The sentence on glucose is copied from the slide with one word changed.
+x pr22 "When blood glucose levels are low" | HIGH glucose passes the limit of the carriers and goes in the urine.
+n pr42 "low" | The same sentence in the old final. HIGH glucose gives sugar in the urine.
+! In a sentence with "when ... is low / high", put a real patient in it: a diabetic has HIGH sugar and sugar in the urine.
+~ R5a R3 R4a R4b R6 : low|high|increas|decreas|reduc
+a finphy2R5a-03 aiphy2R3-05 finphy2R4b-03
+# The lungs' work given to the kidney
+> PaCO2 is often in the list of what the kidney controls.
+x pr05 "PaCO₂" | The LUNGS control PaCO2.
+x pr19 "Partial pressure of CO2" | The same option, in the resit and in the old final.
+n pr43 "Secreting bicarbonate" | The kidney takes bicarbonate BACK and secretes H+.
+! CO2 = lungs. HCO3 and H+ = kidneys.
+~ R1 R6 : CO|bicarb|HCO|lung|acid
+a finphy2R6-01 aiphy2R6-03 finphy2R6-02
+# Removed or kept?
+> Glucose, albumin and red cells are offered with the waste.
+x pr01 "Glucose" | Filtered, but entirely taken back.
+x pr02 "Albumin" | Too big for the filter.
+x pr06 "Sodium" | NORMAL in the urine. This question asks what is abnormal.
+x pr07 "Glucose" | Never in the urine of a healthy person.
+! Two lists: normal in urine (urea, creatinine, uric acid, sodium), never normal (glucose, albumin, blood).
+~ R1 R3 R2 RX R5a : glucose|albumin|red blood|protein|sodium|urea
+a aiphy2R1-02 finphy2R1-01 aiphy2R5a-02 aiphy2R3-02
+# "The ONLY wrong answer"
+> In the old papers, the question asks for the false sentence. Three true ones wait for you.
+x pr21 "normal GFR is 2 mL/s" | TRUE, so it is not the answer here.
+x pr40 "ADH" | It raises the pressure. The only one that does nothing is inulin.
+x pr23 "Creatinine" | Not taken back at all. Entirely taken back = glucose.
+! Draw a circle around ONLY, WRONG, NOT. Then write T or F next to each option.
+~ R1 R2 R3 R4a R4b R5a R5b R6 B1 B2a B2b : only|not|never|always
+a finphy2R6-04 finphy2B2a-03 finphy2B3-04
+# Two lists crossed: up or down
+> The two questions come one after the other: first what lowers, then what raises. The same names, opposite answers.
+x pr35 "Angiotensin II" | It closes the vessels: it RAISES.
+x pr36 "ACE inhibitors" | They block angiotensin II: they LOWER.
+x pr41 "Inulin" | A sugar used to measure the GFR. It does nothing.
+! ANP and ACE inhibitors go down. All the others of the lesson go up.
+~ R4b R4a : renin|angiotensin|aldosterone|ANP|natriuretic|ACE|vasoconstr|vasodilat
+a aiphy2R4b-03 aiphy2R4b-01 finphy2R4b-03 aiphy2R4b-04
+# The step in the wrong place
+> Bioenergetics: the word looks like the right one, or the step is put in the wrong room of the cell.
+x pb10 "Glycogenesis" | It MAKES glycogen. Breaking glucose is glycoLYSIS.
+x pb12 "Glycolysis" | In the cytosol, not in the mitochondria.
+x pb12 "Production of pyruvic acid" | The end of glycolysis: cytosol too.
+x pb15 "outside the mitochondria" | Most ATP is made INSIDE.
+! Genesis = make, lysis = break. Cytosol = glycolysis only.
+~ B2a B2b B3 B4 B5a : glyco|cytosol|matrix|mitochond|genesis|lysis
+a aiphy2B2b-01 aiphy2B2b-04 aiphy2B2a-03 aiphy2B2a-05
+# The wrong family of nutrients
+> Vitamins with macronutrients, cellulose with what we digest, 17 with 38.
+x pb09 "Vitamins" | MICROnutrients.
+x pb13 "Cellulose" | We have no enzyme for it: it is fibre.
+x pb16 "Fatty acids is 17 kJ" | Fat = 38. Sugar and protein = 17.
+x pb08 "vitamin D" | Not from sugars.
+! Macro = carbohydrates, fats, proteins. Micro = vitamins and minerals.
+~ B1 B2a B3 B5a B5b : vitamin|cellulose|kJ|protein|fat|micro|macro
+a aiphy2B1-03 aiphy2B2a-01 aiphy2B2a-02 finphy2B1-02
+
+@part cov
+@subs neu mus
+@who Pr M. Covasa
+@papers Midterm 2025 (Covasa)|Last-session class quiz|Pain class quiz|Stress class quiz|Muscle class quiz 2025-26
+@note Always ONE right option. The midterm 2025-26 was written down by students, without a key. The paper of June 2023 is from another professor and is not used. No real question was found on vision, hearing, balance, taste and smell.
+= Action potential: which ion, which way | N2b | pc07 pc08 pc09 pc10 pc11 pc12 pc13 | Sodium comes in, potassium goes out.
+= Parts of the neuron | N2a | pc02 pc03 pc04 pc06 | Dendrites, axon hillock, axon, Golgi I.
+= Synapse: calcium and release | N3a | pc14 pc15 pc16 pc17 | Calcium comes in, the vesicle fuses, the transmitter is removed.
+= Pain fibres and receptors | N4 | pc18 pc19 pc20 pc21 | A-delta = first and fast. C = second and slow.
+= Stress: two systems | N9 | pc28 pc29 pc30 | Sympathetic at once, then CRH, ACTH, cortisol.
+= Muscle: structure and the signal | M1 | pc31 pc32 pc33 pc34 pc35 | From fascicle to sarcomere; acetylcholine opens the channel.
+# The right ion, going the wrong way
+> Four options, four ions, and for each one "in" or "out". One arrow is enough to be wrong.
+x pc07 "outflow of Na⁺" | Na+ comes IN.
+x pc07 "outflow of Ca²⁺" | Calcium always comes in, and mostly at the terminal.
+x pc08 "K⁺ leaves the cell, making the membrane less negative" | When K+ leaves, the membrane is MORE negative.
+x pc15 "Na⁺" | For the fusion of vesicles: calcium.
+! Outside is rich in Na+, Ca2+, Cl-. Inside is rich in K+. They go where there is less.
+~ N2a N2b N3a M3 : Na|K⁺|Ca|Cl|inflow|influx|efflux
+a aiphy2N2b-01 aiphy2N2a-05 aiphy2N3a-03 aiphy2N2b-04
+# The right effect, for a wrong reason
+> Two options begin with the same words. The end ("because ...") is different.
+x pc10 "because EK is reduced" | The amplitude falls because LESS Na+ COMES IN. EK does not change.
+x pc10 "keep the same amplitude" | All-or-none is true for one membrane, but here the membrane has changed.
+x pc35 "because the stimulus is occurring away" | A muscle fibre can fire everywhere: the action potential goes in all directions.
+! When two options begin the same way, hide the beginning and compare only the reasons.
+~ N2a N2b N3a N3b M2 M3 M4 M5 : because
+a aiphy2N2b-06 finphy2M4-05 finphy2M2-04 aiphy2M2-02
+# Graded or action potential
+> The words of one definition are used for the other.
+x pc09 "all-or-none" | That is the ACTION potential. A graded potential follows the size of the stimulus.
+x pc09 "self-propagating" | The action potential again. A graded one dies on the way.
+x pc12 "amplitude is divided by five" | The action potential is made again in each branch, at full size.
+x pc13 "Depolarisation results from a negative feedback" | Positive: Na+ opens more Na+ channels.
+! Graded: small, local, adds up. Action: full, travels, never adds up.
+~ N2b N3a N3b : graded|all-or-none|amplitude|propagat|summat|threshold
+a aiphy2N2b-09 aiphy2N2b-02 aiphy2N3b-01 aiphy2N2b-03
+# The job of the part next door
+> Each part of the neuron gets the job of another part.
+x pc06 "Protein synthesis" | The cell body. The hillock STARTS the action potential.
+x pc02 "carry impulses away" | The axon does. Dendrites bring signals IN.
+x pc04 "short axon in the cerebral cortex" | Golgi type II. Type I is long.
+x pc16 "simultaneous inputs from several neurons" | That is SPATIAL. Temporal = one neuron, fast.
+! Follow the signal: dendrite, body, hillock, axon, terminal. One job each.
+~ N1a N2a N3a N3b M1 : dendrit|axon|hillock|soma|cell body|spatial|temporal|golgi
+a aiphy2N2a-03 aiphy2N2a-01 aiphy2N2a-02 aiphy2N3a-04
+# An order mixed up
+> The right words are all there, but in the wrong order.
+x pc29 "ACTH, CRH, cortisol" | Hypothalamus CRH, pituitary ACTH, adrenal cortisol.
+x pc31 "Muscle fiber, fasciculus, myofibril" | Fascicle, fibre, myofibril, sarcomere: from big to small.
+x pc19 "C" | C = slow, SECOND pain. A-delta = fast, first pain.
+! Write the chain on paper before you read the four orders.
+~ N9 M1 N4 N5 N6 N1a M3 : , .*, |first|second|then|order
+a finphy2N9-02 aiphy2N4-02 finphy2M2-03 aiphy2N9-02
+# NOT, DECREASED: one word in the question
+> The question asks for the exception. Three options are true sentences.
+x pc03 "Mitochondria" | They ARE in the axon. What is missing is Nissl.
+x pc30 "Cortisol release" | It goes UP in stress. Down = the gut.
+x pc20 "Inhibits presynaptic Ca²⁺ influx" | True, but the two others are true too: "all of the above".
+! When you see "all of the above", check two options. If both are true, it is all.
+~ N1a N2a N3a N4 N9 M1 M2 M5 M6 : all of the above|not|decreas|except
+# Muscle: who does what
+> Acetylcholine, calcium, tropomyosin and the T-tubule exchange their jobs.
+x pc34 "Binds to the sarcoplasmic reticulum" | Acetylcholine stays OUTSIDE, on the end plate.
+x pc33 "release calcium" | The sarcoplasmic reticulum does. Tropomyosin covers the sites on actin.
+x pc32 "Sarcolemma" | The membrane. Between two Z lines = sarcomERE.
+! Chain: ACh, end plate, action potential, T-tubule, calcium, troponin, tropomyosin moves, myosin binds.
+~ M1 M2 M3 M4 : tropomyosin|troponin|calcium|acetylcholine|sarco|tubule|actin
+a aiphy2M3-05 aiphy2M1-05 finphy2M2-02 aiphy2M2-01

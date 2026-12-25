@@ -24,7 +24,7 @@ const news = p => p.$$eval('.tl-row a', l => l.filter(a => a.querySelector('.tl-
     ok(!d.cut.length && await wide(p) === 0, `${tag}: no name cut, the page does not slide sideways`, d.cut);
     await p.click('.tl-dock header a'); await p.waitForTimeout(400);
     const v = await p.evaluate(() => ({ n: document.querySelectorAll('.tl-t').length, say: [...document.querySelectorAll('.tl-t')].filter(a => a.querySelector('.tl-m svg') && a.querySelector('.tl-w>span')).length, news: document.querySelectorAll('.tl-new li').length }));
-    ok(v.n === 15 && v.say === 15 && v.news >= 5 && await wide(p) === 0, `${tag}: #/tools shows the 15 tools, each with its picture and its sentence, and what is new`, JSON.stringify(v));
+    ok(v.n === 16 && v.say === 16 && v.news >= 5 && await wide(p) === 0, `${tag}: #/tools shows the 16 tools, each with its picture and its sentence, and what is new`, JSON.stringify(v));
     if (/phone/.test(tag)) {
       ok(await p.getAttribute('#tabbar [data-tab="tools"]', 'aria-current') === 'page', `${tag}: Tools is a button of the bar below`);
       await go(p, '#/'); await p.click('#tabbar [data-tab="tools"]'); await p.waitForTimeout(300); ok(await p.isVisible('.tlp'), `${tag}: it opens the page`);

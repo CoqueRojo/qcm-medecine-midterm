@@ -13,6 +13,7 @@
 .tl-m .tt{stroke:#b5cfdf;stroke-width:5}.tl-m .wt{stroke:#fff;stroke-width:8}.tl-m .pt{stroke:#1278ac;stroke-width:8}.tl-m .yt{stroke:#f0b400;stroke-width:3.5}.tl-m .ry{stroke:#ffd23f;stroke-width:4}
 .tl-m text{fill:#0f2233;font:800 17px var(--sans);text-anchor:middle}
 .tl-m .sm{font:600 9.5px var(--sans)}
+.tl-m .tr{font:800 12px var(--sans);letter-spacing:.04em}
 .tl-m .onP{fill:#fff}.tl-m .onY{fill:#1a1a1a}
 [data-theme=dark] .tl-m{background:#1b3345}
 [data-theme=dark] .tl-m .w{fill:#dfeaf2}[data-theme=dark] .tl-m .wt{stroke:#3a5568}[data-theme=dark] .tl-m .t{fill:#7f9db0}[data-theme=dark] .tl-m .tt{stroke:#54758a}

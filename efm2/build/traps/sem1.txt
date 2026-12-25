@@ -1,0 +1,212 @@
+@part res
+@who Pr N. Zaghba
+@papers Zaghba final|Final 2025
+@note No official key was found: the answers were checked on the slides. The Final 2025 has no name on it, but it repeats Pr Zaghba's own questions.
+= Cough: acute or chronic | R1a | sz02 sz03 | Acute (under 3 weeks) = pneumonia, asthma attack, pneumothorax, embolism. Chronic (over 8 weeks) = chronic bronchitis, bronchiectasis.
+= Vomica | R1a | sz04 | Sudden, during a cough, a lot of pus through the mouth.
+= Causes sorted by organ | R1b | sz05 sz06 | Bronchopulmonary, cardiovascular, ENT: know which list each cause belongs to.
+= Percussion: dull or hyperresonant | R2b | sz09 sz10 | Water and solid lung are dull. Air is hyperresonant.
+= Air or solid lung: the four signs | R3a | sz12 sz14 | Inspection, touch, percussion, listening, for pneumothorax and for consolidation.
+= What a thoracentesis is for | R3a | sz11 | Confirm the fluid, look at it, send it to the lab.
+# The same options, the opposite question
+> The four options stay, only one word of the question changes: dullness becomes hyperresonance, air becomes consolidation. If you learned the answer by heart, you tick the old one.
+x sz09 "Pneumothorax" | Air is hyperresonant. Dullness means water (pleurisy) or solid lung (condensation).
+x sz10 "Pleurisy" | Fluid is dull. Hyperresonance means air: emphysema, pneumothorax.
+x sz12 "Increased tactile fremitus" | Air stops the vibration: fremitus is DEcreased. It increases in consolidation.
+! Before the options, write in your head: air, water or solid? Then answer the four signs yourself.
+~ R2b R3a R3b : dull|resonan|fremitus|breath sounds
+a aisem1R3b-01 aisem1R3b-05 aisem1R2b-07 aisem1R3a-09
+# A real cause, but of another organ
+> The question asks for bronchial or bronchopulmonary causes. The wrong options do cause the symptom, but they come from the heart or from the nose.
+x sz05 "Valvulopathies" | It does give haemoptysis, but it is a cardiovascular cause.
+x sz06 "Pulmonary embolism" | It does give acute dyspnoea, but it is a vessel, not a bronchus.
+x sz05 "Rhinosinusitis" | Blood from above the glottis is not a haemoptysis.
+! Underline the organ in the question. A true cause of the wrong organ is a wrong answer.
+~ R1b R1a : embol|oedema|valv|heart|sinus|cardi|reflux
+a aisem1R1b-17 aisem1R1b-13 aisem1R1b-10 aisem1R1b-19
+# Acute mixed with chronic
+> Two chronic diseases of the bronchi are placed in the list of acute coughs.
+x sz02 "Bronchiectasis" | Chronic cough, more than 8 weeks.
+x sz03 "Chronic bronchitis" | The word chronic is in the name. Only an exacerbation is acute.
+! Look for the words exacerbation, sudden, attack. Without them, bronchitis and bronchiectasis are chronic.
+~ R1a R1b R3b : chronic|bronchiect|acute|week
+a aisem1R1a-04 aisem1R1a-08 aisem1R1a-17 aisem1R3b-12
+# Three words that look like "something comes out of the mouth"
+> Vomica, haemoptysis, haematemesis and gingivorrhagia are offered together. One detail decides: pus or blood, cough or vomiting.
+x sz04 "Haemoptysis" | Haemoptysis is blood with a cough. Here it is pus.
+x sz04 "Haematemesis" | Haematemesis is vomited blood, from the digestive tract.
+! Ask two things: what is it (pus, blood) and how does it come (cough, vomiting)?
+~ R1a R1b : vomica|h(a)?ematemesis|h(a)?emoptysis|sputum|epistaxis
+a aisem1R1a-19 aisem1R1b-02 aisem1R1a-20
+# A disease or a neighbour sign placed among the signs
+> The question asks for signs. Some options are a disease, or the sign of another syndrome of the same lecture.
+x sz07 "Digital clubbing" | It belongs to Pierre Marie's osteoarthropathy. Horner = ptosis, miosis, enophthalmos.
+x sz07 "Pleurisy" | A disease, not a sign.
+x sz15 "Sputum" | The early stage of the SVC syndrome is in the head: dizziness, tinnitus, headache.
+x sz08 "Chest pain" | True for many chest diseases, not on the list of this syndrome.
+! Say the list of the slide before you read the options, then tick only what is on it.
+~ R2a R3c R3b : clubbing|ptosis|miosis|oedema|tinnitus|flush|enophthalm|pain|fever
+a aisem1R3c-10 aisem1R3c-03 aisem1R3c-05 aisem1R2a-12
+# The job of another exam
+> For each exam, the wrong options are the jobs of the exam just before or just after it in the lecture.
+x sz11 "Show pleural opacity" | That is the chest X-ray.
+x sz11 "Confirm the etiology" | On the slides, the etiology is given by pleural biopsy and thoracoscopy. ⚠ Doubtful: one student's copy ticks it.
+! One exam, one job: X-ray shows, needle confirms the fluid, biopsy names the cause.
+~ R3a R3b R3c : biopsy|x-ray|CT|thoracoscop|puncture|thoracentesis|radiograph
+a aisem1R3a-05 aisem1R3b-13
+
+@part car
+@who Pr A.T. Dinh-Xuan
+@papers Midterm Dec 2022|Exam Jan 2023 cardio-respi|Resit 2023|Midterm 2025
+@note No official key was found: the answers were checked on the slides. No past paper asks about angina (C4). In the old papers, all four options could be right; this year's exams have one to three.
+= Isolated left or isolated right heart failure | C2 | sc11 sc12 sc17 sc18 | Left = the lungs. Right = the body (liver, spleen, ascites, legs, jugular veins).
+= What must be looked for at observation | C1 | sc02 sc03 sc09 | Jugular veins, xanthelasma, Osler nodes, Roth's spots.
+= Endocarditis signs | C1 | sc05 sc08 sc10 | Osler, Janeway, splinter haemorrhages, Roth's spots.
+= Causes of each heart failure | C3 | sc15 sc19 | Left: hypertension, aortic and mitral valves. Right: lungs, pulmonary hypertension, left heart failure.
+= Valves and murmurs | C6 | sc21 sc22 | Stenosis = does not open. Insufficiency = does not close. Know the phase of the four murmurs.
+= Acute pulmonary oedema | C2 | sc13 sc14 sc16 | Orthopnoea, night dyspnoea, frothy or bloody sputum, anxiety.
+# The signs of the other side
+> The word "isolated" is the key of the question. Half of the options belong to the other ventricle.
+x sc11 "Enlarged liver and spleen" | Right heart failure. An isolated left failure stays in the lungs.
+x sc12 "Dependent oedema" | Right heart failure too: the blood waits in the legs.
+x sc17 "Pulmonary oedema" | Left heart failure. The right ventricle sends LESS blood to the lungs.
+! Left = Lungs. Right = the Rest of the body. If the question says biventricular, take both.
+~ C2 C3 : liver|spleen|ascites|oedema|crackl|jugular|leg
+a aisem1C3-11 aisem1C2-12 aisem1C3-18 aisem1C3-13 aisem1C3-09 aisem1C2-14
+# A true cause, on the wrong side or too weak
+> The causes of left and right failure are exchanged, or one small word makes the cause too weak.
+x sc15 "Chronic hypoxic lung disease" | It loads the RIGHT ventricle.
+x sc19 "Mild systemic hypertension" | Mild and systemic: twice wrong. Severe PULMONARY hypertension is a cause.
+x sc16 "Drug toxicity" | It can give a pulmonary oedema, but the question says "due to cardiovascular diseases".
+! Read the adjective (mild, severe, long-standing) and the side before the disease.
+~ C2 C3 : mild|lung|pulmonary hypertension|systemic|toxic|valve
+a aisem1C3-01 aisem1C3-15 aisem1C3-05
+# Symptom or sign?
+> "Signs that must be sought" means what YOU look for on the patient. What the patient feels or tells you is not in the answer.
+x sc02 "Dyspnoea" | A symptom: the patient tells you. ⚠ Two papers have this doubt, no key.
+x sc09 "Chronic cough" | A symptom, and a respiratory one.
+! Sought = seen or touched: neck veins, eyelids, fingers.
+~ C1 : dyspnoea|cough|tachycardia|symptom|fatigue|pain
+# Painful or painless, skin or eye
+> The signs of endocarditis come together. The question asks the one detail that separates them.
+x sc08 "Janeway lesions" | Janeway is painless. Osler hurts (O for "Ouch").
+x sc10 "A dermatologic sign" | Roth's spots are in the retina, not on the skin.
+x sc05 "Xanthelasmas" | Cholesterol, not infection.
+! Learn each sign with two words: where, and painful or not.
+~ C1 : painless|painful|janeway|osler|roth|retina|palm|skin
+a aisem1C1-06 aisem1C1-07 aisem1C1-15
+# Never, always, both
+> One strong word turns a true sentence into a false one.
+x sc20 "never causes clotting" | Atrial fibrillation DOES make clots, and they can go to the brain.
+x sc06 "both right and left" | The jugular vein is looked at on the RIGHT side only.
+x sc01 "bare arm is not mandatory" | The arm must be bare.
+! When you see never, always, only, both: look for one exception. It is often on the slide.
+~ C1 C5 C6 C4 : never|always|only|both|all |not (needed|necessary|mandatory)
+a finsem1C5-05 aisem1C4-01 finsem1C4-05 aisem1C4-07
+# Valves: definitions and murmurs exchanged
+> Two definitions are exchanged, or the murmur is put in the wrong phase. The question on murmurs came in three papers, with its four sentences true.
+x sc21 "An incompetent" | Narrowed and does not open = STENOTIC.
+x sc21 "A stenotic valve" | Does not close and leaks = INCOMPETENT.
+! The mitral valve is open in diastole: a narrow mitral valve is heard in diastole, a leaking one in systole. The aortic valve is the opposite.
+~ C6 : systol|diastol|stenosis|insufficiency|regurgit
+a finsem1C6-01 finsem1C6-04 finsem1C6-02
+
+@part end
+@who Pr I. Hristov
+@papers Midterm 2025|Class 2026
+@note Only 12 questions: the midterm 2025-26, written down by students without a key, and two cases asked in class. The papers of 2022-23 are from another teacher and are not used here.
+= Type 1 diabetes and the criteria of diabetes | E6a | me16 me17 me19 | 1.26 g/l fasting twice, 2 g/l after glucose, HbA1c 6.5 %.
+= Acromegaly | E1a | me18 se02 | Face, hands and feet grow; GH excess in an adult.
+= Low or high function of the same gland | E2 | me13 me15 se24 | Parathyroid and thyroid: know both lists of signs.
+= Adrenal gland | E4b | me12 me14 | Addison = not enough cortisol. Phaeochromocytoma = attacks of hypertension.
+# The opposite disease of the same gland
+> The wrong option is a true sign, but of the disease where the hormone goes the other way.
+x me13 "Tetanic crisis" | Tetany = LOW calcium = HYPOparathyroidism.
+x me15 "Dry skin" | Hypothyroidism. In hyperthyroidism the skin is hot and moist.
+x me12 "excess cortisol" | That is Cushing. Addison = not enough.
+! For each gland, say the two lists: too much, not enough. Every sign goes in one list only.
+~ E3 E2 E4b E4a : tetan|dry|cortisol|weight gain|cold|bradycard|hypocalc|constipat|low TSH
+a aisem1E2-05 aisem1E3-04 aisem1E4a-03 aisem1E2-12
+# The typical sign of another gland
+> The options go round all the lectures: each wrong one is the star sign of another chapter.
+x me18 "moon face" | Cushing.
+x me14 "Pituitary adenoma" | Phaeochromocytoma is in the adrenal medulla.
+x me20 "Exophthalmos" | Graves' disease.
+x me17 "Hyperpigmentation" | Addison's disease.
+x me11 "Xanthelasma" | Cholesterol, taught in the same lecture as uric acid.
+! Give a name to each wrong option: "this one is Cushing, this one is Graves". If you can name it, it is out.
+~ E1a E2 E4a E6a E7 E5 : moon|striae|exophthalm|pigment|xanth|goitre|acromeg|galactorr|gyn(a)?ecomast
+a aisem1E1a-08 aisem1E2-09 aisem1E1a-04 aisem1E1a-02
+# ACTH and cortisol, TSH and T4: both arrows
+> The option gives two hormones, and one arrow (or both) is turned.
+x me12 "low ACTH and high cortisol" | Addison is the exact opposite: HIGH ACTH, LOW cortisol.
+x me18 "TSH is high and FT4 is low" | That is primary hypothyroidism, nothing to do with acromegaly.
+! Draw it: when the gland is broken, its hormone goes down and the pituitary shouts (ACTH or TSH up).
+~ E4a E4b E1b E2 : ACTH|TSH|low|high
+a aisem1E4b-04 aisem1E4a-06 aisem1E2-07 aisem1E1b-11 finsem1E4b-01
+# The other line of the diabetes table
+> Everything is about diabetes, but one option comes from the next line or the next column of the table: another test, another type.
+x me19 "140 mg/dl" | 1.40 g/l is the normal limit two hours after glucose. It is not a criterion of diabetes.
+x me16 "usually obese" | Type 2. Type 1 is young and thin, and starts suddenly.
+! Three numbers only: 1.26 fasting (two samples), 2 after glucose or at random with symptoms, 6.5 % for HbA1c. Then the table type 1 / type 2, line by line: age, weight, start, ketones.
+~ E6a : \d|obes|overweight|slow|progressive|insulin resist|family|ketos
+a aisem1E6a-02 aisem1E6a-03 aisem1E6a-07 aisem1E6a-10
+
+# The same excess, another age
+> The class case describes an adult. Gigantism has the same hormone, but in a child.
+x se02 "Gigantism" | GH excess BEFORE the end of growth. At 40 it is acromegaly.
+x se24 "Graves disease" | A goitre too, but with the signs of hyperthyroidism. Here everything is slow: Hashimoto.
+! In a case, read the age first, then "fast or slow?".
+~ E1a E2 E5 : gigant|graves|hashimoto|quervain|child|adult
+a aisem1E2-16 aisem1E1a-12 aisem1E2-14
+
+@part dig
+@who Pr Bahlaoui · Pr Khannoussi · Pr Taymi
+@papers Midterm 2025|Class 2026
+@note The midterm 2025-26 was written down by students, without a key; the rest are the quizzes of the lectures. The papers of 2022-23 are from another professor ("all true EXCEPT" questions) and are not used here.
+= Jaundice: clinical, and bilirubin | G9 | sd21 sd22 sd24 sd25 sd27 | You SEE it. The cause of the colour is total bilirubin.
+= Ascites | G11 | sd36 sd37 sd38 sd39 | Dull flanks that move, fluid wave; cirrhosis first.
+= Hepatomegaly | G10 | sd29 sd31 sd32 | A big liver, found with your hands.
+= Definitions of the symptoms | G4 | sd08 sd16 sd18 sd24 sd29 sd37 | Each lecture starts with a definition, and it is asked.
+= GERD and dysphagia | G2 | sd03 sd05 | Alarm signs, and solid or liquid food.
+# Always, only, excludes, systematically
+> One strong word makes a good sentence false.
+x sd15 "always benign" | Often benign, not always: think of dehydration.
+x sd22 "conjugated bilirubin only" | Conjugated or not: TOTAL bilirubin.
+x sd03 "excludes GERD definitely" | The endoscopy is often normal in GERD.
+x sd15 "systematically required" | Only when there are red flags.
+! Circle always, only, never, excludes, definitely, systematically. The slide almost never speaks like that.
+~ G2 G3 G5 G6a G6b G7 G9 G11 G8 : always|only|never|exclude|systematic|definite|all patients|every
+a aisem1G2-06 aisem1G9-01 aisem1G6b-02 finsem1G6a-04 aisem1G5-03
+# "We need a test", when your eyes and hands are enough
+> For jaundice and for a big liver, the answer is: the diagnosis is clinical.
+x sd21 "Lab tests are necessary" | You see the yellow eyes. The lab looks for the CAUSE.
+x sd21 "Abdominal ultrasound is mandatory" | It comes after, when an obstruction is suspected.
+x sd32 "Abdominal CT" | The liver is felt and measured by percussion. ⚠ Quiz without a key.
+! Ask: is the question about the SIGN or about its CAUSE? The sign is clinical, the cause needs tests.
+~ G9 G10 G11 G1 G2 : ultrasound|CT|lab|blood test|endoscopy|scan|biopsy
+a aisem1G9-06 finsem1G1-01
+# Four close words, definitions exchanged
+> Nausea, vomiting, regurgitation, retching: the definitions are right, but not in front of the right word.
+x sd08 "Nausea is an effortless passive return" | That is regurgitation. Nausea is only a feeling.
+x sd08 "Retching is the expulsion" | Retching = the effort WITHOUT anything coming out.
+x sd29 "Viral hepatitis" | A cause, not the definition.
+! Cover the first word of each option and name it yourself from the definition.
+~ G4 G5 G7 G8 G6a : regurgit|nausea|retching|melena|melaena|h(a)?ematochezia|tenesmus|definition
+a aisem1G5-02
+# The other type of the same disease
+> Two types, two lists, and the options cross them.
+x sd18 "Slow bowel movement" | Slow-transit constipation. Outlet = the stool is there but cannot come out.
+x sd05 "behind the sternum" | Oesophageal dysphagia. Oropharyngeal = trouble at the start of swallowing.
+x sd05 "visible tumour" | Mechanical dysphagia. Functional (motor) = nothing to see.
+! Solids first then liquids = something blocks. Both from the start = the muscle.
+~ G3 G8 G6b G6a G9 : slow|outlet|motor|mechanical|oropharyng|oesophageal|secretory|osmotic|conjugated|transit
+a aisem1G3-03 aisem1G8-02 finsem1G6b-01 finsem1G3-01 finsem1G6a-02
+# The sign turned upside down
+> The sign exists, but the option says the contrary.
+x sd36 "retracted umbilicus" | The belly is full: the umbilicus is pushed OUT.
+x sd36 "Tympanic percussion over both flanks" | Water goes down: the flanks are DULL, the middle is tympanic.
+x sd37 "a normal fluid" | Abnormal, by definition.
+! Make the drawing: water at the bottom, air on top. Then read the options.
+~ G11 G10 G1 G9 : tympan|retract|dull|flat|normal|pale|dark
+a aisem1G11-04 aisem1G11-01 aisem1G1-06 aisem1G9-03

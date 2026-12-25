@@ -21,6 +21,7 @@ window.EFM2TOOLS = (() => {
     patient: () => svg('<path class="p" d="M10 76c0-17 10-25 24-25s24 8 24 25z"/><circle class="s" cx="34" cy="35" r="14"/><path class="p" d="M19.5 33c0-11 6.5-16 14.5-16s14.5 5 14.5 16c-6-1-9-4-11-7-4 4-11 6.5-18 7z"/><path class="w" d="M62 12h42a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H70l-11 8 3-10a7 7 0 0 1-6-5V19a7 7 0 0 1 6-7z"/>' + r('t', 65, 21, 36, 4, 2) + r('t', 65, 29, 30, 4, 2) + r('t', 65, 37, 18, 4, 2)),
     mix: () => svg(r('w', 10, 11, 47, 62, 6) + r('w', 63, 11, 47, 62, 6) + '<path class="p" d="M16 11h35a6 6 0 0 1 6 6v8H10v-8a6 6 0 0 1 6-6z"/><path class="y" d="M69 11h35a6 6 0 0 1 6 6v8H63v-8a6 6 0 0 1 6-6z"/>' + [34, 47, 60].map((y, i) => r('t', 17, y, [26, 20, 28][i], 4, 2) + r('t', 77, y, [26, 22, 17][i], 4, 2)).join('') + '<circle class="i" cx="60" cy="49" r="12"/><path class="tc" d="M54.5 46.3h11m-11 5.4h11m-2.5-9.2l-6 13"/>'),
     duel: () => svg(r('p', 26, 40, 30, 34, 5) + r('y', 64, 50, 30, 24, 5) + '<circle class="p" cx="41" cy="22" r="11"/><circle class="y" cx="79" cy="32" r="11"/><text class="onP" x="41" y="62">17</text><text class="onY" x="79" y="67">14</text>'),
+    traps: () => svg(r('w', 12, 11, 96, 62, 6) + r('t', 21, 21, 62, 5, 2.5) + r('y', 21, 32, 56, 19, 5) + '<text class="onY tr" x="49" y="45.5">EXCEPT</text>' + r('t', 82, 39, 17, 5, 2.5) + r('t', 21, 58, 48, 5, 2.5)),
     radar: () => svg([[88, 'y'], [66, 'p'], [47, 'p'], [30, 'p']].map(([w, c], i) => r(c, 16, 13 + i * 16, w, 10, 3)).join('')),
     eve: () => svg('<circle class="y" cx="60" cy="38" r="16"/><path class="yt" d="M60 9v6M36 38h-6m60 0h-6M41 19l4 4m34-4l-4 4"/>' + r('w', 24, 40, 72, 50, 6) + r('t', 34, 50, 40, 4, 2) + r('t', 34, 59, 52, 4, 2) + r('t', 34, 68, 32, 4, 2)),
     cards: () => svg(`<g transform="rotate(-9 60 42)">${r('p', 25, 20, 62, 44, 6)}</g><g transform="rotate(5 60 42)">${r('w', 30, 20, 62, 44, 6)}${r('t', 41, 34, 40, 4, 2)}${r('t', 46, 44, 30, 4, 2)}</g>`),
@@ -43,6 +44,7 @@ window.EFM2TOOLS = (() => {
     lab: ['see', 'The figures of the lectures with their labels hidden: put the names back.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
     photos: ['see', 'Real photos, X-rays and ECGs to describe, then check.', '2026-12-21', () => X.modMeta('sem1').title],
     mix: ['see', 'What looks alike, side by side in small tables, then a short quiz.', '2026-12-22', () => many(all(X.mix), 'table')],
+    traps: ['exam', 'How each professor writes the questions, and the wordings that catch people.', '2026-12-25', () => ''],
     radar: ['exam', 'The chapters that come back most often in the past papers.', '', () => ''],
     eve: ['exam', 'What to know and the traps of each chapter, to read just before the exam.', '2026-12-21', () => ''],
     mark: ['exam', 'Your likely mark in each exam if it was today.', '2026-12-21', () => ''],
@@ -55,6 +57,9 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-25', '#/traps', "The professor's traps: how each professor asks, with real questions"],
+    ['2026-12-25', '#/s3', 'Essentials: a button in each course summary that keeps only the lines that come up in the exam'],
+    ['2026-12-25', '#/s3', '25 real questions of the midterm 2025-26: History of Medicine and Endocrine Semiology'],
     ['2026-12-25', '#/quick', 'Report a mistake: a button on every question, to say what is wrong in it'],
     ['2026-12-25', '#/videos', 'Short videos: one for each big chapter, now in every module'],
     ['2026-12-25', '#/final', 'Final exam training: the questions are balanced between all the chapters of the exam'],
@@ -93,8 +98,8 @@ window.EFM2TOOLS = (() => {
     const line = ([d, h, t]) => `<li><time datetime="${d}">${X.fmtDM(at(d) + 432e5)}</time><a href="${h}">${X.esc(t)}</a></li>`;
     $('#app').innerHTML = `<div class="tlp"><header class="phead"><h1>Tools</h1><p>Everything you can train with on this site, beside the chapters.</p></header>
       <div class="tl-g">${GROUPS.map(([g, t], i) => `<section aria-labelledby="tl-${g}"><h2 id="tl-${g}">${t}</h2><div class="tl-l">${l.filter(p => T[p.id] && T[p.id][0] === g).concat(i ? [] : old).map(tile).join('')}</div></section>`).join('')}</div>
-      <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 5).map(line).join('')}</ul>
-        <details><summary>Before that</summary><ul>${NEWS.slice(5).map(line).join('')}</ul></details></section></div>`;
+      <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 8).map(line).join('')}</ul>
+        <details><summary>Before that</summary><ul>${NEWS.slice(8).map(line).join('')}</ul></details></section></div>`;
   }
   return { init(x) { X = x; }, dock, view, opened, _t: { T, NEWS, DOCK, PIC } };
 })();
