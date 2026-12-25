@@ -29,6 +29,16 @@ anat3-neuro-N9	dfd240c7	2	The blood supply of the brain	anat3-neuro-N9
 anat3-neuro-N10	8c93a941	2	The motor pathways	anat3-neuro-N10 anat3-neuro-N10a anat3-neuro-N10b
 anat3-neuro-N11	8f76e992	2	The sensory pathways	anat3-neuro-N11
 anat3-neuro-N12	edb4c981	2	The peripheral nerves	anat3-neuro-N12
+bioc-bc-C1	1445ff1e	1	A wrong result, before the machine	bioc-bc-C1
+bioc-bc-C2	ea006bd9	1	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
+bioc-bc-C3	1f1a5c3b	1	Adrenaline: the hormone of the lion	bioc-bc-C3
+bioc-bc-C4	f68ae6a8	1	Insulin: the hormone that stores	bioc-bc-C4
+bioc-bc-C5	9d16a00c	1	Steroid hormones: one cholesterol, many jobs	bioc-bc-C5 bioc-bc-C5a bioc-bc-C5b
+bioc-bc-C7	1072af0b	1	The liver: read three stories in the blood	bioc-bc-C7
+bioc-bc-C8	97470af7	1	The kidney: is the filter working?	bioc-bc-C8
+bioc-bc-C10	40e88556	1	The heart: which marker, and when?	bioc-bc-C10
+bioc-bc-C11	154ed120	1	Calcium: three hormones, three organs	bioc-bc-C11
+bioc-bc-C13	48814280	1	Water and salts: where does the water go?	bioc-bc-C13
 phy2-bio-B1	3c334f0b	1	Food, energy and the ATP coin	phy2-bio-B1
 phy2-bio-B2	5e0e78b4	2	From one glucose to 32 ATP	phy2-bio-B2 phy2-bio-B2a phy2-bio-B2b
 phy2-bio-B3	d06d9f90	2	Fat, and its four trucks	phy2-bio-B3
