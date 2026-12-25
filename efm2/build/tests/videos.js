@@ -49,6 +49,12 @@ const shots = process.argv[2];
     check(n + ': a tap on a picture opens its video on top, playing', await p.evaluate(() => { const v = document.querySelector('#vbig video'); return /anat3-ent-E6/.test(v.src) && scrollY === 0 && (!v.paused || !v.canPlayType('video/mp4; codecs="avc1.64002a"')) && document.querySelectorAll('.vc.on').length === 1; }));
     check(n + ': then the course, the questions, the next video', JSON.stringify(await p.$$eval('.vlk a', l => l.map(a => a.getAttribute('href')))) === JSON.stringify(['#/s3/anat3/ent/summary/E6', '#/s3/anat3/ent/exam/E6', '#/videos/anat3/ent/E7']), JSON.stringify(await p.$$eval('.vlk a', l => l.map(a => a.getAttribute('href')))));
     if (shots) await p.screenshot({ path: `${shots}/vid1-${n.replace(/ /g, '_')}.png` });
+    // a chapter named by a letter (Vital Functions A) has one video for its parts A1 ... A6; First Aid has one per chapter
+    await p.goto(URL + '#/videos/vf'); await p.waitForTimeout(600);
+    check(n + ': 15 videos for Vital Functions and First Aid', await p.evaluate(() => document.querySelectorAll('.vc').length === 15 && document.documentElement.scrollWidth <= document.documentElement.clientWidth), await p.evaluate(() => document.querySelectorAll('.vc').length));
+    if (shots) await p.screenshot({ path: `${shots}/vidvf-${n.replace(/ /g, '_')}.png` });
+    await p.goto(URL + '#/s3/vf/vf/summary/A3'); await p.waitForFunction(() => /vf-vf-A\.mp4/.test((document.querySelector('#w video') || {}).src), null, { timeout: 5000 }).catch(() => {});
+    check(n + ': the video of chapter A on its part A3', /^clips\/vf-vf-A\.mp4\?v=/.test(await p.getAttribute('#w video', 'src') || ''));
     await p.goto(URL + '#/s3/anat3/neuro/summary/N2b'); await p.waitForFunction(() => /anat3-neuro-N2/.test((document.querySelector('#w video') || {}).src));
     if (shots) { await p.evaluate(() => document.getElementById('w').scrollIntoView()); await p.waitForTimeout(200); await p.screenshot({ path: `${shots}/clip-${n.replace(/ /g, '_')}.png` }); }
     await p.goto(URL + '#/s3/anat3/neuro/exam/N1'); await p.waitForTimeout(600);

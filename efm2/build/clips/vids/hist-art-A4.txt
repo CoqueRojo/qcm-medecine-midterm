@@ -1,0 +1,43 @@
+!title: Emotional intelligence
+!sub: Art and Medicine
+!ac: #9d174d
+@open img/h/anger.png c=0,0,1,1
+All you care about is money! >> T "All you care about is *money*!"
+You slept three hours. You want to shout back. >> T You want to *shout* back
+What do you do now? >> T TITLE
+@big | What is it?
+It is not to be always calm, or always nice. >> T@"calm" ✗ NOT always *calm*
+It is to choose your answer. And not to explode. >> T@"choose" *Choose* your answer | do not just react
+@list | The STOP tool
+S. Stop. T. Take a breath. >> +@"Stop" *S*top && +@"breath" *T*ake a breath
+O. Observe. P. Proceed. >> +@"Observe" *O*bserve && +@"Proceed" *P*roceed
+Then you say, I understand that you are very worried. >> +@"worried" "You are very *worried*…"
+@fig img/h/social.png w | One: know yourself
+Four social styles. Which one are you? >> F
+Two questions make this map. How much do you push? How much do you show? >> F
+There is no best one. >> F
+@fig img/h/dk.png w | The trap of the beginner
+You read one page. You know everything! >> F && O@"everything" .28,.385,.035,.05
+You read the book. You know nothing! >> F && O@"nothing" .525,.665,.035,.042
+The less we know, the more we may think we know. Dunning and Kruger. >> F
+@big | Two and three
+Two. Regulate. Feel it, but do not let it drive. >> T@"Regulate" *Regulation* | feel, but stay the driver
+Three. Motivation. You can lose hope. Then you find the meaning again. >> T@"Motivation" *Motivation* | find the meaning again
+@list | Four: empathy has three sides
+I understand you. Cognitive. >> +@"understand" *Cognitive* | I understand
+I feel with you. Emotional. >> +@"feel" *Emotional* | I feel
+And I show it. Behavioural. >> +@"show" *Behavioural* | I show it
+@list | Five: talk without a fight
+I see that you are late. >> +@"see" *Observation* | you are late
+I feel worried. >> +@"worried" *Feeling* | I am worried
+I need to count on you. >> +@"need" *Need* | to count on you
+Can you call me next time? >> +@"call" *Request* | can you call me?
+@big | Its name
+Nonviolent communication. Marshall Rosenberg. >> T@"Rosenberg" *Nonviolent Communication* | Marshall Rosenberg
+@quiz
+In {STOP|stop}, what is the O? >> ? *STOP*: what is the *O*?
+Observe. And P is proceed. >> = *Observe*. P = proceed
+@recap
+Keep three things. Stop, breathe, observe, proceed. >> +@"breathe" *STOP*: stop, breath, observe, proceed
+Self, regulation, motivation, empathy, relations. >> + *5*: self, regulation, motivation, empathy, relations
+Observation, feeling, need, request. >> + *NVC*: observation, feeling, need, request

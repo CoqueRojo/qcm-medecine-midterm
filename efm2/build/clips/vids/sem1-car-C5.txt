@@ -1,0 +1,32 @@
+!title: Atrial fibrillation: the heart that trembles
+!sub: Semiology 1 · Cardiology
+!ac: #be123c
+@open ef/sum/img/car/car-c5-sl2.png c=0,0,.66,1
+A woman feels nothing. No pain, nothing at all. >> T She feels *nothing*
+One morning, half of her body does not move. A stroke. >> T One morning: a *stroke*
+And it came from her heart. >> T TITLE
+@fig ef/sum/img/car/car-p56-38.png | The normal road
+Every beat starts here. The sinus node. The boss. >> F && O@"starts" .185,.19,.07,.07 && N@"sinus" 1. *Sinus node*: the boss
+Then the {AV|A V} node, the bundle of His, and the Purkinje fibres. >> F && O@"A V" .425,.435,.06,.06 && N@"A V" 2. *AV node* && N@"His" 3. *His*, then *Purkinje*
+@fig ef/sum/img/car/car-p56-39.png w | The normal drawing
+{P|P}. The atria receive the electricity. >> F && O@"P" .175,.52,.06,.17
+{QRS|Q R S}. The ventricles. Less than twelve hundredths of a second. >> F && O@"Q R S" .32,.42,.08,.42
+@fig ef/sum/img/car/car-c5-sl1.png c=0,0,1,.96 cut w | Now, the storm
+On the right, there is no boss any more. Electricity turns everywhere. The atria do not beat. They tremble. >> F && O@"everywhere" .79,.32,.14,.24
+Look at the {ECG|E C G}. No {P|P} wave. And the beats are never regular. Remember this. >> F && O@"beats" .755,.82,.22,.13
+@fig ef/sum/img/car/car-c5-sl2.png | Why is it dangerous?
+The blood does not move well. In this small corner, the left atrial appendage, it sleeps. >> F && O@"corner" .53,.4,.1,.09 && N@"sleeps" Blood *sleeps* in the left appendage
+And blood that sleeps makes a clot. The clot goes to the brain. Stroke. Five times more. >> F && N@"clot" Clot → brain = *stroke, × 5*
+@fig ef/sum/img/car/car-c5-sl3.png w | Do not mix them
+Flutter. Teeth, like a saw. Often regular. >> F && O@"Teeth" .27,.83,.24,.15
+Fibrillation. Only a trembling line. >> F && O@"line" .78,.86,.24,.13
+Flutter is not a nice little brother. It can give a stroke too. >> F
+@list | Who gets it?
+Old high blood pressure. A sick coronary artery. A sick mitral valve. A weak heart. >> +@"pressure" *Hypertension* && +@"coronary" *Coronary* disease && +@"mitral" *Mitral* valve disease && +@"weak" Heart *failure*
+@quiz
+Atrial fibrillation never makes a clot. True, or false? >> ? "AF *never* makes a clot." True?
+False. This is exactly the danger. >> = *False*: the clot is the danger
+@recap
+Keep three things. No {P|P} wave, and never regular. >> +@"No" *No P wave*, never regular
+Blood sleeps, clot, stroke. >> + Blood sleeps → *clot* → *stroke*
+{P|P}, atria. {QRS|Q R S}, ventricles. >> + *P* = atria, *QRS* = ventricles

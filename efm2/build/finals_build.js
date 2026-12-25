@@ -5,6 +5,8 @@
    node build/finals_build.js --swap vf H 3   a chapter added late: 3 questions of each fixed paper give their place to 3 of chapter H, the rest stays
    node build/finals_build.js --out bioc     a chapter taken off the exam: only its questions leave the fixed papers, others take their places
    Exam 1 = the most likely one: the questions the profs repeat most, about 2 out of 3 from the profs when there are enough.
+   Every chapter of the exam is in every paper, in the numbers of finals.js (check() below). "at" = the day the papers of a
+   module were drawn again: the site then counts them as new papers, and keeps the marks of the old ones apart.
    No question comes in two papers of a module. Rules and weights: ../finals.js */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..'), F = require('../finals.js'), OUT = path.join(ROOT, 'final-sets.js');
@@ -24,6 +26,11 @@ function check(mid, sets, qs) {
     if (qq.length !== F.N) err.push(`${n}: ${qq.length} questions`);
     if (s.parts.reduce((t, x) => t + x[1], 0) !== qq.length || s.parts.some(([id, c]) => F.CFG[mid].find(p => p.id === id).n !== c)) err.push(n + ': parts ' + JSON.stringify(s.parts));
     qq.forEach(q => { if (!ok.has(q.ch) || !F.usable(q)) err.push(`${n}: ${q.id} must not come`); if (seen.has(q.id)) err.push(`${n}: ${q.id} twice`); seen.add(q.id); });
+    for (const p of F.CFG[mid]) {   // balanced: as many questions per chapter as finals.js says, rounded, and never 0
+      const tot = Object.values(p.ch).reduce((a, b) => a + b, 0);
+      for (const c in p.ch) { const e = p.ch[c] * p.n / tot, x = qq.filter(q => q.ch === c && p.subs.includes(q.sub)).length;
+        if (x < Math.max(1, Math.floor(e + 1e-9)) || x > Math.max(1, Math.ceil(e - 1e-9))) err.push(`${n}: ${x} questions of ${c}, expected about ${e.toFixed(1)}`); }
+    }
     qq.forEach((q, i) => qq.slice(0, i).forEach(r => { if (q.sub === r.sub && !(q.case && q.case === r.case) && F.twin(q, r)) err.push(`${n}: ${q.id} = ${r.id}`); }));
   });
   return err;
@@ -73,8 +80,8 @@ if (require.main === module) {
     if (!sets) {
       const avoid = new Set(); sets = [];
       for (let k = 1; k <= 4; k++) {
-        const s = F.draw(mid, qs, { rnd: rng(`${mid} ${k} v1`), prof: k === 1 ? .72 : .5, top: k === 1, avoid });
-        s.ids.forEach(id => avoid.add(id)); sets.push(s);
+        const s = F.draw(mid, qs, { rnd: rng(`${mid} ${k} v2`), prof: k === 1 ? .72 : .5, top: k === 1, avoid });
+        s.ids.forEach(id => avoid.add(id)); if (again.includes(mid)) s.at = new Date().toISOString().slice(0, 10); sets.push(s);
       }
     }
     if (SWAP && SWAP.mid === mid) swap(mid, sets, qs, SWAP.ch, SWAP.n);

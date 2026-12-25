@@ -1,0 +1,32 @@
+!title: Thyroid hormones: read the blood in ten seconds
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p10-11.png c=.05,.1,.68,.95
+She is young. She loses weight, and she shakes. >> T She *shakes*, she loses weight
+You have only two numbers. {FT4|F T four}, and {TSH|T S H}. >> T Two numbers: *FT4*, *TSH*
+Can you find the disease? >> T TITLE
+@list | The factory
+The cell pumps iodide from the blood. It costs energy. It is active. >> +@"pumps" *Pump* iodide | active transport
+One enzyme does the big work. {TPO|T P O}. >> +@"T" *TPO* | puts iodine on thyroglobulin
+@fig ef/sum/img/bc/bc-p10-12.png w c=0,0,.92,.8 cut | Simple maths
+One plus two is three. {MIT|M I T} plus {DIT|D I T} is {T3|T three}. >> F && O@"three" .81,.15,.11,.16
+Two plus two is four. {DIT|D I T} plus {DIT|D I T} is {T4|T four}. >> F && O@"four" .81,.565,.11,.16
+@vs Two brothers | T4 | T3
+{T4|T four}. Ninety percent of the production. It lives one week. >> L@"Ninety" *90 %* of secretion && L@"week" lives *1 week*
+{T3|T three}. Ten times stronger. Most of it is made in the tissues. >> R@"Ten" *10×* stronger && R@"tissues" made in the *tissues*
+@fig ef/sum/img/bc/bc-p10-14.png | Who is the boss?
+The hypothalamus orders the pituitary. {TSH|T S H} orders the thyroid. >> F && O@"hypothalamus" .39,.09,.4,.09 && O@"orders the thyroid" .39,.81,.33,.09
+When {T4|T four} goes up, it stops the boss. A negative feedback. >> F && O@"stops" .88,.45,.09,.35 && N@"feedback" *Negative* feedback
+@fig ef/sum/img/bc/bc-p11-15.png w | Two numbers, four diseases
+{T4|T four} high, {TSH|T S H} low. The gland works alone. Graves. >> F && O@"alone" .53,.26,.17,.17
+{T4|T four} low, {TSH|T S H} high. The gland is dying. Hashimoto. >> F && O@"dying" .845,.6,.17,.17
+Both go the same way? The problem is in the brain. >> F && O@"brain" .845,.26,.17,.17 && O@"brain" .53,.6,.17,.17
+@big | Who did it? Ask the antibodies
+Anti {TSH|T S H} receptor, Graves. Anti {TPO|T P O}, Hashimoto. >> T@"Graves" Anti-*TSH receptor* = Graves | anti-TPO, anti-Tg = Hashimoto
+@quiz
+{T4|T four} is low, and {TSH|T S H} is low. Where is the problem? >> ? *FT4* low, *TSH* low. Where?
+Not the thyroid. The pituitary, or the hypothalamus. >> = *Central*: pituitary or hypothalamus
+@recap
+Keep three things. {TPO|T P O} makes the hormones, in the gland. >> +@"T" *TPO* makes T3 and T4 in the gland
+Deiodinase makes {T3|T three}, in the tissues. >> + *Deiodinase* makes T3 in tissues
+Opposite, the thyroid. Same way, the brain. >> + *Opposite* = thyroid. *Same* way = central

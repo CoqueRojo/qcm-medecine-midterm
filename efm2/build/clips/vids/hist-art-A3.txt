@@ -1,0 +1,36 @@
+!title: The art of listening
+!sub: Art and Medicine
+!ac: #9d174d
+@open img/h/artcare.png c=0,.35,.6,1
+Doctor, I don't know what to do! >> T "I don't know what to *do*!"
+One sentence. But is he angry, or tired? >> T *Angry*, or *tired*?
+The words do not say it. So what does? >> T TITLE
+@big | Hearing is not listening
+The ear hears the sound. You listen with your head, and your heart. >> T@"head" Listening = *head* + *heart* | cognitive and emotional
+@list | A patient is like music
+The notes are the words. >> +@"words" *Notes* = words
+The rhythm is the speed. The intensity is the volume. >> +@"speed" *Rhythm* = speed && +@"volume" *Intensity* = volume
+The timbre is the tone of the voice. >> +@"tone" *Timbre* = tone, quality
+And the silences are the pauses. >> +@"pauses" *Silences* = pauses
+@big | Do not mix two of them
+Intensity, how strong. Timbre, which colour. >> T@"strong" *Intensity* = strong or weak && T@"colour" *Intensity* = strong or weak | *timbre* = the colour of the voice
+@list | One sentence, four voices
+He shouts it. He finds it unfair. >> +@"shouts" *Angry* | injustice
+His voice shakes. He needs you to calm him. >> +@"shakes" *Trembling* | anxiety
+It is slow, and weak. He can not go on. >> +@"slow" *Slow, weak* | exhaustion
+It is firm. He is ready. Tell me what to do! >> +@"firm" *Determined* | ready to act
+@big | A clue, not a proof
+A flat voice does not mean no emotion. A loud voice is not always anger. >> T@"flat" *Flat* voice ≠ no emotion && T@"loud" *Loud* voice ≠ always anger
+@list | The cinema is a mirror
+You see the life of another. And you see yourself, too. >> +@"another" The *patient* | a life you never lived && +@"yourself" *Yourself* | your own reactions
+A look, a silence, a light, a sound. Each one gives an emotion. >> +@"look" *Look*, voice, silence, light, sound | ✗ no fixed meaning
+@big | Accept the doubt
+She smiles. And she is very sad. >> T@"sad" A *smile* can hide *sadness*
+Art does not teach you to guess. It teaches you to keep looking. >> T@"guess" ✗ NOT *guessing* | staying *attentive*
+@quiz
+Timbre. Is it the volume, or the tone? >> ? *Timbre*: volume, or tone?
+The tone. The volume is the intensity. >> = *Tone*. Volume = intensity
+@recap
+Keep three things. Listen with your head, and your heart. >> +@"head" *Head* and *heart*
+Same words, other voice, other meaning. >> + Same words, *another voice*
+A voice is a clue. Not a proof. >> + A voice = a *clue*

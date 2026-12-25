@@ -1,0 +1,32 @@
+!title: The liver: read three stories in the blood
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p34-55.png c=0,0,1,1
+Three patients. All three have a sick liver. >> T *Three* patients, three sick livers
+But their blood tells three different stories. >> T *Three* different stories
+Which one is this yellow man? >> T TITLE
+@fig ef/sum/img/bc/bc-p34-56.png | One factory, four jobs
+It changes sugar and fat. It makes albumin. It cleans the poisons. >> F && O@"It changes" .42,.23,.42,.22 && N@"albumin" Makes *albumin* && N@"cleans" *Cleans* the blood
+And it makes bile. One litre a day. >> F && O@"bile" .63,.49,.09,.1 && N@"bile" *Bile*: 1 L a day
+@fig ef/sum/img/bc/bc-p34-58.png w | Follow the bilirubin
+An old red cell gives free bilirubin. It is toxic for the brain. >> F && O@"free" .37,.16,.18,.09
+The liver conjugates it. Now it can go in the bile. >> F && O@"conjugates" .73,.57,.18,.09
+@fig ef/sum/img/bc/bc-p35-61.png | Story one: the cells break
+Cytolysis. The cell opens, and its enzymes go out. >> F && O@"cell opens" .19,.17,.2,.19 && N@"enzymes" *Cytolysis*
+{AST|A S T}, and {ALT|A L T}. {ALT|A L T} is more specific of the liver. >> F && N@"specific" AST, ALT *↑*: ALT = liver
+@fig ef/sum/img/bc/bc-p35-61.png | Story two: the bile is blocked
+Cholestasis. A stone, or a tumour. The bile goes back in the blood. >> F && O@"stone" .17,.485,.16,.11 && N@"back" *Cholestasis*
+{ALP|A L P}, {GGT|G G T}, and conjugated bilirubin go up. This is our yellow man. >> F && N@"conjugated" ALP, GGT, conj. bilirubin *↑*
+@fig ef/sum/img/bc/bc-p35-61.png | Story three: the factory stops
+Insufficiency. What it makes goes down. Albumin, and clotting factors. >> F && O@"Insufficiency" .16,.8,.16,.13 && N@"Albumin" Albumin *↓*, clotting ↓
+What it cleans goes up. Ammonium. And the brain suffers. >> F && N@"Ammonium" NH₄⁺ *↑* → brain
+@big | Two traps
+{AST|A S T} alone? It can be a heart attack. >> T@"heart" AST alone: *heart*? muscle?
+{ALP|A L P} is high in a child, or a pregnant woman? Normal. >> T@"child" ALP ↑ in a *child* or in *pregnancy*: normal
+@quiz
+{GGT|G G T} is high, alone. What do you ask the patient? >> ? *GGT* high, alone. What do you ask?
+Do you drink alcohol? >> = *Alcohol*?
+@recap
+Keep three things. Broken cells, {ALT|A L T}. >> +@"Broken" *Cytolysis*: AST, ALT
+Blocked bile, {ALP|A L P} and {GGT|G G T}. >> + *Cholestasis*: ALP, GGT, conjugated bilirubin
+Tired liver, albumin down, ammonium up. >> + *Insufficiency*: albumin ↓, NH₄⁺ ↑

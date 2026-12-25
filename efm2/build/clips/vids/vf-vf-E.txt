@@ -1,0 +1,42 @@
+!title: The food factory, and three disasters
+!sub: Vital Functions · Digestive function
+!ac: #6b7418
+@open ef/slides/1JyWnO5VoU5z/2.webp c=.545,.405,.745,.825
+A young man starts treatment for tuberculosis. >> T A treatment for *tuberculosis* starts
+Three days later, his eyes are yellow. He bleeds. Then he falls into a coma. >> T Yellow eyes. Bleeding. *Coma*.
+What happened to him? >> T TITLE
+@fig vf-vf-E1-0 w | The gut is a factory
+Food enters a long tube. The mouth cuts it. The stomach mixes it, and kills germs with acid. >> F && H@"mouth" Mouth && H@"stomach" Stomach && N@"acid" Stomach: *blender* and *acid*
+In the duodenum, bile and pancreatic juice arrive. Bile is the soap. >> F && H@"duodenum" Duodenum && H@"bile" Liver + gallbladder && H@"pancreatic" Pancreas && N@"duodenum" Duodenum: *bile* + *enzymes*
+The small intestine takes the food into the blood. This is the goal, absorption. The colon dries the rest. >> F && H@"small" Small intestine && H@"colon" Colon && N@"goal" The goal: *absorption*
+@big | Why are you thirsty?
+Thirst has two alarms. Salty blood, plus one or two percent, is enough. >> T *Salty* blood: +1 to 2 % is enough
+Low blood volume needs much more. Minus twelve to fifteen percent. >> T *Low volume*: −12 to 15 % | thirst feels salt first
+@vs Read the liver tests | Damage | Function
+Now the liver. When liver cells break, enzymes go out into the blood. {ALT and AST|A L T and A S T} show the damage. >> L@"enzymes" enzymes *leak out* && L@"A L T" *ALT, AST* && L@"damage" how much is broken
+But is the liver still working? Look at what it makes. Albumin, and the clotting factors. >> R@"makes" what the liver *makes* && R@"Albumin" *albumin* && R@"clotting" *PT* (clotting factors)
+@fig vf-vf-E2-0 w | The liver cleans the blood
+Proteins give ammonia. It is toxic. The liver turns it into urea, and the kidney throws it away. >> F && H@"ammonia" Ammonia && H@"liver" LIVER && H@"kidney" kidney && N@"urea" Liver: ammonia → *urea*
+If the liver stops, ammonia goes up. And the brain is in danger. >> F && H@"stops" liver fails && N@"brain" Liver stops → ammonia *up*
+@fig vf-vf-E3-0 | Why our patient is in a coma
+Ammonia goes into the brain. Glutamine collects in the astrocytes, and they swell. >> F && H@"Ammonia" HYPERAMMONAEMIA && H@"Glutamine" glutamine accumulates && H@"swell" astrocyte swelling && N@"Glutamine" *Glutamine* → astrocytes *swell*
+The vessels open too. More blood comes in. >> F && H@"open" cerebral vasodilation && N@"open" Vessels *open*, not close
+The end is a swollen brain, inside a closed skull. >> F && H@"swollen" CEREBRAL OEDEMA && N@"swollen" The brain swells: *coma*
+@list | Acute liver failure: what to do
+Many drugs can do this. But the number one is acetaminophen. >> x@"number" No. 1 cause: *acetaminophen* | overdose; also anti-TB drugs, antibiotics
+Stop the drug, as fast as you can. >> + *Stop* the drug | as fast as possible
+The antidote for acetaminophen is {NAC|N acetyl cysteine}. Give it to everyone at risk. Not only at the end. >> y@"antidote" *NAC* (N-acetylcysteine) | for everyone at risk, not only late
+@fig ef/slides/1JyWnO5VoU5z/36.webp c=.1,.325,.9,.718 cut bk=#000 | Disaster two: a gut without blood
+Here, a clot blocks the artery of the small intestine. >> F && O@"clot" .69,.475,.045,.05 && N@"artery" A clot in the *SMA* (yellow arrow, B)
+The clue is strange. The pain is terrible, but the belly is soft. >> F && N@"terrible" Terrible pain, *soft belly*
+First image, a {CT|C T} angiography. Every hour counts. >> F && N@"angiography" First image: *CT angiography*
+@fig vf-vf-E4-0 | Disaster three: the pancreas eats itself
+A gallstone stops at the exit. The juice cannot leave. The enzymes wake up inside the gland, and digest it. >> F && H@"gallstone" gallstone && N@"stops" A stone blocks the *ampulla of Vater* && H@"enzymes" juice backs up && N@"digest" The gland *digests itself*
+Eighty percent come from alcohol or gallstones. And lipase is the best blood test. >> F && N@"alcohol" 80 %: *gallstones* or alcohol && N@"lipase" Best test: *lipase*
+@quiz
+{ALT|A L T} is very high. Does it tell you how the liver works? >> ? ALT is very high. Does it measure the liver *function*?
+No. It shows damage only. For the function, ask for albumin and prothrombin time. >> = No: *damage* only. Function = albumin + PT
+@recap
+Keep three things. The liver turns ammonia into urea. No liver, and the brain swells. >> +@"ammonia" Liver fails → *ammonia* up → brain *swells*
+Acetaminophen, the number one cause. {NAC|N acetyl cysteine}, the antidote. >> + *Acetaminophen* → *NAC*, early
+Terrible pain with a soft belly. Think of a gut without blood. >> + *Terrible pain, soft belly* → CT angiography

@@ -22,6 +22,13 @@ for (const mid of Object.keys(PARTS)) {
   ok(!none.length, `${mid}: the 4 papers cover the ${ch.length} chapters ${none}`);
   const bad = []; for (let k = 0; k < 25; k++) bad.push(...check(mid, [F.draw(mid, qs)], qs));
   ok(!bad.length, `${mid}: 25 new papers follow the rules ${bad.slice(0, 3).join('; ')}`);
+  // like the real papers: few patient cases, and the prof's mix of 1, 2 and 3 right options (25 papers together, 12 points of tolerance)
+  const cs = [], mix = {}; for (let k = 0; k < 25; k++) { const s = F.draw(mid, qs); let at = 0;
+    for (const [id, n] of s.parts) { const p = F.CFG[mid].find(x => x.id === id), l = s.ids.slice(at, at + n).map(i => by[i]), h = mix[id] = mix[id] || [0, 0, 0]; at += n;
+      l.forEach(q => h[q.a.length - 1]++); const c = l.filter(q => q.cat === 'cas').length; if (c > p.cas) cs.push(`${id} ${c}`); } }
+  ok(!cs.length, `${mid}: no more patient cases than the profs ${cs.slice(0, 3)}`);
+  const off = F.CFG[mid].filter(p => p.r && p.r.some((x, i) => Math.abs(x - 100 * mix[p.id][i] / 25 / p.n) > 12)).map(p => `${p.id} ${mix[p.id].map(x => Math.round(100 * x / 25 / p.n)).join('/')} for ${p.r.join('/')}`);
+  ok(!off.length, `${mid}: as many questions with 1, 2 and 3 right options as the profs ${off}`);
   // a chapter of the site is in the exam, or left out on purpose
   const known = { anat3: F.OFF.anat3, bioc: F.OFF.bioc, sem1: ['OLD', 'RX', 'CX'], phy2: ['X0'], vf: ['X', 'X1'], hist: [] }[mid];
   const lost = M[mid].chapters.map(c => c.id).filter(c => !ch.includes(c) && !known.includes(c));
@@ -87,6 +94,15 @@ for (const mid of Object.keys(PARTS)) {
     await go('#/final/anat3');
     r = await p.evaluate(() => ({ one: document.querySelector('[data-fx="1"] .fxs').textContent, next: (document.querySelector('.fxset.next') || { dataset: {} }).dataset.fx, ex: JSON.parse(localStorage.getItem('efm2-v1')).ex.slice(-1)[0] }));
     ok(/Best 20 \/ 50/.test(r.one) && r.next === '2' && r.ex.fx === '1', `${tag} the mark is kept, exam 2 is next`);
+    // a paper drawn again is a new paper: the mark of the old one stays written, and the paper is to take again
+    if (SETS.anat3[0].at) {
+      ok(r.ex.fv === SETS.anat3[0].at, `${tag} the mark says which version of the paper it is (${r.ex.fv})`);
+      const old = v => p.evaluate(x => { const s = JSON.parse(localStorage.getItem('efm2-v1')), e = s.ex[s.ex.length - 1]; if (x) e.fv = x; else delete e.fv; localStorage.setItem('efm2-v1', JSON.stringify(s)); }, v);
+      await old(''); await p.reload(); await p.waitForTimeout(1200);
+      r = await p.evaluate(() => ({ one: document.querySelector('[data-fx="1"] .fxs').textContent, next: document.querySelector('.fxset.next').dataset.fx }));
+      await p.screenshot({ path: `${OUT}/finals-${tag}-updated.png`, fullPage: true }); await old(SETS.anat3[0].at); await p.reload(); await p.waitForTimeout(1200);
+      ok(/Not taken yet/.test(r.one) && /best 20 \/ 50 on the paper before the update/.test(r.one) && r.next === '1', `${tag} a mark of the old version: ${r.one}`);
+    }
 
     /* ---------- 4. new exams, one part, free order ---------- */
     const start = async k => { await go('#/final/anat3'); await p.click(`[data-fx="${k}"]`); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(300); return (await sess(p)).ids; };

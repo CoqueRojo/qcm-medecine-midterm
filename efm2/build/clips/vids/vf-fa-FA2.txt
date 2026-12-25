@@ -1,0 +1,30 @@
+!title: He does not answer: open the airway
+!sub: First Aid · Unresponsive victim
+!ac: #2c6b3f
+@open ef/sum/img/fa/ca_mask.jpg
+A man is on his back. He does not answer. >> T On his back. He does *not answer*.
+In a few minutes, he can die. And the killer is in his own mouth. >> T The killer is in his *own mouth*
+It is his tongue. >> T TITLE
+@fig vf-fa-FA2-0 | The tongue closes the door
+He is not awake, so his muscles are soft. The tongue falls back, and it closes the throat. >> F && H@"tongue falls" Tongue falls back && N@"tongue falls" The *tongue* falls back
+So open the door. One hand on the forehead, tilt the head back. >> F && H@"forehead" hand on forehead && N@"tilt" *Head tilt*
+Two fingers under the chin, and lift. The tongue comes up, and the air can pass. >> F && H@"fingers" fingertips && H@"air" Head tilt + chin lift && N@"lift" *Chin lift*
+@fig ef/sum/img/fa/fa_jaw.jpg | And if the neck is broken?
+He fell from a roof. Do not tilt the head! Push the jaw forward, with the head still. It is the jaw thrust. >> F && N@"tilt" Fall, big trauma: *no head tilt* && N@"jaw" *Jaw thrust*, the head stays still
+@list | The order, every time
+One. Tap the shoulders, and speak loudly. No answer? Shout for help. >> +@"Tap" *Tap* and *speak* | no answer → shout for help, 15
+Two. Open the airway. If you see blood or broken teeth, take them out with two fingers. Do not push. >> +@"Open" *Open* the airway | sweep what you can see, never push deeper
+Three. Look, listen, and feel. For ten seconds, not more. >> +@"Look" *Look, listen, feel* | 10 seconds maximum
+Four. If he breathes, put him on his side. >> y@"breathes" He breathes → *on his side*
+@fig ef/sum/img/fa/fa_rec.jpg | The recovery position
+Why on the side? If he vomits, it goes out. It does not go to the lungs. >> F && N@"vomits" Vomit and blood go *out*, not to the lungs
+Only for someone who is unconscious, and breathing. >> F && N@"unconscious" Only if *unconscious + breathing*
+@fig ef/sum/img/fa/fa_preg.jpg | A pregnant woman
+A pregnant woman goes on her left side. Never the right. >> F && N@"left" Pregnant: *left* side
+@quiz
+He is unconscious, and he does not breathe. Recovery position? >> ? Unconscious and *not breathing*. Recovery position?
+No! Start {CPR|C P R}. >> = *No*: start CPR
+@recap
+Keep three things. The tongue closes the airway. Head tilt, chin lift. >> +@"tongue" *Tongue* → head tilt, chin lift
+Neck injury? Jaw thrust. >> + Neck injury → *jaw thrust*
+Breathing? On the side. Not breathing? {CPR|C P R}. >> + Breathing → *side*. Not breathing → *CPR*

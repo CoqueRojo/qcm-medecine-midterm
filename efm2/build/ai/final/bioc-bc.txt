@@ -295,3 +295,408 @@ Q: Haemoglobin as a buffer:
 - Is the main extracellular buffer | Bicarbonate.
 E: Red cells = haemoglobin; extracellular = bicarbonate; urine = phosphate.
 S: 9, 11
+
+// ---- 25 Dec 2026: more questions written like the real finals of Pr Kamal (short sentences, mostly 1 or 2 right options) ----
+
+# CH C1
+Q: Regarding the tourniquet used for venous blood sampling:
++ It is placed 7 to 10 cm above the puncture site | Too close to the site, it causes haemolysis.
+- It must stay in place until the last tube is filled | It comes off within one minute.
++ It must be released within one minute | Longer, it concentrates proteins, calcium and enzymes.
+- It must be as tight as possible to fill the vein | Too tight, it causes haemolysis.
+E: Tourniquet: 7–10 cm above, not too tight, off within 1 min.
+S: 41
+
+Q: When a blood sample waits several hours before analysis, without being refrigerated:
+- The glucose concentration increases | It falls: the blood cells keep using it.
++ The glucose concentration decreases | Glycolysis goes on in the tube.
+- The potassium concentration decreases | It rises.
++ The potassium concentration increases | Potassium leaks out of the cells.
+E: Analyse within 2 h, or store at 4–8 °C: glucose goes down, K⁺ and transaminases go up.
+S: 54, 55
+
+Q: The tube recommended for the measurement of blood glucose contains:
+- Sodium citrate | Used for coagulation tests.
+- EDTA | Used for the blood count.
++ Fluoride | It blocks glycolysis.
+- Heparin | An anticoagulant without effect on glycolysis.
+E: The fluoride tube is the antiglycolytic tube.
+S: 44
+
+Q: Among the parameters that must be sampled without a tourniquet:
++ Lactate | Venous stasis raises it.
+- Creatinine | Not on the list of the course.
++ Ammonium | Same precaution as lactate.
+- Cholesterol | Not on the list of the course.
+E: No tourniquet for lactate, ammonium, albumin and calcium.
+S: 58
+
+# CH C2
+Q: Regarding the transport of thyroid hormones in the blood:
+- The hormone bound to its carrier protein is active | Only the free fraction is active.
++ The main carrier protein is synthesized by the liver | TBG, thyroxine-binding globulin.
++ The free fraction is the biologically active form | This is why FT4 and FT3 are measured.
+- Albumin binds thyroxine with the highest affinity | It binds it non-specifically; TBG has the highest affinity.
+E: TBG (liver) binds T4 with a very high affinity; only the free fraction acts.
+S: 14
+
+Q: The coupling of one monoiodotyrosine (MIT) with one diiodotyrosine (DIT) produces:
+- Thyroxine (T4) | T4 = DIT + DIT.
++ Triiodothyronine (T3) | MIT + DIT = 3 iodines.
+- Thyroglobulin | The protein that carries MIT and DIT.
+- Tetraiodothyronine | This is T4.
+E: DIT + DIT = T4; MIT + DIT = T3. Both couplings are made by TPO on thyroglobulin.
+S: 10
+
+Q: Among the signs of hypothyroidism:
+- Tachycardia | The heart rate is low.
++ Weight gain | The metabolism slows down.
+- Heat intolerance | The patient feels cold.
++ Constipation | The gut slows down.
+E: Hypothyroidism: everything is slow (weight gain, cold, low heart rate, constipation).
+S: 27
+
+Q: Regarding Hashimoto's thyroiditis:
++ It is an autoimmune disease | With antibodies against the thyroid.
+- It is a frequent cause of hyperthyroidism | It causes hypothyroidism.
++ Antiperoxidase antibodies are found in the blood | With anti-thyroglobulin antibodies.
+- It is due to an excess of iodine in the diet | It is autoimmune.
+E: Hashimoto: autoimmune hypothyroidism, anti-Tg and anti-TPO antibodies.
+S: 34
+
+Q: In primary hypothyroidism (disease of the thyroid gland itself), the biological profile is:
+- Low TSH and high FT4 | Peripheral hyperthyroidism.
+- Low TSH and low FT4 | Central hypothyroidism.
++ High TSH and low FT4 | No more brake on the pituitary.
+- High TSH and high FT4 | Central hyperthyroidism.
+E: The thyroid is weak → FT4 falls → the negative feedback disappears → TSH rises.
+S: 18, 36
+
+# CH C3
+Q: Regarding pheochromocytoma:
++ It is most often a benign tumor | 90 % are benign.
+- It mainly occurs in early childhood | That is neuroblastoma; here adults of 20 to 50 years.
++ It is responsible for arterial hypertension | Permanent or in fits.
+- It secretes excessive amounts of cortisol | It secretes catecholamines.
+E: Pheochromocytoma: adult, 90 % benign, 90 % in the adrenal medulla, hypertension.
+S: 16, 17
+
+Q: The enzyme that transforms noradrenaline into adrenaline is:
+- Tyrosine hydroxylase | It makes DOPA.
+- Dopamine β-hydroxylase | It makes noradrenaline.
++ PNMT | Phenylethanolamine N-methyltransferase: it adds a methyl group.
+- COMT | Catechol-O-methyltransferase: it breaks catecholamines down.
+E: Noradrenaline + methyl group → adrenaline, by PNMT.
+S: 5
+
+Q: Stimulation of the alpha 1 adrenergic receptors results in:
++ Vasoconstriction of the skin vessels | And of the visceral and renal vessels.
+- Relaxation of the smooth muscle of the bronchi | β2.
+- An increase in the heart rate | β1.
++ Contraction of the sphincters | α effect.
+E: α1 = vasoconstriction and closed sphincters; β1 = heart; β2 = relaxation of smooth muscle.
+S: 8, 9
+
+Q: Regarding the secretion of catecholamines by the adrenal medulla:
+- It is stimulated by an increase in blood pressure | By low blood pressure.
++ It is stimulated by hypoglycemia | Catecholamines raise blood glucose.
+- It is inhibited by muscular exercise | Exercise stimulates it.
++ It is controlled by the sympathetic system | Through the splanchnic nerves.
+E: Low pressure, hypoxia, hypoglycaemia, cold, pain, stress and exercise stimulate the secretion.
+S: 6, 7
+
+# CH C4
+Q: Regarding the structure of insulin:
++ The A chain contains 21 amino acids | The short chain.
+- The B chain contains 21 amino acids | It contains 30.
+- The C-peptide links the two chains of active insulin | It has been cut out of the active hormone.
++ Two disulfide bridges link the A and B chains | A third one is inside the A chain.
+E: A = 21 amino acids, B = 30, three disulphide bridges.
+S: 5
+
+Q: In the pancreatic beta cell, the increase in ATP that follows the entry of glucose causes:
+- The opening of the potassium channels | ATP closes them.
++ The closure of the potassium channels | Potassium stays inside, the membrane depolarises.
+- The exit of calcium from the cell | Calcium enters.
+- The hyperpolarization of the membrane | It depolarises.
+E: ATP ↑ → K⁺ channels closed → depolarisation → Ca²⁺ enters → exocytosis.
+S: 8
+
+Q: Among the actions of insulin on adipose tissue:
++ Entry of glucose into the adipocyte | Then converted into acetyl-CoA.
+- Hydrolysis of the triglycerides | Insulin inhibits lipolysis.
+- Release of fatty acids into the blood | It makes them enter.
++ Synthesis of triglycerides | Storage of energy.
+E: Insulin fills the adipocyte: glucose and fatty acids enter, triglycerides are made.
+S: 11
+
+Q: In a diabetic patient with a haemoglobin disease, glycemic control is better monitored by measuring:
+- Glycated hemoglobin | Unreliable when the haemoglobin is abnormal.
++ Fructosamine | Glycated serum proteins, every 15 days.
+- Ketonuria | A sign of decompensation, by strips.
+- Microalbuminuria | Follow-up of the kidney.
+E: Haemoglobinopathy → fructosamine instead of HbA1c.
+S: 14
+
+# CH C5a
+Q: Regarding aldosterone:
+- It is secreted by the fasciculate zone | By the glomerular zone only.
++ It is a mineralocorticoid | It acts on sodium and potassium.
++ It promotes the renal elimination of potassium | And the retention of sodium.
+- Its secretion is stimulated by high blood pressure | By low pressure, through renin.
+E: Aldosterone: glomerular zone, Na⁺ kept, K⁺ lost, blood pressure up.
+S: 45, 46
+
+Q: The glomerular zone of the adrenal cortex secretes:
+- Cortisol | Fasciculate zone.
+- Androgens | Mainly the reticular zone.
+- Adrenaline | Adrenal medulla.
++ Aldosterone | Exclusively there.
+E: From outside in: glomerular = aldosterone, fasciculate = cortisol, reticular = androgens.
+S: 6, 7
+
+Q: Regarding Addison's disease:
++ The cortisol level is low | The adrenal cortex is destroyed.
+- The ACTH level is low | High: no more negative feedback.
++ The potassium level is high | Aldosterone is lacking.
+- The blood pressure is high | Hypotension.
+E: Addison = primary hypocorticism: cortisol ↓, aldosterone ↓, ACTH ↑, K⁺ ↑, hypotension, pigmentation.
+S: 59
+
+Q: Among the following, the hormone(s) derived from cholesterol:
+- Insulin | A peptide.
++ Aldosterone | A steroid of the adrenal cortex.
+- Adrenaline | Derived from an amino acid.
++ Progesterone | A steroid of the ovary and placenta.
+E: All steroid hormones derive from cholesterol, through pregnenolone.
+S: 3, 4
+
+# CH C5b
+Q: Regarding testosterone:
++ It is mainly secreted by the Leydig cells | 95 % of the circulating testosterone.
+- It is mainly secreted by the Sertoli cells | They help the spermatozoa mature.
++ It is converted into dihydrotestosterone | DHT binds the receptor more strongly.
+- It is only present in men | Women make it too, as a precursor of estrogens.
+E: Leydig cells make testosterone; its metabolite DHT is more potent.
+S: 12, 16
+
+Q: The corpus luteum mainly secretes:
+- Estriol | Feto-placental unit.
+- Cortisol | Adrenal cortex.
+- Prolactin | Pituitary.
++ Progesterone | In the second half of the cycle.
+E: After ovulation, the luteal cells secrete progesterone.
+S: 10
+
+Q: Regarding steroid hormones during pregnancy:
+- The placenta secretes estrogens from the first week | In the first trimester, the corpus luteum does it.
++ Estriol is the main estrogen | Made by the feto-placental unit.
++ Progesterone reduces the contractions of the uterus | It lowers the excitability of its muscle.
+- Cortisol decreases to protect the fetus | It increases, for the fetal liver and lungs.
+E: Pregnancy: estriol and progesterone rise; cortisol matures the fetal liver and lungs.
+S: 40, 48
+
+# CH C7
+Q: The serum protein(s) whose decrease suggests hepatocellular insufficiency:
++ Albumin | Made only by the liver.
+- Immunoglobulins | Not made by the liver.
++ Prothrombin | A clotting factor made by the liver.
+- Hemoglobin | Inside the red cells.
+E: Hepatocellular insufficiency: albumin and clotting factors fall, ammonium rises.
+S: 41, 43
+
+Q: Regarding unconjugated (free) bilirubin:
++ It comes from the degradation of heme | From old red cells.
+- It is soluble in water | It is liposoluble.
+- It is excreted directly in the urine | It must first be conjugated by the liver.
++ It is toxic for the brain | Danger for the newborn.
+E: Free bilirubin: from haem, liposoluble, toxic for the brain; the liver conjugates it.
+S: 12, 35
+
+Q: The marker used for the screening of hepatocellular carcinoma in a cirrhotic patient is:
+- Ceruloplasmin | Low in Wilson's disease.
+- Alpha-1-antitrypsin | Hereditary deficiency.
++ Alpha-fetoprotein | A fetal protein that comes back.
+- Lactate dehydrogenase | Non-specific.
+E: AFP rises again in hepatocellular carcinoma.
+S: 45
+
+Q: Among the causes of extrahepatic cholestasis:
+- Acute viral hepatitis of the liver | Intrahepatic.
++ Stone in the common bile duct | An obstacle outside the liver.
+- Cirrhosis due to chronic alcoholism | Intrahepatic.
++ Cancer of the head of the pancreas | It compresses the common bile duct.
+E: Extrahepatic = an obstacle on the bile ducts: stone, tumour of the bile ducts or of the pancreas head.
+S: 25
+
+Q: An isolated increase in gamma-glutamyl transferase (GGT) most often suggests:
+- A bone fracture | ALP.
+- A myocardial infarction | Troponin, AST.
++ Chronic alcoholism | GGT is induced by alcohol.
+- Physiological growth | ALP.
+E: GGT alone → alcohol; GGT + ALP → cholestasis.
+S: 34
+
+# CH C8
+Q: The kidney is involved in the synthesis of the following substances:
++ Erythropoietin | It stimulates the red cells.
+- Angiotensinogen | Made by the liver.
+- Aldosterone | Made by the adrenal cortex.
++ Calcitriol | Active vitamin D.
+E: The kidney makes renin, erythropoietin and active vitamin D.
+S: 4
+
+Q: The formula of the renal clearance of a substance is:
+- P × V / U | U and P are inverted.
++ U × V / P | Urine × flow / plasma.
+- U × P / V | V must multiply.
+- P / U × V | U and P are inverted.
+E: Clearance = U × V / P, in mL/min.
+S: 17
+
+Q: Regarding cystatin C:
+- It depends on the muscle mass of the patient | That is creatinine.
++ It is a glycoprotein produced by all cells | At a constant rate.
+- It is the first-line test because it is cheap | It is more expensive: second-line.
++ It is useful in malnourished patients | Creatinine misleads when the muscle mass is low.
+E: Cystatin C: from all cells, early marker, useful when the muscle mass is low.
+S: 7
+
+Q: Among the blood disorders observed in chronic renal failure:
+- An increase in calcium | Calcium falls, vitamin D is not activated.
++ An increase in phosphate | The kidney no longer eliminates it.
+- An increase in bicarbonate | It falls: acidosis.
++ An increase in PTH | Secondary hyperparathyroidism.
+E: Chronic renal failure: Ca ↓, phosphate ↑, PTH ↑, bicarbonate ↓, K⁺ ↑.
+S: 11
+
+Q: Proteinuria is considered pathological when it is permanent and higher than:
+- 30 mg / 24 h | The threshold of microalbuminuria.
+- 50 mg / 24 h | Physiological.
+- 100 mg / 24 h | Still physiological.
++ 150 mg / 24 h | Permanent and above 150 mg/24 h.
+E: Physiological: 50–150 mg/24 h. Pathological: above 150 mg/24 h and permanent.
+S: 13
+
+# CH C10
+Q: Regarding troponin I:
++ It has an isoform specific to the heart | cTnI.
+- It is a hormone secreted by the atria | A structural protein; the atria secrete ANP.
+- It is common to all the striated muscles | That is troponin C.
++ It increases during myocardial infarction | Released by the dead myocytes.
+E: Troponins T and I have cardiac isoforms; troponin C does not.
+S: 7
+
+Q: The following factors modify the BNP level apart from any heart failure:
++ Age | BNP rises with age.
+- Fasting | Not described.
++ Obesity | BNP is lower in obese people.
+- Smoking | Not described.
+E: BNP rises with age and in women, and falls when the body mass index rises.
+S: 10
+
+Q: Regarding the ultrasensitive C-reactive protein:
+- It confirms the diagnosis of myocardial infarction | Troponin does.
++ It measures very low concentrations of CRP | From 0.01 mg/L.
+- It is secreted by the ventricles in heart failure | CRP is made by the liver.
++ It is used to evaluate the coronary risk | A prognostic marker.
+E: usCRP = prognostic marker of coronary risk.
+S: 11, 12
+
+Q: The classic (non hypersensitive) troponin test becomes positive after the chest pain in about:
+- 30 minutes | Too early.
+- 2 hours | The hypersensitive test.
++ 4 hours | The classic test.
+- 14 hours | The plasma peak.
+E: Hypersensitive 2 h, classic 4 h, peak about 14 h.
+S: 8
+
+Q: Among the former cardiac markers that are not specific of the myocardium:
++ Myoglobin | Also in the skeletal muscles.
+- Cardiac troponin T | It has a cardiac isoform.
+- NT-proBNP | A recent marker, of heart failure.
++ Lactate dehydrogenase | Present in many tissues.
+E: Old markers: myoglobin, CK, CK-MB, AST, LDH. They are no longer used in routine.
+S: 5
+
+# CH C11
+Q: Regarding calcitonin:
+- It is secreted by the parathyroid glands | By the parafollicular cells of the thyroid.
++ It promotes the fixation of calcium on the bone | It lowers calcaemia.
+- It is a hypercalcemic hormone | Hypocalcaemic.
+- It increases the intestinal absorption of calcium | No direct action on the gut.
+E: Calcitonin: C cells of the thyroid, lowers calcium and phosphate.
+S: 17
+
+Q: Regarding serum calcium:
++ The ionized form is about 45 % of the total | Free Ca²⁺, diffusible.
+- Most of it is bound to the globulins of the plasma | Bound calcium: 80 % on albumin.
+- It must be sampled on an EDTA tube | EDTA binds calcium.
++ It must be interpreted according to albumin | Half is bound to proteins.
+E: Half free, half on proteins (mostly albumin): correct the value when albumin is low.
+S: 6, 21
+
+Q: Parathyroid hormone acts on the kidney by:
++ Increasing the reabsorption of calcium | Calcaemia rises.
+- Increasing the reabsorption of phosphate | It makes the kidney lose it.
+- Decreasing the reabsorption of calcium | It increases it.
++ Increasing the excretion of phosphate | Phosphataemia falls.
+E: PTH keeps calcium and throws phosphate away.
+S: 16
+
+Q: The hormone that increases both the calcium and the phosphate levels in the blood is:
+- Parathyroid hormone | It lowers phosphate.
+- Calcitonin | It lowers both.
+- Aldosterone | It acts on sodium and potassium.
++ Calcitriol | It increases the absorption of both.
+E: Calcitriol raises both; PTH raises calcium only; calcitonin lowers both.
+S: 18
+
+Q: Regarding the metabolism of phosphorus:
+- It is mostly located in the plasma | 85 % is in the bones.
++ Its main reserve is the bone | 85 %.
++ It is reabsorbed in the proximal tubule | 90 % of the filtered phosphate.
+- It is absorbed in the stomach | In the jejunum and ileum.
+E: Phosphorus: 85 % in bone, absorbed in the small intestine, 90 % reabsorbed in the proximal tubule.
+S: 11, 12
+
+# CH C13
+Q: Regarding the distribution of water in the body:
++ Water represents about 60 % of the body weight | 42 L for 70 kg.
+- The plasma is the largest compartment | 5 % of the weight only.
+- The proportion of water increases with age | It decreases.
++ The intracellular compartment is the largest | 40–50 % of the weight.
+E: Water: 60 % of the weight, two thirds in the cells.
+S: 4, 7
+
+Q: The main cation of the intracellular compartment is:
+- Sodium | Extracellular.
++ Potassium | The main ion inside the cells.
+- Calcium | Mostly in the bones.
+- Chloride | An anion.
+E: K⁺ inside, Na⁺ outside.
+S: 10, 22
+
+Q: Regarding the antidiuretic hormone (ADH):
+- It is secreted by the adrenal cortex | Made by the hypothalamus, released by the pituitary.
++ It increases the reabsorption of water | In the collecting tubes.
+- It increases the elimination of water | The contrary.
++ Its deficiency causes diabetes insipidus | Polyuria and loss of water.
+E: ADH reabsorbs water alone in the collecting tubes; no ADH → diabetes insipidus.
+S: 17, 29
+
+Q: Among the causes of hyperkalemia:
+- Vomiting | Digestive loss: hypokalaemia.
++ Renal failure | Potassium is no longer excreted.
+- Hyperaldosteronism | Renal loss: hypokalaemia.
++ Extensive burns | The cells burst and release potassium.
+E: Hyperkalaemia: renal failure, cell lysis, IV overload. Hypokalaemia: digestive or renal losses.
+S: 24
+
+Q: At the arterial end of the capillary, water leaves the vessel because of:
++ The hydrostatic pressure | Made by the heart, it exceeds the oncotic pressure.
+- The oncotic pressure | It keeps the water inside.
+- The active transport of water | Water moves passively.
+- The secretion of aldosterone | It acts on the kidney.
+E: Arterial end: hydrostatic > oncotic, water goes out. Venous end: the contrary.
+S: 15, 16

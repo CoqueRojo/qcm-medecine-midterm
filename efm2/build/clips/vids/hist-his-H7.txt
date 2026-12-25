@@ -1,0 +1,40 @@
+!title: Surgery: the work of the hand
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/skull.png c=0,0,1,1
+An old skull. And a hole. >> T A skull, and a *hole*
+Somebody opened this head. >> T Somebody *opened* it
+And did the patient survive? >> T TITLE
+@fig img/h/skull.png | Trepanation
+This is a trepanation. A hole made on purpose. >> F && O@"hole" .3,.29,.07,.07 && N@"trepanation" *Trepanation*
+In some skulls, the bone healed. So yes, some patients lived! >> F && N@"healed" Bone *healed* = he survived
+@fig img/h/ants.png | The first stitches
+No thread? Use ants. They bite the skin, and it stays closed. >> F && O@"bite" .52,.43,.14,.18 && N@"ants" *Army ants* close the wound
+@big | One word
+Surgery means the work of the hand. >> T@"hand" *Cheir* + *ergon* | hand + work
+@list | Old texts
+Babylon. If the surgeon kills a free man, cut off his hands! >> +@"hands" *Hammurabi* | cut off his hands
+Egypt. A papyrus, with forty eight cases. >> +@"forty" *Edwin Smith Papyrus* | 48 cases, trauma
+@fig img/h/tasrif.png | Abulcasis
+Look at all these tools. They are a thousand years old. >> F && N@"tools" *Al-Tasrif*, surgical tools
+He is Abulcasis, from Andalusia. Europe used his book for centuries. >> F && N@"Abulcasis" *Abulcasis*, 10th–11th century
+@big | Ambroise Paré
+On the battlefield, they pour boiling oil on wounds. He says, stop! >> T@"stop" *No boiling oil!*
+I bandage them. But God heals them. >> T@"God" I *bandage* them | but God heals them
+@vs Two big walls | Pain | Infection
+Before, they hold the patient down. Then comes ether. The eighteen forties. >> L@"ether" *Ether*, the 1840s
+Semmelweis. Wash your hands! {1847|Eighteen forty seven}. >> R@"Wash" *Semmelweis*, 1847, handwashing
+Lister puts carbolic acid. {1867|Eighteen sixty seven}. >> R@"Lister" *Lister*, 1867, carbolic acid
+@list | Then, everything is possible
+{1952|Nineteen fifty two}. Lillehei opens the heart. >> +@"opens" *Lillehei*, 1952 | open heart
+{1954|Nineteen fifty four}. Murray, a kidney, between twins. >> +@"kidney" *Murray*, 1954 | kidney, twins
+{1967|Nineteen sixty seven}. Barnard, a new heart. >> +@"Barnard" *Barnard*, 1967 | heart transplant
+@big | A last question
+We can do it. But must we do it? >> T@"must" Possible ≠ *necessary*
+@quiz
+Clean hands, or carbolic acid. Who did what? >> ? *Hands* or *carbolic acid*: who?
+Semmelweis, the hands. Lister, the acid. >> = *Semmelweis* hands, *Lister* acid
+@recap
+Keep three things. Surgery, hand and work. >> +@"Surgery" *Surgery* = hand + work
+Semmelweis, then Lister. Twenty years later. >> + *1847* Semmelweis, *1867* Lister
+Murray, the kidney. Barnard, the heart. >> + *Murray* kidney, *Barnard* heart

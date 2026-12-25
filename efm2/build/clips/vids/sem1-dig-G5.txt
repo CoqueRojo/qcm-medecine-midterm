@@ -1,0 +1,34 @@
+!title: He vomits blood: what do you do?
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open img/g5_severity.png c=0,.05,.68,.9
+He vomits blood. He is white, and cold. >> T He vomits *blood*
+Do you run to the endoscopy? >> T Run to the *endoscopy*?
+No. Not first. >> T TITLE
+@fig img/g5_severity.png w | First, save him
+Fast heart. Then low pressure, no urine, confusion. This is severe. >> F && O@"Fast" .81,.25,.15,.065
+Two big lines in the veins. Blood group, fluids, oxygen. >> F && O@"lines" .345,.28,.14,.11
+Then the endoscopy. It finds the source in more than nine patients in ten. >> F
+@big | A trap in the blood test
+The haemoglobin is normal. So a small bleed? No! It falls later. >> T@"No!" Normal Hb: *not* reassuring | it does not rule out a recent bleed
+@fig img/g5_treitz.png w | Upper, or lower?
+The border is this angle. The angle of Treitz. >> F && O@"angle" .39,.565,.05,.07
+Above it, upper bleeding. He vomits blood. Haematemesis. >> F && O@"vomits" .16,.2,.17,.18
+Below it, lower. Red blood from the anus. Haematochezia. >> F && O@"Red" .79,.83,.17,.2
+@list | Three words
+Haematemesis. He vomits blood, red or black. >> +@"Haematemesis" *Haematemesis* | vomit, red or black
+Melena. Black stool, like tar, with a very bad smell. Usually from above. >> +@"Melena" *Melena* | black, tarry, foul
+Haematochezia. Fresh red blood from the anus. >> +@"Haematochezia" *Haematochezia* | bright red
+@big | Is it really blood from the gut?
+Iron pills make black stool. Frothy blood with a cough comes from the lung. And a nose can bleed inside. >> T@"Iron" *Iron*, *lung*, *nose*: false friends
+@list | Who bleeds?
+Many painkillers, the anti-inflammatory ones. An ulcer. >> +@"painkillers" *NSAIDs* | ulcer
+Cirrhosis, and big veins. Varices. >> +@"Cirrhosis" *Cirrhosis* | varices
+Many vomits, then blood. Mallory Weiss. >> +@"Many vomits" *Vomiting*, then blood | Mallory-Weiss tear
+@quiz
+Red blood from the anus, and he is in shock. Only the lower tract? >> ? Red blood per anus + *shock*. Only lower?
+No. A massive upper bleeding can do it too. >> = No: a *massive upper* bleed too
+@recap
+Keep three things. Severity first, two big lines. >> +@"Severity" *Severity* first: 2 large IV lines
+Treitz is the border. >> + Angle of *Treitz* = the border
+Black, usually from above. Red, usually from below. >> + *Melena*: upper. *Haematochezia*: lower

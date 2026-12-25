@@ -1,0 +1,38 @@
+!title: How the eye makes a picture
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/v_eye.jpg c=.05,.02,.95,.48
+Hold your phone very close to your eyes. You can still read. >> T Your phone, very *close*: you can read
+Now ask your grandfather. He moves the phone away. >> T Your grandfather moves it *away*
+What did his eye lose? >> T TITLE
+@fig ef/sum/img/neu/v_eye.jpg c=0,0,1,.485 cut | Who bends the light?
+The cornea does most of the work. But it cannot change. >> F && O@"cornea" .53,.075,.11,.02 && N@"most" *Cornea*: most of the power
+The lens is behind. It is weaker, but it can change its shape. >> F && O@"lens" .555,.12,.09,.025 && N@"change its" *Lens*: adjusts
+The picture lands on the retina, upside down. >> F && O@"retina" .6,.385,.13,.03 && N@"upside" *Retina*: the image, upside down
+@list | To see near
+The ciliary muscle contracts. >> + The ciliary muscle | *contracts*
+So the small ropes, the zonules, become loose. >> + The zonules | *relax*
+And the lens becomes round. More power. Your grandfather's lens is too hard to do this. >> +@"round" The lens | *rounder*, more power && +@"hard" With age, the lens is *hard* | presbyopia
+@fig phy2-neu-N5-0 w | Where does the light land?
+Normal eye. On the retina. >> F && H@"Normal" emmetropia && H@"On" focus ON
+Myopia. In front of the retina. We correct it with a concave lens. Minus. >> F && H@"Myopia" myopia && H@"front" focus IN FRONT
+Hyperopia. Behind the retina. We need a convex lens. Plus. >> F && H@"Hyperopia" hyperopia && H@"Behind" focus BEHIND
+@list | A light in the eye
+You put a light in the right eye. Both pupils become small. >> +@"Both" One light | *both* pupils close
+The message enters by nerve two, and comes out by nerve three. >> +@"two" In | cranial nerve *II* && +@"three" Out | cranial nerve *III*
+@vs In the dark, in the light | Rods | Cones
+Rods work at night, without colour. >> L@"night" dim light && L@"colour" *no* colour
+Cones work in the day. They see colour, and details. >> R@"day" daylight && R@"colour" *colour*, details
+@big | A strange cell
+In the dark, this cell is active. When light comes, it goes down. It hyperpolarises. >> T@"active" In the dark: *active* && T@"light" In the light: it *hyperpolarises* | less glutamate
+@list | From the eye to the brain
+Rod or cone. Then the bipolar cell. Then the ganglion cell. It makes the first action potential. >> +@"Rod" Rod or *cone* && +@"bipolar" *Bipolar* cell && +@"ganglion" *Ganglion* cell | first action potential
+Half of the fibres cross, at the chiasm. The ones from the side of the nose. >> + *Chiasm* | the nasal fibres cross
+Then the thalamus, and the back of the brain. >> + *LGN* → occipital cortex
+@quiz
+To read near, does the ciliary muscle contract, or relax? >> ? To read *near*, the ciliary muscle…
+It contracts. The zonules relax, and the lens becomes round. >> = …*contracts*. The zonules relax
+@recap
+Keep three things. Near. Muscle contracts, zonules relax, lens round. >> +@"Near" Near: muscle *contracts*, zonules relax, lens *round*
+Myopia, in front, minus. Hyperopia, behind, plus. >> + Myopia: in front, *minus*. Hyperopia: behind, *plus*
+Light, in by two, out by three. >> + Light: in by *II*, out by *III*

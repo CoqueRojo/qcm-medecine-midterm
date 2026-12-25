@@ -1,0 +1,34 @@
+!title: A wrong result, before the machine
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p7-5.png c=.1,.12,.9,.76
+Her potassium is very high. The doctor is afraid. >> T Potassium: *very high*
+But she is perfectly fine. >> T But she is *fine*
+The machine is good too. So who lied? >> T TITLE
+@big | Three phases. One is dangerous
+Before the machine, the machine, and the result. >> T@"Before" *Before* → machine → result
+Sixty eight percent of the errors come before. >> T@"Sixty" *68 %* of errors: before the machine | the pre-analytical phase
+@list | Prepare the patient
+Fifteen minutes of rest. >> + *15 min* of rest
+No sport for twelve hours. Sport makes {CK|C K} four times higher. >> + *12 h* without sport | CK ×4
+No food. Eight hours for glucose, twelve for triglycerides. >> + *8 h* or *12 h* without food | glucose · triglycerides
+And take the blood in the morning, from seven to nine. >> + *7–9* am
+@fig ef/sum/img/bc/bc-p7-5.png w | The tubes have an order
+The dry tube, first. >> F && O@"dry" .19,.42,.055,.33
+The orange one, thrombin, last. >> F && O@"orange" .81,.42,.055,.33
+Why? The product of one tube must not go into the next one. >> F
+@big | The arm
+The tourniquet, seven to ten centimetres above. Off in one minute. >> T@"seven" Tourniquet: *7–10 cm* above, off in *1 min*
+@fig ef/sum/img/bc/bc-p7-6.png | The tube is waiting
+In the tube, the cells are still alive. They eat the glucose. It goes down. >> F && O@"glucose" .82,.54,.16,.09 && N@"down" Glucose *↓*
+And they lose their potassium. It goes up. >> F && O@"potassium" .7,.1,.3,.1 && N@"up" K⁺ *↑*
+So, less than two hours. Standing up, cold, and in the dark. >> F && N@"two" *< 2 h*, upright, cold, dark
+@big | And if the red cells break?
+Haemolysis. Potassium goes up again. But not sodium, and not glucose. >> T@"Haemolysis" *Haemolysis*: K⁺ ↑ | not sodium, not glucose
+@quiz
+What breaks the red cells? The syringe, or the vacuum tube? >> ? Haemolysis: *syringe* or *vacuum tube*?
+The syringe. The vacuum tube protects them. >> = The *syringe*
+@recap
+Keep three things. Sixty eight percent of errors, before the machine. >> +@"Sixty" *68 %* of errors = pre-analytical
+Upright, two hours, dark. >> + *Upright*, 2 hours, dark
+Potassium is high? First, check the tube. >> + High K⁺ → first check the *tube*

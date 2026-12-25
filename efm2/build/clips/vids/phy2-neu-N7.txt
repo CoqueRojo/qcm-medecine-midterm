@@ -1,0 +1,34 @@
+!title: Balance: why the room turns
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/b_lab.jpg c=0.02,.05,.98,.97
+Turn around ten times. Then stop. >> T Turn around ten times. Then *stop*.
+You stop. But the room is still turning. >> T You stop. The *room* is still turning!
+Why? >> T TITLE
+@fig ef/sum/img/neu/b_lab.jpg w | Your balance organ
+Three canals, like three wheels. They feel rotation. >> F && O@"canals" .74,.48,.12,.42
+And two small bags. The utricle, and the saccule. They feel when you lean, or when a car starts. >> F && O@"bags" .505,.5,.07,.24
+All this is in the inner ear, and it speaks only about the head. Not the body. >> F
+@fig ef/sum/img/neu/b_crista.jpg c=.05,0,1,.93 cut | Inside a canal
+The canal is full of liquid. You turn your head, but the liquid is late. >> F && N@"late" The head turns, the *liquid is late*
+So it pushes this soft wall, the cupula. >> F && O@"cupula" .55,.17,.3,.14 && N@"cupula" It bends the *cupula*
+The hairs bend, and the nerve speaks. >> F && O@"hairs" .5,.33,.25,.09 && N@"nerve" The hairs bend → *signal*
+After some time, the liquid turns with you. You feel nothing. Then you stop, but the liquid continues. And that is why the room turns. >> F && N@"continues" You stop, the liquid *continues*
+@fig phy2-neu-N7-0 c=0,0,1,.905 cut w | The brain compares left and right
+At rest, both sides speak the same. Ninety, and ninety. >> F && H@"rest" at rest
+You turn right. The right side goes up, one hundred and eighty. The left goes down, ten. >> F && H@"right." turn RIGHT
+The brain reads the difference. It is the same for the small bags, when you lean. >> F && H@"lean" Utricular macula;tilt right;tilt left
+@fig ef/sum/img/neu/b_macula.jpg c=.03,.4,.36,.99 cut | The bags have stones
+On top, there are small crystals. They are heavy. >> F && O@"crystals" .19,.53,.13,.07 && N@"crystals" *Otoconia*: heavy crystals
+You lean your head, they slide, and they bend the hairs. >> F && N@"slide" You lean → they *slide*
+@list | Your eyes stay on the target
+Read this, and shake your head. You can still read. >> + You shake your head | and you can still *read*
+The eyes turn against the head. This is the vestibulo ocular reflex. >> + *Vestibulo-ocular* reflex | eyes against the head
+It uses a cable, the {MLF|M L F}. If this cable is cut, for example in multiple sclerosis, one eye cannot turn in. >> +@"cable" The cable | *MLF* → nerves III, IV, VI && +@"cut" MLF cut | *internuclear ophthalmoplegia*
+@quiz
+In a train, at constant speed. Do the canals feel it? >> ? A train at *constant speed*. Do you feel it?
+No. They feel only the changes. Acceleration, not speed. >> = *No*: they feel acceleration, not speed
+@recap
+Keep three things. Canals, rotation. Utricle and saccule, lean and straight lines. >> +@"Canals" *Canals*: rotation. *Utricle, saccule*: tilt, straight line
+Turn right, the right side fires more. >> + Turn *right* → the *right* side fires more
+Acceleration, not speed. >> + *Acceleration*, not speed

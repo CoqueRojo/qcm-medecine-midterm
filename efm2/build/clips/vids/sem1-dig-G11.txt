@@ -1,0 +1,33 @@
+!title: Ascites: water in the belly
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open ef/sum/img/dig/as_belly.jpg c=0,0,1,1
+He eats nothing. But his weight goes up. >> T Eats *nothing*, weight goes *up*
+And his belly is round, like a balloon. >> T A belly like a *balloon*
+What is inside? >> T TITLE
+@fig sem1-dig-G11-0 w | Look at this belly
+The flanks go out. The umbilicus goes out too. >> F && H@"flanks" bulging flanks && H@"umbilicus" everted umbilicus
+And big veins on the skin. The blood finds another road. >> F && H@"veins" collateral veins
+@fig sem1-dig-G11-1 w | Is it water? Turn him
+Water falls, the gut floats. So the flanks are dull, and the centre is hollow. >> F && H@"dull" dull in both && H@"centre" tympany
+Now he turns. The water moves, and the dull zone moves too. >> F && O@"dull zone" .725,.72,.11,.2
+This is shifting dullness. You need more than five hundred millilitres. >> F && H@"shifting" The dullness moves
+@big | Less water than that?
+Ultrasound sees it from one hundred millilitres. >> T@"hundred" *Ultrasound*: from 100 mL
+@list | Why? First cause, cirrhosis
+The scarred liver blocks the blood. The pressure goes up. >> +@"blocks" Portal *pressure* ↑
+It makes less albumin. The water leaves the vessels. >> +@"albumin" *Albumin* ↓
+And the kidney keeps salt and water. >> +@"kidney" Kidney keeps *salt*
+@fig ef/sum/img/dig/as_tap.jpg | Take a sample
+A needle, at the lower left. Why? To find the cause. Not to cure the cirrhosis. >> F && O@"needle" .63,.52,.12,.15 && N@"cause" To find the *cause*
+@list | Read the water
+Proteins over twenty five grams. Tuberculosis, or cancer. >> +@"Proteins" Protein *> 25 g/L* | exudate: TB, cancer
+Less than that. Cirrhosis. >> +@"Cirrhosis" Protein *< 25 g/L* | transudate: cirrhosis
+More than two hundred and fifty neutrophils. The water is infected. >> +@"neutrophils" Neutrophils *> 250* | infected
+@quiz
+Dull in the centre, hollow on the flanks. Is it ascites? >> ? Dull *centre*, hollow *flanks*. Ascites?
+No. It is a full bladder. >> = No: a full *bladder*
+@recap
+Keep three things. Cirrhosis is cause number one. >> +@"Cirrhosis" *Cirrhosis* = cause n°1
+Dull flanks, and it moves. >> + Dull *flanks*, shifting dullness
+Tap it, to find the cause. >> + *Tap* to find the cause

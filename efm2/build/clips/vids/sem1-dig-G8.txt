@@ -1,0 +1,35 @@
+!title: Constipation: slow road, or closed door?
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open sf/sem1-dig-G8-0.png c=.38,0,.72,.77
+Two women. Both say, I am constipated. >> T Two women, *constipated*
+But they don't have the same problem at all. >> T *Not* the same problem
+Let's find out. >> T TITLE
+@list | First, is it constipation?
+Fewer than three stools a week. Under one hundred grams a day. >> +@"three" *< 3* stools a week && +@"hundred" *< 100 g* a day
+And hard stools. >> + *Hard* stools
+@fig sem1-dig-G8-1 w | Ask with a picture
+One and two, too hard. >> F && H@"One" separate hard && H@"two" lumpy
+Three and four, normal. The next ones are too soft. >> F && H@"Three" sausage with && H@"four" smooth
+@fig sem1-dig-G8-0 w | Slow road
+The colon works slowly. It drinks too much water, and the stool dries. >> F && H@"slowly" slow transit
+She has few stools, and a big, full belly. >> F && H@"few" A · slow
+@fig sem1-dig-G8-0 w | Closed door
+Normally, this muscle relaxes, and the door opens. >> F && O@"relaxes" .52,.4,.1,.3 && H@"opens" B · normal
+But here, it squeezes. The door stays closed. >> F && O@"squeezes" .82,.4,.12,.32 && H@"closed" C · outlet
+She pushes, she pushes. Sometimes she needs her finger. >> F
+@fig ef/sum/img/dig/co_fissure.jpg | So look, and examine
+Here, a small tear. It hurts, so he holds it in. >> F && O@"tear" .48,.78,.1,.13 && N@"tear" Anal *fissure*
+The rectal exam is the key. >> F && N@"rectal" *Rectal exam*: hard stool? mass?
+@list | Often, it is the medicine
+Opioids. Iron. Drugs for depression. >> +@"Opioids" *Opioids* && +@"Iron" *Iron* && +@"depression" *Antidepressants*
+Or the thyroid is too slow. >> + *Hypothyroidism* | check TSH
+@big | Red flags
+Blood, weight loss, anaemia, cancer in the family. Colonoscopy. >> T@"Blood" Red flag → *colonoscopy* | blood, weight loss, anaemia, family history
+@quiz
+An old man. Constipated, but only for two months. Normal, at his age? >> ? Old man, *recent* constipation. Normal?
+No. It is new. Search a cause, with a colonoscopy. >> = No: *secondary*, do a colonoscopy
+@recap
+Keep three things. Fewer than three stools a week. >> +@"Fewer" *< 3* stools a week
+Few stools and bloating, slow. Cannot push out, closed door. >> + Bloating = *slow*, cannot evacuate = *outlet*
+Recent, search a cause. >> + *Recent* = search a cause
