@@ -1,0 +1,121 @@
+## M1 Muscle types and sarcomere
+l nuclei many, peripheral one, central one, central
+l speed (myosin ATPase) fastest intermediate slowest
+l contractility shortens with force as filaments slide · ✗ NOT force by lengthening/pushing
+a fascicle bundle of fibres perimysium
+a fibre one cell, multinucleate endomysium
+a myofibril lengthwise subdivision of the fibre, made of myofilaments —
+a sarcomere functional unit, Z to Z —
+l Hypertrophy bigger fibres, not more fibres: the number is fixed at birth
+l Triad one T tubule + two terminal cisternae
+l Z disc *zwischen* = between ends of the sarcomere; anchors thin filaments
+l I band isotropic thin filaments only (spans a Z line)
+l A band anisotropic the whole length of the thick filaments
+l H zone *helles* = clear thick only, no overlap
+a Sarcomere Z line to Z line = basic functional unit of the myofibril · ✗ NOT sarcolemma, sarcoplasm
+l Sizes filaments 1–2 µm long · thin ~8 nm · thick ~16 nm · 2 thin per thick
+l thick filament bundle of ~250 myosin II molecules
+l Myosin hexamer: 2 heavy + 4 light chains, coiled-coil tail · the head keeps all motor functions; opening and closing of the nucleotide site rotates the neck (lever arm) about the converter → 5–10 nm stroke (s14–15)
+a Between two Z lines = sarcomere. ✗ NOT sarcolemma.
+l TRAP A fibre is one whole cell; the myofibril is inside it, not the other way round.
+l TRAP Smooth muscle uses calmodulin, not troponin, to sense Ca²⁺.
+l TRAP Hypertrophy adds size, not fibres: the fibre number is fixed at birth.
+
+## M2 Sliding filaments, cross-bridges
+l H zone narrows, disappears in full contraction
+l A band does not change (= thick filament length)
+l Rule actin and myosin do not change length · thin filaments slide toward the M line · relaxation: sarcomeres lengthen (s32)
+a AP along T tubules › SR Ca²⁺ channels open › cytosol Ca²⁺ ↑ 10× › Ca²⁺ binds troponin › troponin–tropomyosin moves › myosin heads bind actin
+a At rest tropomyosin covers the myosin-binding (active) sites on actin; troponin holds it there
+l ② cross-bridge formation energised head (ADP + P) binds actin
+l ④ detachment ATP binds → head releases actin
+l ⑤ reactivation ATP → ADP + P; the energy re-cocks the head
+l At the head ATP hydrolysis powers the shape change that decouples and re-cocks the head · myosin II = plus-end actin motor (s49)
+l isotonic tension reaches the load, the muscle shortens and moves it (2 kg on slide 81)
+l isometric heads rotate and make tension, but the load is too big (6 kg): no shortening, length unchanged
+l eccentric (workshop) the muscle lengthens under load: lowering a dumbbell uses the same muscles as raising it
+l length–tension optimal length = most overlap = most tension · too short or too long = less
+l Filaments keep their length. ✗ NOT myosin shortens.
+a Tropomyosin blocks the binding sites; Ca²⁺ binds troponin. ✗ NOT Ca²⁺ binds tropomyosin.
+l TRAP ATP is needed to detach the head, not to bind it: no ATP = heads stuck (rigor, B4).
+l TRAP Isometric contractions still use cross-bridges and ATP: tension without movement.
+
+## M3 NMJ and excitation–contraction
+l pre-synaptic ① neuronal AP · ② voltage-gated Ca²⁺ channels open · ③ ACh released
+a cleft ④ ACh diffuses, binds the receptor (cation-selective, ligand-gated = ionotropic) · ⑦ AChE: ACh → choline + acetate; choline taken back (Na⁺-coupled)
+a post-synaptic ⑤ cation pore opens, Na⁺ in · ⑥ EPP (depolarisation)
+l AChE bound to the end-plate membrane · products have no physiological activity · not regulated: longer contraction needs more ACh (s55)
+l nAChR ligand-gated cation channel · Ca²⁺, Na⁺, K⁺ pass; largest driving force for Ca²⁺/Na⁺ → net depolarisation · 5 subunits (α, α, β, γ, δ) · 2 ACh bind the 2 α subunits (s56)
+l mEPP → EPP 1 vesicle → mEPP ~0.5 mV · ~100 vesicles sum → EPP ~50 mV (s57)
+a AP the EPP spreads passively and brings the adjacent membrane to threshold → voltage-gated Na⁺ and K⁺ channels fire the AP · highly reliable = safety factor
+l ② L-type voltage-gated Ca²⁺ channels = DHP receptors open
+l ③ they open the ryanodine receptors (RyR) of the SR → Ca²⁺ into the cytosol
+l Paradox contraction uses SR Ca²⁺, not extracellular Ca²⁺ · low extracellular Ca²⁺ acts on the plasma membrane: ↑ Na⁺ channel opening → depolarisation → spontaneous APs
+l Lambert–Eaton syndrome autoimmune attack on pre-synaptic voltage-gated Ca²⁺ channels → blocks ACh exocytosis
+l succinylcholine nAChR agonist = depolarising relaxant
+l coupling DHP–RyR, partly mechanical Ca²⁺-dependent Ca²⁺ release (DHP/RyR) Ca²⁺ → calmodulin → MLCK → myosin phosphorylated
+a TRAP ACh never reaches the SR: it acts only on the end plate, and the muscle AP does the rest.
+a TRAP A shock applied directly to the fibre away from the end plate still fires an AP, which spreads in all directions.
+l TRAP Smooth muscle uses calmodulin, not troponin; cardiac uses Ca²⁺-induced Ca²⁺ release, not the purely mechanical link.
+
+## M4 Twitch, summation, motor units
+l Twitch contraction of one or more fibres in response to a stimulus that fires an AP · lag (latent) → contraction → relaxation (s87)
+l Timing muscle AP ~2 ms · twitch 10–100 ms → a second AP can arrive after the refractory period but before relaxation ends (workshop)
+l Fibre all-or-none: equal force for each AP · tension depends on the number of pivoting cross-bridges, the resting length, and the stimulation frequency (s71)
+l multiple motor unit summation force depends on how many units are stimulated
+l incomplete tetanus partial relaxation: time for Ca²⁺ to be recycled through the SR
+l complete tetanus no relaxation: each AP reopens the RyR, Ca²⁺ stays high → sustained contraction until stimulation stops or fatigue (workshop 40)
+l treppe after a long rest: each contraction stronger than the last, then all equal
+l Definition one motor neuron + all the fibres it innervates · the smallest amount of muscle that can be activated voluntarily (s73, s75)
+l Size fewer fibres per neuron → finer movement (more brain power) · small units for the hand, large units for the leg (s73; workshop 54)
+l Two ways ① recruit more motor units (most important) · ② increase frequency (force–frequency) (s75)
+l Same unit, same type all fibres of a unit contract together → identical pressures for gene expression → same fibre type (s75–76)
+l Neuron decides crossed innervation: soleus (slow) with a fast nerve → fast-like · gastrocnemius (fast) with a slow nerve → slow-like (s104) · "2X/2D, not 2B" (s76)
+l senses length: nuclear chain = static · nuclear bag = dynamic (length + velocity) small changes in tension
+l role stretch reflex (see N1b, N3b) smooth, coordinated action with the spindle · not a "safety valve"
+l TRAP The Golgi tendon organ is not a safety valve against tearing; it works with the spindle for smooth movement.
+
+## M5 Energy, fibre types, fatigue
+l ① creatine phosphate (creatine kinase) fastest, no O₂ creatine shunt keeps [ADP]/[ATP] low
+l ② glycolysis (glycogen, glucose) fast, no O₂ ends in lactic acid
+l ③ oxidative phosphorylation slower, needs O₂ fatty acids, glucose, amino acids; most ATP
+l Stores sarcoplasm holds ATP for ~8 twitches · spent by myosin ATPase (contraction) and the SR Ca²⁺ pump (relaxation) (s70)
+l endurance fatigue resistant fatigue resistant easily fatigued
+l use most used: posture standing, walking least used: jumping
+l colour dark red (myoglobin) red pale
+l Duration type I: hours · type IIa: < 30 min · type IIb/IIx: < 5 min (workshop)
+l 100 m sprint mostly type II stored ATP 1–5 s → creatine phosphate ~10 s → muscle glycogen → anaerobic glycolysis (lactate)
+l ATP only ~30 % depleted 100 % depleted (no metabolism)
+l Ca²⁺ transport still works stops
+l cross-bridges [ADP]/[ATP] too high to drive movement cannot dissociate
+l timing — starts ~3 h after death, lasts up to 72 h
+l Hitting the wall muscle glycogen runs out · glucose → pyruvate → oxaloacetate refills the TCA cycle so acetyl-CoA from fat can be oxidised · "fats burn in the flame of carbohydrates"
+l effort (workshop) 75–90 % of max voluntary force 15–20 %
+l Disuse bed rest, casting, denervation, space flight → atrophy: loss of myofibrils, no loss of fibres, worse in type II, completely reversible in the young (s79) · reduces muscle size, tone and power (s106)
+l TRAP Fast oxidative-glycolytic fibres are fatigue resistant; only fast glycolytic fibres tire easily.
+l TRAP Atrophy shrinks fibres; it does not reduce their number.
+l TRAP "Hitting the wall" is glycogen running out, even though fat is still available.
+
+## M6 Diseases of muscle
+l treatment AChE inhibitors (classic) —
+l Definition amyotrophic lateral sclerosis: degenerative motor neuron diseases, with muscle atrophy as a result · various forms
+l inheritance X-linked recessive (Xp21) X-linked (dystrophin gene)
+l dystrophin gene not expressed → none partially functional
+l severity severe less severe
+l gait waddling
+l standing up uses his arms to push himself into the upright position (figure 1)
+l weakness extremities, especially hip and shoulder girdle muscles
+l calves hypertrophy of the calf muscles
+l 2 · most likely Duchenne: maternally inherited (X-linked), early onset, proximal limb and pelvic muscles
+l 5 · tests CK-M (muscle creatine kinase) very high · genetic test for dystrophin · muscle biopsy + immunohistology confirms
+l 6 · prognosis walking lost at ~10 years · life expectancy ~25 years · complications: neurodegeneration (CNS too), cardiomyopathy, respiratory failure
+l enzyme missing muscle glycogen phosphorylase muscle phosphofructokinase
+l symptoms cramps a few minutes after exercise starts, fatigue, myalgia, myoglobinuria (~50 % of cases) fatigability and cramps with strenuous exercise
+l lactate no rise in venous lactate (less glycolysis) no rise
+l special "second wind": after a short rest, blood glucose and fatty acids + oxidative metabolism take over —
+l hepatic: von Gierke (hepatorenal) glucose-6-phosphatase big liver, spleen and kidneys (glycogen in liver cells and cortical tubules) · untreated: hypoglycaemia, hyperlipidaemia, hyperuricaemia, bleeding · treated: survival, then hepatic adenomas
+l generalised: Pompe (type II) lysosomal glucosidase (acid maltase) big heart and liver, "lacy" cytoplasm · massive cardiomegaly, hypotonia, cardiorespiratory failure before 2 years
+l TRAP McArdle is type V (phosphorylase); Pompe is type II (acid maltase, heart). Do not swap the numbers.
+l TRAP In McArdle, lactate does not rise with exercise: glycolysis from glycogen is blocked.
+l TRAP Biopsy with dystrophin immunostaining confirms Duchenne; CK-M only points to it.
+
