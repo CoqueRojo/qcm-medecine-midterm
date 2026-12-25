@@ -1,0 +1,187 @@
+# Neurophysiology (Pr Covasa: always one right answer)
+pc00 | The brain floats in this liquid. Which sentence speaks of a cushion?
+pc01 | The first neuron always speaks the same language, on the two sides of the autonomic system.
+pc02 | Dendrites receive. Do they have the machine that makes proteins?
+pc03 | The axon receives its proteins from the cell body. So what does it not need? | Why is a cut axon unable to survive alone? | It has no rough ER to make proteins. All of them come from the cell body.
+pc04 | Type I is the traveller, type II stays at home.
+pc05 | Which force pulls or pushes the door open?
+pc06 | It is the place where the decision is taken: fire or not. | Why does the signal start exactly there? | This zone has the most voltage-gated Na⁺ channels, so it reaches the threshold first.
+pc07 | The inside becomes positive. Which positive ion is waiting outside?
+pc08 | The inside must become less negative. Which ion comes in for that?
+pc09 | Graded means with steps: a small push gives a small answer.
+pc10 | Fewer doors: which ion comes in less during the rise?
+pc11 | The neuron is at rest on both sides of the point. Is there anything that blocks one way?
+pc12 | The signal is made again at each point. Does it need to share itself?
+pc13 | The entry of one ion opens more doors for the same ion. What do we call a loop that makes itself stronger? | Why does the rise stop by itself? | The Na⁺ channels close with their inactivation gate and the slow K⁺ channels open.
+pc14 | The signal arrives, special doors open, and one ion enters the terminal.
+pc15 | It has two charges and it also starts muscle contraction.
+pc16 | Temporal is about time, spatial is about places.
+pc17 | The message is cut or taken back by the one who sent it.
+pc18 | The same receptor feels chilli peppers. | Why do we say that chilli is "hot"? | Capsaicin opens the same channel as heat. The brain cannot tell the difference.
+pc19 | Fast needs some myelin, but this fibre is thin.
+pc20 | It closes the gate before and after the synapse. How many of these sentences help to do this?
+pc21 | It is not the sharp one. It arrives later. | Why do we feel two pains after one shock? | Two types of fibres leave the same place. The myelinated one arrives first, the other one later.
+pc22 | To see near, the lens must be round. What does the muscle do, and are the fibres then tight or loose? | Why are your eyes tired after hours of reading? | For near vision the ciliary muscle must stay contracted all the time.
+pc23 | The liquid around the hairs is special: which ion is abundant there?
+pc24 | One of these is after the thalamus, on the way to the cortex.
+pc25 | Three of these receive sensation. Which one gives motor orders?
+pc26 | Two simple tastes use channels: a salt and an acid. The three others use a receptor with G protein.
+pc27 | In smell, a messenger opens a channel and positive ions enter. Which ion normally leaves the cells?
+pc28 | Fight or flight.
+pc29 | Go from the top to the bottom: the releasing hormone, then the tropic hormone, then the final one.
+pc30 | You are running from a lion. Is it the time to digest? | Why does the body do this? | The blood goes to the muscles, the heart and the brain, which are needed at once to survive.
+pc36 | One of them loses its strength with distance. Can it travel far?
+pc37 | Look for the sentence with the word "only".
+pc38 | One of these receives the plan and executes it. It is the end of the line.
+pc39 | It is the main ion outside the cells, and its value is the same in the two liquids.
+pc40 | Feeling is behind the central sulcus. Is the hand on the side or on the middle face?
+pc41 | Small cells with small fields see details. Large cells see movement.
+aiphy2N1a-01 | It is a liquid, not a cell. What does water do around a fragile thing?
+aiphy2N1a-02 | It is made inside the ventricles and drained outside. In which direction does it flow?
+aiphy2N1a-03 | Hydro means water, cephalus means head.
+aiphy2N1a-04 | It is the same one in both systems at the first relay.
+aiphy2N1a-05 | Which sympathetic target uses the messenger of the other system? | Why does atropine make the skin dry and hot? | It blocks this messenger at the sweat glands, so the body cannot sweat.
+aiphy2N1a-06 | Voluntary muscle and ganglia use one type, organs use the other type.
+aiphy2N1b-01 | Derma means skin. | Why is it useful for the doctor? | An area of skin without feeling shows which level of the cord or which root is touched.
+aiphy2N1b-02 | Two adapt slowly and two adapt fast. Which one is full in the hand and near the surface?
+aiphy2N1b-03 | Two pains arrive at two different moments. What can explain it?
+aiphy2N1b-04 | Rubro means red.
+aiphy2N1b-05 | Between the spinal cord and the organ there is a relay. What is it called?
+aiphy2N1b-06 | Two legs and no arms. | Why are the arms normal? | The lesion is below the cervical cord. The nerves of the arms leave the cord above it.
+aiphy2N2a-01 | Many ears but only one mouth.
+aiphy2N2a-02 | They make proteins. Where in the neuron is this work done?
+aiphy2N2a-03 | Type I goes far. And type II?
+aiphy2N2a-04 | A channel is a door, not a pump. Does a door need energy?
+aiphy2N2a-05 | The inside is negative. Which ion is numerous inside and leaks out?
+aiphy2N2a-06 | At rest the membrane lets mainly one ion pass, so the rest is close to its value. Which one is it? | Why is the resting potential near this value? | At rest many K⁺ channels are open and almost no Na⁺ channel. K⁺ decides the voltage.
+aiphy2N2b-01 | Polarised means negative inside. De means to lose it.
+aiphy2N2b-02 | They are like waves around a stone in water.
+aiphy2N2b-03 | All the small signals meet at one place. Which place takes the decision?
+aiphy2N2b-04 | One is fast and makes the rise, the other one is slow and makes the fall.
+aiphy2N2b-05 | Absolute: is there any exception? | Why is this period useful? | It separates the action potentials and stops them from adding up or going back.
+aiphy2N2b-06 | Think of dominoes that have already fallen.
+aiphy2N2b-07 | A wide road with insulation is quick.
+aiphy2N2b-08 | Saltare means to jump. Where can the signal jump?
+aiphy2N2b-09 | After firing, a rest is needed. For which one is it true?
+aiphy2N2b-10 | The insulation is lost. Can the signal still jump? | Why can hot water make the signs worse? | Heat shortens the action potential. In a fibre without myelin, the current is then too weak to pass.
+aiphy2N2b-11 | The disease is central. Which cell works in the brain and which one in the nerves?
+aiphy2N3a-01 | The current arrives at a small space. What crosses it?
+aiphy2N3a-02 | It is an ion with two charges, and it enters the sending side.
+aiphy2N3a-03 | Inhibitory: the membrane goes away from the threshold. Which negative ion can do this?
+aiphy2N3a-04 | Temporal is in time: how many neurons do you need?
+aiphy2N3a-05 | One amino acid excites, another one calms. The one that excites is also in food as umami.
+aiphy2N3a-06 | What does the vagus nerve do to the heart? | Why can the same messenger excite one muscle and calm another one? | The effect depends on the receptor: nicotinic on the skeletal muscle, muscarinic on the heart.
+aiphy2N3a-07 | Direct means that the receptor is itself the door.
+aiphy2N3a-08 | There are three ways together, not only one.
+aiphy2N3a-09 | The scissors are blocked. What happens to the messenger? | Why does weakness come after the twitching? | The membrane stays depolarised. The Na⁺ channels stay inactivated and the muscle cannot answer any more.
+aiphy2N3a-10 | Spasms mean that the brake is lost. Which messenger is the brake? | Why does the jaw lock first? | Its motor nerve is short, so the toxin reaches the brainstem early.
+aiphy2N3b-01 | It is the first answer of the receptor. Small touch, small signal.
+aiphy2N3b-02 | Do you feel your blood pressure now?
+aiphy2N3b-03 | Think of the skin on one side, and of the ear and the tongue on the other side.
+aiphy2N3b-04 | Light for the eye, sound for the ear. What is a receptor made for?
+aiphy2N3b-05 | Every action potential has the same size. So what can change? | Why can the amplitude not be used? | The action potential is all or none. A strong stimulus gives the same size as a weak one.
+aiphy2N3b-06 | Tonic means that it continues. Which information do you need all day long?
+aiphy2N3b-07 | They like changes: on and off.
+aiphy2N3b-08 | The noise is always the same and harmless. Which ion makes the release weaker?
+aiphy2N3b-09 | After a bad shock, you jump at everything.
+aiphy2N3b-10 | First: to the cord. Third: to the cortex. And the second one?
+aiphy2N3b-11 | With which part do blind people read? | Why is it so precise there? | The receptors are very close together, their fields are small, and the cortex gives them a large area.
+aiphy2N3b-12 | The neuron in the middle silences its neighbours. Is the picture more or less clear?
+aiphy2N3b-13 | You forget your clothes too. Which type of receptor stops quickly?
+aiphy2N4-01 | One is a feeling, the other one is only a signal in the nerves. | Why can a person under anaesthesia have nociception without pain? | The nerves still carry the signal, but the brain is asleep and no feeling appears.
+aiphy2N4-02 | You step on a nail: how is the first feeling?
+aiphy2N4-03 | Slow means no myelin.
+aiphy2N4-04 | They have no capsule. The skin and the inside have many of them.
+aiphy2N4-05 | Chilli and hot soup. | Why does a cream with capsaicin reduce pain after some days? | It overstimulates the pain fibres. They lose their substance P and answer less.
+aiphy2N4-06 | A pain that stops would not protect you. | Why is this useful? | The pain continues as long as the danger is there, so the person has to do something.
+aiphy2N4-07 | Its name says that it is slow, and it also opens the vessels. One of the others calms pain.
+aiphy2N4-08 | Which substance is reduced by aspirin? | Why does an anti-inflammatory drug reduce this pain? | It blocks the enzyme that makes the substance, so the nerve endings become less sensitive.
+aiphy2N4-09 | Neo is new and fast. Where does it go?
+aiphy2N4-10 | Paleo is old and slow. Does it know exactly where the pain is?
+aiphy2N4-11 | Two messengers: one is quick and short, one is slow and lasts.
+aiphy2N4-12 | It is the natural morphine. Does it open or close the gate?
+aiphy2N4-13 | These places are in the midbrain and the medulla, and they send orders down.
+aiphy2N4-14 | Touch travels on large fibres. What do they wake up in the cord?
+aiphy2N4-15 | The brain confuses two places. Where do their nerves meet?
+aiphy2N4-16 | An organ can be sick for years without pain. Often only its capsule hurts. | Why does a large tumour of this organ finally hurt? | It stretches the capsule around it, and the capsule has pain receptors.
+aiphy2N4-17 | Two nerves enter the cord at the same level. Which one does the brain believe? | Why does the brain choose the arm? | It often receives signals from the skin and almost never from the heart, so it chooses the usual one.
+aiphy2N4-18 | You can cut this organ without pain, but not deprive it of blood.
+aiphy2N4-19 | The second pain is late and burning. Myelin or no myelin?
+aiphy2N5-01 | It is the first surface that the light meets, between air and water. | Why do you see badly under water? | Water has almost the same index as this surface, so the light is no longer bent there.
+aiphy2N5-02 | Divide 1 by the focal length in metres.
+aiphy2N5-03 | It fills the front of the eye. Which part, near the lens, makes it?
+aiphy2N5-04 | Rest makes the pupil small. Which cranial nerve moves most of the eye muscles?
+aiphy2N5-05 | One nerve sees, the other one moves. Are both pupils concerned? | Why does the doctor also look at the other pupil? | The signal goes to both sides in the midbrain. The other pupil must become small at the same time.
+aiphy2N5-06 | One nerve feels the face, another one closes the eyelids.
+aiphy2N5-07 | Near: the muscle works and lets the lens take its natural form.
+aiphy2N5-08 | There are three things: focus, the eyes turn in, the pupils become small.
+aiphy2N5-09 | The eye is too long. You need a lens that spreads the light. | Why does the patient see near objects well? | The rays from a near object focus further back, so they fall on the retina of this long eye.
+aiphy2N5-10 | Presbys means old man.
+aiphy2N5-11 | The surface is like a rugby ball, not a football.
+aiphy2N5-12 | At night all cats are grey.
+aiphy2N5-13 | You look straight at a word to read it. Which cells see details and colours?
+aiphy2N5-14 | It is the contrary of what you expect: this cell works in the dark. | Why does light close the channels? | Light activates an enzyme that breaks cGMP. Without cGMP the cation channels close.
+aiphy2N5-15 | Their axons make the optic nerve.
+aiphy2N5-16 | Only half of them cross: is it the side of the nose or of the temple?
+aiphy2N5-17 | L is for light, M is for music.
+aiphy2N5-18 | The tap is open but the drain is blocked. | Why is it an emergency? | The pressure presses the optic nerve. Its fibres die and the lost vision never returns.
+aiphy2N5-19 | He is 45 and his arms are too short. Is his distance vision good?
+aiphy2N5-20 | What is in the middle of the chiasm: what crosses or what stays on its side? | Why does the patient hit the doors? | These fibres see the outer half of each field. The patient loses the vision on both sides.
+aiphy2N6-01 | How fast it vibrates gives high or low. How strongly it vibrates gives loud or soft.
+aiphy2N6-02 | Sound passes badly from air to water. Something must help. | Why would we hear badly without it? | Almost all the sound would bounce on the fluid of the inner ear.
+aiphy2N6-03 | It is a tube, and a tube resonates. Which sounds are important for speech?
+aiphy2N6-04 | Two small muscles, each fixed on an ossicle.
+aiphy2N6-05 | It looks like the inside of a cell, not like the outside.
+aiphy2N6-06 | One row listens, three rows amplify.
+aiphy2N6-07 | The liquid above the hairs is rich in one ion.
+aiphy2N6-08 | Topos means place. High sounds are near the entry.
+aiphy2N6-09 | After the first relay, each side receives both ears. | Why does a lesion of one temporal lobe not make one ear deaf? | Each cortex receives sound from both ears, so the other side still works.
+aiphy2N6-10 | Old people lose high sounds first. Where do high sounds make the membrane move? | Why is this place damaged first? | All the sounds pass there first, so its hair cells suffer all the life.
+aiphy2N6-11 | The nerve and the cochlea are healthy. Which bridge does not move?
+aiphy2N7-01 | Close your eyes and stand on one leg: what do you miss, and what still helps you?
+aiphy2N7-02 | It is inside the skull, so it knows only one part of the body.
+aiphy2N7-03 | A canal is a circle: which movement turns in a circle?
+aiphy2N7-04 | Coffee in a turning cup finally turns with the cup. | Why do you feel that you turn when you stop? | The liquid goes on moving and bends the cupula in the other direction.
+aiphy2N7-05 | The canal of the side where you turn is happy.
+aiphy2N7-06 | Small stones fall when the head bends. | Why can these stones cause a vertigo? | A stone that leaves its place can enter a canal. It moves the liquid and gives a false signal of rotation.
+aiphy2N7-07 | Inferior is for what is behind and below.
+aiphy2N7-08 | Read this line and shake your head: where do your eyes go? | Why is this reflex useful? | The image stays fixed on the retina, so we can see clearly while we walk.
+aiphy2N7-09 | The patient has attacks of vertigo with noise in the ear. Is the nerve silent or irritated?
+aiphy2N7-10 | One eye goes out and the other does not follow. Which cable connects the two nuclei? | Why does this eye still move inwards for near vision? | Convergence uses another way. The muscle and its nerve are healthy.
+aiphy2N7-11 | Warm water makes the liquid move in the canal nearest to the outer ear.
+aiphy2N8-01 | Chilli is a pain and cold is a temperature. The fifth taste has a Japanese name.
+aiphy2N8-02 | Children refuse it, and many poisons have it.
+aiphy2N8-03 | Put sugar on a dry tongue: do you taste something?
+aiphy2N8-04 | Salt is sodium chloride. Which ion enters?
+aiphy2N8-05 | Lemon is an acid. What does an acid give?
+aiphy2N8-06 | They are mostly in the mouth, but not only on one organ.
+aiphy2N8-07 | A means without. Geusia is taste, osmia is smell.
+aiphy2N8-08 | You enter a room with a smell: do you still notice it after five minutes?
+aiphy2N8-09 | Phantom: something that is not there.
+aiphy2N8-10 | It is common in old people. Which disease with a tremor can start with it?
+aiphy2N8-11 | When you have a cold, food has no flavour. Is it your tongue? | Why does flavour depend on the nose? | The odours of the food go up behind the palate while we chew. The brain adds them to the taste.
+aiphy2N8-12 | Sick, thirsty, and a sweet fruit smell. | Why does the breath smell? | Without insulin the liver makes ketones. Acetone is volatile and leaves with the breath.
+aiphy2N9-01 | Eu means good.
+aiphy2N9-02 | At first the body fights, then it copes. When does it break?
+aiphy2N9-03 | Which way is faster: a nerve or a chain of hormones?
+aiphy2N9-04 | You must run. Which organ can wait?
+aiphy2N9-05 | R is for releasing, from the top. T is for tropic, from the pituitary.
+aiphy2N9-06 | Three layers: salt, sugar, sex. Cortisol is the sugar one.
+aiphy2N9-07 | It prepares fuel for the fight. | Why can a long treatment with cortisone give diabetes? | The liver makes more glucose and the tissues answer less to insulin.
+aiphy2N9-08 | It is the area of memory. One of the others is the area of fear. | Why does a very long stress make this area weaker? | Too much cortisol damages its neurons. It then brakes the axis less, and the stress continues.
+aiphy2N9-09 | A little stress helps, a long one wears out. What becomes weak and what goes up?
+aiphy2N9-10 | Three months: which hormone stays high? | Why does he catch every cold? | Cortisol stops the lymphocytes and the inflammation, so the defences are weaker.
+finphy2N1b-01 | To stay standing you need to extend. Which system fights against a fall?
+finphy2N1b-02 | It looks like an onion, deep in the skin, and it adapts fast. | Why does it feel only changes? | Its layers slide and take the pressure away. The nerve inside feels only the start and the end.
+finphy2N1b-03 | The posterior way carries fine things. What is left for this one?
+finphy2N1b-04 | A door in the cord closes when large fibres are active.
+finphy2N3b-01 | One crosses at once, near its entry. The other one goes up first. | Why does half a cut cord give signs on both sides? | Pain has already crossed but fine touch has not. So each one is lost on a different side.
+finphy2N3b-02 | Mono means one: count the synapses.
+finphy2N3b-03 | Think of the nerves of the face, the throat and the vagus.
+finphy2N3b-04 | You take your hand away from the fire. Which movement does the elbow make?
+finphy2N7-01 | Two small bags with stones that weigh.
+finphy2N8-01 | Salt and acid are ions and enter by channels. The three others are molecules.
+finphy2N8-02 | Its enzyme is called adenylate cyclase.
+finphy2N8-03 | Hypo means less, a means none.
+finphy2N9-01 | Salt, sugar, sex, from outside to inside.
+finphy2N9-02 | First the shock, then the fight, then the end of the strength.

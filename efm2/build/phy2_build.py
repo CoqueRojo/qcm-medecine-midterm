@@ -3,8 +3,8 @@ and Neurophysiology + Muscle (Pr Covasa, from the physio2 guide capture norm/phy
 import json, re, collections
 RB = json.load(open('raw/renalbio.json'))
 PH = json.load(open('norm/phy.json'))
-ABBR = [('MT25', 'Midterm 2025'), ('JUN23', 'Exam Jun 2023'), ('RTB23', 'Resit 2023'), ('RT23', 'Resit 2023'), ('FIN', 'Final (old paper)'),
-        ('CLASS 2026', 'Class 2026'), ('PAIN QUIZ', 'Pain class quiz'), ('STRESS QUIZ', 'Stress class quiz'), ('FINAL-SESSION QUIZ', 'Last-session class quiz'),
+ABBR = [('MT25', 'Midterm 2025'), ('JUN23', 'Exam Jun 2023'), ('RTB23', 'Resit 2023'), ('RT23', 'Resit 2023'), ('FINAL-SESSION QUIZ', 'Last-session class quiz'), ('FIN', 'Final (old paper)'),
+        ('CLASS 2026', 'Class 2026'), ('PAIN QUIZ', 'Pain class quiz'), ('STRESS QUIZ', 'Stress class quiz'),
         ('CLASS QUIZ 2025-26', 'Muscle class quiz 2025-26'), ('QUIZ', 'Last-session class quiz')]
 def srcs(s):
     n = None

@@ -13,7 +13,7 @@ const ROOT = path.join(__dirname, '..'), F = require('../finals.js'), OUT = path
 function bank() {
   const M = {}, E = { add(m) { M[m.id] = m; }, more(id, q) { M[id].q.push(...q); } }, c = { EFM2: E };
   vm.createContext(c);
-  for (const mid of Object.keys(F.CFG)) for (const f of [mid, 'ai-' + mid]) vm.runInContext(fs.readFileSync(path.join(ROOT, 'data', f + '.js'), 'utf8'), c);
+  for (const f of [...Object.keys(F.CFG).flatMap(mid => [mid, "ai-" + mid]), "mid25"]) vm.runInContext(fs.readFileSync(path.join(ROOT, "data", f + ".js"), "utf8"), c);
   return M;
 }
 // a small random generator with a seed: the same command gives the same papers
