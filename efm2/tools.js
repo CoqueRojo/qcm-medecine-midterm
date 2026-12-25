@@ -55,7 +55,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
-    ['2026-12-25', '#/videos/vf', 'Short videos: Vital Functions and First Aid have theirs too'],
+    ['2026-12-25', '#/videos/vf', 'Vital Functions and First Aid: a short video for each big chapter'],
     ['2026-12-25', '#/final', 'Final exam training: the questions are balanced between all the chapters of the exam'],
     ['2026-12-25', '#/s3/bioc', 'Clinical Biochemistry: the four chapters that are not on the final are marked and left out of the training'],
     ['2026-12-24', '#/s3/vf/vf', 'Vital Functions: a new chapter, Immune system'],
