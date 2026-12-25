@@ -459,6 +459,38 @@ body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
 .chg.no button b{color:var(--muted)}
 .offl{margin:21px 0 0}
 
+/* ---------- small phones (25 Dec 2026): nothing cut at the right edge ---------- */
+/* the 14 days of the goal share the width of their card */
+.dg-d i{flex:0 1 14px;width:auto;min-width:0;height:auto;aspect-ratio:1}
+.mp-t{min-width:0}
+@media (max-width:350px){
+  .mp-h .ves{width:55px;height:55px;border-radius:21px}
+  .mp-h h1{font-size:23px}
+  .sk a{width:15px}.sk a span{font-size:8px}
+  .lbx-ft{gap:5px}.lbx-ft .btn{padding:8px 13px}
+  .lbx-md button{padding:5px 8px;font-size:13px}
+}
+.mod .d{text-align:center}
+.dtop i{font-style:normal}
+@media (max-width:560px){.dtop i{display:none}}
+.fxparts span{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+.rad-h h1{font-family:var(--sans);font-weight:800;letter-spacing:-.034em;font-size:clamp(30px,4.6vw,44px)}
+/* the parts of a summary stay just under the top bar; they were cut by it */
+.snav{top:var(--toph,60px)}
+.stp .sn{padding-top:0;top:8px}
+[data-theme=dark] .dpc-c.on{color:#06222f}
+/* no blur behind the bars any more: a see-through bar let the text under it show */
+.top,[data-theme=dark] .top,.tabbar,.nav{background:var(--card)}
+.snav,.cal-dh,.evnav.nav{background:var(--bg)}
+/* iPad upright: the white button goes under the title, which it covered */
+@media (min-width:761px) and (max-width:960px){
+  .mp-h{grid-template-columns:auto 1fr;gap:13px 21px;padding:21px}
+  .mp-h .ves{width:89px;height:89px}
+  .mp-go{grid-column:1/-1;max-width:none}
+}
+.rbar{top:calc(var(--toph,60px) + 53px)}
+.part{scroll-margin-top:calc(var(--toph,60px) + 60px)}
+
 /* ---------- values to remember (#/sheet/<module>, and the box of a chapter summary): the value under a yellow marker ---------- */
 .kvs{list-style:none;margin:0 0 21px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:13px}
 .kv{display:flex;flex-direction:column;gap:5px;padding:13px;border:1px solid var(--line);border-radius:var(--r3);background:var(--card)}
