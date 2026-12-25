@@ -443,8 +443,8 @@ const EFM2 = (() => {
     if (PAT.has(mid, f)) l.push(['#/patient' + to, 'patient', 'Virtual patient', many(PAT.count(f), 'patient'), 'vp-lk']);
     if (LAB.has(mid, f)) { const s = LAB.sum(mid, f); l.push(['#/lab/' + mid + to, 'lab', 'Label the diagrams', s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram'), 'lbx-lk']); }
     if (mid === PICMOD) l.push(['#/photos' + to, 'photos', 'Describe the picture', 'photos, X-rays, ECGs', 'pclk']);
-    const sh = sheetOf(mid).filter(x => !f || x.sub === f).reduce((t, x) => t + x.items.length, 0);
-    if (sh) l.push(['#/sheet/' + mid, 'sheet', 'Formulas and normal values', many(sh, 'line')]);
+    const sh = sheetOf(mid).filter(x => !f || x.sub === f).reduce((t, x) => t + keyVals(x).length, 0);
+    if (sh) l.push(['#/sheet/' + mid, 'sheet', 'Values to remember', many(sh, 'value')]);
     if (asked(mid).length) l.push(['#/radar/' + mid, 'hot', 'Most asked', 'in past exams']);
     return l;
   }
@@ -913,6 +913,7 @@ const EFM2 = (() => {
       <section id="s" class="part"><h2 class="ph">Summary</h2>
         ${d.goal ? `<p class="goal"><b>After this summary you can</b> ${d.goal}</p>` : ''}
         ${d.hot ? `<div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>` : ''}
+        ${keyBox(d.mod, d.sub, d.code)}
         <div class="rbar"><label class="sw"><input type="checkbox" id="recall"><span></span>Recall mode</label><span class="small">Hides the answers: say them aloud from the questions on the left, then tap to check.</span></div>
         <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${(x.cue || []).map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
           <div class="bd"><h3>${x.title}</h3>${x.key ? `<p class="key">${x.key}</p>` : ''}<div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
@@ -1384,16 +1385,31 @@ const EFM2 = (() => {
     if (focus) { const el = document.getElementById('mk-' + focus); if (el) el.scrollIntoView(); }
   }
 
-  /* ---------- formulas and normal values (Biochemistry, Physiology 2): copied from the checked summaries (sheets.js) ---------- */
+  /* ---------- values to remember (Biochemistry, Physiology 2): the few that a paper asked without giving the normal range, or that
+     the prof stressed, lit up first; every other normal value and formula stays folded below (sheets.js, SAM 25 Dec 2026) ---------- */
   const SHEETS = window.EFM2_SHEETS || {}, sheetOf = mid => (SHEETS[mid] || []).filter(x => !notFin(mid, sumCh(mid, x.sub, x.ch)));
+  const keyVals = c => c.items.filter(x => x.k);
+  const keyCard = (x, foot) => `<li class="kv${x.f ? ' f' : ''}"><b>${esc(x.t)}</b><p>${x.v.split(' · ').map(v => `<span><mark>${esc(v.replace(/(\d) (?=[a-zA-Z%°])/g, '$1\u00a0').replace(/([<>±]) /g, '$1\u00a0'))}</mark></span>`).join('')}</p><small>${[x.w ? esc(x.w[0].toUpperCase() + x.w.slice(1)) : '', x.s ? 'Came up in: ' + esc(x.s.join(', ')) : ''].filter(Boolean).join('. ')}</small>${foot || ''}</li>`;
+  // the box at the top of a chapter summary
+  const keyBox = (mid, sid, code) => { const c = sheetOf(mid).find(x => x.sub === sid && x.ch === code), k = c ? keyVals(c) : [];
+    return k.length ? `<div class="kvbox"><h3 class="lb">Value${k.length > 1 ? 's' : ''} to remember</h3><ul class="kvs">${k.map(x => keyCard(x)).join('')}</ul><p class="small"><a href="#/sheet/${mid}">All the values to remember</a></p></div>` : ''; };
   function sheetView(mid) {
     const m = DATA[mid], mm = modMeta(mid), l = sheetOf(mid); if (!m || !l.length) return home();
-    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Formulas and normal values', '#/sheet/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Formulas and normal values', '#/sheet/' + mid]]);
-    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Formulas and normal values</h1>
-      <p>Copied from the course summaries of this site, chapter by chapter: when a value differs between two chapters or two profs, each one is given where it was taught. Check a value on its chapter before the exam.</p>
+    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Values to remember', '#/sheet/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Values to remember', '#/sheet/' + mid]]);
+    const nk = l.reduce((t, c) => t + keyVals(c).length, 0), rest = l.map(c => ({ sub: c.sub, ch: c.ch, items: c.items.filter(x => !x.k) })).filter(c => c.items.length), nr = rest.reduce((t, c) => t + c.items.length, 0);
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Values to remember</h1>
+      <p>Only the ${nk} values worth learning: those that came up in the papers, class tests and TD we have, or that the prof stressed. Learn these, not the whole list of normal values.</p>
+      ${mid === 'bioc' ? '<p>In the June 2023 exam, the normal range was printed next to each lab result. It is not confirmed for this year.</p>' : ''}
       <p class="shp"><button class="btn go" type="button" id="shprint">Print this page</button></p></header>`;
     for (const s of m.subs) {
-      const cs = l.filter(x => x.sub === s.id); if (!cs.length) continue;
+      const cs = l.filter(x => x.sub === s.id && keyVals(x).length); if (!cs.length) continue;
+      if (m.subs.length > 1) h += `<h2 class="sec">${esc(s.title)}</h2>`;
+      h += `<ul class="kvs" style="--cc:${tc(s.color)}">${cs.map(c => keyVals(c).map(x => keyCard(x, `<a href="${subLink(mid, s.id)}/summary/${encodeURIComponent(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(sumTitle(mid, s.id, c.ch))}</a>`)).join('')).join('')}</ul>`;
+    }
+    h += offLine(mid) + `<details class="shall"><summary>The other normal values and formulas <small>${nr}, only to look at</small></summary>
+      <p class="small">From the course summaries, chapter by chapter. When two chapters or two profs differ, each value is given where it was taught.</p>`;
+    for (const s of m.subs) {
+      const cs = rest.filter(x => x.sub === s.id); if (!cs.length) continue;
       if (m.subs.length > 1) h += `<h2 class="sec">${esc(s.title)}</h2>`;
       h += `<div class="shv" style="--cc:${tc(s.color)}">${cs.map(c => {
         const title = sumTitle(mid, s.id, c.ch), vals = c.items.filter(x => !x.f), fs = c.items.filter(x => x.f);
@@ -1401,7 +1417,7 @@ const EFM2 = (() => {
           ${vals.length ? `<table class="sh-t"><tbody>${vals.map(x => `<tr><th scope="row">${esc(x.t)}</th><td>${esc(x.v)}</td></tr>`).join('')}</tbody></table>` : ''}
           ${fs.map(x => `<p class="sh-f"><b>${esc(x.t)}</b><span>${esc(x.v)}</span></p>`).join('')}</section>`; }).join('')}</div>`;
     }
-    h += offLine(mid) + `<p class="small sh-foot">EFM2 revision · ${esc(mm.title)} · formulas and normal values from the course summaries.</p>`;
+    h += `</details><p class="small sh-foot">EFM2 revision · ${esc(mm.title)} · values from the course summaries.</p>`;
     $('#app').innerHTML = h;
     $('#shprint').onclick = () => window.print();
   }
@@ -1419,7 +1435,7 @@ const EFM2 = (() => {
     let trapsOnly = false; try { trapsOnly = localStorage.getItem('efm2-evet') === '1'; } catch (e) { }
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : dl === 0 ? ' · today' : ''}</p><h1>The morning sheet</h1>
       <p>Read it again the morning of the exam: for each chapter, what you must know (${nk} lines) and the traps to avoid (${nt}). Every line comes from the course summaries of this site; tap a chapter to open it.</p>
-      <p class="shp evbar"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label></p></header>`;
+      <p class="shp evbar"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label>${sheetOf(mid).some(c => keyVals(c).length) ? `<a class="btn" href="#/sheet/${mid}">Values to remember</a>` : ''}</p></header>`;
     if (top.length) h += `<section class="evtop"><h2>Asked most by the profs</h2><p>${top.map(c => `<a href="#ev-${esc(c.sub)}-${esc(c.ch)}" data-evj="ev-${esc(c.sub)}-${esc(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(sumTitle(mid, c.sub, c.ch))}<small>${n[c.sub + '|' + c.ch]} q</small></a>`).join('')}</p></section>`;
     h += `<div class="evall${trapsOnly ? ' tonly' : ''}" id="evall">`;
     for (const s of m.subs) {
@@ -2610,7 +2626,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)

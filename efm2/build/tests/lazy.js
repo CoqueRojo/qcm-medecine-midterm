@@ -1,6 +1,6 @@
 // Loading by module and the formulas sheet (lot 3, Dec 2026): the home page does not load the AI questions, clinical cases
 // and TD (about 1 MB); a module loads its own when opened, a QCM of AI questions comes back after a reload, a starred AI
-// question shows in My favourites; #/sheet/<module> lists the formulas and normal values and can be printed.
+// question shows in My favourites; #/sheet/<module> shows the values to remember, the others folded, and can be printed.
 // Run: python3 -m http.server 8765 from the repo root, then: node lazy.js [outdir]  (needs playwright)
 const { chromium, devices } = require('playwright');
 const URL = 'http://localhost:8765/efm2/index.html', OUT = process.argv[2] || '/tmp';
@@ -42,12 +42,21 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     ok(!got.length, `${tag} home again: nothing extra`);
     await p.goto(URL + '#/fav'); await p.waitForTimeout(1500);
     ok((await p.textContent('.favq')).includes('1 starred') && got.includes('ai-sem1'), `${tag} My favourites loads the AI files to show the starred AI question`);
-    // the formulas sheet
+    // values to remember: the few key ones as cards, every other one folded below, nothing lost
     for (const mid of ['bioc', 'phy2']) {
       await p.goto(URL + '#/sheet/' + mid); await p.waitForTimeout(700);
-      const s = await p.evaluate(mid => ({ want: EFM2_SHEETS[mid].filter(c => !(EFM2_FINALS.OFF[mid] || []).includes(c.ch)).reduce((t, c) => t + c.items.length, 0), wch: EFM2_SHEETS[mid].filter(c => !(EFM2_FINALS.OFF[mid] || []).includes(c.ch)).length, n: document.querySelectorAll('.sh-t tr, .sh-f').length, ch: document.querySelectorAll('.sh-ch').length, link: [...document.querySelectorAll('.sh-ch h3 a')].every(a => /\/summary\//.test(a.getAttribute('href'))), pr: !!document.querySelector('#shprint') }), mid);
-      ok(s.n === s.want && s.ch === s.wch && s.n > 20 && s.link && s.pr, `${tag} sheet ${mid}: ${s.n} lines in ${s.ch} chapters, each linked to its summary, print button`);
+      const s = await p.evaluate(mid => { const c = EFM2_SHEETS[mid].filter(c => !(EFM2_FINALS.OFF[mid] || []).includes(c.ch)), it = c.flatMap(c => c.items);
+        return { want: it.filter(x => !x.k).length, key: it.filter(x => x.k).length, wch: c.filter(c => c.items.some(x => !x.k)).length, n: document.querySelectorAll('.shall .sh-t tr, .shall .sh-f').length, k: document.querySelectorAll('.kv').length,
+          why: [...document.querySelectorAll('.kv small')].every(x => x.textContent.trim()), ch: document.querySelectorAll('.sh-ch').length, shut: !document.querySelector('.shall').open, link: [...document.querySelectorAll('.sh-ch h3 a, .kv a')].every(a => /\/summary\//.test(a.getAttribute('href'))), pr: !!document.querySelector('#shprint'), wide: document.documentElement.scrollWidth - innerWidth }; }, mid);
+      ok(s.k === s.key && s.k >= 10 && s.k <= 20 && s.why && s.n === s.want && s.ch === s.wch && s.shut && s.link && s.pr && s.wide <= 0, `${tag} sheet ${mid}: ${s.k} values to remember with their reason, ${s.n} others folded, linked to the summaries, print button`);
+      await p.screenshot({ path: `${OUT}/values-${tag}-${mid}.png`, fullPage: true });
     }
+    // the same values at the top of the chapter summary; none for a chapter that is not on the final
+    await p.goto(URL + '#/s3/bioc/bc/summary/C8'); await p.waitForSelector('#s'); await p.waitForTimeout(500);
+    ok((await p.$$('#s .kvbox .kv')).length === 4, `${tag} summary C8: its 4 values`);
+    await (await p.$('.kvbox')).scrollIntoViewIfNeeded(); await p.waitForTimeout(200); await p.screenshot({ path: `${OUT}/values-${tag}-C8.png` });
+    await p.goto(URL + '#/s3/bioc/bc/summary/C9'); await p.waitForTimeout(900); ok(await p.$('#s') && !(await p.$('.kvbox')), `${tag} summary C9 (not on the final): no box`);
+    await p.goto(URL + '#/sheet/phy2'); await p.waitForTimeout(500);
     if (tag === 'pc') {
       await p.emulateMedia({ media: 'print' });
       const hid = await p.evaluate(() => ['.top', '.lnav', '#shprint'].map(x => { const e = document.querySelector(x); return !e || getComputedStyle(e).display === 'none' || getComputedStyle(e.closest('.shp') || e).display === 'none'; }));
