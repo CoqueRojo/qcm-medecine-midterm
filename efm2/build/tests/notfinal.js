@@ -25,7 +25,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     ok(await wide() <= 0, `${tag} part page fits the screen`); await shot('part');
     await go('#/s3/bioc/bc/summary'); ok((await txt('.sumlist .finb.no')).length === 4, `${tag} course list: 4 labels`);
     await go('#/s3/bioc/bc/summary/C9', 1200); ok(/will not be asked/.test((await txt('.shead .finl')).join()), `${tag} C9 course: says it is not on the final`); await shot('course');
-    for (const [k, off] of [['exam', ['C6', 'C9', 'C12']], ['practice', OFF], ['td', ['C6', 'C9']]]) {
+    for (const [k, off] of [['exam', ['C6', 'C9', 'C12']], ['practice', OFF], ['td', ['C6', 'C9', 'C14']]]) {
       await go('#/s3/bioc/bc/' + k, 900);
       const on = await p.$$eval('.chs li[data-ch].on', l => l.map(x => x.dataset.ch)); ok(on.length > 3 && !on.some(c => OFF.includes(c)), `${tag} ${k}: not ticked at first (${on})`);
       ok((await txt('.chs .finb.no')).length === 4, `${tag} ${k}: labelled`);
