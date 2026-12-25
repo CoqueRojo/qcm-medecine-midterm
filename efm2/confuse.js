@@ -95,12 +95,12 @@ window.EFM2CONF = (() => {
       w.focus({ preventScroll: true });
     };
     const answer = j => {
-      const q = Q[i], w = $('.cf-q', box), good = j === q.i; if (w.dataset.d) return;
+      const q = Q[i], w = $('.cf-q', box), good = j === q.i, F = window.EFM2FLAG; if (w.dataset.d) return;
       w.dataset.d = 1; good ? ok++ : miss.push(q);
       $$('[data-o]', box).forEach(b => { const o = +b.dataset.o; b.disabled = true; if (o === q.i) b.classList.add('ok'); else if (o === j) b.classList.add('ko'); });
       $('.cf-p .on', box).className = 'on ' + (good ? 'ok' : 'ko');
       $('.cf-f', box).innerHTML = `<p class="cf-r ${good ? 'ok' : 'ko'}">${good ? 'Right' : `No, it is <b>${q.t.c[q.i]}</b>`}</p>${table({ t: '', c: q.t.c, r: [q.r] }).replace('<h3></h3>', '')}${(q.t.n || []).map(x => `<p class="cf-n">${x}</p>`).join('')}
-        <button class="btn go" type="button" data-n>${i + 1 < Q.length ? 'Next' : 'See the result'}</button>`;
+        <button class="btn go" type="button" data-n>${i + 1 < Q.length ? 'Next' : 'See the result'}</button><div class="fl-at">${F.btn(`mix:${mid}-${q.s}-${q.c}:${F.plain(q.r[0]).slice(0, 40)}`, { m: mid, c: q.c, q: F.plain(`${q.t.t}: ${q.r[0]}, ${q.r[1][q.i]}`), a: F.plain(q.t.c[q.i]), k: "Don't mix up", h: `#/mix/${mid}/${q.s}-${encodeURIComponent(q.c)}` })}</div>`;
       const n = $('[data-n]', box); n.onclick = () => { i++; i < Q.length ? ask() : end(); };
       n.focus({ preventScroll: true });
       const over = n.getBoundingClientRect().bottom - innerHeight + 16; if (over > 0) scrollBy({ top: over, behavior: 'smooth' });

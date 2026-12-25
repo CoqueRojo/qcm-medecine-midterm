@@ -142,14 +142,16 @@ window.EFM2QUICK = (() => {
       if (!good || x.again || lv < 1 || due(x.r)) note(x.key, q[0], to);
       if (!good && (x.tries || 0) < 3) Q.splice(Math.min(Q.length, i + 4), 0, { ...x, again: 1, tries: (x.tries || 0) + 1 });
       head();
+      const F = window.EFM2FLAG, flag = `<div class="fl-at">${F.btn(`qf:${x.key}:${q[0]}`, { m: mid, c: x.c, q: F.plain(q[1]), a: F.plain(q[2][0]), k: 'Quick fire', h: `#/quick/${mid}/${x.s}-${encodeURIComponent(x.c)}` })}</div>`;
       const src = source(x.key, q[4]), wait = () => { const n = $('[data-n]', K); n.onclick = next; n.focus({ preventScroll: true }); };
       if (good) {
-        $('.qf-f', K).innerHTML = `<p class="qf-y">Right</p>${src}`; timer = setTimeout(next, 750);
+        $('.qf-f', K).innerHTML = `<p class="qf-y">Right</p>${src}${flag}`; timer = setTimeout(next, 750);
         // the slide was asked for: the round waits
-        const s = $('.qf-src', K); if (s) s.addEventListener('click', e => { if (!e.target.closest('button') || $('[data-n]', K)) return; clearTimeout(timer); s.insertAdjacentHTML('afterend', '<button class="btn go" type="button" data-n>Next</button>'); wait(); });
+        // (or a mistake is being reported)
+        const s = $('.qf-f', K); s.onclick = e => { if (!e.target.closest('button') || $('[data-n]', K)) return; clearTimeout(timer); $('.fl-at', s).insertAdjacentHTML('beforebegin', '<button class="btn go" type="button" data-n>Next</button>'); wait(); };
         return;
       }
-      $('.qf-f', K).innerHTML = `<p class="qf-z">${j < 0 ? 'Too late' : 'No'}: <b>${q[2][0]}</b></p><p>${q[3]}</p>${src}<button class="btn go" type="button" data-n>Next</button>`;
+      $('.qf-f', K).innerHTML = `<p class="qf-z">${j < 0 ? 'Too late' : 'No'}: <b>${q[2][0]}</b></p><p>${q[3]}</p>${src}<button class="btn go" type="button" data-n>Next</button>${flag}`;
       wait(); const n = $('[data-n]', K);
       const over = n.getBoundingClientRect().bottom - innerHeight + ($('#tabbar') && $('#tabbar').offsetHeight || 0) + 16; if (over > 0) scrollBy({ top: over, behavior: 'smooth' });
     };
