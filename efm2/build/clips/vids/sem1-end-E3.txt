@@ -1,0 +1,34 @@
+!title: Parathyroid: the calcium guards
+!sub: Semiology 1 · Endocrinology
+!ac: #86198f
+@open ef/pics/carpopedal.webp c=0,0,1,1
+Yesterday, they took out his thyroid. >> T Yesterday: thyroid *surgery*
+Today, his hand closes, alone. He cannot open it. >> T Today: his *hand* closes
+They took something else, by mistake. >> T TITLE
+@fig ef/sum/img/end/end-p14-26.png | Four grains of rice
+Four small glands, behind the thyroid. >> F && O@"Four" .295,.33,.07,.07 && O@"Four" .69,.33,.07,.07 && O@"Four" .295,.6,.07,.07 && O@"Four" .69,.6,.07,.07 && N@"Four" *4* glands, *behind* the thyroid
+They watch the calcium, all day. >> F && N@"calcium" They guard the *calcium*
+@list | When calcium is low, they send PTH
+It takes calcium from the bone. >> + *Bone* gives calcium
+The kidney keeps the calcium, and throws away the phosphate. >> + *Kidney* keeps Ca, throws P
+And with vitamin D, the gut takes more. >> + Vitamin D: the *gut* absorbs more
+@fig sem1-end-E3-0 w | Too much PTH: too much calcium
+Stones, in the kidney. Bones, that hurt and break. >> F && H@"Stones" STONES && H@"Bones" BONES
+Groans, the belly. Moans, the mood. >> F && H@"Groans" GROANS && H@"Moans" MOANS
+But the most frequent? Nothing at all! You find it by chance. >> F
+@big | Read the blood
+Calcium up, phosphate down, {PTH|P T H} up. >> T@"Calcium" Ca *↑* · P *↓* · PTH *↑* | primary hyperparathyroidism: an adenoma in 90 %
+And a trap. A normal {PTH|P T H}, with a high calcium, is not normal. It must be low. >> T@"trap" Ca ↑ + "normal" PTH = *abnormal*
+@fig ef/sum/img/end/end-p14-27.png | Not enough: the nerves go crazy
+Put a cuff on the arm. The hand closes. Trousseau. >> F && O@"hand" .6,.33,.36,.18 && N@"Trousseau" *Trousseau*: cuff → hand closes
+Tap the cheek. The lip jumps. Chvostek. >> F && O@"cheek" .85,.75,.14,.17 && N@"Chvostek" *Chvostek*: tap → lip jumps
+Calcium is too low. >> F && N@"low" Calcium too *low*
+@big | And secondary?
+The glands are fine, but they must work hard. Vitamin D is low, or the kidney is failing. >> T@"Vitamin" *Secondary*: vitamin D ↓ or kidney failure
+@quiz
+Tetany. Too much {PTH|P T H}, or not enough? >> ? *Tetany*. Too much PTH, or not enough?
+Not enough. Tetany is always low calcium. >> = Not enough: tetany = *low* calcium
+@recap
+Keep three things. Stones, bones, groans, moans. >> +@"Stones" *Stones*, bones, groans, moans
+Often, no sign at all. >> + Often *silent*: found by chance
+Tetany after neck surgery, low calcium. >> + Neck surgery + *tetany* = low calcium

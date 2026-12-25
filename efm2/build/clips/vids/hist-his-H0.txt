@@ -1,0 +1,33 @@
+!title: Why study the history of medicine?
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/cover.png c=0,0,1,1
+A healer of old Egypt, and a doctor of today, sit together. >> T An old healer, a *new doctor*
+They disagree on almost everything. >> T They disagree on *everything*
+But they have the same patient. So, who will laugh at whom? >> T TITLE
+@vs The big paradox | The same | What changes
+Pain, fear, and the wish to heal. That never changes. >> L@"Pain" *pain*, fear, uncertainty && L@"heal" the wish to *heal*
+But the explanation changes. And the method too. >> R@"explanation" the *explanation* && R@"method" the *method*
+@list | Three ways to see the body
+One. Balance. You are healthy when everything is in harmony. >> +@"Balance" *Balance* | the four humours
+Two. Faith. Illness is a test, or a punishment. >> +@"Faith" *Faith* | a test, a punishment
+Three. Evidence. We open, we measure, we take pictures. >> +@"Evidence" *Evidence* | dissection, microscope, imaging
+@big | The trap
+They are not three steps, one after the other. They lived side by side. >> T@"steps" ✗ NOT three *steps* | they lived *side by side*
+@fig img/h/urine.png | Will the future laugh at us?
+Some old treatments look crazy. But the best schools taught them. >> F && N@"schools" Taught in school ≠ *correct*
+So, which of our ideas will look crazy tomorrow? >> F && N@"tomorrow" Our knowledge stays *open to revision*
+@list | Four kinds of progress
+Scientific. Therapeutic. >> +@"Scientific" *Scientific* && +@"Therapeutic" *Therapeutic*
+Ethical. And social. >> +@"Ethical" *Ethical* && +@"social" *Social*
+They do not walk at the same speed. A rich machine, but not for everyone. >> +@"speed" ✗ NOT the same speed | a new machine, *unequal access*
+@list | Five lessons: History Can Change Every Practice
+H, humility. C, critical thinking. >> +@"humility" *H*umility && +@"critical" *C*ritical thinking
+C again, context. E, ethics. P, perspective. >> +@"context" *C*ontext && +@"ethics" *E*thics && +@"perspective" *P*erspective
+@quiz
+Does history teach us to reject modern medicine? >> ? Does history say: *reject* modern medicine?
+No. It teaches us to stay humble. And not every opinion is equal. >> = No. It teaches *humility*
+@recap
+Keep three things. Same questions, new answers. >> +@"Same" *Same questions*, new answers
+Balance, faith, evidence. Side by side. >> + *Balance, faith, evidence*: together
+Humility. It is the first lesson. >> + *Humility* first

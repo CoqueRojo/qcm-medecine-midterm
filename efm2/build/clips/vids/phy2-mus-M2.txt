@@ -1,0 +1,33 @@
+!title: How a muscle pulls
+!sub: Physiology 2 · Muscle
+!ac: #be123c
+@open ef/sum/img/mus/m_xb.jpg c=.268,.018,.532,.222
+You close your hand. Inside, millions of small heads pull on small ropes. >> T You close your hand
+They catch, they pull, they let go. Again, and again. >> T Millions of heads *catch, pull, let go*
+Who tells them to start? >> T TITLE
+@fig ef/sum/img/mus/m_short.jpg c=.25,.07,.93,.293 cut w | The ropes slide: before
+Here, the muscle is relaxed. Look at the clear zone, in the middle. This is the {H zone|H zone}. >> F && O@"clear" .532,.115,.05,.025
+@fig ef/sum/img/mus/m_short.jpg c=.25,.716,.93,.985 cut w | The ropes slide: after
+Now it contracts. The thin filaments slide to the middle. >> F
+The {H zone|H zone} disappears. The {I band|I band} becomes smaller. >> F && O@"H zone" .564,.93,.05,.035 && O@"I band" .653,.945,.045,.045
+But the {A band|A band} does not change. Never. >> F && O@"A band" .774,.93,.09,.035
+@fig ef/sum/img/mus/m_actmyo.jpg c=.1,.39,.522,.95 cut | The switch is calcium
+At rest, a small rope covers the actin. This is tropomyosin. It says, no entry. >> F && O@"tropomyosin" .24,.478,.09,.03 && N@"entry" *Tropomyosin* covers the sites
+Then calcium arrives. It binds to troponin, not to tropomyosin. >> F && O@"troponin" .43,.586,.06,.04 && N@"calcium" Calcium binds *troponin*
+Troponin moves the rope, and now the sites are open. >> F && O@"sites" .42,.8,.05,.05 && N@"open" The sites are *open*
+@fig phy2-mus-M2-0 c=0,0,1,.89 cut w | The cycle of the heads
+The head binds the actin. >> F && H@"binds" ② cross
+It pulls. This is the power stroke. {ADP|A D P} and phosphate leave. >> F && H@"pulls" ③ power && H@"leave" ADP + Pi leave
+A new {ATP|A T P} comes, and the head lets go. >> F && H@"lets" ④ detach;ATP binds
+The {ATP|A T P} is cut, and the head is ready again. >> F && H@"cut" ⑤ re-cocking;ATP → ADP
+It turns, as long as there is calcium, and {ATP|A T P}. >> F && H@"turns" repeats;while Ca²⁺;+ ATP
+@fig ef/sum/img/mus/m_lt.jpg c=.29,.04,.67,.37 cut | The best length
+Too short, or too long, the muscle is weak. >> F && O@"short" .43,.112,.065,.025 && O@"long" .59,.112,.06,.025
+In the middle, the filaments overlap well. This is the maximum force. >> F && O@"middle" .515,.074,.15,.022 && N@"overlap" Best *overlap* = maximum force
+@quiz
+You push a wall. It does not move. Do your muscles work? >> ? You push a *wall*. Do your muscles work?
+Yes. There is force, but no movement. This is an isometric contraction. >> = *Yes*: force, no shortening = isometric
+@recap
+Keep three things. The {A band|A band} never changes. {H|H} and {I|I} become smaller. >> +@"A band" *A* never changes, *H* and *I* shrink
+Calcium binds to troponin. >> + Calcium → *troponin*
+{ATP|A T P} is needed to let go. >> + ATP → the head *lets go*

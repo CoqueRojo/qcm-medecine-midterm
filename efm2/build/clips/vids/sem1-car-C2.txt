@@ -1,0 +1,29 @@
+!title: Left heart failure: water in the lungs
+!sub: Semiology 1 · Cardiology
+!ac: #be123c
+@open ef/sum/img/car/car-c2-sl3.png c=.51,.27,1,1
+Two in the morning. A man wakes up. He is drowning, in his own bed. >> T 2 a.m. He is *drowning*, in his own bed
+He sits, he opens the window, and it goes better. >> T He *sits*, and it goes better
+Where does this water come from? >> T TITLE
+@fig sem1-car-C2-0 w | Why the lungs are full of water
+Normal. Oxygen goes from the lung to the blood. >> F && H@"Normal" Normal && H@"Oxygen" dry alveolus
+But the left heart is weak. It cannot push. So the blood waits behind it, in the lungs. >> F && H@"weak" weak left;ventricle && H@"waits" blood backs up,;pressure rises
+The pressure rises, and water goes into the air bags. Oxygen cannot pass. >> F && H@"water" Pulmonary oedema && H@"cannot pass" water and bubbles
+@list | So what do you see?
+He is out of breath. It is worse when he lies down. He needs three pillows. >> +@"breath" *Dyspnoea* && +@"lies" *Orthopnoea* | worse lying flat
+It wakes him at night. >> + *Paroxysmal nocturnal dyspnoea* | wakes him 1–2 h after
+You listen, and you hear crackles. He coughs a pink foam. >> +@"crackles" *Crackles* && +@"foam" Pink *froth*
+@fig ef/sum/img/car/car-p44-13.png w | Two ways to fail
+The ejection fraction is the part of blood that goes out at each beat. Normal, sixty four percent. >> F && O@"Normal" .15,.285,.14,.25
+Systolic failure. The wall is thin and weak. It cannot pump. Forty percent, or less. >> F && O@"Systolic" .5,.285,.17,.285
+Diastolic failure. The wall is thick and stiff. It cannot fill. And the fraction looks normal. A trap! >> F && O@"Diastolic" .85,.285,.14,.25
+@vs And the causes | YES | NO
+High blood pressure, a heart attack, a narrow aortic valve, a mitral valve that leaks. >> L@"pressure" *hypertension* && L@"attack" *infarction* && L@"aortic" aortic stenosis && L@"mitral" mitral insufficiency
+But a chronic lung disease? No. That one breaks the right heart. >> R@"lung" *chronic hypoxic lung* → right heart
+@quiz
+Only the left heart fails. Is the liver big? >> ? Only the *left* heart fails. A big liver?
+No. A big liver, water in the belly, big legs. That is the right heart. >> = *No*: liver, ascites, legs = right heart
+@recap
+Keep three things. Left heart, lungs. >> +@"Left" *Left* heart → *lungs*
+Cannot pump, forty percent or less. Cannot fill, normal fraction. >> + Can't pump: EF *≤ 40 %*. Can't fill: EF *≥ 50 %*
+Night, pillows, crackles, pink foam. >> + Night, pillows, *crackles*, pink froth

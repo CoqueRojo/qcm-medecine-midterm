@@ -1,0 +1,30 @@
+!title: From the air to the brain: hearing
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/h_ear.jpg c=0,.072,.8,.44
+Put your head under water. Someone calls you. You hear almost nothing. >> T Under water, you hear almost *nothing*
+But your inner ear is full of water. All the time. >> T But your inner ear is *full of water*
+So how does sound go in? >> T TITLE
+@fig ef/sum/img/neu/h_ear.jpg c=0,.0,.99,.44 cut w mask=.7,0,1,.024 | Two parts before the water
+The outer ear takes the sound. The eardrum shakes. >> F && O@"outer" .12,.24,.11,.12 && O@"eardrum" .485,.265,.035,.035
+Then three small bones push on a very small window. >> F && O@"bones" .51,.215,.05,.035
+A big eardrum, a small window. So the pressure becomes twenty times bigger. Now the sound can enter the water. >> F && O@"small window" .575,.24,.05,.03
+@fig ef/sum/img/neu/h_hair.jpg c=0,0,.985,.79 cut w | The carpet with the hairs
+In the cochlea, cells with hairs sit on a carpet, the basilar membrane. >> F && O@"cells" .62,.4,.16,.2 && O@"carpet" .46,.6,.1,.05
+The sound moves the carpet, and the hairs bend under the roof. >> F && O@"roof" .68,.24,.17,.12
+Three rows of outer cells make the sound stronger. One row of inner cells sends it to the brain. >> F && O@"outer" .57,.38,.05,.12 && O@"inner" .705,.49,.03,.1
+@fig ef/sum/img/neu/h_trans.jpg c=.415,.055,1,.6 cut | One cell, one signal
+The hairs bend. Potassium enters. Yes, potassium. >> F && O@"Potassium enters" .6,.11,.13,.04 && N@"Potassium enters" *Potassium* enters by the tips
+Then calcium enters, on the side. >> F && O@"calcium" .65,.39,.06,.03 && N@"calcium" Then *calcium* enters
+And the cell gives glutamate to the nerve. >> F && O@"glutamate" .68,.46,.09,.04 && N@"glutamate" *Glutamate* → nerve VIII
+@fig phy2-neu-N6-0 c=0,0,1,.86 cut w | High or low? It is a question of place
+The base is narrow, and hard. It hears the high sounds. >> F && H@"base" BASE && H@"high" high;narrow
+The apex is large, and soft. It hears the low sounds. >> F && H@"apex" APEX && H@"low" low;wide
+So the brain knows the note, by the place that moves. >> F && H@"note" middle
+@quiz
+Which ion enters at the tips of the hairs? >> ? Which *ion* enters at the tips of the hairs?
+Potassium. Because the liquid around the hairs is full of potassium. >> = *Potassium*: the endolymph is full of it
+@recap
+Keep three things. The middle ear makes the pressure twenty times bigger. >> +@"middle" Middle ear: pressure *× 20*
+Inner cells send. Outer cells make it stronger. >> + *Inner* cells send, *outer* cells amplify
+Base, high. Apex, low. >> + Base: *high* sounds. Apex: *low* sounds

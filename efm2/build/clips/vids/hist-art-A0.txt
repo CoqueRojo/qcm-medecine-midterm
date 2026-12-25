@@ -1,0 +1,36 @@
+!title: Why study art in medicine?
+!sub: Art and Medicine
+!ac: #9d174d
+@open img/h/artcare.png c=0,0,1,1
+You learn the heart, the kidney, the drugs. >> T You learn the *drugs*
+And now, painting and music. In medical school! >> T And now, *painting*?
+Is it a waste of time? >> T TITLE
+@vs Same disease, two patients | Patient one | Patient two
+She is sixty. She thinks, I will fight. >> L@"fight" "I will *fight*"
+He has the same disease. He thinks, my life is over. >> R@"over" "My life is *over*"
+The book has one disease. You have two patients. >> L@"book" same *disease* && R@"two" different *experience*
+@vs Two ways to find meaning | Science | Art
+Science explains. How does it work? Which treatment? >> L@"explains" *explains* && L@"treatment" mechanism, treatment
+Art explores. How is it to live with this? >> R@"explores" *explores* && R@"live" the *experience*
+They are not enemies. They work together. >> L@"together" *together* && R@"together" *together*
+@list | What each art trains
+A painting. You learn to see a detail. A look, a light, a hand. >> +@"detail" *Painting* | details
+A story. You learn that there are many points of view. >> +@"points" *Story* | perspectives
+Music. You feel something, and you have no word for it. >> +@"feel" *Music* | emotions without a name
+A film. You enter another life, and you stop judging. >> +@"judging" *Film* | suspend judgement
+@big | The trap
+Art does not replace knowledge. You still need to learn the kidney! >> T@"replace" ✗ NOT a *replacement* | it enriches your care
+@big | Real empathy
+I know how you feel. Careful! Do you, really? >> T@"know" "I know how you *feel*" ✗
+Empathy is to try to understand, and not to think that you know already. >> T@"try" *Try* to understand | do not assume
+@list | What you gain
+A better eye. A better ear. >> +@"eye" A keener *eye* && +@"ear" Deeper *listening*
+Emotions, empathy, and critical thinking. >> +@"Emotions" *Emotions*, empathy && +@"critical" Critical *reflection*
+And you remember why you chose this job. >> +@"why" Openness, a humane relationship, *vocation*
+@quiz
+Science and art are opposites. True? >> ? Science and art: *opposites*?
+False. One explains, one explores. >> = False: *complementary*
+@recap
+Keep three things. Same disease, not the same experience. >> +@"disease" Same *disease* ≠ same *experience*
+Science explains, art explores. >> + Science *explains*, art *explores*
+Art does not replace. It enriches. >> + ✗ NOT a replacement: it *enriches*

@@ -1,0 +1,35 @@
+!title: Vomiting: who pushed the button?
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open sf/sem1-dig-G4-1.png c=0,.02,.37,1
+On a boat, he vomits. But his stomach is perfect. >> T His *stomach* is perfect
+A pregnant woman vomits. Her stomach too is perfect. >> T Hers *too*
+So who pushes the button? >> T TITLE
+@fig sem1-dig-G4-0 w | One centre, four doors
+The button is here, in the brainstem. The vomiting centre. >> F && H@"brainstem" VOMITING CENTRE
+Door one. The inner ear, on the boat. >> F && H@"ear" inner ear
+Door two. The {CTZ|C T Z}. It tastes the blood, and finds drugs and toxins. >> F && H@"C" CTZ
+Door three, the gut. Door four, a smell, or fear. >> F && H@"gut" gut irritation && H@"smell" higher centres
+Then the diaphragm and the belly squeeze, and the lower sphincter opens. >> F && H@"diaphragm" diaphragm && H@"sphincter" LES relaxes
+@vs Don't mix them | Vomiting | Regurgitation
+Vomiting. Nausea first, then a big effort. >> L@"Nausea" *nausea* before && L@"effort" *forceful*
+Regurgitation. No nausea, no effort. >> R@"nausea" *no* nausea && R@"effort" *no* effort
+@list | What comes out?
+Old food, a long time after the meal. The stomach's exit is closed. >> +@"Old" Late, old *food* | pyloric obstruction
+It smells like stool. A severe obstruction. >> +@"smells" Smell of *stool* | severe obstruction
+Blood. Upper bleeding. >> +@"Blood" *Blood* | upper GI bleeding
+@big | A woman of reproductive age?
+Always a pregnancy test. The exam asked it, two times. >> T@"pregnancy" *Pregnancy* test
+@fig sem1-dig-G4-1 w | The danger: he becomes dry
+Eyes go deep, the mouth is dry, the skin stays up. >> F && H@"Eyes" sunken eyes && H@"mouth" dry mucous && H@"skin" skin fold
+The pulse goes up, the pressure goes down. And potassium is low. >> F && H@"pulse" vital signs
+@fig ef/sum/img/dig/nv_mw.jpg | And then, blood
+He vomits again and again, and now there is blood. >> F && O@"blood" .33,.3,.27,.14 && N@"again" After *many* vomits
+The inside is torn. Mallory Weiss. >> F && N@"Mallory" *Mallory-Weiss* tear
+@quiz
+Vomiting always comes from the stomach. True? >> ? Vomiting = *always* the gut?
+False. The brain, the ear, a drug, a pregnancy. >> = *False*: ear, brain, drugs, pregnancy
+@recap
+Keep three things. {CTZ|C T Z}, drugs and toxins. >> +@"C" *CTZ* = drugs and toxins
+Vomiting has effort. Regurgitation has none. >> + Vomiting = *effort*, regurgitation = none
+Woman, pregnancy test. >> + Woman → *pregnancy* test

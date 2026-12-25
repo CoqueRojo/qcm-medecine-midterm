@@ -3,33 +3,37 @@
    (how many questions from each part and each chapter) and draws one from the question bank. It is used by the site (app.js)
    and by build/finals_build.js, which freezes 4 exams per module in final-sets.js.
 
-   ch: how many questions a chapter is expected to get in one exam. From the real papers (Finals 2023 to 2026, midterms),
-       the number of lectures of the chapter and what the profs insist on. A chapter that is not listed never comes:
+   ch: how many questions a chapter is expected to get in one exam. Balanced (SAM, 25 Dec 2026): about the same for every
+       lecture, the halves of a lecture (N2a, N2b ...) sharing its number, a little more where the real papers and the length
+       of the lecture say so. Every chapter listed is in every paper; a chapter that is not listed never comes:
    anat3  F1, F2a, F2b, F3a, F3b, O1, O2, O3   not on the final (list given by SAM, 16 Dec 2026)
    bioc   C6, C9, C12, C14                      not on the final (SAM, 25 Dec 2026): lipids, electrophoresis, iron, acid-base
-   sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year */
+   sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
+   r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options (none: no past paper found)
+   cas: questions on a patient case (AI) in one paper, at most: the real papers have few of them
+   After any news on what is examined: change ch and OFF here, then node build/finals_build.js --new <module> */
 (() => {
   const CFG = {
     anat3: [
-      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 17, ch: { N1: 1, N2a: 1, N2b: .8, N2c: .8, N3: 1.8, N4: 2.2, N5: 1.3, N6: 1, N7: 1.3, N9: 1.5, N10a: 1, N10b: .8, N11: 1.3, N12: 1.2 } },
-      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 16, ch: { E1: 3.2, E2: .9, E3: 2.8, E4: 1.8, E5: 2.9, E6: 1.5, E7: 1.5, E8: 1.4 } },
-      { id: 'mx', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 17, ch: { F4: 3, F5a: 2.6, F5b: 2.6, O4: 3.4, O5: 2.8, O6: 2.6 } }],
+      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 17, r: [76, 17, 7], cas: 1, ch: { N1: 1, N2a: 1, N2b: 1, N2c: 1, N3: 1.4, N4: 1.6, N5: 1.3, N6: 1.2, N7: 1.3, N9: 1.4, N10a: 1.1, N10b: 1, N11: 1.4, N12: 1.3 } },
+      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 16, r: [19, 45, 36], cas: 1, ch: { E1: 2, E2: 2, E3: 2, E4: 2, E5: 2, E6: 2, E7: 2, E8: 2 } },
+      { id: 'mx', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 17, r: [96, 4, 0], cas: 3, ch: { F4: 2.9, F5a: 2.7, F5b: 2.7, O4: 2.9, O5: 2.9, O6: 2.9 } }],
     vf: [
-      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 25, ch: { A: 4.4, B: 4, C: 4, E: 3.6, F: 2.6, G: 3.4, H: 3 } },
-      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 25, ch: { FA1: 5, FA2: 3.5, FA3: 3, FA4: 2.5, FA5: 3.2, FA6: 3.3, FA7: 2.2, FA8: 2.3 } }],
+      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 25, r: [4, 50, 46], cas: 1, ch: { A: 3.9, B: 3.7, C: 3.6, E: 3.6, F: 3.3, G: 3.6, H: 3.3 } },
+      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 25, r: [43, 22, 35], cas: 1, ch: { FA1: 4, FA2: 3, FA3: 3, FA4: 3, FA5: 3, FA6: 3, FA7: 3, FA8: 3 } }],
     phy2: [
-      { id: 'dx', t: 'Renal and Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['ren', 'bio'], n: 25, ch: { R1: 2.3, R2: 1, R3: 2.4, R4a: .9, R4b: 1.8, R5a: 1.4, R5b: 1.4, R6: 1.2, RX: .6, B1: 2, B2a: 2.3, B2b: 1.8, B3: 1.7, B4: 1.7, B5a: 1.2, B5b: 1.3 } },
-      { id: 'cov', t: 'Neurophysiology and Muscle', by: 'Pr M. Covasa', subs: ['neu', 'mus'], n: 25, ch: { N1a: 1.4, N1b: .9, N2a: 2.1, N2b: 2, N3a: 2, N3b: 1.2, N4: 1.6, N5: 1.4, N6: 1.2, N7: 1.1, N8: 1.2, N9: .9, M1: 1.6, M2: 1.4, M3: 1.6, M4: 1.2, M5: 1.2, M6: 1 } }],
+      { id: 'dx', t: 'Renal and Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['ren', 'bio'], n: 25, r: [35, 25, 40], cas: 1, ch: { R1: 2, R2: 1.7, R3: 2, R4a: 1.2, R4b: 1.5, R5a: 1.5, R5b: 1.5, R6: 1.7, RX: 1, B1: 1.8, B2a: 1.6, B2b: 1.5, B3: 1.7, B4: 1.7, B5a: 1.3, B5b: 1.3 } },
+      { id: 'cov', t: 'Neurophysiology and Muscle', by: 'Pr M. Covasa', subs: ['neu', 'mus'], n: 25, r: [100, 0, 0], cas: 1, ch: { N1a: 1.3, N1b: 1.1, N2a: 1.6, N2b: 1.6, N3a: 1.6, N3b: 1.3, N4: 1.6, N5: 1.5, N6: 1.4, N7: 1.3, N8: 1.5, N9: 1.3, M1: 1.4, M2: 1.4, M3: 1.5, M4: 1.3, M5: 1.3, M6: 1 } }],
     sem1: [
-      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 12, ch: { R1a: 2.2, R1b: 2.1, R2a: 1.6, R2b: 1.5, R3a: 2, R3b: 1.4, R3c: 1.2 } },
-      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 13, ch: { C1: 2.6, C2: 2.8, C3: 2.4, C4: 1.9, C5: 1.5, C6: 1.8 } },
-      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, ch: { E1a: 1.1, E1b: 1.4, E2: 2, E3: 1.2, E4a: 1.2, E4b: 1.1, E5: .9, E6a: 1.4, E6b: 1, E7: .7 } },
-      { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, ch: { G1: .9, G2: 1.3, G3: 1, G4: 1.3, G5: 1.3, G6a: .8, G6b: .8, G7: 1, G8: .8, G9: 1.6, G10: 1.1, G11: 1.1 } }],
+      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 12, r: [7, 79, 14], cas: 1, ch: { R1a: 1.9, R1b: 1.9, R2a: 1.7, R2b: 1.7, R3a: 1.8, R3b: 1.6, R3c: 1.4 } },
+      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 13, r: [11, 39, 50], cas: 1, ch: { C1: 2.3, C2: 2.3, C3: 2.2, C4: 2.1, C5: 2, C6: 2.1 } },
+      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [25, 35, 40], cas: 4, ch: { E1a: 1, E1b: 1, E2: 1.6, E3: 1.4, E4a: 1.1, E4b: 1, E5: 1.2, E6a: 1.4, E6b: 1.1, E7: 1.2 } },
+      { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [69, 28, 3], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
-      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, ch: { C1: 5, C2: 5.1, C3: 4.7, C4: 4.1, C5a: 4.1, C5b: 2.6, C7: 5.4, C8: 5.3, C10: 4.7, C11: 5.3, C13: 3.7 } }],
+      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
-      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, ch: { H0: 1.5, H1: 3.4, H2: 3.4, H3: 3.4, H4: 3.4, H5: 3.6, H6: 2.8, H7: 3.5 } },
-      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, ch: { A0: 3, A1: 5.5, A2: 4.5, A3: 4.5, A4: 7.5 } }],
+      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, cas: 0, ch: { H0: 2, H1: 3.3, H2: 3.3, H3: 3.3, H4: 3.3, H5: 3.3, H6: 3.2, H7: 3.3 } },
+      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, cas: 0, ch: { A0: 4, A1: 5.2, A2: 4.8, A3: 4.8, A4: 6.2 } }],
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const N = 50, MIN = 60;
@@ -41,7 +45,7 @@
   // how likely a question is to come back: asked in several papers, a real exam, a recent one, an official key
   function likely(q) {
     if (q.cat === 'cas') return 1;
-    if (q.cat === 'gen') return /^fin/.test(q.id) ? 1.15 : 1;
+    if (q.cat === 'gen') return /^fin/.test(q.id) ? 1.3 : 1;
     const t = q.src.join(' ');
     let w = { exam: 1, class: .85, bank: .8, set: .8 }[q.cat] || .7;
     w += .6 * Math.min(3, Math.max(q.n || 1, q.src.length) - 1);   // asked several times
@@ -52,26 +56,41 @@
     return q.ks === 'off' ? w + .1 : w;
   }
   const STOP = new Set('the and for are was were that this with from which indicate correct following regarding answer answers propositions proposition statement statements about true false only can all not its their has have been does you your what who how when patient one two'.split(' '));
+  // one spelling for both: haemolysis = hemolysis, synthesised = synthesized, oestrogen = estrogen
+  const british = w => w.replace(/aem/g, 'em').replace(/^oe/, 'e').replace(/is(e|ed|es|ing|ation)$/, 'iz$1');
   const words = {};
-  const toks = q => words[q.id] || (words[q.id] = new Set(((q.q + ' ' + q.a.map(i => q.o[i]).join(' ')).toLowerCase().match(/[a-zà-ÿ0-9β²⁺⁻]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => w.replace(/(ies|es|s)$/, ''))));
+  const toks = q => words[q.id] || (words[q.id] = new Set(((q.q + ' ' + q.a.map(i => q.o[i]).join(' ')).toLowerCase().match(/[a-zà-ÿ0-9β²⁺⁻]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => british(w).replace(/(ies|es|s)$/, ''))));
   // the right options without hyphens, spaces and the usual nouns: "Incudo-malleolar" = "Incudomalleolar joint"
   const rights = {}, key = t => t.toLowerCase().replace(/\b(the|a|an|joints?|nerves?|arter(y|ies)|muscles?|glands?)\b/g, '').replace(/[^a-z0-9α-ω]/g, '');
   const ans = q => rights[q.id] || (rights[q.id] = q.a.map(i => key(q.o[i])).sort().join('|'));
-  // the same question in other words: the same stem, the same right options, or most of the words shared
+  // the subject alone: "Regarding neuroblastoma:" = "Neuroblastoma:", "Ammonium blood circulating" = "Ammonium circulating in the blood"
+  const stems = {}, stem = q => stems[q.id] || (stems[q.id] = [...new Set((q.q.toLowerCase().match(/[a-zà-ÿ0-9β]{2,}/g) || []).map(british)
+    .filter(w => !STOP.has(w) && !/^(concerning|hormone|in|of|on|to|an|is|by|at|or|it|as|be)$/.test(w)))].sort().join(' ') || key(q.q));
+  // the same question in other words: the same subject, the same right options, or most of the words shared
   function twin(a, b) {
-    if (!a.case && !b.case && key(a.q) === key(b.q)) return true;
-    if (a.a.length > 1 && ans(a) === ans(b)) return true;
+    if (!a.case && !b.case && stem(a) === stem(b)) return true;
+    if (ans(a) === ans(b) && (a.a.length > 1 || (a.ch === b.ch && !/^\d|^.{0,3}$/.test(ans(a))))) return true;
     const x = toks(a), y = toks(b); if (!x.size || !y.size) return false;
     let k = 0; for (const w of x) if (y.has(w)) k++;
     return k / (x.size + y.size - k) >= .5 || (Math.min(x.size, y.size) >= 5 && k / Math.min(x.size, y.size) >= .8);
   }
   function shuffle(a, rnd) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-  // whole numbers of questions per chapter that add up to n, on average the expected numbers (cap: questions there are)
+  /* Whole numbers of questions per chapter that add up to n (cap: questions there are). Asked by SAM on 25 Dec 2026: every
+     chapter of the exam is in every paper, so each one first gets the whole part of its expected number, 1 at least; what
+     is left goes by lot, one more each, in proportion to the rest. A short paper (a duel) can't hold them all: by lot only */
   function quotas(ch, n, cap, rnd) {
-    const keys = shuffle(Object.keys(ch).filter(c => cap[c] > 0), rnd), tot = keys.reduce((t, c) => t + ch[c], 0), out = {};
-    let u = rnd(), acc = 0, given = 0;
-    for (const c of keys) { const a = Math.floor(acc + u); acc += ch[c] * n / tot; const k = Math.min(cap[c], Math.floor(acc + u + 1e-9) - a); out[c] = k; given += k; }
-    while (given > n) { const c = keys.filter(x => out[x]).sort((x, y) => out[y] - out[x])[0]; out[c]--; given--; }
+    const keys = shuffle(Object.keys(ch).filter(c => cap[c] > 0), rnd), tot = keys.reduce((t, c) => t + ch[c], 0), out = {}, rest = {};
+    let given = 0;
+    for (const c of keys) {
+      const e = ch[c] * n / tot, k = n < keys.length ? 0 : Math.max(1, Math.floor(e + 1e-9));
+      out[c] = Math.min(cap[c], k); given += out[c]; rest[c] = Math.max(0, e - k);
+    }
+    const left = n - given, sum = keys.reduce((t, c) => t + rest[c], 0);
+    if (left > 0 && sum > 0) {
+      const u = rnd(); let acc = 0;
+      for (const c of keys) { const a = Math.floor(acc + u); acc += rest[c] * left / sum; const k = Math.min(cap[c] - out[c], Math.floor(acc + u + 1e-9) - a); out[c] += k; given += k; }
+    }
+    while (given > n) { const c = keys.filter(x => out[x]).sort((x, y) => out[y] - ch[y] * n / tot - out[x] + ch[x] * n / tot)[0]; out[c]--; given--; }
     while (given < n) { const c = keys.filter(x => out[x] < cap[x]).sort((x, y) => (out[x] + rnd()) / ch[x] - (out[y] + rnd()) / ch[y])[0]; if (!c) break; out[c]++; given++; }
     return out;
   }
@@ -89,25 +108,31 @@
       parts = parts.map(p => { acc += p.n; const k = Math.round(acc * o.n / tot) - given; given += k; return Object.assign({}, p, { n: k }); });
     }
     const ids = [], split = [], used = [];
-    let cases = 0; const maxCas = Math.round(.16 * parts.reduce((t, p) => t + p.n, 0));
     for (const p of parts) {
       const at = {}; for (const c in p.ch) at[c] = [];
       for (const q of qs) if (at[q.ch] && p.subs.includes(q.sub) && usable(q) && !avoid.has(q.id)) at[q.ch].push(q);
       const cap = {}; for (const c in at) cap[c] = at[c].length;
       const quota = quotas(p.ch, p.n, cap, rnd), got = [];
+      // like the real papers of the prof: how many patient questions, and how many questions with 1, 2 or 3 right options
+      const full = CFG[mid].find(x => x.id === p.id).n, maxCas = Math.round(p.cas * p.n / full), have = [0, 0, 0];
+      const room = q => !p.r || have[q.a.length - 1] < p.r[q.a.length - 1] * p.n / 100;
+      let cases = 0;
       const score = q => { const w = likely(q) * wt(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
       const take = (c, k) => {
         const sides = [at[c].filter(isProf), at[c].filter(q => !isProf(q))].map(l => l.map(q => [score(q), q]).sort((a, b) => b[0] - a[0]).map(x => x[1]));
         for (; k > 0; k--) {
           let s = rnd() < share ? 0 : 1, q = null;
           for (let turn = 0; turn < 2 && !q; turn++, s = 1 - s) while (sides[s].length && !q) {
-            const x = sides[s].shift();
+            // the first one with a wanted number of right options, among the best placed; else simply the first
+            const l = sides[s], w = l.slice(0, Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
+            const x = l.splice(Math.max(0, w), 1)[0];
             if (x.cat === 'cas' && (cases >= maxCas || used.filter(y => y.case === x.case).length >= 2)) continue;
             if (used.some(y => (y.sub === x.sub && !(x.case && x.case === y.case)) && twin(x, y))) continue;
             q = x;
           }
           if (!q) return k;
           if (q.cat === 'cas') cases++;
+          have[q.a.length - 1]++;
           used.push(q); got.push(q); at[c].splice(at[c].indexOf(q), 1);
         }
         return 0;

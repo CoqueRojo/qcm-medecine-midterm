@@ -1,0 +1,39 @@
+!title: Pharmacology: remedy, or poison?
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/theriac.png c=0,0,1,1
+A beautiful jar. Inside, a mix of many, many things. >> T A mix of *many* things
+They took it against poison. For centuries! >> T Against *poison*
+Did it work? Nobody checked. >> T TITLE
+@big | One word, two meanings
+Pharmakon. In Greek, it means remedy. And also poison! >> T@"remedy" Pharmakon = *remedy* && T@"poison" Pharmakon = *remedy* and *poison*
+@fig img/h/lourdes.png | It feels better. Is it proof?
+They believe. They hope. And some feel better. >> F && N@"better" The *placebo* effect
+It is sincere. But it is not proof that the treatment works. >> F && N@"proof" Feeling better ≠ *proof*
+@vs Two old rules | Like cures like | The opposite
+Like cures like. That is homeopathy. Hahnemann. >> L@"homeopathy" *homeopathy*, Hahnemann
+So diluted, that nothing is left. No better than placebo. >> L@"nothing" no better than *placebo*
+The other rule. Use the opposite. You are hot? I cool you. >> R@"opposite" *contraria* contrariis && R@"cool" fever → *cool*
+@big | Two rules that stay
+Nature heals. And, first, do no harm. >> T@"Nature" *Nature* heals && T@"harm" First, *do no harm*
+@fig img/h/lind.png | A trial, on a ship
+Sick sailors. Scurvy. James Lind compares the treatments. >> F && N@"Lind" *James Lind*, scurvy
+The trial is in {1747|seventeen forty seven}. The book, in {1753|seventeen fifty three}. >> F && N@"trial" Trial *1747* && N@"book" Published *1753*
+@list | Magic bullets
+Ehrlich has a dream. Hit the disease, and spare the body. >> +@"dream" *Ehrlich* | the magic bullet
+Fleming. Penicillin. {1928|Nineteen twenty eight}. >> +@"Fleming" *Fleming* | penicillin, 1928
+Banting and Best. Insulin. {1921|Nineteen twenty one}. >> +@"Banting" *Banting and Best* | insulin, 1921
+@big | The drug that hurt babies
+Thalidomide. It was for the nausea of pregnancy. >> T@"nausea" *Thalidomide* | for morning sickness
+Ten thousand babies were born with very short arms or legs. >> T@"babies" About *10,000* babies | phocomelia
+In America, one woman said no. Frances Kelsey. >> T@"Frances" *Frances Kelsey* said no | FDA, 1960
+@list | A good trial
+Compare. Have a control group. Count, with statistics. >> +@"Compare" *Comparison* && +@"control" *Control* group && +@"statistics" *Statistics*
+Choose by chance. And hide who gets what. >> +@"chance" *Randomisation* && +@"hide" *Blinding* | and standardisation
+@quiz
+Who purified insulin? Fleming, or Collip? >> ? Who *purified* insulin?
+Collip. Fleming is penicillin. >> = *Collip*. Fleming = penicillin
+@recap
+Keep three things. Pharmakon, remedy and poison. >> +@"remedy" *Pharmakon* = remedy + poison
+Lind, a trial. {1747|Seventeen forty seven}. >> + *Lind* = scurvy, 1747
+Thalidomide. So now, we watch every drug. >> + *Thalidomide* = pharmacovigilance

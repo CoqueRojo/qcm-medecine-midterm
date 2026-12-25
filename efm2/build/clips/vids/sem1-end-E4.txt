@@ -1,0 +1,36 @@
+!title: Adrenals: too much, or not enough
+!sub: Semiology 1 · Endocrinology
+!ac: #86198f
+@open ef/pics/striae.webp c=0,0,1,1
+A big belly. Large purple lines. >> T Large *purple* lines
+But thin arms, and thin legs. Strange. >> T But *thin* arms and legs
+Two small glands, on top of the kidneys. >> T TITLE
+@big | Three layers: salt, sugar, sex
+Aldosterone is the salt. Cortisol is the sugar. And weak sex hormones. >> T@"salt" *Salt* · *sugar* · *sex* | aldosterone · cortisol · androgens
+In the middle, adrenaline. >> T@"adrenaline" In the middle: *adrenaline*
+@fig ef/sum/img/end/end-p17-33.png | Too much cortisol: Cushing
+A round face, a hump on the neck. >> F && O@"face" .58,.1,.15,.09 && N@"face" *Moon* face, hump
+A big belly, with purple lines. But the arms and legs melt. >> F && O@"belly" .65,.52,.12,.13 && O@"legs" .5,.86,.14,.12 && N@"arms" Trunk fat, *thin limbs*
+Also high pressure, diabetes, and weak bones. >> F && N@"diabetes" + BP ↑, *diabetes*, weak bones
+@list | Prove it, in two steps
+Step one. Cortisol in the urine of one day, or saliva at midnight, or dexamethasone. >> +@"Step one" *1.* Urine, midnight saliva, *1 mg* DXM
+Step two. {ACTH|A C T H}. Low, it is the adrenal. High, it is the pituitary. >> +@"Low" *2.* ACTH *low* → adrenal && +@"High" ACTH *high* → pituitary or ectopic
+But the first cause of all? The medicine. Steroids. >> +@"medicine" Most frequent: *steroid drugs*
+@fig ef/sum/img/end/end-p19-36.png | Not enough: Addison
+Look at the lines of the hand. Dark. And the gums too. >> F && O@"hand" .19,.5,.18,.2 && O@"gums" .73,.32,.23,.18 && N@"Dark" *Dark* creases, dark gums
+He is tired, he loses weight, his pressure is low. >> F && N@"tired" *Tired*, thin, low BP
+Sodium goes down. Potassium goes up. >> F && N@"Sodium" Na *↓*, K *↑*
+@big | Dark, or pale?
+Dark. The adrenal is broken, and {ACTH|A C T H} is very high. Pale, the pituitary is broken. >> T@"Dark" *Dark* = adrenal. *Pale* = pituitary
+@big | The crisis
+He collapses. Give hydrocortisone, now. Do not wait for the lab! >> T@"Give" *Hydrocortisone* now | do not wait for the lab
+@fig ef/sum/img/end/end-p20-41.png | Pressure in attacks
+Headache, sweating, and a heart that jumps. Phaeochromocytoma. >> F && O@"Headache" .59,.1,.12,.1 && O@"sweating" .64,.43,.09,.1 && O@"heart" .64,.7,.12,.11 && N@"Phaeochromocytoma" *Phaeochromocytoma*
+Ask for metanephrines in the urine. >> F && N@"metanephrines" Urine *metanephrines*
+@quiz
+High pressure, and low potassium. Which hormone? >> ? *High* pressure + *low* potassium
+Aldosterone. It is the Conn adenoma. >> = *Aldosterone*: Conn adenoma
+@recap
+Keep three things. Cushing. Big trunk, thin limbs. >> +@"Cushing" *Cushing*: big trunk, thin limbs
+Addison. Dark, low pressure, high potassium. >> + *Addison*: dark, BP ↓, K ↑
+Crisis, treat first. >> + Crisis: *treat first*

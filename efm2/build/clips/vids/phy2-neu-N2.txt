@@ -1,0 +1,34 @@
+!title: The action potential, step by step
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/n2_neuron.jpg c=0,0,1,.72
+You want to move your toe. The order leaves your spinal cord. >> T You want to move your *toe*
+One metre later, a moment later, the toe moves. >> T One metre later, it *moves*
+What travels in this wire? >> T TITLE
+@fig ef/sum/img/neu/n2_neuron.jpg c=0,0,1,.72 cut | One way only
+Messages come in by the dendrites, and the cell body. >> F && O@"dendrites" .27,.12,.1,.1 && O@"body" .277,.37,.08,.12 && N@"dendrites" *Dendrites* and body: input
+Here, at the axon hillock, the neuron decides. >> F && O@"hillock" .35,.47,.05,.06 && N@"decides" *Axon hillock*: decides
+If the answer is yes, the message runs along the axon, to the end. >> F && O@"axon" .6,.65,.24,.07 && N@"end" *Axon*: only one, output
+@fig phy2-neu-N2a-0 c=0,.02,1,.98 cut | At rest: minus seventy
+Outside, a lot of sodium. Inside, a lot of potassium. >> F && H@"sodium" lots of Na⁺ && H@"potassium" lots of K⁺ && N@"sodium" Outside: *Na⁺* && N@"potassium" Inside: *K⁺*
+Some potassium doors are always open. So potassium leaks out, and the inside becomes negative. >> F && H@"leaks" K⁺ leaks out && N@"leaks" *K⁺ leaks* out
+Minus seventy millivolts. And the pump keeps the difference. >> F && H@"seventy" inside ≈ && N@"seventy" Rest = *−70 mV*
+@fig phy2-neu-N2b-0 w | The spike
+Rest. Then a small push. If it does not arrive to the threshold, nothing happens. >> F && H@"threshold" threshold && O@"Rest" .165,.75,.04,.07
+At minus fifty five, the sodium doors open. Sodium runs in, and pulls everything up. >> F && H@"fifty" −55 && H@"runs" 3 Na⁺ IN
+At the top, the sodium doors lock. The potassium doors open, slowly. Potassium goes out. And it falls. >> F && H@"Potassium goes" 4 K⁺ OUT
+It falls a little too low, because potassium doors close slowly. Then, back to rest. >> F && H@"too low" 5 dips && H@"back" 6 back to rest
+@list | All, or nothing
+A strong signal does not make a bigger spike. It makes more spikes. >> +@"more" Strong signal | *more* spikes, not bigger
+Just after a spike, the sodium doors are locked. No new spike. This is the absolute refractory period. >> + *Absolute* refractory | no spike possible
+A bit later, a very strong signal can do it. This is the relative one. >> + *Relative* refractory | only a very strong signal
+@fig ef/sum/img/neu/n2_salt.jpg c=.075,.125,1,.93 cut | How to go faster?
+A fat axon is faster. >> F && N@"fat" *Large* axon = faster
+And myelin is like tape around the wire. The spike jumps, from node to node. >> F && O@"tape" .45,.42,.1,.17 && O@"node" .663,.33,.09,.08 && N@"jumps" *Myelin*: jumps from node to node
+@quiz
+What makes the spike go up? >> ? What makes the spike go *up*?
+Sodium, going in. Not calcium. Not the pump. >> = *Sodium going in*. Not the pump
+@recap
+Keep three things. Up, sodium in. Down, potassium out. >> +@"Up" Up: *Na⁺ in*. Down: *K⁺ out*
+All or nothing. More signal, more spikes. >> + *All-or-none*: more spikes, never bigger
+Big, with myelin, is fast. >> + *Large + myelin* = fast

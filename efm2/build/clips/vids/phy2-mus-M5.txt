@@ -1,0 +1,30 @@
+!title: Sprint or marathon: which fuel?
+!sub: Physiology 2 · Muscle
+!ac: #be123c
+@open ef/sum/img/mus/m_slow.jpg c=.1,.5,.205,1
+She runs one hundred metres. Tomorrow, she runs forty kilometres. >> T *100 metres* today. *40 kilometres* tomorrow
+Same legs. But not the same fibres, and not the same fuel. >> T Not the same *fibres*, not the same *fuel*
+Let's look inside. >> T TITLE
+@fig phy2-mus-M5-0 c=0,0,1,.87 cut w | Four fuels, one after the other
+First, the {ATP|A T P} already in the muscle. It is finished in a few seconds. >> F && H@"finished" stored ATP;1–5 s
+Then creatine phosphate. The fastest reserve. About ten seconds. >> F && H@"creatine" creatine-P;next ~10 s
+Then sugar without oxygen. It is fast, but it makes lactic acid. >> F && H@"sugar" glycogen;anaerobic
+And after a few minutes, blood brings oxygen. Now she can burn sugar and fat, for hours. >> F && H@"oxygen" aerobic;after blood
+@vs Two kinds of fibres | SLOW, red | FAST, white
+Slow fibres are small and red. Many mitochondria, a lot of blood. They never get tired. For posture, and marathon. >> L@"small" small, *red* && L@"mitochondria" many *mitochondria* && L@"tired" resist *fatigue* && L@"posture" posture, marathon
+Fast fibres are big and white. Few mitochondria. Strong, but tired very quickly. For a jump, or a sprint. >> R@"big" large, *white* && R@"Few" few mitochondria && R@"tired" tired *quickly* && R@"jump" jump, sprint
+There is a third type, in the middle. Fast, but it resists fatigue. >> F
+@big | Tired, or dead?
+A tired muscle lost only thirty percent of its {ATP|A T P}. >> T@"thirty" *Fatigue*: only 30 % of ATP is lost
+In rigor mortis, it lost everything. The heads cannot let go. >> T@"everything" *Rigor mortis*: 100 % lost | the heads cannot let go
+@fig ef/sum/img/mus/m_atrophy.jpg c=.155,.36,.7,1 cut | A month in bed
+On the left, a normal muscle. On the right, after a long time in bed. >> F && O@"left" .3,.62,.1,.2 && O@"right" .565,.62,.1,.2
+The dark fibres became very small. These are the fast ones. >> F && O@"small" .59,.6,.07,.2 && N@"small" *Atrophy*: mostly the *fast* fibres
+But count them. No fibre is lost. In a young healthy person, everything comes back. >> F && N@"lost" No fibre is lost: *reversible*
+@quiz
+Which training makes more mitochondria? Weights, or running? >> ? More *mitochondria*: weights, or running?
+Running. Weights make bigger fibres. Endurance changes the chemistry. >> = *Running*. Weights make bigger fibres
+@recap
+Keep three things. {ATP|A T P}, creatine phosphate, sugar, then fat. >> +@"creatine" ATP → *creatine-P* → sugar → fat
+Slow is red, and resists. Fast is white, and gets tired. >> + *Slow* = red, resists. *Fast* = white, tires
+Fatigue, thirty percent. Rigor, one hundred. >> + Fatigue *30 %*, rigor *100 %*

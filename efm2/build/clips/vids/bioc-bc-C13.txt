@@ -1,0 +1,35 @@
+!title: Water and salts: where does the water go?
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p58-113.png c=0,.05,.37,1
+You are a bag of water. Forty two litres. >> T You are *42 litres* of water
+If the water moves to the wrong place, you die. >> T In the *wrong* place, you die
+Who decides where it goes? >> T TITLE
+@fig ef/sum/img/bc/bc-p58-113.png | Sixty percent
+Most of it is inside the cells. Twenty eight litres. >> F && O@"inside" .715,.35,.28,.27 && N@"Twenty" *Inside* the cells: 28 L
+Then between the cells. And only three litres in the plasma. >> F && O@"between" .715,.72,.27,.07 && O@"plasma" .715,.83,.27,.05 && N@"three" *Plasma*: only 3 L
+A baby has more. An old person has less. >> F && N@"baby" *Baby* 75 %, old < 60 %
+@fig ef/sum/img/bc/bc-p58-114.png w | Outside, inside
+Outside the cell, sodium. >> F && O@"sodium" .11,.58,.12,.36
+Inside, potassium. >> F && O@"potassium" .655,.6,.12,.34
+@fig ef/sum/img/bc/bc-p58-115.png w | The rule of water
+Water goes to the side with more particles. Always. >> F && O@"more" .755,.46,.24,.32
+This is osmosis. And sodium counts the most. >> F
+@fig ef/sum/img/bc/bc-p59-116.png w | In the small vessels
+At the start, the heart pushes water out. >> F && O@"out" .185,.7,.06,.2
+At the end, the proteins pull it back. >> F && O@"back" .82,.7,.06,.2
+@list | Three hormones
+{ADH|A D H}. It keeps water, alone. >> + *ADH* | keeps water
+Aldosterone. It keeps water, and sodium. >> + *Aldosterone* | keeps water + Na⁺
+{ANP|A N P}, from the heart. It throws both out. >> + *ANP* | loses both
+@list | The numbers
+Sodium, one hundred and thirty five to one hundred and forty five. >> + *Na⁺* 135–145
+Potassium, three point five to five point five. Over six point five, the heart is in danger. >> + *K⁺* 3.5–5.5 | > 6.5: danger
+Osmolarity. Two times sodium plus potassium, plus urea, plus glucose. >> + *Osmolarity* = 2 × (Na + K) + urea + glucose | 280–295
+@quiz
+Potassium is seven. The tube is red, haemolysed. What do you do? >> ? K⁺ = *7*, but the tube is *haemolysed*
+Take a new tube. It is falsely high. >> = *New tube*: falsely high
+@recap
+Keep three things. Sodium outside, potassium inside. >> +@"Sodium" *Na⁺* outside, *K⁺* inside
+Water goes to the concentrated side. >> + Water → the *concentrated* side
+Over six point five, emergency. >> + *K⁺ > 6.5* = emergency

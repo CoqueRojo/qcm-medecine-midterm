@@ -1,0 +1,29 @@
+!title: Angina: the heart is hungry
+!sub: Semiology 1 · Cardiology
+!ac: #be123c
+@open ef/sum/img/res/res-r1b-sl1.png c=0,0,1,1
+He climbs the stairs. A big weight on his chest. He stops. >> T Stairs. A big *weight* on his chest
+Two minutes later, nothing. He goes to work. >> T Two minutes later, *nothing*
+Should you worry? >> T TITLE
+@fig sem1-car-C4-0 c=0,.06,.41,1 cut | Where does it hurt?
+In the middle of the chest. Not on the left. It squeezes. >> F && H@"squeezes" Squeezing pain && N@"middle" *Middle* of the chest, it squeezes
+It can go to the arms, the neck, the jaw, and the back. >> F && H@"arms" left arm;right arm, shoulder, && H@"neck" neck, jaw && N@"arms" To the arms, neck, *jaw*, back
+In an old person, it can be the stomach. In a woman, a burning. >> F && N@"stomach" Elderly: *stomach*. Woman: *burning*
+@fig ef/sum/img/car/car-c4-sl2.png | Same pain, three arteries
+Stable angina. A plate closes more than seventy percent. It hurts with effort, and it stops with rest. >> F && O@"plate" .785,.4,.17,.09 && N@"rest" *Stable*: effort, stops with rest
+Unstable angina. A clot sits on the plate. It hurts even at rest. This is an emergency. >> F && O@"clot" .785,.66,.17,.09 && N@"emergency" *Unstable*: clot, at rest, *emergency*
+Prinzmetal. The artery closes itself, often at night. A spasm. >> F && O@"spasm" .785,.89,.17,.09 && N@"night" *Prinzmetal*: spasm, at night
+@fig ef/sum/img/car/car-p53-35.png w | The ECG tells you
+In stable and unstable angina, this line goes down. {ST|S T} depression. >> F && O@"line" .5,.33,.17,.3
+In Prinzmetal, it goes up. It is the only one. >> F && O@"up" .84,.33,.15,.3
+@big | Hungry, or dead?
+In angina, the muscle suffers, but it lives. In a heart attack, it dies. >> T@"lives" *Angina*: it suffers, but it *lives* && T@"dies" *Heart attack*: it *dies*
+@big | Under the tongue
+Nitroglycerin. It opens the vessels. It works in the three types. >> T@"Nitroglycerin" *Nitroglycerin* | opens the vessels, for all three types
+@quiz
+A chest pain that wakes a man at night. {ST|S T} goes up, then it comes back. Which type? >> ? Pain at *night*, ST goes *up*, then normal
+Prinzmetal. A spasm. >> = *Prinzmetal*: a spasm
+@recap
+Keep three things. Stable stops with rest. >> +@"Stable" *Stable* stops with rest
+Unstable is urgent. >> + *Unstable* is urgent
+Prinzmetal, at pyjama time. And {ST|S T} goes up. >> + *Prinzmetal* at pyjama time, *ST up*

@@ -1,0 +1,43 @@
+!title: Same oxygen, three problems
+!sub: Vital Functions · Respiratory function
+!ac: #0f7285
+@open ef/slides/1WOVklv20O0y/54.webp c=.012,.27,.383,.7 bk=#000
+Three patients arrive tonight. They all show the same number. Eighty five percent. >> T Three patients. One number: *85 %*
+A young man took opioids. A young woman has asthma. An older man has pneumonia. >> T Opioids. Asthma. Pneumonia.
+Is it the same problem? No. Let's find out why. >> T TITLE
+@list | Breathing is a chain of four links
+First, the brain and the muscles. They pump the air. >> + *Brain* and *muscles* | the pump
+Then the airways. They carry the air. >> + *Airways* | the pipes
+Then the alveoli. Here oxygen goes into the blood. >> + *Alveoli* | the exchange
+And the blood. It carries oxygen to the cells. >> + *Blood* | the transport
+@fig vf-vf-C2-0 c=.49,0,1,.79 | How air gets in
+Air always goes from high pressure to low pressure. >> F && N Air goes from *high* to *low* pressure
+The diaphragm pulls. Around the lung, the pressure falls from minus five to minus eight. In the alveoli, it becomes minus one. So the air comes in. >> F && H@"five" Ppl = −5 && H@"eight" Ppl = −8 && H@"minus one" Palv = −1 && N@"diaphragm" Diaphragm pulls: *−5 → −8* && N@"alveoli" Alveoli: *−1*, air comes in
+Breathing out at rest is free. The lung goes back alone, like a balloon. >> F && N@"free" Breathing out at rest: *passive*
+@big | A small pipe is a big problem
+In asthma, the pipe gets narrow. If the radius is divided by two, the resistance is multiplied by sixteen. Not two. Sixteen. >> T@"radius" Radius *÷ 2* && T@"multiplied" Resistance *× 16* | Poiseuille: R ∝ 1 / r⁴
+@big | Not all the air is useful
+You breathe five hundred millilitres. But one hundred fifty stay in the pipes. This is the dead space. >> T *500 mL* in, *150 mL* stay in the pipes | the dead space
+So thirty small breaths look like a lot. But almost nothing reaches the alveoli. >> T Fast and shallow = *little* air in the alveoli
+@fig vf-vf-C5-0 | Air and blood must meet
+When you stand, the base of the lung gets more air, and even more blood. So the ratio is low at the base, and high at the top. >> F && H@"low at" 0.6 && H@"high at" ≈3 && N@"base of" Base: more air, *even more blood* && N@"ratio" V/Q: *base 0.6*, *apex 3*
+Blood without air is a shunt. Like pneumonia. Oxygen helps very little. >> F && N@"shunt" Blood without air = *shunt* (pneumonia)
+Air without blood is dead space. Like a clot in the lung. >> F && N@"dead" Air without blood = *dead space* (embolism)
+@fig vf-vf-C6-0 c=.22,0,.82,.83 | Who gives the oxygen away?
+Oxygen rides on hemoglobin. In a hot, acid muscle, the curve goes right. Hemoglobin gives more oxygen. >> F && H@"right" Right → && N@"right" Heat, acid, CO₂: curve *right*, more O₂ given
+With carbon monoxide, the curve goes left. Hemoglobin keeps it. And the finger machine lies. It shows a normal number. >> F && H@"left" ←Left && N@"left" Carbon monoxide: *left*, and SpO₂ is *falsely normal*
+@list | The question that finds the cause
+Now the detective tool. How much oxygen should be in the alveoli? In room air, about one hundred. >> +@"should" *Alveoli* | 150 − PaCO₂ ÷ 0.8 = 100 mmHg
+How much is really in the artery? Take the difference. It is the {A–a|A, A} gradient. >> +@"artery" *Artery* | alveoli − artery = A–a gradient
+Normal gradient? The lung is healthy. The patient does not breathe enough. >> y@"Normal" *Normal* gradient | too little breathing, or altitude
+High gradient? The lung is sick. >> x@"High" *High* gradient | the lung itself is sick
+@vs Obstruction or restriction | Obstruction | Restriction
+Two families of lung disease. Obstruction. The air cannot get out. The first second of the breath is low, compared to the total. The air is trapped. >> L@"cannot" air cannot get *out* && L@"first" *low* FEV₁/FVC && L@"trapped" asthma, COPD: trapped air
+Restriction. The lung is small. The total capacity is low, but the ratio is normal. >> R@"small" the lung is *small* && R@"total" *low* TLC && R@"ratio" *normal* FEV₁/FVC
+@quiz
+Back to our patients. Who has a normal gradient? >> ? Opioids, asthma, pneumonia. Who has a *normal* A–a gradient?
+The young man with opioids. His lungs are healthy, but his brain forgets to breathe. He needs air, and naloxone. >> = *Opioids*: healthy lungs, sleepy brain → naloxone
+@recap
+Keep three things. Four links. Pump, pipes, alveoli, blood. Find the broken one. >> +@"Four" *Pump, pipes, alveoli, blood*: find the broken one
+Normal gradient, the patient does not breathe enough. High gradient, the lung is sick. >> + *Normal* A–a = hypoventilation; *high* = sick lung
+And in asthma, when carbon dioxide becomes normal, the patient is tired. It is a danger sign. >> + Asthma with a *normal PaCO₂* = danger

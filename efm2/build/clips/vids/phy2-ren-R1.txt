@@ -1,0 +1,30 @@
+!title: What do the kidneys do all day?
+!sub: Physiology 2 · Renal
+!ac: #0e7490
+@open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
+A tired woman comes to see you. She is pale. Her blood test says, anaemia. >> T A tired, pale woman: *anaemia*
+Her blood is sick. But the real problem is in her back. >> T But the problem is in her *back*
+Her kidneys. >> T TITLE
+@list | Four parts, one direction
+The two kidneys make the urine. >> + *Kidneys* | make urine
+The ureters carry it down. The bladder keeps it. The urethra takes it out. >> +@"ureters" *Ureters* | carry it && +@"bladder" *Bladder* | stores it && +@"urethra" *Urethra* | takes it out
+@vs Job one: clean the blood | OUT, in the urine | KEEP, in the blood
+Out go three wastes. Urea, from proteins. Uric acid, from nucleic acids. Creatinine, from the muscle. >> L@"Urea" *urea* (proteins) && L@"Uric" *uric acid* (nucleic acids) && L@"Creatinine" *creatinine* (muscle)
+And also extra hormones, drugs, and toxins. >> L extra hormones, drugs, toxins
+But three things must stay in the blood. Glucose, albumin, and red cells. >> R@"Glucose" *glucose* && R@"albumin" *albumin* && R@"red" *red blood cells*
+@list | Job two: keep the blood stable
+The volume and the pressure. The osmolarity. The salts. And the {pH|P H}. >> +@"volume" Volume and *pressure* && +@"osmolarity" *Osmolarity* && +@"salts" *Electrolytes* && +@"P H" *pH*
+Not the carbon dioxide. That is the job of the lungs. A classic wrong answer. >> + Not PaCO₂! | that is the lungs
+@fig phy2-ren-R1-0 c=0,0,1,.36 cut w | Job three: make red cells
+Now, our pale woman. The kidney can feel oxygen. When oxygen is low, it sends {EPO|E P O}. >> F && H@"low" ↓ O₂ && H@"E P O" KIDNEY;EPO ↑
+{EPO|E P O} goes to the bone marrow, and the marrow makes red cells. >> F && H@"marrow" bone;marrow && H@"red" ↑ red;cells
+Then oxygen is normal again, and {EPO|E P O} falls. If the kidneys are sick, no {EPO|E P O}. So, anaemia. >> F
+@fig phy2-ren-R1-0 c=0,.57,1,.872 cut w | Job four: finish vitamin D
+The skin starts vitamin D, with the sun. The liver adds one piece. >> F && H@"skin" vitamin D₃;(skin, UVB) && H@"liver" 25-OH-D₃;liver
+And the kidney adds the last one. Now it is active. It is called calcitriol, and the gut takes more calcium. >> F && H@"kidney" KIDNEY && H@"calcitriol" 1,25;CALCITRIOL && H@"gut" ↑ gut;absorption
+@quiz
+You find sodium in the urine. Is it a disease? >> ? *Sodium* in the urine. Is it a disease?
+No. Sodium in urine is normal. Glucose, albumin, or red cells are not. >> = *No*, it is normal. Glucose, albumin, red cells are *not*
+@recap
+Keep three things. Out, urea, uric acid, creatinine. In, glucose, albumin, red cells. >> +@"Out" *Out*: urea, uric acid, creatinine && +@"In," *Stay in*: glucose, albumin, red cells
+Carbon dioxide is for the lungs. >> + *PaCO₂* = lungs, not kidneys
