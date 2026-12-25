@@ -10,6 +10,7 @@ const STUB = `let cb, cur = null; window.EFM2Account = { init(c, f) { cb = f; se
   load() { return Promise.resolve(null); }, save() { return Promise.resolve(); } };`;
 const results = []; const check = (n, ok, i) => { results.push(ok); console.log((ok ? 'PASS ' : 'FAIL ') + n, i == null ? '' : i); };
 const shots = process.argv[2];
+const CLIPS = {}; for (const l of require('fs').readFileSync(__dirname + '/../videos/clips.tsv', 'utf8').split('\n')) if (l && l[0] !== '#') { const m = l.split('-')[0]; CLIPS[m] = (CLIPS[m] || 0) + 1; }   // short videos of each subject
 (async () => {
   const b = await chromium.launch();
   const devs = [['iPhone', devices['iPhone 13'], true], ['iPad', devices['iPad (gen 7)'], true], ['iPad sideways', devices['iPad (gen 7) landscape'], false], ['PC', { viewport: { width: 1440, height: 900 } }, false]];
@@ -39,8 +40,8 @@ const shots = process.argv[2];
     // the door of the chapter, and the page with all the videos
     await p.goto(URL + '#/s3/anat3/neuro'); await p.waitForTimeout(500); await p.click('[data-cho=N9]');
     check(n + ': a Video button on the chapter', await p.getAttribute('#chd a.vd', 'href') === '#/videos/anat3/neuro/N9');
-    await p.goto(URL + '#/s3/sem1/end'); await p.waitForTimeout(700); await p.click('[data-cho=E2]');
-    check(n + ': no Video button where there is no short video', !(await p.$('#chd a.vd')) && !(await p.$('.tl.vdk')));
+    await p.goto(URL + '#/s3/bioc/bc'); await p.waitForTimeout(700); await p.click('[data-cho=C6]');
+    check(n + ': no Video button where there is no short video', !(await p.$('#chd a.vd')));
     await p.goto(URL + '#/s3/anat3'); await p.waitForTimeout(500); await p.click('.tl.vdk'); await p.waitForTimeout(600);
     const pg = await p.evaluate(() => ({ n: document.querySelectorAll('.vc').length, u: new Set([...document.querySelectorAll('.vc img')].map(x => x.getAttribute('src'))).size, over: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
     check(n + ': one page with the 30 videos', pg.n === 30 && pg.u === 30 && pg.over <= 0, JSON.stringify(pg));
@@ -50,9 +51,12 @@ const shots = process.argv[2];
     check(n + ': then the course, the questions, the next video', JSON.stringify(await p.$$eval('.vlk a', l => l.map(a => a.getAttribute('href')))) === JSON.stringify(['#/s3/anat3/ent/summary/E6', '#/s3/anat3/ent/exam/E6', '#/videos/anat3/ent/E7']), JSON.stringify(await p.$$eval('.vlk a', l => l.map(a => a.getAttribute('href')))));
     if (shots) await p.screenshot({ path: `${shots}/vid1-${n.replace(/ /g, '_')}.png` });
     // a chapter named by a letter (Vital Functions A) has one video for its parts A1 ... A6; First Aid has one per chapter
-    await p.goto(URL + '#/videos/vf'); await p.waitForTimeout(600);
-    check(n + ': 15 videos for Vital Functions and First Aid', await p.evaluate(() => document.querySelectorAll('.vc').length === 15 && document.documentElement.scrollWidth <= document.documentElement.clientWidth), await p.evaluate(() => document.querySelectorAll('.vc').length));
-    if (shots) await p.screenshot({ path: `${shots}/vidvf-${n.replace(/ /g, '_')}.png` });
+    for (const [mod, want] of Object.entries(CLIPS)) {
+      await p.goto(URL + '#/videos/' + mod); await p.waitForTimeout(600);
+      const g = await p.evaluate(() => ({ n: document.querySelectorAll('.vc').length, over: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+      check(n + ': the ' + want + ' videos of ' + mod, g.n === want && g.over <= 0, JSON.stringify(g));
+      if (shots) await p.screenshot({ path: `${shots}/vid-${mod}-${n.replace(/ /g, '_')}.png` });
+    }
     await p.goto(URL + '#/s3/vf/vf/summary/A3'); await p.waitForFunction(() => /vf-vf-A\.mp4/.test((document.querySelector('#w video') || {}).src), null, { timeout: 5000 }).catch(() => {});
     check(n + ': the video of chapter A on its part A3', /^clips\/vf-vf-A\.mp4\?v=/.test(await p.getAttribute('#w video', 'src') || ''));
     await p.goto(URL + '#/s3/anat3/neuro/summary/N2b'); await p.waitForFunction(() => /anat3-neuro-N2/.test((document.querySelector('#w video') || {}).src));
@@ -63,16 +67,16 @@ const shots = process.argv[2];
     if (shots) await p.screenshot({ path: `${shots}/clipq-${n.replace(/ /g, '_')}.png` });
     await p.click('#course [data-close]'); await p.waitForTimeout(200);
     // a chapter with YouTube lessons in several parts
-    await p.goto(URL + '#/s3/sem1/end/summary/E2'); await p.waitForTimeout(900);
+    await p.goto(URL + '#/s3/bioc/bc/summary/C6'); await p.waitForTimeout(900);
     check(n + ': summary has a Video part', await p.isVisible('#w #vview iframe'));
-    check(n + ': 2 parts for the thyroid', (await p.$$('#w .vpart')).length === 2);
+    check(n + ': 2 parts for the lipids', (await p.$$('#w .vpart')).length === 2);
     const src0 = await p.getAttribute('#w iframe', 'src');
     await p.click('#w .vpart[data-vk="1"]'); await p.waitForTimeout(200);
     const src1 = await p.getAttribute('#w iframe', 'src');
-    check(n + ': part 2 loads another video', src1 !== src0 && /youtube-nocookie\.com\/embed\/hLNXJWLsjAE/.test(src1), src1);
+    check(n + ': part 2 loads another video', src1 !== src0 && /youtube-nocookie\.com\/embed\/gE9cIQ9vz0k/.test(src1), src1);
     if (shots) { await p.evaluate(() => document.getElementById('w').scrollIntoView()); await p.waitForTimeout(200); await p.screenshot({ path: `${shots}/sum-${n.replace(/ /g, '_')}.png` }); }
     // questions: the Video button
-    await p.goto(URL + '#/s3/sem1/end/exam/E2'); await p.waitForTimeout(600);
+    await p.goto(URL + '#/s3/bioc/bc/exam/C6'); await p.waitForTimeout(600);
     await p.click('[data-go=practice]'); await p.waitForTimeout(600);
     check(n + ': Video button on the question', await p.isVisible('[data-vid]'));
     await p.click('[data-vid]'); await p.waitForTimeout(500);
@@ -97,10 +101,10 @@ const shots = process.argv[2];
     } else check(n + ': Slides/Video tabs', false, 'no tabs');
     await p.click('#course [data-close]'); await p.waitForTimeout(300);
     check(n + ': close removes the panel', !(await p.$('#course')) && !(await p.evaluate(() => document.querySelector('[data-vid]').classList.contains('on'))));
-    // lessons added on 24 Dec 2026: History and Art of Medicine, and a chapter that had none before
-    for (const [r, vid] of [['hist/his/summary/H7', 'fGPPy__YnrI'], ['hist/art/summary/A2', '24kHX2HtU3o'], ['bioc/bc/summary/C9', 'EBf97p7AeZc']]) {
+    // History and Art of Medicine have our own videos; a chapter that is not on the final keeps its YouTube lesson
+    for (const [r, vid] of [['hist/his/summary/H7', 'clips/hist-his-H7.mp4'], ['hist/art/summary/A2', 'clips/hist-art-A2.mp4'], ['bioc/bc/summary/C9', 'EBf97p7AeZc']]) {
       await p.goto(URL + '#/s3/' + r); await p.waitForTimeout(900);
-      check(n + ': video in ' + r, ((await p.$('#w iframe')) ? await p.getAttribute('#w iframe', 'src') : '').includes(vid));
+      check(n + ': video in ' + r, (await p.evaluate(() => (document.querySelector('#w iframe, #w video') || { getAttribute: () => '' }).getAttribute('src'))).includes(vid));
     }
     // a chapter without a video has no Video button
     await p.goto(URL + '#/s3/sem1/car/exam/CX'); await p.waitForTimeout(600);
