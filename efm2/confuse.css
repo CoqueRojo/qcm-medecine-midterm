@@ -1,5 +1,5 @@
 /* EFM2 · "Don't mix up": the look-alikes side by side and their mini-quiz (confuse.js). Every class starts with cf- */
-.cf,#mbox{--k1:#0f6b99;--k2:#b8560a;--k3:#147a4c;--k4:#7443b5}
+.cf,#mbox{--k1:#0f6b99;--k2:#a34c08;--k3:#147a4c;--k4:#7443b5}
 [data-theme=dark] :is(.cf,#mbox){--k1:#6cc0ec;--k2:#f2a65a;--k3:#5fd39a;--k4:#c3a0f5}
 .cf .k1,#mbox .k1{--k:var(--k1)}.cf .k2,#mbox .k2{--k:var(--k2)}.cf .k3,#mbox .k3{--k:var(--k3)}.cf .k4,#mbox .k4{--k:var(--k4)}
 .cf-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 13px}
