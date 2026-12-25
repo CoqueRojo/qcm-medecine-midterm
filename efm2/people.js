@@ -33,8 +33,12 @@ window.EFM2PEOPLE = (() => {
     const d = {}, tm = {};
     for (const k of lastDays(DAYS)) { const n = Math.max(by[k] || 0, lg[k] || 0), s = add(T[k]); if (n) d[k] = n; if (s) tm[k] = s; }
     const sk = X.streak();
-    return { v: 1, g: sk.g, sk: sk.n, d, tm, tt: Object.values(T).reduce((a, o) => a + add(o), 0), m, c,
+    const o = { v: 1, g: sk.g, sk: sk.n, d, tm, tt: Object.values(T).reduce((a, o) => a + add(o), 0), m, c,
       xn: S.ex.length, x: S.ex.slice(-10).map(e => [e.t, e.mod, e.p != null ? e.p : e.ok, e.n, String(e.title || '').replace(/^Exam · /, '').slice(0, 60)]) };
+    // the mistakes this person reported (report.js); the rules refuse 40 000 characters: the oldest ones are left out first
+    o.rp = X.reports(); while (o.rp.length && JSON.stringify(o).length > 38000) o.rp.pop();
+    if (!o.rp.length) delete o.rp;
+    return o;
   }
 
   /* ---------- reading: other people wrote these, so every number is made a number and every text is escaped ---------- */
@@ -42,7 +46,7 @@ window.EFM2PEOPLE = (() => {
   const obj = o => o && typeof o === 'object' && !Array.isArray(o) ? o : {};
   function read(x) {
     let j = {}; try { j = obj(JSON.parse(x.J)); } catch (e) { }
-    const p = { uid: String(x.uid), n: String(x.n || x.e || 'Someone'), e: String(x.e || ''), ph: /^https:\/\//.test(x.ph || '') ? x.ph : '', t: N(x.t), sk: N(j.sk), tt: N(j.tt), d: obj(j.d), tm: obj(j.tm), m: {}, c: obj(j.c), xn: N(j.xn),
+    const p = { uid: String(x.uid), n: String(x.n || x.e || 'Someone'), e: String(x.e || ''), ph: /^https:\/\//.test(x.ph || '') ? x.ph : '', t: N(x.t), sk: N(j.sk), tt: N(j.tt), d: obj(j.d), tm: obj(j.tm), m: {}, c: obj(j.c), xn: N(j.xn), rp: X.readReports(j.rp),
       x: (Array.isArray(j.x) ? j.x : []).filter(Array.isArray).map(e => ({ t: N(e[0]), mod: String(e[1]), p: N(e[2]), n: N(e[3]), title: String(e[4] || '') })) };
     p.a = p.q = p.p = p.ai = p.r = p.s = 0;
     for (const mm of X.MODS) {
@@ -58,22 +62,29 @@ window.EFM2PEOPLE = (() => {
   const av = p => `<i class="onl-av">${p.ph ? `<img src="${X.esc(p.ph)}" alt="" referrerpolicy="no-referrer">` : `<span>${X.esc(p.n.trim().charAt(0).toUpperCase() || '?')}</span>`}</i>`;
   const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 
+  // everyone's summary, read once a minute at most; also used by the reports of mistakes. Refused: the error of Firebase
+  function people() {
+    const A = window.EFM2Account, me = X.user();
+    if (!me || !me.uid || !A || !A.board) return Promise.reject({ code: 'signin' });
+    if (C.l && C.who === me.uid && Date.now() - C.t < 60000) return Promise.resolve(C.l);
+    return X.shareNow().then(() => A.board()).then(l => { C.l = l.map(read); C.t = Date.now(); C.who = me.uid; return C.l; });
+  }
+
   /* ---------- the pages ---------- */
   const here = uid => location.hash === '#/people' + (uid ? '/' + encodeURIComponent(uid) : '');
   function view(uid) {
     X.setNav(''); X.crumbs(uid ? [["Everyone's progress", '#/people'], ['…', location.hash]] : [["Everyone's progress", '#/people']]);
-    const A = window.EFM2Account, me = X.user(), app = document.getElementById('app');
+    const me = X.user(), app = document.getElementById('app');
     app.innerHTML = `<header class="phead"><h1>Everyone's progress</h1></header><div id="ppl"><p class="small">Loading…</p></div>`;
     const el = document.getElementById('ppl');
-    if (!me || !me.uid || !A || !A.board) { el.innerHTML = '<p class="small">Sign in with Google to see this page.</p>'; return; }
     const show = () => { const p = uid && C.l.find(x => x.uid === uid); if (uid) p ? person(p) : el.innerHTML = '<p>This person is not in the list. <a href="#/people">See everyone</a></p>'; else list(); };
-    if (C.l && C.who === me.uid && Date.now() - C.t < 60000) return show();
-    X.shareNow().then(() => A.board()).then(l => {
-      C.l = l.map(read); C.t = Date.now(); C.who = me.uid;
+    if (me && C.l && C.who === me.uid && Date.now() - C.t < 60000) return show();
+    people().then(() => {
       if (here(uid) && document.contains(el)) show();
     }).catch(e => {
       if (!here(uid) || !document.contains(el)) return;
       if (/permission/i.test((e && e.code) || '')) X.rulesBox(el);
+      else if (e && e.code === 'signin') el.innerHTML = '<p class="small">Sign in with Google to see this page.</p>';
       else el.innerHTML = '<p class="small">Could not reach the list. Check your connection and open this page again.</p>';
     });
   }
@@ -120,5 +131,5 @@ window.EFM2PEOPLE = (() => {
         return `<tr style="--cc:${X.tc(mm.color || '#888')}"><td>${X.fmtDate(e.t)}</td><td><i class="hx-dot"></i>${X.esc(mm.short || e.mod)}<small>${X.esc(e.title)}</small></td><td><b>${X.fp(e.p)}</b>/${e.n}</td></tr>`; }).join('')}</tbody></table></div></section>` : ''}
       <p class="small">As saved at their last visit. <a href="#/people">Back to everyone</a></p>`;
   }
-  return { init(x) { X = x; }, build, view, forget() { C.l = null; } };
+  return { init(x) { X = x; }, build, view, people, ago, forget() { C.l = null; } };
 })();
