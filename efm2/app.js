@@ -1057,7 +1057,7 @@ const EFM2 = (() => {
         <div id="picbox"></div>`;
       picBox($('#picbox'), l);
       const mb = $('#picmiss'); if (mb) mb.onclick = () => { PICF = PICF === 'm' ? '' : 'm'; picView(sid); };
-    }).catch(() => { if (location.hash === tok) $('#app').innerHTML = '<div class="soonbox"><div><b>The pictures did not load.</b><p>Check your connection, then reload the page.</p></div></div>'; });
+    }).catch(() => { if (location.hash === tok) $('#app').innerHTML = '<div class="soonbox"><div><b>The pictures did not load.</b><p>Check your connection, then try again.</p><p><button class="btn go" type="button">Try again</button></p></div></div>', $('#app .btn').onclick = () => picView(sid); });
   }
 
   // "+ my card": write, change or delete my own cards for one chapter (key = summary key)
@@ -1426,7 +1426,7 @@ const EFM2 = (() => {
     let trapsOnly = false; try { trapsOnly = localStorage.getItem('efm2-evet') === '1'; } catch (e) { }
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : dl === 0 ? ' · today' : ''}</p><h1>The morning sheet</h1>
       <p>Read it again the morning of the exam: for each chapter, what you must know (${nk} lines) and the traps to avoid (${nt}). Every line comes from the course summaries of this site; tap a chapter to open it.</p>
-      <p class="shp evbar"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label></p></header>`;
+      <p class="shp evact"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label></p></header>`;
     if (top.length) h += `<section class="evtop"><h2>Asked most by the profs</h2><p>${top.map(c => `<a href="#ev-${esc(c.sub)}-${esc(c.ch)}" data-evj="ev-${esc(c.sub)}-${esc(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(sumTitle(mid, c.sub, c.ch))}<small>${n[c.sub + '|' + c.ch]} q</small></a>`).join('')}</p></section>`;
     h += `<div class="evall${trapsOnly ? ' tonly' : ''}" id="evall">`;
     for (const s of m.subs) {
@@ -1462,7 +1462,7 @@ const EFM2 = (() => {
     const byMod = MODS.map(mm => ({ mm, l: qs.filter(q => q.mod === mm.id) })).filter(x => x.l.length);
     h += `<h2 class="sec">Questions <small>${qs.length}</small></h2>`;
     h += byMod.length ? `<ul class="chl favq">${byMod.map(({ mm, l }) => { const cs = [...new Set(l.map(q => q.ch))];
-      return `<li style="--cc:${tc(mm.color)}"><div><span class="code">${esc(mm.short.slice(0, 5))}</span><span class="t">${esc(mm.title)}<small class="pdf">${cs.map(esc).join(', ')}</small></span><span class="n">${l.length} starred</span><button class="btn go" data-fq="${mm.id}">Practise them</button></div></li>`; }).join('')}</ul>`
+      return `<li style="--cc:${tc(mm.color)}"><div><span class="code">${esc(RAIL[mm.id] || mm.short)}</span><span class="t">${esc(mm.title)}<small class="pdf">${cs.map(esc).join(', ')}</small></span><span class="n">${l.length} starred</span><button class="btn go" data-fq="${mm.id}">Practise them</button></div></li>`; }).join('')}</ul>`
       : '<p class="small">No starred question. In a QCM, tap ☆ next to the question.</p>';
     h += `<h2 class="sec">Chapters <small>${chs.length}</small></h2>`;
     h += chs.length ? `<ul class="chl favc">${chs.map(key => { const [m, sd, c] = key.split('-');
@@ -1494,6 +1494,10 @@ const EFM2 = (() => {
     const pre = m.subs.length > 1 ? [C_S3, cMod(mm), [s.title, subLink(mid, s.id)]] : [C_S3, [s.title, subLink(mid, s.id)]];
     const pk = kind === 'cases' ? PK.cas : PK.gen;
     crumbs(pre.concat([[kind === 'summary' ? 'Summary' : pk.t, '#']]));
+    if (kind !== 'summary' && !extraOk(mid)) {   // they exist, they did not come
+      $('#app').innerHTML = `<header class="phead sub" style="--mc:${tc(s.color)}"><h1>${pk.long}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header><div class="soonbox"><div><b>These questions did not load.</b><p>Check your connection, then try again.</p><p><button class="btn go" type="button">Try again</button></p></div></div>`;
+      $('#app .btn.go').onclick = () => { delete _xf[mid]; route(); }; return;
+    }
     const chs = m.chapters.filter(c => c.sub === s.id);
     $('#app').innerHTML = `<header class="phead sub" style="--mc:${tc(s.color)}"><h1>${kind === 'summary' ? 'Course summary' : pk.long}</h1><p>${esc(s.title)}, ${esc(s.prof)}</p></header>
       <div class="soonbox">${kind === 'summary' ? IC.book : IC.spark}<div><b>${kind === 'summary' ? 'The interactive summaries are the next step.' : 'They are being written, chapter by chapter.'}</b>
@@ -1603,7 +1607,7 @@ const EFM2 = (() => {
       if (p.sub === 'all' && c.sub !== lastSub) { h += `<li class="grp" role="heading" aria-level="3" style="--cc:${tc(s.color)}">${esc(s.title)} · ${esc(s.prof)}</li>`; lastSub = c.sub; }
       const cv = vit(qs), on = sel.has(c.id);
       h += `<li class="${qs.length ? '' : 'off'}${on && qs.length ? ' on' : ''}${finOf(mid, c.id) && !(mt && mt.fin) ? ' fin' : notFin(mid, c.id) ? ' nofin' : ''}" data-ch="${c.id}" style="--cc:${tc(s.color)}" role="checkbox" aria-checked="${on}" tabindex="${qs.length ? 0 : -1}"><span class="tick" aria-hidden="true"></span><span class="code">${esc(c.id)}</span><span class="t">${esc(c.t)}${mt && mt.fin ? '' : finB(mid, c.id)}</span>
-        <span class="n">${qs.length ? `${n} q${cv.ans ? ` · <i class="mm" style="--m:${cv.mem}%"></i>${cv.mem}%` : ''}` : 'none yet'}</span></li>`;
+        <span class="n">${qs.length && !n ? 'off in Options' : qs.length ? `${n} q${cv.ans ? ` · <i class="mm" style="--m:${cv.mem}%"></i>${cv.mem}%` : ''}` : 'none yet'}</span></li>`;
     }
     h += `</ul></section>`;
     $('#app').innerHTML = h;
@@ -1709,7 +1713,12 @@ const EFM2 = (() => {
   // the order of the options: drawn at random, but the same for everyone in a duel
   function permOf(q, du) { const base = q.o.map((_, k) => k); return keepOrder(q) ? base : du ? DUEL.order(du, q.id, base) : shuffle(base); }
   // ev: an exam in the Evalbox style (one way, a time for each question, a preparation page): SAM, 20 Dec 2026
+  let _over = 0;
   function startSession(mid, ids, mode, title, min, back, ev, fx, more) {
+    // an exam still running is not thrown away by one tap
+    const X = SESS, dn = X && X.mode === 'exam' && !X.done && (!X.ev || X.go) && !(X.dur && evLeft() <= 0) ? X.ids.filter(id => (X.ev ? (X.lk || {})[id] : (X.sel[id] || []).length)).length : 0;
+    if (dn && Date.now() - _over > 8000) { _over = Date.now(); return toast(`You are in the middle of an exam: ${X.title.replace(/^Exam · /, '')}, ${dn} of ${X.ids.length} answered. Tap again to drop it and start this one.`, true); }
+    _over = 0;
     title = title.split(' · ').filter((x, i, a) => a.indexOf(x) === i).join(' · ');
     ids = ids.filter(id => QBY[id]);   // a question taken off the site since
     const perm = {};
@@ -2027,13 +2036,13 @@ const EFM2 = (() => {
     if (SESS.du) DUEL.done(SESS);
     save(); saveSess(true); examResult();
   }
-  let _cf = 0;
+  let _cf = 0, _cfT = null;
   function confirmTwice() {
     const un = SESS.ids.filter(id => !(SESS.sel[id] || []).length).length;
     if (Date.now() - _cf < 4000) return true;
     _cf = Date.now();
     const b = document.querySelector('[data-submit]');
-    if (b) b.textContent = un ? `${un} unanswered · tap again` : 'Sure? Tap again';
+    if (b) { const h = b.dataset.h || (b.dataset.h = b.innerHTML); b.textContent = un ? `${un} unanswered · tap again` : 'Sure? Tap again'; clearTimeout(_cfT); _cfT = setTimeout(() => { if (b.isConnected) b.innerHTML = h; }, 4000); }
     return false;
   }
   function examResult() {
@@ -3157,7 +3166,7 @@ const EFM2 = (() => {
       if (!t || (t.mm && (calState2(C, t.lk || t.k) === 2 || (t.kind === 'W' && calCram(C, t))))) continue;
       // passes done before the calendar: not tasks of the plan
       if (it.x !== 0 && ((t.kind === 'L' && [1, 3].includes(calState2(C, t.k))) || (t.kind === 'V' && calState2(C, t.lk) === 3))) continue;
-      const done = calDone(it, t, C), late = !done && it.d && it.d < today && t.kind !== 'D';   // a missed recall is not carried over
+      const done = calDone(it, t, C), late = !done && it.d && it.d < today && t.kind !== 'D' && !(t.mm && Date.now() >= Date.parse(t.mm.date));   // a missed recall is not carried over, nor a task whose exam is over
       if (!done && !it.d && t.mm && exDay(t.mm) <= today) continue;   // never placed, and its exam is over
       rows.push({ it, t, done, late, min: t.min });
     }
@@ -3517,11 +3526,11 @@ service cloud.firestore {
       <section class="monitor dmon">${ecgStrip(false)}</section><ol class="mods dates">`;
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date);
-      const top = m ? asked(mm.id).slice(0, 3) : [];
+      const top = m ? asked(mm.id).filter(r => !notFin(mm.id, r.c.id) && !(NOPLAN[mm.id] || []).includes(r.c.id)).slice(0, 3) : [];   // not the chapters out of the exam, nor the papers of former profs
       h += `<li class="${nx && nx.id === mm.id ? 'next' : ''}"><div class="mod${m ? '' : ' off'}" style="--mc:${tc(mm.color)}">
         <span class="d"><b>${casa({ day: 'numeric' }, mm.date)}</b>${fmtDay(mm.date)} Jan</span>
         <span class="b"><b class="t">${m ? `<a href="#/s3/${mm.id}">${esc(mm.title)}</a>` : esc(mm.title)}</b><span class="s">11:00 to 12:00 · ${m ? m.subs.map(s => esc(s.title)).join(', ') : 'No content on the site yet'}</span>
-          ${top.length ? `<span class="s dtop">Most asked: ${top.map(r => `<a href="${subLink(mm.id, r.c.sub)}/exam/${encodeURIComponent(r.c.id)}">${esc(r.c.id)} ${esc(r.c.t)}</a>`).join(' · ')}</span>` : ''}</span>
+          ${top.length ? `<span class="s dtop">Most asked: ${top.map(r => `<a href="${subLink(mm.id, r.c.sub)}/exam/${encodeURIComponent(r.c.id)}">${esc(r.c.id)} ${esc(r.c.t)}</a>`).join('<i> · </i>')}</span>` : ''}</span>
         <span class="r">${dl > 0 ? `<b>${dl}</b> day${dl > 1 ? 's' : ''}` : dl === 0 ? 'today' : 'done'}${nx && nx.id === mm.id ? '<em>next</em>' : ''}</span></div></li>`;
     }
     h += `</ol>`;
@@ -3589,14 +3598,14 @@ service cloud.firestore {
       // offline and never opened: the page is drawn with the prof questions only
       // a chapter: its summary comes at the same time as its module, one bar for both
       const files = want.map(needMod); if (sum) files.push(loadSum(b, c, sum).catch(() => { }), b === PICMOD ? loadPics().catch(() => { }) : 0);
-      return LOAD.wait(Promise.all(files)).catch(() => { }).then(() => { if (location.hash === tok) route(); });
+      return LOAD.wait(Promise.all(files)).catch(() => { if (location.hash === tok) toast('The AI questions did not load. The page is shown without them for now.', true); }).then(() => { if (location.hash === tok) route(); });
     }
     // no cross-fade between pages (SAM, 20 Dec 2026: the site felt slow on a tap): the new page is drawn at once
     go();
   }
   /* the same page drawn again (another theme, the answers of another device): the reader stays at the same place.
      Something half done is not drawn again: a diagram being labelled, a mini-quiz, a name being typed. */
-  const midway = () => QUICK.busy() || WEAK.busy() || !!document.querySelector('#app .lbx, #app .cf-q, dialog[open]') || !!(document.activeElement && document.activeElement.matches('#app input:not([type=checkbox]):not([type=radio]):not([type=range]), #app textarea'));
+  const midway = () => QUICK.busy() || WEAK.busy() || !!document.querySelector('#app .lbx, #app .cf-q, dialog[open]') || (/^#\/photos/.test(location.hash) && !!document.querySelector('#app .dpc')) || !!(document.activeElement && document.activeElement.matches('#app input:not([type=checkbox]):not([type=radio]):not([type=range]), #app textarea'));
   function refresh() {
     if (midway()) return;
     const app = $('#app'), h = location.hash, y = window.scrollY; let n = 0;
@@ -3639,6 +3648,9 @@ service cloud.firestore {
   addEventListener('offline', () => toast('No connection. You can keep working: your answers stay on this device and go to your account when the network is back.'));
   addEventListener('online', () => {
     toast('Back online.');
+    // what did not come while the network was off is asked for again: a page that said so, the AI questions of a module
+    const again = document.querySelector('#app .soonbox .btn.go, #app .lbx-err .btn.go'), [a, b] = location.hash.replace(/^#\/?/, '').split('/');
+    if (again) again.click(); else if (a !== 'q' && pageNeeds(a, b).some(x => DATA[x] && !extraOk(x))) refresh();
     const uid = USER && USER.uid; if (!uid || !window.EFM2Account) return;
     // the account could not be read at the start (opened offline): read it now, then send what was done meanwhile
     if (ACCT !== uid) window.EFM2Account.load(uid).then(c => { if (!USER || USER.uid !== uid) return; mergeProgress(c, true); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } ACCT = uid; pushAccount(); if (!location.hash.startsWith('#/q')) sync(); }, () => { });

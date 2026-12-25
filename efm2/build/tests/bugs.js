@@ -129,9 +129,54 @@ T.review = async b => {
 };
 // the AI questions missed on a bad Wi-Fi come at the next visit of the page
 T.retry = async b => {
-  let ko = true; const p = await site(b, { at: '#/', route: q => q.route('**/data/ai-hist.js*', r => ko ? r.abort() : r.continue()) });
+  let ko = true; const q0 = await site(b, { at: '#/', route: q => q.route('**/data/ai-anat3.js*', r => ko ? r.abort() : r.continue()) });
+  await go(q0, '#/s3/anat3/neuro/practice', 900); check('AI questions that did not come: the page says so', /did not load/i.test(await q0.textContent('#app')), (await q0.textContent('#app')).slice(0, 300));
+  await q0.unroute('**/data/ai-anat3.js*'); await q0.evaluate(() => dispatchEvent(new Event('online'))); await wait(q0, 1200);
+  check('back online: they come by themselves', !/did not load/i.test(await q0.textContent('#app')) && !!(await q0.$('[data-go]')));
+  const p = await site(b, { at: '#/', route: q => q.route('**/data/ai-hist.js*', r => ko ? r.abort() : r.continue()) });
   await go(p, '#/s3/hist', 900); ko = false; await go(p, '#/', 300); await wait(p, 5200); await go(p, '#/s3/hist/his/practice', 1200);
   check('AI questions: asked for again after a failure', !!(await p.$('[data-go="practice"], .chl, [data-go]')) && !/not (yet|ready)|soon/i.test(await p.textContent('#app')), (await h1(p)));
+};
+// once an exam is over, what was left to do for it is no longer late
+T.over = async b => {
+  const p = await site(b, { date: '2026-12-26T09:00:00Z', at: '#/cal' }); const c = await p.$('#app .btn.go'); if (c) { await c.click(); await p.clock.runFor(800); await wait(p, 300); }
+  await p.clock.setSystemTime(new Date('2027-01-25T10:00:00Z')); await p.evaluate(() => { location.hash = '#/'; }); await p.clock.runFor(1500); await wait(p, 400);
+  const t = await p.evaluate(() => document.querySelector('#app').innerText.replace(/\s+/g, ' ')); check('every exam over: nothing is late', /over/i.test(t) && !/\blate\b/.test(t), (/.{30}\blate\b.{20}/.exec(t) || [''])[0]);
+};
+// one tap does not throw away an exam still running
+T.running = async b => {
+  const p = await site(b, { at: '#/final/anat3' }); await p.click('[data-fx="1"]'); await wait(p, 400); await p.click('#evgo'); await wait(p, 200);
+  await p.click('.opt >> nth=0'); await p.click('[data-val]'); await wait(p, 200); const t = (await sess(p)).title;
+  await go(p, '#/s3/bioc/bc/exam/C1', 700); await p.click('[data-go="practice"]'); await wait(p, 300);
+  check('exam running: another QCM asks first', (await sess(p)).title === t && /middle of an exam/.test(await p.textContent('#toast')));
+  await p.click('[data-go="practice"]'); await wait(p, 300); check('second tap: the new QCM starts', (await sess(p)).title !== t);
+};
+// what could not be seen: a squashed button, a bar with the text showing through it, parts cut by the top bar
+T.seen = async b => {
+  const p = await site(b, { at: '#/eve/bioc', vp: { width: 390, height: 760 }, touch: true });
+  const e = await p.evaluate(() => { const x = document.querySelector('#shprint').getBoundingClientRect(), y = document.querySelector('.evact').getBoundingClientRect(); return [x.height, y.height]; });
+  check('morning sheet: the Print button is whole', e[0] >= 40 && e[1] >= e[0], e.join(' '));
+  await go(p, '#/s3/anat3/neuro/exam', 800);
+  const c = await p.evaluate(() => { const x = document.querySelector('.lv-n small'); return x && getComputedStyle(x).color !== getComputedStyle(x.closest('section,article,div.pn') || document.body).backgroundColor && getComputedStyle(x).color; });
+  check('memory score: the % has a colour of its own', !!c && !/25[0-9], 25[0-9], 25[0-9]/.test(c), c);
+  check('chapter with only hidden questions says so', !/(^|\s)0 q\b/.test(await p.textContent('.chs')));
+  for (const th of ['light', 'dark']) {
+    await p.evaluate(x => { document.documentElement.dataset.theme = x; }, th); await go(p, '#/s3/sem1/res/summary/R1a', 1200);
+    await p.evaluate(() => scrollTo(0, 1500)); await wait(p, 300);
+    const r = await p.evaluate(() => { const o = q => getComputedStyle(document.querySelector(q)).backgroundColor, a = /\/ ?0?\.\d|rgba\(.*0?\.\d+\)/; return { see: ['.top', '.snav', '#tabbar'].filter(q => a.test(o(q)) || o(q) === 'rgba(0, 0, 0, 0)'), cut: document.querySelector('.snav').getBoundingClientRect().top - document.querySelector('#top').getBoundingClientRect().bottom }; });
+    check(th + ': no text shows through the bars', !r.see.length, r.see.join(' ')); check(th + ': the parts of a summary are not cut by the top bar', r.cut >= -1, r.cut);
+  }
+};
+// a title covered by its button on an iPad, the text of the summaries in small grey letters
+T.sizes = async b => {
+  const p = await site(b, { at: '#/s3/anat3/neuro' }), ko = [];
+  for (const h of ['#/s3/anat3', '#/s3/anat3/neuro', '#/s3/phy2/neu', '#/s3/bioc/bc', '#/s3/hist', '#/s3/sem1/car']) { await p.setViewportSize({ width: 1300, height: 850 }); await go(p, h, 500);
+    for (const w of [390, 768, 834, 961, 1024, 1180]) { await p.setViewportSize({ width: w, height: 850 }); await wait(p, 80);
+      if (await p.evaluate(() => { const t = document.querySelector('.mp-h h1'), g = document.querySelector('.mp-go'); if (!t || !g) return false; const r = document.createRange(); r.selectNodeContents(t); const a = r.getBoundingClientRect(), b = g.getBoundingClientRect(); return a.right > b.left && b.right > a.left && a.bottom > b.top && b.bottom > a.top; })) ko.push(h + ' ' + w); } }
+  check('module pages: no button over the title', !ko.length, ko.join(' | '));
+  await p.setViewportSize({ width: 1300, height: 850 }); await go(p, '#/s3/sem1/res/summary/R1a', 1200);
+  const z = await p.evaluate(() => { const l = getComputedStyle(document.querySelector('.sec .body li')), k = getComputedStyle(document.querySelector('.stp p')); return [l.fontSize, k.fontSize, l.color === k.color]; });
+  check('summary: the text is as big and dark as the rest', z[0] === z[1] && z[2], z.join(' '));
 };
 (async () => {
   const b = await chromium.launch(), L = Object.keys(T).filter(k => !only || k === only);

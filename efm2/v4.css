@@ -232,6 +232,7 @@ a.sem:hover,a.mod:hover{box-shadow:var(--sh3)}
 [data-theme=dark] .launch{border-color:var(--line)}
 .lv-n{color:var(--pri);text-shadow:none;font-weight:800;letter-spacing:-.04em}
 .lv-n.dim{color:var(--line2)}
+.lv-n small{color:var(--muted)}
 .lv-l,.lv-s dt,.lsum{color:var(--muted)}
 .lv-s dd{color:var(--ink);font-weight:800}
 .lv-s .warn dd{color:var(--half)}
@@ -602,7 +603,7 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 .onl-rules{background:var(--card2);border:1px solid var(--line);border-radius:var(--r2);padding:13px 13px;font-size:12.5px;line-height:1.45;overflow:auto;white-space:pre;margin:13px 0}
 
 /* ---------- the morning sheet (#/eve/<module>) ---------- */
-.evbar{display:flex;flex-wrap:wrap;gap:8px 21px;align-items:center}
+.evact{display:flex;flex-wrap:wrap;gap:8px 21px;align-items:center}
 .evtog{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;color:var(--ink);cursor:pointer;min-height:44px}
 .evtog input{width:20px;height:20px;accent-color:var(--bad)}
 .evtop{margin:21px 0 5px}
@@ -638,7 +639,7 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 .tonly .ev-ch:not(:has(.ev-t)){display:none}
 @media (max-width:760px),(pointer:coarse){.ev-ch h3 a{min-height:44px;align-items:center}.ev-ch{padding:13px 13px}}
 @media print{
-  .evtop,.evbar,#tabbar{display:none!important}
+  .evtop,.evact,#tabbar{display:none!important}
   .evv{columns:2;column-gap:8px}
   .ev-ch{border:1px solid #bbb;border-top:3px solid var(--cc);border-radius:4px;padding:5px 8px;margin:0 0 5px;box-shadow:none}
   .ev-ch h3{font-size:12px;margin:0 0 2px}.ev-ch h3 a{min-height:0}
