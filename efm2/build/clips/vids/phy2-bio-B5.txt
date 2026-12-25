@@ -1,31 +1,96 @@
 !title: Who says eat, who says stop?
 !sub: Physiology 2 · Bioenergetics
 !ac: #b8560c
+!parts: Two poisons | The balance | Five messengers | Leptin and ghrelin | The two pedals | One mother molecule | Too much weight | At the exam
 @open phy2-bio-B5a-1 c=0,0,1,1
 A child is always hungry. He eats, and eats, and never feels full. >> T A child who is *never* full
 Only one hormone is missing. >> T *One* hormone is missing
 Which one? >> T TITLE
+@part 1
+Part one. Two poisons.
+@vs Two poisons of the mitochondria | Cyanide | DNP
+Now, the engine. Cyanide blocks the chain, at complex four. No oxygen used. No {ATP|A T P}. >> L@"blocks" blocks *complex IV* && L@"oxygen" O₂ use *falls* && L@"A T P" ATP falls
+{DNP|D N P} makes a hole. The protons come back without making {ATP|A T P}. The engine runs faster, and gives only heat. >> R@"hole" a *hole* for the protons && R@"faster" O₂ use *rises* && R@"heat" ATP falls, *heat* rises
+@table w=.3 | The question that separates them | | Cyanide | DNP
+So, the good question at the exam. {ATP|A T P}? It falls in both. >> + *ATP* | falls | falls
+Oxygen. Down, with cyanide. Up, with {DNP|D N P}. >> + *O₂ used* | *down* | *up*
+Heat. Up, with {DNP|D N P}. >> + *Heat* | not the point | *up*
+@part 2
+Part two. The balance.
 @fig phy2-bio-B5a-1 | Weight is a balance
 You eat as much as you burn. The weight does not move. >> F && H@"weight" intake = output && N@"weight" Intake = output → *stable*
 Genes make thirty to fifty percent of the difference between people. The rest is your life. >> F && N@"Genes" Genes: *30–50 %*, habits: the rest
+@stage | The set point
+Your body has a favourite weight. It is like the thermostat of a house. >> I h:house 20,46,1.5 | the *set point*
+You eat less, it makes you hungry. You eat more, it says stop. >> I b:balance;a=0 54,46,1.6 | the body corrects && A h b
+It is stable, but it is not the same for everybody. >> I p:person 86,34,1 && t@"same" 86,74,30 *different* for each person
+@part 3
+Part three. Five messengers.
 @fig phy2-bio-B5b-0 c=0,.05,1,.25 cut w | Five messengers
 Only one says, eat. Ghrelin. It comes from the empty stomach. >> F && H@"Ghrelin" GHRELIN && H@"empty" empty stomach
 All the others say, stop. >> F && H@"stop" PYY;CCK;INSULIN;LEPTIN
 {PYY|P Y Y} comes from the ileum and the colon. {CCK|C C K}, from the duodenum. They end the meal. >> F && H@"ileum" ileum + colon && H@"duodenum" duodenum, jejunum
 Insulin comes from the pancreas. And leptin, from the fat. More fat, more leptin. It works for weeks and years. >> F && H@"pancreas" pancreas && H@"fat" adipocytes && H@"weeks" satiety · long-term
+@vs Two clocks | clock: Short term | sun: Long term
+Two clocks. The short one. Minutes, hours. Start the meal, stop the meal. >> L@"Minutes" *minutes*, hours && L@"Start" start or stop one meal && L@"stop" ghrelin, PYY, CCK
+The long one. Weeks, years. How much fat do I have? >> R@"Weeks" *weeks*, years && R@"fat" how much *fat*? && R@"I have" leptin
+@list | Two more details
+{CCK|C C K} also opens the bile, and the enzymes of the pancreas. >> + *CCK* | also: bile, pancreatic enzymes
+And {GLP-1|G L P one}, from the gut, says stop too. >> + *GLP-1* | L cells of the gut: stop
+@part 4
+Part four. Leptin, and ghrelin.
+@vs The two you must know | drop;c=#e0a03a: Leptin | stomach: Ghrelin
+Leptin comes from the fat. It is the fuel gauge. >> L@"fat" from the *fat* && L@"gauge" the fuel *gauge*: "it is full"
+Ghrelin comes from the empty stomach. It is the noise of your stomach. >> R@"stomach" from the *empty* stomach && R@"noise" "feed me!"
+One hour after the start of the meal, it stops. >> R@"stops" stops within *1 hour*
+And ghrelin has a second job. It asks for growth hormone. >> R@"growth" also: *growth hormone*
+@big | Before, and after
+Before the meal, more ghrelin than leptin. After, the opposite. >> T Before: *ghrelin* wins. After: *leptin* wins
+@part 5
+Part five. The two pedals.
 @fig phy2-bio-B5b-0 c=0,.26,1,.97 cut | One centre reads them all
 In the hypothalamus, two teams. The hunger team, {NPY and AgRP|N P Y, and A G R P}. Ghrelin wakes it up. >> F && H@"hunger" NPY / AgRP;= HUNGER && N@"hunger" *NPY / AgRP* = hunger
 And the stop team. {POMC|pom C}. It makes alpha {MSH|M S H}. Leptin wakes it up. >> F && H@"stop" POMC;→ α-MSH && N@"stop" *POMC → α-MSH* = stop
 Both teams talk to the paraventricular nucleus. Then you eat less, and burn more. >> F && H@"paraventricular" PARAVENTRICULAR && N@"paraventricular" Then the *paraventricular* nucleus
 @big | A trap in the names
 Neuropeptide {Y|why} is in the brain. It makes you hungry. Peptide {YY|Y Y} is in the gut. It says stop. >> T@"brain" *Neuropeptide Y*: brain, hunger && T@"gut" *Peptide YY*: gut, stop
-@vs Two poisons of the mitochondria | Cyanide | DNP
-Now, the engine. Cyanide blocks the chain, at complex four. No oxygen used. No {ATP|A T P}. >> L@"blocks" blocks *complex IV* && L@"oxygen" O₂ use *falls* && L@"A T P" ATP falls
-{DNP|D N P} makes a hole. The protons come back without making {ATP|A T P}. The engine runs faster, and gives only heat. >> R@"hole" a *hole* for the protons && R@"faster" O₂ use *rises* && R@"heat" ATP falls, *heat* rises
+@list | Two details of the exam
+Why can this centre read the blood? Because here, the wall of the brain is open. >> + *Arcuate* nucleus | the blood–brain barrier is open here
+And {AgRP|A G R P} is clever. It makes you hungry, because it blocks the stop signal. >> + *AgRP* | blocks the stop signal
+@part 6
+Part six. One mother molecule.
+@stage | POMC is cut in pieces
+{POMC|pom C} is a long molecule. The cell cuts it. >> I p:scalpel 12,46,1 | *POMC*
+One piece is {ACTH|A C T H}, for the adrenal gland. >> I a:adrenal 48,18,.9 && t@"A C T H" 76,18,32 *ACTH*: the adrenal && A p a
+{ACTH|A C T H} gives alpha {MSH|M S H}, which says stop to food. >> I m:stop 48,48,.8 && t@"stop" 76,48,32 *α-MSH*: stop eating && A p m
+And one piece is beta endorphin, against pain. >> I b:brain 48,80,.8 && t@"pain" 76,80,32 *β-endorphin*: against pain && A p b
+@part 7
+Part seven. Too much weight.
+@table w=.4 | The BMI | BMI (kg/m²) | It means
+The {BMI|B M I}. Your weight, divided by your height, two times. From twenty to twenty five, good. >> + *20 to 25* | good
+Above twenty five, overweight. >> + *> 25* | overweight
+Above thirty, obese. >> + *> 30* | obese
+@vs Two very different patients | The child | The common patient
+Remember the child. No leptin at all. A gene is broken. >> L@"No leptin" *no* leptin (ob gene)
+You give him leptin, and he loses weight. >> L@"give" leptin *works*
+The common patient. A lot of leptin. But the brain does not listen. >> R@"lot" *high* leptin && R@"listen" *resistance*
+@big | Two friends
+And one more. In a healthy person, insulin asks for leptin. And leptin calms insulin. >> T Insulin → *more* leptin. Leptin → *less* insulin
+@part 8
+Last part. At the exam.
 @quiz
 Most obese people. Is their leptin low, or high? >> ? In common *obesity*, is leptin low or high?
 High. They have a lot of fat, so a lot of leptin. But the brain does not listen. >> = *High*: the brain does not listen (resistance)
-@recap
-Keep three things. Our child has no leptin. It is very rare. >> +@"leptin" *Leptin*: from fat, says stop, long term
+@tf | True or false?
+Neuropeptide {Y|why} says stop. >> ? *Neuropeptide Y* says stop
+False. It is hunger, in the brain. >> f False: *hunger*, in the brain
+{DNP|D N P} lowers the use of oxygen. >> ? *DNP* lowers the use of oxygen
+False. It rises. Cyanide lowers it. >> f False: it *rises*
+Leptin is made by the stomach. >> ? *Leptin* is made by the stomach
+False. By the fat. >> f False: by the *fat*
+@recap | Keep five things
+Keep five things. Leptin. From fat, says stop, long term. >> +@"Leptin" *Leptin*: from fat, says stop, long term
 Only ghrelin makes you hungry. >> + *Ghrelin* = the only hunger hormone
-Cyanide stops the chain. {DNP|D N P} makes it run for nothing. >> + *Cyanide*: O₂ use down. *DNP*: O₂ use up, heat
+{NPY|N P Y} and {AgRP|A G R P}, eat. {POMC|pom C}, stop. >> + *NPY/AgRP*: eat. *POMC*: stop
+Obesity. High leptin, but resistance. >> + Obesity: *high* leptin, resistance
+Cyanide stops the chain. {DNP|D N P} makes it run for nothing. >> + *Cyanide*: O₂ down. *DNP*: O₂ up, heat

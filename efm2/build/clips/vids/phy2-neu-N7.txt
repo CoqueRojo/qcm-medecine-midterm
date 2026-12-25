@@ -1,34 +1,87 @@
 !title: Balance: why the room turns
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: Three senses | The organ | The canals | Left and right | The stones | The nerve | The eyes | At the exam
 @open ef/sum/img/neu/b_lab.jpg c=0.02,.05,.98,.97
 Turn around ten times. Then stop. >> T Turn around ten times. Then *stop*.
 You stop. But the room is still turning. >> T You stop. The *room* is still turning!
 Why? >> T TITLE
+@part 1
+Part one. Three senses.
+@stage | Who tells you where you are?
+To stand, the brain uses three senses. The inner ear. Where is my head? >> I e:canals 14,28,1.1 | inner *ear*: head && I b:brain 55,48,1.4 | the brain *compares* && A e b
+The muscles and joints. Where is my body? >> I m:muscle 14,74,1.1 | *proprioception*: body && A m b
+And the eyes. What is around me? >> I y:eye 90,48,1.1 | *vision* && A y b
+On a boat, they do not agree. So you feel sick. >> t@"sick" 55,90,34 they disagree → *motion sickness*
+@part 2
+Part two. The organ.
 @fig ef/sum/img/neu/b_lab.jpg w | Your balance organ
 Three canals, like three wheels. They feel rotation. >> F && O@"canals" .74,.48,.12,.42
 And two small bags. The utricle, and the saccule. They feel when you lean, or when a car starts. >> F && O@"bags" .505,.5,.07,.24
 All this is in the inner ear, and it speaks only about the head. Not the body. >> F
+@table w=.36 | Two kinds of sensors | Sensor | It feels
+So, canals, rotation. When you say no. >> + *Canals* | rotation: "no"
+Utricle and saccule. Lean, or a straight line. A car, a lift. >> + *Utricle, saccule* | tilt, straight line: car, lift
+@part 3
+Part three. Inside the canals.
 @fig ef/sum/img/neu/b_crista.jpg c=.05,0,1,.93 cut | Inside a canal
 The canal is full of liquid. You turn your head, but the liquid is late. >> F && N@"late" The head turns, the *liquid is late*
 So it pushes this soft wall, the cupula. >> F && O@"cupula" .55,.17,.3,.14 && N@"cupula" It bends the *cupula*
 The hairs bend, and the nerve speaks. >> F && O@"hairs" .5,.33,.25,.09 && N@"nerve" The hairs bend → *signal*
 After some time, the liquid turns with you. You feel nothing. Then you stop, but the liquid continues. And that is why the room turns. >> F && N@"continues" You stop, the liquid *continues*
+@list | Why three canals?
+Three canals, in three directions, like the corner of a room. So every turn is felt. >> + *Three* directions | like the corner of a room
+At a constant speed, the liquid turns with you. The signal stops. >> x *Constant* speed | no signal
+@quiz
+In a train, at constant speed. Do the canals feel it? >> ? A train at *constant speed*. Do you feel it?
+No. They feel only the changes. Acceleration, not speed. >> = *No*: they feel acceleration, not speed
+@part 4
+Part four. Left, and right.
 @fig phy2-neu-N7-0 c=0,0,1,.905 cut w | The brain compares left and right
 At rest, both sides speak the same. Ninety, and ninety. >> F && H@"rest" at rest
 You turn right. The right side goes up, one hundred and eighty. The left goes down, ten. >> F && H@"right." turn RIGHT
 The brain reads the difference. It is the same for the small bags, when you lean. >> F && H@"lean" Utricular macula;tilt right;tilt left
+@big | A small game
+It is a game of two. One side goes up, the other goes down. Push, and pull. >> T One side *up*, the other *down* | push–pull
+@part 5
+Part five. The stones.
 @fig ef/sum/img/neu/b_macula.jpg c=.03,.4,.36,.99 cut | The bags have stones
 On top, there are small crystals. They are heavy. >> F && O@"crystals" .19,.53,.13,.07 && N@"crystals" *Otoconia*: heavy crystals
 You lean your head, they slide, and they bend the hairs. >> F && N@"slide" You lean → they *slide*
+@vs Two bags | car: Utricle | hospital: Saccule
+The utricle lies flat, when you stand. >> L@"flat" lies *flat* (horizontal)
+The saccule stands up. >> R@"stands" stands *up* (vertical)
+@part 6
+Part six. The nerve.
+@table w=.3 | Two branches | Branch | It takes
+The nerve has two branches. The superior one is bigger. Anterior canal, lateral canal, utricle. >> + *Superior* | anterior + lateral canals, *utricle*
+The inferior one. Posterior canal, and saccule. >> + *Inferior* | *posterior* canal, saccule
+The nerve of the posterior canal is alone, in its own hole. The singular nerve. >> + *Singular* nerve | the posterior canal, alone
+@part 7
+Part seven. The eyes.
 @list | Your eyes stay on the target
 Read this, and shake your head. You can still read. >> + You shake your head | and you can still *read*
 The eyes turn against the head. This is the vestibulo ocular reflex. >> + *Vestibulo-ocular* reflex | eyes against the head
 It uses a cable, the {MLF|M L F}. If this cable is cut, for example in multiple sclerosis, one eye cannot turn in. >> +@"cable" The cable | *MLF* → nerves III, IV, VI && +@"cut" MLF cut | *internuclear ophthalmoplegia*
-@quiz
-In a train, at constant speed. Do the canals feel it? >> ? A train at *constant speed*. Do you feel it?
-No. They feel only the changes. Acceleration, not speed. >> = *No*: they feel acceleration, not speed
-@recap
-Keep three things. Canals, rotation. Utricle and saccule, lean and straight lines. >> +@"Canals" *Canals*: rotation. *Utricle, saccule*: tilt, straight line
-Turn right, the right side fires more. >> + Turn *right* → the *right* side fires more
+@table w=.34 | At the bedside | Sign | What is it?
+At the bedside. The eyes jump alone. Nystagmus. >> + *Nystagmus* | the eyes jump
+Warm or cold water in the ear. It moves the liquid, so the eyes jump. It is the caloric test. >> + *Caloric* test | warm or cold water in the ear
+Ménière. The nerve fires too much. Dizzy, and nausea. >> + *Ménière* | the nerve fires too much: dizzy
+And if the cable is cut, one eye does not turn in, and the other one jumps. >> + *MLF* cut | one eye cannot turn *in*, the other jumps
+@part 8
+Last part. At the exam.
+@tf | True or false?
+You turn your head right. The left side fires more. >> ? Turn *right*: the left side fires more
+False. The right one. >> f False: the *right* side, 90 → 180
+The utricle feels rotation. >> ? The *utricle* feels rotation
+False. The canals do. >> f False: the *canals* do
+The posterior canal uses the inferior nerve. >> ? *Posterior* canal → inferior branch
+True. By the singular nerve. >> v True: by the *singular* nerve
+The inner ear tells you where your arm is. >> ? The inner ear tells you where your *arm* is
+False. Only the head. >> f False: only the *head*. Arm = proprioception
+@recap | Keep five things
+Keep five things. Canals, rotation. Utricle and saccule, lean and straight lines. >> +@"Canals" *Canals*: rotation. *Utricle, saccule*: tilt, line
+The liquid is late, so the cupula bends. >> + The *liquid is late* → the cupula bends
 Acceleration, not speed. >> + *Acceleration*, not speed
+Turn right, the right side fires more. >> + Turn *right* → the *right* side fires more
+The eyes turn against the head. The cable is the {MLF|M L F}. >> + Eyes *against* the head, by the *MLF*

@@ -1,19 +1,45 @@
 !title: One pencil or ten kilos: how do you choose?
 !sub: Physiology 2 · Muscle
 !ac: #be123c
+!parts: One twitch | All or none | Messages, faster | More soldiers | Slow and fast units | Two sensors | At the exam
 @open ef/sum/img/mus/m_hier.jpg c=.02,.03,.2,.43
 You lift a pencil. Then you lift ten kilos. With the same arm. >> T The same arm lifts a *pencil*, then *ten kilos*
 But one fibre knows only two words. Yes, and no. >> T But one fibre only knows *yes* and *no*
 So how do you choose the force? >> T TITLE
+@part 1
+Part one. One twitch.
 @fig ef/sum/img/mus/m_twitch.jpg c=.02,.1,.54,.6 cut | One message, one twitch
 The electric message is very short. Two milliseconds. >> F && O@"message" .181,.3,.05,.08 && N@"short" Message: *2 ms*
 The contraction is long. Up to one hundred milliseconds. >> F && O@"contraction" .32,.3,.09,.07 && N@"hundred" Twitch: *10 to 100 ms*
 And before it starts, a small wait. The latent period. >> F && O@"latent" .195,.545,.06,.045 && N@"latent" *Latent*, contraction, relaxation
+@vs Not the same speed | Fast fibre | Slow fibre
+Some fibres relax fast. The small muscles of the eye. >> L@"fast" relaxes *fast* && L@"eye" the muscles of the eye
+Others relax slowly. The soleus, in the calf. >> R@"slowly" relaxes *slowly* && R@"soleus" the soleus
+@part 2
+Part two. All, or none.
+@stage | A fibre is a light switch
+One fibre is like a light switch. A small signal, nothing. >> I a:bolt 14,28,.7 | too *small* && I b:muscle 48,28,1.1 | nothing && A a b
+A good signal. Everything. >> I c:bolt 14,72,1.2 | *enough* && I d:muscle;k=.7 48,72,1.3 | *all* && A c d
+A bigger one? The same. Never more. >> t@"same" 82,50,36 bigger signal = the *same*
+@table w=.34 | But the whole muscle is graded | The signal | How many units?
+But a muscle has many units. Too small, none. At the threshold, one. >> + *Too small* | none && +@"threshold" *Threshold* | one
+Stronger, more and more units. >> + *Stronger* | more and more
+Maximal, all of them. After this, it cannot do better. >> + *Maximal* | all: no more after that
+@part 3
+Part three. Send the messages faster.
 @fig phy2-mus-M4-0 c=0,.05,1,.82 cut w | Way one: send messages faster
 One message, one small twitch. >> F && H@"twitch" single twitch
 A second one arrives before the end. They add up. This is summation. >> F && H@"summation" wave summation
 Faster. The line shakes. There is still a little relaxation. Incomplete tetanus. >> F && H@"Incomplete" incomplete tetanus
 Very fast. No relaxation at all. The line is flat, and the force is big. Complete tetanus. >> F && H@"Complete" complete tetanus
+@list | Why does it add up?
+Why does it add up? Because each message opens the store again. The calcium stays high. >> + Each message | opens the calcium store *again*
+In complete tetanus, the calcium never goes down. So, no relaxation. >> + *Complete* tetanus | calcium stays high
+@stage | The staircase: treppe
+Another strange thing. After a long rest, the first contractions are not equal. Each one is stronger. >> C 8,62,18,18 && I a:muscle;k=.1 17,46,.6 | 1 && C 28,50,18,30 && I b:muscle;k=.3 37,34,.8 | 2
+Then they are all the same. It is like a staircase. Treppe. In a rested muscle, not a tired one. >> C 48,38,18,42 && I c:muscle;k=.6 57,22,1 | 3 && C 68,38,18,42 && I d:muscle;k=.6 77,22,1 | 4 && t@"Treppe" 50,92,36 *treppe*: in a *rested* muscle
+@part 4
+Part four. Call more soldiers.
 @fig ef/sum/img/mus/m_mu.jpg c=.01,.05,.97,.66 cut | Way two: call more soldiers
 One motor neuron, and all the fibres it commands. This is a motor unit. >> F && O@"neuron" .106,.305,.05,.045 && N@"unit" *Motor unit* = 1 neuron + its fibres
 They all contract together. For more force, you call more units. >> F && N@"call" More units = *recruitment*
@@ -21,13 +47,48 @@ Recruitment is the most important way. The exam likes it. >> F && N@"most" It is
 @vs Fine or strong | Few fibres per neuron | Many fibres per neuron
 A few fibres for one neuron, and the movement is very fine. >> L@"fine" *fine* movement && L@"fine" like the eye, the fingers
 Hundreds of fibres for one neuron, and the movement is strong. >> R@"strong" *strong* movement && R@"strong" like the calf
-@list | Two sensors protect the movement
-The spindle, inside the muscle, feels the length. >> + *Spindle* | feels the length
-The Golgi organ, in the tendon, feels the tension. >> + *Golgi tendon organ* | feels the tension
+@list | How big is a unit?
+How big is a unit? In the big muscle of the calf, about three hundred units. >> + *300* units | gastrocnemius
+And from fifty to five hundred fibres in each one. >> + *50 to 500* fibres | in one unit
+@vs Now, your answer | A pencil | Ten kilos
+So, a pencil. A few units, and small ones. >> L@"few" *few* units && L@"small" *small* units
+Ten kilos. Many units, and big ones. >> R@"Many" *many* units && R@"big" *big* units
+And even when you rest, some units work. This is the tone. >> F
+@part 5
+Part five. Slow, and fast units.
+@table w=.2 | Two teams | | Slow unit | Fast unit
+There are two teams. The slow one uses {ATP|A T P} slowly. The fast one, quickly. >> + *Myosin* | uses ATP slowly | uses ATP fast
+The slow one has many mitochondria. It works for a long time. >> + *For* | long, light work | power
+@stage | Who decides? The nerve
+Who decides, slow or fast? The nerve! Take a slow muscle. >> I m:muscle 26,56,1.4 | *slow* muscle
+Give it a fast nerve. >> I n:neuron 26,20,1.1 | && t@"fast" 50,20,34 a *fast* nerve
+It becomes like a fast muscle. And the opposite is true. >> I f:muscle;k=.6 76,56,1.4 | now *fast-like* && A m f && t@"opposite" 50,92,34 the *nerve* decides, not the muscle
+@part 6
+Part six. Two sensors.
+@fig ef/sum/img/mus/m_spindle.jpg c=0,.05,1,1 | The muscle spindle
+Inside the muscle, there are small sensors. The spindles. Here, one of them, very big. >> F && N@"spindles" *Spindle*: inside the muscle
+They feel the length, and how fast it changes. When the doctor hits your knee, they answer. >> N@"length" It feels *length*, and speed && N@"knee" The *knee* reflex
+@vs Do not mix them | Spindle | Golgi organ
+The spindle is in the muscle. It feels the length. >> L@"muscle" in the *muscle* && L@"length" feels *length*
+The Golgi organ is in the tendon. It feels the tension. >> R@"tendon" in the *tendon* && R@"tension" feels *tension*
+And it calms the muscle, with a fibre called {Ib|one b}. >> R@"calms" calms the muscle (*Ib*)
+@big | What the professor says
+People say it is a safety valve, against a tear. The professor says no. It is for smooth movement. >> T Golgi is *not* a safety valve | it makes the movement smooth
+@part 7
+Last part. At the exam.
 @quiz
 A fibre receives a stronger shock. Does it contract harder? >> ? A *stronger* shock on one fibre. Harder contraction?
 No. One fibre is all or none. Only the whole muscle can choose. >> = *No*: a fibre is all-or-none
-@recap
-Keep three things. The fibre is all or none. The muscle is graded. >> +@"fibre" Fibre: *all-or-none*. Muscle: *graded*
+@tf | True or false?
+Recruitment is the main way to have more force. >> ? *Recruitment* is the main way to get more force
+True. More units, first. >> v True: more *units* first
+In complete tetanus, there is a little relaxation. >> ? *Complete* tetanus: a little relaxation
+False. None. That is incomplete tetanus. >> f False: *none*. That is incomplete
+Few fibres for one neuron. A strong movement. >> ? *Few* fibres per neuron = strong movement
+False. A fine movement. >> f False: a *fine* movement
+@recap | Keep five things
+Keep five things. The fibre is all or none. The muscle is graded. >> +@"fibre" Fibre: *all-or-none*. Muscle: *graded*
 More units first, then more messages. >> + *Recruit* first, then *frequency*
+Few fibres, fine movement. >> + *Few* fibres = *fine*
+The nerve decides the type of the fibre. >> + The *nerve* decides: slow or fast
 Spindle, length. Golgi, tension. >> + Spindle: *length*. Golgi: *tension*

@@ -1,34 +1,108 @@
 !title: The action potential, step by step
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: The neuron | The doors | At rest | Small signals | The spike | It travels | Faster | At the exam
 @open ef/sum/img/neu/n2_neuron.jpg c=0,0,1,.72
 You want to move your toe. The order leaves your spinal cord. >> T You want to move your *toe*
 One metre later, a moment later, the toe moves. >> T One metre later, it *moves*
 What travels in this wire? >> T TITLE
+@part 1
+Part one. The neuron.
 @fig ef/sum/img/neu/n2_neuron.jpg c=0,0,1,.72 cut | One way only
 Messages come in by the dendrites, and the cell body. >> F && O@"dendrites" .27,.12,.1,.1 && O@"body" .277,.37,.08,.12 && N@"dendrites" *Dendrites* and body: input
 Here, at the axon hillock, the neuron decides. >> F && O@"hillock" .35,.47,.05,.06 && N@"decides" *Axon hillock*: decides
 If the answer is yes, the message runs along the axon, to the end. >> F && O@"axon" .6,.65,.24,.07 && N@"end" *Axon*: only one, output
+@list | Four things to know
+A neuron is special. It cannot divide. It has no centrosome. >> x It cannot *divide* | no centrosome
+In its body, there are purple grains, Nissl. They are also in the dendrites. >> y *Nissl* grains | in the body and the dendrites
+But never in the axon. >> x No Nissl in the *axon* | an exam question
+And it has only one axon. Dendrites, zero, one, or many. >> + Only *one* axon | dendrites: 0, 1 or many
+@fig neu/n2_types.jpg | Three shapes
+Three shapes. Many arms, multipolar. It is the most common. >> F && N@"multipolar" *Multipolar*: most of them
+Two arms, bipolar. In the eye, and in the nose. >> F && N@"bipolar" *Bipolar*: retina, smell
+One arm, unipolar. In the ganglia. >> F && N@"unipolar" *Unipolar*: sensory ganglia
+@vs Long, or short? | person: Golgi type I | brain: Golgi type II
+By length, now. Golgi one, a long axon. From the cord to your foot. >> L@"long" *long* axon && L@"foot" goes to the organs
+Golgi two, a short axon. It stays in the brain, or in the cord. >> R@"short" *short* axon && R@"stays" stays in the cortex and cord
+@part 2
+Part two. The doors.
+@stage | Nothing moves without a door
+Ions cannot cross the membrane alone. They need a door, a channel. >> I c:channel 26,44,1.7 | the *channel* && t@"need" 70,22,36 no door = *nothing* moves
+A door is passive. It uses no energy. >> V c open=1 && t@"passive" 70,42,36 *passive*: no energy
+And it is selective. Sodium has its door. Potassium has another one. >> t@"selective" 70,62,36 *selective*: one door, one ion
+@table w=.34 | Who opens the door? | Door | The key
+Who opens it? A chemical, at the synapse. >> + *Ligand* | a chemical (synapse)
+The voltage, for the spike. >> + *Voltage* | the voltage (the spike)
+A stretch, for touch and hearing. >> + *Mechanical* | a stretch (touch, hearing)
+And some doors are always open. These are leak channels. >> + *Leak* | always open (rest)
+@part 3
+Part three. At rest.
 @fig phy2-neu-N2a-0 c=0,.02,1,.98 cut | At rest: minus seventy
 Outside, a lot of sodium. Inside, a lot of potassium. >> F && H@"sodium" lots of Na⁺ && H@"potassium" lots of K⁺ && N@"sodium" Outside: *Na⁺* && N@"potassium" Inside: *K⁺*
 Some potassium doors are always open. So potassium leaks out, and the inside becomes negative. >> F && H@"leaks" K⁺ leaks out && N@"leaks" *K⁺ leaks* out
 Minus seventy millivolts. And the pump keeps the difference. >> F && H@"seventy" inside ≈ && N@"seventy" Rest = *−70 mV*
+@vs Two forces push | salt;s=K: Potassium K⁺ | salt;s=Na: Sodium Na⁺
+Two forces push each ion. Potassium wants to go out, but the negative inside pulls it back. >> L@"out" concentration: *out* && L@"back" electricity: *in* && L@"back" balance at *−90 mV*
+Sodium wants to come in, and the negative inside pulls it in too. >> R@"in" concentration: *in* && R@"too" electricity: *in* && R@"too" balance at *+60 mV*
+At rest, the potassium door is open. So we are close to potassium. >> L@"close" at rest, *close* to this one
+@part 4
+Part four. Small signals.
+@table w=.32 | Four words | Word | The inside becomes…
+Four words. Depolarise. Less negative. >> + *Depolarise* | less negative (Na⁺ in)
+Repolarise. Back to rest. >> + *Repolarise* | back to rest
+Hyperpolarise. Even more negative. >> + *Hyperpolarise* | more negative (K⁺ out, Cl⁻ in)
+And threshold. The line to cross. Minus fifty five. >> + *Threshold* | the line to cross: *−55 mV*
+@vs Two kinds of signals | drop;c=#8b5cf6: Graded potential | bolt: Action potential
+Two signals. The graded one is like a drop in water. Small, near, and it dies. >> L@"Small" small, *local* && L@"dies" it *fades* && L@"dies" size follows the stimulus
+They add up, at the axon hillock. If the sum crosses the line, bang. >> L@"add" they *add up* at the hillock
+The action potential. Always the same size, and it goes far. >> R@"same" always the *same* size && R@"far" goes *far*, never fades
+@part 5
+Part five. The spike.
 @fig phy2-neu-N2b-0 w | The spike
 Rest. Then a small push. If it does not arrive to the threshold, nothing happens. >> F && H@"threshold" threshold && O@"Rest" .165,.75,.04,.07
 At minus fifty five, the sodium doors open. Sodium runs in, and pulls everything up. >> F && H@"fifty" −55 && H@"runs" 3 Na⁺ IN
 At the top, the sodium doors lock. The potassium doors open, slowly. Potassium goes out. And it falls. >> F && H@"Potassium goes" 4 K⁺ OUT
 It falls a little too low, because potassium doors close slowly. Then, back to rest. >> F && H@"too low" 5 dips && H@"back" 6 back to rest
+@table w=.38 | The sodium channel has two doors | State | The two doors
+The sodium channel has two doors. At rest, the first is closed. >> + *Rest* | first closed, second open: *ready*
+During the rise, both are open. >> + *Rise* | *both* open: sodium runs in
+At the top, the second one closes. It is locked. >> + *Top* | second closed: *locked*
 @list | All, or nothing
 A strong signal does not make a bigger spike. It makes more spikes. >> +@"more" Strong signal | *more* spikes, not bigger
 Just after a spike, the sodium doors are locked. No new spike. This is the absolute refractory period. >> + *Absolute* refractory | no spike possible
 A bit later, a very strong signal can do it. This is the relative one. >> + *Relative* refractory | only a very strong signal
+@part 6
+Part six. It travels.
+@stage | Like dominoes
+It travels like dominoes. One patch pushes the next one. >> I a:bolt 14,40,1 | patch 1 && I b:bolt 38,40,1 | patch 2 && I c:bolt 62,40,1 | patch 3 && I d:bolt 86,40,1 | the end && A@"pushes" a b && A@"next" b c && A@"next" c d
+It cannot go back. The domino behind has fallen. It is locked. >> P b && t@"locked" 50,72,38 behind = *locked* → one way only
+And at each patch, it is new. So it never becomes small. >> t@"new" 50,87,38 new at each patch → it *never fades*
+@part 7
+Part seven. Faster.
 @fig ef/sum/img/neu/n2_salt.jpg c=.075,.125,1,.93 cut | How to go faster?
 A fat axon is faster. >> F && N@"fat" *Large* axon = faster
 And myelin is like tape around the wire. The spike jumps, from node to node. >> F && O@"tape" .45,.42,.1,.17 && O@"node" .663,.33,.09,.08 && N@"jumps" *Myelin*: jumps from node to node
+@bars m/s 130 | Three sizes of wire
+Three sizes. {A|A} fibres, big, with a lot of myelin. One hundred thirty metres in one second. >> + A · big, myelin | 130
+B fibres. Fifteen. >> + B · medium, myelin | 15
+C fibres, thin, without myelin. Two. This is slow pain. >> + C · thin, no myelin | 2
 @quiz
 What makes the spike go up? >> ? What makes the spike go *up*?
 Sodium, going in. Not calcium. Not the pump. >> = *Sodium going in*. Not the pump
-@recap
-Keep three things. Up, sodium in. Down, potassium out. >> +@"Up" Up: *Na⁺ in*. Down: *K⁺ out*
+@part 8
+Last part. At the exam.
+@tf | True or false?
+A stronger signal makes a bigger spike. >> ? A *stronger* signal makes a bigger spike
+False. More spikes, not bigger. >> f False: *more* spikes, same size
+Nissl grains are in the axon. >> ? *Nissl* grains are in the axon
+False. In the body, and in the dendrites. >> f False: body and *dendrites* only
+The spike starts at the axon hillock. >> ? The spike starts at the *axon hillock*
+True. It is the trigger zone. >> v True: the *trigger zone*
+Fewer sodium channels, a smaller spike. >> ? *Fewer* Na⁺ channels → a smaller spike
+True. Less sodium comes in. >> v True: less *Na⁺* comes in
+@recap | Keep five things
+Keep five things. Rest is minus seventy. Potassium leaks. >> +@"seventy" Rest: *−70 mV*, K⁺ leaks out
+The line is minus fifty five. >> + Threshold: *−55 mV*
+Up, sodium in. Down, potassium out. >> + Up: *Na⁺ in*. Down: *K⁺ out*
 All or nothing. More signal, more spikes. >> + *All-or-none*: more spikes, never bigger
 Big, with myelin, is fast. >> + *Large + myelin* = fast

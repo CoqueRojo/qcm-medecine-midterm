@@ -1,19 +1,63 @@
 !title: From one glucose to 32 ATP
 !sub: Physiology 2 · Bioenergetics
 !ac: #b8560c
+!parts: Which sugars? | The milk problem | The map | Pay two, win four | The Krebs cycle | The water mill | The store | At the exam
 @open phy2-bio-B2a-0 c=0,0,1,1
 One small sugar enters a cell. Glucose. >> T One small *sugar* enters a cell
 It goes out as water, gas, and thirty two coins of {ATP|A T P}. >> T It becomes water, gas, and *32 ATP*
 Let's follow it. Four steps. >> T TITLE
+@part 1
+Part one. Which sugars?
+@table w=.3 | From one to many | Family | How many? | Example
+Sugars are like a chain. One piece. Glucose, fructose, galactose. >> + *Mono* | 1 | glucose, fructose, galactose
+Two pieces. Sucrose, the sugar of your coffee. >> + *Di* | 2 | sucrose, lactose, maltose
+Many pieces. Starch, cellulose, glycogen. All made of glucose. >> + *Poly* | > 10 | starch, cellulose, glycogen
+@list | What are they for?
+First, energy. >> + *Energy* | the first job
+But also, the skeleton of {DNA|D N A}, signals, and structure. >> + Also | nucleic acids, signals, structure
+And the professor says, all the sugar you digest ends as glucose. About one gram in a litre of blood. >> y All become *glucose* | about 1 g/L in blood
+@part 2
+Part two. The milk problem.
+@table w=.3 | Each one has its scissors | Sugar | Made of | Enzyme
+Each double sugar has its own scissors. >> + *Sucrose* | glucose + fructose | sucrase
+Maltose, two glucoses. Maltase. >> + *Maltose* | glucose + glucose | maltase
+And the sugar of milk. Lactose, lactase. >> + *Lactose* | glucose + galactose | lactase
+@flow | No lactase
+Many adults have no lactase. The lactose is not cut. >> + glass;f=.7;c=#f4f4f4: *Milk* | no lactase
+It arrives in the colon. The bacteria eat it. >> + bacteria: *Colon* | bacteria eat it
+They make gas, and acid. >> + dots: *Gas* | and acid
+Bloating, cramps, diarrhoea. >> + face;m=pain: *Pain* | bloating, diarrhoea
+@big | The sugar that feeds nobody
+And cellulose, in vegetables. We have no scissors for it. No calories. But it fills the stomach, and the gut works better. >> T *Cellulose*: no enzyme, no calories | but it fills you, and helps the gut
+@part 3
+Part three. The map.
 @fig phy2-bio-B2b-0 w | The map: two places, four steps
 Step one is in the cytoplasm. Glycolysis. No oxygen needed. >> F && H@"cytoplasm" CYTOPLASM && H@"Glycolysis" ① GLYCOLYSIS
 Then, if there is oxygen, we enter the mitochondrion. Step two, acetyl coenzyme A. >> F && H@"mitochondrion" MITOCHONDRION && H@"acetyl" ② PYRUVATE
 Step three, the Krebs cycle, in the matrix. >> F && H@"Krebs" ③ KREBS
 Step four, the electron chain, on the inner membrane. >> F && H@"electron" ④ ELECTRON
+@part 4
+Part four. Pay two, win four.
 @fig phy2-bio-B2a-0 | Step 1: pay two, win four
 First, the cell puts a phosphate on glucose. Now it is locked inside. >> F && H@"phosphate" glucose → G6P && N@"locked" Phosphate = glucose *locked* in the cell
 It pays two {ATP|A T P}. Then it wins four. So the real profit is two. >> F && H@"pays" INVESTMENT && H@"wins" PAYOFF && N@"pays" Pays *2*, wins *4* && N@"profit" Net profit: *2 ATP*
 At the end, two pyruvates. >> F && H@"pyruvates" 2 PYRUVATE && N@"end" End: 2 *pyruvate* + 2 NADH
+@big | Good news
+Good news. The professor will not ask the ten steps. Learn the result. >> T The *10 steps*: not asked | learn the products
+@part 5
+Part five. The Krebs cycle.
+@stage | The door to the mitochondrion
+The two pyruvates go in, only if there is oxygen. >> I p:dots;n=3 12,44,1.1 | 2 *pyruvate* && I m:mito 48,44,1.7 | && A p m
+At the door, they lose carbon. They become acetyl coenzyme A. >> t@"acetyl" 48,78,32 *acetyl-CoA*
+Then the cycle turns. Two times for one glucose. >> I w:spinw 84,44,1.3 | *Krebs* × 2 && A m w
+@list | For one glucose, Krebs gives
+Learn what comes out. Two, four, six, two. >> F
+Two {ATP|A T P}. Four carbon dioxides. >> + *2* ATP | directly && +@"Four" *4* CO₂ | you breathe it out
+Six {NADH|N A D H}, and two {FADH₂|F A D H two}. The trucks. >> + *6* NADH | trucks && +@"F A D H" *2* FADH₂ | trucks
+@table w=.3 | The trucks come from vitamins | Truck | Vitamin | It carries
+And the trucks are made from vitamins {B|B}. Niacin, and riboflavin. This is why we eat them. >> + *NADH* | niacin | 2 electrons + 1 H⁺ && + *FADH₂* | riboflavin | 2 electrons + 2 H⁺
+@part 6
+Part six. The water mill.
 @fig phy2-bio-B2b-1 c=0,0,1,.475 cut | Step 4: where the money is
 Krebs gives only two {ATP|A T P}. But it fills trucks. {NADH and FADH₂|N A D H, and F A D H two}. They carry electrons. >> F && H@"N A D H" NADH;FADH₂ && N@"trucks" *NADH, FADH₂*: trucks of electrons
 The electrons jump along the chain. At each jump, protons are pushed out. >> F && N@"protons" Electrons jump, *H⁺ pushed out*
@@ -21,14 +65,39 @@ Then the protons come back, through one door. {ATP|A T P} synthase. The door tur
 And oxygen waits at the end. It takes the electrons, and becomes water. >> F && H@"oxygen" ½ O₂ && N@"oxygen" *O₂* takes the last electrons → *water*
 @big | The account
 Two, plus two, plus twenty eight. Thirty two. >> T 2 + 2 + 28 = *32 ATP* | glycolysis, Krebs, electron chain
+@big | Without oxygen
+And if there is no oxygen? The last electron has nowhere to go. Everything stops. >> T No *O₂* = the whole chain stops
+@list | Statins, and the muscle
+The professor likes this one. Statins lower coenzyme {Q ten|Q ten}, a piece of the chain. >> + *Statins* | less coenzyme Q10
+Less {ATP|A T P}. So, tired. >> x Less *ATP* | fatigue
+@part 7
+Part seven. The store.
 @fig phy2-bio-B2b-1 c=0,.49,1,1 cut | Too much sugar? Store it
 After a meal, insulin says, store. Glucose becomes glycogen. >> F && H@"store" GLYCOGENESIS && H@"glycogen" GLYCOGEN && N@"insulin" *Insulin*: glucose → glycogen
 You are hungry? Glucagon and adrenaline break the glycogen. >> F && H@"break" GLYCOGENOLYSIS && N@"Glucagon" *Glucagon, adrenaline*: glycogen → glucose
 And only the liver, the kidney, and the gut can send glucose back to the blood. Not the muscle. >> F && H@"send" G6-phosphatase && N@"Not" *Muscle* keeps its sugar
+@table w=.36 | Four names that look the same | Name | What does it do? | Who starts it?
+Now, the names. Glycogenesis. It makes glycogen. Insulin. >> + *Glycogenesis* | makes glycogen | insulin
+Glycogenolysis. Lysis, cut. It cuts glycogen. >> + *Glycogenolysis* | cuts glycogen | glucagon, adrenaline
+Gluconeogenesis. Neo, new. It makes new sugar, from lactate, amino acids, glycerol. >> + *Gluconeogenesis* | *new* glucose | cortisol, glucagon
+@bars % 100 | Where is the glycogen?
+We have about five hundred grams. Three quarters are in the muscle. >> + Muscle | 75
+The rest is in the liver. >> + Liver | 25
+@part 8
+Last part. At the exam.
 @quiz
 Where does glycolysis happen? >> ? *Where* does glycolysis happen?
 In the cytoplasm. Not in the mitochondrion. The exam asks it again and again. >> = In the *cytoplasm*, not the mitochondrion
-@recap
-Keep three things. Glycolysis, cytoplasm. Krebs, matrix. The chain, inner membrane. >> +@"Glycolysis" Glycolysis *cytoplasm*, Krebs *matrix*, chain *inner membrane*
+@tf | True or false?
+The mitochondrion makes the pyruvate. >> ? The *mitochondrion* makes pyruvate
+False. It is glycolysis, in the cytoplasm. >> f False: *glycolysis*, in the cytoplasm
+Cellulose is digested. >> ? *Cellulose* is digested by humans
+False. We have no enzyme. >> f False: *no* enzyme
+Oxygen takes the last electrons. >> ? *Oxygen* takes the last electrons
+True. And it becomes water. >> v True: it becomes *water*
+@recap | Keep five things
+Keep five things. Glycolysis, cytoplasm. Krebs, matrix. The chain, inner membrane. >> +@"Glycolysis" Glycolysis *cytoplasm*, Krebs *matrix*, chain *inner membrane*
 Glycolysis makes four, but the profit is two. >> + Glycolysis: net *2 ATP*
-Oxygen is the last one to take the electrons. >> + *O₂* = final electron acceptor
+Krebs. Two, four, six, two. >> + Krebs: *2* ATP, *4* CO₂, *6* NADH, *2* FADH₂
+Two, two, twenty eight. Thirty two. >> + 2 + 2 + 28 = *32 ATP*
+Glycogen. Three quarters in the muscle. >> + Glycogen: *75 %* in muscle

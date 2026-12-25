@@ -1,33 +1,90 @@
 !title: The boy who climbs up his own legs
 !sub: Physiology 2 · Muscle
 !ac: #be123c
+!parts: The missing hook | The case | The six questions | Other places | Sugar locked in | Two cousins | At the exam
 @open ef/sum/img/mus/m_case.jpg c=.725,.54,.925,.92
 A boy of three falls all the time. He walked late. >> T A boy of three *falls* all the time
 To stand up, he puts his hands on his legs, and pushes. >> T To stand up, he *pushes on his legs*
 His calves are big. But they are not strong. >> T Big calves, but *not strong*
 What does he have? >> T TITLE
+@part 1
+Part one. The missing hook.
 @fig ef/sum/img/mus/m_dys.jpg c=.065,.1,.99,.99 cut | A missing hook
 Here is the wall of the muscle cell. Outside is up, inside is down. >> F && O@"wall" .5,.49,.48,.08
 Dystrophin is a hook. It holds the inside to the wall. >> F && O@"hook" .33,.7,.17,.2 && N@"hook" *Dystrophin* = the hook
 In our boy, there is no dystrophin. So the wall breaks at each contraction. >> F && N@"no dystrophin" No dystrophin → the fibre *breaks*
 And this small enzyme falls too. It opens the vessels. So the muscle also has less blood. >> F && O@"enzyme" .744,.62,.07,.05 && N@"blood" *nNOS* falls too → less blood
+@flow | Why does it get worse?
+Let's see why it gets worse. No dystrophin. >> + no: *No hook* | no dystrophin
+The small enzyme is lost. No {NO|N O}. >> + trash: *nNOS lost* | no NO
+The vessels stay closed. >> + door;shut=1: *Closed* | vessels stay narrow
+Less blood, so more fibres die. >> + drop: *Less blood* | more fibres die
+@part 2
+Part two. The case.
 @list | Duchenne: the exam case
 A boy, because it is on the {X|X} chromosome. His uncle, on his mother's side, died young. >> +@"boy" A *boy* | X-linked recessive && +@"uncle" An uncle of the mother's side | same disease
 The calves are big, because fat replaces the muscle. >> + Big calves | *fat*, not muscle
 In the blood, the {CK|C K} is very high. But the proof is the biopsy. >> +@"C K" *CK* very high && +@"proof" The proof | *biopsy*, no dystrophin
 He stops walking around ten. Becker is the same disease, but softer. Some dystrophin still works. >> +@"Becker" *Becker* | some dystrophin, less severe
+@list | What do you see?
+Look at him. He walks like a duck. >> + *Waddling* gait | he walks like a duck
+The hips and the shoulders are weak. Not the hands first. >> + *Hips, shoulders* | weak first
+He climbs with his hands on his legs. In the books, this is the Gowers sign. >> + Hands on the legs | *Gowers'* sign
+@part 3
+Part three. The six questions.
+@list num | The professor's questions
+The professor asks six questions. One. What can it be? All the diseases of this chapter. >> + What *can* it be? | Duchenne, Becker, MG, LEMS, ALS
+Two. What is most likely? Duchenne. Early, and near the trunk. >> + Most *likely*? | Duchenne: early, near the trunk
+Three. The gene? {Xp21|X p twenty one}. Recessive. >> + The *gene*? | X-linked recessive, Xp21
+Four. The microscope? Fat and fibrous tissue, in place of the muscle. >> + The *microscope*? | fat and fibrous tissue
+Five. The tests? {CK|C K}, the gene, and the biopsy. >> + The *tests*? | CK-M, gene, biopsy
+Six. The future? He stops walking around ten. He lives about twenty five years. The heart, and the breathing. >> + The *future*? | walking lost at 10, life about 25
+@list | A little hope
+Is there a treatment? Gene therapy, with a modest result. >> + *Gene* therapy | a modest result
+And exon skipping. We jump over the bad part of the gene. So Duchenne becomes more like Becker. >> + *Exon skipping* | jump over the bad part
+@part 4
+Part four. Other places.
 @vs Other names, other places | Where? | Disease
 The junction. Myasthenia, on the receptor. Lambert Eaton, on the calcium channel. >> L@"junction" the *junction* && R@"Myasthenia" *myasthenia*, *Lambert–Eaton*
 The nerve cell that commands the muscle dies. This is {ALS|A L S}. >> L@"nerve" the *motor neuron* && R@"A L S" *ALS*
+@list | ALS, in short
+{ALS|A L S}. The motor neuron dies, so the muscle becomes small. >> + The *neuron* dies | the muscle becomes small
+Ten percent is genetic. For the rest, we do not know. Stephen Hawking had it. >> + *10 %* genetic | the rest: unknown
+@part 5
+Part five. The sugar is locked in.
 @fig phy2-mus-M6-0 c=0,.1,1,.83 cut w | The muscle that cannot use its sugar
 He has cramps when he runs. His sugar is stored, but the muscle cannot use it. >> F && H@"stored" glycogen
 The first cut is McArdle. No phosphorylase. After some minutes, it goes better. We call it the second wind. >> F && H@"McArdle" ✗ phosphorylase;McArdle
 The second cut is Tarui. No {PFK|P F K}. >> F && H@"Tarui" ✗ PFK;Tarui
 In both, lactate does not rise. >> F
+@stage | The second wind
+A man with McArdle runs. After a few minutes, cramps. >> I m:muscle;k=.7 16,44,1.2 | *cramps*
+He slows down, and rests a little. Now the blood brings sugar and fat. >> I b:drop 48,44,1.2 | sugar and fat from the *blood* && A b m
+And he can run again. This is the second wind. Only in McArdle. >> I p:person;c=#1d9a5b 82,44,1.2 | he runs *again* && t@"second" 50,88,36 *second wind* = McArdle
+@list | Two more signs
+Sometimes, the urine is dark. The broken muscle goes in it. >> + *Dark* urine | myoglobin
+To help him, sugar before exercise. >> y *Sugar* before exercise | McArdle
+@part 6
+Part six. Two cousins.
+@table w=.24 | Four names, four places | Name | What is missing? | Where?
+Two other diseases store glycogen. Von Gierke. It is the liver, and the kidney. The blood sugar is low. >> + *Von Gierke* | glucose-6-phosphatase | liver, kidney
+Pompe. It is the lysosome. A baby, with a huge heart. Without treatment, death before two years. >> + *Pompe* (II) | acid maltase | heart, baby
+And you know the two others. >> + *McArdle* (V) | phosphorylase | muscle && + *Tarui* (VII) | PFK | muscle
+@part 7
+Last part. At the exam.
 @quiz
 {CK|C K} is very high. Is it enough to say Duchenne? >> ? CK is very high. Is it *enough* for Duchenne?
 No. It only points to it. The biopsy confirms. >> = *No*: the biopsy, with dystrophin, confirms
-@recap
-Keep three things. Duchenne, no dystrophin. Becker, a little. >> +@"Duchenne" Duchenne: *no* dystrophin. Becker: *some*
-Rises with his hands, big calves, high {CK|C K}. >> + Hands on the legs, *big calves*, CK up
-McArdle, cramps, no lactate, second wind. >> + McArdle: cramps, *no lactate*, second wind
+@tf | True or false?
+In Duchenne, the big calves are strong. >> ? In Duchenne, the big calves are *strong*
+False. It is fat and fibrous tissue. >> f False: *fat* and fibrous tissue
+In McArdle, lactate rises a lot. >> ? In McArdle, *lactate* rises a lot
+False. It does not rise. >> f False: *no* rise
+Pompe hits the heart of a baby. >> ? *Pompe* hits the heart of a baby
+True. Type two, acid maltase. >> v True: type II, *acid maltase*
+@recap | Keep five things
+Keep five things. Duchenne, no dystrophin. Becker, a little. >> +@"Duchenne" Duchenne: *no* dystrophin. Becker: *some*
+A boy. The {X|X} chromosome. >> + A *boy*: X-linked, Xp21
+{CK|C K} says maybe. The biopsy says yes. >> + CK: maybe. *Biopsy*: yes
+McArdle. Cramps, no lactate, second wind. >> + McArdle: cramps, *no lactate*, second wind
+Pompe, the heart. Von Gierke, the liver. >> + *Pompe*: heart. *Von Gierke*: liver

@@ -52,32 +52,32 @@ hist-his-H4	852b295c	2	Pharmacology: remedy, or poison?	hist-his-H4
 hist-his-H5	9739699d	2	Epidemics: when fear spreads too	hist-his-H5
 hist-his-H6	71c70e29	1	Machines: seeing the invisible	hist-his-H6
 hist-his-H7	20a0a751	2	Surgery: the work of the hand	hist-his-H7
-phy2-bio-B1	3c334f0b	1	Food, energy and the ATP coin	phy2-bio-B1
-phy2-bio-B2	5e0e78b4	2	From one glucose to 32 ATP	phy2-bio-B2 phy2-bio-B2a phy2-bio-B2b
-phy2-bio-B3	d06d9f90	2	Fat, and its four trucks	phy2-bio-B3
-phy2-bio-B4	99fca78f	1	ATP at work: the pump and the muscle	phy2-bio-B4
-phy2-bio-B5	33f2d540	2	Who says eat, who says stop?	phy2-bio-B5 phy2-bio-B5a phy2-bio-B5b
-phy2-mus-M1	f41d8b01	1	Inside a muscle: down to the sarcomere	phy2-mus-M1
-phy2-mus-M2	d3c8b7f3	1	How a muscle pulls	phy2-mus-M2
-phy2-mus-M3	8c961235	2	From the nerve to the muscle	phy2-mus-M3
-phy2-mus-M4	85fe259b	1	One pencil or ten kilos: how do you choose?	phy2-mus-M4
-phy2-mus-M5	b6ea2df1	2	Sprint or marathon: which fuel?	phy2-mus-M5
-phy2-mus-M6	00a73f23	2	The boy who climbs up his own legs	phy2-mus-M6
-phy2-neu-N1	e54bc71b	2	The big map of the nervous system	phy2-neu-N1 phy2-neu-N1a phy2-neu-N1b
-phy2-neu-N2	5da26919	2	The action potential, step by step	phy2-neu-N2 phy2-neu-N2a phy2-neu-N2b
-phy2-neu-N3	c1b68ae6	2	How neurons talk to each other	phy2-neu-N3 phy2-neu-N3a phy2-neu-N3b
-phy2-neu-N4	93b3497a	2	Pain: from the chili to the brain	phy2-neu-N4
-phy2-neu-N5	51eae9b2	2	How the eye makes a picture	phy2-neu-N5
-phy2-neu-N6	04897d49	1	From the air to the brain: hearing	phy2-neu-N6
-phy2-neu-N7	afaac831	2	Balance: why the room turns	phy2-neu-N7
-phy2-neu-N8	dedccd56	1	Taste and smell	phy2-neu-N8
-phy2-neu-N9	c44c4f72	1	Stress: the fast way and the slow way	phy2-neu-N9
-phy2-ren-R1	ee43223f	2	What do the kidneys do all day?	phy2-ren-R1
-phy2-ren-R2	ef0ab909	2	The nephron: a walk along the tube	phy2-ren-R2
-phy2-ren-R3	ca0a4dce	2	The filter: who passes, who stays?	phy2-ren-R3
-phy2-ren-R4	dbc2c5c5	2	When the blood pressure moves	phy2-ren-R4 phy2-ren-R4a phy2-ren-R4b
-phy2-ren-R5	0c5fb3b1	2	Take it back! Water, salt and sugar	phy2-ren-R5 phy2-ren-R5a phy2-ren-R5b
-phy2-ren-R6	9364037e	2	Keep the pH: buffers, lungs, kidneys	phy2-ren-R6
+phy2-bio-B1	b7a95091	4	Food, energy and the ATP coin	phy2-bio-B1
+phy2-bio-B2	dbc9b32f	5	From one glucose to 32 ATP	phy2-bio-B2 phy2-bio-B2a phy2-bio-B2b
+phy2-bio-B3	c0cc610b	4	Fat, and its four trucks	phy2-bio-B3
+phy2-bio-B4	f5721c9b	4	ATP at work: the pump and the muscle	phy2-bio-B4
+phy2-bio-B5	57e635a9	4	Who says eat, who says stop?	phy2-bio-B5 phy2-bio-B5a phy2-bio-B5b
+phy2-mus-M1	6665cc6b	4	Inside a muscle: down to the sarcomere	phy2-mus-M1
+phy2-mus-M2	4378e694	4	How a muscle pulls	phy2-mus-M2
+phy2-mus-M3	3a72a7e3	5	From the nerve to the muscle	phy2-mus-M3
+phy2-mus-M4	cecdf560	4	One pencil or ten kilos: how do you choose?	phy2-mus-M4
+phy2-mus-M5	57c08813	5	Sprint or marathon: which fuel?	phy2-mus-M5
+phy2-mus-M6	4ac0b292	4	The boy who climbs up his own legs	phy2-mus-M6
+phy2-neu-N1	af873a0b	5	The big map of the nervous system	phy2-neu-N1 phy2-neu-N1a phy2-neu-N1b
+phy2-neu-N2	6e4cde2d	5	The action potential, step by step	phy2-neu-N2 phy2-neu-N2a phy2-neu-N2b
+phy2-neu-N3	87fcd379	4	How neurons talk to each other	phy2-neu-N3 phy2-neu-N3a phy2-neu-N3b
+phy2-neu-N4	0598f69d	4	Pain: from the chili to the brain	phy2-neu-N4
+phy2-neu-N5	5c3d922a	4	How the eye makes a picture	phy2-neu-N5
+phy2-neu-N6	95d58969	4	From the air to the brain: hearing	phy2-neu-N6
+phy2-neu-N7	18f90918	4	Balance: why the room turns	phy2-neu-N7
+phy2-neu-N8	1b33b0e9	4	Taste and smell	phy2-neu-N8
+phy2-neu-N9	2a03c3a1	4	Stress: the fast way and the slow way	phy2-neu-N9
+phy2-ren-R1	55d79eca	4	What do the kidneys do all day?	phy2-ren-R1
+phy2-ren-R2	7deb968e	4	The nephron: a walk along the tube	phy2-ren-R2
+phy2-ren-R3	8bd219ae	4	The filter: who passes, who stays?	phy2-ren-R3
+phy2-ren-R4	1da007f1	4	When the blood pressure moves	phy2-ren-R4 phy2-ren-R4a phy2-ren-R4b
+phy2-ren-R5	606c9157	4	Take it back! Water, salt and sugar	phy2-ren-R5 phy2-ren-R5a phy2-ren-R5b
+phy2-ren-R6	41a23c45	4	Keep the pH: buffers, lungs, kidneys	phy2-ren-R6
 sem1-car-C1	82155d9d	2	Two minutes with your eyes	sem1-car-C1
 sem1-car-C2	64fbabeb	1	Left heart failure: water in the lungs	sem1-car-C2
 sem1-car-C3	31e38fba	1	Right heart failure: water in the body	sem1-car-C3

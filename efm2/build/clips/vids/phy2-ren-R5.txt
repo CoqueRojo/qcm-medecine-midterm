@@ -1,10 +1,22 @@
 !title: Take it back! Water, salt and sugar
 !sub: Physiology 2 · Renal
 !ac: #0e7490
+!parts: Two roads | The proximal tubule | The sugar | The loop | The salt factory | ADH | The water account | At the exam
 @open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
 You are lost in the desert. No water. >> T Lost in the *desert*, no water
 Your urine becomes dark, and there is very little of it. >> T Very little urine, and very *dark*
 How does the kidney save your water? >> T TITLE
+@part 1
+Part one. Two roads.
+@stage | How to go back to the blood
+The water is in the tube. It wants to go back to the blood. >> C 4,10,16,78,#fdf0cf | *tube* && C 80,10,16,78,#f7dede | *blood*
+Road one. Through the cell. >> C 30,14,40,30,#f3dfc4 | through the *cell* && t@"Through" 50,34,30 transcellular
+Road two. Between the cells. The door is not well closed. A lot of water passes here. >> C 30,56,40,28,#e3eefb | *between* the cells && t@"water" 50,75,30 paracellular: a lot of water
+@vs Who pays? | battery: Primary active | car: Secondary active
+Who pays for the transport? The pump uses {ATP|A T P} directly. Primary. >> L@"directly" uses ATP *directly* && L@"Primary" the Na⁺/K⁺ pump
+The other doors travel with sodium. They do not pay, but they need the pump. Secondary. >> R@"travel" they travel *with Na⁺* && R@"Secondary" SGLT, Na⁺/H⁺
+@part 2
+Part two. The proximal tubule.
 @fig phy2-ren-R5a-0 c=0,.02,1,.79 cut | First, the proximal tubule
 Start at the back of the cell. A pump throws sodium out. It costs {ATP|A T P}. >> F && H@"pump" ③ Na⁺/K⁺ && H@"sodium" 3 Na⁺ && H@"A T P" PRIMARY active && N@"pump" The pump: *primary*, uses ATP
 So inside the cell, sodium is low. And the sodium of the tube wants to come in. >> F && N@"low" Inside, Na⁺ is *low*
@@ -14,18 +26,70 @@ Then water follows the salt. >> F && H@"water" ④ water && N@"water" *Water* fo
 All the glucose. In a healthy person, there is no sugar in the urine. >> + *All* the glucose
 Sixty five percent of the water and the salt. >> + *65 %* of water and salt
 But the liquid is not more concentrated. It took water and salt together. >> + Still *isosmotic* | 300 mOsm
+@list | Built for work
+Look how it is built. Very long, with many small fingers. >> + Many *microvilli* | a big surface
+And full of mitochondria. It burns six percent of the energy of your body, at rest. >> + Many *mitochondria* | 6 % of the energy at rest
+@part 3
+Part three. The sugar.
+@big | The only one
+One question comes again and again. Who is filtered, and then taken back, all of it? Glucose. Only glucose. >> T Filtered, then *100 %* taken back: *glucose*
+@stage | And in diabetes?
+And in diabetes? There is too much sugar. >> I s:sugar 14,44,1.4 | *too much*
+The doors are all busy. They cannot take more. >> I d:door;shut=1 50,44,1.3 | doors are *full* && A s d
+So sugar goes in the urine, and it takes water with it. >> I u:drop;c=#e8d44a 86,44,1.3 | sugar in the *urine* && A d u
+Some drugs close these doors on purpose. {SGLT2|S G L T two} inhibitors. >> t@"purpose" 50,88,34 *SGLT2* inhibitors: closed on purpose
+@part 4
+Part four. The loop.
 @fig phy2-ren-R5b-0 c=0,.02,1,.652 cut | Then, the loop
 Going down, only water can leave. >> F && H@"down" DESCENDING && H@"water" water OUT && N@"water" *Down*: water out, no salt
 Going up, only salt can leave. It is pumped out. >> F && H@"up" ASCENDING && H@"salt" NaCl OUT && N@"pumped" *Up*: salt out, no water
 So the salt makes the medulla very salty. Three hundred at the top, twelve hundred at the bottom. >> F && O@"hundred at the top" .487,.122,.07,.02 && H@"twelve" 1200;tip 1200 && N@"salty" The medulla becomes *salty*: 300 → 1200
+@big | Down drinks, up salts
+A small sentence. Down drinks, up salts. >> T *Down* loses water. *Up* loses salt
+@part 5
+Part five. The salt factory.
+@list steps | Why does the salt climb so high?
+How do we go from three hundred, to twelve hundred? Step by step. At the start, it is the same everywhere. >> + *Start* | 300 everywhere
+The pump of the ascending limb throws salt out. >> + *Pump* | salt goes out of the ascending limb
+Water leaves the descending limb, to follow it. >> + *Balance* | water leaves the descending limb
+The liquid moves on. And again, and again. >> + *Move*, and repeat | until 1200 at the bottom
+@table w=.3 | How salty is the liquid? | Place | mOsm
+Follow the liquid. It enters the loop at three hundred. >> + *Enters* | 300
+At the bottom, twelve hundred, or more. >> + *Bottom* | 1200 to 1400
+And at the top again, only one hundred. The salt left, but not the water. >> + *Top again* | 100
+@big | Two words
+Countercurrent. It goes down, then up, side by side. Multiplier. The salt grows, at each turn. >> T@"Countercurrent" *Countercurrent*: down, then up && T@"Multiplier" *Multiplier*: the salt grows
+@part 6
+Part six. {ADH|A D H} decides.
 @fig phy2-ren-R5b-0 c=0,.655,1,.925 cut w | Last stop: ADH decides
 The collecting duct goes down through this salty place. The water wants to leave. But the door is closed. >> F && H@"collecting" COLLECTING DUCT && H@"salty" salty medulla
 In the desert, your brain sends {ADH|A D H}. It opens the doors, the aquaporins. >> F && H@"A D H" ADH && H@"aquaporins" ③ aquaporins
 And the water goes back to your blood. That is why the urine is so dark. >> F && H@"back" ④ water
+@list | Learn this hormone well
+The brain makes it, in the hypothalamus. And the posterior pituitary releases it. >> + *Posterior pituitary* | releases it
+It does not touch the filter. Nor the first tube. >> x Not the filter | not the proximal tubule
+And if it is missing? Fifteen millilitres of urine, every minute. >> x No ADH | 15 mL/min, 22.5 L a day
+@part 7
+Part seven. The water account.
+@bars % 100 | Where does the water go back?
+So, the account. Sixty five percent, in the first tube. >> + Proximal | 65
+Twenty, in the descending limb. Always. Nobody controls it. >> + Descending | 20
+And the last fifteen. Here, the hormones decide. >> + Hormones | 15
+@part 8
+Last part. At the exam.
 @quiz
 Which part of the loop makes the medulla salty? >> ? Which limb makes the medulla *salty*?
 The ascending one. It pumps the salt. The descending one only lets the water follow. >> = The *ascending* limb: it pumps the salt
-@recap
-Keep three things. Water. Sixty five percent, then twenty, then fifteen. Only the last part listens to hormones. >> +@"Water" Water: *65 %* PCT, *20 %* descending, *15 %* hormones
+@tf | True or false?
+After the proximal tubule, the liquid is more salty. >> ? After the *proximal* tubule, the liquid is more salty
+False. Less volume, but the same. Three hundred. >> f False: less volume, still *300*
+Low sugar in the blood gives sugar in the urine. >> ? *Low* blood sugar → sugar in the urine
+False. High sugar. >> f False: *high* sugar
+{ADH|A D H} comes from the right atrium. >> ? *ADH* comes from the right atrium
+False. That is {ANP|A N P}. >> f False: that is *ANP*
+@recap | Keep five things
+Keep five things. Sixty five, twenty, fifteen. >> +@"Sixty" Water: *65 %* PCT, *20 %* descending, *15 %* hormones
 The pump is primary. Glucose with sodium is secondary. >> + Pump *primary*, SGLT *secondary*
+Glucose. All of it goes back. >> + *Glucose*: 100 % taken back
+Down, water. Up, salt. >> + Down: *water*. Up: *salt*
 {ADH|A D H} works in the collecting duct, not in the filter. >> + *ADH*: collecting duct, not the filter

@@ -1,10 +1,22 @@
 !title: Stress: the fast way and the slow way
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: The words | Two ways | The gland | The relay | Cortisol | If it never stops | The brakes | At the exam
 @open ef/sum/img/neu/st_4.jpg c=.69,.18,.975,.8
 A big dog runs at you. In one second, your heart jumps. >> T A big dog runs at you. Your *heart jumps*.
 One hour later, you are home. But your blood is still full of sugar. >> T One hour later, your *sugar* is still high
 Two systems, two speeds. >> T TITLE
+@part 1
+Part one. The words.
+@vs Do not mix them | warn: Stressor | heart;f=1: Stress
+Do not mix two words. The stressor is the cause. The dog, the exam. >> L@"cause" the *cause* && L@"dog" the dog, the exam
+Stress is the answer of your body. >> R@"answer" the *answer* of the body
+@list | Good, or bad?
+Stress can be good. It wakes you up before the exam. Eustress. >> y *Eustress* | good: it pushes you
+Or bad. Distress. >> x *Distress* | bad: it hurts you
+Hardiness. You stay healthy under stress. Resilience. You stand up again. >> + *Hardiness* | you stay healthy && +@"Resilience" *Resilience* | you stand up again
+@part 2
+Part two. Two ways.
 @fig phy2-neu-N9-0 w | One danger, two answers
 The danger is the stressor. >> F && H@"stressor" STRESSOR
 The fast way takes seconds. The sympathetic nerves wake up the adrenal medulla. >> F && H@"fast" ① FAST && H@"sympathetic" sympathetic nerves && H@"medulla" adrenal MEDULLA
@@ -15,15 +27,69 @@ Cortisol keeps the sugar high, so the engine can run. Then it says stop to the t
 @vs In front of the dog | GOES UP | GOES DOWN
 The heart, the pressure, the sugar, and the clotting. >> L@"heart" *heart rate*, output && L@"pressure" blood *pressure* && L@"sugar" *glucose* && L@"clotting" clotting, alertness
 But the digestion goes down. Now is not the time to eat. >> R@"digestion" *digestion* && R@"eat" blood flow of the *gut*
+@part 3
+Part three. One gland, two factories.
+@stage | Outside, inside
+The adrenal gland is two glands in one. >> I a:adrenal 22,45,1.8 | adrenal gland
+Outside, the cortex. It makes steroids. Three layers. Salt, sugar, sex. >> C 46,12,50,34,#fdf0cf | *Cortex*: steroids && t@"Salt" 71,34,32 aldosterone · *cortisol* · androgens
+Inside, the medulla. It makes adrenaline. >> C 46,54,50,28,#f7dede | *Medulla*: catecholamines && t@"adrenaline" 71,73,32 *adrenaline*, noradrenaline
+The medulla is like a nerve ganglion. A nerve touches it directly. So it is very fast. >> t@"fast" 71,92,32 a nerve touches it → *fast*
+@table w=.34 | Who calls each layer? | Layer | Called by
+Who calls each layer? Glomerulosa. The kidney, with renin. >> + *Glomerulosa* | renin–angiotensin
+Fasciculata and reticularis. {ACTH|A C T H}. >> + *Fasciculata*, reticularis | ACTH
+And the medulla, the nerves. >> + *Medulla* | sympathetic nerves
+@part 4
+Part four. The relay.
+@flow | Three stations
+The slow way is a relay. The brain sends {CRH|C R H}. Pain, emotion, and the clock can start it. >> + brain: *Hypothalamus* | CRH · pain, emotion, clock
+The pituitary sends {ACTH|A C T H}. >> + pituitary: *Pituitary* | ACTH
+The cortex sends cortisol. >> + adrenal: *Adrenal cortex* | cortisol
+@part 5
+Part five. What does cortisol do?
+@table w=.28 | Cortisol, organ by organ | Where | Effect
+Cortisol keeps the fuel. Sugar goes up. It works against insulin. >> + *Sugar* | up: against insulin
+In the vessels, it helps adrenaline to hold the pressure. >> + *Vessels* | it helps adrenaline: pressure held
+It calms the immune system. This is why steroids are drugs. >> + *Immunity* | calms the inflammation
+And it helps the kidney to manage the water. >> + *Kidney* | water balance
+@big | Permission
+Alone, cortisol does not do much for the pressure. It gives permission to the others. >> T Cortisol is *permissive* | it lets adrenaline and glucagon work
+@quiz
+Cortisol. Cortex, or medulla? >> ? *Cortisol*: cortex, or medulla?
+Cortex. {Cortisol|Cortisol}, cortex. Same beginning. Adrenaline is the medulla. >> = *Cortisol* = *cortex*. Adrenaline = medulla
+@part 6
+Part six. If it never stops.
 @fig ef/sum/img/neu/st_4.jpg c=.68,.165,.985,.806 cut | If it never stops
 First, alarm. >> F && O@"alarm" .83,.35,.05,.05 && N@"alarm" 1. *Alarm*
 Then, resistance. The body adapts. >> F && O@"resistance" .875,.5,.08,.05 && N@"resistance" 2. *Resistance*: it adapts
 And then, exhaustion. The reserves are finished. This is where disease comes. >> F && O@"exhaustion" .8,.68,.09,.05 && N@"exhaustion" 3. *Exhaustion*: disease
 More than one month, and we call it chronic stress. >> F && N@"month" More than a month = *chronic*
-@quiz
-Cortisol. Cortex, or medulla? >> ? *Cortisol*: cortex, or medulla?
-Cortex. {Cortisol|Cortisol}, cortex. Same beginning. Adrenaline is the medulla. >> = *Cortisol* = *cortex*. Adrenaline = medulla
-@recap
-Keep three things. Fast, adrenaline. Slow, cortisol. >> +@"Fast" *Fast*: adrenaline. *Slow*: cortisol
+@table w=.28 | What does chronic stress break? | Organ | Harm
+What does it break? The mind. Anxiety, sadness, a bad memory. >> + *Brain* | anxiety, depression, poor memory
+The heart. High pressure, and heart attack. >> + *Heart* | hypertension, heart attack
+The sugar. More weight, and diabetes. >> + *Sugar* | weight, type 2 diabetes
+The defence. More infections. Wounds close slowly. >> + *Immunity* | infections, slow healing
+And the gut, and fertility. >> + *Gut, fertility* | ulcers, IBS, cycle changes
+@part 7
+Part seven. The brakes.
+@stage | Two brakes
+Two brakes stop the slow way. One. Cortisol itself closes the tap, in the hypothalamus and the pituitary. >> I c:adrenal 16,48,1.1 | *cortisol* && I h:pituitary 50,24,1.1 | hypothalamus, pituitary && B c h
+Two. The hippocampus. It feels cortisol, and it says stop. >> I m:brain 50,76,1.1 | *hippocampus* && A c m && I s:stop 86,48,1 | the system *stops* && A@"stop" m s
+If the hippocampus is sick, the stress continues too long. >> P m
+And you can train your resilience. It is not fixed for life. >> P s
+@part 8
+Last part. At the exam.
+@tf | True or false?
+In acute stress, the blood flow of the gut goes down. >> ? In acute stress, the blood flow of the *gut* goes down
+True. The heart, the sugar, go up. >> v True: heart, sugar and cortisol go *up*
+The parasympathetic system is stronger in acute stress. >> ? The *parasympathetic* is stronger in acute stress
+False. The sympathetic. >> f False: the *sympathetic*
+Disease comes in the alarm stage. >> ? Disease comes in the *alarm* stage
+False. In exhaustion. >> f False: in *exhaustion*
+The order is {ACTH|A C T H}, {CRH|C R H}, cortisol. >> ? The order: *ACTH, CRH, cortisol*
+False. {CRH|C R H} first. >> f False: *CRH* → ACTH → cortisol
+@recap | Keep five things
+Keep five things. Fast, adrenaline, the medulla. >> +@"Fast" *Fast*: medulla, adrenaline
+Slow, cortisol, the cortex. >> + *Slow*: cortex, cortisol
 {CRH|C R H}, {ACTH|A C T H}, cortisol. Always this order. >> + *CRH* → *ACTH* → *cortisol*
 Alarm, resistance, exhaustion. >> + *Alarm* → *resistance* → *exhaustion*
+Two brakes. Cortisol, and the hippocampus. >> + Two brakes: *cortisol*, *hippocampus*

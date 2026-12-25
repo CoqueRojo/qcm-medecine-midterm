@@ -1,30 +1,92 @@
 !title: ATP at work: the pump and the muscle
 !sub: Physiology 2 · Bioenergetics
 !ac: #b8560c
+!parts: The same trick everywhere | The pump | The nerve | Two drugs | The muscle | The dead body | Six names | At the exam
 @open ef/sum/img/mus/m_hier.jpg c=0.02,0.03,.2,.43
 A few hours after death, the body becomes hard, like wood. >> T After death, the body becomes *hard*
 But without energy, a muscle should be soft. No? >> T No energy… it should be *soft*, no?
 The answer is one molecule. >> T TITLE
+@part 1
+Part one. The same trick, everywhere.
+@flow | How life makes ATP
+A plant, a bacterium, and you. All use the same trick. Electrons run. >> + bolt: *Electrons* | they run in a chain
+Protons are pushed to one side, like water behind a wall. >> + filter: *Protons* | pushed to one side
+They come back by a door, and it makes {ATP|A T P}. >> + pump: *ATP synthase* | they come back → ATP
+@table w=.26 | A plant, and you | | Plant | You
+Compare. In a plant, the electrons come from water. It makes oxygen. >> + *From* | H₂O | NADH, FADH₂
+In you, the electrons go to oxygen. It makes water. >> + *To* | NADP⁺ | O₂
+So the oxygen you breathe comes from water. The professor said it. >> + *Makes* | O₂ (from *water*) | H₂O + ATP
+@part 2
+Part two. The pump.
 @fig phy2-bio-B4-0 c=.02,.02,.98,.42 cut | Job one: the pump
 Every cell has a pump. It pushes three sodium out, and brings two potassium in. It costs one {ATP|A T P}. >> F && H@"pump" Na⁺/K⁺ && H@"sodium" 3 Na⁺ out && H@"potassium" 2 K⁺ in && H@"costs" ATP → ADP && N@"three" *3 Na⁺* out, *2 K⁺* in
 So sodium is high outside. Potassium is high inside. >> F && H@"outside" [Na⁺] 140 mM && H@"inside" [Na⁺] 15 mM && N@"high outside" Na⁺ high *outside*, K⁺ high *inside*
+@stage | Why does it never stop?
+Sodium always wants to come in. Potassium always wants to go out. >> I a:salt;s=Na 14,30,1.2 | 140 outside && I b:salt;s=K 14,76,1.2 | 140 inside
+So the pump works all day, and all night. Three out, two in. >> I p:pump 52,50,1.7 | and *1 ATP* each time && A a p && A b p
+And it makes the inside a little negative. Minus seventy. >> t@"Minus" 84,50,40 *−70 mV* inside
+@part 3
+Part three. The nerve.
+@table w=.34 | The action potential in four numbers | Moment | What happens?
+In the nerve, the battery is ready. At rest, minus seventy. >> + *Rest* | −70 mV
+At minus fifty five, the doors open. >> + *Threshold* | −55 mV
+Sodium enters. It goes up. >> + *Up* | Na⁺ enters
+Potassium goes out. It comes down. >> + *Down* | K⁺ goes out
+@list | And at the end of the nerve
+At the end of the nerve, {ATP|A T P} fills the small bags again, and moves them. >> + *Small bags* | filled, sent out, taken back
+And it pays for the pumps. >> + *Pumps* | Na⁺/K⁺ and Ca²⁺
+@part 4
+Part four. Two drugs.
 @list | What is this difference good for?
 The nerve uses it, for the action potential. >> + The *nerve* | action potential
 The kidney uses it, to take the sugar back. Sodium enters, and glucose comes with it. >> + The *kidney* | Na⁺ enters, glucose follows (SGLT)
 And the heart uses it, to throw calcium out. >> + The *heart* | Na⁺ enters, Ca²⁺ goes out
 @big | Digoxin: a small trick
 Digoxin blocks the pump. Sodium stays in the cell. So calcium stays too. And the heart beats stronger. >> T@"blocks" Digoxin *blocks* the pump && T@"calcium" Na⁺ stays → *Ca²⁺ stays* && T@"stronger" The heart beats *stronger*
+@list num | Digoxin, step by step
+Again, slowly. The pump is blocked. >> + The *pump* is blocked | digoxin
+Sodium goes up in the cell. >> + *Na⁺* goes up | in the heart cell
+Now, sodium does not want to enter. So the exchanger is slow. >> + The *exchanger* slows | 3 Na⁺ in, 1 Ca²⁺ out
+Calcium stays. The heart is stronger. We use it in heart failure. >> + *Ca²⁺* stays: stronger | heart failure
+@big | The other drug
+In the kidney, another drug closes the door of the sugar. {SGLT2|S G L T two}. The sugar leaves in the urine. >> T *SGLT2* inhibitor: glucose goes in the *urine*
+@part 5
+Part five. The muscle.
 @fig phy2-bio-B4-0 c=.02,.445,.98,.98 cut | Job two: the muscle
 One. Calcium rises, and the myosin head catches the actin. >> F && H@"catches" ① cross-bridge && N@"catches" 1. The head *catches*
 Two. The head pulls. Then it stays there, stuck. >> F && H@"pulls" ② power && N@"pulls" 2. It *pulls*
 Three. A new {ATP|A T P} arrives, and the head lets go. >> F && H@"lets" ③ ATP binds;→ myosin && N@"lets" 3. ATP → it *lets go*
 Four. The head uses this {ATP|A T P} to be ready again. >> F && H@"ready" ④ ATP && N@"ready" 4. *Ready* again
+@part 6
+Part six. The dead body.
 @big | So why is the dead body hard?
 No {ATP|A T P}, so the head cannot let go. All the muscles stay locked. This is rigor mortis. >> T@"cannot" No ATP → the head *cannot let go* && T@"locked" *Rigor mortis* | ATP is needed to relax
+@list | The exam gives wrong answers
+At the exam, they give you wrong reasons. Too much {ATP|A T P}? No. >> x Too much ATP | no
+Too much calcium? No. >> x Too much calcium | no
+No action potential? No. The reason is, no {ATP|A T P}. >> x No action potential | no && +@"reason" *No ATP* | yes, the only answer
+@part 7
+Part seven. Six names.
+@table w=.24 | A little history | Year | Who? | What?
+A little history. Lohmann finds {ATP|A T P}, in the muscle. >> + *1929* | Lohmann | finds ATP
+Lipmann says, it is the coin of all cells. >> + *1941* | Lipmann | the energy coin
+Mitchell explains the protons. >> + *1978* | Mitchell | the protons
+And Boyer, Walker, and Skou. The synthase, and the pump. >> + *1997* | Boyer, Walker, Skou | synthase, pump
+@part 8
+Last part. At the exam.
 @quiz
 In a relaxed muscle, what is on the myosin head? >> ? In a *relaxed* muscle, what is on the myosin head?
 {ADP|A D P} and phosphate. The head is ready, and it does not touch the actin. >> = *ADP + Pi*, ready, not attached to actin
-@recap
-Keep three things. Three sodium out, two potassium in. >> +@"Three" *3 Na⁺* out, *2 K⁺* in
+@tf | True or false?
+The pump takes three sodium in. >> ? The pump brings *3 Na⁺* in
+False. Three out, and two potassium in. >> f False: 3 Na⁺ *out*, 2 K⁺ *in*
+Digoxin makes the heart weaker. >> ? *Digoxin* makes the heart weaker
+False. Stronger, with more calcium. >> f False: *stronger*, more calcium
+Rigor mortis. {ATP|A T P} is missing. >> ? *Rigor mortis* = ATP is missing
+True. The head cannot let go. >> v True: the head cannot *let go*
+@recap | Keep five things
+Keep five things. Three sodium out, two potassium in. >> +@"Three" *3 Na⁺* out, *2 K⁺* in
+Digoxin. More sodium, more calcium, a stronger heart. >> + *Digoxin*: Na⁺ up → Ca²⁺ up → stronger
 {ATP|A T P} is needed to let go. >> + ATP is needed to *let go*
 No {ATP|A T P}, rigor mortis. >> + No ATP = *rigor mortis*
+Our oxygen comes from water. >> + O₂ of the plant comes from *water*
