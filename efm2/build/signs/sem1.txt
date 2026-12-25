@@ -398,17 +398,18 @@ x Insulin tolerance test: not this one
 ! milk from the breast + no periods
 - infertility, headache
 x First rule out pregnancy, drugs and hypothyroidism
-? me20
+? me20 sf21
 = Prolactinoma in a man
 ! low libido first, then gynaecomastia
 - headache, infertility
 x Exophthalmos: Graves
-? me20
+? me20 sf21
 = Cushing disease
 ~ Adrenal Cushing; Cushing disease (pituitary)
 ! moon face + purple striae, and ACTH NOT low
 - weight gain, hypertension, tiredness
 x Acromegaly: big hands and feet
+? sf23
 = TSH adenoma
 ! high FT4 with a TSH that is normal or HIGH
 - weight loss, tachycardia
@@ -489,6 +490,7 @@ x Size, age, oval shape, macrocalcifications: not the criteria
 = Myxoedema coma
 ! COLD elderly patient (hypothermia) who breathes too little
 - confusion, coma, low sodium
+? sf25
 
 ## sem1-end-E3
 = Primary hyperparathyroidism
@@ -506,7 +508,7 @@ x Tetany and seizures: calcium is LOW
 ! TETANY: Chvostek and Trousseau signs, after neck surgery
 - cramps, tingling
 x Hyperparathyroidism never gives tetany
-? se30 me13
+? se30 me13 sf27
 = Hypercalcaemia of a cancer
 ! high calcium with a LOW PTH
 - tiredness, constipation, confusion
@@ -522,11 +524,12 @@ x Primary: the calcium is HIGH
 ! PURPLE wide striae + moon face + THIN arms and legs
 - weight gain, hypertension, diabetes, tiredness
 x Simple obesity: thin pale striae, big limbs
-? me18
+? me18 sf23
 = Cushing disease (pituitary)
 ! cortisol high + ACTH high or normal
 - same look as every Cushing
 x Adrenal tumour: ACTH LOW
+? sf24
 = Adrenal Cushing
 ! cortisol high + ACTH LOW: do a CT, not a pituitary MRI
 - same look as every Cushing
@@ -546,7 +549,7 @@ x Give hydrocortisone first, do not wait for the result
 ! ATTACKS: headache + sweating + palpitations with very high pressure
 - hypertension, anxiety, hyperglycaemia
 x Conn: hypertension all the time, low potassium
-? me14
+? me14 sf26
 = Conn adenoma
 ! hypertension + LOW potassium
 - cramps, weakness, polyuria
@@ -593,6 +596,7 @@ x Primary: LH and FSH high
 ! VAGINAL DRYNESS + low libido + urinary discomfort
 - infertility, change in the periods
 x Menopause: the same, with hot flushes and high FSH
+? sf28
 
 ## sem1-end-E6a
 = Type 1 diabetes
@@ -621,10 +625,12 @@ x Gynaecomastia, dark skin: other glands
 ! FRUITY breath + deep fast Kussmaul breathing
 - thirst, vomiting, abdominal pain, coma
 x Hypoglycaemia: tremor and sweating, breath normal
+? sf22
 = Hypoglycaemia
 ! tremor, sweating, hunger, then confusion; better with SUGAR
 - tiredness, coma
 x Ketoacidosis: comes over a few days, dry patient
+? sf22
 
 ## sem1-end-E6b
 = Neuropathic diabetic foot
@@ -636,7 +642,7 @@ x Ischaemic foot: cold, pale, no pulse
 ! COLD pale foot, NO pulse
 - ulcer
 x Neuropathic foot: hot, the pulses are there
-? se50
+? se50 sf29
 = Diabetic nephropathy
 ! ALBUMIN in the urine (ACR), every year
 - nothing at the start
@@ -709,7 +715,7 @@ x Pain to the right scapula: gallbladder
 ! DYSPHAGIA, weight loss, bleeding, anaemia: do an endoscopy
 - heartburn
 x Young, typical, no alarm sign: clinical diagnosis
-? sd02 sd03
+? sd02 sd03 sf17
 = Barrett oesophagus
 ! METAPLASIA after a long reflux: a risk of cancer
 - heartburn
@@ -725,7 +731,7 @@ x Motor: solids and liquids from the START
 ! solids AND LIQUIDS from the START
 - food sticks behind the sternum
 x Mechanical: solids first
-? sd05
+? sd05 sf07
 = Oesophageal cancer
 ! dysphagia that gets worse FAST + weight loss, after 50, alcohol and tobacco
 - food sticks behind the sternum
@@ -790,7 +796,7 @@ x "Only fresh blood" is false
 ! BLACK, sticky, foul stool: usually from above
 - pallor, tiredness
 x Iron, charcoal, bismuth: black stool without blood
-? sd11
+? sd11 sf20
 = Haematochezia
 ! bright RED blood from the anus: usually from below
 - pallor
@@ -842,7 +848,7 @@ x True: more than 300 g a day
 ! baby, OLD person, weak immunity; dry, low pressure
 - watery stools
 x Mild and short: no test needed
-? sd15
+? sd15 sf16
 
 ## sem1-dig-G6b
 = Malabsorption
@@ -905,6 +911,7 @@ x Primary: old, isolated
 ! BLEEDING, weight loss, anaemia, FAMILY history of colorectal cancer: do a colonoscopy
 - few stools, bloating
 x Bloating or a young age: not a red flag
+? sf14
 = Rectal prolapse
 ! seen when the patient SQUATS and strains
 - straining
@@ -937,7 +944,7 @@ x Cancer of the bile duct: jaundice without fever
 ! DILATED on the ULTRASOUND, which is the first test
 - jaundice, itch
 x CT, ERCP: not first
-? sd20
+? sd20 sf11 sf13
 
 ## sem1-dig-G10
 = Cirrhosis

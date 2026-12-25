@@ -34,7 +34,7 @@ const seen = p => p.evaluate(() => ({
   await p.evaluate(() => { const r = document.querySelector('#recall'); r.checked = true; r.onchange(); });
   await p.click('[data-es="1"]');
   const es = await seen(p);
-  check('Essentials: the summary and the test, fewer lines', es.parts === 'st' && es.lines < full.lines * .6 && es.lines > 5, `${es.lines} of ${full.lines}`);
+  check('Essentials: the key signs, the summary and the test, fewer lines', es.parts === 'kst' && es.lines < full.lines * .6 && es.lines > 5, `${es.lines} of ${full.lines}`);
   check('the lines are not blurred by the recall mode', !(await p.$('.sec.hidden')));
   check('the count on the page is the number of lines shown', (await p.textContent('.es-n')).startsWith(es.lines + ' lines out of '), await p.textContent('.es-n'));
   await p.reload(); await p.waitForSelector('.sum');
