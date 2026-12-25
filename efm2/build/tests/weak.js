@@ -70,6 +70,8 @@ async function answer(p, right) {
   check('no question twice', new Set(r.it.map(x => x.q)).size === r.it.length);
   check('the number of right answers is not told', /Tick every option/.test(await p.textContent('#wkq')) || await p.isVisible('#wkv'));
   const bg = await answer(p, false); await p.waitForTimeout(600);
+  // a question that asks "Why?" keeps the correction hidden until its answer is shown
+  if (await p.isVisible('#wkf [data-wyw]')) check('a "Why?" hides the summary first', await p.isHidden('#wks')), await p.click('#wkf [data-wyw]');
   check('a miss: the lines of the summary in place', await p.isVisible('#wks a'), bg.q);
   await shot(p, 'pc-miss', true);
   if (await p.$('.wk-sl button')) await p.click('.wk-sl button'), check('the whole section opens', (await p.textContent('.wk-sl button')) === 'Show only these lines'), await shot(p, 'pc-section', true), await p.click('.wk-sl button');
