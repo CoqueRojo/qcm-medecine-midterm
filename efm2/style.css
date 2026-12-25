@@ -361,7 +361,6 @@ section.sec{display:grid;grid-template-columns:200px minmax(0,1fr);background:va
 .test{padding-bottom:21px}
 .tbig{display:grid;gap:5px;background:var(--card);border:1.5px solid var(--ac);border-radius:4px;padding:21px;text-decoration:none;color:var(--ink)}
 .tbig b{font:600 21px var(--serif)}.tbig span{color:var(--muted)}
-.tbig+.tbig{margin-top:8px}
 .tnext{display:block;margin-top:13px;color:var(--muted);text-decoration:none;padding:13px 2px}
 .tnext b{color:var(--ink)}
 @media (max-width:760px){

@@ -33,7 +33,7 @@
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const N = 50, MIN = 60;
-  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat) && !q.im;   // im: Immunology module, other profs
+  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
 
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so

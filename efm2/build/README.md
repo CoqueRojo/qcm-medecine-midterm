@@ -122,5 +122,5 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 
 - A lecture given late (Pr Haoudar, 44 slides, not on Drive): deck `slides/vf-immune` (`nd: 1`), cleaned by `build/immune/slides.py PDF OUT_DIR` (no logo, no name of the school, no typed notes).
 - Summaries H1 to H5: `build/summaries/rewrite/rw/vf-vf-H*.txt`. AI questions and cases: `# CH H` in `build/ai/vf-vf.txt` and `build/ai/final/vf-vf.txt`.
-- Real questions: `build/immune/questions.txt` -> `python3 build/immune/build.py` -> `data/vf.js`. They come from the exams of the Immunology module (other profs) and carry `im: 1`: the question says so, "Most asked", the final papers, the duels and the predicted mark do not count them as questions of the prof.
+- No real question on purpose: no past paper of Pr Haoudar has one on this lecture, and SAM had the 38 questions of the Immunology module (another subject) taken off on 25 December 2026. Do not put them back.
 - `node build/finals_build.js --swap vf H 3` put 3 questions of the chapter in each fixed final paper; the other 47 did not move.

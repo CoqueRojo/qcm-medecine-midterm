@@ -1152,3 +1152,345 @@ Q: Her treatment will expose her to:
 E: Immune system, slides 31, 37 and 43.
 S: 31, 43
 ENDCASE
+
+// 25 Dec 2026: more questions from the lecture, with the stems of the real papers of Pr Haoudar (Determine, Identify, Describe ...)
+Q: Identify the roles of the immune system:
++ Recognising danger | Slide 2.
++ Tolerance to self | Slide 2.
++ Repairing tissues | Slide 2.
+- Regulating blood glucose | Role of the endocrine pancreas.
+E: Immune system, slide 2: recognising danger, tolerance to self, repairing tissues, eliminating threats = a dynamic network.
+S: 2
+
+Q: Dysregulation of the immune mechanisms can lead to:
++ Immunodeficiency | Slide 3.
++ Hypersensitivity | Slide 3.
+- A better tumour surveillance | It is impaired.
++ Autoimmunity | Slide 3.
+E: Immune system, slide 3: immunodeficiency, hypersensitivity, autoimmunity or impaired tumour surveillance.
+S: 3
+
+Q: Which of the following is correct regarding innate immunity:
++ It is the first line of defence | Slide 9.
++ It eliminates damaged and necrotic cells | Slide 9.
+- It needs several days before it starts | Adaptive immunity.
++ It stimulates adaptive responses | Slide 9.
+E: Immune system, slide 9.
+S: 9
+
+Q: Describe the functions of epithelia in innate immunity:
++ Physical barrier | Slide 11.
++ Production of antimicrobial peptides | Slide 11: locally produced antibiotics.
+- Maturation of B and T lymphocytes | Not a role of the epithelium.
++ Site of intraepithelial lymphocytes | Slide 11.
+E: Immune system, slide 11.
+S: 11
+
+Q: Most microbial infections are acquired through the epithelium of:
++ The gastrointestinal tract | Slide 11.
++ The respiratory system | Slide 11.
++ The genitourinary system | Slide 11: and the skin.
+- The endothelium of the arteries | Not a portal of entry.
+E: Immune system, slide 11: skin, gastrointestinal, respiratory and genitourinary systems.
+S: 11
+
+Q: Determine what the cytosolic receptors of innate cells can detect:
++ Viral RNA | Slide 14: RLR.
++ Microbial DNA | Slide 14: cytosolic DNA sensors.
++ Products of damaged cells | Slide 14: NLR.
+- Circulating antibodies | Not a PAMP or a DAMP.
+E: Immune system, slide 14.
+S: 14
+
+Q: Determine the origin of tissue-resident macrophages:
++ Yolk sac | Slides 15, 16.
++ Fetal liver | Slides 15, 16.
+- Thymus | Not an origin of macrophages.
+- Plasma cells | They come from B lymphocytes.
+E: Immune system, slides 15–16. During inflammation, other macrophages come from blood monocytes.
+S: 15, 16
+
+Q: A high neutrophil count with fever is mostly in favour of:
+- A viral infection | Neutrophils are usually normal.
++ A bacterial infection | Class notes of slide 15: neutrophils are the first line.
+- An allergic rhinitis | IgE, mast cells and basophils.
+- A multiple sclerosis | T lymphocytes, CNS.
+E: Immune system, slides 15–16 and class notes: leukocytosis with neutrophils = biological sign of bacterial infection.
+S: 15, 16
+
+Q: Once activated, macrophages produce:
++ Reactive oxygen species | Slide 17: phagocyte oxidase.
++ Nitric oxide | Slide 17: iNOS.
++ Cytokines such as TNF and IL-1 | Slide 17: also IL-6 and IL-12.
+- Large quantities of antibodies | Plasma cells.
+E: Immune system, slide 17.
+S: 17
+
+Q: Describe the systemic effects of TNF:
++ Fever | Slide 19.
++ Decreased myocardial contractility | Slide 19.
+- Increased muscle and fat mass | It causes cachexia.
++ Production of acute-phase proteins | Slide 19: by the liver.
+E: Immune system, slide 19. These effects help to understand septic shock.
+S: 19
+
+Q: Type I interferons (IFN-α and IFN-β):
++ Induce an antiviral state | Slides 10, 19.
++ Increase MHC class I expression | Slide 19.
+- Are mainly secreted by plasma cells | Dendritic cells, macrophages, fibroblasts, epithelial cells.
++ Activate NK cells | Slide 19.
+E: Immune system, slides 10 and 19.
+S: 10, 19
+
+Q: Which of the following occur in the vessels during acute inflammation:
++ Vascular permeability increases | Slide 20.
++ Adhesion molecules are expressed | Slides 20, 21.
+- Plasma proteins stay in the vessels | They enter the tissue.
+- Leukocytes can no longer adhere | They adhere and migrate.
+E: Immune system, slides 20–21.
+S: 20, 21
+
+Q: Cell-mediated immunity:
++ Is mediated by T lymphocytes | Slide 24.
++ Targets microbes inside cells | Slide 24.
+- Depends on secreted antibodies | Humoral immunity.
++ Eliminates reservoirs of infection | Slide 24: cytotoxic T lymphocytes.
+E: Immune system, slide 24.
+S: 24
+
+Q: A person already exposed to antigen X receives X and Y together. Identify the correct answers:
++ The response to X is secondary | Slide 26: faster and higher.
++ The response to Y is primary | Slide 26: first contact.
+- The response to Y is higher than to X | It is lower and slower.
+- The memory of X protects against Y | Memory is specific.
+E: Immune system, slide 26: this experiment shows memory and specificity.
+S: 26
+
+Q: Describe the mechanism of type 1A diabetes:
++ Dendritic cells present β-cell antigens | Slide 27: in the pancreatic lymph node.
++ CD8 T lymphocytes destroy the β cells | Slide 27.
+- IgE antibodies are directed against insulin | Not an allergy.
+- Regulatory T cells kill the β cells | CD8 T lymphocytes do.
+E: Immune system, slide 27: an autoimmune destruction, with the help of CD4 T lymphocytes.
+S: 27
+
+Q: In immune homeostasis, dendritic cells:
++ Phagocytose cellular debris | Slide 28.
++ Contribute to self-tolerance | Slide 28: in the absence of danger signals.
+- Secrete the antibodies | Plasma cells.
+- Destroy cells without MHC I | NK cells.
+E: Immune system, slide 28.
+S: 28
+
+Q: Identify the common manifestations of primary immunodeficiencies:
++ Respiratory tract and ENT infections | Slide 29.
++ Growth and weight retardation | Slide 29.
++ Chronic inflammation | Slide 29: or autoimmunity.
+- Isolated high arterial blood pressure | Not a manifestation.
+E: Immune system, slide 29.
+S: 29
+
+Q: Which tests are useful to diagnose a primary immunodeficiency:
++ Lymphocyte count and typing | Slide 30.
++ Immunoglobulin dosage | Slide 30.
+- Troponin and lactate dosage | Heart and tissue perfusion.
++ Genetic analyses | Slide 30.
+E: Immune system, slide 30.
+S: 30
+
+Q: Describe the treatment of primary immunodeficiencies:
++ Immunoglobulin replacement | Slide 30: IV or SC.
++ Bone marrow transplantation | Slide 30.
++ Gene therapy | Slide 30.
+- Prolonged immunosuppression | It worsens the deficiency.
+E: Immune system, slide 30. Also antibiotic prophylaxis and adapted vaccination.
+S: 30
+
+Q: Determine the iatrogenic causes of immunodeficiency:
++ Chemotherapy | Slide 31.
++ Corticosteroid therapy | Slide 31: when it is prolonged.
+- Infection by the virus HIV | Viral cause.
+- Chronic hepatic failure | Another cause, not a treatment.
+E: Immune system, slide 31: iatrogenic = caused by a treatment.
+S: 31
+
+Q: Which latent infections can reactivate in an immunodeficient patient:
++ Tuberculosis | Slide 32.
++ Herpes | Slide 32.
+- Tetanus | Not a latent infection.
+- Diphtheria | Not a latent infection.
+E: Immune system, slide 32.
+S: 32
+
+Q: Clinical consequences of secondary immunodeficiency include:
++ Unusual infections | Slide 32.
++ Severe infections | Slide 32.
++ Higher risk of mortality | Slide 32.
+- Lower risk of cancer | Secondary cancers can appear (slide 43).
+E: Immune system, slides 32 and 43.
+S: 32, 43
+
+Q: During the first exposure to an allergen:
++ IgE antibodies are produced | Slide 34.
+- Histamine causes a severe shock | Second exposure.
++ The patient becomes sensitised | Slide 34.
+- Basophils degranulate at once | Second exposure.
+E: Immune system, slide 34.
+S: 34
+
+Q: Identify the examples of type I hypersensitivity:
++ Allergic rhinitis | Slide 34.
++ Urticaria | Slide 34.
+- Multiple sclerosis | Autoimmune disease (slide 37).
++ Allergic asthma | Slide 34.
+E: Immune system, slide 34: also anaphylaxis.
+S: 34
+
+Q: Determine which of the following are clinical signs of anaphylaxis:
++ Hypotension | Slide 35.
++ Laryngeal edema | Slide 35.
++ Loss of consciousness | Slide 35.
+- Slowly progressive jaundice | Not a sign of anaphylaxis.
+E: Immune system, slide 35: skin, respiratory, gastrointestinal, cardiovascular and neurological signs.
+S: 35
+
+Q: In anaphylaxis, the patient lies down with the legs elevated in order to:
+- Reduce the itching of the skin | No effect on itching.
++ Increase the venous return | Blood goes back to the heart when the vessels are dilated.
+- Stop the production of IgE | No effect.
+- Prevent the bronchospasm | Adrenaline treats it.
+E: Immune system, slide 35 and class notes: vasodilation lowers the preload.
+S: 35
+
+Q: Describe the treatment of anaphylaxis after the adrenaline injection:
++ Oxygen | Slide 35.
++ Fluid resuscitation | Slide 35.
++ Hospital monitoring | Slide 35.
+- Return home at once | Hospital monitoring is needed.
+E: Immune system, slide 35. Antihistamines and corticosteroids complete the treatment.
+S: 35
+
+Q: Which of the following are involved in the pathogenesis of autoimmune diseases:
++ Loss of immune tolerance | Slide 36.
++ Genetic predisposition | Slide 36.
++ Environmental factors | Slide 36.
+- Reaction to a harmless pollen | Allergy (slide 33).
+E: Immune system, slide 36.
+S: 36
+
+Q: Systemic lupus erythematosus commonly affects:
++ The skin | Slide 37.
++ The kidneys | Slide 37.
++ The joints | Slide 37.
+- Only the CNS myelin | Multiple sclerosis.
+E: Immune system, slide 37: a multisystem disease with anti-DNA autoantibodies.
+S: 37
+
+Q: Identify the treatments of autoimmune diseases:
++ Immunosuppressive drugs | Slide 37.
++ Anti-TNF biologics | Slide 37.
++ Anti-IL-6 biologics | Slide 37.
+- Repeated booster vaccines | They stimulate the immune memory.
+E: Immune system, slide 37.
+S: 37
+
+Q: Which cells help the tumour to escape the immune system:
++ Regulatory T cells | Slide 39.
++ M2 macrophages | Slide 39.
+- M1 macrophages | They fight the tumour (slide 38).
+- NK cells | They kill cells without MHC I.
+E: Immune system, slides 38–39.
+S: 38, 39
+
+Q: Immunotherapies against cancer include:
++ Antibodies against inhibitory molecules | Slide 39.
++ Genetically engineered T cells | Slide 39.
+- Calcineurin inhibitors such as tacrolimus | They block T cells (slide 43).
++ Therapeutic vaccines | Slide 39.
+E: Immune system, slide 39.
+S: 39
+
+Q: The antigen of a vaccine can be:
++ An inactivated microbe | Slide 40.
++ An attenuated microbe | Slide 40.
++ RNA or a protein | Slide 40.
+- An antihistamine drug | Not an antigen.
+E: Immune system, slide 40.
+S: 40
+
+Q: The DTP vaccine of the lecture protects against:
++ Diphtheria | Slide 41.
++ Tetanus | Slide 41.
++ Poliomyelitis | Slide 41.
+- Tuberculosis | Not in this vaccine.
+E: Immune system, slide 41: an example of a vaccine that needs boosters.
+S: 41
+
+Q: Acute graft rejection:
++ Is due to T lymphocytes | Slide 42.
++ Appears within days to weeks | Slide 42.
+- Appears within minutes of surgery | Hyperacute rejection.
++ Targets the MHC of the donor | Slide 42.
+E: Immune system, slide 42.
+S: 42
+
+Q: The goal of immunosuppressive agents after a transplantation is to:
++ Prevent the rejection | Slides 42, 43.
+- Eliminate all the lymphocytes | The patient would lose every defence.
++ Keep a sufficient immune defence | Slides 42, 43.
+- Increase the memory of the graft | The opposite is wanted.
+E: Immune system, slides 42–43.
+S: 42, 43
+
+Q: Targeted biotherapies used to prevent rejection are directed against:
++ IL-2 receptor | Slide 43.
++ CD3 | Slide 43.
+- IgE | Antibody of allergy.
+- Histamine | Mediator of allergy.
+E: Immune system, slide 43: monoclonal antibodies against molecules of the T lymphocyte.
+S: 43
+
+Q: The immune function preserves homeostasis thanks to:
++ Protection against non-self | Slide 44.
++ Tolerance of self | Slide 44.
+- Destruction of every foreign food | Harmless antigens are tolerated.
+- Permanent inflammation | A sign of imbalance.
+E: Immune system, slide 44.
+S: 44
+
+CASE: A 24-year-old man has had sinusitis four times this year and frequent diarrhoea. B and T lymphocyte counts are normal. Secretory IgA is absent.
+Q: Which of the following are correct?
++ This is an IgA deficiency | Slide 30.
++ It is the most common primary deficiency | Slide 30.
+- An urgent marrow transplantation is needed | Treatment of SCID.
+- It is a consequence of HIV | HIV destroys CD4 T lymphocytes.
+E: Immune system, slide 30: ENT and gastrointestinal infections, often asymptomatic.
+S: 30
+ENDCASE
+
+CASE: A 55-year-old woman has lived with a transplanted kidney for 9 years. She takes tacrolimus and mycophenolate. She comes for a new skin lesion, which is a cancer, and a second pneumonia this winter.
+Q: Determine the complications of her treatment:
++ Skin cancer | Slide 43: secondary cancers.
++ Repeated infections | Slide 43: opportunistic infections.
+- Allergic sensitisation | Not a risk of slide 43.
+- Primary immunodeficiency | Her deficiency is acquired.
+E: Immune system, slides 31 and 43.
+S: 31, 43
+Q: Now creatinine rises slowly and the biopsy shows fibrosis. Which of the following is correct?
+- Hyperacute rejection | Minutes to hours, thrombosis.
+- Acute rejection | Days to weeks, T lymphocytes.
++ Chronic rejection | Slide 42: months to years, inflammation and fibrosis.
+- Anaphylactic reaction | IgE, within minutes.
+E: Immune system, slide 42.
+S: 42
+ENDCASE
+
+CASE: A 31-year-old woman has lost the vision of one eye, then has weakness of a leg. The MRI shows several areas of demyelination in the brain and spinal cord.
+Q: Which of the following are correct?
++ The diagnosis is multiple sclerosis | Slide 37.
++ T lymphocytes mediate the disease | Slide 37.
+- Anti-DNA autoantibodies cause it | Lupus.
+- It is an immediate hypersensitivity | Autoimmune disease.
+E: Immune system, slide 37: demyelinating disease of the central nervous system.
+S: 37
+ENDCASE
