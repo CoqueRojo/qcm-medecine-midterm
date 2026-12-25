@@ -3557,7 +3557,7 @@ service cloud.firestore {
       if (a !== 'q') $('#app').innerHTML = LOAD.html('Opening ' + (sum ? esc(sumTitle(b, c, sum)) : want.length > 1 ? 'all the modules' : esc(modMeta(want[0]).short)));
       // offline and never opened: the page is drawn with the prof questions only
       // a chapter: its summary comes at the same time as its module, one bar for both
-      const files = want.map(needMod); if (sum) files.push(loadSum(b, c, sum).catch(() => { }), b === PICMOD ? loadPics().catch(() => { }) : 0);
+      const files = want.map(needMod); if (sum) files.push(loadSum(b, c, sum).catch(() => { }), loadEss(b), b === PICMOD ? loadPics().catch(() => { }) : 0);
       return LOAD.wait(Promise.all(files)).catch(() => { }).then(() => { if (location.hash === tok) route(); });
     }
     // no cross-fade between pages (SAM, 20 Dec 2026: the site felt slow on a tap): the new page is drawn at once
