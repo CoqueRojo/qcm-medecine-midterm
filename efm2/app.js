@@ -38,6 +38,7 @@ const EFM2 = (() => {
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, chLink: () => '', has: () => false };   // label the diagrams (label.js)
   const TRAP = window.EFM2TRAP || { init() { }, view() { home(); }, has: () => false, warm() { }, note: () => '' };   // the professor's traps (traps.js)
+  const SIGN = window.EFM2SIGN || { init() { }, view() { home(); }, fill() { }, has: () => false, count: () => 0, warm() { }, note: () => '' };   // the signs to know by heart (signs.js)
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
   const QUICK = window.EFM2QUICK || { init() { }, view() { home(); }, stop() { }, busy: () => false, link: () => '', has: () => false, count: () => 0, merge() { }, drop() { } };   // short questions against the clock (quick.js)
   const WEAK = window.EFM2WEAK || { init() { }, view() { home(); }, stop() { }, busy: () => false, count: () => ({ all: 0 }), homeCard: () => '', merge() { }, drop() { } };   // what was missed comes back, with other questions (weak.js)
@@ -431,12 +432,13 @@ const EFM2 = (() => {
     return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
-  const PAGES = [['#/videos', 'play', 'Short videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+  const PAGES = [['#/videos', 'play', 'Short videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
   // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
   function modTools(mid, sid) {
     const l = [], one = subsOf(mid).length < 2, f = one ? '' : sid || '', to = f ? '/' + f : '', many = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
     { const v = clipsOf(mid, f); if (v.length) l.push(['#/videos/' + mid + to, 'play', 'Short videos', many(v.length, 'video'), 'vdk']); }
+    if (SIGN.has(mid, f)) l.push(['#/signs/' + mid + to, 'sign', 'Key signs', many(SIGN.count(mid, f), 'sign') + ' to know by heart', 'ks-lk']);
     if (QUICK.has(mid, f)) l.push(['#/quick/' + mid + to, 'quick', 'Quick fire', many(QUICK.count(mid, f), 'question'), 'qf-lk']);
     { const w = WEAK.count(mid, f); if (w.all) l.push(['#/weak/' + mid + to, 'weak', 'My weak points', `${w.all} to correct`]); }
     if (FIN.CFG[mid]) { const d = finAny(mid); l.push(['#/final/' + mid, 'final', 'Final exam training', d.length ? `best ${Math.max(...d.map(e => pct(e.p, e.n))) / 5} / 20` : `${FIN.N} questions, ${FIN.MIN} min`]); }
@@ -890,7 +892,7 @@ const EFM2 = (() => {
     const book = sdecks.length && sdecks[0].u === 'Page';   // History and Art: the prof's booklet, page by page
     const pics = picsOf(key);
     const clip = !!(svids[0] && svids[0].clip);   // our short video opens the chapter; a YouTube lesson stays after the explanations
-    const parts = [...(clip ? [['w', 'Video']] : []), ['u', 'Understand'], ['p', 'Describe'], ...(clip ? [] : [['w', 'Video']]), ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['m', 'Mix-ups'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'm' || CONF.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'p' || pics.length) && (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
+    const parts = [...(clip ? [['w', 'Video']] : []), ['k', 'Key signs'], ['u', 'Understand'], ['p', 'Describe'], ...(clip ? [] : [['w', 'Video']]), ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['m', 'Mix-ups'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'k' || SIGN.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'm' || CONF.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'p' || pics.length) && (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
     const vsec = svids.length ? `<section id="w" class="part${clip ? ' own' : ''}"><h2 class="ph${clip ? ' vh' : ''}">${clip ? `The chapter in ${svids[0].min} minutes` : 'Video lesson'}</h2>${clip ? '' : `<p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p>`}<div id="vview"></div>${clip ? `<p class="vall"><a href="#/videos/${d.mod}">All the short videos</a></p>` : ''}</section>` : '';
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : notFin(d.mod, cid) ? `<p class="finl">${NOFB}<span>This chapter will not be asked, ${fmtDate(modMeta(d.mod).date)}. It stays here to be read.</span></p>` : ''}<h1>${d.title}</h1>
@@ -899,6 +901,7 @@ const EFM2 = (() => {
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
       <nav class="snav" aria-label="Parts of the chapter">${parts.map(([id, t], k) => `<a href="#${id}" data-j="${id}"><i>${k + 1}</i> ${t}</a>`).join('')}</nav>
       ${clip ? vsec : ''}
+      ${SIGN.has(d.mod, d.sub + '-' + d.code) ? `<section id="k" class="part"><h2 class="ph">Key signs</h2><p class="lead">In yellow, what tells you the answer at once: learn it by heart. <a href="#/signs/${d.mod}/${d.sub}">All the key signs of this part</a></p><div id="kbox"></div></section>` : ''}
       <section id="u" class="part"><h2 class="ph">Understand it</h2>
         <div class="where">${d.where}</div>
         <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}</figure>`).join('')}</div>
@@ -967,6 +970,7 @@ const EFM2 = (() => {
     redeck(); myCardsBox($('#myc'), key, redeck);
     bindFav(app.querySelector('.shead'));
     if (pics.length) picBox($('#pbox'), pics, { key });
+    SIGN.fill($('#kbox'), d.mod, d.sub, d.code);
     CONF.fill($('#mbox'), d.mod, d.sub, d.code);
     if (svids.length) vidPlayer($('#vview'), svids, 0);
     // a chapter that covers part of a lecture ("slides 37–60") opens the viewer on its first slide
@@ -1880,7 +1884,7 @@ const EFM2 = (() => {
     const perm = SESS.perm[id];
     const sel = SESS.sel[id] || [];
     const checked = SESS.mode === 'practice' ? !!SESS.chk[id] : SESS.done;
-    TRAP.warm(q.mod);   // the line "The trap" of the correction
+    SIGN.warm(q.mod); TRAP.warm(q.mod);   // the line "The trap" of the correction
     const rec = S.q[id] || {};
     const bk = SESS.back || '#/m/' + q.mod;
     const N = SESS.ids.length, prc = SESS.mode === 'practice';
@@ -1942,7 +1946,7 @@ const EFM2 = (() => {
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
       const how = SESS.lk && SESS.lk[id] === 2 ? 'Skipped · 0 points' : SESS.lk && SESS.lk[id] === 3 && !sel.length ? 'Time ran out · 0 points' : '';
       h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div>${SESS.du ? DUEL.pickLine(SESS.du, q, perm) : ''}${WHY.box(id, (SESS.wy || {})[id])}<div class="expl" data-wyc${WHY.shut(id, (SESS.wy || {})[id]) ? ' hidden' : ''}>
-        ${TRAP.note(q, perm)}
+        ${SIGN.note(q)}${TRAP.note(q, perm)}
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
@@ -2458,7 +2462,7 @@ const EFM2 = (() => {
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
     // diagrams labelled, look-alikes, virtual patients, pictures described, starred chapters and cards, my own cards, my CC marks, mistakes reported (and the ones the owner has done): entry by entry, the one changed last wins
-    for (const f of ['lab', 'mix', 'vp', 'fav', 'mc', 'cc', 'pic', 'rp', 'rpd']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    for (const f of ['lab', 'mix', 'sg', 'vp', 'fav', 'mc', 'cc', 'pic', 'rp', 'rpd']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
     // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
@@ -2480,7 +2484,7 @@ const EFM2 = (() => {
     if (Array.isArray(o.ex)) o.ex = o.ex.filter(e => e && (e.t || 0) >= r0);
     if (Array.isArray(o.log)) o.log = o.log.filter(x => Array.isArray(x) && x[0] >= r0);
     if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
-    for (const f of ['lab', 'mix', 'vp']) if (o[f] && typeof o[f] === 'object') for (const [k, r] of Object.entries(o[f])) if (!r || (r.t || 0) < r0) delete o[f][k];
+    for (const f of ['lab', 'mix', 'sg', 'vp']) if (o[f] && typeof o[f] === 'object') for (const [k, r] of Object.entries(o[f])) if (!r || (r.t || 0) < r0) delete o[f][k];
     if (o.pic && typeof o.pic === 'object') for (const [k, r] of Object.entries(o.pic)) if (!r || (r.t || 0) < r0) delete o.pic[k];
     if (o.du && typeof o.du === 'object') for (const [k, r] of Object.entries(o.du)) if (!r || (r.t || 0) < r0) delete o.du[k];
     if (o.qf && typeof o.qf === 'object') QUICK.drop(o.qf, r0);
@@ -3613,6 +3617,7 @@ service cloud.firestore {
       else if (a === 'quick') QUICK.view(b, c && decodeURIComponent(c));
       else if (a === 'weak') WEAK.view(b, c && decodeURIComponent(c));
       else if (a === 'mix') CONF.view(b, c && decodeURIComponent(c));
+      else if (a === 'signs') SIGN.view(b, c && decodeURIComponent(c));
       else if (a === 'traps') TRAP.view(b, c && decodeURIComponent(c));
       else if (a === 'patient') PAT.view(b);
       else if (a === 'photos') picView(b);
@@ -3707,6 +3712,7 @@ service cloud.firestore {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
     TRAP.init({ S: () => S, esc, tc, toast, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, C_S3, q: id => QBY[id], needMod, startSession });
+    SIGN.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     QUICK.init({ deck: (m, s, c) => chDecks(m, s, c)[0], slide: openSlide, S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     WEAK.init({ S: () => S, save, esc, tc, MODS, DATA, LOAD, crumbs, setNav, modMeta, subLink, daysLeft, dayKey: t => dayKey(t), fmtDay, fmtDM, isDue, strength, toast, points, record, chSums, sumCh, loadSum, needMod,
@@ -3716,7 +3722,7 @@ service cloud.firestore {
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
     HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
       markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
-    TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
+    TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true), reports: FLAG.out, readReports: FLAG.read });
