@@ -35,7 +35,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   console.log('  17 Dec plan:', h1, '|', r1.map(r => r.mod + ' ' + r.code + ' ' + r.n).join(', '));
   const tot1 = +/(\d+) questions/.exec(h1)[1];
   check('17 Dec: Today card on the Progress page', r1.length >= 3 && tot1 > 0 && /questions in \d+ chapter/.test(h1), h1);
-  check('17 Dec: the 5 modules with an exam ahead get a share', new Set(r1.map(r => r.mod)).size === 5, [...new Set(r1.map(r => r.mod))].join(', '));
+  check('17 Dec: the 6 modules with an exam ahead get a share (History too: real questions since 25 Dec)', new Set(r1.map(r => r.mod)).size === 6, [...new Set(r1.map(r => r.mod))].join(', '));
   check('17 Dec: the total is the sum of the rows', tot1 === r1.reduce((a, r) => a + +/(\d+) q/.exec(r.n)[1], 0));
   const allNeeds = await pc.evaluate(() => EFM2._t.needs());
   check('no chapter of a former prof (Semiology RX, CX, OLD; Physiology X0)', !allNeeds.some(x => ['sem1/OLD', 'sem1/RX', 'sem1/CX', 'phy2/X0'].includes(x.m + '/' + x.c)) && allNeeds.length > 100, allNeeds.length);

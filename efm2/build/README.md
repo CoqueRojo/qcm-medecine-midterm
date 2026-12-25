@@ -44,7 +44,7 @@ Key status: `off` = official key, `sl` = no official key (answer from the slides
 
 # History and Art of Medicine (lot 4, December 2026)
 
-Pr M. Fourtassi gives two booklets, not slides, and no past paper of hers has been found, so the module has summaries and AI questions only.
+Pr M. Fourtassi gives two booklets, not slides, so most of the module is summaries and AI questions. The only real paper found is the midterm 2025-26, written down by students: 15 questions on the History part (`mid25.py`, below), none on Art and Medicine.
 - `hist_build.py` (run from `efm2/`): writes `data/hist.js` (subs `his` and `art`, chapters with their booklet pages) and adds `hist-his` / `hist-art` to `sum/ready.js`. With the two PDFs as arguments it also renders the pages to `slides/hist-book/` and `slides/hist-art/` (WebP) and adds the two decks to `slides/decks.js` with `nd:1` (no Drive link) and `u:'Page'` (the viewer says "Page N / n").
 - Summaries: `summaries/rewrite/rw/hist-*.txt` start with a `@meta {json}` line (no older summary to keep fields from), then `rwbuild.py` as usual; `src.pages` gives the booklet pages, written in the lists by `srcmap.py`.
 - AI questions: `ai/hist-his.txt`, `ai/hist-art.txt` (`STYLE from the booklet`, `S:` = booklet pages) → `python3 ai_build.py hist`.
@@ -107,6 +107,17 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 - A missed question comes back a few questions later in the round, then after 1, 3, 7, 14 and 30 days.
 - Test: `build/tests/quick.js`.
 
+## The professor's traps (25 Dec 2026)
+
+`#/traps[/<module>[/<part>]]`, `traps.js` + `traps.css` (classes `tp-`). For each professor: how the questions are written (counted), the topics that come back (counted), the tricky wordings with the real options that carried them, and a series of 10 questions. The line "The trap" also shows in the correction of these questions, everywhere on the site.
+
+- Sources written by hand: `build/traps/<module>.txt` → `node build/traps/build.js` → `traps/<module>.js` + `traps/index.js`. Evidence = real questions of that professor only (`@papers`: the beginnings of the allowed sources). Where nothing was found, `@note` says so; nothing is guessed.
+- Format: `@part key`, `@subs` (parts of the site, if not the key), `@who`, `@papers a|b`, `@note`; `= topic | chapter | question ids | what to know`; `# trap`, `> how it works`, `x id "piece of the wrong option" | the truth` (`n` instead of `x` when the question asks for the false answer), `! how to avoid it`, `~ chapters : words` (only to look for AI questions), `a ids` (AI questions on the same trap, chosen by hand after `build.js --ai <part>`).
+- The builder stops when an example is not in the papers, is a right option, or belongs to a chapter that is not on the final; the counts are never written by hand.
+- No progress of its own: it reads `S.q`. Test: `build/tests/traps.js`.
+
+`build/mid25.py` → `data/mid25.js`: 25 real questions of the midterm 2025-26 added on 25 Dec 2026 (15 History, 10 Endocrine), no official key, answers checked on the booklet and the slides.
+
 ## Essentials (25 Dec 2026)
 
 SAM asked for a button that keeps, in a chapter summary, only the sentences that come up in the exam. "Full chapter | Essentials" under the title; the choice stays on the device (`localStorage efm2-ess`). Essentials shows the kept lines and the test, nothing else.
@@ -124,6 +135,15 @@ SAM asked for a button that keeps, in a chapter summary, only the sentences that
 - One question in five is a right answer that fades (`isDue`). Half of the round comes from the module chosen under "Most questions from" (`S.wf`; Semiology on SAM's own calendar), then the next exam; the day before an exam, only that exam. Chapters off the exam and modules already sat are left out.
 - After a mistake, the lines of the summary on that idea show in place. "Same idea" (`near`) and "lines of the summary" (`passage`) have no data file: they are found by the words two texts share, rare words counting more, so new questions and summaries work at once. Limits set on samples read by eye: `NEAR` .34, and `SURE` 1 for the lines, which must hold the right answer (under it, only a link to the summary: a wrong passage would mislead).
 - An answer counts for its question everywhere (`record`, `QUICK.mark`). Progress: `S.wp`, `S.wk` (the round of the day, goes on on another device), format at the top of `weak.js`. Test: `tests/weak.js`.
+
+# Hint and "Why?" on the questions (25 Dec 2026)
+
+`why.js` + `why.css` (classes `wy`). Before the answer, the button "Hint" (key H) shows how to reason, never the answer. After the answer, where there is a real mechanism, a question "Why …?" with its answer hidden: SAM says it out loud, then "Show the answer" (key W) opens it with the correction. "Say it out loud first" in the Options of a QCM turns the hiding off (localStorage `efm2-why`). Not in the exams (Evalbox or free order), nor in the duels and Quick fire; My weak points has both.
+
+- Texts: `build/why/<module>-<part>.txt`, one line per question: `id | hint`, or `id | hint | why question | why answer`. `python3 build/why_build.py` checks them and writes `data/why-<module>.js`, loaded with the module (`EXTRA`, app.js).
+- **A new question needs its line**: `python3 build/why_build.py --missing` lists the parts with a hole and stops with an error; `--list <module>-<part>` prints the questions without a hint. A question without a line works, only without the button.
+- Rules checked: no right option copied word for word in the hint, no option letter, 230 characters for a hint, 330 for an answer. When a key is disputed, the hint follows the key of the site.
+- Test: `build/tests/why.js`.
 
 # Options that do not give the answer away (23 Dec 2026)
 
