@@ -1,0 +1,127 @@
+@part vf
+@who Pr A. Haoudar
+@papers Exam Jan 2023|Midterm Oct 2023|Midterm 2025-26
+@note Only the exam of January 2023 has an official key. No real question was found on the endocrine chapter (F) and on the immune system (H): nothing is guessed for them.
+= Intracranial pressure: signs and causes | A | vfem01 vfem04 vfmid04 vfmid05 vfmt06 vfmt07 | High ICP: headache, vomiting, papilloedema, high blood pressure with slow heart.
+= Cerebral perfusion pressure | A | vfmid02 vfmid03 vfmt04 vfmt15 | CPP = MAP - ICP. Autoregulation from 60 to 160 mmHg.
+= Monro-Kellie doctrine | A | vfmid01 vfmt08 | The total volume is fixed: one part goes up, another must go down.
+= Lowering the ICP | A | vfem05 vfmid06 | Mannitol, head up, coma, acetazolamide.
+= Shock | B | vfmt03 vfmt05 vfmt09 vfmt10 vfmt12 vfem26 | Which type, which mechanism, which signs.
+= Prerenal, intrinsic, postrenal AKI | G | vfem07 vfem08 vfmid07 vfmid08 | Before, inside, after the kidney.
+= Paracetamol poisoning | E | vfem11 vfem12 vfem14 vfem15 vfem16 vfem18 | Doses, stages, NAPQI, N-acetylcysteine.
+= Compliance, resistance, spirometry | C | vfmt01 vfmt11 vfmt13 vfmt14 | Emphysema = soft lung, fibrosis = stiff lung.
+# The arrow turned the other way
+> Increases becomes decreases.
+x vfem01 "Cerebral perfusion pressure increases" | CPP = MAP - ICP. If ICP goes up, CPP goes DOWN.
+x vfmt11 "elastic recoil is high" | High compliance = soft lung = LOW recoil.
+x vfem27 "Hyperventilation leads to hypercapnia" | You blow CO2 out: HYPOcapnia.
+x vfmt05 "Polyuria" | In shock the kidney keeps the water: OLIGURIA.
+! Write the arrow yourself on paper before you read the options.
+~ A B C E G : increas|decreas|high|low|poly|hyper|hypo|reduc
+a aivfC-02 aivfA-03 vg021 vg146
+# A cause from the wrong box
+> Prerenal, intrinsic, postrenal; cardiogenic, obstructive, distributive: the cause is real, but in another box.
+x vfmid07 "Lupus nephritis" | Inside the kidney: INTRINSIC.
+x vfem07 "Free circulating hemoglobin" | It is toxic for the tubules: INTRINSIC.
+x vfmt12 "Cardiac tamponade" | OBSTRUCTIVE shock: the heart is squeezed, not sick. ⚠ No key.
+x vfmt03 "acute blood loss" | HYPOVOLAEMIC shock, not septic.
+! Learn each class with its place: before, inside, after; empty, pump, pipe blocked, pipes too wide.
+~ G B : prerenal|intrinsic|postrenal|cardiogenic|obstructive|hypovol|septic|embol|tampon|nephritis|haemorrhag|anaphyl
+a aivfB-09 vg104 vg098 vg100
+# A treatment that does the contrary
+> In the list of treatments, one or two options make the brain swell.
+x vfem05 "Hypotonic fluids" | Water goes into the brain: more oedema.
+x vfem05 "Hypoventilation" | CO2 rises, vessels open, ICP rises. It is HYPERventilation that lowers it.
+x vfmid06 "Isotonic saline" | It does not pull water out. Mannitol and hypertonic saline do.
+! For each treatment, ask: does it take water, blood or CSF out of the skull?
+~ A G E B : fluid|saline|ventilat|mannitol|hypoton|isoton|vasodilat
+a aivfA-11 aivfA-14 vg049 vg041
+# A number one step away
+> The limit is moved: a dose, a stage, a zone.
+x vfem11 "10 g a day" | 4 g a day at most in an adult. 10 g is toxic.
+x vfem06 "for> 12h" | Less than 0.5 ml/kg/h for 6 to 12 h = stage 1. More than 12 h = stage 2.
+x vfmt15 "between 60 and 160 mmHg causes loss" | Between 60 and 160 autoregulation WORKS. It is lost outside.
+x vfmt10 "less than 1 s" | In shock the refill time is LONG, more than 3 seconds.
+! Make a list of limits: 60 and 160 mmHg, 0.5 ml/kg/h, 4 g, 3 seconds, stages 1, 2, 3.
+~ A G E B C : \d
+a vg014 vg087 vg085 aivfA-04
+# Remains constant, completely, only
+> Biology almost never stays constant and never depends on one thing only.
+x vfmid03 "CBF remains constant" | Outside the zone, the flow FOLLOWS the pressure.
+x vfmt14 "completely dependent" | On the length a little, on the RADIUS most of all.
+x vfmt13 "completely independent" | Surfactant raises the compliance.
+x vfem08 "only intraluminal" | Also in the wall, or outside (tumour, fibrosis).
+! Strong word = look for one exception.
+~ A B C E G : constant|completely|only|never|always|all |independent
+a aivfG-09 aivfG-06 vg136 vg129
+# True for the patient, but not the answer
+> The option is a sign or a risk of the same patient, but not of what is asked.
+x vfmid12 "Oliguria" | Oliguria alone is not a reason for dialysis. Pericarditis, potassium, fluid that resists are.
+x vfmt04 "SV" | SV and CO make the cardiac output. CPP uses MAP and ICP.
+x vfem14 "asymptomatic" | Stage I. Stage II has pain on the right side.
+! Read the last words of the question again just before you tick.
+~ A B E G : oliguria|stage|output|urine|asymptomatic|diabetes|pain
+a aivfB-01 aivfG-16 vg074
+
+@part fa
+@who Pr A. Haoudar
+@papers Exam Jan 2023|Resit 2023|Midterm 2025-26
+@note Only the exam of January 2023 has an official key. No real question was found on trauma (FA7).
+= Choking: partial or complete, what to do first | FA3 | fa08 fa09 fa10 fa11 fa12 fa13 fa14 | Can speak or cough = partial. Cannot = complete.
+= Acronyms | FA1 | fa34 fa35 fa45 fa03 fa31 fa32 | 3C, ABC, AVPU, COW, RICE.
+= Chest compressions | FA5 | fa19 fa20 fa21 fa25 fa27 | 100-120 per minute, 5 cm, 30 for 2, full recoil.
+= Airway: what blocks it, how to open it | FA2 | fa00 fa01 fa02 fa04 fa05 | Tongue = anatomical. Object = mechanical.
+= Stop a bleeding | FA4 | fa15 fa16 fa17 fa18 | Direct pressure first, tourniquet last, above the wound.
+= Who to call, and when | FA1 | fa36 fa40 fa41 fa42 fa44 fa22 fa23 | Yourself first. SAMU 141, civil protection 15.
+# One letter of the acronym
+> Three letters are right and one is replaced by a word that begins with the same letter.
+x fa34 "Check, Call, Circulate" | Check, Call, CARE.
+x fa35 "Airway, Breathing, Canal" | CIRCULATION.
+x fa45 "A for Airway" | In AVPU, A = ALERT. Airway is in ABC.
+x fa31 "C for Condition" | In RICE, C = COMPRESSION.
+x fa32 "E for Evaluation" | E = ELEVATE.
+! Say the acronym aloud before you read the options, one word per letter.
+~ FA1 FA2 FA8 FA7 : ^\w for |check|alert|circulat|cold|compress|airway
+a aivfFA1-04 aivfFA1-05 finvfFA1-03
+# Partial or complete choking
+> One word changes the whole question. In a partial choking the air still goes through.
+x fa09 "Forceful or weak coughing" | If the victim coughs, it is PARTIAL.
+x fa12 "Give 5 back blows" | Partial: let them cough. Back blows are for a complete choking.
+x fa13 "Encourage cough" | Complete: the victim cannot cough any more.
+! Can they speak or cough? Yes = partial = encourage. No = complete = 5 back blows, then 5 thrusts.
+~ FA3 : cough|speak|back blow|thrust|partial|complete
+a aivfFA3-03 finvfFA3-01 finvfFA3-02 aivfFA3-07 aivfFA3-08
+# Right number, wrong unit or wrong order
+> The figure is right, but per second instead of per minute, or the two numbers of the ratio change places.
+x fa20 "100–120 compressions/s" | Per MINUTE.
+x fa19 "between 80 and 100" | 100 to 120.
+x fa25 "2 compressions / 30" | 30 compressions, then 2 breaths.
+x fa24 "5%" | 10 % less chance for each minute lost.
+! Read the unit after the number. Always.
+~ FA5 FA6 FA3 FA4 FA8 : \d
+a aivfFA5-05 aivfFA6-01 finvfFA5-02 aivfFA5-04
+# The right gestures, in the wrong order
+> All the steps are true. Only the first one is asked.
+x fa11 "Perform 5 abdominal thrusts" | True, but AFTER the 5 back blows.
+x fa22 "Call EMS, defibrillation, CPR" | CPR comes before the shock: the machine is not there yet.
+x fa23 "Start CPR with 30" | Alone with an adult: call first. For a child: care first.
+x fa36 "First aider, bystander, casualty" | On the slide, the casualty comes before the bystander.
+! If you see first, order or sequence, write 1, 2, 3 before you look.
+~ FA1 FA2 FA3 FA4 FA5 FA6 FA7 : first|then|before|after
+a finvfFA4-01 finvfFA1-01 finvfFA6-02 aivfFA5-06
+# A gesture for the doctor, not for you
+> Tubes and drugs are placed among the gestures of a first aider.
+x fa29 "Endotracheal tube" | For a trained team, not for first aid.
+x fa43 "Chest tube" | You look for a first aid kit and a defibrillator.
+x fa33 "Give definitive treatment" | First aid keeps the person alive until the treatment.
+! Would you do it in the street with your hands? If not, it is wrong.
+~ FA1 FA2 FA4 FA5 FA6 FA7 FA8 : tube|drug|inject|surg|definitive|medic|intuba|remove
+a aivfFA1-01
+# Conscious or not, breathing or not
+> Four options mix two yes/no words. Only one line fits.
+x fa07 "unconscious casualties who are not breathing" | Not breathing = CPR. The recovery position is for unconscious AND breathing.
+x fa21 "Interrupt the chest compressions" | Never stop, except for the shock and the breaths.
+x fa30 "Asystole" | A flat line is not shocked. VF and pulseless VT are.
+! Two questions in order: do they answer? do they breathe? The gesture follows.
+~ FA1 FA2 FA5 FA6 FA3 : conscious|breathing|shock|asystole|pulse|recovery
+a finvfFA2-01 finvfFA6-01 aivfFA6-04 aivfFA5-07
