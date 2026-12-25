@@ -1,0 +1,46 @@
+@part his
+@who Pr M. Fourtassi
+@papers Midterm 2025-26
+@note One paper only: 15 questions of the midterm 2025-26, written down by students, without a key and without the name of the teacher. They follow Pr Fourtassi's booklet. Always ONE right option. Nothing was found on epidemics (H5), medical technology (H6), surgery (H7) and on Art and Medicine.
+= Physiology: one person, one idea | H2 | hm02 hm08 hm12 hm15 hm05 | Harvey, Descartes, Claude Bernard.
+= Anatomy through the ages | H1 | hm07 hm10 hm13 hm14 | Greece, Renaissance, bedside, body donation.
+= Drugs: how they were found | H4 | hm04 hm09 hm11 | Trial and error, alchemy, magic bullet.
+= Pathology: words and causes | H3 | hm01 hm03 hm06 | Suffering, humours, then molecules.
+# The idea of another great man
+> The four options are all real names or real ideas of the booklet. Only one belongs to the person asked.
+x hm15 "Mind and body dualism" | Descartes. Claude Bernard = milieu intérieur, homeostasis.
+x hm07 "Descartes and Mayow" | Physiology, 17th century. Anatomy and art = Leonardo and Vesalius.
+x hm12 "Blood is produced in the liver" | It is GALEN's idea, the one Harvey destroys.
+! One card per person: name, century, one idea in three words.
+~ H1 H2 H3 H4 H5 H6 H7 : descartes|harvey|galen|bernard|vesal|pasteur|virchow|laennec|hippocr
+a finhistH2-01 aihistH1-09 aihistH1-12 aihistH2-17
+# The right fact, in the wrong century
+> The option is true in the history of medicine, but much later or much earlier.
+x hm01 "Bacterial infection" | 19th century. Hippocrates = the four humours.
+x hm04 "controlled clinical trials" | 18th to 20th century. Antiquity = observation, trial and error.
+x hm09 "randomised trials" | 20th century. In the 15th century it is alchemy.
+x hm03 "Cellular pathology" | Virchow, 19th century. DNA (1953) opens MOLECULAR pathology.
+! Put the date of the question on a line: Antiquity, Renaissance, 19th, 20th century. Remove what is on the other side.
+~ H1 H2 H3 H4 H5 H6 H7 : century|germ|antibiot|trial|DNA|microscop|humour|genetic
+a aihistH4-02 finhistH2-03 finhistH4-01 finhistH6-03 aihistH3-17
+# Two Greek roots
+> Pathology, physiology, anatomy: the options give the meaning of the neighbour.
+x hm06 "Study of nature" | Physis = nature = PHYSIOLOGY. Pathos = suffering.
+x hm08 "How can we heal?" | That is pharmacology. Physiology asks "What is life?".
+! Anatome = to cut, physis = nature, pathos = suffering, pharmakon = remedy and poison.
+~ H0 H1 H2 H3 H4 : greek|study of|word|means|pathos|physis
+a aihistH3-08 aihistH4-05
+# Greece or Egypt, sculpture or embalming
+> Two civilisations, two ways to know the body.
+x hm10 "Embalming rituals" | Egypt. In Greece: animals and sculpture.
+x hm10 "Human autopsies" | Human dissection was forbidden.
+! Egypt = the inside, for religion. Greece = the outside, for beauty.
+~ H1 H2 H4 : egypt|greek|greece|embalm|sculpt|dissect|rome
+a aihistH1-04 aihistH1-03
+# NOT in the question
+> One question asks what was NOT true. The three others are facts of the booklet.
+x hm14 "Legal use of unclaimed bodies" | It is TRUE (British Anatomy Act, 1832), so it is not the answer.
+x hm14 "corpse preservation" | True too.
+! Circle NOT. Tick T or F for each option before you choose.
+~ H1 H4 H5 H7 : \bnot\b|public|legal|bod(y|ies)|donat
+a aihistH1-17 aihistH7-03

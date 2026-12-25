@@ -1,0 +1,55 @@
+/* EFM2 · "The professor's traps" (traps.js). Every class starts with tp- ; the tabs are those of confuse.css (cf-subs) */
+.tp-b{display:flex;flex-wrap:wrap;align-items:center;gap:8px 13px;margin:13px 0 0}
+.tp-b>span{color:var(--muted);font-size:14.5px;font-variant-numeric:tabular-nums}
+.tp-note{margin:0 0 21px;padding:8px 13px;border-radius:var(--r1);background:var(--warntint);font-size:15px;line-height:1.45;max-width:860px}
+/* the list of the professors */
+.tp-i,.tp-l,.tp-x{list-style:none;margin:0;padding:0}
+.tp-i{display:grid;gap:8px;margin:0 0 21px}
+.tp-i a{display:flex;align-items:center;justify-content:space-between;gap:13px;min-height:55px;padding:8px 13px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--cc);border-radius:var(--r2);color:var(--ink);text-decoration:none}
+.tp-i a:hover{border-color:var(--cc)}
+.tp-i b,.tp-i small{display:block}.tp-i small{color:var(--muted);font-size:14px;font-weight:400}
+.tp-i .n{text-align:right;font-weight:700;white-space:nowrap}
+/* how the questions are written */
+.tp-w{display:grid;gap:13px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tp-w>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:13px}
+.tp-w b{display:block;font-size:16.5px;line-height:1.3}
+.tp-w p{margin:5px 0 0;color:var(--muted);font-size:14.5px;line-height:1.45}
+.tp-bar{display:flex;gap:2px;height:13px;margin:8px 0;border-radius:5px;overflow:hidden}
+.tp-r p{display:flex;flex-wrap:wrap;gap:3px 13px;margin:0}
+.tp-r span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.tp-r span i{width:10px;height:10px;border-radius:3px}
+.tp-r .r1{background:color-mix(in srgb,var(--cc) 35%,var(--card))}.tp-r .r2{background:color-mix(in srgb,var(--cc) 65%,var(--card))}.tp-r .r3{background:var(--cc)}.tp-r .r4{background:var(--muted)}
+/* the topics */
+.tp-l{background:var(--card);border:1px solid var(--line);border-radius:var(--r3);box-shadow:var(--sh2);overflow:hidden}
+.tp-l li{display:grid;grid-template-columns:55px minmax(0,1fr) auto;align-items:start;gap:13px;padding:13px}
+.tp-l li+li{border-top:1px solid var(--line)}
+.tp-l .code{justify-self:start}
+.tp-l a{font-weight:700;color:var(--ink);text-decoration:none}.tp-l a:hover{text-decoration:underline}
+.tp-l small{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
+.tp-l .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* the traps */
+.tp-g{display:grid;gap:21px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.tp-c{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--cc);border-radius:var(--r3);box-shadow:var(--sh2);padding:21px;min-width:0}
+.tp-c h3{display:flex;gap:8px;margin:0 0 8px;font-size:19px;line-height:1.3}
+.tp-k{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--cc) 16%,var(--card));font-size:14.5px;font-weight:800}
+.tp-h{margin:0 0 13px;line-height:1.5}
+.tp-x{display:grid;gap:8px}
+.tp-x li{padding:13px;border-radius:var(--r1);background:var(--card2);border:1px solid var(--line)}
+.tp-x p{margin:0;line-height:1.45}
+.tp-q{color:var(--muted);font-size:14.5px}
+.tp-x .tp-o{display:flex;gap:8px;margin:5px 0;font-weight:650}
+.tp-o .x{color:var(--bad);font-weight:800}
+.tp-t em{font-style:normal;font-weight:650}
+.tp-x .tp-s{margin:5px 0 0;color:var(--muted);font-size:13.5px}
+.tp-c details{margin:8px 0 0}
+.tp-c summary{min-height:44px;display:flex;align-items:center;gap:5px;cursor:pointer;color:var(--pri);font-weight:650;list-style:none}
+.tp-c summary::-webkit-details-marker{display:none}
+.tp-c summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.tp-c details[open] summary::after{transform:rotate(225deg)}
+.tp-tip{margin:13px 0 0;padding:8px 13px;border-radius:var(--r1);background:var(--oktint);line-height:1.5}
+.tp-tip b{display:block}
+/* the line in a correction */
+.tp-n{margin:0 0 13px;padding:8px 13px;border-radius:var(--r1);background:var(--warntint);line-height:1.45}
+.tp-n b,.tp-n span{display:block}
+@media(max-width:900px){.tp-g,.tp-w{grid-template-columns:minmax(0,1fr)}.tp-g{gap:13px}}
+@media(max-width:600px){.tp-c{padding:13px}.tp-l li{grid-template-columns:minmax(0,1fr) auto;gap:5px 13px}.tp-l .code{grid-column:1/-1}}
