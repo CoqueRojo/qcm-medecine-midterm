@@ -458,3 +458,15 @@ body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
 .chg.no button{border-style:dashed;background:transparent}
 .chg.no button b{color:var(--muted)}
 .offl{margin:21px 0 0}
+
+/* ---------- small phones (25 Dec 2026): nothing cut at the right edge ---------- */
+/* the 14 days of the goal share the width of their card */
+.dg-d i{flex:0 1 14px;width:auto;min-width:0;height:auto;aspect-ratio:1}
+.mp-t{min-width:0}
+@media (max-width:350px){
+  .mp-h .ves{width:55px;height:55px;border-radius:21px}
+  .mp-h h1{font-size:23px}
+  .sk a{width:15px}.sk a span{font-size:8px}
+  .lbx-ft{gap:5px}.lbx-ft .btn{padding:8px 13px}
+  .lbx-md button{padding:5px 8px;font-size:13px}
+}
