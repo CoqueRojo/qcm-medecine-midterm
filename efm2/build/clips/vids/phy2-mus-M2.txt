@@ -1,33 +1,90 @@
 !title: How a muscle pulls
 !sub: Physiology 2 · Muscle
 !ac: #be123c
+!parts: The ropes slide | The switch | The cycle | The two jobs of ATP | Force without movement | The best length | In the gym | At the exam
 @open ef/sum/img/mus/m_xb.jpg c=.268,.018,.532,.222
 You close your hand. Inside, millions of small heads pull on small ropes. >> T You close your hand
 They catch, they pull, they let go. Again, and again. >> T Millions of heads *catch, pull, let go*
 Who tells them to start? >> T TITLE
+@part 1
+Part one. The ropes slide.
 @fig ef/sum/img/mus/m_short.jpg c=.25,.07,.93,.293 cut w | The ropes slide: before
 Here, the muscle is relaxed. Look at the clear zone, in the middle. This is the {H zone|H zone}. >> F && O@"clear" .532,.115,.05,.025
 @fig ef/sum/img/mus/m_short.jpg c=.25,.716,.93,.985 cut w | The ropes slide: after
 Now it contracts. The thin filaments slide to the middle. >> F
 The {H zone|H zone} disappears. The {I band|I band} becomes smaller. >> F && O@"H zone" .564,.93,.05,.035 && O@"I band" .653,.945,.045,.045
 But the {A band|A band} does not change. Never. >> F && O@"A band" .774,.93,.09,.035
+@list | Who moves?
+So, be careful. The filaments do not shorten. They slide. >> x The *filaments* | same length, always
+The {Z lines|zed lines} come closer. So the sarcomere shortens. >> y The *sarcomere* | it shortens, Z lines closer
+And the springs, like titin and the tendon, are stretched first. Then the force arrives. >> + *Titin, tendon* | stretched first
+@part 2
+Part two. The switch.
 @fig ef/sum/img/mus/m_actmyo.jpg c=.1,.39,.522,.95 cut | The switch is calcium
 At rest, a small rope covers the actin. This is tropomyosin. It says, no entry. >> F && O@"tropomyosin" .24,.478,.09,.03 && N@"entry" *Tropomyosin* covers the sites
 Then calcium arrives. It binds to troponin, not to tropomyosin. >> F && O@"troponin" .43,.586,.06,.04 && N@"calcium" Calcium binds *troponin*
 Troponin moves the rope, and now the sites are open. >> F && O@"sites" .42,.8,.05,.05 && N@"open" The sites are *open*
+@flow | From the message to the pull
+Let's say it in order. The message goes down the tubule. >> + bolt: *Message* | T tubule
+The store opens. Calcium goes up, ten times. >> + salt;s=Ca: *Calcium* | × 10
+Troponin feels it, and moves the rope. >> + lock;open=1: *Troponin* | moves tropomyosin
+And the heads can pull. >> + muscle: *Pull* | heads on actin
+@part 3
+Part three. The cycle.
 @fig phy2-mus-M2-0 c=0,0,1,.89 cut w | The cycle of the heads
 The head binds the actin. >> F && H@"binds" ② cross
 It pulls. This is the power stroke. {ADP|A D P} and phosphate leave. >> F && H@"pulls" ③ power && H@"leave" ADP + Pi leave
 A new {ATP|A T P} comes, and the head lets go. >> F && H@"lets" ④ detach;ATP binds
 The {ATP|A T P} is cut, and the head is ready again. >> F && H@"cut" ⑤ re-cocking;ATP → ADP
 It turns, as long as there is calcium, and {ATP|A T P}. >> F && H@"turns" repeats;while Ca²⁺;+ ATP
-@fig ef/sum/img/mus/m_lt.jpg c=.29,.04,.67,.37 cut | The best length
-Too short, or too long, the muscle is weak. >> F && O@"short" .43,.112,.065,.025 && O@"long" .59,.112,.06,.025
-In the middle, the filaments overlap well. This is the maximum force. >> F && O@"middle" .515,.074,.15,.022 && N@"overlap" Best *overlap* = maximum force
+@big | Like rowing
+It is like a boat. Catch the water, pull, lift, go back. But thousands of rowers, and never all together. So the movement is smooth. >> T Catch, *pull*, let go, again | thousands of heads, never all together
+@part 4
+Part four. The two jobs of {ATP|A T P}.
+@vs One molecule, two jobs | muscle: At the head | pump: At the pump
+{ATP|A T P} has two jobs. One. At the head. It makes it let go, and gets it ready again. >> L@"let go" it *lets go* && L@"ready" it gets *ready* again
+Two. At the pump. It puts the calcium back in the store. So the muscle relaxes. >> R@"calcium" calcium *back* in the SR && R@"relaxes" the muscle *relaxes*
+@stage | And without ATP?
+And if there is no {ATP|A T P}? After death, for example. >> I b:battery;v=0 18,44,1.3 | no *ATP*
+The heads stay stuck on the actin. The body becomes hard. >> I m:muscle 50,44,1.4 | heads *stuck* && A b m
+This is rigor mortis. So {ATP|A T P} is needed to let go, not to catch. >> I l:lock 84,44,1.2 | *rigor* && A m l && t@"needed" 50,88,36 ATP = to *let go*, not to catch
+@part 5
+Part five. Force, without movement.
 @quiz
 You push a wall. It does not move. Do your muscles work? >> ? You push a *wall*. Do your muscles work?
 Yes. There is force, but no movement. This is an isometric contraction. >> = *Yes*: force, no shortening = isometric
-@recap
-Keep three things. The {A band|A band} never changes. The {H zone|H zone} and the {I band|I band} become smaller. >> +@"A band" *A* never changes, *H* and *I* shrink
-Calcium binds to troponin. >> + Calcium → *troponin*
-{ATP|A T P} is needed to let go. >> + ATP → the head *lets go*
+@table w=.3 | Three contractions | Name | The muscle | Example
+So, three names. Isotonic. The muscle shortens, and the weight moves. >> + *Isotonic* | shortens | lift 2 kg
+Isometric. The same length. The weight is too heavy. >> + *Isometric* | same length | 6 kg: too heavy
+Eccentric. The muscle works, but it becomes longer. You put the weight down, slowly. >> + *Eccentric* | gets longer | put it down slowly
+@part 6
+Part six. The best length.
+@fig ef/sum/img/mus/m_lt.jpg c=.29,.04,.67,.37 cut | The best length
+Too short, or too long, the muscle is weak. >> F && O@"short" .43,.112,.065,.025 && O@"long" .59,.112,.06,.025
+In the middle, the filaments overlap well. This is the maximum force. >> F && O@"middle" .515,.074,.15,.022 && N@"overlap" Best *overlap* = maximum force
+@part 7
+Part seven. In the gym.
+@table w=.36 | Which muscle, which grip? | Movement | Who works?
+Now, in the gym. The palm up. The biceps is the strongest. >> + *Palm up* | biceps + brachialis
+The palm down. The brachialis does the job. >> + *Palm down* | brachialis
+The thumb up, like with a hammer. Brachialis, and brachioradialis. >> + *Thumb up* | brachialis + brachioradialis
+And to hit the nail, you extend the elbow. The triceps. >> + *Hit the nail* | triceps
+@big | The one that never stops
+The brachialis bends the elbow. Always. In every grip. >> T The *brachialis* always bends the elbow | in every grip
+@part 8
+Last part. At the exam.
+@tf | True or false?
+The {A band|A band} becomes smaller. >> ? In contraction, the *A band* gets smaller
+False. It never changes. >> f False: only *H* and *I* get smaller
+Tropomyosin blocks the myosin. >> ? *Tropomyosin* blocks the myosin
+True. It covers the sites. >> v True: it covers the sites
+{ATP|A T P} is needed to catch the actin. >> ? ATP is needed to *catch* the actin
+False. To let go. >> f False: to *let go*
+You put a weight down slowly. Other muscles work. >> ? You put a weight down: *other* muscles work
+False. The same ones. Eccentric. >> f False: the *same* ones, eccentric
+@recap | Keep five things
+Keep five things. {A|A} never changes. {H|H} and {I|I} become smaller. >> +@"never" *A* never changes, *H* and *I* shrink
+Calcium goes on troponin. >> + Calcium → *troponin*
+{ATP|A T P}, to let go. >> + ATP → *let go*
+Isometric. Force, but no movement. >> + *Isometric* = force, no movement
+The best overlap gives the best force. >> + Best *overlap* = best force

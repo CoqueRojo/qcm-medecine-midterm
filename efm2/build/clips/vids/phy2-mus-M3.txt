@@ -1,31 +1,91 @@
 !title: From the nerve to the muscle
 !sub: Physiology 2 · Muscle
 !ac: #be123c
+!parts: One neuron, many fibres | The junction | One small bag | Inside the fibre | To relax | Diseases and poisons | Two other muscles | At the exam
 @open ef/sum/img/mus/m_mg.jpg c=0,.026,.86,.78
 In the morning, she is fine. In the evening, her eyes close, and she cannot chew. >> T In the morning, *fine*. In the evening, her eyes *close*
 Her muscles are normal. Her nerves are normal. >> T Muscles normal. Nerves *normal*.
 The problem is in the space between them. >> T TITLE
+@part 1
+Part one. One neuron, many fibres.
+@stage | The motor unit
+One motor neuron commands many fibres. >> I n:neuron 18,46,1.5 | *one* motor neuron
+It speaks, and they all contract together. This is a motor unit. >> I a:muscle 62,18,1 && I b:muscle 62,46,1 && I c:muscle 62,74,1 && A n a && A n b && A n c && t@"motor unit" 88,46,34 *motor unit*
+But one fibre listens to only one neuron. >> t@"only" 40,92,32 one fibre ← only *one* neuron
+@part 2
+Part two. The junction.
 @fig ef/sum/img/mus/m_mg.jpg c=0,.026,.86,.78 cut | The junction, step by step
 The message arrives in the nerve. Calcium doors open, and calcium enters. >> F && O@"doors" .18,.33,.06,.03 && N@"Calcium enters" 1. *Calcium* enters the nerve
 Calcium pushes out small bags of acetylcholine. >> F && O@"bags" .33,.22,.3,.07 && N@"acetylcholine" 2. *Acetylcholine* goes out
 It crosses the space, and opens the receptor on the muscle. Sodium enters. >> F && O@"receptor" .45,.605,.4,.03 && N@"Sodium" 3. The *receptor* opens, Na⁺ enters
 Then an enzyme cuts the acetylcholine. The message is finished. >> F && O@"enzyme" .45,.48,.35,.05 && N@"cuts" 4. *AChE* cuts it: finished
-@vs Two diseases of the junction | Myasthenia gravis | Lambert–Eaton
-Our patient has myasthenia gravis. Her body attacks the receptor, on the muscle side. >> L@"attacks" attacks the *ACh receptor* && L@"side" *muscle* side
-So we block the enzyme, and acetylcholine stays longer. >> L treat: block *AChE*
-In Lambert Eaton, the attack is on the calcium doors, on the nerve side. >> R@"calcium" attacks the *Ca²⁺ channels* && R@"nerve" *nerve* side
+@flow | Say it in order
+Again, fast. The electric message. Calcium enters the nerve. >> + bolt: *AP* | in the nerve && +@"Calcium" salt;s=Ca: *Ca²⁺ in* | nerve side
+Acetylcholine goes out. >> + dots: *ACh out* | in the space
+Sodium enters the muscle. The muscle has its message. >> + salt;s=Na: *Na⁺ in* | muscle side && +@"message" muscle: *New AP* | in the muscle
+@part 3
+Part three. One small bag.
+@bars mV 60 | How much does a bag do?
+One bag of acetylcholine makes a very small signal. Half a millivolt. >> + *1* bag | 0.5
+But the nerve sends one hundred bags. About fifty millivolts. It is always enough. >> + *100* bags | 50
+@list | About the receptor
+The receptor is a door. Two acetylcholines open it. >> + *2 ACh* open one door | nicotinic receptor
+We call this signal the end plate potential. The {EPP|E P P}. Then the message starts, just beside. >> + *EPP* | then the AP starts beside
+And the enzyme always works the same. For a longer contraction, the nerve must send more. >> + *AChE* is not controlled | longer contraction = more ACh
+@part 4
+Part four. Inside the fibre.
 @fig phy2-mus-M3-0 c=0,0,1,.83 cut w | From the message to the calcium
 Now the message runs on the muscle, and goes down the {T tubule|tee tubule}. >> F && H@"tubule" T tubule;AP arrives
 There, a sensor feels it. The {DHP receptor|D H P receptor}. >> F && H@"D H P" DHP receptor
 It pulls the door of the calcium store. The ryanodine receptor. In skeletal muscle, they touch each other. >> F && H@"ryanodine" RyR && H@"store" Ca²⁺ store
 Calcium goes out, and binds to troponin. The muscle contracts. >> F && H@"out" Ca²⁺ out && H@"troponin" troponin
 To relax, a pump puts the calcium back. {SERCA|sur ka}. >> F && H@"pump" SERCA pumps;(ATP)
-@big | Smooth muscle has another key
-No troponin here. Calcium binds to calmodulin, and wakes up an enzyme, {MLCK|M L C K}. >> T@"troponin" Smooth muscle: *no troponin* && T@"calmodulin" Calcium + *calmodulin* → MLCK
+@part 5
+Part five. To relax.
+@list num | How does it stop?
+How does the muscle stop? One. The enzyme cuts the acetylcholine. >> + *AChE* cuts the ACh
+Two. The pump takes the calcium back. >> + *SERCA* takes the calcium back
+Three. The rope covers the sites again. >> + The sites are *covered* again
+Four. The muscle goes back to its length. Alone. >> + Back to its *length* | passive
+@stage | A strange thing: tetany
+Now, a strange thing. The calcium of the blood falls. Do the muscles become weak? >> I c:tube;f=.3 16,42,1.2 | blood *Ca²⁺* low
+No! They contract, alone. Because on the membrane, low calcium opens the sodium doors. >> I d:channel;open=1 48,42,1.3 | *Na⁺* doors open && A c d
+The message starts alone, and the muscles cramp. Tetany. And the calcium for the contraction comes from the store. Not from the blood. >> I m:hand 82,42,1.2 | *tetany* && A d m && t@"store" 50,88,34 contraction uses the calcium of the *store*
+@part 6
+Part six. Diseases, and poisons.
+@vs Two diseases of the junction | Myasthenia gravis | Lambert–Eaton
+Our patient has myasthenia gravis. Her body attacks the receptor, on the muscle side. >> L@"attacks" attacks the *ACh receptor* && L@"side" *muscle* side
+So we block the enzyme, and acetylcholine stays longer. >> L treat: block *AChE*
+In Lambert Eaton, the attack is on the calcium doors, on the nerve side. >> R@"calcium" attacks the *Ca²⁺ channels* && R@"nerve" *nerve* side
+@table w=.34 | Poisons and drugs | Name | What does it do?
+Now, the poisons. Botulinum. The bags cannot open. No message. >> + *Botulinum* | the bags cannot open
+Curare sits on the receptor, and does nothing. The muscle is soft. >> + *Curare* | blocks the receptor
+Succinylcholine opens the receptor, and stays. The muscle is soft too. >> + *Succinylcholine* | opens it, and stays
+And sarin, or insecticides, stop the enzyme. Too much acetylcholine. >> + *Sarin*, insecticides | block AChE: too much ACh
+@part 7
+Part seven. Two other muscles.
+@table w=.2 | Three keys for the store | | Skeletal | Cardiac | Smooth
+In skeletal muscle, the two doors touch. It is very fast. >> + *Key* | DHP *touches* RyR | Ca²⁺ opens Ca²⁺ | calmodulin → MLCK
+In the heart, a little calcium enters, and it opens the store. Calcium, for calcium. >> F
+In smooth muscle, calmodulin wakes up an enzyme. It is slow, but it can last. >> + *Speed* | fast | middle | slow, lasts long
+And who gives the rhythm? The heart has a pacemaker. It always arrives at the threshold. Smooth muscle has slow waves. Not always. >> + *Rhythm* | none | pacemaker | slow waves
 @quiz
 Acetylcholine opens the calcium store of the muscle. True, or false? >> ? Acetylcholine opens the *calcium store*. True?
 False. It only acts at the end plate. The electric message does the rest. >> = *False*: it acts only at the end plate
-@recap
-Keep three things. In the nerve, calcium enters, and acetylcholine goes out. >> +@"nerve" Nerve: *calcium in*, acetylcholine out
-In the muscle, the {DHP|D H P} receptor opens the ryanodine receptor. >> + Muscle: *DHP receptor* → *ryanodine receptor*
-Myasthenia, the receptor. Lambert Eaton, the calcium channel. >> + Myasthenia: *receptor*. Lambert–Eaton: *Ca²⁺ channel*
+@part 8
+Last part. At the exam.
+@tf | True or false?
+You shock a fibre in the middle. The message goes to both sides. >> ? A shock in the *middle* of a fibre goes both ways
+True. The professor asked it. >> v True: in all directions
+Myasthenia attacks the nerve side. >> ? *Myasthenia* attacks the nerve side
+False. The receptor, on the muscle. >> f False: the receptor, *muscle* side
+In smooth muscle, calcium binds to troponin. >> ? *Smooth* muscle: calcium binds troponin
+False. Calmodulin. >> f False: *calmodulin*
+Curare opens the receptor. >> ? *Curare* opens the receptor
+False. It blocks it. Succinylcholine opens it. >> f False: it *blocks* it
+@recap | Keep five things
+Keep five things. In the nerve, calcium enters, and acetylcholine goes out. >> +@"nerve" Nerve: *Ca²⁺ in*, ACh out
+In the muscle, the {DHP|D H P} receptor opens the ryanodine receptor. >> + Muscle: *DHP* → *RyR* → Ca²⁺
+{SERCA|sur ka} takes the calcium back. >> + *SERCA*: calcium back, relax
+Myasthenia, the receptor. Lambert Eaton, the calcium doors. >> + Myasthenia: *receptor*. Lambert–Eaton: *Ca²⁺ channel*
+Low calcium in the blood. Tetany. >> + Low blood calcium = *tetany*

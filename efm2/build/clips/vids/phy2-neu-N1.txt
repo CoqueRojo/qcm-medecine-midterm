@@ -1,10 +1,38 @@
 !title: The big map of the nervous system
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: Office and cables | The brain and the cord | The river | The organs | The orders | What the skin feels | Pain | At the exam
 @open ef/sum/img/neu/n1_hydro.jpg c=0,0,1,1
 A small baby. The head is too big. >> T A small baby. The *head* is too big.
 In the brain, there is a river. And something blocks it. >> T In the brain, a river is *blocked*
 Let's follow this river, and then the wires. >> T TITLE
+@part 1
+Part one. The office, and the cables.
+@stage | A company
+Think of a company. The brain and the spinal cord are the head office. The {CNS|C N S}. >> I b:brain 50,38,1.5 | *CNS*: brain + cord
+The nerves are the cables. The {PNS|P N S}. >> t@"cables" 50,86,34 *PNS*: nerves + ganglia
+Reports arrive. This is afferent. {A|A,} like arriving. >> I h:hand 14,38,1.2 | *A*fferent = *A*rriving && A@"Reports" h b
+Orders leave. This is efferent. E, like exit. >> I m:muscle 86,38,1.2 | *E*fferent = *E*xit && A@"Orders" b m
+@table w=.3 | Three kinds of orders | System | For what?
+Three kinds of orders. Somatic. The muscles that you control. >> + *Somatic* | skeletal muscles, you control
+Autonomic. The heart, the glands. You do not control. >> + *Autonomic* | heart, smooth muscle, glands
+And enteric. The brain of the gut. >> + *Enteric* | "the brain of the *gut*"
+@part 2
+Part two. The brain, and the cord.
+@list | Three borders of the brain
+The brain has hills, and valleys. A hill is a gyrus. A valley is a sulcus. >> + *Gyrus* = hill | *sulcus* = valley
+The central sulcus. Frontal in front, parietal behind. >> + *Central* sulcus | frontal / parietal
+The lateral fissure. The temporal lobe is below. >> + *Lateral* fissure | temporal, below
+@stage | The cord: in by the back, out by the front
+In the cord, the grey part is inside, like a butterfly. These are the cell bodies. >> I c:cord 50,42,1.9 && t@"cell" 50,86,34 grey, inside: *cell bodies* · white, outside: *axons*
+Sensation comes in by the back. The dorsal root. Its cell body is outside, in a ganglion. >> I h:hand 14,24,1 | sensation && A h c && t@"dorsal" 20,58,32 *dorsal* root: in
+The order goes out by the front. The ventral root. >> I m:muscle 86,26,1 | order && A c m && t@"ventral" 84,58,32 *ventral* root: out
+@part 3
+Part three. The river.
+@list num | Three coats
+Three coats protect the brain. Dura, the hard one. >> + *Dura* | the hard one, outside
+Arachnoid, like a spider. The river is under this one. >> + *Arachnoid* | like a spider: the river is under it
+And pia, the soft one. It sticks to the brain. >> + *Pia* | the soft one, stuck to the brain
 @fig ef/sum/img/neu/n1_csf.jpg c=.505,.17,1,.985 cut | The river: CSF
 It is born in the choroid plexus. >> F && O@"choroid" .701,.322,.08,.045 && N@"born" Born: *choroid plexus*
 It goes down, from one ventricle to the next. Then it goes around the brain, under the arachnoid. >> F && O@"ventricle" .705,.56,.09,.17 && O@"around" .72,.792,.1,.045 && N@"around" Ventricles → *subarachnoid space*
@@ -13,22 +41,65 @@ If the way is blocked, the water stays. The head grows. This is hydrocephalus. >
 @list | What is this water for?
 It protects the brain. It makes it float. One thousand four hundred grams become fifty. >> +@"protects" *Protects* && +@"float" Makes it *float* | 1,400 g → 50 g
 It takes the waste away, and it carries hormones. >> +@"waste" Clears the *waste* && +@"hormones" Carries *hormones*
+@part 4
+Part four. The nerves of the organs.
 @fig phy2-neu-N1a-0 w | The wires that you do not control
 For a muscle that you move, one neuron is enough. >> F && H@"one neuron" Somatic motor
 For an organ, you need two neurons. And between them, always acetylcholine. Always. >> F && H@"organ" Parasympathetic;Sympathetic
 At the organ, the parasympathetic gives acetylcholine. The sympathetic gives noradrenaline. >> F && H@"parasympathetic" ACh → muscarinic && H@"noradrenaline" NE → adrenergic
 Three exceptions. The sweat glands use acetylcholine. The kidney, dopamine. And the adrenal gland sends adrenaline into the blood. >> F && H@"sweat" Sweat glands && H@"kidney" Kidney vessels;dopamine && H@"adrenal" Adrenal medulla;epinephrine
+@vs Two moods | bolt: Sympathetic | moon: Parasympathetic
+Two moods. Sympathetic. Fight, or run. The pupil opens, the heart runs, the bronchi open. >> L@"Fight" *fight or flight* && L@"pupil" pupil *open* && L@"heart" heart *fast* && L@"bronchi" bronchi *open*
+Parasympathetic. Rest, and digest. The heart slows, the saliva comes, the gut moves. >> R@"Rest" *rest and digest* && R@"slows" heart *slow* && R@"saliva" a lot of *saliva* && R@"gut" gut *moves*
+@part 5
+Part five. The orders for the muscles.
+@table w=.34 | Who gives the order? | Tract | Job
+The big road is the corticospinal tract. It comes from the cortex. You decide to move. >> + *Corticospinal* | from the cortex: you *decide*
+The others come from the brainstem. They are automatic. Rubrospinal bends the arm. >> + *Rubrospinal* | *flexors*: raises the arm
+Vestibulospinal keeps you standing. >> + *Vestibulospinal* | *extensors*: you stand
+@list | Reflex, and maps
+A reflex is even faster. The cord answers, without the brain. >> + *Reflex* | fast, automatic, no need of the brain
+And the body is a map. One band of skin, one level. This is a dermatome. >> + *Dermatome* | one level = one band of *skin*
+One level, one group of muscles. A myotome. >> + *Myotome* | one level = a group of *muscles*
+@table w=.3 | What cannot move? | Word | Lost
+Learn the words. Hemiplegia, one side. >> + *Hemi*plegia | one *side*
+Paraplegia, the two legs. >> + *Para*plegia | the two *legs*
+Tetraplegia, the four limbs. >> + *Tetra*plegia | the *four* limbs
+@part 6
+Part six. What does the skin feel?
 @fig ef/sum/img/neu/n1_skin.jpg c=0,.04,1,.92 cut | What does the skin feel?
 Free endings feel pain, and temperature. They need a strong signal. >> F && O@"Free" .136,.249,.13,.065 && N@"pain" *Free endings*: pain, temperature
 Merkel is for details. Ruffini, for stretch. These two adapt slowly. >> F && O@"Merkel" .11,.413,.1,.065 && O@"Ruffini" .709,.823,.1,.06 && N@"slowly" *Merkel, Ruffini*: slow
 Meissner, for light touch. Pacinian, for vibration. These two adapt fast. >> F && O@"Meissner" .1,.563,.09,.075 && O@"Pacinian" .467,.844,.14,.08 && N@"fast" *Meissner, Pacinian*: fast
+@vs Two roads to the brain | hand: Posterior columns | fire: Spinothalamic
+Two roads go up. The posterior columns, for fine things. Light touch, vibration, position. >> L@"touch" fine *touch* && L@"vibration" *vibration* && L@"position" *position* of the joints
+The spinothalamic tract is the alarm. Pain, heat, cold, itch. >> R@"Pain" *pain* && R@"heat" *heat, cold* && R@"itch" itch, crude touch
+@part 7
+Part seven. Pain.
 @fig phy2-neu-N1b-1 w | You hit your toe
 First, a sharp pain. Very fast. This is the {A delta|A delta} fibre, with myelin. >> F && H@"sharp" first pain
 Then a slow pain, that burns. This is the {C|C} fibre, without myelin. >> F && H@"slow" second pain
+@flow | The volume button
+Pain has a volume button. The wound makes a soup of chemicals. It turns the volume up. >> + fire: *Inflammation* | prostaglandins, bradykinin: louder
+The cord becomes more sensitive too. >> + cord: *Cord* | central sensitisation: louder
+But if you rub your toe, touch closes the gate. The volume goes down. >> + hand: *Rub* it | touch (Aβ) closes the *gate*: softer
 @quiz
 Which neurotransmitter works in a sympathetic ganglion? >> ? The transmitter of a *sympathetic ganglion*?
 Acetylcholine. All ganglia use it. Noradrenaline comes later, at the organ. >> = *Acetylcholine*, like all ganglia
-@recap
-Keep three things. Choroid plexus, ventricles, around the brain, granulations. >> +@"Choroid" CSF: *choroid plexus* → *granulations*
+@part 8
+Last part. At the exam.
+@tf | True or false?
+Sweat glands are sympathetic, but they use acetylcholine. >> ? *Sweat* glands: sympathetic, with acetylcholine
+True. It is an exception. >> v True: one of the *three exceptions*
+Free nerve endings have a low threshold. >> ? *Free endings* have a low threshold
+False. High. They need a strong signal. >> f False: *high*, they need a strong signal
+The dorsal root carries the orders out. >> ? The *dorsal* root carries the orders out
+False. Sensation comes in. >> f False: *sensation in*. Ventral = out
+Pain is only a very strong touch. >> ? Pain is only a very strong *touch*
+False. It has its own neurons. >> f False: it has its own *neurons*
+@recap | Keep five things
+Keep five things. Afferent arrives, efferent exits. >> +@"Afferent" *A*fferent arrives, *e*fferent exits
+Choroid plexus, ventricles, around the brain, granulations. >> + CSF: *choroid plexus* → *granulations*
 All ganglia, acetylcholine. >> + All ganglia: *acetylcholine*
+Posterior columns, fine touch. Spinothalamic, pain. >> + Posterior columns = *fine touch*; spinothalamic = *pain*
 First pain, {A delta|A delta}. Second pain, {C|C}. >> + First pain *Aδ*, second pain *C*

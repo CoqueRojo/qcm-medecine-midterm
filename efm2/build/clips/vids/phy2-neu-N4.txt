@@ -1,35 +1,90 @@
 !title: Pain: from the chili to the brain
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: The false fire | Two pains | The soup | Two roads | The volume button | Pain in the wrong place | At the exam
 @open img/chili.png c=0,0,1,1
 You eat a chili pepper. Your mouth is burning. >> T You eat a *chili*. Your mouth is burning.
 But the chili is cold. >> T But the chili is *cold*!
 So who is lying? >> T TITLE
+@part 1
+Part one. The false fire.
 @fig ef/sum/img/neu/p_trpv1.jpg c=0,0,1,.545 cut | A door for heat
 On the pain fibres, there is a door. {TRPV1|Trip V one}. It opens with heat, at forty five degrees. >> F && O@"heat" .784,.135,.12,.03 && N@"heat" *TRPV1* opens at 45 °C
 And the molecule of the chili, capsaicin, opens the same door. >> F && O@"capsaicin" .23,.045,.17,.03 && N@"same" *Capsaicin* opens the same door
 So the brain receives the same message. Fire! >> F && N@"same" Same message: *it burns*
+@table w=.34 | Who feels the pain? | Sensor | It feels
+There are no special boxes for pain. Just free nerve endings. Some feel pressure, like a knife. >> + *Mechanical* | a knife, strong pressure
+Some feel heat, above forty two degrees, or a very strong cold. >> + *Thermal* | above *42 °C*, or severe cold
+Some feel chemicals. And some feel everything. >> + *Chemical* | bradykinin, acid && + *Polymodal* | everything
+@vs Pain is not nociception | bolt: Nociception | brain: Pain
+Two words. Nociception is only the signal in the nerve. You do not know it. >> L@"signal" the *signal* in the nerve && L@"know" unconscious
+Pain is what you feel. It has emotion inside. The patient is always right. >> R@"feel" what you *feel* && R@"emotion" with *emotion* && R@"patient" "what the patient says it is"
+@part 2
+Part two. Two pains.
 @vs Two pains | FAST, first pain | SLOW, second pain
 The first pain is sharp. You know exactly where. >> L@"sharp" *sharp*, precise
 It runs in {A delta|A delta} fibres, with myelin. >> L@"delta" *Aδ*, myelin && L@"delta" only the skin
 The second pain comes after one second. It burns, and it is not precise. It runs in {C|C} fibres. >> R@"burns" burning, *diffuse* && R@"C fibres" *C* fibres, no myelin && R@"C fibres" skin and deep tissues
+@table w=.3 | Side by side | | Fast | Slow
+Side by side. The fast one comes in zero point one second. The slow one, after one second. >> + *When* | 0.1 s | 1 s or more
+The fast one is a needle, or heat. The slow one is often chemical. >> + *Why* | needle, heat | chemical
+The transmitter. Glutamate, for the fast. For the slow, glutamate, and substance P. >> + *Message* | glutamate | glutamate + *substance P*
+@part 3
+Part three. The soup of the injury.
 @fig ef/sum/img/neu/p_soup.jpg c=0,.065,1,.955 cut | The soup of the injury
 A cut. The broken cells send many molecules. >> F && O@"cut" .52,.25,.17,.12 && N@"molecules" Injury → a chemical *soup*
 Bradykinin gives the most pain. >> F && O@"Bradykinin" .32,.452,.12,.022 && N@"most" *Bradykinin*: the most painful
 Prostaglandins do not hurt alone. They make the fibre more sensitive. >> F && O@"Prostaglandins" .71,.447,.14,.03 && N@"sensitive" *Prostaglandins*: more sensitive
 And this fibre never gets used to pain. The alarm stays on. >> F && N@"never" Pain receptors *do not adapt*
+@list | It also hurts when…
+It also hurts when there is no blood. The muscle works without oxygen. >> + *Ischaemia* | lactic acid, bradykinin
+Or when a muscle stays contracted. It closes its own vessels. >> + *Spasm* | it closes its own vessels
+And the drugs like ibuprofen stop the prostaglandins. So the fibre calms down. >> y *Ibuprofen* | fewer prostaglandins
+@list | Two words that students mix
+A shirt touches a sunburn, and it hurts. A soft thing hurts. This is allodynia. >> +@"allodynia" *Allodynia* | a soft touch hurts
+A small needle hurts too much. This is hyperalgesia. >> + *Hyperalgesia* | pain hurts more
+@part 4
+Part four. Two roads to the brain.
+@fig neu/p_cord.jpg | In the cord
+In the cord, the two fibres meet the second neuron. This neuron crosses, and goes up. >> F && N@"crosses" The 2nd neuron *crosses*, then goes up
+@vs Two roads | bolt: Neospinothalamic | clock: Paleospinothalamic
+The new road is for the fast pain. Lamina one, then straight to the thalamus. >> L@"fast" *fast* pain (Aδ) && L@"Lamina" lamina *I* && L@"thalamus" → *thalamus* && L@"thalamus" you know *where*
+The old road is for the slow pain. Laminae two and three. Most fibres stop in the brainstem. So it is not precise. >> R@"slow" *slow* pain (C) && R@"Laminae" laminae *II, III* && R@"brainstem" most stop in the *brainstem* && R@"precise" *not* precise
+@part 5
+Part five. The volume button.
 @fig phy2-neu-N4-0 w | The brain can turn it down
 In the brainstem, a centre says, enough. The {PAG|P A G}. >> F && H@"P A G" PAG
 It calls the raphe magnus, with serotonin. >> F && H@"raphe" raphe magnus;lower pons
 Then, in the spinal cord, a small neuron gives enkephalin. This is your own morphine. >> F && H@"enkephalin" dorsal horn;releases enkephalin
 Less calcium enters, so less transmitter goes out. More potassium goes out, so the second neuron sleeps. >> F && H@"Less calcium" ① ↓ && H@"potassium" ② ↑
-@list | Two words that students mix
-A shirt touches a sunburn, and it hurts. A soft thing hurts. This is allodynia. >> +@"allodynia" *Allodynia* | a soft touch hurts
-A small needle hurts too much. This is hyperalgesia. >> + *Hyperalgesia* | pain hurts more
 @quiz
 You hit your elbow. Why do you rub it? >> ? You hit your elbow. Why do you *rub* it?
 Touch fibres close the gate to pain. This is the gate control. >> = Touch fibres *close the gate*
-@recap
-Keep three things. Fast, {A delta|A delta}. Slow, {C|C}. >> +@"Fast" Fast *Aδ*, slow *C*
-Heat, {TRPV1|trip V one}, and chili. >> + *TRPV1*: 45 °C and chili
+@part 6
+Part six. Pain in the wrong place.
+@stage | The heart hurts in the arm
+A heart attack can hurt in the left arm. Why? >> I h:heart 16,28,1.1 | heart && I a:hand 16,74,1.1 | arm
+The two nerves arrive on the same neuron, in the cord. >> I c:cord 50,48,1.4 | the *same* neuron && A h c && A a c
+The brain is used to the skin. So it says, it is the arm. This is referred pain. >> I b:brain 85,48,1.2 | "it is the *arm*!" && A c b && t@"referred" 50,88,38 = *referred pain* (convergence)
+@list | Three more kinds
+Pain from an organ is dull, wide, with nausea and sweat. >> + *Visceral* | dull, wide, nausea, sweat
+Some organs feel nothing. The liver, the alveoli, the brain. >> x *Liver, alveoli, brain* | they feel no pain
+If the nerve itself is hurt, it is neuropathic pain. It stays a long time. >> + *Neuropathic* | the *nerve* is hurt, it stays
+And after an amputation, the hand that is gone can still hurt. Phantom limb. >> + *Phantom limb* | the cortex changes its map
+@part 7
+Last part. At the exam.
+@tf | True or false?
+Pain receptors adapt quickly. >> ? Pain receptors *adapt* quickly
+False. They do not adapt. The alarm must stay on. >> f False: they *do not* adapt
+Hot water opens {TRPV1|trip V one}. >> ? Hot water opens *TRPV1*
+True. Like chili. >> v True: 45 °C, and *capsaicin*
+Enkephalin lets more calcium in. >> ? *Enkephalin* lets more calcium in
+False. Less calcium, more potassium out. >> f False: *less* Ca²⁺ in, *more* K⁺ out
+A soft touch that hurts is hyperalgesia. >> ? A soft touch that hurts = *hyperalgesia*
+False. Allodynia. >> f False: *allodynia*
+@recap | Keep five things
+Keep five things. Fast, {A delta|A delta}. Slow, {C|C}. >> +@"Fast" Fast *Aδ*, slow *C*
+{TRPV1|Trip V one}. Heat, and chili. >> + *TRPV1*: 45 °C and chili
+Bradykinin hurts the most. Prostaglandins make it sensitive. >> + *Bradykinin* hurts, *prostaglandins* sensitise
 {PAG|P A G}, raphe, enkephalin. >> + *PAG* → *raphe* → *enkephalin*
+Referred pain. Two nerves, one neuron. >> + *Referred* pain: two nerves, one neuron

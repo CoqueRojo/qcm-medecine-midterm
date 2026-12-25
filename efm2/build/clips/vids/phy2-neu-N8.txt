@@ -1,18 +1,57 @@
 !title: Taste and smell
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: Why do we taste? | How taste works | Where is taste? | When taste is sick | The nose | Inside the cell | When smell is sick | At the exam
 @open ef/sum/img/neu/t_loc.jpg c=.32,.25,.592,.78
 You have a cold. Your favourite food has no taste. >> T You have a cold. Your food has *no taste*.
 But your tongue is fine! >> T But your *tongue* is fine!
 The nose is the problem. >> T TITLE
+@part 1
+Part one. Why do we taste?
+@table w=.26 | Five tastes, five messages | Taste | It says
+Each taste is a message. Sweet. It is energy. Eat. >> + *Sweet* | sugar: energy, *eat*
+Umami. It is the taste of meat. Proteins. Eat. >> + *Umami* | glutamate: protein, *eat*
+Salty. It is sodium. >> + *Salty* | sodium
+Sour. It is acid. Careful. >> + *Sour* | acid: *careful*
+Bitter. It can be poison. Spit it out. >> + *Bitter* | maybe *poison*: spit
+A new baby already knows it. Nobody teaches it. >> P
+@part 2
+Part two. How does taste work?
 @fig phy2-neu-N8-0 w | Five tastes, two kinds of doors
 Salty, and sour. These are ions. They enter by a channel, directly. >> F && H@"Salty" salty && H@"sour" sour && H@"channel" ION CHANNELS
 Sweet, umami, and bitter. These are bigger. They ring a bell, and a {G protein|G protein} answers. >> F && H@"Sweet" sweet && H@"umami" umami && H@"bitter" bitter && H@"G protein" G-PROTEIN
 But the end is always the same. Calcium goes up inside, and the cell gives its transmitter. >> F && H@"Calcium" ↑ Ca²⁺ inside
+@list num | Three bells, one road
+The three bells use the same road. An enzyme, {PLC|P L C}. >> + *G protein* | then the enzyme PLC
+Then {IP3|I P three}. >> + *IP₃* | the second messenger
+And a door, {TRPM5|trip M five}. The cell depolarises. >> + *TRPM5* | the door opens, the cell fires
+And a drug, amiloride, closes the door of the salt. >> x *Amiloride* | it blocks the salt door
+@part 3
+Part three. Where is taste?
 @fig ef/sum/img/neu/t_loc.jpg c=0,0,1,.8 cut | Where is taste?
 In small buds, on the tongue. >> F && O@"tongue" .45,.6,.14,.2 && N@"tongue" *Taste buds*: tongue
 But also on the soft palate, the epiglottis, and the throat. >> F && O@"palate" .44,.17,.15,.13 && O@"epiglottis" .455,.3,.08,.06 && N@"also" Also *palate, epiglottis, pharynx*
 Three nerves carry it. Seven, nine, and ten. >> F && N@"Seven" Nerves *VII, IX, X*
+@flow | One bud
+To taste, the food must melt in the saliva. >> + drop;c=#3a9dcb: *Saliva* | the food must melt
+It enters a small bud. One hundred cells. >> + tongue: *Taste bud* | about 100 cells
+The top of the cell catches it. >> + haircell: *Top* | catches the taste
+The bottom speaks to the nerve. >> + bolt: *Bottom* | speaks to the nerve
+@big | Flavour is more
+But the taste of a strawberry is mostly a smell. Close your nose, and it is only sweet. >> T Flavour = taste + *smell* | + temperature, texture, memory
+@part 4
+Part four. When taste is sick.
+@table w=.34 | Learn the names | Name | Meaning
+The names. Ageusia. No taste. >> + *A*geusia | no taste
+Hypogeusia. Less. Hypergeusia. Too much. >> + *Hypo* / *hyper*geusia | less / too much
+Parageusia. A wrong taste. >> + *Para*geusia | a wrong taste
+Phantogeusia. A bad taste, with nothing in the mouth. >> + *Phanto*geusia | a bad taste, with nothing
+@list | Why?
+Why? A cold, a bad mouth, an infection. >> + *Mouth and nose* | infection, bad teeth, rhinitis
+A nerve, like in Bell palsy. >> + *Nerve* | Bell's palsy, head trauma, tumour
+And in Addison disease, you want salt, all the time. >> + *Addison* | you want *salt*
+@part 5
+Part five. The nose.
 @fig ef/sum/img/neu/t_epi.jpg c=0,0,1,.94 cut | High in the nose
 A smell arrives with the air, and it melts in the mucus. >> F && O@"smell" .5,.9,.2,.06 && N@"mucus" The odour melts in the *mucus*
 It touches the small hairs of a real neuron. >> F && O@"hairs" .45,.77,.23,.06 && N@"neuron" The receptor cell is a *neuron*
@@ -20,14 +59,50 @@ The axon goes up, through small holes in the bone. The cribriform plate. >> F &&
 @fig ef/sum/img/neu/t_bulb.jpg c=.09,0,.715,.95 cut | First stop: the olfactory bulb
 Here, the axon meets the mitral cells. >> F && O@"meets" .5,.34,.16,.05 && N@"mitral" *Glomerulus*: meets the mitral cells
 Then it goes to the olfactory cortex. Without the thalamus first. This is special. >> F && O@"cortex" .5,.09,.17,.06 && N@"special" To the cortex, *no thalamus* first
+@list | A special neuron
+This neuron is special. It dies, and a new one is born, from the basal cells. >> y It is *replaced* | from the basal cells
+And it gets used to a smell in a few minutes. >> + It gets *used* to a smell | in a few minutes
+@part 6
+Part six. Inside the smelling cell.
 @list | Inside the smelling neuron
 The smell binds a receptor. It makes {cyclic AMP|cyclic A M P}. >> +@"cyclic" Odour → receptor → *cAMP*
 Sodium and calcium come in. Then chloride goes out. >> + *Na⁺, Ca²⁺* in, *Cl⁻* out
 No potassium here. The exam asked it. >> + *No potassium* | asked at the exam
+@vs Do not mix them | tongue: Taste | nose: Smell
+Do not mix them. Sweet, bitter, umami use {IP3|I P three}. >> L@"use" *PLC → IP₃*
+Smell uses {cyclic AMP|cyclic A M P}. >> R@"uses" *cAMP*
+@part 7
+Part seven. When smell is sick.
+@table w=.34 | More names | Name | Meaning
+Anosmia. No smell. Hyposmia. Less. >> + *An*osmia | no smell && +@"Hyposmia" *Hyp*osmia | less smell
+Parosmia. The rose smells bad. >> + *Par*osmia | a real smell, but wrong
+Phantosmia. A smell, but there is nothing. >> + *Phant*osmia | a smell with nothing there
+@fig neu/t_trauma.jpg | A hit on the head
+A hit on the head can cut the small fibres, at the cribriform plate. >> F && N@"cut" Trauma *cuts* the fibres at the cribriform plate
+@list | Other causes
+Other causes. A virus, polyps, toxins, drugs. >> + *Virus, polyps, toxins* | the usual causes
+Age. Fewer new cells are born. >> + *Age* | fewer new cells
+Only the nose causes can be treated. Surgery, or corticoids. >> y *Nose* causes | surgery or corticoids can help
+@list | The doctor uses his nose too
+And the doctor uses his nose. Fruit on the breath. Diabetes. >> + *Fruit* | diabetic ketosis
+Fresh bread. Typhoid fever. >> + *Fresh bread* | typhoid fever
 @quiz
 An old man does not smell anything any more. His nose is clean. What do you think about? >> ? He smells nothing, but his nose is *clean*?
 Parkinson, or Alzheimer. Losing the smell can be the first sign. >> = Early *Parkinson's* or *Alzheimer's*
-@recap
-Keep three things. Salty and sour, channels. The other three, {G protein|G protein}. >> +@"Salty" Salty, sour: *channel*. Others: *G-protein*
+@part 8
+Last part. At the exam.
+@tf | True or false?
+Sour uses a {G protein|G protein}. >> ? *Sour* uses a G protein
+False. A channel, for the acid. >> f False: a *channel*, for H⁺
+Potassium is part of smell. >> ? *Potassium* is part of smelling
+False. Sodium, calcium, chloride. >> f False: Na⁺, Ca²⁺, *Cl⁻*
+Ageusia is no smell. >> ? *Ageusia* = no smell
+False. No taste. >> f False: no *taste*. No smell = anosmia
+Smell goes to the thalamus first. >> ? Smell goes to the *thalamus* first
+False. First the bulb, then the cortex. >> f False: the *bulb*, then the cortex
+@recap | Keep five things
+Keep five things. Salty and sour, channels. The other three, {G protein|G protein}. >> +@"Salty" Salty, sour: *channel*. Others: *G-protein*
+Taste. Seven, nine, ten. >> + Taste: nerves *VII, IX, X*
 Smell. Cribriform plate, bulb, cortex. >> + Smell: *cribriform plate* → *bulb* → cortex
-Ageusia, no taste. Anosmia, no smell. >> + *Ageusia*: no taste. *Anosmia*: no smell
+Smell, {cyclic AMP|cyclic A M P}. No potassium. >> + Smell: *cAMP*, no potassium
+No smell in an old person. Think of Parkinson, and Alzheimer. >> + *Anosmia* early in Parkinson's, Alzheimer's

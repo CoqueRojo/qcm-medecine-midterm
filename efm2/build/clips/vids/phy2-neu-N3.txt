@@ -1,35 +1,109 @@
 !title: How neurons talk to each other
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: The jump | Go, or stop | Adding | Words and cleaning | Feeling | The road up | The reflex | At the exam
 @open ef/sum/img/neu/n3_events.jpg c=0,0,.66,1
 Two neurons want to talk. But they do not touch. >> T Two neurons. They do *not touch*
 Between them, a small space. Electricity cannot cross it. >> T Electricity *cannot cross*
 So what do they do? >> T TITLE
+@part 1
+Part one. The jump.
 @fig ef/sum/img/neu/n3_events.jpg w | Electric, chemical, electric
 The spike arrives. It opens the calcium doors, and calcium enters. >> F && O@"arrives" .3,.18,.1,.14 && O@"calcium doors" .14,.47,.06,.08
 Calcium says to the small bags, open. >> F && O@"bags" .3,.55,.15,.15
 The transmitter goes across the space, and opens a door on the other side. >> F && O@"across" .805,.61,.06,.13 && O@"door" .79,.84,.06,.13
 Then it must be cleaned. An enzyme cuts it, or the first neuron takes it back. >> F
+@list num | The exam order
+The exam loves this order. One, the spike arrives. >> + The *spike* arrives | action potential
+Two, calcium enters the first neuron. Not the second. >> + *Calcium* enters | in the *first* neuron
+Three, the bags open. >> + The *bags* open | exocytosis
+Four, the transmitter finds its receptor. >> + *Receptor* | on the second neuron
+Five, ions move. And six, a small signal is born. >> + *Ions* move | a graded potential
+@part 2
+Part two. Go, or stop.
 @vs Go, or stop | EPSP: go | IPSP: stop
 If sodium enters, the next neuron goes up, close to the threshold. >> L@"sodium" *Na⁺* enters && L@"up" closer to the threshold
 Glutamate says go. >> L@"Glutamate" *glutamate*
 If chloride enters, it goes down, far from the threshold. {GABA|gabba} says stop. >> R@"chloride" *Cl⁻* enters && R@"down" far from the threshold && R@"gabba" *GABA*, glycine
+@big | Look at the lock, not at the key
+And a trap. The same transmitter can say go, or stop. The receptor decides. >> T The *receptor* decides, not the transmitter
+Acetylcholine moves your muscle. But it slows your heart. >> T Acetylcholine: muscle *go*, heart *slow*
+@part 3
+Part three. Adding.
 @fig phy2-neu-N3a-0 c=0,0,1,1 w | One is never enough
 One small push is too small. Nothing. >> F && H@"small" one EPSP;too small
 One neuron, pushing many times, very fast. This is temporal. >> F && H@"One neuron" temporal;one neuron
 Many neurons, pushing together. This is spatial. >> F && H@"Many" spatial;many neurons
+@vs Thousands of friends | neuron: Convergence | dots: Divergence
+And one neuron listens to thousands. This is convergence. >> L@"thousands" *thousands* → one && L@"convergence" it *listens*
+It also speaks to thousands. Divergence. >> R@"thousands" one → *thousands* && R@"Divergence" it *speaks*
+@part 4
+Part four. The words, and the cleaning.
+@table w=.34 | Learn the transmitters | Name | Role
+Learn the names. Glutamate, the big go of the brain. >> + *Glutamate* | the main *go*
+{GABA|Gabba}, the big stop. Glycine too. >> + *GABA*, glycine | the main *stop*
+Acetylcholine, for the muscles, and the ganglia. >> + *Acetylcholine* | muscles, ganglia
+Dopamine and serotonin, for mood, and learning. >> + *Dopamine, serotonin* | mood, learning
+@vs Two speeds | bolt: Direct | clock: Indirect
+Two kinds of receptors. Direct. The receptor is the door. Very fast. >> L@"door" the receptor *is* the door && L@"fast" *fast*
+Indirect. It uses a second messenger. Slow, but it lasts. >> R@"second" a *second messenger* && R@"lasts" *slow*, long
+@flow | Clean the space
+Then, clean the space. Take it back. >> + pump: *Take back* | reuptake, into the first neuron
+Cut it, with an enzyme. >> + scalpel: *Cut* it | acetylcholinesterase
+Or let it go away. >> + drop;c=#3a9dcb: *Diffusion* | it goes away
+@list | Two drugs to know
+Some drugs against depression block the way back of serotonin. So it stays longer. >> + pill: *SSRI* | serotonin stays longer
+And the tetanus toxin blocks {GABA|gabba}. No more stop. All the muscles contract. >> x *Tetanus* | no more GABA: spasms
+@part 5
+Part five. Feeling.
+@flow | From the world to electricity
+A receptor changes the world into electricity. Light, sound, touch. >> + sun: *Stimulus* | light, sound, touch
+A small signal is born. >> + hand;dot=1: *Receptor potential* | graded, it adds up
+If it is big enough, spikes. >> + bolt: *Spikes* | in the sensory neuron
+@list | How strong is it?
+How does the brain know that it is strong? More spikes per second. >> + *More spikes* | per second, not bigger
+And more receptors. >> + *More receptors* | recruitment
+@fig neu/n3_tonic.jpg | Tonic, or phasic
+Some receptors talk all the time. Tonic. For your position, for example. >> F && N@"Tonic" *Tonic*: all the time (position)
+Others talk only when it changes. Phasic. This is why you forget your watch. >> F && N@"Phasic" *Phasic*: only at a change (your watch)
+@fig neu/n3_rf.jpg | One point, or two?
+At your fingertip, the fields are very small. Two points are felt as two. >> F && N@"small" *Fingertip*: small fields → two points
+On your leg, one big field. You feel only one point. >> F && N@"leg" *Leg*: one big field → one point
+@part 6
+Part six. The road up.
 @fig ef/sum/img/neu/n3_order.jpg c=.32,.1,1,1 cut | From the skin to the brain
 Neuron one goes from the skin, to the spinal cord or the medulla. >> F && O@"one" .571,.82,.09,.08 && N@"one" 1st: skin → *cord* or medulla
 Neuron two crosses the middle, and goes up to the thalamus. >> F && O@"thalamus" .575,.35,.06,.06 && N@"crosses" 2nd: *crosses* → thalamus
 Neuron three goes to the cortex. Now you know that you feel. >> F && O@"cortex" .7,.2,.09,.09 && N@"three" 3rd: → *cortex*
+@vs Where does it cross? | cord: In the cord | brain: In the medulla
+Where does it cross? Pain and temperature, in the cord. >> L@"Pain" *pain*, temperature && L@"cord" crude touch
+Fine touch and vibration, higher, in the medulla. >> R@"Fine" *fine touch*, vibration && R@"medulla" position
+@part 7
+Part seven. The reflex.
 @fig ef/sum/img/neu/n3_reflex.jpg c=.2,.07,.96,.6 cut | The short way: the reflex
 You hit the tendon. The spindle in the muscle is stretched. >> F && O@"stretched" .576,.24,.05,.05 && N@"stretched" *Spindle* is stretched
 The message goes to the cord, and comes back at once. >> F && O@"cord" .83,.285,.11,.12 && N@"back" Goes to the *cord*, comes back
 The leg jumps. The brain learns it later. >> F && O@"leg" .61,.5,.12,.06 && N@"later" No need of the *brain*
+@table w=.36 | Two reflexes | Reflex | How many neurons?
+Two reflexes. The knee. Only one synapse, so it is the fastest. >> + The *knee* | *one* synapse: the fastest
+You touch a thumbtack. One neuron more, in the middle. Your biceps pulls the hand away. >> + The *thumbtack* | one neuron *more*: biceps pulls
 @quiz
 Many neurons send a small signal at the same time. Temporal, or spatial? >> ? Many neurons, same time. *Temporal* or *spatial*?
 Spatial. Temporal is only one neuron, very fast. >> = *Spatial*. Temporal = one neuron, fast
-@recap
-Keep three things. Calcium enters, and the transmitter goes out. >> +@"Calcium" *Calcium* in → transmitter out
+@part 8
+Last part. At the exam.
+@tf | True or false?
+Calcium enters the second neuron, to open the bags. >> ? *Calcium* enters the second neuron
+False. The first one. >> f False: the *first* one (presynaptic)
+The second neuron crosses the middle. >> ? The *second* neuron crosses the middle
+True. >> v True: then it goes to the *thalamus*
+Tonic receptors are fast to forget. >> ? *Tonic* receptors forget quickly
+False. Phasic ones do. >> f False: the *phasic* ones do
+Many neurons at the same time is temporal summation. >> ? Many neurons, same time = *temporal*
+False. Spatial. >> f False: *spatial*
+@recap | Keep five things
+Keep five things. Calcium enters, the transmitter goes out. >> +@"Calcium" *Calcium* in → transmitter out
 Glutamate, go. {GABA|Gabba}, stop. >> + *Glutamate* go, *GABA* stop
-The second neuron crosses. >> + The *2nd* neuron crosses
+Temporal, one neuron. Spatial, many. >> + *Temporal* = one neuron; *spatial* = many
+Strong means more spikes, and more receptors. >> + Strong = *more spikes*, more receptors
+One, two, three. The second one crosses. >> + 3 neurons: the *2nd* crosses

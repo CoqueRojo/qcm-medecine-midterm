@@ -1,32 +1,88 @@
 !title: Keep the pH: buffers, lungs, kidneys
 !sub: Physiology 2 · Renal
 !ac: #0e7490
+!parts: A small green zone | Three guards | One formula | The kidney at work | The last part of the tube | Potassium | Who is sick? | At the exam
 @open phy2-ren-R6-0 c=0,0,1,.17
 The {pH|P H} of your blood is seven point four. >> T The pH of your blood: *7.40*
 At seven point eight, you die. >> T At *7.8*, you die
 The space is very small. Who guards it? >> T TITLE
+@part 1
+Part one. A small green zone.
 @fig phy2-ren-R6-0 c=0,0,1,.17 cut w | A very small green zone
 Normal is between seven point three five, and seven point four five. >> F && H@"three" 7.35 && H@"four five" 7.45
 Under it, acidosis. Over it, alkalosis. >> F && H@"acidosis" acidosis && H@"alkalosis" alkalosis
+@table w=.36 | Each liquid has its pH | Liquid | pH
+Each liquid has its own {pH|P H}. The stomach. Very acid. >> + *Stomach* | 0.5 to 2
+The urine changes a lot. From five, to eight. >> + *Urine* | 5 to 8
+So the blood does not change. Never far from seven point four. >> + *Blood* | 7.35 to 7.45
+@part 2
+Part two. Three guards.
 @fig phy2-ren-R6-0 c=0,.175,1,.56 cut | Three guards
 Guard one, the buffers. They catch the acid in seconds. The big one is bicarbonate. >> F && H@"buffers" ① buffers && H@"seconds" seconds && H@"bicarbonate" HCO₃⁻ / H₂CO₃ && N@"seconds" *Buffers*: catch the acid
 Guard two, the lungs. In minutes, you breathe more, and carbon dioxide goes out. >> F && H@"lungs" ② lungs && H@"minutes" minutes && H@"out" blow off && N@"breathe" *Lungs*: carbon dioxide out
 Guard three, the kidneys. They are slow. Hours, or days. >> F && H@"kidneys" ③ kidneys && H@"Hours" hours–days && N@"slow" *Kidneys*: slow…
 But for all the other acids, the kidney is the only exit. >> F && H@"only" Kidney = slowest && N@"only" …but the *only exit*
+@list | What is a buffer?
+A buffer is like a sponge. It catches the acid, and hides it. >> + A *buffer* | a sponge for the acid
+But it does not throw it out. The acid must leave the body, later. >> + But it does not *throw it out* | the kidney does
+@part 3
+Part three. One formula.
 @big | One formula, two organs
 Up, bicarbonate. The kidneys hold it. Down, carbon dioxide. The lungs hold it. >> T@"Up" Up: *HCO₃⁻*, by the kidneys && T@"Down" Down: *PCO₂*, by the lungs | pH = 6.1 + log HCO₃⁻ / (0.03 × PCO₂)
+@stage | One reaction, two exits
+All the story is one reaction. Carbon dioxide and water, on one side. >> I l:lungs 14,44,1.4 | *CO₂*
+Acid and bicarbonate, on the other side. >> I k:kidney 86,44,1.3 | *H⁺* and *HCO₃⁻* && A l k && A k l && t@"other" 50,62,30 CO₂ + H₂O ⇄ H⁺ + HCO₃⁻
+The lungs pull on the left. The kidneys pull on the right. >> t@"left" 14,84,30 *lungs* pull here && t@"right" 86,84,30 *kidneys* pull here
+@part 4
+Part four. The kidney at work.
 @fig phy2-ren-R6-0 c=0,.57,1,.968 cut | How the kidney works
 The cell sends an acid, {H⁺|H plus}, into the urine. >> F && H@"acid" H⁺ secreted && N@"acid" *H⁺* goes to the urine
 In the tube, there is bicarbonate. But it cannot cross the wall. >> F && H@"cannot" filtered HCO₃⁻;cannot cross && N@"cannot" *HCO₃⁻* cannot cross
 So it changes its clothes. With the {H⁺|H plus}, it becomes carbon dioxide and water. The enzyme is carbonic anhydrase. >> F && H@"becomes" CO₂ + H₂O && H@"enzyme" CA = carbonic && N@"enzyme" *Carbonic anhydrase* → CO₂
 Carbon dioxide crosses. And inside the cell, it becomes bicarbonate again, and goes back to the blood. >> F && H@"crosses" CO₂ enters && H@"goes back" back to blood && N@"again" Rebuilt inside, back to the *blood*
 One acid out, one bicarbonate back. >> F && H@"One acid" 1 H⁺ out;= 1 HCO₃⁻
+@bars % 100 | Where does the bicarbonate go back?
+Where does it go back? Almost all, in the first tube. Eighty five percent. >> + Proximal | 85
+Ten in the loop. Five, after. >> + Loop | 10 && + Distal | 5
+In the urine, almost nothing is left. >> F
+@part 5
+Part five. The last part of the tube.
+@vs Two ways to throw acid | Proximal | Distal
+In the first tube, the acid goes out when sodium comes in. Secondary. >> L@"sodium" *Na⁺ in*, H⁺ out && L@"Secondary" secondary active
+In the last part, a real pump works. It uses {ATP|A T P}. Primary. >> R@"pump" a *pump* with ATP && R@"Primary" primary active
+@stage | The acid needs a taxi
+But the urine cannot be too acid. Never under four point five. >> I a:drop;c=#e8d44a 14,46,1.2 | never < *4.5*
+So the acid takes a taxi. Taxi one, phosphate. It comes from the filter. >> I b:car 48,28,1.1 | *phosphate* && A a b
+Taxi two, ammonia. The kidney makes it, from amino acids. >> I c:car 48,72,1.1 | *ammonia* && A a c
+And the acid leaves, hidden. >> I d:ok 84,48,1 | acid *out* && A b d && A c d
+@part 6
+Part six. Potassium.
 @big | Acidosis and potassium
 Too much acid in the blood? The acid enters the cells, and pushes potassium out. So potassium rises in the blood. Danger for the heart. >> T@"enters" Acid *enters* the cells && T@"rises" Potassium comes out: *hyperkalaemia* | danger: arrhythmia
+@list | What does the patient feel?
+What does the patient feel? The heart jumps. >> x *Palpitations* | arrhythmia, the most serious
+The muscles are weak. >> + *Weak* muscles | numbness
+Nausea, diarrhoea, pain in the belly. >> + *Belly* | nausea, vomiting, diarrhoea
+@part 7
+Part seven. Who is sick?
+@table w=.3 | Who is sick, who helps? | The problem | Example | Who helps?
+Two kinds of acidosis. The lungs are sick. Carbon dioxide stays. Respiratory. >> + *Respiratory* | sick lungs, CO₂ stays | the kidneys, slowly
+Or there is too much acid from the body. Metabolic. Then you breathe fast, to throw carbon dioxide out. >> + *Metabolic* | too much acid | the lungs: breathe fast
+@part 8
+Last part. At the exam.
 @quiz
 Does the kidney secrete bicarbonate into the urine? >> ? Does the kidney *secrete bicarbonate* into the urine?
 No. It secretes the acid, and it takes the bicarbonate back. >> = *No*: it secretes H⁺, takes HCO₃⁻ back
-@recap
-Keep three things. Seven point three five, to seven point four five. >> +@"Seven" Normal pH: *7.35 – 7.45*
+@tf | True or false?
+The kidney is the fastest guard. >> ? The *kidney* is the fastest guard
+False. The slowest. But the only exit. >> f False: the *slowest*, but the only exit
+Bicarbonate crosses the wall as carbon dioxide. >> ? *HCO₃⁻* crosses the wall as CO₂
+True. Then it is made again. >> v True: then it is *made again*
+Acidosis gives a low potassium. >> ? *Acidosis* gives a low potassium
+False. High. >> f False: *high*
+@recap | Keep five things
+Keep five things. Seven point three five, to seven point four five. >> +@"Seven" Normal pH: *7.35 – 7.45*
 Seconds, minutes, days. Buffers, lungs, kidneys. >> + Buffers *seconds*, lungs *minutes*, kidneys *days*
+One acid out, one bicarbonate back. >> + 1 *H⁺* out = 1 *HCO₃⁻* back
+Never bicarbonate in the urine. The kidney takes it back. >> + The kidney *takes back* HCO₃⁻
 Acidosis gives a high potassium. >> + *Acidosis* → high potassium

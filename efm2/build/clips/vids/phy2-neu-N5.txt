@@ -1,38 +1,106 @@
 !title: How the eye makes a picture
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: The camera | Water in the eye | Near and far | When it is blurred | The pupil | The film | To the brain | At the exam
 @open ef/sum/img/neu/v_eye.jpg c=.05,.02,.95,.48
 Hold your phone very close to your eyes. You can still read. >> T Your phone, very *close*: you can read
 Now ask your grandfather. He moves the phone away. >> T Your grandfather moves it *away*
 What did his eye lose? >> T TITLE
+@part 1
+Part one. The camera.
 @fig ef/sum/img/neu/v_eye.jpg c=0,0,1,.485 cut | Who bends the light?
 The cornea does most of the work. But it cannot change. >> F && O@"cornea" .53,.075,.11,.02 && N@"most" *Cornea*: most of the power
 The lens is behind. It is weaker, but it can change its shape. >> F && O@"lens" .555,.12,.09,.025 && N@"change its" *Lens*: adjusts
 The picture lands on the retina, upside down. >> F && O@"retina" .6,.385,.13,.03 && N@"upside" *Retina*: the image, upside down
+@stage | Dioptres
+The power of a lens is counted in dioptres. One, divided by the distance, in metres. >> I s:sun 14,40,1.1 && I e:eye 44,40,1.4 | the lens && A s e && t@"One" 78,30,40 *D = 1 / distance (m)*
+If the light meets at half a metre, it is two dioptres. >> t@"half" 78,52,36 0.5 m → *+2 D*
+Round outside, plus. Hollow, minus. >> t@"plus" 78,70,34 convex = *+* · concave = *−*
+@part 2
+Part two. The water in the eye.
+@flow | It never stops
+There is water in the front of the eye. It feeds the cornea, and the lens. They have no vessels. >> + drop;c=#3a9dcb: *Made* | ciliary body
+It goes through the pupil, to the front. >> + eye: *Pupil* | back → front chamber
+And it goes out, by a small filter, and a canal. >> + filter: *Out* | trabecular meshwork, Schlemm
+@list | If the exit is blocked
+If the exit is blocked, the pressure goes up. >> x *Pressure* up | the exit is blocked
+It crushes the optic nerve. This is glaucoma. >> x *Glaucoma* | the optic nerve dies
+@part 3
+Part three. Near, and far.
 @list | To see near
 The ciliary muscle contracts. >> + The ciliary muscle | *contracts*
 So the small ropes, the zonules, become loose. >> + The zonules | *relax*
 And the lens becomes round. More power. Your grandfather's lens is too hard to do this. >> +@"round" The lens | *rounder*, more power && +@"hard" With age, the lens is *hard* | presbyopia
+@table w=.28 | Near, or far | | Near | Far
+Near, or far. The muscle contracts, or relaxes. >> + *Muscle* | contracts | relaxes
+The ropes are loose, or tight. >> + *Zonules* | loose | tight
+The lens is round, or flat. >> + *Lens* | *round* | *flat*
+@list num | Three things for near
+And to look near, three things happen together. The lens becomes round. >> + *Accommodation* | the lens becomes round
+The two eyes turn in. >> + *Convergence* | the eyes turn in
+And the pupils become small. >> + *Miosis* | small pupils, sharper image
+@part 4
+Part four. When it is blurred.
 @fig phy2-neu-N5-0 w | Where does the light land?
 Normal eye. On the retina. >> F && H@"Normal" emmetropia && H@"On" focus ON
 Myopia. In front of the retina. We correct it with a concave lens. Minus. >> F && H@"Myopia" myopia && H@"front" focus IN FRONT
 Hyperopia. Behind the retina. We need a convex lens. Plus. >> F && H@"Hyperopia" hyperopia && H@"Behind" focus BEHIND
+@list | Two more
+Astigmatism. The cornea is not a ball, it is like an egg. We use a cylindrical lens. >> + *Astigmatism* | cornea like an egg: *cylindrical* lens
+Presbyopia is age. The lens is hard. It is not hyperopia. >> + *Presbyopia* | an old, hard lens. Not hyperopia
+@part 5
+Part five. The pupil.
 @list | A light in the eye
 You put a light in the right eye. Both pupils become small. >> +@"Both" One light | *both* pupils close
 The message enters by nerve two, and comes out by nerve three. >> +@"two" In | cranial nerve *II* && +@"three" Out | cranial nerve *III*
+@vs Small, or big? | eye;pupil=.4: Miosis | eye;pupil=1.6: Mydriasis
+Who moves the pupil? Parasympathetic makes it small. >> L@"small" *parasympathetic* → small
+Sympathetic makes it big. >> R@"big" *sympathetic* → big
+@big | Another reflex
+Do not mix it with the blink. You touch the cornea. In, by nerve five. Out, by nerve seven. >> T Touch the cornea → *blink* | in: V1, out: VII
+@part 6
+Part six. The film.
 @vs In the dark, in the light | Rods | Cones
 Rods work at night, without colour. >> L@"night" dim light && L@"colour" *no* colour
 Cones work in the day. They see colour, and details. >> R@"day" daylight && R@"colour" *colour*, details
+@list | Two special places
+The fovea, in the centre. Only cones. Here you read. >> y *Fovea* | only *cones*: the best detail
+The optic disc. The nerve goes out here. No cells. It is the blind spot. >> x *Optic disc* | no cells: the *blind spot*
 @big | A strange cell
 In the dark, this cell is active. When light comes, it goes down. It hyperpolarises. >> T@"active" In the dark: *active* && T@"light" In the light: it *hyperpolarises* | less glutamate
+@flow | What does light do?
+How? Light hits the pigment. A small molecule, {cyclic GMP|cyclic G M P}, falls. >> + sun: *Light* | cGMP falls
+The doors close. >> + door;shut=1: The doors *close* | no more Na⁺, Ca²⁺
+The cell goes down, and it gives less glutamate. >> + eye: *Hyperpolarised* | less glutamate
+@part 7
+Part seven. To the brain.
 @list | From the eye to the brain
 Rod or cone. Then the bipolar cell. Then the ganglion cell. It makes the first action potential. >> +@"Rod" Rod or *cone* && +@"bipolar" *Bipolar* cell && +@"ganglion" *Ganglion* cell | first action potential
 Half of the fibres cross, at the chiasm. The ones from the side of the nose. >> + *Chiasm* | the nasal fibres cross
 Then the thalamus, and the back of the brain. >> + *LGN* → occipital cortex
+@big | Left goes right
+So everything that is on your left is seen by your right brain. >> T Your *left* side is seen by your *right* brain | and the opposite
+@table w=.38 | The back of the eye | The doctor sees | It means
+A doctor can look inside. A swollen disc. The pressure is high in the skull. >> + *Swollen* disc | high pressure in the *skull*
+A pale disc. The nerve is dead. >> + *Pale* disc | the nerve is dead
+The macula is sick. The centre is lost. >> + Sick *macula* | the centre of vision is lost
 @quiz
 To read near, does the ciliary muscle contract, or relax? >> ? To read *near*, the ciliary muscle…
 It contracts. The zonules relax, and the lens becomes round. >> = …*contracts*. The zonules relax
-@recap
-Keep three things. Near. Muscle contracts, zonules relax, lens round. >> +@"Near" Near: muscle *contracts*, zonules relax, lens *round*
-Myopia, in front, minus. Hyperopia, behind, plus. >> + Myopia: in front, *minus*. Hyperopia: behind, *plus*
-Light, in by two, out by three. >> + Light: in by *II*, out by *III*
+@part 8
+Last part. At the exam.
+@tf | True or false?
+The lens gives most of the power. >> ? The *lens* gives most of the power
+False. The cornea. >> f False: the *cornea*. The lens adjusts
+Light depolarises the photoreceptor. >> ? Light *depolarises* the photoreceptor
+False. It hyperpolarises. >> f False: it *hyperpolarises*
+Ganglion cells make the first action potentials. >> ? *Ganglion* cells make the first action potentials
+True. Their axons are the optic nerve. >> v True: their axons = the *optic nerve*
+Myopia needs a plus lens. >> ? Myopia needs a *plus* lens
+False. Minus. >> f False: *minus* (concave)
+@recap | Keep five things
+Keep five things. Near. Muscle contracts, zonules relax, lens round. >> +@"Near" Near: muscle *contracts*, zonules relax, lens *round*
+Myopia, minus. Hyperopia, plus. >> + *Myopia* minus, *hyperopia* plus
+Light, in by two, out by three. Both pupils. >> + Light: in *II*, out *III*, both pupils
+Rods for the night. Cones for colour. >> + *Rods* = night, *cones* = colour
+The nasal fibres cross. >> + *Nasal* fibres cross at the chiasm

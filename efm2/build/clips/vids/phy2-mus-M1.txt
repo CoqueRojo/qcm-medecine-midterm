@@ -1,30 +1,92 @@
 !title: Inside a muscle: down to the sarcomere
 !sub: Physiology 2 · Muscle
 !ac: #be123c
+!parts: Three muscles | Five powers | Russian dolls | Inside one fibre | The sarcomere | The proteins | At the exam
 @open img/lifter.png c=0,0,1,1
 This man lifts one hundred kilos. >> T He lifts *100 kilos*
 But inside his muscle, the filaments do not shorten. Not at all. >> T But inside, the filaments *never shorten*
 So how does he do it? >> T TITLE
+@part 1
+Part one. Three muscles.
+@table w=.24 | Three kinds of muscle | | Skeletal | Cardiac | Smooth
+You have three kinds of muscle. Skeletal, you control it. The heart, and the smooth muscle, you do not. >> + *Control* | you | pacemaker | nerves, hormones
+Look at the nuclei. Many in the skeletal fibre, on the side. Only one in the others, in the centre. >> + *Nuclei* | *many*, on the side | one, centre | one, centre
+Stripes. Yes, yes, and no. Smooth means, no stripes. >> + *Stripes* | yes | yes | *no*
+Speed. Skeletal is the fastest. Smooth is the slowest. >> + *Speed* | fastest | middle | slowest
+And who feels calcium? Troponin. But in smooth muscle, calmodulin. >> + *Feels Ca²⁺* | troponin | troponin | *calmodulin*
+@stage | Why so many nuclei?
+Why many nuclei in one fibre? Before birth, small cells wait side by side. >> I a:lympho 14,38,.8 && I b:lympho 26,38,.8 && I c:lympho 38,38,.8 && t@"small" 26,64,30 *myoblasts*: 100 or more
+Then they become one. One hundred cells, or more, make one single fibre. >> I m:muscle;k=.2 78,38,1.7 | *one fibre* && A c m && t@"single" 78,78,30 one cell, many nuclei
+@part 2
+Part two. Five powers.
+@list num | What can a muscle do?
+A muscle has five powers. It shortens, with force. >> + *Contractility* | it shortens, with force
+It carries electricity, like a nerve. >> + *Conductivity* | it carries the message
+It answers to a signal. >> + *Excitability* | it answers a signal
+You can stretch it. >> + *Extensibility* | you can stretch it
+And it comes back, like a rubber band. >> + *Elasticity* | it comes back
+@big | Only one direction
+But remember this. A muscle only pulls. It never pushes. >> T A muscle *pulls*. It never *pushes*
+@list | What is it for?
+And it does more than move. It holds you up, and keeps the joints in place. >> + *Posture* | and the joints
+It makes heat. This is why you shake when you are cold. >> + *Heat* | you shake when it is cold
+It closes tubes, like the vessels. And it beats, in the heart. >> + *Tubes, heart* | it closes, it beats
+@part 3
+Part three. Russian dolls.
 @fig ef/sum/img/mus/m_hier.jpg c=0,.06,1,1 cut w | Russian dolls
 Open the muscle. It is made of big bundles, the fascicles. >> F && O@"muscle" .486,.152,.15,.1 && O@"fascicles" .673,.415,.095,.16
 Open one bundle. You find muscle fibres. One fibre is one cell. >> F && O@"One" .80,.78,.08,.13
 Open one fibre. You find myofibrils. So, fascicle, fibre, myofibril. Learn this order. >> F && O@"myofibrils" .80,.78,.06,.09
+@table w=.3 | Each doll has a bag | Doll | What is it? | Its bag
+Each doll has a bag. Around the whole muscle, the epimysium. >> + *Muscle* | the organ | *epi*mysium
+Around the bundle, the perimysium. >> + *Fascicle* | a bundle of fibres | *peri*mysium
+Around one fibre, the endomysium. Endo, inside. >> + *Fibre* | one cell | *endo*mysium
+@part 4
+Part four. Inside one fibre.
 @fig ef/sum/img/mus/m_fiber.jpg c=.055,.45,.98,.99 cut w | Inside one fibre
 A blue net goes around each myofibril. This is the sarcoplasmic reticulum. It is a store of calcium. >> F && O@"net" .52,.71,.15,.075
 And small tunnels bring the message from outside. The {T tubules|tee tubules}. >> F && O@"T tubules" .623,.895,.07,.03
 One tunnel, with a calcium store on each side. This is a triad. >> F && O@"triad" .435,.895,.04,.03
+@vs Same thing, other name | A normal cell | A muscle cell
+In a muscle, the parts have special names. Sarco means flesh. >> F
+The membrane becomes the sarcolemma. >> L@"membrane" membrane && R@"sarcolemma" *sarco*lemma
+The cytoplasm, the sarcoplasm. >> L@"cytoplasm" cytoplasm && R@"sarcoplasm" *sarco*plasm
+And the endoplasmic reticulum, the sarcoplasmic reticulum. The {SR|S R}. >> L@"endoplasmic" endoplasmic reticulum && R@"sarcoplasmic" *sarco*plasmic reticulum (SR)
+@part 5
+Part five. The sarcomere.
 @fig phy2-mus-M1-0 w | The motor: the sarcomere
 From one {Z line|zed line} to the next one, this is a sarcomere. >> F && O@"to the next" .82,.18,.03,.12 && O@"From" .062,.18,.03,.12
 Thin filaments are actin. Thick filaments are myosin. >> F && H@"Thin" thin && H@"Thick" thick
 The {A band|A band} is the myosin, all its length. The {I band|I band} is only actin. The {H zone|H zone} is only myosin. >> F && H@"A band" A band && H@"I band" I band && H@"H zone" H zone
-@vs Three kinds of muscle | You control it | You do not
-Skeletal muscle. Many nuclei, on the side. It has stripes, and it is the fastest. >> L@"Skeletal" *skeletal* && L@"nuclei" many nuclei, on the side && L@"stripes" *stripes*, fastest
-Smooth muscle. One nucleus, no stripes, the slowest. >> R@"Smooth" *smooth*: 1 nucleus, no stripes, slowest
-And the heart. One nucleus, stripes, and its own pacemaker. >> R@"heart" *cardiac*: 1 nucleus, stripes, pacemaker
+@list | Two more words
+In the middle of the sarcomere, the {M line|M line} holds the myosin. >> + *M line* | the middle, holds myosin
+And count. Two thin filaments, for one thick filament. >> + *2 thin* for 1 thick | thin 8 nm, thick 16 nm
+@part 6
+Part six. The proteins.
+@table w=.3 | Three jobs | Job | Who?
+The proteins have three jobs. Actin and myosin do the work. >> + *Pull* | actin, myosin
+Troponin and tropomyosin are the switch. >> + *Switch* | troponin, tropomyosin
+And titin is the spring. It ties the myosin to the {Z line|zed line}. >> + *Hold* | titin: a big spring
+@list | The motor: myosin
+Myosin is the motor. It has two big chains, and four small ones. >> + *2 heavy* + 4 light chains | one myosin
+Its head turns, and makes a very small step. Ten nanometres. Not more. >> + The *head* turns | a step of 5 to 10 nm
 @quiz
 Our man trains for two years. Does he have more fibres? >> ? Two years of training. *More* fibres?
 No. The number is fixed at birth. The fibres become bigger. >> = *No*: the same number, but *bigger*
-@recap
-Keep three things. Fascicle, fibre, myofibril. >> +@"Fascicle" *Fascicle* → *fibre* → *myofibril*
-Between two {Z lines|zed lines}, one sarcomere. >> + Between two Z lines = *one sarcomere*
-A muscle only pulls. It never pushes. >> + A muscle only *pulls*
+@part 7
+Last part. At the exam.
+@tf | True or false?
+A myofibril is a whole cell. >> ? A *myofibril* is a whole cell
+False. The fibre is the cell. The myofibril is inside. >> f False: the *fibre* is the cell
+Between two {Z lines|zed lines}, there is one sarcomere. >> ? Between two *Z lines* = one sarcomere
+True. The professor asked it. >> v True: asked in class
+A triad is two tubules, and one calcium store. >> ? A *triad* = 2 T tubules + 1 cisterna
+False. The opposite. One tubule, two stores. >> f False: *1* T tubule + *2* cisternae
+Smooth muscle uses troponin. >> ? *Smooth* muscle uses troponin
+False. Calmodulin. >> f False: *calmodulin*
+@recap | Keep five things
+Keep five things. Fascicle, fibre, myofibril. >> +@"Fascicle" *Fascicle* → *fibre* → *myofibril*
+Between two {Z lines|zed lines}, one sarcomere. >> + Z to Z = *one sarcomere*
+{A band|A band}, all the myosin. {I band|I band}, only actin. >> + *A* = myosin, *I* = only actin
+A triad. One tubule, two stores. >> + *Triad*: 1 tubule + 2 stores
+Training. Bigger fibres, not more fibres. >> + Training: *bigger*, not more

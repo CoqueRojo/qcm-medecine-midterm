@@ -1,30 +1,89 @@
 !title: From the air to the brain: hearing
 !sub: Physiology 2 · Neurophysiology
 !ac: #6d28d9
+!parts: What is a sound? | Outer and middle ear | The cochlea | The hair cell | High or low? | To the brain | At the exam
 @open ef/sum/img/neu/h_ear.jpg c=0,.072,.8,.44
 Put your head under water. Someone calls you. You hear almost nothing. >> T Under water, you hear almost *nothing*
 But your inner ear is full of water. All the time. >> T But your inner ear is *full of water*
 So how does sound go in? >> T TITLE
+@part 1
+Part one. What is a sound?
+@vs A wave has two numbers | wave: Frequency | ear: Amplitude
+A sound is a wave. How many waves per second? This is the note. High, or low. >> L@"many" waves per *second* (Hz) && L@"note" = the *note* (pitch)
+We hear from twenty, to twenty thousand. >> L@"twenty" 20 to *20,000 Hz*
+How tall is the wave? This is the volume. >> R@"tall" how *tall* && R@"volume" = the *volume* (loudness)
+@bars dB 130 | How loud?
+The volume is in decibels. Someone talks, sixty five. >> + Normal talk | 65
+One hundred. It destroys the hair cells. >> + Damages the cells | 100
+One hundred twenty. It hurts. >> + Pain | 120
+And twenty more decibels means a wave ten times taller. >> P
+@part 2
+Part two. The outer, and the middle ear.
 @fig ef/sum/img/neu/h_ear.jpg c=0,.0,.99,.44 cut w mask=.7,0,1,.024 | Two parts before the water
 The outer ear takes the sound. The eardrum shakes. >> F && O@"outer" .12,.24,.11,.12 && O@"eardrum" .485,.265,.035,.035
 Then three small bones push on a very small window. >> F && O@"bones" .51,.215,.05,.035
 A big eardrum, a small window. So the pressure becomes twenty times bigger. Now the sound can enter the water. >> F && O@"small window" .575,.24,.05,.03
+@list num | Two tricks for the pressure
+How do we win twenty times? Two tricks. The three bones are a lever. >> + A *lever* | hammer, anvil, stirrup
+And a big door pushes a small one. Like a heel on your foot. >> + *Big → small* | same force, small area: it hurts more
+Without this, the sound jumps back, like on a wall. >> x Without it | the sound *bounces* on the water
+@list | A small protection
+When it is too loud, two small muscles make the chain hard. The tensor tympani, and the stapedius. >> y *Two muscles* | tensor tympani + stapedius: they damp the sound
+But they are slow. They cannot stop a sudden bang. >> x A sudden *bang* | too fast for them
+@part 3
+Part three. The cochlea.
+@stage | Three pipes
+The cochlea is a snail, with two and a half turns. >> I c:cochlea 18,42,1.6 | *2½* turns
+Inside, three pipes. The top one, and the bottom one, have perilymph. >> C 40,14,52,18,#dcecf7 | scala vestibuli · perilymph && C 40,62,52,18,#dcecf7 | scala tympani · perilymph
+The one in the middle has endolymph. Full of potassium. It is the battery of the ear. >> C 40,37,52,20,#fdf0cf | scala media · *endolymph*, K⁺ && t@"battery" 66,90,32 full of *K⁺* = the battery
 @fig ef/sum/img/neu/h_hair.jpg c=0,0,.985,.79 cut w | The carpet with the hairs
 In the cochlea, cells with hairs sit on a carpet, the basilar membrane. >> F && O@"cells" .62,.4,.16,.2 && O@"carpet" .46,.6,.1,.05
 The sound moves the carpet, and the hairs bend under the roof. >> F && O@"roof" .68,.24,.17,.12
 Three rows of outer cells make the sound stronger. One row of inner cells sends it to the brain. >> F && O@"outer" .57,.38,.05,.12 && O@"inner" .705,.49,.03,.1
+@part 4
+Part four. The hair cell.
 @fig ef/sum/img/neu/h_trans.jpg c=.415,.055,1,.6 cut | One cell, one signal
 The hairs bend. Potassium enters. Yes, potassium. >> F && O@"Potassium enters" .6,.11,.13,.04 && N@"Potassium enters" *Potassium* enters by the tips
 Then calcium enters, on the side. >> F && O@"calcium" .65,.39,.06,.03 && N@"calcium" Then *calcium* enters
 And the cell gives glutamate to the nerve. >> F && O@"glutamate" .68,.46,.09,.04 && N@"glutamate" *Glutamate* → nerve VIII
+@big | The strange thing
+In most cells, potassium goes out. Here, it comes in. Because outside there is even more. >> T In most cells, K⁺ goes *out* && T@"Here" Here, K⁺ comes *in* | the endolymph has even more
+@quiz
+Which ion enters at the tips of the hairs? >> ? Which *ion* enters at the tips of the hairs?
+Potassium. Because the liquid around the hairs is full of potassium. >> = *Potassium*: the endolymph is full of it
+@part 5
+Part five. High, or low?
 @fig phy2-neu-N6-0 c=0,0,1,.86 cut w | High or low? It is a question of place
 The base is narrow, and hard. It hears the high sounds. >> F && H@"base" BASE && H@"high" high;narrow
 The apex is large, and soft. It hears the low sounds. >> F && H@"apex" APEX && H@"low" low;wide
 So the brain knows the note, by the place that moves. >> F && H@"note" middle
-@quiz
-Which ion enters at the tips of the hairs? >> ? Which *ion* enters at the tips of the hairs?
-Potassium. Because the liquid around the hairs is full of potassium. >> = *Potassium*: the endolymph is full of it
-@recap
-Keep three things. The middle ear makes the pressure twenty times bigger. >> +@"middle" Middle ear: pressure *× 20*
+@list | Like a piano
+It is like a piano. Each place is a key. If the cells of the base die, you lose the high notes. >> + The *base* dies | you lose the *high* notes
+The strange name, helicotrema, is only the small hole at the top. The two pipes meet there. >> + *Helicotrema* | the hole at the top, the two pipes meet
+@part 6
+Part six. To the brain.
+@flow | The relay
+The hair cell gives glutamate. Then the spiral ganglion. Nerve eight. >> + haircell: *Hair cell* | glutamate
+Its nerve goes to the brainstem, in the cochlear nuclei. >> + cochlea: *Nerve VIII* | spiral ganglion
+Then other relays, and the thalamus. >> + brain: *Relays* | cochlear nuclei → … → MGB
+And the cortex. >> + ear: *Cortex* | auditory radiation: after the MGB
+@list | Two facts for the exam
+The map of the notes is kept, until the cortex. >> + The *map* is kept | in every relay
+And after the first nuclei, each ear goes to the two sides. So one lesion in the brain rarely makes you deaf. >> + *Both* sides | after the cochlear nuclei
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The outer cells send most of the signal. >> ? *Outer* hair cells send most of the signal
+False. The inner cells, ninety five per cent. >> f False: the *inner* cells, 95 %. Outer = amplify
+The base hears the high sounds. >> ? The *base* hears the high sounds
+True. It is narrow, and hard. >> v True: *narrow* and stiff
+Calcium enters first, at the tips. >> ? *Calcium* enters first, at the tips
+False. Potassium first. >> f False: *potassium* first, then calcium
+The endolymph is full of potassium. >> ? The *endolymph* is full of potassium
+True. It is the battery. >> v True: the *battery* of the ear
+@recap | Keep five things
+Keep five things. Frequency is the note. Amplitude is the volume. >> +@"Frequency" *Frequency* = note, *amplitude* = volume
+The middle ear. Lever, and area. Twenty times. >> + Middle ear: *lever + area* = × 20
+Bend, potassium, calcium, glutamate. >> + Bend → *K⁺* → Ca²⁺ → *glutamate*
 Inner cells send. Outer cells make it stronger. >> + *Inner* cells send, *outer* cells amplify
-Base, high. Apex, low. >> + Base: *high* sounds. Apex: *low* sounds
+Base, high. Apex, low. >> + *Base* high, *apex* low

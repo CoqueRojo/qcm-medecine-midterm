@@ -1,30 +1,87 @@
 !title: What do the kidneys do all day?
 !sub: Physiology 2 · Renal
 !ac: #0e7490
+!parts: The road of urine | Clean the blood | Words of the urine | Keep it stable | Red cells | Vitamin D | Two hidden jobs | At the exam
 @open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
 A tired woman comes to see you. She is pale. Her blood test says, anaemia. >> T A tired, pale woman: *anaemia*
 Her blood is sick. But the real problem is in her back. >> T But the problem is in her *back*
 Her kidneys. >> T TITLE
+@part 1
+Part one. The road of urine.
 @list | Four parts, one direction
 The two kidneys make the urine. >> + *Kidneys* | make urine
 The ureters carry it down. The bladder keeps it. The urethra takes it out. >> +@"ureters" *Ureters* | carry it && +@"bladder" *Bladder* | stores it && +@"urethra" *Urethra* | takes it out
+@list | Where are they?
+Where are they? High in the back, near the first lumbar vertebra. Behind the peritoneum. >> + *Behind* the peritoneum | at the level of L1
+They are well protected. A capsule, then fat, then a strong layer. >> + *Three* bags | capsule, fat, fascia
+@part 2
+Part two. Clean the blood.
 @vs Job one: clean the blood | OUT, in the urine | KEEP, in the blood
 Out go three wastes. Urea, from proteins. Uric acid, from nucleic acids. Creatinine, from the muscle. >> L@"Urea" *urea* (proteins) && L@"Uric" *uric acid* (nucleic acids) && L@"Creatinine" *creatinine* (muscle)
 And also extra hormones, drugs, and toxins. >> L extra hormones, drugs, toxins
 But three things must stay in the blood. Glucose, albumin, and red cells. >> R@"Glucose" *glucose* && R@"albumin" *albumin* && R@"red" *red blood cells*
+@table w=.32 | Where does the waste come from? | Waste | It comes from
+Learn the origin. The exam loves it. Urea, from proteins. The liver makes it from ammonia. >> + *Urea* | proteins (made by the liver)
+Uric acid, from {DNA|D N A}, and the other nucleic acids. >> + *Uric acid* | nucleic acids
+Creatinine, from the energy store of the muscle. >> + *Creatinine* | creatine phosphate, muscle
+@list | Too much uric acid
+If uric acid stays, it makes crystals. In the foot, gout. In the kidney, stones. >> x *Uric acid* up | gout, and stones
+@part 3
+Part three. The words of the urine.
+@table w=.36 | Something in the urine: its name | In the urine | The word
+Now, some words. They are easy. Albumin in the urine. Albuminuria. >> + *Albumin* | albuminuria
+Sugar. Glucosuria. Think of diabetes. >> + *Glucose* | glucosuria → diabetes
+Red cells. Haematuria. >> + *Red cells* | haematuria
+White cells. Pyuria. Think of pus. >> + *White cells* | pyuria
+Ketones. Acetonuria. >> + *Ketones* | acetonuria
+@quiz
+You find sodium in the urine. Is it a disease? >> ? *Sodium* in the urine. Is it a disease?
+No. Sodium in urine is normal. Glucose, albumin, or red cells are not. >> = *No*, it is normal. Glucose, albumin, red cells are *not*
+@part 4
+Part four. Keep the blood stable.
 @list | Job two: keep the blood stable
 The volume and the pressure. The osmolarity. The salts. And the {pH|P H}. >> +@"volume" Volume and *pressure* && +@"osmolarity" *Osmolarity* && +@"salts" *Electrolytes* && +@"P H" *pH*
 Not the carbon dioxide. That is the job of the lungs. A classic wrong answer. >> + Not PaCO₂! | that is the lungs
+@big | Heart and kidney
+The professor says, a kidney patient is a heart patient. Because of the pressure, and the volume. >> T A *kidney* patient is a *heart* patient
+@part 5
+Part five. Make red cells.
 @fig phy2-ren-R1-0 c=0,0,1,.36 cut w | Job three: make red cells
 Now, our pale woman. The kidney can feel oxygen. When oxygen is low, it sends {EPO|E P O}. >> F && H@"low" ↓ O₂ && H@"E P O" KIDNEY;EPO ↑
 {EPO|E P O} goes to the bone marrow, and the marrow makes red cells. >> F && H@"marrow" bone;marrow && H@"red" ↑ red;cells
 Then oxygen is normal again, and {EPO|E P O} falls. If the kidneys are sick, no {EPO|E P O}. So, anaemia. >> F
+@stage | The mountain
+You go to live on a high mountain. Less oxygen. >> I s:snow 14,30,1.1 | *less O₂*
+The kidney sends {EPO|E P O}. In a big anaemia, one hundred times more. >> I k:kidney 40,46,1.3 | *EPO* up to × 100 && A s k
+The marrow works more. After some time, your blood carries more oxygen. >> I b:bone 64,46,1.2 | marrow && A k b && I r:rbc 88,46,1.2 | more *red cells* && A b r
+@part 6
+Part six. Finish vitamin {D|D}.
 @fig phy2-ren-R1-0 c=0,.57,1,.872 cut w | Job four: finish vitamin D
 The skin starts vitamin D, with the sun. The liver adds one piece. >> F && H@"skin" vitamin D₃;(skin, UVB) && H@"liver" 25-OH-D₃;liver
 And the kidney adds the last one. Now it is active. It is called calcitriol, and the gut takes more calcium. >> F && H@"kidney" KIDNEY && H@"calcitriol" 1,25;CALCITRIOL && H@"gut" ↑ gut;absorption
-@quiz
-You find sodium in the urine. Is it a disease? >> ? *Sodium* in the urine. Is it a disease?
-No. Sodium in urine is normal. Glucose, albumin, or red cells are not. >> = *No*, it is normal. Glucose, albumin, red cells are *not*
-@recap
-Keep three things. Out, urea, uric acid, creatinine. In, glucose, albumin, red cells. >> +@"Out" *Out*: urea, uric acid, creatinine && +@"In," *Stay in*: glucose, albumin, red cells
+@list | The order: liver, then kidney
+Learn the order. First the liver. Twenty five. >> + *Liver* | 25-OH-D₃
+Then the kidney. One, twenty five. Active. >> + *Kidney* | 1,25-(OH)₂-D₃ = calcitriol, active
+So in an old kidney disease, check three things. The red cells, the calcium, and the pressure. >> y Sick kidney: check | red cells, calcium, blood pressure
+@part 7
+Part seven. Two hidden jobs.
+@list | Two jobs that nobody remembers
+Two more jobs. If you do not eat for a long time, the kidney makes sugar. From amino acids. >> + It makes *glucose* | in starvation, from amino acids
+And it destroys old hormones, and free radicals. >> + It *cleans* hormones | and free radicals
+@part 8
+Last part. At the exam.
+@tf | True or false?
+The kidney controls the carbon dioxide of the blood. >> ? The kidney controls *PaCO₂*
+False. The lungs do. >> f False: the *lungs*
+Creatinine comes from the muscle. >> ? *Creatinine* comes from the muscle
+True. From creatine phosphate. >> v True: from *creatine phosphate*
+Glucose in the urine is normal. >> ? *Glucose* in the urine is normal
+False. Think of diabetes. >> f False: think *diabetes*
+The liver gives the active vitamin {D|D}. >> ? The *liver* makes the active vitamin D
+False. The last step is in the kidney. >> f False: last step in the *kidney*
+@recap | Keep five things
+Keep five things. Out, urea, uric acid, creatinine. >> +@"Out" *Out*: urea, uric acid, creatinine
+In, glucose, albumin, red cells. >> + *Stay in*: glucose, albumin, red cells
+Volume, salts, osmolarity, {pH|P H}. >> + *Stable*: volume, osmolarity, salts, pH
 Carbon dioxide is for the lungs. >> + *PaCO₂* = lungs, not kidneys
+{EPO|E P O}, and active vitamin {D|D}. >> + It makes *EPO* and *calcitriol*

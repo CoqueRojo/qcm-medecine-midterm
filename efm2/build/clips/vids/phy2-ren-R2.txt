@@ -1,12 +1,20 @@
 !title: The nephron: a walk along the tube
 !sub: Physiology 2 · Renal
 !ac: #0e7490
+!parts: One small unit | Six stations | The glomerulus | The numbers | ADH | Too much urine | At the exam
 @open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
 Every day, your kidneys filter one hundred and seventy litres. >> T Your kidneys filter *170 litres* a day
 But you make only one litre and a half of urine. >> T But you make only *1.5 litres* of urine
 Where does all the rest go? >> T TITLE
+@part 1
+Part one. One small unit.
 @big | One unit, one million times
 The nephron is a small filter, with a long tube. Each kidney has more than one million. >> T *Nephron* = a filter + a long tube | more than 1 million per kidney
+@list | You lose some every year
+And you lose some. After thirty years old, about one percent every year. It is normal. >> + *− 1 %* a year | after 30 years old
+Two families. Most are short. Fifteen percent have a very long loop. They save the water. >> +@"Most" *85 %* short loops | cortical && +@"Fifteen" *15 %* long loops | juxtamedullary, save water
+@part 2
+Part two. Six stations.
 @fig phy2-ren-R2-0 c=0,.03,1,.79 cut w | Let's walk along the tube
 Station one, the glomerulus. It filters the blood. Water and small things pass. >> F && H@"glomerulus" Glomerulus
 Station two, the proximal tubule. The big worker. It takes back sixty five percent. >> F && H@"proximal" PCT && H@"sixty" 65 % reabsorbed
@@ -14,20 +22,76 @@ Station three, going down. Water leaves. >> F && H@"down" Descending limb && H@"
 Station four, going up. Salt leaves, but no water. >> F && H@"up" Ascending limb && H@"Salt" NaCl leaves
 Station five, the distal tubule. Small corrections, for the salts and the {pH|P H}. >> F && H@"distal" DCT && H@"corrections" fine-tunes
 Station six, the collecting duct. Here, a hormone decides how much water you keep. >> F && H@"collecting" Collecting duct && H@"hormone" water under ADH
+@table w=.34 | Four verbs | Verb | From, to
+So, four verbs. Filter. From the blood, to the tube. Only in the glomerulus. >> + *Filter* | blood → tube (glomerulus)
+Reabsorb. Take back. From the tube, to the blood. >> + *Reabsorb* | tube → blood
+Secrete. From the blood, to the tube, later on the road. >> + *Secrete* | blood → tube, later
+Excrete. Out, with the urine. >> + *Excrete* | out, in the urine
+@part 3
+Part three. The glomerulus.
 @fig phy2-ren-R2-0 c=0,.03,.32,.31 cut | Why is the pressure so high?
 Look at the entry and the exit. The afferent arteriole comes in. The efferent goes out. >> F && H@"afferent" afferent && H@"efferent" efferent && N@"afferent" *Afferent* = arrives && N@"efferent" *Efferent* = exits
 The entry is wide, and the exit is narrow. So the blood pushes hard, and the water goes through. >> F && N@"wide" Wide entry, narrow exit = *high pressure*
+@stage | A hand in a glove
+The professor says, a hand in a glove. The hand is a ball of small vessels. >> I h:hand;c=#d9565b 24,46,1.6 | small *vessels*
+The glove is the capsule. It takes the filtrate. >> C 48,20,44,52,#d6ecf2 | the *capsule* = the glove && t@"takes" 70,48,32 it takes the filtrate
+Between them, special cells stand on their feet. The podocytes. >> t@"podocytes" 50,90,34 between them: the feet of the *podocytes*
+@list | And the mesangial cells?
+Between the vessels, there are other cells. The mesangial cells. They squeeze, to change the flow. >> + They *squeeze* | they change the flow
+And they eat the proteins that are stuck in the filter. >> + They *clean* the filter | they eat stuck proteins
+@part 4
+Part four. The numbers.
 @big | The numbers of the exam
 The kidneys filter one hundred and twenty millilitres per minute. That is two per second. >> T *120 mL/min* = 2 mL per second
 The tubes take back one hundred and nineteen. So one stays, and this is the urine. >> T 120 − 119 = *1 mL/min* of urine
 More than ninety nine percent goes back to the blood. >> T *> 99 %* goes back to the blood
+@table w=.4 | The same number, four ways | In one… | You filter
+The trap is the unit. In one second, two millilitres. >> + *second* | 2 mL
+In one minute, one hundred and twenty. >> + *minute* | 120 mL
+In one hour, seven litres. >> + *hour* | 7.2 L
+In one day, about one hundred and seventy. >> + *day* | about 170 L
+@stage | Follow 100 drops of plasma
+Follow one hundred drops of plasma. They arrive. >> I a:drop;c=#e0b04a 12,46,1.2 | *100* arrive
+Eighty go out, by the efferent. They are not filtered. >> I b:drop;c=#e0b04a 52,18,1.1 | *80* leave: efferent && A a b
+Twenty are filtered. >> I c:filter 52,66,1.2 | *20* filtered && A a c
+More than nineteen go back. Less than one becomes urine. >> I d:drop;c=#e8d44a 88,66,.6 | < 1: *urine* && A c d && t@"nineteen" 84,34,30 *> 19* go back
+@part 5
+Part five. {ADH|A D H}.
 @list | ADH, the hormone of the last station
 {ADH|A D H} opens small water doors, the aquaporins. Water goes back to the blood. So, less urine. >> +@"aquaporins" ADH opens *aquaporins* && +@"back" Water goes *back* to the blood && +@"less" *Less* urine
 Without {ADH|A D H}, you make twenty two litres a day. >> + No ADH | *22.5 L* of urine a day
+@flow | How does ADH open the door?
+How does it open the door? {ADH|A D H} touches its receptor. >> + receptor: *Receptor* | on the collecting duct
+Inside, a second messenger. Cyclic {AMP|A M P}. >> + bolt: *cAMP* | second messenger
+The small doors go to the wall. Aquaporin two. >> + channel;open=1: *Aquaporin 2* | on the wall
+Water goes back. Only water. >> + drop;c=#3a9dcb: *Water* | back to the blood
+@bars L/day 24 | How much urine in a day?
+No {ADH|A D H}. Twenty two litres a day. >> + No ADH | 22.5
+Normal, one and a half. >> + Normal | 1.5
+You are in the desert, a lot of {ADH|A D H}. Less than half a litre. >> + Maximum ADH | 0.4
+@part 6
+Part six. Too much urine.
+@vs Diabetes insipidus: two kinds | brain: Central | kidney: Nephrogenic
+Too much urine, but no sugar in it. Diabetes insipidus. In the central one, the brain makes no {ADH|A D H}. >> L@"brain" the brain makes *no* ADH
+In the nephrogenic one, there is {ADH|A D H}, but the kidney does not listen. >> R@"listen" ADH is there, the kidney *does not listen*
+@list | Two facts from the professor
+{ADH|A D H} has another name, vasopressin. It also closes the vessels. >> + ADH = *vasopressin* | also closes the vessels
+And for him, the collecting duct is not a part of the nephron. >> + *Collecting duct* | not part of the nephron
+@part 7
+Last part. At the exam.
 @quiz
 {ADH|A D H} gives less urine. Is it because it filters less? >> ? ADH gives less urine. Does it *filter* less?
 No. The filter does not change. It takes back more water. >> = *No*: same filter, more water taken back
-@recap
-Keep three things. One hundred and twenty filtered, one in the urine. >> +@"hundred" Filtered *120*, urine *1* mL/min
+@tf | True or false?
+The filtration is two millilitres per second. >> ? GFR = *2 mL per second*
+True. One hundred and twenty per minute. >> v True: *120* per minute
+The efferent arteriole is wider. >> ? The *efferent* arteriole is wider
+False. The afferent. >> f False: the *afferent*
+Water leaves in the ascending limb. >> ? Water leaves in the *ascending* limb
+False. In the descending one. >> f False: in the *descending* limb
+@recap | Keep five things
+Keep five things. One hundred and twenty filtered, one in the urine. >> +@"hundred" Filtered *120*, urine *1* mL/min
 The afferent arteriole is wider than the efferent. >> + *Afferent* wider than efferent
 Down, water leaves. Up, salt leaves. >> + Down: *water*. Up: *salt*
+Sixty five percent in the first tube. >> + *65 %* in the proximal tubule
+{ADH|A D H}. Aquaporins, less urine. >> + *ADH* → aquaporins → less urine

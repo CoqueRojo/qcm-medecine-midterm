@@ -1,10 +1,21 @@
 !title: The filter: who passes, who stays?
 !sub: Physiology 2 · Renal
 !ac: #0e7490
+!parts: How much water? | Three walls | The runner | One pushes, two resist | The stone | Two taps | Too high, too low | At the exam
 @open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
 A runner finishes a marathon. The urine is red. >> T After a marathon, the urine is *red*
 Two days later, it is clear again. >> T Two days later, it is *clear*
 What happened in the filter? >> T TITLE
+@part 1
+Part one. How much water?
+@bars L 45 | A man of 70 kilos
+A man of seventy kilos. More than half is water. Forty two litres. >> + Total water | 42
+Most of it is inside the cells. Twenty eight. >> + In the cells | 28
+Outside, fourteen. And the plasma, only three. >> + Outside | 14 && +@"plasma" Plasma | 3
+@big | Again, and again
+So the kidney cleans all the water of the body four times a day. And the plasma, more than fifty times. >> T@"four" All the water: *4 times* a day && T@"fifty" The plasma: *50 to 60 times* a day
+@part 2
+Part two. Three walls.
 @fig phy2-ren-R3-0 c=0,.015,1,.44 cut | Three walls
 Wall one, the endothelium. It has holes. The blood cells are too big, they stay. >> F && H@"endothelium" ① fenestrated && N@"holes" 1. *Endothelium* with holes: stops cells
 Wall two, the basement membrane. It has a negative charge. Albumin is negative too, so it is pushed back. >> F && H@"membrane" ② basement && H@"Albumin" repels albumin && N@"negative too" 2. *Basement membrane*, negative: stops albumin
@@ -13,19 +24,65 @@ Wall three, the slits between the podocytes. They stop the big negative molecule
 Small things pass. Water, salts, glucose, amino acids, urea, and creatinine. >> L@"Water" water, salts && L@"glucose" *glucose*, amino acids && L@"urea" urea, creatinine
 Blood cells and albumin stay. >> R@"cells" blood cells && R@"albumin" *albumin*
 And a trap. Calcium and iron are small, but when they hold on to a protein, they stay too. >> R@"Calcium" Ca²⁺, iron, T4 *bound to proteins*
-In our runner, the filter had not enough blood during the race. For a short time, it lets red cells pass. >> F
+@big | The trap of albumin
+A trap. Albumin is small enough to pass the second wall. It is stopped by its charge. Not by its size. >> T Albumin: stopped by its *charge*, not its size
+@part 3
+Part three. The runner.
+@stage | Why red urine?
+Now, our runner. During the race, the blood goes to the muscles. >> I m:muscle;k=.6 16,46,1.3 | the *muscles* take the blood
+The kidney has less. The filter suffers, a little. >> I k:kidney 50,46,1.3 | less *oxygen* && A m k
+For a short time, it lets red cells and albumin pass. >> I r:rbc 84,46,1.2 | *red cells* pass && A k r
+Two days of rest, and it is finished. But infection, or a trauma, can do the same. And that is not finished. >> t@"infection" 50,88,34 also: *infection*, trauma
+@part 4
+Part four. One pushes, two resist.
 @fig phy2-ren-R3-0 c=0,.45,1,.645 cut w | One pushes, two resist
 Fifty five pushes out. This is the pressure of the blood. >> F && H@"Fifty" P(H) 55 OUT
 Two forces push back. The proteins, thirty. And the capsule, fifteen. >> F && H@"proteins" π 30 IN && H@"capsule" P(caps) 15 IN
 So what is left? Ten. Only ten millimetres of mercury make all your urine. >> F && H@"Ten" NFP = 55
+@list | From ten, to one hundred and twenty five
+Ten millimetres is small. So why so much urine? Because the filter is very large, and very open. >> + *Kf* = surface × permeability | a big, open filter
+Ten, times twelve and a half. One hundred and twenty five. >> + *10 × 12.5* = 125 mL/min | GFR = NFP × Kf
+In women, about one hundred and five. >> + Women | about *105* mL/min
+And if you lose nephrons, you lose filter. >> x Fewer *nephrons* | smaller Kf, smaller GFR
+@part 5
+Part five. The stone.
+@stage | A stone blocks the way
+A stone blocks the way. The urine stays behind it. >> I s:kidney 18,46,1.4 | a *stone*
+The pressure in the capsule goes up. From fifteen, to twenty five. >> I u:thermo;v=.8 50,46,1.2 | capsule: *25* && A s u
+Now count. Fifty five, minus thirty, minus twenty five. Zero. >> t@"Fifty" 82,34,36 55 − 30 − 25 && t@"Zero" 82,54,50 = *0*
+No more filtration. This is the example of the professor. >> t@"No more" 82,76,32 no filtration
+@part 6
+Part six. Two taps.
 @fig phy2-ren-R3-0 c=0,.649,1,.945 cut | Two taps
 The entry is afferent. The exit is efferent. Do you want more filtration? >> F && N@"entry" Entry = *afferent*, exit = *efferent*
 Close the exit, or open the entry. The pressure goes up. >> F && H@"Close" Constrict EFFERENT && H@"open" Dilate AFFERENT && N@"up" Close the exit, open the entry: *GFR up*
 Now the opposite. Close the entry, or open the exit. It goes down. >> F && H@"Close" Constrict AFFERENT && H@"open" Dilate EFFERENT && N@"down" The opposite: *GFR down*
+@stage | Think of a garden hose
+Think of a garden hose, with holes. Close the end with your finger. The water jumps by the holes. >> C 6,24,60,18,#cfe6f5 | the *hose* && I f:hand;c=#d9a066 78,32,1 | close the *end* && t@"jumps" 36,58,34 more water by the holes
+Close the start. Nothing comes out. The efferent is the end, and the afferent is the start. >> t@"start" 50,76,34 end = *efferent* · start = *afferent*
+@part 7
+Part seven. Too high, too low.
+@vs Both are bad | Too much filtration | Too little
+Too much filtration. The tubes cannot follow. You lose water and salt. >> L@"tubes" the tubes *cannot follow* && L@"lose" you lose water, salts
+Too little. The wastes stay in the blood. Urea, creatinine. We say, azotaemia. >> R@"wastes" the wastes *stay* && R@"azotaemia" *azotaemia*: urea, creatinine up
+The patient is tired, confused, and wants to vomit. >> R@"tired" tired, confused, nausea
+@big | High blood pressure
+And high blood pressure, for years, breaks these small vessels. Then the kidney fails. >> T *Hypertension* for years breaks the filter
+@part 8
+Last part. At the exam.
 @quiz
 You constrict the efferent arteriole. Does the filtration go up, or down? >> ? You constrict the *efferent*. Filtration?
 Up. You close the exit, so the pressure rises in the glomerulus. >> = *Up*: the exit closes, the pressure rises
-@recap
-Keep three things. Albumin is stopped by its negative charge. >> +@"Albumin" *Albumin*: stopped by its negative charge
+@tf | True or false?
+Potassium in the urine is a disease. >> ? *Potassium* in the urine is a disease
+False. Sodium and potassium are normal. >> f False: Na⁺ and K⁺ are *normal*
+Inulin measures the filtration. >> ? *Inulin* measures the GFR
+True. It is filtered, and nothing else. >> v True: filtered, *nothing* else
+You open the afferent arteriole. Less filtration. >> ? You *dilate* the afferent: less filtration
+False. More. >> f False: *more*
+@recap | Keep five things
+Keep five things. Three walls. Cells, albumin, big anions. >> +@"Three" *3 walls*: stop cells, albumin, big anions
+Albumin is stopped by its negative charge. >> + *Albumin*: stopped by its negative charge
 Fifty five, minus thirty, minus fifteen. Ten. >> + 55 − 30 − 15 = *10 mmHg*
 Close the exit, more filtration. Close the entry, less. >> + Efferent closed: *more*. Afferent closed: *less*
+A stone can stop everything. >> + A *stone*: NFP can fall to 0
