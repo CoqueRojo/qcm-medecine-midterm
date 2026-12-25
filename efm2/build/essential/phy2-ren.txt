@@ -1,0 +1,141 @@
+## R1 Introduction — what the kidneys do
+a nitrogenous metabolic wastes glucose (abnormal in urine)
+a endogenous hormones in excess albumin (abnormal in urine)
+a exogenous chemicals: toxins, drugs red blood cells (abnormal in urine)
+a free radicals (detoxified)
+a creatinine catabolism of creatine phosphate (muscle)
+a albumin albuminuria
+a glucose glucosuria
+a erythrocytes haematuria
+a REMEMBER Normal in urine: urea, creatinine, uric acid, sodium (JUN 2023 Q2). Glucose in urine is abnormal.
+a blood volume and pressure · osmolarity · electrolytes (ions) · acid–base (H⁺/HCO₃⁻)
+a ✗ PaCO₂: set by the lungs, not the kidney.
+a CHECK WITH PROF JUN 2023 Q4 asks "blood homeostasis" and offers vitamin D synthesis. On slide 9 blood homeostasis is the 4 items above; vitamin D is on slide 10 (general homeostasis). We answer osmolarity, volume and pressure, electrolytes. MT 2025 Q6 asks "homeostasis" without "blood": there, RAAS, gluconeogenesis, waste removal and EPO can all count.
+a calcitriol liver: 25-hydroxylase → 25-OH-D₃; kidney (proximal tubule): 1-alpha-hydroxylase → 1,25-(OH)₂-D₃ (s17)
+a gluconeogenesis glucose from amino acids in starvation; kidney and liver each recycle lactate from red cells (s21)
+
+## R2 Physiology of the nephron
+l Definition structural and functional unit of the kidney = glomerulus + renal tubule (s2, s4)
+l Number > 1 million per kidney · physiological loss ≈ 1 %/year from age 30 (s2)
+l 3 descending limb of Henle aquaporins: water leaves into the interstitial fluid
+l 6 collecting duct reabsorbs solutes and water from the filtrate
+l Fractions plasma in the afferent arteriole = 100 % → 20 % filtered, 80 % leaves by the efferent arteriole → > 19 % reabsorbed → < 1 % excreted; > 99 % of plasma returns to the circulation (s14)
+a 120 mL/min filtered › 119 mL/min reabsorbed › 1 mL/min urine (≈ 1.5 L/day)
+l ADH binds its receptor › cAMP (second messenger) › aquaporin-2 inserted in the apical membrane › water reabsorbed by osmosis
+l absent (central diabetes insipidus) 105 mL/min 15 mL/min 22.5 L
+l maximal (dehydration) 119.75 mL/min 0.25 mL/min 375 mL
+l Diabetes insipidus central: no vasopressin production or secretion · nephrogenic: kidney resistant to vasopressin · (primary polydipsia: excessive drinking) (s23)
+a TRAP ADH lowers urine volume by increasing water reabsorption. It does not inhibit glomerular filtration.
+a GFR 2 mL/s = 120 mL/min ≈ 170 L/day; urine 1 mL/min ≈ 1.5 L/day → > 99 % reabsorbed.
+l Afferent arteriole larger than efferent. ✗ NOT afferent smaller.
+l TRAP Units: 120 mL/min = 2 mL/s = 7.2 L/h = 172.8 L/day. Check the unit in each option before ticking.
+
+## R3 Glomerular filtration
+a total body water (≈ 60 % of weight) ≈ 42 L → filtered 4 times/day
+a plasma ≈ 3 L → filtered 50–60 times/day (2–3 times/hour)
+a TRAP "ADH reduces urine volume by inhibiting glomerular filtration" is the wrong answer (FINAL Q18): ADH acts on reabsorption (R2).
+l 1 fenestrated endothelium pores 70–90 nm blood cells
+l 2 basement membrane excludes > 8 nm; proteoglycan gel, negative albumin (repelled by charge)
+l 3 filtration slits (podocytes) 30 nm, negative large anions
+a water, electrolytes, glucose blood cells, plasma proteins
+a amino acids, fatty acids, vitamins large anions, most molecules > 8 nm
+a urea, uric acid, creatinine protein-bound calcium, iron, thyroid hormone
+l blood hydrostatic (P_H) 55 out of the capillary
+l CLINIC A kidney stone raises the capsular pressure: at 25 mmHg, NFP = 55 − 30 − 25 = 0, and filtration stops (the prof's example).
+a BEYOND THE SLIDES Inulin is freely filtered and neither reabsorbed nor secreted: its clearance measures the GFR (RESIT 2023 Q5). End-stage renal failure = GFR below 15 mL/min (class test 2026).
+a Glucose, urea, creatinine are small and pass freely.
+a Abnormal urine: albumin, glucose, red cells. ✗ NOT sodium.
+l TRAP Albumin (≈ 7 nm) is smaller than the 8-nm cut-off; it is kept out by its negative charge.
+
+## R4a Regulation of GFR — autoregulation
+l 3 controls renal autoregulation · nervous (sympathetic) · hormonal (s2)
+l Autoregulation nephrons adjust their own flow and GFR without nervous or hormonal control → stable GFR despite changes in systemic BP (s3)
+l Range mean arterial pressure ≈ 70–175 mmHg (s9)
+l myogenic (Bayliss effect) intrinsic stretch of the afferent arteriole → it constricts
+l tubuloglomerular feedback extrinsic NaCl at the macula densa → afferent constricts
+l macula densa tall, closely packed sensory cells of the tubule chemoreceptors: sense NaCl in the filtrate, secrete ATP
+l granular (juxtaglomerular) cells modified smooth muscle around the arterioles contract (constrict the afferent); store renin (R4b)
+l mesangial cells between the capillaries ATP → adenosine; may contract and limit GFR
+l GFR ↑ › NaCl ↑ at macula densa › ATP › adenosine (mesangial cells) › granular cells contract › afferent constricts › GFR back to normal
+l TRAP The myogenic mechanism and TGF both act on the afferent arteriole. The efferent arteriole is the target of angiotensin II (R4b).
+
+## R4b Regulation of GFR — renin–angiotensin–aldosterone
+a 3 renin: angiotensinogen (liver, 453 aa) → angiotensin I (10 aa)
+a 4 ACE (lungs and kidneys): angiotensin I → angiotensin II (8 aa)
+a arterioles (whole body) potent vasoconstriction → BP ↑
+a adrenal cortex aldosterone → Na⁺ and water reabsorbed in the DCT and collecting duct
+a posterior pituitary ADH → water reabsorbed by the collecting duct
+l ↓ blood volume ↑ ↑ ↑ renal baroreceptors → granular cells release renin
+a ↑ plasma volume › atria distended › ANP (and BNP) › ↓ renin, ↓ aldosterone, GFR ↑, Na⁺ reabsorption ↓ › Na⁺ excretion ↑, vasodilation › ↓ volume, ↓ BP
+a renin ANP inulin
+a angiotensin II ACE inhibitors
+a aldosterone (diuretics)
+a ADH
+a TRAP ACE is the enzyme that makes angiotensin II (raises BP); an ACE inhibitor is the drug that lowers BP. Read the word "inhibitor" twice. ADH (vasopressin) is a vasoconstrictor, not a vasodilator.
+a ↑ BP / volume: renin, Ang II, aldosterone, ADH. ↓: ANP, ACE inhibitors. ✗ NOT inulin (no effect).
+a TRAP Inulin is the only option that does not change BP: it is just a marker of GFR (R3).
+
+## R5a Tubular reabsorption — the proximal tubule
+l primary active Na⁺–K⁺ pump, basal surface uses ATP directly
+l secondary active apical symports (SGLT), Na⁺–H⁺ countertransport no direct ATP; depends on the Na⁺ gradient made by the pump
+a glucose filtered (small, < 3 nm, R3) › co-transported with Na⁺ by SGLT (apical) › leaves through the base › 100 % reabsorbed › no glucose in normal urine
+a Only one the only substance filtered and entirely reabsorbed = glucose (not urea, creatinine or Na⁺)
+a BEYOND THE SLIDES glucose appears in urine when blood glucose is high (diabetes: transporters saturated, threshold ≈ 180 mg/dL); low blood glucose never causes glucosuria
+a CHECK WITH PROF On the RESIT 2023 scan, a pencil mark ticks urea for Q4 ("entirely reabsorbed"). The slides say glucose: "normally all glucose is reabsorbed" (s14).
+l Na⁺ active
+l Cl⁻ passive (follows Na⁺)
+l H₂O follows salt by osmosis
+l How much 65 % (2/3) of the glomerular filtrate; also secretes substances into the tubular fluid (s15)
+l Output volume reduced to 1/3, but still isosmotic (s3)
+l PCT: 65 %, lots of mitochondria, fluid still isosmotic.
+l TRAP The SGLT does not use ATP itself. It is still called active (secondary), because it depends on the pump.
+l TRAP After the PCT the fluid is smaller but not more concentrated: it is still isosmotic (300 mOsm).
+
+## R5b Loop of Henle, countercurrent multiplier & ADH
+l PCT 65 % (with salt) —
+l descending limb 20 % continuous, unregulated
+a later in the nephron final 15 % hormonal
+l descending freely permeable (aquaporins) impermeable concentrates → 1200–1400 mOsm at the tip
+l ascending impermeable active Na⁺ transport, Cl⁻ follows passively dilutes → 100 mOsm at the top
+l all at 300 (isoosmotic) › PUMP: Na⁺ out of ascending (400 / 200) › EQUILIBRATE: water leaves descending › FLUID ADVANCES › repeat › deep medulla ≈ 1200
+l Goal kidneys maintain plasma osmolarity at 300 mOsm (s40)
+a posterior pituitary releases ADH › binds its receptor on the collecting-duct cell › cAMP › aquaporin-2 inserted › water reabsorbed › ↓ urine volume
+a Not ADH does not reduce filtration, does not act on the PCT, and is not a vasodilator; it is a vasoconstrictor (vasopressin)
+a SETTLED BY THE RECORDING MT 2025 Q7 A "ADH is a vasoconstrictor" = TRUE: in lecture 2 the prof explained that ADH = vasopressin and constricts vessels. "Secreted by the posterior pituitary" = TRUE (it is made in the hypothalamus). A "peptide hormone secreted by the right atrium" is ANP, not ADH (R4b).
+l BEYOND THE SLIDES Diabetes insipidus = no ADH effect: large volumes of dilute urine. Severe dehydration = maximal ADH: small volume of concentrated urine.
+l Countercurrent = opposite flow in adjoining tubes; goal: plasma at 300 mOsm.
+l TRAP The 20 % of the descending limb is unregulated. Only the final 15 % is under hormonal control.
+a TRAP ADH reduces urine by increasing water reabsorption in the collecting duct, never by decreasing filtration.
+
+## R6 Acid–base balance
+l 7.35–7.45 (7.40) normal
+l Urine pH 5.0–8.0; gastric fluid 0.5–2.0; intracellular ≤ 7.0 (s4)
+l Hyperkalaemia acidosis shifts K⁺ out of cells (low intracellular pH blocks K⁺ uptake; H⁺ displaces K⁺) (s5–6)
+l chemical buffers bind H⁺ or OH⁻ quickly, hide them until excreted; bicarbonate = most important extracellular buffer
+l lungs ↓ pH → ↑ alveolar ventilation → CO₂ blown off
+a kidneys excrete H⁺, NH₄⁺; reabsorb HCO₃⁻; slowest
+l Control HCO₃⁻ → kidneys · PCO₂ → lungs (s12)
+l Only exit kidney = slowest, but the only way to eliminate acids other than carbonic acid (s15)
+a HCO₃⁻ cannot cross › converted to CO₂ + H₂O by carbonic anhydrase › CO₂ crosses into the cell › reaction reversed: HCO₃⁻ made again › HCO₃⁻ to the interstitium with Na⁺
+l Where filtered 4320 mEq/day: PCT 85 % · loop 10 % · distal > 4.9 % · urine ≈ 1 mEq/day (s22)
+a TRAP The kidney does not secrete HCO₃⁻ into the urine: it reabsorbs it and secretes H⁺. This is the wrong option asked 3 times.
+l Floor urine pH never below 4.5 (s24)
+l ammonia deamination of amino acids NH₃ → NH₄⁺
+l TRAP Acidosis gives hyperkalaemia, not hypokalaemia.
+
+## RX The urinary tract in the clinic
+a kidney stones ✓ cause
+a prostate cancer ✓ cause
+a central diabetes insipidus ✗ (dilute urine, no bleeding)
+a gastric cancer ✗ (not urinary)
+a risk factors hypercalcaemia · high uric acid · repeated UTIs · dehydration (all 4 ✓)
+a symptoms sudden severe lower-back pain · haematuria · fever and chills if infected
+a ✗ not a symptom polyuria
+a painful stone in the ureter, triggering smooth-muscle spasms
+a bladder cancer risks tobacco smoke · chemotherapy young age · beer potomania
+a incontinence "bladder weakness" · involuntary loss of urine · taboo · ↑ with age —
+a prostate controls urine flow · acts as a filter · produces PSA inhibits erection
+a ESRD end-stage renal failure = GFR < 15 mL/min (R3)
+a CHECK WITH PROF The answer key of the prostate question (RESIT 2023 Q13, FINAL Q12) is not official: the wrong statement is probably "inhibits erection".
+l TRAP A big stone in the renal pelvis may be painless; the small stone moving down the ureter is the painful one.
+

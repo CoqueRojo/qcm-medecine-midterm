@@ -1,0 +1,18 @@
+/* Essentials: the summary with only the lines that come up in the exam (essential.js) */
+.es-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 13px;margin:0 0 13px}
+.es-n{margin:0;flex:1 1 260px;font-size:14.5px;line-height:1.45;color:var(--muted)}
+.es-n b{color:var(--ink);font-weight:700}
+.es-k{margin-left:3px;padding-left:5px;border-left:3px solid var(--red);color:var(--ink);font-weight:600}
+/* what goes away: every part but the summary and the test, the questions of the margin, the lines not kept */
+.sum.es>.snav,.sum.es>.part:not(#s):not(#t),.sum.es .es-x,.sum.es .cue,.sum.es .goal,.sum.es .hot,.sum.es .rbar,.sum.es .extra,.sum.es .in3,.sum.es #s>.pass,.sum.es #s>.ph{display:none!important}
+.sum.es .sec .bd{font-size:16px;color:var(--ink)}
+.sum.es section.sec{grid-template-columns:minmax(0,1fr)}
+.sum.es .boxes{grid-template-columns:minmax(0,1fr)}
+.sum.es .side{display:block}
+/* a line asked in a real paper; no bar when every line was */
+.sum.es-mix.es .es-a:not(tr){position:relative}
+.sum.es-mix.es .es-a:not(tr)::after{content:"";position:absolute;left:calc(var(--esx,0px) - 11px);top:2px;bottom:2px;width:3px;border-radius:2px;background:var(--red)}
+.sum.es-mix.es .boxes .es-a::after{left:-8px}
+.sum.es-mix.es .es-a.es-1::after{bottom:auto;height:1.35em}
+.sum.es-mix.es tr.es-a>td:first-child{box-shadow:inset 3px 0 0 var(--red)}
+.sum.es .es-c{color:var(--muted)}
