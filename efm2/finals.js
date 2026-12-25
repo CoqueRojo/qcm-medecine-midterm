@@ -12,7 +12,11 @@
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
       (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
    cas: questions on a patient case (AI) in one paper, at most: the real papers have few of them
-   After any news on what is examined: change ch and OFF here, then node build/finals_build.js --new <module> */
+   one: the two halves of one lecture share one question of a full paper (one of them, by lot); a longer paper has both
+   FOCUS: chapters to work on first. Semiology 1 (SAM, 25 Dec 2026, from the class delegate, NOT confirmed by the professor): in
+          Endocrine every lecture can come, but mostly thyroid, parathyroid, adrenal and diabetes: 9 questions out of 12, the
+          3 other lectures keep one each. The share of Endocrine in the paper does not change
+   After any news on what is examined: change ch, FOCUS and OFF here, then node build/finals_build.js --new <module> */
 (() => {
   const CFG = {
     anat3: [
@@ -28,7 +32,7 @@
     sem1: [
       { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 12, r: [7, 79, 14], cas: 1, ch: { R1a: 1.9, R1b: 1.9, R2a: 1.7, R2b: 1.7, R3a: 1.8, R3b: 1.6, R3c: 1.4 } },
       { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 13, r: [11, 39, 50], cas: 1, ch: { C1: 2.3, C2: 2.3, C3: 2.2, C4: 2.1, C5: 2, C6: 2.1 } },
-      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, ch: { E1a: 1, E1b: 1, E2: 1.6, E3: 1.4, E4a: 1.1, E4b: 1, E5: 1.2, E6a: 1.4, E6b: 1.1, E7: 1.2 } },
+      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
       { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 53, 13], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
       { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
@@ -37,6 +41,7 @@
       { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, r: [100, 0, 0], cas: 0, ch: { A0: 4, A1: 5.2, A2: 4.8, A3: 4.8, A4: 6.2 } }],
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
+  const FOCUS = { sem1: { sub: 'end', ch: ['E2', 'E3', 'E4a', 'E4b', 'E6a', 'E6b'], what: 'thyroid, parathyroid, adrenal and diabetes', by: 'the class delegate' } };
   const N = 50, MIN = 60;
   const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
 
@@ -96,6 +101,13 @@
     return out;
   }
 
+  // the chapters of one paper: when two halves of a lecture have less than 2 questions together, one of them, by lot, takes its place
+  function chOf(p, n, rnd) {
+    const ch = Object.assign({}, p.ch), tot = Object.values(p.ch).reduce((a, b) => a + b, 0);
+    for (const [a, b] of p.one || []) if ((ch[a] + ch[b]) * n / tot < 2 - 1e-9) { const [x, y] = rnd() < .5 ? [a, b] : [b, a]; ch[x] += ch[y]; delete ch[y]; }
+    return ch;
+  }
+
   /* One exam. qs: the questions of the module. o: { rnd, part: id of one part only, n, prof: share of prof questions,
      weight(q): how much this question is wanted now (never seen, missed, seen yesterday ...), avoid: Set of ids, top: take the
      likeliest ones first instead of drawing }.
@@ -110,10 +122,10 @@
     }
     const ids = [], split = [], used = [];
     for (const p of parts) {
-      const at = {}; for (const c in p.ch) at[c] = [];
+      const ch = chOf(p, p.n, rnd), at = {}; for (const c in ch) at[c] = [];
       for (const q of qs) if (at[q.ch] && p.subs.includes(q.sub) && usable(q) && !avoid.has(q.id)) at[q.ch].push(q);
       const cap = {}; for (const c in at) cap[c] = at[c].length;
-      const quota = quotas(p.ch, p.n, cap, rnd), got = [];
+      const quota = quotas(ch, p.n, cap, rnd), got = [];
       // like the real papers of the prof: how many patient questions, and how many questions with 1, 2 or 3 right options
       const full = CFG[mid].find(x => x.id === p.id).n, maxCas = Math.round(p.cas * p.n / full), have = [0, 0, 0];
       const room = q => !p.r || have[q.a.length - 1] < p.r[q.a.length - 1] * p.n / 100;
@@ -141,8 +153,8 @@
       };
       let miss = 0;
       for (const c of shuffle(Object.keys(quota), rnd)) miss += take(c, quota[c]);
-      for (const c of shuffle(Object.keys(p.ch), rnd)) { if (!miss) break; miss = miss - 1 + take(c, 1); }
-      for (let g = 0; miss && g < 40; g++) for (const c of shuffle(Object.keys(p.ch), rnd)) if (miss && !take(c, 1)) miss--;
+      for (const c of shuffle(Object.keys(ch), rnd)) { if (!miss) break; miss = miss - 1 + take(c, 1); }
+      for (let g = 0; miss && g < 40; g++) for (const c of shuffle(Object.keys(ch), rnd)) if (miss && !take(c, 1)) miss--;
       // two questions of one patient stay together, in the order of the case
       const units = {}; for (const q of got) (units[q.case || q.id] = units[q.case || q.id] || []).push(q);
       const list = shuffle(Object.values(units), rnd).flatMap(u => u.sort((a, b) => a.id < b.id ? -1 : 1));
@@ -151,7 +163,7 @@
     return { ids, parts: split };
   }
   const chapters = mid => (CFG[mid] || []).flatMap(p => Object.keys(p.ch));
-  const api = { N, MIN, CFG, OFF, usable, isProf, likely, twin, draw, chapters, SETS: {} };
+  const api = { N, MIN, CFG, OFF, FOCUS, usable, isProf, likely, twin, draw, chapters, SETS: {} };
   if (typeof window !== 'undefined') window.EFM2_FINALS = api;
   if (typeof module !== 'undefined') module.exports = api;
 })();

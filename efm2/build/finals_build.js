@@ -28,7 +28,9 @@ function check(mid, sets, qs) {
     qq.forEach(q => { if (!ok.has(q.ch) || !F.usable(q)) err.push(`${n}: ${q.id} must not come`); if (seen.has(q.id)) err.push(`${n}: ${q.id} twice`); seen.add(q.id); });
     for (const p of F.CFG[mid]) {   // balanced: as many questions per chapter as finals.js says, rounded, and never 0
       const tot = Object.values(p.ch).reduce((a, b) => a + b, 0);
-      for (const c in p.ch) { const e = p.ch[c] * p.n / tot, x = qq.filter(q => q.ch === c && p.subs.includes(q.sub)).length;
+      const pair = (p.one || []).filter(l => l.reduce((t, c) => t + p.ch[c], 0) * p.n / tot < 2 - 1e-9);   // two halves of a lecture for one place
+      for (const l of [...pair, ...Object.keys(p.ch).filter(c => !pair.flat().includes(c)).map(c => [c])]) {
+        const c = l.join('/'), e = l.reduce((t, c) => t + p.ch[c], 0) * p.n / tot, x = qq.filter(q => l.includes(q.ch) && p.subs.includes(q.sub)).length;
         if (x < Math.max(1, Math.floor(e + 1e-9)) || x > Math.max(1, Math.ceil(e - 1e-9))) err.push(`${n}: ${x} questions of ${c}, expected about ${e.toFixed(1)}`); }
     }
     qq.forEach((q, i) => qq.slice(0, i).forEach(r => { if (q.sub === r.sub && !(q.case && q.case === r.case) && F.twin(q, r)) err.push(`${n}: ${q.id} = ${r.id}`); }));
