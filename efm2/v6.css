@@ -520,5 +520,6 @@ section.sec{border-radius:var(--r3)}
   .shead .badge{width:44px;height:44px;font-size:15px}
   .snav a{padding:13px 8px}
 }
+[data-theme=dark] :is(.mini,.cdk .mini){color:#8ec9ee}
 @media (max-width:360px){[data-cho] b{hyphens:auto;overflow-wrap:anywhere}}
 @media print{.trc{display:none!important}.plate,.monitor,.station{background:none!important;color:#000!important}}

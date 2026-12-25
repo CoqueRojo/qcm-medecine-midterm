@@ -156,3 +156,15 @@ SAM asked for a button that keeps, in a chapter summary, only the sentences that
 - Summaries H1 to H5: `build/summaries/rewrite/rw/vf-vf-H*.txt`. AI questions and cases: `# CH H` in `build/ai/vf-vf.txt` and `build/ai/final/vf-vf.txt`.
 - No real question on purpose: no past paper of Pr Haoudar has one on this lecture, and SAM had the 38 questions of the Immunology module (another subject) taken off on 25 December 2026. Do not put them back.
 - `node build/finals_build.js --swap vf H 3` put 3 questions of the chapter in each fixed final paper; the other 47 did not move.
+
+## Key signs (`#/signs`, 25 Dec 2026)
+
+Asked by SAM: for each disease, the signs that make you recognise it at once (to learn by heart), apart from the ones found in many diseases.
+Page `#/signs/<module>/<part>-<chapter>`, part "Key signs" of each summary (`k`, kept in Essentials mode), line "To know by heart" in the corrections, quiz "Which one is it?".
+
+- Texts: `build/signs/<module>.txt`, then `node build/signs/build.js` (checks, then writes `signs/<module>.js` and `signs/index.js`). `--words` lists the words that the summary does not have: read them.
+- Format: `## sem1-res-R1a`; `= name`; `! line to learn` (what only this disease has); `- signs seen in many diseases`; `x what it is taken for: the difference`; `? ids of the real questions`; `~ names never offered together in the quiz; ...`; `*` = not in the quiz.
+- Every sign comes from the summary of its chapter: each number must be there, and the name must not be in the line to learn.
+- **"Asked by the prof" only when it is sure** (SAM's rule): the name is on the paper, or the question is in the slides. `SOFT` in `build.js` = real recent exams copied without a name ("In a recent exam"); `NONAME` and former professors = "In an older exam". Mock exams and student sheets are refused.
+- A module that has a file must cover every chapter of its final. New past paper: add the ids to the `?` lines.
+- Code: `signs.js`, `signs.css` (classes `ks-`, box `ks-box`). Progress: `S.sg`. Test: `build/tests/signs.js`.

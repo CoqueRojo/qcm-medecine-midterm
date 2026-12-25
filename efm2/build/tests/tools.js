@@ -24,7 +24,7 @@ const news = p => p.$$eval('.tl-row a', l => l.filter(a => a.querySelector('.tl-
     ok(!d.cut.length && await wide(p) === 0, `${tag}: no name cut, the page does not slide sideways`, d.cut);
     await p.click('.tl-dock header a'); await p.waitForTimeout(400);
     const v = await p.evaluate(() => ({ n: document.querySelectorAll('.tl-t').length, say: [...document.querySelectorAll('.tl-t')].filter(a => a.querySelector('.tl-m svg') && a.querySelector('.tl-w>span')).length, news: document.querySelectorAll('.tl-new li').length }));
-    ok(v.n === 16 && v.say === 16 && v.news >= 5 && await wide(p) === 0, `${tag}: #/tools shows the 16 tools, each with its picture and its sentence, and what is new`, JSON.stringify(v));
+    ok(v.n === 17 && v.say === 17 && v.news >= 5 && await wide(p) === 0, `${tag}: #/tools shows the 17 tools, each with its picture and its sentence, and what is new`, JSON.stringify(v));
     if (/phone/.test(tag)) {
       ok(await p.getAttribute('#tabbar [data-tab="tools"]', 'aria-current') === 'page', `${tag}: Tools is a button of the bar below`);
       await go(p, '#/'); await p.click('#tabbar [data-tab="tools"]'); await p.waitForTimeout(300); ok(await p.isVisible('.tlp'), `${tag}: it opens the page`);
@@ -33,7 +33,7 @@ const news = p => p.$$eval('.tl-row a', l => l.filter(a => a.querySelector('.tl-
     ok(!p.errs.length, `${tag}: no error`, p.errs); await p.context().close();
   }
   const p = await open(b, { viewport: { width: 1280, height: 800 } }, T);
-  const n0 = await news(p); ok(n0.join() === '#/videos,#/quick,#/weak', 'New: the tools of the last 3 days', n0);
+  const n0 = await news(p); ok(n0.join() === '#/videos,#/signs,#/quick,#/weak', 'New: the tools of the last 3 days', n0);
   // every address of the row, the page and the news opens a page, not the home page
   const links = await p.evaluate(() => [...document.querySelectorAll('.tl-row a')].map(a => a.getAttribute('href'))); await go(p, '#/tools');
   const more = await p.$$eval('.tlp a', l => l.map(a => a.getAttribute('href'))), dead = [];
