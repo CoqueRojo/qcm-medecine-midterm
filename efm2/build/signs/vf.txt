@@ -1,0 +1,1202 @@
+# VITAL FUNCTIONS AND FIRST AID · "Key signs" (format: see build.js)
+
+## vf-vf-A1
+= Normal intracranial pressure
+! 5 to 15 mmHg
+x Raised: 20 mmHg or more
+= Raised intracranial pressure
+! 20 mmHg or more, and it LASTS
+- a short rise with pain, fever or cough is normal
+x 5 to 15 mmHg: normal
+? vfem04
+= Choroid plexus
+! MAKES the CSF: about 500 mL a day
+x Arachnoid granulations: absorb it
+= Arachnoid granulations
+! ABSORB the CSF into the venous sinuses
+x Choroid plexus: makes it
+= Blood-brain barrier
+~ Vasogenic oedema
+! tight junctions: when they open, PLASMA leaks out of the vessels
+x Na⁺/K⁺ pump: when it fails, the cell itself swells
+
+## vf-vf-A2
+= Monro-Kellie doctrine
+! the TOTAL volume in the skull is FIXED: one goes up, another must go down
+x "More blood, more CSF" is false
+? vfmid01 vfmt08
+= Compensated phase
+! a mass, but a NORMAL ICP: CSF and venous blood leave the skull
+- the patient may look fine
+x A normal ICP is not always reassuring
+? vfem01
+= Uncompensated phase
+! after the KNEE of the curve: each extra millilitre raises the ICP a LOT
+x Flat part of the curve: there is still room
+= What moves first in the skull
+! CSF and VENOUS BLOOD
+x The brain can hardly be compressed
+? vfem01
+*
+
+## vf-vf-A3
+= Cerebral perfusion pressure
+! MAP − ICP
+x Not the systolic, not the diastolic, not the heart rate
+? vfmid02 vfmt04
+= Autoregulation of the brain
+~ Cerebral perfusion pressure
+! the flow stays the same for a CPP from 60 to 160 mmHg
+x Outside: the flow follows the pressure
+? vfmid03 vfmt15
+= CPP below 60
+! the brain becomes ISCHAEMIC
+x Above 160: hypertensive encephalopathy
+? vfmid03 vfmt15
+= CPP above 160
+! HYPERTENSIVE ENCEPHALOPATHY: too much flow
+x Below 60: ischaemia
+? vfmid03 vfmt15
+= High CO₂
+~ Pump failure (opioids); Hypoventilation; Hypercapnia; Fast and shallow breathing; Opioid overdose; Tired asthma patient; Normal A-a gradient with low O₂
+! the brain vessels OPEN: more blood, the ICP goes UP
+x Fast breathing: CO₂ down, ICP down
+? vfem05
+
+## vf-vf-A4
+= Vasogenic oedema
+~ Blood-brain barrier
+! the BARRIER leaks: tight junctions open (tumour, infection)
+- headache, high ICP
+x Cytotoxic: the pump of the cell fails
+? vfem02
+= Cytotoxic oedema
+! the Na⁺/K⁺ PUMP fails, the cell swells from INSIDE (stroke)
+- headache, high ICP
+x Vasogenic: water BETWEEN the cells
+? vfem02
+= Interstitial oedema
+~ Hydrocephalus on the CT
+! CSF crosses the EPENDYMA: hydrocephalus
+- headache, high ICP
+x Vasogenic: plasma, not CSF
+? vfem02
+= Osmotic oedema
+! high SODIUM corrected too FAST: the plasma is too dilute
+- headache, high ICP
+x Cytotoxic: no energy in the cell
+? vfem02
+= Hydrocephalus on the CT
+~ Interstitial oedema
+! BIG ventricles + FLAT sulci
+- headache, vomiting
+x Widened sulci: not this
+
+## vf-vf-A5
+= Raised intracranial pressure
+~ Cushing triad; Uncal herniation; Tonsillar herniation
+! PAPILLOEDEMA + PROJECTILE vomiting + nerve VI palsy
+- headache, blurred vision, drowsy
+x Low blood pressure and swollen legs: not signs of it
+? vfem01 vfmid05 vfmt06
+= Cushing triad
+! HIGH pressure + SLOW heart + IRREGULAR breathing: herniation is near
+- headache, drowsy
+x Shock: LOW pressure + FAST heart
+? vfmid05
+= Uncal herniation
+! the pupil of ONE side dilates: nerve III
+- coma
+x Tonsillar: the breathing stops
+= Tonsillar herniation
+! the BREATHING stops: the medulla is crushed
+- coma
+x Uncal: one large pupil
+= Raised pressure in a baby
+! the FONTANELLE bulges
+- vomiting, drowsy
+x A normal-looking head proves nothing
+= Causes of raised ICP
+! haematoma, tumour, ABSCESS, encephalitis, too much CSF
+x Septic shock, bleeding of the scalp: not causes
+? vfmid04 vfmt07
+*
+
+## vf-vf-A6
+= Mannitol
+! pulls WATER from the brain into the vessels
+x Isotonic and hypotonic fluids do not treat ICP
+? vfem05 vfmid06
+= Acetazolamide
+! LESS CSF is made
+x Mannitol: less water in the brain
+? vfmid06
+= Short hyperventilation
+~ Hyperventilation (panic attack)
+! less CO₂, so the brain vessels NARROW
+x Hypoventilation makes it worse
+? vfem05
+= Head of the bed above 30°
+! the VENOUS blood drains out
+x Lying strictly flat: no
+? vfmid06
+= Steroids
+! only for VASOGENIC oedema: brain tumour
+x Not for the other oedemas
+= Surgery
+! the only DEFINITIVE treatment of a mass or a haematoma
+x Everything else only buys time
+= Ventricular drain
+! MEASURES the ICP and lets the CSF out
+x MAP in the carotid does not measure it
+? vfem03
+
+## vf-vf-B1
+= Shock
+~ Lactate above 2 mmol/L
+! O₂ DELIVERY is below the NEEDS of the cells
+- fast pulse, pallor
+x It is not just a low blood pressure
+= Veins
+! hold about ⅔ of the BLOOD: the reservoir
+x Arterioles: the resistance
+= Arterioles
+! the RESISTANCE of the circulation
+x Veins: the reservoir. Capillaries: the exchange
+= Capillaries
+! the only place where O₂ is EXCHANGED
+x Arterioles: resistance
+
+## vf-vf-B2
+= Cardiac output
+! HEART RATE × STROKE VOLUME, about 5 L/min
+x Urine output, respiratory rate: not in it
+? vfmt02
+= Preload
+~ Early haemorrhage; Bleeding; Hypovolaemic shock; Compensation of a haemorrhage; Shock after a bleeding
+! how FULL the ventricle is before it contracts: falls when you BLEED
+x Afterload: what it pushes against
+? vfmt09
+= Afterload
+! what the ventricle PUSHES AGAINST: rises in a massive pulmonary embolism
+x Preload: the filling
+= Contractility
+! how strongly it SQUEEZES: falls in a heart attack; the whole curve moves
+x Frank-Starling: moving along the same curve
+= Frank-Starling law
+! more FILLING, stronger beat: moving ALONG the curve
+x Contractility: a new curve
+
+## vf-vf-B3
+= Mean systemic filling pressure
+! about 7 mmHg everywhere when the heart STOPS
+x CVP: the pressure in the right atrium
+= Sympathetic stimulation
+! output UP, CVP DOWN
+x Heart failure: output down, CVP up
+= Heart failure
+~ Cardiogenic shock
+! output DOWN, CVP UP
+- tired, breathless
+x Bleeding: output down, CVP DOWN
+= Bleeding
+~ Early haemorrhage; Hypovolaemic shock; Compensation of a haemorrhage; Shock after a bleeding; Preload
+! output DOWN, CVP DOWN: less blood comes back
+- pallor, fast pulse
+x Heart failure: CVP up
+? vfmt09
+
+## vf-vf-B4
+= Early haemorrhage
+~ Bleeding; Hypovolaemic shock; Compensation of a haemorrhage; Shock after a bleeding; Preload
+! NORMAL pressure: the flow falls, the resistance rises
+- fast pulse, thirst
+x A normal pressure does not exclude shock
+= Septic shock
+~ Distributive shock
+! LOW resistance; the venous O₂ saturation is normal or HIGH
+- fever, fast pulse, low pressure
+x The other shocks: high resistance, low venous saturation
+? vfmt03
+= Low venous saturation (SvO₂)
+! the flow is too LOW: the tissues take MORE O₂ (normal is 70 to 75 %)
+x Sepsis: normal or high
+= Fick principle
+! VO₂ = CO × (arterial − venous O₂ content)
+x MAP = CO × SVR: the pressure
+
+## vf-vf-B5
+= Lactate above 2 mmol/L
+~ Shock
+! cells WITHOUT enough O₂, even if the pressure is still normal
+x Ketoacids: diabetes, not shock
+? vfem26
+= Metabolic acidosis of shock
+~ Lactate above 2 mmol/L; Kussmaul breathing; Diabetic ketoacidosis
+! less O₂ → ANAEROBIC metabolism → LACTIC acid
+x Not ketoacids, not vomiting
+? vfem26
+= The three windows of shock
+! MOTTLED cold skin + little URINE + CONFUSION
+- fast pulse
+x Polyuria and a refill under 1 second: not shock
+? vfmt10
+= Compensation of a haemorrhage
+~ Early haemorrhage; Bleeding; Hypovolaemic shock; Shock after a bleeding; Preload
+! baroreceptors, VASOCONSTRICTION, RENIN: water and salt are kept
+- fast pulse, pallor, thirst
+x Polyuria: never
+? vfmt05
+= Hypotension (MAP below 65)
+~ The three windows of shock; Compensation of a haemorrhage; Lactate above 2 mmol/L
+! a LATE sign of shock
+x Never wait for it
+
+## vf-vf-B6
+= Hypovolaemic shock
+~ Early haemorrhage; Bleeding; Compensation of a haemorrhage; Shock after a bleeding; Preload
+! output LOW, CVP LOW, resistance HIGH: cold, thirsty, flat neck veins
+- fast pulse, low pressure
+x Cardiogenic: CVP HIGH
+? vfmt09
+= Cardiogenic shock
+~ Heart failure
+! output LOW, CVP HIGH, resistance HIGH: the PUMP fails (heart attack, acute mitral leak)
+- fast pulse, low pressure, cold skin
+x Tamponade and embolism: obstructive, not this one
+? vfmt12
+= Distributive shock
+~ Septic shock
+! the only one with LOW resistance
+- fast pulse, low pressure
+x The 3 others: high resistance
+? vfmt03
+
+## vf-vf-B7
+= Septic shock
+~ Distributive shock
+! WARM skin early, BOUNDING pulse, FEVER; low resistance
+- low pressure, fast pulse
+x Haemorrhage: cold skin
+? vfmt03
+= Cardiac tamponade
+! DISTENDED neck veins + CLEAR lungs + MUFFLED heart sounds
+- low pressure, fast pulse
+x Cardiogenic: distended veins + CRACKLES
+? vfmt12
+= Cardiogenic shock
+~ Heart failure
+! DISTENDED neck veins + CRACKLES in the lungs, after chest pain
+- low pressure, cold skin
+x Tamponade: clear lungs
+? vfmt12
+= Hypovolaemic shock
+~ Early haemorrhage; Bleeding; Compensation of a haemorrhage; Shock after a bleeding; Preload
+! FLAT neck veins + COLD skin
+- low pressure, fast pulse
+x Tamponade: distended veins
+= Obstructive shock
+~ Cardiac tamponade
+! tamponade, massive pulmonary EMBOLISM, tension PNEUMOTHORAX: the heart is healthy
+- low pressure
+x Heart attack: cardiogenic
+? vfmt12
+
+## vf-vf-B8
+= Noradrenaline
+! TIGHTENS the vessels: resistance up
+x Dobutamine: the heart squeezes harder
+= Dobutamine
+! the heart SQUEEZES harder: contractility up
+x Noradrenaline: vessels
+= V-I-P
+! VENTILATE, INFUSE, PUMP: support that buys time
+x Only treating the cause stops the shock
+= Fluids in cardiogenic shock
+! CAUTION: too much floods the LUNGS
+x Hypovolaemic shock: the fluid fills the tank
+*
+= Swan-Ganz, arterial line, cuff
+! tools for the PRESSURE
+x Echocardiography, thermodilution: the flow
+
+## vf-vf-C1
+= Pump failure (opioids)
+~ Hypoventilation; Hypercapnia; Fast and shallow breathing; Opioid overdose; Tired asthma patient; High CO₂; Normal A-a gradient with low O₂
+! CO₂ goes UP: too little air is moved
+- dyspnoea, low O₂
+x Sick alveoli: O₂ down first
+= Alveolar failure (pneumonia, oedema)
+~ High A-a gradient; Pneumonia (shunt); Shunt
+! O₂ goes DOWN, with a HIGH A-a gradient
+- dyspnoea
+x Pump failure: normal A-a gradient
+= Blood failure (anaemia, CO)
+~ Anaemia; Carbon monoxide poisoning
+! the tissues lack O₂, but the LUNGS are NORMAL
+- tiredness, dyspnoea
+x Alveolar failure: low PaO₂
+= Conducting zone
+~ Dead space; Dead space (pulmonary embolism)
+! only MOVES the air: dead space
+x Alveoli: gas exchange
+
+## vf-vf-C2
+= High compliance
+! lung EASY to fill but slow to empty: EMPHYSEMA
+- dyspnoea
+x Fibrosis: stiff
+? vfmt11 vfmt13
+= Low compliance
+~ Diffusion problem (fibrosis)
+! STIFF lung, fast shallow breathing: FIBROSIS, ARDS, oedema
+- dyspnoea
+x Emphysema: easy to fill
+? vfmt11 vfmt13
+= Surfactant
+! type II cells: LOWERS the surface tension; a PREMATURE baby has none
+x Type I cells: the exchange
+? vfmt13
+= Pneumothorax
+! air in the pleura: the pressure becomes 0 and the lung COLLAPSES
+- chest pain, dyspnoea
+x Normal pleural pressure: always negative
+= Quiet expiration
+! PASSIVE: the lung recoils
+x Inspiration: the diaphragm works
+
+## vf-vf-C3
+= Radius of the airway divided by 2
+! resistance × 16
+x Length × 2: resistance × 2 only
+? vfmt14
+= Vagus nerve (M3)
+! NARROWS the airways + mucus; blocked by ipratropium
+x β2: opens them
+= β2 receptors
+! OPEN the airways: adrenaline, salbutamol
+x Vagus: narrows them
+= Large lung volume
+! resistance goes DOWN: the airways are pulled open
+x Empty lung: resistance up
+? vfmt14
+= Stridor
+! noise on breathing IN: LARGE airway, foreign body
+- dyspnoea
+x Wheeze: small airways, on breathing out
+
+## vf-vf-C4
+= Fast and shallow breathing
+~ Pump failure (opioids); Hypoventilation; Hypercapnia; Opioid overdose; Tired asthma patient; High CO₂; Normal A-a gradient with low O₂
+! same L/min, but most of it stays in the DEAD SPACE: CO₂ rises
+- the patient looks busy breathing
+x Slow and deep: more air reaches the alveoli
+= Hypoventilation
+~ Pump failure (opioids); Hypercapnia; Fast and shallow breathing; Opioid overdose; Tired asthma patient; High CO₂; Normal A-a gradient with low O₂
+! CO₂ UP
+- sleepy
+x Hyperventilation: CO₂ down
+? vfem27
+= Hyperventilation (panic attack)
+~ Short hyperventilation
+! CO₂ DOWN: TINGLING and dizziness
+- anxiety
+x Hypoventilation: CO₂ up
+? vfem27
+= Dead space
+~ Conducting zone; Dead space (pulmonary embolism)
+! the first 150 mL of each breath: NO exchange
+x Alveolar ventilation: the useful part
+
+## vf-vf-C5
+= Shunt
+~ Alveolar failure (pneumonia, oedema); High A-a gradient; Pneumonia (shunt)
+! V/Q = 0: oxygen helps POORLY (pneumonia)
+- dyspnoea, low O₂
+x Low V/Q: oxygen helps
+= Low V/Q
+~ Asthma; Wheeze
+! too little AIR: oxygen HELPS (asthma, COPD)
+- dyspnoea, low O₂
+x Shunt: oxygen helps poorly
+= Dead space (pulmonary embolism)
+~ Conducting zone; Dead space
+! V/Q infinite: air but NO BLOOD
+- dyspnoea, chest pain
+x Shunt: blood but no air
+= Diffusion problem (fibrosis)
+~ Low compliance
+! PaO₂ falls on EXERCISE, CO₂ stays normal or low
+- dyspnoea
+x Hypoventilation: CO₂ up
+= Hypoxic vasoconstriction
+! the vessels CLOSE where there is no air
+x In the rest of the body, low O₂ opens them
+
+## vf-vf-C6
+= Curve shifted to the right
+! O₂ RELEASED more easily: hot, acid, more CO₂, more 2,3-DPG
+x Left: Hb keeps the O₂
+= Carbon monoxide poisoning
+~ Blood failure (anaemia, CO); Anaemia
+! SpO₂ looks NORMAL but it is FALSE: give 100 % O₂
+- headache, confusion
+x Anaemia: SpO₂ normal and true, less haemoglobin
+= Kussmaul breathing
+~ Diabetic ketoacidosis; Metabolic acidosis of shock
+! DEEP and FAST: metabolic ACIDOSIS
+- tiredness
+x Cheyne-Stokes: comes and goes
+? vfem27
+= Anaemia
+~ Blood failure (anaemia, CO); Carbon monoxide poisoning
+! PaO₂ and SaO₂ normal, but little O₂ in the blood
+- tiredness, pallor, dyspnoea
+x CO poisoning: false SpO₂
+= Main drive of breathing
+! CO₂
+x O₂: only when it is very low
+? vfem27
+= Oxygen in COPD with high CO₂
+! aim for 88 to 92 %, NOT more
+x Too much oxygen can raise the CO₂ more
+*
+
+## vf-vf-C7
+= Stridor
+! breathing IN: UPPER airway
+- dyspnoea
+x Wheeze: lower airways
+= Wheeze
+~ Low V/Q; Asthma
+! LOWER airways: asthma
+- dyspnoea
+x Stridor: upper airway
+= Emergency of the upper airway
+~ Stridor
+! DROOLING, stridor at REST, getting worse fast
+- hoarse voice
+x Simple hoarseness: endoscopy, no hurry
+= Residual volume
+! the air that ALWAYS stays: spirometry CANNOT measure it
+x Vital capacity: measured by spirometry
+= Capnography
+! VENTILATION: CO₂ from 35 to 45 mmHg
+x Pulse oximetry: oxygenation only
+= Pulse oximetry
+! OXYGENATION: 95 % or more
+x Capnography: ventilation
+
+## vf-vf-C8
+= Normal A-a gradient with low O₂
+~ Pump failure (opioids); Hypoventilation; Hypercapnia; Fast and shallow breathing; Opioid overdose; Tired asthma patient; High CO₂
+! HYPOVENTILATION or ALTITUDE: the lung is fine
+- dyspnoea
+x High gradient: the lung is sick
+= High A-a gradient
+~ Alveolar failure (pneumonia, oedema); Pneumonia (shunt); Shunt
+! the LUNG itself: V/Q, shunt, diffusion
+- dyspnoea
+x Normal gradient: hypoventilation, altitude
+= Shunt
+~ High A-a gradient; Alveolar failure (pneumonia, oedema); Pneumonia (shunt)
+! NO answer to oxygen
+- dyspnoea, low O₂
+x Low V/Q: gets better with oxygen
+= Respiratory failure
+! PaO₂ about 60 mmHg, SaO₂ below 90 %
+- dyspnoea
+x Hypercapnia: PaCO₂ above 45
+= Hypercapnia
+~ Pump failure (opioids); Hypoventilation; Fast and shallow breathing; Opioid overdose; Tired asthma patient; High CO₂; Normal A-a gradient with low O₂
+! PaCO₂ above 45 mmHg: too little ventilation
+- sleepy, headache
+x Respiratory failure is first a lack of O₂
+
+## vf-vf-C9
+= Obstructive disorder
+! LOW FEV₁/FVC; RV and FRC go UP
+- dyspnoea
+x Restrictive: normal or high ratio
+? vfmt01
+= Restrictive disorder
+! LOW TLC, with a NORMAL or HIGH FEV₁/FVC
+- dyspnoea
+x Obstructive: low ratio, air trapped
+? vfmt01
+= Asthma
+~ Obstructive disorder; Tired asthma patient; Low V/Q; Wheeze
+! gets BETTER with a bronchodilator: ≥ 12 % and ≥ 200 mL
+- wheeze, dyspnoea
+x COPD: not reversible
+= Tired asthma patient
+~ Pump failure (opioids); Hypoventilation; Hypercapnia; Fast and shallow breathing; Opioid overdose; High CO₂; Normal A-a gradient with low O₂
+! CO₂ becomes NORMAL or rises: DANGER
+- wheeze
+x Early attack: low CO₂
+= Opioid overdose
+~ Pump failure (opioids); Hypoventilation; Hypercapnia; Fast and shallow breathing; Tired asthma patient; High CO₂; Normal A-a gradient with low O₂
+! HIGH CO₂ + NORMAL A-a gradient: naloxone
+- sleepy, low O₂
+x Pneumonia: high gradient
+= Pneumonia (shunt)
+~ Alveolar failure (pneumonia, oedema); High A-a gradient; Shunt
+! HIGH gradient, oxygen does almost NOTHING
+- fever, cough, dyspnoea
+x Asthma: oxygen helps
+
+## vf-vf-E1
+= Thirst from osmolarity
+! starts with a rise of only 1 to 2 %
+x Blood volume: a fall of 12 to 15 %
+= Thirst from volume loss
+! needs a fall of 12 to 15 %
+x Osmolarity: 1 to 2 % is enough
+= Lateral hypothalamus
+! APPETITE
+x Ventromedial: satiety
+= Ventromedial hypothalamus
+! SATIETY
+x Lateral: appetite
+= Superior mesenteric artery
+! SMALL bowel + RIGHT colon
+x Inferior mesenteric: left colon
+= Griffiths and Sudeck points
+! WATERSHED areas of the colon: ischaemia starts here
+x Coeliac trunk: stomach, liver, pancreas
+
+## vf-vf-E2
+= Liver damage
+! ALT and AST go UP
+x Function: albumin and PT
+= Liver function
+! ALBUMIN and PROTHROMBIN TIME
+x ALT, AST: damage only
+? vfem29
+= Biliary disease
+! GGT, ALP and BILIRUBIN go UP
+- itch, jaundice
+x ALT, AST: damage of the cells
+= Lipase
+! stays high 8 to 14 days, MORE SPECIFIC of pancreatitis
+x Amylase: 3 to 5 days, not specific
+= Amylase
+! normal again in 3 to 5 days, NOT specific
+x Lipase: 8 to 14 days
+= Stone in the common bile duct
+! see it with MRCP
+- pain, jaundice
+x Cancer of the pancreas: echo-endoscopy
+
+## vf-vf-E3
+= Acute liver failure
+~ Brain oedema of liver failure
+! BLEEDING + JAUNDICE + CONFUSION
+- tiredness, nausea
+x Brain injury: not a cause of it
+? vfem15 vfem17
+= Paracetamol (acetaminophen) poisoning
+! the FIRST drug cause of liver failure: glutathione runs out
+- nausea, or no sign at first
+x Viral hepatitis: another cause
+? vfem11 vfem12 vfem18
+= N-acetylcysteine
+! ANTIDOTE of paracetamol: refills GLUTATHIONE, give it EARLY
+x Do not wait for a late stage
+? vfem16
+= Brain oedema of liver failure
+! AMMONIA → GLUTAMINE → the ASTROCYTES swell
+- confusion, coma
+x "Vasoconstriction" and "less blood flow" are false
+? vfem13
+
+## vf-vf-E4
+= Acute mesenteric ischaemia
+! PAIN OUT OF PROPORTION to a soft belly
+- abdominal pain, vomiting
+x Peritonitis: rigid abdomen, comes late
+= Acute pancreatitis
+! GALLSTONES or ALCOHOL (80 %): the gland digests itself, lipase up
+- abdominal pain, vomiting
+x Mesenteric ischaemia: pain out of proportion
+= First imaging in mesenteric ischaemia
+! CT ANGIOGRAPHY
+x Ultrasound: not first
+*
+= Necrosis of the bowel
+~ Acute mesenteric ischaemia
+! RIGID abdomen + sepsis: SURGERY
+- abdominal pain
+x No necrosis: endovascular treatment
+= Biliary obstruction
+~ Acute pancreatitis
+! treat it with ERCP
+- pain, jaundice
+x MRCP only shows it
+
+## vf-vf-F1
+= Posterior pituitary
+! ADH + OXYTOCIN, made in the HYPOTHALAMUS
+x Anterior: TSH, ACTH, FSH, LH, prolactin, GH
+= Anterior pituitary
+! TSH, ACTH, FSH, LH, PROLACTIN, GH
+x Posterior: ADH and oxytocin
+= ADH
+~ Posterior pituitary; Collecting duct
+! keeps WATER: AQP2 in the collecting duct
+x Aldosterone: keeps sodium
+= Alcohol
+! LOWERS ADH: more urine
+x Pain, nausea, low volume: raise ADH
+= Growth hormone
+~ Anterior pituitary
+! acts through IGF-1 from the LIVER; blocked by GLUCOSE
+x ADH: water
+
+## vf-vf-F2
+= Zona glomerulosa
+! OUTER layer: ALDOSTERONE (salt)
+x Fasciculata: cortisol
+= Zona fasciculata
+! MIDDLE layer: CORTISOL (sugar)
+x Glomerulosa: aldosterone
+= Zona reticularis
+! INNER layer: ANDROGENS (sex)
+x Medulla: adrenaline
+= Adrenal medulla
+! ADRENALINE and noradrenaline
+x Cortex: steroids
+= Aldosterone
+~ Zona glomerulosa; Collecting duct
+! keeps SODIUM, throws out POTASSIUM
+x ADH: water only
+= Cortisol
+~ Zona fasciculata
+! SUGAR up, INFLAMMATION down, holds the blood pressure
+x Aldosterone: salt
+
+## vf-vf-F3
+= Adrenal crisis
+! hypotension that RESISTS fluids and vasopressors, WITHOUT a fast heart
+- vomiting, fever, weakness
+x Septic shock: the heart is fast
+= Lab of an adrenal crisis
+~ Adrenal crisis; Primary adrenal insufficiency
+! sodium LOW, potassium HIGH, glucose LOW
+- tiredness
+x Ketoacidosis: glucose very HIGH
+= Primary adrenal insufficiency
+! the GLAND is destroyed (90 %): cortisol AND aldosterone are missing
+- tiredness, low pressure
+x Secondary: ACTH is missing
+= Secondary adrenal insufficiency
+! the PITUITARY makes too little ACTH
+- tiredness
+x Primary: the gland is destroyed
+= Hydrocortisone
+! treatment of the crisis: give it AT ONCE
+x Never wait for the lab result
+
+## vf-vf-F4
+= β cells
+~ Insulin
+! make INSULIN
+x α: glucagon. δ: somatostatin
+= α cells
+~ Glucagon
+! make GLUCAGON
+x β: insulin
+= δ cells
+! make SOMATOSTATIN: it stops both of the others
+x β: insulin
+= Insulin
+! sugar INTO the cells; stops the breakdown of FAT: no ketones
+x Glucagon: sugar out
+= Glucagon
+! sugar OUT of the liver, into the blood
+x Insulin: puts it away
+= Severe hypoglycaemia
+! CONFUSION, SEIZURES, coma, fast
+- sweating
+x Ketoacidosis: slower, dry, breathes deeply
+
+## vf-vf-F5
+= Diabetic ketoacidosis
+~ Kussmaul breathing; Metabolic acidosis of shock
+! high GLUCOSE + KETONES + ACIDOSIS: deep Kussmaul breathing, FRUITY breath
+- vomiting, abdominal pain, thirst
+x Hypoglycaemia: glucose low, no deep breathing
+= Potassium in ketoacidosis
+! HIGH in the blood, LOW in the whole body
+x Insulin makes it fall: watch it
+*
+= Feared complication of ketoacidosis
+! CEREBRAL OEDEMA
+- headache, sleepy
+x Also: hypokalaemia during the treatment
+= Treatment of ketoacidosis
+! IV INSULIN + WATER and SALT + electrolytes
+x Do not forget the potassium
+
+## vf-vf-F6
+= Thyroid storm
+! above 140 bpm + fever up to 41 °C + AGITATION, after an infection or surgery
+- diarrhoea, vomiting, sweating
+x Thyrotoxicosis: same signs, milder
+= Thyrotoxicosis
+~ Thyroid storm; Graves disease
+! loses WEIGHT but EATS a lot, warm moist skin, tremor
+- fast pulse, nervous
+x Storm: fever, confusion
+= Graves disease
+~ Thyrotoxicosis
+! EXOPHTHALMOS + goitre
+- fast pulse, weight loss
+x De Quervain: a subacute cause
+= Propylthiouracil, methimazole
+! stop the SYNTHESIS of the hormone
+x Iodine: stops the release
+= Iodine
+! stops the RELEASE of the hormone
+x As contrast, it can also start a storm
+= Dexamethasone
+! stops T₄ → T₃
+x β-blocker: only the effects
+
+## vf-vf-G1
+= Glomerular capillary
+! the ONLY one between TWO arterioles
+x Other capillaries: arteriole, then venule
+= Glomerular capillary pressure (60 mmHg)
+~ Glomerular capillary
+! PUSHES the filtrate out
+x Oncotic pressure and Bowman: hold it back
+= Normal GFR
+! 120 mL/min in women, 130 in men: 180 L/day
+x Almost all of it is taken back
+= Creatinine
+! the usual solute to ESTIMATE the GFR
+x BUN: made by the liver from proteins
+= Hormones of the kidney
+~ Granular cells
+! ERYTHROPOIETIN, active VITAMIN D, RENIN
+x Aldosterone: adrenal gland
+
+## vf-vf-G2
+= Granular cells
+~ Hormones of the kidney
+! make RENIN
+x Macula densa: senses the NaCl
+= Macula densa
+! SENSES the NaCl (NKCC2)
+x Granular cells: make renin
+= Angiotensin II
+! squeezes the EFFERENT arteriole more: the GFR is kept
+x Prostaglandins: dilate
+= ANP
+! volume too HIGH: DILATES, sodium leaves
+x Aldosterone: keeps sodium
+= Autoregulation of the kidney
+! 80 to 180 mmHg
+x The brain has other limits
+
+## vf-vf-G3
+= Proximal tubule
+! takes back MOST: 65 % of the sodium, 90 % of the bicarbonate
+x Loop: 25 %
+= Loop of Henle
+! 25 % of the sodium; FUROSEMIDE works here
+x Distal tubule: thiazides
+= Distal tubule
+! 5 % of the sodium; THIAZIDES work here
+x Loop: furosemide
+= Collecting duct
+~ ADH; Aldosterone
+! ALDOSTERONE (ENaC) and ADH (water) decide here
+x Proximal tubule: angiotensin II
+= Aldosterone
+~ Collecting duct
+! SODIUM: the volume and the pressure
+x ADH: water, the concentration
+= ADH
+~ Collecting duct
+! WATER: the concentration of the urine
+x Aldosterone: sodium
+
+## vf-vf-G4
+= Prerenal kidney injury
+! NOT ENOUGH BLOOD arrives: bleeding, diarrhoea, heart failure; REVERSIBLE fast
+- little urine, high creatinine
+x Free haemoglobin, myoglobin: intrinsic
+? vfem07 vfmid07
+= Intrinsic kidney injury
+! the organ ITSELF: tubular NECROSIS first, then drugs, glomerulonephritis
+- little urine, high creatinine
+x Prerenal: the kidney is healthy
+? vfem07 vfmid07
+= Postrenal kidney injury
+! the way OUT is BLOCKED: bladder neck first; both ureters, or one if there is only ONE
+- little urine, flank pain
+x Hepatic failure: not a cause
+? vfem08 vfmid08
+= KDIGO stage 1
+! creatinine × 1.5 to 1.9, or + 0.3 mg/dL
+x Urine below 0.5 for MORE than 12 h: stage 2
+? vfem06
+= Oliguria
+! below 500 mL in 24 h
+x Anuria: below 100 mL
+= Anuria
+! below 100 mL in 24 h
+x Oliguria: below 500 mL
+
+## vf-vf-G5
+= Acute kidney injury, the signs
+! OEDEMA + WEIGHT GAIN + little URINE + confusion
+- tiredness, or no sign at first
+x Weight loss: false
+? vfem10 vfmid11
+= Dialysis is needed
+! fluid overload that resists, uraemic PERICARDITIS, bad ELECTROLYTES or acid-base
+x Oliguria alone: no
+? vfmid12
+= Kidney injury with fluid loss (dry)
+! dry mouth, skin FOLD, low pressure, SUNKEN eyes
+- fast pulse
+x Wet: oedema, weight gain
+= Uraemic encephalopathy
+! ASTERIXIS, stupor, coma in a kidney patient
+- confusion
+x Cerebral haematoma: not a consequence
+? vfem09 vfmid09
+= Atheroembolism
+! BLUE TOE, livedo
+- pain in the foot
+x Allergy to a drug: a rash
+= Distant organs in AKI
+! LUNG oedema, HEART failure and arrhythmia, BRAIN
+x Obstructive lung disease, cerebral haematoma: false
+? vfem09 vfmid09
+*
+
+## vf-vf-H1
+= Bacterial infection
+! HIGH NEUTROPHILS
+- fever
+x Virus: neutrophils normal, lymphocytes can fall
+= Viral infection
+! neutrophils NORMAL, lymphocytes can FALL
+- fever
+x Bacteria: high neutrophils
+= Innate immunity
+~ Macrophage
+! ready in HOURS: epithelium, phagocytes, NK cells, complement
+x Adaptive: days
+= Adaptive immunity
+! needs DAYS: the lymphocytes multiply
+x Innate: hours
+= Macrophage
+~ Innate immunity
+! in the TISSUES, never in the blood
+x Monocyte: in the blood
+= PAMP
+~ Alternative pathway
+! a pattern of the MICROBE
+x DAMP: a damaged cell
+= DAMP
+! a product of a DAMAGED cell
+x PAMP: a microbe
+
+## vf-vf-H2
+= Classical pathway
+! starts with an ANTIBODY
+x Alternative: the surface of the microbe
+= Alternative pathway
+~ PAMP
+! starts on the SURFACE of the MICROBE
+x Lectin: mannose
+= Lectin pathway
+! starts with MANNOSE
+x Classical: an antibody
+= C3b
+! COATS the microbe so that it is EATEN
+x C3a, C5a: inflammation
+= C3a and C5a
+! INFLAMMATION
+x C5b to C9: the hole
+= Membrane attack complex (C5b to C9)
+! BURSTS the microbe
+x C3b: coats it
+= TNF and IL-1
+! open the endothelium and give FEVER
+x IL-10, TGF-β: calm down
+= IL-10 and TGF-β
+! the BRAKES: they calm the inflammation
+x TNF, IL-1: fever
+
+## vf-vf-H3
+= B lymphocyte
+! ANTIBODIES, against microbes OUTSIDE the cells
+x T lymphocyte: inside the cells
+= CD4 T lymphocyte
+! HELPS: cytokines; reads MHC II
+x CD8: kills, MHC I
+= CD8 T lymphocyte
+! KILLS the infected cell; reads MHC I
+x CD4: helps, MHC II
+= NK cell
+! kills cells that have LOST MHC I
+x CD8: needs MHC I
+= Memory
+! the second answer is FASTER and STRONGER: vaccines
+x First contact: slow
+= Type 1A diabetes
+! CD8 cells destroy the β CELLS
+- thirst, weight loss
+x Allergy: a harmless foreign antigen
+
+## vf-vf-H4
+= Anaphylaxis
+! MINUTES after the contact: skin + breathing + LOW PRESSURE; IM ADRENALINE in the thigh first
+- itch, vomiting
+x Antihistamines only help the skin
+= Type I hypersensitivity
+~ Anaphylaxis
+! IgE + MAST CELLS + histamine, at the SECOND contact
+- itch, sneezing
+x First contact: no sign
+= SCID
+! NO T and NO B cells: severe infections in the FIRST MONTHS of life
+- repeated infections
+x IgA deficiency: often no sign
+= IgA deficiency
+! the MOST COMMON primary one, often with NO sign
+- a few infections
+x SCID: the gravest
+= Secondary immunodeficiency
+~ HIV infection
+! ACQUIRED: HIV, chemotherapy, corticosteroids, diabetes
+- repeated infections
+x Primary: genetic, in a child
+= HIV infection
+~ Secondary immunodeficiency
+! destroys the CD4 cells
+- repeated infections
+x SCID: from birth
+= Lupus
+! anti-DNA antibodies, MANY organs
+- tiredness, fever
+x Multiple sclerosis: only the CNS
+= Multiple sclerosis
+! the MYELIN of the CNS is destroyed
+- tiredness, weakness
+x Lupus: many organs
+
+## vf-vf-H5
+= Hyperacute rejection
+! MINUTES to hours: antibodies that were ALREADY there
+- the graft stops working
+x Acute: T cells, days to weeks
+= Acute rejection
+! DAYS to WEEKS: T CELLS
+- the graft stops working
+x Chronic: fibrosis
+= Chronic rejection
+! MONTHS to YEARS: FIBROSIS
+- the graft stops working
+x Hyperacute: minutes
+= M1 macrophage
+! FIGHTS the tumour
+x M2: protects it
+= M2 macrophage
+! PROTECTS the tumour
+x M1: fights it
+= Tumour without MHC I
+! ESCAPES the CD8 cells, but NK cells can see it
+x With MHC I: the CD8 cells kill it
+
+## vf-fa-FA1
+= The 3 Cs
+! CHECK, CALL, CARE
+x "Circulate" is not one of them
+? fa34
+= Primary survey
+~ The 3 Cs
+! AIRWAY, BREATHING, CIRCULATION, disability, exposure: stop and fix each danger
+x "Canal", "Bridge", "Action" are false
+? fa35
+= Aims of first aid
+! PRESERVE life, PREVENT worsening, PROMOTE recovery
+x Definitive treatment: never an aim
+? fa33
+= Order of safety
+! FIRST AIDER, then casualty, then bystander
+x The victim is not first
+? fa36
+= EMS in Morocco
+! 15
+x 19, 12, 14: wrong
+? fa40
+= Car on its side
+! do NOT put it back on its wheels
+x Upright car: handbrake, block the wheels
+
+## vf-fa-FA2
+= Tongue that blocks the airway
+~ Look, listen, feel
+! UNCONSCIOUS person lying on the BACK
+- noisy breathing
+x Physical object: mechanical obstruction
+? fa02 fa01
+= Head tilt, chin lift
+! opens the airway when the NECK is safe
+x Neck injury: jaw thrust
+? fa04
+= Jaw thrust
+! opens the airway when the NECK may be INJURED
+x Head tilt: never with a neck injury
+? fa04
+= Look, listen, feel
+~ Tongue that blocks the airway
+! is the person BREATHING? 10 seconds at most
+x "Squeeze" and "pinch" are false
+? fa05
+= Recovery position
+! UNCONSCIOUS but BREATHING
+x Not breathing: CPR
+? fa07 fa06
+= Pregnant woman, unconscious, breathing
+! on her LEFT side
+x Never on the back or on the right
+*
+
+## vf-fa-FA3
+= Partial choking
+! can still COUGH and make sounds: encourage the cough
+- panic, hands on the throat
+x Complete: no voice, no cough
+? fa08 fa12
+= Complete choking
+~ Choking, then unconscious
+! CANNOT speak, breathe or cough
+- panic, hands on the throat
+x Partial: the cough works
+? fa09 fa10
+= First thing to do in complete choking
+! 5 BACK BLOWS
+x Then 5 abdominal thrusts (Heimlich)
+? fa11 fa13
+= Choking baby
+! 5 back blows + 5 CHEST thrusts, head low
+x Never abdominal thrusts
+= Choking in a pregnant or obese person
+! CHEST thrusts, like CPR
+x Never the Heimlich
+? fa14
+= Choking, then unconscious
+~ Complete choking
+! call 15 and start CPR
+x Awake victim: never CPR
+? fa13
+
+## vf-fa-FA4
+= Direct pressure
+! ALWAYS the first way to stop a bleeding
+x Tourniquet: the last
+? fa17 fa15
+= Packing
+! gauze pushed INSIDE a DEEP wound
+x Surface wound: press
+= Tourniquet
+! LAST resort: MASSIVE bleeding of a LIMB; write the TIME
+x Not below the wound, not on a joint
+? fa18 fa15
+= Risks of a tourniquet
+! potassium UP, KIDNEY failure, ACIDOSIS
+x High sodium: false
+? fa16
+= Shock after a bleeding
+~ Early haemorrhage; Bleeding; Hypovolaemic shock; Compensation of a haemorrhage; Preload
+! more than 25 % of the blood is lost
+- pale, cold, fast pulse
+x Small loss: the body compensates
+
+## vf-fa-FA5
+= Cardiac arrest
+! UNRESPONSIVE + NO or ABNORMAL breathing
+x Gasping is not breathing
+= Agonal breathing
+~ Cardiac arrest
+! slow, irregular GASPS: a sign of ARREST
+x "Still breathing" is the trap
+= Good chest compressions
+! 5 to 6 cm, 100 to 120 per minute, FULL recoil, firm surface
+x 80 to 100 per minute: too slow. One hand: not for an adult
+? fa19 fa20 fa21
+= Chain of survival
+! CALL, then CPR, then DEFIBRILLATION
+x Never the shock before the call
+? fa22 fa23
+
+## vf-fa-FA6
+= Shockable rhythms
+! ventricular FIBRILLATION and PULSELESS ventricular tachycardia
+x Asystole, PEA, bradycardia: no shock
+? fa30
+= Rhythms without a shock
+! ASYSTOLE and PEA: CPR for 2 minutes
+x VF, pulseless VT: shock
+? fa30
+= Ratio of CPR
+! 30 compressions, 2 breaths
+x 15 to 2: false
+? fa25
+= Change of rescuer
+! every 5 cycles, about 2 minutes
+x Later: the compressions get weak
+? fa27
+= AED pads
+! under the RIGHT collarbone + under the LEFT armpit, never touching
+x Wet chest: dry it first
+= CPR of a baby
+! 2 FINGERS or 2 thumbs, mouth over the mouth AND the nose
+x Child: one hand
+
+## vf-fa-FA7
+= Radial pulse is felt
+! systolic pressure of 80 mmHg at least
+x Femoral: 70. Carotid: 60
+= Only the carotid pulse is felt
+! about 60 mmHg: VERY LOW pressure
+x Radial felt: 80 at least
+= Possible injury of the spine
+! FALL from a height, DIVE, crush, road accident: hold the HEAD in line
+- neck pain
+x Never force a person into a position
+= Hidden bleeding
+! chest, abdomen, retroperitoneum, THIGH
+- pale, fast pulse
+x The head is not one of the 5 places
+= Motorcycle helmet
+! TWO rescuers, one holds the NECK
+x Never pulled off by one person
+
+## vf-fa-FA8
+= Splint
+! holds the joint ABOVE and the joint BELOW the break
+x Check the pulse before and after
+= RICE
+! REST, IMMOBILISE, COMPRESSION, ELEVATE
+x "Condition", "Cool", "Evaluation" are false
+? fa31 fa32
+= Amputated part
+! COLD but NEVER FROZEN: moist dressing, bag, then ice-water
+x Never straight on the ice
+= Chemical burn
+! WATER for at least 10 minutes, never a neutraliser
+- pain, red skin
+x Heat burn: about 30 minutes
+= Heat burn
+! cool with WATER about 30 minutes, take the RINGS off
+- pain, red skin
+x Large burn: danger of hypothermia
