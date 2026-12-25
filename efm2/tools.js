@@ -59,6 +59,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-25', '#/s3', '28 more real questions in Digestive and Endocrine Semiology, 20 of them from the final 2025, and new final exams of Semiology'],
     ['2026-12-25', '#/signs', 'Key signs: what makes you recognise each disease, to know by heart, with a quiz'],
     ['2026-12-25', '#/sheet/bioc', 'Values to remember: the few numbers that count, in Clinical Biochemistry and Physiology 2'],
     ['2026-12-25', '#/s3', 'A hint before the answer, and a "Why?" to say out loud after it, on the questions'],
