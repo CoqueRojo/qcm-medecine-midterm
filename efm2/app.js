@@ -520,7 +520,7 @@ const EFM2 = (() => {
   }
   /* ---------- the page of a module and the page of one of its parts (SAM, 24 Dec 2026: buttons, not a long list) ---------- */
   const trainHtml = (l, t) => l.length ? `<section class="mp-s"><h2>${t}</h2><nav class="tls" style="--n:${l.length}" aria-label="${t}">${l.map(([h, k, n, s, c]) => `<a href="${h}" class="tl${c ? ' ' + c : ''}">${EFM2IC(k)}<b>${esc(n)}</b><small>${esc(s)}</small></a>`).join('')}</nav></section>` : '';
-  const heroHtml = (o) => `<header class="mp-h" style="--mc:${o.color}">${HOME.vessel(o.icon, o.p)}<div class="mp-t"><h1>${esc(o.title)}</h1><p>${o.sub}</p><p class="mp-p"><span><b>${HOME.pc(o.p)}%</b> done</span>${o.more || ''}</p></div>${o.go || ''}</header>`;
+  const heroHtml = (o) => `<header class="mp-h plate" style="--mc:${o.color}">${HOME.vessel(o.icon, o.p)}<div class="mp-t"><h1>${esc(o.title)}</h1><p>${o.sub}</p><p class="mp-p"><span><b>${HOME.pc(o.p)}%</b> done</span>${o.more || ''}</p></div>${o.go || ''}${EFM2TRACE.html(o.icon.replace(/^s-/, ''), o.p)}</header>`;
   function modHub(mid) {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     if (m.subs.length === 1) { location.replace(subLink(mid, m.subs[0].id)); return; }

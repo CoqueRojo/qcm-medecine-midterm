@@ -15,7 +15,8 @@ async function device(b, name, when, dev) {
   await ctx.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={projectId:"x"};' }));
   await ctx.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: FAKE }));
   await ctx.route('**fonts.g**', r => r.abort()); await ctx.route('**youtube**', r => r.abort());
-  await ctx.addInitScript(T => { const R = Date.now(), now = Date.now.bind(Date); Date.now = () => T + (now() - R); }, Date.parse(when));
+  // the clock goes on after a reload (it went back to its start: the copy of the account then looked newer and undid a tap)
+  await ctx.addInitScript(T => { let R = Date.now(); try { R = +sessionStorage.getItem('t-start') || R; sessionStorage.setItem('t-start', R); } catch (e) { } const now = Date.now.bind(Date); Date.now = () => T + (now() - R); }, Date.parse(when));
   const p = await ctx.newPage(); p.on('pageerror', e => errs.push(name + ': ' + e.message));
   return p;
 }
