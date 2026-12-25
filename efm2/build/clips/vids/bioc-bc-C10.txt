@@ -1,0 +1,33 @@
+!title: The heart: which marker, and when?
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p46-85.png c=0,0,1,1
+One hour ago, a big pain in his chest. >> T Big *pain*, one hour ago
+The blood test is normal. He wants to go home. >> T The test is *normal*
+Do you let him go? >> T TITLE
+@fig ef/sum/img/bc/bc-p46-85.png | A dying zone
+An artery is blocked. This part has no blood. The cells break. >> F && O@"part" .52,.755,.13,.15 && N@"break" *Dying* cells break
+Troponin comes out. It is a part of the machine that contracts. >> F && N@"Troponin" *Troponin* T and I leak out
+@fig ef/sum/img/bc/bc-p46-84.png w | Time is everything
+The very sensitive test sees it after two hours. The old test, after four. >> F && O@"two" .075,.89,.03,.06 && O@"four" .14,.89,.03,.06
+The peak is at fourteen hours. And it stays high for days. >> F && O@"peak" .33,.2,.09,.17
+At one hour, it is too early. Keep him, and test again. >> F
+@big | A trap
+Troponin can go up without a heart attack. Myocarditis, for example. >> T@"without" Troponin ↑ ≠ always *infarction* | myocarditis, pericarditis, chemotherapy
+@fig ef/sum/img/bc/bc-p47-86.png w | Another heart: the tired one
+Here, no cell dies. The heart is too full, and it stretches. >> F
+So it sends a message. {BNP|B N P}. Please, lose water, and open the vessels. >> F && O@"message" .565,.15,.13,.17
+@list | BNP can lie
+Old, or a woman. It is higher. >> +@"Old" *Age*, woman | higher
+Obese. It is lower. Careful! >> +@"Obese" *Obese* | lower
+Sick kidney. {NT-proBNP|N T pro B N P} is not reliable. >> +@"kidney" Kidney failure | *NT-proBNP* disturbed
+@fig ef/sum/img/bc/bc-p47-89.png w | And the risk, for tomorrow
+A very sensitive {CRP|C R P}. Under one, low risk. >> F && O@"Under" .075,.3,.08,.23
+Three to ten, high risk. Over ten, it is an inflammation. Test again in two weeks. >> F && O@"high" .49,.3,.14,.23 && O@"Over" .81,.3,.19,.23
+@quiz
+Big legs, short of breath, no pain. Which marker? >> ? *Breathless*, big legs, no pain. Which marker?
+{BNP|B N P}. Not troponin. >> = *BNP*, not troponin
+@recap
+Keep three things. Troponin, the infarction. >> +@"Troponin" *Troponin* = infarction
+{BNP|B N P}, heart failure. >> + *BNP* = heart failure
+Sensitive {CRP|C R P}, the risk. >> + *us-CRP* = coronary risk

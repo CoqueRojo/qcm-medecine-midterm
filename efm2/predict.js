@@ -48,7 +48,7 @@
     const papers = [], took = new Set();
     for (const e of (o.ex || []).slice().sort((a, b) => a.t - b.t)) {
       if (e.mod !== mid || !e.fx || !e.n) continue;
-      const k = String(e.fx); if (/^\d+$/.test(k)) { if (took.has(k)) continue; took.add(k); }
+      const k = String(e.fx), kv = k + '|' + (e.fv || ''); if (/^\d+$/.test(k)) { if (took.has(kv)) continue; took.add(kv); }
       const p = e.p != null ? e.p : e.ok, one = k.startsWith('p-') ? k.slice(2) : null;
       papers.push({ t: e.t, one, pt: Array.isArray(e.pt) ? e.pt : (one ? cfg.filter(x => x.id === one).map(x => [x.id, e.n, p]) : cfg.map(x => [x.id, e.n * x.n / N, p * x.n / N])) });
     }

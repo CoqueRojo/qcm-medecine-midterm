@@ -1,0 +1,33 @@
+!title: Taste and smell
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/t_loc.jpg c=.32,.25,.592,.78
+You have a cold. Your favourite food has no taste. >> T You have a cold. Your food has *no taste*.
+But your tongue is fine! >> T But your *tongue* is fine!
+The nose is the problem. >> T TITLE
+@fig phy2-neu-N8-0 w | Five tastes, two kinds of doors
+Salty, and sour. These are ions. They enter by a channel, directly. >> F && H@"Salty" salty && H@"sour" sour && H@"channel" ION CHANNELS
+Sweet, umami, and bitter. These are bigger. They ring a bell, and a {G protein|G protein} answers. >> F && H@"Sweet" sweet && H@"umami" umami && H@"bitter" bitter && H@"G protein" G-PROTEIN
+But the end is always the same. Calcium goes up inside, and the cell gives its transmitter. >> F && H@"Calcium" ↑ Ca²⁺ inside
+@fig ef/sum/img/neu/t_loc.jpg c=0,0,1,.8 cut | Where is taste?
+In small buds, on the tongue. >> F && O@"tongue" .45,.6,.14,.2 && N@"tongue" *Taste buds*: tongue
+But also on the soft palate, the epiglottis, and the throat. >> F && O@"palate" .44,.17,.15,.13 && O@"epiglottis" .455,.3,.08,.06 && N@"also" Also *palate, epiglottis, pharynx*
+Three nerves carry it. Seven, nine, and ten. >> F && N@"Seven" Nerves *VII, IX, X*
+@fig ef/sum/img/neu/t_epi.jpg c=0,0,1,.94 cut | High in the nose
+A smell arrives with the air, and it melts in the mucus. >> F && O@"smell" .5,.9,.2,.06 && N@"mucus" The odour melts in the *mucus*
+It touches the small hairs of a real neuron. >> F && O@"hairs" .45,.77,.23,.06 && N@"neuron" The receptor cell is a *neuron*
+The axon goes up, through small holes in the bone. The cribriform plate. >> F && O@"holes" .4,.1,.24,.1 && N@"holes" Up through the *cribriform plate*
+@fig ef/sum/img/neu/t_bulb.jpg c=.09,0,.715,.95 cut | First stop: the olfactory bulb
+Here, the axon meets the mitral cells. >> F && O@"meets" .5,.34,.16,.05 && N@"mitral" *Glomerulus*: meets the mitral cells
+Then it goes to the olfactory cortex. Without the thalamus first. This is special. >> F && O@"cortex" .5,.09,.17,.06 && N@"special" To the cortex, *no thalamus* first
+@list | Inside the smelling neuron
+The smell binds a receptor. It makes {cyclic AMP|cyclic A M P}. >> +@"cyclic" Odour → receptor → *cAMP*
+Sodium and calcium come in. Then chloride goes out. >> + *Na⁺, Ca²⁺* in, *Cl⁻* out
+No potassium here. The exam asked it. >> + *No potassium* | asked at the exam
+@quiz
+An old man does not smell anything any more. His nose is clean. What do you think about? >> ? He smells nothing, but his nose is *clean*?
+Parkinson, or Alzheimer. Losing the smell can be the first sign. >> = Early *Parkinson's* or *Alzheimer's*
+@recap
+Keep three things. Salty and sour, channels. The other three, {G protein|G protein}. >> +@"Salty" Salty, sour: *channel*. Others: *G-protein*
+Smell. Cribriform plate, bulb, cortex. >> + Smell: *cribriform plate* → *bulb* → cortex
+Ageusia, no taste. Anosmia, no smell. >> + *Ageusia*: no taste. *Anosmia*: no smell

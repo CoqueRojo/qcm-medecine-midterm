@@ -1,0 +1,35 @@
+!title: How neurons talk to each other
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/n3_events.jpg c=0,0,.66,1
+Two neurons want to talk. But they do not touch. >> T Two neurons. They do *not touch*
+Between them, a small space. Electricity cannot cross it. >> T Electricity *cannot cross*
+So what do they do? >> T TITLE
+@fig ef/sum/img/neu/n3_events.jpg w | Electric, chemical, electric
+The spike arrives. It opens the calcium doors, and calcium enters. >> F && O@"arrives" .3,.18,.1,.14 && O@"calcium doors" .14,.47,.06,.08
+Calcium says to the small bags, open. >> F && O@"bags" .3,.55,.15,.15
+The transmitter goes across the space, and opens a door on the other side. >> F && O@"across" .805,.61,.06,.13 && O@"door" .79,.84,.06,.13
+Then it must be cleaned. An enzyme cuts it, or the first neuron takes it back. >> F
+@vs Go, or stop | EPSP: go | IPSP: stop
+If sodium enters, the next neuron goes up, close to the threshold. >> L@"sodium" *Na⁺* enters && L@"up" closer to the threshold
+Glutamate says go. >> L@"Glutamate" *glutamate*
+If chloride enters, it goes down, far from the threshold. {GABA|gabba} says stop. >> R@"chloride" *Cl⁻* enters && R@"down" far from the threshold && R@"gabba" *GABA*, glycine
+@fig phy2-neu-N3a-0 c=0,0,1,1 w | One is never enough
+One small push is too small. Nothing. >> F && H@"small" one EPSP;too small
+One neuron, pushing many times, very fast. This is temporal. >> F && H@"One neuron" temporal;one neuron
+Many neurons, pushing together. This is spatial. >> F && H@"Many" spatial;many neurons
+@fig ef/sum/img/neu/n3_order.jpg c=.32,.1,1,1 cut | From the skin to the brain
+Neuron one goes from the skin, to the spinal cord or the medulla. >> F && O@"one" .571,.82,.09,.08 && N@"one" 1st: skin → *cord* or medulla
+Neuron two crosses the middle, and goes up to the thalamus. >> F && O@"thalamus" .575,.35,.06,.06 && N@"crosses" 2nd: *crosses* → thalamus
+Neuron three goes to the cortex. Now you know that you feel. >> F && O@"cortex" .7,.2,.09,.09 && N@"three" 3rd: → *cortex*
+@fig ef/sum/img/neu/n3_reflex.jpg c=.2,.07,.96,.6 cut | The short way: the reflex
+You hit the tendon. The spindle in the muscle is stretched. >> F && O@"stretched" .576,.24,.05,.05 && N@"stretched" *Spindle* is stretched
+The message goes to the cord, and comes back at once. >> F && O@"cord" .83,.285,.11,.12 && N@"back" Goes to the *cord*, comes back
+The leg jumps. The brain learns it later. >> F && O@"leg" .61,.5,.12,.06 && N@"later" No need of the *brain*
+@quiz
+Many neurons send a small signal at the same time. Temporal, or spatial? >> ? Many neurons, same time. *Temporal* or *spatial*?
+Spatial. Temporal is only one neuron, very fast. >> = *Spatial*. Temporal = one neuron, fast
+@recap
+Keep three things. Calcium enters, and the transmitter goes out. >> +@"Calcium" *Calcium* in → transmitter out
+Glutamate, go. {GABA|Gabba}, stop. >> + *Glutamate* go, *GABA* stop
+The second neuron crosses. >> + The *2nd* neuron crosses

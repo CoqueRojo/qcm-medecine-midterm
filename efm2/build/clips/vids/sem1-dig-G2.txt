@@ -1,0 +1,32 @@
+!title: GERD: the acid goes up
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open ef/sum/img/dig/gerd_les2.jpg c=.52,.08,1,.86
+After dinner, he lies down. And it burns, behind the sternum. >> T After dinner, it *burns*
+The fire goes up, to his throat. >> T Up to the *throat*
+Who opened the door? >> T TITLE
+@fig img/g2_les.png w | A door that does not close
+This door is the lower oesophageal sphincter. It must stay closed. >> F && O@"door" .454,.4,.07,.06
+When it is weak, the acid goes up. >> F && O@"acid" .455,.35,.04,.25
+Fat, chocolate, coffee, alcohol. They open it. A big belly, or a pregnancy, pushes. >> F && O@"Fat" .8,.22,.21,.21 && O@"pushes" .43,.94,.46,.075
+@fig ef/sum/img/dig/gerd_hernia.jpg | The first cause in anatomy
+Look. A part of the stomach goes above the diaphragm. >> F && O@"above" .5,.75,.2,.1 && N@"above" Stomach *above* the diaphragm
+This is a hiatal hernia. >> F && N@"hernia" *Hiatal hernia*
+@fig img/g2_extra.png w | Two typical signs
+Heartburn. It is worse when he lies down, or bends. >> F && O@"Heartburn" .477,.585,.05,.17
+And regurgitation. Bitter liquid in the mouth, without any effort. >> F && O@"mouth" .47,.31,.05,.05
+@list | It can also hide
+A cough at night. A strange voice. >> +@"cough" Night *cough* && +@"voice" *Hoarse* voice
+Bad teeth. A pain like the heart. >> +@"teeth" Dental *erosions* && +@"heart" Pain like *angina* | check the heart first
+@vs Do you need the camera? | No camera | Endoscopy
+Young, typical signs, no alarm. You know the answer. >> L@"Young" *young*, typical signs && L@"answer" *clinical* diagnosis
+Hard to swallow, blood, weight loss, or over fifty. Endoscopy. >> R@"swallow" *dysphagia* && R@"blood" *bleeding*, anaemia && R@"weight" *weight* loss && R@"fifty" age *> 50*
+@big | If you do nothing
+Acid for years changes the skin of the oesophagus. Barrett. >> T@"Barrett" *Barrett's* oesophagus | a risk of cancer
+@quiz
+The endoscopy is normal. So, no reflux? >> ? Endoscopy is *normal*. No GERD?
+Wrong. A normal endoscopy does not exclude it. >> = False: it does *not* exclude GERD
+@recap
+Keep three things. A burn that goes up, worse lying down. >> +@"burn" Burn that goes *up*, worse *lying down*
+Typical and young, clinical diagnosis. >> + Typical + young = *clinical* diagnosis
+Alarm sign, endoscopy. >> + *Alarm* sign → endoscopy

@@ -1,0 +1,38 @@
+!title: The art of storytelling
+!sub: Art and Medicine
+!ac: #9d174d
+@open img/h/artcare.png c=.3,.1,.95,1
+Bed twelve, the lung cancer. >> T "Bed 12, the *lung cancer*"
+No. In bed twelve, there is a man. And his whole life has stopped. >> T No. In bed 12, a *man*
+What is his story? >> T TITLE
+@big | Every case is a story
+Behind each illness, a life is broken. The job, the family, the plans. >> T@"broken" A *disrupted* life | habits, plans, identity
+@list | Narrative medicine: Rita Charon
+Listen. Do not cut him, after ten seconds. >> +@"Listen" *Listen* | do not interrupt
+Understand. What does he feel? What is important for him? >> +@"Understand" *Understand* | emotions, values
+Respond. Adapt the care to this person. >> +@"Respond" *Respond* | adapt the care
+@big | The trap
+It does not replace the science. You need the scan, and the story. >> T@"scan" The *scan* and the *story* | ✗ NOT a replacement
+@list | A doctor becomes the patient
+Paul Kalanithi. A brain surgeon. He is young. And he looks at a scan. >> +@"surgeon" *Paul Kalanithi* | neurosurgeon
+It is his own scan. Lung cancer. >> +@"own" His *own scan* | lung cancer
+Yesterday, the white coat. Today, the gown of the patient. >> +@"gown" *Coat* → *gown* | the power changes
+He writes a book. When Breath Becomes Air. >> +@"Breath" *When Breath Becomes Air*
+@big | Do not judge denial
+He says, it is nothing. Is he stupid? No. >> T@"nothing" "It is *nothing*"
+Sometimes, denial protects. It is a refuge, for a time. >> T@"refuge" Denial = a *refuge* | for a time
+@list | Listen beyond the words
+The voice. The silence. >> +@"voice" *Voice* | tone, pace && +@"silence" *Silence*
+And the images. I feel trapped in my body. >> +@"trapped" *Metaphor* | "trapped in my body"
+@big | One question opens everything
+Can you tell me how this illness has changed your life? >> T@"changed" How has this illness *changed your life*?
+@big | Then, write
+What happened? What did I feel? What could I do differently? >> T@"differently" What could I do *differently*? | reflective writing
+It is not a medical report. It is for you, to learn. >> T@"report" ✗ NOT a *report* | it is to learn
+@quiz
+Kalanithi. Which cancer? The brain, or the lung? >> ? Kalanithi: *brain* cancer, or *lung*?
+The lung. The brain was his job. >> = *Lung*. The brain was his job
+@recap
+Keep three things. Listen, understand, respond. >> +@"Listen" *Listen, understand, respond*: Charon
+Kalanithi, from the coat to the gown. >> + *Kalanithi*: lung cancer, coat → gown
+Denial can protect. >> + *Denial* can protect

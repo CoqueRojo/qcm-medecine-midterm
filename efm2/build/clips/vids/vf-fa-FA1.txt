@@ -1,0 +1,34 @@
+!title: The first minute: protect, alert, check
+!sub: First Aid · The scene
+!ac: #2c6b3f
+@open ef/slides/1wDz9vMLocan/2.webp c=.52,.6,.94,.92
+You see a car accident. A man is on the road. You want to run to him. >> T A car accident. A man is on the road.
+Stop. If you run, you can be the second victim. >> T *Stop.* Do not be the second victim.
+So what do you do in the first minute? >> T TITLE
+@list | Who comes first?
+Safety has an order. You first. Yes, you. >> +@"You" *You*
+Then your team. Then the victim. >> +@"team" Your *team* && +@"victim" The *victim*
+Before you move, look. Fire, smoke, electricity, cars. Then put your gloves on. >> +@"look" Look for *hazards* | fire, smoke, electricity, traffic, glass && +@"gloves" Put on *gloves*, mask, glasses
+@fig vf-fa-FA1-0 w | On the road
+Put a warning sign on both sides. Not only one. >> F && H@"sides" both sides
+Turn the engine off. Pull the handbrake, and block the wheels. >> F && H@"engine" engine OFF && H@"wheels" blocks under
+Nobody smokes. Move the victim to safety, and call fifteen. Say where, and what. >> F && H@"smokes" no smoking && H@"victim" Victim moved && H@"where" Call 15
+And if the car is on its side, leave it. Never turn it back on its wheels. >> F
+@big | The 3 Cs
+Then, three words. Check. Call. Care. >> T@"Check" *Check* → *Call* → *Care* | the victim, the EMS (15), the victim
+Not circulate. This is the exam trap. >> T Not "circulate"
+@fig vf-fa-FA1-1 | Check: in the order they kill
+Now the check. Five letters, in the order they kill. >> F && N@"order" The order in which they *kill*
+A, the airway. B, the breathing. C, the circulation, and the bleeding. >> F && H@"airway" Airway && H@"breathing" Breathing && H@"circulation" Circulation
+D, does he answer? E, look at the whole body, and keep it warm. >> F && H@"answer" Disability && H@"whole" Exposure
+If you find a problem, stop, fix it, and then go on. >> F && H@"stop" problem found && N@"fix" Problem? *Fix it*, then go on
+@vs Call first, or care first? | Call first | Care first
+An adult who does not answer. Call first. >> L@"adult" an *adult* who does not answer
+But for choking, big bleeding, or a child who does not answer, you care first. Then you call. >> R@"choking" *choking* && R@"bleeding" big *bleeding* && R@"child" a *child* or a baby who does not answer
+@quiz
+Is first aid the definitive treatment? >> ? Is first aid the *definitive* treatment?
+No. Three aims. Keep him alive, stop it from getting worse, and help him recover. >> = *No*: preserve life, prevent worsening, promote recovery
+@recap
+Keep three things. Your safety first. >> +@"safety" *Your* safety first
+Check, call, care. >> + *Check, call, care*. EMS = 15
+A, B, C, D, E. In the order they kill. >> + *A B C D E*: fix each problem before the next

@@ -1,0 +1,36 @@
+!title: Trauma: the blood and the neck
+!sub: First Aid · Primary survey
+!ac: #8a4b14
+@open ef/sum/img/fa/tr_board2.jpg
+A motorbike hits a wall. The rider is on the ground, with his helmet on. >> T On the ground, with his *helmet* on
+He says, I am fine. Two things can still kill him. >> T "I am fine." *Two things* can still kill him.
+Blood that you cannot see. And his neck. >> T TITLE
+@list | A B C D E, with three additions
+The letters are the same. But in trauma, you add three things.
+A. The airway, and you protect the neck. >> +@"airway" *A* · Airway | + protect the *neck*
+B. The breathing. >> + *B* · Breathing
+C. The circulation, and you stop the bleeding. >> +@"circulation" *C* · Circulation | + stop the *bleeding*
+D. The brain. >> + *D* · Disability
+E. Undress him completely, but keep him warm. >> +@"Undress" *E* · Exposure | undress, but keep *warm*
+@fig vf-fa-FA7-0 mask=0.009,0.879,0.299,0.961 | Your fingers measure the pressure
+No machine? Feel the pulse. At the wrist, the pressure is at least eighty. >> F && H@"wrist" Radial && N@"wrist" Radial: *80*
+In the groin, at least seventy. At the neck, at least sixty. >> F && H@"groin" Femoral && H@"neck" Carotid && N@"groin" Femoral: *70* && N@"neck" Carotid: *60*
+So if you feel only the neck, the pressure is very low. >> F && N@"only" Only the neck? *Very low*
+@fig vf-fa-FA7-0 c=.3,0,1,1 mask=0.009,0.879,0.299,0.961 | Where does the blood hide?
+Blood can go to five places. The chest. The belly. Behind the belly. The thigh. >> F && H@"chest" 1 chest && H@"belly" 2 abdomen && H@"Behind" 3 retroperitoneum && H@"thigh" 4 thigh && N@"five" *5 places*
+And the floor. Only this one, you can see. >> F && H@"floor" 5 external && N@"floor" You only see the *floor*
+@fig ef/sum/img/fa/tr_inline.jpg | Think of the neck
+A fall from high, a crush, a road or a sport accident. Think of the neck. >> F && N@"fall" Fall, crush, road, sport → *neck*
+If he is awake, he keeps his neck still, alone. If not, kneel behind him, and hold his head in line. >> F && N@"awake" Awake: he keeps it *still* && N@"kneel" Not awake: *hold the head* in line
+And never force someone who resists. >> F && N@"force" *Never force* him
+@fig ef/sum/img/fa/tr_h1.jpg | The helmet comes off
+The helmet hides the airway, and it bends the neck. So it must come off. But you need two people. >> F && N@"two" *Two* people
+One holds the neck, from below. The other pulls the helmet, open, over the ears, and then over the nose. >> F && N@"holds" One *holds the neck* && N@"pulls" One *pulls*, over the ears, then the nose
+Pain, or tingling? Stop at once. >> F && N@"Pain" Pain or tingling → *stop*
+@quiz
+You feel the pulse at the neck, but not at the wrist, and not in the groin. What is the pressure? >> ? Carotid pulse *only*. What is the systolic pressure?
+Between sixty and seventy. He is in danger. >> = Between *60 and 70*: danger
+@recap
+Keep three things. Wrist eighty, groin seventy, neck sixty. >> +@"Wrist" Radial *80*, femoral *70*, carotid *60*
+Chest, belly, behind it, thigh, floor. >> + *Chest, abdomen, retroperitoneum, thigh, floor*
+And protect the neck, with two people for the helmet. >> + Protect the *neck*. Helmet = *2 people*

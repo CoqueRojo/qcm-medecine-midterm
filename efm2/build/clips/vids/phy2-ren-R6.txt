@@ -1,0 +1,32 @@
+!title: Keep the pH: buffers, lungs, kidneys
+!sub: Physiology 2 · Renal
+!ac: #0e7490
+@open phy2-ren-R6-0 c=0,0,1,.17
+The {pH|P H} of your blood is seven point four. >> T The pH of your blood: *7.40*
+At seven point eight, you die. >> T At *7.8*, you die
+The space is very small. Who guards it? >> T TITLE
+@fig phy2-ren-R6-0 c=0,0,1,.17 cut w | A very small green zone
+Normal is between seven point three five, and seven point four five. >> F && H@"three" 7.35 && H@"four five" 7.45
+Under it, acidosis. Over it, alkalosis. >> F && H@"acidosis" acidosis && H@"alkalosis" alkalosis
+@fig phy2-ren-R6-0 c=0,.175,1,.56 cut | Three guards
+Guard one, the buffers. They catch the acid in seconds. The big one is bicarbonate. >> F && H@"buffers" ① buffers && H@"seconds" seconds && H@"bicarbonate" HCO₃⁻ / H₂CO₃ && N@"seconds" *Buffers*: catch the acid
+Guard two, the lungs. In minutes, you breathe more, and carbon dioxide goes out. >> F && H@"lungs" ② lungs && H@"minutes" minutes && H@"out" blow off && N@"breathe" *Lungs*: carbon dioxide out
+Guard three, the kidneys. They are slow. Hours, or days. >> F && H@"kidneys" ③ kidneys && H@"Hours" hours–days && N@"slow" *Kidneys*: slow…
+But for all the other acids, the kidney is the only exit. >> F && H@"only" Kidney = slowest && N@"only" …but the *only exit*
+@big | One formula, two organs
+Up, bicarbonate. The kidneys hold it. Down, carbon dioxide. The lungs hold it. >> T@"Up" Up: *HCO₃⁻*, by the kidneys && T@"Down" Down: *PCO₂*, by the lungs | pH = 6.1 + log HCO₃⁻ / (0.03 × PCO₂)
+@fig phy2-ren-R6-0 c=0,.57,1,.968 cut | How the kidney works
+The cell sends an acid, {H⁺|H plus}, into the urine. >> F && H@"acid" H⁺ secreted && N@"acid" *H⁺* goes to the urine
+In the tube, there is bicarbonate. But it cannot cross the wall. >> F && H@"cannot" filtered HCO₃⁻;cannot cross && N@"cannot" *HCO₃⁻* cannot cross
+So it changes its clothes. With the {H⁺|H plus}, it becomes carbon dioxide and water. The enzyme is carbonic anhydrase. >> F && H@"becomes" CO₂ + H₂O && H@"enzyme" CA = carbonic && N@"enzyme" *Carbonic anhydrase* → CO₂
+Carbon dioxide crosses. And inside the cell, it becomes bicarbonate again, and goes back to the blood. >> F && H@"crosses" CO₂ enters && H@"goes back" back to blood && N@"again" Rebuilt inside, back to the *blood*
+One acid out, one bicarbonate back. >> F && H@"One acid" 1 H⁺ out;= 1 HCO₃⁻
+@big | Acidosis and potassium
+Too much acid in the blood? The acid enters the cells, and pushes potassium out. So potassium rises in the blood. Danger for the heart. >> T@"enters" Acid *enters* the cells && T@"rises" Potassium comes out: *hyperkalaemia* | danger: arrhythmia
+@quiz
+Does the kidney secrete bicarbonate into the urine? >> ? Does the kidney *secrete bicarbonate* into the urine?
+No. It secretes the acid, and it takes the bicarbonate back. >> = *No*: it secretes H⁺, takes HCO₃⁻ back
+@recap
+Keep three things. Seven point three five, to seven point four five. >> +@"Seven" Normal pH: *7.35 – 7.45*
+Seconds, minutes, days. Buffers, lungs, kidneys. >> + Buffers *seconds*, lungs *minutes*, kidneys *days*
+Acidosis gives a high potassium. >> + *Acidosis* → high potassium

@@ -1,0 +1,38 @@
+!title: Pathology: from gods to genes
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/urine.png c=0,0,1,1
+A doctor looks at a wheel of colours. >> T A *wheel* of colours
+He compares it with a bottle of urine. That is his laboratory! >> T It is for *urine*!
+How did we come from this, to genes? >> T TITLE
+@vs Two words, not the same | Illness | Disease
+Illness is what the patient feels. The pain, the fever. >> L@"feels" what the patient *feels*
+Disease is what the doctor explains. >> R@"explains" what the doctor *explains*
+Fever feels the same as long ago. Only the explanation changed. >> L@"same" same as *long ago* && R@"changed" it *changes*
+@list | Where does it come from?
+From inside. The body is out of order. The physiological view. >> +@"inside" From *inside* | physiological
+From outside. Something enters. Spirits, then germs. The ontological view. >> +@"outside" From *outside* | ontological
+Today, we use both. >> +@"both" ✗ NOT one or the other | *both*
+@big | The Sacred Disease
+A man falls, and shakes. Epilepsy. People say, it is a god. >> T@"god" Epilepsy: *a god?*
+The Hippocratic text says no. It is a natural disease, from phlegm in the brain. >> T@"natural" A *natural* cause: phlegm
+The cause was wrong. But the question was right! >> T@"question" Wrong cause, *right question*
+@list | They put names in order
+Rhazes separates fever with a rash, and fever without. >> +@"Rhazes" *Rhazes* | fever with, or without, rash
+Sydenham describes gout, and dropsy. >> +@"Sydenham" *Sydenham* | gout, dropsy
+@fig img/h/morgagni.png | Then they opened the body
+Morgagni, {1761|seventeen sixty one}. He knows the patient's story. Then he looks inside, after death. >> F && N@"Morgagni" *Morgagni*, 1761 && N@"inside" Story + *autopsy*
+The symptom now has an address. A lesion in an organ. >> F && N@"address" Symptom = *lesion*
+@list | Smaller, and smaller
+The organ. Morgagni. The cell. Virchow. >> +@"organ" Organ | *Morgagni* && +@"cell" Cell | *Virchow*
+The germ. Koch finds the {TB|T B} bacillus, in {1882|eighteen eighty two}. >> +@"germ" Germ | *Koch*, 1882
+And {DNA|D N A}. Watson and Crick, {1953|nineteen fifty three}. >> +@"Watson" DNA | *Watson and Crick*, 1953
+@big | But a germ is not enough
+The same germ, two people. One is sick, the other is not. The host counts too! >> T@"host" Germ + *host* | genes, age, food, life
+@quiz
+{1761|Seventeen sixty one} has two names. Which? >> ? *1761*: which two men?
+Auenbrugger, percussion. And Morgagni, the autopsy. >> = *Auenbrugger* (percussion), *Morgagni* (autopsy)
+@recap
+Keep three things. Illness is felt, disease is explained. >> +@"felt" *Illness* felt, *disease* explained
+Sacred disease. Natural cause. >> + *Sacred Disease* = epilepsy, natural
+Organ, cell, germ, gene. >> + *Morgagni, Virchow, Koch, Watson–Crick*

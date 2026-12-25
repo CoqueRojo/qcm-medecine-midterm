@@ -1,0 +1,42 @@
+!title: When the hormones go wrong
+!sub: Vital Functions · Endocrine function
+!ac: #b8560c
+@open ef/slides/1TSKfbt4tXCd/13.webp c=.79,.33,.985,.64
+A patient is in shock. He gets litres of fluid, and strong drugs. >> T Shock. Litres of fluid. Strong drugs.
+Nothing works. The blood pressure stays low, and the heart is not even fast. >> T The pressure stays *low*. The heart is *not* fast.
+The problem is a small gland, on top of the kidney. >> T TITLE
+@fig vf-vf-F1-0 w | Who gives the orders?
+At the top, the hypothalamus. It commands the pituitary. >> F && H@"hypothalamus" HYPOTHALAMUS && H@"pituitary" ANTERIOR
+The front pituitary commands the other glands. Thyroid, adrenal, gonads, and the liver. >> F && H@"Thyroid" Thyroid && H@"adrenal" Adrenal cortex && H@"gonads" Gonads && H@"liver" Liver && N@"front" *Anterior*: commands the glands
+The back pituitary only stores two hormones. They are made in the hypothalamus. >> F && H@"back" POSTERIOR && N@"made" *Posterior*: ADH, oxytocin, *made in the hypothalamus*
+And when there is enough hormone, it switches the top off. This is negative feedback. >> F && H@"switches" Negative feedback && N@"negative" Enough hormone → *stop* the top
+@fig vf-vf-F2-0 | The stress gland
+Cut the adrenal gland. Three layers. From outside to inside, salt, sugar, sex. >> F && H@"salt" G · F · R: Salt · Sugar · Sex && N@"salt" *Salt, sugar, sex*
+Outside, aldosterone. It keeps sodium and water, and throws out potassium. >> F && H@"aldosterone" ALDOSTERONE && N@"keeps" *Aldosterone*: keeps Na⁺, loses K⁺
+In the middle, cortisol. It raises the sugar, and helps noradrenaline hold the blood pressure. >> F && H@"cortisol" CORTISOL && N@"cortisol" *Cortisol*: sugar up, pressure held
+@fig vf-vf-F3-0 w | Adrenal crisis: our patient
+Now take cortisol away. The stress comes, an infection for example. The vessels do not listen to adrenaline. >> F && H@"cortisol" no cortisol reserve && H@"stress" STRESSOR && H@"vessels" catecholamines && N@"vessels" No cortisol: vessels *do not listen*
+Sodium goes down. Potassium goes up. Sugar goes down. >> F && H@"Sodium" Na⁺ ↓ && H@"Sugar" hypoglycaemia && N@"Sodium" Na⁺ *↓*  K⁺ *↑*  glucose *↓*
+Low pressure, without a fast heart? Think of adrenal crisis. Give hydrocortisone. Do not wait for the blood test. >> F && H@"heart" No reflex tachycardia && N@"hydrocortisone" Give *hydrocortisone*, do not wait
+@fig vf-vf-F4-0 w | In and out
+Second gland, the pancreas. Insulin puts the sugar into the cells. It also blocks the fat from burning. >> F && H@"Insulin" INSULIN && H@"sugar" glucose enters the cells && H@"fat" fatty-acid oxidation blocked && N@"Insulin" *β cells*: insulin, glucose *in*
+Glucagon does the opposite. It sends sugar out, to the blood. >> F && H@"Glucagon" GLUCAGON && N@"Glucagon" *α cells*: glucagon, glucose *out*
+@list | No insulin: diabetic ketoacidosis
+Without insulin, the blood is full of sugar, but the cells are starving. >> +@"sugar" Blood full of *sugar*, cells *starving*
+So the body burns fat. Fat makes ketones. Ketones are acid. >> + Fat burns → *ketones* → acid
+The sugar pulls water into the urine. The patient is very dry. >> + Sugar pulls *water* out | polyuria, dehydration
+He breathes deep and fast, and his breath smells like fruit. >> + *Kussmaul* breathing | fruity smell
+@big | The potassium trap
+In the blood, potassium is high. But the body has lost a lot of it. >> T Blood K⁺: *high* && T@"But" Body K⁺: *low* | acid pushes K⁺ out of the cells, urine loses it
+So you give insulin, water, salt, and you watch the potassium. >> T Insulin + water + salt… and *watch K⁺*
+@fig ef/slides/1TSKfbt4tXCd/39.webp c=.23,.165,.86,.67 cut | Thyroid storm
+Third gland, the thyroid. Too much hormone, and every organ runs too fast. Thin, hot, and shaking. >> F && N@"every" Every organ runs *too fast*
+Then an infection or a surgery comes. It is the storm. The heart goes above one hundred forty. Fever can go above forty one. >> F && N@"infection" Trigger: infection, surgery, iodine contrast && N@"heart" Heart *> 140*, fever up to *> 41 °C*
+Cool the patient fast. Block the heart effects, block the synthesis, and then the release. >> F && N@"Cool" Cool *fast* && N@"synthesis" β-blocker, *PTU*, dexamethasone, iodine
+@quiz
+In thyroid storm, what does dexamethasone block? >> ? Thyroid storm: what does *dexamethasone* block?
+The change of {T4|T four} into {T3|T three}. Not the synthesis. >> = The conversion *T₄ → T₃*, not the synthesis
+@recap
+Keep three things. Shock that does not answer, with a slow heart. Give hydrocortisone. >> +@"Shock" Shock with *no* fast heart → *hydrocortisone*
+Ketoacidosis. Potassium is high in the blood, but low in the body. >> + Ketoacidosis: K⁺ *high* in blood, *low* in the body
+And glomerulosa, fasciculata, reticularis. Salt, sugar, sex. >> + G, F, R = *salt, sugar, sex*

@@ -1,0 +1,41 @@
+!title: Machines: seeing the invisible
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/ear.png c=0,.1,1,.75
+A doctor puts his ear on the chest of a woman. >> T His *ear* on her chest
+He is embarrassed. She is too. >> T Both are *embarrassed*
+So he takes a sheet of paper. And he changes medicine. >> T TITLE
+@fig img/h/stetho.png | Laennec, 1816
+He rolls the paper. He puts it on the chest. >> F && O@"paper" .44,.21,.17,.13 && N@"paper" A *paper* cylinder, 1816
+Surprise! He hears the heart better. >> F && N@"better" *Better* sound: the surprise
+He died of tuberculosis. They found it with his own stethoscope. >> F && N@"tuberculosis" Died of *TB*, 1826
+@big | His warning
+Listening to the body must not replace listening to the patient. >> T@"replace" Listen to the *body* | and to the *patient*
+@big | The microscope
+Leeuwenhoek looks in his lens. Things are moving! The first microbes. >> T@"microbes" *Leeuwenhoek* | the first microbes, 1670s
+@fig img/h/cajal.png w | The microscope
+And Cajal draws this. Look, the cells are separate. >> F && O@"cells" .22,.38,.21,.32
+The brain is not one net. It is many neurons, with synapses. >> F
+@list | Two microscopes
+With light. You see the cell. >> +@"light" *Light* | the cell
+With electrons. {1931|Nineteen thirty one}. You see inside the cell. >> +@"electrons" *Electrons*, 1931 | the ultrastructure
+@fig img/h/run.png w | Pictures, very fast
+One photo, then one more, then one more. Now you can study how a man runs. >> F
+@fig img/h/hand.png | 1895: the ring
+What is this black circle? It is a ring! >> F && O@"ring" .71,.33,.15,.09 && N@"ring" His wife's *ring*
+It is the hand of his wife. Röntgen discovers the X-rays. >> F && N@"Röntgen" *Röntgen*, 1895, X-rays
+@list | Three machines, three tools
+{CT|C T}. X-rays. >> +@"X-rays" *CT* | X-rays
+Ultrasound. Only sound. >> +@"sound" *Ultrasound* | sound waves
+{MRI|M R I}. Magnets, and radio waves. >> +@"Magnets" *MRI* | magnets, radio waves
+@big | Living factories
+We put a human gene in a bacterium. And it makes our insulin! >> T@"bacterium" Human gene + *bacterium* && T@"insulin" It makes *human insulin*
+@big | The danger of seeing too much
+A tiny spot, on a scan. Is it a disease? Maybe not. >> T@"Maybe" Abnormal ≠ always *disease* | risk: overdiagnosis
+@quiz
+Did Laennec invent his tool to hear better? >> ? Laennec: to *hear better*?
+No. For modesty, and hygiene. >> = No: *modesty* and hygiene
+@recap
+Keep three things. {1816|Eighteen sixteen}, the paper. >> +@"paper" *Laennec*, 1816, paper cylinder
+{1895|Eighteen ninety five}, the ring. >> + *Röntgen*, 1895, X-rays
+Cajal. The neurons are separate. >> + *Cajal* = separate neurons

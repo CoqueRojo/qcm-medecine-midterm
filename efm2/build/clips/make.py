@@ -6,7 +6,11 @@ SR=24000; dry='--dry' in sys.argv; files=[a for a in sys.argv[1:] if a[0]!='-']
 BX={}
 for f in json.load(open('boxes.json')):
     a,b,c,d=f['cut']; BX[f['k']]={l['s']:{**l,'box':[(l['box'][0]-a)/(c-a),(l['box'][1]-b)/(d-b),(l['box'][2]-a)/(c-a),(l['box'][3]-b)/(d-b)]} for l in reversed(f['labs'])}
-SP=[(r'oedema','edema'),(r'pnoea','pnea'),(r'haem','hem'),(r'(\d) ?%',r'\1 percent'),(r'(\d) ?mm\b',r'\1 millimeters'),(r'(\d) ?cm\b',r'\1 centimeters'),(r'(\d) ?ml\b',r'\1 milliliters'),(r'(\d) ?°',r'\1 degrees'),(r'litres',r'liters'),(r'\bfibres?\b',lambda m:m[0].replace('fibre','fiber'))]
+import glob
+SF={}
+for p in glob.glob('sf/*.json'):
+    for i,L in json.load(open(p)).items(): SF[os.path.basename(p)[:-5]+'-'+i]={l[0]:{'box':l[1:5],'n':l[5]} for l in reversed(L)}
+SP=[(r'rrhoea','rrhea'),(r'umour','umor'),(r'olour','olor'),(r'entre\b','enter'),(r'aemi','emi'),(r'ischaem','ischem'),(r'oedema','edema'),(r'pnoea','pnea'),(r'haem','hem'),(r'(\d) ?%',r'\1 percent'),(r'(\d) ?mm\b',r'\1 millimeters'),(r'(\d) ?cm\b',r'\1 centimeters'),(r'(\d) ?ml\b',r'\1 milliliters'),(r'(\d) ?°',r'\1 degrees'),(r'litres',r'liters'),(r'\bfibres?\b',lambda m:m[0].replace('fibre','fiber'))]
 ROM={'I':'one','II':'two','III':'three','IV':'four','V':'five','VI':'six','VII':'seven','VIII':'eight','IX':'nine','X':'ten','XI':'eleven','XII':'twelve'}
 def spoken(s):
     s=re.sub(r'\{([^|}]*)\|([^}]*)\}',r'\2',s)
@@ -64,8 +68,8 @@ def build(f):
                 elif x.startswith('bk='): S['bk']=x[3:]
                 elif S['k']=='draw': S['f']=x
                 else:
-                    S['im']=x if '/' in x else f'labels/{x}.webp'; b=BX.get(x)
-                    if '/' not in x: assert b,(key,n,'no figure',x)
+                    S['im']=x if '/' in x else f'sf/{x}.png' if x in SF else f'labels/{x}.webp'; b=SF.get(x) or BX.get(x)
+                    if '/' not in x: assert x in SF or b,(key,n,'no figure',x)
                     S['_b']=b or {}
             continue
         text,*ac=r.split(' >> '); ac=[a.strip() for a in ' >> '.join(ac).split(' && ')] if ac else []; acts=[]; spk=spoken(text); words+=len(spk.split())
@@ -80,7 +84,7 @@ def build(f):
             if k=='H':
                 S.setdefault('B',{})
                 for q in v.split(';'):
-                    q=q.strip(); l=S['_b'].get(q) or next((l for s,l in S['_b'].items() if (l.get('a') or '').lower()==q.lower() or s.lower()==q.lower()),None)
+                    q=q.strip(); l=S['_b'].get(q) or next((l for s,l in S['_b'].items() if (l.get('a') or '').lower()==q.lower() or s.lower()==q.lower()),None) or next((l for s,l in S['_b'].items() if s.lower().startswith(q.lower())),None)
                     assert l,(key,n,q,'not in',S['im'],list(S['_b']))
                     b=l['box']; S['B'][q]=[round(z,4) for z in b]+[l.get('n') or 1]
             if k=='H' and not given:      # each label lights up on its own name

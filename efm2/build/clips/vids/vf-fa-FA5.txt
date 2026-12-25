@@ -1,0 +1,33 @@
+!title: Cardiac arrest: the hands that save
+!sub: First Aid · Recognise, call, compress
+!ac: #b3372f
+@open ef/sum/img/fa/ca_agonal.jpg c=0,0,.47,1
+A man falls. He does not answer. But from time to time, he takes a strange breath. >> T He falls. He makes *strange breaths*.
+So he is alive? No. His heart has stopped. >> T Alive? *No.* His heart has stopped.
+Every minute, he loses ten percent of his chance. >> T TITLE
+@big | How do you know?
+Two signs are enough. He does not answer. And he does not breathe normally. >> T *No answer* + *no normal breathing* | = cardiac arrest
+Slow, strange gasps are not breathing. They are a sign of arrest. >> T *Gasping* is not breathing
+If you are not sure, start. You can only help. >> T In doubt? *Start.*
+@list | The chain that saves
+Survival is a chain. First, call fifteen, and ask for a defibrillator. >> +@"call" *Call* 15 | and ask for an AED
+Then push on the chest. >> + *CPR* | push on the chest
+Then the shock, as early as possible. >> + *Defibrillation* | as early as possible
+These three links are yours. The hospital does the rest. >> y@"yours" These three are *yours*
+@fig vf-fa-FA5-0 w | Push hard, push fast
+Where? The heel of your hand, on the lower half of the breastbone. >> F && H@"heel" Heel of the hand && N@"lower" *Lower half* of the sternum
+Not on the very tip. >> F && H@"tip" not on the xiphoid
+How deep? Five to six centimeters. It is a lot. >> F && H@"Five" 5–6 cm && N@"Five" Deep: *5–6 cm*
+How fast? One hundred to one hundred twenty a minute. Your arms are straight. >> F && H@"fast" 100–120 && H@"straight" Arms straight && N@"fast" Fast: *100–120* a minute
+Then let the chest come up, fully. If you lean on it, the heart cannot fill again. >> F && N@"come up" Let it come *up* fully
+@list | The exam mistakes
+One hand on an adult? No. Two hands. >> x@"One" *One hand* on an adult | two hands
+Eighty a minute? Too slow. >> x@"Eighty" *80* a minute | 100 to 120
+Is mouth to mouth obligatory? No. Hands only is allowed. >> x@"obligatory" Mouth-to-mouth is *obligatory* | hands-only CPR is allowed
+@quiz
+You are alone, with an adult. What do you do first. Push, or call? >> ? Alone, with an adult: *push* or *call* first?
+Call first. Then push. >> = *Call* first, then push
+@recap
+Keep three things. No answer, no normal breathing. It is an arrest. >> +@"answer" No answer + *no normal breathing* = arrest
+Call, push, shock. >> + *Call, push, shock*
+Five to six centimeters, one hundred to one hundred twenty, and let it come up. >> + *5–6 cm*, *100–120*/min, full recoil

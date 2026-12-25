@@ -1,0 +1,38 @@
+!title: The art of observation
+!sub: Art and Medicine
+!ac: #9d174d
+@open img/h/doctor.png c=0,0,1,1
+A child is very sick. And the doctor does nothing. >> T The doctor does *nothing*
+He only sits, and looks. >> T He sits, and *looks*
+Is he a bad doctor? >> T TITLE
+@vs Two things we mix | Observation | Interpretation
+She does not look at me. That is what I see. Observation. >> L@"see" what I *see*
+She is lying! That is what I think. Interpretation. >> R@"think" what I *think*
+Maybe she is shy. Or ashamed, or afraid. Or it is her culture. >> R@"shy" shy? ashamed? *afraid*? culture?
+@fig img/h/doctor.png w | The Doctor, by Fildes
+Look again. The doctor is sitting beside the child. >> F && O@"doctor" .4,.45,.1,.2 && O@"child" .64,.5,.15,.13
+And in the dark, at the back? The parents. They suffer too. >> F && O@"parents" .82,.35,.1,.2
+We do not know the cause. We do not know the end. >> F
+@list | Four people, four scenes
+The student. What a good doctor! >> +@"student" *Student* | competent, attentive
+The parent. He does nothing! He is lost. >> +@"parent" *Worried parent* | helpless
+A doctor who knows doubt. He is thinking hard. >> +@"doubt" *Doctor who knew doubt* | concentration
+A patient nobody heard. He does not talk to the family! >> +@"heard" *Unheard patient* | no communication
+@big | Nobody is wrong
+We all look through our own glasses. Our life, our emotions. >> T@"glasses" Every observer has a *lens* | experience, emotions, biases
+@fig img/h/fear.png | Two wide-eyed faces: one
+Big eyes. But the face is tense, and pale. Fear. >> F && N@"tense" Tense, *pale* && N@"Fear" *Fear*
+@fig img/h/surprise.png | Two wide-eyed faces: two
+Big eyes too. But the eyebrows go very high, and the mouth is open. Surprise! >> F && N@"eyebrows" *Eyebrows* very high && N@"Surprise" *Surprise*, dilated pupils
+@fig img/h/disgust.png | Look at the nose
+The nose wrinkles. The lip goes up. Disgust. >> F && O@"nose" .345,.44,.06,.08 && N@"Disgust" *Disgust* = wrinkled nose
+Contempt is different. One eyebrow up, and I look down on you. >> F && N@"Contempt" *Contempt* = one eyebrow raised
+@big | A clue, not a proof
+He smiles. Is he well? Not always. >> T@"Not always" A face = a *clue* | ✗ NOT a proof
+@quiz
+The parent sees a helpless doctor. Is it wrong? >> ? The parent sees *helplessness*. Wrong?
+No. It is another lens. >> = No: another *lens*
+@recap
+Keep three things. Describe first. Then give a meaning. >> +@"Describe" *Describe*, then interpret
+Four people, four scenes. >> + *The Doctor*: 4 observers, 4 scenes
+A face is a clue. Never a proof. >> + A face = a *clue*, not a proof

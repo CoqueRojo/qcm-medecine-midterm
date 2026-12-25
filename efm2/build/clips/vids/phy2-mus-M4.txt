@@ -1,0 +1,33 @@
+!title: One pencil or ten kilos: how do you choose?
+!sub: Physiology 2 · Muscle
+!ac: #be123c
+@open ef/sum/img/mus/m_hier.jpg c=.02,.03,.2,.43
+You lift a pencil. Then you lift ten kilos. With the same arm. >> T The same arm lifts a *pencil*, then *ten kilos*
+But one fibre knows only two words. Yes, and no. >> T But one fibre only knows *yes* and *no*
+So how do you choose the force? >> T TITLE
+@fig ef/sum/img/mus/m_twitch.jpg c=.02,.1,.54,.6 cut | One message, one twitch
+The electric message is very short. Two milliseconds. >> F && O@"message" .181,.3,.05,.08 && N@"short" Message: *2 ms*
+The contraction is long. Up to one hundred milliseconds. >> F && O@"contraction" .32,.3,.09,.07 && N@"hundred" Twitch: *10 to 100 ms*
+And before it starts, a small wait. The latent period. >> F && O@"latent" .195,.545,.06,.045 && N@"latent" *Latent*, contraction, relaxation
+@fig phy2-mus-M4-0 c=0,.05,1,.82 cut w | Way one: send messages faster
+One message, one small twitch. >> F && H@"twitch" single twitch
+A second one arrives before the end. They add up. This is summation. >> F && H@"summation" wave summation
+Faster. The line shakes. There is still a little relaxation. Incomplete tetanus. >> F && H@"Incomplete" incomplete tetanus
+Very fast. No relaxation at all. The line is flat, and the force is big. Complete tetanus. >> F && H@"Complete" complete tetanus
+@fig ef/sum/img/mus/m_mu.jpg c=.01,.05,.97,.66 cut | Way two: call more soldiers
+One motor neuron, and all the fibres it commands. This is a motor unit. >> F && O@"neuron" .106,.305,.05,.045 && N@"unit" *Motor unit* = 1 neuron + its fibres
+They all contract together. For more force, you call more units. >> F && N@"call" More units = *recruitment*
+Recruitment is the most important way. The exam likes it. >> F && N@"most" It is the *main* way
+@vs Fine or strong | Few fibres per neuron | Many fibres per neuron
+A few fibres for one neuron, and the movement is very fine. >> L@"fine" *fine* movement && L@"fine" like the eye, the fingers
+Hundreds of fibres for one neuron, and the movement is strong. >> R@"strong" *strong* movement && R@"strong" like the calf
+@list | Two sensors protect the movement
+The spindle, inside the muscle, feels the length. >> + *Spindle* | feels the length
+The Golgi organ, in the tendon, feels the tension. >> + *Golgi tendon organ* | feels the tension
+@quiz
+A fibre receives a stronger shock. Does it contract harder? >> ? A *stronger* shock on one fibre. Harder contraction?
+No. One fibre is all or none. Only the whole muscle can choose. >> = *No*: a fibre is all-or-none
+@recap
+Keep three things. The fibre is all or none. The muscle is graded. >> +@"fibre" Fibre: *all-or-none*. Muscle: *graded*
+More units first, then more messages. >> + *Recruit* first, then *frequency*
+Spindle, length. Golgi, tension. >> + Spindle: *length*. Golgi: *tension*

@@ -1187,7 +1187,9 @@ const EFM2 = (() => {
      4 fixed papers per module (final-sets.js), new ones drawn from the whole bank, and papers on one part only.
      What may come and how many questions each chapter gets: finals.js. */
   const finPart = (mid, id) => (FIN.CFG[mid] || []).find(p => p.id === id) || { t: '' };
-  const finDone = (mid, k) => S.ex.filter(e => e.mod === mid && e.fx === k);
+  // a fixed paper written again (its date: at) is a new paper: a mark of the version before is kept, but it does not count as done
+  const finAt = (mid, k) => ((FIN.SETS[mid] || [])[+k - 1] || {}).at || '', finTook = (mid, k) => S.ex.filter(e => e.mod === mid && e.fx === k);
+  const finDone = (mid, k) => finTook(mid, k).filter(e => (e.fv || '') === finAt(mid, k));
   const finAny = mid => S.ex.filter(e => e.mod === mid && e.fx);
   function finLink(mid, big) {
     const mm = modMeta(mid), cf = FIN.CFG[mid]; if (!cf) return '';
@@ -1225,7 +1227,7 @@ const EFM2 = (() => {
     }
     if (!set.ids.length) return;
     const n = set.ids.length;
-    startSession(mid, set.ids, 'exam', `Exam · ${name} · ${mm.short}`, Math.round(FIN.MIN * n / FIN.N), '#/final/' + mid, prefs(mid).ev !== false, { k, pt: set.parts.map(([p, x]) => ({ p, n: x })) });
+    startSession(mid, set.ids, 'exam', `Exam · ${name} · ${mm.short}`, Math.round(FIN.MIN * n / FIN.N), '#/final/' + mid, prefs(mid).ev !== false, { k, v: finAt(mid, k) || undefined, pt: set.parts.map(([p, x]) => ({ p, n: x })) });
   }
   function finIndex() {
     setNav('home'); crumbs([['Final exam training', '#/final']]);
@@ -1238,7 +1240,8 @@ const EFM2 = (() => {
     setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Final exam', '#/final/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Final exam', '#/final/' + mid]]);
     const p = prefs(mid), all = m.q.concat(m.gq, m.cq), can = new Set(FIN.chapters(mid));
     const bank = all.filter(q => can.has(q.ch) && FIN.usable(q)), np = bank.filter(FIN.isProf).length, seen = bank.filter(q => (S.q[q.id] || {}).a).length;
-    const mark = l => { if (!l.length) return '<em class="fxs">Not taken yet</em>'; const b = l.reduce((x, e) => pct(e.p, e.n) > pct(x.p, x.n) ? e : x), z = l[l.length - 1];
+    const top = l => l.reduce((x, e) => pct(e.p, e.n) > pct(x.p, x.n) ? e : x);
+    const mark = (l, old) => { if (!l.length) return `<em class="fxs">Not taken yet${old && old.length ? `<small>best ${fp(top(old).p)} / ${top(old).n} on the paper before the update</small>` : ''}</em>`; const b = top(l), z = l[l.length - 1];
       return `<em class="fxs ok">Best ${fp(b.p)} / ${b.n}<small>${l.length > 1 ? `taken ${l.length} times, last ${fp(z.p)} / ${z.n}` : 'on ' + fmtDM(z.t)}</small></em>`; };
     const dl = daysLeft(mm.date), noP = !np;
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : ''}</p><h1>Final exam training</h1>
@@ -1247,16 +1250,16 @@ const EFM2 = (() => {
     h += mkLine(mid);
     if (cf.length > 1) h += `<ol class="fxparts" aria-label="The parts of the exam">${cf.map((x, i) => { const sb = m.subs.find(y => y.id === x.subs[0]); return `<li style="--pc:${tc((sb || {}).color || mm.color)};flex:${x.n}"><b>${x.n}</b><span>${esc(x.t)}</span></li>`; }).join('')}</ol>`;
     const sets = FIN.SETS[mid] || [], next = sets.findIndex((s, i) => !finDone(mid, String(i + 1)).length);
-    h += `<h2 class="sec">The exams</h2><div class="fxsets" style="--mc:${tc(mm.color)}">${sets.map((s, i) => {
+    h += `<h2 class="sec">The exams</h2>${(sets[0] || {}).at ? `<p class="lead">New papers since ${fmtDate(sets[0].at)}: every chapter of the exam is in each one, with about the same number of questions per lecture.</p>` : ''}<div class="fxsets" style="--mc:${tc(mm.color)}">${sets.map((s, i) => {
       const qs = s.ids.map(id => QBY[id]).filter(Boolean), pr = qs.filter(FIN.isProf).length;
-      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (noP ? 'Other questions, same chapters' : `Other questions: ${pr} from the prof, ${qs.length - pr} AI`) : noP ? 'The most likely one' : `The most likely one: ${pr} prof questions, the most repeated first, and ${qs.length - pr} AI`}</span>${mark(finDone(mid, String(i + 1)))}</button>`; }).join('')}
+      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (noP ? 'Other questions, same chapters' : `Other questions: ${pr} from the prof, ${qs.length - pr} AI`) : noP ? 'The most likely one' : `The most likely one: ${pr} prof questions, the most repeated first, and ${qs.length - pr} AI`}</span>${mark(finDone(mid, String(i + 1)), finTook(mid, String(i + 1)))}</button>`; }).join('')}
       <button type="button" class="fxset new" data-fx="new"><b>New exam</b><span>A different paper each time, drawn from ${bank.length} questions. The ones you have never seen and the ones you missed come first.</span>${mark(finDone(mid, 'new'))}</button></div>`;
     if (cf.length > 1) h += `<h2 class="sec">One part only</h2><p class="lead">${FIN.N} questions on one part of the exam, new ones each time.</p><div class="fxone">${cf.map(x => { const sb = m.subs.find(y => y.id === x.subs[0]);
       return `<button type="button" class="fxset one" data-fx="p-${x.id}" style="--mc:${tc((sb || {}).color || mm.color)}"><b>${esc(x.t)}</b><span>${esc(x.by)}</span>${mark(finDone(mid, 'p-' + x.id))}</button>`; }).join('')}</div>`;
     const off = (FIN.OFF[mid] || []).map(c => chapter(m, c)).filter(c => c && c.t);
     h += `<div class="fxopt"><span>Exam style</span><label class="chip ${p.ev !== false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="1"${p.ev !== false ? ' checked' : ''}>Evalbox, like the real exam</label><label class="chip ${p.ev === false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="0"${p.ev === false ? ' checked' : ''}>Free order</label></div>
       <details class="fxhow"><summary>How these exams are made</summary>
-        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.length - np} written by AI in their style. You have done ${seen} of them.`} The number of questions per chapter follows ${noP ? 'the length of the chapters' : 'the real papers and the lectures'}. It is a training based on that: nobody knows the real paper.</p>
+        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.length - np} written by AI in their style. You have done ${seen} of them.`} Every chapter of the exam is in every paper, with about the same number of questions per lecture${noP ? '' : ', and the questions look like the ones of the real papers (length, number of right options, few patient cases)'}. It is a training based on that: nobody knows the real paper.</p>
         <table><thead><tr><th>Chapter</th><th>Questions per exam</th></tr></thead><tbody>${cf.map(x => { const tot = Object.values(x.ch).reduce((a, b) => a + b, 0); return (cf.length > 1 ? `<tr class="gp"><th colspan="2">${esc(x.t)}</th></tr>` : '') + Object.entries(x.ch).map(([c, w]) => { const v = w * x.n / tot; return `<tr><td><span class="code">${esc(c)}</span> ${esc(chapter(m, c).t)}</td><td>about ${v < 1.25 ? 1 : Math.round(v)}</td></tr>`; }).join(''); }).join('')}</tbody></table>
         ${off.length ? `<p><b>Never asked here, not on the exam:</b> ${off.map(c => esc(c.id + ' ' + c.t)).join(' · ')}.</p>` : ''}</details>`;
     $('#app').innerHTML = h;
@@ -2006,7 +2009,7 @@ const EFM2 = (() => {
     const pt = SESS.fx ? finParts() : null;   // before record(): it still knows which questions are new
     for (const id of SESS.ids) { const sl = SESS.sel[id] || [], p = points(QBY[id], SESS.perm[id], sl); if (p === 1) ok++; pts += p; if (sl.length) record(id, p === 1, p); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.pts = pts; SESS.i = 0; SESS.end = Date.now(); SESS.red = 0;
-    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? { fx: SESS.fx.k, pt } : {}));
+    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? Object.assign({ fx: SESS.fx.k, pt }, SESS.fx.v ? { fv: SESS.fx.v } : {}) : {}));
     if (SESS.du) DUEL.done(SESS);
     save(); saveSess(true); examResult();
   }

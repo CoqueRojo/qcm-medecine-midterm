@@ -1,0 +1,34 @@
+!title: From one glucose to 32 ATP
+!sub: Physiology 2 · Bioenergetics
+!ac: #b8560c
+@open phy2-bio-B2a-0 c=0,0,1,1
+One small sugar enters a cell. Glucose. >> T One small *sugar* enters a cell
+It goes out as water, gas, and thirty two coins of {ATP|A T P}. >> T It becomes water, gas, and *32 ATP*
+Let's follow it. Four steps. >> T TITLE
+@fig phy2-bio-B2b-0 w | The map: two places, four steps
+Step one is in the cytoplasm. Glycolysis. No oxygen needed. >> F && H@"cytoplasm" CYTOPLASM && H@"Glycolysis" ① GLYCOLYSIS
+Then, if there is oxygen, we enter the mitochondrion. Step two, acetyl coenzyme A. >> F && H@"mitochondrion" MITOCHONDRION && H@"acetyl" ② PYRUVATE
+Step three, the Krebs cycle, in the matrix. >> F && H@"Krebs" ③ KREBS
+Step four, the electron chain, on the inner membrane. >> F && H@"electron" ④ ELECTRON
+@fig phy2-bio-B2a-0 | Step 1: pay two, win four
+First, the cell puts a phosphate on glucose. Now it is locked inside. >> F && H@"phosphate" glucose → G6P && N@"locked" Phosphate = glucose *locked* in the cell
+It pays two {ATP|A T P}. Then it wins four. So the real profit is two. >> F && H@"pays" INVESTMENT && H@"wins" PAYOFF && N@"pays" Pays *2*, wins *4* && N@"profit" Net profit: *2 ATP*
+At the end, two pyruvates. >> F && H@"pyruvates" 2 PYRUVATE && N@"end" End: 2 *pyruvate* + 2 NADH
+@fig phy2-bio-B2b-1 c=0,0,1,.475 cut | Step 4: where the money is
+Krebs gives only two {ATP|A T P}. But it fills trucks. {NADH and FADH₂|N A D H, and F A D H two}. They carry electrons. >> F && H@"N A D H" NADH;FADH₂ && N@"trucks" *NADH, FADH₂*: trucks of electrons
+The electrons jump along the chain. At each jump, protons are pushed out. >> F && N@"protons" Electrons jump, *H⁺ pushed out*
+Then the protons come back, through one door. {ATP|A T P} synthase. The door turns, like a mill, and makes {ATP|A T P}. >> F && H@"door" synthase && N@"door" H⁺ comes back by *ATP synthase*
+And oxygen waits at the end. It takes the electrons, and becomes water. >> F && H@"oxygen" ½ O₂ && N@"oxygen" *O₂* takes the last electrons → *water*
+@big | The account
+Two, plus two, plus twenty eight. Thirty two. >> T 2 + 2 + 28 = *32 ATP* | glycolysis, Krebs, electron chain
+@fig phy2-bio-B2b-1 c=0,.49,1,1 cut | Too much sugar? Store it
+After a meal, insulin says, store. Glucose becomes glycogen. >> F && H@"store" GLYCOGENESIS && H@"glycogen" GLYCOGEN && N@"insulin" *Insulin*: glucose → glycogen
+You are hungry? Glucagon and adrenaline break the glycogen. >> F && H@"break" GLYCOGENOLYSIS && N@"Glucagon" *Glucagon, adrenaline*: glycogen → glucose
+And only the liver, the kidney, and the gut can send glucose back to the blood. Not the muscle. >> F && H@"send" G6-phosphatase && N@"Not" *Muscle* keeps its sugar
+@quiz
+Where does glycolysis happen? >> ? *Where* does glycolysis happen?
+In the cytoplasm. Not in the mitochondrion. The exam asks it again and again. >> = In the *cytoplasm*, not the mitochondrion
+@recap
+Keep three things. Glycolysis, cytoplasm. Krebs, matrix. The chain, inner membrane. >> +@"Glycolysis" Glycolysis *cytoplasm*, Krebs *matrix*, chain *inner membrane*
+Glycolysis makes four, but the profit is two. >> + Glycolysis: net *2 ATP*
+Oxygen is the last one to take the electrons. >> + *O₂* = final electron acceptor

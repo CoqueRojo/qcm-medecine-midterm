@@ -1,0 +1,47 @@
+!title: The kidney, and why it stops
+!sub: Vital Functions · Renal function
+!ac: #1f5fa8
+@open ef/slides/104TzRt8fByQ/4.webp c=.51,.2,.985,.8
+An old man has diarrhoea for three days. Since yesterday, he does not pass urine. >> T Three days of diarrhoea. *No urine* since yesterday.
+His kidneys are not broken. Not yet. >> T His kidneys are not broken. *Not yet.*
+So why did they stop? >> T TITLE
+@fig vf-vf-G1-0 w | A filter between two taps
+The kidney receives twenty percent of the blood of the heart. The filter is the glomerulus. >> F && H@"glomerulus" glomerulus && N@"twenty" *20 %* of the cardiac output
+It is special. There is one tap before, and one tap after. >> F && H@"before" afferent && H@"after" efferent && N@"tap before" One tap *before*, one tap *after*
+If you squeeze the exit, the pressure inside goes up, and it filters more. >> F && H@"exit" efferent && N@"squeeze" Squeeze the *exit* → more pressure
+@big | One hundred eighty litres
+Every day, the filter makes one hundred eighty litres. >> T *180 L* filtered every day
+But you pass only one and a half litres. So the tubule takes back ninety nine percent. >> T Urine: *1 to 1.5 L* | 99 % of the water is taken back
+@fig vf-vf-G3-0 c=.1,.02,.92,.99 | Taking the salt back
+Follow the sodium. The proximal tubule takes sixty five percent. The big worker. >> F && H@"proximal" proximal tubule && H@"sixty" 65 % of Na⁺ && N@"proximal" Proximal: *65 %*
+The loop takes twenty five. Furosemide works here. >> F && H@"loop" loop of Henle && H@"twenty" 25 % of Na⁺ && N@"Furosemide" Loop: 25 %, *furosemide*
+The distal tubule takes five. Thiazides work here. >> F && H@"distal" distal tubule && H@"five" 5 % of Na⁺ && N@"Thiazides" Distal: 5 %, *thiazides*
+The collecting duct takes only three. But here, hormones decide. Aldosterone for sodium, {ADH|A D H} for water. >> F && H@"collecting" collecting duct && H@"three" 3 % of Na⁺ (aldosterone) && H@"for water" ADH → water back && N@"Aldosterone" *Aldosterone* = sodium, *ADH* = water
+@fig vf-vf-G2-0 w | When blood is missing
+Our patient lost water. Less blood reaches the kidney, and less salt reaches the sensor. >> F && H@"Less" ↓ renal perfusion
+The granular cells release renin. Then comes angiotensin two. >> F && H@"granular" granular cells && H@"angiotensin" ANGIOTENSIN II && N@"granular" *Granular cells* → renin
+It squeezes the exit tap, so the filter still works. >> F && H@"exit" efferent arteriole && N@"exit" Exit tap squeezed: *filtration kept*
+And it keeps salt and water, to bring the pressure back. >> F && H@"salt" aldosterone && H@"water" thirst + ADH && H@"pressure" blood volume && N@"salt" *Salt and water* kept
+@list | If it is not enough: acute kidney injury
+Ask one question. Where is the problem? Before, inside, or after?
+Before the kidney. Not enough blood arrives. It is the most common. Bleeding, diarrhoea, sepsis. >> +@"Before the" *Prerenal* | 40–55 %, the most common: too little blood
+Inside. The kidney itself is sick. Often, the tubule cells die. Or it is a toxic drug. >> +@"Inside" *Intrinsic* | tubular necrosis, toxic drugs
+After. Something blocks the way out. A big prostate, or stones on both sides. >> +@"After" *Postrenal* | prostate, stones on both sides
+@big | The trap
+Prerenal is reversible. Give fluid, and the kidney starts again. But if you wait too long, the tubule dies. Now it is intrinsic. >> T@"reversible" Prerenal: *reversible* | give fluid back && T@"wait" Too long without blood → *necrosis* | prerenal becomes intrinsic
+@list | How bad is it? KDIGO
+Look at creatinine. Stage one, one and a half times the normal, or a small rise of zero point three. >> +@"Stage" Stage *1* | creatinine × 1.5–1.9, or + 0.3 mg/dL
+Stage two, two to three times. >> +@"Stage" Stage *2* | creatinine × 2–2.9
+Stage three, more than three times, or dialysis. >> +@"Stage" Stage *3* | × 3, or > 4 mg/dL, or dialysis
+@list | When do you need dialysis?
+Four reasons. Too much water, and diuretics do not work. >> +@"water" Refractory *fluid overload*
+Uraemic pericarditis. >> + Uraemic *pericarditis*
+Dangerous electrolytes. Like a very high potassium. >> + Severe *electrolytes* | K⁺ up, Ca²⁺ down
+And a dangerous acid base problem. >> + *Acid–base* disturbance
+@quiz
+One stone blocks one ureter. The other kidney is healthy. Is it acute kidney injury? >> ? One ureter is blocked, the *other kidney* is healthy. AKI?
+No. The other kidney does the work. You need both sides blocked, or only one kidney. >> = *No*: both sides, or a single kidney
+@recap
+Keep three things. Before, inside, after. And before is the most common. >> +@"Before" *Prerenal*, intrinsic, postrenal
+Angiotensin two squeezes the exit, to save the filter. >> + *Angiotensin II* squeezes the *efferent* arteriole
+And little urine alone is not a reason for dialysis. >> + *Oliguria alone* = no dialysis

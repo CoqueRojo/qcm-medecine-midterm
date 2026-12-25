@@ -1,0 +1,34 @@
+!title: The big map of the nervous system
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/n1_hydro.jpg c=0,0,1,1
+A small baby. The head is too big. >> T A small baby. The *head* is too big.
+In the brain, there is a river. And something blocks it. >> T In the brain, a river is *blocked*
+Let's follow this river, and then the wires. >> T TITLE
+@fig ef/sum/img/neu/n1_csf.jpg c=.505,.17,1,.985 cut | The river: CSF
+It is born in the choroid plexus. >> F && O@"choroid" .701,.322,.08,.045 && N@"born" Born: *choroid plexus*
+It goes down, from one ventricle to the next. Then it goes around the brain, under the arachnoid. >> F && O@"ventricle" .705,.56,.09,.17 && O@"around" .72,.792,.1,.045 && N@"around" Ventricles → *subarachnoid space*
+And it goes back to the blood, by the arachnoid granulations. >> F && O@"granulations" .67,.936,.115,.045 && N@"granulations" Exit: *arachnoid granulations*
+If the way is blocked, the water stays. The head grows. This is hydrocephalus. >> F && N@"hydrocephalus" Blocked = *hydrocephalus*
+@list | What is this water for?
+It protects the brain. It makes it float. One thousand four hundred grams become fifty. >> +@"protects" *Protects* && +@"float" Makes it *float* | 1,400 g → 50 g
+It takes the waste away, and it carries hormones. >> +@"waste" Clears the *waste* && +@"hormones" Carries *hormones*
+@fig phy2-neu-N1a-0 w | The wires that you do not control
+For a muscle that you move, one neuron is enough. >> F && H@"one neuron" Somatic motor
+For an organ, you need two neurons. And between them, always acetylcholine. Always. >> F && H@"organ" Parasympathetic;Sympathetic
+At the organ, the parasympathetic gives acetylcholine. The sympathetic gives noradrenaline. >> F && H@"parasympathetic" ACh → muscarinic && H@"noradrenaline" NE → adrenergic
+Three exceptions. The sweat glands use acetylcholine. The kidney, dopamine. And the adrenal gland sends adrenaline into the blood. >> F && H@"sweat" Sweat glands && H@"kidney" Kidney vessels;dopamine && H@"adrenal" Adrenal medulla;epinephrine
+@fig ef/sum/img/neu/n1_skin.jpg c=0,.04,1,.92 cut | What does the skin feel?
+Free endings feel pain, and temperature. They need a strong signal. >> F && O@"Free" .136,.249,.13,.065 && N@"pain" *Free endings*: pain, temperature
+Merkel is for details. Ruffini, for stretch. These two adapt slowly. >> F && O@"Merkel" .11,.413,.1,.065 && O@"Ruffini" .709,.823,.1,.06 && N@"slowly" *Merkel, Ruffini*: slow
+Meissner, for light touch. Pacinian, for vibration. These two adapt fast. >> F && O@"Meissner" .1,.563,.09,.075 && O@"Pacinian" .467,.844,.14,.08 && N@"fast" *Meissner, Pacinian*: fast
+@fig phy2-neu-N1b-1 w | You hit your toe
+First, a sharp pain. Very fast. This is the {A delta|A delta} fibre, with myelin. >> F && H@"sharp" first pain
+Then a slow pain, that burns. This is the {C|C} fibre, without myelin. >> F && H@"slow" second pain
+@quiz
+Which neurotransmitter works in a sympathetic ganglion? >> ? The transmitter of a *sympathetic ganglion*?
+Acetylcholine. All ganglia use it. Noradrenaline comes later, at the organ. >> = *Acetylcholine*, like all ganglia
+@recap
+Keep three things. Choroid plexus, ventricles, around the brain, granulations. >> +@"Choroid" CSF: *choroid plexus* → *granulations*
+All ganglia, acetylcholine. >> + All ganglia: *acetylcholine*
+First pain, {A delta|A delta}. Second pain, {C|C}. >> + First pain *Aδ*, second pain *C*

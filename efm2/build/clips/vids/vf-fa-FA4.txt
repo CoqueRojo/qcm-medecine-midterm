@@ -1,0 +1,31 @@
+!title: Stop the blood in three steps
+!sub: First Aid · Bleeding
+!ac: #b3372f
+@open ef/sum/img/fa/bl_cat.jpg
+A big wound on the arm. The blood does not stop. >> T The blood does *not stop*
+Someone shouts. Quick, a tourniquet! >> T "Quick, a *tourniquet*!"
+Is it the right first step? No. >> T TITLE
+@list | First, three questions
+Where is the bleeding? Look under the clothes, and under the back. Blood hides. >> +@"Where" *Where?* | look under the clothes and the back
+Is it an artery, or a vein? >> +@"artery" *Artery* or *vein*?
+How much? If he loses more than twenty five percent, he can go into shock. >> x@"twenty" *How much?* | more than 25 % lost → shock
+@fig vf-fa-FA4-0 | Three steps, like stairs
+Put your gloves on, and call fifteen. Then step one, press. A clean dressing, and press hard. This is always the first step. >> F && H@"gloves" first: gloves && H@"press" Direct pressure && N@"always" *1. Press*: always first
+Step two, a deep wound. Pressing on the top is not enough. Fill the hole. >> F && H@"two" Wound packing && N@"Fill" *2. Pack* the deep wound
+Step three, only for massive bleeding of an arm or a leg. The tourniquet. It is the last step. >> F && H@"tourniquet" Tourniquet && N@"last" *3. Tourniquet*: the last step
+@fig ef/sum/img/fa/bl_packd.jpg | Fill it to the bottom
+Push the gauze to the bottom, until the wound is full. Then press on it. >> F && N@"bottom" Gauze to the *bottom*, then press
+If you only cover the top, it still bleeds inside. >> F && N@"cover" Only on top = it *bleeds inside*
+@fig vf-fa-FA4-1 | A tourniquet that works
+Where? Just above the wound. Never below it. Never on a joint. >> F && H@"above" As close ABOVE && H@"joint" elbow && N@"above" *Above* the wound, never on a joint
+With what? A wide, flat band. Seven to ten centimeters. Never a wire. >> F && H@"wide" Wide, flat && N@"wide" *Wide* band: 7.5–10 cm
+Turn the stick until the blood stops. Then fix it, and write the time. >> F && H@"stick" Stick && H@"time" T = 14:05;write the time && N@"time" Write the *time*
+@big | Why is it the last step?
+Below the band, the muscle has no oxygen. When the blood comes back, it brings potassium and acid. >> T@"muscle" No oxygen in the muscle… && T@"potassium" *Potassium* and *acid* come back | risk for the heart and the kidney
+@quiz
+A deep wound in the thigh. You press, and it still bleeds. The next step? >> ? A deep wound still bleeds under your hand. *Next step?*
+Pack the wound. Then, if it is not enough, the tourniquet. >> = *Pack* it. Then the tourniquet, if needed
+@recap
+Keep three things. Press first. Always. >> +@"Press" *Press* first, always
+Then pack, then the tourniquet. >> + *Pack*, then *tourniquet*
+Above the wound, not on a joint, and write the time. >> + *Above* the wound, no joint, write the *time*
