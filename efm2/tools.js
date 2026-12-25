@@ -1,0 +1,98 @@
+/* EFM2 · the tools, where everybody sees them (SAM, 25 Dec 2026: "not everybody sees the tools, nobody goes and looks for them").
+   dock() = the row of the home page, view() = the page #/tools: every tool with a small picture of what it does, one sentence,
+   and what is new on the site. The names and the icons stay in PAGES (app.js); a tool without a picture here shows its icon.
+   Something new on the site: one line on top of NEWS; a new tool: its `new` date in T too. */
+window.EFM2TOOLS = (() => {
+  let X = null;
+  const KEY = 'efm2-tools', $ = s => document.querySelector(s), many = (n, w) => n.toLocaleString('en') + ' ' + w + (n > 1 ? 's' : '');
+
+  /* ---------- the pictures: 120 × 84, colours in tools.css so that they follow the dark mode ---------- */
+  const svg = t => `<svg viewBox="0 0 120 84" aria-hidden="true" focusable="false">${t}</svg>`;
+  const img = (f, t) => `<img src="img/tl/${f}.webp?v=${encodeURIComponent(window.EFM2_V || '')}" alt="" width="360" height="252" decoding="async">${svg(t)}`;
+  const r = (c, x, y, w, h, q) => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${q === undefined ? 3 : q}"/>`;
+  const tick = (x, y) => `<path class="tw" d="M${x - 5} ${y}l3.6 3.8 6.8-7.6"/>`, cross = (x, y) => `<path class="tw" d="M${x - 4} ${y - 4}l8 8m0-8l-8 8"/>`;
+  const PIC = {
+    videos: () => img('videos', '<circle class="y" cx="60" cy="42" r="17"/><path class="onY" d="M55 33.5v17l14-8.5z"/>'),
+    lab: () => img('lab', ''),
+    photos: () => img('photos', '<ellipse class="ry" cx="33" cy="44" rx="23" ry="27"/>'),
+    quick: () => svg(r('t', 12, 12, 96, 7, 3.5) + r('y', 12, 12, 62, 7, 3.5) + r('w', 12, 29, 45, 19, 6) + r('k', 63, 29, 45, 19, 6) + r('w', 12, 54, 45, 19, 6) + r('w', 63, 54, 45, 19, 6) + r('t', 20, 36.5, 26, 4, 2) + r('t', 20, 61.5, 21, 4, 2) + r('t', 71, 61.5, 28, 4, 2) + tick(85.5, 38.5)),
+    final: () => svg(r('w', 14, 10, 50, 64, 6) + [21, 36, 51].map((y, i) => r(i ? 't' : 'p', 22, y, 9, 9, 2.5) + r('t', 36, y + 2.5, i === 1 ? 16 : 20, 4, 2)).join('') + '<circle class="wt" cx="85" cy="42" r="21"/><path class="pt" d="M85 21a21 21 0 1 1-20.3 26.4"/><text class="tx" x="85" y="47.5">60</text>'),
+    weak: () => svg('<path class="tt" d="M20 60C42 60 42 44 60 44S78 24 100 24"/><circle class="b" cx="20" cy="60" r="11"/><circle class="k" cx="60" cy="44" r="11"/><circle class="k" cx="100" cy="24" r="11"/>' + cross(20, 60) + tick(60, 44) + tick(100, 24)),
+    patient: () => svg('<path class="p" d="M10 76c0-17 10-25 24-25s24 8 24 25z"/><circle class="s" cx="34" cy="35" r="14"/><path class="p" d="M19.5 33c0-11 6.5-16 14.5-16s14.5 5 14.5 16c-6-1-9-4-11-7-4 4-11 6.5-18 7z"/><path class="w" d="M62 12h42a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H70l-11 8 3-10a7 7 0 0 1-6-5V19a7 7 0 0 1 6-7z"/>' + r('t', 65, 21, 36, 4, 2) + r('t', 65, 29, 30, 4, 2) + r('t', 65, 37, 18, 4, 2)),
+    mix: () => svg(r('w', 10, 11, 47, 62, 6) + r('w', 63, 11, 47, 62, 6) + '<path class="p" d="M16 11h35a6 6 0 0 1 6 6v8H10v-8a6 6 0 0 1 6-6z"/><path class="y" d="M69 11h35a6 6 0 0 1 6 6v8H63v-8a6 6 0 0 1 6-6z"/>' + [34, 47, 60].map((y, i) => r('t', 17, y, [26, 20, 28][i], 4, 2) + r('t', 77, y, [26, 22, 17][i], 4, 2)).join('') + '<circle class="i" cx="60" cy="49" r="12"/><path class="tc" d="M54.5 46.3h11m-11 5.4h11m-2.5-9.2l-6 13"/>'),
+    duel: () => svg(r('p', 26, 40, 30, 34, 5) + r('y', 64, 50, 30, 24, 5) + '<circle class="p" cx="41" cy="22" r="11"/><circle class="y" cx="79" cy="32" r="11"/><text class="onP" x="41" y="62">17</text><text class="onY" x="79" y="67">14</text>'),
+    radar: () => svg([[88, 'y'], [66, 'p'], [47, 'p'], [30, 'p']].map(([w, c], i) => r(c, 16, 13 + i * 16, w, 10, 3)).join('')),
+    eve: () => svg('<circle class="y" cx="60" cy="38" r="16"/><path class="yt" d="M60 9v6M36 38h-6m60 0h-6M41 19l4 4m34-4l-4 4"/>' + r('w', 24, 40, 72, 50, 6) + r('t', 34, 50, 40, 4, 2) + r('t', 34, 59, 52, 4, 2) + r('t', 34, 68, 32, 4, 2)),
+    cards: () => svg(`<g transform="rotate(-9 60 42)">${r('p', 25, 20, 62, 44, 6)}</g><g transform="rotate(5 60 42)">${r('w', 30, 20, 62, 44, 6)}${r('t', 41, 34, 40, 4, 2)}${r('t', 46, 44, 30, 4, 2)}</g>`),
+    mark: () => svg('<path class="wt" d="M26 64a34 34 0 0 1 68 0"/><path class="pt" d="M26 64a34 34 0 0 1 48.5-30.8"/><text class="tx" x="60" y="64">14</text><text class="sm tx" x="60" y="77">out of 20</text>'),
+    fav: () => svg('<path class="y" d="M60 10l9.7 19.7 21.7 3.2-15.7 15.3 3.7 21.6L60 59.6 40.6 69.8l3.7-21.6L28.6 32.9l21.7-3.2z"/>'),
+    dates: () => svg(r('w', 30, 12, 60, 62, 7) + '<path class="b" d="M37 12h46a7 7 0 0 1 7 7v9H30v-9a7 7 0 0 1 7-7z"/><text x="60" y="58">4</text><text class="sm" x="60" y="69">January</text>')
+  };
+
+  /* ---------- the tools: [group, one sentence, the day it came on the site, a count] ---------- */
+  const names = f => { const l = X.MODS.filter(mm => X.DATA[mm.id] && f(mm.id)); return l.length === X.MODS.length ? 'All the modules' : l.map(mm => mm.title).join(', '); };
+  const all = f => X.MODS.reduce((t, mm) => t + (X.DATA[mm.id] ? f(mm.id) : 0), 0);
+  const T = {
+    quick: ['do', 'One right answer out of four, a few seconds for each question.', '2026-12-24', () => many(all(X.quick), 'question')],
+    final: ['do', '50 questions in 60 minutes, shared between the chapters like the real exam.', '2026-12-21', () => ''],
+    weak: ['do', 'The questions you missed come back on other days, until you know them.', '2026-12-24', () => { const n = X.weak().all; return n ? n + ' to correct' : ''; }],
+    patient: ['do', 'Question and examine a patient, then find the diagnosis.', '2026-12-22', () => { const n = X.patients(), d = Object.keys(X.S().vp || {}).length; return (d ? `${d} of ${n} seen` : many(n, 'patient')) + ', ' + X.modMeta('sem1').title; }],
+    duel: ['do', 'You and a friend get the same 20 questions. Send the link and compare.', '2026-12-22', () => ''],
+    cards: ['do', 'The flashcards to see again today.', '', () => { const n = X.due(); return n ? many(n, 'card') : 'none today'; }],
+    videos: ['see', 'One short lesson for each big chapter, with drawings and a voice.', '2026-12-24', () => many(all(X.clips), 'video') + ', ' + names(m => X.clips(m))],
+    lab: ['see', 'The figures of the lectures with their labels hidden: put the names back.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
+    photos: ['see', 'Real photos, X-rays and ECGs to describe, then check.', '2026-12-21', () => X.modMeta('sem1').title],
+    mix: ['see', 'What looks alike, side by side in small tables, then a short quiz.', '2026-12-22', () => many(all(X.mix), 'table')],
+    radar: ['exam', 'The chapters that come back most often in the past papers.', '', () => ''],
+    eve: ['exam', 'What to know and the traps of each chapter, to read just before the exam.', '2026-12-21', () => ''],
+    mark: ['exam', 'Your likely mark in each exam if it was today.', '2026-12-21', () => ''],
+    fav: ['exam', 'The questions, chapters and cards you starred.', '', () => { const n = X.favs(); return n ? n + ' starred' : ''; }],
+    dates: ['exam', 'The six exams and what each one covers.', '', () => '']
+  };
+  const GROUPS = [['do', 'Train'], ['see', 'Look and understand'], ['exam', 'Get ready for the exam']];
+  // the row of the home page, in this order
+  const DOCK = ['videos', 'quick', 'final', 'weak', 'patient', 'lab', 'photos', 'mix', 'radar', 'duel'];
+
+  /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
+  const NEWS = [
+    ['2026-12-25', '#/s3/bioc', 'Clinical Biochemistry: the four chapters that are not on the final are marked and left out of the training'],
+    ['2026-12-24', '#/s3/vf/vf', 'Vital Functions: a new chapter, Immune system'],
+    ['2026-12-24', '#/videos', 'Short videos: one lesson for each chapter of Anatomy 3'],
+    ['2026-12-24', '#/quick', 'Quick fire: fast questions on every chapter'],
+    ['2026-12-24', '#/weak', 'My weak points: what you missed comes back'],
+    ['2026-12-22', '#/patient', 'Virtual patient: 52 cases of Semiology 1'],
+    ['2026-12-22', '#/duel', 'Duel with a friend'],
+    ['2026-12-22', '#/mix', "Don't mix up: tables of look-alikes for each chapter"],
+    ['2026-12-21', '#/lab', 'Label the diagrams of Anatomy 3'],
+    ['2026-12-21', '#/photos', 'Describe the picture: real photos in Semiology 1'],
+    ['2026-12-21', '#/final', 'Final exam training for every module'],
+    ['2026-12-21', '#/mark', 'My predicted marks'],
+    ['2026-12-21', '#/eve', 'The morning sheet']
+  ];
+
+  /* ---------- "New": a tool of the last 3 days, until it is opened on this device ---------- */
+  const seen = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const at = d => Date.parse(d + 'T00:00:00+01:00');
+  const isNew = (id, s) => { const d = T[id] && T[id][2]; return !!d && !s[id] && Date.now() - at(d) < 3 * 864e5; };
+  function opened(id) { const s = seen(); if (!T[id] || s[id]) return; s[id] = 1; try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { } }
+
+  const list = () => X.pages.map(([h, k, t]) => ({ id: h.slice(2), h, k, t }));
+  const pic = p => `<span class="tl-m">${PIC[p.id] ? PIC[p.id]() : X.ic(p.k)}</span>`;
+  const badge = (p, s) => isNew(p.id, s) ? '<em class="tl-n">New</em>' : '';
+  function dock() {
+    const l = list(), s = seen();
+    return `<section class="tl-dock" aria-labelledby="tldh"><header><h2 id="tldh">Tools</h2><a href="#/tools">See all ${l.length} and what is new</a></header>
+      <div class="tl-row">${DOCK.map(id => l.find(p => p.id === id)).filter(Boolean).map(p => `<a href="${p.h}"${T[p.id] ? ` title="${X.esc(T[p.id][1])}"` : ''}>${pic(p)}<b>${X.esc(p.t)}</b>${badge(p, s)}</a>`).join('')}</div></section>`;
+  }
+  function view() {
+    X.setNav('tools'); X.crumbs([['Tools', '#/tools']]);
+    const l = list(), s = seen(), old = l.filter(p => !T[p.id]);
+    const tile = p => { const t = T[p.id], n = t ? t[3]() : ''; return `<a class="tl-t" href="${p.h}">${pic(p)}<span class="tl-w"><b>${X.esc(p.t)}</b>${badge(p, s)}${t ? `<span>${X.esc(t[1])}</span>` : ''}${n ? `<small>${X.esc(n)}</small>` : ''}</span></a>`; };
+    const line = ([d, h, t]) => `<li><time datetime="${d}">${X.fmtDM(at(d) + 432e5)}</time><a href="${h}">${X.esc(t)}</a></li>`;
+    $('#app').innerHTML = `<div class="tlp"><header class="phead"><h1>Tools</h1><p>Everything you can train with on this site, beside the chapters.</p></header>
+      <div class="tl-g">${GROUPS.map(([g, t], i) => `<section aria-labelledby="tl-${g}"><h2 id="tl-${g}">${t}</h2><div class="tl-l">${l.filter(p => T[p.id] && T[p.id][0] === g).concat(i ? [] : old).map(tile).join('')}</div></section>`).join('')}</div>
+      <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 5).map(line).join('')}</ul>
+        <details><summary>Before that</summary><ul>${NEWS.slice(5).map(line).join('')}</ul></details></section></div>`;
+  }
+  return { init(x) { X = x; }, dock, view, opened, _t: { T, NEWS, DOCK, PIC } };
+})();

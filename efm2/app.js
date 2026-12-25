@@ -45,6 +45,7 @@ const EFM2 = (() => {
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
   const LOAD = window.EFM2LOAD;   // the loading bar, 0 to 100 % (load.js)
   const HOME = window.EFM2HOME;   // the home page (home.js)
+  const TOOLS = window.EFM2TOOLS;   // the tools: the row of the home page and #/tools (tools.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
@@ -2591,7 +2592,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', tools: 'Tools', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
@@ -2673,7 +2674,7 @@ const EFM2 = (() => {
     const on = x => x ? ' class="on"' : '', dot = (n, t) => n ? `<i class="rdot" title="${n} ${t}"><span class="vh">${n} ${t}</span></i>` : '';
     const link = (h, k, t, act, more) => `<a href="${h}"${on(act)}${act ? ' aria-current="page"' : ''}>${sic(k)}<span>${t}</span>${more || ''}</a>`;
     const btn = (id, k, t, act, more, st, full) => `<button type="button" data-fly="${id}" aria-expanded="${FLY === id}" aria-controls="fly"${on(act)}${st ? ` style="${st}"` : ''}${full ? ` title="${esc(full)}"` : ''}>${sic(k)}<span>${t}</span>${more || ''}</button>`;
-    const tool = !cur && PAGES.some(([h]) => hs === h || hs.startsWith(h + '/'));
+    const tool = !cur && [['#/tools']].concat(PAGES).some(([h]) => hs === h || hs.startsWith(h + '/'));
     const live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod] && !hs.startsWith('#/q');
     return `<nav class="rail" aria-label="Main"><button class="side-x" id="sidex" type="button" aria-label="Close the menu">×</button>
       ${live ? `<a href="#/q" class="side-cont" title="Continue my QCM, question ${SESS.i + 1} of ${SESS.ids.length}">${sic('play')}<span>Continue</span></a>` : ''}
@@ -2684,10 +2685,11 @@ const EFM2 = (() => {
       <hr>${MODS.filter(mm => DATA[mm.id]).map(mm => btn(mm.id, mm.id, RAIL[mm.id] || esc(mm.short), cur === mm.id, '', `--mc:${tc(mm.color)}`, `${mm.title}, exam ${fmtDM(mm.date)}`)).join('')}
       <hr>${btn('set', 'gear', 'Settings')}</nav>`;
   }
+  const favCount = () => Object.values(S.q).filter(r => r && r.s).length + favList('').length;
   function flyHtml() {
     if (!FLY) return '';
     if (FLY === 'tools') {
-      const n = { '#/cards': dueCards().length, '#/fav': Object.values(S.q).filter(r => r && r.s).length + favList('').length };
+      const n = { '#/cards': dueCards().length, '#/fav': favCount() };
       return `<h2>Tools</h2><div class="ftiles">${PAGES.map(([h, k, t]) => `<a href="${h}">${sic(k)}<span>${t}</span>${n[h] ? `<small>${n[h]}</small>` : ''}</a>`).join('')}</div>
         <div class="desk"><button type="button" id="deskbtn"${deskOk() ? '' : ' aria-expanded="false" aria-controls="deskform"'}>Online</button>
           <form id="deskform" hidden><label class="vh" for="deskcode">Code</label><input class="txt" id="deskcode" maxlength="40" placeholder="Code" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="deskerr"><button class="btn" type="submit">Open</button><p id="deskerr" role="alert"></p></form></div>`;
@@ -2769,18 +2771,17 @@ const EFM2 = (() => {
     th(); window.addEventListener('resize', th);
   }
 
-  /* the tab bar of phones (Dec 2026): Home, Calendar, the QCM (continue it, or the modules), Progress, Menu */
+  /* the tab bar of phones (Dec 2026): Home, Calendar, the QCM (continue it, or the modules), Tools (SAM, 25 Dec 2026), Progress */
   function tabMark() {
     const tb = $('#tabbar'); if (!tb) return;
     const hs = location.hash || '#/', live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod];
     const mid = $('#tabmid');
     if (mid) { mid.setAttribute('href', live ? '#/q' : '#/s3'); mid.querySelector('span').textContent = live ? 'Continue' : 'Modules'; mid.classList.toggle('live', !!live); }
-    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|sheet)/.test(hs) ? 'study' : '';
+    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|sheet)(\/|$)/.test(hs) ? 'study' : hs === '#/tools' || PAGES.some(([h]) => hs === h || hs.startsWith(h + '/')) ? 'tools' : '';
     tb.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   function tabInit() {
     document.querySelectorAll('#tabbar [data-ic]').forEach(b => b.insertAdjacentHTML('afterbegin', EFM2IC(b.dataset.ic)));
-    const m = $('#tabmenu'); if (m) m.onclick = () => sideOpen(!document.body.classList.contains('side-open'));
   }
 
   /* ---------- revision calendar (SAM, 19 Dec 2026): every chapter on a day before its exam, weeks that fill up, editable ----------
@@ -3536,11 +3537,13 @@ service cloud.firestore {
       else if (a === 'patient') PAT.view(b);
       else if (a === 'photos') picView(b);
       else if (a === 'dates') datesView();
+      else if (a === 'tools') TOOLS.view();
       else if (a === 'cal') calView();
       else if (a === 'desk') { $('#app').innerHTML = ''; deskOpen(b && decodeURIComponent(b)); return; }
       else if (a === 'online' && deskOk()) onlineView();
       else if (a === 'people' && deskOk()) PPL.view(b && decodeURIComponent(b));
       else home();
+      TOOLS.opened(a);
       FLY = null; sideNav();
       pingSoon();
       document.body.classList.remove('side-open');
@@ -3607,7 +3610,8 @@ service cloud.firestore {
       lead: () => S.cal && S.cal.cramA ? 'sem1' : '', quick: QUICK, perm: q => permOf(q), stem: stemHtml, tokens, cap, who: q => whoTag(q, true), ic: EFM2IC });
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
     HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
-      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress']].concat(PAGES), swipe });
+      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
+    TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true) });
