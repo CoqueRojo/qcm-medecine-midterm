@@ -45,7 +45,7 @@ window.EFM2TOOLS = (() => {
     lab: ['see', 'The figures of the lectures with their labels hidden: put the names back.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
     photos: ['see', 'Real photos, X-rays and ECGs to describe, then check.', '2026-12-21', () => X.modMeta('sem1').title],
     mix: ['see', 'What looks alike, side by side in small tables, then a short quiz.', '2026-12-22', () => many(all(X.mix), 'table')],
-    signs: ['exam', 'For each disease, the signs that give it away, to learn by heart, apart from the common ones.', '2026-12-25', () => many(all(X.signs), 'sign') + ', ' + names(m => X.signs(m))],
+    signs: ['exam', 'For each disease or structure, the signs that give it away, to learn by heart.', '2026-12-25', () => many(all(X.signs), 'sign') + ', ' + names(m => X.signs(m))],
     traps: ['exam', 'How each professor writes the questions, and the wordings that catch people.', '2026-12-25', () => ''],
     radar: ['exam', 'The chapters that come back most often in the past papers.', '', () => ''],
     eve: ['exam', 'What to know and the traps of each chapter, to read just before the exam.', '2026-12-21', () => ''],
@@ -60,7 +60,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
     ['2026-12-25', '#/s3', '28 more real questions in Digestive and Endocrine Semiology, 20 of them from the final 2025, and new final exams of Semiology'],
-    ['2026-12-25', '#/signs', 'Key signs: what makes you recognise each disease, to know by heart, with a quiz'],
+    ['2026-12-25', '#/signs', 'Key signs: what makes you recognise each disease (Semiology 1) and each structure (Anatomy 3), to know by heart, with a quiz'],
     ['2026-12-25', '#/sheet/bioc', 'Values to remember: the few numbers that count, in Clinical Biochemistry and Physiology 2'],
     ['2026-12-25', '#/s3', 'A hint before the answer, and a "Why?" to say out loud after it, on the questions'],
     ['2026-12-25', '#/traps', "The professor's traps: how each professor asks, with real questions"],

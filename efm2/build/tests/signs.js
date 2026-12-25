@@ -66,8 +66,11 @@ const shot = (p, n) => SHOTS ? p.screenshot({ path: path.join(SHOTS, n + '.png')
   await p.click('[data-es="1"]'); check('Essentials keeps the key signs', await p.isVisible('#k .ks-c')); await p.click('[data-es="0"]');
   // the correction of a professor's question names the sign, never before the answer
   await p.evaluate(() => { location.hash = '#/s3/sem1/res/exam/R3a'; }); await p.waitForTimeout(500);
+  const vm = require('vm'), all = {}, cx = vm.createContext({ EFM2: { add: m => m.q.forEach(q => { all[q.id] = q; }), more: (m, l) => l.forEach(q => { all[q.id] = q; }) } });
+  for (const f of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist', 'mid25']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'data', f + '.js'), 'utf8'), cx);
+  const four = id => !!all[id] && all[id].a.length > 3;
   const qs = await p.evaluate(() => { const l = []; for (const m in EFM2SIGN._t.IX) if (EFM2SIGN._t.D(m)) for (const s of Object.values(EFM2SIGN._t.D(m))) for (const c of Object.values(s)) for (const x of c) for (const id of x.q || []) if (!EFM2._t.q(id)) l.push(id); return l; });
-  check('the questions named by the signs are on the site (the ones with four right options are not shown)', qs.length < 12, qs.join(' '));
+  check('the questions named by the signs are on the site (the ones with four right options are not shown)', qs.every(four), qs.filter(id => !four(id)).join(' '));
   const nt = await p.evaluate(() => { const q = EFM2._t.q('sz12'); return EFM2SIGN.note(q); }); check('a correction has the line "To know by heart"', /To know by heart/.test(nt) && /hyperresonant/.test(nt));
   check('no page is too wide', (await wide(p)) <= 0); check('no error', !p.errs.length, p.errs.join(' | '));
   // phone, light and dark
