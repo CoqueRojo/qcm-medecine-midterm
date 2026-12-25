@@ -59,7 +59,7 @@ const copied = async p => { await p.click('[data-duc]'); await p.waitForTimeout(
   });
   check('20 fair questions for every module and part', !d.bad.length, d.bad.join());
   const vm = require('vm'), fs = require('fs'), path = require('path'), ids = {}, put = (m, qs) => (ids[m] = ids[m] || new Set(), qs.forEach(q => ids[m].add(q.id))), box = { EFM2: { add: m => put(m.id, m.q), more: put } }; box.window = box;
-  for (const f of fs.readdirSync(path.join(__dirname, '../../data'))) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f), 'utf8'), box);
+  for (const f of fs.readdirSync(path.join(__dirname, '../../data')).filter(x => !x.startsWith('why-'))) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f), 'utf8'), box);
   const clash = await a.evaluate(o => Object.entries(o).filter(([, l]) => new Set(l.map(EFM2DUEL._t.h6)).size !== l.length).map(x => x[0]), Object.fromEntries(Object.entries(ids).map(([k, s]) => [k, [...s]])));
   check('no two questions of a module share a hash', !clash.length && Object.keys(ids).length === 6, clash.join());
 

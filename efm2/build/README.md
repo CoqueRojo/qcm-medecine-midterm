@@ -116,6 +116,15 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 - After a mistake, the lines of the summary on that idea show in place. "Same idea" (`near`) and "lines of the summary" (`passage`) have no data file: they are found by the words two texts share, rare words counting more, so new questions and summaries work at once. Limits set on samples read by eye: `NEAR` .34, and `SURE` 1 for the lines, which must hold the right answer (under it, only a link to the summary: a wrong passage would mislead).
 - An answer counts for its question everywhere (`record`, `QUICK.mark`). Progress: `S.wp`, `S.wk` (the round of the day, goes on on another device), format at the top of `weak.js`. Test: `tests/weak.js`.
 
+# Hint and "Why?" on the questions (25 Dec 2026)
+
+`why.js` + `why.css` (classes `wy`). Before the answer, the button "Hint" (key H) shows how to reason, never the answer. After the answer, where there is a real mechanism, a question "Why …?" with its answer hidden: SAM says it out loud, then "Show the answer" (key W) opens it with the correction. "Say it out loud first" in the Options of a QCM turns the hiding off (localStorage `efm2-why`). Not in the exams (Evalbox or free order), nor in the duels and Quick fire; My weak points has both.
+
+- Texts: `build/why/<module>-<part>.txt`, one line per question: `id | hint`, or `id | hint | why question | why answer`. `python3 build/why_build.py` checks them and writes `data/why-<module>.js`, loaded with the module (`EXTRA`, app.js).
+- **A new question needs its line**: `python3 build/why_build.py --missing` lists the parts with a hole and stops with an error; `--list <module>-<part>` prints the questions without a hint. A question without a line works, only without the button.
+- Rules checked: no right option copied word for word in the hint, no option letter, 230 characters for a hint, 330 for an answer. When a key is disputed, the hint follows the key of the site.
+- Test: `build/tests/why.js`.
+
 # Options that do not give the answer away (23 Dec 2026)
 
 `build/check_options.py`: the right option must not be the longest by habit (its details go in the reason after the `|`), and Pr Covasa (`phy2`, `neu` and `mus`) has exactly one right option per question. `ai_build.py` and `td_build.py` stop on a question that breaks this; run the script alone to see the balance of the whole site. Write the four options with the same length and the same amount of detail: vary which one is the longest, and do not make the right one always the shortest either. Two class / exam questions of Pr Covasa with two right options (`pc13`, `pc16`) were changed to one directly in `data/phy2.js`; their note says so.
