@@ -265,6 +265,7 @@ window.EFM2WEAK = (() => {
         if (!told) $$('.opt', O).forEach(li => { li.onclick = () => tog(+li.dataset.o); li.onkeydown = e => { if (e.key === ' ') { e.preventDefault(); tog(+li.dataset.o); } }; });
       };
       tog = d => { if (told || !shown || d >= perm.length) return; sel = sel.includes(d) ? sel.filter(y => y !== d) : sel.concat(d); const li = $(`.opt[data-o="${d}"]`, O), on = sel.includes(d); li.classList.toggle('sel', on); li.setAttribute('aria-checked', on); };
+      const F = window.EFM2FLAG;
       const check = () => {
         if (told) return; if (!sel.length) { X.toast('Tick at least one option. No idea? Tick your best guess.'); return; }
         told = true; const p = X.points(q, perm, sel), ok = p === 1, w = note(x, q, p); x.r = p;
@@ -275,7 +276,7 @@ window.EFM2WEAK = (() => {
         $('#wkf').innerHTML = `<div class="verdict ${ok ? 'ok' : p ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${ok ? '✓' : p ? '½' : '✗'}</span><div><b>${ok ? 'Right' : p ? 'Half: one right option missing' : 'Not this time'}</b><span>${more}</span></div>${!x.a && x.c === 'm' ? pips(w.s) : ''}</div>
           ${WHY.box(q.id)}
           ${ok ? '' : `<div id="wks" data-wyc${WHY.shut(q.id) ? ' hidden' : ''}></div>`}
-          ${q.e ? `<div class="expl" data-wyc${WHY.shut(q.id) ? ' hidden' : ''}><p>${qf ? q.e : X.tokens(X.cap(q.e), perm)}</p>${qf ? X.quick.source(q.id.split(':')[1], q.sl) : ''}</div>` : ''}`;
+          ${q.e ? `<div class="expl" data-wyc${WHY.shut(q.id) ? ' hidden' : ''}><p>${qf ? q.e : X.tokens(X.cap(q.e), perm)}</p>${qf ? X.quick.source(q.id.split(':')[1], q.sl) : ''}</div>` : ''}<div class="fl-at">${qf ? F.btn(q.id, { m: q.mod, c: q.sc || q.ch, q: F.plain(q.q), a: F.plain(q.o[0]), k: 'Quick fire', h: `#/quick/${q.mod}/${q.sub}-${encodeURIComponent(q.sc || q.ch)}` }) : F.bank(q)}</div>`;
         WHY.bind($('#wkf'), () => { });
         go('wkn', open(r) ? 'Next' : 'Finish', ask);
         $('#wkn').focus({ preventScroll: true });
