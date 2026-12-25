@@ -41,6 +41,7 @@ const EFM2 = (() => {
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
   const QUICK = window.EFM2QUICK || { init() { }, view() { home(); }, stop() { }, busy: () => false, link: () => '', has: () => false, count: () => 0, merge() { }, drop() { } };   // short questions against the clock (quick.js)
   const WEAK = window.EFM2WEAK || { init() { }, view() { home(); }, stop() { }, busy: () => false, count: () => ({ all: 0 }), homeCard: () => '', merge() { }, drop() { } };   // what was missed comes back, with other questions (weak.js)
+  const WHY = window.EFM2WHY || { hint: () => '', box: () => '', shut: () => false, bind() { }, key: () => false, first: () => true, setFirst() { } };   // the hint before the answer, the "Why?" said out loud after it (why.js)
   const PAT = window.EFM2VP || { init() { }, view() { home(); }, has: () => false };   // the virtual patients (patient.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
   const FLAG = window.EFM2FLAG;   // "Report a mistake" and the owner's list of reports (report.js)
@@ -250,7 +251,7 @@ const EFM2 = (() => {
   }
   /* the AI questions, clinical cases and TD of a module (data/ai-<module>.js, data/td-<module>.js: about 1 MB in all) load
      only when that module is opened (lot 3, Dec 2026), not with the home page; the prof questions load with the page */
-  const EXTRA = { anat3: ['ai-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1'], bioc: ['ai-bioc', 'td-bioc'], hist: ['ai-hist'] };
+  const EXTRA = { anat3: ['ai-anat3', 'why-anat3'], vf: ['ai-vf', 'why-vf'], phy2: ['ai-phy2', 'why-phy2'], sem1: ['ai-sem1', 'why-sem1'], bioc: ['ai-bioc', 'td-bioc', 'why-bioc'], hist: ['ai-hist', 'why-hist'] };
   const _xp = {}, _xd = {}, _xf = {};   // loading, loaded, failed (offline: tried again once back online)
   const extraOk = mid => !EXTRA[mid] || !!_xd[mid];
   function needMod(mid) {
@@ -443,8 +444,8 @@ const EFM2 = (() => {
     if (PAT.has(mid, f)) l.push(['#/patient' + to, 'patient', 'Virtual patient', many(PAT.count(f), 'patient'), 'vp-lk']);
     if (LAB.has(mid, f)) { const s = LAB.sum(mid, f); l.push(['#/lab/' + mid + to, 'lab', 'Label the diagrams', s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram'), 'lbx-lk']); }
     if (mid === PICMOD) l.push(['#/photos' + to, 'photos', 'Describe the picture', 'photos, X-rays, ECGs', 'pclk']);
-    const sh = sheetOf(mid).filter(x => !f || x.sub === f).reduce((t, x) => t + x.items.length, 0);
-    if (sh) l.push(['#/sheet/' + mid, 'sheet', 'Formulas and normal values', many(sh, 'line')]);
+    const sh = sheetOf(mid).filter(x => !f || x.sub === f).reduce((t, x) => t + keyVals(x).length, 0);
+    if (sh) l.push(['#/sheet/' + mid, 'sheet', 'Values to remember', many(sh, 'value')]);
     if (asked(mid).length) l.push(['#/radar/' + mid, 'hot', 'Most asked', 'in past exams']);
     return l;
   }
@@ -913,6 +914,7 @@ const EFM2 = (() => {
       <section id="s" class="part"><h2 class="ph">Summary</h2>
         ${d.goal ? `<p class="goal"><b>After this summary you can</b> ${d.goal}</p>` : ''}
         ${d.hot ? `<div class="hot"><h3 class="lb">Exam hot list</h3><ol>${d.hot.map(x => `<li>${x}</li>`).join('')}</ol></div>` : ''}
+        ${keyBox(d.mod, d.sub, d.code)}
         <div class="rbar"><label class="sw"><input type="checkbox" id="recall"><span></span>Recall mode</label><span class="small">Hides the answers: say them aloud from the questions on the left, then tap to check.</span></div>
         <div class="secs">${d.secs.map(x => `<section class="sec"><div class="cue"><span class="num">${x.n}</span>${(x.cue || []).map(q => `<p class="q">${q}</p>`).join('')}${(x.tags || []).map(tag).join('')}</div>
           <div class="bd"><h3>${x.title}</h3>${x.key ? `<p class="key">${x.key}</p>` : ''}<div class="body">${x.body}</div><button class="rev">Tap to check your answer</button></div></section>`).join('')}</div>
@@ -1384,16 +1386,31 @@ const EFM2 = (() => {
     if (focus) { const el = document.getElementById('mk-' + focus); if (el) el.scrollIntoView(); }
   }
 
-  /* ---------- formulas and normal values (Biochemistry, Physiology 2): copied from the checked summaries (sheets.js) ---------- */
+  /* ---------- values to remember (Biochemistry, Physiology 2): the few that a paper asked without giving the normal range, or that
+     the prof stressed, lit up first; every other normal value and formula stays folded below (sheets.js, SAM 25 Dec 2026) ---------- */
   const SHEETS = window.EFM2_SHEETS || {}, sheetOf = mid => (SHEETS[mid] || []).filter(x => !notFin(mid, sumCh(mid, x.sub, x.ch)));
+  const keyVals = c => c.items.filter(x => x.k);
+  const keyCard = (x, foot) => `<li class="kv${x.f ? ' f' : ''}"><b>${esc(x.t)}</b><p>${x.v.split(' · ').map(v => `<span><mark>${esc(v.replace(/(\d) (?=[a-zA-Z%°])/g, '$1\u00a0').replace(/([<>±]) /g, '$1\u00a0'))}</mark></span>`).join('')}</p><small>${[x.w ? esc(x.w[0].toUpperCase() + x.w.slice(1)) : '', x.s ? 'Came up in: ' + esc(x.s.join(', ')) : ''].filter(Boolean).join('. ')}</small>${foot || ''}</li>`;
+  // the box at the top of a chapter summary
+  const keyBox = (mid, sid, code) => { const c = sheetOf(mid).find(x => x.sub === sid && x.ch === code), k = c ? keyVals(c) : [];
+    return k.length ? `<div class="kvbox"><h3 class="lb">Value${k.length > 1 ? 's' : ''} to remember</h3><ul class="kvs">${k.map(x => keyCard(x)).join('')}</ul><p class="small"><a href="#/sheet/${mid}">All the values to remember</a></p></div>` : ''; };
   function sheetView(mid) {
     const m = DATA[mid], mm = modMeta(mid), l = sheetOf(mid); if (!m || !l.length) return home();
-    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Formulas and normal values', '#/sheet/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Formulas and normal values', '#/sheet/' + mid]]);
-    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Formulas and normal values</h1>
-      <p>Copied from the course summaries of this site, chapter by chapter: when a value differs between two chapters or two profs, each one is given where it was taught. Check a value on its chapter before the exam.</p>
+    setNav('home'); crumbs(m.subs.length > 1 ? [C_S3, cMod(mm), ['Values to remember', '#/sheet/' + mid]] : [C_S3, [mm.title, '#/s3/' + mid], ['Values to remember', '#/sheet/' + mid]]);
+    const nk = l.reduce((t, c) => t + keyVals(c).length, 0), rest = l.map(c => ({ sub: c.sub, ch: c.ch, items: c.items.filter(x => !x.k) })).filter(c => c.items.length), nr = rest.reduce((t, c) => t + c.items.length, 0);
+    let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}</p><h1>Values to remember</h1>
+      <p>Only the ${nk} values worth learning: those that came up in the papers, class tests and TD we have, or that the prof stressed. Learn these, not the whole list of normal values.</p>
+      ${mid === 'bioc' ? '<p>In the June 2023 exam, the normal range was printed next to each lab result. It is not confirmed for this year.</p>' : ''}
       <p class="shp"><button class="btn go" type="button" id="shprint">Print this page</button></p></header>`;
     for (const s of m.subs) {
-      const cs = l.filter(x => x.sub === s.id); if (!cs.length) continue;
+      const cs = l.filter(x => x.sub === s.id && keyVals(x).length); if (!cs.length) continue;
+      if (m.subs.length > 1) h += `<h2 class="sec">${esc(s.title)}</h2>`;
+      h += `<ul class="kvs" style="--cc:${tc(s.color)}">${cs.map(c => keyVals(c).map(x => keyCard(x, `<a href="${subLink(mid, s.id)}/summary/${encodeURIComponent(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(sumTitle(mid, s.id, c.ch))}</a>`)).join('')).join('')}</ul>`;
+    }
+    h += offLine(mid) + `<details class="shall"><summary>The other normal values and formulas <small>${nr}, only to look at</small></summary>
+      <p class="small">From the course summaries, chapter by chapter. When two chapters or two profs differ, each value is given where it was taught.</p>`;
+    for (const s of m.subs) {
+      const cs = rest.filter(x => x.sub === s.id); if (!cs.length) continue;
       if (m.subs.length > 1) h += `<h2 class="sec">${esc(s.title)}</h2>`;
       h += `<div class="shv" style="--cc:${tc(s.color)}">${cs.map(c => {
         const title = sumTitle(mid, s.id, c.ch), vals = c.items.filter(x => !x.f), fs = c.items.filter(x => x.f);
@@ -1401,7 +1418,7 @@ const EFM2 = (() => {
           ${vals.length ? `<table class="sh-t"><tbody>${vals.map(x => `<tr><th scope="row">${esc(x.t)}</th><td>${esc(x.v)}</td></tr>`).join('')}</tbody></table>` : ''}
           ${fs.map(x => `<p class="sh-f"><b>${esc(x.t)}</b><span>${esc(x.v)}</span></p>`).join('')}</section>`; }).join('')}</div>`;
     }
-    h += offLine(mid) + `<p class="small sh-foot">EFM2 revision · ${esc(mm.title)} · formulas and normal values from the course summaries.</p>`;
+    h += `</details><p class="small sh-foot">EFM2 revision · ${esc(mm.title)} · values from the course summaries.</p>`;
     $('#app').innerHTML = h;
     $('#shprint').onclick = () => window.print();
   }
@@ -1419,7 +1436,7 @@ const EFM2 = (() => {
     let trapsOnly = false; try { trapsOnly = localStorage.getItem('efm2-evet') === '1'; } catch (e) { }
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : dl === 0 ? ' · today' : ''}</p><h1>The morning sheet</h1>
       <p>Read it again the morning of the exam: for each chapter, what you must know (${nk} lines) and the traps to avoid (${nt}). Every line comes from the course summaries of this site; tap a chapter to open it.</p>
-      <p class="shp evbar"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label></p></header>`;
+      <p class="shp evbar"><button class="btn go" type="button" id="shprint">Print this page</button><label class="evtog"><input type="checkbox" id="evtraps"${trapsOnly ? ' checked' : ''}> Traps only</label>${sheetOf(mid).some(c => keyVals(c).length) ? `<a class="btn" href="#/sheet/${mid}">Values to remember</a>` : ''}</p></header>`;
     if (top.length) h += `<section class="evtop"><h2>Asked most by the profs</h2><p>${top.map(c => `<a href="#ev-${esc(c.sub)}-${esc(c.ch)}" data-evj="ev-${esc(c.sub)}-${esc(c.ch)}"><span class="code">${esc(c.ch)}</span>${esc(sumTitle(mid, c.sub, c.ch))}<small>${n[c.sub + '|' + c.ch]} q</small></a>`).join('')}</p></section>`;
     h += `<div class="evall${trapsOnly ? ' tonly' : ''}" id="evall">`;
     for (const s of m.subs) {
@@ -1570,6 +1587,7 @@ const EFM2 = (() => {
       ${canMix && nOther ? `<div class="og"><span class="ol">Mix</span><div><label class="chip ${mixOn ? 'on' : ''}"><input type="checkbox" data-mix="1" ${mixOn ? 'checked' : ''}>${prac ? 'Add the prof exam questions' : 'Add the AI questions'} <span class="small">${nOther}</span></label><span class="small">Each question says at its top: prof or AI.</span></div></div>` : ''}
       <div class="og"><span class="ol">Questions</span><div>${radio('all', 'All')}${radio('new', 'New')}${radio('due', 'To review')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</div></div>
       <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label></div></div>
+      <div class="og"><span class="ol">Why?</span><div><label class="chip ${WHY.first() ? 'on' : ''}"><input type="checkbox" data-why="1" ${WHY.first() ? 'checked' : ''}>Say it out loud first</label><span class="small">After your answer, some questions ask you why. The correction opens when you have answered out loud.</span></div></div>
       <div class="og"><span class="ol">Exam mode</span><div><select id="exn" class="pick" aria-label="Number of questions">${[10, 20, 40, 60].map(n => `<option value="${n}" ${p.n == n ? 'selected' : ''}>${n} questions</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all questions</option></select>
         <select id="exm" class="pick" aria-label="Time">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select>
         <label class="chip ${p.bal !== false ? 'on' : ''}"><input type="checkbox" data-bal="1" ${p.bal !== false ? 'checked' : ''}>Same number per chapter</label><span class="small">No correction until the end.${p.bal !== false ? ' 40 questions on 10 chapters = 4 each; a chapter with fewer gives its share to the others.' : ''}</span></div></div>
@@ -1607,6 +1625,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); again(); });
     app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); again(); });
     app.querySelectorAll('[data-mix]').forEach(b => b.onchange = () => { p.mix = b.checked; save(); again(); });
+    app.querySelectorAll('[data-why]').forEach(b => b.onchange = () => { WHY.setFirst(b.checked); again(); });
     app.querySelectorAll('[data-bal]').forEach(b => b.onchange = () => { p.bal = b.checked; save(); again(); });
     app.querySelectorAll('[data-ev]').forEach(b => b.onchange = () => { p.ev = b.dataset.ev === '1'; save(); again(); });
     app.querySelectorAll('[data-order]').forEach(b => b.onchange = () => { p.order = b.dataset.order; save(); again(); });
@@ -1889,6 +1908,8 @@ const EFM2 = (() => {
       h += `<li class="opt ${cls}" data-o="${d}" role="checkbox" tabindex="${checked ? -1 : 0}" aria-checked="${sel.includes(d)}"${checked ? ' aria-disabled="true"' : ''}><span class="cb" aria-hidden="true"></span><span class="L">${LET[d]}</span><span class="ot">${esc(q.o[o])}</span>${mk}</li>`;
     });
     h += '</ul>';
+    // the hint (why.js): before the answer, never in an exam
+    if (prc && !checked) h += WHY.hint(id, (SESS.hn || {})[id]);
     // Evalbox's Comment: a note on the question, kept with the exam and shown in the correction
     if (ev) h += `<div class="evcm${SESS.cmo ? ' open' : ''}" id="evcm"><label for="evcmt">Your comment on this question <span class="small">· shown with the correction</span></label><textarea id="evcmt" class="txt" rows="3" placeholder="A doubt, a word you did not know…">${esc((SESS.cm || {})[id] || '')}</textarea></div>`;
     else if (SESS.cm && SESS.cm[id]) h += `<div class="evcm open ro"><b>Your comment during the exam</b><p>${esc(SESS.cm[id])}</p></div>`;
@@ -1897,7 +1918,7 @@ const EFM2 = (() => {
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
       const how = SESS.lk && SESS.lk[id] === 2 ? 'Skipped · 0 points' : SESS.lk && SESS.lk[id] === 3 && !sel.length ? 'Time ran out · 0 points' : '';
-      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div>${SESS.du ? DUEL.pickLine(SESS.du, q, perm) : ''}<div class="expl">
+      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div>${SESS.du ? DUEL.pickLine(SESS.du, q, perm) : ''}${WHY.box(id, (SESS.wy || {})[id])}<div class="expl" data-wyc${WHY.shut(id, (SESS.wy || {})[id]) ? ' hidden' : ''}>
         ${TRAP.note(q, perm)}
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
@@ -1933,6 +1954,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { SESS.i = +b.dataset.go; saveSess(); qView(); });
     on('[data-grid]', e => { SESS.grid = !SESS.grid; saveSess(); $('#gridbox').classList.toggle('open', SESS.grid); e.currentTarget.setAttribute('aria-expanded', String(!!SESS.grid)); });
     on('[data-check]', check); on('[data-next]', next); on('[data-prev]', prev); on('[data-finish]', finish); on('[data-submit]', () => submitExam(false));
+    WHY.bind(app, (k, v) => { const f = k === 'h' ? 'hn' : 'wy'; (SESS[f] = SESS[f] || {})[id] = v ? 1 : 0; saveSess(); });
     on('[data-val]', () => evMove('val')); on('[data-skip]', () => evMove('skip'));
     on('[data-cm]', e => { SESS.cmo = !SESS.cmo; saveSess(); $('#evcm').classList.toggle('open', !!SESS.cmo); e.currentTarget.setAttribute('aria-expanded', String(!!SESS.cmo)); if (SESS.cmo) $('#evcmt').focus(); });
     const cmt = $('#evcmt');
@@ -2004,8 +2026,8 @@ const EFM2 = (() => {
     if (v) {
       const nav = document.querySelector('.nav'), cp = document.getElementById('course');
       const low = innerHeight - (nav ? nav.offsetHeight : 0) - (cp && cp.getBoundingClientRect().width > innerWidth * 0.9 ? cp.offsetHeight : 0);
-      const r = v.getBoundingClientRect();
-      if (r.bottom > low - 40) window.scrollBy({ top: Math.min(r.top - 90, r.bottom - low + 160), behavior: 'smooth' });
+      const r = v.getBoundingClientRect(), wy = document.querySelector('.wy'), end = wy ? wy.getBoundingClientRect().bottom : r.bottom;   // the "Why?" and its button come into view too
+      if (end > low - (wy ? 21 : 40)) window.scrollBy({ top: Math.min(r.top - 90, end - low + (wy ? 34 : 160)), behavior: 'smooth' });
     }
   }
   function next() { if (isEv(SESS)) return; if (SESS.i < SESS.ids.length - 1) { SESS.i++; saveSess(); qView(); } }
@@ -2605,7 +2627,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Formulas sheet', dates: 'Exam dates', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
+      return { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture' }[a] || 'Home';
     } catch (_) { return a || 'Home'; }
   }
   // off = the person is leaving (phone locked, other tab, signed out)
@@ -3584,6 +3606,7 @@ service cloud.firestore {
     const k = e.key.toLowerCase();
     const d = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
     if (d >= 0 && !checked && !e.metaKey && !e.ctrlKey) { toggle(d); e.preventDefault(); }
+    else if ((k === 'h' || k === 'w') && !e.metaKey && !e.ctrlKey && !e.altKey && !isEv(SESS)) { if (WHY.key($('#app'), k)) e.preventDefault(); }
     else if (e.key === 'Enter' && isEv(SESS)) { evMove('val'); e.preventDefault(); }
     else if (e.key === 'Enter') { if (SESS.mode === 'practice' && !checked) check(); else next(); e.preventDefault(); }
     else if (e.key === 'ArrowRight') next(); else if (e.key === 'ArrowLeft') prev();

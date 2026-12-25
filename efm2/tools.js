@@ -57,6 +57,8 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-25', '#/sheet/bioc', 'Values to remember: the few numbers that count, in Clinical Biochemistry and Physiology 2'],
+    ['2026-12-25', '#/s3', 'A hint before the answer, and a "Why?" to say out loud after it, on the questions'],
     ['2026-12-25', '#/traps', "The professor's traps: how each professor asks, with real questions"],
     ['2026-12-25', '#/s3', 'Essentials: a button in each course summary that keeps only the lines that come up in the exam'],
     ['2026-12-25', '#/s3', '25 real questions of the midterm 2025-26: History of Medicine and Endocrine Semiology'],
@@ -98,8 +100,8 @@ window.EFM2TOOLS = (() => {
     const line = ([d, h, t]) => `<li><time datetime="${d}">${X.fmtDM(at(d) + 432e5)}</time><a href="${h}">${X.esc(t)}</a></li>`;
     $('#app').innerHTML = `<div class="tlp"><header class="phead"><h1>Tools</h1><p>Everything you can train with on this site, beside the chapters.</p></header>
       <div class="tl-g">${GROUPS.map(([g, t], i) => `<section aria-labelledby="tl-${g}"><h2 id="tl-${g}">${t}</h2><div class="tl-l">${l.filter(p => T[p.id] && T[p.id][0] === g).concat(i ? [] : old).map(tile).join('')}</div></section>`).join('')}</div>
-      <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 8).map(line).join('')}</ul>
-        <details><summary>Before that</summary><ul>${NEWS.slice(8).map(line).join('')}</ul></details></section></div>`;
+      <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 10).map(line).join('')}</ul>
+        <details><summary>Before that</summary><ul>${NEWS.slice(10).map(line).join('')}</ul></details></section></div>`;
   }
   return { init(x) { X = x; }, dock, view, opened, _t: { T, NEWS, DOCK, PIC } };
 })();
