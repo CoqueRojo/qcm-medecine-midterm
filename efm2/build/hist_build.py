@@ -2,7 +2,7 @@
 """History and Art of Medicine (Pr M. Fourtassi, 2026-27): the module skeleton and the two booklets.
 
 usage (from efm2/): python3 -I build/hist_build.py [<History booklet.pdf> <Art booklet.pdf>]
-- always writes data/hist.js: sub-modules and chapters (the module has no prof exam yet: no question here;
+- always writes data/hist.js: sub-modules and chapters (no question here: the 15 of the Midterm 2025-26 are in data/mid25.js;
   the AI questions are in build/ai/hist-<sub>.txt -> python3 build/ai_build.py hist -> data/ai-hist.js)
 - with the two PDFs (SAM sent them on 17 Dec 2026; copies in the project files, folder hist-art/): renders one WebP
   per booklet page in slides/hist-book/ and slides/hist-art/ and lists them in slides/decks.js.
@@ -41,7 +41,7 @@ BOOKS = {'his': ('hist-book', 'History of Medicine booklet 2026-27.pdf'), 'art':
 def write_data():
     d = {'id': 'hist', 'title': 'History and Art of Medicine', 'fr': 'Histoire et art de la médecine', 'date': '2027-01-18T11:00:00+01:00',
          'subs': SUBS, 'chapters': [{'id': c, 'sub': s, 't': t} for c, s, t, a, b in CHAPTERS], 'q': []}
-    js = '/* History and Art of Medicine: sub-modules and chapters (build/hist_build.py). No prof exam paper found: the questions are AI ones, in data/ai-hist.js */\n'
+    js = '/* History and Art of Medicine: sub-modules and chapters (build/hist_build.py). The questions are in data/mid25.js (Midterm 2025-26, History) and data/ai-hist.js (AI) */\n'
     js += 'EFM2.add(' + json.dumps(d, ensure_ascii=False) + ');\n'
     open(os.path.join(SITE, 'data', 'hist.js'), 'w', encoding='utf-8').write(js)
     print('data/hist.js', len(CHAPTERS), 'chapters')

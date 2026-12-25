@@ -9,7 +9,8 @@
    anat3  F1, F2a, F2b, F3a, F3b, O1, O2, O3   not on the final (list given by SAM, 16 Dec 2026)
    bioc   C6, C9, C12, C14                      not on the final (SAM, 25 Dec 2026): lipids, electrophoresis, iron, acid-base
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
-   r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options (none: no past paper found)
+   r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
+      (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
    cas: questions on a patient case (AI) in one paper, at most: the real papers have few of them
    After any news on what is examined: change ch and OFF here, then node build/finals_build.js --new <module> */
 (() => {
@@ -32,8 +33,8 @@
     bioc: [
       { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
-      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, cas: 0, ch: { H0: 2, H1: 3.3, H2: 3.3, H3: 3.3, H4: 3.3, H5: 3.3, H6: 3.2, H7: 3.3 } },
-      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, cas: 0, ch: { A0: 4, A1: 5.2, A2: 4.8, A3: 4.8, A4: 6.2 } }],
+      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, r: [100, 0, 0], cas: 0, ch: { H0: 2, H1: 3.3, H2: 3.3, H3: 3.3, H4: 3.3, H5: 3.3, H6: 3.2, H7: 3.3 } },
+      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, r: [100, 0, 0], cas: 0, ch: { A0: 4, A1: 5.2, A2: 4.8, A3: 4.8, A4: 6.2 } }],
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const N = 50, MIN = 60;
@@ -116,6 +117,7 @@
       // like the real papers of the prof: how many patient questions, and how many questions with 1, 2 or 3 right options
       const full = CFG[mid].find(x => x.id === p.id).n, maxCas = Math.round(p.cas * p.n / full), have = [0, 0, 0];
       const room = q => !p.r || have[q.a.length - 1] < p.r[q.a.length - 1] * p.n / 100;
+      const strict = p.r && Math.max(...p.r) === 100;   // a prof who always has one right option: look at the whole list
       let cases = 0;
       const score = q => { const w = likely(q) * wt(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
       const take = (c, k) => {
@@ -124,7 +126,7 @@
           let s = rnd() < share ? 0 : 1, q = null;
           for (let turn = 0; turn < 2 && !q; turn++, s = 1 - s) while (sides[s].length && !q) {
             // the first one with a wanted number of right options, among the best placed; else simply the first
-            const l = sides[s], w = l.slice(0, Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
+            const l = sides[s], w = l.slice(0, strict ? l.length : Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
             const x = l.splice(Math.max(0, w), 1)[0];
             if (x.cat === 'cas' && (cases >= maxCas || used.filter(y => y.case === x.case).length >= 2)) continue;
             if (used.some(y => (y.sub === x.sub && !(x.case && x.case === y.case)) && twin(x, y))) continue;

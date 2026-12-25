@@ -67,6 +67,11 @@ function out(mid, sets, qs) {
     console.log(`${mid} exam ${k + 1}: ${n} questions replaced`);
   });
 }
+// the version of a paper: the day, and a letter when it was already drawn that day (2026-12-25, 2026-12-25b ...)
+function stamp(prev) {
+  const day = new Date().toISOString().slice(0, 10), was = (prev || {}).at || '';
+  return was.startsWith(day) ? day + String.fromCharCode((was.charCodeAt(10) || 97) + 1) : day;
+}
 module.exports = { bank, check };
 if (require.main === module) {
   const sw = process.argv.indexOf('--swap'), SWAP = sw > 0 ? { mid: process.argv[sw + 1], ch: process.argv[sw + 2], n: +process.argv[sw + 3] } : null;
@@ -81,7 +86,7 @@ if (require.main === module) {
       const avoid = new Set(); sets = [];
       for (let k = 1; k <= 4; k++) {
         const s = F.draw(mid, qs, { rnd: rng(`${mid} ${k} v2`), prof: k === 1 ? .72 : .5, top: k === 1, avoid });
-        s.ids.forEach(id => avoid.add(id)); if (again.includes(mid)) s.at = new Date().toISOString().slice(0, 10); sets.push(s);
+        s.ids.forEach(id => avoid.add(id)); if (again.includes(mid)) s.at = stamp((old[mid] || [])[k - 1]); sets.push(s);
       }
     }
     if (SWAP && SWAP.mid === mid) swap(mid, sets, qs, SWAP.ch, SWAP.n);
