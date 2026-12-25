@@ -248,7 +248,7 @@ const EFM2 = (() => {
   }
   /* the AI questions, clinical cases and TD of a module (data/ai-<module>.js, data/td-<module>.js: about 1 MB in all) load
      only when that module is opened (lot 3, Dec 2026), not with the home page; the prof questions load with the page */
-  const EXTRA = { anat3: ['ai-anat3', 'why-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1', 'why-sem1'], bioc: ['ai-bioc', 'td-bioc'], hist: ['ai-hist'] };
+  const EXTRA = { anat3: ['ai-anat3', 'why-anat3'], vf: ['ai-vf','why-vf'], phy2: ['ai-phy2','why-phy2'], sem1: ['ai-sem1', 'why-sem1'], bioc: ['ai-bioc', 'td-bioc'], hist: ['ai-hist'] };
   const _xp = {}, _xd = {}, _xf = {};   // loading, loaded, failed (offline: tried again once back online)
   const extraOk = mid => !EXTRA[mid] || !!_xd[mid];
   function needMod(mid) {
