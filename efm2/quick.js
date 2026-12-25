@@ -148,7 +148,7 @@ window.EFM2QUICK = (() => {
         $('.qf-f', K).innerHTML = `<p class="qf-y">Right</p>${src}${flag}`; timer = setTimeout(next, 750);
         // the slide was asked for: the round waits
         // (or a mistake is being reported)
-        const s = $('.qf-f', K); s.onclick = e => { if (!e.target.closest('button') || $('[data-n]', K)) return; clearTimeout(timer); $('.fl-at', s).insertAdjacentHTML('beforebegin', '<button class="btn go" type="button" data-n>Next</button>'); wait(); };
+        const s = $('.qf-f', K); s.onclick = e => { if (!s.isConnected || !e.target.closest('button') || $('[data-n]', K)) return; clearTimeout(timer); $('.fl-at', s).insertAdjacentHTML('beforebegin', '<button class="btn go" type="button" data-n>Next</button>'); wait(); };
         return;
       }
       $('.qf-f', K).innerHTML = `<p class="qf-z">${j < 0 ? 'Too late' : 'No'}: <b>${q[2][0]}</b></p><p>${q[3]}</p>${src}<button class="btn go" type="button" data-n>Next</button>${flag}`;
