@@ -1,0 +1,39 @@
+!title: Fat and uric acid: read the skin
+!sub: Semiology 1 · Endocrinology
+!ac: #86198f
+@open ef/pics/arcus.webp c=0,0,1,1
+He is thirty. Around his iris, a white ring. >> T Thirty. A white *ring*
+In an old man, it is nothing. At thirty, it is an alarm. >> T At thirty, an *alarm*
+His blood is full of fat. >> T TITLE
+@big | Fat cannot swim
+Fat does not mix with blood. So it travels in small balls. >> T@"balls" It travels in *lipoproteins*
+@list | Three balls to know
+{LDL|L D L}. It brings cholesterol to the arteries. The bad one. >> + *LDL* | cholesterol to the arteries
+{HDL|H D L}. It takes it back to the liver. The good one. >> + *HDL* | takes it back
+{VLDL|V L D L}, and chylomicrons. They carry triglycerides. >> + *VLDL*, chylomicrons | triglycerides
+@big | The patient feels nothing
+Most of the time, no sign. Then one day, a heart attack. >> T@"no sign" *Silent*, until the heart attack
+@fig ef/sum/img/end/end-p31-62.png w | But sometimes, the eye speaks
+Yellow plates on the eyelid. Xanthelasma. Think cholesterol. >> F && O@"Yellow" .11,.33,.1,.13
+A white ring in a young person. Familial hypercholesterolaemia. >> F && O@"ring" .31,.67,.18,.32
+@fig ef/pics/xanthoma-tendon.webp | The tendons
+Hard lumps on the tendons. The hands, and the Achilles. Again, cholesterol. >> F && N@"tendons" *Tendon* xanthomas: cholesterol
+@fig ef/pics/eruptive.webp | The skin
+Many small spots, at once. These are triglycerides. Very, very high. >> F && N@"triglycerides" *Eruptive*: triglycerides ↑↑
+The danger here is the pancreas. >> F && N@"pancreas" Danger: *pancreatitis*
+@big | The formula
+{LDL|L D L} is total, minus {HDL|H D L}, minus triglycerides over five. >> T@"total" LDL = TC − HDL − *TG/5* | in g/L, only if TG < 4
+@fig ef/sum/img/end/end-p32-66.png | And uric acid
+At night, his big toe burns. Red, hot, swollen. Gout. >> F && O@"toe" .16,.26,.15,.17 && N@"Gout" *Gout*: big toe
+Small crystals, like needles, in the joint. >> F && N@"crystals" Urate *crystals*
+@big | Why is it high?
+In nine patients in ten, the kidney does not throw enough. It is not only the meat! >> T@"kidney" *90 %*: the kidney does not excrete enough
+@fig ef/pics/tophi.webp | After years
+Hard balls of crystals, under the skin. Tophi. >> F && N@"Tophi" *Tophi*
+@quiz
+Yellow plates on the eyelids. Is his heart always sick? >> ? *Xanthelasma*. Always heart disease?
+No. It can be alone. But check the cholesterol. >> = Not always, but check *cholesterol*
+@recap
+Keep three things. Young with a white ring, familial cholesterol. >> +@"Young" Young + *arcus* = familial cholesterol
+Small spots everywhere, triglycerides, pancreas. >> + *Eruptive* spots = TG ↑↑ → pancreas
+Uric acid, the kidney first. >> + Uric acid ↑: the *kidney* first

@@ -1,0 +1,32 @@
+!title: When the blood pressure moves
+!sub: Physiology 2 · Renal
+!ac: #0e7490
+@open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
+You run up the stairs. Your blood pressure jumps. >> T You run. Your blood pressure *jumps*
+But your kidney filters the same. It did not even notice. >> T But your kidney filters *the same*
+How does it do that? >> T TITLE
+@fig phy2-ren-R4a-0 c=0,.02,1,.562 cut | Look at the flat line
+Between seventy and one hundred and seventy five, the filtration does not move. >> F && H@"seventy and" 70 && H@"seventy five" 175 && H@"move" GFR stable && N@"move" From *70 to 175* mmHg: stable
+The kidney does it alone. No nerve, no hormone. This is autoregulation. >> F && H@"autoregulation" PLATEAU && N@"alone" *Autoregulation* = no nerve, no hormone
+@list | Way one: the muscle of the artery
+The pressure rises. The afferent arteriole is stretched. >> +@"rises" Pressure *rises*
+So it squeezes itself. Less blood enters, and the filter is safe. >> +@"squeezes" The afferent arteriole *constricts* && +@"safe" The flow stays the same
+We call it myogenic, or Bayliss effect. >> + Its name | *myogenic*, Bayliss effect
+@fig phy2-ren-R4a-0 c=0,.609,1,.9 cut w | Way two: the tube talks to the artery
+Too much filtration. So too much salt arrives at the macula densa. This is a salt detector. >> F && H@"filtration" ↑ GFR && H@"salt arrives" more NaCl && H@"macula" macula densa
+It sends {ATP|A T P}. The mesangial cells change it to adenosine. >> F && H@"A T P" releases ATP && H@"adenosine" mesangial;ATP → adenosine
+The granular cells contract, the afferent arteriole closes a little, and the filtration is normal again. >> F && H@"contract" granular;CONTRACT && H@"afferent" afferent;constricts && H@"normal" GFR back;to normal
+@list | And if you lose a lot of blood?
+Now it is an emergency. The granular cells release renin. >> +@"renin" Granular cells | *renin*
+Renin makes angiotensin one. In the lungs, an enzyme, {ACE|A C E}, makes angiotensin two. >> +@"one" Renin | angiotensin *I* && +@"lungs" ACE, in the lungs | angiotensin *II*
+@list | Angiotensin two wants pressure
+It closes the arteries. And it closes the efferent arteriole, so the kidney still filters. >> +@"arteries" Closes the *arteries* && +@"efferent" Closes the *efferent* | filtration is saved
+It calls aldosterone, to keep salt and water. It calls {ADH|A D H}, to keep water. And you are thirsty. >> +@"aldosterone" *Aldosterone* | keeps salt and water && +@"A D H" *ADH* and thirst
+And who does the opposite? {ANP|A N P}, from the heart. When there is too much volume, it lets salt and water go. >> +@"A N P" *ANP*, from the atria | does the opposite
+@quiz
+{ACE|A C E} raises the pressure. So what does an {ACE|A C E} inhibitor do? >> ? What does an *ACE inhibitor* do?
+It lowers the pressure. Read the word, inhibitor, before you tick. >> = It *lowers* the pressure. Read "inhibitor"!
+@recap
+Keep three things. Autoregulation plays on the afferent. Angiotensin two, on the efferent. >> +@"Autoregulation" Autoregulation: *afferent*. Angiotensin II: *efferent*
+Pressure up. Renin, angiotensin two, aldosterone, {ADH|A D H}. >> + Up: renin, Ang II, aldosterone, *ADH*
+Pressure down. {ANP|A N P}, and {ACE|A C E} inhibitors. >> + Down: *ANP*, ACE inhibitors

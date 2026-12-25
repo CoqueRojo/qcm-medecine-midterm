@@ -1,0 +1,35 @@
+!title: Pain: from the chili to the brain
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open img/chili.png c=0,0,1,1
+You eat a chili pepper. Your mouth is burning. >> T You eat a *chili*. Your mouth is burning.
+But the chili is cold. >> T But the chili is *cold*!
+So who is lying? >> T TITLE
+@fig ef/sum/img/neu/p_trpv1.jpg c=0,0,1,.545 cut | A door for heat
+On the pain fibres, there is a door. {TRPV1|Trip V one}. It opens with heat, at forty five degrees. >> F && O@"heat" .784,.135,.12,.03 && N@"heat" *TRPV1* opens at 45 °C
+And the molecule of the chili, capsaicin, opens the same door. >> F && O@"capsaicin" .23,.045,.17,.03 && N@"same" *Capsaicin* opens the same door
+So the brain receives the same message. Fire! >> F && N@"same" Same message: *it burns*
+@vs Two pains | FAST, first pain | SLOW, second pain
+The first pain is sharp. You know exactly where. >> L@"sharp" *sharp*, precise
+It runs in {A delta|A delta} fibres, with myelin. >> L@"delta" *Aδ*, myelin && L@"delta" only the skin
+The second pain comes after one second. It burns, and it is not precise. It runs in {C|C} fibres. >> R@"burns" burning, *diffuse* && R@"C fibres" *C* fibres, no myelin && R@"C fibres" skin and deep tissues
+@fig ef/sum/img/neu/p_soup.jpg c=0,.065,1,.955 cut | The soup of the injury
+A cut. The broken cells send many molecules. >> F && O@"cut" .52,.25,.17,.12 && N@"molecules" Injury → a chemical *soup*
+Bradykinin gives the most pain. >> F && O@"Bradykinin" .32,.452,.12,.022 && N@"most" *Bradykinin*: the most painful
+Prostaglandins do not hurt alone. They make the fibre more sensitive. >> F && O@"Prostaglandins" .71,.447,.14,.03 && N@"sensitive" *Prostaglandins*: more sensitive
+And this fibre never gets used to pain. The alarm stays on. >> F && N@"never" Pain receptors *do not adapt*
+@fig phy2-neu-N4-0 w | The brain can turn it down
+In the brainstem, a centre says, enough. The {PAG|P A G}. >> F && H@"P A G" PAG
+It calls the raphe magnus, with serotonin. >> F && H@"raphe" raphe magnus;lower pons
+Then, in the spinal cord, a small neuron gives enkephalin. This is your own morphine. >> F && H@"enkephalin" dorsal horn;releases enkephalin
+Less calcium enters, so less transmitter goes out. More potassium goes out, so the second neuron sleeps. >> F && H@"Less calcium" ① ↓ && H@"potassium" ② ↑
+@list | Two words that students mix
+A shirt touches a sunburn, and it hurts. A soft thing hurts. This is allodynia. >> +@"allodynia" *Allodynia* | a soft touch hurts
+A small needle hurts too much. This is hyperalgesia. >> + *Hyperalgesia* | pain hurts more
+@quiz
+You hit your elbow. Why do you rub it? >> ? You hit your elbow. Why do you *rub* it?
+Touch fibres close the gate to pain. This is the gate control. >> = Touch fibres *close the gate*
+@recap
+Keep three things. Fast, {A delta|A delta}. Slow, {C|C}. >> +@"Fast" Fast *Aδ*, slow *C*
+Heat, {TRPV1|trip V one}, and chili. >> + *TRPV1*: 45 °C and chili
+{PAG|P A G}, raphe, enkephalin. >> + *PAG* → *raphe* → *enkephalin*

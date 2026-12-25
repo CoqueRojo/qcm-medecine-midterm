@@ -1,0 +1,36 @@
+!title: The pituitary: a tumour that speaks, presses, or stops
+!sub: Semiology 1 · Endocrinology
+!ac: #86198f
+@open ef/pics/acro-hands.webp c=0,0,1,1
+His ring does not fit any more. His shoes are too small. >> T His *ring* does not fit
+But he is forty. Adults don't grow! >> T At *forty*?
+Something in his head decides for him. >> T TITLE
+@fig ef/sum/img/end/end-p7-11.png w | A pea under the brain
+This is the pituitary. A small boss, in a small bony cup. >> F && O@"pituitary" .5,.5,.1,.15
+Above it, the crossing of the eyes. On the sides, the nerves that move the eye. >> F && O@"Above" .5,.08,.13,.09 && O@"sides" .13,.5,.115,.19 && O@"sides" .87,.5,.115,.19
+@big | A sick pituitary has three stories
+It makes too much. It presses. Or it stops working. >> T@"too much" Too *much* · it *presses* · it *stops*
+@fig ef/pics/acro-face.webp | Story one: too much growth hormone
+The nose, the lips, and the jaw grow. Acromegaly. >> F && N@"Acromegaly" *Acromegaly*
+One blood sample of {GH|G H} proves nothing. It goes up and down. >> F && N@"nothing" ✗ NOT a single *GH*
+Measure {IGF-1|I G F one}. And give sugar. A normal {GH|G H} falls, this one does not. >> F && N@"Measure" *IGF-1* ↑ && N@"sugar" *Sugar test*: GH does not fall
+@vs Too much prolactin | Woman | Man
+In a woman. Milk from the breast, and no periods. >> L@"Milk" *milk* && L@"periods" no *periods*
+In a man, the first sign is a low sexual desire. >> R@"desire" low *libido* first
+But first think of a pregnancy, a drug, or a slow thyroid. >> L@"pregnancy" check *pregnancy* && R@"drug" check *drugs*, thyroid
+@fig ef/sum/img/end/end-p7-12.png | Story two: it presses
+It grows up, and touches the crossing of the eyes. >> F && N@"up" Presses *up*
+He does not see the two outer sides any more. >> F && N@"outer" *Bitemporal* hemianopia
+Headache behind the eye, and double vision, are also from the mass. >> F && N@"double" + headache, *double vision*
+@big | Red alert
+A sudden, terrible headache, and he cannot see. The tumour bleeds. >> T@"bleeds" Pituitary *apoplexy* | an emergency
+@fig ef/sum/img/end/end-p7-13.png | Story three: it stops
+No orders any more. He is pale, and loses his body hair. >> F && N@"pale" *Pale*, no body hair
+The thyroid is slow, but there is no goitre. And {TSH|T S H} is not high. >> F && O@"goitre" .29,.3,.1,.06 && N@"goitre" *No goitre*, TSH not high
+@quiz
+Thyroid hormone is low, and {TSH|T S H} is normal. Is it fine? >> ? *FT4* low, TSH *normal*. Fine?
+No. The boss is sick. Ask an {MRI|M R I} of the pituitary. >> = No: *central*. Ask a pituitary *MRI*
+@recap
+Keep three things. Acromegaly, {IGF-1|I G F one} and the sugar test. >> +@"Acromegaly" *Acromegaly*: IGF-1 + sugar test
+Presses up, both outer sides are lost. >> + Mass: *bitemporal* hemianopia
+Stops. Pale, no hair, no goitre. >> + Failure: *pale*, no hair, *no goitre*

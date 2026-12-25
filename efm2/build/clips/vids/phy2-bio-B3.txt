@@ -1,0 +1,34 @@
+!title: Fat, and its four trucks
+!sub: Physiology 2 · Bioenergetics
+!ac: #b8560c
+@open phy2-bio-B3-0 c=0,0,1,.38
+Good cholesterol. Bad cholesterol. You hear this every day. >> T *Good* cholesterol. *Bad* cholesterol.
+But it is the same molecule. >> T It is the *same* molecule
+The difference is the truck. >> T TITLE
+@list | Why does the body store fat?
+Fat is rich. Nine calories, not four. >> +@"rich" It is *rich* | 9 kcal/g, sugar only 4
+And fat is dry. Sugar holds water, so it takes a lot of space. >> +@"dry" It is *dry* | sugar holds water and takes space
+A man has fifteen percent of fat. A woman, twenty five. >> + Men *15 %*, women *25 %*
+@big | What is it made of?
+One glycerol, and three fatty acids. This is a triglyceride. >> T *Triglyceride* = glycerol + 3 fatty acids
+@vs Straight or bent | Saturated | Unsaturated (cis)
+Saturated fat has only single bonds. The chain is straight. >> L@"single" only *single* bonds && L@"straight" *straight* chain
+Unsaturated fat has a double bond. In the cis form, the chain is bent. >> R@"double" a *double* bond && R@"bent" *bent* chain
+@big | A problem: fat hates water
+Fat and water do not mix. And blood is water. So fat needs a truck. We call it a lipoprotein. >> T@"mix" Fat + water = *no mix* && T@"truck" So fat takes a *truck*: the lipoprotein
+@fig phy2-bio-B3-0 c=0,0,1,.38 cut | Four trucks, by size
+The biggest is the chylomicron. Ninety percent triglyceride. It is light. >> F && H@"chylomicron" Chylomicron && N@"biggest" *Chylomicron*: biggest, full of fat
+Then {VLDL|V L D L}. Then {LDL|L D L}, full of cholesterol. >> F && H@"V L D L" VLDL && H@"cholesterol" 53% && N@"cholesterol" *LDL*: full of cholesterol
+The smallest is {HDL|H D L}. Half of it is protein. So it is the most dense. >> F && H@"H D L" HDL && H@"protein" 50% && N@"dense" *HDL*: small, protein, *most dense*
+@fig phy2-bio-B3-0 c=0,.455,1,.88 cut | Where do they go?
+The fat of your meal leaves the gut in chylomicrons, by the lymph. >> F && H@"gut" GUT && H@"chylomicrons" chylomicrons && N@"lymph" *Chylomicron*: from the gut
+The liver sends {VLDL|V L D L}. It gives its fat, and becomes {LDL|L D L}. >> F && H@"liver" LIVER && H@"sends" VLDL && H@"becomes" LDL
+{LDL|L D L} is the delivery truck. It brings cholesterol to the cells. If there is too much, it stays in the arteries. >> F && H@"delivery" “bad” · delivers && H@"cells" CELLS && N@"delivery" *LDL* delivers to the cells: high = *bad*
+{HDL|H D L} is the garbage truck. It takes cholesterol from the cells, back to the liver. >> F && H@"garbage" “good” · collects && N@"garbage" *HDL* cleans, back to the liver: high = *good*
+@quiz
+Is cholesterol a source of energy? >> ? Is *cholesterol* a source of energy?
+No. It builds the membranes, the steroid hormones, and vitamin D. >> = *No*: membranes, steroid hormones, vitamin D
+@recap
+Keep three things. A triglyceride is glycerol, plus three fatty acids. >> +@"triglyceride" *Triglyceride* = glycerol + 3 fatty acids
+More protein, more dense. {HDL|H D L} is the most dense. >> + More protein = more *dense*: HDL
+{LDL|L D L} delivers. {HDL|H D L} cleans. >> + *LDL* delivers, *HDL* cleans

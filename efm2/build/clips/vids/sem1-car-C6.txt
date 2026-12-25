@@ -1,0 +1,32 @@
+!title: Murmurs: listen to the doors
+!sub: Semiology 1 · Cardiology
+!ac: #be123c
+@open ef/sum/img/car/car-p61-48.png c=0,.02,1,1
+You put your stethoscope on his chest. Between two beats, you hear a noise. >> T Between two beats, a *noise*
+Healthy blood makes no noise. >> T Healthy blood is *silent*
+So one door is broken. Which one? >> T TITLE
+@fig ef/sum/img/car/car-p61-48.png | Four doors, two sounds
+First sound. The mitral and the tricuspid valves close. The heart starts to push. >> F && O@"mitral" .62,.77,.07,.07 && O@"tricuspid" .4,.735,.07,.07 && N@"close" *S1*: mitral + tricuspid close
+Second sound. The aortic and the pulmonary valves close. The heart fills again. >> F && O@"aortic" .345,.32,.07,.07 && O@"pulmonary" .52,.32,.07,.07 && N@"close" *S2*: aortic + pulmonary close
+@vs Two ways to break a door | Stenosis | Regurgitation
+Stenosis. The door does not open well. >> L@"open" does not *open*
+Regurgitation. The door does not close well. The blood comes back. >> R@"close" does not *close* && R@"back" the blood comes back
+Regurgitation, leaky. They are the same word. And the exam loves to exchange them. >> F
+@fig ef/sum/img/car/car-c6-sl2.png | When do you hear it?
+Between sound one and sound two, the heart pushes. This is systole. >> F && N@"systole" S1 → S2 = *systole*
+Aortic stenosis. Blood goes through a small door. Systole. >> F && O@"Aortic" .3,.32,.18,.09 && N@"Aortic" *Aortic stenosis*: systolic
+Mitral regurgitation. Blood goes back up. Systole too. >> F && O@"Mitral" .3,.515,.18,.06 && N@"Mitral" *Mitral regurgitation*: systolic
+And the two others are in diastole. Aortic regurgitation, and mitral stenosis. >> F && O@"Aortic" .65,.7,.22,.06 && O@"mitral" .65,.89,.22,.06 && N@"others" The other two: *diastolic*
+@fig ef/sum/img/car/car-p60-45.png w | A small pipe
+Flow is pressure, divided by resistance. And the resistance depends on the size of the pipe. >> F
+Make the pipe two times smaller. The resistance is sixteen times bigger. Not two. Sixteen. >> F
+@fig ef/sum/img/car/car-c6-sl1.png w | The skin inside the vessel
+Healthy skin inside. Acetylcholine makes nitric oxide, and the vessel opens. >> F && O@"nitric" .35,.53,.07,.07 && O@"opens" .37,.8,.18,.1
+Sick skin inside. The same acetylcholine closes it. >> F && O@"closes" .77,.82,.17,.1
+@quiz
+A mitral regurgitation. Systole, or diastole? >> ? *Mitral regurgitation*: systole or diastole?
+Systole. The mitral valve must be closed when the heart pushes. But it leaks. >> = *Systole*: it leaks when it must be closed
+@recap
+Keep three things. Stenosis does not open. Regurgitation does not close. >> +@"Stenosis" *Stenosis*: does not open. *Regurgitation*: does not close
+Systole. Aortic stenosis, mitral regurgitation. >> + *Systole*: aortic stenosis, mitral regurgitation
+Radius, half. Resistance, sixteen. >> + Radius ÷ 2 → resistance *× 16*

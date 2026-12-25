@@ -1,0 +1,36 @@
+!title: The kidney: is the filter working?
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p38-64.png c=0,0,.82,.95
+Two men have the same creatinine. >> T Same *creatinine*
+One is a bodybuilder. One is a very thin old man. >> T A *bodybuilder*, a thin old man
+Only one of them has sick kidneys. Which one? >> T TITLE
+@fig ef/sum/img/bc/bc-p38-64.png w | A filter, and a long tube
+The glomerulus filters the blood. >> F && O@"filters" .12,.16,.125,.18
+The tubes take back what the body needs. >> F && O@"tubes" .5,.45,.27,.45
+@list | Not only a filter
+Water, salt, and acid. >> +@"Water" *Water*, salts, acid–base
+And it makes hormones. Renin, for the pressure. {EPO|E P O}, for the red cells. And active vitamin D. >> +@"Renin" *Renin* | blood pressure && +@"E" *EPO* | red cells && +@"vitamin" active *vitamin D* | calcium
+@vs Two wastes | Creatinine | Urea
+Creatinine comes from the muscle. It does not depend on food. >> L@"muscle" from the *muscle* && L@"food" not from *food*
+Urea comes from the liver. It changes with meat, and with water. >> R@"liver" made in the *liver* && R@"meat" changes with *protein*, water
+@big | So, the thin old man
+He has little muscle. A normal creatinine can lie. Use cystatin {C|C}. >> T@"cystatin" Little muscle → *cystatin C* | more accurate, and early
+@big | Clearance
+Urine, times volume, over plasma. >> T@"Urine" *U × V / P* | plasma cleaned per minute
+@fig ef/sum/img/bc/bc-p38-66.png w | Is it serious?
+More than seventy, not bad. Fifty to seventy, moderate. >> F && O@"moderate" .43,.33,.08,.23
+Under twenty, severe. Under five, dialysis. >> F && O@"severe" .085,.33,.06,.23 && O@"dialysis" .02,.33,.025,.23
+@list | When the kidney fails
+Potassium goes up. Over six point five, the heart can stop. >> +@"Potassium" *K⁺ ↑* | > 6.5: danger
+Acid stays. Calcium goes down, phosphate goes up. >> +@"Acid" *Acidosis* && +@"Calcium" *Ca ↓*, P ↑, PTH ↑
+@list | Look at the urine
+Normal, zero point seven five to two litres. Less than zero point one, anuria. >> +@"Normal" Normal *0.75–2 L* a day && +@"Less" *< 0.1 L* | anuria
+Very little albumin, thirty to three hundred milligrams. The first sign, in a diabetic. >> +@"thirty" Microalbuminuria *30–300* mg | the early sign
+@quiz
+High urea, normal creatinine, a lot of meat. Sick kidney? >> ? Urea *↑*, creatinine *normal*, a lot of meat
+Not sure. Urea follows the food. >> = Not sure: *urea* follows food and water
+@recap
+Keep three things. Creatinine, muscle. Urea, liver. >> +@"Creatinine" *Creatinine* = muscle. *Urea* = liver
+{U V over P|U, V, over P}. >> + Clearance = *U × V / P*
+Potassium over six point five, emergency. >> + *K⁺ > 6.5* = emergency

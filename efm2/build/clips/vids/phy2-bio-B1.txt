@@ -1,0 +1,29 @@
+!title: Food, energy and the ATP coin
+!sub: Physiology 2 · Bioenergetics
+!ac: #b8560c
+@open ef/sum/img/mus/m_slow.jpg c=.1,.5,.205,1
+You eat bread. One hour later, you run. >> T You eat *bread*. One hour later, you *run*.
+But a muscle cannot burn bread. >> T A muscle cannot use bread
+So what does it use? >> T TITLE
+@fig phy2-bio-B1-0 c=0,0,1,.32 cut | Two directions
+Catabolism breaks. Big molecules become small. It gives energy, and heat. >> F && H@"breaks" CATABOLISM && N@"gives" *Catabolism*: breaks, *gives* energy
+Anabolism builds. Small molecules become big. It costs energy. >> F && H@"builds" ANABOLISM && N@"costs" *Anabolism*: builds, *costs* energy
+And between them, a coin. {ATP|A T P}. One side earns it, the other side spends it. >> F && H@"coin" ATP && N@"coin" *ATP* = the coin between them
+@fig phy2-bio-B1-0 c=0,.325,1,.605 cut w | What is this coin?
+One adenine, one sugar, and three phosphates. The energy is in the last bonds. >> F && H@"adenine" Adenine && H@"sugar" Ribose && H@"energy" high-energy bonds
+Cut one phosphate, and the energy comes out. {ATP|A T P} becomes {ADP|A D P}. >> F
+@fig phy2-bio-B1-0 c=0,.67,1,.91 cut | How much energy?
+One gram of fat, nine. This is the champion. Alcohol, seven. >> F && H@"nine" 9 kcal && H@"seven" 7 kcal && N@"champion" *Fat 9* kcal/g, alcohol 7
+Sugar and protein, only four. >> F && H@"Sugar" Carbohydrate && H@"protein" Protein && N@"four" Sugar *4*, protein *4*
+@big | The exam wants kilojoules
+Multiply by four point one eight. So fat is about thirty eight kilojoules. Sugar is about seventeen. >> T@"Multiply" kcal *× 4.18* = kJ && T@"fat" Fat ≈ *38 kJ/g*, sugar ≈ *17 kJ/g*
+@vs Big or small quantity | Macronutrients | Micronutrients
+Macro means you need a lot. Sugar, fat, protein, and water. Yes, water. >> L@"Sugar" carbohydrates && L@"fat" lipids && L@"protein" proteins && L@"water" *water* too!
+Micro means a little. Vitamins, and minerals. >> R@"Vitamins" vitamins && R@"minerals" minerals
+@quiz
+Water gives zero calories. Is it a macronutrient? >> ? Water has *no calories*. Macronutrient?
+Yes. Macro is about the quantity, not about the calories. >> = *Yes*: you need a lot of it
+@recap
+Keep three things. Catabolism gives energy, anabolism costs energy. >> +@"Catabolism" *Catabolism* gives, *anabolism* costs
+Nine, seven, four, four. >> + Fat *9*, alcohol *7*, sugar *4*, protein *4*
+Essential means your body cannot make it. You must eat it. >> + *Essential* = the body cannot make it

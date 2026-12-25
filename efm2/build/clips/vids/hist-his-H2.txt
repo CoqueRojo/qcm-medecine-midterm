@@ -1,0 +1,37 @@
+!title: Physiology: how does life work?
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/jar.png c=0,0,1,1
+A mouse, in a closed jar. >> T A *mouse* in a jar
+A candle too, in a jar. After a while, both die. >> T And a *candle*. Both die
+Why? Is life a kind of fire? >> T TITLE
+@fig img/h/humours.png w | For two thousand years: four liquids
+Blood. Phlegm. Yellow bile. Black bile. >> F && O@"Blood" .2,.52,.13,.16 && O@"Phlegm" .5,.78,.2,.1 && O@"Yellow" .5,.24,.19,.11 && O@"Black" .8,.5,.13,.17
+In balance, you are healthy. Too much of one, and you are ill. >> F
+So they took out blood! It was logical, but it was wrong. >> F
+@list | Galen: three spirits, like a lift
+At the top, the brain. The animal spirit. >> +@"brain" Brain = *animal* spirit | movement, sensation
+In the middle, the heart. The vital spirit. >> +@"heart" Heart = *vital* spirit | life, heat
+At the bottom, the liver. The natural spirit. >> +@"liver" Liver = *natural* spirit | nutrition
+@fig img/h/nafis.png | Who found the road to the lungs?
+Galen said, blood crosses the wall of the heart, by tiny holes. >> F && N@"holes" Galen: *holes* in the septum ✗
+No! says Ibn al-Nafis. It goes by the lungs. Thirteenth century! >> F && N@"Ibn" *Ibn al-Nafis*, 13th century && N@"lungs" Right heart → *lungs* → left heart
+Europe did not know. Servetus said it again, in {1553|fifteen fifty three}. >> F && N@"Servetus" *Servetus*, 1553
+@big | Harvey does the maths
+The heart pumps too much. The liver can not make all this blood! >> T@"liver" Too much blood | the *liver* cannot make it
+So the same blood goes round and round. The heart is a pump. >> T@"round" It goes *round* | the heart is a *pump*
+@fig img/h/descartes.png w | Descartes: the body is a machine
+The body is a machine. But there is also a soul. Two things. Dualism. >> F && O@"soul" .16,.27,.07,.1
+@fig img/h/frog.png | Two more ideas
+Galvani touches a dead frog. It kicks! Electricity in the muscle. >> F && N@"Galvani" *Galvani* = frog, electricity
+@fig img/h/candle.png | Two more ideas
+And our candle? Lavoisier says, oxygen. >> F && N@"Lavoisier" *Lavoisier* = oxygen
+@big | Claude Bernard
+Outside, it changes. Inside, it stays stable. The milieu intérieur. >> T@"Inside" *Milieu intérieur* | the grandfather of homeostasis
+@quiz
+Who first described the road of blood by the lungs? >> ? Pulmonary circulation: *who* was first?
+Ibn al-Nafis. Not Harvey. >> = *Ibn al-Nafis*, not Harvey
+@recap
+Keep three things. Brain animal, heart vital, liver natural. >> +@"animal" Brain *animal*, heart *vital*, liver *natural*
+Al-Nafis, the lungs. Harvey, the pump. >> + *Al-Nafis* = lungs, *Harvey* = pump
+Bernard. Stable inside. >> + *Bernard* = milieu intérieur

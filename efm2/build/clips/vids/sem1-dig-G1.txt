@@ -1,0 +1,36 @@
+!title: Examine a belly, from mouth to rectum
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open ef/sum/img/dig/ex_glossitis.jpg c=0,0,1,1
+He comes for his belly. And you look at his tongue. >> T You look at his *tongue*
+Yes. The digestive tract starts here. >> T The gut *starts here*
+And his tongue already tells you something. >> T TITLE
+@fig ef/sum/img/dig/ex_glossitis.jpg | Start with the mouth
+A red, smooth tongue. He lacks vitamin {B12|B twelve}. >> F && N@"smooth" Red, smooth: *B12* ↓
+@fig ef/sum/img/dig/ex_aphthous.jpg | An ulcer in the mouth
+A small ulcer. Think about an inflammatory bowel disease. >> F && O@"ulcer" .5,.45,.05,.07 && N@"inflammatory" Aphthous ulcer: think *IBD*
+Cracks in the corners of the mouth, iron is low. >> F && N@"iron" Cracked corners: *iron* ↓
+@fig ef/sum/img/dig/ex_candida.jpg | White on the tongue
+White plaque. A fungus, candida. >> F && N@"candida" White plaque: *candida*
+@big | Then the neck
+Feel above the clavicle, on the left. >> T@"left" The *left* supraclavicular node | hard = search a digestive cancer
+A hard node here can come from a digestive cancer. >> T The *left* supraclavicular node | hard = search a digestive cancer
+@fig img/g1_patient.png w | Now the belly. Stand here
+You stand on the right of the patient. >> F && O@"right" .455,.18,.06,.1
+He lies flat, and he bends his knees. The belly relaxes. >> F && O@"knees" .69,.5,.07,.1
+@list | Four steps, always in this order
+Look. Scars, a hernia, big veins. >> +@"Look" *Look* | scars, hernia, veins
+Touch. Light first, then deep. For the liver, ask a deep breath. >> +@"Touch" *Touch* | light, then deep
+Knock. It sounds like a drum everywhere, but not on the liver. >> +@"Knock" *Knock* | tympany, except the liver
+And listen. >> + *Listen*
+@big | A trap: the spleen
+You never feel a normal spleen. If you feel it, it is big. >> T@"never" A normal spleen: *never felt*
+@big | And don't forget
+The hernia holes, and the rectum. With consent, gloves, and gel. >> T@"rectum" *Hernia* orifices and *rectum* | consent, gloves, lubricant
+@quiz
+Which part of the tract can your hands never examine? >> ? Which part can you *never* examine by hand?
+The oesophagus. >> = The *oesophagus*
+@recap
+Keep three things. Left node above the clavicle, think cancer. >> +@"Left" *Left* supraclavicular node → cancer
+Right side of the patient, knees bent, four steps. >> + Stand on the *right*, knees bent, *4 steps*
+A normal spleen is not felt. >> + Normal *spleen*: not felt

@@ -1,0 +1,35 @@
+!title: Thyroid: the fast patient, the slow patient
+!sub: Semiology 1 · Endocrinology
+!ac: #86198f
+@open ef/pics/exophthalmos.webp c=0,0,1,1
+She eats for two. And she loses weight. >> T She eats for *two*, and loses *weight*
+Her heart runs, even in bed. And look at her eyes. >> T Look at the *eyes*
+One small gland does all this. >> T TITLE
+@fig ef/sum/img/end/end-p10-16.png | The accelerator of the body
+It sits here, in front of the trachea. Normally, you don't see it. >> F && O@"here" .49,.58,.26,.17 && N@"see" Normal: *not visible*
+Ask him to swallow. It moves up. >> F && N@"swallow" *Moves* when he swallows
+@fig ef/sum/img/end/end-p10-18.png w | Too fast, too slow
+Too much hormone. Everything is fast. Hot, thin, shaking, a fast heart. >> F && O@"fast" .135,.42,.12,.4
+Not enough. Everything is slow. Cold, bigger, tired, a slow heart, dry skin. >> F && O@"slow" .645,.42,.13,.38
+Look at the eyebrow. The outer part is gone. >> F && O@"eyebrow" .685,.2,.13,.09
+@vs The blood test | Hyper | Hypo
+{TSH|T S H} is the boss. When the thyroid works too much, the boss is silent. >> L@"silent" TSH *↓* && L@"silent" FT4 *↑*
+When the thyroid is lazy, the boss shouts. >> R@"shouts" TSH *↑↑* && R@"shouts" FT4 *↓*
+@fig ef/sum/img/end/end-p11-20.png w | The first cause of too fast: Graves
+Normally, the lid covers the top of the iris. >> F && O@"lid" .19,.33,.17,.3
+Here, you see white above. The eye comes out. >> F && O@"white" .78,.33,.19,.32
+@big | Graves is three signs
+A fast thyroid, a goitre, and big eyes. >> T@"goitre" Thyrotoxicosis + *goitre* + *exophthalmos* | the diagnosis is clinical
+@big | The first cause of too slow
+Hashimoto. Antibodies kill the gland, slowly. >> T@"Hashimoto" *Hashimoto* | anti-TPO antibodies
+@list | A lump in the thyroid. Bad, or not?
+Nine in ten are good. But look for the bad signs. >> +@"Nine" *90–95 %* are benign
+It does not move. The voice changed. Radiation in the past. >> +@"move" *Fixed* && +@"voice" *Voice* changed && +@"Radiation" Neck *irradiation*
+On ultrasound, dark, irregular, with very small calcium points. >> +@"dark" *Dark*, irregular, *micro*-calcifications
+@quiz
+A painful thyroid, with fever, after a cold. Graves? >> ? *Painful* thyroid, fever, after a cold
+No. De Quervain. Graves does not hurt. >> = *De Quervain* thyroiditis
+@recap
+Keep three things. Fast, {TSH|T S H} low. Slow, {TSH|T S H} high. >> +@"Fast" Fast = TSH *↓*. Slow = TSH *↑*
+Graves. Fast, goitre, big eyes. >> + *Graves* = fast + goitre + eyes
+A lump that is fixed, with small calcium points. Take a needle. >> + *Fixed*, micro-calcifications → *needle*

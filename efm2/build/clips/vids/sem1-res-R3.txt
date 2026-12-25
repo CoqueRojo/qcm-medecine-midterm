@@ -1,0 +1,44 @@
+!title: Read a chest X-ray like a detective
+!sub: Semiology 1 · Respiratory
+!ac: #b45309
+@open ef/pics/pneumothorax.webp c=0,0,1,1
+A thin young man. One stab in the chest. >> T One *stab* in the chest
+Look at this side. It is too black. >> T This side is too *black*
+What is it? >> T TITLE
+@fig ef/sum/img/res/res-p21-36.png | Too black: air
+Air is around the lung. This is a pneumothorax. >> F && O@"Air" .72,.45,.13,.32 && N@"pneumothorax" *Pneumothorax*
+See this thin white line. It is the edge of the small lung. Outside, no vessels at all. >> F && O@"line" .67,.5,.08,.24 && N@"edge" White line, *no vessels*
+It starts suddenly. When you knock, it is a drum. >> F && N@"drum" *Hyperresonant*, never dull
+@fig ef/pics/effusion.webp | Too white at the base: water
+Water around the lung. It comes slowly, with fever. >> F && N@"slowly" *Effusion*: slow, fever
+Voice down, dull, no breath sounds. >> F && N@"Voice" Fremitus ↓, *dull*, silent
+@fig ef/sum/img/res/res-p20-31.png c=0,0,.5,1 cut | The border tells you
+The top of the water makes a curve. The meniscus. >> F && O@"curve" .1,.78,.08,.18 && N@"meniscus" Curved edge: *meniscus*
+@fig ef/sum/img/res/res-p21-37.png | Air and water together
+Water falls, air goes up. The border is a flat line. >> F && O@"flat" .72,.62,.1,.07 && N@"line" *Flat* line = air + fluid
+@fig ef/sum/img/res/res-r3a-sl2.png | Take the water out
+He sits, and leans forward. >> F && N@"sits" Sitting, in the *dull* zone
+The needle goes just above the lower rib. Because the vessels run under each rib. >> F && N@"above" *Upper edge* of the lower rib
+Albumin over thirty grams. Exudate, inflammation. Under thirty, transudate. >> F && N@"over" *> 30 g/l*: exudate && N@"Under" *< 30 g/l*: transudate
+@fig ef/sum/img/res/res-p24-40.png | White inside the lung
+Here the lobe is full. Pneumonia. The bronchi stay black inside. >> F && O@"lobe" .34,.35,.14,.17 && N@"bronchi" *Air bronchogram*
+This lung is solid. So the voice goes up. >> F && N@"up" Fremitus *↑*, dull, crackles
+@vs Push, or pull? | Pushes the heart away | Pulls it closer
+A lot of water, or a lot of air, pushes the heart away. >> L@"water" big *effusion* && L@"air" *pneumothorax*
+A blocked, collapsed lobe pulls it. >> R@"collapsed" *atelectasis*
+@fig ef/sum/img/res/res-p24-42.png | Two sick smokers
+{COPD|C O P D}. The blue one, big, swollen legs. >> F && O@"blue" .115,.45,.12,.46 && N@"swollen" *Blue bloater*
+The pink one, thin, blows through small lips. >> F && O@"pink" .62,.45,.1,.46 && N@"thin" *Pink puffer*
+@fig ef/sum/img/res/res-r3c-sl1.png | A big face
+His face is big every morning. A tumour presses the superior vena cava. >> F && N@"superior" *Superior vena cava* blocked
+Big legs and water in the belly? That is the inferior one. >> F && N@"inferior" Legs, ascites: *inferior*
+@fig ef/pics/horner.webp | A small pupil
+Small pupil, low eyelid, no sweat, on the same side. Horner. >> F && O@"pupil" .32,.65,.1,.17 && N@"Horner" *Horner*: small pupil, low lid
+In a smoker, look at the top of the lung. >> F && N@"top" + tumour of the *apex* = Pancoast-Tobias
+@quiz
+One side is white, and the heart is pulled to it. Water? >> ? White side, heart *pulled* to it. Water?
+No. A collapsed lobe. Water pushes. >> = No: *atelectasis*. Water pushes
+@recap
+Keep three things. Black, no vessels, air. >> +@"Black" *Black*, no vessels = air
+White with a curve, water. A flat line, both. >> + *Curve* = water, *flat line* = both
+Only the solid lung makes the voice stronger. >> + Solid lung → voice *↑*

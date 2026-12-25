@@ -1,0 +1,33 @@
+!title: The nephron: a walk along the tube
+!sub: Physiology 2 · Renal
+!ac: #0e7490
+@open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
+Every day, your kidneys filter one hundred and seventy litres. >> T Your kidneys filter *170 litres* a day
+But you make only one litre and a half of urine. >> T But you make only *1.5 litres* of urine
+Where does all the rest go? >> T TITLE
+@big | One unit, one million times
+The nephron is a small filter, with a long tube. Each kidney has more than one million. >> T *Nephron* = a filter + a long tube | more than 1 million per kidney
+@fig phy2-ren-R2-0 c=0,.03,1,.79 cut w | Let's walk along the tube
+Station one, the glomerulus. It filters the blood. Water and small things pass. >> F && H@"glomerulus" Glomerulus
+Station two, the proximal tubule. The big worker. It takes back sixty five percent. >> F && H@"proximal" PCT && H@"sixty" 65 % reabsorbed
+Station three, going down. Water leaves. >> F && H@"down" Descending limb && H@"Water" water leaves
+Station four, going up. Salt leaves, but no water. >> F && H@"up" Ascending limb && H@"Salt" NaCl leaves
+Station five, the distal tubule. Small corrections, for the salts and the {pH|P H}. >> F && H@"distal" DCT && H@"corrections" fine-tunes
+Station six, the collecting duct. Here, a hormone decides how much water you keep. >> F && H@"collecting" Collecting duct && H@"hormone" water under ADH
+@fig phy2-ren-R2-0 c=0,.03,.32,.31 cut | Why is the pressure so high?
+Look at the entry and the exit. The afferent arteriole comes in. The efferent goes out. >> F && H@"afferent" afferent && H@"efferent" efferent && N@"afferent" *Afferent* = arrives && N@"efferent" *Efferent* = exits
+The entry is wide, and the exit is narrow. So the blood pushes hard, and the water goes through. >> F && N@"wide" Wide entry, narrow exit = *high pressure*
+@big | The numbers of the exam
+The kidneys filter one hundred and twenty millilitres per minute. That is two per second. >> T *120 mL/min* = 2 mL per second
+The tubes take back one hundred and nineteen. So one stays, and this is the urine. >> T 120 − 119 = *1 mL/min* of urine
+More than ninety nine percent goes back to the blood. >> T *> 99 %* goes back to the blood
+@list | ADH, the hormone of the last station
+{ADH|A D H} opens small water doors, the aquaporins. Water goes back to the blood. So, less urine. >> +@"aquaporins" ADH opens *aquaporins* && +@"back" Water goes *back* to the blood && +@"less" *Less* urine
+Without {ADH|A D H}, you make twenty two litres a day. >> + No ADH | *22.5 L* of urine a day
+@quiz
+{ADH|A D H} gives less urine. Is it because it filters less? >> ? ADH gives less urine. Does it *filter* less?
+No. The filter does not change. It takes back more water. >> = *No*: same filter, more water taken back
+@recap
+Keep three things. One hundred and twenty filtered, one in the urine. >> +@"hundred" Filtered *120*, urine *1* mL/min
+The afferent arteriole is wider than the efferent. >> + *Afferent* wider than efferent
+Down, water leaves. Up, salt leaves. >> + Down: *water*. Up: *salt*

@@ -1,0 +1,32 @@
+!title: Breaths, shock, and children
+!sub: First Aid · CPR and the AED
+!ac: #b3372f
+@open ef/sum/img/fa/ca_hand.jpg
+You push on the chest. The blood moves. But after a few minutes, there is no more oxygen in it. >> T You push. The blood moves, but it has *no oxygen*.
+And the heart still does not start. >> T And the heart does *not start*
+You need air, and a shock. >> T TITLE
+@big | 30, then 2
+Thirty compressions. Then two breaths. And again. >> T *30* compressions, *2* breaths
+One breath is one second. Just enough to see the chest rise. >> T One breath = *1 second* | the chest rises
+You can't, or you don't want to? Then only push, without stopping. >> T No breaths? *Only push*, without stopping
+@fig ef/sum/img/fa/ca_bvm.jpg | How to give air
+Mouth to mouth, with a mask, or with a bag. The bag gives a lot of oxygen. >> F && N@"Mouth" Mouth, mask, or *bag* && N@"lot" The bag gives *a lot of oxygen*
+Pushing is hard work. With two people, change every five cycles. It is about two minutes. >> F && N@"change" 2 people: *change every 5 cycles* (2 min)
+@fig vf-fa-FA6-0 | Where do the pads go?
+Here is the machine. The {AED|A E D}. Switch it on, and dry the chest. One pad on the right, under the collarbone. >> F && H@"right" Right pad && N@"right" *Right*: under the collarbone
+One pad on the left, under the armpit. They must not touch. >> F && H@"left" Left pad && H@"touch" pads must && N@"left" *Left*: under the armpit && N@"touch" They must *not touch*
+@fig vf-fa-FA6-1 | Shock, or no shock?
+Now nobody touches him. The machine reads the heart. >> F && H@"nobody" AED analyses && N@"nobody" *Nobody* touches
+The heart shakes, or runs without a pulse. {VF|Ventricular fibrillation}, or {pulseless VT|pulseless ventricular tachycardia}. It gives one shock. >> F && H@"shakes" SHOCKABLE && H@"fibrillation" VF && H@"tachycardia" pVT && N@"shock" *VF, pulseless VT*: shock
+A flat line, or {PEA|P E A}. No shock. It is useless. >> F && H@"flat" Asystole && H@"P E A" PEA && H@"No shock" NON-SHOCKABLE && N@"flat" *Asystole, PEA*: no shock
+In both cases, push again, at once, for two minutes. >> F && H@"push" 1 shock;no shock: CPR && N@"push" Then *CPR for 2 min*
+@fig ef/sum/img/fa/ca_ped1.jpg | A child, a baby
+For children, the same steps, with smaller hands. One hand for a child. >> F && N@"One" Child: *one hand*
+Two fingers, or two thumbs, for a baby. And your mouth covers the mouth and the nose. >> F && N@"fingers" Baby: *2 fingers* or 2 thumbs && N@"nose" Breaths: mouth *and nose*
+@quiz
+The line is flat. Do you give a shock? >> ? Asystole, a flat line. *Shock?*
+No. Push for two minutes, then the machine looks again. >> = *No*: CPR for 2 min, then a new analysis
+@recap
+Keep three things. Thirty, two. >> +@"Thirty" *30 : 2*, change every 2 minutes
+Shock only {VF|ventricular fibrillation} and {pulseless VT|pulseless ventricular tachycardia}. >> + Shock = *VF* and *pulseless VT* only
+After the machine, always push again. >> + After the AED: *CPR 2 minutes*, always

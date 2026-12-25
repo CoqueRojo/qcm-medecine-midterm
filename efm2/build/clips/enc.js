@@ -1,12 +1,12 @@
 /* records a clip: pages render frames in batches, ONE writer sends them in order (several writers shuffled the frames of the first sample) */
 const {spawn}=require('child_process');
-const FPS=60,Z=1.5;
+const FPS=30,Z=1.5;
 async function encode(pages,dur,wav,out){
   const N=Math.ceil(dur*FPS),B=30,buf=new Map();let next=0,done=0,wrote=0;
   const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',FPS,'-i','-','-i',wav,'-map','0:v','-map','1:a',
     '-vf','scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',
-    '-c:v','libx264','-preset','veryfast','-crf','20','-profile:v','high','-level','4.2','-refs','3','-bf','2','-g',FPS*2,'-keyint_min',FPS,'-maxrate','6M','-bufsize','12M',
-    '-c:a','aac','-ar','48000','-ac','2','-b:a','128k','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
+    '-c:v','libx264','-preset','medium','-tune','animation','-crf','30','-profile:v','high','-level','4.1','-g',FPS*4,
+    '-c:a','aac','-ar','48000','-ac','1','-b:a','64k','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
   const closed=new Promise(r=>ff.on('close',r));
   const work=pages.map(async p=>{while(next<N){const s=next;next+=B;while(s-done>B*8)await new Promise(r=>setTimeout(r,20));
     buf.set(s,await p.evaluate(([s,e,f])=>{const o=[];for(let i=s;i<e;i++)o.push(shot(i/f,.92));return o},[s,Math.min(N,s+B),FPS]))}});

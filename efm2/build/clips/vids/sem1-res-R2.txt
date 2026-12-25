@@ -1,0 +1,40 @@
+!title: Examine a chest: four steps
+!sub: Semiology 1 · Respiratory
+!ac: #b45309
+@open ef/sum/img/res/res-r2b-sl3.png c=0,0,1,1
+You have no scanner. No X-ray. >> T No *scanner*, no X-ray
+Only your eyes, your hands, and your ears. >> T Eyes, *hands*, ears
+And it is enough to find water, or air. >> T TITLE
+@big | Always the same order
+Look, touch, knock, listen. >> T@"Look" *Look* → touch → *knock* → listen | inspection · palpation · percussion · auscultation
+@fig ef/sum/img/res/res-p13-22.png | 1. Look: is it hard work?
+The chest is naked, in full light. Count the breaths. Twelve to twenty is normal. >> F && N@"Twelve" Normal: *12–20*/min
+Now look here. The neck muscles pull. >> F && O@"neck" .525,.19,.13,.09 && N@"pull" *Neck muscles* pull
+The skin goes in, between the ribs, and under the sternum. This is severe. >> F && O@"ribs" .7,.56,.09,.15 && O@"under" .5,.72,.1,.06 && N@"severe" Skin sucked in: *severe*
+@fig ef/sum/img/res/res-p12-20.png c=0,0,.52,.89 cut w | Shape of the chest
+Normal. And here, round like a barrel. >> F && O@"barrel" .4,.4,.17,.42
+The front to back size grows. Air is trapped. Emphysema, or asthma. >> F
+@fig ef/sum/img/res/res-p13-23.png w | The nails
+This angle is lost. One hundred and eighty degrees, or more. >> F && O@"angle" .36,.6,.14,.1
+Put two nails together. The small window is gone. >> F && O@"window" .68,.7,.13,.1
+This is clubbing. It does not hurt. Think of a long lack of oxygen. >> F
+@fig ef/sum/img/res/res-r2b-sl1.png | 2. Touch: feel the voice
+Put your two hands on the back. He says, forty four. You feel the voice. >> F && N@"feel" *Fremitus*: the voice in your hands
+Solid lung carries the voice better. Pneumonia, it goes up. >> F && N@"Pneumonia" Pneumonia: *↑*
+Water or air blocks it. It goes down. >> F && N@"down" Water or air: *↓*
+@fig ef/sum/img/res/res-p16-27.png c=0,0,1,.79 cut | 3. Knock
+One finger flat. The other one strikes this joint. >> F && O@"joint" .54,.57,.09,.06
+Dull, like a wall. Water, or solid lung. >> F && N@"Dull" *Dull*: fluid or solid
+Hollow, like a drum. Too much air. >> F && N@"Hollow" *Hyperresonant*: air
+@list | 4. Listen: the most important step
+Mouth open, slow and deep. Always compare both sides. >> +@"Mouth" Mouth open, *both sides*
+Fine crackles, like velcro. Fibrosis, or oedema. >> +@"Fine" *Fine* crackles, velcro | fibrosis, oedema
+Coarse crackles, like cereal in milk. Wheeze, asthma. >> +@"Coarse" *Coarse* crackles, rice krispies && +@"Wheeze" *Wheeze* | asthma
+And asthma with no sound at all? Life in danger. >> +@"no sound" Asthma, *silent* chest | life in danger
+@quiz
+No breath sounds on one side. Water, or air? How do you know? >> ? No sound on one side. *Water* or *air*?
+Knock! Dull is water. Hollow is air. >> = *Knock*: dull = water, hollow = air
+@recap
+Keep three things. Look, touch, knock, listen. >> +@"Look" *Look*, touch, knock, listen
+Pneumonia raises the voice. Water and air lower it. >> + Fremitus: *↑* pneumonia, *↓* water or air
+Dull, water. Hollow, air. >> + *Dull* = water, *hollow* = air

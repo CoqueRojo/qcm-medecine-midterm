@@ -1,0 +1,33 @@
+!title: Dysphagia: the food is stuck
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open img/g3_tubes.png c=.3,.02,1,.72
+Six months ago, meat did not pass. >> T First, the *meat*
+Now, even soup does not pass. He lost weight. >> T Now, even the *soup*
+This story tells you the diagnosis. >> T TITLE
+@fig img/g3_swallow.png w | You swallow in three steps
+One, the mouth pushes. You decide. >> F && O@"mouth" .34,.39,.07,.06
+Two, the throat. The larynx closes, by itself. >> F && O@"throat" .25,.48,.05,.05
+Three, the oesophagus pushes the food down. >> F && O@"oesophagus" .25,.72,.05,.09
+@vs Where is it stuck? | High: throat | Low: oesophagus
+High. He cannot start. He coughs, and food comes out of the nose. >> L@"start" cannot *start* && L@"coughs" *cough* at meals && L@"nose" food in the *nose*
+Low. It is stuck behind the sternum. >> R@"sternum" stuck behind the *sternum*
+@fig img/g3_tubes.png w | Blocked, or not moving?
+Here, something blocks. A tumour, or a scar. Solids first, and later liquids. >> F && O@"blocks" .477,.38,.07,.11 
+Here, nothing blocks, but the muscle does not work. Solids and liquids, from the first day. >> F && O@"muscle" .833,.62,.05,.1
+This is achalasia. Sometimes, liquids are even worse. >> F && O@"liquids" .833,.32,.08,.16
+@fig ef/pics/achalasia.webp | Achalasia, on the X-ray
+The oesophagus is large, and at the end, it is closed. >> F && N@"large" *Large* oesophagus, closed end
+@list | Red flags: 50, 5, A
+Over fifty years. >> + Over *50* years
+More than five kilos lost. >> + More than *5* kg lost
+Anaemia. >> + *A*naemia
+@big | First test
+Endoscopy, with biopsies. Not the barium. >> T@"Endoscopy" *Endoscopy* + biopsies | not the barium swallow first
+@quiz
+Meat first, then soup, weight loss, a smoker. What is it? >> ? Meat first, then soup, *weight loss*
+Cancer, until the endoscopy says no. >> = *Cancer*, until proven otherwise
+@recap
+Keep three things. Solids then liquids, something blocks. >> +@"Solids" Solids *then* liquids = *organic*
+Both from the start, motor. Achalasia. >> + Both *from the start* = motor (*achalasia*)
+Dysphagia in an adult, endoscopy. >> + Adult + dysphagia → *endoscopy*

@@ -1,0 +1,34 @@
+!title: Steroid hormones: one cholesterol, many jobs
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p21-33c.png c=0,.02,.24,.82
+A baby is born. Girl, or boy? The doctors are not sure. >> T *Girl*, or boy?
+One enzyme is missing. Only one. >> T *One* enzyme is missing
+To understand, start with cholesterol. >> T TITLE
+@big | One grandfather
+All steroid hormones come from cholesterol. The first child is pregnenolone. >> T@"cholesterol" *Cholesterol* → pregnenolone → all steroids | first door: 20-22 desmolase
+@fig ef/sum/img/bc/bc-p21-33c.png c=0,0,.45,.83 cut w | Three layers: salt, sugar, sex
+Outside, aldosterone, the salt. >> F && O@"aldosterone" .335,.24,.11,.1
+In the middle, cortisol, the sugar. Inside, androgens, the sex. >> F && O@"cortisol" .335,.405,.1,.08 && O@"androgens" .335,.55,.1,.08
+@list | Two bosses
+Cortisol obeys {ACTH|A C T H}. It is high in the morning. >> +@"Cortisol" *Cortisol* | ACTH, high in the morning
+Aldosterone obeys renin and angiotensin. It keeps sodium, and loses potassium. >> +@"Aldosterone" *Aldosterone* | renin–angiotensin: Na⁺ kept, K⁺ lost
+@big | Now, one enzyme is missing: 21-hydroxylase
+No cortisol, no brake. {ACTH|A C T H} goes up, and pushes, and pushes. >> T@"No cortisol" No *cortisol* → ACTH *↑↑*
+Everything goes to the only open road. Androgens. This is our baby. >> T@"Androgens" All goes to the *androgens* | 17-OH-progesterone ↑, ambiguous genitals, dehydration
+@fig ef/sum/img/bc/bc-p26-41.png mask=.62,.83,1,1 | The ovary works in two steps
+The theca makes androgens. >> F && O@"theca" .3,.82,.12,.05 && N@"androgens" *Theca*: androgens
+The granulosa turns them into estradiol. So, no estrogen without androgen. >> F && O@"granulosa" .3,.715,.12,.05 && N@"estradiol" *Granulosa*: estradiol
+@fig ef/sum/img/bc/bc-p26-40.png | The testis
+Leydig cells, between the tubes, make testosterone. Sertoli cells help the sperm. >> F && O@"Leydig" .29,.065,.05,.06 && O@"Sertoli" .29,.45,.17,.24 && N@"testosterone" *Leydig*: testosterone && N@"sperm" *Sertoli*: sperm
+@list | Three estrogens, three ages
+Estradiol, {E2|E two}. The active woman. >> + *E2* estradiol | active woman
+Estrone, {E1|E one}. After menopause, from the fat. >> + *E1* estrone | menopause
+Estriol, {E3|E three}. Pregnancy. >> + *E3* estriol | pregnancy
+@quiz
+First three months of pregnancy. Who makes the estrogens? >> ? First trimester: who makes *estrogens*?
+The ovary. The placenta comes later. >> = The *ovary*, then the placenta
+@recap
+Keep three things. Salt, sugar, sex. From outside to inside. >> +@"Salt" *Salt*, sugar, sex: outside → inside
+Twenty one hydroxylase is missing. Androgens go up. >> + *21-hydroxylase* missing → androgens ↑
+No estrogen without androgen. >> + No *estrogen* without androgen

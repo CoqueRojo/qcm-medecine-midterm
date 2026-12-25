@@ -1,0 +1,30 @@
+!title: ATP at work: the pump and the muscle
+!sub: Physiology 2 · Bioenergetics
+!ac: #b8560c
+@open ef/sum/img/mus/m_hier.jpg c=0.02,0.03,.2,.43
+A few hours after death, the body becomes hard, like wood. >> T After death, the body becomes *hard*
+But without energy, a muscle should be soft. No? >> T No energy… it should be *soft*, no?
+The answer is one molecule. >> T TITLE
+@fig phy2-bio-B4-0 c=.02,.02,.98,.42 cut | Job one: the pump
+Every cell has a pump. It pushes three sodium out, and brings two potassium in. It costs one {ATP|A T P}. >> F && H@"pump" Na⁺/K⁺ && H@"sodium" 3 Na⁺ out && H@"potassium" 2 K⁺ in && H@"costs" ATP → ADP && N@"three" *3 Na⁺* out, *2 K⁺* in
+So sodium is high outside. Potassium is high inside. >> F && H@"outside" [Na⁺] 140 mM && H@"inside" [Na⁺] 15 mM && N@"high outside" Na⁺ high *outside*, K⁺ high *inside*
+@list | What is this difference good for?
+The nerve uses it, for the action potential. >> + The *nerve* | action potential
+The kidney uses it, to take the sugar back. Sodium enters, and glucose comes with it. >> + The *kidney* | Na⁺ enters, glucose follows (SGLT)
+And the heart uses it, to throw calcium out. >> + The *heart* | Na⁺ enters, Ca²⁺ goes out
+@big | Digoxin: a small trick
+Digoxin blocks the pump. Sodium stays in the cell. So calcium stays too. And the heart beats stronger. >> T@"blocks" Digoxin *blocks* the pump && T@"calcium" Na⁺ stays → *Ca²⁺ stays* && T@"stronger" The heart beats *stronger*
+@fig phy2-bio-B4-0 c=.02,.445,.98,.98 cut | Job two: the muscle
+One. Calcium rises, and the myosin head catches the actin. >> F && H@"catches" ① cross-bridge && N@"catches" 1. The head *catches*
+Two. The head pulls. Then it stays there, stuck. >> F && H@"pulls" ② power && N@"pulls" 2. It *pulls*
+Three. A new {ATP|A T P} arrives, and the head lets go. >> F && H@"lets" ③ ATP binds;→ myosin && N@"lets" 3. ATP → it *lets go*
+Four. The head uses this {ATP|A T P} to be ready again. >> F && H@"ready" ④ ATP && N@"ready" 4. *Ready* again
+@big | So why is the dead body hard?
+No {ATP|A T P}, so the head cannot let go. All the muscles stay locked. This is rigor mortis. >> T@"cannot" No ATP → the head *cannot let go* && T@"locked" *Rigor mortis* | ATP is needed to relax
+@quiz
+In a relaxed muscle, what is on the myosin head? >> ? In a *relaxed* muscle, what is on the myosin head?
+{ADP|A D P} and phosphate. The head is ready, and it does not touch the actin. >> = *ADP + Pi*, ready, not attached to actin
+@recap
+Keep three things. Three sodium out, two potassium in. >> +@"Three" *3 Na⁺* out, *2 K⁺* in
+{ATP|A T P} is needed to let go. >> + ATP is needed to *let go*
+No {ATP|A T P}, rigor mortis. >> + No ATP = *rigor mortis*

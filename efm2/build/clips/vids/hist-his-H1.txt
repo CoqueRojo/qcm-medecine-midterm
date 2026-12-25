@@ -1,0 +1,34 @@
+!title: Anatomy: who opened the body, and why?
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/cages.png c=0,0,1,1
+A grave, in an iron cage. >> T A grave in a *cage*
+It is not to keep the dead inside. It is to keep doctors out! >> T To keep *doctors* out!
+Why did they steal the dead? >> T TITLE
+@fig img/h/egypt.png | Egypt knew the organs
+They open the body, and they take out the organs. >> F && N@"organs" They *know* the organs
+But it is for religion. It is not for science. >> F && N@"religion" For *religion*: ✗ NOT for science
+@fig img/h/greek.png | Greece knew the surface
+Look at every muscle under the skin! Perfect. >> F && N@"muscle" *Surface* anatomy
+But opening a human body was forbidden, or restricted. >> F && N@"forbidden" Human dissection *forbidden* or restricted
+@big | Galen, the doctor of gladiators
+Galen opened animals. And a pig is not a man. >> T@"animals" He opened *animals*
+But everybody believed him. For centuries! >> T@"centuries" Authority > *evidence* | for centuries
+@fig img/h/fabrica.png | Then someone looked
+{1543|Fifteen forty three}. Vesalius draws the human body, as he sees it. The Fabrica. >> F && N@"draws" *Vesalius*, 1543 && N@"Fabrica" *De humani corporis fabrica*
+@fig img/h/vitruv.png | Then someone looked
+And Leonardo draws his famous man. Art meets science. >> F && N@"Leonardo" *Leonardo*: the Vitruvian Man
+@vs Then, disease in a living body | Percussion | Auscultation
+Auenbrugger knocks on the chest. Percussion. {1761|Seventeen sixty one}. >> L@"knocks" *Auenbrugger* && L@"sixty" *1761*
+Laennec listens to it. >> R@"listens" *Laennec*
+@fig img/h/burke.png | The price of a body
+Schools need bodies. So thieves open the graves. >> F && N@"thieves" Grave robbers: *resurrectionists*
+These two did worse. Burke and Hare killed, to sell the bodies. >> F && N@"Burke" *Burke and Hare*, Edinburgh
+So a law comes. The Anatomy Act, {1832|eighteen thirty two}. >> F && N@"law" *Anatomy Act*, 1832
+@quiz
+In the Middle Ages, nobody opened a body. True? >> ? Middle Ages: *no* dissection at all?
+False. It was rare. But they opened some criminals, after death. >> = False: *rare*, not never
+@recap
+Keep three things. Galen opened animals. >> +@"Galen" *Galen* = animals, authority
+Fifteen forty three, the Fabrica. >> + *Vesalius* = Fabrica, 1543
+Burke and Hare, then the law. >> + *Burke and Hare* = Anatomy Act, 1832
