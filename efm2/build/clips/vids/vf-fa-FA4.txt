@@ -1,31 +1,91 @@
 !title: Stop the blood in three steps
 !sub: First Aid · Bleeding
 !ac: #b3372f
+!parts: How bad is it? | The three steps | Press and pack | The tourniquet | The danger after | The pelvis | At the exam
 @open ef/sum/img/fa/bl_cat.jpg
 A big wound on the arm. The blood does not stop. >> T The blood does *not stop*
 Someone shouts. Quick, a tourniquet! >> T "Quick, a *tourniquet*!"
 Is it the right first step? No. >> T TITLE
+@part 1
+Part one. How bad is it?
 @list | First, three questions
 Where is the bleeding? Look under the clothes, and under the back. Blood hides. >> +@"Where" *Where?* | look under the clothes and the back
 Is it an artery, or a vein? >> +@"artery" *Artery* or *vein*?
 How much? If he loses more than twenty five percent, he can go into shock. >> x@"twenty" *How much?* | more than 25 % lost → shock
+@vs Artery, or vein? | drop: Artery | drop;c=#7d1f2b: Vein
+How do you know? An artery. The blood is bright red. It jumps, with the heart. >> L@"bright" *bright* red && L@"jumps" *jumps* with each beat
+A vein. The blood is dark. It runs slowly. >> R@"dark" *dark* red && R@"slowly" *steady*, slow
+@stage | Five litres
+In a body, there are about five litres. >> I b:drop 25,45,1.9 | about *5 L*
+If you lose one quarter, it is dangerous. It is shock. >> t@"quarter" 66,36,60 − *25 %* && t@"shock" 66,58,44 → risk of *shock*
+@part 2
+Part two. The three steps.
 @fig vf-fa-FA4-0 | Three steps, like stairs
 Put your gloves on, and call fifteen. Then step one, press. A clean dressing, and press hard. This is always the first step. >> F && H@"gloves" first: gloves && H@"press" Direct pressure && N@"always" *1. Press*: always first
 Step two, a deep wound. Pressing on the top is not enough. Fill the hole. >> F && H@"two" Wound packing && N@"Fill" *2. Pack* the deep wound
 Step three, only for massive bleeding of an arm or a leg. The tourniquet. It is the last step. >> F && H@"tourniquet" Tourniquet && N@"last" *3. Tourniquet*: the last step
+@part 3
+Part three. Press, and pack.
+@flow | Press well
+How do you press? First, your gloves. >> + hand;c=#5b8fd6: *Gloves* | protect yourself
+Then call fifteen. >> + phone: Call *15* | or ask someone
+A clean dressing. >> + shield;c=#eef2f7: *Dressing* | clean gauze or cloth
+And press hard. Do not look under it every minute. >> + hand;dot=1: *Press* hard | and do not stop
 @fig ef/sum/img/fa/bl_packd.jpg | Fill it to the bottom
 Push the gauze to the bottom, until the wound is full. Then press on it. >> F && N@"bottom" Gauze to the *bottom*, then press
 If you only cover the top, it still bleeds inside. >> F && N@"cover" Only on top = it *bleeds inside*
+@list | A special gauze
+There is also a special gauze. It helps the blood to clot. Use it to pack. >> y *Hemostatic* gauze | it helps the blood to clot, with packing
+And at the exam, indirect pressure is not in the answer. >> x *Indirect* pressure | not in the official key
+@part 4
+Part four. The tourniquet.
 @fig vf-fa-FA4-1 | A tourniquet that works
 Where? Just above the wound. Never below it. Never on a joint. >> F && H@"above" As close ABOVE && H@"joint" elbow && N@"above" *Above* the wound, never on a joint
 With what? A wide, flat band. Seven to ten centimeters. Never a wire. >> F && H@"wide" Wide, flat && N@"wide" *Wide* band: 7.5–10 cm
 Turn the stick until the blood stops. Then fix it, and write the time. >> F && H@"stick" Stick && H@"time" T = 14:05;write the time && N@"time" Write the *time*
+@fig ef/sum/img/fa/bl_imp2.jpg | You have no tourniquet?
+You have no tourniquet? Make one. A belt, or a piece of cloth. Wrap it, and tie it. >> F && N@"belt" A *belt*, a cloth: wrap and tie
+Put a stick on the knot. Tie again. >> F && N@"stick" A *stick* on the knot, tie again
+Turn, until the blood stops. Then fix the stick. >> F && N@"Turn" *Turn* until the blood stops && N@"fix" *Fix* the stick, write the time
+@list | Two brands to know
+Two names are on the slides. {CAT|cat}, and {SOFT|soft}. >> + *CAT*, *SOFT* | ready-made, from the army
 @big | Why is it the last step?
 Below the band, the muscle has no oxygen. When the blood comes back, it brings potassium and acid. >> T@"muscle" No oxygen in the muscle… && T@"potassium" *Potassium* and *acid* come back | risk for the heart and the kidney
+@part 5
+Part five. The danger after.
+@stage | What comes back?
+The leg has no oxygen. Bad things collect. >> I l:leg 14,45,1.2 | *no oxygen*
+You open the band. Everything goes to the body. Potassium, for the heart. >> I h:heart;f=1 60,20,.95 && A@"Potassium" l h && t@"Potassium" 82,20,32 *potassium* ↑
+Acid, for the blood. >> I d:drop 60,49,.8 && A l d && t 82,49,32 *acid* blood
+And myoglobin, for the kidney. >> I k:kidney 60,78,.95 && A l k && t 82,78,32 *kidney* failure
+@flow | Far from the hospital
+You are far, more than one hour from care. At sixty minutes, open it, very slowly. >> + clock: *60 minutes* | open very slowly
+Keep pressing on the wound. >> + hand;dot=1: Keep *pressing* | on the wound
+It bleeds again? Close it. >> + drop: Bleeds? *Close* it | tighten again
+It does not bleed? Leave it there, but loose. >> + ok: Dry? Leave it *loose* | ready, just in case
+@part 6
+Part six. The pelvis.
+@fig ef/sum/img/fa/bl_sling2.jpg | Close the ring
+A broken pelvis bleeds inside. You cannot press on it. So close the ring. >> F && N@"inside" It bleeds *inside* && N@"close" *Close* the ring
+Empty the pockets, and take off the belt. >> F && N@"pockets" *Empty* pockets, no belt
+Put a sheet around the hips, on the greater trochanters. Cross it, pull hard, and tie it. >> F && N@"trochanters" On the *greater trochanters* && N@"Cross" *Cross*, pull, tie
 @quiz
 A deep wound in the thigh. You press, and it still bleeds. The next step? >> ? A deep wound still bleeds under your hand. *Next step?*
 Pack the wound. Then, if it is not enough, the tourniquet. >> = *Pack* it. Then the tourniquet, if needed
-@recap
-Keep three things. Press first. Always. >> +@"Press" *Press* first, always
-Then pack, then the tourniquet. >> + *Pack*, then *tourniquet*
-Above the wound, not on a joint, and write the time. >> + *Above* the wound, no joint, write the *time*
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The first technique is direct pressure. >> ? The first technique is *direct pressure*
+True. For every wound. >> v True: for *every* external bleeding
+The tourniquet goes below the wound. >> ? The tourniquet goes *below* the wound
+False. Above, and never on a joint. >> f False: *above*, never on a joint
+A thin wire is a good tourniquet. >> ? A thin *wire* is a good tourniquet
+False. A wide band. >> f False: a *wide* band, 7.5–10 cm
+After a tourniquet, potassium can go up. >> ? After a tourniquet, *potassium* can go up
+True. With acid, and kidney failure. >> v True: and acidosis, *kidney failure*
+@recap | Keep five things
+Keep five things. Look for hidden blood. More than twenty five per cent, shock. >> +@"hidden" *Hidden* blood; more than *25 %* → shock
+Press first. Always. >> + *Press* first, always
+Then pack, then the tourniquet. >> + Then *pack*, then *tourniquet*
+Wide, above the wound, not on a joint, with the time. >> + *Wide*, *above*, no joint, write the *time*
+And a broken pelvis. A sheet around the hips. >> + Pelvis: a *sheet* on the trochanters

@@ -1,10 +1,13 @@
 !title: Trauma: the blood and the neck
 !sub: First Aid · Primary survey
 !ac: #8a4b14
+!parts: Five letters, plus three | Feel the pulse | Hidden blood | The neck | The whole spine | The helmet | At the exam
 @open ef/sum/img/fa/tr_board2.jpg
 A motorbike hits a wall. The rider is on the ground, with his helmet on. >> T On the ground, with his *helmet* on
 He says, I am fine. Two things can still kill him. >> T "I am fine." *Two things* can still kill him.
 Blood that you cannot see. And his neck. >> T TITLE
+@part 1
+Part one. Five letters, plus three.
 @list | A B C D E, with three additions
 The letters are the same. But in trauma, you add three things.
 A. The airway, and you protect the neck. >> +@"airway" *A* · Airway | + protect the *neck*
@@ -12,25 +15,80 @@ B. The breathing. >> + *B* · Breathing
 C. The circulation, and you stop the bleeding. >> +@"circulation" *C* · Circulation | + stop the *bleeding*
 D. The brain. >> + *D* · Disability
 E. Undress him completely, but keep him warm. >> +@"Undress" *E* · Exposure | undress, but keep *warm*
+@list num | Why this order?
+Why this order? No air kills in minutes. So A is first. >> + *A* first | no air kills in minutes
+Blood kills in a few more minutes. >> + Then *B* and *C* | then the air, then the blood
+You find a problem, you fix it, then you go on. >> y *Fix* it, then go on | never skip a letter
+@part 2
+Part two. Feel the pulse.
 @fig vf-fa-FA7-0 mask=0.009,0.879,0.299,0.961 | Your fingers measure the pressure
 No machine? Feel the pulse. At the wrist, the pressure is at least eighty. >> F && H@"wrist" Radial && N@"wrist" Radial: *80*
 In the groin, at least seventy. At the neck, at least sixty. >> F && H@"groin" Femoral && H@"neck" Carotid && N@"groin" Femoral: *70* && N@"neck" Carotid: *60*
 So if you feel only the neck, the pressure is very low. >> F && N@"only" Only the neck? *Very low*
+@list | And look at the skin
+And look at the skin. Pale, cold, wet? The blood leaves the skin. >> x *Pale*, cold skin | the blood is missing
+Feel at the wrist first, then in the groin, then at the neck. >> + *Wrist, groin, neck* | 80, 70, 60
+@part 3
+Part three. The hidden blood.
 @fig vf-fa-FA7-0 c=.3,0,1,1 mask=0.009,0.879,0.299,0.961 | Where does the blood hide?
 Blood can go to five places. The chest. The belly. Behind the belly. The thigh. >> F && H@"chest" 1 chest && H@"belly" 2 abdomen && H@"Behind" 3 retroperitoneum && H@"thigh" 4 thigh && N@"five" *5 places*
 And the floor. Only this one, you can see. >> F && H@"floor" 5 external && N@"floor" You only see the *floor*
+@part 4
+Part four. The neck.
+@stage | A stack of plates
+The spine is a stack of plates. The cord is inside, like a wire. >> I v:vertebra 20,40,1.4 | the *plates* && I c:cord 50,40,1.4 | the *cord* inside
+One plate is broken. If nobody moves it, the wire is safe. >> I s:shield;s=ok 82,40,1.2 | do not *move* it
+If you bend the neck, you can cut the wire. >> X s && I n:no 82,40,1.2 | bend = *cut*
 @fig ef/sum/img/fa/tr_inline.jpg | Think of the neck
 A fall from high, a crush, a road or a sport accident. Think of the neck. >> F && N@"fall" Fall, crush, road, sport → *neck*
 If he is awake, he keeps his neck still, alone. If not, kneel behind him, and hold his head in line. >> F && N@"awake" Awake: he keeps it *still* && N@"kneel" Not awake: *hold the head* in line
 And never force someone who resists. >> F && N@"force" *Never force* him
+@table w=.32 | How do we keep it still? | Tool | How
+To keep it still. First, your hands. >> + *Hands* | on the head, or on the shoulders
+Then a collar. >> + *Collar* | front first, or back first
+@fig ef/sum/img/fa/tr_horse.jpg | No collar?
+No collar? Roll a towel, or a blanket. Put it around the neck, and keep your hands on the head. >> F && N@"towel" A *towel* or a blanket, rolled && N@"hands" The hands stay on the *head*
+@part 5
+Part five. The whole spine.
+@fig ef/sum/img/fa/tr_board2.jpg | One block
+The rest of the spine goes on a long board. >> F && N@"board" A long *board*, with straps
+The head and the body move together, like one block. >> F && N@"together" Head and body = *one block*
+And put something soft under him. It hurts less, and it protects. >> F && N@"soft" Something *soft*: less pain, less damage
+@part 6
+Part six. The helmet.
+@list | Off, or on?
+A motorbike helmet comes off, before the hospital. >> y Take it *off* | it hides the airway, it bends the neck
+Stop, if it gives pain or tingling in the neck. >> x *Pain or tingling* | stop at once
+Or if an object goes through it. >> x An *object* through it | leave it
+And if you are alone, or if you do not know how, wait. >> + *Alone*, or not trained | better to wait
 @fig ef/sum/img/fa/tr_h1.jpg | The helmet comes off
 The helmet hides the airway, and it bends the neck. So it must come off. But you need two people. >> F && N@"two" *Two* people
 One holds the neck, from below. The other pulls the helmet, open, over the ears, and then over the nose. >> F && N@"holds" One *holds the neck* && N@"pulls" One *pulls*, over the ears, then the nose
 Pain, or tingling? Stop at once. >> F && N@"Pain" Pain or tingling → *stop*
+@flow | Step by step
+Step by step. The first one holds the helmet, and the head. >> + hand: *A* holds | helmet + jaw
+The second one opens the strap. >> + scalpel: *B* opens | the strap
+Now the second one holds the neck, from below. >> + hand;dot=1: *B* holds | jaw + back of the head
+The first one pulls the helmet off. Glasses first. >> + person: *A* pulls | glasses, ears, nose
+@fig ef/sum/img/fa/tr_h3.jpg | The neck is never free
+Look at the hand under the neck. Someone always holds it. >> F && N@"always" The neck is *always* held
 @quiz
 You feel the pulse at the neck, but not at the wrist, and not in the groin. What is the pressure? >> ? Carotid pulse *only*. What is the systolic pressure?
 Between sixty and seventy. He is in danger. >> = Between *60 and 70*: danger
-@recap
-Keep three things. Wrist eighty, groin seventy, neck sixty. >> +@"Wrist" Radial *80*, femoral *70*, carotid *60*
+@part 7
+Last part. At the exam.
+@tf | True or false?
+If you feel the wrist, the pressure is at least eighty. >> ? Radial pulse = at least *80 mmHg*
+True. Groin seventy, neck sixty. >> v True: femoral *70*, carotid *60*
+You must force him to lie down flat. >> ? You must *force* him to lie flat
+False. Never force. It can make it worse. >> f False: *never force*, it can make it worse
+E means expose, and keep warm. >> ? *E*: undress completely, and keep warm
+True. The cold is a danger too. >> v True: *hypothermia* is a danger too
+One person can take the helmet off. >> ? *One* person takes the helmet off
+False. Two. >> f False: *two*, one always holds the neck
+@recap | Keep five things
+Keep five things. A with the neck, C with the bleeding, E with warmth. >> +@"neck" A + *neck*, C + *bleeding*, E + *warmth*
+Wrist eighty, groin seventy, neck sixty. >> + Radial *80*, femoral *70*, carotid *60*
 Chest, belly, behind it, thigh, floor. >> + *Chest, abdomen, retroperitoneum, thigh, floor*
-And protect the neck, with two people for the helmet. >> + Protect the *neck*. Helmet = *2 people*
+A fall, a crush, a road accident. Protect the neck. >> + Fall, crush, road → protect the *neck*
+And the helmet. Two people. >> + Helmet = *2 people*, stop if tingling

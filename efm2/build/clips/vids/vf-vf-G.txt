@@ -1,38 +1,125 @@
 !title: The kidney, and why it stops
 !sub: Vital Functions · Renal function
 !ac: #1f5fa8
+!parts: The filter | The emergency plan | The tubule | Why it stops | How bad is it? | At the bedside | The treatment | At the exam
 @open ef/slides/104TzRt8fByQ/4.webp c=.51,.2,.985,.8
 An old man has diarrhoea for three days. Since yesterday, he does not pass urine. >> T Three days of diarrhoea. *No urine* since yesterday.
 His kidneys are not broken. Not yet. >> T His kidneys are not broken. *Not yet.*
 So why did they stop? >> T TITLE
+@part 1
+Part one. The filter.
+@list num | Four jobs, and three hormones
+The kidney has four jobs. It filters the blood. >> + It *filters* | water and small things pass
+It takes back what is good. >> + It *takes back* | reabsorption
+It adds some waste, and it throws the rest away. >> + It *adds* waste, it *throws* away | secretion, excretion
+And it makes three hormones. Renin, vitamin {D|D,} and {EPO|E P O}, for the blood. >> y Three hormones | *renin*, active *vitamin D*, *erythropoietin*
 @fig vf-vf-G1-0 w | A filter between two taps
 The kidney receives twenty percent of the blood of the heart. The filter is the glomerulus. >> F && H@"glomerulus" glomerulus && N@"twenty" *20 %* of the cardiac output
 It is special. There is one tap before, and one tap after. >> F && H@"before" afferent && H@"after" efferent && N@"tap before" One tap *before*, one tap *after*
 If you squeeze the exit, the pressure inside goes up, and it filters more. >> F && H@"exit" efferent && N@"squeeze" Squeeze the *exit* → more pressure
+@bars mmHg 70 | Who wins at the filter?
+In the filter, four pressures fight. The blood pushes out. Sixty. >> + Blood pushes *out* | 60
+The capsule pushes back. Fifteen. >> + Capsule pushes *back* | 15
+The proteins in the blood pull back. Twenty eight. >> + Proteins pull *back* | 28
+So what is left? Only seventeen. But it is enough. >> + What is *left* | 17
 @big | One hundred eighty litres
 Every day, the filter makes one hundred eighty litres. >> T *180 L* filtered every day
 But you pass only one and a half litres. So the tubule takes back ninety nine percent. >> T Urine: *1 to 1.5 L* | 99 % of the water is taken back
-@fig vf-vf-G3-0 c=.1,.02,.92,.99 | Taking the salt back
-Follow the sodium. The proximal tubule takes sixty five percent. The big worker. >> F && H@"proximal" proximal tubule && H@"sixty" 65 % of Na⁺ && N@"proximal" Proximal: *65 %*
-The loop takes twenty five. Furosemide works here. >> F && H@"loop" loop of Henle && H@"twenty" 25 % of Na⁺ && N@"Furosemide" Loop: 25 %, *furosemide*
-The distal tubule takes five. Thiazides work here. >> F && H@"distal" distal tubule && H@"five" 5 % of Na⁺ && N@"Thiazides" Distal: 5 %, *thiazides*
-The collecting duct takes only three. But here, hormones decide. Aldosterone for sodium, {ADH|A D H} for water. >> F && H@"collecting" collecting duct && H@"three" 3 % of Na⁺ (aldosterone) && H@"for water" ADH → water back && N@"Aldosterone" *Aldosterone* = sodium, *ADH* = water
+@table w=.4 | How do we measure it? | |
+How do we measure the filter? With creatinine. Normal, one hundred twenty to one hundred thirty. >> + Normal *GFR* | 120 (women) – 130 (men) mL/min
+It falls with age. One point per year, after forty. >> + After 40 years | − 1 mL/min *per year*
+When creatinine goes up, the filter goes down. >> + *Creatinine* up | the filter is *down*
+@part 2
+Part two. The emergency plan.
 @fig vf-vf-G2-0 w | When blood is missing
 Our patient lost water. Less blood reaches the kidney, and less salt reaches the sensor. >> F && H@"Less" ↓ renal perfusion
 The granular cells release renin. Then comes angiotensin two. >> F && H@"granular" granular cells && H@"angiotensin" ANGIOTENSIN II && N@"granular" *Granular cells* → renin
 It squeezes the exit tap, so the filter still works. >> F && H@"exit" efferent arteriole && N@"exit" Exit tap squeezed: *filtration kept*
 And it keeps salt and water, to bring the pressure back. >> F && H@"salt" aldosterone && H@"water" thirst + ADH && H@"pressure" blood volume && N@"salt" *Salt and water* kept
-@list | If it is not enough: acute kidney injury
-Ask one question. Where is the problem? Before, inside, or after?
-Before the kidney. Not enough blood arrives. It is the most common. Bleeding, diarrhoea, sepsis. >> +@"Before the" *Prerenal* | 40–55 %, the most common: too little blood
-Inside. The kidney itself is sick. Often, the tubule cells die. Or it is a toxic drug. >> +@"Inside" *Intrinsic* | tubular necrosis, toxic drugs
-After. Something blocks the way out. A big prostate, or stones on both sides. >> +@"After" *Postrenal* | prostate, stones on both sides
+@list | Between eighty, and one hundred eighty
+The kidney protects itself. Between eighty and one hundred eighty, the flow stays the same. >> y Pressure *80 to 180* | flow and GFR stay the same
+Under eighty, it cannot. The filter stops. >> x Under *80* | the filter falls: kidney injury begins
+@vs Who moves the taps? | lock: They close | lock;open=1: They open
+Who closes the taps? Angiotensin two, more on the exit. Adrenaline, endothelin. >> L@"Angiotensin" *angiotensin II* (exit > entry) && L@"Adrenaline" adrenaline, endothelin, ADH
+Who opens them? Prostaglandins, {ANP|A N P}, nitric oxide. >> R@"Prostaglandins" *prostaglandins* && R@"A N P" *ANP*, NO, kinins
+So the drugs against pain, and the {ACE|ace} inhibitors, are dangerous for a dry patient. >> L@"ace" *ACE inhibitor*: exit stays open && R@"pain" *NSAID*: no prostaglandin
+@vs Two situations, one mirror | drop: Not enough volume | drop;c=#3a9dcb: Too much volume
+Not enough volume. Renin, aldosterone, {ADH|A D H}, all go up. You keep salt and water. >> L@"Renin" *renin, aldosterone, ADH* up && L@"keep" *keep* salt and water
+Too much volume. The heart makes {ANP|A N P}. You throw them out. >> R@"heart" *ANP* up (heart) && R@"throw" *lose* salt and water
+@part 3
+Part three. The tubule.
+@fig vf-vf-G3-0 c=.1,.02,.92,.99 | Taking the salt back
+Follow the sodium. The proximal tubule takes sixty five percent. The big worker. >> F && H@"proximal" proximal tubule && H@"sixty" 65 % of Na⁺ && N@"proximal" Proximal: *65 %*
+The loop takes twenty five. Furosemide works here. >> F && H@"loop" loop of Henle && H@"twenty" 25 % of Na⁺ && N@"Furosemide" Loop: 25 %, *furosemide*
+The distal tubule takes five. Thiazides work here. >> F && H@"distal" distal tubule && H@"five" 5 % of Na⁺ && N@"Thiazides" Distal: 5 %, *thiazides*
+The collecting duct takes only three. But here, hormones decide. Aldosterone for sodium, {ADH|A D H} for water. >> F && H@"collecting" collecting duct && H@"three" 3 % of Na⁺ (aldosterone) && H@"for water" ADH → water back && N@"Aldosterone" *Aldosterone* = sodium, *ADH* = water
+@table w=.3 | Who works where? | Segment | The door | The drug
+Remember the doors. The loop has {NKCC2|N K C C two}, for furosemide. >> + *Loop* | NKCC2 | furosemide
+The distal tubule, sodium and chloride. Thiazides. >> + *Distal* | Na⁺/Cl⁻ | thiazides
+The collecting duct, {ENaC|E nack}. Amiloride closes it. >> + *Collecting* | ENaC | amiloride
+@part 4
+Part four. Why it stops.
+@list | Two words first
+Two words first. Oliguria. Less than five hundred millilitres a day. >> + *Oliguria* | less than *500 mL* a day
+Anuria. Less than one hundred. >> + *Anuria* | less than *100 mL* a day
+@flow | Before, inside, after
+So, one question. Where is the problem? Before. No blood arrives. >> + drop: *Before* | prerenal, 40–55 %
+Inside. The kidney is sick. >> + kidney: *Inside* | intrinsic
+Or after. The way out is blocked. >> + bladder: *After* | postrenal
+@list | Before: the kidney is thirsty
+Before. The most common. You lose blood, or water. >> + Real *loss* | bleeding, vomiting, diarrhoea, pancreatitis
+Or the volume is there, but it does not arrive. Heart failure, sepsis, cirrhosis. >> + It does not *arrive* | cardiogenic, septic shock, cirrhosis
+@list | Inside: the kidney is sick
+Inside. The tubule cells die. It is acute tubular necrosis, the first cause. >> + *Tubular necrosis* | no blood for too long, or sepsis
+Drugs. Some antibiotics, the drugs against pain, the contrast for the scanner. >> + *Drugs* | aminoglycosides, NSAIDs, contrast
+Or red pigments. Myoglobin, when a muscle is crushed. >> + *Pigments* | myoglobin, haemoglobin
+Or the small vessels. >> + *Vessels* | vasculitis, malignant hypertension
+@list | After: the drain is blocked
+After. Often, a big prostate. >> + *Bladder neck* | prostate: the most common
+Or stones, but on both sides. >> + Stones, tumour, clots | on *both* sides
+Open the way quickly, and the kidney comes back. >> y *Open* the way | the filter comes back quickly
 @big | The trap
 Prerenal is reversible. Give fluid, and the kidney starts again. But if you wait too long, the tubule dies. Now it is intrinsic. >> T@"reversible" Prerenal: *reversible* | give fluid back && T@"wait" Too long without blood → *necrosis* | prerenal becomes intrinsic
+@part 5
+Part five. How bad is it?
 @list | How bad is it? KDIGO
 Look at creatinine. Stage one, one and a half times the normal, or a small rise of zero point three. >> +@"Stage" Stage *1* | creatinine × 1.5–1.9, or + 0.3 mg/dL
 Stage two, two to three times. >> +@"Stage" Stage *2* | creatinine × 2–2.9
 Stage three, more than three times, or dialysis. >> +@"Stage" Stage *3* | × 3, or > 4 mg/dL, or dialysis
+@table w=.24 | And the urine | Stage | Less than | For
+You can also use the urine. Stage one, six to twelve hours without enough urine. >> + *1* | 0.5 mL/kg/h | 6–12 h
+Stage two, more than twelve hours. >> + *2* | 0.5 mL/kg/h | > 12 h
+Stage three, one day. Or nothing at all, for twelve hours. >> + *3* | 0.3 mL/kg/h | 24 h, or anuria 12 h
+Take the worst of the two. It gives the stage. >> P
+@part 6
+Part six. At the bedside.
+@vs Dry, or wet? | sun: Dry | drop;c=#3a9dcb: Wet
+At the start, the patient feels nothing. So look. Is he dry, or wet? Dry. Fast heart, low pressure when he stands. >> L@"Fast" fast heart && L@"low" pressure falls when he *stands* && L@"stands" dry mouth, sunken eyes
+Wet. The legs swell, and the weight goes up. >> R@"legs" *swollen* legs && R@"weight" weight *up*, little urine
+@list | Questions to ask
+Ask about drugs, contrast, bleeding, and infection. >> + *Drugs, contrast* | NSAIDs, antibiotics, chemotherapy && +@"bleeding" *Bleeding, infection* | trauma, surgery, sepsis
+And look for confusion. The hands that beat like wings. >> + hand: *Confusion*, asterixis | uraemia touches the brain
+@stage | The whole body is sick
+And it is not only the kidney. All the body suffers. >> I k:kidney 50,40,1.4 | the *kidney*
+Water in the lungs. >> I a:lungs;water=1 18,28,.9 | *oedema* && A k a
+The heart loses its rhythm. >> I h:heart;f=1 82,28,.9 | *arrhythmia* && A k h
+The brain sleeps. >> I b:brain 18,74,.9 | *encephalopathy* && A k b
+And the immune system is weak. >> I i:shield 82,74,.9 | *infection*, anaemia && A k i
+@part 7
+Part seven. The treatment.
+@list | No drug repairs the kidney
+No drug repairs the kidney. So treat the cause. >> x No *drug* treats AKI | treat the *cause*
+Before, give fluid. >> + *Before* | fluid
+Inside, stop the toxic drug. >> + *Inside* | stop the drug; immunosuppression if vasculitis
+After, open the way, with a catheter. >> + *After* | Foley catheter, nephrostomy, stent
+@list | And protect it
+Protect the kidney. No contrast, no {NSAIDs|N S A I Ds}. >> x No *nephrotoxic* drug | contrast, NSAIDs, aminoglycosides
+Keep a good pressure. >> y Keep the *pressure* and the volume | food and sugar under control
+Diuretics, only if there is too much water. >> + *Diuretics* | only for overload, never for the kidney itself
+@list | What kills?
+What kills? Water in the lungs. >> + lungs;water=1: *Pulmonary oedema* | too much water
+A high potassium. The heart can stop. >> + heart;f=1: *High K⁺* | phosphate up, *calcium down*
+And acid blood. >> + drop: *Acidosis* | metabolic
 @list | When do you need dialysis?
 Four reasons. Too much water, and diuretics do not work. >> +@"water" Refractory *fluid overload*
 Uraemic pericarditis. >> + Uraemic *pericarditis*
@@ -41,7 +128,20 @@ And a dangerous acid base problem. >> + *Acid–base* disturbance
 @quiz
 One stone blocks one ureter. The other kidney is healthy. Is it acute kidney injury? >> ? One ureter is blocked, the *other kidney* is healthy. AKI?
 No. The other kidney does the work. You need both sides blocked, or only one kidney. >> = *No*: both sides, or a single kidney
-@recap
-Keep three things. Before, inside, after. And before is the most common. >> +@"Before" *Prerenal*, intrinsic, postrenal
-Angiotensin two squeezes the exit, to save the filter. >> + *Angiotensin II* squeezes the *efferent* arteriole
-And little urine alone is not a reason for dialysis. >> + *Oliguria alone* = no dialysis
+@part 8
+Last part. At the exam.
+@tf | True or false?
+Prerenal is the most common cause. >> ? *Prerenal* is the most common cause
+True. Forty to fifty five per cent. >> v True: *40–55 %*, and reversible
+Little urine alone means dialysis. >> ? *Oliguria alone* = dialysis
+False. Look for water, pericarditis, potassium, or acid. >> f False: water, *pericarditis*, K⁺, acid
+In kidney injury, calcium goes up. >> ? In kidney injury, *calcium* goes up
+False. Potassium and phosphate go up. Calcium goes down. >> f False: K⁺ and phosphate up, *calcium down*
+The collecting duct takes most of the sodium. >> ? The *collecting duct* takes most of the sodium
+False. Only three per cent. But hormones decide there. >> f False: only 3 %. The *proximal* takes 65 %
+@recap | Keep five things
+Keep five things. Two taps. Angiotensin two squeezes the exit. >> +@"Two" *Angiotensin II* squeezes the *exit* (efferent)
+Sixty five, twenty five, five, three. >> + Sodium: *65, 25, 5, 3 %*
+Before, inside, after. And before can become inside. >> + *Prerenal → intrinsic* if you wait
+Creatinine, one and a half, two, three. >> + KDIGO: creatinine *× 1.5, × 2, × 3*
+Dialysis. Fluid, pericardium, salts, acid. >> + Dialysis: *fluid, pericardium, salts, acid*

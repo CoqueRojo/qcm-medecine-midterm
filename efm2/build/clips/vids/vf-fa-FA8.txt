@@ -1,34 +1,90 @@
 !title: Broken, cut, burned
 !sub: First Aid · Limbs and burns
 !ac: #8a4b14
+!parts: A broken bone | A sprain | A cut finger | A burn | Special burns | At the exam
 @open ef/sum/img/fa/tr_lower.jpg
 A broken leg. A cut finger. A burned hand. >> T Broken. Cut. *Burned.*
 Three accidents, and three classic mistakes. >> T Three accidents, three *mistakes*
 Let's not make them. >> T TITLE
+@part 1
+Part one. A broken bone.
 @fig vf-fa-FA8-0 | Broken: hold two joints
 A splint on the broken bone only does not work. The bone still moves. >> F && H@"broken" Fracture
 You must hold the joint above, and the joint below. >> F && H@"above" Joint ABOVE && H@"below" Joint BELOW && N@"above" Joint *above* + joint *below*
 And check the foot. The pulse, the movement, the feeling. Before, and after. >> F && H@"foot" Check the foot && N@"pulse" Pulse, movement, feeling: *before and after*
+@list num | Six steps
+Six steps. Take off the clothes, and look. >> + *Look* | take off the clothes
+Check the pulse, the movement, the feeling. >> + *Check* | pulse, movement, feeling
+Cover an open wound, with something dry and clean. >> + *Cover* | dry, sterile dressing
+Block the two joints. >> + *Lock* | joint above + joint below
+Cool it, and raise it. >> + *Cool* and raise | less swelling
+And check again. >> + Check *again* | often, and ask about the pain
+@fig ef/sum/img/fa/tr_upper.jpg | For the arm
+For the arm. Something rigid, and then a sling around the neck. >> F && N@"rigid" Something *rigid* && N@"sling" Then a *sling*
+@fig ef/sum/img/fa/tr_lower.jpg | For the leg
+For the leg. A long splint, all along, with something soft. >> F && N@"long" *Long*: all along the leg && N@"soft" With something *soft*
+@fig ef/sum/img/fa/tr_pelvic.jpg | For the pelvis
+For the pelvis. A sheet around the hips, on the greater trochanters. >> F && N@"sheet" A *sheet*, tight && N@"trochanters" On the *greater trochanters*
+@part 2
+Part two. A sprain.
 @list | A sprain: RICE
 For a sprain, four letters. R, rest. >> +@"rest" *R* · Rest
 I, ice. But the exam key says immobilise. Know both. >> +@"ice" *I* · Ice | exam key: *Immobilise*
 C, compression. And E, elevation. >> +@"compression" *C* · Compression && +@"elevation" *E* · Elevation
+@big | Careful with the words
+At the exam, they change the words. {C is|see is} compression. Not cool, not condition. >> T *C* = compression | not cool, not condition
+E is elevation. Not evaluation. >> T *E* = elevation | not evaluation
+@part 3
+Part three. A cut finger.
 @fig ef/sum/img/fa/tr_amput.jpg c=0,0,1,.83 cut | Cut: three bags of care
 First, stop the bleeding of the patient. Then look for the finger. >> F && N@"stop" Stop the *bleeding* first
 Wrap it in a clean, moist dressing. Put it in a closed bag. Then put this bag in ice and water. >> F && N@"moist" *Moist* dressing && N@"closed" *Closed* bag && N@"ice" Bag in *ice and water*
 Never directly on ice, and never frozen. >> F && N@"Never" *Never* directly on ice
+@flow | Three layers
+So, three layers. The finger, in a moist dressing. >> + hand: *Moist* dressing | water or saline
+In a closed bag. So it stays dry. >> + lock: *Closed* bag | no water inside
+And this bag, in ice and water. Cold, but never frozen. >> + snow: *Ice + water* | cold, never frozen
+@part 4
+Part four. A burn.
+@stage | A hot iron
+The skin is like a hot iron. You take the fire away, but it still cooks. >> I f:fire 20,42,1.3 | the *fire* && I h:hand;c=#d9705a 55,42,1.3 | it *still cooks* && A f h
+Only the water stops it. >> I d:drop;c=#3a9dcb 86,42,1.2 | *water* stops it && A d h
 @list | Burned: stop, then cool
 His clothes are on fire? He rolls on the ground, or you use a blanket. >> +@"rolls" Fire: *roll*, or a blanket
 Take off the rings and the watch, now. Soon, the hand will swell. >> + *Rings* and watch off | before it swells
 Then cool water, for about thirty minutes. >> +@"cool" *Cool water*, about *30 minutes*
 But for a big burn, be careful. He can get too cold. >> x@"cold" Big burn: danger of *hypothermia*
+@table w=.36 | When do you cool? | When | What it does
+Before thirty minutes, the water saves the skin. >> + *Early* | it stops the burn
+After thirty minutes, it only helps the pain. >> + After *30 minutes* | only the pain
+A small burn, less than ten per cent, you can cool it longer. >> + *Small* (less than 10 %) | longer, for the pain
+A big one. Too long, and he freezes. >> + *Big* | too long = *hypothermia*
+@part 5
+Part five. Special burns.
 @big | The chemical trap
 An acid on the skin. Do you put a base on it? No! The reaction makes heat. >> T *Never* neutralise a chemical | the reaction makes heat
 Only water. A lot of water, for at least ten minutes. >> T Water, water, water: *10 minutes* or more
+@table w=.34 | Three special burns | Agent | You do
+Three special ones. Hydrofluoric acid. Water, and then a calcium gel. >> + *Hydrofluoric* acid | water, then *calcium gluconate* gel
+The eyes. A lot of clean water. >> + The *eyes* | a lot of the cleanest water
+Phosphorus. In the air, it burns alone. So keep it under water. >> + *Phosphorus* | burns in the air: keep it *wet*
 @quiz
 You start to cool a burn one hour after the accident. What does it do? >> ? You cool a burn *one hour late*. What does it do?
 It only helps the pain. After thirty minutes, it does not save the skin. >> = It only helps the *pain*
-@recap
-Keep three things. A splint holds the joint above, and the joint below. >> +@"splint" Splint = joint *above* + joint *below*
-A cut finger. Moist dressing, bag, ice water. >> + Moist dressing → bag → *ice water*
-A burn. Water for thirty minutes. A chemical, water, and never a neutraliser. >> + Burn: *30 min* of water. Chemical: *never neutralise*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+A splint holds only the broken bone. >> ? A splint holds *only* the broken bone
+False. The joint above, and the joint below. >> f False: joint *above* and joint *below*
+You put the cut finger directly on ice. >> ? The cut finger goes *directly* on ice
+False. In a bag. And never frozen. >> f False: in a *bag*, never frozen
+An acid on the skin. You put a base. >> ? Acid on the skin: put a *base*
+False. Only water, ten minutes or more. >> f False: only *water*, 10 minutes or more
+You take off the rings. >> ? Burned hand: take off the *rings*
+True. Before it swells. >> v True: *before* it swells
+@recap | Keep five things
+Keep five things. A splint. Two joints, and check the foot before and after. >> +@"splint" Splint = *two joints*, check before and after
+A sprain. Rest, ice, compression, elevation. >> + Sprain: *RICE*
+A cut finger. Moist, bag, ice water. >> + *Moist* dressing → *bag* → *ice water*
+A burn. Thirty minutes of cool water. >> + Burn: *30 min* of cool water
+A chemical. Water, and never a neutraliser. >> + Chemical: water, *never neutralise*

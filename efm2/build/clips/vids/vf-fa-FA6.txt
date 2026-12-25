@@ -1,32 +1,88 @@
 !title: Breaths, shock, and children
 !sub: First Aid · CPR and the AED
 !ac: #b3372f
+!parts: Thirty, then two | How to give air | The machine | Shock, or no shock? | Children and babies | At the exam
 @open ef/sum/img/fa/ca_hand.jpg
 You push on the chest. The blood moves. But after a few minutes, there is no more oxygen in it. >> T You push. The blood moves, but it has *no oxygen*.
 And the heart still does not start. >> T And the heart does *not start*
 You need air, and a shock. >> T TITLE
+@part 1
+Part one. Thirty, then two.
 @big | 30, then 2
 Thirty compressions. Then two breaths. And again. >> T *30* compressions, *2* breaths
 One breath is one second. Just enough to see the chest rise. >> T One breath = *1 second* | the chest rises
 You can't, or you don't want to? Then only push, without stopping. >> T No breaths? *Only push*, without stopping
+@flow | One cycle
+One cycle. Thirty pushes. >> + cpr: *30* pushes | hard and fast
+Then open the airway. >> + mouth: *Open* | head tilt, chin lift
+Two breaths. One second each. >> + lungs: *2* breaths | 1 second each
+And you push again. >> + hand;dot=1: *Again* | short pause only
+@part 2
+Part two. How to give air.
+@fig ef/sum/img/fa/ca_mask.jpg | Mouth to mouth
+Mouth to mouth. Close his nose with your fingers. Put your mouth on his mouth, and blow. >> F && N@"nose" *Close* the nose && N@"blow" Mouth on mouth, *blow* 1 second
+@fig ef/sum/img/fa/ca_glove.jpg | No mask? A glove
+You are afraid of a disease? Use a barrier. A mask, or a glove that you cut. >> F && N@"barrier" Use a *barrier* && N@"glove" A mask, or a *glove* cut open
 @fig ef/sum/img/fa/ca_bvm.jpg | How to give air
 Mouth to mouth, with a mask, or with a bag. The bag gives a lot of oxygen. >> F && N@"Mouth" Mouth, mask, or *bag* && N@"lot" The bag gives *a lot of oxygen*
 Pushing is hard work. With two people, change every five cycles. It is about two minutes. >> F && N@"change" 2 people: *change every 5 cycles* (2 min)
+@list | What is not first aid
+A tube in the trachea is not first aid. It is for the hospital team. >> x A *tube* in the trachea | only for trained teams
+@part 3
+Part three. The machine.
+@big | A reset button
+What does the shock do? In fibrillation, every cell works alone. It is chaos. >> T Fibrillation = *chaos* | every cell works alone
+The shock stops them all, at the same time. Then the heart can start again, in order. >> T The shock = a *reset* button | then the heart can start in order
+@flow | Follow the voice
+Four steps. Switch it on, and follow the voice. >> + aed: *On* | follow the voice
+Take off the clothes, and dry the chest. >> + drop;c=#3a9dcb: *Dry* the chest | no clothes
+Put the pads. >> + hand: *Pads* | they do not touch
+Nobody touches him. It decides alone. >> + stop: *Nobody* touches | it decides alone
 @fig vf-fa-FA6-0 | Where do the pads go?
 Here is the machine. The {AED|A E D}. Switch it on, and dry the chest. One pad on the right, under the collarbone. >> F && H@"right" Right pad && N@"right" *Right*: under the collarbone
 One pad on the left, under the armpit. They must not touch. >> F && H@"left" Left pad && H@"touch" pads must && N@"left" *Left*: under the armpit && N@"touch" They must *not touch*
+@part 4
+Part four. Shock, or no shock?
 @fig vf-fa-FA6-1 | Shock, or no shock?
 Now nobody touches him. The machine reads the heart. >> F && H@"nobody" AED analyses && N@"nobody" *Nobody* touches
 The heart shakes, or runs without a pulse. {VF|Ventricular fibrillation}, or {pulseless VT|pulseless ventricular tachycardia}. It gives one shock. >> F && H@"shakes" SHOCKABLE && H@"fibrillation" VF && H@"tachycardia" pVT && N@"shock" *VF, pulseless VT*: shock
 A flat line, or {PEA|P E A}. No shock. It is useless. >> F && H@"flat" Asystole && H@"P E A" PEA && H@"No shock" NON-SHOCKABLE && N@"flat" *Asystole, PEA*: no shock
 In both cases, push again, at once, for two minutes. >> F && H@"push" 1 shock;no shock: CPR && N@"push" Then *CPR for 2 min*
+@stage | Learn the four lines
+Learn the four lines. Fibrillation. It shakes, without any order. Shock. >> I a:ecg;k=vf 27,20,1.15 | *VF*: shock
+Tachycardia. Very fast, and large. But no pulse. Shock. >> I b:ecg;k=vt 73,20,1.15 | *VT* without a pulse: shock
+Flat. No shock. There is nothing to reset. >> I c:ecg;k=flat 27,65,1.15 | *Asystole*: no shock
+{PEA|P E A}. The line looks normal, but there is no pulse. No shock. >> I d:ecg;k=n 73,65,1.15 | *PEA*: looks normal, no pulse, no shock
+@list | "No shock advised"
+The machine says, no shock. What do you do? Push again, for two minutes. >> y *CPR* for 2 minutes | this is slide 27
+Do not switch it off. >> x Do not *switch off* | it looks again every 2 minutes
+But careful. In one old exam, the official answer was, check the breathing. >> + Old exam key: *check breathing* | January 2023, question 17
+@part 5
+Part five. Children, and babies.
 @fig ef/sum/img/fa/ca_ped1.jpg | A child, a baby
 For children, the same steps, with smaller hands. One hand for a child. >> F && N@"One" Child: *one hand*
 Two fingers, or two thumbs, for a baby. And your mouth covers the mouth and the nose. >> F && N@"fingers" Baby: *2 fingers* or 2 thumbs && N@"nose" Breaths: mouth *and nose*
+@table w=.24 | Side by side | | Baby | Child
+Side by side. The hands. >> + *Hands* | 2 fingers or 2 thumbs | 1 hand
+The breath. For the baby, small, and the head stays straight. >> + *Breath* | mouth *and nose*, head straight | mouth, head tilt
+The depth. One third of the chest. >> + *Depth* | 1/3, about 4 cm | 1/3, about 5 cm
 @quiz
 The line is flat. Do you give a shock? >> ? Asystole, a flat line. *Shock?*
 No. Push for two minutes, then the machine looks again. >> = *No*: CPR for 2 min, then a new analysis
-@recap
-Keep three things. Thirty, two. >> +@"Thirty" *30 : 2*, change every 2 minutes
-Shock only {VF|ventricular fibrillation} and {pulseless VT|pulseless ventricular tachycardia}. >> + Shock = *VF* and *pulseless VT* only
+@part 6
+Last part. At the exam.
+@tf | True or false?
+Thirty pushes, two breaths. >> ? *30* pushes, then *2* breaths
+True. One second each. >> v True: *1 second* each
+Asystole needs a shock. >> ? *Asystole* needs a shock
+False. Only {VF|ventricular fibrillation}, and {VT|tachycardia} without a pulse. >> f False: only *VF* and *pulseless VT*
+The two pads must touch. >> ? The two pads must *touch*
+False. The shock becomes weak. >> f False: the shock becomes *weak*
+You change after five cycles. >> ? Two people: change every *5 cycles*
+True. About two minutes. >> v True: about *2 minutes*
+@recap | Keep five things
+Keep five things. Thirty, two. >> +@"Thirty" *30 : 2*, one second per breath
+Change every two minutes. >> + *Change* every 2 minutes
+Pads. Right collarbone, left armpit, dry chest. >> + Pads: *right collarbone, left armpit*, dry
+Shock only fibrillation, and tachycardia without a pulse. >> + Shock = *VF* and *pulseless VT* only
 After the machine, always push again. >> + After the AED: *CPR 2 minutes*, always

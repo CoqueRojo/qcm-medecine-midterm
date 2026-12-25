@@ -1,43 +1,116 @@
 !title: Same oxygen, three problems
 !sub: Vital Functions · Respiratory function
 !ac: #0f7285
+!parts: The chain | Air comes in | How much is useful? | Into the blood | The transport | The driver | The tools | Obstruction or restriction | At the exam
 @open ef/slides/1WOVklv20O0y/54.webp c=.012,.27,.383,.7 bk=#000
 Three patients arrive tonight. They all show the same number. Eighty five percent. >> T Three patients. One number: *85 %*
 A young man took opioids. A young woman has asthma. An older man has pneumonia. >> T Opioids. Asthma. Pneumonia.
 Is it the same problem? No. Let's find out why. >> T TITLE
+@part 1
+Part one. The chain.
 @list | Breathing is a chain of four links
 First, the brain and the muscles. They pump the air. >> + *Brain* and *muscles* | the pump
 Then the airways. They carry the air. >> + *Airways* | the pipes
 Then the alveoli. Here oxygen goes into the blood. >> + *Alveoli* | the exchange
 And the blood. It carries oxygen to the cells. >> + *Blood* | the transport
+@part 2
+Part two. The air comes in.
 @fig vf-vf-C2-0 c=.49,0,1,.79 | How air gets in
 Air always goes from high pressure to low pressure. >> F && N Air goes from *high* to *low* pressure
 The diaphragm pulls. Around the lung, the pressure falls from minus five to minus eight. In the alveoli, it becomes minus one. So the air comes in. >> F && H@"five" Ppl = −5 && H@"eight" Ppl = −8 && H@"minus one" Palv = −1 && N@"diaphragm" Diaphragm pulls: *−5 → −8* && N@"alveoli" Alveoli: *−1*, air comes in
 Breathing out at rest is free. The lung goes back alone, like a balloon. >> F && N@"free" Breathing out at rest: *passive*
+@table w=.3 | How easy is it to stretch? | Lung | What happens
+How easy is it to stretch the lung? This is the compliance. A stiff lung, like in fibrosis. Hard to fill. >> + *Stiff* (fibrosis) | hard to *fill*, small fast breaths
+A soft lung, like in emphysema. Easy to fill, but it does not empty. >> + *Too soft* (emphysema) | easy to fill, bad to *empty*
+And surfactant. It is a soap that keeps the alveoli open. The premature baby has none. >> + *Surfactant* | a soap that keeps the alveoli *open*
 @big | A small pipe is a big problem
 In asthma, the pipe gets narrow. If the radius is divided by two, the resistance is multiplied by sixteen. Not two. Sixteen. >> T@"radius" Radius *÷ 2* && T@"multiplied" Resistance *× 16* | Poiseuille: R ∝ 1 / r⁴
+@list | Who changes the pipe?
+Two nerves change the pipe. The vagus closes it. >> x *Vagus* (M3) | it *closes* the pipe
+Adrenaline opens it, with the beta two receptors. >> y *Adrenaline* (β2) | it *opens*
+So, in asthma, we copy the second, with salbutamol. >> + pill: *Salbutamol* | copies the second
+@part 3
+Part three. How much air is useful?
 @big | Not all the air is useful
 You breathe five hundred millilitres. But one hundred fifty stay in the pipes. This is the dead space. >> T *500 mL* in, *150 mL* stay in the pipes | the dead space
 So thirty small breaths look like a lot. But almost nothing reaches the alveoli. >> T Fast and shallow = *little* air in the alveoli
+@table w=.34 | Learn these numbers | | Oxygen | CO₂
+Four numbers. In the arteries, oxygen one hundred, carbon dioxide forty. >> + *Arteries* | *100* | *40*
+In the veins, forty, and forty six. >> + *Veins* | *40* | *46*
+If you breathe half as much, carbon dioxide doubles. Eighty. >> + Breathe *half* as much | low | *80*, acid
+If you breathe twice as much, it falls. Twenty. Like in a panic attack. >> + Breathe *double* | a little up | *20*, alkaline
+@part 4
+Part four. Into the blood.
+@list | To cross the wall
+To cross the wall, oxygen needs three things. A large surface. >> + *Large* surface | small in emphysema
+A thin wall. >> + *Thin* wall | thick in fibrosis: low oxygen on *effort*
+And a difference of pressure. >> + A *difference* of pressure | small at altitude
+Carbon dioxide crosses twenty times more easily. So oxygen falls first. >> y CO₂ crosses *20 times* more easily | so oxygen falls first
 @fig vf-vf-C5-0 | Air and blood must meet
 When you stand, the base of the lung gets more air, and even more blood. So the ratio is low at the base, and high at the top. >> F && H@"low at" 0.6 && H@"high at" ≈3 && N@"base of" Base: more air, *even more blood* && N@"ratio" V/Q: *base 0.6*, *apex 3*
 Blood without air is a shunt. Like pneumonia. Oxygen helps very little. >> F && N@"shunt" Blood without air = *shunt* (pneumonia)
 Air without blood is dead space. Like a clot in the lung. >> F && N@"dead" Air without blood = *dead space* (embolism)
+@part 5
+Part five. The transport.
 @fig vf-vf-C6-0 c=.22,0,.82,.83 | Who gives the oxygen away?
 Oxygen rides on hemoglobin. In a hot, acid muscle, the curve goes right. Hemoglobin gives more oxygen. >> F && H@"right" Right → && N@"right" Heat, acid, CO₂: curve *right*, more O₂ given
 With carbon monoxide, the curve goes left. Hemoglobin keeps it. And the finger machine lies. It shows a normal number. >> F && H@"left" ←Left && N@"left" Carbon monoxide: *left*, and SpO₂ is *falsely normal*
+@table w=.3 | How does CO₂ go back? | Form | Share
+And carbon dioxide? Seventy per cent becomes bicarbonate. >> + *Bicarbonate* | *70 %*
+Twenty per cent rides on the proteins. >> + On *proteins* | *20 %*
+And ten per cent is free. >> + *Dissolved* | *10 %*
+@vs Two words, two problems | lungs: Hypoxaemia | rbc: Hypoxia
+Two words that the exam loves to mix. Hypoxaemia. Low oxygen in the blood. >> L@"blood" low oxygen in the *blood*
+Hypoxia. Low oxygen in the cells. The lungs can be perfect, like in anaemia. >> R@"cells" low oxygen in the *cells* && R@"anaemia" *anaemia*, CO, shock: PaO₂ normal
+@part 6
+Part six. The driver.
+@flow | Who drives the breath?
+Who drives? Sensors measure carbon dioxide, acid, and oxygen. >> + magnifier: Sensors | *CO₂* first, then acid, oxygen
+The brainstem decides. >> + brain: Brainstem | *medulla*, pons
+The diaphragm pulls. Its nerve comes from {C3|C three}, four, and five. >> + lungs: Diaphragm | phrenic, *C3–C5*
+@table w=.3 | When the driver is strange | Breathing | Think of
+Deep and fast. The blood is acid. It is Kussmaul. >> + *Kussmaul* | deep, fast: *acid* blood (diabetes)
+It grows, it falls, it stops. It is Cheyne Stokes. >> + *Cheyne–Stokes* | grows, falls, *stops*: heart failure, stroke
+And very slow. Think of opioids. >> + Very *slow* | *opioids* → naloxone
+@part 7
+Part seven. The tools.
+@table w=.3 | Three tools | Tool | What it says
+The finger machine. Oxygen, but nothing about carbon dioxide. >> + *SpO₂* | oxygen only, *nothing* about CO₂
+Capnography. The ventilation. >> + *ETCO₂* | the *ventilation*, 35–45
+And the blood gas says both, with the {pH|P H}. >> + *Blood gas* | *both*, and the pH
+@list | Spirometry cannot see everything
+You blow in a machine. It measures what goes in and out. >> y Tidal volume, *vital capacity* | the air that moves
+But it cannot see the air that stays. >> x *RV, FRC, TLC* | the air that *stays*: not seen
 @list | The question that finds the cause
 Now the detective tool. How much oxygen should be in the alveoli? In room air, about one hundred. >> +@"should" *Alveoli* | 150 − PaCO₂ ÷ 0.8 = 100 mmHg
 How much is really in the artery? Take the difference. It is the {A–a|A, A} gradient. >> +@"artery" *Artery* | alveoli − artery = A–a gradient
 Normal gradient? The lung is healthy. The patient does not breathe enough. >> y@"Normal" *Normal* gradient | too little breathing, or altitude
 High gradient? The lung is sick. >> x@"High" *High* gradient | the lung itself is sick
+@part 8
+Part eight. Obstruction, or restriction.
 @vs Obstruction or restriction | Obstruction | Restriction
 Two families of lung disease. Obstruction. The air cannot get out. The first second of the breath is low, compared to the total. The air is trapped. >> L@"cannot" air cannot get *out* && L@"first" *low* FEV₁/FVC && L@"trapped" asthma, COPD: trapped air
 Restriction. The lung is small. The total capacity is low, but the ratio is normal. >> R@"small" the lung is *small* && R@"total" *low* TLC && R@"ratio" *normal* FEV₁/FVC
 @quiz
 Back to our patients. Who has a normal gradient? >> ? Opioids, asthma, pneumonia. Who has a *normal* A–a gradient?
 The young man with opioids. His lungs are healthy, but his brain forgets to breathe. He needs air, and naloxone. >> = *Opioids*: healthy lungs, sleepy brain → naloxone
-@recap
-Keep three things. Four links. Pump, pipes, alveoli, blood. Find the broken one. >> +@"Four" *Pump, pipes, alveoli, blood*: find the broken one
+@list | The first hour
+In the first hour. Airway, breathing, circulation. >> + *A B C* | airway, breathing, circulation
+Oxygen, to a target. Ninety two to ninety six. >> + *Oxygen* | target *92–96 %*
+But in {COPD|C O P D}, only eighty eight to ninety two. >> x *COPD* | only *88–92 %*
+And treat the cause. >> y Treat the *cause* | bronchodilator, antibiotic, naloxone…
+@part 9
+Last part. At the exam.
+@tf | True or false?
+The base of the lung receives more blood than the top. >> ? The *base* of the lung receives more blood than the top
+True. And more air too. >> v True: and more air too
+A lung embolism is a shunt. >> ? A lung *embolism*: blood without air
+False. Air without blood. It is dead space. >> f False: air *without blood*, dead space
+Acid blood moves the curve to the right. >> ? *Acid* blood moves the hemoglobin curve to the right
+True. More oxygen for the cells. >> v True: more oxygen for the cells
+@recap | Keep five things
+Keep five things. Four links. Pump, pipes, alveoli, blood. Find the broken one. >> +@"Four" *Pump, pipes, alveoli, blood*: find the broken one
+Half the radius, sixteen times the resistance. >> + Radius *÷ 2* = resistance *× 16*
 Normal gradient, the patient does not breathe enough. High gradient, the lung is sick. >> + *Normal* A–a = hypoventilation; *high* = sick lung
-And in asthma, when carbon dioxide becomes normal, the patient is tired. It is a danger sign. >> + Asthma with a *normal PaCO₂* = danger
+Obstruction, low ratio. Restriction, small lung. >> + *Obstruction*: low ratio · *restriction*: low TLC
+And in asthma, when carbon dioxide becomes normal, it is a danger sign. >> + Asthma with a *normal PaCO₂* = danger

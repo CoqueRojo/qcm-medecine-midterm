@@ -1,10 +1,18 @@
 !title: The pressure inside the skull
 !sub: Vital Functions · Neural function
 !ac: #5b4bb3
+!parts: The closed jar | The barrier | The blood of the brain | The swellings | The signs | The treatment | At the exam
 @open ef/slides/1daE7SixAIHT/4.webp c=.04,.19,.535,.9 bk=#000
 A baby falls from a bed. The baby does not wake up. >> T A baby falls from a bed, and does *not wake up*
 The head looks normal. No bruise, nothing. But look at the scan. >> T The head looks *normal*. Look at the scan.
 What is the pressure inside the skull? >> T TITLE
+@part 1
+Part one. The closed jar.
+@table w=.3 | Three things in a hard box | Content | How much
+The skull is a hard box. It cannot stretch. First, the brain. It takes almost all the place. >> + *Brain* | 1200–1600 mL, *87 %*
+Then the blood. >> + *Blood* | 100–150 mL
+And the {CSF|C S F}. >> + *CSF* | 100–150 mL
+The pressure is five to fifteen. From twenty, it is too high. >> + *Pressure* (ICP) | normal *5–15* mmHg, high from *20*
 @draw jar | The skull is a closed jar
 The skull is a hard box. It holds three things. The brain, the blood, and the {CSF|C S F}. The pressure is five to fifteen. >> 1
 Now something grows. A clot, or a tumour. The {CSF|C S F} leaves first, to the spine. Then the blood of the veins. The pressure stays normal. >> 2
@@ -13,6 +21,23 @@ But when there is no more room, one more drop is too much. The pressure goes up 
 First, flat. The jar makes room. The patient looks fine. >> F && O .325,.66,.05,.05 && N *Flat*: the jar makes room
 Then the knee. The pressure is still normal, but there is no reserve. >> F && O .575,.655,.05,.05 && N The *knee*: normal, but no reserve
 After the knee, it goes straight up. >> F && O .885,.24,.06,.08 && N Then it goes *up*. So a normal ICP can lie.
+@list | Not every rise is a disease
+Your pressure also jumps for a moment, every day. You move, you cough, you push. You have pain, or fever. >> y *Cough*, movement, straining, pain, fever | short, *normal*
+But a low blood pressure does not raise it. This trap came three times. >> x Low blood pressure | it does *not* raise the ICP
+@part 2
+Part two. The river, and the barrier.
+@flow | The river
+The {CSF|C S F} is a river. It is made by the choroid plexus. >> + drop;c=#3a9dcb: Choroid plexus | *500 mL* a day
+It crosses the ventricles. >> + brain: Ventricles | Monro, aqueduct, 4th
+It goes around the brain. >> + shield: Around the brain | only *150 mL* present
+And the granulations take it back to the blood. >> + drop: Granulations | they *absorb*, they do not make
+@list | The guard at the door
+Between the blood and the brain, there is a guard. The blood brain barrier. It lets the sugar in. >> + sugar: *Glucose* | it enters, the food of the neuron
+It controls the salts, with a pump. >> + pump: *Na⁺ / K⁺* | controlled by a pump
+It stops the toxins. >> + shield: *Toxins* | stopped
+And if the guard is broken, water enters, and the brain swells. >> x The barrier is *broken* | the brain swells
+@part 3
+Part three. The blood of the brain.
 @big | Why is it dangerous?
 Blood must enter the skull, against this pressure. So we do one subtraction. >> T One subtraction
 The pressure that feeds the brain is the mean arterial pressure, minus the pressure in the skull. >> T *CPP = MAP − ICP* | what feeds the brain = blood pressure − skull pressure
@@ -20,22 +45,63 @@ The pressure that feeds the brain is the mean arterial pressure, minus the press
 Between sixty and one hundred sixty, the small arteries keep the flow the same. >> F && H Autoregulatory range;60;160 && N@"sixty" From *60 to 160*: the same flow
 Below sixty, not enough blood. The brain dies. >> F && O .24,.55,.07,.24 && N Below 60: *ischaemia*
 And carbon dioxide opens the vessels. More blood comes in, so the pressure goes up. >> F && N@"dioxide" *CO₂ up* → vessels open → ICP up
+@table w=.24 | Three patients, one subtraction | Blood pressure | ICP | CPP
+Now you calculate. The mean pressure of one twenty over eighty is ninety three. The skull, ten. The brain receives eighty three. Good. >> + 120/80 (mean *93*) | 10 | *83*: good
+The same blood pressure, but the skull is at thirty five. Fifty eight. It is at the limit. >> + 120/80 (mean *93*) | 35 | *58*: at the limit
+And now the blood pressure falls too. Twenty eight. This brain is dying. >> + 90/50 (mean *63*) | 35 | *28*: dying
+So protect the blood pressure first. >> + First | protect the *blood pressure* | normal 60–160
+@part 4
+Part four. The swellings.
 @vs Two swellings | The vessel leaks | The cell swells
 Two swellings to know. In a tumour, the wall of the vessel leaks. Water goes between the cells. This is vasogenic. >> L@"tumour" *Tumour*, infection && L@"between" water *between* the cells && L@"vasogenic" *VASOGENIC*: steroids help
 In a stroke, the pump of the cell stops. Water goes inside the cells. This is cytotoxic. >> R@"stroke" *Stroke*, liver failure && R@"inside" water *inside* the cells && R@"cytotoxic" *CYTOTOXIC*: steroids do not help
+@table w=.24 | Four swellings, four doors | Name | Where does the water go? | Example
+There are four in the exam. Vasogenic, the vessel leaks. >> + *Vasogenic* | *outside* the cells | tumour, infection, injury
+Cytotoxic, the cell swells. >> + *Cytotoxic* | *inside* the cells | stroke, *liver failure*
+Interstitial. The ventricle is too full, and it leaks around. >> + *Interstitial* | *around* the ventricles | hydrocephalus
+Osmotic. The blood is too thin, so the water goes to the brain. >> + *Osmotic* | from thin plasma to the brain | too much water, dialysis
+@part 5
+Part five. The signs.
 @list | What you see
 First, a strong headache, vomiting like a jet, and a swollen optic disc. >> +@"headache" *Headache*, projectile *vomiting* && +@"optic" *Papilloedema* | swollen optic disc
 Late, three signs together, the Cushing triad. The blood pressure is high, the heart is slow, the breathing is irregular. >> x@"Cushing" *Cushing triad* | BP high, heart slow, irregular breathing
 And one large pupil. The brain is pushed down, on the third nerve. >> x@"pupil" *One large pupil* | herniation on nerve III
+@vs Cushing or shock? | brain: Cushing (high ICP) | drop: Shock
+The Cushing triad is the mirror of shock. High pressure, slow heart. >> L@"High" blood pressure *high* && L@"slow" heart *slow* && L@"slow" breathing *irregular*
+In shock, low pressure, fast heart. >> R@"low" blood pressure *low* && R@"fast" heart *fast* && R@"fast" breathing *fast*
+@table w=.3 | The brain is pushed out | Herniation | What moves, what happens
+When the pressure is too high, the brain is pushed through the holes. Under the falx. >> + *Subfalcine* | the cingulate gyrus, under the falx
+The uncus, over the tentorium. It presses the third nerve. One large pupil. >> + *Uncal* | presses nerve *III*: 1 large pupil
+The tonsils, in the foramen magnum. The breathing stops. >> + *Tonsillar* | presses the medulla: *breathing stops*
+@part 6
+Part six. The treatment.
 @list | To lower it, make one content smaller
 Less blood. Raise the head, and breathe a little faster, for a short time. >> + Less *blood* | head up 30°, short hyperventilation
 Less brain. Mannitol pulls the water out. >> + Less *brain* | mannitol, hypertonic saline
 Less {CSF|C S F}. A drain, or a shunt. >> +@"drain" Less *CSF* | drain, shunt, acetazolamide
 And the mass? Surgery. It is the only treatment that really solves the problem. >> y The *mass* | surgery, the definitive treatment
+@list | The first minutes
+The first minutes. Give oxygen, and keep the blood pressure up. >> y Oxygen, *blood pressure* | they feed the brain
+Never give water without salt. It makes the brain swell. >> x *Hypotonic* fluids | the brain swells more
+Steroids help for a tumour, not for a stroke. >> + pill: *Steroids* | tumour yes, stroke *no*
+And to measure the pressure, a drain in the ventricle. It measures, and it treats. >> + tube: Ventricular *drain* | measures *and* treats
 @quiz
 The mean blood pressure is sixty three. The skull pressure is thirty five. What feeds the brain? >> ? MAP *63*, ICP *35*. What is the CPP?
 Twenty eight. Far below sixty. This brain is dying, and the first problem is the low blood pressure. >> = *28 mmHg*: this brain is dying
-@recap
-Keep three things. The skull is a closed box. If one content grows, another must leave. >> +@"box" A closed *box*: one grows, another leaves
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The granulations make the {CSF|C S F}. >> ? The arachnoid *granulations* make the CSF
+False. They absorb it. >> f False: they *absorb* it
+Coughing raises the pressure for a moment. >> ? *Coughing* raises the ICP for a moment
+True. It is normal. >> v True: short and normal
+The swelling of liver failure is vasogenic. >> ? The swelling of *liver failure* is vasogenic
+False. It is cytotoxic. >> f False: *cytotoxic*
+A normal {ICP|I C P} means that the brain is safe. >> ? A *normal* ICP means that the brain is safe
+False. At the knee, one more drop is too much. >> f False: at the *knee*, no reserve
+@recap | Keep five things
+Keep five things. The skull is a closed box. If one content grows, another must leave. >> +@"box" A closed *box*: one grows, another leaves
 What feeds the brain is the blood pressure minus the skull pressure. >> + *CPP = MAP − ICP*, from 60 to 160
+Carbon dioxide opens the vessels. >> + *CO₂ up* = vessels open = ICP up
 High blood pressure, slow heart, irregular breathing. It is late, and it is an emergency. >> + *Cushing triad*: late, emergency
+To treat, make one content smaller. >> + Treat = less *blood*, less *brain*, less *CSF*
