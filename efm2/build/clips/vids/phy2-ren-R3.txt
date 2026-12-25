@@ -1,0 +1,31 @@
+!title: The filter: who passes, who stays?
+!sub: Physiology 2 · Renal
+!ac: #0e7490
+@open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
+A runner finishes a marathon. The urine is red. >> T After a marathon, the urine is *red*
+Two days later, it is clear again. >> T Two days later, it is *clear*
+What happened in the filter? >> T TITLE
+@fig phy2-ren-R3-0 c=0,.015,1,.44 cut | Three walls
+Wall one, the endothelium. It has holes. The blood cells are too big, they stay. >> F && H@"endothelium" ① fenestrated && N@"holes" 1. *Endothelium* with holes: stops cells
+Wall two, the basement membrane. It has a negative charge. Albumin is negative too, so it is pushed back. >> F && H@"membrane" ② basement && H@"Albumin" repels albumin && N@"negative too" 2. *Basement membrane*, negative: stops albumin
+Wall three, the slits between the podocytes. They stop the big negative molecules. >> F && H@"slits" ③ filtration && N@"stop" 3. *Podocyte slits*: stop large anions
+@vs Who passes? | PASSES | STAYS
+Small things pass. Water, salts, glucose, amino acids, urea, and creatinine. >> L@"Water" water, salts && L@"glucose" *glucose*, amino acids && L@"urea" urea, creatinine
+Blood cells and albumin stay. >> R@"cells" blood cells && R@"albumin" *albumin*
+And a trap. Calcium and iron are small, but when they hold on to a protein, they stay too. >> R@"Calcium" Ca²⁺, iron, T4 *bound to proteins*
+In our runner, the filter had not enough blood during the race. For a short time, it lets red cells pass. >> F
+@fig phy2-ren-R3-0 c=0,.45,1,.645 cut w | One pushes, two resist
+Fifty five pushes out. This is the pressure of the blood. >> F && H@"Fifty" P(H) 55 OUT
+Two forces push back. The proteins, thirty. And the capsule, fifteen. >> F && H@"proteins" π 30 IN && H@"capsule" P(caps) 15 IN
+So what is left? Ten. Only ten millimetres of mercury make all your urine. >> F && H@"Ten" NFP = 55
+@fig phy2-ren-R3-0 c=0,.649,1,.945 cut | Two taps
+The entry is afferent. The exit is efferent. Do you want more filtration? >> F && N@"entry" Entry = *afferent*, exit = *efferent*
+Close the exit, or open the entry. The pressure goes up. >> F && H@"Close" Constrict EFFERENT && H@"open" Dilate AFFERENT && N@"up" Close the exit, open the entry: *GFR up*
+Now the opposite. Close the entry, or open the exit. It goes down. >> F && H@"Close" Constrict AFFERENT && H@"open" Dilate EFFERENT && N@"down" The opposite: *GFR down*
+@quiz
+You constrict the efferent arteriole. Does the filtration go up, or down? >> ? You constrict the *efferent*. Filtration?
+Up. You close the exit, so the pressure rises in the glomerulus. >> = *Up*: the exit closes, the pressure rises
+@recap
+Keep three things. Albumin is stopped by its negative charge. >> +@"Albumin" *Albumin*: stopped by its negative charge
+Fifty five, minus thirty, minus fifteen. Ten. >> + 55 − 30 − 15 = *10 mmHg*
+Close the exit, more filtration. Close the entry, less. >> + Efferent closed: *more*. Afferent closed: *less*

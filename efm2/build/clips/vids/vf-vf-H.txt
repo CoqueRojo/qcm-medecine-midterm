@@ -1,0 +1,41 @@
+!title: The two armies of the body
+!sub: Vital Functions · Immune system
+!ac: #7a3b86
+@open ef/slides/vf-immune/35.webp c=.76,.44,.92,.7
+A young woman eats a peanut, for the second time in her life. >> T A peanut, for the *second* time
+In a few minutes, her face swells, and she cannot breathe. >> T Her face swells. She *cannot breathe*.
+The first time, nothing happened. Why? >> T TITLE
+@fig vf-vf-H1-0 w | Two armies, two speeds
+A microbe arrives. First, a wall. The skin, and the mucus. >> F && H@"microbe" Microbe && H@"wall" Epithelia
+Behind the wall, the guards. Macrophages, mast cells, dendritic cells. >> F && H@"guards" Tissue sentinels
+They call the neutrophils, by the blood. This is innate immunity. It works in hours. >> F && H@"neutrophils" Phagocytes && H@"innate" INNATE && H@"hours" hours (0–12 h)
+The second army is adaptive. The lymphocytes. They must multiply first, so they need days. >> F && H@"adaptive" ADAPTIVE && H@"lymphocytes" Lymphocytes && H@"days" days (1–5)
+@big | How do they see the enemy?
+The first army does not know the name of the microbe. It sees two alarms. {PAMP|pamps}, from microbes. {DAMP|damps}, from damaged cells. >> T@"first" *PAMP* = microbe, *DAMP* = damaged cell | seen by the pattern receptors (PRR)
+@fig vf-vf-H2-0 | The trap in the blood: complement
+Proteins in the blood wait for microbes. This is complement. Three doors, and they all meet at {C3|C three}. >> F && H@"doors" Alternative;Classical;Lectin && H@"meet" C3 && N@"meet" 3 doors, all meet at *C3*
+{C3a|C three A} and {C5a|C five A} call for help. This is inflammation. >> F && H@"call" C3a, C5a && N@"inflammation" *C3a, C5a*: inflammation
+{C3b|C three B} puts butter on the microbe. The phagocyte eats it better. >> F && H@"butter" C3b && H@"eats" OPSONISATION && N@"butter" *C3b*: opsonisation, "butter"
+And {C5b to C9|C five B, to C nine}, make a hole. The microbe explodes. >> F && H@"hole" C5b && N@"hole" *C5b–C9*: a hole, the MAC
+@vs The second army: B and T | B cells | T cells
+{B|bee} cells make antibodies. They catch the microbes outside the cells. >> L@"antibodies" *antibodies* && L@"outside" microbes *outside* the cells
+{T|tea} cells look inside the cells. {CD4|C D four} helps. {CD8|C D eight} kills the sick cell. >> R@"inside" microbes *inside* the cells && R@"C D four" *CD4* helps && R@"C D eight" *CD8* kills
+@fig ef/slides/vf-immune/26.webp c=.17,.255,.93,.94 cut | Memory
+First contact. The answer is slow, and small. >> F && O@"slow" .46,.72,.08,.13 && N@"slow" 1st contact: *slow, small*
+Second contact, with the same antigen. The answer is fast, and high. This is memory. This is how a vaccine works. >> F && O@"fast" .745,.62,.09,.27 && N@"fast" 2nd contact: *fast, high* && N@"vaccine" = how a *vaccine* works
+@fig vf-vf-H4-0 w | Our patient: too strong
+Now the peanut. At the first contact, no sign. But the {B|bee} cells make {IgE|I G E}, and it sits on the mast cells. >> F && H@"first" 1st contact && H@"I G E" makes IgE && H@"sits" IgE sits
+Second contact. The mast cells open, in minutes. Histamine comes out. >> F && H@"Second" 2nd contact && H@"open" degranulates && H@"Histamine" Histamine
+The vessels open, and the bronchi close. This is anaphylaxis. The first treatment is adrenaline, in the muscle of the thigh. Without waiting. >> F && H@"vessels" Vasodilation && H@"bronchi" bronchospasm
+@list | When the army goes wrong
+Too weak. From birth, the most common is {IgA|I G A} deficiency. The most dangerous is {SCID|skid}. Later in life, think of {HIV|H I V}. >> +@"weak" Too *weak* | IgA deficiency (common), SCID (grave), HIV
+Too strong. It is allergy. >> +@"strong" Too *strong* | allergy: IgE, mast cells, histamine
+Against self. Lupus touches many organs. Multiple sclerosis destroys the myelin. >> +@"self" Against *self* | lupus, multiple sclerosis
+Against a graft. In minutes, it is old antibodies. In days or weeks, it is {T|tea} cells. In months or years, it is fibrosis. >> +@"graft" Against a *graft* | minutes: antibodies; weeks: T cells; years: fibrosis
+@quiz
+A tumour hides its {MHC one|M H C one}. The {CD8|C D eight} cells cannot see it. Who can kill it? >> ? A tumour loses *MHC I*. CD8 is blind. Who kills it?
+The {NK|N K} cell. It looks for cells without {MHC one|M H C one}. >> = The *NK cell*: it hunts cells without MHC I
+@recap
+Keep three things. Innate is hours. Adaptive is days, and it has memory. >> +@"Innate" *Innate* = hours, *adaptive* = days + memory
+{C3b|C three B} is butter. {C3a and C5a|C three A and C five A} are alarms. {C5b to C9|C five B to C nine} is a hole. >> + *C3b* butter, *C3a C5a* alarm, *C5b–C9* hole
+Anaphylaxis. Adrenaline in the thigh, first. >> + Anaphylaxis → *IM adrenaline*, thigh, first

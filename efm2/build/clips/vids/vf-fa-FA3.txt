@@ -1,0 +1,29 @@
+!title: Choking: cough or hit?
+!sub: First Aid · Foreign body in the airway
+!ac: #2c6b3f
+@open ef/slides/1wDz9vMLocan/38.webp c=.8,.13,.985,.56
+You eat with a friend. Suddenly, he puts his hands on his neck. >> T His hands go to his *neck*
+No word. No cough. No air. >> T No word. No cough. *No air.*
+What do you do now? >> T TITLE
+@fig vf-fa-FA3-0 | One question decides
+Ask him. Are you choking? >> F && H@"choking" Choking? && N@"Ask" Ask: "*Are you choking?*"
+If he can speak and cough, it is partial. Do not hit him. Tell him to cough. The cough is stronger than you. >> F && H@"partial" PARTIAL && H@"Tell" Encourage && N@"cough. The" *Partial*: tell him to cough
+If he cannot speak, breathe, or cough, it is complete. Now you have minutes. >> F && H@"complete" COMPLETE && N@"complete" *Complete*: no voice, no air
+@fig ef/slides/1wDz9vMLocan/46.webp c=.05,.34,.98,.73 w | Hit, then squeeze
+First, five back blows. He bends forward. Hit between the shoulder blades, with an open hand. >> F && O@"back" .305,.485,.075,.13
+It does not work? Five abdominal thrusts. This is the Heimlich. >> F && O@"abdominal" .555,.485,.075,.13
+Then five blows, five thrusts, again, until it comes out. If he falls, call fifteen, and start {CPR|C P R}. >> F && O@"falls" .88,.485,.075,.13
+@fig vf-fa-FA3-1 | Where do you push?
+For the Heimlich, a fist below the ribs, and above the navel. Pull in and up. >> F && H@"fist" Abdominal thrust && N@"below" Heimlich: *below the ribs*, above the navel
+But for a pregnant woman, or an obese person, push on the chest. Like {CPR|C P R}. >> F && H@"pregnant" Chest thrust && N@"pregnant" Pregnant, obese: *chest thrusts*
+@fig ef/sum/img/fa/fa_inf1.jpg | A baby
+A baby is different. Face down, on your arm, with the head low. Five back blows. >> F && N@"Five" Baby: *5 back blows*, head low
+@fig ef/sum/img/fa/fa_inf2.jpg | A baby
+Then turn the baby, and give five chest thrusts. Never on the belly. >> F && N@"chest" Then *5 chest thrusts* && N@"Never" *Never* on the belly
+@quiz
+He is choking. He coughs very hard. Do you hit his back? >> ? He *coughs hard*. Do you hit his back?
+No. It is partial. Let him cough, and stay with him. >> = *No*: partial, let him cough and watch him
+@recap
+Keep three things. He coughs? Encourage him. >> +@"coughs" Coughing → *encourage*
+He cannot speak? Five back blows, then five thrusts. >> + No voice → *5 back blows*, *5 thrusts*
+Pregnant, obese, or a baby? Push on the chest. >> + Pregnant, obese, baby → *chest*

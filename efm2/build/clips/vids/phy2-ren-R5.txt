@@ -1,0 +1,31 @@
+!title: Take it back! Water, salt and sugar
+!sub: Physiology 2 · Renal
+!ac: #0e7490
+@open ef/slides/104TzRt8fByQ/4.webp c=.56,.2,.985,.8
+You are lost in the desert. No water. >> T Lost in the *desert*, no water
+Your urine becomes dark, and there is very little of it. >> T Very little urine, and very *dark*
+How does the kidney save your water? >> T TITLE
+@fig phy2-ren-R5a-0 c=0,.02,1,.79 cut | First, the proximal tubule
+Start at the back of the cell. A pump throws sodium out. It costs {ATP|A T P}. >> F && H@"pump" ③ Na⁺/K⁺ && H@"sodium" 3 Na⁺ && H@"A T P" PRIMARY active && N@"pump" The pump: *primary*, uses ATP
+So inside the cell, sodium is low. And the sodium of the tube wants to come in. >> F && N@"low" Inside, Na⁺ is *low*
+It comes in with glucose. One door for two. It costs nothing directly, so we say, secondary. >> F && H@"glucose" ① SGLT && H@"secondary" 2° active && N@"secondary" SGLT: Na⁺ + glucose, *secondary*
+Then water follows the salt. >> F && H@"water" ④ water && N@"water" *Water* follows the salt
+@list | What did we save here?
+All the glucose. In a healthy person, there is no sugar in the urine. >> + *All* the glucose
+Sixty five percent of the water and the salt. >> + *65 %* of water and salt
+But the liquid is not more concentrated. It took water and salt together. >> + Still *isosmotic* | 300 mOsm
+@fig phy2-ren-R5b-0 c=0,.02,1,.652 cut | Then, the loop
+Going down, only water can leave. >> F && H@"down" DESCENDING && H@"water" water OUT && N@"water" *Down*: water out, no salt
+Going up, only salt can leave. It is pumped out. >> F && H@"up" ASCENDING && H@"salt" NaCl OUT && N@"pumped" *Up*: salt out, no water
+So the salt makes the medulla very salty. Three hundred at the top, twelve hundred at the bottom. >> F && O@"hundred at the top" .487,.122,.07,.02 && H@"twelve" 1200;tip 1200 && N@"salty" The medulla becomes *salty*: 300 → 1200
+@fig phy2-ren-R5b-0 c=0,.655,1,.925 cut w | Last stop: ADH decides
+The collecting duct goes down through this salty place. The water wants to leave. But the door is closed. >> F && H@"collecting" COLLECTING DUCT && H@"salty" salty medulla
+In the desert, your brain sends {ADH|A D H}. It opens the doors, the aquaporins. >> F && H@"A D H" ADH && H@"aquaporins" ③ aquaporins
+And the water goes back to your blood. That is why the urine is so dark. >> F && H@"back" ④ water
+@quiz
+Which part of the loop makes the medulla salty? >> ? Which limb makes the medulla *salty*?
+The ascending one. It pumps the salt. The descending one only lets the water follow. >> = The *ascending* limb: it pumps the salt
+@recap
+Keep three things. Water. Sixty five percent, then twenty, then fifteen. Only the last part listens to hormones. >> +@"Water" Water: *65 %* PCT, *20 %* descending, *15 %* hormones
+The pump is primary. Glucose with sodium is secondary. >> + Pump *primary*, SGLT *secondary*
+{ADH|A D H} works in the collecting duct, not in the filter. >> + *ADH*: collecting duct, not the filter

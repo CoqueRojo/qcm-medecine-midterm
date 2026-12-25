@@ -1,0 +1,33 @@
+!title: The yellow patient
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open ef/sum/img/dig/ja_sclera.jpg c=0,0,1,1
+His wife says, your eyes are yellow. >> T Your eyes are *yellow*
+And his urine is dark, like tea. >> T Dark *urine*
+Two clues. They are enough to find where the problem is. >> T TITLE
+@fig ef/sum/img/dig/ja_eyelid.jpg | Look in daylight
+Pull the eyelid. The white of the eye is yellow. >> F && O@"white" .43,.52,.22,.15 && N@"yellow" Yellow *sclera*
+You don't need a blood test to say jaundice. You need your eyes. >> F && N@"eyes" *Clinical* diagnosis
+@fig sem1-dig-G9-0 w | Follow the yellow colour
+An old red cell breaks. It makes bilirubin, not conjugated. >> F && H@"red cell" old red && H@"conjugated" UNCONJUGATED
+The liver conjugates it, and sends it in the bile. >> F && H@"liver" in the liver && H@"conjugates" CONJUGATED
+In the gut, it paints the stool brown. >> F && H@"brown" gut bacteria
+@fig img/g9_signs.png w | The bile road is blocked
+The bile cannot reach the gut. So the stool is pale. >> F && O@"pale" .856,.325,.12,.11
+The colour goes to the blood, then to the urine. Dark urine. >> F && O@"Dark" .6,.27,.08,.17
+And he scratches all night. This is cholestasis. >> F && O@"scratches" .746,.74,.24,.1
+@vs Read the bilirubin | Unconjugated | Conjugated
+Too many red cells break. Haemolysis. The liver enzymes are normal. >> L@"red cells" *haemolysis* && L@"normal" enzymes *normal*
+Conjugated. The liver did its work, but the bile is blocked. >> R@"blocked" *cholestasis* && R@"blocked" ALP, GGT *↑*
+@list | Then, the ultrasound first
+Large bile ducts. Something blocks outside the liver, like a stone. >> +@"Large" *Large* ducts | outside the liver: a stone
+Normal ducts. The problem is in the liver. >> +@"Normal" *Normal* ducts | inside the liver
+@big | An emergency
+Pain, fever, and jaundice. Acute cholangitis. >> T@"cholangitis" Pain + fever + jaundice = *cholangitis*
+@quiz
+Yellow eyes, brown stools, anaemia. Is the bile blocked? >> ? Yellow eyes, *brown* stools, anaemia. Blocked?
+No. Red cells are breaking. Haemolysis. >> = Not blocked: *haemolysis*
+@recap
+Keep three things. Jaundice is clinical. Look at the eyes. >> +@"clinical" Jaundice = *clinical*, look at the sclera
+Pale stool, dark urine, itching. Cholestasis. >> + Pale stool, dark urine, itch = *cholestasis*
+First test for a block, ultrasound. >> + Obstruction → *ultrasound* first

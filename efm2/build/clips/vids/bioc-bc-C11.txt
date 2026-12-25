@@ -1,0 +1,35 @@
+!title: Calcium: three hormones, three organs
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p51-98.png c=0,.29,1,.86
+You have one kilo of calcium in your body. >> T *1 kg* of calcium
+Almost all is in your bones. But the little that swims in the blood keeps you alive. >> T *99 %* in the bones
+Who protects it? >> T TITLE
+@fig ef/sum/img/bc/bc-p50-95.png w | In the blood: two halves
+Half is attached to proteins. It sleeps. >> F && O@"proteins" .745,.43,.23,.33
+The free part works. Muscles, nerves, clotting. >> F && O@"free" .24,.4,.2,.28
+So, if albumin is low, calcium looks low. Correct it! >> F
+@fig ef/sum/img/bc/bc-p50-97.png w | Three doors
+The bone gives it. >> F && O@"bone" .5,.095,.14,.09
+The gut takes it, in the duodenum. The kidney saves it. >> F && O@"gut" .14,.82,.14,.09 && O@"kidney" .86,.82,.14,.09
+@fig ef/sum/img/bc/bc-p51-98.png | Guard one: PTH
+Four small glands behind the thyroid. >> F && O@"Four" .17,.4,.08,.07 && O@"Four" .82,.4,.08,.07 && O@"Four" .2,.71,.08,.07 && O@"Four" .81,.71,.08,.07 && N@"Four" 4 *parathyroids*
+Calcium goes up. Phosphate goes down. >> F && N@"Calcium" Ca *↑* && N@"Phosphate" P *↓*
+@fig ef/sum/img/bc/bc-p51-99.png w | Guard two: calcitriol
+Vitamin D, from the sun. First stop, the liver. Second stop, the kidney. >> F && O@"liver" .44,.53,.12,.17 && O@"kidney" .7,.5,.1,.26
+Now it is active. It raises both. Calcium, and phosphate. >> F && O@"active" .89,.47,.11,.13
+@big | Guard three: calcitonin
+From the {C|C} cells of the thyroid. It lowers both. >> T@"lowers" *Calcitonin*: Ca ↓, P ↓ | C cells of the thyroid
+@vs Which way? | Calcium | Phosphate
+{PTH|P T H}. Up, and down. >> L@"Up" PTH *↑* && R@"down" PTH *↓*
+Calcitriol. Up, and up. >> L@"Up" calcitriol *↑* && R@"and up" calcitriol *↑*
+Calcitonin. Down, and down. >> L@"Down" calcitonin *↓* && R@"and down" calcitonin *↓*
+@big | Take the blood well
+No {EDTA|E D T A}, no citrate. They catch the calcium. >> T@"No" ✗ No *EDTA*, citrate or oxalate | fasting, morning, no tight tourniquet
+@quiz
+His kidneys stopped years ago. Calcium, up or down? >> ? *Kidney* failure. Calcium, up or down?
+Down. No kidney, no active vitamin D. >> = *Down*: no active vitamin D
+@recap
+Keep three things. Ninety nine percent in the bone. >> +@"Ninety" *99 %* of calcium in bone
+{PTH|P T H} throws the phosphate. >> + *PTH*: Ca ↑, P ↓
+Low albumin, correct the calcium. >> + Low *albumin* → correct the calcium

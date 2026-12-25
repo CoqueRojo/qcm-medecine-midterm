@@ -1,0 +1,29 @@
+!title: Stress: the fast way and the slow way
+!sub: Physiology 2 · Neurophysiology
+!ac: #6d28d9
+@open ef/sum/img/neu/st_4.jpg c=.69,.18,.975,.8
+A big dog runs at you. In one second, your heart jumps. >> T A big dog runs at you. Your *heart jumps*.
+One hour later, you are home. But your blood is still full of sugar. >> T One hour later, your *sugar* is still high
+Two systems, two speeds. >> T TITLE
+@fig phy2-neu-N9-0 w | One danger, two answers
+The danger is the stressor. >> F && H@"stressor" STRESSOR
+The fast way takes seconds. The sympathetic nerves wake up the adrenal medulla. >> F && H@"fast" ① FAST && H@"sympathetic" sympathetic nerves && H@"medulla" adrenal MEDULLA
+It sends adrenaline. Fight, or run. >> F && H@"adrenaline" adrenaline && H@"Fight" fight-or-flight
+The slow way takes minutes, and hours. The hypothalamus sends {CRH|C R H}. >> F && H@"slow" SLOW && H@"hypothalamus" hypothalamus
+The pituitary answers with {ACTH|A C T H}. And the adrenal cortex gives cortisol. >> F && H@"pituitary" anterior pituitary && H@"cortex" adrenal CORTEX
+Cortisol keeps the sugar high, so the engine can run. Then it says stop to the two first ones. >> F && H@"keeps" sustain && H@"stop" − feedback;on CRH
+@vs In front of the dog | GOES UP | GOES DOWN
+The heart, the pressure, the sugar, and the clotting. >> L@"heart" *heart rate*, output && L@"pressure" blood *pressure* && L@"sugar" *glucose* && L@"clotting" clotting, alertness
+But the digestion goes down. Now is not the time to eat. >> R@"digestion" *digestion* && R@"eat" blood flow of the *gut*
+@fig ef/sum/img/neu/st_4.jpg c=.68,.165,.985,.806 cut | If it never stops
+First, alarm. >> F && O@"alarm" .83,.35,.05,.05 && N@"alarm" 1. *Alarm*
+Then, resistance. The body adapts. >> F && O@"resistance" .875,.5,.08,.05 && N@"resistance" 2. *Resistance*: it adapts
+And then, exhaustion. The reserves are finished. This is where disease comes. >> F && O@"exhaustion" .8,.68,.09,.05 && N@"exhaustion" 3. *Exhaustion*: disease
+More than one month, and we call it chronic stress. >> F && N@"month" More than a month = *chronic*
+@quiz
+Cortisol. Cortex, or medulla? >> ? *Cortisol*: cortex, or medulla?
+Cortex. {Cortisol|Cortisol}, cortex. Same beginning. Adrenaline is the medulla. >> = *Cortisol* = *cortex*. Adrenaline = medulla
+@recap
+Keep three things. Fast, adrenaline. Slow, cortisol. >> +@"Fast" *Fast*: adrenaline. *Slow*: cortisol
+{CRH|C R H}, {ACTH|A C T H}, cortisol. Always this order. >> + *CRH* → *ACTH* → *cortisol*
+Alarm, resistance, exhaustion. >> + *Alarm* → *resistance* → *exhaustion*

@@ -1,0 +1,33 @@
+!title: Adrenaline: the hormone of the lion
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p14-18.png c=.51,.05,1,.6
+A lion. In one second, your body changes. >> T A *lion*!
+Your heart runs. Your eyes open. Your mouth is dry. >> T In *one second*
+One small gland did all this. >> T TITLE
+@fig ef/sum/img/bc/bc-p14-18.png mask=.43,.64,1,.95 | A nerve that became a gland
+On the top of the kidney, the adrenal. In its centre, the medulla. >> F && O@"adrenal" .24,.21,.2,.17 && O@"medulla" .755,.3,.15,.18 && N@"centre" *Medulla* = the centre
+It comes from the neural crest. It is a nerve, but it speaks in the blood. >> F && N@"neural" From the *neural crest*
+@fig ef/sum/img/bc/bc-p14-19.png w | The assembly line
+Start with phenylalanine. An amino acid. Not cholesterol! >> F && O@"phenylalanine" .2,.075,.21,.075
+Dopamine. Then noradrenaline. Then adrenaline. >> F && O@"Dopamine" .2,.585,.21,.075 && O@"noradrenaline" .2,.755,.21,.075 && O@"Then adrenaline" .2,.925,.21,.075
+Adrenaline is eighty percent of the secretion. >> F && O@"eighty" .84,.96,.12,.06
+@list | What wakes it up?
+Fear, pain, sport. >> +@"Fear" *Fear*, pain, exercise
+Low blood pressure. Low oxygen. High carbon dioxide. >> +@"pressure" *Low* pressure && +@"oxygen" *Low* oxygen, high CO₂
+Low sugar, and cold. Careful, not high sugar. >> +@"Low sugar" *Low* sugar, cold | ✗ NOT high sugar
+@vs Fight, or run! | On | Off
+The heart is faster. The bronchi open. Sugar and fat go in the blood. >> L@"heart" *heart* fast and strong && L@"bronchi" *bronchi* open && L@"Sugar" *sugar*, fat released
+The gut stops. The skin is pale. The uterus relaxes. >> R@"gut" *gut* && R@"skin" blood in the *skin* && R@"uterus" *uterus*
+@fig ef/sum/img/bc/bc-p15-21.png w c=0,0,1,.86 cut | Where does it go?
+Two enzymes break it. {COMT|C O M T}, then {MAO|M A O}. In the urine, you find mostly {VMA|V M A}. >> F && O@"urine" .52,.09,.5,.1
+@vs Two tumours | Pheochromocytoma | Neuroblastoma
+An adult, with attacks of high pressure. Most are benign. Measure metanephrines, in plasma. >> L@"adult" *adult*, 90 % benign && L@"pressure" *hypertension* && L@"metanephrines" plasma *metanephrines*
+A child, with a mass in the belly. It is malignant. It makes dopamine. Test the urine. >> R@"child" *child*, malignant && R@"dopamine" *dopamine* + VMA in urine
+@quiz
+Adrenaline comes from cholesterol. True? >> ? Adrenaline comes from *cholesterol*?
+False. Phenylalanine. Cholesterol is for the cortex. >> = *False*: from phenylalanine
+@recap
+Keep three things. Phenylalanine, dopamine, noradrenaline, adrenaline. >> +@"Phenylalanine" *Phenylalanine* → dopamine → NA → adrenaline
+Low sugar wakes it. Not high sugar. >> + *Low* sugar wakes it, not high
+Adult, plasma. Child, urine. >> + Pheo = *plasma*. Neuroblastoma = *urine*

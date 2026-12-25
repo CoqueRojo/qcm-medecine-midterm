@@ -1,0 +1,33 @@
+!title: The boy who climbs up his own legs
+!sub: Physiology 2 · Muscle
+!ac: #be123c
+@open ef/sum/img/mus/m_case.jpg c=.725,.54,.925,.92
+A boy of three falls all the time. He walked late. >> T A boy of three *falls* all the time
+To stand up, he puts his hands on his legs, and pushes. >> T To stand up, he *pushes on his legs*
+His calves are big. But they are not strong. >> T Big calves, but *not strong*
+What does he have? >> T TITLE
+@fig ef/sum/img/mus/m_dys.jpg c=.065,.1,.99,.99 cut | A missing hook
+Here is the wall of the muscle cell. Outside is up, inside is down. >> F && O@"wall" .5,.49,.48,.08
+Dystrophin is a hook. It holds the inside to the wall. >> F && O@"hook" .33,.7,.17,.2 && N@"hook" *Dystrophin* = the hook
+In our boy, there is no dystrophin. So the wall breaks at each contraction. >> F && N@"no dystrophin" No dystrophin → the fibre *breaks*
+And this small enzyme falls too. It opens the vessels. So the muscle also has less blood. >> F && O@"enzyme" .744,.62,.07,.05 && N@"blood" *nNOS* falls too → less blood
+@list | Duchenne: the exam case
+A boy, because it is on the {X|X} chromosome. His uncle, on his mother's side, died young. >> +@"boy" A *boy* | X-linked recessive && +@"uncle" An uncle of the mother's side | same disease
+The calves are big, because fat replaces the muscle. >> + Big calves | *fat*, not muscle
+In the blood, the {CK|C K} is very high. But the proof is the biopsy. >> +@"C K" *CK* very high && +@"proof" The proof | *biopsy*, no dystrophin
+He stops walking around ten. Becker is the same disease, but softer. Some dystrophin still works. >> +@"Becker" *Becker* | some dystrophin, less severe
+@vs Other names, other places | Where? | Disease
+The junction. Myasthenia, on the receptor. Lambert Eaton, on the calcium channel. >> L@"junction" the *junction* && R@"Myasthenia" *myasthenia*, *Lambert–Eaton*
+The nerve cell that commands the muscle dies. This is {ALS|A L S}. >> L@"nerve" the *motor neuron* && R@"A L S" *ALS*
+@fig phy2-mus-M6-0 c=0,.1,1,.83 cut w | The muscle that cannot use its sugar
+He has cramps when he runs. His sugar is stored, but the muscle cannot use it. >> F && H@"stored" glycogen
+The first cut is McArdle. No phosphorylase. After some minutes, it goes better. We call it the second wind. >> F && H@"McArdle" ✗ phosphorylase;McArdle
+The second cut is Tarui. No {PFK|P F K}. >> F && H@"Tarui" ✗ PFK;Tarui
+In both, lactate does not rise. >> F
+@quiz
+{CK|C K} is very high. Is it enough to say Duchenne? >> ? CK is very high. Is it *enough* for Duchenne?
+No. It only points to it. The biopsy confirms. >> = *No*: the biopsy, with dystrophin, confirms
+@recap
+Keep three things. Duchenne, no dystrophin. Becker, a little. >> +@"Duchenne" Duchenne: *no* dystrophin. Becker: *some*
+Rises with his hands, big calves, high {CK|C K}. >> + Hands on the legs, *big calves*, CK up
+McArdle, cramps, no lactate, second wind. >> + McArdle: cramps, *no lactate*, second wind

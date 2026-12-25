@@ -1,0 +1,35 @@
+!title: Dysentery: the rectum is angry
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open ef/sum/img/dig/dy_colitis.jpg c=0,0,1,.94
+He runs to the toilet. Again. And again. >> T *Again*. And again
+But almost nothing comes out. Only blood and mucus. >> T Only *blood* and mucus
+Why does he run? >> T TITLE
+@fig sem1-dig-G7-0 w | The rectum is inflamed
+The end of the gut is inflamed. >> F && H@"inflamed" inflamed rectum
+So it always says, I am full. But it is empty. This is tenesmus. >> F && H@"empty" inflamed rectum
+And cramps, along the colon, mostly at the bottom left. >> F && H@"cramps" cramps
+@vs Not a simple diarrhoea | Watery diarrhoea | Dysentery
+Diarrhoea. A lot of water, with stool. >> L@"water" a lot of *water* && L@"stool" real *stool*
+Dysentery. Small, painful trips. Mucus, pus, blood. Often no stool. >> R@"Small" *small*, painful && R@"Mucus" *mucus*, pus, blood && R@"no stool" often *no stool*
+@list | Who does this?
+Germs. Shigella, Salmonella, and the amoeba. >> +@"Germs" *Infection* | Shigella, Salmonella, amoeba
+The inflammatory diseases. Crohn, and ulcerative colitis. >> +@"Crohn" *Inflammation* | Crohn's, UC
+And cancer. >> + *Cancer*
+@fig ef/sum/img/dig/dy_cancer.jpg | In an older patient
+Mucus and blood, in an old person? Think of this. >> F && O@"this" .47,.27,.32,.25 && N@"this" Ulcerated *cancer*
+Until the colonoscopy says no. >> F && N@"colonoscopy" Do a *colonoscopy*
+@fig sem1-dig-G7-1 w | Send the stool to the lab
+You look. Then the microscope. >> F && H@"look" macroscopic && H@"microscope" microscopy
+Culture for bacteria. And search the amoeba. >> F && H@"Culture" culture / PCR && H@"amoeba" parasitology
+@big | Do not forget your finger
+Do a rectal exam. It can find a mass, blood, or pus. >> T@"rectal" *Rectal exam* | a mass, blood, pus
+@big | Danger
+Fever, and low blood pressure. Think of septic shock. >> T@"septic" Fever + low BP: *septic shock*?
+@quiz
+He took antibiotics last week. What do you search in the stool? >> ? Dysentery after *antibiotics*. Search what?
+The toxin of {C. difficile|Clostridioides difficile}. >> = The *C. difficile* toxin
+@recap
+Keep three things. The rectum says full, but it is empty. >> +@"rectum" *Tenesmus*: urge, *empty* rectum
+Mucus, pus, blood, false urges. >> + *Mucus*, pus, blood, false urges
+Infection, inflammation, or cancer. >> + *Infection*, inflammation or *cancer*

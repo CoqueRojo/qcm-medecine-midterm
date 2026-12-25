@@ -1,0 +1,33 @@
+!title: The big liver: touch and guess
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open ef/sum/img/dig/hm_1b.jpg c=.51,.2,1,1
+You touch the belly. Under the ribs, something is hard. >> T Something *hard*, under the ribs
+Is it a big liver? Not always. >> T A big liver? *Not always*
+You need a finger, and a ruler. >> T TITLE
+@fig ef/sum/img/dig/hm_2.jpg | Find the top, find the bottom
+Knock from the top. When the sound is dull, the liver starts. >> F && O@"dull" .64,.42,.12,.06 && N@"dull" *Dull* = the liver starts
+Then feel the bottom, with a deep breath. >> F && O@"bottom" .57,.65,.16,.06 && N@"breath" Deep *breath in*: it comes down
+@fig img/g10_span.png w | Measure
+Less than twelve centimetres is normal. >> F && O@"twelve" .11,.31,.07,.12
+More, it is a big liver. >> F && O@"More" .49,.39,.07,.2
+@fig img/g10_surface.png w | Now, what do your fingers feel?
+Smooth, soft, painful. The heart is tired, and blood fills the liver. >> F && O@"Smooth" .19,.16,.16,.12
+Hard, nodular, with a sharp edge, and no pain. Cirrhosis. >> F && O@"Hard" .19,.49,.16,.14
+Hard, nodular, and painful. A tumour. >> F && O@"tumour" .19,.81,.16,.13
+@big | And if it hurts a lot?
+Intense pain. Think of an abscess. >> T@"abscess" Intense pain = *abscess*
+@fig ef/sum/img/dig/hm_4.jpg | The first test
+Ultrasound. It says if it is the liver, or a big gallbladder, or a kidney. >> F && N@"Ultrasound" *Ultrasound* first && N@"gallbladder" Not a *gallbladder*, not a kidney
+@list | Then look at the whole person
+Water in the belly. Yellow eyes. >> +@"Water" *Ascites* && +@"Yellow" *Jaundice*
+Red palms, and small red spiders on the skin. A chronic liver disease. >> +@"palms" Red *palms* && +@"spiders" *Spider* naevi
+@big | He is confused, and his hands beat like wings
+The sick liver does not clean the blood. Hepatic encephalopathy. >> T@"Hepatic" *Hepatic* encephalopathy | asterixis, flapping tremor
+@quiz
+You feel the liver. So it is big? >> ? You *feel* the liver. So it is big?
+No. It can be low, and normal. Measure it. >> = Not always: *measure* it
+@recap
+Keep three things. Over twelve centimetres, big. >> +@"twelve" Span *> 12 cm* = big
+Hard and painless, cirrhosis. Soft and painful, heart. >> + Hard, painless = *cirrhosis*. Soft, painful = *heart*
+First test, ultrasound. >> + First test: *ultrasound*

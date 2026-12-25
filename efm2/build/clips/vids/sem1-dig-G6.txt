@@ -1,0 +1,37 @@
+!title: Diarrhoea: ask him to stop eating
+!sub: Semiology 1 · Digestive
+!ac: #9a3412
+@open img/g6a_dehyd.png c=.12,.05,.5,.95
+Ten trips to the toilet since this morning. >> T *Ten* trips since this morning
+One simple question tells you a lot. >> T One *simple* question
+He stops eating. Does the diarrhoea stop too? >> T TITLE
+@list | Three numbers
+More than three stools a day. More than three hundred grams. >> +@"three stools" *> 3* stools a day && +@"hundred" *> 300 g* a day
+And more than ninety percent of water. >> + *> 90 %* water
+@list | The clock gives the name
+Less than two weeks, acute. >> + *< 2* weeks | acute
+Two to four weeks, prolonged. >> + *2–4* weeks | prolonged
+More than four, chronic. >> + *> 4* weeks | chronic
+@fig img/g6a_secretory.png | Acute, type one: the tap is open
+A toxin opens the tap. Only water comes out. Like cholera. >> F && O@"water" .5,.27,.42,.13 && N@"tap" *Secretory*: pure water
+It continues even when he does not eat. >> F && N@"even" Goes on when *fasting*
+@fig img/g6a_invasive.png | Acute, type two: the wall is burning
+Here, the germs enter the wall. >> F && O@"germs" .3,.44,.07,.07 && N@"enter" *Invasive*
+Blood, mucus, fever, and pain. Shigella, Salmonella. >> F && O@"Blood" .3,.3,.05,.07 && N@"Blood" *Blood*, mucus, fever
+@fig img/g6a_dehyd.png w | The danger: he becomes dry
+Dry tongue. The skin stays up. Low pressure, and little urine. >> F && O@"tongue" .315,.42,.08,.07 && O@"skin" .7,.465,.09,.07
+A baby, or an old person, can die. Not always benign! >> F
+@fig img/g6b_fasting.png w | Chronic: stop eating
+It stops. Something in the gut pulls the water, like the sugar of milk. Or the gut is too fast. >> F && O@"stops" .275,.64,.23,.31
+It goes on. The gut makes the water itself, or it cannot absorb. >> F && O@"goes on" .755,.64,.23,.31
+@fig img/g6b_stools.png w | Look at the stool
+Greasy, pale, bad smell. The fat is not absorbed. Malabsorption. >> F && O@"Greasy" .14,.27,.09,.17
+Blood or pus. The wall is sick. >> F && O@"Blood" .87,.27,.09,.17
+And always do the rectal exam. It is mandatory. >> F
+@quiz
+He took antibiotics. Now, diarrhoea. Which germ? >> ? Diarrhoea after *antibiotics*. Which germ?
+Think of {C. difficile|Clostridioides difficile}. >> = *C. difficile*
+@recap
+Keep three things. Three stools, three hundred grams, ninety percent water. >> +@"Three stools" *3* stools, *300 g*, *90 %* water
+Water only, a toxin. Blood and fever, an invasion. >> + Water = *secretory*, blood + fever = *invasive*
+Stops with fasting? Osmotic, or motor. >> + Stops when *fasting* = osmotic, motor

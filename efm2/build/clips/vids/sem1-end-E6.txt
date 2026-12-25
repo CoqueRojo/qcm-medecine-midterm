@@ -1,0 +1,38 @@
+!title: Diabetes: the sugar that stays outside
+!sub: Semiology 1 · Endocrinology
+!ac: #86198f
+@open ef/sum/img/end/end-p25-48.png c=.34,.02,.66,.86
+He drinks all day. He goes to the toilet all night. >> T He *drinks* all day
+He eats a lot. And he loses weight. >> T He eats, and loses *weight*
+The sugar is everywhere, but not where he needs it. >> T TITLE
+@fig ef/sum/img/end/end-p25-48.png w | Insulin is a key
+Normal. The key opens the door, and sugar enters the cell. >> F && O@"key" .14,.12,.08,.12
+Type one. There is no key. The antibodies killed the factory. >> F && O@"no key" .5,.4,.16,.4
+Type two. The key is here, but the lock is rusty. >> F && O@"lock" .84,.12,.08,.12
+@vs Type one, or type two? | Type 1 | Type 2
+Young, thin, sudden, with ketones. Insulin, for life. >> L@"Young" *young*, thin && L@"sudden" *sudden*, ketosis && L@"Insulin" insulin for *life*
+Over forty, overweight, the family has it. And silent. >> R@"forty" *> 40*, overweight && R@"family" *family* history && R@"silent" *silent*, no ketosis
+@list | The numbers. One is enough
+Fasting, one point twenty six, two times. >> + Fasting *≥ 1.26* g/L, *twice*
+Two hours after sugar, two grams. >> + 2 h after sugar *≥ 2* g/L
+{HbA1c|H B A one C}, six point five percent. >> + HbA1c *≥ 6.5 %*
+Any time, two grams, with symptoms. >> + Random *≥ 2* g/L + symptoms
+@big | A trap
+The finger test never makes the diagnosis. >> T@"finger" *Finger* test: ✗ never the diagnosis
+@vs Two emergencies | Too high: ketoacidosis | Too low
+Days of thirst. Belly pain. Fruity breath. Deep, fast breathing. >> L@"Belly" belly *pain*, vomiting && L@"Fruity" *fruity* breath && L@"Deep" *Kussmaul* breathing
+Minutes. He sweats, he shakes, he is hungry. Then he is confused. Under zero point seven. >> R@"sweats" *sweats*, shakes, hungry && R@"confused" then *confused* && R@"Under" *≤ 0.70* g/L
+@fig ef/sum/img/end/end-p28-54.png | After years, silent damage
+The eye, and the kidney. He feels nothing. So check them every year. >> F && O@"eye" .48,.1,.1,.05 && O@"kidney" .47,.42,.12,.06 && N@"nothing" *Eye* and *kidney*: silent, check
+And a heart attack, without pain. >> F && O@"heart" .47,.3,.09,.06 && N@"without" *Silent* heart attack
+@fig ef/sum/img/end/end-p29-57.png | The foot that feels nothing
+A hole in the skin, and he does not know. >> F && O@"hole" .33,.7,.08,.06 && N@"know" *Painless* ulcer
+Nerves are sick. The foot is warm, dry, and deformed. If it is cold, think arteries. >> F && N@"warm" *Warm*, dry = nerves && N@"cold" *Cold* = arteries
+Test it with this small wire. >> F && O@"wire" .33,.87,.07,.1 && N@"wire" *Monofilament*
+@quiz
+{HbA1c|H B A one C} is eight percent. Type one, or type two? >> ? HbA1c is *8 %*. Type 1 or 2?
+It cannot say. It is diabetes, that's all. >> = It *cannot* tell the type
+@recap
+Keep three things. One point twenty six, two times. Or six point five percent. >> +@"One point" *1.26* twice, or HbA1c *6.5 %*
+Confused diabetic, check the sugar first. >> + *Confused* diabetic → check glucose first
+Eyes, kidneys, feet, every year. >> + *Eyes*, kidneys, feet: every year

@@ -1,0 +1,44 @@
+!title: Epidemics: when fear spreads too
+!sub: History of Medicine
+!ac: #8a4b14
+@open img/h/plague.png c=0,0,1,.75
+A long beak, and a big black coat. >> T A long *beak*
+It is not a bird. It is a doctor! >> T A *doctor*!
+What was he so afraid of? >> T TITLE
+@big | Two words
+More cases than expected. An epidemic. >> T@"epidemic" *Epidemic* | more cases than expected
+In many countries. A pandemic. >> T@"pandemic" *Pandemic* | many countries, continents
+@list | Every time, the same film
+First, denial. No, it is nothing. >> +@"denial" *Denial*
+Then panic. Then, whose fault is it? >> +@"panic" *Panic* && +@"fault" *Explanations* | who is guilty?
+Then control. And slowly, normal life. >> +@"control" *Control* && +@"normal" *Normal life* | ✗ NOT always in this order
+@big | The Black Death
+{1347|Thirteen forty seven}. In many places, one person in three dies. >> T@"three" *1347* | about 30 %, or more
+Rats, fleas, and a germ. Yersinia pestis. >> T@"Yersinia" *Yersinia pestis* | rats, fleas
+@fig img/h/leper.png | Leprosy: the bell
+Why does this person carry a bell? To say, go away, I am sick. >> F && O@"bell" .25,.8,.18,.17 && N@"away" *Leprosy* = exclusion
+But leprosy is hard to catch! >> F && N@"hard" It is *hard* to catch
+@fig img/h/tbcurve.png w | Tuberculosis: look at the date
+Tuberculosis goes down, and down. >> F
+And the drugs come here. At the end! >> F && O@"here" .86,.82,.08,.1
+So what helped first? Better food, better houses, clean water. >> F
+@fig img/h/cholera.png | Cholera: air, or water?
+The same woman. Before, and after. Cholera takes all her water. >> F && N@"Cholera" *Cholera*: watery diarrhoea
+People say, it is the bad air. John Snow makes a map. All the dead are near one pump! >> F && N@"Snow" *John Snow*, 1854 && N@"pump" *Water*, not air
+@list | Smallpox: the big victory
+{1796|Seventeen ninety six}. Jenner uses a disease of cows. The first vaccine. >> +@"Jenner" *Jenner*, 1796 | cowpox
+{1977|Nineteen seventy seven}. The last natural case. >> +@"last" Last case | *1977*
+{1980|Nineteen eighty}. It is gone, for ever. >> +@"gone" Eradicated | *1980*
+@fig img/h/flu.png | The flu that was not Spanish
+{1918|Nineteen eighteen}. Up to fifty million dead. >> F && N@"fifty" 25 to *50 million* dead
+Spain was only honest. The countries at war said nothing. >> F && N@"honest" Spain just *reported* it
+@big | Morocco, 1959
+Suddenly, many people can not walk. First in Meknes. A virus? >> T@"Meknes" *Meknes*, 1959 | sudden paralysis
+No. The cooking oil was mixed with machine oil. A poison for the nerves. >> T@"poison" *TOCP* in the oil | ✗ NOT an infection
+@quiz
+Was the Spanish flu born in Spain? >> ? *Spanish* flu: from Spain?
+Not necessarily. Spain only talked about it. >> = *Not necessarily*. Spain only reported it
+@recap
+Keep three things. Snow, the pump, the water. >> +@"Snow" *Snow* = pump, water, 1854
+Smallpox. The last case, then eradicated. >> + *Smallpox* = 1977, then 1980
+Morocco. The oil, not a germ. >> + *Morocco 1959* = toxic oil

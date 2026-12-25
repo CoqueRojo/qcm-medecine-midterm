@@ -1,0 +1,31 @@
+!title: Insulin: the hormone that stores
+!sub: Clinical Biochemistry
+!ac: #0f766e
+@open ef/sum/img/bc/bc-p17-22.png c=.02,.03,.98,.97
+In your pancreas, there are small islands. >> T Small *islands* in the pancreas
+Without them, you die in a few months. >> T Without them, you *die*
+They make insulin. >> T TITLE
+@big | The only one
+Many hormones raise the sugar. Only one lowers it. >> T@"Only" The *only* hormone that lowers glucose
+@fig ef/sum/img/bc/bc-p18-27.png w c=0,0,1,.85 cut | Two chains, and a spare part
+Chain A, twenty one amino acids. Chain B, thirty. Three bridges hold it. >> F && O@"Chain A" .25,.2,.24,.19 && O@"Chain B" .3,.69,.31,.17
+This part is the {C|C} peptide. An enzyme cuts it. >> F && O@"part" .69,.43,.08,.32
+They go out together, in the same number. So {C|C} peptide tells you what the patient makes himself. >> F
+@fig ef/sum/img/bc/bc-p18-29.png w mask=.86,.45,1,.63 | How sugar rings the bell
+Glucose enters the beta cell. It makes {ATP|A T P}. >> F && O@"Glucose" .08,.08,.09,.09 && O@"makes" .37,.28,.23,.08
+{ATP|A T P} closes the potassium door. >> F && O@"potassium" .32,.42,.22,.08
+Then the calcium door opens. And insulin jumps out. >> F && O@"calcium" .35,.68,.21,.08 && O@"insulin" .75,.37,.08,.28
+@fig ef/sum/img/bc/bc-p19-30.png w | One order: store!
+The liver and the muscle make glycogen. The liver stops making sugar. >> F && O@"liver" .18,.17,.17,.2 && O@"muscle" .52,.17,.15,.16
+The fat cell makes fat, and stops burning it. >> F && O@"fat cell" .85,.17,.13,.2
+@list | Follow a diabetic
+Glucose, every month. >> + *Glucose* | every month
+{HbA1c|H B A one C}, every two to three months. >> + *HbA1c* | every 2–3 months
+His haemoglobin is sick? Then fructosamine, every fifteen days. >> + *Fructosamine* | every 15 days, if haemoglobin disease
+@quiz
+Glucose opens the potassium door of the beta cell. True? >> ? Glucose *opens* the K⁺ door. True?
+False. {ATP|A T P} closes it. Then calcium comes in. >> = *False*: ATP closes K⁺, then Ca²⁺ enters
+@recap
+Keep three things. Twenty one, thirty, three. A, B, bridges. >> +@"Twenty" *21*, *30*, *3*: A chain, B chain, bridges
+{C|C} peptide goes out with insulin. >> + *C-peptide* leaves with insulin
+Insulin stores. It stops the burning of fat. >> + Insulin *stores*, lipolysis ↓
