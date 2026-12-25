@@ -32,7 +32,8 @@ window.EFM2SIGN = (() => {
   const INTRO = {
     all: 'In yellow, what tells you the answer at once: learn it by heart. In grey, what you find in many diseases: it never decides.',
     anat3: 'In yellow, what is true of this one only: learn it by heart. Below, the one it is confused with.',
-    vf: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.'
+    vf: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.',
+    phy2: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.'
   };
   const ASK = ['', 'In an older exam', 'Probably by the prof', 'Asked by the prof'], hot = x => x.a > 0;
   const asked = x => x.a ? `<span class="ks-a${x.a === 3 ? '' : ' o'}">${ASK[x.a]}</span>` : '';
