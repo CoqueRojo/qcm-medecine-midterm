@@ -14,6 +14,8 @@ window.EFM2CONF = (() => {
   const split = f => { const i = (f || '').indexOf('-'); return i < 0 ? [f || '', ''] : [f.slice(0, i), f.slice(i + 1)]; };   // "neuro-N3" → part, chapter
   // the chapters of a module, a part or one chapter: [part, chapter, tables, questions]
   const list = (mid, f) => { const [s, c] = split(f); return Object.entries(IX[mid] || {}).filter(([k]) => !s || k === s).flatMap(([k, o]) => Object.entries(o).filter(([h]) => !c || h === c).map(([h, n]) => [k, h, n[0], n[1]])); };
+  // the same without the chapters that are not on the final, unless one of them is asked for by name
+  const live = (mid, f) => split(f)[1] ? list(mid, f) : list(mid, f).filter(x => !X.notFin(mid, x[1]));
   const has = (mid, f) => list(mid, f).length > 0;
   const count = l => l.reduce((t, x) => t + x[2], 0);
   const st = key => (X.S().mix || {})[key] || null;
@@ -69,7 +71,7 @@ window.EFM2CONF = (() => {
   /* ---------- the mini-quiz ---------- */
   const mix = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // one entry per line of a table: the answer shows the whole line, so a line is asked once per round
-  const pool = (mid, f) => list(mid, f).flatMap(([s, c]) => tabs(mid, s, c).flatMap(t => t.r.map(r => ({ s, c, t, r, a: r[2] || r[1].map((_, i) => i) })).filter(x => x.a.length)));
+  const pool = (mid, f) => live(mid, f).flatMap(([s, c]) => tabs(mid, s, c).flatMap(t => t.r.map(r => ({ s, c, t, r, a: r[2] || r[1].map((_, i) => i) })).filter(x => x.a.length)));
   function pick(mid, f) {
     // the tables take turns, so that one long table does not fill the round
     const by = new Map(); mix(pool(mid, f)).forEach(q => { by.has(q.t) ? by.get(q.t).push(q) : by.set(q.t, [q]); });
@@ -134,7 +136,7 @@ window.EFM2CONF = (() => {
     });
   }
   function page(mid, f) {
-    const m = X.DATA[mid], mm = X.modMeta(mid), esc = X.esc, [sid, cid] = split(f), sb = m.subs.find(x => x.id === sid), l = list(mid, f);
+    const m = X.DATA[mid], mm = X.modMeta(mid), esc = X.esc, [sid, cid] = split(f), sb = m.subs.find(x => x.id === sid), l = live(mid, f);
     const cr = [X.C_S3, [mm.title, '#/s3/' + mid], ["Don't mix up", '#/mix/' + mid]]; if (cid) cr.push([cid, location.hash]);
     X.setNav('home'); X.crumbs(cr);
     const col = X.tc((sb || mm).color || mm.color);
@@ -153,11 +155,11 @@ window.EFM2CONF = (() => {
     const draw = () => {
       box.innerHTML = `<div class="cf-bar"><button class="btn go" type="button" data-cq>${ROUND} mixed questions${sb ? ' on ' + esc(sb.title) : ''}</button></div>` + subs.filter(x => !sid || x.id === sid).map(x => `${sid || subs.length < 2 ? '' : `<h2 class="sec">${esc(x.title)}</h2>`}
         <ul class="cf-i" style="--cc:${X.tc(x.color || mm.color)}">${list(mid, x.id).map(([s, c, n]) => { const r = st(`${mid}-${s}-${c}`);
-          return `<li><a href="#/mix/${mid}/${s}-${c}"><span class="code">${esc(c)}</span><span class="t"><b>${esc(X.sumTitle(mid, s, c))}</b><small>${tabs(mid, s, c).map(t => t.t.replace(/\?$/, '')).join(' · ')}</small></span><span class="n">${r ? `<em class="${r.ok === r.n ? 'ok' : ''}">${r.ok} / ${r.n}</em>` : many(n, 'table')}</span></a></li>`; }).join('')}</ul>`).join('');
+          return `<li><a href="#/mix/${mid}/${s}-${c}"><span class="code">${esc(c)}</span><span class="t"><b>${esc(X.sumTitle(mid, s, c))}</b>${X.notFin(mid, c) ? X.finB(mid, c) : ''}<small>${tabs(mid, s, c).map(t => t.t.replace(/\?$/, '')).join(' · ')}</small></span><span class="n">${r ? `<em class="${r.ok === r.n ? 'ok' : ''}">${r.ok} / ${r.n}</em>` : many(n, 'table')}</span></a></li>`; }).join('')}</ul>`).join('');
       $('[data-cq]', box).onclick = () => quiz(box, mid, f, draw);
     };
     draw();
   }
 
-  return { init(x) { X = x; }, view, fill, has, count: (mid, f) => count(list(mid, f)) };
+  return { init(x) { X = x; }, view, fill, has, count: (mid, f) => count(live(mid, f)) };
 })();

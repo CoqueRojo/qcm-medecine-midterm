@@ -6,7 +6,7 @@
    ch: how many questions a chapter is expected to get in one exam. From the real papers (Finals 2023 to 2026, midterms),
        the number of lectures of the chapter and what the profs insist on. A chapter that is not listed never comes:
    anat3  F1, F2a, F2b, F3a, F3b, O1, O2, O3   not on the final (list given by SAM, 16 Dec 2026)
-   bioc   C12 iron                              not on the exam
+   bioc   C6, C9, C12, C14                      not on the final (SAM, 25 Dec 2026): lipids, electrophoresis, iron, acid-base
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year */
 (() => {
   const CFG = {
@@ -26,12 +26,12 @@
       { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, ch: { E1a: 1.1, E1b: 1.4, E2: 2, E3: 1.2, E4a: 1.2, E4b: 1.1, E5: .9, E6a: 1.4, E6b: 1, E7: .7 } },
       { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, ch: { G1: .9, G2: 1.3, G3: 1, G4: 1.3, G5: 1.3, G6a: .8, G6b: .8, G7: 1, G8: .8, G9: 1.6, G10: 1.1, G11: 1.1 } }],
     bioc: [
-      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, ch: { C1: 4.2, C2: 4.3, C3: 4, C4: 3.5, C5a: 3.5, C5b: 2.2, C6: 3.2, C7: 4.6, C8: 4.5, C9: 3.3, C10: 4, C11: 4.5, C13: 3.3, C14: 1.2 } }],
+      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, ch: { C1: 5, C2: 5.1, C3: 4.7, C4: 4.1, C5a: 4.1, C5b: 2.6, C7: 5.4, C8: 5.3, C10: 4.7, C11: 5.3, C13: 3.7 } }],
     hist: [
       { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, ch: { H0: 1.5, H1: 3.4, H2: 3.4, H3: 3.4, H4: 3.4, H5: 3.6, H6: 2.8, H7: 3.5 } },
       { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, ch: { A0: 3, A1: 5.5, A2: 4.5, A3: 4.5, A4: 7.5 } }],
   };
-  const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C12'] };   // told on the page
+  const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const N = 50, MIN = 60;
   const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat) && !q.im;   // im: Immunology module, other profs
 
@@ -124,7 +124,7 @@
     return { ids, parts: split };
   }
   const chapters = mid => (CFG[mid] || []).flatMap(p => Object.keys(p.ch));
-  const api = { N, MIN, CFG, OFF, usable, isProf, twin, draw, chapters, SETS: {} };
+  const api = { N, MIN, CFG, OFF, usable, isProf, likely, twin, draw, chapters, SETS: {} };
   if (typeof window !== 'undefined') window.EFM2_FINALS = api;
   if (typeof module !== 'undefined') module.exports = api;
 })();

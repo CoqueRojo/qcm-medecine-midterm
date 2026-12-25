@@ -22,7 +22,8 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; 
     await go('#/s3/bioc/bc/td');
     const tds = await p.$$eval('.tdl li', x => x.map(e => e.textContent.replace(/\s+/g, ' ').trim()));
     ok(tds.length === 6, tag + ' 6 tutorials listed: ' + tds.join(' | '));
-    ok(/Start · 117 questions/.test(await p.textContent('[data-go=practice]')), tag + ' start all 117');
+    ok(/Start · 78 questions/.test(await p.textContent('[data-go=practice]')), tag + ' start the 78 of the chapters on the final');
+    await p.click('[data-all]'); await p.waitForTimeout(200); ok(/Start · 117 questions/.test(await p.textContent('[data-go=practice]')), tag + ' all chapters: 117');
     await p.screenshot({ path: `${OUT}/${tag}-td-page.png`, fullPage: true });
     // TD 2 from its line: case 4 has results given step by step
     await p.click('.tdl [data-td="1"]'); await p.waitForTimeout(500);

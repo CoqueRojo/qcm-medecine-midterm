@@ -45,8 +45,8 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     // the formulas sheet
     for (const mid of ['bioc', 'phy2']) {
       await p.goto(URL + '#/sheet/' + mid); await p.waitForTimeout(700);
-      const s = await p.evaluate(mid => ({ want: EFM2_SHEETS[mid].reduce((t, c) => t + c.items.length, 0), wch: EFM2_SHEETS[mid].length, n: document.querySelectorAll('.sh-t tr, .sh-f').length, ch: document.querySelectorAll('.sh-ch').length, link: [...document.querySelectorAll('.sh-ch h3 a')].every(a => /\/summary\//.test(a.getAttribute('href'))), pr: !!document.querySelector('#shprint') }), mid);
-      ok(s.n === s.want && s.ch === s.wch && s.n > 30 && s.link && s.pr, `${tag} sheet ${mid}: ${s.n} lines in ${s.ch} chapters, each linked to its summary, print button`);
+      const s = await p.evaluate(mid => ({ want: EFM2_SHEETS[mid].filter(c => !(EFM2_FINALS.OFF[mid] || []).includes(c.ch)).reduce((t, c) => t + c.items.length, 0), wch: EFM2_SHEETS[mid].filter(c => !(EFM2_FINALS.OFF[mid] || []).includes(c.ch)).length, n: document.querySelectorAll('.sh-t tr, .sh-f').length, ch: document.querySelectorAll('.sh-ch').length, link: [...document.querySelectorAll('.sh-ch h3 a')].every(a => /\/summary\//.test(a.getAttribute('href'))), pr: !!document.querySelector('#shprint') }), mid);
+      ok(s.n === s.want && s.ch === s.wch && s.n > 20 && s.link && s.pr, `${tag} sheet ${mid}: ${s.n} lines in ${s.ch} chapters, each linked to its summary, print button`);
     }
     if (tag === 'pc') {
       await p.emulateMedia({ media: 'print' });

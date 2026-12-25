@@ -25,7 +25,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   check('#/eve opens the next exam that has a sheet', /^#\/eve\/\w+/.test(await p.evaluate(() => location.hash)), await p.evaluate(() => location.hash));
   for (const mid of mods) {
     await p.evaluate(m => { location.hash = '#/eve/' + m; }, mid); await p.waitForTimeout(400);
-    const want = await p.evaluate(m => window.EFM2_EVE.ch[m].length, mid);
+    const want = await p.evaluate(m => window.EFM2_EVE.ch[m].filter(c => !(EFM2_FINALS.OFF[m] || []).includes(c.ch)).length, mid);
     const got = (await p.$$('.ev-ch')).length;
     check(`${mid}: one card per chapter`, got === want && /The morning sheet/.test(await p.textContent('main h1')), `${got}/${want}`);
     const dead = await p.evaluate(() => [...document.querySelectorAll('.ev-ch h3 .t')].filter(x => !x.textContent.trim() || /^[A-Z]+\d+[a-z]?$/.test(x.textContent.trim())).length);

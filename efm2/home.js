@@ -11,7 +11,7 @@ window.EFM2HOME = (() => {
   function advance(mid) {
     const M = X.DATA[mid], st = (X.S().cal && X.S().cal.st) || {}, learned = X.learned(mid), skip = X.NOPLAN[mid] || [], out = { subs: {}, ch: {}, n: 0, done: 0, p: 0 };
     for (const c of M.chapters) {
-      if (skip.includes(c.id) || st[`L|${mid}|${c.id}`] === 2 || st[`L|${mid}|${X.chBase(c.id)}`] === 2) continue;
+      if (skip.includes(c.id) || X.notFin(mid, c.id) || st[`L|${mid}|${c.id}`] === 2 || st[`L|${mid}|${X.chBase(c.id)}`] === 2) continue;
       const z = X.chState(mid, c.sub, c.id), parts = [], seen = learned(c.id);
       if (z.sums.length || seen) parts.push(seen ? 1 : z.read / z.sums.length);
       if (z.st.n) parts.push(z.st.ans / z.st.n);

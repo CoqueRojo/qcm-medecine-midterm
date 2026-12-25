@@ -448,3 +448,13 @@ body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
 .vc.on .vc-p{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--mc)}
 @media (hover:hover){.vc:hover b{text-decoration:underline}.vgo:hover{background:#ffdc6b}}
 @media (max-width:560px){.vcs{grid-template-columns:repeat(2,1fr);gap:13px 8px}.vc{font-size:14.5px}.vc-g{width:32px;height:32px;left:5px;bottom:5px}.vc-p small{right:5px;bottom:5px;font-size:12px}.vgo{font-size:16px;padding:8px 13px}.vgo .ic{width:28px;height:28px}.vlk .btn{flex:1 1 42%;box-sizing:border-box;text-align:center}}
+
+/* the chapters that are not on the final: still here to read, greyed */
+.finb.no{background:color-mix(in srgb,var(--muted) 16%,var(--card));color:var(--ink)}
+.dp-l .tt .finb.no,.tri .tt .finb.no{color:var(--ink)}
+.chl li.nofin .code,.chs li.nofin .code{background:var(--card2);color:var(--muted)}
+.cell.nofin{opacity:.45}
+.chg-no{margin:21px 0 5px;font-size:18.5px;font-weight:800}
+.chg.no button{border-style:dashed;background:transparent}
+.chg.no button b{color:var(--muted)}
+.offl{margin:21px 0 0}
