@@ -68,7 +68,7 @@ window.EFM2TOOLS = (() => {
     ['2026-12-25', '#/s3', 'Essentials: a button in each course summary that keeps only the lines that come up in the exam'],
     ['2026-12-25', '#/s3', '25 real questions of the midterm 2025-26: History of Medicine and Endocrine Semiology'],
     ['2026-12-25', '#/quick', 'Report a mistake: a button on every question, to say what is wrong in it'],
-    ['2026-12-25', '#/videos', 'Short videos: one for each big chapter, now in every module'],
+    ['2026-12-25', '#/videos', 'New long videos: the whole chapter in 5 to 8 minutes, starting with Immune system'],
     ['2026-12-25', '#/final', 'Final exam training: the questions are balanced between all the chapters of the exam'],
     ['2026-12-25', '#/s3/bioc', 'Clinical Biochemistry: the four chapters that are not on the final are marked and left out of the training'],
     ['2026-12-24', '#/s3/vf/vf', 'Vital Functions: a new chapter, Immune system'],

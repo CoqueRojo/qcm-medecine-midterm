@@ -432,12 +432,12 @@ const EFM2 = (() => {
     return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
-  const PAGES = [['#/videos', 'play', 'Short videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+  const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
   // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
   function modTools(mid, sid) {
     const l = [], one = subsOf(mid).length < 2, f = one ? '' : sid || '', to = f ? '/' + f : '', many = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
-    { const v = clipsOf(mid, f); if (v.length) l.push(['#/videos/' + mid + to, 'play', 'Short videos', many(v.length, 'video'), 'vdk']); }
+    { const v = clipsOf(mid, f); if (v.length) l.push(['#/videos/' + mid + to, 'play', 'Videos', many(v.length, 'video'), 'vdk']); }
     if (SIGN.has(mid, f)) l.push(['#/signs/' + mid + to, 'sign', 'Key signs', many(SIGN.count(mid, f), 'sign') + ' to know by heart', 'ks-lk']);
     if (QUICK.has(mid, f)) l.push(['#/quick/' + mid + to, 'quick', 'Quick fire', many(QUICK.count(mid, f), 'question'), 'qf-lk']);
     { const w = WEAK.count(mid, f); if (w.all) l.push(['#/weak/' + mid + to, 'weak', 'My weak points', `${w.all} to correct`]); }
@@ -716,7 +716,7 @@ const EFM2 = (() => {
     k = Math.max(0, Math.min(k || 0, vids.length - 1)); const v = vids[k];
     el.innerHTML = `<div class="vplay"><div class="vframe">${v.clip ? `<video src="clips/${esc(v.clip)}.mp4?v=${v.v}" poster="clips/${esc(v.clip)}.webp?v=${v.v}" controls playsinline preload="metadata" aria-label="${esc(v.t)}"></video><button type="button" class="vgo" aria-label="Play the video: ${esc(v.t)}">${EFM2IC('play')}<span>Play · ${v.min} min</span></button>` : `<iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}</div>
       ${vids.length > 1 ? `<div class="vparts">${vids.map((x, j) => `<button class="vpart ${j === k ? 'on' : ''}" data-vk="${j}" title="${esc(x.t)}">Part ${j + 1}</button>`).join('')}</div>` : ''}
-      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Short video of the whole chapter · ${v.min} min` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>`}</span></p></div>`;
+      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Video of the whole chapter · ${v.min} min` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>`}</span></p></div>`;
     el.querySelectorAll('[data-vk]').forEach(b => b.onclick = () => vidPlayer(el, vids, +b.dataset.vk));
     const own = el.querySelector('video'), go = el.querySelector('.vgo');
     if (own) { own.onplay = () => { go.hidden = true; }; go.onclick = () => { own.play().catch(() => { }); own.focus({ preventScroll: true }); }; }
@@ -735,14 +735,14 @@ const EFM2 = (() => {
     const m = DATA[mid], mm = modMeta(mid), all = clipsOf(mid);
     if (sid && !all.some(x => x.sid === sid)) sid = ch = '';
     const want = ch && chVids(mid, sid, ch)[0], i = want ? all.findIndex(x => x.v.clip === want.clip) : -1, cur = all[i];
-    setNav('home'); crumbs([C_S3, cMod(mm), ['Short videos', '#/videos/' + mid]].concat(cur ? [[cur.v.t, '#']] : []));
+    setNav('home'); crumbs([C_S3, cMod(mm), ['Videos', '#/videos/' + mid]].concat(cur ? [[cur.v.t, '#']] : []));
     const card = x => `<li><a class="vc${x === cur ? ' on' : ''}" href="${vidHref(mid, x.sid, x.c.id)}"${x === cur ? ' aria-current="true"' : ''}><span class="vc-p"><img src="clips/${esc(x.v.clip)}.webp?v=${x.v.v}" alt="" loading="lazy" width="1280" height="720"><span class="vc-g">${EFM2IC('play')}</span><small>${x.v.min} min</small></span><b>${esc(x.v.t)}</b></a></li>`;
     const subs = m.subs.filter(s => all.some(x => x.sid === s.id) && (cur || !sid || s.id === sid));
     let h = `<div class="vds" style="--mc:${tc(mm.color)}">`;
     if (cur) {
       const base = subLink(mid, sid), sm = chSums(mid, sid, ch), q = m.q.some(x => x.ch === ch && x.cat !== 'other'), nx = all[i + 1];
       h += `<h1 class="vh">${esc(cur.v.t)}</h1><div id="vbig"></div><nav class="vlk" aria-label="After the video">${sm.length ? `<a class="btn ghost" href="${base}/summary/${encodeURIComponent(sm[0])}">Read the course</a>` : ''}${q ? `<a class="btn ghost" href="${base}/exam/${encodeURIComponent(ch)}">Prof questions</a>` : ''}${nx ? `<a class="btn" href="${vidHref(mid, nx.sid, nx.c.id)}">Next video: ${esc(nx.v.t)}</a>` : ''}</nav>`;
-    } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Short videos</h1><p>One video for each big chapter, about 2 minutes: the key ideas, the exam traps and one question to answer. Tap a picture to watch.</p></header>`;
+    } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Videos</h1><p>One video for each big chapter. The new ones explain the whole chapter, part by part, in 5 to 8 minutes. The short ones, about 2 minutes, are being replaced. Tap a picture to watch.</p></header>`;
     h += subs.map(s => { const l = all.filter(x => x.sid === s.id); return `<section class="mp-s" style="--mc:${tc(s.color)}"><h2>${esc(s.title)} <small>${l.length} video${l.length > 1 ? 's' : ''}</small></h2><ul class="vcs">${l.map(card).join('')}</ul></section>`; }).join('') + '</div>';
     $('#app').innerHTML = h;
     if (cur) { vidPlayer($('#vbig'), [cur.v], 0); $('#vbig video').play().catch(() => { }); }   // the tap on the picture is the go; a browser that refuses shows the big button
@@ -893,7 +893,7 @@ const EFM2 = (() => {
     const pics = picsOf(key);
     const clip = !!(svids[0] && svids[0].clip);   // our short video opens the chapter; a YouTube lesson stays after the explanations
     const parts = [...(clip ? [['w', 'Video']] : []), ['k', 'Key signs'], ['u', 'Understand'], ['p', 'Describe'], ...(clip ? [] : [['w', 'Video']]), ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['m', 'Mix-ups'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'k' || SIGN.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'm' || CONF.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'p' || pics.length) && (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
-    const vsec = svids.length ? `<section id="w" class="part${clip ? ' own' : ''}"><h2 class="ph${clip ? ' vh' : ''}">${clip ? `The chapter in ${svids[0].min} minutes` : 'Video lesson'}</h2>${clip ? '' : `<p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p>`}<div id="vview"></div>${clip ? `<p class="vall"><a href="#/videos/${d.mod}">All the short videos</a></p>` : ''}</section>` : '';
+    const vsec = svids.length ? `<section id="w" class="part${clip ? ' own' : ''}"><h2 class="ph${clip ? ' vh' : ''}">${clip ? `The chapter in ${svids[0].min} minutes` : 'Video lesson'}</h2>${clip ? '' : `<p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p>`}<div id="vview"></div>${clip ? `<p class="vall"><a href="#/videos/${d.mod}">All the videos</a></p>` : ''}</section>` : '';
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
       <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : notFin(d.mod, cid) ? `<p class="finl">${NOFB}<span>This chapter will not be asked, ${fmtDate(modMeta(d.mod).date)}. It stays here to be read.</span></p>` : ''}<h1>${d.title}</h1>
         <p class="src">Source: ${d.src.url ? `<a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>` : esc(d.src.file)}${d.src.pages ? `, pages ${esc(d.src.pages)}` : d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
@@ -2673,7 +2673,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Short videos' }[a];
+      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
       return pg ? pg + (DATA[b] ? ' · ' + mt(b) : '') : 'Home';
     } catch (_) { return a || 'Home'; }
   }

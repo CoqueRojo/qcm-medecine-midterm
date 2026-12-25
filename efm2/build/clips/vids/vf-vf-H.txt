@@ -1,41 +1,142 @@
 !title: The two armies of the body
 !sub: Vital Functions · Immune system
 !ac: #7a3b86
-@open ef/slides/vf-immune/35.webp c=.76,.44,.92,.7
-A young woman eats a peanut, for the second time in her life. >> T A peanut, for the *second* time
-In a few minutes, her face swells, and she cannot breathe. >> T Her face swells. She *cannot breathe*.
-The first time, nothing happened. Why? >> T TITLE
-@fig vf-vf-H1-0 w | Two armies, two speeds
-A microbe arrives. First, a wall. The skin, and the mucus. >> F && H@"microbe" Microbe && H@"wall" Epithelia
-Behind the wall, the guards. Macrophages, mast cells, dendritic cells. >> F && H@"guards" Tissue sentinels
-They call the neutrophils, by the blood. This is innate immunity. It works in hours. >> F && H@"neutrophils" Phagocytes && H@"innate" INNATE && H@"hours" hours (0–12 h)
-The second army is adaptive. The lymphocytes. They must multiply first, so they need days. >> F && H@"adaptive" ADAPTIVE && H@"lymphocytes" Lymphocytes && H@"days" days (1–5)
-@big | How do they see the enemy?
-The first army does not know the name of the microbe. It sees two alarms. {PAMP|pamps}, from microbes. {DAMP|damps}, from damaged cells. >> T@"first" *PAMP* = microbe, *DAMP* = damaged cell | seen by the pattern receptors (PRR)
-@fig vf-vf-H2-0 | The trap in the blood: complement
-Proteins in the blood wait for microbes. This is complement. Three doors, and they all meet at {C3|C three}. >> F && H@"doors" Alternative;Classical;Lectin && H@"meet" C3 && N@"meet" 3 doors, all meet at *C3*
-{C3a|C three A} and {C5a|C five A} call for help. This is inflammation. >> F && H@"call" C3a, C5a && N@"inflammation" *C3a, C5a*: inflammation
-{C3b|C three B} puts butter on the microbe. The phagocyte eats it better. >> F && H@"butter" C3b && H@"eats" OPSONISATION && N@"butter" *C3b*: opsonisation, "butter"
-And {C5b to C9|C five B, to C nine}, make a hole. The microbe explodes. >> F && H@"hole" C5b && N@"hole" *C5b–C9*: a hole, the MAC
-@vs The second army: B and T | B cells | T cells
-{B|bee} cells make antibodies. They catch the microbes outside the cells. >> L@"antibodies" *antibodies* && L@"outside" microbes *outside* the cells
-{T|tea} cells look inside the cells. {CD4|C D four} helps. {CD8|C D eight} kills the sick cell. >> R@"inside" microbes *inside* the cells && R@"C D four" *CD4* helps && R@"C D eight" *CD8* kills
-@fig ef/slides/vf-immune/26.webp c=.17,.255,.93,.94 cut | Memory
-First contact. The answer is slow, and small. >> F && O@"slow" .46,.72,.08,.13 && N@"slow" 1st contact: *slow, small*
-Second contact, with the same antigen. The answer is fast, and high. This is memory. This is how a vaccine works. >> F && O@"fast" .745,.62,.09,.27 && N@"fast" 2nd contact: *fast, high* && N@"vaccine" = how a *vaccine* works
-@fig vf-vf-H4-0 w | Our patient: too strong
-Now the peanut. At the first contact, no sign. But the {B|bee} cells make {IgE|I G E}, and it sits on the mast cells. >> F && H@"first" 1st contact && H@"I G E" makes IgE && H@"sits" IgE sits
-Second contact. The mast cells open, in minutes. Histamine comes out. >> F && H@"Second" 2nd contact && H@"open" degranulates && H@"Histamine" Histamine
-The vessels open, and the bronchi close. This is anaphylaxis. The first treatment is adrenaline, in the muscle of the thigh. Without waiting. >> F && H@"vessels" Vasodilation && H@"bronchi" bronchospasm
-@list | When the army goes wrong
-Too weak. From birth, the most common is {IgA|I G A} deficiency. The most dangerous is {SCID|skid}. Later in life, think of {HIV|H I V}. >> +@"weak" Too *weak* | IgA deficiency (common), SCID (grave), HIV
-Too strong. It is allergy. >> +@"strong" Too *strong* | allergy: IgE, mast cells, histamine
-Against self. Lupus touches many organs. Multiple sclerosis destroys the myelin. >> +@"self" Against *self* | lupus, multiple sclerosis
-Against a graft. In minutes, it is old antibodies. In days or weeks, it is {T|tea} cells. In months or years, it is fibrosis. >> +@"graft" Against a *graft* | minutes: antibodies; weeks: T cells; years: fibrosis
+!parts: The first army: innate immunity | The attack: complement, cytokines, eating | The second army: B and T cells | Too weak, too strong, against self | Cancer, vaccines, grafts
+@stage
+A young woman eats a peanut, for the second time in her life. >> I w:face;long=1;m=ok 32,45,1.7 && I p:peanut 66,45,1.4 && t 50,90,46 A peanut, for the *second* time
+In a few minutes, her face swells, and she cannot breathe. >> X p && V w m=o;sweat=1;c=#ee9a86 && P w && I l:lungs;f=5 68,45,1.7 && X t0 && t 50,90,46 Her face swells. She *cannot breathe*.
+The first time, nothing happened. Why? >> V w m=sad && X l t1 && I q:q 68,45,1.6 && t 50,90,46 The first time: *nothing*. Why?
+To understand, we must meet the two armies of the body. >> X w q t2 && t 50,44,68 *The two armies of the body* && I a:shield;s=1 30,72,1 && I b:shield;s=2;c=#7a3b86 70,72,1
+@part 1
+Part one. The first army. Innate immunity.
+@stage | Four jobs
+The immune system has four jobs. It sees the danger. It leaves our own cells in peace. It kills the enemy. It repairs. >> I a:eye@"sees" 14,42,1.2 | sees the *danger* && I b:ok@"leaves" 38,42,1.2 | tolerates *self* && I c:bacteria@"kills" 62,42,1.2 | *kills* the enemy && I d:sponge@"repairs" 86,42,1.2 | *repairs*
+@table w=.2 | Two armies, two speeds | | Innate | Adaptive
+The first army is innate. It answers in hours. The second one is adaptive. It needs days. >> + Speed | *hours* (0–12 h) | *days* (1–5)
+Why so slow? Its cells must first multiply. >> + Why? | ready before the infection | must *multiply* first
+Careful. The {NK|N K} cell is a lymphocyte, but it is innate. >> + Who? | skin, phagocytes, mast cells, complement, *NK cells* | *B* and *T* lymphocytes
+And only the second army keeps a memory. >> + Memory | no | *yes*
+@bars - 200 | Where do the lymphocytes live? (billions)
+Where are most of the lymphocytes? Not in the blood. In the lymph nodes. Then the spleen. >> +@"In the lymph" Lymph nodes | 190 && +@"spleen" Spleen | 70
+Then the bone marrow and the gut. The blood has only ten billion. >> + Bone marrow | 50 && +@"gut" Intestines | 50 && +@"blood" Blood | 10 | only 10
+@stage | Three lines of defence
+Think of a castle. First, the wall. It is the skin and the mucus. >> I m:bacteria 8,40,.9 && I w:wall@"wall" 24,40,1.3 | *1. Door*: skin, mucus
+Behind it, the guards of the tissue. Macrophages, dendritic cells, mast cells. >> M m 39,40,.8 && I a:macrophage@"Macrophages" 52,20,.8 && I b:dendritic@"dendritic" 63,40,.8 && I c:mast@"mast" 52,60,.8 && t@"guards" 54,90,28 *2. Tissue*: the guards
+And in the blood, proteins are waiting. This is complement. >> I v:vessel@"blood" 87,40,1.15 | *3. Blood*: complement && I d:dots@"proteins" 87,40,.6
+@vs Two reactions, two enemies | bacteria: Inflammation | virus: Antiviral defence
+Against microbes outside the cells, the answer is inflammation. White cells and proteins come. >> L@"outside" against microbes *outside* the cells && L@"White" leukocytes and proteins come
+Against viruses, {NK|N K} cells kill the sick cell, and type one interferons stop the copy. >> R@"viruses" against *viruses*, inside the cells && R@"N K" *NK cells* kill the infected cell && R@"type" *type I interferons* block the copy
+@stage | How do they see the enemy?
+The first army does not know the name of the microbe. It has simple alarms, the pattern receptors. >> I m:bacteria 12,32 && I r:receptor 45,45,1.5 | pattern receptor (*PRR*)
+They see two things. {PAMPs|pamps}, a pattern that many microbes share. And {DAMPs|damps}, pieces of our damaged cells. >> V m x=1 | *PAMP* = microbe && I d:cell;c=#c98a6a@"pieces" 12,74 | *DAMP* = damaged cell && A m r && A@"pieces" d r
+@table w=.3 | Where are the receptors? | Place | Receptor | It sees
+These receptors wait in three places. On the surface. >> + Cell *surface* | TLR, lectin receptor | bacterial wall, sugars
+In the endosome, for what the cell has eaten. >> + *Endosome* | TLR | microbial nucleic acids
+And in the cytosol. {NLR|N L R} for damage, {RLR|R L R} for viral {RNA|R N A}. >> + *Cytosol* | NLR · RLR · DNA sensor | bacteria, damage · viral RNA · DNA
+@table w=.2 | Two big eaters | | neutrophil: Neutrophil | macrophage: Macrophage
+Two cells eat the microbes. The neutrophil comes first, and dies in one or two days. The macrophage can live for years. >> + Life | *1–2 days*, first to come | weeks to *years*
+The neutrophil burns with oxygen. The macrophage uses nitric oxide. >> + Weapon | *ROS* burst, enzymes | *NO* (iNOS)
+And the macrophage talks a lot. It makes many cytokines. >> + Cytokines | few | *many*: TNF, IL-1, IL-6, IL-12
+@list | In the clinic
+High neutrophils with fever? Think of bacteria. In a viral infection, they are usually normal. >> + neutrophil: High *neutrophils* + fever | bacteria && +@"viral" virus: Neutrophils normal, *lymphocytes* can fall | virus
+And never say macrophage in the blood. There, it is a monocyte. In the liver, it is the Kupffer cell. >> x@"never" Macrophage in the blood | no: *monocyte* && +@"liver" In tissues it changes its name | liver: Kupffer · brain: microglia
+@part 2
+Part two. How does the first army attack?
+@fig vf-vf-H2-0 | Complement: three starts, one meeting point
+Complement is a line of dominoes, in the plasma. >> F
+Three starts. Alternative, on the microbe. Classical, on an antibody. Lectin, with the mannose lectin. They all meet at {C3|C three}. >> F && H@"Alternative" Alternative && H@"Classical" Classical && H@"Lectin" Lectin && H@"meet" C3 && N@"meet" all meet at *C3*
+Then, three effects. {C3a and C5a|C three A and C five A}. A, for alarm. >> F && H C3a, C5a && N@"alarm" *a* = alarm: inflammation
+{C3b|C three B} is butter on the microbe. The phagocyte eats it better. This is opsonisation. >> F && H C3b && H@"opsonisation" OPSONISATION && N@"butter" *C3b* = butter: opsonisation
+And {C5b to C9|C five B, to C nine}, make a hole. The microbe bursts. >> F && H C5b && N@"hole" *C5b–C9* = the hole (MAC)
+@table w=.27 | Cytokines: the messages | Message | From | It says
+Cytokines are messages. {TNF and IL-1|T N F, and I L one}, say alarm. They give fever. >> + *TNF, IL-1* | macrophages | alarm: open the vessel, *fever*
+{IL-6|I L six} tells the liver to make the acute phase proteins. >> + *IL-6* | macrophages, endothelium | liver: acute-phase proteins
+{IL-12|I L twelve} calls interferon gamma, and this wakes up the macrophage. >> + *IL-12* → *IFN-γ* | dendritic cells → NK, T | wake up the *macrophage*
+Interferon alpha and beta fight viruses. >> + *IFN-α, β* (type I) | many cells | stop the *virus*
+And {IL-10|I L ten}, with {TGF|T G F} beta, are the brakes. >> + *IL-10, TGF-β* | macrophages, T cells | the *brakes*
+@flow | How a white cell leaves the blood
+How does a neutrophil leave the blood? First, it rolls on the selectins, like a ball on velcro. >> + neutrophil: Roll | on *selectins*, weak
+Chemokines switch on its integrins. >> + dots;c=#17955a: Switch | *chemokines* activate the integrins
+The integrins hold, and the cell stops. >> + lock: Stick | on *integrins*, strong
+Then it crosses the wall. >> + vessel: Cross | through the endothelium
+@flow | Eat, fuse, kill
+Now it eats. It binds the microbe, and closes a bag around it. >> + bacteria: Bind | lectin or C3 receptor && +@"bag" macrophage: Phagosome | the bag closes
+A lysosome joins the bag. Here, in the phagolysosome, the microbe dies. >> +@"joins" dots;c=#8a62c0: Phagolysosome | bag + lysosome && +@"dies" fire: Kill | ROS, NO, enzymes
+@stage | The bridge to the second army
+One last job. A lymphocyte needs two signals. Signal one is the antigen. >> I l:lympho;s=T 72,48,1.6 | lymphocyte && I a:mol;c=#cf3336 20,26 | *signal 1*: the antigen && A@"antigen" a l
+Signal two is the danger, shown by the first army. No danger, no war. >> I b:warn 20,72 | *signal 2*: the danger && A@"danger" b l && P@"No danger" l
 @quiz
-A tumour hides its {MHC one|M H C one}. The {CD8|C D eight} cells cannot see it. Who can kill it? >> ? A tumour loses *MHC I*. CD8 is blind. Who kills it?
-The {NK|N K} cell. It looks for cells without {MHC one|M H C one}. >> = The *NK cell*: it hunts cells without MHC I
-@recap
-Keep three things. Innate is hours. Adaptive is days, and it has memory. >> +@"Innate" *Innate* = hours, *adaptive* = days + memory
-{C3b|C three B} is butter. {C3a and C5a|C three A and C five A} are alarms. {C5b to C9|C five B to C nine} is a hole. >> + *C3b* butter, *C3a C5a* alarm, *C5b–C9* hole
-Anaphylaxis. Adrenaline in the thigh, first. >> + Anaphylaxis → *IM adrenaline*, thigh, first
+Which piece of complement is the butter on the microbe? >> ? Which piece of complement is the *butter* on the microbe?
+{C3b|C three B}. Not {C3a|C three A}. A is the alarm. >> = *C3b*. (C3a is the alarm.)
+@part 3
+Part three. The second army. Slow, but precise.
+@table w=.2 | Outside, or inside the cell? | | lympho;s=B: B cell | lympho;s=T4;c=#17955a: Helper T (CD4) | lympho;s=T8;c=#cf5a3a: Killer T (CD8)
+Three soldiers. The {B|bee} cell fights outside the cells. Helper {T|tea}, for a microbe eaten, but still alive. Killer {T|tea}, for a virus inside a cell. >> + Enemy | *outside* the cells | eaten, still alive | *inside* a cell
+The {B|bee} cell shoots antibodies. The helper wakes up the macrophage. The killer destroys the sick cell. >> + Weapon | *antibodies* | *cytokines* | *kills* the cell
+The helper reads {MHC two|M H C two}. The killer reads {MHC one|M H C one}. Four times two, eight. Eight times one, eight. >> + Reads | the antigen itself | MHC *II* | MHC *I*
+@stage | Why do we need T cells?
+Look. The virus is inside the cell. The antibody cannot enter. >> I c:cell 60,45,2.1 | infected cell && I v:virus 60,42,.7 && I a:antibody 20,45,1.2 | antibody && B@"cannot" a c
+So the killer {T|tea} cell makes a hole with perforin, and sends granzyme. The cell dies quietly, by apoptosis. >> X a a>c && I t:lympho;s=T8;c=#cf5a3a 20,45,1.4 | killer T && A@"perforin" t c | perforin, granzyme && V@"dies" c c=#9aa6b2 | *apoptosis* && X@"dies" v
+@stage | Four properties
+Four properties. Special Doctors Memorise Names. >> t 50,12,34 *S*pecial *D*octors *M*emorise *N*ames
+Specificity, one key for one lock. Diversity, millions of keys. Memory. And non reactivity to self. >> I a:key@"Specificity" 14,50,1.2 | *Specificity* && I b:cocci@"Diversity" 38,50,1.2 | *Diversity* && I c:book@"Memory" 62,50,1.2 | *Memory* && I d:shield@"non" 86,50,1.2 | *Non-reactivity* to self
+@plot 0,60,0,10 | The second time is faster | days | antibodies
+Watch the memory. First contact with antigen {X|ex}. The answer is slow, and small. >> m 2,0,u X && C #1278ac : 2,.1 8,.4 12,2 16,3 20,2.4 26,1.2 30,.9
+Later, the same {X|ex} comes again, with a new one, {Y|why}. The answer to {X|ex} is fast and very high. >> m 31,.9,u X + Y && C@"fast" #7a3b86 anti-X: 31,.9 34,3 38,8 42,9 48,8.4 58,7.4
+But for {Y|why}, it is slow and low. It is the first time. Memory works only for the enemy you know. >> C@"slow" #e08a1e anti-Y: 31,.1 38,.5 43,2 47,2.8 52,2.1 58,1.3
+@stage | The quiet work of every day
+And every day, macrophages eat our dead cells in silence, with {IL-10 and TGF|I L ten, and T G F} beta. No inflammation. >> I d:cell;c=#aab4bd 14,45,.9 | dead cell && I m:macrophage 45,45,1.5 | eats in *silence* && A d m && t@"I L" 76,45,38 *IL-10, TGF-β*: no inflammation
+@part 4
+Part four. When the army goes wrong. Too weak, too strong, or against self.
+@table w=.2 | Too weak, from birth | | antibody: IgA deficiency | baby: SCID
+Think of a guard dog. First, the dog sleeps. This is immunodeficiency. Primary means genetic, from birth. >> + Primary = | genetic, seen in childhood | genetic, seen in the *first months*
+{IgA|I G A} deficiency is the most common. Often, there is no sign at all. {SCID|Skid} is rare, but terrible. No {T|tea} cells, no {B|bee} cells. >> + What? | the *most common*, often silent | no *T*, no *B* cells
+For {SCID|skid}, it is an emergency. The child needs a bone marrow transplant. And never a live vaccine. >> +@"emergency" Treat | the infections | *bone marrow* graft, no live vaccine
+@list | Too weak, later in life
+Secondary means later, with a cause. {HIV|H I V} destroys the {CD4|C D four} cells. >> + virus: *HIV* | destroys the CD4 T cells
+Drugs, like chemotherapy, or long corticosteroids. >> + pill: *Drugs* | chemotherapy, corticosteroids, immunosuppressants
+And diseases, like diabetes, or kidney failure. >> + kidney: *Diseases* | diabetes, renal or hepatic failure, blood cancers
+Then old infections wake up, like tuberculosis, or herpes. >> x Old infections wake up | tuberculosis, herpes
+@vs Too strong: the words | peanut: Allergy | person: Atopy
+Second, the dog barks at the postman. This is allergy, an immune reaction against something harmless. >> L@"immune" an *immune* reaction to something *harmless*
+Atopy is not a disease. It is a family tendency to make {IgE|I G E}. >> R@"Atopy" *not* a disease && R@"tendency" a *tendency* to make IgE
+@stage | Now we understand our patient
+Her first peanut. No sign. But the {B|bee} cells made {IgE|I G E}, and it sat on the mast cells. The bomb was ready. >> I p:peanut 9,26,.9 | *1st* contact && I b:lympho;s=B@"bee" 31,26 | B cell && A@"bee" p b && I m:mast@"mast" 70,26,1.2 | mast cell && A@"I G E" b m | IgE
+The second peanut. The mast cells open, in minutes. Histamine and leukotrienes come out. >> I q:peanut 9,76,.9 | *2nd* contact && V@"open" m open=1 | *histamine*, leukotrienes && A@"mast" 14,68 62,38 && P@"open" m
+The vessels open, and leak. The bronchi close. This is anaphylaxis. >> I v:vessel;w=2;v=60@"vessels" 42,78 | dilate and *leak* && I l:lungs;f=5@"bronchi" 70,78,.9 | *bronchospasm*
+@flow | Anaphylaxis: what do you do?
+What do you do? First, adrenaline, in the muscle of the thigh. It closes the vessels, and opens the bronchi. >> + syringe: Adrenaline IM | *thigh*, first, now
+Then lie her down, legs up. Give oxygen and fluids. >> + floor;up=1: Lie down | legs up && +@"oxygen" drop;c=#3a9dcb: Oxygen, fluids
+Antihistamines and corticosteroids come after. They do not save the airway. >> + pill: Antihistamine, corticosteroid | only *after*
+@vs Against self: autoimmunity | antibody: Lupus | neuron: Multiple sclerosis
+Third, the dog bites its own family. This is autoimmunity. In lupus, antibodies against {DNA|D N A} attack many organs. >> L@"antibodies" *antibodies* against DNA && L@"many" *many* organs: skin, kidneys, joints
+In multiple sclerosis, {T|tea} cells attack one target. The myelin of the brain and the cord. >> R@"tea" *T cells* && R@"one target" *one* target: the myelin
+And in type one diabetes, killer {T|tea} cells destroy the beta cells of the pancreas. >> R@"diabetes" type 1 diabetes: T cells kill the *β cells*
+@quiz
+{HIV|H I V}. Is this deficiency primary, or secondary? >> ? AIDS: *primary* or *secondary* deficiency?
+Secondary. It is acquired. {SCID|Skid} is primary. >> = *Secondary*: it is acquired. SCID is primary.
+@part 5
+Part five. Now, the doctor plays with the volume of immunity.
+@stage | Cancer: hide and seek
+Every day, killer {T|tea} cells look for tumour antigens, on {MHC one|M H C one}. >> I c:cell;c=#8a5a7a 50,42,1.6 | tumour cell && I t:lympho;s=T8;c=#cf5a3a 14,42,1.2 | sees antigen *on MHC I* && A t c
+So the tumour hides. It removes its {MHC one|M H C one}. The {T|tea} cell is blind. >> V c c=#5a5f6a | no *MHC I* && X@"blind" t>c && B@"blind" t c
+But the {NK|N K} cell looks exactly for that. No {MHC one|M H C one}? It kills. >> I n:nk 86,42,1.3 | hunts cells *without* MHC I && A@"kills" n c
+@list | Other tricks of the tumour
+The tumour has other tricks. It puts a brake on the {T|tea} cells. It calls bad friends, like {M2|M two} macrophages. And it tires the {T|tea} cells. >> x@"brake" A *brake* on the T cells | inhibitory molecules && x@"friends" Bad *friends* | regulatory T cells, M2 macrophages && x@"tires" *Tired* T cells | exhaustion
+Immunotherapy takes the brake off, with monoclonal antibodies. >> y *Immunotherapy* | antibodies take the brake off
+@stage | Vaccines: a safe rehearsal
+A vaccine is a rehearsal. We show the antigen, without the disease. >> I s:syringe 14,42,1.2 | antigen, *no disease* && I b:lympho;s=B 46,42,1.2 | B and T cells && A s b
+Memory cells stay. If memory falls, or if the microbe changes, like the flu, we give a booster. >> I m:shield;c=#17955a 80,42,1.3 | *memory* cells && A b m && t@"booster" 50,93,34 memory falls, or the microbe changes → *booster*
+@table w=.24 | Graft rejection: three clocks | kidney;one=1: Rejection | clock: When? | lympho;s=T: Who does it?
+A graft is a stranger. Rejection has three clocks. In minutes, it is old antibodies. The vessels clot. >> +@"minutes" Hyperacute | *minutes* to hours | old *antibodies* → thrombosis
+In days to weeks, it is the {T|tea} cells. >> + Acute | *days* to weeks | *T cells*
+In months to years, it is a slow fibrosis. >> + Chronic | *months* to years | *fibrosis*
+@vs The drugs of the graft | pill: They act on | warn: The price
+Cyclosporine and tacrolimus stop the activation of {T|tea} cells. Azathioprine and mycophenolate stop their multiplication. >> L@"Cyclosporine" cyclosporine, tacrolimus: *activation* && L@"Azathioprine" azathioprine, mycophenolate: *multiplication*
+But there is a price. Infections, cancers, and a toxic effect on the kidney and the liver. >> R@"Infections" *infections* && R@"cancers" *cancers*: skin, lymphoma && R@"toxic" toxic: kidney, liver
+@recap | Keep five things
+Keep five things. Innate is hours. Adaptive is days, with a memory. >> +@"Innate" *Innate* = hours · *adaptive* = days + memory
+{C3b|C three B} is butter. {C3a and C5a|C three A and C five A} are alarms. {C5b to C9|C five B to C nine} is a hole. >> + *C3b* butter · *C3a, C5a* alarm · *C5b–C9* hole
+{CD4|C D four} helps, with {MHC two|M H C two}. {CD8|C D eight} kills, with {MHC one|M H C one}. {NK|N K} kills without {MHC|M H C}. >> + *CD4* helps (MHC II) · *CD8* kills (MHC I) · *NK*: no MHC I
+Anaphylaxis is {IgE|I G E} and mast cells. Adrenaline, in the thigh, first. >> + *Anaphylaxis*: IgE → IM adrenaline, thigh, first
+Rejection. Minutes, antibodies. Days, {T|tea} cells. Years, fibrosis. >> + *Rejection*: minutes antibodies · days T cells · years fibrosis
