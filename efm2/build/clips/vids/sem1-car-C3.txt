@@ -1,29 +1,100 @@
 !title: Right heart failure: water in the body
 !sub: Semiology 1 · Cardiology
 !ac: #be123c
+!parts: The road of blood | Water in the body | The left heart | A hole | The lungs | No oxygen | Left or right? | At the exam
 @open ef/sum/img/car/car-p49-26.png c=.3,0,.62,1
 A man smoked for forty years. His legs are big. His neck veins are full. >> T Forty years of smoking. *Big legs*, full neck veins
 But when you listen to his lungs, there is no water. >> T But *no water* in the lungs
 So which side is broken? >> T TITLE
+@part 1
+Part one. The road of the blood.
+@flow | Follow the blood
+Follow the blood. It comes from the body, blue. >> + person: *Body* | the veins
+The right heart takes it, and pushes it to the lungs. >> + heart: *Right heart* | pushes to the lungs
+It takes oxygen. >> + lungs: *Lungs* | takes oxygen
+And the left heart sends it to the body. >> + heart: *Left heart* | sends it to the body
+@big | So, if the right heart is weak
+So if the right heart is weak, who waits behind it? All the body. >> T *Right* heart fails → the *body* fills with water
+@part 2
+Part two. Water in the body.
 @fig ef/sum/img/car/car-p49-26.png | Water everywhere, but not in the lungs
 The right heart cannot push. So the blood waits in the veins of the body. >> F && N@"waits" Blood waits in the *body*
 The neck veins are full. >> F && O@"neck" .47,.15,.06,.06 && N@"neck" Full *jugulars*
 The liver is big, and it hurts. The spleen too is big. >> F && O@"liver" .46,.325,.12,.07 && N@"liver" Big painful *liver*, big spleen
 Water in the belly, and water in the legs. If he lies all day, look at his lower back. >> F && O@"legs" .49,.82,.09,.14 && N@"belly" *Ascites*, and *leg oedema*
-@fig ef/sum/img/car/car-p48-22.png | Cause one, cause two
-Cause one, the most common. The left heart fails first. Then the right one gets tired too. >> F && N@"common" 1. The *left* heart (most common)
-Cause two, a hole between the two sides. Blood always goes from left to right, because the pressure is higher on the left. >> F && O@"hole" .5,.25,.2,.09 && N@"hole" 2. A *hole*: left → right
+@fig ef/pics/oedema.webp | The legs
+Press with your thumb. The hole stays. >> O .29,.55,.11 && N@"hole" *Pitting*, 1 to 4
+It is soft, and it does not hurt. An inflammation hurts. >> N@"hurt" *Painless*. Inflammation hurts
+@fig ef/pics/ct-liver.webp | Inside the belly
+Inside the belly. A very big liver. >> O .28,.45,.18 && N@"liver" Big *liver*
+And this dark grey is water. Ascites. >> O@"grey" .65,.17,.07 && N@"Ascites" *Ascites*
+@list | And the patient tells you
+The gut is full of blood too. So he is not hungry, and his belly is heavy. >> + No *hunger*, heavy belly | the gut is congested
+But his weight goes up. Because of the water. >> + *Weight* goes up | it is water
+And if it continues, the liver becomes hard. Cirrhosis, from the heart. >> x After a long time | cardiac *cirrhosis*
+@part 3
+Part three. Cause one, the left heart.
+@flow | The left breaks the right
+The first cause of a right failure is a left failure. Water in the lungs. >> + lungs;water=1: *Left fails* | water in the lungs
+The pressure rises in the artery of the lung. >> + thermo;v=.9: *Pressure* | pulmonary artery
+The right heart must push harder. Every day. >> + muscle: *Work* | the right heart pushes harder
+And one day, it stops too. Both sides. Biventricular. >> + heart;f=1: *Both fail* | biventricular
+@part 4
+Part four. Cause two, a hole.
+@fig ef/sum/img/car/car-c3-sl1.png | A hole in the wall
+Between the two sides, there is a wall. A baby can be born with a hole. >> F && O@"hole" .45,.6,.14,.07 && N@"hole" *Septal* defect
+Blood goes from left to right. Always. Because the left pressure is about six times higher. >> N@"left to right" Always *left → right* && N@"six" Left pressure: about *6 times* higher
+So the right heart receives too much blood, and it gets tired. >> N@"too much" Too much *volume* on the right
+@part 5
+Part five. Cause three, the lungs.
 @fig ef/sum/img/car/car-c3-sl2.png w | Cause three, the lungs
 When a part of the lung has no oxygen, its small arteries close. This is smart. The blood goes to the good parts. >> F && O@"close" .5,.12,.16,.13
 But if all the lung has no oxygen, everything closes. The pressure rises. >> F && O@"pressure" .5,.5,.15,.19
 And the right heart breaks. This is cor pulmonale. This is our smoker. >> F
+@vs Good, then bad | ok: One part of the lung | no: All the lung
+A small part has no air. Its artery closes. Good! The blood goes where the air is. >> L@"part" a *small* part: no air && L@"Good" the blood goes to the *good* air
+All the lung has no air, for years. Like in {COPD|C O P D}. All the arteries close. Bad. >> R@"years" *COPD*: for years && R@"close" *all* arteries close && R@"Bad" high pressure → right heart
+@list num | Four things raise the pressure
+Four things raise this pressure. The small arteries close. >> + *Closed* arteries | hypoxic vasoconstriction
+The blood is thick. Too many red cells. >> + *Thick* blood | polycythaemia
+There is inflammation. >> + *Inflammation* | systemic
+And the wall of the arteries is sick. >> + Sick *wall* | endothelial dysfunction
+@part 6
+Part six. No oxygen.
+@table w=.3 | Mild, or severe | | No oxygen | Severe
+What do you see when oxygen is low? At first, the heart is fast. >> + *Heart* | *fast* | *slow*
+But when it is severe, the heart becomes slow. This is a trap, and a danger. >> F
+The patient moves, he has a headache. Then he is very agitated. >> + *Patient* | restless, headache | very agitated
+And he becomes blue. >> + *Skin* | — | *blue*
+@part 7
+Part seven. Left, or right?
 @vs Left, or right? | LEFT | RIGHT
 Left. Crackles, no air at night, pink foam. >> L@"Crackles" *crackles* && L@"night" orthopnoea, night attacks && L@"foam" pink froth
 Right. Neck veins, liver, belly, legs. >> R@"Neck" *jugulars* && R@"liver" big *liver* and spleen && R@"belly" *ascites* && R@"legs" leg oedema
 @quiz
 Crackles, and also a big liver, and big legs. What is it? >> ? *Crackles* + big *liver* + big legs?
 Both sides. We call it biventricular failure. >> = *Both*: biventricular failure
-@recap
-Keep three things. Right heart, body. >> +@"Right" *Right* heart → the *body*
+@table w=.4 | Three patients | Sign | Right only | Both sides
+So, three words for the exam. Big liver, ascites. In both. >> + *Liver*, ascites | yes | yes
+Big legs, full neck. In both. >> + *Legs*, neck | yes | yes
+Crackles? Only if the left is sick too. >> + *Crackles* | *no* | yes
+@part 8
+Last part. At the exam.
+@open ef/sum/img/car/car-p49-26.png c=.3,0,.62,1
+And our smoker? Big legs, full neck, big liver, no crackles. >> T *COPD*, big legs, full neck, no crackles
+His lungs closed the arteries. His right heart is tired. Cor pulmonale. >> T *Cor pulmonale*
+@tf | True or false?
+A mild high blood pressure breaks the right heart. >> ? *Mild* systemic hypertension → right failure
+False. The pressure of the lungs does. >> f False: *pulmonary* hypertension does
+In a pure right failure, there is water in the lungs. >> ? *Isolated* right failure: pulmonary oedema
+False. No crackles. >> f False: *no* crackles
+Blood goes from right to left in a hole. >> ? In a hole, blood goes *right → left*
+False. Left to right. >> f False: *left → right*
+Severe lack of oxygen makes the heart slow. >> ? *Severe* hypoxia: a slow heart
+True. >> v True: first fast, then *slow*
+@recap | Keep five things
+Keep five things. Right heart, body. >> +@"Right" *Right* heart → the *body*
 The first cause of right failure is left failure. >> + First cause: *left* heart failure
+Neck, liver, belly, legs. >> + *Neck, liver, belly, legs*
+A hole. Left to right. >> + A hole: *left → right*
 Chronic lung disease, right heart. Cor pulmonale. >> + Chronic lung disease → *cor pulmonale*

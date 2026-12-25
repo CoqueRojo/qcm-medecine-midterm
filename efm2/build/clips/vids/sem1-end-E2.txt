@@ -1,35 +1,118 @@
 !title: Thyroid: the fast patient, the slow patient
 !sub: Semiology 1 · Endocrinology
 !ac: #86198f
+!parts: Examine it | The blood test | Too fast | Graves | The other fast ones | Too slow | A lump | At the exam
 @open ef/pics/exophthalmos.webp c=0,0,1,1
 She eats for two. And she loses weight. >> T She eats for *two*, and loses *weight*
 Her heart runs, even in bed. And look at her eyes. >> T Look at the *eyes*
 One small gland does all this. >> T TITLE
+@part 1
+Part one. Examine it.
 @fig ef/sum/img/end/end-p10-16.png | The accelerator of the body
 It sits here, in front of the trachea. Normally, you don't see it. >> F && O@"here" .49,.58,.26,.17 && N@"see" Normal: *not visible*
 Ask him to swallow. It moves up. >> F && N@"swallow" *Moves* when he swallows
-@fig ef/sum/img/end/end-p10-18.png w | Too fast, too slow
-Too much hormone. Everything is fast. Hot, thin, shaking, a fast heart. >> F && O@"fast" .135,.42,.12,.4
-Not enough. Everything is slow. Cold, bigger, tired, a slow heart, dry skin. >> F && O@"slow" .645,.42,.13,.38
-Look at the eyebrow. The outer part is gone. >> F && O@"eyebrow" .685,.2,.13,.09
-@vs The blood test | Hyper | Hypo
-{TSH|T S H} is the boss. When the thyroid works too much, the boss is silent. >> L@"silent" TSH *↓* && L@"silent" FT4 *↑*
-When the thyroid is lazy, the boss shouts. >> R@"shouts" TSH *↑↑* && R@"shouts" FT4 *↓*
+@list num | Look, touch, listen
+Look from the front, and from the side. >> + *Look* | front and side, scars, veins
+Then stand behind him. Two hands on the neck. He swallows. >> + *Touch* | from behind, he swallows
+And listen. A noise means a lot of blood. The gland works too much. >> + *Listen* | bruit = hyperthyroidism
+@fig ef/pics/goitre.webp w | A goitre
+A big thyroid is a goitre. But careful. Big does not mean fast. >> F && O@"big" .24,.45,.14,.3 && O@"big" .72,.4,.14,.3 && N@"careful" *Goitre* = big, not fast
+@part 2
+Part two. The blood test.
+@stage | Like the heating at home
+Think of the heating at home. The thyroid is the fire. It makes {T4|T four}. >> I f:thyroid 78,46,1.5 | thyroid: *T4*
+The pituitary is the thermostat. It sends {TSH|T S H}. >> I p:pituitary 22,46,1.5 | pituitary: *TSH* && A p f | order
+Too hot? The thermostat is quiet. {TSH|T S H} is low. >> t@"quiet" 50,72,36 *Too hot*: TSH ↓
+Too cold? It shouts. {TSH|T S H} is high. >> t@"shouts" 50,88,36 *Too cold*: TSH ↑
+@table w=.4 | Read two numbers | Diagnosis | TSH | T4
+So, read two numbers. Fast. >> + *Fast* | ↓ | ↑
+Slow. >> + *Slow* | ↑↑ | ↓
+And if {T4|T four} is still normal, it is the beginning. We say, subclinical. >> + *Subclinical* | ↑ or ↓ | normal
+@vs Two pictures | magnifier: Ultrasound | bolt: Scintigraphy
+Ultrasound shows the shape, and the lumps. >> L@"shape" *shape*, size && L@"lumps" *nodules*
+Scintigraphy shows the work. A hot nodule works. A cold nodule sleeps. >> R@"hot" *hot* = it works && R@"cold" *cold* = it sleeps
+@part 3
+Part three. Too fast.
+@fig ef/sum/img/end/end-p10-18.png w | The fast patient
+Everything is fast. She is hot, she sweats, she is thin. >> F && O@"hot" .135,.42,.12,.4
+@list | From head to toe
+The heart runs, even at rest. >> + *Heart* | tachycardia at rest, palpitations
+The hands shake, fine and fast. She is nervous. She does not sleep. >> + *Nerves* | fine tremor, insomnia
+She eats more, and loses weight. >> + *Weight* ↓ | but she eats more
+The stools are soft. But a real diarrhoea is rare. >> + *Gut* | soft stools, diarrhoea is rare
+And the lid is pulled up. >> + *Eyes* | lid retraction, lid lag
+@part 4
+Part four. Graves.
+@flow | A false order
+Why? The body makes a wrong antibody. >> + antibody: *Antibody* | TRAb
+It sits on the thyroid, and imitates {TSH|T S H}. The button stays on. >> + receptor: *TSH receptor* | the button stays on
+And the gland never stops. >> + thyroid;big=1: *Never stops* | T4 ↑↑
+Often a woman, between twenty and forty. >> + person: *Who?* | woman, 20–40
 @fig ef/sum/img/end/end-p11-20.png w | The first cause of too fast: Graves
 Normally, the lid covers the top of the iris. >> F && O@"lid" .19,.33,.17,.3
 Here, you see white above. The eye comes out. >> F && O@"white" .78,.33,.19,.32
 @big | Graves is three signs
 A fast thyroid, a goitre, and big eyes. >> T@"goitre" Thyrotoxicosis + *goitre* + *exophthalmos* | the diagnosis is clinical
+@fig ef/pics/pretibial.webp | Rare, but only Graves
+Sometimes, the skin of the legs is thick and brown. >> F && O@"skin" .24,.42,.12,.2 && O@"skin" .55,.46,.1,.2 && N@"skin" *Pretibial* myxoedema
+@list | Confirm Graves
+In the blood, the antibody. Very specific. >> + *TRAb* | very specific
+On ultrasound, red everywhere. Like hell. >> + *Ultrasound* | "inferno": a lot of blood
+On scintigraphy, all the gland is hot. >> + *Scintigraphy* | diffuse, homogeneous
+@part 5
+Part five. The other fast ones. The eyes are normal.
+@table w=.36 | No big eyes? | Disease | The clue
+One lump, very hot. Toxic adenoma. >> + *Toxic adenoma* | *one* hot nodule
+Many lumps, in an older patient, with an old goitre. >> + *Toxic multinodular* | older, *old goitre*
+A painful thyroid, with fever, after a virus. De Quervain. >> + *De Quervain* | *pain*, fever, after a virus
+@big | Why does De Quervain heal alone?
+Think of a broken jar. The hormone leaks out. When the jar is empty, it stops. >> T@"jar" The stock *leaks* out, then it stops | self-limited
+@part 6
+Part six. Too slow.
+@fig ef/sum/img/end/end-p10-18.png w | The slow patient
+Everything is slow. Cold, tired, heavier, with a round, dry face. >> F && O@"slow" .645,.42,.13,.38
+Look at the eyebrow. The outer part is gone. >> F && O@"eyebrow" .685,.2,.13,.09
+@list | From head to toe
+The heart is slow, and the reflexes too. >> + *Heart*, reflexes | bradycardia, slow relaxation
+The gut is slow. Constipation. >> + *Gut* | constipation
+The mind is slow. Sad, and bad memory. >> + *Mind* | depression, memory ↓
+In the blood, cholesterol goes up, sodium goes down, and he is anaemic. >> + *Blood* | cholesterol ↑, Na ↓, anaemia
 @big | The first cause of too slow
 Hashimoto. Antibodies kill the gland, slowly. >> T@"Hashimoto" *Hashimoto* | anti-TPO antibodies
+@list | The other causes
+The surgeon took the thyroid. Or radioactive iodine. >> + *Surgery*, radio-iodine | very frequent
+Drugs. Lithium, and amiodarone. >> + *Drugs* | lithium, amiodarone
+Or no iodine in the food. >> + No *iodine* | endemic goitre
+@big | If nobody treats it
+An old patient, cold, with low sugar, who sleeps more and more. Myxoedema coma. He can die. >> T@"Myxoedema" *Myxoedema coma* | hypothermia, low sugar, low Na: emergency
+@part 7
+Part seven. A lump.
 @list | A lump in the thyroid. Bad, or not?
 Nine in ten are good. But look for the bad signs. >> +@"Nine" *90–95 %* are benign
 It does not move. The voice changed. Radiation in the past. >> +@"move" *Fixed* && +@"voice" *Voice* changed && +@"Radiation" Neck *irradiation*
 On ultrasound, dark, irregular, with very small calcium points. >> +@"dark" *Dark*, irregular, *micro*-calcifications
+@flow | The road of a lump
+Touch it. >> + hand: *Palpate* | fixed? nodes?
+Ultrasound. It gives a score, from one to five. >> + magnifier: *Ultrasound* | U1 to U5
+Three or more, take a needle. >> + syringe: *Needle* | U3, U4, U5
+And the microscope decides. >> + micro: *Microscope* | benign, or cancer
+@part 8
+Last part. At the exam.
 @quiz
 A painful thyroid, with fever, after a cold. Graves? >> ? *Painful* thyroid, fever, after a cold
 No. De Quervain. Graves does not hurt. >> = *De Quervain* thyroiditis
-@recap
-Keep three things. Fast, {TSH|T S H} low. Slow, {TSH|T S H} high. >> +@"Fast" Fast = TSH *↓*. Slow = TSH *↑*
+@tf | True or false?
+The three signs of Graves. Goitre, big eyes, and low {TSH|T S H}. >> ? Graves triad = goitre, eyes, *low TSH*
+False. The third one is the thyrotoxicosis. {TSH|T S H} is a lab result. >> f False: goitre, eyes, *thyrotoxicosis*
+Big calcium points are a red flag. >> ? *Macro*-calcifications = red flag
+False. Only the very small ones. >> f False: *micro*-calcifications
+{TSH|T S H} low, {FT4|F T four} high. Primary hyperthyroidism. >> ? TSH ↓ + FT4 ↑ = *primary* hyperthyroidism
+True. >> v True: the *gland* works too much
+A nodule that is fixed, after radiation. Suspicious. >> ? *Fixed* nodule, neck *irradiated* = suspicious
+True. Asked two times. >> v True: dark, irregular borders too
+@recap | Keep five things
+Keep five things. Fast, {TSH|T S H} low. Slow, {TSH|T S H} high. >> +@"Fast" Fast = TSH *↓*. Slow = TSH *↑*
 Graves. Fast, goitre, big eyes. >> + *Graves* = fast + goitre + eyes
+Hashimoto, the first cause of slow. >> + *Hashimoto* = first cause of slow
+Pain and fever, De Quervain. >> + Pain + fever = *De Quervain*
 A lump that is fixed, with small calcium points. Take a needle. >> + *Fixed*, micro-calcifications → *needle*

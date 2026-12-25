@@ -1,33 +1,109 @@
 !title: Ascites: water in the belly
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: What is it? | Why? | What you see | Turn him | The ultrasound | The needle | Read the water | The causes | At the exam
 @open ef/sum/img/dig/as_belly.jpg c=0,0,1,1
 He eats nothing. But his weight goes up. >> T Eats *nothing*, weight goes *up*
 And his belly is round, like a balloon. >> T A belly like a *balloon*
 What is inside? >> T TITLE
-@fig sem1-dig-G11-0 w | Look at this belly
-The flanks go out. The umbilicus goes out too. >> F && H@"flanks" bulging flanks && H@"umbilicus" everted umbilicus
-And big veins on the skin. The blood finds another road. >> F && H@"veins" collateral veins
-@fig sem1-dig-G11-1 w | Is it water? Turn him
-Water falls, the gut floats. So the flanks are dull, and the centre is hollow. >> F && H@"dull" dull in both && H@"centre" tympany
-Now he turns. The water moves, and the dull zone moves too. >> F && O@"dull zone" .725,.72,.11,.2
-This is shifting dullness. You need more than five hundred millilitres. >> F && H@"shifting" The dullness moves
-@big | Less water than that?
-Ultrasound sees it from one hundred millilitres. >> T@"hundred" *Ultrasound*: from 100 mL
+@part 1
+Part one. What is it?
+@big | Water in the belly
+Ascites is water in the belly. Outside the gut, in the peritoneum. It is not normal. >> T *Ascites* = fluid in the *peritoneal* cavity
+@list num | Three grades
+Grade one. Only the ultrasound sees it. >> + *Mild* | only the ultrasound sees it
+Grade two. The belly is a little big. >> + *Moderate* | moderate belly
+Grade three. Very big and tight. >> + *Large* | very big belly
+@part 2
+Part two. Why?
 @list | Why? First cause, cirrhosis
 The scarred liver blocks the blood. The pressure goes up. >> +@"blocks" Portal *pressure* ↑
 It makes less albumin. The water leaves the vessels. >> +@"albumin" *Albumin* ↓
 And the kidney keeps salt and water. >> +@"kidney" Kidney keeps *salt*
+@flow | The water leaves the vessels
+The liver is hard. The blood cannot cross it. >> + liver: *Blocked* | scarred liver
+The pressure rises behind. >> + thermo;v=.9: *Pressure* | portal vein
+The kidney thinks, not enough blood. It keeps salt and water. >> + kidney: *The kidney* | keeps salt, water (RAAS)
+And the water goes into the belly. >> + drop;c=#3a9dcb: *Ascites* | water goes out
+@part 3
+Part three. What do you see?
+@fig sem1-dig-G11-0 w | Look at this belly
+The flanks go out. The umbilicus goes out too. >> F && H@"flanks" bulging flanks && H@"umbilicus" everted umbilicus
+And big veins on the skin. The blood finds another road. >> F && H@"veins" collateral veins
+@fig ef/pics/caput.webp | The veins of the skin
+In a real patient, the veins can be like this. >> F && N@"veins" *Portal hypertension*
+@list | What does he say?
+My belly grows, but I don't eat. >> + Belly *grows*, no hunger | the weight goes up
+My legs are big. My eyes are yellow. >> + Big *legs*, yellow eyes | signs of the cause
+And if there is a lot of water, he cannot breathe well. >> x *Dyspnoea* | too much water
+@part 4
+Part four. Is it water? Turn him.
+@fig sem1-dig-G11-1 w | Is it water? Turn him
+Water falls, the gut floats. So the flanks are dull, and the centre is hollow. >> F && H@"dull" dull in both && H@"centre" tympany
+Now he turns. The water moves, and the dull zone moves too. >> F && O@"dull zone" .725,.72,.11,.2
+This is shifting dullness. You need more than five hundred millilitres. >> F && H@"shifting" The dullness moves
+@big | A wave
+Another sign. Tap on one side, with your finger. On the other side, your hand feels a wave. >> T *Fluid wave*: tap one flank, feel the other
+@vs Water, or bladder? | drop;c=#3a9dcb: Ascites | bladder;fill=.9: Full bladder
+Ascites. The flanks are dull. The centre is a drum. >> L@"flanks" *flanks* dull && L@"centre" centre: *drum*
+A full bladder is the opposite. The centre is dull. >> R@"opposite" *centre* dull && R@"opposite" flanks: drum
+@list | Other big bellies
+A pregnancy. Always think of it. >> + *Pregnancy* | always think of it
+A big cyst of the ovary. >> + Ovarian *cyst* | ultrasound
+Or only fat. >> + *Obesity* | no shifting dullness
+@part 5
+Part five. The ultrasound.
+@big | Less water than that?
+Ultrasound sees it from one hundred millilitres. >> T@"hundred" *Ultrasound*: from 100 mL
+@fig ef/sum/img/dig/as_us.jpg | What it shows
+Look. The liver is grey. And around it, black. Black is water. >> F && O@"liver" .3,.42,.09,.14 && N@"Black" *Black* = fluid
+It confirms, it guides the needle, and it can show the cause. >> N@"guides" Confirms, *guides* the tap, shows the cause
+@part 6
+Part six. The needle.
 @fig ef/sum/img/dig/as_tap.jpg | Take a sample
 A needle, at the lower left. Why? To find the cause. Not to cure the cirrhosis. >> F && O@"needle" .63,.52,.12,.15 && N@"cause" To find the *cause*
+@list num | How, and why?
+Very clean. The germs must not enter. >> + *Aseptic* | very clean
+On the left, low, two to four centimetres above the bone of the hip. >> + *Left*, low | 2–4 cm above and medial to the ASIS
+It gives you the cause. And if he cannot breathe, you can also take a lot of water. >> + Two goals | find the *cause*, relieve him
+@part 7
+Part seven. Read the water.
+@table w=.35 | The colour | Colour | Think of
+First, the colour. Clear and yellow. Often cirrhosis. >> + *Yellow*, clear | cirrhosis, heart, TB
+Not clear. An infection. >> + *Cloudy* | infection
+Red. A cancer. >> + *Bloody* | cancer
+White, like milk. The lymph. >> + *Milky* | lymph
 @list | Read the water
 Proteins over twenty five grams. Tuberculosis, or cancer. >> +@"Proteins" Protein *> 25 g/L* | exudate: TB, cancer
 Less than that. Cirrhosis. >> +@"Cirrhosis" Protein *< 25 g/L* | transudate: cirrhosis
 More than two hundred and fifty neutrophils. The water is infected. >> +@"neutrophils" Neutrophils *> 250* | infected
+@big | One more number: the SAAG
+One more number. The albumin of the blood, minus the albumin of the water. Eleven or more? It is the portal hypertension. >> T *SAAG* ≥ 11 g/L → portal hypertension
+@part 8
+Part eight. The causes.
+@vs Two families | Transudate: few proteins | Exudate: many proteins
+Few proteins. The pressure pushes the water. Cirrhosis, the heart, the kidney. >> L@"Cirrhosis" *cirrhosis*: number one && L@"heart" *heart* failure && L@"kidney" *kidney*: nephrotic
+Many proteins. The peritoneum itself is sick. Tuberculosis, or cancer. >> R@"Tuberculosis" *tuberculosis* && R@"cancer" *cancer* of the peritoneum
+@fig ef/sum/img/dig/as_tb.jpg | Tuberculosis, with a camera
+A young patient, with fever, and sweats at night. The water is full of lymphocytes. >> F && N@"young" Young, *fever*, night sweats && N@"lymphocytes" *Lymphocytes*
+Look inside with a camera, and take a biopsy. Peritoneal tuberculosis. >> N@"biopsy" *Laparoscopy* + biopsy
+@part 9
+Last part. At the exam.
 @quiz
 Dull in the centre, hollow on the flanks. Is it ascites? >> ? Dull *centre*, hollow *flanks*. Ascites?
 No. It is a full bladder. >> = No: a full *bladder*
-@recap
-Keep three things. Cirrhosis is cause number one. >> +@"Cirrhosis" *Cirrhosis* = cause n°1
-Dull flanks, and it moves. >> + Dull *flanks*, shifting dullness
+@tf | True or false?
+A wave, and a dullness that moves. Ascites. >> ? Fluid *wave* + *shifting* dullness = ascites
+True. >> v True: the two signs of the exam
+In ascites, the umbilicus goes in. >> ? The umbilicus goes *in*
+False. It goes out. >> f False: it goes *out*
+In ascites, the flanks sound like a drum. >> ? The *flanks* are tympanic
+False. Dull. >> f False: *dull*
+You take the water, first, to find the cause. >> ? The tap: first, to find the *cause*
+True. >> v True: the *key* of the diagnosis
+@recap | Keep five things
+Keep five things. Cirrhosis is cause number one. >> +@"Cirrhosis" *Cirrhosis* = cause n°1
+Dull flanks, and it moves. >> + Dull *flanks*, shifting dullness (> 500 mL)
 Tap it, to find the cause. >> + *Tap* to find the cause
+Proteins. Twenty five. >> + Protein *25 g/L*: transudate or exudate
+Neutrophils, two hundred and fifty. Infected. >> + Neutrophils *> 250* = infected

@@ -1,33 +1,98 @@
 !title: The big liver: touch and guess
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: Where is it? | Find it | Measure it | What do you feel? | Is it really the liver? | The causes | The whole patient | At the exam
 @open ef/sum/img/dig/hm_1b.jpg c=.51,.2,1,1
 You touch the belly. Under the ribs, something is hard. >> T Something *hard*, under the ribs
 Is it a big liver? Not always. >> T A big liver? *Not always*
 You need a finger, and a ruler. >> T TITLE
+@part 1
+Part one. Where is it?
+@fig ef/sum/img/dig/hm_1b.jpg w | Normal, and big
+The normal liver hides under the right ribs. Its top is near the fifth rib. >> F && O@"normal" .25,.56,.17,.2
+And here, it goes down, below the ribs. A big liver. Hepatomegaly. >> F && O@"below" .74,.6,.19,.24
+All the liver can be big. Or only one part. >> F
+@part 2
+Part two. Find it.
+@list num | The same four steps
+Look. Is there a bulge, on the right, under the ribs? >> + *Look* | a bulge on the right?
+Touch. Your flat hand, or like a hook. >> + *Touch* | flat hand, or hook
+Knock, from the chest to the belly. >> + *Knock* | from top to bottom
+And listen. >> + *Listen* | the last step
 @fig ef/sum/img/dig/hm_2.jpg | Find the top, find the bottom
 Knock from the top. When the sound is dull, the liver starts. >> F && O@"dull" .64,.42,.12,.06 && N@"dull" *Dull* = the liver starts
 Then feel the bottom, with a deep breath. >> F && O@"bottom" .57,.65,.16,.06 && N@"breath" Deep *breath in*: it comes down
+@part 3
+Part three. Measure it.
 @fig img/g10_span.png w | Measure
 Less than twelve centimetres is normal. >> F && O@"twelve" .11,.31,.07,.12
 More, it is a big liver. >> F && O@"More" .49,.39,.07,.2
+@big | A trap: the low liver
+Sometimes the liver is only low. A big chest full of air pushes it down. You feel it, but its size is normal. >> T *Felt* does not mean *big*: measure
+@part 4
+Part four. What do your fingers feel?
 @fig img/g10_surface.png w | Now, what do your fingers feel?
 Smooth, soft, painful. The heart is tired, and blood fills the liver. >> F && O@"Smooth" .19,.16,.16,.12
 Hard, nodular, with a sharp edge, and no pain. Cirrhosis. >> F && O@"Hard" .19,.49,.16,.14
 Hard, nodular, and painful. A tumour. >> F && O@"tumour" .19,.81,.16,.13
 @big | And if it hurts a lot?
 Intense pain. Think of an abscess. >> T@"abscess" Intense pain = *abscess*
+@table w=.3 | Four questions for your fingers | | Normal | Not normal
+Is it soft, or hard? >> + *Consistency* | firm | too soft, *hard*
+And the border? >> + *Border* | regular, soft | *sharp*, nodular
+The surface? >> + *Surface* | smooth | *nodular*
+And does it hurt? >> + *Pain* | no | *yes*
+@stage | Think of a sponge
+Think of a sponge. Full of water, it is big, soft, and tender. The heart. >> I a:sponge 18,40,1.5 | full of water: *heart*
+Dry, with scars, it is hard. Cirrhosis. >> I b:bone 50,40,1.4 | dry, hard: *cirrhosis*
+With stones inside, it is hard, and it hurts. A tumour. >> I c:hammer 82,40,1.4 | hard, painful: *tumour*
+@part 5
+Part five. Is it really the liver?
 @fig ef/sum/img/dig/hm_4.jpg | The first test
 Ultrasound. It says if it is the liver, or a big gallbladder, or a kidney. >> F && N@"Ultrasound" *Ultrasound* first && N@"gallbladder" Not a *gallbladder*, not a kidney
+@vs What can cheat you? | On the right | On the left
+On the right. The gallbladder, the right kidney, the colon. >> L@"gallbladder" big *gallbladder* && L@"kidney" right *kidney* && L@"colon" *colon*
+On the left. The stomach, the pancreas, the colon. >> R@"stomach" *stomach* && R@"pancreas" *pancreas* && R@"colon" transverse colon
+@part 6
+Part six. The causes.
+@list num | Five families
+Five families. A tumour. Often, it comes from another organ. >> + *Tumour* | metastasis, HCC, lymphoma
+Something is stored. Fat, iron, copper. >> + *Stored* | fat, iron, copper (Wilson)
+Inflammation. A virus, alcohol, a drug, an abscess. >> + *Inflamed* | hepatitis B, C, alcohol, abscess
+Blood that cannot leave. The heart is weak, or the veins are blocked. >> + *Full of blood* | heart failure, Budd-Chiari
+And cirrhosis. >> + *Cirrhosis* | big, normal, or small
+@fig ef/pics/ct-liver.webp | A real one
+Look at this scanner. The liver is so big that it crosses the middle. And see the dark balls. Metastases. >> F && O@"big" .28,.45,.2,.3 && N@"Metastases" Dark nodules: *metastases*
+@part 7
+Part seven. Look at the whole patient.
 @list | Then look at the whole person
 Water in the belly. Yellow eyes. >> +@"Water" *Ascites* && +@"Yellow" *Jaundice*
 Red palms, and small red spiders on the skin. A chronic liver disease. >> +@"palms" Red *palms* && +@"spiders" *Spider* naevi
 @big | He is confused, and his hands beat like wings
 The sick liver does not clean the blood. Hepatic encephalopathy. >> T@"Hepatic" *Hepatic* encephalopathy | asterixis, flapping tremor
+@table w=.5 | The professor's exercise | Big liver, and | Think of
+The professor's exercise. A big liver, and a big spleen, and veins. >> + big *spleen*, veins | cirrhosis, portal hypertension
+And pain with fever. >> + pain, *fever* | abscess
+And blood in the stool, and he is thin. >> + *blood* below, thin | colon cancer, metastases
+And when you press it, the neck vein fills. >> + *neck vein* fills | right heart failure
+And strange movements, or confusion. >> + *neurological* signs | Wilson, encephalopathy
+@part 8
+Last part. At the exam.
 @quiz
 You feel the liver. So it is big? >> ? You *feel* the liver. So it is big?
 No. It can be low, and normal. Measure it. >> = Not always: *measure* it
-@recap
-Keep three things. Over twelve centimetres, big. >> +@"twelve" Span *> 12 cm* = big
+@tf | True or false?
+A big gallbladder is a sign of a chronic liver disease. >> ? A big *gallbladder* = chronic liver disease
+False. Asked two times. >> f False: the *only* false sign. Asked twice
+Red palms and spiders. A chronic liver disease. >> ? Red *palms*, *spiders* = chronic liver disease
+True. >> v True: with *ascites*, jaundice
+A liver of ten centimetres is big. >> ? A liver span of *10 cm* is big
+False. Normal is under twelve. >> f False: normal *< 12 cm*
+Confused, with flapping hands. Hepatic encephalopathy. >> ? Cirrhosis, confusion, *flapping* hands
+True. >> v True: *encephalopathy*
+@recap | Keep five things
+Keep five things. Over twelve centimetres, big. >> +@"twelve" Span *> 12 cm* = big
+You can feel a normal liver. >> + *Felt* is not always *big*
 Hard and painless, cirrhosis. Soft and painful, heart. >> + Hard, painless = *cirrhosis*. Soft, painful = *heart*
+Hard and painful, tumour. Terrible pain, abscess. >> + Hard, painful = *tumour*. Intense pain = *abscess*
 First test, ultrasound. >> + First test: *ultrasound*

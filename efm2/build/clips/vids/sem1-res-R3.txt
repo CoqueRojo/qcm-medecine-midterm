@@ -1,44 +1,127 @@
 !title: Read a chest X-ray like a detective
 !sub: Semiology 1 · Respiratory
 !ac: #b45309
+!parts: Too black: air | Too white: water | The needle | White in the lung | Emphysema and cavities | Sick bronchi | The mediastinum | At the exam
 @open ef/pics/pneumothorax.webp c=0,0,1,1
 A thin young man. One stab in the chest. >> T One *stab* in the chest
 Look at this side. It is too black. >> T This side is too *black*
 What is it? >> T TITLE
+@part 1
+Part one. Too black. Air.
 @fig ef/sum/img/res/res-p21-36.png | Too black: air
 Air is around the lung. This is a pneumothorax. >> F && O@"Air" .72,.45,.13,.32 && N@"pneumothorax" *Pneumothorax*
 See this thin white line. It is the edge of the small lung. Outside, no vessels at all. >> F && O@"line" .67,.5,.08,.24 && N@"edge" White line, *no vessels*
 It starts suddenly. When you knock, it is a drum. >> F && N@"drum" *Hyperresonant*, never dull
+@fig ef/pics/pneumothorax-line.webp | A real one
+Here, somebody drew the line in blue. Outside the line, only air. >> F && O@"Outside" .2,.45,.12,.25 && N@"Outside" Outside: *air*, no vessels
+Inside, the small lung. >> O@"Inside" .39,.63,.1,.16 && N@"Inside" Inside: the *collapsed* lung
+@vs Where does the air come from? | From inside | From outside
+From inside. A small bubble of the lung breaks. >> L@"bubble" a *bubble* breaks && L@"bubble" the inner pleura opens
+From outside. A knife, a wound. >> R@"wound" a chest *wound* && R@"wound" the outer pleura opens
+@fig ef/pics/pneumothorax.webp | The big danger
+All this side is black. And look at the heart. It is pushed to the other side. >> F && O@"black" .73,.58,.15,.25 && O@"heart" .32,.5,.1,.16 && N@"heart" The heart is *pushed away*
+A big needle, and you take the air out. >> N@"needle" Aspirate the *air*
+@part 2
+Part two. Too white. Water.
 @fig ef/pics/effusion.webp | Too white at the base: water
 Water around the lung. It comes slowly, with fever. >> F && N@"slowly" *Effusion*: slow, fever
 Voice down, dull, no breath sounds. >> F && N@"Voice" Fremitus ↓, *dull*, silent
 @fig ef/sum/img/res/res-p20-31.png c=0,0,.5,1 cut | The border tells you
 The top of the water makes a curve. The meniscus. >> F && O@"curve" .1,.78,.08,.18 && N@"meniscus" Curved edge: *meniscus*
+@fig ef/pics/effusion-massive.webp | A lot of water
+All the side is white. And here again, the heart is pushed away. >> F && O@"side" .3,.55,.2,.32 && O@"heart" .68,.58,.1,.16 && N@"pushed" Big effusion *pushes*
+And a very small one? Only this angle, at the bottom, is not sharp any more. >> N@"small" Small: only a *blunt angle*
 @fig ef/sum/img/res/res-p21-37.png | Air and water together
 Water falls, air goes up. The border is a flat line. >> F && O@"flat" .72,.62,.1,.07 && N@"line" *Flat* line = air + fluid
+@fig ef/pics/hydropneumo.webp | A real flat line
+A real one, in a child. Black, a flat line, white. Like water in a glass. >> F && O@"flat" .58,.46,.18,.05 && N@"glass" *Flat* line: hydropneumothorax
+@part 3
+Part three. The needle.
 @fig ef/sum/img/res/res-r3a-sl2.png | Take the water out
 He sits, and leans forward. >> F && N@"sits" Sitting, in the *dull* zone
 The needle goes just above the lower rib. Because the vessels run under each rib. >> F && N@"above" *Upper edge* of the lower rib
 Albumin over thirty grams. Exudate, inflammation. Under thirty, transudate. >> F && N@"over" *> 30 g/l*: exudate && N@"Under" *< 30 g/l*: transudate
+@fig ef/sum/img/res/res-p20-34.png w | The colour of the water
+Yellow and clear. Serofibrinous. Bloody. Pus. Or white like milk. >> F && O@"Yellow" .13,.45,.11,.42 && O@"Bloody" .39,.45,.11,.42 && O@"Pus" .64,.45,.11,.42 && O@"milk" .89,.45,.11,.42
+And to know the real cause? A biopsy of the pleura. >> F
+@part 4
+Part four. White inside the lung.
 @fig ef/sum/img/res/res-p24-40.png | White inside the lung
 Here the lobe is full. Pneumonia. The bronchi stay black inside. >> F && O@"lobe" .34,.35,.14,.17 && N@"bronchi" *Air bronchogram*
 This lung is solid. So the voice goes up. >> F && N@"up" Fremitus *↑*, dull, crackles
+@fig ef/pics/ct-consolidation.webp | Black branches in the white
+On the scanner, the solid lung is grey. And these black branches are bronchi, full of air. >> F && O@"grey" .84,.47,.14 && O@"black" .8,.3,.07 && N@"branches" *Air bronchogram*
 @vs Push, or pull? | Pushes the heart away | Pulls it closer
 A lot of water, or a lot of air, pushes the heart away. >> L@"water" big *effusion* && L@"air" *pneumothorax*
 A blocked, collapsed lobe pulls it. >> R@"collapsed" *atelectasis*
+@fig ef/pics/collapse.webp | A closed bronchus
+Here, a plug closes the bronchus. The lobe has no more air. It becomes small, and it pulls. >> F && O@"plug" .62,.38,.07 && O@"lobe" .7,.7,.16 && N@"small" *Atelectasis*: small lobe
+The ribs come closer. >> N@"ribs" Ribs *closer*
+@part 5
+Part five. Too much air, and holes.
 @fig ef/sum/img/res/res-p24-42.png | Two sick smokers
 {COPD|C O P D}. The blue one, big, swollen legs. >> F && O@"blue" .115,.45,.12,.46 && N@"swollen" *Blue bloater*
 The pink one, thin, blows through small lips. >> F && O@"pink" .62,.45,.1,.46 && N@"thin" *Pink puffer*
+@list | Emphysema: broken walls
+In emphysema, the walls of the small air bags are broken. The air stays inside. >> + *Broken walls* | big air spaces
+So the chest is a barrel. It sounds like a drum, on both sides. >> + *Barrel*, drum | on both sides
+And the voice, and the breath sounds, are low. >> + Voice, sounds *↓* | both sides
+@fig ef/pics/cavity.webp | A hole
+A black hole, in a white zone. A cavity. The dead lung came out with the cough. >> F && O@"hole" .33,.22,.1 && N@"cavity" *Cavity*
+Four causes. Tuberculosis, abscess, cancer, hydatid cyst. >> N@"Tuberculosis" *TB*, abscess && N@"cancer" *Cancer*, hydatid cyst
+@part 6
+Part six. The sick bronchi.
+@table w=.3 | Bronchitis | | Acute | Chronic
+The acute one. The {X|X} ray is normal. >> + *X-ray* | *normal* | normal, or emphysema
+The chronic one. Three months each year, for two years. >> + *Time* | recent | 3 months / year, 2 years
+Dry, then wet. Or always wet. >> + *Cough* | dry, then wet | with sputum
+@fig ef/sum/img/res/res-r3b-sl3.png | Bronchi too big, for ever
+In bronchiectasis, the bronchi are too big. See these holes. For ever. >> F && O@"holes" .3,.3,.17,.2 && N@"ever" *Bronchiectasis*: irreversible
+Every morning, a lot of dirty sputum. The best test is the scanner. >> N@"morning" *Morning* sputum, clubbing && N@"scanner" Best test: *CT*
+@part 7
+Part seven. The mediastinum.
+@big | A full lift
+The mediastinum is like a full lift. One big passenger, a tumour, and everybody is pressed. >> T One *mass*, and everybody is pressed
+@list num | Four groups of signs
+Four groups of signs. The airway. A dry cough. >> + *Airway* | dry cough, dyspnoea
+The veins. A big face. >> + *Veins* | vena cava syndromes
+The nerves. >> + *Nerves* | Horner, voice, hiccups
+And the food pipe. He cannot swallow. >> + *Oesophagus* | dysphagia
 @fig ef/sum/img/res/res-r3c-sl1.png | A big face
 His face is big every morning. A tumour presses the superior vena cava. >> F && N@"superior" *Superior vena cava* blocked
 Big legs and water in the belly? That is the inferior one. >> F && N@"inferior" Legs, ascites: *inferior*
+@fig ef/pics/svc-veins.webp | The blood takes small roads
+The big road is closed. So the blood takes the small roads. See these veins. >> F && O@"veins" .41,.38,.08 && O@"veins" .47,.83,.08 && N@"roads" *Collateral* veins: late sign
 @fig ef/pics/horner.webp | A small pupil
 Small pupil, low eyelid, no sweat, on the same side. Horner. >> F && O@"pupil" .32,.65,.1,.17 && N@"Horner" *Horner*: small pupil, low lid
 In a smoker, look at the top of the lung. >> F && N@"top" + tumour of the *apex* = Pancoast-Tobias
+@table w=.4 | Which nerve? | Nerve | Sign
+Hiccups? The phrenic. >> + *Phrenic* | hiccups
+A voice with two sounds? The recurrent. >> + *Recurrent* | two-tone voice
+A slow heart, and too much saliva? The vagus. >> + *Vagus* | slow heart, saliva
+@fig ef/pics/mediastinum.webp | On the X-ray
+And on the {X|X} ray, the white band in the middle is too wide. >> F && O@"wide" .5,.25,.17,.2 && N@"wide" *Wide* mediastinum
+In front, the thymus. At the top, a goitre. Behind, a nerve tumour. >> N@"thymus" Front: *thymoma* && N@"goitre" Top: *goitre* && N@"nerve" Behind: *neurinoma*
+@part 8
+Last part. At the exam.
+@table w=.3 | Black, or white? | | Water | Air | Solid lung
+The voice. Down, down, up. >> + *Voice* | down | down | *up*
+When you knock. Dull, hollow, dull. >> + *Knock* | dull | *hollow* | dull
 @quiz
 One side is white, and the heart is pulled to it. Water? >> ? White side, heart *pulled* to it. Water?
 No. A collapsed lobe. Water pushes. >> = No: *atelectasis*. Water pushes
-@recap
-Keep three things. Black, no vessels, air. >> +@"Black" *Black*, no vessels = air
+@tf | True or false?
+A pneumothorax is dull. >> ? A *pneumothorax* is dull
+False. Hollow. >> f False: *hyperresonant*
+The needle goes under the upper rib. >> ? The needle goes *under* the upper rib
+False. Above the lower one. >> f False: *above* the lower rib
+In Horner, the pupil is big. >> ? In *Horner*, the pupil is big
+False. Small. >> f False: *small*
+In {COPD|C O P D}, cough, sputum, no air, and a big chest. All are possible. >> ? *COPD*: cough, sputum, dyspnoea, big chest
+True. >> v True: *all* four
+@recap | Keep five things
+Keep five things. Black, no vessels, air. >> +@"Black" *Black*, no vessels = air
 White with a curve, water. A flat line, both. >> + *Curve* = water, *flat line* = both
-Only the solid lung makes the voice stronger. >> + Solid lung → voice *↑*
+Solid lung, the voice goes up. >> + *Solid* lung → voice *↑*
+Water and air push. A collapsed lobe pulls. >> + Water, air *push*. Collapse *pulls*
+Big face, superior vena cava. Small pupil, top of the lung. >> + Big face = *SVC*. Small pupil = *apex*

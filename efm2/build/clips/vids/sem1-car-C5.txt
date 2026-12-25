@@ -1,32 +1,106 @@
 !title: Atrial fibrillation: the heart that trembles
 !sub: Semiology 1 · Cardiology
 !ac: #be123c
+!parts: A frequent disease | The normal road | The normal ECG | The storm | What the patient feels | The clot | Flutter | At the exam
 @open ef/sum/img/car/car-c5-sl2.png c=0,0,.66,1
 A woman feels nothing. No pain, nothing at all. >> T She feels *nothing*
 One morning, half of her body does not move. A stroke. >> T One morning: a *stroke*
 And it came from her heart. >> T TITLE
+@part 1
+Part one. A frequent disease.
+@table w=.4 | How many people? | Year | People
+An arrhythmia is a heart that has lost its rhythm. This one is the most frequent in the world. >> F
+In two thousand ten, thirty three million people. >> + *2010* | 33.5 million
+In two thousand nineteen, almost fifty nine. >> + *2019* | almost 59 million
+And in twenty fifty, sixty percent more. >> + *2050* | + 60 % and more
+@big | It loves age
+It loves age. After eighty, it is very frequent. >> T The older you are, the *more* frequent
+@part 2
+Part two. The normal road.
 @fig ef/sum/img/car/car-p56-38.png | The normal road
 Every beat starts here. The sinus node. The boss. >> F && O@"starts" .185,.19,.07,.07 && N@"sinus" 1. *Sinus node*: the boss
 Then the {AV|A V} node, the bundle of His, and the Purkinje fibres. >> F && O@"A V" .425,.435,.06,.06 && N@"A V" 2. *AV node* && N@"His" 3. *His*, then *Purkinje*
+@stage | An orchestra
+Think of an orchestra. The sinus node is the leader. >> I s:bolt 14,40,1 | *sinus node*, the leader
+The atria play first. >> I a:heart 38,40,1 | *atria* && A s a
+The {AV|A V} node waits a little. >> I v:clock 62,40,1 | *AV node*, waits && A a v
+Then the ventricles play, together. >> I w:muscle;k=1 86,40,1.1 | *ventricles*, together && A v w
+@part 3
+Part three. The normal {ECG|E C G}.
 @fig ef/sum/img/car/car-p56-39.png w | The normal drawing
 {P|P}. The atria receive the electricity. >> F && O@"P" .175,.52,.06,.17
 {QRS|Q R S}. The ventricles. Less than twelve hundredths of a second. >> F && O@"Q R S" .32,.42,.08,.42
+And {T|T}. The ventricles rest. >> F && O .527,.47,.07,.2
+@list | Three traps
+{P|P} is the electricity of the atria. Not the contraction. >> x P = *electricity* | not the contraction
+A wide {QRS|Q R S} is never normal. >> x Wide *QRS* (> 0.12 s) | always pathological
+And if {PR|P R} is long, the road is blocked between the atria and the ventricles. >> x Long *PR* | a block after the atria
+@part 4
+Part four. The storm.
 @fig ef/sum/img/car/car-c5-sl1.png c=0,0,1,.96 cut w | Now, the storm
 On the right, there is no boss any more. Electricity turns everywhere. The atria do not beat. They tremble. >> F && O@"everywhere" .79,.32,.14,.24
 Look at the {ECG|E C G}. No {P|P} wave. And the beats are never regular. Remember this. >> F && O@"beats" .755,.82,.22,.13
+@fig ef/pics/ecg-af.webp w | A real one
+A real one. Here, a long gap. Here, a short one. Never the same. >> F && O@"long" .43,.86,.05 && O@"short" .22,.86,.05
+And no {P|P}. Only a small line that trembles. >> O .71,.7,.06
+We say, irregularly irregular. The pulse too, under your finger. >> F
+@list | Who gets it?
+Old high blood pressure. A sick coronary artery. A sick mitral valve. A weak heart. >> +@"pressure" *Hypertension* && +@"coronary" *Coronary* disease && +@"mitral" *Mitral* valve disease && +@"weak" Heart *failure*
+@list | What does it do to the atria?
+High pressure stretches the atrium. >> + *Hypertension* | the atrium gets big, fibrosis
+A sick mitral valve does the same. >> + *Mitral* valve, narrow or leaking | the left atrium stretches
+A sick coronary artery makes scars. And electricity turns around a scar. >> + *Coronary* disease | scars, electricity turns around
+@part 5
+Part five. What the patient feels.
+@list num | Three typical signs
+In class, three typical signs. The heart is fast. >> + *Tachycardia* | fast
+It is not regular. >> + *Irregular* | never the same gap
+And it flutters in the chest, like a bird. >> + *Flutters* | palpitations
+@list | And also
+He is very tired, even after a good sleep. He is dizzy. >> + *Tired*, dizzy | even after sleep
+Pain in the chest? Think of the coronary arteries. >> + Chest *pain* | think coronary disease
+Big legs? Think of the right heart. >> + Big *legs* | think right heart failure
+And very often, he feels nothing at all. >> x *Nothing* | the first sign can be a stroke
+@part 6
+Part six. The clot.
 @fig ef/sum/img/car/car-c5-sl2.png | Why is it dangerous?
 The blood does not move well. In this small corner, the left atrial appendage, it sleeps. >> F && O@"corner" .53,.4,.1,.09 && N@"sleeps" Blood *sleeps* in the left appendage
 And blood that sleeps makes a clot. The clot goes to the brain. Stroke. Five times more. >> F && N@"clot" Clot → brain = *stroke, × 5*
+@list num | Three things make a clot
+Virchow. Three things make a clot. The wall is hurt. >> + The *wall* | endothelial injury
+The blood sleeps, or it turns badly. >> + The *flow* | stasis, turbulence
+And the blood clots too easily. >> + The *blood* | hypercoagulability
+@flow | The road of the clot
+Follow the clot. It leaves the left atrium. >> + heart;f=1: *Left atrium* | the appendage
+It goes to the aorta. >> + tube: *Aorta* | the first branches
+And the first branches are the carotids. >> + person: *Carotid* | the neck
+So it goes to the brain. The professor says, stroke is the obsession of the doctor. >> + brain: *Stroke* | brain tissue dies
+@part 7
+Part seven. Flutter.
 @fig ef/sum/img/car/car-c5-sl3.png w | Do not mix them
 Flutter. Teeth, like a saw. Often regular. >> F && O@"Teeth" .27,.83,.24,.15
-Fibrillation. Only a trembling line. >> F && O@"line" .78,.86,.24,.13
-Flutter is not a nice little brother. It can give a stroke too. >> F
-@list | Who gets it?
-Old high blood pressure. A sick coronary artery. A sick mitral valve. A weak heart. >> +@"pressure" *Hypertension* && +@"coronary" *Coronary* disease && +@"mitral" *Mitral* valve disease && +@"weak" Heart *failure*
-@quiz
-Atrial fibrillation never makes a clot. True, or false? >> ? "AF *never* makes a clot." True?
-False. This is exactly the danger. >> = *False*: the clot is the danger
-@recap
-Keep three things. No {P|P} wave, and never regular. >> +@"No" *No P wave*, never regular
-Blood sleeps, clot, stroke. >> + Blood sleeps → *clot* → *stroke*
+@fig ef/pics/ecg-flutter.webp w | Flutter: a real one
+A real one. See the teeth. Three teeth for one big beat. Then two. >> F && O@"Three" .22,.72,.07 && O@"two" .61,.72,.07
+@table w=.3 | Compare | | Flutter | Fibrillation
+Flutter is one big circle of electricity. Fibrillation is chaos. >> + *Electricity* | one circuit | chaos
+The atria. About three hundred. Or up to six hundred. >> + *Atria* (/min) | 250–350 | 350–600
+The beats. Often regular. Never regular. >> + *Beats* | often regular | *never* regular
+The stroke. Both. >> + *Stroke* | yes | yes
+Flutter is not a nice little brother. It can give a stroke, and it can become a fibrillation. >> F
+@part 8
+Last part. At the exam.
+@tf | True or false?
+Atrial fibrillation never makes a clot. >> ? AF *never* makes a clot
+False. This is exactly the danger. >> f False: the *clot* is the danger
+In fibrillation, the sinus node controls the rate. >> ? In AF, the *sinus node* controls the rate
+False. It lost the control. >> f False: it lost the *control*
+Flutter is benign. >> ? *Flutter* is benign
+False. Stroke too. >> f False: *stroke* too
+Ventricular fibrillation can kill. >> ? *Ventricular* fibrillation is life-threatening
+True. This one is in the ventricles. >> v True: it is in the *ventricles*
+@recap | Keep five things
+Keep five things. Sinus node, {AV|A V} node, His, Purkinje. >> +@"Sinus" *Sinus* → AV node → His → Purkinje
 {P|P}, atria. {QRS|Q R S}, ventricles. >> + *P* = atria, *QRS* = ventricles
+No {P|P} wave, and never regular. >> + AF: *no P wave*, never regular
+Blood sleeps, clot, stroke. >> + Blood sleeps → *clot* → *stroke*
+Pressure, coronary, mitral, weak heart. >> + Causes: *hypertension*, coronary, mitral, HF

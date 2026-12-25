@@ -1,35 +1,100 @@
 !title: Dysentery: the rectum is angry
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: The rectum | Four signs | Not a diarrhoea | Ask him | Who does this? | Examine him | The tests | At the exam
 @open ef/sum/img/dig/dy_colitis.jpg c=0,0,1,.94
 He runs to the toilet. Again. And again. >> T *Again*. And again
 But almost nothing comes out. Only blood and mucus. >> T Only *blood* and mucus
 Why does he run? >> T TITLE
+@part 1
+Part one. The rectum.
 @fig sem1-dig-G7-0 w | The rectum is inflamed
 The end of the gut is inflamed. >> F && H@"inflamed" inflamed rectum
 So it always says, I am full. But it is empty. This is tenesmus. >> F && H@"empty" inflamed rectum
-And cramps, along the colon, mostly at the bottom left. >> F && H@"cramps" cramps
+@flow | A false fire alarm
+The rectum is like a smoke detector. >> + ear: *Detector* | the rectum
+There is a fire above. Any fire. >> + fire: *A fire* | germ, inflammation, tumour
+It always makes the same noise. Go! Now! >> + bolt: *Alarm* | go now!
+But when he goes, there is nothing. A false alarm. >> + no: *Nothing* | false urge
+@part 2
+Part two. Four signs.
+@list num | Learn the four signs
+Cramps, all along the colon, and mostly at the bottom left. >> + *Cramps* | worst: left iliac fossa
+Tenesmus. A painful urge, again and again. The rectum is empty. >> + *Tenesmus* | painful urge, empty rectum
+False urges. He goes, he comes back, he goes again. >> + *False urges* | even just after
+And what comes out is not a stool. White mucus, pus, blood. >> + *Not a stool* | mucus, pus, blood
+@part 3
+Part three. It is not a simple diarrhoea.
 @vs Not a simple diarrhoea | Watery diarrhoea | Dysentery
 Diarrhoea. A lot of water, with stool. >> L@"water" a lot of *water* && L@"stool" real *stool*
 Dysentery. Small, painful trips. Mucus, pus, blood. Often no stool. >> R@"Small" *small*, painful && R@"Mucus" *mucus*, pus, blood && R@"no stool" often *no stool*
+@part 4
+Part four. Ask him.
+@table w=.45 | One question, one idea | Ask | Think of
+Did you travel? Parasites. >> + *Travel*, water, food? | parasites, germs
+Is somebody else sick at home? >> + *Others* sick too? | infection
+Did you take antibiotics? {C. difficile|Clostridioides difficile}. >> + *Antibiotics*? | C. difficile
+Did you have radiotherapy on the belly? >> + *Radiotherapy*? | radiation colitis
+Is there a cancer, or a bowel disease, in the family? >> + *Family*? | cancer, IBD
+@part 5
+Part five. Who does this?
 @list | Who does this?
 Germs. Shigella, Salmonella, and the amoeba. >> +@"Germs" *Infection* | Shigella, Salmonella, amoeba
 The inflammatory diseases. Crohn, and ulcerative colitis. >> +@"Crohn" *Inflammation* | Crohn's, UC
 And cancer. >> + *Cancer*
+@fig ef/sum/img/dig/dy_colitis.jpg | Look inside: an inflamed colon
+Look inside. The wall is red, with ulcers. It bleeds. >> F && N@"red" Red wall, *ulcers*, blood
+A germ can do this, or an inflammatory disease. Only the biopsy tells you. >> N@"biopsy" Germ or IBD? *Biopsy*
+@fig ef/sum/img/dig/dy_polyp.jpg | A polyp
+And this ball is a polyp. We take it out, because it can become a cancer. >> F && O@"ball" .62,.45,.24,.3 && N@"polyp" *Polyp*: remove it
 @fig ef/sum/img/dig/dy_cancer.jpg | In an older patient
 Mucus and blood, in an old person? Think of this. >> F && O@"this" .47,.27,.32,.25 && N@"this" Ulcerated *cancer*
 Until the colonoscopy says no. >> F && N@"colonoscopy" Do a *colonoscopy*
-@fig sem1-dig-G7-1 w | Send the stool to the lab
-You look. Then the microscope. >> F && H@"look" macroscopic && H@"microscope" microscopy
-Culture for bacteria. And search the amoeba. >> F && H@"Culture" culture / PCR && H@"amoeba" parasitology
+@list | Three more causes
+An artery that closes. The colon has no blood. >> + *Ischaemic* colitis | no blood
+Radiotherapy, for another cancer. >> + *Radiation* colitis | after radiotherapy
+And a virus, {CMV|C M V}, when the defences are low. >> + *CMV* | weak defences
+@part 6
+Part six. Examine him.
+@table w=.35 | The vital signs speak | You find | It means
+First, is he in danger? Fever. An infection. >> + *Fever* | infection
+Fast heart. He is dry. >> + *Fast* pulse | dehydration, infection
+Low pressure. Careful. >> + *Low* pressure | very dry, or septic shock
+And if he is confused, it is severe. >> + *Confusion* | severe: sepsis
 @big | Do not forget your finger
 Do a rectal exam. It can find a mass, blood, or pus. >> T@"rectal" *Rectal exam* | a mass, blood, pus
 @big | Danger
 Fever, and low blood pressure. Think of septic shock. >> T@"septic" Fever + low BP: *septic shock*?
+@list | Look, before you put your finger
+And before the finger, look. A fissure. An abscess. >> + *Fissure*, abscess | look first
+A fistula. It makes you think of Crohn. >> + *Fistula* | think of Crohn's
+And haemorrhoids. >> + *Haemorrhoids* | can bleed too
+@part 7
+Part seven. The tests.
+@fig sem1-dig-G7-1 w | Send the stool to the lab
+You look. Then the microscope. >> F && H@"look" macroscopic && H@"microscope" microscopy
+Culture for bacteria. And search the amoeba. >> F && H@"Culture" culture / PCR && H@"amoeba" parasitology
+@list num | And then
+Blood tests, for everybody. Count, {CRP|C R P}, salts, kidney. >> + *Blood* | for everybody: CBC, CRP, salts, kidney
+The camera in the colon. It sees, and it takes biopsies. >> + *Colonoscopy* | sees, and takes biopsies
+And the scanner? If you think there is a hole, or an abscess. >> + *CT* | perforation? abscess?
+@part 8
+Last part. At the exam.
 @quiz
 He took antibiotics last week. What do you search in the stool? >> ? Dysentery after *antibiotics*. Search what?
 The toxin of {C. difficile|Clostridioides difficile}. >> = The *C. difficile* toxin
-@recap
-Keep three things. The rectum says full, but it is empty. >> +@"rectum" *Tenesmus*: urge, *empty* rectum
-Mucus, pus, blood, false urges. >> + *Mucus*, pus, blood, false urges
+@tf | True or false?
+Blood and tenesmus. This is a dysentery. >> ? Bloody stool + *tenesmus* = dysentery
+True. >> v True: the *two* key signs
+Vomiting is a sign of dysentery. >> ? *Vomiting* = a sign of the syndrome
+False. >> f False: it is about the *rectum*
+In tenesmus, the stools are big. >> ? Tenesmus = *big* stools
+False. The rectum is empty. >> f False: the rectum is *empty*
+A disease of the nerves gives a dysentery. >> ? A *neurological* disease causes it
+False. Infection, inflammation, or a tumour. >> f False: infection, *inflammation*, tumour
+@recap | Keep five things
+Keep five things. The rectum says full, but it is empty. >> +@"rectum" *Tenesmus*: urge, *empty* rectum
+Mucus, pus, blood, and no stool. >> + *Mucus*, pus, blood, false urges
 Infection, inflammation, or cancer. >> + *Infection*, inflammation or *cancer*
+Finger, stool, camera. >> + *Finger*, stool test, colonoscopy
+Fever and low pressure, danger. >> + Fever + *low BP* = danger

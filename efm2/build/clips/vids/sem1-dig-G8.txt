@@ -1,35 +1,101 @@
 !title: Constipation: slow road, or closed door?
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: What is it? | Slow road | Closed door | Or another disease? | Ask her | Examine her | Which tests? | At the exam
 @open sf/sem1-dig-G8-0.png c=.38,0,.72,.77
 Two women. Both say, I am constipated. >> T Two women, *constipated*
 But they don't have the same problem at all. >> T *Not* the same problem
 Let's find out. >> T TITLE
+@part 1
+Part one. What is it?
 @list | First, is it constipation?
 Fewer than three stools a week. Under one hundred grams a day. >> +@"three" *< 3* stools a week && +@"hundred" *< 100 g* a day
 And hard stools. >> + *Hard* stools
 @fig sem1-dig-G8-1 w | Ask with a picture
 One and two, too hard. >> F && H@"One" separate hard && H@"two" lumpy
 Three and four, normal. The next ones are too soft. >> F && H@"Three" sausage with && H@"four" smooth
+@part 2
+Part two. The slow road.
 @fig sem1-dig-G8-0 w | Slow road
 The colon works slowly. It drinks too much water, and the stool dries. >> F && H@"slowly" slow transit
 She has few stools, and a big, full belly. >> F && H@"few" A · slow
+@flow | The colon is a moving belt
+Think of a moving belt. The boxes go to the door. >> + factory: *The belt* | the colon
+If the belt is slow, the boxes wait. >> + clock: *Slow* | weak contractions
+And the colon drinks the water. All day. >> + drop;c=#3a9dcb: *It drinks* | water goes back
+So the stool is dry, small, and hard. >> + stop: *Hard* | dry stool
+@part 3
+Part three. The closed door.
 @fig sem1-dig-G8-0 w | Closed door
 Normally, this muscle relaxes, and the door opens. >> F && O@"relaxes" .52,.4,.1,.3 && H@"opens" B · normal
 But here, it squeezes. The door stays closed. >> F && O@"squeezes" .82,.4,.12,.32 && H@"closed" C · outlet
 She pushes, she pushes. Sometimes she needs her finger. >> F
-@fig ef/sum/img/dig/co_fissure.jpg | So look, and examine
-Here, a small tear. It hurts, so he holds it in. >> F && O@"tear" .48,.78,.1,.13 && N@"tear" Anal *fissure*
-The rectal exam is the key. >> F && N@"rectal" *Rectal exam*: hard stool? mass?
+@vs Compare the two | Slow road | Closed door
+Slow road. A few stools, a big belly. The rectum is empty. >> L@"few" *few* stools && L@"big" *bloating*, pain
+Closed door. She needs to go. The stool is there. But it does not come out. >> R@"needs" she cannot *evacuate* && R@"there" stool *in the rectum* && R@"come" she uses her *finger*
+@part 4
+Part four. Or is it another disease?
+@list | Four families
+Now, the third possibility. It is only a sign of another disease. Learn four letters. {C, N, E, D|C. N. E. D.}. Colon. A cancer, a narrow part. >> +@"Colon" *C*olon | cancer, stricture, fissure
+Nerves. Parkinson, a stroke, the spinal cord. >> + *N*erves | Parkinson, stroke, spinal cord
+Endocrine. The thyroid, diabetes, calcium, potassium. >> + *E*ndocrine | thyroid, diabetes, Ca²⁺ ↑, K⁺ ↓
+And drugs. >> + *D*rugs | opioids, iron
 @list | Often, it is the medicine
 Opioids. Iron. Drugs for depression. >> +@"Opioids" *Opioids* && +@"Iron" *Iron* && +@"depression" *Antidepressants*
 Or the thyroid is too slow. >> + *Hypothyroidism* | check TSH
+@big | And the irritable bowel?
+And the irritable bowel? The belly hurts, the stress makes it worse, but all the tests are normal. You say it only at the end. >> T *IBS-C*: pain + constipation, *no* lesion
+@part 5
+Part five. Ask her.
+@list num | Five questions
+Since when? Recently, or for years? >> + *Since when?* | years = primary, recent = secondary
+How often, and how is it? Show me on the picture. >> + *How often, how hard?* | Bristol 1–2 = hard
+Do you push for a long time? Do you use your finger? >> + *Pushing, finger?* | closed door
+What medicines do you take? >> + *Drugs?* | opioids, iron
+And your life. Little water, no vegetables, no sport? >> + *Your life?* | few fibres, no sport, pregnancy
+@part 6
+Part six. Examine her.
+@list | The belly
+Knock on the belly. A drum, it is gas. Dull, it is stool. >> + *Knock* | drum = gas, dull = stool
+Listen. Silence, the gut sleeps. A lot of noise, something blocks. >> + *Listen* | silent = ileus, noisy = obstruction
+@fig ef/sum/img/dig/co_fissure.jpg | So look, and examine
+Here, a small tear. It hurts, so he holds it in. >> F && O@"tear" .48,.78,.1,.13 && N@"tear" Anal *fissure*
+The rectal exam is the key. >> F && N@"rectal" *Rectal exam*: hard stool? mass?
+@fig ef/sum/img/dig/co_haem.jpg | A blue ball
+A blue ball, at the border. A haemorrhoid. >> F && O@"ball" .6,.55,.26,.32 && N@"haemorrhoid" *Haemorrhoid*
+@list | What does your finger feel?
+Hard stool that waits. >> + *Hard stool* | impaction
+A mass. This can be a cancer. >> x *A mass* | cancer?
+Now, squeeze. And now, push. The muscle must relax. >> + *Squeeze, push* | the muscle must relax
+And if you ask her to push, a part of the rectum can come out. >> + *Prolapse* | the rectum comes out
+@part 7
+Part seven. Which tests?
 @big | Red flags
 Blood, weight loss, anaemia, cancer in the family. Colonoscopy. >> T@"Blood" Red flag → *colonoscopy* | blood, weight loss, anaemia, family history
+@vs One question: is there a red flag? | warn: Yes | ok: No
+Yes. The camera, the scanner, and blood tests. You look for another disease. >> L@"camera" *colonoscopy* && L@"scanner" CT, blood tests && L@"another" secondary?
+No. Then we test how the colon works. >> R@"works" *functional* tests && R@"works" primary
+@table w=.42 | How does it work? | Test | It shows
+How fast does it move? The transit study. >> + *Transit* study | a slow colon
+How does the door open? The manometry. >> + Anorectal *manometry* | a muscle that does not relax
+And a film, when she pushes. >> + *Defecography* | a prolapse
+@part 8
+Last part. At the exam.
 @quiz
 An old man. Constipated, but only for two months. Normal, at his age? >> ? Old man, *recent* constipation. Normal?
 No. It is new. Search a cause, with a colonoscopy. >> = No: *secondary*, do a colonoscopy
-@recap
-Keep three things. Fewer than three stools a week. >> +@"Fewer" *< 3* stools a week
-Few stools and bloating, slow. Cannot push out, closed door. >> + Bloating = *slow*, cannot evacuate = *outlet*
-Recent, search a cause. >> + *Recent* = search a cause
+@tf | True or false?
+Outlet constipation. She needs her finger. >> ? *Outlet* constipation: she uses her finger
+True. Asked at the exam. >> v True: difficult *evacuation*
+Bloating is a sign of the closed door. >> ? *Bloating* = outlet constipation
+False. The slow road. >> f False: *slow transit*
+More than three stools a week, it is a constipation. >> ? *4* stools a week = constipation
+False. Fewer than three. >> f False: *< 3* a week
+She is tired, cold, constipated. Test the thyroid. >> ? Tired, constipated: test *TSH*
+True. >> v True: *hypothyroidism*
+@recap | Keep five things
+Keep five things. Fewer than three stools a week, and hard. >> +@"Fewer" *< 3* stools a week, *hard*
+Bloating, slow. Cannot push out, closed door. >> + Bloating = *slow*, cannot evacuate = *outlet*
+Colon, nerves, endocrine, drugs. >> + *C-N-E-D*: colon, nerves, endocrine, drugs
+The finger is the key. >> + *Rectal exam*: the key
+Recent, or a red flag? Colonoscopy. >> + *Recent*, or red flag → colonoscopy

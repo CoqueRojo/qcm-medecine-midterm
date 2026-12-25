@@ -1,29 +1,111 @@
 !title: Angina: the heart is hungry
 !sub: Semiology 1 · Cardiology
 !ac: #be123c
+!parts: The pain | Inside the muscle | Stable | Unstable | Prinzmetal | The ECG | The treatment | At the exam
 @open ef/sum/img/res/res-r1b-sl1.png c=0,0,1,1
 He climbs the stairs. A big weight on his chest. He stops. >> T Stairs. A big *weight* on his chest
 Two minutes later, nothing. He goes to work. >> T Two minutes later, *nothing*
 Should you worry? >> T TITLE
+@part 1
+Part one. The pain.
+@big | A hungry muscle
+Angina. In Latin, to strangle. The muscle of the heart does not receive enough blood. It is hungry. >> T *Angina* = not enough blood for the heart muscle
 @fig sem1-car-C4-0 c=0,.06,.41,1 cut | Where does it hurt?
 In the middle of the chest. Not on the left. It squeezes. >> F && H@"squeezes" Squeezing pain && N@"middle" *Middle* of the chest, it squeezes
 It can go to the arms, the neck, the jaw, and the back. >> F && H@"arms" left arm;right arm, shoulder, && H@"neck" neck, jaw && N@"arms" To the arms, neck, *jaw*, back
 In an old person, it can be the stomach. In a woman, a burning. >> F && N@"stomach" Elderly: *stomach*. Woman: *burning*
+@vs Is it angina? | ok: Typical | no: Not typical
+In the centre. Heavy. Minutes. It comes with effort, with cold, after a big meal. >> L@"centre" *middle* of the chest && L@"Heavy" squeezing, *heavy* && L@"Minutes" lasts *minutes* && L@"effort" effort, stress, cold, big meal
+But one point, that he shows with one finger? Like a knife? It changes when he breathes? Think of something else. >> R@"finger" shown with *one finger* && R@"knife" stabbing && R@"breathes" changes with *breathing*
+@part 2
+Part two. Inside the muscle.
+@fig ef/sum/img/car/car-c4-sl1.png | The arteries are outside
+The arteries of the heart run on the outside. >> F && N@"outside" Arteries: on the *outside*
+So the inside layer is the last one to receive blood. And the first one to suffer. >> N@"first" *Subendocardium*: last served, first to suffer
+@flow | Why does it hurt?
+The cell needs energy. {ATP|A T P}. It makes it with oxygen. >> + battery;v=1: *ATP* | made with oxygen
+No oxygen. The battery goes down. >> + battery;v=.15: *Less ATP* | no oxygen
+The cell breaks its last {ATP|A T P}. The rest is adenosine. >> + hammer: *Adenosine* | what is left of ATP
+And adenosine, with bradykinin, rings the alarm. Pain. >> + bolt: *Pain* | adenosine, bradykinin
+@big | Hungry, or dead?
+In angina, the muscle suffers, but it lives. In a heart attack, it dies. >> T@"lives" *Angina*: it suffers, but it *lives* && T@"dies" *Heart attack*: it *dies*
+@part 3
+Part three. Stable angina.
 @fig ef/sum/img/car/car-c4-sl2.png | Same pain, three arteries
 Stable angina. A plate closes more than seventy percent. It hurts with effort, and it stops with rest. >> F && O@"plate" .785,.4,.17,.09 && N@"rest" *Stable*: effort, stops with rest
-Unstable angina. A clot sits on the plate. It hurts even at rest. This is an emergency. >> F && O@"clot" .785,.66,.17,.09 && N@"emergency" *Unstable*: clot, at rest, *emergency*
-Prinzmetal. The artery closes itself, often at night. A spasm. >> F && O@"spasm" .785,.89,.17,.09 && N@"night" *Prinzmetal*: spasm, at night
+@flow | A garden hose
+Think of a garden hose. The plate is a fold in it. >> + lock: *The fold* | plaque > 70 %
+At rest, you need little water. No pain. >> + bed;sleep=1: *Rest* | enough blood
+On the stairs, the heart needs much more. The hose cannot give it. Pain. >> + heart;f=1: *Effort* | not enough: pain
+You stop, and the pain stops. >> + ok: *Stop* | the pain goes
+@list | Stable means, you can predict it
+You can predict it. Always the same effort. >> + *Predictable* | always the same effort
+It stops with rest. It answers to the drugs. >> y Stops with *rest* | answers to drugs
+To be sure, a stress test, and pictures of the arteries. >> + *Diagnosis* | stress test, angiography
+A thick heart can also be hungry. A narrow aortic valve, or a high blood pressure. >> + Also a *thick* heart | aortic stenosis, hypertension
+@part 4
+Part four. Unstable angina.
+@fig ef/sum/img/car/car-c4-sl2.png | A clot on the plate
+Unstable angina. A clot sits on the plate. It hurts even at rest. This is an emergency. >> F && O@"clot" .785,.66,.17,.09 && N@"rest" Hurts even at *rest* && N@"emergency" *Emergency*
+@list | Everything changed
+The plate breaks, and a clot sits on it. Now, everything changes. >> + *Clot* on the plaque | less and less blood
+It comes at any time. Even in bed. >> x At *rest* | unpredictable
+It is stronger, and longer. >> x *Stronger*, longer | the pain changed
+Rest does nothing. The drugs do nothing. >> x No answer | to rest, to drugs
+@big | A heart attack is coming
+The professor says it clearly. A heart attack is coming. Medical emergency. >> T *Unstable* = a heart attack is *coming*
+@part 5
+Part five. Prinzmetal.
+@fig ef/sum/img/car/car-c4-sl2.png | A spasm
+Look at the last one. There is no plate, no clot. But the artery is closed. >> F && O@"last" .785,.89,.17,.09 && N@"closed" No plaque needed: *spasm*
+@flow | The artery closes itself
+The muscle of the artery closes itself. A spasm. >> + muscle;k=1: *Spasm* | the artery closes
+Often at night. In pyjamas. >> + moon: *At night* | or at rest
+Stress, smoking, or cocaine can start it. >> + fire: *Trigger* | stress, smoking, cocaine
+Then the artery opens again. Everything comes back. >> + ok: *It opens* | reversible
+@big | How do you prove it?
+How do you prove it? In the hospital, with ergonovine, or acetylcholine. You wake up the spasm. >> T Test: *ergonovine* or *acetylcholine*
+@part 6
+Part six. The {ECG|E C G}.
 @fig ef/sum/img/car/car-p53-35.png w | The ECG tells you
 In stable and unstable angina, this line goes down. {ST|S T} depression. >> F && O@"line" .5,.33,.17,.3
 In Prinzmetal, it goes up. It is the only one. >> F && O@"up" .84,.33,.15,.3
-@big | Hungry, or dead?
-In angina, the muscle suffers, but it lives. In a heart attack, it dies. >> T@"lives" *Angina*: it suffers, but it *lives* && T@"dies" *Heart attack*: it *dies*
-@big | Under the tongue
-Nitroglycerin. It opens the vessels. It works in the three types. >> T@"Nitroglycerin" *Nitroglycerin* | opens the vessels, for all three types
+@fig ef/pics/ecg-st.webp | A real one
+A real one. After the big wave, the line stays low. {ST|S T} depression. >> F && O@"low" .86,.73,.07 && O@"low" .86,.91,.07 && N@"depression" *ST depression*
+Only the inside layer suffers. >> N@"inside" Only the *inside* layer
+And if it goes up? All the wall suffers. >> N@"up" ST *up* = *all* the wall
 @quiz
 A chest pain that wakes a man at night. {ST|S T} goes up, then it comes back. Which type? >> ? Pain at *night*, ST goes *up*, then normal
 Prinzmetal. A spasm. >> = *Prinzmetal*: a spasm
-@recap
-Keep three things. Stable stops with rest. >> +@"Stable" *Stable* stops with rest
+@part 7
+Part seven. The treatment.
+@big | Under the tongue
+Nitroglycerin. It opens the vessels. It works in the three types. >> T@"Nitroglycerin" *Nitroglycerin* | opens the vessels, for all three types
+It gives {NO|N O}, a small gas that the sick artery cannot make any more. And under the tongue, it is fast. >> F
+@list | And every day
+And every day? Aspirin, against the clot. >> + *Aspirin* | against the clot
+Beta blockers. They slow the heart, so it needs less oxygen. >> + *Beta-blockers* | slower heart = less hungry
+Calcium channel blockers. Think of them for the spasm. >> + *Calcium blockers* | for Prinzmetal's spasm
+No smoking, a healthy weight, no stress, no big meals. >> + *Life* | no smoking, weight, small meals
+And if it is not enough, a stent, or a bypass. >> + *Surgery* | stent, or bypass
+@part 8
+Last part. At the exam.
+@table w=.24 | The three types | | Stable | Unstable | Prinzmetal
+The cause. A plate, a clot, a spasm. >> + *Cause* | plaque > 70 % | plaque + *clot* | *spasm*
+When? Effort. Any time. Night. >> + *When* | effort | any time | night, rest
+And the {ST|S T}. Down, down, up. >> + *ST* | down | down | *up*
+@tf | True or false?
+The pain of angina is on the left. >> ? Angina hurts on the *left*
+False. In the middle. >> f False: in the *middle*
+In angina, a part of the muscle is dead. >> ? In angina, muscle is *dead*
+False. It is reversible. >> f False: *reversible*
+Unstable angina stops with rest. >> ? *Unstable* stops with rest
+False. Only the stable one. >> f False: only the *stable* one
+Nitroglycerin is good for the three types. >> ? *Nitroglycerin*: for the three types
+True. >> v True: it opens the vessels
+@recap | Keep five things
+Keep five things. In the middle, heavy, a few minutes. >> +@"middle" *Middle*, heavy, a few minutes
+It suffers, but it lives. >> + It *suffers*, but it *lives*
+Stable stops with rest. >> + *Stable* stops with rest
 Unstable is urgent. >> + *Unstable* is urgent
-Prinzmetal, at pyjama time. And {ST|S T} goes up. >> + *Prinzmetal* at pyjama time, *ST up*
+Prinzmetal, at pyjama time. And {ST|S T} points up. >> + *Prinzmetal* at pyjama time, *ST up*

@@ -1,32 +1,94 @@
 !title: GERD: the acid goes up
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: Normal, or disease? | The door | What opens it | The typical signs | It can hide | The alarm signs | The tests | The complications | At the exam
 @open ef/sum/img/dig/gerd_les2.jpg c=.52,.08,1,.86
 After dinner, he lies down. And it burns, behind the sternum. >> T After dinner, it *burns*
 The fire goes up, to his throat. >> T Up to the *throat*
 Who opened the door? >> T TITLE
+@part 1
+Part one. Normal, or a disease?
+@vs A little reflux is normal | ok: Normal | no: Disease
+Everybody has a little reflux after a meal. It is short, and you feel nothing. >> L@"short" *short*, after a meal && L@"nothing" you feel *nothing* && L@"nothing" no damage
+In the disease, it is frequent, or long. It hurts, or it breaks the skin of the oesophagus. >> R@"frequent" *frequent*, long && R@"hurts" *symptoms* && R@"breaks" or lesions
+@part 2
+Part two. The door.
 @fig img/g2_les.png w | A door that does not close
 This door is the lower oesophageal sphincter. It must stay closed. >> F && O@"door" .454,.4,.07,.06
 When it is weak, the acid goes up. >> F && O@"acid" .455,.35,.04,.25
-Fat, chocolate, coffee, alcohol. They open it. A big belly, or a pregnancy, pushes. >> F && O@"Fat" .8,.22,.21,.21 && O@"pushes" .43,.94,.46,.075
+@fig ef/pics/hernia.webp | The stomach goes up
+Sometimes, a piece of the stomach goes above the diaphragm. >> F && O@"above" .53,.61,.08 && N@"above" *Hiatal hernia*
+Then the diaphragm cannot help the door any more. It is the most frequent cause in anatomy. >> O@"diaphragm" .54,.71,.06 && N@"frequent" The *most frequent* anatomical cause
 @fig ef/sum/img/dig/gerd_hernia.jpg | The first cause in anatomy
 Look. A part of the stomach goes above the diaphragm. >> F && O@"above" .5,.75,.2,.1 && N@"above" Stomach *above* the diaphragm
-This is a hiatal hernia. >> F && N@"hernia" *Hiatal hernia*
+@part 3
+Part three. What opens it?
+@fig img/g2_les.png w | What opens the door?
+Food opens it. And a big belly, or a pregnancy, pushes. >> F && O@"Food" .8,.22,.21,.21 && O@"pushes" .43,.94,.46,.075
+@list | At the table
+Fat, chocolate, coffee, alcohol, mint, and spices. >> x *Fat*, chocolate, coffee | alcohol, mint, spices
+Eat too much, and eat late. >> x Too *much*, too *late* | big evening meals
+Smoking. >> x *Smoking* | the door is weaker
+Some drugs, for the heart, or for the lungs. >> x Some *drugs* | nitrates, theophylline, calcium blockers
+And what pushes on the belly. Weight, pregnancy, tight clothes. >> x *Pressure* | obesity, pregnancy, tight clothes
+@part 4
+Part four. The typical signs.
 @fig img/g2_extra.png w | Two typical signs
 Heartburn. It is worse when he lies down, or bends. >> F && O@"Heartburn" .477,.585,.05,.17
 And regurgitation. Bitter liquid in the mouth, without any effort. >> F && O@"mouth" .47,.31,.05,.05
+@list | When does it burn?
+After a meal. At night. When he ties his shoes. >> + After a *meal*, at *night*, bending | the acid goes up
+An antacid makes it better. >> + Better with an *antacid* | a small clue
+The pain goes to the throat. Not to the right shoulder. That one is the gallbladder. >> x Not the right *shoulder* | that is the gallbladder
+@part 5
+Part five. It can hide.
 @list | It can also hide
 A cough at night. A strange voice. >> +@"cough" Night *cough* && +@"voice" *Hoarse* voice
 Bad teeth. A pain like the heart. >> +@"teeth" Dental *erosions* && +@"heart" Pain like *angina* | check the heart first
+@big | First, the heart
+A pain in the chest? First, be sure it is not the heart. >> T Chest pain: *first*, exclude the *heart*
+@part 6
+Part six. The alarm signs.
+@list | Any one of them: endoscopy
+He cannot swallow, or it hurts to swallow. >> x *Dysphagia*, odynophagia | the food does not pass
+Blood. In the vomit, in black stools, or an anaemia. >> x *Blood* | vomit, black stool, anaemia
+He loses weight. >> x *Weight* loss | he does not eat
+He vomits again and again. >> x *Vomiting* | obstruction?
+One only, and you do the endoscopy. >> F
+@part 7
+Part seven. The tests.
 @vs Do you need the camera? | No camera | Endoscopy
 Young, typical signs, no alarm. You know the answer. >> L@"Young" *young*, typical signs && L@"answer" *clinical* diagnosis
 Hard to swallow, blood, weight loss, or over fifty. Endoscopy. >> R@"swallow" *dysphagia* && R@"blood" *bleeding*, anaemia && R@"weight" *weight* loss && R@"fifty" age *> 50*
-@big | If you do nothing
-Acid for years changes the skin of the oesophagus. Barrett. >> T@"Barrett" *Barrett's* oesophagus | a risk of cancer
+@list num | The camera, then the acid
+The endoscopy sees the wounds, a narrow part, or Barrett. >> + *Endoscopy* | oesophagitis, stricture, Barrett
+Is it normal? He can still have the disease. >> + Normal endoscopy | does *not* exclude GERD
+The best test for acid is the {pH|P H} metry, for twenty four hours. More than five percent of the time in acid, positive. >> + *pH-metry*, 24 h | pH < 4 for > 5 % of the time
+And manometry measures the force of the door. >> + *Manometry* | pressure of the sphincter
+@part 8
+Part eight. If you do nothing.
+@flow | Acid, for years
+The acid burns. Inflammation. >> + fire: *Oesophagitis* | it burns, it bleeds
+A scar closes the road. >> + stop: *Stricture* | a scar: dysphagia
+Or the skin changes. Barrett. >> + micro: *Barrett* | the lining changes
+And from Barrett, one day, a cancer. >> + warn: *Cancer* | the risk
+@part 9
+Last part. At the exam.
 @quiz
 The endoscopy is normal. So, no reflux? >> ? Endoscopy is *normal*. No GERD?
 Wrong. A normal endoscopy does not exclude it. >> = False: it does *not* exclude GERD
-@recap
-Keep three things. A burn that goes up, worse lying down. >> +@"burn" Burn that goes *up*, worse *lying down*
+@tf | True or false?
+Heartburn usually comes with dysphagia and weight loss. >> ? Heartburn usually with *dysphagia*, weight loss
+False. These are alarm signs. >> f False: these are *alarm* signs
+A young patient, a typical burn. You don't need a test. >> ? Young, typical: *no* test
+True. The diagnosis is clinical. >> v True: *clinical* diagnosis
+He has a strange voice, so it is not a reflux. >> ? A hoarse *voice* excludes GERD
+False. It is one of its faces. >> f False: an *extra-digestive* form
+The pain goes from the umbilicus to the right side. >> ? The pain goes to the *right iliac fossa*
+False. To the throat. >> f False: to the *throat*
+@recap | Keep five things
+Keep five things. A burn that goes up, worse lying down. >> +@"burn" Burn that goes *up*, worse *lying down*
+The door is weak, or the stomach goes up. >> + Weak *sphincter*, or *hiatal hernia*
 Typical and young, clinical diagnosis. >> + Typical + young = *clinical* diagnosis
 Alarm sign, endoscopy. >> + *Alarm* sign → endoscopy
+Night cough, strange voice, bad teeth. Think of it. >> + Night *cough*, hoarse voice, teeth: think of it

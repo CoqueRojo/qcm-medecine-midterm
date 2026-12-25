@@ -1,40 +1,125 @@
 !title: Examine a chest: four steps
 !sub: Semiology 1 · Respiratory
 !ac: #b45309
+!parts: Before you start | Look: the breathing | Look: the shape | Look: the signs far away | Touch | Knock | Listen | Put it together | At the exam
 @open ef/sum/img/res/res-r2b-sl3.png c=0,0,1,1
 You have no scanner. No X-ray. >> T No *scanner*, no X-ray
 Only your eyes, your hands, and your ears. >> T Eyes, *hands*, ears
 And it is enough to find water, or air. >> T TITLE
+@part 1
+Part one. Before you start.
 @big | Always the same order
 Look, touch, knock, listen. >> T@"Look" *Look* → touch → *knock* → listen | inspection · palpation · percussion · auscultation
+@list | Three small rules
+The chest is naked. The patient sits. You have a good light. >> + *Naked* chest, seated | full light
+Look at him when he takes off his shirt. He has no air? That is already a sign. >> + Watch him *undress* | breathless = a sign
+And always compare. Left with right. >> + *Compare* | left and right, same level
+@part 2
+Part two. Look at the breathing.
+@big | Count, for one full minute
+Count for one minute. An adult, twelve to twenty. A baby, thirty to sixty. >> T@"adult" Adult: *12–20* / min && T@"baby" Baby: *30–60* / min
 @fig ef/sum/img/res/res-p13-22.png | 1. Look: is it hard work?
 The chest is naked, in full light. Count the breaths. Twelve to twenty is normal. >> F && N@"Twelve" Normal: *12–20*/min
 Now look here. The neck muscles pull. >> F && O@"neck" .525,.19,.13,.09 && N@"pull" *Neck muscles* pull
 The skin goes in, between the ribs, and under the sternum. This is severe. >> F && O@"ribs" .7,.56,.09,.15 && O@"under" .5,.72,.1,.06 && N@"severe" Skin sucked in: *severe*
+@fig ef/sum/img/res/res-r2a-sl2.png | In a child
+In a small child, you see it very well. Look at these three places. >> F && O .8,.27,.09,.07 && O .8,.55,.09,.07 && O .8,.66,.09,.07 && N@"places" Skin sucked in at each breath
+@list | Other signs of a hard work
+He leans forward, his hands on his knees. The tripod. His arms help him to breathe. >> x *Tripod* | hands on the knees
+The nose opens. The lips close, like for a candle. >> x *Nasal flaring*, pursed lips | hard work
+The chest goes in when the belly goes out. Paradoxical. >> x *Paradoxical* breathing | chest and belly opposite
+@big | Hospital, now
+He is blue. He is confused. His ribs pull. Hospital, now. >> T *Blue*, *confused*, retractions = hospital
+@part 3
+Part three. Look at the shape.
 @fig ef/sum/img/res/res-p12-20.png c=0,0,.52,.89 cut w | Shape of the chest
 Normal. And here, round like a barrel. >> F && O@"barrel" .4,.4,.17,.42
 The front to back size grows. Air is trapped. Emphysema, or asthma. >> F
+@vs Only one side? | One side is big | One side is small
+One side is big. Water inside, a pleurisy. >> L@"Water" water: *pleurisy*
+One side is small. The lung pulls it in, or an old thick pleura. >> R@"pulls" the lung pulls in && R@"thick" old *thick pleura*
+@fig ef/sum/img/res/res-p13-24.png w | The spine
+Now, the back. To the side, scoliosis. >> F && O@"scoliosis" .14,.4,.12,.42
+Round, kyphosis. >> F && O@"kyphosis" .5,.4,.12,.42
+Hollow at the bottom, lordosis. >> F && O@"lordosis" .84,.4,.12,.42
+A spine that is not straight closes the lungs. >> F
+@part 4
+Part four. Look far away from the chest.
 @fig ef/sum/img/res/res-p13-23.png w | The nails
 This angle is lost. One hundred and eighty degrees, or more. >> F && O@"angle" .36,.6,.14,.1
 Put two nails together. The small window is gone. >> F && O@"window" .68,.7,.13,.1
 This is clubbing. It does not hurt. Think of a long lack of oxygen. >> F
+@vs Clubbing: does it hurt? | ok: Simple | no: Pierre Marie
+Simple clubbing does not hurt. >> L@"does not" *painless* && L@"does not" months without oxygen
+If it hurts, with swollen joints, it is another disease. Pierre Marie. >> R@"hurts" *painful* && R@"joints" swollen joints && R@"disease" bones: periostitis
+And there, look for a cancer. >> R@"cancer" look for a *cancer*
+@fig ef/pics/horner.webp w | One eye is not like the other
+Look at this eye. The eyelid is low. The pupil is small. >> F && O@"eyelid" .34,.66,.1,.22
+The face is dry on this side. Horner syndrome. Think of the top of the lung. >> F
+@part 5
+Part five. Touch.
 @fig ef/sum/img/res/res-r2b-sl1.png | 2. Touch: feel the voice
 Put your two hands on the back. He says, forty four. You feel the voice. >> F && N@"feel" *Fremitus*: the voice in your hands
 Solid lung carries the voice better. Pneumonia, it goes up. >> F && N@"Pneumonia" Pneumonia: *↑*
 Water or air blocks it. It goes down. >> F && N@"down" Water or air: *↓*
+@table w=.45 | The voice in your hands | | Fremitus
+So remember. Solid lung, up. >> + *Pneumonia* (solid) | *up*
+Water, down. >> + *Pleurisy* (water) | down
+Air, down. >> + *Pneumothorax*, bulla (air) | down
+And a closed bronchus, down too. The voice cannot come. >> + *Blocked* bronchus | down
+@part 6
+Part six. Knock.
 @fig ef/sum/img/res/res-p16-27.png c=0,0,1,.79 cut | 3. Knock
 One finger flat. The other one strikes this joint. >> F && O@"joint" .54,.57,.09,.06
 Dull, like a wall. Water, or solid lung. >> F && N@"Dull" *Dull*: fluid or solid
 Hollow, like a drum. Too much air. >> F && N@"Hollow" *Hyperresonant*: air
+@fig ef/sum/img/res/res-r2b-sl2.png | Find the water
+Go down slowly. It sounds hollow, hollow, and then, dull. Here is the top of the water. >> F && O@"dull" .6,.78,.18,.1 && N@"water" Resonant → *dull* = top of the fluid
+But careful. The heart and the liver are always dull. This is normal. >> N@"normal" *Heart* and *liver*: normally dull
+@part 7
+Part seven. Listen.
+@table w=.28 | Three normal sounds | Sound | Where | When
+Over the lungs, a soft sound, like leaves. Mostly when he breathes in. >> + *Vesicular* | lungs | mostly inspiration
+Over the sternum, it is loud. >> + *Bronchial* | sternum | mostly expiration
+Over the neck, very loud. >> + *Tracheal* | neck | both
 @list | 4. Listen: the most important step
 Mouth open, slow and deep. Always compare both sides. >> +@"Mouth" Mouth open, *both sides*
 Fine crackles, like velcro. Fibrosis, or oedema. >> +@"Fine" *Fine* crackles, velcro | fibrosis, oedema
 Coarse crackles, like cereal in milk. Wheeze, asthma. >> +@"Coarse" *Coarse* crackles, rice krispies && +@"Wheeze" *Wheeze* | asthma
 And asthma with no sound at all? Life in danger. >> +@"no sound" Asthma, *silent* chest | life in danger
+@list | Three more sounds
+Rhonchi. He snores inside. It is mucus. >> + *Rhonchi* | low, snoring: secretions
+The rub. Like a foot in fresh snow. The pleura is inflamed. >> + *Rub* | foot in fresh snow: pleura
+And the stridor. Loud, when he breathes in. The larynx is closing. >> x *Stridor* | loud, inspiration: larynx
+@part 8
+Part eight. Put it together.
+@table w=.3 | The most important table | | Knock | Sound | Voice
+Pneumonia. Dull. A loud bronchial sound. The voice goes up. >> + *Pneumonia* | dull | bronchial, crackles | *up*
+Water. Dull. No sound. The voice goes down. >> + *Effusion* | dull | none | down
+Air. Hollow. No sound. The voice goes down. >> + *Pneumothorax* | *hollow* | none | down
+Fibrosis and oedema. All normal, but fine crackles. >> + *Fibrosis*, oedema | normal | *fine* crackles | —
+@list | And now, the rest of the body
+You are not finished. Look at the rest of the body. The right heart. >> + *Heart* | right heart failure, pericarditis
+Water in the belly. A big liver. >> + *Belly* | ascites, liver, spleen
+And the lymph nodes. Tuberculosis, sarcoidosis, cancer. >> + *Lymph nodes* | tuberculosis, sarcoidosis
+In a pleurisy, always write it. Pericarditis, ascites, meninges. Yes, or no. >> y In a *pleurisy*, write | pericarditis, ascites, meninges: yes or no
+@part 9
+Last part. At the exam.
 @quiz
 No breath sounds on one side. Water, or air? How do you know? >> ? No sound on one side. *Water* or *air*?
 Knock! Dull is water. Hollow is air. >> = *Knock*: dull = water, hollow = air
-@recap
-Keep three things. Look, touch, knock, listen. >> +@"Look" *Look*, touch, knock, listen
+@tf | True or false?
+Twelve to fifteen breaths a minute is severe. >> ? *12–15* breaths/min = severe dyspnoea
+False. It is normal. >> f False: *normal*
+In fibrosis, you hear a wheeze. >> ? *Fibrosis* gives a wheeze
+False. Asthma. Fibrosis gives fine crackles. >> f False: *asthma*. Fibrosis: fine crackles
+A louder vesicular sound is a sign of a disease. >> ? Louder *vesicular* sound = a disease
+False. It means nothing. >> f False: *no* value
+In a barrel chest, the front to back size grows. >> ? *Barrel* chest: front-to-back size grows
+True. >> v True: emphysema, asthma
+@recap | Keep five things
+Keep five things. Look, touch, knock, listen. >> +@"Look" *Look*, touch, knock, listen
+Tripod, blue, confused. Hospital. >> + *Tripod*, blue, confused → hospital
 Pneumonia raises the voice. Water and air lower it. >> + Fremitus: *↑* pneumonia, *↓* water or air
 Dull, water. Hollow, air. >> + *Dull* = water, *hollow* = air
+Fine, velcro. Coarse, cereal. Silent asthma, danger. >> + *Fine* = velcro. *Silent* asthma = danger

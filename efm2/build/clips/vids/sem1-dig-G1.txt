@@ -1,10 +1,23 @@
 !title: Examine a belly, from mouth to rectum
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: Before you touch | The mouth | The neck | The nine rooms | Look | Touch | Knock, listen | The rectum | At the exam
 @open ef/sum/img/dig/ex_glossitis.jpg c=0,0,1,1
 He comes for his belly. And you look at his tongue. >> T You look at his *tongue*
 Yes. The digestive tract starts here. >> T The gut *starts here*
 And his tongue already tells you something. >> T TITLE
+@part 1
+Part one. Before you touch.
+@list num | Four small things first
+Ask his name. You must have the right patient. >> + His *name* | the right patient
+Explain what you will do, and ask, do you agree? >> + *Explain*, ask consent | do you agree?
+The room is calm, and warm. And your hands too. >> + A calm, *warm* room | he relaxes
+And first, listen to him. The story is the most important part. >> y First, his *story* | the most important part
+@fig img/g1_patient.png w | Now the belly. Stand here
+You stand on the right of the patient. >> F && O@"right" .455,.18,.06,.1
+He lies flat, and he bends his knees. The belly relaxes. >> F && O@"knees" .69,.5,.07,.1
+@part 2
+Part two. The mouth.
 @fig ef/sum/img/dig/ex_glossitis.jpg | Start with the mouth
 A red, smooth tongue. He lacks vitamin {B12|B twelve}. >> F && N@"smooth" Red, smooth: *B12* ↓
 @fig ef/sum/img/dig/ex_aphthous.jpg | An ulcer in the mouth
@@ -12,25 +25,83 @@ A small ulcer. Think about an inflammatory bowel disease. >> F && O@"ulcer" .5,.
 Cracks in the corners of the mouth, iron is low. >> F && N@"iron" Cracked corners: *iron* ↓
 @fig ef/sum/img/dig/ex_candida.jpg | White on the tongue
 White plaque. A fungus, candida. >> F && N@"candida" White plaque: *candida*
+@table w=.45 | The mouth speaks | You see | Think of
+So, four signs in the mouth. An ulcer. The bowel is inflamed. >> + *Ulcer* | IBD
+A smooth, red tongue. Vitamin {B12|B twelve}. >> + *Smooth* tongue | vitamin B12 ↓
+White plaque. A fungus. >> + *White* plaque | candida
+Cracks in the corners. Iron. >> + *Cracks* at the corners | iron ↓
+@part 3
+Part three. The neck.
 @big | Then the neck
 Feel above the clavicle, on the left. >> T@"left" The *left* supraclavicular node | hard = search a digestive cancer
 A hard node here can come from a digestive cancer. >> T The *left* supraclavicular node | hard = search a digestive cancer
-@fig img/g1_patient.png w | Now the belly. Stand here
-You stand on the right of the patient. >> F && O@"right" .455,.18,.06,.1
-He lies flat, and he bends his knees. The belly relaxes. >> F && O@"knees" .69,.5,.07,.1
+@list | And two other things
+Feel the thyroid. When he swallows, it moves. >> + *Thyroid* | moves when he swallows
+And listen to the arteries. >> + *Arteries* | listen
+But the oesophagus? You can never touch it. >> x *Oesophagus* | never with your hands
+@part 4
+Part four. The nine rooms.
+@table w=.34 | A house with nine rooms | Right | Middle | Left
+The belly is a house with nine rooms. You visit all of them. >> F
+At the top. The liver and the gallbladder. The stomach. The spleen. >> + *Liver*, gallbladder | *stomach*, pancreas | *spleen*, colon
+In the middle. The colon and the kidney, on each side. And around the umbilicus, the small intestine. >> + colon, kidney | *small intestine* | colon, kidney
+At the bottom. The appendix. The bladder. The sigmoid colon. >> + *appendix*, caecum | *bladder*, uterus | *sigmoid* colon
+@part 5
+Part five. Step one, look.
 @list | Four steps, always in this order
 Look. Scars, a hernia, big veins. >> +@"Look" *Look* | scars, hernia, veins
 Touch. Light first, then deep. For the liver, ask a deep breath. >> +@"Touch" *Touch* | light, then deep
 Knock. It sounds like a drum everywhere, but not on the liver. >> +@"Knock" *Knock* | tympany, except the liver
 And listen. >> + *Listen*
+@fig ef/pics/caput.webp | Big veins on the skin
+Look at these veins. They are very big, around the umbilicus. >> F && O@"veins" .25,.27,.14,.1 && O@"umbilicus" .51,.57,.09,.07 && N@"veins" *Collateral* veins
+The blood cannot cross the liver. So it takes the roads of the skin. Portal hypertension. >> N@"Portal" *Portal hypertension*, first cause: cirrhosis
+@vs A bulge on the wall | Hernia | Eventration
+A hernia goes out through a natural hole. >> L@"natural" through a *natural* hole
+An eventration goes out through an old scar. >> R@"scar" through a surgical *scar*
+@part 6
+Part six. Step two, touch.
+@list num | The good order
+His knees are bent. Your hand is flat. First light, then deep. >> +@"knees" Knees *bent* | the muscles relax && +@"light" *Light*, then deep | flat hand
+In all the rooms. And you look at his face. Does it hurt? >> + *All* the rooms | watch his face
+@fig ef/sum/img/dig/hm_2.jpg | Find the liver
+For the liver, your hand is under the right ribs. Take a deep breath! >> F && N@"deep" *Deep breath*
+The lungs push, and the liver comes down, to your fingers. >> N@"down" The liver comes *down* to your hand
 @big | A trap: the spleen
 You never feel a normal spleen. If you feel it, it is big. >> T@"never" A normal spleen: *never felt*
+@part 7
+Part seven. Knock, and listen.
+@fig ef/sum/img/dig/hm_3.jpg | Drum, or wall?
+Air sounds like a drum. Here, it is dull. This is the liver. >> F && O@"dull" .4,.62,.14,.08 && N@"drum" *Air* = drum (tympany) && N@"dull" *Organ, fluid* = dull
+Low in the belly, dull too? Maybe only a full bladder. >> N@"bladder" Low and dull: *full bladder*?
+@list | Then listen
+Then listen. The gut makes small noises. This is normal. >> + *Bowel* sounds | normal noises
+And the arteries. A strange noise can be an aneurysm of the aorta. >> + *Arteries* | noise: aortic aneurysm?
+@part 8
+Part eight. The rectum.
 @big | And don't forget
 The hernia holes, and the rectum. With consent, gloves, and gel. >> T@"rectum" *Hernia* orifices and *rectum* | consent, gloves, lubricant
+@list num | How?
+On the side, or on his knees. >> + *Position* | on the side, or knees to chest
+Look at the skin around. Then one finger. >> + *Look*, then one finger | gloves, gel
+You feel the canal, the low rectum, and in a man, the prostate. >> + *Feel* | canal, low rectum, prostate
+@part 9
+Last part. At the exam.
 @quiz
 Which part of the tract can your hands never examine? >> ? Which part can you *never* examine by hand?
 The oesophagus. >> = The *oesophagus*
-@recap
-Keep three things. Left node above the clavicle, think cancer. >> +@"Left" *Left* supraclavicular node → cancer
-Right side of the patient, knees bent, four steps. >> + Stand on the *right*, knees bent, *4 steps*
+@tf | True or false?
+A complete exam of the belly includes the neck nodes, the hernias, and the rectum. >> ? Belly exam = also *neck nodes*, hernias, rectum
+True. Asked two times. >> v True: and the *genitals*. Asked twice
+You feel the spleen of a healthy man. >> ? You feel a *normal* spleen
+False. >> f False: if you feel it, it is *big*
+You look for the right node, above the clavicle. >> ? The important node: *right* clavicle
+False. The left one. >> f False: the *left* one
+You can put a patient's story on social media. >> ? You can post a patient's case on *social media*
+False. Never. >> f False: *never*
+@recap | Keep five things
+Keep five things. Look, touch, knock, listen. >> +@"Look" *Look*, touch, knock, listen
+You are on the right, his knees are bent. >> + You: on his *right*. Knees *bent*
+Left node above the clavicle, think cancer. >> + *Left* supraclavicular node → cancer
 A normal spleen is not felt. >> + Normal *spleen*: not felt
+Drum, air. Dull, organ or water. >> + *Drum* = air, *dull* = organ or fluid

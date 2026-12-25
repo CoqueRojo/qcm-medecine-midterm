@@ -1,33 +1,99 @@
 !title: The yellow patient
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: Look at the eyes | The road of the bilirubin | Two bilirubins | Cholestasis | Too many red cells | Ask, and look | The right test | At the exam
 @open ef/sum/img/dig/ja_sclera.jpg c=0,0,1,1
 His wife says, your eyes are yellow. >> T Your eyes are *yellow*
 And his urine is dark, like tea. >> T Dark *urine*
 Two clues. They are enough to find where the problem is. >> T TITLE
+@part 1
+Part one. Look at the eyes.
 @fig ef/sum/img/dig/ja_eyelid.jpg | Look in daylight
 Pull the eyelid. The white of the eye is yellow. >> F && O@"white" .43,.52,.22,.15 && N@"yellow" Yellow *sclera*
 You don't need a blood test to say jaundice. You need your eyes. >> F && N@"eyes" *Clinical* diagnosis
+@big | How much bilirubin?
+The total bilirubin in the blood is too high. You see the colour, usually over thirty five. >> T Total *bilirubin* > 35 µmol/L
+@part 2
+Part two. The road of the bilirubin.
 @fig sem1-dig-G9-0 w | Follow the yellow colour
 An old red cell breaks. It makes bilirubin, not conjugated. >> F && H@"red cell" old red && H@"conjugated" UNCONJUGATED
 The liver conjugates it, and sends it in the bile. >> F && H@"liver" in the liver && H@"conjugates" CONJUGATED
 In the gut, it paints the stool brown. >> F && H@"brown" gut bacteria
+@flow | A parcel, by post
+Think of a parcel. The spleen packs it. >> + spleen: *Packed* | from an old red cell
+Albumin is the truck. >> + ambulance: *The truck* | albumin
+The liver writes the address. >> + liver: *The label* | conjugation
+And the bile is the post, to the gut. >> + gut: *Delivered* | bile, then stool
+@part 3
+Part three. Two bilirubins.
+@table w=.34 | Two bilirubins | | Unconjugated | Conjugated
+Before the liver. After the liver. >> + *Where?* | *before* the liver | *after* the liver
+The first one does not like water. So it needs albumin. >> + *Water* | not soluble: needs albumin | soluble
+And it cannot go in the urine. The second one can. >> + *Urine* | normal colour | *dark*
+@vs Read the bilirubin | Unconjugated | Conjugated
+Too many red cells break. Haemolysis. The liver enzymes are normal. >> L@"red cells" *haemolysis* && L@"normal" enzymes *normal*
+Conjugated. The liver did its work, but the bile is blocked. >> R@"blocked" *cholestasis* && R@"blocked" ALP, GGT *↑*
+@part 4
+Part four. The bile is blocked. Cholestasis.
 @fig img/g9_signs.png w | The bile road is blocked
 The bile cannot reach the gut. So the stool is pale. >> F && O@"pale" .856,.325,.12,.11
 The colour goes to the blood, then to the urine. Dark urine. >> F && O@"Dark" .6,.27,.08,.17
 And he scratches all night. This is cholestasis. >> F && O@"scratches" .746,.74,.24,.1
-@vs Read the bilirubin | Unconjugated | Conjugated
-Too many red cells break. Haemolysis. The liver enzymes are normal. >> L@"red cells" *haemolysis* && L@"normal" enzymes *normal*
-Conjugated. The liver did its work, but the bile is blocked. >> R@"blocked" *cholestasis* && R@"blocked" ALP, GGT *↑*
+@list | And with no bile in the gut
+With no bile, fat is not absorbed. The stool is greasy. >> + *Greasy* stool | steatorrhoea
+And you lose four vitamins. {A, D, E, K|A. D. E. K.}. >> + *A, D, E, K* | fat-soluble vitamins ↓
+Without vitamin {K|K}, he bleeds easily. >> x *Prothrombin time* ↑ | vitamin K ↓: bleeding
+@fig ef/sum/img/dig/ja_xanthoma.jpg | If it lasts for months
+If it lasts for months, cholesterol goes to the skin. Yellow lines in the hands. Xanthoma. >> F && O@"lines" .62,.6,.07 && O@"lines" .83,.7,.07 && N@"Xanthoma" *Xanthoma*
+In the blood, {ALP|A L P} and {GGT|G G T} go up. >> N@"A L P" *ALP*, *GGT* ↑
+@part 5
+Part five. Too many red cells break.
+@stage | Haemolysis
+Too many red cells break. The liver works well, but there are too many parcels. >> I r:rbc 18,34,1.4 | red cells *break* && I l:liver 50,34,1.4 | the liver is *full* && A r l
+So the eyes are yellow. But the stool is brown, and the urine is normal. >> I f:face;yellow=1 82,34,1.4 | yellow eyes && A l f && t@"brown" 82,74,36 stool *brown*
+And he is pale. Anaemia. >> t@"Anaemia" 18,74,36 *anaemia*
+@part 6
+Part six. Ask, and look.
+@list num | Five questions
+Since when? Suddenly, or slowly? >> + *Since when?* | sudden or slow
+What medicine, and what plants? >> + *Medicine*, plants? | toxic for the liver
+Alcohol? Travel? Drugs? Hepatitis? >> + *Alcohol*, travel? | hepatitis risk
+Pain? Fever? Do you lose weight? >> + *Pain, fever, weight?* | stone, infection, cancer
+And in your family? >> + *Family?* | genetic
+@list | Look at the whole patient
+His skin. He scratches. Red spiders, red palms. >> + *Skin* | scratches, spiders, red palms
+His hands beat like wings, and he is confused. The liver is failing. >> x *Asterixis*, confusion | the liver fails
+Blue marks. He does not clot well. >> x *Ecchymoses* | he does not clot
+@part 7
+Part seven. The right test.
 @list | Then, the ultrasound first
 Large bile ducts. Something blocks outside the liver, like a stone. >> +@"Large" *Large* ducts | outside the liver: a stone
 Normal ducts. The problem is in the liver. >> +@"Normal" *Normal* ducts | inside the liver
 @big | An emergency
 Pain, fever, and jaundice. Acute cholangitis. >> T@"cholangitis" Pain + fever + jaundice = *cholangitis*
+@stage | The tree
+Learn this tree. Jaundice. Which bilirubin? >> I j:eye 10,50,1.1 | *jaundice*
+Not conjugated. Haemolysis. >> I h:rbc 42,20,1.1 | not conjugated: *haemolysis* && A j h
+Conjugated. Ultrasound. >> I u:magnifier 42,72,1.1 | conjugated: *ultrasound* && A j u
+Large ducts. A stone. >> I s:stop 84,26,1 | large ducts: a *stone* && A u s
+Normal ducts. The liver. >> I l:liver 84,76,1 | normal ducts: the *liver* && A u l
+@part 8
+Last part. At the exam.
 @quiz
 Yellow eyes, brown stools, anaemia. Is the bile blocked? >> ? Yellow eyes, *brown* stools, anaemia. Blocked?
 No. Red cells are breaking. Haemolysis. >> = Not blocked: *haemolysis*
-@recap
-Keep three things. Jaundice is clinical. Look at the eyes. >> +@"clinical" Jaundice = *clinical*, look at the sclera
+@tf | True or false?
+You need a scanner to say jaundice. >> ? You need a *scanner* to say "jaundice"
+False. Your eyes. >> f False: *clinical* exam is enough
+Blocked bile. First test, the {ERCP|E R C P}. >> ? Obstruction: first test = *ERCP*
+False. The ultrasound. Asked two times. >> f False: *ultrasound*. Asked twice
+In haemolysis, the conjugated bilirubin goes up, and the liver enzymes too. >> ? *Haemolysis*: conjugated ↑, enzymes ↑
+False. Unconjugated, and normal enzymes. >> f False: *unconjugated*, normal enzymes
+Bilirubin comes from haemoglobin. >> ? Bilirubin comes from *haemoglobin*
+True. >> v True: from old red cells
+@recap | Keep five things
+Keep five things. Jaundice is clinical. Look at the eyes. >> +@"clinical" Jaundice = *clinical*, look at the sclera
 Pale stool, dark urine, itching. Cholestasis. >> + Pale stool, dark urine, itch = *cholestasis*
+Brown stool and anaemia. Haemolysis. >> + Brown stool + anaemia = *haemolysis*
 First test for a block, ultrasound. >> + Obstruction → *ultrasound* first
+Pain, fever, jaundice. An emergency. >> + Pain + fever + jaundice = *cholangitis*
