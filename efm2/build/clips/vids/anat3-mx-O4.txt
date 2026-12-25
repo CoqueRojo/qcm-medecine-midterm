@@ -1,37 +1,93 @@
 !title: The eye: muscles and visual path
 !sub: Anatomy 3 · Maxillofacial
 !ac: #1278ac
+!parts: Six strings and a curtain | Which muscle does what? | When a nerve is lost | The road of the image | Cut the road | At the exam
 @open O4b
 A patient walks up the stairs. No problem. >> T@"up" *Up* the stairs: no problem
 But on the way down, every step is double. >> T *Down* the stairs: every step is double
 One small nerve is lost. Let's find it. >> T TITLE
+@part 1
+Part one. Six strings, and a curtain.
 @fig O4b | Six strings and a curtain
 Six muscles move the eye, like the strings of a puppet. >> N@"Six" *6* muscles move the eye
 A seventh one lifts the eyelid, the levator. >> H Levator palpebrae superioris && N@"lifts" The *levator* lifts the eyelid
 Four are straight. Superior, inferior, medial, and lateral rectus. >> H@"superior" Superior rectus && H@"inferior" Inferior rectus && H@"medial" Medial rectus && H@"lateral" Lateral rectus && N@"straight" 4 *rectus*: straight
 Two are oblique. They pull from the front. >> H@"oblique" Superior oblique && H@"oblique" Inferior oblique && N@"oblique" 2 *obliques*: from the front
+@table w=.3 | Where do they start, where do they end? | Muscle | Start | End
+The four recti start from a ring of tendon, at the back. They end on the front of the eye. >> + 4 *recti* | common *ring*, at the back | *front* of the eye
+The superior oblique also starts at the back. But it turns in a small pulley, the trochlea. >> + *Superior* oblique | back, then the pulley (*trochlea*) | *back* of the eye, up
+The inferior oblique is the only one that starts in front, on the floor. >> + *Inferior* oblique | the *floor*, in front (maxilla) | *back* of the eye, down
+And the levator ends in the eyelid. >> + *Levator* | above the ring | tarsus and skin of the *lid*
+@big
+Three nerves, and one formula. {LR6, SO4|L R six, S O four}, all the rest three. >> T@"formula" *LR6*, *SO4*, all the rest *3* | lateral rectus: VI · superior oblique: IV
+@part 2
+Part two. Which muscle does what?
 @fig O4a cut c=.572,.02,.992,1 mask=.565,.05,.608,.55 | The right eye, seen from the front
 The medial rectus pulls the eye in, toward the nose. The lateral rectus pulls it out. >> H@"medial" Medial rectus && H@"lateral" Lateral rectus && N@"medial" *Medial*: in. *Lateral*: out
 Now the trap. The superior oblique pulls the eye down. >> H Superior oblique && N *Superior* oblique: down
 And the inferior oblique pulls it up. The opposite of their names. >> H Inferior oblique && N *Inferior* oblique: up
-@big
-Three nerves, and one formula. {LR6, SO4|L R six, S O four}, all the rest three. >> T@"formula" *LR6*, *SO4*, all the rest *3* | lateral rectus: VI · superior oblique: IV
+@list | Up, down, in, out
+Now, by movement. This is how the exam asks. >> + *Up* | superior rectus, + *inferior oblique*
+To go down, the inferior rectus, and the superior oblique. >> + *Down* | inferior rectus, + *superior oblique*
+To go in, the medial rectus. The two vertical recti help it. >> + *In* | medial rectus, + superior and inferior recti
+To go out, the lateral rectus. The two obliques help it. >> + *Out* | lateral rectus, + the *2 obliques*
+@stage | And the eye can also roll
+The eye can also roll, like a wheel. >> I e:eye 50,38,1.6
+The two superior muscles roll it in. This is intorsion. >> t@"superior" 22,78,36 *superior* muscles: *in*torsion
+The two inferior muscles roll it out. This is extorsion. >> t@"inferior" 78,78,36 *inferior* muscles: *ex*torsion
+@quiz
+You read a message on your phone. Which muscles bring the two eyes in? >> ? You read your phone. Which muscles bring *both eyes in*?
+The two medial recti. This is convergence. It is the third nerve. >> = The *2 medial recti* (III): convergence
+@part 3
+Part three. When a nerve is lost.
 @draw palsy | When a nerve is lost (right eye)
 The sixth is lost. The medial rectus pulls alone. So the eye turns in. >> 1
 The fourth is lost. The eye does not go down well. So the patient sees double on the stairs. >> 2
 The third is lost. Only two muscles still pull. The eye goes down and out, the eyelid falls, and the pupil is large. >> 3
+@table w=.2 | Three nerves, three patients | Nerve | The eye | The patient says
+Three nerves, three patients. The sixth. The eye cannot go out. >> + *VI* | turned *in* | I see double when I look to the side
+The fourth. The eye cannot look down and in. >> + *IV* | cannot go *down and in* | I see double on the *stairs*
+The third. Down and out, with a closed lid, and a large pupil. >> + *III* | *down and out*, lid closed, big pupil | my eye does not open
+@quiz
+The eye is down and out, and the eyelid is closed. Which nerve is lost? >> ? The eye is *down and out*, the eyelid is *closed*. Which nerve?
+The third. The sixth and the fourth still pull. >> = The *third*: VI and IV still pull
+@part 4
+Part four. The road of the image.
 @fig O4e cut c=.015,.02,.985,.985 | The road of the image
 The image goes from the retina to the optic nerve, and then to the chiasm. >> H@"retina" Retina && H@"nerve" Optic nerve && H@"chiasm" Optic chiasma
 There, the nasal fibers cross. The temporal fibers do not. >> O@"cross" .5,.29,.05,.05 && N@"nasal" *Nasal* fibers cross
 Then the tract, the lateral geniculate body, the radiation, and the visual cortex. >> H@"tract" Optic tract && H@"geniculate" Lateral geniculate body && H@"radiation" Optic radiation && H@"cortex" Visual cortex
+@stage | Right goes to the left
+A simple rule. What you see on the right goes to the left brain. >> I a:sun 84,34,1 | on your *right* && I b:brain 16,34,1.3 | *left* brain && A@"left" a b
+What you see on the left goes to the right brain. >> t@"left" 50,80,38 what is on the *left* → *right* brain
+@list | And after the cortex?
+After the cortex, two roads. The first goes down, to the temporal lobe. What is it? >> + q: *What?* | temporal lobe: recognise
+The second goes up, to the parietal lobe. Where is it? >> + hand: *Where?* | parietal lobe: position, action
+@part 5
+Part five. Cut the road.
 @draw fields | Cut the road
 Cut one optic nerve, and one eye is blind. >> 1
 A tumour of the pituitary presses on the chiasm. The two outer sides are lost. >> 2
 Cut behind the chiasm, on the right. The left half is lost, in both eyes. >> 3
-@quiz
-The eye is down and out, and the eyelid is closed. Which nerve is lost? >> ? The eye is *down and out*, the eyelid is *closed*. Which nerve?
-The third. The sixth and the fourth still pull. >> = The *third*: VI and IV still pull
-@recap
-Keep three things. The superior oblique pulls down, the inferior oblique pulls up. >> +@"superior" *Superior* oblique: down. *Inferior*: up
-{LR6, SO4|L R six, S O four}, all the rest three. >> + *LR6*, *SO4*, all the rest *3*
-And the chiasm takes the two outer halves of the vision. >> + *Chiasm*: the two outer halves are lost
+@table w=.34 | Read the lesion | Lesion | What is lost
+Let us put it in a table. Before the chiasm, one eye. >> + *Before* the chiasm | *one eye*
+In the chiasm, the two outer halves. Think of the pituitary. >> + *In* the chiasm | the *2 outer halves*: bitemporal hemianopia
+After the chiasm, the same half in both eyes. The opposite side. >> + *After* the chiasm | the *opposite half*, both eyes: homonymous
+And it is the same for the tract and for the radiation. >> + Tract = radiation | the *same* loss
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The superior oblique lifts the eye. >> ? The *superior oblique* lifts the eye
+False. It pulls it down. >> f False: it pulls it *down*
+The right sixth nucleus is destroyed. The left eye cannot go out. >> ? *Right* VI nucleus destroyed: the *left* eye cannot go out
+False. It is the right eye. The same side. >> f False: the *right* eye, the same side
+A pituitary tumour takes the two outer halves. >> ? A *pituitary* tumour takes the 2 outer halves
+True. It presses on the chiasm. >> v True: bitemporal hemianopia
+In a third nerve palsy, the eye goes down and out. >> ? In a *III* palsy, the eye goes down and out
+True. The lateral rectus and the superior oblique still pull. >> v True: VI and IV still pull
+@recap | Keep five things
+Keep five things. {LR6, SO4|L R six, S O four}, all the rest three. >> +@"L R" *LR6*, *SO4*, all the rest *3*
+The superior oblique pulls down, the inferior oblique pulls up. >> + *Superior* oblique: down · *inferior*: up
+The two obliques also pull out. >> + Both *obliques*: out
+In the chiasm, only the nasal fibers cross. >> + *Nasal* fibers cross in the chiasm
+One eye, two outer halves, or the opposite half. Now you can find the lesion. >> + Before: *1 eye* · in: *outer halves* · after: *opposite half*

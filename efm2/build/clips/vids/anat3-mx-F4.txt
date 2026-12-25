@@ -1,34 +1,96 @@
 !title: The nose and the sinuses
 !sub: Anatomy 3 · Maxillofacial
 !ac: #b3372f
+!parts: The corridor | What is a sinus? | The maxillary sinus | Frontal and ethmoid | The sphenoid | The doors | At the exam
 @open F4h
 A patient has pain in the cheek. The dentist finds nothing. >> T@"cheek" Pain in the *cheek*. The dentist finds nothing.
 Is it a tooth, or is it a sinus? >> T A *tooth*, or a *sinus*?
 To answer, look at the neighbors. >> T TITLE
+@part 1
+Part one. The corridor.
+@stage | The nose is a corridor
+The nose is the first room of the airway. It is wide at the bottom, and narrow at the top. >> I n:nose 14,42,1.3 | in: the *nares*
+Two doors. The nares in front, and the choanae behind, to the nasopharynx. >> I l:lungs@"choanae" 86,42,1 | nasopharynx && A@"choanae" n l | out: the *choanae*
+Between the two corridors, the septum. Ethmoid, vomer, and cartilage. >> t@"septum" 50,84,34 septum = *ethmoid plate* + *vomer* + *cartilage*
+@list | Three shelves, four channels
+On the side wall, three shelves. The superior and the middle conchae belong to the ethmoid. The inferior one is a separate bone. >> + *3 conchae* | superior, middle: ethmoid · inferior: own bone
+Under them, three meatuses. And above them, one recess. So the air has four channels. >> + *4 channels* | 3 meatuses + spheno-ethmoidal recess
+@quiz
+The middle meatus is between which two conchae? >> ? The *middle meatus* is between which two conchae?
+The middle and the inferior. A meatus is always under its concha. >> = The *middle* and the *inferior*
+@part 2
+Part two. What is a sinus?
+@flow | A sinus is a balloon of the nose
+A sinus is a small balloon that grows from the nose into the bone. So it always opens into the nose. >> + nose: From the nose | same lining: *respiratory*
+At birth, it is tiny, or absent. >> + baby: At birth | tiny, or absent
+It grows fast at six or seven years, and again after puberty. >> + person: Growth | *6–7 years*, then puberty
+@list | Why do we have them?
+Why do we have them? They make the skull light. >> + skull: *Light* skull
+And they give resonance to the voice. >> + mouth: *Resonance* of the voice
+When they are infected, it is a sinusitis. >> + bacteria: Infection | *sinusitis*
+@part 3
+Part three. The maxillary sinus.
 @fig F4h | The biggest room
 This is the maxillary sinus. It is the largest one. >> H Maxillary sinus && N@"largest" *Maxillary*: the largest
 Its roof is the floor of the orbit. >> H@"orbit" Orbit && N@"roof" Roof: the *orbit*
 Its floor is just above the roots of the upper teeth. So a bad tooth can infect the sinus. >> H@"roots" Roots of teeth && N@"tooth" Floor: the *upper teeth*
 Its door is high. So the mucus does not flow out by itself, and it is often infected. >> H@"door" Opening into middle nasal meatus && N@"high" Its *door is high*
+@table w=.24 | A pyramid in the cheek | Wall | Made by
+It is a pyramid. Its roof is the floor of the orbit. >> + *Roof* | floor of the *orbit*
+Its floor is the alveolus, with the roots of the teeth. >> + *Floor* | *alveolus*: the tooth roots
+Its base is the side wall of the nose. And its top points to the cheekbone. >> + *Base* | lateral wall of the *nose* && +@"cheekbone" *Apex* | *zygomatic* process
+Its nerve is {V2|V two}. This is why a sinusitis can feel like a toothache. >> + *Nerve* | *V2*: infraorbital, alveolar
+@part 4
+Part four. The frontal sinus, and the ethmoid.
 @fig F4c | Above, and between the eyes
 The frontal sinus is above the orbits. Not on the sides of the nose. >> H@"frontal" Frontal sinus && N@"above" *Frontal*: above the orbits
 Between the eyes, the ethmoidal cells are like a honeycomb. >> H Ethmoidal cells && N@"honeycomb" *Ethmoid*: a honeycomb
+@table w=.24 | Two neighbours | | Frontal | Ethmoid
+The frontal sinus is the highest. It is a triangle. The ethmoid has three to eighteen small cells on each side. >> + Shape | the *highest*, a triangle, 2.5 cm | *3–18* small cells, 3 groups
+The frontal opens into the middle meatus, by the frontonasal duct. >> + Door | *middle* meatus, frontonasal duct | front, middle → *middle* · back → *superior*
+The nerves come from {V1|V one}. The ethmoid also has {V2|V two}. >> + Nerve | *V1* | *V1* + V2
+The middle cells make a bump in the nose. This is the bulla. >> + Remember | formed by 7–8 years | *bulla* = the middle cells
+@part 5
+Part five. The sphenoid, the dangerous room.
 @fig F4f | The deep room
 The sphenoidal sinus is behind the nose, in the center of the skull. >> H Sphenoidal sinus && N@"center" *Sphenoid*: the center
 Just above it, the pituitary gland. On the sides, the cavernous sinus. >> F && H@"pituitary" Hypophysis (pituitary gland) && H@"cavernous" Cavernous sinus && N@"pituitary" Above: *pituitary*. Sides: *cavernous sinus*
 @fig F4g | The way of the surgeon
 So the surgeon can go through the nose, then through this sinus, to reach the pituitary. >> W@"through" #0f8f5f .2,.6 .4,.53 .6,.43 .76,.35 .82,.31 .87,.25 && H@"pituitary" Pituitary gland && N@"nose" Nose, *sphenoid*, pituitary
+@stage | Who lives next to the sphenoid?
+Let us place the neighbours. Above, the pituitary, and the optic chiasm. >> C 36,34,28,30,#e5edf7 | *sphenoid* sinus && t@"Above" 50,18,36 *pituitary*, optic chiasm
+On each side, the cavernous sinus, with the internal carotid, and the nerves three, four, five and six. >> t@"cavernous" 17,48,32 *cavernous* sinus && t@"carotid" 83,48,32 *carotid*, III, IV, V1, V2, VI
+And below, the nasopharynx. >> t@"below" 50,82,36 *nasopharynx*
+@part 6
+Part six. Where is each door?
 @fig F4d | Where is each door?
 Start at the bottom. The inferior meatus has no sinus. Only the tears. >> F && H@"tears" Orifice of nasolacrimal duct && N@"inferior" *Inferior* meatus: tears only
 The middle meatus has the crowd. Frontal, maxillary, anterior and middle ethmoid. >> F && H@"frontal" Orifice of frontal sinus && H@"maxillary" Orifice of maxillary sinus && H@"anterior" Orifices of ant. ethmoidal cells in infundibulum && H@"middle ethmoid" Orifices of middle ethmoidal cells && N@"middle" *Middle*: frontal, maxillary, anterior and middle ethmoid
 The superior meatus has the posterior ethmoid. >> H@"posterior" Orifices of posterior ethmoidal cells && N@"superior" *Superior*: posterior ethmoid
 And the highest corner, the sphenoethmoidal recess, has the sphenoid. >> H@"has" Orifice of sphenoidal sinus && N@"recess" *Recess*: sphenoid
-@big
-The front rooms open in the middle. The back rooms open at the top. >> T *Front* rooms: the middle meatus | *Back* rooms: the top
+@table w=.3 | One table for the exam | Sinus | It opens into
+Now, one table for the exam. Maxillary, middle meatus. >> + *Maxillary* | middle meatus (infundibulum)
+Frontal, middle meatus. >> + *Frontal* | middle meatus (frontonasal duct)
+Anterior and middle ethmoid, middle meatus. >> + *Ethmoid*, front and middle | middle meatus
+Posterior ethmoid, superior meatus. >> + *Ethmoid*, back | *superior* meatus
+Sphenoid, the recess. >> + *Sphenoid* | spheno-ethmoidal *recess*
 @quiz
-The middle meatus is between which two conchae? >> ? The *middle meatus* is between which two conchae?
-The middle and the inferior. A meatus is always under its concha. >> = The *middle* and the *inferior*
-@recap
-Keep three things. The maxillary sinus is between the orbit and the teeth. >> +@"maxillary" *Maxillary*: between the orbit and the teeth
-The posterior ethmoid goes to the superior meatus, not to the middle one. >> + *Posterior ethmoid*: superior meatus
-And above the sphenoid sinus, there is the pituitary. >> + Above the *sphenoid*: the pituitary
+The nasolacrimal duct. Which meatus? >> ? The *nasolacrimal duct* opens into which meatus?
+The inferior. It is the only thing that opens there. >> = The *inferior* meatus: the tears
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The posterior ethmoid opens into the middle meatus. >> ? The posterior ethmoid opens into the *middle* meatus
+False. Into the superior meatus. >> f False: the *superior* meatus
+The middle concha belongs to the ethmoid. >> ? The *middle concha* belongs to the ethmoid
+True. Like the superior one. >> v True: like the superior one
+The frontal sinuses are on the sides of the nose. >> ? The frontal sinuses are on the *sides* of the nose
+False. They are above the orbits. >> f False: *above* the orbits
+The floor of the maxillary sinus is the alveolus. >> ? The *floor* of the maxillary sinus is the alveolus
+True. So a tooth can infect it. >> v True: near the teeth
+@recap | Keep five things
+Keep five things. The maxillary sinus is the largest, between the orbit and the teeth. >> +@"maxillary" *Maxillary*: the largest, between orbit and teeth
+Front rooms, middle meatus. >> + Frontal, maxillary, front ethmoid: *middle* meatus
+The posterior ethmoid goes to the superior meatus. >> + *Posterior ethmoid*: superior meatus
+The sphenoid goes to the recess, and the pituitary is above it. >> + *Sphenoid*: recess · pituitary above
+Tears go to the inferior meatus. >> + *Tears*: inferior meatus

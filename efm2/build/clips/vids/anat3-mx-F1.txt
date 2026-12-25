@@ -1,30 +1,38 @@
 !title: The bones of the face
 !sub: Anatomy 3 · Maxillofacial
 !ac: #1c7c8c
+!parts: A box and a face | The cheek and its bridge | The maxilla | The bones of the nose | The jaw | At the exam
 @open mx/f1_bones.jpg c=0,0,.635,1
 Put your hands on your face. Under your fingers, there are fourteen bones. >> T@"fourteen" *14 bones* under your fingers
 Which ones come in pairs, and which ones are alone? >> T Which ones are *in pairs*? Which ones are *alone*?
 Touch your face, and let's go. >> T TITLE
+@part 1
+Part one. A box, and a face.
+@vs The skull has two parts | brain: Neurocranium | face: Viscerocranium
+The skull has two parts. The neurocranium is a box for the brain. It has eight bones. >> L@"box" a box for the *brain* && L@"eight" *8* bones
+The viscerocranium is the face. It holds the eyes, the nose and the mouth. Fourteen bones. >> R@"holds" eyes, nose, mouth, sinuses && R@"Fourteen" *14* bones
+@table w=.24 | The eight bones of the box | | Bones
+In the box, four bones are alone. Frontal, ethmoid, sphenoid, and occipital. >> + *Alone* | frontal, ethmoid, sphenoid, occipital
+And two come in pairs. Parietal, and temporal. >> + *In pairs* | parietal ×2, temporal ×2
 @fig mx/f1_bones.jpg | Fourteen bones
 Six bones come in pairs. The maxilla, the zygomatic, the nasal, the lacrimal, the palatine, and the inferior concha. >> O@"maxilla" .45,.62,.065,.07 && O@"zygomatic" .13,.56,.065,.12 && O@"nasal" .322,.5,.035,.07 && O@"lacrimal" .257,.505,.022,.04 && N@"Six" *6 pairs*: maxilla, zygomatic, nasal, lacrimal, palatine, inferior concha
 Two are alone, because they sit on the midline. The mandible, and the vomer. >> O@"mandible" .32,.885,.2,.085 && N@"alone" *2 alone*: mandible and vomer
 The frontal bone belongs to the skull. Do not count it. >> O .32,.25,.2,.17 && N@"frontal" *Frontal*: not one of the 14
+@list | Two joints for the head
+How does the head move? You say yes with the skull on the atlas. >> + ok: *Yes* | skull on the atlas
+And you say no with the atlas on the axis. >> + no: *No* | atlas on the axis
+@part 2
+Part two. The cheek, and its bridge.
+@fig mx/f1_zyg.jpg | The zygomatic bone
+The cheekbone is a crossroads. Its frontal process goes up, to the frontal bone. >> O@"frontal" .43,.16,.12,.12 && N@"up" *Frontal* process: side of the orbit
+Its temporal process goes back, to the temporal bone. >> O@"temporal" .23,.66,.1,.1 && N *Temporal* process: the arch
+And it joins the maxilla, under the eye. >> O@"eye" .85,.56,.13,.09 && N@"maxilla" *Maxilla*: floor of the orbit
+Here the bone is thick. So surgeons put their screws here, after a fracture. >> F && N@"screws" *Zygomatic eminence*: thick, for the screws
 @draw arch | The cheekbone and its bridge
 Slide your finger from the cheekbone to the ear. This thin bridge is the zygomatic arch. >> 1
 The zygomatic bone sends an arm backward. It is called the temporal process. >> 2
 The temporal bone sends an arm forward. It is called the zygomatic process. >> 3
 So each arm has the name of the bone that it goes to meet. >> 4
-@fig mx/f1_ethmoid.jpg | The hidden bone
-Between your eyes, there is the ethmoid. On top, it has a plate full of holes, for the nerves of smell. >> O@"plate" .24,.455,.045,.035 && N@"holes" *Cribriform plate*: smell
-A vertical plate goes down, in the middle. With the vomer and the cartilage, it makes the nasal septum. >> O@"vertical" .21,.76,.03,.16 && N@"vomer" *Septum*: ethmoid, vomer, cartilage
-On the sides, it gives the superior concha and the middle concha. But the inferior concha is a separate bone. >> O@"superior" .258,.61,.03,.05 && O@"middle" .262,.765,.03,.05 && N@"inferior" *Inferior concha*: a separate bone
-@fig mx/f1_mandible.jpg | The only bone that moves
-The mandible has a body, with the teeth, and two rami. >> O@"body" .66,.74,.2,.17 && O@"rami" .385,.42,.09,.25 && N@"body" *Body* + 2 *rami*
-Each ramus ends with two points. In front, the coronoid process. The temporalis pulls on it. >> O@"coronoid" .425,.11,.05,.13 && N@"coronoid" *Coronoid*: the temporalis
-Behind, the condyle, with a round head. >> O@"condyle" .195,.1,.075,.13 && N@"condyle" *Condyle*: the joint
-@fig mx/f1_tmj.jpg | Just in front of your ear
-Put a finger in front of your ear, and open your mouth. You feel the condyle move. >> O@"condyle" .53,.5,.15,.19 && N@"feel" The *condyle* moves
-It sits in a hollow of the temporal bone, the mandibular fossa. >> O@"hollow" .52,.27,.16,.09 && N@"fossa" In the *mandibular fossa*
 @list | A weak point on the side of the skull
 Four bones meet at the pterion. The frontal, the parietal, the temporal, and the sphenoid. >> +@"pterion" *Pterion*: 4 bones meet | frontal, parietal, temporal, sphenoid
 The bone is thin, and an artery runs just under it. >> + *Thin bone* | the middle meningeal artery is just under
@@ -32,7 +40,56 @@ So a blow here can cause bleeding inside the skull. >> +@"blow" *A blow here* | 
 @quiz
 Which two bones make the zygomatic arch? >> ? Which *two bones* make the zygomatic arch?
 The zygomatic and the temporal. Not the maxilla. >> = The *zygomatic* and the *temporal*
-@recap
-Keep three things. Fourteen bones. Six pairs, plus the mandible and the vomer. >> +@"Fourteen" *14* = 6 pairs + mandible + vomer
+@part 3
+Part three. The maxilla.
+@stage | One body, four arms
+The maxilla is a hollow bone. Inside its body, there is the maxillary sinus, the largest one. >> C@"body" 36,34,28,30,#f3e6c8 | *maxilla* && t@"sinus" 50,54,32 largest *sinus*
+It has four arms. One goes up, to the frontal bone. >> t@"up" 50,20,36 ↑ *frontal*
+One goes to the cheek. >> t 82,48,36 → *zygomatic*
+One goes down, with the teeth. >> t@"teeth" 50,80,36 ↓ *alveolar*: upper teeth
+And one goes to the middle, to make the palate. >> t@"palate" 17,48,36 *palatine* ←
+@table w=.3 | The maxilla is everywhere | It makes | How?
+So this bone is everywhere in the face. The floor of the orbit, for the eye. >> + *Orbit* | the floor
+The side wall of the nose. >> + *Nose* | the lateral wall
+And the front of the hard palate. Two thirds. The palatine bone makes the rest. >> + *Hard palate* | front *2/3* maxilla, back *1/3* palatine
+On its front, a small hole under the eye, for the nerve {V2|V two}. >> + *Infraorbital* foramen | nerve *V2*
+@part 4
+Part four. The bones of the nose.
+@fig mx/f1_ethmoid.jpg | The hidden bone
+Between your eyes, there is the ethmoid. On top, it has a plate full of holes, for the nerves of smell. >> O@"plate" .24,.455,.045,.035 && N@"holes" *Cribriform plate*: smell
+A vertical plate goes down, in the middle. With the vomer and the cartilage, it makes the nasal septum. >> O@"vertical" .21,.76,.03,.16 && N@"vomer" *Septum*: ethmoid, vomer, cartilage
+On the sides, it gives the superior concha and the middle concha. But the inferior concha is a separate bone. >> O@"superior" .258,.61,.03,.05 && O@"middle" .262,.765,.03,.05 && N@"inferior" *Inferior concha*: a separate bone
+@table w=.24 | Small bones, big questions | Bone | How many | Where
+Let us finish the small ones. The nasal bones make the bridge of the nose. >> + *Nasal* | 2 | the *bridge* of the nose
+The lacrimal is the smallest. It is in the wall of the orbit. >> + *Lacrimal* | 2 | the *smallest*, medial wall of the orbit
+The palatine is at the back of the palate. >> + *Palatine* | 2 | back of the hard palate
+And the vomer is alone, in the lower part of the septum. >> + *Vomer* | *1* | lower part of the septum
+@part 5
+Part five. The jaw.
+@fig mx/f1_mandible.jpg | The only bone that moves
+The mandible has a body, with the teeth, and two rami. >> O@"body" .66,.74,.2,.17 && O@"rami" .385,.42,.09,.25 && N@"body" *Body* + 2 *rami*
+Each ramus ends with two points. In front, the coronoid process. The temporalis pulls on it. >> O@"coronoid" .425,.11,.05,.13 && N@"coronoid" *Coronoid*: the temporalis
+Behind, the condyle, with a round head. >> O@"condyle" .195,.1,.075,.13 && N@"condyle" *Condyle*: the joint
+@stage | Two holes for one nerve
+A nerve runs inside the mandible. It enters by the mandibular foramen, on the inner side of the ramus. >> I m:mandible 50,44,2.2 && t@"enters" 16,22,32 in: *mandibular* foramen (inner side)
+And it leaves by the mental foramen, on the body, near the chin. >> t@"mental" 82,70,32 out: *mental* foramen (on the body)
+@fig mx/f1_tmj.jpg | Just in front of your ear
+Put a finger in front of your ear, and open your mouth. You feel the condyle move. >> O@"condyle" .53,.5,.15,.19 && N@"feel" The *condyle* moves
+It sits in a hollow of the temporal bone, the mandibular fossa. >> O@"hollow" .52,.27,.16,.09 && N@"fossa" In the *mandibular fossa*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The maxilla is a part of the zygomatic arch. >> ? The *maxilla* is a part of the zygomatic arch
+False. Only the zygomatic and the temporal bones. >> f False: *zygomatic* + *temporal*
+The ethmoid has a cribriform plate. >> ? The *ethmoid* has a cribriform plate
+True. For the nerves of smell. >> v True: for the fibres of smell
+The condyle of the mandible sits in the mandibular fossa. >> ? The condyle sits in the *mandibular fossa*
+True. It is on the temporal bone. >> v True: on the temporal bone
+The lacrimal bone is the largest bone of the face. >> ? The *lacrimal* bone is the largest of the face
+False. It is the smallest. >> f False: the *smallest*
+@recap | Keep five things
+Keep five things. Fourteen bones. Six pairs, plus the mandible and the vomer. >> +@"Fourteen" *14* = 6 pairs + mandible + vomer
 The arch is half zygomatic, half temporal. >> + *Arch*: half zygomatic, half temporal
-The inferior concha is a separate bone. The two others belong to the ethmoid. >> + *Inferior concha*: separate. The others: ethmoid
+The inferior concha is a separate bone. The two others belong to the ethmoid. >> + *Inferior concha*: separate · the others: ethmoid
+The septum is ethmoid, vomer, and cartilage. >> + *Septum*: ethmoid, vomer, cartilage
+And the mandible is the only bone that moves. >> + *Mandible*: the only bone that moves

@@ -1,21 +1,51 @@
 !title: The blood supply of the brain
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #b3372f
+!parts: Four arteries | The roundabout | Three lands | The deep and the back | The veins and the cord | At the exam
 @open N9i
 A patient suddenly cannot speak. The right side of the face falls, and the right arm is weak. The leg is almost normal. >> T No speech. Weak *right* face and arm. The leg is fine.
 Which artery is blocked? At the end, you will know, without a scan. >> T Which *artery* is blocked?
 The blood supply of the brain. >> T TITLE
+@part 1
+Part one. Four arteries.
+@list | A small organ that eats a lot
+The brain is only two per cent of your weight. >> + brain: *2 %* of your weight | about 1.3 kg
+But it takes fifteen to twenty per cent of the blood of the heart. >> + heart: *15–20 %* of the cardiac output | all the time
+A few seconds without blood, and it suffers. >> x A few *seconds* without blood | damage: *stroke*
 @fig N9h | Two in front, two behind
 Four arteries go up to the brain. >> F && N@"Four" *4* arteries for the brain
 In front, two internal carotids. You see them cut here. >> F && O@"two" .365,.24,.06,.045 && O@"two" .655,.24,.06,.045 && N In front: 2 *internal carotids*
 Behind, two vertebrals. They meet, and they make one artery, the basilar. >> F && H Vertebral artery;Basilar artery && N Behind: 2 *vertebrals* make the *basilar*
 Everything at the back is fed from the back. The brainstem, the cerebellum, and the occipital lobe. >> F && N@"brainstem" Vertebrals: *brainstem, cerebellum*, occipital lobe
+@flow | The road of the carotid
+Follow the internal carotid. It is born in the neck, at {C4|C four}. >> + person: Neck | from *C4*, no branch
+It goes through the bone, the petrous. >> + bone: Petrous bone | *2nd* part
+Then the cavernous sinus. Here, it makes an {S|S}. It is the siphon. >> + wave: Cavernous sinus | the *siphon*
+Then it enters the skull. It gives the ophthalmic artery, and it ends in two. Anterior, and middle cerebral. >> + brain: Skull | *ophthalmic*, then ACA + MCA
+@flow | The road of the vertebral
+And the vertebral? It comes from the subclavian. >> + drop: Subclavian | its *origin*
+It climbs in the holes of the vertebrae, from {C6|C six} to {C1|C one}. >> + vertebra: C6 to C1 | transverse *foramina*
+It enters by the foramen magnum. >> + skull: Foramen magnum | the big *hole*
+And the two meet, under the pons. It is the basilar. >> + ok: Basilar | under the *pons*
+@part 2
+Part two. The roundabout.
 @fig N9i | The roundabout
 Front and back are joined in a ring, the circle of Willis. It is like a roundabout. If one road is closed, the blood can turn. >> F && W@"ring" #1278ac .47,.17 .56,.19 .68,.26 .71,.33 .68,.45 .63,.57 .57,.67 .47,.71 .37,.67 .31,.56 .27,.43 .23,.33 .28,.25 .39,.19 .47,.17 && N *Circle of Willis*: a roundabout
 In front, two anterior cerebral arteries, and one small bridge between them, the anterior communicating. >> F && H Anterior cerebral artery;Anterior communicating artery
 On each side, the posterior communicating joins the front to the back. >> F && H Posterior communicating artery
 A trap. The basilar brings blood to the ring, but it is not in the ring. >> F && H@"basilar" Basilar artery && N@"basilar" Trap: the *basilar* is not in the circle
 And ninety percent of the aneurysms are on this circle. >> F && N@"ninety" *90 %* of aneurysms are here
+@list | Who is in the ring?
+Count the ring. Two anterior cerebral, and one bridge. >> y 2 *anterior cerebral* + 1 anterior communicating
+Two internal carotids. >> y 2 *internal carotids*
+Two posterior communicating, and two posterior cerebral. >> y 2 *posterior communicating* + 2 posterior cerebral
+Not in the ring. The basilar, and the middle cerebral. >> x The *basilar*, the *middle* cerebral | not in the ring
+@part 3
+Part three. Three lands.
+@fig neuro/b_terr.jpg | The map of the lands
+Look at the outer face. The big red land is the middle cerebral. >> O@"red" .47,.42,.3,.27 && N@"red" *Middle*: almost all the outer face
+The yellow border is the anterior one. It goes to the inner face. >> O@"yellow" .3,.17,.27,.09 && N@"yellow" *Anterior*: the border, and the inner face
+And the blue is the posterior one. >> O@"blue" .88,.42,.11,.28 && N@"blue" *Posterior*: the back, and below
 @list | After the ring, dead ends
 After the ring, each artery is alone in its land. If it is blocked, nobody helps. >> x@"alone" *Terminal* arteries | blocked = the land dies
 The anterior cerebral feeds the inner face. The leg lives there. >> +@"anterior" *Anterior* cerebral | LEG
@@ -24,6 +54,19 @@ The posterior cerebral goes to the back. Vision. >> +@"posterior" *Posterior* ce
 @quiz
 So, our patient. No speech, right face and right arm weak. Which artery? >> ? No speech, weak right *face* and *arm*. Which artery?
 The left middle cerebral artery. Face, arm and speech is middle. And weakness on the right is the left brain. >> = The *left middle* cerebral artery
+@part 4
+Part four. The deep, and the back.
+@list | Small arteries, big trouble
+From the middle cerebral, small branches go deep. The lenticulostriate arteries. >> + drop: *Lenticulostriate* | from the *middle* cerebral
+They feed the lentiform nucleus, and the internal capsule. >> + brain: They feed | *lentiform* nucleus, internal capsule
+If one breaks or closes, half of the body is paralysed. >> x One closes | the opposite *half* of the body
+@fig neuro/b_bstem.jpg | The basilar and its children
+Behind, the basilar lies on the pons. >> O@"basilar" .465,.3,.04,.15 && N@"basilar" *Basilar*: on the pons
+It gives two arteries to the cerebellum. The superior, and the anterior inferior. >> O@"superior" .15,.18,.1,.03 && O@"anterior" .88,.38,.12,.03 && N@"superior" *SCA*, *AICA*: from the basilar
+The third one, the posterior inferior, comes from the vertebral. >> O .12,.57,.13,.03 && N *PICA*: from the vertebral
+At the top, it ends in two. The posterior cerebral arteries. >> O@"posterior" .15,.085,.1,.03 && N@"posterior" It ends as 2 *PCA*
+@part 5
+Part five. The veins, and the cord.
 @fig N9k | The way back
 The veins do not follow the arteries. They go into the big sinuses of the dura. >> F && H@"sinuses" Superior sagittal sinus;Straight sinus;Transverse sinus;Sigmoid sinus && N@"sinuses" Veins → *sinuses* of the dura
 And all the sinuses end in one place, the internal jugular vein. >> F && N@"internal" All end in the *internal jugular* vein
@@ -31,7 +74,25 @@ And all the sinuses end in one place, the internal jugular vein. >> F && N@"inte
 One artery in front feeds two thirds of the cord. >> +@"One" *1* anterior spinal artery | front 2/3 of the cord
 Two arteries behind feed the last third. >> +@"Two" *2* posterior spinal arteries | back 1/3
 And one big helper, the artery of {Adamkiewicz|Adamkavich}, usually on the left. In surgery of the aorta, protect it. >> + Artery of *Adamkiewicz* | between T8 and L2, usually left
-@recap
-Keep three things. Two carotids in front, two vertebrals behind. >> +@"Two" *2* internal carotids + *2* vertebrals
+@vs A stroke has two faces | no: Ischaemic | drop: Haemorrhagic
+A stroke has two faces. An artery is closed. >> L@"closed" an artery is *closed*
+Or an artery breaks. >> R@"breaks" an artery *breaks*
+To see it, first a scanner, or an {MRI|M R I}, of the arteries. >> L@"scanner" first: *CT* or *MR* angiography
+Arteriography is the best picture, but it goes inside the body. >> R@"best" *arteriography*: gold standard, invasive
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The external carotid feeds the brain. >> ? The *external* carotid feeds the brain
+False. The internal carotids, and the vertebrals. >> f False: *internal* carotids + *vertebrals*
+The basilar is a part of the circle of Willis. >> ? The *basilar* is a part of the circle of Willis
+False. It brings the blood to it. >> f False: it only brings the blood
+A weak leg. It is the anterior cerebral. >> ? A weak *leg* = the anterior cerebral artery
+True. The leg is on the inner face. >> v True: the leg is on the *inner* face
+The artery of {Adamkiewicz|Adamkavich} is usually on the right. >> ? The artery of *Adamkiewicz* is usually on the right
+False. On the left, between {T8|T eight} and {L2|L two}. >> f False: on the *left*, T8 to L2
+@recap | Keep five things
+Keep five things. Two carotids in front, two vertebrals behind. >> +@"Two" *2* internal carotids + *2* vertebrals
 The basilar is not in the circle of Willis. >> + The *basilar* is not in the circle
 Anterior, leg. Middle, face, arm and speech. Posterior, vision. >> + *A*: leg. *M*: face, arm, speech. *P*: vision
+All the veins end in the internal jugular. >> + Veins → sinuses → *internal jugular*
+One artery in front of the cord, two behind. >> + Cord: *1* in front (2/3), *2* behind (1/3)

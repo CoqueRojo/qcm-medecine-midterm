@@ -1,35 +1,105 @@
 !title: The muscles of the face and the jaw joint
 !sub: Anatomy 3 · Maxillofacial
 !ac: #b3372f
+!parts: Two nerves for one face | The eyes and the nose | The mouth | The jaw joint | The chewing muscles | At the exam
 @open mx/f2_face.jpg c=.275,.045,.755,.83
 Smile. Now frown. You moved many muscles, but not one bone. >> T Smile. Now *frown*.
 The muscles of the face end in the skin. That is why the skin folds. >> T@"skin" They end in the *skin*, so the skin folds
 Today, the face moves, and the jaw opens. >> T TITLE
+@part 1
+Part one. Two nerves for one face.
 @vs Two nerves for one face | Nerve VII: it moves | Nerve V: it feels
 The seventh nerve moves all these muscles. It opens like a hand, in five branches. >> L@"moves" Moves *all* the muscles of the face && L@"five" *5 branches*: temporal, zygomatic, buccal, marginal mandibular, cervical
 The fifth nerve feels the skin of the face. So when the dentist makes your cheek numb, you can still smile. >> R@"feels" Feels the *skin* of the face && R@"dentist" The dentist puts it to sleep: you can *still smile*
+@fig mx/f2_sens.jpg | Who feels what?
+The fifth nerve cuts the face in three zones. The forehead is {V1|V one}. >> O@"forehead" .5,.16,.12,.13 && N@"forehead" *V1* ophthalmic: forehead, nose
+The cheek and the upper lip are {V2|V two}. >> O@"cheek" .48,.52,.1,.12 && N@"cheek" *V2* maxillary: cheek, upper lip
+And the jaw is {V3|V three}. >> O@"jaw" .5,.76,.14,.1 && N@"jaw" *V3* mandibular: jaw, temple
+@table w=.32 | Five branches, from top to bottom | Branch of VII | It moves
+Now the five branches of the seventh. A trick. To Zanzibar By Motor Car. >> + *T*emporal | forehead, eye
+Zygomatic, for the eye. >> + *Z*ygomatic | the eye
+Buccal, for the lips and the cheek. >> + *B*uccal | lips, *buccinator*
+Marginal mandibular, for the lower lip and the chin. >> + *M*arginal mandibular | lower lip, chin
+And cervical, for the platysma, in the neck. >> + *C*ervical | *platysma*
+@part 2
+Part two. The eyes, and the nose.
 @fig mx/f2_face.jpg | Make faces
 Raise your eyebrows. It is the frontalis. >> O .47,.17,.11,.1 && N@"frontalis" *Frontalis*: raises the eyebrows
 Close your eyes very tightly. It is the orbicularis oculi. >> O .5,.445,.115,.085 && N@"orbicularis" *Orbicularis oculi*: closes the eye
-Smile. It is the zygomaticus major. >> O .445,.59,.075,.055 && N@"zygomaticus" *Zygomaticus major*: the smile
+@fig mx/f2_ooc.jpg | One muscle, two ways to close the eye
+The orbicularis has two parts. The orbital part is outside. It closes the eye with force. You decide. >> O@"orbital" .455,.36,.11,.1 && N@"force" *Orbital* part: with force, voluntary
+The palpebral part is in the eyelids. It closes the eye gently. It blinks without you. >> O@"palpebral" .45,.52,.07,.09 && N@"blinks" *Palpebral* part: blinking, sleep
+Next to it, the corrugator makes the vertical lines, when you suffer. >> O@"corrugator" .245,.38,.06,.08 && N@"vertical" *Corrugator*: frowning
+@list | One trap in the eyelid
+Who opens the eye? It is the levator of the upper eyelid. >> + eye: *Levator palpebrae* | opens the eye
+But its nerve is not the seventh. It is the third. >> y@"third" Its nerve is *III* | not VII
+@fig mx/f2_nose.jpg | The nose
+On the nose, the procerus pulls the eyebrows down. It is the face of anger. >> O@"procerus" .44,.09,.07,.09 && N@"anger" *Procerus*: anger
+The nasalis has two parts. One closes the nostril. The other one opens it. >> O@"nasalis" .54,.42,.09,.1 && N@"closes" *Nasalis*: one part closes, one part opens
+@part 3
+Part three. The mouth.
+@fig mx/f2_lip.jpg | The muscles that lift
+The zygomaticus major pulls the corner up and out. This is the smile. >> O@"zygomaticus" .4,.62,.1,.14 && N@"smile" *Zygomaticus major*: smile
+The risorius pulls only to the side. It is a false smile. >> O@"risorius" .37,.755,.07,.05 && N@"false" *Risorius*: the false smile
+And the levators lift the upper lip. >> O@"levators" .55,.55,.07,.14 && N@"lift" *Levators*: the upper lip
+@fig mx/f2_face.jpg | Make faces
 The buccinator presses the cheek, and keeps the food between the teeth. But it is not a chewing muscle. >> O .435,.66,.05,.035 && N@"not" *Buccinator*: the cheek, nerve VII. Not a chewing muscle
+@list | And the muscles that lower
+The orbicularis oris is the ring around the mouth. It closes, and it whistles. >> + mouth: *Orbicularis oris* | closes, whistles
+The depressors pull the lip down. It is a sad face. >> + face;m=sad: *Depressors* | sad face
+The mentalis pushes the lower lip up. You are not happy. >> + face;m=pain: *Mentalis* | pouting
+@stage | The true smile
+How do you know a true smile? Look at the eyes. >> I f:face 26,46,2 && t@"eyes" 68,30,40 a true smile is in the *eyes*
+The zygomaticus lifts the mouth, and the orbicularis folds the skin around the eye. >> t@"zygomaticus" 68,52,34 *zygomaticus* + *orbicularis oculi*
+And if the seventh nerve is sick, one side falls. The eyebrow does not rise, the eye does not close, and the mouth drops. >> V@"falls" f m=sad && t@"eyebrow" 68,76,32 *VII* palsy: brow, eye, mouth, *same side*
+@part 4
+Part four. The jaw joint.
 @fig mx/f2_tmj.jpg | The jaw joint has two rooms
 The jaw meets the temporal bone. Between them, a disc makes two rooms. >> O@"disc" .435,.375,.055,.05 && N@"disc" A *disc* makes 2 rooms
 In the lower room, the bone turns, like a lid. The mouth opens and closes. >> O@"lower" .455,.44,.05,.05 && N@"lower" *Lower* room: it turns. Open, close
 In the upper room, everything slides, like a drawer. Forward, and backward. >> O@"upper" .415,.32,.06,.045 && N@"upper" *Upper* room: it slides. Forward, backward
+@list | Three ligaments, and a dangerous street
+Three ligaments hold the jaw. The lateral one stops it from going back. >> + lock: *Lateral* | no slip backward
+The sphenomandibular and the stylomandibular help to carry it. >> + *Spheno-* and *stylo*mandibular | they carry the jaw
+Outside the joint, there is the parotid. Inside, the maxillary artery, and a nerve, the auriculotemporal. >> + vessel: *Neighbours* | outside: *parotid* · inside: *maxillary* vessels
+And the bones? They never touch. They are covered with fibrocartilage. >> + bone: *Surfaces* | *fibro*cartilage, not hyaline
+@fig mx/f2_disloc.jpg cut c=0,.285,1,.97 | The jaw that stays open
+Mouth closed. The condyle sits in its hollow. >> O@"condyle" .135,.6,.055,.13 && N *Closed*: in the hollow
+Mouth open. It slides forward, onto the hill. >> O@"slides" .455,.62,.055,.13 && N *Open*: on the hill
+A very big yawn, and it goes too far, in front of the hill. It is locked, and the mouth cannot close. >> O@"front" .855,.6,.055,.13 && N@"front" *Dislocated*: in front of the hill, locked open
+@part 5
+Part five. The chewing muscles.
 @list | Four chewing muscles
 Three muscles close the mouth. The temporalis, the masseter, and the medial pterygoid. >> + *Close* the mouth | temporalis, masseter, medial pterygoid
 The lateral pterygoid pulls the jaw forward. >> + Pull it *forward* | lateral pterygoid
 And who opens it? Mostly gravity. >> + *Open* it | mostly gravity
 All four have the mandibular nerve, from the fifth. Not the seventh. >> y@"mandibular" All four: nerve *V3* | not VII
-@fig mx/f2_disloc.jpg cut c=0,.285,1,.97 | The jaw that stays open
-Mouth closed. The condyle sits in its hollow. >> O@"condyle" .135,.6,.055,.13 && N *Closed*: in the hollow
-Mouth open. It slides forward, onto the hill. >> O@"slides" .455,.62,.055,.13 && N *Open*: on the hill
-A very big yawn, and it goes too far, in front of the hill. It is locked, and the mouth cannot close. >> O@"front" .855,.6,.055,.13 && N@"front" *Dislocated*: in front of the hill, locked open
+@fig mx/f2_pter.jpg | The two hidden muscles
+Two of them are hidden, behind the jaw. The lateral pterygoid has two heads, and it goes back, to the neck of the condyle. >> O@"two heads" .28,.61,.08,.1 && N@"neck" *Lateral*: to the neck and the disc
+The medial pterygoid goes down, to the inner face of the jaw. >> O@"medial" .28,.75,.08,.09 && N@"inner" *Medial*: to the inner face
+@table w=.36 | Where does each one hold the jaw? | Part of the mandible | Muscle
+So, each muscle has its place. The coronoid process, the temporalis. >> + *Coronoid* process | temporalis
+The outer face, the masseter. >> + *Outer* face of the ramus | masseter
+The inner face, the medial pterygoid. >> + *Inner* face of the ramus | medial pterygoid
+And the neck, the lateral pterygoid. >> + *Neck* of the condyle | lateral pterygoid
+@table w=.3 | And each movement has its muscles | Movement | Muscles
+And the back of the temporalis pulls the jaw back. >> + *Back* | posterior *temporalis*
+To go to the left, use the right pterygoids. The chin goes to the opposite side. >> + *Side* | pterygoids of one side → *opposite* side
 @quiz
 Your chin goes forward. Which muscle is it? >> ? Your *chin goes forward*. Which muscle is it?
 The lateral pterygoid. The three others close the mouth. >> = The *lateral pterygoid*
-@recap
-Keep three things. The seventh moves the face, the fifth feels it. >> +@"seventh" *VII* moves the face, *V* feels it
-The four chewing muscles have the fifth, V3. The buccinator has the seventh. >> + Chewing: *V3*. Buccinator: *VII*
-The jaw turns below, and slides above. It dislocates to the front. >> + It *turns* below, *slides* above, dislocates to the *front*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The buccinator is a chewing muscle, with the nerve {V3|V three}. >> ? The *buccinator* is a chewing muscle on V3
+False. It is a muscle of the face, with the seventh. >> f False: a face muscle, nerve *VII*
+The zygomaticus major makes the smile. >> ? The *zygomaticus major* makes the smile
+True. It pulls up and out. >> v True: up and out
+The orbital part of the orbicularis makes you blink. >> ? The *orbital* part of the orbicularis blinks
+False. It is the palpebral part. >> f False: *palpebral* part
+@recap | Keep five things
+Keep five things. The seventh moves the face, the fifth feels it. >> +@"seventh" *VII* moves the face, *V* feels it
+The eyelid opens with the third. >> + Levator of the eyelid: *III*
+The four chewing muscles have the fifth, {V3|V three}. The buccinator has the seventh. >> + Chewing: *V3* · buccinator: *VII*
+The jaw turns below, and slides above. >> + It *turns* below, *slides* above
+And it dislocates to the front, with the mouth open. >> + It dislocates to the *front*

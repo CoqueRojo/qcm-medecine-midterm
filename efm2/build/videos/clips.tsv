@@ -1,34 +1,34 @@
 # clip	version	minutes	title	chapters that show it
-anat3-ent-E1	dfe4d5d2	2	The thyroid gland	anat3-ent-E1
-anat3-ent-E2	a5e1c88a	2	The external ear	anat3-ent-E2
-anat3-ent-E3	ba24a5e9	2	The middle ear	anat3-ent-E3
-anat3-ent-E4	71c1eaa2	2	The inner ear	anat3-ent-E4
-anat3-ent-E5	a02a5873	2	The larynx: the framework	anat3-ent-E5
-anat3-ent-E6	21ea02d5	2	The larynx: muscles, nerves and voice	anat3-ent-E6
-anat3-ent-E7	620eecc8	2	The pharynx	anat3-ent-E7
-anat3-ent-E8	9fa0d60c	2	The nasal cavity	anat3-ent-E8
-anat3-mx-F1	fb25c8ab	2	The bones of the face	anat3-mx-F1
-anat3-mx-F2	6ae41123	2	The muscles of the face and the jaw joint	anat3-mx-F2 anat3-mx-F2a anat3-mx-F2b
-anat3-mx-F3	2a845c9f	2	The vessels of the face	anat3-mx-F3 anat3-mx-F3a anat3-mx-F3b
-anat3-mx-F4	18392492	2	The nose and the sinuses	anat3-mx-F4
-anat3-mx-F5	3c94c45e	2	The mouth, the tongue and the salivary glands	anat3-mx-F5 anat3-mx-F5a anat3-mx-F5b
-anat3-mx-O1	4f2beeea	2	The bony orbit	anat3-mx-O1
-anat3-mx-O2	a3d7d36d	2	The eyelids and the tears	anat3-mx-O2
-anat3-mx-O3	9a805510	2	The eyeball	anat3-mx-O3
-anat3-mx-O4	08aefc4e	2	The eye: muscles and visual path	anat3-mx-O4
-anat3-mx-O5	ad032d9a	2	The eye: nerves and reflexes	anat3-mx-O5
-anat3-mx-O6	db8396f2	2	The eye: vessels and diseases	anat3-mx-O6
-anat3-neuro-N1	f1439293	2	Introduction and embryology	anat3-neuro-N1
-anat3-neuro-N2	700aeb7b	3	The cerebrum	anat3-neuro-N2 anat3-neuro-N2a anat3-neuro-N2b anat3-neuro-N2c
-anat3-neuro-N3	aeeda034	2	The diencephalon	anat3-neuro-N3
-anat3-neuro-N4	617e3135	2	The brainstem	anat3-neuro-N4
-anat3-neuro-N5	55cde314	2	The cerebellum	anat3-neuro-N5
-anat3-neuro-N6	c0512b09	2	The spinal cord	anat3-neuro-N6
-anat3-neuro-N7	f23bbe27	2	The ventricles and the CSF	anat3-neuro-N7
-anat3-neuro-N9	dfd240c7	2	The blood supply of the brain	anat3-neuro-N9
-anat3-neuro-N10	8c93a941	2	The motor pathways	anat3-neuro-N10 anat3-neuro-N10a anat3-neuro-N10b
-anat3-neuro-N11	8f76e992	2	The sensory pathways	anat3-neuro-N11
-anat3-neuro-N12	edb4c981	2	The peripheral nerves	anat3-neuro-N12
+anat3-ent-E1	657f7270	6	The thyroid gland	anat3-ent-E1
+anat3-ent-E2	88156d46	4	The external ear	anat3-ent-E2
+anat3-ent-E3	5d2af8ea	5	The middle ear	anat3-ent-E3
+anat3-ent-E4	731ee9d3	5	The inner ear	anat3-ent-E4
+anat3-ent-E5	e5c466f1	5	The larynx: the framework	anat3-ent-E5
+anat3-ent-E6	0275c016	5	The larynx: muscles, nerves and voice	anat3-ent-E6
+anat3-ent-E7	5c6a815d	5	The pharynx	anat3-ent-E7
+anat3-ent-E8	8313ef2f	5	The nasal cavity	anat3-ent-E8
+anat3-mx-F1	4b724119	5	The bones of the face	anat3-mx-F1
+anat3-mx-F2	29c07390	5	The muscles of the face and the jaw joint	anat3-mx-F2 anat3-mx-F2a anat3-mx-F2b
+anat3-mx-F3	f6f7048e	5	The vessels of the face	anat3-mx-F3 anat3-mx-F3a anat3-mx-F3b
+anat3-mx-F4	74af4ab4	5	The nose and the sinuses	anat3-mx-F4
+anat3-mx-F5	b10c5cf7	5	The mouth, the tongue and the salivary glands	anat3-mx-F5 anat3-mx-F5a anat3-mx-F5b
+anat3-mx-O1	f874579a	5	The bony orbit	anat3-mx-O1
+anat3-mx-O2	65bf9c1d	4	The eyelids and the tears	anat3-mx-O2
+anat3-mx-O3	6fc5b037	5	The eyeball	anat3-mx-O3
+anat3-mx-O4	4937fe3f	4	The eye: muscles and visual path	anat3-mx-O4
+anat3-mx-O5	5d4b267f	5	The eye: nerves and reflexes	anat3-mx-O5
+anat3-mx-O6	faf7f786	4	The eye: vessels and diseases	anat3-mx-O6
+anat3-neuro-N1	35ce831c	5	Introduction and embryology	anat3-neuro-N1
+anat3-neuro-N2	056286c9	6	The cerebrum	anat3-neuro-N2 anat3-neuro-N2a anat3-neuro-N2b anat3-neuro-N2c
+anat3-neuro-N3	7754499e	5	The diencephalon	anat3-neuro-N3
+anat3-neuro-N4	40918541	5	The brainstem	anat3-neuro-N4
+anat3-neuro-N5	cd0cdfb7	5	The cerebellum	anat3-neuro-N5
+anat3-neuro-N6	97d6768a	4	The spinal cord	anat3-neuro-N6
+anat3-neuro-N7	479b0a46	5	The ventricles and the CSF	anat3-neuro-N7
+anat3-neuro-N9	170bd1fd	5	The blood supply of the brain	anat3-neuro-N9
+anat3-neuro-N10	6ff3d26a	5	The motor pathways	anat3-neuro-N10 anat3-neuro-N10a anat3-neuro-N10b
+anat3-neuro-N11	2bc6f6d7	4	The sensory pathways	anat3-neuro-N11
+anat3-neuro-N12	7d637258	5	The peripheral nerves	anat3-neuro-N12
 bioc-bc-C1	1445ff1e	1	A wrong result, before the machine	bioc-bc-C1
 bioc-bc-C2	ea006bd9	1	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
 bioc-bc-C3	1f1a5c3b	1	Adrenaline: the hormone of the lion	bioc-bc-C3

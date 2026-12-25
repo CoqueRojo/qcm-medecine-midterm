@@ -1,41 +1,98 @@
 !title: The diencephalon
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #5b4bb3
+!parts: Four rooms | The thalamus | The hypothalamus | The clock | The brake | At the exam
 @open N3a
 Imagine a hotel built around a lobby. >> T A *hotel* built around a lobby
 The lobby is the third ventricle, and four rooms are around it. This is the diencephalon. >> T TITLE
+@part 1
+Part one. Four rooms around a lobby.
 @fig N3a | Four rooms around the 3rd ventricle
 On the two sides, the thalamus. >> O .5,.33,.24,.17 && N *Thalamus*: the side walls
 On the floor, the hypothalamus. Hypo means under. >> O .4,.56,.15,.13 && N *Hypothalamus*: the floor
 At the back, the epithalamus, with the pineal gland. >> O .825,.475,.055,.05 && N *Epithalamus*: at the back
 And below the thalamus, a little to the side, the subthalamus. You do not see it on this cut. >> N *Subthalamus*: below, to the side
-@fig N3d cut c=.311,0,1,1 | The most asked relation
-Look from above. The slit in the middle is the third ventricle. >> H Third ventricle
-Its side wall is the thalamus. Not the caudate, and not the putamen. >> H Third ventricle && O .605,.66,.05,.2 && O .73,.66,.05,.2 && N Side wall of the 3rd ventricle = *thalamus*
-The caudate is the neighbour of the lateral ventricle. >> F && H Caudate nucleus;Anterior horn of lateral ventricle && N Caudate: *lateral* ventricle
+@list | Who lives here, and who does not?
+Who lives in this hotel? The thalamus, the hypothalamus, the epithalamus, and the subthalamus. >> y 4 rooms | thalamus, *hypo*-, *epi*-, *sub*thalamus
+The pons does not. It is brainstem. >> x@"pons" The *pons* | it is brainstem
+The caudate and the putamen do not. They are basal ganglia. >> x@"caudate" The caudate, the putamen | they are basal ganglia
+@part 2
+Part two. The thalamus, the reception desk.
 @big | The reception desk
 The thalamus is like a reception desk. Everything you see, hear and feel stops there, before it goes up to the cortex. >> T See, hear, feel: all stop at the *thalamus* | then they go up to the cortex
 There is only one exception. Smell. >> T Only *smell* does not stop there | the exception they ask
+@flow | How a sense goes up
+Follow one touch on your hand. It goes up the cord. >> + hand: A touch | goes *up* the cord
+It stops in the thalamus. The thalamus chooses. Is it important? >> + filter: Thalamus | it *filters*
+If yes, it goes to the cortex. Then you feel it. >> + brain: Cortex | you *feel* it
+@list | Inside the egg
+The thalamus is like an egg. There are two, one on each side. A small bridge joins them. >> + 2 eggs, 1 small bridge | *interthalamic* adhesion
+Inside, a white letter {Y|Y} cuts it into three parts. Anterior, medial, and lateral. >> + A white *Y* | anterior · medial · lateral
+It also helps you to stay awake. >> + battery: It keeps you *awake* | consciousness, sleep
+Its blood comes from the posterior cerebral artery. >> + drop: *Posterior cerebral* artery | its branches
 @fig N3b c=0,0,.5,1 | Two small bumps
 At the back of the thalamus there is a cushion, the pulvinar. And next to it, two small bumps. >> Z 0,.02,.5,.5 && O@"cushion" .365,.2,.035,.05
 The lateral geniculate body is for vision. L, like light. >> Z .1,.02,.4,.45 && O .418,.29,.024,.03 && N *L*ateral = *L*ight (vision)
 The medial geniculate body is for hearing. M, like music. >> Z .1,.02,.4,.45 && O .425,.24,.024,.03 && N *M*edial = *M*usic (hearing)
+@fig N3d cut c=.311,0,1,1 | The most asked relation
+Look from above. The slit in the middle is the third ventricle. >> H Third ventricle
+Its side wall is the thalamus. Not the caudate, and not the putamen. >> H Third ventricle && O .605,.66,.05,.2 && O .73,.66,.05,.2 && N Side wall of the 3rd ventricle = *thalamus*
+The caudate is the neighbour of the lateral ventricle. >> F && H Caudate nucleus;Anterior horn of lateral ventricle && N Caudate: *lateral* ventricle
+@table w=.24 | Its neighbours | Face | What does it touch?
+Its other neighbours. In front, the foramen of Monro. >> + In front | the foramen of *Monro*
+Above, the fornix and the choroid plexus. >> + Above | *fornix*, choroid plexus
+Outside, the internal capsule. >> + Outside | the *internal capsule*
+Below, the hypothalamus and the midbrain. >> + Below | *hypothalamus*, midbrain
+@part 3
+Part three. The hypothalamus, the engine room.
 @fig N3e | The engine room
 The hypothalamus is very small, but it keeps you alive. >> O .52,.55,.09,.14
 Hunger, thirst, temperature, blood pressure. It keeps everything stable. This is homeostasis. >> N *Homeostasis*: hunger, thirst, temperature, pressure
 At its end hangs the pituitary gland. So here, the nervous system speaks to the hormones. >> H Hypophysis cerebri && O .57,.77,.035,.05 && N the *pituitary* hangs from its floor
+@stage | How does it keep you stable?
+It works like a thermostat. You are too hot. >> I t:thermo;v=.9 14,40,1.3 | too *hot*
+The hypothalamus feels it. >> I h:brain 46,40,1.2 | hypothalamus && A@"feels" t h
+And it gives the order. You sweat. >> I s:face;sweat=1 80,40,1.3 | you *sweat* && A@"order" h s
+And the temperature comes back to normal. >> V@"comes" t v=.5 | *normal*
+@list | Three regions, and when it is sick
+It has three regions, from front to back. Supraoptic, tuberal, and mammillary. >> + 3 regions | *supraoptic · tuberal · mammillary*
+If it is damaged, everything becomes unstable. Temperature, weight, sleep, mood, and sex drive. >> x Damaged | *temperature*, weight, mood, sex drive
+@part 4
+Part four. The clock.
 @fig N3a | The clock
 Behind, the pineal gland. It is small, but it is asked very often. >> O .825,.475,.055,.05
 In the dark, it makes melatonin. This is your day and night rhythm. >> O .825,.475,.055,.05 && N dark → *melatonin* → sleep
 @quiz
 The pineal gland. Hypothalamus, or epithalamus? >> ? The pineal gland: *hypothalamus* or *epithalamus*?
 Epithalamus. The gland of the hypothalamus is the pituitary. >> = *Epithalamus*. The hypothalamus has the pituitary.
+@list | The other parts of the epithalamus
+The epithalamus has other small parts. The habenula. It joins the emotions with the rest of the brain. >> + *Habenula* | limbic system ↔ the rest of the brain
+The posterior commissure, and the stria medullaris. >> + *Posterior commissure* | and the stria medullaris
+When it is sick, think of mood and sleep. Depression, bad sleep. >> x When it is sick | *depression*, sleep disorders
+@part 5
+Part five. The brake.
 @list steps | The subthalamus is a brake
 The subthalamic nucleus excites the internal pallidum. >> + Subthalamic nucleus *excites* the internal pallidum
 The pallidum holds back the thalamus. >> + The pallidum *holds back* the thalamus
 So the cortex receives less, and there is less movement. A brake. >> + Less movement: a *brake*
 Now cut the brake. An arm is thrown violently, on the other side. It is hemiballismus. >> x Brake destroyed: *hemiballismus* | arm thrown, opposite side
-@recap
-Keep three things. The thalamus is the side wall of the third ventricle. >> +@.35 Side wall of the 3rd ventricle = *thalamus*
+@vs One nucleus, two stories | bolt: It is destroyed | ok: We stimulate it
+One nucleus, two stories. A small stroke destroys it. Too much movement. >> L@"Too much" *too much* movement && L@"Too much" hemiballismus
+The surgeon puts an electrode in it, for Parkinson's disease. >> R@"electrode" *electrode* (DBS) && R@"Parkinson" for *Parkinson*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The pons is a part of the diencephalon. >> ? The *pons* is a part of the diencephalon
+False. It is brainstem. >> f False: it is *brainstem*
+Smell stops in the thalamus, like the other senses. >> ? *Smell* stops in the thalamus, like the other senses
+False. It is the only exception. >> f False: the only *exception*
+The hypothalamus is the floor of the third ventricle. >> ? The *hypothalamus* is the floor of the 3rd ventricle
+True. The thalamus is the side wall. >> v True: the thalamus is the side wall
+The medial geniculate body is for vision. >> ? The *medial* geniculate body is for vision
+False. Medial, music. >> f False: *M*edial = *M*usic, hearing
+@recap | Keep five things
+Keep five things. The thalamus is the side wall of the third ventricle. >> +@.35 Side wall of the 3rd ventricle = *thalamus*
 Every sense stops there, except smell. >> + Every sense relays there, except *smell*
+The hypothalamus keeps you stable, and it speaks to the pituitary. >> + *Hypothalamus* = homeostasis + pituitary
 The pineal gland is epithalamus, and it makes melatonin in the dark. >> + Pineal = *epithalamus* = melatonin in the dark
+And without the subthalamic nucleus, the arm flies. >> + *Subthalamic* nucleus lost = hemiballismus

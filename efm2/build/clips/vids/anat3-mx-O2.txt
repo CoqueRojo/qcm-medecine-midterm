@@ -1,21 +1,60 @@
 !title: The eyelids and the tears
 !sub: Anatomy 3 · Maxillofacial
 !ac: #1278ac
+!parts: The pillow of the eye | The eyelid | Open and close | The gland and the drain | The tear, and who commands it | At the exam
 @open mx/o2_lacrimal.jpg c=.2,0,.72,.63
 Your eye is like the windshield of a car. It needs a wiper, and it needs water. >> T@"windshield" The eye is a *windshield* && T@"wiper" It needs a *wiper* and *water*
 The wiper is the eyelid. The water is the tears. >> T@"wiper" The wiper: the *eyelid*. The water: the *tears*
 Let's look at both. >> T TITLE
+@part 1
+Part one. The pillow of the eye.
+@list | Around the eye
+The eye does not touch the bone. It sits on a pillow of fat. >> + eye: The eye | on a pillow of *fat*
+In front, a thin curtain closes the orbit. It is the orbital septum. >> + shield: *Orbital septum* | from the tarsus to the rim
+It stops an infection of the face, before it goes behind the eye. >> y@"stops" It *stops* infection | between the face and the orbit
+@part 2
+Part two. The eyelid.
 @list num | The eyelid: five layers, from outside to inside
 First, the skin. Then a loose tissue, that swells easily. >> + *Skin* && +@"loose" *Loose tissue* | swells easily
 Then the muscle, and a hard plate, the tarsus. >> + *Muscle* | orbicularis oculi && +@"hard" *Tarsus* | a hard plate, with the oil glands
 And against the eye, the conjunctiva. >> + *Conjunctiva* | against the eye
+@table w=.26 | Three glands on the edge | Gland | Makes
+On the edge of the eyelid, three kinds of glands. Zeis makes sebum, for the lashes. >> + *Zeis* | *sebum*: the lashes stay soft
+Moll makes sweat. >> + *Moll* | *sweat*
+And the tarsal glands, inside the tarsus, make the oil of the tears. >> + *Tarsal* (Meibomian) | *oil* for the tears
+@list | The lashes and the conjunctiva
+The lashes stop the dust. They also feel it. So you blink. >> + eye;lid=.4: *Lashes* | stop the dust, feel it
+The conjunctiva covers the back of the eyelid, and the white of the eye. >> + *Conjunctiva* | *palpebral* + *bulbar* parts
+The two parts meet in a deep corner, the fornix. >> + *Fornix* | where the 2 parts meet
+@quiz
+Which gland is inside the tarsus? Zeis, Moll, or the tarsal gland? >> ? Which gland is *inside the tarsus*: Zeis, Moll, or Meibomian?
+The tarsal gland, or Meibomian gland. Its name tells you. >> = The *tarsal* (Meibomian) gland
+@part 3
+Part three. Open, and close.
 @draw lids | One nerve opens, one nerve closes
 The third nerve opens the eye, with the levator. If it is lost, the eyelid falls. >> 1
 The seventh nerve closes the eye, with the orbicularis oculi. If it is lost, the eye stays open. >> 2
+@table w=.3 | Three muscles | Muscle | Job | Remember
+Three muscles. The levator opens. It is the third nerve. >> + *Levator* palpebrae | opens | *III*
+A small muscle helps it, the superior tarsal muscle. >> + *Superior tarsal* | helps to open | from the levator to the tarsus
+And the orbicularis closes. Gently, when you blink. Hard, when you decide. >> + *Orbicularis* oculi | closes | *VII*
+@part 4
+Part four. The gland, and the drain.
 @fig mx/o2_lacrimal.jpg | The tap and the drain
 The gland is not near the nose. It is up and outside, in a hollow of the frontal bone. >> O@"up" .305,.205,.1,.08 && N@"hollow" *Gland*: up and outside, frontal bone
 The tears cross the eye. Near the nose, they enter two small holes. >> O@"two" .552,.335,.022,.028 && O@"two" .52,.405,.022,.028 && N@"holes" Two small holes: the *puncta*
 Then the lacrimal sac, in the lacrimal bone, and a duct goes down to the nose. It opens in the inferior meatus. >> O@"sac" .635,.34,.055,.055 && W@"duct" #e8272c .635,.37 .625,.45 .612,.53 .618,.62 .635,.7 .66,.77 && N@"sac" *Sac*: lacrimal bone && N@"inferior" The end: *inferior meatus*
+@list | More about the gland
+The gland is about two centimetres long. The levator cuts it in two parts. The orbital part, the larger one, and the palpebral part. >> + *2 parts* | orbital (larger) + palpebral
+Its ducts open in the upper fornix. So the water falls on the eye. >> + drop;c=#3a9dcb: *Ducts* | into the *superior fornix*
+Its blood comes from the lacrimal artery, a branch of the ophthalmic. >> + vessel: *Artery* | lacrimal, from the ophthalmic
+@flow | Now you know why your nose runs
+Follow one tear. The gland, up and outside. >> + drop;c=#3a9dcb: Gland | *frontal* bone
+It crosses the eye. >> + eye: The eye | from outside to inside
+It enters the two small holes, then the sac. >> + dots;c=#3a9dcb;n=2: Puncta, sac | *lacrimal* bone
+And it goes down to the nose. >> + nose;run=1: Nose | *inferior* meatus
+@part 5
+Part five. The tear, and who commands it.
 @fig mx/o2_tearfilm.jpg cut c=.545,.25,.984,.982 | A tear has three layers
 Against the eye, there is mucin. It is the glue. It comes from the goblet cells. >> O@"mucin" .772,.61,.032,.16 && N@"glue" *Mucin*, the glue: goblet cells
 In the middle, water. It comes from the lacrimal gland. >> O@"water" .855,.61,.05,.2 && N *Water*: lacrimal gland
@@ -24,10 +63,27 @@ Outside, oil. It stops the evaporation. It comes from the tarsal glands, in the 
 The order to make tears comes from the seventh nerve. Not from the third. >> + *Nerve VII* | parasympathetic, not III
 It goes by the greater petrosal nerve, to the pterygopalatine ganglion. >> + *Greater petrosal* nerve | then the pterygopalatine ganglion
 So in a facial palsy, the eye does not close, and it has fewer tears. The eye dries out. >> x@"facial" *Facial palsy* | no blink, fewer tears: the eye dries
+@table w=.26 | Three kinds of fibres | Fibres | Road | Effect
+To finish, the gland has three kinds of nerves. The lacrimal nerve, from {V1|V one}, only feels. >> + *Sensory* | lacrimal nerve (*V1*) | feeling
+The parasympathetic, from the seventh, makes the tears. The last part of its road is the zygomatic nerve, from {V2|V two}. >> + *Parasympathetic* | *VII*, greater petrosal, then V2 | *more* tears
+And the sympathetic slows them. >> + *Sympathetic* | superior cervical ganglion | *less* tears
 @quiz
 The oil of the tears. Which glands make it? >> ? The *oil* of the tears: which glands make it?
 The tarsal glands, in the eyelid. The lacrimal gland makes the water. >> = The *tarsal glands*
-@recap
-Keep three things. The third opens the eye. The seventh closes it. >> +@"third" *III* opens, *VII* closes
-Mucin, water, oil. Three layers, three factories. >> + *Mucin*, *water*, *oil*: three factories
-The gland is in the frontal bone. The sac is in the lacrimal bone. >> + *Gland*: frontal bone. *Sac*: lacrimal bone
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The goblet cells make the mucin layer. >> ? The *goblet cells* make the mucin layer
+True. They are in the conjunctiva. >> v True: in the conjunctiva
+The lacrimal gland is in the lacrimal bone. >> ? The lacrimal gland is in the *lacrimal bone*
+False. The gland is in the frontal bone. The sac is in the lacrimal bone. >> f False: *frontal* bone. The sac is in the lacrimal
+The facial nerve lifts the eyelid. >> ? The facial nerve *lifts* the eyelid
+False. It is the third. >> f False: the nerve *III*
+The ducts of the gland open into the superior fornix. >> ? The ducts open into the *superior fornix*
+True. Then the tears cross the eye. >> v True
+@recap | Keep five things
+Keep five things. The third opens the eye. The seventh closes it. >> +@"third" *III* opens, *VII* closes
+Mucin, water, oil. Three layers, three factories. >> + *Mucin*: goblet · *water*: lacrimal · *oil*: tarsal
+The gland is in the frontal bone. The sac is in the lacrimal bone. >> + *Gland*: frontal bone · *sac*: lacrimal bone
+The order comes from the seventh, by the pterygopalatine ganglion. >> + Order: *VII*, pterygopalatine ganglion
+And the tears end in the inferior meatus. >> + The end: *inferior meatus*

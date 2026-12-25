@@ -1,9 +1,12 @@
 !title: The ventricles and the CSF
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #1278ac
+!parts: The road of the drop | The walls | The wrappings | The numbers | When it is blocked | At the exam
 @open N7e
 Your brain is heavy, more than one kilo. But you do not feel it, because it floats. >> T Why don't you feel the *weight* of your brain?
 Follow one drop of this water, from the factory to the drain, and you know the chapter. >> T TITLE
+@part 1
+Part one. The road of the drop.
 @fig N7a | The road of the drop
 The factory is the choroid plexus, inside the ventricles. >> H Choroid Plexus && N Factory: the *choroid plexus*
 Our drop starts in a lateral ventricle. There is one on each side. >> H Right Lateral Ventricle && N 2 *lateral* ventricles
@@ -18,23 +21,82 @@ Then it flows around the brain, in the subarachnoid space. >> W #e8272c .6,.765 
 At the top of the head, small buds push into a big vein. They are the arachnoid granulations. >> H@"granulations" Arachnoid granulation villi && O@"buds" .455,.31,.028,.06 && O@"buds" .545,.33,.028,.06 && N@"granulations" Drain: *arachnoid granulations*
 The fluid goes back to the blood here, in the superior sagittal sinus. >> H Superior sagittal sinus && N Into the *superior sagittal sinus*
 Exams love to exchange the two. The plexus makes the fluid. The granulations take it back. >> N@"plexus" Plexus *makes*, granulations *take back*
+@part 2
+Part two. The walls of the rooms.
+@table w=.3 | Which brain is around? | Cavity | Where
+Each cavity lives in one part of the brain. The lateral ventricles, in the hemispheres. >> + 2 *lateral* | the *hemispheres*
+The third, in the diencephalon, between the two thalami. >> + *3rd* | *diencephalon*, between the thalami
+The aqueduct, in the midbrain. >> + *Aqueduct* | the *midbrain*
+The fourth, behind the pons and the medulla. >> + *4th* | behind *pons and medulla*
+@table w=.3 | The walls of a lateral ventricle | Wall | Made by
+Now, the walls. First, the lateral ventricle. Its roof is the corpus callosum. >> + *Roof* | the *corpus callosum*
+In front, its inner wall is the septum pellucidum. >> + *Inner* wall, in front | the *septum pellucidum*
+Its outer wall is the head of the caudate. >> + *Outer* wall, in front | the head of the *caudate*
+And below, in the temporal horn, the floor is the hippocampus. It is the largest horn. >> + *Temporal* horn | floor = *hippocampus*. The largest horn
+@table w=.3 | The walls of the third | Wall | Made by
+The third ventricle. On the sides, the thalamus. You know it. >> + *Sides* | the *thalamus*
+In front, the anterior commissure and the lamina terminalis. >> + *Front* | anterior commissure, *lamina terminalis*
+Behind, the pineal gland. >> + *Back* | *pineal*, posterior commissure
+And on the floor, the optic chiasm, the pituitary stalk, and the mammillary bodies. >> + *Floor* | *chiasm*, infundibulum, mammillary bodies
+@part 3
+Part three. The wrappings.
+@table w=.28 | Three spaces | Space | What is inside?
+Three wrappings make three spaces. Outside the dura, fat and veins. >> + *Epidural* | fat, veins
+Under the dura, normally, nothing. >> + *Subdural* | normally *closed*
+Under the arachnoid, our drop, and the vessels. >> + *Subarachnoid* | the *CSF* + vessels
+@list | The cisterns are small lakes
+In some places, this space is wide. These are the cisterns, small lakes. The biggest is behind, the cisterna magna. >> + drop;c=#3a9dcb: *Cisterna magna* | behind, at the exit of Magendie
+On a scan, look at them. If they are flat, the pressure is high. >> + warn: *Flat* cisterns | high pressure in the skull
+If they are full of blood, it is a subarachnoid haemorrhage. >> + drop: Cisterns full of *blood* | subarachnoid *haemorrhage*
+@part 4
+Part four. The numbers.
 @list | The numbers
 You have one hundred and fifty milliliters of fluid. >> + *150 ml* | present at one time
 But you make five hundred every day. >> + *500 ml* | made every day
 So it is new again, four to five times a day. The factory never stops. >> + New again *4 to 5 times* a day | the factory never stops
+@list | What is this water, and why?
+This water is made from the plasma. It is clear, with very few proteins, and very few cells. >> + glass: Clear, *few proteins*, few cells | made from plasma
+It protects the brain from shocks. >> + shield: It *protects* | from shocks
+It makes it float. >> + brain: It makes it *float* | lighter
+And it cleans it. >> + trash: It *cleans* | takes the waste away
+@quiz
+In which part is there no choroid plexus? The third ventricle, or the aqueduct? >> ? No *choroid plexus* here. 3rd ventricle, or *aqueduct*?
+The aqueduct. And also the frontal and the occipital horns. >> = The *aqueduct* (and the frontal and occipital horns)
+@part 5
+Part five. When it is blocked.
 @fig N7b | When a pipe is blocked
 The aqueduct is blocked. But the factory does not know it. >> H Aqueduct of midbrain && O .395,.6,.035,.05 && N Aqueduct *blocked*
 The water rises in the tanks before the block, and it presses on the brain. It is hydrocephalus. >> H@"tanks" Lateral ventricle && H@"tanks" Third ventricle && O .395,.6,.035,.05 && N@"hydrocephalus" *Hydrocephalus*: too much water
+@fig neuro/v_mri.jpg | Normal, and too full
+On the left, a normal brain. The ventricles are thin. >> O@"ventricles" .25,.42,.09,.16 && N *Left*: normal, thin ventricles
+On the right, they are huge. The brain is pressed against the bone. >> O@"huge" .765,.42,.12,.26 && N@"huge" *Right*: hydrocephalus
 @vs Two types | Non-communicating | Communicating
 If the road is blocked inside, often at the aqueduct, it is non-communicating. >> L the road is *blocked* inside && L@"aqueduct" often at the *aqueduct*
 If the road is open, but the drain works badly, it is communicating. >> R the road is *open* && R@"drain" the *drain* works badly, or too much is made
 @list | How to help
 A tube can take the fluid from the ventricle to the belly. It is a shunt. >> y@"tube" The *shunt* | a tube from the ventricle to the belly
 Or the surgeon makes a small hole in the floor of the third ventricle. The water goes around the block. >> y@"hole" A *new door* | a hole in the floor of the 3rd ventricle
+@list | The needle in the back
+To look at this fluid, we take some, in the back. The cord ends between L1 and L2. >> + syringe: *Lumbar puncture* | the cord ends at L1/L2
+So the needle goes lower. {L3-L4|L three, L four}, or {L4-L5|L four, L five}. >> + ok: *L3-L4* or *L4-L5* | only roots there
+It shows a meningitis, or blood. >> + micro: It shows | *meningitis*, blood
 @quiz
 A baby has a blocked aqueduct. Which ventricles become big? >> ? The *aqueduct* is blocked. Which ventricles become big?
 The two lateral, and the third. All the tanks before the block. >> = The 2 *lateral* and the *3rd*: all the tanks before the block
-@recap
-Keep three things. Lateral, Monro, third, aqueduct, fourth, Magendie and Luschka. >> +@"Lateral" Monro, *aqueduct*, Magendie and Luschka
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The lateral ventricle opens in the third by the aqueduct. >> ? The lateral ventricle opens in the 3rd by the *aqueduct*
+False. By the foramen of Monro. >> f False: by the foramen of *Monro*
+The arachnoid granulations make the {CSF|C S F}. >> ? The arachnoid *granulations* make the CSF
+False. They take it back. The plexus makes it. >> f False: they *take it back*. The plexus makes it
+The adult has one hundred and fifty milliliters of {CSF|C S F}. >> ? The adult has *150 ml* of CSF
+True. And we make about five hundred a day. >> v True: and about 500 ml made a day
+The thalamus is the side wall of the third ventricle. >> ? The *thalamus* is the side wall of the 3rd ventricle
+True. Always asked. >> v True: always asked
+@recap | Keep five things
+Keep five things. Lateral, Monro, third, aqueduct, fourth, Magendie and Luschka. >> +@"Lateral" Monro, *aqueduct*, Magendie and Luschka
 The plexus makes it, the granulations take it back. >> + *Plexus* makes, *granulations* take back
+One hundred and fifty present, five hundred made a day. >> + *150 ml* present, *500 ml* a day
+The third is between the two thalami. >> + *3rd* ventricle: between the 2 *thalami*
 And a blocked aqueduct gives a non-communicating hydrocephalus. >> + Blocked aqueduct: *non-communicating* hydrocephalus

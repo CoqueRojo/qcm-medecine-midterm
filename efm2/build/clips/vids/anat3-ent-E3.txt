@@ -1,10 +1,25 @@
 !title: The middle ear
 !sub: Anatomy 3 · ENT
 !ac: #7048a8
-@open E3d
-Under water, you hear almost nothing. Sound in the air does not enter a liquid well. >> T Under *water*, you hear almost nothing
-But your inner ear is full of liquid. So, how do you hear me now? >> T Your inner ear is full of *liquid*. How do you hear?
-The middle ear is the machine that solves this problem. >> T TITLE
+!parts: A box full of air | The six walls | The eardrum | Three bones, two muscles | The tube and the mastoid | At the exam
+@stage
+Under water, you hear almost nothing. Sound in the air does not enter a liquid well. >> I g:glass;f=.8 66,42,1.6 && I w:wave 34,42,1.5 && B@"does not" w g && t 50,90,44 Under *water*, you hear almost nothing
+But your inner ear is full of liquid. So, how do you hear me now? >> X t0 && I e:ear 84,42,1.3 | full of *liquid* && t 50,90,44 How do you hear me?
+The middle ear is the machine that solves this problem. >> X w g w>g t1 && M e 50,36,1.7 && V e x=1 |  && t 50,86,64 *The middle ear*
+@part 1
+Part one. A box full of air.
+@flow | Three spaces, one air
+The middle ear is three spaces in the temporal bone. In the centre, the tympanic cavity. >> + house: Tympanic cavity | the *centre*, with the 3 bones
+Behind it, the mastoid cells, like a honeycomb. >> + sponge: Mastoid cells | *behind*
+And in front, the Eustachian tube. It goes to the nose. >> + nose: Eustachian tube | in *front*, to the nasopharynx
+@bars _mm 16 | A very narrow box
+The box is long and high, fifteen millimetres. But it is narrow. Only three to six millimetres. >> +@"long" Length | 15 && +@"high" Height | 15 | 15 to 7 mm && +@"narrow" Width | 6 | 3–6 mm
+@table w=.3 | It has three floors | Floor | Where?
+It has three floors. The attic is above the eardrum. >> + *Epi*tympanum (attic) | *above* the eardrum
+The middle one faces the eardrum. >> + *Meso*tympanum | *in front of* the eardrum
+And the low one is below. >> + *Hypo*tympanum | *below* the eardrum
+@part 2
+Part two. The six walls. They come every year.
 @fig E3c | A box with six walls
 The middle ear is a small box, full of air. Stand inside, and look around. >> Z .13,.02,.8,.96
 Up, the tegmen, a thin bone. Just above, the brain. >> Z .13,.02,.8,.96 && H Tegmen tympani;Temporal lobe of cerebral hemisphere && N *Up*: tegmen, then the brain
@@ -13,6 +28,27 @@ In front, the carotid artery, and the opening of the tube. >> Z .13,.02,.8,.96 &
 Behind, the mastoid. >> Z .13,.02,.8,.96 && H Aditus ad antrum && N *Back*: mastoid
 Outside, the eardrum. >> Z .13,.02,.8,.96 && H Medial aspect of tympanic membrane && N *Outside*: eardrum
 And inside, the inner ear. This wall has two windows. >> Z .13,.02,.8,.96 && O@"windows" .525,.45,.035,.045 && O@"windows" .505,.585,.022,.045 && N *Inside*: labyrinth, with 2 windows
+@table w=.2 | Each wall has its secrets | | Beyond it | On it
+Let us go deeper. The roof is so thin, that an infection can touch the meninges. >> + *Roof* | brain, meninges | *tegmen* tympani, very thin
+The floor is thin too. Sometimes it is missing, and the jugular bulb is just under the mucosa. >> + *Floor* | jugular bulb | can be *missing*
+In front, there are two canals. The tensor tympani, above. The tube, below. >> + *Front* | carotid artery | tensor tympani (up), *tube* (down)
+Behind, a door to the mastoid, the aditus. A small pyramid, for the stapedius. And the facial nerve goes down here. >> + *Back* | mastoid | *aditus*, pyramid, *VII*
+@stage | The inside wall
+And the inside wall is the richest. In the middle, a bump. It is the promontory, made by the first turn of the cochlea. >> C 8,6,50,90,#d9e8f4 | medial wall = *labyrinthine* && t@"promontory" 33,63,38 *promontory* && t@"cochlea" 78,63,32 = the base of the *cochlea*
+Above it, the oval window, with the stapes. Below it, the round window, with a small membrane. >> t@"oval" 33,46,36 *oval* window && t@"stapes" 78,46,32 closed by the *stapes* && t@"round" 33,80,36 *round* window && t@"small" 78,80,32 closed by a *membrane*
+And above everything, the facial nerve, and the lateral canal of balance. >> t@"facial" 33,29,30 facial canal, lateral canal && t@"balance" 78,29,32 *VII* + balance
+@quiz
+The inside wall of the box. Is it the mastoid, or the labyrinth? >> ? The *medial* wall: mastoid or labyrinth?
+The labyrinth. The mastoid is behind. >> = The *labyrinth*. The mastoid is behind.
+@part 3
+Part three. The eardrum.
+@fig E3b | The eardrum
+It has three layers. Skin outside, a fibrous layer, and mucosa inside. >> H Pars tensa && N@"Skin" *3* layers: skin, fibrous, mucosa
+But a small part at the top has no fibrous layer. It is loose. >> H@"small part" Pars flaccida && N@"fibrous" *Pars flaccida*: no fibrous layer
+It is small. Ten millimetres by nine. It looks like a pearl, and we can almost see through it. >> F && N@"Ten" 10 × 9 mm, *pearly*, semi-transparent
+On it, the doctor looks for the handle of the malleus, and the cone of light. >> F && N@"handle" Look for: *malleus handle*, *cone of light*
+@part 4
+Part four. Three bones, and two muscles.
 @fig E3e | A chain of three bones
 Malleus, incus, and stapes. The stapes closes the oval window. >> H Malleus;Incus;Stapes && N@"stapes closes" *Stapes*: closes the oval window
 Three bones, so two joints. Malleus with incus, and incus with stapes. >> H@"Malleus" Incudomalleolar joint && H@"incus with" Incudostapedial joint && N@"two" 3 bones, *2 joints*
@@ -20,21 +56,40 @@ The malleus never touches the stapes. The exam often invents this joint. >> N@"i
 @fig E3d | The machine
 The sound pushes the big eardrum. The bones carry the push to a very small window. >> H@"eardrum" Tympanic membrane && O@"window" .625,.48,.045,.07 && N@"small" Big surface to *small* surface
 It is like a heel. The same weight on a small point is much stronger. So the sound can enter the liquid. >> N@"stronger" The push becomes *stronger*
+@stage | From the drum to the window
+The malleus has its handle inside the eardrum. >> I a:malleus 16,42,1.2 | *malleus*: handle in the drum
+The incus is in the middle. >> I b:incus 50,42,1.1 | *incus*: in the middle && A a b
+The stapes is the smallest bone of the body. Two milligrams. Its foot sits in the oval window. >> I c:stapes 84,42,1.1 | *stapes*: 2 mg, in the oval window && A b c
+@table w=.26 | Two small muscles | muscle: Muscle | bone: Pulls | neuron: Nerve | shield: Job
+Two small muscles hold the chain. The tensor tympani pulls the malleus. Its nerve is the mandibular nerve. It tightens the drum. >> + *Tensor tympani* | malleus | *V3* | tightens the drum
+The stapedius pulls the stapes, when a sound is too loud. Its nerve is the seventh. This is the acoustic reflex. >> + *Stapedius* | stapes | *VII* | acoustic *reflex*
 @list | Two small muscles
-The tensor tympani pulls the malleus. Its nerve is the mandibular nerve. >> + *Tensor tympani* | the malleus, nerve V3
-The stapedius holds the stapes, when a sound is too loud. Its nerve is the seventh. >> + *Stapedius* | the stapes, nerve VII
 So if the facial nerve is paralysed, normal sounds become too loud. >> x@"paralysed" Nerve VII lost | normal sounds are *too loud*
-@fig E3b | The eardrum
-It has three layers. Skin outside, a fibrous layer, and mucosa inside. >> H Pars tensa && N@"Skin" *3* layers: skin, fibrous, mucosa
-But a small part at the top has no fibrous layer. It is loose. >> H@"small part" Pars flaccida && N@"fibrous" *Pars flaccida*: no fibrous layer
+@part 5
+Part five. The tube, and the mastoid.
 @fig E3f | The tube
 In a plane, your ears are blocked. You swallow, you hear a click, and it is better. The tube has opened. >> N@"tube" *Swallow*: the tube opens
 It goes from the front wall to the back of the nose. First bone, then cartilage. >> H@"back of" Pharyngeal opening && N@"bone" *Osseo*-cartilaginous, 31 to 38 mm
 So when a child has a cold, the infection can climb to the ear. >> W #e8272c .605,.93 .585,.75 .565,.6 .555,.42 .54,.3 && N@"infection" A cold can climb to the *ear*
-@quiz
-The inside wall of the box. Is it the mastoid, or the labyrinth? >> ? The *medial* wall: mastoid or labyrinth?
-The labyrinth. The mastoid is behind. >> = The *labyrinth*. The mastoid is behind.
-@recap
-Keep three things. Up the brain, down the jugular, inside the labyrinth. >> +@"Up" Up: *brain*. Down: *jugular*. Inside: *labyrinth*
+@flow | What is the tube for?
+The tube has three jobs. It keeps the same pressure on both sides of the drum. >> + balance: Pressure | the *same* on both sides
+It protects the ear. And it drains it, like a small river, down to the nose. >> +@"protects" shield: Protect | from the nose && +@"drains" drop;c=#3a9dcb: Drain | down to the *nasopharynx*
+@stage | The honeycomb
+And the mastoid? It is a honeycomb of air. The largest cell is the antrum. All the cells speak together, and with the box, by the aditus. >> I m:sponge 26,46,1.8 | mastoid cells, the largest = *antrum* && I b:ear 76,46,1.5 | tympanic cavity && A@"aditus" m b | *aditus*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The malleus has a joint with the stapes. >> ? The malleus articulates with the *stapes*
+False. The malleus only touches the incus. >> f False: with the *incus*
+The medial wall is the mastoid wall. >> ? The medial wall is the *mastoid* wall
+False. It is the wall of the labyrinth. The mastoid is behind. >> f False: *labyrinthine*. The mastoid is behind
+The pars flaccida has no fibrous layer. >> ? The *pars flaccida* has no fibrous layer
+True. It has only two layers. >> v True: only 2 layers
+The tube is made of bone and cartilage. >> ? The tube is *osseo-cartilaginous*
+True. Thirty one to thirty eight millimetres. >> v True: 31 to 38 mm
+@recap | Keep five things
+Keep five things. Up the brain, down the jugular, front the carotid, back the mastoid, inside the labyrinth. >> +@"Up" Up *brain* · down *jugular* · front *carotid* · back *mastoid* · in *labyrinth*
 Three bones, two joints. >> + *3* bones, *2* joints
+The eardrum has three layers, but the pars flaccida has no fibrous layer. >> + Eardrum: 3 layers · *pars flaccida*: no fibrous layer
+Tensor tympani, {V3|V three}. Stapedius, seven. >> + Tensor tympani *V3* · stapedius *VII*
 And the tube is bone and cartilage, in the front wall. >> + The tube: *osseo*-cartilaginous, in the *front* wall

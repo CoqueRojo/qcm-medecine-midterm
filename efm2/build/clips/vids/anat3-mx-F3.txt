@@ -1,10 +1,13 @@
 !title: The vessels of the face
 !sub: Anatomy 3 · Maxillofacial
 !ac: #a3202b
+!parts: One tree for the face | The front and the back branches | The two last branches | The veins | The lymph | At the exam
 @open mx/f3_facvein.jpg
 Do not squeeze a spot next to your nose. >> T Do not squeeze a spot *next to your nose*
 Why is this small place so dangerous? >> T *Why* is it dangerous?
 The answer is in the vessels. >> T TITLE
+@part 1
+Part one. One tree for the face.
 @fig mx/f3_eca.jpg | One tree for the face
 At the upper border of the thyroid cartilage, the common carotid divides in two. >> O@"divides" .497,.69,.035,.045 && N@"thyroid" It divides at the *thyroid cartilage*, upper border
 The internal carotid goes to the brain. It gives no branch in the neck. >> O@"internal" .11,.525,.115,.055 && N@"internal" *Internal*: no branch in the neck
@@ -14,28 +17,86 @@ Three go forward. The superior thyroid, the lingual, and the facial. >> + *3* fo
 Two go backward. The occipital, and the posterior auricular. >> + *2* backward | occipital, posterior auricular
 One goes inside. The ascending pharyngeal. >> + *1* inside | ascending pharyngeal
 And two are at the end, in the parotid. The superficial temporal, and the maxillary, the larger one. >> + *2* at the end | superficial temporal, maxillary
+@stage | The road of the external carotid
+At its start, the external carotid is in front, under the skin. >> I a:vessel 14,46,1 | starts at the *thyroid* cartilage
+It goes up. The hypoglossal nerve and the digastric muscle cross it. >> I b:muscle 50,46,1.1 | crossed by *XII*, digastric, stylohyoid && A a b
+And it ends inside the parotid, behind the neck of the mandible. There, the facial nerve crosses it. >> I c:mandible 86,46,1.1 | ends in the *parotid*, crossed by *VII* && A b c
+Between the two carotids, remember the ninth nerve. >> t@"ninth" 50,92,36 between external and internal: nerve *IX*, styloid muscles
+@part 2
+Part two. The front, and the back branches.
+@table w=.28 | Three to the front | Artery | It feeds
+The superior thyroid goes down, to the thyroid gland. It also gives the superior laryngeal artery. >> + *Superior thyroid* | thyroid gland, larynx
+The lingual starts next to the hyoid bone. It is the main artery of the tongue. >> + *Lingual* | tongue · starts at the greater horn of the *hyoid*
+And the facial artery, for the face. >> + *Facial* | the face, the tonsil, the submandibular gland
 @fig mx/f3_facial.jpg | The artery that you can feel
 The facial artery crosses the jaw in front of the masseter. Put a finger there, and you feel a pulse. >> O@"crosses" .565,.72,.045,.055 && N@"crosses" *Facial artery*: crosses the jaw in front of the masseter
 It goes up next to the nose, to the corner of the eye. There, its name is the angular artery. >> W@"goes" #1f9d55 .597,.655 .625,.62 .66,.585 .685,.55 .699,.5 .701,.44 .697,.38 && N@"angular" It ends as the *angular* artery
+@list | What does the facial artery give?
+In the neck, it feeds the soft palate, the tonsil, and the floor of the mouth. >> + mouth: *In the neck* | ascending palatine, tonsillar, submental
+On the face, it feeds the two lips, and the side of the nose. >> + face: *On the face* | 2 labial arteries, lateral nasal
+@table w=.32 | Behind, and inside | Artery | It feeds
+Behind, the occipital artery feeds the back of the scalp. >> + *Occipital* | back of the scalp and neck
+The posterior auricular feeds the ear. >> + *Posterior auricular* | ear, eardrum, facial nerve
+And inside, the smallest one, the ascending pharyngeal. It feeds the pharynx. >> + *Ascending pharyngeal* | the *smallest*: pharynx, middle ear
+@quiz
+The lingual artery. Does it come from the internal, or from the external carotid? >> ? The *lingual* artery: from the *internal* or the *external* carotid?
+The external. The internal gives nothing in the neck. >> = The *external* carotid
+@part 3
+Part three. The two last branches.
+@stage | One goes up, one goes deep
+The superficial temporal is the small one. It goes up, in front of the ear, to the scalp. >> I e:ear 14,50,1.1 && I s:skull@"up" 42,50,1.1 | scalp: frontal + parietal branches && A@"up" e s && t@"small" 27,20,34 *superficial temporal*
+The maxillary is the large one. It goes deep, behind the jaw. >> I m:mandible 78,50,1.5 | jaws, nose, meninges && t@"large" 78,20,34 *maxillary*: the larger
 @fig mx/f3_maxbr.jpg | The deep artery
 The maxillary artery goes deep, in three parts. The first part gives the middle meningeal artery. >> O@"middle" .648,.41,.02,.085 && O@"middle" .883,.066,.09,.034 && N@"first" *Maxillary*, 1st part: middle meningeal artery
 It runs under the thin bone of the temple. After a blow there, it can bleed. >> N@"bleed" A blow on the temple: it can *bleed*
+@table w=.24 | Three parts around one muscle | Part | Branches for
+The muscle is the lateral pterygoid. Before it, the artery feeds the meninges, the ear, and the lower teeth. >> + *1* before | *middle meningeal*, inferior alveolar, ear
+On it, the artery feeds the chewing muscles. >> + *2* on it | temporal, masseteric, pterygoid, *buccal*
+And beyond it, the upper teeth, the palate, and the nose. >> + *3* beyond | upper teeth, infraorbital, palate, *sphenopalatine*
+@part 4
+Part four. The veins.
+@flow | The main road
+Start at the corner of the eye. Two small veins make the angular vein. >> + eye: Angular vein | supratrochlear + supraorbital
+It goes down, and it becomes the facial vein. >> + face: Facial vein | with the artery
+Then it receives the front branch of the retromandibular vein. It is the common facial vein. >> + mandible: Common facial | + front branch
+And it ends in the internal jugular, at the hyoid bone. >> + hyoid: Internal jugular | at the *hyoid*
 @draw rmv | The veins: one vein, two jugulars
 In the parotid, two veins join. The superficial temporal, and the maxillary. They make the retromandibular vein. >> 1
 Then it divides. The front branch joins the facial vein, and goes to the internal jugular. >> 2
 The back branch goes to the external jugular. >> 3
+@table w=.2 | Two jugular veins | | External | Internal
+Let us compare the two jugulars. The external one is under the skin. The internal one is deep, with the carotid and the vagus. >> + Where | *superficial*, on the sternocleidomastoid | *deep*, in the carotid sheath
+The external one takes the scalp. The internal one takes the brain, the face, and the neck. >> + It drains | scalp, side of the face | *brain*, face, thyroid, neck
+The external ends in the subclavian vein. The internal joins it, and they make the brachiocephalic vein. >> + It ends | *subclavian* vein | + subclavian = *brachiocephalic*
 @fig mx/f3_facvein.jpg | The back door
 At the corner of the eye, the angular vein meets the veins of the orbit. >> O@"corner" .335,.37,.05,.08 && N@"angular" *Angular vein*: corner of the eye
 And these veins go into the skull, to the cavernous sinus. >> W@"these" #e8272c .335,.35 .38,.295 .44,.285 .5,.31 .55,.365 .65,.405 .73,.44 .79,.49 .87,.505 && N@"cavernous" Ophthalmic veins, then the *cavernous sinus*
 They have no valves. So an infection near the nose can go up to the brain. >> N@"infection" *No valves*: an infection can go up
+@list | In fact, there are two back doors
+So there are two ways into the skull. The first is by the eye. >> + eye: *Ophthalmic veins* | → cavernous sinus
+The second is deep in the cheek, by the pterygoid plexus. >> + muscle: *Pterygoid plexus* | → cavernous sinus
+@part 5
+Part five. The lymph.
 @fig mx/f3_lymphface.jpg | The lymph: three zones
 The forehead goes to the nodes in front of the ear. >> O@"nodes" .52,.44,.06,.14 && N *Forehead*: in front of the ear
 The cheek and the nose go to the submandibular nodes. >> O@"submandibular" .555,.665,.08,.06 && N *Cheek, nose*: submandibular
 The chin goes to the submental nodes. >> O@"submental" .675,.683,.035,.03 && N *Chin*: submental
-@quiz
-The lingual artery. Does it come from the internal, or from the external carotid? >> ? The *lingual* artery: from the *internal* or the *external* carotid?
-The external. The internal gives nothing in the neck. >> = The *external* carotid
-@recap
-Keep three things. The external carotid feeds the face, and it ends with two arteries, the superficial temporal and the maxillary. >> +@"external" *External carotid* ends: superficial temporal + maxillary
-The retromandibular vein goes to both jugulars. Front, internal. Back, external. >> + *Front* branch: internal jugular. *Back*: external
+@flow | Then, always the same road
+After the first nodes, everything goes deep in the neck. The deep cervical nodes. >> + dots;c=#5fae7b: Deep cervical | with the *jugulodigastric*
+Then the jugular trunk. >> + vessel;c=#d9b13b: Jugular trunk | 
+On the left, it ends in the thoracic duct. On the right, in the right lymphatic duct. >> + heart: Big veins | left: *thoracic duct*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The lingual artery comes from the internal carotid. >> ? The *lingual* artery comes from the internal carotid
+False. From the external. >> f False: from the *external*
+The maxillary artery is the larger terminal branch. >> ? The *maxillary* artery is the larger terminal branch
+True. It starts behind the neck of the mandible. >> v True: behind the neck of the mandible
+The jugulodigastric node is a deep cervical node. >> ? The *jugulodigastric* node is a deep cervical node
+True. >> v True
+@recap | Keep five things
+Keep five things. The external carotid has eight branches. The internal gives nothing in the neck. >> +@"external" *External* carotid: 8 branches · internal: 0 in the neck
+It ends with the superficial temporal and the maxillary, the larger one. >> + Ends: *superficial temporal* + *maxillary* (larger)
+The facial artery crosses the jaw in front of the masseter. >> + *Facial* artery: in front of the masseter
+Retromandibular vein. Front, internal jugular. Back, external. >> + *Front* branch: internal jugular · *back*: external
 And the veins of the face open into the skull. >> + *Veins of the face*: a door into the skull

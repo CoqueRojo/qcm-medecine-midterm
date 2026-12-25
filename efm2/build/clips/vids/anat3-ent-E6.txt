@@ -1,10 +1,13 @@
 !title: The larynx: muscles, nerves and voice
 !sub: Anatomy 3 · ENT
 !ac: #b3372f
+!parts: Who opens, who closes? | The three floors | The nerves | When a nerve is cut | How the voice is made | At the exam
 @open E6b
 There is a door at the entrance of your lungs. Many guards close it. >> T@"Many" A door to your lungs. *Many* guards close it.
 Only one guard opens it. If you lose this guard, you cannot breathe. >> T Only *one* guard opens it
 Learn the name of this guard. >> T TITLE
+@part 1
+Part one. Who opens, and who closes?
 @draw glottis | The two vocal cords, seen from above
 This door is the glottis, the space between the two vocal cords. >> 1
 One muscle opens it. The posterior cricoarytenoid. >> 2
@@ -15,22 +18,75 @@ Here it is, on the back of the cricoid. The posterior cricoarytenoid. The only o
 @fig E6a | The one who is different
 And here is the cricothyroid. It is the only one outside the larynx, and the only one that stretches. >> H@"cricothyroid" Cricothyroid && N@"outside" *Cricothyroid*: outside, it stretches
 It also has its own nerve. So if a question says except, think of the cricothyroid. >> H Cricothyroid && N@"own" It has its *own* nerve
-@fig E6f | The nerves come from the vagus
-The internal branch of the superior laryngeal nerve feels everything above the cords. >> H Internal branch && N@"feels" *Internal* branch: feels above the cords
-The external branch moves only the cricothyroid. >> H External branch;Cricothyroid m && N *External* branch: the cricothyroid
-The recurrent nerve moves all the other muscles, and it feels below the cords. >> H Recurrent laryngeal n. && N *Recurrent*: all the others, feels below
-@draw nerves | When the recurrent nerve is cut
-One nerve is cut. One cord stops, near the middle. The voice is hoarse. But the other cord can come to meet it. >> 1
-Both nerves are cut. Both cords stop near the middle. The door is almost closed. It is an emergency. >> 2
+@table w=.3 | Three jobs, six muscles | Muscle | Job | Nerve
+Let us put them in order. The cricothyroid stretches the cords. >> + *Cricothyroid* | stretches | *external* laryngeal
+The posterior cricoarytenoid opens. It is the safety muscle. >> + *Posterior* cricoarytenoid | *opens* (the only one) | recurrent
+The lateral one closes. >> + *Lateral* cricoarytenoid | closes | recurrent
+The arytenoid closes the back of the door. >> + *Arytenoid* | closes the back | recurrent
+And the thyroarytenoid closes too. Its lower part is the vocalis, inside the cord. >> + *Thyroarytenoid*, vocalis | closes, fine tuning | recurrent
+@vs And the muscles from outside | larynx: They pull up | food: They pull down
+Other muscles move the whole larynx, when you swallow. Some pull it up. Thyrohyoid, mylohyoid, and digastric. >> L@"Thyrohyoid" *thyrohyoid* && L@"mylohyoid" *mylohyoid* && L@"digastric" *digastric*
+And others pull it down. Sternothyroid, sternohyoid, and omohyoid. >> R@"Sternothyroid" *sternothyroid* && R@"sternohyoid" *sternohyoid* && R@"omohyoid" *omohyoid*
+@part 2
+Part two. The house has three floors.
 @fig E6c | Three floors
 The middle floor is the glottis, with the vocal folds. >> Z 0,.36,1,.64 && H Vocal fold && N *Glottis*: the vocal cords
 Above it, the supraglottis, with the false cords, and a small pocket, the ventricle. >> Z 0,.36,1,.64 && H Vestibular fold;Ventricle of larynx && N *Supraglottis*: false cords, ventricle
 Below it, the infraglottis, inside the ring of the cricoid. >> Z 0,.36,1,.64 && H Infraglottic cavity && N *Infraglottis*: inside the cricoid
 This ring cannot get larger. So in a small child, a little swelling can close it. >> Z 0,.36,1,.64 && N@"child" In a child, *swelling* is dangerous
+@table w=.3 | Blood and lymph, floor by floor | Vessel | From | To
+The arteries come from the thyroid arteries. The superior laryngeal artery feeds the upper floor. >> + *Superior* laryngeal | superior thyroid | supraglottis
+Two small ones feed the lower floor. One in front, from the superior thyroid. One behind, from the inferior thyroid. >> + *Antero-inferior* | superior thyroid | front, infraglottis && +@"behind" *Postero-inferior* | *inferior* thyroid | back
+And the lymph? It exists above, and below. But never in the vocal cords. >> + *Lymph* | above and below | *none* in the vocal cords
+@part 3
+Part three. Two nerves, and both come from the vagus.
+@fig E6f | The nerves come from the vagus
+The internal branch of the superior laryngeal nerve feels everything above the cords. >> H Internal branch && N@"feels" *Internal* branch: feels above the cords
+The external branch moves only the cricothyroid. >> H External branch;Cricothyroid m && N *External* branch: the cricothyroid
+The recurrent nerve moves all the other muscles, and it feels below the cords. >> H Recurrent laryngeal n. && N *Recurrent*: all the others, feels below
+@stage | Why does the left one travel?
+The right recurrent nerve turns at the base of the neck. The left one goes down into the thorax, then it comes back. >> I l:larynx 50,24,1 && I r:neuron@"right" 18,60,1.1 | *right*: base of the neck && A@"right" r l && I h:heart@"thorax" 82,66,1.1 | *left*: down in the thorax && A@"comes" h l
+And one small loop joins the superior nerve and the recurrent. It is the loop of Galen. >> t 50,97,30 *Galen's loop* = superior + recurrent
 @quiz
 The right recurrent nerve is cut. Which muscle still works on the right? >> ? The right *recurrent* nerve is cut. Which muscle still works on the right?
 The cricothyroid. Its nerve is the external branch of the superior laryngeal nerve. >> = The *cricothyroid*: it has another nerve
-@recap
-Keep three things. Only the posterior cricoarytenoid opens the glottis. >> +@"posterior" *Posterior cricoarytenoid*: the only opener
-All the muscles by the recurrent nerve, except the cricothyroid. >> + *Recurrent* nerve: all, except the cricothyroid
-And two recurrent nerves cut is an emergency. >> + *2* recurrent nerves cut = emergency
+@part 4
+Part four. When a nerve is cut.
+@draw nerves | When the recurrent nerve is cut
+One nerve is cut. One cord stops, near the middle. The voice is hoarse. But the other cord can come to meet it. >> 1
+Both nerves are cut. Both cords stop near the middle. The door is almost closed. It is an emergency. >> 2
+@table w=.3 | Four accidents | Nerve cut | The cord | The patient
+There are four accidents to know. The external laryngeal nerve. The cord is slack, and the voice is weak. >> + *External* laryngeal | normal, but *slack* | weak voice
+One recurrent nerve, often in thyroid surgery. The other cord compensates. >> + *One* recurrent | near the middle | hoarse, then the other cord *compensates*
+Both recurrent nerves. The voice is lost, and the breathing is hard. >> + *Both* recurrent | both near the middle | *cannot breathe* well
+And if the external nerves are cut too, all the muscles are dead. The cords stay open and fixed. It is the cadaveric position. >> + *All four* | open, *fixed* | cadaveric position
+@list steps | And if something falls in?
+A piece of food touches the entrance. You choke. Then, we do the Heimlich manoeuvre. >> + food: *Choking* | a foreign body at the inlet
+Stand behind the patient. Put your hands on the upper abdomen. >> + person: Stand *behind* | hands on the *upper abdomen*
+Push in and up. Three to four times. >> + hand: Push *up and back* | 3 to 4 times
+@part 5
+Part five. How do you make a voice?
+@flow | One puff of air
+First, the cords close. >> + lock: Close | the cords
+The air pushes from below, and it opens them. One puff. >> + lungs: Push | *subglottic pressure* opens
+Then they close again, like a rubber band. And again, many times each second. >> + spinw: Close again | *elastic* recoil
+@table w=.26 | Three words for one voice | | What decides?
+The frequency is the speed of the cords. We count it in hertz. >> + *Frequency* (Hz) | how *fast* the cords vibrate
+The intensity is the pressure of the air below. In decibels. >> + *Intensity* (dB) | the *subglottic pressure*
+And the pitch depends on the tension of the cords, and on the cavities above. >> + *Pitch* | *tension* + cavities above
+Then the pharynx and the mouth make the words. The tongue, the lips, and the palate. >> + *Words* | pharynx, mouth: the *resonators*
+@part 6
+Last part. At the exam.
+@tf | True or false?
+The recurrent nerve moves the cricothyroid. >> ? The cricothyroid has the *recurrent* nerve
+False. It is the external laryngeal nerve. >> f False: the *external laryngeal* nerve
+The posterior cricoarytenoid closes the glottis. >> ? The posterior cricoarytenoid is a *constrictor*
+False. It is the only one that opens. >> f False: the only *dilator*
+The lateral cricoarytenoid closes the glottis. >> ? The *lateral* cricoarytenoid closes the glottis
+True. Like the arytenoid. >> v True: like the arytenoid
+@recap | Keep five things
+Keep five things. Only the posterior cricoarytenoid opens the glottis. >> +@"posterior" *Posterior cricoarytenoid*: the only opener
+All the muscles by the recurrent nerve, except the cricothyroid. >> + *Recurrent* nerve: all, except the *cricothyroid*
+Internal branch, it feels above the cords. Recurrent, below. >> + Feels *above*: internal branch · *below*: recurrent
+Two recurrent nerves cut is an emergency. >> + *2* recurrent nerves cut = emergency
+And there is no lymph in the vocal cords. >> + *No* lymphatics in the vocal cords

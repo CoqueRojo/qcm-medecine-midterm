@@ -1,10 +1,13 @@
 !title: The motor pathways
 !sub: Anatomy 3 · Neuroanatomy
 !ac: #b3372f
+!parts: The general and the soldier | Who is lost? | The face | The automatic system | The oil of the machine | Find the level | At the exam
 @open N10ae
 Two patients. Both have a mouth that falls on one side. >> T Two patients. The *mouth* falls on one side.
 One has a stroke. The other one has a sick nerve. How do you know who is who? >> T A *stroke*, or a sick *nerve*?
 The motor pathways. >> T TITLE
+@part 1
+Part one. The general, and the soldier.
 @fig N10ad | A general and a soldier
 You want to move your hand. Only two neurons do it.
 The first one is the general. It sits in the motor cortex. >> O@"motor" .6,.075,.12,.075 && N *General* = upper motor neuron, area 4
@@ -13,25 +16,85 @@ At the bottom of the medulla, ninety percent of the fibers cross. >> O@"cross" .
 So the left brain moves the right hand.
 The big lateral tract goes to the limbs. The small anterior tract goes to the trunk. >> H Lateral corticospinal tract;Anterior corticospinal tract && N@"limbs" *L*ateral tract = *l*imbs
 In the cord, the order meets the soldier, the lower motor neuron. And the soldier moves the muscle. >> H@"lower" Lower motor neurone && N@"soldier" *Soldier* = lower motor neuron, in the cord
+@table w=.26 | The road, floor by floor | Floor | Where is the tract?
+Learn the road, floor by floor. It starts in area four, in the big cells of Betz. >> + *Cortex* | area 4, big *Betz* cells (layer V)
+In the capsule, the posterior limb. >> + *Capsule* | *posterior* limb
+In the midbrain, the middle of the peduncle. In the pons, small bundles. >> + *Midbrain*, pons | middle of the *peduncle*, then bundles
+In the medulla, the pyramid. And there, it crosses. >> + *Medulla* | the *pyramid*, then it crosses
+@vs And the other ten per cent? | hand: Lateral tract, 90 % | person: Anterior tract, 10 %
+Ninety per cent cross in the medulla. They move the limbs. >> L@"cross" cross in the *medulla* && L@"limbs" the *limbs*
+Ten per cent go straight down. They cross later, at their own floor. They move the neck and the trunk. >> R@"later" cross *later*, at their floor && R@"trunk" *neck* and *trunk*
+@part 2
+Part two. Who is lost?
 @vs General or soldier? | General lost (upper) | Soldier lost (lower)
 If you lose the general, nobody keeps the soldier calm. The muscle is stiff, the reflexes are strong, and the big toe goes up. >> L@"stiff" *stiff* muscle (spastic) && L@"reflexes" *strong* reflexes && L@"toe" big toe *up*: Babinski
 If you lose the soldier, nobody speaks to the muscle. It is soft, the reflexes are gone, and it becomes thin. >> R@"soft" *soft* muscle (flaccid) && R@"reflexes" *no* reflexes && R@"thin" thin muscle, small twitches
+@list | On which side is the weakness?
+And on which side? If the lesion is above the crossing, the weakness is on the other side. >> + brain: *Above* the crossing | the *opposite* side
+If the lesion is in the cord, below the crossing, it is on the same side. >> + vertebra: *Below*, in the cord | the *same* side
+@quiz
+A weak leg. Strong reflexes. The big toe goes up. Who is lost? >> ? Weak leg, *strong* reflexes, big toe *up*. General or soldier?
+The general. It is the upper motor neuron. >> = The *general*: upper motor neuron
+@part 3
+Part three. The face.
+@list | The road of the face
+For the face, the road is a little different. It passes in the knee of the capsule, the genu. >> + *Genu* of the internal capsule | corticobulbar tract
+It stops in the brainstem, at the nuclei of the cranial nerves. >> + It stops in the *brainstem* | motor nuclei of the nerves
 @draw faces | Look at the forehead
 Now, our two patients. Ask them to raise the eyebrows. >> 1
 This one can do it. The forehead takes orders from the two sides of the brain. So the nerve is fine, and the lesion is in the brain. >> 2
 This one cannot do it, and the eye does not close. The lesion is in the nerve. >> 3
+@part 4
+Part four. The automatic system.
 @fig N10bd | The automatic system
 Another system is automatic. Tone, balance, posture. It is the extrapyramidal system. >> N@"automatic" *Extrapyramidal*: tone, balance, posture
 Three of its tracts stay on their side. They start here, in the vestibular nuclei, the reticular formation, and the olive. >> F && H@"vestibular" Lateral vestibular nucleus && H@"reticular" Reticular formation && H@"olive" Inferior olivary nucleus && N@"Three" *3* stay on their side
 And two tracts cross. The {rubrospinal|roobrospinal}, and the tectospinal. Both come from the midbrain. >> N@"two" *2* cross, from the midbrain: *rubrospinal, tectospinal*
+@table w=.3 | Five tracts, five jobs | Tract | From | Job
+What do they do? Vestibulospinal. Balance. >> + *Vestibulo*spinal | vestibular nuclei | *balance*
+Reticulospinal. From the pons, more tone. From the medulla, less tone. >> + *Reticulo*spinal | *pons* · *medulla* | tone *up* · tone *down*
+Olivospinal. It helps the arms. >> + *Olivo*spinal | the olive | the *arms* together
+Rubrospinal. The fine work of the hand. >> + *Rubro*spinal ✕ | *red nucleus* | fine work of the *hand*
+Tectospinal. You see something, and your head turns. >> + *Tecto*spinal ✕ | superior *colliculus* | the *head* turns to see
+@part 5
+Part five. The oil of the machine.
 @draw scale | Parkinson's disease
 Inside the brain, two molecules are in balance. Dopamine, and acetylcholine. >> 1
 In Parkinson's disease, the substantia nigra dies. Dopamine goes down. >> 2
 And the patient is stiff, slow, and trembles. >> 3
-@quiz
-A weak leg. Strong reflexes. The big toe goes up. Who is lost? >> ? Weak leg, *strong* reflexes, big toe *up*. General or soldier?
-The general. It is the upper motor neuron. >> = The *general*: upper motor neuron
-@recap
-Keep three things. Ninety percent of the fibers cross at the bottom of the medulla. >> +@"Ninety" *90 %* cross at the bottom of the medulla
+@table w=.28 | Four molecules | Molecule | Job
+Four molecules to know. Dopamine, from the substantia nigra. It makes movement smooth. >> + *Dopamine* | smooth movement. Low = *Parkinson*
+Acetylcholine. It is its opposite. So a drug against it helps in Parkinson's disease. >> + *Acetylcholine* | the opposite: *anticholinergics* help
+{GABA|Gabba} is the big brake. >> + *GABA* | the main *brake*
+And glutamate is the big accelerator. >> + *Glutamate* | the main *accelerator*
+@list | Look at the walk
+You can see the disease when the patient walks. The leg makes a half circle, it is stiff. It is a stroke. >> + leg: Stiff leg, *half circle* | stroke
+Very small steps. It is Parkinson's disease. >> + foot: *Small steps* | Parkinson
+The feet are wide, the patient looks drunk. It is the cerebellum. >> + person: *Wide* feet, drunk walk | cerebellum
+@part 6
+Part six. Find the level.
+@table w=.3 | A nerve on one side, the body on the other | Syndrome | Floor | Nerve
+In the brainstem, one nerve is lost on one side, and the body is weak on the other side. Each floor has its name. Weber, the midbrain, the third. >> + *Weber* | midbrain | *III*
+{Millard-Gubler|Millar Goobler}, the pons, the seventh. {Foville|Fovil}, the pons, the sixth. >> + *Millard-Gubler* · *Foville* | pons | *VII* · *VI*
+And {Avellis|Avelleese}, the medulla, the tenth. >> + *Avellis* | medulla | *X*
+@list | And in the cord?
+In the cord, the higher, the worse. In the neck, the four limbs. And above {C4|C four}, the breathing is in danger. >> x Neck, *C1 to C4* | 4 limbs + *breathing*
+From {C5|C five} to {C8|C eight}, the four limbs, but the arms move a little. >> x Neck, *C5 to C8* | 4 limbs, the arms a little
+Below, only the two legs. It is a paraplegia. >> + *T1* and below | *2 legs*: paraplegia
+@part 7
+Last part. At the exam.
+@tf | True or false?
+The pyramidal tract is for voluntary movement. >> ? The *pyramidal* tract is for voluntary movement
+True. The other system is automatic. >> v True: the extrapyramidal is automatic
+A Babinski sign means that the soldier is lost. >> ? *Babinski* = the lower motor neuron is lost
+False. The general. The upper one. >> f False: the *upper* one, the general
+In a stroke, the forehead is also paralysed. >> ? In a stroke, the *forehead* is also paralysed
+False. The forehead takes orders from the two sides. >> f False: it has the *2* hemispheres
+The rubrospinal tract crosses. >> ? The *rubrospinal* tract crosses
+True. Like the tectospinal. >> v True: like the tectospinal
+@recap | Keep five things
+Keep five things. Ninety percent of the fibers cross at the bottom of the medulla. >> +@"Ninety" *90 %* cross at the bottom of the medulla
 General lost, everything goes up. Soldier lost, everything goes down. >> + General lost: all *up*. Soldier lost: all *down*
-And if the forehead still moves, think of the brain. >> + The forehead moves: the lesion is in the *brain*
+If the forehead still moves, think of the brain. >> + The forehead moves: the lesion is in the *brain*
+The two tracts of the midbrain cross. >> + *Rubro*spinal and *tecto*spinal cross
+Less dopamine. Stiff, slow, and trembling. >> + Less *dopamine* = stiff, slow, tremor
