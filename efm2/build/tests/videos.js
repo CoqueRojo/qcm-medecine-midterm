@@ -101,10 +101,10 @@ const CLIPS = {}; for (const l of require('fs').readFileSync(__dirname + '/../vi
     } else check(n + ': Slides/Video tabs', false, 'no tabs');
     await p.click('#course [data-close]'); await p.waitForTimeout(300);
     check(n + ': close removes the panel', !(await p.$('#course')) && !(await p.evaluate(() => document.querySelector('[data-vid]').classList.contains('on'))));
-    // lessons added on 24 Dec 2026: History and Art of Medicine, and a chapter that had none before
-    for (const [r, vid] of [['hist/his/summary/H7', 'fGPPy__YnrI'], ['hist/art/summary/A2', '24kHX2HtU3o'], ['bioc/bc/summary/C9', 'EBf97p7AeZc']]) {
+    // History and Art of Medicine have our own videos; a chapter that is not on the final keeps its YouTube lesson
+    for (const [r, vid] of [['hist/his/summary/H7', 'clips/hist-his-H7.mp4'], ['hist/art/summary/A2', 'clips/hist-art-A2.mp4'], ['bioc/bc/summary/C9', 'EBf97p7AeZc']]) {
       await p.goto(URL + '#/s3/' + r); await p.waitForTimeout(900);
-      check(n + ': video in ' + r, ((await p.$('#w iframe')) ? await p.getAttribute('#w iframe', 'src') : '').includes(vid));
+      check(n + ': video in ' + r, (await p.evaluate(() => (document.querySelector('#w iframe, #w video') || { getAttribute: () => '' }).getAttribute('src'))).includes(vid));
     }
     // a chapter without a video has no Video button
     await p.goto(URL + '#/s3/sem1/car/exam/CX'); await p.waitForTimeout(600);
