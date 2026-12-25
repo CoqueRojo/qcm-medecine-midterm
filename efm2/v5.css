@@ -463,7 +463,8 @@ body.gate .lnav,body.gate .side-bg,body.gate .burger{display:none!important}
 .kvs{list-style:none;margin:0 0 21px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:13px}
 .kv{display:flex;flex-direction:column;gap:5px;padding:13px;border:1px solid var(--line);border-radius:var(--r3);background:var(--card)}
 .kv b{font:600 15px/1.3 var(--sans);color:var(--muted)}
-.kv p{margin:0;line-height:1.8}
+.kv p{margin:0;line-height:1.7}
+.kv p span{display:block}
 .kv mark{padding:1px 5px;border-radius:5px;background:#ffe27a;color:#1a1a1a;font-weight:700;font-size:19px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .kv.f mark{font-size:17px}
 .kv small{margin-top:auto;font-size:13.5px;line-height:1.4;color:var(--muted)}

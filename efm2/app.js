@@ -1382,7 +1382,7 @@ const EFM2 = (() => {
      the prof stressed, lit up first; every other normal value and formula stays folded below (sheets.js, SAM 25 Dec 2026) ---------- */
   const SHEETS = window.EFM2_SHEETS || {}, sheetOf = mid => (SHEETS[mid] || []).filter(x => !notFin(mid, sumCh(mid, x.sub, x.ch)));
   const keyVals = c => c.items.filter(x => x.k);
-  const keyCard = (x, foot) => `<li class="kv${x.f ? ' f' : ''}"><b>${esc(x.t)}</b><p>${x.v.split(' · ').map(v => `<mark>${esc(v.replace(/(\d) (?=[a-zA-Z%°])/g, '$1\u00a0'))}</mark>`).join(' ')}</p><small>${[x.w ? esc(x.w[0].toUpperCase() + x.w.slice(1)) : '', x.s ? 'Came up in: ' + esc(x.s.join(', ')) : ''].filter(Boolean).join('. ')}</small>${foot || ''}</li>`;
+  const keyCard = (x, foot) => `<li class="kv${x.f ? ' f' : ''}"><b>${esc(x.t)}</b><p>${x.v.split(' · ').map(v => `<span><mark>${esc(v.replace(/(\d) (?=[a-zA-Z%°])/g, '$1\u00a0').replace(/([<>±]) /g, '$1\u00a0'))}</mark></span>`).join('')}</p><small>${[x.w ? esc(x.w[0].toUpperCase() + x.w.slice(1)) : '', x.s ? 'Came up in: ' + esc(x.s.join(', ')) : ''].filter(Boolean).join('. ')}</small>${foot || ''}</li>`;
   // the box at the top of a chapter summary
   const keyBox = (mid, sid, code) => { const c = sheetOf(mid).find(x => x.sub === sid && x.ch === code), k = c ? keyVals(c) : [];
     return k.length ? `<div class="kvbox"><h3 class="lb">Value${k.length > 1 ? 's' : ''} to remember</h3><ul class="kvs">${k.map(x => keyCard(x)).join('')}</ul><p class="small"><a href="#/sheet/${mid}">All the values to remember</a></p></div>` : ''; };
