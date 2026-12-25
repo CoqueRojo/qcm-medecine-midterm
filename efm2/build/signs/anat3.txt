@@ -1,0 +1,987 @@
+# ANATOMY 3 · "Key signs" (format: see build.js). A structure is recognised by what only it does, or by the sign of its lesion.
+
+## anat3-neuro-N1
+= Encephalon
+! everything inside the skull: hemispheres, brainstem and cerebellum
+x The cerebrum is only its largest part
+? a3005 a3006
+= Central nervous system
+~ Encephalon
+! brain + SPINAL CORD
+x The cranial and spinal nerves are PNS
+? a3002 a3003 a3006
+= Oligodendrocyte
+! makes the myelin of the CNS
+x Schwann cell: the myelin of the PNS
+= Schwann cell
+! makes the myelin of the PNS
+x Oligodendrocyte: the myelin of the CNS
+= Meninges
+! 3 layers, from outside in: DURA, ARACHNOID, PIA
+x Periosteum: not one of them
+? a3004
+*
+= Anencephaly
+! the FRONT end of the neural tube did not close
+x Spina bifida: the back end
+? a3000
+= Spina bifida
+! the BACK end of the neural tube did not close
+x Anencephaly: the front end
+? a3000
+= Basal (ventral) plate
+! gives the MOTOR neurons
+x Alar (dorsal) plate: the sensory neurons
+? a3001
+= Alar (dorsal) plate
+! gives the SENSORY neurons
+x Basal (ventral) plate: the motor neurons
+? a3001
+
+## anat3-neuro-N2a
+= Central sulcus (Rolando)
+! between the FRONTAL and the PARIETAL lobes
+x Lateral sulcus: above the temporal lobe
+? a3007 a3s6 a3s7
+= Lateral sulcus (Sylvius)
+! TEMPORAL below, frontal + parietal above; the insula is at its bottom
+x Central sulcus: frontal | parietal
+? a3008 a3009
+= Precentral gyrus
+! primary MOTOR cortex, in the frontal lobe
+x Postcentral gyrus: sensory, parietal
+? a3010
+= Postcentral gyrus
+! primary SENSORY cortex, in the parietal lobe
+x Precentral gyrus: motor, frontal
+? a3011 a3010
+= Falx cerebri
+! VERTICAL dura, between the 2 hemispheres
+x Tentorium: horizontal
+? a3012
+= Tentorium cerebelli
+! HORIZONTAL dura, cerebrum above, cerebellum below; its notch is the foramen of Pacchioni
+x Falx: vertical
+? a3013 a3014
+= Broca aphasia
+! understands, but CANNOT EXPRESS: left frontal lobe
+x Wernicke: speaks, but does not understand
+= Wernicke aphasia
+! speaks, but does NOT UNDERSTAND: left temporal lobe
+x Broca: understands, but cannot speak
+= Stroke on the right side
+! weakness of the LEFT arm and leg
+x Aphasia: usually a stroke on the left
+? a3015
+
+## anat3-neuro-N2b
+= Splenium
+! the thick BACK end of the corpus callosum
+x Genu: the front bend
+? a3018
+= Genu
+! the FRONT bend of the corpus callosum
+x Splenium: the back end
+? a3018
+= Corpus callosum
+~ Splenium; Genu
+! the biggest bridge between the 2 hemispheres: about 200 million fibres
+x Vermis: joins the 2 halves of the CEREBELLUM
+? a3017
+= Fornix
+! hippocampus → MAMMILLARY BODIES: memory
+x Corpus callosum: joins the 2 hemispheres
+? a3019 a3020
+= Septum pellucidum
+! thin wall BETWEEN the fornix and the corpus callosum
+x It is the medial wall of the lateral ventricle, the caudate is the lateral one
+? a3021
+= Internal capsule
+! between thalamus + caudate and the lentiform nucleus: a small lesion paralyses HALF the body, equally
+x Cortex: face, arm and leg are not equally weak
+= External capsule
+! between the lentiform nucleus and the CLAUSTRUM
+x Extreme capsule: between the claustrum and the insula
+= Commissure
+~ Corpus callosum; Fornix; Splenium; Genu
+! WHITE matter only: axons, no cell bodies
+x The cortex (pallium) and the basal ganglia are grey
+? a3023
+
+## anat3-neuro-N2c
+= Striatum
+! CAUDATE + PUTAMEN
+x Lentiform nucleus: putamen + pallidum
+? a3037
+= Lentiform nucleus
+! PUTAMEN + PALLIDUM
+x Striatum: caudate + putamen
+? a3037
+= Caudate nucleus
+~ Striatum
+! a long C along the lateral ventricle; its HEAD is the lateral wall
+x Septum pellucidum: the medial wall
+? a3033
+= Putamen
+~ Striatum; Lentiform nucleus
+! the MOST LATERAL of the basal ganglia
+x Globus pallidus: medial, in 2 parts
+= Globus pallidus
+~ Lentiform nucleus
+! pale, medial, cut in TWO by the medial medullary lamina
+x Putamen: lateral, one part
+? a3035
+= Subthalamic nucleus
+! target of the DEEP BRAIN STIMULATION in Parkinson
+x Substantia nigra: makes the dopamine
+? a3027 a3032 a3039
+= Substantia nigra
+! makes DOPAMINE; it is in the MIDBRAIN
+x Subthalamic nucleus: in the diencephalon
+? a3027 a3034 a3036
+= Parkinson disease
+~ Substantia nigra; Subthalamic nucleus
+! no more DOPAMINE: stiff, slow, trembling
+- old age, falls
+x Thalamus: never one of the basal ganglia
+? a3028 a3032
+
+## anat3-neuro-N3
+= Thalamus
+~ Pulvinar; Lateral geniculate body; Medial geniculate body
+! relay of EVERY sense except SMELL; lateral wall of the 3rd ventricle
+x Hypothalamus: the floor of the 3rd ventricle
+? a3048 a3067 a3042 a3052
+= Hypothalamus
+! HOMEOSTASIS: hunger, thirst, temperature; holds the pituitary
+x Thalamus: relay of the senses
+? a3040 a3041 a3068 a3057
+= Pineal gland
+~ Epithalamus
+! MELATONIN in the dark; on the back wall of the 3rd ventricle
+x Pituitary: hangs from the hypothalamus
+? a3044 a3045 a3049 a3066 a3061
+= Epithalamus
+! habenula + PINEAL gland
+x Subthalamus: brake on movement
+? a3049 a3060 a3066
+= Pulvinar
+! the BACK end of the thalamus
+x It is not the relay of hearing
+? a3043 a3056
+= Lateral geniculate body
+! relay of VISION: retina → occipital cortex
+x Medial geniculate: hearing
+? a3043
+= Medial geniculate body
+! relay of HEARING: inferior colliculus → temporal cortex
+x Lateral geniculate: vision
+= Hemiballismus
+! one limb FLINGS wildly: lesion of the subthalamic nucleus
+x Parkinson: stiff and slow
+? a3047 a3069
+
+## anat3-neuro-N4
+= Midbrain
+~ Oculomotor nerve (III); Trochlear nerve (IV)
+! the SMALLEST level: aqueduct, 4 colliculi, nerves III and IV
+x Pons: the largest level
+? a3074 a3075 a3110
+= Pons
+! the LARGEST level, joined to the cerebellum by the MIDDLE peduncles; nerve V leaves here
+x Medulla: pyramids and olives
+? a3073 a3077 a3103 a3107
+= Medulla
+! PYRAMIDS, olives, and the centres of BREATHING and heart
+x Pons: basilar groove
+? a3078 a3081 a3109 a3112
+= Trochlear nerve (IV)
+! the ONLY nerve that leaves from the BACK of the brainstem
+x III: leaves in front, between the peduncles
+? a3075 a3107 a3111
+= Oculomotor nerve (III)
+! leaves in FRONT, between the two cerebral peduncles
+x IV: leaves behind
+? a3074 a3082
+= Hypoglossal nerve (XII)
+! leaves between the PYRAMID and the OLIVE
+x IX, X, XI: behind the olive
+? a3091 a3103
+= Vagus nerve (X)
+! leaves BEHIND the olive, then through the JUGULAR foramen
+x Foramen ovale: V3
+? a3079
+= Olfactory (I) and optic (II) nerves
+! the only two WITHOUT a nucleus in the brainstem
+x The other 10 have one
+? a3080 a3104
+= Floor of the 4th ventricle
+! RHOMBOID fossa: facial colliculus + stria medullaris
+x Colliculi of the midbrain: at the back of the midbrain
+? a3076 a3095
+= Superior colliculi
+! at the back of the midbrain, for VISION
+x Inferior colliculi: hearing
+? a3107
+= Alternating syndrome
+! a cranial nerve palsy on ONE side + hemiplegia on the OTHER side
+- weakness of an arm and a leg
+x Stroke of the cortex: everything on the same side
+? a3093
+
+## anat3-neuro-N5
+= Vermis
+! joins the 2 hemispheres of the CEREBELLUM: trunk and posture
+x Corpus callosum: joins the CEREBRAL hemispheres
+? a3118 a3130
+= Middle cerebellar peduncle
+! the LARGEST, to the PONS
+x Superior: midbrain. Inferior: medulla
+? a3132 a3077 a3107
+= Superior cerebellar peduncle
+! to the MIDBRAIN: mainly the way OUT
+x Middle: pons, the way in
+? a3124
+= Primary fissure
+! between the ANTERIOR and the POSTERIOR lobes
+x Posterolateral: cuts off the flocculonodular lobe
+? a3131
+= Flocculonodular lobe (vestibulocerebellum)
+! the OLDEST part: BALANCE and eye movements
+x Lateral hemispheres: plan skilled movement
+? a3135 a3121 a3127
+= Dentate nucleus
+! the most LATERAL of the deep nuclei
+x Fastigial: the most medial
+? a3134
+= Purkinje cell
+! the ONLY output of the cerebellar cortex
+x Granule cell: stays inside the cortex
+? a3133
+= Lesion of the right cerebellum
+! clumsy RIGHT hand: signs on the SAME side
+- unsteady walk
+x Motor cortex: signs on the opposite side
+? a3136
+= Tonsils pushed down (herniation)
+! they go through the foramen magnum and crush the MEDULLA
+= Metencephalon
+! gives the PONS and the CEREBELLUM
+x Myelencephalon: the medulla
+? a3113 a3119
+
+## anat3-neuro-N6
+= End of the cord in the adult
+! at the L1/L2 disc
+x Birth: L3. Fetus of 6 months: S1
+? a3138 a3151
+= End of the cord at birth
+! at L3
+x Adult: L1/L2
+= Conus medullaris
+! the pointed TIP of the cord
+x Filum terminale: the thread below it
+? a3144 a3139
+= Filum terminale
+! the THREAD that ties the cord to the coccyx
+x Cauda equina: nerve roots
+? a3146
+= Cauda equina
+! a bundle of long ROOTS, below the end of the cord
+x Filum terminale: one thin thread
+= Epidural space
+! FAT + VEINS, outside the dura
+x Subarachnoid space: CSF
+? a3155
+= Subarachnoid space
+! CSF, between the arachnoid and the pia
+x Epidural space: fat and veins
+? a3142
+= Denticulate ligament
+! ties the PIA to the DURA, on the sides of the cord
+x Filum terminale: ties the tip to the coccyx
+? a3140
+= Grey matter of the cord
+! a BUTTERFLY in the CENTRE
+x In the brain, it is the opposite: grey outside
+? a3147 a3153
+= The two enlargements
+! CERVICAL for the arms, LUMBAR for the legs
+x "One enlargement" is false
+? a3137 a3141 a3139
+
+## anat3-neuro-N7
+= Foramen of Monro
+! lateral ventricle → 3rd ventricle
+x Aqueduct: 3rd → 4th
+? a3156
+= Aqueduct of Sylvius
+! 3rd → 4th ventricle, in the midbrain; NO choroid plexus, blocked most often
+x Monro: lateral → 3rd
+? a3159 a3110
+= Magendie and Luschka
+! 4th ventricle → SUBARACHNOID space
+x Monro and the aqueduct: between ventricles
+? a3158
+= Choroid plexus
+! MAKES the CSF
+x Arachnoid granulations: absorb it
+? a3160
+= Arachnoid granulations
+! ABSORB the CSF, into the superior sagittal sinus
+x Choroid plexus: makes it
+? a3160
+= Third ventricle
+! a slit BETWEEN the 2 thalami
+x Fourth: between the brainstem and the cerebellum
+? a3157 a3048
+= Non-communicating hydrocephalus
+! the flow is BLOCKED, often at the aqueduct
+- headache, big ventricles
+x Communicating: poor absorption or too much CSF
+= Lumbar puncture
+! L3-L4 or L4-L5, BELOW the end of the cord
+x The cord stops at L1/L2
+
+## anat3-neuro-N9
+= Anterior cerebral artery (ACA)
+! stroke: weak LEG and foot (inner face of the hemisphere)
+x MCA: face, arm, speech
+= Middle cerebral artery (MCA)
+! stroke: weak FACE + ARM; on the left side, APHASIA
+x ACA: the leg
+? a3165
+= Posterior cerebral artery (PCA)
+! stroke: loss of VISION (occipital lobe)
+x MCA: face, arm, speech
+= Circle of Willis
+~ Anterior cerebral artery (ACA); Posterior cerebral artery (PCA)
+! AComm, PComm, ACA, PCA and internal carotid; 90 % of the ANEURYSMS
+x Not in it: basilar, callosomarginal, external carotid
+? a3162 a3163
+= Vertebrobasilar system
+~ Posterior cerebral artery (PCA)
+! feeds the CEREBELLUM and the brainstem
+x Internal carotid: most of the hemispheres
+? a3164 a3161
+= Arteries of the brain
+! 2 INTERNAL carotids + 2 VERTEBRALS
+x External carotid: the face, not the brain
+? a3161
+*
+= Anterior spinal artery
+! ONE: the FRONT 2/3 of the cord
+x Posterior spinal arteries: two, the back 1/3
+= Artery of Adamkiewicz
+! the LARGEST of the radicular vessels that feed the cord
+x Anterior spinal artery: a long median artery
+
+## anat3-neuro-N10a
+= Upper motor neuron lesion
+! everything goes UP: SPASTIC, brisk reflexes, BABINSKI
+- weakness
+x Lower: flaccid, wasted, fasciculations
+= Lower motor neuron lesion
+! FLACCID, WASTED, FASCICULATIONS, weak reflexes
+- weakness
+x Upper: spastic, Babinski
+= Central facial palsy
+! the FOREHEAD still moves
+- mouth pulled to one side
+x Peripheral: the whole half-face is dead
+= Peripheral facial palsy
+! the WHOLE half-face, forehead too
+- mouth pulled to one side
+x Central: the forehead is spared
+= Pyramidal tract
+~ Betz cells; Pyramidal decussation
+! VOLUNTARY movement, 2 neurons, fast
+x Extrapyramidal: automatic, many synapses
+? a3166 a3024 a3026
+= Betz cells
+! GIANT neurons of layer V, area 4: the START of the motor tract
+x The lower motor neuron: in the anterior horn
+= Pyramidal decussation
+! 90 % of the fibres CROSS at the bottom of the medulla
+x Above it: the opposite side is weak. Below: the same side
+? a3109 a3025
+= Genu of the internal capsule
+! corticoBULBAR fibres: head and neck
+x Posterior limb: corticospinal fibres
+
+## anat3-neuro-N10b
+= Parkinson disease
+! DOPAMINE is low: rigid, trembles, SLOW, small steps
+- old age, falls
+x Cerebellum: clumsy, not rigid
+= Brown-Séquard syndrome
+! HALF the cord: weakness and fine touch on the SAME side, PAIN on the OTHER side
+- weak leg
+x Alternating syndrome: the lesion is in the brainstem
+= Weber syndrome
+! nerve III + hemiparesis on the other side: MIDBRAIN
+- weak arm and leg
+x Millard-Gubler: VII, pons
+= Millard-Gubler syndrome
+! nerve VII + hemiparesis on the other side: PONS
+- weak arm and leg
+x Weber: III, midbrain
+= Tetraplegia
+! the 4 LIMBS: CERVICAL cord
+x Paraplegia: the legs only, thoracic or lumbar cord
+= Paraplegia
+! the LEGS only: THORACIC or lumbar cord
+x Tetraplegia: cervical cord
+= Rubrospinal and tectospinal tracts
+! the only two of the extrapyramidal system that CROSS; both start in the midbrain
+x Vestibulo-, reticulo- and olivospinal: same side
+= Vestibulospinal tract
+! BALANCE, same side: anti-gravity muscles
+x Rubrospinal: crosses
+
+## anat3-neuro-N11
+= Dorsal column, medial lemniscus
+~ Spinocerebellar tract; Lesion of the dorsal columns; Nuclei of Goll and Burdach
+! FINE touch, VIBRATION, position; crosses in the MEDULLA
+x Spinothalamic: pain, crosses in the cord
+? a3168 a3169 a3174 a3154
+= Spinothalamic tract
+~ Lesion of the spinothalamic tract; Syringomyelia
+! PAIN and TEMPERATURE; crosses AT ONCE in the cord
+x Medial lemniscus: fine touch
+? a3167 a3170 a3173 a3174
+= Spinocerebellar tract
+! UNCONSCIOUS position sense, to the cerebellum of the SAME side
+x Dorsal columns: conscious position sense
+? a3171 a3174 a3101
+= Nuclei of Goll and Burdach
+! 2nd neuron of the dorsal columns, in the MEDULLA
+x VPL: the 3rd neuron, in the thalamus
+? a3168 a3172
+= VPL nucleus
+! 3rd neuron of EVERY conscious pathway, in the thalamus
+x Pulvinar: not the relay of touch
+? a3168
+= Lesion of the dorsal columns
+! fine touch lost on the SAME side
+x Spinothalamic: pain lost on the opposite side
+= Lesion of the spinothalamic tract
+! pain lost on the OPPOSITE side
+x Dorsal columns: the same side
+? a3174
+= Syringomyelia
+! a cavity in the CENTRE of the cord: pain lost on BOTH sides, fine touch kept
+x Brown-Séquard: half of the cord
+
+## anat3-neuro-N12
+= Lesion of the optic chiasm
+! BITEMPORAL hemianopia: both outer fields are lost (pituitary tumour)
+x After the chiasm: the same half in both eyes
+? a3313
+= Oculomotor nerve (III)
+! moves most of the eye, lifts the EYELID, narrows the PUPIL
+x VII: closes the eye
+= Trochlear nerve (IV)
+! only the SUPERIOR OBLIQUE
+x VI: lateral rectus
+= Abducens nerve (VI)
+! only the LATERAL RECTUS
+x IV: superior oblique
+= Mandibular nerve (V3)
+! foramen OVALE; the chewing muscles
+x V2: foramen rotundum. V1: superior orbital fissure
+= Facial nerve (VII)
+! leaves by the STYLOMASTOID foramen, 5 branches in the parotid
+x V: the sensation of the face
+= Phrenic nerve
+! C3 to C5: the DIAPHRAGM
+x Vagus: heart, lungs, gut
+= Sciatic nerve
+! the LARGEST nerve of the body, from the sacral plexus
+x Femoral: from the lumbar plexus
+= Sympathetic system
+! T1 to L2, fight or flight, NORADRENALINE at the organ
+x Parasympathetic: III, VII, IX, X and S2-S4, ACh
+= Parasympathetic system
+! III, VII, IX, X + S2 to S4: rest and digest, ACh
+x Sympathetic: T1-L2, noradrenaline
+
+## anat3-ent-E1
+= Thyroid gland
+! ONE organ, in the midline, below the hyoid, ENDOCRINE
+x "Paired", "exocrine", "suprahyoid": all false
+? a3183 a3184 a3237 a3238
+= Parathyroid glands
+~ Tetany after thyroid surgery
+! on the BACK of the lobes: they RAISE the calcium
+x C cells: calcitonin LOWERS the calcium
+? a3187 a3188
+= Recurrent laryngeal nerve
+~ Recurrent nerve cut
+! in the groove between TRACHEA and OESOPHAGUS: the VOICE
+x A branch of X, never of IX
+? a3188 a3189 a3190
+= Left recurrent nerve
+~ Recurrent laryngeal nerve; Recurrent nerve cut
+! turns below the AORTIC ARCH, in the chest
+x Right: turns at the subclavian artery
+? a3189 a3190 a3187
+= Superior thyroid artery
+! FIRST branch of the EXTERNAL carotid
+x Inferior thyroid artery: from the thyrocervical trunk (subclavian)
+? a3191
+= Inferior thyroid veins
+! follow NO artery
+x Superior pedicle: the only true pedicle, artery + vein
+? a3191
+= Ligament of Berry
+! ties the gland to the TRACHEA: it RISES when you swallow
+x Thyroid space: where the surgeon frees the gland
+? a3186
+= Tetany after thyroid surgery
+! the PARATHYROIDS were removed: calcium falls
+x Hoarse voice: the recurrent nerve
+? a3188
+= Recurrent nerve cut
+! DYSPHONIA after thyroid surgery
+x Tetany: the parathyroids
+? a3188
+= Thyroglossal cyst
+! what is left of the tube from the TONGUE, in the midline
+x Pyramidal lobe: an extra lobe that rises from the isthmus
+
+## anat3-ent-E2
+= Outer third of the ear canal
+! CARTILAGE, thick skin, HAIRS and WAX glands
+x Inner two-thirds: bone, bare
+? a3193
+= Inner two-thirds of the ear canal
+! BONE, thin skin, NO hair, NO gland
+x Outer third: cartilage, wax
+? a3193
+= Isthmus of the ear canal
+! the NARROWING on the way to the eardrum
+x Not a joint, not a membrane
+? a3193
+= Lobule of the auricle
+! only SKIN: no cartilage
+x Helix, antihelix, tragus, antitragus: cartilage
+= Ramsay Hunt syndrome
+! BLISTERS in the concha + FACIAL PALSY
+x Simple facial palsy: no blisters
+= Otoscopy in an adult
+! pull the auricle UP, BACK and OUT
+x To straighten the canal
+*
+
+## anat3-ent-E3
+= Roof of the tympanic cavity (tegmen)
+! the MIDDLE CRANIAL FOSSA: brain and meninges
+x Floor: the jugular bulb
+? a3197 a3242
+= Floor of the tympanic cavity
+! the JUGULAR bulb
+x The tube opens in the front wall, not here
+? a3195 a3197
+= Front wall of the tympanic cavity
+! CAROTID + the opening of the EUSTACHIAN TUBE
+x Back wall: the mastoid
+? a3195 a3197 a3243
+= Back wall of the tympanic cavity
+! the MASTOID (aditus ad antrum)
+x Medial wall: the inner ear
+? a3195 a3242
+= Medial wall of the tympanic cavity
+! the INNER EAR: promontory, OVAL and round windows
+x "Mastoid wall" is false: that is the back wall
+? a3195 a3196
+= Lateral wall of the tympanic cavity
+! the EARDRUM
+x Medial wall: the inner ear
+? a3242 a3243
+= Pars flaccida
+! small UPPER part of the eardrum, NO fibrous layer
+x Pars tensa: lower, 3 layers
+? a3199
+= Pars tensa
+! large LOWER part of the eardrum, 3 LAYERS
+x Pars flaccida: no fibrous layer
+? a3198 a3199
+= Joints of the ossicles
+! only TWO: incudo-malleolar and incudo-stapedial
+x "Malleo-stapedial" does not exist
+? a3200 a3201 a3old1
+*
+= Stapes
+! its footplate fits in the OVAL window
+x Malleus: its handle is in the eardrum
+? a3201
+= Auditory (Eustachian) tube
+! OSTEO-cartilaginous tube that opens at each SWALLOW: it equals the pressure
+x "Fibro-cartilaginous" is false
+? a3202 a3244
+
+## anat3-ent-E4
+= Endolymph
+! INSIDE the membranous labyrinth
+x Perilymph: between it and the bone
+? a3204 a3205
+= Perilymph
+! BETWEEN the bone and the membranous labyrinth
+x Endolymph: inside. There is no CSF and no air
+? a3204
+= Organ of Corti
+~ Cochlea
+! HEARING, in the cochlear duct
+x Maculae and crests: balance
+? a3207
+= Maculae
+~ Utricle and saccule
+! GRAVITY and straight lines: static balance
+x Ampullary crests: rotation
+? a3205
+= Ampullary crests
+~ Semicircular ducts
+! ROTATION of the head: kinetic balance
+x Maculae: gravity
+? a3206
+= Cochlea
+~ Organ of Corti
+! the SNAIL, in FRONT: hearing
+x Semicircular canals: behind, balance
+? a3207
+= Semicircular ducts
+~ Ampullary crests; Maculae; Utricle and saccule
+! 3 hoops, BEHIND, that open into the UTRICLE
+x "Open into the saccule" is false
+? a3206
+= Utricle and saccule
+~ Maculae; Semicircular ducts
+! two MEMBRANOUS sacs in the vestibule: balance
+x They are not bony, and not for hearing
+? a3205
+= Lesion of the inner ear
+~ Organ of Corti; Cochlea
+! DEAFNESS + VERTIGO
+
+## anat3-ent-E5
+= Cricoid cartilage
+! the only COMPLETE RING, at C6: a signet ring
+x Thyroid: a shield, open behind
+? a3218 a3219
+= Thyroid cartilage
+! a SHIELD, open at the BACK: the Adam's apple
+x Cricoid: a full ring
+? a3218 a3219
+= Epiglottis
+! a LEAF in the angle of the thyroid cartilage: it closes the airway in swallowing
+x It does not sit on the cricoid
+? a3250 a3231
+= Arytenoid cartilages
+~ Crico-arytenoid joint; Vocal process
+! two small PYRAMIDS on the CRICOID: they pull the vocal cords
+x They never touch the thyroid cartilage
+? a3220 a3221
+= Vocal process
+! FRONT of the arytenoid: the ligament of the voice
+x Muscular process: on the side, for the muscles
+? a3220
+= Crico-arytenoid joint
+! OPENS and CLOSES the glottis: the most important one
+x Crico-thyroid joint: tension of the cords
+? a3221 a3222
+= Crico-thyroid joint
+! TENSION of the vocal cords
+x Crico-arytenoid joint: opens and closes
+? a3222 a3223
+= Hyoid bone
+! holds the larynx, but is NOT a part of it
+x The 9 cartilages are the larynx
+? a3219
+= Larynx
+~ Hyoid bone
+! C4 to C6, then the TRACHEA: voice, breathing, swallowing
+x "C1 to C6" and "digestion" are false
+? a3214 a3215 a3216
+
+## anat3-ent-E6
+= Posterior crico-arytenoid muscle
+! the ONLY one that OPENS the glottis
+x All the others close or tense
+? a3225 a3224
+= Cricothyroid muscle
+! TENSES the cords: high voice; the ONLY one on the EXTERNAL laryngeal nerve
+x It does not close the glottis
+? a3224 a3225
+= Inter-arytenoid muscle
+! CLOSES the glottis
+x Posterior crico-arytenoid: opens it
+? a3225
+= Recurrent laryngeal nerve
+~ Both recurrent nerves paralysed
+! ALL the intrinsic muscles except ONE + sensation BELOW the cords
+x Cricothyroid: external laryngeal nerve
+? a3224 a3189
+= Internal laryngeal nerve
+! SENSATION ABOVE the cords
+x Recurrent nerve: below the cords
+= Both recurrent nerves paralysed
+! nothing OPENS the glottis any more: the patient can SUFFOCATE
+- hoarse voice
+x One side only: the voice changes
+= Infraglottis of a child
+! NARROW: a swelling blocks the breathing very FAST
+x Adult: more space
+
+## anat3-ent-E7
+= Nasopharynx
+~ Pharyngeal tonsil (adenoids)
+! ADENOIDS + the opening of the AUDITORY TUBE
+x Palatine tonsils: in the oropharynx
+? a3232
+= Oropharynx
+! PALATINE and LINGUAL tonsils
+x Adenoids: in the nasopharynx
+= Laryngopharynx
+~ Piriform fossa
+! PIRIFORM FOSSAE, on each side of the laryngeal inlet
+x Nasopharynx: adenoids
+= Pharyngeal tonsil (adenoids)
+! in the ROOF and back wall of the nasopharynx
+x Palatine tonsil: in the oropharynx
+? a3232
+= Piriform fossa
+! where a swallowed FOREIGN BODY gets stuck
+x Palatine tonsil: in the oropharynx
+= Constrictor muscles
+! 3 RINGS that squeeze the food down: the back wall
+x Longitudinal muscles: they lift
+? a3230
+= Stylopharyngeus
+! the only muscle of the pharynx on nerve IX
+x All the others: X
+= Tensor veli palatini
+! the only muscle of the soft palate on V3
+x All the others: X
+= Stage 1 of swallowing
+! the only VOLUNTARY one: the tongue pushes the food back
+x Stages 2 and 3: involuntary
+
+## anat3-ent-E8
+= Superior meatus
+! POSTERIOR ethmoid cells + sphenoid sinus
+x Anterior ethmoid: middle meatus
+= Middle meatus
+! MAXILLARY + FRONTAL sinuses + ANTERIOR ethmoid cells
+x Posterior ethmoid: superior meatus
+= Inferior meatus
+! the NASOLACRIMAL duct: the nose runs when you cry
+x No sinus opens here
+= Inferior concha
+! a bone of its OWN
+x Superior and middle conchae: parts of the ethmoid
+= Little's area
+! usual place of a NOSEBLEED: the front of the SEPTUM
+x Branches of both carotids meet here
+= Nasal septum
+! perpendicular plate of the ETHMOID + VOMER + septal cartilage
+x The palatine bone is in the floor, not here
+= Olfactory nerve (I)
+! SMELL
+x V: the sensation of the nose
+
+## anat3-mx-F4
+= Maxillary sinus
+! the LARGEST; roof = floor of the orbit, floor = the TEETH
+- facial pain, blocked nose
+x It opens in the middle meatus
+= Sphenoidal sinus
+! PITUITARY above, internal CAROTID on each side
+x It opens in the spheno-ethmoidal recess
+= Spheno-ethmoidal recess
+! ABOVE the superior concha: only the SPHENOID sinus
+x Superior meatus: posterior ethmoid cells
+= Superior meatus
+! only the POSTERIOR ethmoid cells
+x Middle meatus: anterior and middle ethmoid
+= Middle meatus
+! FRONTAL, MAXILLARY and ANTERIOR ethmoid: most of the sinuses
+x It lies between the middle and inferior conchae
+= Inferior meatus
+! the TEARS (nasolacrimal duct), no sinus
+x Middle meatus: most of the sinuses
+= Ethmoid bulla
+! the MIDDLE cells that bulge into the middle meatus
+x Posterior cells: superior meatus
+
+## anat3-mx-F5a
+= Lingual nerve (V3)
+! TOUCH in the anterior 2/3 of the tongue
+x Taste there: chorda tympani (VII)
+= Chorda tympani (VII)
+! TASTE in the anterior 2/3 of the tongue
+x Touch there: lingual nerve (V3)
+= Glossopharyngeal nerve (IX)
+! touch AND taste in the POSTERIOR 1/3
+x Anterior 2/3: two different nerves
+= Hypoglossal nerve (XII)
+! MOVES the tongue
+x Except the palatoglossus: X
+= Palatoglossus
+! the only muscle of the tongue on nerve X
+x All the others: XII
+= Genioglossus
+! STICKS the tongue OUT
+x Styloglossus and hyoglossus: pull it back
+= Sulcus terminalis
+! the V between the anterior 2/3 and the posterior 1/3
+x Median septum: between right and left
+= Parotid papilla
+! opposite the UPPER 2nd MOLAR
+x Wharton duct: under the tongue
+= Mylohyoid
+! the FLOOR of the mouth
+x Buccinator: the cheek
+
+## anat3-mx-F5b
+= Parotid gland
+! the LARGEST, purely SEROUS; nerve IX, otic ganglion
+x Submandibular: mixed, nerve VII
+= Submandibular gland
+! MIXED, mostly SEROUS; nerve VII
+x Sublingual: mostly mucous
+= Sublingual gland
+! the SMALLEST, mostly MUCOUS
+x Submandibular: mostly serous
+= Stensen duct
+~ Parotid gland; Parotid papilla
+! crosses the masseter, opens opposite the UPPER 2nd MOLAR
+x Wharton duct: beside the frenum
+= Wharton duct
+~ Submandibular gland
+! opens UNDER the tongue, beside the frenum
+x Stensen duct: at the upper 2nd molar
+= Tensor veli palatini
+! the only muscle of the soft palate on V3
+x The other 4: X
+= Hard palate
+! maxilla in front + PALATINE bones behind
+x Soft palate: muscle, no bone
+= Otic ganglion
+~ Parotid gland
+! relay of IX for the PAROTID
+x Submandibular ganglion: relay of VII
+
+## anat3-mx-O4
+= Abducens palsy (VI)
+! the eye is turned IN and cannot go OUT
+- double vision
+x III palsy: down and out
+? a3312 a3315 a3316
+= Oculomotor palsy (III)
+! eye DOWN and OUT + PTOSIS + LARGE pupil
+- double vision
+x VI palsy: eye in, no ptosis
+? a3314
+= Trochlear palsy (IV)
+! double vision when looking DOWN
+- double vision
+x VI palsy: double vision when looking to the side
+? a3319 a3323
+= Superior oblique
+~ Trochlear palsy (IV)
+! turns the eye DOWN and OUT, with INtorsion
+x Inferior oblique: up and out, extorsion
+? a3319 a3325
+= Inferior oblique
+! turns the eye UP and OUT, with EXtorsion
+x Superior oblique: down and out
+? a3321 a3325
+= Lateral rectus
+~ Abducens palsy (VI)
+! turns the eye OUT; nerve VI
+x Medial rectus: in, nerve III
+? a3312 a3316
+= Medial rectus
+! turns the eye IN; both of them in CONVERGENCE
+x Lateral rectus: out
+? a3322 a3324
+= Inferior rectus
+! DOWN and IN, with extorsion; nerve III
+x Superior oblique: down and OUT, nerve IV
+? a3318
+= Lesion of the optic chiasm
+! both TEMPORAL fields are lost: pituitary tumour
+x Optic tract: the opposite half of both fields
+? a3313
+= Lesion of the optic nerve
+! ONE eye is blind
+x Chiasm: both temporal fields
+? a3313
+= Lesion of the optic tract
+! the OPPOSITE HALF of both fields is lost
+x Chiasm: both temporal fields
+? a3313
+
+## anat3-mx-O5
+= Consensual reflex
+~ Edinger-Westphal nuclei
+! light in ONE eye, the OTHER pupil closes too
+x Direct reflex: the pupil of the lit eye
+? a3326 a3328
+= Edinger-Westphal nuclei
+~ Light reflex
+! BOTH receive the pretectal fibres: so both pupils close
+x Lateral geniculate: vision, not the reflex
+? a3326
+= Light reflex
+~ Consensual reflex; Near response
+! II in, III out; it does NOT go through the cortex
+x Near response: goes through the cortex
+? a3326 a3328
+= Corneal reflex
+! V1 in, VII out: both eyes BLINK
+x Light reflex: II in, III out
+= Near response
+! lens THICKER + pupils SMALL + eyes turn IN
+x Light reflex: only the pupils
+? a3324
+= The pupil of one eye never closes
+! light in either eye, it stays LARGE: nerve III of THIS eye is broken
+x Nerve II: the pupil still closes when the other eye is lit
+? a3328
+= Lesion of the left IV nucleus
+! the RIGHT superior oblique is weak: this nerve CROSSES
+x VI: the same side
+
+## anat3-mx-O6
+= Blowout fracture
+! a FIST or a ball: the FLOOR of the orbit breaks, eye muscle stuck in the maxillary sinus
+- black eye, double vision
+x Lateral wall: the strongest, breaks last
+= Ptosis
+~ Oculomotor palsy (III)
+! the lid DROOPS: nerve III
+x VII palsy: the eye cannot CLOSE
+? a3329
+= Facial palsy (VII) and the eye
+! the eye CANNOT CLOSE, so it is DRY
+x III palsy: the lid droops
+? a3329
+= Glaucoma
+! HIGH pressure IN THE EYE damages the optic nerve
+x Papilloedema: high pressure in the SKULL
+= Papilloedema
+! swollen optic disc: high pressure INSIDE THE SKULL
+- headache
+x Glaucoma: high pressure in the eye
+= Central retinal artery
+! the ONLY supply of the inner RETINA, inside the optic nerve
+x Ophthalmic artery: it comes from it
+= Ophthalmic artery
+~ Central retinal artery
+! FIRST branch of the INTERNAL carotid, through the optic canal
+x Maxillary artery: from the external carotid
+= Superior ophthalmic vein
+! from the orbit to the CAVERNOUS SINUS: the way of an infection to the brain
+x Ophthalmic artery: optic canal

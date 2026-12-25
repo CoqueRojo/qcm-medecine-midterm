@@ -12,20 +12,15 @@ const DATA = ctx.EFM2.m, errs = [], bad = m => errs.push(m);
 const plain = s => String(s).replace(/<\/?[a-z][^>]*>/gi, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const cap = s => /^(pH|mRNA|tRNA)/.test(s) ? s : s[0].toUpperCase() + s.slice(1);
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-/* Whose question is it? SAM (25 Dec 2026): only the questions we are SURE the professor wrote.
-   3 = sure: the professor's name is on the paper, or the question is in the professor's own slides (papers: build/traps/<module>.txt, @papers).
-   2 = SOFT: a real exam of this course that the students copied without a name, but that repeats the slides of today's professor.
-   1 = another paper: former professor, or NONAME (we do not know who wrote it). 0 = mock exams and student sheets: refused. */
-const PAPERS = {}, SOFT = { sem1: ['Final 2025', 'Midterm 2025'] }, NONAME = { 'anat3-ent': ['Exam', 'Resit', 'Midterm'] };
-for (const m of MODS) { let subs = []; for (const l of read(`build/traps/${m}.txt`).split('\n')) { let x; if (x = /^@part (\w+)/.exec(l)) subs = [x[1]]; else if (x = /^@subs (.+)/.exec(l)) subs = x[1].split(' '); else if (x = /^@papers (.+)/.exec(l)) subs.forEach(s => PAPERS[m + '-' + s] = x[1].split('|')); } }
-const level = q => {
-  const k = `${q.mod}-${q.sub}`, src = q.src.filter(s => !/^Mock|training sheet/i.test(s)); if (!src.length || !/^(exam|class|bank)$/.test(q.cat)) return 0;
-  const from = l => s => (l || []).some(p => s.startsWith(p)), soft = from(SOFT[q.mod]), no = from(NONAME[k]), his = from(PAPERS[k]);
-  return src.some(s => his(s) && !soft(s) && !no(s)) ? 3 : src.some(soft) ? 2 : 1;
-};
+/* Whose question is it? SAM (25 Dec 2026): only the questions we are SURE the professor wrote. asked.txt says it, question by question:
+   3 = sure · 2 = a real recent exam of this course that carries no name · 1 = an older exam or a former professor · 0 = unproven, mock exam,
+   student sheet: the question is left out. */
+const LV = { sure: 3, recent: 2, older: 1, other: 1, unproven: 0 }, WHO = {};
+for (const l of read('build/signs/asked.txt').split('\n')) { const x = /^(\w+) (\w+): (.+)/.exec(l); if (x) for (const id of x[3].split(' ')) WHO[x[1] + ' ' + id] = LV[x[2]]; }
+const level = (mid, id, q) => { const v = WHO[mid + ' ' + id]; if (v === undefined) return q ? +(q.cat === 'exam') : v; return v === 1 && q && q.src.every(s => /^Mock|training sheet|bank/i.test(s)) ? 0 : v; };
 const sumText = key => { let o; const f = path.join(ROOT, 'sum', key + '.js'); if (!fs.existsSync(f)) return null; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { EFM2: { sum: x => { o = x; } } }); const w = x => x == null ? '' : typeof x === 'object' ? Object.values(x).map(w).join(' ') : String(x); return plain(w(o)).toLowerCase(); };
 const num = s => (s.replace(/(\d)[ \u202f](?=\d{3}\b)/g, '$1').match(/\d+(?:[.,]\d+)?/g) || []);
-const out = {}, IX = {}, st = {};
+const out = {}, IX = {}, st = {}; let left = 0;
 for (const mid of MODS) {
   const f = path.join(__dirname, mid + '.txt'); if (!fs.existsSync(f)) continue;
   const M = DATA[mid], Q = Object.fromEntries(M.q.map(q => [q.id, Object.assign(q, { mod: mid })])), D = out[mid] = {}, FIN = F.chapters(mid), rep = []; IX[mid] = {};
@@ -51,13 +46,13 @@ for (const mid of MODS) {
       // the line to learn must not give the name away in the quiz
       if (!x.z) for (const w of x.n.toLowerCase().match(/[a-z]{5,}/g) || []) if (new RegExp('\\b' + w + '\\b', 'i').test(x.k) && !/^(first|right|heart|nerve|syndrome|disease|early|cough|acute|chronic)$/.test(w)) bad(`${x.at} "${x.n}": the word "${w}" is in the line to learn`);
       for (const n of x.near || []) if (!names.has(n)) bad(`${x.at} "${x.n}": unknown neighbour "${n}"`);
-      let a = 0; x.q = (x.q || []).filter(id => { const q = Q[id]; if (!q) return bad(`${x.at} question ${id} does not exist`), false; const v = level(q); if (!v) return bad(`${x.at} ${id} is not a real question of a professor (${q.cat}: ${q.src.join('; ')})`), false; a = Math.max(a, v); return true; });
+      let a = 0; x.q = (x.q || []).filter(id => { const v = level(mid, id, Q[id]); if (v === undefined) return bad(`${x.at} question ${id} is not in asked.txt`), false; if (!v) left++; a = Math.max(a, v); return v; });
       if (a) x.a = a; 
       if (WORDS) { const miss = [...new Set((x.k + ' ' + (x.x || '')).toLowerCase().match(/[a-z]{5,}/g) || [])].filter(w => !x.txt.includes(w) && !x.txt.includes(w.slice(0, Math.max(4, w.length - 2)))); if (miss.length) rep.push(`${x.at} ${x.n}: ${miss.join(', ')}`); }
       st[mid + '-' + s] = st[mid + '-' + s] || [0, 0, 0, 0]; st[mid + '-' + s][0]++; if (x.a) st[mid + '-' + s][4 - x.a]++;
     }
-    (IX[mid][s] = IX[mid][s] || {})[c] = [l.length, l.filter(x => x.a > 1).length];
-    o[c] = l.map(x => { const y = { n: esc(x.n), k: cap(esc(x.k)) }; if (x.c) y.c = cap(esc(x.c)); if (x.x) y.x = cap(esc(x.x)); if (x.a) { y.a = x.a; y.q = x.q; } if (x.near) y.o = x.near.map(esc); if (x.z) y.z = 1; return y; });
+    (IX[mid][s] = IX[mid][s] || {})[c] = [l.length, l.filter(x => x.a).length];
+    o[c] = l.map(x => { const y = { n: esc(x.n), k: cap(esc(x.k)) }; if (x.c) y.c = cap(esc(x.c)); if (x.x) y.x = cap(esc(x.x)); if (x.a) { y.a = x.a; const have = x.q.filter(id => Q[id]); if (have.length) y.q = have; } if (x.near) y.o = x.near.map(esc); if (x.z) y.z = 1; return y; });
   }
   for (const c of FIN) { const s = (M.chapters.find(x => x.id === c) || {}).sub; const has = Object.entries(D[s] || {}).some(([k]) => k === c || k.startsWith(c)); if (!has) bad(`${mid}: no key sign for chapter ${c}, which is on the final`); }
   if (rep.length) console.log(rep.join('\n'));
@@ -67,4 +62,5 @@ const head = '/* Written by build/signs/build.js from build/signs/*.txt: do not 
 fs.mkdirSync(dir, { recursive: true });
 for (const m in out) fs.writeFileSync(path.join(dir, m + '.js'), `${head}(window.EFM2_SIGN_D = window.EFM2_SIGN_D || {}).${m} = ${JSON.stringify(out[m])};\n`);
 fs.writeFileSync(path.join(dir, 'index.js'), `${head}window.EFM2_SIGN_I = ${JSON.stringify(IX)};\n`);
-for (const k in st) console.log(`${k}: ${st[k][0]} key signs, ${st[k][1]} asked by the professor for sure, ${st[k][2]} in a recent exam without a name, ${st[k][3]} in another paper`);
+for (const k in st) console.log(`${k}: ${st[k][0]} key signs, ${st[k][1]} asked by the professor for sure, ${st[k][2]} very likely, ${st[k][3]} in an older exam`);
+console.log(`${left} questions left out: nobody can prove that a professor wrote them`);

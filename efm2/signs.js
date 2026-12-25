@@ -2,7 +2,7 @@
    recognise it at once (to learn by heart), apart from the ones found in many diseases, and what it is taken for.
    Data: signs/index.js (what exists, loaded with the site) and signs/<module>.js (loaded with the first page that needs it), both written by
    build/signs/build.js. A sign: { n: name, k: the line to learn, c: common signs, x: not to confuse, a: 3 asked by the professor for sure,
-   2 in a recent exam of the course that carries no name, 1 in another paper (former professor), q: those questions, o: names never offered with it in the quiz, z: 1 = never in the quiz }.
+   2 very likely (recent exam or training bank without a name), 1 in an older exam (other professor, or nobody knows), q: those questions, o: names never offered with it in the quiz, z: 1 = never in the quiz }.
    app.js calls EFM2SIGN.init(), routes #/signs/... to view() and opens each chapter summary with fill(). note() = the line of a correction.
    Progress: S.sg["<module>-<part>-<chapter>"] = { t, n: questions of the last round, ok: right, b: best %, c: rounds }. */
 window.EFM2SIGN = (() => {
@@ -12,7 +12,7 @@ window.EFM2SIGN = (() => {
   const many = (n, w) => `${n} ${w}${n > 1 ? 's' : ''}`;
   const mix = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const split = f => { const i = (f || '').indexOf('-'); return i < 0 ? [f || '', ''] : [f.slice(0, i), f.slice(i + 1)]; };   // "res-R1a" → part, chapter
-  // the chapters of a module, a part or one chapter: [part, chapter, signs, already asked: a 3 or 2]
+  // the chapters of a module, a part or one chapter: [part, chapter, signs, already asked]
   const list = (mid, f) => { const [s, c] = split(f); return Object.entries(IX[mid] || {}).filter(([k]) => !s || k === s).flatMap(([k, o]) => Object.entries(o).filter(([h]) => !c || h === c).map(([h, n]) => [k, h, n[0], n[1]])); };
   const live = (mid, f) => split(f)[1] ? list(mid, f) : list(mid, f).filter(x => !X.notFin(mid, x[1]));
   const has = (mid, f) => list(mid, f).length > 0, count = (mid, f) => live(mid, f).reduce((t, x) => t + x[2], 0);
@@ -29,7 +29,11 @@ window.EFM2SIGN = (() => {
   const setOnly = v => { try { if (v) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch (e) { } };
 
   /* ---------- one sign ---------- */
-  const ASK = ['', 'In an older exam', 'In a recent exam', 'Asked by the prof'], hot = x => x.a > 1;
+  const INTRO = {
+    all: 'In yellow, what tells you the answer at once: learn it by heart. In grey, what you find in many diseases: it never decides.',
+    anat3: 'In yellow, what is true of this one only: learn it by heart. Below, the one it is confused with.'
+  };
+  const ASK = ['', 'In an older exam', 'Probably by the prof', 'Asked by the prof'], hot = x => x.a > 0;
   const asked = x => x.a ? `<span class="ks-a${x.a === 3 ? '' : ' o'}">${ASK[x.a]}</span>` : '';
   const card = (x, tag) => `<li class="ks-c${hot(x) ? ' ks-top' : ''}"><${tag} class="ks-h"><span>${x.n}</span>${asked(x)}</${tag}>
     <p class="ks-k"><mark>${x.k}</mark></p>${x.c ? `<p class="ks-m"><b>Seen in many diseases</b> ${x.c}</p>` : ''}${x.x ? `<p class="ks-x"><b>Do not confuse</b> ${x.x}</p>` : ''}</li>`;
@@ -97,7 +101,7 @@ window.EFM2SIGN = (() => {
   function chapter(box, mid, s, c, tag) {
     const l = signs(mid, s, c), f = s + '-' + c, n = Math.min(ROUND, pool(mid, f).length), r = st(`${mid}-${f}`);
     // what the professor asked comes first
-    box.innerHTML = `<div class="cf-bar">${n > 1 ? `<button class="btn go" type="button" data-kq>Which one is it? ${many(n, 'question')}</button>` : ''}<button class="btn" type="button" data-kh aria-pressed="false">Hide the signs</button>${r ? `<span class="cf-s">Last time ${r.ok} / ${r.n}${r.c > 1 ? `, best ${r.b} %` : ''}</span>` : ''}</div>${cards(l.slice().sort((a, b) => (b.a > 1 ? b.a : 0) - (a.a > 1 ? a.a : 0)), tag || 'h3')}`;
+    box.innerHTML = `<div class="cf-bar">${n > 1 ? `<button class="btn go" type="button" data-kq>Which one is it? ${many(n, 'question')}</button>` : ''}<button class="btn" type="button" data-kh aria-pressed="false">Hide the signs</button>${r ? `<span class="cf-s">Last time ${r.ok} / ${r.n}${r.c > 1 ? `, best ${r.b} %` : ''}</span>` : ''}</div>${cards(l.slice().sort((a, b) => (b.a || 0) - (a.a || 0)), tag || 'h3')}`;
     cover($('.ks-l', box), $('[data-kh]', box));
     const b = $('[data-kq]', box); if (b) b.onclick = () => quiz(box, mid, f, () => chapter(box, mid, s, c, tag));
   }
@@ -145,7 +149,7 @@ window.EFM2SIGN = (() => {
       return chapter($('#ksbox'), mid, sid, cid, 'h2');
     }
     const subs = m.subs.filter(x => has(mid, x.id)), mods = Object.keys(IX).filter(k => X.DATA[k]);
-    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ' · ' + esc(sb.title) : ''}</p><h1>Key signs</h1><p>In yellow, what tells you the answer at once: learn it by heart. In grey, what you find in many diseases: it never decides.</p>
+    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ' · ' + esc(sb.title) : ''}</p><h1>Key signs</h1><p>${INTRO[mid] || INTRO.all}</p>
         ${mods.length > 1 ? `<nav class="ks-mods" aria-label="Modules">${mods.map(k => `<a href="#/signs/${k}"${k === mid ? ' aria-current="true"' : ''}>${esc(X.modMeta(k).title)}</a>`).join('')}</nav>` : ''}</header>
       ${subs.length > 1 ? `<nav class="cf-subs" aria-label="Parts">${[['', 'All']].concat(subs.map(x => [x.id, x.title, x.color])).map(([k, t, c]) => `<a href="#/signs/${mid}${k ? '/' + k : ''}"${k === sid ? ' class="on" aria-current="true"' : ''} style="--cc:${X.tc(c || mm.color)}">${esc(t)}</a>`).join('')}</nav>` : ''}
       <div class="ks-box cf" id="ksbox" style="--cc:${col}"></div>`;
