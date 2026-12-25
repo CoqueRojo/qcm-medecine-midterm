@@ -1,0 +1,113 @@
+## B1 Introduction — metabolism, ATP & nutrients
+l does large → small molecules small → large molecules
+l type exergonic, exothermic endergonic, endothermic
+l Role temporarily stores energy from catabolism and transfers it to anabolism (s11)
+a carbohydrates macro energy (glucose)
+a lipids macro energy
+a proteins macro growth and repair
+a vitamins micro growth
+a minerals (Na⁺…) micro normal function
+l Not a nutrient CO₂ is a chemical waste, with water and heat (s5)
+l Essential list minerals · most vitamins (A, C, D, E, K, B) · 9 amino acids · linoleic (ω-6) and α-linolenic (ω-3) acids · water (s15)
+a In kJ × 4.18 → fat ≈ 38 kJ/g, glucose ≈ 17 kJ/g: this is what indirect calorimetry uses (JUN 2023 Q3)
+a kcal/g: fat 9, alcohol 7, carbs 4, protein 4 → fat 38 kJ/g, glucose 17 kJ/g. ✗ NOT "carbohydrates 38 kJ/g".
+l TRAP Water is a macronutrient: it is needed in large quantities, even though it gives no calories.
+a TRAP 38 kJ/g belongs to fat; glucose and protein are about 17 kJ/g.
+
+## B2a Carbohydrates & glycolysis
+a nucleic-acid backbone ribose, deoxyribose (pentoses)
+a cell signalling —
+a major energy source glucose
+a polysaccharide > 10 starch, cellulose, glycogen: all glucose polymers
+l maltose glucose + glucose maltase wheat, peach, pears
+l End product intestine + liver turn galactose and fructose into glucose: all carbohydrate digestion → glucose (s6)
+l Cellulose non-digestible (no enzyme in humans) → slows digestion · prevents constipation · fills the stomach · ↓ heart disease (s9)
+a Digestible sucrose, maltose and starch ✓; cellulose ✗ (MT 2025 Q14)
+a 1. glycolysis › 2. acetyl-CoA formation › 3. Krebs cycle › 4. electron transport chain
+l Glycolysis cytoplasm, 10 steps · 2 ATP invested, 4 made → net 2 ATP (s18)
+l Products 2 pyruvic acid + 2 NADH + 2 ATP + 2 H⁺; most energy stays in pyruvate (s18)
+a Carbs: structure · nucleic acids · signalling · energy. ✗ NOT vitamin D.
+a Respiration: glycolysis → acetyl-CoA → Krebs → ETC. ✗ NOT glycogenesis.
+l TRAP Glycolysis makes 4 ATP but spends 2: the net gain is 2.
+
+## B2b Mitochondria: Krebs, electron transport, ATP yield & glycogen
+a 1. glycolysis cytoplasm net 2 ATP · 2 NADH · 2 pyruvate
+a 2. acetyl-CoA matrix 2 acetyl-CoA · 2 CO₂ · 2 NADH
+a 3. Krebs cycle matrix 2 ATP · 6 NADH · 2 FADH₂ · 4 CO₂
+a 4. electron transport chain inner membrane most of the ATP · H₂O
+a Two principal steps matrix reactions (enzymes in the matrix fluid) + membrane reactions (enzymes on the cristae) (s33)
+a Entry pyruvic acid enters the mitochondria in the presence of oxygen (s33)
+a CHECK WITH PROF MT 2025 Q13: mitochondria host the Krebs cycle and the electron transport chain. "Production of pyruvic acid" = glycolysis = cytosol → false. FINAL Q20: "three steps: cytosol, matrix, membrane" is false; the slide says two principal steps (matrix + membrane).
+a Final acceptor O₂: each O takes 2 e⁻ (from cytochrome a₃) + 2 H⁺ → H₂O = main source of metabolic water (s34)
+l glycogenesis glucose → glycogen insulin
+l glycogenolysis glycogen → glucose / glucose 1-P glucagon, adrenaline
+l Store glycogen ≈ 500 g: 75 % skeletal muscle, rest liver (s36)
+a Aerobic respiration: 2 principal steps (matrix + membrane). ✗ NOT three.
+l TRAP Glycogen is stored mostly in muscle (75 %), not in the liver; but only the liver (with kidney and gut) can send glucose back to the blood.
+l TRAP Glycogenesis makes glycogen; gluconeogenesis makes new glucose; glycogenolysis breaks glycogen.
+
+## B3 Lipids & lipoproteins
+l water hydrophobic → compact hydrophilic → swells, bulky
+l energy 9 kcal/g 4 kcal/g
+l Body fat ♂ 15 % · ♀ 25 %; fat covers 80–90 % of resting energy (s2)
+l Vitamins A, D, E, K absorbed with fat; < 20 g fat/day → deficiency (s3)
+a Lipids triglycerides ("fat") · waxes · sterols (steroid hormones) · fat-soluble vitamins · mono- and diglycerides · phospholipids (s4); also glycerol, fatty acids, cholesterol (MT 2025 Q15: all 4 true)
+a glycerol + 3 fatty acids › dehydration synthesis (− 3 H₂O) › triglyceride
+l unsaturated *trans* double/triple, H opposite straight
+l unsaturated *cis* double/triple, H same side bent
+l job delivers cholesterol to cells removes excess cholesterol, back to the liver (bile salts)
+l high level warning sign: deposits in arteries beneficial
+l raised by saturated fat, smoking, coffee, stress regular aerobic exercise
+a Triglyceride = glycerol + 3 fatty acids. Lipids include glycerol, fatty acids, TG, cholesterol (all ✓).
+l LDL → cells, high = bad · HDL → liver, high = good. ✗ NOT "high LDL is good" · ✗ NOT "HDL carries cholesterol to cells".
+l TRAP Density rises with protein, not with lipid: HDL is the densest and has the least fat.
+
+## B4 ATP as energy source
+l Shared both: electron transport + proton gradient + ATP synthase (s9)
+l Na⁺ 140 mM 15 mM
+l Nerve terminal ATP for vesicle refilling, exocytosis, endocytosis, and the Na⁺/K⁺ and Ca²⁺ pumps (s16–17)
+l digoxin blocks Na⁺/K⁺-ATPase › cell Na⁺ ↑ › Na⁺/Ca²⁺ exchanger (3:1) slows › cell Ca²⁺ ↑ › ↑ inotropy
+l THE PROF SAID Digoxin raises cell Ca²⁺, so the heart contracts more strongly: it is used in heart failure. Without Ca²⁺ there is no contraction. The O₂ released by photosynthesis comes from water.
+a resting muscle head energised, ADP + Pi bound, not attached
+l 1. Ca²⁺ rises cross-bridge binds actin
+a 2. power stroke cross-bridge moves, ADP + Pi released
+a 3. ATP binds cross-bridge detaches
+a 4. ATP hydrolysed cross-bridge re-energised
+a Rigor no ATP (after death) → heads stay stuck to actin [A·M] → rigor mortis (s22) · ✗ NOT ↑ ATP · ✗ NOT ↑ Ca²⁺ · ✗ NOT lack of action potentials
+a Relaxed: head cocked, ADP + Pi bound, not attached. Rigor = ↓ ATP.
+a TRAP ATP is needed to detach myosin, not only to pull: that is why no ATP gives stiffness, not floppiness.
+a TRAP The relaxed cross-bridge is in the high-energy form with ADP + Pi bound, not with ATP bound, and not attached to actin.
+
+## B5a Uncouplers & energy balance
+l primary target complex IV H⁺ gradient / inner membrane
+l ATP synthesis ↓↓↓ ↓↓
+l heat production not the defining effect ↑↑
+l TRAP Both poisons lower ATP. The question that separates them is O₂ use: ↓ with cyanide, ↑ with DNP.
+l Balance intake = output → stable · intake > output → gain · output > intake → loss (s7)
+l Heredity 30–50 % of the variation in weight is hereditary · 50–70 % environment (eating, exercise habits)
+l source adipocytes pancreatic β cells
+l tells the brain how much fat we have · level ∝ fat stores index of fat stores (receptors in the brain)
+l appetite satiety (main signal) satiety, weaker than leptin
+l Source parietal cells, fundus of the empty stomach (s18)
+l Effects hunger · hypothalamus → GH-RH · primes the body to use nutrients about to be absorbed
+l Stops within an hour of eating
+l Insulin: β cells, satiety, weaker than leptin. ✗ NOT stronger.
+l TRAP Ghrelin is the only hunger hormone here; leptin, insulin (and PYY, CCK in B5b) all bring satiety.
+l TRAP Leptin is made by fat, not by the stomach; ghrelin is made by the stomach.
+
+## B5b Appetite control in the hypothalamus & obesity
+l Short-term trio ghrelin = orexigenic (hunger) · PYY, CCK = anorexigenic (satiety) (s27)
+l product NPY + AgRP α-MSH (+ CART)
+l stimulated by ghrelin leptin
+l inhibited by insulin, PYY, CCK, leptin AgRP
+l 20–25 optimal
+l > 30 obese
+l Formula BMI = weight (kg) / height² (height in m)
+l Obesity weight > 20 % above the norm for age, sex and height · USA: 30 % obese + 35 % overweight
+l common obesity high abnormal Ob-R or abnormal leptin transporter (BBB) —
+l Healthy leptin ⊣ insulin (biosynthesis and secretion by β cells) · insulin → leptin secretion by adipose tissue
+l POMC → α-MSH = satiety: ↑ leptin; ↓ AgRP → MC3/4R in the PVN.
+l Common obesity = high leptin, resistance. ✗ NOT low leptin.
+l TRAP Neuropeptide Y (brain, hunger) is not peptide YY (gut, satiety).
+l TRAP NPY/AgRP and POMC neurons are in the arcuate nucleus; the MC3/MC4 receptors are in the paraventricular nucleus.
+
