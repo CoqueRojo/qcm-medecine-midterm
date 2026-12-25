@@ -1,0 +1,995 @@
+# SEMIOLOGY 1 · "Key signs" (format: see build.js)
+
+## sem1-res-R1a
+= Vomica
+! sudden, during a cough, a lot of pus comes out through the mouth
+- cough, dyspnoea, chest pain
+x Haemoptysis: blood, not pus
+? sz04
+= Pulmonary hydatid cyst
+! the vomica is a CLEAR liquid
+- cough, sputum
+x Amoebic abscess: chocolate-coloured
+= Amoebic abscess
+! the vomica is chocolate-coloured
+- cough, sputum, fever
+= Chronic bronchitis
+! cough with sputum in the morning, at least 3 months a year, 2 years in a row
+- cough, sputum, dyspnoea
+x Acute bronchitis: under 3 weeks
+? sz02 sz03
+= GERD as the cause of a cough
+! chronic dry cough, at night or after meals, with normal lungs
+- cough
+x Asthma: also at night, but with a wheeze
+? sr04 sr05
+= Recurrent nerve damage
+! bitonal cough
+- cough, hoarse voice
+= Acute cough
+! less than 3 weeks: infection, asthma attack, pneumothorax
+x Chronic: more than 8 weeks. Bronchiectasis and chronic bronchitis are chronic
+? sz02 sz03 sr01 sr02
+*
+
+## sem1-res-R1b
+= Haemoptysis
+! bright red, frothy blood, brought up by a cough
+- blood in the mouth, anxiety
+x Haematemesis: dark, not aerated, with vomiting
+? sz05
+= Pneumothorax
+! sudden pain on one side, like a stab
+- chest pain, dyspnoea, dry cough
+x Pleurisy: starts slowly, with fever
+= Pericarditis
+! the pain gets better sitting and leaning forward
+- chest pain, dyspnoea
+x Coronary pain: position changes nothing
+= Aortic dissection
+! the chest pain goes through to the back
+- chest pain, anxiety, sweating
+x Coronary pain: goes to the arms and jaw
+= Acute coronary syndrome
+! oppression behind the sternum, to both arms, the shoulders and the jaw
+- chest pain, dyspnoea, sweating
+= High airway obstruction (larynx, trachea)
+! the dyspnoea is on breathing IN
+- dyspnoea, cough
+x Asthma: on breathing OUT
+? sz06
+= Asthma attack
+! the dyspnoea is on breathing OUT, with a wheeze
+- dyspnoea, cough
+x Foreign body: sudden, while eating or playing
+? sz06
+
+## sem1-res-R2a
+= Horner syndrome
+! ptosis + miosis + enophthalmos + no sweating, all on one side
+- a tired face, a red eye
+x Third nerve palsy: ptosis too, but a LARGE pupil
+? sz07
+= Pierre Marie osteoarthropathy
+! PAINFUL clubbing, with big hands and feet
+- clubbing, joint pain
+x Simple clubbing: painless
+? sz08
+= Chronic hypoxaemia
+! painless clubbing: the angle of the nail is 180° or more
+- dyspnoea, tiredness
+x Pierre Marie: the clubbing hurts
+= Emphysema
+! barrel chest: the front-to-back diameter is bigger
+- dyspnoea, cough
+x Pleurisy: only ONE side is distended
+= Severe respiratory distress
+! tripod position, nasal flaring, retractions
+- dyspnoea, fast breathing, anxiety
+x A rate of 12 to 15 per minute is normal
+? sr11 sr03 sr13
+
+## sem1-res-R2b
+= Consolidation (pneumonia)
+! fremitus UP + dull + bronchial breathing
+- cough, fever, dyspnoea
+x Effusion: dull too, but fremitus DOWN
+? sz09 sz14
+= Pleural effusion
+! fremitus DOWN + dull + silence
+- cough, chest pain, dyspnoea
+x Pneumothorax: silence too, but hyperresonant
+? sz09
+= Pneumothorax
+! fremitus DOWN + hyperresonant + silence
+- chest pain, dyspnoea
+x Effusion: silence too, but dull
+? sz10 sz12
+= Asthma
+! wheeze: a whistling sound on breathing out
+- dyspnoea, chronic cough
+x Fibrosis: velcro crackles, no wheeze
+? sr14
+= Pulmonary fibrosis
+! fine crackles, like velcro
+- dyspnoea, chronic cough
+x Consolidation: coarse crackles, like rice krispies
+= Inflamed pleura
+! pleural rub, like steps in fresh snow
+- chest pain, fever
+x Crackles: a sound from the lung
+
+## sem1-res-R3a
+= Pleural effusion
+! slow start + dull + white base with a curved line (meniscus)
+- dyspnoea, dry cough, chest pain
+x Pneumothorax: sudden and hyperresonant
+? sz11
+= Pneumothorax
+! sudden stab + hyperresonant + black area without lung vessels
+- dyspnoea, dry cough, chest pain
+x Emphysema: hyperresonant on BOTH sides, comes slowly
+? sz12
+= Mixed effusion (air and fluid)
+! a straight horizontal line on the X-ray
+- dyspnoea, chest pain
+x Fluid alone: a curved line
+= Exudate
+~ Pleural effusion; Haemopneumothorax; Mixed effusion (air and fluid)
+! albumin of the fluid above 30 g/l: an inflammation
+- white base on the X-ray
+x Transudate: under 30 g/l, a mechanical cause
+= Haemopneumothorax
+~ Mixed effusion (air and fluid); Pleural effusion; Pneumothorax
+! air + bloody fluid in the pleura
+- dyspnoea, chest pain
+x Pyopneumothorax: the fluid is pus
+
+## sem1-res-R3b
+= Consolidation
+! fremitus UP + dull + air bronchogram on the X-ray
+- fever, cough, dyspnoea
+x Effusion: fremitus DOWN, no air bronchogram
+? sz14
+= Atelectasis (retracted lobe)
+! the opacity PULLS the mediastinum toward it
+- dyspnoea, dull zone, white zone on the X-ray
+x Big effusion: PUSHES the mediastinum away
+= Emphysema
+~ Pink puffer; Blue bloater
+! barrel chest + hyperresonant on BOTH sides
+- dyspnoea, cough
+x Pneumothorax: ONE side, sudden
+? sz10
+= Pink puffer
+! very thin patient, panlobular emphysema
+- dyspnoea, barrel chest
+x Blue bloater: overweight, blue, centrilobular
+= Blue bloater
+! overweight and cyanotic, centrilobular emphysema
+- dyspnoea, cough, sputum
+= Bronchiectasis
+! floods of sputum every morning; dilated bronchi on the CT
+- chronic cough, clubbing
+x Chronic bronchitis: found by the history, not by the CT
+? sz02
+= Acute bronchitis
+! dry then wet cough with a NORMAL X-ray
+- cough, fever
+x Pneumonia: an opacity on the X-ray
+= Lung cavity
+! vomica, then a hole in the lung on the X-ray
+- fever, cough, sputum
+x Consolidation: solid, with an air bronchogram
+
+## sem1-res-R3c
+= Superior vena cava syndrome, early
+! headache, dizziness, tinnitus, slightly swollen eyelids
+- tiredness, cough
+x Late stage: the whole face, neck and thorax are swollen
+? sz15
+= Superior vena cava syndrome, late
+! swollen face, neck and thorax + veins on the chest
+- dyspnoea, cough
+x Heart failure: the LEGS are swollen
+= Inferior vena cava syndrome
+! swollen legs + ascites + big liver, but a normal face
+- tiredness
+x Superior vena cava: swollen face
+= Pancoast-Tobias syndrome
+! Horner syndrome + tumour of the lung apex + bone lysis
+- shoulder pain, cough
+x Horner alone: no tumour, no bone lysis
+= Phrenic nerve irritated
+! hiccups
+- dyspnoea
+x Recurrent nerve: the voice
+= Recurrent nerve damage
+! bitonal voice
+- cough
+x Phrenic nerve: hiccups
+= Oesophagus compressed
+! dysphagia + posterior opacity
+- chest pain, cough
+x Trachea compressed: dyspnoea and dry cough
+
+## sem1-car-C1
+= Infective endocarditis
+~ Osler node; Roth spot
+! Osler nodes (painful), Janeway lesions (painless), splinter haemorrhages, Roth spots
+- fever, tiredness, heart murmur
+x Xanthelasma: cholesterol, not infection
+? sc05 sc08 sc10
+= Osler node
+! the only PAINFUL sign: a raised red spot
+x Janeway: flat and painless
+? sc08
+= Roth spot
+! in the retina: a red ring with a white centre
+x Osler, Janeway, splinters: on the skin and nails
+? sc10
+= High cholesterol
+! yellow plaques on the eyelids (xanthelasma)
+- nothing: most patients feel well
+x It can also be found in people with normal lipids
+? sc04 sc03 sc09
+= High venous pressure (right heart)
+! jugular vein full, more than 4 cm above the sternal angle, on the RIGHT side
+- swollen legs, tiredness
+x Dehydration: the vein is flat
+? sc06 sc02 sc03 sc09
+= Marfan syndrome
+! sunken or protruding sternum; the danger is the AORTA
+- chest pain, tall patient
+x Vertical scar on the sternum: old open-heart surgery
+= Dependent oedema
+! the finger leaves a pit, in the legs and ankles
+- heavy legs, weight gain
+x Swollen face and neck: superior vena cava
+? sc07
+*
+
+## sem1-car-C2
+= Isolated left heart failure
+~ Acute pulmonary oedema; Paroxysmal nocturnal dyspnoea; Orthopnoea; Systolic heart failure; Diastolic heart failure
+! LUNGS only: crackles, orthopnoea, frothy sputum
+- tiredness, dyspnoea, cough
+x Big liver, ascites, swollen legs: the RIGHT heart
+? sc11 sc12
+= Acute pulmonary oedema
+~ Orthopnoea; Paroxysmal nocturnal dyspnoea; Biventricular heart failure
+! cannot lie down + frothy or bloody sputum + anxious
+- dyspnoea, cough, sweating
+x Pneumonia: fever, one side
+? sc13 sc14 sc16
+= Paroxysmal nocturnal dyspnoea
+! wakes up breathless 1 to 2 hours after falling asleep
+- dyspnoea
+x Orthopnoea: at once, when lying down
+? sc13 sc14
+= Orthopnoea
+! breathless as soon as the patient lies down
+- dyspnoea
+x Platypnoea: breathless when sitting or standing
+? sc13 sc14
+= Systolic heart failure
+! CANNOT PUMP: dilated thin ventricle, EF 40 % or less
+- dyspnoea, crackles
+x Diastolic: the EF is normal
+= Diastolic heart failure
+! CANNOT FILL: thick stiff ventricle, EF 50 % or more
+- dyspnoea, crackles
+x Systolic: the EF is low
+
+## sem1-car-C3
+= Isolated right heart failure
+! the BODY: full neck veins, big liver and spleen, ascites, swollen legs
+- tiredness, weight gain, no appetite
+x Crackles and pulmonary oedema: the LEFT heart
+? sc17
+= Biventricular heart failure
+! lungs AND body: crackles + big liver + swollen legs + full neck veins
+- tiredness, dyspnoea
+x Isolated right: no crackles
+? sc18
+= Cor pulmonale
+~ Isolated right heart failure; Biventricular heart failure
+! right heart failure in a patient with a chronic LUNG disease
+- dyspnoea, swollen legs
+x Mild systemic hypertension: never a cause
+? sc19
+= Severe hypoxia
+! blue patient with a SLOW heart
+- restless, headache, confusion
+x Mild hypoxia: the heart is FAST
+= Left-to-right shunt
+~ Isolated right heart failure; Cor pulmonale
+! a hole between the two sides (septal defect), then the right heart fails
+- dyspnoea, tiredness
+
+## sem1-car-C4
+= Stable angina
+! pain on EFFORT, gone with REST
+- chest pain, dyspnoea, sweating
+x Unstable: also at rest
+= Unstable angina
+! pain even at REST, not relieved: a clot on the plaque, an emergency
+- chest pain, sweating
+x Prinzmetal: at rest too, but at night with ST UP
+= Prinzmetal (vasospastic) angina
+! at rest, often at NIGHT, with ST ELEVATION
+- chest pain
+x Stable and unstable: ST DEPRESSION
+= Myocardial infarction
+! the muscle DIES: permanent damage
+- chest pain, sweating, dyspnoea
+x Angina: reversible, the muscle stays alive
+
+## sem1-car-C5
+= Atrial fibrillation
+! NO P waves + irregularly irregular QRS
+- palpitations, tiredness, dizziness
+x Flutter: sawtooth waves, often regular
+? sc20
+= Atrial flutter
+! SAWTOOTH waves, 250 to 350 per minute, often regular
+- palpitations, tiredness
+x Fibrillation: no organised wave at all
+= Clot in the left atrial appendage
+~ Atrial fibrillation; Atrial flutter
+! a STROKE in a patient with an irregular pulse
+- none before the stroke
+x "Never causes clots" is false
+? sc20
+= Ventricular fibrillation
+! life-threatening at once: the ventricles quiver
+- the patient falls
+x Atrial fibrillation: the danger is the clot
+? sc20
+= Sinus rhythm
+! one P wave before each QRS
+x Atrial fibrillation: no P wave
+
+## sem1-car-C6
+= Aortic stenosis
+! SYSTOLIC murmur: the valve does not OPEN fully, blood goes forward with difficulty
+- murmur, dyspnoea
+x Aortic regurgitation: diastolic
+? sc22 sc21
+= Mitral regurgitation
+! SYSTOLIC murmur: blood goes BACK from the left ventricle to the left atrium
+- murmur, dyspnoea
+x Mitral stenosis: diastolic
+? sc22
+= Aortic regurgitation
+! DIASTOLIC murmur: blood goes BACK from the aorta to the ventricle
+- murmur, dyspnoea
+x Aortic stenosis: systolic
+? sc22
+= Mitral stenosis
+! DIASTOLIC murmur: the blood has trouble going from the left atrium to the left ventricle
+- murmur, dyspnoea
+x Mitral regurgitation: systolic
+? sc22
+= Stenotic valve
+~ Aortic stenosis; Mitral stenosis
+! does not OPEN completely
+x Incompetent valve: does not CLOSE completely
+? sc21
+= Incompetent valve
+~ Mitral regurgitation; Aortic regurgitation
+! does not CLOSE completely, so it leaks
+x Stenotic valve: does not OPEN completely
+? sc21
+
+## sem1-end-E1a
+= Acromegaly
+! hands, feet and jaw GROW: rings and shoes too small, big tongue
+- sweating, headache, tiredness, hypertension
+x Cushing: moon face, THIN limbs
+? se02 me18
+= Acromegaly, the proof
+! high IGF-1 + GH NOT suppressed after 75 g of glucose
+- a single high GH proves nothing
+x Insulin tolerance test: not this one
+? se01
+*
+= Prolactinoma in a woman
+! milk from the breast + no periods
+- infertility, headache
+x First rule out pregnancy, drugs and hypothyroidism
+? me20
+= Prolactinoma in a man
+! low libido first, then gynaecomastia
+- headache, infertility
+x Exophthalmos: Graves
+? me20
+= Cushing disease
+~ Adrenal Cushing; Cushing disease (pituitary)
+! moon face + purple striae, and ACTH NOT low
+- weight gain, hypertension, tiredness
+x Acromegaly: big hands and feet
+= TSH adenoma
+! high FT4 with a TSH that is normal or HIGH
+- weight loss, tachycardia
+x Graves: the TSH is suppressed
+
+## sem1-end-E1b
+= Pituitary tumour pressing UP
+! bitemporal hemianopia: both OUTER halves of the vision are lost
+- headache
+x Pressing sideways: diplopia, ptosis
+= Pituitary tumour pressing SIDEWAYS
+! diplopia + ptosis (cavernous sinus)
+- retro-orbital headache
+x Low libido, hypoglycaemia: hormones missing, not mass effect
+? se10
+= Pituitary apoplexy
+! SUDDEN violent headache + loss of vision
+- vomiting, confusion
+x Simple adenoma: the headache is chronic
+= Anterior hypopituitarism
+! pale + depigmented + no axillary or pubic hair
+- tiredness, low libido, hypoglycaemia
+x Addison: the skin is DARK
+? se11
+= Central hypothyroidism
+~ Hypothyroidism; Anterior hypopituitarism; Hashimoto thyroiditis
+! low FT4 with a TSH that is low or NORMAL, and NO goitre
+- cold, constipation, slow heart
+x Primary: TSH very high, goitre possible
+? se12 se13
+= Central adrenal insufficiency
+~ Anterior hypopituitarism; Addison disease; Acute adrenal crisis
+! PALE skin and a NORMAL potassium
+- tiredness, weight loss, low blood pressure
+x Primary (Addison): dark skin, high potassium
+? se11
+= Vasopressin deficiency
+! drinks and urinates a lot: the pituitary makes too little AVP
+- thirst, tiredness
+x Diabetes mellitus: the glucose is high
+
+## sem1-end-E2
+= Graves disease
+! goitre + EXOPHTHALMOS + thyrotoxicosis; TRAb
+- weight loss, tachycardia, sweating, tremor
+x Toxic adenoma: no eye signs
+? se20
+= Toxic adenoma
+! ONE hot nodule, no eye signs
+- weight loss, tachycardia, sweating
+x Graves: exophthalmos, diffuse uptake
+= De Quervain thyroiditis
+! PAINFUL gland + fever, after a virus
+- tachycardia, tiredness
+x Graves: the goitre does not hurt
+= Hashimoto thyroiditis
+! hypothyroidism + goitre + anti-TPO
+- tiredness, weight gain, cold, constipation
+x Graves: TRAb, everything goes fast
+? se24
+= Hyperthyroidism
+~ Graves disease; Toxic adenoma; De Quervain thyroiditis; TSH adenoma
+! LOSES weight with a BIG appetite; feels hot, sweats
+- tiredness, nervous
+x Dry skin, cold, constipation: HYPOthyroidism
+? me15 se23
+= Hypothyroidism
+~ Hashimoto thyroiditis; Myxoedema coma; Central hypothyroidism
+! slow ankle reflex, puffy face, outer eyebrow lost, feels cold
+- tiredness, weight gain, constipation
+x Hyperthyroidism: hot, sweats, loses weight
+? se24
+= Malignant thyroid nodule
+! FIXED, irradiated neck, hypoechoic, irregular, MICROcalcifications
+- a lump in the neck
+x Size, age, oval shape, macrocalcifications: not the criteria
+? se21 se22
+= Myxoedema coma
+! COLD elderly patient (hypothermia) who breathes too little
+- confusion, coma, low sodium
+
+## sem1-end-E3
+= Primary hyperparathyroidism
+! high calcium + LOW phosphate + PTH high or "normal"
+- asymptomatic most of the time
+x Cancer: high calcium, but PTH LOW
+? se30 me13
+= Hyperparathyroidism, the signs
+~ Primary hyperparathyroidism; Secondary hyperparathyroidism; Hypercalcaemia of a cancer
+! RECURRENT kidney stones + pathologic fractures
+- tiredness, constipation, depression
+x Tetany and seizures: calcium is LOW
+? se30 me13
+= Hypoparathyroidism
+! TETANY: Chvostek and Trousseau signs, after neck surgery
+- cramps, tingling
+x Hyperparathyroidism never gives tetany
+? se30 me13
+= Hypercalcaemia of a cancer
+! high calcium with a LOW PTH
+- tiredness, constipation, confusion
+x Parathyroid: PTH high or "normal"
+= Secondary hyperparathyroidism
+! high PTH with a calcium that is LOW or normal: kidney failure, vitamin D
+- bone pain
+x Primary: the calcium is HIGH
+
+## sem1-end-E4a
+= Cushing syndrome
+~ Cushing disease (pituitary); Adrenal Cushing; Cushing disease
+! PURPLE wide striae + moon face + THIN arms and legs
+- weight gain, hypertension, diabetes, tiredness
+x Simple obesity: thin pale striae, big limbs
+? me18
+= Cushing disease (pituitary)
+! cortisol high + ACTH high or normal
+- same look as every Cushing
+x Adrenal tumour: ACTH LOW
+= Adrenal Cushing
+! cortisol high + ACTH LOW: do a CT, not a pituitary MRI
+- same look as every Cushing
+x ACTH high or normal: do a pituitary MRI
+
+## sem1-end-E4b
+= Addison disease
+! DARK skin: palmar creases, gums, knuckles; low cortisol, HIGH ACTH
+- tiredness, weight loss, low blood pressure
+x Pituitary cause: pale skin, ACTH low
+? me12
+= Acute adrenal crisis
+! collapse + belly that looks surgical + HIGH potassium
+- vomiting, confusion, dehydration
+x Give hydrocortisone first, do not wait for the result
+= Phaeochromocytoma
+! ATTACKS: headache + sweating + palpitations with very high pressure
+- hypertension, anxiety, hyperglycaemia
+x Conn: hypertension all the time, low potassium
+? me14
+= Conn adenoma
+! hypertension + LOW potassium
+- cramps, weakness, polyuria
+x Phaeochromocytoma: comes in attacks
+= Secondary adrenal insufficiency
+~ Central adrenal insufficiency
+! PALE skin, low ACTH, normal potassium
+- tiredness, weight loss
+x Addison: dark skin, high potassium
+
+## sem1-end-E5
+= Klinefelter syndrome
+! TALL man, small testes, gynaecomastia: 47,XXY
+- infertility, low libido
+x Kallmann: no sense of smell
+= Turner syndrome
+! SHORT girl, webbed neck, no puberty: 45,X
+- no periods
+x LH and FSH are HIGH, not low
+= Kallmann syndrome
+! no puberty + NO SENSE OF SMELL
+- low libido, small testes
+x Klinefelter: LH and FSH are high
+= Polycystic ovaries
+! 2 of 3: irregular cycles, too many androgens, many small cysts
+- infertility, weight gain
+x Dancer who eats little: hypothalamic amenorrhoea
+= Hypothalamic amenorrhoea
+! no periods in a girl who trains hard and has lost weight
+- infertility
+x Do a pregnancy test (βhCG) first
+= Primary hypogonadism
+~ Klinefelter syndrome; Turner syndrome
+! the gonad is broken: LH and FSH are HIGH
+- low libido, infertility
+x Secondary: LH and FSH low or normal
+= Secondary hypogonadism
+~ Kallmann syndrome; Hypothalamic amenorrhoea; Anterior hypopituitarism
+! the command is broken: LH and FSH LOW or normal
+- low libido, infertility
+x Primary: LH and FSH high
+= Low oestrogen in a woman
+~ Turner syndrome; Kallmann syndrome; Hypothalamic amenorrhoea; Primary hypogonadism; Secondary hypogonadism
+! VAGINAL DRYNESS + low libido + urinary discomfort
+- infertility, change in the periods
+x Menopause: the same, with hot flushes and high FSH
+
+## sem1-end-E6a
+= Type 1 diabetes
+! YOUNG, THIN, sudden start, KETOSIS
+- thirst, polyuria, tiredness
+x Type 2: over 40, obese, silent
+? se43 me16
+= Type 2 diabetes
+! OVER 40, obese, family history, NO ketosis
+- often nothing at all
+x HbA1c never tells the type
+? se41
+= Diabetes, the numbers
+! fasting ≥ 1.26 g/l TWICE; HbA1c ≥ 6.5 %; ≥ 2 g/l two hours after glucose
+- a random value ≥ 2 g/l counts only WITH symptoms
+x Capillary glucose, or one fasting sample: not enough
+? se40 se42 me19
+*
+= Hyperglycaemia
+~ Type 1 diabetes; Type 2 diabetes; Ketoacidosis
+! drinks a lot, urinates a lot, LOSES weight
+- tiredness, blurred vision
+x Gynaecomastia, dark skin: other glands
+? me17
+= Ketoacidosis
+! FRUITY breath + deep fast Kussmaul breathing
+- thirst, vomiting, abdominal pain, coma
+x Hypoglycaemia: tremor and sweating, breath normal
+= Hypoglycaemia
+! tremor, sweating, hunger, then confusion; better with SUGAR
+- tiredness, coma
+x Ketoacidosis: comes over a few days, dry patient
+
+## sem1-end-E6b
+= Neuropathic diabetic foot
+! HOT foot, dry skin, claw toes, a wound that does NOT hurt
+- tingling, ulcer
+x Ischaemic foot: cold, pale, no pulse
+? se50 se51
+= Ischaemic diabetic foot
+! COLD pale foot, NO pulse
+- ulcer
+x Neuropathic foot: hot, the pulses are there
+? se50
+= Diabetic nephropathy
+! ALBUMIN in the urine (ACR), every year
+- nothing at the start
+x A1 is normal: under 30 mg/g
+= Diabetic retinopathy
+! new vessels on the FUNDUS, while the vision is still normal
+- nothing at the start
+x Do not wait for a visual problem
+= Autonomic neuropathy
+! pressure falls when standing + fast heart at rest + silent ischaemia
+- vomiting, erectile dysfunction
+x Sensory neuropathy: tingling, numb feet
+= Charcot foot
+! fractures in a foot that feels nothing: a CUBIC foot
+- swollen foot
+
+## sem1-end-E7
+= Gout
+~ Hyperuricaemia
+! acute arthritis + high URIC ACID; later, tophi
+- joint pain, fever
+x Xanthoma: cholesterol, not uric acid
+? me11
+= Hyperuricaemia
+! GOUT + urinary STONES
+- nothing at all for years
+x Xanthelasma: cholesterol
+? me11
+= Familial hypercholesterolaemia
+! TENDON xanthomas; corneal arcus in a YOUNG person
+- nothing before the heart attack
+x Eruptive xanthomas: triglycerides
+= Very high triglycerides
+! ERUPTIVE xanthomas (buttocks, back); risk of acute PANCREATITIS
+- nothing
+x High LDL: atheroma, tendon xanthomas
+
+## sem1-dig-G1
+= Portal hypertension
+! COLLATERAL VEINS on the abdomen
+- big belly
+x Hernia: a lump through a natural orifice
+= Digestive cancer that has spread
+! node in the LEFT supraclavicular fossa
+- weight loss, tiredness
+= Vitamin B12 deficiency
+! smooth red tongue
+- tiredness, pallor
+x Cracks at the corners of the mouth: IRON
+= Iron deficiency
+! cracks at the corners of the mouth
+- tiredness, pallor
+x Smooth red tongue: vitamin B12
+= Oral candidiasis
+! WHITE plaque in the mouth
+- mouth pain
+x Aphthous ulcer: a painful sore, think of IBD
+= Eventration
+! the bulge comes out through a surgical SCAR
+- a lump that grows with effort
+x Hernia: through a natural orifice
+
+## sem1-dig-G2
+= GERD
+! burning behind the sternum, rising to the THROAT, worse LYING or BENDING
+- chest pain, cough, nausea
+x Pain to the right scapula: gallbladder
+? sd01 sd02 sd03
+= Alarm signs in GERD
+! DYSPHAGIA, weight loss, bleeding, anaemia: do an endoscopy
+- heartburn
+x Young, typical, no alarm sign: clinical diagnosis
+? sd02 sd03
+= Barrett oesophagus
+! METAPLASIA after a long reflux: a risk of cancer
+- heartburn
+x Peptic stricture: a slow dysphagia
+
+## sem1-dig-G3
+= Mechanical dysphagia
+! SOLIDS first, then liquids, getting worse
+- weight loss
+x Motor: solids and liquids from the START
+? sd05
+= Motor dysphagia (achalasia)
+! solids AND LIQUIDS from the START
+- food sticks behind the sternum
+x Mechanical: solids first
+? sd05
+= Oesophageal cancer
+! dysphagia that gets worse FAST + weight loss, after 50, alcohol and tobacco
+- food sticks behind the sternum
+x Peptic stricture: slow, good general state
+= Oropharyngeal dysphagia
+! COUGHS at meals, food comes out through the NOSE
+- trouble swallowing
+x Oesophageal: food sticks behind the sternum
+? sd05
+= Odynophagia
+! swallowing is PAINFUL
+- trouble eating
+x Dysphagia: food passes with difficulty
+= Globus
+! a lump in the throat, but food PASSES
+- anxiety
+x Dysphagia: food does not pass well
+
+## sem1-dig-G4
+= Regurgitation
+! comes back WITHOUT effort and WITHOUT nausea
+- acid in the mouth
+x Vomiting: active, with force, after nausea
+? sd08
+= Vomiting
+~ Bowel obstruction; Raised intracranial pressure; Pyloric obstruction
+! ACTIVE and forceful, usually after nausea
+x Regurgitation: passive
+? sd08
+= Bowel obstruction
+! no stool, NO GAS + LOUD, hyperactive sounds in the belly
+- pain, vomiting, swollen belly
+x Paralytic ileus: the bowel is SILENT
+? sd09
+= Paralytic ileus
+! NO bowel sounds
+- vomiting, swollen belly
+x Obstruction: loud sounds
+? sd09
+= Raised intracranial pressure
+! vomiting + headache + PAPILLOEDEMA
+- headache, vomiting, dizziness
+x Digestive cause: abdominal pain, diarrhoea
+= Pyloric obstruction
+! vomits LATE after the meal
+- weight loss
+x Early after the meal: gastroparesis
+= Severe bowel obstruction
+~ Bowel obstruction; Pyloric obstruction
+! vomit that smells like FAECES
+- abdominal pain
+
+## sem1-dig-G5
+= Haematemesis
+~ Bleeding varices; Bleeding ulcer; Mallory-Weiss tear; Severe bleeding
+! VOMITS blood, red or black: above Treitz
+- pallor, fast pulse
+x "Only fresh blood" is false
+? sd11
+= Melena
+~ Bleeding ulcer; Bleeding varices; Severe bleeding
+! BLACK, sticky, foul stool: usually from above
+- pallor, tiredness
+x Iron, charcoal, bismuth: black stool without blood
+? sd11
+= Haematochezia
+! bright RED blood from the anus: usually from below
+- pallor
+x "Coffee-ground vomiting" is false
+? sd12
+= Mallory-Weiss tear
+! blood AFTER hard vomiting (alcohol): a tear of the mucosa
+- vomiting, pallor
+x Boerhaave: the whole oesophagus is ruptured
+? sd13
+= Boerhaave syndrome
+! RUPTURE of the oesophagus after vomiting
+- chest pain, vomiting
+x Mallory-Weiss: only the mucosa
+? sd13
+= Bleeding varices
+! blood in a patient with CIRRHOSIS
+- haematemesis, shock
+x Ulcer: NSAIDs, epigastric pain
+= Bleeding ulcer
+! blood in a patient who takes NSAIDs, with epigastric pain
+- haematemesis, melena
+x Varices: cirrhosis, ascites
+? sd11
+= Severe bleeding
+! LOW pressure, little urine, mottled skin
+- pallor, tachycardia
+x A normal haemoglobin does not exclude it
+
+## sem1-dig-G6a
+= Secretory diarrhoea
+! a lot of WATER, and it goes on when the patient FASTS
+- dehydration
+x Invasive: blood, mucus, fever
+? sd15
+= Invasive diarrhoea
+~ Clostridioides difficile
+! BLOOD + mucus + FEVER + tenesmus
+- abdominal pain
+x Secretory: only water
+= Clostridioides difficile
+! diarrhoea after ANTIBIOTICS
+- fever, abdominal pain
+= False diarrhoea
+! small HARD stools, under 300 g a day
+- goes to the toilet often
+x True: more than 300 g a day
+= Dangerous acute diarrhoea
+! baby, OLD person, weak immunity; dry, low pressure
+- watery stools
+x Mild and short: no test needed
+? sd15
+
+## sem1-dig-G6b
+= Malabsorption
+! GREASY, pale, foul stools + deficiencies
+- weight loss, tiredness
+x Osmotic: watery stools
+= Osmotic diarrhoea
+! STOPS with fasting; laxatives, lactose
+- watery stools, bloating
+x Secretory: goes on with fasting
+= Secretory diarrhoea
+! GOES ON with fasting; VIPoma
+- watery stools, dehydration
+x Osmotic: stops
+= Motor diarrhoea
+! just AFTER MEALS, urgent; hyperthyroidism
+- frequent stools
+x Secretory: day and night
+= Exudative diarrhoea
+! PROTEINS leak into the gut: alpha-1 antitrypsin clearance
+- swelling
+x Malabsorption: greasy stools
+
+## sem1-dig-G7
+= Dysenteric syndrome
+~ Tenesmus; Clostridioides difficile; Invasive diarrhoea
+! BLOOD and mucus + TENESMUS + false urges
+- abdominal pain, fever
+x Vomiting, obstruction: not part of it
+? sd16
+= Tenesmus
+! painful urge to go, but the rectum is EMPTY
+- abdominal pain
+? sd16
+= Causes of dysentery
+! COLITIS: infectious (Shigella, amoeba) or inflammatory (UC, Crohn)
+x Neurological disease: never
+? sd17
+*
+= Clostridioides difficile
+! dysentery after ANTIBIOTICS
+- fever, abdominal pain
+
+## sem1-dig-G8
+= Outlet constipation
+! difficulty EVACUATING, helps with a FINGER
+- straining
+x Slow transit: few stools, bloating
+? sd18
+= Slow-transit constipation
+! FEW stools + BLOATING
+- hard stools
+x Outlet: the stool is there but does not come out
+? sd18
+= Secondary constipation
+! RECENT, in an older patient: look for a cancer
+- few stools
+x Primary: old, isolated
+= Red flags in constipation
+! BLEEDING, weight loss, anaemia, FAMILY history of colorectal cancer: do a colonoscopy
+- few stools, bloating
+x Bloating or a young age: not a red flag
+= Rectal prolapse
+! seen when the patient SQUATS and strains
+- straining
+
+## sem1-dig-G9
+= Jaundice
+~ Cholestasis; Haemolysis (pre-hepatic jaundice); Acute cholangitis; Obstructed bile ducts
+! YELLOW SCLERA: seen by eye, no test needed; TOTAL bilirubin is high
+- tiredness, itch
+x GGT and transaminases do not define it
+? sd21 sd22 sd24
+= Cholestasis
+~ Obstructed bile ducts; Acute cholangitis
+! ITCH + DARK urine + PALE stools
+- jaundice
+x Haemolysis: urine and stools stay normal
+? sd19
+= Haemolysis (pre-hepatic jaundice)
+! UNCONJUGATED bilirubin, normal liver enzymes, normal urine
+- jaundice, anaemia
+x Cholestasis: conjugated bilirubin
+? sd19
+= Acute cholangitis
+~ Obstructed bile ducts
+! PAIN + FEVER + JAUNDICE
+- vomiting, tiredness
+x Cancer of the bile duct: jaundice without fever
+? sd23
+= Obstructed bile ducts
+! DILATED on the ULTRASOUND, which is the first test
+- jaundice, itch
+x CT, ERCP: not first
+? sd20
+
+## sem1-dig-G10
+= Cirrhosis
+! HARD liver, SHARP border, nodules, NO pain
+- big liver, tiredness
+x Heart failure: soft, smooth, painful
+= Cardiac liver
+! SOFT, smooth, PAINFUL + hepatojugular reflux
+- big liver
+x Cirrhosis: hard, painless
+= Liver abscess
+! INTENSE pain + FEVER
+- big liver
+x Tumour: hard and irregular, no fever
+= Liver tumour
+! HARD, IRREGULAR, painful
+- big liver, weight loss
+x Cirrhosis: painless, sharp border
+= Chronic liver disease
+~ Cirrhosis; Hepatic encephalopathy; Portal hypertension
+! SPIDER NAEVI + PALMAR ERYTHEMA + ascites
+- jaundice, tiredness
+x Large palpable gallbladder: NOT a sign
+? sd28
+= Hepatic encephalopathy
+! FLAPPING tremor (asterixis)
+- confusion
+
+## sem1-dig-G11
+= Ascites
+~ Cirrhosis; Peritoneal tuberculosis; Peritoneal carcinomatosis; Infected ascites; Chylous ascites; Portal hypertension
+! SHIFTING DULLNESS + FLUID WAVE; the umbilicus sticks OUT
+- big belly, weight gain, dyspnoea
+x Full bladder: dull in the CENTRE
+? sd36 sd37
+= Cirrhosis
+! the FIRST cause of ascites: transudate, SAAG 11 g/L or more
+- big belly
+x Tuberculosis, cancer: exudate
+? sd38
+= Peritoneal tuberculosis
+! exudate rich in LYMPHOCYTES
+- big belly, fever, weight loss
+x Carcinomatosis: tumour cells
+= Peritoneal carcinomatosis
+! exudate with TUMOUR CELLS, often bloody
+- big belly, weight loss
+x Tuberculosis: lymphocytes
+= Infected ascites
+! NEUTROPHILS above 250/mm³, cloudy fluid
+- fever, abdominal pain
+x SAAG: tells the portal hypertension, not the infection
+= Chylous ascites
+! MILKY fluid: lymph
+- big belly

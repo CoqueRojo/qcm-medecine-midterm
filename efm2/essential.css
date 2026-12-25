@@ -4,7 +4,7 @@
 .es-n b{color:var(--ink);font-weight:700}
 .es-k{margin-left:3px;padding-left:5px;border-left:3px solid var(--red);color:var(--ink);font-weight:600}
 /* what goes away: every part but the summary and the test, the questions of the margin, the lines not kept */
-.sum.es>.snav,.sum.es>.part:not(#s):not(#t),.sum.es .es-x,.sum.es .cue,.sum.es .goal,.sum.es .hot,.sum.es .rbar,.sum.es .extra,.sum.es .in3,.sum.es #s>.pass,.sum.es #s>.ph{display:none!important}
+.sum.es>.snav,.sum.es>.part:not(#k):not(#s):not(#t),.sum.es .es-x,.sum.es .cue,.sum.es .goal,.sum.es .hot,.sum.es .rbar,.sum.es .extra,.sum.es .in3,.sum.es #s>.pass,.sum.es #s>.ph{display:none!important}
 .sum.es .sec .bd{font-size:16px;color:var(--ink)}
 .sum.es section.sec{grid-template-columns:minmax(0,1fr)}
 .sum.es .boxes{grid-template-columns:minmax(0,1fr)}
