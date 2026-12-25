@@ -40,7 +40,7 @@ window.EFM2_VIDS = {
 "vf-vf-C":[{"clip":"vf-vf-C","v":"774566c1","min":3,"t":"Same oxygen, three problems"}],
 "vf-vf-E":[{"clip":"vf-vf-E","v":"7f42038c","min":2,"t":"The food factory, and three disasters"}],
 "vf-vf-G":[{"clip":"vf-vf-G","v":"a035a972","min":3,"t":"The kidney, and why it stops"}],
-"vf-vf-H":[{"clip":"vf-vf-H","v":"a151809c","min":3,"t":"The two armies of the body"}],
+"vf-vf-H":[{"clip":"vf-vf-H","v":"675cc4a2","min":9,"t":"The two armies of the body"}],
 "vf-fa-FA2":[{"clip":"vf-fa-FA2","v":"60f9c745","min":1,"t":"He does not answer: open the airway"}],
 "vf-fa-FA3":[{"clip":"vf-fa-FA3","v":"f1fa6ed5","min":1,"t":"Choking: cough or hit?"}],
 "vf-fa-FA5":[{"clip":"vf-fa-FA5","v":"d7952772","min":1,"t":"Cardiac arrest: the hands that save"}],
@@ -207,9 +207,9 @@ window.EFM2_VIDS = {
 "vf-vf-G3":[{"clip":"vf-vf-G","v":"a035a972","min":3,"t":"The kidney, and why it stops"}],
 "vf-vf-G4":[{"clip":"vf-vf-G","v":"a035a972","min":3,"t":"The kidney, and why it stops"}],
 "vf-vf-G5":[{"clip":"vf-vf-G","v":"a035a972","min":3,"t":"The kidney, and why it stops"}],
-"vf-vf-H1":[{"clip":"vf-vf-H","v":"a151809c","min":3,"t":"The two armies of the body"}],
-"vf-vf-H2":[{"clip":"vf-vf-H","v":"a151809c","min":3,"t":"The two armies of the body"}],
-"vf-vf-H3":[{"clip":"vf-vf-H","v":"a151809c","min":3,"t":"The two armies of the body"}],
-"vf-vf-H4":[{"clip":"vf-vf-H","v":"a151809c","min":3,"t":"The two armies of the body"}],
-"vf-vf-H5":[{"clip":"vf-vf-H","v":"a151809c","min":3,"t":"The two armies of the body"}]
+"vf-vf-H1":[{"clip":"vf-vf-H","v":"675cc4a2","min":9,"t":"The two armies of the body"}],
+"vf-vf-H2":[{"clip":"vf-vf-H","v":"675cc4a2","min":9,"t":"The two armies of the body"}],
+"vf-vf-H3":[{"clip":"vf-vf-H","v":"675cc4a2","min":9,"t":"The two armies of the body"}],
+"vf-vf-H4":[{"clip":"vf-vf-H","v":"675cc4a2","min":9,"t":"The two armies of the body"}],
+"vf-vf-H5":[{"clip":"vf-vf-H","v":"675cc4a2","min":9,"t":"The two armies of the body"}]
 };

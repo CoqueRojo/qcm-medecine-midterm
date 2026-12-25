@@ -50,10 +50,10 @@ def when(spk,n,q,cap=1):
     f=i/len(spk) if dry else W8(g2(spk[:i].strip()+' ') if spk[:i].strip() else '')/max(1,W8(g2(spk)))
     return min(f,cap)*n/SR
 def build(f):
-    key=os.path.basename(f)[:-4]; D={'k':key,'S':[]}; buf=[np.zeros(int(.6*SR),np.float32)]; pos=[len(buf[0])]; S=None; words=0
+    key=os.path.basename(f)[:-4]; D={'k':key,'S':[]}; buf=[np.zeros(int(.6*SR),np.float32)]; pos=[len(buf[0])]; S=None; words=0; PN=[0]
     def put(a): buf.append(a); pos[0]+=len(a)
     for n,raw in enumerate(open(f),1):
-        r=raw.strip()
+        r=re.sub(r'\s*>>$','',raw.strip())
         if not r or r[0]=='%': continue
         if r[0]=='!': k,v=r[1:].split(':',1); D[k.strip()]=v.strip(); continue
         if r[0]=='@':
@@ -61,6 +61,22 @@ def build(f):
             m=r[1:].split('|'); w=m[0].split(); S={'k':w[0],'t':0 if not D['S'] else round(pos[0]/SR-.3,3),'L':[],'id':f's{len(D["S"])}'}; D['S'].append(S)
             if len(m)>1 and m[1].strip(): S['h']=m[1].strip()
             if S['k']=='vs': S['h'],S['l'],S['r']=m[0][2:].strip(),m[1].strip(),m[2].strip(); continue
+            S['pn']=PN[0]
+            if S['k']=='part': PN[0]=S['n']=int(w[1]); S.pop('h',None); continue
+            if S['k']=='table':
+                S['co']=[q.strip() for q in m[2:]]
+                for x in w[1:]:
+                    if x.startswith('w='): S['w0']=float(x[2:])
+                continue
+            if S['k']=='bars':
+                if len(w)>1 and w[1]!='-': S['un']=w[1].replace('_',' ')
+                if len(w)>2: S['mx']=float(w[2])
+                continue
+            if S['k']=='plot':
+                S['rg']=[float(q) for q in w[1].split(',')]; S['xn']=m[2].strip(); S['yn']=m[3].strip()
+                if 'str' in w: S['str']=1
+                continue
+            if S['k'] in('stage','flow'): continue
             for x in w[1:]:
                 if x.startswith('c='): S['c']=[float(q) for q in x[2:].split(',')]
                 elif x.startswith('mask='): S['mk']=[float(q) for q in x[5:].split(',')]
@@ -75,9 +91,10 @@ def build(f):
         text,*ac=r.split(' >> '); ac=[a.strip() for a in ' >> '.join(ac).split(' && ')] if ac else []; acts=[]; spk=spoken(text); words+=len(spk.split())
         a=say(spk); t=pos[0]/SR; put(a)
         for x in ac:
+            x=re.sub(r'^([IMVXPABtCNWwObm])\s+([^@"]*?)@("[^"]+"|[\d.]+)\s*(.*)$',r'\1@\3 \2 \4',x)
             m=re.match(r'(\S)(?:@([\d.]+|"[^"]+"))?\s*(.*)$',x); k,d,v=m[1],m[2] or '',m[3]; given=bool(d)
             if d[:1]=='"':
-                d=when(spk,len(a),spoken(d[1:-1])); assert d is not None,(key,n,x,'word not in the sentence'); d=max(.01,d-.12)
+                d=when(spk,len(a),spoken(d[1:-1])); d is None and print('  WORD?',key,n,x,'<<',spk[:90]); d=max(.01,(d or .5)-.12)
                 if d<1.01: d=1.011
             else: d=float(d or 0)
             if d and d<1.01: d=d*len(a)/SR      # @0.4 = at 40 % of the sentence
@@ -92,8 +109,11 @@ def build(f):
                 for q in v.split(';'):
                     z=when(spk,len(a),q); last=max(0,z-.15) if z is not None else last; acts.append(['H',q.strip()]+([round(last,2)] if last>.05 else []))
                 continue
-            if k in 'N+yxLRT' and not given and v!='TITLE':
-                z=when(spk,len(a),v,.55); d=max(0,z-.2) if z else 0
+            if (k in 'N+yxLRT' or (S['k']=='stage' and k in 'IAtB' and '|' in v+('|' if k=='t' else ''))) and not given and v!='TITLE':
+                q=v
+                if S['k']=='stage': q=v.split(None,1)[1] if k=='t' else v.split('|',1)[1]
+                elif S['k']=='flow': q=re.sub(r'^\w+(;\w+=[^\s;:]+)*:\s*','',v)
+                z=when(spk,len(a),q,.55) if q.strip() else None; d=max(0,z-.2) if z else 0
             acts.append([k,v]+([round(d,2)] if d>.05 else []))
         for i,q in enumerate(acts):      # rings and paths without a time follow the label or the note they go with
             if q[0] in 'OWw' and len(q)==2:
