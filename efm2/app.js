@@ -40,6 +40,7 @@ const EFM2 = (() => {
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
   const QUICK = window.EFM2QUICK || { init() { }, view() { home(); }, stop() { }, busy: () => false, link: () => '', has: () => false, count: () => 0, merge() { }, drop() { } };   // short questions against the clock (quick.js)
   const WEAK = window.EFM2WEAK || { init() { }, view() { home(); }, stop() { }, busy: () => false, count: () => ({ all: 0 }), homeCard: () => '', merge() { }, drop() { } };   // what was missed comes back, with other questions (weak.js)
+  const WHY = window.EFM2WHY || { hint: () => '', box: () => '', shut: () => false, bind() { }, key: () => false, first: () => true, setFirst() { } };   // the hint before the answer, the "Why?" said out loud after it (why.js)
   const PAT = window.EFM2VP || { init() { }, view() { home(); }, has: () => false };   // the virtual patients (patient.js)
   const PPL = window.EFM2PEOPLE || { init() { }, view() { home(); }, build: () => null, forget() { } };   // everyone's progress, for the site owner (people.js)
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
@@ -247,7 +248,7 @@ const EFM2 = (() => {
   }
   /* the AI questions, clinical cases and TD of a module (data/ai-<module>.js, data/td-<module>.js: about 1 MB in all) load
      only when that module is opened (lot 3, Dec 2026), not with the home page; the prof questions load with the page */
-  const EXTRA = { anat3: ['ai-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1'], bioc: ['ai-bioc', 'td-bioc'], hist: ['ai-hist'] };
+  const EXTRA = { anat3: ['ai-anat3'], vf: ['ai-vf'], phy2: ['ai-phy2'], sem1: ['ai-sem1', 'why-sem1'], bioc: ['ai-bioc', 'td-bioc'], hist: ['ai-hist'] };
   const _xp = {}, _xd = {}, _xf = {};   // loading, loaded, failed (offline: tried again once back online)
   const extraOk = mid => !EXTRA[mid] || !!_xd[mid];
   function needMod(mid) {
@@ -1563,6 +1564,7 @@ const EFM2 = (() => {
       ${canMix && nOther ? `<div class="og"><span class="ol">Mix</span><div><label class="chip ${mixOn ? 'on' : ''}"><input type="checkbox" data-mix="1" ${mixOn ? 'checked' : ''}>${prac ? 'Add the prof exam questions' : 'Add the AI questions'} <span class="small">${nOther}</span></label><span class="small">Each question says at its top: prof or AI.</span></div></div>` : ''}
       <div class="og"><span class="ol">Questions</span><div>${radio('all', 'All')}${radio('new', 'New')}${radio('due', 'To review')}${radio('bad', 'My mistakes')}${radio('star', '★ Starred')}</div></div>
       <div class="og"><span class="ol">Order</span><div><label class="chip ${p.order === 'course' ? 'on' : ''}"><input type="radio" name="ord" data-order="course" ${p.order === 'course' ? 'checked' : ''}>Course order</label><label class="chip ${p.order === 'rand' ? 'on' : ''}"><input type="radio" name="ord" data-order="rand" ${p.order === 'rand' ? 'checked' : ''}>Shuffled</label></div></div>
+      <div class="og"><span class="ol">Why?</span><div><label class="chip ${WHY.first() ? 'on' : ''}"><input type="checkbox" data-why="1" ${WHY.first() ? 'checked' : ''}>Say it out loud first</label><span class="small">After your answer, some questions ask you why. The correction opens when you have answered out loud.</span></div></div>
       <div class="og"><span class="ol">Exam mode</span><div><select id="exn" class="pick" aria-label="Number of questions">${[10, 20, 40, 60].map(n => `<option value="${n}" ${p.n == n ? 'selected' : ''}>${n} questions</option>`).join('')}<option value="0" ${p.n == 0 ? 'selected' : ''}>all questions</option></select>
         <select id="exm" class="pick" aria-label="Time">${[15, 30, 60].map(n => `<option value="${n}" ${p.min == n ? 'selected' : ''}>${n} min</option>`).join('')}</select>
         <label class="chip ${p.bal !== false ? 'on' : ''}"><input type="checkbox" data-bal="1" ${p.bal !== false ? 'checked' : ''}>Same number per chapter</label><span class="small">No correction until the end.${p.bal !== false ? ' 40 questions on 10 chapters = 4 each; a chapter with fewer gives its share to the others.' : ''}</span></div></div>
@@ -1600,6 +1602,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); again(); });
     app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); again(); });
     app.querySelectorAll('[data-mix]').forEach(b => b.onchange = () => { p.mix = b.checked; save(); again(); });
+    app.querySelectorAll('[data-why]').forEach(b => b.onchange = () => { WHY.setFirst(b.checked); again(); });
     app.querySelectorAll('[data-bal]').forEach(b => b.onchange = () => { p.bal = b.checked; save(); again(); });
     app.querySelectorAll('[data-ev]').forEach(b => b.onchange = () => { p.ev = b.dataset.ev === '1'; save(); again(); });
     app.querySelectorAll('[data-order]').forEach(b => b.onchange = () => { p.order = b.dataset.order; save(); again(); });
@@ -1881,6 +1884,8 @@ const EFM2 = (() => {
       h += `<li class="opt ${cls}" data-o="${d}" role="checkbox" tabindex="${checked ? -1 : 0}" aria-checked="${sel.includes(d)}"${checked ? ' aria-disabled="true"' : ''}><span class="cb" aria-hidden="true"></span><span class="L">${LET[d]}</span><span class="ot">${esc(q.o[o])}</span>${mk}</li>`;
     });
     h += '</ul>';
+    // the hint (why.js): before the answer, never in an exam
+    if (prc && !checked) h += WHY.hint(id, (SESS.hn || {})[id]);
     // Evalbox's Comment: a note on the question, kept with the exam and shown in the correction
     if (ev) h += `<div class="evcm${SESS.cmo ? ' open' : ''}" id="evcm"><label for="evcmt">Your comment on this question <span class="small">· shown with the correction</span></label><textarea id="evcmt" class="txt" rows="3" placeholder="A doubt, a word you did not know…">${esc((SESS.cm || {})[id] || '')}</textarea></div>`;
     else if (SESS.cm && SESS.cm[id]) h += `<div class="evcm open ro"><b>Your comment during the exam</b><p>${esc(SESS.cm[id])}</p></div>`;
@@ -1889,7 +1894,7 @@ const EFM2 = (() => {
       const right = perm.map((o, d) => q.a.includes(o) ? LET[d] : null).filter(Boolean).join(' ');
       const seen = rec.a ? `You have answered it ${rec.a} time${rec.a > 1 ? 's' : ''}, ${rec.c || 0} right.` : '';
       const how = SESS.lk && SESS.lk[id] === 2 ? 'Skipped · 0 points' : SESS.lk && SESS.lk[id] === 3 && !sel.length ? 'Time ran out · 0 points' : '';
-      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div>${SESS.du ? DUEL.pickLine(SESS.du, q, perm) : ''}<div class="expl">
+      h += `<div class="verdict ${good ? 'ok' : half ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${good ? '✓' : half ? '½' : '✗'}</span><div><b>${good ? 'Right · 1 point' : half ? 'Half a point · one right option missing' : how || (!sel.length ? 'No answer · 0 points' : sel.some(d => !q.a.includes(perm[d])) ? 'A wrong option ticked · 0 points' : 'Too many right options missing · 0 points')}</b><span>Answer ${right}</span></div><span class="sp"></span><span class="ks ${KS[q.ks][0]}">${q.mod === 'hist' && q.ks === 'gen' ? 'Written by AI · answer checked in the booklet' : KS[q.ks][1]}</span></div>${SESS.du ? DUEL.pickLine(SESS.du, q, perm) : ''}${WHY.box(id, (SESS.wy || {})[id])}<div class="expl" data-wyc${WHY.shut(id, (SESS.wy || {})[id]) ? ' hidden' : ''}>
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
@@ -1922,6 +1927,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { SESS.i = +b.dataset.go; saveSess(); qView(); });
     on('[data-grid]', e => { SESS.grid = !SESS.grid; saveSess(); $('#gridbox').classList.toggle('open', SESS.grid); e.currentTarget.setAttribute('aria-expanded', String(!!SESS.grid)); });
     on('[data-check]', check); on('[data-next]', next); on('[data-prev]', prev); on('[data-finish]', finish); on('[data-submit]', () => submitExam(false));
+    WHY.bind(app, (k, v) => { const f = k === 'h' ? 'hn' : 'wy'; (SESS[f] = SESS[f] || {})[id] = v ? 1 : 0; saveSess(); });
     on('[data-val]', () => evMove('val')); on('[data-skip]', () => evMove('skip'));
     on('[data-cm]', e => { SESS.cmo = !SESS.cmo; saveSess(); $('#evcm').classList.toggle('open', !!SESS.cmo); e.currentTarget.setAttribute('aria-expanded', String(!!SESS.cmo)); if (SESS.cmo) $('#evcmt').focus(); });
     const cmt = $('#evcmt');
@@ -1993,8 +1999,8 @@ const EFM2 = (() => {
     if (v) {
       const nav = document.querySelector('.nav'), cp = document.getElementById('course');
       const low = innerHeight - (nav ? nav.offsetHeight : 0) - (cp && cp.getBoundingClientRect().width > innerWidth * 0.9 ? cp.offsetHeight : 0);
-      const r = v.getBoundingClientRect();
-      if (r.bottom > low - 40) window.scrollBy({ top: Math.min(r.top - 90, r.bottom - low + 160), behavior: 'smooth' });
+      const r = v.getBoundingClientRect(), wy = document.querySelector('.wy'), end = wy ? wy.getBoundingClientRect().bottom - 120 : r.bottom;   // the "Why?" and its button come into view too
+      if (end > low - 40) window.scrollBy({ top: Math.min(r.top - 90, end - low + 160), behavior: 'smooth' });
     }
   }
   function next() { if (isEv(SESS)) return; if (SESS.i < SESS.ids.length - 1) { SESS.i++; saveSess(); qView(); } }
@@ -3568,6 +3574,7 @@ service cloud.firestore {
     const k = e.key.toLowerCase();
     const d = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
     if (d >= 0 && !checked && !e.metaKey && !e.ctrlKey) { toggle(d); e.preventDefault(); }
+    else if ((k === 'h' || k === 'w') && !e.metaKey && !e.ctrlKey && !e.altKey && !isEv(SESS)) { if (WHY.key($('#app'), k)) e.preventDefault(); }
     else if (e.key === 'Enter' && isEv(SESS)) { evMove('val'); e.preventDefault(); }
     else if (e.key === 'Enter') { if (SESS.mode === 'practice' && !checked) check(); else next(); e.preventDefault(); }
     else if (e.key === 'ArrowRight') next(); else if (e.key === 'ArrowLeft') prev();

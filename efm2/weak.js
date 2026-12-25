@@ -12,6 +12,7 @@
              S.wf = { m: the module that worries me most, t }. A Quick fire question is written "qf:<module>-<part>-<chapter>:<code>". */
 window.EFM2WEAK = (() => {
   let X = null, AUTO = false, STOP = null;
+  const WHY = window.EFM2WHY || { hint: () => '', box: () => '', shut: () => false, bind() { }, key: () => false };
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const FIXED = 3, WAIT = [1, 1, 2], NS = [10, 15, 25], NEAR = .34, TWIN = .5, SURE = 1, MIN = 35;   // MIN: seconds a question takes, for "about 9 min"
   const many = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -254,7 +255,7 @@ window.EFM2WEAK = (() => {
           ${q.case || q.td ? `<div class="case"><b>${esc(q.td || 'Clinical case')}</b> ${esc(q.case || '')}${(q.more || []).map(y => `<p>${esc(y.t)}</p>`).join('')}</div>` : ''}
           ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
           <div class="stem">${qf ? q.q : X.stem(q.q)}</div>
-          <div id="wko"></div><div id="wkf" role="status"></div></div>
+          <div id="wko"></div><div id="wkhi"></div><div id="wkf" role="status"></div></div>
         <div class="nav evnav"><div class="in"><span class="wk-who">${qf ? '<span class="who ai s">AI</span>' : X.who(q)}</span><span class="sp"></span><span id="wkb"></span></div></div></div>`;
       const O = $('#wko'), B = $('#wkb'), go = (id, label, fn) => { B.innerHTML = btn(id, label); act = fn; $('#' + id).onclick = fn; };
       const opts = () => {
@@ -268,12 +269,14 @@ window.EFM2WEAK = (() => {
         if (told) return; if (!sel.length) { X.toast('Tick at least one option. No idea? Tick your best guess.'); return; }
         told = true; const p = X.points(q, perm, sel), ok = p === 1, w = note(x, q, p); x.r = p;
         if (!ok) again(r, x, q); r.i++; store(name, r);
-        opts(); $('#wkr').classList.add('done');
+        opts(); $('#wkr').classList.add('done'); $('#wkhi').innerHTML = '';
         const fixed = ok && !x.a && x.c === 'm' && w && w.s >= FIXED;
         const more = x.a ? '' : ok ? x.c !== 'm' ? 'Back in memory.' : fixed ? 'Right on 3 different days: fixed.' : `It comes back ${w.d === plus(today(), 1) ? 'tomorrow' : 'on ' + X.fmtDay(Date.parse(w.d + 'T12:00:00Z'))}.` : 'It comes back in this round, then tomorrow.';
         $('#wkf').innerHTML = `<div class="verdict ${ok ? 'ok' : p ? 'half' : 'bad'}"><span class="vi" aria-hidden="true">${ok ? '✓' : p ? '½' : '✗'}</span><div><b>${ok ? 'Right' : p ? 'Half: one right option missing' : 'Not this time'}</b><span>${more}</span></div>${!x.a && x.c === 'm' ? pips(w.s) : ''}</div>
-          ${ok ? '' : '<div id="wks"></div>'}
-          ${q.e ? `<div class="expl"><p>${qf ? q.e : X.tokens(X.cap(q.e), perm)}</p>${qf ? X.quick.source(q.id.split(':')[1], q.sl) : ''}</div>` : ''}`;
+          ${WHY.box(q.id)}
+          ${ok ? '' : `<div id="wks" data-wyc${WHY.shut(q.id) ? ' hidden' : ''}></div>`}
+          ${q.e ? `<div class="expl" data-wyc${WHY.shut(q.id) ? ' hidden' : ''}><p>${qf ? q.e : X.tokens(X.cap(q.e), perm)}</p>${qf ? X.quick.source(q.id.split(':')[1], q.sl) : ''}</div>` : ''}`;
+        WHY.bind($('#wkf'), () => { });
         go('wkn', open(r) ? 'Next' : 'Finish', ask);
         $('#wkn').focus({ preventScroll: true });
         const v = $('#wkf').getBoundingClientRect(), low = innerHeight - 90; if (v.top > low - 220) scrollBy({ top: v.top - Math.max(90, low - 420), behavior: 'smooth' });
@@ -286,7 +289,7 @@ window.EFM2WEAK = (() => {
           $('button', el).onclick = e => { const b = $('.wk-sb', el), o = e.currentTarget.getAttribute('aria-expanded') !== 'true'; e.currentTarget.setAttribute('aria-expanded', o); e.currentTarget.textContent = o ? 'Show only these lines' : 'Show the whole section'; b.innerHTML = o ? (s.sec.key ? `<p class="key">${s.sec.key}</p>` : '') + `<div class="body">${s.sec.body}</div>` : s.html; };
         });
       };
-      const show = () => { shown = true; opts(); go('wkc', 'Check', check); };
+      const show = () => { shown = true; opts(); $('#wkhi').innerHTML = WHY.hint(q.id); WHY.bind($('#wkhi'), () => { }); go('wkc', 'Check', check); };
       if (shown) show(); else { O.innerHTML = '<p class="wk-m"><b>Say the answer in your head first.</b><span>Then open the options and tick it.</span></p>'; go('wkv', 'Show the options', show); }
       $('#wkx').onclick = () => { stop(); view(mid, f); };
       $('#wkq').focus({ preventScroll: true }); scrollTo(0, 0);
@@ -295,7 +298,7 @@ window.EFM2WEAK = (() => {
     function key(e) {
       if (!$('#wkr')) return quit(); if (e.ctrlKey || e.metaKey || e.altKey || /^(?:BUTTON|A|INPUT|SELECT)$/.test(e.target.tagName) && e.key === 'Enter') return;
       const d = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
-      if (e.key.length === 1 && d >= 0) { e.preventDefault(); if (tog) tog(d); } else if (e.key === 'Enter' && act) { e.preventDefault(); act(); }
+      if (e.key.length === 1 && d >= 0) { e.preventDefault(); if (tog) tog(d); } else if (WHY.key($('#wkr'), e.key.toLowerCase())) e.preventDefault(); else if (e.key === 'Enter' && act) { e.preventDefault(); act(); }
     }
     document.addEventListener('keydown', key);
     function end() {

@@ -1,0 +1,15 @@
+/* the hint and the "Why?" of a question (why.js) */
+.wy-b{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 21px 0 13px;border:1.5px solid var(--line2);border-radius:999px;background:var(--card);color:var(--pri);font:700 15px var(--sans);cursor:pointer}
+.wy-b svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wy-b:hover,.wy-b[aria-expanded=true]{border-color:var(--pri);background:var(--tint2)}
+.wy-b:focus-visible{outline:3px solid color-mix(in srgb,var(--pri) 55%,#fff);outline-offset:2px}
+.wy-h{margin:21px 0 0}
+.wy-h p{margin:13px 0 0;padding:13px;border-radius:var(--r2);background:var(--tint2);color:var(--ink);font-size:16px;line-height:1.5}
+.wy{margin:13px 0 0;padding:21px;border:1.5px solid var(--qline);border-radius:var(--r2);background:var(--tint2)}
+.wy p{margin:0}
+.wy .wy-q{font-size:17.5px;font-weight:700;line-height:1.4;color:var(--ink);text-wrap:pretty}
+.wy-s{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:13px;margin:13px 0 0}
+.wy-s[hidden]{display:none}
+.wy-s p{color:var(--muted);font-size:15px}
+.wy .wy-a{margin:8px 0 0;font-size:16px;line-height:1.55;color:var(--ink);outline:0}
+@media (max-width:760px){.wy{padding:13px}.wy-s .wy-b{flex:1 1 100%;justify-content:center;background:var(--pri);border-color:var(--pri);color:#fff}[data-theme=dark] .wy-s .wy-b{background:var(--pri-d);border-color:var(--pri-d)}}
