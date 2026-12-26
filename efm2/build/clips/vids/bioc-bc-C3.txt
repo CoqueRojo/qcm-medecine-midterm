@@ -1,33 +1,114 @@
 !title: Adrenaline: the hormone of the lion
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: A nerve that became a gland | The assembly line | What wakes it up? | The locks: alpha and beta | Fight, or run | Fuel | The clean-up | Two tumours | At the exam
 @open ef/sum/img/bc/bc-p14-18.png c=.51,.05,1,.6
 A lion. In one second, your body changes. >> T A *lion*!
 Your heart runs. Your eyes open. Your mouth is dry. >> T In *one second*
 One small gland did all this. >> T TITLE
+@part 1
+Part one. A nerve that became a gland.
 @fig ef/sum/img/bc/bc-p14-18.png mask=.43,.64,1,.95 | A nerve that became a gland
 On the top of the kidney, the adrenal. In its centre, the medulla. >> F && O@"adrenal" .24,.21,.2,.17 && O@"medulla" .755,.3,.15,.18 && N@"centre" *Medulla* = the centre
 It comes from the neural crest. It is a nerve, but it speaks in the blood. >> F && N@"neural" From the *neural crest*
+@table w=.36 | Three catecholamines | Name | Where?
+There are three. Adrenaline. In the medulla, it is number one. >> + *Adrenaline* | 80 % of the medulla
+Noradrenaline. It is mostly in the nerves. >> + *Noradrenaline* | mostly in *nerve endings*
+And dopamine, in the brain. >> + *Dopamine* | mostly in the *brain*
+So, careful. The medulla is not the only one that makes them. >> F
+@part 2
+Part two. The assembly line.
 @fig ef/sum/img/bc/bc-p14-19.png w | The assembly line
 Start with phenylalanine. An amino acid. Not cholesterol! >> F && O@"phenylalanine" .2,.075,.21,.075
 Dopamine. Then noradrenaline. Then adrenaline. >> F && O@"Dopamine" .2,.585,.21,.075 && O@"noradrenaline" .2,.755,.21,.075 && O@"Then adrenaline" .2,.925,.21,.075
 Adrenaline is eighty percent of the secretion. >> F && O@"eighty" .84,.96,.12,.06
+@list | Two enzymes to know
+The slow step is the second one. Tyrosine hydroxylase. The product stops it. >> + *Tyrosine hydroxylase* | the brake is here
+The last one makes adrenaline. {PNMT|P N M T}. Keep this name. You need it for a tumour. >> + *PNMT* | noradrenaline → adrenaline
+@big | A trick to remember
+Phe, Ty, Do, Do, No, Ad. >> T *Phe · Ty · Do · Do · No · Ad* | phenylalanine, tyrosine, DOPA, dopamine, noradrenaline, adrenaline
+@part 3
+Part three. What wakes it up?
+@flow | From the fear to the blood
+Your eyes see a dog. It jumps. >> + eye: *Danger* | a dog jumps
+The hypothalamus gives the order. >> + brain: *Hypothalamus* | the order
+It runs in a nerve. Very fast. >> + neuron: *Splanchnic nerve* | very fast
+And the medulla opens. In one second. >> + adrenal: *Medulla* | adrenaline in the blood
 @list | What wakes it up?
 Fear, pain, sport. >> +@"Fear" *Fear*, pain, exercise
 Low blood pressure. Low oxygen. High carbon dioxide. >> +@"pressure" *Low* pressure && +@"oxygen" *Low* oxygen, high CO₂
 Low sugar, and cold. Careful, not high sugar. >> +@"Low sugar" *Low* sugar, cold | ✗ NOT high sugar
+@big | And the cortex helps
+Cortisol, from the cortex next door, helps to make adrenaline. >> T@"Cortisol" *Cortisol* and ACTH help the synthesis
+@part 4
+Part four. The locks. Alpha, and beta.
+@table w=.2 | Four locks | Lock | Where | What
+Alpha one. It closes the vessels of the skin. >> + *α1* | vessels, sphincters | closes
+Alpha two. The brake of the nerve itself. >> + *α2* | nerve endings | stops noradrenaline
+Beta one. The heart. You have one heart. >> + *β1* | *heart*, fat | faster, stronger
+Beta two. The lungs. You have two lungs. It opens them. >> + *β2* | *bronchi*, uterus, eye, liver | relaxes, opens, frees sugar
+@stage | Two drugs from beta two
+A doctor can use it. In asthma, open the bronchi. >> I l:lungs 26,42,1.6 | *asthma*: bronchi open
+And when a baby wants to come too early, relax the uterus. >> I u:uterus 74,42,1.6 | early labour: uterus *relaxes*
+@part 5
+Part five. Fight, or run!
 @vs Fight, or run! | On | Off
 The heart is faster. The bronchi open. Sugar and fat go in the blood. >> L@"heart" *heart* fast and strong && L@"bronchi" *bronchi* open && L@"Sugar" *sugar*, fat released
 The gut stops. The skin is pale. The uterus relaxes. >> R@"gut" *gut* && R@"skin" blood in the *skin* && R@"uterus" *uterus*
+@stage | Where does the blood go?
+The blood is like money. In danger, you spend it where you need it. >> I h:heart 50,30,1.4 | the *heart* sends
+More for the muscles, and the heart. >> I m:muscle 16,74,1.3 | muscle: *more* && A h m
+Less for the gut, the skin, and the kidney. >> I g:gut 84,74,1.3 | gut, skin, kidney: *less* && A h g
+@list | Look at the face
+The pupils are large. >> + *Eyes* | mydriasis
+The mouth is dry. >> + *Mouth* | dry: secretions stop
+But the hands are wet. Sweat is the exception. >> + *Hands* | wet: sweat is the exception
+And you cannot go to the toilet. >> + *Bladder* | relaxed, but closed
+@part 6
+Part six. Fuel.
+@flow | Fuel, now
+The muscle breaks its glycogen. >> + sugar: *Sugar* | muscle glycogen broken
+The fat opens. >> + food: *Fat* | lipolysis
+Insulin is off. No stock now! >> + lock: *Insulin* off | no storage
+And the body makes heat. >> + fire: *Heat* | metabolism ↑
+@part 7
+Part seven. The clean-up.
+@stage | Two cleaners
+It must stop, fast. First, the nerve takes it back. >> I n:neuron 18,34,1.4 | *taken back*
+Then {COMT|C O M T}. Seventy percent. >> I c:sponge 50,34,1.4 | *COMT* 70 %
+And {MAO|M A O}. Twenty percent. >> I m:sponge 82,34,1.4 | *MAO* 20 %
+The liver finishes, and the rest goes in the urine. >> I u:drop;c=#e8d44a 50,84,.9 | *urine*
 @fig ef/sum/img/bc/bc-p15-21.png w c=0,0,1,.86 cut | Where does it go?
 Two enzymes break it. {COMT|C O M T}, then {MAO|M A O}. In the urine, you find mostly {VMA|V M A}. >> F && O@"urine" .52,.09,.5,.1
+@part 8
+Part eight. Two tumours.
 @vs Two tumours | Pheochromocytoma | Neuroblastoma
 An adult, with attacks of high pressure. Most are benign. Measure metanephrines, in plasma. >> L@"adult" *adult*, 90 % benign && L@"pressure" *hypertension* && L@"metanephrines" plasma *metanephrines*
 A child, with a mass in the belly. It is malignant. It makes dopamine. Test the urine. >> R@"child" *child*, malignant && R@"dopamine" *dopamine* + VMA in urine
+@big | Why no adrenaline in the child?
+Remember {PNMT|P N M T}, the last enzyme? The neuroblastoma does not have it. So the line stops, and dopamine piles up. >> T@"does not" No *PNMT* → dopamine piles up
+@table w=.3 | One table for the exam | | Pheochromocytoma | Neuroblastoma
+Who? An adult. A small child. >> + *Who* | adult, 20–50 | small child
+Where? >> + *Where* | medulla, 90 % | adrenal, abdomen, chest, neck
+Good, or bad? >> + *Nature* | benign, 90 % | *malignant*
+And the test. Plasma, or urine. >> + *Test* | *plasma* metanephrines | *urine* dopamine + VMA
+@part 9
+Last part. At the exam.
 @quiz
 Adrenaline comes from cholesterol. True? >> ? Adrenaline comes from *cholesterol*?
 False. Phenylalanine. Cholesterol is for the cortex. >> = *False*: from phenylalanine
-@recap
-Keep three things. Phenylalanine, dopamine, noradrenaline, adrenaline. >> +@"Phenylalanine" *Phenylalanine* → dopamine → NA → adrenaline
+@tf | True or false?
+Phenylalanine is a catecholamine. >> ? *Phenylalanine* is a catecholamine
+False. It is only the start. >> f False: it is the *precursor*
+High sugar wakes the medulla. >> ? *High* sugar wakes the medulla
+False. Low sugar. >> f False: *low* sugar, low O₂, high CO₂, pain
+Beta receptors stop renin. >> ? β receptors *inhibit* renin
+False. They increase it. >> f False: they *stimulate* it
+The neuroblastoma makes a lot of adrenaline. >> ? Neuroblastoma: a lot of *adrenaline*
+False. Dopamine. >> f False: no PNMT, so *dopamine*
+@recap | Keep five things
+Keep five things. Phenylalanine, dopamine, noradrenaline, adrenaline. >> +@"Phenylalanine" *Phenylalanine* → dopamine → NA → adrenaline
 Low sugar wakes it. Not high sugar. >> + *Low* sugar wakes it, not high
+Beta one, the heart. Beta two, the bronchi. >> + *β1* = heart, *β2* = bronchi
+In the urine, {VMA|V M A}. >> + Urine: *VMA*, 80 %
 Adult, plasma. Child, urine. >> + Pheo = *plasma*. Neuroblastoma = *urine*

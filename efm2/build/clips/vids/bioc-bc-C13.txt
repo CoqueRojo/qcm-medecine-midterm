@@ -1,35 +1,107 @@
 !title: Water and salts: where does the water go?
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: Three tanks | Every day | Outside, inside | Water follows salt | The small vessels | Three hormones | Read the numbers | Sodium and potassium | Dry, or too full? | At the exam
 @open ef/sum/img/bc/bc-p58-113.png c=0,.05,.37,1
 You are a bag of water. Forty two litres. >> T You are *42 litres* of water
 If the water moves to the wrong place, you die. >> T In the *wrong* place, you die
 Who decides where it goes? >> T TITLE
+@part 1
+Part one. Three tanks.
 @fig ef/sum/img/bc/bc-p58-113.png | Sixty percent
 Most of it is inside the cells. Twenty eight litres. >> F && O@"inside" .715,.35,.28,.27 && N@"Twenty" *Inside* the cells: 28 L
 Then between the cells. And only three litres in the plasma. >> F && O@"between" .715,.72,.27,.07 && O@"plasma" .715,.83,.27,.05 && N@"three" *Plasma*: only 3 L
 A baby has more. An old person has less. >> F && N@"baby" *Baby* 75 %, old < 60 %
+@bars % 100 | Which tissue is wet?
+Muscle is wet. Seventy five percent. >> + Muscle | 75
+Bone is dry. >> + Bone | 22
+And fat, almost no water. So a woman has a little less water than a man. >> + Fat | 10
+@part 2
+Part two. Every day.
+@vs In = out | In: 2.5 L | Out: 2.5 L
+You drink most of it. Food gives some, too. >> L@"drink" *drinks*: the biggest part && L@"Food" *food*, and the body makes a little
+You lose it in the urine. And the skin, and the lungs. >> R@"urine" *urine* 1.5 L && R@"skin" skin, lungs 0.9 L && R@"lungs" stool 0.1 L
+@big | The scale does not lie
+A patient loses two kilos in two days. This is not fat. It is water! >> T@"water" Fast change of *weight* = *water*
+@part 3
+Part three. Outside, and inside.
 @fig ef/sum/img/bc/bc-p58-114.png w | Outside, inside
 Outside the cell, sodium. >> F && O@"sodium" .11,.58,.12,.36
 Inside, potassium. >> F && O@"potassium" .655,.6,.12,.34
+@stage | The pump
+Who keeps them apart? A pump. It works all day. >> I p:pump 50,42,2 | *Na⁺/K⁺* pump: uses ATP
+Sodium, out. >> I n:salt;s=Na 16,42,1.4 | *out* && A p n
+Potassium, in. >> I k:salt;s=K 84,42,1.4 | *in* && A p k
+@part 4
+Part four. Water follows the particles.
 @fig ef/sum/img/bc/bc-p58-115.png w | The rule of water
 Water goes to the side with more particles. Always. >> F && O@"more" .755,.46,.24,.32
 This is osmosis. And sodium counts the most. >> F
+@list | Three words
+As strong as the plasma. >> + *Isotonic* | equal to plasma
+Stronger. >> + *Hypertonic* | more concentrated
+Weaker. >> + *Hypotonic* | less concentrated
+@part 5
+Part five. The small vessels.
 @fig ef/sum/img/bc/bc-p59-116.png w | In the small vessels
 At the start, the heart pushes water out. >> F && O@"out" .185,.7,.06,.2
 At the end, the proteins pull it back. >> F && O@"back" .82,.7,.06,.2
+@big | Two words that look the same
+Osmotic. All the particles. Between the cell and the outside. Oncotic. Only the proteins. In the vessels. >> T@"Oncotic" *Osmotic* = all particles. *Oncotic* = proteins
+@part 6
+Part six. Three hormones.
 @list | Three hormones
 {ADH|A D H}. It keeps water, alone. >> + *ADH* | keeps water
 Aldosterone. It keeps water, and sodium. >> + *Aldosterone* | keeps water + Na⁺
 {ANP|A N P}, from the heart. It throws both out. >> + *ANP* | loses both
+@flow | You are dehydrated
+You run in the sun. The blood becomes strong. >> + sun: *You sweat* | blood concentrated
+The brain says, drink. >> + brain: *Thirst* | the brain wants water
+And it sends {ADH|A D H}. >> + pituitary: *ADH* | made by the hypothalamus
+The kidney keeps the water. The urine is dark, and small. >> + kidney: *Water* kept | little urine
+@part 7
+Part seven. Read the numbers.
 @list | The numbers
 Sodium, one hundred and thirty five to one hundred and forty five. >> + *Na⁺* 135–145
 Potassium, three point five to five point five. Over six point five, the heart is in danger. >> + *K⁺* 3.5–5.5 | > 6.5: danger
 Osmolarity. Two times sodium plus potassium, plus urea, plus glucose. >> + *Osmolarity* = 2 × (Na + K) + urea + glucose | 280–295
+@list | Protect the tube
+Red cells break? Potassium is false. >> x *Haemolysis*, delay | K⁺ falsely high
+No sodium heparin. It adds sodium! >> x *Sodium heparin* | Na⁺ falsely high
+Milky serum? Sodium looks low, but it is not. >> x *Milky* serum | false low Na⁺
+@part 8
+Part eight. Sodium, and potassium.
+@vs Sodium talks about water | Sodium low | Sodium high
+Low. He lost salt. Or he has too much water. >> L@"lost" *salt* lost (kidney, gut) && L@"much" too much *water*
+High. Not enough water. A fever, a diarrhoea. >> R@"Not" not enough *water* && R@"fever" fever, heat, diarrhoea
+@vs Potassium talks about the heart | Potassium low | Potassium high
+Low. Vomiting, diarrhoea. Or too much aldosterone. >> L@"Vomiting" *vomiting*, diarrhoea && L@"aldosterone" *aldosterone* ↑
+High. A sick kidney. Or cells that break, like in a burn. >> R@"kidney" *kidney* failure && R@"break" *burns*: cells break
+@stage | Why is potassium so dangerous?
+Potassium gives the electricity of the heart. >> I k:salt;s=K 16,42,1.4 | *K⁺* && I h:heart 50,42,1.6 | *electricity* && A k h
+Over six point five, the rhythm breaks. The heart can stop. >> I e:ecg;k=vf 84,42,1.4 | *> 6.5*: it can stop && A h e
+@part 9
+Part nine. Dry, or too full?
+@table w=.36 | Four patients | Where? | Too dry | Too full
+Outside the cells. Dry, he vomits. Full, he has oedema. >> + *Outside* the cells | vomiting, diarrhoea | *oedema*: heart, kidney, liver
+Inside the cells. Dry, he did not drink. Full, his sodium is too low, and the water enters. >> + *Inside* the cells | no water, no ADH | low *sodium*
+@part 10
+Last part. At the exam.
 @quiz
 Potassium is seven. The tube is red, haemolysed. What do you do? >> ? K⁺ = *7*, but the tube is *haemolysed*
 Take a new tube. It is falsely high. >> = *New tube*: falsely high
-@recap
-Keep three things. Sodium outside, potassium inside. >> +@"Sodium" *Na⁺* outside, *K⁺* inside
+@tf | True or false?
+Potassium is the main cation of the plasma. >> ? *K⁺* = main cation of the plasma
+False. Sodium. >> f False: *sodium*
+An old person has more water than a baby. >> ? The *old* have more water than babies
+False. The baby. >> f False: the *baby*, 75 %
+Water goes to the less concentrated side. >> ? Water goes to the *less* concentrated side
+False. To the more concentrated one. >> f False: to the *more* concentrated one
+Sodium tells you the osmolarity. >> ? *Natraemia* reflects the osmolarity
+True. >> v True: 2 × (Na + K) + urea + glucose
+@recap | Keep five things
+Keep five things. Sodium outside, potassium inside. >> +@"Sodium" *Na⁺* outside, *K⁺* inside
 Water goes to the concentrated side. >> + Water → the *concentrated* side
+The heart pushes, the proteins pull. >> + Heart *pushes*, proteins *pull*
+{ADH|A D H}, water. Aldosterone, water and salt. >> + *ADH* = water · *aldosterone* = water + salt
 Over six point five, emergency. >> + *K⁺ > 6.5* = emergency

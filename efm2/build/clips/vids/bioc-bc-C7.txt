@@ -1,32 +1,108 @@
 !title: The liver: read three stories in the blood
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: The factory | The bilirubin | The bile | The cells break | The bile is blocked | Two enzymes | The factory stops | Special tests | At the exam
 @open ef/sum/img/bc/bc-p34-55.png c=0,0,1,1
 Three patients. All three have a sick liver. >> T *Three* patients, three sick livers
 But their blood tells three different stories. >> T *Three* different stories
 Which one is this yellow man? >> T TITLE
+@part 1
+Part one. The factory.
 @fig ef/sum/img/bc/bc-p34-56.png | One factory, four jobs
 It changes sugar and fat. It makes albumin. It cleans the poisons. >> F && O@"It changes" .42,.23,.42,.22 && N@"albumin" Makes *albumin* && N@"cleans" *Cleans* the blood
 And it makes bile. One litre a day. >> F && O@"bile" .63,.49,.09,.1 && N@"bile" *Bile*: 1 L a day
+@fig ef/sum/img/bc/bc-p35-59.png | Zoom in
+Zoom in. Here, blood comes in. The portal vein, and the artery. >> F && O@"portal" .2,.45,.06,.17 && O@"artery" .25,.65,.06,.2 && N@"portal" 75 % *portal vein*, 25 % artery
+It passes between the cells, and goes out here, in the central vein. >> F && O@"central" .73,.55,.05,.35 && N@"central" Out: *centrilobular* vein
+The bile goes the other way! >> F && O@"bile" .28,.29,.09,.08 && N@"bile" Bile: the *opposite* way
+@part 2
+Part two. The bilirubin.
 @fig ef/sum/img/bc/bc-p34-58.png w | Follow the bilirubin
 An old red cell gives free bilirubin. It is toxic for the brain. >> F && O@"free" .37,.16,.18,.09
 The liver conjugates it. Now it can go in the bile. >> F && O@"conjugates" .73,.57,.18,.09
+@table w=.3 | Two bilirubins | | Free | Conjugated
+Free. It does not like water. It is toxic. >> + *Water* | not soluble, *toxic* | soluble
+Before the liver, or after. >> + *Where* | *before* the liver | *after* the liver
+Total minus conjugated is free. A simple question at the exam. >> + *Calculate* | total − conjugated | measured
+@big | When do you see yellow?
+The eyes first. Over thirty. Then the skin, over fifty. >> T Eyes *> 30* · skin *> 50* µmol/L
+@part 3
+Part three. The bile.
+@flow | A trip after lunch
+Between meals, bile waits in the gallbladder. >> + lock: *Gallbladder* | the store is closed
+Fat arrives in the gut. >> + food: *Fat* arrives | in the duodenum
+The gut sends {CCK|C C K}. The gallbladder squeezes. >> + gut: *CCK* | the gallbladder contracts
+And bile does two jobs. It kills the acid, and it cuts the fat in small drops. >> + drop;c=#b8a830: *Two jobs* | acid ↓, fat digestion
+@part 4
+Part four. Story one. The cells break.
 @fig ef/sum/img/bc/bc-p35-61.png | Story one: the cells break
 Cytolysis. The cell opens, and its enzymes go out. >> F && O@"cell opens" .19,.17,.2,.19 && N@"enzymes" *Cytolysis*
 {AST|A S T}, and {ALT|A L T}. {ALT|A L T} is more specific of the liver. >> F && N@"specific" AST, ALT *↑*: ALT = liver
+@table w=.3 | How high? | AST, ALT | Think of
+Very high. An acute hepatitis. A lot of cells die, together. >> + *Very* high | acute hepatitis: virus, drug, toxic
+A little high. A chronic hepatitis, or cholestasis. >> + *A little* | chronic hepatitis, cholestasis
+{AST|A S T} alone. The heart, or a muscle. >> + *AST* alone | heart attack, muscle
+@big | Careful with the tube
+A red cell has twenty times more {AST|A S T} than the plasma. So no haemolysis! >> T Red cell = *20×* more AST | avoid haemolysis
+@part 5
+Part five. Story two. The bile is blocked.
 @fig ef/sum/img/bc/bc-p35-61.png | Story two: the bile is blocked
 Cholestasis. A stone, or a tumour. The bile goes back in the blood. >> F && O@"stone" .17,.485,.16,.11 && N@"back" *Cholestasis*
 {ALP|A L P}, {GGT|G G T}, and conjugated bilirubin go up. This is our yellow man. >> F && N@"conjugated" ALP, GGT, conj. bilirubin *↑*
+@stage | Two results: up, and down
+The pipe is blocked. >> I s:stop 50,24,1.2 | *blocked*
+Up, in the blood. Bile acids. He scratches. And cholesterol. >> t@"Up" 24,56,36 blood *↑* && t@"scratches" 24,74,32 bile acids: *itch* && t@"cholesterol" 24,90,32 cholesterol ↑
+Down, in the gut. Pale stool, fat stool. No vitamin {K|K}. He bleeds. >> t@"Down" 76,56,36 gut *↓* && t@"Pale" 76,74,32 *pale*, fatty stool && t@"bleeds" 76,90,32 vitamin K ↓: *bleeds*
+@table w=.4 | Where is it blocked? | Outside the liver | Inside the liver
+Outside. A stone. >> + *Stone* | hepatitis
+Or a cancer of the pancreas. >> + *Cancer* of the pancreas head | cirrhosis
+Inside. Hepatitis, cirrhosis, metastases. >> + Cancer of the bile ducts | metastases
+@part 6
+Part six. Two enzymes, with traps.
+@vs Who lives where? | ALP | GGT
+{ALP|A L P}. Liver, and bone. So it is high in a child who grows, in a pregnancy, and after a fracture. >> L@"bone" liver *and bone* && L@"child" *child*, *pregnancy*: normal && L@"fracture" fracture that heals
+{GGT|G G T}. The most sensitive for the liver. But alcohol and drugs push it too. >> R@"sensitive" the most *sensitive* && R@"alcohol" *alcohol* && R@"drugs" some *drugs*
+@big | How to use both
+{ALP|A L P} is high. Bone, or liver? Look at {GGT|G G T}. If both go up, it is the bile. >> T@"both" ALP ↑ *+* GGT ↑ = *cholestasis*
+@part 7
+Part seven. Story three. The factory stops.
 @fig ef/sum/img/bc/bc-p35-61.png | Story three: the factory stops
 Insufficiency. What it makes goes down. Albumin, and clotting factors. >> F && O@"Insufficiency" .16,.8,.16,.13 && N@"Albumin" Albumin *↓*, clotting ↓
 What it cleans goes up. Ammonium. And the brain suffers. >> F && N@"Ammonium" NH₄⁺ *↑* → brain
+@stage | The road of ammonium
+Your cells burn protein. This makes ammonium. >> I m:muscle 14,42,1.3 | all cells: *NH₄⁺*
+Only the liver can clean it. It makes urea. >> I l:liver 50,42,1.5 | only the *liver* && A m l
+And the kidney throws urea out. >> I k:kidney 86,42,1.3 | *urea* out && A l k
+The liver stops? Ammonium goes to the brain. He is confused. >> I b:brain 50,86,.9 && t@"brain" 78,88,32 the brain *suffers*
+@table w=.4 | He bleeds. Why? | Cause | Reason
+Prothrombin time is long. Two possible reasons. The factory stops. >> + *Insufficiency* | it does not *make* the factors
+Or the bile is blocked. No vitamin {K|K}. >> + *Cholestasis* | no *vitamin K* absorbed
+@part 8
+Part eight. Special tests.
+@table w=.34 | Three names | Test | Disease
+{AFP|A F P}. A protein of the baby. In an adult, think of liver cancer. >> + *AFP* ↑ | liver *cancer*
+Alpha one antitrypsin. It is missing? Cirrhosis. >> + *α1-antitrypsin* ↓ | an inherited cirrhosis
+Ceruloplasmin carries copper. Low? Wilson. >> + *Ceruloplasmin* ↓ | *Wilson*: copper
 @big | Two traps
 {AST|A S T} alone? It can be a heart attack. >> T@"heart" AST alone: *heart*? muscle?
 {ALP|A L P} is high in a child, or a pregnant woman? Normal. >> T@"child" ALP ↑ in a *child* or in *pregnancy*: normal
+@part 9
+Last part. At the exam.
 @quiz
 {GGT|G G T} is high, alone. What do you ask the patient? >> ? *GGT* high, alone. What do you ask?
 Do you drink alcohol? >> = *Alcohol*?
-@recap
-Keep three things. Broken cells, {ALT|A L T}. >> +@"Broken" *Cytolysis*: AST, ALT
+@tf | True or false?
+Cholestasis makes {LDH|L D H} and glucose go up. >> ? Cholestasis: *LDH* and glucose ↑
+False. {ALP|A L P}, {GGT|G G T}, conjugated bilirubin. >> f False: *ALP, GGT*, conjugated bilirubin
+Ammonium is made only by the liver. >> ? Ammonium is *made* only by the liver
+False. Made everywhere, cleaned only by the liver. >> f False: made everywhere, *removed* by the liver
+{ALP|A L P} is higher in adults than in children. >> ? ALP is higher in *adults* than in children
+False. Children. >> f False: *children* (bone)
+Bile helps to absorb sugar. >> ? Bile helps to absorb *sugar*
+False. Fat. >> f False: *fat*
+@recap | Keep five things
+Keep five things. Broken cells, {ALT|A L T}. >> +@"Broken" *Cytolysis*: AST, ALT
 Blocked bile, {ALP|A L P} and {GGT|G G T}. >> + *Cholestasis*: ALP, GGT, conjugated bilirubin
 Tired liver, albumin down, ammonium up. >> + *Insufficiency*: albumin ↓, NH₄⁺ ↑
+{ALT|A L T}, liver. {AST|A S T}, also the heart. >> + *ALT* = liver · *AST* = also heart, muscle
+Ammonium, only the liver cleans it. >> + NH₄⁺: only the *liver* removes it

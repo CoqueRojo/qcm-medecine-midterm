@@ -1,34 +1,122 @@
 !title: A wrong result, before the machine
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: Three phases | The prescription | The patient | The arm and the tubes | The name | The road to the lab | Broken red cells | Check the machine | At the exam
 @open ef/sum/img/bc/bc-p7-5.png c=.1,.12,.9,.76
 Her potassium is very high. The doctor is afraid. >> T Potassium: *very high*
 But she is perfectly fine. >> T But she is *fine*
 The machine is good too. So who lied? >> T TITLE
+@part 1
+Part one. Three phases.
 @big | Three phases. One is dangerous
 Before the machine, the machine, and the result. >> T@"Before" *Before* → machine → result
 Sixty eight percent of the errors come before. >> T@"Sixty" *68 %* of errors: before the machine | the pre-analytical phase
+@stage | Think of a letter
+Think of a letter. The nurse writes it, and closes it. >> I n:syringe 14,42,1.4 | the *sample*
+Someone carries it. >> I c:car 50,42,1.4 | the *transport* && A n c
+And the lab opens it. If the letter is torn, or has no name, the best machine cannot help. >> I m:micro 86,42,1.4 | the *lab* && A c m && t@"torn" 50,84,36 torn letter = *wrong* result
+@table w=.34 | Three phases | Phase | What is it?
+Pre-analytical. Everything before the machine. Often outside the lab. >> + *Pre*-analytical | prescription, patient, sample, transport
+Analytical. The machine. The law controls it. >> + *Analytical* | the test, ruled by the GBEA (law)
+Post-analytical. The result, and the report. >> + *Post*-analytical | the result and its report
+@part 2
+Part two. The prescription.
+@list | Write it, or the lab cannot read the result
+The hour. Cortisol doubles, between night and morning. >> + *Hour* | cortisol doubles night → morning
+The age. A child who grows has a high {ALP|A L P}. It is his bones. >> + *Age* | child: ALP ↑ (bone growth)
+The sex. >> + *Sex* | testosterone
+And pregnancy. Her proteins look low. But she only has more water. >> + *Pregnancy* | proteins ↓: just diluted, ALP ↑
+@stage | He has a drip
+And the drip! Glucose goes in this arm. >> I b:drop;c=#3a9dcb 14,42,1.4 | the *drip* && I p:person 50,44,1.8 | the patient && A b p
+Then take the blood from the other arm. And write it on the paper. >> I s:syringe 86,40,1.5 | the *other* arm && A p s
+@part 3
+Part three. The patient.
 @list | Prepare the patient
 Fifteen minutes of rest. >> + *15 min* of rest
 No sport for twelve hours. Sport makes {CK|C K} four times higher. >> + *12 h* without sport | CK ×4
 No food. Eight hours for glucose, twelve for triglycerides. >> + *8 h* or *12 h* without food | glucose · triglycerides
 And take the blood in the morning, from seven to nine. >> + *7–9* am
+@list | Why rest?
+You stand up. The water leaves the vessels. So the proteins look higher. >> + *Standing* | proteins, calcium, cells ↑
+You are afraid. Cortisol, adrenaline and prolactin go up. >> + *Stress* | cortisol, adrenaline, prolactin ↑
+You had breakfast. The serum looks like milk. >> + *Food* | lipids ↑, milky serum
+@part 4
+Part four. The arm, and the tubes.
+@big | The arm
+The tourniquet, seven to ten centimetres above. Off in one minute. >> T@"seven" Tourniquet: *7–10 cm* above, off in *1 min*
+@bars % 12 | Too tight, too long?
+Too tight, or too long? The result is false. {AST|A S T} goes up by ten percent. >> + AST | 10 | +10 %
+And potassium, by six. >> + Potassium | 6 | +6 %
 @fig ef/sum/img/bc/bc-p7-5.png w | The tubes have an order
 The dry tube, first. >> F && O@"dry" .19,.42,.055,.33
 The orange one, thrombin, last. >> F && O@"orange" .81,.42,.055,.33
 Why? The product of one tube must not go into the next one. >> F
-@big | The arm
-The tourniquet, seven to ten centimetres above. Off in one minute. >> T@"seven" Tourniquet: *7–10 cm* above, off in *1 min*
+@table w=.4 | Which tube? | Tube | Remember
+Fluoride. It stops the cells from eating sugar. So, it is for glucose. >> + *Fluoride* | for *glucose*
+Citrate. One volume, for four volumes of blood. >> + *Citrate* | 1 volume : 4 volumes of blood
+{EDTA|E D T A}, just before fluoride. >> + *EDTA* | just before fluoride
+@list | With every tube
+Fill it to the line. >> y Fill to the *line* | the right volume
+Turn it gently, five to ten times. Don't shake. >> y Mix *gently* | 5 to 10 times, within 2 min
+Never pour one tube into another. >> x Never *transfer* | from one tube to another
+And use certified tubes. One time only. >> y *CE* mark | standard 14820, single use
+@part 5
+Part five. The name.
+@big | A perfect result, on the wrong patient
+A perfect result, on the wrong patient, is dangerous. >> T *Label* the tube, just after the sample
+@list | The lab refuses it
+No name? The lab refuses the tube. >> x No *name* | rejected
+The name is not the same on the paper? Refused. >> x *Different* name | rejected
+And it writes it down. The law asks for it. >> + *Non-conformity* | required by the GBEA and ISO 15189
+@part 6
+Part six. The road to the lab.
 @fig ef/sum/img/bc/bc-p7-6.png | The tube is waiting
 In the tube, the cells are still alive. They eat the glucose. It goes down. >> F && O@"glucose" .82,.54,.16,.09 && N@"down" Glucose *↓*
 And they lose their potassium. It goes up. >> F && O@"potassium" .7,.1,.3,.1 && N@"up" K⁺ *↑*
 So, less than two hours. Standing up, cold, and in the dark. >> F && N@"two" *< 2 h*, upright, cold, dark
+@flow | Four rules for the road
+Standing up. >> + tube: *Upright* | the clot stays down
+Fast. >> + clock: *< 2 hours* | cells are alive
+Cold, if you must wait. >> + snow: *4–8 °C* | if delayed
+And in the dark. Light destroys the bilirubin. >> + moon: *Dark* | bilirubin hates light
+@part 7
+Part seven. Broken red cells.
 @big | And if the red cells break?
 Haemolysis. Potassium goes up again. But not sodium, and not glucose. >> T@"Haemolysis" *Haemolysis*: K⁺ ↑ | not sodium, not glucose
+@stage | A cell is a bag
+A red cell is a bag. Inside, a lot of potassium, and enzymes. >> I r:rbc 20,42,1.7 | full of *K⁺* and enzymes
+It breaks. All goes out, in the serum. >> I t:tube;c=#e07a6a 76,42,1.7 | *red* serum && A r t
+So the machine reads a high potassium. But the patient is fine. >> t@"high" 50,88,36 K⁺, LDH, AST *falsely* high
+@list | Who breaks them?
+A tourniquet, too close and too tight. >> x *Tourniquet* | too close, too tight, too long
+A syringe. The blood turns and breaks. >> x *Syringe* | turbulence
+A small vein. >> x Small *vein* | difficult
+And a long road. >> x *Delay* | long transport
+But the vacuum tube protects. >> y *Vacuum* tube | it protects the cells
+@part 8
+Part eight. Check the machine.
+@fig ef/sum/img/bc/bc-p6-2.png w | The quality control
+Every day, we give the machine a sample that we know. >> F
+Near the middle line, it is good. >> F && O@"middle" .3,.49,.17,.12
+Above two lines, a warning. >> F && O@"warning" .443,.23,.05,.09
+Above three, stop. The results do not go out. >> F && O@"three" .845,.125,.05,.09
+@part 9
+Last part. At the exam.
 @quiz
 What breaks the red cells? The syringe, or the vacuum tube? >> ? Haemolysis: *syringe* or *vacuum tube*?
 The syringe. The vacuum tube protects them. >> = The *syringe*
-@recap
-Keep three things. Sixty eight percent of errors, before the machine. >> +@"Sixty" *68 %* of errors = pre-analytical
+@tf | True or false?
+A run to the lab makes creatinine go up. >> ? Sport raises *creatinine*
+False. Creatine kinase, {CK|C K}. >> f False: *creatine kinase* (CK)
+The tube travels lying down, at room temperature. >> ? Transport: *lying*, at room temperature
+False. Upright, and cold. >> f False: *upright*, cold, dark, < 2 h
+The vacuum system breaks the red cells. >> ? The *vacuum* system causes haemolysis
+False. It protects. >> f False: it *prevents* it
+Haemolysis changes sodium and glucose. >> ? Haemolysis changes *sodium* and glucose
+False. Potassium, and enzymes. >> f False: *K⁺* and cell enzymes
+@recap | Keep five things
+Keep five things. Sixty eight percent of errors, before the machine. >> +@"Sixty" *68 %* of errors = pre-analytical
+Fifteen minutes of rest, twelve hours without sport. >> + *15 min* rest, *12 h* no sport
 Upright, two hours, dark. >> + *Upright*, 2 hours, dark
+The tube waits. Glucose goes down, potassium goes up. >> + Waiting tube: glucose *↓*, K⁺ *↑*
 Potassium is high? First, check the tube. >> + High K⁺ → first check the *tube*

@@ -1,32 +1,117 @@
 !title: Thyroid hormones: read the blood in ten seconds
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: The factory | Two brothers | The car in the blood | Who is the boss? | What do they do? | Read two numbers | Who did it? | The treatment | At the exam
 @open ef/sum/img/bc/bc-p10-11.png c=.05,.1,.68,.95
 She is young. She loses weight, and she shakes. >> T She *shakes*, she loses weight
 You have only two numbers. {FT4|F T four}, and {TSH|T S H}. >> T Two numbers: *FT4*, *TSH*
 Can you find the disease? >> T TITLE
+@part 1
+Part one. The factory.
+@fig ef/sum/img/bc/bc-p9-9.png | The thyroid, in a microscope
+Look. Round bags. Follicles. Inside each bag, a stock. The colloid. >> F && O@"bags" .34,.62,.21,.3 && N@"Follicles" *Follicle* = one bag && N@"colloid" *Colloid* = the stock
+Around it, one layer of cells. They are the workers. >> F && O@"cells" .75,.7,.14,.12 && N@"workers" *Thyrocytes* = the workers
 @list | The factory
 The cell pumps iodide from the blood. It costs energy. It is active. >> +@"pumps" *Pump* iodide | active transport
 One enzyme does the big work. {TPO|T P O}. >> +@"T" *TPO* | puts iodine on thyroglobulin
+@flow | The assembly line
+Iodide enters. It costs energy. >> + pump: *Enter* | active transport of iodide
+{TPO|T P O} puts it on a big protein, thyroglobulin. >> + salt;s=I: *Iodine* + Tg | TPO, makes MIT and DIT
+{TPO|T P O} again, joins the pieces. >> + balance: *Couple* | TPO again
+And the cell cuts the protein, and frees the hormone. >> + scalpel: *Free* | lysosomes
 @fig ef/sum/img/bc/bc-p10-12.png w c=0,0,.92,.8 cut | Simple maths
 One plus two is three. {MIT|M I T} plus {DIT|D I T} is {T3|T three}. >> F && O@"three" .81,.15,.11,.16
 Two plus two is four. {DIT|D I T} plus {DIT|D I T} is {T4|T four}. >> F && O@"four" .81,.565,.11,.16
+@big | What goes out?
+Only {T3|T three}, and {T4|T four} go out. {MIT and DIT|M I T, and D I T} stay, and the iodine is used again. >> T Out: *T3* and *T4* | ✗ not MIT, ✗ not DIT
+@part 2
+Part two. Two brothers.
 @vs Two brothers | T4 | T3
 {T4|T four}. Ninety percent of the production. It lives one week. >> L@"Ninety" *90 %* of secretion && L@"week" lives *1 week*
 {T3|T three}. Ten times stronger. Most of it is made in the tissues. >> R@"Ten" *10×* stronger && R@"tissues" made in the *tissues*
+@flow | The tissue makes the strong one
+{T4|T four} arrives in the tissue. >> + tube: *T4* | 4 iodines
+A deiodinase takes one iodine off. >> + scalpel: *Deiodinase* | takes one iodine off
+And this is {T3|T three}. Much stronger. >> + bolt: *T3* | 3 iodines, 10× stronger
+And it goes inside the cell, to the genes. >> + dna: *Genes* | receptors inside the cell
+@part 3
+Part three. The car in the blood.
+@stage | In a car, or walking?
+In the blood, almost all the hormone sits in a car. The car is {TBG|T B G}. In the car, it does nothing. >> I b:car 24,42,1.8 | *TBG*: bound = inactive
+Only the hormone that walks can enter the cell. The free one. >> I p:person 76,42,1.6 | *free* = active
+So we measure the free ones. {FT4, and FT3|F T four, and F T three}. >> t@"measure" 50,88,38 measure *FT4*, *FT3*
+@part 4
+Part four. Who is the boss?
 @fig ef/sum/img/bc/bc-p10-14.png | Who is the boss?
 The hypothalamus orders the pituitary. {TSH|T S H} orders the thyroid. >> F && O@"hypothalamus" .39,.09,.4,.09 && O@"orders the thyroid" .39,.81,.33,.09
 When {T4|T four} goes up, it stops the boss. A negative feedback. >> F && O@"stops" .88,.45,.09,.35 && N@"feedback" *Negative* feedback
+@big | TSH, a very sensitive test
+A small change of {T4|T four} makes a big change of {TSH|T S H}. So we use a very sensitive test. >> T@"sensitive" *usTSH* | ultra-sensitive: the best detector
+@fig ef/sum/img/bc/bc-p11-16.png w | Give TRH, and look
+And if the brain is guilty, who? Give the order of the hypothalamus, {TRH|T R H}. >> F
+Normal. {TSH|T S H} goes up, then down. >> F && O@"up" .3,.23,.07,.1
+Nothing moves? The pituitary is dead. >> F && O@"pituitary" .84,.63,.14,.08
+It goes up, slowly, and stays? The hypothalamus. >> F && O@"hypothalamus" .85,.09,.14,.08
+@part 5
+Part five. What do they do?
+@stage | The accelerator
+They are the accelerator of every cell. More heat. >> I a:fire 16,30,1.3 | *heat*, energy
+The heart hears adrenaline better. It runs. >> I h:heart 50,30,1.3 | *pulse* ↑
+They finish the bone. >> I b:bone 84,30,1.3 | bone *growth*
+And they build the brain of the baby. >> I n:brain 30,80,1.3 | *brain* && I e:baby 70,80,1.3 | the baby
+@big | A baby without thyroid
+Without these hormones, the baby is small, and his brain does not grow. Cretinism. >> T@"Cretinism" *Cretinism* | dwarfism + mental retardation
+@table w=.28 | Too fast, too slow | | Hyper | Hypo
+Weight. >> + *Weight* | ↓, but he eats | ↑
+Heat. >> + *Heat* | too hot, sweats | too cold
+The heart. >> + *Heart* | fast | slow
+The head. >> + *Head* | nervous, no sleep | slow, sad
+The hand shakes. Think hyper. >> + *Sign* | *tremor* | dry skin, puffy eyes
+@part 6
+Part six. Read two numbers.
 @fig ef/sum/img/bc/bc-p11-15.png w | Two numbers, four diseases
 {T4|T four} high, {TSH|T S H} low. The gland works alone. Graves. >> F && O@"alone" .53,.26,.17,.17
 {T4|T four} low, {TSH|T S H} high. The gland is dying. Hashimoto. >> F && O@"dying" .845,.6,.17,.17
 Both go the same way? The problem is in the brain. >> F && O@"brain" .845,.26,.17,.17 && O@"brain" .53,.6,.17,.17
+@list steps | Always the same order
+{FT4|F T four} first. How much? >> + *FT4* = how much? | hyper, or hypo
+Then {TSH|T S H}. Where? >> + *TSH* = where? | gland, or brain
+Then the antibodies. Why? >> + *Antibodies* = why? | the cause
+@part 7
+Part seven. Who did it?
 @big | Who did it? Ask the antibodies
 Anti {TSH|T S H} receptor, Graves. Anti {TPO|T P O}, Hashimoto. >> T@"Graves" Anti-*TSH receptor* = Graves | anti-TPO, anti-Tg = Hashimoto
+@fig ef/sum/img/end/end-p11-20.png w | Graves: the button stays on
+In Graves, an antibody presses the button of the thyroid, day and night. And the eyes come out. >> F && O@"eyes" .78,.33,.19,.32
+@table w=.4 | The other causes | Hyper | Hypo
+Too fast. A hot nodule that works alone. >> + *Toxic* adenoma, goitre | iodine *deficiency*
+Pregnancy. The hormone {hCG|H C G} looks like {TSH|T S H}. >> + *Pregnancy* (hCG) | surgery, radiotherapy
+And amiodarone, a heart drug, full of iodine. Test before, then every six months. >> + *Amiodarone* | receptor mutation
+@big | A goitre
+A goitre does not say fast, or slow. It is only a big thyroid. >> T *Goitre* ≠ hyper. It can be both
+@part 8
+Part eight. The treatment.
+@stage | One pill a day
+The thyroid is slow? Give {T4|T four}, not {T3|T three}. >> I p:pill 20,42,1.5 | *T4*
+Why? It lives one week. So, one pill a day is enough. >> I c:clock 50,42,1.5 | half-life: *1 week*
+And the tissues make {T3|T three}, alone. >> I b:bolt 80,42,1.5 | tissues make *T3* && A p c && A c b
+@part 9
+Last part. At the exam.
 @quiz
 {T4|T four} is low, and {TSH|T S H} is low. Where is the problem? >> ? *FT4* low, *TSH* low. Where?
 Not the thyroid. The pituitary, or the hypothalamus. >> = *Central*: pituitary or hypothalamus
-@recap
-Keep three things. {TPO|T P O} makes the hormones, in the gland. >> +@"T" *TPO* makes T3 and T4 in the gland
+@tf | True or false?
+{TPO|T P O} turns {T4|T four} into {T3|T three}. >> ? *TPO* turns T4 into T3 in tissues
+False. Deiodinase. >> f False: *deiodinase*
+Iodide enters by passive transport. >> ? Iodide enters by *passive* transport
+False. Active. >> f False: *active*
+{T4|T four} high, {TSH|T S H} low. The brake is negative feedback. >> ? FT4 ↑, TSH ↓: *negative* feedback
+True. >> v True: think *Graves*
+Thyroid hormones make fewer adrenaline receptors. >> ? They *lower* adrenergic receptors
+False. More. >> f False: they make *more*
+@recap | Keep five things
+Keep five things. {TPO|T P O} makes the hormones, in the gland. >> +@"T" *TPO* makes T3 and T4 in the gland
 Deiodinase makes {T3|T three}, in the tissues. >> + *Deiodinase* makes T3 in tissues
+Only the free hormone works. >> + Only the *free* hormone works
 Opposite, the thyroid. Same way, the brain. >> + *Opposite* = thyroid. *Same* way = central
+Graves, antibody to the {TSH|T S H} receptor. Hashimoto, {TPO|T P O}. >> + *Graves*: anti-TSH-R. *Hashimoto*: anti-TPO

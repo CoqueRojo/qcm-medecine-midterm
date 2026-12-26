@@ -1,36 +1,114 @@
 !title: The kidney: is the filter working?
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: Filter, tube, hormones | Two wastes | Clearance | How serious? | When it fails | Look at the urine | Protein | Test the tubes | At the exam
 @open ef/sum/img/bc/bc-p38-64.png c=0,0,.82,.95
 Two men have the same creatinine. >> T Same *creatinine*
 One is a bodybuilder. One is a very thin old man. >> T A *bodybuilder*, a thin old man
 Only one of them has sick kidneys. Which one? >> T TITLE
+@part 1
+Part one. Filter, tube, hormones.
 @fig ef/sum/img/bc/bc-p38-64.png w | A filter, and a long tube
 The glomerulus filters the blood. >> F && O@"filters" .12,.16,.125,.18
 The tubes take back what the body needs. >> F && O@"tubes" .5,.45,.27,.45
 @list | Not only a filter
 Water, salt, and acid. >> +@"Water" *Water*, salts, acid–base
 And it makes hormones. Renin, for the pressure. {EPO|E P O}, for the red cells. And active vitamin D. >> +@"Renin" *Renin* | blood pressure && +@"E" *EPO* | red cells && +@"vitamin" active *vitamin D* | calcium
+@big | A coffee filter
+Think of a coffee filter, then a belt that sorts. The filter lets the small things go. The belt takes back the good ones. >> T@"coffee" *Glomerulus* = filter. *Tubule* = sorting belt
+@part 2
+Part two. Two wastes.
 @vs Two wastes | Creatinine | Urea
 Creatinine comes from the muscle. It does not depend on food. >> L@"muscle" from the *muscle* && L@"food" not from *food*
 Urea comes from the liver. It changes with meat, and with water. >> R@"liver" made in the *liver* && R@"meat" changes with *protein*, water
+@table w=.34 | Two wastes, one table | | Creatinine | Urea
+Normal numbers. For a man, nine to twelve. >> + *Normal* | man 9–12, woman 6–11 mg/L | 0.15–0.45 g/L
+Where does it come from? >> + *From* | muscle | liver, from ammonia
+He eats a steak. Only urea moves. >> + *A big steak* | no change | *↑*
+He does not drink. Only urea moves. >> + *He drinks little* | no change | *↑*
 @big | So, the thin old man
 He has little muscle. A normal creatinine can lie. Use cystatin {C|C}. >> T@"cystatin" Little muscle → *cystatin C* | more accurate, and early
+@list | When do you use cystatin?
+In a child, or an old patient. >> + *Child*, old patient | little muscle
+A cirrhotic, or a patient who does not eat. >> + *Cirrhosis*, malnutrition | little muscle
+But it costs more. So it is second. >> x It is *expensive* | second line
+@part 3
+Part three. Clearance.
+@stage | How much blood is cleaned?
+Clearance. In one minute, how much plasma is cleaned? >> I t:tube 16,40,1.4 | *plasma* P && I f:filter 50,40,1.5 | the *filter* && I u:drop;c=#e8d44a 84,40,1.4 | *urine* U && A t f && A f u
+Look at the waste in the urine. Look at the waste in the blood. Compare. >> t@"Compare" 50,86,36 compare *urine* and *blood*
 @big | Clearance
 Urine, times volume, over plasma. >> T@"Urine" *U × V / P* | plasma cleaned per minute
+@table w=.36 | What is normal? | | mL per minute
+A woman. One hundred and ten. >> + *Woman* | 110 ± 20
+A man. One hundred and thirty. >> + *Man* | 130 ± 20
+@big | The error of every day
+The patient forgets to keep all his urine. So today, we use a formula, with the blood only. >> T@"formula" Bad *collection* = false result → use a *formula*
+@part 4
+Part four. How serious?
 @fig ef/sum/img/bc/bc-p38-66.png w | Is it serious?
 More than seventy, not bad. Fifty to seventy, moderate. >> F && O@"moderate" .43,.33,.08,.23
 Under twenty, severe. Under five, dialysis. >> F && O@"severe" .085,.33,.06,.23 && O@"dialysis" .02,.33,.025,.23
+@list num | What does he feel?
+At the beginning, nothing. >> + *50–70* | moderate, often silent
+Then, it is significant. >> + *20–50* | significant
+Then all the problems are here. >> + *5–20* | severe: most disorders
+Then, a machine, or a new kidney. >> x *< 5* | dialysis, or transplant
+@part 5
+Part five. When it fails.
 @list | When the kidney fails
 Potassium goes up. Over six point five, the heart can stop. >> +@"Potassium" *K⁺ ↑* | > 6.5: danger
 Acid stays. Calcium goes down, phosphate goes up. >> +@"Acid" *Acidosis* && +@"Calcium" *Ca ↓*, P ↑, PTH ↑
+@flow | Why is the bone sick?
+The kidney does not wake vitamin D. >> + kidney: *Vitamin D* off | not activated
+So the gut takes less calcium. >> + gut: *Calcium* ↓ | less absorbed
+The parathyroids shout. >> + thyroid: *PTH* ↑ | they shout
+And they eat the bone. >> + bone;crack=1: *Bone* sick | osteodystrophy
+@list | And also
+No {EPO|E P O}. He is pale. >> + No *EPO* | few red cells
+Uric acid goes up. >> + *Uric acid* ↑ | not thrown out
+@part 6
+Part six. Look at the urine.
 @list | Look at the urine
 Normal, zero point seven five to two litres. Less than zero point one, anuria. >> +@"Normal" Normal *0.75–2 L* a day && +@"Less" *< 0.1 L* | anuria
 Very little albumin, thirty to three hundred milligrams. The first sign, in a diabetic. >> +@"thirty" Microalbuminuria *30–300* mg | the early sign
+@table w=.36 | How much in one day? | Volume | Name
+More than two and a half litres. >> + *> 2.5 L* | polyuria: diabetes insipidus, or he drinks a lot
+Less than zero point six. >> + *< 0.6 L* | oliguria
+Almost nothing. >> + *< 0.1 L* | anuria: acute failure
+@big | A trap
+He urinates well. So his kidneys are fine? Not always. >> T@"Not" Normal *volume* ≠ normal *kidney*
+@part 7
+Part seven. Protein in the urine.
+@stage | A hole in the filter
+Protein is too big for the filter. If you find it in the urine, there is a hole. >> I p:antibody 18,42,1.4 | *protein* && I f:filter 52,42,1.6 | a *hole* && I u:drop;c=#e8d44a 86,42,1.3 | in the *urine* && A p f && A f u
+@list num | Two steps
+First, a strip. It is quick. >> + *Strip* | quick, to screen
+Then, the urine of one day. >> + *24 hours* | to confirm
+More than one hundred and fifty milligrams, every time. It is a disease. >> x *> 150 mg*, permanent | the kidney is damaged
+But after sport, or fever? A little protein can be normal. >> y After *effort*, standing | functional, it goes away
+@part 8
+Part eight. Test the tubes.
+@vs Two tests of the tubes | glass;f=0: Don't drink | glass;f=1: Drink a lot
+All night, no water. A good kidney makes strong urine. >> L@"strong" *concentrated*: > 800 mOsm/kg
+Now, drink a lot. A good kidney makes light urine, very fast. >> R@"light" *diluted*: near 100 mOsm/kg && R@"fast" 80 % out in 5 h
+@part 9
+Last part. At the exam.
 @quiz
 High urea, normal creatinine, a lot of meat. Sick kidney? >> ? Urea *↑*, creatinine *normal*, a lot of meat
 Not sure. Urea follows the food. >> = Not sure: *urea* follows food and water
-@recap
-Keep three things. Creatinine, muscle. Urea, liver. >> +@"Creatinine" *Creatinine* = muscle. *Urea* = liver
+@tf | True or false?
+Cystatin {C|C} is for a patient with big muscles. >> ? Cystatin C: for *big* muscles
+False. Small muscles. >> f False: *low* muscle mass
+Creatinine comes from the ammonia of the liver. >> ? *Creatinine* comes from ammonia, in the liver
+False. That is urea. >> f False: that is *urea*
+The nephron controls the heart rate. >> ? The nephron controls the *heart rate*
+False. Water, acid, wastes. >> f False: water, acid–base, toxins
+Clearance explores the tubules. >> ? Clearance explores the *tubules*
+False. The filter. >> f False: the *glomerular* filter
+@recap | Keep five things
+Keep five things. Creatinine, muscle. Urea, liver. >> +@"Creatinine" *Creatinine* = muscle. *Urea* = liver
 {U V over P|U, V, over P}. >> + Clearance = *U × V / P*
+Little muscle, cystatin {C|C}. >> + Little muscle → *cystatin C*
+Thirty to three hundred. The first sign. >> + Albumin *30–300* mg/24 h = first sign
 Potassium over six point five, emergency. >> + *K⁺ > 6.5* = emergency

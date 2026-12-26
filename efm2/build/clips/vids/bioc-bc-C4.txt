@@ -1,31 +1,107 @@
 !title: Insulin: the hormone that stores
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: The only one | Two chains, one spare part | How sugar rings the bell | The sugar | Fat and protein | The genes | The diabetic | At the exam
 @open ef/sum/img/bc/bc-p17-22.png c=.02,.03,.98,.97
 In your pancreas, there are small islands. >> T Small *islands* in the pancreas
 Without them, you die in a few months. >> T Without them, you *die*
 They make insulin. >> T TITLE
+@part 1
+Part one. The only one.
 @big | The only one
 Many hormones raise the sugar. Only one lowers it. >> T@"Only" The *only* hormone that lowers glucose
+@table w=.36 | The islands | Cell | It makes
+In the islands, two workers. The beta cell makes insulin. >> + *Beta* cell | *insulin*: sugar ↓
+The alpha cell makes glucagon. Don't mix them. It is a classic trap. >> + *Alpha* cell | glucagon: sugar ↑
+@stage | The manager of a big shop
+Think of the manager of a big shop. After the meal, the trucks arrive. >> I c:car 16,42,1.5 | after the *meal*
+He puts all in the stores. The liver, the muscle, the fat. >> I l:liver 58,20,1.1 && I m:muscle 58,52,1.1 && I f:drop;c=#e0a030 58,84,1 && A c l && A c m && A c f && t@"stores" 84,52,38 the *stores*
+And when he is there, nobody takes anything out! >> t@"nobody" 84,72,34 nothing goes *out*
+@part 2
+Part two. Two chains, and a spare part.
 @fig ef/sum/img/bc/bc-p18-27.png w c=0,0,1,.85 cut | Two chains, and a spare part
 Chain A, twenty one amino acids. Chain B, thirty. Three bridges hold it. >> F && O@"Chain A" .25,.2,.24,.19 && O@"Chain B" .3,.69,.31,.17
 This part is the {C|C} peptide. An enzyme cuts it. >> F && O@"part" .69,.43,.08,.32
 They go out together, in the same number. So {C|C} peptide tells you what the patient makes himself. >> F
+@flow | How is it made?
+The gene is on chromosome eleven. >> + dna: *Gene* | chromosome 11
+First, one long chain. {A, B, and C together|A. B. and C. Together}. Pro-insulin. >> + salt;s=ABC: *Pro-insulin* | A + B + C
+It waits in small bags. >> + battery: *Granules* | it waits for the meal
+An enzyme cuts the {C|C}. >> + scalpel: *Cut* | insulin + C-peptide
+@big | A useful trick
+He injects insulin. How much does he make himself? Ask the {C|C} peptide. The syringe does not contain it! >> T@"Ask" *C-peptide* = his *own* insulin
+@part 3
+Part three. How sugar rings the bell.
 @fig ef/sum/img/bc/bc-p18-29.png w mask=.86,.45,1,.63 | How sugar rings the bell
 Glucose enters the beta cell. It makes {ATP|A T P}. >> F && O@"Glucose" .08,.08,.09,.09 && O@"makes" .37,.28,.23,.08
 {ATP|A T P} closes the potassium door. >> F && O@"potassium" .32,.42,.22,.08
 Then the calcium door opens. And insulin jumps out. >> F && O@"calcium" .35,.68,.21,.08 && O@"insulin" .75,.37,.08,.28
+@flow | Say it in five words
+Learn it in five words. Sugar. >> + sugar: *Sugar* | enters the beta cell
+{ATP|A T P}. >> + battery: *ATP* ↑ | the energy
+Potassium, closed. >> + lock: *K⁺* closed | depolarisation
+Calcium, open. >> + channel;open=1: *Ca²⁺* opens | calcium enters
+Insulin, out. >> + key: *Insulin* out | exocytosis
+@big | And it refills itself
+Insulin also talks to its own beta cell. Make more! The stock comes back quickly. >> T@"Make" *Autocrine*: insulin → its own gene → new stock
+@part 4
+Part four. The sugar.
 @fig ef/sum/img/bc/bc-p19-30.png w | One order: store!
 The liver and the muscle make glycogen. The liver stops making sugar. >> F && O@"liver" .18,.17,.17,.2 && O@"muscle" .52,.17,.15,.16
 The fat cell makes fat, and stops burning it. >> F && O@"fat cell" .85,.17,.13,.2
+@vs In the liver and the muscle | On | Off
+On. Make glycogen, and burn sugar. >> L@"glycogen" *glycogen* synthesis && L@"burn" *glycolysis*
+Off. No new sugar. No breaking of glycogen. And the liver closes its door. >> R@"new" *gluconeogenesis* && R@"breaking" *glycogenolysis* && R@"door" glucose *exit* from the liver
+@list | Sugar never travels alone
+Glucose enters with sodium. Insulin helps this too. >> + Glucose *+ Na⁺* | co-transport ↑
+@part 5
+Part five. Fat, and protein.
+@stage | The fat cell fills up
+Fatty acids enter. >> I a:dots;c=#c98b1a 14,26,1.2 | *fatty acids* && I f:drop;c=#e0a030 54,48,1.7 | the *fat* cell && A a f
+Glucose enters too, and becomes fat. >> I s:sugar 14,76,1.2 | *glucose* && A s f
+And the exit is closed. No lipolysis. >> I l:lock 88,48,1.3 | *lipolysis* stopped && B f l
+@stage | And the muscle grows
+Amino acids enter the muscle. >> I f:food 18,42,1.4 | *amino acids* && I m:muscle 72,42,1.8 | the *muscle* && A f m
+It builds protein. It does not break it. >> t@"builds" 50,88,38 build *yes*, break *no*
+@part 6
+Part six. The genes.
+@list | Insulin talks to the DNA
+It turns on the genes that make fat. >> y *Make fat* | fatty acid synthase
+And the genes that burn sugar. >> y *Burn sugar* | glucokinase, pyruvate kinase
+And it turns off the genes that make new sugar. >> x *New sugar* | gluconeogenesis
+@part 7
+Part seven. The diabetic.
+@list | To say diabetes
+The fasting glucose. >> + *Fasting* glucose | the first test
+{HbA1c|H B A one C}. >> + *HbA1c* | by HPLC
+Sugar and ketones in the urine. >> + *Urine* | glucose, ketones
 @list | Follow a diabetic
 Glucose, every month. >> + *Glucose* | every month
 {HbA1c|H B A one C}, every two to three months. >> + *HbA1c* | every 2–3 months
 His haemoglobin is sick? Then fructosamine, every fifteen days. >> + *Fructosamine* | every 15 days, if haemoglobin disease
+@big | Why fructosamine?
+{HbA1c|H B A one C} is sugar on the haemoglobin. If the haemoglobin is sick, the number lies. >> T Sick *haemoglobin* → HbA1c lies → *fructosamine*
+@list | And search the damage
+The fat in the blood. >> + *Lipids* | heart, arteries
+A little albumin in the urine. >> + *Microalbuminuria* | the kidney starts to suffer
+And creatinine. >> + *Creatinine*, urea | the kidney
+@part 8
+Last part. At the exam.
 @quiz
 Glucose opens the potassium door of the beta cell. True? >> ? Glucose *opens* the K⁺ door. True?
 False. {ATP|A T P} closes it. Then calcium comes in. >> = *False*: ATP closes K⁺, then Ca²⁺ enters
-@recap
-Keep three things. Twenty one, thirty, three. A, B, bridges. >> +@"Twenty" *21*, *30*, *3*: A chain, B chain, bridges
+@tf | True or false?
+Insulin comes from the alpha cells. >> ? Insulin comes from the *alpha* cells
+False. Beta. >> f False: *beta* cells
+The {C|C} peptide is recycled, not secreted. >> ? *C-peptide* is recycled, not secreted
+False. It goes out with insulin. >> f False: secreted *with* insulin
+Insulin blocks the entry of fat in the fat cell. >> ? Insulin *blocks* fatty acids into the fat cell
+False. It helps it. >> f False: it *helps* them in, lipolysis ↓
+Insulin makes the liver give glucose. >> ? Insulin: glucose *leaves* the liver
+False. It stores. >> f False: it *stores*
+@recap | Keep five things
+Keep five things. The only hormone that lowers sugar. >> +@"only" The *only* one that lowers sugar
+Twenty one, thirty, three. A, B, bridges. >> +@"Twenty" *21*, *30*, *3*: A chain, B chain, bridges
 {C|C} peptide goes out with insulin. >> + *C-peptide* leaves with insulin
+Potassium closed, calcium open. >> + K⁺ *closed*, Ca²⁺ *open*
 Insulin stores. It stops the burning of fat. >> + Insulin *stores*, lipolysis ↓
