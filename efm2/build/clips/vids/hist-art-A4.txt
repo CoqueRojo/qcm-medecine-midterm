@@ -1,32 +1,103 @@
 !title: Emotional intelligence
 !sub: Art and Medicine
 !ac: #9d174d
+!parts: What is it? | One: know yourself | Your personality | Two: regulate | Three: motivation | Four: empathy | Five: relations | Say no, with respect | At the exam
 @open img/h/anger.png c=0,0,1,1
 All you care about is money! >> T "All you care about is *money*!"
 You slept three hours. You want to shout back. >> T You want to *shout* back
 What do you do now? >> T TITLE
+@part 1
+Part one. What is it?
 @big | What is it?
 It is not to be always calm, or always nice. >> T@"calm" ✗ NOT always *calm*
 It is to choose your answer. And not to explode. >> T@"choose" *Choose* your answer | do not just react
-@list | The STOP tool
-S. Stop. T. Take a breath. >> +@"Stop" *S*top && +@"breath" *T*ake a breath
-O. Observe. P. Proceed. >> +@"Observe" *O*bserve && +@"Proceed" *P*roceed
-Then you say, I understand that you are very worried. >> +@"worried" "You are very *worried*…"
+@stage | Drive a car
+Know your car. And what you do not see. That is one. >> I c:car 50,38,1.8 && t@"Know" 18,24,34 1 *know* your car
+Someone cuts the road. Brake! Don't shout. Two. >> t@"Brake" 18,52,34 2 *brake*, don't shout
+Remember where you go. Three. >> t@"Remember" 18,80,34 3 know *where* you go
+Why does the other driver run? Four. And show where you turn. Five. >> t@"Why" 82,24,34 4 *why* does he run? && t@"turn" 82,52,34 5 *signal*, clearly
+@part 2
+Part two. One. Know yourself.
 @fig img/h/social.png w | One: know yourself
 Four social styles. Which one are you? >> F
 Two questions make this map. How much do you push? How much do you show? >> F
 There is no best one. >> F
+@table w=.27 | The four styles | Style | Wants | Risk
+The analytical. Facts, facts, facts. >> + *Analytical* | facts, precision | cold, perfectionist
+The driver. Let's go, now! >> + *Driver* | results, speed | impatient, hard
+The amiable. Is everybody all right? >> + *Amiable* | harmony, listening | avoids conflict
+The expressive. I have an idea! >> + *Expressive* | ideas, novelty | disorganised
+@big | What do you do with it?
+Don't become another person. Adapt. With an analytical patient, give him the numbers. >> T@"Adapt" No best style: *adapt*
+@part 3
+Part three. Your personality.
+@table w=.4 | The Big Five | Trait | High means
+Openness. You are curious. >> + *Openness* | curious, creative
+Conscientiousness. You finish your work. >> + *Conscientiousness* | organised, reliable
+Extraversion. You like people. >> + *Extraversion* | energy, sociable
+Agreeableness. You trust, you help. >> + *Agreeableness* | cooperative, kind
+Neuroticism. The stress touches you more. >> + *Neuroticism* | sensitive to stress
+@big | Not boxes
+You are not in a box. It is a line, from a little, to a lot. >> T@"line" ✗ NOT boxes | a *continuum*
+@stage | Third visit, and no treatment
+He comes for the third time. He did not take his drugs. I think, he makes no effort! >> I a:doctor 18,42,1.5 | "no *effort*!" && I p:person 82,42,1.5
+Stop. Why am I angry? >> t@"Why" 18,86,34 *why* am I angry?
+Then I ask him. No money. Or bad side effects. >> A a p && t@"money" 50,24,34 no *money*? && t@"side" 50,60,34 *side effects*?
+@big | The reality gap
+I think, I am so patient! But the nurses say, he never waits. >> T@"nurses" Who I *think* I am ≠ how I *act*
 @fig img/h/dk.png w | The trap of the beginner
 You read one page. You know everything! >> F && O@"everything" .28,.385,.035,.05
 You read the book. You know nothing! >> F && O@"nothing" .525,.665,.035,.042
 The less we know, the more we may think we know. Dunning and Kruger. >> F
-@big | Two and three
-Two. Regulate. Feel it, but do not let it drive. >> T@"Regulate" *Regulation* | feel, but stay the driver
-Three. Motivation. You can lose hope. Then you find the meaning again. >> T@"Motivation" *Motivation* | find the meaning again
+@part 4
+Part four. Two. Regulate.
+@list | The STOP tool
+S. Stop. T. Take a breath. >> +@"Stop" *S*top && +@"breath" *T*ake a breath
+O. Observe. P. Proceed. >> +@"Observe" *O*bserve && +@"Proceed" *P*roceed
+Then you say, I understand that you are very worried. >> +@"worried" "You are very *worried*…"
+@vs He shouts: it is all about money! | no: I explode | ok: I choose
+You can not talk to me like that! >> L@"talk" "You have *no right*!"
+I understand, you are very worried. I will explain what we do now. >> R@"worried" "You are very *worried*" && R@"explain" "I will *explain*"
+@big | A trap
+To regulate is not to be cold. You feel, but you choose. >> T@"cold" Regulation ≠ *cold* | you feel, and you choose
+@part 5
+Part five. Three. Motivation.
+@vs Where does it come from? | Inside: intrinsic | Outside: extrinsic
+From inside. I like it. It has a meaning. >> L@"like" *interest*, curiosity && L@"meaning" *meaning*
+From outside. The money, the grade, the prize. >> R@"money" *reward*, salary && R@"grade" evaluation, promotion
+@big | Can you have both?
+Yes. They live together. >> T@"together" Both can *coexist*
+@list | A chronic patient. No result, again
+It is not your failure. >> x Not a *failure* | don't take it personally
+Change the goal, with him. >> + New *goals* | with the patient
+Less pain, more freedom. That is a success too! >> y *Success* | relief, autonomy, quality of life
+And know your limits. Or you will burn. >> + Your *limits* | avoid burnout
+@big | And when you lose hope?
+A motivated doctor also has bad days. Then he finds the meaning again. >> T@"bad" *Bad* days happen && T@"meaning" Then, find the *meaning* again
+@part 6
+Part six. Four. Empathy.
 @list | Four: empathy has three sides
 I understand you. Cognitive. >> +@"understand" *Cognitive* | I understand
 I feel with you. Emotional. >> +@"feel" *Emotional* | I feel
 And I show it. Behavioural. >> +@"show" *Behavioural* | I show it
+@stage | The same patient, three times
+He says, I don't know what to do any more. >> I p:face;m=sad 50,30,1.5
+I understand, it is too much for him. Cognitive. >> I a:brain 14,64,1.2 | I *understand* && A p a
+It touches me. Emotional. >> I b:heart 50,78,1.1 | I am *touched*
+And I say, let's talk about what is the heaviest for you. Behavioural. >> I c:ear 86,64,1.2 | I *show* it && A p c
+@list | Do not mix
+I understand you. It does not mean, I agree. >> x Understand ≠ *agree* | cognitive empathy
+I don't need to feel exactly the same. >> x Empathy ≠ the *same* emotion | understand, and show it
+Look at his life. Money, family, culture. But ask him, don't guess! >> + *Social* awareness | explore, don't assume
+@part 7
+Part seven. Five. Relations.
+@vs First, validate the emotion | no: Don't say | ok: Say
+Don't worry, it is nothing. >> L@"worry" "Don't *worry*"
+Be positive! >> L@"positive" "Be *positive*!"
+I understand that it worries you. >> R@"worries" "It is *worrying* for you"
+I see that you are very angry. Help me to understand. >> R@"angry" "You are very *angry*, tell me"
+@big | Careful
+The emotion is real. But I don't have to say yes to everything. >> T@"yes" *Validate* ≠ approve
 @list | Five: talk without a fight
 I see that you are late. >> +@"see" *Observation* | you are late
 I feel worried. >> +@"worried" *Feeling* | I am worried
@@ -34,10 +105,36 @@ I need to count on you. >> +@"need" *Need* | to count on you
 Can you call me next time? >> +@"call" *Request* | can you call me?
 @big | Its name
 Nonviolent communication. Marshall Rosenberg. >> T@"Rosenberg" *Nonviolent Communication* | Marshall Rosenberg
+@part 8
+Part eight. Say no, with respect.
+@stage | Three ways to answer
+Passive. I say nothing. >> I a:face;m=sad 16,42,1.4 | *passive*: I say nothing
+Aggressive. I shout. >> I c:face;m=pain 84,42,1.4 | *aggressive*: I impose
+Assertive. I say it, clearly. And I respect you. >> I b:face;m=talk 50,42,1.6 | *assertive*: clear + respect
+@big | A good sentence
+I can not continue, if we insult each other. Let's start again, calmly. >> T@"insult" "Not if we *insult* each other" && T@"calmly" "Let's start again, *calmly*"
+@list num | We do not agree. What do I do?
+Listen first. >> + *Listen* | before you explain
+Say his idea, with your words. >> + *Rephrase* | his arguments
+Then say yours. Never, you always do this! >> + *Explain* yours | no "you always…"
+And find what you both want. >> + Shared *goal* | first understand, not convince
+@part 9
+Last part. At the exam.
 @quiz
 In {STOP|stop}, what is the O? >> ? *STOP*: what is the *O*?
 Observe. And P is proceed. >> = *Observe*. P = proceed
-@recap
-Keep three things. Stop, breathe, observe, proceed. >> +@"breathe" *STOP*: stop, breath, observe, proceed
-Self, regulation, motivation, empathy, relations. >> + *5*: self, regulation, motivation, empathy, relations
+@tf | True or false?
+A good doctor is always calm, and always positive. >> ? Emotional intelligence = always *calm*
+False. You choose your answer. >> f False: *choose* your response
+The four social styles are introversion and extraversion. >> ? Social styles = *introvert, extravert*
+False. Assertiveness, and responsiveness. >> f False: *assertiveness*, responsiveness
+In {STOP|stop}, P is pause. >> ? *STOP*: P = pause
+False. Proceed. >> f False: *Proceed*
+You can improve your emotional intelligence. >> ? Emotional intelligence can *grow*
+True. With practice, and with mistakes. >> v True: experience, *reflection*
+@recap | Keep five things
+Keep five things. Self, regulation, motivation, empathy, relations. >> +@"Self" *5*: self, regulation, motivation, empathy, relations
+Stop, breathe, observe, proceed. >> + *STOP*: stop, breath, observe, proceed
+Understand, feel, show. >> + *Empathy*: cognitive, emotional, behavioural
 Observation, feeling, need, request. >> + *NVC*: observation, feeling, need, request
+Clear, and respectful. >> + *Assertive*: clear and respectful

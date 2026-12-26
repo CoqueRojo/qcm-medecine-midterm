@@ -1,36 +1,94 @@
 !title: Why study art in medicine?
 !sub: Art and Medicine
 !ac: #9d174d
+!parts: Science, and an art | Four teachers | Explain, or explore | What art cannot do | Eight gains | At the exam
 @open img/h/artcare.png c=0,0,1,1
 You learn the heart, the kidney, the drugs. >> T You learn the *drugs*
 And now, painting and music. In medical school! >> T And now, *painting*?
 Is it a waste of time? >> T TITLE
+@part 1
+Part one. A science, and an art.
 @vs Same disease, two patients | Patient one | Patient two
 She is sixty. She thinks, I will fight. >> L@"fight" "I will *fight*"
 He has the same disease. He thinks, my life is over. >> R@"over" "My life is *over*"
 The book has one disease. You have two patients. >> L@"book" same *disease* && R@"two" different *experience*
-@vs Two ways to find meaning | Science | Art
-Science explains. How does it work? Which treatment? >> L@"explains" *explains* && L@"treatment" mechanism, treatment
-Art explores. How is it to live with this? >> R@"explores" *explores* && R@"live" the *experience*
-They are not enemies. They work together. >> L@"together" *together* && R@"together" *together*
+@stage | One doctor, two bags
+A doctor carries two bags. In the first one, the knowledge. >> I d:doctor 50,42,1.7 && I a:book 18,42,1.4 | *knowledge*, technique && A a d
+In the second one, the person. Why is he afraid? What does he hope? >> I b:heart 82,42,1.4 | the *person*: fears, hopes && A b d
+You need both. >> t@"both" 50,88,38 good care = *both*
+@big | The sentence of the course
+Medicine treats disease. Art helps us understand what it means to live with it. >> T@"treats" Medicine *treats* disease && T@"understand" Medicine *treats*, art helps us *understand*
+@part 2
+Part two. Four teachers.
 @list | What each art trains
 A painting. You learn to see a detail. A look, a light, a hand. >> +@"detail" *Painting* | details
 A story. You learn that there are many points of view. >> +@"points" *Story* | perspectives
 Music. You feel something, and you have no word for it. >> +@"feel" *Music* | emotions without a name
 A film. You enter another life, and you stop judging. >> +@"judging" *Film* | suspend judgement
+@fig img/h/doctor.png w | Try with this painting
+What is in the light? The child. >> F && O@"child" .64,.5,.15,.13
+And what is in the dark? Look well. The parents. >> F && O@"parents" .82,.35,.1,.2
+A detail can change the whole story. In a painting, and in a room of the hospital. >> F
+@list | Ask yourself
+Do I see a person who suffers? >> + Do I *see*? | a suffering person
+Do I hear what he does not say? >> + Do I *hear*? | behind the silence
+Do I know what this illness means in his life? >> + Do I *understand*? | the meaning, in a life
+@part 3
+Part three. Explain, or explore.
+@stage | The map, and the diary
+You visit a city. You need the map. The streets, the fastest road. >> I m:scroll 24,42,1.7 | the *map* = science
+And your friend gives you his diary. Here I was lost. Here they welcomed me. >> I d:book 74,42,1.7 | the *diary* = art
+With the map, you arrive. With the diary, you understand the people. >> t@"arrive" 24,86,36 you *arrive* && t@"understand" 74,86,36 you *understand*
+@vs Two ways to find meaning | Science | Art
+Science explains. How does it work? Which treatment? >> L@"explains" *explains* && L@"treatment" mechanism, treatment
+Art explores. How is it to live with this? >> R@"explores" *explores* && R@"live" the *experience*
+They are not enemies. They work together. >> L@"together" *together* && R@"together" *together*
+@list | Art also slows you down
+Slow. Look again. >> + *Slow* down | look differently
+Am I sure? >> + *Question* yourself | your assumptions
+What I see is not all the truth. >> + *Humility* | what we see is not everything
+@part 4
+Part four. What art can not do.
 @big | The trap
 Art does not replace knowledge. You still need to learn the kidney! >> T@"replace" ✗ NOT a *replacement* | it enriches your care
 @big | Real empathy
 I know how you feel. Careful! Do you, really? >> T@"know" "I know how you *feel*" ✗
 Empathy is to try to understand, and not to think that you know already. >> T@"try" *Try* to understand | do not assume
+@part 5
+Part five. Eight gains.
 @list | What you gain
 A better eye. A better ear. >> +@"eye" A keener *eye* && +@"ear" Deeper *listening*
 Emotions, empathy, and critical thinking. >> +@"Emotions" *Emotions*, empathy && +@"critical" Critical *reflection*
 And you remember why you chose this job. >> +@"why" Openness, a humane relationship, *vocation*
+@table w=.36 | The eight, with an example | You gain | For example
+A good eye. He holds his belly. >> + *Eye* | posture, small changes
+A good ear. He stops, before he answers. >> + *Listening* | silences, hesitations
+Emotions. His, and yours. >> + *Emotions* | without being overwhelmed
+Empathy. You try to understand. >> + *Empathy* | without assuming
+@table w=.36 | And four more | You gain | For example
+You doubt your first idea. >> + *Critical* reflection | my biases
+He is a person. Not, the kidney in room six. >> + *Openness* | a person ≠ a diagnosis
+Respect, and trust. >> + A *humane* relation | respect, trust
+And why did I choose this job? >> + *Vocation* | science and human art
+@big | How to follow this course?
+Be curious. Take your time. There is not always a right answer. >> T@"curious" Be *curious* && T@"right" Be *curious* | not always a "right answer"
+@part 6
+Last part. At the exam.
 @quiz
 Science and art are opposites. True? >> ? Science and art: *opposites*?
 False. One explains, one explores. >> = False: *complementary*
-@recap
-Keep three things. Same disease, not the same experience. >> +@"disease" Same *disease* ≠ same *experience*
+@tf | True or false?
+Art can replace clinical reasoning. >> ? Art can *replace* clinical reasoning
+False. It enriches it. >> f False: it *enriches* it
+Empathy is to know exactly what the patient feels. >> ? Empathy = to *know* what he feels
+False. It is to try to understand. >> f False: *try* to understand, never assume
+Two patients with the same disease live the same thing. >> ? Same disease = same *experience*
+False. Two different experiences. >> f False: *different* lives, different meaning
+A film helps you to suspend your judgement. >> ? A *film* helps to suspend judgement
+True. You enter another life. >> v True: *another* perspective
+@recap | Keep five things
+Keep five things. Same disease, not the same experience. >> +@"disease" Same *disease* ≠ same *experience*
 Science explains, art explores. >> + Science *explains*, art *explores*
+Painting, details. Story, perspectives. >> + *Painting* details, *story* perspectives
+Music, emotions. Film, no judgement. >> + *Music* emotions, *film* no judgement
 Art does not replace. It enriches. >> + ✗ NOT a replacement: it *enriches*

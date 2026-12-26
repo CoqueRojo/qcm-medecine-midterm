@@ -1,18 +1,36 @@
 !title: The art of observation
 !sub: Art and Medicine
 !ac: #9d174d
+!parts: See, then think | The Doctor | Four observers | The big eyes | The angry ones | The low ones | The others | A clue, not a proof | At the exam
 @open img/h/doctor.png c=0,0,1,1
 A child is very sick. And the doctor does nothing. >> T The doctor does *nothing*
 He only sits, and looks. >> T He sits, and *looks*
 Is he a bad doctor? >> T TITLE
+@part 1
+Part one. See, then think.
 @vs Two things we mix | Observation | Interpretation
 She does not look at me. That is what I see. Observation. >> L@"see" what I *see*
 She is lying! That is what I think. Interpretation. >> R@"think" what I *think*
 Maybe she is shy. Or ashamed, or afraid. Or it is her culture. >> R@"shy" shy? ashamed? *afraid*? culture?
+@stage | A good detective
+Look at the photo. The window is open. A glass is broken. >> I p:frame 18,42,1.6 | the *photo*: glass broken
+The bad detective says, a thief! >> I a:person 50,42,1.5 | "a *thief*!"
+The good one says, a thief? Or the wind? Or the cat? >> I b:magnifier 82,42,1.5 | a thief? the *wind*?
+@big | The rule
+First, describe. Then, give a meaning. And keep more than one. >> T@"describe" *Describe* && T@"meaning" *Describe*, then *interpret* && T@"more" *Describe*, then *interpret* | keep several meanings open
+@part 2
+Part two. The Doctor.
 @fig img/h/doctor.png w | The Doctor, by Fildes
 Look again. The doctor is sitting beside the child. >> F && O@"doctor" .4,.45,.1,.2 && O@"child" .64,.5,.15,.13
 And in the dark, at the back? The parents. They suffer too. >> F && O@"parents" .82,.35,.1,.2
 We do not know the cause. We do not know the end. >> F
+@list num | Four questions about this painting
+What is the doctor doing? He pays attention. That is an action too! >> + What does he *do*? | attention is an action
+Who else suffers? The family. >> + Who *else* suffers? | the whole family
+What is in the light, and what is in the dark? >> + What is in the *shadow*? | we miss things
+And which story did I build, in my head? >> + Which *story* do I build? | my past, my culture
+@part 3
+Part three. Four observers.
 @list | Four people, four scenes
 The student. What a good doctor! >> +@"student" *Student* | competent, attentive
 The parent. He does nothing! He is lost. >> +@"parent" *Worried parent* | helpless
@@ -20,19 +38,71 @@ A doctor who knows doubt. He is thinking hard. >> +@"doubt" *Doctor who knew dou
 A patient nobody heard. He does not talk to the family! >> +@"heard" *Unheard patient* | no communication
 @big | Nobody is wrong
 We all look through our own glasses. Our life, our emotions. >> T@"glasses" Every observer has a *lens* | experience, emotions, biases
+@big | Why is it useful?
+You know your glasses? Then you are more empathic, and your diagnosis is better. >> T@"know" Know your *bias* | more empathy, better judgement
+@part 4
+Part four. The big eyes.
 @fig img/h/fear.png | Two wide-eyed faces: one
 Big eyes. But the face is tense, and pale. Fear. >> F && N@"tense" Tense, *pale* && N@"Fear" *Fear*
 @fig img/h/surprise.png | Two wide-eyed faces: two
 Big eyes too. But the eyebrows go very high, and the mouth is open. Surprise! >> F && N@"eyebrows" *Eyebrows* very high && N@"Surprise" *Surprise*, dilated pupils
+@vs Don't mix them up | Fear | Surprise
+Fear. The face is tense, and pale. >> L@"tense" *tense* mouth, jaw && L@"pale" *pale* face
+Surprise. The pupils are big. And the eyebrows are high, high. >> R@"pupils" *dilated* pupils && R@"eyebrows" eyebrows *very* high && R@"eyebrows" a small gasp
+@part 5
+Part five. The angry ones.
+@fig img/h/anger.png | Anger
+The eyebrows go down. The eyes are narrow. >> F && N@"eyebrows" eyebrows *down*, narrow eyes
+Look at the teeth. The jaw is closed, hard. >> F && O@"teeth" .555,.79,.09,.09 && N@"jaw" *clenched* jaw
 @fig img/h/disgust.png | Look at the nose
 The nose wrinkles. The lip goes up. Disgust. >> F && O@"nose" .345,.44,.06,.08 && N@"Disgust" *Disgust* = wrinkled nose
 Contempt is different. One eyebrow up. I look down on you. >> F && N@"Contempt" *Contempt* = one eyebrow raised
+@fig img/h/contempt.png | Contempt
+He looks at you from the side. One eyebrow is up. The lip curls. >> F && N@"side" *sideways* glance && N@"One" *one* eyebrow up && N@"lip" upper lip *curled*
+It is often a mix. Anger, and disgust. >> F && N@"mix" anger + disgust
+@part 6
+Part six. The low ones.
+@fig img/h/sad.png | Sadness
+The eyelids are heavy. The eyes are wet. >> F && O@"eyelids" .45,.49,.18,.07 && N@"eyelids" *drooping* eyelids && N@"wet" *watery* eyes
+And the corners of the mouth go down. >> F && O@"mouth" .45,.77,.09,.06 && N@"corners" mouth corners *down*
+@fig img/h/disap.png c=.2,.02,.8,.55 | Disappointment
+The eyes go down. The lips too. And there is no energy. >> F && N@"eyes" gaze *lowered* && N@"lips" lips slightly *down* && N@"energy" no *energy*
+@part 7
+Part seven. The others.
+@fig img/h/confusion.png c=.1,0,.95,.65 | Confusion
+What? The eyebrows come together. The head turns to the side. >> F && N@"eyebrows" eyebrows *drawn together* && N@"head" head *tilted*
+@fig img/h/confid.png c=0,0,.85,.5 | Confidence
+The eyes are calm. They look at you. The head is straight. A very small smile. >> F && N@"calm" *steady* gaze && N@"straight" head *upright* && N@"smile" slight smile
+@part 8
+Part eight. A clue, not a proof.
 @big | A clue, not a proof
 He smiles. Is he well? Not always. >> T@"Not always" A face = a *clue* | ✗ NOT a proof
+@list | Three traps in the hospital
+He smiles. So he is well? No! >> x A *smile* | ≠ he is well
+He shouts. So he is dangerous? No! >> x *Anger* | ≠ aggressive
+Nothing moves on his face. So he does not care? No! >> x An *empty* face | ≠ indifferent
+@list | Why?
+Because he can hide it. Or play it. >> + He can *hide* it | or exaggerate it
+And every culture has its own way. >> + *Culture* | not the same signs
+@big | So, slow down
+The brain runs. Art teaches you to walk. >> T@"walk" The brain is *fast*. Art *slows* you down
+@part 9
+Last part. At the exam.
 @quiz
 The parent sees a helpless doctor. Is it wrong? >> ? The parent sees *helplessness*. Wrong?
 No. It is another lens. >> = No: another *lens*
-@recap
-Keep three things. Describe first. Then give a meaning. >> +@"Describe" *Describe*, then interpret
+@tf | True or false?
+Disgust is one eyebrow up. >> ? *Disgust* = one eyebrow raised
+False. That is contempt. Disgust, the nose. >> f False: that is *contempt*; disgust = nose
+The patient avoids my eyes. That is an interpretation. >> ? "He avoids eye contact" = *interpretation*
+False. It is an observation. >> f False: an *observation*
+In this painting, the doctor does nothing useful. >> ? The Doctor does *nothing* useful
+False. Attention is an action. >> f False: *attention* is an action
+Big pupils, eyebrows very high. Surprise. >> ? Dilated pupils, high brows: *surprise*
+True. >> v True: fear is *tense* and pale
+@recap | Keep five things
+Keep five things. Describe first. Then give a meaning. >> +@"Describe" *Describe*, then interpret
 Four people, four scenes. >> + *The Doctor*: 4 observers, 4 scenes
+Fear is pale. Surprise, big pupils. >> + *Fear* pale, *surprise* dilated pupils
+Disgust, the nose. Contempt, one eyebrow. >> + *Disgust* nose, *contempt* one eyebrow
 A face is a clue. Never a proof. >> + A face = a *clue*, not a proof

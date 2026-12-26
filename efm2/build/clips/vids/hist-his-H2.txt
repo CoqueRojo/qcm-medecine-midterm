@@ -1,37 +1,136 @@
 !title: Physiology: how does life work?
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: Three debates | Four liquids | Three spirits | Around the lungs | The pump, the machine | The fire, the current | The frog and the hole | Rules and the brain | At the exam
 @open img/h/jar.png c=0,0,1,1
 A mouse, in a closed jar. >> T A *mouse* in a jar
 A candle too, in a jar. After a while, both die. >> T And a *candle*. Both die
 Why? Is life a kind of fire? >> T TITLE
+@part 1
+Part one. Three debates.
+@vs What is life? | Vitalism | Mechanism
+Vitalism says, there is a special force. A bit like a soul. >> L@"force" a *vital force* && L@"soul" close to the *soul*
+Mechanism says no. Only physics, and chemistry. >> R@"physics" *physics*, chemistry
+@vs Which question? | Teleology: why? | Empiricism: how?
+Teleology asks, why? The hand is made to take. >> L@"why" *why?* the purpose && L@"hand" the hand *is made to* take
+Empiricism asks, how? I look, I learn. >> R@"how" *how?* I observe
+@vs Which method? | Speculation | Experimentation
+You can sit, and think. >> L@"think" *think*, no test
+Or you can test, and measure. >> R@"test" *test*, measure
+@big | A trap
+And the same man can use both. They are not enemies. >> T@"both" ✗ NOT exclusive | the same man can use both
+@part 2
+Part two. Four liquids.
 @fig img/h/humours.png w | For two thousand years: four liquids
 Blood. Phlegm. Yellow bile. Black bile. >> F && O@"Blood" .2,.52,.13,.16 && O@"Phlegm" .5,.78,.2,.1 && O@"Yellow" .5,.24,.19,.11 && O@"Black" .8,.5,.13,.17
 In balance, you are healthy. Too much of one, and you are ill. >> F
 So they took out blood! It was logical, but it was wrong. >> F
+@table w=.3 | Each liquid has an element | Liquid | Element | Quality
+Blood is air. Warm. >> + *Blood* | air | warm
+Phlegm is water. Cold. >> + *Phlegm* | water | cold
+Yellow bile is fire. Dry. >> + *Yellow bile* | fire | dry
+Black bile is earth. Cold. >> + *Black bile* | earth | cold
+@list | Why did it live two thousand years?
+Because it explained everything. Food, weather, mood. >> + It explains *everything* | food, climate, lifestyle
+And nobody could test it. >> + *No test* possible | few experiments
+@list | The treatment? Find the balance again
+Eat well, move, take a bath. >> + *Diet*, exercise, bath | gentle
+Or purge. And bleed. >> x *Purge*, bleed | less gentle
+@part 3
+Part three. Three spirits.
 @list | Galen: three spirits, like a lift
 At the top, the brain. The animal spirit. >> +@"brain" Brain = *animal* spirit | movement, sensation
 In the middle, the heart. The vital spirit. >> +@"heart" Heart = *vital* spirit | life, heat
 At the bottom, the liver. The natural spirit. >> +@"liver" Liver = *natural* spirit | nutrition
+@stage | Galen: a road with no return
+Galen says, the liver makes blood, from food. >> I l:liver 16,42,1.5 | *makes* blood && I v:heart 50,42,1.4 && A l v
+The organs eat it. And it is finished! >> I m:muscle 84,42,1.4 | *eats* the blood && A v m
+So nothing comes back. There is no circle. >> t@"circle" 50,88,38 ✗ no *circle*
+@big | Don't mix them up
+These spirits are not nerve signals. They are ideas about life. >> T@"signals" Spirits ≠ nerve *signals*
+@part 4
+Part four. Around the lungs.
 @fig img/h/nafis.png | Who found the road to the lungs?
 Galen said, blood crosses the wall of the heart, by tiny holes. >> F && N@"holes" Galen: *holes* in the septum ✗
 No! says Ibn al-Nafis. It goes by the lungs. Thirteenth century! >> F && N@"Ibn" *Ibn al-Nafis*, 13th century && N@"lungs" Right heart → *lungs* → left heart
 Europe did not know. Servetus said it again, in {1553|fifteen fifty three}. >> F && N@"Servetus" *Servetus*, 1553
+@big | The end of Servetus
+He wrote it in a book of religion. The same year, in Geneva, they burned him. But mainly for his religious ideas. >> T@"burned" *Servetus*, burned in 1553 && T@"religious" *Servetus*, burned in 1553 | mainly for his *religious* views
+@part 5
+Part five. The pump, and the machine.
 @big | Harvey does the maths
 The heart pumps too much. The liver can not make all this blood! >> T@"liver" Too much blood | the *liver* cannot make it
 So the same blood goes round and round. The heart is a pump. >> T@"round" It goes *round* | the heart is a *pump*
+@stage | Count with Harvey
+Look at a car. The pump sends a lot of petrol, every hour. No factory can make so much! >> I p:heart 22,40,1.6 | *too much* for one hour && I f:factory 74,40,1.5 | the liver? *impossible* && A f p
+So it must be the same petrol, turning round. >> t@"same" 50,86,38 the *same* blood, round and round
+@list | Harvey was careful
+He tied the veins, to see where the blood stops. >> + He *ties* the veins | an experiment
+And he waited years, before he told the world. >> + He *waits* years | before publishing
 @fig img/h/descartes.png w | Descartes: the body is a machine
 The body is a machine. But there is also a soul. Two things. Dualism. >> F && O@"soul" .16,.27,.07,.1
-@fig img/h/frog.png | Two more ideas
-Galvani touches a dead frog. It kicks! Electricity in the muscle. >> F && N@"Galvani" *Galvani* = frog, electricity
+@vs Same heart, two ideas | Harvey | Descartes
+For Harvey, the heart is a pump. >> L@"pump" heart = *pump*
+For Descartes, the heart is hot. The blood expands. Like water in a kettle. >> R@"hot" heart = *heat* && R@"expands" the blood *expands*
+@big | Descartes is not an atheist
+A sick man is a clock that is wrong. But he has a soul. The door between them? The pineal gland. >> T@"clock" Sick man = a *bad clock* && T@"pineal" Soul and body meet: *pineal gland*
+@part 6
+Part six. The fire, and the current.
 @fig img/h/candle.png | Two more ideas
 And our candle? Lavoisier says, oxygen. >> F && N@"Lavoisier" *Lavoisier* = oxygen
+@list | Who saw the fire?
+John Mayow. A candle, and an animal, in a jar. Something in the air is finished. >> + *Mayow* | something in the air is used
+Lavoisier gives it its role. Oxygen. >> + *Lavoisier* | the role of oxygen
+@fig img/h/frog.png | Two more ideas
+Galvani touches a dead frog. It kicks! Electricity in the muscle. >> F && N@"Galvani" *Galvani* = frog, electricity
+@part 7
+Part seven. Measure it.
+@list num | Comte: three ages of the mind
+One. God did it. >> + *Theological* | a supernatural cause
+Two. A mysterious force did it. >> + *Metaphysical* | an abstract force
+Three. I observe, and I find a law. >> + *Positive* | laws, from facts
+@stage | Bell and Magendie
+Two roads for the nerves. One goes in. You feel. >> I s:hand 14,30,1.3 | *sensory*: in && I c:cord 50,46,1.6 && A s c
+One goes out. You move. >> I m:muscle 86,30,1.3 | *motor*: out && A c m
 @big | Claude Bernard
 Outside, it changes. Inside, it stays stable. The milieu intérieur. >> T@"Inside" *Milieu intérieur* | the grandfather of homeostasis
+@flow | Bernard's method
+Look. >> + eye: *Observe* | look first
+Have an idea. >> + brain: *Hypothesis* | an idea
+Change one thing, and see. >> + micro: *Test* | change it, and see
+@fig img/h/fistula.png w | A window in the stomach
+{1822|Eighteen twenty two}. A soldier shoots Alexis Saint Martin, by accident. The hole never closes. >> F && O@"hole" .4,.7,.22,.3
+Doctor Beaumont looks inside, for years. Digestion is chemical! >> F
+@part 8
+Part eight. Rules, and the brain.
+@big | The first Nobel prize
+{1901|Nineteen oh one}. Von Behring. He treats diphtheria with a serum. >> T@"Behring" 1901: *von Behring* | serum against diphtheria
+@list | But a high price
+Prisoners, soldiers, poor people. Nobody asked them. >> x No *consent* | prisoners, soldiers, the poor
+After the Nazi experiments, a code. Nuremberg. {1947|Nineteen forty seven}. The patient must say yes. >> y *Nuremberg*, 1947 | voluntary consent
+Then Helsinki, {1964|nineteen sixty four}. >> y *Helsinki*, 1964 | research on humans
+@fig img/h/broca.png | Broca finds a place for speech
+{1861|Eighteen sixty one}. A man understands, but he can not speak. >> F && N@"speak" *Broca*, 1861: speech
+The left frontal lobe is damaged. >> F && O@"left" .37,.31,.13,.11 && N@"left" *left* frontal lobe
+@fig img/h/penfield.png w | Penfield draws a map
+During surgery, he touches the brain with electricity. The hand moves! Now he can draw a map. >> F
+@part 9
+Last part. At the exam.
 @quiz
 Who first described the road of blood by the lungs? >> ? Pulmonary circulation: *who* was first?
 Ibn al-Nafis. Not Harvey. >> = *Ibn al-Nafis*, not Harvey
-@recap
-Keep three things. Brain animal, heart vital, liver natural. >> +@"animal" Brain *animal*, heart *vital*, liver *natural*
+@tf | True or false?
+For Galen, blood goes round in a circle. >> ? Galen: blood goes in a *circle*
+False. It is made in the liver, and eaten. >> f False: made in the *liver*, consumed
+Descartes says there is only a body, no soul. >> ? Descartes: a body, *no soul*
+False. Two things. Dualism. >> f False: *dualism*, body and soul
+Lavoisier worked with the frog. >> ? Lavoisier = the *frog*
+False. Galvani. >> f False: *Galvani*; Lavoisier = oxygen
+The Nuremberg Code asks for consent. >> ? *Nuremberg*, 1947 = consent
+True. >> v True: *voluntary* consent
+@recap | Keep five things
+Keep five things. Brain animal, heart vital, liver natural. >> +@"animal" Brain *animal*, heart *vital*, liver *natural*
 Al-Nafis, the lungs. Harvey, the pump. >> + *Al-Nafis* = lungs, *Harvey* = pump
-Bernard. Stable inside. >> + *Bernard* = milieu intérieur
+Mayow, candle. Lavoisier, oxygen. Galvani, frog. >> + *Mayow* candle, *Lavoisier* oxygen, *Galvani* frog
+Bernard, stable inside. >> + *Bernard* = milieu intérieur
+Broca, speech. Nuremberg, consent. >> + *Broca* 1861, *Nuremberg* 1947

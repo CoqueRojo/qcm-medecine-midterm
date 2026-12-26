@@ -1,34 +1,122 @@
 !title: Anatomy: who opened the body, and why?
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: What is anatomy? | Egypt, Greece, Galen | The Middle Ages | The Renaissance | Tap and listen | The price of a body | A gift, and a book | At the exam
 @open img/h/cages.png c=0,0,1,1
 A grave, in an iron cage. >> T A grave in a *cage*
 It is not to keep the dead inside. It is to keep doctors out! >> T To keep *doctors* out!
 Why did they steal the dead? >> T TITLE
+@part 1
+Part one. What is anatomy?
+@big | A Greek word
+Anatomy. In Greek, it means, to cut. Dissection. >> T@"Dissection" *Anatome* = dissection
+@list | Before dissection, how did they learn?
+From wounds. From a birth. >> + *Wounds*, childbirth | the body opens by itself
+From animals. >> + *Animals* | not the same as humans
+Sometimes, from the dead. >> + *Corpses* | sometimes
+@big | But careful
+You can be ill, and the anatomy is normal. So, anatomy does not explain everything. >> T@"everything" Structure does not explain *everything*
+@part 2
+Part two. Egypt, Greece, and Galen.
 @fig img/h/egypt.png | Egypt knew the organs
 They open the body, and they take out the organs. >> F && N@"organs" They *know* the organs
 But it is for religion. It is not for science. >> F && N@"religion" For *religion*: ✗ NOT for science
 @fig img/h/greek.png | Greece knew the surface
 Look at every muscle under the skin! Perfect. >> F && N@"muscle" *Surface* anatomy
 But opening a human body was forbidden, or restricted. >> F && N@"forbidden" Human dissection *forbidden* or restricted
+@table w=.24 | Who knew what? | Who | They knew | The limit
+Egypt. The organs. But for the dead, not for science. >> + *Egypt* | the organs (embalming) | religion, not science
+Greece. The surface. And they treated fractures. >> + *Greece* | surface, fractures | no human dissection
+Rome. Galen. Muscles and nerves. But of animals. >> + *Galen* | muscles, nerves | animals → errors
 @big | Galen, the doctor of gladiators
 Galen opened animals. And a pig is not a man. >> T@"animals" He opened *animals*
 But everybody believed him. For centuries! >> T@"centuries" Authority > *evidence* | for centuries
+@stage | A wrong map
+Imagine. You want a map of Paris. But the man who draws it only visited Lyon! >> I a:person 18,42,1.5 | he knows *another* city && I m:scroll 50,42,1.6 | he draws *your* city && A a m
+It is clear, and beautiful. And everybody copies it, for centuries. >> I b:book 82,42,1.6 | *copied* for centuries && A m b
+That is Galen. Thirteen hundred years. >> t@"Galen" 50,88,38 *Galen*: 1,300 years of authority
+@big | Everything has a purpose
+Galen also says, every part of the body has a purpose. This is teleology. >> T@"teleology" *Teleology* = each part has a purpose
+@part 3
+Part three. The Middle Ages.
+@list | Why so few dissections?
+The body was linked to sin. >> + The body and *sin* | religion
+And people believed the body will come back to life. So, keep it in one piece! >> + *Resurrection* | keep the body whole
+But dissection was not zero. Some criminals, after death. And a little teaching. >> y *Rare*, not never | executed criminals, teaching
+And the book of the teacher? Always Galen. >> + The reference = *Galen* | again
+@part 4
+Part four. The Renaissance.
+@big | A trap with the plague
+The plague kills, everywhere. The old books have no answer. People start to doubt. But the plague did not bring dissection back directly. >> T@"doubt" Plague = *doubt* && T@"directly" Plague = *doubt* | ✗ NOT the direct cause of dissection
 @fig img/h/fabrica.png | Then someone looked
 {1543|Fifteen forty three}. Vesalius draws the human body, as he sees it. The Fabrica. >> F && N@"draws" *Vesalius*, 1543 && N@"Fabrica" *De humani corporis fabrica*
 @fig img/h/vitruv.png | Then someone looked
 And Leonardo draws his famous man. Art meets science. >> F && N@"Leonardo" *Leonardo*: the Vitruvian Man
+@stage | Look, touch, feel
+A new idea. You learn with your senses. Sensualism. >> I e:eye 24,42,1.7 | *see* && I h:hand 50,42,1.6 | *touch* && t@"Sensualism" 50,14,40 *Sensualism*
+So they make bodies of wax, to show in museums. In Florence, La Specola. >> I w:person;c=#e0b070 78,42,1.7 | *wax* models, Florence
+@big | A strange paradox
+Now they know the body perfectly. But they do not treat better! >> T@"treat" Perfect anatomy, *same* treatment
+@list | Why? Doctors did not use it
+They followed the old theories. >> + Old *theories* | habit
+They listened only to what the patient feels. >> + Only the *symptoms* | what he feels
+And the lesion is hidden. You see it only after death. >> + The lesion is *hidden* | seen only after death
+@part 5
+Part five. Tap, and listen.
 @vs Then, disease in a living body | Percussion | Auscultation
 Auenbrugger knocks on the chest. Percussion. {1761|Seventeen sixty one}. >> L@"knocks" *Auenbrugger* && L@"sixty" *1761*
 Laennec listens to it. >> R@"listens" *Laennec*
+@fig img/h/ear.png | Before the stethoscope
+Look at this doctor. He puts his ear on the patient. >> F && N@"ear" the *ear* on the chest
+@stage | Now, a symptom has a place
+He can not breathe. Why? >> I f:face;m=pain 18,42,1.5 | *symptom*
+Tap. The sound is dull. There is water around the lung! >> I l:lungs;water=1 54,42,1.7 | *lesion*: pleural effusion && A f l
+To understand an illness is now to find the lesion. >> t@"find" 54,88,36 illness = *find the lesion*
+@part 6
+Part six. The price of a body.
 @fig img/h/burke.png | The price of a body
 Schools need bodies. So thieves open the graves. >> F && N@"thieves" Grave robbers: *resurrectionists*
 These two did worse. Burke and Hare killed, to sell the bodies. >> F && N@"Burke" *Burke and Hare*, Edinburgh
 So a law comes. The Anatomy Act, {1832|eighteen thirty two}. >> F && N@"law" *Anatomy Act*, 1832
+@flow | Follow the bodies
+Schools need bodies. >> + book: *Schools* | dissection for every student
+The criminals are not enough. >> + lock: *Criminals* | legal, but too few
+So, a market. >> + moon: *Thieves* | they open the graves
+Then murder. And at the end, a law. >> + scroll: *1832* | bodies nobody claims, legal
+@big | Who bought the bodies?
+Burke and Hare sold them to a doctor. Robert Knox. In Edinburgh. >> T@"Knox" Buyer: Robert *Knox*, anatomist
+@part 7
+Part seven. A gift, and a book.
+@list | Today, people give their body
+It is a gift, for the students. >> y *Donation* | a gift to teaching
+Japan makes a law, in {1983|nineteen eighty three}. >> + *Japan* | law of 1983
+But always ask. Did he say yes? Is he respected? >> + *Consent*, dignity | always
+@fig img/h/gray.png | The famous book
+{1858|Eighteen fifty eight}. Gray's Anatomy. >> F && N@"Gray" *Gray's Anatomy*, 1858
+The drawings are by Henry Vandyke Carter. Now every student sees the same body. >> F && N@"Carter" drawings: *H. V. Carter* && N@"same" one *standard*
+@fig img/hb/h13-45.png | Women, in another room
+Look at these students. All women. They dissect in a separate room. >> F && N@"separate" *separate* rooms
+People said, it is not decent. So women had fewer bodies to learn. >> F && N@"fewer" *less* access to cadavers
+@vs And tomorrow? | person: A real body | phone: A computer
+A real body teaches you respect. Your first patient. >> L@"respect" *dignity*, respect && L@"first" a rite of passage
+The computer is easy, and clean. Maybe we need both. >> R@"computer" digital *simulation* && R@"both" *both*?
+@part 8
+Last part. At the exam.
 @quiz
 In the Middle Ages, nobody opened a body. True? >> ? Middle Ages: *no* dissection at all?
 False. It was rare. But they opened some criminals, after death. >> = False: *rare*, not never
-@recap
-Keep three things. Galen opened animals. >> +@"Galen" *Galen* = animals, authority
-Fifteen forty three, the Fabrica. >> + *Vesalius* = Fabrica, 1543
-Burke and Hare, then the law. >> + *Burke and Hare* = Anatomy Act, 1832
+@tf | True or false?
+Laennec invented percussion. >> ? Percussion = *Laennec*
+False. Auenbrugger. Laennec, auscultation. >> f False: *Auenbrugger*; Laennec = auscultation
+The plague was the direct cause of the return of dissection. >> ? The *plague* brought dissection back
+False. It only made people doubt. >> f False: it only challenged old *ideas*
+Galen opened many human bodies. >> ? Galen dissected *humans*
+False. Mostly animals. >> f False: mostly *animals*
+Egypt opened bodies for science. >> ? Egypt: for *science*
+False. For religion. >> f False: for *religion*
+@recap | Keep five things
+Keep five things. Galen, animals, authority. >> +@"Galen" *Galen* = animals, authority
+Vesalius, the Fabrica. Fab forty three. >> + *Vesalius* = Fabrica, 1543
+Auenbrugger taps, Laennec listens. >> + *Auenbrugger* 1761 taps, *Laennec* listens
+Burke and Hare, then the law. >> + *Burke and Hare* → Anatomy Act, 1832
+Gray, eighteen fifty eight. >> + *Gray's Anatomy*, 1858

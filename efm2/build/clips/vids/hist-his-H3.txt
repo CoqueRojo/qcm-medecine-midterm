@@ -1,38 +1,122 @@
 !title: Pathology: from gods to genes
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: Five jobs | Illness or disease? | Gods, then nature | Give it a name | Organs, then cells | The germs | The genes | Today | At the exam
 @open img/h/urine.png c=0,0,1,1
 A doctor looks at a wheel of colours. >> T A *wheel* of colours
 He compares it with a bottle of urine. That is his laboratory! >> T It is for *urine*!
 How did we come from this, to genes? >> T TITLE
+@part 1
+Part one. Five jobs.
+@list num | What is pathology for?
+Pathos means suffering. So, explain the suffering. >> + *Explain* | why does he suffer?
+Give it a name. >> + *Identify* | the diagnosis
+What will happen? >> + *Predict* | the prognosis
+Why this treatment? >> + *Justify* | the treatment
+Were we right? Look, after death. >> + *Prove* | the autopsy
+@big | Funny
+Sometimes the treatment stays the same. Only the explanation changes! >> T@"explanation" Same *treatment*, new *explanation*
+@part 2
+Part two. Illness, or disease?
 @vs Two words, not the same | Illness | Disease
 Illness is what the patient feels. The pain, the fever. >> L@"feels" what the patient *feels*
 Disease is what the doctor explains. >> R@"explains" what the doctor *explains*
 Fever feels the same as long ago. Only the explanation changed. >> L@"same" same as *long ago* && R@"changed" it *changes*
+@stage | One headache, many readers
+One headache. It never changes. >> I h:face;m=pain 16,46,1.6 | the same *illness*
+The priest says, a sin. Hippocrates says, too much phlegm. >> t@"sin" 52,18,34 priest: *sin* && t@"phlegm" 52,36,34 Hippocrates: *phlegm*
+Morgagni says, a lesion. Virchow, sick cells. >> t@"lesion" 52,54,34 Morgagni: *lesion* && t@"cells" 52,72,34 Virchow: *cells*
+Koch, a germ. And today, a gene. >> t@"germ" 84,36,34 Koch: *germ* && t@"gene" 84,54,34 today: *gene*
 @list | Where does it come from?
 From inside. The body is out of order. The physiological view. >> +@"inside" From *inside* | physiological
 From outside. Something enters. Spirits, then germs. The ontological view. >> +@"outside" From *outside* | ontological
 Today, we use both. >> +@"both" ✗ NOT one or the other | *both*
+@part 3
+Part three. Gods, then nature.
+@list | First, the gods
+Why me? It is a punishment. Or a test. >> + *Why me?* | punishment, or a test
+So you ask for forgiveness. >> + Care = *forgiveness* | heal the spirit
+The danger? Blame. People still do it today, with HIV, or addiction. >> x *Blame* | HIV, addiction, even today
+As a doctor, respect the belief. And keep your science. >> y *Respect* beliefs | and keep the science
 @big | The Sacred Disease
 A man falls, and shakes. Epilepsy. People say, it is a god. >> T@"god" Epilepsy: *a god?*
 The Hippocratic text says no. It is a natural disease, from phlegm in the brain. >> T@"natural" A *natural* cause: phlegm
 The cause was wrong. But the question was right! >> T@"question" Wrong cause, *right question*
+@part 4
+Part four. Give it a name.
+@big | A new word
+Nosology. It means, to put diseases in order. Like books on a shelf. >> T@"order" *Nosology* = classify diseases
 @list | They put names in order
 Rhazes separates fever with a rash, and fever without. >> +@"Rhazes" *Rhazes* | fever with, or without, rash
 Sydenham describes gout, and dropsy. >> +@"Sydenham" *Sydenham* | gout, dropsy
+@fig img/h/urine.png | And the wheel of colours?
+It is uroscopy. They read the urine, to find the disease. >> F && N@"uroscopy" *Uroscopy* = reading urine
+@big | And today?
+We still do it. The {ICD|I C D}. The big list of all the diseases. >> T@"list" *ICD* = the list of diseases, always revised
+@part 5
+Part five. Organs, then cells.
 @fig img/h/morgagni.png | Then they opened the body
 Morgagni, {1761|seventeen sixty one}. He knows the patient's story. Then he looks inside, after death. >> F && N@"Morgagni" *Morgagni*, 1761 && N@"inside" Story + *autopsy*
 The symptom now has an address. A lesion in an organ. >> F && N@"address" Symptom = *lesion*
+@stage | One disease, seen better and better
+Tuberculosis. Long ago, they only saw a thin man, who coughs. They called it phthisis. >> I f:face;m=sad 16,42,1.5 | *consumption*, phthisis
+Then they saw the lesion, in the lung. >> I l:lungs;red=1 50,42,1.6 | *lesions* && A f l
+Then Koch saw the germ. >> I g:bacteria 84,42,1.5 | the *germ* && A l g
+@list | Virchow looks smaller
+The disease is in the cell. >> + *Cellular* pathology | the disease is in the cell
+He describes leukemia. >> + *Leukemia* | he identifies it
+And cells can be sick, before you feel anything. >> + *No symptoms* | but the cells are sick
+@part 6
+Part six. The germs.
 @list | Smaller, and smaller
 The organ. Morgagni. The cell. Virchow. >> +@"organ" Organ | *Morgagni* && +@"cell" Cell | *Virchow*
 The germ. Koch finds the {TB|T B} bacillus, in {1882|eighteen eighty two}. >> +@"germ" Germ | *Koch*, 1882
 And {DNA|D N A}. Watson and Crick, {1953|nineteen fifty three}. >> +@"Watson" DNA | *Watson and Crick*, 1953
+@table w=.26 | Three men, three jobs | Who | Job | What
+Pasteur is a chemist. Fermentation, vaccines. >> + *Pasteur* | chemist | microbes, vaccines
+Lister is a surgeon. He puts carbolic acid on the wound. >> + *Lister* | surgeon | antisepsis, carbolic acid
+Koch is a doctor. He finds the bacillus of {TB|T B}. >> + *Koch* | doctor | TB bacillus, 1882
 @big | But a germ is not enough
 The same germ, two people. One is sick, the other is not. The host counts too! >> T@"host" Germ + *host* | genes, age, food, life
+@part 7
+Part seven. The genes.
+@table w=.4 | Learn these five | Disease | In the genes
+Down. Three chromosomes twenty one. >> + *Down* | trisomy 21
+Turner. Only one X. >> + *Turner* | 45,X
+Klinefelter. One X too many. >> + *Klinefelter* | 47,XXY
+The cry of the cat. A piece of chromosome five is lost. >> + *Cri-du-chat* | deletion 5p
+And fragile X. A word repeats, again and again. {CGG|C G G}. >> + *Fragile X* | CGG repeats, FMR1
+@list | What do we win?
+A better name for the disease. >> + *Precise* diagnosis | and earlier
+We can talk with the family, before. >> + Genetic *counselling* | help the family
+And a drug for one type of cancer. >> + *Targeted* therapy | the molecule of the cancer
+@part 8
+Part eight. Today.
+@stage | Many arrows, one disease
+Why is he ill? His genes. >> I p:person 50,46,1.6 && I d:dna 14,22,1.2 | *genes* && A d p
+Germs. >> I g:virus 86,22,1.2 | *infections* && A g p
+His life. His work, his money. >> I h:house 14,72,1.2 | *environment* && A h p && t@"money" 86,68,34 *money*, society
+@big | Epigenetics
+Life can turn a gene on, or off. The {DNA|D N A} does not change. Like a lamp, with a switch. >> T@"change" *Epigenetics* = gene on or off, same DNA
+@big | Careful
+Don't say, it is your fault. Look at his life first. >> T@"fault" Diagnosis ≠ *blame*
+@part 9
+Last part. At the exam.
 @quiz
 {1761|Seventeen sixty one} has two names. Which? >> ? *1761*: which two men?
 Auenbrugger, percussion. And Morgagni, the autopsy. >> = *Auenbrugger* (percussion), *Morgagni* (autopsy)
-@recap
-Keep three things. Illness is felt, disease is explained. >> +@"felt" *Illness* felt, *disease* explained
-Sacred disease. Natural cause. >> + *Sacred Disease* = epilepsy, natural
-Organ, cell, germ, gene. >> + *Morgagni, Virchow, Koch, Watson–Crick*
+@tf | True or false?
+The Sacred Disease text found the right cause of epilepsy. >> ? The *Sacred Disease*: the right cause
+False. Natural, yes. But phlegm, no. >> f False: natural yes, *phlegm* no
+Lister found the bacillus of {TB|T B}. >> ? *Lister* = TB bacillus
+False. Koch. Lister, antisepsis. >> f False: *Koch*; Lister = antisepsis
+Illness is what the doctor explains. >> ? *Illness* = the doctor's explanation
+False. That is disease. >> f False: that is *disease*
+Turner is {47,XXY|forty seven, X X Y}. >> ? Turner = *47,XXY*
+False. {45,X|Forty five, X}. >> f False: *45,X*; 47,XXY = Klinefelter
+@recap | Keep five things
+Keep five things. Illness is felt, disease is explained. >> +@"felt" *Illness* felt, *disease* explained
+Sacred Disease. Epilepsy, natural. >> + *Sacred Disease* = epilepsy, natural
+Morgagni, organ. Virchow, cell. >> + *Morgagni* organ, *Virchow* cell
+Koch, germ. Watson and Crick, {DNA|D N A}. >> + *Koch* germ, *Watson–Crick* DNA
+The germ, and the host. >> + Germ + *host*, genes + *life*
