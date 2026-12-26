@@ -1,0 +1,80 @@
+"""audio.py <key> : voice + soft music + small sounds, all made here (no borrowed music) -> out/<key>.mix.wav"""
+import sys,json,numpy as np,soundfile as sf
+from scipy.signal import butter,sosfilt,sosfiltfilt,resample_poly
+key=sys.argv[1]; SR=48000; T=json.load(open(f'out/{key}.tl.json')); N=int(T['dur']*SR); C={S['id']:S['c'] for S in T['S']}; S0={S['id']:S['t'] for S in T['S']}; rnd=np.random.default_rng(4)
+v,sr=sf.read(f'out/{key}.wav',dtype='float32'); v=resample_poly(v,2,1)[:N]; v=np.pad(v,(0,N-len(v)))
+hp=lambda x,f,o=2:sosfilt(butter(o,f,'hp',fs=SR,output='sos'),x); lp=lambda x,f,o=2:sosfilt(butter(o,f,'lp',fs=SR,output='sos'),x); bp=lambda x,a,b:sosfilt(butter(2,[a,b],'bp',fs=SR,output='sos'),x)
+v=hp(v,75); v=v+.18*bp(v,2500,5200)+.12*bp(v,110,240)
+env=np.sqrt(sosfiltfilt(butter(1,18,'lp',fs=SR,output='sos'),v**2).clip(1e-9)); th=.11; g=np.where(env>th,(env/th)**(-.35),1); v=v*g; v*=.8/np.abs(v).max()
+# --- music: slow chords, soft plucks ; one colour for each part
+def note(m): return 440*2**((m-69)/12)
+def pad(fr,d):
+    t=np.arange(int(d*SR))/SR; x=sum(a*np.sin(2*np.pi*fr*k*(1+dt)*t+p) for k,a in((1,1),(2,.32),(3,.1)) for dt,p in((-.0016,0),(.0019,1.3))); e=np.minimum(1,t/1.4)*np.minimum(1,(d-t)/1.6); return x*e
+def pluck(fr,d=1.6):
+    t=np.arange(int(d*SR))/SR; return (np.sin(2*np.pi*fr*t)*np.exp(-t*3.6)+.35*np.sin(2*np.pi*fr*2*t)*np.exp(-t*6)+.12*np.sin(2*np.pi*fr*3.99*t)*np.exp(-t*14))*np.minimum(1,t/.004)
+M=np.zeros((N+SR*12,2)); BAR=60/76*4
+PROG=[[48,55,64,67,74],[45,52,60,64,71],[41,53,60,64,69],[43,50,59,62,69]]; PAT=[0,2,4,3,1,3,2,4]
+def add(B,x,t,pan=0,gn=1):
+    i=int(t*SR); 
+    if i<0 or i>=len(B): return
+    x=x[:len(B)-i]; B[i:i+len(x),0]+=x*gn*np.cos((pan+1)*np.pi/4); B[i:i+len(x),1]+=x*gn*np.sin((pan+1)*np.pi/4)
+part=lambda t:sum(t>=s for k,s in S0.items() if 'part' in C[k])
+cache={}
+for b in range(int(T['dur']/BAR)+1):
+    t=b*BAR; p=part(t+.5); ch=[n+[0,0,2,-3,0,2,-3,0][p] for n in PROG[b%4]]
+    for j,n in enumerate(ch):
+        k=('p',n); cache.setdefault(k,pad(note(n),BAR+1.6)); add(M,cache[k],t-.2 if t>.2 else t,(-.5,.4,-.2,.5,0)[j],.05 if j else .085)
+    quiet=any(S0[q]-.2<=t+BAR/2<S0[q]+(T['S'][[s['id'] for s in T['S']].index(q)+1]['t']-S0[q]) for q in('quiz1',))
+    if not quiet and b%8!=7:
+        for i,q in enumerate(PAT):
+            if (b+i)%5==4: continue
+            n=ch[q]+12; k=('q',n); cache.setdefault(k,pluck(note(n))); add(M,cache[k],t+i*BAR/8+rnd.uniform(0,.012),(-.35,.35)[i%2],.05*(1 if i%2==0 else .65))
+M=M[:N]; M=np.stack([lp(M[:,c],2600) for c in(0,1)],1)
+# room for the music: short echoes
+E=M.copy()
+for d,a in((.19,.22),(.37,.16),(.61,.1)): k=int(d*SR); E[k:]+=a*M[:-k][:,::-1]
+M=E/np.abs(E).max()
+# --- small sounds
+F=np.zeros((N+SR*4,2)); tt=lambda d:np.arange(int(d*SR))/SR
+def whoosh(d=.9,a=300,b=2600):
+    t=tt(d); x=rnd.normal(size=len(t)); y=np.zeros(len(t)); H=2048; w=np.hanning(H)
+    for i in range(0,len(t)-H,H//2):
+        f=a*(b/a)**np.sin(np.pi*i/len(t)); X=np.fft.rfft(x[i:i+H]*w); q=np.fft.rfftfreq(H,1/SR); y[i:i+H]+=np.fft.irfft(X*np.exp(-((np.log2(q.clip(20)/f))/.55)**2))
+    return y/np.abs(y).max()*np.sin(np.pi*t/d)**1.4
+def popS(f=620): t=tt(.13); return np.sin(2*np.pi*(f*t+f*2.2*t*t))*np.exp(-t*38)*np.minimum(1,t/.002)
+def ding(fs=(784,1175,1568)):
+    t=tt(1.3); return sum(np.roll(np.sin(2*np.pi*f*t)*np.exp(-t*4.5)*np.minimum(1,t/.003),int(i*.085*SR))*(t>i*.085) for i,f in enumerate(fs))/2.2
+def wrong(): t=tt(.5); return lp(sum(np.sign(np.sin(2*np.pi*f*t)) for f in(196,185)),900)*np.minimum(1,t/.01)*np.exp(-t*5)*.45
+def thud(f=70): t=tt(.4); return (np.sin(2*np.pi*(f*t+30*np.exp(-t*20)/20))*np.exp(-t*13)+.3*lp(rnd.normal(size=len(t)),900)*np.exp(-t*40))
+def splash(): t=tt(1.3); return bp(rnd.normal(size=len(t)),500,5200)*np.minimum(1,t/.02)*np.exp(-t*4.2)*.9
+def tick(): t=tt(.05); return np.sin(2*np.pi*1500*t)*np.exp(-t*120)
+def bub(): 
+    t=tt(.12); return np.sin(2*np.pi*(320*t+1500*t*t))*np.exp(-t*24)*np.minimum(1,t/.004)
+def plane(d): t=tt(d); return (lp(rnd.normal(size=len(t)),420,4)*2.2+.12*np.sin(2*np.pi*(96+6*t)*t))*np.minimum(1,t/.8)*np.minimum(1,(d-t)/1.0)
+P=lambda x,t,g=1,pan=0:add(F,x,t,pan,g)
+for k,c in C.items():
+    if 'part' in c: L=T['S'][[s['id'] for s in T['S']].index(k)]['L']; P(whoosh(),S0[k]-.1,.5); P(ding((523,784)),S0[k]+.2,.22); P(whoosh(.8,500,3200),L[1]['t']-.6,.36)
+h=C['hook']; P(splash(),h['under']-.45,.55); [P(bub(),h['under']+.3+i*.37+.1*(i%3),.3,(-.4,.3)[i%2]) for i in range(8)]; P(whoosh(1.1,250,1500),h['inner']-.5,.32); P(popS(),h['machine']-.15,.3); P(whoosh(1.3,200,2200),h['title']-.5,.45); P(ding((523,659,784)),h['title']+.05,.28)
+w=C['walls']; [P(whoosh(1.1,220,1300),w[q]-.25,.24) for q in('outside','up','down','front','back','inside')]
+w=C['walk']; [P(whoosh(.6,350,2600),w[q]-.5,.3) or P(popS(500),w[q]-.05,.3) for q in('up','down','front','back','inside','outside')]
+SK={'part','walk'}
+for k,c in C.items():
+    if k in('walk','hook','quiz1','exam','recap'): continue
+    last=-9
+    for q,t in sorted(c.items(),key=lambda z:z[1]):
+        if q in SK or t-last<.55: continue
+        P(popS(560+40*(len(q)%5)),t,.13,(-.2,.2)[len(q)%2]); last=t
+z=C['quiz1']; [P(popS(),z[q],.3) for q in 'ab']; [P(tick(),z['ans']-3.05+i,.3) for i in range(3)]; P(ding(),z['ans'],.4)
+z=C['exam']
+for i in range(1,6): P(popS(),z[f'q{i}']-.2,.25); [P(tick(),z[f'a{i}']-2.3+j*.8,.28) for j in range(3)]; P(ding() if i in(3,5) else wrong(),z[f'a{i}']-.02,.38 if i in(3,5) else .3)
+m=C['machine']; P(thud(110),m['flat']-.12,.35); P(thud(65),m['heel']+.02,.6); P(thud(48)+.0,m['hole']-.38,.6)
+z=C['tube']; P(plane(3.9),z['plane']-.6,.22); P(bub(),z['swallow']+.15,.5); P(popS(300),z['opens'],.5); P(whoosh(.7,600,2500),z['passes'],.25); P(ding((659,880)),z['ok'],.25)
+z=C['recap']; [P(popS(500+60*i),z[f'k{i}']-.2,.32) for i in range(1,6)]
+P(whoosh(1.4,200,1800),C['end']['inner']-.6,.35); P(ding((523,659,784,1047)),C['end']['inner']+1.7,.3)
+F=F[:N]
+# --- mix: the music goes down under the voice
+e=sosfiltfilt(butter(1,1.6,'lp',fs=SR,output='sos'),(env[:N]>.012).astype(float)).clip(0,1); duck=(1-.62*e)[:,None]
+t=np.arange(N)/SR; fade=(np.minimum(1,t/1.0)*np.minimum(1,(T['dur']-t)/3.2).clip(0))[:,None]
+mix=v[:,None]*.92+M*.15*duck*fade+F*.36
+np_max=np.abs(mix).max(); sf.write(f'out/{key}.mix.wav',(mix/max(1,np_max/.97)).astype(np.float32),SR); r=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9)
+sp=env[:N]>.03; print('voice',round(r((v*.92)[sp]),1),'music under voice',round(r((M*.15*duck)[sp]),1),'music alone',round(r((M*.15*duck)[~sp]),1),'effects peak',round(20*np.log10(np.abs(F*.36).max()),1))

@@ -1,0 +1,12 @@
+/* node film.js <key> [chunk ...] : the picture, 1080p 60 images/s, in chunks of 15 s made by 4 pages at once -> out/<key>.h264 (no sound). With numbers: only these chunks again */
+const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_process'),R=__dirname,FPS=60,CH=900;
+(async()=>{const [,,key,...only]=process.argv,T=JSON.parse(fs.readFileSync(`${R}/out/${key}.tl.json`)),N=Math.floor(T.dur*FPS),K=Math.ceil(N/CH),D=`${R}/out/${key}.parts`;fs.mkdirSync(D,{recursive:true});
+const Q=only.length?only.map(Number):[...Array(K).keys()],pad=k=>String(k).padStart(3,'0'),t0=Date.now();
+const worker=async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>{console.error('ERR',e.stack);process.exit(1)});
+ await p.goto('file://'+R+'/src/index.html');await p.evaluate(async T=>{await Promise.all([600,700,800].map(w=>document.fonts.load(w+' 30px Figtree')));start(T);const c=document.getElementById('c');window.X=c.getContext('2d',{alpha:false});window.shot=t=>{X.setTransform(1,0,0,1,0,0);frame(X,t);return c.toDataURL('image/jpeg',.94).slice(23)}},T);
+ while(Q.length){const k=Q.shift(),n0=k*CH,n1=Math.min(N,n0+CH),out=`${D}/${pad(k)}.h264`;
+  const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',FPS,'-i','-','-vf','scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','veryfast','-tune','animation','-crf','19','-profile:v','high','-level','4.2','-g',FPS*2,'-threads','1','-f','h264',out],{stdio:['pipe','inherit','inherit']}),cl=new Promise(r=>ff.on('close',r));
+  for(let n=n0;n<n1;n+=10){const F=await p.evaluate(([a,e,f])=>{const o=[];for(let i=a;i<e;i++)o.push(shot(i/f));return o},[n,Math.min(n1,n+10),FPS]);for(const x of F)if(!ff.stdin.write(Buffer.from(x,'base64')))await new Promise(r=>ff.stdin.once('drain',r))}
+  ff.stdin.end();if(await cl)throw Error('ffmpeg '+k);console.log(k,'/',K,Math.round((Date.now()-t0)/1000)+' s')}
+ await b.close()};await Promise.all([1,2,3,4].map(worker));
+const w=fs.createWriteStream(`${R}/out/${key}.h264`);for(let k=0;k<K;k++)w.write(fs.readFileSync(`${D}/${pad(k)}.h264`));w.end();console.log('done',N,'frames')})();
