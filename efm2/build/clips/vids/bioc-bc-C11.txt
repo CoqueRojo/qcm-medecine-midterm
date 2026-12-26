@@ -1,35 +1,97 @@
 !title: Calcium: three hormones, three organs
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: Two jobs | In the blood | Three doors | PTH | Vitamin D | Calcitonin | Other hormones | Measure it well | At the exam
 @open ef/sum/img/bc/bc-p51-98.png c=0,.29,1,.86
 You have one kilo of calcium in your body. >> T *1 kg* of calcium
 Almost all is in your bones. But the little that swims in the blood keeps you alive. >> T *99 %* in the bones
 Who protects it? >> T TITLE
+@part 1
+Part one. Two jobs.
+@vs Calcium, and phosphorus | bone: Calcium | battery: Phosphorus
+Both build the bone. But calcium also makes the muscle move, and the blood clot. >> L@"muscle" *muscles*, nerves && L@"clot" *clotting* && L@"clot" enzymes, transport
+Phosphorus is the battery. {ATP|A T P}. It is in the {DNA|D N A} too, and it fights the acid. >> R@"battery" *ATP*: energy && R@"D" DNA, membranes && R@"acid" *acid* buffer
+@table w=.36 | Your stock | | Calcium | Phosphorus
+One kilo of calcium. Six hundred grams of phosphorus. >> + *Stock* | 1 kg | 600 g
+Almost all is in the bone. >> + *In bone* | 99 % | 85 %
+And every day you need one gram, more or less. >> + *Every day* | 800–1000 mg | 1 g
+@part 2
+Part two. In the blood.
 @fig ef/sum/img/bc/bc-p50-95.png w | In the blood: two halves
 Half is attached to proteins. It sleeps. >> F && O@"proteins" .745,.43,.23,.33
 The free part works. Muscles, nerves, clotting. >> F && O@"free" .24,.4,.2,.28
 So, if albumin is low, calcium looks low. Correct it! >> F
+@big | The formula
+The normal albumin is forty. For the formula, take forty minus albumin, over forty. And add it. >> T@"add" *Ca + (40 − albumin) / 40* | Ca in mmol/L, albumin in g/L
+@part 3
+Part three. Three doors.
 @fig ef/sum/img/bc/bc-p50-97.png w | Three doors
 The bone gives it. >> F && O@"bone" .5,.095,.14,.09
 The gut takes it, in the duodenum. The kidney saves it. >> F && O@"gut" .14,.82,.14,.09 && O@"kidney" .86,.82,.14,.09
+@table w=.3 | Where does it enter? | | Calcium | Phosphorus
+A classic trap. Calcium enters in the duodenum. Phosphorus, lower. >> + *Gut* | *duodenum* | jejunum, ileum
+The kidney takes back almost all. >> + *Kidney* takes back | 95 % | 90 %
+@part 4
+Part four. Guard one. {PTH|P T H}.
 @fig ef/sum/img/bc/bc-p51-98.png | Guard one: PTH
 Four small glands behind the thyroid. >> F && O@"Four" .17,.4,.08,.07 && O@"Four" .82,.4,.08,.07 && O@"Four" .2,.71,.08,.07 && O@"Four" .81,.71,.08,.07 && N@"Four" 4 *parathyroids*
 Calcium goes up. Phosphate goes down. >> F && N@"Calcium" Ca *↑* && N@"Phosphate" P *↓*
+@stage | Three orders
+Calcium falls. {PTH|P T H} gives three orders. >> I p:thyroid 50,24,1.2 && t@"P" 60,14,36 *PTH*
+Bone, open! >> I b:bone 14,74,1.3 | *gives* Ca && A p b
+Kidney, keep the calcium! But throw the phosphate. >> I k:kidney 50,78,1 | keeps Ca, *throws P* && A p k
+Gut, take more! >> I g:gut 86,74,1.2 | *takes* Ca && A p g
+@big | Remember the name
+{PTH|P T H}. Phosphate Trashing Hormone. >> T@"Phosphate" *P*hosphate *T*rashing *H*ormone
+@part 5
+Part five. Guard two. Vitamin D.
 @fig ef/sum/img/bc/bc-p51-99.png w | Guard two: calcitriol
 Vitamin D, from the sun. First stop, the liver. Second stop, the kidney. >> F && O@"liver" .44,.53,.12,.17 && O@"kidney" .7,.5,.1,.26
 Now it is active. It raises both. Calcium, and phosphate. >> F && O@"active" .89,.47,.11,.13
+@list | What does it do?
+The gut takes calcium, and phosphate. >> + *Gut* | takes Ca *and* P
+The kidney keeps both. >> + *Kidney* | keeps both
+And the bone. It breaks the old one, and it builds the new one. >> + *Bone* | old out, new in
+@part 6
+Part six. Guard three. Calcitonin.
 @big | Guard three: calcitonin
 From the {C|C} cells of the thyroid. It lowers both. >> T@"lowers" *Calcitonin*: Ca ↓, P ↓ | C cells of the thyroid
 @vs Which way? | Calcium | Phosphate
 {PTH|P T H}. Up, and down. >> L@"Up" PTH *↑* && R@"down" PTH *↓*
 Calcitriol. Up, and up. >> L@"Up" calcitriol *↑* && R@"and up" calcitriol *↑*
 Calcitonin. Down, and down. >> L@"Down" calcitonin *↓* && R@"and down" calcitonin *↓*
+@part 7
+Part seven. Other hormones.
+@list | They touch the bone too
+Estrogens protect the bone. After menopause, no more protection. >> y *Estrogens* | bone ↑, calcium absorption ↑
+Thyroid hormones make the bone change faster. >> + *Thyroid* hormones | bone turnover ↑
+And cortisol eats the bone. Think of a patient with steroids, for years. >> x *Cortisol* | bone ↓, absorption ↓
+@part 8
+Part eight. Measure it well.
 @big | Take the blood well
 No {EDTA|E D T A}, no citrate. They catch the calcium. >> T@"No" ✗ No *EDTA*, citrate or oxalate | fasting, morning, no tight tourniquet
+@flow | Read it in order
+Calcium. Eighty five to one hundred and five. >> + tube: *Calcium* | 85–105 mg/L
+Is the albumin normal? If not, correct. >> + balance: *Albumin*? | correct the calcium
+High calcium? Ask for {PTH|P T H}. >> + thyroid: *High* → PTH | a cancer can copy PTH
+Low calcium? Ask for vitamin D. >> + sun: *Low* → vitamin D | sun, kidney
+@part 9
+Last part. At the exam.
 @quiz
 His kidneys stopped years ago. Calcium, up or down? >> ? *Kidney* failure. Calcium, up or down?
 Down. No kidney, no active vitamin D. >> = *Down*: no active vitamin D
-@recap
-Keep three things. Ninety nine percent in the bone. >> +@"Ninety" *99 %* of calcium in bone
+@tf | True or false?
+{PTH|P T H} is made by the {C|C} cells of the thyroid. >> ? PTH comes from the *C cells* of the thyroid
+False. They make calcitonin. >> f False: they make *calcitonin*
+Calcitriol lowers phosphate. >> ? *Calcitriol* lowers phosphate
+False. It raises both. >> f False: it raises *both*
+Calcium stores the energy of the cell. >> ? *Calcium* stores energy (ATP)
+False. Phosphorus. >> f False: *phosphorus*
+The three hormones act on the liver. >> ? The hormones act on the *liver*
+False. Bone, gut, and kidney. >> f False: *bone, gut, kidney*
+@recap | Keep five things
+Keep five things. Ninety nine percent in the bone. >> +@"Ninety" *99 %* of calcium in bone
 {PTH|P T H} throws the phosphate. >> + *PTH*: Ca ↑, P ↓
+Calcitriol, both up. Calcitonin, both down. >> + *Calcitriol*: both ↑ · *calcitonin*: both ↓
 Low albumin, correct the calcium. >> + Low *albumin* → correct the calcium
+No {EDTA|E D T A}, for calcium. >> + ✗ No *EDTA* tube for calcium

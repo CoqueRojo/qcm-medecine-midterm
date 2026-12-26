@@ -1,21 +1,71 @@
 !title: Steroid hormones: one cholesterol, many jobs
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: One grandfather | Salt, sugar, sex | Cortisol | Aldosterone | The missing enzyme | Too little, too much | Ovary and testis | The cycle | Pregnancy | At the exam
 @open ef/sum/img/bc/bc-p21-33c.png c=0,.02,.24,.82
 A baby is born. Girl, or boy? The doctors are not sure. >> T *Girl*, or boy?
 One enzyme is missing. Only one. >> T *One* enzyme is missing
 To understand, start with cholesterol. >> T TITLE
+@part 1
+Part one. One grandfather.
 @big | One grandfather
 All steroid hormones come from cholesterol. The first child is pregnenolone. >> T@"cholesterol" *Cholesterol* → pregnenolone → all steroids | first door: 20-22 desmolase
+@table w=.24 | Count the carbons | Carbons | Hormones
+Count the carbons. Twenty one. Progesterone, cortisol, aldosterone. >> + *C21* | progesterone, cortisol, aldosterone
+Nineteen. The androgens. >> + *C19* | testosterone, DHEA
+Eighteen. The estrogens. >> + *C18* | E1, E2, E3
+@flow | The first door
+In the mitochondria, an enzyme cuts the tail of cholesterol. >> + mito: *Desmolase* 20-22 | cuts cholesterol
+Pregnenolone. {ACTH|A C T H} pushes this door in the adrenal. >> + door;open=1: *Pregnenolone* | ACTH, LH, FSH push here
+Then each tissue has its own tools, and makes its own hormone. >> + factory: *Each tissue* | its enzymes, its hormone
+@part 2
+Part two. Salt, sugar, sex.
 @fig ef/sum/img/bc/bc-p21-33c.png c=0,0,.45,.83 cut w | Three layers: salt, sugar, sex
 Outside, aldosterone, the salt. >> F && O@"aldosterone" .335,.24,.11,.1
 In the middle, cortisol, the sugar. Inside, androgens, the sex. >> F && O@"cortisol" .335,.405,.1,.08 && O@"androgens" .335,.55,.1,.08
 @list | Two bosses
 Cortisol obeys {ACTH|A C T H}. It is high in the morning. >> +@"Cortisol" *Cortisol* | ACTH, high in the morning
 Aldosterone obeys renin and angiotensin. It keeps sodium, and loses potassium. >> +@"Aldosterone" *Aldosterone* | renin–angiotensin: Na⁺ kept, K⁺ lost
+@part 3
+Part three. Cortisol.
+@list | The hormone of stress
+It takes fuel out. Sugar, fat, protein. >> + *Fuel* out | sugar, fat, protein
+It stops the inflammation. >> + *Inflammation* ↓ | a medicine too
+But it eats the bone, and keeps water. >> x *Bone* ↓, water kept | oedema
+@stage | And it opens the lungs of the baby
+In pregnancy, cortisol prepares the lung of the baby. >> I c:adrenal 14,42,1.4 | *cortisol* && I l:lungs 50,42,1.5 | surfactant && A c l
+Born too early? The bags of the lung close. He cannot breathe. >> I b:baby;c=#5b7fb5 86,42,1.4 | too *early*: alveoli collapse && A l b
+@part 4
+Part four. Aldosterone.
+@flow | A chain that starts in the kidney
+The pressure falls. The kidney sends renin. >> + kidney: *Renin* | BP falls
+Renin cuts a protein of the liver. Then {ACE|ace} cuts it again. Angiotensin two. >> + scalpel: *Angiotensin II* | liver protein, renin, ACE
+And aldosterone goes out. >> + adrenal: *Aldosterone* | outer layer
+Sodium stays, water stays, and the pressure goes up. >> + salt;s=Na: *Na⁺* kept | K⁺ lost, BP ↑
+@part 5
+Part five. The missing enzyme.
 @big | Now, one enzyme is missing: 21-hydroxylase
 No cortisol, no brake. {ACTH|A C T H} goes up, and pushes, and pushes. >> T@"No cortisol" No *cortisol* → ACTH *↑↑*
 Everything goes to the only open road. Androgens. This is our baby. >> T@"Androgens" All goes to the *androgens* | 17-OH-progesterone ↑, ambiguous genitals, dehydration
+@stage | Think of a bakery
+Think of a bakery, with three ovens. >> I a:fire 16,30,1.2 | *salt* && I b:fire 50,30,1.2 | *sugar* && I c:fire 84,30,1.2 | *sex*
+Two ovens are broken. But the manager sends more and more flour. >> X a b && I n:no 16,30,1.2 | *salt* && I o:no 50,30,1.2 | *sugar* && t@"manager" 50,72,36 ACTH sends *more*
+So all the flour goes to the last oven. Too many androgens. >> t@"last" 50,88,36 too many *androgens*
+@list | How do you find it?
+A girl, with male hair, and no periods. >> + Girl | male hair, no *periods*
+She loses salt and water. And the drip is not enough! >> x *Dehydration* | does not respond to rehydration
+Measure what is blocked, just before the wall. >> + *17-OH-progesterone* ↑ | the proof
+@part 6
+Part six. Too little, too much.
+@table w=.32 | Read three numbers | Disease | Cortisol | ACTH | K⁺
+Addison. The adrenal is dead. {ACTH|A C T H} shouts, the skin is brown, potassium is high. >> + *Addison* | ↓ | ↑ | ↑
+The pituitary is dead. Both are low. >> + *Central* | ↓ | ↓ | normal
+Cushing. A tumour of the adrenal. >> + *Cushing* (adrenal) | ↑ | ↓ | —
+Conn. Too much aldosterone. Potassium is low. >> + *Conn* | — | — | ↓
+@big | Syndrome, or disease?
+Cushing syndrome, the adrenal. Cushing disease, the pituitary. >> T@"disease" *Syndrome* = adrenal. *Disease* = pituitary
+@part 7
+Part seven. The ovary, and the testis.
 @fig ef/sum/img/bc/bc-p26-41.png mask=.62,.83,1,1 | The ovary works in two steps
 The theca makes androgens. >> F && O@"theca" .3,.82,.12,.05 && N@"androgens" *Theca*: androgens
 The granulosa turns them into estradiol. So, no estrogen without androgen. >> F && O@"granulosa" .3,.715,.12,.05 && N@"estradiol" *Granulosa*: estradiol
@@ -25,10 +75,42 @@ Leydig cells, between the tubes, make testosterone. Sertoli cells help the sperm
 Estradiol, {E2|E two}. The active woman. >> + *E2* estradiol | active woman
 Estrone, {E1|E one}. After menopause, from the fat. >> + *E1* estrone | menopause
 Estriol, {E3|E three}. Pregnancy. >> + *E3* estriol | pregnancy
+@list | The androgens, from weak to strong
+{DHEA|D H E A}, from the adrenal. Weak. >> + *DHEA* | adrenal, weak
+Testosterone, from the testis. >> + *Testosterone* | testis, 95 %
+And the strongest, {DHT|D H T}. It is made from testosterone. >> + *DHT* | the strongest
+@part 8
+Part eight. The cycle.
+@fig ef/sum/img/bc/bc-p27-44.png w | The film of a month
+First half. Estrogens go up. >> F && O@"Estrogens" .3,.45,.14,.14
+Then, a surprise. A lot of estrogen does not brake any more. It pushes! {LH|L H} jumps. Ovulation. >> F && O@"jumps" .48,.22,.09,.12
+Second half. Progesterone. It prepares the house for a baby. >> F && O@"Progesterone" .72,.6,.2,.1
+@vs Two brakes, don't mix them | Estrogen | Progesterone
+Estrogen brakes {FSH|F S H}. >> L@"brakes" brakes *FSH* && L@"brakes" builds bone, keeps water
+Progesterone brakes {LH|L H}. And it calms the uterus. >> R@"brakes" brakes *LH* && R@"calms" *calms* the uterus
+@part 9
+Part nine. Pregnancy.
+@fig ef/sum/img/bc/bc-p27-45.png w | Three cooks for one hormone
+First three months. The ovary does the job. The baby sends {hCG|H C G}, to keep it alive. >> F && O@"ovary" .155,.55,.13,.25
+Then the placenta and the baby work together. The baby starts. >> F && O@"baby starts" .83,.4,.15,.25
+And the placenta finishes. Estriol. >> F && O@"Estriol" .49,.68,.12,.09
+@part 10
+Last part. At the exam.
 @quiz
 First three months of pregnancy. Who makes the estrogens? >> ? First trimester: who makes *estrogens*?
 The ovary. The placenta comes later. >> = The *ovary*, then the placenta
-@recap
-Keep three things. Salt, sugar, sex. From outside to inside. >> +@"Salt" *Salt*, sugar, sex: outside → inside
+@tf | True or false?
+Cholesterol is a steroid hormone. >> ? *Cholesterol* is a steroid hormone
+False. It is the source. >> f False: it is the *source*
+Adrenal androgens come from the reticular zone. >> ? Adrenal androgens = *reticular* zone
+True. The inside layer. >> v True: the *inner* layer
+The theca makes estrogens. >> ? The *theca* makes estrogens
+False. Androgens. >> f False: *androgens*, the granulosa converts
+After menopause, the main estrogen is {E2|E two}. >> ? After menopause: mainly *E2*
+False. {E1|E one}. >> f False: *E1*, from the fat
+@recap | Keep five things
+Keep five things. Salt, sugar, sex. From outside to inside. >> +@"Salt" *Salt*, sugar, sex: outside → inside
 Twenty one hydroxylase is missing. Androgens go up. >> + *21-hydroxylase* missing → androgens ↑
+Addison. Brown, and potassium is high. >> + *Addison*: cortisol ↓, ACTH ↑, K⁺ ↑
 No estrogen without androgen. >> + No *estrogen* without androgen
+First three months, the ovary. Then the placenta, with the baby. >> + 1st trimester *ovary*, then *placenta* + fetus

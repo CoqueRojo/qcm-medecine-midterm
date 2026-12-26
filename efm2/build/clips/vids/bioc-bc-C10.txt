@@ -1,33 +1,105 @@
 !title: The heart: which marker, and when?
 !sub: Clinical Biochemistry
 !ac: #0f766e
+!parts: Three questions | Troponin | The clock | Troponin can lie | The tired heart | BNP can lie | The risk | At the exam
 @open ef/sum/img/bc/bc-p46-85.png c=0,0,1,1
 One hour ago, a big pain in his chest. >> T Big *pain*, one hour ago
 The blood test is normal. He wants to go home. >> T The test is *normal*
 Do you let him go? >> T TITLE
+@part 1
+Part one. Three questions, three markers.
+@stage | Three pictures
+Learn three pictures. The smoke alarm. The heart burns, now. Troponin. >> I a:fire 18,40,1.5 | *now*: troponin
+The gauge of a boiler that is too full. The heart is tired. {BNP|B N P}. >> I b:thermo;v=.9 50,40,1.5 | *too full*: BNP
+And the weather for tomorrow. Sensitive {CRP|C R P}. >> I c:sun 82,40,1.5 | *tomorrow*: us-CRP
+@list | The old markers
+Before, we used these. Myoglobin, {CK|C K}, {AST|A S T}, {LDH|L D H}. >> x *Myoglobin, CK, CK-MB* | not specific
+They are also in the muscles. So today, we don't use them. >> x *AST, LDH* | not used in routine
+@part 2
+Part two. Troponin.
 @fig ef/sum/img/bc/bc-p46-85.png | A dying zone
 An artery is blocked. This part has no blood. The cells break. >> F && O@"part" .52,.755,.13,.15 && N@"break" *Dying* cells break
 Troponin comes out. It is a part of the machine that contracts. >> F && N@"Troponin" *Troponin* T and I leak out
+@table w=.3 | Three troponins | Troponin | Use?
+Troponin is a team of three. T, for the heart. Yes. >> + *T* | *yes*: cardiac form
+{I|I}. Yes. >> + *I* | *yes*: cardiac form
+{C|C}. The same in all the muscles. Useless. >> + *C* | *no*: same in all muscles
+@list | To say infarction, you need three things
+Pain. >> + *Pain* | in the chest
+The {ECG|E C G}. >> + *ECG* | not normal
+And troponin. >> + *Troponin* | high
+@part 3
+Part three. The clock.
 @fig ef/sum/img/bc/bc-p46-84.png w | Time is everything
 The very sensitive test sees it after two hours. The old test, after four. >> F && O@"two" .075,.89,.03,.06 && O@"four" .14,.89,.03,.06
 The peak is at fourteen hours. And it stays high for days. >> F && O@"peak" .33,.2,.09,.17
 At one hour, it is too early. Keep him, and test again. >> F
+@flow | The four times
+Two hours. The sensitive test. >> + clock: *2 h* | hypersensitive test
+Four hours. The classic test. >> + clock: *4 h* | classic test
+Fourteen hours. The top. >> + ecg: *14 h* | the peak
+And more than ten days, for troponin {T|T}. >> + moon: *> 10 days* | troponin T still high
+@big | One lab only
+Two labs, two different numbers. So always the same laboratory. >> T@"same" Follow the patient in the *same* lab
+@part 4
+Part four. Troponin can lie.
 @big | A trap
 Troponin can go up without a heart attack. Myocarditis, for example. >> T@"without" Troponin ↑ ≠ always *infarction* | myocarditis, pericarditis, chemotherapy
+@list | Heart cells can die for other reasons
+A virus in the heart. Myocarditis. >> + *Myocarditis* | inflammation of the muscle
+Or the bag around it. Pericarditis. >> + *Pericarditis* | inflammation of the bag
+A drug, like a chemotherapy. >> + *Drugs* | chemotherapy
+Or a heart that fails, suddenly. >> + *Acute failure* | of the ventricle
+@part 5
+Part five. The tired heart.
 @fig ef/sum/img/bc/bc-p47-86.png w | Another heart: the tired one
 Here, no cell dies. The heart is too full, and it stretches. >> F
 So it sends a message. {BNP|B N P}. Please, lose water, and open the vessels. >> F && O@"message" .565,.15,.13,.17
+@stage | One rope, cut in two
+The heart cell makes a long rope. {pro BNP|Pro B N P}. >> I h:heart 14,42,1.4 | heart cell && I s:scalpel 46,42,1.3 | *proBNP* is cut && A h s
+It is cut in two. {BNP|B N P}, that works. And {NT-proBNP|N T pro B N P}. >> t@"works" 80,28,38 *BNP*: active && t@"And" 80,58,38 *NT-proBNP*
+@vs Two teams | BNP: empty! | Renin, aldosterone: keep!
+{BNP|B N P} says, empty the water, empty the salt, open the vessels. >> L@"water" *diuretic* && L@"salt" *natriuretic* && L@"open" *vasodilator*
+Renin and aldosterone say the opposite. >> R@"opposite" keep *salt*, keep water && R@"opposite" close the vessels
+@part 6
+Part six. {BNP|B N P} can lie.
 @list | BNP can lie
 Old, or a woman. It is higher. >> +@"Old" *Age*, woman | higher
 Obese. It is lower. Careful! >> +@"Obese" *Obese* | lower
 Sick kidney. {NT-proBNP|N T pro B N P} is not reliable. >> +@"kidney" Kidney failure | *NT-proBNP* disturbed
+@big | Which one to choose?
+Both are good. {NT-proBNP|N T pro B N P} is easier for the lab. But if the kidney is sick, choose {BNP|B N P}. >> T@"kidney" Sick *kidney* → choose *BNP*
+@part 7
+Part seven. The risk.
+@flow | Where does CRP come from?
+Something burns in the body. >> + fire: *Inflammation* | somewhere
+A messenger goes to the liver. Interleukin six. >> + ambulance: *IL-6* | the messenger
+The liver makes {CRP|C R P}. >> + liver: *CRP* | made by the liver
 @fig ef/sum/img/bc/bc-p47-89.png w | And the risk, for tomorrow
 A very sensitive {CRP|C R P}. Under one, low risk. >> F && O@"Under" .075,.3,.08,.23
 Three to ten, high risk. Over ten, it is an inflammation. Test again in two weeks. >> F && O@"high" .49,.3,.14,.23 && O@"Over" .81,.3,.19,.23
+@list | The clock of an inflammation
+After six hours, it goes up. >> + *6–7 h* | it rises
+Two, three days, the top. >> + *48–72 h* | the peak
+One week later, it is normal. >> + *1 week* | normal again
+If it stays a little high, for months? The arteries burn, slowly. >> x A little high, *always* | risk for the coronary arteries
+@part 8
+Last part. At the exam.
 @quiz
 Big legs, short of breath, no pain. Which marker? >> ? *Breathless*, big legs, no pain. Which marker?
 {BNP|B N P}. Not troponin. >> = *BNP*, not troponin
-@recap
-Keep three things. Troponin, the infarction. >> +@"Troponin" *Troponin* = infarction
+@tf | True or false?
+The best marker of infarction is {AST|A S T}. >> ? Best marker of infarction: *AST*
+False. Troponin. >> f False: *troponin*
+{BNP|B N P} is made by the kidney. >> ? BNP is secreted by the *kidney*
+False. By the heart. >> f False: by the *heart*
+{BNP|B N P} closes the vessels. >> ? BNP is a *vasoconstrictor*
+False. It opens them. >> f False: *vasodilator*, diuretic
+The classic {CRP|C R P} measures the risk. >> ? The *classic* CRP measures the risk
+False. The ultra sensitive one. >> f False: only the *ultrasensitive* one
+@recap | Keep five things
+Keep five things. Troponin, the infarction. >> +@"Troponin" *Troponin* = infarction
+Two hours, sensitive test. Four, the classic. >> + *2 h* sensitive, *4 h* classic
 {BNP|B N P}, heart failure. >> + *BNP* = heart failure
+Obese, lower. Old, higher. >> + BNP: obese *↓*, old *↑*
 Sensitive {CRP|C R P}, the risk. >> + *us-CRP* = coronary risk

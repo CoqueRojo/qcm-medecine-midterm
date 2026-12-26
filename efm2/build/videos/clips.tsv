@@ -29,16 +29,16 @@ anat3-neuro-N9	170bd1fd	5	The blood supply of the brain	anat3-neuro-N9
 anat3-neuro-N10	6ff3d26a	5	The motor pathways	anat3-neuro-N10 anat3-neuro-N10a anat3-neuro-N10b
 anat3-neuro-N11	2bc6f6d7	4	The sensory pathways	anat3-neuro-N11
 anat3-neuro-N12	7d637258	5	The peripheral nerves	anat3-neuro-N12
-bioc-bc-C1	1445ff1e	1	A wrong result, before the machine	bioc-bc-C1
-bioc-bc-C2	ea006bd9	1	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
-bioc-bc-C3	1f1a5c3b	1	Adrenaline: the hormone of the lion	bioc-bc-C3
-bioc-bc-C4	f68ae6a8	1	Insulin: the hormone that stores	bioc-bc-C4
-bioc-bc-C5	9d16a00c	1	Steroid hormones: one cholesterol, many jobs	bioc-bc-C5 bioc-bc-C5a bioc-bc-C5b
-bioc-bc-C7	1072af0b	1	The liver: read three stories in the blood	bioc-bc-C7
-bioc-bc-C8	97470af7	1	The kidney: is the filter working?	bioc-bc-C8
-bioc-bc-C10	40e88556	1	The heart: which marker, and when?	bioc-bc-C10
-bioc-bc-C11	154ed120	1	Calcium: three hormones, three organs	bioc-bc-C11
-bioc-bc-C13	48814280	1	Water and salts: where does the water go?	bioc-bc-C13
+bioc-bc-C1	83bb83a3	5	A wrong result, before the machine	bioc-bc-C1
+bioc-bc-C2	a319f752	5	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
+bioc-bc-C3	35e56810	4	Adrenaline: the hormone of the lion	bioc-bc-C3
+bioc-bc-C4	87e4c8f5	4	Insulin: the hormone that stores	bioc-bc-C4
+bioc-bc-C5	c9ec22fc	5	Steroid hormones: one cholesterol, many jobs	bioc-bc-C5 bioc-bc-C5a bioc-bc-C5b
+bioc-bc-C7	82fe3be9	4	The liver: read three stories in the blood	bioc-bc-C7
+bioc-bc-C8	5e0a005c	4	The kidney: is the filter working?	bioc-bc-C8
+bioc-bc-C10	a88275de	4	The heart: which marker, and when?	bioc-bc-C10
+bioc-bc-C11	e03b26d6	4	Calcium: three hormones, three organs	bioc-bc-C11
+bioc-bc-C13	81bce7d9	4	Water and salts: where does the water go?	bioc-bc-C13
 hist-art-A0	b0465c9d	1	Why study art in medicine?	hist-art-A0
 hist-art-A1	89ef0ee8	1	The art of observation	hist-art-A1
 hist-art-A2	722f3c50	1	The art of storytelling	hist-art-A2
