@@ -59,6 +59,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-26', '#/pass/anat3/neuro', 'New questions at every pass: never the same ones twice, the missed ones come back. Anatomy 3 first: 463 more questions, written like each professor writes'],
     ['2026-12-26', '#/videos', 'New long videos in every module: 121 videos, one per chapter of the final, about 4 to 5 minutes each, with true or false questions at the end'],
     ['2026-12-25', '#/s3/sem1/end', 'Endocrine Semiology: thyroid, parathyroid, adrenal and diabetes are marked Priority (from the class delegate), with 31 new questions and new final exams'],
     ['2026-12-25', '#/s3/anat3', 'A new look for the whole site. At the top of each module, a trace that lights up as you advance'],

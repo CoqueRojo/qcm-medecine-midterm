@@ -20,7 +20,7 @@
 (() => {
   const CFG = {
     anat3: [
-      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 17, r: [76, 17, 7], cas: 1, ch: { N1: 1, N2a: 1, N2b: 1, N2c: 1, N3: 1.4, N4: 1.6, N5: 1.3, N6: 1.2, N7: 1.3, N9: 1.4, N10a: 1.1, N10b: 1, N11: 1.4, N12: 1.3 } },
+      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 17, r: [40, 40, 20], cas: 1, ch: { N1: 1, N2a: 1, N2b: 1, N2c: 1, N3: 1.4, N4: 1.6, N5: 1.3, N6: 1.2, N7: 1.3, N9: 1.4, N10a: 1.1, N10b: 1, N11: 1.4, N12: 1.3 } },
       { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 16, r: [19, 45, 36], cas: 1, ch: { E1: 2, E2: 2, E3: 2, E4: 2, E5: 2, E6: 2, E7: 2, E8: 2 } },
       { id: 'mx', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 17, r: [96, 4, 0], cas: 3, ch: { F4: 2.9, F5a: 2.7, F5b: 2.7, O4: 2.9, O5: 2.9, O6: 2.9 } }],
     vf: [
