@@ -23,6 +23,8 @@ The right option must not be the longest by habit, and Pr Covasa has one right o
 
 build/ai/final/<module>-<sub>.txt (same format) = the questions written for the final exam trainer (#/final/<module>).
 Their ids start with "fin" instead of "ai", so adding to one file never renumbers the other.
+build/ai/pass/<module>-<sub>.txt (same format) = the questions written so that every pass of a chapter is different (#/pass, 26 Dec 2026).
+Their ids start with "pas". There, each question also has its hint: "H: ..." (written to build/why/pass-<module>-<sub>.txt, then why_build.py).
 """
 import json, re, sys, pathlib
 
@@ -36,6 +38,9 @@ def load_js(path, fn):
     s = path.read_text()
     i = s.index(fn + '(') + len(fn) + 1
     return json.loads(s[i:s.rindex(')')])
+
+
+HINTS = []
 
 
 def decks():
@@ -61,6 +66,13 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
         assert not problem(mod, q), (path.name, q['q'], problem(mod, q))
         n[q['ch']] = n.get(q['ch'], 0) + 1
         q['id'] = f"{pre}{mod}{q['ch']}-{n[q['ch']]:02d}"
+        hint = q.pop('_h', '')
+        if q.pop('_drop', False):   # a question taken off the site keeps its number, so the ids of the next ones do not move
+            cur = None
+            return
+        if pre == 'pas':
+            assert hint, (path.name, q['q'], 'no H: line')
+            HINTS.append((path.stem, q['id'], hint))
         sl, deck = q.pop('_s', []), q.pop('_d', None)
         key = f'{mod}-{sub}-{q["ch"]}'
         d = deck or deck_of.get(key) or next((v for c, v in deck_of.items() if c.startswith(key) and c[len(key):].isdigit()), None)
@@ -95,8 +107,12 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
             if line[0] == '+':
                 cur['a'].append(len(cur['o']))
             cur['o'].append(txt.strip()); cur['w'].append(why.strip())
+        elif line == 'DROP':
+            cur['_drop'] = True
         elif line.startswith('E:'):
             cur['e'] = line[2:].strip()
+        elif line.startswith('H:'):
+            cur['_h'] = line[2:].strip()
         elif line.startswith('P:'):
             cur.setdefault('pts', []).append(line[2:].strip())
         elif line.startswith('S:'):
@@ -128,6 +144,11 @@ def main(mod):
         sub = f.stem.split('-', 1)[1]
         assert sub in subs, f
         out += parse(f, mod, sub, chapters, dk, 'fin')
+    for f in sorted((HERE / 'ai' / 'pass').glob(f'{mod}-*.txt')):
+        sub = f.stem.split('-', 1)[1]
+        assert sub in subs, f
+        out += parse(f, mod, sub, chapters, dk, 'pas')
+        (HERE / 'why' / f'pass-{f.stem}.txt').write_text(f'# written by ai_build.py from build/ai/pass/{f.name} (H: lines): change them there\n' + ''.join(f'{i} | {h}\n' for st, i, h in HINTS if st == f.stem))
     ids = [q['id'] for q in out]
     assert len(ids) == len(set(ids))
     js = '/* AI questions in the prof\'s style and clinical cases, written from the slides (build/ai_build.py, sources in build/ai/) */\n'

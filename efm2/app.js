@@ -44,6 +44,7 @@ const EFM2 = (() => {
   const SIGN = window.EFM2SIGN || { init() { }, view() { home(); }, fill() { }, has: () => false, count: () => 0, warm() { }, note: () => '' };   // the signs to know by heart (signs.js)
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
   const QUICK = window.EFM2QUICK || { init() { }, view() { home(); }, stop() { }, busy: () => false, link: () => '', has: () => false, count: () => 0, merge() { }, drop() { } };   // short questions against the clock (quick.js)
+  const PASS = window.EFM2PASS || { init() { }, view() { home(); }, link: (m, s) => '#/s3/' + m + '/' + s, answered() { }, doneAt: () => 0, count: () => ({ n: 0, seen: 0 }) };   // the next pass: questions that change each time (pass.js)
   const WEAK = window.EFM2WEAK || { init() { }, view() { home(); }, stop() { }, busy: () => false, count: () => ({ all: 0 }), homeCard: () => '', merge() { }, drop() { } };   // what was missed comes back, with other questions (weak.js)
   const WHY = window.EFM2WHY || { hint: () => '', box: () => '', shut: () => false, bind() { }, key: () => false, first: () => true, setFirst() { } };   // the hint before the answer, the "Why?" said out loud after it (why.js)
   const PAT = window.EFM2VP || { init() { }, view() { home(); }, has: () => false };   // the virtual patients (patient.js)
@@ -272,7 +273,7 @@ const EFM2 = (() => {
   function pageNeeds(a, b) {
     if ((a === 's3' || a === 'm') && b && DATA[b]) return [b];
     if (a === 'mt' && midterm(b)) return [midterm(b).mod];
-    if (a === 'final' && FIN.CFG[b]) return [b];
+    if ((a === 'final' && FIN.CFG[b]) || (a === 'pass' && DATA[b])) return [b];
     if (a === 'mark') return Object.keys(EXTRA);
     if (a === 'duel') return DUEL.needs(b);
     if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
@@ -442,6 +443,7 @@ const EFM2 = (() => {
     const l = [], one = subsOf(mid).length < 2, f = one ? '' : sid || '', to = f ? '/' + f : '', many = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
     { const v = clipsOf(mid, f); if (v.length) l.push(['#/videos/' + mid + to, 'play', 'Videos', many(v.length, 'video'), 'vdk']); }
     if (SIGN.has(mid, f)) l.push(['#/signs/' + mid + to, 'sign', 'Key signs', many(SIGN.count(mid, f), 'sign') + ' to know by heart', 'ks-lk']);
+    { const s = sid || (one ? DATA[mid].subs[0].id : ''); if (s) l.push([PASS.link(mid, s), 'pass', 'New questions', 'from every chapter, never the same', 'ps-lk']); }
     if (QUICK.has(mid, f)) l.push(['#/quick/' + mid + to, 'quick', 'Quick fire', many(QUICK.count(mid, f), 'question'), 'qf-lk']);
     { const w = WEAK.count(mid, f); if (w.all) l.push(['#/weak/' + mid + to, 'weak', 'My weak points', `${w.all} to correct`]); }
     if (FIN.CFG[mid]) { const d = finAny(mid); l.push(['#/final/' + mid, 'final', 'Final exam training', d.length ? `best ${Math.max(...d.map(e => pct(e.p, e.n))) / 5} / 20` : `${FIN.N} questions, ${FIN.MIN} min`]); }
@@ -1644,7 +1646,8 @@ const EFM2 = (() => {
         <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Points</dt><dd>${v.ans ? fp(v.pts) + '<small>/' + v.ans + '</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
       <div class="la">
         ${live ? `<a class="btn go" href="#/q">Continue <span class="small">${SESS.i + 1}/${SESS.ids.length}</span></a>` : ''}
-        <button class="btn ${live ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
+        ${!mt && fs && prac !== 'td' && prac !== 'cas' ? `<a class="btn${live ? '' : ' go'}" href="${PASS.link(mid, fs.id, p.chs && p.chs.length && p.chs.length < 6 ? chsAll.filter(c => sel.has(c.id)).map(c => c.id) : null)}">New questions, never the same</a>` : ''}
+        <button class="btn ${live || (!mt && fs && prac !== 'td' && prac !== 'cas') ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>${examLbl(p, sel2.length)}</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
@@ -2100,7 +2103,7 @@ const EFM2 = (() => {
     const id = SESS.ids[SESS.i];
     SESS.chk[id] = true; SESS.fresh = id;
     const p = points(QBY[id], SESS.perm[id], SESS.sel[id] || []);
-    record(id, p === 1, p);
+    record(id, p === 1, p); PASS.answered(SESS);
     save(); saveSess(); qView();
     const v = document.querySelector('.verdict');
     if (v) {
@@ -2203,7 +2206,7 @@ const EFM2 = (() => {
       <p class="saved" id="savest" role="status"></p>
       <section class="evnext"><span class="evic soft">${EVI.rocket}</span><h2>Next steps</h2><p>What do you want to do now?</p><div class="evcards">
         ${bad.length ? `<button class="evcard2 b" id="redo"><span class="evic">${EVI.redo}</span><b>Redo the ${bad.length} mistake${bad.length > 1 ? 's' : ''} now</b><span>Until every answer is right</span></button>` : ''}
-        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span><b>Back to the questions</b><span>The question bank of this module</span></a></div></section></div>`;
+        <a class="evcard2 ${SESS.ps ? 'a' : 'c'}" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${SESS.ps ? EVI.rocket : EVI.home}</span>${SESS.ps ? '<b>Next pass</b><span>Other questions on the same chapter</span>' : '<b>Back to the questions</b><span>The question bank of this module</span>'}</a></div></section></div>`;
     savedNote();
     const r = $('#redo');
     if (r) r.onclick = () => startSession(SESS.mod, bad, 'practice', 'Mistakes · ' + SESS.title, 0);
@@ -2512,7 +2515,7 @@ const EFM2 = (() => {
       for (const [d, D] of Object.entries(c.tm)) { const L = S.tm[d] = S.tm[d] || {};
         for (const [day, X] of Object.entries(D || {})) { const l = L[day] = L[day] || {}; for (const [m, v] of Object.entries(X || {})) if ((+v || 0) > (l[m] || 0)) l[m] = +v; } } }
     // diagrams labelled, look-alikes, virtual patients, pictures described, starred chapters and cards, my own cards, my CC marks, mistakes reported (and the ones the owner has done): entry by entry, the one changed last wins
-    for (const f of ['lab', 'mix', 'sg', 'vp', 'fav', 'mc', 'cc', 'pic', 'rp', 'rpd']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
+    for (const f of ['lab', 'mix', 'sg', 'vp', 'ps', 'fav', 'mc', 'cc', 'pic', 'rp', 'rpd']) if (c[f] && typeof c[f] === 'object') { const L = S[f] = S[f] || {}; for (const [k, r] of Object.entries(c[f])) if (r && (!L[k] || (r.t || 0) > (L[k].t || 0))) L[k] = r; }
     // questions a day: like the revision time, each device's counter only grows; the goal changed last wins
     if (c.dq && typeof c.dq === 'object') { S.dq = S.dq || {};
       for (const [d, D] of Object.entries(c.dq)) { const L = S.dq[d] = S.dq[d] || {}; for (const [day, v] of Object.entries(D || {})) if ((+v || 0) > (L[day] || 0)) L[day] = +v; } }
@@ -2534,7 +2537,7 @@ const EFM2 = (() => {
     if (Array.isArray(o.ex)) o.ex = o.ex.filter(e => e && (e.t || 0) >= r0);
     if (Array.isArray(o.log)) o.log = o.log.filter(x => Array.isArray(x) && x[0] >= r0);
     if (o.sum && typeof o.sum === 'object') for (const [k, r] of Object.entries(o.sum)) if (!r || (r.t || 0) < r0) delete o.sum[k];
-    for (const f of ['lab', 'mix', 'sg', 'vp']) if (o[f] && typeof o[f] === 'object') for (const [k, r] of Object.entries(o[f])) if (!r || (r.t || 0) < r0) delete o[f][k];
+    for (const f of ['lab', 'mix', 'sg', 'vp', 'ps']) if (o[f] && typeof o[f] === 'object') for (const [k, r] of Object.entries(o[f])) if (!r || (r.t || 0) < r0) delete o[f][k];
     if (o.pic && typeof o.pic === 'object') for (const [k, r] of Object.entries(o.pic)) if (!r || (r.t || 0) < r0) delete o.pic[k];
     if (o.du && typeof o.du === 'object') for (const [k, r] of Object.entries(o.du)) if (!r || (r.t || 0) < r0) delete o.du[k];
     if (o.qf && typeof o.qf === 'object') QUICK.drop(o.qf, r0);
@@ -3043,8 +3046,11 @@ const EFM2 = (() => {
       return n >= 15;
     }
     if (t.kind === 'V' || t.kind === 'W' || t.kind === 'X') {   // most of its prof questions answered again from its day on (tick it by hand when done early)
-      if (!t.qs.length || !it.d) return false;
-      const from = Math.max(C.made || 0, Date.parse(it.d + 'T00:00:00+01:00')), ids = new Set(t.qs.map(q => q.id)), seen = new Set();
+      if (!it.d) return false;
+      const from0 = Math.max(C.made || 0, Date.parse(it.d + 'T00:00:00+01:00'));
+      if (t.cs.every(c => PASS.doneAt(t.mm.id, c.id) >= from0)) return true;   // a pass of these chapters finished since that day (pass.js)
+      if (!t.qs.length) return false;
+      const from = from0, ids = new Set(t.qs.map(q => q.id)), seen = new Set();
       for (const x of answerLog()) if (x[0] >= from && ids.has(x[1])) seen.add(x[1]);
       return seen.size >= .6 * t.qs.length;
     }
@@ -3281,6 +3287,7 @@ const EFM2 = (() => {
       if (t.sums.length) l.push([b + '/summary/' + encodeURIComponent(t.sums[0]), 'Summary']);
       // the questions, chapter by chapter of the site when the lecture is in several (N2a, N2b…)
       const qc = t.cs.filter(c => t.qs.some(q => q.ch === c.id));
+      l.push([PASS.link(t.mm.id, t.s.id, t.cs.map(c => c.id)), 'New questions']);
       for (const c of qc) { const n = t.qs.filter(q => q.ch === c.id).length; l.push([b + '/exam/' + encodeURIComponent(c.id), qc.length > 1 ? c.id + ' · ' + n + ' question' + (n > 1 ? 's' : '') : n + ' question' + (n > 1 ? 's' : '')]); }
       return l;
     }
@@ -3290,9 +3297,9 @@ const EFM2 = (() => {
   }
   function calState(t, it) {
     if (t.kind === 'D') { const l = recallOf(S.cal, it.d); return (l.length ? 'quick questions on ' + l.map(u => u.code).join(', ') + ', then the flashcards due' : 'the flashcards due') + ' (15 answers that day tick it)'; }
-    if (t.kind === 'V') return 'the summary in recall mode (cover and say it), its flashcards, then the prof questions again, the missed ones first' + (t.qs.length ? ' (60 % of them from this day ticks it)' : '');
-    if (t.kind === 'W') return 'say the chapter from memory in 5 minutes, then every prof question again' + (t.qs.length ? ' (60 % of them from this day ticks it)' : '');
-    if (t.kind === 'X') return 'the prof questions (QCM) fast, then a quick read of the summary for the last small details' + (t.qs.length ? ' (60 % of them from this day ticks it)' : '');
+    if (t.kind === 'V') return 'the summary in recall mode (cover and say it), its flashcards, then new questions, the missed ones with them (one pass of questions ticks it)';
+    if (t.kind === 'W') return 'say the chapter from memory in 5 minutes, then new questions again (one pass of questions ticks it)';
+    if (t.kind === 'X') return 'the questions you have not seen yet and the missed ones, fast, then a quick read of the summary for the last small details (one pass of questions ticks it)';
     if (t.kind === 'L') {
       const ans = t.qs.filter(q => S.q[q.id] && S.q[q.id].a).length;
       const read = t.sums.filter(k => { const r = (S.sum || {})[t.mm.id + '-' + t.s.id + '-' + k] || {}; return r.u || r.r; }).length;
@@ -3665,6 +3672,7 @@ service cloud.firestore {
       else if (a === 'lab') LAB.view(b, c && decodeURIComponent(c));
       else if (a === 'videos') vidsView(b, c, d && decodeURIComponent(d));
       else if (a === 'quick') QUICK.view(b, c && decodeURIComponent(c));
+      else if (a === 'pass') PASS.view(b, c, d && decodeURIComponent(d));
       else if (a === 'weak') WEAK.view(b, c && decodeURIComponent(c));
       else if (a === 'mix') CONF.view(b, c && decodeURIComponent(c));
       else if (a === 'signs') SIGN.view(b, c && decodeURIComponent(c));
@@ -3765,13 +3773,14 @@ service cloud.firestore {
     SIGN.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     QUICK.init({ deck: (m, s, c) => chDecks(m, s, c)[0], slide: openSlide, S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
+    PASS.init({ S: () => S, sess: () => SESS, FIN, DATA, esc, tc, home: () => home(), crumbs, setNav, modMeta, subLink, C_S3, isDue, strength, start: startSession, skip: mid => (NOPLAN[mid] || []).concat(offChs(mid)) });
     WEAK.init({ S: () => S, save, esc, tc, MODS, DATA, LOAD, crumbs, setNav, modMeta, subLink, daysLeft, dayKey: t => dayKey(t), fmtDay, fmtDM, isDue, strength, toast, points, record, chSums, sumCh, loadSum, needMod,
       q: id => QBY[id], bank: mid => { const m = DATA[mid]; return m.q.concat(m.gq, m.cq, m.tq || []); }, skip: mid => (NOPLAN[mid] || []).concat(FIN.OFF[mid] || []),
       // Semiology worries SAM most (24 Dec 2026): on the calendar filled in with what SAM told Claude, until another module is picked on the page
       lead: () => S.cal && S.cal.cramA ? 'sem1' : '', quick: QUICK, perm: q => permOf(q), stem: stemHtml, tokens, cap, who: q => whoTag(q, true), ic: EFM2IC });
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
     HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
-      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
+      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, passLink: PASS.link, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
     TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();

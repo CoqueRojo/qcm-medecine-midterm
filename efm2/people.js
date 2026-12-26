@@ -9,7 +9,7 @@ window.EFM2PEOPLE = (() => {
   const DAYS = 14;
   // the AI questions load module by module: their ids tell the module when they are not loaded
   const PRE = { anat: 'anat3', vf: 'vf', phy: 'phy2', sem: 'sem1', bioc: 'bioc', hist: 'hist' };
-  const modOfId = id => { const m = /^(?:ai|fin)(anat|vf|phy|sem|bioc|hist)/.exec(id); return m ? PRE[m[1]] : /^td\d/.test(id) ? 'bioc' : null; };
+  const modOfId = id => { const m = /^(?:ai|fin|pas)(anat|vf|phy|sem|bioc|hist)/.exec(id); return m ? PRE[m[1]] : /^td\d/.test(id) ? 'bioc' : null; };
   const isAI = q => q.cat === 'gen' || q.cat === 'cas' || q.cat === 'td';
   const add = o => Object.values(o || {}).reduce((a, v) => a + (+v || 0), 0);
   const lastDays = n => { const now = Date.now(), out = []; for (let k = n - 1; k >= 0; k--) out.push(X.dayKey(now - k * 864e5)); return out; };

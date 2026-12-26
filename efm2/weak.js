@@ -25,7 +25,7 @@ window.EFM2WEAK = (() => {
   const keep = () => { try { localStorage.setItem('efm2-weak', JSON.stringify(P)); } catch (e) { } };
 
   /* ---------- where a question is, even when its file is not loaded: { mid, sid, cid } ---------- */
-  const PRE = /^(?:ai|fin)(anat3|vf|phy2|sem1|bioc|hist)(.+)-\d+$/;
+  const PRE = /^(?:ai|fin|pas)(anat3|vf|phy2|sem1|bioc|hist)(.+)-\d+$/;
   const _at = new Map();
   function at(k) {
     if (_at.has(k)) return _at.get(k);

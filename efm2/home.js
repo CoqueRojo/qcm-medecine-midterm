@@ -92,6 +92,7 @@ window.EFM2HOME = (() => {
     const doors = [], v = X.clip(mid, sid, c.id);
     if (v) doors.push([v[0], 'play', 'Video', v[1] + ' min', 'vd']);
     if (z.sums.length) doors.push([base + '/summary/' + encodeURIComponent(z.sums[0]), 'book', 'Course', z.all ? 'read' : '']);
+    if (nAi || z.st.n || !X.extraOk(mid)) doors.push([X.passLink(mid, sid, [c.id]), 'pass', 'New questions', '', 'ps-lk']);
     if (z.st.n) doors.push([base + '/exam/' + id, 'prof', 'Prof questions', z.st.ans + '/' + z.st.n]);
     if (nAi || !X.extraOk(mid)) doors.push([base + '/practice/' + id, 'ai', 'AI questions', nAi || '']);
     const nQ = z.sums.reduce((t, x) => t + X.quick(mid, sid + '-' + x), 0);
