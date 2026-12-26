@@ -59,6 +59,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-26', '#/pass/phy2/ren', '264 more questions for Physiology 2: renal physiology and bioenergetics, written like Pr Dinh-Xuan writes'],
     ['2026-12-26', '#/pass/vf/vf', '242 more questions for Vital Functions (digestive, endocrine, renal) and First Aid'],
     ['2026-12-26', '#/pass/anat3/neuro', 'New questions at every pass: never the same ones twice, the missed ones come back. Anatomy 3 first: 463 more questions, written like each professor writes'],
     ['2026-12-26', '#/videos', 'New long videos in every module: 121 videos, one per chapter of the final, about 4 to 5 minutes each, with true or false questions at the end'],
