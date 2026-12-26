@@ -601,12 +601,35 @@ const EFM2 = (() => {
     return Object.entries(DECKS).filter(([id, x]) => x.c.some(c => keys.includes(c))).map(([id, x]) => Object.assign({ id }, x))
       .sort((a, b) => a.f.localeCompare(b.f, 'en', { numeric: true }));
   }
-  // "slide 23" in a note: where to open the deck
-  function slideRef(q) {
-    // a TD question: its first lecture slide (the TD slides and other decks are not in the course panel)
-    if (q.cat === 'td') { const ds = chDecks(q.mod, q.sub, q.ch).map(d => d.d), x = ((q.img || {}).sls || []).map(x => /slides\/([^/]+)\/(\d+)\.webp$/.exec(x.p)).find(m => m && ds.includes(m[1])); return x ? +x[2] : 0; }
-    const t = [q.e, q.ref].concat(((q.img || {}).sls || []).map(x => x.cap)).join(' ');
-    const m = /\b(?:slides?|pages?)\s*(\d{1,3})/i.exec(t || ''); return m ? +m[1] : 0;
+  /* the slides that answer a question, the best one first: [{d: deck, i: slide, p: the same slide with the answer framed in green}].
+     From the pictures chosen for the question; else from "slide 23" in its note. slides/refs.js corrects the
+     questions whose note counts the slides of another version, or names a slide of another lecture. */
+  const SLREFS = window.EFM2_SLREFS || {}, TDDECKS = window.EFM2_TDDECKS || {};
+  function slideRefs(q) {
+    const own = chDecks(q.mod, q.sub, q.ch), im = q.img || {}, out = [];
+    const byDir = dir => { const e = Object.entries(DECKS).find(([, x]) => x.d === dir); return e ? Object.assign({ id: e[0] }, e[1]) : TDDECKS[dir]; };
+    const num = t => { const m = /\b(?:slides?|pages?)\s*(\d{1,3})/i.exec(t || ''); return m ? +m[1] : 0; };
+    const add = (d, i, p) => { if (d && i >= 1 && i <= d.n && !out.some(x => x.d.d === d.d && x.i === i)) out.push({ d, i, p }); };
+    if (SLREFS[q.id]) SLREFS[q.id].forEach(([dir, i, p]) => add(byDir(dir), i, p && '../' + p));
+    else if ((im.sls || []).length) im.sls.forEach(x => {
+      const m = /\bslides\/(td\/\d+-|[^/]+\/)(\d+)\.webp$/.exec(x.p);
+      if (m) add(byDir(m[1].replace(/\/$/, '')), +m[2]); else add(own[0], num(x.cap));
+    });
+    else if (im.sl && own[0] && num([q.e, q.ref].join(' '))) add(own[0], num([q.e, q.ref].join(' ')), '../' + im.sl);
+    else if (im.sl) {   // a lecture that is not on the site: only this slide of it
+      const c = chSums(q.mod, q.sub, q.ch)[0], f = (window.EFM2_SUMSRC || {})[q.mod + '-' + q.sub + '-' + c];
+      add({ d: im.sl, f: f ? f.f : 'Course slide', n: 1, nd: 1, one: num([q.e, q.ref].join(' ')) || '' }, 1, '../' + im.sl);
+    } else add(own[0], num([q.e, q.ref].join(' ')));
+    return out;
+  }
+  // after the answer: one small button, a number per slide
+  function slideBtn(q) {
+    const l = slideRefs(q); if (!l.length) return '';
+    const word = d => d.td ? 'TD slide' : d.u || 'Slide', no = x => x.d.one != null ? x.d.one : x.i;
+    return `<div class="slbtn" role="group" aria-label="The course on this question">${l.map((x, k) => {
+      const w = word(x.d);
+      return `<button type="button" data-ref="${k}" title="Open it next to the question" aria-label="${w} ${no(x)}">${k ? '' : IC.book}<span>${k && word(l[k - 1].d) === w ? '' : w + ' '}${no(x)}</span></button>`;
+    }).join('')}</div>`;
   }
   const driveView = id => 'https://drive.google.com/file/d/' + id + '/view';
   const driveGet = id => 'https://drive.google.com/uc?export=download&id=' + id;
@@ -617,7 +640,7 @@ const EFM2 = (() => {
     if (!decks.length) { el.innerHTML = '<p class="small">No slides for this chapter yet.</p>'; el.svGo = null; return; }
     st.k = Math.min(st.k || 0, decks.length - 1);
     const nm = x => x.f.replace(/\.(pdf|pptx)$/i, '');
-    const url = (d, i) => `slides/${d.d}/${i}.webp`;
+    const url = (d, i) => st.m && st.m.d.d === d.d && st.m.i === i ? st.m.p : `slides/${d.d}${d.td ? '' : '/'}${i}.webp`;   // st.m: a slide shown with the answer framed
     const U = d => d.u || 'Slide';   // a booklet counts pages
     let img, stage, range, num, prevB, nextB, tok = 0, slow, off = null;
     const unbar = () => { if (off) off(); off = null; if (stage) stage.classList.remove('busy'); };
@@ -628,10 +651,10 @@ const EFM2 = (() => {
           <span class="sp"></span>${d.nd ? '' : `<a class="sv-l" href="${driveView(d.id)}" target="_blank" rel="noopener">Open on Drive</a><a class="sv-l" href="${driveGet(d.id)}" target="_blank" rel="noopener">Download</a>`}</div>
         <div class="sv-stage" title="Tap to see the slide full screen"><img alt="" draggable="false"><span class="sv-msg" hidden></span></div>
         <div class="sv-bar"><button class="sv-b" type="button" data-sv="-1" aria-label="Previous slide">‹</button>
-          <input type="range" min="1" max="${d.n}" value="${st.i}" aria-label="Go to ${U(d).toLowerCase()}"><span class="sv-n">${U(d)} <b>${st.i}</b> / ${d.n}</span>
+          <input type="range" min="1" max="${d.n}" value="${st.i}" aria-label="Go to ${U(d).toLowerCase()}"${d.n < 2 ? ' disabled' : ''}><span class="sv-n">${d.one != null ? `${U(d)} ${d.one}` : `${U(d)} <b>${st.i}</b> / ${d.n}`}</span>
           <button class="sv-b" type="button" data-sv="1" aria-label="Next slide">›</button><button class="sv-b sv-fs" type="button" aria-label="Full screen">⤢</button></div></div>`;
       img = el.querySelector('.sv-stage img'); stage = el.querySelector('.sv-stage'); range = el.querySelector('input[type=range]');
-      num = el.querySelector('.sv-n b'); prevB = el.querySelector('[data-sv="-1"]'); nextB = el.querySelector('[data-sv="1"]');
+      num = el.querySelector('.sv-n b') || {}; prevB = el.querySelector('[data-sv="-1"]'); nextB = el.querySelector('[data-sv="1"]');
       prevB.onclick = () => go(st.i - 1); nextB.onclick = () => go(st.i + 1);
       el.querySelector('.sv-fs').onclick = () => full();
       range.oninput = () => { num.textContent = range.value; };
@@ -674,7 +697,7 @@ const EFM2 = (() => {
         <div class="svfs-img"><img alt="" draggable="false"></div>
         <div class="svfs-bar"><button class="sv-b" type="button" data-f="-1" aria-label="Previous slide">‹</button><button class="sv-b" type="button" data-f="1" aria-label="Next slide">›</button></div>`;
       document.body.appendChild(o); document.body.classList.add('fs-open');
-      FS = { owner: el, o, draw: () => { const d = decks[st.k]; if (LOAD.img(url(d, st.i)).ok) o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = `${U(d)} ${st.i} / ${d.n}`;
+      FS = { owner: el, o, draw: () => { const d = decks[st.k]; if (LOAD.img(url(d, st.i)).ok) o.querySelector('img').src = url(d, st.i); o.querySelector('.svfs-n').textContent = d.one != null ? `${U(d)} ${d.one}` : `${U(d)} ${st.i} / ${d.n}`;
         o.querySelector('[data-f="-1"]').disabled = st.i <= 1; o.querySelector('[data-f="1"]').disabled = st.i >= d.n; } };
       o.querySelector('.svfs-x').onclick = closeFull;
       o.querySelector('[data-f="-1"]').onclick = () => go(st.i - 1); o.querySelector('[data-f="1"]').onclick = () => go(st.i + 1);
@@ -683,7 +706,12 @@ const EFM2 = (() => {
     };
     el.tabIndex = 0;
     el.onkeydown = e => { if (e.target.tagName === 'SELECT') return; if (e.key === 'ArrowRight') { go(st.i + 1); e.preventDefault(); e.stopPropagation(); } else if (e.key === 'ArrowLeft') { go(st.i - 1); e.preventDefault(); e.stopPropagation(); } };
-    el.svGo = i => { const d = decks[st.k]; i = Math.max(1, Math.min(d.n, i)); if (i !== st.i) { st.i = i; show(); } };
+    // go to slide i of deck k (the deck shown when left out); m: the slide to show with the answer framed
+    el.svGo = (i, k, m) => {
+      const was = url(decks[st.k], st.i); if (m !== undefined) st.m = m;
+      if (k != null && k !== st.k) { st.k = k; st.i = i; build(); return; }
+      const d = decks[st.k]; st.i = Math.max(1, Math.min(d.n, i)); if (url(d, st.i) !== was) show();
+    };
     build();
   }
   // a horizontal swipe turns the slide; a tap without moving calls onTap (one finger only: two fingers = zoom)
@@ -759,7 +787,9 @@ const EFM2 = (() => {
   function coursePanel(q, open) {
     if (open === true) open = 's';
     const m = DATA[q.mod], key = q.mod + '-' + q.sub + '-' + q.ch, c = chapter(m, q.ch);
-    const decks = chDecks(q.mod, q.sub, q.ch), vids = chVids(q.mod, q.sub, q.ch);
+    // once answered: also the slides of the TD or of another lecture, and the answer framed on its slide
+    const own = chDecks(q.mod, q.sub, q.ch), vids = chVids(q.mod, q.sub, q.ch), refs = slideRefs(q), done = SESS && (SESS.done || (SESS.chk || {})[q.id]);
+    const decks = own.slice(); if (done) refs.forEach(x => { if (!decks.some(d => d.d === x.d.d)) decks.push(x.d); });
     let a = document.getElementById('course');
     // a video goes on playing over a chapter that has none (mixed sessions)
     const can = open === 's' ? decks.length : open === 'v' ? vids.length || (VP && a) : 0;
@@ -779,14 +809,17 @@ const EFM2 = (() => {
     if (open === 's') {
       ytPause(vb);
       a.querySelector('.ctl').textContent = `Course · ${c.id} ${c.t}`;
-      if (!PANEL || PANEL.key !== key || !sb.firstChild) {
-        const ref = slideRef(q);
-        PANEL = { key, qid: q.id, st: { k: 0, i: ref || 1 } };
+      const at = refs.map(x => ({ k: decks.findIndex(d => d.d === x.d.d), i: x.i })).find(x => x.k >= 0 && x.k < own.length) || null, m = done && refs.find(x => x.p) || null;
+      const list = decks.map(d => d.d).join(), same = PANEL && PANEL.key === key && sb.firstChild;
+      if (!same || PANEL.list !== list) {
+        // the same chapter with one more deck, or one less: the slide being read stays
+        const old = same && PANEL.st.k < decks.length && (PANEL.qid === q.id || !at) ? PANEL.st : null;
+        PANEL = { key, list, qid: q.id, st: Object.assign(old ? { k: old.k, i: old.i } : at ? { k: at.k, i: at.i } : { k: 0, i: 1 }, { m }) };
         slideViewer(sb, decks, PANEL.st);
-      } else if (PANEL.qid !== q.id) {
-        // a new question of the same chapter: go to its slide when the answer names one
-        PANEL.qid = q.id; const ref = slideRef(q);
-        if (ref && sb.svGo) sb.svGo(ref);
+      } else {
+        // a new question of the same chapter: go to its slide when it has one
+        const mv = PANEL.qid !== q.id && at; PANEL.qid = q.id;
+        sb.svGo(mv ? at.i : PANEL.st.i, mv ? at.k : null, m);
       }
     } else {
       const box = vb.querySelector('.vbox'), note = vb.querySelector('.vnote');
@@ -811,7 +844,7 @@ const EFM2 = (() => {
     requestAnimationFrame(() => document.body.style.setProperty('--cph', (a ? a.offsetHeight : 0) + 'px'));
   }
   window.addEventListener('resize', panelSize);
-  function gotoSlide(n) { const b = document.querySelector('#course .course-b'); if (b && b.svGo) b.svGo(n); }
+  function gotoSlide(x) { const b = document.querySelector('#course .course-b'), k = PANEL ? PANEL.list.split(',').indexOf(x.d.d) : -1; if (b && b.svGo && k >= 0) b.svGo(x.i, k); }
 
   /* ---------- course summaries ---------- */
   const SUMS = window.EFM2_SUMS || {};             // chapters that have an interactive summary (sum/ready.js)
@@ -1969,8 +2002,7 @@ const EFM2 = (() => {
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
         ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
         <div class="small src">${q.cat === 'td' ? esc(q.src[0]) : esc(s.title) + ' · ' + esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
-        ${slideRef(q) && chDecks(q.mod, q.sub, q.ch).length ? `<button class="sv-l slbtn" data-slide="${slideRef(q)}">${chDecks(q.mod, q.sub, q.ch)[0].u === 'Page' ? `Open page ${slideRef(q)} of the booklet` : `Open slide ${slideRef(q)} of the course`}</button>` : ''}
-        ${q.img ? `<details class="im"><summary>${q.cat === 'td' ? ((q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' slides: TD correction and course' : 'Show the TD correction slide') : q.img.og ? 'Show the original question and the course slide' : (q.img.sls || []).length > 1 ? 'Show the ' + q.img.sls.length + ' course slides' : 'Show the course slide'}</summary>${q.img.og ? `<img loading="lazy" src="../${esc(q.img.og)}" alt="original question">` : ''}${q.img.sl ? `<img loading="lazy" src="../${esc(q.img.sl)}" alt="course slide, answer framed in green">` : ''}${(q.img.sls || []).map(x => `<div class="small" style="margin-top:8px">${esc(x.cap)}</div><img loading="lazy" src="../${esc(x.p)}" alt="${esc(x.cap)}">`).join('')}</details>` : ''}
+        ${slideBtn(q)}
       </div>`;
     }
     // not during an exam in the Evalbox style: there, once the correction is on the screen
@@ -2012,7 +2044,7 @@ const EFM2 = (() => {
     on('[data-star]', () => { const r = S.q[id] = S.q[id] || {}; r.s = !r.s; r.ts = Date.now(); save(); qView(); });
     on('[data-course]', () => { if (paneOf() === 's') ytPause(document.getElementById('course')); SESS.course = paneOf() === 's' ? false : 's'; saveSess(); coursePanel(q, SESS.course); panelBtns(); });
     on('[data-vid]', () => { SESS.course = paneOf() === 'v' ? false : 'v'; saveSess(); coursePanel(q, SESS.course); panelBtns(); });
-    on('[data-slide]', e => { if (paneOf() !== 's') { SESS.course = 's'; saveSess(); coursePanel(q, 's'); panelBtns(); } gotoSlide(+e.currentTarget.dataset.slide); });
+    on('[data-ref]', e => { const x = slideRefs(q)[+e.currentTarget.dataset.ref]; if (paneOf() !== 's' || !document.getElementById('course')) { SESS.course = 's'; saveSess(); coursePanel(q, 's'); panelBtns(); } gotoSlide(x); });
     coursePanel(q, ev ? false : paneOf());
     if (SESS.mode === 'exam' && SESS.dur) {
       const t = () => {

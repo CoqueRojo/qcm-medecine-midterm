@@ -53,14 +53,14 @@ ok(['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'A0', 'A1', 'A2', 'A3', 'A4'
       ok(/booklet 2026-27\.pdf/.test(sm.src) && /pages \d+–\d+/.test(sm.src), `${tag} ${ch}: source line "${sm.src.trim()}"`);
       if (ch === 'A1') { const v = await p.$('#v'); if (v) { await v.scrollIntoViewIfNeeded(); await p.waitForTimeout(500); await p.screenshot({ path: `${OUT}/hist-${tag}-booklet.png` }); } }
     }
-    // AI questions of one chapter: answer, then "Open page N of the booklet" opens the booklet at that page
+    // AI questions of one chapter: answer, then the button "Page N" opens the booklet at that page
     await p.goto(URL + '#/s3/hist/art/practice/A2'); await p.waitForTimeout(900);
     await p.click('[data-go="practice"]'); await p.waitForTimeout(600);
     await p.evaluate(() => document.querySelectorAll('.opt')[0].click()); await p.waitForTimeout(150);
     await p.evaluate(() => document.querySelector('[data-check]').click()); await p.waitForTimeout(400);
-    const fb = await p.evaluate(() => { const s = document.querySelector('.slbtn'); return { btn: s ? s.textContent.trim() : '', pg: s ? +s.dataset.slide : 0, im: !!document.querySelector('details.im img[src*="slides/hist-art/"]'), ks: /checked in the booklet/.test((document.querySelector('.verdict .ks') || {}).textContent || '') }; });
-    ok(/^Open page \d+ of the booklet$/.test(fb.btn) && fb.ks && fb.pg >= 12 && fb.pg <= 16 && fb.im, `${tag} after Check: "${fb.btn}" and the booklet page image`);
-    await p.click('.slbtn'); await p.waitForTimeout(900);
+    const fb = await p.evaluate(() => { const s = document.querySelector('.slbtn'); return { btn: s ? s.textContent.trim() : '', pg: s ? +/\d+/.exec(s.textContent)[0] : 0, one: !document.querySelector('details.im'), ks: /checked in the booklet/.test((document.querySelector('.verdict .ks') || {}).textContent || '') }; });
+    ok(/^Page \d+/.test(fb.btn) && fb.ks && fb.pg >= 12 && fb.pg <= 16 && fb.one, `${tag} after Check: one button, "${fb.btn}"`);
+    await p.click('.slbtn button'); await p.waitForTimeout(900);
     const cv = await p.evaluate(() => (document.querySelector('#course .sv-n') || {}).textContent || '');
     ok(cv.replace(/\s+/g, ' ').trim() === `Page ${fb.pg} / 34`, `${tag} the booklet opens beside the question at page ${fb.pg} ("${cv.replace(/\s+/g, ' ').trim()}")`);
     await p.screenshot({ path: `${OUT}/hist-${tag}-question.png` });

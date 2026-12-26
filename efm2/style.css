@@ -230,9 +230,6 @@ ul.chl{list-style:none;margin:0;padding:0;background:var(--card);border:1px soli
 .ks.sl{background:var(--tint);color:var(--sl)}
 .ks.warn{background:var(--warntint);color:var(--warn)}
 .ad{font-size:13px;color:var(--muted);border-left:3px solid #d5dbe8;padding-left:8px;margin-top:8px}
-details.im{margin-top:8px;border:1px solid var(--line);border-radius:4px;padding:8px 13px}
-details.im summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--navy)}
-details.im img{max-width:100%;border-radius:6px;margin-top:8px}
 .nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--card) 95%,transparent);border-top:1px solid var(--line);
   padding:8px 13px;padding-bottom:max(8px,env(safe-area-inset-bottom));z-index:15}
 .nav .in{max-width:860px;margin:0 auto;display:flex;gap:8px;align-items:center}
@@ -541,7 +538,12 @@ section.sec{display:grid;grid-template-columns:200px minmax(0,1fr);background:va
 .sv-pick{font:500 14px var(--sans);padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:var(--card);max-width:100%}
 .sv-l{font:600 13px var(--sans);text-decoration:none;color:var(--acc);border:1px solid var(--line);border-radius:4px;padding:5px 8px}
 .sv-l:hover{border-color:var(--acc)}
-.slbtn{background:var(--card);cursor:pointer;display:inline-block;margin:5px 0 8px}
+.slbtn{display:inline-flex;margin:5px 0 8px;border:1px solid var(--line);border-radius:var(--r2,5px);background:var(--card);overflow:hidden}
+.slbtn button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:34px;padding:5px 13px;border:0;background:none;color:var(--pri,var(--acc));font:600 13px var(--sans);cursor:pointer}
+.slbtn button+button{border-left:1px solid var(--line)}
+.slbtn button:hover{background:color-mix(in srgb,var(--pri,var(--acc)) 8%,transparent)}
+.slbtn button:focus-visible{outline:2px solid var(--pri,var(--acc));outline-offset:-2px}
+.slbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:3.5}
 .sv-stage{position:relative;background:#0d1b21;aspect-ratio:16/10;cursor:zoom-in;overflow:hidden}
 /* the picture fills the stage and keeps its shape: no percent heights, which Safari on iPhone and iPad gets wrong */
 .sv-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
@@ -895,7 +897,7 @@ span.bd{font-size:13px;color:var(--muted)}
 [data-theme=dark] .sum .xb.trap{background:#1d0d0b}[data-theme=dark] .sum .xb.clin{background:#0c1522}[data-theme=dark] .sum .xb.cwp{background:#1d1408}
 [data-theme=dark] .sum .dd .do{background:#0b1e12}[data-theme=dark] .sum .dd .dont{background:#1d0d0b}
 [data-theme=dark] .radar li.nn .rb{background:repeating-linear-gradient(135deg,var(--card) 0 6px,#2a1210 6px 12px)}
-[data-theme=dark] .sum .fig img,[data-theme=dark] .sum .im img,[data-theme=dark] .fcard img,[data-theme=dark] .slides img,[data-theme=dark] .extra .im img,[data-theme=dark] details.im img,[data-theme=dark] .fig img{background:#fff;padding:5px;border-color:#20292d}
+[data-theme=dark] .sum .fig img,[data-theme=dark] .sum .im img,[data-theme=dark] .fcard img,[data-theme=dark] .slides img,[data-theme=dark] .extra .im img,[data-theme=dark] .fig img{background:#fff;padding:5px;border-color:#20292d}
 [data-theme=dark] .sum .fig svg,[data-theme=dark] .fcard svg{background:#fff;border-radius:4px;padding:5px}
 [data-theme=dark] .sum .tag.old,[data-theme=dark] .sum .tag.nv{background:transparent}
 [data-theme=dark] .fbtn .got{color:#000}
@@ -1230,6 +1232,7 @@ p.inst{display:flex;gap:8px;align-items:center}p.inst svg{width:18px;height:18px
   .pick{min-height:44px}
   .btn,.cbtn,.sv-l,.snav a{min-height:44px;box-sizing:border-box}
   .sv-l{display:inline-flex;align-items:center}
+  .slbtn button{min-width:44px;min-height:44px}
   .star{min-width:44px;min-height:44px}
   .hot-h a,.mt,.bt,.sn,.radm header a{min-height:44px;display:inline-flex;align-items:center}
   .cell{width:44px;height:44px}
