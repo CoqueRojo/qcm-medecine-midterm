@@ -1,0 +1,867 @@
+// Muscle physiology, Pr Mihai Covasa. Questions for the passes (26 Dec 2026), written from the slides on what was not asked yet.
+// Same style as his neurophysiology papers: always ONE right option, wrong options that swap two neighbours.
+STYLE Pr Covasa
+
+# CH M1
+Q: Which muscle tissue is NOT striated?
++ Smooth muscle | Slide 8.
+- Skeletal muscle | Striated and voluntary.
+- Cardiac muscle | Striated and involuntary.
+- The tongue muscles | Skeletal, so striated.
+E: Slides 4, 7, 8 and 9.
+S: 4, 8
+H: It has no sarcomeres.
+
+Q: The many nuclei of a skeletal muscle fibre are explained by:
++ The fusion of many myoblasts | Slides 4 and 20.
+- Many divisions of one nucleus | The cells fuse.
+- The fusion of two adult fibres | It happens during development.
+- The entry of satellite nerve cells | No.
+E: Slides 4 and 20: 100 or more myoblasts form one fibre.
+S: 4, 20
+H: Many small cells become one.
+
+Q: The ability of a muscle to come back to its resting length is called:
++ Elasticity | Slide 6.
+- Extensibility | The ability to be stretched.
+- Contractility | The ability to shorten with force.
+- Conductivity | The propagation of action potentials.
+E: Slide 6: five properties.
+S: 6
+H: Think of a rubber band that you let go.
+
+Q: Which property allows a muscle to propagate action potentials along its membrane?
++ Conductivity | Slide 6.
+- Excitability | It responds to a stimulus.
+- Extensibility | It can be stretched.
+- Elasticity | It recoils.
+E: Slide 6: like the propagation along an axon.
+S: 6
+H: A copper wire has this property too.
+
+Q: Intercalated disks are found in:
++ Cardiac muscle | Slide 9.
+- Skeletal muscle | Its fibres are not connected.
+- Visceral smooth muscle | Gap junctions, but no disk.
+- Vascular smooth muscle | No disk.
+E: Slide 9: they contain the gap junctions that form the syncytium.
+S: 9
+H: All these cells must contract together, at every beat.
+
+Q: Which match between a muscle and its Ca²⁺-binding protein is correct?
++ Cardiac muscle: troponin | Slide 16.
+- Smooth muscle: troponin | Calmodulin.
+- Skeletal muscle: calmodulin | Troponin.
+- Cardiac muscle: calmodulin | Troponin.
+E: Slide 16: striated muscles use troponin.
+S: 16
+H: What do the two striated muscles have in common?
+
+Q: In skeletal muscle, the Ca²⁺ for contraction comes from:
++ The sarcoplasmic reticulum only | Slide 16.
+- The extracellular fluid only | No.
+- Both the reticulum and the extracellular fluid | Cardiac and smooth.
+- The mitochondria of the fibre | No.
+E: Slide 16.
+S: 16
+H: This muscle keeps contracting for a while without external Ca²⁺.
+
+Q: Order the three muscles from the fastest to the slowest:
++ Skeletal, cardiac, smooth | Slides 7, 8 and 9.
+- Cardiac, skeletal, smooth | Cardiac = medium speed.
+- Skeletal, smooth, cardiac | Smooth is the slowest.
+- Smooth, cardiac, skeletal | Reversed.
+E: Slide 16: speed follows the myosin ATPase activity.
+S: 9, 16
+H: The heart is in the middle.
+
+Q: The connective tissue that surrounds a fascicle is the:
++ Perimysium | Slide 17.
+- Epimysium | Around the whole muscle.
+- Endomysium | Around each fibre.
+- Sarcolemma | The membrane of the fibre.
+E: Slide 17: epi, peri, endo, from outside to inside.
+S: 17
+H: Epi is outside, endo inside. What is left?
+
+Q: What is the role of the T tubules?
++ They carry the action potential deep into the fibre | Slide 19.
+- They store Ca²⁺ close to the myofibrils | Terminal cisternae.
+- They anchor the thin filaments of the sarcomere | Z disc.
+- They bring oxygen to the mitochondria | Capillaries.
+E: Slide 19: the whole fibre can contract at the same time.
+S: 19
+H: They have the same properties as the sarcolemma.
+
+Q: Ca²⁺ is concentrated and stored in the:
++ Terminal cisternae | Slide 19.
+- T tubules | They carry the action potential.
+- Mitochondrial matrix | It makes ATP.
+- Myofibrils | They contract.
+E: Slide 19: part of the sarcoplasmic reticulum, with Ca²⁺ pumps.
+S: 19
+H: They are the two outer parts of a triad.
+
+Q: The sarcolemma of a muscle fibre is its:
++ Plasma membrane | Slide 21.
+- Cytoplasm | Sarcoplasm.
+- Endoplasmic reticulum | Sarcoplasmic reticulum.
+- Functional unit | Sarcomere.
+E: Slide 21.
+S: 21
+H: "Lemma" means envelope.
+
+Q: The I band of the sarcomere contains:
++ Thin filaments only | Slide 28.
+- Thick filaments only | H zone.
+- Thin and thick filaments | Zone of overlap.
+- No filament at all | It has actin.
+E: Slides 22 and 28: the I band crosses a Z line.
+S: 22, 28
+H: The letter I is a thin letter.
+
+Q: The length of the A band is equal to the length of the:
++ Thick filaments | Slide 28.
+- Thin filaments | They go from Z towards M.
+- Whole sarcomere | From Z to Z.
+- H zone | A part of the A band.
+E: Slide 28: this is why the A band keeps the same length.
+S: 28
+H: The dark band contains myosin.
+
+Q: Which protein is NON-elastic and runs along the thin filament?
++ Nebulin | Slide 27.
+- Titin | Elastic, from myosin to the Z disc.
+- CapZ | At the end of actin, in the Z disc.
+- Myosin | Thick filament.
+E: Slide 27.
+S: 27
+H: Titin is elastic; this one is not.
+
+Q: Which motor protein moves organelles along the microtubules?
++ Kinesin | Slide 13.
+- Dynein | Cilia and flagella on the slide.
+- Myosin | On actin, in muscles.
+- Troponin | Not a motor.
+E: Slide 13.
+S: 13
+H: "Kine" means movement: it walks with its load.
+
+Q: Skeletal muscle represents about:
++ A little less than half of the body mass | Slide 11.
+- A little more than two thirds of the body mass | Too much.
+- About one tenth of the body mass | Too little.
+- About one quarter of the body mass | Too little.
+E: Slide 11.
+S: 11
+H: It is the largest tissue of the body.
+
+# CH M2
+Q: During contraction, the H zone:
++ Narrows and can disappear | Slides 34 to 36.
+- Widens and can double | The opposite.
+- Keeps the same length | The A band.
+- Moves towards the Z line | It stays in the centre.
+E: Slides 34 to 36: the thin filaments slide towards the M line.
+S: 35, 36
+H: It is the zone without overlap. Is there more or less overlap?
+
+Q: Which statement about the filaments during contraction is TRUE?
++ Actin and myosin keep their length | Slide 32.
+- Actin shortens and myosin keeps its length | Both keep it.
+- Myosin shortens and actin keeps its length | Both keep it.
+- Actin and myosin both shorten | Only the sarcomere does.
+E: Slide 32: actin and myosin DO NOT change length.
+S: 32
+H: Slide a drawer into a cupboard: does the drawer shrink?
+
+Q: At rest, myosin cannot bind actin because the sites are covered by:
++ Tropomyosin | Slide 41.
+- Titin | Links myosin to the Z disc.
+- Nebulin | Along the thin filament.
+- Calmodulin | In smooth muscle.
+E: Slides 41 and 42.
+S: 41, 42
+H: A long protein that lies in the groove of actin.
+
+Q: The Ca²⁺ released in a skeletal muscle fibre binds to:
++ Troponin | Slide 84.
+- Tropomyosin | It moves, but does not bind Ca²⁺.
+- Actin | It binds myosin.
+- Myosin | It binds ATP and actin.
+E: Slide 84: the troponin-tropomyosin complex moves away from the sites.
+S: 84
+H: The lock and the bar of the door are two different proteins.
+
+Q: Which is the correct order of the cross-bridge cycle?
++ Site exposure, cross-bridge, pivoting, detachment, reactivation | Slides 42 to 46.
+- Cross-bridge, site exposure, detachment, pivoting, reactivation | The site must be free first.
+- Site exposure, pivoting, cross-bridge, detachment, reactivation | The head must bind before it pivots.
+- Site exposure, cross-bridge, detachment, pivoting, reactivation | It pivots while attached.
+E: Slides 42 to 46: five steps.
+S: 42, 44, 46
+H: Open, bind, pull, let go, recharge.
+
+Q: During the power stroke, the myosin head:
++ Pivots and releases ADP and P | Slide 44.
+- Pivots and binds a new ATP | ATP binds after, to detach.
+- Detaches and releases Ca²⁺ | Ca²⁺ is on troponin.
+- Splits ATP into ADP and P | This is the reactivation.
+E: Slide 44: actin is pulled towards the M line.
+S: 44
+H: What was on the head at the moment of binding?
+
+Q: What re-cocks the myosin head for a new cycle?
++ The splitting of ATP into ADP and P | Slide 46.
+- The binding of Ca²⁺ to the myosin head | Ca²⁺ binds troponin.
+- The release of ADP from the myosin head | Power stroke.
+- The return of tropomyosin on the sites | Relaxation.
+E: Slides 46 and 49.
+S: 46, 49
+H: A spring needs energy to be loaded again.
+
+Q: A muscle fibre has Ca²⁺ but no more ATP. The myosin heads:
++ Stay attached to actin | Slide 47: rigor state.
+- Detach and stay free | ATP is needed to detach.
+- Continue to pivot slowly | No energy.
+- Fold back on the thick filament | No.
+E: Slides 45 and 47.
+S: 45, 47
+H: Think of what happens after death.
+
+Q: Compared with the cytosol of a relaxed fibre, the Ca²⁺ concentration of the SR may be:
++ 10,000 times higher | Slide 84.
+- 10 times higher | The rise in the cytosol during contraction.
+- Equal | There would be no release.
+- 10,000 times lower | Higher.
+E: Slide 84.
+S: 84
+H: The gradient must be very large for a fast release.
+
+Q: What causes the relaxation of a skeletal muscle?
++ The return of Ca²⁺ into the SR | Slides 58 and 68.
+- The exit of Ca²⁺ from the SR | Contraction.
+- The binding of Ca²⁺ to troponin | Contraction.
+- The arrival of an inhibitory nerve signal | No inhibitory nerve on the muscle.
+E: Slides 58 and 68: SERCA pumps, with ATP.
+S: 58, 68
+H: Remove the signal that started the contraction.
+
+Q: You hold a heavy bag still, with the elbow bent at 90°. Your biceps is in:
++ Isometric contraction | Slides 81 and 82.
+- Isotonic contraction | The load would move.
+- Eccentric contraction | The muscle would lengthen.
+- Complete relaxation | It makes tension.
+E: Slide 82: tension without shortening.
+S: 80, 82
+H: Nothing moves, but it is tiring.
+
+Q: On slide 81, a muscle lifts a load of 2 kg. During the movement:
++ It shortens while its tension stays constant | Isotonic.
+- It keeps its length while its tension rises | Isometric.
+- It lengthens while its tension stays constant | Eccentric.
+- It shortens without making any tension | Impossible.
+E: Slide 81: tension reaches the load, then the muscle shortens.
+S: 81
+H: "Iso" means same, "tonic" means tension.
+
+Q: A muscle is stretched far beyond its optimal length. Its maximal tension:
++ Falls, as the filaments overlap less | Slides 71 and 88.
+- Rises, as the filaments overlap less | Overlap is needed.
+- Rises, as titin pulls on the actin | No.
+- Does not change, as all fibres are active | Length matters.
+E: Slides 71 and 88: the best tension comes with the best overlap.
+S: 71, 88
+H: No overlap, no cross-bridge.
+
+Q: The first elements to be stretched before the tension reaches the bone are the:
++ Elastic components, such as titin and tendons | Slides 32 and 33.
+- Thick filaments, such as myosin | They keep their length.
+- Membranes, such as the sarcolemma and T tubules | Not their role.
+- Regulatory proteins, such as troponin | Not their role.
+E: Slides 32 and 33.
+S: 32, 33
+H: Look for what behaves like a rubber band.
+
+Q: Which part of the myosin molecule has all its motor functions?
++ The head | Slide 14.
+- The tail | It builds the thick filament.
+- The light chains alone | They regulate.
+- The hinge alone | It lets the head move.
+E: Slide 14: actin-binding site and ATP-binding site.
+S: 14
+H: It binds both actin and ATP.
+
+# CH M3
+Q: Each skeletal muscle fibre is innervated by:
++ One motor neuron | Slide 51.
+- Two motor neurons | Only one.
+- Many motor neurons | The opposite relation is true.
+- One sensory and one motor neuron | No.
+E: Slide 51: one neuron can supply many fibres, but not the reverse.
+S: 51
+H: One fibre obeys only one chief.
+
+Q: The motor end plate is:
++ The muscle membrane that faces the nerve | Slide 52.
+- The swelling at the end of the motor axon | Synaptic terminal.
+- The space between the nerve and the muscle | Synaptic cleft.
+- The place where the tendon joins the bone | No.
+E: Slides 52 and 53: with the nicotinic receptors in junctional folds.
+S: 52, 53
+H: It is postsynaptic.
+
+Q: In the motor nerve terminal, ACh is released after the opening of:
++ Voltage-gated Ca²⁺ channels | Slide 54.
+- Voltage-gated K⁺ channels | Repolarisation.
+- Nicotinic receptors | On the muscle.
+- Ryanodine receptors | In the SR.
+E: Slide 54.
+S: 54
+H: The same ion as in every chemical synapse.
+
+Q: The nicotinic receptor of the end plate opens when:
++ Two ACh molecules bind its two α subunits | Slide 56.
+- One ACh molecule binds its γ subunit | Two are needed, on α.
+- The membrane is depolarised to threshold | It is ligand-gated.
+- A G-protein is activated inside the fibre | Muscarinic receptor.
+E: Slide 56: five subunits, two of them α.
+S: 56
+H: It is an ionotropic receptor with two identical locks.
+
+Q: The end plate potential (EPP) is mainly due to:
++ An entry of Na⁺ through the ACh receptors | Slides 54 and 56.
+- An exit of K⁺ through the leak channels | Hyperpolarises.
+- An entry of Cl⁻ through the ACh receptors | Cation-selective.
+- An exit of Ca²⁺ from the SR | Later step.
+E: Slides 54 and 56: Na⁺ and Ca²⁺ have the largest driving force.
+S: 54, 56
+H: Which positive ion is pushed the most into the cell?
+
+Q: Why does one nerve impulse almost always cause a muscle action potential?
++ The EPP is much larger than what threshold needs | About 50 mV, slide 57.
+- The mEPP is an all-or-none potential of 50 mV | It is 0.5 mV.
+- The nerve impulse passes directly to the muscle | It is a chemical synapse.
+- Each fibre receives impulses from many neurons | Only one.
+E: Slides 57 and 69: this is the "safety factor".
+S: 57, 69
+H: About 100 vesicles, with 0.5 mV each.
+
+Q: The muscle action potential starts:
++ Next to the end plate | Slide 57.
+- On the end plate itself | It has receptors, not Na⁺ channels.
+- Inside the T tubule | It arrives there later.
+- On the surface of the SR | No.
+E: Slide 57: the EPP spreads passively to voltage-gated channels.
+S: 57
+H: Where are the voltage-gated Na⁺ channels?
+
+Q: The DHP receptor is:
++ A voltage-gated Ca²⁺ channel of the T tubule | Slides 27 and 58.
+- A ligand-gated Na⁺ channel of the end plate | ACh receptor.
+- A Ca²⁺ pump of the sarcoplasmic reticulum | SERCA.
+- A Ca²⁺ release channel of the SR | Ryanodine receptor.
+E: Slides 27 and 58: L-type channel, the voltage sensor.
+S: 27, 58
+H: It senses the action potential that comes down the tubule.
+
+Q: Which protein pumps Ca²⁺ back into the sarcoplasmic reticulum?
++ SERCA | Slide 58.
+- Calsequestrin | It binds Ca²⁺ inside the SR.
+- Ryanodine receptor | It lets Ca²⁺ out.
+- DHP receptor | In the T tubule.
+E: Slide 58.
+S: 58
+H: Its name ends with CA for Ca²⁺ ATPase.
+
+Q: A drug locks the ryanodine receptors in the closed position. After a nerve impulse, the muscle fibre:
++ Fires an action potential but does not contract | No Ca²⁺ leaves the SR.
+- Does not fire and does not contract | The membrane is normal.
+- Contracts but does not fire an action potential | No.
+- Stays contracted for several hours | No.
+E: Slides 58 to 60.
+S: 58, 60
+H: The electrical part is normal. What is missing?
+
+Q: Botulinum toxin paralyses the muscle because it:
++ Blocks the release of ACh | No ACh is released.
+- Blocks the nicotinic receptors | Curare.
+- Blocks the acetylcholinesterase | Organophosphates.
+- Blocks the Ca²⁺ pump of the SR | No.
+E: It acts before the synapse, on the nerve terminal.
+H: It acts on the nerve side.
+
+Q: Curare causes a flaccid paralysis because it is:
++ An antagonist of the nicotinic receptor | It takes the place of ACh.
+- An agonist of the nicotinic receptor | Succinylcholine.
+- An inhibitor of the acetylcholinesterase | Sarin, insecticides.
+- An inhibitor of the vesicle fusion | Botulinum toxin.
+E: A non-depolarising muscle relaxant.
+H: It sits on the lock without opening it.
+
+Q: A farmer is poisoned by an organophosphate, which inhibits acetylcholinesterase. At the neuromuscular junction:
++ ACh stays longer in the cleft | It is no longer broken down.
+- ACh is no longer released | Botulinum toxin.
+- ACh no longer binds its receptor | Curare.
+- ACh is broken down faster | The opposite.
+E: Slide 55: this enzyme ends the EPP.
+S: 55
+H: The cleaner of the synapse is blocked.
+
+Q: Why does a LOW extracellular Ca²⁺ cause tetany?
++ It opens more Na⁺ channels | Slide 62.
+- It releases more Ca²⁺ from the SR | Not a direct effect.
+- It blocks the K⁺ leak channels | Not on the slide.
+- It inhibits the acetylcholinesterase | No.
+E: Slide 62: depolarisation and spontaneous action potentials.
+S: 62
+H: The effect is on the plasma membrane, not on the SR.
+
+Q: In smooth muscle, Ca²⁺ binds to calmodulin, which then activates:
++ Myosin light chain kinase | Slide 66.
+- Troponin and tropomyosin | Striated muscle.
+- Acetylcholinesterase | In the synapse.
+- Creatine kinase | ATP supply.
+E: Slide 66: myosin is phosphorylated and the contraction lasts.
+S: 66
+H: A kinase that phosphorylates myosin.
+
+Q: Which statement about pacemaker and slow wave potentials is TRUE?
++ Pacemaker potentials always reach threshold | Slide 65.
+- Slow waves always reach threshold | Only sometimes.
+- Pacemaker potentials are typical of skeletal muscle | It has no own activity.
+- Slow waves are typical of cardiac muscle | Smooth muscle.
+E: Slide 65: both muscles are autoactive.
+S: 65
+H: The heart must never miss a beat.
+
+Q: Nitric oxide (NO) acts on smooth muscle by:
++ Relaxing it through cGMP | Slide 69.
+- Contracting it through cGMP | It relaxes.
+- Contracting it through Ca²⁺ | No.
+- Relaxing it through troponin | Smooth muscle has none.
+E: Slide 69.
+S: 69
+H: Nitrates open the coronary arteries.
+
+# CH M4
+Q: The latent phase of a muscle twitch is the time between:
++ The stimulus and the start of the contraction | Slide 87.
+- The start and the peak of the contraction | Contraction phase.
+- The peak and the end of the contraction | Relaxation phase.
+- Two twitches of the same muscle | No.
+E: Slide 87: lag, contraction, relaxation.
+S: 87
+H: Latent means hidden: nothing is visible yet.
+
+Q: A subthreshold stimulus applied to a motor nerve produces:
++ No contraction | Slide 90.
+- A small contraction of all fibres | A fibre is all or none.
+- A contraction of one motor unit | Threshold stimulus.
+- A contraction of all motor units | Maximal stimulus.
+E: Slides 89 and 90.
+S: 89, 90
+H: "Sub" means below.
+
+Q: Between the threshold and the maximal stimulus, the force of a whole muscle rises because:
++ More motor units respond | Slide 90.
+- Each fibre contracts more strongly | A fibre is all or none.
+- Each action potential is larger | All or none.
+- The number of fibres increases | It is fixed.
+E: Slides 89 and 90: graded for whole muscles, all or none for fibres.
+S: 89, 90
+H: The crew grows, each worker gives the same.
+
+Q: Why can the twitches of a muscle add up, while its action potentials cannot?
++ The twitch lasts much longer than the action potential | About 2 ms for the AP.
+- The twitch has a longer refractory period than the AP | A twitch has none.
+- The twitch happens before the action potential | After.
+- The twitch does not depend on Ca²⁺ | It does.
+E: A second action potential arrives before the relaxation ends: wave summation, slide 91.
+S: 61, 91
+H: Compare 2 ms with 10 to 100 ms.
+
+Q: During a complete tetanus, the cytosolic Ca²⁺:
++ Stays high, as release never stops | Continuous contraction.
+- Falls to zero between two action potentials | Then the muscle would relax.
+- Stays low, as the SR is empty | No contraction would occur.
+- Rises only in the extracellular fluid | No.
+E: In incomplete tetanus there is time to recycle some Ca²⁺ (slide 92).
+S: 92
+H: No relaxation means that the Ca²⁺ signal is still there.
+
+Q: Which of the following does NOT change the tension of a single fibre?
++ The number of motor units | It concerns the whole muscle.
+- The frequency of stimulation | Slide 71.
+- The resting length of the fibre | Slide 71.
+- The number of pivoting cross-bridges | Slide 71.
+E: Slide 71.
+S: 71
+H: One fibre belongs to one single unit.
+
+Q: Which muscle most likely has the LARGEST motor units?
++ Gastrocnemius | Slides 72 and 73.
+- External eye muscles | Very small units.
+- Muscles of the thumb | Small units.
+- Muscles of the larynx | Small units.
+E: Slide 73: the fewer the fibres per neuron, the finer the movement.
+S: 72, 73
+H: Which one does not need precision?
+
+Q: All the fibres of one motor unit have:
++ The same fibre type | Slides 75 and 76.
+- A mix of slow and fast types | The whole muscle is mixed.
+- Different thresholds | They contract together.
+- Different motor neurons | One neuron by definition.
+E: Slide 76.
+S: 75, 76
+H: They receive the same orders all life long.
+
+Q: The nervous system increases muscle force in two ways:
++ More motor units and a higher frequency | Slide 75.
+- More motor units and taller action potentials | All or none.
+- More fibres and a higher frequency | The number is fixed.
+- More ACh per vesicle and longer sarcomeres | No.
+E: Slide 75: recruitment is the most important.
+S: 75
+H: More workers, who work faster.
+
+Q: Which feature belongs to SLOW motor units?
++ A myosin with a slow cycle | Slide 76.
+- A myosin with a rapid cycle | Fast units.
+- A rapid fatigue | Type 2X.
+- Very few mitochondria | They have many.
+E: Slide 76: economical for posture and repeated slow movements.
+S: 76
+H: They use ATP at a slow rate.
+
+Q: Type 2A fibres are best described as:
++ Fast, for a sustained power | Slide 76.
+- Fast, and tired in a few seconds | 2X.
+- Slow, for posture | Type 1.
+- Slow, without mitochondria | No.
+E: Slide 76: 2A is fast and fatigue resistant; 2X is faster but non-oxidative.
+S: 76
+H: They stand between type 1 and type 2X.
+
+Q: The muscle spindle senses:
++ The length of the muscle | And its speed of change.
+- The tension of the tendon | Golgi tendon organ.
+- The pain of the muscle | Free nerve endings.
+- The temperature of the muscle | No.
+E: Intrafusal fibres lie in a capsule, parallel to the other fibres.
+H: The knee reflex starts with a stretch.
+
+Q: The intrafusal fibres of the spindle receive their motor innervation from:
++ γ motor neurons | The spindle stays sensitive.
+- α motor neurons | Extrafusal fibres.
+- Ib fibres | Sensory, from the tendon organ.
+- C fibres | Pain.
+E: α for the fibres that make the force, γ for the spindle.
+H: Another Greek letter than the main one.
+
+Q: The Golgi tendon organ sends its signal by Ib fibres. The effect on its own muscle is:
++ Inhibition | It works with the spindle for smooth movement.
+- Strong excitation | The spindle.
+- Hypertrophy | Training.
+- No effect | It is inhibitory.
+E: A rise of tension reduces the activity of the motor neuron.
+H: Too much tension: what would you order?
+
+Q: A patient lifts a pencil, then a box of 10 kg. For the box, the nervous system:
++ Recruits more and larger motor units | Slide 75.
+- Recruits fewer but larger motor units | More are needed.
+- Uses the same units with taller potentials | All or none.
+- Creates new fibres in the active units | The number is fixed.
+E: Slides 75 and 90.
+S: 75, 90
+H: More load, more workers.
+
+# CH M5
+Q: Creatine kinase:
++ Makes ATP from ADP and creatine phosphate | Slide 70.
+- Transfers a phosphate from ATP to myosin | MLCK in smooth muscle.
+- Splits glycogen into glucose | Phosphorylase.
+- Splits ATP at the myosin head | Myosin ATPase.
+E: Slides 70 and 103: ATP is made at once, without O₂.
+S: 70, 103
+H: It refills ATP. From which reserve?
+
+Q: The end product of anaerobic glycolysis in muscle is:
++ Lactic acid | Slide 70.
+- Acetyl-CoA | With O₂.
+- Creatine | Other pathway.
+- Urea | Liver.
+E: Slide 70.
+S: 70
+H: It lowers the pH of the muscle.
+
+Q: Which source gives the MOST ATP, but more slowly?
++ Oxidative phosphorylation | Slide 70.
+- Creatine phosphate | Fast and short.
+- Anaerobic glycolysis | Fast, little ATP.
+- The ATP stored in the fibre | About 8 twitches.
+E: Slide 70: it burns fatty acids, glucose and amino acids.
+S: 70
+H: It needs oxygen and mitochondria.
+
+Q: In a muscle, ATP is used by the myosin ATPase and by:
++ The Ca²⁺ pump of the SR | Slide 70.
+- The ryanodine receptor | A channel, no ATP.
+- The nicotinic receptor | A channel.
+- The DHP receptor | A channel.
+E: Slide 70: contraction AND relaxation need ATP.
+S: 70
+H: Relaxation is active too.
+
+Q: Slow oxidative fibres look dark red because of their:
++ Myoglobin | Slide 101.
+- Glycogen | Pale fibres are rich in it.
+- Creatine | No colour.
+- Lactic acid | No colour.
+E: Slide 101: with many capillaries and mitochondria.
+S: 101
+H: A cousin of haemoglobin.
+
+Q: Which fibres have the LARGEST diameter?
++ Fast glycolytic fibres | Slide 101.
+- Slow oxidative fibres | The smallest.
+- Fast oxidative-glycolytic fibres | Medium.
+- They all have the same diameter | No.
+E: Slide 101: large, white, strong, but quickly tired.
+S: 101
+H: They do not depend on the diffusion of oxygen.
+
+Q: Which fibres are fast AND resistant to fatigue?
++ Fast oxidative-glycolytic | Slide 101.
+- Fast glycolytic | Easily fatigued.
+- Slow oxidative (postural) | Resistant, but slow.
+- Smooth muscle fibres | Slowest muscle.
+E: Slides 101 and 102: used for standing and walking.
+S: 101, 102
+H: They have two ways to make ATP.
+
+Q: A chicken walks a lot but does not fly. The "white meat" of its breast has:
++ Few mitochondria and few capillaries | Slides 101 and 102.
+- Many mitochondria and few capillaries | Oxidative fibres have both.
+- Few mitochondria and much myoglobin | It would be dark.
+- Many capillaries and much myoglobin | Dark meat.
+E: Slide 102: white meat = fast glycolytic; dark meat = slow, postural.
+S: 101, 102
+H: White means little myoglobin. And the rest?
+
+Q: Which of the following is NOT a result of muscle fatigue on the slides?
++ A high pH | The pH is low.
+- Depleted metabolic reserves | Slide 94.
+- Damage to the sarcolemma and the SR | Slide 94.
+- Exhaustion and pain | Slide 94.
+E: Slide 94.
+S: 94
+H: Think of lactic acid.
+
+Q: A discouraged runner stops although the muscles still have ATP. This fatigue is:
++ Psychological | Slide 95.
+- Muscular | ATP depletion.
+- Synaptic | Lack of ACh.
+- Peripheral | It starts in the muscle.
+E: Slides 95 and 97: a central fatigue.
+S: 95, 97
+H: It depends on the emotional state.
+
+Q: Rigor mortis appears about:
++ 3 hours after death and lasts up to 72 hours | Slide 98.
+- 3 minutes after death and lasts up to 1 hour | Too early.
+- 3 days after death and lasts up to 1 month | Too late.
+- 24 hours after death and never disappears | It disappears.
+E: Slide 98.
+S: 98
+H: The muscle first uses its last ATP.
+
+Q: Why does peripheral fatigue NOT cause rigor?
++ Enough ATP is left to move Ca²⁺ | About 30% is lost, slide 98.
+- No Ca²⁺ is released from the SR | Not the reason.
+- All the ATP has been used | That is rigor mortis.
+- The fibres have lost their myosin | No.
+E: Slide 98: fatigue is not a complete loss of ATP.
+S: 98
+H: Compare 30% with 100%.
+
+Q: In fatigue at 30% ATP loss, the cross-bridges move badly because:
++ The ADP to ATP ratio is too high | Slide 98.
+- The ADP to ATP ratio is too low | High.
+- The Ca²⁺ pump has stopped | It still works.
+- The heads cannot dissociate | Rigor mortis.
+E: Slides 98 and 103: the creatine shunt normally keeps this ratio low.
+S: 98, 103
+H: ATP falls. What rises?
+
+Q: Heavy strength training increases all of these, EXCEPT:
++ The number of muscle fibres | Fixed at birth.
+- The diameter of the fibres | Slide 105.
+- The number of myofibrils | Slide 105.
+- The glycogen reserves | Slide 105.
+E: Slides 20 and 105.
+S: 20, 105
+H: Hypertrophy, not hyperplasia.
+
+Q: Atrophy after a long bed rest is more marked in:
++ Type II fibres | Slide 79.
+- Type I fibres | Less.
+- Smooth muscle fibres | Not concerned.
+- Both types, equally | Not equal.
+E: Slide 79: loss of myofibrils, no loss of fibres, reversible in the young.
+S: 79
+H: The fast ones melt first.
+
+Q: A cast stays on the leg of a young student for 6 weeks. The atrophy of the calf is:
++ Completely reversible, as no fibre is lost | Slide 79.
+- Permanent, as the fibres have died | No fibre is lost.
+- Permanent, as the nerve has been cut | The nerve is intact.
+- Reversible, as new fibres will be made | The number is fixed.
+E: Slide 79: "use it or lose it".
+S: 77, 79
+H: The fibres are thinner, but still there.
+
+Q: A marathon runner "hits the wall". What has run out?
++ Muscle glycogen | Without it fat burns badly.
+- Fat of the body | Large reserves.
+- Creatine | Used in the first seconds.
+- Myoglobin | Not a fuel.
+E: Glucose is needed to keep the TCA cycle going: "fats burn in the flame of carbohydrates".
+H: This is why runners eat pasta the day before.
+
+# CH M6
+Q: Which disease attacks the POSTSYNAPTIC side of the neuromuscular junction?
++ Myasthenia gravis | Slide 107.
+- Lambert-Eaton syndrome | Presynaptic.
+- Amyotrophic lateral sclerosis | Motor neuron.
+- Duchenne dystrophy | Muscle fibre.
+E: Slide 107: nicotinic ACh receptors.
+S: 107
+H: Its treatment lets ACh stay longer in the cleft.
+
+Q: In Lambert-Eaton syndrome, the end plate potential is small because:
++ Less ACh is released | Slide 107.
+- Fewer ACh receptors are left | Myasthenia gravis.
+- ACh is broken down too fast | Normal enzyme.
+- The Na⁺ channels are blocked | No.
+E: Slide 107: antibodies against the presynaptic Ca²⁺ channels.
+S: 107
+H: Without Ca²⁺ entry, what cannot fuse?
+
+Q: Why do acetylcholinesterase inhibitors help in myasthenia gravis?
++ ACh stays longer and finds the remaining receptors | Slide 107.
+- They destroy the antibodies in the blood | No immune effect.
+- They open the Ca²⁺ channels of the nerve terminal | Not their target.
+- They make new nicotinic receptors | No.
+E: Slide 107.
+S: 107
+H: Fewer locks: keep the keys there for longer.
+
+Q: About what part of amyotrophic lateral sclerosis cases is genetic?
++ 10% | Slide 108.
+- 50% | Too high.
+- 90% | The rest, unknown.
+- 100% | Not all.
+E: Slide 108: the rest is unknown, possibly environmental.
+S: 108
+H: A small minority.
+
+Q: In amyotrophic lateral sclerosis, the muscles waste because:
++ Their motor neurons degenerate | Slide 108.
+- Their dystrophin is missing | Dystrophies.
+- Their receptors are blocked | Myasthenia gravis.
+- Their glycogen accumulates | Glycogen storage diseases.
+E: Slide 108.
+S: 108
+H: The first cause is outside the muscle.
+
+Q: A boy has Duchenne dystrophy. Who most likely gave him the abnormal gene?
++ His mother, on an X chromosome | Slides 110 and 111.
+- His father, on an X chromosome | A father gives Y to his son.
+- His father, on the Y chromosome | X-linked.
+- Both parents, on an autosome | McArdle, for example.
+E: Slide 110: maternally inherited; a maternal uncle was ill.
+S: 110
+H: What does a father give to his son?
+
+Q: The dystrophin gene is located on:
++ Xp21 | Slide 110.
+- Xq28 | Not this gene.
+- 21p | An autosome.
+- Yq11 | No.
+E: Slide 110.
+S: 110
+H: The short arm of a sex chromosome.
+
+Q: What is the normal role of dystrophin?
++ To link actin to the membrane | Slide 112.
+- To link myosin to the Z disc | Titin.
+- To pump Ca²⁺ into the SR | SERCA.
+- To cover the binding sites of actin | Tropomyosin.
+E: Slide 112: actin, dystrophin, sarcoglycans, dystroglycans, laminin.
+S: 112
+H: Without it, the fibre loses its integrity.
+
+Q: Why does the loss of dystrophin also cause ischaemia?
++ nNOS leaves the membrane and NO is missing | Slide 112.
+- nNOS is too active and NO is in excess | The opposite.
+- The capillaries are blocked by fibrous tissue | Not on the slide.
+- The heart stops sending blood to the limbs | No.
+E: Slide 112: without NO, the vasoconstriction is not relaxed.
+S: 112
+H: NO relaxes the vessels.
+
+Q: A 3-year-old boy uses his arms to push himself upright from the floor. This shows a weakness of the:
++ Hips and shoulders | Proximal muscles, slide 109.
+- Hands and feet | Distal muscles.
+- Face and tongue | No.
+- Eyelids | Myasthenia gravis.
+E: Slides 109 and 110.
+S: 109, 110
+H: Which joints do you extend first to stand up?
+
+Q: Which blood test is very high in Duchenne dystrophy?
++ Muscle creatine kinase (CK-M) | Slide 111.
+- Anti-acetylcholine receptor antibodies | Myasthenia gravis.
+- Venous lactate after exercise | Not the test.
+- Glucose-6-phosphatase | An enzyme of the liver.
+E: Slide 111: the biopsy with dystrophin staining confirms.
+S: 111
+H: Damaged fibres lose their enzyme into the blood.
+
+Q: Which is NOT a common complication of Duchenne dystrophy on the slides?
++ Liver adenomas | Treated von Gierke disease.
+- Cardiomyopathy | Slide 111.
+- Respiratory failure | Slide 111.
+- Neurodegeneration | Slide 111.
+E: Slide 111.
+S: 111, 113
+H: Which organ has nothing to do with muscle or nerve?
+
+Q: In McArdle disease, venous lactate does not rise with exercise because:
++ Muscle glycogen cannot be used | No phosphorylase, slide 113.
+- Lactate is burned by the heart | Not the reason.
+- The liver makes no glucose | von Gierke.
+- The muscle has no mitochondria | It has them.
+E: Slide 113: painful cramps after strenuous exercise.
+S: 113
+H: Lactate comes from glycolysis. From which store?
+
+Q: Von Gierke disease is a lack of:
++ Glucose-6-phosphatase | Liver and kidney, slide 113.
+- Muscle phosphorylase | McArdle.
+- Lysosomal acid maltase | Pompe.
+- Phosphofructokinase | Tarui.
+E: Slide 113: large liver and hypoglycaemia.
+S: 113
+H: The liver cannot release its glucose into the blood.
+
+Q: Exon skipping in Duchenne dystrophy aims to:
++ Make a shorter, working dystrophin | Slide 114.
+- Remove the whole dystrophin gene | It is already not expressed.
+- Replace dystrophin by myosin | No.
+- Increase the number of muscle fibres | No.
+E: Slide 114: this would give a milder form, like Becker.
+S: 114
+H: Some of the 79 exons are not essential.
