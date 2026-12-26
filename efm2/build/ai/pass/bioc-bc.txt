@@ -1,0 +1,2022 @@
+// Clinical biochemistry, Pr Nabiha Kamal. Questions for the passes (26 Dec 2026), written from the slides on what was not asked yet.
+// Her real papers here: 27 / 60 / 13 % with 1 / 2 / 3 right options, stems "Regarding X:", "Among X:", "The following ... :", options written as short sentences ("It is...", "Its...").
+// Traps: the right fact given to the neighbour organ or enzyme, increased for decreased, peripheral for central, "only" and "always". C6, C9, C12 and C14 are not on the final, so nothing here.
+STYLE Pr Kamal
+
+# CH C1
+Q: Regarding the three phases of a biological analysis:
++ The post-analytical phase includes the interpretation of the results | Results and their interpretation.
++ The analytical phase corresponds to the dosage of the parameters | The measurement itself.
+- The pre-analytical phase begins when the sample reaches the analyzer | It includes every step before the analysis.
+- The post-analytical phase includes the transport of the tubes | Transport is pre-analytical.
+E: Three phases: before, during and after the measurement.
+S: 12
+H: Transport happens before anything is measured.
+
+Q: Regarding the "Guide de Bonne Exécution des Analyses" (GBEA):
++ Its application is mandatory | It is a law.
++ It includes requirements to avoid errors | That is its purpose.
+- It is a simple recommendation for the clinician | It is a law, for the laboratory.
+- It only concerns the sampling equipment | It covers the running of the analyses.
+E: The GBEA is a law that frames the work of the laboratory.
+S: 15
+H: The slide insists on its legal value.
+
+Q: The steps of the pre-analytical phase, in the correct order, are:
++ Prescription, patient preparation, sampling, transport | From the doctor to the laboratory.
+- Patient preparation, prescription, transport, sampling | The prescription comes first.
+- Sampling, prescription, patient preparation, transport | The patient is prepared before.
+- Prescription, sampling, patient preparation, transport | The patient is prepared before the needle.
+E: Doctor, patient, equipment and procedure, then the sample.
+S: 17, 18, 19
+H: Start with the doctor, finish on the road to the laboratory.
+
+Q: The blood concentration of the following parameters varies with the time of the day:
++ Cortisol | It doubles between its lowest and highest value.
++ Thyroid hormones | Nycthemeral rhythm too.
++ Adrenaline | Also on the list of the slide.
+- Serum ferritin | It varies with pregnancy, not with the hour.
+E: The time of sampling must be written on the prescription for these hormones.
+S: 23, 24
+H: Three hormones follow the day and night rhythm.
+
+Q: Regarding alkaline phosphatase (ALP) in a healthy subject:
++ Its concentration is higher in children than in adults | Bone cells are active during growth.
++ Its concentration increases during pregnancy | The liver metabolism is accelerated.
+- It is mainly located in the red blood cells | In bone cells and liver cells.
+- The same result is interpreted identically at any age | Normal in a child can be high in an adult.
+E: Age and pregnancy must be written on the prescription.
+S: 26
+H: Think of a growing bone.
+
+Q: The decrease in the blood protein concentration during pregnancy is explained by:
++ The hemodilution of the maternal blood | The blood volume increases.
+- The consumption of proteins by the fetus | This explains iron and ferritin.
+- A loss of proteins in the maternal urine | Not a normal situation.
+- A decrease in the liver metabolism | It is accelerated.
+E: It is not a pathological hypoproteinemia.
+S: 27
+H: The volume of blood changes, not the quantity of proteins.
+
+Q: The clinical information to mention on the prescription in case of an infusion is:
++ The presence of an infusion | Mentioned first.
++ The type of infusion | Glucose, sodium chloride...
+- The brand of the needle used | Useless for the biologist.
+- The colour of the tubes used | Not a clinical information.
+E: Without it, a high glucose from the infusion could be read as diabetes.
+S: 28
+H: The biologist must know what flows in the vein.
+
+Q: The change from the lying to the upright position before sampling modifies the concentration of:
++ Proteins | Named on the slide.
++ Calcium | It is partly bound to proteins.
+- Glucose | Changed by the meal, not by the position.
+- Creatine kinase | Changed by exercise.
+E: This is why about 15 minutes of rest in the same position are advised.
+S: 30, 31
+H: One parameter, and the ion that travels with it.
+
+Q: The fasting recommended before a triglycerides assay is at least:
++ 12 hours | Slide 34.
+- 8 hours | For glucose.
+- 4 hours | Too short.
+- 24 hours | Too long.
+E: 8 hours for glucose, 12 hours for triglycerides, with a sample between 7 and 9 a.m.
+S: 34
+H: It is longer than the fasting for glucose.
+
+Q: An opalescent serum in the laboratory:
++ Can be explained by a recent meal | Fats after the meal.
++ Is hard to interpret without the fasting | Normal or pathological?
+- Always shows a disease of the liver | Not at all.
+- Shows a hemolysis of the sample | Hemolysis is red.
+E: The lipid profile can rise by 21 % when the fast is not respected.
+S: 34, 35
+H: Milk colour, not red colour.
+
+Q: The "CE marking" on sampling material means that:
++ Its conformity was checked by the European commission | Needed before the sale.
+- It can be used several times on the same patient | It is single-use.
+- It was checked by the authorities of the United States | That is the FDA marking.
+- The laboratory respects the ISO 15189 standard | This concerns the laboratory.
+E: Equipment for sampling is called an in vitro diagnostic medical device.
+S: 38
+H: Two letters, one continent.
+
+Q: Regarding the single-use sampling equipment:
++ Its expiry date must be respected | Limits of use on the leaflet.
++ It must comply with a standard | EN/MN 14820.
+- It can be sterilised and used again | Single-use.
+- It does not need any conformity marking | The marking is required.
+E: Marking, standard, and limits of use: the three requirements.
+S: 38, 39
+H: Three requirements must be met before the needle is opened.
+
+Q: The use of a tourniquet:
++ Is not necessary if the veins are visible | Only if its use is required.
++ Can falsely increase the results | By up to 10 % if misused.
+- Is mandatory for every blood sample | Only when needed.
+- Must last at least five minutes | One minute at most.
+E: 7 to 10 cm above the site, not too tight, released at 1 minute.
+S: 41, 42
+H: Look at the arm of the patient first.
+
+Q: The order of the sampling tubes must be respected in order to:
++ Avoid the transfer of additives between the tubes | Carry-over would distort the results.
+- Fill the biggest tubes before the smallest ones | The size does not matter.
+- Prevent the hemolysis of the red blood cells | That depends on needle and tourniquet.
+- Reduce the volume of blood taken from the patient | The volume does not change.
+E: For the same reason, blood is never transferred from one tube to another.
+S: 43
+H: Each tube contains its own product.
+
+Q: Tubes with a separator gel:
++ Isolate the serum or plasma from the blood cells | The gel makes a barrier.
++ Protect the serum in case of lysis during transport | Hemoglobin stays below the gel.
++ Increase the volume of serum available for the assay | Useful when little blood is taken.
+- Must be kept in a lying position during transport | Always upright.
+E: The gel stops the exchanges between cells and serum.
+S: 45, 46
+H: Think of a barrier between two layers.
+
+Q: After the collection, the blood tubes must be:
++ Mixed calmly, 5 to 10 times | Within 2 minutes.
++ Labelled immediately after sampling | Identity and number of the patient.
+- Labelled the day before the sampling | Never before sampling.
+- Shaken hard for a few minutes | It would cause hemolysis.
+E: The name and the number must match those on the prescription.
+S: 49, 50
+H: Gentle hands, then the name.
+
+Q: When a tube of blood waits more than two hours before the analysis:
++ The concentration of glucose decreases | Consumed by the blood cells.
++ The concentration of transaminases increases | They leave the cells.
+- The concentration of potassium decreases | It increases.
+- The concentrations do not vary with time | Several vary.
+E: What cells eat goes down, what cells contain goes up.
+S: 54
+H: Cells feed on one and leak the others.
+
+Q: If the analysis is delayed, the blood sample must be stored:
++ Between 4 and 8 °C | In the refrigerator.
+- Between 18 and 23 °C | Room temperature.
+- Between 30 and 37 °C | Glucose falls faster.
+- At 0 °C, frozen in its tube | Not recommended on the slide.
+E: The fall of glucose is slower in the cold.
+S: 55
+H: In the refrigerator, not in the freezer.
+
+Q: The exposure of a blood tube to daylight, in a patient with jaundice:
++ Can give a falsely normal bilirubin | It degrades with light.
+- Can give a falsely high bilirubin | The opposite.
+- Can give a falsely low potassium | Not sensitive to light.
+- Can give a falsely high glucose | Not sensitive to light.
+E: Phototherapy of the newborn uses the same property.
+S: 56
+H: Light is also a treatment in the newborn.
+
+Q: The use of the tourniquet should be avoided for the assay of:
++ Albumin | On the list.
++ Calcium | On the list.
+- Creatinine | Not on the list.
+- Bilirubin | It fears light.
+E: The list of the slide: lactate, ammonium, albumin, calcium.
+S: 58
+H: One protein, and the ion bound to it.
+
+Q: The risk of hemolysis of the sample is reduced by:
++ The use of a vacuum system | Recommended.
++ The choice of a large and easy vein | Small veins increase the risk.
+- The use of a syringe with a strong suction | More turbulence.
+- A longer time of transport of the tubes | A cause of hemolysis.
+E: Tourniquet, syringe, small veins and long transport are causes.
+S: 58
+H: Less turbulence, less broken cells.
+
+# CH C2
+Q: The apical pole of the follicular cell of the thyroid is located:
++ On the side of the colloid | Slide 5.
+- On the side of the blood vessels | Basal pole.
+- On the side of the trachea | Not a cell pole.
+- On the side of the parathyroid | Not a cell pole.
+E: Iodide enters by the basal pole, hormones are made at the apical pole.
+S: 5
+H: One pole looks at the blood, the other at the centre.
+
+Q: Regarding iodide in the follicular cell:
++ It is more concentrated than in the blood | 30 times more.
++ It is oxidized at the top of the cell | At the apical pole.
+- It enters the cell by simple diffusion | Active transport.
+- It is synthesized by the thyroid itself | Provided by food.
+E: Iodine comes from food and is concentrated by the thyroid.
+S: 6
+H: The gland works against the gradient.
+
+Q: Regarding thyronine:
++ It is formed of two tyrosines | Slide 7.
++ It contains two aromatic rings | Slide 7.
+- It is produced from cholesterol | That is for the steroids.
+- It contains no amino acid | It comes from tyrosine.
+E: T3 and T4 differ by the number of iodine atoms fixed on it.
+S: 7
+H: Count the rings: each one comes from the same amino acid.
+
+Q: Thyroid peroxidase (TPO) is involved in:
++ The iodination of the tyrosines of thyroglobulin | At the apical pole.
++ The coupling of MIT with DIT | In the colloid.
+- The conversion of T4 into T3 in the tissues | Deiodinase.
+- The transport of T4 in the blood | TBG.
+E: Oxidation, iodination, coupling: the three jobs of TPO.
+S: 6, 9, 10
+H: It works inside the gland, not outside.
+
+Q: The coupling of two diiodotyrosines (DIT) gives:
++ Thyroxine (T4) | Four iodine atoms.
+- Triiodothyronine (T3) | DIT + MIT.
+- Reverse T3 | Three iodine atoms, placed differently.
+- Thyroglobulin | The protein that carries them.
+E: 2 + 2 = 4 iodine atoms.
+S: 10
+H: Count the iodine atoms.
+
+Q: The release of the hormones by the thyreocyte involves:
++ The endocytosis of thyroglobulin | It goes back into the cell.
++ The action of lysosomal enzymes | They free T3 and T4.
+- The secretion of MIT and DIT into the blood | Their iodine is recycled.
+- The secretion of thyroglobulin by the liver | Made by the thyroid.
+E: Deiodinase recovers the iodine of MIT and DIT inside the cell.
+S: 11
+H: The colloid goes back inside to be cut.
+
+Q: Regarding the transport proteins of the thyroid hormones:
++ TBG has a very high affinity for T4 | The dominant one.
++ Albumin is a non-specific transporter | It carries many molecules.
+- TBPA is the most dominant one | TBG is.
+- They carry the active form of the hormones | The free form is the active one.
+E: TBG, TBPA and albumin.
+S: 14
+H: What is bound sleeps.
+
+Q: When the blood concentration of T4 decreases:
++ The hypothalamus releases more TRH | First step.
++ The pituitary gland releases more TSH | Second step.
+- The hypothalamus releases more TSH | TSH is pituitary.
+- The thyroid gland releases more TRH | TRH is hypothalamic.
+E: TRH, then TSH, then T4: the loop closes with the negative feedback.
+S: 17
+H: Put each hormone back in its own organ.
+
+Q: The new assays of TSH measure its beta chain because:
++ This chain is specific to TSH | It avoids false positives.
+- This chain is common to LH and FSH | That is the alpha chain.
+- This chain is the only one in the blood | Both circulate together.
+- This chain is iodinated by the thyroid | No iodine in TSH.
+E: The alpha chain is shared by TSH, LH, FSH and HCG.
+S: 18
+H: One chain is shared by four hormones, the other is not.
+
+Q: The catabolism of the thyroid hormones includes:
++ Their conjugation in the liver | Sulfuric or glucuronic acid.
++ Their deiodination in the kidney | The iodine is recovered.
+- Their iodination in the kidney | The iodine is removed.
+- Their storage in the bile | Conjugates leave with the stool.
+E: Conjugation, deamination with decarboxylation, deiodination.
+S: 19, 20
+H: The body tries to get its iodine back.
+
+Q: In synergy with growth hormone, the thyroid hormones allow:
++ The ossification of the cartilage | By its mineralization.
+- The secretion of insulin | Not on the slide.
+- The closure of the skull sutures | Not on the slide.
+- The growth of the colloid | That is TSH.
+E: GH makes the cartilage grow, thyroid hormones mineralize it.
+S: 23
+H: One builds the model, the other makes it hard.
+
+Q: The clinical signs of hyperthyroidism include:
++ Hand tremor | Strongly in favour.
++ Weight loss | With a maintained appetite.
++ Heat intolerance | With excessive sweating.
+- Slow heart rate | Tachycardia.
+E: Everything is accelerated.
+S: 26
+H: The engine of the body runs too fast.
+
+Q: The clinical signs of hypothyroidism include:
++ Feeling cold | Less heat production.
++ Memory problems | Less excitability of the brain.
+- Proptosis | Hyperthyroidism.
+- Insomnia | Hyperthyroidism.
+E: Everything is slowed down.
+S: 27
+H: The engine of the body runs too slowly.
+
+Q: Regarding goiter:
++ It can exist with hyperthyroidism | Central or Graves.
++ It can exist with hypothyroidism | Lack of iodine.
+- It always shows a thyroid cancer | A morphological sign, many causes.
+- Its presence shows the hormone level | Morphology is not linked to secretion.
+E: The size of the gland says nothing about its secretion.
+S: 28, 29
+H: Size and secretion are two different aspects.
+
+Q: In iodine deficiency, the volume of the thyroid increases because of:
++ The continuous stimulation by TSH | Colloid without hormones.
+- The presence of anti-TSH-receptor antibodies | Graves' disease.
+- The excess of circulating T4 | T4 is low.
+- The absence of TRH secretion | TRH increases.
+E: The feedback is lost, the center pushes the gland.
+S: 29
+H: The brake is gone, the pituitary keeps pushing.
+
+Q: The hyperthyroidism of pregnancy, as described in the course:
++ Is due to a mutation of the TSH receptor | It then recognizes HCG.
++ Disappears at the end of the pregnancy | HCG falls.
+- Is due to a mutation of the HCG gene | The receptor is mutated.
+- Is due to a lack of iodine in the mother | That gives hypothyroidism.
+E: The receptor is fooled by the hormone of pregnancy.
+S: 31
+H: The lock is changed, not the key.
+
+Q: A thyroid function test should not be done after:
++ An injection of contrast product | Its iodine disturbs the results.
+- A treatment with a beta-blocker | Not on the slide.
+- A meal rich in fats | Not on the slide.
+- An abdominal ultrasound | No iodine.
+E: The same precaution holds for amiodarone, which contains iodine.
+S: 32
+H: What does radiology sometimes inject?
+
+Q: A high FT4 with a high TSH suggests:
++ A pituitary adenoma | Central hyperthyroidism.
+- A Graves' disease | TSH is low.
+- A toxic adenoma | TSH is low.
+- A Hashimoto's thyroiditis | FT4 is low.
+E: Both rise together: the problem is above the thyroid.
+S: 33, 36
+H: Normally the second one should have fallen.
+
+Q: The causes of hypothyroidism include:
++ Thyroid radiotherapy | Destroyed cells.
++ Thyroid agenesis | Congenital, cretinism.
++ Iodine deficiency | Endemic goiter.
+- Toxic adenoma | Hyperthyroidism.
+E: No gland, no iodine or no signal: no hormone.
+S: 34, 35
+H: One of the four makes too much hormone.
+
+Q: In the treatment of hypothyroidism, T4 is preferred to T3 because:
++ Its half-life is about one week | One dose a day.
+- Its half-life is about one day | That is T3.
+- It is more active than T3 | T3 is ten times more active.
+- It does not need any conversion | It becomes T3 in the tissues.
+E: A single daily dose helps the patient to follow the treatment.
+S: 37
+H: Think of the number of tablets a day.
+
+# CH C3
+Q: Regarding adrenaline:
++ It is the main hormone stored in the chromaffin cells | 80 %.
++ It is the last step of the synthesis of catecholamines | From noradrenaline.
+- It is mainly stored in the synapses of the brain | Noradrenaline.
+- It is the first catecholamine of the synthesis | Dopamine is.
+E: Dopamine, noradrenaline, then adrenaline.
+S: 3, 4, 5
+H: It arrives last in the chain and first in the gland.
+
+Q: The first catecholamine produced during the synthesis is:
++ Dopamine | By decarboxylation of DOPA.
+- Adrenaline | The third.
+- Noradrenaline | The second.
+- Tyrosine | An amino acid.
+E: Phenylalanine, tyrosine, DOPA, dopamine, noradrenaline, adrenaline.
+S: 5
+H: It is also a neurotransmitter of the central nervous system.
+
+Q: The enzyme that transforms dopamine into noradrenaline is:
++ Dopamine beta hydroxylase | Beta hydroxylation.
+- Tyrosine hydroxylase | Gives DOPA.
+- Phenylalanine hydroxylase | Gives tyrosine.
+- DOPA decarboxylase | Gives dopamine.
+E: The name of the substrate is in the name of the enzyme.
+S: 5
+H: Look for the substrate in the name.
+
+Q: The adrenal medulla is compared to a sympathetic ganglion because:
++ It derives from the neural crest | Same embryology.
++ Its hormones are also neurotransmitters | Same neurophysiology.
+- It secretes steroid hormones | The cortex does.
+- It is located outside the adrenal gland | In its center.
+E: Embryology and neurophysiology are nervous, histology is glandular.
+S: 4
+H: Think of its origin in the embryo.
+
+Q: Low blood pressure stimulates the secretion of catecholamines through:
++ The baroreceptors | Aortic arch and carotid sinuses.
+- The carotid chemoreceptors | For oxygen and CO2.
+- The alpha 2 receptors | They inhibit noradrenaline.
+- The splanchnic osmoreceptors | Not on the slide.
+E: Pressure for baroreceptors, gases for chemoreceptors.
+S: 6
+H: A receptor that feels the stretch of the vessel.
+
+Q: The central stimuli of catecholamine secretion are:
++ Hypoglycemia | Central.
++ Hypothermia | Central.
+- Hyperglycemia | The opposite.
+- Hypotension | Reflex, by the baroreceptors.
+E: Reflex: pressure and gases. Central: glucose and temperature.
+S: 6
+H: Two "hypo" felt by the brain itself.
+
+Q: Regarding the hormones that act on catecholamine synthesis:
++ ACTH stimulates the synthesis of DOPA | And norepinephrine.
++ Cortisol stimulates the synthesis of adrenaline | And norepinephrine.
+- Insulin stimulates the synthesis of dopamine | Not on the slide.
+- Cortisol inhibits all the synthesis enzymes | It stimulates.
+E: The cortex helps the medulla.
+S: 7
+H: Two hormones of the same axis.
+
+Q: Regarding the receptors of catecholamines:
++ Alpha receptors are more numerous than beta receptors | In the organs.
++ Beta receptors have a higher affinity for adrenaline | Slide 8.
+- Beta receptors are the most numerous in the organs | Alpha are.
+- Alpha receptors only exist in the central nervous system | On vessels too.
+E: More alpha, but beta binds adrenaline better.
+S: 8
+H: One wins by number, the other by affinity.
+
+Q: The stimulation of beta 1 receptors results in:
++ A rapid heart rate | And in its strength.
++ An active lipolysis | In adipose tissue.
+- A bronchodilation | Beta 2.
+- A renin secretion | Beta 2 on the slide.
+E: Beta 1: heart and fat.
+S: 8
+H: Two tissues: a muscle that beats and the fat.
+
+Q: The stimulation of alpha 2 receptors results in:
++ Less release of noradrenaline | On the axon terminals.
+- A contraction of the sphincters | Alpha 1.
+- A vasoconstriction of the skin | Alpha 1.
+- A relaxation of the uterus | Beta 2.
+E: They sit on the nerve ending and stop its own secretion.
+S: 9
+H: It is a brake on the nerve ending.
+
+Q: The actions of catecholamines on the vessels are:
++ A vasodilation in the coronary territory | Active territory.
++ A vasoconstriction in the renal territory | Inactive territory.
+- A vasoconstriction in the working muscles | Vasodilation.
+- A vasodilation in the skin territory | Vasoconstriction.
+E: The blood goes where the effort is.
+S: 10
+H: Who needs blood during a fight?
+
+Q: Catecholamines have the following effects on smooth muscles:
++ A decrease in intestinal motility | Digestion waits.
++ A contraction of the urethral sphincter | And relaxed bladder wall.
+- A contraction of the bronchi | Bronchodilation.
+- A contraction of the bladder wall | Relaxation.
+E: Everything that is not useful for the effort waits.
+S: 11
+H: This is not the moment to digest or to urinate.
+
+Q: Beta 2-mimetic drugs can be used in:
++ Asthma | Bronchodilation.
++ The threat of premature labour | Relaxation of the uterus.
+- Pheochromocytoma | Already an excess.
+- Hyperkalaemia with acidosis | Not on the slide.
+E: They relax the bronchi and the uterus.
+S: 11
+H: Two organs that must relax.
+
+Q: The glandular secretion that persists under catecholamines is:
++ Sweat | One sweats with fear.
+- Saliva | Dry mouth.
+- Gastric juice | Inhibited.
+- Pancreatic juice | Inhibited.
+E: Fear: dry mouth and wet hands.
+S: 12
+H: Think of the hands before an exam.
+
+Q: Thermogenesis under catecholamines is explained by:
++ An increase in metabolism | Calorigenesis.
++ A cutaneous vasoconstriction | Less heat loss.
+- A cutaneous vasodilation | It would lose heat.
+- A decrease in oxygen consumption | It increases.
+E: Make more heat and lose less of it.
+S: 13
+H: Produce and keep.
+
+Q: Regarding the inactivation of catecholamines:
++ Uptake stores them in the vesicles of nerve endings | Protected from catabolism.
++ COMT acts in about 70 % of cases | By methylation.
+- MAO acts by methylation of adrenaline | By deamination.
+- COMT is only found in the adrenal medulla | In all cells, mainly liver and kidney.
+E: COMT methylates in the blood, MAO deaminates in the nerve ending.
+S: 14
+H: The M of one of them does not mean methylation.
+
+Q: Normetanephrine comes from:
++ Noradrenaline | By COMT.
+- Adrenaline | Gives metanephrine.
+- Dopamine | Not on the slide.
+- Cortisol | A steroid.
+E: "Nor" gives "nor".
+S: 14
+H: Read the first three letters.
+
+Q: The 24-hour urine of a healthy subject contains:
++ About 80 % of vanylmandelic acid | The main one.
++ About 5 % of catecholamines | Adrenaline and noradrenaline.
+- About 80 % of metanephrines | 10 to 15 %.
+- About 50 % of MHPG | Very little.
+E: VMA first, metanephrines next, then the hormones themselves.
+S: 15
+H: Almost nothing leaves in its original form.
+
+Q: Regarding pheochromocytoma:
++ It is mostly located in the medulla | 90 % of cases.
++ Its hypertension can be intermittent | 30 %, "in fits".
+- It is discovered in early childhood | 20 to 50 years.
+- It is malignant in 90 % of cases | Benign in 90 %.
+E: The adult, the medulla, a benign tumour, high blood pressure.
+S: 17
+H: The number 90 appears twice on the slide, look at what it means.
+
+Q: The tumour marker measured in plasma in neuroblastoma is:
++ Neuron-specific enolase (NSE) | Slide 18.
+- Alpha-fetoprotein (AFP) | Liver cancer.
+- Cancer antigen 125 (CA 125) | Ovary.
+- Thyroglobulin (TG) | Thyroid.
+E: It completes the urinary dopamine and VMA.
+S: 18
+H: The tumour comes from nervous cells.
+
+# CH C4
+Q: The places of storage of dietary glucose are:
++ The muscles | Glycogen.
++ The adipose tissue | As triglycerides.
++ The liver | Glycogen.
+- The kidneys | Not a storage organ.
+E: Slide 3 lists three places.
+S: 3
+H: Three organs answer to insulin.
+
+Q: Regarding insulin:
++ It is a peptide hormone | Two chains of amino acids.
++ It has long-term effects on growth | Slide 3.
+- It is a steroid hormone | Peptide.
+- Its absence is well tolerated for years | Fatal in a few months.
+E: A small protein, vital and hypoglycemic.
+S: 3
+H: Think of its chemical nature first.
+
+Q: The pancreatic cells that secrete insulin are:
++ Located in the islets of Langerhans | Beta cells.
++ Grouped around the blood vessels | For a secretion into the blood.
+- Located in the exocrine pancreas | Endocrine tissue.
+- Spread one by one between the ducts | Grouped in islets.
+E: On the stained section, they form red groups in blue tissue.
+S: 4
+H: Insula means island in Latin.
+
+Q: The number of amino acids of the B chain of insulin is:
++ 30 | The long chain.
+- 21 | The A chain.
+- 51 | The two chains together.
+- 84 | Parathyroid hormone.
+E: A: 21, B: 30.
+S: 5
+H: It is the longer of the two chains.
+
+Q: Regarding the disulfide bridges of insulin:
++ Two of them link the two chains | Interchain.
++ One of them is inside the A chain | Intrachain.
+- One of them is inside the B chain | Inside the A chain.
+- Three of them link the two chains | Two only.
+E: Three bridges: two between the chains, one inside the short chain.
+S: 5
+H: 2 + 1.
+
+Q: The synthesis of insulin follows this order:
++ Pre-pro-insulin, pro-insulin, insulin | The pieces are cut one by one.
+- Pro-insulin, pre-pro-insulin, insulin | Pre-pro comes first.
+- Insulin, pro-insulin, C-peptide | The reverse.
+- C-peptide, pro-insulin, insulin | C-peptide is released at the end.
+E: The gene gives pre-pro-insulin, the last cut frees the C-peptide.
+S: 6, 7
+H: The longest name comes first.
+
+Q: Regarding pro-insulin:
++ It contains three linked chains | A, B and C.
++ It is stored in the secretory granules | Waiting for the stimulation.
+- It is the circulating form of the hormone | Insulin is.
+- It is cleaved in the liver | In the beta cell.
+E: A proteinase cleaves it when the granules are stimulated.
+S: 6, 7
+H: It waits in the cell until the meal.
+
+Q: The entry of calcium into the pancreatic beta cell follows:
++ The depolarization of the membrane | It opens the calcium channels.
+- The opening of the potassium channels | They close.
+- The fall of ATP in the cell | ATP rises.
+- The release of insulin in the blood | Calcium comes before.
+E: Glucose, ATP, potassium blocked, depolarization, calcium, exocytosis.
+S: 8
+H: These channels are voltage-gated.
+
+Q: In the pancreatic beta cell, intracellular calcium:
++ Stimulates the contractile systems of the cell | They pull the vesicles.
++ Allows the exocytosis of the vesicles | At the membrane.
+- Inhibits the transcription of the insulin gene | Insulin itself activates it.
+- Closes the insulin receptors of the membrane | Not on the slide.
+E: Calcium moves the vesicles to the membrane.
+S: 9
+H: As in a muscle, this ion makes things move.
+
+Q: In the liver, insulin activates:
++ Glycogenesis | Storage.
++ Pentose pathway | The pentose phosphate pathway.
+- Glycogenolysis | Inhibited.
+- Gluconeogenesis | Inhibited.
+E: It activates what uses or stores glucose.
+S: 10
+H: Keep the pathways that make glucose disappear.
+
+Q: The hypoglycemic effect of insulin is explained by:
++ The inhibition of the exit of glucose from the liver | Slide 10.
++ The stimulation of glycolysis in the muscles | Glucose is used.
+- The stimulation of glycogenolysis in the muscles | Inhibited.
+- The inhibition of glycogenesis in the liver | Activated.
+E: Less glucose out, more glucose used.
+S: 10
+H: Less in the blood: stop the source and open the use.
+
+Q: In the adipocyte, insulin promotes:
++ The conversion of glucose into acetyl-CoA | For the fatty acids.
++ The entry of fatty acids from lipoproteins | To make triglycerides.
+- The hydrolysis of triglycerides | Lipolysis is inhibited.
+- The release of fatty acids into the blood | The opposite.
+E: Insulin fills the adipocyte.
+S: 11
+H: The cell fills up, it does not empty.
+
+Q: The gene expression repressed by insulin concerns:
++ Gluconeogenesis | Slide 13.
+- Glycolysis | Activated: glucokinase.
+- Lipogenesis | Activated: fatty acid synthetase.
+- Insulin synthesis | Activated, autocrine effect.
+E: Insulin acts on enzymes and on their genes, in the same direction.
+S: 9, 13
+H: The pathway that makes new glucose.
+
+Q: The lack of insulin results in:
++ An increase in lipolysis | Its brake is gone.
++ An increase in protein catabolism | Its brake is gone.
+- An increase in glycogenesis | It falls.
+- A decrease in blood glucose | It rises.
+E: Everything that insulin inhibits starts again.
+S: 10, 11, 12
+H: Turn each action of the hormone upside down.
+
+Q: The biological diagnosis of diabetes includes:
++ Fasting glycemia | First test.
++ Glucose load | Hyperglycemia induced per os.
++ Glycated Hb | By HPLC.
+- Serum creatinine | For the monitoring of the kidney.
+E: Creatinine and microalbuminuria follow the complications.
+S: 14
+H: One of the four looks at the kidney.
+
+Q: Regarding the glycated hemoglobin (HbA1c):
++ It is measured every 2 to 3 months | Life of the red cells.
++ Its result is distorted by a hemoglobin disease | Then use fructosamine.
+- It is measured by the patient with a strip | Strips are for the urine.
+- It reflects the glycemia of the last meal | Of about three months.
+E: HPLC can also reveal the hemoglobin disease.
+S: 14
+H: It follows the life of the red blood cells.
+
+Q: The self-monitoring of a diabetic patient with reactive strips looks for:
++ Glycosuria | In the urine.
++ Acetonuria | In the urine.
+- Fructosamine | Serum proteins, in the laboratory.
+- C-peptide | Blood assay.
+E: Glucose, acetone and proteins are searched in the urine.
+S: 14
+H: The strip is dipped in urine.
+
+Q: Fructosamine corresponds to:
++ The glycated serum proteins | Followed every 15 days.
+- The glycated hemoglobin | HbA1c.
+- The glucose of the urine | Glycosuria.
+- The ketone bodies of the blood | Not that.
+E: Proteins live less long than red cells, so the control is closer.
+S: 14
+H: It does not depend on the red blood cells.
+
+# CH C5a
+Q: The type of steroid hormone produced by a tissue depends on:
++ The enzymes present in its cells | The enzymatic equipment.
+- The quantity of glucose in the blood | No link.
+- The number of its insulin receptors | No link.
+- The pigments stored in its cells | No link.
+E: Same cholesterol, different enzymes, different hormones.
+S: 3, 5
+H: The raw material is the same everywhere, the tools are not.
+
+Q: Regarding the zones of the adrenal cortex:
++ The reticular zone mainly secretes androgens | From DHEA.
++ The fascicular zone mainly secretes glucocorticoids | Cortisol.
+- The glomerular zone mainly secretes glucocorticoids | Mineralocorticoids.
+- The reticular zone mainly secretes adrenaline | The medulla does.
+E: Salt, sugar, sex, from the outside to the inside.
+S: 6, 7
+H: Salt, sugar, sex.
+
+Q: Steroids with 21 carbons include:
++ Cortisol | Glucocorticoid.
++ Aldosterone | Mineralocorticoid.
++ Progesterone | Corpus luteum.
+- Testosterone | 19 carbons.
+E: 21: progesterone and corticoids. 19: androgens. 18: estrogens.
+S: 15, 16, 17
+H: Androgens have already lost two carbons.
+
+Q: The key enzyme of the common phase of steroid synthesis is:
++ 20-22 desmolase | Cholesterol 20-22 desmolase cuts the side chain.
+- 21-hydroxylase | Specific steps of the cortex.
+- 11 beta-hydroxylase | Last steps of the cortex.
+- Aromatase | Estrogen synthesis.
+E: It gives pregnenolone, in the mitochondria.
+S: 19
+H: It breaks a bond between two carbons.
+
+Q: The cholesterol 20-22 desmolase is stimulated by:
++ ACTH in the adrenal cortex | Slide 19.
++ LH and FSH in the gonads | Slide 19.
+- TSH in the thyroid gland | No steroids there.
+- Renin in the kidney | Acts on aldosterone, by angiotensin.
+E: Each stimulin wakes up the same enzyme in its own organ.
+S: 19
+H: Each gland has its own pituitary hormone.
+
+Q: Desmolases are enzymes that:
++ Break the bond between two carbons | After their oxygenation.
+- Remove two hydrogen atoms | Dehydrogenases.
+- Move a double bond between carbons | Isomerases.
+- Add a sulfate group to a steroid | Not in this list.
+E: Hydroxylase, desmolase, and the couple dehydrogenase + isomerase.
+S: 18
+H: Think of scissors.
+
+Q: The couple of enzymes that converts pregnenolone into progesterone is:
++ Dehydrogenase and isomerase | They act one after the other.
+- Hydroxylase and desmolase | They give pregnenolone.
+- Aromatase and reductase | Sex hormones.
+- Peroxidase and deiodinase | Thyroid hormones.
+E: 3 beta-hydroxysteroid dehydrogenase + isomerase, in the microsomes.
+S: 18, 20
+H: One removes hydrogens, the other moves a double bond.
+
+Q: The biosynthesis of cortisol from 17-OH progesterone needs, in this order:
++ 21-hydroxylase, then 11 beta-hydroxylase | Slide 25.
+- 11 beta-hydroxylase, then 21-hydroxylase | The reverse order.
+- 18-hydroxylase, then 21-hydroxylase | 18 is for aldosterone.
+- Aromatase, then 11 beta-hydroxylase | Aromatase is for estrogens.
+E: 17, then 21, then 11.
+S: 25
+H: The deficit of the first one is the most famous.
+
+Q: Regarding cortisone:
++ It is produced from cortisol in the liver | By 11 beta-dehydrogenase.
++ It has an anti-inflammatory action | Slide 25.
+- It is secreted by the glomerular zone | It is made in the liver.
+- It is the precursor of cortisol | Cortisol comes first.
+E: Cortisol is secreted, cortisone is its liver metabolite.
+S: 25
+H: One is secreted by the gland, the other is made later.
+
+Q: Regarding the synthesis of aldosterone:
++ It passes through deoxycorticosterone (DOC) | From progesterone.
++ It passes through corticosterone | From DOC.
+- It passes through 17-OH progesterone | Cortisol pathway.
+- It passes through androstenedione | Androgen pathway.
+E: Progesterone, DOC, corticosterone, aldosterone.
+S: 30, 31
+H: This pathway never uses the 17 position.
+
+Q: In 21-hydroxylase deficiency, the ACTH level is high because:
++ Cortisol no longer exerts its negative feedback | The brake is gone.
+- A pituitary adenoma secretes too much of it | Cushing's disease.
+- Androgens stimulate the pituitary gland | They do not.
+- Aldosterone stimulates the hypothalamus | It does not.
+E: ACTH then pushes the cortex, which grows and makes more androgens.
+S: 28
+H: What usually brakes the pituitary gland is missing.
+
+Q: The signs of congenital adrenal hyperplasia in a girl include:
++ A primary amenorrhoea in adolescence | Slide 29.
++ An early and progressive hirsutism | Excess of androgens.
+- An excess of circulating aldosterone | Decreased or absent.
+- A normal 17-OH progesterone | It accumulates.
+E: Too many androgens, not enough cortisol and aldosterone.
+S: 27, 29
+H: Think of an excess of male hormones in a girl.
+
+Q: 11-hydroxylase deficiency differs from 21-hydroxylase deficiency by:
++ A high blood pressure | DOC accumulates.
+- A high aldosterone | It is low.
+- A high cortisol | It is low.
+- A low androstenedione | It is high.
+E: DOC has a mineralocorticoid activity and retains salt.
+S: 64
+H: A precursor that retains salt accumulates.
+
+Q: Cortisol exerts the following effects:
++ Demineralization of the bone | Slide 43.
++ Retention of water and sodium | Edema.
+- Anabolism of the proteins | Catabolism.
+- Decrease of nerve excitability | Increase.
+E: It breaks down the reserves to give energy.
+S: 43
+H: It makes energy by breaking things down.
+
+Q: The hyaline membrane disease of the preterm infant is due to:
++ A lack of pulmonary surfactant | Cortisol comes late in pregnancy.
+- A lack of pulmonary vessels | The alveoli collapse.
+- An excess of fetal cortisol | A lack of its effect.
+- An excess of amniotic fluid | No link.
+E: Without surfactant, the alveoli collapse.
+S: 44
+H: The alveoli cannot stay open.
+
+Q: The secretion of aldosterone is mainly regulated by:
++ The renin-angiotensin system | Sensitive to the blood volume.
+- The pituitary gonadotropins | They act on the gonads.
+- The level of blood glucose | No link.
+- The level of blood estrogens | No link.
+E: Variations in blood volume act on the RAA system.
+S: 55
+H: It answers to the blood volume.
+
+Q: Regarding the regulation of cortisol:
++ CRF is secreted by the hypothalamus | It acts on the pituitary.
++ ACTH is secreted by the anterior pituitary | Corticotroph cells.
+- Cortisol stimulates the secretion of CRF | Negative feedback.
+- ACTH stimulates the adrenal medulla | The cortex.
+E: CRF, ACTH, cortisol, then the brake.
+S: 50, 52, 54
+H: Go down from the brain to the gland.
+
+Q: The skin pigmentation of Addison's disease is explained by:
++ The increase in MSH | Same precursor as ACTH.
+- The increase in cortisol | It is low.
+- The increase in bilirubin | That gives jaundice.
+- The increase in melatonin | Not on the slide.
+E: No cortisol, more ACTH, and more MSH with it.
+S: 59, 60
+H: Two pituitary hormones come from the same precursor.
+
+Q: In Sheehan's syndrome, the biological profile shows:
++ A low cortisol | The gland is not stimulated.
++ A low ACTH | The pituitary is damaged.
+- A high ACTH | That is Addison.
+- A high cortisol | That is Cushing.
+E: Central hypocorticism: both go down together.
+S: 61
+H: The damaged gland is the pituitary.
+
+Q: The biological signs of Conn's syndrome are:
++ A decrease in potassium | Lost in the urine.
++ An increase in sodium | Retained.
+- A decrease in aldosterone | An adenoma secretes it.
+- An increase in potassium | Hypoaldosteronism.
+E: Primary hyperaldosteronism: adenoma of the glomerular zone.
+S: 62
+H: Aldosterone keeps one ion and throws out the other.
+
+Q: Cushing's disease differs from an adrenal tumor by:
++ Its central origin | Pituitary adenoma that secretes ACTH.
+- Its low cortisol | High in both.
+- Its low glycemia | High.
+- Its low ACTH | High in the disease.
+E: Look at ACTH: high when the pituitary is the cause.
+S: 62, 63
+H: Where is the lesion: in the gland or above it?
+
+# CH C5b
+Q: During the follicular phase of the menstrual cycle:
++ Estrogens are secreted alone | Progesterone comes later.
++ The follicles mature gradually | Until ovulation.
+- The corpus luteum secretes progesterone | Luteal phase.
+- The level of progesterone is maximal | Luteal phase.
+E: The first half belongs to the estrogens.
+S: 8, 9, 10
+H: The yellow body does not exist yet.
+
+Q: In the luteal phase, the corpus luteum secretes:
++ Progesterone | The main one.
++ Estradiol | It continues.
+- Luteinizing hormone | Pituitary.
+- Aldosterone | Adrenal cortex.
+E: Two female hormones in the second half of the cycle.
+S: 9, 10
+H: Only ovarian hormones can come out of the ovary.
+
+Q: Sertoli cells:
++ Are located inside the seminiferous tubules | From the wall to the lumen.
++ Help the maturation of spermatozoa | Their role.
+- Are located in the interstitial tissue | Leydig cells.
+- Secrete most of the testosterone | Leydig cells.
+E: Leydig outside the tube, Sertoli inside.
+S: 12, 13
+H: They touch the spermatozoa.
+
+Q: Steroids with 18 carbons are:
++ The estrogens | Estrone, estradiol, estriol.
+- The androgens | 19 carbons.
+- The glucocorticoids | 21 carbons.
+- The progestogens | 21 carbons.
+E: 21, 19, 18: the carbons are lost along the way.
+S: 15, 16, 17
+H: The last ones of the chain have the fewest carbons.
+
+Q: Androstenedione can be converted into:
++ Testosterone | In the gonads.
++ Estrone | By aromatase.
+- Cholesterol | The starting point.
+- Cortisol | Another pathway.
+E: It stands at the crossroads of androgens and estrogens.
+S: 16, 37
+H: Look at both sides of the crossroads: male and female.
+
+Q: Regarding dihydrotestosterone (DHT):
++ It is a metabolite of testosterone | Slide 16.
++ It binds strongly to its receptor | The androgen receptor: more potent.
+- It is a precursor of testosterone | It comes after.
+- It is a weak adrenal androgen | DHEA is.
+E: The end product is the strongest.
+S: 16
+H: Is it before or after testosterone?
+
+Q: The enzyme that converts androgens into estrogens is:
++ Aromatase | Works in the ovary, the placenta and the fat.
+- 21-hydroxylase | Cortex.
+- 17,20-desmolase | Gives androgens.
+- 5 alpha-reductase | Gives DHT.
+E: No estrogen without androgen.
+S: 22, 37
+H: Its name recalls a ring in chemistry.
+
+Q: Regarding estrogens after menopause:
++ They are produced by the adipose tissue | It takes over from the ovaries.
++ Estrone represents about 99 % of them | Slide 38.
+- Estradiol remains the predominant one | Before menopause.
+- Their synthesis no longer needs androgens | It always does.
+E: Fat cells aromatize androstenedione.
+S: 38
+H: Which tissue takes over from the ovary?
+
+Q: During the first trimester of pregnancy, the corpus luteum is stimulated by:
++ HCG | From the embryo, then the placenta.
+- TSH | Thyroid.
+- ACTH | Adrenal cortex.
+- Prolactin | Breast.
+E: The ovary makes the hormones until the placenta is ready.
+S: 40
+H: It is the hormone of the pregnancy test.
+
+Q: From the second trimester of pregnancy, estrogens are mainly secreted by:
++ The feto-placental unit | It takes over from the ovary.
+- The maternal ovary | First trimester.
+- The maternal adrenal medulla | Catecholamines.
+- The maternal pituitary gland | No steroids.
+E: The fetus gives DHEA, the placenta makes estriol.
+S: 40, 42
+H: Two partners share the work.
+
+Q: Estrogens exert the following effects:
++ Mineralization of the bone | Osteoblastic activity.
++ Increased excitability of the uterus | Opposite to progesterone.
+- Elimination of water by the kidney | Water retention.
+- Decreased excitability of the uterus | Progesterone.
+E: The two female hormones have opposite effects on the uterus.
+S: 47
+H: The bone suffers when they disappear.
+
+Q: After childbirth, the secretion of prolactin is stimulated by:
++ The sudden fall of estrogens | Slide 47.
+- The sudden rise of estrogens | They fall.
+- The sudden rise of progesterone | It falls.
+- The sudden fall of oxytocin | Not on the slide.
+E: The milk comes when the placenta is gone.
+S: 47
+H: What disappears with the placenta?
+
+Q: Progesterone exerts the following effects:
++ It prepares the uterus for implantation | Second part of the cycle.
++ It opposes lactogenesis during pregnancy | Slide 48.
+- It increases the contractions of the uterus | It decreases them.
+- It stimulates the growth of breast cysts | It treats them.
+E: The hormone that protects the pregnancy.
+S: 48
+H: Think of a hormone that keeps everything calm.
+
+Q: At puberty, testosterone is responsible for:
++ The development of muscles | Anabolic role on proteins.
++ The change of the voice | Secondary characteristics.
+- The differentiation of the genitalia | In the fetus.
+- The catabolism of proteins | Anabolic.
+E: Primary characteristics in the fetus, secondary ones at puberty.
+S: 49
+H: Primary is before birth, secondary is after.
+
+Q: The LH surge that triggers ovulation is due to:
++ A positive feedback of estrogens | Above a threshold.
+- A positive feedback of progesterone | Negative on LH.
+- A negative feedback of testosterone | In men.
+- A negative feedback of cortisol | On ACTH.
+E: The only moment when a steroid stimulates the pituitary.
+S: 56
+H: A brake becomes an accelerator above a threshold.
+
+Q: Progesterone exerts a negative feedback on:
++ GnRH | Hypothalamus.
++ LH | Anterior pituitary.
+- ACTH | Cortisol does.
+- TSH | T4 does.
+E: Estrogens brake FSH, progesterone brakes LH.
+S: 56
+H: One in the hypothalamus, one in the pituitary.
+
+Q: Regarding the male gonadal axis:
++ LH acts on the Leydig cells | They have LH receptors.
++ Testosterone inhibits the anterior pituitary | Negative retrocontrol.
+- GnRH acts on the Leydig cells | On the pituitary.
+- Testosterone inhibits the Sertoli cells | It acts on them.
+E: GnRH, LH, testosterone, then the brake.
+S: 58
+H: L with L.
+
+Q: Primary hypogonadism in men is characterised by:
++ A high FSH level | No feedback.
++ Low testosterone | The testis fails.
+- A very low LH | High.
+- A very low GnRH | No feedback either.
+E: The testis fails, the pituitary pushes.
+S: 67
+H: The defect is in the testis.
+
+Q: The causes of primary hypogonadism in men include:
++ Klinefelter syndrome | XXY.
++ Testicular ectopia | Slide 67.
+- Panhypopituitarism | Secondary.
+- Turner syndrome | Ovarian dysgenesis.
+E: Primary: the testis itself.
+S: 67
+H: One of the four concerns women, another one the pituitary.
+
+Q: A male patient with an XY karyotype and female genitalia, with a high testosterone, most likely has:
++ An absence of DHT receptors | Male pseudohermaphrodism.
+- An absence of Leydig cells | Testosterone would be low.
+- A Klinefelter syndrome | XXY, low testosterone.
+- A pituitary insufficiency | FSH and LH would be low.
+E: The hormone is there, the tissues do not hear it.
+S: 67
+H: The message is sent but not received.
+
+Q: Luteal insufficiency results in:
++ A decrease in progesterone | The corpus luteum fails.
+- A decrease in testosterone | Not this gland.
+- An increase in progesterone | The opposite.
+- An increase in cortisol | Not this gland.
+E: It explains some menometrorrhagia and premenstrual syndromes.
+S: 66
+H: Which hormone does the yellow body make?
+
+# CH C7
+Q: The portal vein brings to the liver about:
++ 75 % of its blood | Slide 5.
+- 25 % of its blood | Hepatic artery.
+- 50 % of its blood | Not on the slide.
+- 95 % of its blood | Not on the slide.
+E: Total flow: 1500 mL per minute.
+S: 5
+H: More than the artery.
+
+Q: In the hepatic lobule, the blood circulates:
++ From the portal space to the centrilobular vein | Then the hepatic veins.
+- From the centrilobular vein to the portal space | The reverse.
+- From the bile canaliculus to the portal vein | Bile, not blood.
+- From the hepatic veins to the hepatic artery | The reverse.
+E: The bile goes the other way, towards the portal space.
+S: 6, 7
+H: From the edge to the center.
+
+Q: The common bile duct is formed by the junction of:
++ The cystic duct and the common hepatic duct | Slide 8.
+- The cystic duct and the pancreatic duct | They only meet later.
+- The right and left hepatic ducts | They form the common hepatic duct.
+- The portal vein and the hepatic artery | Blood vessels.
+E: It then passes through the head of the pancreas.
+S: 8
+H: One of the two comes from the gallbladder.
+
+Q: Conjugated bilirubin:
++ Is transformed into stercobilinogen in the intestine | Eliminated in the stool.
++ Is partly excreted by the kidney as urobilinogen | A small part.
+- Is directly produced by the lysis of the red cells | That is the free form.
+- Is more toxic to the brain than the free bilirubin | Free bilirubin is.
+E: Most of it leaves in the stool, a little in the urine.
+S: 12, 13
+H: Follow it from the bile duct to the exit.
+
+Q: During a meal, the bile reaches the duodenum thanks to:
++ The contraction of the gallbladder | Triggered by CCK.
++ The relaxation of the sphincter of Oddi | It opens the way.
+- The contraction of the sphincter of Oddi | Between the meals.
+- The secretion of insulin by the pancreas | No link.
+E: Cholecystokinin comes from the lining of the small intestine.
+S: 14
+H: Push on one side, open on the other.
+
+Q: Regarding bile acids:
++ They come from the catabolism of cholesterol | In the liver cell.
++ They are conjugated with taurine and glycine | Conjugated bile acids.
++ They can return to the liver by the enterohepatic cycle | If needed.
+- They are produced by the lysis of the red blood cells | Bilirubin.
+E: Primary in the liver, secondary after the intestinal bacteria.
+S: 16
+H: Do not confuse the acid and the pigment.
+
+Q: Secondary bile acids are formed by:
++ The bacteria of the intestine | From the conjugated bile acids.
+- The cells of the liver | Primary bile acids.
+- The cells of the gallbladder | Storage only.
+- The cells of the pancreas | Enzymes, not bile.
+E: They are essential for the digestion of lipids.
+S: 16
+H: Who lives in the gut?
+
+Q: Hepatocellular insufficiency syndrome results in:
++ A decrease in coagulation factors | No synthesis.
++ An increase in ammonium | No urea.
+- An increase in albumin | It falls.
+- A faster metabolism of drugs | Slower.
+E: The cells no longer do their job.
+S: 17
+H: What does the liver make, and what does it remove?
+
+Q: Regarding the pre-analytical phase of transaminases:
++ Hemolysis falsely increases AST | 20 times more in red cells.
++ Physical exercise increases AST | It is also in the muscle.
+- Hemolysis falsely decreases ALT | It does not lower it.
+- Alcohol has no effect on their level | It increases both.
+E: AST lives in the red cells, the heart and the muscle.
+S: 21
+H: One of the two enzymes is not faithful to the liver.
+
+Q: An isolated increase in AST, with a normal ALT, suggests:
++ A myocardial infarction | Extra-hepatic.
++ A skeletal muscle damage | Extra-hepatic.
+- An acute viral hepatitis | Both rise.
+- A toxic hepatitis | Both rise.
+E: ALT is the liver one.
+S: 22
+H: Leave the liver.
+
+Q: Regarding lactate dehydrogenase (LDH):
++ It has five isoenzymes | LDH1 to LDH5.
++ LDH1 is more abundant in the heart | LDH5 in the liver.
+- It is specific to the liver cells | Many tissues.
+- It is a membrane enzyme | Cytoplasmic.
+E: Its interest is limited for the liver.
+S: 23, 24
+H: The number 1 beats.
+
+Q: The causes of intrahepatic cholestasis include:
++ Cirrhosis | Slide 25.
++ Liver metastases | Slide 25.
+- Gallstones | Extrahepatic.
+- Pancreatic cancer | Head of the pancreas: extrahepatic.
+E: Inside the liver, or on the bile duct outside.
+S: 25
+H: Stay inside the organ.
+
+Q: During cholestasis, the discoloration of the stools is due to:
++ The absence of bilirubin in the intestine | Slide 26.
+- The absence of cholesterol in the intestine | Not a pigment.
+- The excess of bile acids in the intestine | They are lacking.
+- The excess of iron in the intestine | Black stools.
+E: The pigment stays in the blood and colours the skin.
+S: 26, 27
+H: The colour of the stools comes from a pigment.
+
+Q: In a pregnant woman, alkaline phosphatase (ALP):
++ Increases from the 20th week | Until term.
++ Returns to normal 2 to 3 weeks after delivery | Slide 31.
+- Decreases until the end of the pregnancy | It increases.
+- Shows a cholestasis when it increases | Physiological.
+E: Always read ALP with the age and the pregnancy.
+S: 31
+H: A physiological change, limited in time.
+
+Q: Gamma-glutamyl transferase (GGT) can increase in case of:
++ Diabetes | Extrahepatic cause.
++ Phenobarbital intake | Drug induction.
++ Cholestasis | With ALP.
+- Bone fracture | ALP, not GGT.
+E: Very sensitive, but not specific.
+S: 34
+H: One of the four moves ALP alone.
+
+Q: Jaundice first appears:
++ In the conjunctiva | Above 30 µmol/L.
+- On the palm skin | Not on the slide.
+- On the trunk skin | Skin: above 50 µmol/L.
+- On the face | Skin: above 50 µmol/L.
+E: The eyes first, the skin next.
+S: 36
+H: Look at the white part.
+
+Q: Unconjugated bilirubin is obtained in the laboratory by:
++ Total bilirubin minus conjugated bilirubin | A calculation.
+- Total bilirubin plus conjugated bilirubin | A minus, not a plus.
+- Direct bilirubin minus total bilirubin | The wrong way round.
+- A direct assay in the 24-hour urine | It is not in the urine.
+E: Total = free + conjugated.
+S: 35, 36
+H: Write the total as a sum, then isolate the term.
+
+Q: Neonatal jaundice with conjugated bilirubin:
++ Is rare | Less than 1 % of neonatal jaundice.
++ Can be due to a bile duct atresia | Or to a hepatitis.
+- Is the most frequent form | Free bilirubin is.
+- Always disappears within two days | Often severe, over a week.
+E: Rare but serious.
+S: 38
+H: Think of a blocked pipe.
+
+Q: Hyperammonemia can be due to:
++ An enzyme deficiency of the urea cycle | Hereditary.
++ A severe hepatic insufficiency | Acquired.
+- An excessive intake of glucose | Ammonium comes from proteins.
+- An increase in the synthesis of urea | It would lower ammonium.
+E: The liver no longer makes urea.
+S: 40
+H: Think of the cycle that removes it.
+
+Q: Regarding ceruloplasmin:
++ It transports copper in the blood | Slide 46.
++ It is collapsed in Wilson's disease | Copper accumulates.
+- It transports iron in the blood | Transferrin.
+- It increases in liver failure | No synthesis: it falls.
+E: A liver protein, also an acute phase protein.
+S: 46
+H: Its first syllables recall a metal colour, not iron.
+
+# CH C8
+Q: The nephron includes:
++ A glomerulus | It filters.
++ Tubules | They reabsorb and secrete.
+- A calyx | Urinary tract.
+- A ureter | Urinary tract.
+E: The functional unit of the kidney.
+S: 3
+H: One part filters, the other adjusts.
+
+Q: The hormones synthesized by the kidney take part in:
++ The regulation of blood pressure | Renin.
++ The production of red blood cells | Erythropoietin.
++ The regulation of blood calcium | Active vitamin D.
+- The regulation of blood glucose | Pancreas.
+E: Renin, erythropoietin and active vitamin D.
+S: 4
+H: Three substances, three roles.
+
+Q: Unlike urea, creatinine:
++ Does not depend on the protein intake | Slide 5.
++ Does not depend on the hydration status | Slide 5.
+- Comes from the catabolism of proteins | From muscle creatine.
+- Is synthesized by the liver from ammonia | That is urea.
+E: This is why creatinine reflects the filtration better.
+S: 5, 6
+H: One of them changes with the plate and the glass.
+
+Q: Regarding the sampling for the creatinine assay:
++ It is done in the morning | It varies during the day.
++ Hemolysis must be avoided | Hemoglobin disturbs the test.
+- A very long fasting is required | Acetoacetone would interfere.
+- A high bilirubin has no influence | It can disturb the test.
+E: Moderate fasting, in the morning, no hemolysis.
+S: 5
+H: Think of the hour and of the colour of the serum.
+
+Q: A patient with a high urea and a normal creatinine most likely has:
++ A low fluid intake | Urea rises alone.
+- A chronic renal failure | Both rise.
++ A diet rich in proteins | Urea rises alone.
+- A low protein diet | Urea would fall.
+E: Urea depends on water and food, creatinine does not.
+S: 5, 6
+H: The kidney works, look at the glass and at the plate.
+
+Q: The disadvantages or limits of cystatin C are:
++ Its higher cost | Second intention only.
++ Its increase with corticosteroids | Dose-dependent.
+- Its strong dependence on muscle mass | That is creatinine.
+- The need for a strict fasting | Not essential.
+E: A better marker, but not for everyday practice.
+S: 7
+H: One limit is for the budget, the other comes from a drug.
+
+Q: The tube that must be avoided for the uric acid assay contains:
++ Fluoride and oxalate | They inhibit uricase.
+- No additive at all | Dry tube: suitable.
+- A clot activator | Not a problem on the slide.
+- A separator gel | Not a problem on the slide.
+E: The grey tube blocks the enzyme of the assay.
+S: 8
+H: The grey tube.
+
+Q: In acute renal failure, hyperkalaemia is explained by:
++ The impossibility for the kidney to excrete potassium | It stays in the blood.
++ The exit of potassium from the cells due to acidosis | Slide 9.
+- The entry of potassium into the cells due to acidosis | It goes out.
+- An excessive secretion of aldosterone by the adrenal | It would lower it.
+E: Above 6.5 mmol/L, life is at risk.
+S: 9
+H: It cannot leave by the urine and it leaves the cells.
+
+Q: The fall in bicarbonates during chronic renal failure is linked to:
++ The loss of bicarbonates | In the urine.
++ A lower tubular secretion of ammonium | Slide 10.
+- A higher tubular secretion of ammonium | It is decreased.
+- An excessive elimination of acids | They are retained.
+E: The result is a metabolic acidosis.
+S: 10
+H: The tubule loses the base and keeps the acid.
+
+Q: In chronic renal failure, the increase in PTH is:
++ A secondary hyperparathyroidism | Reaction to the low calcium.
+- A primary hyperparathyroidism | The glands are healthy at first.
+- A sign of parathyroid cancer | No.
+- A sign of vitamin D excess | It is lacking.
+E: No active vitamin D, low calcium, more PTH, bone osteodystrophy.
+S: 11
+H: The gland only reacts to the calcium.
+
+Q: Regarding diuresis:
++ A normal diuresis does not exclude a renal disease | Water can still leave.
++ Polyuria is a volume above 2.5 L per 24 hours | Slide 12.
+- Anuria is a volume below 0.6 L per 24 hours | That is oliguria.
+- Oliguria is always the sign of a renal disease | It can be physiological.
+E: The volume says nothing about the filtration.
+S: 12
+H: The quantity of urine is not its quality.
+
+Q: The causes of polyuria include:
++ Diabetes insipidus | Lack of ADH effect.
++ High fluid intake | Physiological.
+- Water restriction | Oliguria.
+- Low blood volume | Oliguria.
+E: More water in, or less water taken back.
+S: 12
+H: Think of a missing hormone and of a big bottle.
+
+Q: Functional proteinuria:
++ Is intermittent | Slide 13.
++ Can be due to a long standing | Prolonged orthostatism.
+- Is linked to a renal lesion | No associated lesion.
+- Is permanent and above 1 g per day | Moderate and intermittent.
+E: It comes and goes, without renal disease.
+S: 13
+H: The kidney is healthy.
+
+Q: Regarding the screening of proteinuria with reagent strips:
++ It is a qualitative method | Present or absent.
++ It must be confirmed by a 24-hour assay | Quantitative.
+- It gives the exact quantity of proteins | Qualitative only.
+- It is useless in chronic renal disease | Useful for early detection.
+E: The strip alerts, the 24-hour assay measures.
+S: 13
+H: A strip answers yes or no.
+
+Q: Urinary creatinine measured on 24-hour urine:
++ Is used to calculate a clearance | The creatinine clearance.
++ Reflects the muscle mass | Like serum creatinine.
+- Reflects the protein intake | Urinary urea does.
+- Is measured on a morning sample | 24 hours.
+E: U × V / P needs the 24-hour urine.
+S: 15, 16
+H: Look at the letters of the formula.
+
+Q: A substance has a clearance equal to the GFR when it is:
++ Filtered, without tubular reabsorption or secretion | Slide 17.
+- Filtered, then completely reabsorbed by the tubule | Clearance is zero.
+- Filtered, then actively secreted by the tubule | Clearance is above the GFR.
+- Bound to the plasma proteins and not filtered | No filtration.
+E: All that is filtered is found in the urine, nothing more.
+S: 17
+H: The tubule must not touch it.
+
+Q: The result of a creatinine clearance is related to a body surface of 1.73 m² to:
++ Take into account the size and the weight | Comparable between patients.
+- Take into account the age and the diet | Not the surface.
+- Correct the errors of urine collection | It does not.
+- Correct the variations of the diuresis | Clearance is independent of it.
+E: The filtration of a tall person is compared with that of a small one.
+S: 19
+H: Body surface is calculated with two measurements.
+
+Q: The MDRD formula has replaced the U × V / P formula because it:
++ Avoids the errors of urine collection | No 24-hour urine.
+- Avoids the measurement of creatinine | Still needed.
+- Measures the tubular functions | It estimates the GFR.
+- Measures the daily proteinuria | No link.
+E: Incomplete collection was the main source of error.
+S: 20
+H: What was the weak point of the old method?
+
+Q: Chronic renal disease is called "significant" when the clearance is:
++ Between 20 and 50 mL/min | Slide 21.
+- Between 50 and 70 mL/min | Moderate.
+- Between 5 and 20 mL/min | Severe.
+- Below 5 mL/min | Dialysis or transplantation.
+E: 70, 50, 20, 5: the four thresholds.
+S: 21
+H: The second degree out of four.
+
+Q: The normal kidney, after a complete water fasting during the night:
++ Concentrates urine above 800 mOsm/kg | Concentration test.
+- Dilutes the urine below 100 mOsm/kg | Dilution test.
+- Stops the production of urine | It continues.
+- Eliminates 80 % of the water load | Dilution test, in 5 hours.
+E: No water: concentrated urine. Water load: diluted urine.
+S: 23
+H: No water in, so what does the urine look like?
+
+Q: The kidney takes part in the acid-base balance by:
++ The recovery of bicarbonates | It keeps the base.
++ The excretion of H+ ions | Titratable acid.
++ The secretion of ammonia | It carries H+ away.
+- The elimination of CO2 gas | The lungs.
+E: Keep the base, throw out the acid.
+S: 24
+H: One of the four belongs to the lungs.
+
+# CH C10
+Q: The two cardiac pathologies explored by the new markers are:
++ Acute coronary syndrome | Troponins.
++ Chronic heart failure | Natriuretic peptides.
+- Acute rheumatic fever | Not on the slide.
+- Congenital valve disease | Not on the slide.
+E: One is acute, the other is chronic.
+S: 3
+H: One acute, one chronic.
+
+Q: The diagnosis of myocardial infarction associates the troponin with:
++ A chest pain | Clinical.
++ An abnormal electrocardiogram | Slide 4.
+- A high natriuretic peptide | Heart failure.
+- A low ultrasensitive CRP | Prognosis.
+E: Pain, ECG, troponin.
+S: 4
+H: What the patient says and what the paper shows.
+
+Q: The old markers of myocardial infarction were abandoned because:
++ They are not specific to the myocardium | Muscle, liver, red cells...
+- They do not increase during the infarction | They do.
+- They can only be measured in the urine | In the blood.
+- They only increase after ten days | Much earlier.
+E: Myoglobin, CPK, CK-MB, AST and LDH.
+S: 5
+H: They can come from elsewhere.
+
+Q: The plasma peak of troponins after an infarction is reached around:
++ The 14th hour | Slide 6.
+- The 4th hour | Start with the classic test.
+- The 2nd hour | Start with the hypersensitive test.
+- The 75th hour | Troponin I is then going down.
+E: 2 or 4 hours, 14 hours, then days.
+S: 6
+H: Between the start and the first full day.
+
+Q: After an infarction, troponin I (cTnI) remains high for:
++ 75 to 140 hours | Slide 6.
+- 2 to 4 hours | The time of its rise.
+- 14 to 24 hours | The peak.
+- 10 to 15 days | Troponin T.
+E: cTnT lasts longer than cTnI.
+S: 6
+H: A few days, less than the T one.
+
+Q: Regarding the three subunits of troponin:
++ Troponin T has two specific isoforms | Skeletal and cardiac.
++ Troponin I has three isoforms | One is cardiac.
+- Troponin C has a cardiac isoform | A single common isoform.
+- Troponin C is the best cardiac marker | No interest.
+E: T and I for the heart, C for nothing in cardiology.
+S: 7
+H: The letter C is common to all.
+
+Q: The interest of the hypersensitive troponin test is:
++ The early diagnosis of the infarction | 2 hours after the pain.
++ The detection of very low concentrations | Slide 8.
+- The diagnosis of the chronic heart failure | BNP.
+- The disappearance of other causes of increase | They still exist.
+E: It gains two hours on the classic test.
+S: 8
+H: Time and quantity.
+
+Q: BNP and NT-proBNP are produced by:
++ The cleavage of proBNP | One cut, two peptides.
+- The cleavage of troponin | A muscle protein.
+- The oxidation of renin | No link.
+- The fusion of two peptides | A cut, not a fusion.
+E: The heart muscle cells release both.
+S: 9
+H: "Pro" is what exists before the cut.
+
+Q: Natriuretic peptides have an action opposite to that of:
++ Aldosterone | It retains sodium.
++ Angiotensin | It constricts the vessels.
++ Vasopressin | It retains water.
+- Erythropoietin | Red blood cells.
+E: They remove salt and water and open the vessels.
+S: 9
+H: One of the four concerns the red blood cells.
+
+Q: The secretion of natriuretic peptides by the heart is stimulated by:
++ A fluid overload | The wall is stretched.
++ A high blood pressure | Slide 9.
+- A dehydration | Less volume.
+- A coronary spasm alone | Troponin if necrosis.
+E: The heart asks the kidney to remove water.
+S: 9
+H: The heart is too full.
+
+Q: For the monitoring of a patient with heart failure, one should:
++ Always measure the same natriuretic peptide | BNP or NT-proBNP.
++ Always use the same laboratory | Same technique.
+- Alternate BNP and NT-proBNP at each visit | Not comparable.
+- Measure troponin C at each visit | No interest.
+E: Same peptide, same laboratory.
+S: 10
+H: Compare what can be compared.
+
+Q: An overweight patient with heart failure can have:
++ A BNP lower than expected | Inverse to the body mass index.
+- A BNP higher than expected | The opposite.
+- A BNP that is always zero | It is only lower.
+- A troponin that is always high | No link.
+E: BNP rises with age and in women, falls with the weight.
+S: 10
+H: The relation with the body mass index is inverse.
+
+Q: Regarding C-reactive protein (CRP):
++ It activates the complement system | Its role.
++ It is produced in response to interleukin-6 | A cytokine.
+- It is a protein of the chronic phase of inflammation | Acute phase.
+- It is an enzyme of the cardiac muscle | A liver protein.
+E: It helps the phagocytic cells to attach.
+S: 11
+H: It helps the cells that eat.
+
+Q: After the start of an inflammation, CRP returns to normal after about:
++ One week | Below 6 mg/L.
+- One day | It is still rising.
+- Six hours | It starts to rise.
+- One month | Too long.
+E: 6 to 7 hours, 48 to 72 hours, one week.
+S: 11
+H: Longer than its peak at two or three days.
+
+Q: The interpretation of a persistent low concentration of CRP requires:
++ The absence of a current inflammatory reaction | It must be stabilized.
++ An ultrasensitive assay | From 0.01 mg/L.
+- A strip on the morning urine | A blood assay.
+- An assay on the day of the infarction | It would be high.
+E: A dull inflammation of the vessels that lasts.
+S: 12
+H: Wait until the fire is out, then look for the embers.
+
+Q: A 60-year-old man has a chest pain for one hour, and a normal troponin. The most suitable attitude is to:
++ Repeat the assay later | It rises from the 2nd hour.
+- Exclude the infarction | Too early.
+- Measure the BNP alone | Heart failure.
+- Measure the CRPus alone | Prognosis.
+E: One hour is too early, even for the hypersensitive test.
+S: 6, 8
+H: Compare the duration of the pain with the kinetics.
+
+Q: The correct association between the marker and the disease is:
++ Troponin for the infarction, BNP for the failure | Slide 4.
+- BNP for the infarction, troponin for the failure | Reversed.
+- CRPus for the infarction, LDH for the failure | CRPus is for the risk.
+- CK-MB for the risk, troponin for the failure | CK-MB is an old marker.
+E: And ultrasensitive CRP for the coronary risk.
+S: 4, 12
+H: Necrosis for one, stretch for the other.
+
+Q: An increase in troponin outside an infarction can be seen in:
++ A myocarditis | Non-ischemic damage.
++ An acute ventricular failure | Slide 7.
+- A stable vitamin deficiency | Not on the slide.
+- A bone fracture | ALP.
+E: The troponin says that the myocardium suffers, not why.
+S: 7
+H: The heart must be damaged.
+
+Q: In a patient with renal insufficiency, the assay with analytical interferences is:
++ NT-proBNP | Slide 10.
+- BNP | Preferred in this case.
+- Ultrasensitive CRP | Not on the slide.
+- CK-MB | Not on the slide.
+E: It seems more practical, but its results can be distorted.
+S: 10
+H: It is the more practical of the two peptides.
+
+# CH C11
+Q: Calcium needs increase to about 1.2 g per day in:
++ Pregnancy | Slide 5.
++ Menopause | Slide 5.
++ Childhood | Period of growth.
+- Obesity | Not on the slide.
+E: Growth, pregnancy, lactation, menopause.
+S: 5
+H: One of the four is not a period of life.
+
+Q: The proportion of the serum calcium that can be filtered by the kidney is about:
++ 50 % | 45 % ionized and 5 % complexed.
+- 1 % | The calcium outside the bone.
+- 95 % | What is reabsorbed.
+- 80 % | The part of albumin in the binding.
+E: The other half is bound to proteins.
+S: 6
+H: Add the ionized and the complexed forms.
+
+Q: The protein that binds most of the non-diffusible calcium is:
++ Albumin | 80 % of the binding.
+- Transferrin | Iron.
+- Ceruloplasmin | Copper.
+- Thyroglobulin | Iodine.
+E: This is why calcium must be read with albumin.
+S: 6
+H: The most abundant protein of the blood.
+
+Q: The active transport of calcium in the intestine:
++ Is saturable | Slide 7.
++ Is activated when the intake is low | To save calcium.
+- Depends on the calcium gradient | Passive transport.
+- Works without vitamin D | It depends on it.
+E: Above 600 mg per day, the passive transport takes over.
+S: 7
+H: It is useful when calcium is rare.
+
+Q: The absorption of calcium in the duodenum is promoted by:
++ An acidic environment | It dissolves the salts.
+- An alkaline environment | Less soluble.
+- A lack of vitamin D | It is needed.
++ The active vitamin D | Active transport.
+E: Dissolved salts are absorbed better.
+S: 7
+H: One comes out of the stomach, the other is activated by the kidney.
+
+Q: In case of hypercalcemia, the kidney reabsorbs:
++ Only half of the filtered calcium | Slide 8.
+- All of the filtered calcium | When calcium is low.
+- About 95 % of the filtered calcium | Normal situation.
+- None of the filtered calcium | Half is still reabsorbed.
+E: Calciuria follows the calcemia.
+S: 8
+H: The kidney lets more go than usual, but not everything.
+
+Q: Regarding the distribution of phosphorus in the body:
++ About 85 % is located in the bone | Slide 11.
++ About 14 % is located inside the cells | Slide 11.
+- About 50 % is located in the plasma | 1 %.
+- About 99 % is located in the bone | That is calcium.
+E: Calcium is almost only in the bone, phosphorus is also in the cells.
+S: 11
+H: ATP is inside the cells.
+
+Q: The renal reabsorption of phosphorus:
++ Takes place in the proximal tubule | Slide 12.
++ Is in competition with glucose | Slide 12.
+- Takes place in the collecting duct | Proximal.
+- Is increased by the PTH | PTH decreases it.
+E: 90 % of the filtered phosphorus is reabsorbed.
+S: 12
+H: It shares its place with a sugar.
+
+Q: Parathyroid hormone (PTH) is metabolized by:
++ The liver | Cleaved into two fragments.
++ The kidney | Cleaved into two fragments.
+- The thyroid | It makes calcitonin.
+- The spleen | Not on the slide.
+E: The N-terminal fragment keeps the activity.
+S: 15
+H: The two organs that also activate vitamin D.
+
+Q: On the phosphorus, PTH has:
++ An effect opposite to its effect on calcium | Slide 16.
+- The same effect as on calcium | That is calcitriol.
+- No effect at all in the three tissues | It acts on it.
+- An effect that increases its blood level | It lowers it.
+E: Calcium up, phosphorus down.
+S: 16
+H: One goes up when the other goes down.
+
+Q: Calcitonin acts on the kidney by:
++ Decreasing the reabsorption of calcium | Slide 17.
++ Decreasing the reabsorption of phosphorus | Slide 17.
+- Increasing the reabsorption of calcium | PTH.
+- Activating the vitamin D | PTH side, not this one.
+E: Both ions go down in the blood.
+S: 17
+H: Both ions leave in the urine.
+
+Q: Calcitonin has no direct action on:
++ The intestine | Slide 17.
+- The bone | It fixes the minerals.
+- The kidney | It lowers the reabsorption.
+- The osteoclasts | Bone cells.
+E: Bone and kidney only.
+S: 17
+H: Three action sites for the balance, but this hormone skips one.
+
+Q: Calcitriol exerts its action on:
++ The intestine | More absorption.
++ The kidney | More reabsorption.
++ The bone | Resorption of the old, mineralization of the new.
+- The thyroid | Not a target.
+E: Calcium and phosphorus both rise.
+S: 18
+H: The three classical action sites.
+
+Q: The correct association between hormone and effect on calcium and phosphorus is:
++ PTH: calcium increases, phosphorus decreases | Slide 16.
++ Calcitonin: calcium decreases, phosphorus decreases | Slide 17.
+- Calcitriol: calcium increases, phosphorus decreases | Both increase.
+- PTH: calcium decreases, phosphorus increases | The reverse.
+E: Calcitriol raises both, calcitonin lowers both, PTH separates them.
+S: 16, 17, 18
+H: Only one hormone moves the two ions in opposite directions.
+
+Q: A long treatment with cortisol results in:
++ A decrease in bone mineralization | Slide 19.
++ A decrease in calcium absorption | Slide 19.
+- An increase in bone mineralization | Estrogens.
+- An increase in calcium absorption | Estrogens, thyroid hormones.
+E: This is why corticoids weaken the bone.
+S: 19
+H: The bone becomes fragile.
+
+Q: The anticoagulants forbidden for the calcium assay are:
++ EDTA | It binds calcium.
++ Citrate | It binds calcium.
++ Oxalate | It binds calcium.
+- Heparin | Not on the forbidden list.
+E: They trap the calcium and lower the result.
+S: 20
+H: Three of them trap the ion.
+
+Q: The assay of vitamin D is most useful in case of:
++ Hypocalcemia | A lack is searched.
+- Hypercalcemia | PTH first.
+- Hyperglycemia | No link.
+- Hyponatremia | No link.
+E: Hypercalcemia: PTH. Hypocalcemia: vitamin D.
+S: 22
+H: What does the lack of this vitamin do to calcium?
+
+Q: A hypercalcemia in a patient with cancer can be explained by:
++ The secretion of a PTH-like peptide | Paraneoplastic syndrome.
+- The secretion of calcitonin by the tumor | It lowers calcium.
+- The lack of active vitamin D | It lowers calcium.
+- The decrease in blood albumin | It lowers total calcium.
+E: The tumour imitates the parathyroid hormone.
+S: 22
+H: The tumour imitates a hormone.
+
+Q: In a patient with a low albumin, the measured calcium:
++ Is falsely low | Less bound calcium.
+- Is falsely high | The opposite.
+- Is not modified | Half is bound to proteins.
++ Must be corrected | Slide 21.
+E: The corrected calcium must be calculated.
+S: 21
+H: Half of this ion travels on proteins.
+
+Q: Phosphorus takes part in:
++ The storage of energy | ATP.
++ The structure of nucleic acids | DNA and RNA.
++ The acid-base balance | Buffer.
+- The transport of oxygen in the blood | Iron of hemoglobin.
+E: Skeleton, energy, membranes and buffer.
+S: 3
+H: Iron does one of these four.
+
+# CH C13
+Q: The tissue with the lowest percentage of water is:
++ Adipose tissue | 10 %.
+- Bone tissue | 22 %.
+- Muscle tissue | 75 %.
+- Blood plasma | Rich in water.
+E: This is why obese people have less water per kilogram.
+S: 5
+H: Water and oil do not mix.
+
+Q: A rapid change in body weight suggests first:
++ A retention or a loss of water | Slide 5.
+- A change in the bone mass | Slow.
+- A change in the muscle mass | Slow.
+- A change in the fat mass | Slow.
+E: One litre of water weighs one kilogram.
+S: 5
+H: What moves fastest in the body?
+
+Q: The daily outflow of water is mainly due to:
++ The urine | 1.5 L.
+- The stools | 0.1 L.
+- The lungs | Insensible losses.
+- The skin | Insensible losses.
+E: Urine 1.5 L, insensible losses 0.9 L, stools 0.1 L.
+S: 6
+H: The outflow that an organ can adjust.
+
+Q: In a 70 kg man, the volumes of water are:
++ 28 liters in the cells | Two thirds.
++ 12 liters in the interstitium | 15 % of the weight.
+- 12 liters in the plasma | 3 liters.
+- 28 liters outside the cells | About 15 liters.
+E: Total about 42 liters.
+S: 4, 7
+H: Two thirds are hidden.
+
+Q: Interstitial fluid differs from plasma by:
++ Its very low protein content | Ultrafiltrate.
+- Its very low sodium content | Almost the same.
+- Its very high potassium content | Almost the same.
+- Its very high glucose content | It passes freely.
+E: The capillary wall holds back the proteins.
+S: 7, 11
+H: What cannot cross the capillary?
+
+Q: A serum calcium of 2.5 mmol/L corresponds to:
++ 5 mEq/L | Two charges.
+- 2.5 mEq/L | One charge only.
+- 1.25 mEq/L | Divided instead of multiplied.
+- 10 mEq/L | Four charges.
+E: mEq = mmol × number of charges.
+S: 9
+H: Count the plus signs of the ion.
+
+Q: The main anions of the intracellular compartment are:
++ Phosphates | The most abundant.
++ Proteins | They come next.
+- Chloride | Plasma.
+- Bicarbonate | Plasma, after chloride.
+E: Outside: chloride and bicarbonate. Inside: phosphates and proteins.
+S: 10
+H: The two ions of the plasma do not count.
+
+Q: The Donnan equilibrium between plasma and interstitial fluid is explained by:
++ The absence of proteins in the interstitium | They are negative charges.
+- The absence of sodium in the interstitium | It is there.
+- The action of the Na+/K+ ATPase pump | Cell membrane.
+- The action of the antidiuretic hormone | Kidney.
+E: Anions slightly higher, cations slightly lower.
+S: 11
+H: Something with negative charges is missing on one side.
+
+Q: The Na+/K+ ATPase pump:
++ Requires energy | Against the gradient.
++ Pushes sodium out of the cell | Active transport.
+- Works by passive diffusion | Active.
+- Moves water by itself | Water follows osmosis.
+E: Without energy, the gradient of sodium disappears.
+S: 13
+H: Its name contains the source of its energy.
+
+Q: At the venous end of the capillary, water:
++ Returns to the plasma | Slide 16.
++ Is attracted by the oncotic pressure | Plasma proteins.
+- Leaves towards the interstitium | Arterial end.
+- Is pushed by the hydrostatic pressure | It has become lower.
+E: It brings back CO2 and metabolic waste.
+S: 16
+H: After the exchange, the pushing force has dropped.
+
+Q: Regarding the renal regulation of water and sodium:
++ ADH acts on the collecting tubes | Water alone.
++ ANF has a diuretic action | Water and sodium out.
+- Aldosterone eliminates sodium | It reabsorbs it.
+- ANF constricts the vessels | Vasodilator.
+E: ADH and aldosterone keep, ANF removes.
+S: 17
+H: Two hormones keep, one removes.
+
+Q: The secretion of renin is stimulated by:
++ A drop in blood pressure | Slide 17.
+- A rise in blood pressure | The opposite.
+- A rise in blood volume | It stimulates ANF.
++ A drop in blood volume | Hypovolemia.
+E: Renin, angiotensin, aldosterone, then more volume.
+S: 17
+H: The kidney wants to raise what is low.
+
+Q: Natremia can be falsely low because of:
++ Triglyceride excess | Hypertriglyceridemia, lactescent serum.
++ Protein excess | Hyperprotidemia.
+- Potassium excess | No link.
+- Hemolysis | It raises potassium.
+E: Fats and proteins take the place of the water.
+S: 19
+H: Something takes the place of the water in the tube.
+
+Q: The tube with EDTA must be avoided for the ionogram because it distorts:
++ The potassium result | Slide 19.
+- The sodium result | Sodium heparin.
+- The urea result | Not on the slide.
+- The glucose result | Not on the slide.
+E: Each anticoagulant brings its own ion.
+S: 19
+H: Which salt is used to make it?
+
+Q: The causes of hypernatremia include:
++ The lack of water intake | Slide 21.
++ The infusion of hypertonic serum | Slide 21.
++ Fever with intense sweating | Loss of water.
+- The hypersecretion of ADH | Hyponatremia.
+E: Too much sodium or not enough water.
+S: 21
+H: One of the four keeps water in the body.
+
+Q: The clinical signs of hypokalemia include:
++ Muscle cramps | Neuromuscular.
++ Constipation | Digestive.
++ Cardiac disorders | They make the severity.
+- Skin pigmentation | Addison.
+E: Muscles, intestine, heart: all need potassium.
+S: 23
+H: Three muscles suffer: skeletal, smooth, cardiac.
+
+Q: Variations in blood chloride are usually:
++ Parallel to those of sodium | Slide 25.
++ Opposite to those of bicarbonate | Slide 25.
+- Opposite to those of sodium | Parallel.
+- Parallel to those of potassium | Not on the slide.
+E: Two anions share the place: when one goes up, the other goes down.
+S: 25
+H: It follows its partner in the cooking salt.
+
+Q: Hypochloremia can be caused by:
++ Vomiting | Loss of gastric acid.
++ Diuretics | Loss in the urine.
+- Dehydration | Hyperchloremia.
+- NaCl infusion | Hyperchloremia.
+E: Digestive or urinary loss.
+S: 26
+H: What does the stomach lose?
+
+Q: The difference between osmolality and osmolarity is:
++ Osmolality is per kilogram of water | Osmolarity is per liter of plasma.
+- Osmolality is per liter of plasma | That is osmolarity.
+- Osmolality does not count glucose | It does.
+- Osmolality does not count urea | It does.
+E: "Molality" for the mass, "molarity" for the volume.
+S: 27, 28
+H: Mass for one, volume for the other.
+
+Q: The calculated plasma osmolality of a patient (Na 140, K 4, urea 5, glucose 5 mmol/L) is:
++ 298 mOsm/kg | (140 + 4) × 2 + 5 + 5.
+- 154 mOsm/kg | The factor 2 is forgotten.
+- 288 mOsm/kg | Urea and glucose are forgotten.
+- 308 mOsm/kg | Urea and glucose are not doubled.
+E: (Na + K) × 2 + urea + glucose.
+S: 27
+H: Only the ions are doubled.
+
+Q: Intracellular dehydration is caused by:
++ A lack of water in the plasma | Water leaves the cells.
++ Diabetes insipidus | Loss of free water.
+- An isotonic digestive loss | Extracellular.
+- A decrease in natremia | Intracellular hyperhydration.
+E: The plasma becomes hypertonic and pulls the water out of the cells.
+S: 29
+H: Water goes to the more concentrated side.
+
+Q: Edema corresponds to:
++ An extracellular hyperhydration | Too much sodium outside.
+- An intracellular hyperhydration | Drop in osmolarity.
+- An extracellular dehydration | The opposite.
++ An excess of sodium outside | It keeps the water there.
+E: Heart failure, renal failure and cirrhosis.
+S: 30
+H: The water is in the interstitium.
