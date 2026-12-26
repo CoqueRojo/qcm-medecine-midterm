@@ -59,6 +59,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-26', '#/pass/sem1/car', '194 more questions for Semiology 1: respiratory, written like Pr Zaghba, and cardiovascular, written like Pr Dinh-Xuan'],
     ['2026-12-26', '#/pass/phy2/neu', '309 more questions for Physiology 2: neurophysiology and muscle, one right answer each, like Pr Covasa'],
     ['2026-12-26', '#/pass/phy2/ren', '264 more questions for Physiology 2: renal physiology and bioenergetics, written like Pr Dinh-Xuan writes'],
     ['2026-12-26', '#/pass/vf/vf', '242 more questions for Vital Functions (digestive, endocrine, renal) and First Aid'],

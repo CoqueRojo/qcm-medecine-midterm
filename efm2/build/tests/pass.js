@@ -56,15 +56,16 @@ async function play(p, wrong) {
     for (const m of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist']) await EFM2._t.need(m);
     for (const mid of Object.keys(F.CFG)) for (const part of F.CFG[mid]) for (const ch in part.ch) {
       const sid = part.subs.find(s => T.bank(mid, s, [ch]).length), qs = T.bank(mid, sid, [ch]), by = {}; qs.forEach(q => by[q.id] = q);
-      const ids = T.pick(qs, 20, part.r), r = [0, 0, 0], sl = qs.map(T.slideOf).filter(Boolean), got = ids.map(i => T.slideOf(by[i])).filter(Boolean).sort((x, y) => x - y), lo = Math.min(...sl), hi = Math.max(...sl), third = k => got.some(x => x >= lo + k * (hi - lo) / 3 && x <= lo + (k + 1) * (hi - lo) / 3);
+      const ids = T.pick(qs, 20, part.r), r = [0, 0, 0], sl = qs.map(T.slideOf).filter(Boolean), got = ids.map(i => T.slideOf(by[i])).filter(Boolean).sort((x, y) => x - y), lo = Math.min(...sl), hi = Math.max(...sl), inT = (x, k) => x >= lo + k * (hi - lo) / 3 && x <= lo + (k + 1) * (hi - lo) / 3, few = k => sl.filter(x => inT(x, k)).length < sl.length / 8, third = k => got.some(x => inT(x, k));
+      // a third of the slides with almost no question in the bank (a title, pictures) cannot be in every pass
       ids.forEach(i => r[by[i].a.length - 1]++);
-      out.push({ k: mid + ' ' + ch, bank: qs.length, n: ids.length, dup: new Set(ids).size !== ids.length, r, want: part.r.map(x => Math.round(x / 5)), wide: hi - lo < 6 || sl.length < 12 || (third(0) && third(1) && third(2)) });
+      out.push({ k: mid + ' ' + ch, bank: qs.length, n: ids.length, dup: new Set(ids).size !== ids.length, r, want: part.r.map(x => Math.round(x / 5)), wide: hi - lo < 6 || sl.length < 12 || [0, 1, 2].every(k => third(k) || few(k)) });
     }
     return out;
   });
   // the questions of one patient case stay together, so a small chapter can miss a place or two
   check('a full pass in every chapter', R.every(x => x.n >= Math.min(19, x.bank - 3) && !x.dup), R.filter(x => x.n < Math.min(19, x.bank - 3) || x.dup).map(x => x.k + ' ' + x.n).join(', '));
-  check('from the first slides to the last', R.filter(x => !x.wide).length <= 6, R.filter(x => !x.wide).map(x => x.k).join(', '));
+  check('from the first slides to the last', R.filter(x => !x.wide).length <= 3, R.filter(x => !x.wide).map(x => x.k).join(', '));
   const thin = R.filter(x => x.bank < 40); console.log('     chapters with fewer than 40 questions:', thin.length, thin.map(x => x.k + ':' + x.bank).join(' '));
   const off = R.filter(x => Math.abs(x.r[0] - x.want[0]) > 6); console.log('     right-option mix far from the prof:', off.map(x => `${x.k} ${x.r}/${x.want}`).join(' · '));
 
