@@ -1,32 +1,103 @@
 !title: Murmurs: listen to the doors
 !sub: Semiology 1 · Cardiology
 !ac: #be123c
+!parts: Pump and pipes | Flow and resistance | The skin inside | Four doors | Stenosis, regurgitation | Systole or diastole | With your stethoscope | At the exam
 @open ef/sum/img/car/car-p61-48.png c=0,.02,1,1
 You put your stethoscope on his chest. Between two beats, you hear a noise. >> T Between two beats, a *noise*
 Healthy blood makes no noise. >> T Healthy blood is *silent*
 So one door is broken. Which one? >> T TITLE
+@part 1
+Part one. A pump, and pipes.
+@flow | Only three pieces
+The system has only three pieces. A pump. >> + heart: *A pump* | the heart
+Pipes. >> + tube: *Pipes* | the vessels
+And a liquid. >> + drop: *A liquid* | the blood
+@big | The first cause of death
+And it is the first cause of death in the world. More than seventeen million people each year. >> T *17.7 million* deaths each year | the first cause in the world
+But more than seventy percent of it, we can prevent. >> T *> 70 %* | from risk factors we can change
+@part 2
+Part two. Flow and resistance.
+@fig ef/sum/img/car/car-p60-45.png w | A small pipe
+Flow is pressure, divided by resistance. And the resistance depends on the size of the pipe. >> F
+Make the pipe two times smaller. The resistance is sixteen times bigger. Not two. Sixteen. >> F
+@list num | What makes the resistance?
+Three things. Blood that is too thick. >> + *Thick* blood | too many red cells
+A pipe that is too long. >> + *Long* pipe | total length
+And a pipe that is too small. This is the most important. >> + *Small* pipe | the main control, every minute
+@big | One sentence from the class
+One sentence from the class. Flow is what matters. Resistance is the disease. And the pressure goes up, to help. >> T *Flow* matters. *Resistance* is the disease. *Pressure* compensates
+@part 3
+Part three. The skin inside the vessels.
+@fig ef/sum/img/car/car-c6-sl1.png w | The skin inside the vessel
+Healthy skin inside. Acetylcholine makes nitric oxide, and the vessel opens. >> F && O@"nitric" .35,.53,.07,.07 && O@"opens" .37,.8,.18,.1
+Sick skin inside. The same acetylcholine closes it. >> F && O@"closes" .77,.82,.17,.1
+@vs And the two circles? | person: Body | lungs: Lungs
+A muscle has no oxygen. Its vessels open. Come, bring me blood! >> L@"open" no oxygen → vessels *open*
+In the lung, the opposite. They close. The blood must go where the air is. >> R@"close" no oxygen → vessels *close*
+In the body, the pressure is high. In the lungs, it is low. >> L@"high" *high* pressure && R@"low" *low* pressure
+@big | A strange artery
+And one strange thing. The left coronary artery receives its blood in diastole, when the heart rests. Because the muscle closes its own arteries when it squeezes. >> T@"diastole" Left coronary: fills in *diastole*
+@part 4
+Part four. Four doors.
 @fig ef/sum/img/car/car-p61-48.png | Four doors, two sounds
 First sound. The mitral and the tricuspid valves close. The heart starts to push. >> F && O@"mitral" .62,.77,.07,.07 && O@"tricuspid" .4,.735,.07,.07 && N@"close" *S1*: mitral + tricuspid close
 Second sound. The aortic and the pulmonary valves close. The heart fills again. >> F && O@"aortic" .345,.32,.07,.07 && O@"pulmonary" .52,.32,.07,.07 && N@"close" *S2*: aortic + pulmonary close
+@big | Lub, dub
+Lub. Dub. Lub, the entry doors close. Dub, the exit doors close. >> T@"Lub, the" *Lub* = S1: entry doors close && T@"Dub, the" *Dub* = S2: exit doors close
+@part 5
+Part five. The door is broken.
 @vs Two ways to break a door | Stenosis | Regurgitation
 Stenosis. The door does not open well. >> L@"open" does not *open*
 Regurgitation. The door does not close well. The blood comes back. >> R@"close" does not *close* && R@"back" the blood comes back
 Regurgitation, leaky. They are the same word. And the exam loves to exchange them. >> F
+@flow | Why is there a noise?
+A quiet river makes no noise. >> + wave: *Smooth* | silent
+But put a rock in it. >> + stop: *Obstacle* | a sick valve
+The water turns. >> + spinw: *Turbulence* | the blood turns
+And you hear it. A murmur. >> + ear: *Murmur* | most come from the valves
+@part 6
+Part six. Systole, or diastole?
 @fig ef/sum/img/car/car-c6-sl2.png | When do you hear it?
 Between sound one and sound two, the heart pushes. This is systole. >> F && N@"systole" S1 → S2 = *systole*
 Aortic stenosis. Blood goes through a small door. Systole. >> F && O@"Aortic" .3,.32,.18,.09 && N@"Aortic" *Aortic stenosis*: systolic
 Mitral regurgitation. Blood goes back up. Systole too. >> F && O@"Mitral" .3,.515,.18,.06 && N@"Mitral" *Mitral regurgitation*: systolic
 And the two others are in diastole. Aortic regurgitation, and mitral stenosis. >> F && O@"Aortic" .65,.7,.22,.06 && O@"mitral" .65,.89,.22,.06 && N@"others" The other two: *diastolic*
-@fig ef/sum/img/car/car-p60-45.png w | A small pipe
-Flow is pressure, divided by resistance. And the resistance depends on the size of the pipe. >> F
-Make the pipe two times smaller. The resistance is sixteen times bigger. Not two. Sixteen. >> F
-@fig ef/sum/img/car/car-c6-sl1.png w | The skin inside the vessel
-Healthy skin inside. Acetylcholine makes nitric oxide, and the vessel opens. >> F && O@"nitric" .35,.53,.07,.07 && O@"opens" .37,.8,.18,.1
-Sick skin inside. The same acetylcholine closes it. >> F && O@"closes" .77,.82,.17,.1
+@stage | Do not learn it. Find it
+You don't need to learn it. You can find it. Systole. The heart pushes. >> t 50,10,38 *Systole*: the heart pushes
+The aortic door must be open. If it whistles, it is because it does not open. Stenosis. >> I a:door 28,42,1.1 | aortic: must be *open* && t@"Stenosis" 28,80,34 *stenosis*
+The mitral door must be shut. If it whistles, it is because it leaks. Regurgitation. >> I m:door;shut=1 72,42,1.1 | mitral: must be *shut* && t@"Regurgitation" 72,80,34 *regurgitation*
+@table w=.34 | And in diastole, everything turns | | Systole | Diastole
+In diastole, everything is the opposite. >> F
+The aortic valve. Stenosis in systole, regurgitation in diastole. >> + *Aortic* | stenosis | regurgitation
+The mitral valve. Regurgitation in systole, stenosis in diastole. >> + *Mitral* | regurgitation | stenosis
+@part 7
+Part seven. With your stethoscope.
+@list num | Four places
+Four places to listen. The aortic valve. On the right, second space between the ribs. >> + *Aortic* | right, 2nd space
+The pulmonary valve. The same, on the left. >> + *Pulmonary* | left, 2nd space
+The tricuspid. Low, near the sternum. >> + *Tricuspid* | lower sternum
+And the mitral, at the apex. >> + *Mitral* | the apex
+@stage | A trick with your finger
+A trick. Put one finger on the neck, on the carotid. >> I n:person;long=1 22,46,1.4 | finger on the *carotid*
+You hear the noise with the pulse? Systole. >> I s:heart 56,30,1 | *with* the pulse && t@"Systole" 82,30,36 *systole* && A n s
+You hear it after, in the long silence? Diastole. >> I d:clock 56,74,1 | *after*, in the pause && t@"Diastole" 82,74,36 *diastole* && A n d
+@part 8
+Last part. At the exam.
 @quiz
 A mitral regurgitation. Systole, or diastole? >> ? *Mitral regurgitation*: systole or diastole?
 Systole. The mitral valve must be closed when the heart pushes. But it leaks. >> = *Systole*: it leaks when it must be closed
-@recap
-Keep three things. Stenosis does not open. Regurgitation does not close. >> +@"Stenosis" *Stenosis*: does not open. *Regurgitation*: does not close
+@tf | True or false?
+A leaky valve does not open. >> ? A *leaky* valve does not open
+False. It does not close. This trap was in a real exam. >> f False: it does not *close*
+Blood that moves smoothly makes no noise. >> ? *Smooth* flow is silent
+True. >> v True: the noise = *turbulence*
+Mitral stenosis is a systolic murmur. >> ? *Mitral stenosis* is systolic
+False. Diastole. >> f False: *diastolic*
+Half the radius, two times more resistance. >> ? Radius ÷ 2 → resistance *× 2*
+False. Sixteen times. >> f False: *× 16*
+@recap | Keep five things
+Keep five things. Sound one, mitral and tricuspid. Sound two, aortic and pulmonary. >> +@"Sound one" *S1*: mitral, tricuspid. *S2*: aortic, pulmonary
+Stenosis does not open. Regurgitation does not close. >> + *Stenosis*: does not open. *Regurgitation*: does not close
 Systole. Aortic stenosis, mitral regurgitation. >> + *Systole*: aortic stenosis, mitral regurgitation
+Diastole. The two others. >> + *Diastole*: aortic regurgitation, mitral stenosis
 Radius, half. Resistance, sixteen. >> + Radius ÷ 2 → resistance *× 16*

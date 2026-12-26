@@ -1,10 +1,13 @@
 !title: Diarrhoea: ask him to stop eating
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: Is it a diarrhoea? | Acute: two types | The danger | Which tests? | Chronic: five machines | Stop eating | Look at the stool | Find the cause | At the exam
 @open img/g6a_dehyd.png c=.12,.05,.5,.95
 Ten trips to the toilet since this morning. >> T *Ten* trips since this morning
 One simple question tells you a lot. >> T One *simple* question
 He stops eating. Does the diarrhoea stop too? >> T TITLE
+@part 1
+Part one. Is it really a diarrhoea?
 @list | Three numbers
 More than three stools a day. More than three hundred grams. >> +@"three stools" *> 3* stools a day && +@"hundred" *> 300 g* a day
 And more than ninety percent of water. >> + *> 90 %* water
@@ -12,26 +15,96 @@ And more than ninety percent of water. >> + *> 90 %* water
 Less than two weeks, acute. >> + *< 2* weeks | acute
 Two to four weeks, prolonged. >> + *2–4* weeks | prolonged
 More than four, chronic. >> + *> 4* weeks | chronic
+@list | Three false friends
+Small hard stones, and dirty water around. This is a constipation! >> x *Hard* small stools + liquid | a constipation
+He cannot keep it. The problem is the muscle of the anus. >> x *Incontinence* | the sphincter
+Only blood, or pus, with no stool. >> x Only *blood*, or pus | not a stool
+@part 2
+Part two. Acute. Two types.
 @fig img/g6a_secretory.png | Acute, type one: the tap is open
 A toxin opens the tap. Only water comes out. Like cholera. >> F && O@"water" .5,.27,.42,.13 && N@"tap" *Secretory*: pure water
 It continues even when he does not eat. >> F && N@"even" Goes on when *fasting*
 @fig img/g6a_invasive.png | Acute, type two: the wall is burning
 Here, the germs enter the wall. >> F && O@"germs" .3,.44,.07,.07 && N@"enter" *Invasive*
 Blood, mucus, fever, and pain. Shigella, Salmonella. >> F && O@"Blood" .3,.3,.05,.07 && N@"Blood" *Blood*, mucus, fever
+@vs Tap, or burglar? | drop;c=#3a9dcb: Secretory | bacteria: Invasive
+The first one is a tap that stays open. The wall is not broken. >> L@"tap" an open *tap* && L@"wall" the wall is *intact* && L@"wall" cholera, toxic E. coli
+The second one is a burglar. He breaks the wall. >> R@"burglar" a *burglar* && R@"breaks" the wall is *broken* && R@"breaks" Shigella, Salmonella, Campylobacter
+@part 3
+Part three. The danger.
 @fig img/g6a_dehyd.png w | The danger: he becomes dry
 Dry tongue. The skin stays up. Low pressure, and little urine. >> F && O@"tongue" .315,.42,.08,.07 && O@"skin" .7,.465,.09,.07
 A baby, or an old person, can die. Not always benign! >> F
+@list | Who can die?
+A baby. An old person. >> x *Baby*, *old* person | they dry very fast
+Somebody with no defences. >> x *Immunosuppressed* | HIV, chemotherapy
+Somebody with a sick heart, a sick kidney, or a sick liver. >> x Sick *heart*, kidney, liver | no reserve
+@part 4
+Part four. Which tests?
+@big | Most of the time: nothing
+Most of the time? No test at all. It stops alone, in a few days. >> T Most of the time: *no* test
+@list | But test if
+But you test if there is blood, or pus. >> + *Blood* or pus | stool culture
+If the fever is over thirty eight. >> + *Fever* > 38 °C | CRP, blood count
+If it lasts more than three days. >> + More than *3 days* | parasites too
+If he is very dry, or if he has no defences. >> + Very *dry*, or weak | salts, kidney
+Or if many people are sick together. >> + *Epidemic* | same meal?
+@part 5
+Part five. Chronic. Five machines.
+@list num | More than four weeks: five mechanisms
+More than four weeks. Think of the sink in your kitchen. Something pulls the water in. Osmotic. >> + *Osmotic* | something pulls the water
+The tap runs alone. Secretory. >> + *Secretory* | the gut makes water
+The water goes too fast. Motor. >> + *Motor* | too fast
+Fat blocks the pipe. Malabsorption. >> + *Malabsorption* | food is not absorbed
+And the pipe itself leaks. It loses proteins. Exudative. >> + *Exudative* | it leaks proteins
+@part 6
+Part six. Stop eating.
 @fig img/g6b_fasting.png w | Chronic: stop eating
 It stops. Something in the gut pulls the water, like the sugar of milk. Or the gut is too fast. >> F && O@"stops" .275,.64,.23,.31
 It goes on. The gut makes the water itself, or it cannot absorb. >> F && O@"goes on" .755,.64,.23,.31
+@table w=.32 | The most important table | | Stops? | Example
+Osmotic. It stops. The sugar of milk, or laxatives. >> + *Osmotic* | *yes* | milk (lactase), laxatives
+Motor. It gets better. The thyroid is too fast, or an irritable bowel. >> + *Motor* | *yes* | hyperthyroidism, IBS
+Secretory. It does not stop. Cholera, or a tumour, the VIPoma. >> + *Secretory* | no | cholera, VIPoma
+Malabsorption. It does not stop. Coeliac disease, or a sick pancreas. >> + *Malabsorption* | no | coeliac, pancreas
+@part 7
+Part seven. Look at the stool.
 @fig img/g6b_stools.png w | Look at the stool
 Greasy, pale, bad smell. The fat is not absorbed. Malabsorption. >> F && O@"Greasy" .14,.27,.09,.17
 Blood or pus. The wall is sick. >> F && O@"Blood" .87,.27,.09,.17
 And always do the rectal exam. It is mandatory. >> F
+@list | When the food is not absorbed
+When the food is not absorbed, he misses everything. Iron, so he is pale. >> x No *iron* | anaemia
+Calcium and vitamin {D|D}. His bones hurt. >> x No *vitamin D* | bone pain
+And he is thin, with nails that break. >> x No *food* | thin, brittle nails
+@part 8
+Part eight. Find the cause.
+@list num | Three steps
+First, the blood. Salts, proteins, iron. How bad is it? >> + *Blood* | how bad is it?
+Then the hunt. The thyroid, {HIV|H I V}, antibodies for the coeliac disease, parasites. >> + *Hunt* | TSH, HIV, anti-transglutaminase, parasites
+And then, look inside, with biopsies. The duodenum, and the colon. >> + *Look inside* | biopsies: duodenum, colon
+@stage | Four small stories
+Four small stories. It comes after a glass of milk. Lactase. >> I a:glass;f=.8;c=#ffffff 14,24,1.35 | after *milk* && t@"Lactase" 34,24,36 *lactase* ↓
+She is thin, she trembles, her heart is fast. The thyroid. >> I b:thyroid;big=1 62,24,1.35 | trembles, fast heart && t@"thyroid" 85,24,36 *motor*
+Big pale stools, and an anaemia. Coeliac disease. >> I c:food 14,72,1.35 | *greasy* stools, anaemia && t@"Coeliac" 36,72,36 *coeliac*?
+And proteins in the stool? The test is the alpha one antitrypsin. >> I d:filter 62,72,1.35 | the wall *leaks* && t@"alpha" 85,72,36 *α1-antitrypsin*
+@part 9
+Last part. At the exam.
 @quiz
 He took antibiotics. Now, diarrhoea. Which germ? >> ? Diarrhoea after *antibiotics*. Which germ?
 Think of {C. difficile|Clostridioides difficile}. >> = *C. difficile*
-@recap
-Keep three things. Three stools, three hundred grams, ninety percent water. >> +@"Three stools" *3* stools, *300 g*, *90 %* water
+@tf | True or false?
+An acute diarrhoea is always benign. >> ? *Acute* diarrhoea is always benign
+False. Think of the baby. >> f False: *baby*, old person
+You must do tests for every diarrhoea. >> ? Tests for *every* acute diarrhoea
+False. >> f False: only with *red flags*
+The secretory one goes on when he does not eat. >> ? *Secretory*: goes on when fasting
+True. >> v True: and it *dries* him
+The thyroid gives a secretory diarrhoea. >> ? *Hyperthyroidism* = secretory
+False. Motor. >> f False: *motor*
+@recap | Keep five things
+Keep five things. Three stools, three hundred grams, ninety percent water. >> +@"Three stools" *3* stools, *300 g*, *90 %* water
+Two weeks, four weeks. >> + *< 2* weeks acute, *> 4* chronic
 Water only, a toxin. Blood and fever, an invasion. >> + Water = *secretory*, blood + fever = *invasive*
 Stops with fasting? Osmotic, or motor. >> + Stops when *fasting* = osmotic, motor
+Greasy and pale, malabsorption. >> + *Greasy*, pale = malabsorption

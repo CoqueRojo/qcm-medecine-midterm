@@ -1,38 +1,128 @@
 !title: Diabetes: the sugar that stays outside
 !sub: Semiology 1 · Endocrinology
 !ac: #86198f
+!parts: The key and the lock | The numbers | Type 1 or type 2? | Ketoacidosis | Too low | Eye and kidney | The nerves and the foot | Heart and brain | At the exam
 @open ef/sum/img/end/end-p25-48.png c=.34,.02,.66,.86
 He drinks all day. He goes to the toilet all night. >> T He *drinks* all day
 He eats a lot. And he loses weight. >> T He eats, and loses *weight*
 The sugar is everywhere, but not where he needs it. >> T TITLE
+@part 1
+Part one. The key, and the lock.
 @fig ef/sum/img/end/end-p25-48.png w | Insulin is a key
 Normal. The key opens the door, and sugar enters the cell. >> F && O@"key" .14,.12,.08,.12
 Type one. There is no key. The antibodies killed the factory. >> F && O@"no key" .5,.4,.16,.4
 Type two. The key is here, but the lock is rusty. >> F && O@"lock" .84,.12,.08,.12
-@vs Type one, or type two? | Type 1 | Type 2
-Young, thin, sudden, with ketones. Insulin, for life. >> L@"Young" *young*, thin && L@"sudden" *sudden*, ketosis && L@"Insulin" insulin for *life*
-Over forty, overweight, the family has it. And silent. >> R@"forty" *> 40*, overweight && R@"family" *family* history && R@"silent" *silent*, no ketosis
+@flow | Why is he always thirsty?
+Too much sugar in the blood. The kidney can only take back one point eight grams. >> + sugar: *Sugar* > 1.8 g/L | the kidney is full
+So sugar goes into the urine, and pulls water. >> + drop;c=#e8d44a: *Polyuria* | sugar pulls water
+He loses water. So he drinks. >> + glass: *Polydipsia* | he is thirsty
+His cells are hungry. They eat the fat. He gets thin. >> + food: *Hungry*, thin | weight ↓, he eats more
+@list | Other signs
+He sees badly. Small wounds do not heal. The feet tingle. >> + Blurred *vision*, slow *wounds* | tingling feet
+But very often, no sign. He is diagnosed two years late. >> x Often *nothing* | found by chance, 2 years late
+@part 2
+Part two. The numbers.
 @list | The numbers. One is enough
 Fasting, one point twenty six, two times. >> + Fasting *≥ 1.26* g/L, *twice*
 Two hours after sugar, two grams. >> + 2 h after sugar *≥ 2* g/L
 {HbA1c|H B A one C}, six point five percent. >> + HbA1c *≥ 6.5 %*
 Any time, two grams, with symptoms. >> + Random *≥ 2* g/L + symptoms
+@table w=.34 | Between normal and diabetes | | Prediabetes | Diabetes
+There is a grey zone. Prediabetes. Fasting, from one gram. >> + *Fasting* | 1.00–1.25 | *≥ 1.26*
+Two hours after sugar, from one point four. >> + *2 h after sugar* | 1.40–1.99 | *≥ 2.00*
+{HbA1c|H B A one C}, from five point seven. >> + *HbA1c* | 5.7–6.4 % | *≥ 6.5 %*
 @big | A trap
 The finger test never makes the diagnosis. >> T@"finger" *Finger* test: ✗ never the diagnosis
+@part 3
+Part three. Type one, or type two?
+@vs Type one, or type two? | Type 1 | Type 2
+Young, thin, sudden, with ketones. Insulin, for life. >> L@"Young" *young*, thin && L@"sudden" *sudden*, ketosis && L@"Insulin" insulin for *life*
+Over forty, overweight, the family has it. And silent. >> R@"forty" *> 40*, overweight && R@"family" *family* history && R@"silent" *silent*, no ketosis
+@bars % 100 | How many patients?
+Type two is the big one. Nearly nine patients in ten. >> + Type 2 | 87 | 85–90 %
+Type one, one in ten. >> + Type 1 | 13 | 10–15 %
+@fig ef/pics/acanthosis.webp | A sign of type two
+Dark skin, like velvet, on the neck. The lock is rusty. Insulin resistance. >> F && O@"Dark" .63,.45,.16,.12 && N@"resistance" Insulin *resistance*
+@big | When do you search for complications?
+Type one, after five years. Type two, on the first day. Because it was silent before. >> T@"five" Type 1: after *5 years*. Type 2: *day one*
+@part 4
+Part four. Ketoacidosis.
+@flow | No insulin at all
+No insulin. He forgot it, or he has an infection. >> + syringe: *No insulin* | forgotten, infection, first day
+The body burns fat, and makes acid. The ketones. >> + fire: *Ketones* | acid from fat
+He loses a lot of water. >> + drop;c=#3a9dcb: *Dehydration* | dry, fast heart, low BP
+And he breathes deep and fast, to throw out the acid. >> + lungs: *Kussmaul* | deep, fast breathing
 @vs Two emergencies | Too high: ketoacidosis | Too low
 Days of thirst. Belly pain. Fruity breath. Deep, fast breathing. >> L@"Belly" belly *pain*, vomiting && L@"Fruity" *fruity* breath && L@"Deep" *Kussmaul* breathing
 Minutes. He sweats, he shakes, he is hungry. Then he is confused. Under zero point seven. >> R@"sweats" *sweats*, shakes, hungry && R@"confused" then *confused* && R@"Under" *≤ 0.70* g/L
-@fig ef/sum/img/end/end-p28-54.png | After years, silent damage
-The eye, and the kidney. He feels nothing. So check them every year. >> F && O@"eye" .48,.1,.1,.05 && O@"kidney" .47,.42,.12,.06 && N@"nothing" *Eye* and *kidney*: silent, check
-And a heart attack, without pain. >> F && O@"heart" .47,.3,.09,.06 && N@"without" *Silent* heart attack
+@list | The proof, and the trap
+Ketones, three or more. Sugar, more than two point five. >> + Ketones *≥ 3* mmol/L | sugar > 2.50 g/L
+Be careful. The belly hurts, like an appendicitis. >> x *Belly pain* | looks like a surgery
+@part 5
+Part five. Too low.
+@stage | The alarm, then the brain
+Low sugar. First, the alarm of the body. >> I b:bolt 18,24,1.2 | the *alarm* && t@"First" 62,24,38 *First*: tremor, sweat, hunger
+Then, the brain has no sugar. >> I n:brain 18,76,1.2 | the *brain* && t@"brain" 62,76,38 *Then*: confusion, seizure, coma
+@list | Why, and what to do?
+Too much insulin. A late meal. A lot of sport. >> + *Why?* | insulin, late meal, sport
+The triad. Signs, low sugar, and he is well after sugar. >> + *Whipple* triad | signs, low sugar, better after sugar
+Give sugar, now. If he sleeps, glucose in the vein, or glucagon. >> + *Sugar* now | in a coma: IV glucose, glucagon
+@part 6
+Part six. The eye, and the kidney.
+@fig ef/sum/img/end/end-p28-54.png | Two families
+Sugar is like sand in the pipes. In small pipes. The eye, the kidney, the nerves. >> F && O@"eye" .48,.1,.1,.05 && O@"kidney" .47,.42,.12,.06 && N@"small" *Small* vessels: eye, kidney, nerves
+And in big pipes. The heart, the brain, the legs. >> F && O@"heart" .47,.3,.09,.06 && N@"big" *Big* vessels: heart, brain, legs
+@fig ef/pics/fundus-dr.webp | Inside the eye
+This is his retina. Red spots. Blood. >> F && O@"Red" .21,.45,.08,.1 && N@"Blood" *Haemorrhages*
+Yellow spots. Fat that leaked. And he still sees well! So look inside the eye. >> F && O@"Yellow" .37,.46,.08,.1 && N@"leaked" *Exudates* && N@"well" Vision normal → check the *fundus*
+@list | The kidney
+The kidney does not hurt. Every year, search albumin in the urine. >> + *Albumin* / creatinine | in the urine, every year
+And measure the creatinine in the blood. >> + *Creatinine*, eGFR | in the blood
+Thirty to three hundred, it starts. More than three hundred, it is severe. >> + *30–300* mg/g: moderate | > 300: severe
+@part 7
+Part seven. The nerves, and the foot.
 @fig ef/sum/img/end/end-p29-57.png | The foot that feels nothing
 A hole in the skin, and he does not know. >> F && O@"hole" .33,.7,.08,.06 && N@"know" *Painless* ulcer
 Nerves are sick. The foot is warm, dry, and deformed. If it is cold, think arteries. >> F && N@"warm" *Warm*, dry = nerves && N@"cold" *Cold* = arteries
 Test it with this small wire. >> F && O@"wire" .33,.87,.07,.1 && N@"wire" *Monofilament*
+@table w=.28 | Two sick feet | | Nerves | Arteries
+Touch the foot. Hot, or cold? >> + *Touch* | *hot* | *cold*, pale
+The skin. >> + *Skin* | dry, thick | no hair, thin
+The pulse. >> + *Pulse* | present | *lost*
+The test. >> + *Test* | monofilament, tuning fork, reflexes | ankle pressure (ABI), Doppler
+And the end. >> + *The end* | painless ulcer | gangrene
+@fig ef/pics/charcot.webp | The Charcot foot
+Swollen, but no pain. He walks on broken bones, and he does not know! >> F && O@"Swollen" .11,.21,.09,.12 && O@"bones" .27,.69,.07,.1 && N@"broken" *Charcot*: broken bones, no pain
+@list | Look at the feet every day
+Wash them, look at them, with a mirror. >> y Clean, *look*, use a mirror | every day
+And look inside the shoes. >> y Check the *shoes* | a small stone is enough
+@part 8
+Part eight. The heart, and the brain.
+@stage | The alarm is cut
+The nerves of the heart are sick too. So the heart attack does not hurt. >> I h:heart;stop=1 20,44,1.5 | *silent* infarction
+He is only short of breath, or his stomach hurts. >> I s:stomach 50,44,1.4 | belly pain, *dyspnoea*
+So, {ECG|E C G}, and troponin. >> I e:ecg 80,44,1.4 | *ECG*, troponin
+@list | Other nerves are sick
+He stands up, and his pressure falls. >> + *Standing* | BP falls
+The stomach is lazy. The bladder too. >> + *Stomach*, bladder | lazy
+And erection problems. >> + *Erection* | dysfunction
+@part 9
+Last part. At the exam.
 @quiz
 {HbA1c|H B A one C} is eight percent. Type one, or type two? >> ? HbA1c is *8 %*. Type 1 or 2?
 It cannot say. It is diabetes, that's all. >> = It *cannot* tell the type
-@recap
-Keep three things. One point twenty six, two times. Or six point five percent. >> +@"One point" *1.26* twice, or HbA1c *6.5 %*
+@tf | True or false?
+One fasting sugar at one point thirty. It is diabetes. >> ? *One* fasting glucose at 1.30 = diabetes
+False. You need two. >> f False: *two* samples
+Type one is slow, in an overweight patient. >> ? Type 1: *slow* onset, obese
+False. Young, thin, ketones. >> f False: *young*, thin, ketosis
+Hot feet, dry skin, deformed toes. Neuropathy. >> ? *Hot* feet, dry skin, deformed toes = neuropathy
+True. >> v True: ✗ not arterial disease
+Confirm it with the ankle pressure. >> ? Confirm neuropathy with the *ABI*
+False. Monofilament, tuning fork, reflexes. >> f False: *monofilament*, tuning fork, reflexes
+@recap | Keep five things
+Keep five things. One point twenty six, two times. Or six point five percent. >> +@"One point" *1.26* twice, or HbA1c *6.5 %*
+Fruity breath, deep breathing. Ketoacidosis. >> + Fruity breath + Kussmaul = *ketoacidosis*
 Confused diabetic, check the sugar first. >> + *Confused* diabetic → check glucose first
+Hot foot, nerves. Cold foot, arteries. >> + *Hot* foot = nerves, *cold* foot = arteries
 Eyes, kidneys, feet, every year. >> + *Eyes*, kidneys, feet: every year

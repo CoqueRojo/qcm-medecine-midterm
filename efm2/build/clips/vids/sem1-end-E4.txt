@@ -1,36 +1,124 @@
 !title: Adrenals: too much, or not enough
 !sub: Semiology 1 · Endocrinology
 !ac: #86198f
+!parts: Salt, sugar, sex | Too much cortisol | Prove it | Not enough: Addison | Dark, or pale? | The crisis | Conn: too much salt | Attacks | At the exam
 @open ef/pics/striae.webp c=0,0,1,1
 A big belly. Large purple lines. >> T Large *purple* lines
 But thin arms, and thin legs. Strange. >> T But *thin* arms and legs
 Two small glands, on top of the kidneys. >> T TITLE
+@part 1
+Part one. Salt, sugar, sex.
 @big | Three layers: salt, sugar, sex
 Aldosterone is the salt. Cortisol is the sugar. And weak sex hormones. >> T@"salt" *Salt* · *sugar* · *sex* | aldosterone · cortisol · androgens
 In the middle, adrenaline. >> T@"adrenaline" In the middle: *adrenaline*
+@stage | Who gives the orders?
+Two bosses. Cortisol listens to the pituitary, with {ACTH|A C T H}. >> I p:pituitary 18,26,1.2 | *ACTH* && I c:adrenal 80,46,1.6 | the adrenal && A p c | cortisol
+Aldosterone listens to the kidney, and to potassium. Remember this. It is a key later. >> I k:kidney 18,74,1.2 | *renin*, K && A k c | aldosterone
+@table w=.34 | See it | Test | What for
+You cannot touch the adrenal. So you look for the signs of the hormones. >> + *Hands* | nothing to feel: look for *signs*
+And the best picture is {CT, or MRI|C T, or M R I}. >> + *CT, MRI* | the exam of choice
+@part 2
+Part two. Too much cortisol. Cushing.
 @fig ef/sum/img/end/end-p17-33.png | Too much cortisol: Cushing
 A round face, a hump on the neck. >> F && O@"face" .58,.1,.15,.09 && N@"face" *Moon* face, hump
 A big belly, with purple lines. But the arms and legs melt. >> F && O@"belly" .65,.52,.12,.13 && O@"legs" .5,.86,.14,.12 && N@"arms" Trunk fat, *thin limbs*
 Also high pressure, diabetes, and weak bones. >> F && N@"diabetes" + BP ↑, *diabetes*, weak bones
+@fig ef/pics/cushing.webp | The real patient
+Look. A round red face. Purple lines, larger than one centimetre. >> F && O@"face" .15,.24,.09 && O@"Purple" .82,.25,.11 && N@"Purple" Striae *> 1 cm*, purple
+Fat above the collar bone, and fat on the back of the neck. >> F && O@"collar" .17,.74,.08 && O@"back" .47,.81,.08 && N@"back" *Buffalo hump*
+@stage | An orange, on two toothpicks
+Think of an orange, on two toothpicks. A round body, on thin legs. >> t@"orange" 50,20,48,#c2410c a round *trunk* && t@"thin" 50,38,40 on *thin* limbs
+Why? Cortisol burns the muscle, >> I m:muscle 18,66,1.4 | muscle *burnt*
+it opens the skin, >> I s:drop 50,66,1.2 | skin *torn*, bruises
+and it eats the bone. >> I b:bone;crack=1 82,66,1.4 | bone *broken*
+@list | Do not forget
+He is sad, or too happy. Watch for suicide. >> x *Mind* | depression, suicide risk
+Clots in the veins. >> x *Thrombosis* | high risk
+He catches every infection. >> + *Infections* | the immune system sleeps
+Diabetes, and high pressure that resists. >> + *Diabetes*, hypertension | resistant to treatment
+@part 3
+Part three. Prove it.
 @list | Prove it, in two steps
 Step one. Cortisol in the urine of one day, or saliva at midnight, or dexamethasone. >> +@"Step one" *1.* Urine, midnight saliva, *1 mg* DXM
 Step two. {ACTH|A C T H}. Low, it is the adrenal. High, it is the pituitary. >> +@"Low" *2.* ACTH *low* → adrenal && +@"High" ACTH *high* → pituitary or ectopic
 But the first cause of all? The medicine. Steroids. >> +@"medicine" Most frequent: *steroid drugs*
+@table w=.34 | Who is guilty? | Source | ACTH | How often
+First, ask about steroids. Pills, creams, injections. >> + *Steroid drugs* | ↓ | the *first* cause
+Then, the pituitary. We call it Cushing disease. >> + *Pituitary* | ↑ or normal | 60–70 %
+The adrenal itself. >> + *Adrenal* adenoma | ↓ | 10–20 %
+Or a cancer of the lung, that makes {ACTH|A C T H}. >> + *Ectopic* | ↑↑ | 5–10 %
+@part 4
+Part four. Not enough. Addison.
 @fig ef/sum/img/end/end-p19-36.png | Not enough: Addison
 Look at the lines of the hand. Dark. And the gums too. >> F && O@"hand" .19,.5,.18,.2 && O@"gums" .73,.32,.23,.18 && N@"Dark" *Dark* creases, dark gums
 He is tired, he loses weight, his pressure is low. >> F && N@"tired" *Tired*, thin, low BP
 Sodium goes down. Potassium goes up. >> F && N@"Sodium" Na *↓*, K *↑*
+@fig ef/pics/addison-palm.webp | The real hand
+A real palm. The lines are brown. >> F && O@"lines" .57,.51,.17,.14 && N@"brown" *Dark* creases
+@list | He tells you
+I am tired. More in the evening. >> + *Tired* | worse in the evening
+I don't eat, and I lose weight. >> + No *appetite* | he loses 2 to 15 kg
+When I stand up, I fall. >> + *Dizzy*, standing | BP falls ≥ 20 mmHg
+And I want salt! >> + He wants *salt* | he loses sodium
+@table w=.42 | Confirm: cortisol at 8 in the morning | Cortisol | Meaning
+Cortisol, at eight in the morning. Under five. Not enough. >> + *< 5* µg/dl | insufficiency
+Over eighteen. No problem. >> + *> 18* | excluded
+Between the two? Push the gland, with Synacthen. A good gland goes over eighteen. >> + *Between* | Synacthen test
+@part 5
+Part five. Dark, or pale?
 @big | Dark, or pale?
 Dark. The adrenal is broken, and {ACTH|A C T H} is very high. Pale, the pituitary is broken. >> T@"Dark" *Dark* = adrenal. *Pale* = pituitary
+@vs Remember the two bosses | adrenal: Primary | pituitary: Secondary
+The adrenal is broken. {ACTH|A C T H} is very high, and it paints the skin. No aldosterone. So potassium goes up. >> L@"paints" ACTH *↑↑*: *dark* && L@"aldosterone" no aldosterone && L@"potassium" *K ↑*, BP ↓↓
+The pituitary is broken. No {ACTH|A C T H}. He is pale. But the kidney still orders aldosterone. So potassium is normal. >> R@"pale" ACTH ↓: *pale* && R@"still" aldosterone *OK* && R@"normal" *K normal*
+@list | Why is the adrenal broken?
+The body attacks it. Addison disease. With an antibody. >> + *Autoimmune* | anti-21-hydroxylase
+Tuberculosis. The scanner shows calcium. >> + *Tuberculosis* | calcifications
+Blood, a metastasis, or an infection. >> + *Others* | haemorrhage, metastasis
+@part 6
+Part six. The crisis.
+@flow | The engine stops
+He is weak, but he lives. >> + battery;v=.3: *Weak* | a hidden insufficiency
+Then a stress. An infection, a surgery. Or he stops his pills. >> + bolt: *Stress* | infection, surgery, pills stopped
+Belly pain, vomiting, confusion. It looks like a surgery. >> + stomach: *Belly* | vomiting, pain, confusion
+And he collapses. >> + heart;stop=1: *Collapse* | BP very low, K ↑
 @big | The crisis
 He collapses. Give hydrocortisone, now. Do not wait for the lab! >> T@"Give" *Hydrocortisone* now | do not wait for the lab
+@part 7
+Part seven. Too much salt. Conn.
+@flow | A small tumour of the salt layer
+A small benign tumour makes aldosterone. >> + adrenal: *Aldosterone* ↑ | a benign adenoma
+The kidney keeps the salt. The pressure goes up. >> + salt: *Na* kept | hypertension
+And it throws away potassium. Cramps, and weak muscles. >> + salt;s=K: *K* lost | cramps, weakness
+In the blood, aldosterone is high, and renin is low. >> + tube: *Ratio* > 64 | aldosterone / renin
+@part 8
+Part eight. Attacks.
 @fig ef/sum/img/end/end-p20-41.png | Pressure in attacks
 Headache, sweating, and a heart that jumps. Phaeochromocytoma. >> F && O@"Headache" .59,.1,.12,.1 && O@"sweating" .64,.43,.09,.1 && O@"heart" .64,.7,.12,.11 && N@"Phaeochromocytoma" *Phaeochromocytoma*
 Ask for metanephrines in the urine. >> F && N@"metanephrines" Urine *metanephrines*
+@fig ef/pics/phaeo.webp w | Where is it?
+Look, above the right kidney. A round ball. This is the tumour. >> F && O@"ball" .41,.38,.08,.17 && O@"kidney" .35,.7,.09,.2
+@list | Three things to know
+He has attacks. Between them, he can be normal. >> + *Attacks* | headache, sweating, palpitations
+It is a hypertension that you can cure. >> + *Curable* | a rare, curable hypertension
+Search with the scanner, and {MIBG|M I B G} for the whole body. >> + *CT, MRI, MIBG* | after the urine test
+@part 9
+Last part. At the exam.
 @quiz
 High pressure, and low potassium. Which hormone? >> ? *High* pressure + *low* potassium
 Aldosterone. It is the Conn adenoma. >> = *Aldosterone*: Conn adenoma
-@recap
-Keep three things. Cushing. Big trunk, thin limbs. >> +@"Cushing" *Cushing*: big trunk, thin limbs
+@tf | True or false?
+In Cushing, the arms are fat too. >> ? Cushing: *fat* arms and legs
+False. Thin. >> f False: *thin* limbs, big trunk
+Low {ACTH|A C T H} means pituitary. >> ? *Low* ACTH = pituitary
+False. It is the adrenal. >> f False: the *adrenal*
+A pale patient, with normal potassium. Secondary. >> ? *Pale*, K normal = secondary
+True. >> v True: aldosterone obeys the *kidney*
+In a crisis, wait for the cortisol result. >> ? Crisis: *wait* for the cortisol
+False! Treat first. >> f False: hydrocortisone *now*
+@recap | Keep five things
+Keep five things. Cushing. Big trunk, thin limbs. >> +@"Cushing" *Cushing*: big trunk, thin limbs
 Addison. Dark, low pressure, high potassium. >> + *Addison*: dark, BP ↓, K ↑
 Crisis, treat first. >> + Crisis: *treat first*
+High pressure, low potassium. Conn. >> + BP ↑ + K ↓ = *Conn*
+Headache, sweating, heart. Metanephrines. >> + Headache, sweat, palpitations = *metanephrines*

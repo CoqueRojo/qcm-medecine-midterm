@@ -1,35 +1,105 @@
 !title: Vomiting: who pushed the button?
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: The right word | The button | When? | What comes out? | The causes | The alarm signs | The complications | At the exam
 @open sf/sem1-dig-G4-1.png c=0,.02,.37,1
 On a boat, he vomits. But his stomach is perfect. >> T His *stomach* is perfect
 A pregnant woman vomits. Her stomach too is perfect. >> T Hers *too*
 So who pushes the button? >> T TITLE
+@part 1
+Part one. The right word.
+@vs Don't mix them | Vomiting | Regurgitation
+Vomiting. Nausea first, then a big effort. >> L@"Nausea" *nausea* before && L@"effort" *forceful*
+Regurgitation. No nausea, no effort. >> R@"nausea" *no* nausea && R@"effort" *no* effort
+@list | Two more words
+Nausea is only the feeling. Nothing comes out. >> + *Nausea* | only the feeling
+Rumination. The food comes back again and again, with no nausea. >> + *Rumination* | food comes back, no nausea
+@part 2
+Part two. The button.
 @fig sem1-dig-G4-0 w | One centre, four doors
 The button is here, in the brainstem. The vomiting centre. >> F && H@"brainstem" VOMITING CENTRE
 Door one. The inner ear, on the boat. >> F && H@"ear" inner ear
 Door two. The {CTZ|C T Z}. It tastes the blood, and finds drugs and toxins. >> F && H@"C" CTZ
 Door three, the gut. Door four, a smell, or fear. >> F && H@"gut" gut irritation && H@"smell" higher centres
 Then the diaphragm and the belly squeeze, and the lower sphincter opens. >> F && H@"diaphragm" diaphragm && H@"sphincter" LES relaxes
-@vs Don't mix them | Vomiting | Regurgitation
-Vomiting. Nausea first, then a big effort. >> L@"Nausea" *nausea* before && L@"effort" *forceful*
-Regurgitation. No nausea, no effort. >> R@"nausea" *no* nausea && R@"effort" *no* effort
+@big | A fire alarm
+Think of a fire alarm. The bell is always the same. But the fire can be in any room. So don't look only in the kitchen. >> T The same *alarm*, for many *fires*
+@part 3
+Part three. When does he vomit?
+@table w=.42 | The clock | When? | Think of
+In the morning. A pregnancy, or alcohol. >> + *Morning* | pregnancy, alcohol
+Just after the meal. The stomach does not empty. >> + *Early* after the meal | gastroparesis
+Long after the meal. The exit is closed. >> + *Late* after the meal | pyloric obstruction
+During the meal. Think of the mind. >> + *During* the meal | psychogenic
+And for how long? More than three weeks, it is chronic. >> + *> 3 weeks* | chronic
+@part 4
+Part four. What comes out?
 @list | What comes out?
 Old food, a long time after the meal. The stomach's exit is closed. >> +@"Old" Late, old *food* | pyloric obstruction
 It smells like stool. A severe obstruction. >> +@"smells" Smell of *stool* | severe obstruction
 Blood. Upper bleeding. >> +@"Blood" *Blood* | upper GI bleeding
+@list | And also
+Clear water. Acid. >> + *Clear* | acid reflux
+Green or yellow. This is bile. The block is after the bile road. >> + *Green*, yellow | bile: duodenal obstruction
+Food from this morning, not digested. >> + *Undigested* food | the stomach does not empty
+@part 5
+Part five. The causes.
+@list | In the belly
+In the belly. An infection, or a bad meal. The most frequent. >> + *Gastroenteritis*, food poisoning | the most frequent
+Then, the surgeon. Appendix, gallbladder, obstruction. >> x *Surgery* | appendicitis, obstruction, peritonitis
+And the pancreas, an ulcer, a gastritis. >> + *Ulcer*, pancreatitis, gastritis | pain too
+@list | But also, far from the belly
+But also far from the belly. A high pressure in the brain. A meningitis. A migraine. >> x *Brain* | high pressure, meningitis, migraine
+A heart attack. In a diabetic, in an old person, think of it. >> x *Heart attack* | diabetic, old patient
+Sugar too high, kidney failure, calcium too high. >> + *Blood* | diabetic ketoacidosis, uraemia, calcium
+Drugs, and alcohol. >> + *Drugs*, alcohol | by the CTZ
 @big | A woman of reproductive age?
 Always a pregnancy test. The exam asked it, two times. >> T@"pregnancy" *Pregnancy* test
+@part 6
+Part six. The alarm signs.
+@list | Do not send him home
+He cannot drink. >> x He cannot *drink* | he will be dry
+Blood. Or a smell of stool. >> x *Blood*, or smell of stool | bleeding, obstruction
+A strong headache, a stiff neck, he is confused. >> x *Headache*, confusion | the brain
+A strong pain, that grows. Or he loses weight. >> x Strong *pain*, weight loss | surgery? cancer?
+@vs Listen to the belly | Obstruction | Ileus
+Something blocks. The gut fights, so it is noisy. >> L@"noisy" *noisy*: the gut fights && L@"noisy" stopped by an obstacle
+The gut is asleep. So, silence. >> R@"silence" *silent*: the gut sleeps
+@list num | Which tests?
+In the blood. Salts, kidney, sugar. >> + *Blood* | Na, K, kidney, glucose
+The ultrasound, or the scanner, if you think of an obstruction. >> + *Ultrasound*, CT | gallbladder, obstruction
+The camera, if there is blood. >> + *Endoscopy* | blood, ulcer, tumour
+If potassium is low, an {ECG|E C G}. >> + *ECG* | if potassium is low
+@part 7
+Part seven. The complications.
 @fig sem1-dig-G4-1 w | The danger: he becomes dry
 Eyes go deep, the mouth is dry, the skin stays up. >> F && H@"Eyes" sunken eyes && H@"mouth" dry mucous && H@"skin" skin fold
 The pulse goes up, the pressure goes down. And potassium is low. >> F && H@"pulse" vital signs
 @fig ef/sum/img/dig/nv_mw.jpg | And then, blood
 He vomits again and again, and now there is blood. >> F && O@"blood" .33,.3,.27,.14 && N@"again" After *many* vomits
 The inside is torn. Mallory Weiss. >> F && N@"Mallory" *Mallory-Weiss* tear
+@vs Two tears | Mallory-Weiss | Boerhaave
+Mallory Weiss. Only the skin inside. It bleeds, and it often stops alone. >> L@"inside" only the *mucosa* && L@"bleeds" it *bleeds*
+Boerhaave. All the wall is open. It is a terrible pain, and he can die. >> R@"wall" *all* the wall && R@"die" life-threatening
+@fig ef/sum/img/dig/nv_cxr.jpg w | And the lungs
+And the vomit can go into the lungs. Normal, and here, white everywhere. Aspiration pneumonia. >> F && O@"here" .76,.5,.2,.42
+@part 8
+Last part. At the exam.
 @quiz
 Vomiting always comes from the stomach. True? >> ? Vomiting = *always* the gut?
 False. The brain, the ear, a drug, a pregnancy. >> = *False*: ear, brain, drugs, pregnancy
-@recap
-Keep three things. {CTZ|C T Z}, drugs and toxins. >> +@"C" *CTZ* = drugs and toxins
+@tf | True or false?
+Vomiting always means a disease of the gut. >> ? Vomiting *always* = a gut disease
+False. Asked two times. >> f False: asked *twice*
+Regurgitation is passive. >> ? *Regurgitation* is passive
+True. Vomiting is active. >> v True: vomiting is *active*
+In an obstruction, the belly is silent. >> ? Bowel *obstruction*: few sounds
+False. It is noisy. >> f False: *more* sounds
+He vomits a lot. The pulse goes down, the pressure goes up. >> ? He is dry: pulse *↓*, pressure *↑*
+False. The opposite. >> f False: pulse *↑*, pressure *↓*
+@recap | Keep five things
+Keep five things. {CTZ|C T Z}, drugs and toxins. >> +@"C" *CTZ* = drugs and toxins
 Vomiting has effort. Regurgitation has none. >> + Vomiting = *effort*, regurgitation = none
 Woman, pregnancy test. >> + Woman → *pregnancy* test
+Headache and vomiting, look at the brain. >> + *Headache* + vomiting → the brain
+Dry, low potassium, and a tear that bleeds. >> + Dry, *K⁺* ↓, *Mallory-Weiss*

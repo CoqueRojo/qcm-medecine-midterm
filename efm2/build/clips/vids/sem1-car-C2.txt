@@ -1,29 +1,101 @@
 !title: Left heart failure: water in the lungs
 !sub: Semiology 1 · Cardiology
 !ac: #be123c
+!parts: Water in the lungs | The signs | Two ways to fail | The numbers | How the heart fights | The bad circle | The causes | At the exam
 @open ef/sum/img/car/car-c2-sl3.png c=.51,.27,1,1
 Two in the morning. A man wakes up. He is drowning, in his own bed. >> T 2 a.m. He is *drowning*, in his own bed
 He sits, he opens the window, and it goes better. >> T He *sits*, and it goes better
 Where does this water come from? >> T TITLE
+@part 1
+Part one. Water in the lungs.
 @fig sem1-car-C2-0 w | Why the lungs are full of water
 Normal. Oxygen goes from the lung to the blood. >> F && H@"Normal" Normal && H@"Oxygen" dry alveolus
 But the left heart is weak. It cannot push. So the blood waits behind it, in the lungs. >> F && H@"weak" weak left;ventricle && H@"waits" blood backs up,;pressure rises
 The pressure rises, and water goes into the air bags. Oxygen cannot pass. >> F && H@"water" Pulmonary oedema && H@"cannot pass" water and bubbles
+@big | One sentence to keep
+Heart failure means, the heart does not push the blood as it should. What waits behind the left heart? The lungs. >> T *Left* heart fails → the *lungs* fill with water
+@part 2
+Part two. The signs.
 @list | So what do you see?
 He is out of breath. It is worse when he lies down. He needs three pillows. >> +@"breath" *Dyspnoea* && +@"lies" *Orthopnoea* | worse lying flat
 It wakes him at night. >> + *Paroxysmal nocturnal dyspnoea* | wakes him 1–2 h after
 You listen, and you hear crackles. He coughs a pink foam. >> +@"crackles" *Crackles* && +@"foam" Pink *froth*
+@fig ef/sum/img/car/car-p44-11.png | At night
+Orthopnoea. Flat, he cannot breathe. So he sleeps with two or three pillows. >> F && N@"Orthopnoea" *Orthopnoea*: worse flat, 2–3 pillows
+And the night attack. One or two hours after he sleeps, he wakes up. He says, I was drowning. >> N@"attack" *PND*: wakes up 1–2 h after sleep
+@fig ef/pics/frothy.webp | The pink foam
+This is the pink foam. Water, air, and a little blood. >> O .41,.29,.12 && N@"pink" Water + air + a little *blood*
+It is an emergency. >> N@"emergency" *Emergency*
+@fig ef/pics/cxr-oedema.webp | On the X-ray
+On the X-ray, two white clouds, near the centre. On both sides. >> O@"two" .24,.42,.1 && O@"two" .7,.38,.1 && N@"clouds" White clouds on *both* sides
+And the heart is too big. >> O@"heart" .62,.72,.2 && N@"big" A *big* heart
+@list | Two alarms
+He cannot finish a sentence, because he has no air. Hospital, now. >> x He cannot *finish a sentence* | hospital at once
+He is anxious, he sweats, his heart is fast. This is the alarm of the body. >> + *Anxious*, sweating, fast heart | the sympathetic alarm
+@part 3
+Part three. Two ways to fail.
 @fig ef/sum/img/car/car-p44-13.png w | Two ways to fail
 The ejection fraction is the part of blood that goes out at each beat. Normal, sixty four percent. >> F && O@"Normal" .15,.285,.14,.25
 Systolic failure. The wall is thin and weak. It cannot pump. Forty percent, or less. >> F && O@"Systolic" .5,.285,.17,.285
 Diastolic failure. The wall is thick and stiff. It cannot fill. And the fraction looks normal. A trap! >> F && O@"Diastolic" .85,.285,.14,.25
+@vs Stiff, or weak | Systolic: weak | Diastolic: stiff
+Weak. The ventricle is big and thin. It cannot pump. After a heart attack. >> L@"big" big, thin && L@"pump" cannot *pump* && L@"attack" after an *infarction*
+Stiff. The wall is thick, like a muscle in the gym. It cannot fill. After years of high blood pressure. >> R@"thick" thick, stiff && R@"fill" cannot *fill* && R@"pressure" after years of *hypertension*
+@big | Can you see the difference?
+Can you see the difference, with your hands and your stethoscope? No. Only the echo tells you. >> T Only the *echo* tells you which one
+@part 4
+Part four. The numbers.
+@table w=.3 | How much blood goes out? | | Goes out / inside | EF
+Count with me. A normal heart has one hundred and ten millilitres. Seventy go out. Sixty four percent. >> + *Normal* | 70 / 110 mL | 64 %
+Weak heart. Only forty four go out. Forty percent. >> + *Systolic* | 44 / 110 mL | *40 %*
+Stiff heart. It takes only sixty nine. Forty four go out. Sixty four percent! It looks normal. >> + *Diastolic* | 44 / 69 mL | *64 %* !
+@big | So, the trap
+So, a normal fraction does not mean a good heart. Look at what goes out. Only forty four. >> T A *normal* EF does *not* exclude heart failure
+@list | Two small formulas
+Two formulas. The ejection fraction. What goes out, divided by what was inside. >> + *EF* = SV / EDV | ≤ 40 % low, ≥ 50 % normal
+And the output. The rate, times the volume. Seventy, times seventy. About five litres in a minute. >> + *CO* = HR × SV | 70 × 70 ≈ 5 L/min
+@part 5
+Part five. How the heart fights.
+@fig ef/sum/img/car/car-p45-15.png | Trick one: stretch
+Trick one. The heart is like a rubber band. You stretch it more, it comes back stronger. >> F && N@"rubber" *Frank–Starling*: more filling, stronger beat
+But only until a limit. After it, the force falls. >> N@"limit" Up to a *limit*
+@bars mL 170 | How much more?
+Normal, seventy millilitres. >> + Normal | 70
+With the stretch, one hundred and ten. >> + Stretch | 110
+With the sympathetic nerves, the heart empties better. One hundred and ten too. >> + Sympathetic | 110
+Both together, one hundred and fifty. >> + Both | 150
+@part 6
+Part six. The bad circle.
+@stage | The kidney makes a mistake
+The weak heart sends less blood to the kidney. >> I h:heart;f=1 20,24,1.2 | *weak* heart && I k:kidney 80,24,1.1 | less blood && A h k
+The kidney thinks, we are bleeding! So it keeps salt and water. >> I w:drop;c=#3a9dcb 80,74,1.1 | keeps *salt, water* && A k w
+More water comes to a heart that is already tired. And it goes to the lungs. >> I l:lungs;water=1 20,74,1.1 | more *water* && A w l && A l h
+This is a bad circle. The treatment must break it. >> t@"circle" 50,48,36 a *bad circle*
+@part 7
+Part seven. The causes.
 @vs And the causes | YES | NO
 High blood pressure, a heart attack, a narrow aortic valve, a mitral valve that leaks. >> L@"pressure" *hypertension* && L@"attack" *infarction* && L@"aortic" aortic stenosis && L@"mitral" mitral insufficiency
 But a chronic lung disease? No. That one breaks the right heart. >> R@"lung" *chronic hypoxic lung* → right heart
+@list | More causes
+And also, diabetes, an infection of the heart muscle, a rhythm that is not regular. >> + Also | cardiomyopathy, myocarditis, arrhythmia, diabetes
+A drug can also put water in the lungs. But this is not a cause of the heart. >> x *Drug toxicity* | not a cardiac cause
+@part 8
+Last part. At the exam.
 @quiz
 Only the left heart fails. Is the liver big? >> ? Only the *left* heart fails. A big liver?
 No. A big liver, water in the belly, big legs. That is the right heart. >> = *No*: liver, ascites, legs = right heart
-@recap
-Keep three things. Left heart, lungs. >> +@"Left" *Left* heart → *lungs*
+@tf | True or false?
+Big legs are a sign of an isolated left failure. >> ? *Leg oedema* = isolated left failure
+False. That is the right heart. >> f False: the *right* heart
+The fraction is normal, so there is no heart failure. >> ? *Normal EF* = no heart failure
+False. Think of the stiff heart. >> f False: think *diastolic*
+Chronic lung disease breaks the left heart. >> ? Chronic *lung* disease breaks the left heart
+False. The right one. >> f False: the *right* one
+He wakes up at night, he is drowning. Left heart. >> ? "Drowning" at night = *left* heart
+True. >> v True: *PND*
+@recap | Keep five things
+Keep five things. Left heart, lungs. >> +@"Left" *Left* heart → *lungs*
 Cannot pump, forty percent or less. Cannot fill, normal fraction. >> + Can't pump: EF *≤ 40 %*. Can't fill: EF *≥ 50 %*
 Night, pillows, crackles, pink foam. >> + Night, pillows, *crackles*, pink froth
+The kidney keeps water. A bad circle. >> + The *kidney* keeps water: bad circle
+Pressure, infarction, aortic, mitral. >> + Causes: *hypertension*, MI, aortic, mitral

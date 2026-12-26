@@ -1,34 +1,110 @@
 !title: Two minutes with your eyes
 !sub: Semiology 1 · Cardiology
 !ac: #be123c
+!parts: Blood pressure | The chest | The eyes | Blue skin | The nails | The hand | The neck | The legs | At the exam
 @open ef/sum/img/car/car-c1-sl4.png c=0,0,1,1
 A patient sits in front of you. You do not touch him yet. >> T You do not *touch* yet
 But his neck, his eyes, and his fingers already speak. >> T The *neck*, the *eyes*, the *fingers* speak
 Let's read them. >> T TITLE
-@fig ef/sum/img/car/car-p40-2.png w | First, a good blood pressure
-Three to five minutes of rest. A bare arm. And no blood test just before. >> F
-Never on the side of a breast surgery. Why? The arm can swell. >> F
-@fig ef/sum/img/car/car-c1-sl1.png | The eyes
-Yellow plates on the eyelid. This is xanthelasma. Think, high cholesterol. >> F && N@"xanthelasma" *Xanthelasma*: yellow plates && N@"cholesterol" Think *cholesterol*
-But be careful. Sometimes, the cholesterol is normal. >> F && N@"normal" Not always: can be *normal*
+@part 1
+Part one. The blood pressure.
+@fig ef/sum/img/car/car-p40-2.png | First, a good blood pressure
+Three vital signs, for every patient. The heart rate, the breathing rate, and the blood pressure. >> F && N@"heart rate" *HR, RR, BP*: every patient
+Three to five minutes of rest. A bare arm. And no blood test just before. >> N@"rest" *3–5 min* of rest, bare arm && N@"blood test" No *blood draw* before
+@stage | Which arm?
+This woman had a surgery for breast cancer, on the right. Which arm do you take? >> I p:person;long=1 24,46,1.5 | surgery on the *right*
+The other one. Always. >> I o:ok 54,30,.9 | the *left* arm && A@"other" p o
+On the side of the surgery, the cuff can make the arm swell. Lymphoedema. The professor says, simple advice, just remember it. >> I n:no 54,72,.9 | the right arm && A p n && t@"swell" 82,72,32 *lymphoedema*
+@part 2
+Part two. The chest.
+@fig ef/sum/img/car/car-p40-3.png w | The shape of the chest
+Open the shirt. Look at the shape. Normal. >> F && O@"Normal" .1,.42,.08,.42
+The barrel. Round. Think of an old lung disease. >> O@"barrel" .33,.42,.13,.42
+The funnel. The sternum goes in. Pectus excavatum. >> O@"funnel" .62,.42,.09,.42
+The pigeon. The sternum comes out. Pectus carinatum. >> O@"pigeon" .87,.42,.1,.42
+@fig ef/pics/pectus.webp | A real one
+Here, the sternum is inside. Funnel, or pigeon, think of Marfan. >> F && N@"Marfan" Think *Marfan*
+In Marfan, the tissues are too soft. The danger is the aorta. It can open. >> N@"aorta" Danger: the *aorta* (aneurysm, dissection)
+And a long scar on the sternum? A past open heart surgery. >> N@"scar" Scar on the sternum = *heart surgery*
+@part 3
+Part three. The eyes.
+@fig ef/sum/img/dig/ja_xanthelasma.jpg | On the eyelids
+Yellow plates on the eyelid. This is xanthelasma. Think, high cholesterol. >> F && O .29,.27,.08 && N@"xanthelasma" *Xanthelasma*: yellow plates && N@"cholesterol" Think *cholesterol*
+But be careful. Sometimes, the cholesterol is normal. >> N@"normal" Not always: can be *normal*
+@fig ef/pics/arcus.webp | Around the cornea
+A grey ring around the cornea. In an old person, it is nothing. In a young one, check the cholesterol. >> O .8,.51,.07 && N@"ring" *Corneal arcus* && N@"young" Young patient: check *cholesterol*
 @fig ef/sum/img/car/car-c1-sl2.png | At the back of the eye
 Red spots, with a white centre. These are Roth spots. >> F && O@"Red spots" .28,.31,.07,.08 && N@"Roth" *Roth spots*: red, white centre
 They tell you, there is an infection on the heart valves. Endocarditis. But they are rare. >> F && N@"Endocarditis" Sign of *endocarditis*, but rare (~2 %)
+@part 4
+Part four. Blue skin.
+@fig ef/sum/img/car/car-p40-5.png w | Two kinds of blue
+Blue skin is cyanosis. Only the hands are blue. Peripheral. It is less serious. >> F && O@"hands" .17,.42,.16,.38
+The lips and the tongue are blue. Central. This is worse. >> O@"lips" .77,.72,.1,.12
+@fig ef/sum/img/res/res-r2a-sl1.png | Look at these lips
+Look at these lips. Central cyanosis. >> O .49,.39,.17 && N@"Central" *Central*: lips, tongue
+And now the trap. An anaemic patient has not enough haemoglobin. So he does not become blue. >> N@"trap" *Anaemia hides* cyanosis
+No blue does not mean, all is good. And if an anaemic patient is blue, it is an extreme emergency. >> N@"emergency" Anaemia + blue = *extreme emergency*
+@part 5
+Part five. The nails.
+@fig ef/pics/clubbing.webp w | Clubbing
+The ends of the fingers are big and round. Clubbing. >> F && O@"ends" .4,.8,.06 && O@"ends" .11,.76,.06
+From the side, there is no angle between the nail and the skin. >> O@"side" .92,.36,.06
+Think of the lung first, or a low oxygen for a long time. >> F
+@part 6
+Part six. The hand in endocarditis.
 @fig ef/sum/img/car/car-p41-6.png | The hand in endocarditis
 Osler nodes. On the fingers. They hurt. >> F && O@"Osler" .345,.4,.09,.08 && N@"hurt" *Osler*: painful
 Janeway lesions. On the palm. They do not hurt. >> F && O@"Janeway" .32,.87,.09,.08 && N@"do not" *Janeway*: painless
 And small dark lines under the nail. Splinter haemorrhages. >> F && O@"lines" .23,.3,.05,.06 && N@"Splinter" *Splinters*: under the nail
+@fig ef/pics/osler.webp | Osler: a real hand
+Now, the real thing. Osler nodes. Raised, purple, on the fingertips. >> O .83,.76,.09 && O .42,.88,.13 && N@"Osler" *Osler*: raised, on the fingertips
+Ouch! They hurt, because of immune complexes. >> N@"hurt" *Ouch*: immune complexes
+@fig ef/pics/janeway.webp | Janeway: a real foot
+Janeway. Flat red spots, on the sole or the palm. No pain. >> O .7,.67,.14 && N@"Flat" *Janeway*: flat, sole or palm && N@"pain" *No* pain
+@fig ef/pics/splinter.webp | Under the nail
+And under the nail, a thin dark line. Like a splinter of wood. >> O .67,.36,.13 && N@"line" *Splinter* haemorrhage
+So. Fever, a heart murmur, and one of these signs. Endocarditis. >> N@"Endocarditis" Fever + murmur + sign = *endocarditis*
+@quiz
+A red spot on the finger, and it hurts. Osler, or Janeway? >> ? A red spot on the finger. It *hurts*. Which one?
+Osler. Janeway does not hurt. >> = *Osler*. Janeway does not hurt
+@part 7
+Part seven. The neck.
 @fig ef/sum/img/car/car-p41-7.png | The neck vein
 Lift the bed a little. Look at the right internal jugular vein. Only the right one. >> F && O@"jugular" .685,.28,.07,.11 && N@"right one" The *right* internal jugular
 If it is full, more than four centimetres above this angle, the pressure is high. >> F && O@"angle" .625,.485,.05,.05 && N@"four" *> 4 cm* = positive
 So the right heart is in trouble. It is never a sign of dehydration. >> F && N@"trouble" Right heart. *Never* dehydration
+@list steps | How do you do it?
+Let's do it together. The patient lies down, the head up, from fifteen to forty five degrees. >> + Head *up* | 15 to 45°
+He turns his head to the left. >> + Head to the *left* | you see the right side
+Press on the liver, softly, for a few seconds. >> + Press the *liver* | the vein fills
+And measure. More than four centimetres, positive. >> + *Measure* | > 4 cm above the sternal angle
+@fig ef/sum/img/car/car-c1-sl4.png | A real neck
+This is a real one. See the big vein. >> O .53,.52,.1 && N@"vein" The right *internal jugular*
+Normally, you do not see it. >> N@"Normally" Normal = you see *nothing*
+@part 8
+Part eight. The legs.
 @fig ef/sum/img/car/car-p41-8.png w | The legs
 Press the skin with your finger. The hole stays. Water is under the skin, in the low parts of the body. >> F
 Two millimetres, grade one. Eight millimetres, grade four. >> F
-@quiz
-A red spot on the finger, and it hurts. Osler, or Janeway? >> ? A red spot on the finger. It *hurts*. Which one?
-Osler. Janeway does not hurt. >> = *Osler*. Janeway does not hurt
-@recap
-Keep three things. Xanthelasma, cholesterol, but not always. >> +@"Xanthelasma" *Xanthelasma* → cholesterol, not always
+@fig ef/pics/oedema.webp | The finger leaves a hole
+A real foot. Here is the hole of the thumb. >> O .29,.55,.11 && N@"hole" *Pitting* oedema
+Two legs, soft, no pain. Think of the right heart. >> N@"right heart" Think *right heart* failure
+In a patient who stays in bed, look at the lower back. >> N@"bed" In bed: look at the *sacrum*
+@part 9
+Last part. At the exam.
+@tf | True or false?
+You look for a full jugular on both sides. >> ? Look for the jugular on *both* sides
+False. The right one only. >> f False: the *right internal* only
+A full jugular is a sign of dehydration. >> ? A full jugular = *dehydration*
+False. Never. It is a high pressure. >> f False: *high* venous pressure
+Roth spots are frequent in endocarditis. >> ? *Roth* spots are frequent in endocarditis
+False. About two percent. >> f False: about *2 %*
+Oedema gives a dry cough. >> ? Leg *oedema* gives a dry cough
+False. No link. >> f False: *no* link
+@recap | Keep five things
+Keep five things. Blood pressure, never on the side of a breast surgery. >> +@"Blood" BP: *not* on the side of a mastectomy
+Xanthelasma, cholesterol, but not always. >> + *Xanthelasma* → cholesterol, not always
 Osler, ouch. Janeway, no pain. >> + *Osler* hurts, *Janeway* does not
 A full jugular, right heart, not dehydration. >> + Full *jugular* → right heart
+Lips and tongue blue, serious. And anaemia hides it. >> + *Central* cyanosis = serious; anaemia hides it

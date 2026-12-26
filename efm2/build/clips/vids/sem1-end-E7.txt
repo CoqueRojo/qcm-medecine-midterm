@@ -1,39 +1,122 @@
 !title: Fat and uric acid: read the skin
 !sub: Semiology 1 · Endocrinology
 !ac: #86198f
+!parts: Fat needs a truck | Silent | The eye speaks | Tendons and skin | Read the blood | Why, and what goal? | Uric acid | Gout | At the exam
 @open ef/pics/arcus.webp c=0,0,1,1
 He is thirty. Around his iris, a white ring. >> T Thirty. A white *ring*
 In an old man, it is nothing. At thirty, it is an alarm. >> T At thirty, an *alarm*
 His blood is full of fat. >> T TITLE
+@part 1
+Part one. Fat needs a truck.
 @big | Fat cannot swim
 Fat does not mix with blood. So it travels in small balls. >> T@"balls" It travels in *lipoproteins*
+@fig ef/sum/img/end/end-p31-59.png | Look inside a ball
+Inside, the fat. Outside, a skin that likes water. >> F && O@"Inside" .39,.5,.2,.24 && N@"Outside" *Fat* inside, water-friendly skin outside
+@stage | Four trucks
+From the gut, a big truck. The chylomicron. It carries the fat of your meal. >> I g:gut 14,28,1.2 | gut: *chylomicron* && I m:muscle 84,28,1.2 | muscle, fat && A g m | triglycerides
+From the liver, {VLDL|V L D L}. Triglycerides too. >> I l:liver 14,76,1.2 | liver: *VLDL* && A l m | triglycerides
+It becomes {LDL|L D L}. It leaves cholesterol in the arteries. >> I a:capillary 84,76,1.2 | artery: *LDL* && A l a | cholesterol
 @list | Three balls to know
 {LDL|L D L}. It brings cholesterol to the arteries. The bad one. >> + *LDL* | cholesterol to the arteries
 {HDL|H D L}. It takes it back to the liver. The good one. >> + *HDL* | takes it back
 {VLDL|V L D L}, and chylomicrons. They carry triglycerides. >> + *VLDL*, chylomicrons | triglycerides
+@part 2
+Part two. It is silent.
 @big | The patient feels nothing
 Most of the time, no sign. Then one day, a heart attack. >> T@"no sign" *Silent*, until the heart attack
+@table w=.3 | Which one is dangerous? | In excess | Danger | Type
+Too much {LDL|L D L}. The arteries. >> + *LDL* | *arteries* | IIa
+{LDL and VLDL|L D L, and V L D L}. The arteries too. >> + *LDL + VLDL* | *arteries* | IIb
+Too many chylomicrons. Not the arteries. The pancreas! >> + *Chylomicrons* | *pancreas* | I, V
+@part 3
+Part three. The eye speaks.
 @fig ef/sum/img/end/end-p31-62.png w | But sometimes, the eye speaks
 Yellow plates on the eyelid. Xanthelasma. Think cholesterol. >> F && O@"Yellow" .11,.33,.1,.13
 A white ring in a young person. Familial hypercholesterolaemia. >> F && O@"ring" .31,.67,.18,.32
+@fig ef/sum/img/dig/ja_xanthelasma.jpg | The real eyelids
+Yellow, flat, and soft. Near the nose. On both sides. >> F && O@"nose" .29,.27,.11,.12 && O@"both" .78,.28,.11,.12 && N@"flat" *Xanthelasma*: ask for the lipids
+@part 4
+Part four. The tendons, and the skin.
 @fig ef/pics/xanthoma-tendon.webp | The tendons
 Hard lumps on the tendons. The hands, and the Achilles. Again, cholesterol. >> F && N@"tendons" *Tendon* xanthomas: cholesterol
+@fig ef/pics/achilles.webp | From behind
+Look at the heels, from behind. The Achilles tendon is too thick. >> F && O@"Achilles" .24,.55,.13,.3 && O@"Achilles" .59,.55,.13,.3 && N@"thick" *Familial* hypercholesterolaemia
 @fig ef/pics/eruptive.webp | The skin
 Many small spots, at once. These are triglycerides. Very, very high. >> F && N@"triglycerides" *Eruptive*: triglycerides ↑↑
 The danger here is the pancreas. >> F && N@"pancreas" Danger: *pancreatitis*
+@flow | Why the pancreas?
+Too many triglycerides. The blood is like cream. >> + tube;c=#f0dfa8: *Creamy* blood | TG ↑↑
+They become acid. It works like soap, on the cells. >> + drop;c=#c2410c: *Fatty acids* | like a detergent
+The small vessels are blocked. >> + capillary: *Blocked* | no oxygen
+And the pancreas burns. >> + pancreas: *Pancreatitis* | terrible belly pain
+@part 5
+Part five. Read the blood.
+@list | A good sample
+Twelve hours without food. >> + *12 hours* fasting | before the sample
+Then, total cholesterol, triglycerides, and {HDL|H D L}. >> + *TC, TG, HDL* | measured
+And {LDL|L D L} is calculated. >> + *LDL* | calculated
 @big | The formula
 {LDL|L D L} is total, minus {HDL|H D L}, minus triglycerides over five. >> T@"total" LDL = TC − HDL − *TG/5* | in g/L, only if TG < 4
+@fig ef/sum/img/end/end-p32-65.png | One night in the fridge
+Put the serum in the fridge. Look at it, after some hours. >> F && N@"fridge" 4 °C, 6 to 10 hours
+Cream on top. Chylomicrons. >> F && O@"Cream" .16,.2,.13,.18 && N@"Chylomicrons" *Cream* = chylomicrons
+Cloudy. {VLDL|V L D L}. >> F && O@"Cloudy" .5,.35,.13,.34 && N@"Cloudy" *Cloudy* = VLDL
+Clear, but the cholesterol is high. {LDL|L D L}. >> F && O@"Clear" .83,.35,.13,.34 && N@"Clear" *Clear* = LDL
+@part 6
+Part six. Why, and what is the goal?
+@vs Two families of causes | Primary | Secondary
+Primary. It is in the genes. Look at the family. >> L@"genes" *genetic* && L@"family" ask about the *family*
+Secondary. A slow thyroid, a Cushing, the liver. >> R@"thyroid" *hypothyroidism* && R@"Cushing" *Cushing* && R@"liver" *liver* disease
+And drugs. Steroids. >> R@"Steroids" *steroids*, antivirals
+@list | The goal is not the same for all
+More risk, lower goal. In a patient at high risk, {LDL|L D L} falls by half, or more. >> + High risk | LDL *−50 %* or more
+Why? To stop the heart attack. >> + The goal | prevent the *heart attack*
+@part 7
+Part seven. Uric acid.
+@flow | Where does it come from?
+Your cells, and your food. Meat, seafood, beer. >> + food: *Purines* | cells, meat, seafood, beer
+The body breaks them. The end is uric acid. >> + salt;s=UA: *Uric acid* | the last product
+The kidney throws it out. >> + kidney: *Kidney* | throws it out
+@big | Too high?
+More than six in a woman. More than seven in a man. >> T *> 6* mg/dL woman · *> 7* man
+@big | Why is it high?
+In nine patients in ten, the kidney does not throw enough. It is not only the meat! >> T@"kidney" *90 %*: the kidney does not excrete enough
+@table w=.38 | Two reasons | | Examples
+The kidney does not throw it. Diuretics, a sick kidney, alcohol. >> + *Not out*: 90 % | diuretics, kidney failure, alcohol
+Or the body makes too much. Meat, beer, or a cancer that breaks its cells. >> + *Too much*: 10 % | meat, beer, tumour lysis
+@part 8
+Part eight. Gout.
 @fig ef/sum/img/end/end-p32-66.png | And uric acid
 At night, his big toe burns. Red, hot, swollen. Gout. >> F && O@"toe" .16,.26,.15,.17 && N@"Gout" *Gout*: big toe
 Small crystals, like needles, in the joint. >> F && N@"crystals" Urate *crystals*
-@big | Why is it high?
-In nine patients in ten, the kidney does not throw enough. It is not only the meat! >> T@"kidney" *90 %*: the kidney does not excrete enough
+@list steps | Four steps
+First, only the number is high. No sign. >> + *Silent* | only the number is high
+Then, one night, the attack. >> + *Attack* | red, hot, very painful
+Then calm, between two attacks. >> + *Calm* | between two attacks
+And after years, the tophi. >> + *Tophi* | chronic gout
 @fig ef/pics/tophi.webp | After years
 Hard balls of crystals, under the skin. Tophi. >> F && N@"Tophi" *Tophi*
+@fig ef/pics/tophus-mtp.webp | The favourite joint
+The base of the big toe. Always look here. >> F && O@"base" .45,.26,.11,.14 && N@"toe" The *big toe* joint
+@big | And in the kidney
+Uric acid also makes stones. And the kidney can fail. >> T@"stones" Uric acid *stones* → kidney failure
+@part 9
+Last part. At the exam.
 @quiz
 Yellow plates on the eyelids. Is his heart always sick? >> ? *Xanthelasma*. Always heart disease?
 No. It can be alone. But check the cholesterol. >> = Not always, but check *cholesterol*
-@recap
-Keep three things. Young with a white ring, familial cholesterol. >> +@"Young" Young + *arcus* = familial cholesterol
+@tf | True or false?
+Xanthelasma can exist, with no heart disease. >> ? *Xanthelasma* without heart disease: possible
+True. Asked at the exam. >> v True: asked at the *exam*
+Chylomicrons block the arteries of the heart. >> ? Type I, chylomicrons: danger = *arteries*
+False. The pancreas. >> f False: *pancreatitis*
+Eruptive spots mean {LDL|L D L}. >> ? *Eruptive* xanthomas = LDL
+False. Triglycerides. >> f False: *triglycerides*
+Uric acid is high because he eats too much meat. >> ? Uric acid ↑: usually too much *meat*
+False. The kidney, nine times in ten. >> f False: the *kidney*, 90 %
+@recap | Keep five things
+Keep five things. Young with a white ring, familial cholesterol. >> +@"Young" Young + *arcus* = familial cholesterol
+Lumps on the tendons. Familial too. >> + *Tendon* xanthoma = familial too
 Small spots everywhere, triglycerides, pancreas. >> + *Eruptive* spots = TG ↑↑ → pancreas
 Uric acid, the kidney first. >> + Uric acid ↑: the *kidney* first
+Big toe, at night. Gout. >> + Red *big toe* at night = gout

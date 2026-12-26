@@ -1,36 +1,125 @@
 !title: The pituitary: a tumour that speaks, presses, or stops
 !sub: Semiology 1 · Endocrinology
 !ac: #86198f
+!parts: The small boss | Too much prolactin | Too much growth hormone | Too much ACTH | It presses | It stops | Primary or central? | The back lobe | At the exam
 @open ef/pics/acro-hands.webp c=0,0,1,1
 His ring does not fit any more. His shoes are too small. >> T His *ring* does not fit
 But he is forty. Adults don't grow! >> T At *forty*?
 Something in his head decides for him. >> T TITLE
+@part 1
+Part one. The small boss.
 @fig ef/sum/img/end/end-p7-11.png w | A pea under the brain
 This is the pituitary. A small boss, in a small bony cup. >> F && O@"pituitary" .5,.5,.1,.15
 Above it, the crossing of the eyes. On the sides, the nerves that move the eye. >> F && O@"Above" .5,.08,.13,.09 && O@"sides" .13,.5,.115,.19 && O@"sides" .87,.5,.115,.19
+@table w=.3 | Six orders | Order | Goes to | To make
+The boss sends orders. {TSH|T S H} goes to the thyroid. >> + *TSH* | thyroid | T4, T3
+{ACTH|A C T H} goes to the adrenal. >> + *ACTH* | adrenal cortex | cortisol
+{FSH and LH|F S H, and L H}, to the ovary or the testis. >> + *FSH, LH* | ovary, testis | sex hormones
+Growth hormone goes to the liver. >> + *GH* | liver, bone | IGF-1
+And prolactin, to the breast. Milk. >> + *Prolactin* | breast | milk
 @big | A sick pituitary has three stories
 It makes too much. It presses. Or it stops working. >> T@"too much" Too *much* · it *presses* · it *stops*
-@fig ef/pics/acro-face.webp | Story one: too much growth hormone
-The nose, the lips, and the jaw grow. Acromegaly. >> F && N@"Acromegaly" *Acromegaly*
-One blood sample of {GH|G H} proves nothing. It goes up and down. >> F && N@"nothing" ✗ NOT a single *GH*
-Measure {IGF-1|I G F one}. And give sugar. A normal {GH|G H} falls, this one does not. >> F && N@"Measure" *IGF-1* ↑ && N@"sugar" *Sugar test*: GH does not fall
+@part 2
+Part two. Too much prolactin.
+@flow | Prolactin switches off the sex hormones
+Prolactin is high. >> + pituitary: *Prolactin* ↑ | too much
+So the brain stops its order. >> + brain: *GnRH* ↓ | the order stops
+{LH and FSH|L H, and F S H} fall. >> + drop;c=#86198f: *LH, FSH* ↓ | silence
+And the ovary, or the testis, sleeps. >> + uterus: *No cycle* | no ovulation
 @vs Too much prolactin | Woman | Man
 In a woman. Milk from the breast, and no periods. >> L@"Milk" *milk* && L@"periods" no *periods*
 In a man, the first sign is a low sexual desire. >> R@"desire" low *libido* first
 But first think of a pregnancy, a drug, or a slow thyroid. >> L@"pregnancy" check *pregnancy* && R@"drug" check *drugs*, thyroid
+@table w=.33 | Before you say tumour | Cause | Examples
+Before you say tumour, look for simple causes. Pregnancy, stress, sleep. >> + *Normal life* | pregnancy, nursing, stress, sleep
+Drugs. For the mind, or for vomiting. >> + *Drugs* | haloperidol, risperidone, metoclopramide
+And a slow thyroid, or a sick kidney. >> + *Disease* | hypothyroidism, kidney, liver failure
+@part 3
+Part three. Too much growth hormone.
+@fig ef/sum/img/end/end-p5-6.png w | Acromegaly: look at the profile
+On the left, normal. On the right, the forehead, the nose, the lips, and the jaw come forward. >> F && O@"right" .625,.46,.09,.44
+@fig ef/pics/acro-hands.webp | And the hands
+Thick fingers, like sausages. The skin is thick, oily, and it sweats. >> F && O@"fingers" .26,.25,.12 && N@"skin" *Thick*, oily skin
+@list | It grows inside, too
+Everything grows. The heart, the liver, the thyroid, the tongue. >> + *Organs* | heart, liver, thyroid, tongue
+A nerve is squeezed at the wrist. The hand tingles. In half of the patients! >> + *Carpal tunnel* | up to half of patients
+He snores, and stops breathing at night. >> + *Sleep apnoea* | he snores
+And hypertension, and diabetes. >> x *Hypertension*, diabetes | watch the heart
+@fig ef/pics/acro-face.webp | Story one: too much growth hormone
+The nose, the lips, and the jaw grow. Acromegaly. >> F && N@"Acromegaly" *Acromegaly*
+One blood sample of {GH|G H} proves nothing. It goes up and down. >> F && N@"nothing" ✗ NOT a single *GH*
+Measure {IGF-1|I G F one}. And give sugar. A normal {GH|G H} falls, this one does not. >> F && N@"Measure" *IGF-1* ↑ && N@"sugar" *Sugar test*: GH does not fall
+@part 4
+Part four. Too much {ACTH|A C T H}.
+@fig ef/pics/cushing.webp | Cushing disease
+The adrenals receive too many orders. Too much cortisol. A round red face, and purple lines on the belly. >> F && O@"face" .15,.24,.09 && O@"purple" .82,.25,.11 && N@"cortisol" Too much *cortisol*
+@flow | Prove it, step by step
+Is the cortisol really high? >> + drop;c=#e8d44a: *Cortisol* ↑ | urine, saliva
+Give one milligram of dexamethasone. It must fall. Here, it does not. >> + pill: *1 mg DXM* | no suppression
+{ACTH|A C T H} is not low. So the boss is guilty. >> + tube: *ACTH* | not low
+Then, {MRI|M R I}. Often a very small tumour. >> + magnifier: *MRI* | a microadenoma
+@part 5
+Part five. It presses.
+@fig ef/pics/adenoma.webp w | The tumour, on the MRI
+Look at this round ball. More than ten millimetres. A macroadenoma. >> F && O@"ball" .22,.44,.08,.17 && N@"macroadenoma" *Macroadenoma* ≥ 10 mm
 @fig ef/sum/img/end/end-p7-12.png | Story two: it presses
 It grows up, and touches the crossing of the eyes. >> F && N@"up" Presses *up*
 He does not see the two outer sides any more. >> F && N@"outer" *Bitemporal* hemianopia
 Headache behind the eye, and double vision, are also from the mass. >> F && N@"double" + headache, *double vision*
+@fig ef/pics/hemianopia.webp w | The real test
+This is the real visual field. The outer halves are black. Like a horse with side covers. >> F && O@"outer" .16,.51,.13,.35 && O@"outer" .83,.51,.13,.35
+@list | On the sides, the eye nerves
+On the sides are the nerves three, four, and six. He sees double, and the lid falls. >> + Nerves *III, IV, VI* | diplopia, ptosis
+And a headache, behind the eye. >> + *Headache* | retro-orbital
 @big | Red alert
 A sudden, terrible headache, and he cannot see. The tumour bleeds. >> T@"bleeds" Pituitary *apoplexy* | an emergency
+@big | What do you do?
+Imaging, now. And surgery through the nose, in the first eight days. >> T *Decompress* within 8 days | by the transsphenoidal road
+@part 6
+Part six. It stops.
 @fig ef/sum/img/end/end-p7-13.png | Story three: it stops
 No orders any more. He is pale, and loses his body hair. >> F && N@"pale" *Pale*, no body hair
 The thyroid is slow, but there is no goitre. And {TSH|T S H} is not high. >> F && O@"goitre" .29,.3,.1,.06 && N@"goitre" *No goitre*, TSH not high
+@table w=.24 | Which order is missing? | Lost | You see | But
+No {TSH|T S H}. Cold, constipated, slow heart. But no goitre. >> + *TSH* | cold, constipation, slow heart | *no* goitre
+No {ACTH|A C T H}. Tired, low sugar, low pressure. But he is not brown. >> + *ACTH* | tired, low sugar, low BP | *not* brown
+No {LH and FSH|L H, and F S H}. No desire, no periods, no body hair. >> + *LH, FSH* | low libido, no periods | no body *hair*
+@list | Three words: pale, no hair, no colour
+Learn three words. He is pale. >> + *Pallor* | a bit "old", fine wrinkles
+He has no hair in the armpit. >> + *Depilation* | armpit, pubis
+And the areola of the breast loses its colour. >> + *Depigmentation* | the areolae
+@part 7
+Part seven. Who is guilty? The gland, or the boss?
+@vs Look at the boss's hormone | thyroid: Primary | pituitary: Central
+The gland is broken. The boss shouts. His hormone is very high. >> L@"shouts" TSH, ACTH *↑↑* && L@"high" goitre, or brown skin
+The boss is broken. He is silent, or just normal. And this normal is not normal. >> R@"silent" TSH, ACTH low or *normal* && R@"not" no goitre, *pale*
+@part 8
+Part eight. The back lobe.
+@flow | The hormone that keeps water
+The back lobe gives one important hormone. {ADH|A D H}. It keeps the water. >> + pituitary: *ADH* | also called vasopressin
+Without it, the kidney loses water. >> + kidney: *Polyuria* | too much urine
+Then, he is thirsty, and he drinks. >> + glass: *Polydipsia* | he drinks a lot
+@list num | Three causes
+The boss makes no hormone. >> + *No ADH* | central: ADH low
+Or the kidney is deaf. >> + *Deaf kidney* | resistance: ADH high
+Or he simply drinks too much. >> + *Drinks first* | primary polydipsia: ADH low
+@part 9
+Last part. At the exam.
 @quiz
 Thyroid hormone is low, and {TSH|T S H} is normal. Is it fine? >> ? *FT4* low, TSH *normal*. Fine?
 No. The boss is sick. Ask an {MRI|M R I} of the pituitary. >> = No: *central*. Ask a pituitary *MRI*
-@recap
-Keep three things. Acromegaly, {IGF-1|I G F one} and the sugar test. >> +@"Acromegaly" *Acromegaly*: IGF-1 + sugar test
+@tf | True or false?
+One high growth hormone proves acromegaly. >> ? One high *GH* proves acromegaly
+False. {IGF-1|I G F one}, and the sugar test. >> f False: *IGF-1* + sugar test
+In a man, the first sign of prolactin is milk. >> ? Prolactinoma in a *man*: first sign = milk
+False. Low desire. >> f False: low *libido*
+Headache and double vision. The mass. >> ? Headache + *diplopia* = mass effect
+True. >> v True: low sugar and low libido are *deficits*
+To confirm, a pituitary {MRI|M R I}. >> ? Confirm with a pituitary *MRI*
+True. Not a scanner. >> v True: ✗ not a CT
+@recap | Keep five things
+Keep five things. Acromegaly, {IGF-1|I G F one} and the sugar test. >> +@"Acromegaly" *Acromegaly*: IGF-1 + sugar test
 Presses up, both outer sides are lost. >> + Mass: *bitemporal* hemianopia
 Stops. Pale, no hair, no goitre. >> + Failure: *pale*, no hair, *no goitre*
+Low {FT4|F T four}, and normal {TSH|T S H}. Central. >> + FT4 ↓ + "normal" TSH = *central*
+Sudden headache, and blind. Emergency. >> + Sudden headache + blind = *apoplexy*

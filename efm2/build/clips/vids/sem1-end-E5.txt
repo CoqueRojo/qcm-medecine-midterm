@@ -1,34 +1,111 @@
 !title: Testis and ovary: who is broken?
 !sub: Semiology 1 · Endocrinology
 !ac: #86198f
+!parts: The boss and the worker | It depends on the age | The man | Three names | The woman | No periods | PCOS and infertility | At the exam
 @open ef/sum/img/end/end-p23-46.png c=0,.02,.34,.88
 He is eighteen. No beard. No puberty. >> T Eighteen. No *puberty*
 And one strange detail. He cannot smell his coffee. >> T And he cannot *smell*
 This detail gives the name of the disease. >> T TITLE
+@part 1
+Part one. The boss, and the worker.
 @fig ef/sum/img/end/end-p22-44.png w | The boss, and the worker
 The boss is up here, in the brain. The worker is down here, the testis or the ovary. >> F && O@"boss" .21,.17,.21,.08 && O@"boss" .21,.385,.21,.08 && O@"worker" .21,.61,.21,.07
 The worker is broken. So the boss shouts. {LH|L H} and {FSH|F S H} go up. >> F && O@"broken" .77,.61,.21,.07 && O@"shouts" .87,.5,.13,.06
 @fig ef/sum/img/end/end-p22-45.png | But if the boss is broken
 Nobody shouts. {LH|L H} and {FSH|F S H} are low, or normal. >> F && O@"low" .78,.5,.24,.06 && N@"low" LH, FSH *low* or normal
+@table w=.3 | Two words to know | | Who is broken | LH, FSH
+Primary. The testis or the ovary is broken. >> + *Primary* | testis, ovary | *↑* (hypergonadotropic)
+Secondary. The brain is broken. >> + *Secondary* | hypothalamus, pituitary | *↓* or normal
+@part 2
+Part two. It depends on the age.
+@flow | The same problem, a different age
+Before birth. The sex is not clear, or the testes don't come down. >> + baby: *Before birth* | sex not clear, small penis
+In a child. You see nothing. >> + person: *Child* | nothing to see
+At puberty. Puberty does not come. >> + person;c=#c2410c: *Teenager* | no puberty
+In an adult. No desire, and no children. >> + person;c=#1d4ed8: *Adult* | infertility, no desire
+@big | Late puberty
+Late means after fourteen years. >> T *Delayed* puberty: after 14 years
+@part 3
+Part three. The man.
+@stage | What does testosterone do?
+Testosterone builds the muscle, and the bone. >> I m:muscle 18,34,1.4 | *muscle* && I b:bone 50,34,1.4 | *bone*
+It gives desire, energy, and good mood. >> I n:brain 82,34,1.4 | *desire*, mood
+And it makes red blood cells. >> I r:rbc 34,80,1.2 | *red cells*
+Now, take it away. All this goes down. >> t@"down" 68,80,40 all of this *↓*
+@list | A man without testosterone
+Low desire, and no strength. >> +@"desire" Low *libido*, erections ↓ && +@"strength" Less *muscle*
+Small testes. Breasts. Weak bones. >> +@"Small" Small *testes* && +@"Breasts" *Gynaecomastia*
+@fig ef/pics/gynaecomastia.webp | Gynaecomastia
+This is a man. The breast grows on both sides. >> F && O@"breast" .48,.52,.17,.2 && O@"both" .86,.42,.09,.15 && N@"breast" *Gynaecomastia*
+@list num | Examine the testis: four questions
+Are there two? >> + *Two?* | right and left
+How big? Fifteen to twenty five millilitres. >> + *Volume?* | normal: 15–25 ml
+Does it hurt? >> + *Pain?* | refer him
+Is there a hard lump? Think of cancer. >> x *Hard lump?* | cancer: refer him
+@part 4
+Part four. Three names.
 @fig ef/sum/img/end/end-p23-46.png | The worker is broken: two names
 A tall man, with breasts, and small testes. Klinefelter. {XXY|X X Y}. >> F && O@"man" .14,.45,.14,.46 && N@"Klinefelter" *Klinefelter* 47,XXY
 A short woman, a large neck, no periods. Turner. One {X|X} only. >> F && O@"woman" .72,.63,.18,.33 && N@"Turner" *Turner* 45,X
 @big | The boss is broken
 No puberty, and no smell. Kallmann. This is our young man. >> T@"Kallmann" *Kallmann* | no puberty + no smell, LH and FSH low
-@list | A man without testosterone
-Low desire, and no strength. >> +@"desire" Low *libido*, erections ↓ && +@"strength" Less *muscle*
-Small testes. Breasts. Weak bones. >> +@"Small" Small *testes* && +@"Breasts" *Gynaecomastia*
+@table w=.27 | Three names, one table | Name | The clue | LH, FSH
+Klinefelter. Tall, with breasts, and no sperm. >> + *Klinefelter* | tall, breasts, no sperm | ↑
+Turner. Short, no periods, and look at the heart. The aorta can be narrow. >> + *Turner* | short, webbed neck, aorta | ↑
+Kallmann. No smell. >> + *Kallmann* | no *smell* | ↓
+@part 5
+Part five. The woman.
+@list | Without oestrogen
+Without oestrogen, she feels hot at night. >> + *Hot flushes* | and night sweats
+It is dry, and it hurts. >> + *Dryness* | vagina, low desire
+Urine problems. >> + *Urine* | burns, infections, leaks
+@stage | Two ovaries that stop
+Menopause. The ovary stops, at the normal age. >> I u:uterus 26,40,1.5 | *menopause*: normal
+Before forty, it is too early. After a chemotherapy, or in Turner. >> I w:uterus 74,40,1.5 | before *40*: too early
+In both, {FSH and LH|F S H, and L H} are high. >> t@"high" 50,88,40 FSH, LH *↑*
+@part 6
+Part six. No periods.
 @big | A woman without periods
 First, a pregnancy test. Always. >> T@"pregnancy" FIRST: a *pregnancy* test
 Then think. A dancer who eats too little? Her brain stops everything. >> T@"dancer" Dancer, athlete: *hypothalamic* | low E2, LH and FSH not high
+@list steps | Then, in order
+After the pregnancy test, look at cortisol and the thyroid. >> + *Cortisol, TSH* | Cushing? thyroid?
+Then prolactin. >> + *Prolactin* | a prolactinoma?
+Then {FSH and LH|F S H, and L H}. >> + *FSH, LH* | the ovary, or the brain?
+Then the male hormones. >> + *Androgens* | PCOS?
+@flow | The dancer
+She dances every day, and she eats little. >> + foot: *Sport* | energy goes out
+The brain says, there is no energy for a baby. >> + brain: *The brain* | GnRH stops
+So the periods stop. >> + uterus: *No periods* | oestradiol ↓
+And the bones become weak. >> + bone;crack=1: *Weak bones* | the athlete triad
+@part 7
+Part seven. {PCOS|P C O S}, and infertility.
 @list | The most frequent: PCOS. Two of three
 Irregular periods. >> + *Irregular* periods
 Too many male hormones. Hair, and acne. >> + *Androgens* ↑
 Many small cysts on the ovary. >> + *Polycystic* ovaries
+@fig ef/pics/acanthosis.webp | Look at the neck
+Often, there is insulin resistance. Look at the neck. Dark skin, like velvet. >> F && O@"Dark" .63,.45,.16,.12 && N@"insulin" *Insulin* resistance && N@"velvet" *Acanthosis* nigricans
+@vs A couple has no baby | The man | The woman
+Look at both. The man, first a sperm test. >> L@"sperm" *sperm* analysis && L@"sperm" testosterone
+The woman. The uterus, and the hormones. >> R@"uterus" look inside the *uterus* && R@"hormones" FSH, LH, *prolactin*
+@part 8
+Last part. At the exam.
 @quiz
 Menopause. {FSH|F S H}, up or down? >> ? Menopause. *FSH*, up or down?
 Up. The ovary stops, so the boss shouts. >> = *Up*: the ovary stops, the boss shouts
-@recap
-Keep three things. Worker broken, {LH|L H} and {FSH|F S H} up. >> +@"Worker" Gonad broken → LH, FSH *↑*
+@tf | True or false?
+In Turner, {FSH|F S H} is low. >> ? *Turner*: FSH is low
+False. The ovary is broken. It is high. >> f False: *high*, the ovary is broken
+In Kallmann, {LH|L H} is high. >> ? *Kallmann*: LH is high
+False. The brain is broken. Low. >> f False: *low*, the brain is broken
+An eighteen year old dancer, no period for six months. First, a scanner. >> ? No periods for 6 months: first, a *scanner*
+False. A pregnancy test. >> f False: a *pregnancy* test
+{PCOS|P C O S}. You need two signs of three. >> ? PCOS = *2 of 3* criteria
+True. >> v True: periods, androgens, cysts
+@recap | Keep five things
+Keep five things. Worker broken, {LH|L H} and {FSH|F S H} up. >> +@"Worker" Gonad broken → LH, FSH *↑*
 Boss broken, low or normal. >> + Brain broken → LH, FSH *low* or normal
+Klinefelter and Turner, up. Kallmann, down. >> + *Klinefelter, Turner* ↑ · *Kallmann* ↓
 No periods, pregnancy test first. >> + No periods → *pregnancy* test first
+A sport girl with no periods. The brain. >> + Athlete, no periods = *hypothalamic*

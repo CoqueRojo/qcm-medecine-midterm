@@ -1,34 +1,102 @@
 !title: He vomits blood: what do you do?
 !sub: Semiology 1 · Digestive
 !ac: #9a3412
+!parts: The three words | Is it really blood? | Upper, or lower? | How bad is it? | Save him | Find the hole | The causes | Close it | At the exam
 @open img/g5_severity.png c=0,.05,.68,.9
 He vomits blood. He is white, and cold. >> T He vomits *blood*
 Do you run to the endoscopy? >> T Run to the *endoscopy*?
 No. Not first. >> T TITLE
-@fig img/g5_severity.png w | First, save him
-Fast heart. Then low pressure, no urine, confusion. This is severe. >> F && O@"Fast" .81,.25,.15,.065
-Two big lines in the veins. Blood group, fluids, oxygen. >> F && O@"lines" .345,.28,.14,.11
-Then the endoscopy. It finds the source in more than nine patients in ten. >> F
-@big | A trap in the blood test
-The haemoglobin is normal. So a small bleed? No! It falls later. >> T@"No!" Normal Hb: *not* reassuring | it does not rule out a recent bleed
-@fig img/g5_treitz.png w | Upper, or lower?
-The border is this angle. The angle of Treitz. >> F && O@"angle" .39,.565,.05,.07
-Above it, upper bleeding. He vomits blood. Haematemesis. >> F && O@"vomits" .16,.2,.17,.18
-Below it, lower. Red blood from the anus. Haematochezia. >> F && O@"Red" .79,.83,.17,.2
+@part 1
+Part one. The three words.
 @list | Three words
 Haematemesis. He vomits blood, red or black. >> +@"Haematemesis" *Haematemesis* | vomit, red or black
 Melena. Black stool, like tar, with a very bad smell. Usually from above. >> +@"Melena" *Melena* | black, tarry, foul
 Haematochezia. Fresh red blood from the anus. >> +@"Haematochezia" *Haematochezia* | bright red
+@list | And two more
+Black stool comes six to eight hours after the start. The blood needs time to be digested. >> + *Melena*: after 6–8 h | digested blood
+And sometimes, you see nothing at all. He is only pale, and tired. Occult. >> + *Occult* | only an anaemia, or a test
+@part 2
+Part two. Is it really blood from the gut?
 @big | Is it really blood from the gut?
 Iron pills make black stool. Frothy blood with a cough comes from the lung. And a nose can bleed inside. >> T@"Iron" *Iron*, *lung*, *nose*: false friends
+@table w=.35 | False friends | You see | It is maybe
+Black stool, but no smell. Iron, or charcoal. >> + *Black* stool | iron, charcoal, bismuth
+Frothy blood, with a cough. The lung. >> + *Frothy*, cough | haemoptysis
+He had blood from the nose, last night. He swallowed it. >> + *Nose* bleed before | swallowed blood
+Red food. Yes, beetroot can scare you. >> + *Red* food | not blood
+@part 3
+Part three. Upper, or lower?
+@fig img/g5_treitz.png w | Upper, or lower?
+The border is this angle. The angle of Treitz. >> F && O@"angle" .39,.565,.05,.07
+Above it, upper bleeding. He vomits blood. Haematemesis. >> F && O@"vomits" .16,.2,.17,.18
+Below it, lower. Red blood from the anus. Haematochezia. >> F && O@"Red" .79,.83,.17,.2
+@flow | A trap: too fast
+But careful. A very big bleeding, above. >> + stomach: *Big bleed* | upper
+The blood goes down very fast. No time to become black. >> + gut: *Too fast* | no time to digest
+So it is red below. And he is in shock. >> + drop: *Red* below | + shock
+@part 4
+Part four. How bad is it?
+@stage | Two levels
+First, the body fights. He is pale, cold, not calm. His heart is fast. >> I a:face;m=sad 22,34,1.3 | *warning* && t@"pale" 60,22,38 pale, cold, restless && t@"fast" 60,34,38 *fast* pulse
+Then, the body loses. Low pressure. No urine. He is confused. This is severe. >> I b:bed 22,76,1.3 | *severe* && t@"Low" 60,66,38 *low* pressure, fast breathing && t@"urine" 60,78,38 no urine, *confused*
+@big | A trap in the blood test
+The haemoglobin is normal. So a small bleed? No! It falls later. >> T@"No!" Normal Hb: *not* reassuring | it does not rule out a recent bleed
+@big | You see no blood, but he is in shock
+You see no blood, but he is in shock? Do a rectal exam. Or put a tube in the stomach. The blood can be inside. >> T Shock, no blood? *Rectal exam*, gastric tube
+@part 5
+Part five. First, save him.
+@fig img/g5_severity.png w | First, save him
+Fast heart. Then low pressure, no urine, confusion. This is severe. >> F && O@"Fast" .81,.25,.15,.065
+Two big lines in the veins. Blood group, fluids, oxygen. >> F && O@"lines" .345,.28,.14,.11
+Then the endoscopy. It finds the source in more than nine patients in ten. >> F
+@list num | Learn the order
+Learn the order. Emergency room. >> + *Emergency* or intensive care | not at home
+Two big lines. >> + *Two* large IV lines | fluids
+Blood group, and blood count. >> + *Blood group*, count | crossmatch, kidney, liver
+Fluids, and blood if he needs it. Oxygen. >> + *Fluids*, blood, oxygen | then transfusion if needed
+And you watch. Pulse, pressure, urine, brain. >> + *Watch* | pulse, BP, urine, brain
+@part 6
+Part six. Find the hole.
+@vs Which camera? | Above | Below
+Above. The upper endoscopy, fast, when he is stable. It finds the hole, and it can close it. >> L@"upper" *upper endoscopy* && L@"stable" urgent, after he is *stable* && L@"close" it finds, and *treats*
+Below. Look at the anus first. Then the colonoscopy. >> R@"anus" *anoscopy* && R@"colonoscopy" *colonoscopy*: key exam
+And if you find nothing? A small camera that he swallows. >> R@"camera" nothing? the *capsule*
+@part 7
+Part seven. The causes.
 @list | Who bleeds?
 Many painkillers, the anti-inflammatory ones. An ulcer. >> +@"painkillers" *NSAIDs* | ulcer
 Cirrhosis, and big veins. Varices. >> +@"Cirrhosis" *Cirrhosis* | varices
 Many vomits, then blood. Mallory Weiss. >> +@"Many vomits" *Vomiting*, then blood | Mallory-Weiss tear
+@fig ef/pics/ulcer.webp | Cause number one: an ulcer
+Look. A hole, with a white, clean base. This is an ulcer. The first cause of upper bleeding. >> F && O@"hole" .43,.67,.14 && N@"ulcer" *Peptic ulcer*: number one
+@table w=.34 | And below | Who? | Think of
+Below. A young patient. A Meckel diverticulum. >> + *Young* | Meckel's diverticulum
+An adult. Haemorrhoids, a fissure, an inflamed colon. >> + *Adult* | haemorrhoids, fissure, IBD
+An old person. A polyp, a cancer, diverticula. >> + *Old* | polyp, cancer, diverticula
+@part 8
+Part eight. Close it.
+@list | By the camera
+By the camera, the doctor can inject, burn, or put a clip. >> y *Inject*, burn, clip | through the endoscope
+On a varix, he puts a small elastic band. >> y *Band* | for varices
+If you think of an ulcer, a drug against the acid. >> + *PPI* | against the acid
+And the surgeon? Only if all this fails. >> + *Surgery* | only if it fails
+@part 9
+Last part. At the exam.
 @quiz
 Red blood from the anus, and he is in shock. Only the lower tract? >> ? Red blood per anus + *shock*. Only lower?
 No. A massive upper bleeding can do it too. >> = No: a *massive upper* bleed too
-@recap
-Keep three things. Severity first, two big lines. >> +@"Severity" *Severity* first: 2 large IV lines
+@tf | True or false?
+Haematemesis is only fresh, red blood. >> ? *Haematemesis* = only fresh blood
+False. Red, or black. >> f False: red *or black*
+Haematochezia looks like coffee, in the vomit. >> ? *Haematochezia* = coffee-ground vomit
+False. It is red blood, from the anus. >> f False: *red*, from the *anus*
+Mallory Weiss is a rupture of all the oesophagus. >> ? *Mallory-Weiss* = full rupture of the oesophagus
+False. Only a tear of the mucosa. >> f False: a *mucosal* tear. Rupture = Boerhaave
+Cirrhosis, and he vomits blood. Think of varices. >> ? *Cirrhosis* + haematemesis = varices
+True. >> v True: *portal hypertension*
+@recap | Keep five things
+Keep five things. Severity first, two big lines. >> +@"Severity" *Severity* first: 2 large IV lines
 Treitz is the border. >> + Angle of *Treitz* = the border
 Black, usually from above. Red, usually from below. >> + *Melena*: upper. *Haematochezia*: lower
+A normal haemoglobin does not calm you. >> + Normal *Hb*: not reassuring
+Ulcer first. And the camera finds, and treats. >> + *Ulcer* first. Endoscopy finds and *treats*

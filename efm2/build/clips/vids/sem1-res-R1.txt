@@ -1,37 +1,136 @@
 !title: Cough, blood and breath
 !sub: Semiology 1 · Respiratory
 !ac: #b45309
+!parts: The cough | The questions | The causes | Sputum and vomica | Blood | Chest pain | Dyspnoea | At the exam
 @open ef/sum/img/res/res-r1a-sl1.png c=.12,.03,.92,.97
 A man coughs in front of you. Do you stop his cough? >> T Do you *stop* his cough?
 Careful. A cough is a defence. It throws the mucus out. >> T A cough is a *defence*
 So first, ask questions. >> T TITLE
+@part 1
+Part one. The cough.
+@fig ef/sum/img/res/res-r1a-sl1.png | A reflex, in four steps
+A deep breath in. The throat closes. The chest squeezes. And boom, the air goes out, with the mucus. >> F && N@"breath" 1. *Deep breath* in && N@"closes" 2. *Glottis* closes && N@"squeezes" 3. Chest *squeezes* && N@"boom" 4. It opens: *explosion*
+@vs Do you stop it? | Productive cough | Dry cough
+Something comes out? Respect it. It cleans the lung. >> L@"Something" something comes out && L@"Respect" *respect* it
+Nothing comes out? It only irritates. Treat it. >> R@"Nothing" nothing comes out && R@"Treat" *treat* it
+@fig ef/sum/img/res/res-r1a-sl2.png | The moving carpet
+The bronchi have a moving carpet. Small hairs push the mucus up, to the throat. >> F && N@"hairs" *Cilia* push the mucus up
+In a smoker, the carpet is slow. The mucus stays. >> N@"smoker" *Smoker*: the carpet is slow
+@list | A strong cough can break things
+And a very strong cough can break things. An air pocket in the lung bursts. Pneumothorax. >> x *Pneumothorax* | a bulla bursts
+A rib breaks. >> x *Rib* fracture | sudden pain
+A hernia, some urine, vomiting, no sleep. >> x *Hernia*, urine, vomiting | high pressure, insomnia
+@part 2
+Part two. The questions.
 @fig ef/sum/img/res/res-p4-3.png w | Question one: how long?
 Less than three weeks. Acute. Think, infection. >> F && O@"three" .125,.3,.12,.24
 More than eight weeks. Chronic. >> F && O@"eight" .82,.3,.16,.28
+Between the two, it is subacute. >> F && O@"Between" .47,.3,.2,.28
+@table w=.4 | When does he cough? | When? | Think of
+At night. The stomach acid, or asthma. >> + *Night* | GERD, asthma
+In the morning. The bronchi clean themselves. Chronic bronchitis, or dilated bronchi. >> + *Morning* | chronic bronchitis, bronchiectasis
+After a meal, with a sour taste. Acid. >> + *After a meal* | GERD
+Lying flat. Acid again, or the left heart. >> + *Lying flat* | GERD, left heart failure
+With cold, sport, laughter. Asthma. >> + *Cold, sport, laughter* | asthma
+A voice with two sounds. A nerve is pressed, the recurrent nerve. >> + *Two-tone* cough | recurrent nerve
+@part 3
+Part three. The causes.
+@big | Acute: first, an infection
+An acute cough? First, an infection. A cold, a bronchitis. >> T Acute = first, an *infection*
+But don't forget the pleura, an embolism, and the left heart. >> T Then pleura, *embolism*, left heart
 @list | Chronic cough: five suspects
 Smoker's lung, the chronic bronchitis. >> +@"Smoker" *Chronic bronchitis*, COPD
 Asthma, and acid from the stomach. These two wake you at night. >> +@"Asthma" *Asthma* | at night && +@"acid" *GERD* | at night
 The nose and throat. And a drug, the {ACE|ace} inhibitor. >> +@"nose" *ENT* && +@"drug" *ACE inhibitors*
+@list | Chronic bronchitis: learn it
+And learn this definition. A cough with sputum. >> + Cough with *sputum* | mostly in the morning
+Three months each year. >> + *3 months* | each year
+Two years, one after the other. >> + *2 years* | consecutive
+@part 4
+Part four. What comes out?
+@table w=.34 | Look at the sputum | Aspect | Think of
+Clear and sticky. Mucus. >> + *Mucous* | bronchitis
+Yellow or green. Pus. An infection. >> + *Purulent* | infection
+Small pearls. Asthma. >> + *Pearly* | asthma (Laennec)
+Pink foam. Water in the lungs. >> + *Pink froth* | pulmonary oedema
+And a very bad smell? Anaerobic germs. >> + *Foul* smell | anaerobic germs
+@big | How much?
+More than thirty millilitres a day is too much. More than one hundred, we call it bronchorrhea. >> T@"thirty" *> 30 mL/day* | excessive && T@"hundred" *> 100 mL/day* | bronchorrhea
 @fig ef/sum/img/res/res-p5-9.png w | A pocket empties in one go: vomica
 The colour gives you the cause. Clear like water, a hydatid cyst. >> F && O@"Clear" .125,.33,.115,.3
 Pus, an abscess of the lung. Pus with green bile, it comes from the liver. >> F && O@"Pus, an" .375,.33,.115,.3 && O@"green" .625,.33,.115,.3
 Chocolate, an amoebic abscess. >> F && O@"Chocolate" .875,.33,.115,.3
+@fig ef/sum/img/res/res-r1a-sl3.png | A real hydatid cyst
+This is a real one. Small clear balls, and white skins, like grapes. Hydatid cyst. >> F && O@"clear" .58,.35,.2,.3 && O@"white" .78,.75,.16,.2
+@part 5
+Part five. Blood.
 @vs Blood: coughed, or vomited? | Haemoptysis | Haematemesis
 From the lung. Bright red, with foam, during a cough. >> L@"Bright" *bright red*, frothy && L@"cough" with a *cough*
 From the stomach. Dark, without air, with food. >> R@"Dark" *dark*, no air && R@"food" with *food*
 And coughed blood is always an emergency. Even a little. >> L@"emergency" always an *emergency*
+@fig ef/sum/img/res/res-p8-12.png w | How much blood?
+Under fifty, it is low. Three hundred to five hundred, medium. More than five hundred, high. >> F
+But the professor says it. Any amount is an emergency. >> F
+@list | Where does it come from?
+Think of two diseases first. Cancer of the bronchi, and tuberculosis. >> x *Cancer*, *tuberculosis* | the first two
+Then dilated bronchi, a cyst, a pneumonia. >> + Lung | bronchiectasis, cyst, pneumonia
+A sick heart valve, or a pulmonary embolism. >> + Heart | valve, oedema, *embolism*
+And in fifteen percent, we find nothing. >> + *15 %* | no cause found
+@fig ef/pics/tb-lung.webp | An old tuberculosis
+Look. The left lung is small and white, with black holes. An old tuberculosis. >> F && O@"holes" .68,.32,.11 && N@"holes" *Cavities* && N@"small" *Small* white lung
+@part 6
+Part six. Chest pain.
 @fig ef/sum/img/res/res-p8-13.png | Chest pain: first, the killers
 The lung itself does not hurt. The pleura and the wall do. >> F && N@"pleura" The *pleura* and the wall hurt
 Pressing pain in the middle, to the arms and the jaw. The heart. >> F && O@"middle" .46,.42,.1,.14 && N@"heart" Pressing, to the jaw: *heart*
 One sudden stab on the side. Pneumothorax. >> F && O@"stab" .6,.58,.07,.07 && N@"Pneumothorax" Sudden stab: *pneumothorax*
 Better when he leans forward. Pericarditis. >> F && N@"Pericarditis" Better leaning forward: *pericarditis*
+@list | Three more killers
+Three more killers. A clot in the lung, after a long time in bed. >> x *Pulmonary embolism* | bed rest, surgery, phlebitis
+A pain that tears, to the back. The aorta opens. >> x *Aortic dissection* | intense, to the back
+A pain after vomiting. The oesophagus is broken. >> x *Oesophageal rupture* | after vomiting
+@list | And also
+Pleurisy. The pain blocks the breath in. >> + *Pleurisy* | worse when he breathes in
+Pain in the right shoulder? Look at the gallbladder. >> + *Gallstones* | right shoulder
+And the stress? You say it only at the end, when you found nothing else. >> + *Psychogenic* | only after all the others
+@part 7
+Part seven. Dyspnoea.
 @fig ef/sum/img/res/res-r1b-sl2.png | Dyspnoea: breathing you can feel
 Normally you don't feel your breath. About sixteen times a minute. >> F && N@"sixteen" Normal: *16*/min
 Hard to breathe in, the block is high. Hard to breathe out, it is low, like asthma. >> F && N@"high" Hard *in* → high && N@"low" Hard *out* → low (asthma)
+@list num | Four steps can break
+Four steps can break. The air does not come in. >> + *Ventilation* | airway, pleura, chest wall
+The gas does not cross. >> + *Exchange* | fibrosis, oedema
+The blood does not carry it. >> + *Transport* | anaemia
+The tissue cannot use it. >> + *Tissue* | acidosis
+@table w=.34 | The words | Word | Meaning
+Now the words. Fast, polypnoea. Slow, bradypnoea. Nothing, apnoea. >> +@"Fast" *Polypnoea* | fast && +@"Slow" *Bradypnoea* | slow && +@"Nothing" *Apnoea* | no breath
+Orthopnoea. He cannot lie flat. The heart. >> + *Orthopnoea* | lying flat: heart
+Platypnoea is the opposite. It is worse when he sits up. >> + *Platypnoea* | sitting up
+@list | How bad is it? The mMRC scale
+How bad is it? Zero. Only with strong exercise. >> + Grade *0* | strong exercise only
+One. When he hurries. >> + Grade *1* | hurrying, small hill
+Two. He walks slower than his friends. >> + Grade *2* | slower than his age
+Three. He stops after one hundred metres. >> + Grade *3* | stops after ~ 90 m
+Four. He cannot leave the house. >> + Grade *4* | too breathless to leave the house
+@part 8
+Last part. At the exam.
+@vs How old is he? | A teenager | Over 40
+A teenager. Asthma, or cystic fibrosis. Not {COPD|C O P D}. >> L@"Asthma" *asthma* && L@"cystic" *cystic fibrosis* && L@"Not" not COPD, not cancer
+Over forty. {COPD|C O P D}, fibrosis, asthma from work, cancer. >> R@"C O P D" *COPD* && R@"fibrosis" pulmonary *fibrosis* && R@"asthma" occupational asthma && R@"cancer" lung *cancer*
 @quiz
 A cough for exactly eight weeks. Is it chronic? >> ? Cough for *8 weeks*. Chronic?
 No. Chronic is more than eight weeks. >> = No: chronic is *more than* 8 weeks
-@recap
-Keep three things. Acute, under three weeks. Chronic, over eight. >> +@"Acute" Acute *< 3 weeks*, chronic *> 8*
-Blood with a cough, red and frothy. Always urgent. >> + Haemoptysis: red, frothy, *urgent*
+@tf | True or false?
+A little blood, once, can wait. >> ? A little coughed *blood* can wait
+False. Always an emergency. >> f False: always an *emergency*
+Fifteen breaths a minute is a severe dyspnoea. >> ? *15* breaths/min = severe dyspnoea
+False. It is normal. >> f False: *normal* (12–20)
+Asthma, {COPD|C O P D}, fibrosis, oedema. All four give dyspnoea. >> ? Asthma, COPD, fibrosis, oedema: *all* give dyspnoea
+True. Four times at the exam. >> v True: asked *4 times*
+@recap | Keep five things
+Keep five things. Acute, under three weeks. Chronic, over eight. >> +@"Acute" Acute *< 3 weeks*, chronic *> 8*
 Clear, hydatid. Chocolate, amoebic. >> + Vomica: clear = *hydatid*, chocolate = *amoebic*
+Blood with a cough, red and frothy. Always urgent. >> + Haemoptysis: red, frothy, *urgent*
+Sudden stab, pneumothorax. Leaning forward, pericarditis. >> + Stab = *pneumothorax*. Leaning forward = *pericarditis*
+Hard in, high. Hard out, low. >> + Hard *in* → high. Hard *out* → low
