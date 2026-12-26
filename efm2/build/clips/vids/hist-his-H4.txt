@@ -1,39 +1,120 @@
 !title: Pharmacology: remedy, or poison?
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: Remedy, or poison? | Three old logics | Plants and metals | Sort, and purify | The magic bullets | The good trial | When it goes wrong | At the exam
 @open img/h/theriac.png c=0,0,1,1
 A beautiful jar. Inside, a mix of many, many things. >> T A mix of *many* things
 They took it against poison. For centuries! >> T Against *poison*
 Did it work? Nobody checked. >> T TITLE
+@part 1
+Part one. Remedy, or poison?
 @big | One word, two meanings
 Pharmakon. In Greek, it means remedy. And also poison! >> T@"remedy" Pharmakon = *remedy* && T@"poison" Pharmakon = *remedy* and *poison*
+@list | How did they find the first drugs?
+By chance. By mistake. >> + *Chance* | an accident, trial and error
+They look at plants, and at stones. >> + *Plants*, minerals | nature is the pharmacy
+And they add a prayer, or an amulet. >> + *Prayer*, amulet | religion and medicine together
 @fig img/h/lourdes.png | It feels better. Is it proof?
 They believe. They hope. And some feel better. >> F && N@"better" The *placebo* effect
 It is sincere. But it is not proof that the treatment works. >> F && N@"proof" Feeling better ≠ *proof*
+@part 2
+Part two. Three old logics.
 @vs Two old rules | Like cures like | The opposite
 Like cures like. That is homeopathy. Hahnemann. >> L@"homeopathy" *homeopathy*, Hahnemann
 So diluted, that nothing is left. No better than placebo. >> L@"nothing" no better than *placebo*
 The other rule. Use the opposite. You are hot? I cool you. >> R@"opposite" *contraria* contrariis && R@"cool" fever → *cool*
+@table w=.34 | Say it in Latin | Latin | In simple words
+Similia similibus. Like cures like. >> + *Similia* similibus | like cures like
+Contraria contrariis. Use the opposite. >> + *Contraria* contrariis | use the opposite
+@stage | The third logic: the antidote for everything
+King Mithridates is afraid of poison. >> I k:face;beard=1;m=sad 16,42,1.5 | *Mithridates* VI
+So he makes a mix. Then others make a bigger mix. Theriac. >> I j:dots;c=#8a4b14 50,42,1.6 | *theriac*: plants, animals && A k j
+They say, it cures everything. For centuries. >> I s:scroll 84,42,1.5 | "cures *everything*" && A j s
+@big | Think of a phone
+Everybody in my family had this phone. So it is the best! No. You must test it, next to another one. >> T@"test" Old and *popular* ≠ effective
+@part 3
+Part three. Plants, and metals.
+@list | Greece and Rome
+Find the balance again. Food, bath, exercise. >> + *Balance* | diet, baths, bloodletting
+Galen puts the medicines in order. They still say, Galenical. >> + *Galen* | Galenical preparations
 @big | Two rules that stay
 Nature heals. And, first, do no harm. >> T@"Nature" *Nature* heals && T@"harm" First, *do no harm*
-@fig img/h/lind.png | A trial, on a ship
-Sick sailors. Scurvy. James Lind compares the treatments. >> F && N@"Lind" *James Lind*, scurvy
-The trial is in {1747|seventeen forty seven}. The book, in {1753|seventeen fifty three}. >> F && N@"trial" Trial *1747* && N@"book" Published *1753*
+@list | Then, the alchemists
+They heat, they distil, they extract. >> + *Heat*, distil, extract | from the 15th century
+They use metals. Copper, sulfur, antimony. >> + *Metals* | copper, sulfur, antimony
+Mercury, for syphilis. It was very toxic! >> x *Mercury* for syphilis | very toxic
+@fig img/h/apoth.png | Who prepares it?
+The apothecary. The grandfather of the pharmacist. >> F && N@"apothecary" *Apothecary* → pharmacist
+And at home, women knew the plants, and they passed it on. >> F && N@"women" *women* passed on the knowledge
+@part 4
+Part four. Sort, and purify.
+@list | Four ways to sort the drugs
+What it looks like. A liquid, a powder. >> + *Physical* | liquid, powder, oil
+What it does. It makes you vomit, or sleep. >> + *Effect* | laxative, emetic, narcotic
+What it is for. The pain, the fever. >> + *Purpose* | pain, fever
+And is it dangerous? >> + *Toxicity* | poison, antidote
+@stage | From a soup to one molecule
+Before, a soup of thirty things. Which one works? Nobody knows. >> I a:dots 20,42,1.7 | a *mixture*
+Then they take one substance, pure. >> I b:drop;c=#3a9dcb 50,40,1.4 | one *pure* substance && A a b
+Now you can choose the dose. >> I c:syringe 82,42,1.5 | the right *dose* && A b c
+@part 5
+Part five. The magic bullets.
 @list | Magic bullets
 Ehrlich has a dream. Hit the disease, and spare the body. >> +@"dream" *Ehrlich* | the magic bullet
 Fleming. Penicillin. {1928|Nineteen twenty eight}. >> +@"Fleming" *Fleming* | penicillin, 1928
 Banting and Best. Insulin. {1921|Nineteen twenty one}. >> +@"Banting" *Banting and Best* | insulin, 1921
+@fig img/h/lind.png | One more: a vitamin
+Scurvy. Tired, the gums bleed, the wounds stay open. >> F && N@"gums" *Scurvy*: bleeding gums
+Oranges, and lemons! It works. Vitamin {C|C}. >> F && N@"Oranges" oranges and *lemons* = vitamin C
+@flow | The team of insulin
+Banting and Best, {1921|nineteen twenty one}. In the lab of Macleod. >> + pancreas: *Banting, Best* | Macleod's lab, 1921
+Collip makes it pure. >> + filter: *Collip* | purifies it
+The first patient, in January {1922|nineteen twenty two}. >> + syringe: First *patient* | January 1922
+@part 6
+Part six. The good trial.
+Sick sailors. Scurvy. James Lind compares the treatments. >> F && N@"Lind" *James Lind*, scurvy
+The trial is in {1747|seventeen forty seven}. The book, in {1753|seventeen fifty three}. >> F && N@"trial" Trial *1747* && N@"book" Published *1753*
+@list | A good trial
+Compare. Have a control group. Count, with statistics. >> +@"Compare" *Comparison* && +@"control" *Control* group && +@"statistics" *Statistics*
+Choose by chance. And hide who gets what. >> +@"chance" *Randomisation* && +@"hide" *Blinding* | and standardisation
+@stage | Why chance? Why blind?
+You choose who gets the drug? You will give it to the strongest ones. So, use chance. >> I a:person;c=#0f766e 20,42,1.5 | *chance* chooses && I b:person;c=#b4531a 38,42,1.5
+And if he knows he has the drug, he feels better. So, hide it. >> I p:pill 66,42,1.5 | real? false? *blind* && I q:q 84,42,1.3
+@big | One sentence for the six
+Careful Controls Stop Random Blind Surprises. >> T *C*omparison, *C*ontrol, *S*tatistics, *R*andom, *B*lind, *S*tandard
+@list | And the patient must say yes
+Nuremberg, {1947|nineteen forty seven}. >> y *Nuremberg*, 1947 | voluntary consent
+Helsinki, {1964|nineteen sixty four}. >> y *Helsinki*, 1964 | informed consent, ethics committee
+@part 7
+Part seven. When it goes wrong.
 @big | The drug that hurt babies
 Thalidomide. It was for the nausea of pregnancy. >> T@"nausea" *Thalidomide* | for morning sickness
 Ten thousand babies were born with very short arms or legs. >> T@"babies" About *10,000* babies | phocomelia
 In America, one woman said no. Frances Kelsey. >> T@"Frances" *Frances Kelsey* said no | FDA, 1960
-@list | A good trial
-Compare. Have a control group. Count, with statistics. >> +@"Compare" *Comparison* && +@"control" *Control* group && +@"statistics" *Statistics*
-Choose by chance. And hide who gets what. >> +@"chance" *Randomisation* && +@"hide" *Blinding* | and standardisation
+@list | So, the world changes the rules
+Before you sell it, prove it. It is safe, and it works. >> y *Before* | prove safety and efficacy
+After you sell it, keep watching. Pharmacovigilance. >> y *After* | pharmacovigilance
+@list | And today, three problems
+Bacteria learn to resist. >> x *Resistance* | to the drugs
+You catch an infection, in the hospital. >> x *Nosocomial* infection | caught in the hospital
+And side effects. >> x *Side effects* | adverse reactions
+@part 8
+Last part. At the exam.
 @quiz
 Who purified insulin? Fleming, or Collip? >> ? Who *purified* insulin?
 Collip. Fleming is penicillin. >> = *Collip*. Fleming = penicillin
-@recap
-Keep three things. Pharmakon, remedy and poison. >> +@"remedy" *Pharmakon* = remedy + poison
-Lind, a trial. {1747|Seventeen forty seven}. >> + *Lind* = scurvy, 1747
+@tf | True or false?
+Lind did his trial in {1753|seventeen fifty three}. >> ? *Lind*: trial in 1753
+False. Forty seven. The book, fifty three. >> f False: trial *1747*, book 1753
+Homeopathy is, use the opposite. >> ? Homeopathy = use the *opposite*
+False. Like cures like. >> f False: *like* cures like
+Frances Kelsey said yes to thalidomide. >> ? *Kelsey* accepted thalidomide
+False. She refused. In {1960|nineteen sixty}. >> f False: she *refused*, 1960
+Ehrlich had the idea of the magic bullet. >> ? *Ehrlich* = the magic bullet
+True. >> v True: hit the *cause*, spare the body
+@recap | Keep five things
+Keep five things. Pharmakon, remedy and poison. >> +@"remedy" *Pharmakon* = remedy + poison
+Hahnemann, like cures like. >> + *Hahnemann* = similia, homeopathy
+Lind, scurvy. Fleming, penicillin. >> + *Lind* 1747, *Fleming* 1928
+Banting and Best. Collip purifies. >> + *Banting, Best* 1921, *Collip* purifies
 Thalidomide. So now, we watch every drug. >> + *Thalidomide* = pharmacovigilance

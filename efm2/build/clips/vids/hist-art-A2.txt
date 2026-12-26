@@ -1,38 +1,106 @@
 !title: The art of storytelling
 !sub: Art and Medicine
 !ac: #9d174d
+!parts: A broken story | Listen, understand, respond | The surgeon | Six sentences | Denial | Behind the words | Write it down | At the exam
 @open img/h/artcare.png c=.3,.1,.95,1
 Bed twelve, the lung cancer. >> T "Bed 12, the *lung cancer*"
 No. In bed twelve, there is a man. And his whole life has stopped. >> T No. In bed 12, a *man*
 What is his story? >> T TITLE
+@part 1
+Part one. A broken story.
 @big | Every case is a story
 Behind each illness, a life is broken. The job, the family, the plans. >> T@"broken" A *disrupted* life | habits, plans, identity
+@stage | Yesterday, he had a plan
+Yesterday. A job. A house. A trip next summer. >> I h:house 16,42,1.4 | family, *plans* && I c:car 40,42,1.3 | work
+Then one word from the doctor. Everything stops. >> I x:bolt;c=#d23b3b 62,42,1.4 | the *diagnosis*
+And now? Who am I? >> I f:face;m=sad 86,42,1.5 | *who* am I now?
+@big | The song, and the paper
+The words of a song, on a paper. Or the singer, with his voice that breaks. It is not the same! So, listen to the singer. >> T@"singer" *Symptoms* = the paper. *Story* = the singer
+@part 2
+Part two. Listen, understand, respond.
 @list | Narrative medicine: Rita Charon
 Listen. Do not cut him, after ten seconds. >> +@"Listen" *Listen* | do not interrupt
 Understand. What does he feel? What is important for him? >> +@"Understand" *Understand* | emotions, values
 Respond. Adapt the care to this person. >> +@"Respond" *Respond* | adapt the care
 @big | The trap
 It does not replace the science. You need the scan, and the story. >> T@"scan" The *scan* and the *story* | ✗ NOT a replacement
+@stage | Doctor A, doctor B
+He says, my chest hurts. Since my wife died. >> I p:bed;a=1 50,42,1.7 | "…since my *wife* died"
+Doctor A writes, chest pain. >> I a:doctor 16,42,1.4 | A: *chest pain* && A p a
+Doctor B asks, tell me about her. >> I b:doctor 84,42,1.4 | B: "*tell* me about her" && A p b
+@big | A sentence of the course
+To heal, we need to be heard. >> T@"heard" To *heal*, we need to be *heard*
+@part 3
+Part three. The surgeon.
 @list | A doctor becomes the patient
 Paul Kalanithi. A brain surgeon. He is young. And he looks at a scan. >> +@"surgeon" *Paul Kalanithi* | neurosurgeon
 It is his own scan. Lung cancer. >> +@"own" His *own scan* | lung cancer
 Yesterday, the white coat. Today, the gown of the patient. >> +@"gown" *Coat* → *gown* | the power changes
 He writes a book. When Breath Becomes Air. >> +@"Breath" *When Breath Becomes Air*
+@part 4
+Part four. Six sentences.
+@stage | One. It was my own
+But this scan was different. It was my own. >> I d:doctor 24,42,1.6 | the *doctor* && I l:lungs;red=1 74,42,1.7 | "it was *my own*" && A d l
+The wall between doctor and patient is thin. One day, it can be you. >> t@"thin" 50,88,36 the wall is *fragile*
+@stage | Two. The coat, and the gown
+Why was I so strong in my coat? And so weak in the gown? >> I a:doctor 24,42,1.6 | *authoritative* && I b:person;c=#a9c4d8 74,42,1.6 | *meek* && A a b
+The clothes give power. So give some power back to your patient. >> t@"power" 50,86,36 give back his *power*, his dignity
+@stage | Three. She was googling it
+In the mirror, he sees the other doctor. She looks at her phone. She does not know! >> I d:doctor 24,42,1.6 && I p:phone 48,42,1.4 | *googling* it && A d p
+Is it bad? No. Say it. I am not sure, I will check. >> t@"sure" 78,42,36 "I will *check*" && t@"check" 50,86,36 *honesty*, no pose
+@list | Four, five, and six
+Maybe I was just afraid for nothing. That is denial. >> + "…*freaking* myself out" | denial, a refuge
+We held each other, tightly. >> + "We *held* each other" | presence is care
+And the future I imagined, evaporated. >> + The future "*evaporated*" | he mourns his plans
+@part 5
+Part five. Denial.
 @big | Do not judge denial
 He says, it is nothing. Is he stupid? No. >> T@"nothing" "It is *nothing*"
 Sometimes, denial protects. It is a refuge, for a time. >> T@"refuge" Denial = a *refuge* | for a time
+@vs What do you do? | no: Not this | ok: But this
+Don't break the door. You are sick, you must accept! >> L@"break" *force* the truth && L@"accept" "you *must* accept"
+Respect it. And leave the door open. I am here, if you have questions. >> R@"Respect" *respect* it && R@"open" leave the *door open*
+@part 6
+Part six. Behind the words.
 @list | Listen beyond the words
 The voice. The silence. >> +@"voice" *Voice* | tone, pace && +@"silence" *Silence*
 And the images. I feel trapped in my body. >> +@"trapped" *Metaphor* | "trapped in my body"
+@list | And also
+What does he feel? Fear, shame, hope? >> + *Emotions* | fear, anger, shame, hope
+And what does he want most? To see his daughter's wedding. >> + *Priorities* | what really matters
+He says, I have become a burden. Do you hear it? >> + "I am a *burden*" | listen to the image
 @big | One question opens everything
 Can you tell me how this illness has changed your life? >> T@"changed" How has this illness *changed your life*?
+@big | A second question
+And also, this one. What is the most difficult thing for you, now? >> T@"difficult" What is the most *difficult* thing for you, now?
+@part 7
+Part seven. Write it down.
 @big | Then, write
 What happened? What did I feel? What could I do differently? >> T@"differently" What could I do *differently*? | reflective writing
 It is not a medical report. It is for you, to learn. >> T@"report" ✗ NOT a *report* | it is to learn
+@list num | Six questions to write
+What happened? What did I feel? >> + What *happened*? What did I *feel*? | the facts, then me
+What surprised me? >> + What *surprised* me? | or moved me
+What did I understand about him? >> + What did I understand of *him*? | the patient
+What did I learn about me? >> + What did I learn about *me*? | myself
+And next time? >> + What will I do *differently*? | next time
+@part 8
+Last part. At the exam.
 @quiz
 Kalanithi. Which cancer? The brain, or the lung? >> ? Kalanithi: *brain* cancer, or *lung*?
 The lung. The brain was his job. >> = *Lung*. The brain was his job
-@recap
-Keep three things. Listen, understand, respond. >> +@"Listen" *Listen, understand, respond*: Charon
+@tf | True or false?
+Narrative medicine replaces the scan. >> ? Narrative medicine *replaces* the data
+False. The scan, and the story. >> f False: *complementary*
+Denial is always ignorance. >> ? *Denial* = ignorance
+False. It can be a refuge. >> f False: it can be a *refuge*
+Reflective writing is a medical report. >> ? Reflective writing = a *report*
+False. It is to learn. >> f False: to *learn* from an experience
+Rita Charon. Narrative medicine. >> ? *Rita Charon* = narrative medicine
+True. >> v True: *listen*, understand, respond
+@recap | Keep five things
+Keep five things. Listen, understand, respond. >> +@"Listen" *Listen, understand, respond*: Charon
 Kalanithi, from the coat to the gown. >> + *Kalanithi*: lung cancer, coat → gown
 Denial can protect. >> + *Denial* can protect
+Voice, metaphors, silences. >> + *Voice, metaphors, silences*, emotions, priorities
+And write, to do better next time. >> + *Reflective* writing ≠ report

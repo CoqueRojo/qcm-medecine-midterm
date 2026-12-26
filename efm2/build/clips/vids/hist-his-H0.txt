@@ -1,33 +1,111 @@
 !title: Why study the history of medicine?
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: Same questions | Three mirrors | Will they laugh at us? | What is progress? | Five lessons | At the exam
 @open img/h/cover.png c=0,0,1,1
 A healer of old Egypt, and a doctor of today, sit together. >> T An old healer, a *new doctor*
 They disagree on almost everything. >> T They disagree on *everything*
 But they have the same patient. So, who will laugh at whom? >> T TITLE
+@part 1
+Part one. The same questions.
 @vs The big paradox | The same | What changes
 Pain, fear, and the wish to heal. That never changes. >> L@"Pain" *pain*, fear, uncertainty && L@"heal" the wish to *heal*
 But the explanation changes. And the method too. >> R@"explanation" the *explanation* && R@"method" the *method*
+@stage | Two healers, one patient
+In the middle, a patient. He is in pain. >> I p:bed;a=1 50,60,1.7 | *pain*, fear, hope
+The old healer speaks of the soul. >> I o:face;m=o;old=1;beard=1 16,32,1.4 | the *soul*, remedies && A o p
+The new doctor speaks of cells. >> I n:doctor 84,32,1.4 | *cells*, tests && A n p
+@list | They fight about everything
+What causes disease? >> + *Causes* | of the disease
+Do we need anatomy? And bloodletting, does it work? >> + *Anatomy*, bloodletting | is it useful?
+Which remedies, which tools? >> + *Remedies*, tools | which ones?
+@big | A paradox
+So the questions stay. The answers change. >> T@"answers" Questions *persist*, answers *change*
+@list | Who writes the answer?
+Science, of course. But not only science. >> + *Science* | but not alone
+Religion, philosophy, and culture. >> + *Religion*, philosophy, culture | how people think
+Money, power, and the organisation of the society. >> + *Money*, power, society | who can pay, who decides
+@part 2
+Part two. Three mirrors.
 @list | Three ways to see the body
 One. Balance. You are healthy when everything is in harmony. >> +@"Balance" *Balance* | the four humours
 Two. Faith. Illness is a test, or a punishment. >> +@"Faith" *Faith* | a test, a punishment
 Three. Evidence. We open, we measure, we take pictures. >> +@"Evidence" *Evidence* | dissection, microscope, imaging
+@table w=.3 | One fever, three explanations | Mirror | What is this fever?
+Balance says, something inside is too much. >> + *Balance* | the elements of the body are disturbed
+Faith says, it has a meaning. >> + *Faith* | a test, a punishment, a meaning
+Evidence says, let me look. >> + *Evidence* | I observe, I test, I measure
+@list | Faith did good things too
+Think of the religious houses. They gave a bed, food, and help. >> + *Care* | organised help
+And a shelter for the poor. >> + *Shelter* | a place to stay
 @big | The trap
 They are not three steps, one after the other. They lived side by side. >> T@"steps" ✗ NOT three *steps* | they lived *side by side*
+@big | A rule for you
+What looks evident today can look wrong tomorrow. >> T@"wrong" *Evident* today, maybe *wrong* tomorrow
+@part 3
+Part three. Will they laugh at us?
+@stage | An old map
+Take a map of a city, very old. It was the best map of its time. People used it, every day. >> I m:scroll 24,42,1.8 | the *best* map of its time
+Today, some streets are wrong. Our map is better. >> I p:phone 72,42,1.6 | *our* map: better && A m p
+But one day, someone will smile at our map too. >> t@"smile" 50,86,36 one day, they will *smile* at it
 @fig img/h/urine.png | Will the future laugh at us?
 Some old treatments look crazy. But the best schools taught them. >> F && N@"schools" Taught in school ≠ *correct*
 So, which of our ideas will look crazy tomorrow? >> F && N@"tomorrow" Our knowledge stays *open to revision*
+@list num | Why did they make mistakes?
+One. The theory was wrong. >> + Wrong *theory*
+Two. They had nothing better. >> + *No better* option
+Three. A great man said it, so nobody checked. >> + *Authority* | tradition, not evidence
+@vs So, what do we do? | no: Not this | ok: But this
+Do not throw away modern medicine. And do not say, all opinions are equal. >> L@"throw" *reject* modern medicine && L@"equal" "all opinions are *equal*"
+Ask questions. Look at the evidence. Say, I don't know. >> R@"questions" *question* && R@"evidence" check the *evidence* && R@"know" admit *uncertainty*
+@part 4
+Part four. What is progress?
+@list | Medicine also did harm
+Some treatments were used too early. Nobody knew the risk. >> x Used *too early* | the risk was not known
+Some people were used in experiments. Or forgotten by research. >> x *Experiments* | unethical, or people excluded
+Some patients were judged. >> x *Stigma* | patients judged
 @list | Four kinds of progress
 Scientific. Therapeutic. >> +@"Scientific" *Scientific* && +@"Therapeutic" *Therapeutic*
 Ethical. And social. >> +@"Ethical" *Ethical* && +@"social" *Social*
 They do not walk at the same speed. A rich machine, but not for everyone. >> +@"speed" ✗ NOT the same speed | a new machine, *unequal access*
-@list | Five lessons: History Can Change Every Practice
+@table w=.3 | Four questions to ask | Progress | The question
+Do we understand better? >> + *Scientific* | do we *understand* better?
+Do we treat better? >> + *Therapeutic* | do we *treat* better?
+Do we respect the patient more? >> + *Ethical* | do we *respect* better?
+And does it reach the people who need it? >> + *Social* | does it *reach* everyone?
+@big | An example
+A machine gives him six more months. But six months of suffering. Is it progress? >> T@"progress" Longer life ≠ always *better* life
+@part 5
+Part five. Five lessons.
+@list | H, C, C, E, P
+Learn this. History Can Change Every Practice. >> F
 H, humility. C, critical thinking. >> +@"humility" *H*umility && +@"critical" *C*ritical thinking
 C again, context. E, ethics. P, perspective. >> +@"context" *C*ontext && +@"ethics" *E*thics && +@"perspective" *P*erspective
+@stage | Humility, on a balance
+Humility is a balance. On one side, enough confidence to act. >> I b:balance 50,44,2.2 && t@"confidence" 18,80,36 *confident* enough to act
+On the other side, enough doubt to change your mind. >> t@"doubt" 80,80,36 *humble* enough to change
+@list | The other four
+Critical. It is old? It does not prove it works. It is new? It does not prove it either. >> + *Critical* | old or new proves nothing
+Context. The patient has a family, money problems, beliefs. >> + *Context* | family, money, beliefs
+Ethics. Because of the abuses, we now ask for consent. >> + *Ethics* | consent, dignity
+Perspective. Freedom, or public health? This debate is very old. >> + *Perspective* | old debates, still open
+@part 6
+Last part. At the exam.
 @quiz
 Does history teach us to reject modern medicine? >> ? Does history say: *reject* modern medicine?
 No. It teaches us to stay humble. And not every opinion is equal. >> = No. It teaches *humility*
-@recap
-Keep three things. Same questions, new answers. >> +@"Same" *Same questions*, new answers
-Balance, faith, evidence. Side by side. >> + *Balance, faith, evidence*: together
-Humility. It is the first lesson. >> + *Humility* first
+@tf | True or false?
+The three mirrors are three stages, one after the other. >> ? Balance, faith, evidence: three *stages*
+False. They lived together. >> f False: they *coexisted*
+If the best schools teach it, it is correct. >> ? Taught in the best schools, so *correct*
+False. Not necessarily. >> f False: not *necessarily*
+We study history to learn dates by heart. >> ? The goal: *dates* and names
+False. We want to understand how medicine became what it is. >> f False: to *understand* how medicine changed
+A new technology is always a human progress. >> ? New technology = always *human* progress
+False. Think of the four questions. >> f False: ethical and social *too*
+@recap | Keep five things
+Keep five things. Same questions, new answers. >> +@"Same" *Same questions*, new answers
+Balance, faith, evidence, together. >> + *Balance, faith, evidence*: together
+Humility, not rejection. >> + *Humility*, not rejection
+Four kinds of progress. >> + Progress: *scientific, therapeutic, ethical, social*
+And five lessons. History Can Change Every Practice. >> + *H-C-C-E-P* = five lessons

@@ -1,10 +1,13 @@
 !title: Epidemics: when fear spreads too
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: Always the same film | The plague | Syphilis | Tuberculosis | Leprosy | Cholera | Smallpox | 1918, AIDS, COVID | Morocco, 1959 | At the exam
 @open img/h/plague.png c=0,0,1,.75
 A long beak, and a big black coat. >> T A long *beak*
 It is not a bird. It is a doctor! >> T A *doctor*!
 What was he so afraid of? >> T TITLE
+@part 1
+Part one. Always the same film.
 @big | Two words
 More cases than expected. An epidemic. >> T@"epidemic" *Epidemic* | more cases than expected
 In many countries. A pandemic. >> T@"pandemic" *Pandemic* | many countries, continents
@@ -12,33 +15,114 @@ In many countries. A pandemic. >> T@"pandemic" *Pandemic* | many countries, cont
 First, denial. No, it is nothing. >> +@"denial" *Denial*
 Then panic. Then, whose fault is it? >> +@"panic" *Panic* && +@"fault" *Explanations* | who is guilty?
 Then control. And slowly, normal life. >> +@"control" *Control* && +@"normal" *Normal life* | ✗ NOT always in this order
+@stage | Think of a fire in a city
+Somebody smells smoke. Bah, it is nothing. >> I a:fire 16,42,1.4 | "it is *nothing*"
+Then they run. Then they ask, who did it? The neighbour! >> I b:person 40,42,1.4 | *run*, then accuse && A a b
+Then the firemen come. >> I c:shield 64,42,1.4 | *control* && A b c
+And they build again, with new rules. >> I d:house 88,42,1.3 | *new* rules && A c d
+@part 2
+Part two. The plague.
 @big | The Black Death
 {1347|Thirteen forty seven}. In many places, one person in three dies. >> T@"three" *1347* | about 30 %, or more
 Rats, fleas, and a germ. Yersinia pestis. >> T@"Yersinia" *Yersinia pestis* | rats, fleas
-@fig img/h/leper.png | Leprosy: the bell
-Why does this person carry a bell? To say, go away, I am sick. >> F && O@"bell" .25,.8,.18,.17 && N@"away" *Leprosy* = exclusion
-But leprosy is hard to catch! >> F && N@"hard" It is *hard* to catch
+@flow | How does it jump?
+A rat is sick. >> + bacteria: *Rat* | Yersinia pestis
+A flea bites the rat. >> + worm: *Flea* | it bites
+Then it bites you. >> + person: *You* | infected
+Big, painful nodes. Buboes. >> + face;m=pain: *Buboes* | big nodes, and fever
+@vs What they said, what they did | They said | They did
+It is the air! It is the planets! It is the foreigners! >> L@"air" bad *air*, planets && L@"foreigners" *foreigners*, God's punishment
+They kept the ships far away. Quarantine! >> R@"Quarantine" *quarantine* && R@"Quarantine" pesthouses, plague doctors
+@part 3
+Part three. Syphilis.
+@list | A disease with a bad name
+{1490s|The fourteen nineties}. In the armies of Europe. >> + *1490s* | armies in Europe
+Everybody gives it the name of the neighbour. The French Disease. >> + "The *French* Disease" | always the other one
+They judge the sick. >> x *Shame* | moral stigma
+They give mercury. Toxic! >> x *Mercury* | toxic
+Today, penicillin cures it. But it is not gone. >> y *Penicillin* | cured, not eradicated
+@part 4
+Part four. Tuberculosis.
+@big | The killer of its century
+Nineteenth century. Tuberculosis is the first killer of adults. They go to a sanatorium, to rest, and to eat. >> T@"first" *First* killer of adults | rest, food, fresh air
 @fig img/h/tbcurve.png w | Tuberculosis: look at the date
 Tuberculosis goes down, and down. >> F
 And the drugs come here. At the end! >> F && O@"here" .86,.82,.08,.1
 So what helped first? Better food, better houses, clean water. >> F
+@table w=.3 | Learn the dates | When | What
+Villemin says, you can catch it. >> + *1860s* | Villemin: it is transmissible
+Koch sees the germ. >> + *1882* | Koch: the bacillus
+The {BCG|B C G}. Calmette and Guérin. >> + *1921* | Calmette, Guérin: BCG
+Streptomycin. >> + *1944* | streptomycin
+A world emergency. >> + *1993* | WHO: global emergency
+@part 5
+Part five. Leprosy.
+@fig img/h/leper.png | Leprosy: the bell
+Why does this person carry a bell? To say, go away, I am sick. >> F && O@"bell" .25,.8,.18,.17 && N@"away" *Leprosy* = exclusion
+But leprosy is hard to catch! >> F && N@"hard" It is *hard* to catch
+@list | What does it do?
+It touches the skin, and the nerves. >> + *Skin* and nerves | Mycobacterium leprae
+You don't feel. So you hurt yourself. >> + No *sensation* | wounds, disability
+Today, several drugs together cure it. But the shame stays. >> y *Multidrug* therapy | but the stigma stays
+@part 6
+Part six. Cholera.
 @fig img/h/cholera.png | Cholera: air, or water?
 The same woman. Before, and after. Cholera takes all her water. >> F && N@"Cholera" *Cholera*: watery diarrhoea
 People say, it is the bad air. John Snow makes a map. All the dead are near one pump! >> F && N@"Snow" *John Snow*, 1854 && N@"pump" *Water*, not air
+@stage | The detective John Snow
+London. {1854|Eighteen fifty four}. He draws a map. He puts a point for each dead person. >> I m:scroll 18,42,1.6 | a *map* of the deaths
+All the points are near one pump. Broad Street. >> I p:drop;c=#3a9dcb 50,42,1.5 | *Broad Street* pump && A m p
+The water is dirty! That is epidemiology. >> I g:bacteria 82,42,1.4 | *dirty* water && A p g
+The germ? They see it only in {1884|eighteen eighty four}. >> t@"germ" 50,88,34 the germ: *Vibrio cholerae*, 1884
+@part 7
+Part seven. Smallpox.
 @list | Smallpox: the big victory
 {1796|Seventeen ninety six}. Jenner uses a disease of cows. The first vaccine. >> +@"Jenner" *Jenner*, 1796 | cowpox
 {1977|Nineteen seventy seven}. The last natural case. >> +@"last" Last case | *1977*
 {1980|Nineteen eighty}. It is gone, for ever. >> +@"gone" Eradicated | *1980*
+@flow | Jenner's idea
+Cowpox is a small disease, from the cows. And it protects you from smallpox! >> + hand: *Cowpox* | it protects
+He tries it on a boy. James Phipps. >> + person: *James Phipps* | the first one, 1796
+He publishes in {1798|seventeen ninety eight}. >> + book: *1798* | published
+@list | Nobody was safe
+A king of France dies of it. Louis the fifteenth. >> + *Louis XV* | 1774
+And it was a weapon. Blankets, given to the Indigenous people. >> x Fort *Pitt*, 1763 | contaminated blankets
+@part 8
+Part eight. {1918, AIDS, COVID|Nineteen eighteen, AIDS, and COVID}.
 @fig img/h/flu.png | The flu that was not Spanish
 {1918|Nineteen eighteen}. Up to fifty million dead. >> F && N@"fifty" 25 to *50 million* dead
 Spain was only honest. The countries at war said nothing. >> F && N@"honest" Spain just *reported* it
+@list | AIDS
+{1981|Nineteen eighty one}. Young men, with strange infections. >> + *1981*, USA | opportunistic infections
+First they called it a disease of gay men. {GRID|Grid}. It was wrong. >> x *GRID* | a name full of stigma
+Today there are drugs. But not for everyone. >> y *Antiretrovirals* | not eradicated, unequal access
+@vs COVID-19 | The old questions | The new tools
+My freedom, or your protection? >> L@"freedom" *freedom* or protection? && L@"protection" fear, false news
+Vaccines, very fast. And a doctor on your phone. >> R@"Vaccines" fast *vaccines* && R@"phone" *telemedicine*
+@part 9
+Part nine. Morocco, {1959|nineteen fifty nine}.
 @big | Morocco, 1959
 Suddenly, many people can not walk. First in Meknes. A virus? >> T@"Meknes" *Meknes*, 1959 | sudden paralysis
 No. The cooking oil was mixed with machine oil. A poison for the nerves. >> T@"poison" *TOCP* in the oil | ✗ NOT an infection
+@big | The lesson
+It looked like an infection. Whole families, suddenly. But it was a poison. So, always ask, what did they eat? >> T@"poison" Same *family*, same day ≠ always a *germ*
+@part 10
+Last part. At the exam.
 @quiz
 Was the Spanish flu born in Spain? >> ? *Spanish* flu: from Spain?
 Not necessarily. Spain only talked about it. >> = *Not necessarily*. Spain only reported it
-@recap
-Keep three things. Snow, the pump, the water. >> +@"Snow" *Snow* = pump, water, 1854
-Smallpox. The last case, then eradicated. >> + *Smallpox* = 1977, then 1980
+@tf | True or false?
+Leprosy is very easy to catch. >> ? *Leprosy*: very easy to catch
+False. You need a long and close contact. >> f False: *long*, close contact
+John Snow said, it is the bad air. >> ? *Snow*: cholera comes from bad air
+False. The water. >> f False: from the *water*
+{TB|T B} went down only because of antibiotics. >> ? TB fell only thanks to *antibiotics*
+False. First, food and houses. >> f False: first *food*, housing, sanitation
+Smallpox. The last natural case is in {1980|nineteen eighty}. >> ? Smallpox: last natural case in *1980*
+False. Seventy seven. Eighty, it is certified. >> f False: *1977*; 1980 = eradicated
+@recap | Keep five things
+Keep five things. Denial, panic, explanation, control. >> +@"Denial" *Denial, panic, explanations, control*, normal
+Plague, rats and fleas. >> + *Plague* = Yersinia pestis, quarantine
+Snow, the pump, the water. >> + *Snow* = pump, water, 1854
+Smallpox. Jenner. The last case, then eradicated. >> + *Smallpox* = Jenner 1796, gone 1980
 Morocco. The oil, not a germ. >> + *Morocco 1959* = toxic oil

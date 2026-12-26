@@ -1,12 +1,35 @@
 !title: The art of listening
 !sub: Art and Medicine
 !ac: #9d174d
+!parts: Hear, or listen? | Eight ways | Like music | One sentence, four voices | The film | Accept the doubt | At the exam
 @open img/h/artcare.png c=0,.35,.6,1
 Doctor, I don't know what to do! >> T "I don't know what to *do*!"
 One sentence. But is he angry, or tired? >> T *Angry*, or *tired*?
 The words do not say it. So what does? >> T TITLE
+@part 1
+Part one. Hear, or listen?
 @big | Hearing is not listening
 The ear hears the sound. You listen with your head, and your heart. >> T@"head" Listening = *head* + *heart* | cognitive and emotional
+@stage | The radio, and the concert
+On a bad radio, you get the words. Only the words. >> I r:phone 24,42,1.6 | *radio*: only the words
+At the concert, you hear everything. The breath, the note that shakes, the pause. >> I e:ear 74,42,1.7 | *concert*: everything
+Be the concert, for your patient. >> t@"Be" 50,88,38 be the *concert* hall
+@part 2
+Part two. Eight ways to listen.
+@list | First, four
+Hear the sound. >> + *Hear* | the sounds
+Understand the message. >> + *Understand* | the meaning
+Interpret. The tone, the silence, the situation. >> + *Interpret* | tone, silence, context
+Feel. Something is heavy here. >> + *Feel* | his emotion
+@list | Then, four more
+Be present. Put the phone away. >> + Be *present* | full attention
+Don't judge. Let him speak. >> + *Welcome* | without judgement
+Put yourself in his shoes. >> + In his *shoes* | his point of view
+And observe. Yes, you listen with your eyes too! >> + *Observe* | what he does not say
+@big | All together
+Not one after the other. All of them, at the same time. >> T@"same" The eight, at the *same time*
+@part 3
+Part three. Like music.
 @list | A patient is like music
 The notes are the words. >> +@"words" *Notes* = words
 The rhythm is the speed. The intensity is the volume. >> +@"speed" *Rhythm* = speed && +@"volume" *Intensity* = volume
@@ -14,23 +37,70 @@ The timbre is the tone of the voice. >> +@"tone" *Timbre* = tone, quality
 And the silences are the pauses. >> +@"pauses" *Silences* = pauses
 @big | Do not mix two of them
 Intensity, how strong. Timbre, which colour. >> T@"strong" *Intensity* = strong or weak && T@"colour" *Intensity* = strong or weak | *timbre* = the colour of the voice
+@list | One more. The nuances
+He starts strong. And he ends very, very soft. The emotion moves. >> + *Nuances* | the emotion changes, as he speaks
+@part 4
+Part four. One sentence, four voices.
+@stage | Look at the faces
+I don't know what to do! He is angry. >> I a:face;m=pain 14,42,1.4 | *angry*: "it is unfair"
+I don't know what to do. He is afraid. >> I b:face;m=o;sweat=1 38,42,1.4 | *trembling*: "help me"
+I don't know what to do. He is so tired. >> I c:face;m=sad 62,42,1.4 | *slow*: "I am tired"
+I don't know what to do. So, tell me! >> I d:face;m=talk 86,42,1.4 | *firm*: "I am ready"
 @list | One sentence, four voices
 He shouts it. He finds it unfair. >> +@"shouts" *Angry* | injustice
 His voice shakes. He needs you to calm him. >> +@"shakes" *Trembling* | anxiety
 It is slow, and weak. He can not go on. >> +@"slow" *Slow, weak* | exhaustion
 It is firm. He is ready. Tell me what to do! >> +@"firm" *Determined* | ready to act
+@list | And your answer changes
+Angry? Recognise it. This is hard, I understand. >> + *Angry* → recognise | frustration
+Afraid? Reassure. >> + *Anxious* → reassure | he needs it
+Tired? Support him. >> + *Exhausted* → support | discouraged
+Ready? Make a plan, together. >> + *Ready* → plan together | he engages
 @big | A clue, not a proof
 A flat voice does not mean no emotion. A loud voice is not always anger. >> T@"flat" *Flat* voice ≠ no emotion && T@"loud" *Loud* voice ≠ always anger
+@big | So, what do you do?
+You are not sure? Ask him! You look worried. Am I right? >> T@"Ask" Not sure? *Ask* him
+@part 5
+Part five. The film.
 @list | The cinema is a mirror
 You see the life of another. And you see yourself, too. >> +@"another" The *patient* | a life you never lived && +@"yourself" *Yourself* | your own reactions
 A look, a silence, a light, a sound. Each one gives an emotion. >> +@"look" *Look*, voice, silence, light, sound | ✗ no fixed meaning
+@table w=.36 | Six things that speak without words | In a film | It can say
+The eyes. He looks away. >> + *Gaze*, face | emotion, avoidance
+The body. He folds his arms. >> + *Posture* | closed, tired, open
+The voice. It can say the opposite of the words. >> + *Voice* | may contradict the words
+A silence. It can be very loud. >> + *Silence* | a strong emotion
+@table w=.36 | And two from the director | In a film | It can say
+The music. >> + *Music*, sounds | the atmosphere
+The light. A small man, in a big dark room. He is alone. >> + *Framing*, light | alone, fragile
+@big | A mirror
+You cry at the cinema. Why? The film speaks about him, and about you. >> T@"you" A film shows *him*, and *you*
+@part 6
+Part six. Accept the doubt.
 @big | Accept the doubt
 She smiles. And she is very sad. >> T@"sad" A *smile* can hide *sadness*
 Art does not teach you to guess. It teaches you to keep looking. >> T@"guess" ✗ NOT *guessing* | staying *attentive*
+@list | What you see, what he lives
+A smile. And inside, sadness. >> + He *smiles* | and he is sad
+A calm voice. And inside, fear. >> + He is *calm* | and he is afraid
+Anger. And inside, he feels helpless. >> + He is *angry* | and he feels powerless
+@part 7
+Last part. At the exam.
 @quiz
 Timbre. Is it the volume, or the tone? >> ? *Timbre*: volume, or tone?
 The tone. The volume is the intensity. >> = *Tone*. Volume = intensity
-@recap
-Keep three things. Listen with your head, and your heart. >> +@"head" *Head* and *heart*
+@tf | True or false?
+Listening is only in the ears. >> ? Listening = the *ears* only
+False. It is cognitive, and emotional. >> f False: *cognitive* and emotional
+Intensity is the tone of the voice. >> ? *Intensity* = tone and quality
+False. That is timbre. >> f False: that is *timbre*
+In a film, a silence always means the same thing. >> ? In a film, *silence* has one meaning
+False. It depends on the scene. >> f False: it depends on the *context*
+To observe is a part of listening. >> ? *Observing* is part of listening
+True. >> v True: gestures, *hesitations*, contradictions
+@recap | Keep five things
+Keep five things. Listen with your head, and your heart. >> +@"head" *Head* and *heart*
+Notes, words. Timbre, tone. Intensity, volume. >> + *Timbre* = tone, *intensity* = volume
 Same words, other voice, other meaning. >> + Same words, *another voice*
 A voice is a clue. Not a proof. >> + A voice = a *clue*
+Do not guess. Stay attentive. >> + ✗ NOT *guess*: stay *attentive*

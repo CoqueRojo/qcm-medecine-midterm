@@ -1,41 +1,115 @@
 !title: Machines: seeing the invisible
 !sub: History of Medicine
 !ac: #8a4b14
+!parts: Before the machines | The stethoscope | The microscope | The photo | The X-rays | Three machines | Living factories | Seeing too much | At the exam
 @open img/h/ear.png c=0,.1,1,.75
 A doctor puts his ear on the chest of a woman. >> T His *ear* on her chest
 He is embarrassed. She is too. >> T Both are *embarrassed*
 So he takes a sheet of paper. And he changes medicine. >> T TITLE
+@part 1
+Part one. Before the machines.
+@stage | Better and better glasses
+Long ago, the doctor has his eyes, his hands, and his ears. >> I e:eye 18,40,1.5 | only his *senses*
+Then a tool. It is like new glasses. >> I m:magnifier 50,40,1.5 | a *tool* && A e m
+Now he sees small things. And the idea of disease changes. >> I c:bacteria 82,40,1.5 | the *invisible* && A m c
+@part 2
+Part two. The stethoscope.
 @fig img/h/stetho.png | Laennec, 1816
 He rolls the paper. He puts it on the chest. >> F && O@"paper" .44,.21,.17,.13 && N@"paper" A *paper* cylinder, 1816
 Surprise! He hears the heart better. >> F && N@"better" *Better* sound: the surprise
 He died of tuberculosis. They found it with his own stethoscope. >> F && N@"tuberculosis" Died of *TB*, 1826
+@list | Then?
+The paper becomes a tube of wood. >> + *Paper* → wood | then the stethoscope
+He gives a name to each sound of the lung, and of the heart. >> + *Sounds* | lung and heart
+And every doctor in the world wants one. >> y The *first* tool | with worldwide success
 @big | His warning
 Listening to the body must not replace listening to the patient. >> T@"replace" Listen to the *body* | and to the *patient*
+@part 3
+Part three. The microscope.
 @big | The microscope
 Leeuwenhoek looks in his lens. Things are moving! The first microbes. >> T@"microbes" *Leeuwenhoek* | the first microbes, 1670s
+@big | Then, in the hospital
+Nineteenth century. Now the doctor looks at a piece of the sick organ. >> T@"organ" *19th century* | sick tissue, cell by cell
 @fig img/h/cajal.png w | The microscope
 And Cajal draws this. Look, the cells are separate. >> F && O@"cells" .22,.38,.21,.32
 The brain is not one net. It is many neurons, with synapses. >> F
 @list | Two microscopes
 With light. You see the cell. >> +@"light" *Light* | the cell
 With electrons. {1931|Nineteen thirty one}. You see inside the cell. >> +@"electrons" *Electrons*, 1931 | the ultrastructure
+@part 4
+Part four. The photo.
+@list | What is a photo good for?
+You keep the image of the disease. >> + *Keep* | a record of the patient
+You show it to the students. >> + *Teach* | from the 1820s
 @fig img/h/run.png w | Pictures, very fast
 One photo, then one more, then one more. Now you can study how a man runs. >> F
+@big | A long name
+Chronophotography. Many photos, in a short time. Today, it helps to walk again. >> T@"photos" *Chronophotography* && T@"walk" *Chronophotography* | then biomechanics, rehabilitation
+@part 5
+Part five. The X-rays.
 @fig img/h/hand.png | 1895: the ring
 What is this black circle? It is a ring! >> F && O@"ring" .71,.33,.15,.09 && N@"ring" His wife's *ring*
 It is the hand of his wife. Röntgen discovers the X-rays. >> F && N@"Röntgen" *Röntgen*, 1895, X-rays
+@big | Why was it a revolution?
+Before, to see a bone, you had to open the leg. Now, you see the fracture, and you don't touch the knife. >> T@"fracture" See the *bone* | without surgery
+@part 6
+Part six. Three machines.
 @list | Three machines, three tools
 {CT|C T}. X-rays. >> +@"X-rays" *CT* | X-rays
 Ultrasound. Only sound. >> +@"sound" *Ultrasound* | sound waves
 {MRI|M R I}. Magnets, and radio waves. >> +@"Magnets" *MRI* | magnets, radio waves
+@table w=.3 | Which one for what? | Machine | Works with | Good for
+Radiography. The bones. >> + *Radiography* | X-rays | bones, fractures
+{CT|C T}. The body, in slices, like bread. >> + *CT* | X-rays | slices of the body
+Ultrasound. The organs. >> + *Ultrasound* | sound waves | organs, tissues
+{MRI|M R I}. The soft parts. >> + *MRI* | magnets, radio waves | soft tissues
+@part 7
+Part seven. Living factories.
 @big | Living factories
 We put a human gene in a bacterium. And it makes our insulin! >> T@"bacterium" Human gene + *bacterium* && T@"insulin" It makes *human insulin*
+@stage | A bacterium that works for you
+A human gene. The recipe of insulin. >> I g:dna 16,42,1.5 | the *human* gene
+You put it in a bacterium. >> I b:bacteria 50,42,1.6 | the *factory* && A g b
+And it makes insulin, day and night. >> I i:syringe 84,42,1.5 | human *insulin* && A b i
+The name? Recombinant {DNA|D N A}. >> t@"Recombinant" 50,88,36 *recombinant DNA*
+@list | And also
+Tests. Find a gene, or a germ. >> + *Diagnosis* | genes, germs, biomarkers
+Vaccines, and proteins. >> + *Treatment* | vaccines, proteins
+Stem cells. They can become a skin cell, or a muscle cell. Maybe, one day, they repair. >> + *Stem cells* | regenerative medicine
+But where do the cells come from? Did somebody say yes? >> x *Ethics* | source, consent, embryos
+@part 8
+Part eight. Seeing too much.
+@flow | A disease without a pain
+He feels very well. >> + face;m=ok: *No symptom* | he feels well
+You take his pressure. >> + clock: *Measure* | the sphygmomanometer
+Too high. >> + heart: *Hypertension* | a number, not a pain
+And now, he is a patient. >> + pill: A *patient* | for years
 @big | The danger of seeing too much
 A tiny spot, on a scan. Is it a disease? Maybe not. >> T@"Maybe" Abnormal ≠ always *disease* | risk: overdiagnosis
+@list | Four risks
+The test says yes, but it is no. >> x *False positive* | the test is wrong
+You look for one thing, you find another one. >> x *Incidental* finding | found by chance
+Then more tests, for nothing. >> x *More* tests | not needed
+And more money. >> x *Cost* | higher
+@big | One rule
+The image is not the diagnosis. You must think. And the patient stays in the middle. >> T@"think" *Image* ≠ diagnosis && T@"patient" *Image* ≠ diagnosis | the *patient* stays in the middle
+@part 9
+Last part. At the exam.
 @quiz
 Did Laennec invent his tool to hear better? >> ? Laennec: to *hear better*?
 No. For modesty, and hygiene. >> = No: *modesty* and hygiene
-@recap
-Keep three things. {1816|Eighteen sixteen}, the paper. >> +@"paper" *Laennec*, 1816, paper cylinder
+@tf | True or false?
+{MRI|M R I} uses X-rays. >> ? *MRI* uses X-rays
+False. Magnets. >> f False: *magnets*, radio waves
+Cajal says, the brain is one big net. >> ? *Cajal*: the brain is one net
+False. Separate cells. Synapses. >> f False: *separate* neurons, synapses
+A machine always gives you the diagnosis. >> ? The image *is* the diagnosis
+False. It must be interpreted. >> f False: *interpret* it, with the patient
+Röntgen discovered X-rays in {1895|eighteen ninety five}. >> ? *Röntgen*: X-rays, 1895
+True. >> v True: his wife's *hand* and ring
+@recap | Keep five things
+Keep five things. {1816|Eighteen sixteen}, the paper, for modesty. >> +@"paper" *Laennec*, 1816, paper cylinder
+Leeuwenhoek, microbes. Cajal, neurons. >> + *Leeuwenhoek* microbes, *Cajal* neurons
 {1895|Eighteen ninety five}, the ring. >> + *Röntgen*, 1895, X-rays
-Cajal. The neurons are separate. >> + *Cajal* = separate neurons
+{CT|C T}, X-rays. {MRI|M R I}, magnets. Ultrasound, sound. >> + *CT* X-rays, *MRI* magnets, *ultrasound* sound
+Abnormal is not always a disease. >> + *Abnormal* ≠ always disease
