@@ -24,7 +24,7 @@ const STUB = `let cb,cur={uid:'T',name:'Tester',email:'t@example.com'};window.EF
     const chk = await p.$('[data-check]'); if (chk) await chk.click(); else console.log(tag, 'buttons:', btns);
     await p.waitForTimeout(500);
     await p.screenshot({ path: `${OUT}/${tag}-answer.png`, fullPage: true });
-    console.log(tag, 'case box:', !!(await p.$('.case')), 'why rows:', (await p.$$('ul.why li')).length, 'slide pics:', (await p.$$('details.im img')).length);
+    console.log(tag, 'case box:', !!(await p.$('.case')), 'why rows:', (await p.$$('ul.why li')).length, 'slides:', (await p.$$('.slbtn button')).length);
     if (MOD === 'sem1') { await shot('#/mt/sem1-mt-dec14', 'midterm');
     console.log(tag, 'midterm links:', await p.$$eval('.mtx a', x => x.map(e => e.textContent.trim()))); }
     console.log(tag, 'errors:', errs);
