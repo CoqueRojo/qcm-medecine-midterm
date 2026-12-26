@@ -1,0 +1,1932 @@
+// Neurophysiology, Pr Mihai Covasa. Questions for the passes (26 Dec 2026), written from the slides on what was not asked yet.
+// His real papers: always ONE right option, stems like "Which of the following...", "Which statement is TRUE?", "... is NOT", "The ... :",
+// often a small experiment or a patient, and wrong options that swap two neighbours (Aδ / C, inner / outer, rises / falls).
+STYLE Pr Covasa
+
+# CH N1a
+Q: Which of the following belongs to the peripheral nervous system?
++ Cranial nerves | Slide 12.
+- Spinal cord | Central.
+- Cerebellum | Central.
+- Medulla oblongata | Central.
+E: Slide 12: PNS = cranial and spinal nerves, ganglia. CNS = brain and spinal cord.
+S: 12
+H: The word "nerve" or "ganglion" is a good sign for this system.
+
+Q: The three functions of the nervous system, in the right order, are:
++ Sensory input, integration, motor output | Slide 12.
+- Motor output, integration, sensory input | The order is reversed.
+- Integration, sensory input, motor output | You must receive before you integrate.
+- Sensory input, motor output, integration | The decision comes before the answer.
+E: Slide 12.
+S: 12
+H: Receive, think, act.
+
+Q: The enteric nervous system:
++ Is part of the PNS and controls the wall and glands of the gut | Slide 13.
+- Is a part of the spinal cord that receives pain from the gut | It is peripheral.
+- Is the voluntary system of the mouth and of the anal sphincter | It is not voluntary.
+- Is another name for the parasympathetic division of the ANS | It is a third part of the PNS.
+E: Slide 13: somatic, autonomic and enteric. It is the "brain of the gut".
+S: 13
+H: It has a nickname: the brain of the gut.
+
+Q: Which effector is controlled by the somatic nervous system?
++ Skeletal muscle | Slide 13.
+- Cardiac muscle | Autonomic.
+- Smooth muscle | Autonomic.
+- Salivary glands | Autonomic.
+E: Slide 13: somatic = voluntary = skeletal muscles.
+S: 13
+H: Which one can you move on command?
+
+Q: The deep groove that separates the frontal lobe from the parietal lobe is the:
++ Central sulcus | Slide 18.
+- Lateral (Sylvian) fissure | It limits the temporal lobe.
+- Parieto-occipital sulcus | Between the parietal and occipital lobes.
+- Longitudinal fissure | Between the two hemispheres.
+E: Slide 18: four lobes and their sulci.
+S: 18
+H: It runs about halfway along the hemisphere.
+
+Q: Which statement about cranial nerves is TRUE?
++ There are 12 pairs, for sense organs, head and neck | Slide 20.
+- There are 31 pairs, which leave between the vertebrae | Spinal nerves.
+- There are 12 pairs, and all of them are purely motor | Several are sensory.
+- They belong to the central nervous system, like the brain | PNS.
+E: Slide 20: twelve pairs. Slide 43: 31 pairs of spinal nerves.
+S: 20, 43
+H: Do not mix up the number of cranial and spinal pairs.
+
+Q: Where are the cell bodies of the sensory neurons that enter the spinal cord?
++ In the dorsal root ganglion | Slide 23.
+- In the dorsal horn of the cord | The next neuron is there.
+- In the ventral horn of the cord | Motor neurons.
+- In the paravertebral ganglion | Sympathetic neurons.
+E: Slide 23: sensory fibres enter by the dorsal root; the cell bodies stay outside the cord.
+S: 23
+H: They are outside the cord.
+
+Q: A knife wound cuts only the ventral root of a spinal nerve. What does the patient lose?
++ Movement, with normal sensation | Slide 23: ventral root = output.
+- Sensation, with normal movement | Dorsal root.
+- Both sensation and movement | The mixed spinal nerve.
+- Reflexes only, with normal movement | The motor fibres are cut.
+E: Slide 23: input = dorsal root, output = ventral root.
+S: 23
+H: One root is the way in, the other is the way out.
+
+Q: In the spinal cord, the grey matter:
++ Is central and contains the neuron cell bodies | Slide 44.
+- Is central and contains the myelinated tracts | White matter.
+- Is outside and contains the neuron cell bodies | In the cord it is inside.
+- Is outside and forms the three funiculi | White matter.
+E: Slide 44: myelin makes the axons white; grey matter = cell bodies.
+S: 44
+H: Myelin gives one colour, cell bodies the other. Which one is the butterfly?
+
+Q: A collection of neuron cell bodies deep inside the CNS is called a:
++ Nucleus | Slide 63.
+- Ganglion | In the PNS.
+- Tract | A bundle of axons.
+- Nerve | Axons in the PNS.
+E: Slide 63: ganglion (PNS), nucleus (inside the CNS), cortex (surface of the brain).
+S: 63
+H: The same thing has another name outside the CNS.
+
+Q: Which meninx follows every fold of the brain surface?
++ Pia mater | Slide 27.
+- Dura mater | Thick and outermost.
+- Arachnoid mater | It bridges over the folds.
+- Choroid plexus | It is not a meninx.
+E: Slide 27: where the arachnoid leaves the pia, the space widens into cisterns.
+S: 27
+H: It is the most delicate and the deepest.
+
+Q: Which is the correct path of the CSF from the third ventricle?
++ Cerebral aqueduct, fourth ventricle, subarachnoid space | Slide 28.
+- Foramen of Monro, fourth ventricle, subarachnoid space | Monro comes before the third ventricle.
+- Foramen of Magendie, fourth ventricle, lateral ventricles | It does not go back up.
+- Cerebral aqueduct, lateral ventricles, sagittal sinus | The lateral ventricles come first.
+E: Slide 28: lateral ventricles, Monro, third, aqueduct, fourth, Magendie, subarachnoid space, sagittal sinus.
+S: 28
+H: The next chamber is the fourth. What joins the two?
+
+Q: The buoyancy given by the CSF:
++ Lowers the net weight of the brain from 1,400 g to about 50 g | Slide 29.
+- Lowers the pressure of the blood in the arteries of the brain | Not its role.
+- Carries hormones to other areas of the brain | Another function, the endocrine medium.
+- Removes metabolites and drugs from the brain | Another function, waste removal.
+E: Slide 29: four functions: protection, buoyancy, waste removal, endocrine medium.
+S: 29
+H: Think of a body that floats in water.
+
+Q: At the parasympathetic organ synapse, the postganglionic neuron releases:
++ Acetylcholine, on muscarinic receptors | Slide 37.
+- Acetylcholine, on nicotinic receptors | That is the ganglion.
+- Norepinephrine, on muscarinic receptors | This receptor binds ACh.
+- Norepinephrine, on adrenergic receptors | Sympathetic.
+E: Slide 37. At the ganglion of both systems: ACh on nicotinic receptors.
+S: 36, 37
+H: Ganglion and organ do not have the same receptor.
+
+Q: Which statement about the adrenal gland is TRUE?
++ Preganglionic neurons act directly on it with acetylcholine | Slide 40.
+- Postganglionic neurons act directly on it with dopamine | That is the kidney.
+- Postganglionic neurons act on it through muscarinic receptors | Nicotinic, and preganglionic.
+- It releases mostly norepinephrine, with little epinephrine | The ratio Epi to NE is 4 to 1.
+E: Slide 40: no ganglion in between; nicotinic receptors; Epi and NE, 4:1.
+S: 40
+H: This gland behaves like a ganglion.
+
+Q: Which transmitter do sympathetic fibres release on the smooth muscle of the renal vessels?
++ Dopamine | Slide 40.
+- Epinephrine | A hormone of the adrenal medulla.
+- Acetylcholine | Sweat glands.
+- Serotonin | Not in this system.
+E: Slides 39 and 40: three exceptions: sweat glands, kidneys, adrenal gland.
+S: 40
+H: It is an exception: neither NE nor ACh.
+
+Q: Which of the following is NOT an effect of the sympathetic system?
++ Copious salivary secretion | Parasympathetic, slide 31.
+- Dilated pupil | Sympathetic.
+- Dilated bronchi | Sympathetic.
+- Inhibited pancreatic secretion | Sympathetic: digestion waits.
+E: Slide 31: fight or flight; digestion waits.
+S: 31
+H: During a fight, what happens to digestion?
+
+Q: An isolated muscle contracts with acetylcholine and with nicotine, but not with muscarine. This muscle is:
++ A skeletal muscle | Slide 35.
+- The smooth muscle of the gut | It responds to muscarine.
+- The smooth muscle of the bronchi | It responds to muscarine.
+- The muscle of the heart | Muscarinic receptors.
+E: Slide 35: tissue responses define receptors.
+S: 35
+H: Which receptor is at the neuromuscular junction?
+
+# CH N1b
+Q: Which of the following tracts belongs to the pyramidal (direct) pathways?
++ Corticospinal tract | Slides 24 and 56.
+- Rubrospinal tract | Extrapyramidal.
+- Tectospinal tract | Extrapyramidal.
+- Vestibulospinal tract | Extrapyramidal.
+E: Slides 24 and 56: direct = corticospinal, corticobulbar.
+S: 24, 56
+H: Its name must start in the cortex.
+
+Q: Stimulation of the medullary reticulospinal tract produces:
++ Inhibition of both flexors and extensors | Slide 24.
+- Activation of both flexors and extensors | Pontine tract.
+- Activation of flexors, inhibition of extensors | Rubrospinal.
+- Activation of extensors, inhibition of flexors | Lateral vestibulospinal.
+E: Slide 24: pontine = general activation, medullary = general inhibition.
+S: 24
+H: Pons and medulla have opposite effects.
+
+Q: The tectospinal tract:
++ Starts in the superior colliculus and controls neck muscles | Slide 24.
+- Starts in the red nucleus and activates the flexors | Rubrospinal.
+- Starts in Deiters' nucleus and activates the extensors | Lateral vestibulospinal.
+- Starts in the motor cortex and moves the fingers | Corticospinal.
+E: Slide 24: turning the head towards a visual target.
+S: 24
+H: Tectum means roof: the colliculi.
+
+Q: What is the role of the basal ganglia in movement?
++ Gating the proper start of movement | Slide 19.
+- Sensorimotor coordination of ongoing movement | Cerebellum.
+- Basic movements and postural control | Brainstem centres.
+- Direct contraction of skeletal muscles | Motor neuron pools.
+E: Slide 19.
+S: 19
+H: They open the gate.
+
+Q: Motor neurons that lie in the most medial part of the ventral horn supply:
++ Proximal and axial muscles, for posture | Slides 25 and 45.
+- Distal muscles of the hand, for fine control | Lateral part.
+- Smooth muscle of the viscera, for digestion | Autonomic neurons.
+- Intrinsic muscles of the foot, for fine control | Lateral part.
+E: Slides 25 and 45: medial = posture, lateral = fine control of the extremities.
+S: 25, 45
+H: Medial in the cord, close to the axis of the body.
+
+Q: A spinal reflex is best defined as:
++ A rapid, involuntary and predictable response to a stimulus | Slide 46.
+- A slow, voluntary and variable response to a stimulus | The opposite.
+- A rapid response that must first be decided by the brain | The cord answers alone.
+- A learned movement that is planned by the motor cortex | Voluntary movement.
+E: Slides 42 and 46: the reflex arc does not need the brain.
+S: 46
+H: Three adjectives; "voluntary" is not one of them.
+
+Q: In the patellar reflex, a tap on the tendon causes:
++ A stretch of the front thigh muscle, which then contracts | Slide 46.
+- A stretch of the back thigh muscle, which then contracts | The front one.
+- A direct contraction, without any fibre to the spinal cord | The arc passes by the cord.
+- A signal to the motor cortex, which orders the kick | No brain needed.
+E: Slide 46: receptor, sensory fibre, cord, motor fibre, muscle.
+S: 46
+H: The leg kicks forward: which muscle extends the knee?
+
+Q: The set of muscles supplied by one spinal level is a:
++ Myotome | Slide 54.
+- Dermatome | An area of skin.
+- Plexus | A mesh of several nerves.
+- Funiculus | A column of white matter.
+E: Slide 54. Testing the myotomes shows where the nerve damage is.
+S: 54
+H: "Myo" means muscle.
+
+Q: After a stroke, a patient cannot move the right arm and the right leg. This is a:
++ Hemiplegia | One side of the body.
+- Paraplegia | Both legs.
+- Monoplegia | One limb.
+- Tetraplegia | The four limbs.
+E: Slide 53 gives the five words: mono, di, para, hemi, tetraplegia.
+S: 53
+H: "Hemi" means half.
+
+Q: A worker lifts a heavy box and feels pain down the leg. The report says "L5-S1". What does it name?
++ The two vertebrae around the damaged disc | Slide 55.
+- The two nerves that leave by the same foramen | One nerve per foramen.
+- The two muscles that are weak in the leg | It names vertebrae.
+- The two dermatomes that have lost all sensation | It names the disc level.
+E: Slide 55: a dry or damaged disc lets the vertebrae pinch the nerve.
+S: 55
+H: A disc sits between two bones.
+
+Q: Free nerve endings, compared with encapsulated receptors:
++ Are older and have a high threshold | Slide 64.
+- Are older and have a low threshold | High threshold.
+- Are newer and have a high threshold | They are ancient.
+- Are newer and have a low threshold | Encapsulated receptors.
+E: Slide 64: free endings are ancient and serve pain and temperature.
+S: 64
+H: Pain must not start for a light touch.
+
+Q: Which mechanoreceptor is slowly adapting and responds to skin stretch?
++ Ruffini | Slides 50 and 51.
+- Meissner | Rapid, skin motion.
+- Pacinian | Rapid, vibration.
+- Merkel | Slow, but for edges and form.
+E: Slide 51.
+S: 50, 51
+H: Two of them adapt slowly; one is for form, the other for stretch.
+
+Q: Which pair is INCORRECT?
++ Merkel: vibration, rapidly adapting | Form and texture, slowly adapting.
+- Pacinian: vibration, rapidly adapting | Right, slide 51.
+- Meissner: skin motion, rapidly adapting | Right.
+- Ruffini: skin stretch, slowly adapting | Right.
+E: Slides 50 and 51.
+S: 50, 51
+H: Reading Braille needs form and texture: which receptor?
+
+Q: Which afferent fibres have the highest conduction velocity?
++ Ia fibres from the muscle spindle | 80 to 120 m/s, slide 52.
+- Aβ fibres from the touch receptors | 35 to 75 m/s.
+- Aδ fibres for sharp pain | 5 to 30 m/s.
+- C fibres for burning pain | 0.5 to 2 m/s.
+E: Slide 52: the thicker, the faster.
+S: 52
+H: Think of the fastest reflex you know.
+
+Q: A lesion of the posterior columns would abolish:
++ Vibration sense | With conscious proprioception, slide 56.
+- Pain and temperature | Spinothalamic tract.
+- Voluntary movement | Corticospinal tract.
+- Itch and tickle | Spinothalamic tract.
+E: Slide 56: gracile and cuneate fasciculi.
+S: 56
+H: The gracile and cuneate fasciculi carry the finest senses.
+
+Q: An anaesthetic blocks only the C fibres of a nerve. After a painful stimulus the subject:
++ Still feels the sharp first pain | Aδ fibres work, slide 58.
+- Still feels the burning second pain | C fibres carry it.
+- Feels no pain at all | The first pain stays.
+- Loses vibration sense first | Aβ fibres.
+E: Slide 58: Aδ = first, sharp; C = second, dull and burning.
+S: 58
+H: Which pain is carried by the myelinated fibres?
+
+Q: In the anterolateral system, the second-order axons:
++ Cross the midline in the spinal cord | Slide 59.
+- Cross the midline in the medulla | Posterior column pathway.
+- Go up on the same side to the thalamus | They cross.
+- Go down to the ventral horn | They ascend.
+E: Slide 59.
+S: 59
+H: Pain crosses early, fine touch crosses late.
+
+Q: The affective-motivational aspect of pain is:
++ The unpleasant feeling, fear and anxiety | Slide 60.
+- The location of the stimulus on the skin | Discriminative.
+- The intensity of the stimulus | Discriminative.
+- The quality of the stimulus, sharp or dull | Discriminative.
+E: Slide 60: two aspects, sensory-discriminative and affective-motivational.
+S: 60
+H: Affect means emotion.
+
+Q: Central sensitization is an increased excitability of:
++ Dorsal horn neurons after high nociceptor activity | Slide 61.
+- Nociceptors bathed in the "inflammatory soup" | Peripheral sensitization.
+- Motor neurons of the ventral horn after a movement | Not described.
+- Mechanoreceptors after a long and gentle touch | They adapt.
+E: Slide 61.
+S: 61
+H: Central means in the CNS: where is the first relay of pain?
+
+# CH N2a
+Q: Which cells make the myelin of the peripheral nervous system?
++ Schwann cells | Slide 81.
+- Oligodendrocytes | In the CNS.
+- Astrocytes | Support, no myelin.
+- Microglia | Defence.
+E: Slides 5 and 81: neuroglia support the neurons.
+S: 81
+H: Two cells make myelin; one of them only in the CNS.
+
+Q: Which statement about neuroglia is TRUE?
++ They are 50 to 100 times more numerous than neurons | Slide 9.
+- They conduct the action potentials between the neurons | Neurons do.
+- They are far less numerous than the neurons | The opposite.
+- They are found only in the peripheral nervous system | Mostly in the CNS.
+E: Slides 5 and 9: they help development, growth, survival and support.
+S: 5, 9
+H: Glia means glue. Is there little or much of it?
+
+Q: Why can a mature neuron NOT divide?
++ It has no centrosome | Slide 11.
+- It has no nucleus | It has a central one.
+- It has no mitochondria | They make its ATP.
+- It has no Golgi apparatus | It packs proteins.
+E: Slides 11 and 21.
+S: 11, 21
+H: Which organelle organises the spindle of mitosis?
+
+Q: Nissl granules are absent from:
++ The axon and the axon hillock | Slide 22.
+- The soma and the dendrites | They are present there.
+- The dendrites only | Present.
+- The soma only | Present in clumps.
+E: Slide 22: soma and dendrites, not axon or hillock.
+S: 22
+H: The axon cannot synthesise its own proteins.
+
+Q: A neuron with one dendrite and one axon, found in the retina, is:
++ Bipolar | Slide 14.
+- Multipolar | Many dendrites.
+- Pseudounipolar | One process, in the ganglia.
+- Anaxonic | Not in this course.
+E: Slides 14 and 15.
+S: 14, 15
+H: Count the poles.
+
+Q: The neurons of the dorsal root ganglia are:
++ Pseudounipolar and sensory | Slide 14.
+- Multipolar and motor | Ventral horn.
+- Bipolar and sensory | Retina, olfactory mucosa.
+- Pseudounipolar and motor | They are sensory.
+E: Slide 14: unipolar neurons are found in the ganglia of spinal and cranial nerves.
+S: 14, 15
+H: One process that divides into two.
+
+Q: Compared with a motor neuron, a sensory neuron generally has:
++ A short axon and long dendrites | Slide 16.
+- A long axon and short dendrites | The motor neuron.
+- A long axon and no dendrites | It has long ones.
+- Several axons and one dendrite | Never more than one axon.
+E: Slide 16.
+S: 16
+H: The information comes from far away towards the soma.
+
+Q: What happens to an axon that is cut from its soma?
++ It does not survive | Slide 20.
+- It grows a new soma | Impossible.
+- It lives on its own proteins | It cannot make them.
+- It divides into two neurons | A neuron does not divide.
+E: Slides 19, 20 and 25: the soma maintains the whole neuron.
+S: 20, 25
+H: Where are the proteins of the axon made?
+
+Q: In the neuron, the conversion of an electrical signal into a chemical signal takes place at the:
++ Axon terminal | Slide 25.
+- Axon hillock | It starts the action potential.
+- Dendritic spine | Input zone.
+- Node of Ranvier | Conduction.
+E: Slides 7 and 25: the synaptic knobs hold the transmitter vesicles.
+S: 7, 25
+H: Where are the vesicles?
+
+Q: Which type of ion channel is always open and sets the resting potential?
++ Leak channels | Slide 31.
+- Ligand-gated channels | Need a transmitter.
+- Voltage-gated channels | Closed at rest.
+- Mechanically gated channels | Need a force.
+E: Slide 31: leaky channels are non-gated.
+S: 31
+H: Think of a tap that does not close.
+
+Q: A positively charged ring lines the pore of a channel. This channel is selective for:
++ Anions such as Cl⁻ | Slide 33.
+- Cations such as Na⁺ | They are repelled.
+- Cations such as K⁺ | They are repelled.
+- All ions, by size only | Charge matters too.
+E: Slide 33: a pore carries the charge opposite to that of its ion.
+S: 33
+H: Opposite charges attract.
+
+Q: A phosphorylation-gated channel stays open:
++ As long as the phosphate group is attached | Slide 34.
+- As long as the membrane is depolarised | Voltage-gated.
+- As long as a transmitter is in the cleft | Ligand-gated.
+- As long as the membrane is stretched | Mechanically gated.
+E: Slide 34: three types of gating.
+S: 34
+H: Its name tells you what holds the gate.
+
+Q: At rest, the neuron membrane is most permeable to:
++ K⁺ | Many leak channels are open.
+- Na⁺ | Very few are open.
+- Ca²⁺ | Not at rest.
+- Proteins (A⁻) | They cannot cross.
+E: This is why the resting potential (−70 mV) is close to that of K⁺ (−90 mV).
+S: 48, 51
+H: Which equilibrium potential is closest to −70 mV?
+
+Q: Why is the resting potential −70 mV and not −90 mV?
++ A small Na⁺ leak enters the cell | It cancels a part of the K⁺ effect.
+- A small K⁺ leak enters the cell | K⁺ leaves.
+- The proteins leave the cell slowly | They cannot cross.
+- The Cl⁻ ions leave through the pump | The pump moves Na⁺ and K⁺.
+E: The resting potential is near E(K⁺), moved a little towards E(Na⁺).
+S: 51, 52
+H: Something positive comes in, in small amounts.
+
+Q: The Na⁺/K⁺ pump moves, for each ATP:
++ 3 Na⁺ out and 2 K⁺ in | It keeps the gradients.
+- 2 Na⁺ out and 3 K⁺ in | Swapped numbers.
+- 3 Na⁺ in and 2 K⁺ out | Wrong direction.
+- 2 Na⁺ in and 3 K⁺ out | Wrong direction.
+E: Net effect: one positive charge leaves the cell.
+H: More sodium than potassium, and sodium must leave.
+
+Q: A drug makes the K⁺ channels open widely in a resting neuron. The membrane potential:
++ Becomes more negative, near −90 mV | It goes to E(K⁺).
+- Becomes less negative, near −50 mV | That needs positive ions in.
+- Goes to about +60 mV | E(Na⁺).
+- Stays at exactly −70 mV | The permeability changes.
+E: K⁺ leaves the cell: hyperpolarisation, slide 54.
+S: 48, 54
+H: K⁺ leaves. What is left inside?
+
+# CH N2b
+Q: Return of the membrane potential to −70 mV after a signal is called:
++ Repolarisation | Slide 54.
+- Depolarisation | Less negative.
+- Hyperpolarisation | More negative than rest.
+- Polarisation | The state of separated charges.
+E: Slides 54 and 56.
+S: 54, 56
+H: "Re" means back.
+
+Q: Which ion movement would hyperpolarise a neuron?
++ Cl⁻ entering the cell | Negative charge in.
+- Na⁺ entering the cell | Depolarises.
+- Ca²⁺ entering the cell | Depolarises.
+- Cl⁻ leaving the cell | Depolarises.
+E: Hyperpolarisation = K⁺ out or Cl⁻ in.
+S: 54, 58
+H: The inside must become more negative.
+
+Q: A graded potential dies out with distance because:
++ The local current spreads and dissipates | Slide 60.
+- The Na⁺ channels behind it are inactivated | Action potential.
+- The myelin sheath stops its propagation | Not the reason.
+- It meets another potential that comes back | No.
+E: Slides 57 and 60: small, local, does not travel far.
+S: 57, 60
+H: It has no voltage-gated channels to renew it.
+
+Q: Which is the correct order of events in an action potential?
++ Threshold, depolarisation, repolarisation, after-hyperpolarisation | Slide 67.
+- Threshold, repolarisation, depolarisation, after-hyperpolarisation | The rise comes first.
+- Depolarisation, threshold, after-hyperpolarisation, repolarisation | Threshold first.
+- After-hyperpolarisation, threshold, depolarisation, repolarisation | The dip is at the end.
+E: Slides 67 and 68.
+S: 67, 68
+H: Reach the line, go up, go down, go too low.
+
+Q: The threshold of a typical neuron is about:
++ −55 mV | Slide 69: −50 to −55 mV.
+- −70 mV | Rest.
+- −90 mV | E(K⁺).
+- +30 mV | The peak.
+E: Slides 68 and 69.
+S: 68, 69
+H: It is a little less negative than rest.
+
+Q: The falling phase of the action potential is due to:
++ Na⁺ channels that inactivate and K⁺ that leaves the cell | Slides 69 and 70.
+- Na⁺ channels that open and Na⁺ that enters the cell | Rising phase.
+- The Na⁺/K⁺ pump that pushes the Na⁺ out quickly | The pump is too slow.
+- Cl⁻ channels that open and Cl⁻ that leaves the cell | Not involved.
+E: Slides 69, 70 and 72.
+S: 69, 70, 72
+H: A positive ion must go out.
+
+Q: The after-hyperpolarisation occurs because:
++ The voltage-gated K⁺ channels close slowly | Slide 69.
+- The voltage-gated Na⁺ channels close slowly | They inactivate fast.
+- The leak channels close for a short time | They stay open.
+- The threshold falls below the resting potential | No.
+E: Slide 69: too much K⁺ leaves before the gates close.
+S: 69
+H: Which gate is slow to open and slow to close?
+
+Q: An inactivated Na⁺ channel:
++ Cannot open again before the membrane is repolarised | Slide 70.
+- Can open again if the stimulus is strong enough | No stimulus works.
+- Is the same thing as a channel that is closed at rest | A channel at rest can open.
+- Lets a small current of Na⁺ enter the cell | It lets nothing pass.
+E: Slide 70: closed but able to open; open; closed and not able to open.
+S: 70
+H: There are two "closed" states.
+
+Q: During the relative refractory period, a new action potential:
++ Needs a stronger stimulus | Some K⁺ still leaves.
+- Cannot start, whatever the stimulus | Absolute period.
+- Needs a weaker stimulus than usual | The membrane is further from threshold.
+- Starts by itself without a stimulus | No.
+E: The membrane is hyperpolarised and few Na⁺ channels are ready.
+S: 73, 74
+H: Relative means difficult, not impossible.
+
+Q: A stronger stimulus on a sensory axon produces:
++ More action potentials | The code is the frequency.
+- Taller action potentials | All or none.
+- Faster action potentials | Speed depends on the axon.
+- Longer action potentials | Same duration each time.
+E: Slide 78: speed is not related to the stimulus strength.
+S: 78
+H: The size of the spike never changes.
+
+Q: Which axon conducts the fastest?
++ A large myelinated axon | Slide 78.
+- A large unmyelinated axon | Myelin is missing.
+- A small myelinated axon | Diameter is missing.
+- A small unmyelinated axon | The slowest.
+E: Slides 78 and 84: the fatter the fibre, the faster it flies.
+S: 78, 84
+H: Two features help: cumulate them.
+
+Q: C fibres are:
++ The smallest fibres, unmyelinated, about 2 m/s | Slide 78.
+- The smallest fibres, myelinated, about 130 m/s | No myelin.
+- The largest fibres, myelinated, about 130 m/s | A fibres.
+- The medium fibres, myelinated, about 15 m/s | B fibres.
+E: Slide 78: A, B, C from the largest to the smallest.
+S: 78
+H: C comes last for the size and for the speed.
+
+Q: B fibres carry:
++ Autonomic preganglionic signals | And visceral sensory signals, slide 78.
+- Motor signals to the skeletal muscles | A fibres.
+- Signals between the two hemispheres | Not on the slide.
+- Sound signals from the cochlea | Not on the slide.
+E: Slide 78: 2 to 3 µm, 15 m/s, myelinated.
+S: 78
+H: Neither the skeletal muscle nor the slow pain.
+
+Q: Under the myelin sheath, between two nodes, there is:
++ No ion channel and no ion flow | Slide 81.
+- A high density of Na⁺ channels | At the nodes.
+- A high density of K⁺ pumps | Fewer pumps are needed.
+- A free contact with the extracellular fluid | Only at the nodes.
+E: Slide 81: ions move only at the nodes of Ranvier.
+S: 81, 85
+H: Myelin is an insulator.
+
+Q: Which is NOT a difference between a graded potential and an action potential?
++ Only the graded potential changes the voltage | Both do.
+- Only the action potential is all or none | True difference.
+- Only the action potential has a refractory period | True difference.
+- Only the graded potential fades with distance | True difference.
+E: Slide 89 compares the two.
+S: 89
+H: Look for the line that is false for one of the two.
+
+Q: Tetrodotoxin blocks the voltage-gated Na⁺ channels. In a neuron it would:
++ Stop the action potentials, with a normal resting potential | Rest depends on K⁺ leak.
+- Stop the resting potential, with normal action potentials | The opposite.
+- Make the action potentials taller and longer | Without Na⁺ entry there is no spike.
+- Open the K⁺ leak channels and depolarise the cell | No effect on them.
+E: Slides 69 and 71: at rest these channels are already closed.
+S: 69, 71
+H: Are these channels open or closed at rest?
+
+# CH N3a
+Q: Why must the signal between two neurons become chemical?
++ Electrical current cannot cross the synaptic cleft | Slides 5 and 8.
+- Action potentials are too fast for the dendrites | Not the reason.
+- Neurotransmitters travel faster than the ions | The chemical step is slower.
+- The postsynaptic membrane has no ion channels | It has many.
+E: Slides 5 and 8: electrical, chemical, electrical.
+S: 5, 8
+H: There is a small empty space on the way.
+
+Q: Which is the correct order at a chemical synapse?
++ Action potential, Ca²⁺ entry, release, receptor, graded potential | Slides 11 and 18.
+- Ca²⁺ entry, action potential, receptor, release, graded potential | The action potential opens the Ca²⁺ channels.
+- Action potential, release, Ca²⁺ entry, receptor, graded potential | Ca²⁺ causes the release.
+- Graded potential, receptor, release, Ca²⁺ entry, action potential | Reversed.
+E: Slide 18: three presynaptic events, then three postsynaptic ones.
+S: 11, 18
+H: What does calcium trigger?
+
+Q: A synapse is kept in a solution without Ca²⁺. An action potential reaches the terminal. What happens?
++ No neurotransmitter is released | No Ca²⁺, no exocytosis.
+- The neurotransmitter is released as usual | It needs Ca²⁺ entry.
+- The receptors open without a neurotransmitter | They need the ligand.
+- The action potential crosses the cleft directly | Impossible.
+E: Slides 13 and 14: Ca²⁺ entry is the signal for exocytosis.
+S: 13, 14
+H: Which ion makes the vesicles fuse?
+
+Q: Neurotransmitter is released into the cleft by:
++ Exocytosis of the synaptic vesicles | Slide 14.
+- Diffusion through the presynaptic membrane | Molecules are in vesicles.
+- Opening of the voltage-gated Na⁺ channels | They carry the action potential.
+- Active transport by the Na⁺/K⁺ pump | It moves ions.
+E: Slides 14 and 18.
+S: 14, 18
+H: The vesicle fuses with the membrane and empties out.
+
+Q: The synapse between a neuron and a gland cell is called:
++ Neuroglandular | Slide 4.
+- Neuromuscular | With a skeletal muscle.
+- Neuroglial | Not on the slide.
+- Axosomatic | Between two neurons.
+E: Slide 4: with another neuron, neuromuscular, neuroglandular.
+S: 4
+H: Read the name of the second cell.
+
+Q: Neurotransmitter receptors are found mainly on the:
++ Postsynaptic membrane | Slides 9 and 15.
+- Synaptic vesicles | They store the transmitter.
+- Presynaptic membrane | It releases the transmitter.
+- Axon hillock | It sums the potentials.
+E: Slide 15: the transmitter diffuses across the cleft and binds.
+S: 9, 15
+H: Which side receives the message?
+
+Q: An excitatory postsynaptic potential (EPSP) is:
++ A small depolarisation, as when Na⁺ enters | Slide 20.
+- A small hyperpolarisation, as when Cl⁻ enters | IPSP.
+- A large all-or-none depolarisation | Action potential.
+- A return to the resting potential | Repolarisation.
+E: Slides 20 and 21: about 10 mV, not enough alone.
+S: 20, 21
+H: It brings the cell closer to threshold, with a small step.
+
+Q: A neuron rests at −70 mV and its threshold is −55 mV. One EPSP of 10 mV arrives alone. The result is:
++ No action potential, as −60 mV is below threshold | Slides 23 and 24.
+- One action potential, as any EPSP is excitatory | It must reach threshold.
+- One small action potential of 10 mV | All or none.
+- A hyperpolarisation down to −80 mV | That would be an IPSP.
+E: Slide 24: a single EPSP cannot induce an action potential, but EPSPs can be summed.
+S: 23, 24
+H: Do the sum: −70 plus 10.
+
+Q: Three different neurons stimulate the same cell at the same time and it fires. This is:
++ Spatial summation | Slide 26.
+- Temporal summation | One neuron, repeated impulses.
+- Divergence | One cell to many.
+- Habituation | A lower response.
+E: Slide 26: same timing, more locations.
+S: 26
+H: Several places at one time.
+
+Q: An EPSP and an IPSP of the same size arrive together at the axon hillock. The membrane potential:
++ Hardly changes, as they cancel | Slides 26 and 27.
+- Reaches the threshold at once | There is no net depolarisation.
+- Becomes very negative at once | The EPSP opposes it.
+- Shows an all-or-none response | No.
+E: Slide 27.
+S: 26, 27
+H: Plus ten, minus ten.
+
+Q: One neuron influenced by thousands of other cells is an example of:
++ Convergence | Slide 39.
+- Divergence | One cell to thousands.
+- Reuptake | End of the transmitter's action.
+- Lateral inhibition | Sharper localisation.
+E: Slides 39 and 40.
+S: 39, 40
+H: Many roads that lead to one town.
+
+Q: Which of the following is a biogenic amine?
++ Serotonin | Slide 29.
+- Glutamate | Amino acid.
+- Substance P | Peptide.
+- Acetylcholine | A class of its own.
+E: Slide 29: biogenic amines = catecholamines and serotonin.
+S: 29
+H: Dopamine belongs to the same class.
+
+Q: Which pair is INCORRECT?
++ GABA: excitatory amino acid | It is the main inhibitory one.
+- Glycine: inhibitory amino acid | Right.
+- Endorphin: peptide transmitter | Right.
+- NO: dissolved gas, chemical messenger | Right.
+E: Slides 28 to 30.
+S: 28, 29, 30
+H: One of them has the opposite effect.
+
+Q: Why is acetylcholine excitatory in skeletal muscle and inhibitory in the heart?
++ The receptor is not the same: nicotinic or muscarinic | Slide 30.
+- The molecule is not the same in the two organs | Same molecule.
+- The amount released is much higher in the heart | Not the reason.
+- The enzyme that destroys it exists only in muscle | Not the reason.
+E: Slide 30: the effect depends on the postsynaptic receptor.
+S: 30
+H: One key, two locks.
+
+Q: The indirect receptor mechanism:
++ Acts through a second messenger and lasts long | Slide 32.
+- Opens an ion channel directly and acts fast | Direct mechanism.
+- Is used by ACh at the neuromuscular junction | Direct.
+- Needs an electrical contact between two cells | No.
+E: Slides 31 and 32: fast synapses and slow synapses.
+S: 31, 32
+H: Indirect means that there is one more step.
+
+Q: Acetylcholinesterase:
++ Splits acetylcholine into acetate and choline | Slide 36.
+- Makes acetylcholine from choline and acetyl-CoA | That is ChAT.
+- Carries choline back into the presynaptic cell | A transporter.
+- Stores acetylcholine in the synaptic vesicles | No.
+E: Slide 36.
+S: 36
+H: An esterase breaks an ester.
+
+Q: SSRIs treat depression because they:
++ Keep serotonin longer in the synapse | Slide 38.
+- Increase the breakdown of serotonin | The opposite effect.
+- Block the serotonin receptors | They block its reuptake.
+- Block the release of serotonin | The opposite effect.
+E: Slide 38: selective serotonin reuptake inhibitors.
+S: 38
+H: Read the R and the I of the name.
+
+Q: The size of the postsynaptic effect depends on:
++ The amount of transmitter released | And the time it stays bound, slide 33.
+- The size of the presynaptic action potential | It is constant.
+- The length of the presynaptic axon | No.
+- The number of glial cells around the synapse | No.
+E: Slide 33.
+S: 33
+H: More messengers, more receptors occupied.
+
+# CH N3b
+Q: Sensory transduction is:
++ The conversion of a stimulus into an electrical signal | Slide 49.
+- The conscious interpretation of a stimulus by the brain | Perception.
+- The transport of a signal along the axon | Conduction.
+- The loss of response to a repeated stimulus | Habituation.
+E: Slide 49: light, heat or sound become an electrical signal.
+S: 49
+H: It happens in the receptor, at the first step.
+
+Q: Perception is limited by all of the following, EXCEPT:
++ The number of our skeletal muscles | Not a sensory limit.
+- The types of our receptors | We do not sense UV light.
+- The sensitivity of our receptors | We hear only certain sounds.
+- The filtering done by the brain | Attention.
+E: Slide 43.
+S: 43
+H: Three limits are sensory. One line has nothing to do with the senses.
+
+Q: What is the difference between sensation and perception?
++ Sensation is awareness, perception is interpretation | Slide 45.
+- Sensation is interpretation, perception is awareness | Swapped.
+- Sensation is cortical, perception is spinal | Both are cortical.
+- Sensation is visceral, perception is somatic | No.
+E: Slide 45: optical illusions show the difference.
+S: 45
+H: An illusion: you see it well, you understand it wrongly.
+
+Q: In a sensory neuron, the trigger zone for the action potential is located:
++ On the dendrite, near the receptor | Slide 50.
+- On the axon hillock, near the soma | Other neurons.
+- On the axon terminal, in the cord | No.
+- In the soma, in the ganglion | No.
+E: Slides 50 and 53.
+S: 50, 53
+H: The professor wrote a NOTE: it is not the usual place.
+
+Q: Osmoreceptors respond to:
++ The concentration of solutes | Slide 54.
+- The stretch of a muscle | Mechanoreceptors.
+- The presence of tissue damage | Nociceptors.
+- The wavelength of light | Photoreceptors.
+E: Slide 54.
+S: 54
+H: Think of osmosis.
+
+Q: Blood pressure is detected by:
++ Mechanoreceptors | Slide 54.
+- Chemoreceptors | Taste, smell.
+- Osmoreceptors | Solutes.
+- Nociceptors | Tissue damage.
+E: Slide 54: muscle stretch, touch, sound and blood pressure.
+S: 54
+H: Pressure stretches the wall of the vessel.
+
+Q: You press on your closed eye and "see" light. Why?
++ Photoreceptors also respond weakly to pressure | Slide 55.
+- Pressure is the adequate stimulus of photoreceptors | It is light.
+- The skin of the eyelid contains photoreceptors | No.
+- The mechanoreceptors of the eye project to the ear | No.
+E: Slide 55: the brain reads any signal of this line as light.
+S: 55
+H: The receptor has a favourite stimulus, but not only one.
+
+Q: A stronger stimulus activates more receptors because it usually:
++ Affects a larger area | Slide 56.
+- Lasts for a longer time | Not the reason on the slide.
+- Makes each spike taller | All or none.
+- Speeds up the axon | Speed is fixed.
+E: Slide 56: two codes: number of receptors and frequency of spikes.
+S: 56
+H: Compare a finger and a whole hand on the skin.
+
+Q: You enter a room with a strong smell and after some minutes you no longer notice it. This is:
++ Receptor adaptation | Slide 58.
+- Neuron sensitization | A stronger response.
+- Lateral inhibition | Better localisation.
+- Spatial summation | A stronger response.
+E: Slide 58: less depolarisation to a sustained stimulus.
+S: 58
+H: The stimulus is still there, the receptor answers less.
+
+Q: Neuron sensitization works by:
++ Serotonin and cAMP, which block K⁺ channels | Slide 64.
+- Serotonin and cAMP, which open Cl⁻ channels | K⁺ channels are blocked.
+- Fewer Ca²⁺ ions in the presynaptic terminal | Habituation.
+- A lower number of receptors on the skin | No.
+E: Slide 64: the presynaptic action potentials last longer.
+S: 64
+H: If K⁺ cannot leave, how long does the spike last?
+
+Q: Which receptors would best inform the brain about posture, all the time?
++ Tonic receptors | Slide 59.
+- Phasic receptors | They stop quickly.
+- Nociceptors | Tissue damage.
+- Thermoreceptors | Phasic, for temperature.
+E: Slides 59 and 61: constant firing rate.
+S: 59, 61
+H: The message must not stop while you stand.
+
+Q: The third-order sensory neuron runs from:
++ The thalamus to the cerebral cortex | Slide 68.
+- The receptor to the dorsal horn | First order.
+- The spinal cord to the thalamus | Second order.
+- The motor cortex to the spinal cord | A motor pathway.
+E: Slides 65 to 68.
+S: 65, 68
+H: It is the last step before perception.
+
+Q: The brain knows that a signal means "touch" and not "sound" because of:
++ The pathway that it takes | And the cortical area it reaches, slides 69 and 70.
+- The shape of the action potential | Always the same.
+- The frequency of the action potentials | It codes the intensity.
+- The speed of the action potentials | No.
+E: Slide 69: labeled lines create maps in the CNS.
+S: 69, 70
+H: The spikes are identical. Only their road is different.
+
+Q: Two points 5 mm apart are felt as ONE point on the lower leg because:
++ They fall in one large receptive field | Slide 72.
+- They fall in two small receptive fields | Two points would be felt.
+- The skin of the leg has no receptors | It has some, but far apart.
+- The leg has no area in the cortex | It has a small one.
+E: Slides 71 and 72.
+S: 71, 72
+H: One field gives one answer.
+
+Q: The area of the somatosensory cortex devoted to a body region depends on:
++ Its number of receptors | Slide 70.
+- Its surface in cm² | The back has a small area.
+- Its distance from the brain | No.
+- Its muscle mass | No.
+E: Slide 70: this is why the lips and hands are so large on the map.
+S: 70
+H: The hand and the lips take more room than the back.
+
+Q: The receptors for hearing and for balance are both:
++ Hair cells, connected to CN VIII | Slides 77 and 78.
+- Hair cells, connected to CN VII | Taste.
+- Free nerve endings, connected to CN VIII | Not in the inner ear.
+- Photoreceptors, connected to CN II | Vision.
+E: Slides 77 and 78: cochlea and semicircular canals.
+S: 77, 78
+H: The nerve has two names in one: vestibulo...
+
+Q: In a reflex arc, the effector is:
++ A muscle or a gland | Slide 84.
+- A receptor in the skin | It detects.
+- A neuron in the cord | It integrates.
+- A ganglion of the dorsal root | Cell bodies only.
+E: Slide 84: receptor, sensory neuron, integration, motor neuron, effector.
+S: 84
+H: It carries out the response.
+
+Q: Salivating at the sound of a bell after many repetitions is a reflex that is:
++ Acquired | Slide 85.
+- Innate | Present without experience.
+- Somatic | A gland responds: visceral.
+- Monosynaptic | Several neurons.
+E: Slide 85: habitual repetition becomes reflexive.
+S: 85
+H: Was this dog born with it?
+
+Q: A thumbtack pierces the hand. The hand moves away BEFORE the pain is felt because:
++ The reflex takes a shorter path, in the cord | Slides 86 and 87.
+- The pain fibres are faster than the motor fibres | No.
+- The cortex orders the movement before the pain | It is not involved.
+- The pain receptor adapts very fast | Not the reason.
+E: Slides 86 and 87: the signal also goes up to the cortex by a slower road.
+S: 86, 87
+H: Compare the length of the two circuits.
+
+# CH N4
+Q: Light touch of sunburned skin is painful. This is called:
++ Allodynia | Slide 4.
+- Hyperalgesia | More pain from a painful stimulus.
+- Nociception | An unconscious signal.
+- Analgesia | No pain.
+E: Slide 4.
+S: 4
+H: The stimulus is normally harmless.
+
+Q: Hyperalgesia is:
++ A stronger pain after a painful stimulus | Slide 4.
+- A pain in response to a harmless stimulus | Allodynia.
+- A pain that is felt in a limb that is absent | Phantom pain.
+- A pain that is felt far from its cause | Referred pain.
+E: Slide 4.
+S: 4
+H: "Hyper": there was already some pain.
+
+Q: Why does a person with a spinal cord injury get pressure sores while sitting?
++ The pain of the ischaemic skin is not felt | Slide 6.
+- The skin receives too many pain signals | Too few.
+- The skin has lost all of its blood vessels | Compression stops the flow.
+- The reflexes of the skin have become faster | No.
+E: Slide 6: pain makes us shift our weight, even without thinking of it.
+S: 6
+H: Pain is a protective mechanism.
+
+Q: Which statement about slow pain is TRUE?
++ It begins after 1 second, even in deep tissues | Slides 7 and 9.
+- It begins after 0.1 second and only in the skin | Fast pain.
+- It is sharp, pricking and easy to localise | Fast pain.
+- It is carried by the myelinated Aδ fibres | C fibres.
+E: Slides 7, 9 and 23.
+S: 7, 9
+H: Burning, aching, throbbing.
+
+Q: Which of the following is NOT a name of fast pain?
++ Throbbing pain | Slow pain.
+- Pricking pain | Fast.
+- Electric pain | Fast.
+- Acute pain | Fast.
+E: Slides 8 and 9.
+S: 8, 9
+H: Which word describes a pain that lasts, like a toothache?
+
+Q: Which tissue is richest in pain receptors?
++ The superficial skin | Slide 10.
+- The deep part of the muscles | Sparsely supplied.
+- The parenchyma of the liver | Insensitive.
+- The alveoli of the lungs | Insensitive.
+E: Slide 10: also periosteum, arterial walls, joint surfaces, falx and tentorium.
+S: 10
+H: Where does a needle hurt most?
+
+Q: The receptor that is activated by a higher heat (52 °C) but NOT by capsaicin is:
++ TRPV2 | On Aδ fibres, slide 11.
+- TRPV1 | 45 °C and capsaicin.
+- TRPM8 | Cold.
+- P2X | ATP.
+E: Slide 11.
+S: 11
+H: It is the brother of the chilli pepper receptor.
+
+Q: Which substance increases the sensitivity of pain endings but does NOT excite them directly?
++ Prostaglandins | With substance P, slide 14.
+- Bradykinin | It excites.
+- Histamine | It excites.
+- Acetylcholine | It excites.
+E: Slide 14.
+S: 14
+H: Aspirin blocks its synthesis.
+
+Q: A patient exercises the forearm with a cuff that stops the blood flow. Pain appears:
++ In 15 to 20 seconds | Slide 19.
+- In 3 to 4 minutes | Without exercise.
+- In 1 to 2 hours | Too late.
+- Only when the cuff is removed | No.
+E: Slide 19: the higher the metabolism, the faster the pain.
+S: 19
+H: At rest it takes 3 to 4 minutes. And with exercise?
+
+Q: The pain of ischaemia is probably explained by:
++ Lactic acid and bradykinin | With proteolytic enzymes, slide 19.
+- Endorphin, enkephalin and serotonin | They reduce pain.
+- Glucose, oxygen and water | They are missing or neutral.
+- Aldosterone, cortisol and renin | Hormones.
+E: Slide 19.
+S: 19
+H: The cell works without oxygen: which acid does it make?
+
+Q: Muscle spasm causes pain by all these mechanisms, EXCEPT:
++ A release of enkephalin in the dorsal horn | It lowers pain.
+- A direct effect on mechanosensitive receptors | Slide 20.
+- A compression of the blood vessels | Slide 20.
+- An increased metabolism of the muscle | Slide 20.
+E: Slide 20: the spasm raises the needs and lowers the supply.
+S: 20
+H: One of them is a natural painkiller.
+
+Q: The conversion of a noxious stimulus into an electrical signal is called:
++ Transduction | Slide 15.
+- Transmission | Along the pathway.
+- Modulation | Up or down at each relay.
+- Perception | In the cortex.
+E: Slide 15.
+S: 15
+H: It is the first of the three stages.
+
+Q: Fast pain fibres terminate mainly in:
++ Lamina I of the dorsal horn | Slide 27.
+- Laminae II and III of the dorsal horn | Slow pain, substantia gelatinosa.
+- The ventral horn | Motor neurons.
+- The dorsal root ganglion | Cell bodies only.
+E: Slides 27 and 31: lamina marginalis.
+S: 27, 31
+H: The first pain, the first lamina.
+
+Q: The substantia gelatinosa corresponds to:
++ Laminae II and III, for slow pain | Slide 31.
+- Lamina I, for fast pain | Lamina marginalis.
+- Laminae VIII and IX, for movement | Ventral horn.
+- Lamina X, around the central canal | No.
+E: Slide 31.
+S: 31
+H: The paleospinothalamic pathway starts there.
+
+Q: Before they synapse, Aδ and C fibres travel 1 or 2 segments up or down in the:
++ Tract of Lissauer | Slide 26.
+- Dorsal columns | Fine touch.
+- Corticospinal tract | Motor.
+- Anterior commissure | Where second-order fibres cross.
+E: Slide 26.
+S: 26
+H: A name of a person, at the tip of the dorsal horn.
+
+Q: A lesion of the ventrolateral tract on the right side of the cord abolishes pain:
++ On the left side of the body, below the lesion | The fibres crossed, slide 26.
+- On the right side of the body, below the lesion | The fibres crossed before.
+- On the left side of the body, above the lesion | Below.
+- On both sides of the face | Trigeminal.
+E: Slides 26 and 27: second-order axons cross in the cord, then ascend.
+S: 26, 27
+H: Where did these fibres cross?
+
+Q: Why is slow pain difficult to localise?
++ Its pathway ends widely in the brainstem | Slides 33 and 34.
+- Its pathway goes straight to the thalamus | Fast pain.
+- Its fibres have a very high velocity | Low velocity.
+- Its receptors exist only in the skin | Also in deep tissues.
+E: Slides 33 and 34: only one tenth to one fourth of the fibres reach the thalamus.
+S: 33, 34
+H: Localisation needs the thalamus and the cortex.
+
+Q: In the analgesia system, the neurons of the raphe magnus nucleus release:
++ Serotonin | Slide 37.
+- Substance P | Pain transmitter.
+- Glutamate | Fast pain.
+- Histamine | Excites pain endings.
+E: Slides 35 to 37: PAG, raphe magnus, then enkephalin in the dorsal horn.
+S: 35, 37
+H: The same transmitter as the one targeted by SSRIs.
+
+Q: Morphine on the second-order pain neuron:
++ Hyperpolarises it by a higher K⁺ conductance | Slide 53.
+- Depolarises it by a higher Na⁺ conductance | The opposite effect.
+- Depolarises it by a higher Ca²⁺ influx | No.
+- Kills it by a long hyperpolarisation | Reversible effect.
+E: Slide 53: opioids act before and after the synapse.
+S: 53
+H: To calm a neuron, let a positive ion out.
+
+Q: Which stimulus would NOT cause visceral pain?
++ A clean cut of the intestine | Slide 17: viscera do not respond to cutting.
+- Ischaemia of the intestine | Slide 41.
+- Over-distension of the bladder | Slide 41.
+- Spasm of the ureter | Slide 41.
+E: Slides 17 and 41.
+S: 17, 41
+H: The skin responds to it, the viscera do not.
+
+Q: Neuropathic pain differs from nociceptive pain because it:
++ Comes from a direct nerve injury, without transduction | Slide 45.
+- Always disappears after the wound has healed | Often persistent.
+- Needs a mechanical or thermal stimulus on the skin | Nociceptive.
+- Is carried only by the large Aβ fibres | No.
+E: Slide 45: plexopathy, amputation.
+S: 45
+H: "Neuro": the nerve itself is the problem.
+
+Q: After an amputation, a patient feels that the absent hand is moving. This phantom sensation is:
++ Kinetic | Slide 48.
+- Kinesthetic | Size, shape, position.
+- Exteroceptive | Touch, tingling, itch.
+- Nociceptive | Not one of the three types.
+E: Slide 48.
+S: 48
+H: Which of the three words has the same root as "cinema", the moving pictures?
+
+# CH N5
+Q: Which structure forms the aqueous humour?
++ Ciliary body | Slide 10.
+- Lens | It is fed by it.
+- Choroid | Feeds the outer retina.
+- Trabecular meshwork | It drains it.
+E: Slide 10: ciliary processes make it, Schlemm's canal takes it away.
+S: 10
+H: The same structure also moves the lens.
+
+Q: The correct order of the flow of the aqueous humour is:
++ Posterior chamber, pupil, anterior chamber, Schlemm's canal | Slide 10.
+- Anterior chamber, pupil, posterior chamber, Schlemm's canal | Reversed.
+- Posterior chamber, Schlemm's canal, pupil, anterior chamber | The canal is last.
+- Vitreous, retina, choroid, Schlemm's canal | Not its path.
+E: Slide 10.
+S: 10
+H: It passes through the pupil from the back to the front.
+
+Q: The main role of the aqueous humour is to:
++ Nourish the cornea and the lens | Slide 10.
+- Nourish the outer retina and the photoreceptors | Choroid.
+- Give most of the focusing power of the eye | Cornea.
+- Attach the lens to the ciliary body | Zonules.
+E: Slide 10.
+S: 10
+H: Transparent structures cannot contain blood.
+
+Q: The image that forms on the retina is:
++ Inverted | Slide 7.
+- Upright | The brain corrects it.
+- Always behind the retina | Hyperopia.
+- Always in colour | It depends on the light.
+E: Slide 7: cornea and lens focus an inverted image.
+S: 7
+H: As in an old camera.
+
+Q: A lens has a power of +4 D. Its focal length is:
++ 0.25 m | 1 divided by 4.
+- 0.5 m | +2 D.
+- 4 m | Do not confuse D and m.
+- 2.5 m | 0.4 D.
+E: Slide 8: power = 1 / focal length in metres.
+S: 8
+H: One divided by the power.
+
+Q: Mydriasis is produced by:
++ Sympathetic fibres to the iris dilator | Slide 12.
+- Parasympathetic fibres to the iris sphincter | Miosis.
+- Parasympathetic fibres to the ciliary muscle | Accommodation.
+- Somatic fibres of CN III to the medial rectus | Convergence.
+E: Slide 12.
+S: 12
+H: You are afraid: what does your pupil do?
+
+Q: A light in the RIGHT eye constricts no pupil. A light in the LEFT eye constricts both. The lesion is in the:
++ Right optic nerve | The afferent limb.
+- Left optic nerve | The left light works.
+- Right oculomotor nerve | The right pupil could not constrict at all.
+- Left oculomotor nerve | The left pupil could not constrict at all.
+E: Slide 13: CN II in, CN III out, on both sides.
+S: 13
+H: Both pupils can move. So the problem is on the way in.
+
+Q: The consensual light reflex is:
++ The constriction of the pupil that is not lit | Both sides are connected in the midbrain.
+- The constriction of the pupil that is lit | Direct reflex.
+- The closing of both eyelids | Blink reflex.
+- The dilation of the pupil in the dark | Mydriasis.
+E: The midbrain sends the order to both oculomotor nerves.
+S: 14
+H: The other eye "agrees".
+
+Q: A patient does not blink when the left cornea is touched, but both eyes blink when the right cornea is touched. The lesion is in the:
++ Left trigeminal nerve (V1) | Afferent limb, slide 15.
+- Left facial nerve (VII) | The left eye would never blink.
+- Right facial nerve (VII) | The right eye would never blink.
+- Left optic nerve (II) | Light reflex.
+E: Slide 15: V1 in, VII out, both eyes.
+S: 15
+H: Both eyelids can close. What is missing is the feeling.
+
+Q: When we look at a far object:
++ The ciliary muscle relaxes and the zonules tighten | The lens becomes flat.
+- The ciliary muscle contracts and the zonules tighten | They relax when it contracts.
+- The ciliary muscle relaxes and the zonules relax | They tighten.
+- The ciliary muscle contracts and the lens gets rounder | Near vision.
+E: Slide 16: muscle and zonules always do the opposite.
+S: 16
+H: Muscle and zonules never do the same thing.
+
+Q: In hyperopia, the image forms:
++ Behind the retina, corrected with a convex lens | Slide 19.
+- Behind the retina, corrected with a concave lens | It needs to converge more.
+- In front of the retina, corrected with a concave lens | Myopia.
+- In front of the retina, corrected with a convex lens | Worse.
+E: Slide 19.
+S: 19
+H: The eye is too short: the light must converge more.
+
+Q: Which lens corrects an irregular curvature of the cornea in different meridians?
++ Cylindrical | Astigmatism, slide 20.
+- Concave | Myopia.
+- Convex | Hyperopia, presbyopia.
+- Plane, without power | No power.
+E: Slide 20.
+S: 20
+H: The power must change with the direction.
+
+Q: Which statement compares cones with rods correctly?
++ Cones give colour and high detail | Slide 22.
+- Cones are more sensitive to dim light | Rods.
+- Cones contain one single photopigment type | S, M and L cones.
+- Cones are absent from the fovea | They are densely packed there.
+E: Slides 22 and 23.
+S: 22, 23
+H: C for cone, C for colour.
+
+Q: The physiological blind spot exists because the optic disc:
++ Has no photoreceptors | Slide 24.
+- Has no ganglion axons | They leave there.
+- Contains only rods | Neither rods nor cones.
+- Contains only cones | That is the fovea.
+E: Slide 24: hidden by binocular vision and by the brain.
+S: 24
+H: Only axons are there.
+
+Q: In the dark, photoreceptors are:
++ Depolarised, with a high glutamate release | Slide 25.
+- Hyperpolarised, with a low glutamate release | In the light.
+- Depolarised, with a low glutamate release | Depolarisation releases more.
+- At rest, without any glutamate release | They release it all the time.
+E: Slide 25: cGMP keeps the cation channels open.
+S: 25
+H: They are "on" when there is no light.
+
+Q: The first step after a photopigment absorbs light is:
++ A fall of cGMP | Slide 25.
+- A rise of cGMP | The opposite.
+- An opening of Na⁺ channels | They close.
+- An action potential | Graded response.
+E: Slide 25: cGMP falls, channels close, hyperpolarisation.
+S: 25
+H: Less messenger, so the channels close.
+
+Q: Which retinal cells compare neighbouring regions and help contrast?
++ Horizontal cells | Slide 26.
+- Bipolar cells | From photoreceptor to ganglion cell.
+- Ganglion cells | Output of the retina.
+- Pigment cells | Behind the photoreceptors.
+E: Slide 26; amacrine cells act in the inner retina.
+S: 26
+H: To compare neighbours you must go sideways.
+
+Q: A lesion of the right optic tract causes a loss of:
++ The left visual field of both eyes | Slide 29.
+- The right visual field of both eyes | Left tract.
+- The whole visual field of the right eye | Right optic nerve.
+- The temporal fields of both eyes | Optic chiasm.
+E: Slide 29: each hemisphere sees the opposite field.
+S: 29
+H: After the chiasm, each side sees the other half of the world.
+
+Q: Swelling of the optic disc caused by a raised intracranial pressure is:
++ Papilledema | Slide 31.
+- Glaucoma | Intraocular pressure.
+- Optic atrophy | Pale disc, fibres lost.
+- Macular degeneration | Central retina.
+E: Slide 31.
+S: 31
+H: Oedema of the papilla.
+
+# CH N6
+Q: The pitch of a sound depends on:
++ Its frequency | Slide 3.
+- Its amplitude | Loudness.
+- Its duration | Not described.
+- Its direction | Outer ear.
+E: Slide 3: frequency gives pitch, amplitude gives loudness.
+S: 3
+H: Hertz or decibels: which unit goes with a high note?
+
+Q: Which range of frequencies can humans hear?
++ 20 to 20,000 Hz | Slide 3.
+- 2 to 2,000 Hz | Too low.
+- 200 to 200,000 Hz | Too high.
+- 1,000 to 4,000 Hz | Boosted by the ear canal.
+E: Slide 3.
+S: 3
+H: The two ends start with the same digit, three zeros apart.
+
+Q: A sound of 100 dB for many hours will first:
++ Damage the hair cells | Slide 3.
+- Break the ossicles | Not described.
+- Block the ear canal | No.
+- Destroy the auditory cortex | No.
+E: Slide 3: 65 dB = normal talk, 100 dB = damage, 120 dB = pain.
+S: 3
+H: Which cells of the cochlea are the most fragile?
+
+Q: The dB scale is logarithmic. A sound that is 20 dB louder has a wave amplitude about:
++ 10 times larger | Slide 3.
+- 20 times larger | The scale is not linear.
+- 2 times larger | About 6 dB.
+- 100 times larger | 40 dB.
+E: Slide 3.
+S: 3
+H: Every step of 20 dB multiplies by the base of the logarithm.
+
+Q: Without the middle ear, most of the energy of the sound would be:
++ Reflected by the cochlear fluid | Slide 6.
+- Absorbed by the wall of the ear canal | No.
+- Transformed into heat by the eardrum | No.
+- Transmitted directly to the hair cells | The fluid resists.
+E: Slide 6: air to fluid transfer loses most of the energy.
+S: 6
+H: Shout at the surface of a lake: does the fish hear you?
+
+Q: The area ratio of the middle ear increases the pressure because the force goes from:
++ A large eardrum to a small oval window | Slide 6.
+- A small eardrum to a large oval window | The pressure would fall.
+- A large oval window to a small round window | Not the mechanism.
+- A small pinna to a large ear canal | Outer ear.
+E: Slide 6: with the lever, the gain is about 20 times.
+S: 6
+H: Same force on a smaller surface. Think of a needle.
+
+Q: What is the correct order of the ossicles, from the eardrum to the oval window?
++ Malleus, incus, stapes | Slide 7.
+- Stapes, incus, malleus | Reversed.
+- Incus, malleus, stapes | The incus is in the middle.
+- Malleus, stapes, incus | The stapes is last.
+E: Slide 7.
+S: 7
+H: The stirrup closes the oval window.
+
+Q: The contraction of the tensor tympani and stapedius:
++ Stiffens the ossicular chain and damps loud sounds | Slide 7.
+- Relaxes the ossicular chain and amplifies loud sounds | The opposite.
+- Moves the tectorial membrane over the hair cells | No.
+- Opens the K⁺ channels of the stereocilia | They open when bent.
+E: Slide 7: attenuation reflex.
+S: 7
+H: These small muscles protect the ear.
+
+Q: Which compartments of the cochlea contain perilymph?
++ Scala vestibuli and scala tympani | Slide 9.
+- Scala vestibuli and scala media | The media has endolymph.
+- Scala media only | Endolymph.
+- Scala media and scala tympani | The media has endolymph.
+E: Slides 8 and 9: endolymph, rich in K⁺, only in the scala media.
+S: 8, 9
+H: The upper and lower channels share the same fluid.
+
+Q: The organ of Corti sits on the:
++ Basilar membrane | Slide 9.
+- Tectorial membrane | It covers the hair cells.
+- Tympanic membrane | The eardrum.
+- Reissner's membrane | It closes the scala media above.
+E: Slide 9.
+S: 9
+H: The base on which it rests.
+
+Q: A drug destroys only the outer hair cells. The patient would:
++ Lose the amplification of sounds | Slide 10.
+- Lose 95% of the auditory nerve signal | Inner hair cells.
+- Hear better, as the inner cells are free | No.
+- Lose balance but keep a normal hearing | Vestibular system.
+E: Slide 10: one inner row sends the signal, three outer rows amplify and sharpen.
+S: 10
+H: Three rows, but they send almost nothing to the brain.
+
+Q: The opening of the transduction channels of a hair cell is triggered by:
++ The bending of its stereocilia | Slide 11.
+- The binding of glutamate | It is released by the cell.
+- The entry of Ca²⁺ | It comes later.
+- The action potential of the nerve | It comes later.
+E: Slide 11: mechanically gated K⁺ channels.
+S: 11
+H: These channels are mechanical.
+
+Q: What is the role of Ca²⁺ in the hair cell?
++ It triggers the release of glutamate | Slide 11.
+- It is the first ion to enter through the tips | K⁺.
+- It closes the K⁺ channels of the stereocilia | No.
+- It makes the endolymph electrically positive | K⁺.
+E: Slide 11: K⁺ depolarises, then Ca²⁺ enters by voltage-gated channels.
+S: 11
+H: It has the same role in every synapse.
+
+Q: An old patient no longer hears high notes, but hears low notes well. The damage is at the:
++ Base of the cochlea | Slide 12.
+- Apex of the cochlea | Low notes.
+- Helicotrema | At the apex.
+- Middle ear | All the frequencies would fall.
+E: Slide 12: base = narrow and stiff = high frequencies.
+S: 12
+H: A short tight string gives a high note.
+
+Q: The apex of the basilar membrane is:
++ Wide and floppy, for low frequencies | Slide 12.
+- Wide and floppy, for high frequencies | Low.
+- Narrow and stiff, for high frequencies | The base.
+- Narrow and stiff, for low frequencies | No.
+E: Slide 12.
+S: 12
+H: Think of the thick string of a double bass.
+
+Q: The cell bodies of the first neurons of the auditory pathway are in the:
++ Spiral ganglion | Slide 13.
+- Cochlear nuclei | The next relay.
+- Organ of Corti | Hair cells, not neurons.
+- Auditory cortex | The end.
+E: Slide 13: their axons form the cochlear part of CN VIII.
+S: 13
+H: The name has the shape of the cochlea.
+
+# CH N7
+Q: On a boat, a passenger reads in the cabin and becomes nauseous. Why?
++ The vestibular and visual signals disagree | Slide 4.
+- The vestibular system no longer sends signals | It senses the waves.
+- The endolymph has become rich in Na⁺ | No.
+- The proprioceptors of the legs are damaged | No.
+E: Slide 4: a conflict between the senses gives motion sickness.
+S: 4
+H: The eyes say "I am still". What does the inner ear say?
+
+Q: Proprioception informs the brain about:
++ The position of the body parts relative to each other | Slide 4.
+- The position of the head relative to gravity only | Vestibular system.
+- The position of objects relative to the body | Vision.
+- The position of the organs in the abdomen | No.
+E: Slide 4: receptors in muscles, tendons and joints.
+S: 4
+H: Close your eyes and touch your nose.
+
+Q: Which structure is the primary processor of balance information?
++ Vestibular nuclei | Slide 20.
+- Cerebellum | The adaptive processor.
+- Primary motor cortex | Voluntary movement.
+- Vestibular ganglion | Cell bodies of the nerve.
+E: Slide 20: then the motor neurons act on the eyes and on posture.
+S: 20
+H: The other processor, the cerebellum, adapts.
+
+Q: The vestibular apparatus lies in the:
++ Petrous part of the temporal bone | Slide 7.
+- Squamous part of the temporal bone | The flat part.
+- Body of the sphenoid bone | No.
+- Basilar part of the occipital bone | No.
+E: Slides 6 and 7.
+S: 6, 7
+H: Petrous means hard as a stone.
+
+Q: The receptor organ of a semicircular canal is the:
++ Crista ampullaris | Slide 11.
+- Macula | Utricle and saccule.
+- Organ of Corti | Cochlea.
+- Striola | A line in the macula.
+E: Slide 11: hair cells covered by a gelatinous cupula.
+S: 11
+H: It sits in the ampulla.
+
+Q: At the start of a head rotation, the endolymph:
++ Lags behind by inertia and bends the cupula | Slide 14.
+- Moves faster than the head and bends the cupula | It is late.
+- Moves with the head and leaves the cupula at rest | At steady speed.
+- Leaves the canal and enters the utricle | No.
+E: Slides 10 and 14.
+S: 10, 14
+H: A bus starts suddenly: where does your body go?
+
+Q: A person on a rotating chair at constant speed closes the eyes. After some time, the person feels:
++ No rotation, as the cupula is back at rest | Slide 13.
+- A faster rotation, as the endolymph speeds up | It has the speed of the canal.
+- A rotation the other way, as the cupula is bent | When the chair stops.
+- A forward movement, as the otoconia have moved | Linear.
+E: Slide 13: canals detect acceleration, not steady velocity.
+S: 13
+H: Canals detect a change of speed.
+
+Q: The three semicircular canals are at right angles to each other, so that:
++ Rotation in any direction is detected | Slide 14.
+- Linear acceleration is detected | Maculae.
+- The endolymph flows from one to the other | Not the reason.
+- One canal can replace the two others | Each has its plane.
+E: Slide 14: like the three faces of a corner.
+S: 14
+H: Space has three dimensions.
+
+Q: At rest, the vestibular afferents:
++ Fire at a steady rate, which can rise or fall | Slide 12.
+- Are silent, and fire only when the head moves | They fire at rest.
+- Fire at their maximum rate and can only fall | No.
+- Fire only on the side of the dominant hand | No.
+E: Slides 12 and 15: about 90 spikes per second on each side.
+S: 12, 15
+H: To say "more" and "less", you need a middle level.
+
+Q: The head turns to the LEFT. The recording shows 180 spikes/s on one side and 10 on the other. Which side is excited?
++ The left side | Slide 15.
+- The right side | Inhibited.
+- Both sides, in turn | They do the opposite.
+- The side with more hair cells | No.
+E: Slide 15: excitation on the side of the turn.
+S: 15
+H: The side towards which you turn wins.
+
+Q: What makes the otoconial membrane sensitive to gravity?
++ The weight of its crystals | Slide 16.
+- The flow of the endolymph | Canals.
+- The K⁺ of the perilymph | No.
+- The stiffness of the cupula | Canals.
+E: Slide 16: gravity drags the membrane and bends the hair cells.
+S: 16
+H: Otoconia are tiny stones.
+
+Q: With the head upright, the macula of the utricle is:
++ Horizontal, and that of the saccule is vertical | Slide 9.
+- Vertical, and that of the saccule is horizontal | Swapped.
+- Horizontal, like that of the saccule | The saccule is vertical.
+- Vertical, like that of the saccule | The utricle is horizontal.
+E: Slide 9.
+S: 9
+H: In a lift (up and down), the saccule works.
+
+Q: The superior division of the vestibular nerve supplies all of these, EXCEPT:
++ The posterior canal | Singular nerve, inferior division.
+- The anterior canal | Superior.
+- The lateral canal | Superior.
+- The utricle | Superior.
+E: Slide 18.
+S: 18
+H: Which canal has its own, "singular", nerve?
+
+Q: You turn your head to the right while you look at a friend. The vestibulo-ocular reflex moves your eyes:
++ To the left | Slide 21.
+- To the right | The image would slip.
+- Upwards | No.
+- Not at all | They would follow the head.
+E: Slide 21: the gaze stays fixed.
+S: 21
+H: The gaze must stay on the friend.
+
+Q: The vestibular nuclei reach the nuclei of the eye muscles through the:
++ Medial longitudinal fasciculus | Slide 21.
+- Lateral spinothalamic tract | Pain.
+- Medial lemniscus | Fine touch.
+- Vestibulospinal tract | Neck and trunk.
+E: Slides 21 and 22: a lesion gives internuclear ophthalmoplegia.
+S: 21, 22
+H: It is often damaged in multiple sclerosis.
+
+Q: Which cerebellar region adapts the vestibulo-ocular reflex in the long term?
++ Flocculus | Slide 23.
+- Vermis | Posture of the trunk.
+- Dentate nucleus | Planned movements.
+- Tonsil | Not on the slide.
+E: Slide 23: organised on the coordinate system of the canals.
+S: 23
+H: A small lobe with a name that means "tuft of wool".
+
+# CH N8
+Q: Which of the following is NOT one of the five basic tastes?
++ Spicy | It is a pain signal (capsaicin).
+- Umami | Glutamate.
+- Sour | Acids.
+- Salty | Sodium.
+E: Slide 6: salty, sweet, sour, bitter, umami.
+S: 6
+H: Chilli peppers act on a pain receptor.
+
+Q: Umami is the taste of:
++ Glutamate | Slide 6.
+- Quinine | Bitter.
+- Tartaric acid | Sour.
+- Sucrose | Sweet.
+E: Slide 6: monosodium glutamate, a sign of proteins.
+S: 6
+H: MSG, an additive of soups.
+
+Q: A drop of bitter liquid on the tongue of a newborn gives a face of disgust. This shows that:
++ Some taste responses are innate | Slide 7.
+- All taste responses are learned | The baby had no experience.
+- Newborns cannot detect sweet tastes | They like them.
+- Bitter receptors appear after weaning | They are already there.
+E: Slide 7: no previous experience is needed.
+S: 7
+H: This baby has never eaten.
+
+Q: Which nerve carries taste from the posterior part of the tongue?
++ Glossopharyngeal nerve | CN IX, slide 8.
+- Chorda tympani | Anterior part.
+- Superior laryngeal nerve | Epiglottis.
+- Hypoglossal nerve | Movement of the tongue.
+E: Slide 8.
+S: 8
+H: "Glosso" and "pharynx": the back of the mouth.
+
+Q: Bell's palsy (CN VII) can cause a loss of taste on the:
++ Anterior part of the tongue | Chorda tympani.
+- Posterior part of the tongue | CN IX.
+- Epiglottis | Superior laryngeal nerve.
+- Upper oesophagus | CN X.
+E: Slides 8 and 15.
+S: 8, 15
+H: Which nerve of the tongue is a branch of the facial nerve?
+
+Q: Amiloride on the tongue reduces the taste of:
++ Table salt | It blocks the Na⁺ channel, slide 11.
+- Sugar | GPCR.
+- Quinine | GPCR.
+- Vinegar | Proton channel.
+E: Slide 11.
+S: 11
+H: This diuretic blocks a channel for sodium.
+
+Q: Which ion enters the taste cell when we eat a lemon?
++ H⁺ | Sour, slide 11.
+- Na⁺ | Salty.
+- Cl⁻ | Olfaction, and it leaves.
+- Li⁺ | Can use the salt channel.
+E: Slide 11: a proton channel, PKD2L1.
+S: 11
+H: A lemon is acid.
+
+Q: In sweet, umami and bitter taste cells, the G-protein activates:
++ Phospholipase C, which makes IP₃ | Slide 11.
+- Adenylate cyclase, which makes cAMP | Olfaction.
+- Guanylate cyclase, which makes cGMP | Not here.
+- Acetylcholinesterase, which splits ACh | No.
+E: Then TRPM5 opens; all pathways end with more Ca²⁺ and transmitter release.
+S: 11
+H: Taste and smell do not use the same second messenger.
+
+Q: Which receptor belongs to the bitter taste?
++ T2R | Slide 11.
+- T1R1 + T1R3 | Umami.
+- T1R2 + T1R3 | Sweet.
+- PKD2L1 | Sour.
+E: Slide 11: with the G-protein gustducin.
+S: 11
+H: The other GPCR tastes share the T1R family.
+
+Q: Which factor contributes the MOST to the flavour of food, besides taste?
++ Odour | Slide 13.
+- Texture | Contributes less.
+- Temperature | Contributes less.
+- Colour | Not on the slide.
+E: Slide 13.
+S: 13
+H: What happens to your meal when your nose is blocked?
+
+Q: A patient always feels a bad taste, with nothing in the mouth. This is:
++ Phantogeusia | Slide 14.
+- Parageusia | A wrong taste of real food.
+- Ageusia | No taste.
+- Phantosmia | A smell.
+E: Slide 14: "geusia" is for taste, "osmia" for smell.
+S: 14
+H: A phantom is there without a body.
+
+Q: A patient with Addison's disease typically craves:
++ Salt | Slide 15.
+- Sugar | No.
+- Bitter food | No.
+- Meat | No.
+E: Slide 15: aldosterone is missing, so sodium is lost.
+S: 15
+H: Which ion does this patient lose in the urine?
+
+Q: After a head trauma, a patient has no sense of smell. The most likely mechanism is:
++ A tear of the olfactory axons at the cribriform plate | Slide 22.
+- A lesion of the glossopharyngeal nerve in the neck | Taste.
+- A lesion of the thalamus on both sides | No.
+- A blockage of the saliva glands | Taste.
+E: Slide 22.
+S: 22
+H: The axons cross a bone full of small holes.
+
+Q: The first central relay of the olfactory pathway is the:
++ Olfactory bulb | Slide 16.
+- Thalamus | Not before the cortex.
+- Medulla | Taste.
+- Hypothalamus | Later.
+E: The axons end in the glomeruli, on mitral and tufted cells.
+S: 16, 19
+H: It lies just above the cribriform plate.
+
+Q: In the olfactory neuron, Cl⁻ increases the depolarisation because it:
++ Leaves the cell | Slide 20.
+- Enters the cell | That would hyperpolarise.
+- Blocks the K⁺ channels | K⁺ has no role here.
+- Binds to calmodulin | Ca²⁺ does.
+E: Ca²⁺ opens a Ca²⁺-gated Cl⁻ channel.
+S: 20
+H: A negative ion goes out. What happens to the inside?
+
+Q: A familiar pleasant smell is now perceived as foul. This is:
++ Parosmia | Slide 21.
+- Phantosmia | No odour is present.
+- Anosmia | No smell.
+- Hyposmia | A reduced smell.
+E: Slide 21.
+S: 21
+H: The smell is real, but distorted.
+
+Q: With age, the sense of smell:
++ Declines, as fewer new cells are made | Slide 23.
+- Improves, as the experience grows | It declines.
+- Stays stable, as the neurons are replaced | Less and less.
+- Disappears before the age of 40 | No.
+E: Slides 23 to 26: this reduces appetite and quality of life.
+S: 23
+H: Think of the appetite of old patients.
+
+# CH N9
+Q: The capacity to bounce back after a stressor is called:
++ Resilience | Slide 3.
+- Hardiness | Coping and staying healthy.
+- Distress | Harmful stress.
+- Homeostasis | The balance itself.
+E: Slide 3.
+S: 3
+H: Think of a spring that takes back its shape.
+
+Q: Which is the STRESSOR in this story: "Before the exam, a student has a fast heart and feels anxious"?
++ The exam | Slide 3.
+- The fast heart | Stress response.
+- The anxiety | Stress response.
+- The adrenaline | Mediator of the response.
+E: Slide 3: stressor = the challenge, stress = the response.
+S: 3
+H: Look for the cause, not for the effects.
+
+Q: In the resistance stage of Selye's syndrome, the body:
++ Adapts and copes while the stressor continues | Slide 4.
+- Mobilises for the first time to meet the threat | Alarm.
+- Runs out of resources and becomes ill | Exhaustion.
+- Has already returned to its normal state | The stressor is still there.
+E: Slide 4.
+S: 4
+H: The second of the three stages.
+
+Q: What is the chemical messenger of the FAST stress response?
++ Adrenaline | Slide 5.
+- Cortisol | Slow response.
+- ACTH | Slow response.
+- Aldosterone | Other role.
+E: Slide 5: seconds for the fast system, minutes to hours for the slow one.
+S: 5
+H: It is released by the medulla in a few seconds.
+
+Q: Which statement about the slow stress response is TRUE?
++ It uses the HPA axis and takes minutes to hours | Slide 5.
+- It uses the adrenal medulla and takes seconds | Fast response.
+- It uses the sympathetic nerves and takes hours | They act in seconds.
+- It uses the parasympathetic nerves and takes days | No.
+E: Slide 5.
+S: 5
+H: A relay between three glands takes time.
+
+Q: Why is coagulation increased during the acute stress response?
++ To limit bleeding in case of injury | Slide 6.
+- To slow down the flow of blood to the muscles | It increases.
+- To lower the arterial blood pressure | It rises.
+- To feed the digestive tract | It is shut down.
+E: Slide 6.
+S: 6
+H: You are going to fight. What could happen?
+
+Q: Which change is part of the fight-or-flight response?
++ Higher blood glucose | Slide 6.
+- Lower cardiac output | It rises.
+- Higher digestive activity | It falls.
+- Lower alertness | It rises.
+E: Slide 6.
+S: 6
+H: The muscles need fuel.
+
+Q: The zona glomerulosa secretes:
++ Aldosterone | Slide 7.
+- Cortisol | Fasciculata.
+- DHEAS | Reticularis.
+- Epinephrine | Medulla.
+E: Slide 7: controlled by the renin-angiotensin system.
+S: 7
+H: The outer zone deals with salt.
+
+Q: Which zone is controlled mainly by renin-angiotensin and not by ACTH?
++ Zona glomerulosa | Slide 7.
+- Zona fasciculata | ACTH.
+- Zona reticularis | ACTH.
+- The medulla | Preganglionic sympathetic fibres.
+E: Slide 7.
+S: 7
+H: Renin is linked to salt and blood pressure.
+
+Q: The adrenal medulla responds in seconds because it is controlled by:
++ Sympathetic nerve fibres | Preganglionic, slide 7.
+- ACTH from the pituitary | The cortex.
+- CRH from the hypothalamus | The pituitary.
+- Angiotensin from the plasma | The glomerulosa.
+E: Slide 7.
+S: 7
+H: A nerve is faster than a hormone.
+
+Q: CRH is secreted by the:
++ Hypothalamus | Slide 8.
+- Anterior pituitary | ACTH.
+- Adrenal cortex | Cortisol.
+- Hippocampus | A brake of the axis.
+E: Slide 8.
+S: 8
+H: R means releasing: this hormone comes first.
+
+Q: A patient takes high doses of cortisone for months. The blood ACTH will be:
++ Low, by negative feedback | Slide 8.
+- High, by negative feedback | Feedback lowers it.
+- High, by lack of cortisol | Cortisone replaces it.
+- Normal, as ACTH ignores cortisol | It depends on it.
+E: Slides 8 and 12: cortisol switches off CRH and ACTH.
+S: 8, 12
+H: The final product tells the first glands to stop.
+
+Q: Which of the following is NOT an effect of cortisol?
++ It lowers blood glucose | It raises it.
+- It reduces inflammation | True.
+- It lets catecholamines act on vessels | Permissive effect.
+- It mobilises the energy stores | True.
+E: Slide 9.
+S: 9
+H: Cortisol is an anti-insulin hormone.
+
+Q: The "permissive" effect of cortisol means that it:
++ Lets other hormones act fully | Slide 9.
+- Replaces the other hormones | It needs them.
+- Blocks the other hormones | The opposite.
+- Acts only when it is alone | The opposite.
+E: Slide 9: catecholamines and glucagon.
+S: 9
+H: It gives a permission to others.
+
+Q: Stress is called chronic when it lasts more than about:
++ One month | Slide 10.
+- One hour | Acute.
+- One day | Acute.
+- One week | Still acute.
+E: Slide 10: acute = hours to a few weeks.
+S: 10
+H: A few weeks can still be acute.
+
+Q: Which disease is NOT favoured by chronic stress on the slides?
++ Addison's disease | A lack of cortisol.
+- Hypertension | Slide 11.
+- Type 2 diabetes | Slide 11.
+- Depression | Slide 11.
+E: Slide 11: cortisol and sympathetic drive stay high.
+S: 11
+H: In one of these diseases cortisol is too low.
+
+Q: When the hippocampus detects a high cortisol level, it:
++ Tells the hypothalamus to stop the axis | Slide 12.
+- Signals to the pituitary to make more ACTH | The opposite.
+- Signals to the adrenal medulla to stop | Not the medulla.
+- Releases its own cortisol into the blood | No.
+E: Slide 12: it acts on the paraventricular nucleus (PVN).
+S: 12
+H: It is the second brake.
