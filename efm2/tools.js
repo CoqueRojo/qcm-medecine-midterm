@@ -59,6 +59,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-26', '#/videos', 'New long videos in every module: 121 videos, one per chapter of the final, about 4 to 5 minutes each, with true or false questions at the end'],
     ['2026-12-25', '#/s3/sem1/end', 'Endocrine Semiology: thyroid, parathyroid, adrenal and diabetes are marked Priority (from the class delegate), with 31 new questions and new final exams'],
     ['2026-12-25', '#/s3/anat3', 'A new look for the whole site. At the top of each module, a trace that lights up as you advance'],
     ['2026-12-25', '#/s3', '28 more real questions in Digestive and Endocrine Semiology, 20 of them from the final 2025, and new final exams of Semiology'],
@@ -69,7 +70,6 @@ window.EFM2TOOLS = (() => {
     ['2026-12-25', '#/s3', 'Essentials: a button in each course summary that keeps only the lines that come up in the exam'],
     ['2026-12-25', '#/s3', '25 real questions of the midterm 2025-26: History of Medicine and Endocrine Semiology'],
     ['2026-12-25', '#/quick', 'Report a mistake: a button on every question, to say what is wrong in it'],
-    ['2026-12-25', '#/videos', 'New long videos: the whole chapter in 5 to 8 minutes, starting with Immune system'],
     ['2026-12-25', '#/final', 'Final exam training: the questions are balanced between all the chapters of the exam'],
     ['2026-12-25', '#/s3/bioc', 'Clinical Biochemistry: the four chapters that are not on the final are marked and left out of the training'],
     ['2026-12-24', '#/s3/vf/vf', 'Vital Functions: a new chapter, Immune system'],
