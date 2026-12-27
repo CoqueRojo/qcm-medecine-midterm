@@ -3,7 +3,8 @@
    node build/finals_build.js            write the papers that do not exist yet (the others never change: SAM compares his marks)
    node build/finals_build.js --new anat3 [...]   draw the papers of these modules again
    node build/finals_build.js --swap vf H 3   a chapter added late: 3 questions of each fixed paper give their place to 3 of chapter H, the rest stays
-   node build/finals_build.js --out bioc     a chapter taken off the exam: only its questions leave the fixed papers, others take their places
+   node build/finals_build.js --out bioc     a chapter taken off the exam: only its questions leave the fixed papers, others take their places.
+                                         Same command after AI questions were dropped: only they are replaced
    Exam 1 = the most likely one: the questions the profs repeat most, about 2 out of 3 from the profs when there are enough.
    Every chapter of the exam is in every paper, in the numbers of finals.js (check() below). "at" = the day the papers of a
    module were drawn again: the site then counts them as new papers, and keeps the marks of the old ones apart.
@@ -59,7 +60,9 @@ function out(mid, sets, qs) {
   sets.forEach((s, k) => {
     let n = 0;
     for (const id of s.ids.slice()) {
-      const old = by[id]; if (ok.has(old.ch)) continue;
+      // an AI question taken off the site (DROP in build/ai): its id says its chapter
+      const gone = by[id] ? null : (id.match(new RegExp(`^(?:ai|fin|pas)${mid}(\\w+)-`)) || [])[1];
+      const old = by[id] || { ch: gone, sub: (qs.find(q => q.ch === gone) || {}).sub, cat: 'gen' }; if (by[id] && ok.has(old.ch)) continue;
       const part = F.CFG[mid].find(p => p.subs.includes(old.sub)), rest = s.ids.filter(x => x !== id).map(x => by[x]), cnt = {}; rest.forEach(q => { cnt[q.ch] = (cnt[q.ch] || 0) + 1; });
       const can = qs.filter(q => q.ch in part.ch && part.subs.includes(q.sub) && F.usable(q) && !q.case && !used.has(q.id) && !rest.some(r => r.sub === q.sub && F.twin(r, q)));
       const score = q => 3 * (part.ch[q.ch] - (cnt[q.ch] || 0)) + (F.isProf(q) === F.isProf(old) ? 6 : 0) + F.likely(q);

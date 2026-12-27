@@ -514,10 +514,10 @@ E: Free bilirubin: from haem, liposoluble, toxic for the brain; the liver conjug
 S: 12, 35
 
 Q: The marker used for the screening of hepatocellular carcinoma in a cirrhotic patient is:
-- Ceruloplasmin | Low in Wilson's disease.
-- Alpha-1-antitrypsin | Hereditary deficiency.
+- Conjugated bilirubin | Cholestasis.
+- Alkaline phosphatase | Cholestasis, bone.
 + Alpha-fetoprotein | A fetal protein that comes back.
-- Lactate dehydrogenase | Non-specific.
+- Alanine aminotransferase | Cytolysis.
 E: AFP rises again in hepatocellular carcinoma.
 S: 45
 
@@ -624,7 +624,7 @@ Q: Regarding calcitonin:
 - It is secreted by the parathyroid glands | By the parafollicular cells of the thyroid.
 + It promotes the fixation of calcium on the bone | It lowers calcaemia.
 - It is a hypercalcemic hormone | Hypocalcaemic.
-- It increases the intestinal absorption of calcium | No direct action on the gut.
+- It increases the renal reabsorption of calcium | It decreases it.
 E: Calcitonin: C cells of the thyroid, lowers calcium and phosphate.
 S: 17
 
