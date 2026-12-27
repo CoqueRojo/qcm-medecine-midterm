@@ -992,8 +992,8 @@ const EFM2 = (() => {
     if (ch) { if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ch.classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe(ch); } else ch.classList.add('go'); }
     // a table wider than a phone scrolls sideways: it must be reachable with the keyboard
     app.querySelectorAll('.sum table.t, .extra').forEach(t => { if (t.scrollWidth > t.clientWidth + 1) t.tabIndex = 0; });
-    // wide drawings take the whole row
-    app.querySelectorAll('.fcard').forEach(f => { const v = f.querySelector('svg') && f.querySelector('svg').viewBox.baseVal; if (v && v.width / v.height > 1.7) f.classList.add('wide'); });
+    // every picture on the same plate, at a readable size, full screen on a tap (figs.js)
+    EFM2FIG.dress(app.querySelector('.sum'));
     // recall mode
     const rc = $('#recall');
     rc.onchange = () => app.querySelectorAll('.sec').forEach(x => x.classList.toggle('hidden', rc.checked));

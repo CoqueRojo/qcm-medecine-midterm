@@ -128,6 +128,15 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 
 `build/mid25.py` → `data/mid25.js`: 25 real questions of the midterm 2025-26 added on 25 Dec 2026 (15 History, 10 Endocrine), no official key, answers checked on the booklet and the slides. It also holds 28 Semiology questions (Digestive, Endocrine): 20 of the final 2025 (`exam`, students' copy, no official key) and 8 of the mock of December 2024 (`other`). Two answers of the students' copy were wrong and are corrected here (sf21, sf28).
 
+## Pictures of the summaries (27 Dec 2026)
+
+SAM found the pictures ugly and badly placed. `figs.js` + `figs.css` (classes `fg-`, full screen `fgz`): `EFM2FIG.dress(article)`, called by `renderSum`, gives the same plate to every `.fig`, `.im` and `.slides figure`. The files in `sum/` are not changed; a new picture written with these classes gets the plate by itself, so no size or style on it.
+
+- Drawings: view box cut to what is drawn, letters of the site, labels of about 14 px. Beside the text if the labels stay at 11 px or more there, else above it.
+- "(slide 44)" at the end of a caption goes to the right of the line. Lecture pictures and photos: full rows of equal height. Drawings on paper are told from photos by their corners.
+- A tap opens the picture full screen (arrows, swipe, a second tap = bigger, Escape). Small labels on a phone are read there.
+- Test: `build/tests/figs.js` (all the chapters, computer and phone).
+
 ## Essentials (25 Dec 2026)
 
 SAM asked for a button that keeps, in a chapter summary, only the sentences that come up in the exam. "Full chapter | Essentials" under the title; the choice stays on the device (`localStorage efm2-ess`). Essentials shows the kept lines and the test, nothing else.
