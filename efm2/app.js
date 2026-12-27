@@ -1641,13 +1641,16 @@ const EFM2 = (() => {
     const which = { all: '', new: 'new only', bad: 'my mistakes', star: 'starred', due: 'to review' }[p.which];
     const fsum = [`${offHere.length && !p.chs ? 'every chapter of the final' : sel.size === chsAll.filter(c => all.some(q => q.ch === c.id)).length ? 'all chapters' : sel.size + ' chapter' + (sel.size > 1 ? 's' : '')}`, which, mixOn ? (prac ? '+ prof questions' : '+ AI questions') : '', p.order === 'rand' ? 'shuffled' : '', p.bal !== false ? 'exam: same number per chapter' : ''].filter(Boolean).join(' · ');
     const live = SESS && !SESS.done && SESS.mod === mid && (!(fs || mt) || SESS.back === back);
+    // SAM (27 Dec 2026): a short set with the answer after each question, not always every question of the page
+    const sizes = [10, 20, 30, 50].filter(n => n < sel2.length), pn = sizes.includes(p.pn) ? p.pn : 0;
     h += `<section class="launch">
       <div class="lv"><div class="lv-big"><span class="lv-n${v.ans ? '' : ' dim'}">${v.mem}<small>%</small></span><span class="lv-l">in memory</span></div>
         <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Points</dt><dd>${v.ans ? fp(v.pts) + '<small>/' + v.ans + '</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
       <div class="la">
         ${live ? `<a class="btn go" href="#/q">Continue <span class="small">${SESS.i + 1}/${SESS.ids.length}</span></a>` : ''}
         ${!mt && fs && prac !== 'td' && prac !== 'cas' ? `<a class="btn${live ? '' : ' go'}" href="${PASS.link(mid, fs.id, p.chs && p.chs.length && p.chs.length < 6 ? chsAll.filter(c => sel.has(c.id)).map(c => c.id) : null)}">New questions, never the same</a>` : ''}
-        <button class="btn ${live || (!mt && fs && prac !== 'td' && prac !== 'cas') ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${sel2.length} question${sel2.length === 1 ? '' : 's'}</button>
+        ${sizes.length ? `<div class="la-n"><span id="lan">How many questions, with the answer after each one</span><div class="seg" role="group" aria-labelledby="lan">${sizes.concat(0).map(n => `<button type="button" data-pn="${n}" class="${n === pn ? 'on' : ''}" aria-pressed="${n === pn}">${n || 'All'}</button>`).join('')}</div></div>` : ''}
+        <button class="btn ${live || (!mt && fs && prac !== 'td' && prac !== 'cas') ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${pn || sel2.length} question${(pn || sel2.length) === 1 ? '' : 's'}</button>
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>${examLbl(p, sel2.length)}</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
@@ -1699,6 +1702,7 @@ const EFM2 = (() => {
     app.querySelectorAll('[data-ks]').forEach(b => b.onchange = () => { const v = b.dataset.ks; p.ks = b.checked ? [...new Set([...p.ks, v])] : p.ks.filter(x => x !== v); save(); again(); });
     app.querySelectorAll('[data-which]').forEach(b => b.onchange = () => { p.which = b.dataset.which; save(); again(); });
     app.querySelectorAll('[data-mix]').forEach(b => b.onchange = () => { p.mix = b.checked; save(); again(); });
+    app.querySelectorAll('[data-pn]').forEach(b => b.onclick = () => { p.pn = +b.dataset.pn; save(); again(); const x = $(`#app [data-pn="${b.dataset.pn}"]`); if (x) x.focus({ preventScroll: true }); });
     app.querySelectorAll('[data-why]').forEach(b => b.onchange = () => { WHY.setFirst(b.checked); again(); });
     app.querySelectorAll('[data-bal]').forEach(b => b.onchange = () => { p.bal = b.checked; save(); again(); });
     app.querySelectorAll('[data-ev]').forEach(b => b.onchange = () => { p.ev = b.dataset.ev === '1'; save(); again(); });
@@ -1725,7 +1729,7 @@ const EFM2 = (() => {
       p.n = +$('#exn').value; p.min = +$('#exm').value; save();
       let ids = sel2.map(q => q.id);
       if (exam) { ids = p.n && p.bal !== false ? balanced(ids, p.n) : byCase(ids); if (p.n) ids = cutCases(ids, p.n); }
-      else if (p.order === 'rand') ids = byCase(ids);
+      else { if (pn) ids = fewer(ids, pn); if (p.order === 'rand') ids = byCase(ids); }
       startSession(mid, ids, exam ? 'exam' : 'practice', (exam ? 'Exam · ' : '') + (mixOn ? 'Prof + AI · ' : prac ? pk.t + ' · ' : '') + (mt ? mt.short : m.title + (p.sub !== 'all' ? ' · ' + sub(m, p.sub).title : '')), exam ? examMin(p, ids.length) : 0, back, exam && p.ev !== false);
     });
   }
@@ -1735,6 +1739,22 @@ const EFM2 = (() => {
     const g = [], at = {};
     for (const id of ids) { const k = (QBY[id] && QBY[id].tdc) || id; if (!(k in at)) { at[k] = g.length; g.push([]); } g[at[k]].push(id); }
     return shuffle(g).flat();
+  }
+  // n questions out of ids, in the order of ids: never seen or missed last time first, then the others; the same number per
+  // chapter when it can. The questions of one patient stay together: the last one that does not fit is left out.
+  function fewer(ids, n) {
+    const units = new Map();
+    for (const id of ids) { const q = QBY[id], k = q.tdc || (q.case ? q.ch + q.case : id); if (!units.has(k)) units.set(k, { ch: q.ch, ids: [] }); units.get(k).ids.push(id); }
+    const todo = u => u.ids.some(id => { const r = S.q[id]; return !r || !r.a || !r.l; });
+    const all = shuffle([...units.values()]), got = new Set(), per = {}; let tot = 0;
+    for (const tier of [all.filter(todo), all.filter(u => !todo(u))]) for (;;) {
+      const fit = tier.filter(u => !got.has(u) && tot + u.ids.length <= n); if (!fit.length) break;
+      const u = fit.reduce((a, b) => (per[b.ch] || 0) < (per[a.ch] || 0) ? b : a);
+      got.add(u); per[u.ch] = (per[u.ch] || 0) + u.ids.length; tot += u.ids.length;
+    }
+    if (!tot && all.length) got.add(all[0]);   // every patient has more questions than asked
+    const keep = new Set([...got].flatMap(u => u.ids));
+    return ids.filter(id => keep.has(id));
   }
   // the exam asked for (10, 20, 40, 60 or all, in 15, 30 or 60 min) and what there really is: fewer questions get
   // the same pace, rounded up to 5 min (40 questions in 60 min → 29 questions in 45 min)

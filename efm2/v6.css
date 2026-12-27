@@ -575,5 +575,10 @@ section.sec{border-radius:var(--r3)}
   .du-mods button{font-size:12.5px;padding:13px 2px}
   .setts .seg button{padding-left:5px;padding-right:5px;font-size:13px}
 }
+/* how many questions, above Start on the question pages */
+.la-n{display:grid;gap:5px;min-width:0}
+.la-n>span{color:var(--muted);font-size:14px;font-weight:600}
+.la-n .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.la-n .seg button{min-height:44px;padding:8px 5px}
 @media (max-width:360px){[data-cho] b{hyphens:auto;overflow-wrap:anywhere}}
 @media print{.trc{display:none!important}.plate,.monitor,.station{background:none!important;color:#000!important}}
