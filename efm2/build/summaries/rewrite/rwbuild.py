@@ -141,6 +141,12 @@ def build(efm2, key):
     for f, arg, lines in parse(txt):
         body = lambda: B.render([(i, t) for i, t in lines])
         if f == 'meta': continue
+        elif f == 'radar':   # "- old text => new text": corrects a line of the radar kept from the original
+            for i, t in lines:
+                old, new = [x.strip() for x in t[2:].split(' => ')]
+                hit = [r for r in d['radar'] if r['t'] == old]
+                if len(hit) != 1: raise SystemExit(f'{key}: radar line not found: {old}')
+                hit[0]['t'] = new
         elif f == 'where': d['where'] = inl(arg)
         elif f == 'figs': d['figs'] = [B.fig(x.strip()) for x in arg.split(',') if x.strip()] if arg != 'none' else []
         elif f == 'story':

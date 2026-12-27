@@ -1172,6 +1172,7 @@ S: 17
 H: What does the liver make, and what does it remove?
 
 Q: Regarding the pre-analytical phase of transaminases:
+DROP
 + Hemolysis falsely increases AST | 20 times more in red cells.
 + Physical exercise increases AST | It is also in the muscle.
 - Hemolysis falsely decreases ALT | It does not lower it.
@@ -1190,6 +1191,7 @@ S: 22
 H: Leave the liver.
 
 Q: Regarding lactate dehydrogenase (LDH):
+DROP
 + It has five isoenzymes | LDH1 to LDH5.
 + LDH1 is more abundant in the heart | LDH5 in the liver.
 - It is specific to the liver cells | Many tissues.
@@ -1226,7 +1228,7 @@ S: 31
 H: A physiological change, limited in time.
 
 Q: Gamma-glutamyl transferase (GGT) can increase in case of:
-+ Diabetes | Extrahepatic cause.
++ Alcohol consumption | A high GGT alone: chronic alcoholism.
 + Phenobarbital intake | Drug induction.
 + Cholestasis | With ALP.
 - Bone fracture | ALP, not GGT.
@@ -1262,8 +1264,8 @@ S: 38
 H: Think of a blocked pipe.
 
 Q: Hyperammonemia can be due to:
-+ An enzyme deficiency of the urea cycle | Hereditary.
-+ A severe hepatic insufficiency | Acquired.
++ A severe hepatic insufficiency | The cells no longer transform ammonium.
+- A moderate rise in the transaminases | Cytolysis, not a loss of function.
 - An excessive intake of glucose | Ammonium comes from proteins.
 - An increase in the synthesis of urea | It would lower ammonium.
 E: The liver no longer makes urea.
@@ -1271,6 +1273,7 @@ S: 40
 H: Think of the cycle that removes it.
 
 Q: Regarding ceruloplasmin:
+DROP
 + It transports copper in the blood | Slide 46.
 + It is collapsed in Wilson's disease | Copper accumulates.
 - It transports iron in the blood | Transferrin.
@@ -1742,6 +1745,7 @@ S: 17
 H: Both ions leave in the urine.
 
 Q: Calcitonin has no direct action on:
+DROP
 + The intestine | Slide 17.
 - The bone | It fixes the minerals.
 - The kidney | It lowers the reabsorption.
@@ -1968,6 +1972,7 @@ S: 23
 H: Three muscles suffer: skeletal, smooth, cardiac.
 
 Q: Variations in blood chloride are usually:
+DROP
 + Parallel to those of sodium | Slide 25.
 + Opposite to those of bicarbonate | Slide 25.
 - Opposite to those of sodium | Parallel.
@@ -1977,6 +1982,7 @@ S: 25
 H: It follows its partner in the cooking salt.
 
 Q: Hypochloremia can be caused by:
+DROP
 + Vomiting | Loss of gastric acid.
 + Diuretics | Loss in the urine.
 - Dehydration | Hyperchloremia.

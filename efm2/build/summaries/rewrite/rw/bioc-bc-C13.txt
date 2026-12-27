@@ -12,7 +12,7 @@ Cell membranes are **semi-permeable**. Na⁺ is pumped out by the **Na⁺/K⁺ A
 # Who regulates
 **Thirst** and water shifts act outside the kidney. In the kidney, **ADH** reabsorbs water alone, **renin–angiotensin–aldosterone** reabsorbs water and sodium, and **ANP** from the atria makes the kidney lose water and sodium and opens the vessels (s19).
 # The ionogram
-Sodium 135–145, potassium 3.5–5.5, chloride 95–108 mmol/L. Never sample K⁺ on a haemolysed tube (falsely high) and never use sodium heparin or EDTA. Plasma osmolarity is 280–295 mOsm/L; **natraemia reflects it**. Potassium above **6.5 mmol/L** threatens life through cardiac conduction disorders (s20–31).
+Sodium 135–145, potassium 3.5–5.5 mmol/L. Never sample K⁺ on a haemolysed tube (falsely high) and never use sodium heparin or EDTA. Plasma osmolarity is 280–295 mOsm/L; **natraemia reflects it**. Potassium above **6.5 mmol/L** threatens life through cardiac conduction disorders (s20–31).
 @chain Reading water and ions
 - weight change → water gained or lost
 - natraemia → osmolarity → intracellular water
@@ -30,7 +30,7 @@ Sodium 135–145, potassium 3.5–5.5, chloride 95–108 mmol/L. Never sample K�
 - What are the hydrostatic and oncotic pressures? Where does each win?
 - Roles of ADH, RAAS and ANP?
 - Sampling precautions for the ionogram?
-- Na⁺, K⁺, Cl⁻ normal values and roles? Causes of hypo- and hypernatraemia, hypo- and hyperkalaemia?
+- Na⁺, K⁺: normal values and roles? Causes of hypo- and hypernatraemia, hypo- and hyperkalaemia?
 - Define osmolality and osmolarity; formula; normal value; hypertonic vs hypotonic? Dehydration and hyperhydration types?
 @prof
 - JUN23 Q40: K⁺ has an **intracellular osmotic** role, sets **excitability**, **7 mmol/L = poor prognosis** · ✗NOT the main plasma cation (sodium).
@@ -87,7 +87,7 @@ tags: [["sl", "Slides"]]
 - [fc ADH] made by the hypothalamus, released by the pituitary · reabsorbs !!water alone!! in the collecting tubes
 - [fc RAAS] low BP → **renin** (kidney) → angiotensin I → II → **aldosterone** (adrenal cortex) → reabsorbs **water and sodium**
 - [fc ANP] from the cardiac **atria** · diuretic, natriuretic, **vasodilator** → BP ↓
-@sec The ionogram and sodium (slides 20–24)
+@sec The ionogram and sodium (slides 18–21)
 key: Venous serum, no haemolysis, no sodium heparin or EDTA; Na⁺ 135–145 sets extracellular osmotic pressure.
 cue: Explores? | Storage? | Haemolysis? | Forbidden tubes? | False hyponatraemia? | Na⁺ share? | Roles? | Normal? | Hyponatraemia? | Hypernatraemia?
 tags: [["ex", "asked 2×"]]
@@ -97,18 +97,16 @@ tags: [["ex", "asked 2×"]]
 - [fc Sodium] main !!extracellular!! cation (90 %) · extracellular osmotic pressure and water balance · regulated by the **kidney** · **135–145 mmol/L**
 - [cs Hyponatraemia] sodium losses (renal, digestive) · or too much water: pure or hypotonic water, **ADH** hypersecretion
 - [cs Hypernatraemia] sodium intake > water (hypertonic serum) · or water deficit: low intake, losses (renal: diuretics, hyperglycaemia · skin and lungs: fever, hyperventilation, heat · gut: diarrhoea)
-@sec Potassium and chloride (slides 25–28)
-key: K⁺ 3.5–5.5 mmol/L, the intracellular cation of excitability; above 6.5 the heart is at risk. Cl⁻ 95–108 follows sodium.
-cue: K⁺ roles? | Normal? | Regulated by? | Hypokalaemia signs? | Causes? | Hyperkalaemia danger? | Causes? | Cl⁻ normal? | Varies with?
+@sec Potassium (slides 22–24)
+key: K⁺ 3.5–5.5 mmol/L, the intracellular cation of excitability; above 6.5 the heart is at risk.
+cue: K⁺ roles? | Normal? | Regulated by? | Hypokalaemia signs? | Causes? | Hyperkalaemia danger? | Causes?
 tags: [["ex", "asked 2×"]]
 - [fc Potassium] main !!intracellular!! cation · intracellular **osmotic** pressure · **cell excitability** · regulated by the kidney · **3.5–5.5 mmol/L**
 - [sg Hypokalaemia] < 3.5 · constipation · cramps, hypotonia · cardiac signs (severity)
 - [cs Hypokalaemia causes] digestive losses (vomiting, diarrhoea) · renal losses (**hyperaldosteronism**, tubular nephropathy) · low intake (anorexia, parenteral nutrition without K⁺)
 - [sg Hyperkalaemia] > 5.5 · !!> 6.5 mmol/L = vital!!: cardiac conduction disorders, neuromuscular disorders
 - [cs Hyperkalaemia causes] IV potassium overload · **renal failure** · cell lysis (burns)
-- [fc Chloride] main extracellular **anion** · **95–108 mmol/L** · parallel to sodium, opposite to bicarbonate · food salt
-- [cs Chloride] hyperchloraemia > 110: KCl or NaCl infusion, tubulopathy, dehydration · hypochloraemia < 90: vomiting, diuretics
-@sec Osmolality and water disorders (slides 28–30)
+@sec Osmolality and water disorders (slides 27–30)
 key: Osmolality ≈ 2 (Na + K) + urea + glucose; natraemia reflects it; dehydration and hyperhydration are extra- or intracellular.
 cue: Osmolality? | Osmolarity? | Formula? | Normal? | Measured by? | Hypertonic? | Hypotonic? | SI unit? | ECF dehydration? | ICF dehydration? | Oedema? | ICF hyperhydration?
 tags: [["ex", "asked 4×"]]
@@ -122,7 +120,7 @@ tags: [["ex", "asked 4×"]]
 - [cs Extracellular hyperhydration] **oedema**, sodium excess: renal failure, **heart failure**, cirrhosis
 - [cs Intracellular hyperhydration] plasma osmolality falls: low sodium (loss or **dilution**)
 box cwp CHECK WITH PROF:
-  > Slide 28 gives 280–300 mOsm/kg H₂O for the calculated osmolality, slide 29 gives 280–295 mOsm/L for osmolarity; and the slide's hypochloraemia threshold (< 90) is below the lower normal chloride (95) ⚠.
+  > Slide 27 gives 280–300 mOsm/kg H₂O for the calculated osmolality, slide 28 gives 280–295 mOsm/L for osmolarity ⚠.
 @memo
 - Water 60 % of weight (42 L) · infants 75 %, elderly < 60 % · ✗NOT 20 % · ✗NOT higher in the elderly.
 - Intracellular 40–50 % · interstitial 15 % · plasma 5 %.
@@ -138,9 +136,9 @@ box cwp CHECK WITH PROF:
 - {tp TRAP} High triglycerides or proteins give a false hyponatraemia.
 - {tp TRAP} Water goes towards the **more** concentrated side.
 - {cl CLINIC} Renal failure with K⁺ 7 mmol/L → risk of cardiac arrest: emergency.
-- {cl CLINIC} Child with gastroenteritis, weight loss, dry mucosa → extracellular dehydration.
+- {cl CLINIC} Vomiting and diarrhoea, weight loss, dry mucosa → loss of water and sodium → extracellular dehydration.
 - {mn MNEMONIC} **Na⁺ Next door (outside), K⁺ Kept inside**.
-@in3 Water is 60 % of body weight (more in infants, less in the elderly), split into intracellular (40–50 %, K⁺) and extracellular fluid (interstitial 15 % + plasma 5 %, Na⁺ and Cl⁻). It crosses semi-permeable membranes by osmosis towards the more concentrated side, and at the capillary hydrostatic pressure pushes it out while protein oncotic pressure pulls it back; ADH, aldosterone and ANP adjust it in the kidney. The ionogram (Na⁺ 135–145, K⁺ 3.5–5.5, Cl⁻ 95–108 mmol/L; no haemolysis) and osmolarity (280–295 mOsm/L, ≈ 2 (Na + K) + urea + glucose) diagnose sodium, potassium and water disorders; K⁺ above 6.5 is a vital emergency.
+@in3 Water is 60 % of body weight (more in infants, less in the elderly), split into intracellular (40–50 %, K⁺) and extracellular fluid (interstitial 15 % + plasma 5 %, Na⁺ and Cl⁻). It crosses semi-permeable membranes by osmosis towards the more concentrated side, and at the capillary hydrostatic pressure pushes it out while protein oncotic pressure pulls it back; ADH, aldosterone and ANP adjust it in the kidney. The ionogram (Na⁺ 135–145, K⁺ 3.5–5.5 mmol/L; no haemolysis) and osmolarity (280–295 mOsm/L, ≈ 2 (Na + K) + urea + glucose) diagnose sodium, potassium and water disorders; K⁺ above 6.5 is a vital emergency.
 @cards
 # Water
 - Water is about {{60}} % of body weight.
@@ -166,7 +164,7 @@ box cwp CHECK WITH PROF:
 # Ionogram
 - Normal natraemia: 135–{{145}} mmol/L.
 - Normal kalaemia: 3.5–{{5.5}} mmol/L.
-- Normal chloraemia: 95–{{108}} mmol/L.
+- Hyperkalaemia can come from {{renal}} failure.
 - Haemolysis gives a falsely {{high}} potassium.
 - Hypertriglyceridaemia can give a false hypo{{natraemia}}.
 - Kalaemia above {{6.5}} mmol/L is life-threatening.

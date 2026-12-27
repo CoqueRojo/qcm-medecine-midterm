@@ -12,7 +12,7 @@ Calcium is absorbed mainly in the **duodenum**: actively (vitamin D-dependent, s
 # Other hormones touch bone
 Estrogens raise calcium absorption and bone mineralisation; thyroid hormones raise calcium absorption and bone turnover; cortisol lowers both. They act on bone but are !!not regulators!! of the calcium–phosphate balance (s20).
 # The lab
-Calcium is taken fasting in the morning, without a tight or long tourniquet and !!never on EDTA, citrate or oxalate!!. Normal: **85–105 mg/L** (2.25–2.60 mmol/L). Because half is bound to protein, correct it for albumin when protein is low. Phosphate: 30–40 mg/L in adults. **PTH** is asked in hypercalcaemia, **vitamin D** in hypocalcaemia (s21–23).
+Calcium is taken fasting in the morning, without a tight or long tourniquet and !!never on EDTA, citrate or oxalate!!. Because half is bound to protein, correct it for albumin when protein is low. **PTH** is asked in hypercalcaemia, **vitamin D** in hypocalcaemia (s21–23).
 @chain Who does what
 - PTH (parathyroids): Ca ↑, P ↓
 - calcitriol (liver → kidney): Ca ↑, P ↑
@@ -29,7 +29,9 @@ Calcium is taken fasting in the morning, without a tight or long tourniquet and 
 - PTH: source, size, active fragment, effects on Ca and P?
 - Calcitriol: how is it made? Its 3 effects?
 - Calcitonin: source, effects?
-- Calcium sampling precautions, normal values, correction for albumin? When ask PTH or vitamin D?
+- Calcium sampling precautions, correction for albumin? When ask PTH or vitamin D?
+@radar
+- No EDTA/citrate/oxalate for calcium; 85–105 mg/L => No EDTA/citrate/oxalate for calcium; morning, fasting
 @prof
 - JUN23 Q47: PTH acts on the **digestive tract** and **bone**, is **hypercalcaemic** · ✗NOT made by parafollicular cells (those make calcitonin).
 - Set Q45: PTH **raises calcium**, **lowers phosphate** · ✗NOT lower renal calcium reabsorption · ✗NOT higher gut phosphate absorption.
@@ -83,7 +85,7 @@ tags: [["ex", "asked 2×"]]
 - [fc On phosphate] the kidney loses phosphate → !!hypophosphataemic!!
 @sec Calcitriol and calcitonin (slides 17–19)
 key: Calcitriol raises both calcium and phosphate; calcitonin lowers both.
-cue: Calcitriol: 2 steps? | Most active form? | Bone? | Gut? | Kidney? | Calcitonin source? | Its 3 actions?
+cue: Calcitriol: 2 steps? | Most active form? | Bone? | Gut? | Kidney? | Calcitonin source? | Its 2 actions?
 tags: [["ex", "asked 5×"]]
 - [fc Vitamin D] two hydroxylations: **liver** → 25-OH cholecalciferol · **kidney** → !!1,25-(OH)₂ cholecalciferol = calcitriol!!, the most active
 - [fc Calcitriol, bone] resorption of old bone ↑ · new bone mineralisation ↑
@@ -92,7 +94,7 @@ tags: [["ex", "asked 5×"]]
 - [fc Result] !!hypercalcaemic and hyperphosphataemic!!
 fig: S7.1
 - [fc Calcitonin] made by the thyroid **parafollicular (C) cells** as a prohormone
-- [fc Calcitonin actions] bone: **fixes** calcium and phosphate · gut: no direct action · kidney: reabsorption ↓ → !!hypocalcaemic, hypophosphataemic!!
+- [fc Calcitonin actions] bone: **fixes** calcium and phosphate · kidney: reabsorption ↓ → !!hypocalcaemic, hypophosphataemic!!
 box cwp CHECK WITH PROF:
   > Slide 18 writes "first hydroxylation liver in C1, second kidney in C25". Biochemistry books give the liver to **C25** and the kidney to **C1** (25-OH then 1,25-(OH)₂), as the names say ⚠ {bs BEYOND THE SLIDES}.
 @sec Other hormones and bone (slide 20)
@@ -104,14 +106,12 @@ tags: [["sl", "Slides"]]
 - [fc Cortisol] bone mineralisation ↓ · calcium absorption ↓ (side effect of corticotherapy)
 @sec Exploring the balance (slides 21–23)
 key: Fasting morning calcium, no chelating anticoagulant, corrected for albumin; phosphate fasting; PTH for high calcium, vitamin D for low.
-cue: Sampling? | Tourniquet? | Forbidden tubes? | Normal? | Correction? | Phosphate? | PTH when? | Vitamin D when?
+cue: Sampling? | Tourniquet? | Forbidden tubes? | Correction? | Phosphate? | PTH when? | Vitamin D when?
 tags: [["sl", "Slides"]]
-- [tr Calcium] morning, **fasting** · tourniquet not too tight, not too long (stasis → proteins and calcium ↑) · !!no EDTA, citrate, oxalate!! (they bind calcium)
-- [ts Calcium normal] **85–105 mg/L** (2.25–2.60 mmol/L) · usually with phosphate
-- [ts Calciuria] 24 h urine · plastic or decalcified glass bottle
+- [tr Calcium] morning, **fasting** · tourniquet not too tight, not too long (stasis → proteins and calcium ↑) · !!no EDTA, citrate, oxalate!! (they bind calcium) · usually measured with phosphate
 - [ts Correction] protein changes move calcium (50 % bound) → in **hypoproteinaemia** use the corrected calcium
 - [ts Formula] corrected Ca = measured Ca (mmol/L) + (40 − albumin g/L) / 40
-- [ts Phosphate] morning, fasting · inorganic only · adult **30–40 mg/L** · child 40–60 mg/L
+- [ts Phosphate] morning, fasting · inorganic only
 - [ts PTH] for **hypercalcaemia** (cancer: PTH-like paraneoplastic syndrome)
 - [ts Vitamin D] low → for **hypocalcaemia**
 @memo
@@ -122,7 +122,7 @@ tags: [["sl", "Slides"]]
 - PTH: parathyroids, Ca ↑, P ↓ · ✗NOT parafollicular cells.
 - Calcitriol: liver + kidney, Ca ↑ and P ↑ · ✗NOT made by the parathyroids.
 - Calcitonin: thyroid C cells, Ca ↓, P ↓.
-- Calcium: fasting, no EDTA/citrate/oxalate, 85–105 mg/L, correct for albumin.
+- Calcium: fasting, no EDTA/citrate/oxalate, correct for albumin.
 @trap
 - {tp TRAP} PTH lowers phosphate; calcitriol raises it. Both raise calcium.
 - {tp TRAP} Parafollicular (C) cells make **calcitonin**, not PTH.
@@ -131,7 +131,7 @@ tags: [["sl", "Slides"]]
 - {cl CLINIC} Cancer patient with high calcium → think of a PTH-like paraneoplastic secretion.
 - {cl CLINIC} Chronic kidney disease: no renal 1-hydroxylation → low calcitriol, low calcium, high PTH (C8).
 - {mn MNEMONIC} **PTH = Phosphate Trashing Hormone**.
-@in3 Calcium (1 kg, 99 % in bone; serum half free, half on albumin) and phosphorus (600 g, 85 % in bone) are absorbed in the gut, stored in bone and reabsorbed by the kidney (95 % and 90 %). PTH from the parathyroids raises calcium and lowers phosphate, calcitriol (liver then kidney) raises both, and calcitonin from the thyroid C cells lowers both, all through gut, bone and kidney. Calcium is taken fasting, never on EDTA, citrate or oxalate (85–105 mg/L), corrected for albumin; PTH is asked in hypercalcaemia and vitamin D in hypocalcaemia.
+@in3 Calcium (1 kg, 99 % in bone; serum half free, half on albumin) and phosphorus (600 g, 85 % in bone) are absorbed in the gut, stored in bone and reabsorbed by the kidney (95 % and 90 %). PTH from the parathyroids raises calcium and lowers phosphate, calcitriol (liver then kidney) raises both, and calcitonin from the thyroid C cells lowers both, all through gut, bone and kidney. Calcium is taken fasting, never on EDTA, citrate or oxalate, and corrected for albumin; PTH is asked in hypercalcaemia and vitamin D in hypocalcaemia.
 @cards
 # Roles and calcium
 - Storing energy as ATP is a role of {{phosphorus}}.
@@ -162,8 +162,8 @@ tags: [["sl", "Slides"]]
 - Cortisol decreases bone {{mineralisation}}.
 # Lab
 - Calcium must not be taken on EDTA, citrate or {{oxalate}}.
-- Normal serum calcium: 85–{{105}} mg/L.
+- A tourniquet kept too long falsely {{raises}} calcium.
 - Calcium is corrected for {{albumin}} in hypoproteinaemia.
-- Normal adult phosphate: 30–{{40}} mg/L.
+- Only {{inorganic}} phosphorus is measured in the blood.
 - PTH is measured in {{hypercalcaemia}}.
 - Vitamin D is measured in {{hypocalcaemia}}.
