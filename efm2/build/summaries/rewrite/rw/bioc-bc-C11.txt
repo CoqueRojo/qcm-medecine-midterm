@@ -85,7 +85,7 @@ tags: [["ex", "asked 2×"]]
 - [fc On phosphate] the kidney loses phosphate → !!hypophosphataemic!!
 @sec Calcitriol and calcitonin (slides 17–19)
 key: Calcitriol raises both calcium and phosphate; calcitonin lowers both.
-cue: Calcitriol: 2 steps? | Most active form? | Bone? | Gut? | Kidney? | Calcitonin source? | Its 2 actions?
+cue: Calcitriol: 2 steps? | Most active form? | Bone? | Gut? | Kidney? | Calcitonin source? | Its actions?
 tags: [["ex", "asked 5×"]]
 - [fc Vitamin D] two hydroxylations: **liver** → 25-OH cholecalciferol · **kidney** → !!1,25-(OH)₂ cholecalciferol = calcitriol!!, the most active
 - [fc Calcitriol, bone] resorption of old bone ↑ · new bone mineralisation ↑
@@ -94,7 +94,7 @@ tags: [["ex", "asked 5×"]]
 - [fc Result] !!hypercalcaemic and hyperphosphataemic!!
 fig: S7.1
 - [fc Calcitonin] made by the thyroid **parafollicular (C) cells** as a prohormone
-- [fc Calcitonin actions] bone: **fixes** calcium and phosphate · kidney: reabsorption ↓ → !!hypocalcaemic, hypophosphataemic!!
+- [fc Calcitonin actions] bone: **fixes** calcium and phosphate · gut: !!no direct action!! · kidney: reabsorption ↓ → !!hypocalcaemic, hypophosphataemic!!
 box cwp CHECK WITH PROF:
   > Slide 18 writes "first hydroxylation liver in C1, second kidney in C25". Biochemistry books give the liver to **C25** and the kidney to **C1** (25-OH then 1,25-(OH)₂), as the names say ⚠ {bs BEYOND THE SLIDES}.
 @sec Other hormones and bone (slide 20)

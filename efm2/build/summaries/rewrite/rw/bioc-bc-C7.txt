@@ -8,7 +8,7 @@ Old red cells release **free bilirubin**, toxic for the brain; the liver conjuga
 # Tests: early but not specific
 Liver tests are **non-invasive**, **sensitive** (abnormal early) but !!not specific!!, so we never read one value alone. Read together, they tell which of the 3 syndromes is present and how severe it is (s3–4, s17–18).
 # Cytolysis: broken cells
-When liver cells die, their enzymes, **AST and ALT**, leak into the blood. **ALT** is the more liver-specific; AST is also in heart and muscle. The rise follows the number of dead cells: huge in **acute hepatitis**, moderate in chronic disease and cholestasis (s19–24).
+When liver cells die, their enzymes leak into the blood: **AST, ALT** and LDH. **ALT** is the more liver-specific; AST is also in heart and muscle. The rise follows the number of dead cells: huge in **acute hepatitis**, moderate in chronic disease and cholestasis (s19–24).
 # Cholestasis: blocked bile
 If bile cannot flow (stone or cancer outside the liver; hepatitis, cirrhosis or metastases inside), it backs up into blood: **ALP**, **GGT** and **conjugated bilirubin** rise (jaundice), bile acids rise (itching), cholesterol can double. Without bile in the gut, stools are pale and fatty and vitamin K is lost (bleeding) (s25–38).
 # Insufficiency: lost functions
@@ -79,19 +79,22 @@ cue: 5 causes of liver disease? | Cytolysis? | Cholestasis? | Insufficiency? | T
 tags: [["sl", "Slides"]]
 - [cs Causes] acute hepatitis (viral, toxic) · chronic hepatitis · bile duct obstruction · alcoholic cirrhosis · genetic metabolic diseases
 | Syndrome | Tests |
-| **cytolysis** (cell damage) | AST, ALT |
+| **cytolysis** (cell damage) | AST, ALT · LDH |
 | **cholestasis** (bile retention) | ALP · GGT · bilirubin |
 | **insufficiency** (lost function) | ammonium · albumin · clotting factors |
-@sec Cytolysis: AST, ALT (slides 19–22)
+@sec Cytolysis: AST, ALT, LDH (slides 19–24)
 key: ALT is the liver one; the rise measures the necrosis: huge in acute hepatitis.
-cue: Where are they? | AST specific? | ALT? | Big rise? | Moderate? | AST alone?
+cue: Where are they? | AST specific? | ALT? | Haemolysed tube? | Drugs? | Big rise? | Moderate? | AST alone? | LDH?
 tags: [["ex", "asked 5×"]]
 - [fc Transaminases] **intracellular** enzymes · the most used tests · measure the **lysis** of liver cells and its **degree**
 - [fc AST] !!not liver-specific!!: mainly heart and muscle
 - [fc ALT] **more liver-specific**
+- [tr Haemolysis] AST and ALT falsely !!high!!, never low (red cells hold 20× more AST than plasma)
+- [fc Drugs, alcohol] **both ↑**
 - [fc Big rise] !!acute hepatitis!! (viral, toxic, drug, ischaemic) · extensive necrosis
 - [fc Moderate rise] chronic hepatitis, cholestasis
 - [fc AST alone] **myocardial infarction** · skeletal muscle damage
+- [fc LDH] in many tissues → **non-specific** · ↑ with AST and ALT in cytolysis · ✗NOT a sign of cholestasis
 @sec Cholestasis (slides 25–30)
 key: Bile backs up into the blood: what it carries rises (bile acids, bilirubin, cholesterol), and the gut misses it.
 cue: Definition? | Extrahepatic causes? | Intrahepatic? | 3 gut consequences? | Bile acids? | Bilirubin? | Cholesterol? | Enzymes?
@@ -138,7 +141,7 @@ tags: [["sl", "Slides"]]
 - [ts AFP] main plasma protein of **fetal life**, falls after birth · rises again in !!hepatocellular carcinoma!! · used to follow cirrhosis and chronic hepatitis (screening)
 @memo
 - Liver: protein synthesis, detoxification, bile · ✗NOT insulin.
-- Cytolysis = AST, ALT · ALT more liver-specific · ✗NOT both specific · big rise in acute hepatitis, ✗NOT chronic.
+- Cytolysis = AST, ALT (LDH follows) · ALT more liver-specific · ✗NOT both specific · big rise in acute hepatitis, ✗NOT chronic.
 - Cholestasis = ALP, GGT, conjugated bilirubin · ✗NOT LDH, glucose, protein.
 - ALP high in children, pregnancy, men, fracture healing · ✗NOT adults more than children.
 - GGT: most sensitive liver marker · isolated high = alcohol.
@@ -172,6 +175,8 @@ tags: [["sl", "Slides"]]
 - Transaminases rise most in acute {{hepatitis}}.
 - AST rising alone suggests a muscle damage or a myocardial {{infarction}}.
 - Transaminases rise only moderately in {{chronic}} hepatitis.
+- A haemolysed tube gives a falsely {{high}} AST and ALT.
+- LDH is {{non-specific}} for the liver.
 # Cholestasis
 - Cholestasis raises ALP, GGT and conjugated {{bilirubin}}.
 - Bile acids in the blood cause {{pruritus}}.
