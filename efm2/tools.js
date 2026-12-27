@@ -59,7 +59,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
-    ['2026-12-27', '#/s3/bioc/bc/summary', 'Lighter Clinical Biochemistry: what is greyed out on the slides (liver, calcium, water and salts) is out of the summaries, the values and the AI questions'],
+    ['2026-12-27', '#/s3/bioc/bc/summary', 'Lighter Clinical Biochemistry: what is greyed out on the slides (liver, calcium, water and salts) is out of the summaries, the values and the AI questions, except what already came in a paper or a tutorial'],
     ['2026-12-26', '#/pass/hist/his', '210 more questions for History and Art of Medicine, one right answer each, like Pr Fourtassi'],
     ['2026-12-26', '#/pass/bioc/bc', '223 more questions for Clinical Biochemistry, on the eleven chapters of the final, written like Pr Kamal'],
     ['2026-12-26', '#/pass/sem1/end', '333 more questions for Semiology 1: endocrine, written like Pr Hristov, and digestive, written like Pr Khannoussi, Pr Bahlaoui and Pr Taiymi'],

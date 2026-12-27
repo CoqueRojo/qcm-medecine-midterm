@@ -1172,9 +1172,8 @@ S: 17
 H: What does the liver make, and what does it remove?
 
 Q: Regarding the pre-analytical phase of transaminases:
-DROP
 + Hemolysis falsely increases AST | 20 times more in red cells.
-+ Physical exercise increases AST | It is also in the muscle.
++ Some drugs increase AST and ALT | Contraceptives, antiepileptics.
 - Hemolysis falsely decreases ALT | It does not lower it.
 - Alcohol has no effect on their level | It increases both.
 E: AST lives in the red cells, the heart and the muscle.
@@ -1745,7 +1744,6 @@ S: 17
 H: Both ions leave in the urine.
 
 Q: Calcitonin has no direct action on:
-DROP
 + The intestine | Slide 17.
 - The bone | It fixes the minerals.
 - The kidney | It lowers the reabsorption.
