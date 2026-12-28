@@ -1,0 +1,58 @@
+// The mock exams sent on Evalbox (SAM, 28 Dec 2026): one section in every module (#/mock/<module>), the paper, its correction, the mark kept.
+// Run: python3 -m http.server 8765 from the repo root, then: node mocks.js  (needs playwright)
+const { chromium, devices } = require('playwright');
+const URL = 'http://localhost:8765/efm2/index.html';
+const STUB = `let cb;window.EFM2Account={init(c,f){cb=f;setTimeout(()=>f({uid:'U1',name:'Test',email:'t@x.com'}),10)},signIn(){return Promise.resolve()},signOut(){cb(null);return Promise.resolve()},load(){return Promise.resolve(null)},save(){return Promise.resolve()}};`;
+let bad = 0; const ok = (c, m, i) => { if (!c) bad++; console.log((c ? 'PASS ' : 'FAIL ') + m, c || i === undefined ? '' : i); };
+async function open(b, opt, hash) {
+  const ctx = await b.newContext({ serviceWorkers: 'block', ...opt }), p = await ctx.newPage(); p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
+  await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));
+  await p.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: STUB }));
+  await p.goto(URL + hash); await p.waitForTimeout(800); return p;
+}
+const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); await p.waitForTimeout(500); };
+(async () => {
+  const b = await chromium.launch(), p = await open(b, { viewport: { width: 1440, height: 900 } }, '#/mock/anat3');
+  // every question is on the site; the letters of the paper are the answers of the site (a question shared with an older paper: the same number of answers)
+  const d = await p.evaluate(() => {
+    const out = [];
+    for (const l of Object.values(EFM2MOCK._t.PAPERS)) for (const x of l) {
+      if (x.key.length !== x.q.length || new Set(x.q).size !== x.q.length) out.push(x.id);
+      x.q.forEach((id, i) => { const q = EFM2._t.q(id); if (!q || q.a.length !== x.key[i].length || (id.startsWith('mk') && q.a.map(a => 'ABCD'[a]).join('') !== x.key[i])) out.push(id); });
+      x.doubt.forEach(id => { if (!x.q.includes(id) || EFM2._t.q(id).ks !== 'warn') out.push(id + ' doubt'); });
+    }
+    return out;
+  });
+  ok(!d.length, 'the papers are complete and their letters are the answers of the site', d);
+  ok(await p.$$eval('.mo-l li', l => l.length) === 30 && /right out of 30/.test(await p.textContent('.mo-ok')), 'the correction has 30 lines and says what Evalbox gave');
+  for (const m of ['vf', 'phy2', 'sem1', 'bioc', 'hist']) {
+    await go(p, '#/s3/' + m); const l = await p.$(`#app a[href="#/mock/${m}"]`);
+    await go(p, '#/mock/' + m); ok(l && /yet|Mock exam 1/.test(await p.textContent('#app')), `${m}: the section is on the page of the module`);
+  }
+  await go(p, '#/s3/anat3'); await p.click('#app a[href="#/mock/anat3"]'); await p.waitForTimeout(400);
+  await p.click('[data-exam]'); await p.waitForTimeout(500);
+  const prep = await p.textContent('#app'); ok(/36/.test(prep) && /30/.test(prep), 'the exam: 30 questions in 36 minutes');
+  await p.evaluate(() => [...document.querySelectorAll('#app button')].find(x => /start/i.test(x.textContent)).click()); await p.waitForTimeout(400);
+  const badge = await p.innerText('.evq-h'); ok(/mock exam/i.test(badge) && /official correction/i.test(badge), 'the question says: mock exam, official correction', badge);
+  for (let i = 0; i < 30; i++) {   // every right option ticked: 30 / 30
+    await p.evaluate(() => {
+      const st = document.querySelector('.stem').textContent.trim(), P = EFM2MOCK._t.PAPERS.anat3[0], q = P.q.map(id => EFM2._t.q(id)).find(q => st.includes(q.q.slice(0, 60)));
+      const right = q.a.map(a => q.o[a]);
+      document.querySelectorAll('.opt').forEach(o => { if (right.includes(o.querySelector('.ot').textContent.trim())) o.click(); });
+      [...document.querySelectorAll('#app button')].find(x => /validate/i.test(x.textContent)).click();
+    });
+    await p.waitForTimeout(80);
+  }
+  await p.waitForTimeout(600);
+  ok(/The mock exams/.test(await p.textContent('#app')), 'the result page goes back to the mock exams');
+  await go(p, '#/mock/anat3'); const mo = await p.textContent('.mo-p'); ok(/30 \/ 30/.test(mo), 'the mark is kept on the page', mo.slice(0, 400));
+  await p.click('[data-prac]'); await p.waitForTimeout(400); ok(await p.$('[data-check]'), 'one by one: the answer after each question');
+  await go(p, '#/tools'); ok(await p.isVisible('#app a[href="#/mock"]'), 'the page is in the tools');
+  await go(p, '#/mock'); ok((await p.$$('.mo-i li')).length === 6, 'the list has the six modules');
+  ok(!p.errs.length, 'no page error', p.errs);
+  for (const [t, o] of [['iPhone', devices['iPhone 13']], ['small phone', { viewport: { width: 320, height: 640 } }], ['iPad', devices['iPad (gen 7)']]]) {
+    const q = await open(b, o, '#/mock/anat3'); await q.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
+    ok(await q.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth) && !q.errs.length, t + ': nothing wider than the screen', q.errs);
+  }
+  await b.close(); console.log(bad ? bad + ' FAILED' : 'ALL PASS'); process.exit(bad ? 1 : 0);
+})();

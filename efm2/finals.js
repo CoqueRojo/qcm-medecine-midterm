@@ -24,8 +24,8 @@
 (() => {
   const CFG = {
     anat3: [
-      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [40, 40, 20], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
-      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [19, 45, 36], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
+      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [38, 45, 17], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
+      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [15, 50, 35], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
       { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F4: 2.8, F5a: 2.6, F5b: 2.6 } },
       { id: 'eye', t: 'Anatomy of the eye', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 7, r: [96, 4, 0], cas: 1.2, ch: { O4: 2.4, O5: 2.3, O6: 2.3 } }],
     vf: [

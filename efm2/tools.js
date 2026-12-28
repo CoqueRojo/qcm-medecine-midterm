@@ -17,6 +17,7 @@ window.EFM2TOOLS = (() => {
     photos: () => img('photos', '<ellipse class="ry" cx="33" cy="44" rx="23" ry="27"/>'),
     quick: () => svg(r('t', 12, 12, 96, 7, 3.5) + r('y', 12, 12, 62, 7, 3.5) + r('w', 12, 29, 45, 19, 6) + r('k', 63, 29, 45, 19, 6) + r('w', 12, 54, 45, 19, 6) + r('w', 63, 54, 45, 19, 6) + r('t', 20, 36.5, 26, 4, 2) + r('t', 20, 61.5, 21, 4, 2) + r('t', 71, 61.5, 28, 4, 2) + tick(85.5, 38.5)),
     final: () => svg(r('w', 14, 10, 50, 64, 6) + [21, 36, 51].map((y, i) => r(i ? 't' : 'p', 22, y, 9, 9, 2.5) + r('t', 36, y + 2.5, i === 1 ? 16 : 20, 4, 2)).join('') + '<circle class="wt" cx="85" cy="42" r="21"/><path class="pt" d="M85 21a21 21 0 1 1-20.3 26.4"/><text class="tx" x="85" y="47.5">60</text>'),
+    mock: () => svg(r('w', 30, 8, 60, 68, 6) + [18, 33, 48].map(y => r('y', 38, y, 9, 9, 2.5) + r('t', 53, y + 2.5, 28, 4, 2)).join('') + '<circle class="k" cx="86" cy="62" r="13"/>' + tick(86, 62)),
     weak: () => svg('<path class="tt" d="M20 60C42 60 42 44 60 44S78 24 100 24"/><circle class="b" cx="20" cy="60" r="11"/><circle class="k" cx="60" cy="44" r="11"/><circle class="k" cx="100" cy="24" r="11"/>' + cross(20, 60) + tick(60, 44) + tick(100, 24)),
     patient: () => svg('<path class="p" d="M10 76c0-17 10-25 24-25s24 8 24 25z"/><circle class="s" cx="34" cy="35" r="14"/><path class="p" d="M19.5 33c0-11 6.5-16 14.5-16s14.5 5 14.5 16c-6-1-9-4-11-7-4 4-11 6.5-18 7z"/><path class="w" d="M62 12h42a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H70l-11 8 3-10a7 7 0 0 1-6-5V19a7 7 0 0 1 6-7z"/>' + r('t', 65, 21, 36, 4, 2) + r('t', 65, 29, 30, 4, 2) + r('t', 65, 37, 18, 4, 2)),
     mix: () => svg(r('w', 10, 11, 47, 62, 6) + r('w', 63, 11, 47, 62, 6) + '<path class="p" d="M16 11h35a6 6 0 0 1 6 6v8H10v-8a6 6 0 0 1 6-6z"/><path class="y" d="M69 11h35a6 6 0 0 1 6 6v8H63v-8a6 6 0 0 1 6-6z"/>' + [34, 47, 60].map((y, i) => r('t', 17, y, [26, 20, 28][i], 4, 2) + r('t', 77, y, [26, 22, 17][i], 4, 2)).join('') + '<circle class="i" cx="60" cy="49" r="12"/><path class="tc" d="M54.5 46.3h11m-11 5.4h11m-2.5-9.2l-6 13"/>'),
@@ -37,6 +38,7 @@ window.EFM2TOOLS = (() => {
   const T = {
     quick: ['do', 'One right answer out of four, a few seconds for each question.', '2026-12-24', () => many(all(X.quick), 'question')],
     final: ['do', '50 questions in 60 minutes, shared between the chapters like the real exam.', '2026-12-21', () => ''],
+    mock: ['do', 'The papers the faculty sends on Evalbox before the finals, with their correction.', '2026-12-28', () => many(all(X.mocks), 'paper') + ', ' + names(m => X.mocks(m))],
     weak: ['do', 'The questions you missed come back on other days, until you know them.', '2026-12-24', () => { const n = X.weak().all; return n ? n + ' to correct' : ''; }],
     patient: ['do', 'Question and examine a patient, then find the diagnosis.', '2026-12-22', () => { const n = X.patients(), d = Object.keys(X.S().vp || {}).length; return (d ? `${d} of ${n} seen` : many(n, 'patient')) + ', ' + X.modMeta('sem1').title; }],
     duel: ['do', 'You and a friend get the same 20 questions. Send the link and compare.', '2026-12-22', () => ''],
@@ -59,6 +61,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-28', '#/mock/anat3', 'Mock exams: a new section in every module for the papers sent on Evalbox, with the official correction. Anatomy 3 first, 30 questions'],
     ['2026-12-28', '#/final', 'The final exams have the real number of questions per part, for example 25 on neuroanatomy, 10 on ENT, 8 on maxillofacial and 7 on the eye. New papers everywhere except in Biochemistry'],
     ['2026-12-27', '#/s3/sem1/car/summary/C1', 'The pictures of all the summaries redone: same frame, labels of the same size, neat rows, and a tap opens them full screen'],
     ['2026-12-27', '#/s3/bioc/bc/practice', 'Choose how many questions you do: 10, 20, 30, 50 or all, on the AI, prof, case and TD pages, with the answer after each question'],

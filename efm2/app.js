@@ -40,6 +40,7 @@ const EFM2 = (() => {
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, chLink: () => '', has: () => false };   // label the diagrams (label.js)
+  const MOCK = window.EFM2MOCK || { init() { }, view() { home(); }, count: () => 0, who: () => null };   // the mock exams of the faculty (mocks.js)
   const TRAP = window.EFM2TRAP || { init() { }, view() { home(); }, has: () => false, warm() { }, note: () => '' };   // the professor's traps (traps.js)
   const SIGN = window.EFM2SIGN || { init() { }, view() { home(); }, fill() { }, has: () => false, count: () => 0, warm() { }, note: () => '' };   // the signs to know by heart (signs.js)
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
@@ -273,7 +274,7 @@ const EFM2 = (() => {
   function pageNeeds(a, b) {
     if ((a === 's3' || a === 'm') && b && DATA[b]) return [b];
     if (a === 'mt' && midterm(b)) return [midterm(b).mod];
-    if ((a === 'final' && FIN.CFG[b]) || (a === 'pass' && DATA[b])) return [b];
+    if (((a === 'final' || a === 'mock') && FIN.CFG[b]) || (a === 'pass' && DATA[b])) return [b];
     if (a === 'mark') return Object.keys(EXTRA);
     if (a === 'duel') return DUEL.needs(b);
     if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
@@ -436,7 +437,7 @@ const EFM2 = (() => {
     return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
-  const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+  const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/mock', 'mock', 'Mock exams'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
   // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
   function modTools(mid, sid) {
@@ -447,6 +448,7 @@ const EFM2 = (() => {
     if (QUICK.has(mid, f)) l.push(['#/quick/' + mid + to, 'quick', 'Quick fire', many(QUICK.count(mid, f), 'question'), 'qf-lk']);
     { const w = WEAK.count(mid, f); if (w.all) l.push(['#/weak/' + mid + to, 'weak', 'My weak points', `${w.all} to correct`]); }
     if (FIN.CFG[mid]) { const d = finAny(mid); l.push(['#/final/' + mid, 'final', 'Final exam training', d.length ? `best ${Math.max(...d.map(e => pct(e.p, e.n))) / 5} / 20` : `${FIN.N} questions, ${FIN.MIN} min`]); }
+    { const n = MOCK.count(mid); l.push(['#/mock/' + mid, 'mock', 'Mock exams', n ? many(n, 'paper') + ', official correction' : 'not sent yet', 'mo-lk']); }
     if (TRAP.has(mid, f)) l.push(['#/traps/' + mid + to, 'trap', "The professor's traps", many(TRAP.count(mid, f), 'trap'), 'tp-lk']);
     if (!f) for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short, `${DATA[mid].q.filter(q => x.def.includes(q.ch)).length} prof questions`, 'mtb']);
     const ev = eveOf(mid).filter(x => !f || x.sub === f).length;
@@ -1811,7 +1813,7 @@ const EFM2 = (() => {
   const WHO = { exam: ['prof', 'Prof question', 'real exam'], class: ['prof', 'Prof question', 'class test'], bank: ['prof', 'Prof question', "prof's training bank"], td: ['prof', 'Prof question', 'TD correction'],
     set: ['oth', 'Shared question set', 'not from a prof paper'], other: ['oth', 'Mock or student question', 'not from the prof'], gen: ['ai', 'AI question', "written by AI in the prof's style"], cas: ['ai', 'AI clinical case', 'written by AI from the slides'] };
   function whoTag(q, short) {
-    const w = WHO[q.cat] || WHO.other;
+    const w = MOCK.who(q) || WHO[q.cat] || WHO.other;
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
   }
   // the order of the options: drawn at random, but the same for everyone in a duel
@@ -1889,7 +1891,7 @@ const EFM2 = (() => {
   }
   // the badge at the top of the question: who wrote it (prof or AI), in the place of Evalbox's QUESTION badge
   function evBadge(q) {
-    const w = WHO[q.cat] || WHO.other;
+    const w = MOCK.who(q) || WHO[q.cat] || WHO.other;
     return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag()}</div>`;
   }
   // the Evalbox preparation page: what the exam is, then Start or Quit
@@ -2142,7 +2144,7 @@ const EFM2 = (() => {
     const pt = SESS.fx ? finParts() : null;   // before record(): it still knows which questions are new
     for (const id of SESS.ids) { const sl = SESS.sel[id] || [], p = points(QBY[id], SESS.perm[id], sl); if (p === 1) ok++; pts += p; if (sl.length) record(id, p === 1, p); }   // a question left blank is not saved as a mistake
     SESS.done = true; SESS.score = ok; SESS.pts = pts; SESS.i = 0; SESS.end = Date.now(); SESS.red = 0;
-    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? Object.assign({ fx: SESS.fx.k, pt }, SESS.fx.v ? { fv: SESS.fx.v } : {}) : {}));
+    S.ex.push(Object.assign({ mod: SESS.mod, t: Date.now(), n: SESS.ids.length, ok, p: pts, title: SESS.title }, SESS.fx ? Object.assign({ fx: SESS.fx.k, pt }, SESS.fx.v ? { fv: SESS.fx.v } : {}) : {}, SESS.mk ? { mk: SESS.mk } : {}));
     if (SESS.du) DUEL.done(SESS);
     save(); saveSess(true); examResult();
   }
@@ -2174,7 +2176,7 @@ const EFM2 = (() => {
       <section class="evnext"><span class="evic soft">${EVI.rocket}</span><h2>Next steps</h2><p>What do you want to do now?</p>
         <div class="evcards"><button class="evcard2 a" id="rev"><span class="evic">${EVI.eye}</span><b>Review the answers</b><span>The correction of every question${ncm ? `, with your ${ncm} comment${ncm > 1 ? 's' : ''}` : ''}</span></button>
         ${bad ? `<button class="evcard2 b" id="redo"><span class="evic">${EVI.redo}</span><b>Redo the ${bad} mistake${bad > 1 ? 's' : ''}</b><span>Practice ${bad > 1 ? 'them' : 'it'} now, with the correction</span></button>` : ''}
-        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span>${SESS.fx ? '<b>Another final exam</b><span>Back to the exam papers of this module</span>' : SESS.du ? '<b>The duel</b><span>The scores, side by side</span>' : '<b>Back to the questions</b><span>The question bank of this module</span>'}</a></div></section>
+        <a class="evcard2 c" href="${SESS.back || '#/m/' + SESS.mod}"><span class="evic">${EVI.home}</span>${SESS.fx ? '<b>Another final exam</b><span>Back to the exam papers of this module</span>' : SESS.mk ? '<b>The mock exams</b><span>Back to the papers and their correction</span>' : SESS.du ? '<b>The duel</b><span>The scores, side by side</span>' : '<b>Back to the questions</b><span>The question bank of this module</span>'}</a></div></section>
       <h2 class="evlh">Every question</h2>
       <ul class="endlist">`;
     SESS.ids.forEach((id, k) => {
@@ -3680,6 +3682,7 @@ service cloud.firestore {
       else if (a === 'm') modView(b);
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'final') b ? finView(b) : finIndex();
+      else if (a === 'mock') MOCK.view(b);
       else if (a === 'mark' && PRE) markView(b);
       else if (a === 'duel') DUEL.view(b);
       else if (a === 'q') qView();
@@ -3789,6 +3792,7 @@ service cloud.firestore {
   function start() {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
+    MOCK.init({ S: () => S, MODS, DATA, esc, tc, fp, fmtDate, crumbs, setNav, modMeta, C_S3, q: id => QBY[id], startSession });
     TRAP.init({ S: () => S, esc, tc, toast, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, C_S3, q: id => QBY[id], needMod, startSession });
     SIGN.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
@@ -3801,7 +3805,7 @@ service cloud.firestore {
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
     HOME.init({ S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
       markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, passLink: PASS.link, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
-    TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
+    TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, mocks: MOCK.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true), reports: FLAG.out, readReports: FLAG.read });
