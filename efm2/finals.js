@@ -16,7 +16,10 @@
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
       (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
+      (bioc: the two latest papers of the prof only, Final 2025-26 and Midterm 2026-27: 18 with one, 52 with two, none with three.
+       The older ones had some with three: they stay in the chapters and in the passes, not in the finals)
       (anat3: the mock of Dec 2026, this year's profs, counts more than the old papers: 9 questions of neuro out of 10 with 2)
+      0 = the prof does not write any: such a question does not come, as long as the chapter has enough others
    cas: questions on a patient case (AI) in one paper, at most, rounded (.4: none in a paper, some in a training on the part
         alone): the real papers have few of them
    one: the two halves of one lecture share one question of a full paper (one of them, by lot); a longer paper has both
@@ -47,7 +50,7 @@
       { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
       { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 53, 13], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
-      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
+      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [26, 74, 0], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
       { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [100, 0, 0], cas: 0, ch: { H0: 2.6, H1: 4.2, H2: 4.2, H3: 4.2, H4: 4.2, H5: 4.2, H6: 4.2, H7: 4.2 } },
       { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 2.9, A1: 3.7, A2: 3.4, A3: 3.5, A4: 4.5 } }],
@@ -164,6 +167,8 @@
     for (const p of parts) {
       const ch = chOf(p, p.n, rnd), at = {}; for (const c in ch) at[c] = [];
       for (const q of qs) if (at[q.ch] && p.subs.includes(q.sub) && usable(q) && !avoid.has(q.id)) at[q.ch].push(q);
+      // a number of right options that the prof never uses: out, when the chapter keeps enough other questions
+      if (p.r) for (const c in at) { const l = at[c].filter(q => p.r[q.a.length - 1] > 0); if (l.length >= 2 * Math.ceil(ch[c] * p.n / Object.values(ch).reduce((a, b) => a + b, 0))) at[c] = l; }
       const cap = {}; for (const c in at) cap[c] = at[c].length;
       const quota = quotas(ch, p.n, cap, rnd), got = [];
       // like the real papers of the prof: how many patient questions, and how many questions with 1, 2 or 3 right options

@@ -65,6 +65,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2026-12-28', '#/final/bioc', 'Clinical Biochemistry, new final exams: like the two latest papers of Pr Kamal, about 3 questions out of 4 have two right options and none has three. The questions with three stay in the chapters. 24 new questions copied from real ones'],
     ['2026-12-28', '#/guide', 'Exam guide: one sheet for each exam. The number of questions in each part, how many right options each professor puts, what the questions are about (place, shape, function, patient case...), and the chapters and subjects asked the most. The mock exam of Anatomy 3 is counted', 'Exam guide: what comes in each exam, and how'],
     ['2026-12-28', '#/traps/anat3', 'The professor\'s traps, Anatomy 3: the 30 questions of the mock exam now count in the numbers and in the topics that come back'],
     ['2026-12-28', '#/s3/anat3/neuro/summary/N4', 'Sharper pictures: every course slide is twice as large, and 253 pictures of the summaries were made again from the lectures', 'Sharper course slides and pictures'],
