@@ -198,9 +198,9 @@ V: fa14
 # CH FA4
 Q: A tourniquet should be used:
 - For every external bleeding | Direct pressure first.
-- For a bleeding of the neck | Never on the neck.
+- For bleeding of the neck | Never on the neck.
 + For a massive limb bleeding | When direct pressure fails.
-- For a bleeding of the nose | Pinch the nose.
+- For bleeding of the nose | Pinch the nose.
 E: Slides 8 and 10: last resort, massive limb bleeding.
 S: 8, 10
 H: Where can a band go around, and when is the pressure of the hand not enough?
@@ -265,7 +265,7 @@ E: Leave it in place. Far from care, it may be loosened very slowly after 60 min
 H: What would make the bleeding start again?
 V: fa18
 
-Q: Signs that a bleeding is life-threatening:
+Q: Signs of a life-threatening bleeding:
 + The blood spurts | Artery.
 + The blood pools on the ground | Large loss.
 - The blood dries on the skin | It has stopped.
@@ -522,7 +522,7 @@ S: 21
 H: One job for the neck, one job for the helmet.
 V: fa24
 
-Q: To control a major external bleeding in a trauma patient belongs to:
+Q: Controlling a major external bleeding in a trauma patient belongs to:
 - A | Airway and cervical spine.
 - B | Breathing.
 + C | Circulation.
@@ -565,7 +565,7 @@ Q: The primary survey of a trauma patient looks for:
 + A blocked airway | A.
 + A breathing problem | B.
 - An old scar of the leg | It does not kill.
-+ A severe bleeding | C.
++ Severe bleeding | C.
 E: ABCDE: what kills first is treated first.
 H: Which one can wait?
 V: fa44

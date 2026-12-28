@@ -421,7 +421,7 @@ E: Slide 4: it also determines which measures you must take.
 S: 4
 H: Look at the wound, not at the people around.
 
-Q: When you check a bleeding, you evaluate:
+Q: When you check a wound that bleeds, you evaluate:
 + An internal bleeding | Slide 4.
 + An external bleeding | Slide 4.
 + The type of vessel | Artery or vein, slide 4.
@@ -783,7 +783,7 @@ E: Slide 25: the current takes the shortest way.
 S: 25
 H: Electricity is lazy.
 
-Q: Which rhythms match the group on the slide?
+Q: Which rhythms are matched with the correct group?
 + Ventricular fibrillation: shockable | Slide 26.
 + Pulseless VT: shockable | Slide 26.
 + Asystole: non shockable | Slide 26.
@@ -1204,7 +1204,7 @@ Q: The water used to cool a burn is at:
 - 15 to 25 °C | Not the value of the slide.
 - 30 to 37 °C | Warm.
 - Below 0 °C | It freezes the skin.
-E: Slide 27: cool water at 1 to 5 °C for about 30 minutes.
+E: Slide 27: cool water at 1 to 5 °C for about 30 minutes. Careful: usual first aid says cool running tap water (about 15 to 25 °C), never ice. Learn the slide for the exam and check with the prof.
 S: 27
 H: On the slide, the water comes from the fridge.
 
@@ -1227,7 +1227,7 @@ S: 27
 H: The damage is done. What can still be relieved?
 
 Q: Prolonged cooling of a large burn can:
-+ Cause a hypothermia | Slide 27.
++ Cause hypothermia | Slide 27.
 + Macerate the skin | Slide 27.
 - Increase the pain | It relieves it.
 - Cause a fever | The opposite.

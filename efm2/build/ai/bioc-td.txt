@@ -855,7 +855,7 @@ Q: Which diagnosis do you suggest?
 + A pure, polygenic hypercholesterolaemia | TD correction. In full: A non-familial, polygenic, pure hypercholesterolaemia.
 + A moderate anomaly linked to diet errors | TD correction. In full: Linked to diet errors, it stays moderate and rarely goes above 3 g/L of total cholesterol.
 - A familial hypercholesterolaemia (type IIa) | No family history, no xanthomas.
-- A hypertriglyceridaemia | TG are normal and the serum is clear.
+- Hypertriglyceridaemia | TG are normal and the serum is clear.
 E: Clear serum + only cholesterol/LDL raised + rich diet = pure polygenic hypercholesterolaemia.
 PC: This is a man with non-familial polygenic pure hypercholesterolaemia. This type, linked to dietary errors, remains moderate and rarely exceeds 3 g/L of total cholesterol.
 TS: 17
@@ -904,7 +904,7 @@ LS: 47
 Q: What is the conduct to hold?
 + Oestradiol through the skin, like the natural secretion | TD correction. In full: Oestradiol through the skin (cream or patch), to best mimic the body's own secretion.
 + Oral oestradiol is possible but tends to raise TG | TD correction. In full: Oral oestradiol also lowers LDL and raises HDL, but tends to raise triglycerides.
-- Hormone treatment is always forbidden with a hypercholesterolaemia | The TD advises it.
+- Hormone treatment is always forbidden with hypercholesterolaemia | The TD advises it.
 - Stop the lipid-lowering treatment | Nothing in the TD says so.
 E: Percutaneous route = physiological, without the TG rise of the oral route.
 PC: This woman will be advised to take estradiol percutaneously (cream or transdermal patch) to best mimic physiological secretion. Oral forms also lower LDL-C and raise HDL-C, but tend to raise triglycerides.
@@ -1036,9 +1036,9 @@ TS: 13
 LS: 35
 
 Q: Type of jaundice, and the test that confirms it:
-+ A jaundice with conjugated bilirubin | TD correction.
++ Jaundice with conjugated bilirubin | TD correction.
 + Gamma-GT assay confirms it | TD correction.
-- A jaundice with free bilirubin (haemolysis) | Free bilirubin is normal.
+- Jaundice with free bilirubin (haemolysis) | Free bilirubin is normal.
 - LDH confirms it | LDH is a cytolysis marker.
 E: Conjugated bilirubin + ALP + GGT = retention of bile.
 PC: Jaundice with conjugated bilirubin. Gamma-GT dosage or assay.
@@ -1048,7 +1048,7 @@ Q: Which syndrome does this patient have?
 + A cholestasis syndrome | TD correction. In full: A cholestasis syndrome, since the transaminases are normal.
 - A cytolysis syndrome | Transaminases are normal.
 - A hepatocellular insufficiency syndrome | Not shown here.
-- A haemolysis | Free bilirubin is normal.
+- Haemolysis | Free bilirubin is normal.
 E: ALP up + conjugated bilirubin up + normal transaminases = cholestasis (lecture slides 25, 29).
 PC: The patient has a cholestasis syndrome since the serum transaminases are normal.
 TS: 13
@@ -1098,7 +1098,7 @@ LS: 22
 
 CASE 5 | A 45-year-old has: AST 105 IU/L, ALT 95 IU/L, ALP 450 IU/L, GGT 520 IU/L.
 Q: Which pathology does this assessment suggest?
-+ A jaundice by obstruction | TD correction.
++ Jaundice by obstruction | TD correction.
 + A cholestasis, with high ALP and GGT | Lecture slide 34. In full: ALP and GGT rising together point to a cholestasis.
 - An acute viral hepatitis with cytolysis | Transaminases would be much higher.
 - A bone disease alone | GGT would be normal.
@@ -1154,7 +1154,7 @@ TS: 23
 Q: Interpret her osmolarity:
 + It is higher than normal | TD correction.
 + It is due to glucose and sodium | TD correction. In full: It is explained by the hyperglycaemia and the hypernatraemia.
-- It is explained by a hyperkalaemia | Potassium is normal.
+- It is explained by hyperkalaemia | Potassium is normal.
 - It is normal for her age | 337.6 is well above normal.
 E: The TD gives a normal osmolarity of 300–310 mmol/L; the lectures give 290 ± 5 (kidney, slide 10) and 280–295 mOsm/L (water, slide 28). Above normal in every case.
 P: CHECK WITH PROF: normal value 300–310 in the TD, 280–295 or 290 ± 5 in the lectures.
