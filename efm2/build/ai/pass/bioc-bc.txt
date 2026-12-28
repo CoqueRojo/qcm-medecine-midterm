@@ -89,7 +89,7 @@ Q: An opalescent serum in the laboratory:
 + Can be explained by a recent meal | Fats after the meal.
 + Is hard to interpret without the fasting | Normal or pathological?
 - Always shows a disease of the liver | Not at all.
-- Shows a hemolysis of the sample | Hemolysis is red.
+- Shows hemolysis of the sample | Hemolysis is red.
 E: The lipid profile can rise by 21 % when the fast is not respected.
 S: 34, 35
 H: Milk colour, not red colour.
@@ -349,9 +349,9 @@ H: What does radiology sometimes inject?
 
 Q: A high FT4 with a high TSH suggests:
 + A pituitary adenoma | Central hyperthyroidism.
-- A Graves' disease | TSH is low.
+- Graves' disease | TSH is low.
 - A toxic adenoma | TSH is low.
-- A Hashimoto's thyroiditis | FT4 is low.
+- Hashimoto's thyroiditis | FT4 is low.
 E: Both rise together: the problem is above the thyroid.
 S: 33, 36
 H: Normally the second one should have fallen.
@@ -377,7 +377,7 @@ H: Think of the number of tablets a day.
 # CH C3
 Q: Regarding adrenaline:
 + It is the main hormone stored in the chromaffin cells | 80 %.
-+ It is the last step of the synthesis of catecholamines | From noradrenaline.
++ It is the last product of the synthesis of catecholamines | From noradrenaline.
 - It is mainly stored in the synapses of the brain | Noradrenaline.
 - It is the first catecholamine of the synthesis | Dopamine is.
 E: Dopamine, noradrenaline, then adrenaline.
@@ -450,8 +450,8 @@ H: One wins by number, the other by affinity.
 Q: The stimulation of beta 1 receptors results in:
 + A rapid heart rate | And in its strength.
 + An active lipolysis | In adipose tissue.
-- A bronchodilation | Beta 2.
-- A renin secretion | Beta 2 on the slide.
+- Bronchodilation | Beta 2.
+- Glycogenolysis in the liver | Beta 2.
 E: Beta 1: heart and fat.
 S: 8
 H: Two tissues: a muscle that beats and the fat.
@@ -459,17 +459,17 @@ H: Two tissues: a muscle that beats and the fat.
 Q: The stimulation of alpha 2 receptors results in:
 + Less release of noradrenaline | On the axon terminals.
 - A contraction of the sphincters | Alpha 1.
-- A vasoconstriction of the skin | Alpha 1.
+- Vasoconstriction of the skin | Alpha 1.
 - A relaxation of the uterus | Beta 2.
 E: They sit on the nerve ending and stop its own secretion.
 S: 9
 H: It is a brake on the nerve ending.
 
 Q: The actions of catecholamines on the vessels are:
-+ A vasodilation in the coronary territory | Active territory.
-+ A vasoconstriction in the renal territory | Inactive territory.
-- A vasoconstriction in the working muscles | Vasodilation.
-- A vasodilation in the skin territory | Vasoconstriction.
++ Vasodilation in the coronary territory | Active territory.
++ Vasoconstriction in the renal territory | Inactive territory.
+- Vasoconstriction in the working muscles | Vasodilation.
+- Vasodilation in the skin territory | Vasoconstriction.
 E: The blood goes where the effort is.
 S: 10
 H: Who needs blood during a fight?
@@ -487,7 +487,7 @@ Q: Beta 2-mimetic drugs can be used in:
 + Asthma | Bronchodilation.
 + The threat of premature labour | Relaxation of the uterus.
 - Pheochromocytoma | Already an excess.
-- Hyperkalaemia with acidosis | Not on the slide.
+- Hypokalaemia with muscle cramps | They lower potassium even more.
 E: They relax the bronchi and the uterus.
 S: 11
 H: Two organs that must relax.
@@ -1083,7 +1083,7 @@ H: One of the four concerns women, another one the pituitary.
 Q: A male patient with an XY karyotype and female genitalia, with a high testosterone, most likely has:
 + An absence of DHT receptors | Male pseudohermaphrodism.
 - An absence of Leydig cells | Testosterone would be low.
-- A Klinefelter syndrome | XXY, low testosterone.
+- Klinefelter syndrome | XXY, low testosterone.
 - A pituitary insufficiency | FSH and LH would be low.
 E: The hormone is there, the tissues do not hear it.
 S: 67
@@ -1312,7 +1312,7 @@ H: One of them changes with the plate and the glass.
 Q: Regarding the sampling for the creatinine assay:
 + It is done in the morning | It varies during the day.
 + Hemolysis must be avoided | Hemoglobin disturbs the test.
-- A very long fasting is required | Acetoacetone would interfere.
+- A very long fasting is required | Acetoacetate would interfere.
 - A high bilirubin has no influence | It can disturb the test.
 E: Moderate fasting, in the morning, no hemolysis.
 S: 5
@@ -1607,7 +1607,7 @@ E: A dull inflammation of the vessels that lasts.
 S: 12
 H: Wait until the fire is out, then look for the embers.
 
-Q: A 60-year-old man has a chest pain for one hour, and a normal troponin. The most suitable attitude is to:
+Q: A 60-year-old man has had chest pain for one hour, with a normal troponin. The most suitable attitude is to:
 + Repeat the assay later | It rises from the 2nd hour.
 - Exclude the infarction | Too early.
 - Measure the BNP alone | Heart failure.
@@ -1797,7 +1797,7 @@ E: Hypercalcemia: PTH. Hypocalcemia: vitamin D.
 S: 22
 H: What does the lack of this vitamin do to calcium?
 
-Q: A hypercalcemia in a patient with cancer can be explained by:
+Q: Hypercalcemia in a patient with cancer can be explained by:
 + The secretion of a PTH-like peptide | Paraneoplastic syndrome.
 - The secretion of calcitonin by the tumor | It lowers calcium.
 - The lack of active vitamin D | It lowers calcium.

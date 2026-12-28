@@ -167,7 +167,7 @@ V: se24
 # CH E3
 Q: Primary hyperparathyroidism is characterised by:
 + High calcium | PTH acts on bone.
-- Low PTH | High or not adapted.
+- Low PTH | High, or normal when it should be low.
 + Low phosphate | It is lost in the urine.
 - Low urinary calcium | High.
 E: PTH up, calcium up, phosphate down, urinary calcium up.
