@@ -8,7 +8,7 @@ const URL = 'http://localhost:8765/efm2/index.html', OUT = process.argv[2] || '/
 const STUB = `let cb,cur={uid:'T',name:'Tester',email:'t@example.com'};window.EFM2Account={init(c,f){cb=f;setTimeout(()=>f(cur),10)},signIn(){return Promise.resolve()},signOut(){return Promise.resolve()},load(){return Promise.resolve(null)},save(){return Promise.resolve()}};`;
 let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) fails++; };
 const sess = p => p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess')));
-const REALQ = ['anat3', 'vf', 'phy2', 'sem1', 'bioc'];   // the modules whose variants are written (build/ai/var)
+const REALQ = ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist'];   // the modules whose variants are written (build/ai/var)
 const PARTS = { anat3: 4, vf: 2, phy2: 4, sem1: 4, bioc: 1, hist: 2 };
 // the questions of each part on the real finals (SAM, 28 Dec 2026)
 const REAL = { anat3: 'neuro 25 ent 10 mxf 8 eye 7', vf: 'vf 30 fa 20', phy2: 'ren 13 bio 12 neu 13 mus 12', sem1: 'res 13 car 12 end 12 dig 13', bioc: 'bc 50', hist: 'his 32 art 18' };

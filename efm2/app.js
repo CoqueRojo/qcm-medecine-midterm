@@ -1320,10 +1320,11 @@ const EFM2 = (() => {
     const foc = fp0 && Object.assign({ t: fp0.t, n: fp0.n, k: Math.round(F0.ch.reduce((t, c) => t + fp0.ch[c], 0) * fp0.n / Object.values(fp0.ch).reduce((a, b) => a + b, 0)) }, F0);
     const sets = FIN.SETS[mid] || [], next = sets.findIndex((s, i) => !finDone(mid, String(i + 1)).length);
     h += `<h2 class="sec">The exams</h2>${(sets[0] || {}).at ? `<p class="lead">New papers since ${fmtDate(sets[0].at.slice(0, 10))}: every ${foc ? 'lecture' : 'chapter'} of the exam is in each one, with about the same number of questions per lecture${foc ? `, except in ${esc(foc.t)}: ${foc.k} questions out of ${foc.n} are on ${esc(foc.what)}. ${esc(foc.by[0].toUpperCase() + foc.by.slice(1))} says to work on them first; the professor has not confirmed it` : ''}.</p>` : ''}<div class="fxsets" style="--mc:${tc(mm.color)}">${sets.map((s, i) => {
-      const qs = s.ids.map(id => QBY[id]).filter(Boolean), pr = qs.filter(FIN.isProf).length, va = qs.filter(q => q.v).length, nc = qs.filter(q => q.nc).length, ai = qs.length - pr - va - nc;
-      // the prof questions, the close copies of real questions (q.v), the other AI questions, the tests without a known author (q.nc)
-      const mix = [`${pr} prof questions${i ? '' : ', the most repeated first'}`, va && `${va} close copies of prof questions`, ai && `${ai} AI`, nc && `${nc} from practice tests`].filter(Boolean).join(', ');
-      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (noP || !pr ? 'Other questions, same chapters' : `Other questions: ${mix}`) : noP || !pr ? 'The most likely one' : `The most likely one: ${mix}`}</span>${mark(finDone(mid, String(i + 1)), finTook(mid, String(i + 1)))}</button>`; }).join('')}
+      const qs = s.ids.map(id => QBY[id]).filter(Boolean), pr = qs.filter(FIN.isProf).length, va = qs.filter(q => q.v && q.sub !== 'art').length, vs = qs.filter(q => q.v && q.sub === 'art').length, nc = qs.filter(q => q.nc).length, ai = qs.length - pr - va - vs - nc;
+      // the prof questions, the close copies of real questions (q.v), the other AI questions, the tests without a known author (q.nc);
+      // no real paper of Art & Medicine was found: its questions copy the form of the History ones, which is said (vs)
+      const mix = [pr && `${pr} prof question${pr > 1 ? 's' : ''}${i ? '' : ', the most repeated first'}`, va && `${va} close copies of prof questions`, vs && `${vs} Art questions written like his real History ones`, ai && `${ai} AI`, nc && `${nc} from practice tests`].filter(Boolean).join(', ');
+      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (!pr && !va ? 'Other questions, same chapters' : `Other questions: ${mix}`) : noP || !pr ? 'The most likely one' : `The most likely one: ${mix}`}</span>${mark(finDone(mid, String(i + 1)), finTook(mid, String(i + 1)))}</button>`; }).join('')}
       <button type="button" class="fxset new" data-fx="new"><b>New exam</b><span>A different paper each time, drawn from ${bank.length} questions. The ones you have never seen and the ones you missed come first.</span>${mark(finDone(mid, 'new'))}</button></div>`;
     if (cf.length > 1) h += `<h2 class="sec">One part only</h2><p class="lead">${FIN.N} questions on one part of the exam, new ones each time.</p><div class="fxone">${cf.map(x => { const sb = m.subs.find(y => y.id === x.subs[0]);
       return `<button type="button" class="fxset one" data-fx="p-${x.id}" style="--mc:${tc((sb || {}).color || mm.color)}"><b>${esc(x.t)}</b><span>${esc(x.by)}</span>${mark(finDone(mid, 'p-' + x.id))}</button>`; }).join('')}</div>`;
@@ -1815,7 +1816,7 @@ const EFM2 = (() => {
   const WHO = { exam: ['prof', 'Prof question', 'real exam'], class: ['prof', 'Prof question', 'class test'], bank: ['prof', 'Prof question', "prof's training bank"], td: ['prof', 'Prof question', 'TD correction'],
     set: ['prof', 'Prof question', "the prof's question set"], nc: ['oth', 'Practice test', 'author not confirmed'], other: ['oth', 'Mock or student question', 'not from the prof'], gen: ['ai', 'AI question', "written by AI in the prof's style"], cas: ['ai', 'AI clinical case', 'written by AI from the slides'] };
   // q.v = the real prof question that an AI question copies (build/ai/var)
-  const whoOf = q => MOCK.who(q) || (q.nc && WHO.nc) || (q.v ? ['ai', 'AI question', 'close copy of a real prof question'] : WHO[q.cat]) || WHO.other;
+  const whoOf = q => MOCK.who(q) || (q.nc && WHO.nc) || (q.v ? ['ai', 'AI question', q.sub === 'art' ? 'written like the real History questions' : 'close copy of a real prof question'] : WHO[q.cat]) || WHO.other;
   function whoTag(q, short) {
     const w = whoOf(q);
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
