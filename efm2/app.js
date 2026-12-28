@@ -1896,6 +1896,11 @@ const EFM2 = (() => {
     return `<span class="fxpt">Part ${k + 1} of ${fx.pt.length} · ${esc(finPart(SESS.mod, fx.pt[k].p).t)}</span>`;
   }
   // the badge at the top of the question: who wrote it (prof or AI), in the place of Evalbox's QUESTION badge
+  // the same question in the other papers, in other words (repeats.js): each one with its right options, closed at first
+  function againHtml(q, fam) {
+    const l = q.v || !fam ? [] : fam[2].filter(id => id !== q.id && QBY[id]).map(id => QBY[id]);
+    return l.length ? `<details class="agn"><summary>Asked again in other words · ${l.length} question${l.length > 1 ? 's' : ''}</summary><ul>${l.map(x => `<li><span class="small">${esc(x.src.join(' + '))}</span><b>${esc(x.q)}</b>${x.a.map(i => `<span class="agn-r">✓ ${esc(x.o[i])}</span>`).join('')}</li>`).join('')}</ul></details>` : '';
+  }
   function evBadge(q) {
     const w = whoOf(q);
     return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag()}</div>`;
@@ -1962,7 +1967,7 @@ const EFM2 = (() => {
     const id = SESS.ids[SESS.i], q = QBY[id];
     if (!q) { SESS.ids = SESS.ids.filter(x => QBY[x]); SESS.i = 0; saveSess(); return qView(); }
     if (!Array.isArray(SESS.perm[id]) || SESS.perm[id].length !== q.o.length) { SESS.perm[id] = q.o.map((_, k) => k); SESS.sel[id] = []; saveSess(); }
-    const m = DATA[q.mod], s = sub(m, q.sub), c = chapter(m, q.ch);
+    const m = DATA[q.mod], s = sub(m, q.sub), c = chapter(m, q.ch), fam = q.v ? null : FIN.again && FIN.again(q);
     const perm = SESS.perm[id];
     const sel = SESS.sel[id] || [];
     const checked = SESS.mode === 'practice' ? !!SESS.chk[id] : SESS.done;
@@ -2003,7 +2008,7 @@ const EFM2 = (() => {
       ${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${(q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('')}</div>` : ''}
       ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
       <div class="evq">${evBadge(q)}
-        ${ev && !checked ? '' : `<div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>`}
+        ${ev && !checked ? '' : `<div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${fam && fam[1] > (q.n || 1) ? `<span class="tag n">comes back in ${fam[1]} papers</span>` : q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>`}
         <div class="stem">${stemHtml(q.q)}</div></div>
       <p class="hint evsel">${checked ? 'Correction' : 'Select one or more answers'}</p>
       <ul class="opts" role="group" aria-label="The ${q.o.length} options">`;
@@ -2031,7 +2036,7 @@ const EFM2 = (() => {
         ${SIGN.note(q)}${TRAP.note(q, perm)}
         ${q.e ? `<p>${tokens(cap(q.e), perm)}</p>` : ''}${q.w ? `<ul class="why">${perm.map((o, d) => `<li class="${q.a.includes(o) ? 'ok' : 'no'}"><b>${LET[d]}</b><span class="wm">${q.a.includes(o) ? '✓' : '✗'}</span><span>${tokens(q.w[o], perm)}</span></li>`).join('')}</ul>` : ''}${q.pts ? `<ul class="pts">${q.pts.map(x => `<li>${tokens(x, perm)}</li>`).join('')}</ul>` : ''}${q.ref ? `<p class="small">${tokens(cap(q.ref), perm)}</p>` : ''}
         ${q.pc && q.pc.length ? `<div class="tdkey"><b>The TD correction</b>${q.pc.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
-        ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}
+        ${q.ad ? `<div class="ad">${esc(q.ad)}</div>` : ''}${againHtml(q, fam)}
         <div class="small src">${q.cat === 'td' ? esc(q.src[0]) : esc(s.title) + ' · ' + esc(s.prof)} · ${esc(c.id)} ${esc(c.t)}${seen ? ' · ' + seen : ''}</div>
         ${slideBtn(q)}
       </div>`;
