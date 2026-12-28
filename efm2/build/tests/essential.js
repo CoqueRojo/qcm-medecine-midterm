@@ -45,7 +45,7 @@ const seen = p => p.evaluate(() => ({
   await p.click('[data-es="1"]');
 
   const all = await p.evaluate(async () => { for (const m of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist']) await new Promise(r => { const s = document.createElement('script'); s.src = 'essential/' + m + '.js'; s.onload = r; document.head.appendChild(s); }); return Object.keys(EFM2_ESS_D); });
-  const OFF = ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'].map(c => 'anat3-mx-' + c).concat(['C6', 'C9', 'C12', 'C14'].map(c => 'bioc-bc-' + c));
+  const OFF = ['F1', 'F2a', 'F2b', 'F3b', 'O1', 'O2', 'O3'].map(c => 'anat3-mx-' + c).concat(['C6', 'C9', 'C12', 'C14'].map(c => 'bioc-bc-' + c));
   const sums = fs.readdirSync(path.join(ROOT, 'sum')).filter(f => f.includes('-')).map(f => f.slice(0, -3));
   const miss = sums.filter(k => !all.includes(k) && !OFF.includes(k));
   check('every summary on the final has its essentials', !miss.length, miss.join(' ') || all.length);

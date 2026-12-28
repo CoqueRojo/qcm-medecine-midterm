@@ -17,10 +17,11 @@ const EFM2 = (() => {
     { id: 'sem1-mt-dec14', mod: 'sem1', title: 'Midterm · Monday 14 December', short: 'Midterm Mon 14 Dec', end: '2026-12-15T00:00:00+01:00',
       what: 'Respiratory, the 3 lectures of Pr Zaghba · Cardiovascular C1 to C3 of Pr Dinh-Xuan',
       chs: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'RX', 'C1', 'C2', 'C3'], def: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'C1', 'C2', 'C3'] },
-    // the final content given by SAM on 16 Dec 2026 (maxillofacial and eye part of Anatomy 3); neuro and ENT are not in this list
+    // the final content given by SAM on 16 Dec 2026 (maxillofacial and eye part of Anatomy 3); neuro and ENT are not in this list.
+    // F3a added on 28 Dec 2026: question 1 of the mock, SAM thinks it is on the final (probable, not confirmed)
     { id: 'anat3-final-mx', mod: 'anat3', fin: 'mx', title: 'Final · the maxillofacial and eye chapters', short: 'Final · maxillofacial', end: '2027-01-05T00:00:00+01:00',
-      what: 'Maxillofacial, 8 questions: paranasal sinuses, oral cavity proper · Eye, 7 questions: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
-      chs: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'], def: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'] },
+      what: 'Maxillofacial, 8 questions: external carotid artery (probable, not confirmed), paranasal sinuses, oral cavity proper · Eye, 7 questions: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
+      chs: ['F3a', 'F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'], def: ['F3a', 'F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'] },
   ];
   // a chapter on the final: lit up in the summaries, the questions, the menu and the home board (the other chapters stay)
   const finOf = (mid, cid) => MIDTERMS.find(x => x.fin && x.mod === mid && x.chs.includes(cid) && Date.now() < Date.parse(x.end));
@@ -2980,7 +2981,7 @@ const EFM2 = (() => {
   const CAL_SAM = {
     st: Object.assign({},
       ...['N1', 'N2', 'N3', 'N4', 'N5', 'N6', 'N7', 'N9', 'N10', 'E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'F4', 'F5', 'O4', 'O5', 'O6'].map(c => ({ ['L|anat3|' + c]: 1 })),
-      ...['F1', 'F2', 'F3', 'O1', 'O2', 'O3'].map(c => ({ ['L|anat3|' + c]: 2 })),
+      ...['F1', 'F2', 'O1', 'O2', 'O3'].map(c => ({ ['L|anat3|' + c]: 2 })),   // F3 = F3a only since 28 Dec (offPart)
       ...['A', 'B', 'C', 'FA1', 'FA2', 'FA3', 'FA4', 'FA5', 'FA6', 'FA7', 'FA8'].map(c => ({ ['L|vf|' + c]: 1 })),
       ...['R1', 'R2', 'R3', 'B1', 'B2', 'B3', 'N1', 'N2', 'N3', 'M1', 'M2'].map(c => ({ ['L|phy2|' + c]: 1 })),
       // Semiology: respiratory all, cardio C1-C3, endocrine of the CC (thyroid, pituitary/acromegaly, adrenal/Cushing, diabetes;
@@ -2996,13 +2997,15 @@ const EFM2 = (() => {
     const h = cs.map(c => c.t.includes(':') ? c.t.split(':')[0].replace(/\s+(I{1,3}|IV|\d)$/, '').trim() : null);
     return h[0] && h.every(x => x === h[0]) ? h[0] : cs.map(c => c.t).join(' · ');
   }
+  // half of a lecture off the final, the other half on it (F3b, beside F3a): the task of the lecture is only the half that is on it
+  const offPart = mid => { const o = FIN.OFF[mid] || []; return o.filter(c => DATA[mid].chapters.some(x => x.id !== c && chBase(x.id) === chBase(c) && !o.includes(x.id))); };
   let _calT = null;
   // every task of the calendar, in time order inside a module: learn each chapter, review each chapter, revise each sub-module, the mock exam
   function calTasks() {
     if (_calT) return _calT;
     const out = [], r5 = (x, lo) => Math.max(lo || 30, Math.round(x / 5) * 5);
     for (const mm of calMods()) {
-      const m = DATA[mm.id], skip = NOPLAN[mm.id] || [], learn = [], review = [], third = [], cram = [], ids = new Set(m.chapters.map(c => c.id));
+      const m = DATA[mm.id], skip = (NOPLAN[mm.id] || []).concat(offPart(mm.id)), learn = [], review = [], third = [], cram = [], ids = new Set(m.chapters.map(c => c.id));
       for (const s of m.subs) {
         const groups = [];
         for (const c of m.chapters.filter(c => c.sub === s.id && !skip.includes(c.id))) {
@@ -3270,6 +3273,13 @@ const EFM2 = (() => {
       const lk = {}; S.cal.st = Object.assign({}, S.cal.st || {}); S.cal.nf = 1;
       for (const mm of calMods()) for (const c of offChs(mm.id)) { const k = `L|${mm.id}|${chBase(c)}`; if (S.cal.st[k] !== 2) { S.cal.st[k] = 2; lk[k] = 1; } }
       calSave(Object.keys(lk).length ? calBuild(S.cal, false, { lk }) : S.cal);
+    }
+    // 28 Dec, SAM: the external carotid (F3a) is probably on the final of Anatomy 3. F3 comes back once on a calendar that had it as
+    // « not on the exam »; put away by hand after that, it stays away
+    if (S.cal && Array.isArray(S.cal.it) && !S.cal.f3) {
+      S.cal.f3 = 1; const k = 'L|anat3|F3', was = (S.cal.st || {})[k] === 2;
+      if (was) { S.cal.st = Object.assign({}, S.cal.st); delete S.cal.st[k]; }
+      calSave(was ? calBuild(S.cal, false, { lk: { [k]: 1 } }) : S.cal);
     }
     // 23 Dec, SAM (twice): History only in its last days, without a tap. Once, on the calendar filled in with what SAM told
     // Claude (its marks of 20 Dec); the button in « Where I am » still turns it off
@@ -3813,7 +3823,7 @@ service cloud.firestore {
       // Semiology worries SAM most (24 Dec 2026): on the calendar filled in with what SAM told Claude, until another module is picked on the page
       lead: () => S.cal && S.cal.cramA ? 'sem1' : '', quick: QUICK, perm: q => permOf(q), stem: stemHtml, tokens, cap, who: q => whoTag(q, true), ic: EFM2IC });
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
-    HOME.init({ mock: MOCK.homeCard, S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
+    HOME.init({ mock: MOCK.homeCard, offPart, S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
       markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, passLink: PASS.link, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
     TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, mocks: MOCK.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
@@ -3834,5 +3844,5 @@ service cloud.firestore {
     tabInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, mark: id => markOf(id), needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id, cs: (t.cs || []).map(c => c.id) })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, mark: id => markOf(id), needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();
