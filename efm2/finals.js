@@ -75,7 +75,7 @@
   // a real question of this year's prof whose correction is sure: an official key, or an answer that the slides give without any doubt.
   // DOUBT: the key is discussed, wrong, or beyond the course · OTHER: papers of former profs (q.nc = author not confirmed: not a prof question)
   const DOUBT = new Set(('a3008 a3043 a3070 a3071 a3073 a3240 a3315 a3317 a3320 a3322 a3325 vfmid01 vfmid04 vfmt07 vfmt08 vfmt12 vfem12 vfmid10 fa01 fa03 pr18 pr44 pc16 '
-    + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bc27 bn22 bk16 bp35 bp37 hm08').split(' '));
+    + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bc27 bk16 bp35 bp37 hm08').split(' '));
   const OTHER = new Set(('se01 se10 se11 se12 se13 se14 se15 se20 se21 se22 se23 se30 se40 se41 se42 se43 se50 se51 sd00 sd01 sd02 sd06 sd07 sd09 sd11 sd12 sd13 sd19 sd20 sd23 sd28 '
     + 'pc22 pc23 pc24 pc25 pc26 pc27').split(' '));
   const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id) && !OTHER.has(q.id);
