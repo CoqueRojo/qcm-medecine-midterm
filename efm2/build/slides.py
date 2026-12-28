@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..')
 OUT = os.path.join(SITE, 'slides')
 TMP = '/tmp/decks'
-W, Q = 960, 55
+W, Q = 1920, 60
 os.makedirs(OUT, exist_ok=True); os.makedirs(TMP, exist_ok=True)
 
 src = json.load(open(os.path.join(HERE, 'summaries', 'sources.json')))

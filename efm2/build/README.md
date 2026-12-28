@@ -93,7 +93,7 @@ SAM asked for our own short videos (one for a whole chapter, not one per part) i
 - Steps, in a work folder `/tmp/lab` with the lecture PDFs: `crop.py` → `ocr2.py` (tesseract words) → `match.py` (label text → box) → `build.py` (images, thumbnails and review sheets `R_*.png`: look at every one) → `leak.py` (reads the covered figures again and lists answers still visible) → `emit.py` (writes `labels/`).
 - The printed names are the answers. When a printed label was wrong or ambiguous it is covered and not asked. Test: `build/tests/labels.js`.
 
-- Slides: the university logo, its name in the footer and the pale arrows were erased from every slide image (SAM, 21 Dec 2026). `slides.py` fetches the original files again, so clean new decks the same way before publishing.
+- Slides: the university logo, its name in the footer and the pale arrows were erased from every slide image (SAM, 21 Dec 2026). `slides_hd.py` (28 Dec 2026) drew every slide again at 1920 px (1600 px when heavy) and painted over the same places, by comparing with the cleaned 960 px image. The site is now about 955 MB and GitHub Pages stops at 1 GB: no new heavy files without making room. `slides.py` fetches the original files again, so clean new decks the same way before publishing.
 
 ## Don't mix up (22 Dec 2026)
 `#/mix/<module>[/<part>|/<part>-<chapter>]`, `confuse.js` + `confuse.css` (classes `cf-`). For each chapter, small tables with the look-alikes side by side, and a mini-quiz made from them (one line of a table is shown, choose its column). Also a part of every chapter summary ("Mix-ups", `EFM2CONF.fill`).
@@ -149,6 +149,7 @@ SAM found the pictures ugly and badly placed. `figs.js` + `figs.css` (classes `f
 - Drawings: view box cut to what is drawn, letters of the site, labels of about 14 px. Beside the text if the labels stay at 11 px or more there, else above it.
 - "(slide 44)" at the end of a caption goes to the right of the line. Lecture pictures and photos: full rows of equal height. Drawings on paper are told from photos by their corners.
 - A tap opens the picture full screen (arrows, swipe, a second tap = bigger, Escape). Small labels on a phone are read there.
+- Sharpness (28 Dec 2026): `sum/img/hd/` holds a denser copy of 253 pictures, drawn again from the lectures and the guides by `build/summaries/hd_img.py` (`hd_src.json` = page and rectangle of each). `sum/img/hd.js` lists them; `sumAdd` in `app.js` swaps them in, `data-d` = how many times denser, so the size on the page does not change. The files in `sum/` keep the old names. The other pictures are no sharper in the lectures: figs.js no longer blows them up. No AI upscaling: tried, it rewrites the small labels ("CN VII" became "CN VI").
 - Test: `build/tests/figs.js` (all the chapters, computer and phone).
 
 ## Essentials (25 Dec 2026)
