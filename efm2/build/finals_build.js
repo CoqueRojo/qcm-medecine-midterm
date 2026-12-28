@@ -5,7 +5,8 @@
    node build/finals_build.js --swap vf H 3   a chapter added late: 3 questions of each fixed paper give their place to 3 of chapter H, the rest stays
    node build/finals_build.js --out bioc     a chapter taken off the exam: only its questions leave the fixed papers, others take their places.
                                          Same command after AI questions were dropped: only they are replaced
-   Exam 1 = the most likely one: the questions the profs repeat most, about 2 out of 3 from the profs when there are enough.
+   Exam 1 = the most likely one: the questions the profs repeat most. In the 4 papers, real questions with a sure correction first,
+   then the variants of these questions (SAM, 28 Dec 2026).
    Every chapter of the exam is in every paper, in the numbers of finals.js (check() below). "at" = the day the papers of a
    module were drawn again: the site then counts them as new papers, and keeps the marks of the old ones apart.
    No question comes in two papers of a module. Rules and weights: ../finals.js */
@@ -62,7 +63,7 @@ function out(mid, sets, qs) {
     const partAt = i => { let at = 0; const x = s.parts.find(([, c]) => (at += c) > i); return F.CFG[mid].find(p => p.id === x[0]); };
     for (const id of s.ids.slice()) {
       // an AI question taken off the site (DROP in build/ai): its id says its chapter
-      const gone = by[id] ? null : (id.match(new RegExp(`^(?:ai|fin|pas)${mid}(\\w+)-`)) || [])[1];
+      const gone = by[id] ? null : (id.match(new RegExp(`^(?:ai|fin|pas|var)${mid}(\\w+)-`)) || [])[1];
       const old = by[id] || { ch: gone, sub: (qs.find(q => q.ch === gone) || {}).sub, cat: 'gen' }; if (by[id] && ok.has(old.ch)) continue;
       const part = partAt(s.ids.indexOf(id)), rest = s.ids.filter(x => x !== id).map(x => by[x]), cnt = {}; rest.forEach(q => { cnt[q.ch] = (cnt[q.ch] || 0) + 1; });
       const can = qs.filter(q => q.ch in part.ch && part.subs.includes(q.sub) && F.usable(q) && !q.case && !used.has(q.id) && !rest.some(r => r.sub === q.sub && F.twin(r, q)));
@@ -91,7 +92,7 @@ if (require.main === module) {
     if (!sets) {
       const avoid = new Set(); sets = [];
       for (let k = 1; k <= 4; k++) {
-        const s = F.draw(mid, qs, { rnd: rng(`${mid} ${k} v2`), prof: k === 1 ? .72 : .5, top: k === 1, avoid });
+        const s = F.draw(mid, qs, { rnd: rng(`${mid} ${k} v3`), prof: k === 1 ? .85 : .7, top: k === 1, avoid });
         s.ids.forEach(id => avoid.add(id)); if (again.includes(mid)) s.at = stamp((old[mid] || [])[k - 1]); sets.push(s);
       }
     }
@@ -100,7 +101,7 @@ if (require.main === module) {
     const err = check(mid, sets, qs); if (err.length) { console.error(err.join('\n')); process.exitCode = 1; }
     all[mid] = sets;
     const by = Object.fromEntries(qs.map(q => [q.id, q]));
-    console.log(mid, 'bank', qs.filter(q => F.usable(q) && F.chapters(mid).includes(q.ch)).length, sets.map(s => { const q = s.ids.map(i => by[i]); return `${q.length}q (${q.filter(F.isProf).length} prof, ${q.filter(x => x.cat === 'cas').length} cases, ${new Set(q.map(x => x.ch)).size} ch)`; }).join(' · '));
+    console.log(mid, 'bank', qs.filter(q => F.usable(q) && F.chapters(mid).includes(q.ch)).length, sets.map(s => { const q = s.ids.map(i => by[i]); return `${q.length}q (${q.filter(F.sure).length} sure prof, ${q.filter(x => x.v).length} variants, ${q.filter(x => x.cat === 'cas').length} cases, ${new Set(q.map(x => x.ch)).size} ch)`; }).join(' · '));
   }
   fs.writeFileSync(OUT, '/* 4 fixed final papers per module (build/finals_build.js; rules in finals.js) */\nObject.assign(window.EFM2_FINALS.SETS,' + JSON.stringify(all) + ');\n');
 }
