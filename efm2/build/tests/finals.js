@@ -45,6 +45,11 @@ for (const mid of Object.keys(PARTS)) {
   const known = { anat3: F.OFF.anat3, bioc: F.OFF.bioc, sem1: ['OLD', 'RX', 'CX'], phy2: ['X0'], vf: ['X', 'X1'], hist: [] }[mid];
   const lost = M[mid].chapters.map(c => c.id).filter(c => !ch.includes(c) && !known.includes(c));
   ok(!lost.length, `${mid}: no chapter forgotten ${lost}`);
+  // only what can come this year (SAM, 28 Dec 2026): 60 new papers, every question already seen in half of them, never a chapter off the exam,
+  // a TD or a paper of a former prof
+  const FORMER = /^(se(01|1[0-5]|2[0-3]|30|4[0-3]|5[01])|sd(0[012679]|1[1239]|2[038])|pc2[2-7])$/, stray = new Set(sets.flatMap(s => s.ids).filter(i => FORMER.test(i)));
+  for (let k = 0; k < 60; k++) for (const i of F.draw(mid, qs, { weight: q => k % 2 && !FORMER.test(q.id) ? .05 : 1 }).ids) if (!ch.includes(by[i].ch) || by[i].cat === 'td' || FORMER.test(i)) stray.add(i);
+  ok(!stray.size, `${mid}: only this year's chapters and professors in 60 new papers ${[...stray]}`);
 }
 
 (async () => {
