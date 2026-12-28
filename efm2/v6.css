@@ -38,7 +38,7 @@ h1,.phead h1,.shead h1,.rad-h h1,.hm-h h1,.mp-h h1,.monitor h1,.station h1{font-
 :is(.v-n,.svn,.lv-n,.pl-n,.cal-big b,.wk-g b,.qf-sc b,.wk-sc b,.pr-all>p:first-child b,.qf-g1 b,.fxparts b,.evscore .em-p,.md-d,.cf-sc b,.dg-n b,.mp-p>span b,.sw-t){font-weight:700;font-stretch:112%;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 b,strong{font-weight:650}
 /* the tabular figures of Mona Sans look like a typewriter: kept for the clocks only */
-body :not(.sw-t,.swb-t,.ring b,.qv-n,.qf-n){font-variant-numeric:normal!important}
+body :not(.sw-t,.swb-t,.qv-n,.qf-n){font-variant-numeric:normal!important}
 :is(.nx-t,.wk-hm,.resume,.fxt,.fxset,.pt-t,.dr,.tl,.mp-go,.mp-f,.chh,.hmore>summary,.board-h h2,.hot-h h2,.cd-h h2,.dp-h h2,.mt,.mod .t,.bt,.soonbox,.tbig,.sem-b) b{font-weight:650;letter-spacing:-.008em}
 :is(.board-h,.hot-h,.cd-h,.dp-h) h2,.mt,.chg-no{font-weight:650}
 .crumbs span,.tabs button,.btn,.lk,.resume .go,.fxlk .go{font-weight:600}

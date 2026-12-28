@@ -33,16 +33,15 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   await p.click('[data-exam]'); await p.waitForTimeout(500);
   const prep = await p.textContent('#app'); ok(/36/.test(prep) && /30/.test(prep), 'the exam: 30 questions in 36 minutes');
   await p.evaluate(() => [...document.querySelectorAll('#app button')].find(x => /start/i.test(x.textContent)).click()); await p.waitForTimeout(400);
-  const badge = await p.innerText('.evq-h'); ok(/mock exam/i.test(badge) && /official correction/i.test(badge), 'the question says: mock exam, official correction', badge);
-  for (let i = 0; i < 30; i++) {   // every right option ticked: 30 / 30
-    await p.evaluate(() => {
-      const st = document.querySelector('.stem').textContent.trim(), P = EFM2MOCK._t.PAPERS.anat3[0], q = P.q.map(id => EFM2._t.q(id)).find(q => st.includes(q.q.slice(0, 60)));
-      const right = q.a.map(a => q.o[a]);
-      document.querySelectorAll('.opt').forEach(o => { if (right.includes(o.querySelector('.ot').textContent.trim())) o.click(); });
-      [...document.querySelectorAll('#app button')].find(x => /validate/i.test(x.textContent)).click();
+  const badge = await p.innerText('.evl-h'); ok(/mock exam/i.test(badge) && (await p.$$('.evl-q')).length === 30, 'the 30 questions in one list, each says: mock exam', badge);
+  await p.evaluate(() => {   // every right option ticked: 30 / 30
+    const P = EFM2MOCK._t.PAPERS.anat3[0];
+    document.querySelectorAll('.evl-q').forEach((c, k) => {
+      const q = EFM2._t.q(P.q[k]), right = q.a.map(a => q.o[a]);
+      c.querySelectorAll('.opt').forEach(o => { if (right.includes(o.querySelector('.ot').textContent.trim())) o.click(); });
     });
-    await p.waitForTimeout(80);
-  }
+  });
+  await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]'); await p.waitForTimeout(400);
   await p.waitForTimeout(600);
   ok(/The mock exams/.test(await p.textContent('#app')), 'the result page goes back to the mock exams');
   await go(p, '#/mock/anat3'); const mo = await p.textContent('.mo-p'); ok(/30 \/ 30/.test(mo), 'the mark is kept on the page', mo.slice(0, 400));

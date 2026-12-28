@@ -72,7 +72,7 @@ async function toWhy(p) { for (let k = 0; k < 40; k++) { if ((await has(p, await
   await p.context().close();
   p = await open(b, { viewport: { width: 1280, height: 900 } }, '#/s3/sem1/res/practice');
   await p.click('#fbox > summary'); await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(300); await p.click('.la2 [data-go=exam]'); await p.waitForTimeout(500);
-  ok(await p.$('.evx.free .opt') && !(await p.$('[data-wyh]')), 'free order exam: no hint');
+  ok(await p.$('.evx.free .opt') && !(await p.$('[data-wyh]')), 'exam one by one: no hint');
   await p.context().close();
   // weak points
   p = await open(b, { viewport: { width: 1280, height: 900 } }, '#/s3/sem1/res/practice/R3a');

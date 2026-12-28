@@ -91,10 +91,10 @@ async function site(b, dev, theme) {
   await go('#/final/sem1'); const m0 = await p.textContent('.mkln b');
   await p.click('[data-fx="new"]'); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(300);
   const nw = await p.evaluate(() => { const q = JSON.parse(localStorage.getItem('efm2-v1')).q; return JSON.parse(localStorage.getItem('efm2-sess')).ids.filter(i => !q[i]).length; });
-  for (let i = 0; i < 50; i++) {
-    if (i < 12) { const c = await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('efm2-sess')), id = s.ids[s.i]; return EFM2._t.q(id).a.map(o => s.perm[id].indexOf(o)); }); for (const d of c) await p.click(`.opt[data-o="${d}"]`); await p.click('[data-val]'); } else await p.click('[data-skip]');
-    await p.waitForTimeout(25);
+  for (let i = 0; i < 12; i++) {
+    const c = await p.evaluate(k => { const s = JSON.parse(localStorage.getItem('efm2-sess')), id = s.ids[k]; return EFM2._t.q(id).a.map(o => s.perm[id].indexOf(o)); }, i); for (const d of c) await p.click(`#evq${i} .opt[data-o="${d}"]`);
   }
+  await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]');
   await p.waitForTimeout(500);
   const e = await p.evaluate(() => JSON.parse(localStorage.getItem('efm2-v1')).ex.slice(-1)[0]), S = k => e.pt.reduce((t, x) => t + x[k], 0);
   ok(e.pt.length === 4 && S(1) === 50 && S(2) === e.p && e.p === 12 && S(3) === nw, `${tag} the training is kept part by part (${JSON.stringify(e.pt)}, ${nw} new)`);

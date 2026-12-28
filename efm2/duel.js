@@ -245,7 +245,7 @@ window.EFM2DUEL = (() => {
           <p>${plural(n, 'question')} in ${minutes(n)} minutes, the same for everyone. One attempt. The most points wins; with the same points, the fastest.</p></header>
         ${oth.length ? `<p class="du-in">${X.ic('check')}<span><b>${X.esc(list(oth.map(p => p.n)))}</b> ${oth.length > 1 ? 'have' : 'has'} played. The score${oth.length > 1 ? 's show' : ' shows'} after your last question.</span></p>` : ''}
         <p class="du-go"><button type="button" class="btn go" id="duplay">${live ? 'Continue the duel' : 'Play now'}</button></p>
-        ${mine ? `<h2 class="sec">Invite your friend</h2><p class="small">You can send the link now and play at the same time, or play first and send it after.</p>${send(id)}` : `<p class="small">You answer like in the real exam: one question at a time, ${Math.round(minutes(n) * 60 / n)} seconds each. Then you compare your answers.</p>`}`;
+        ${mine ? `<h2 class="sec">Invite your friend</h2><p class="small">You can send the link now and play at the same time, or play first and send it after.</p>${send(id)}` : `<p class="small">You answer like in the real exam: all the questions in one list, ${minutes(n)} minutes in all. Then you compare your answers.</p>`}`;
     } else {
       const l = table(r), [v, w] = verdict(l), alone = l.length < 2, auto = r.up && SRV.st !== 'no';
       h = `<header class="phead du-hd ${w}" style="--mc:${X.tc(mm.color)}"><p class="when">Duel · ${X.esc(what(r))}</p><h1 aria-live="polite">${alone ? 'Waiting for your friend' : X.esc(v)}</h1>

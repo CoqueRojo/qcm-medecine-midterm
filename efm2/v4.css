@@ -11,7 +11,6 @@
   --acc:#1580b6;--navy:#0f2233;--go:#1580b6;--on-go:#fff;
   --grad:linear-gradient(100deg,#127aae 0%,#1f8ac0 50%,#3a9dcb 100%);
   --ok:#17955a;--oktint:#e5f5ec;--bad:#d4393b;--badtint:#fdecec;--warn:#b86e00;--warntint:#fdf3df;--half:#e3951a;
-  --ring-g:#43a047;--ring-o:#f39c12;--ring-r:#e53935;
   --grey-b:#6f757b;
   --r1:8px;--r2:12px;--r3:16px;--r4:22px;
   --sh1:0 1px 2px rgba(15,34,51,.05),0 1px 1px rgba(15,34,51,.03);
@@ -294,14 +293,6 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 .evc .case b{color:var(--pri)}
 .evc .fig{margin:0 0 13px}
 .evc .fig img{border-radius:var(--r2);max-height:320px}
-.ring{position:relative;width:76px;height:76px;margin:0 auto 21px}
-.ring svg{width:76px;height:76px;transform:rotate(-90deg)}
-.ring circle{fill:none;stroke-width:4}
-.ring .bg{stroke:var(--card2)}
-.ring .fg{stroke:var(--ring-g);stroke-linecap:round;transition:stroke-dasharray 1s linear,stroke .3s}
-.ring.o .fg{stroke:var(--ring-o)}.ring.r .fg{stroke:var(--ring-r)}
-.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 18px var(--sans);font-variant-numeric:tabular-nums;color:var(--ink)}
-.ring.r b{color:var(--ring-r)}
 .evq{background:var(--tint2);border:1.5px solid var(--qline);border-radius:var(--r3);padding:13px 21px 13px;margin:0 0 21px}
 .evq-h{display:flex;align-items:center;flex-wrap:wrap;gap:5px 8px;margin:0 0 8px;padding:0;border:0;background:none;font:500 13px var(--sans)}
 .evq-h.who,.evx .evq-h.who.prof,.evx .evq-h.who.ai,.evx .evq-h.who.oth{background:none;border:0;padding:0;margin:0 0 8px;border-radius:0}
@@ -346,6 +337,32 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 .evcm.ro{border-style:solid;border-color:#d9c4f2;background:#f7f1fe}
 .evcm.ro b{color:#6a3fae;font-size:13.5px}.evcm.ro p{margin:0}
 [data-theme=dark] .evcm.ro{background:#21183a;border-color:#4a3780}[data-theme=dark] .evcm.ro b{color:#c3a6f2}
+/* the exam in the Evalbox style: every question in one list (evList in app.js) */
+.evl{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+.evx .evl-q.qcard{padding:21px;scroll-margin-top:calc(var(--toph,60px) + 89px)}
+.evx .evl-h.who.who{display:flex;align-items:center;gap:8px;margin:0 0 13px;padding:0 0 8px;border:0;border-bottom:1px solid var(--line);background:none;border-radius:0;white-space:nowrap}
+.evl-h>b{font:700 16px var(--sans);color:var(--pri-d)}.evl-h>b small{font-size:14px;font-weight:600;color:var(--muted)}
+[data-theme=dark] .evl-h>b{color:var(--pri-l)}
+.evl-h>span:not(.evbadge){min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:14px;color:var(--muted)}
+.evl-h .evbadge{margin-left:auto;padding:3px 8px;border-radius:var(--r1);background:var(--tint);color:var(--pri-d);font:600 13px var(--sans)}
+.evl-q .stem{margin:0 0 13px}
+.evl-q .opts{gap:8px}
+.evl-q .opt{min-height:55px;padding:13px}
+.evl-p{margin:21px 0 0;font-size:16px}.evl-p:first-child{margin-top:0}
+.evl-c{display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:5px 0 -8px;padding:0 8px 0 0;border:0;background:none;color:var(--muted);font:600 14px var(--sans);cursor:pointer}
+.evl-c:hover{color:var(--pri)}
+.evl-c svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.evx.ev .evh .qgrid{position:absolute;top:calc(100% + 5px);left:0;right:0;margin:0;max-height:55vh;overflow:auto;color:var(--ink)}
+.evx.ev .grid button{width:44px;height:44px;font-size:14px}
+.evl-n{flex:1;min-width:0;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:5px;font-size:15px;color:var(--ink)}
+.evl-n b{font-size:18px;font-variant-numeric:tabular-nums}.evl-n small{color:var(--muted);font-size:14px;font-weight:600}
+.evl-b{grid-column:1/-1;display:block;height:5px;max-width:340px;border-radius:999px;background:color-mix(in srgb,var(--pri) 21%,transparent);overflow:hidden}
+.evl-b i{display:block;height:100%;width:0;border-radius:999px;background:var(--pri);transition:width .2s ease}
+@media (max-width:760px){
+  .evl{gap:8px;margin-top:13px}
+  .evl-h>span:not(.evbadge){font-size:13px}
+  .evx .evl-q.qcard{padding:13px;scroll-margin-top:76px}
+}
 /* the buttons under the question */
 .evnav.nav{background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-top:1px solid var(--line);padding:13px 13px;padding-bottom:max(13px,env(safe-area-inset-bottom))}
 .evnav .in{max-width:916px;gap:8px}
@@ -474,7 +491,6 @@ button.evp:hover{background:rgba(255,255,255,.24)}
   .evq{padding:13px 13px 13px}
   .evc .stem{font-size:17px}
   .evc .opt{min-height:58px;padding:13px 13px;font-size:16px}
-  .ring{width:64px;height:64px;margin-bottom:13px}.ring svg{width:64px;height:64px}.ring b{font-size:16px}
   .evnav.nav{padding:8px 13px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
   .evbtn{min-height:50px;padding:0 21px;font-size:16px}
   .evcard{padding:13px;border-radius:var(--r3)}
@@ -556,7 +572,7 @@ button.evp:hover{background:rgba(255,255,255,.24)}
 [data-theme=dark] .launch .btn.go{box-shadow:none}
 [data-theme=dark] .tabbar a.mid svg{box-shadow:0 0 0 4px var(--bg)}
 [data-theme=dark] .chl li.fin,[data-theme=dark] .chs li.fin{background:rgba(245,197,24,.10)}
-@media (prefers-reduced-motion:reduce){.evbar i,.ring .fg{transition:none}}
+@media (prefers-reduced-motion:reduce){.evbar i,.evl-b i{transition:none}}
 
 /* small PROF / AI / OTHER tags (lists, review): same colours as the big badge */
 .who.s{border:0;border-radius:999px;padding:2px 8px;letter-spacing:.04em}
