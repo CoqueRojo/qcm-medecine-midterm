@@ -131,9 +131,9 @@ window.EFM2FIG = (() => {
       i.draggable = false; if (!i.alt) i.alt = (i.closest('.fg-i') || cap).textContent.trim();
       const photo = !!i.closest('.fg-i') || /(^|\/)pics\//.test(i.getAttribute('src') || '');
       if (photo) i.classList.add('fg-ph');
-      const src = i.getAttribute('src'), png = /\/(bc|end)\/[^/]+\.png$/.test(src);   // a drawing saved as it is in the book: letters of about 13 px
+      const src = i.getAttribute('src'), dense = +i.dataset.d || 1, png = /\/(bc|end)\/[^/]+\.(png|webp)$/.test(src);   // a drawing saved as it is in the book: letters of about 13 px
       const pt = /\.svg$/.test(src);   // a drawing in its own file, in points: its letters are 7 to 8 pt
-      ratio(i, (r, w) => { (i.closest('.fg-i') || i).style.setProperty('--r', r.toFixed(3)); i.style.setProperty('--nw', Math.round(pt ? w * 2.1 : png ? w * 1.08 : w * .9) + 'px'); if (pt) i.classList.add('fg-pt'); else i.style.setProperty('--mx', Math.round(w * 1.4) + 'px'); if (png && paper(i) && w * SIDETXT / 13 > SIDEW - 26) i.classList.add('fg-big'); share(fig, many ? 1200 : pt ? w * 2 : png ? w * 1.2 : Math.min(560, r * 320));
+      ratio(i, (r, w) => { w /= dense; (i.closest('.fg-i') || i).style.setProperty('--r', r.toFixed(3)); i.style.setProperty('--nw', Math.round(pt ? w * 2.1 : png ? w * 1.08 : w * .9) + 'px'); if (pt) i.classList.add('fg-pt'); else i.style.setProperty('--mx', Math.round(w * (dense > 1.3 ? 1.4 : w < 700 ? 1.05 : 1.2)) + 'px'); if (png && paper(i) && w * SIDETXT / 13 > SIDEW - 26) i.classList.add('fg-big'); share(fig, many ? 1200 : pt ? w * 2 : png ? w * 1.2 : Math.min(560, r * 320));
         if (fig.closest('.fg-g')) { fig.style.setProperty('--r', r.toFixed(3)); if (!paper(i)) fig.classList.add('fg-full'); }
         again(); });
     });
@@ -194,7 +194,8 @@ window.EFM2FIG = (() => {
     const show = () => {
       const x = L[i], c = x.p.cloneNode(true); c.removeAttribute('style'); c.removeAttribute('loading');
       const r = x.p.tagName === 'IMG' ? (x.p.naturalWidth || 4) / (x.p.naturalHeight || 3) : vbox(x.p).width / vbox(x.p).height;
-      o.classList.remove('big'); pl.style.setProperty('--r', r.toFixed(3)); pl.classList.toggle('ph', c.classList.contains('fg-ph')); pl.replaceChildren(c);
+      o.classList.remove('big'); pl.style.setProperty('--r', r.toFixed(3)); pl.classList.toggle('ph', c.classList.contains('fg-ph')); pl.replaceChildren(c); pl.style.setProperty('--top', x.p.tagName === 'IMG' && !/\.svg$/.test(x.p.getAttribute('src')) ? Math.max(x.p.naturalWidth * 1.15, Math.min(560, x.p.naturalWidth * 2)) + 'px' : '1240px');   // never blown up until it blurs
+     
       o.querySelector('.fgz-k').textContent = L.length > 1 ? `${i + 1} / ${L.length}` : '';
       o.querySelector('.fgz-c').innerHTML = `${x.cap ? `<p>${x.cap}</p>` : ''}${x.ref ? `<span>${x.ref}</span>` : ''}${x.by ? `<small>${x.by}</small>` : ''}`;
     };

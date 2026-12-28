@@ -14,6 +14,7 @@ const scan = min => {
     const r = f.getBoundingClientRect(); if (!r.width) return;
     if (r.width < 110 || r.right > R.right + 2 || r.left < R.left - 2) out.push(`plate of ${Math.round(r.width)} px: ${name(f)}`);
     f.querySelectorAll('svg.fg-svg,.fg-s img').forEach(x => { const q = x.getBoundingClientRect(); if (q.right > r.right + 1 || q.left < r.left - 1) out.push('past its plate: ' + name(f)); if (x.tagName === 'IMG' && x.complete && !x.naturalWidth) out.push('missing file: ' + x.src); });
+    f.querySelectorAll('.fg-s img').forEach(i => { const n = i.naturalWidth, w = n && Math.min(i.offsetWidth, i.offsetHeight * n / i.naturalHeight); if (n && !/\.svg$/.test(i.getAttribute('src')) && w > n * 1.2) out.push(`blurred, ${Math.round(w)} px for a picture of ${n}: ${i.getAttribute('src')}`); });
     f.querySelectorAll('svg.fg-svg').forEach(v => {
       const k = v.getScreenCTM().a, h = [...v.querySelectorAll('text')].flatMap(t => Array(t.textContent.trim().length).fill(parseFloat(getComputedStyle(t.querySelector('tspan') || t).fontSize) * k)).sort((a, b) => a - b), m = h[h.length >> 1];
       if (m && (m < min || m > 27)) out.push(`labels of ${m.toFixed(1)} px: ${name(f)}`);

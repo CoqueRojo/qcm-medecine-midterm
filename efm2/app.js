@@ -870,7 +870,11 @@ const EFM2 = (() => {
     if (!withFile) return sl ? `<small class="pdf">${esc(sl)}</small>` : '';
     return `<small class="pdf"><b>${IC.pdf}${esc(e.f)}</b>${sl ? ' · ' + esc(sl) : ''}${e.n ? ' · ' + esc(e.n) : ''}</small>`;
   }
-  function sumAdd(d) { SUMDATA[d.mod + '-' + d.sub + '-' + d.code] = d; }
+  // its pictures: the sharper copy when there is one (sum/img/hd.js: name -> how many times denser; data-d tells figs.js the size to show)
+  const HD = window.EFM2_HD || {};
+  const sharp = x => typeof x === 'string' ? x.replace(/\b(src|href)="sum\/img\/([^"]+)\.(\w+)"/g, (a, k, n, e) => { const d = HD[n + '.' + e]; return d ? `${k}="sum/img/hd/${n}.webp"${k === 'src' ? ` data-d="${d}"` : ''}` : a; })
+    : Array.isArray(x) ? x.map(sharp) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, sharp(v)])) : x;
+  function sumAdd(d) { SUMDATA[d.mod + '-' + d.sub + '-' + d.code] = sharp(d); }
   function loadSum(mid, sid, code) {
     const k = mid + '-' + sid + '-' + code;
     if (SUMDATA[k]) return Promise.resolve(SUMDATA[k]);
@@ -947,7 +951,7 @@ const EFM2 = (() => {
       <section id="u" class="part"><h2 class="ph">Understand it</h2>
         <div class="where">${d.where}</div>
         <div class="figs">${d.figs.map((f, k) => `<figure class="fcard" data-f="${k}">${f}</figure>`).join('')}</div>
-        ${slides.length ? `<h3 class="lb">From the course slides</h3><div class="slides">${slides.map(x => `<figure><img src="${esc(x.img)}" alt="" loading="lazy"><figcaption>${x.cap}</figcaption></figure>`).join('')}</div>` : ''}
+        ${slides.length ? `<h3 class="lb">From the course slides</h3><div class="slides">${slides.map(x => `<figure><img ${sharp(`src="${esc(x.img)}"`)} alt="" loading="lazy"><figcaption>${x.cap}</figcaption></figure>`).join('')}</div>` : ''}
         ${(d.chain || []).length ? `<div class="chain"><p class="ct">${d.chain_t}</p><ol>${d.chain.map((c, k) => `<li style="--k:${k}"><span>${c}</span></li>`).join('')}</ol></div>` : ''}
         ${d.story.length ? '<h3 class="lb">The story, one idea at a time</h3>' : ''}
         <div class="story">${d.story.map(([t, x], k) => `<div class="stp"><span class="sn">${k + 1}</span><h4>${t}</h4><p>${x}</p></div>`).join('')}</div>
