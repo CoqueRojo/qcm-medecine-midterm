@@ -4,13 +4,13 @@
      q     the questions, in the order of the paper
      key   the letters as they stand on the paper (the site shuffles the options)
      got   what this correction scored on Evalbox: [points, questions]
-     doubt the questions whose answer is not confirmed; empty it once the paper is at full marks */
+     doubt the questions whose answer is not confirmed; empty it once the paper is at full marks, or when SAM says so (28 Dec 2026, Anatomy 3) */
 window.EFM2MOCK = (() => {
   let X = null;
   const $ = s => document.querySelector(s), two = n => String(n).padStart(2, '0');
   const PAPERS = {
     anat3: [{
-      id: 'anat3-1', day: '2026-12-28', got: [29, 30], doubt: ['mk03', 'mk04', 'mk20'],
+      id: 'anat3-1', day: '2026-12-28', got: [29, 30], doubt: [],
       q: Array.from({ length: 30 }, (_, i) => i === 16 ? 'a3220' : 'mk' + two(i + 1)),
       key: 'B B A B B B D B C D C B A B B D AC AC BC AC AC BD CD AB BD BC C BC BD CD'.split(' '),
       note: 'Questions 1 to 15 are on the face and the eye, 16 to 20 on ENT, 21 to 30 on neuroanatomy. The picture of question 13 is missing.'
