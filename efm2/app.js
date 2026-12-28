@@ -42,6 +42,7 @@ const EFM2 = (() => {
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, chLink: () => '', has: () => false };   // label the diagrams (label.js)
   const MOCK = window.EFM2MOCK || { init() { }, view() { home(); }, count: () => 0, who: () => null, homeCard: () => '' };   // the mock exams of the faculty (mocks.js)
+  const GUIDE = window.EFM2GUIDE || { init() { }, view() { home(); }, has: () => false };   // the exam guide (guide.js)
   const TRAP = window.EFM2TRAP || { init() { }, view() { home(); }, has: () => false, warm() { }, note: () => '' };   // the professor's traps (traps.js)
   const SIGN = window.EFM2SIGN || { init() { }, view() { home(); }, fill() { }, has: () => false, count: () => 0, warm() { }, note: () => '' };   // the signs to know by heart (signs.js)
   const CONF = window.EFM2CONF || { init() { }, view() { home(); }, fill() { }, has: () => false };   // the look-alikes side by side (confuse.js)
@@ -169,7 +170,7 @@ const EFM2 = (() => {
     try { let d = localStorage.getItem('efm2-dev'); if (!d) { d = Math.random().toString(36).slice(2, 10); localStorage.setItem('efm2-dev', d); } return d; } catch (e) { return 'x'; }
   }
   function pageMod() {
-    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet|quick|weak|videos|final|lab|mix|eve|mark)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
+    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet|quick|weak|videos|final|lab|mix|eve|mark|guide)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
     if (m && DATA[m[1]]) return m[1];
     if (mt && midterm(mt[1])) return midterm(mt[1]).mod;
     if (/^#\/(photos|patient)/.test(h)) return PICMOD;
@@ -438,7 +439,7 @@ const EFM2 = (() => {
     return `<a class="resume last" href="#/q"><span><b>Last QCM</b><span>${esc(SESS.title)}, ${ptsTxt(p, n)}${lastWhen()}</span></span><span class="go">See it</span></a>`;
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
-  const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/mock', 'mock', 'Mock exams'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
+  const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/mock', 'mock', 'Mock exams'], ['#/guide', 'info', 'Exam guide'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
     ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
   // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
   function modTools(mid, sid) {
@@ -450,6 +451,7 @@ const EFM2 = (() => {
     { const w = WEAK.count(mid, f); if (w.all) l.push(['#/weak/' + mid + to, 'weak', 'My weak points', `${w.all} to correct`]); }
     if (FIN.CFG[mid]) { const d = finAny(mid); l.push(['#/final/' + mid, 'final', 'Final exam training', d.length ? `best ${Math.max(...d.map(e => pct(e.p, e.n))) / 5} / 20` : `${FIN.N} questions, ${FIN.MIN} min`]); }
     { const n = MOCK.count(mid); l.push(['#/mock/' + mid, 'mock', 'Mock exams', n ? many(n, 'paper') + ', official correction' : 'not sent yet', 'mo-lk']); }
+    if (GUIDE.has(mid, f)) l.push(['#/guide/' + mid + (f ? '/' + GUIDE.partOf(mid, f) : ''), 'info', 'Exam guide', 'what comes, how it is asked', 'gd-lk']);
     if (TRAP.has(mid, f)) l.push(['#/traps/' + mid + to, 'trap', "The professor's traps", many(TRAP.count(mid, f), 'trap'), 'tp-lk']);
     if (!f) for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short, `${DATA[mid].q.filter(q => x.def.includes(q.ch)).length} prof questions`, 'mtb']);
     const ev = eveOf(mid).filter(x => !f || x.sub === f).length;
@@ -2816,7 +2818,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
+      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', guide: 'Exam guide', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
       return pg ? pg + (DATA[b] ? ' · ' + mt(b) : '') : 'Home';
     } catch (_) { return a || 'Home'; }
   }
@@ -3716,7 +3718,7 @@ service cloud.firestore {
   function datesView() {
     setNav('dates'); crumbs([['Exam dates', '#/dates']]);
     const nx = MODS.find(m => daysLeft(m.date) >= 0);
-    let h = `<header class="phead"><h1>Exam dates</h1><p>January 2027. Every exam is from 11:00 to 12:00, Casablanca time.</p></header>
+    let h = `<header class="phead"><h1>Exam dates</h1><p>January 2027. Every exam is from 11:00 to 12:00, Casablanca time. <a href="#/guide">What comes in each exam, and how it is asked</a></p></header>
       <section class="monitor dmon">${ecgStrip(false)}</section><ol class="mods dates">`;
     for (const mm of MODS) {
       const m = DATA[mm.id], dl = daysLeft(mm.date);
@@ -3776,6 +3778,7 @@ service cloud.firestore {
       else if (a === 'weak') WEAK.view(b, c && decodeURIComponent(c));
       else if (a === 'mix') CONF.view(b, c && decodeURIComponent(c));
       else if (a === 'signs') SIGN.view(b, c && decodeURIComponent(c));
+      else if (a === 'guide') GUIDE.view(b, c && decodeURIComponent(c));
       else if (a === 'traps') TRAP.view(b, c && decodeURIComponent(c));
       else if (a === 'patient') PAT.view(b);
       else if (a === 'photos') picView(b);
@@ -3869,6 +3872,7 @@ service cloud.firestore {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
     MOCK.init({ S: () => S, MODS, DATA, daysLeft, ic: EFM2IC, esc, tc, fp, fmtDate, crumbs, setNav, modMeta, C_S3, q: id => QBY[id], startSession });
+    GUIDE.init({ esc, tc, MODS, DATA, daysLeft, fmtDate, crumbs, setNav, modMeta, subLink, C_S3 });
     TRAP.init({ S: () => S, esc, tc, toast, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, C_S3, q: id => QBY[id], needMod, startSession });
     SIGN.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });
     CONF.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, notFin, C_S3, next: l => (MODS.find(m => l.includes(m.id) && daysLeft(m.date) >= 0) || { id: l[0] }).id });

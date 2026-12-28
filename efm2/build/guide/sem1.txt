@@ -1,0 +1,28 @@
+@part res
+@types sign cause exam test def dx
+sign: sz07 sz08 sz12 sz14 sz15
+cause: sz02 sz03 sz05 sz06 sz09 sz10
+exam: sz09 sz10
+test: sz11
+def: sz01
+dx: sz04
+@part car
+@types sign cause exam def
+sign: sc02 sc03 sc04 sc05 sc08 sc09 sc10 sc11 sc12 sc13 sc14 sc17 sc18 sc22
+cause: sc15 sc16 sc19
+exam: sc01
+def: sc06 sc07 sc10 sc20 sc21
+@part end
+@types sign test def dx
+sign: me18 me20 sf21 me15 sf25 me13 sf27 sf23 me14 sf26 sf28 me17 sf22 sf29 me11
+test: sf24 me12 me19
+def: sf24 me12 me16
+dx: se02 se24
+@part dig
+@types sign cause exam test def dx
+sign: sf17 sd16 sd18 sf14 sd36
+cause: sd05 sf07 sf15 sf20 sf16 sd17 sd26 sf13 sd38
+exam: sf12 sf18 sf19 sd31 sd36
+test: sd03 sd15 sf16 sd21 sd27 sf11 sd32 sd39
+def: sd05 sd08 sd15 sf16 sd22 sd24 sd25 sd29 sd37
+dx: sf20
