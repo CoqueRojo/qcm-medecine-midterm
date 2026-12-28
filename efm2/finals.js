@@ -3,6 +3,9 @@
    (how many questions from each part and each chapter) and draws one from the question bank. It is used by the site (app.js)
    and by build/finals_build.js, which freezes 4 exams per module in final-sets.js.
 
+   n: the questions of each part, the real ones (SAM, 28 Dec 2026): Anatomy neuro 50 %, ENT 20 %, maxillofacial 8 questions and
+      anatomy of the eye 7 · Physiology 26 / 24 / 26 / 24 % · Semiology 26 / 24 / 26 / 24 % · Vital Functions 60 %, First Aid
+      40 % · History 64 %, Art 36 % · Biochemistry alone. OLD: the parts of the papers taken before that date
    ch: how many questions a chapter is expected to get in one exam. Balanced (SAM, 25 Dec 2026): about the same for every
        lecture, the halves of a lecture (N2a, N2b ...) sharing its number, a little more where the real papers and the length
        of the lecture say so. Every chapter listed is in every paper; a chapter that is not listed never comes:
@@ -11,7 +14,8 @@
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
       (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
-   cas: questions on a patient case (AI) in one paper, at most: the real papers have few of them
+   cas: questions on a patient case (AI) in one paper, at most, rounded (.4: none in a paper, some in a training on the part
+        alone): the real papers have few of them
    one: the two halves of one lecture share one question of a full paper (one of them, by lot); a longer paper has both
    FOCUS: chapters to work on first. Semiology 1 (SAM, 25 Dec 2026, from the class delegate, NOT confirmed by the professor): in
           Endocrine every lecture can come, but mostly thyroid, parathyroid, adrenal and diabetes: 9 questions out of 12, the
@@ -20,28 +24,43 @@
 (() => {
   const CFG = {
     anat3: [
-      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 17, r: [40, 40, 20], cas: 1, ch: { N1: 1, N2a: 1, N2b: 1, N2c: 1, N3: 1.4, N4: 1.6, N5: 1.3, N6: 1.2, N7: 1.3, N9: 1.4, N10a: 1.1, N10b: 1, N11: 1.4, N12: 1.3 } },
-      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 16, r: [19, 45, 36], cas: 1, ch: { E1: 2, E2: 2, E3: 2, E4: 2, E5: 2, E6: 2, E7: 2, E8: 2 } },
-      { id: 'mx', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 17, r: [96, 4, 0], cas: 3, ch: { F4: 2.9, F5a: 2.7, F5b: 2.7, O4: 2.9, O5: 2.9, O6: 2.9 } }],
+      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [38, 45, 17], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
+      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [15, 50, 35], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
+      { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F4: 2.8, F5a: 2.6, F5b: 2.6 } },
+      { id: 'eye', t: 'Anatomy of the eye', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 7, r: [96, 4, 0], cas: 1.2, ch: { O4: 2.4, O5: 2.3, O6: 2.3 } }],
     vf: [
-      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 25, r: [4, 50, 46], cas: 1, ch: { A: 3.9, B: 3.7, C: 3.6, E: 3.6, F: 3.3, G: 3.6, H: 3.3 } },
-      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 25, r: [43, 22, 35], cas: 1, ch: { FA1: 4, FA2: 3, FA3: 3, FA4: 3, FA5: 3, FA6: 3, FA7: 3, FA8: 3 } }],
+      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 30, r: [4, 50, 46], cas: 1, ch: { A: 4.7, B: 4.4, C: 4.3, E: 4.3, F: 4, G: 4.3, H: 4 } },
+      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 20, r: [43, 22, 35], cas: 1, ch: { FA1: 3.2, FA2: 2.4, FA3: 2.4, FA4: 2.4, FA5: 2.4, FA6: 2.4, FA7: 2.4, FA8: 2.4 } }],
     phy2: [
-      { id: 'dx', t: 'Renal and Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['ren', 'bio'], n: 25, r: [35, 25, 40], cas: 1, ch: { R1: 2, R2: 1.7, R3: 2, R4a: 1.2, R4b: 1.5, R5a: 1.5, R5b: 1.5, R6: 1.7, RX: 1, B1: 1.8, B2a: 1.6, B2b: 1.5, B3: 1.7, B4: 1.7, B5a: 1.3, B5b: 1.3 } },
-      { id: 'cov', t: 'Neurophysiology and Muscle', by: 'Pr M. Covasa', subs: ['neu', 'mus'], n: 25, r: [100, 0, 0], cas: 1, ch: { N1a: 1.3, N1b: 1.1, N2a: 1.6, N2b: 1.6, N3a: 1.6, N3b: 1.3, N4: 1.6, N5: 1.5, N6: 1.4, N7: 1.3, N8: 1.5, N9: 1.3, M1: 1.4, M2: 1.4, M3: 1.5, M4: 1.3, M5: 1.3, M6: 1 } }],
+      { id: 'ren', t: 'Renal', by: 'Pr A.T. Dinh-Xuan', subs: ['ren'], n: 13, r: [35, 25, 40], cas: .6, ch: { R1: 1.8, R2: 1.6, R3: 1.8, R4a: 1.1, R4b: 1.4, R5a: 1.4, R5b: 1.4, R6: 1.6, RX: .9 } },
+      { id: 'bio', t: 'Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['bio'], n: 12, r: [35, 25, 40], cas: .4, ch: { B1: 2, B2a: 1.8, B2b: 1.6, B3: 1.9, B4: 1.9, B5a: 1.4, B5b: 1.4 } },
+      { id: 'neu', t: 'Neurophysiology', by: 'Pr M. Covasa', subs: ['neu'], n: 13, r: [100, 0, 0], cas: .6, ch: { N1a: 1, N1b: .8, N2a: 1.2, N2b: 1.2, N3a: 1.2, N3b: 1, N4: 1.2, N5: 1.2, N6: 1.1, N7: 1, N8: 1.1, N9: 1 } },
+      { id: 'mus', t: 'Neuromuscular', by: 'Pr M. Covasa', subs: ['mus'], n: 12, r: [100, 0, 0], cas: .4, ch: { M1: 2.1, M2: 2.1, M3: 2.3, M4: 2, M5: 2, M6: 1.5 } }],
     sem1: [
-      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 12, r: [7, 79, 14], cas: 1, ch: { R1a: 1.9, R1b: 1.9, R2a: 1.7, R2b: 1.7, R3a: 1.8, R3b: 1.6, R3c: 1.4 } },
-      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 13, r: [11, 39, 50], cas: 1, ch: { C1: 2.3, C2: 2.3, C3: 2.2, C4: 2.1, C5: 2, C6: 2.1 } },
+      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 13, r: [7, 79, 14], cas: 1, ch: { R1a: 2.1, R1b: 2.1, R2a: 1.8, R2b: 1.8, R3a: 2, R3b: 1.7, R3c: 1.5 } },
+      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 12, r: [11, 39, 50], cas: 1, ch: { C1: 2.1, C2: 2.1, C3: 2, C4: 2, C5: 1.9, C6: 1.9 } },
       { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
       { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 53, 13], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
       { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
-      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, r: [100, 0, 0], cas: 0, ch: { H0: 2, H1: 3.3, H2: 3.3, H3: 3.3, H4: 3.3, H5: 3.3, H6: 3.2, H7: 3.3 } },
-      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, r: [100, 0, 0], cas: 0, ch: { A0: 4, A1: 5.2, A2: 4.8, A3: 4.8, A4: 6.2 } }],
+      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [100, 0, 0], cas: 0, ch: { H0: 2.6, H1: 4.2, H2: 4.2, H3: 4.2, H4: 4.2, H5: 4.2, H6: 4.2, H7: 4.2 } },
+      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 2.9, A1: 3.7, A2: 3.4, A3: 3.5, A4: 4.5 } }],
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const FOCUS = { sem1: { sub: 'end', ch: ['E2', 'E3', 'E4a', 'E4b', 'E6a', 'E6b'], what: 'thyroid, parathyroid, adrenal and diabetes', by: 'the class delegate' } };
+  // parts that were cut in two on 28 Dec 2026: the marks, the duels and the exams in progress made before still name them
+  const OLD = {
+    anat3: { mx: { t: 'Maxillofacial and eye', subs: ['mx'], of: ['mxf', 'eye'] } },
+    phy2: { dx: { t: 'Renal and Bioenergetics', subs: ['ren', 'bio'], of: ['ren', 'bio'] }, cov: { t: 'Neurophysiology and Muscle', subs: ['neu', 'mus'], of: ['neu', 'mus'] } },
+  };
+  const partOf = (mid, id) => (CFG[mid] || []).find(p => p.id === id) || (OLD[mid] || {})[id];
+  // the points of a paper part by part, [part, questions, points ...]: a part cut in two since gives each half its share
+  const today = (mid, pt) => pt.flatMap(x => {
+    const o = (OLD[mid] || {})[x[0]]; if (!o) return [x];
+    const l = CFG[mid].filter(p => o.of.includes(p.id)), tot = l.reduce((t, p) => t + p.n, 0);
+    return l.map(p => [p.id, ...x.slice(1).map(v => v == null ? v : v * p.n / tot)]);
+  });
   const N = 50, MIN = 60;
   const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
 
@@ -163,7 +182,7 @@
     return { ids, parts: split };
   }
   const chapters = mid => (CFG[mid] || []).flatMap(p => Object.keys(p.ch));
-  const api = { N, MIN, CFG, OFF, FOCUS, usable, isProf, likely, twin, draw, chapters, SETS: {} };
+  const api = { N, MIN, CFG, OFF, FOCUS, partOf, today, usable, isProf, likely, twin, draw, chapters, SETS: {} };
   if (typeof window !== 'undefined') window.EFM2_FINALS = api;
   if (typeof module !== 'undefined') module.exports = api;
 })();

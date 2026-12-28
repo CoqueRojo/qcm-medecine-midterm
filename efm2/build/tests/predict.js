@@ -42,7 +42,9 @@ ok(run(all(1)).mark >= 18.5 && run(all(0)).mark <= 1.5, `everything right ${run(
 ok(run(all(0, { a: 3, p: 1, l: 1 })).mark < 5, 'questions missed first, then redone until right, do not lift the mark much (' + run(all(0, { a: 3, p: 1, l: 1 })).mark + ')');
 const ex = (fx, p, d) => ({ mod: 'anat3', t: now - d * DAY, n: 50, p, fx });
 ok(run({}, [ex('1', 30, 0)]).mark === run({}, [ex('1', 30, 0), ex('1', 50, -.01)]).mark, 'a fixed exam taken again does not count');
-ok(run({}, [ex('p-mx', 45, 0)]).parts[2].p > .8 && run({}, [ex('p-mx', 45, 0)]).parts[0].p < .6, 'a training on one part tells about this part');
+ok(run({}, [ex('p-eye', 45, 0)]).parts[3].p > .8 && run({}, [ex('p-eye', 45, 0)]).parts.slice(0, 3).every(x => x.p < .6), 'a training on one part tells about this part');
+const cut = [Object.assign(ex('1', 40, 0), { pt: [['neuro', 17, 8, 17, 8], ['ent', 16, 8, 16, 8], ['mx', 17, 16, 17, 16]] })], both = l => run({}, l).parts.slice(2).every(x => x.p > .8);
+ok(both(cut) && both([ex('p-mx', 45, 0)]), 'a paper taken before the maxillofacial part was cut in two still counts, for the face and for the eye');
 ok(run(all(1), [ex('new', 20, 0)]).mark < run(all(1)).mark - 4, 'a recent training leads over the QCM');
 ok(P.need(12, 10) === 9.5 && P.need(20, 10) === 7.5 && Math.abs(P.total(15, 10) - 11) < 1e-9, 'CC 20 %, final 80 %');
 if (MODS.some(m => !F.CFG[m].every(p => p.id in P.REP))) ok(false, 'a part without its share of repeated questions');

@@ -74,7 +74,7 @@ window.EFM2DUEL = (() => {
     t = String(t || '').toLowerCase(); const cut = t.lastIndexOf('-'), body = t.slice(0, cut), f = body.split('-');
     if (cut < 0 || h6(body).slice(1) !== t.slice(cut + 1)) return null;
     const [id, m, w, by, hs] = f, n = (hs || '').length / 6;
-    if (!/^[a-z0-9]{8}$/.test(id) || !X.DATA[m] || (w !== 'all' && !parts(m).some(p => p.id === w)) || !/^([a-z0-9]{6})+$/.test(hs || '') || n > 60 || (f.length - 5) % 4) return null;
+    if (!/^[a-z0-9]{8}$/.test(id) || !X.DATA[m] || (w !== 'all' && !FIN().partOf(m, w)) || !/^([a-z0-9]{6})+$/.test(hs || '') || n > 60 || (f.length - 5) % 4) return null;
     const p = {};
     for (let i = 5; i < f.length && i < 5 + 4 * MAXP; i += 4) { const y = clean({ n: unhex(f[i + 3]), a: f[i + 1], s: parseInt(f[i + 2], 36), t: 0 }, n); if (y && /^[a-z0-9]{6}$/.test(f[i])) p[f[i]] = y; }
     return { id, r: { t: Date.now(), m, w, by: name(unhex(by)), h: hs.match(/.{6}/g), p } };
@@ -120,7 +120,7 @@ window.EFM2DUEL = (() => {
     if (me.s === o.s) return ['A perfect draw', 'd'];
     return me.s < o.s ? [`Same points, you were faster: you win`, 'w'] : [`Same points, ${o.n} was faster and wins`, 'l'];
   }
-  const what = r => { const mm = X.modMeta(r.m), p = parts(r.m).find(x => x.id === r.w); return p ? `${mm.short} · ${p.t}` : mm.title; };
+  const what = r => { const mm = X.modMeta(r.m), p = r.w === 'all' ? null : FIN().partOf(r.m, r.w); return p ? `${mm.short} · ${p.t}` : mm.title; };
 
   /* ---------- results on the server, when its rules allow it ---------- */
   const account = () => { const A = window.EFM2Account, u = X.user(); return u && u.uid && A && A.duelPut && Date.now() > SRV.wait ? A : null; };

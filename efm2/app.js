@@ -19,7 +19,7 @@ const EFM2 = (() => {
       chs: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'RX', 'C1', 'C2', 'C3'], def: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'C1', 'C2', 'C3'] },
     // the final content given by SAM on 16 Dec 2026 (maxillofacial and eye part of Anatomy 3); neuro and ENT are not in this list
     { id: 'anat3-final-mx', mod: 'anat3', fin: 'mx', title: 'Final · the maxillofacial and eye chapters', short: 'Final · maxillofacial', end: '2027-01-05T00:00:00+01:00',
-      what: 'Maxillofacial: paranasal sinuses, oral cavity proper · Eye: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
+      what: 'Maxillofacial, 8 questions: paranasal sinuses, oral cavity proper · Eye, 7 questions: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
       chs: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'], def: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'] },
   ];
   // a chapter on the final: lit up in the summaries, the questions, the menu and the home board (the other chapters stay)
@@ -1253,7 +1253,7 @@ const EFM2 = (() => {
   /* ---------- the final exam trainer (SAM, 21 Dec 2026): 50 questions in 60 min, in the parts of the module ----------
      4 fixed papers per module (final-sets.js), new ones drawn from the whole bank, and papers on one part only.
      What may come and how many questions each chapter gets: finals.js. */
-  const finPart = (mid, id) => (FIN.CFG[mid] || []).find(p => p.id === id) || { t: '' };
+  const finPart = (mid, id) => FIN.partOf(mid, id) || { t: '', subs: [] };
   // a fixed paper written again (its date: at) is a new paper: a mark of the version before is kept, but it does not count as done
   const finAt = (mid, k) => ((FIN.SETS[mid] || [])[+k - 1] || {}).at || '', finTook = (mid, k) => S.ex.filter(e => e.mod === mid && e.fx === k);
   const finDone = (mid, k) => finTook(mid, k).filter(e => (e.fv || '') === finAt(mid, k));
@@ -1312,7 +1312,7 @@ const EFM2 = (() => {
       return `<em class="fxs ok">Best ${fp(b.p)} / ${b.n}<small>${l.length > 1 ? `taken ${l.length} times, last ${fp(z.p)} / ${z.n}` : 'on ' + fmtDM(z.t)}</small></em>`; };
     const dl = daysLeft(mm.date), noP = !np;
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)} · exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : ''}</p><h1>Final exam training</h1>
-      <p>${FIN.N} questions in ${FIN.MIN} minutes, like the real final${cf.length > 1 ? `, in ${cf.length} parts` : ''}. Every chapter of the exam can come.</p></header>`;
+      <p>${FIN.N} questions in ${FIN.MIN} minutes, like the real final${cf.length > 1 ? `, in ${cf.length} parts, with the real number of questions in each` : ''}. Every chapter of the exam can come.</p></header>`;
     if (SESS && !SESS.done && SESS.mode === 'exam' && SESS.fx && SESS.mod === mid) h += `<a class="resume" href="#/q"><span><b>Exam not finished</b><span>${esc(SESS.title.replace(/^Exam · /, ''))}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
     h += mkLine(mid);
     if (cf.length > 1) h += `<ol class="fxparts" aria-label="The parts of the exam">${cf.map((x, i) => { const sb = m.subs.find(y => y.id === x.subs[0]); return `<li style="--pc:${tc((sb || {}).color || mm.color)};flex:${x.n}"><b>${x.n}</b><span>${esc(x.t)}</span></li>`; }).join('')}</ol>`;
