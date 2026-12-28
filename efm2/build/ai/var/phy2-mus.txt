@@ -1,0 +1,546 @@
+// Variants of the real questions of Pr M. Covasa, Neuromuscular physiology (28 Dec 2026). V: = the real question that is copied
+// (final of 2025): a direct question, ONE right option, options of the same family.
+STYLE Pr Covasa
+
+# CH M1
+Q: The connective tissue that surrounds a single muscle fibre is the:
+- Epimysium | Whole muscle.
+- Perimysium | Fascicle.
++ Endomysium | Fibre.
+- Sarcolemma | Membrane of the cell, not connective tissue.
+E: Epi: muscle. Peri: fascicle. Endo: fibre.
+S: 8
+H: The deepest of the three layers.
+V: pc32
+
+Q: The plasma membrane of a muscle fibre is called the:
+- Sarcomere | Functional unit.
+- Sarcoplasm | Cytoplasm.
+- Endomysium | Connective tissue.
++ Sarcolemma | Slide 13.
+E: Lemma: envelope. Plasm: content. Mere: part.
+S: 13
+H: One of these endings means envelope.
+V: pc32
+
+Q: Which correctly identifies muscle components in order from smallest to largest?
+- Muscle fiber, myofibril, fasciculus | Myofibril is smaller than the fibre.
++ Myofilament, myofibril, muscle fiber | Slide 8.
+- Fasciculus, muscle fiber, myofibril | From largest to smallest.
+- Sarcomere, fasciculus, muscle fiber | The fibre is smaller than the fascicle.
+E: Myofilament, myofibril, fibre, fascicle, muscle.
+S: 8
+H: Read the direction asked, then place the fibre, which is one cell.
+V: pc31
+
+Q: The A band corresponds to:
+- the thin filaments only | I band.
+- the space between two sarcomeres | Z line.
++ the length of the thick filaments | It never changes.
+- the sarcoplasmic reticulum | Store of Ca²⁺.
+E: A: thick filament. I: thin only. H: thick only.
+S: 25
+H: A for the dark band: which filament is the thick one?
+V: pc32
+
+Q: Which band contains only thin filaments?
++ I band | It spans a Z line.
+- A band | Thick filaments, with overlap.
+- H zone | Thick only.
+- M line | Centre.
+E: I for thin.
+S: 25
+H: Its letter is the thinnest of the alphabet.
+V: pc32
+
+Q: Which muscle tissue is striated and involuntary?
+- Skeletal muscle | Voluntary.
+- Smooth muscle | Not striated.
+- Biceps brachii | Skeletal.
++ Cardiac muscle | Pacemaker.
+E: Skeletal: striated, voluntary. Smooth: not striated. Heart: striated, involuntary.
+S: 14
+H: It never stops, and you can't order it to stop.
+V: pc02
+
+Q: In smooth muscle, calcium binds to:
+- Troponin | Skeletal and cardiac muscle.
++ Calmodulin | Slide 16.
+- Tropomyosin | It covers the sites.
+- Titin | Elastic protein.
+E: No troponin in smooth muscle: calmodulin takes its place.
+S: 16
+H: Its name contains the beginning of the word calcium.
+V: pc33
+
+Q: The property of a muscle to return to its resting length is called:
+- Contractility | To shorten with force.
+- Excitability | To answer a stimulus.
++ Elasticity | Recoil.
+- Extensibility | To be stretched.
+E: Extensibility: it can be stretched. Elasticity: it comes back.
+S: 6
+H: Think of a rubber band that you let go.
+V: pc09
+
+Q: The T-tubules are extensions of the:
+- Sarcoplasmic reticulum | It surrounds the myofibrils.
+- Nuclear membrane | No link.
+- Z line | Protein disc.
++ Sarcolemma | They bring the AP deep into the fibre.
+E: The membrane dives into the fibre with the AP.
+H: What must travel quickly to the centre of the fibre, and on which structure does it travel?
+V: pc32
+# CH M2
+Q: What is the role of troponin in muscle contraction?
+- To hydrolyse ATP | Myosin head.
+- To anchor the thin filaments | Z line.
++ To bind Ca²⁺ and move tropomyosin | The sites are uncovered.
+- To pump Ca²⁺ into the reticulum | SERCA.
+E: Ca²⁺ + troponin: tropomyosin moves and actin is free.
+S: 42
+H: It is the switch that calcium presses.
+V: pc33
+
+Q: What causes the detachment of myosin from actin?
+- Release of ADP | Power stroke.
++ Binding of ATP | Slide 45.
+- Binding of Ca²⁺ | It uncovers the sites.
+- Release of acetylcholine | Start of the signal.
+E: ATP binds, the head lets go.
+S: 45
+H: It is missing in rigor mortis.
+V: pc14
+
+Q: During contraction, which part of the sarcomere does NOT change in length?
+- H zone | It narrows.
+- I band | It narrows.
+- Distance between the Z lines | It shortens.
++ A band | Length of the thick filament.
+E: The filaments slide, they do not shorten.
+S: 32
+H: Which band is as long as the thick filament?
+V: pc03
+
+Q: During the power stroke:
++ the myosin head pivots and pulls actin | Towards the M line.
+- the actin filament becomes shorter | It slides.
+- ATP binds to the myosin head | Detachment.
+- Ca²⁺ returns to the reticulum | Relaxation.
+E: ADP + P are released, the head pivots.
+S: 44
+H: "Stroke" as in rowing: what does the oar do?
+V: pc08
+
+Q: A contraction in which the muscle makes tension without shortening is called:
+- isotonic | It shortens.
+- eccentric | It lengthens.
++ isometric | Same length.
+- tetanic | Fused twitches.
+E: Iso: same. Metric: length. Tonic: tension.
+S: 80, 81
+H: You push against a wall.
+V: pc21
+
+Q: When you slowly lower a dumbbell, the biceps works in:
+- isometric contraction | The length changes.
+- complete relaxation | The dumbbell would fall.
+- concentric contraction | It shortens when you lift.
++ eccentric contraction | It lengthens under load.
+E: Up: concentric. Down: eccentric. Same muscle.
+H: The muscle works, but it becomes longer.
+V: pc21
+
+Q: Muscle relaxation occurs when Ca²⁺ is:
+- released by the reticulum | Contraction.
++ pumped back into the reticulum | It needs ATP.
+- bound to troponin | Contraction.
+- released into the synaptic cleft | No.
+E: Less Ca²⁺ in the cytosol: the sites are covered again.
+S: 84
+H: Put the signal back in its store.
+V: pc07
+
+Q: Maximal tension is produced when the sarcomere is:
+- very short | Filaments bump into each other.
+- stretched to its limit | No overlap.
+- without Ca²⁺ | No contraction.
++ of optimal length | Best overlap.
+E: More overlap means more cross-bridges.
+H: Where can the largest number of heads reach actin?
+V: pc10
+
+Q: Which protein forms the thick filament?
+- Actin | Thin filament.
++ Myosin | Heads and tails.
+- Troponin | On the thin filament.
+- Nebulin | Along the thin filament.
+E: Thick: myosin. Thin: actin, troponin, tropomyosin, nebulin.
+S: 30
+H: Which one has heads?
+V: pc33
+
+Q: Where does the energised myosin head bind?
+- To the Z line | Anchor of actin.
+- To tropomyosin | It covers the sites.
++ To actin | Cross-bridge.
+- To the sarcolemma | Membrane.
+E: Myosin + actin = cross-bridge.
+S: 43
+H: The bridge joins the thick filament to the thin one.
+V: pc34
+# CH M3
+Q: Which neurotransmitter is released at the neuromuscular junction?
+- Norepinephrine | Sympathetic.
+- GABA | Central nervous system.
+- Dopamine | Brain, renal vessels.
++ Acetylcholine | Nicotinic receptors.
+E: One transmitter for all skeletal muscles.
+S: 53
+H: Myasthenia is treated by blocking the enzyme that destroys it.
+V: pc01
+
+Q: What is the role of acetylcholinesterase?
+- To release ACh into the cleft | Ca²⁺ does it.
++ To break down ACh in the cleft | Choline + acetate.
+- To synthesise ACh in the terminal | Another enzyme.
+- To open the nicotinic receptor | ACh does it.
+E: The signal must stop: ACh is destroyed.
+S: 55
+H: An enzyme whose name ends in "-esterase" cuts.
+V: pc17
+
+Q: Which receptor is found on the motor end plate?
+- Muscarinic | Heart, glands.
+- Alpha-adrenergic | Vessels.
++ Nicotinic | Ligand-gated cation channel.
+- Ryanodine | Sarcoplasmic reticulum.
+E: Nicotinic: 5 subunits, opens with 2 ACh.
+S: 52, 56
+H: A plant of the tobacco family gave its name.
+V: pc05
+
+Q: The end-plate potential is due to:
++ inflow of Na⁺ | Through the nicotinic receptor.
+- inflow of Cl⁻ | It would inhibit.
+- outflow of Ca²⁺ | No.
+- outflow of Na⁺ | It enters.
+E: The cation pore opens, Na⁺ enters, the membrane depolarises.
+S: 54, 56
+H: A depolarisation: which positive ion rushes in?
+V: pc07
+
+Q: Which channel releases Ca²⁺ from the sarcoplasmic reticulum?
+- DHP receptor | Voltage sensor of the T tubule.
+- SERCA | It pumps Ca²⁺ back.
+- Nicotinic receptor | End plate.
++ Ryanodine receptor | Slide 58.
+E: DHP senses the AP, RyR opens, Ca²⁺ goes out.
+S: 58, 59
+H: One is a sensor, one is a gate, one is a pump.
+V: pc18
+
+Q: Which structure pumps Ca²⁺ back into the sarcoplasmic reticulum?
+- Ryanodine receptor | Way out.
++ SERCA | Ca²⁺-ATPase.
+- Calsequestrin | It binds Ca²⁺ inside.
+- Troponin | It binds Ca²⁺ in the cytosol.
+E: SERCA uses ATP to refill the store.
+S: 58
+H: It needs ATP: look for the pump.
+V: pc18
+
+Q: What triggers the release of acetylcholine from the motor neuron?
+- Outflow of K⁺ | Repolarisation.
+- Binding of ACh to its receptor | After the release.
++ Influx of Ca²⁺ into the terminal | Voltage-gated channels.
+- Release of Ca²⁺ by the reticulum | Inside the muscle.
+E: AP, Ca²⁺ entry, exocytosis.
+S: 54
+H: It is the same ion as in all synapses.
+V: pc14
+
+Q: A motor unit is:
+- one muscle and its tendon | No.
++ one motor neuron and all its fibres | Slide 51.
+- one muscle fibre and all its neurons | One neuron per fibre.
+- one sarcomere and its Z lines | Functional unit of the myofibril.
+E: One neuron, many fibres, one contraction.
+S: 51
+H: One commander, many soldiers.
+V: pc09
+
+Q: Myasthenia gravis is due to antibodies against:
+- the presynaptic Ca²⁺ channels | Lambert-Eaton.
+- acetylcholinesterase | It is the target of the treatment.
+- the ryanodine receptors | No.
++ the nicotinic receptors | Post-synaptic.
+E: Fewer receptors: weakness that grows with effort.
+S: 65
+H: The nerve sends the message, but the muscle can't hear it.
+V: pc05
+
+Q: During relaxation of the muscle, tropomyosin:
+- is destroyed by an enzyme | No.
+- binds to acetylcholine | No.
++ covers the sites of actin | No cross-bridge.
+- moves into the reticulum | No.
+E: Ca²⁺ leaves troponin and tropomyosin comes back.
+S: 68
+H: Without Ca²⁺, the door is closed.
+V: pc33
+
+Q: The DHP receptor of the T tubule is sensitive to:
+- acetylcholine | Nicotinic receptor.
+- stretch | Mechanical channels.
+- ATP | Pumps.
++ voltage | L-type channel.
+E: The AP arrives in the T tubule and the DHP receptor senses it.
+S: 58
+H: What travels along the T tubule?
+V: pc05
+# CH M4
+Q: The most important way to increase muscle tension is:
+- to increase the size of each AP | All-or-none.
++ to recruit more motor units | Slide 75.
+- to lengthen the thick filaments | Constant length.
+- to release more acetylcholinesterase | It stops the signal.
+E: More units, then a higher frequency.
+S: 75
+H: To move a heavy table, you call more people.
+V: pc10
+
+Q: A sustained contraction without any relaxation is called:
+- twitch | One stimulus.
+- treppe | Stairs.
+- incomplete tetanus | Partial relaxation.
++ complete tetanus | Fused.
+E: High frequency: Ca²⁺ stays high and the curve is flat.
+S: 91
+H: The curve is smooth, without any wave.
+V: pc21
+
+Q: Which stimulus activates all the motor units of a muscle?
+- Subthreshold | None.
+- Submaximal | Some.
++ Supramaximal | All.
+- Threshold | The first ones.
+E: Sub: none or some. Supra: all.
+S: 90
+H: Look for the prefix that means above.
+V: pc18
+
+Q: The period between the stimulus and the start of the contraction is the:
++ latent period | Excitation-contraction coupling.
+- refractory period | No new AP.
+- relaxation period | End of the twitch.
+- recovery period | After fatigue.
+E: Lag, contraction, relaxation.
+S: 87
+H: The word means hidden.
+V: pc32
+
+Q: Which muscle has the smallest motor units?
+- Gastrocnemius | Large units.
+- Quadriceps | Large units.
++ Eye muscles | Very fine movements.
+- Gluteus maximus | Large units.
+E: Few fibres per neuron: fine movement.
+S: 73
+H: Where is precision more important than force?
+V: pc19
+
+Q: All the muscle fibres of one motor unit:
+- contract at different times | Together.
++ are of the same type | Slide 76.
+- receive several neurons | One neuron.
+- belong to different muscles | One muscle.
+E: Same neuron, same signals, same type.
+S: 75, 76
+H: They all listen to the same neuron.
+V: pc02
+
+Q: What happens to a slow muscle that is reinnervated by a fast nerve?
+- It dies | No.
+- It does not change | It changes.
+- It becomes a smooth muscle | Never.
++ It becomes fast-like | Slide 104.
+E: The neuron decides the type of the fibre.
+S: 104
+H: Who decides: the nerve or the muscle?
+V: pc35
+
+Q: A second stimulus arrives before the end of the relaxation. The tension:
+- falls to zero | No.
+- stays the same | No.
++ becomes higher | Wave summation.
+- is divided by two | No.
+E: The contractions add up.
+S: 91
+H: You push a swing again before it stops.
+V: pc12
+
+Q: Which phenomenon describes contractions that become stronger after a long rest?
+- Fatigue | The opposite.
+- Tetanus | High frequency.
+- Tone | Resting tension.
++ Treppe | Staircase.
+E: Treppe is the German word for stairs.
+S: 91
+H: The curve climbs step by step.
+V: pc21
+
+Q: A single muscle fibre answers a stimulus:
+- with a graded force | The whole muscle does.
++ all-or-none | Slide 71.
+- only if it is stretched | No.
+- without any AP | It needs one.
+E: The fibre is all-or-none, the muscle is graded.
+S: 71
+H: Think of the AP of the fibre.
+V: pc09
+# CH M5
+Q: Which energy source is used first during a 100 m sprint?
+- Fatty acids | Long exercise.
+- Glycogen of the liver | Later.
++ Creatine phosphate | With the stored ATP, the first seconds.
+- Amino acids | Starvation.
+E: ATP 1 to 5 s, creatine phosphate about 10 s, then glycogen.
+H: It must be ready inside the fibre, without oxygen.
+V: pc28
+
+Q: Which fibres are the most resistant to fatigue?
+- Fast glycolytic | They tire fast.
+- Type IIx | They tire fast.
+- White fibres | They tire fast.
++ Slow oxidative | Type I.
+E: Type I: red, small, many mitochondria.
+S: 100, 102
+H: The muscles of posture work all day.
+V: pc19
+
+Q: The red colour of type I fibres is due to:
+- actin | Colourless.
++ myoglobin | It stores oxygen.
+- glycogen | White fibres have a lot.
+- lactic acid | No.
+E: Myoglobin and many capillaries.
+S: 102
+H: A cousin of haemoglobin.
+V: pc15
+
+Q: Which enzyme transfers phosphate from creatine phosphate to ADP?
+- Myosin ATPase | It uses ATP.
+- Acetylcholinesterase | It destroys ACh.
++ Creatine kinase | Fastest source of ATP.
+- Glycogen phosphorylase | It breaks glycogen.
+E: Creatine phosphate + ADP = creatine + ATP.
+S: 70
+H: A kinase moves a phosphate. Which one bears the right name?
+V: pc18
+
+Q: The end product of anaerobic glycolysis is:
++ lactic acid | Without oxygen.
+- acetyl-CoA | With oxygen.
+- creatine | Phosphate store.
+- urea | Liver.
+E: No oxygen: pyruvate becomes lactate.
+H: What accumulates in the legs of a sprinter?
+V: pc15
+
+Q: Synaptic fatigue is due to a lack of:
+- ATP | Muscular fatigue.
+- oxygen | Muscular fatigue.
+- motivation | Psychological fatigue.
++ acetylcholine | At the NMJ.
+E: Three types: psychological, muscular, synaptic.
+S: 95
+H: What is stored in the vesicles of the synapse?
+V: pc15
+
+Q: Which muscle is rich in fast glycolytic fibres?
+- Muscles of the back | Posture.
++ Jumping muscles | Slide 102.
+- Muscles of posture | Slow oxidative.
+- Soleus | Slow.
+E: White meat: strong, fast, soon tired.
+S: 102
+H: Which effort is short and explosive?
+V: pc19
+
+Q: The main ATP source at the end of a two-hour jog is:
+- creatine phosphate | First seconds.
+- stored ATP | First seconds.
+- anaerobic glycolysis | Sprint.
++ fatty acid oxidation | Aerobic.
+E: Long and moderate: fat and oxygen.
+H: Which reserve is almost endless?
+V: pc28
+
+Q: Oxidative phosphorylation:
+- is the fastest source of ATP | Creatine phosphate.
+- does not need oxygen | It needs it.
++ gives most of the ATP | Mitochondria.
+- ends in lactic acid | Anaerobic glycolysis.
+E: Slow but very productive.
+S: 70
+H: Slow or fast? With or without oxygen? A lot or a little?
+V: pc02
+# CH M6
+Q: Duchenne muscular dystrophy is due to the absence of:
+- myosin | Present.
++ dystrophin | Gene on the X chromosome.
+- troponin | Present.
+- acetylcholine | Present.
+E: No dystrophin: the membrane of the fibre breaks.
+S: 112
+H: The name of the protein looks like the name of the disease.
+V: pc15
+
+Q: The inheritance of Duchenne muscular dystrophy is:
+- autosomal dominant | No.
+- autosomal recessive | No.
++ X-linked recessive | Xp21.
+- mitochondrial | No.
+E: Boys are affected, mothers carry the gene.
+H: The patient is a boy and his maternal uncle was ill.
+V: pc21
+
+Q: In Lambert-Eaton syndrome, the antibodies target:
+- the nicotinic receptors | Myasthenia gravis.
+- dystrophin | Duchenne.
+- the myosin heads | No.
++ presynaptic Ca²⁺ channels | Less ACh is released.
+E: MG: muscle side. LEMS: nerve side.
+S: 107
+H: The nerve can't launch its message.
+V: pc05
+
+Q: Which treatment is used in myasthenia gravis?
+- Calcium channel blockers | They would reduce the release of ACh.
++ Cholinesterase inhibitors | More ACh in the cleft.
+- Nicotinic antagonists | They would block more receptors.
+- Creatine kinase inhibitors | No link.
+E: Fewer receptors, so ACh must stay longer.
+S: 107
+H: How can you keep the message longer in the cleft?
+V: pc17
+
+Q: In Becker muscular dystrophy, dystrophin is:
+- completely absent | Duchenne.
+- replaced by myosin | No.
++ partially functional | Less severe.
+- produced in excess | No.
+E: Becker: some dystrophin works. Duchenne: none.
+S: 114
+H: The disease is less severe. What does this mean for the protein?
+V: pc34
+
+Q: A sign typical of Duchenne muscular dystrophy is:
++ large calf muscles | Hypertrophy, with weak hips.
+- blue sclera | No.
+- drooping of the eyelids | Myasthenia gravis.
+- loss of smell | Parkinson's disease.
+E: Weak hips and shoulders, large calves, hands on the thighs to stand up.
+H: The child is weak, but one part of the legs looks big.
+V: pc21
