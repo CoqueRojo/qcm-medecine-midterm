@@ -45,7 +45,7 @@ window.EFM2HOME = (() => {
         <p>${nx ? (g > 1 ? `${g} days before ${X.esc(nx.title)}` : `${X.esc(nx.title)} is ${g === 1 ? 'tomorrow' : 'today'}, at 11:00`) : 'Every exam is over'}</p></div>
         <div class="hm-q" role="search"><label for="hmq">${ic('search')}<span class="vh">Find a chapter or a page</span></label><input id="hmq" type="search" placeholder="Find a chapter" autocomplete="off" spellcheck="false" aria-controls="hmr"><div class="hm-r" id="hmr" hidden></div></div>
         ${nx ? `<a class="hm-x" href="#/s3/${nx.id}"><b>${pc(U.A[nx.id].p)}%</b> of ${X.esc(nx.title)} done</a>${window.EFM2TRACE.html(nx.id, U.A[nx.id].p)}` : ''}</header>
-      <div class="hm-now">${X.resume()}${X.calNext()}${X.weak()}</div>
+      <div class="hm-now">${X.mock()}${X.resume()}${X.calNext()}${X.weak()}</div>
       ${X.dock()}
       <div class="hm-path" role="tablist" aria-label="Modules, in exam order">${live.map(mm => tab(mm)).join('')}</div>
       <section class="hm-stage" id="hmstage" role="tabpanel" tabindex="-1"></section>

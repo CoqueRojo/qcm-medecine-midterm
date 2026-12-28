@@ -49,6 +49,12 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   await p.click('[data-prac]'); await p.waitForTimeout(400); ok(await p.$('[data-check]'), 'one by one: the answer after each question');
   await go(p, '#/tools'); ok(await p.isVisible('#app a[href="#/mock"]'), 'the page is in the tools');
   await go(p, '#/mock'); ok((await p.$$('.mo-i li')).length === 6, 'the list has the six modules');
+  // the home page: the last paper sent, with the mark once it is taken; two papers: the last one and a link to all; nothing once the exam is over
+  await go(p, '#/'); const hc = await p.textContent('.mo-hc'); ok(/Mock exam 1, Anatomy 3/.test(hc) && /30 \/ 30/.test(hc), 'home: the card of the mock exam, with the best mark', hc);
+  await p.click('.mo-hc'); await p.waitForTimeout(400); ok(await p.evaluate(() => location.hash) === '#/mock/anat3', 'home: the card opens the mock exams of the module');
+  const two = await p.evaluate(() => { const P = EFM2MOCK._t.PAPERS, t = P.anat3[0]; P.vf = [{ ...t, id: 'test', day: '2026-12-30' }]; const h = EFM2MOCK.homeCard(); P.vf = [{ ...t, id: 'test' }]; const same = EFM2MOCK.homeCard(); delete P.vf; return [h, same]; });
+  ok(/#\/mock\/vf"/.test(two[0]) && /See the 2 mock exams/.test(two[0]) && /#\/mock\/anat3"/.test(two[1]), 'home: two papers, the last sent first, then the exam that comes first', two);
+  ok(await p.evaluate(() => { const n = Date.now; Date.now = () => Date.parse('2027-01-05T12:00:00+01:00'); const h = EFM2MOCK.homeCard(); Date.now = n; return h; }) === '', 'home: the card goes once the exam is over');
   ok(!p.errs.length, 'no page error', p.errs);
   for (const [t, o] of [['iPhone', devices['iPhone 13']], ['small phone', { viewport: { width: 320, height: 640 } }], ['iPad', devices['iPad (gen 7)']]]) {
     const q = await open(b, o, '#/mock/anat3'); await q.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
