@@ -1,7 +1,8 @@
 /* EFM2 · the tools, where everybody sees them (SAM, 25 Dec 2026: "not everybody sees the tools, nobody goes and looks for them").
    dock() = the row of the home page, view() = the page #/tools: every tool with a small picture of what it does, one sentence,
    and what is new on the site. The names and the icons stay in PAGES (app.js); a tool without a picture here shows its icon.
-   Something new on the site: one line on top of NEWS; a new tool: its `new` date in T too. */
+   news() = "What's new", the short list of the home page (SAM, 28 Dec 2026: "people never know what is new").
+   Something new on the site: one line on top of NEWS, with a short title if everybody should see it; a new tool: its `new` date in T too. */
 window.EFM2TOOLS = (() => {
   let X = null;
   const KEY = 'efm2-tools', $ = s => document.querySelector(s), many = (n, w) => n.toLocaleString('en') + ' ' + w + (n > 1 ? 's' : '');
@@ -59,9 +60,10 @@ window.EFM2TOOLS = (() => {
   // the row of the home page, in this order
   const DOCK = ['videos', 'signs', 'quick', 'final', 'weak', 'patient', 'lab', 'photos', 'mix', 'duel'];
 
-  /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
+  /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
+     A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
-    ['2026-12-28', '#/final', 'Exams like the real Evalbox: all the questions are now in one long list, with one clock. You can change any answer until you submit. Final exams, mock exams, timed exams and duels'],
+    ['2026-12-28', '#/final', 'Exams like the real Evalbox: all the questions are now in one long list, with one clock. You can change any answer until you submit. Final exams, mock exams, timed exams and duels', 'Exams: all the questions in one list, like Evalbox'],
     ['2026-12-28', '#/traps/bioc', 'Insulin: "it is a hypoglycemic hormone" is false because it is THE ONLY one. The question of the Final 2025-26 now explains this trap'],
     ['2026-12-28', '#/final', 'Final exams checked again: only the chapters of the exam, in the 24 papers and in every new one. The questions of former professors no longer come in them'],
     ['2026-12-28', '#/final/bioc', 'Clinical Biochemistry: 64 questions come back from one paper to another in other words. The correction now shows the other versions, and the 4 final exams never ask the same one twice'],
@@ -73,10 +75,10 @@ window.EFM2TOOLS = (() => {
     ['2026-12-28', '#/final/vf', 'Vital Functions & First Aid, new final exams: the real questions of Pr Haoudar and close copies of them. 186 new questions'],
     ['2026-12-28', '#/final/anat3', 'Anatomy 3, new final exams: almost only real questions of the profs with a sure correction, the mock included, and close copies of them. 184 new questions'],
     ['2026-12-28', '#/traps/bioc', "Biochem MCQs set: confirmed as the prof's own questions. The three neuro tests, whose author nobody knows, are now marked 'author not confirmed'"],
-    ['2026-12-28', '#/mock/anat3', 'Mock exams: a new section in every module for the papers sent on Evalbox, with the official correction. Anatomy 3 first, 30 questions'],
-    ['2026-12-28', '#/final', 'The final exams have the real number of questions per part, for example 25 on neuroanatomy, 10 on ENT, 8 on maxillofacial and 7 on the eye. New papers everywhere except in Biochemistry'],
-    ['2026-12-27', '#/s3/sem1/car/summary/C1', 'The pictures of all the summaries redone: same frame, labels of the same size, neat rows, and a tap opens them full screen'],
-    ['2026-12-27', '#/s3/bioc/bc/practice', 'Choose how many questions you do: 10, 20, 30, 50 or all, on the AI, prof, case and TD pages, with the answer after each question'],
+    ['2026-12-28', '#/mock/anat3', 'Mock exams: a new section in every module for the papers sent on Evalbox, with the official correction. Anatomy 3 first, 30 questions', 'Mock exams: the Anatomy 3 paper, with its correction'],
+    ['2026-12-28', '#/final', 'The final exams have the real number of questions per part, for example 25 on neuroanatomy, 10 on ENT, 8 on maxillofacial and 7 on the eye. New papers everywhere except in Biochemistry', 'Final exams: 1,000 new questions close to the real ones'],
+    ['2026-12-27', '#/s3/sem1/car/summary/C1', 'The pictures of all the summaries redone: same frame, labels of the same size, neat rows, and a tap opens them full screen', 'Summaries: clearer pictures, full screen on a tap'],
+    ['2026-12-27', '#/s3/bioc/bc/practice', 'Choose how many questions you do: 10, 20, 30, 50 or all, on the AI, prof, case and TD pages, with the answer after each question', 'Choose how many questions you do: 10, 20, 30, 50 or all'],
     ['2026-12-27', '#/s3/bioc/bc/summary', 'Lighter Clinical Biochemistry: what is greyed out on the slides (liver, calcium, water and salts) is out of the summaries, the values and the AI questions, except what already came in a paper or a tutorial'],
     ['2026-12-26', '#/pass/hist/his', '210 more questions for History and Art of Medicine, one right answer each, like Pr Fourtassi'],
     ['2026-12-26', '#/pass/bioc/bc', '223 more questions for Clinical Biochemistry, on the eleven chapters of the final, written like Pr Kamal'],
@@ -85,8 +87,8 @@ window.EFM2TOOLS = (() => {
     ['2026-12-26', '#/pass/phy2/neu', '309 more questions for Physiology 2: neurophysiology and muscle, one right answer each, like Pr Covasa'],
     ['2026-12-26', '#/pass/phy2/ren', '264 more questions for Physiology 2: renal physiology and bioenergetics, written like Pr Dinh-Xuan writes'],
     ['2026-12-26', '#/pass/vf/vf', '242 more questions for Vital Functions (digestive, endocrine, renal) and First Aid'],
-    ['2026-12-26', '#/pass/anat3/neuro', 'New questions at every pass: never the same ones twice, the missed ones come back. Anatomy 3 first: 463 more questions, written like each professor writes'],
-    ['2026-12-26', '#/videos', 'New long videos in every module: 121 videos, one per chapter of the final, about 4 to 5 minutes each, with true or false questions at the end'],
+    ['2026-12-26', '#/pass/anat3/neuro', 'New questions at every pass: never the same ones twice, the missed ones come back. Anatomy 3 first: 463 more questions, written like each professor writes', 'New questions at every pass, never the same ones twice'],
+    ['2026-12-26', '#/videos', 'New long videos in every module: 121 videos, one per chapter of the final, about 4 to 5 minutes each, with true or false questions at the end', '121 long videos, one for each chapter of the final'],
     ['2026-12-25', '#/s3/sem1/end', 'Endocrine Semiology: thyroid, parathyroid, adrenal and diabetes are marked Priority (from the class delegate), with 31 new questions and new final exams'],
     ['2026-12-25', '#/s3/anat3', 'A new look for the whole site. At the top of each module, a trace that lights up as you advance'],
     ['2026-12-25', '#/s3', '28 more real questions in Digestive and Endocrine Semiology, 20 of them from the final 2025, and new final exams of Semiology'],
@@ -123,10 +125,17 @@ window.EFM2TOOLS = (() => {
   const badge = (p, s) => isNew(p.id, s) ? '<em class="tl-n">New</em>' : '';
   function dock() {
     const l = list(), s = seen();
-    return `<section class="tl-dock" aria-labelledby="tldh"><header><h2 id="tldh">Tools</h2><a href="#/tools">See all ${l.length} and what is new</a></header>
+    return `<section class="tl-dock" aria-labelledby="tldh"><header><h2 id="tldh">Tools</h2><a href="#/tools">See all ${l.length}</a></header>
       <div class="tl-row">${DOCK.map(id => l.find(p => p.id === id)).filter(Boolean).map(p => `<a href="${p.h}"${T[p.id] ? ` title="${X.esc(T[p.id][1])}"` : ''}>${pic(p)}<b>${X.esc(p.t)}</b>${badge(p, s)}</a>`).join('')}</div></section>`;
   }
-  function view() {
+  // the last news with a short title, of the last 7 days: four on a computer, three on a phone (tools.css)
+  const today = d => d === X.dayKey(Date.now()) ? 'Today' : d === X.dayKey(Date.now() - 864e5) ? 'Yesterday' : X.fmtDM(at(d) + 432e5);
+  function news() {
+    const l = NEWS.filter(n => n[3] && Date.now() - at(n[0]) < 8 * 864e5).slice(0, 4);
+    return l.length ? `<section class="tl-dock tl-hn" aria-labelledby="tlnh"><header><h2 id="tlnh">What's new</h2><a href="#/tools/new">See everything new</a></header>
+      <ul>${l.map(([d, h, , t]) => `<li><a href="${h}"><b>${X.esc(t)}</b><time datetime="${d}">${today(d)}</time></a></li>`).join('')}</ul></section>` : '';
+  }
+  function view(part) {
     X.setNav('tools'); X.crumbs([['Tools', '#/tools']]);
     const l = list(), s = seen(), old = l.filter(p => !T[p.id]);
     const tile = p => { const t = T[p.id], n = t ? t[3]() : ''; return `<a class="tl-t" href="${p.h}">${pic(p)}<span class="tl-w"><b>${X.esc(p.t)}</b>${badge(p, s)}${t ? `<span>${X.esc(t[1])}</span>` : ''}${n ? `<small>${X.esc(n)}</small>` : ''}</span></a>`; };
@@ -135,6 +144,8 @@ window.EFM2TOOLS = (() => {
       <div class="tl-g">${GROUPS.map(([g, t], i) => `<section aria-labelledby="tl-${g}"><h2 id="tl-${g}">${t}</h2><div class="tl-l">${l.filter(p => T[p.id] && T[p.id][0] === g).concat(i ? [] : old).map(tile).join('')}</div></section>`).join('')}</div>
       <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 10).map(line).join('')}</ul>
         <details><summary>Before that</summary><ul>${NEWS.slice(10).map(line).join('')}</ul></details></section></div>`;
+    // #/tools/new, from the home page: straight to the news
+    if (part === 'new') requestAnimationFrame(() => { const h = $('#tl-new'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); h.scrollIntoView(); } });
   }
-  return { init(x) { X = x; }, dock, view, opened, _t: { T, NEWS, DOCK, PIC } };
+  return { init(x) { X = x; }, dock, news, view, opened, _t: { T, NEWS, DOCK, PIC } };
 })();
