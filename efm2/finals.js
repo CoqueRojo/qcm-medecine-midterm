@@ -79,13 +79,17 @@
   const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id) && !OTHER.has(q.id);
   // the order of the others: a variant of a real question, a real question that is not sure, any other AI question
   const rank = q => sure(q) ? 1 : q.v ? 60 : isProf(q) || q.nc ? 6 : 1;
+  // the questions that come back in other words (repeats.js, build/repeats): [title, papers, ids]. A variant counts with the question it copies
+  const REP = (typeof window !== 'undefined' ? window.EFM2_REPEATS : typeof require !== 'undefined' && require('./repeats.js')) || {}, FAM = {};
+  for (const m in REP) for (const f of REP[m]) for (const id of f[2]) FAM[id] = f;
+  const again = q => FAM[q.v || q.id];
   // how likely a question is to come back: asked in several papers, a real exam, a recent one, an official key
   function likely(q) {
     if (q.cat === 'cas') return 1;
     if (q.cat === 'gen') return /^fin/.test(q.id) ? 1.3 : 1;
     const t = q.src.join(' ');
     let w = { exam: 1, class: .85, bank: .8, set: .8 }[q.cat] || .7;
-    w += .6 * Math.min(3, Math.max(q.n || 1, q.src.length) - 1);   // asked several times
+    w += .6 * Math.min(3, Math.max(q.n || 1, q.src.length, (again(q) || [])[1] || 1) - 1);   // asked several times, also in other words
     if (/2025-26|2026/.test(t)) w += .5; else if (/2025/.test(t)) w += .35; else if (/2024|2023-24/.test(t)) w += .2;
     if (/final|exam jan|exam jun/i.test(t)) w += .15;
     // the key itself is doubtful (not only missing): less often
@@ -106,6 +110,7 @@
   // the same question in other words: the same subject, the same right options, or most of the words shared
   function twin(a, b) {
     if (a.ch === b.ch && (a.v === b.id || b.v === a.id)) return true;   // a real question and its variant
+    if (again(a) && again(a) === again(b)) return true;   // asked again in other words
     if (!a.case && !b.case && stem(a) === stem(b)) return true;
     if (ans(a) === ans(b) && (a.a.length > 1 || (a.ch === b.ch && !/^\d|^.{0,3}$/.test(ans(a))))) return true;
     const x = toks(a), y = toks(b); if (!x.size || !y.size) return false;
@@ -198,7 +203,7 @@
     return { ids, parts: split };
   }
   const chapters = mid => (CFG[mid] || []).flatMap(p => Object.keys(p.ch));
-  const api = { N, MIN, CFG, OFF, FOCUS, partOf, today, usable, isProf, sure, likely, twin, draw, chapters, SETS: {} };
+  const api = { N, MIN, CFG, OFF, FOCUS, partOf, today, usable, isProf, sure, likely, twin, again, draw, chapters, SETS: {} };
   if (typeof window !== 'undefined') window.EFM2_FINALS = api;
   if (typeof module !== 'undefined') module.exports = api;
 })();
