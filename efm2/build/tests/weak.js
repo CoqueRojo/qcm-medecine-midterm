@@ -10,7 +10,7 @@ const T0 = Date.parse('2026-12-24T18:00:00Z'), DAY = 864e5;
 function progress() {
   const S = { q: {}, ex: [], pref: {}, log: [], qf: {} };
   const ans = (id, ok, d) => { const t = T0 - d * DAY, r = S.q[id] = S.q[id] || { a: 0, c: 0, k: 0 }; r.a++; r.c += ok; r.l = ok; r.p = ok; r.t = t; r.k = ok ? r.k + 1 : 0; if (r.f == null) r.f = ok; S.log.push([t, id, ok]); };
-  ['sz02', 'sc14', 'aisem1R3a-09', 'aisem1E3-05', 'aisem1G2-04', 'finsem1E3-03', 'aisem1C1-12', 'sd34', 'se20', 'a3154', 'a3316', 'aianat3E8-07', 'aianat3N1-10', 'finanat3F4-02', 'pb40', 'bc01'].forEach((id, i) => ans(id, 0, 1 + i % 5));
+  ['sz02', 'sc14', 'aisem1R3a-09', 'varsem1R3a-02', 'aisem1E3-05', 'aisem1G2-04', 'finsem1E3-03', 'aisem1C1-12', 'sd34', 'se20', 'a3154', 'a3316', 'aianat3E8-07', 'aianat3N1-10', 'finanat3F4-02', 'pb40', 'bc01'].forEach((id, i) => ans(id, 0, 1 + i % 5));
   ans('sz02', 1, .5);                                        // redone right once: he knows the answer of that one, not yet the idea
   ans('sz01', 1, 9); ans('a3000', 1, 9);                      // right, but long ago
   ans('aianat3F1-01', 0, 2);                                  // not on the exam
@@ -54,7 +54,7 @@ async function answer(p, right) {
   await p.click('#side [data-fly="tools"]'); await p.click('#side a[href="#/weak"]'); await p.waitForTimeout(500);
   check('the menu opens it', /My weak points/.test(await p.textContent('h1')));
   const dd = await p.$$eval('.wk-k dd', l => l.map(x => +x.textContent));
-  check('16 mistakes + 1 Quick fire, not the chapter that is off the exam', dd[0] === 17 && dd[1] === 0, dd.join(','));
+  check('17 mistakes (one on a close copy of a real question) + 1 Quick fire, not the chapter that is off the exam', dd[0] === 18 && dd[1] === 0, dd.join(','));
   check('chapters listed with their summary', (await p.$$('.wk-c li')).length >= 8 && await p.isVisible('.wk-c a[href*="/summary/"]'));
   await shot(p, 'pc-page', true);
   await p.selectOption('#wkl', 'sem1'); check('the module that worries is kept', (await S(p)).wf.m === 'sem1');
@@ -63,7 +63,7 @@ async function answer(p, right) {
   await p.click('#wkgo'); await p.waitForSelector('#wkr', { timeout: 15000 });
   await p.click('#wkx'); await p.waitForTimeout(300); check('Stop before the first answer goes back', await p.isVisible('#wkgo'));
   await p.click('#wkgo'); await p.waitForSelector('#wkr');
-  let r = (await S(p)).wk.all; const mod = id => id.startsWith('qf:') ? id.slice(3, 7) : /^(?:aisem1|finsem1|s[zcdejr]\d)/.test(id) ? 'sem1' : 'x';
+  let r = (await S(p)).wk.all; const mod = id => id.startsWith('qf:') ? id.slice(3, 7) : /^(?:(?:ai|fin|pas|var)sem1|s[a-z]\d|m[ek]\d)/.test(id) ? 'sem1' : 'x';
   check('about half from Semiology', r.it.filter(x => mod(x.k) === 'sem1').length >= 7, r.it.filter(x => mod(x.k) === 'sem1').length + '/' + r.it.length);
   check('most missed ideas come with another question', r.it.filter(x => x.c === 'm' && x.q !== x.k).length >= r.it.filter(x => x.c === 'm').length * .7, r.it.filter(x => x.c === 'm' && x.q !== x.k).length + '/' + r.it.filter(x => x.c === 'm').length);
   check('what fades is in it too, options hidden when it can be', r.it.some(x => x.c === 'f'));
