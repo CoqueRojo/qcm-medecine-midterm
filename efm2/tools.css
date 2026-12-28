@@ -44,6 +44,16 @@
   .tl-row a{flex:0 0 104px;scroll-snap-align:start}
 }
 
+/* ---------- "What's new" on the home page: short lines, no picture, so that it stays behind the mock exam and the tools ---------- */
+.tl-hn ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:0;list-style:none;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.tl-hn li{margin:-1px 0 0 -1px;border:solid var(--line);border-width:1px 0 0 1px}
+.tl-hn li:last-child:nth-child(odd){grid-column:1/-1}
+.tl-hn li a{display:flex;align-items:center;justify-content:space-between;gap:13px;box-sizing:border-box;height:100%;min-height:44px;padding:13px;color:var(--ink)}
+.tl-hn li b{min-width:0;font-size:15px;line-height:1.35;font-weight:550}
+.tl-hn time{flex:none;font-size:13px;color:var(--muted)}
+@media (hover:hover){.tl-hn li a:hover{background:var(--card2)}.tl-hn li a:hover b{text-decoration:underline}}
+@media (max-width:1020px){.tl-hn ul{grid-template-columns:minmax(0,1fr)}.tl-hn li:nth-child(n+4){display:none}}
+
 /* ---------- the page #/tools ---------- */
 main:has(>.tlp){max-width:1140px}
 @media (min-width:761px){body:not(.side-off):not(.with-course):not(.gate) main:has(>.tlp){margin-left:calc(var(--sw) + max(0px,(100% - var(--sw) - 1140px)/2))}}
@@ -58,6 +68,7 @@ main:has(>.tlp){max-width:1140px}
 .tl-w small{flex:1 0 100%;margin-top:3px;font-size:13.5px;font-weight:600;color:var(--ink)}
 @media (hover:hover){.tl-t:hover{background:var(--card)}}
 .tl-new{margin-top:55px}
+.tl-new h2{scroll-margin-top:89px;outline:0}
 .tl-new ul{list-style:none;margin:0;padding:0}
 .tl-new li{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:baseline;border-top:1px solid var(--line)}
 .tl-new time{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
