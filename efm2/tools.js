@@ -62,6 +62,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
     ['2026-12-28', '#/traps/bioc', 'Insulin: "it is a hypoglycemic hormone" is false because it is THE ONLY one. The question of the Final 2025-26 now explains this trap'],
+    ['2026-12-28', '#/final', 'Final exams checked again: only the chapters of the exam, in the 24 papers and in every new one. The questions of former professors no longer come in them'],
     ['2026-12-28', '#/final/bioc', 'Clinical Biochemistry: 64 questions come back from one paper to another in other words. The correction now shows the other versions, and the 4 final exams never ask the same one twice'],
     ['2026-12-28', '#/final/anat3', 'Anatomy 3: the external carotid artery is back on the final, probable but not confirmed: it was question 1 of the mock. New final exams, still 8 maxillofacial questions, and 33 new questions on this chapter'],
     ['2026-12-28', '#/final/hist', 'History & Art of Medicine, new final exams: the real midterm questions of Pr Fourtassi and close copies of them. No real Art paper was found, so those questions copy the form of the History ones. 205 new questions'],

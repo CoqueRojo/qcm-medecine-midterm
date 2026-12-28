@@ -64,7 +64,7 @@ function out(mid, sets, qs) {
     for (const id of s.ids.slice()) {
       // an AI question taken off the site (DROP in build/ai): its id says its chapter
       const gone = by[id] ? null : (id.match(new RegExp(`^(?:ai|fin|pas|var)${mid}(\\w+)-`)) || [])[1];
-      const old = by[id] || { ch: gone, sub: (qs.find(q => q.ch === gone) || {}).sub, cat: 'gen' }; if (by[id] && ok.has(old.ch)) continue;
+      const old = by[id] || { ch: gone, sub: (qs.find(q => q.ch === gone) || {}).sub, cat: 'gen' }; if (by[id] && ok.has(old.ch) && F.usable(old)) continue;
       const part = partAt(s.ids.indexOf(id)), rest = s.ids.filter(x => x !== id).map(x => by[x]), cnt = {}; rest.forEach(q => { cnt[q.ch] = (cnt[q.ch] || 0) + 1; });
       const can = qs.filter(q => q.ch in part.ch && part.subs.includes(q.sub) && F.usable(q) && !q.case && !used.has(q.id) && !rest.some(r => r.sub === q.sub && F.twin(r, q)));
       const score = q => 3 * (part.ch[q.ch] - (cnt[q.ch] || 0)) + (F.isProf(q) === F.isProf(old) ? 6 : 0) + F.likely(q);
