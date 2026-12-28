@@ -128,6 +128,15 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 
 `build/mid25.py` → `data/mid25.js`: 25 real questions of the midterm 2025-26 added on 25 Dec 2026 (15 History, 10 Endocrine), no official key, answers checked on the booklet and the slides. It also holds 28 Semiology questions (Digestive, Endocrine): 20 of the final 2025 (`exam`, students' copy, no official key) and 8 of the mock of December 2024 (`other`). Two answers of the students' copy were wrong and are corrected here (sf21, sf28).
 
+## Mock exams (28 Dec 2026)
+
+SAM gets mock exams on Evalbox before the finals and pastes them. `#/mock[/<module>]`, `mocks.js` + `mocks.css` (classes `mo-`): one section in every module, the paper Evalbox style or one question at a time, and the whole correction with the letters of the paper.
+
+- A new paper: its questions in `build/mock26.py` (`python3 build/mock26.py` from `efm2/` writes its line in `data/mid25.js`), a hint for each in `build/why/`, then one entry in `PAPERS` (`mocks.js`). A question already on the site is not written twice: the paper points to it and its `src` gets one more line.
+- No key is given with these papers: the answers come from the slides, SAM enters them on Evalbox, and `got` keeps the mark. The questions where the mistake may be stay in `doubt` (and `ks: "warn"`) and show "To confirm" until it is found.
+- In the sources the paper is called "Evalbox Dec 2026": the site leaves out of the final papers what is called "mock" (students' banks).
+- The mark is kept in `S.ex[].mk`. Test: `build/tests/mocks.js`.
+
 ## Pictures of the summaries (27 Dec 2026)
 
 SAM found the pictures ugly and badly placed. `figs.js` + `figs.css` (classes `fg-`, full screen `fgz`): `EFM2FIG.dress(article)`, called by `renderSum`, gives the same plate to every `.fig`, `.im` and `.slides figure`. The files in `sum/` are not changed; a new picture written with these classes gets the plate by itself, so no size or style on it.
