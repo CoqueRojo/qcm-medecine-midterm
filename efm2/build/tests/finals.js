@@ -121,7 +121,7 @@ for (const mid of Object.keys(PARTS)) {
     const n1 = await start('new'), n2 = await start('new'), same = (a, c) => a.filter(x => c.includes(x)).length;
     ok(n1.length === 50 && same(n1, first) <= 5, `${tag} new exam: ${same(n1, first)} question(s) of the exam just taken`);
     ok(same(n1, n2) < 30, `${tag} another new exam is another paper (${same(n1, n2)} in common)`);
-    for (const [id, name, chs] of [['mxf', 'maxillofacial', 'F4,F5a,F5b'], ['eye', 'eye', 'O4,O5,O6']]) {
+    for (const [id, name, chs] of [['mxf', 'maxillofacial', 'F3a,F4,F5a,F5b'], ['eye', 'eye', 'O4,O5,O6']]) {
       const one = await start('p-' + id), got = await p.evaluate(l => [...new Set(l.map(x => EFM2._t.q(x).ch))].sort().join(), one);
       ok(one.length === 50 && got === chs, `${tag} one part only: 50 questions of ${name}, its chapters only (${got})`);
     }
