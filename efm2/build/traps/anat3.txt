@@ -1,15 +1,15 @@
 @part neuro
 @who Pr F. Fliyou
-@papers Exam Jan 2023|CC 2025-26|Midterm 2025-26|Pr Fliyou class test|Class quiz
+@papers Exam Jan 2023|CC 2025-26|Midterm 2025-26|Class quiz
 @note The exam of January 2023 has a key in red, with a few mistakes. The midterm 2025-26 was written down by students, without a key.
-= Sulci and lobes of the cerebrum | N2a | a3007 a3s6 a3s7 a3009 a3010 a3011 | Central sulcus = frontal | parietal. Lateral sulcus = temporal below.
-= Pineal gland and epithalamus | N3 | a3044 a3045 a3046 a3049 a3060 a3061 a3066 | Epithalamus, melatonin, behind the third ventricle.
-= Exit of the cranial nerves | N4 | a3073 a3074 a3075 a3086 a3087 a3089 a3091 a3103 a3107 a3111 | III in front of the midbrain, IV behind, V on the pons, XII between pyramid and olive.
-= Peduncles of the cerebellum | N5 | a3114 a3124 a3125 a3090 a3132 | Three pairs = six. Superior = midbrain, middle = pons, inferior = medulla.
-= Where a tract crosses | N11 | a3025 a3109 a3168 a3170 a3174 | Pyramids and medial lemniscus: medulla. Spinothalamic: spinal cord.
-= Ventricles and their doors | N7 | a3156 a3157 a3158 a3159 a3095 a3110 | Monro, aqueduct, Luschka and Magendie.
-= Basal ganglia | N2c | a3027 a3028 a3037 a3029 a3036 | Striatum = caudate + putamen. The thalamus is not one of them.
-= End of the spinal cord | N6 | a3138 a3139 a3144 a3146 a3137 | Ends at L1-L2, conus medullaris, two enlargements.
+= Sulci and lobes of the cerebrum | N2a | a3007 a3008 a3009 a3010 | Central sulcus = frontal | parietal. Lateral sulcus = temporal below.
+= Pineal gland and epithalamus | N3 | a3044 a3045 a3046 a3049 a3066 | Epithalamus, melatonin, behind the third ventricle.
+= Exit of the cranial nerves | N4 | a3073 a3074 a3075 a3082 a3103 a3107 a3111 | III in front of the midbrain, IV behind, V on the pons, XII between pyramid and olive.
+= Peduncles of the cerebellum | N5 | a3114 a3077 a3107 a3132 | Three pairs = six. Superior = midbrain, middle = pons, inferior = medulla.
+= Where a tract crosses | N11 | a3109 a3168 a3170 a3174 | Pyramids and medial lemniscus: medulla. Spinothalamic: spinal cord.
+= Ventricles and their doors | N7 | a3156 a3157 a3158 a3159 a3110 | Monro, aqueduct, Luschka and Magendie.
+= Basal ganglia | N2c | a3027 a3028 a3037 a3047 | Striatum = caudate + putamen. The thalamus is not one of them.
+= End of the spinal cord | N6 | a3138 a3139 a3137 a3151 | Ends at L1-L2, conus medullaris, two enlargements.
 # The neighbour with almost the same name
 > Two sulci, two lobes, two foramina: the option gives the neighbour.
 x a3007 "lateral sulcus" | The central sulcus separates frontal and parietal.
@@ -50,7 +50,6 @@ a aianat3N3-03 aianat3N3-05
 > The sentence is right, except the number or the vertebra.
 x a3114 "4 peduncles" | Three pairs = SIX.
 x a3138 "level of S1" | The adult cord ends at L1-L2. S1 and S2 are for the meninges.
-x a3058 "Four" | The hypothalamus has THREE regions. The diencephalon has four parts.
 x a3137 "one enlargement" | Two: cervical and lumbar.
 ! Write a list of all the numbers of the course on one page: it is short, and it is asked.
 ~ N6 N5 N3 N12 N1 : \bL\d|\bS\d|\bC\d|\bone\b|two|three|four|five|six|\d+ (pairs|segments|nerves)

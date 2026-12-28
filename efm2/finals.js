@@ -65,20 +65,20 @@
     return l.map(p => [p.id, ...x.slice(1).map(v => v == null ? v : v * p.n / tot)]);
   });
   const N = 50, MIN = 60;
-  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
+  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat) && !q.nc;   // nc: nobody knows who wrote it (three neuro tests)
 
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so
-  const usable = q => (isProf(q) || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
+  const usable = q => (isProf(q) || q.nc || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
   // a real question of this year's prof whose correction is sure: an official key, or an answer that the slides give without any doubt.
-  // DOUBT: the key is discussed, wrong, or beyond the course · OTHER: papers of former profs · "class test": origin not confirmed by SAM
+  // DOUBT: the key is discussed, wrong, or beyond the course · OTHER: papers of former profs (q.nc = author not confirmed: not a prof question)
   const DOUBT = new Set(('a3008 a3043 a3070 a3071 a3073 a3240 a3315 a3317 a3320 a3322 a3325 vfmid01 vfmid04 vfmt07 vfmt08 vfmt12 vfem12 vfmid10 fa01 fa03 pr18 pr44 pc16 '
     + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bc27 bn22 bk16 bp35 bp37 hm08').split(' '));
   const OTHER = new Set(('se01 se10 se11 se12 se13 se14 se15 se20 se21 se22 se23 se30 se40 se41 se42 se43 se50 se51 sd00 sd01 sd02 sd06 sd07 sd09 sd11 sd12 sd13 sd19 sd20 sd23 sd28 '
     + 'pc22 pc23 pc24 pc25 pc26 pc27').split(' '));
-  const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id) && !OTHER.has(q.id) && !(q.src.length && q.src.every(x => /class test/i.test(x)));
+  const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id) && !OTHER.has(q.id);
   // the order of the others: a variant of a real question, a real question that is not sure, any other AI question
-  const rank = q => sure(q) ? 1 : q.v ? 60 : isProf(q) ? 6 : 1;
+  const rank = q => sure(q) ? 1 : q.v ? 60 : isProf(q) || q.nc ? 6 : 1;
   // how likely a question is to come back: asked in several papers, a real exam, a recent one, an official key
   function likely(q) {
     if (q.cat === 'cas') return 1;

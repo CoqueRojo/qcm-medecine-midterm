@@ -76,6 +76,15 @@ E: Three sources: superficial cervical plexus, VII bis for the concha, trigemina
 H: Two of these nerves have no skin at all.
 V: a3186
 
+Q: The external ear:
++ Comprises the auricle and the external auditory canal. | Its two parts.
++ Is separated from the middle ear by the eardrum. | At the end of the canal.
++ Collects the sound waves. | Role of the auricle.
+- Contains the three ossicles, malleus, incus and stapes. | They are in the middle ear.
+E: Auricle, canal, then the eardrum: everything is full of air.
+H: Follow a sound from outside: what does it meet before the eardrum, and what only after it?
+V: a3205
+
 # CH E3
 Q: Regarding the walls of the tympanic cavity:
 + The posterior wall communicates with the mastoid antrum. | Aditus ad antrum.
@@ -140,6 +149,24 @@ Q: Regarding the innervation and the vessels of the inner ear, only one of the f
 E: VIII = cochlear nerve + vestibular nerve.
 H: Which of these four nerves is not a part of VIII?
 V: mk16
+
+Q: The vestibule of the bony labyrinth:
++ Houses the utricle and the saccule. | Two vesicles of the membranous labyrinth.
+- Houses the organ of Corti and its hair cells. | In the cochlea.
++ Communicates in front with the cochlea. | The cochlea is anterior.
++ Communicates behind with the semicircular canals. | They are posterior.
+E: The vestibule is the middle room of the inner ear.
+H: A middle room with a door in front and a door behind. Who lives in it?
+V: a3205
+
+Q: The semicircular canals:
++ Are three in number. | Superior, posterior and lateral.
++ Are involved in balance. | They detect the rotation of the head.
+- Are involved in hearing, like the cochlea. | Balance only.
++ Open into the vestibule. | Behind it.
+E: Three canals in three planes, behind the vestibule.
+H: One canal for each plane of space. What do they feel?
+V: a3205
 
 # CH E5
 Q: The cricoid cartilage:
@@ -206,6 +233,24 @@ E: Many closers, one opener: the posterior crico-arytenoid.
 H: Only one muscle opens, and it lies on the back of the cricoid.
 V: mk16
 
+Q: Which muscles are innervated by the recurrent laryngeal nerve?
++ Crico-arytenoids | The lateral ones close the glottis, the posterior ones open it.
+- Cricothyroid muscle | External laryngeal nerve.
++ Arytenoid | It closes the back of the glottis.
++ Thyro-arytenoid | It closes the glottis.
+E: All the intrinsic muscles except one.
+H: Take out the muscle that lies outside the larynx and tightens the cords.
+V: a3225
+
+Q: The cavity of the larynx is divided into three floors. They are:
++ The glottis | Between the vocal cords.
++ The supraglottis | Above the vocal cords.
+- The hypopharynx | A part of the pharynx.
++ The infraglottis | Below the vocal cords.
+E: Above, between and below the vocal cords.
+H: The three names are built on the same word.
+V: a3214
+
 # CH E7
 Q: Nasopharynx is the region of the pharynx posterior to the nasal cavity. Which of the followings are specific features of the nasopharynx?
 - Palatine tonsil. | Oropharynx.
@@ -264,6 +309,25 @@ Q: The longitudinal muscles of the pharynx are:
 E: Stylo-, salpingo- and palatopharyngeus lift the pharynx and the larynx.
 H: The constrictors go around, the others go down like ropes.
 V: a3230
+
+Q: Functions of the pharynx:
++ Swallowing | It pushes the food to the oesophagus.
++ Breathing | The air goes through it.
+- Digestion of proteins | In the stomach.
++ Resonance of the voice | Above the larynx.
+E: A crossroads of air and food, and a resonator for the voice.
+H: Air, food and voice go through it, but nothing is broken down there.
+V: a3214
+
+Q: Which of these structures belong to the pharynx?
++ Nasopharynx | Behind the nasal cavity.
++ Oropharynx | Behind the oral cavity.
+- Trachea | Below the larynx.
++ Laryngopharynx | Behind the larynx.
+E: Three floors, from the skull base to C6.
+S: 5
+H: One word has a different ending from the three others.
+V: a3218
 
 # CH E8
 Q: Regarding the nasal septum:
@@ -329,3 +393,21 @@ Q: Functions of the nasal cavity:
 E: Respiration, smell, filtering, warming and humidifying the air, resonance, defence.
 H: What does the nose do to the air before it reaches the lungs?
 V: a3214
+
+Q: The bones that form the lateral wall of the nasal cavity include:
++ The maxilla | Its nasal surface.
++ The ethmoid | Its labyrinth, with two conchae.
+- The vomer bone | Nasal septum.
++ The lower concha | An independent bone.
+E: Lateral wall: conchae and meatuses. Medial wall: septum.
+H: One of these bones stands in the midline.
+V: a3218
+
+Q: The nasal cavity communicates with:
++ The nasopharynx | By the choanae.
++ The paranasal sinuses | By their ostia.
++ The orbit | By the nasolacrimal duct.
+- The middle ear | The auditory tube opens in the nasopharynx.
+E: Choanae behind, sinuses and tear duct on the lateral wall.
+H: Which opening is in the pharynx, not in the nose?
+V: a3196
