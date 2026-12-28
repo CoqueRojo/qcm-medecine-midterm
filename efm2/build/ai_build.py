@@ -25,6 +25,9 @@ build/ai/final/<module>-<sub>.txt (same format) = the questions written for the 
 Their ids start with "fin" instead of "ai", so adding to one file never renumbers the other.
 build/ai/pass/<module>-<sub>.txt (same format) = the questions written so that every pass of a chapter is different (#/pass, 26 Dec 2026).
 Their ids start with "pas". There, each question also has its hint: "H: ..." (written to build/why/pass-<module>-<sub>.txt, then why_build.py).
+build/ai/var/<module>-<sub>.txt (same format, H: too) = close variants of the real questions of the prof, for the final exams (28 Dec 2026).
+Their ids start with "var". Each one names the real question it copies: "V: <id>" (same type, length and wording), kept in q.v:
+the model and its variant never come in the same paper (finals.js).
 """
 import json, re, sys, pathlib
 
@@ -38,6 +41,16 @@ def load_js(path, fn):
     s = path.read_text()
     i = s.index(fn + '(') + len(fn) + 1
     return json.loads(s[i:s.rindex(')')])
+
+
+def questions(path, mod):
+    """The questions that a data file adds to a module (EFM2.add or EFM2.more)."""
+    s, dec, out = path.read_text(), json.JSONDecoder(), []
+    for m in re.finditer(r"""^EFM2\.(?:add\(|more\(["'](\w+)["'],)""", s, re.M):
+        x = dec.raw_decode(s, m.end())[0]
+        if m[1] == mod or (not m[1] and x['id'] == mod):
+            out += x if m[1] else x['q']
+    return out
 
 
 HINTS = []
@@ -70,9 +83,11 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
         if q.pop('_drop', False):   # a question taken off the site keeps its number, so the ids of the next ones do not move
             cur = None
             return
-        if pre == 'pas':
+        if pre == 'var':
+            assert q.get('v'), (path.name, q['q'], 'no V: line')
+        if pre in ('pas', 'var'):
             assert hint, (path.name, q['q'], 'no H: line')
-            HINTS.append((path.stem, q['id'], hint))
+            HINTS.append((pre, path.stem, q['id'], hint))
         sl, deck = q.pop('_s', []), q.pop('_d', None)
         key = f'{mod}-{sub}-{q["ch"]}'
         d = deck or deck_of.get(key) or next((v for c, v in deck_of.items() if c.startswith(key) and c[len(key):].isdigit()), None)
@@ -113,6 +128,8 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
             cur['e'] = line[2:].strip()
         elif line.startswith('H:'):
             cur['_h'] = line[2:].strip()
+        elif line.startswith('V:'):
+            cur['v'] = line[2:].strip()
         elif line.startswith('P:'):
             cur.setdefault('pts', []).append(line[2:].strip())
         elif line.startswith('S:'):
@@ -144,13 +161,17 @@ def main(mod):
         sub = f.stem.split('-', 1)[1]
         assert sub in subs, f
         out += parse(f, mod, sub, chapters, dk, 'fin')
-    for f in sorted((HERE / 'ai' / 'pass').glob(f'{mod}-*.txt')):
-        sub = f.stem.split('-', 1)[1]
-        assert sub in subs, f
-        out += parse(f, mod, sub, chapters, dk, 'pas')
-        (HERE / 'why' / f'pass-{f.stem}.txt').write_text(f'# written by ai_build.py from build/ai/pass/{f.name} (H: lines): change them there\n' + ''.join(f'{i} | {h}\n' for st, i, h in HINTS if st == f.stem))
+    for fold, pre in (('pass', 'pas'), ('var', 'var')):
+        for f in sorted((HERE / 'ai' / fold).glob(f'{mod}-*.txt')):
+            sub = f.stem.split('-', 1)[1]
+            assert sub in subs, f
+            out += parse(f, mod, sub, chapters, dk, pre)
+            (HERE / 'why' / f'{fold}-{f.stem}.txt').write_text(f'# written by ai_build.py from build/ai/{fold}/{f.name} (H: lines): change them there\n' + ''.join(f'{i} | {h}\n' for p, st, i, h in HINTS if (p, st) == (pre, f.stem)))
     ids = [q['id'] for q in out]
     assert len(ids) == len(set(ids))
+    real = {q['id']: q for f in (ROOT / 'data').glob('*.js') if not re.match(r'ai-|why-', f.name) for q in questions(f, mod)}
+    for q in out:
+        assert 'v' not in q or q['v'] in real, (q['id'], 'V: is not a real question of the module', q['v'])
     js = '/* AI questions in the prof\'s style and clinical cases, written from the slides (build/ai_build.py, sources in build/ai/) */\n'
     js += f'EFM2.more({json.dumps(mod)},{json.dumps(out, ensure_ascii=False, separators=(",", ":"))});\n'
     (ROOT / 'data' / f'ai-{mod}.js').write_text(js)

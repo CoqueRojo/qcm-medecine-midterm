@@ -14,18 +14,21 @@
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
       (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
+      (anat3: the mock of Dec 2026, this year's profs, counts more than the old papers: 9 questions of neuro out of 10 with 2)
    cas: questions on a patient case (AI) in one paper, at most, rounded (.4: none in a paper, some in a training on the part
         alone): the real papers have few of them
    one: the two halves of one lecture share one question of a full paper (one of them, by lot); a longer paper has both
    FOCUS: chapters to work on first. Semiology 1 (SAM, 25 Dec 2026, from the class delegate, NOT confirmed by the professor): in
           Endocrine every lecture can come, but mostly thyroid, parathyroid, adrenal and diabetes: 9 questions out of 12, the
           3 other lectures keep one each. The share of Endocrine in the paper does not change
+   Real questions first (SAM, 28 Dec 2026): as many real questions of the profs with a sure correction as there are (sure() below),
+   then the variants of these questions (build/ai/var, q.v = the real question that is copied), and only then the rest
    After any news on what is examined: change ch, FOCUS and OFF here, then node build/finals_build.js --new <module> */
 (() => {
   const CFG = {
     anat3: [
-      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [38, 45, 17], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
-      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [15, 50, 35], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
+      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [25, 60, 15], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
+      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [20, 55, 25], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
       { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F4: 2.8, F5a: 2.6, F5b: 2.6 } },
       { id: 'eye', t: 'Anatomy of the eye', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 7, r: [96, 4, 0], cas: 1.2, ch: { O4: 2.4, O5: 2.3, O6: 2.3 } }],
     vf: [
@@ -67,6 +70,15 @@
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so
   const usable = q => (isProf(q) || q.nc || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
+  // a real question of this year's prof whose correction is sure: an official key, or an answer that the slides give without any doubt.
+  // DOUBT: the key is discussed, wrong, or beyond the course · OTHER: papers of former profs (q.nc = author not confirmed: not a prof question)
+  const DOUBT = new Set(('a3008 a3043 a3070 a3071 a3073 a3240 a3315 a3317 a3320 a3322 a3325 vfmid01 vfmid04 vfmt07 vfmt08 vfmt12 vfem12 vfmid10 fa01 fa03 pr18 pr44 pc16 '
+    + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bc27 bn22 bk16 bp35 bp37 hm08').split(' '));
+  const OTHER = new Set(('se01 se10 se11 se12 se13 se14 se15 se20 se21 se22 se23 se30 se40 se41 se42 se43 se50 se51 sd00 sd01 sd02 sd06 sd07 sd09 sd11 sd12 sd13 sd19 sd20 sd23 sd28 '
+    + 'pc22 pc23 pc24 pc25 pc26 pc27').split(' '));
+  const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id) && !OTHER.has(q.id);
+  // the order of the others: a variant of a real question, a real question that is not sure, any other AI question
+  const rank = q => sure(q) ? 1 : q.v ? 60 : isProf(q) || q.nc ? 6 : 1;
   // how likely a question is to come back: asked in several papers, a real exam, a recent one, an official key
   function likely(q) {
     if (q.cat === 'cas') return 1;
@@ -93,6 +105,7 @@
     .filter(w => !STOP.has(w) && !/^(concerning|hormone|in|of|on|to|an|is|by|at|or|it|as|be)$/.test(w)))].sort().join(' ') || key(q.q));
   // the same question in other words: the same subject, the same right options, or most of the words shared
   function twin(a, b) {
+    if (a.ch === b.ch && (a.v === b.id || b.v === a.id)) return true;   // a real question and its variant
     if (!a.case && !b.case && stem(a) === stem(b)) return true;
     if (ans(a) === ans(b) && (a.a.length > 1 || (a.ch === b.ch && !/^\d|^.{0,3}$/.test(ans(a))))) return true;
     const x = toks(a), y = toks(b); if (!x.size || !y.size) return false;
@@ -129,10 +142,10 @@
 
   /* One exam. qs: the questions of the module. o: { rnd, part: id of one part only, n, prof: share of prof questions,
      weight(q): how much this question is wanted now (never seen, missed, seen yesterday ...), avoid: Set of ids, top: take the
-     likeliest ones first instead of drawing }.
+     likeliest ones first instead of drawing }. The share of the profs counts their sure questions only: see rank().
      Returns { ids, parts: [[part id, number of questions]] }: the parts one after the other, shuffled inside a part. */
   function draw(mid, qs, o = {}) {
-    const rnd = o.rnd || Math.random, share = o.prof == null ? .5 : o.prof, avoid = o.avoid || new Set(), wt = o.weight || (() => 1);
+    const rnd = o.rnd || Math.random, share = o.prof == null ? .6 : o.prof, avoid = o.avoid || new Set(), wt = o.weight || (() => 1);
     let parts = CFG[mid]; if (!parts) return { ids: [], parts: [] };
     if (o.part) parts = parts.filter(p => p.id === o.part).map(p => Object.assign({}, p, { n: o.n || N }));
     else if (o.n) {   // a shorter paper on the whole module (a duel): each part keeps its share
@@ -150,14 +163,15 @@
       const room = q => !p.r || have[q.a.length - 1] < p.r[q.a.length - 1] * p.n / 100;
       const strict = p.r && Math.max(...p.r) === 100;   // a prof who always has one right option: look at the whole list
       let cases = 0;
-      const score = q => { const w = likely(q) * wt(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
+      const score = q => { const w = likely(q) * wt(q) * rank(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
       const take = (c, k) => {
-        const sides = [at[c].filter(isProf), at[c].filter(q => !isProf(q))].map(l => l.map(q => [score(q), q]).sort((a, b) => b[0] - a[0]).map(x => x[1]));
+        const sides = [at[c].filter(sure), at[c].filter(q => !sure(q))].map(l => l.map(q => [score(q), q]).sort((a, b) => b[0] - a[0]).map(x => x[1]));
         for (; k > 0; k--) {
           let s = rnd() < share ? 0 : 1, q = null;
           for (let turn = 0; turn < 2 && !q; turn++, s = 1 - s) while (sides[s].length && !q) {
             // the first one with a wanted number of right options, among the best placed; else simply the first
-            const l = sides[s], w = l.slice(0, strict ? l.length : Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
+            const l = sides[s], near = s ? l.filter(q => q.v).length : 0;
+            const w = l.slice(0, strict ? l.length : near || Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
             const x = l.splice(Math.max(0, w), 1)[0];
             if (x.cat === 'cas' && (cases >= maxCas || used.filter(y => y.case === x.case).length >= 2)) continue;
             if (used.some(y => (y.sub === x.sub && !(x.case && x.case === y.case)) && twin(x, y))) continue;
@@ -182,7 +196,7 @@
     return { ids, parts: split };
   }
   const chapters = mid => (CFG[mid] || []).flatMap(p => Object.keys(p.ch));
-  const api = { N, MIN, CFG, OFF, FOCUS, partOf, today, usable, isProf, likely, twin, draw, chapters, SETS: {} };
+  const api = { N, MIN, CFG, OFF, FOCUS, partOf, today, usable, isProf, sure, likely, twin, draw, chapters, SETS: {} };
   if (typeof window !== 'undefined') window.EFM2_FINALS = api;
   if (typeof module !== 'undefined') module.exports = api;
 })();

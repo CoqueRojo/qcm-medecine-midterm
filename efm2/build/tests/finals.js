@@ -8,6 +8,7 @@ const URL = 'http://localhost:8765/efm2/index.html', OUT = process.argv[2] || '/
 const STUB = `let cb,cur={uid:'T',name:'Tester',email:'t@example.com'};window.EFM2Account={init(c,f){cb=f;setTimeout(()=>f(cur),10)},signIn(){return Promise.resolve()},signOut(){return Promise.resolve()},load(){return Promise.resolve(null)},save(){return Promise.resolve()}};`;
 let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) fails++; };
 const sess = p => p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess')));
+const REALQ = ['anat3'];   // the modules whose variants are written (build/ai/var)
 const PARTS = { anat3: 4, vf: 2, phy2: 4, sem1: 4, bioc: 1, hist: 2 };
 // the questions of each part on the real finals (SAM, 28 Dec 2026)
 const REAL = { anat3: 'neuro 25 ent 10 mxf 8 eye 7', vf: 'vf 30 fa 20', phy2: 'ren 13 bio 12 neu 13 mus 12', sem1: 'res 13 car 12 end 12 dig 13', bioc: 'bc 50', hist: 'his 32 art 18' };
@@ -33,6 +34,13 @@ for (const mid of Object.keys(PARTS)) {
   ok(!cs.length, `${mid}: no more patient cases than the profs ${cs.slice(0, 3)}`);
   const off = F.CFG[mid].filter(p => p.r && p.r.some((x, i) => Math.abs(x - 100 * mix[p.id][i] / 25 / p.n) > 12)).map(p => `${p.id} ${mix[p.id].map(x => Math.round(100 * x / 25 / p.n)).join('/')} for ${p.r.join('/')}`);
   ok(!off.length, `${mid}: as many questions with 1, 2 and 3 right options as the profs ${off}`);
+  // real questions first (SAM, 28 Dec 2026): sure prof questions and their variants make nearly the whole paper, the first one most of all
+  if (REALQ.includes(mid)) {
+    const near = sets.map(s => { const l = s.ids.map(i => by[i]); return [l.filter(F.sure).length, l.filter(q => q.v).length]; });
+    ok(near.every(([a, b]) => a + b >= 45) && near[0][0] >= near[3][0], `${mid}: sure prof questions + variants in the 4 papers ${near.map(x => x.join('+')).join(' ')}`);
+    ok(qs.filter(q => q.v).every(q => by[q.v] && F.isProf(by[q.v]) && q.o.length === 4), `${mid}: every variant names the real question it copies`);
+    ok(sets.every(s => s.ids.every(i => !by[i].v || !s.ids.includes(by[i].v) || by[by[i].v].ch !== by[i].ch)), `${mid}: a question and its variant are never in the same paper`);
+  }
   // a chapter of the site is in the exam, or left out on purpose
   const known = { anat3: F.OFF.anat3, bioc: F.OFF.bioc, sem1: ['OLD', 'RX', 'CX'], phy2: ['X0'], vf: ['X', 'X1'], hist: [] }[mid];
   const lost = M[mid].chapters.map(c => c.id).filter(c => !ch.includes(c) && !known.includes(c));
