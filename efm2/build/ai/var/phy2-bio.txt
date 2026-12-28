@@ -1,0 +1,524 @@
+// Variants of the real questions of Pr A.T. Dinh-Xuan, Bioenergetics (28 Dec 2026). V: = the real question that is copied
+// (midterm of 2025, exam of 2023): one short stem, four short lines, 1 to 3 right.
+STYLE Pr Dinh-Xuan
+
+# CH B1
+Q: Micronutrients include:
++ Vitamins | Needed in small amounts.
+- Proteins | Macronutrient.
++ Minerals | Needed in small amounts.
+- Water | Macronutrient: large amounts.
+E: Micro: vitamins and minerals. Macro: water, carbohydrates, lipids, proteins.
+S: 13, 14
+H: Which ones do you eat in milligrams?
+V: pb09
+
+Q: Catabolism:
++ Breaks large molecules into small ones | Slide 8.
+- Consumes more energy than it provides | Anabolism.
++ Releases heat | Exothermic.
++ Gives energy to make ATP | Exergonic.
+E: Catabolism breaks and gives. Anabolism builds and spends.
+S: 8
+H: Break or build?
+V: pb11
+
+Q: Anabolism:
+- Breaks down large molecules | Catabolism.
+- Is an exergonic process | Endergonic.
++ Consumes ATP | It builds with energy.
+- Releases most of the CO₂ | Catabolism.
+E: Small molecules + ATP give large molecules.
+S: 8
+H: To build a wall you need bricks and work.
+V: pb11
+
+Q: The ATP molecule is composed of:
++ Adenine | The base.
++ Ribose | The sugar.
+- Three amino acids | It is a nucleotide.
++ Three phosphates | Two high-energy bonds.
+E: Adenine + ribose + three phosphates.
+S: 10
+H: Read the three letters: A for the base, T and P for the rest.
+V: pb09
+
+Q: Essential nutrients include:
++ Some amino acids | Nine of them.
+- Cholesterol | The body makes it.
++ Linoleic acid | Omega-6.
++ Vitamin C | It must be eaten.
+E: Essential: the body can't make it, or not enough.
+S: 15
+H: Which one is made by our own liver?
+V: pb09
+
+Q: The energy provided by one gram of nutrient is:
+- 9 kcal for proteins | 4 kcal.
+- 4 kcal for lipids | 9 kcal.
+- 7 kcal for carbohydrates | 4 kcal. 7 is for alcohol.
++ 4 kcal for carbohydrates | Slide 19.
+E: Lipids 9, alcohol 7, carbohydrates and proteins 4.
+S: 19
+H: Which nutrient is the richest? Which two are equal?
+V: pb16
+
+Q: One kilocalorie corresponds to:
+- 1 kJ | Too low.
++ 4.18 kJ | 1 Calorie of the food labels.
+- 17 kJ | Energy of 1 g of glucose.
+- 38 kJ | Energy of 1 g of fat.
+E: 1 kcal = 1 Calorie = 4.18 kJ.
+S: 18
+H: The number is between 4 and 5.
+V: pb16
+# CH B2a
+Q: Disaccharides include:
++ Lactose | Galactose + glucose.
++ Sucrose | Glucose + fructose.
+- Galactose | Monosaccharide.
++ Maltose | Glucose + glucose.
+E: Two sugars: sucrose, lactose, maltose.
+S: 4, 5
+H: One of them is a single unit.
+V: pb13
+
+Q: Monosaccharide(s) produced by the digestion of carbohydrates:
++ Glucose | The main one.
+- Starch | Polysaccharide.
++ Fructose | From sucrose.
+- Maltose | Disaccharide.
+E: Glucose, galactose, fructose.
+S: 4, 6
+H: Only the single units can cross the intestine.
+V: pb13
+
+Q: Glycolysis:
++ Takes place in the cytoplasm | Slide 18.
+- Requires oxygen | Not needed.
++ Produces pyruvic acid | Two molecules.
+- Produces most of the ATP of the cell | Only 2 net.
+E: Cytoplasm, no oxygen, 2 pyruvic acid, net 2 ATP.
+S: 18
+H: It is the oldest pathway: did it need the air or the mitochondria?
+V: pb12
+
+Q: The net gain of glycolysis for one molecule of glucose is:
+- 1 ATP | 2 ATP.
++ 2 ATP | 4 made, 2 spent.
+- 4 ATP | This is the total made.
+- 36 ATP | Whole respiration.
+E: 4 made - 2 invested = 2.
+S: 18
+H: Subtract what was invested at the start.
+V: pb16
+
+Q: Glucose polymers include:
++ Starch | Plants.
++ Glycogen | Animals.
+- Sucrose | Glucose + fructose, two units.
++ Cellulose | Plants, not digested.
+E: Starch, glycogen, cellulose: only glucose, long chains.
+S: 8
+H: One of them is the sugar of your coffee.
+V: pb13
+
+Q: Cellulose:
+- Is a major source of glucose for humans | No enzyme.
+- Is a disaccharide | Polysaccharide.
++ Prevents constipation | Fibres.
+- Is stored in the liver | Glycogen.
+E: Not digested, but useful: it fills the stomach and helps the transit.
+S: 9
+H: It goes through the tube without being absorbed.
+V: pb11
+
+Q: The coenzyme(s) that carry electrons during cellular respiration:
++ NAD⁺ | It becomes NADH.
+- ATP synthase | An enzyme that uses protons.
++ FAD | It becomes FADH₂.
+- Hexokinase | First enzyme of glycolysis.
+E: NAD⁺ from niacin, FAD from riboflavin.
+S: 21, 22
+H: They come from B vitamins.
+V: pb10
+# CH B2b
+Q: Reactions that take place in the mitochondrial matrix:
++ Krebs cycle | Matrix.
+- Glycolysis | Cytosol.
++ Acetyl-CoA step | From pyruvic acid.
+- Glycogenesis | Cytosol.
+E: Pyruvic acid, acetyl-CoA, Krebs cycle: matrix.
+S: 33
+H: What happens to pyruvic acid once it is inside?
+V: pb12
+
+Q: The electron transport chain:
++ Needs the inner membrane | Cristae.
++ Generates most of the ATP | 28 of 32.
+- Produces new glucose | Gluconeogenesis.
++ Needs oxygen | Final acceptor.
+E: Inner membrane, oxygen, most of the ATP, water.
+S: 30, 34
+H: Where, with what, and for what?
+V: pb15
+
+Q: The final electron acceptor of aerobic respiration is:
+- NAD⁺ | Carrier.
+- Pyruvic acid | Fuel.
++ Oxygen | It becomes water.
+- Carbon dioxide | Waste of the matrix.
+E: Oxygen + electrons + H⁺ = water.
+S: 34
+H: Why do we breathe?
+V: pb15
+
+Q: Glycogenesis is:
+- The breakdown of glycogen | Glycogenolysis.
++ The synthesis of glycogen | Stimulated by insulin.
+- The synthesis of glucose from lactate | Gluconeogenesis.
+- The breakdown of glucose | Glycolysis.
+E: Genesis: to make. Lysis: to break. Neo: new.
+S: 38
+H: Cut the word in two parts.
+V: pb40
+
+Q: Gluconeogenesis can use:
++ Lactate | From muscle and red cells.
++ Amino acids | From proteins.
+- Vitamin A | No link.
++ Glycerol | From triglycerides.
+E: New glucose from what is not a carbohydrate.
+S: 38
+H: During fasting, what do the muscles and the fat send to the liver?
+V: pb08
+
+Q: Hormone(s) which stimulate glycogenolysis:
++ Glucagon | Liver.
+- Insulin | It makes glycogen.
++ Adrenaline | Stress.
+- Leptin | Appetite.
+E: Glucagon and adrenaline release glucose.
+S: 38
+H: Hunger and danger: which hormones?
+V: pb12
+
+Q: Glycogen:
++ Is stored in skeletal muscle and liver | 75 % in the muscles.
+- Is stored mainly in the kidneys | Muscles and liver.
++ Is a polymer of glucose | Long branched chain.
+- Is a structural lipid of membranes | Carbohydrate.
+E: About 500 g of reserve, 3/4 of it in the muscles.
+S: 36
+H: The reserve of an athlete.
+V: pb08
+# CH B3
+Q: Lipids are needed as:
++ Major store of energy | 9 kcal/g.
++ Precursors of steroid hormones | Cholesterol.
+- Backbone of nucleic acids | Carbohydrates.
++ Components of cell membranes | Phospholipids.
+E: Reserve, membranes, hormones, vitamins.
+S: 2, 4
+H: One of these jobs belongs to ribose.
+V: pb08
+
+Q: Fat-soluble vitamins include:
++ Vitamin A | A, D, E, K.
+- Vitamin B | Water-soluble.
++ Vitamin D | A, D, E, K.
+- Vitamin C | Water-soluble.
+E: A, D, E, K.
+S: 3
+H: Four letters: the first one of the alphabet, then D, E and K.
+V: pb09
+
+Q: A triglyceride is composed of:
+- 3 glycerols and 1 fatty acid | The opposite.
+- 3 glucose molecules | Carbohydrate.
+- 3 amino acids | Peptide.
++ 1 glycerol and 3 fatty acids | Slide 5.
+E: One glycerol, three fatty acids.
+S: 5, 6
+H: "Tri" counts the chains.
+V: pb16
+
+Q: HDL:
++ Brings cholesterol back to the liver | Slide 11.
+- Delivers cholesterol to the arteries | LDL.
++ Is increased by regular aerobic exercise | Slide 12.
+- Is the largest of the lipoproteins | The smallest.
+E: H for healthy: from the cells to the liver.
+S: 9, 10
+H: Good or bad cholesterol? In which direction does it go?
+V: pb15
+
+Q: The lipoprotein with the highest triglyceride content is:
++ Chylomicrons | 90 %.
+- LDL particles | Cholesterol.
+- HDL particles | Protein.
+- VLDL particles | 55 %.
+E: Chylomicron 90 %, VLDL 55 %, LDL cholesterol, HDL protein.
+S: 9, 10
+H: It leaves the gut just after a meal.
+V: pb41
+
+Q: Saturated fatty acids:
++ Have only single carbon bonds | Slide 6.
+- Have one or more double bonds | Unsaturated.
++ Are straight chains | They pack together.
+- Are bent by a cis double bond | Unsaturated cis.
+E: Saturated with hydrogen: single bonds, straight chain.
+S: 6
+H: Saturated with what?
+V: pb12
+
+Q: Factors which increase LDL:
++ Smoking | Slide 12.
+- Regular exercise | It increases HDL.
++ Saturated fat | Slide 12.
++ Stress | Slide 12.
+E: Saturated fat, smoking, coffee, stress.
+S: 12
+H: Which one would a doctor prescribe?
+V: pb13
+
+Q: LDL:
+- Is made mostly of protein | HDL.
+- Is the smallest lipoprotein | HDL.
+- Lowers the risk of artery disease | It increases it.
++ Delivers cholesterol to the cells | Slide 11.
+E: L for lousy: too much LDL blocks the arteries.
+S: 10, 11
+H: One goes to the cells, the other one comes back.
+V: pb41
+
+Q: Fat is a better energy store than glycogen because it:
++ Is hydrophobic and compact | No water inside.
+- Dissolves easily in water | Glycogen swells with water.
++ Gives more energy per gram | 9 against 4 kcal.
+- Is digested faster than glucose | Not the reason.
+E: More energy, less weight, no water.
+S: 2
+H: Compare the weight of the two reserves for the same energy.
+V: pb15
+# CH B4
+Q: The Na⁺/K⁺-ATPase:
++ Moves 3 Na⁺ out of the cell | Slide 15.
+- Moves 3 K⁺ into the cell | 2 K⁺.
++ Needs ATP | Active transport.
++ Moves 2 K⁺ into the cell | Slide 15.
+E: 3 Na⁺ out, 2 K⁺ in, 1 ATP.
+S: 15
+H: Which ion is abundant outside, and which number goes with it?
+V: pb15
+
+Q: Which of the following detaches myosin from actin?
+- Release of calcium from the reticulum | It starts the contraction.
++ Binding of ATP to myosin | Step 3.
+- Release of ADP and Pi | Power stroke.
+- Action potential in the motor neuron | Start of the signal.
+E: ATP binds, the head lets go. No ATP: rigor.
+S: 21, 22
+H: What is missing in a dead muscle?
+V: pb40
+
+Q: Rigor mortis is caused by:
+- An excess of ATP | No ATP.
+- An excess of glucose | No link.
++ A lack of ATP | Heads stay on actin.
+- A lack of myosin | Myosin is present.
+E: Without ATP, the cross-bridge can't detach.
+S: 22
+H: What does a dead body no longer make?
+V: pb40
+
+Q: The power stroke of the cross-bridge is associated with:
+- Binding of ATP | It detaches the head.
++ Release of ADP and Pi | Step 2.
+- Hydrolysis of ATP | It re-energises the head.
+- Removal of calcium | Relaxation.
+E: Bind, stroke with release of ADP + Pi, detach with ATP, re-energise.
+S: 21
+H: The head was loaded with two products. When does it drop them?
+V: pb41
+
+Q: In a resting nerve cell:
++ Na⁺ concentration is higher outside | 140 against 15 mM.
+- K⁺ concentration is higher outside | 5 against 140 mM.
++ The membrane potential is about -70 mV | Slide 10.
+- The Na⁺/K⁺ pump is stopped | It works all the time.
+E: Na⁺ outside, K⁺ inside, -70 mV.
+S: 10, 14
+H: Think of the sea outside.
+V: pb15
+
+Q: ATP is needed by the nerve terminal for:
++ Refilling of synaptic vesicles | Slide 16.
++ Exocytosis | Slide 16.
+- Passive diffusion of oxygen | No energy needed.
++ The Ca²⁺ pump | Slide 17.
+E: Vesicles and pumps need ATP. Diffusion does not.
+S: 16, 17
+H: One of these words means "without energy".
+V: pb08
+
+Q: Photosynthesis and cellular respiration share:
++ An electron transport chain | Slide 9.
+- The production of oxygen | Only photosynthesis.
++ A proton gradient | Slide 9.
++ An ATP synthase | Slide 9.
+E: Electrons, proton gradient, ATP synthase.
+S: 9
+H: One gives oxygen, the other one uses it.
+V: pb10
+
+Q: SGLT2 inhibitors:
+- Increase the reabsorption of glucose | They block it.
++ Increase the loss of glucose in the urine | Slide 18.
+- Block the entry of glucose into the brain | Kidney.
+- Stimulate the secretion of insulin | Not their action.
+E: SGLT2 brings glucose back in the proximal tubule. Block it: glucosuria.
+S: 18
+H: Where does SGLT2 work, and what happens if it stops?
+V: pb40
+# CH B5a
+Q: Cyanide:
++ Inhibits complex IV | Slide 5.
+- Increases oxygen consumption | DNP.
++ Stops the electron transport | Slide 5.
+- Increases ATP synthesis | It falls.
+E: Cyanide closes the end of the chain: no O₂ used, no ATP.
+S: 5
+H: The chain is blocked at its last step. What happens to oxygen?
+V: pb15
+
+Q: DNP (2,4-dinitrophenol):
++ Increases heat production | Energy is lost as heat.
++ Decreases ATP synthesis | No proton gradient.
+- Inhibits complex IV | Cyanide.
++ Increases O₂ use | The chain runs faster.
+E: DNP opens a leak for the protons: more heat, less ATP.
+S: 5
+H: The dam has a hole: the river flows, but the turbine does not turn.
+V: pb15
+
+Q: The hormone which stimulates appetite is:
+- Leptin | Satiety.
++ Ghrelin | Empty stomach.
+- Insulin | Satiety.
+- Cholecystokinin | Satiety.
+E: Only one hunger hormone in this course.
+S: 13, 27
+H: It comes from an empty stomach that growls.
+V: pb41
+
+Q: Leptin:
++ Is secreted by the adipocytes | Slide 14.
+- Is secreted by the empty stomach | Ghrelin.
++ Reduces the appetite | Satiety.
++ Is proportional to fat stores | Slide 14.
+E: Fat tells the brain how much reserve we have.
+S: 14
+H: Its name comes from a Greek word for thin.
+V: pb08
+
+Q: Body weight increases when:
+- Energy output is higher than intake | Loss.
+- Energy output is equal to intake | Stable.
++ Energy intake is higher than output | Slide 7.
+- Leptin acts normally on the brain | Satiety.
+E: Intake above output: gain.
+S: 7
+H: Think of a bank account.
+V: pb40
+
+Q: Short-term regulation of food intake involves:
++ Ghrelin | It starts the meal.
++ CCK | It ends the meal.
+- Leptin | Long term.
++ PYY | It ends the meal.
+E: Short term: gut peptides. Long term: leptin.
+S: 27
+H: Three of them come from the gut and change at each meal.
+V: pb10
+
+Q: Ghrelin:
++ Is secreted by the stomach | Fundus.
+- Is highest after a large meal | Highest before the meal.
++ Stimulates the secretion of GH | Pituitary.
+- Is a satiety hormone | Hunger.
+E: Empty stomach, hunger, growth hormone.
+S: 18, 21
+H: G for growl, G for growth.
+V: pb12
+# CH B5b
+Q: Body mass index (BMI) is calculated as:
+- Height / weight | The opposite.
+- Weight / height | The height must be squared.
++ Weight / height² | kg/m².
+- Weight² / height | It is the height that is squared.
+E: BMI = kg/m².
+S: 3
+H: Look at the unit.
+V: pb16
+
+Q: Obesity is defined by a BMI above:
+- 20 kg/m² | Optimal.
+- 25 kg/m² | Overweight.
++ 30 kg/m² | Obese.
+- 40 kg/m² | Already obese before.
+E: 20-25 optimal, above 25 overweight, above 30 obese.
+S: 3
+H: One step above overweight.
+V: pb16
+
+Q: Neuropeptide(s) which stimulate food intake:
++ NPY | Arcuate nucleus.
+- α-MSH | It stops eating.
++ AgRP | It blocks the melanocortin receptors.
+- PYY | Gut, satiety.
+E: NPY and AgRP: hunger. POMC and α-MSH: stop.
+S: 32
+H: Two letters differ between hunger in the brain and satiety in the gut.
+V: pb12
+
+Q: Satiety signal(s) coming from the gut:
++ PYY | Ileum and colon.
++ CCK | Duodenum and jejunum.
+- Ghrelin | Hunger.
++ GLP-1 | L cells.
+E: PYY, CCK, GLP-1 stop eating.
+S: 27
+H: Three of them come after the meal, one before.
+V: pb09
+
+Q: In common obesity:
+- Leptin concentration is low | High.
++ Leptin concentration is high | A lot of fat.
+- The ob gene is always absent | Rare mutation.
++ The brain is resistant to leptin | Receptor or transporter.
+E: A lot of leptin, but the brain does not hear it.
+S: 33
+H: A lot of fat makes a lot of leptin. So why does the person still eat?
+V: pb15
+
+Q: α-MSH:
++ Is produced by the POMC neurons | Slide 32.
+- Is produced by the stomach | Ghrelin.
++ Reduces food intake | Satiety.
+- Stimulates the appetite like NPY | The opposite.
+E: POMC, α-MSH, MC4 receptor: stop eating.
+S: 25, 32
+H: It belongs to the brake, not to the accelerator.
+V: pb15
+
+Q: The appetite control centre which contains the NPY/AgRP neurons is:
+- The posterior pituitary | ADH, oxytocin.
++ The arcuate nucleus | Hypothalamus.
+- The cerebellum | Movement.
+- The nucleus of the vagus nerve | It carries signals.
+E: Arcuate nucleus, where the blood-brain barrier is permeable.
+S: 25
+H: It must be able to taste the hormones of the blood.
+V: pb41

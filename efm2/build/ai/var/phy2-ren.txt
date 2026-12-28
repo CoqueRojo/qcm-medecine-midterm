@@ -1,0 +1,470 @@
+// Variants of the real questions of Pr A.T. Dinh-Xuan, Renal physiology (28 Dec 2026). V: = the real question that is copied
+// (midterms, final and resit of 2023 to 2026): "Indicate the correct answer(s)...", "Indicate the ONLY WRONG answer...", often 3 right.
+STYLE Pr Dinh-Xuan
+
+# CH R1
+Q: Indicate the substance(s) whose presence in the urine is NORMAL:
++ Uric acid | End product of the nucleic acids.
+- Ketones | Acetonuria.
++ Creatinine | Comes from the muscles.
+- Leukocytes | Pyuria.
+E: Normal urine: urea, uric acid, creatinine, sodium.
+S: 8
+H: Wastes are welcome in the urine. Cells and fuels are not.
+V: pr07
+
+Q: The kidneys maintain blood homeostasis by regulating:
++ Blood pressure | Slide 9.
++ Blood pH | H⁺ and HCO₃⁻.
++ Osmolarity | Slide 9.
+- Arterial PaCO₂ | Set by the lungs.
+E: Volume and pressure, osmolarity, electrolytes, pH. PaCO₂ belongs to the lungs.
+S: 9
+H: One of these values depends on breathing.
+V: pr19
+
+Q: Indicate the correct answer(s). The endocrine functions of the kidney include:
++ Secretion of erythropoietin | Red cell production.
++ Secretion of renin | Blood pressure.
+- Secretion of aldosterone | Adrenal cortex.
++ Synthesis of calcitriol | 1-alpha-hydroxylase.
+E: Renin, erythropoietin, active vitamin D.
+S: 10, 17
+H: One of these hormones acts on the kidney but is made just above it.
+V: pr18
+
+Q: Indicate the ONLY substance that healthy kidneys do NOT remove from the blood:
+- Urea | Removed.
+- Creatinine | Removed.
++ Albumin | Too large, it stays in the plasma.
+- Uric acid | Removed.
+E: Albumin in the urine means that the filter is damaged.
+S: 6, 8
+H: Which one is a large protein of the plasma?
+V: pr01
+
+Q: Indicate the correct answer(s) regarding nitrogenous metabolic wastes:
++ Creatinine comes from creatine phosphate | In the muscles.
+- Uric acid comes from the catabolism of glycogen | Nucleic acids.
++ Urea is synthesised in the liver from ammonia | Proteins, amino acids, ammonia, urea.
+- Urea comes from the catabolism of triglycerides | From proteins.
+E: Urea: proteins. Uric acid: nucleic acids. Creatinine: muscle.
+S: 7
+H: Nitrogen comes from proteins, nucleic acids and creatine. Neither sugar nor fat has any.
+V: pr17
+
+# CH R2
+Q: Indicate the correct answer(s) regarding the nephron:
++ It is the structural and functional unit of the kidney | Slide 2.
++ Each kidney contains more than 1 million nephrons | Slide 2.
+- Lost nephrons are entirely replaced after the age of 30 | We lose 1 % per year.
++ It is made of a glomerulus and a renal tubule | Slide 4.
+E: More than 1 million per kidney, and 1 % lost every year after 30.
+S: 2, 4
+H: What happens to the number of nephrons when we grow old?
+V: pr00
+
+Q: Indicate the ONLY WRONG answer regarding the nephron:
+- The glomerulus filters small solutes from the blood | Slide 5.
+- The descending limb of Henle is permeable to water | Aquaporins.
++ The ascending limb of Henle reabsorbs mostly water | Na⁺ and Cl⁻, no water.
+- The proximal convoluted tubule reabsorbs nutrients | Slide 5.
+E: Descending limb: water. Ascending limb: salt.
+S: 5
+H: Going down, one thing leaves. Going up, another thing leaves.
+V: pr21
+
+Q: The normal glomerular filtration rate of an adult is about:
+- 1 mL/min | Normal urine flow.
++ 120 mL/min | 2 mL/s, about 170 L per day.
+- 1.5 L/min | 1.5 L is the urine of one day.
+- 5 L/min | Cardiac output.
+E: 2 mL/s = 120 mL/min = about 170 L per day.
+S: 20
+H: Start from 2 mL per second.
+V: pr28
+
+Q: Indicate the correct answer(s) regarding the formation of urine:
++ About 20 % of the renal plasma flow is filtered | 80 % leaves by the efferent arteriole.
+- About 50 % of the filtered fluid is excreted | Less than 1 %.
++ More than 99 % of the filtered fluid is reabsorbed | Slide 14.
+- The normal volume of urine is 15 litres per day | About 1.5 L.
+E: 170 L are filtered each day and only 1.5 L come out.
+S: 14
+H: Compare what is filtered in one day with what you really urinate.
+V: pr20
+
+Q: In the absence of ADH (central diabetes insipidus):
++ Water reabsorption is reduced | 105 instead of 119 mL/min.
+- Glomerular filtration is stopped | It does not change.
++ Urine volume is increased | 15 mL/min, about 22 L per day.
+- Urine is much more concentrated | It is diluted.
+E: No ADH: filtration is the same, but water is not reabsorbed.
+S: 20, 21
+H: ADH does not touch the filter. What does it change?
+V: pr04
+
+Q: The glomerular filtration barrier includes:
++ The endothelium | First layer, fenestrated.
++ The basement membrane | Second layer.
+- The macula densa cells | It is in the wall of the tubule.
++ The podocytes | Filtration slits.
+E: Endothelium, basement membrane, podocytes.
+S: 9, 11
+H: Three layers between blood and capsule. One option is a sensor of NaCl.
+V: pr05
+
+Q: Indicate the process(es) by which the nephron forms urine:
++ Glomerular filtration | First step.
++ Tubular reabsorption | More than 99 % of the water.
+- Ureteral contraction | It only carries urine.
++ Tubular secretion | From the blood to the tubule.
+E: Filtration, reabsorption, secretion, water conservation.
+S: 12
+H: Three of them happen inside the nephron.
+V: pr05
+
+Q: Indicate the correct answer(s) regarding the proximal and distal parts of the nephron:
++ The descending limb lets water leave | Aquaporins.
++ The ascending limb reabsorbs Na⁺ and Cl⁻ | No water.
+- The collecting duct filters the plasma again | Only the glomerulus filters.
++ The distal tubule adjusts blood pH | Ions.
+E: Each segment has its own job, and only the glomerulus filters.
+S: 5
+H: How many filters are there in a nephron?
+V: pr00
+
+# CH R3
+Q: Indicate the ONLY WRONG answer regarding the glomerular filtration rate:
+- It is about 180 L per day in men | Slide 16.
+- It falls when the capsular pressure rises | Kidney stone.
+- It depends on the net filtration pressure | GFR = NFP × Kf.
++ It rises if the afferent arteriole narrows | It falls: less blood enters.
+E: GFR = NFP × Kf. Afferent constriction lowers it.
+S: 14, 16
+H: Close the tap that brings the blood: what happens to the filter?
+V: pr21
+
+Q: Indicate the substance(s) freely filtered at the glomerulus:
++ Glucose | Small molecule.
++ Urea | Small molecule.
+- Albumin | Too large and negative.
++ Creatinine | Small molecule.
+E: Size and charge decide: albumin and cells stay in the blood.
+S: 8, 10
+H: Which one is large and negatively charged?
+V: pr20
+
+Q: Indicate the force(s) that OPPOSE glomerular filtration:
+- Glomerular hydrostatic pressure | It pushes out, 55 mmHg.
++ Colloid osmotic pressure | Plasma proteins, 30 mmHg.
++ Capsular hydrostatic pressure | 15 mmHg.
+- Afferent arteriole dilation | It increases the filtration.
+E: 55 - 30 - 15 = 10 mmHg.
+S: 14
+H: What holds water in the blood, and what pushes back from the capsule?
+V: pr35
+
+Q: The net filtration pressure in the glomerulus is about:
++ 10 mmHg | 55 - 30 - 15.
+- 30 mmHg | Colloid osmotic pressure.
+- 55 mmHg | Blood hydrostatic pressure.
+- 100 mmHg | Sum of the three forces.
+E: 55 out, 30 and 15 back in: 10 mmHg.
+S: 14
+H: One force pushes out and two push back. Do the subtraction.
+V: pr28
+
+Q: Indicate the correct answer(s) regarding body fluids of a 70-kg adult:
++ Plasma volume is about 3 litres | Filtered 50 to 60 times a day.
+- Total body water is about 14 litres | 42 L. 14 L is the extracellular volume.
++ Two thirds of water are inside the cells | About 28 L.
+- Plasma is filtered only 4 times a day | This is total body water.
+E: 42 L in total, 28 L in the cells, 14 L outside, 3 L of plasma.
+S: 3, 4
+H: Total water is 60 % of the weight. Then share it.
+V: pr00
+
+# CH R4a
+Q: Indicate the correct answer(s) regarding the myogenic mechanism:
++ The afferent arteriole contracts if stretched | Bayliss effect.
+- It needs the sympathetic nerves of the kidney | It works without nerves.
++ It dilates the arteriole if BP falls | Flow is kept.
+- It acts on the efferent arteriole | On the afferent arteriole.
+E: The muscle of the arteriole answers to stretch by itself.
+S: 3, 4
+H: Pull a rubber band: what does it do?
+V: pr25
+
+Q: Indicate the ONLY WRONG answer regarding renal autoregulation:
+- It keeps the GFR stable when blood pressure changes | Slide 3.
+- It works between about 70 and 175 mmHg | Slide 9.
++ It is controlled by the antidiuretic hormone | It works without hormones.
+- It includes the tubuloglomerular feedback | With the myogenic mechanism.
+E: Auto means by itself: neither nerve nor hormone.
+S: 3, 9
+H: Think of the meaning of "auto".
+V: pr21
+
+Q: The macula densa:
++ Senses NaCl in the tubular fluid | Chemoreceptor.
+- Senses glucose in the blood | Not its role.
++ Belongs to the juxtaglomerular apparatus | With the granular and mesangial cells.
+- Secretes the antidiuretic hormone | Posterior pituitary.
+E: Macula densa: a taster of salt in the tubule.
+S: 13, 14
+H: These cells belong to the tubule. What can they taste there?
+V: pr04
+
+Q: Glomerular filtration rate is controlled by:
++ Renal autoregulation | Myogenic mechanism and feedback.
++ Sympathetic nervous system | Afferent arteriole.
+- Partial pressure of oxygen | Not one of the three mechanisms.
++ Renin-angiotensin system | Hormonal control.
+E: Three controls: autoregulation, nerves, hormones.
+S: 2
+H: Local, nervous, hormonal. Which option is none of these?
+V: pr05
+
+Q: When the NaCl concentration rises at the macula densa:
+- The efferent arteriole constricts | The target is the afferent one.
++ The afferent arteriole constricts | GFR comes back to normal.
+- Renin secretion is stimulated | It is inhibited.
+- GFR continues to rise | It falls back.
+E: Too much NaCl means too much filtration: close the entry.
+S: 11, 17
+H: Too much salt arrives, so too much was filtered. Which tap must be closed?
+V: pr26
+
+Q: Indicate the cells of the juxtaglomerular apparatus:
++ Granular cells | They store renin.
+- Podocytes (pedicels) | Filtration barrier.
++ Macula densa cells | They sense NaCl.
++ Mesangial cells | Between the capillaries.
+E: Macula densa, granular cells, mesangial cells.
+S: 13, 14
+H: One of the four has feet on the capillaries of the filter.
+V: pr36
+
+# CH R4b
+Q: Indicate the correct answer(s) regarding the renin-angiotensin system:
++ Renin acts on angiotensinogen | It gives angiotensin I.
++ ACE produces angiotensin II | In the lungs.
+- Angiotensin II is a potent vasodilator | Vasoconstrictor.
++ Angiotensin II stimulates aldosterone | Adrenal cortex.
+E: Renin, ACE, angiotensin II: vessels constrict, salt is kept.
+S: 20
+H: The whole system wants one thing: the pressure must rise.
+V: pr25
+
+Q: Indicate the substance(s) whose action leads to a decrease in blood pressure:
+- Renin | It increases it.
++ ANP | Vasodilation and natriuresis.
+- Aldosterone | It keeps Na⁺.
++ ACE inhibitors | No angiotensin II.
+E: ANP and ACE inhibitors are the two brakes.
+S: 20
+H: One hormone of the heart and one family of drugs.
+V: pr41
+
+Q: Indicate the stimulus (stimuli) of renin secretion:
++ Drop in blood pressure | Granular cells.
++ Sympathetic activity | Beta receptors.
+- Increase in blood volume | It inhibits renin.
++ Haemorrhage | Low volume.
+E: Everything that says "the pressure is falling".
+S: 19, 20
+H: Renin raises the pressure. When is it needed?
+V: pr29
+
+Q: Indicate the ONLY WRONG answer regarding angiotensin II:
+- It constricts the efferent arteriole | GFR is kept.
+- It stimulates thirst | Hypothalamus.
+- It stimulates the secretion of ADH | Posterior pituitary.
++ It inhibits the secretion of aldosterone | It stimulates it.
+E: Angiotensin II stimulates everything that keeps salt and water.
+S: 20
+H: Does the body want to keep or to lose sodium here?
+V: pr42
+
+Q: Indicate the ONLY substance that is secreted by the heart:
+- Renin | Kidney.
+- Angiotensinogen | Liver.
++ ANP | Atrial natriuretic peptide.
+- Aldosterone | Adrenal cortex.
+E: Atria stretched by the volume secrete ANP.
+S: 20
+H: The name of one of them tells you the organ.
+V: pr40
+
+# CH R5a
+Q: Indicate the ONLY WRONG answer regarding the proximal convoluted tubule:
+- It reabsorbs 65 % of the glomerular filtrate | Slide 15.
+- It has prominent microvilli and many mitochondria | Slide 15.
++ It makes the tubular fluid highly concentrated | The fluid stays isosmotic.
+- It normally reabsorbs all the filtered glucose | SGLT.
+E: Salt and water leave together: less volume, same osmolarity.
+S: 3, 15
+H: If water follows salt, does the concentration change?
+V: pr42
+
+Q: Indicate the correct answer(s) regarding sodium reabsorption in the PCT:
++ The Na⁺-K⁺ pump is basolateral | It uses ATP.
+- Na⁺ enters the cell against its gradient | Downhill entry.
++ SGLT carries Na⁺ and glucose together | Symport.
+- SGLT uses ATP directly | Secondary active transport.
+E: The pump at the base makes the gradient, SGLT uses it.
+S: 12, 13
+H: Where is ATP really spent: at the entry or at the exit?
+V: pr22
+
+Q: Indicate the substance(s) reabsorbed in the proximal tubule:
++ Sodium | With its pump.
++ Glucose | Entirely.
+- Inulin | Neither reabsorbed nor secreted.
++ Water | It follows salt.
+E: 65 % of the filtrate comes back here. Inulin stays in the tubule.
+S: 3, 15
+H: One of them is used to measure GFR. Why?
+V: pr36
+
+Q: Glucose appears in the urine when:
+- Blood glucose is too low | All of it is reabsorbed.
+- ADH secretion is too high | ADH moves water.
++ Tubular transport is saturated | Blood glucose is very high.
+- Glomerular filtration is too low | Less glucose is filtered.
+E: SGLT has a maximum. Above it, glucose stays in the tubule.
+S: 14
+H: The carriers are like seats in a bus.
+V: pr23
+
+# CH R5b
+Q: Indicate the ONLY WRONG answer regarding the loop of Henle:
+- The descending limb is permeable to water | Aquaporins.
+- The ascending limb actively transports Na⁺ | Cl⁻ follows.
++ The ascending limb is permeable to water | Impermeable.
+- The fluid is most concentrated at the tip | 1200 mOsm or more.
+E: Down: water leaves. Up: salt leaves, water can't.
+S: 17
+H: What would happen to the gradient if water could follow salt everywhere?
+V: pr42
+
+Q: Indicate the correct answer(s) regarding aquaporins:
++ They are membrane proteins | Channels for water.
++ They are controlled by ADH | In the collecting duct.
+- They transport glucose with Na⁺ | SGLT.
++ They increase water reabsorption | Less urine.
+E: Aquaporin: a pore for water.
+S: 16
+H: Cut the name in two parts.
+V: pr25
+
+Q: ADH secretion is stimulated by:
++ Dehydration | Osmolarity rises.
+- Excess of drinking water | Osmolarity falls.
++ Increase in plasma osmolarity | Hypothalamus.
+- Increase in blood volume | It inhibits ADH.
+E: Too salty or too dry: ADH.
+S: 40
+H: When does the body need to keep its water?
+V: pr04
+
+Q: The hormone which increases water reabsorption in the collecting duct is secreted by:
+- The right atrium | ANP.
+- The adrenal cortex | Aldosterone.
+- The juxtaglomerular cells | Renin.
++ The posterior pituitary | ADH.
+E: ADH, neurohormone of the posterior pituitary.
+S: 16
+H: Name the hormone first, then its home.
+V: pr26
+
+# CH R6
+Q: Indicate the correct answer(s). The kidneys maintain acid-base balance by:
++ Secreting H⁺ into the urine | Slide 18.
++ Reabsorbing HCO₃⁻ into the blood | One for one.
+- Removing CO₂ by ventilation | Lungs.
++ Excreting NH₄⁺ | Urinary buffer.
+E: One H⁺ secreted, one HCO₃⁻ given back to the blood.
+S: 18, 24
+H: Acid goes out, base comes back. One option belongs to another organ.
+V: pr43
+
+Q: Indicate the only WRONG answer regarding the pH of the blood:
+- Normal arterial pH is 7.35 to 7.45 | Slide 2.
+- Acidosis is a pH below 7.35 | Slide 2.
+- The kidneys control HCO₃⁻ | Slide 12.
++ The kidneys control PCO₂ | The lungs do.
+E: HCO₃⁻ for the kidneys, PCO₂ for the lungs.
+S: 2, 12
+H: Write the equation of Henderson-Hasselbalch and give each part to an organ.
+V: pr43
+
+Q: Indicate the most important extracellular chemical buffer:
+- Ammonia | Urinary buffer.
++ Bicarbonate | Slide 7.
+- Phosphate | Urinary buffer.
+- Haemoglobin | Inside the red cells.
+E: Bicarbonate, controlled by the kidneys and the lungs.
+S: 7
+H: Its two parts are controlled by two different organs.
+V: pr24
+
+Q: Indicate the possible sign(s) of hyperkalaemia due to acidosis:
++ Muscle weakness | Slide 6.
++ Palpitations | Slide 6.
+- Increased hearing | Not on the list.
++ Arrhythmia | Danger for the heart.
+E: Acidosis pushes K⁺ out of the cells.
+S: 5, 6
+H: Which tissues are excitable and suffer when potassium changes?
+V: pr30
+
+Q: The minimal pH of urine is about:
+- 2.0 | Gastric fluid.
++ 4.5 | Slide 24.
+- 7.0 | Neutral.
+- 7.4 | Blood.
+E: Urine pH is never below 4.5: buffers are needed.
+S: 24
+H: More acid than blood, but far from the stomach.
+V: pr28
+
+Q: Indicate the slowest defence against a change of blood pH:
+- Bicarbonate buffer | Immediate.
+- Haemoglobin | Immediate.
+- Ventilation | Minutes.
++ Kidneys | Hours to days.
+E: Buffers, then lungs, then kidneys: slow but the only exit for the other acids.
+S: 7, 15
+H: Slow, but nobody else can eliminate the non-volatile acids.
+V: pr24
+
+Q: Indicate the correct answer(s) regarding carbonic anhydrase in the tubular cell:
++ It uses CO₂ and H₂O | Slide 25.
+- It uses glucose and O₂ | No.
++ It gives H⁺ and HCO₃⁻ | H⁺ to the urine, HCO₃⁻ to the blood.
+- It gives urea and NH₃ | No.
+E: CO₂ + H₂O gives H⁺ + HCO₃⁻.
+S: 18, 25
+H: "Anhydrase": it works with water.
+V: pr43
+
+# CH RX
+Q: Indicate the risk factor(s) of kidney stones:
++ Dehydration | Concentrated urine.
++ Repeated infections | On the list.
+- High intake of water | It protects.
++ Hypercalcaemia | Calcium stones.
+E: Dehydration, hypercalcaemia, uric acid, infections.
+H: What makes the urine too concentrated, or too rich in crystals?
+V: pr33
+
+Q: Indicate the ONLY cause that does NOT lead to haematuria:
+- Cancer of the bladder | Bleeding.
+- Kidney stones | Bleeding.
++ Diabetes insipidus | A lot of diluted urine, no blood.
+- Prostate cancer | Bleeding.
+E: Blood comes from a wound in the urinary tract.
+H: One of them is only a lack of a hormone.
+V: pr29

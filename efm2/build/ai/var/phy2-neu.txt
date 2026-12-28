@@ -1,0 +1,538 @@
+// Variants of the real questions of Pr M. Covasa, Neurophysiology (28 Dec 2026). V: = the real question that is copied
+// (final of 2025, class quizzes): a direct question, ONE right option, short options of the same family.
+STYLE Pr Covasa
+
+# CH N1a
+Q: Which neurotransmitter is released by most postganglionic sympathetic neurons?
+- Acetylcholine | Only for the sweat glands.
++ Norepinephrine | Most target organs.
+- Serotonin | Not in this system.
+- GABA | Central nervous system.
+E: Preganglionic: always ACh. Postganglionic sympathetic: norepinephrine.
+S: 36, 39
+H: Fight or flight: which molecule acts on the heart?
+V: pc01
+
+Q: Which structure contains the cell bodies of the sensory neurons of the spinal nerves?
+- Ventral root | Motor axons.
+- Ventral horn | Motor neurons.
++ Dorsal root ganglion | Slide 30.
+- Sympathetic chain | Autonomic neurons.
+E: Dorsal: sensory. Ventral: motor.
+H: Sensory information enters at the back.
+V: pc06
+
+Q: Which substance is released into the blood by the adrenal medulla?
+- Acetylcholine | It is released on the medulla, not by it.
+- Cortisol | Adrenal cortex.
+- Dopamine | Renal vessels.
++ Epinephrine | Epinephrine and norepinephrine, 4 to 1.
+E: The medulla receives preganglionic fibres and releases epinephrine.
+S: 40
+H: Another name for this hormone is made of the words "above the kidney".
+V: pc28
+
+Q: Which division of the nervous system controls the skeletal muscles?
+- Sympathetic | Smooth muscle, heart, glands.
+- Parasympathetic | Rest and digest.
++ Somatic | Voluntary.
+- Enteric | Digestive tract.
+E: Somatic: voluntary. Autonomic: involuntary.
+S: 13, 14
+H: Which part obeys your will?
+V: pc28
+
+# CH N1b
+Q: Which ascending pathway carries pain and temperature?
+- Posterior columns | Fine touch, vibration.
++ Spinothalamic tract | It crosses in the cord.
+- Corticospinal tract | Descending, motor.
+- Rubrospinal tract | Descending, motor.
+E: Posterior columns: fine touch. Spinothalamic: pain and temperature.
+H: Two tracts go up. Which one crosses in the cord?
+V: pc19
+
+Q: Which part of the brain coordinates ongoing movements?
+- Basal ganglia | They gate the start.
+- Thalamus | Relay.
+- Occipital lobe | Vision.
++ Cerebellum | Slide 19.
+E: Cortex plans, basal ganglia gate, cerebellum coordinates.
+S: 19
+H: The "little brain" at the back.
+V: pc06
+
+Q: Which tract controls the voluntary movements?
++ Corticospinal tract | Pyramidal.
+- Vestibulospinal tract | Extensors, posture.
+- Reticulospinal tract | General tone.
+- Tectospinal tract | Neck muscles.
+E: Pyramidal: voluntary. Extrapyramidal: posture and tone.
+S: 24
+H: Its name says where it starts and where it ends.
+V: pc18
+
+Q: A dermatome is:
+- the muscle controlled by one motor neuron | Motor unit.
+- the group of motor neurons of one muscle | Motor pool.
++ the area of skin supplied by one spinal nerve | Slide 48.
+- the layer of the skin which contains the receptors | Dermis.
+E: Derma: skin. One dorsal root, one band of skin.
+S: 48
+H: The first part of the word means skin.
+V: pc09
+
+# CH N2a
+Q: Which of the following is true about axons?
+- They contain Nissl granules | Absent in the axon.
+- There are several per neuron | Only one.
+- They carry impulses to the cell body | Away from it.
++ They begin at the axon hillock | Slide 25.
+E: One axon per neuron, no Nissl, away from the soma.
+S: 10, 22
+H: Compare the axon with the dendrites, point by point.
+V: pc02
+
+Q: Which type of channel opens when a neurotransmitter binds to it?
+- Voltage-gated | Membrane potential.
+- Mechanically gated | Stretch.
++ Ligand-gated | Slide 34.
+- Leak channel | Always open.
+E: Ligand: a molecule that binds.
+S: 34
+H: The key is a chemical molecule.
+V: pc05
+
+Q: Which ion is mainly responsible for the resting membrane potential?
+- Na⁺ | Few channels open at rest.
++ K⁺ | It leaks out of the cell.
+- Ca²⁺ | Release of transmitters.
+- Mg²⁺ | Not on the slides.
+E: K⁺ leaks out through open channels: the inside is negative.
+S: 48, 50
+H: Which ion is abundant inside and can leave at rest?
+V: pc15
+
+Q: Which cells form the myelin sheath in the peripheral nervous system?
+- Astrocytes | Support, CNS.
+- Oligodendrocytes | Myelin of the CNS.
+- Microglia | Defence.
++ Schwann cells | One cell for one segment.
+E: Schwann: PNS. Oligodendrocytes: CNS.
+S: 5
+H: Two cells make myelin: one in the centre, one in the periphery.
+V: pc03
+
+# CH N2b
+Q: The falling phase of the action potential is due to:
+- inflow of Na⁺ | Rising phase.
++ outflow of K⁺ | Repolarisation.
+- inflow of Ca²⁺ | Nerve terminal.
+- outflow of Cl⁻ | No role here.
+E: Na⁺ in: up. K⁺ out: down.
+S: 68, 72
+H: To become negative again, a positive ion must leave.
+V: pc07
+
+Q: During the absolute refractory period:
+- a stronger stimulus fires a new AP | Relative period.
+- the K⁺ leak channels are closed | Always open.
+- the Na⁺ channels are closed but able to open | At rest.
++ the Na⁺ channels are inactivated | No new AP.
+E: Inactivated channels can't open: no AP at all.
+S: 72
+H: The word "absolute" tells you that no stimulus is strong enough.
+V: pc08
+
+Q: Which fibre conducts action potentials the fastest?
++ Large and myelinated | Low resistance and saltatory conduction.
+- Large and unmyelinated | No jump.
+- Small and myelinated | More resistance.
+- Small and unmyelinated | The slowest.
+E: Diameter and myelin both increase the speed.
+S: 83
+H: Two features increase the speed. Take both.
+V: pc12
+
+Q: A stronger stimulus is coded by:
+- a larger amplitude of the APs | All-or-none.
+- a faster conduction of the APs | Not related.
++ a higher frequency of APs | Slide 78.
+- a longer duration of each AP | Constant.
+E: All APs have the same size. Only their frequency changes.
+S: 78
+H: All the APs of a neuron look the same. What can still change?
+V: pc10
+
+# CH N3a
+Q: Which channels open first when the action potential reaches the axon terminal?
+- Ligand-gated Na⁺ channels | Postsynaptic.
+- Mechanically gated channels | Receptors.
++ Voltage-gated Ca²⁺ channels | Slide 12.
+- Ligand-gated Cl⁻ channels | IPSP.
+E: AP, Ca²⁺ entry, release of the transmitter.
+S: 12
+H: Which ion makes the vesicles fuse?
+V: pc14
+
+Q: An inhibitory postsynaptic potential (IPSP) is due to:
+- inflow of Na⁺ | EPSP.
++ inflow of Cl⁻ | Hyperpolarisation.
+- inflow of Ca²⁺ | Release of transmitter.
+- closure of all the channels | No current.
+E: Negative ions enter: the cell moves away from the threshold.
+S: 18
+H: To go down, a negative ion can enter.
+V: pc07
+
+Q: Spatial summation at synapses involves:
+- rapid signals from one neuron | Temporal.
+- one single large EPSP | An EPSP is always small.
+- only inhibitory inputs | Both types.
++ inputs from several neurons | At the same time.
+E: Time: one neuron, many signals. Space: many neurons, one moment.
+S: 24, 26
+H: Think of the word "space".
+V: pc16
+
+Q: SSRI antidepressants increase serotonin in the synaptic cleft because they:
+- stimulate its synthesis | No.
+- destroy its receptors | No.
++ block its reuptake | Slide 38.
+- open the Ca²⁺ channels | No.
+E: No reuptake: serotonin stays longer in the cleft.
+S: 38
+H: The R in SSRI.
+V: pc17
+
+# CH N3b
+Q: Which receptor detects tissue damage?
+- Photoreceptor | Light.
+- Osmoreceptor | Concentration.
++ Nociceptor | Pain.
+- Thermoreceptor | Heat and cold.
+E: Noci: harm.
+S: 53
+H: The first part of the word means "to hurt".
+V: pc18
+
+Q: A receptor that stops firing during a constant stimulus is called:
+- tonic | It goes on firing.
++ phasic | It answers when the stimulus starts and stops.
+- myelinated | Not a type of receptor.
+- refractory | Period of the AP.
+E: Tonic: steady. Phasic: at on and off.
+S: 62
+H: You no longer feel your watch on your wrist.
+V: pc21
+
+Q: Where is the trigger zone of a sensory neuron?
+- On the axon hillock | Other neurons.
+- In the synaptic knob | Output zone.
+- In the nucleus | No.
++ On the dendrite | Slide 50.
+E: The AP starts close to the receptor.
+S: 50
+H: The signal starts at the periphery, not near the soma.
+V: pc06
+
+Q: What is sensory transduction?
+- The transport of the AP along the axon | Conduction.
+- The perception of the stimulus in the cortex | Perception.
++ The conversion of a stimulus into a signal | An electrical signal.
+- The release of a hormone into the blood | Endocrine.
+E: Light, heat or sound become electrical energy.
+S: 49
+H: Trans means change of form.
+V: pc09
+
+Q: In the withdrawal reflex, the effector is:
+- the sensory neuron | Afferent.
+- the interneuron | Integration in the cord.
+- the skin receptor | Start of the arc.
++ the biceps brachii | It removes the hand.
+E: Receptor, sensory neuron, interneuron, motor neuron, muscle.
+S: 86
+H: What moves your hand away from the fire?
+V: pc04
+
+# CH N4
+Q: Which receptor senses cold and menthol?
+- TRPV1 | Heat, capsaicin.
++ TRPM8 | Cold.
+- P2X | ATP.
+- ASIC | Acid.
+E: V for hot (vanilloid), M for menthol.
+H: The letter helps: M.
+V: pc18
+
+Q: Which fibre mediates slow pain?
+- Aα | Motor, proprioception.
+- Aβ | Touch.
+- Aδ | Fast pain.
++ C | Unmyelinated.
+E: Aδ: fast, sharp. C: slow, burning.
+S: 21, 22
+H: Slow means small and without myelin.
+V: pc19
+
+Q: Pain in response to an innocuous stimulus is called:
+- hyperalgesia | Too much pain for a painful stimulus.
+- nociception | Unconscious signal.
++ allodynia | Light touch on sunburn.
+- analgesia | No pain.
+E: Allodynia: harmless stimulus. Hyperalgesia: painful stimulus.
+H: A T-shirt on a sunburn.
+V: pc21
+
+Q: Which neurotransmitter is released by C fibres together with glutamate?
+- Acetylcholine | Autonomic ganglia, muscles.
+- Dopamine | Not here.
++ Substance P | Slow pain.
+- Glycine | Inhibitory.
+E: Aδ: glutamate. C: glutamate + substance P.
+S: 21, 22
+H: Its letter is the first one of "pain".
+V: pc01
+
+# CH N5
+Q: Which cells of the retina send action potentials to the brain?
+- Rods | No AP.
+- Cones | No AP.
+- Bipolar cells | Graded potentials.
++ Ganglion cells | Their axons form the optic nerve.
+E: Photoreceptor, bipolar, ganglion cell, optic nerve.
+S: 27, 32
+H: The last cell of the retina.
+V: pc19
+
+Q: Light makes the photoreceptor:
+- depolarise | In the dark it is depolarised.
++ hyperpolarise | The Na⁺ channels close.
+- fire action potentials | Ganglion cells.
+- release more glutamate | Less.
+E: Light closes channels: less current, less glutamate.
+S: 32
+H: This cell is active in the dark.
+V: pc08
+
+Q: Which lens corrects myopia?
+- Convex | Hyperopia.
+- Cylindrical | Astigmatism.
++ Concave | It moves the image back to the retina.
+- None | It can be corrected.
+E: Myopia: image in front of the retina, concave lens.
+S: 18, 19
+H: The eye converges too much. Which lens diverges?
+V: pc22
+
+Q: Which part of the eye has most of the focusing power?
++ Cornea | Fixed power.
+- Lens | Adjustable power.
+- Iris | Light entry.
+- Retina | Detection.
+E: Cornea: most of the power. Lens: fine adjustment.
+S: 5, 7
+H: It is the first surface that the light meets.
+V: pc22
+
+Q: Which photoreceptors work best in dim light?
+- Cones | Colours, bright light.
+- Bipolar cells | Not photoreceptors.
+- Amacrine cells | Not photoreceptors.
++ Rods | Night vision.
+E: Rods: night. Cones: colour.
+H: At night all cats are grey.
+V: pc18
+
+Q: When we look at a far object, which match is correct?
+- Ciliary muscle contracts, lens thicker | Near vision.
+- Ciliary muscle contracts, lens thinner | Impossible.
+- Ciliary muscle relaxes, lens thicker | Impossible.
++ Ciliary muscle relaxes, lens thinner | Zonules are tight.
+E: Near: contraction, thick lens. Far: relaxation, thin lens.
+H: Looking far away is a rest for the eye.
+V: pc22
+
+# CH N6
+Q: Which hair cells send about 95 % of the auditory signal to the brain?
+- Outer hair cells | They amplify.
++ Inner hair cells | Slide 10.
+- Supporting cells | No signal.
+- Cells of the saccule | Balance.
+E: Inner: signal. Outer: amplifier.
+S: 10
+H: One row does the listening, three rows do the amplification.
+V: pc19
+
+Q: Which fluid fills the scala media?
+- Perilymph | Scala vestibuli and tympani.
+- Aqueous humour | Eye.
+- Cerebrospinal fluid | Brain.
++ Endolymph | Rich in K⁺.
+E: The endolymph is the battery of the hair cells.
+S: 7, 8
+H: It is the fluid that is rich in K⁺.
+V: pc23
+
+Q: High-frequency sounds are detected:
++ at the base of the cochlea | Stiff membrane.
+- at the apex of the cochlea | Low frequencies.
+- in the semicircular canals | Rotation.
+- in the middle ear | Amplification.
+E: Base: high. Apex: low.
+S: 12
+H: A short tight string gives a high note.
+V: pc24
+
+Q: What is the role of the ossicles of the middle ear?
+- They detect the frequency of sound | Cochlea.
++ They amplify the vibration | About 20 times.
+- They produce the endolymph | Inner ear.
+- They detect the position of the head | Maculae.
+E: Lever and area ratio: the sound can enter a fluid.
+H: Air is light and fluid is heavy: what must be added between the two?
+V: pc06
+
+Q: The auditory signal reaches the brainstem through:
+- the optic nerve | Vision.
+- the facial nerve | CN VII.
+- the trigeminal nerve | CN V.
++ the cochlear nerve | CN VIII.
+E: Hair cells, spiral ganglion, CN VIII, cochlear nuclei.
+S: 13
+H: The nerve has the name of the organ.
+V: pc24
+
+# CH N7
+Q: Which structure detects angular acceleration of the head?
+- Maculae of the utricle | Linear, horizontal.
+- Saccule | Linear, vertical.
++ Semicircular canals | Rotation.
+- Cochlea | Hearing.
+E: Canals: rotation. Utricle and saccule: gravity.
+S: 8
+H: Which one is shaped like a circle?
+V: pc18
+
+Q: The otoconia are found in the:
+- cochlea | Hearing.
++ utricle and saccule | On the maculae.
+- semicircular canals | Cupula.
+- tympanic membrane | Outer and middle ear.
+E: Heavy crystals which gravity drags.
+S: 16
+H: Heavy stones are useful to feel gravity.
+V: pc03
+
+Q: Which system is NOT used by the brain to keep balance?
+- Vision | Used.
+- Proprioception | Used.
+- Vestibular system | Used.
++ Olfaction | Smell.
+E: Three sources: inner ear, eyes, muscles and joints.
+S: 4
+H: Close your eyes on one foot: what helps you?
+V: pc24
+
+Q: What happens to the cupula when the rotation becomes steady?
+- It bends more and more | No.
+- It breaks | No.
++ It returns to rest | Slide 13.
+- It moves into the utricle | No.
+E: The endolymph moves with the wall: nothing bends any more.
+S: 13
+H: The canals feel a change of speed, not the speed.
+V: pc08
+
+Q: The hair cells of the utricle and saccule detect:
+- sound waves | Cochlea.
+- rotation of the head | Canals.
++ linear acceleration | And gravity.
+- pressure of the blood | Baroreceptors.
+E: Maculae: position and straight movements.
+S: 8
+H: Think of a lift that starts.
+V: pc18
+
+# CH N8
+Q: Which taste is detected through an ion channel?
+- Sweet | GPCR.
+- Bitter | GPCR.
+- Umami | GPCR.
++ Salty | Na⁺ channel.
+E: Salty and sour: ion channels. Sweet, bitter, umami: GPCR.
+S: 10, 11
+H: Table salt is made of ions.
+V: pc26
+
+Q: Which second messenger is used in olfactory transduction?
+- IP₃ | Taste.
+- cGMP | Vision.
++ cAMP | Golf, adenylate cyclase.
+- DAG | Not here.
+E: Odorant, GPCR, Golf, adenylate cyclase, cAMP, channel.
+S: 20
+H: Adenylate cyclase makes it.
+V: pc27
+
+Q: The first central relay of smell is the:
+- thalamus | Smell reaches the cortex without it first.
++ olfactory bulb | Slide 2.
+- olfactory epithelium | Receptor level.
+- hypothalamus | Later.
+E: Epithelium, bulb, tract, olfactory cortex.
+S: 2
+H: It lies just above the nose.
+V: pc24
+
+Q: Which taste is typical of poisons such as quinine?
+- Sweet | Sugars.
+- Umami | Glutamate.
+- Salty | Sodium.
++ Bitter | We refuse it from birth.
+E: Bitter: poison, spit it out.
+S: 6, 7
+H: Newborns already make a face.
+V: pc18
+
+Q: Umami is the taste of:
+- sodium chloride | Salty.
++ glutamate | Protein.
+- quinine | Bitter.
+- hydrochloric acid | Sour.
+E: Umami: savoury, protein, MSG.
+S: 6
+H: The G in MSG.
+V: pc26
+
+# CH N9
+Q: Which hormone is released by the adrenal cortex during stress?
+- Epinephrine | Medulla.
+- ACTH | Anterior pituitary.
+- CRH | Hypothalamus.
++ Cortisol | End of the HPA axis.
+E: CRH, ACTH, cortisol.
+S: 8, 9
+H: Cortex and this hormone start with the same letters.
+V: pc29
+
+Q: Which of the following is INCREASED during the acute stress response?
+- Digestion | Decreased.
++ Cardiac output | More blood for the muscles.
+- Blood flow to the GI tract | Decreased.
+- Salivary secretion | Decreased.
+E: Heart, glucose and alertness go up, digestion goes down.
+S: 5, 16
+H: You must run away: what do you need?
+V: pc30
+
+Q: Cortisol switches off its own axis by:
+- positive feedback on the pituitary | Negative.
+- stimulation of the adrenal medulla | No.
++ negative feedback on CRH and ACTH | Slide 10.
+- destruction of the hypothalamus | No.
+E: More cortisol, less CRH and ACTH.
+S: 10
+H: A heater stops when the room is warm.
+V: pc13
