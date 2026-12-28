@@ -51,5 +51,11 @@ window.EFM2MOCK = (() => {
     $('#app').innerHTML = `<div class="mo"><header class="phead"><h1>Mock exams</h1><p>The papers the faculty sends on Evalbox before the finals, with their correction. They are added as they come.</p></header>
       <ul class="mo-i">${X.MODS.filter(mm => X.DATA[mm.id]).map(mm => `<li style="--mc:${X.tc(mm.color)}"><a href="#/mock/${mm.id}"><b>${X.esc(mm.title)}</b><span>${count(mm.id) ? `${count(mm.id)} paper${count(mm.id) > 1 ? 's' : ''}, ${of(mm.id).reduce((t, p) => t + p.q.length, 0)} questions` : 'Not sent yet'}</span></a></li>`).join('')}</ul></div>`;
   }
-  return { init(x) { X = x; }, view, count, who, _t: { PAPERS, full } };
+  // the card at the top of the home page (SAM, 28 Dec 2026): the last paper sent, until its exam is over. Of two sent the same day, the exam that comes first
+  function homeCard() {
+    const l = X.MODS.filter(mm => X.DATA[mm.id] && X.daysLeft(mm.date) >= 0).flatMap(mm => of(mm.id).map(p => ({ mm, p }))); if (!l.length) return '';
+    const { mm, p } = l.reduce((a, x) => x.p.day > a.p.day || (x.p.day === a.p.day && x.mm === a.mm) ? x : a), t = took(p), best = t.length ? t.reduce((a, e) => e.p / e.n > a.p / a.n ? e : a) : null;
+    return `<div class="mo-h"><a class="mo-hc" href="#/mock/${mm.id}">${X.ic('mock')}<span><b>${name(mm.id, p)}, ${X.esc(mm.title)}</b><small>${best ? `Your best mark: ${X.fp(best.p)} / ${best.n}` : `${p.q.length} questions<i> sent on Evalbox</i>, official correction`}</small></span><span class="btn go">${best ? 'Open' : 'Take it'}</span></a>${l.length > 1 ? `<a class="mo-ha" href="#/mock">See the ${l.length} mock exams</a>` : ''}</div>`;
+  }
+  return { init(x) { X = x; }, view, count, who, homeCard, _t: { PAPERS, full } };
 })();
