@@ -17,4 +17,16 @@
 .mo-i span{color:var(--muted);font-size:14.5px}
 .mo-i a:focus-visible,.mo summary:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
 @media (hover:hover){.mo-i a:hover{border-color:var(--ink)}}
-@media (max-width:560px){.mo-p{padding:13px}.mo-go .btn{flex:1 1 100%}.mo-l li{grid-template-columns:21px 34px minmax(0,1fr)}}
+/* on the home page: the last paper sent, right under the greeting */
+.hm .mo-h{border:2px solid var(--pri);background:var(--tint)}
+@media (min-width:761px){.hm .hm-now:has(>.mo-h){display:flex;flex-wrap:wrap}.hm .hm-now:has(>.mo-h)>*{flex:1 1 340px}.hm .hm-now:has(>.mo-h)>.mo-h,.hm .hm-now:has(>.mo-h)>.hm-next:not(.new):not(.all){flex-basis:100%}}
+@media (min-width:761px) and (max-width:1100px),(min-width:761px) and (max-height:780px){.hm .hm-now:has(>.mo-h)>.mo-h{flex-basis:340px}}
+.hm .mo-hc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:13px;align-items:center;padding:13px;color:var(--ink)}
+.mo-hc>.ic{box-sizing:border-box;width:44px;height:44px;padding:8px;border-radius:var(--r2);background:var(--pri);color:var(--card)}
+.mo-hc>span:nth-child(2){display:grid;gap:2px}
+.mo-hc b{font-size:18px;font-weight:650;line-height:1.25}
+.mo-hc small{font-size:14.5px;line-height:1.35}.mo-hc i{font-style:normal}
+.hm .mo-ha{display:flex;align-items:center;min-height:44px;padding:0 13px;border-top:1px solid var(--qline);font-weight:600;color:var(--pri-d)}
+.mo-h a:focus-visible{outline:3px solid var(--pri);outline-offset:2px;border-radius:var(--r2)}
+@media (hover:hover){.mo-hc:hover b,.mo-ha:hover{text-decoration:underline;text-underline-offset:3px}}
+@media (max-width:560px){.hm .mo-hc{grid-template-columns:minmax(0,1fr) auto}.mo-hc>.ic,.mo-hc i{display:none}.mo-hc b{font-size:16px}.mo-hc small{font-size:14px}.mo-p{padding:13px}.mo-go .btn{flex:1 1 100%}.mo-l li{grid-template-columns:21px 34px minmax(0,1fr)}}

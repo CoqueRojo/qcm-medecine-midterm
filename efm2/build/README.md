@@ -136,6 +136,7 @@ SAM gets mock exams on Evalbox before the finals and pastes them. `#/mock[/<modu
 - A new paper: its questions in `build/mock26.py` (`python3 build/mock26.py` from `efm2/` writes its line in `data/mid25.js`), a hint for each in `build/why/`, then one entry in `PAPERS` (`mocks.js`). A question already on the site is not written twice: the paper points to it and its `src` gets one more line.
 - No key is given with these papers: the answers come from the slides, SAM enters them on Evalbox, and `got` keeps the mark. The questions where the mistake may be stay in `doubt` (and `ks: "warn"`) and show "To confirm" until it is found.
 - In the sources the paper is called "Evalbox Dec 2026": the site leaves out of the final papers what is called "mock" (students' banks).
+- The home page shows the last paper sent, right under the greeting, until the day of its exam (`homeCard()`); nothing to do for a new paper but its `day`.
 - The mark is kept in `S.ex[].mk`. Test: `build/tests/mocks.js`.
 
 ## Pictures of the summaries (27 Dec 2026)

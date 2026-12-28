@@ -17,7 +17,8 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
 const news = p => p.$$eval('.tl-row a', l => l.filter(a => a.querySelector('.tl-n')).map(a => a.getAttribute('href')));
 (async () => {
   const b = await chromium.launch(), T = '2026-12-25T10:00:00+01:00';
-  for (const [tag, opt, bottom] of [['computer', { viewport: { width: 1280, height: 800 } }, 800], ['small computer', { viewport: { width: 1024, height: 768 } }, 768], ['iPad', { viewport: { width: 820, height: 1180 } }, 1180], ['phone', devices['iPhone 13'], 600], ['small phone', { ...devices['iPhone 13'], viewport: { width: 320, height: 568 } }, 0]]) {
+  // on a phone the mock exam comes before the tools (SAM, 28 Dec 2026): the row starts on the first screen
+  for (const [tag, opt, bottom] of [['computer', { viewport: { width: 1280, height: 800 } }, 800], ['small computer', { viewport: { width: 1024, height: 768 } }, 768], ['iPad', { viewport: { width: 820, height: 1180 } }, 1180], ['phone', devices['iPhone 13'], 690], ['small phone', { ...devices['iPhone 13'], viewport: { width: 320, height: 568 } }, 0]]) {
     const p = await open(b, opt, T);
     const d = await p.evaluate(() => ({ n: document.querySelectorAll('.tl-row a').length, y: Math.max(...[...document.querySelectorAll('.tl-row a')].map(a => a.getBoundingClientRect().bottom)), cut: [...document.querySelectorAll('.tl-row b')].filter(x => x.scrollWidth > x.clientWidth + 1).map(x => x.textContent) }));
     ok(d.n === 10 && (!bottom || d.y <= bottom), `${tag}: the row of ten tools is on the first screen`, JSON.stringify(d));
