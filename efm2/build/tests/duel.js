@@ -35,11 +35,11 @@ async function run(p, good, skip) {
   await p.click('#evgo');
   const n = (await sess(p)).ids.length;
   for (let k = 0; k < n; k++) {
-    if (k === skip) { await p.click('[data-skip]'); continue; }
-    const s = await sess(p), id = s.ids[s.i], ds = await p.evaluate(([id, pm, ok]) => { const q = EFM2._t.q(id); return ok ? q.a.map(x => pm.indexOf(x)) : [pm.findIndex(x => !q.a.includes(x))]; }, [id, s.perm[id], good(k)]);
-    for (const d of ds) await p.click(`.opt[data-o="${d}"]`);
-    await p.click('[data-val]');
+    if (k === skip) continue;
+    const s = await sess(p), id = s.ids[k], ds = await p.evaluate(([id, pm, ok]) => { const q = EFM2._t.q(id); return ok ? q.a.map(x => pm.indexOf(x)) : [pm.findIndex(x => !q.a.includes(x))]; }, [id, s.perm[id], good(k)]);
+    for (const d of ds) await p.click(`#evq${k} .opt[data-o="${d}"]`);
   }
+  await p.click('[data-submit]'); if (skip != null) await p.waitForTimeout(100); await p.click('[data-submit]');
   await p.waitForSelector('#du-res');
 }
 const copied = async p => { await p.click('[data-duc]'); await p.waitForTimeout(150); const t = await p.evaluate(() => navigator.clipboard.readText()); return { text: t, url: (/https?:\S+$/.exec(t) || [])[0] }; };

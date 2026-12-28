@@ -90,19 +90,16 @@ for (const mid of Object.keys(PARTS)) {
     await p.click('[data-fx="1"]'); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(400);
     let s = await sess(p); const first = s.ids;
     ok(first.join() === SETS.anat3[0].ids.join(), `${tag} exam 1 is always the same paper`);
-    const lab = {};
-    for (let i = 0; i < 50; i++) {
-      if ([0, 24, 25, 34, 35, 42, 43, 49].includes(i)) lab[i] = await p.$eval('.fxpt', x => x.textContent);
+    // all the questions are in one list, with the name of each part over its first question
+    const lab = await p.$$eval('.evl-p', l => l.map(x => [+x.nextElementSibling.dataset.k, x.textContent]));
+    ok([[0, 1, 'Neuro'], [25, 2, 'ENT'], [35, 3, 'Maxillo'], [43, 4, 'Anatomy of the eye']].every(([i, k, n], j) => lab[j] && lab[j][0] === i && lab[j][1].includes(`Part ${k} of 4 · ${n}`)) && lab.length === 4, `${tag} the list names the parts ${JSON.stringify(lab)}`);
+    // the first 28 are answered right, the others stay blank
+    for (let i = 0; i < 28; i++) {
+      const id = s.ids[i], a = await p.evaluate(x => EFM2._t.q(x).a, id);
+      for (const o of a) await p.click(`#evq${i} .opt[data-o="${s.perm[id].indexOf(o)}"]`);
       if (i === 25) await p.screenshot({ path: `${OUT}/finals-${tag}-question.png` });
-      // the first 28 are answered right, the others are skipped
-      if (i < 28) {
-        const cur = await sess(p), id = cur.ids[cur.i], a = await p.evaluate(x => EFM2._t.q(x).a, id);
-        for (const o of a) await p.click(`.opt[data-o="${cur.perm[id].indexOf(o)}"]`);
-        await p.click('[data-val]');
-      } else await p.click('[data-skip]');
-      await p.waitForTimeout(60);
     }
-    ok([[0, 1, 'Neuro'], [24, 1, 'Neuro'], [25, 2, 'ENT'], [34, 2, 'ENT'], [35, 3, 'Maxillo'], [42, 3, 'Maxillo'], [43, 4, 'Anatomy of the eye'], [49, 4, 'Anatomy of the eye']].every(([i, k, n]) => lab[i].includes(`Part ${k} of 4 · ${n}`)), `${tag} each question names its part ${JSON.stringify(lab)}`);
+    await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]');
     await p.waitForTimeout(500);
     let r = await p.evaluate(() => ({ rows: [...document.querySelectorAll('.fxr li b')].map(x => x.textContent), weak: document.querySelectorAll('.fxw li').length }));
     ok(r.rows.join('|') === '25 / 25|3 / 10|0 / 8|0 / 7' && r.weak > 0, `${tag} result part by part: ${r.rows.join(' · ')}, ${r.weak} chapters to work on`);
@@ -121,7 +118,7 @@ for (const mid of Object.keys(PARTS)) {
       ok(/Not taken yet/.test(r.one) && /best 28 \/ 50 on the paper before the update/.test(r.one) && r.next === '1', `${tag} a mark of the old version: ${r.one}`);
     }
 
-    /* ---------- 4. new exams, one part, free order ---------- */
+    /* ---------- 4. new exams, one part, one by one ---------- */
     const start = async k => { await go('#/final/anat3'); await p.click(`[data-fx="${k}"]`); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(300); return (await sess(p)).ids; };
     const n1 = await start('new'), n2 = await start('new'), same = (a, c) => a.filter(x => c.includes(x)).length;
     ok(n1.length === 50 && same(n1, first) <= 5, `${tag} new exam: ${same(n1, first)} question(s) of the exam just taken`);
@@ -134,7 +131,7 @@ for (const mid of Object.keys(PARTS)) {
     ok(await p.$('a.resume'), `${tag} an exam not finished can be continued`);
     await p.click('.fxopt label:nth-of-type(2)'); await p.waitForTimeout(200); await p.click('[data-fx="2"]'); await p.waitForTimeout(400);
     s = await sess(p);
-    ok(!s.ev && s.ids.length === 50 && await p.$('[data-next]'), `${tag} free order: the classic exam`);
+    ok(!s.ev && s.ids.length === 50 && await p.$('[data-next]'), `${tag} one by one: the classic exam`);
     ok(!errs.length, `${tag} no script error ${errs.slice(0, 3)}`);
     await ctx.close();
   }

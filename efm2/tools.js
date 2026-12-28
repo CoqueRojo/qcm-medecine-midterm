@@ -61,6 +61,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-28', '#/final', 'Exams like the real Evalbox: all the questions are now in one long list, with one clock. You can change any answer until you submit. Final exams, mock exams, timed exams and duels'],
     ['2026-12-28', '#/traps/bioc', 'Insulin: "it is a hypoglycemic hormone" is false because it is THE ONLY one. The question of the Final 2025-26 now explains this trap'],
     ['2026-12-28', '#/final', 'Final exams checked again: only the chapters of the exam, in the 24 papers and in every new one. The questions of former professors no longer come in them'],
     ['2026-12-28', '#/final/bioc', 'Clinical Biochemistry: 64 questions come back from one paper to another in other words. The correction now shows the other versions, and the 4 final exams never ask the same one twice'],

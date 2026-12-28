@@ -146,7 +146,7 @@ T.over = async b => {
 // one tap does not throw away an exam still running
 T.running = async b => {
   const p = await site(b, { at: '#/final/anat3' }); await p.click('[data-fx="1"]'); await wait(p, 400); await p.click('#evgo'); await wait(p, 200);
-  await p.click('.opt >> nth=0'); await p.click('[data-val]'); await wait(p, 200); const t = (await sess(p)).title;
+  await p.click('.opt >> nth=0'); await wait(p, 200); const t = (await sess(p)).title;
   await go(p, '#/s3/bioc/bc/exam/C1', 700); await p.click('[data-go="practice"]'); await wait(p, 300);
   check('exam running: another QCM asks first', (await sess(p)).title === t && /middle of an exam/.test(await p.textContent('#toast')));
   await p.click('[data-go="practice"]'); await wait(p, 300); check('second tap: the new QCM starts', (await sess(p)).title !== t);
