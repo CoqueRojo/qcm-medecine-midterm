@@ -62,11 +62,11 @@
     return l.map(p => [p.id, ...x.slice(1).map(v => v == null ? v : v * p.n / tot)]);
   });
   const N = 50, MIN = 60;
-  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
+  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat) && !q.nc;   // nc: nobody knows who wrote it (three neuro tests)
 
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so
-  const usable = q => (isProf(q) || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
+  const usable = q => (isProf(q) || q.nc || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
   // how likely a question is to come back: asked in several papers, a real exam, a recent one, an official key
   function likely(q) {
     if (q.cat === 'cas') return 1;

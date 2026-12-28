@@ -8,7 +8,7 @@ const EFM2 = (() => {
     { id: 'bioc', title: 'Clinical Biochemistry', short: 'Biochemistry', date: '2027-01-15T11:00:00+01:00', subs: 'Pre-analytical · Hormones · Organs · Minerals and electrolytes', color: '#7b2d8e' },
     { id: 'hist', title: 'History and Art of Medicine', short: 'History & Art', date: '2027-01-18T11:00:00+01:00', subs: 'History of Medicine · Art & Medicine', color: '#7d5a1a' },
   ];
-  const CAT = { exam: 'Real exams', class: 'Prof class tests & quizzes', bank: "Prof's training bank", set: 'Shared question sets', other: 'Mock exams & student banks', gen: 'AI questions in the prof\'s style', cas: 'Clinical cases', td: 'TD (tutorials)' };
+  const CAT = { exam: 'Real exams', class: 'Class quizzes & practice tests', bank: "Prof's training bank", set: "The prof's question set", other: 'Mock exams & student banks', gen: 'AI questions in the prof\'s style', cas: 'Clinical cases', td: 'TD (tutorials)' };
   const KS = { off: ['off', 'Official key'], sl: ['sl', 'No official key · answer checked on the slides'], warn: ['warn', '⚠ Uncertain · check with the prof'], gen: ['gen', 'Written by AI · answer checked on the slides'], td: ['off', 'Answer from the TD correction'] };
   // the two kinds of questions written from the course, apart from the prof questions
   const PK = { gen: { path: 'practice', t: 'AI questions', long: "AI questions in the prof's style" }, cas: { path: 'cases', t: 'Clinical cases', long: 'Clinical cases' }, td: { path: 'td', t: 'TD cases', long: 'TD · clinical cases' } };
@@ -1320,8 +1320,8 @@ const EFM2 = (() => {
     const foc = fp0 && Object.assign({ t: fp0.t, n: fp0.n, k: Math.round(F0.ch.reduce((t, c) => t + fp0.ch[c], 0) * fp0.n / Object.values(fp0.ch).reduce((a, b) => a + b, 0)) }, F0);
     const sets = FIN.SETS[mid] || [], next = sets.findIndex((s, i) => !finDone(mid, String(i + 1)).length);
     h += `<h2 class="sec">The exams</h2>${(sets[0] || {}).at ? `<p class="lead">New papers since ${fmtDate(sets[0].at.slice(0, 10))}: every ${foc ? 'lecture' : 'chapter'} of the exam is in each one, with about the same number of questions per lecture${foc ? `, except in ${esc(foc.t)}: ${foc.k} questions out of ${foc.n} are on ${esc(foc.what)}. ${esc(foc.by[0].toUpperCase() + foc.by.slice(1))} says to work on them first; the professor has not confirmed it` : ''}.</p>` : ''}<div class="fxsets" style="--mc:${tc(mm.color)}">${sets.map((s, i) => {
-      const qs = s.ids.map(id => QBY[id]).filter(Boolean), pr = qs.filter(FIN.isProf).length;
-      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (noP || !pr ? 'Other questions, same chapters' : `Other questions: ${pr} from the prof, ${qs.length - pr} AI`) : noP || !pr ? 'The most likely one' : `The most likely one: ${pr} prof questions, the most repeated first, and ${qs.length - pr} AI`}</span>${mark(finDone(mid, String(i + 1)), finTook(mid, String(i + 1)))}</button>`; }).join('')}
+      const qs = s.ids.map(id => QBY[id]).filter(Boolean), pr = qs.filter(FIN.isProf).length, nc = qs.filter(q => q.nc).length, rest = `${qs.length - pr - nc} AI${nc ? ` and ${nc} from practice tests` : ''}`;
+      return `<button type="button" class="fxset${i === next ? ' next' : ''}" data-fx="${i + 1}"><b>Exam ${i + 1}</b><span>${i ? (noP || !pr ? 'Other questions, same chapters' : `Other questions: ${pr} from the prof, ${rest}`) : noP || !pr ? 'The most likely one' : `The most likely one: ${pr} prof questions, the most repeated first, and ${rest}`}</span>${mark(finDone(mid, String(i + 1)), finTook(mid, String(i + 1)))}</button>`; }).join('')}
       <button type="button" class="fxset new" data-fx="new"><b>New exam</b><span>A different paper each time, drawn from ${bank.length} questions. The ones you have never seen and the ones you missed come first.</span>${mark(finDone(mid, 'new'))}</button></div>`;
     if (cf.length > 1) h += `<h2 class="sec">One part only</h2><p class="lead">${FIN.N} questions on one part of the exam, new ones each time.</p><div class="fxone">${cf.map(x => { const sb = m.subs.find(y => y.id === x.subs[0]);
       return `<button type="button" class="fxset one" data-fx="p-${x.id}" style="--mc:${tc((sb || {}).color || mm.color)}"><b>${esc(x.t)}</b><span>${esc(x.by)}</span>${mark(finDone(mid, 'p-' + x.id))}</button>`; }).join('')}</div>`;
@@ -1335,7 +1335,7 @@ const EFM2 = (() => {
         return `<tr><td>${l.map(k => `<span class="code">${esc(k)}</span> ${esc(chapter(m, k).t)}${finOf(mid, k) ? '' : finB(mid, k)}`).join('<br>')}</td><td>about ${v < 1.25 ? 1 : Math.round(v)}${l.length > 1 ? ', on one of the two' : ''}</td></tr>`; }).join(''); };
     h += `<div class="fxopt"><span>Exam style</span><label class="chip ${p.ev !== false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="1"${p.ev !== false ? ' checked' : ''}>Evalbox, like the real exam</label><label class="chip ${p.ev === false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="0"${p.ev === false ? ' checked' : ''}>Free order</label></div>
       <details class="fxhow"><summary>How these exams are made</summary>
-        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.length - np} written by AI in their style. You have done ${seen} of them.`} Every ${foc ? 'lecture' : 'chapter'} of the exam is in every paper, with about the same number of questions per lecture${foc ? ` (more on ${esc(foc.what)}, see above)` : ''}${noP ? '' : ', and the questions look like the ones of the real papers (length, number of right options, few patient cases)'}. It is a training based on that: nobody knows the real paper.</p>
+        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.filter(q => !FIN.isProf(q) && !q.nc).length} written by AI in their style${bank.some(q => q.nc) ? `, plus ${bank.filter(q => q.nc).length} from practice tests whose author is not confirmed` : ''}. You have done ${seen} of them.`} Every ${foc ? 'lecture' : 'chapter'} of the exam is in every paper, with about the same number of questions per lecture${foc ? ` (more on ${esc(foc.what)}, see above)` : ''}${noP ? '' : ', and the questions look like the ones of the real papers (length, number of right options, few patient cases)'}. It is a training based on that: nobody knows the real paper.</p>
         <table><thead><tr><th>Chapter</th><th>Questions per exam</th></tr></thead><tbody>${cf.map(x => (cf.length > 1 ? `<tr class="gp"><th colspan="2">${esc(x.t)}</th></tr>` : '') + rowsOf(x)).join('')}</tbody></table>
         ${off.length ? `<p><b>Never asked here, not on the exam:</b> ${off.map(c => esc(c.id + ' ' + c.t)).join(' · ')}.</p>` : ''}</details>`;
     $('#app').innerHTML = h;
@@ -1811,9 +1811,9 @@ const EFM2 = (() => {
   const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
   // who wrote the question, at the top of every question (SAM, 20 Dec 2026: to know what matters when prof and AI are mixed)
   const WHO = { exam: ['prof', 'Prof question', 'real exam'], class: ['prof', 'Prof question', 'class test'], bank: ['prof', 'Prof question', "prof's training bank"], td: ['prof', 'Prof question', 'TD correction'],
-    set: ['oth', 'Shared question set', 'not from a prof paper'], other: ['oth', 'Mock or student question', 'not from the prof'], gen: ['ai', 'AI question', "written by AI in the prof's style"], cas: ['ai', 'AI clinical case', 'written by AI from the slides'] };
+    set: ['prof', 'Prof question', "the prof's question set"], nc: ['oth', 'Practice test', 'author not confirmed'], other: ['oth', 'Mock or student question', 'not from the prof'], gen: ['ai', 'AI question', "written by AI in the prof's style"], cas: ['ai', 'AI clinical case', 'written by AI from the slides'] };
   function whoTag(q, short) {
-    const w = MOCK.who(q) || WHO[q.cat] || WHO.other;
+    const w = MOCK.who(q) || (q.nc && WHO.nc) || WHO[q.cat] || WHO.other;
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
   }
   // the order of the options: drawn at random, but the same for everyone in a duel
@@ -1891,7 +1891,7 @@ const EFM2 = (() => {
   }
   // the badge at the top of the question: who wrote it (prof or AI), in the place of Evalbox's QUESTION badge
   function evBadge(q) {
-    const w = MOCK.who(q) || WHO[q.cat] || WHO.other;
+    const w = MOCK.who(q) || (q.nc && WHO.nc) || WHO[q.cat] || WHO.other;
     return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag()}</div>`;
   }
   // the Evalbox preparation page: what the exam is, then Start or Quit
@@ -2401,7 +2401,7 @@ const EFM2 = (() => {
   function asked(mid) {
     const m = DATA[mid]; if (!m) return [];
     const skip = (OTHER_PROF[mid] || []).concat(offChs(mid));
-    const real = m.q.filter(q => (q.cat === 'exam' || q.cat === 'class') && !skip.includes(q.ch) && !q.src.every(x => /mock|student/i.test(x)));
+    const real = m.q.filter(q => /^(exam|class|set)$/.test(q.cat) && !q.nc && !skip.includes(q.ch) && !q.src.every(x => /mock|student/i.test(x)));
     return m.chapters.map(c => {
       const qs = real.filter(q => q.ch === c.id), papers = [...new Set(qs.flatMap(q => q.src.map(paperOf)).filter(x => !/mock|student/i.test(x)))];
       return { c, s: sub(m, c.sub), n: qs.length, papers, v: vit(m.q.filter(q => q.ch === c.id && q.cat !== 'other')) };
@@ -2428,7 +2428,7 @@ const EFM2 = (() => {
         <ol class="radl">${top.map(r => askedRow(mm.id, r, max)).join('')}</ol>
         ${rest.length ? `<details class="radx"><summary>The other ${rest.length} chapters</summary><ol class="radl">${rest.map(r => askedRow(mm.id, r, max)).join('')}</ol></details>` : ''}</article>`;
     }
-    h += `<p class="small bfoot">Counted from the papers on this site: real exams and class tests only. Mock exams, student banks, shared sets, papers of former professors and chapters that are not on the final are left out. A chapter with few questions can still come up.</p>`;
+    h += `<p class="small bfoot">Counted from the papers on this site: real exams, class quizzes and the prof's question set only. Mock exams, student banks, tests without a known author, papers of former professors and chapters that are not on the final are left out. A chapter with few questions can still come up.</p>`;
     $('#app').innerHTML = h;
     if (focus) { const el = document.getElementById('r-' + focus); if (el) el.scrollIntoView(); }
   }
