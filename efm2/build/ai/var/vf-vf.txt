@@ -1,0 +1,1054 @@
+// Variants of the real questions of Pr A. Haoudar, Vital Functions (28 Dec 2026). V: = the real question that is copied
+// (exam of January 2023, midterms of October 2023 and 2025-26): short stem, four short lines, 2 or 3 right almost always.
+STYLE Pr Haoudar
+
+# CH A
+Q: Cerebral blood flow increases in case of:
++ High PaCO2 | CO2 opens the brain vessels.
+- High intracranial pressure | CPP falls, so the flow falls.
++ PaO2 below 50 mmHg | Oxygen matters only when it is very low.
+- Hyperventilation | CO2 falls and the vessels close.
+E: CO2 opens the taps. Oxygen acts only when it is very low.
+H: What opens the vessels of the brain, and what closes them?
+V: vfem04
+
+Q: Describe the mechanisms of hydrocephalus:
++ Increased production of CSF | Choroid plexus papilloma.
+- Increased absorption of CSF | This would lower the volume.
++ Decreased absorption of CSF | After meningitis or subarachnoid haemorrhage.
++ Obstruction of the CSF flow | Obstructive hydrocephalus.
+E: Too much made, not enough absorbed, or a blocked way.
+H: Think of a sink: tap, drain, pipe.
+V: vfem02
+
+Q: Which of the following belong to the Cushing triad:
++ Hypertension | The brainstem asks for more blood.
++ Bradycardia | The heart slows in answer.
+- Arterial hypotension | This is shock.
++ Irregular respiration | Compression of the brainstem.
+E: The mirror of shock: high pressure, slow heart, irregular breathing.
+H: It is the opposite of a patient in shock.
+V: vfmid05
+
+Q: Indicate which measures decrease the volume of blood in the skull:
++ Head of the bed > 30° | The veins drain better.
++ Short hyperventilation | Less CO2, narrower vessels.
+- Ventriculostomy drain (CSF) | It takes out CSF.
++ Induced coma | Lower needs, lower blood flow.
+E: Each treatment shrinks one compartment: brain, blood or CSF.
+H: One of the four acts on another fluid of the skull.
+V: vfmid06
+
+Q: Cytotoxic edema is typically caused by:
++ Ischemia | No energy, the Na+/K+ pump fails.
+- Disruption of the tight junctions | Vasogenic edema.
++ Hepatic failure | Ammonia, astrocytes swell.
+- Flow of CSF across the ependyma | Interstitial edema.
+E: Cytotoxic: the cells swell from inside.
+H: Look for what stops the pump of the cells.
+V: vfem02
+
+Q: MAP depends on:
++ Diastolic pressure | MAP = DBP + 1/3 (SBP - DBP).
+- Intracranial pressure | It is in the formula of CPP.
++ Systolic pressure | One third of the pulse pressure.
+- CSF volume | It changes ICP.
+E: MAP = DBP + 1/3 (SBP - DBP), CPP = MAP - ICP.
+H: Write the formula of the mean pressure, not the one of the perfusion pressure.
+V: vfmid02
+
+Q: Identify the functions of the blood-brain barrier:
++ Control the entry of glucose | The fuel of the neurons.
+- Produce the cerebrospinal fluid | Choroid plexus.
++ Balance the ions of the brain | Na+/K+-ATPase.
++ Keep out the toxins | Shield.
+E: A bouncer: food in, salt right, troublemakers out.
+H: Three jobs of a guard. The factory is somewhere else.
+V: vfem03
+
+Q: Concerning cerebral herniation:
++ Uncal herniation compresses the third cranial nerve | Dilated pupil on that side.
+- Tonsillar herniation passes under the falx cerebri | Subfalcine herniation.
++ Tonsillar herniation compresses the medulla oblongata | Apnea.
+- Herniation increases the cerebral perfusion pressure | CPP falls.
+E: Uncus: pupil. Tonsils: breathing.
+H: Match each herniation with the opening where the brain is pushed.
+V: vfmid03
+
+Q: The first compensatory mechanisms when a mass grows in the skull are:
++ Shift of CSF into the spinal canal | About 75 mL.
+- Decrease in the volume of the neurons | The brain is hardly compressible.
++ Shift of venous blood into the jugular veins | About 75 mL.
+- Increase in the volume of the skull | The box is rigid.
+E: CSF and venous blood leave first. Then ICP climbs.
+H: In a full box, only the liquids can leave.
+V: vfem01
+
+Q: The cerebral autoregulation is effective when the CPP is:
+- 20 mmHg | Ischemia.
++ 70 mmHg | Between 60 and 160.
++ 120 mmHg | Between 60 and 160.
+- 180 mmHg | Hypertensive encephalopathy.
+E: CBF is constant for a CPP of 60 to 160 mmHg.
+H: Remember the two limits, then place each value.
+V: vfmid03
+
+Q: Causes of vasogenic edema:
++ Brain tumor | The blood-brain barrier leaks.
+- Failure of the Na+/K+ pump | Cytotoxic edema.
++ Severe hypertension | The barrier is forced.
+- Obstructive hydrocephalus | Interstitial edema.
+E: Vasogenic: the wall of the vessel leaks.
+H: In which cases does the wall of the vessels let the plasma go out?
+V: vfem02
+
+Q: To estimate ICP without opening the skull, which of the following is useful:
++ Optic nerve ultrasound | Diameter of the sheath.
+- Intraventricular catheter | It opens the skull.
++ Transcranial Doppler | Speed of the blood.
+- Intraparenchymal catheter | It opens the skull.
+E: A catheter measures, ultrasound estimates.
+H: Which ones need only a probe on the skin?
+V: vfem03
+
+# CH B
+Q: Determinants of stroke volume:
++ Preload | Filling of the ventricle.
+- Respiratory rate | Not a determinant.
++ Contractility | Strength of the squeeze.
++ Afterload | Resistance to the ejection.
+E: CO = HR x SV, and SV depends on preload, contractility and afterload.
+H: Before, during and after the contraction.
+V: vfmt02
+
+Q: Causes of obstructive shock:
++ Cardiac tamponade | The heart is squeezed.
+- Myocardial infarction | Cardiogenic shock.
++ Tension pneumothorax | The veins and the heart are compressed.
++ Pulmonary embolism | The right ventricle is blocked.
+E: The pump is healthy, but the way is blocked.
+H: Take out the case where the heart muscle itself is sick.
+V: vfmt12
+
+Q: Causes of hypovolemic shock:
++ Severe diarrhea | Loss of water and salt.
+- Spinal cord injury | Neurogenic, distributive shock.
++ Extensive burns | Loss of plasma.
++ Ectopic pregnancy | When it breaks: hemorrhage.
+E: Blood, plasma or water is lost: the tank is empty.
+H: In three of them something leaves the vessels. In the last one the vessels only relax.
+V: vfmt12
+
+Q: Which statements about anaphylactic shock are correct?
++ It is a type of distributive shock | With septic and neurogenic shock.
+- It is primarily due to acute blood loss | Hemorrhagic shock.
++ It is treated with adrenaline | Vessels and heart.
+- It is associated with high SVR | Low SVR.
+E: Allergy opens the vessels: low SVR, adrenaline.
+H: What does a severe allergy do to the vessels, and which drug closes them?
+V: vfmt03
+
+Q: Which statements about cardiogenic shock are correct?
+- It is caused by a severe allergic reaction | Anaphylactic shock.
++ It is typically associated with high CVP | Blood backs up behind the pump.
+- It is typically associated with low SVR | Reflex vasoconstriction: high SVR.
++ Myocardial infarction is a leading cause | The muscle is damaged.
+E: Failing pump: low CO, high CVP, high SVR.
+H: The pump fails: is the blood waiting in front of it, and what do the vessels do?
+V: vfmt03
+
+Q: SVR decreases in case of:
++ Septic shock | The most common distributive shock.
+- Hemorrhagic shock | Reflex vasoconstriction.
++ Anaphylactic shock | Allergy.
++ Neurogenic shock | Loss of the sympathetic tone.
+E: Only distributive shocks have a low SVR.
+H: Rule number one: in only one family of shocks are the pipes too wide.
+V: vfmt09
+
+Q: Lactate increases in shock because of:
++ Low oxygen delivery | The cells lack oxygen.
+- Ketone production | Diabetes.
++ Anaerobic metabolism | Glucose gives lactate.
+- High bicarbonate | It would be low.
+E: No oxygen, anaerobic glycolysis, lactate above 2 mmol/L.
+H: How does a cell make energy without oxygen?
+V: vfem26
+
+Q: Venous return increases in case of:
++ Blood transfusion | Psf rises.
+- Hemorrhage | Psf falls.
++ Venoconstriction | The blood is pushed to the heart.
+- Cardiac tamponade | The heart can't fill.
+E: Venous return depends on the filling pressure (Psf) minus the right atrial pressure.
+H: More blood, or tighter veins.
+V: vfmt09
+
+Q: Which clinical findings are typical of hypovolemic shock?
++ Cold and pale extremities | Reflex vasoconstriction.
+- Distended neck veins with crackles | Cardiogenic shock.
++ Tachycardia | Compensation.
++ Thirst and oliguria | The body keeps water.
+E: Empty tank: fast, pale, cold and thirsty, flat neck veins.
+H: The tank is empty: can the veins of the neck be full?
+V: vfmt10
+
+Q: Which clinical findings suggest cardiac tamponade?
++ Distended neck veins | The blood waits before the heart.
+- Crackles in both lungs | Cardiogenic shock.
++ Muffled heart sounds | Fluid around the heart.
+- Warm and dry extremities | Early septic shock.
+E: Full neck veins and clear lungs: the heart is squeezed from outside.
+H: Fluid surrounds the heart. What do you hear, and what do you see in the neck?
+V: vfmt10
+
+Q: Match the drugs used in shock with their effect:
++ Noradrenaline increases the SVR | Vasoconstriction.
+- Noradrenaline decreases the SVR | It constricts the vessels.
++ Dobutamine increases the contractility | Failing pump.
+- Dobutamine is a powerful vasoconstrictor | It acts on the heart.
+E: Noradrenaline narrows the pipes, dobutamine doubles the squeeze.
+H: One drug for the pipes, one for the pump.
+V: vfmt03
+
+Q: Goals of the treatment of shock:
++ MAP ≥ 65 mmHg | Perfusion pressure.
++ Urine output ≥ 0.5 mL/kg/h | The kidney is perfused.
+- Serum lactate > 4 mmol/L | It must fall.
++ Capillary refill time ≤ 3 s | The skin is perfused.
+E: Pressure, urine, lactate, skin, mental state.
+H: One of these numbers means that the cells still lack oxygen.
+V: vfmid05
+
+Q: Oxygen delivery (DO2) depends on:
++ Cardiac output | The flow.
++ Hemoglobin | It carries the oxygen.
+- Plasma glucose level | Fuel, not oxygen.
++ Oxygen saturation | The load of hemoglobin.
+E: DO2 = CO x CaO2, about 1000 mL/min.
+H: The number of trucks, the seats in each truck, and how many seats are full.
+V: vfmid02
+
+Q: Hormonal response to hemorrhage includes:
++ Secretion of ADH | Water is kept.
+- Secretion of ANP (atria) | It increases with volume expansion.
++ Secretion of renin | Angiotensin II, aldosterone: salt is kept.
++ Release of adrenaline | Heart and vessels.
+E: All the hormones that keep salt and water, or tighten the vessels.
+H: One of them makes the kidney lose salt. Is this the moment?
+V: vfmt05
+
+Q: Stage 2 (decompensated) of shock is characterized by:
++ Fall in blood pressure | The reflexes are overwhelmed.
+- Normal blood pressure | Stage 1.
++ Rise in lactate | The cells lack oxygen.
+- Normal organ function | The organs start to fail.
+E: 1 compensated, 2 decompensated, 3 irreversible.
+H: The reflexes no longer hold.
+V: vfem14
+
+Q: SvO2 is low in case of:
++ Cardiogenic shock | The tissues extract more oxygen.
+- Septic shock | Normal or high: the cells can't use the oxygen.
++ Hypovolemic shock | Low flow.
++ Severe anemia | Low CaO2.
+E: Low flow or low hemoglobin: the tissues take more. Sepsis is the exception.
+H: In one of them the cells do not take the oxygen that passes by.
+V: vfmt09
+
+Q: The CVP is high in case of:
+- Hypovolemic shock | The tank is empty.
++ Cardiogenic shock | The blood waits before the pump.
+- Anaphylactic shock | The vessels are open.
++ Obstructive shock | The way is blocked.
+E: High CVP: the problem is the pump or the way.
+H: In which shocks does the blood wait before the heart?
+V: vfmt09
+
+Q: Capillary refill time in cold shock:
+- Is shorter than 1 second | Warm shock can do it.
+- Is equal to 2 seconds | Normal.
++ Is longer than 3 seconds | The skin receives less blood.
+- Is not changed by shock | It is a bedside sign.
+E: Press, release, count: more than 3 seconds is too long.
+H: The vessels of the skin are closed. Does the color come back fast?
+V: vfmt10
+
+# CH C
+Q: Concerning hypercapnia:
++ It is a PaCO2 above 45 mmHg | Definition.
+- It is caused by hyperventilation | It lowers PaCO2.
++ It is caused by opioid overdose | The drive is weak.
+- It causes an increase in pH | Acidosis.
+E: Too little alveolar ventilation, so CO2 stays.
+H: CO2 is an acid that leaves by breathing.
+V: vfem27
+
+Q: Functional residual capacity:
++ Is the sum of ERV and RV | Air left after a normal expiration.
+- Is measured by simple spirometry | It contains RV.
++ Increases in emphysema | Air trapping.
+- Increases in obesity | It decreases.
+E: FRC = ERV + RV, the balance between the lung and the chest wall.
+H: Is the residual volume inside it? Then what can't the spirometer do?
+V: vfmt13
+
+Q: Which volumes can be measured by simple spirometry?
++ Tidal volume | About 500 mL.
+- Residual volume (RV) | It never leaves the lungs.
++ Expiratory reserve | Blown out after a normal expiration.
++ Inspiratory reserve | Breathed in after a normal inspiration.
+E: The spirometer sees only the air that moves.
+H: One of these volumes never leaves the lungs.
+V: vfmt01
+
+Q: The oxygen-hemoglobin curve is shifted to the right by:
++ Fever | More oxygen for the tissues.
+- Alkalosis (high pH) | To the left.
++ Acidosis | Bohr effect.
++ Increased 2,3-DPG | Lower affinity.
+E: Right: hot, acid, CO2 and DPG. Oxygen is released.
+H: Think of a muscle that works hard.
+V: vfmt14
+
+Q: Hypoxemia with a normal A-a gradient is found in:
++ Opioid overdose | Hypoventilation.
+- Pneumonia | Shunt: gradient increased.
++ High altitude | Low inspired oxygen.
+- Pulmonary fibrosis | Diffusion problem: gradient increased.
+E: Normal gradient: the lungs are innocent.
+H: In which cases are the lungs themselves healthy?
+V: vfmt12
+
+Q: Causes of shunt (V/Q = 0):
++ Pneumonia | The alveoli are full.
+- Emphysema | Loss of surface area.
++ Atelectasis | The alveoli are collapsed.
++ ARDS | The alveoli are flooded.
+E: Blood passes alveoli without air: oxygen helps little.
+H: Look for alveoli that are filled or closed.
+V: vfmt12
+
+Q: Airway resistance increases in case of:
++ Bronchospasm | The radius falls.
+- Beta-2 stimulation | Bronchodilation.
++ Mucosal edema | The radius falls.
+- High lung volume | The airways are pulled open.
+E: Resistance is proportional to 1/r4.
+H: What makes the tube narrower?
+V: vfmt14
+
+Q: Pulmonary surfactant:
++ Decreases the surface tension | In the alveolar fluid.
+- Decreases the lung compliance | It increases it.
++ Prevents the collapse of the alveoli | At the end of expiration.
+- Is present in excess in premature babies | It is lacking.
+E: Without surfactant: stiff lungs and atelectasis.
+H: It works like soap on the wall of a bubble.
+V: vfmt13
+
+Q: Which statements about alveolar ventilation are correct?
++ It equals RR x (VT - VD) | The dead space is taken out.
+- It is higher than the minute ventilation | Always lower.
++ It decreases when breathing is fast and shallow | VT comes close to VD.
+- It is proportional to PaCO2 | It moves in the opposite direction.
+E: VA = 15 x (500 - 150) = 5.25 L/min.
+H: Take the dead space out of each breath, then compare fast and slow breathing.
+V: vfmt11
+
+Q: Restrictive lung disease can be caused by:
++ Pulmonary fibrosis | Stiff lung.
+- Bronchial asthma | Obstructive.
++ Kyphoscoliosis | Stiff chest wall.
++ Muscle weakness | Neuromuscular disease.
+E: Low TLC: the lung, the wall or the muscles.
+H: In one of them the lungs are full but slow to empty.
+V: vfmt01
+
+Q: Concerning CO2 transport in the blood:
++ Most of the CO2 is carried as bicarbonate | About 70 %.
+- Most of the CO2 is dissolved in the plasma | About 10 %.
++ Some of the CO2 is bound to hemoglobin | About 20 %.
+- Carbonic anhydrase is found only in plasma | In the red cells.
+E: 70 % bicarbonate, 20 % proteins, 10 % dissolved.
+H: Put the three forms in order, from the largest to the smallest.
+V: vfmt01
+
+Q: Pulse oximetry:
++ Estimates the arterial oxygen saturation | SpO2, normal 95 % or more.
+- Measures the partial pressure of CO2 | Capnography or ABG.
++ Is less accurate in case of poor perfusion | And in case of movement.
++ Is falsely normal in CO poisoning | HbCO is read as HbO2.
+E: Oxygenation only, nothing on CO2.
+H: The finger clip sees one gas, and one poison can fool it.
+V: vfmt13
+
+Q: The diffusion of gases through the alveolar membrane:
++ Increases with the surface area | More room.
++ Decreases with the thickness | Longer way.
+- Is faster for O2 than for CO2 | CO2 is about 20 times faster.
++ Depends on the pressure difference | Driving force.
+E: Flow = A x D x (P1 - P2) / T.
+H: Write the law of Fick, then ask which of the two gases dissolves better.
+V: vfmt14
+
+Q: The central control of breathing:
++ Is located in the brainstem | Respiratory center.
+- Is stimulated by opioids | Depressed.
++ Is stimulated by a high PaCO2 | Central chemoreceptors.
+- Is stimulated by a high pH | By a low pH.
+E: CO2 and acidosis stimulate, opioids depress.
+H: Why does a patient with an overdose stop breathing?
+V: vfem27
+
+Q: In an acute asthma attack, which findings are correct?
++ Expiratory wheeze | Narrow airways.
+- FEV1/FVC is increased | Reduced: obstructive.
++ PaCO2 is low at first | The patient breathes fast.
++ Normal PaCO2 means fatigue | Danger sign.
+E: A PaCO2 that becomes normal is not reassuring.
+H: The patient breathes fast: what should happen to CO2?
+V: vfmt11
+
+Q: The FEV1/FVC ratio is reduced in case of:
++ Asthma | Obstructive.
+- Pulmonary fibrosis | Normal or high ratio.
++ COPD | Obstructive.
+- Obesity | Restrictive.
+E: Low ratio: the air goes out slowly.
+H: In which diseases are the tubes too narrow to empty fast?
+V: vfmt01
+
+Q: In respiratory acidosis:
+- PaCO2 is low | It is high.
++ PaCO2 is high | CO2 is retained.
+- pH is high | It is low.
+- Bicarbonate falls | The kidney keeps it.
+E: CO2 stays, so the blood becomes acid. The kidney keeps bicarbonate.
+H: The lungs are the cause. Which gas do they fail to remove?
+V: vfem27
+
+Q: Inspiration at rest is due to:
++ Contraction of the diaphragm | Main muscle.
+- Contraction of the abdominal muscles | Forced expiration.
++ Fall in the pressure of the alveoli | The air comes in.
+- Rise in the pressure of the alveoli | Expiration.
+E: The diaphragm goes down, the pressure falls, the air enters.
+H: Air goes from the high to the low pressure.
+V: vfmt11
+
+# CH E
+Q: Which markers reflect the synthetic function of the liver?
++ Albumin | Made only by the liver.
+- Transaminases | Damage of the hepatocytes.
++ Prothrombin time | Clotting factors.
+- Pancreatic amylase | Pancreas.
+E: Enzymes show the damage, PT and albumin show the function.
+H: What does the liver make, and what does it only lose when it is damaged?
+V: vfem18
+
+Q: Which markers suggest a biliary disease?
++ GGT | Bile flow.
++ ALP | Bile flow.
+- GLDH | Hepatocyte damage.
++ Bilirubin | It is no longer excreted.
+E: Liver damage: ALT, AST, GLDH. Bile flow: GGT, ALP, bilirubin.
+H: One of these enzymes comes from the mitochondria of the liver cell.
+V: vfem17
+
+Q: Acute mesenteric ischemia:
++ Affects mainly the small intestine | Territory of the SMA.
+- Is diagnosed first by ultrasound | CT angiography.
++ Requires a rapid reperfusion | Before infarction.
+- Has a marked tenderness at the start | Minimal at the start.
+E: Severe pain and a soft belly: CT angiography.
+H: Which artery is blocked, and which imaging shows the arteries?
+V: vfem08
+
+Q: Causes of acute pancreatitis:
++ Gallstones | Slightly the most common.
+- Low amylase | Amylase rises.
++ Alcohol | With gallstones, 80 % of the cases.
+- Autoimmune gastritis | Stomach.
+E: Gallstones and alcohol make 80 % of the cases.
+H: One comes from the gallbladder, the other one from the glass.
+V: vfem17
+
+Q: Concerning amylase and lipase in acute pancreatitis:
+- Lipase rises earlier than amylase | Amylase rises first.
++ Amylase returns to normal in 3 to 5 days | Short half-life.
++ Lipase remains elevated for 8 to 14 days | Useful in late cases.
+- Both peak after about one week | Around 24 h.
+E: Amylase is fast in and fast out. Lipase stays.
+H: Which one helps when the patient comes late?
+V: vfem11
+
+Q: Functions of the liver include:
++ Detoxification of ammonia | Into urea, then the kidney excretes it.
+- Secretion of insulin and glucagon | Pancreas.
++ Synthesis of clotting factors | Prothrombin time.
++ Storage of glycogen | Reserve of glucose.
+E: Metabolism, detoxification, synthesis, storage, bile.
+H: One of them belongs to the gland behind the stomach.
+V: vfem16
+
+Q: Drugs that can cause acute liver injury:
++ Acetaminophen | NAPQI.
++ Anti-tuberculosis drugs | Opening case of the lecture.
+- N-acetyl cysteine | It is the antidote.
++ Antiepileptics | On the list.
+E: Acetaminophen, antibiotics, NSAIDs, antiepileptics, anti-tuberculosis drugs.
+H: One of the four is a treatment of the liver.
+V: vfem17
+
+Q: Thirst is stimulated by:
++ Increased plasma osmolarity | Osmoreceptors, + 1 to 2 %.
+- Increased blood volume | It is a decrease.
++ Angiotensin II | From the kidney.
++ Dry mouth and pharynx | Local signal.
+E: Osmolarity is the most sensitive signal, volume needs a large loss.
+H: Think of what the body lacks when you are thirsty.
+V: vfem04
+
+Q: Consequences of acute liver failure:
++ Hypoglycemia | The liver no longer releases glucose.
++ Coagulopathy | Fewer clotting factors.
+- Low blood ammonia | High.
++ Encephalopathy | Ammonia, astrocytes swell.
+E: What the liver no longer makes, and what it no longer clears.
+H: For each option ask: does the liver make it or clear it?
+V: vfem15
+
+Q: Stage I of acetaminophen poisoning is characterized by:
++ Nausea and vomiting | First 24 hours.
+- Jaundice and bleeding | Stage III.
++ Possible absence of symptoms | A trap for the doctor.
+- Recovery of the liver function | Stage IV.
+E: I: nothing or vomiting. II: pain. III: liver failure. IV: recovery.
+H: In the first hours, the patient may look fine.
+V: vfem14
+
+Q: Indications of an upper endoscopy:
++ Dysphagia | Alarm sign.
++ Hematemesis | Upper bleeding.
+- Chronic constipation with alarm signs | Colonoscopy.
++ Unexplained epigastric pain | Stomach and duodenum.
+E: Above the duodenum: upper endoscopy. Colon: colonoscopy.
+H: Follow the tube from the mouth: how far does it go?
+V: vfmid12
+
+Q: Stage II of acetaminophen poisoning is characterized by:
++ Pain in the right upper quadrant | The liver swells.
+- Full recovery of the liver function | Stage IV.
++ Rise in transaminases | The hepatocytes die.
+- Total absence of lesions of the liver | They have started.
+E: 24 to 72 h: the patient feels better, but the enzymes rise.
+H: The vomiting stops, but what happens in the liver?
+V: vfem14
+
+Q: Which statements about ammonia are correct?
++ It is transformed into urea by the liver | Then the kidney excretes it.
+- It is transformed into urea by the spleen | By the liver.
++ It causes swelling of the astrocytes | Brain edema.
+- It protects the brain against edema | It causes it.
+E: Failing liver, high ammonia, brain edema.
+H: Which organ cleans it, and what happens in the brain when this organ fails?
+V: vfem13
+
+Q: Clinical signs of acute liver failure:
++ Jaundice | Bilirubin is no longer excreted.
++ Bleeding | No clotting factors.
+- Polyuria with a high urine glucose | Diabetes.
++ Coma | Ammonia.
+E: Yellow, bleeding, confused: the three jobs of the liver that stop.
+H: Match each sign with a job of the liver. One belongs to the pancreas.
+V: vfem15
+
+# CH F
+Q: Hormones secreted by the anterior pituitary:
++ TSH | Thyroid.
+- ADH | Posterior pituitary, made in the hypothalamus.
++ ACTH | Adrenal cortex.
++ Prolactin | Breast.
+E: Anterior: TSH, ACTH, FSH, LH, prolactin, GH.
+H: One of the four is made in the hypothalamus.
+V: vfmid08
+
+Q: ADH secretion is stimulated by:
++ High osmolality | Osmoreceptors.
+- Ethanol (alcohol) | It inhibits ADH.
++ Low blood volume | Baroreceptors.
++ Nausea | And pain, stress.
+E: The body needs water, or the body is under stress.
+H: Why do people urinate a lot after a party?
+V: vfem04
+
+Q: Effects of cortisol:
++ Increase in blood glucose | Gluconeogenesis.
+- Increase in muscle mass | Muscle wasting.
++ Anti-inflammatory effect | Fewer interleukins.
++ Maintenance of vascular tone | With noradrenaline.
+E: Sugar up, pressure kept, inflammation down, muscle lost.
+H: Think of a patient on steroids for a long time: what do the arms look like?
+V: vfem16
+
+Q: Aldosterone secretion is stimulated by:
++ Hyperkalemia | Direct effect on the gland.
+- Atrial natriuretic peptide | It inhibits it.
++ Angiotensin II | RAAS.
+- Volume expansion | It lowers aldosterone.
+E: Aldosterone keeps sodium and loses potassium.
+H: When does the body need to keep salt, or to lose potassium?
+V: vfem04
+
+Q: Laboratory findings in acute adrenal insufficiency:
++ Hyponatremia | No aldosterone, more ADH.
+- Hypokalemia | Hyperkalemia.
++ Hypoglycemia | No cortisol.
+- Hypernatremia | Hyponatremia.
+E: Low sodium, high potassium, low glucose.
+H: Aldosterone is gone: which salt is lost, and which one stays?
+V: vfem15
+
+Q: Causes of acute adrenal insufficiency:
++ Sepsis | Systemic infection.
++ Adrenal hemorrhage | Destruction of the gland.
+- Iodine contrast | Precipitant of thyroid storm.
++ Sheehan syndrome | Pituitary necrosis after delivery.
+E: The gland, the pituitary, or the drugs.
+H: One of them is a problem for the thyroid.
+V: vfem17
+
+Q: Effects of insulin:
++ Entry of glucose into the cells | Blood glucose falls.
+- Stimulation of glycogenolysis | Inhibition.
++ Inhibition of gluconeogenesis | No new glucose.
++ Inhibition of lipolysis | Fewer free fatty acids.
+E: Insulin stores: glycogen and fat are kept.
+H: Insulin is the hormone of storage. Which effect would empty a store?
+V: vfem16
+
+Q: Effects of glucagon on the liver:
++ Increased gluconeogenesis | New glucose.
+- Increased glycolysis | Inhibited.
++ Increased glycogenolysis | Glucose is released.
+- Increased glycogen storage | It is the effect of insulin.
+E: Glucagon: a rapid rise in blood glucose.
+H: Everything that sends glucose into the blood.
+V: vfem16
+
+Q: Diabetic ketoacidosis is characterized by:
++ Hyperglycemia | No insulin.
+- Metabolic alkalosis | Acidosis.
++ Ketonemia | Fatty acids are oxidized.
++ Dehydration | Osmotic diuresis.
+E: Hyperglycemia + ketones + acidosis.
+H: Its name already gives you the acid-base disorder.
+V: vfem15
+
+Q: Which statements about potassium in diabetic ketoacidosis are correct?
++ Serum potassium is high at the start | K+ leaves the cells.
+- Whole-body potassium is increased | It is lost in the urine.
++ Insulin treatment can cause hypokalemia | K+ goes back into the cells.
+- Potassium is not lost in the urine | It is lost by osmotic diuresis.
+E: High in the blood, low in the body.
+H: The blood shows a lot, but where does the potassium come from, and where does it go?
+V: vfmt03
+
+Q: Precipitating factors of thyroid storm:
++ Infection | The most classic.
++ Surgery | Stress.
+- Beta-blockers | Treatment.
++ Iodine contrast | Iodine load.
+E: Infection, surgery, trauma, infarction, iodine, stopped treatment.
+H: One of them protects the heart of these patients.
+V: vfem18
+
+Q: Clinical signs of thyroid storm:
++ Fever | Sometimes above 41 °C.
+- Bradycardia | Marked tachycardia.
++ Agitation | Or confusion, delirium.
+- Weight gain | Weight loss.
+E: Everything goes too fast and too hot.
+H: The engine of the body runs at full speed.
+V: vfem15
+
+Q: Describe the treatment of thyroid storm:
++ Beta-blocker | Peripheral effects.
++ Propylthiouracil | Synthesis.
+- Thyroid hormone | It is the cause.
++ Dexamethasone | Conversion of T4 into T3.
+E: Block the effects, the synthesis, the conversion and the release.
+H: Four steps to block a hormone. One option adds more of it.
+V: vfem05
+
+Q: Describe the treatment of diabetic ketoacidosis:
++ Intravenous insulin | Stops the ketones.
+- Hypotonic fluids in large amounts | Risk of cerebral edema.
++ Fluid replacement | Dehydration.
++ Correction of the electrolytes | Potassium above all.
+E: Insulin, water and salt, potassium, close monitoring.
+H: What is missing in this patient, and what would make the brain swell?
+V: vfem05
+
+Q: Growth hormone:
+- Is secreted by the posterior pituitary | Anterior pituitary.
++ Acts through IGF-1 | Made by the liver.
++ Increases the lean body mass | And linear growth.
+- Is stimulated by hyperglycemia | By hypoglycemia.
+E: GH, liver, IGF-1: more muscle, less fat.
+H: Which gland makes it, and does a lot of sugar call for it?
+V: vfmt13
+
+Q: The adrenal cortex secretes:
++ Aldosterone | Zona glomerulosa.
+- Adrenaline | Medulla.
++ Cortisol | Zona fasciculata.
++ Androgens | Zona reticularis.
+E: Salt, sugar, sex: from outside inwards.
+H: One of them comes from the center of the gland.
+V: vfmid08
+
+Q: Cells of the endocrine pancreas and their hormones:
++ Alpha cells secrete glucagon | Blood glucose rises.
+- Beta cells secrete somatostatin | Insulin.
++ Delta cells secrete somatostatin | It inhibits the two others.
+- Delta cells secrete insulin | Beta cells.
+E: Alpha glucagon, beta insulin, delta somatostatin.
+H: Place insulin first, then the two others.
+V: vfmt11
+
+Q: Thyroid hormones increase:
++ Cardiac output | Fast and strong heart.
++ Body temperature | More heat.
+- Muscle mass | It falls.
++ Oxygen consumption | More mitochondria.
+E: They set the speed of every organ.
+H: What does a patient with too much hormone lose?
+V: vfem16
+
+Q: Thyroid hormones:
++ Contain iodine | T4 has four atoms, T3 three.
+- Are secreted by the parathyroid glands | By the thyroid.
++ Are controlled by TSH | From the pituitary.
+- Decrease the metabolism | They increase it.
+E: Hypothalamus, pituitary, thyroid: TRH, TSH, T4 and T3.
+H: Which element of the diet do they need, and who gives the order?
+V: vfmt13
+
+Q: Diabetic ketoacidosis causes a metabolic acidosis with:
++ High ketones in the blood | From the fatty acids.
+- High bicarbonate in the blood | It is used up.
++ Fast and deep breathing | Kussmaul.
+- Slow and shallow breathing | The body must remove CO2.
+E: Ketone acids use up the bicarbonate, and the lungs compensate.
+H: How do the lungs answer when the blood is acid?
+V: vfem26
+
+Q: The hypothalamus controls the pituitary gland through:
++ Hormones that stimulate | TRH, CRH, GnRH, GHRH.
+- Digestive enzymes | Pancreas.
++ Hormones that inhibit | Somatostatin, dopamine.
+- Red blood cells | No link.
+E: Releasing and inhibiting hormones travel to the anterior pituitary.
+H: The hypothalamus has an accelerator and a brake.
+V: vfem04
+
+# CH G
+Q: Determine the intrinsic causes of AKI:
++ Acute tubular necrosis | The most common.
+- Severe dehydration | Prerenal.
++ Aminoglycosides | Toxic for the tubules.
++ Lupus nephritis | Glomerulus.
+E: Before, inside or after the kidney.
+H: Take out the case where the kidney tissue is healthy at the start.
+V: vfem07
+
+Q: Which of the following KDIGO criteria are correct to define stage 3 of AKI:
++ Serum creatinine > 3 times baseline | Or > 4 mg/dL.
+- Serum creatinine is 1.5-1.9 times baseline | Stage 1.
++ Start of dialysis | Always stage 3.
++ Anuria > 12 h | Urine criterion.
+E: Stage 1: 1.5. Stage 2: 2. Stage 3: 3 times, dialysis or anuria.
+H: The stage has almost the same number as the multiplication.
+V: vfem06
+
+Q: Forces that oppose glomerular filtration:
++ Oncotic pressure of the capillary | About 28 mmHg.
+- Hydrostatic pressure of the capillary | It favors filtration.
++ Hydrostatic pressure of Bowman's space | About 15 mmHg.
+- Oncotic pressure of Bowman's space | Close to 0, it favors.
+E: 60 - 15 - 28 = 17 mmHg at the afferent end.
+H: What keeps water in the blood, and what pushes back from the capsule?
+V: vfmid02
+
+Q: Renin secretion is stimulated by:
++ Low renal perfusion pressure | Granular cells.
+- High blood volume | It lowers renin.
++ Sympathetic activity | Volume contraction.
+- Atrial natriuretic peptide | It inhibits it.
+E: Low pressure, sympathetic, low NaCl: renin.
+H: The kidney believes that the pressure is falling.
+V: vfem04
+
+Q: Vasodilators of the renal arterioles:
++ Prostaglandins | Blocked by NSAIDs.
++ Nitric oxide | From the endothelium.
+- Angiotensin II | It constricts, the efferent most.
++ Kinins | Dilators.
+E: Dilators: prostaglandins, kinins, ANP, nitric oxide.
+H: One of them raises the blood pressure.
+V: vfmid08
+
+Q: Match the diuretics with their site of action:
++ Furosemide acts on the loop of Henle | NKCC2.
+- Thiazides act on the loop of Henle | Distal tubule.
++ Amiloride acts on the collecting duct | ENaC.
+- Amiloride acts on the proximal tubule | Collecting duct.
+E: Loop: furosemide. Distal tubule: thiazides. Collecting duct: amiloride.
+H: Go down the tubule with one drug for each segment.
+V: vfem08
+
+Q: Clinical signs of hypovolemia in a patient with AKI:
++ Orthostatic hypotension | Not enough blood.
++ Dry mucous membranes | Dehydration.
+- Recent weight gain | Hypervolemia.
++ Tachycardia | Compensation.
+E: Dry: tachycardia, low pressure, dry mouth. Wet: edema, weight gain.
+H: Is this patient dry or wet?
+V: vfmid11
+
+Q: Renal hormonal functions:
++ Secretion of erythropoietin | Red cells.
+- Secretion of aldosterone | Adrenal cortex.
++ Secretion of renin | Granular cells.
++ Activation of vitamin D | Calcium.
+E: Erythropoietin, renin, active vitamin D.
+H: One of these hormones acts on the kidney but comes from another gland.
+V: vfmid11
+
+Q: Nephrotoxic drugs:
++ Aminoglycosides | Tubular toxicity.
++ NSAIDs | They block the prostaglandins.
+- Acetazolamide at a normal dose | It is not on the list.
++ Amphotericin B | On the list.
+E: Aminoglycosides, amphotericin B, cyclosporine, NSAIDs, contrast.
+H: Three of them are on the classic list of toxic drugs. The last one lowers the CSF.
+V: vfmid10
+
+Q: AKI due to renal hypoperfusion can be caused by:
++ Septic shock | Low effective volume.
+- Prostatic disease | Postrenal.
++ Cirrhosis | Low effective volume.
++ Hemorrhage | True hypovolemia.
+E: Prerenal: 40 to 55 % of all AKI.
+H: One of them blocks the way out of the urine.
+V: vfmid07
+
+Q: Indicate which findings suggest postrenal AKI:
++ Dilated renal pelvis on ultrasound | The urine is blocked.
+- Recent massive hemorrhage with shock | Prerenal.
++ Large bladder that does not empty | Obstacle below the bladder.
+- Recent treatment by aminoglycosides | Intrinsic.
+E: Behind an obstacle, everything becomes large.
+H: What does the urinary tract look like above an obstacle?
+V: vfem08
+
+Q: The glomerular filtration rate decreases in case of:
++ Dilation of the efferent arteriole | The pressure in the capillary falls.
+- Dilation of the afferent arteriole | It increases.
++ Constriction of the afferent arteriole | Less blood comes in.
+- Fall of the plasma proteins | It increases.
+E: The pressure in the glomerulus depends on the tap before and the tap after.
+H: Imagine a hose with one tap before the filter and one after.
+V: vfmid02
+
+Q: Urgent dialysis is needed in case of:
++ Hyperkalemia that resists treatment | Danger for the heart.
+- Isolated creatinine at 1.5 times baseline | Stage 1 only.
++ Pulmonary edema that resists diuretics | Water overload.
+- Isolated moderate thirst after exercise | No link.
+E: Resistant potassium, water, acid, uremia or poison.
+H: Which two can kill the patient within hours?
+V: vfmid12
+
+# CH H
+Q: Cells of the innate immunity:
++ Macrophages | They eat the microbes.
+- B lymphocytes | Adaptive immunity.
++ NK cells | Lymphocytes, but innate.
++ Neutrophils | Phagocytes.
+E: Innate: phagocytes, dendritic cells, mast cells, NK cells.
+H: Which one needs days and makes antibodies?
+V: vfmid08
+
+Q: Characteristics of the adaptive immunity:
++ Specificity | One response for each antigen.
+- Immediate response | It takes days.
++ Memory | The second response is stronger.
++ Diversity | A very large number of antigens.
+E: Specificity, diversity, memory, non-reactivity to self.
+H: Is it ready-made or made to measure?
+V: vfem15
+
+Q: Primary immunodeficiencies:
++ Are genetic diseases | From birth.
+- Include AIDS | Secondary.
++ Include SCID | Severe combined immunodeficiency.
+- Are caused by chemotherapy | Secondary, iatrogenic.
+E: Primary: born with it. Secondary: acquired.
+H: Primary means from birth.
+V: vfmt13
+
+Q: Causes of secondary immunodeficiency:
++ HIV infection | CD4 T cells are destroyed.
++ Chemotherapy | Iatrogenic.
+- Selective IgA deficiency | Primary.
++ Prolonged corticosteroids | Iatrogenic.
+E: A virus, a drug or a chronic disease.
+H: Three of them come during life, one is there at birth.
+V: vfem17
+
+Q: The complement system:
++ Can be activated by the surface of a microbe | Alternative pathway.
+- Always needs an antibody to be activated | Only the classical pathway.
++ Forms the membrane attack complex | C5b to C9.
++ Helps phagocytosis by C3b | Opsonization.
+E: C3a and C5a: inflammation. C3b: opsonization. C5b-C9: lysis.
+H: Three pathways. How many of them need an antibody?
+V: vfem08
+
+Q: Which cytokines cause fever?
++ TNF | Alarm.
+- IL-10 | Brake.
++ IL-1 | Alarm.
+- TGF-beta | Brake.
+E: TNF and IL-1 sound the alarm, IL-10 and TGF-beta calm down.
+H: Two of them sound the alarm, two of them stop it.
+V: vfem04
+
+Q: First-line management of anaphylaxis:
++ Adrenaline | At once.
++ Intramuscular route | In the thigh.
+- Oral antihistamine alone | Too slow and too weak.
+- Wait for the blood tests | No delay.
+E: Intramuscular adrenaline in the thigh, without delay.
+H: One drug, one route, no delay.
+V: vfem05
+
+Q: Identify the autoimmune diseases:
++ Multiple sclerosis | Myelin of the CNS.
+- Allergic rhinitis | Allergy.
++ Systemic lupus | Many organs.
++ Type 1A diabetes | Beta cells.
+E: Tolerance is lost: the body attacks itself.
+H: In one of them the target comes from outside.
+V: vfem17
+
+Q: Acute graft rejection:
++ Occurs within days to weeks | Time of the T cells.
+- Is due to preformed antibodies | Hyperacute rejection.
++ Is mediated by T lymphocytes | Against the MHC of the donor.
+- Is characterized by progressive fibrosis | Chronic rejection.
+E: Hyperacute: antibodies, minutes. Acute: T cells, days. Chronic: months.
+H: How long does an adaptive response need?
+V: vfem14
+
+Q: Hyperacute graft rejection:
++ Occurs within minutes to hours | Everything is ready.
++ Is due to preformed antibodies | Already in the blood.
+- Is treated by a booster dose | No link.
++ Causes an immediate thrombosis | The graft is lost.
+E: The antibodies are there before the graft.
+H: Something was waiting in the blood of the patient.
+V: vfem14
+
+Q: Mechanisms of tumor escape:
++ Loss of MHC class I | The CD8 cells are blind.
+- Activation of the CD8 T cells | It helps the patient.
++ Expression of inhibitory molecules | The brake.
++ Recruitment of regulatory T cells | Calm.
+E: Hide, brake, calm, recruit, exhaust.
+H: Which one would kill the tumor?
+V: vfem12
+
+Q: Vaccination:
++ Is a controlled exposure to an antigen | Without the disease.
+- Gives only a passive protection | Active immunity.
++ Produces memory cells | Faster and stronger response.
++ May need a booster dose | When immunity wanes.
+E: Safe exposure, response, memory.
+H: Does the body receive ready-made antibodies or learn to make them?
+V: vfem16
+
+Q: The secondary immune response, compared with the primary one:
++ Is faster | Memory cells.
+- Is weaker | Stronger.
++ Gives a higher level of antibodies | Memory cells.
+- Is carried out by naive lymphocytes | By memory cells.
+E: Same antigen again: faster and stronger.
+H: What do you do better the second time?
+V: vfmt13
+
+Q: Cytotoxic T lymphocytes (CD8):
++ Kill the infected cells | Viruses.
+- Secrete antibodies | Plasma cells.
++ Recognize antigens on MHC class I | All the cells with a nucleus.
+- Belong to the innate immunity | Adaptive.
+E: CD8 and MHC I kill, CD4 and MHC II help.
+H: Remember the rule of 8: 8 x 1 = 4 x 2.
+V: vfmt13
+
+Q: Which mechanisms take part in the antiviral defense?
++ Type I interferons | They block the replication.
++ NK cells | They kill the infected cells.
+- Eosinophil granules | Parasites.
++ Cytotoxic T cells | They remove the reservoir.
+E: The virus is inside the cell: block it or kill the cell.
+H: One of them fights worms.
+V: vfem13
+
+Q: Roles of the immune system:
++ Defense against infections | Main role.
++ Defense against tumors | Immunotherapy.
+- Transport of oxygen | Red cells.
++ Repair of tissues | Regeneration and scars.
+E: It defends, repairs, and can also harm (allergy, autoimmunity, rejection).
+H: One job belongs to other cells of the blood.
+V: vfmid11
+
+Q: Roles of antibodies:
++ Neutralize the toxins | They block them.
++ Activate the complement | Classical pathway.
+- Kill the cells by perforin | CD8 T cells and NK cells.
++ Help phagocytosis | Opsonization.
+E: Block, label, activate.
+H: One of these weapons belongs to a cell, not to a protein of the blood.
+V: vfem16
+
+Q: Physical and chemical barriers include:
++ Skin | First barrier.
++ Mucus and cilia | Airways.
+- Memory lymphocytes | Adaptive immunity.
++ Acidity of the stomach | Chemical barrier.
+E: The microbe is stopped before it enters.
+H: Three of them act before the microbe is inside.
+V: vfmid11
+
+Q: Adaptive immunity is carried out by:
++ B lymphocytes | Antibodies.
+- Neutrophils | Innate.
++ T lymphocytes | They kill or help.
+- Macrophages | Innate.
+E: Adaptive immunity: B and T lymphocytes.
+H: Which cells learn, and which cells are always ready?
+V: vfmid08
+
+Q: Type I hypersensitivity:
++ Is mediated by IgE | On the mast cells.
+- Appears after several days | Within minutes.
++ Causes a release of histamine | Mast cells.
++ Can cause anaphylaxis | Most severe form.
+E: IgE, mast cells, histamine, minutes.
+H: Think of a severe allergy to peanuts: how fast is it?
+V: vfem17

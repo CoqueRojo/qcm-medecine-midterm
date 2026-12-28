@@ -61,6 +61,7 @@ window.EFM2TOOLS = (() => {
 
   /* ---------- what is new on the site, the latest first: [day, address, what] ---------- */
   const NEWS = [
+    ['2026-12-28', '#/final/vf', 'Vital Functions & First Aid, new final exams: the real questions of Pr Haoudar and close copies of them. 186 new questions'],
     ['2026-12-28', '#/final/anat3', 'Anatomy 3, new final exams: almost only real questions of the profs with a sure correction, the mock included, and close copies of them. 184 new questions'],
     ['2026-12-28', '#/traps/bioc', "Biochem MCQs set: confirmed as the prof's own questions. The three neuro tests, whose author nobody knows, are now marked 'author not confirmed'"],
     ['2026-12-28', '#/mock/anat3', 'Mock exams: a new section in every module for the papers sent on Evalbox, with the official correction. Anatomy 3 first, 30 questions'],

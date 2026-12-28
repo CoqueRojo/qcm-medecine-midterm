@@ -165,12 +165,14 @@
       let cases = 0;
       const score = q => { const w = likely(q) * wt(q) * rank(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
       const take = (c, k) => {
-        const sides = [at[c].filter(sure), at[c].filter(q => !sure(q))].map(l => l.map(q => [score(q), q]).sort((a, b) => b[0] - a[0]).map(x => x[1]));
+        // the variants not seen lately go before every other AI question
+        const tier = q => q.v && wt(q) >= 1 ? 1 : 0;
+        const sides = [at[c].filter(sure), at[c].filter(q => !sure(q))].map(l => l.map(q => [tier(q), score(q), q]).sort((a, b) => b[0] - a[0] || b[1] - a[1]).map(x => x[2]));
         for (; k > 0; k--) {
           let s = rnd() < share ? 0 : 1, q = null;
           for (let turn = 0; turn < 2 && !q; turn++, s = 1 - s) while (sides[s].length && !q) {
             // the first one with a wanted number of right options, among the best placed; else simply the first
-            const l = sides[s], near = s ? l.filter(q => q.v).length : 0;
+            const l = sides[s], near = s ? l.filter(tier).length : 0;
             const w = l.slice(0, strict ? l.length : near || Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
             const x = l.splice(Math.max(0, w), 1)[0];
             if (x.cat === 'cas' && (cases >= maxCas || used.filter(y => y.case === x.case).length >= 2)) continue;
