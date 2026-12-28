@@ -1,0 +1,818 @@
+// Art and Medicine, 28 Dec 2026. No real paper of this part was found: the questions copy the form of the 15 real questions of
+// History of Medicine by the same professor (V: = the question whose form is copied). Always 1 right option, short stem, 4 short options.
+STYLE Pr M. Fourtassi
+
+# CH A0
+Q: The motto of the booklet says that medicine treats disease and that art helps us to:
+- Replace the treatment | Art never replaces care.
+- Discover the diagnosis | This is clinical reasoning.
++ Understand life with it | What it means to live with a disease.
+- Forget the disease | Not its aim.
+E: Medicine treats the disease, art helps us understand what it means to live with it.
+S: 5
+H: One looks at the disease, the other one at the person who has it.
+V: hm08
+
+Q: Science and art, in medicine, are described as:
+- Opposed to each other | The classic trap.
++ Complementary | Different, but useful together.
+- Identical | They do not seek the same thing.
+- Unrelated | They meet in care.
+E: Science explains, art explores. Care needs both.
+S: 4
+H: Do they fight, or do they help each other?
+V: hm02
+
+Q: Which statement best reflects the place of art in medical training?
+- It replaces clinical reasoning | Never.
+- It replaces technical skills | Never.
++ It enriches the use of knowledge | It does not replace it.
+- It is only a form of leisure | It trains real skills.
+E: Art will never replace knowledge, reasoning or technique: it enriches them.
+S: 4
+H: Beware of the verb "replace".
+V: hm04
+
+Q: In medicine, science seeks mainly to:
++ Explain phenomena | Mechanisms and hypotheses.
+- Explore emotions | This is art.
+- Tell life stories | This is art.
+- Suspend judgement | This is art.
+E: Science explains and tests, art explores experiences and meanings.
+S: 4
+H: Which verb belongs to a laboratory?
+V: hm08
+
+Q: In medicine, art seeks mainly to:
+- Test hypotheses | This is science.
+- Identify mechanisms | This is science.
+- Measure results | This is science.
++ Explore experiences | Emotions and meanings.
+E: Art asks what it is like to live with the disease.
+S: 4
+H: Three options need numbers or a protocol.
+V: hm08
+
+Q: Looking at a painting trains mainly:
+- The sense of touch | Not this one.
++ The attention to details | A light, a posture, a gaze.
+- The memory of dates | Not its aim.
+- The speed of a decision | It asks us to slow down.
+E: A detail, a posture or a gaze can change the whole meaning.
+S: 3
+H: What do you do in front of a painting, before you speak?
+V: hm13
+
+Q: Music helps us mainly to perceive:
+- Clinical signs on the skin | This is for the eye.
+- The cause of a disease | This is science.
++ Emotions we cannot name | Or explain.
+- The rules of a protocol | Not music.
+E: Music expresses what words sometimes cannot say.
+S: 4
+H: What do you feel with a melody without words?
+V: hm13
+
+Q: Two patients with the same disease:
+- Need exactly the same care | The person counts too.
+- Have the same emotions | They differ.
+- Have the same life plans | They differ.
++ May live it differently | Fears, values, history.
+E: The disease is the same, the experience is not.
+S: 3
+H: The disease has the same name. And the lives?
+V: hm04
+
+Q: Which of the following is NOT one of the gains that art brings to a future physician?
+- Deeper listening | It is a gain.
+- More authentic empathy | It is a gain.
++ A faster diagnosis | Not in the list.
+- Critical reflection | It is a gain.
+E: Art asks us to slow down, not to go faster.
+S: 4
+H: Does art make us go faster, or slow down?
+V: hm14
+
+Q: According to the booklet, authentic empathy means:
++ Trying to understand | Without thinking that we already know.
+- Knowing what the other feels | We never know it for sure.
+- Feeling the same pain | Not needed.
+- Agreeing with the patient | Not needed.
+E: We try to understand, without assuming that we already know.
+S: 5
+H: Empathy is an effort, not a certainty.
+V: hm06
+
+Q: Stories and novels teach the future physician mainly to:
+- Memorise symptoms | Not their aim.
++ Adopt several perspectives | Conflicting emotions, hidden wounds.
+- Find the only right answer | There may be several.
+- Write medical reports | Not their aim.
+E: In a story, each character sees the same event in another way.
+S: 4
+H: In a novel, how many characters tell the same event?
+V: hm13
+
+Q: To approach the course of Art and Medicine, the booklet recommends:
+- Looking for the right answer | It says the opposite.
+- Finding a hidden message | It says the opposite.
+- Learning the works by heart | Not its aim.
++ Being curious | And accepting not to understand at once.
+E: Be curious, observe, accept not to understand at once.
+S: 5
+H: Which attitude leaves the door open?
+V: hm04
+
+Q: Openness to human complexity means that a person is more than:
++ A diagnosis | Or a symptom, or a category.
+- A story | The story is what we look for.
+- A history | It is a part of the person.
+- A set of values | They are a part of the person.
+E: A person cannot be reduced to a diagnosis, a symptom or a category.
+S: 5
+H: What do people risk becoming in a hospital file?
+V: hm06
+
+# CH A1
+Q: The word observation means:
+- Giving a meaning to what we see | This is interpretation.
++ Describing what is visible | Without a meaning yet.
+- Guessing what is hidden | This is not observation.
+- Judging a behaviour | This is not observation.
+E: First describe, then interpret.
+S: 6
+H: Imagine a camera: what can it do, and what can it not do?
+V: hm06
+
+Q: The word interpretation means:
++ Giving a meaning to what we see | After the description.
+- Describing what is visible | This is observation.
+- Counting the visible signs | This is observation.
+- Taking a photograph of the scene | This is only a record.
+E: One observation may have several interpretations.
+S: 6
+H: It comes after observation. What does it add?
+V: hm06
+
+Q: "The patient avoids eye contact." This sentence is:
+- A diagnosis | No disease is named.
+- An interpretation | No meaning is given.
++ An observation | It describes what is visible.
+- A judgement | Nothing is judged.
+E: It describes a fact. "The patient is ashamed" would be an interpretation.
+S: 6
+H: Could a camera record it?
+V: hm02
+
+Q: "The patient is hiding something from me." This sentence is:
+- An observation | Nobody can see it.
+- A clinical sign | It is not a sign.
+- A measurement | Nothing is measured.
++ An interpretation | A meaning given to a behaviour.
+E: The behaviour is seen, its meaning is supposed.
+S: 6
+H: Did the doctor see it, or think it?
+V: hm02
+
+Q: The painting "The Doctor", studied in the booklet, was made by:
++ Luke Fildes | A physician beside a sick child.
+- Leonardo da Vinci | Vitruvian Man.
+- Henry Carter | Gray's Anatomy.
+- Andreas Vesalius | Fabrica.
+E: Fildes shows a physician who sits and observes a sick child.
+S: 7
+H: Three names belong to the history of anatomy.
+V: hm07
+
+Q: In the painting "The Doctor", the physician is shown:
+- Operating on a child | No procedure is seen.
+- Talking to the parents | He looks at the child.
++ Observing a sick child | Without a visible procedure.
+- Writing a prescription | Not in the scene.
+E: He seems to do nothing, but his attention is an action.
+S: 7
+H: What does he do with his hands? And with his eyes?
+V: hm02
+
+Q: In front of "The Doctor", a worried parent may see:
+- A competent, attentive doctor | This is the medical student.
++ A doctor who does nothing | Stillness is read as helplessness.
+- A doctor who thinks before deciding | This is the experienced physician.
+- A doctor who is too tired | Not in the booklet.
+E: The same stillness is attention for one person and helplessness for another.
+S: 8
+H: For a parent who is afraid, what does stillness look like?
+V: hm04
+
+Q: The four different readings of "The Doctor" illustrate mainly that:
+- Only the physician is right | No reading is the only one.
+- The painting is not clear | Not the lesson.
+- The parents are always wrong | The booklet does not say it.
++ Each observer has a lens | Experience, emotions, biases.
+E: We see through our experience, our emotions and our biases.
+S: 8
+H: The painting does not change. What changes?
+V: hm04
+
+Q: In "The Doctor", the presence of the parents reminds us that:
+- They should leave the room | Not the lesson.
++ Illness affects the family | They also suffer.
+- They know the diagnosis | Not the lesson.
+- They must decide alone | Not the lesson.
+E: The family also has fears, needs and questions.
+S: 7
+H: Who else suffers in this room?
+V: hm11
+
+Q: A wrinkled nose with a raised upper lip suggests:
+- Surprise | Wide eyes and open mouth.
+- Sadness | Mouth corners down.
++ Disgust | The nose is the key.
+- Confidence | A calm face.
+E: Disgust is read on the nose and the upper lip.
+S: 11
+H: Think of the face you make with a bad smell.
+V: hm03
+
+Q: Wide-open eyes, dilated pupils and raised brows suggest:
++ Surprise | With an open mouth.
+- Contempt | One brow and one lip.
+- Anger | Narrow eyes.
+- Sadness | Drooping eyelids.
+E: Surprise opens everything: eyes, pupils, brows and mouth.
+S: 11
+H: Something happens that you did not expect. Make the face.
+V: hm03
+
+Q: Narrowed eyes, furrowed brows and a clenched jaw suggest:
+- Fear | Wide eyes, pale face.
+- Disappointment | A lowered gaze.
+- Confusion | A tilted head.
++ Anger | Everything is tense.
+E: Anger closes the eyes and the jaw.
+S: 9
+H: Which emotion makes you close your teeth?
+V: hm03
+
+Q: One raised brow, a sideways glance and a curled upper lip suggest:
+- Surprise | Both brows are raised.
++ Contempt | Often with the head back.
+- Fear | Both eyes are wide open.
+- Sadness | The mouth goes down.
+E: Contempt looks from above and from the side, on one half of the face.
+S: 10
+H: It is the face of a person who feels superior.
+V: hm03
+
+Q: Which statement best reflects the value of a facial expression?
+- It proves the emotion | The classic trap.
+- It is the same in every culture | Culture changes it.
++ It is only a clue | To be checked by dialogue.
+- It is never useful | It is a clue.
+E: An expression can be hidden, exaggerated or shaped by culture.
+S: 8
+H: Avoid the two extremes: proof, or no value.
+V: hm04
+
+Q: Careful observation helps the physician mainly to avoid:
+- Long consultations | Not the point.
++ Hasty conclusions | Look before you conclude.
+- Clinical examination | It is a part of it.
+- Contact with the family | Not the point.
+E: Look first, keep several explanations open, then conclude.
+S: 6
+H: What happens when we interpret too fast?
+V: hm13
+
+Q: An observer who has empathy:
+- Loses all objectivity | Not what the booklet says.
+- Always finds the diagnosis | Not guaranteed.
+- No longer needs to observe | The opposite.
++ Perceives more things | Empathy widens the view.
+E: Empathy broadens what the observer can perceive.
+S: 11
+H: Does empathy close the eyes, or open them?
+V: hm04
+
+# CH A2
+Q: Narrative medicine was developed in particular by:
+- Paul Kalanithi | A neurosurgeon who told his illness.
+- Marshall Rosenberg | Nonviolent Communication.
++ Rita Charon | An American physician.
+- Luke Fildes | The painter of "The Doctor".
+E: Rita Charon brought the patient's story into practice.
+S: 12
+H: She is an American physician and researcher.
+V: hm15
+
+Q: The three dimensions of narrative medicine are:
++ Listen, understand, respond | In this order.
+- Observe, measure, prescribe | Not these ones.
+- Stop, breathe, proceed | This is the STOP tool.
+- Read, write, publish | Not these ones.
+E: Welcome the story, recognise its meaning, adapt the care.
+S: 12
+H: Imagine a patient who tells a story: what do you do first, next, and at the end?
+V: hm07
+
+Q: Narrative medicine and scientific medicine are:
+- In competition | The classic trap.
+- Two successive stages | They work together.
+- The same approach | They are different.
++ Complementary | Data and experience.
+E: Medical data and lived experience complete each other.
+S: 12
+H: Does the story replace the scan?
+V: hm02
+
+Q: In narrative medicine, "to respond" means to:
+- Answer the telephone | A trap on the word.
++ Adapt care to the person | To the lived experience.
+- Correct the patient's story | It must be welcomed.
+- Give the diagnosis quickly | Not this dimension.
+E: Listen, understand, then adapt the care to this person.
+S: 12
+H: Two dimensions are about receiving the story. What does the third one change?
+V: hm06
+
+Q: Paul Kalanithi, whose memoir is studied in the booklet, was:
+- A painter with depression | Not him.
+- A musician with deafness | Not him.
++ A neurosurgeon with cancer | Of the lung.
+- A psychologist with AIDS | Not him.
+E: A young neurosurgeon who became a patient with lung cancer.
+S: 13
+H: He knew scans very well, and one day the scan was his.
+V: hm15
+
+Q: Paul Kalanithi's memoir describes mainly his transition from:
++ Physician to patient | From the coat to the gown.
+- Student to professor | Not the subject.
+- Patient to physician | The opposite direction.
+- Surgeon to painter | Not the subject.
+E: He passes to the other side of the bed.
+S: 13
+H: Be careful with the direction of the change.
+V: hm03
+
+Q: "But this scan was different: it was my own." This sentence illustrates:
+- An error of the radiologist | Not the meaning.
+- The progress of imaging | Not the meaning.
+- A refusal of treatment | Not the meaning.
++ A fragile boundary | Between physician and patient.
+E: The physician may be the next patient.
+S: 13
+H: Who reads the scan, and whose scan is it?
+V: hm11
+
+Q: "Why was I so authoritative in a surgeon's coat but so meek in a patient's gown?" This sentence illustrates:
+- A problem of clothing | A trap.
++ An imbalance of power | Between doctor and patient.
+- A lack of medical knowledge | He is a surgeon.
+- A conflict between surgeons | Not the meaning.
+E: Empathy begins when we see this imbalance and give dignity back to the patient.
+S: 13
+H: The same man feels strong in one role and weak in the other.
+V: hm11
+
+Q: "Maybe I was just freaking myself out." This sentence illustrates that denial can be:
+- A sign of stupidity | He is a neurosurgeon.
+- A lie to the doctor | Not the meaning.
++ A temporary refuge | To be respected.
+- A mental disease | Not the meaning.
+E: Denial may protect for a time. Respect it and leave the door open.
+S: 14
+H: He knows a lot about medicine. So why does he say it?
+V: hm11
+
+Q: "And with that, the future I had imagined... evaporated." This sentence illustrates illness as:
++ A rupture in one's story | The plans disappear.
+- A failure of the treatment | Not the meaning.
+- A punishment for a fault | Not the meaning.
+- A return to childhood | Not the meaning.
+E: Patients may grieve their plans, their identity and their dreams.
+S: 15
+H: What does he lose, before he loses his life?
+V: hm11
+
+Q: "I feel trapped in my body." In a patient's story, this sentence is:
+- A silence | Something is said.
+- A clinical sign | It is not a sign.
+- A diagnosis | It is not a diagnosis.
++ A metaphor | An image to express the experience.
+E: An image says what the facts do not say.
+S: 15
+H: Is the patient really in a prison?
+V: hm02
+
+Q: Which of the following does NOT shape the patient's story beyond the facts?
+- The tone of the voice | It does.
+- The silences | They do.
++ The hospital's budget | Not in the list.
+- The metaphors | They do.
+E: Voice, metaphors, silences, emotions and priorities.
+S: 15
+H: One option does not come from the patient.
+V: hm14
+
+Q: The question "Can you tell me how this illness has changed your life?" is useful mainly to:
+- Save time | Not its aim.
++ Open a richer story | A simple, open question.
+- Confirm the diagnosis | Not its aim.
+- Test the patient's memory | Not its aim.
+E: An open question lets the patient say what matters.
+S: 15
+H: Can the patient answer it with only yes or no?
+V: hm13
+
+Q: Reflective writing is mainly:
+- A medical report | The classic trap.
+- A letter to the patient's family | Not this.
+- A scientific article | Not this.
++ A personal learning tool | We step back and question ourselves.
+E: It is about the experience and our reactions, not about the file.
+S: 16
+H: Who is this text useful for, the file or the writer?
+V: hm06
+
+Q: The aim of reflective writing is to:
++ Turn an experience into learning | Not to give a perfect answer.
+- Find the perfect answer | The booklet says the opposite.
+- Judge the patient's behaviour | We question our own reactions.
+- Prepare a legal defence for the doctor | Not its aim.
+E: What happened, what did I feel, what could I do differently?
+S: 16
+H: Its last question is "What could I do differently?".
+V: hm08
+
+# CH A3
+Q: Listening is described in the booklet as an act that is:
+- Only cognitive | Incomplete.
+- Only emotional | Incomplete.
++ Cognitive and emotional | Both together.
+- Automatic and mechanical | This would be hearing.
+E: We listen with the head and with the heart.
+S: 17
+H: We must understand the message and be touched by it.
+V: hm02
+
+Q: Among the dimensions of listening, hearing means:
++ Perceiving sounds and words | First level.
+- Grasping the meaning of words | This is understanding.
+- Giving full attention | This is being present.
+- Avoiding any judgement | This is welcoming.
+E: Hearing is the ear, understanding is the meaning.
+S: 17
+H: What does the ear do alone?
+V: hm06
+
+Q: Among the dimensions of listening, being present means:
+- Arriving on time | A trap on the word.
+- Speaking to the patient first | Not this.
+- Staying in the same room only | Not enough.
++ Giving our full attention | Nothing else in mind.
+E: The body in the room is not enough: the attention must be there.
+S: 17
+H: You can be in the room and still be absent.
+V: hm06
+
+Q: In the comparison between music and care, rhythm corresponds to:
+- The words spoken | These are the notes.
++ The rate of speech | Fast, slow, hesitant.
+- The volume of the voice | This is intensity.
+- The quality of the voice | This is timbre.
+E: Notes: words. Rhythm: speech rate. Intensity: volume. Timbre: tone.
+S: 18
+H: In music, rhythm is about time.
+V: hm02
+
+Q: In the comparison between music and care, timbre corresponds to:
+- The volume of the voice | This is intensity.
+- The pauses of the patient | These are the silences.
++ The tone of the voice | Its quality.
+- The rate of speech | This is rhythm.
+E: Timbre is the colour of the voice, not its strength.
+S: 18
+H: Two singers sing the same note with the same strength. What is different?
+V: hm02
+
+Q: In the comparison between music and care, intensity corresponds to:
++ The volume of the voice | Its strength.
+- The tone of the voice | This is timbre.
+- The words spoken | These are the notes.
+- The hesitations | This is rhythm.
+E: Intensity: strong or weak. Timbre: the quality.
+S: 18
+H: Think of the volume button.
+V: hm02
+
+Q: The same sentence said in a hesitant, trembling voice may suggest:
+- Frustration | Angry voice.
+- Determination | Firm voice.
+- Indifference | Not in the booklet.
++ Anxiety | A need to be reassured.
+E: Trembling: anxiety. Angry: injustice. Slow and weak: exhaustion.
+S: 18
+H: When does your own voice tremble?
+V: hm03
+
+Q: The same sentence said slowly, weakly, with long pauses may suggest:
+- Anger | A strong voice.
++ Exhaustion | Or discouragement.
+- Joy | Not in the booklet.
+- Determination | A firm voice.
+E: The energy is gone: discouragement or exhaustion.
+S: 18
+H: What is missing in this voice?
+V: hm03
+
+Q: The same sentence said in a determined tone may suggest:
+- A refusal of any care | Not this.
+- A deep discouragement | Slow and weak voice.
++ A will to find solutions | The patient engages in care.
+- A need to be reassured | Trembling voice.
+E: The patient wants to act and to take part in the care.
+S: 18
+H: This patient does not give up.
+V: hm03
+
+Q: Which statement best reflects a monotone voice?
++ It does not prove an absence of emotion | A clue, not a proof.
+- It always means that the patient is calm | The classic trap.
+- It always means that the patient is lying | No.
+- It shows that the patient is cured | No.
+E: The voice gives clues, to be explored through dialogue.
+S: 18
+H: Beware of the word "always".
+V: hm04
+
+Q: In the medical humanities, cinema is used as a mirror of:
+- Technical progress | Not the idea.
+- The film director's life | Not the idea.
+- The rules of the hospital | Not the idea.
++ The patient and ourselves | Our own reactions.
+E: The film shows the patient's humanity and our own reactions.
+S: 19
+H: In a mirror you see others behind you, and first of all someone else.
+V: hm02
+
+Q: In a film, framing, lighting and editing may suggest:
+- The diagnosis of the actor | No.
++ The isolation of a character | Or closeness, or vulnerability.
+- The date of the story only | No.
+- The cost of the production | No.
+E: The camera can isolate a character or bring the viewer closer.
+S: 19
+H: What do you feel when a small character is alone in a big dark image?
+V: hm13
+
+Q: A character smiles while being deeply sad. This illustrates that:
+- A smile is always a proof of joy | The classic trap.
+- Films always lie to us | Not the lesson.
++ Emotions are not always visible | The same with patients.
+- Sadness does not exist | No.
+E: What we see is not always what the person lives.
+S: 20
+H: Compare what is seen and what is lived.
+V: hm11
+
+Q: According to the booklet, art teaches us to:
+- Guess what others feel | It says the opposite.
++ Keep trying to understand | With attention.
+- Hide our own emotions | Not its aim.
+- Avoid any ambiguity | It teaches us to accept it.
+E: Art does not teach us to guess, it teaches us to be attentive.
+S: 20
+H: Is it about being sure, or about staying attentive?
+V: hm08
+
+Q: In a film, silence has:
+- One fixed meaning | The classic trap.
+- No meaning at all | It says a lot.
+- The meaning of an error | No.
++ Several possible meanings | It depends on the scene.
+E: Emotion, reflection, hesitation, lack of words: the context decides.
+S: 19
+H: No element of a film has a universal meaning.
+V: hm04
+
+# CH A4
+Q: Emotional intelligence is mainly the ability to:
+- Hide emotions | Not its aim.
++ Understand and use emotions | Recognise and regulate them too.
+- Always stay calm and positive | The classic trap.
+- Read other people's thoughts | Nobody can.
+E: Recognise, understand, regulate and use emotions in a constructive way.
+S: 21
+H: It does not remove the emotions. What does it do with them?
+V: hm06
+
+Q: Which of the following is NOT one of the five dimensions of emotional intelligence?
+- Self-awareness | First dimension.
+- Motivation | Third dimension.
+- Empathy | Fourth dimension.
++ Memory | Not in the list.
+E: Self-awareness, regulation, motivation, empathy, interpersonal skills.
+S: 21
+H: One option is useful for exams, not for emotions.
+V: hm14
+
+Q: The social style that values facts, logic and precision is:
++ Analytical | Understand before deciding.
+- Driver | Act and decide.
+- Amiable | Relationships.
+- Expressive | Ideas and exchanges.
+E: The analytical style wants to understand before deciding.
+S: 22
+H: Who asks for all the results before giving an opinion?
+V: hm02
+
+Q: The social style that values action, efficiency and control is:
+- Amiable | Harmony.
+- Expressive | Novelty.
++ Driver | Direct, sometimes impatient.
+- Analytical | Precision.
+E: The driver decides fast and may look authoritarian.
+S: 23
+H: Who holds the wheel?
+V: hm02
+
+Q: The social style that values harmony and avoids conflict is:
+- Driver | Direct and demanding.
++ Amiable | Warm, a good listener.
+- Analytical | Reserved, precise.
+- Expressive | Lively, spontaneous.
+E: The amiable style is warm, but may find it hard to say no.
+S: 23
+H: This person listens a lot and does not like to say no.
+V: hm02
+
+Q: Which statement best reflects the four social styles?
+- The driver is the best style | None is the best.
+- A person must change style | We adapt, we do not change.
+- They are mental diseases | No.
++ No style is superior | Recognise yours and adapt.
+E: Know your style and adapt to the person in front of you.
+S: 24
+H: Is there a winner?
+V: hm04
+
+Q: In the Big Five model, conscientiousness refers to:
+- Curiosity and creativity | Openness.
+- Sociability and energy | Extraversion.
++ Organisation and discipline | Reliability.
+- Sensitivity to stress | Neuroticism.
+E: Organised, reliable, persevering, sometimes perfectionist.
+S: 25
+H: Who always gives the work on time?
+V: hm06
+
+Q: In the Big Five model, neuroticism refers to:
++ Sensitivity to stress | Negative emotions.
+- Trust in others | Agreeableness.
+- Curiosity for novelty | Openness.
+- Discipline at work | Conscientiousness.
+E: Its other side is called emotional stability.
+S: 25
+H: The other name of this dimension is "emotional stability".
+V: hm06
+
+Q: According to the Dunning-Kruger effect, a person with limited skills may:
+- Refuse to learn | Not the effect.
+- Know his or her exact level | The opposite.
+- Underestimate the others' age | A trap.
++ Overestimate his or her level | The person does not see the limits.
+E: The less we know, the less we see what is missing.
+S: 26
+H: Can you see your mistakes if you do not know the subject?
+V: hm01
+
+Q: The "reality gap" is the difference between:
+- Two diagnoses | Not this.
++ Self-image and behaviour | Who we think we are, and how we act.
+- Theory and practice | Not this.
+- Rich and poor patients | Not this.
+E: I think I am patient, but my colleagues see me impatient.
+S: 26
+H: Ask yourself, then ask your colleagues.
+V: hm06
+
+Q: In the STOP technique, the letter O means:
+- Organise | The classic trap.
+- Operate | No.
++ Observe | What you feel, what happens.
+- Order | No.
+E: Stop, Take a breath, Observe, Proceed.
+S: 27
+H: After the breath, you look at yourself and at the situation.
+V: hm06
+
+Q: In the STOP technique, the letter P means:
+- Pause | The classic trap: the pause is the first step.
++ Proceed | With a chosen response.
+- Protect | No.
+- Prescribe | No.
+E: The last step is an action that you have chosen.
+S: 27
+H: The pause has already been made with the first letter. What remains?
+V: hm06
+
+Q: A patient says: "All you care about is money!" The response that shows emotional regulation is:
+- "Go to the public hospital then." | Impulsive.
+- "You have no right to say that." | Impulsive.
+- "I will not answer you any more." | Not a regulated response.
++ "I understand that you are worried." | Then explain what can be done.
+E: Recognise the worry behind the attack, then explain.
+S: 27
+H: Look behind the attack: what does the patient feel?
+V: hm11
+
+Q: Intrinsic motivation comes mainly from:
++ Interest and meaning | From the inside.
+- Money and bonuses | Extrinsic.
+- Fear of the evaluation | Extrinsic.
+- Promotion and prestige | Extrinsic.
+E: Intrinsic: pleasure and meaning. Extrinsic: reward and constraint.
+S: 28
+H: What would remain if nobody gave you a reward?
+V: hm01
+
+Q: Cognitive empathy means:
+- Feeling the same pain | Emotional side.
+- Agreeing with the patient | The classic trap.
++ Understanding the other | The thoughts and concerns of the patient.
+- Accepting every request | Not empathy.
+E: Cognitive: understand. Emotional: feel. Behavioural: show it.
+S: 29
+H: "Cognitive" is about the mind.
+V: hm06
+
+Q: Behavioural empathy means:
+- Correcting the patient's behaviour | A trap on the word.
++ Showing that we understand | The patient can perceive it.
+- Feeling the patient's distress | Emotional empathy.
+- Imitating the patient's gestures | Not this.
+E: It is not enough to understand: the patient must see it.
+S: 30
+H: How does the patient know that you have understood?
+V: hm06
+
+Q: Emotional validation means:
+- Approving the behaviour | The classic trap.
+- Accepting all the requests | No.
+- Saying that nothing is serious | The opposite.
++ Recognising the feelings | They are real.
+E: The feeling is real, even if we do not agree with the behaviour.
+S: 31
+H: You can accept the feeling and refuse the behaviour.
+V: hm06
+
+Q: Nonviolent Communication was developed by:
+- Rita Charon | Narrative medicine.
+- Paul Kalanithi | Memoir of a patient.
++ Marshall Rosenberg | Four components.
+- Leonardo da Vinci | Renaissance artist.
+E: Rosenberg: observation, feeling, need, request.
+S: 32
+H: Two of the names belong to the chapter on stories, one to the Renaissance.
+V: hm15
+
+Q: The four components of Nonviolent Communication are:
++ Observation, feeling, need, request | In this order.
+- Stop, breath, observation, action | The STOP technique.
+- Listening, meaning, answer, cure | Close to narrative medicine.
+- Judgement, blame, order, threat | The opposite.
+E: Say the fact, your feeling, your need, then ask.
+S: 32
+H: It starts with a fact and ends with a question to the other person.
+V: hm07
+
+Q: "You arrived more than thirty minutes late." In Nonviolent Communication, this sentence is:
+- A request | Nothing is asked.
+- A feeling expressed | No emotion is named.
+- A personal need | No need is expressed.
++ An observation | A fact without judgement.
+E: A fact, without "always" or "you do not respect me".
+S: 32
+H: Could you check it with a watch?
+V: hm11
+
+Q: Being assertive means:
+- Being aggressive | The classic trap.
++ Setting limits with respect | Neither passive nor aggressive.
+- Accepting everything | This is passivity.
+- Avoiding any disagreement | This is passivity.
+E: Between passivity and aggression: say no with respect.
+S: 34
+H: Look for the middle way between two extremes.
+V: hm06
+
+Q: In a disagreement with a patient, the first aim is to:
+- Convince the other person | The classic trap.
+- End the discussion | No.
++ Understand the divergence | Then look for a solution.
+- Call another doctor | Not the first aim.
+E: Understand first, convince later, if needed.
+S: 33
+H: Before you answer, what do you need to know?
+V: hm08

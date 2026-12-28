@@ -1,0 +1,1252 @@
+// Variants of the 15 real questions of History of Medicine (midterm 2025-26), 28 Dec 2026. V: = the real question that is copied.
+// Style: always 1 right option, a short stem that ends with a colon or asks "which", 4 short options taken from other periods of the
+// booklet ("The word X means", "is credited with", "marked the transition to", "resulted mainly from", "was NOT").
+STYLE Pr M. Fourtassi
+
+# CH H0
+Q: The history of medicine, as presented in the booklet, is mainly:
+- A list of discoveries in chronological order | It is not just a list.
+- A collection of dates and names to memorise | The booklet says the opposite.
++ An attempt to understand and overcome suffering | A history of human thought.
+- A proof that ancient medicine was useless | Old practices must be read in their time.
+E: The history of medicine tells how humans tried to understand and overcome suffering.
+S: 3
+H: Think of the aim of the course. What do all the healers of all times share?
+V: hm08
+
+Q: The central paradox of the history of medicine is that:
++ The questions persist while the answers change | Pain and fear stay, explanations change.
+- The answers persist while the questions change | It is the opposite.
+- The remedies are the same in every period | They change with the theories.
+- The diseases have disappeared with progress | They have not.
+E: Pain, fear and the wish to heal stay. Explanations and methods change.
+S: 3
+H: Imagine a healer of ancient Egypt and a doctor of today. What would they share, and what would they not?
+V: hm08
+
+Q: In the framework of balance and harmony, disease is understood as:
+- A divine punishment | This is the framework of faith.
+- A lesion seen under the microscope | This is the framework of evidence.
++ A disturbance between bodily elements | Health is an equilibrium.
+- An invasion by a germ | This is the germ theory.
+E: Health is an equilibrium. The four humours are the example of the booklet.
+S: 3
+H: The name of the framework contains the answer: what is the opposite of balance?
+V: hm01
+
+Q: In the framework of faith and divine will, illness is understood mainly as:
+- An imbalance of the humours | Framework of balance.
++ A test or a punishment | A meaning beyond the body.
+- A lesion of an organ | Framework of evidence.
+- A genetic mutation | Molecular pathology.
+E: Illness has a meaning beyond the body. Religious institutions also gave care and shelter.
+S: 3
+H: Which explanation does not look for a cause inside the body?
+V: hm01
+
+Q: Which of the following is NOT one of the four dimensions of progress in medicine?
+- Scientific progress | Do we understand better?
+- Therapeutic progress | Do we treat better?
+- Ethical progress | Do we respect patients more?
++ Military progress | Not in the list.
+E: The four dimensions are scientific, therapeutic, ethical and social.
+S: 5
+H: Three options ask a question about the patient or the disease.
+V: hm14
+
+Q: Social progress in medicine means that:
+- The body is understood more accurately | Scientific progress.
+- The treatments are more effective | Therapeutic progress.
++ The benefits reach the people who need them | It is about access.
+- The patients give their informed consent | Ethical progress.
+E: A great treatment that few people can have is not a social progress.
+S: 5
+H: Each option belongs to one dimension. Which one speaks of access?
+V: hm03
+
+Q: Which statement best reflects the lesson of humility?
+- Modern medicine should be rejected | The booklet says the opposite.
++ Our knowledge stays open to revision | We too can be wrong.
+- All medical opinions are equally valid | The booklet refuses this idea.
+- Old practices were always better | No, many were harmful.
+E: Be confident enough to act, and humble enough to admit uncertainty.
+S: 5
+H: Future doctors will judge us too. What does this ask of us, without going to an extreme?
+V: hm04
+
+Q: Which statement best reflects the lesson of critical thinking?
+- A treatment used for centuries is effective | A long history proves nothing.
+- A new treatment is always better | Novelty proves nothing.
++ A claim must be judged on its evidence | Not on its age or its novelty.
+- A respected physician is always right | Authority proves nothing.
+E: Neither age, nor novelty, nor authority proves that a treatment works.
+S: 5
+H: Two options are opposite mistakes. Look for the rule that avoids both.
+V: hm04
+
+Q: The frameworks of balance, faith and evidence:
+- Followed one another in three stages | They are not stages.
++ Often coexisted in the same societies | Side by side.
+- Were invented during the Renaissance | They are much older.
+- Were all rejected by ancient Greece | Balance comes from there.
+E: Beliefs, tradition and observation often lived side by side.
+S: 4
+H: Did a society wait for the end of one idea before starting another?
+V: hm04
+
+Q: The framework of evidence and technology relies mainly on:
+- Prayer and pilgrimage | Framework of faith.
+- The four humours | Framework of balance.
+- The movement of the stars | Not in this framework.
++ Experiment and observation | Dissection, microscope, laboratory.
+E: The body is observed and investigated, from dissection to imaging.
+S: 4
+H: Which option describes a method that can be checked?
+V: hm10
+
+Q: Many harmful practices of the past survived mainly because of:
++ Authority and tradition | They were not questioned.
+- Randomised controlled trials | They did not exist.
+- Informed consent | It came much later.
+- Laboratory results | They would have shown the harm.
+E: Some practices lasted because respected people taught them, not because they worked.
+S: 4
+H: What makes people repeat a gesture without checking it?
+V: hm10
+
+Q: Technological advance and human progress:
+- Always move at the same pace | They do not.
++ Do not automatically go together | Access may stay unequal.
+- Are two names for the same thing | The classic trap.
+- Were both completed in the 20th century | Progress continues.
+E: A sophisticated technology can coexist with unequal access to care.
+S: 5
+H: Think of a very modern hospital that few people can enter.
+V: hm04
+
+# CH H1
+Q: The word anatomy comes from a Greek word that means:
+- Suffering | This is pathos.
+- Nature | This is physis.
++ Dissection | Anatome.
+- Remedy | This is pharmakon.
+E: Anatome means dissection: to cut in order to see the structure.
+S: 7
+H: How do you see the inside of a body?
+V: hm06
+
+Q: In ancient Egypt, knowledge of the organs came mainly from:
++ Embalming the dead | For religious reasons.
+- Public dissections | Not in Egypt.
+- Sculpture of athletes | This is Greece.
+- Care of the gladiators | This is Galen.
+E: Embalming gave a practical knowledge of organs, but its aim was religious.
+S: 8
+H: Which practice of the Egyptians opened the body without a scientific aim?
+V: hm10
+
+Q: Galen's knowledge of anatomy came mainly from:
+- Human dissection | This is why he made errors.
++ Animal dissection | Then applied to humans.
+- Wax models | Much later, in Florence.
+- Printed atlases | Much later.
+E: Galen worked on animals. His errors on human anatomy were repeated for centuries.
+S: 9
+H: Why did his descriptions contain errors about the human body?
+V: hm10
+
+Q: Which statement best reflects dissection in medieval Europe?
+- It was a daily practice in every town | It was rare.
+- It never took place | The classic trap.
++ It was rare but it did take place | On executed criminals, for example.
+- It was reserved for artists | Not in this period.
+E: The body was linked to sin and resurrection, so dissection was limited, but not absent.
+S: 9
+H: Beware of the words "never" and "every".
+V: hm04
+
+Q: "De humani corporis fabrica", published in 1543, was written by:
+- Leonardo da Vinci | He drew the Vitruvian Man.
+- Claudius Galen | More than a thousand years earlier.
+- William Harvey | He described the circulation.
++ Andreas Vesalius | It changed the teaching of anatomy.
+E: Vesalius, 1543: he describes the human body from human dissection.
+S: 10
+H: Two great names of the Renaissance go together. Which one wrote this book?
+V: hm07
+
+Q: Andreas Vesalius is credited with:
+- The invention of the stethoscope | Laennec.
++ A new anatomy based on human dissection | Against the errors of Galen.
+- The theory of the four humours | Ancient Greece.
+- The discovery of the circulation of blood | Harvey.
+E: With Vesalius, anatomy is checked on the human body itself.
+S: 10
+H: Whose errors did he correct, and how?
+V: hm15
+
+Q: Which pair of figures made it possible to find lesions in the living body?
++ Auenbrugger and Laennec | Percussion and auscultation.
+- Vesalius and Leonardo da Vinci | Renaissance anatomy.
+- Burke and Hare | They sold bodies.
+- Gray and Carter | They made an atlas.
+E: Percussion and auscultation link a symptom to a lesion before death.
+S: 11
+H: You need two gestures of the clinical examination.
+V: hm07
+
+Q: Percussion was introduced in 1761 by:
+- René Laennec | He popularised auscultation.
++ Leopold Auenbrugger | Percussion.
+- Robert Knox | An anatomist of Edinburgh.
+- Santiago Ramón y Cajal | The neuron.
+E: Auenbrugger: percussion. Laennec: auscultation.
+S: 11
+H: The classic trap is to mix up percussion and auscultation.
+V: hm13
+
+Q: Events that led to the British Anatomy Act of 1832:
+- The Black Death | Much earlier.
+- The Nuremberg trials | Much later.
++ The murders of Burke and Hare | They sold the bodies.
+- The invention of anaesthesia | No link with bodies.
+E: The lack of bodies created a trade, even murders. The law gave access to unclaimed bodies.
+S: 12
+H: This law regulates the access to bodies. Which scandal showed that it was needed?
+V: hm05
+
+Q: The "resurrectionists" were:
+- Priests who blessed the dead | Not this.
+- Artists who drew the dead | Not this.
+- Surgeons who revived patients | A trap on the name.
++ Thieves who stole the dead | They sold them.
+E: Grave robbers sold bodies to the schools of anatomy.
+S: 11
+H: Why was there a market in bodies in the 19th century?
+V: hm06
+
+Q: Which of the following was NOT a source of knowledge about the body in ancient Greece?
+- Animal dissection | It was a source.
+- Surface anatomy | It was a source.
+- Clinical observation | It was a source.
++ Human dissection | Forbidden or restricted.
+E: The Greeks looked at the body from the outside and dissected animals.
+S: 8
+H: One of these practices was forbidden or restricted.
+V: hm14
+
+Q: Galen explained each part of the body by its purpose. This reasoning is called:
++ Teleological | From the aim of each part.
+- Experimental | From tests.
+- Statistical | From numbers.
+- Molecular | From molecules.
+E: Teleology explains a structure by what it is made for.
+S: 9
+H: The Greek word "telos" means aim.
+V: hm02
+
+Q: The atlas "Gray's Anatomy", first published in 1858, contributed mainly to:
+- The end of all dissection | Dissection continued.
++ The standardisation of knowledge | The same images for everybody.
+- The discovery of the circulation | Harvey did it.
+- The rise of grave robbing | The law had already changed.
+E: The atlas, drawn by Carter, is used beside dissection.
+S: 12
+H: What changes when every student has the same images?
+V: hm14
+
+Q: The paradox of early modern anatomy is:
++ Precise knowledge without better treatment | The bedside changed little.
+- Better treatment without any knowledge | The opposite.
+- More bodies than students to dissect them | Bodies were lacking.
+- More sculptures than anatomical books | Not the paradox.
+E: The body was drawn with great precision, but patients were not treated better.
+S: 11
+H: What did this new knowledge change for the patient?
+V: hm04
+
+# CH H2
+Q: The word physiology means:
+- Study of suffering | Pathology.
+- Study of drugs | Pharmacology.
++ Study of nature | Physis and logos.
+- Study of the hand | Not this word.
+E: Physis means nature. Today it is the study of the functions of living organisms.
+S: 15
+H: The first part of the word is "physis", like in "physics".
+V: hm06
+
+Q: Vitalism explains life by:
+- Chemical reactions | Mechanism.
++ A special vital force | Beyond physics and chemistry.
+- Mechanical laws | Mechanism.
+- Electrical signals | Mechanism.
+E: For vitalism, physics and chemistry are not enough to explain life.
+S: 15
+H: Three options can be measured in a laboratory.
+V: hm02
+
+Q: Mechanism explains the functions of the body by:
+- The will of the gods | Supernatural explanation.
+- The three spirits of Galen | Another system.
+- A vital force close to the soul | This is vitalism.
++ Physical and chemical processes | Like a machine.
+E: Mechanism is the opposite of vitalism: the laws of matter are enough.
+S: 15
+H: Descartes compared the body to a clock.
+V: hm02
+
+Q: According to Galen, blood was produced in:
+- The heart | It gave the vital spirit.
+- The brain | It gave the animal spirit.
++ The liver | From food.
+- The lungs | They mixed it with air.
+E: For Galen the liver makes the blood and the organs consume it: nothing goes round.
+S: 17
+H: Follow the food: which organ receives it first?
+V: hm12
+
+Q: According to Galen, the animal spirit was located in:
++ The brain | Sensation and movement.
+- The heart | Vital spirit.
+- The liver | Natural spirit.
+- The stomach | No spirit there.
+E: Brain: animal. Heart: vital. Liver: natural.
+S: 17
+H: The animal spirit gives sensation and movement. Which organ commands them?
+V: hm12
+
+Q: In the 13th century, Ibn al-Nafis demonstrated that:
+- Blood crosses the septum through pores | This is Galen's error.
++ Blood passes from the heart to the lungs | The pulmonary circulation.
+- Blood is moved by the heat of the heart | This is Descartes.
+- Blood is consumed by the organs | This is Galen.
+E: Right heart, lungs, left heart: he corrected Galen, but Europe did not know his work.
+S: 18
+H: He described the small circuit, not the whole one.
+V: hm12
+
+Q: William Harvey described the heart as:
+- A source of heat | Descartes.
+- The seat of the soul | Ancient idea.
++ A mechanical pump | It moves the blood in a circuit.
+- A producer of blood | For Galen it was the liver.
+E: Harvey calculated: the heart moves far more blood than the liver could make.
+S: 19
+H: What does the heart do if the same blood goes round and round?
+V: hm02
+
+Q: René Descartes is credited with the introduction of which concept?
+- Homeostasis | Claude Bernard.
+- Positivism | Auguste Comte.
+- Animal electricity | Luigi Galvani.
++ Mind and body dualism | Linked by the pineal gland.
+E: For Descartes, the mind and the body are two different substances.
+S: 19
+H: He separated two things that he then linked by a small gland.
+V: hm15
+
+Q: Auguste Comte is credited with the introduction of which concept?
++ Positivism | Observable facts.
+- Vitalism | A vital force.
+- Mind and body dualism | Descartes.
+- Homeostasis | Claude Bernard.
+E: Positivism: knowledge comes from facts that can be observed and measured.
+S: 21
+H: He described three stages of thought. The last one gives its name to his idea.
+V: hm15
+
+Q: Luigi Galvani, with his experiments on frogs, demonstrated that:
+- Air is needed for combustion | Mayow and Lavoisier.
+- Digestion is a chemical process | Beaumont.
++ Electricity makes muscles contract | Animal electricity.
+- The spinal cord has two types of roots | Bell and Magendie.
+E: Galvani, frog muscles, animal electricity.
+S: 20
+H: His name gives a word used for electric currents.
+V: hm12
+
+Q: Which pair of figures separated the sensory roots from the motor roots of the spinal cord?
+- Watson and Crick | The structure of DNA.
++ Bell and Magendie | A law has their name.
+- Banting and Best | Insulin.
+- Mayow and Lavoisier | Air and oxygen.
+E: Sensory roots bring information to the cord, motor roots carry commands to the muscles.
+S: 21
+H: These two names form the name of a law.
+V: hm07
+
+Q: William Beaumont's observations of Alexis St Martin showed that:
++ Digestion is a chemical process | By the gastric juice.
+- Blood circulates in a closed circuit | Harvey.
+- Speech depends on the left frontal lobe | Broca.
+- Muscles contract with electricity | Galvani.
+E: Through a gastric fistula, he saw the gastric juice at work.
+S: 22
+H: This patient had a permanent opening in the stomach.
+V: hm12
+
+Q: Paul Broca's work on patients who had lost their speech showed that:
+- The mind is separate from the body | Descartes.
+- Consciousness is fully explained | It is still debated.
+- The pineal gland is the seat of the soul | Descartes.
++ A function can be located in the brain | Left frontal lobe.
+E: 1861: a lesion of the left frontal lobe stops the production of speech.
+S: 23
+H: What did all his patients have in common in the brain?
+V: hm12
+
+Q: The Declaration of Helsinki, adopted in 1964, concerns:
+- The classification of diseases | This is the ICD.
+- The donation of dead bodies | Other laws.
++ The ethics of medical research | After the Nuremberg Code.
+- The protection of laboratory animals | PETA fights for this.
+E: Nuremberg Code 1947, Declaration of Helsinki 1964: research needs consent and rules.
+S: 23
+H: It follows the Nuremberg Code.
+V: hm05
+
+# CH H3
+Q: In the booklet, the word illness means:
+- The medical classification | This is disease.
++ The patient's experience | Pain, fatigue, fever.
+- The microscopic lesion | This is pathology.
+- The genetic abnormality | This is molecular pathology.
+E: Illness is lived by the patient, disease is named by medicine.
+S: 26
+H: One word belongs to the patient, the other one to the doctor.
+V: hm06
+
+Q: The word nosology means:
+- Study of the nose | A trap on the name.
+- Treatment by the opposite | Contraria contrariis.
+- Examination of urine | This is uroscopy.
++ Classification of diseases | By patterns of symptoms.
+E: Nosology sorts the diseases. The ICD continues this tradition.
+S: 29
+H: Sydenham and the ICD do the same work.
+V: hm06
+
+Q: According to the ontological approach, disease comes from:
++ An external agent | Spirits, environment, germs.
+- An imbalance of the fluids | Physiological approach.
+- A dysfunction of the cells | Physiological approach.
+- A disturbance of an organ | Physiological approach.
+E: Ontological: from outside. Physiological: from within.
+S: 27
+H: Three options place the problem inside the body.
+V: hm01
+
+Q: According to the Hippocratic text on the "Sacred Disease", epilepsy results from:
+- A divine punishment | The text rejects this idea.
+- A bacterial infection | Unknown at that time.
++ A natural cause | The text names phlegm in the brain.
+- The evil eye | A supernatural explanation.
+E: The cause given was wrong, but the text refused the divine explanation.
+S: 29
+H: The text wants to show that this disease is not sacred at all.
+V: hm01
+
+Q: The Persian physician Rhazes (al-Razi) is known for distinguishing:
+- Arteries from veins | Not his contribution.
++ Fevers with and without a rash | An early classification.
+- Sensory and motor nerves | Bell and Magendie.
+- Benign and malignant tumours | Not his contribution.
+E: Rhazes, 9th to 10th century: he sorted fevers by looking at the skin.
+S: 29
+H: He looked at the skin of patients with fever.
+V: hm15
+
+Q: Thomas Sydenham is known for the description of:
+- The double helix of DNA | Watson and Crick.
+- The tubercle bacillus | Koch.
+- The cells of leukaemia | Virchow.
++ Gout and dropsy | Recognisable entities.
+E: Sydenham observed at the bedside and described diseases as patterns.
+S: 30
+H: He worked at the bedside in the 17th century, without microscope or laboratory.
+V: hm15
+
+Q: Giovanni Battista Morgagni is credited with the birth of:
++ Anatomical pathology | Symptoms and autopsy lesions.
+- Cellular pathology | Virchow.
+- Molecular pathology | After DNA.
+- Experimental physiology | Harvey, then Bernard.
+E: In 1761 he matched the clinical history with the lesions found at autopsy.
+S: 31
+H: He compared the history of the patient with the findings of the autopsy.
+V: hm15
+
+Q: Rudolf Virchow marked the transition to:
+- Humoral pathology | Hippocrates.
++ Cellular pathology | Disease is in the cell.
+- Anatomical pathology | Morgagni.
+- Molecular pathology | Watson and Crick.
+E: Organs with Morgagni, cells with Virchow, molecules after DNA.
+S: 32
+H: Put the levels in order: humours, organs, then what?
+V: hm03
+
+Q: The discovery of the tuberculosis bacillus in 1882 was made by:
+- Louis Pasteur | Fermentation and vaccines.
+- Joseph Lister | Antisepsis.
+- Thomas Sydenham | Two centuries earlier.
++ Robert Koch | It confirmed the germ theory.
+E: Koch: tuberculosis. Pasteur: fermentation, vaccines. Lister: antisepsis.
+S: 33
+H: Three men of the germ theory are in the list. One chemist, one surgeon, one physician.
+V: hm03
+
+Q: The structure of DNA was described in 1953 by:
+- Koch and Pasteur | Germ theory.
+- Banting and Best | Insulin.
++ Watson and Crick | The double helix.
+- Bell and Magendie | Spinal roots.
+E: 1953: the double helix opens the way to molecular pathology.
+S: 34
+H: This pair is always quoted together with the double helix.
+V: hm07
+
+Q: Which of the following is NOT a function of pathology?
+- To explain suffering | It is a function.
+- To predict the outcome | It is a function.
+- To justify a treatment | It is a function.
++ To silence the patient | Never.
+E: Explain, identify, predict, justify, prove or refute.
+S: 26
+H: Four of the functions start from the patient's suffering. One option forgets the patient.
+V: hm14
+
+Q: Uroscopy, used during the Renaissance, consisted of:
++ The examination of urine | To recognise a disease.
+- The examination of the heart | By auscultation.
+- The examination of corpses | By autopsy.
+- The examination of the eyes | Not this word.
+E: Renaissance doctors looked at the urine to find the disease.
+S: 30
+H: The beginning of the word is used in many words about the kidney.
+V: hm06
+
+Q: Epigenetics studies:
+- Changes in the number of chromosomes | Like trisomy 21.
++ Gene expression without a DNA change | The sequence stays the same.
+- Diseases of ancient populations | This is paleopathology.
+- Mutations of the DNA sequence | This is genetics.
+E: The environment can change how a gene is used, not how it is written.
+S: 35
+H: The text of the gene stays the same. What can change then?
+V: hm06
+
+Q: The word paleopathology means the study of:
+- Diseases of old age | A trap on the word "old".
+- Diseases caused by old habits | Not this word.
++ Diseases of ancient populations | On bones and old tissues.
+- Diseases of the bones only | Tissues and molecules too.
+E: Skeletons, tissues and molecules tell the diseases of the past.
+S: 35
+H: "Paleo" is also used for the time of the first humans.
+V: hm06
+
+Q: Which statement best reflects the limit of the germ theory?
+- Germs never cause disease | They do.
+- Vaccines are not useful | They are.
+- Only surgeons believed in it | It was accepted by all.
++ The host also matters | Immunity, age, nutrition.
+E: The germ alone does not make the disease: the person who receives it counts.
+S: 33
+H: Two people meet the same germ and only one is ill. Why?
+V: hm04
+
+# CH H4
+Q: The Greek word pharmakon means:
+- Only a remedy | Incomplete.
+- Only a poison | Incomplete.
++ Remedy or poison | The same substance can do both.
+- Magic ritual | Not this word.
+E: The same substance can heal or harm: it depends on dose and use.
+S: 37
+H: The word shows the two faces of every drug.
+V: hm06
+
+Q: The principle "Similia similibus curantur" means:
+- Treat by the opposite | Contraria contrariis.
++ Like is cured by like | Homeopathy.
+- First, do no harm | Hippocratic rule.
+- Nature is the best healer | Hippocratic idea.
+E: This is the principle of homeopathy, by Samuel Hahnemann.
+S: 38
+H: The first two Latin words look alike.
+V: hm06
+
+Q: Homeopathy was developed in the late 18th century by:
+- Paul Ehrlich | Magic bullet.
+- Alexander Fleming | Penicillin.
+- James Lind | Scurvy.
++ Samuel Hahnemann | Like cures like.
+E: Hahnemann: highly diluted substances, with no proven effect beyond placebo.
+S: 38
+H: Remove the names linked to a drug or a deficiency.
+V: hm15
+
+Q: Cooling a patient with fever illustrates the principle:
++ Contraria contrariis curantur | Treat by the opposite.
+- Similia similibus curantur | Like cures like.
+- Primum non nocere | First, do no harm.
+- The placebo effect | Not a principle of treatment.
+E: Cold against heat: treatment by the opposite.
+S: 39
+H: Is cold similar to fever, or opposed to it?
+V: hm11
+
+Q: Theriac and mithridate were:
+- Surgical instruments | Not this.
+- The first vaccines | Jenner, much later.
++ Complex antidotes | Against poisons.
+- Purified hormones | 20th century.
+E: These mixtures were used for centuries by tradition, without proof.
+S: 39
+H: King Mithridates was afraid of one thing. What did he want?
+V: hm11
+
+Q: The placebo effect is an improvement due to:
+- The chemical action of a drug | Not a placebo.
++ Expectations and beliefs | And the context of care.
+- A surgical operation | Not a placebo.
+- The dose of the substance | There is no specific action.
+E: The patient improves without a specific action of the substance.
+S: 38
+H: The product has no specific action. What acts then?
+V: hm01
+
+Q: The concept of the "magic bullet" was proposed by:
+- James Lind | Trial on scurvy.
+- Claudius Galen | Complex mixtures.
++ Paul Ehrlich | Hit the cause, spare the body.
+- Samuel Hahnemann | Homeopathy.
+E: Ehrlich: a substance that hits the cause of the disease with minimal harm.
+S: 42
+H: The idea comes after the germ theory.
+V: hm11
+
+Q: Alexander Fleming's observation of a mould on a culture plate led to:
+- Insulin | Banting and Best.
+- Quinine | Not his discovery.
+- Aspirin | Not his discovery.
++ Penicillin | In 1928.
+E: The mould stopped the growth of bacteria: 1928, penicillin.
+S: 42
+H: What did the mould do to the bacteria around it?
+V: hm03
+
+Q: James Lind's trial of 1747 concerned:
++ Scurvy | Oranges and lemons.
+- Syphilis | Mercury.
+- Diabetes | Insulin.
+- Smallpox | Vaccination.
+E: On a ship, he compared treatments: oranges and lemons worked.
+S: 43
+H: He was a naval surgeon, and his treatment was a fruit.
+V: hm15
+
+Q: Insulin was discovered in 1921 by:
+- Watson and Crick | DNA.
++ Banting and Best | In Macleod's laboratory.
+- Burke and Hare | Body trade.
+- Pasteur and Koch | Germ theory.
+E: Banting and Best in Macleod's laboratory, purified by Collip, first patient in 1922.
+S: 42
+H: Look for the pair linked to diabetes.
+V: hm07
+
+Q: In a clinical trial, randomisation is used to:
+- Hide the treatment from the patient | This is blinding.
+- Calculate the results | This is statistics.
+- Obtain the patient's consent | This is ethics.
++ Reduce the selection bias | Chance decides the groups.
+E: Chance decides who receives what, so the groups can be compared.
+S: 44
+H: "Random" means by chance. What does chance prevent?
+V: hm04
+
+Q: In a clinical trial, blinding means that:
++ The treatment received is not known | By the patient or the investigator.
+- The groups are chosen by chance | Randomisation.
+- The results are kept secret for ever | Not this.
+- The patients have an eye disease | A trap on the word.
+E: If nobody knows, expectations do not change the result.
+S: 44
+H: What must the patient or the doctor not see?
+V: hm06
+
+Q: Events that led to the development of pharmacovigilance:
+- The discovery of penicillin | A success.
+- The use of theriac | Much earlier.
++ The thalidomide tragedy | Malformed newborns.
+- The trial on scurvy | A success.
+E: Drugs must be watched after they are sold, not only before.
+S: 45
+H: Pharmacovigilance looks for harm. Which event showed a great harm?
+V: hm05
+
+Q: Thalidomide was prescribed to pregnant women mainly for:
+- Type 1 diabetes | Insulin.
++ Morning sickness | A sedative.
+- Scurvy | Vitamin C.
+- Syphilis | Mercury, then penicillin.
+E: It caused phocomelia, malformations of the limbs.
+S: 44
+H: What do many women suffer from at the beginning of pregnancy?
+V: hm05
+
+Q: From the French Revolution, pharmacology moved from complex mixtures to:
+- Magic rituals | Much earlier.
+- Diluted preparations | This is homeopathy.
+- Metals of the alchemists | From the 15th century.
++ Purified substances | They can be dosed.
+E: A purified substance can be dosed, tested and compared.
+S: 41
+H: What do you need in order to know the exact dose?
+V: hm09
+
+# CH H5
+Q: The word pandemic means:
+- A disease that is always present in one region | This is not a pandemic.
++ An epidemic that affects several countries | Or continents.
+- A disease that has no treatment | Not the definition.
+- An epidemic that lasts more than one year | Not the definition.
+E: Epidemic: more cases than expected. Pandemic: across countries or continents.
+S: 46
+H: "Pan" means all. Think of space, not of time.
+V: hm06
+
+Q: An epidemic is defined by:
+- A high number of deaths | Not needed.
+- A disease caused by a virus | Any cause is possible.
++ More cases than normally expected | In a population.
+- A disease that comes from abroad | An old belief.
+E: The number of cases is compared with what is expected.
+S: 46
+H: The definition is a comparison.
+V: hm06
+
+Q: The Black Death of the 14th century was caused by:
+- Vibrio cholerae | Cholera.
+- Treponema pallidum | Syphilis.
+- Mycobacterium leprae | Leprosy.
++ Yersinia pestis | Rats and fleas.
+E: Yersinia pestis, carried by the fleas of rats. DNA was found in old remains.
+S: 47
+H: The name of this germ contains another name of the disease.
+V: hm01
+
+Q: Quarantine was developed mainly in response to:
++ The plague | Ships and travellers.
+- Diabetes | Not contagious.
+- Scurvy | A lack of vitamin C.
+- Leukaemia | Not contagious.
+E: Ships and travellers were kept apart before they could enter.
+S: 47
+H: Ships had to wait before entering the port. In which century?
+V: hm05
+
+Q: In the 1490s, European armies called syphilis the "French Disease". This illustrates:
+- A genetic origin | Not the point.
++ The blaming of outsiders | Each nation accused another.
+- A discovery made in France | A trap on the name.
+- An effective control measure | It changed nothing.
+E: Giving the disease the name of another nation puts the blame on it.
+S: 48
+H: The French did not use this name. Why did the others use it?
+V: hm11
+
+Q: The mortality of tuberculosis started to fall mainly thanks to:
+- Streptomycin treatment | It came later.
+- Rifampicin | It came later.
+- The BCG vaccine | It came later.
++ Better living conditions | Food, housing, sanitation.
+E: Deaths were already falling before the drugs and the wide use of BCG.
+S: 49
+H: The fall started before the drugs and the vaccine.
+V: hm13
+
+Q: The BCG vaccine was developed by:
+- Banting and Best | Insulin.
+- Watson and Crick | DNA.
++ Calmette and Guérin | In 1921.
+- Koch and Villemin | The germ and its transmission.
+E: BCG: the C and the G are the initials of the two authors.
+S: 48
+H: Look at the letters of the vaccine.
+V: hm07
+
+Q: John Snow demonstrated in London in 1854 that cholera was transmitted by:
+- Bad air in the streets | The old theory.
++ Contaminated water | The Broad Street pump.
+- Flea bites | The plague.
+- Sexual contact | Syphilis.
+E: He placed the cases on a map: they were around one pump.
+S: 50
+H: His map shows the cases around one point of the street.
+V: hm12
+
+Q: Before the work of John Snow, cholera was attributed mainly to:
++ Unhealthy air | Not to water.
+- A genetic mutation | Unknown then.
+- A lack of vitamins | Scurvy.
+- An industrial oil | Morocco, 1959.
+E: People blamed the air, the poor and the immigrants.
+S: 50
+H: What did people think when a place smelled bad?
+V: hm01
+
+Q: In 1796, Edward Jenner protected a child against smallpox by using:
+- Penicillin | Much later.
+- Mercury | For syphilis.
+- Quinine | Not for smallpox.
++ Cowpox | Birth of vaccination.
+E: He inoculated James Phipps with cowpox: it is the birth of vaccination.
+S: 51
+H: "Vaccine" comes from the Latin name of an animal.
+V: hm15
+
+Q: The first human infectious disease to be eradicated is:
+- Tuberculosis | Still present.
+- Cholera | Still present.
++ Smallpox | Certified in 1980.
+- Leprosy | Still present.
+E: Last natural case in 1977, eradication certified in 1980, thanks to vaccination.
+S: 51
+H: Which disease had the oldest vaccine?
+V: hm03
+
+Q: The influenza of 1918 was called "Spanish flu" mainly because:
+- It started in Spain | The classic trap.
++ Spain reported it openly | It was not at war.
+- Only Spain was affected | It was a pandemic.
+- A Spanish doctor discovered it | Not the reason.
+E: The countries at war censored the news. Spain did not.
+S: 51
+H: Think of the press during the First World War.
+V: hm11
+
+Q: AIDS was first called GRID in the United States. This name:
+- Described its virus precisely | The virus was not known.
+- Came from the name of a city | It is an acronym.
++ Linked it to a group of people | A source of stigma.
+- Was chosen by the patients | No.
+E: "Gay-Related Immune Deficiency": the name itself made a stigma.
+S: 52
+H: What does the letter G stand for?
+V: hm11
+
+Q: The mass paralysis reported in Meknes in 1959 was caused by:
+- A virus | It looked like an infection.
+- Contaminated river water | Cholera.
+- A new vaccine | No.
++ Adulterated cooking oil | It contained TOCP.
+E: The oil was mixed with an industrial oil that is toxic for the nerves.
+S: 53
+H: Members of the same family were ill together. What do they share every day?
+V: hm01
+
+Q: Which of the following was NOT a response to the Black Death?
+- Quarantine of ships | It was used.
+- Confinement at home | It was used.
+- Plague doctors | They existed.
++ Antiretroviral therapy | For HIV.
+E: There was no treatment. People were isolated.
+S: 47
+H: One option belongs to the end of the 20th century.
+V: hm14
+
+Q: Leprosy illustrates mainly that:
++ Exclusion can be worse than the disease | Bells and leprosariums.
+- A very contagious disease kills fast | It is hard to transmit.
+- A vaccine can eradicate a disease | This is smallpox.
+- A poisoning can look like an infection | Morocco, 1959.
+E: Leprosy is hard to transmit, but the sick were excluded from society.
+S: 49
+H: Patients had to ring a bell when they walked. What does it tell?
+V: hm04
+
+Q: Which is usually the first reaction of a society to an epidemic?
+- Control measures | Fourth.
+- Search for explanations | Third.
++ Denial | First.
+- Return to normality | Last.
+E: Denial, panic, explanations, control, return to normality, not always in this order.
+S: 46
+H: What do people say when the first cases appear?
+V: hm08
+
+Q: Robert Koch identified the germ of tuberculosis. Before him, Jean-Antoine Villemin showed that:
+- Tuberculosis is hereditary | An old belief.
++ Tuberculosis is transmissible | In the 1860s.
+- Tuberculosis is cured by mercury | It is not.
+- Tuberculosis is due to bad oil | Morocco, 1959.
+E: Villemin: transmissible. Koch: the germ.
+S: 48
+H: What must be shown before you look for a germ?
+V: hm12
+
+# CH H6
+Q: The stethoscope was invented in 1816 by:
+- Leopold Auenbrugger | Percussion.
+- Wilhelm Röntgen | X-rays.
++ René Laennec | With a paper cylinder.
+- Claude Bernard | Physiology.
+E: Laennec rolled a sheet of paper into a cylinder.
+S: 55
+H: He also popularised auscultation.
+V: hm15
+
+Q: Laennec first used a rolled paper cylinder mainly because of:
+- A lack of hearing | Not the reason.
++ Modesty and hygiene | The patient was a woman.
+- A request from the patient | Not told.
+- A wish to sell it | Not the reason.
+E: He did not want to put his ear on a woman's chest. Hearing better was a surprise.
+S: 55
+H: What was the usual way to listen to the heart before him?
+V: hm09
+
+Q: René Laennec left the following warning to physicians:
+- Never use an instrument | He invented one.
+- Always operate early | Not his subject.
+- Trust the laboratory first | Not his warning.
++ Keep listening to the patient | Not only to the body.
+E: Listening to the body must not replace listening to the person.
+S: 56
+H: His instrument listens to the chest. What could the doctor forget?
+V: hm04
+
+Q: Around the 1670s, Antonie van Leeuwenhoek observed for the first time:
++ Microorganisms | With his microscope.
+- X-rays | Röntgen.
+- Chromosomes | Much later.
+- Synapses | Much later.
+E: This Dutch man saw a world that nobody had seen.
+S: 56
+H: What can a simple microscope show in a drop of water?
+V: hm15
+
+Q: Santiago Ramón y Cajal is credited with the introduction of which concept?
+- The cellular pathology | Virchow.
+- The animal electricity | Galvani.
++ The neuron doctrine | Separate cells.
+- The magic bullet | Ehrlich.
+E: The nervous system is made of separate cells linked by synapses.
+S: 57
+H: He worked on the nervous system with a microscope.
+V: hm15
+
+Q: Compared with the light microscope, the electron microscope uses:
+- X-rays | Radiography.
++ Electrons | Instead of light.
+- Sound waves | Ultrasound.
+- Magnetic fields only | MRI uses them.
+E: 1931: with electrons, the ultrastructure of the cell becomes visible.
+S: 57
+H: The name of the instrument gives what replaces light.
+V: hm02
+
+Q: The invention of the electron microscope marked the transition to the study of:
+- The organs | Autopsy was enough.
+- The humours | Ancient theory.
+- The tissues of the organs | The light microscope was enough.
++ The inside of the cells | Much smaller structures.
+E: Tissues and cells with light, the inside of cells with electrons.
+S: 57
+H: What could the light microscope not show?
+V: hm03
+
+Q: Wilhelm Röntgen's first famous image showed:
++ His wife's hand | With her ring.
+- His own skull | Not this.
+- A beating heart | Not possible then.
+- A frog muscle | Galvani.
+E: 1895: the bones and the wedding ring of Anna Bertha.
+S: 58
+H: On this image you can see a ring.
+V: hm15
+
+Q: Magnetic resonance imaging (MRI) is based on:
+- X-rays | Radiography and CT.
+- Sound waves | Ultrasound.
++ Magnetic fields | With radiofrequency.
+- Visible light | Photography.
+E: MRI: magnets and radiofrequency, very good for soft tissues.
+S: 58
+H: The first letter of MRI gives the answer.
+V: hm02
+
+Q: Which of the following techniques does NOT use X-rays?
+- Radiography | It does.
+- Computed tomography (CT) | It does.
+- A chest radiograph | It does.
++ Ultrasound | It uses sound waves.
+E: Radiography and CT use X-rays. Ultrasound and MRI do not.
+S: 58
+H: One of these techniques is used to watch the baby during pregnancy.
+V: hm14
+
+Q: Chronophotography contributed mainly to the study of:
+- Bacteria | Microscope.
++ Movement | Successive images.
+- Fractures | X-rays.
+- Genes | Molecular biology.
+E: Images taken at short intervals: a root of biomechanics and rehabilitation.
+S: 57
+H: "Chrono" means time. What do you see when images follow one another?
+V: hm06
+
+Q: The sphygmomanometer changed the concept of disease because it revealed:
+- Lesions of the lung tissue | Microscope.
+- Broken bones | X-rays.
+- Heart murmurs | Stethoscope.
++ Hypertension in silence | A silent condition.
+E: A silent variation became a condition that can be measured and followed.
+S: 59
+H: This condition can stay silent for years.
+V: hm13
+
+Q: Recombinant DNA technology made it possible to produce:
+- Penicillin from a new mould | Fleming.
+- Theriac from plants | Antiquity.
++ Human insulin from bacteria | For diabetes.
+- Ether from alcohol | Anaesthesia.
+E: The human gene is placed in bacteria, which then make the hormone.
+S: 58
+H: Bacteria receive a human gene. Which hormone do patients need every day?
+V: hm03
+
+Q: Stem cells are used in medicine mainly because they can:
++ Become specialised cells | Regenerative medicine.
+- Destroy all bacteria | Antibiotics.
+- Replace the diagnosis | No.
+- Produce X-rays | No.
+E: They can become different cells and may repair a tissue.
+S: 59
+H: What is special about a cell that has not chosen its job yet?
+V: hm06
+
+Q: The detection of abnormalities that would never harm the patient is called:
+- Prognosis | Prediction of the outcome.
++ Overdiagnosis | A risk of technology.
+- Randomisation | Clinical trials.
+- Eradication | Smallpox.
+E: Seeing more is not always useful: some abnormalities would never cause a problem.
+S: 59
+H: It means "too much" of something that is usually good.
+V: hm06
+
+Q: Which statement best reflects the use of an image in medicine?
+- It is a diagnosis by itself | The classic trap.
+- It replaces the clinical examination | It does not.
++ It must be interpreted in its context | With the patient.
+- It shows only true diseases | Some findings are harmless.
+E: Thresholds, population, age and context decide what is normal.
+S: 60
+H: The same image can be normal for one person and not for another.
+V: hm04
+
+Q: Before the rise of instruments, diagnosis relied mainly on:
+- Electron microscopes | From 1931.
+- Genetic and blood tests | Much later.
+- Radiographs | From 1895.
++ Symptoms and observation | And examination.
+E: The doctor listened, looked and examined.
+S: 55
+H: What can a doctor do without any instrument?
+V: hm10
+
+Q: Photography, from the 1820s, was useful to medicine mainly for:
++ Recording clinical findings | And teaching.
+- Treating infections | No.
+- Hearing the heart better | Stethoscope.
+- Seeing the bones | X-rays.
+E: Photographs keep a visual record and help teaching, above all in pathology.
+S: 57
+H: A photograph keeps something. For whom?
+V: hm14
+
+# CH H7
+Q: The word surgery comes from two Greek words that mean:
+- Suffering and study | Pathology.
+- Nature and study | Physiology.
++ Hand and work | Cheir and ergon.
+- Remedy and poison | Pharmakon.
+E: Surgery is the work of the hand.
+S: 61
+H: What does a surgeon use first of all?
+V: hm06
+
+Q: The word trepanation means:
+- An amputation of a limb | Not this word.
++ An opening made in the skull | Seen on prehistoric skulls.
+- An incision of the abdomen | Not this word.
+- A suture with ant jaws | Another ancient practice.
+E: On some skulls the bone healed: the patients survived.
+S: 61
+H: Which part of the skeleton did the archaeologists study?
+V: hm06
+
+Q: Evidence that some prehistoric patients survived trepanation came mainly from:
+- Written reports | There was no writing.
+- Paintings in caves | Not the proof given.
+- Animal experiments | Not the proof.
++ Signs of bone healing | Bone heals only in the living.
+E: Bone grows again only if the person lives.
+S: 61
+H: What happens to a bone only if the person stays alive?
+V: hm10
+
+Q: The Code of Hammurabi illustrates that in Babylon:
++ Surgeons were held responsible | They could lose their hands.
+- Surgeons were always priests | Not told.
+- Human dissection was taught | Not told.
+- Anaesthesia was known | Much later.
+E: A surgeon who killed a free man could have his hands cut off.
+S: 62
+H: A code is a text of law. What does the law do with a failed operation?
+V: hm04
+
+Q: The Edwin Smith Papyrus describes mainly:
+- Religious prayers | Not its content.
+- Recipes of theriac | Not its content.
++ Cases of trauma | 48 cases.
+- Heart diseases | Not its content.
+E: Ancient Egypt, about 1600 BCE: 48 cases with examination, diagnosis and management.
+S: 62
+H: The first surgery was the surgery of war and accidents.
+V: hm15
+
+Q: Al-Zahrawi (Abulcasis) is known for:
+- The pulmonary circulation | Ibn al-Nafis.
+- The classification of fevers | Rhazes.
+- The use of carbolic acid | Lister.
++ The surgical part of Al-Tasrif | Used in Europe for centuries.
+E: Instruments, cautery, wounds: translated into Latin, a reference for centuries.
+S: 63
+H: Three great names of the medicine of the Middle Ages are hidden here. Which one is the surgeon?
+V: hm15
+
+Q: Ambroise Paré changed the care of gunshot wounds by abandoning:
++ Boiling oil | For a gentler care.
+- Ether | It did not exist yet.
+- Carbolic acid | Lister, 19th century.
+- Rubber gloves | Late 19th century.
+E: He chose a gentler care: "I bandage them, but God heals them".
+S: 63
+H: Which treatment of the time hurt more than it healed?
+V: hm12
+
+Q: Which statement best reflects Paré's sentence "I bandage them, but God heals them"?
+- The surgeon controls healing | The opposite.
++ The surgeon supports healing | He helps nature.
+- Surgery is forbidden by religion | No.
+- Bandages are useless | No.
+E: The surgeon helps, but he does not control the healing.
+S: 63
+H: Who does what in this sentence?
+V: hm04
+
+Q: Barber-surgeons learned their profession mainly by:
+- Reading classical texts | The physicians.
+- Studying at the university | The physicians.
+- Attending clinical trials | 20th century.
++ Apprenticeship | Learning by doing.
+E: Physicians went to university, barber-surgeons learned with a master.
+S: 63
+H: How does a barber learn his work?
+V: hm10
+
+Q: The turning point in the control of surgical pain, in the 1840s, was:
+- Opium | Not reliable.
+- Alcohol | Not reliable.
++ Ether | Anaesthesia.
+- Penicillin | Against infection.
+E: With ether, surgeons no longer had to be so fast.
+S: 64
+H: Two options were tried before, with poor results.
+V: hm13
+
+Q: Longer and more complex operations became possible thanks to:
+- Vaccination | Prevention.
++ Anaesthesia | The patient does not feel pain.
+- Bloodletting | Harmful.
+- Uroscopy | A diagnosis.
+E: Before it, the operation had to be very fast on a restrained patient.
+S: 64
+H: Why did surgeons have to be so fast before the 1840s?
+V: hm13
+
+Q: In 1847, Ignaz Semmelweis reduced the deaths from puerperal fever thanks to:
+- Vaccination | Jenner.
+- Penicillin | 1928.
+- Carbolic acid | Lister.
++ Handwashing | With chlorinated lime.
+E: Doctors carried the disease on their hands. His colleagues resisted.
+S: 65
+H: The midwives' ward had fewer deaths. What did the medical students bring with them?
+V: hm12
+
+Q: Joseph Lister is credited with the introduction of:
++ Antisepsis with carbolic acid | In 1867.
+- Handwashing with chlorinated lime | Semmelweis, 1847.
+- Anaesthesia with ether | 1840s.
+- Laparoscopy with a camera | 20th century.
+E: Influenced by the work on microbes, he treated wounds with carbolic acid.
+S: 65
+H: Do not mix him up with Semmelweis.
+V: hm15
+
+Q: Which pair of obstacles limited surgery until the 19th century?
+- Cost and law | Not the two main ones.
+- Religion and language | Not the two main ones.
++ Pain and infection | Anaesthesia and antisepsis.
+- Age and nutrition | Not the two main ones.
+E: Ether answered the first one, Semmelweis and Lister the second one.
+S: 64
+H: One was solved by ether, the other by clean hands.
+V: hm07
+
+Q: The first surgeon to receive the Nobel Prize, in 1909, was:
+- Christiaan Barnard | Heart transplant.
+- Joseph Murray | Nobel Prize in 1990.
+- Charles McBurney | Appendicitis.
++ Theodor Kocher | Work on the thyroid.
+E: Kocher was rewarded for his work on the thyroid.
+S: 66
+H: He worked on a gland of the neck.
+V: hm15
+
+Q: The first lasting kidney transplant, in 1954, was performed between:
+- A father and a son | Not this case.
++ Identical twins | No rejection.
+- Two strangers | Not this case.
+- An animal and a man | Not this case.
+E: Joseph Murray, 1954: identical twins have the same genes.
+S: 66
+H: How do you avoid rejection without any drug?
+V: hm12
+
+Q: Christiaan Barnard performed in 1967 the first transplant of:
+- A human kidney | Murray.
+- A liver | Not him.
++ A human heart | In South Africa.
+- Two corneas | Not him.
+E: Heart: Barnard, 1967. Kidney: Murray, 1954.
+S: 66
+H: Murray did the kidney. And Barnard?
+V: hm15
+
+Q: Modern plastic surgery developed mainly because of:
++ The two World Wars | Burns and destroyed faces.
+- The Black Death | Much earlier.
+- The discovery of DNA | No link.
+- The French Revolution | Much earlier.
+E: Surgeons had to rebuild the faces of wounded soldiers.
+S: 66
+H: When did many young people have a destroyed face?
+V: hm09
