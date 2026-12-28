@@ -47,6 +47,7 @@ window.EFM2HOME = (() => {
         ${nx ? `<a class="hm-x" href="#/s3/${nx.id}"><b>${pc(U.A[nx.id].p)}%</b> of ${X.esc(nx.title)} done</a>${window.EFM2TRACE.html(nx.id, U.A[nx.id].p)}` : ''}</header>
       <div class="hm-now">${X.mock()}${X.resume()}${X.calNext()}${X.weak()}</div>
       ${X.dock()}
+      ${X.news()}
       <div class="hm-path" role="tablist" aria-label="Modules, in exam order">${live.map(mm => tab(mm)).join('')}</div>
       <section class="hm-stage" id="hmstage" role="tabpanel" tabindex="-1"></section>
       ${progress(live)}</div>`;
