@@ -16,7 +16,7 @@
   // neuro 0 of 29 · ENT 4 of 18 · maxillofacial 1 of 14 · VF 0 of 15 · First Aid 4 of 14 · Dinh-Xuan 22 of 31 · Covasa 0 of 18 ·
   // respiratory 5 of 9 · cardio 4 of 9 · endocrine 0 of 2 (new prof) · digestive 0 of 20 · biochemistry 9 of 70 · history: no paper.
   // Small numbers: each one is pulled towards 10 %
-  const REP = { neuro: .04, ent: .18, mx: .08, vf: .05, fa: .22, dx: .6, cov: .05, res: .35, car: .3, end: .08, dig: .05, bc: .13, his: 0, art: 0 };
+  const REP = { neuro: .04, ent: .18, mxf: .08, eye: .08, vf: .05, fa: .22, ren: .6, bio: .6, neu: .05, mus: .05, res: .35, car: .3, end: .08, dig: .05, bc: .13, his: 0, art: 0 };
   const DAY = 864e5, LOW = .2;        // LOW: points per question without knowing the chapter (4 options, 1 to 3 right)
   const half = (t, now, d) => Math.pow(.5, Math.max(0, now - t) / DAY / d);
   const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
@@ -50,7 +50,7 @@
       if (e.mod !== mid || !e.fx || !e.n) continue;
       const k = String(e.fx), kv = k + '|' + (e.fv || ''); if (/^\d+$/.test(k)) { if (took.has(kv)) continue; took.add(kv); }
       const p = e.p != null ? e.p : e.ok, one = k.startsWith('p-') ? k.slice(2) : null;
-      papers.push({ t: e.t, one, pt: Array.isArray(e.pt) ? e.pt : (one ? cfg.filter(x => x.id === one).map(x => [x.id, e.n, p]) : cfg.map(x => [x.id, e.n * x.n / N, p * x.n / N])) });
+      papers.push({ t: e.t, one, pt: F.today(mid, Array.isArray(e.pt) ? e.pt : one ? [[one, e.n, p]] : cfg.map(x => [x.id, e.n * x.n / N, p * x.n / N])) });
     }
     // 3. the parts
     let mean = 0, vr = 0, wEx = 0, known = 0, startW = 0, startP = 0;
