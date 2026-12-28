@@ -132,6 +132,16 @@ SAM asked for a separate category like the Gizmo app: one right answer out of fo
 
 `build/mid25.py` → `data/mid25.js`: 25 real questions of the midterm 2025-26 added on 25 Dec 2026 (15 History, 10 Endocrine), no official key, answers checked on the booklet and the slides. It also holds 28 Semiology questions (Digestive, Endocrine): 20 of the final 2025 (`exam`, students' copy, no official key) and 8 of the mock of December 2024 (`other`). Two answers of the students' copy were wrong and are corrected here (sf21, sf28).
 
+## Exam guide (28 Dec 2026)
+
+`#/guide[/<module>[/<part>]]`, `guide.js` + `guide.css` (classes `gd-`). Asked by SAM: one sheet per exam for every student (questions, minutes, parts), how many right options each professor puts, what the questions are about (place, shape, function ...) for the part and for each chapter, the chapters and subjects asked the most.
+
+- **Done again after EVERY new mock or paper (SAM).** Steps: 1. the paper is on the site (« Mock exams » below); 2. its name in `@papers` of `build/traps/<module>.txt`, its questions in the topics (`=` lines), then `node build/traps/build.js`; 3. `node build/guide/build.js --todo` prints each new question without a type: read it, write its id on the right lines of `build/guide/<module>.txt` (three types at most); 4. `node build/guide/build.js`; 5. a mock counts apart when its source is `Evalbox Dec 2026` (`MOCK` in `build.js` and `guide.js`: change both for another month); 6. read the page again, then `r` of `finals.js` if the professor's habit has moved.
+- Source: `build/guide/<module>.txt`, `@part <part of finals.js>`, `@from <part of the traps>` (if not the same), `@types ...`, then `type: ids`. Or `@none why`. Sorted by reading each question (28 Dec 2026), not by keywords. Names of the types: `TY` in `guide.js` (`part:type` or `module:type` when the name changes).
+- Everything is counted by the builder on the real questions of this year's professors (same rule as the traps), on the chapters of the final. It refuses a real question without a type. Questions and minutes of each part: `finals.js`.
+- Under 15 real questions the page gives counts, not percentages, and says so. Nothing found (Art and Medicine): the page says it and counts nothing.
+- Test: `build/tests/guide.js`.
+
 ## Mock exams (28 Dec 2026)
 
 SAM gets mock exams on Evalbox before the finals and pastes them. `#/mock[/<module>]`, `mocks.js` + `mocks.css` (classes `mo-`): one section in every module, the paper Evalbox style or one question at a time, and the whole correction with the letters of the paper.

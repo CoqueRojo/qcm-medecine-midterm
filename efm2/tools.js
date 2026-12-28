@@ -23,6 +23,7 @@ window.EFM2TOOLS = (() => {
     patient: () => svg('<path class="p" d="M10 76c0-17 10-25 24-25s24 8 24 25z"/><circle class="s" cx="34" cy="35" r="14"/><path class="p" d="M19.5 33c0-11 6.5-16 14.5-16s14.5 5 14.5 16c-6-1-9-4-11-7-4 4-11 6.5-18 7z"/><path class="w" d="M62 12h42a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H70l-11 8 3-10a7 7 0 0 1-6-5V19a7 7 0 0 1 6-7z"/>' + r('t', 65, 21, 36, 4, 2) + r('t', 65, 29, 30, 4, 2) + r('t', 65, 37, 18, 4, 2)),
     mix: () => svg(r('w', 10, 11, 47, 62, 6) + r('w', 63, 11, 47, 62, 6) + '<path class="p" d="M16 11h35a6 6 0 0 1 6 6v8H10v-8a6 6 0 0 1 6-6z"/><path class="y" d="M69 11h35a6 6 0 0 1 6 6v8H63v-8a6 6 0 0 1 6-6z"/>' + [34, 47, 60].map((y, i) => r('t', 17, y, [26, 20, 28][i], 4, 2) + r('t', 77, y, [26, 22, 17][i], 4, 2)).join('') + '<circle class="i" cx="60" cy="49" r="12"/><path class="tc" d="M54.5 46.3h11m-11 5.4h11m-2.5-9.2l-6 13"/>'),
     duel: () => svg(r('p', 26, 40, 30, 34, 5) + r('y', 64, 50, 30, 24, 5) + '<circle class="p" cx="41" cy="22" r="11"/><circle class="y" cx="79" cy="32" r="11"/><text class="onP" x="41" y="62">17</text><text class="onY" x="79" y="67">14</text>'),
+    guide: () => svg(r('w', 12, 11, 96, 62, 6) + r('p', 21, 21, 40, 11, 3) + r('y', 63, 21, 18, 11, 3) + r('k', 83, 21, 16, 11, 3) + [[41, 60], [51, 44], [61, 27]].map(([y, w]) => r('t', 21, y, 13, 5, 2.5) + r('p', 39, y, w, 5, 2.5)).join('')),
     signs: () => svg(r('w', 12, 11, 96, 62, 6) + r('y', 21, 22, 58, 11, 4) + r('t', 21, 41, 70, 4, 2) + r('t', 21, 50, 46, 4, 2) + r('t', 21, 59, 60, 4, 2)),
     traps: () => svg(r('w', 12, 11, 96, 62, 6) + r('t', 21, 21, 62, 5, 2.5) + r('y', 21, 32, 56, 19, 5) + '<text class="onY tr" x="49" y="45.5">EXCEPT</text>' + r('t', 82, 39, 17, 5, 2.5) + r('t', 21, 58, 48, 5, 2.5)),
     radar: () => svg([[88, 'y'], [66, 'p'], [47, 'p'], [30, 'p']].map(([w, c], i) => r(c, 16, 13 + i * 16, w, 10, 3)).join('')),
@@ -48,6 +49,7 @@ window.EFM2TOOLS = (() => {
     lab: ['see', 'The figures of the lectures with their labels hidden: put the names back.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
     photos: ['see', 'Real photos, X-rays and ECGs to describe, then check.', '2026-12-21', () => X.modMeta('sem1').title],
     mix: ['see', 'What looks alike, side by side in small tables, then a short quiz.', '2026-12-22', () => many(all(X.mix), 'table')],
+    guide: ['exam', 'Each exam on one sheet: its parts, the right options each professor puts, what comes most.', '2026-12-28', () => 'The six exams'],
     signs: ['exam', 'For each disease or structure, the signs that give it away, to learn by heart.', '2026-12-25', () => many(all(X.signs), 'sign') + ', ' + names(m => X.signs(m))],
     traps: ['exam', 'How each professor writes the questions, and the wordings that catch people.', '2026-12-25', () => ''],
     radar: ['exam', 'The chapters that come back most often in the past papers.', '', () => ''],
@@ -63,6 +65,8 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2026-12-28', '#/guide', 'Exam guide: one sheet for each exam. The number of questions in each part, how many right options each professor puts, what the questions are about (place, shape, function, patient case...), and the chapters and subjects asked the most. The mock exam of Anatomy 3 is counted', 'Exam guide: what comes in each exam, and how'],
+    ['2026-12-28', '#/traps/anat3', 'The professor\'s traps, Anatomy 3: the 30 questions of the mock exam now count in the numbers and in the topics that come back'],
     ['2026-12-28', '#/s3/anat3/neuro/summary/N4', 'Sharper pictures: every course slide is twice as large, and 253 pictures of the summaries were made again from the lectures', 'Sharper course slides and pictures'],
     ['2026-12-28', '#/final', 'Exams like the real Evalbox: all the questions are now in one long list, with one clock. You can change any answer until you submit. Final exams, mock exams, timed exams and duels', 'Exams: all the questions in one list, like Evalbox'],
     ['2026-12-28', '#/traps/bioc', 'Insulin: "it is a hypoglycemic hormone" is false because it is THE ONLY one. The question of the Final 2025-26 now explains this trap'],
