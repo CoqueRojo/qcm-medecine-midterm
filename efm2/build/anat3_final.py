@@ -29,7 +29,7 @@ def src_info(s):
     m = re.match(r'(JAN23|MT25|CC|Test|CLASS|MOCK|EX23|EX22|EX21|EX19|RT21|MT24|BANK23|FMA|QUIZ|BANK|ANAT3)\b\s*(.*)', s)
     t, rest = (m.group(1), m.group(2)) if m else (s, '')
     L = {'JAN23': ('Exam Jan 2023', 'exam'), 'MT25': ('Midterm 2025-26', 'exam'), 'CC': ('CC 2025-26', 'exam'),
-         'Test': ('Pr Fliyou class test', 'class'), 'CLASS': ('Class quiz', 'class'), 'QUIZ': ('Class quiz', 'class'),
+         'Test': ('Neuro test, author not confirmed', 'class'), 'CLASS': ('Class quiz', 'class'), 'QUIZ': ('Class quiz', 'class'),
          'MOCK': ('Mock exam', 'other'), 'EX23': ('Exam 2023', 'exam'), 'EX22': ('Exam 2022', 'exam'), 'EX21': ('Exam 2021', 'exam'),
          'EX19': ('Exam 2019', 'exam'), 'RT21': ('Resit 2021', 'exam'), 'MT24': ('Midterm 2024', 'exam'), 'BANK23': ('Students\' bank S4 2023', 'other'),
          'FMA': ('FMA Anatomie IV', 'other'), 'BANK': ('Prof\'s training bank', 'bank'), 'ANAT3': ('Exam 2022-23', 'exam')}

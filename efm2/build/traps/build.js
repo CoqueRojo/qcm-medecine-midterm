@@ -9,7 +9,7 @@ const MODS = ["anat3", "vf", "phy2", "sem1", "bioc", "hist"];
 const ctx = { window: {} }; vm.createContext(ctx);
 vm.runInContext("var EFM2={m:{},add(x){this.m[x.id||x.key]=x},more(m,q){this.m[m].q.push(...q)}}", ctx);
 for (const f of [...MODS, "mid25", ...MODS.map(m => "ai-" + m)]) vm.runInContext(read("data/" + f + ".js"), ctx);
-const DATA = ctx.EFM2.m, REAL = new Set(["exam", "class", "bank"]);
+const DATA = ctx.EFM2.m, REAL = new Set(["exam", "class", "bank", "set"]);
 const plain = s => String(s).replace(/<\/?[a-z][^>]*>/gi, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const paper = s => s.split(" · ")[0];
 const errs = [], bad = m => { errs.push(m); };
