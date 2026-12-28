@@ -19,7 +19,7 @@
 @media (hover:hover){.mo-i a:hover{border-color:var(--ink)}}
 /* on the home page: the last paper sent, right under the greeting */
 .hm .mo-h{border:2px solid var(--pri);background:var(--tint)}
-@media (min-width:761px){.hm .hm-now:has(>.mo-h){display:flex;flex-wrap:wrap}.hm .hm-now:has(>.mo-h)>*{flex:1 1 340px}.hm .hm-now:has(>.mo-h)>:is(.mo-h,.hm-next:not(.new):not(.all)){flex-basis:100%}}
+@media (min-width:761px){.hm .hm-now:has(>.mo-h){display:flex;flex-wrap:wrap}.hm .hm-now:has(>.mo-h)>*{flex:1 1 340px}.hm .hm-now:has(>.mo-h)>.mo-h,.hm .hm-now:has(>.mo-h)>.hm-next:not(.new):not(.all){flex-basis:100%}}
 @media (min-width:761px) and (max-width:1100px),(min-width:761px) and (max-height:780px){.hm .hm-now:has(>.mo-h)>.mo-h{flex-basis:340px}}
 .hm .mo-hc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:13px;align-items:center;padding:13px;color:var(--ink)}
 .mo-hc>.ic{box-sizing:border-box;width:44px;height:44px;padding:8px;border-radius:var(--r2);background:var(--pri);color:var(--card)}
