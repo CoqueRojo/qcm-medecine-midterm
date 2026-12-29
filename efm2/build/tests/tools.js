@@ -46,7 +46,7 @@ const news = p => p.$$eval('.tl-row a', l => l.filter(a => a.querySelector('.tl-
   const q = await open(b, { viewport: { width: 1280, height: 800 } }, '2026-12-29T10:00:00+01:00'); ok(!(await news(q)).length, 'New goes away by itself after a few days');
   // "What's new" on the home page (SAM, 28 Dec 2026)
   for (const [tag, opt, n] of [['computer', { viewport: { width: 1280, height: 800 } }, 4], ['iPad', { viewport: { width: 820, height: 1180 } }, 3], ['phone', devices['iPhone 13'], 3]]) {
-    const w = await open(b, opt, '2026-12-28T20:00:00+01:00');
+    const w = await open(b, opt, '2026-12-29T20:00:00+01:00');
     const v = await w.evaluate(() => ({ shown: [...document.querySelectorAll('.tl-hn li')].filter(x => x.offsetHeight).length, low: [...document.querySelectorAll('.tl-hn li a')].filter(x => x.offsetHeight && x.offsetHeight < 44).length, first: document.querySelector('.tl-hn time').textContent, long: EFM2TOOLS._t.NEWS.filter(x => x[3] && x[3].length > 55).map(x => x[3]), after: !!(document.querySelector('.tl-row').compareDocumentPosition(document.querySelector('.tl-hn')) & 4) }));
     ok(v.shown === n && !v.low && !v.long.length && v.first === 'Today' && v.after && await wide(w) === 0, `${tag}: what is new, ${n} short lines under the tools`, JSON.stringify(v));
     const dead = []; for (const h of await w.$$eval('.tl-hn li a', l => l.map(a => a.getAttribute('href')))) { await go(w, h); if (await w.$('.hm')) dead.push(h); }

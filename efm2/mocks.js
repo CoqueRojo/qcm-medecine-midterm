@@ -3,7 +3,8 @@
      id    never changes: the marks are kept under it (S.ex[].mk)
      q     the questions, in the order of the paper
      key   the letters as they stand on the paper (the site shuffles the options)
-     got   what this correction scored on Evalbox: [points, questions]
+     got   what this correction scored on Evalbox: [points, questions]; null = not tried there yet, the page says so
+     say   when the mark leaves something open: one sentence for the students. The correction is then not called official
      doubt the questions whose answer is not confirmed; empty it once the paper is at full marks, or when SAM says so (28 Dec 2026, Anatomy 3) */
 window.EFM2MOCK = (() => {
   let X = null;
@@ -14,16 +15,24 @@ window.EFM2MOCK = (() => {
       q: Array.from({ length: 30 }, (_, i) => i === 16 ? 'a3220' : 'mk' + two(i + 1)),
       key: 'B B A B B B D B C D C B A B B D AC AC BC AC AC BD CD AB BD BC C BC BD CD'.split(' '),
       note: 'Questions 1 to 15 are on the face and the eye, 16 to 20 on ENT, 21 to 30 on neuroanatomy. The picture of question 13 is missing.'
+    }],
+    vf: [{
+      id: 'vf-1', day: '2026-12-29', got: [22.5, 25], doubt: ['mv01'],
+      q: Array.from({ length: 25 }, (_, i) => ({ 22: 'fa20', 23: 'fa30' })[i] || 'mv' + two(i + 1)),
+      key: 'AD AB AD AC AC BD A CD CD CD BC AC AC AB BC BD AB BC CD AD A BC C BD AB'.split(' '),
+      note: 'Questions 1 to 19 are on Vital Functions (kidney, liver and pancreas, endocrine, immune system), 20 to 25 on First Aid.',
+      say: 'Question 1 was changed after this try. About 2 points were not explained, so one or two other answers may differ from the key of the faculty.'
     }]
   };
   const of = mid => PAPERS[mid] || [], paperOf = {}, open = q => !!(paperOf[q] && paperOf[q].doubt.includes(q));
   for (const l of Object.values(PAPERS)) for (const p of l) for (const q of p.q) paperOf[q] = p;
-  const name = (mid, p) => 'Mock exam ' + (of(mid).indexOf(p) + 1), full = p => p.got[0] === p.got[1] && !p.doubt.length;
+  const name = (mid, p) => 'Mock exam ' + (of(mid).indexOf(p) + 1), full = p => !!p.got && p.got[0] === p.got[1] && !p.doubt.length;
+  const official = p => !!p.got && !p.say, label = p => official(p) ? 'Official correction' : p.got ? 'Correction tested on Evalbox' : 'Correction checked on the slides';
   const mins = p => Math.round(p.q.length * 1.2);   // the pace of the final: 50 questions in 60 minutes
   const took = p => X.S().ex.filter(e => e.mk === p.id);
-  const count = mid => of(mid).length;
+  const count = mid => of(mid).length, sure = mid => of(mid).every(official);
   // the line at the top of a question: null when it is not from a mock exam
-  const who = q => q.src && q.src.every(s => /^Evalbox/.test(s)) && paperOf[q.id] ? ['prof', 'Mock exam', open(q.id) ? 'answer to confirm' : 'official correction'] : null;
+  const who = q => q.src && q.src.every(s => /^Evalbox/.test(s)) && paperOf[q.id] ? ['prof', 'Mock exam', open(q.id) ? 'answer to confirm' : label(paperOf[q.id]).toLowerCase()] : null;
 
   function start(mid, p, exam) {
     const t = name(mid, p) + ' · ' + X.modMeta(mid).short;
@@ -32,7 +41,7 @@ window.EFM2MOCK = (() => {
   function card(mid, p) {
     const l = took(p), best = l.length ? l.reduce((a, e) => e.p / e.n > a.p / a.n ? e : a) : null, k = p.doubt.length;
     return `<section class="mo-p" data-p="${p.id}"><header><h2>${name(mid, p)}</h2><p>Sent on Evalbox, ${p.q.length} questions, added on ${X.fmtDate(p.day)}</p></header>
-      <p class="mo-ok${full(p) ? '' : ' part'}"><b>Official correction</b><span>Tested on Evalbox: ${p.got[0]} right out of ${p.got[1]}.${k ? ` ${k} answer${k > 1 ? 's are' : ' is'} still to confirm: question${k > 1 ? 's' : ''} ${p.doubt.map(q => p.q.indexOf(q) + 1).join(', ')}.` : ''}</span></p>
+      <p class="mo-ok${full(p) ? '' : ' part'}"><b>${label(p)}</b><span>${p.got ? `Tested on Evalbox: ${p.got[0]} right out of ${p.got[1]}.` : 'Not tested on Evalbox yet.'}${p.say ? ' ' + p.say : ''}${k ? ` ${k} answer${k > 1 ? 's are' : ' is'} still to confirm: question${k > 1 ? 's' : ''} ${p.doubt.map(q => p.q.indexOf(q) + 1).join(', ')}.` : ''}</span></p>
       <div class="mo-go"><button type="button" class="btn go" data-exam>Take it like on Evalbox, ${mins(p)} min</button><button type="button" class="btn" data-prac>One by one, with the answer</button></div>
       ${best ? `<p class="mo-b">Your best mark: <b>${X.fp(best.p)} / ${best.n}</b>${l.length > 1 ? `, taken ${l.length} times` : ''}</p>` : ''}
       <details><summary>Read the whole correction</summary><p class="small">${p.note} The letters are the ones of the Evalbox paper.</p>
@@ -42,7 +51,7 @@ window.EFM2MOCK = (() => {
     const m = mid && X.DATA[mid]; if (!m) return index();
     const mm = X.modMeta(mid), l = of(mid);
     X.setNav('home'); X.crumbs([X.C_S3, [mm.title, '#/s3/' + mid], ['Mock exams', '#/mock/' + mid]]);
-    $('#app').innerHTML = `<div class="mo" style="--mc:${X.tc(mm.color)}"><header class="phead"><p class="when">${X.esc(mm.title)} · exam ${X.fmtDate(mm.date)}</p><h1>Mock exams</h1><p>The papers the faculty sends on Evalbox before the finals, with their correction.</p></header>
+    $('#app').innerHTML = `<div class="mo" style="--mc:${X.tc(mm.color)}"><header class="phead"><p class="when">${X.esc(mm.title)} · exam ${X.fmtDate(mm.date)}</p><h1>Mock exams</h1><p>The papers the faculty sends on Evalbox before the finals, with their correction.${X.MODS.some(o => o.id !== mid && count(o.id)) ? ' <a href="#/mock">See the other modules</a>' : ''}</p></header>
       ${l.length ? l.map(p => card(mid, p)).join('') : `<div class="soonbox"><div><b>No mock exam of ${X.esc(mm.title)} yet.</b><p>It comes here as soon as the faculty sends it.</p><p><a class="btn go" href="#/final/${mid}">Final exam training</a></p></div></div>`}</div>`;
     document.querySelectorAll('.mo-p').forEach(s => { const p = l.find(p => p.id === s.dataset.p); s.querySelector('[data-exam]').onclick = () => start(mid, p, true); s.querySelector('[data-prac]').onclick = () => start(mid, p, false); });
   }
@@ -55,7 +64,7 @@ window.EFM2MOCK = (() => {
   function homeCard() {
     const l = X.MODS.filter(mm => X.DATA[mm.id] && X.daysLeft(mm.date) >= 0).flatMap(mm => of(mm.id).map(p => ({ mm, p }))); if (!l.length) return '';
     const { mm, p } = l.reduce((a, x) => x.p.day > a.p.day || (x.p.day === a.p.day && x.mm === a.mm) ? x : a), t = took(p), best = t.length ? t.reduce((a, e) => e.p / e.n > a.p / a.n ? e : a) : null;
-    return `<div class="mo-h"><a class="mo-hc" href="#/mock/${mm.id}">${X.ic('mock')}<span><b>${name(mm.id, p)}, ${X.esc(mm.title)}</b><small>${best ? `Your best mark: ${X.fp(best.p)} / ${best.n}` : `${p.q.length} questions<i> sent on Evalbox</i>, official correction`}</small></span><span class="btn go">${best ? 'Open' : 'Take it'}</span></a>${l.length > 1 ? `<a class="mo-ha" href="#/mock">See the ${l.length} mock exams</a>` : ''}</div>`;
+    return `<div class="mo-h"><a class="mo-hc" href="#/mock/${mm.id}">${X.ic('mock')}<span><b>${name(mm.id, p)}, ${X.esc(mm.title)}</b><small>${best ? `Your best mark: ${X.fp(best.p)} / ${best.n}` : `${p.q.length} questions<i> sent on Evalbox</i>, ${official(p) ? 'official correction' : 'with the correction'}`}</small></span><span class="btn go">${best ? 'Open' : 'Take it'}</span></a>${l.length > 1 ? `<a class="mo-ha" href="#/mock">See the ${l.length} mock exams</a>` : ''}</div>`;
   }
-  return { init(x) { X = x; }, view, count, who, homeCard, _t: { PAPERS, full } };
+  return { init(x) { X = x; }, view, count, sure, who, homeCard, _t: { PAPERS, full } };
 })();
