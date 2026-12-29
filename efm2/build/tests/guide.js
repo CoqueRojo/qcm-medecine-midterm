@@ -11,6 +11,8 @@ async function open(b, opt, hash) {
   await p.goto(URL + hash); await p.waitForSelector('.gd-m'); return p;
 }
 const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); await p.waitForTimeout(300); };
+// a page can need more than 300 ms when the computer is busy: wait for what it must show, 5 s at most
+const until = (p, f, x) => p.waitForFunction(f, x, { timeout: 5000 }).then(() => true, () => false);
 const wide = p => p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 (async () => {
   const f = path.join(ROOT, 'guide/data.js'), was = fs.readFileSync(f, 'utf8'); let msg = '';
@@ -30,10 +32,10 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   }
   await go(p, '#/guide/anat3'); check('the mock is counted', /in the mock/.test(await p.textContent('.gd-t')) && /Mock exam, December 2026/.test(await p.textContent('.gd-r')));
   const links = await p.evaluate(() => [...new Set([...document.querySelectorAll('article a')].map(a => a.getAttribute('href')))]), dead = [];
-  for (const h of links) { await go(p, h); if (await p.evaluate(h => !h.startsWith(location.hash) || location.hash.split('/').length < 3 || !document.querySelector('#app h1'), h)) dead.push(h); }
+  for (const h of links) { await go(p, h); if (!await until(p, h => h.startsWith(location.hash) && location.hash.split('/').length > 2 && !!document.querySelector('#app h1'), h)) dead.push(h); }
   check('every link of a sheet opens its page', links.length > 15 && !dead.length, dead.join(' '));
   await go(p, '#/guide/zzz'); check('an unknown exam goes back to the list', await p.evaluate(() => location.hash) === '#/guide');
-  for (const [h, to] of [['#/s3/anat3', '#/guide/anat3'], ['#/s3/phy2/bio', '#/guide/phy2/bio'], ['#/dates', '#/guide'], ['#/tools', '#/guide']]) { await go(p, h); check(`${h} leads to it`, await p.isVisible(`#app a[href="${to}"]`)); }
+  for (const [h, to] of [['#/s3/anat3', '#/guide/anat3'], ['#/s3/phy2/bio', '#/guide/phy2/bio'], ['#/dates', '#/guide'], ['#/tools', '#/guide']]) { await go(p, h); check(`${h} leads to it`, await p.waitForSelector(`#app a[href="${to}"]`, { timeout: 5000 }).then(() => true, () => false)); }
   check('no page error', !p.errs.length, p.errs.join(' | '));
   await Promise.all([['iPhone 13', devices['iPhone 13']], ['iPad', devices['iPad (gen 7)']], ['small phone', { viewport: { width: 320, height: 640 } }]].map(async ([tag, o]) => {
     const q = await open(b, o, '#/guide'); let w = await wide(q);
