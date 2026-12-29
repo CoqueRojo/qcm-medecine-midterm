@@ -65,6 +65,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2026-12-29', '#/s3/phy2/bio', 'Mistakes you reported: checked again with the lectures. Coenzymes (NAD⁺ keeps one proton, FAD two) and eye muscles have a clearer explanation, and the eye question opens the slides with the drawing'],
     ['2026-12-29', '#/final/vf', 'Vital Functions & First Aid, 4 new final exams: the questions of the mock exam are in them, with more on endocrine, kidney, liver and immunity, a little less on the brain, the heart and the lungs, and more questions with two right options. 35 new questions copied from the real ones'],
     ['2026-12-29', '#/mock/vf', 'Mock exam of Vital Functions & First Aid: the 25 questions sent on Evalbox, with the correction and the slide of each answer. Tested on Evalbox: 22.5 out of 25', 'Mock exams: the Vital Functions & First Aid paper'],
     ['2026-12-29', '#/s3/anat3/mx', 'Anatomy 3, the eye muscles: "elevation of the eye in adduction" now explains each option, and why the pair superior rectus + inferior oblique is not there. 8 other corrections of the maxillofacial questions are clearer'],
