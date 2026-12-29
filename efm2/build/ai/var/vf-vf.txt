@@ -564,6 +564,46 @@ E: Yellow, bleeding, confused: the three jobs of the liver that stop.
 H: Match each sign with a job of the liver. One belongs to the pancreas.
 V: vfem15
 
+Q: Which tests show a damage of the liver cells rather than their function?
++ ALT | It leaks out of the broken cells.
+- Albumin | Synthesis: a true test of function.
++ AST | It leaks out too.
+- Prothrombin time (PT) | Synthesis of the clotting factors.
+E: Slides 16 and 17: enzymes = damage, albumin and PT = synthesis.
+S: 17
+H: An enzyme is inside the cell. When do you find it in the blood?
+V: mv05
+
+Q: Which statements about lipase in acute pancreatitis are correct?
+- It rises only after 3 days | Within 4 to 8 hours.
++ It stays high longer than amylase | 8 to 14 days.
+- It is less specific than amylase | It is more specific.
++ It is more sensitive than amylase | Written on the slide.
+E: Slide 18: lipase = more sensitive, more specific, and it lasts longer.
+S: 18
+H: Compare the two enzymes: which one lasts, and which one is also high in other diseases?
+V: mv08
+
+Q: Which statements about the mechanism of biliary acute pancreatitis are correct?
++ The pancreatic juice leaks into the interstitium | It injures the gland.
+- The pancreatic enzymes are destroyed in the gland | They become active.
+- The stone blocks the splenic artery | It passes through the ampulla.
++ The enzymes digest the gland itself | Autodigestion.
+E: Slide 40: stone, blocked duct, juice in the interstitium, autodigestion, SIRS.
+S: 40
+H: Follow the juice: it cannot go out any more. Where does it go, and what does it do there?
+V: mv08
+
+Q: Brain edema in acute liver failure is linked to:
+- A low level of ammonia in the blood | Hyperammonemia.
++ Glutamine in the astrocytes | It pulls water in.
+- Chronic fibrosis | It is not an acute mechanism.
++ A pro-inflammatory state | With cerebral vasodilation.
+E: Slide 31: ammonia, glutamine, swollen astrocytes, inflammation, open vessels.
+S: 31
+H: The liver no longer cleans one waste product of the proteins. What does the astrocyte do with it?
+V: mv06
+
 # CH F
 Q: Hormones secreted by the anterior pituitary:
 + TSH | Thyroid.
@@ -754,6 +794,136 @@ E: Releasing and inhibiting hormones travel to the anterior pituitary.
 H: The hypothalamus has an accelerator and a brake.
 V: vfem04
 
+Q: Which finding points to an asthma attack rather than diabetic ketoacidosis in a dyspneic patient?
+- Respiratory rate > 25/min, short of breath | Both.
+- Heart rate > 110/min | Both.
++ Diffuse wheeze, SpO₂ 85% on room air | The bronchi are narrow.
+- Low PaCO₂ | Both breathe fast.
+E: In ketoacidosis the lungs are healthy: clear chest, normal saturation, deep breathing (slide 32).
+S: 32
+H: Which sign says that the bronchi themselves are sick?
+V: mv07
+
+Q: Which signs are part of the classic presentation of diabetic ketoacidosis?
++ Fruity odor of the breath | Ketones.
+- Slow and shallow breathing | Deep: Kussmaul.
++ Polyuria and polydipsia | Hyperglycemia.
+- Refusal to drink | Great thirst.
+E: Slide 32: polyuria, polydipsia, abdominal pain, vomiting, Kussmaul respiration with a fruity odor.
+S: 32
+H: The sugar pulls the water out, and the ketones leave by the lungs.
+V: mv07
+
+Q: Which statements about cortisol are correct?
+- Cortisol is produced by the zona glomerulosa | Aldosterone. Cortisol: zona fasciculata.
++ Cortisol production depends on ACTH | From the pituitary.
+- Cortisol is the main hormone of sodium balance | Aldosterone.
++ Lack of cortisol favors hypoglycemia | Slide 24.
+E: Slides 11, 19 and 24: zona fasciculata, under ACTH; without it the glucose falls.
+S: 11, 24
+H: Which hormone of the pituitary commands it, and what does it do to the blood sugar?
+V: mv09
+
+Q: Where are these hormones produced?
++ Aldosterone in the zona glomerulosa | The outer layer.
+- Cortisol in the adrenal medulla | Zona fasciculata.
+- Catecholamines in the zona reticularis | Medulla.
++ Androgens in the zona reticularis | The inner layer of the cortex.
+E: Slide 11: salt outside, sugar in the middle, sex inside; the medulla makes the catecholamines.
+S: 11
+H: From outside to inside: salt, sugar, sex. The medulla is apart.
+V: mv09
+
+Q: Adrenal insufficiency:
++ Is primary if the gland is destroyed | Addison disease.
+- Is primary when ACTH is missing | Secondary.
+- Is secondary to an excess of pituitary ACTH | To a lack of ACTH.
++ Is secondary when the pituitary fails | Less ACTH, less cortisol.
+E: Slide 17: primary = the gland, secondary = ACTH.
+S: 17
+H: Is the problem in the gland, or in the one that gives the orders?
+V: mv10
+
+Q: Thyrotoxicosis can be defined as:
+- A lack of thyroid hormones after surgery | The contrary.
++ A state of hyperdynamic metabolism | Slide 38.
+- A sudden lack of cortisol | Adrenal crisis.
++ An excess of circulating thyroid hormones | Slide 38.
+E: Slide 38: hyperdynamic metabolism as a result of excessive thyroid hormones.
+S: 38
+H: Too much or too little? And does the body go faster or slower?
+V: mv10
+
+Q: Which are common causes of chronic adrenal insufficiency?
+- Iodine contrast | Precipitant of thyroid storm.
++ Tuberculosis | It destroys the gland.
++ Chronic steroid use | ACTH sleeps.
+- Hashimoto thyroiditis | Thyrotoxicosis.
+E: Slide 20: chronic steroid use, HIV, tuberculosis, autoimmune adrenalitis, cancer.
+S: 20
+H: One is an infection, the other a treatment taken for a long time.
+V: mv11
+
+Q: Which drugs can cause acute adrenal insufficiency?
++ Etomidate | An anesthetic.
+- Propylthiouracil | Treatment of thyroid storm.
++ Ketoconazole | An antifungal.
+- N-acetylcysteine | Antidote of paracetamol.
+E: Slide 21: steroids, etomidate, ketoconazole.
+S: 21
+H: One is given to put a patient to sleep, the other against a fungus.
+V: mv11
+
+Q: Which elements of the history should suggest an adrenal crisis?
++ Prednisone for more than 3 weeks | More than 7.5 mg a day, slide 22.
+- Recent treatment by a beta-blocker | No link.
++ Weakness, weight loss and abdominal pain | Nonspecific, but classic.
+- Marked weight gain with a slow pulse | Not this picture.
+E: Slide 22: steroids for a long time, tiredness, weight loss, abdominal pain, fever.
+S: 22
+H: A treatment that puts the gland to sleep, and signs that look like nothing special.
+V: mv12
+
+Q: Which biological signs are due to the lack of aldosterone?
+- Low potassium | It is high.
++ High potassium | No longer excreted.
+- High sodium | It is low.
++ Low sodium | No longer kept.
+E: Slide 24: hyponatremia and hyperkalemia. The hypoglycemia comes from the lack of cortisol.
+S: 24
+H: It keeps one ion and throws out the other. Turn both arrows.
+V: mv13
+
+Q: Which are key management actions in thyroid storm?
++ Aggressive cooling | The fever can pass 41 °C.
+- Give thyroid hormones | It is the excess that kills.
+- Restrict all fluids | Fluid resuscitation.
++ Give a beta-blocker | It protects the heart.
+E: Slide 42: ABCs, fluids, cooling, beta-blockade, then stop the synthesis and the release.
+S: 42
+H: The body is too hot and the heart too fast.
+V: mv14
+
+Q: Which are actions of glucagon?
+- Increases the storage of glycogen | Insulin.
++ Increases gluconeogenesis | New glucose.
++ Increases the β-oxidation of fatty acids | Written on slide 30.
+- Increases glucose entry into cells | Insulin.
+E: Slide 30: glucagon mobilizes the stores and raises the blood glucose.
+S: 30
+H: It is the hormone of fasting: what does it take out of the stores?
+V: mv15
+
+Q: Which statements correctly describe potassium and bicarbonate in DKA?
++ Acidosis moves K⁺ out of the cells | Serum potassium goes up.
+- Bicarbonate builds up in the blood and urine | It is lost in the urine.
+- The body stores of K⁺ are increased | They are depleted.
++ Loss of bicarbonate makes the acidosis worse | Slide 31.
+E: Slide 31: high potassium in the blood, but empty stores; bicarbonate lost in the urine.
+S: 31
+H: The blood test and the body stores do not say the same thing.
+V: mv16
+
 # CH G
 Q: Determine the intrinsic causes of AKI:
 + Acute tubular necrosis | The most common.
@@ -871,6 +1041,46 @@ Q: Urgent dialysis is needed in case of:
 E: Resistant potassium, water, acid, uremia or poison.
 H: Which two can kill the patient within hours?
 V: vfmid12
+
+Q: Determine which conditions lead to intrinsic AKI:
++ Acute tubular necrosis | The most common intrinsic cause.
+- Vomiting and diarrhea for several days | Prerenal.
+- Urethral obstruction | Postrenal.
++ Acute allergic interstitial nephritis | The tissue of the kidney.
+E: Slides 31 to 34: tubules, interstitium, vessels.
+S: 31
+H: Put each one before, inside or after the kidney.
+V: mv01
+
+Q: Postrenal AKI can occur from obstruction of:
+- One ureter with two normal kidneys | The other kidney works.
++ The bladder neck | The most common cause.
+- The renal vein | It is not on the way of the urine.
++ The urethra | Slide 35.
+E: Slides 35 and 37: ureters on both sides, bladder outlet, urethra.
+S: 35, 37
+H: Follow the urine to the exit. Where does one single obstacle stop everything?
+V: mv02
+
+Q: Prevention of ischemic AKI in high-risk patients includes:
++ Intravascular volume expansion | It keeps the renal perfusion.
+- Systematic high-dose diuretics | Only for a fluid overload.
++ Frequent monitoring of urine output | With the kidney function.
+- Fluid restriction | It lowers the perfusion.
+E: Slide 54: keep the perfusion, watch the kidney, manage the hemodynamics.
+S: 54
+H: Ischemic means that the kidney lacks blood. How do you avoid it, and what do you watch?
+V: mv03
+
+Q: Signs of uremic encephalopathy include:
+- Livedo reticularis | Atheroembolism.
++ Asterixis | Slide 44.
+- Sunken eyes | Hypovolemia.
++ Stupor | Slide 44.
+E: Slide 44: asterixis, stupor, papilledema, coma.
+S: 44
+H: Keep only the signs of the brain.
+V: mv04
 
 # CH H
 Q: Cells of the innate immunity:
@@ -1052,3 +1262,63 @@ Q: Type I hypersensitivity:
 E: IgE, mast cells, histamine, minutes.
 H: Think of a severe allergy to peanuts: how fast is it?
 V: vfem17
+
+Q: Anaphylaxis can cause:
++ Bronchospasm | Airways.
+- Arterial hypertension | Hypotension, shock.
++ Laryngeal edema | It can block the airway.
+- Chronic joint deformity | Not an acute sign.
+E: Slide 35: skin, airways, digestive tract, hypotension and shock.
+S: 35
+H: The vessels open and the airways close.
+V: mv17
+
+Q: In anaphylaxis, adrenaline is given:
+- After the result of the skin tests | Without delay.
++ Into the muscle of the thigh | Slide 35.
+- Only if corticosteroids fail | It comes first.
++ Without delay | Medical emergency.
+E: Slide 35: intramuscular adrenaline, thigh, without delay.
+S: 35
+H: Where, and when?
+V: mv17
+
+Q: Immune surveillance against tumors relies on:
++ NK cells that detect the absence of MHC class I | Slide 38.
+- Regulatory T cells that calm the reaction | They protect the tumor.
+- M2 macrophages | They calm the response.
++ CD8⁺ T cells that recognize tumor antigens | On MHC class I.
+E: Slide 38: NK cells, CD8, CD4 Th1, M1 macrophages, dendritic cells.
+S: 38
+H: Two attack the tumor, two help it to hide.
+V: mv18
+
+Q: Tumor cells can escape the immune response through:
+- Better recognition by CD8⁺ T cells | It would kill them.
++ Exhaustion of the T cells | Anergy or exhaustion.
++ Expression of inhibitory molecules | T cells are switched off.
+- Activation of M1 macrophages | They defend us.
+E: Slide 39: inhibitory molecules, suppressive cytokines, Tregs, M2, exhausted T cells.
+S: 39
+H: Look for what switches the T cell off.
+V: mv18
+
+Q: Autoimmune diseases are characterized by:
++ A loss of immune tolerance | The definition.
+- A rapid reaction to pollen or foods | Allergy.
+- An absence of lymphocytes | Immunodeficiency.
++ Chronic inflammation of the tissues | With progressive damage.
+E: Slide 36: loss of tolerance, autoantibodies or self-reactive T cells, chronic inflammation.
+S: 36
+H: The body no longer recognizes itself. Is the damage short or long?
+V: mv19
+
+Q: Which statements about these autoimmune diseases are correct?
+- Lupus touches only the skin | Skin, kidneys, joints.
++ Lupus involves anti-DNA autoantibodies | Slide 37.
++ Multiple sclerosis destroys myelin | Central nervous system.
+- Multiple sclerosis is due to IgE | T lymphocytes.
+E: Slide 37: lupus = anti-DNA, many organs. Multiple sclerosis = T cells, myelin.
+S: 37
+H: One is known by an antibody, the other by what it takes off the nerve fibers.
+V: mv19

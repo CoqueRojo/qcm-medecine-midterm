@@ -19,6 +19,8 @@
       (bioc: the two latest papers of the prof only, Final 2025-26 and Midterm 2026-27: 18 with one, 52 with two, none with three.
        The older ones had some with three: they stay in the chapters and in the passes, not in the finals)
       (anat3: the mock of Dec 2026, this year's profs, counts more than the old papers: 9 questions of neuro out of 10 with 2)
+      (vf: the mock of Dec 2026 counts twice. It had no question with three right options, and nothing on the brain, the heart and the
+       lungs: these three chapters stay, with a little less, and endocrine, asked 9 times out of 19, has more)
       0 = the prof does not write any: such a question does not come, as long as the chapter has enough others
    cas: questions on a patient case (AI) in one paper, at most, rounded (.4: none in a paper, some in a training on the part
         alone): the real papers have few of them
@@ -37,8 +39,8 @@
       { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F3a: 1.4, F4: 2.4, F5a: 2.1, F5b: 2.1 } },
       { id: 'eye', t: 'Anatomy of the eye', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 7, r: [96, 4, 0], cas: 1.2, ch: { O4: 2.4, O5: 2.3, O6: 2.3 } }],
     vf: [
-      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 30, r: [4, 50, 46], cas: 1, ch: { A: 4.7, B: 4.4, C: 4.3, E: 4.3, F: 4, G: 4.3, H: 4 } },
-      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 20, r: [43, 22, 35], cas: 1, ch: { FA1: 3.2, FA2: 2.4, FA3: 2.4, FA4: 2.4, FA5: 2.4, FA6: 2.4, FA7: 2.4, FA8: 2.4 } }],
+      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 30, r: [6, 68, 26], cas: 1, ch: { A: 3.6, B: 3.4, C: 3.4, E: 4.6, F: 6, G: 4.8, H: 4.2 } },
+      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 20, r: [40, 32, 28], cas: 1, ch: { FA1: 3.2, FA2: 2.4, FA3: 2.4, FA4: 2.4, FA5: 2.4, FA6: 2.4, FA7: 2.4, FA8: 2.4 } }],
     phy2: [
       { id: 'ren', t: 'Renal', by: 'Pr A.T. Dinh-Xuan', subs: ['ren'], n: 13, r: [35, 25, 40], cas: .6, ch: { R1: 1.8, R2: 1.6, R3: 1.8, R4a: 1.1, R4b: 1.4, R5a: 1.4, R5b: 1.4, R6: 1.6, RX: .9 } },
       { id: 'bio', t: 'Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['bio'], n: 12, r: [35, 25, 40], cas: .4, ch: { B1: 2, B2a: 1.8, B2b: 1.6, B3: 1.9, B4: 1.9, B5a: 1.4, B5b: 1.4 } },
