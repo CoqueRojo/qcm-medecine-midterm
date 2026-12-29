@@ -30,3 +30,7 @@
 .mo-h a:focus-visible{outline:3px solid var(--pri);outline-offset:2px;border-radius:var(--r2)}
 @media (hover:hover){.mo-hc:hover b,.mo-ha:hover{text-decoration:underline;text-underline-offset:3px}}
 @media (max-width:560px){.hm .mo-hc{grid-template-columns:minmax(0,1fr) auto}.mo-hc>.ic,.mo-hc i{display:none}.mo-hc b{font-size:16px}.mo-hc small{font-size:14px}.mo-p{padding:13px}.mo-go .btn{flex:1 1 100%}.mo-l li{grid-template-columns:21px 34px minmax(0,1fr)}}
+/* two papers or more: the link to all of them stands beside the last one, not under it, so that the tools stay on the first screen; on a small screen it is on the page of the paper */
+@media (min-width:1101px){.hm .mo-h:has(>.mo-ha){display:grid;grid-template-columns:minmax(0,1fr) auto}.hm .mo-h>.mo-ha{min-height:0;border-top:0;border-left:1px solid var(--qline)}}
+@media (max-width:1100px){.hm .mo-ha,.mo-hc i{display:none}.hm .mo-hc b{font-size:16px}}
+@media (max-width:560px){.hm .mo-hc{padding:8px 13px}}
