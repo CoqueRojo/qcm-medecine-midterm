@@ -16,7 +16,7 @@ const L = {
   book: 'book-open-text', prof: 'chalkboard-teacher', ai: 'sparkle', cases: 'user-focus', td: 'clipboard-text',
   // settings
   quick: 'lightning', pass: 'arrows-clockwise', weak: 'target', trap: 'detective', info: 'info', sign: 'fingerprint',
-  moon: 'moon', timer: 'timer', words: 'translate',
+  moon: 'moon', timer: 'timer', words: 'translate', tour: 'compass',
 };
 const out = {};
 for (const [k, f] of Object.entries(L)) out[k] = fs.readFileSync(path.join(SRC, f + '-duotone.svg'), 'utf8').replace(/^<svg[^>]*>|<\/svg>\s*$/g, '');
