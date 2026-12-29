@@ -1,6 +1,6 @@
 /* EFM2 · the hint and the "Why?" of a question, asked by SAM on 25 Dec 2026.
-   Hint: a button under the options, before the answer; it shows how to think, never the answer. Not in the exams (Evalbox style or free
-   order, duels), which are like the real one.
+   Hint: a button under the options, before the answer; it shows how to think, never the answer. Not in the exams (Evalbox style or one
+   by one, duels), which are like the real one.
    Why?: after the answer, a question SAM answers out loud (nothing to type). The model answer and the explanation stay hidden until
    "Show the answer" is pressed, then SAM compares. Only on the questions where there is a reason to give: the others keep their correction open.
    Data: data/why-<module>.js calls EFM2WHY.add({ question id: [hint, why question, why answer] }), the last two may be missing.

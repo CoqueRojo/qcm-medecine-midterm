@@ -2,6 +2,9 @@
    same slide with the answer framed], ...], the best one first. Each was found on the slides themselves (26 Dec 2026): the note counts
    the slides of another version of the lecture, or names a slide of another lecture. EFM2_TDDECKS: the TD corrections (slides/td/). */
 window.EFM2_SLREFS = {
+"mk04": [["1hpMtmepol13", 31]],
+"mk09": [["1f8YXlxGW647", 45]],
+"mk13": [["1f8YXlxGW647", 47]],
 "a3070": [["1LS5FLX9rcGP", 4]],
 "a3073": [["1LS5FLX9rcGP", 14]],
 "a3077": [["1LS5FLX9rcGP", 15]],
@@ -35,7 +38,7 @@ window.EFM2_SLREFS = {
 "a3231": [["1RH6Ue3qX5vL", 42]],
 "a3232": [["1RH6Ue3qX5vL", 46]],
 "a3252": [["1dFIpAMCuO2f", 13]],
-"a3253": [["1dFIpAMCuO2f", 8]],
+"a3253": [["1dFIpAMCuO2f", 8]], "a3320": [["1TKWP_tXzx1K", 18], ["1TKWP_tXzx1K", 17]],
 "a3255": [["1dFIpAMCuO2f", 17]],
 "a3257": [["1jb0Yz8SwS-Q", 27]],
 "a3262": [["1jb0Yz8SwS-Q", 27], ["1jb0Yz8SwS-Q", 5]],

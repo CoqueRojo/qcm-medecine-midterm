@@ -790,6 +790,27 @@ x The palatine bone is in the floor, not here
 ! SMELL
 x V: the sensation of the nose
 
+## anat3-mx-F3a
+= External carotid artery
+! starts at the upper border of the THYROID CARTILAGE, ends in the PAROTID
+x The internal carotid gives no branch in the neck
+? a3273
+= Maxillary artery
+! the LARGER terminal branch, 3 parts around the LATERAL PTERYGOID
+x Superficial temporal artery: the smaller one, in front of the ear
+? a3273
+= Facial artery
+! crosses the mandible at the MASSETER; feeds the TONSIL, the submandibular gland and the LACRIMAL SAC
+x It ends as the angular artery
+? mk01
+= Lingual artery
+! the main vessel of the TONGUE, at the greater horn of the HYOID
+x It comes from the external carotid, never from the internal
+= Middle meningeal artery
+! from the 1st part of the MAXILLARY
+= Ascending pharyngeal artery
+! the SMALLEST branch, the only MEDIAL one
+
 ## anat3-mx-F4
 = Maxillary sinus
 ! the LARGEST; roof = floor of the orbit, floor = the TEETH

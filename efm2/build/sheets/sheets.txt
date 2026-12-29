@@ -21,13 +21,8 @@ LDL target | no risk factor: < 4 mmol/L · any risk factor: < 2.6 mmol/L
 
 ## bioc-bc-C7
 *= Conjugated bilirubin | total − unconjugated (free) @ td6-3-02 td6-4-01
-Transaminases (AST, ALT) | men < 45 IU/L · women < 35 IU/L
-GGT (fasting) | men < 50 IU/L · women < 30 IU/L
-Total bilirubin | 2–10 mg/L (3.4–17.1 µmol/L)
-Conjugated bilirubin | 0–2 mg/L
-Unconjugated bilirubin | 2–8 mg/L
-Ammonium | 0.3–0.7 mg/L
-Albumin | 35–50 g/L
+Jaundice (total bilirubin) | eyes above 30 µmol/L · skin above 50 µmol/L
+Prothrombin time | 3 s too long: risk of bleeding
 
 ## bioc-bc-C8
 * Urine in 24 h | normal 0.75–2 L · oliguria < 0.6 L · anuria < 0.1 L · polyuria > 2.5 L @ bc67 bp39
@@ -56,8 +51,6 @@ CRP | normal < 6 mg/L
 ## bioc-bc-C11
 * Calcium needs of an adult | 800–1000 mg/day @ bn40
 * Calcium in the blood | 50 % free (diffusible) · 50 % bound to proteins @ bn41
-Serum calcium | 85–105 mg/L (2.25–2.60 mmol/L)
-Phosphate (adult) | 30–40 mg/L
 = Corrected calcium | measured Ca (mmol/L) + (40 − albumin g/L) / 40
 
 ## bioc-bc-C12
@@ -73,7 +66,6 @@ WHO anaemia | Hb < 120 g/L (women) · < 130 g/L (men)
 * Potassium | normal 3.5–5.5 mmol/L · above 6.5: danger for the heart @ bc88 td1-1-01
 *= Plasma osmolality | (Na + K) × 2 + urea + glucose = 280–300 mOsm/kg H₂O @ bk41 td6-7-02 td6-7-03
 Sodium | 135–145 mmol/L
-Chloride | 95–108 mmol/L
 Plasma osmolarity | 280–295 mOsm/L
 
 ## bioc-bc-C14

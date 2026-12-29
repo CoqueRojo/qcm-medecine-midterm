@@ -35,11 +35,11 @@ async function run(p, good, skip) {
   await p.click('#evgo');
   const n = (await sess(p)).ids.length;
   for (let k = 0; k < n; k++) {
-    if (k === skip) { await p.click('[data-skip]'); continue; }
-    const s = await sess(p), id = s.ids[s.i], ds = await p.evaluate(([id, pm, ok]) => { const q = EFM2._t.q(id); return ok ? q.a.map(x => pm.indexOf(x)) : [pm.findIndex(x => !q.a.includes(x))]; }, [id, s.perm[id], good(k)]);
-    for (const d of ds) await p.click(`.opt[data-o="${d}"]`);
-    await p.click('[data-val]');
+    if (k === skip) continue;
+    const s = await sess(p), id = s.ids[k], ds = await p.evaluate(([id, pm, ok]) => { const q = EFM2._t.q(id); return ok ? q.a.map(x => pm.indexOf(x)) : [pm.findIndex(x => !q.a.includes(x))]; }, [id, s.perm[id], good(k)]);
+    for (const d of ds) await p.click(`#evq${k} .opt[data-o="${d}"]`);
   }
+  await p.click('[data-submit]'); if (skip != null) await p.waitForTimeout(100); await p.click('[data-submit]');
   await p.waitForSelector('#du-res');
 }
 const copied = async p => { await p.click('[data-duc]'); await p.waitForTimeout(150); const t = await p.evaluate(() => navigator.clipboard.readText()); return { text: t, url: (/https?:\S+$/.exec(t) || [])[0] }; };
@@ -58,6 +58,8 @@ const copied = async p => { await p.click('[data-duc]'); await p.waitForTimeout(
     return { bad };
   });
   check('20 fair questions for every module and part', !d.bad.length, d.bad.join());
+  const cut = await a.evaluate(() => { const D = EFM2DUEL._t, at = (m, w) => { const c = ['abcd1234', m, w, '0', D.draw(m, 'all', 'mix').map(D.h6).join('')].join('-'); return D.decode(c + '-' + D.h6(c).slice(1)); }; return [at('anat3', 'mx'), at('phy2', 'dx'), at('phy2', 'cov'), at('anat3', 'eye')].map(x => !!x).concat(!!at('anat3', 'xx')).join(); });
+  check('a link made before a part was cut in two still opens, an unknown part does not', cut === 'true,true,true,true,false', cut);
   const vm = require('vm'), fs = require('fs'), path = require('path'), ids = {}, put = (m, qs) => (ids[m] = ids[m] || new Set(), qs.forEach(q => ids[m].add(q.id))), box = { EFM2: { add: m => put(m.id, m.q), more: put } }; box.window = box;
   for (const f of fs.readdirSync(path.join(__dirname, '../../data')).filter(x => !x.startsWith('why-'))) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f), 'utf8'), box);
   const clash = await a.evaluate(o => Object.entries(o).filter(([, l]) => new Set(l.map(EFM2DUEL._t.h6)).size !== l.length).map(x => x[0]), Object.fromEntries(Object.entries(ids).map(([k, s]) => [k, [...s]])));

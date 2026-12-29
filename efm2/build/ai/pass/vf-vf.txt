@@ -1,0 +1,962 @@
+// Vital Functions, Pr A. Haoudar. Questions for the passes (26 Dec 2026), written from the slides on what was not asked yet.
+// The real papers: 5 / 46 / 47 % with 1 / 2 / 3 right options. Stems "Which statements about X are correct?", "Determine...", "Identify...",
+// lists taken from one slide with one or two intruders from the slide next to it; traps = the arrow turned over, the neighbour stage,
+// the cause of another type, a treatment given too early.
+STYLE Pr Haoudar
+
+# CH E
+Q: Which statements about the overall functions of the GI tract are correct?
++ Motility moves the chyme along the tract | Slide 10.
++ The stomach and the large intestine are storage sites | Slide 10.
++ Gastric HCl takes part in the protection against bacteria | Slide 9.
+- Hormones are produced only by the endocrine pancreas | Also by the stomach, the intestines and the liver.
+E: Slides 9 and 10: digestion, endocrine, expulsion, protection, motility, absorption, secretion, storage.
+S: 9, 10
+H: Several organs of the tract make hormones. Look for the word that closes the list too fast.
+
+Q: Which statements about the secretion function of the GI tract are correct?
++ It gives mucus, electrolytes and enzymes | Slide 10.
++ It helps the lubrication of the tract | Slide 10.
+- It is the elimination of the faecal waste | That is expulsion.
+- It is the passage of nutrients into the body | That is absorption.
+E: Slide 10: secretions are important for lubrication, digestion and absorption.
+S: 10
+H: Two of the lines describe another function of the same list.
+
+Q: Determine the correct statements about the mechanism of thirst:
++ It starts with a rise in osmolarity of 1 to 2% | Slide 12.
++ It starts with a fall in blood volume of 12 to 15% | Slide 12.
+- It starts with a rise in blood volume of 12 to 15% | A fall.
+- It starts with a fall in osmolarity of 1 to 2% | A rise.
+E: Slide 12: the body is far more sensitive to osmolarity than to volume.
+S: 12
+H: A very salty meal and a bleeding both make you thirsty.
+
+Q: Which receptors take part in the feeling of thirst?
++ Hypothalamic osmoreceptors | Raised plasma osmolarity, slide 11.
++ Arterial baroreceptors | Low blood pressure, slide 11.
+- Carotid chemoreceptors | They sense O₂, CO₂ and pH.
+- Gastric stretch receptors | Not in the mechanism of thirst.
+E: Slide 11: osmoreceptors sense osmolarity, baroreceptors sense a low pressure.
+S: 11
+H: Two things are measured: the concentration of the plasma and the pressure in the vessels.
+
+Q: Identify the causes of fluid loss that can lead to thirst:
++ Urine and faecal losses | Slide 11.
++ Diffusion of water through the skin | Insensible loss, slide 11.
++ Evaporation during breathing | Insensible loss, slide 11.
+- Reabsorption in the collecting duct | It saves water.
+E: Slide 11: urine, faeces, sweating, and the insensible losses by the skin and by breathing.
+S: 11
+H: Ask for each line whether water leaves the body or stays in it.
+
+Q: Which statements about hunger and satiety are correct?
++ The hypothalamus plays a role in both | Slide 13.
++ Endocrine and nerve inputs act on them | Slide 13.
+- Their mechanism is completely understood | Not completely understood.
+- The lateral hypothalamic area is the satiety centre | It is the appetite centre; satiety is ventromedial.
+E: Slide 13: ventromedial area = satiety, lateral area = appetite.
+S: 13
+H: On the drawing, one centre stops you eating and lies in the middle; the other one makes you eat.
+
+Q: Which of the following are metabolic functions of the liver?
++ Processing of haemoglobin and storage of iron | Slide 14.
++ Synthesis of acute phase reactants | Immune support, slide 14.
++ Detoxification of the blood | Slide 14.
+- Synthesis of the lipase and amylase of digestion | Pancreas.
+E: Slide 14: glucose, cholesterol, proteins, drugs, blood detoxification, bile, acute phase reactants, iron, coagulation factors, blood reservoir.
+S: 14
+H: One line belongs to the gland next door.
+
+Q: Which statements about cytochrome P450 enzymes are correct?
++ They are found in the liver | Slide 14.
++ They can deactivate a drug | Slide 14.
++ They can bioactivate a drug | Slide 14.
+- They turn ammonia into urea | Another pathway of the liver.
+E: Slide 14: they deactivate or bioactivate drugs into a form the body can use.
+S: 14
+H: These enzymes can make a drug weaker or stronger.
+
+Q: Which statements about ammonia are correct?
++ It is a waste product of protein metabolism | Slide 15.
++ The liver converts it to urea | Slide 15.
+- The kidney converts it to urea | The kidney only excretes the urea.
+- It comes from the breakdown of glycogen | From the deamination of proteins.
+E: Slide 15: protein breakdown, deamination, ammonia, urea by the liver, excretion by the kidneys.
+S: 15
+H: Two organs share the work: one transforms, the other one excretes.
+
+Q: Which of the following are parameters of biliary disease?
++ GGTP | Slide 16.
++ Alkaline phosphatase | Slide 16.
++ Bilirubin | Slide 16.
+- Cholinesterase | Parameter of hepatic synthesis.
+E: Slide 16: damage = ALT, AST, GLDH; biliary = GGTP, ALP, bilirubin; synthesis = albumin, cholinesterase, prothrombin time.
+S: 16
+H: One of the four falls when the liver cannot build proteins any more.
+
+Q: Which of the following are parameters of liver damage?
++ AST/ALT ratio | Slide 16.
++ Glutamate dehydrogenase (GLDH) | Slide 16.
+- Alkaline phosphatase (ALP) | Biliary disease.
+- Albumin | Hepatic synthesis.
+E: Slide 16: ALT, AST, their ratio and GLDH leave the damaged hepatocyte.
+S: 16
+H: Look for what leaks out of a broken hepatocyte.
+
+Q: Which statements about the liver function tests are correct?
++ Albumin is synthesised exclusively in the liver | Slide 17.
++ Most clotting factors are synthesised in the liver | Slide 17.
++ Enzyme levels reflect the severity of the damage | Slide 17.
+- ALT and AST are the true tests of liver function | PT and albumin are.
+E: Slide 17: the true tests of liver function are PT and albumin.
+S: 17
+H: To leak is not the same as to work: which tests show the work?
+
+Q: Which statements about lipase in acute pancreatitis are correct?
++ It rises within 4 to 8 hours | Slide 18.
++ It peaks around 24 hours | Slide 18.
+- It returns to normal within 3 to 5 days | That is amylase.
+- It is less sensitive than amylase | More sensitive and more specific.
+E: Slide 18: lipase rises at 4 to 8 h, peaks at 24 h, normal in 8 to 14 days.
+S: 18
+H: This enzyme starts a little later than its partner and stays much longer.
+
+Q: Amylase can be elevated without pancreatitis in case of:
++ Salivary disease | Slide 18.
++ Renal failure | Slide 18.
++ Intestinal ischaemia | Slide 18.
+- Hypertriglyceridaemia | There it can be falsely normal during pancreatitis.
+E: Slide 18: amylase is not specific to the pancreas.
+S: 18
+H: One of these conditions does the opposite: it hides the rise.
+
+Q: Determine the indications of upper GI endoscopy:
++ Dysphagia and odynophagia | Slide 19.
++ Suspected Barrett's oesophagus | Slide 19.
++ Persistent vomiting | Slide 19.
+- Suspected inflammatory bowel disease | Colonoscopy.
+E: Slide 19: oesophagus, stomach and duodenum.
+S: 19
+H: Three problems are above the small bowel.
+
+Q: Determine the indications of lower GI endoscopy:
++ Haematochezia | Slide 20.
++ Chronic diarrhoea | Slide 20.
+- Haematemesis | Upper GI endoscopy.
+- Suspected duodenal ulcer | Upper GI endoscopy, slide 19.
+E: Slide 20: lower GI bleeding, change in bowel habits, suspected IBD, mass, stricture or polyp.
+S: 20
+H: Think of where the camera goes in, and which organs it can reach.
+
+Q: Which imaging matches its indication?
++ Ultrasonography: suspected gallstones | Slide 22.
++ CT scan: bowel obstruction | Slide 22.
++ Echo-endoscopy: pancreatic cancer | Slide 22.
+- MRCP: closed trauma of the abdomen | CT scan. MRCP = choledocholithiasis.
+E: Slide 22: ultrasound for liver and gallbladder, CT for emergencies, MRCP for the bile ducts, echo-endoscopy for the pancreas.
+S: 22
+H: In an emergency you want a fast examination of the whole abdomen, not the long one of the bile ducts.
+
+Q: Which of the following are causes of acute liver failure?
++ Budd-Chiari syndrome | Slide 23.
++ Wilson's disease | Slide 23.
++ Mushroom poisoning | Slide 23.
+- Graves' disease | Thyroid.
+E: Slide 23: viral hepatitis, drugs and toxins, shock liver, alcoholic and autoimmune hepatitis, cryptogenic, and others.
+S: 23
+H: One of the proper names belongs to another gland of the neck.
+
+Q: Which viruses are cited as causes of acute liver failure?
++ Hepatitis E virus | Slide 23.
++ Cytomegalovirus | Slide 23.
++ Epstein-Barr virus | Slide 23.
+- Human papillomavirus | Not a cause of hepatitis.
+E: Slide 23: hepatitis A, B, C, D, E, then CMV, EBV and VZV.
+S: 23
+H: Three of them can give a hepatitis; the last one lives in the skin and the mucosa.
+
+Q: What happens if the liver is damaged?
++ Drugs are less metabolised, with more toxicity | Slide 24.
++ Low albumin lets water shift out of the vessels | Slide 24.
++ The lack of bile leads to malnutrition | Slide 24.
+- High albumin attracts water into the vessels | Albumin falls.
+E: Slide 24: loss of detoxification, of protein synthesis and of digestion.
+S: 24
+H: A sick factory produces less, not more.
+
+Q: Which statements about drug-induced liver injury are correct?
++ It can come from over-the-counter medications | Slide 25.
++ It can come from herbs and supplements | Slide 25.
+- NSAIDs are never a cause of it | They are in the list.
+- It is limited to intentional overdoses | Accidental or intentional.
+E: Slide 25: several classes of drugs, herbs and supplements; acetaminophen is the first cause.
+S: 25
+H: Be careful with the lines that exclude something.
+
+Q: Regarding the immune mechanism of drug-induced liver injury:
++ The drug binds to cytochrome P450 | Slide 27.
++ The adducts reach the cell surface | Slide 27.
++ Cytolytic T cells attack the adducts | Slide 27.
+- The adducts are functioning enzymes | Non-functioning.
+E: Slide 27: drug plus enzyme makes an adduct, which becomes a target at the surface of the cell.
+S: 27
+H: Follow the order: a bond, a trip to the membrane, an attack.
+
+Q: In drug-induced injury, the mitochondrial disruption leads to:
++ Decreased ATP | Slide 29.
++ Increased lactate | Slide 29.
++ Triglyceride accumulation | Steatosis, slide 29.
+- Fewer reactive oxygen species | They increase.
+E: Slide 29: low ATP, high lactate and reactive oxygen species, failed fatty acid metabolism, steatosis.
+S: 29
+H: A broken power plant: less energy, more smoke, and fuel that piles up.
+
+Q: Which statements about bile duct damage by drugs are correct?
++ Toxic metabolites excreted in bile damage the epithelium | Slide 29.
++ Long cholestasis can lead to vanishing bile duct syndrome | Slide 29.
+- The damage makes the bile flow faster than before | Cholestasis: the flow stops.
+- The damage is due to gallstones in the common bile duct | Toxic metabolites.
+E: Slide 29: metabolites, epithelium, cholestasis, then loss of the ducts.
+S: 29
+H: The poison leaves the liver by these ducts. What happens to the flow then?
+
+Q: Which statements about brain oedema in acute liver failure are correct?
++ Glutamine accumulates in the astrocytes | Slide 31.
++ An altered blood-brain barrier gives a vasogenic oedema | Slide 31.
+- Cerebral blood flow falls by vasoconstriction | Vasodilation, flow increases.
+- Astrocytes shrink because of the hyperammonaemia | They swell.
+E: Slide 31: ammonia, glutamine, astrocyte swelling = cytotoxic; altered barrier = vasogenic; vasodilation = more flow.
+S: 31
+H: Everything on this diagram makes the brain bigger, never smaller.
+
+Q: Which statements about acute mesenteric ischaemia are correct?
++ It is a sudden hypoperfusion of the small intestine | And of the right colon, slide 32.
++ It can come from an obstruction of the veins | Arteries or veins, slide 32.
+- It is a very common cause of acute abdominal pain | Rare.
+- It is always due to an occlusion | It can be nonocclusive.
+E: Slide 32: rare, occlusive or not, arterial or venous, and a delay is disastrous.
+S: 32
+H: One line says "always", another one changes how often it is seen.
+
+Q: Which arteries supply the intestines?
++ Coeliac artery | Slide 33.
++ Superior mesenteric artery | Slide 33.
++ Branches of the internal iliac artery | Slide 33.
+- Branches of the external iliac artery | It goes to the lower limb.
+E: Slide 33: coeliac, superior mesenteric, inferior mesenteric arteries and branches of the internal iliac.
+S: 33
+H: One of these vessels leaves the abdomen for the thigh.
+
+Q: Griffiths' and Sudeck's points are:
++ Watershed areas of the colon | Slide 33.
++ Common locations for ischaemia | Slide 33.
+- Painful points of acute pancreatitis | Nothing to do with it.
+- Sites where gallstones are blocked | The ampulla of Vater.
+E: Slide 33: they lie between two arterial territories.
+S: 33
+H: They are named places between the territories of two arteries.
+
+Q: In a superior mesenteric artery occlusion, transmural ischaemia gives:
++ Focal peritoneal signs | Slide 34.
++ Then a full-thickness necrosis | Slide 34.
++ Then a rigid abdomen and sepsis | Slide 34.
+- A crampy pain with minimal tenderness | The early visceral pain.
+E: Slide 34: visceral crampy pain first, then focal signs, necrosis, diffuse peritonitis, sepsis.
+S: 34
+H: One of the lines belongs to the first hours, before the whole wall is touched.
+
+Q: In mesenteric ischaemia-reperfusion:
++ Reactive oxygen species increase | Slide 35.
++ Bacteria move to distant organs | Bacterial translocation, slide 35.
++ Neutrophils infiltrate the tissue | Slide 35.
+- The release of proinflammatory mediators falls | It increases.
+E: Slide 35: oxygen species, cell death, vascular leakage, neutrophils, translocation, then MODS.
+S: 35
+H: The blood comes back and the fire starts. Only one line puts the fire out.
+
+Q: Determine the goals of the management of acute mesenteric ischaemia:
++ Restore the blood flow quickly | Slide 43.
++ Preserve the bowel length | Slide 43.
++ Remove the infarcted intestine | Slide 43.
+- Maximise the reperfusion injury | Minimise it.
+E: Slide 43: fast blood flow, remove the dead bowel, keep the rest, limit the reperfusion injury.
+S: 43
+H: Read each verb: one of them is turned over.
+
+Q: Which statements about the treatment of mesenteric ischaemia are correct?
++ Endovascular treatment suits cases without bowel necrosis | Slide 43.
++ Surgical resection is done when there is bowel necrosis | Slide 43.
+- Endovascular treatment is only for occlusive ischaemia | Also nonocclusive.
+- Intestinal infarction has a good prognosis after surgery | Poor prognosis.
+E: Slide 43: the choice depends on necrosis.
+S: 43
+H: Ask one question first: is a part of the bowel already dead?
+
+Q: Regarding biliary pancreatitis:
++ The stone passes through the ampulla of Vater | Slide 40.
++ The oedema obstructs the pancreatic duct | Slide 40.
++ The enzymes are activated within the pancreas | Slide 40.
+- The stone blocks the lumen of the duodenum | The ampulla and the pancreatic duct.
+E: Slides 39 and 40: stone, obstruction of the duct, leak of pancreatic juice, autodigestion.
+S: 39, 40
+H: The two ducts meet in one narrow place. Where does the stone stop?
+
+Q: Which statements about acute pancreatitis are correct?
++ Gallstones are slightly more common than alcohol | Slide 38.
++ Severe cases reach the retroperitoneum | Slide 38.
+- It is a bacterial infection of the gland | Activation of its own enzymes.
+- Alcohol is a rare cause in developed countries | With gallstones, 80% of cases.
+E: Slide 38: gallstones or alcohol = 80% of cases in the developed world.
+S: 38
+H: Two causes share most of the cases, almost equally.
+
+Q: Supportive care of the acute GI emergencies includes:
++ Oxygen therapy | Slide 41.
++ IV fluids and vasopressors | Slide 41.
++ Correction of coagulation disorders | Slide 41.
+- N-acetylcysteine for every patient | Specific care of acetaminophen poisoning.
+E: Slide 41: respiratory, haemodynamic and renal resuscitation, electrolytes, acid-base, coagulation.
+S: 41
+H: Supportive care is the same whatever the cause.
+
+Q: Which emergency matches its specific treatment?
++ Biliary pancreatitis: ERCP | Slide 44.
++ Acetaminophen poisoning: N-acetylcysteine | Slide 42.
++ Bowel necrosis: surgical resection | Slide 43.
+- Acute mesenteric ischaemia: liver transplantation | It is for acute liver failure.
+E: Slides 42 to 44.
+S: 42, 43, 44
+H: One of the treatments is given to the wrong organ.
+
+Q: Acute liver failure, mesenteric ischaemia and pancreatitis have in common:
++ A systemic proinflammatory cascade | SIRS, slide 46.
++ A capillary leak and a coagulopathy | Slide 46.
++ A progression to multi-organ failure | Without treatment, slide 46.
+- The same trigger in the three cases | Different triggers.
+E: Slide 46: different triggers, one common path.
+S: 46
+H: The roads start in different places and join later.
+
+# CH F
+Q: Which statements about the pituitary gland are correct?
++ The posterior lobe is the neurohypophysis | Slide 6.
++ The anterior lobe is the adenohypophysis | Slide 6.
++ The portal veins carry hypothalamic secretions to it | To the anterior lobe, slide 7.
+- The anterior lobe makes ADH, oxytocin and prolactin | Made in the hypothalamus, released by the posterior lobe.
+E: Slides 6 and 7: two lobes, two links with the hypothalamus (nerve fibres and portal veins).
+S: 6, 7
+H: One lobe is nervous tissue, the other one is glandular tissue.
+
+Q: Which hormones are secreted by the anterior pituitary?
++ TSH | Slide 7.
++ ACTH | Slide 7.
++ Prolactin | Slide 7.
+- Oxytocin | Posterior pituitary.
+E: Slide 7: TSH, ACTH, FSH, LH, prolactin and GH.
+S: 7
+H: One of the four comes down along nerve fibres.
+
+Q: Which of the following inhibit the secretion of ADH?
++ Ethanol | Slide 8.
++ High blood volume | Slide 8.
++ Natriuretic peptide | ANP, slide 8.
+- Low blood pressure | It stimulates ADH.
+E: Slide 8: ADH is stopped when there is too much water, by ANP and by ethanol.
+S: 8
+H: When you have enough water, or after a party, you pass more urine.
+
+Q: Which statements about the action of ADH on the kidney are correct?
++ It inserts AQP2 channels in the collecting tubules | Slide 8.
++ It decreases the production of urine | Slide 8.
+- It blocks the reabsorption of water | It increases it.
+- It acts mainly on the glomerular capillaries | On the tubules.
+E: Slide 8: 14 to 16 L are reabsorbed each day under ADH, which leaves 1 to 2 L of urine.
+S: 8
+H: The name of the hormone says what it does to the urine.
+
+Q: Which statements about oxytocin are correct?
++ It causes milk expulsion | Slide 9.
++ It causes uterine contraction | Slide 9.
+- It stimulates milk production | Prolactin.
+- It is made in the posterior lobe | Made in the hypothalamus, only released there.
+E: Slide 9: impulses from the nipple or the cervix, then release of oxytocin.
+S: 9
+H: To make the milk and to push it out are two jobs, for two hormones.
+
+Q: Which statements about growth hormone are correct?
++ GHRH stimulates its secretion | Slide 10.
++ Somatostatin inhibits its secretion | Slide 10.
++ It acts through IGF-1 made by the liver | And other tissues, slide 10.
+- Glucose stimulates its secretion | It inhibits it; hypoglycaemia stimulates.
+E: Slide 10: amino acids, stress and hypoglycaemia stimulate; glucose and free fatty acids inhibit.
+S: 10
+H: This hormone answers to fasting and stress, not to a good meal.
+
+Q: The effects of growth hormone and IGF-1 are:
++ Increased linear growth | Slide 10.
++ Increased lean body mass | Slide 10.
++ Decreased adiposity | Slide 10.
+- Decreased organ size | Increased.
+E: Slide 10: bones, organs and muscles grow, fat decreases.
+S: 10
+H: Only one tissue becomes smaller, and it is not the organs.
+
+Q: Which layer of the adrenal gland matches its product?
++ Zona reticularis: androgens | DHEA and androstenedione, slide 11.
++ Zona glomerulosa: mineralocorticoids | Slide 11.
++ Medulla: catecholamines | Slides 11 and 16.
+- Zona fasciculata: aldosterone | It makes cortisol.
+E: Slide 11: from outside to inside, salt, sugar, sex.
+S: 11, 12
+H: From the outside to the inside: salt, sugar, sex.
+
+Q: Regarding the regulation of cortisol:
++ CRH stimulates the release of ACTH | Slide 13.
++ Cortisol inhibits the pituitary gland | Slide 13.
+- ACTH is released by the adrenal cortex | By the pituitary.
+- Cortisol increases the release of ACTH | Negative feedback.
+E: Slide 13: hypothalamus (CRH), pituitary (ACTH), adrenal cortex (cortisol), negative feedback.
+S: 13
+H: Three floors, and the last product closes the tap of the first two.
+
+Q: Which of the following are actions of cortisol?
++ Resorption of bone matrix | Slide 14.
++ Muscle wasting | Slide 14.
++ Anti-inflammatory action | Slide 14.
+- Decreased glucose output by the liver | Increased.
+E: Slide 14: more glucose, less muscle and bone, fewer inflammatory cells.
+S: 14
+H: Think of a patient on long steroids: which line does not fit the picture?
+
+Q: Which stimuli increase the secretion of aldosterone?
++ Hyperkalaemia | Slide 15.
++ Angiotensin II | Slide 15.
+- Atrial natriuretic peptide | It inhibits it.
+- Volume expansion | Loss of volume stimulates it.
+E: Slide 15: blood loss, renin, angiotensin II and hyperkalaemia; ANP is the brake.
+S: 15
+H: This hormone keeps sodium and throws one ion away. What if that ion is too high?
+
+Q: Which of the following are effects of the adrenal medulla on the body?
++ Bronchial dilation | Slide 16.
++ Glycogenolysis with hyperglycaemia | Slide 16.
++ Increased cardiac output | Slide 16.
+- Fall in arterial blood pressure | It rises.
+E: Slide 16: epinephrine and norepinephrine, as in the activation of the sympathetic system.
+S: 16
+H: Imagine that you run for your life: what does the body need?
+
+Q: Which statements about adrenal crisis are correct?
++ It can be the acute development of a severe insufficiency | Slide 17.
++ A stressor can bring it on in chronic insufficiency | Slide 17.
+- The chronic insufficiency before it is always obvious | Often insidious.
+- It only happens after the destruction of the adrenal glands | Also by lack of ACTH.
+E: Slide 17: new and severe, or an old insufficiency which suddenly gets worse.
+S: 17
+H: Avoid the two lines that say "always" and "only".
+
+Q: Which statements about primary adrenal insufficiency are correct?
++ It is also called Addison disease | Slide 18.
++ Both cortisol and aldosterone are missing | Slide 18.
+- It appears when 10% of the gland is lost | About 90%.
+- It is due to a lack of ACTH | That is secondary insufficiency.
+E: Slide 18: the gland itself is destroyed, so all its hormones fall.
+S: 18
+H: The gland itself is ill, and it has a large reserve.
+
+Q: The most common cause of secondary adrenal insufficiency is:
++ Prolonged use of glucocorticoids | Slide 19.
+- Autoimmune adrenalitis | A primary cause.
+- Tuberculosis of the adrenals | A primary cause.
+- Congenital adrenal hyperplasia | A primary cause.
+E: Slide 19: the steroids given for a long time stop the ACTH of the pituitary.
+S: 19
+H: Something from outside makes the pituitary lazy.
+
+Q: Identify the causes of chronic adrenal insufficiency:
++ HIV | Slide 20.
++ Sarcoidosis | Infiltrative, slide 20.
++ Haemochromatosis | Infiltrative, slide 20.
+- Sheehan syndrome | Acute causes, slide 21.
+E: Slide 20: steroids, HIV, tuberculosis, autoimmune, congenital, infiltrative, cancer, surgery or irradiation.
+S: 20, 21
+H: One of them starts suddenly, after a delivery with a bleeding.
+
+Q: Which drugs can cause acute adrenal insufficiency?
++ Etomidate | Slide 21.
++ Ketoconazole | Slide 21.
+- Methimazole | It blocks the thyroid.
+- Hydrocortisone | It is the treatment.
+E: Slide 21: steroids, etomidate, ketoconazole.
+S: 21
+H: One is an anaesthetic, the other one treats fungi.
+
+Q: Consider adrenal crisis in a symptomatic patient who took:
++ Prednisone over 7.5 mg a day for more than 3 weeks | Slide 22.
+- Prednisone under 7.5 mg a day for less than 3 days | Too little, too short.
+- Prednisone over 75 mg in a single dose, then stopped | Too short to stop ACTH.
+- Levothyroxine for more than 3 weeks at any dose | Not a steroid.
+E: Slide 22: more than 7.5 mg per day or equivalent, longer than 3 weeks.
+S: 22
+H: You need both a dose and a length of time.
+
+Q: In a patient with adrenal crisis:
++ The picture can look like a septic shock | Slide 22.
++ The picture can look like a gastroenteritis | Slide 23.
++ The reflex tachycardia can be absent | Slide 23.
+- The blood pressure answers quickly to fluids | Refractory hypotension.
+E: Slides 22 and 23: refractory hypotension, without reflex tachycardia.
+S: 22, 23
+H: This illness hides behind more common ones, until the treatment fails.
+
+Q: Which laboratory findings match their mechanism in adrenal crisis?
++ Hyponatraemia: excess of ADH | Slide 24.
++ Hyperkalaemia: lack of aldosterone | Slide 24.
++ Hypoglycaemia: lack of cortisol | Slide 24.
+- Hyperglycaemia: excess of cortisol | Cortisol is missing.
+E: Slide 24: low sodium, high potassium, low glucose.
+S: 24
+H: Aldosterone keeps one ion and loses another; cortisol raises the sugar.
+
+Q: Which statements about somatostatin are correct?
++ It is made by the δ cells | Slide 27.
++ It inhibits the secretion of insulin | Slide 27.
++ It inhibits the secretion of glucagon | Slide 27.
+- It mobilises the glucose stores | That is glucagon.
+E: Slide 27: α glucagon, β insulin, δ somatostatin.
+S: 27
+H: This hormone is the brake of its two neighbours.
+
+Q: Which of the following are actions of insulin on lipids?
++ It inhibits hormone-sensitive lipase | Slide 29.
++ It decreases the circulating free fatty acids | Slide 29.
++ It decreases the formation of keto acids | Slide 29.
+- It increases the oxidation of fatty acids | It inhibits it.
+E: Slide 29: insulin stores fat, so no ketones are formed.
+S: 29
+H: Insulin is the hormone of storage. Which line burns the stores?
+
+Q: Severe hypoglycaemia can lead to:
++ Confusion | Slide 26.
++ Seizures | Slide 26.
++ Coma | Slide 26.
+- Polyuria | Sign of hyperglycaemia, slide 32.
+E: Slide 26: the brain lacks glucose.
+S: 26, 32
+H: Which organ cannot live without glucose? Three signs come from it.
+
+Q: Which statements about potassium in DKA are correct?
++ Acidosis shifts potassium out of the cells | Slide 31.
++ Potassium is lost in the urine | Slide 31.
+- Acidosis shifts potassium into the cells | Out of the cells.
+- The whole body potassium is increased | It is depleted.
+E: Slide 31: high in the serum, low in the whole body.
+S: 31
+H: What the blood test shows is not what the body has left.
+
+Q: Classic presentation of diabetic ketoacidosis:
++ Polyuria and polydipsia | Slide 32.
++ Abdominal pain and vomiting | Slide 32.
++ Deep breathing with a fruity odour | Slide 32.
+- Slow breathing with a garlic odour | Kussmaul respiration is deep, the odour is fruity.
+E: Slide 32: signs of hyperglycaemia, digestive signs, altered mental status, Kussmaul respiration.
+S: 32
+H: The patient tries to breathe out the acid.
+
+Q: In DKA, the lack of insulin leads to:
++ An increase in counter-regulatory hormones | Slide 33.
++ Lipolysis in the adipose tissue | Slide 33.
++ Proteolysis in the muscle | Slide 33.
+- A decrease in proinflammatory cytokines | They increase.
+E: Slide 33: the cells starve, so the body breaks its fat and its muscles and makes glucose and ketones.
+S: 33
+H: The body behaves as in a famine: what does it burn?
+
+Q: Which factors take part in the cerebral oedema of DKA?
++ Low blood flow due to acidosis and hypocapnia | Slide 34.
++ Insulin and fluid treatment | Slide 34.
+- High blood flow due to the hypercapnia | Reduced flow, hypocapnia.
+- Lower permeability of the barrier | The barrier becomes more permeable.
+E: Slide 34: hypoperfusion, then reperfusion; cytotoxic and vasogenic oedema.
+S: 34
+H: Both the disease and its treatment can hurt this organ.
+
+Q: Which statements about the thyroid hormone in the cell are correct?
++ T4 is deiodinated into T3 | Slide 36.
++ T3 binds to a nuclear receptor | Slide 36.
++ The metabolic rate increases | Slide 36.
+- T3 binds to a membrane receptor | Its receptor is in the nucleus.
+E: Slide 36: T4, T3, nuclear receptor, mRNA, more mitochondria and Na⁺-K⁺-ATPase.
+S: 36
+H: This hormone works on the DNA. Where must it go?
+
+Q: Which of the following are actions of thyroid hormone?
++ Increased lipolysis | Slide 37.
++ Increased ventilation | Slide 37.
++ Increased cardiac output | Slide 37.
+- Increased muscle mass | It decreases.
+E: Slide 37: more food intake, more lipolysis, less muscle, higher temperature.
+S: 37
+H: A patient with too much of it is thin and weak.
+
+Q: Identify the causes of thyrotoxicosis:
++ Graves' disease | Slide 38.
++ Subacute thyroiditis | Subacute, slide 38.
++ TSH-secreting tumours | Slide 38.
+- Addison's disease | Adrenal gland.
+E: Slide 38: Graves, Hashimoto, De Quervain, and the tumours that secrete TSH or thyroid hormone.
+S: 38
+H: One of the names belongs to another gland.
+
+Q: Critical presentation of thyroid storm:
++ High-output cardiac failure | Slide 41.
++ Rapid atrial fibrillation | Slide 41.
++ Coma or seizure | Slide 41.
+- Hypothermia with bradycardia | Fever and tachycardia.
+E: Slide 41: heart, rhythm and brain fail together.
+S: 41
+H: Everything goes too fast and too hot.
+
+Q: In thyroid storm, which drug blocks the conversion of T4 to T3?
++ Dexamethasone | Slide 42.
+- Iodine | It inhibits the release.
+- Methimazole | It inhibits the synthesis.
+- Amiodarone | Not in the slide.
+E: Slide 42: synthesis = propylthiouracil, methimazole; conversion = dexamethasone; release = iodine; effects = beta-blockers.
+S: 42
+H: It is a steroid.
+
+Q: First measures in thyroid storm include:
++ ABCs and fluid resuscitation | Slide 42.
++ Aggressive cooling | Slide 42.
++ Treatment of the precipitant | Slide 42.
+- Early thyroid hormone replacement | There is already too much.
+E: Slide 42: ABCs, fluids, agitation, cooling, cause, then the drugs.
+S: 42
+H: What would you never give to a patient who has too much of it?
+
+# CH G
+Q: Which statements about the anatomy of the nephron are correct?
++ The loop of Henle goes down into the medulla | Slide 6.
++ The glomerulus lies in the cortex | Slide 6.
++ The ascending limb has a thin and a thick part | Slide 6.
+- The afferent arteriole leaves the glomerulus | It enters it.
+E: Slide 6: glomerulus, proximal tubule, loop of Henle, distal tubule, collecting duct.
+S: 6
+H: Afferent means "that arrives".
+
+Q: Which statements about the renal circulation are correct?
++ The glomerulus is flanked by two resistance vessels | Slide 5.
++ A change in their resistance changes the filtration | Slide 5.
+- The renal blood flow is 5% of the cardiac output | 20%.
+- The efferent arteriole brings the blood to the glomerulus | The afferent one.
+E: Slide 5: the only capillary bed of the body between two resistance vessels.
+S: 5
+H: One capillary bed, two taps.
+
+Q: Which forces favour glomerular filtration?
++ Hydrostatic pressure of the glomerular capillary | About 60 mmHg, slide 8.
++ Oncotic pressure of Bowman's capsule | Slide 8.
+- Oncotic pressure of the glomerular capillary | It opposes filtration.
+- Hydrostatic pressure of Bowman's capsule | It opposes filtration.
+E: Slides 8 and 10: GFR = Kf [(Pgc − Pbs) − (πgc − πbs)].
+S: 8, 10
+H: Two forces push or pull the water out of the capillary, the two others keep it in.
+
+Q: Which statements about the filtration pressures are correct?
++ The oncotic pressure rises along the capillary | From 28 to 35 mmHg, slide 10.
++ The oncotic pressure of Bowman's space is negligible | Slide 10.
+- The net pressure rises from the afferent to the efferent end | It falls from 17 to 8 mmHg.
+- The hydrostatic pressure in Bowman's space is 60 mmHg | 15 mmHg. 60 is in the capillary.
+E: Slide 10: 60 − 15 − 28 = 17 mmHg at the start, 58 − 15 − 35 = 8 mmHg at the end.
+S: 10
+H: The water leaves and the proteins stay: what happens to their concentration?
+
+Q: Which statements about the measurement of GFR are correct?
++ It is measured by the clearance of a solute | Slide 11.
++ Creatinine is an endogenous solute | Slide 11.
+- Its normal value is about 180 mL per day | 180 L per day.
+- It increases with age after 40 years | It declines by 1 mL/min per year.
+E: Slide 11: 120 mL/min in women, 130 mL/min in men, for 1.73 m².
+S: 11
+H: Check the unit, then the direction of the change with age.
+
+Q: Which signals make the granular cells release renin?
++ A decreased renal perfusion | Slide 12.
++ An increased sympathetic tone | Slide 12.
++ Less NaCl at the macula densa | Slide 12.
+- An increased blood volume | It lowers renin, slide 23.
+E: Slide 12: three signals that all say "not enough blood".
+S: 12
+H: Renin is the alarm of a kidney that lacks blood or salt.
+
+Q: Which substances constrict the afferent arteriole?
++ Endothelin | Slide 13.
++ Norepinephrine | Slide 13.
++ Adenosine | Slide 13.
+- Prostaglandins | They dilate.
+E: Slide 13: constriction = angiotensin II, norepinephrine, endothelin, adenosine, ADH.
+S: 13
+H: NSAIDs hurt the kidney because they remove one of these four: what was its effect?
+
+Q: Which substances dilate the arterioles of the glomerulus?
++ Nitric oxide | Slide 13.
++ Kinins | Slide 13.
++ Atrial natriuretic peptide | Slide 13.
+- Antidiuretic hormone | It constricts.
+E: Slide 13: dilation = prostaglandins, kinins, ANP, nitric oxide.
+S: 13
+H: The other name of one of them is vasopressin.
+
+Q: Which statements about angiotensin II in the kidney are correct?
++ Its effect is greater on the efferent arteriole | Slide 13.
++ It helps to maintain the GFR when pressure falls | Slides 13 and 15.
+- Its effect is greater on the afferent arteriole | On the efferent one.
+- It lowers the pressure inside the glomerulus | It maintains it.
+E: Slide 15: the outlet is tighter than the inlet, so the pressure in the glomerulus stays up.
+S: 13, 15
+H: To keep the pressure in a hose, which end do you squeeze?
+
+Q: Determine the steps of the autoregulation when the arterial pressure falls:
++ The macula densa senses the change | Slide 15.
++ The release of renin increases | Slide 15.
++ The GFR stays near normal | Slide 15.
+- The efferent arteriole dilates | Its resistance increases.
+E: Slide 15: low pressure, macula densa, renin, angiotensin II, efferent resistance, GFR maintained.
+S: 15
+H: The aim is to keep the pressure in the glomerulus. Which line would lose it?
+
+Q: Which segment matches its share of sodium reabsorption?
++ Distal tubule: 5% | Slide 16.
++ Collecting duct: 3% | Slide 16.
+- Proximal tubule: 25% | 65%.
+- Loop of Henle: 65% | 25%.
+E: Slide 16: 65, 25, 5 and 3%.
+S: 16
+H: The share gets smaller from one segment to the next.
+
+Q: Which statements about the proximal tubule are correct?
++ It reabsorbs 90% of the bicarbonate | Slide 16.
++ It has a sodium-glucose cotransport | Blocked by SGLT2 inhibitors, slide 17.
++ Angiotensin II stimulates its sodium reabsorption | Slide 17.
+- ANP and dopamine stimulate its sodium reabsorption | It inhibits it.
+E: Slides 16 and 17: Na⁺-H⁺ exchange, cotransport with glucose, amino acids and phosphate.
+S: 16, 17
+H: One of the hormones makes you lose salt. Its name says it.
+
+Q: Which transporter matches its segment?
++ Na⁺-K⁺-2Cl⁻: thick ascending limb | Slide 18.
++ Na⁺-Cl⁻: distal convoluted tubule | Slide 18.
++ ENaC: collecting duct | Slide 18.
+- Na⁺-H⁺ (NHE3): collecting duct | Proximal tubule.
+E: Slides 17 and 18.
+S: 17, 18
+H: One of them is at the very start of the tubule.
+
+Q: Which statements about the collecting duct are correct?
++ Aldosterone stimulates its sodium reabsorption | Slide 18.
++ Amiloride blocks its sodium channel | Slide 18.
+- Furosemide blocks its sodium channel | Loop of Henle.
+- Thiazides act on its Na⁺-Cl⁻ cotransporter | Distal tubule.
+E: Slide 18: ENaC, stimulated by aldosterone, suppressed by amiloride and ANP.
+S: 18
+H: Each diuretic has its own segment. Two of the lines are upstream.
+
+Q: The mechanism of decreased sodium reabsorption includes:
++ A rise in atrial distension | Slide 20.
++ An increased production of ANP | Slide 20.
++ A decrease in aldosterone | Slide 20.
+- A decrease in the filtration | It increases.
+E: Slide 20: the body has too much volume, so it filters more and keeps less.
+S: 20
+H: The heart is too full and the kidney must help.
+
+Q: In the renin-angiotensin-aldosterone system:
++ Renin acts on angiotensinogen | Slide 19.
++ ACE turns angiotensin I into angiotensin II | Slide 19.
+- Angiotensin II inhibits aldosterone | It stimulates it.
+- Aldosterone lowers salt reabsorption | It raises it.
+E: Slide 19: angiotensinogen, angiotensin I, angiotensin II, aldosterone.
+S: 19
+H: Follow the chain; every step goes in the same direction.
+
+Q: In case of volume expansion:
++ The sympathetic activity decreases | Slide 23.
++ ADH decreases | Slide 23.
++ ANP increases | Slide 23.
+- Aldosterone and renin increase | They decrease.
+E: Slide 23: everything that saves salt and water goes down; ANP goes up.
+S: 23
+H: Only one hormone goes up when there is too much volume.
+
+Q: Which statements about creatinine and BUN are correct?
++ Creatinine comes from creatine phosphate in muscle | Slide 24.
++ BUN comes from protein catabolism by the liver | Slide 24.
++ The higher the creatinine, the lower the function | Slide 24.
+- A high BUN generally reflects a high filtration | A low filtration.
+E: Slide 24: both are filtered, so both rise when the filtration falls.
+S: 24
+H: Waste that is not filtered stays in the blood.
+
+Q: Which definitions are correct?
++ Oliguria: urine output below 500 mL per 24 h | Slide 24.
++ Anuria: urine output below 100 mL per 24 h | Slide 24.
+- Oliguria: urine output below 5 mL/kg/h | Below 0.5 mL/kg/h.
+- Anuria: urine output below 500 mL per 24 h | Below 100 mL.
+E: Slide 24.
+S: 24
+H: One word means "little urine", the other one "no urine" or almost.
+
+Q: Which criteria define KDIGO stage 3?
++ Creatinine above 4 mg/dL | Slide 25.
++ Initiation of dialysis | Slide 25.
++ Anuria for more than 12 hours | Slide 25.
+- Creatinine 2 to 2.9 times baseline | Stage 2.
+E: Slide 25: more than 3 times baseline, more than 4 mg/dL, dialysis, less than 0.3 mL/kg/h for 24 h or anuria for 12 h.
+S: 25
+H: It is the worst stage. Which line is only the middle one?
+
+Q: Which criteria define KDIGO stage 2?
++ Creatinine 2 to 2.9 times baseline | Slide 25.
++ Urine below 0.5 mL/kg/h for more than 12 h | Slide 25.
+- Creatinine 1.5 to 1.9 times baseline | Stage 1.
+- Urine below 0.3 mL/kg/h for more than 24 h | Stage 3.
+E: Slide 25: patients are staged on the single most concerning feature.
+S: 25
+H: One criterion is for the blood, one for the urine, both between the two extremes.
+
+Q: Classify the causes of AKI: which pairs are correct?
++ Prerenal: hepatorenal syndrome | Slide 27.
++ Glomerular: lupus nephritis | Slide 27.
++ Postrenal: papillary necrosis | Slide 27.
+- Prerenal: rhabdomyolysis | Acute tubular necrosis.
+E: Slide 27: nine places, from the artery to the ureter.
+S: 27
+H: One of these causes poisons the tubules with myoglobin.
+
+Q: Which of the following cause a true hypovolaemia?
++ Nasogastric suction | GI losses, slide 28.
++ Diabetes insipidus | Renal losses, slide 28.
+- Cirrhosis | Lower effective volume only, slide 29.
+- Cardiogenic shock | Lower effective volume only, slide 29.
+E: Slides 28 and 29: true loss of fluid, or a normal volume that does not perfuse the kidney.
+S: 28, 29
+H: Did the patient really lose water, or is the water in the wrong place?
+
+Q: Which statements about prerenal AKI are correct?
++ The renal parenchyma is intact | Slide 29.
++ It can lead to acute tubular necrosis | If severe and prolonged, slide 29.
+- It is about 10% of all cases of AKI | 40 to 55%.
+- It needs a low total body volume | The effective volume counts.
+E: Slide 29: hypoperfusion first, ischaemia if it lasts.
+S: 28, 29
+H: The kidney itself is healthy, as long as the problem does not last.
+
+Q: In a haemorrhage, a model of prerenal AKI:
++ The renal sympathetic activity increases | Slide 30.
++ The renal arterioles are constricted | Slide 30.
++ The tubular reabsorption of sodium increases | Slide 30.
+- The renal excretion of water increases | It decreases.
+E: Slide 30: low pressure, sympathetic nerves and renin, then less blood flow and less urine.
+S: 30
+H: A body that bleeds keeps every drop.
+
+Q: Which of the following can cause an intrinsic AKI?
++ Tumour lysis syndrome | Uric acid crystals, slide 33.
++ Haemolytic uraemic syndrome | Slide 34.
++ Renal artery thrombosis | Slide 34.
+- Retroperitoneal fibrosis | Postrenal, slide 27.
+E: Slides 31 to 34: tubules and interstitium, small vessels, large vessels.
+S: 33, 34
+H: One of them presses the ureters from outside.
+
+Q: Which endogenous toxins can injure the tubules?
++ Free haemoglobin | Slide 33.
++ Bilirubin | Slide 33.
++ Uric acid crystals | Slide 33.
+- Amphotericin B | A drug, so exogenous.
+E: Slide 33: haemoglobin, myoglobin, bilirubin and uric acid.
+S: 31, 33
+H: Endogenous means made by the body itself.
+
+Q: Which of the following favour a postrenal AKI?
++ Prostatic conditions | Slide 37.
++ Anticholinergic agents | Slide 37.
++ A neurogenic bladder | Slide 37.
+- A unilateral stone with two healthy kidneys | The other kidney works.
+E: Slides 35 and 37: bladder neck, or both ureters, or one ureter with a single kidney.
+S: 35, 37
+H: To give kidney failure, the block must stop the urine of the whole body.
+
+Q: Which signs of hypovolaemia can be found in AKI?
++ Orthostatic hypotension | Slide 43.
++ Decreased skin turgor | Slide 43.
++ Sunken eyes | Slide 43.
+- Rapid weight gain | Sign of hypervolaemia.
+E: Slide 43: tachycardia, hypotension, dry mucosa, skin turgor, cool extremities, sunken eyes.
+S: 43
+H: Look for the patient who is dry, not the one who is swollen.
+
+Q: Which sign matches its meaning in AKI?
++ Livedo reticularis: atheroembolism | Slide 44.
++ Rash: allergic reaction | Slide 44.
++ Asterixis: uraemic encephalopathy | Slide 44.
+- Flank pain: glomerulonephritis | It suggests an obstruction, slide 41.
+E: Slides 41 and 44.
+S: 41, 44
+H: Three signs are on the skin or in the brain; the pain tells you about the ureter.
+
+Q: Which statements about the management of AKI are correct?
++ Correct quickly the reversible causes | Slide 46.
++ Nutritional support is recommended for all patients | Slide 46.
+- Several drugs directly treat the kidney injury | No drug therapy is effective.
+- Glycaemic control is only for diabetic patients | Recommended for all.
+E: Slide 46: remove the cause, avoid new injury, balance fluids and electrolytes, feed.
+S: 46
+H: No pill repairs the kidney: what is left to do?
+
+Q: Which statements about diuretics in AKI are correct?
++ They are for the short-term care of hypervolaemia | Slide 47.
++ The goal is a urine output of 0.5 to 1 mL/kg/h | Slide 47.
+- They are given to every patient with oliguria | Only with fluid overload.
+- They improve the outcome without fluid overload | They may worsen it.
+E: Slide 47: never to treat AKI itself.
+S: 47
+H: They remove water. Which patient has too much of it?
+
+Q: Which treatment matches its type of AKI?
++ Vasculitis: immunosuppressive therapy | Slide 48.
++ Interstitial nephritis: stop the drug | Slide 48.
++ Ureteric obstruction: nephrostomy tube | Slide 48.
+- Prerenal azotaemia: loop diuretics | Fluid resuscitation.
+E: Slide 48: the treatment follows the cause.
+S: 48
+H: One of the patients lacks water, and this treatment removes more of it.
+
+Q: Immediate complications of AKI include:
++ Hyperkalaemia | Slide 50.
++ Hyperphosphataemia | Slide 50.
++ Metabolic acidosis | Slide 50.
+- Hypercalcaemia | Hypocalcaemia.
+E: Slide 50: pulmonary oedema, high potassium and phosphate, low calcium, acidosis, uraemic signs.
+S: 50
+H: When phosphate goes up, which ion goes down?
+
+Q: Which statements about the prognosis of AKI are correct?
++ It can progress to chronic kidney disease | Slide 51.
++ Diabetes increases the risk of progression | Slide 51.
+- A urine output below 400 mL a day is reassuring | Worse prognosis.
+- Its severity has no link with cardiovascular risk | A greater severity, a higher risk.
+E: Slides 51 and 52: chronic kidney disease, cardiovascular disease and death.
+S: 51, 52
+H: The kidney and the heart suffer together.
+
+Q: In high-risk patients, the prevention of AKI includes:
++ Limiting radiocontrast agents | Slide 53.
++ Limiting NSAIDs | Slide 53.
++ Maintaining the renal perfusion | Slide 54.
+- Giving aminoglycosides early | They are nephrotoxic.
+E: Slides 53 and 54: avoid the toxic agents, keep the volume, follow creatinine and urine.
+S: 53, 54
+H: One line gives a drug that is on the black list.

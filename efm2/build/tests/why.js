@@ -72,7 +72,7 @@ async function toWhy(p) { for (let k = 0; k < 40; k++) { if ((await has(p, await
   await p.context().close();
   p = await open(b, { viewport: { width: 1280, height: 900 } }, '#/s3/sem1/res/practice');
   await p.click('#fbox > summary'); await p.click('label:has([data-ev="0"])'); await p.waitForTimeout(300); await p.click('.la2 [data-go=exam]'); await p.waitForTimeout(500);
-  ok(await p.$('.evx.free .opt') && !(await p.$('[data-wyh]')), 'free order exam: no hint');
+  ok(await p.$('.evx.free .opt') && !(await p.$('[data-wyh]')), 'exam one by one: no hint');
   await p.context().close();
   // weak points
   p = await open(b, { viewport: { width: 1280, height: 900 } }, '#/s3/sem1/res/practice/R3a');
@@ -81,6 +81,8 @@ async function toWhy(p) { for (let k = 0; k < 40; k++) { if ((await has(p, await
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('efm2-v1')); for (const k in s.q) if (s.q[k].t) s.q[k].t -= 2 * 864e5; if (s.log) s.log.forEach(x => x[0] -= 2 * 864e5); localStorage.setItem('efm2-v1', JSON.stringify(s)); });
   await p.goto(URL + '#/weak/sem1'); await p.reload(); await p.waitForTimeout(1200);
   await p.evaluate(() => { const x = [...document.querySelectorAll('#app button')].find(y => /start/i.test(y.textContent)); if (x) x.click(); }); await p.waitForTimeout(1500);
+  // the round is drawn at random and most of the questions have a hint alone: here each one also gets a why, so that the page is tested every time
+  await p.evaluate(() => { for (const q of EFM2WEAK._t.all('sem1').l) { const w = EFM2WHY.of(q.id); if (w[0] && !w[1]) EFM2WHY.add({ [q.id]: [w[0], 'Why is it right?', 'Because of the course.'] }); } });
   let seen = 0, why = 0;
   for (let k = 0; k < 12 && await p.$('#wkr'); k++) {
     if (await p.$('#wkv')) await p.click('#wkv');

@@ -3,58 +3,101 @@
    (how many questions from each part and each chapter) and draws one from the question bank. It is used by the site (app.js)
    and by build/finals_build.js, which freezes 4 exams per module in final-sets.js.
 
+   n: the questions of each part, the real ones (SAM, 28 Dec 2026): Anatomy neuro 50 %, ENT 20 %, maxillofacial 8 questions and
+      anatomy of the eye 7 · Physiology 26 / 24 / 26 / 24 % · Semiology 26 / 24 / 26 / 24 % · Vital Functions 60 %, First Aid
+      40 % · History 64 %, Art 36 % · Biochemistry alone. OLD: the parts of the papers taken before that date
    ch: how many questions a chapter is expected to get in one exam. Balanced (SAM, 25 Dec 2026): about the same for every
        lecture, the halves of a lecture (N2a, N2b ...) sharing its number, a little more where the real papers and the length
        of the lecture say so. Every chapter listed is in every paper; a chapter that is not listed never comes:
-   anat3  F1, F2a, F2b, F3a, F3b, O1, O2, O3   not on the final (list given by SAM, 16 Dec 2026)
+   anat3  F1, F2a, F2b, F3b, O1, O2, O3        not on the final (list given by SAM, 16 Dec 2026). F3a, the external carotid, is
+                                               back since 28 Dec 2026: question 1 of the mock, and SAM thinks it is on it. PROBABLE,
+                                               not confirmed, so a small weight. To take it out again: build/README.md, « Final exam »
    bioc   C6, C9, C12, C14                      not on the final (SAM, 25 Dec 2026): lipids, electrophoresis, iron, acid-base
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
       (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
-   cas: questions on a patient case (AI) in one paper, at most: the real papers have few of them
+      (bioc: the two latest papers of the prof only, Final 2025-26 and Midterm 2026-27: 18 with one, 52 with two, none with three.
+       The older ones had some with three: they stay in the chapters and in the passes, not in the finals)
+      (anat3: the mock of Dec 2026, this year's profs, counts more than the old papers: 9 questions of neuro out of 10 with 2)
+      (vf: the mock of Dec 2026 counts twice. It had no question with three right options, and nothing on the brain, the heart and the
+       lungs: these three chapters stay, with a little less, and endocrine, asked 9 times out of 19, has more)
+      0 = the prof does not write any: such a question does not come, as long as the chapter has enough others
+   cas: questions on a patient case (AI) in one paper, at most, rounded (.4: none in a paper, some in a training on the part
+        alone): the real papers have few of them
    one: the two halves of one lecture share one question of a full paper (one of them, by lot); a longer paper has both
    FOCUS: chapters to work on first. Semiology 1 (SAM, 25 Dec 2026, from the class delegate, NOT confirmed by the professor): in
           Endocrine every lecture can come, but mostly thyroid, parathyroid, adrenal and diabetes: 9 questions out of 12, the
           3 other lectures keep one each. The share of Endocrine in the paper does not change
+   Real questions first (SAM, 28 Dec 2026): as many real questions of the profs with a sure correction as there are (sure() below),
+   then the variants of these questions (build/ai/var, q.v = the real question that is copied), and only then the rest
    After any news on what is examined: change ch, FOCUS and OFF here, then node build/finals_build.js --new <module> */
 (() => {
   const CFG = {
     anat3: [
-      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 17, r: [76, 17, 7], cas: 1, ch: { N1: 1, N2a: 1, N2b: 1, N2c: 1, N3: 1.4, N4: 1.6, N5: 1.3, N6: 1.2, N7: 1.3, N9: 1.4, N10a: 1.1, N10b: 1, N11: 1.4, N12: 1.3 } },
-      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 16, r: [19, 45, 36], cas: 1, ch: { E1: 2, E2: 2, E3: 2, E4: 2, E5: 2, E6: 2, E7: 2, E8: 2 } },
-      { id: 'mx', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 17, r: [96, 4, 0], cas: 3, ch: { F4: 2.9, F5a: 2.7, F5b: 2.7, O4: 2.9, O5: 2.9, O6: 2.9 } }],
+      { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [25, 60, 15], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
+      { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [20, 55, 25], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
+      { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F3a: 1.4, F4: 2.4, F5a: 2.1, F5b: 2.1 } },
+      { id: 'eye', t: 'Anatomy of the eye', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 7, r: [96, 4, 0], cas: 1.2, ch: { O4: 2.4, O5: 2.3, O6: 2.3 } }],
     vf: [
-      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 25, r: [4, 50, 46], cas: 1, ch: { A: 3.9, B: 3.7, C: 3.6, E: 3.6, F: 3.3, G: 3.6, H: 3.3 } },
-      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 25, r: [43, 22, 35], cas: 1, ch: { FA1: 4, FA2: 3, FA3: 3, FA4: 3, FA5: 3, FA6: 3, FA7: 3, FA8: 3 } }],
+      { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 30, r: [6, 68, 26], cas: 1, ch: { A: 3.6, B: 3.4, C: 3.4, E: 4.6, F: 6, G: 4.8, H: 4.2 } },
+      { id: 'fa', t: 'First Aid', by: 'Pr A. Haoudar', subs: ['fa'], n: 20, r: [40, 32, 28], cas: 1, ch: { FA1: 3.2, FA2: 2.4, FA3: 2.4, FA4: 2.4, FA5: 2.4, FA6: 2.4, FA7: 2.4, FA8: 2.4 } }],
     phy2: [
-      { id: 'dx', t: 'Renal and Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['ren', 'bio'], n: 25, r: [35, 25, 40], cas: 1, ch: { R1: 2, R2: 1.7, R3: 2, R4a: 1.2, R4b: 1.5, R5a: 1.5, R5b: 1.5, R6: 1.7, RX: 1, B1: 1.8, B2a: 1.6, B2b: 1.5, B3: 1.7, B4: 1.7, B5a: 1.3, B5b: 1.3 } },
-      { id: 'cov', t: 'Neurophysiology and Muscle', by: 'Pr M. Covasa', subs: ['neu', 'mus'], n: 25, r: [100, 0, 0], cas: 1, ch: { N1a: 1.3, N1b: 1.1, N2a: 1.6, N2b: 1.6, N3a: 1.6, N3b: 1.3, N4: 1.6, N5: 1.5, N6: 1.4, N7: 1.3, N8: 1.5, N9: 1.3, M1: 1.4, M2: 1.4, M3: 1.5, M4: 1.3, M5: 1.3, M6: 1 } }],
+      { id: 'ren', t: 'Renal', by: 'Pr A.T. Dinh-Xuan', subs: ['ren'], n: 13, r: [35, 25, 40], cas: .6, ch: { R1: 1.8, R2: 1.6, R3: 1.8, R4a: 1.1, R4b: 1.4, R5a: 1.4, R5b: 1.4, R6: 1.6, RX: .9 } },
+      { id: 'bio', t: 'Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['bio'], n: 12, r: [35, 25, 40], cas: .4, ch: { B1: 2, B2a: 1.8, B2b: 1.6, B3: 1.9, B4: 1.9, B5a: 1.4, B5b: 1.4 } },
+      { id: 'neu', t: 'Neurophysiology', by: 'Pr M. Covasa', subs: ['neu'], n: 13, r: [100, 0, 0], cas: .6, ch: { N1a: 1, N1b: .8, N2a: 1.2, N2b: 1.2, N3a: 1.2, N3b: 1, N4: 1.2, N5: 1.2, N6: 1.1, N7: 1, N8: 1.1, N9: 1 } },
+      { id: 'mus', t: 'Neuromuscular', by: 'Pr M. Covasa', subs: ['mus'], n: 12, r: [100, 0, 0], cas: .4, ch: { M1: 2.1, M2: 2.1, M3: 2.3, M4: 2, M5: 2, M6: 1.5 } }],
     sem1: [
-      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 12, r: [7, 79, 14], cas: 1, ch: { R1a: 1.9, R1b: 1.9, R2a: 1.7, R2b: 1.7, R3a: 1.8, R3b: 1.6, R3c: 1.4 } },
-      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 13, r: [11, 39, 50], cas: 1, ch: { C1: 2.3, C2: 2.3, C3: 2.2, C4: 2.1, C5: 2, C6: 2.1 } },
+      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 13, r: [7, 79, 14], cas: 1, ch: { R1a: 2.1, R1b: 2.1, R2a: 1.8, R2b: 1.8, R3a: 2, R3b: 1.7, R3c: 1.5 } },
+      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 12, r: [11, 39, 50], cas: 1, ch: { C1: 2.1, C2: 2.1, C3: 2, C4: 2, C5: 1.9, C6: 1.9 } },
       { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
       { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 53, 13], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
-      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [27, 60, 13], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
+      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [26, 74, 0], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
-      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 25, r: [100, 0, 0], cas: 0, ch: { H0: 2, H1: 3.3, H2: 3.3, H3: 3.3, H4: 3.3, H5: 3.3, H6: 3.2, H7: 3.3 } },
-      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 25, r: [100, 0, 0], cas: 0, ch: { A0: 4, A1: 5.2, A2: 4.8, A3: 4.8, A4: 6.2 } }],
+      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [100, 0, 0], cas: 0, ch: { H0: 2.6, H1: 4.2, H2: 4.2, H3: 4.2, H4: 4.2, H5: 4.2, H6: 4.2, H7: 4.2 } },
+      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 2.9, A1: 3.7, A2: 3.4, A3: 3.5, A4: 4.5 } }],
   };
-  const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
+  const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const FOCUS = { sem1: { sub: 'end', ch: ['E2', 'E3', 'E4a', 'E4b', 'E6a', 'E6b'], what: 'thyroid, parathyroid, adrenal and diabetes', by: 'the class delegate' } };
+  // parts that were cut in two on 28 Dec 2026: the marks, the duels and the exams in progress made before still name them
+  const OLD = {
+    anat3: { mx: { t: 'Maxillofacial and eye', subs: ['mx'], of: ['mxf', 'eye'] } },
+    phy2: { dx: { t: 'Renal and Bioenergetics', subs: ['ren', 'bio'], of: ['ren', 'bio'] }, cov: { t: 'Neurophysiology and Muscle', subs: ['neu', 'mus'], of: ['neu', 'mus'] } },
+  };
+  const partOf = (mid, id) => (CFG[mid] || []).find(p => p.id === id) || (OLD[mid] || {})[id];
+  // the points of a paper part by part, [part, questions, points ...]: a part cut in two since gives each half its share
+  const today = (mid, pt) => pt.flatMap(x => {
+    const o = (OLD[mid] || {})[x[0]]; if (!o) return [x];
+    const l = CFG[mid].filter(p => o.of.includes(p.id)), tot = l.reduce((t, p) => t + p.n, 0);
+    return l.map(p => [p.id, ...x.slice(1).map(v => v == null ? v : v * p.n / tot)]);
+  });
   const N = 50, MIN = 60;
-  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat);
+  const PROF = ['exam', 'class', 'bank', 'set'], isProf = q => PROF.includes(q.cat) && !q.nc;   // nc: nobody knows who wrote it (three neuro tests)
 
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so
-  const usable = q => (isProf(q) || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
+  // nor a paper of a former prof (OTHER), even in a chapter of the exam (SAM, 28 Dec 2026: only what can come this year)
+  const usable = q => !OTHER.has(q.id) && (isProf(q) || q.nc || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
+  // a real question of this year's prof whose correction is sure: an official key, or an answer that the slides give without any doubt.
+  // DOUBT: the key is discussed, wrong, or beyond the course · OTHER: papers of former profs (q.nc = author not confirmed: not a prof question)
+  const DOUBT = new Set(('a3008 a3043 a3070 a3071 a3073 a3240 a3315 a3317 a3320 a3322 a3325 mv01 mv13 mv22 vfmid01 vfmid04 vfmid07 vfmt07 vfmt08 vfmt12 vfem12 vfmid10 fa01 fa03 pr18 pr44 pc16 '
+    + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bc27 bk16 bp35 bp37 hm08').split(' '));
+  const OTHER = new Set(('se01 se10 se11 se12 se13 se14 se15 se20 se21 se22 se23 se30 se40 se41 se42 se43 se50 se51 sd00 sd01 sd02 sd06 sd07 sd09 sd11 sd12 sd13 sd19 sd20 sd23 sd28 '
+    + 'pc22 pc23 pc24 pc25 pc26 pc27').split(' '));
+  const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id);
+  // the order of the others: a variant of a real question, a real question that is not sure, any other AI question
+  const rank = q => sure(q) ? 1 : q.v ? 60 : isProf(q) || q.nc ? 6 : 1;
+  // the questions that come back in other words (repeats.js, build/repeats): [title, papers, ids]. A variant counts with the question it copies
+  const REP = (typeof window !== 'undefined' ? window.EFM2_REPEATS : typeof require !== 'undefined' && require('./repeats.js')) || {}, FAM = {};
+  for (const m in REP) for (const f of REP[m]) for (const id of f[2]) FAM[id] = f;
+  const again = q => FAM[q.v || q.id];
   // how likely a question is to come back: asked in several papers, a real exam, a recent one, an official key
   function likely(q) {
     if (q.cat === 'cas') return 1;
     if (q.cat === 'gen') return /^fin/.test(q.id) ? 1.3 : 1;
     const t = q.src.join(' ');
     let w = { exam: 1, class: .85, bank: .8, set: .8 }[q.cat] || .7;
-    w += .6 * Math.min(3, Math.max(q.n || 1, q.src.length) - 1);   // asked several times
+    w += .6 * Math.min(3, Math.max(q.n || 1, q.src.length, (again(q) || [])[1] || 1) - 1);   // asked several times, also in other words
     if (/2025-26|2026/.test(t)) w += .5; else if (/2025/.test(t)) w += .35; else if (/2024|2023-24/.test(t)) w += .2;
     if (/final|exam jan|exam jun/i.test(t)) w += .15;
     // the key itself is doubtful (not only missing): less often
@@ -74,6 +117,8 @@
     .filter(w => !STOP.has(w) && !/^(concerning|hormone|in|of|on|to|an|is|by|at|or|it|as|be)$/.test(w)))].sort().join(' ') || key(q.q));
   // the same question in other words: the same subject, the same right options, or most of the words shared
   function twin(a, b) {
+    if (a.ch === b.ch && (a.v === b.id || b.v === a.id)) return true;   // a real question and its variant
+    if (again(a) && again(a) === again(b)) return true;   // asked again in other words
     if (!a.case && !b.case && stem(a) === stem(b)) return true;
     if (ans(a) === ans(b) && (a.a.length > 1 || (a.ch === b.ch && !/^\d|^.{0,3}$/.test(ans(a))))) return true;
     const x = toks(a), y = toks(b); if (!x.size || !y.size) return false;
@@ -110,10 +155,10 @@
 
   /* One exam. qs: the questions of the module. o: { rnd, part: id of one part only, n, prof: share of prof questions,
      weight(q): how much this question is wanted now (never seen, missed, seen yesterday ...), avoid: Set of ids, top: take the
-     likeliest ones first instead of drawing }.
+     likeliest ones first instead of drawing }. The share of the profs counts their sure questions only: see rank().
      Returns { ids, parts: [[part id, number of questions]] }: the parts one after the other, shuffled inside a part. */
   function draw(mid, qs, o = {}) {
-    const rnd = o.rnd || Math.random, share = o.prof == null ? .5 : o.prof, avoid = o.avoid || new Set(), wt = o.weight || (() => 1);
+    const rnd = o.rnd || Math.random, share = o.prof == null ? .6 : o.prof, avoid = o.avoid || new Set(), wt = o.weight || (() => 1);
     let parts = CFG[mid]; if (!parts) return { ids: [], parts: [] };
     if (o.part) parts = parts.filter(p => p.id === o.part).map(p => Object.assign({}, p, { n: o.n || N }));
     else if (o.n) {   // a shorter paper on the whole module (a duel): each part keeps its share
@@ -124,6 +169,8 @@
     for (const p of parts) {
       const ch = chOf(p, p.n, rnd), at = {}; for (const c in ch) at[c] = [];
       for (const q of qs) if (at[q.ch] && p.subs.includes(q.sub) && usable(q) && !avoid.has(q.id)) at[q.ch].push(q);
+      // a number of right options that the prof never uses: out, when the chapter keeps enough other questions
+      if (p.r) for (const c in at) { const l = at[c].filter(q => p.r[q.a.length - 1] > 0); if (l.length >= 2 * Math.ceil(ch[c] * p.n / Object.values(ch).reduce((a, b) => a + b, 0))) at[c] = l; }
       const cap = {}; for (const c in at) cap[c] = at[c].length;
       const quota = quotas(ch, p.n, cap, rnd), got = [];
       // like the real papers of the prof: how many patient questions, and how many questions with 1, 2 or 3 right options
@@ -131,14 +178,17 @@
       const room = q => !p.r || have[q.a.length - 1] < p.r[q.a.length - 1] * p.n / 100;
       const strict = p.r && Math.max(...p.r) === 100;   // a prof who always has one right option: look at the whole list
       let cases = 0;
-      const score = q => { const w = likely(q) * wt(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
+      const score = q => { const w = likely(q) * wt(q) * rank(q); return o.top ? w * (.85 + .3 * rnd()) : Math.pow(rnd(), 1 / Math.max(.01, w)); };
       const take = (c, k) => {
-        const sides = [at[c].filter(isProf), at[c].filter(q => !isProf(q))].map(l => l.map(q => [score(q), q]).sort((a, b) => b[0] - a[0]).map(x => x[1]));
+        // the variants not seen lately go before every other AI question
+        const tier = q => q.v && wt(q) >= 1 ? 1 : 0;
+        const sides = [at[c].filter(sure), at[c].filter(q => !sure(q))].map(l => l.map(q => [tier(q), score(q), q]).sort((a, b) => b[0] - a[0] || b[1] - a[1]).map(x => x[2]));
         for (; k > 0; k--) {
           let s = rnd() < share ? 0 : 1, q = null;
           for (let turn = 0; turn < 2 && !q; turn++, s = 1 - s) while (sides[s].length && !q) {
             // the first one with a wanted number of right options, among the best placed; else simply the first
-            const l = sides[s], w = l.slice(0, strict ? l.length : Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
+            const l = sides[s], near = s ? l.filter(tier).length : 0;
+            const w = l.slice(0, strict ? l.length : near || Math.max(5, Math.ceil(l.length * (s ? .6 : .25)))).findIndex(room);
             const x = l.splice(Math.max(0, w), 1)[0];
             if (x.cat === 'cas' && (cases >= maxCas || used.filter(y => y.case === x.case).length >= 2)) continue;
             if (used.some(y => (y.sub === x.sub && !(x.case && x.case === y.case)) && twin(x, y))) continue;
@@ -163,7 +213,7 @@
     return { ids, parts: split };
   }
   const chapters = mid => (CFG[mid] || []).flatMap(p => Object.keys(p.ch));
-  const api = { N, MIN, CFG, OFF, FOCUS, usable, isProf, likely, twin, draw, chapters, SETS: {} };
+  const api = { N, MIN, CFG, OFF, FOCUS, partOf, today, usable, isProf, sure, likely, twin, again, draw, chapters, SETS: {} };
   if (typeof window !== 'undefined') window.EFM2_FINALS = api;
   if (typeof module !== 'undefined') module.exports = api;
 })();

@@ -38,7 +38,7 @@ h1,.phead h1,.shead h1,.rad-h h1,.hm-h h1,.mp-h h1,.monitor h1,.station h1{font-
 :is(.v-n,.svn,.lv-n,.pl-n,.cal-big b,.wk-g b,.qf-sc b,.wk-sc b,.pr-all>p:first-child b,.qf-g1 b,.fxparts b,.evscore .em-p,.md-d,.cf-sc b,.dg-n b,.mp-p>span b,.sw-t){font-weight:700;font-stretch:112%;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 b,strong{font-weight:650}
 /* the tabular figures of Mona Sans look like a typewriter: kept for the clocks only */
-body :not(.sw-t,.swb-t,.ring b,.qv-n,.qf-n){font-variant-numeric:normal!important}
+body :not(.sw-t,.swb-t,.qv-n,.qf-n){font-variant-numeric:normal!important}
 :is(.nx-t,.wk-hm,.resume,.fxt,.fxset,.pt-t,.dr,.tl,.mp-go,.mp-f,.chh,.hmore>summary,.board-h h2,.hot-h h2,.cd-h h2,.dp-h h2,.mt,.mod .t,.bt,.soonbox,.tbig,.sem-b) b{font-weight:650;letter-spacing:-.008em}
 :is(.board-h,.hot-h,.cd-h,.dp-h) h2,.mt,.chg-no{font-weight:650}
 .crumbs span,.tabs button,.btn,.lk,.resume .go,.fxlk .go{font-weight:600}
@@ -521,5 +521,64 @@ section.sec{border-radius:var(--r3)}
   .snav a{padding:13px 8px}
 }
 [data-theme=dark] :is(.mini,.cdk .mini){color:#8ec9ee}
+/* ---------- nothing cut (SAM, 27 Dec 2026) ----------
+   A grid track written "1fr", or not written at all, never gets narrower than its longest line that cannot wrap:
+   the card grew past its own frame and the right side was cut. minmax(0,1fr) lets it shrink. */
+.pt{grid-template-columns:minmax(0,1fr);container-type:inline-size}
+.pt-d a{min-width:0;white-space:nowrap}
+@container (max-width:359px){.pt-d a{grid-auto-flow:row;align-content:center;gap:3px;min-height:61px;padding:8px 2px;font-size:13.5px}}
+.radl .t small{overflow:visible;white-space:normal;line-height:1.35}
+:is(.radl .t,.tri .tt,.dp-l .tt) b{white-space:normal;line-height:1.25}
+.chain li>span{hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:11 4 4}
+.vp-l .t>span{-webkit-line-clamp:5}
+.sbtn{white-space:nowrap}
+.crumbs a,.crumbs i{flex:none}
+.crumbs span{min-width:0}
+@media (max-width:1020px){
+  .st-in{grid-template-columns:minmax(0,1fr)}
+  .st-a{gap:8px}
+}
+@media (min-width:761px) and (max-width:860px){.sbtn{width:34px;padding:0;justify-content:center}#savelbl{display:none}}
+/* the path at the top: its first steps go when there is no room, the page itself stays readable */
+@media (min-width:761px) and (max-width:1100px){.crumbs a:first-child:not(:nth-last-child(-n+3)),.crumbs a:first-child:not(:nth-last-child(-n+3))+i{display:none}}
+@media (min-width:761px) and (max-width:960px){
+  .crumbs a:not(:nth-last-child(3)),.crumbs i:not(:nth-last-child(2)){display:none}
+  .cal-dh,.cal-g{gap:3px}
+  .cal-d{padding:5px 3px}
+  .cal-d .ls span{white-space:normal;align-items:baseline;font-size:11px;line-height:1.3;letter-spacing:-.01em;gap:3px}
+  .cal-d .ls em{display:none}
+  .du-mods{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .radl li a,body:not(.side-off) .radl li a{grid-template-columns:46px minmax(0,1fr) auto}
+  .radl .t{grid-column:2/-1;grid-row:1}
+  .radl .code{align-self:start}
+  .radl .rb,body:not(.side-off) .radl .rb{grid-column:1/3;grid-row:2}
+  .radl .rn,body:not(.side-off) .radl .rn{grid-column:3;grid-row:2}
+  .radl .rm{display:none}
+}
+@media (max-width:480px){
+  :is(.hm-stage,.chd) .hd-d a{display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;align-items:center;gap:0 8px;padding:5px 8px;font-size:14px;line-height:1.25}
+  :is(.hm-stage,.chd) .hd-d .ic{grid-row:1/3}
+  :is(.hm-stage,.chd) .hd-d small{grid-column:2;font-size:12.5px}
+  .fxparts.fxparts{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}
+}
+@media (max-width:360px){
+  .vp-card{grid-template-columns:42px minmax(0,1fr)}
+  .vp-card .btn{grid-area:4/1/5/-1;width:100%;margin-top:8px}
+  .vp-tabs small{display:none}
+  .vp-tabs button{font-size:14px}
+  .hp-h{grid-template-columns:24px minmax(0,1fr) 34px 42px}
+  .vlk .btn{padding-left:5px;padding-right:5px;font-size:14px;white-space:nowrap}
+  .st-v{gap:21px 8px}
+  .st-v .svn.s{font-size:22px}
+  .du-mods button{font-size:12.5px;padding:13px 2px}
+  .setts .seg button{padding-left:5px;padding-right:5px;font-size:13px}
+}
+/* how many questions, above Start on the question pages */
+.la-n{display:grid;gap:5px;min-width:0}
+.la-n>span{color:var(--muted);font-size:14px;font-weight:600}
+.la-n .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.la-n .seg button{min-height:44px;padding:8px 5px}
 @media (max-width:360px){[data-cho] b{hyphens:auto;overflow-wrap:anywhere}}
 @media print{.trc{display:none!important}.plate,.monitor,.station{background:none!important;color:#000!important}}

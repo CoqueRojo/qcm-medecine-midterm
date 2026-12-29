@@ -11,7 +11,7 @@ window.EFM2HOME = (() => {
   function advance(mid) {
     const M = X.DATA[mid], st = (X.S().cal && X.S().cal.st) || {}, learned = X.learned(mid), skip = X.NOPLAN[mid] || [], out = { subs: {}, ch: {}, n: 0, done: 0, p: 0 };
     for (const c of M.chapters) {
-      if (skip.includes(c.id) || X.notFin(mid, c.id) || st[`L|${mid}|${c.id}`] === 2 || st[`L|${mid}|${X.chBase(c.id)}`] === 2) continue;
+      if (skip.includes(c.id) || X.notFin(mid, c.id) || X.offPart(mid).includes(c.id) || st[`L|${mid}|${c.id}`] === 2 || st[`L|${mid}|${X.chBase(c.id)}`] === 2) continue;
       const z = X.chState(mid, c.sub, c.id), parts = [], seen = learned(c.id);
       if (z.sums.length || seen) parts.push(seen ? 1 : z.read / z.sums.length);
       if (z.st.n) parts.push(z.st.ans / z.st.n);
@@ -45,8 +45,9 @@ window.EFM2HOME = (() => {
         <p>${nx ? (g > 1 ? `${g} days before ${X.esc(nx.title)}` : `${X.esc(nx.title)} is ${g === 1 ? 'tomorrow' : 'today'}, at 11:00`) : 'Every exam is over'}</p></div>
         <div class="hm-q" role="search"><label for="hmq">${ic('search')}<span class="vh">Find a chapter or a page</span></label><input id="hmq" type="search" placeholder="Find a chapter" autocomplete="off" spellcheck="false" aria-controls="hmr"><div class="hm-r" id="hmr" hidden></div></div>
         ${nx ? `<a class="hm-x" href="#/s3/${nx.id}"><b>${pc(U.A[nx.id].p)}%</b> of ${X.esc(nx.title)} done</a>${window.EFM2TRACE.html(nx.id, U.A[nx.id].p)}` : ''}</header>
-      <div class="hm-now">${X.resume()}${X.calNext()}${X.weak()}</div>
+      <div class="hm-now">${X.mock()}${X.resume()}${X.calNext()}${X.weak()}</div>
       ${X.dock()}
+      ${X.news()}
       <div class="hm-path" role="tablist" aria-label="Modules, in exam order">${live.map(mm => tab(mm)).join('')}</div>
       <section class="hm-stage" id="hmstage" role="tabpanel" tabindex="-1"></section>
       ${progress(live)}</div>`;
@@ -92,6 +93,7 @@ window.EFM2HOME = (() => {
     const doors = [], v = X.clip(mid, sid, c.id);
     if (v) doors.push([v[0], 'play', 'Video', v[1] + ' min', 'vd']);
     if (z.sums.length) doors.push([base + '/summary/' + encodeURIComponent(z.sums[0]), 'book', 'Course', z.all ? 'read' : '']);
+    if (nAi || z.st.n || !X.extraOk(mid)) doors.push([X.passLink(mid, sid, [c.id]), 'pass', 'New questions', '', 'ps-lk']);
     if (z.st.n) doors.push([base + '/exam/' + id, 'prof', 'Prof questions', z.st.ans + '/' + z.st.n]);
     if (nAi || !X.extraOk(mid)) doors.push([base + '/practice/' + id, 'ai', 'AI questions', nAi || '']);
     const nQ = z.sums.reduce((t, x) => t + X.quick(mid, sid + '-' + x), 0);

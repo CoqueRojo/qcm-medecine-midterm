@@ -1,0 +1,21 @@
+/* EFM2 · "Next pass" (pass.js). Every class starts with ps- */
+.ps-go{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:21px 34px;align-items:end;margin:0 0 13px;padding:21px;background:var(--card);border:1px solid var(--line);border-radius:var(--r3)}
+.ps-c{grid-column:1/-1}
+.ps-c p{margin:0 0 8px;color:var(--muted);font-weight:600}
+.ps-c p b{margin-right:3px;font-size:44px;line-height:1;font-weight:700;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
+.ps-b{display:flex;gap:2px;height:13px;border-radius:5px;overflow:hidden;background:var(--line2)}
+.ps-b i{display:block;height:100%}.ps-b .ok{background:var(--ok)}.ps-b .ko{background:var(--bad)}
+.ps-k{display:flex;flex-wrap:wrap;gap:5px 21px;margin:8px 0 0;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+.ps-k li{display:flex;align-items:center;gap:5px}
+.ps-k li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--line2)}
+.ps-k .ok::before{background:var(--ok)}.ps-k .ko::before{background:var(--bad)}
+.ps-set{display:grid;justify-items:start;gap:5px}
+.ps-set>span{color:var(--muted);font-size:14px;font-weight:600}
+.ps-set .seg button{min-width:50px;min-height:44px;font-variant-numeric:tabular-nums}
+.ps-w{margin:8px 0 0;font-size:15px}
+.ps-a{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.ps-a .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;text-decoration:none}
+.ps-r{grid-column:1/-1;margin:0;padding-top:13px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.ps-l{display:flex;flex-wrap:wrap;gap:0 21px;margin:0}
+.ps-l a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:640px){.ps-go{grid-template-columns:minmax(0,1fr);padding:13px}.ps-a{justify-content:stretch}.ps-a .btn{flex:1 1 100%}}

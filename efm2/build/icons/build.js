@@ -11,12 +11,12 @@ const L = {
   's-neuro': 'brain', 's-ent': 'ear', 's-mx': 'tooth', 's-vf': 'heartbeat', 's-fa': 'first-aid-kit', 's-ren': 'drop', 's-bio': 'lightning', 's-neu': 'pulse', 's-mus': 'barbell',
   's-res': 'wind', 's-car': 'heart', 's-end': 'syringe', 's-dig': 'bowl-food', 's-bc': 'flask', 's-his': 'books', 's-art': 'palette',
   // tools
-  final: 'exam', lab: 'tag', photos: 'image', mark: 'gauge', dates: 'calendar-check', hot: 'fire', eve: 'sun-horizon', mix: 'not-equals', patient: 'chats-teardrop', cards: 'cards', star: 'star', sheet: 'function', duel: 'sword', share: 'share-network', whatsapp: 'whatsapp-logo', copy: 'copy',
+  final: 'exam', mock: 'seal-check', lab: 'tag', photos: 'image', mark: 'gauge', dates: 'calendar-check', hot: 'fire', eve: 'sun-horizon', mix: 'not-equals', patient: 'chats-teardrop', cards: 'cards', star: 'star', sheet: 'function', duel: 'sword', share: 'share-network', whatsapp: 'whatsapp-logo', copy: 'copy',
   // kinds of work
   book: 'book-open-text', prof: 'chalkboard-teacher', ai: 'sparkle', cases: 'user-focus', td: 'clipboard-text',
   // settings
-  quick: 'lightning', weak: 'target', trap: 'detective', sign: 'fingerprint',
-  moon: 'moon', timer: 'timer', words: 'translate',
+  quick: 'lightning', pass: 'arrows-clockwise', weak: 'target', trap: 'detective', info: 'info', sign: 'fingerprint',
+  moon: 'moon', timer: 'timer', words: 'translate', tour: 'compass',
 };
 const out = {};
 for (const [k, f] of Object.entries(L)) out[k] = fs.readFileSync(path.join(SRC, f + '-duotone.svg'), 'utf8').replace(/^<svg[^>]*>|<\/svg>\s*$/g, '');

@@ -52,7 +52,7 @@ const spot = (p, sel, word) => p.evaluate(([sel, word]) => {
   // a question in training: works, and a click still ticks the option; the pointer goes through the box
   const start = async pg => { await pg.goto(URL + '#/s3/sem1/car/exam/C2'); await pg.waitForTimeout(600); await pg.evaluate(() => { const q = [...document.querySelectorAll('#app button, #app label')].find(e => /^(practice|training|train)/i.test(e.textContent.trim())); if (q) q.click(); }); };
   const card = pg => pg.evaluate(() => { const l = document.querySelectorAll('#app .opt .ot'); for (const o of l) { const f = EFM2GL._find(o.textContent); if (f.length) return { i: [...l].indexOf(o), w: o.textContent.slice(f[0].a, f[0].b), k: f[0].k }; } return null; });
-  await start(p); await p.click('#app .go, #app #start, #app [data-start]').catch(() => { });
+  await start(p); await p.click('#app [data-go="practice"], #app #start, #app [data-start]').catch(() => { });
   await p.waitForSelector('.opt', { timeout: 5000 });
   let c = null; for (let i = 0; i < 12 && !(c = await card(p)); i++) { await p.click('[data-check]').catch(() => { }); await p.click('[data-next]'); await p.waitForTimeout(150); }
   ok(!!c, 'pc: a training question with a medical word in an option');
@@ -69,7 +69,7 @@ const spot = (p, sel, word) => p.evaluate(([sel, word]) => {
   const r = await p.$eval('#gloss', e => { const q = e.getBoundingClientRect(); return [q.left, q.right, q.top, q.bottom, innerWidth, innerHeight]; });
   ok(r[0] >= 0 && r[1] <= r[4] && r[2] >= 0 && r[3] <= r[5], 'phone: the box stays on the screen');
   await p.touchscreen.tap(195, r[3] + 40 < 700 ? r[3] + 60 : 120); await p.waitForTimeout(200); ok(!/Orthopnoea/.test(await box(p)), 'phone: a tap elsewhere closes it');
-  await start(p); await p.tap('#app .go, #app #start, #app [data-start]').catch(() => { }); await p.waitForSelector('.opt', { timeout: 5000 });
+  await start(p); await p.tap('#app [data-go="practice"], #app #start, #app [data-start]').catch(() => { }); await p.waitForSelector('.opt', { timeout: 5000 });
   c = null; for (let i = 0; i < 12 && !(c = await card(p)); i++) { await p.tap('[data-check]').catch(() => { }); await p.tap('[data-next]'); await p.waitForTimeout(150); }
   s = await spot(p, `.opt:nth-child(${c.i + 1}) .ot`, c.w); await p.waitForTimeout(400);
   const cdp = await p.context().newCDPSession(p), P = [{ x: s.x, y: s.y }], sel = () => p.$eval(`.opt:nth-child(${c.i + 1})`, e => e.classList.contains('sel'));

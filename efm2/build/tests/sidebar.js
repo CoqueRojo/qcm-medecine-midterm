@@ -46,7 +46,7 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   check('PC: menu button shows it again', await vis(p));
   // a QCM with the course open: the menu leaves room for the slides
   await p.evaluate(() => location.hash = '#/s3/sem1/res/exam'); await p.waitForTimeout(500);
-  await p.click('.btn.go'); await p.waitForTimeout(600);
+  await p.click('[data-go="practice"]'); await p.waitForTimeout(600);
   const navL = await p.evaluate(() => document.querySelector('.nav').getBoundingClientRect().left);
   check('PC QCM: bottom bar starts right of the menu', navL >= 92, navL);
   const cb = await p.$('.cbtn'); if (cb) { await cb.click(); await p.waitForTimeout(600); }

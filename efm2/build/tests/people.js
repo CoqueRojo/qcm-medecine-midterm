@@ -45,8 +45,8 @@ const progress = (p, mods, every, right) => p.evaluate(([mods, every, right]) =>
 (async () => {
   const b = await chromium.launch();
   // the ids of the exam questions, from the data files
-  const vm = require('vm'), fs = require('fs'), path = require('path'), ids = {}, box = { EFM2: { add: m => { ids[m.id] = m.q.filter(q => q.cat !== 'other' && q.cat !== 'gen' && q.a.length < q.o.length).map(q => q.id); } } }; box.window = box;
-  for (const f of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist']) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f + '.js'), 'utf8'), box);
+  const vm = require('vm'), fs = require('fs'), path = require('path'), ids = {}, real = l => l.filter(q => q.cat !== 'other' && q.cat !== 'gen' && q.a.length < q.o.length).map(q => q.id), box = { EFM2: { add: m => { ids[m.id] = real(m.q); }, more: (id, l) => { ids[id].push(...real(l)); } } }; box.window = box;
+  for (const f of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist', 'mid25']) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f + '.js'), 'utf8'), box);
   const sam = await open(b, { viewport: { width: 1280, height: 900 }, deviceScaleFactor: SHOTS ? 2 : 1 }), fr = await open(b);
   for (const p of [sam, fr]) await p.evaluate(x => { window.TEST_IDS = x; }, ids);
   CLOUD.FRIEND = await progress(fr, ['anat3', 'sem1'], 2, .7);

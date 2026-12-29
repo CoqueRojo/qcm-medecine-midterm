@@ -260,7 +260,7 @@ S: 10
 Q: Metabolic actions of catecholamines:
 + Lipolysis | Slide 13.
 + Inhibition of insulin secretion | Slide 13.
-- Hypokalaemia with cramps | Hyperkalaemia.
+- Hypokalaemia with cramps | Slide 13 says hyperkalaemia.
 + Thermogenesis | Slide 13.
 E: Adrenal medulla, slide 13.
 S: 13
@@ -292,7 +292,7 @@ S: 18, 17
 Q: Regarding his likely tumour:
 + It is benign in 90% of cases | Slide 17.
 + It usually starts between 20 and 50 years | Slide 17.
-- It is always intermittent hypertension | 70% permanent.
+- It always gives intermittent hypertension | 70% permanent.
 - It produces no catecholamines | High secretion.
 E: Adrenal medulla, slide 17.
 S: 17
@@ -800,10 +800,10 @@ S: 15, 14
 Q: Aminotransferases:
 + ALT is more liver-specific than AST | Slide 20.
 + AST is also found in heart and muscle | Slide 20.
-+ Haemolysis falsely raises AST | Red cells hold 20× more, slide 21.
++ Their rise follows the degree of cell damage | Slide 22.
 - They are membrane enzymes of cholestasis | Intracellular, cytolysis.
-E: Transaminases, slides 20–21.
-S: 20, 21
+E: Transaminases, slides 20 and 22.
+S: 20, 22
 
 Q: Transaminases rise markedly in:
 + Acute viral hepatitis | Slide 22.
@@ -817,9 +817,9 @@ Q: Lactate dehydrogenase (LDH):
 + Is a cytoplasmic enzyme | Slide 23.
 + Is present in heart, muscle and liver | Slide 23. In full: Is present in heart, red cells, muscle and liver.
 - Is specific to the liver, like ALT | Non-specific.
-+ LDH5 predominates in the liver | Slide 24.
-E: LDH, slides 23–24.
-S: 23, 24
++ Rises with the transaminases in cytolysis | TD 6, case 4.
+E: LDH, slide 23, and TD 6.
+S: 23
 
 Q: Consequences of cholestasis:
 + Steatorrhoea | Slide 26.
@@ -841,21 +841,21 @@ Q: Gamma-glutamyl transferase (GGT):
 + An isolated rise suggests chronic alcoholism | Slide 34.
 + It is a very sensitive marker of cholestasis | Slide 34. In full: It is the most sensitive marker of liver and bile duct disease.
 + It rises with ALP in cholestasis | Slide 34.
-- It is lower in newborns than in adults | 7–8× higher.
+- It is an enzyme that comes from the bones | ALP does: the GGT of the blood comes from the liver.
 E: GGT, slides 33–34.
 S: 34, 33
 
 Q: Bilirubin assay:
 + The sample must be protected from light | Slide 36.
-+ Conjugated bilirubin is normally 0–2 mg/L | Slide 36.
-+ Total bilirubin is normally 2–10 mg/L | Slide 36.
++ Total bilirubin is the sum of free and conjugated | Slide 35.
++ An increase gives a yellow colour to the conjunctiva | Slide 36. In full: jaundice, first in the conjunctiva, above 30 µmol/L.
 - Free bilirubin is water-soluble and harmless | Liposoluble, toxic to the brain.
 E: Bilirubin, slides 35–36.
 S: 36, 35
 
 Q: Ammonium (NH4⁺):
 + Comes from protein catabolism in most cells | Slide 40.
-+ Is also produced by intestinal bacteria | Slide 40.
++ Is toxic for the brain when it rises | Slide 40.
 + Is eliminated only by the liver, as urea | Slide 40.
 - Rises in cholestasis, as the bile is blocked | Rises in severe hepatocellular insufficiency.
 E: Ammonium, slide 40.
@@ -865,7 +865,7 @@ Q: Albumin:
 + Is synthesised only by the liver | Slide 41.
 + Maintains the plasma oncotic pressure | Slide 41.
 + Transports bilirubin and some drugs | Slide 41.
-- Its normal value is 10–20 g/L in adults | 35–50 g/L.
+- Is a minor protein of the blood plasma | The most abundant: 40–60 % of the proteins.
 E: Albumin, slide 41.
 S: 41
 
@@ -874,16 +874,16 @@ Q: The prothrombin time is prolonged in:
 + Cholestasis (no vitamin K absorption) | Slide 42.
 - Isolated cytolysis without insufficiency | Not listed.
 - Chronic alcoholism with an isolated high GGT | Not listed.
-E: Coagulation factors, slides 42–43.
-S: 42, 43
+E: Prothrombin time, slide 42.
+S: 42
 
-Q: Specific markers of liver disease:
-+ Alpha-fetoprotein rises in hepatocellular carcinoma | Slide 45.
-+ Alpha-1-antitrypsin deficiency can progress to cirrhosis | Slide 45.
-+ Ceruloplasmin collapses in Wilson's disease | Slide 46.
-- Ceruloplasmin carries iron to the bone marrow | Copper.
-E: Other explorations, slides 45–46.
-S: 45, 46
+Q: Alpha-fetoprotein (AFP):
++ Is a main plasma protein of fetal life | Slide 45.
++ Declines rapidly after birth | Slide 45.
++ Rises again in hepatocellular carcinoma | Slide 45.
+- Is the usual marker of a blocked bile duct | ALP, GGT and conjugated bilirubin.
+E: AFP, the tumour marker of the liver, slide 45.
+S: 45
 
 CASE: A 60-year-old man has jaundice, pruritus and pale fatty stools. Ultrasound shows a mass in the head of the pancreas.
 Q: Which syndrome is this?
@@ -940,9 +940,9 @@ S: 40
 
 Q: Which marker is followed to screen for liver cancer in him?
 + Alpha-fetoprotein | Slide 45.
-- Ceruloplasmin | Wilson.
-- Alpha-1-antitrypsin | Hereditary deficiency.
-- LDH1 | Heart.
+- Alkaline phosphatase | Cholestasis, bone.
+- Prothrombin time | Hepatocellular insufficiency.
+- Troponin | Heart.
 E: AFP, slide 45.
 S: 45
 ENDCASE
@@ -1433,7 +1433,7 @@ Q: Calcitonin:
 + Is made by the parafollicular cells of the thyroid | Slide 17.
 + Fixes calcium and phosphorus on bone | Slide 17.
 + Is hypocalcaemic and hypophosphataemic | Slide 17.
-- Increases intestinal absorption of calcium | No direct intestinal action.
+- Increases the renal reabsorption of calcium | It decreases it.
 E: Calcitonin, slide 17.
 S: 17
 
@@ -1457,19 +1457,19 @@ Q: Serum calcium assay:
 + Is done in the morning, fasting | Slide 20.
 + A tight tourniquet falsely raises calcium | Slide 20.
 - EDTA tubes are recommended for this assay | EDTA, citrate, oxalate bind calcium.
-+ Normal values are 85–105 mg/L (2.25–2.60 mmol/L) | Slide 20.
++ Is often done together with the phosphate assay | Slide 20.
 E: Calcium assay, slide 20.
 S: 20
 
 Q: Exploration of phospho-calcic metabolism:
 + Only inorganic phosphorus is measured | Slide 22.
-+ Phosphate is higher in children than in adults | Slide 22.
++ The phosphate sample is taken fasting, in the morning | Slide 22.
 + PTH is measured in hypercalcaemia | Slide 22.
 - Vitamin D is measured mainly in hypercalcaemia | In hypocalcaemia.
 E: Exploration, slide 22.
 S: 22
 
-CASE: A 70-year-old malnourished woman has a serum calcium of 2.00 mmol/L and an albumin of 20 g/L.
+CASE: A 70-year-old malnourished woman has a serum calcium of 2.00 mmol/L (normal range 2.25–2.60) and an albumin of 20 g/L.
 Q: What is her corrected calcium?
 + 2.50 mmol/L | 2.00 + (40 − 20)/40 = 2.50, slide 21.
 - 2.00 mmol/L | Not corrected.
@@ -1479,12 +1479,12 @@ E: Corrected calcium, slide 21.
 S: 21
 
 Q: Interpretation:
-+ Her calcium is normal once corrected | 2.25–2.60 mmol/L, slide 20.
++ Her calcium is normal once corrected | 2.50 mmol/L, inside the range, slide 21.
 - She has true hypocalcaemia | Low albumin explains it.
 - She has hypercalcaemia | No.
 - Albumin has no effect on her calcium | 50 % is protein-bound.
-E: Calcium assay, slides 20–21.
-S: 21, 20
+E: Corrected calcium, slide 21.
+S: 21
 ENDCASE
 
 CASE: A 60-year-old smoker with lung cancer has hypercalcaemia.
@@ -1570,7 +1570,7 @@ Q: Iron deficiency anaemia (WHO):
 E: Iron deficiency, slide 26.
 S: 26
 
-Q: Biological diagnosis of iron deficiency (HAS 2011):
+Q: Biological diagnosis of iron deficiency (HAS):
 + Ferritin is the first-line test | Slide 27.
 + Ferritin < 30 µg/L with anaemia is enough | Slide 27. In full: Ferritin < 30 µg/L with anaemia is enough for the diagnosis.
 + TS is a poor marker for the diagnosis | Slide 27.

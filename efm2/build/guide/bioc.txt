@@ -1,0 +1,11 @@
+@part bc
+@types role syn reg mark var pre def dis case
+role: bc19 bp08 bk08 bn09 bm07 bc25 bc25b bk10 bk11 bn18 bn19 bm15 bc29 bc30 bc31 bc37 bp23 bp24 bk19 bn22 bn23 bm17 bm18 bn13 bm12 bc49 bp16 bk17 bc57 bc61 bp29 bp31 bk25 bk26 bn29 bc62 bp28 bc79 bc80 bc81 bc82 bp42 bp43 bp45 bk48 bk49 bn43 bn45 bc88 bp49 bp50 bn50
+syn: bc16 bc19 bc20 bp07 bp09 bk05 bk06 bk07 bk08 bn06 bn07 bm06 bm07 bc22 bc25 bp18 bk09 bn17 bn18 bc29 bc35 bc37 bp21 bp22 bn22 bm17 bm19 bc39 bc42 bc45 bp12 bk14 bn11 bn12 bn13 bm12 bc48 bp16 bn14 bc54 bp33 bk24 bn34 bc63 bp38 bk32 bn35 bn36 bc79 bc80 bp40 bp43 bk47 bk48 bn44 bn45
+reg: bc14 bc17 bp09 bn06 bc22 bc26 bp19 bk09 bm14 bc32 bp22 bk18 bn21 bm20 bp13 bp15 bn14 bn15
+mark: bc13 bp20 bn20 bn24 bc41 bc55 bc56 bp34 bn30 bn33 bc64 bp35 bp36 bk30 bk31 bn37 bn39 bc74 bc75 bc76 bc77 bp25 bp26 bp27 bk20 bk21 bk22 bn25 bn27
+var: bc02 bc03 bp04 bk02 bk04 bn01 bn02 bn03 bk16 bc56 bp30 bp32 bk28 bn31 bc63 bp38 bp39 bk32 bn35 bn36 bp41 bk50 bp49 bn50
+pre: bc00 bc01 bc07 bc09 bp01 bp02 bp03 bp05 bk01 bk03 bn04 bn05 bm02 bm03
+def: bc21 bc27 bp17 bc38 bc43 bp11 bk13 bp29 bk27 bp39 bp44 bn40 bn41 bn42 bc88 bc89 bc90 bc91 bp46 bp47 bp48 bk40 bk41 bn46 bn47 bn48 bn49
+dis: bp10 bn10 bc23 bk12 bn20 bm16 bc44 bp14 bn16 bc65 bp37 bk29 bn38
+case: bc11 bc12 bc13 bc14 bc40 bc41

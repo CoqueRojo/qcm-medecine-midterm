@@ -1,0 +1,648 @@
+// Variants of the real questions of Pr F. Fliyou (28 Dec 2026). V: = the real question that is copied. mkNN = question NN of the
+// mock of 28 Dec 2026: "The thalamus:" and four short statements, two of them right (9 questions out of 10).
+STYLE Pr Fliyou
+
+# CH N1
+Q: The neural tube:
++ Derives from the ectoderm. | Neural plate, then neural groove.
+- Gives the vertebral bodies. | They come from the sclerotome.
++ Gives the brain and the spinal cord. | The whole central nervous system.
+- Closes at the end of the third month. | During the fourth week.
+E: Neural plate, groove, tube: closed during the fourth week.
+H: Which embryonic layer also makes the skin? And what does the tube become?
+V: mk21
+
+Q: The central nervous system:
+- Includes the cranial nerves. | Peripheral nervous system.
++ Includes the spinal cord. | Yes, with the encephalon.
+- Includes the spinal ganglia. | Peripheral nervous system.
++ Is protected by the meninges. | Dura mater, arachnoid, pia mater.
+E: CNS = encephalon + spinal cord.
+H: Everything that lies inside the skull and the spine, not what leaves them.
+V: a3003
+
+Q: The peripheral nervous system:
++ Includes the spinal nerves. | 31 pairs.
+- Includes the brainstem. | Central nervous system.
++ Includes the cranial nerves. | 12 pairs.
+- Includes the cerebellum. | Central nervous system.
+E: PNS = nerves and ganglia.
+H: Nerves on one side, centres on the other.
+V: a3006
+
+# CH N2a
+Q: The parietal lobe:
++ Contains the primary somatosensory cortex. | Postcentral gyrus.
+- Contains the primary auditory cortex. | Temporal lobe.
+- Is located in front of the central sulcus. | Behind it.
++ Is located above the lateral sulcus. | The temporal lobe is below.
+E: Parietal lobe: behind the central sulcus, above the lateral sulcus.
+H: Movement is in front of the central sulcus. What is behind it?
+V: mk22
+
+Q: The occipital lobe:
+- Contains the primary motor cortex. | Frontal lobe.
++ Contains the primary visual cortex. | Around the calcarine sulcus.
++ Is located at the back of the hemisphere. | Behind the parieto-occipital sulcus.
+- Is located in front of the parietal lobe. | Behind it. It rests on the tentorium cerebelli.
+E: Occipital lobe = vision.
+H: It is the lobe at the very back. What does it do?
+V: mk22
+
+Q: The temporal lobe:
+- Contains the primary visual cortex. | Occipital lobe.
+- Is located above the lateral sulcus. | Below it.
++ Contains the primary auditory cortex. | Superior temporal gyrus.
++ Is located below the lateral sulcus. | In the middle cranial fossa.
+E: Temporal lobe = hearing, below the lateral sulcus.
+H: It lies behind the ear.
+V: mk22
+
+Q: The central sulcus:
++ Separates the frontal lobe from the parietal lobe. | Fissure of Rolando.
+- Separates the two cerebral hemispheres. | Longitudinal fissure.
+- Separates the parietal and temporal lobes. | Lateral sulcus.
++ Is located behind the precentral gyrus. | Precentral and postcentral gyri.
+E: Precentral gyrus in front, postcentral gyrus behind.
+H: What lies just in front of it, and just behind it?
+V: a3007
+
+# CH N2b
+Q: The internal capsule:
++ Is composed of white matter. | Projection fibres.
+- Is an interhemispheric commissure. | It joins the cortex to lower centres.
++ Is crossed by the corticospinal tract. | Posterior limb.
+- Is located in the cerebellum. | In the cerebral hemisphere.
+E: Projection fibres between the thalamus and the lentiform nucleus.
+H: Fibres that go down from the cortex have to pass through it.
+V: mk21
+
+Q: The fornix:
+- Is composed of gray matter. | White matter.
++ Is part of the limbic system. | Memory.
++ Arises from the hippocampus. | It ends in the mammillary bodies, a long arch under the corpus callosum.
+- Is located in the spinal cord. | Middle of the hemispheres.
+E: Fornix: hippocampus to mammillary bodies.
+H: An arch for memory: where does it start and where does it end?
+V: mk21
+
+Q: The parts of the corpus callosum are:
++ The splenium. | Posterior part.
+- The pulvinar. | Thalamus.
++ The genu. | Anterior part.
+- The vermis. | Cerebellum.
+E: From front to back: rostrum, genu, body, splenium.
+H: One part has the Latin name of the knee, another one is at the back.
+V: a3018
+
+Q: The white matter of the cerebral hemispheres:
+- Is located at the periphery. | The cortex is gray matter.
++ Contains the commissural fibres. | With the association and projection fibres.
++ Is composed of myelinated fibres. | Myelin gives the white colour.
+- Contains the cell bodies of the neurons. | Gray matter.
+E: Cortex outside, white matter inside.
+H: What makes it white, and where does it lie compared with the cortex?
+V: mk26
+
+Q: The commissures between the two cerebral hemispheres are:
++ The corpus callosum. | The largest one.
+- The internal capsule. | Projection fibres.
+- The medial lemniscus. | A sensory tract.
++ The anterior commissure. | In front of the fornix.
+E: Commissural fibres join the right and left sides.
+H: Choose the fibres that go from right to left, not from top to bottom.
+V: mk21
+
+# CH N2c
+Q: The basal ganglia:
++ Are composed of gray matter. | Deep nuclei.
+- Are located in the spinal cord. | At the base of the hemispheres.
+- Transmit pain sensation to the cortex. | Spinothalamic tract and thalamus.
++ Are involved in the control of movements. | Extrapyramidal system.
+E: Deep gray nuclei that adjust movement.
+H: They are nuclei: so which colour? And what is lost in Parkinson's disease?
+V: mk23
+
+Q: The caudate nucleus:
+- Is part of the thalamus. | Basal ganglia.
++ Is part of the striatum. | With the putamen.
++ Follows the lateral ventricle. | Its head makes the lateral wall of the frontal horn.
+- Is located in the brainstem. | In the cerebral hemisphere.
+E: Striatum = caudate nucleus + putamen.
+H: A nucleus with a long tail that follows a cavity.
+V: mk23
+
+Q: The lentiform nucleus is composed of:
++ The putamen. | Lateral part.
+- The caudate nucleus. | Separated by the internal capsule.
++ The globus pallidus. | Medial part.
+- The thalamus. | Diencephalon.
+E: Lentiform nucleus = putamen + globus pallidus.
+H: A lens with a dark shell outside and a pale part inside.
+V: a3037
+
+Q: The substantia nigra:
+- Is located in the medulla oblongata. | Midbrain.
++ Is located in the midbrain. | Between the crus cerebri and the tegmentum.
++ Contains dopaminergic neurons. | They project to the striatum.
+- Is involved in hearing. | In movement.
+E: The loss of its dopaminergic neurons gives Parkinson's disease.
+H: A black nucleus in the upper part of the brainstem. Which disease destroys it?
+V: mk24
+
+Q: Parkinson's disease:
++ Is due to a lack of dopamine. | Loss of the neurons of the substantia nigra.
+- Is a lesion of the pyramidal tract. | Extrapyramidal system.
+- Gives a flaccid paralysis. | Rigidity.
++ Gives a tremor and slow movements. | With rigidity.
+E: Tremor, rigidity, bradykinesia.
+H: Think of the missing transmitter, then of the three signs.
+V: mk29
+
+# CH N3
+Q: The hypothalamus:
++ Is part of the diencephalon. | With the thalamus and the epithalamus.
+- Is located above the thalamus. | Below and in front.
+- Controls voluntary movements. | Motor cortex.
++ Is connected to the pituitary gland. | By the infundibulum.
+E: Hypothalamus: homeostasis, hormones, autonomic system.
+H: "Hypo" gives its place. Which gland hangs under it?
+V: mk23
+
+Q: The epithalamus:
+- Is part of the cerebellum. | Diencephalon.
++ Contains the pineal gland. | Behind the third ventricle.
+- Secretes insulin. | The pineal gland secretes melatonin.
++ Contains the habenula. | Near the pineal gland.
+E: Epithalamus = pineal gland + habenula.
+H: "Epi" gives its place. It holds the gland of sleep.
+V: mk23
+
+Q: The pineal gland:
++ Secretes melatonin. | Sleep rhythm.
+- Belongs to the hypothalamus. | Epithalamus.
++ Is related to the third ventricle. | Its posterior wall.
+- Is located in the sella turcica. | This is the pituitary gland.
+E: Epithalamus, behind the third ventricle.
+H: Do not mix it up with the gland that sits in the saddle.
+V: a3045
+
+# CH N4
+Q: The medulla oblongata:
++ Constitutes the lower part of the brainstem. | Above the spinal cord.
+- Is traversed by the cerebral aqueduct. | Midbrain.
+- Is attached to the cerebellum by the superior peduncles. | By the inferior peduncles.
++ Contains the decussation of the pyramids. | At its lower end.
+E: Bulb: respiratory and cardiovascular centres, pyramids.
+H: Where do the motor fibres cross?
+V: mk24
+
+Q: The pons:
+- Constitutes the upper part of the brainstem. | The middle part.
++ Is located below the midbrain. | Slide 4.
++ Gives emergence to the trigeminal nerve. | On its lateral part.
+- Is part of the diencephalon. | Brainstem.
+E: The middle floor, joined to the cerebellum by the middle peduncles.
+S: 4
+H: The middle floor of three. Which large nerve leaves from it?
+V: mk24
+
+Q: The trochlear nerve:
++ Emerges from the posterior surface. | Of the brainstem: the only one.
+- Emerges from the medulla oblongata. | Midbrain.
+- Innervates the lateral rectus muscle. | Abducens nerve.
++ Innervates the superior oblique muscle. | SO4.
+E: IV: posterior surface of the midbrain, below the inferior colliculus.
+H: SO4. And from which surface does it leave, unlike all the others?
+V: a3079
+
+# CH N5
+Q: The cerebellar cortex:
+- Is composed of white matter. | Gray matter.
++ Is located at the periphery. | The white matter is inside.
+- Contains the dentate nucleus. | It lies in the white matter.
++ Contains the Purkinje cells. | The output cells.
+E: Three layers, with the Purkinje cells in the middle.
+H: The cortex is like the bark of a tree. Which big cells does it contain?
+V: mk26
+
+Q: The middle cerebellar peduncles:
++ Connect the cerebellum to the pons. | Slide 8.
+- Connect the cerebellum to the midbrain. | Superior peduncles.
++ Are the largest of the three pairs. | Slide 45.
+- Connect the two cerebellar hemispheres. | Vermis.
+E: Superior: midbrain. Middle: pons. Inferior: medulla.
+H: Three pairs for three floors of the brainstem.
+V: mk25
+
+Q: A lesion of the cerebellum causes:
++ A disorder of balance. | Wide and unsteady gait.
+- A loss of pain sensation. | Spinothalamic tract.
++ A lack of coordination. | Ataxia, dysmetria.
+- A loss of vision. | Occipital lobe.
+E: Cerebellar signs are on the same side as the lesion.
+H: The patient walks like a drunk person.
+V: mk25
+
+# CH N6
+Q: The white matter of the spinal cord:
++ Is located peripherally. | Around the gray matter.
+- Contains the cell bodies of motor neurons. | Anterior horn.
+- Has a central H-shaped arrangement. | Gray matter.
++ Contains the ascending and descending tracts. | In the funiculi.
+E: In the cord the white matter is outside, unlike the brain.
+H: The opposite of the brain. And what are these fibres for?
+V: mk26
+
+Q: The anterior horn of the spinal cord:
+- Receives the sensory fibres of the skin. | Posterior horn.
++ Contains the motor neurons. | Alpha and gamma.
+- Is composed of white matter. | Gray matter.
++ Gives the fibres of the anterior roots. | Motor roots.
+E: In front: motor. Behind: sensory.
+H: Front for action, back for feeling.
+V: mk26
+
+Q: The spinal cord:
+- Ends at the level of S2 in the adult. | L1/L2.
++ Has a cervical and a lumbar enlargement. | For the limbs.
++ Gives emergence to 31 pairs of spinal nerves. | 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal.
+- Fills the whole vertebral canal. | It stops at its upper two thirds.
+E: From the foramen magnum to L1/L2.
+H: Why is a lumbar puncture safe at L4? The cord has stopped before.
+V: a3141
+
+# CH N7
+Q: The cerebrospinal fluid:
++ Is secreted by the choroid plexuses. | About 500 mL a day.
+- Circulates in the epidural space. | Subarachnoid space.
++ Circulates in the subarachnoid space. | Between arachnoid and pia mater.
+- Is absorbed by the choroid plexuses. | Arachnoid granulations.
+E: Choroid plexus, ventricles, subarachnoid space, arachnoid granulations.
+H: One place makes it, another one takes it back.
+V: mk21
+
+Q: The fourth ventricle:
+- Is located between the two thalami. | Third ventricle.
++ Is located between the brainstem and the cerebellum. | Behind the pons and the medulla.
+- Communicates with the lateral ventricles by the foramen of Monro. | Third ventricle.
++ Communicates with the third ventricle by the cerebral aqueduct. | Through the midbrain.
+E: Exits: foramina of Luschka and Magendie.
+H: It lies in the posterior cranial fossa. Which narrow channel arrives from above?
+V: mk24
+
+Q: The meninges cover and protect the brain and spinal cord. The outermost layer is:
++ The dura mater. | Thick and fibrous.
+- The pia mater. | The innermost.
+- The arachnoid mater. | The middle one.
+- The tela choroidea. | A fold of pia mater in the ventricles.
+E: From outside: dura mater, arachnoid mater, pia mater.
+H: The hard mother.
+V: mk27
+
+Q: The lateral walls of the third ventricle are bounded by:
+- The pineal gland. | Posterior wall.
++ The thalamus. | On each side.
++ The hypothalamus. | Below the hypothalamic sulcus.
+- The cerebellum. | Behind the fourth ventricle.
+E: A slit in the middle of the diencephalon.
+H: The third ventricle is a slit between two halves of the diencephalon.
+V: mk28
+
+Q: The dura mater:
+- Adheres to the surface of the gyri. | Pia mater.
++ Forms the falx cerebri. | Between the two hemispheres.
++ Contains the venous sinuses. | Between its two layers.
+- Secretes the cerebrospinal fluid. | Choroid plexuses.
+E: Folds of dura mater: falx cerebri, tentorium cerebelli.
+H: The outer layer sends walls between the parts of the brain, with veins in them.
+V: mk28
+
+Q: The lateral ventricles:
++ Are located in the cerebral hemispheres. | One on each side.
+- Communicate directly with the fourth ventricle. | With the third ventricle.
++ Communicate directly with the third ventricle. | Interventricular foramina.
+- Are located in the brainstem. | Hemispheres.
+E: Frontal, occipital and temporal horns, body and atrium.
+H: The first two cavities on the way of the cerebrospinal fluid. Which one comes next?
+V: a3156
+
+# CH N9
+Q: The middle cerebral artery:
++ Is a branch of the internal carotid artery. | Its largest terminal branch.
+- Is a branch of the basilar artery. | Posterior cerebral artery.
+- Supplies the medial surface of the hemisphere. | Anterior cerebral artery.
++ Supplies the lateral surface of the hemisphere. | Face, upper limb, speech.
+E: It runs in the lateral sulcus.
+H: It passes in the Sylvian fissure: which surface will it reach?
+V: a3161
+
+Q: The basilar artery:
+- Is formed by the two internal carotid arteries. | By the two vertebral arteries.
++ Is formed by the two vertebral arteries. | At the pontomedullary junction.
++ Runs on the anterior surface of the pons. | Basilar groove.
+- Supplies the frontal lobe. | Brainstem, cerebellum, occipital lobe.
+E: It ends as the two posterior cerebral arteries.
+H: Two arteries that climb in the neck join in front of the brainstem.
+V: a3164
+
+Q: The anterior cerebral artery:
++ Supplies the area of the lower limb. | Medial surface of the frontal and parietal lobes.
+- Supplies the cerebellum. | Vertebrobasilar system.
++ Is a branch of the internal carotid artery. | Terminal branch.
+- Is a branch of the vertebral artery. | Carotid system.
+E: Its blockage gives a weakness of the opposite leg.
+H: It runs between the two hemispheres, over the corpus callosum.
+V: a3164
+
+Q: The posterior cerebral artery:
+- Is a branch of the external carotid artery. | Basilar artery.
++ Is a terminal branch of the basilar artery. | One on each side.
++ Supplies the occipital lobe. | Vision.
+- Supplies the motor area of the face. | Middle cerebral artery.
+E: Its blockage gives a loss of vision.
+H: Where does the vertebrobasilar system end, and which lobe is at the back?
+V: a3162
+
+Q: The venous blood of the brain:
++ Drains into the dural venous sinuses. | Then the sigmoid sinus.
+- Drains into the vertebral arteries. | Arteries bring the blood.
+- Drains into the cerebral ventricles. | They contain CSF.
++ Leaves by the internal jugular veins. | Through the jugular foramen.
+E: Cerebral veins, dural sinuses, internal jugular vein.
+H: Follow the blood from the sinuses to the neck.
+V: a3163
+
+Q: A 70-year-old patient has a sudden weakness of the left leg and foot; the face and the arm are normal. The artery most likely blocked is the:
+- Left middle cerebral artery. | Right face and arm.
+- Right middle cerebral artery. | Left face and arm.
++ Right anterior cerebral artery. | Medial surface, area of the leg.
+- Left anterior cerebral artery. | Right leg.
+E: Leg = anterior cerebral artery, on the opposite side.
+H: The area of the leg is on the medial surface. Then cross to the other side.
+V: a3165
+
+# CH N10a
+Q: The pyramidal tract:
++ Arises from the motor cortex. | Mainly area 4.
+- Arises from the cerebellar cortex. | Cerebral cortex.
+- Is an ascending pathway. | Descending.
++ Decussates in the medulla. | About 90 % of the fibres.
+E: Motor cortex, internal capsule, peduncle, pons, pyramid, decussation.
+H: Where is the first neuron, and where do the fibres change side?
+V: mk29
+
+Q: The corticospinal tract passes through:
++ The internal capsule. | Posterior limb.
+- The superior colliculus. | Visual reflexes.
++ The cerebral peduncles. | In the midbrain.
+- The dentate nucleus. | Cerebellum.
+E: Corona radiata, internal capsule, cerebral peduncle, pons, pyramid.
+H: Go down from the cortex to the medulla by the front.
+V: mk28
+
+Q: A lesion of the upper motor neuron causes:
+- A flaccid paralysis. | Lower motor neuron.
++ Brisk tendon reflexes. | Hyperreflexia.
++ A Babinski sign. | The big toe goes up.
+- Early fasciculations. | Lower motor neuron.
+E: Upper motor neuron: spastic weakness, high tone, brisk reflexes.
+H: The brake from the brain is lost: the reflexes become stronger.
+V: mk29
+
+Q: A lesion of the lower motor neuron causes:
++ A flaccid paralysis. | Low tone.
+- A Babinski sign. | Upper motor neuron.
+- An increase of the muscle tone. | The tone falls.
++ A marked muscle wasting. | Early atrophy.
+E: Nerve or anterior horn: weak, soft and thin muscle.
+H: The muscle receives nothing any more: how does it become?
+V: mk29
+
+Q: The primary motor cortex:
+- Is located in the postcentral gyrus. | Precentral gyrus.
++ Is located in the precentral gyrus. | Area 4.
++ Controls the opposite side of the body. | The fibres cross.
+- Is located in the occipital lobe. | Frontal lobe.
+E: Area 4, in front of the central sulcus.
+H: In front of the central sulcus. And the right cortex moves which hand?
+V: mk22
+
+Q: The corticobulbar tract:
++ Ends on the cranial nerve nuclei. | The motor ones, in the brainstem.
+- Ends in the lumbar spinal cord. | Corticospinal tract.
+- Is an ascending sensory pathway. | Descending and motor.
++ Controls the muscles of the face. | By the facial nucleus.
+E: Motor cortex, genu of the internal capsule, brainstem.
+H: "Bulbar" means the brainstem. Which muscles are commanded from there?
+V: mk29
+
+Q: The lateral corticospinal tract:
+- Transmits pain sensation. | Motor tract.
++ Contains most of the crossed pyramidal fibres. | About 90 %.
+- Remains on the same side from the cortex to the muscle. | It has crossed in the medulla.
++ Descends in the lateral funiculus of the spinal cord. | Its name.
+E: Lateral: crossed, limbs. Anterior: crosses later, neck and trunk.
+H: Its name gives its place. And what happened in the medulla?
+V: mk29
+
+Q: The pyramidal decussation is located in:
+- The pons. | The tract is split in bundles there.
+- The midbrain. | Cerebral peduncles.
++ The medulla oblongata. | Lower part.
+- The internal capsule. | No crossing there.
+E: At the junction of the medulla and the spinal cord.
+H: The pyramids are on the front of this part of the brainstem.
+V: a3109
+
+# CH N10b
+Q: The extrapyramidal system:
++ Controls posture and muscle tone. | Automatic movements.
+- Transmits temperature sensation. | Spinothalamic tract.
++ Includes the basal ganglia. | With brainstem nuclei.
+- Arises from the spinal ganglia. | Sensory neurons.
+E: Involuntary and automatic motor control.
+H: Movements that you do without thinking.
+V: mk29
+
+Q: The rubrospinal tract:
+- Arises from the vestibular nuclei. | Vestibulospinal tract.
++ Arises from the red nucleus. | In the midbrain.
+- Is an ascending sensory pathway. | Descending.
++ Decussates in the midbrain. | One of the two crossed extrapyramidal tracts.
+E: Red nucleus, crossing, spinal cord.
+H: Ruber is a colour in Latin.
+V: mk29
+
+Q: The vestibulospinal tract:
++ Is involved in balance and posture. | Anti-gravity muscles.
+- Transmits pain sensation. | Motor tract.
++ Arises from the vestibular nuclei. | In the brainstem.
+- Arises from the precentral gyrus. | Pyramidal tract.
+E: It stays on the same side.
+H: The vestibule of the ear gives the balance.
+V: mk29
+
+Q: The tectospinal tract:
++ Arises from the superior colliculus. | In the tectum of the midbrain.
+- Arises from the inferior olive. | Olivospinal tract.
+- Descends to the sacral segments. | It stops at the cervical segments.
++ Turns the head toward the light. | Visual reflex.
+E: Superior colliculus = visual reflexes.
+H: The tectum is the roof of the midbrain. Its upper part works with the eyes.
+V: mk29
+
+Q: The reticulospinal tracts:
+- Arise from the thalamus. | Reticular formation.
++ Regulate the muscle tone. | Pontine: more tone. Medullary: less tone.
+- Transmit fine touch. | Descending motor tracts.
++ Arise from the brainstem. | Reticular formation of the pons and medulla.
+E: Two tracts with opposite effects on the tone.
+H: Their name gives their origin.
+V: mk30
+
+Q: Weber's syndrome:
++ Is a lesion of the midbrain. | Cerebral peduncle.
+- Is a lesion of the medulla oblongata. | Avellis syndrome.
++ Gives a paralysis of the oculomotor nerve on the side of the lesion. | With hemiparesis on the other side.
+- Gives a paralysis of the facial nerve on the side of the lesion. | Millard-Gubler, in the pons.
+E: Alternating syndrome: cranial nerve on the same side, limbs on the opposite side.
+H: The nerve that leaves between the peduncles gives the level.
+V: mk24
+
+Q: The hemisection of the spinal cord (Brown-Séquard syndrome) causes:
+- A loss of pain sensation on the side of the lesion. | Opposite side.
++ A loss of pain sensation on the opposite side. | The spinothalamic tract crosses in the cord.
++ A motor weakness on the side of the lesion. | The pyramidal tract has already crossed.
+- A loss of fine touch on the opposite side. | Same side.
+E: Same side: movement, fine touch, vibration. Opposite side: pain and temperature.
+H: Ask for each tract: has it already crossed at this level?
+V: a3174
+
+# CH N11
+Q: The dorsal columns of the spinal cord:
++ Transmit vibration sensation. | And fine touch.
+- Transmit temperature sensation. | Spinothalamic tract.
+- Transmit voluntary motor signals. | Corticospinal tract.
++ Transmit conscious proprioception. | Position of the limbs.
+E: Fasciculus gracilis and fasciculus cuneatus.
+H: The tuning fork on the ankle tests them.
+V: mk30
+
+Q: The spinothalamic tract:
+- Decussates in the medulla oblongata. | In the spinal cord.
++ Decussates in the spinal cord. | Anterior white commissure.
++ Relays in the thalamus. | Ventral posterolateral nucleus.
+- Ends in the cerebellum. | In the parietal cortex.
+E: Dorsal horn, crossing, thalamus, postcentral gyrus.
+H: Its name gives where it starts and where it relays.
+V: mk30
+
+Q: The spinocerebellar tracts:
+- Transmit conscious pain sensation. | Spinothalamic tract.
+- Are descending motor pathways. | Ascending.
++ Transmit unconscious proprioception. | From muscles and joints.
++ End in the cerebellum. | On the same side.
+E: They tell the cerebellum the position of the muscles.
+H: Their name gives where they end. Do you feel what the cerebellum receives?
+V: mk30
+
+Q: The medial lemniscus:
++ Is an ascending sensory pathway. | Fine touch.
+- Is a descending motor pathway. | Corticospinal tract.
++ Relays in the thalamus. | VPL.
+- Transmits hearing. | Lateral lemniscus.
+E: Nuclei gracilis and cuneatus, crossing in the medulla, VPL.
+H: Do not mix it up with the lateral one, which serves the ear.
+V: mk29
+
+Q: The fasciculus gracilis:
+- Transmits the sensation of the upper limb. | Fasciculus cuneatus.
++ Transmits the sensation of the lower limb. | Medial part of the dorsal column.
+- Is located in the anterior funiculus. | Posterior funiculus.
++ Is located in the posterior funiculus. | Medial to the cuneatus.
+E: Gracilis (Goll): lower limb. Cuneatus (Burdach): upper limb.
+H: A graceful dancer uses the legs.
+V: mk30
+
+# CH N12
+Q: The cranial nerves:
++ Are peripheral nerves. | 12 pairs.
+- Are thirty-one pairs. | Spinal nerves.
+- All arise from the spinal cord. | Most of them from the brainstem.
++ Can be sensory, motor or mixed. | Slide 6.
+E: 12 pairs, sensory (I, II, VIII), motor (III, IV, VI, XI, XII) or mixed (V, VII, IX, X).
+H: Twelve pairs. Do all of them do the same job?
+V: mk23
+
+Q: The oculomotor nerve:
+- Innervates the lateral rectus muscle. | Abducens nerve.
++ Emerges from the midbrain. | Interpeduncular fossa.
++ Raises the upper eyelid. | Levator palpebrae superioris.
+- Is a purely sensory nerve. | Motor and parasympathetic.
+E: III: four muscles of the eye, the eyelid and the pupil.
+H: When it is paralysed, the eyelid falls.
+V: a3103
+
+Q: The trigeminal nerve:
++ Has three divisions. | V1, V2, V3.
+- Innervates the muscles of facial expression. | Facial nerve.
++ Gives the sensation of the face. | Mixed nerve, also chewing.
+- Emerges from the medulla oblongata. | From the pons.
+E: Ophthalmic, maxillary and mandibular nerves.
+H: Tri = how many? And which nerve moves the smile?
+V: a3103
+
+Q: The vagus nerve:
+- Is the tenth pair of spinal nerves. | Tenth cranial nerve.
++ Is a mixed nerve. | Sensory, motor and parasympathetic.
++ Innervates the thoracic and abdominal viscera. | It "wanders" down to the abdomen.
+- Controls the movements of the tongue. | Hypoglossal nerve.
+E: X leaves the skull by the jugular foramen.
+H: Its Latin name means that it wanders far from the head.
+V: a3079
+
+Q: The spinal nerves:
++ Are thirty-one pairs. | 8 + 12 + 5 + 5 + 1.
+- Are purely motor nerves. | Mixed.
+- Leave the vertebral canal by the foramen magnum. | Intervertebral foramina.
++ Are formed by an anterior and a posterior root. | Motor and sensory.
+E: Anterior root + posterior root = mixed spinal nerve.
+H: One root brings the orders, the other one brings the sensations.
+V: a3152
+
+Q: The sympathetic nervous system:
+- Slows the heart rate. | Parasympathetic.
++ Increases the heart rate. | Fight or flight.
++ Arises from T1 to L2. | Thoracolumbar spinal cord.
+- Constricts the pupil. | It dilates the pupil.
+E: Lateral horn from T1 to L2.
+H: You meet a lion: what happens to your heart?
+V: mk29
+
+Q: The parasympathetic nervous system:
+- Arises from the thoracic spinal cord. | Sympathetic.
++ Constricts the pupil. | By the oculomotor nerve.
+- Dilates the bronchi. | Sympathetic.
++ Arises from the brainstem and S2 to S4. | III, VII, IX, X and S2 to S4.
+E: Craniosacral system, rest and digestion.
+H: It works at the two ends of the axis, and when you rest.
+V: mk29
+
+Q: The brachial plexus:
++ Is formed by C5 to T1. | Anterior rami.
+- Innervates the diaphragm. | Phrenic nerve, cervical plexus.
++ Gives the ulnar nerve. | And the radial, median, axillary and musculocutaneous nerves.
+- Gives the sciatic nerve. | Sacral plexus.
+E: Upper limb: radial, axillary, ulnar, median and musculocutaneous nerves.
+H: Brachium means arm.
+V: a3139
+
+Q: The facial nerve is responsible for:
++ The facial expression. | Motor part.
+- The sensation of the cornea. | Ophthalmic nerve.
+- The movements of the tongue. | Hypoglossal nerve.
++ The taste of the tongue tip. | Anterior two thirds, chorda tympani.
+E: VII is a mixed nerve: expression, taste, saliva and tears.
+H: It moves the smile, and a small branch of it goes to the tongue.
+V: a3073

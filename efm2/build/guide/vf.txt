@@ -1,0 +1,15 @@
+@part vf
+@types mech cause sign care val def
+mech: vfem01 vfem02 vfmid01 vfmid02 vfmt04 vfmt08 vfem26 vfmt02 vfmt03 vfmt05 vfmt09 vfem27 vfmt11 vfmt13 vfmt14 vfem12 vfem13 mv02 mv08 mv09 mv15 mv16 mv18 mv19
+cause: vfem04 vfmid04 vfmt07 vfmt03 vfmt12 vfem17 vfem18 vfem07 vfem08 vfmid07 vfmid08 vfmid10 mv01 mv02 mv11
+sign: vfem01 vfmid03 vfmid05 vfmt06 vfmt15 vfmt10 vfem14 vfem15 vfem09 vfem10 vfmid09 vfmid11 mv04 mv06 mv07 mv12
+care: vfem03 vfem05 vfmid06 vfmt01 vfem11 vfem16 vfmid12 mv03 mv05 mv08 mv13 mv14 mv17
+val: vfmid03 vfmt15 vfem11 vfem06
+def: mv10
+@part fa
+@types act acr sign val def
+act: fa36 fa37 fa39 fa42 fa43 fa44 fa04 fa05 fa06 fa07 fa11 fa12 fa13 fa14 fa15 fa17 fa18 fa19 fa21 fa22 fa23 fa28 fa29 mv25
+acr: fa34 fa35 fa45 fa03 fa31 fa32 mv20 mv21
+sign: fa38 fa08 fa09 fa10 fa30 mv22
+val: fa40 fa41 fa19 fa20 fa24 fa25 fa26 fa27 mv22
+def: fa33 fa00 fa01 fa02 fa16

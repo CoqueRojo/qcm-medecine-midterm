@@ -42,7 +42,9 @@ ok(run(all(1)).mark >= 18.5 && run(all(0)).mark <= 1.5, `everything right ${run(
 ok(run(all(0, { a: 3, p: 1, l: 1 })).mark < 5, 'questions missed first, then redone until right, do not lift the mark much (' + run(all(0, { a: 3, p: 1, l: 1 })).mark + ')');
 const ex = (fx, p, d) => ({ mod: 'anat3', t: now - d * DAY, n: 50, p, fx });
 ok(run({}, [ex('1', 30, 0)]).mark === run({}, [ex('1', 30, 0), ex('1', 50, -.01)]).mark, 'a fixed exam taken again does not count');
-ok(run({}, [ex('p-mx', 45, 0)]).parts[2].p > .8 && run({}, [ex('p-mx', 45, 0)]).parts[0].p < .6, 'a training on one part tells about this part');
+ok(run({}, [ex('p-eye', 45, 0)]).parts[3].p > .8 && run({}, [ex('p-eye', 45, 0)]).parts.slice(0, 3).every(x => x.p < .6), 'a training on one part tells about this part');
+const cut = [Object.assign(ex('1', 40, 0), { pt: [['neuro', 17, 8, 17, 8], ['ent', 16, 8, 16, 8], ['mx', 17, 16, 17, 16]] })], both = l => run({}, l).parts.slice(2).every(x => x.p > .8);
+ok(both(cut) && both([ex('p-mx', 45, 0)]), 'a paper taken before the maxillofacial part was cut in two still counts, for the face and for the eye');
 ok(run(all(1), [ex('new', 20, 0)]).mark < run(all(1)).mark - 4, 'a recent training leads over the QCM');
 ok(P.need(12, 10) === 9.5 && P.need(20, 10) === 7.5 && Math.abs(P.total(15, 10) - 11) < 1e-9, 'CC 20 %, final 80 %');
 if (MODS.some(m => !F.CFG[m].every(p => p.id in P.REP))) ok(false, 'a part without its share of repeated questions');
@@ -89,10 +91,10 @@ async function site(b, dev, theme) {
   await go('#/final/sem1'); const m0 = await p.textContent('.mkln b');
   await p.click('[data-fx="new"]'); await p.waitForTimeout(300); await p.click('#evgo'); await p.waitForTimeout(300);
   const nw = await p.evaluate(() => { const q = JSON.parse(localStorage.getItem('efm2-v1')).q; return JSON.parse(localStorage.getItem('efm2-sess')).ids.filter(i => !q[i]).length; });
-  for (let i = 0; i < 50; i++) {
-    if (i < 12) { const c = await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('efm2-sess')), id = s.ids[s.i]; return EFM2._t.q(id).a.map(o => s.perm[id].indexOf(o)); }); for (const d of c) await p.click(`.opt[data-o="${d}"]`); await p.click('[data-val]'); } else await p.click('[data-skip]');
-    await p.waitForTimeout(25);
+  for (let i = 0; i < 12; i++) {
+    const c = await p.evaluate(k => { const s = JSON.parse(localStorage.getItem('efm2-sess')), id = s.ids[k]; return EFM2._t.q(id).a.map(o => s.perm[id].indexOf(o)); }, i); for (const d of c) await p.click(`#evq${i} .opt[data-o="${d}"]`);
   }
+  await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]');
   await p.waitForTimeout(500);
   const e = await p.evaluate(() => JSON.parse(localStorage.getItem('efm2-v1')).ex.slice(-1)[0]), S = k => e.pt.reduce((t, x) => t + x[k], 0);
   ok(e.pt.length === 4 && S(1) === 50 && S(2) === e.p && e.p === 12 && S(3) === nw, `${tag} the training is kept part by part (${JSON.stringify(e.pt)}, ${nw} new)`);

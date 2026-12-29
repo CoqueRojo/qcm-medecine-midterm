@@ -1,0 +1,1023 @@
+// Variants of the real questions of clinical biochemistry (28 Dec 2026). V: = the real question that is copied
+// (final of June 2023, midterms, "Biochem MCQs" of the professor): a short stem that ends with a colon, 4 short options,
+// 2 right most often, often one true fact turned round (other hormone, other organ, increase for decrease).
+STYLE Pr N. Kamal
+
+# CH C1
+Q: During blood sample transport to the laboratory, the following situations should be avoided:
++ Tubes held in a lying position | Keep them upright.
++ Exposure of the tubes to daylight | Protect them from light.
+- Tubes held in an upright position | This is the good position.
+- Arrival at the laboratory within two hours | This is the good delay.
+E: Upright, within two hours, in the dark and cool: the rest is a mistake.
+H: The question asks for the mistakes, not for the good practice.
+V: bc00
+
+Q: The sample waits too long before the analysis. The assay results may show:
++ A falsely low glucose | The cells go on using it.
++ A falsely high potassium | It leaves the cells.
+- A falsely high glucose | The opposite: it is consumed.
+- Falsely low transaminases | They leave the cells, so they rise.
+E: In the tube the blood cells still live: they eat glucose and let their content out.
+H: The blood cells in the tube are still alive. What do they consume, and what do they let out?
+V: bc02
+
+Q: The concentration of the following parameter physiologically increases during pregnancy:
++ Alkaline phosphatase | It rises in pregnancy.
+- Serum iron and ferritin | They fall.
+- Total proteins | They fall, by haemodilution.
+- Serum albumin | It falls, by haemodilution.
+E: ALP goes up. Iron, ferritin and proteins go down.
+H: Only one goes up. Think of the water added to the blood and of the iron given to the baby.
+V: bk04
+
+Q: The following practices limit haemolysis during blood collection:
++ Use of a vacuum collection system | It protects the red cells.
++ A tourniquet placed 10 cm from the site | The course says 7 to 10 cm.
+- Blood sampling from a very small vein | It breaks the red cells.
+- Use of a syringe instead of a vacuum system | It pulls too hard on the blood.
+E: Good vein, vacuum system, tourniquet far from the site and not too tight.
+H: Which gestures are gentle for the red cells?
+V: bn04
+
+Q: Which of the following parameters varies most with the time of day the sample is taken?
++ Cortisol | It doubles between the night and the morning.
+- Creatinine | It depends on the muscle mass.
+- Bilirubin | It is sensitive to light.
+- Creatine kinase | It rises with muscular exercise.
+E: Cortisol follows the clock: the hour of the sample must be written.
+H: One of them follows a daily rhythm. It is a hormone.
+V: bc03
+
+Q: Good blood collection practices include:
++ Release the tourniquet in one minute | A longer time damages the sample.
++ Mix the filled tube gently | Several slow turns, soon after the sample.
+- Shake the filled tube hard | This breaks the red cells.
+- Leave the citrate tube only half full | The fill line must be respected.
+E: Short tourniquet, right volume, gentle mixing.
+H: Think of time, volume and gentleness.
+V: bp05
+
+Q: Pre-analytical phase:
++ Involves several stakeholders | Five: prescription, patient, equipment, procedure, sample.
++ Can be a risk for the patient | A false result can harm the patient.
+- Starts after the analysis stage | It is everything before the analysis.
+- Is responsible for 10% of errors | It causes 68% of them.
+E: All the steps before the analysis: complex, 5 stakeholders, 68% of the errors.
+H: "Pre" gives its place in time. Then ask how many people touch the sample before the machine does.
+V: bc07
+
+Q: Hemolysis of the blood sample taken from the patient leads to:
++ An error in the potassium result | Potassium leaves the broken red cells.
++ The need for a new blood sample | The same tube cannot be used again.
+- A second analysis of the same tube | The tube is spoiled: another one is needed.
+- A faster diagnosis for the patient | Care is delayed.
+E: A haemolysed tube gives a false potassium, a new sample and a delay in care.
+H: The red cells are broken for good. What came out of them, and can the tube be saved?
+V: bk02
+
+# CH C2
+Q: A low free T4 with a high TSH points towards:
++ Hypothyroidism of peripheral origin | The gland is sick, the pituitary pushes.
+- Hypothyroidism of central origin | TSH would not be high.
+- Hyperthyroidism of peripheral origin | Free T4 would be high.
+- Hyperthyroidism of central origin | Free T4 would be high.
+E: Free T4 tells hypo or hyper, TSH tells where the problem is.
+H: Read free T4 first: too much or not enough? Then ask if the pituitary does its job.
+V: bc11
+
+Q: The following molecules stay in the thyroid gland and are not secreted in the blood:
++ MIT | A step of the synthesis.
++ DIT | A step of the synthesis.
+- T3 Triiodothyronine | It is secreted.
+- T4 Tetraiodothyronine (thyroxine) | It is the main one secreted.
+E: MIT and DIT are used in the gland to make T3 and T4.
+H: Two are building blocks, two are finished products.
+V: bc20
+
+Q: Hypothalamic hormone that stimulates TSH secretion:
++ Thyrotropin-releasing hormone TRH | It comes from the hypothalamus.
+- Thyroid stimulating hormone TSH | It comes from the pituitary.
+- Adrenocorticotropic hormone ACTH | Pituitary hormone for the adrenal cortex.
+- Gonadotropin-releasing hormone GnRH | Hypothalamic, but for FSH and LH.
+E: Hypothalamus TRH, then pituitary TSH, then thyroid T4 and T3.
+H: Two options come from the hypothalamus. Which one is for the thyroid?
+V: bc17
+
+Q: Regarding triiodothyronine (T3):
++ It is mostly produced from T4 in peripheral tissues | By a deiodinase.
++ It is more active than T4 in target tissues | About ten times more.
+- It is the main hormone secreted by the thyroid | This is T4.
+- It is converted to T4 in peripheral cells | The opposite happens.
+E: The gland secretes mostly T4, and the tissues turn it into T3, the strong form.
+H: One is the big stock in the blood, the other is the strong form in the tissues.
+V: bp07
+
+Q: The enzyme thyroid peroxidase (TPO):
++ Oxidises iodides in the thyreocyte | First step after their entry.
++ Iodinates thyroglobulin | It makes MIT and DIT.
++ Couples MIT and DIT molecules | It makes T3 and T4.
+- Converts T4 into T3 in peripheral tissues | This is a deiodinase.
+E: TPO does the three steps in the gland. Outside the gland it is the deiodinase.
+H: This enzyme works in one organ only.
+V: bk05
+
+Q: The signs of hyperthyroidism include:
++ Tachycardia | The heart is faster.
++ Weight loss | The metabolism is too fast, and the appetite is kept.
+- Constipation | A sign of hypothyroidism.
+- Cold feeling | A sign of hypothyroidism.
+E: Everything is too fast and too hot in hyperthyroidism.
+H: Imagine a motor that runs too fast.
+V: bp08
+
+Q: Free T4 is high and TSH is low. The antibodies to look for first are:
++ Anti-TSH receptor antibodies | They are found in Graves' disease.
+- Anti-thyroperoxidase antibodies | They point to Hashimoto's thyroiditis.
+- Anti-thyroglobulin antibodies | They do not explain the hyperthyroidism.
+- Anti-insulin antibodies | No link with the thyroid.
+E: Peripheral hyperthyroidism: think of Graves' disease, whose antibodies push the TSH receptor.
+H: In Graves' disease the antibody does the work of TSH. Where must it bind?
+V: bn10
+
+Q: The enzyme that converts T4 into T3 in peripheral tissues is:
++ Deiodinase | It removes one iodine.
+- Thyroid peroxidase | It works in the gland.
+- 21-hydroxylase | An enzyme of the steroid hormones.
+- PNMT | It makes adrenaline.
+E: From T4 to T3, one iodine must leave.
+H: T4 has four iodines and T3 has three. What must the enzyme do?
+V: bp07
+
+Q: T4 compared to T3:
++ T4 is the main hormone secreted by the thyroid gland | 90% of the secretion.
++ T4 is less active than T3 | T3 is 10 times more active.
+- T4 is most produced in peripheral tissues | That is T3, made from T4.
+- T4 is the only hormone present in the blood | T3 and reverse T3 are there too.
+E: The gland gives mostly T4; the tissues turn it into T3, 10 times more active.
+H: One is the big stock, the other is the strong form. Which one leaves the gland in quantity?
+V: bc19
+
+# CH C3
+Q: The following molecules are precursors of catecholamines:
++ Phenylalanine | The first precursor.
++ Tyrosine | Made from phenylalanine.
+- Cholesterol | The precursor of steroid hormones.
+- Pregnenolone | A step of the steroid hormones.
+E: Phenylalanine, tyrosine, dopa, dopamine, noradrenaline, adrenaline.
+H: The adrenal medulla and the adrenal cortex do not start from the same molecule.
+V: bc21
+
+Q: The following factors stimulate catecholamine secretion:
++ Hypoglycemia | They raise the glucose.
++ Hypothermia | They produce heat.
+- Hyperglycemia | It is the opposite stimulus.
+- High blood pressure | Hypotension is the stimulus.
+E: The stimuli are the lacks: glucose, pressure, oxygen, heat. Pain and stress too.
+H: These hormones raise glucose, heat and pressure. When does the body need them?
+V: bp19
+
+Q: The first test for the biological diagnosis of pheochromocytoma is the measurement of:
++ Plasma metanephrines | First test in the adult.
+- Urine dopamine | Used for neuroblastoma.
+- Plasma cortisol | A hormone of the adrenal cortex.
+- Plasma aldosterone | A hormone of the adrenal cortex.
+E: Pheochromocytoma: plasma metanephrines. Neuroblastoma: urine dopamine and VMA.
+H: Which molecule is a degradation product of adrenaline?
+V: bp20
+
+Q: Stimulation of beta1 catecholamine receptors results in:
++ An increased heart rate | Effect on the heart.
++ An increased strength of the heart | Effect on the heart.
++ Lipolysis in the adipose tissue | Effect on fat.
+- Relaxation of the bronchial muscle | This is beta2.
+E: Beta1 is the heart and fat. Beta2 relaxes the smooth muscles.
+H: Beta1: you have one heart. Beta2: you have two lungs.
+V: bk10
+
+Q: Pheochromocytoma:
++ Is most often a benign tumor | Unlike neuroblastoma.
++ May cause high blood pressure | By the catecholamines it secretes.
+- Its incidence predominates in children | This is neuroblastoma.
+- Is a tumor of the adrenal cortex | It comes from the medulla.
+E: Adult, benign, hypertension. Neuroblastoma is the malignant tumor of the child.
+H: Compare it with neuroblastoma: age, gravity, place.
+V: bc23
+
+Q: Neuroblastoma does not produce adrenaline because the following enzyme is missing:
++ PNMT | It turns noradrenaline into adrenaline.
+- 21-hydroxylase | An enzyme of the steroid hormones.
+- Thyroid peroxidase | An enzyme of the thyroid.
+- Deiodinase | It turns T4 into T3.
+E: Without PNMT the chain stops before adrenaline: dopamine and VMA are found in urine.
+H: Look for the enzyme of the last step, from noradrenaline to adrenaline.
+V: bk09
+
+Q: The catecholamine most abundantly secreted by the adrenal medulla is:
++ Adrenaline | About 80 percent.
+- Noradrenaline | Most abundant in the nerve endings.
+- Dopamine | Found in neuroblastoma.
+- Cortisol | Not a catecholamine.
+E: Medulla: adrenaline first. Nerve endings: noradrenaline first.
+H: Do not mix up the gland and the nerve endings.
+V: bn17
+
+Q: Stimulation of alpha1 catecholamine receptors results in:
++ Vasoconstriction | Skin, kidneys and viscera.
+- Bronchodilation | This is beta2.
+- An increased heart rate | This is beta1.
+- Relaxation of the uterus | This is beta2.
+E: Alpha1 closes the vessels and the sphincters. Beta2 relaxes.
+H: Alpha1 contracts. Which option is a contraction?
+V: bk10
+
+Q: Concerning catecholamines:
++ They are secreted in response to pain and stress | Through the sympathetic nerves.
++ They are also produced by nerve cells | Not only by the adrenal medulla.
+- Their precursor is cholesterol | It is phenylalanine. Cholesterol gives the steroids.
+- They are secreted by the adrenal cortex | By the medulla.
+E: Precursor phenylalanine; adrenal medulla and nerve cells; stress, pain, exercise.
+H: The adrenal gland has two layers with two families of hormones. Do not mix their precursors.
+V: bc22
+
+Q: Stimuli for catecholamine secretion:
++ Hypoxia | Through the chemoreceptors.
++ Muscular exercise | With emotion, pain and stress.
+- Hyperglycemia | It is hypoglycemia.
+- Hypertension | It is low blood pressure, through the baroreceptors.
+E: Hypotension, hypoxia, hypercapnia, hypoglycemia, hypothermia, pain, stress, exercise.
+H: These hormones bring pressure and sugar up. When would the body call them?
+V: bc26
+
+Q: Among the metabolic actions of catecholamines:
++ Lipolysis | Fat is released to make energy.
++ Thermogenesis | The metabolism goes up.
+- Muscle glycogenesis | The opposite: glycogenolysis.
+- Stimulation of insulin secretion | It is inhibited.
+E: Fuel out, insulin off, heat on: glycogenolysis, lipolysis, thermogenesis, hyperkalemia.
+H: Fight or flight: does the body store its fuel or spend it?
+V: bk11
+
+# CH C4
+Q: The insulin molecule includes:
++ Two peptide chains, A and B | 21 and 30 amino acids.
++ Three disulfide bridges | Two between the chains, one inside A.
+- The C-peptide | It is cut out before the secretion.
+- A single peptide chain | This is proinsulin.
+E: Insulin is A plus B with three bridges. The C-peptide has left.
+H: What is left once proinsulin has been cut?
+V: bp21
+
+Q: In the liver, insulin inhibits:
++ Gluconeogenesis | No new glucose is made.
++ Glycogenolysis | The glycogen is kept.
+- Glycogenesis | It is stimulated: storage.
+- Glycolysis | It is stimulated: glucose is used.
+E: Insulin stops everything that gives glucose to the blood.
+H: Which processes would raise the blood glucose?
+V: bk19
+
+Q: Regarding carbohydrate metabolism, insulin:
++ Activates glycogenesis | Storage of glucose.
++ Activates glycolysis | Use of glucose.
++ Inhibits gluconeogenesis | No new glucose.
+- Activates glycogenolysis | It inhibits it.
+E: Store it, use it, and do not make more.
+H: This hormone must lower glucose. Test each option with this idea.
+V: bc30
+
+Q: C-peptide:
++ Is released when proinsulin is cut | By a proteinase, in the beta cell.
++ Is secreted in equal amounts with insulin | One for one.
+- Is a part of the final insulin molecule | Only A and B are.
+- Is secreted by the alpha cells of the pancreas | They secrete glucagon.
+E: One proinsulin gives one insulin and one C-peptide, secreted together.
+H: Follow proinsulin from the cut to the blood.
+V: bm19
+
+Q: The entry of glucose into the beta-pancreatic cell causes:
++ Closing of the potassium channels | ATP closes them.
++ Entry of calcium into the cell | It follows the depolarisation.
+- Opening of the potassium channels | ATP closes them.
+- Inhibition of the exocytosis of granules | Calcium starts it.
+E: Glucose, ATP, potassium channels closed, depolarisation, calcium enters, exocytosis.
+H: Put the steps in order, from glucose to the granules. One ion stays in, another one enters.
+V: bc32
+
+Q: The following hormone is secreted by the alpha cells of the pancreas:
++ Glucagon | Alpha cells.
+- Insulin | Beta cells.
+- C-peptide | Beta cells, with insulin.
+- Cortisol | Adrenal cortex.
+E: Alpha cells: glucagon. Beta cells: insulin and C-peptide.
+H: Two of the options leave the same cell together, so they cannot be the answer.
+V: bm17
+
+Q: Insulin is secreted by:
++ The beta cells of the islets of Langerhans | In the pancreas.
+- The alpha cells of the islets of Langerhans | They secrete glucagon.
+- The parafollicular cells of the thyroid gland | They secrete calcitonin.
+- The fascicular zone of the adrenal cortex | It secretes cortisol.
+E: Beta cells: insulin with C-peptide.
+H: The classic trap of this chapter is one Greek letter.
+V: bc29
+
+Q: The metabolic process stimulated by insulin is:
++ Lipogenesis | It stores the energy as fat.
+- Lipolysis | It is inhibited.
+- Gluconeogenesis | It is inhibited.
+- Glycogenolysis | It is inhibited.
+E: Insulin builds the stores and stops their use.
+H: Which process makes a store? The others use one.
+V: bn23
+
+Q: A proteinase cuts proinsulin in the beta cell to release:
++ The C-peptide | It is then secreted with insulin.
+- The A chain alone | It stays in insulin.
+- The B chain alone | It stays in insulin.
+- Glucagon | It comes from the alpha cells.
+E: Proinsulin gives insulin (A and B chains) and the C-peptide.
+H: What is not found in the final insulin molecule?
+V: bm19
+
+Q: The hormone that lowers the blood glucose is:
++ Insulin | The only one in the body.
+- Glucagon | It raises glucose.
+- Cortisol | It raises glucose.
+- Adrenaline | It raises glucose.
+E: Many hormones raise glucose, only one lowers it.
+H: The professor often writes "the only one in the body".
+V: bc29
+
+Q: The peripheral effects of insulin are:
++ Inhibits the outflow of liver glucose | The liver keeps its glucose.
++ Activates the storage of energy molecules | It is the storage hormone.
+- Activates gluconeogenesis | It is inhibited.
+- Activates the breakdown of triglycerides | Lipolysis is inhibited.
+E: Insulin stores: no glucose out of the liver, no gluconeogenesis, no lipolysis.
+H: After a meal, does the body fill its stores or empty them?
+V: bc31
+
+Q: C peptide:
++ Is released at the same time as insulin | In equal amounts.
++ Comes from proinsulin | A proteinase cuts it off.
+- Is part of the active insulin molecule | Insulin is only the chains A and B.
+- Is secreted by the alpha cells | By the beta cells, with insulin.
+E: Proinsulin is cut into insulin and C peptide, which leave the beta cell together.
+H: C stands for "connecting". What did it connect, and when is it cut?
+V: bc35
+
+Q: Insulin:
++ Is produced by the pancreatic beta cells | In the islets of Langerhans. The alpha cells make glucagon.
++ Has a long term effect on growth | Besides its effect on the energy substrates.
+- Is one of the hyperglycemic hormones | It is the only hypoglycemic one.
+- Is not a hormone essential for life | Without it, death comes within a few months.
+E: Beta cells, the only hypoglycemic hormone, vital, with a long term effect on growth.
+H: Think of a type 1 diabetic without treatment, and of a child who grows.
+V: bc37
+
+Q: Released insulin binds to its own receptor on the beta cell. This binding:
++ Activates the insulin gene transcription | So that new insulin is made.
++ Rapidly restores the insulin reserves | The granules are filled again.
+- Is an endocrine action on the muscle | It is autocrine: the cell acts on itself.
+- Inhibits the synthesis of insulin | It is stimulated.
+E: Autocrine effect: insulin, its own receptor, its own gene, reserves refilled.
+H: The cell has just emptied its granules and talks to itself. What does it need now?
+V: bk18
+
+# CH C5a
+Q: Aldosterone is secreted by:
++ Glomerular zone | The outer layer.
+- Fascicular zone | It makes cortisol.
+- Reticular zone | It makes androgens.
+- Adrenal medulla | It makes catecholamines.
+E: G, F, R from the outside: salt, sugar, sex.
+H: Use the G-F-R rule: salt, sugar, sex.
+V: bc45
+
+Q: All steroid hormones are synthesized from:
++ Cholesterol | Taken from the blood.
+- Triglycerides | The classic trap.
+- Tyrosine | For thyroid hormones and catecholamines.
+- Thyroglobulin | For thyroid hormones.
+E: Cholesterol, then pregnenolone, then each hormone.
+H: The word "steroid" is close to its name.
+V: bk14
+
+Q: The following hormones are steroid hormones:
++ Aldosterone | Made by the adrenal cortex.
++ Progesterone | Made by the ovary.
+- Thyroxine | It comes from tyrosine.
+- Adrenaline | It comes from phenylalanine.
+E: Steroids come from cholesterol: adrenal cortex, ovary, testis, placenta.
+H: Remove the hormones made from an amino acid.
+V: bc43
+
+Q: In 21-hydroxylase deficiency, the blood level of the following hormones decreases:
++ Cortisol | Its synthesis is blocked.
++ Aldosterone | Its synthesis is blocked.
+- ACTH | It rises: no more feedback.
+- 17-hydroxy-progesterone | It piles up before the block.
+E: Low after the block (cortisol, aldosterone), high before it, and ACTH pushes.
+H: What is after the blocked step goes down, what is before it goes up.
+V: bp14
+
+Q: The hypothalamus secretes the following hormones:
++ Thyrotropin-releasing hormone (TRH) | It acts on TSH.
++ Gonadotropin-releasing hormone (GnRH) | It acts on FSH and LH.
+- Adrenocorticotropic hormone (ACTH) | Secreted by the pituitary.
+- Follicle-stimulating hormone (FSH) | Secreted by the pituitary.
+E: The "releasing" hormones come from the hypothalamus, the "stimulating" ones from the pituitary.
+H: Read the names: "releasing" or "stimulating"?
+V: bp13
+
+Q: Regarding cortisol:
++ It is secreted by the fascicular zone | Middle layer of the cortex.
++ Its secretion is stimulated by ACTH | Pituitary hormone.
+- It is a mineralocorticoid | It is a glucocorticoid.
+- It is secreted by the adrenal medulla | By the cortex.
+E: Glucocorticoid, middle layer, driven by ACTH.
+H: Which layer makes sugar, and who gives the order?
+V: bn13
+
+Q: The following types of hormones derive from cholesterol:
++ Mineralocorticoids | Like aldosterone.
++ Estrogens | Made from androgens, themselves from cholesterol.
+- Catecholamines | From phenylalanine.
+- Thyroid hormones | From tyrosine and iodine, on thyroglobulin.
+E: Steroids come from cholesterol: glucocorticoids, mineralocorticoids, androgens, estrogens, progesterone.
+H: Look for the steroid families. The others are built from an amino acid.
+V: bk13
+
+# CH C5b
+Q: Most abundant estrogen after menopause:
++ Estrone (E1) | Made by the fat cells.
+- Estradiol (E2) | Before menopause.
+- Estriol (E3) | During pregnancy.
+- Progesterone | Not an estrogen.
+E: E1 menopause, E2 active woman, E3 pregnancy.
+H: The ovary stops. Which form do the fat cells make?
+V: bc48
+
+Q: Estrogen synthesized only during pregnancy:
++ Estriol (E3) | By the feto-placental unit.
+- Estrone (E1) | After menopause.
+- Estradiol (E2) | In genitally active women.
+- Testosterone | An androgen.
+E: The baby and the placenta make estriol together.
+H: One estrogen needs the baby to be made.
+V: bc48
+
+Q: In women of childbearing age (with menstrual cycles):
++ Estrogen exerts negative feedback on FSH | And on GnRH.
++ Progesterone exerts negative feedback on LH | And on GnRH.
+- Progesterone levels increase during the first half of the cycle | During the second half.
+- The FSH surge is responsible for ovulation | It is the LH surge.
+E: Estrogen brakes FSH, progesterone brakes LH, and the LH surge gives ovulation.
+H: Each ovarian hormone brakes one pituitary hormone. Pair them.
+V: bp15
+
+Q: Regarding the synthesis of hormones by the ovary:
++ The theca cells synthesize androgens | They give them to the granulosa.
++ The granulosa cells synthesize estradiol | From these androgens.
+- The theca cells synthesize estradiol | They make androgens.
+- The corpus luteum synthesizes estriol | It makes progesterone.
+E: Theca: androgens. Granulosa: estradiol. Corpus luteum: progesterone.
+H: Estrogens are made from androgens, so two types of cells work together.
+V: bn14
+
+Q: The pituitary hormones that act on the ovary are:
++ FSH (follicle-stimulating hormone) | It acts on the follicle.
++ LH (luteinizing hormone) | Its surge gives ovulation.
+- TSH (thyroid-stimulating hormone) | It acts on the thyroid.
+- ACTH (adrenocorticotropic hormone) | It acts on the adrenal cortex.
+E: GnRH, then FSH and LH, then the ovary.
+H: All four come from the pituitary. Read the target in each name.
+V: bn15
+
+Q: The actions of estrogens are:
++ Protection of bone | They stimulate osteoblasts.
++ Stimulation of prolactin secretion | A classic action.
++ Water retention by the kidneys | It explains some oedema.
+- Inhibition of osteoblast activity | They stimulate it.
+E: Bone, prolactin and water retention.
+H: Think of the bones of a woman after menopause.
+V: bc49
+
+Q: During the first trimester of pregnancy:
++ The corpus luteum secretes the female hormones | It is still the ovary.
++ hCG stimulates the corpus luteum | It comes from the embryo.
+- The placenta is the main source of estrogen | Only later.
+- The production of progesterone stops | The corpus luteum makes it.
+E: At first the ovary works, pushed by hCG. The placenta takes over later.
+H: The placenta is still small. Who does its job?
+V: bc39
+
+# CH C7
+Q: Hepatocellular insufficiency is characterized by:
++ A decrease in albumin | The liver makes less protein.
++ A decrease in clotting factors | The liver makes them.
++ An increase in ammonium | It is no longer turned into urea.
+- An increase in the synthesis of urea | The urea cycle is weak.
+E: The liver no longer makes proteins and no longer cleans the ammonium.
+H: The liver no longer works. What does it stop making, and what does it stop cleaning?
+V: bn33
+
+Q: The following protein is not synthesized by the liver:
++ Immunoglobulins | Not made by the liver cells.
+- Albumin | Made by the liver.
+- Transferrin | Made by the liver.
+- Clotting factors | Made by the liver.
+E: The liver makes most plasma proteins, but not the antibodies.
+H: One of them belongs to the immune system.
+V: bk25
+
+Q: An isolated increase in gamma-glutamyl transferase (GGT) suggests:
++ Alcohol consumption | GGT rises alone.
+- A growth period | ALP rises.
+- A bone fracture in consolidation | ALP rises.
+- A pregnancy | ALP rises.
+E: GGT alone: think of alcohol. ALP alone: think of bone, growth, pregnancy.
+H: Three options raise another enzyme, the same one each time.
+V: bp32
+
+Q: Regarding aspartate aminotransferase (AST):
++ It is also found in the heart and muscles | So it is less specific.
++ It is an intracellular enzyme | It leaks when the cell is destroyed.
+- It is more specific to the liver than ALT | ALT is more specific.
+- Its blood concentration falls in acute hepatitis | It rises a lot.
+E: AST is in the liver, the heart and the muscles. ALT is mostly in the liver.
+H: ALT, L for liver. And AST?
+V: bn30
+
+Q: The urea cycle takes place in:
++ The liver | It turns ammonium into urea.
+- The kidney | It only eliminates urea.
+- The pancreas | No role here.
+- The muscles | They make creatinine.
+E: The liver makes urea, the kidney eliminates it.
+H: The organ that makes urea is not the organ that eliminates it.
+V: bk24
+
+Q: Regarding bile:
++ It is secreted by the liver | One of the liver functions.
++ Its pH is alkaline | It neutralises the gastric chyme.
+- It promotes the absorption of carbohydrates | Of lipids.
+- It forms micelles with proteins | With lipids.
+E: Alkaline, with bile acids and pigment, for the lipids.
+H: It must neutralise an acid and help one type of food only.
+V: bp29
+
+Q: Ammonium (NH4+) in the blood:
++ Comes from protein catabolism | In most cells of the body.
++ Is toxic for the brain | So the liver must remove it.
+- Is eliminated mainly by the muscles | Only by the liver, as urea.
+- Decreases in hepatocellular insufficiency | It increases: the liver no longer clears it.
+E: Made by most cells from proteins, toxic for the brain, turned into urea by the liver only.
+H: The N is nitrogen. Which food molecules contain it, and which organ gets rid of it?
+V: bc54
+
+Q: Alanine aminotransferase (ALT):
++ Rises more in acute hepatitis than in chronic hepatitis | More cells die at once.
++ May increase when taking medication | Drugs can damage liver cells.
+- Is less liver-specific than aspartate aminotransferase (AST) | It is the more specific one.
+- Its blood concentration does not depend on cell lysis | It follows the number of dead cells.
+E: ALT is the more liver-specific transaminase, and its level follows the cytolysis.
+H: It leaks from broken liver cells. When are the most cells broken at once?
+V: bc56
+
+Q: Among liver functions:
++ Detoxification of drugs and alcohol | The purification of toxic molecules.
++ Synthesis of clotting factors | With albumin and transferrin.
+- Synthesis of glucagon | By the alpha cells of the pancreas.
+- Synthesis of immunoglobulins | By the plasma cells.
+E: Metabolism, synthesis, detoxification, bile.
+H: Two of these molecules are made by the pancreas and by immune cells.
+V: bc57
+
+Q: Among the compounds of bile, there are:
++ Bilirubin | The pigment of bile.
++ Phospholipids | With cholesterol.
+- Glucagon | A hormone of the pancreas, in the blood.
+- Uric acid | It leaves mainly in the urine.
+E: Bile acids, bilirubin, cholesterol, phospholipids, water and electrolytes (bicarbonates).
+H: One gives its color to bile, another is a fat.
+V: bk27
+
+# CH C8
+Q: Regarding creatinine:
++ It is produced by the muscles | So it follows the muscle mass.
++ It is eliminated by the kidneys | So it reflects filtration.
+- It is synthesized from ammonium | This is urea.
+- It is the same in men and women | It is higher in men.
+E: Muscle makes it, the kidney eliminates it.
+H: Do not mix up its origin with the origin of urea.
+V: bn35
+
+Q: The measurement of cystatin C is particularly useful in subjects:
++ With low muscle mass | Creatinine is falsely low in them.
+- With high muscle mass | The classic trap.
+- With a high-protein diet | This changes urea.
+- With gout | This is uric acid.
+E: Little muscle means little creatinine, even if the kidney is sick: cystatin C helps.
+H: In which patients does creatinine give a falsely good result?
+V: bc64
+
+Q: Polyuria is defined as a 24-hour diuresis of more than:
++ 2.5 liters | Limit of polyuria.
+- 0.5 liter | Less than a normal diuresis.
+- 0.75 liter | Lower limit of the normal.
+- 1.5 liters | Normal diuresis.
+E: Normal: 0.75 to 2 liters. Polyuria: above 2.5 liters.
+H: The normal diuresis goes up to 2 liters.
+V: bp39
+
+Q: During chronic renal failure, the blood concentration of the following parameters increases:
++ Potassium | It is no longer excreted.
++ Phosphorus | It is no longer excreted.
++ Uric acid | It is no longer excreted.
+- Calcium | It falls: vitamin D is not activated.
+E: Waste and potassium pile up. Calcium falls.
+H: The kidney no longer eliminates, and it no longer activates vitamin D.
+V: bc65
+
+Q: Proteinuria is considered pathological when its value is more than:
++ 150 mg/24 h | The limit of the course.
+- 15 mg/24 h | Much too low.
+- 50 mg/24 h | Still normal.
+- 100 mg/24 h | Still normal.
+E: Below 150 mg per 24 hours, it is physiological.
+H: A small amount is normal. Look for the limit learnt with the strips.
+V: bp36
+
+Q: The parameters needed to calculate the creatinine clearance are:
++ Creatinine concentration in urine | U in the formula.
++ Creatinine concentration in plasma | P in the formula.
++ The urine flow | V in the formula.
+- Urea concentration in plasma | Not in the formula.
+E: Clearance is U times V, divided by P.
+H: Write the formula: U, V and P.
+V: bn37
+
+Q: Among the nephron functions:
++ Secretion of renin | For the blood pressure.
++ Activation of vitamin D | For the calcium balance.
+- Synthesis of urea | By the liver.
+- Synthesis of albumin | By the liver.
+E: The kidney filters, and it also has hormonal functions: renin, EPO, vitamin D.
+H: Two options are liver functions.
+V: bc62
+
+Q: The blood concentration of urea increases in the case of:
++ A high protein intake | Urea comes from proteins.
++ A low fluid intake | Less water, more urea.
+- A severe liver insufficiency | The liver makes less urea.
+- A low-protein diet | Less urea is made.
+E: More proteins or less water: urea rises.
+H: Urea comes from food proteins, is made by the liver and is diluted by water.
+V: bc63
+
+Q: Uric acid:
++ Is the final product of purine bases | Purines come from nucleic acids.
++ Its blood concentration varies with diet | A purine-free diet is needed before the test.
+- Is the final product of ammonium | This is urea.
+- Its blood concentration falls in renal failure | It rises.
+E: Purines give uric acid. The kidney eliminates it.
+H: Two metabolites, two origins: ammonium or purines?
+V: bk32
+
+Q: Bone osteodystrophy in renal pathology:
++ Is linked to a lack of active vitamin D | The kidney no longer activates it.
++ Comes with secondary hyperparathyroidism | Low calcium makes PTH rise.
+- Is a sign of acute renal failure | Of chronic renal failure.
+- Is caused by an excess of calcium in the blood | Calcium falls, phosphate rises.
+E: Chronic renal failure: no active vitamin D, calcium low, phosphate high, PTH high, sick bone.
+H: Start from the vitamin that the kidney activates, then follow calcium and its gland.
+V: bk29
+
+# CH C10
+Q: The following markers of myocardial infarction are no longer used in routine practice:
++ Myoglobin | Not specific of the heart.
++ LDH | Not specific of the heart.
++ AST | Not specific of the heart.
+- Troponin | The marker used today.
+E: The old markers are not specific of the heart. Troponin has replaced them.
+H: Which marker has replaced all the others?
+V: bk20
+
+Q: The biological parameters released by the destruction of myocardial cells are:
++ Troponins | They leak from the dying cell.
++ Creatine kinase MB (CK-MB) | It leaks too.
+- B-type natriuretic peptide (BNP) | It is secreted.
+- NT-proBNP | It is secreted.
+E: Infarction: leak. Heart failure: secretion.
+H: Separate what leaks from a dying cell and what a living cell secretes.
+V: bp25
+
+Q: Regarding NT-proBNP:
++ It is secreted by the cardiac cells | Like BNP.
++ It has the same diagnostic value as BNP | Both are markers of heart failure.
+- Its concentration falls during heart failure | It rises.
+- Its assay is not affected by renal impairment | It is affected.
+E: Same value as BNP, more practical, but disturbed when the kidney is sick.
+H: Compare it with BNP: origin, value, and the trap of the kidney.
+V: bc76
+
+Q: A value of ultrasensitive C-reactive protein (usCRP) between 1 and 3 mg/L corresponds to a coronary risk that is:
++ Moderate | From 1 to 3 mg/L.
+- Low | Below 1 mg/L.
+- High | From 3 to 10 mg/L.
+- Impossible to assess | Above 10 mg/L.
+E: Below 1 low, 1 to 3 moderate, 3 to 10 high, above 10 think of inflammation.
+H: There are three levels of risk. This one is between the two others.
+V: bc77
+
+Q: When ultrasensitive C-reactive protein (usCRP) is above 10 mg/L, it is recommended to:
++ Repeat the test after two weeks | An acute inflammation is possible.
+- Conclude that there is no coronary risk | The value cannot be read.
+- Conclude that there is an infarction | Troponin is needed.
+- Replace it with the BNP assay | BNP is for heart failure.
+E: Above 10 mg/L the inflammation hides the risk: test again later.
+H: This high value may come from a simple infection. What do you do then?
+V: bp26
+
+Q: The classic test for troponin dosage becomes positive, after chest pain linked to a myocardial infarction:
++ From the fourth hour | Classic test.
+- From the second hour | Hypersensitive test.
+- From the first minutes | Too early for any test.
+- From the tenth day | Troponin T may still be high then.
+E: Two hours with the hypersensitive test, four hours with the classic one.
+H: The hypersensitive test is faster than this one.
+V: bk22
+
+Q: Apart from acute coronary syndrome, the concentration of troponins may increase in the case of:
++ Myocarditis | The heart cells suffer.
++ Pericarditis | The neighbouring heart cells suffer.
++ Chemotherapy | It may damage the heart.
+- Bone fracture | ALP rises, not troponin.
+E: Troponin says that the heart suffers, not why.
+H: In which situations can the heart cells be damaged?
+V: bn25
+
+Q: Natriuretic peptides (BNP and NT-proBNP) have the following effects:
++ Vasodilator | They lower the pressure.
++ Natriuretic | They eliminate sodium.
+- Antidiuretic | They are diuretic.
+- Sodium retention | This is aldosterone.
+E: They empty the heart: diuretic, natriuretic, vasodilator.
+H: The heart has too much volume. What does it ask the vessels and the kidneys?
+V: bp28
+
+Q: B-type natriuretic peptide (BNP) is mainly secreted by:
++ The cardiac cells | When they are stretched.
+- The kidney cells | The classic trap.
+- The liver cells | They make CRP.
+- The adrenal cells | They make aldosterone.
+E: The heart is stretched, so it secretes BNP.
+H: The organ that suffers from the high volume gives the alarm.
+V: bc76
+
+Q: The diagnosis of acute coronary syndrome is based on:
++ Chest pain | Clinical sign.
++ An abnormal ECG | Electrical sign.
++ The troponin assay | Biological sign.
+- The NT-proBNP assay | For heart failure.
+E: Pain, ECG and troponin together.
+H: One clinical element, one electrical element, one biological element.
+V: bc74
+
+Q: The concentration of BNP may be lower than expected in:
++ An obese patient | A normal value may hide heart failure.
+- A patient with heart failure | It rises.
+- A patient with hypervolemia | It rises.
+- A patient with a stretched heart | It rises.
+E: In obesity BNP is lower: a normal value does not exclude heart failure.
+H: Three options stretch the heart. The other one is about body weight.
+V: bn27
+
+Q: To monitor a patient with chronic heart failure, it is recommended to:
++ Always measure the same peptide | BNP or NT-proBNP, not one then the other.
++ Always use the same laboratory | The results can then be compared.
+- Measure BNP and NT-proBNP in turn | The values are not the same.
+- Replace BNP with troponin | It is the marker of infarction.
+E: Same peptide, same laboratory: only then can you compare.
+H: Two results can be compared only if nothing has changed between them.
+V: bc75
+
+Q: C-reactive protein (CRP) is synthesized by:
++ The liver | Like most plasma proteins.
+- The heart | The classic trap.
+- The kidney | It has no role here.
+- The pancreas | It has no role here.
+E: CRP is a marker for the heart, but it comes from the liver.
+H: The organ that makes it is not the organ it gives information on.
+V: bp26
+
+Q: The following cardiac markers belong to the previous generation:
++ Creatine kinase MB (CK-MB) | With CPK, AST, LDH and myoglobin.
++ Myoglobin | Not specific of the heart.
+- Troponins | The new marker of infarction.
+- Natriuretic peptides (BNP and NT-proBNP) | The new markers of heart failure.
+E: Previous: myoglobin, CPK, CK-MB, AST, LDH. New: troponins, natriuretic peptides, usCRP.
+H: The old ones were dropped because other muscles contain them too.
+V: bk20
+
+Q: Concerning natriuretic peptides:
++ They are secreted by stretched cardiac cells | When the volume of blood is too high.
++ They increase in chronic heart failure | They are its markers.
+- NT-proBNP is not disturbed by renal failure | It is disturbed.
+- They are the markers of myocardial infarction | That is troponin.
+E: Stretched heart cells release BNP and NT-proBNP: heart failure, not infarction.
+H: Pressure gauge or fire alarm: which one is this marker?
+V: bc76
+
+# CH C11
+Q: The hormones regulating the phospho-calcic balance are:
++ Parathyroid hormone | It raises calcium.
++ Calcitriol | It raises calcium and phosphorus.
++ Calcitonin | It lowers calcium.
+- Thyroxine and cortisol | They act on bone but are not regulators.
+E: Three regulators: PTH, calcitriol, calcitonin.
+H: Three names speak of the parathyroid or of calcium.
+V: bc82
+
+Q: Calcium is primarily located in one of the following compartments:
+- Plasma | A very small part.
+- Interstitial | A very small part.
+- Intracellular | About 14 percent.
++ Bone | About 85 percent.
+E: Bone is the stock of calcium and of phosphorus.
+H: Where is the big stock of the body?
+V: bn42
+
+Q: Which one of the following hormones decreases the calcium concentration in the blood?
++ Calcitonin | From the parafollicular cells of the thyroid.
+- Parathyroid hormone | It raises calcium.
+- Calcitriol | It raises calcium.
+- 1,25-dihydroxycholecalciferol | It is calcitriol.
+E: Calcitonin alone lowers calcium.
+H: Two of the names are the same hormone.
+V: bn45
+
+Q: The increased secretion of parathyroid hormone leads to:
++ An increase in serum calcium | It is a hypercalcemic hormone.
++ A decrease in serum phosphate | The kidney eliminates it.
+- A decrease in serum calcium | It rises.
+- An increase in serum phosphate | It falls.
+E: PTH: calcium up, phosphate down.
+H: Calcium and phosphate do not move in the same direction with this hormone.
+V: bp45
+
+Q: The diffusible calcium of the blood includes:
++ Ionized calcium | About 45 percent.
++ Calcium complexed with citrate | About 5 percent with the other salts.
+- Calcium bound to albumin | Not diffusible.
+- Calcium bound to globulins | Not diffusible.
+E: Free or bound to small molecules: it passes. Bound to a protein: it stays.
+H: A protein is too big to pass through the filter.
+V: bn41
+
+Q: The last hydroxylation of vitamin D3, which gives calcitriol, occurs in:
++ The kidney | It gives the 1,25 form.
+- The liver | First hydroxylation, 25.
+- The skin | No hydroxylation there.
+- The small intestine | It is a target of calcitriol.
+E: Liver first (25), kidney next (1,25).
+H: Two organs work one after the other. Which one is the second?
+V: bk47
+
+Q: Concerning parathyroid hormone:
++ It is made by the parathyroid cells | The parafollicular cells make calcitonin.
++ It acts on the bone and the kidney | And on the digestive tract.
+- It is a hypocalcaemic hormone | It raises calcium.
+- It increases the blood phosphate | It lowers it.
+E: Parathyroid cells; bone, kidney, intestine; calcium up, phosphate down.
+H: It raises one mineral and lowers the other.
+V: bc79
+
+Q: Concerning calcitriol (1,25-dihydroxycholecalciferol):
++ It is produced in the kidney | After a first step in the liver.
++ It increases the blood phosphorus | And the calcium: both go up.
+- It is the least active metabolite of vitamin D | The most active one.
+- It inhibits the intestinal absorption of calcium | It increases it.
+E: The most active vitamin D, finished in the kidney: calcium and phosphorus both rise.
+H: This is the final form of vitamin D. What does it make the intestine do?
+V: bc80
+
+Q: Among phosphorus roles:
++ Energy storage (ATP) | The P of ATP is phosphate.
++ Regulation of acid-base balance | It is a buffer.
+- Blood clotting | A role of calcium.
+- Neuromuscular excitability | A role of calcium.
+E: Phosphorus: ATP, buffer, phospholipids, nucleic acids. Calcium: clotting, nerves and muscles.
+H: Two of these roles belong to the other mineral of bone.
+V: bc81
+
+# CH C13
+Q: Regarding the ionic composition of plasma:
++ It is rich in sodium compared to the intracellular environment | Sodium is outside.
++ Sodium is its most abundant cation | About 142 mmol/L.
+- It is rich in potassium compared to the intracellular environment | Potassium is inside.
+- Potassium is its most abundant cation | It is the main cation of the cell.
+E: Sodium outside, potassium inside.
+H: Place the two ions: who is inside the cell, who is outside?
+V: bn48
+
+Q: Regarding body water:
++ It represents about 60% of the body weight in a 70 kg adult | 42 liters.
++ Its percentage is lower in women than in men | Lower in the elderly too.
+- Its percentage is lower in infants than in adults | It is higher.
+- Its percentage is the same in all tissues | It varies.
+E: 60 percent in the adult, more in the infant, less in women and the elderly.
+H: Who has the most water: the baby or the grandparent?
+V: bp46
+
+Q: Hyperkalemia threatens the patient's life from a serum potassium value of:
++ 6.5 mmol/L | Risk for the heart.
+- 2.5 mmol/L | This is a low value.
+- 4 mmol/L | This is a normal value.
+- 5 mmol/L | Still below the limit of hyperkalaemia.
+E: Hyperkalaemia above 5.5, vital danger above 6.5 mmol/L.
+H: First remove the values that are not hyperkalaemia.
+V: bc88
+
+Q: Compared to plasma, a hypotonic solution is:
++ Less concentrated | Hypo means less.
+- More concentrated | This is hypertonic.
+- Equally concentrated | This is isotonic.
+- Richer in proteins | This is about oncotic pressure.
+E: Hypo less, iso equal, hyper more.
+H: The first four letters give the answer.
+V: bp48
+
+Q: When the extracellular medium becomes hypertonic, water moves:
++ From the cells to the extracellular medium | Towards the more concentrated side.
+- From the extracellular medium to the cells | This is a hypotonic medium.
+- In both directions in equal amounts | This is an isotonic medium.
+- According to the oncotic pressure gradient | It is the osmotic gradient.
+E: Water always goes to the more concentrated side.
+H: Which side is more concentrated? Water goes there.
+V: bc91
+
+Q: The calculation of plasma osmolality uses the concentration of the following parameters:
++ Sodium | Counted with potassium, times two.
++ Urea | Added in the formula.
++ Glucose | Added in the formula.
+- Proteins | They give the oncotic pressure.
+E: Sodium plus potassium, times two, plus urea plus glucose.
+H: Write the formula: two ions, then two small molecules.
+V: bk41
+
+Q: The result of a blood potassium test may be falsely high in the case of:
++ Hemolysis of the sample | The red cells are full of potassium.
++ A long delay before analysis | Potassium leaves the cells.
+- Use of a vacuum collection system | It protects the red cells.
+- Transport of the tube in an upright position | It is the good position.
+E: Potassium is in the cells: if they break or wait, it comes out.
+H: What makes potassium leave the red cells in the tube?
+V: bp49
+
+Q: The result of a serum sodium test may be falsely low in the case of:
++ High triglycerides | They take the place of water in plasma.
++ High proteins | They take the place of water in plasma.
+- High potassium | No effect on this result.
+- High creatinine | No effect on this result.
+E: Too many lipids or proteins give a false hyponatraemia.
+H: Which big molecules take the place of water in the plasma?
+V: bn50
+
+Q: The compartment that contains the largest part of body water is:
++ Intracellular | About two thirds of the water.
+- Interstitial | About 15 percent of the weight.
+- Plasma | About 5 percent of the weight.
+- Lymph | Counted with the interstitial fluid.
+E: Two thirds of the water are in the cells: 28 liters.
+H: Count the cells of the body.
+V: bn46
+
+Q: Water in the human body:
++ Its percentage is higher in muscle than in fat | 75% against 10%.
++ Its percentage is lower in the elderly | Less than 60%.
+- Its percentage is higher in women than in men | About 50%, lower than in men.
+- Bone is the tissue with the most water | Only 22%.
+E: Infants 75%, adults 60%, women 50%; muscle 75%, bone 22%, fat 10%.
+H: Compare a baby with an old person, then a steak with butter.
+V: bc89
+
+Q: The plasma osmolarity:
++ Is well reflected by natremia | Sodium is the main plasma cation.
++ Depends on the number of particles in the plasma | The osmotically active ones.
+- Is expressed in grams per liter | In mOsm per liter.
+- Is calculated without the blood glucose | Glucose is in the formula.
+E: Number of active particles, in mOsm/L; sodium, potassium, urea and glucose in the formula.
+H: Osmosis counts the particles. It does not weigh them.
+V: bc90
+
+Q: Concerning exchanges between the cell and the extracellular sector:
++ Sodium leaves the cell by active transport | Pushed out by the pump.
++ Potassium enters the cell by active transport | Brought in by the same pump.
+- The movement of water requires energy | It follows osmosis, freely.
+- The plasma membrane is permeable to all molecules | It is semi-permeable.
+E: The Na+/K+ pump: sodium out, potassium in. Water follows osmosis.
+H: Which ion is abundant inside the cell? Something must work to keep it there.
+V: bk40

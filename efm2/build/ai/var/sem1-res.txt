@@ -1,0 +1,498 @@
+// Variants of the real questions of Pr N. Zaghba, Respiratory semiology (28 Dec 2026). V: = the real question that is copied
+// (midterm and final of 2025): "The etiologies of ... are:", "Physical signs of ... are:", very short options, 2 right almost always.
+STYLE Pr Zaghba
+
+# CH R1a
+Q: The etiologies of chronic cough are:
++ Chronic bronchitis | More than 8 weeks.
+- Pneumothorax | Acute cough.
++ GERD | More than 8 weeks.
+- Pneumonia | Acute cough.
+E: Acute: under 3 weeks. Chronic: more than 8 weeks.
+S: 7
+H: Which ones last for months?
+V: sz02
+
+Q: Nocturnal cough suggests:
++ Asthma | At the end of the night.
+- Bronchiectasis | Morning cough.
++ GERD | When lying down.
+- Chronic bronchitis | Morning cough.
+E: Night: asthma and reflux. Morning: cleansing of the bronchi.
+H: The time of the cough points to the cause.
+V: sz03
+
+Q: Morning cough, called "bronchial cleansing", is found in:
++ Bronchiectasis | Sputum of the night.
+- Pleurisy | Cough with change of position.
+- Pulmonary fibrosis | Permanent dry cough.
++ Chronic bronchitis | Sputum of the night.
+E: The secretions of the night come out in the morning.
+H: Who has a lot of sputum to clear after a night?
+V: sz02
+
+Q: Cough receptors outside the airways are found in:
++ Pericardium | Irritation.
+- Skin of the hand | No receptor.
++ Diaphragm | Irritation.
+- Spleen | Not on the list.
+E: Pleura, mediastinum, pericardium, diaphragm, oesophagus.
+S: 5
+H: Look around the lungs, inside the chest.
+V: sz01
+
+Q: Vomica is:
++ A sudden evacuation of pus | Slide 30.
+- Bleeding from the stomach | Haematemesis.
++ Expelled during a cough | It comes from the bronchi.
+- A normal morning sputum | Abundant and sudden.
+E: A purulent collection opens into a bronchus and comes out with a cough.
+S: 30
+H: Something was closed, and it opens suddenly.
+V: sz04
+
+Q: The etiologies of vomica are:
++ Lung abscess | Pus.
+- Asthma | No collection.
++ Hydatid cyst | Clear liquid.
+- Pulmonary embolism | No collection.
+E: Clear: hydatid cyst. Pus: abscess. Chocolate: amoebic abscess.
+S: 30, 34
+H: Which diseases make a cavity full of liquid?
+V: sz05
+
+Q: A patient has been coughing for 5 weeks. What type of cough is this?
+- Acute | Under 3 weeks.
++ Subacute | Between 3 and 8 weeks.
+- Chronic | More than 8 weeks.
+- Permanent | It is not a duration.
+E: 3 and 8: the two limits.
+S: 7
+H: Compare 5 weeks with the two limits.
+V: sz04
+
+Q: Cough receptors of the airways are found in:
++ Large bronchi | Spurs +++.
+- Alveoli | No receptor.
++ Carina | Slide 5.
++ Larynx | Inter-arytenoid space.
+E: From the ear to the large bronchi, but not in the alveoli.
+S: 5
+H: The deepest part of the lung is silent.
+V: sz01
+
+# CH R1b
+Q: Signs of severity of a haemoptysis are:
++ Shock | Severe.
+- Bright red colour | Always the case.
++ Respiratory distress | Severe.
+- Frothy aspect | Always the case.
+E: Haemoptysis is red, aerated and frothy. Shock and distress make it severe.
+H: Two options only describe the blood. Two describe a patient in danger.
+V: sz07
+
+Q: Haemoptysis, unlike haematemesis, is:
++ Preceded by a cough | Respiratory origin.
+- Preceded by vomiting | Digestive origin.
++ Bright red and frothy | Mixed with air.
+- Mixed with food debris | Digestive origin.
+E: Cough, red, air: lungs. Vomiting, dark, food: stomach.
+S: 24
+H: Air or food?
+V: sz04
+
+Q: Chest pain of pneumothorax is:
++ Sudden | At once.
+- Progressive | Bronchial cancer.
++ Stabbing | Like a knife.
+- Relieved by leaning forward | Pericarditis.
+E: Sudden stab: pneumothorax. Better leaning forward: pericarditis.
+H: The lung collapses in one second.
+V: sz12
+
+Q: Signs of severe dyspnoea are:
++ Mouth open | The patient looks for air.
+- Respiratory rate of 14/min | Normal.
++ Anxious face | Severe.
+- Ability to climb the stairs | Mild.
+E: Anxious, mouth open, leaning forward.
+H: Which patient worries you at first sight?
+V: sz07
+
+Q: The cardiovascular causes of acute dyspnoea are:
++ Acute pulmonary oedema | Left heart failure.
+- Foreign body inhalation | Bronchial.
+- Pleurisy | Pleural.
++ Pulmonary embolism | A clot in the pulmonary artery.
+E: Bronchi: asthma, foreign body. Heart and vessels: oedema, embolism.
+H: Put each cause in its organ.
+V: sz06
+
+Q: Stage 4 of the mMRC dyspnoea scale means dyspnoea:
+- Only during strenuous effort | Stage 0.
+- When walking up a slight hill | Stage 1.
+- After 100 metres on flat ground | Stage 3.
++ When dressing or undressing | He can't leave the house.
+E: From 0, strenuous effort, to 4, the patient stays at home.
+H: The highest stage: what can this patient still do?
+V: sz04
+
+Q: The etiologies of chest pain of cardiovascular origin are:
++ Coronary disease | Oppression.
++ Aortic dissection | Radiates to the back.
+- Fracture of a rib | Chest wall.
++ Pericarditis | Better leaning forward.
+E: Coronary, aorta, pericardium, pulmonary artery.
+H: One of them is a problem of the chest wall.
+V: sz05
+
+# CH R2a
+Q: Signs of respiratory distress are:
++ Nasal flaring | Accessory muscles.
+- Respiratory rate of 16/min | Normal.
++ Intercostal retractions | The lungs pull hard.
+- Symmetrical chest | Normal.
+E: Tripod, flaring, retractions, pursed lips.
+H: The patient uses everything to breathe.
+V: sz07
+
+Q: The causes of a barrel chest are:
++ Emphysema | Air is trapped.
+- Pleurisy | One side only.
++ Asthma | Air is trapped.
+- Pachypleuritis | Retracted chest.
+E: Too much air on both sides: the antero-posterior diameter increases.
+H: Which diseases trap air in both lungs?
+V: sz10
+
+Q: Digital clubbing is characterised by:
++ Lovibond angle ≥ 180° | Profile sign.
+- White line under the nail | No.
++ Loss of the Schamroth window | Nail against nail.
+- Small dark lines under the nail | Splinter haemorrhages.
+E: The angle disappears and the window between the two nails closes.
+H: Two signs have the name of a doctor.
+V: sz08
+
+Q: In an adult, polypnoea is a respiratory rate:
+- Below 12/min | Bradypnoea.
+- Between 12 and 20/min | Normal.
++ Above 20/min | Slide 12.
+- Equal to 0 | Apnoea.
+E: Normal 12 to 20. Poly: too many. Brady: too slow.
+S: 12
+H: "Poly" means many.
+V: sz04
+
+Q: Deformities of the sternum are:
++ Pectus excavatum | Funnel chest.
+- Kyphosis | Spine.
++ Pectus carinatum | Pigeon chest.
+- Scoliosis | Spine.
+E: Pectus: sternum. Kyphosis, scoliosis, lordosis: spine.
+H: Two of the names are for the back.
+V: sz08
+
+Q: Central cyanosis is seen on:
++ The lips | Slide 9.
+- The toenails only | Peripheral.
++ The tongue | Slide 9.
+- The sclera | Jaundice.
+E: Central: lips and tongue. Peripheral: hands and feet.
+H: Look at the warm parts of the body, close to the heart.
+V: sz07
+
+Q: The components of Horner syndrome are:
++ Anhidrosis | No sweat.
+- Mydriasis | Miosis.
++ Enophthalmos | The eye sinks.
+- Exophthalmos | Graves disease.
+E: Ptosis, miosis, enophthalmos, anhidrosis.
+H: Everything becomes smaller: eyelid opening, pupil, eye, sweat.
+V: sz07
+
+Q: Clinical signs of severe dyspnoea in a child are:
++ Nasal flaring | Slide 17.
++ Grunting | Slide 17.
+- Respiratory rate of 14/min | Not a sign of effort.
++ Intercostal retractions | The skin is sucked in.
+E: The child uses all the muscles to breathe.
+H: Three of them are visible or audible efforts.
+V: sz08
+
+# CH R2b
+Q: Tactile fremitus is decreased in:
++ Pleurisy | Fluid between lung and hand.
+- Pneumonia | Increased.
++ Pneumothorax | Air between lung and hand.
+- Condensation syndrome | Increased.
+E: A layer between the lung and the hand stops the vibration.
+H: What can lie between the lung and your hand?
+V: sz09
+
+Q: The causes of decreased vesicular breath sounds on one side are:
++ Pleural effusion | Fluid.
+- Severe asthma | Both sides.
++ Blocked main bronchus | No air enters.
+- Diffuse emphysema | Both sides.
+E: One side: pleura or blocked bronchus. Both sides: emphysema, asthma.
+H: Take out the diseases of both lungs.
+V: sz09
+
+Q: Fine crackles are heard in:
++ Pulmonary fibrosis | Velcro.
+- Asthma | Wheezing.
++ Pulmonary oedema | Fluid in the alveoli.
+- Pneumothorax | No breath sounds.
+E: Fine crackles sound like velcro.
+H: Think of the noise of velcro.
+V: sz10
+
+Q: Wheezing is due to:
+- Fluid in the pleura | Dullness.
++ Narrowed airways | Asthma.
+- Inflamed pleura | Pleural rub.
+- Air in the pleura | Hyperresonance.
+E: Wheeze: the air whistles in a narrow tube.
+H: How do you whistle?
+V: sz04
+
+Q: Pleural friction rub is:
++ Heard at the end of inspiration | Two layers rub.
+- Caused by narrow bronchi | Wheezing.
++ Due to inflamed pleura | "Foot in fresh snow".
+- Heard over the trachea | Tracheal breathing.
+E: Two inflamed layers rub like a foot in fresh snow.
+H: The name gives you the organ.
+V: sz12
+
+Q: Organs that are normally dull on percussion are:
++ Liver | Solid.
+- Left lung | Resonant.
++ Heart | Solid.
+- Gastric air bubble | Sonorous.
+E: Solid organs are dull. Air is sonorous.
+H: Solid or full of air?
+V: sz09
+
+Q: Chest auscultation can find:
++ Crackles | Alveoli.
++ Wheezing | Bronchi.
+- Dullness | Percussion.
++ Pleural rub | Pleura.
+E: Ear: crackles, wheeze, rub, stridor. Fingers: dullness.
+H: One of them needs your fingers, not your stethoscope.
+V: sz10
+
+# CH R3a
+Q: Physical signs of fluid effusion syndrome are:
++ Dullness on percussion | Fluid.
+- Hyperresonance | Air.
++ Decreased tactile fremitus | Fluid stops the vibration.
+- Increased breath sounds | Decreased or absent.
+E: Fluid: dull, fremitus down, breath sounds down.
+S: 4
+H: What does fluid do to percussion and to vibration?
+V: sz12
+
+Q: Signs of pleural effusion on chest X-ray are:
++ Opacity with a curved upper margin | Meniscus.
+- Hyperlucent area without vessels | Pneumothorax.
++ Blunting of the costophrenic angle | Small effusion.
+- Air bronchogram | Consolidation.
+E: Fluid is white and climbs on the walls.
+S: 7
+H: Fluid falls to the lowest angle.
+V: sz12
+
+Q: Signs of pneumothorax on chest X-ray are:
++ Area without vascular markings | Only air.
+- Meniscus sign | Fluid.
++ Edge of the collapsed lung | Thin white line.
+- Dense homogeneous opacity | Consolidation or fluid.
+E: Black area, no vessels, white line.
+S: 28
+H: Air is black on the X-ray.
+V: sz12
+
+Q: Exudative pleurisy is characterised by:
++ Albumin above 30 g/l | Inflammatory.
+- Albumin below 30 g/l | Transudate.
++ An inflammatory mechanism | Infection, cancer.
+- A purely mechanical mechanism | Transudate.
+E: Exudate: more than 30 g/l, inflammation. Transudate: less, mechanical.
+H: One number separates the two types.
+V: sz08
+
+Q: The aspects of pleural fluid include:
++ Milky | Chyliform.
+- Green and solid | No.
++ Purulent | Pus.
++ Bloody | Sero-haematic.
+E: Yellow, bloody, purulent, milky.
+S: 14
+H: Fluid is always liquid.
+V: sz01
+
+Q: Air fluid level on chest X-ray suggests:
+- Pure pneumothorax | Only air.
+- Pure pleurisy | Curved line.
++ Hydropneumothorax | Air above, fluid below.
+- Emphysema | Air in the alveoli.
+E: A horizontal line needs both air and fluid.
+S: 35
+H: A glass half full of water.
+V: sz04
+
+Q: Physical signs of a large pleurisy are:
++ Dullness | Fluid.
++ Absent breath sounds | Fluid between lung and ear.
+- Hyperresonance | Air.
++ Reduced fremitus | Fluid stops the vibration.
+E: The three signs of fluid.
+S: 4
+H: Which one belongs to air?
+V: sz12
+
+# CH R3b
+Q: Radiological signs of alveolar consolidation are:
++ Air bronchogram | Open bronchi in a full lobe.
+- Meniscus sign | Pleural effusion.
++ Systematised opacity | Lobe or segment.
+- Hyperlucent area | Air.
+E: White lobe, black bronchi inside.
+S: 38, 39
+H: The alveoli are full but the bronchi are open.
+V: sz14
+
+Q: The causes of a cavitary syndrome are:
++ Tuberculosis | Cavern.
+- Asthma | No cavity.
++ Lung abscess | Pus.
+- Acute bronchitis | Normal X-ray.
+E: Tuberculosis, abscess, excavated cancer, hydatid cyst.
+S: 51
+H: Which diseases destroy the lung tissue?
+V: sz05
+
+Q: Chronic bronchitis is defined by cough and sputum:
+- For 3 weeks in one year | Too short.
++ For 3 months a year | And at least 2 consecutive years.
++ For at least 2 consecutive years | And 3 months a year.
+- With a known bronchial cancer | No other cause.
+E: 3 months, 2 years, no other cause.
+S: 54
+H: Two numbers are needed: months and years.
+V: sz03
+
+Q: Physical signs of emphysema are:
++ Hyperresonance | Trapped air.
+- Dullness | Solid or fluid.
++ Decreased breath sounds | On both sides.
+- Increased tactile fremitus | Consolidation.
+E: Too much air: sonorous and quiet.
+H: The lungs are full of air that no longer moves.
+V: sz14
+
+Q: Etiologies of consolidation syndrome are:
++ Acute pneumonia | Exudate in the alveoli.
+- Pneumothorax | Air in the pleura.
++ Lung infarction | Blood in the alveoli.
+- Pleurisy | Fluid in the pleura.
+E: The alveoli are full, but the lobe keeps its size.
+H: Pleura or lung tissue?
+V: sz05
+
+Q: The patient called "pink puffer" is:
+- Overweight and cyanotic | Blue bloater.
++ Very thin | Panlobular emphysema.
+- Affected by acute bronchitis | Emphysema.
+- Affected by pleurisy | Emphysema.
+E: Pink puffer: thin, panlobular. Blue bloater: overweight, centrilobular.
+H: This patient burns a lot of energy to breathe.
+V: sz04
+
+Q: Acute bronchitis is characterised by:
++ Dry, then wet cough | Slide 54.
+- Alveolar opacity | Pneumonia.
++ Normal chest X-ray | Only the mucosa is inflamed.
+- Pleural effusion | No.
+E: Inflamed bronchi, clear X-ray.
+S: 54
+H: The alveoli are empty: what does the X-ray show?
+V: sz12
+
+Q: Clinical signs of bronchiectasis are:
++ Morning sputum | Abundant.
+- Sudden stabbing pain | Pneumothorax.
++ Digital clubbing | Chronic disease.
+- Hyperresonance of one side | Pneumothorax.
+E: Dilated bronchi full of sputum, for years.
+H: Dilated bronchi keep the secretions of the night.
+V: sz08
+
+Q: Clinical signs of acute pneumonia are:
++ Fever | Infection.
++ Crackles | Alveoli full of exudate.
++ Dullness | Consolidation.
+- Abolished tactile fremitus | Increased.
+E: Consolidation: fremitus up, dull, crackles.
+H: A solid lung carries the voice better.
+V: sz14
+
+# CH R3c
+Q: The signs of the late stage of superior vena cava syndrome are:
++ Oedema of the face and neck | The blood can't go down.
+- Oedema of the legs | Inferior vena cava.
++ Veins on the chest wall | Collateral veins.
+- Ascites and large liver | Inferior vena cava.
+E: Superior: face, neck, chest. Inferior: legs, belly.
+S: 68
+H: Above the obstacle, everything swells.
+V: sz15
+
+Q: The signs of inferior vena cava syndrome are:
++ Hepatomegaly | Blood waits in the liver.
+- Oedema of the face | Superior vena cava.
++ Ascites | Slide 70.
+- Tinnitus | Superior vena cava.
+E: The lower half of the body congests.
+S: 70
+H: Below the obstacle, everything swells.
+V: sz15
+
+Q: Compression of the phrenic nerve causes:
++ Hiccups | Diaphragm.
+- Bitonal voice | Recurrent nerve.
++ Diaphragm paralysis | Its muscle.
+- Ptosis and miosis | Sympathetic chain.
+E: Phrenic: diaphragm. Recurrent: voice. Sympathetic: Horner.
+H: Which muscle does this nerve control?
+V: sz07
+
+Q: A patient with a mediastinal tumour has a bitonal voice. Which nerve is compressed?
+- Phrenic | Hiccups.
+- Vagus | Bradycardia.
++ Recurrent laryngeal | Vocal cord.
+- Cervical sympathetic | Horner.
+E: The left recurrent nerve passes in the mediastinum.
+H: Which nerve moves the vocal cords?
+V: sz04
+
+Q: Digestive and nervous signs of mediastinal syndrome include:
++ Dysphagia | Oesophagus.
+- Diarrhoea | No link.
++ Dysphonia | Recurrent nerve.
+- Jaundice | No link.
+E: Four groups: respiratory, circulatory, nervous, digestive.
+H: Which organs pass through the mediastinum?
+V: sz15
+
+Q: The signs of mediastinal syndrome are:
++ Dry cough | Compressed bronchi.
++ Dysphagia | Oesophagus.
+- Diarrhoea | No link.
++ Horner syndrome | Sympathetic chain.
+E: Respiratory, circulatory, nervous, digestive.
+H: Which organs cross the mediastinum?
+V: sz15
