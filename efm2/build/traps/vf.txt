@@ -69,6 +69,13 @@ x vfem14 "asymptomatic" | Stage I. Stage II has pain on the right side.
 ! Read the last words of the question again just before you tick.
 ~ A B E G : oliguria|stage|output|urine|asymptomatic|diabetes|pain
 a aivfB-01 aivfG-16 vg074
+# The mock and the lecture disagree
+> In the mock of December 2026, three keys on Evalbox do not say what the slides say (the third one is in First Aid: the radial pulse).
+x mv13 "Hyperkalemia" | TRUE in the lecture (slide 24), but the mock counts hypercalcemia instead.
+x mv01 "Intratubular obstruction" | Wrong for both. But the mock also counts renal artery occlusion as prerenal: the slides say intrinsic.
+! Same question, same options: the answer of the mock. Any other question: the lecture.
+~ F G : adrenal crisis|renal artery|prerenal|hyperkal
+a varvfF-04 aivfF-05
 
 @part fa
 @who Pr A. Haoudar
@@ -108,6 +115,7 @@ x fa19 "between 80 and 100" | 100 to 120.
 x fa25 "2 compressions / 30" | 30 compressions, then 2 breaths.
 x fa24 "5%" | 10 % less chance for each minute lost.
 x mv22 "DBP ≥ 90 mmHg" | Carotid = SYSTOLIC of 60 or more. Read also which pressure it is.
+x mv22 "SBP ≥ 80 mmHg" | TRUE in the lecture (slide 5), but the mock counts it wrong. In any other question, radial = 80.
 ! Read the unit after the number. Always.
 ~ FA5 FA6 FA3 FA4 FA8 : \d
 a aivfFA5-05 aivfFA6-01 finvfFA5-02 aivfFA5-04
