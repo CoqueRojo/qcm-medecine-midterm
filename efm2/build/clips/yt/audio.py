@@ -21,7 +21,7 @@ def add(B,x,t,pan=0,gn=1):
 part=lambda t:sum(t>=s for k,s in S0.items() if 'part' in C[k])
 cache={}
 for b in range(int(T['dur']/BAR)+1):
-    t=b*BAR; p=part(t+.5); ch=[n+[0,0,2,-3,0,2,-3,0][p] for n in PROG[b%4]]
+    t=b*BAR; p=part(t+.5); ch=[n+[0,0,2,-3,0,2,-3,0,2,0,0][p] for n in PROG[b%4]]
     for j,n in enumerate(ch):
         k=('p',n); cache.setdefault(k,pad(note(n),BAR+1.6)); add(M,cache[k],t-.2 if t>.2 else t,(-.5,.4,-.2,.5,0)[j],.05 if j else .085)
     quiet=any(S0[q]-.2<=t+BAR/2<S0[q]+(T['S'][[s['id'] for s in T['S']].index(q)+1]['t']-S0[q]) for q in('quiz1',))

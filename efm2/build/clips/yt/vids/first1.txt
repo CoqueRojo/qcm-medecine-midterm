@@ -1,0 +1,111 @@
+!title: First aid: the first minutes
+!sub: First Aid 1 · Scene, airway, choking
+!true: (2, 4)
+@draw hook
+You see a car accident. A man is on the road. >> c see && c@"man" man
+You want to run to him. >> c run
+Stop! >> c stop && p .3
+If you run, you can be the second victim. >> c second
+So, what do you do in the first minutes? >> c what
+First aid. >> c title && p 2.4
+@draw aims
+Part one. Protect. >> c part && p .9
+First aid is simple help, at once, before the ambulance. >> c simple
+Three aims. Three {P|P}. Keep him alive. Stop it from getting worse. Help him recover. >> c three && c@"Keep" a1 && c@"Stop" a2 && c@"Help" a3
+But it is not the final treatment. The hospital does that. >> c not && c@"hospital" hosp
+And who can do it? Everyone. >> c who && c@"Everyone" all
+Stay calm. Do only what you know. Call the professionals. Make the place safe. >> c d1 && c@"Do" d2 && c@"Call" d3 && c@"Make" d4 && p .4
+@draw order
+Safety has an order. You first. Yes, you. >> c order && c@"You" you
+Then, your team. Then, the victim. >> c team && c@"victim" vic
+@draw danger
+So, before you move, look for danger. >> c look
+Fire, and smoke. Electricity. The other cars. Chemicals, and blood. And people. Some are angry. >> c fire && c@"Electricity" elec && c@"other" cars && c@"Chemicals" chem && c@"people" ppl
+Remove the danger, if you can. Do not guess how bad it is. And put your gloves on. >> c rem && c@"guess" guess && c@"gloves" gloves && p .4
+@draw road
+On the road. A warning sign, on both sides. Not only one. >> c road && c@"both" both
+Engine off. Handbrake on. Block the wheels. And nobody smokes. >> c eng && c@"Handbrake" brake && c@"Block" block && c@"nobody" smoke
+And if the car is on its side, leave it. Never turn it back on its wheels. >> c side && c@"Never" never && p .5
+@draw call
+Part two. The three {Cs|seas}. >> c part && p .9
+Check. Call. Care. Not circulate! This is the exam trap. >> c check && c@"Call" call && c@"Care" care && c@"circulate" circ
+You call fifteen. Where are you? What happened? How many people, and how are they? >> c fif && c@"Where" w1 && c@"What" w2 && c@"How" w3
+And someone brings the defibrillator. >> c aed
+An adult does not answer? Call first. >> c adult && c@"first" cf
+But choking, big bleeding, or a child who does not answer? Care first. Then call. >> c chok && c@"bleeding" bl && c@"child" child && c@"Care" cared && p .5
+@draw letters
+Part three. Five letters, in the order they kill. >> c part && c@"Five" five && p .7
+A. The airway. Is the way open? After a fall, think of the neck. >> c A && c@"neck" neck
+B. The breathing. Look, listen, feel. >> c B
+C. The circulation. The pulse, the skin, the blood on the ground. >> c C
+D. Does he answer? >> c D
+E. Look at the whole body. And keep it warm. >> c E
+You find a problem? Stop, and fix it. Then, go on. >> c fix && p .3
+For D, a quick scale. Alert. Voice. Pain. Or nothing at all. >> c scale && c@"Alert" s1 && c@"Voice" s2 && c@"Pain" s3 && c@"nothing" s4 && p .5
+@draw answer
+Part four. He does not answer. >> c part && p .9
+Tap his shoulders, and speak loudly. >> c tap
+Can you hear me? Open your eyes. What is your name? {COW|Cow}. >> c q1 && c@"Open" q2 && c@"What" q3 && c@"Cow" cow
+No answer? Shout for help. And open the airway. >> c no && c@"Shout" shout && c@"open" open && p .4
+@draw tongue
+Because the killer is in his own mouth. It is his tongue. >> c killer && c@"tongue" ton
+He is not awake, so his muscles are soft. The tongue falls back, and closes the throat. >> c soft && c@"falls" falls && c@"closes" closes
+This block is anatomical. An object, like food, or a tooth, is a mechanical block. >> c anat && c@"object" obj && c@"mechanical" mech
+And he cannot cough. If he vomits, it goes into his lungs. >> c cough && c@"vomits" vom && p .4
+@draw open
+So, open the door. One hand on the forehead. Tilt the head back. Two fingers under the chin, and lift. >> c door && c@"forehead" fore && c@"Tilt" tilt && c@"Two" two && c@"lift" lift
+And if he fell from a roof? Do not tilt! Push the jaw forward, with the head still. The jaw thrust. >> c roof && c@"Push" jaw && c@"thrust" thr
+Blood, or false teeth in the mouth? Two fingers. But never push deeper. >> c blood && c@"never" deep
+And if you are trained, a small tube keeps the way open. >> c tube && p .5
+@draw breathe
+Part five. Does he breathe? >> c part && p .9
+Look at the chest. Listen to the air. Feel it on your cheek. Ten seconds, not more. >> c look && c@"Listen" listen && c@"Feel" feel && c@"Ten" ten
+Be careful. Slow, strange gasps are not breathing. >> c care && c@"gasps" gasp && p .4
+@draw side
+He breathes, but he does not answer? Put him on his side. >> c br && c@"side" sid
+So if he vomits, it goes out. Not into the lungs. >> c out
+A pregnant woman goes on her left side. Never the right. >> c preg && c@"left" left && c@"Never" nright
+The mouth looks at the ground. And check him again, until the ambulance comes. >> c ground && c@"check" again && p .5
+@draw quiz1
+Stop, and think. He does not answer, and he does not breathe. On his side, or {CPR|C P R}? >> c q && c@"side" a && c@"C P R" b && p 2.6
+{CPR|C P R}! The side is only for someone who breathes. >> c ans && p .7
+@draw choke
+Part six. Choking. >> c part && p .9
+You eat with a friend. Suddenly, his hands go to his neck. >> c eat && c@"hands" hands
+Think of a cork in a bottle. Something blocks the way, above the vocal cords. >> c cork && c@"above" above
+Ask him one question. Are you choking? >> c ask && c@"Are" are
+He speaks, and he coughs? It is partial. Do not hit him. Let him cough. The cough is stronger than you. >> c partial && c@"Do" nohit && c@"stronger" strong
+No word, no cough, no air? It is complete. You have minutes. >> c comp && c@"minutes" min && p .5
+@draw five
+Part seven. Five, and five. >> c part && p .9
+Five back blows. He bends forward. Hit between the shoulder blades, with the heel of your hand. >> c five && c@"bends" bend && c@"Hit" hit
+It does not work? Five abdominal thrusts. The Heimlich. >> c nowork && c@"Heimlich" heim
+Stand behind him. Make a fist, below the ribs, above the navel. Pull in, and up. >> c stand && c@"fist" fist && c@"Pull" pull
+The air of the lungs pushes the object out. >> c air
+Then five, and five again, until it comes out. >> c again && p .4
+@draw special
+But not always on the belly. A pregnant woman, or an obese person? Push on the chest. >> c not && c@"pregnant" preg && c@"obese" obese && c@"chest" chest
+A baby? Face down, on your arm, head low. Five back blows. Then turn, and five chest thrusts. Never on the belly. >> c baby && c@"Five" bb && c@"turn" turn && c@"Never" never
+And if he falls? Call fifteen, and start {CPR|C P R}. Before each breath, look in the mouth. >> c falls && c@"Call" call && c@"C P R" cpr && c@"look" look && p .5
+@draw exam
+True, or false? >> c part && p .9
+The three {Cs|seas} are check, circulate, care. >> c q1 && p 2.4
+False. Check, call, care. >> c a1 && p .7
+A child who does not answer. Care first, then call. >> c q2 && p 2.4
+True. For an adult, call first. >> c a2 && p .7
+A pregnant woman goes on her right side. >> c q3 && p 2.4
+False. On the left. >> c a3 && p .7
+Complete choking. The first action is five back blows. >> c q4 && p 2.4
+True. Then, five thrusts. >> c a4 && p .7
+For a baby, push on the belly. >> c q5 && p 2.4
+False. On the chest. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Your safety first. Then the victim. >> c k1
+Two. Check, call, care. The number is fifteen. >> c k2
+Three. A, B, C, D, E. Fix each problem before the next. >> c k3
+Four. The tongue closes the airway. Tilt the head, lift the chin. >> c k4
+Five. He coughs? Let him cough. No voice? Five blows, five thrusts. >> c k5 && p .5
+@draw end
+So, our man on the road? You did not run. >> c man && c@"run" run
+You looked, you called, you opened the door. And he is breathing. >> c looked && c@"called" called && c@"opened" opened && c@"breathing" br && p 4.5

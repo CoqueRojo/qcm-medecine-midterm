@@ -1,0 +1,106 @@
+!title: Same oxygen, three problems
+!sub: Vital Functions · Respiratory function
+!true: (1, 3)
+@draw hook
+Three patients arrive tonight. >> c three
+They all show the same number. Eighty five percent. >> c same && c@"Eighty" n85
+A young man took opioids. A young woman has asthma. An older man has pneumonia. >> c p1 && c@"woman" p2 && c@"older" p3
+Is it the same problem? No. >> c ask && c@"No" no && p .3
+Same oxygen, three problems. >> c title && p 2.4
+@draw chain
+Part one. The chain. >> c part && p .9
+Breathing is a chain, of four links. >> c chain
+The pump. The brain and the muscles pull the air. >> c l1
+The pipes. The airways carry it. >> c l2
+The alveoli. Here, oxygen goes into the blood. >> c l3
+And the blood. It carries the oxygen to the cells. >> c l4
+Break one link, and the oxygen falls. >> c brk && p .5
+@draw air
+Part two. The air comes in. >> c part && p .9
+Air always goes from high pressure, to low pressure. >> c high
+The diaphragm goes down. Around the lung, the pressure falls from minus five, to minus eight. In the alveoli, it becomes minus one. So the air comes in. >> c dia && c@"minus" m5 && c@"alveoli" m1 && c@"comes" comes
+Breathing out, at rest, is free. The lung goes back alone, like a balloon. >> c out && c@"balloon" ball && p .4
+@draw stretch
+How easy is it to stretch the lung? This is the compliance. >> c how && c@"compliance" comp
+A stiff lung, like in fibrosis. Hard to fill. >> c stiff
+A soft lung, like in emphysema. Easy to fill, but it does not empty. >> c soft && c@"empty" empty
+And surfactant is the soap that keeps the alveoli open. The premature baby has none. >> c surf && c@"premature" baby && p .4
+@draw pipe
+Now, the pipe. In asthma, it gets narrow. >> c pipe && c@"narrow" nar
+Divide the radius by two. The resistance is multiplied by, not two. Sixteen. >> c div && c@"not" ntwo && c@"Sixteen" six
+Two nerves change the pipe. The vagus closes it. Adrenaline opens it, with the beta two receptors. >> c two && c@"vagus" vag && c@"Adrenaline" adr
+So, in asthma, we copy adrenaline. Salbutamol. >> c copy && c@"Salbutamol" salb && p .5
+@draw useful
+Part three. How much air is useful? >> c part && p .9
+You breathe five hundred millilitres. But one hundred fifty stay in the pipes. This is the dead space. >> c five && c@"one" dead && c@"space" space
+So, thirty small breaths look like a lot. But almost nothing reaches the alveoli. >> c small && c@"nothing" noth && p .4
+@draw numbers
+Four numbers. In the arteries, oxygen one hundred, carbon dioxide forty. >> c four && c@"one" a100 && c@"forty" a40
+In the veins, forty, and forty six. >> c veins && c@"and" v46
+If you breathe half as much, carbon dioxide doubles. Eighty. >> c half && c@"Eighty" c80
+If you breathe twice as much, it falls. Twenty. Like in a panic attack. >> c twice && c@"Twenty" c20 && c@"panic" panic && p .5
+@draw wall
+Part four. Into the blood. >> c part && p .9
+To cross the wall, oxygen needs three things. A large surface. A thin wall. And a difference of pressure. >> c cross && c@"large" t1 && c@"thin" t2 && c@"difference" t3
+Carbon dioxide crosses twenty times more easily. So oxygen falls first. >> c co2 && c@"first" first && p .4
+@draw match
+And air and blood must meet. >> c meet
+When you stand, the base of the lung gets more air, and even more blood. >> c stand && c@"even" more
+Blood without air is a shunt. Like pneumonia. Oxygen helps very little. >> c shunt && c@"pneumonia" pneu && c@"Oxygen" little
+Air without blood is dead space. Like a clot in the lung. >> c dead && c@"clot" clot && p .5
+@draw curve
+Part five. The transport. >> c part && p .9
+Oxygen rides on hemoglobin. In a hot, acid muscle, the curve goes right. Hemoglobin gives more oxygen. >> c rides && c@"hot" hot && c@"right" right && c@"gives" gives
+With carbon monoxide, the curve goes left. Hemoglobin keeps it. And the finger machine lies! >> c co && c@"left" left && c@"keeps" keeps && c@"lies" lies && p .4
+And carbon dioxide? Seventy percent becomes bicarbonate. Twenty rides on proteins. Ten is free. >> c back && c@"Seventy" b70 && c@"Twenty" b20 && c@"Ten" b10 && p .3
+Two words to separate. Hypoxaemia, low oxygen in the blood. Hypoxia, low oxygen in the cells. >> c words && c@"hypoxemia" w1 && c@"Hypoxia," w2 && p .5
+@draw driver
+Part six. The driver. >> c part && p .9
+Sensors measure carbon dioxide, acid, and oxygen. The brainstem decides. >> c sens && c@"brainstem" stem
+And the diaphragm pulls. Its nerve comes from {C3|C three}, four, and five. >> c dia && c@"C" c345 && p .3
+Deep, and fast? The blood is acid. Kussmaul. >> c kuss
+It grows, it falls, it stops? Cheyne Stokes. >> c chey
+Very slow? Think of opioids. >> c slow && p .5
+@draw tools
+Part seven. The detective. >> c part && p .9
+The finger machine says oxygen. But nothing about carbon dioxide. >> c finger && c@"nothing" nope
+The blood gas says both, with the {pH|P H}. >> c gas
+Now, the best question. How much oxygen should be in the alveoli? In room air, about one hundred. How much is really in the artery? >> c best && c@"should" should && c@"hundred" h100 && c@"really" really
+The difference is the {A–a|A, A} gradient. >> c grad
+Normal? The lung is healthy. The patient does not breathe enough. >> c norm
+High? The lung is sick. >> c high && p .4
+@draw families
+Two families of lung disease. >> c two
+Obstruction. The air cannot get out. The first second is low, compared to the total. >> c obs && c@"first" fev
+Restriction. The lung is small. The total is low, but the ratio is normal. >> c res && c@"ratio" ratio && p .5
+@draw quiz1
+Stop, and think. Eighty five percent. Who has a normal gradient? >> c q && p .6
+The pneumonia? Or the opioids? >> c a && c@"opioids" b && p 2.6
+The opioids. His lungs are healthy. His brain forgets to breathe. >> c ans && p .7
+@draw care
+Part eight. The first hour. >> c part && p .9
+Airway. Breathing. Circulation. >> c abc && c@"Breathing" bb && c@"Circulation" cc
+Oxygen, to a target. Ninety two to ninety six. But in {COPD|C O P D}, only eighty eight to ninety two. >> c tar && c@"Ninety" t92 && c@"only" t88
+And in asthma, if the carbon dioxide becomes normal, be afraid. The patient is tired. >> c asth && c@"afraid" afraid && c@"tired" tired && p .5
+@draw exam
+True, or false? >> c part && p .9
+The base of the lung receives more blood than the top. >> c q1 && p 2.4
+True. And more air, too. >> c a1 && p .7
+A clot in the lung is a shunt. >> c q2 && p 2.4
+False. Air without blood. It is dead space. >> c a2 && p .7
+Acid blood moves the curve to the right. >> c q3 && p 2.4
+True. More oxygen for the cells. >> c a3 && p .7
+Half the radius, two times the resistance. >> c q4 && p 2.4
+False. Sixteen times. >> c a4 && p .7
+Opioids give a high gradient. >> c q5 && p 2.4
+False. It is normal. The lung is healthy. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Four links. Pump, pipes, alveoli, blood. >> c k1
+Two. Half the radius, sixteen times the resistance. >> c k2
+Three. Shunt, blood without air. Dead space, air without blood. >> c k3
+Four. Normal gradient, he does not breathe enough. High gradient, the lung is sick. >> c k4
+Five. Obstruction, low ratio. Restriction, small lung. >> c k5 && p .5
+@draw end
+So, our three patients? Naloxone, for the first. Salbutamol, for the second. Antibiotics, for the third. >> c three && c@"Naloxone" e1 && c@"Salbutamol" e2 && c@"Antibiotics" e3
+Same oxygen. Three treatments. >> c same && p 4.5

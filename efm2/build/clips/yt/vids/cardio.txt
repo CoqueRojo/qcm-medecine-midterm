@@ -1,0 +1,104 @@
+!title: The four shocks
+!sub: Vital Functions · Cardiovascular function
+!true: (3,)
+@draw hook
+A young man breaks his leg on a motorbike. >> c man
+His blood pressure is normal. >> c normal
+But he is pale, and cold. And his heart runs at one hundred twenty eight. >> c pale && c@"heart" heart
+Is he in shock? >> c ask && p .5
+Yes. And you will see why. >> c yes
+Shock, simply. >> c title && p 2.4
+@draw oxy
+Part one. The oxygen. >> c part && p .9
+Shock is not a low blood pressure. >> c not
+Shock is when the cells do not get enough oxygen. >> c cells && p .3
+The heart gives one thousand millilitres of oxygen a minute. The cells use two hundred fifty. The rest is the reserve. >> c gives && c@"use" use && c@"reserve" res
+@draw carry
+How much oxygen do we give? Two things. The flow of the heart. And what the blood carries. The hemoglobin, and its saturation. >> c how && c@"flow" flow && c@"carries" car && c@"hemoglobin" hb && c@"saturation" sat
+So, a patient who bleeds loses two times. Less flow, and less hemoglobin. >> c bleeds && c@"flow" lf && c@"hemoglobin" lh && p .5
+@draw pump
+Part two. The pump. >> c part && p .9
+Cardiac output is the heart rate, times the volume of one beat. >> c out && c@"rate" rate && c@"volume" vol
+And four things decide it. The rate. How fast. >> c four && c@"rate" r1
+The preload. How full. >> c pre
+The contractility. How strong. >> c con
+The afterload. What it pushes against. >> c aft && p .4
+@draw starling
+The heart is like an elastic. The more you fill it, the stronger it beats. This is Frank Starling. >> c el && c@"fill" fill && c@"Frank" frank
+With adrenaline, it is a new curve. Higher. >> c adr
+In heart failure, the curve is low, and flat. If you give fluid, you only flood the lungs. >> c fail && c@"fluid" fluid && c@"flood" flood && p .5
+@draw bath
+Part three. What comes back. >> c part && p .9
+Think of a bathtub. The tap is the blood that comes back, from the veins. The drain is the heart. >> c bath && c@"tap" tap && c@"drain" drain
+A strong heart empties the bath. The level goes down. >> c strong
+A weak heart lets it fill. The level goes up. You see it in the neck. >> c weak && c@"neck" neck
+And if you lose blood, the tap is almost closed. >> c lose && p .5
+@draw trap
+Part four. The trap. >> c part && p .9
+Why was his pressure normal? Because pressure is flow, times resistance. >> c why && c@"flow" flow && c@"resistance" res
+He lost blood, so the flow is low. But his vessels are tight. >> c lost && c@"tight" tight
+The number looks good. And the cells are hungry. >> c good && c@"hungry" hungry && p .4
+@draw svo
+Now, look at the blood that comes back to the heart. Normally, it still has seventy percent of its oxygen. >> c look && c@"seventy" sev
+If the flow is low, the cells take more. So it falls. >> c low && c@"falls" falls
+In sepsis, the cells cannot take it. So it stays high. This is a trap. >> c sep && c@"high" high && c@"trap" trap && p .5
+@draw defend
+Part five. The body defends itself. >> c part && p .9
+You bleed. The pressure falls. The sensors in the neck feel it. >> c bleed && c@"pressure" pf && c@"neck" neck
+They wake up the sympathetic system. The heart runs. >> c wake && c@"runs" runs
+And the vessels close, in the skin, and in the gut. The brain and the heart are served first. >> c close && c@"gut" gut && c@"first" first && p .3
+@draw windows
+So, do not wait for the pressure. Look at three windows. >> c dont && c@"three" three
+The skin. Cold, pale, slow to refill. >> c skin
+The kidney. Little urine. >> c kid
+The brain. Confusion. >> c brain
+And the lactate. A cell without oxygen makes acid. >> c lac && c@"acid" acid && p .3
+Three stages. First, the body holds. Then, the pressure falls. Then, the organs die, even if you repair the circulation. >> c stages && c@"holds" s1 && c@"falls" s2 && c@"die" s3 && p .5
+@draw four
+Part six. The four shocks. >> c part && p .9
+The circulation needs four things. A full tank. A good pump. Pipes with some tone. And a free path. >> c needs && c@"tank" tank && c@"pump" pump && c@"Pipes" pipes && c@"path" path && p .3
+The tank is empty. Hypovolemic. >> c hypo
+The pump is weak. Cardiogenic. >> c card
+The pipes are too wide. Distributive. Most of the time, it is sepsis. >> c dist && c@"sepsis" seps
+The path is blocked. Obstructive. Blood around the heart, or a big clot in the lung. >> c obs && c@"around" tamp && c@"clot" clot && p .5
+@draw read
+Now, read the shock with your eyes. Look at the neck veins. >> c read && c@"neck" neck
+Flat? The tank is empty. >> c flat
+Full, with water in the lungs? The pump. >> c full
+Full, but clear lungs? The path is blocked. >> c clear
+Warm hands, and fever? The pipes. It is sepsis. >> c warm && p .5
+@draw quiz1
+Stop, and think. In three shocks, the vessels are tight. In which one is the resistance low? >> c q && p 1
+Cardiogenic? Or distributive? >> c a && c@"distributive" b && p 2.6
+Distributive. Only this one. >> c ans && p .7
+@draw keys
+Part seven. The treatment. Two hands. >> c part && c@"Two" two && p .7
+One hand supports. {V, I, P|V. I. P}. Ventilate, infuse, pump. >> c one && c@"Ventilate" v && c@"infuse" i && c@"pump" pp
+The other hand fixes the cause. Each shock has its key. >> c other && c@"key" key
+Hypovolemic. Fluid, blood, and stop the bleeding. >> c k1
+Cardiogenic. Careful with fluid. Dobutamine, and open the artery. >> c k2
+Distributive. Noradrenaline, and antibiotics. In allergy, adrenaline in the thigh, at once. >> c k3 && c@"allergy" all
+Obstructive. A needle in the chest, or a drug for the clot. >> c k4 && p .3
+Is it working? The mean pressure is above sixty five. The urine comes back. And the lactate falls. >> c work && c@"mean" w1 && c@"urine" w2 && c@"lactate" w3 && p .5
+@draw exam
+True, or false? >> c part && p .9
+A normal blood pressure excludes a shock. >> c q1 && p 2.4
+False. The vessels can hide the loss. >> c a1 && p .7
+In a haemorrhage, the heart rate falls. >> c q2 && p 2.4
+False. It rises. The volume of the beat falls. >> c a2 && p .7
+Tamponade is an obstructive shock. >> c q3 && p 2.4
+True. The muscle is healthy. The path is blocked. >> c a3 && p .7
+In sepsis, the blood that comes back is always poor in oxygen. >> c q4 && p 2.4
+False. It can be rich. The cells cannot take it. >> c a4 && p .7
+In heart failure, fluid always helps. >> c q5 && p 2.4
+False. You flood the lungs. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Shock. Not enough oxygen for the cells, even with a normal pressure. >> c k1
+Two. Rate, preload, contractility, afterload. >> c k2
+Three. Tank, pump, pipes, path. >> c k3
+Four. Low resistance? Only distributive. >> c k4
+Five. Support the patient, and fix the cause. >> c k5 && p .5
+@draw end
+So, our young man? His belly was full of blood. >> c man && c@"belly" belly
+We gave him blood, and the surgeon closed the artery. >> c gave && c@"closed" closed && p 4.5

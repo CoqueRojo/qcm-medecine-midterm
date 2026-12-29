@@ -1,0 +1,103 @@
+!title: The digestive system
+!sub: Vital Functions · Digestive function
+!true: (4,)
+@draw hook
+A young man starts a treatment for tuberculosis. >> c man && c@"treatment" pills
+Three days later, his eyes are yellow. He bleeds. >> c later && c@"yellow" yellow && c@"bleeds" bleed
+Then, he falls into a coma. >> c coma && p .3
+What happened to him? >> c what && p .4
+The digestive system, and three disasters. >> c title && c@"three" three && p 2.4
+@draw tour
+Part one. The factory. >> c part && p .9
+Let's follow the food. The mouth cuts it. >> c food && c@"mouth" mouth
+The stomach is a blender, with acid. It mixes, and it kills the germs. >> c sto && c@"acid" acid && c@"kills" kills
+In the duodenum, two juices arrive. Bile, from the liver. It is the soap, for the fat. >> c duo && c@"Bile" bile && c@"soap" soap
+And the juice of the pancreas, full of enzymes. The scissors. >> c pan && c@"scissors" sci
+Then, the small intestine. The food goes into the blood. This is the goal. Absorption. >> c small && c@"goal" goal && c@"Absorption" abs
+And the colon dries the rest. >> c colon && p .5
+@draw gates
+Between two workshops, there is always a gate. >> c gate
+Two for the oesophagus, one up, one down. The pylorus, after the stomach. >> c oes && c@"pylorus" pyl
+The sphincter of Oddi, for the bile. And the ileocaecal valve, before the colon. >> c oddi && c@"ileocaecal" ile && p .4
+@draw art
+Three arteries feed the factory. The coeliac trunk, for the stomach, the liver, and the pancreas. >> c three && c@"coeliac" coe
+The superior mesenteric, for the small intestine, and the right colon. >> c sma
+And the inferior mesenteric, for the left colon. >> c ima
+Remember the superior one. It comes back in disaster two. >> c rem && p .5
+@draw thirst
+Part two. Thirst, and hunger. >> c part && p .9
+Thirst has two alarms. The first one, the salt. One percent more, and you are thirsty. >> c two && c@"salt" salt && c@"thirsty" th1
+The second one, the volume. But you must lose more than ten percent. >> c vol && c@"ten" ten
+So, thirst feels the salt first. >> c first && p .3
+@draw hunger
+Hunger is in the hypothalamus. On the side, the lateral part says, eat. >> c hyp && c@"lateral" lat && c@"eat" eat
+In the middle, the ventromedial part says, stop. >> c mid && c@"stop" stop && p .5
+@draw liver
+Part three. The liver. >> c part && p .9
+The liver does almost everything. It stores the sugar. >> c does && c@"sugar" l1
+It makes albumin, which keeps the water in the vessels. And the clotting factors, which stop the blood. >> c alb && c@"clotting" clot
+It makes the bile. And it cleans the drugs. >> c bile && c@"drugs" drug
+And it has one more job. Proteins give ammonia. It is a poison. >> c prot && c@"ammonia" nh3 && c@"poison" pois
+The liver changes it into urea, and the kidney throws it away. >> c urea && c@"kidney" kid && p .5
+@draw tests
+Now, read the blood test. Two different questions. >> c read && c@"Two" two
+Is the liver broken? When a cell breaks, its enzymes go out. {ALT, and AST|A L T, and A S T}. >> c brk && c@"enzymes" enz && c@"A L T" alt
+Is the liver still working? Look at what it makes. Albumin, and {PT|P T}, the clotting test. >> c work && c@"Albumin" al && c@"P T" pt
+And if the bile is blocked, {GGT|G G T}, and alkaline phosphatase, go up. >> c blk && c@"G G T" ggt && p .5
+@draw coma
+Part four. Disaster one. The liver stops. >> c part && p .9
+Our patient took a drug, and the drug killed his liver. >> c took && c@"killed" kill
+No more bile, so he is yellow. No more clotting factors, so he bleeds. >> c nobile && c@"clotting" noclot
+And no more cleaning. Ammonia goes up. >> c noclean && c@"Ammonia" up
+It enters the brain. Inside the astrocytes, it becomes glutamine. Glutamine pulls water, and the cells swell. >> c ent && c@"astrocytes" ast && c@"glutamine" gln && c@"swell" swell
+The vessels open too. So the brain swells, inside a closed skull. This is the coma. >> c ves && c@"brain" brain && c@"coma" cc && p .5
+@draw nac
+Many drugs can do this. But number one is acetaminophen, the drug that everybody has at home. >> c many && c@"number" one && c@"home" home
+What do you do? Stop the drug. Then, the antidote. {NAC|N acetyl cysteine}. Early. Not only at the end. >> c dow && c@"Stop" stop && c@"N acetyl" nac && c@"Early" early
+And if the liver does not come back, a transplantation. >> c tr && p .5
+@draw quiz1
+Stop, and think. Which test says that the liver does not work any more? {ALT|A L T}, or {PT|P T}? >> c q && c@"A L T" a && c@"or" b && p 2.6
+{PT|P T}. {ALT|A L T} only says that cells are broken. >> c ans && p .7
+@draw gut
+Part five. Disaster two. The gut dies. >> c part && p .9
+Do you remember the superior mesenteric artery? A clot stops inside. >> c rem && c@"clot" clot
+The small intestine has no more blood. The pain is terrible. >> c noblood && c@"terrible" pain
+But you touch the belly, and it is soft. This is the clue. >> c soft && c@"clue" clue && p .4
+First image, a {CT|C T} angiography. Fast. Because every hour counts. >> c ct && c@"Fast" fast && c@"hour" hour
+At the start, only the inside layer suffers. Cramps. >> c s1 && c@"Cramps" cramps
+Then, all the wall. The belly becomes hard in one place. >> c s2 && c@"hard" hard
+Then, the gut dies, and it opens. Now it is a sepsis. >> c s3 && c@"sepsis" sep && p .4
+@draw open
+So, open the artery again. Cut only what is dead. >> c open && c@"Cut" cut
+But be careful. When the blood comes back, it carries the toxins to all the body. It is the reperfusion injury. >> c care && c@"toxins" tox && c@"reperfusion" rep && p .5
+@draw panc
+Part six. Disaster three. The pancreas burns. >> c part && p .9
+A small stone leaves the gallbladder, and stops at the exit. >> c stone && c@"stops" stop
+The juice cannot go out. The enzymes wake up, inside the pancreas. And the pancreas digests itself. >> c juice && c@"wake" wake && c@"digests" dig
+Eight times out of ten, it is a gallstone, or alcohol. >> c eight && c@"gallstone" gs && c@"alcohol" alc
+The best blood test is lipase. Amylase goes up first, but it falls after a few days. Lipase stays for one or two weeks. >> c best && c@"Amylase" amy && c@"falls" falls && c@"stays" stays
+If the stone is stuck, we take it out by endoscopy. >> c ercp && p .5
+@draw same
+And the three disasters have the same end. The fire goes into the blood. The capillaries leak. And the organs stop, one by one. >> c same && c@"fire" fire && c@"leak" leak && c@"organs" orgs && p .5
+@draw exam
+True, or false? >> c part && p .9
+A high {ALT|A L T} means that the liver does not work. >> c q1 && p 2.4
+False. It means that cells are broken. >> c a1 && p .7
+In liver failure, the vessels of the brain close. >> c q2 && p 2.4
+False. They open. >> c a2 && p .7
+A soft belly means that the gut is fine. >> c q3 && p 2.4
+False. At the start of ischaemia, it is soft. >> c a3 && p .7
+In pancreatitis, lipase is better than amylase. >> c q4 && p 2.4
+True. It is more specific, and it stays longer. >> c a4 && p .7
+Thirst feels the volume before the salt. >> c q5 && p 2.4
+False. The salt first. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Thirst feels the salt first. >> c k1
+Two. {ALT|A L T}, broken. {PT|P T} and albumin, working. >> c k2
+Three. The liver stops, ammonia goes up, and the brain swells. >> c k3
+Four. Terrible pain, soft belly. {CT|C T} angiography, now. >> c k4
+Five. A stone, or alcohol. Lipase. It is the pancreas. >> c k5 && p .5
+@draw end
+So, our young man? His treatment was killing his liver. >> c man && c@"killing" kill
+We stopped the drug, in time. And slowly, he opened his eyes. >> c stopd && c@"eyes" eyes && p 4.5

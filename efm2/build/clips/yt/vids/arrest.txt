@@ -1,0 +1,98 @@
+!title: Cardiac arrest and CPR
+!sub: First Aid · Cardiac arrest
+!true: (1, 3)
+@draw hook
+At the gym, a man falls. He does not answer. >> c gym && c@"falls" falls && c@"answer" ans
+He makes strange sounds. He gasps. >> c sounds && c@"gasps" gasps
+His friend says, he is breathing! Is he right? No. >> c friend && c@"No" no
+His heart has stopped. And every minute, he loses ten percent of his chances. >> c stopped && c@"ten" ten
+What do you do now? Your two hands. >> c title && p 2.4
+@draw what
+Part one. The heart stops. >> c part && p .9
+Cardiac arrest. The heart suddenly stops pumping. No pulse, no breathing, no answer. >> c arrest && c@"pulse" n1 && c@"breathing" n2 && c@"answer" n3
+@draw rhythms
+Most often, it is not a flat line. It is chaos. >> c flat && c@"chaos" chaos
+Ventricular fibrillation. The heart shakes, but it does not pump. Or a very fast tachycardia, with no pulse. >> c vf && c@"tachycardia" vt
+Less often, asystole, the flat line. Or {P E A|P E A}. The line looks good, but there is no pulse. >> c asy && c@"line looks" pea && c@"no pulse" nop && p .4
+@draw why
+Why? In older people, the coronary arteries. >> c old
+Before thirty five, a disease of the channels, or of the heart muscle. >> c young && c@"channels" chan && c@"muscle" musc
+And outside the heart, trauma, poisons, or no air. >> c out && c@"poisons" poi && c@"air" air && p .4
+@draw chain
+Part two. The chain of survival. >> c part && p .9
+Six links. Call. {C P R|C P R}. The defibrillator. Then the medical team, the care after, and the recovery. >> c six && c@"Call" l1 && c@"C" l2 && c@"defibrillator" l3 && c@"medical" l4 && c@"after" l5 && c@"recovery" l6
+The first three are in your hands. In this order. >> c yours && c@"order" order && p .4
+@draw see
+Part three. See it, and call. >> c part && p .9
+Tap his shoulders. Are you okay? No answer. >> c tap && c@"No" noans
+Open the airway, and look at the breathing. >> c open && c@"look" look
+Slow, strange gasps? It is not breathing. It is a sign that the heart has stopped. >> c gasp && c@"sign" sign
+The pulse? Only for professionals. Ten seconds, not more. >> c pulse && c@"Ten" ten
+You are not sure? Start. >> c sure && c@"Start" start && p .4
+@draw callit
+Call fifteen, and ask for a defibrillator. >> c call && c@"defibrillator" aed
+You are alone, with an adult? Call first. Then push. >> c alone && c@"first" first && c@"push" push && p .4
+@draw hands
+Part four. Push. >> c part && p .9
+Your hands are now his heart. You push, the blood goes to the brain. You let go, the heart fills. >> c are && c@"push" squeeze && c@"let" fill && p .4
+@draw where
+Where? The center of the chest. The lower half of the sternum. >> c where && c@"lower" lower
+The heel of one hand. The other hand on top. Arms straight. >> c heel && c@"other" other && c@"straight" straight
+@draw rules
+How deep? Five centimeters, and not more than six. >> c deep && c@"six" six
+How fast? One hundred to one hundred twenty a minute. Not eighty! >> c fast && c@"eighty" eighty
+Then, let the chest come back up. Do not lean on it. >> c back && c@"lean" lean
+On something hard. Not on a soft bed. >> c firm && c@"soft" bed
+And do not stop. Every pause, the brain gets nothing. >> c nostop && c@"nothing" nothing && p .4
+@draw quiz1
+Stop, and think. You do not want to give mouth to mouth. >> c q
+Do you stop, or do you only push? >> c a && c@"only" b && p 3
+Only push. Without stopping. The hands alone still move the blood. >> c ans && p .4
+@draw breaths
+Part five. Thirty, and two. >> c part && p .9
+If you are trained, thirty pushes. Then, two breaths. And again. >> c thirty && c@"two" two && c@"again" again
+Tilt the head, lift the chin, and pinch the nose. One breath is one second. The chest goes up. >> c tilt && c@"pinch" pinch && c@"second" sec && c@"up" up
+Three ways. Mouth to mouth. Mouth to mask. Or the bag, with a lot of oxygen. >> c ways && c@"mouth" w1 && c@"mask" w2 && c@"bag" w3
+A tube in the throat? Not for first aid. >> c tube && p .3
+@draw swap
+Pushing is hard work. After two minutes, you push less deep. >> c hard && c@"less" less
+So, two people change every five cycles. Every two minutes. >> c swap && c@"two minutes" twom && p .4
+@draw aed
+Part six. The machine. >> c part && p .9
+The defibrillator talks to you. Turn it on, and listen. >> c talks && c@"on" on
+The chest must be bare, and dry. >> c bare && c@"dry" dry
+One pad on the right, below the collarbone. One pad on the left, below the armpit. >> c p1 && c@"left" p2
+They must not touch. >> c touch && p .3
+@draw shock
+The machine reads the heart. >> c reads
+Chaos? Fibrillation, or tachycardia with no pulse. It gives a shock. >> c chaos && c@"shock" shock
+A flat line, or {P E A|P E A}? No shock. There is nothing to reset. >> c flat && c@"No" noshock && c@"nothing" reset
+And after? In both cases, two minutes of {C P R|C P R}. At once. Then it reads again. >> c after && c@"two" two && c@"Then" again
+Be careful. For no shock, one old exam key says, check his breathing. Ask your professor. >> c key && c@"Ask" ask && p .4
+@draw kids
+Part seven. The small ones. >> c part && p .9
+A child. The same steps, with one hand. >> c child && c@"one" one
+A baby. Two fingers, or two thumbs. The head is straight, and your mouth covers the mouth and the nose. >> c baby && c@"thumbs" thumbs && c@"straight" straight && c@"covers" covers
+How deep? One third of the chest. >> c third && p .4
+@draw exam
+Last part. True or false? >> c part && p .9
+Gasps are a sign of cardiac arrest. >> c q1 && p 2.6
+True. Start at once. >> c a1 && p .5
+Push eighty to one hundred times a minute. >> c q2 && p 2.6
+False. One hundred to one hundred twenty. >> c a2 && p .5
+Each breath is about one second. >> c q3 && p 2.6
+True. And the chest goes up. >> c a3 && p .5
+The machine shocks a flat line. >> c q4 && p 2.6
+False. Only fibrillation, and tachycardia with no pulse. >> c a4 && p .5
+Two people change every ten minutes. >> c q5 && p 2.6
+False. Every five cycles. About two minutes. >> c a5 && p .6
+@draw recap
+Keep five things. >> c keep
+One. No answer, no normal breathing. It is cardiac arrest. >> c k1
+Two. Call, push, shock. In this order. >> c k2
+Three. Five to six centimeters. One hundred to one hundred twenty. Let it come back. >> c k3
+Four. Thirty pushes, two breaths. Change every two minutes. >> c k4
+Five. Shock the chaos, not the silence. >> c k5 && p .5
+@draw end
+And the man at the gym? Four minutes of pushing. One shock. >> c man && c@"shock" shock
+His heart beats again. Because someone started. >> c beats && c@"someone" some && p 4.5

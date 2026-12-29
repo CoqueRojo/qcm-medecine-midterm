@@ -1,0 +1,95 @@
+!title: Bleeding: press, pack, tourniquet
+!sub: First Aid · Bleeding
+!true: (1, 4)
+@draw hook
+In the kitchen, the knife slips. The blood does not stop. >> c knife && c@"blood" blood
+Someone shouts. Quick, a tourniquet! >> c shout
+Is it the right first step? No. >> c right && c@"No" no
+So, what do you do first? >> c what
+Stop the blood, in three steps. >> c title && p 2.4
+@draw ask
+Part one. How bad is it? >> c part && p .9
+Ask three questions. Where is the bleeding? Is it an artery, or a vein? And how much? >> c three && c@"Where" q1 && c@"artery" q2 && c@"much" q3 && p .3
+@draw where
+Where? Blood hides. >> c where && c@"hides" hides
+A thick coat can drink a lot of blood. Put your hand inside. >> c coat && c@"hand" hand
+And look under him. The blood goes to the ground. >> c under
+Some bleeding stays inside the body. You see nothing. >> c inside && p .4
+@draw vessels
+An artery. The blood is bright red. It jumps, with every beat of the heart. >> c art && c@"bright" bright && c@"jumps" jumps
+A vein. The blood is dark. It runs, slow and steady. >> c vein && c@"dark" dark && c@"slow" slow && p .3
+@draw amount
+How much? You have about five litres. >> c five
+Lose more than twenty five percent, and you can go into shock. >> c lose && c@"shock" shock && p .4
+@draw stairs
+Part two. Three steps, like stairs. >> c part && c@"Three" three && p .7
+But before the stairs, two things. Gloves on. And call fifteen. >> c gl && c@"fifteen" call
+Step one. Press. Always the first step, for every bleeding. >> c s1 && c@"Always" always
+Step two. Pack. For a deep wound. >> c s2
+Step three. The tourniquet. Only for a massive bleeding, of an arm or a leg. The last step. >> c s3 && c@"Only" only && c@"last" last
+Think of a garden hose. A finger on the hole. Then a cloth inside. And at the end, you close the tap. >> c hose && c@"finger" h1 && c@"cloth" h2 && c@"close" h3 && p .4
+@draw press
+Part three. Press. >> c part && p .9
+Put a clean dressing on the wound. And press hard, with your hand. >> c dress && c@"press" hard
+Do not lift it every minute to look. You break the clot. >> c lift && c@"break" clot && p .3
+@draw pack
+But this wound is deep. You press on the top, and the vessel still bleeds at the bottom. >> c deep && c@"still" still
+So push the gauze down, to the bottom. More, and more, until the hole is full. Then press on it. >> c push && c@"full" full && c@"press" press
+Only on the top? It bleeds inside. >> c only
+There is also a special gauze. The hemostatic dressing. It helps the blood to clot. >> c hemo && c@"clot" clots && p .3
+@draw quiz1
+Stop, and think. You press on a deep wound of the thigh. It still bleeds. >> c q
+Pack the wound, or put a tourniquet? >> c a && c@"tourniquet" b && p 3.2
+Pack it. The tourniquet is for later, if packing fails. >> c ans && p .4
+@draw tour
+Part four. The tourniquet. >> c part && p .9
+It is a band, so tight that no blood passes below. >> c band && c@"tight" tight
+Where? As close as you can, above the wound. Never below. Never on a joint. >> c above && c@"Never" below && c@"joint" joint
+With what? A wide, flat band. Seven to ten centimeters. Not a rope, and not a wire. It cuts the skin. >> c wide && c@"Seven" cm && c@"rope" rope && c@"cuts" cuts
+Two ready models. The {CAT|cat}, and the {SOFT|soft}. >> c brands && p .4
+@draw make
+You have no tourniquet? Make one, in six steps. >> c make
+One. Take a wide band. A belt, or a cloth. >> c m1
+Two. Wrap it above the wound, and tie it. >> c m2
+Three. Put a stick on the knot, and tie again. >> c m3
+Four. Turn the stick, until the blood stops. >> c m4 && c@"stops" stops
+Five. Fix the stick. >> c m5
+Six. Write the time. This is a favourite exam question. >> c m6 && p .5
+@draw time
+Part five. The time. >> c part && p .9
+Below the band, the muscle has no oxygen. It fills with bad things. >> c muscle && c@"bad" bad
+When you open, everything goes to the body. >> c opens
+Potassium, for the heart. Acid, for the blood. And the kidney stops. >> c K && c@"Acid" acid && c@"kidney" kid && p .4
+@draw sixty
+You are far from the hospital, more than one hour. What do you do? >> c far
+At sixty minutes, open it. Very slowly. And keep your hand on the wound. >> c m60 && c@"slowly" slow && c@"hand" hand
+It bleeds again? Close it. >> c again
+It is dry? Leave it there, but loose. >> c dry && p .4
+@draw pelvis
+Part six. The pelvis. >> c part && p .9
+A broken pelvis bleeds inside. You cannot press on it. >> c broken && c@"press" nopress
+So, close the ring. Empty his pockets, and take off his belt. >> c ring && c@"pockets" pock && c@"belt" belt
+Put a sheet under him. At the level of the greater trochanters. The bones of the hips, not the waist. >> c sheet && c@"trochanters" troch && c@"waist" waist
+Cross it, pull hard, and tie it. >> c cross && c@"pull" pull && c@"tie" tie && p .5
+@draw exam
+Last part. True or false? >> c part && p .9
+The first technique is direct pressure. >> c q1 && p 2.6
+True. For every external bleeding. >> c a1 && p .5
+Put the tourniquet below the wound. >> c q2 && p 2.6
+False. Just above it. Never on a joint. >> c a2 && p .5
+A thin wire makes a good tourniquet. >> c q3 && p 2.6
+False. A wide, flat band. >> c a3 && p .5
+After a long tourniquet, potassium goes up. >> c q4 && p 2.6
+True. With acid blood, and kidney failure. >> c a4 && p .5
+Indirect pressure is in the official answer. >> c q5 && p 2.6
+False. Direct pressure, tourniquet, and hemostatic dressing. >> c a5 && p .6
+@draw recap
+Keep five things. >> c keep
+One. Look for the hidden blood. More than twenty five percent, it is shock. >> c k1
+Two. Gloves, call, and press. Always first. >> c k2
+Three. A deep wound? Pack it to the bottom. >> c k3
+Four. The tourniquet is the last step. Wide, above the wound, with the time. >> c k4
+Five. A broken pelvis? A sheet, on the trochanters. >> c k5 && p .5
+@draw end
+And our cook? You put your gloves on. You press, hard. For ten minutes. >> c cook && c@"press" press
+The blood stops. No tourniquet today. >> c stop && c@"No" no && p 4.5
