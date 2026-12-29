@@ -1,6 +1,6 @@
 # Videos for YouTube (1080p, 60 images/s)
 
-Two so far: `vids/middle-ear.txt` (ENT, the middle ear, 7 min 27) and `vids/immune.txt` (Vital Functions H, the immune system, 8 min 22). Not on the site: the file goes to the project folder, `site-revision/videos-youtube/`.
+Three so far: `vids/middle-ear.txt` (ENT, the middle ear, 7 min 27), `vids/immune.txt` (Vital Functions H, the immune system, 8 min 22) and `vids/vestib.txt` (Physiology 2, the vestibular system, 5 min 55). Not on the site: the file goes to the project folder, `site-revision/videos-youtube/`.
 
 Longer and more animated than the site videos (`../README`, "Our own videos"). Everything is drawn here: no course image, no borrowed music.
 
@@ -15,4 +15,4 @@ Before: in this folder, links to the models and lists of `../` (`kokoro-v1.0.onn
 6. **Sound**: `python audio.py <key>` = voice + music + small sounds -> `out/<key>.mix.wav`. The sounds are placed on the cue names of the scenes, so each video has its own `fx_<name>()` there.
 7. **File**: `python mux.py <key>` (needs `pip install av`) -> `out/<key>.mp4`. Then `python check.py <key>`: number of images, frozen parts, flashes.
 
-`youtube.md`, `youtube-immune.md` = title, description and chapters to paste.
+`youtube.md`, `youtube-immune.md`, `youtube-vestib.md` = title, description and chapters to paste.

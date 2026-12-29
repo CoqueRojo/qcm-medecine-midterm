@@ -86,7 +86,21 @@ def fx_immune():
     for s,q,f,a in EX: P(f(),g(s,q),a)
     pops({'part'},('hook','quiz1','exam','recap','dog','volume')); quizzes((3,5))
 EX=[('shout','shouts',alarmS,.45),('shout','tnf',alarmS,.35),('eat','din',squish,.55),('eat','close',squish,.3),('eat','burn',zap,.4),('comp','ala',alarmS,.4),('comp','burst',squish,.6),('comp','hole',thud,.5),('virus','warn',alarmS,.35),('virus','kills',squish,.6),('roll','stops',thud,.4)]
+def creak(): t=tt(.35); return bp(rnd.normal(size=len(t))*(1+np.sign(np.sin(2*np.pi*70*t))),600,2400)*np.sin(np.pi*t/.35)
+def fx_vestib():
+    g=lambda s,q:C[s][q]
+    [P(whoosh(.62,250,1900),g('hook','turn')+.2+i*.6,.2,(-.5,.5)[i%2]) for i in range(int((g('hook','stop')-g('hook','turn')-.3)/.6))]; P(creak(),g('hook','stop')-.05,.4); P(thud(80),g('hook','stop'),.5); P(whoosh(2.2,200,900),g('hook','room')-.4,.35)
+    P(whoosh(1,300,2200),g('hook','drop')-.7,.3); [P(bub(),g('hook','drop')-.1+i*.17,.35,(-.4,.4)[i%2]) for i in range(5)]; P(whoosh(1.3,200,2200),g('hook','title')-.5,.4); P(ding((523,659,784)),g('hook','title')+.05,.28)
+    P(whoosh(1.6,150,700),g('boat','boat')-.2,.4); P(whoosh(1.8,150,700),g('boat','eyes'),.35); P(wrong(),g('boat','no'),.25)
+    P(whoosh(1.4,200,1200),g('canal','turn')-.2,.35); [P(bub(),g('canal','late')+i*.25,.3) for i in range(3)]; P(whoosh(.5,400,1500),g('canal','push'),.25); P(ding((784,)),g('canal','speak')-.1,.25); P(creak(),g('canal','stop')-.1,.4); P(thud(80),g('canal','stop'),.45); [P(bub(),g('canal','cont')+i*.2,.35) for i in range(4)]; P(ding((523,659,784)),g('canal','why'),.28)
+    [P(tick(),g('stones','cry')+.1+i*.06,.22,(-.4,.4)[i%2]) for i in range(14)]; P(whoosh(.9,300,1200),g('stones','slide')-.4,.35); P(whoosh(1,200,2400),g('stones','car'),.35); [P(thud(46),g('stones','sound')+.3+i*.45,.7) for i in range(5)]
+    [P(popS(600),g('pushpull',q)-.3,.25) for q in('n180','n10','opp')]; [P(creak(),g('pushpull','saw')+.1+i*1.4,.22) for i in range(2)]
+    P(ding((659,880)),g('nerve','ps'),.28); [P(whoosh(.45,350,1600),g('vor','shake')-.1+i*.45,.18,(-.4,.4)[i%2]) for i in range(4)]; P(ding((659,880)),g('vor','still')+.1,.25); P(whoosh(.9,300,2600),g('vor','cable')-.1,.3)
+    P(tick(),g('ino','cut')+.1,.7); P(thud(110),g('ino','cut')+.25,.4); [P(popS(500),g('ino','jump')+i/1.7,.16) for i in range(3)]; [P(bub(),g('signs','warm')+i*.2,.3) for i in range(6)]
+    P(whoosh(1.8,200,900),S0['end'],.3); P(ding((523,659)),g('end','stop'),.25); P(ding((523,659,784,1047)),g('end','stop')+2.1,.3)
+    pops({'part'},('hook','quiz1','exam','recap','boat','end')); quizzes((3,5))
 if key=='immune': fx_immune()
+elif key=='vestib': fx_vestib()
 else:
     h=C['hook']; P(splash(),h['under']-.45,.55); [P(bub(),h['under']+.3+i*.37+.1*(i%3),.3,(-.4,.3)[i%2]) for i in range(8)]; P(whoosh(1.1,250,1500),h['inner']-.5,.32); P(popS(),h['machine']-.15,.3); P(whoosh(1.3,200,2200),h['title']-.5,.45); P(ding((523,659,784)),h['title']+.05,.28)
     w=C['walls']; [P(whoosh(1.1,220,1300),w[q]-.25,.24) for q in('outside','up','down','front','back','inside')]

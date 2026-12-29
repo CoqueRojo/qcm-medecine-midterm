@@ -17,3 +17,5 @@ for i,x in enumerate(list(d<.004)+[False]):
         if s>240: out.append((round((i-s)/60,1),round(s/60,1)))
         s=0
 print('still parts:',out)
+
+b=[(round(i/60,1),round(float(d[i-1]),1)) for i in range(900,n,900) if d[i-1]>3*max(d[i-3],d[i+1],.7)]; print('jump at the start of a chunk:',b)

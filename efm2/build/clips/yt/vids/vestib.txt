@@ -1,0 +1,103 @@
+!title: The vestibular system
+!sub: Physiology 2 · Neurophysiology
+@draw hook
+Sit on a chair, and turn. Ten times. >> c turn && p .7
+Now, stop. >> c@"stop" stop && p .6
+You stopped. But the room is still turning. >> c you && c@"room" room
+Why? The answer is in your ear. In a drop of liquid. >> c why && c@"ear" ear && c@"drop" drop && p .4
+The vestibular system. >> c title && p 2.4
+@draw senses
+Part one. Three senses. >> c part && p .9
+To stand up, the brain asks one question. Where is my head, and is it moving? >> c ask && c@"Where" where
+Three senses answer. The inner ear speaks about the head. >> c three && c@"inner" ear
+The muscles and the joints speak about the body. This is proprioception. >> c prop && c@"proprioception" name
+And the eyes speak about the room. >> c eyes && p .5
+@draw boat
+Now, you are on a boat, in a cabin. The ear says, we are moving. >> c boat && c@"ear" ear
+But the eyes say, no, the wall is not moving. >> c eyes
+They do not agree. So you feel sick. This is motion sickness. >> c no && c@"sick" sick && c@"motion" ms && p .5
+@draw organ
+Let's open the ear. The organ is deep inside, in the petrous part of the temporal bone. >> c open && c@"petrous" bone
+A maze of bone outside. And a soft maze inside, with the sensors. >> c maze && c@"soft" soft
+Three rings. These are the semicircular canals. They feel rotation. When you say no, with your head. >> c rings && c@"rotation" rot && c@"say" say
+Two small bags. The utricle, and the saccule. They feel when you lean, or when you go in a straight line. A car that starts. A lift. >> c bags && c@"utricle" utr && c@"saccule" sac && c@"lean" lean && c@"car" car && c@"lift" lift
+But be careful. All this speaks only about the head. Not about the body. >> c care && c@"head" head && p .5
+@draw canal
+Part two. The canals. >> c part && p .9
+Look inside one ring. It is full of liquid, the endolymph. >> c ring && c@"endolymph" endo
+In one place, a soft door closes the ring. It is the cupula. >> c door && c@"cupula" cup
+And in the door, there are the hairs of the hair cells. >> c hairs && p .4
+You turn your head. The ring turns. But the liquid is late, like coffee in a cup. >> c turn && c@"late" late && c@"coffee" cof
+So it pushes the door. The hairs bend. And the nerve speaks. >> c push && c@"bend" bend && c@"speaks" speak && p .5
+Now, you keep the same speed. The walls pull the liquid, and it turns with you. >> c same && c@"pull" pull
+The door comes back. You feel nothing. >> c back && c@"nothing" none && p .8
+Then, you stop. The ring stops. But the liquid continues. >> c stop && c@"continues" cont
+It pushes the door the other way. And the brain says, I am turning. >> c other && c@"turning" brain
+That is why the room turns. >> c why && p .8
+@draw accel
+So, remember. The canals feel a change of speed. Not the speed. >> c rem && c@"change" chg && c@"Not" nospeed
+And why three canals? Because they are like the corner of a room. Three directions. So every turn is felt. >> c why3 && c@"corner" corner && c@"every" every && p .5
+@draw quiz1
+Stop, and think. The carousel turns at the same speed for five minutes. Do your canals still speak? Yes, or no? >> c q && c@"Yes" a && c@"no" b && p 2.6
+No. The liquid turns with you. The door is at rest. >> c ans && p .7
+@draw stones
+Part three. The stones. >> c part && p .9
+Now, the two bags. Here, the hairs are under a carpet of jelly. >> c bags && c@"carpet" carpet
+And on the carpet, there are small crystals. The otoconia. They are heavy. >> c cry && c@"otoconia" oto && c@"heavy" heavy
+You lean your head. The crystals slide, they pull the carpet, and the hairs bend. >> c lean && c@"slide" slide && c@"bend" bend && p .4
+A car starts. The crystals stay behind. It is the same thing. >> c car && c@"behind" behind && p .4
+They can even feel a sound, if it is low and very loud. >> c sound && p .3
+@draw bags
+Two bags, two directions. When you stand, the utricle lies flat. >> c two && c@"utricle" utr && c@"flat" flat
+And the saccule stands up. {S, like stand|S, like stand}. >> c sac && c@"stands" up && c@"like" s && p .6
+@draw pushpull
+Part four. Left, and right. >> c part && p .9
+Your hair cells are never silent. At rest, each side sends ninety signals a second. >> c rest && c@"ninety" n90
+You turn right. The right side goes up, one hundred and eighty. The left side goes down, ten. >> c right && c@"up" up && c@"hundred" n180 && c@"down" down && c@"ten" n10
+You turn left. The opposite. >> c left && c@"opposite" opp && p .4
+So, the side you turn to, speaks more. It is a seesaw. One goes up, the other goes down. Push, and pull. >> c side && c@"seesaw" saw && c@"Push" push
+And the stones do the same, when you lean. Fifty and fifty. Then ninety, and ten. >> c st && c@"Fifty" n50 && c@"ninety" n91 && p .5
+@draw nerve
+How does it go to the brain? By the vestibular nerve. It has two branches. >> c how && c@"nerve" ner && c@"two" two
+The superior one is bigger. The anterior canal, the lateral canal, and the utricle. >> c sup && c@"anterior" ant && c@"lateral" lat && c@"utricle" utr
+The inferior one takes the rest. The posterior canal, and the saccule. >> c inf && c@"posterior" post && c@"saccule" sac
+{P.S|P, S}. Like at the bottom of a letter. >> c ps && c@"bottom" letter && p .5
+And the nerve of the posterior canal has its own small hole. We call it the singular nerve. >> c hole && c@"singular" sing && p .5
+@draw vor
+Part five. The eyes. >> c part && p .9
+Read this. Now, shake your head. You can still read. >> c read && c@"shake" shake && c@"still" still && p .6
+Because your eyes turn against your head. This is the vestibulo ocular reflex. >> c against && c@"vestibulo" vor && p .4
+The ear speaks to the vestibular nuclei, in the brainstem. >> c nuc && c@"brainstem" bs
+From there, a cable goes up to the nerves of the eyes. Three, four, and six. The cable is the {MLF|M L F}. >> c cable && c@"Three" n346 && c@"M" mlf
+And the cerebellum corrects the movement. >> c cer && p .5
+@draw ino
+Now, cut the cable. It happens in multiple sclerosis. >> c cut && c@"multiple" ms
+The patient looks to the side. The eye on the sick side cannot turn in. >> c look && c@"cannot" cannot
+The other eye goes out, but it jumps. >> c other && c@"jumps" jump
+This is internuclear ophthalmoplegia. >> c ino && p .6
+@draw signs
+At the bedside, three more words. Nystagmus. The eyes jump alone. >> c bed && c@"Nystagmus" nys
+The caloric test. Warm or cold water in the ear. It moves the liquid, and the eyes jump. >> c cal && c@"Warm" warm && c@"moves" moves
+And Ménière. The nerve speaks too much. You are dizzy, and you have nausea. >> c men && c@"much" much && c@"dizzy" diz && p .5
+@draw exam
+True, or false? >> c part && p .9
+You turn right. The left side speaks more. >> c q1 && p 2.4
+False. The right side. >> c a1 && p .7
+The utricle feels rotation. >> c q2 && p 2.4
+False. The canals do. >> c a2 && p .7
+The posterior canal uses the inferior branch. >> c q3 && p 2.4
+True. {P.S.|P, S.} >> c a3 && p .7
+The inner ear knows where your arm is. >> c q4 && p 2.4
+False. It knows only the head. >> c a4 && p .7
+The {MLF|M L F} is cut on the right. The right eye cannot turn in. >> c q5 && p 2.4
+True. It is on the same side. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Canals, rotation. Utricle and saccule, tilt, and straight lines. >> c k1
+Two. The liquid is late. So the canals feel the change, not the speed. >> c k2
+Three. Turn right, the right side goes up, and the left side goes down. >> c k3
+Four. Inferior branch, {P.S|P, S}. The rest is superior. >> c k4
+Five. The eyes turn against the head. The cable is the {MLF|M L F}. >> c k5 && p .5
+@draw end
+So, next time you stop, and the room is still turning. Do not worry. >> c next && c@"worry" worry
+It is only the liquid. Wait a little. It will stop too. >> c liquid && c@"Wait" wait && c@"stop" stop && p 4.5
