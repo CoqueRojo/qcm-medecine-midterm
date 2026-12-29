@@ -5,6 +5,7 @@
      key   the letters as they stand on the paper (the site shuffles the options)
      got   what this correction scored on Evalbox: [points, questions]; null = not tried there yet, the page says so
      say   when the mark leaves something open: one sentence for the students. The correction is then not called official
+     odd   the questions whose key on Evalbox does not say what the lecture says: the page warns, and they stay out of the final papers (DOUBT in finals.js)
      doubt the questions whose answer is not confirmed; empty it once the paper is at full marks, or when SAM says so (28 Dec 2026, Anatomy 3) */
 window.EFM2MOCK = (() => {
   let X = null;
@@ -17,11 +18,10 @@ window.EFM2MOCK = (() => {
       note: 'Questions 1 to 15 are on the face and the eye, 16 to 20 on ENT, 21 to 30 on neuroanatomy. The picture of question 13 is missing.'
     }],
     vf: [{
-      id: 'vf-1', day: '2026-12-29', got: [22.5, 25], doubt: ['mv01'],
+      id: 'vf-1', day: '2026-12-29', got: [25, 25], doubt: [], odd: ['mv01', 'mv13', 'mv22'],
       q: Array.from({ length: 25 }, (_, i) => ({ 22: 'fa20', 23: 'fa30' })[i] || 'mv' + two(i + 1)),
-      key: 'AD AB AD AC AC BD A CD CD CD BC AC AC AB BC BD AB BC CD AD A BC C BD AB'.split(' '),
-      note: 'Questions 1 to 19 are on Vital Functions (kidney, liver and pancreas, endocrine, immune system), 20 to 25 on First Aid.',
-      say: 'Question 1 was changed after this try. About 2 points were not explained, so one or two other answers may differ from the key of the faculty.'
+      key: 'AD AB AD AC AC BD A CD CD CD BC AC BC AB BC BD AB BC CD AD A B C BD AB'.split(' '),
+      note: 'Questions 1 to 19 are on Vital Functions (kidney, liver and pancreas, endocrine, immune system), 20 to 25 on First Aid.'
     }]
   };
   const of = mid => PAPERS[mid] || [], paperOf = {}, open = q => !!(paperOf[q] && paperOf[q].doubt.includes(q));
@@ -41,11 +41,11 @@ window.EFM2MOCK = (() => {
   function card(mid, p) {
     const l = took(p), best = l.length ? l.reduce((a, e) => e.p / e.n > a.p / a.n ? e : a) : null, k = p.doubt.length;
     return `<section class="mo-p" data-p="${p.id}"><header><h2>${name(mid, p)}</h2><p>Sent on Evalbox, ${p.q.length} questions, added on ${X.fmtDate(p.day)}</p></header>
-      <p class="mo-ok${full(p) ? '' : ' part'}"><b>${label(p)}</b><span>${p.got ? `Tested on Evalbox: ${p.got[0]} right out of ${p.got[1]}.` : 'Not tested on Evalbox yet.'}${p.say ? ' ' + p.say : ''}${k ? ` ${k} answer${k > 1 ? 's are' : ' is'} still to confirm: question${k > 1 ? 's' : ''} ${p.doubt.map(q => p.q.indexOf(q) + 1).join(', ')}.` : ''}</span></p>
+      <p class="mo-ok${full(p) ? '' : ' part'}"><b>${label(p)}</b><span>${p.got ? `Tested on Evalbox: ${p.got[0]} right out of ${p.got[1]}.` : 'Not tested on Evalbox yet.'}${p.say ? ' ' + p.say : ''}${k ? ` ${k} answer${k > 1 ? 's are' : ' is'} still to confirm: question${k > 1 ? 's' : ''} ${p.doubt.map(q => p.q.indexOf(q) + 1).join(', ')}.` : ''}${p.odd ? ` In questions ${p.odd.map(q => p.q.indexOf(q) + 1).join(', ')}, the key of the mock does not say the same as the lecture: read their correction.` : ''}</span></p>
       <div class="mo-go"><button type="button" class="btn go" data-exam>Take it like on Evalbox, ${mins(p)} min</button><button type="button" class="btn" data-prac>One by one, with the answer</button></div>
       ${best ? `<p class="mo-b">Your best mark: <b>${X.fp(best.p)} / ${best.n}</b>${l.length > 1 ? `, taken ${l.length} times` : ''}</p>` : ''}
       <details><summary>Read the whole correction</summary><p class="small">${p.note} The letters are the ones of the Evalbox paper.</p>
-        <ol class="mo-l">${p.q.map((id, i) => { const q = X.q(id); if (!q) return ''; return `<li${open(id) ? ' class="open"' : ''}><span class="mo-k">${p.key[i].split('').join(' ')}</span><div><p>${X.esc(q.q)}</p><p class="mo-a">${q.a.map(a => X.esc(q.o[a])).join('<br>')}</p>${open(id) ? '<em>To confirm</em>' : ''}</div></li>`; }).join('')}</ol></details></section>`;
+        <ol class="mo-l">${p.q.map((id, i) => { const q = X.q(id); if (!q) return ''; return `<li${open(id) ? ' class="open"' : ''}><span class="mo-k">${p.key[i].split('').join(' ')}</span><div><p>${X.esc(q.q)}</p><p class="mo-a">${q.a.map(a => X.esc(q.o[a])).join('<br>')}</p>${open(id) ? '<em>To confirm</em>' : (p.odd || []).includes(id) ? '<em>Not what the lecture says</em>' : ''}</div></li>`; }).join('')}</ol></details></section>`;
   }
   function view(mid) {
     const m = mid && X.DATA[mid]; if (!m) return index();
