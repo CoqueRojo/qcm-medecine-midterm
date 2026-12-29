@@ -1,5 +1,5 @@
 """audio.py <key> : voice + soft music + small sounds, all made here (no borrowed music) -> out/<key>.mix.wav"""
-import sys,json,numpy as np,soundfile as sf
+import sys,json,re,os,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,sosfiltfilt,resample_poly
 key=sys.argv[1]; SR=48000; T=json.load(open(f'out/{key}.tl.json')); N=int(T['dur']*SR); C={S['id']:S['c'] for S in T['S']}; S0={S['id']:S['t'] for S in T['S']}; rnd=np.random.default_rng(4)
 v,sr=sf.read(f'out/{key}.wav',dtype='float32'); v=resample_poly(v,2,1)[:N]; v=np.pad(v,(0,N-len(v)))
@@ -101,6 +101,15 @@ def fx_vestib():
     pops({'part'},('hook','quiz1','exam','recap','boat','end')); quizzes((3,5))
 if key=='immune': fx_immune()
 elif key=='vestib': fx_vestib()
+elif os.path.exists(f'vids/{key}.fx'):   # lines: scene.cue+d sound gain [times step]
+    Z=dict(whoosh=whoosh,deepw=lambda:whoosh(1.3,200,1500),fall=lambda:whoosh(1,2200,250),rise=lambda:whoosh(1,250,2400),swish=lambda:whoosh(.55,350,1700),ding=lambda:ding((659,880)),win=lambda:ding((523,659,784,1047)),wrong=wrong,thud=lambda:thud(75),boom=lambda:thud(48),splash=splash,tick=tick,bub=bub,squish=squish,snore=snore,alarm=alarmS,zap=zap,creak=creak,bark=bark,pop=popS,beep=lambda:np.sin(2*np.pi*980*tt(.12))*np.minimum(1,tt(.12)/.005)*np.minimum(1,(.12-tt(.12))/.02)*.5,heart=lambda:np.concatenate([thud(58),thud(48)[:int(.3*SR)]*.7])[:int(.7*SR)],breath=lambda:whoosh(1.6,260,900),roar=lambda:lp(rnd.normal(size=int(1.4*SR))*(1+.9*np.sin(2*np.pi*34*tt(1.4))),700)*np.sin(np.pi*tt(1.4)/1.4)**.7*1.6,siren=lambda:np.sin(2*np.pi*np.cumsum(650+250*np.sin(2*np.pi*.7*tt(2.6)))/SR)*np.sin(np.pi*tt(2.6)/2.6)*.5,fire=lambda:lp(rnd.normal(size=int(2*SR)),1100)*(1+(rnd.random(int(2*SR))>.9995)*9)*np.sin(np.pi*tt(2)/2)*.8)
+    skip=['hook','quiz1','exam','recap']; h=C['hook']; P(whoosh(1.3,200,2200),h['title']-.5,.42); P(ding((523,659,784)),h['title']+.05,.28)
+    for l in open(f'vids/{key}.fx'):
+        q=l.split()
+        if not q: continue
+        m=re.match(r'(\w+)\.(\w+)([+-][\d.]+)?$',q[0]); t0=(C[m[1]][m[2]] if m[2] in C[m[1]] else 1/0)+float(m[3] or 0); n=int(q[3]) if len(q)>3 else 1; st=float(q[4]) if len(q)>4 else .4
+        for i in range(n): P(Z[q[1]](),t0+i*st,float(q[2]),(0 if n==1 else (-.35,.35)[i%2]))
+    pops({'part'},skip); quizzes(eval(next(x for x in open(f'vids/{key}.txt') if x.startswith('!true:'))[6:]))
 else:
     h=C['hook']; P(splash(),h['under']-.45,.55); [P(bub(),h['under']+.3+i*.37+.1*(i%3),.3,(-.4,.3)[i%2]) for i in range(8)]; P(whoosh(1.1,250,1500),h['inner']-.5,.32); P(popS(),h['machine']-.15,.3); P(whoosh(1.3,200,2200),h['title']-.5,.45); P(ding((523,659,784)),h['title']+.05,.28)
     w=C['walls']; [P(whoosh(1.1,220,1300),w[q]-.25,.24) for q in('outside','up','down','front','back','inside')]

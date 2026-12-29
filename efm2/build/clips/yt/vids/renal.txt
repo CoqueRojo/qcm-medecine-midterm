@@ -1,0 +1,111 @@
+!title: The kidney
+!sub: Vital Functions · Renal function
+!true: (1,)
+@draw hook
+This old man has had diarrhoea for three days. >> c man && c@"three" d3
+And since yesterday, not one drop of urine. >> c yest && c@"drop" drop
+His two kidneys have stopped. But they are not broken. Not yet. >> c kid && c@"stopped" stop && c@"not broken" nb && c@"yet" yet && p .4
+So, why did they stop? >> c why && p .4
+The kidney. >> c title && p 2.4
+@draw jobs
+Part one. The filter. >> c part && p .9
+The kidney is a cleaning factory. It filters the blood. It takes back what is good. >> c clean && c@"filters" j1 && c@"takes" j2
+It adds some waste. And it throws the rest away. >> c adds && c@"throws" j4
+And it also makes three hormones. Renin, for the pressure. Active vitamin {D|D,} for the bone. And erythropoietin, for the red blood cells. >> c hor && c@"Renin" h1 && c@"vitamin" h2 && c@"erythropoietin" h3 && p .5
+@draw glom
+Let's go inside. Here is the filter. A small ball of vessels, the glomerulus. >> c ins && c@"ball" ball && c@"glomerulus" name
+It receives twenty percent of the blood of the heart. >> c twenty
+And it has something special. One tap before, and one tap after. >> c spec && c@"before" bef && c@"after" aft
+Afferent, the entry. Efferent, the exit. >> c aff && c@"Efferent" eff
+Now, close the exit a little. The pressure goes up inside, and the filter works more. >> c close && c@"up" up && c@"more" more && p .5
+@draw press
+Inside the filter, it is a fight. The blood pushes out, with sixty. >> c fight && c@"sixty" p60
+The capsule pushes back, fifteen. And the proteins pull the water back, twenty eight. >> c cap && c@"fifteen" p15 && c@"proteins" prot && c@"twenty" p28
+What is left? Only seventeen. But it is enough. >> c left && c@"seventeen" p17 && p .3
+Enough for one hundred and eighty litres a day. And you pass only one and a half. Ninety nine percent goes back. >> c day && c@"one and a half" one && c@"Ninety" n99 && p .5
+@draw creat
+How do we measure it? With creatinine. The kidney throws it away. >> c how && c@"creatinine" cr
+So when the filter goes down, creatinine goes up. >> c down && c@"goes up" up
+The normal filter, around one hundred and twenty. After forty years old, you lose one point a year. >> c norm && c@"twenty" n120 && c@"forty" age && p .5
+@draw plan
+Part two. The emergency plan. >> c part && p .9
+Our patient lost water. Less blood arrives at the kidney. >> c lost && c@"Less" less
+Small cells next to the filter feel it. They send renin. Then comes angiotensin two. >> c feel && c@"renin" renin && c@"angiotensin" ang
+Angiotensin two does two things. It closes the exit tap. So the filter still works. >> c two && c@"exit" exit && c@"works" works
+And it calls aldosterone, and {ADH|A D H}. Salt and water come back. >> c calls && c@"A D H" adh && c@"back" back && p .4
+@draw range
+With this plan, the kidney protects itself. Between eighty and one hundred and eighty, the filter does not change. >> c plan && c@"eighty" lo && c@"hundred" hi && c@"change" flat
+But under eighty, the plan is not enough. And the filter falls. >> c under && c@"falls" falls && p .4
+@draw taps
+And be careful with two drugs. The entry is kept open by prostaglandins. But anti-inflammatory drugs stop them. So the entry closes. >> c care && c@"open" pg && c@"anti" ns && c@"closes" nc
+And the exit is closed by angiotensin two. But the {ACE|ace} inhibitors stop it. So the exit opens. >> c ex && c@"ace" ace && c@"opens" eo
+Less blood in, less pressure inside. In a dry patient, the kidney can stop. >> c both && c@"dry" dry && p .5
+@draw tub
+Part three. The tubule. >> c part && p .9
+Now, we take the salt back. Follow the sodium. >> c salt && c@"Follow" fol
+The proximal tubule is the big worker. Sixty five percent. >> c prox && c@"Sixty" n65
+The loop of Henle. Twenty five. Its door is {NKCC2|N K C C two}. Furosemide closes it. >> c loop && c@"Twenty" n25 && c@"door" dl && c@"Furosemide" furo
+The distal tubule. Five. The door is sodium chloride. Thiazides close it. >> c dist && c@"Five" n5 && c@"door" dd && c@"Thiazides" thia
+And the collecting duct. Only three. The door is {ENaC|E nack}. Amiloride closes it. >> c coll && c@"three" n3 && c@"door" dc && c@"Amiloride" ami
+Three is small. But here, the hormones decide. Aldosterone for the salt. {ADH|A D H} for the water. >> c small && c@"Aldosterone" aldo && c@"A D H" adh && p .6
+@draw words
+Part four. Why it stops. >> c part && p .9
+Two words first. Less than five hundred millilitres a day, is oliguria. Less than one hundred, is anuria. >> c two && c@"five" l5 && c@"oliguria" oli && c@"one hundred" l1 && c@"anuria" anu && p .4
+Now, one question. Where is the problem? Before the kidney. Inside. Or after. >> c ask && c@"Before" bef && c@"Inside" ins && c@"after" aft && p .5
+@draw pre
+Before. No blood arrives. It is the most common. >> c bef && c@"common" com
+A bleeding, vomiting, diarrhoea. Or the blood is there, but it does not arrive. Heart failure, sepsis, cirrhosis. >> c loss && c@"vomiting" vom && c@"Heart" hf && c@"sepsis" sep && c@"cirrhosis" cir
+This is our patient. Give water, and the kidney starts again. >> c pat && c@"Give" give && c@"again" again
+But if you wait too long, the cells of the tubule die. Now, the problem is inside. >> c wait && c@"die" die && c@"inside" ins && p .5
+@draw inside
+Inside. The first cause is acute tubular necrosis. >> c ins && c@"necrosis" atn
+No blood for too long, or toxic things. Some antibiotics, contrast for the scanner, anti-inflammatory drugs. >> c tox && c@"antibiotics" ab && c@"contrast" con && c@"anti-inflammatory" ns
+Or a crushed muscle. Its red pigment, myoglobin, blocks the tubes. >> c mus && c@"myoglobin" myo && p .4
+@draw after
+After. The way out is closed. Often, a big prostate. >> c out && c@"prostate" pro
+Or stones. But you need stones on the two sides. >> c stone && c@"two" two
+Open the way quickly, and the kidney comes back. >> c open && c@"comes" ok && p .5
+@draw quiz1
+Stop, and think. A stone blocks one ureter. The other kidney is healthy. Do the kidneys fail? Yes, or no? >> c q && c@"Yes" a && c@"or no" b && p 2.6
+No. The other kidney does the work. >> c ans && p .7
+@draw kdigo
+Part five. How bad is it? >> c part && p .9
+Look at the creatinine, and compare with before. One and a half times. Stage one. Two times. Stage two. Three times. Stage three. >> c look && c@"half" x1 && c@"Stage one" s1 && c@"Two" x2 && c@"Three" x3
+Or look at the urine. Six hours with too little, stage one. Twelve hours, stage two. One day, stage three. >> c ur && c@"Six" u1 && c@"Twelve" u2 && c@"One day" u3
+Then take the worst of the two. >> c worst && p .5
+@draw signs
+At the bed, ask one thing. Is he dry, or wet? >> c ask && c@"dry" dry && c@"wet" wet
+Dry. The heart is fast. The pressure falls when he stands up. >> c d1 && c@"stands" st
+Wet. The legs swell, and the weight goes up. >> c w1 && c@"weight" wg && p .3
+And when the kidney stops, all the body is sick. Water in the lungs. A heart that jumps. A brain that sleeps. >> c all && c@"lungs" lun && c@"heart" hea && c@"brain" bra && p .5
+@draw treat
+Part six. The treatment. >> c part && p .9
+No drug can repair the kidney. So, treat the cause. >> c no && c@"cause" cause
+Before? Give fluid. Inside? Stop the toxic drug. After? Open the way, with a catheter. >> c t1 && c@"Inside" t2 && c@"After" t3
+And do not hurt it more. No contrast. No anti-inflammatory drugs. >> c prot && c@"contrast" nc && c@"anti" nn && p .4
+@draw kill
+What can kill him? Water in the lungs. Acid blood. And a high potassium, because the heart can stop. >> c what && c@"lungs" lun && c@"Acid" ac && c@"potassium" pot && c@"stop" stop && p .3
+So when do we call the machine? The dialysis. Four reasons. >> c mach && c@"dialysis" dia && c@"Four" four
+Too much water, and the diuretics do not work. An inflamed pericardium. A dangerous potassium. Dangerous acid. >> c r1 && c@"pericardium" r2 && c@"potassium" r3 && c@"Dangerous acid" r4 && p .5
+@draw exam
+True, or false? >> c part && p .9
+The most common cause is before the kidney. >> c q1 && p 2.4
+True. Prerenal. And it can come back. >> c a1 && p .7
+No urine? So he needs dialysis, now. >> c q2 && p 2.4
+False. Look for water, pericarditis, potassium, or acid. >> c a2 && p .7
+The collecting duct takes back most of the sodium. >> c q3 && p 2.4
+False. Only three percent. The proximal tubule takes sixty five. >> c a3 && p .7
+When the kidney stops, calcium goes up. >> c q4 && p 2.4
+False. Potassium and phosphate go up. Calcium goes down. >> c a4 && p .7
+Angiotensin two closes the entry more than the exit. >> c q5 && p 2.4
+False. It closes the exit more. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Two taps. Angiotensin two closes the exit. >> c k1
+Two. The sodium. Sixty five, twenty five, five, three. >> c k2
+Three. Before, inside, after. And before becomes inside, if you wait. >> c k3
+Four. The creatinine. One and a half, two, three. >> c k4
+Five. Dialysis. Water, pericardium, potassium, acid. >> c k5 && p .5
+@draw end
+And our old man? His kidneys were only thirsty. >> c pat && c@"thirsty" thirsty
+We gave water, on time. And the first drop came back. >> c water && c@"drop" drop && p 4.5
