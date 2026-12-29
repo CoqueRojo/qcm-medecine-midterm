@@ -1,0 +1,133 @@
+!title: The immune system
+!sub: Vital Functions
+@draw hook
+A nail goes into your foot. >> c@"nail" nail && p .5
+It is dirty. The bacteria are inside you now. >> c dirty && c@"inside" inside && p .4
+But next week, you will be fine. You will not even remember it. >> c@"fine" fine
+So somebody did the work. Two armies. >> c some && c@"Two" two && p .5
+The immune system. >> c title && p 2.4
+@draw armies
+The first army is always ready. It answers in hours. This is innate immunity. >> c first && c@"hours" hours && c@"innate" innate
+The second army is slow. It needs days. But it is precise, and it remembers. This is adaptive immunity. >> c second && c@"days" days && c@"remembers" rem && c@"adaptive" adap
+And where do the lymphocytes wait? Not in the blood. Most of them are in the lymph nodes. Then, in the spleen. >> c where && c@"blood" blood && c@"nodes" nodes && c@"spleen" spleen && p .5
+@draw alarm
+Part one. The first army. >> c part && p .9
+Look under the skin. The skin is the wall. But the nail made a hole in it. >> c wall && c@"hole" hole
+Behind the wall, the guards are waiting. The macrophage. The dendritic cell. And the mast cell. >> c guards && c@"macrophage" mac && c@"dendritic" den && c@"mast" mast
+The macrophage does not know the name of the enemy. It feels a shape that many microbes share. We call it a {PAMP|pamp}. >> c@"feels" feel && c@"PAMP" pamp
+It also feels the pieces of our broken cells. This is a {DAMP|damp}. D, like damage. >> c@"pieces" pieces && c@"DAMP" damp
+Its sensors wait in three places. On the surface, in the endosome, and in the cytosol. >> c sens && c@"surface" s1 && c@"endosome" s2 && c@"cytosol" s3 && p .5
+@draw shout
+The macrophage cannot win alone. So it shouts. Its words are the cytokines. >> c alone && c@"shouts" shouts && c@"cytokines" cyt
+{TNF and IL-1|T N F, and I L one}, say alarm. You get fever. >> c tnf && c@"fever" fever
+{IL-6|I L six} calls the liver. It makes the acute phase proteins. >> c il6 && c@"acute" acute
+And {IL-10|I L ten}, with {TGF|T G F} beta, say calm down. >> c il10 && c@"calm" calm && p .5
+@draw roll
+The blood hears the alarm. The neutrophil arrives first. >> c hear && c@"neutrophil" neu
+But the blood is fast. How does the cell stop? >> c fast && p .4
+The selectins are like velcro. The cell slows down, and it rolls. >> c sel && c@"rolls" rolls
+Then, chemokines switch on its integrins. They are like glue. The cell stops. >> c chem && c@"integrins" integ && c@"stops" stops
+And it goes out, between two cells. >> c out && p .8
+Remember. Selectins roll. Integrins stick. >> c rem && c@"Selectins" r1 && c@"Integrins" r2 && p .6
+@draw eat
+Now, dinner. The neutrophil closes a bag around the microbe. This is the phagosome. >> c din && c@"closes" close && c@"phagosome" phs
+A lysosome joins the bag. It becomes a phagolysosome. And here, the microbe dies. >> c lys && c@"phagolysosome" phl && c@"dies" dies
+The neutrophil burns it with oxygen. It is fast, and it lives one or two days. >> c burn && c@"lives" live1
+The macrophage uses nitric oxide. And it can live for years. >> c no && c@"years" years && p .5
+@draw comp
+There is also a weapon in the blood. Complement. It works like dominoes. >> c weap && c@"Complement" comp && c@"dominoes" dom
+It has three ways to start. The microbe itself. An antibody. Or a lectin. They all meet at {C3|C three}. >> c ways && c@"microbe" w1 && c@"antibody" w2 && c@"lectin" w3 && c@"meet" meet
+Then, three effects. {C3a and C5a|C three A, and C five A}. A, like alarm. >> c eff && c@"alarm" ala
+{C3b|C three B}. B, like butter. It covers the microbe, and it is easier to eat. This is opsonisation. >> c c3b && c@"covers" cover && c@"opsonisation" ops
+And {C5b to C9|C five B, to C nine}, make a hole. The microbe bursts. >> c mac && c@"hole" hole && c@"bursts" burst && p .7
+@draw virus
+But what if the enemy is a virus? It hides inside your cell. >> c vir && c@"hides" hides
+The sick cell warns its neighbours, with interferon alpha and beta. They close their doors. The virus cannot make copies. >> c@"warns" warn && c@"interferon" ifn && c@"close" doors
+Then the {NK|N K} cell comes. It checks the identity cards. A healthy cell shows its card, {MHC I|M H C one}. >> c nk && c@"checks" check && c@"shows" card
+No card? The {NK|N K} cell kills. >> c nocard && c@"kills" kills && p .4
+Be careful. It is a lymphocyte, but it is in the first army. >> c care && c@"first" firsta && p .5
+@draw quiz1
+Stop, and think. Which one is the butter? {C3a, or C3b|C three A, or C three B}? >> c q && c@"butter" a && c@"or" b && p 2.6
+{C3b|C three B}. {C3a|C three A} is the alarm. >> c ans && p .7
+@draw bridge
+Part two. The second army. >> c part && p .9
+The dendritic cell takes a piece of the enemy. It travels to the lymph node. >> c take && c@"travels" trav && c@"node" node
+There, it looks for the right lymphocyte. One key, one lock. >> c look && c@"key" key
+But this lymphocyte needs two signals. One, the antigen. Two, the danger. >> c two && c@"antigen" s1 && c@"danger" s2
+No danger, no war. So the body does not attack itself. >> c nowar && c@"attack" self
+Then it multiplies. That is why it takes days. >> c multi && c@"days" days && p .5
+@draw sold
+Three soldiers. The {B|bee} cell is for the enemy outside the cells. It shoots antibodies. >> c three && c@"cell" bcell && c@"shoots" shoot
+The helper {T|tea}, {CD4|C D four}. Look at this macrophage. It has eaten a microbe, but the microbe is still alive. >> c help && c@"macrophage" hmac && c@"alive" alive
+The helper gives interferon gamma. The macrophage wakes up, and it kills. >> c gam && c@"wakes" wakes
+And the killer {T|tea}, {CD8|C D eight}. The virus is inside a cell, and the antibody cannot enter. >> c kil && c@"virus" kvir && c@"cannot" cannot
+The killer makes a hole with perforin, and sends granzyme. The cell dies in silence. This is apoptosis. >> c perf && c@"granzyme" granz && c@"apoptosis" apo && p .5
+@draw eight
+Now, the trick for the exam. The answer is always eight. >> c trick && c@"eight" eight
+{CD4|C D four} reads {MHC II|M H C two}. Four times two, eight. >> c four && c@"times" f8
+{CD8|C D eight} reads {MHC I|M H C one}. Eight times one, eight. >> c ate && c@"times" e8 && p .7
+@draw memory
+After the war, some soldiers stay. They remember. >> c stay && c@"remember" rem
+First time with the enemy {X|ex}. The answer is slow, and low. >> c x1 && c@"slow" slow
+Second time. It is fast, and high. >> c x2 && c@"fast" fast
+But for a new enemy, {Y|why}, it is slow again. You only remember an enemy you know. >> c y1 && c@"only" only
+Four properties. Special Doctors Memorise Names. >> c prop && c@"Doctors" m2 && c@"Memorise" m3 && c@"Names" m4
+Specificity. Diversity. Memory. And non reactivity to self. >> c p1 && c@"Diversity" p2 && c@"Memory" p3 && c@"non" p4 && p .6
+@draw dog
+Part three. When the army goes wrong. >> c part && p .9
+Think of a guard dog. It can make three mistakes. >> c dog && c@"three" three
+It sleeps. This is immunodeficiency. >> c sleep && c@"immunodeficiency" d1
+It barks at the postman. This is allergy. >> c bark && c@"allergy" d2
+Or it bites its own tail. This is autoimmunity. >> c bite && c@"autoimmunity" d3 && p .5
+@draw weak
+Mistake one. The army is too weak. From birth, it is primary. It is in the genes. >> c weak && c@"birth" birth && c@"genes" genes
+The most common is {IgA|I G A} deficiency. Often, there is no sign at all. >> c iga && c@"sign" nosign
+The most serious is {SCID|skid}. No {T|tea} cells, and no {B|bee} cells. It is an emergency. >> c scid && c@"No" not && c@"emergency" emer
+The child needs a bone marrow transplant. And never a live vaccine. >> c marrow && c@"never" never
+Later in life, it is secondary. {HIV|H I V} destroys the {CD4|C D four} cells. Or it is a drug, or diabetes. >> c sec && c@"destroys" hiv && c@"drug" drug && c@"diabetes" diab && p .5
+@draw allergy
+Mistake two. The army is too strong. A girl eats her first peanut. Nothing happens. >> c strong && c@"peanut" pea && c@"Nothing" noth
+But her {B|bee} cells made {IgE|I G E}. And the {IgE|I G E} sits on the mast cells. The bomb is ready. >> c ige && c@"sits" sits && c@"bomb" bomb
+The second peanut. In minutes, the mast cells open. Histamine comes out. >> c sec && c@"open" open && c@"Histamine" hist
+The vessels open, and the pressure falls. The bronchi close, and she cannot breathe. This is anaphylaxis. >> c vess && c@"pressure" press && c@"bronchi" bron && c@"anaphylaxis" ana && p .4
+What do you do first? Adrenaline, in the muscle of the thigh. >> c what && c@"Adrenaline" adr && c@"thigh" thigh
+It closes the vessels, and it opens the bronchi. >> c fix && c@"opens" fix2
+Then, legs up, oxygen, and fluids. Antihistamines come after. They do not save her. >> c legs && c@"oxygen" oxy && c@"Antihistamines" anti && p .6
+@draw self
+Mistake three. The army attacks its own body. >> c own
+In lupus, antibodies attack {DNA|D N A}. The skin, the joints and the kidneys are sick. >> c lup && c@"skin" l1 && c@"joints" l2 && c@"kidneys" l3
+In multiple sclerosis, {T|tea} cells attack one thing. The myelin of the nerves in the brain and the cord. >> c ms && c@"myelin" mye
+And in type one diabetes, killer {T|tea} cells destroy the beta cells of the pancreas. >> c dm && c@"beta" beta && p .5
+@draw tumor
+Part four. The doctor turns the volume. >> c part && p .9
+First, cancer. The tumour cell hides its card, {MHC I|M H C one}. The killer {T|tea} is blind. >> c can && c@"hides" hide && c@"blind" blind
+But who looks for a cell with no card? The {NK|N K} cell. >> c who && p .9 && c@"The" nk
+The tumour has another trick. It pushes the brake of the {T|tea} cell. Immunotherapy takes the brake off. >> c brake && c@"Immunotherapy" immu && p .5
+@draw volume
+Volume up. A vaccine shows the enemy, but without the disease. The memory stays. >> c up && c@"shows" vac && c@"memory" mem
+Volume down. A graft is a stranger. Rejection has three clocks. >> c down && c@"stranger" graft && c@"clocks" clocks
+In minutes, old antibodies. The vessels are blocked. >> c k1
+In days or weeks, the {T|tea} cells. >> c k2
+In months or years, a slow fibrosis. >> c k3
+So we give cyclosporine, or tacrolimus. They stop the {T|tea} cells. The price is infections, and cancers. >> c drug && c@"price" price && p .6
+@draw exam
+Last part. True or false? >> c part && p .9
+The {NK|N K} cell is in the second army. >> c q1 && p 2.4
+False. It is a lymphocyte, but it is innate. >> c a1
+There are macrophages in the blood. >> c q2 && p 2.4
+False. In the blood, it is a monocyte. >> c a2
+{CD8|C D eight} reads {MHC I|M H C one}. >> c q3 && p 2.4
+True. Eight times one, eight. >> c a3
+The first peanut gives the anaphylaxis. >> c q4 && p 2.4
+False. The first one only prepares the {IgE|I G E}. >> c a4
+Fever, with high neutrophils. Think of bacteria. >> c q5 && p 2.4
+True. With a virus, they are usually normal. >> c a5 && p .8
+@draw recap
+Before you go, keep five things. >> c keep
+One. Innate is hours. Adaptive is days, with a memory. >> c k1
+Two. {C3a|C three A}, alarm. {C3b|C three B}, butter. {C5b to C9|C five B, to C nine}, the hole. >> c k2
+Three. {CD4|C D four}, {MHC II|M H C two}. {CD8|C D eight}, {MHC I|M H C one}. And {NK|N K}, no card. >> c k3
+Four. Allergy is {IgE|I G E}, and mast cells. Adrenaline first, in the thigh. >> c k4
+Five. Rejection. Minutes, antibodies. Days, {T|tea} cells. Years, fibrosis. >> c k5 && p .8
+@draw end
+Now, look at your foot. The hole is closed. And tonight, the two armies are still awake. >> c foot && c@"closed" closed && c@"awake" awake

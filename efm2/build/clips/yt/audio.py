@@ -54,23 +54,57 @@ def plane(d): t=tt(d); return (lp(rnd.normal(size=len(t)),420,4)*2.2+.12*np.sin(
 P=lambda x,t,g=1,pan=0:add(F,x,t,pan,g)
 for k,c in C.items():
     if 'part' in c: L=T['S'][[s['id'] for s in T['S']].index(k)]['L']; P(whoosh(),S0[k]-.1,.5); P(ding((523,784)),S0[k]+.2,.22); P(whoosh(.8,500,3200),L[1]['t']-.6,.36)
-h=C['hook']; P(splash(),h['under']-.45,.55); [P(bub(),h['under']+.3+i*.37+.1*(i%3),.3,(-.4,.3)[i%2]) for i in range(8)]; P(whoosh(1.1,250,1500),h['inner']-.5,.32); P(popS(),h['machine']-.15,.3); P(whoosh(1.3,200,2200),h['title']-.5,.45); P(ding((523,659,784)),h['title']+.05,.28)
-w=C['walls']; [P(whoosh(1.1,220,1300),w[q]-.25,.24) for q in('outside','up','down','front','back','inside')]
-w=C['walk']; [P(whoosh(.6,350,2600),w[q]-.5,.3) or P(popS(500),w[q]-.05,.3) for q in('up','down','front','back','inside','outside')]
-SK={'part','walk'}
-for k,c in C.items():
-    if k in('walk','hook','quiz1','exam','recap'): continue
-    last=-9
-    for q,t in sorted(c.items(),key=lambda z:z[1]):
-        if q in SK or t-last<.55: continue
-        P(popS(560+40*(len(q)%5)),t,.13,(-.2,.2)[len(q)%2]); last=t
-z=C['quiz1']; [P(popS(),z[q],.3) for q in 'ab']; [P(tick(),z['ans']-3.05+i,.3) for i in range(3)]; P(ding(),z['ans'],.4)
-z=C['exam']
-for i in range(1,6): P(popS(),z[f'q{i}']-.2,.25); [P(tick(),z[f'a{i}']-2.3+j*.8,.28) for j in range(3)]; P(ding() if i in(3,5) else wrong(),z[f'a{i}']-.02,.38 if i in(3,5) else .3)
-m=C['machine']; P(thud(110),m['flat']-.12,.35); P(thud(65),m['heel']+.02,.6); P(thud(48)+.0,m['hole']-.38,.6)
-z=C['tube']; P(plane(3.9),z['plane']-.6,.22); P(bub(),z['swallow']+.15,.5); P(popS(300),z['opens'],.5); P(whoosh(.7,600,2500),z['passes'],.25); P(ding((659,880)),z['ok'],.25)
-z=C['recap']; [P(popS(500+60*i),z[f'k{i}']-.2,.32) for i in range(1,6)]
-P(whoosh(1.4,200,1800),C['end']['inner']-.6,.35); P(ding((523,659,784,1047)),C['end']['inner']+1.7,.3)
+def pops(SK,skip):
+    for k,c in C.items():
+        if k in skip: continue
+        last=-9
+        for q,t in sorted(c.items(),key=lambda z:z[1]):
+            if q in SK or t-last<.55: continue
+            P(popS(560+40*(len(q)%5)),t,.13,(-.2,.2)[len(q)%2]); last=t
+def quizzes(good):
+    z=C['quiz1']; [P(popS(),z[q],.3) for q in z if q!='ans']; [P(tick(),z['ans']-3.05+i,.3) for i in range(3)]; P(ding(),z['ans'],.4)
+    z=C['exam']
+    for i in range(1,6): P(popS(),z[f'q{i}']-.2,.25); [P(tick(),z[f'a{i}']-2.3+j*.8,.28) for j in range(3)]; P(ding() if i in good else wrong(),z[f'a{i}']-.02,.38 if i in good else .3)
+    z=C['recap']; [P(popS(500+60*i),z[f'k{i}']-.2,.32) for i in range(1,6)]
+def squish(): t=tt(.35); return bp(rnd.normal(size=len(t)),250,1500)*np.minimum(1,t/.01)*np.exp(-t*13)+.5*np.sin(2*np.pi*(190*t-160*t*t))*np.exp(-t*11)
+def bark():
+    t=tt(.24); f=430*np.exp(-t*5)+170; ph=2*np.pi*np.cumsum(f)/SR; return bp(sum(np.sin(ph*k)/k for k in range(1,9))+.5*rnd.normal(size=len(t)),350,2600)*np.minimum(1,t/.008)*np.exp(-t*13)
+def snore(): t=tt(1.5); return lp(rnd.normal(size=len(t))*(1+.8*np.sign(np.sin(2*np.pi*26*t))),520)*np.sin(np.pi*t/1.5)**2
+def alarmS(): t=tt(.9); return lp(np.sin(2*np.pi*(620*t+90/6/6.28*np.sin(2*np.pi*3*t)*2)),2500)*np.minimum(1,t/.03)*np.exp(-t*2.5)
+def zap(): t=tt(.4); return bp(rnd.normal(size=len(t)),900,6000)*np.exp(-t*9)*np.minimum(1,t/.004)
+def fx_immune():
+    g=lambda s,q:C[s][q]
+    h=C['hook']; P(whoosh(1.1,250,1500),h['inside']-.6,.35); P(thud(90),S0['hook']+.7,.6); P(ding((523,659)),h['fine'],.25); P(whoosh(1.3,200,2200),h['title']-.5,.45); P(ding((523,659,784)),h['title']+.05,.28)
+    [P(popS(700+60*(i%4)),g('sold','shoot')+i*.07,.13,(-.4,.4)[i%2]) for i in range(20)]
+    [P(popS(480+50*i),g('bridge','multi')+.1+i*.5,.3) for i in range(6)]
+    P(squish(),g('sold','perf'),.5); P(whoosh(.9,1800,300),g('sold','apo')-.4,.3); [P(ding((784,1175)),g('eight',q)-.1,.24) for q in('eight','f8','e8')]
+    P(snore(),g('dog','sleep')+.1,.5); [P(bark(),g('dog','bark')-.1+i*.42,.75) for i in range(3)]; P(squish(),g('dog','bite')+.1,.5); P(bark()*.6,g('dog','bite')+.5,.5)
+    P(zap(),g('weak','hiv')+.8,.35); P(thud(60),g('allergy','bomb')-.1,.5); P(thud(45),g('allergy','open'),.8); P(zap(),g('allergy','open'),.4); P(whoosh(.8,1800,300),g('allergy','press')-.2,.3); P(whoosh(.6),g('allergy','adr')-.4,.35); P(ding((523,659,784)),g('allergy','fix2')+.2,.28)
+    P(whoosh(.8,1600,300),g('tumor','hide')-.1,.3); P(squish(),g('tumor','nk')+.6,.6); P(thud(80),g('tumor','brake')+.7,.6); P(ding((587,880)),g('tumor','immu')+.4,.28); P(whoosh(1,300,2600),g('volume','up')-.2,.35); P(whoosh(1,2600,300),g('volume','down')-.2,.35)
+    [P(tick(),g('volume',q)+i*.18,.3) for q in('k1','k2','k3') for i in range(4)]
+    P(ding((523,659,784,1047)),g('end','awake')+2.1,.3)
+    for s,q,f,a in EX: P(f(),g(s,q),a)
+    pops({'part'},('hook','quiz1','exam','recap','dog','volume')); quizzes((3,5))
+EX=[('shout','shouts',alarmS,.45),('shout','tnf',alarmS,.35),('eat','din',squish,.55),('eat','close',squish,.3),('eat','burn',zap,.4),('comp','ala',alarmS,.4),('comp','burst',squish,.6),('comp','hole',thud,.5),('virus','warn',alarmS,.35),('virus','kills',squish,.6),('roll','stops',thud,.4)]
+if key=='immune': fx_immune()
+else:
+    h=C['hook']; P(splash(),h['under']-.45,.55); [P(bub(),h['under']+.3+i*.37+.1*(i%3),.3,(-.4,.3)[i%2]) for i in range(8)]; P(whoosh(1.1,250,1500),h['inner']-.5,.32); P(popS(),h['machine']-.15,.3); P(whoosh(1.3,200,2200),h['title']-.5,.45); P(ding((523,659,784)),h['title']+.05,.28)
+    w=C['walls']; [P(whoosh(1.1,220,1300),w[q]-.25,.24) for q in('outside','up','down','front','back','inside')]
+    w=C['walk']; [P(whoosh(.6,350,2600),w[q]-.5,.3) or P(popS(500),w[q]-.05,.3) for q in('up','down','front','back','inside','outside')]
+    SK={'part','walk'}
+    for k,c in C.items():
+        if k in('walk','hook','quiz1','exam','recap'): continue
+        last=-9
+        for q,t in sorted(c.items(),key=lambda z:z[1]):
+            if q in SK or t-last<.55: continue
+            P(popS(560+40*(len(q)%5)),t,.13,(-.2,.2)[len(q)%2]); last=t
+    z=C['quiz1']; [P(popS(),z[q],.3) for q in 'ab']; [P(tick(),z['ans']-3.05+i,.3) for i in range(3)]; P(ding(),z['ans'],.4)
+    z=C['exam']
+    for i in range(1,6): P(popS(),z[f'q{i}']-.2,.25); [P(tick(),z[f'a{i}']-2.3+j*.8,.28) for j in range(3)]; P(ding() if i in(3,5) else wrong(),z[f'a{i}']-.02,.38 if i in(3,5) else .3)
+    m=C['machine']; P(thud(110),m['flat']-.12,.35); P(thud(65),m['heel']+.02,.6); P(thud(48)+.0,m['hole']-.38,.6)
+    z=C['tube']; P(plane(3.9),z['plane']-.6,.22); P(bub(),z['swallow']+.15,.5); P(popS(300),z['opens'],.5); P(whoosh(.7,600,2500),z['passes'],.25); P(ding((659,880)),z['ok'],.25)
+    z=C['recap']; [P(popS(500+60*i),z[f'k{i}']-.2,.32) for i in range(1,6)]
+    P(whoosh(1.4,200,1800),C['end']['inner']-.6,.35); P(ding((523,659,784,1047)),C['end']['inner']+1.7,.3)
 F=F[:N]
 # --- mix: the music goes down under the voice
 e=sosfiltfilt(butter(1,1.6,'lp',fs=SR,output='sos'),(env[:N]>.012).astype(float)).clip(0,1); duck=(1-.62*e)[:,None]
