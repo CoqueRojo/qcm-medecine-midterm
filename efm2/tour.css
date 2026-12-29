@@ -1,0 +1,46 @@
+/* EFM2 · the tour of the site (tour.js): the page behind, what is explained in the light, one card that never moves */
+.tu{position:fixed;inset:0;z-index:450}
+.tu-veil{position:absolute;inset:0}
+.tu.mid .tu-veil,.tu:has(.tu-spot[hidden]) .tu-veil{background:rgba(6,14,22,.62)}
+.tu-spot{position:absolute;border-radius:var(--r3);box-shadow:0 0 0 2px #fff,0 0 0 200vmax rgba(6,14,22,.62);pointer-events:none}
+.tu-spot[hidden]{display:none}
+.tu-card{position:absolute;left:50%;bottom:21px;transform:translateX(-50%);box-sizing:border-box;width:min(560px,calc(100vw - 26px));max-height:calc(100dvh - 42px);overflow:auto;padding:13px 21px 21px;border-radius:var(--r4);background:var(--card);color:var(--ink);box-shadow:var(--sh3)}
+[data-theme=dark] .tu-card{box-shadow:0 0 0 1px var(--line2),var(--sh3)}
+.tu.mid .tu-card{top:50%;bottom:auto;width:min(460px,calc(100vw - 26px));transform:translate(-50%,-50%);padding:34px}
+.tu-card header{display:flex;align-items:center;justify-content:space-between;gap:13px}
+.tu-k{display:flex;flex-wrap:wrap;gap:2px 13px;margin:0;font-size:14px;color:var(--muted)}
+.tu-k b{color:var(--pri-d)}
+.tu-x{min-width:44px;min-height:44px;margin:0 -8px 0 0;padding:0 8px;border:0;background:none;color:var(--muted);font:600 14px var(--sans);cursor:pointer}
+.tu-x:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.tu-card h2{margin:0;font-size:21px;line-height:1.25}
+.tu.mid h2{font-size:27px;font-weight:700;font-stretch:112%;letter-spacing:-.022em;line-height:1.1}
+#tu-x{margin:5px 0 0;font-size:16px;line-height:1.5;text-wrap:pretty}
+.tu.mid #tu-x{margin-top:13px}
+.tu:not(.mid) #tu-x{min-height:72px}
+/* one bar for each part, as tall as a finger */
+.tu-s{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:5px 0}
+.tu-s button{position:relative;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.tu-s button::before,.tu-s i{content:"";position:absolute;left:0;top:20px;height:4px;border-radius:2px}
+.tu-s button::before{width:100%;background:var(--line2)}
+.tu-s i{background:var(--pri)}
+.tu-s button:hover::before{background:var(--muted)}
+.tu-b{display:flex;gap:8px}
+.tu-b .btn{justify-content:center;min-height:44px;text-align:center}
+.tu-b .tu-go{flex:1;order:2}
+.tu.mid .tu-b{flex-wrap:wrap;margin-top:21px}
+.tu.mid .tu-b .tu-go{order:0;flex:1 0 100%}
+.tu.mid .tu-b .btn:not(.tu-go){flex:1}
+.tu-l{margin:21px 0 0;padding:0;list-style:none}
+.tu-l li{display:flex;justify-content:space-between;gap:13px;padding:5px 0;border-top:1px solid var(--line);font-weight:600}
+.tu-l span{color:var(--muted);font-weight:400}
+/* room under the page, so that its last lines can come above the card */
+body.tu-on #app{padding-bottom:60vh}
+@media (max-width:760px){
+  .tu-card{bottom:max(13px,env(safe-area-inset-bottom));padding:8px 13px 13px}
+  .tu.mid .tu-card{padding:21px}
+  .tu.up .tu-card{bottom:calc(89px + env(safe-area-inset-bottom))}
+  .tu:not(.mid) #tu-x{min-height:96px}
+}
+@media (max-height:640px){.tu-l{display:none}}
+@media (prefers-reduced-motion:no-preference){.tu-spot{transition:left .2s,top .2s,width .2s,height .2s}}
+@media print{.tu{display:none}}

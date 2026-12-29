@@ -31,6 +31,7 @@ window.EFM2TOOLS = (() => {
     cards: () => svg(`<g transform="rotate(-9 60 42)">${r('p', 25, 20, 62, 44, 6)}</g><g transform="rotate(5 60 42)">${r('w', 30, 20, 62, 44, 6)}${r('t', 41, 34, 40, 4, 2)}${r('t', 46, 44, 30, 4, 2)}</g>`),
     mark: () => svg('<path class="wt" d="M26 64a34 34 0 0 1 68 0"/><path class="pt" d="M26 64a34 34 0 0 1 48.5-30.8"/><text class="tx" x="60" y="64">14</text><text class="sm tx" x="60" y="77">out of 20</text>'),
     fav: () => svg('<path class="y" d="M60 10l9.7 19.7 21.7 3.2-15.7 15.3 3.7 21.6L60 59.6 40.6 69.8l3.7-21.6L28.6 32.9l21.7-3.2z"/>'),
+    tour: () => svg('<path class="tt" d="M18 62C34 62 34 34 52 34s16 24 34 24"/><circle class="p" cx="18" cy="62" r="8"/><circle class="p" cx="52" cy="34" r="8"/><path class="y" d="M92 20a14 14 0 0 1 14 14c0 10-14 26-14 26S78 44 78 34a14 14 0 0 1 14-14z"/><circle class="w" cx="92" cy="34" r="5"/>'),
     dates: () => svg(r('w', 30, 12, 60, 62, 7) + '<path class="b" d="M37 12h46a7 7 0 0 1 7 7v9H30v-9a7 7 0 0 1 7-7z"/><text x="60" y="58">4</text><text class="sm" x="60" y="69">January</text>')
   };
 
@@ -56,7 +57,8 @@ window.EFM2TOOLS = (() => {
     eve: ['exam', 'What to know and the traps of each chapter, to read just before the exam.', '2026-12-21', () => ''],
     mark: ['exam', 'Your likely mark in each exam if it was today.', '2026-12-21', () => ''],
     fav: ['exam', 'The questions, chapters and cards you starred.', '', () => { const n = X.favs(); return n ? n + ' starred' : ''; }],
-    dates: ['exam', 'The six exams and what each one covers.', '', () => '']
+    dates: ['exam', 'The six exams and what each one covers.', '', () => ''],
+    tour: ['see', 'Every page of the site opened and explained, one after the other.', '2026-12-29', () => 'About 5 minutes']
   };
   const GROUPS = [['do', 'Train'], ['see', 'Look and understand'], ['exam', 'Get ready for the exam']];
   // the row of the home page, in this order
@@ -65,6 +67,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2026-12-29', '#/tour', 'Tour of the site: it opens each page and says what it is for, from the home page to the exam tools. It shows once for each person; start it again here at any time. The site also refreshes by itself when a new version is out', 'Tour of the site: everything there is, explained'],
     ['2026-12-29', '#/s3/phy2/bio', 'Mistakes you reported: checked again with the lectures. Coenzymes (NAD⁺ keeps one proton, FAD two) and eye muscles have a clearer explanation, and the eye question opens the slides with the drawing'],
     ['2026-12-29', '#/final/vf', 'Vital Functions & First Aid, 4 new final exams: the questions of the mock exam are in them, with more on endocrine, kidney, liver and immunity, a little less on the brain, the heart and the lungs, and more questions with two right options. 35 new questions copied from the real ones'],
     ['2026-12-29', '#/mock/vf', 'Mock exam of Vital Functions & First Aid: the 25 questions sent on Evalbox, with the correction and the slide of each answer. Tested on Evalbox: 22.5 out of 25', 'Mock exams: the Vital Functions & First Aid paper'],

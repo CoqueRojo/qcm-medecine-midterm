@@ -56,6 +56,7 @@ const EFM2 = (() => {
   const DUEL = window.EFM2DUEL;   // a duel with a friend (duel.js)
   const LOAD = window.EFM2LOAD;   // the loading bar, 0 to 100 % (load.js)
   const HOME = window.EFM2HOME;   // the home page (home.js)
+  const TOUR = window.EFM2TOUR;     // the tour of the site, opened once for each person (tour.js)
   const TOOLS = window.EFM2TOOLS;   // the tools: the row of the home page and #/tools (tools.js)
   const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
   const LET = 'ABCDEFGH';
@@ -76,6 +77,15 @@ const EFM2 = (() => {
     if (!S.q || typeof S.q !== 'object') S.q = {}; if (!Array.isArray(S.ex)) S.ex = []; if (!S.pref || typeof S.pref !== 'object') S.pref = {};
     try { ['efm2-sync', 'efm2-admin', 'efm2-hmore'].forEach(k => localStorage.removeItem(k)); } catch (e) { }   // keys of older versions
   }
+  // the question shown by the tour (tour.js): 1 before the answer, 2 corrected, 0 gone. A session of its own, never saved;
+  // the real one waits in DEMO.s and comes back after
+  let DEMO = null;
+  function demo(k) {
+    if (!k) { if (DEMO) { SESS = DEMO.s; DEMO = null; } return; }
+    const q = QBY.a3188; if (!q) return;
+    if (!DEMO) DEMO = { s: SESS };
+    SESS = { mod: q.mod, ids: [q.id], i: 0, mode: 'practice', title: 'Practice · Example', perm: { [q.id]: q.o.map((_, i) => i) }, sel: k > 1 ? { [q.id]: [q.a[0]] } : {}, chk: k > 1 ? { [q.id]: true } : {}, wy: k > 1 ? { [q.id]: 1 } : {}, start: Date.now(), t: Date.now(), dur: 0, done: false, hint: true, back: '#/' };
+  }
   let _ac = null, _acAt = 0;
   // one account save soon: an earlier one already planned is kept, a later one is brought forward
   function pushSoon(ms) {
@@ -90,6 +100,7 @@ const EFM2 = (() => {
   }
   // the session (the QCM in progress or the last one done) goes with the account too: another device opens it where it stopped
   function saveSess(now) {
+    if (DEMO) return;
     if (SESS) SESS.t = Date.now();
     try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { }
     pushSoon(now ? 0 : 2500);
@@ -178,7 +189,7 @@ const EFM2 = (() => {
     return 'gen';   // home, progress, cards due… : counted, but in no module
   }
   function tick() {
-    if (!USER || document.visibilityState !== 'visible' || Date.now() - _act > IDLE) return;
+    if (!USER || TOUR.on() || document.visibilityState !== 'visible' || Date.now() - _act > IDLE) return;
     const d = devId(), day = dayKey(Date.now()), mod = pageMod();
     const T = S.tm = S.tm || {}, D = T[d] = T[d] || {}, X = D[day] = D[day] || {};
     X[mod] = (X[mod] || 0) + TICK;
@@ -440,7 +451,7 @@ const EFM2 = (() => {
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
   const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/mock', 'mock', 'Mock exams'], ['#/guide', 'info', 'Exam guide'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
-    ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates']];
+    ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates'], ['#/tour', 'tour', 'Tour of the site']];
   // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
   function modTools(mid, sid) {
     const l = [], one = subsOf(mid).length < 2, f = one ? '' : sid || '', to = f ? '/' + f : '', many = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
@@ -2573,7 +2584,7 @@ const EFM2 = (() => {
     b.onclick = () => { if (!b.dataset.c) { b.dataset.c = 1; b.textContent = 'Sure? Tap again to erase'; setTimeout(() => { b.dataset.c = ''; b.textContent = 'Reset my progress'; }, 4000); return; }
       // r0 = the date of the reset, kept with the progress: every device drops what is older, even one left open since
       // my settings, the stars on chapters and cards and my own cards stay
-      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, cc: S.cc, rp: S.rp, rpd: S.rpd, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
+      S = { q: {}, ex: [], pref: S.pref, fav: S.fav, mc: S.mc, gl: S.gl, cal: S.cal, cc: S.cc, rp: S.rp, rpd: S.rpd, tour: S.tour, r0: Date.now() }; SESS = null; save(); saveSess(); clearTimeout(_ac); pushAccount(true); stats(); };
   }
 
   /* ---------- account: Google sign-in, progress saved with the account ---------- */
@@ -2618,6 +2629,7 @@ const EFM2 = (() => {
     // duels with friends: the results of both copies
     if (c.qf && typeof c.qf === 'object') QUICK.merge(S.qf = S.qf || {}, c.qf);
     WEAK.merge(S, c);
+    S.tour = TOUR.merge(S.tour, c.tour);
     if (c.du && typeof c.du === 'object') DUEL.merge(S.du = S.du || {}, c.du);
     const cp = c.plan; if (cp && cp.d && Array.isArray(cp.items) && (!S.plan || cp.d > S.plan.d || (cp.d === S.plan.d && (cp.t || 0) < (S.plan.t || 0)))) S.plan = cp;
     return keepSess ? false : mergeSess(cloud);
@@ -2641,7 +2653,7 @@ const EFM2 = (() => {
   }
   // the last QCM used on any device (field X): the one touched last wins. True when this device takes it.
   function mergeSess(cloud) {
-    if (!cloud || typeof cloud.X !== 'string') return false;
+    if (DEMO || !cloud || typeof cloud.X !== 'string') return false;
     let x = null; try { x = JSON.parse(cloud.X); } catch (e) { return false; }
     if (!x || typeof x !== 'object' || !Array.isArray(x.ids) || !x.ids.length) return false;
     if (SESS && (SESS.t || 0) >= (x.t || 0)) return false;
@@ -2668,8 +2680,9 @@ const EFM2 = (() => {
         if (!USER || USER.uid !== uid) return;
         mergeProgress(cloud, true); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
       }
-      if (SESS && !SESS.t) SESS.t = SESS.start || Date.now();
-      await window.EFM2Account.save(uid, { app: 'efm2', v: 3, J: JSON.stringify(S), X: JSON.stringify(SESS || null), t: Date.now() });
+      const sess = DEMO ? DEMO.s : SESS;
+      if (sess && !sess.t) sess.t = sess.start || Date.now();
+      await window.EFM2Account.save(uid, { app: 'efm2', v: 3, J: JSON.stringify(S), X: JSON.stringify(sess || null), t: Date.now() });
       SAVED = { t: Date.now(), err: false };
     } catch (e) { SAVED = { t: SAVED.t, err: true }; console.warn('EFM2: progress not saved to the account', e); }
     savedNote();
@@ -2818,7 +2831,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', guide: 'Exam guide', tools: 'Tools', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
+      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', guide: 'Exam guide', tools: 'Tools', tour: 'Tour of the site', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
       return pg ? pg + (DATA[b] ? ' · ' + mt(b) : '') : 'Home';
     } catch (_) { return a || 'Home'; }
   }
@@ -3789,11 +3802,13 @@ service cloud.firestore {
       else if (a === 'online' && deskOk()) onlineView();
       else if (a === 'reports' && deskOk()) FLAG.view();
       else if (a === 'people' && deskOk()) PPL.view(b && decodeURIComponent(b));
+      else if (a === 'tour') { home(); TOUR.open(); }
       else home();
-      TOOLS.opened(a);
+      if (!TOUR.on()) TOOLS.opened(a);
       FLY = null; sideNav();
       pingSoon();
       document.body.classList.remove('side-open');
+      TOUR.maybe(a);
     };
     const want = pageNeeds(a, b).filter(x => DATA[x] && !extraOk(x) && !lately(x));
     if (want.length) {
@@ -3890,6 +3905,15 @@ service cloud.firestore {
     DUEL.start();
     PPL.init({ S: () => S, user: () => USER, q: id => QBY[id], MODS, DATA, dayKey: t => dayKey(t), timeByDay, qByDay, answerLog, qStats, chState, chSums, streak, esc, tc, hm, fp, fmtDate, fmtDM, modMeta, crumbs, setNav, rulesBox, shareNow: () => share(true), reports: FLAG.out, readReports: FLAG.read });
     FLAG.init({ S: () => S, save, esc, toast, crumbs, setNav, modMeta, tokens, cap, DATA, needMod, rulesBox, q: id => QBY[id], send: () => share(true), people: PPL.people, when: t => PPL.ago(t) });
+    const inExam = () => !!(SESS && isEv(SESS) && SESS.go && !SESS.done && DATA[SESS.mod]);
+    TOUR.init({ S: () => S, esc, dayKey: t => dayKey(t), modMeta, toast, route, demo, save, passLink: (m, s) => PASS.link(m, s), news: () => !!TOOLS.news(),
+      keep: () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } },
+      // the progress of the account has been read (so that a person who has seen it elsewhere is left alone), and no exam is running
+      ready: () => !!USER && (!USER.uid || ACCT === USER.uid) && !inExam(),
+      // the module, part and chapter shown: Anatomy 3 while its exam is to come, then the next exam
+      where: () => { const mm = MODS.find(x => DATA[x.id] && daysLeft(x.date) >= 0) || MODS[0]; if (mm.id === 'anat3') return ['anat3', 'neuro', 'N4']; const s = subsOf(mm.id)[0].id; return [mm.id, s, (SUMS[mm.id + '-' + s] || [])[0]]; } });
+    // moved = the person is changing page. Nothing is cut: a question, a summary being read, a video, a round, the tour
+    window.EFM2UPD.init({ calm: moved => !!USER && !TOUR.on() && !inExam() && !midway() && !/^#\/q/.test(location.hash) && !document.body.classList.contains('fs-open') && (moved || !/^#\/(eve|patient|videos)\/.|\/summary\/./.test(location.hash)) });
     offlineInit();
     applyTheme();
     const tb = $('#themebtn');
