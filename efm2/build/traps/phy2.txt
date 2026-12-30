@@ -95,7 +95,8 @@ a aiphy2B1-03 aiphy2B2a-01 aiphy2B2a-02 finphy2B1-02
 = Synapse: calcium and release | N3a | pc14 pc15 pc16 pc17 | Calcium comes in, the vesicle fuses, the transmitter is removed.
 = Pain fibres and receptors | N4 | pc18 pc19 pc20 pc21 | A-delta = first and fast. C = second and slow.
 = Stress: two systems | N9 | pc28 pc29 pc30 | Sympathetic at once, then CRH, ACTH, cortisol.
-= Muscle: force and the stretch reflex | M4 | mp20 mp21 mp22 mp23 mp24 | More motor units = more force. Spindle = length, tendon organ = tension. The antagonist relaxes.
+= Muscle: force and tetanus | M4 | mp20 mp21 mp22 | More motor units = more force. Tetanus: the calcium stays high.
+= Stretch reflex | M7 | mp23 mp24 | Spindle = length and rate, tendon organ = tension. The agonist contracts, the antagonist relaxes.
 = Eye, ear and balance | N6 | mp13 mp14 mp15 mp17 mp18 | Cornea = most of the power. Base stiff = high sounds. The endolymph lags behind.
 = Muscle: structure and the signal | M1 | pc31 pc32 pc33 pc34 pc35 mp19 mp25 | From fascicle to sarcomere; acetylcholine opens the channel.
 # The right ion, going the wrong way
@@ -128,6 +129,7 @@ a aiphy2N2b-09 aiphy2N2b-02 aiphy2N3b-01 aiphy2N2b-03
 > Each part of the neuron gets the job of another part.
 x pc06 "Protein synthesis" | The cell body. The hillock STARTS the action potential.
 x mp23 "changes in muscle tension" | The Golgi tendon organ. The spindle feels the LENGTH.
+x mp24 "both agonist and antagonist" | Only the agonist contracts. The motor neurons of the antagonist are inhibited, in the spinal cord.
 x mp17 "Lens" | It only adjusts. Most of the power is in the cornea.
 x pc02 "carry impulses away" | The axon does. Dendrites bring signals IN.
 x pc04 "short axon in the cerebral cortex" | Golgi type II. Type I is long.

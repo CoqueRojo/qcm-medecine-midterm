@@ -981,3 +981,29 @@ x Tarui: phosphofructokinase
 ! no PHOSPHOFRUCTOKINASE
 - cramps on exercise
 x McArdle: second wind
+
+## phy2-mus-M7
+= Muscle spindle
+! LENGTH and RATE of stretch, then contraction of the AGONIST
+x Golgi tendon organ: tension
+= Golgi tendon organ
+! TENSION, by Ib fibres: the muscle RELAXES
+x Spindle: length, Ia and II
+= Reciprocal inhibition
+! the motor neurons of the ANTAGONIST are inhibited, by an INTERNEURON
+x Inverse reflex: the antagonist is excited
+= Ia fibre
+! length AND SPEED
+x II: length only
+= γ motor neuron
+! INTRAFUSAL fibres: the spindle stays SENSITIVE
+x The α motor neuron: extrafusal fibres, force
+= Hyporeflexia
+! lesion of the reflex ARC itself
+x Hyperreflexia: lesion above the arc
+= Hyperreflexia
+! lesion ABOVE the arc: CORTICOSPINAL tract
+x Hyporeflexia: the arc
+= Babinski sign
+! the BIG TOE EXTENDS: corticospinal tract; normal before 1½ years
+x Normal adult: all the toes curl under

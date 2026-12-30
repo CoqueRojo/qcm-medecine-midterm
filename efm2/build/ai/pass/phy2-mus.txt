@@ -545,6 +545,7 @@ S: 76
 H: They stand between type 1 and type 2X.
 
 Q: The muscle spindle senses:
+C: mus M7
 + The length of the muscle | And its speed of change.
 - The tension of the tendon | Golgi tendon organ.
 - The pain of the muscle | Free nerve endings.
@@ -553,6 +554,7 @@ E: Intrafusal fibres lie in a capsule, parallel to the other fibres.
 H: The knee reflex starts with a stretch.
 
 Q: The intrafusal fibres of the spindle receive their motor innervation from:
+C: mus M7
 + γ motor neurons | The spindle stays sensitive.
 - α motor neurons | Extrafusal fibres.
 - Ib fibres | Sensory, from the tendon organ.
@@ -561,6 +563,7 @@ E: α for the fibres that make the force, γ for the spindle.
 H: Another Greek letter than the main one.
 
 Q: The Golgi tendon organ sends its signal by Ib fibres. The effect on its own muscle is:
+C: mus M7
 + Inhibition | It works with the spindle for smooth movement.
 - Strong excitation | The spindle.
 - Hypertrophy | Training.
@@ -865,3 +868,328 @@ Q: Exon skipping in Duchenne dystrophy aims to:
 E: Slide 114: this would give a milder form, like Becker.
 S: 114
 H: Some of the 79 exons are not essential.
+
+# CH M7
+Q: A reflex is best described as a response that is:
++ Involuntary and stereotyped | Slide 4.
+- Voluntary and stereotyped | It does not need the will.
+- Involuntary and unpredictable | The same stimulus gives the same answer.
+- Learned and controlled by the cortex | Deliberate motricity.
+E: Slides 3 and 4: elementary, innate, non-voluntary.
+S: 3, 4
+H: Can you decide to stop your knee jerk?
+
+Q: What decides WHICH muscle contracts in a reflex?
++ The precise location of the stimulus | Slide 4.
+- The strength of the stimulus | It decides the amplitude.
+- The duration of the voluntary effort | A reflex is not voluntary.
+- The speed of the motor neuron | It is not the choice of the muscle.
+E: Slide 4: location = which muscle, strength = how much.
+S: 4
+H: Tapping the knee and tapping the heel do not move the same muscle.
+
+Q: A stronger stimulus makes the reflex response:
++ Larger in amplitude | Slide 4: reflexes are graded.
+- Move to another muscle group | This depends on the location.
+- Voluntary instead of automatic | It stays a reflex.
+- Identical, as it is all-or-none | True for one action potential, not for the reflex.
+E: Slide 4: "reflexes therefore are graded behaviors".
+S: 4
+H: All-or-none is for one fibre. And here?
+
+Q: Breathing, locomotion and chewing are examples of:
++ Automatic motor activities | Slide 3: rhythmic, innate, can be modified by the will.
+- Reflex motor activities | Elementary, non-voluntary.
+- Deliberate motor activities | Based on habits and programs.
+- Monosynaptic somatic reflexes | The stretch reflex.
+E: Slide 3: reflex, automatic, deliberate.
+S: 3
+H: They run alone, but you can hold your breath.
+
+Q: Which is an example of an AUTONOMIC reflex?
++ Dilatation of the pupil | Slide 6.
+- Extension of the leg after a tap | Somatic: skeletal muscle.
+- Withdrawal of the foot from a tack | Somatic.
+- Contraction of the biceps under a load | Somatic.
+E: Slide 6: autonomic = organs; somatic = skeletal muscles.
+S: 6
+H: Three of them move a limb.
+
+Q: What is the correct order of a reflex arc?
++ Receptor, afferent neuron, integrating centre, efferent neuron, effector | Slides 7 and 30.
+- Receptor, efferent neuron, integrating centre, afferent neuron, effector | Afferent comes first.
+- Effector, afferent neuron, integrating centre, efferent neuron, receptor | The receptor starts.
+- Integrating centre, receptor, afferent neuron, effector, efferent neuron | The centre is in the middle.
+E: Slide 30: five components.
+S: 7, 30
+H: "Afferent" arrives, "efferent" exits.
+
+Q: Where is the cell body of the afferent neuron of the myotatic reflex?
++ In the spinal ganglion of the dorsal root | Slide 53: neuron in T.
+- In the ventral horn of the spinal cord | Motor neuron.
+- In the capsule of the muscle spindle | Only its endings are there.
+- In the lateral horn of the spinal cord | Autonomic neurons.
+E: Slide 53: afferent = spinal ganglion; efferent = ventral horn.
+S: 53
+H: The sensory neurons do not have their nucleus inside the cord.
+
+Q: Where are the cell bodies of the motor neurons of the myotatic reflex?
++ In the ventral horn | Slide 53.
+- In the dorsal horn | Sensory side.
+- In the dorsal root ganglion | Afferent neuron.
+- In the white matter | Axons only.
+E: Slide 53: grey matter of the anterior horn.
+S: 53
+H: Motor is in front.
+
+Q: What triggers the myotatic reflex?
++ A sudden passive stretch of the muscle | Slide 9.
+- A slow voluntary contraction of the muscle | Not a stretch.
+- A painful stimulus applied to the skin | Withdrawal reflex.
+- A strong tension applied to the tendon organ | Inverse reflex.
+E: Slide 9: the stretch of the muscle belly.
+S: 9
+H: "Myotatic" comes from the Greek for muscle and stretched.
+
+Q: A heavy pitcher is placed on the tray of a waiter. Why does the tray not fall?
++ The biceps is stretched and contracts by reflex | Slide 10.
+- The triceps is stretched and contracts by reflex | It is the antagonist here.
+- The biceps relaxes through its tendon organs | The tray would fall.
+- The cortex orders the contraction in advance | The weight was unexpected.
+E: Slide 10: the spindles of the biceps fire through Ia afferents.
+S: 10
+H: Which muscle keeps the elbow bent?
+
+Q: The TONIC phase of the myotatic reflex is mainly useful to:
++ Maintain the upright posture | Slides 10 to 12.
+- Withdraw the limb from pain | Flexor reflex.
+- Produce rapid voluntary movements | Not a reflex.
+- Stop an excessive tendon tension | Golgi tendon organ.
+E: Slides 11 and 12: against the sagging of the body under gravity.
+S: 11, 12
+H: You stand for one hour without thinking about it.
+
+Q: Which muscles are kept active by the tonic stretch reflex against gravity?
++ Extensors of the neck, trunk and lower limbs | Slide 12.
+- Flexors of the neck, trunk and lower limbs | They would bend the body.
+- Extensors of the fingers and of the wrist | Not the posture.
+- Smooth muscles of the digestive tract | Autonomic.
+E: Slide 12: the anti-gravity muscles.
+S: 12
+H: Your head tends to fall forward. Which muscles hold it?
+
+Q: The PHASIC phase of the myotatic reflex is:
++ A transient contraction after a rapid change in length | Slide 13.
+- A lasting contraction that keeps the posture | Tonic phase.
+- A lasting relaxation after a rise in tension | Not this reflex.
+- A transient relaxation after a rapid change in length | It contracts.
+E: Slide 13: impact on the tendon, Ia afferents.
+S: 13
+H: Think of the hammer: how long does the kick last?
+
+Q: Which is NOT a role of the myotatic reflex?
++ Making the muscle relax when its tension is too high | The Golgi tendon organ.
+- Maintaining a proper muscle tone at rest | Slide 15.
+- Adjusting coordinated contractions to keep the posture | Slide 15.
+- Preventing injury by opposing the overstretching of muscles | Slide 15.
+E: Slide 15: tone, posture, exercise, protection.
+S: 15, 52
+H: Does the stretched muscle contract or relax?
+
+Q: How many synapses link the afferent to the motor neuron of the stretched muscle in the cord?
++ One | Slides 46 and 47.
+- Two | The second one of the arc is the neuromuscular junction.
+- Three | No.
+- None | Two neurons need a synapse.
+E: Slide 47: one neuro-neuronal synapse, then the neuromuscular junction.
+S: 46, 47
+H: The word starts with "mono".
+
+Q: In the knee jerk, what happens to the hamstrings?
++ They relax because their motor neurons are inhibited | Slides 26 and 48.
+- They contract because their motor neurons are excited | They would block the kick.
+- They relax because their spindles are destroyed | No.
+- They contract because the cortex stabilises the knee | The cord works alone.
+E: Slide 26, steps 5 to 7.
+S: 26, 48
+H: They bend the knee. Would they help or oppose the kick?
+
+Q: The inhibition of the antagonist in the stretch reflex passes by:
++ An inhibitory interneuron of the spinal cord | Slide 31.
+- A direct synapse of the Ia fibre on the antagonist muscle | A Ia fibre never reaches the muscle fibres.
+- A descending order of the motor cortex | A spinal reflex.
+- An inhibitory neuron of the cerebellum | No.
+E: Slide 31: two synapses in the CNS and one interneuron.
+S: 31
+H: The Ia fibre only excites. Who changes the sign?
+
+Q: How is the muscle spindle placed in the muscle?
++ In parallel with the extrafusal fibres | Slide 37.
+- In series between the muscle and the tendon | Golgi tendon organ.
+- Around the capsule of the joint | Joint receptor.
+- Under the sarcolemma of each fibre | No.
+E: Slide 37: so it follows the length of the muscle.
+S: 37
+H: It gets longer at the same time as its neighbours.
+
+Q: The central (equatorial) part of an intrafusal fibre:
++ Contains the nuclei and does not contract | Slide 40.
+- Contains the nuclei and contracts strongly | The poles contract.
+- Has no nuclei and no sensory endings | It has both.
+- Is innervated by the α motor neurons | Extrafusal fibres.
+E: Slide 40: contractile poles, non-contractile centre.
+S: 40
+H: The sensor is in the middle; the motors are at the ends.
+
+Q: Which intrafusal fibres usually receive the group II endings?
++ Nuclear chain fibres | Slide 42.
+- Dynamic nuclear bag fibres | Ia only.
+- Extrafusal fibres | They have no sensory endings.
+- Collagen fibres of the tendon | Ib endings.
+E: Slide 42: II = static response, length.
+S: 42
+H: Static information comes from the thin fibres with nuclei in a row.
+
+Q: The Ia fibre of the spindle gives information about:
++ The length and the speed of stretch | Slide 42.
+- The length of the muscle at rest only | Group II.
+- The tension of the tendon only | Ib.
+- The temperature and the pain | Free nerve endings.
+E: Slide 42: dynamic and static.
+S: 42
+H: It is the "complete" fibre of the spindle.
+
+Q: During the contraction of the muscle, without γ activity, the firing of the spindle:
++ Declines, because the spindle is unloaded | Slides 43 and 50.
+- Increases, because the spindle is stretched | This is during stretch.
+- Does not change, as the spindle is in the tendon | It is in the muscle belly.
+- Declines, because the Ia fibre is cut | No.
+E: Slide 43: up during stretch, down during contraction.
+S: 43, 50
+H: The muscle shortens: is the spindle tight or slack?
+
+Q: What is the role of the γ motor neurons?
++ To keep the muscle spindle sensitive | Slide 49.
+- To make the main force of the muscle | α motor neurons.
+- To carry the length signal to the cord | Ia and II.
+- To inhibit the antagonist muscle | Inhibitory interneuron.
+E: Slides 49 to 51: they contract the ends of the intrafusal fibres.
+S: 49, 51
+H: A slack string gives no sound. Who tightens it?
+
+Q: α–γ coactivation means that during a contraction:
++ Extrafusal and intrafusal fibres shorten together | Slide 51.
+- Extrafusal fibres shorten and intrafusal fibres lengthen | The spindle would not follow.
+- The agonist and the antagonist contract together | Reciprocal inhibition prevents it.
+- The spindle and the tendon organ are silent | The spindle stays active.
+E: Slide 51: the length of the spindle is adjusted to the muscle.
+S: 50, 51
+H: Two motor orders leave the cord at the same time. For which fibres?
+
+Q: A gymnast walks on a balance beam. To make the spindles more responsive, the brain:
++ Increases the activity of the γ motor neurons | Slide 55.
+- Decreases the activity of the γ motor neurons | Less sensitive.
+- Blocks the Ia afferents of the leg muscles | No reflex at all.
+- Increases the activity of the Ib afferents | They are sensory, from the tendon.
+E: Slide 55: more γ output when the movement is fast and difficult.
+S: 55
+H: Which neurons tighten the spindle?
+
+Q: Compared with the α motor neurons, the γ motor neurons:
++ Conduct more slowly and innervate intrafusal fibres | Slide 56: 10 to 45 m/s.
+- Conduct faster and innervate intrafusal fibres | They are smaller.
+- Conduct more slowly and innervate extrafusal fibres | α.
+- Conduct faster and innervate the tendon organ | It has no motor nerve.
+E: Slide 56: α 55 to 90 m/s, γ 10 to 45 m/s.
+S: 49, 56
+H: They come from SMALL motor neurons.
+
+Q: In the inverse stretch reflex, the muscle that pulls too hard:
++ Relaxes, while its antagonist is excited | Slide 52.
+- Contracts, while its antagonist is inhibited | Stretch reflex.
+- Relaxes, while its antagonist is inhibited | The antagonist is excited.
+- Contracts, while its antagonist is excited | No.
+E: Slide 52: Golgi tendon organ, Ib, polysynaptic.
+S: 32, 52
+H: "Inverse": both effects of the stretch reflex are reversed.
+
+Q: The stretch reflex and the inverse stretch reflex differ in the number of central synapses:
++ Monosynaptic for the first, polysynaptic for the second | Slide 52.
+- Polysynaptic for the first, monosynaptic for the second | Reversed.
+- Monosynaptic for both of them, without any interneuron | Not for the tendon organ.
+- Polysynaptic for both of them, with one interneuron each | Not for the spindle.
+E: Slides 31, 32 and 52.
+S: 31, 32, 52
+H: Only one of the two has no interneuron on the way to its own muscle.
+
+Q: You step on a tack with the right foot. The crossed extensor reflex:
++ Extends the left leg to support the body | Slide 34.
+- Extends the right leg to push the tack | The right leg is withdrawn.
+- Flexes the left leg to leave the ground | You would fall.
+- Flexes both legs at the same time | You would fall.
+E: Slide 34: flexors on one side, extensors on the other.
+S: 33, 34
+H: You lift one foot. What must the other leg do?
+
+Q: Hyporeflexia usually indicates a lesion of:
++ The two-neuron reflex arc itself | Slide 17.
+- The corticospinal tract above the arc | Hyperreflexia.
+- The cerebellum or its peduncles | Not on the slide.
+- The occipital cortex | Vision.
+E: Slide 17: a component of the arc is damaged.
+S: 17
+H: If one link of the chain is cut, what is left of the answer?
+
+Q: Hyperreflexia with repeating (clonic) reflexes suggests:
++ A lesion of the descending pathways above the reflex level | Slide 17.
+- A lesion of the afferent fibres of the reflex arc | Weak reflex.
+- A lesion of the neuromuscular junction of the muscle | Weak response.
+- A lesion of the motor neurons of the ventral horn | Weak reflex.
+E: Slide 17: suprasegmental lesion.
+S: 17
+H: The arc works too well: what is no longer controlling it?
+
+Q: A reflex noted 2+ is:
++ Normal | Slide 21.
+- Absent | 0.
+- Diminished | 1+.
+- Hyperactive | 4+.
+E: Slide 21: 0, 1+, 2+, 3+, 4+.
+S: 21
+H: The middle of the scale.
+
+Q: Which reflex is correctly matched with its response?
++ Tricipital reflex: extension of the forearm | Slide 21.
+- Bicipital reflex: extension of the forearm | Flexion.
+- Patellar reflex: flexion of the leg | Extension.
+- Achilles reflex: flexion of the forearm | The foot.
+E: Slide 21.
+S: 21
+H: Ask what the muscle does when it contracts.
+
+Q: The patellar reflex is integrated in the segments:
++ L2 to L4 | Slide 35.
+- S1 and S2 | Achilles.
+- C5 and C6 | Not on the slide.
+- T10 to T12 | No.
+E: Slide 35: second, third or fourth lumbar segments.
+S: 35
+H: The quadriceps is supplied by a lumbar nerve.
+
+Q: In an adult, stroking the outer edge of the sole makes the big toe extend. This indicates:
++ An interruption of the corticospinal tract | Slide 35: Babinski sign.
+- A lesion of the dorsal root S1 | The Achilles reflex is lost.
+- A normal plantar reflex | The toes should curl under.
+- A disease of the neuromuscular junction | No.
+E: Slide 35: normal only before 1½ years, when myelination is incomplete.
+S: 35
+H: A baby does the same. What is not finished in the baby?
+
+Q: In the H-reflex, the M wave comes BEFORE the H wave because:
++ The motor fibres are stimulated directly | Slide 23.
+- The Ia fibres are slower than the pain fibres | They are fast.
+- The H wave must first reach the motor cortex | It goes through the cord.
+- The M wave comes from the antagonist muscle | Both are on the soleus.
+E: Slide 23: M = direct motor volley; H = Ia, cord, motor neuron.
+S: 22, 23
+H: Compare the length of the two ways to the muscle.

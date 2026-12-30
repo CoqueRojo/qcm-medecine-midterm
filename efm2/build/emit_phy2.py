@@ -11,7 +11,7 @@ CH = {'bio': [('B1', 'Introduction: metabolism, ATP, nutrients'), ('B2a', 'Carbo
               ('N4', 'Pain'), ('N5', 'Vision'), ('N6', 'Hearing'), ('N7', 'Vestibular system'), ('N8', 'Taste and smell'), ('N9', 'Stress'),
               ('X0', 'June 2023 paper (other professor)')],
       'mus': [('M1', 'Muscle types and sarcomere'), ('M2', 'Sliding filaments, cross-bridges'), ('M3', 'NMJ and excitation–contraction'),
-              ('M4', 'Twitch, summation, motor units'), ('M5', 'Energy, fibre types, fatigue'), ('M6', 'Diseases of muscle')]}
+              ('M4', 'Twitch, summation, motor units'), ('M5', 'Energy, fibre types, fatigue'), ('M6', 'Diseases of muscle'), ('M7', 'Myotatic reflex and muscle spindle')]}
 mod = dict(id='phy2', title='Physiology 2', fr='Physiologie 2', date='2027-01-08T11:00:00+01:00',
            subs=[dict(id='ren', title='Renal', prof='Pr A.T. Dinh-Xuan', color='#1f6f78'),
                  dict(id='bio', title='Bioenergetics', prof='Pr A.T. Dinh-Xuan', color='#b0631a'),

@@ -1,0 +1,13 @@
+{
+"arc": "<div class=\"fig\"><img src=\"sum/img/mus/r_arc.webp\" alt=\"\"><div class=\"cap\">Slide 7: receptor, afferent neuron, interneuron, efferent neuron, effector</div></div>",
+"load": "<div class=\"fig\"><img src=\"sum/img/mus/r_load.webp\" alt=\"\"><div class=\"cap\">Slide 9: a load stretches the muscle and its spindle; the reflex contraction restores the position</div></div>",
+"achilles": "<div class=\"fig\"><img src=\"sum/img/mus/r_achilles.webp\" alt=\"\"><div class=\"cap\">Slide 20: the Achilles reflex, from the tap (1) to the extension of the foot (7)</div></div>",
+"hreflex": "<div class=\"fig\"><img src=\"sum/img/mus/r_hreflex.webp\" alt=\"\"><div class=\"cap\">Slide 22: the H-reflex. M wave first, H wave later</div></div>",
+"knee": "<div class=\"fig\"><img src=\"sum/img/mus/r_knee.webp\" alt=\"\"><div class=\"cap\">Slide 26: the knee jerk in 7 steps</div></div>",
+"stretch": "<div class=\"fig\"><img src=\"sum/img/mus/r_stretch.webp\" alt=\"\"><div class=\"cap\">Slide 31: stretch reflex. The stretched muscle contracts, the antagonist relaxes</div></div>",
+"tendon": "<div class=\"fig\"><img src=\"sum/img/mus/r_tendon.webp\" alt=\"\"><div class=\"cap\">Slide 32: tendon reflex. The muscle that pulls relaxes, the antagonist contracts</div></div>",
+"crossed": "<div class=\"fig\"><img src=\"sum/img/mus/r_crossed.webp\" alt=\"\"><div class=\"cap\">Slide 34: the right leg withdraws, the left leg extends</div></div>",
+"fibres": "<div class=\"fig\"><img src=\"sum/img/mus/r_fibres.webp\" alt=\"\"><div class=\"cap\">Slide 42: Ia on the three fibres, II mostly on the nuclear chain fibre, γ at the ends</div></div>",
+"firing": "<div class=\"fig\"><img src=\"sum/img/mus/r_firing.webp\" alt=\"\"><div class=\"cap\">Slide 43: action potentials increase during stretch and decline during contraction</div></div>",
+"gamma": "<div class=\"fig\"><img src=\"sum/img/mus/r_gamma.webp\" alt=\"\"><div class=\"cap\">Slide 49: Ia goes to the cord; α goes to the muscle; γ goes to the spindle</div></div>"
+}

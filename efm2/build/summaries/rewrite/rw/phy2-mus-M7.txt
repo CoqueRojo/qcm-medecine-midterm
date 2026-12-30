@@ -1,0 +1,200 @@
+@meta {"mod": "phy2", "sub": "mus", "code": "M7", "ch": null, "title": "Myotatic reflex and muscle spindle", "prof": "Pr Covasa", "sub_t": "Lecture “Myotatic and spindle reflex” (slides 1–57) · reflex arc · muscle spindle · reciprocal inhibition · γ loop · Golgi tendon organ · clinical reflexes", "src": {"file": "The myotatic reflexes.pdf", "url": "", "slides": "1–57"}, "tags": [["ex", "◎ EXAM-TESTED · asked 2×"]], "slides": [], "radar": [{"n": 1, "k": "ex", "t": "Muscle spindle: length and rate of stretch → contraction of the agonist (Evalbox Q23)", "s": "", "tag": "1×"}, {"n": 1, "k": "ex", "t": "Reciprocal inhibition: the antagonist motor neurons are inhibited (Evalbox Q24)", "s": "", "tag": "1×"}, {"n": null, "k": "sl", "t": "Spindle (length, Ia and II) vs Golgi tendon organ (tension, Ib)", "s": "", "tag": "SLIDES"}, {"n": null, "k": "sl", "t": "Ia = dynamic + static · II = static only", "s": "", "tag": "SLIDES"}, {"n": null, "k": "sl", "t": "γ motor neurons keep the spindle sensitive", "s": "", "tag": "SLIDES"}, {"n": null, "k": "sl", "t": "Hyporeflexia = the arc itself · hyperreflexia = lesion above", "s": "", "tag": "SLIDES"}, {"n": null, "k": "sl", "t": "Reflex table: patellar, Achilles, bicipital, tricipital", "s": "", "tag": "SLIDES"}]}
+@where M4 showed how a muscle grades its force. This chapter shows how the muscle **answers its own stretch**: the spindle feels the length, the spinal cord replies, the same muscle contracts and the opposite one relaxes. It is also what you test with a reflex hammer.
+@figs knee
+@story
+# Three kinds of movement
+Motor activity is **reflex** (elementary, innate, non-voluntary, stereotyped), **automatic** (innate but under the control of the will, mostly rhythmic: breathing, locomotion, chewing) or **deliberate** (based on habits, programs and patterns, modulated by the cortex and subcortical structures) (s3). A [[reflex]] is an involuntary, relatively stereotyped response to a specific sensory stimulus (s4).
+# The muscle is pulled
+In the [[myotatic reflex]], a sudden passive stretch of the muscle belly makes the **same muscle contract**, while its antagonist relaxes (s9). Put a heavy pitcher on a waiter's tray: the biceps is stretched, its spindles fire through **Ia** afferents, and the tray stays almost still (s10).
+# One synapse in the cord
+The sensory neuron (a neuron "in T", cell body in the spinal ganglion) synapses **directly** with the motor neuron of the same muscle: the reflex is ==monosynaptic== (s9, s46–47, s53). A branch of the same fibre excites an **inhibitory interneuron**, which silences the antagonist: this is ==reciprocal inhibition== (s26, s31, s48).
+# The sensor
+The [[muscle spindle]] lies **in parallel** with the muscle fibres. Stretch excites it; contraction shortens (unloads) it (s37, s43). **Ia** fibres report length **and** speed, **II** fibres report length only (s42).
+# Keeping the sensor awake
+When the muscle contracts, the spindle would go slack and stop working. The **γ motor neurons** contract the ends of the intrafusal fibres, so the spindle follows the length of the muscle: [[α–γ coactivation]] (s49–51).
+# What the doctor hears
+A weak or absent reflex points to the **two-neuron arc itself**. A reflex that is too strong points to a lesion **above** it, on the corticospinal and other descending pathways (s17).
+@chain The knee jerk (slide 26)
+- **tap** on the patellar ligament stretches the quadriceps and its spindles
+- **Ia afferent** enters the cord by the posterior root
+- it excites the **α motor neuron** of the quadriceps, directly
+- the **quadriceps contracts**: the leg extends
+- at the same time an **inhibitory interneuron** makes the hamstrings relax
+@picture A dog on an elastic lead. When the dog runs off, the lead stretches and your arm pulls back before you think about it (stretch reflex). The faster it stretches, the harder you pull (Ia: length and speed). If you walk towards the dog the lead goes slack and you feel nothing, so you wind it in to keep it tight (γ motor neurons).
+@cya
+- Reflex, automatic and deliberate activity: what is the difference?
+- Name the 5 parts of a reflex arc.
+- What starts the myotatic reflex, and what are its two effects?
+- Where is the only central synapse? Where is the second synapse of the arc?
+- Ia and II fibres: what does each report?
+- What do γ motor neurons do, and why is it needed?
+- Spindle vs Golgi tendon organ: stimulus, fibre, response?
+- Hyporeflexia vs hyperreflexia: where is the lesion?
+@prof
+- “The precise location of the stimulus determines in a fixed way the particular muscle that contracts”; its strength determines the amplitude: reflexes are **graded** (slide 4).
+- “The spinal cord is the nerve center of myotatic reflexes” (slide 24).
+- A change in reflexes “usually precedes all other signs of disease” (slide 16).
+- On the mock exam: the spindle “detects muscle **length and rate of stretch** to initiate contraction of the **agonist**”; reciprocal inhibition is the “inhibition of **antagonist** motor neurons”.
+@goal describe the <b>reflex arc</b>, explain the <b>myotatic reflex</b> with its <b>reciprocal inhibition</b>, compare <b>Ia, II, Ib, α and γ</b> fibres, the <b>spindle</b> and the <b>Golgi tendon organ</b>, and read a <b>tendon reflex</b> at the bedside.
+@sec Reflexes and the reflex arc (slides 3–8, 30)
+key: Same stimulus, same place → same muscle; stronger stimulus → bigger answer.
+cue: 3 motor activities? | What do location and strength decide? | 5 parts of the arc? | Autonomic vs somatic?
+tags: []
+| Motor activity (s3) | Features |
+| **reflex** | elementary, innate, stereotyped, non-voluntary |
+| **automatic** | innate, under the control of the will, adaptable; mostly rhythmic: breathing, locomotion, chewing |
+| **deliberate** | habits, programs, patterns; modulated by cortex and subcortical structures |
+---
+- [sg Location] of the stimulus decides **which muscle** contracts · [sg Strength] decides the **amplitude** → reflexes are graded (s4)
+- [ts Arc] ① receptor → ② **afferent** (sensory) neuron → ③ integrating centre in the CNS → ④ **efferent** (motor) neuron → ⑤ effector (s7, s30)
+- [sg Use] very rapid adjustments to homeostatic imbalances (s7)
+| | Autonomic reflex | Somatic reflex |
+| starts from | viscera, by autonomic nerves | somatic sensory nerve endings |
+| acts on | organs: digestion, reproduction, dilatation of the pupil, defecation, vomiting | **skeletal muscles** |
+| role | functions of the internal organs | protects the body from injuries |
+fig: arc
+@sec The myotatic reflex and its two phases (slides 9–15)
+key: Sudden passive stretch → the stretched muscle contracts, its antagonist relaxes.
+cue: Definition? | Tonic vs phasic? | Which muscles fight gravity? | 4 roles?
+tags: [["ex", "ASKED"]]
+- [sg Definition] **monosynaptic** reflex, induced by the **sudden passive stretch** of the muscle belly → __contraction of the agonist__ + simultaneous **relaxation of the antagonist** (s9)
+| | Tonic phase (s10–12) | Phasic phase (s13–14) |
+| starts with | gravity, a load that stays | a **dynamic** change in length: tap on the tendon |
+| gives | lasting activity of the extensor (**anti-gravity**) muscles: neck, trunk, lower limb → muscle tone | a **transient** contraction, by **Ia** afferents |
+| used for | upright **posture** (the head falls forward → neck extensors are stretched → they contract) | stops an **excessive extension** of the extrafusal fibres |
+---
+- [ts 4 roles] keeps proper muscle **tone** · keeps **posture** · adjusts muscle function during **exercise** · prevents **injury** by opposing overstretching (s15)
+fig: load
+@sec The pathway and reciprocal inhibition (slides 26, 31, 46–48, 53)
+key: One synapse for the agonist (+), one interneuron more for the antagonist (−).
+cue: Where is the sensory cell body? | How many synapses, and where? | What relaxes the hamstrings?
+tags: [["ex", "ASKED"]]
+| | Afferent neuron | Efferent neuron |
+| carries | signals **towards** the CNS | signals **away** from the CNS |
+| cell body | **spinal ganglion** of the dorsal root (neuron in T) | grey matter of the **ventral horn** |
+---
+- [ts 2 neurons, 2 synapses] ① **neuro-neuronal**: afferent → motor neuron, in the cord (the only synapse in the CNS) · ② **neuromuscular junction**: motor neuron → muscle fibre (s47)
+- [sg Reciprocal inhibition] a branch of the Ia fibre excites an **inhibitory interneuron** → __the motor neurons of the antagonist are inhibited__ → the antagonist relaxes (s26, s31, s48)
+- [cs Knee jerk] **extensor** (quadriceps) contracts, **flexors** (hamstrings) relax and do not oppose it (s26, s48)
+- {tp TRAP} The way to the agonist is **monosynaptic**; the way to the antagonist has an interneuron: it is **polysynaptic** (s31)
+figrow: stretch, tendon
+@sec The muscle spindle (slides 27–29, 37–44)
+key: A length sensor in parallel with the muscle: stretch switches it on, contraction switches it off.
+cue: Intrafusal vs extrafusal? | 3 intrafusal fibres? | Ia vs II? | What happens during contraction?
+tags: [["ex", "ASKED"]]
+- [sg What it is] elongated **fusiform** sensor, **in parallel** with the skeletal muscle fibres; a stretch-sensitive **mechanoreceptor**, the main one for **proprioception** (s37–38)
+- [sg Built from] a capsule with ==4 to 8== **intrafusal** fibres: contractile **poles**, non-contractile **equator** with the nuclei (s29, s40)
+- [ts 3 types] **nuclear chain** · **static** nuclear bag (“sac”) · **dynamic** nuclear bag (s41)
+- [cs Firing] action potentials **increase during stretch**, **decline during contraction** (s43)
+| Afferent | **Ia** (primary) | **II** (secondary) |
+| diameter (s42) | 17 µm | 8 µm |
+| speed (s44) | 70–110 m/s | 30–70 m/s |
+| ends on | bag **and** chain fibres, at the **equator** | usually **nuclear chain** fibres |
+| reports | **dynamic + static**: speed and length | **static only**: length |
+| tells the brain | velocity and direction of movement | static position of the limb (s29) |
+figrow: fibres, firing
+@sec γ motor neurons: the spindle stays sensitive (slides 49–51, 54–56)
+key: α contracts the muscle; γ contracts the ends of the spindle so that it is never slack.
+cue: Where do γ neurons start? | α alone: what happens to the spindle? | α–γ coactivation? | How does the brain set the tone?
+tags: []
+| Motor neuron (s56) | **α** | **γ** |
+| innervates | **extrafusal** (skeletal) fibres | **intrafusal** fibres |
+| speed | 55–90 m/s | 10–45 m/s |
+| function | **contraction** | **sensitivity** of the spindle |
+---
+- [sg Origin] small motor neurons of the **ventral horn** (s49)
+- [ts α alone] extrafusal fibres shorten → the spindle is relaxed → **ineffective** (s50)
+- [ts α + γ] the ends of the intrafusal fibres contract too → the length of the spindle is **adjusted to the muscle** (s51)
+- [cs Brain] sets the **muscle tone** through the γ neurons; it increases γ output when a movement is fast and difficult (a gymnast on a balance beam) (s55)
+- [sg To the brain] collaterals of the sensory axon tell the brain how stretched the muscles are, and that the reflex has taken place (s54)
+fig: gamma
+@sec Spindle or Golgi tendon organ? (slides 27–29, 32, 52)
+key: Length → contract. Tension → let go.
+cue: Stimulus? | Fibre? | Synapses? | Effect on the antagonist?
+tags: []
+| (s52) | **Stretch reflex** | **Inverse stretch reflex** (tendon reflex) |
+| stimulus | increased muscle **length** | increased muscle **tension** |
+| receptor | **muscle spindle** | **Golgi tendon organ** |
+| afferents | **Ia** and **II** | **Ib** |
+| response | muscle **contraction** | muscle **relaxation** |
+| synapses | **mono**synaptic | **poly**synaptic |
+| antagonist | **inhibited** (inhibitory interneurons) | **excited** (excitatory interneurons) |
+| purpose | regulates length, gives muscle tone | prevents an excessive tension |
+| in the clinic | sudden tap → brisk **muscle jerk** | overstretched muscle → sudden relaxation (**lengthening reaction**) |
+---
+- [sg Proprioception] perception of one's own body: movement and position. Proprioceptors: neuromuscular spindle, Golgi tendon organ, joint kinesthetic receptor, vestibular apparatus (s28)
+@sec Withdrawal and crossed extensor reflexes (slides 33–34)
+key: Step on a tack: this leg bends, the other one holds you up.
+cue: Which muscles contract on each side? | Why several cord segments?
+tags: []
+- [sg Flexor (withdrawal)] pain receptor of the foot → interneurons in **several spinal segments** (ascending and descending) → the **flexors** contract and withdraw the leg (s33)
+- [sg Crossed extensor] interneurons **cross** to the other side → the **extensors** of the opposite leg contract and extend it (s34)
+fig: crossed
+@sec Testing the reflexes (slides 16–24, 35)
+key: The hammer tells you whether the lesion is in the arc or above it.
+cue: 4 reflexes and their muscles? | Scale 0 to 4+? | M wave vs H wave? | Babinski?
+tags: []
+| Reflex (s21) | Muscle | Response |
+| **patellar** | quadriceps | leg extension |
+| **Achilles** | soleus (triceps surae) | foot extension (= **plantar flexion**, s35) |
+| **bicipital** | biceps | forearm flexion |
+| **tricipital** | triceps | forearm extension |
+---
+- [fc Scale] **0** no answer · **1+** visible but diminished · **2+** normal · **3+** stronger than average · **4+** hyperactive (s21)
+| (s17) | Hyporeflexia | Hyperreflexia |
+| reflex | absent or diminished | hyperactive or repeating (**clonic**) |
+| lesion | the **two-neuron arc itself** | **above** the reflex level: corticospinal and other descending pathways |
+---
+- [cs Patellar] centre ==L2–L4==; often absent in chronic **diabetes** and neurosyphilis (s35)
+- [cs Achilles] centre in the lumbosacral cord (S1–S2); may disappear with chronic diabetes, neurosyphilis, alcoholism, subarachnoid haemorrhage (s35)
+- [cs Babinski sign] stroke the outer edge of the sole → the **big toe extends**, with or without fanning of the toes. Normal **before 1½ years** (corticospinal tract not fully myelinated); after that = interruption of the **corticospinal tract**. The normal adult answer is plantar flexion: all the toes curl under (s35)
+- [sg T-reflex] tap on the tendon, tested by hand · [sg H-reflex] **electrical** stimulus in the popliteal fossa, recorded on the soleus: first the **M wave** (motor fibres, direct), later the **H wave** (Ia → cord → motor neuron) (s18, s22–23)
+- [sg Cord section] paralysis depends on the level: monoplegia, diplegia, paraplegia, hemiplegia, tetraplegia; sensation is lost in the dermatomes **below** the lesion (s36)
+figrow: achilles, hreflex
+@memo
+- Stretch → **same muscle contracts**, antagonist **relaxes**.
+- Spindle = **length + rate of stretch**. ✗NOT tension (Golgi tendon organ).
+- **Ia** = dynamic + static · **II** = static · **Ib** = tension.
+- **α** = extrafusal, contraction · **γ** = intrafusal, sensitivity.
+- One synapse in the cord for the agonist; one more neuron for the antagonist.
+- Hypo = the **arc** · hyper = **above** the arc.
+@trap
+- {tp TRAP} Reciprocal inhibition inhibits the **antagonist** motor neurons. It does not activate both muscles, and it does not inhibit the agonist.
+- {tp TRAP} In the inverse (tendon) reflex everything is reversed: the muscle **relaxes** and the antagonist is **excited**.
+- {tp TRAP} “Monosynaptic” counts the synapses in the **cord**. The arc has a second synapse: the neuromuscular junction.
+- {tp TRAP} Slide 21 calls the Achilles response “foot extension”: it is the **plantar flexion** of slide 35.
+- {cw CHECK WITH PROF} Slide 39 says a muscle “stretched or contracted suddenly” excites the spindle. Slides 37 and 43 say contraction **unloads** it and its firing declines. Learn: stretch excites, contraction unloads.
+- {cw CHECK WITH PROF} Speed of the Ia fibres: 70–110 m/s here (slides 44, 56), 80–120 m/s in the neurophysiology lecture. In both, they are the fastest.
+@in3 A sudden stretch of a muscle excites its spindles; Ia fibres excite the motor neurons of the same muscle through a single synapse in the cord, so it contracts, while an inhibitory interneuron relaxes the antagonist (reciprocal inhibition). The spindle reports length and speed (Ia) or length only (II) and is kept sensitive by γ motor neurons; the Golgi tendon organ reports tension through Ib fibres and makes the muscle relax. At the bedside, a weak reflex means a lesion of the arc, and a reflex that is too strong means a lesion of the descending pathways above it.
+@cards
+# Reflexes
+- The location of the stimulus decides which {{muscle}} contracts.
+- The strength of the stimulus decides the {{amplitude}} of the response.
+- Breathing, locomotion and chewing are {{automatic}} activities.
+- The cell body of the afferent neuron is in the {{spinal ganglion}} of the dorsal root.
+- The cell bodies of motor neurons are in the {{ventral}} horn.
+# Myotatic reflex
+- The stimulus of the myotatic reflex is a sudden passive {{stretch}}.
+- The stretched muscle {{contracts}}.
+- The antagonist {{relaxes}}, through an inhibitory interneuron.
+- The myotatic reflex has {{one}} synapse in the spinal cord.
+- The tonic phase helps to keep the upright {{posture}}.
+- The phasic phase uses {{Ia}} afferents.
+# Spindle
+- The spindle lies in {{parallel}} with the muscle fibres.
+- The fibres inside the spindle are called {{intrafusal}}.
+- Ia fibres report length and {{speed}} of stretch.
+- {{II}} fibres report length only.
+- During contraction the firing of the spindle {{declines}}.
+- {{γ}} motor neurons keep the spindle sensitive.
+# Golgi tendon organ
+- The Golgi tendon organ senses {{tension}}.
+- Its afferent fibres are {{Ib}}.
+- In the inverse stretch reflex the muscle {{relaxes}}.
+# Clinic
+- A normal reflex is graded {{2+}}.
+- Hyporeflexia: the lesion is in the reflex {{arc}} itself.
+- Hyperreflexia: the lesion is {{above}} the reflex level.
+- The patellar reflex depends on segments {{L2 to L4}}.
+- A Babinski sign in an adult = lesion of the {{corticospinal}} tract.
+- In the H-reflex, the first wave recorded is the {{M}} wave.

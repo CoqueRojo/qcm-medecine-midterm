@@ -15,6 +15,7 @@ Source: build/ai/<module>-<sub>.txt, one file per sub-module, written by hand:
     P: a key point                optional, repeatable: bullet points under the reasons
     S: 14, 17                     slides of the chapter's lecture shown as pictures
     D: <deck folder>              optional: take the S: slides from another deck
+    C: mus M7                     optional: the question now belongs to this part and chapter (a lecture that came later); its id never moves
 
 Questions inside a CASE get cat 'cas', the others cat 'gen'. Ids are <prefix><ch>-<n>,
 numbered in file order within a chapter: only ever add new questions at the END of a chapter.
@@ -90,6 +91,8 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
             HINTS.append((pre, path.stem, q['id'], hint))
         sl, deck = q.pop('_s', []), q.pop('_d', None)
         key = f'{mod}-{sub}-{q["ch"]}'
+        if q.get('_to'):   # C: line = the question belongs to another chapter now; its id and its slides stay those of the place where it is written
+            q['sub'], q['ch'] = q.pop('_to')
         d = deck or deck_of.get(key) or next((v for c, v in deck_of.items() if c.startswith(key) and c[len(key):].isdigit()), None)
         if sl and d:
             for x in sl:
@@ -132,6 +135,8 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
             cur['v'] = line[2:].strip()
         elif line.startswith('P:'):
             cur.setdefault('pts', []).append(line[2:].strip())
+        elif line.startswith('C:'):
+            cur['_to'] = line[2:].split(); assert cur['_to'][1] in chapters, (path.name, line)
         elif line.startswith('S:'):
             cur['_s'] = [int(x) for x in re.findall(r'\d+', line[2:])]
         elif line.startswith('D:'):

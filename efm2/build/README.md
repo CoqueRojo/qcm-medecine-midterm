@@ -207,6 +207,12 @@ SAM asked for a button that keeps, in a chapter summary, only the sentences that
 - No real question on purpose: no past paper of Pr Haoudar has one on this lecture, and SAM had the 38 questions of the Immunology module (another subject) taken off on 25 December 2026. Do not put them back.
 - `node build/finals_build.js --swap vf H 3` put 3 questions of the chapter in each fixed final paper; the other 47 did not move.
 
+# Physiology 2, chapter M7: myotatic reflex (30 December 2026)
+
+- A lecture Pr Covasa sent late ("The myotatic reflexes.pdf", 57 slides, from SAM, not on Drive): deck `slides/covasa-myot` (`nd: 1`), cleaned (the background picture of the slides without the arrows and the footer, title page without the logos).
+- Summary: `build/summaries/rewrite/rw/phy2-mus-M7.txt`, its pictures in `newfigs/phy2-mus-M7.json` (`sum/img/mus/r_*.webp`).
+- Questions that were already on the site and are about it moved there without a new id: Q23 and Q24 of the mock (`build/mock26.py`) and 8 AI questions, by a line `C: mus M7` in their file (`ai_build.py`).
+
 ## Key signs (`#/signs`, 25 Dec 2026)
 
 Asked by SAM: for each disease, the signs that make you recognise it at once (to learn by heart), apart from the ones found in many diseases.
