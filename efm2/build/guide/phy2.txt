@@ -1,31 +1,31 @@
 @part ren
 @from dx
 @types role mech horm norm val clin
-role: pr01 pr02 pr03 pr05 pr17 pr18 pr19 pr44
-mech: pr00 pr20 pr21 pr24 pr22 pr23 pr42 pr43
+role: pr01 pr02 pr03 pr05 pr17 pr18 pr19 pr44 mp01 mp02
+mech: pr00 pr20 pr21 pr24 pr22 pr23 pr42 pr43 mp05
 horm: pr35 pr36 pr40 pr41 pr04 pr25 pr26
 norm: pr07 pr27 pr06
-val: pr00 pr20 pr21 pr28
+val: pr00 pr20 pr21 pr28 mp05
 clin: pr29 pr30 pr31 pr32 pr33 pr34
 @part bio
 @from dx
 @types role mech str val
-role: pb08
+role: pb08 mp11
 mech: pb10 pb12 pb15 pb40 pb41
-str: pb09 pb11 pb13 pb14
-val: pb16
+str: pb09 pb11 pb13 pb14 mp07 mp08
+val: pb16 mp11
 @part neu
 @from cov
 @types role mech horm str exp
 role: pc00 pc06 pc18 pc19
-mech: pc01 pc05 pc07 pc08 pc09 pc13 pc14 pc15 pc16 pc17 pc20
+mech: pc01 pc05 pc07 pc08 pc09 pc13 pc14 pc15 pc16 pc17 pc20 mp13 mp14 mp15 mp18
 horm: pc28 pc29 pc30
-str: pc02 pc03 pc04 pc21
-exp: pc10 pc11 pc12
+str: pc02 pc03 pc04 pc21 mp17
+exp: pc10 pc11 pc12 mp15
 @part mus
 @from cov
 @types role mech str exp
-role: pc33
-mech: pc34
-str: pc31 pc32
+role: pc33 mp23
+mech: pc34 mp20 mp21 mp25
+str: pc31 pc32 mp19
 exp: pc35

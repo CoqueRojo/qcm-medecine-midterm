@@ -91,6 +91,17 @@ Q: The T-tubules are extensions of the:
 E: The membrane dives into the fibre with the AP.
 H: What must travel quickly to the centre of the fibre, and on which structure does it travel?
 V: pc32
+
+Q: Which structure of the skeletal muscle fiber stores calcium and releases it to begin the contraction?
+- Transverse (T) tubules | They carry the action potential.
+- Sarcolemma | The cell membrane.
++ Sarcoplasmic reticulum | Its terminal cisternae.
+- Z-disc | The end of the sarcomere.
+E: T tubule: the signal. Sarcoplasmic reticulum: the calcium.
+S: 19
+H: One structure brings the message, another holds the ion.
+V: mp19
+
 # CH M2
 Q: What is the role of troponin in muscle contraction?
 - To hydrolyse ATP | Myosin head.
@@ -189,6 +200,27 @@ E: Myosin + actin = cross-bridge.
 S: 43
 H: The bridge joins the thick filament to the thin one.
 V: pc34
+
+Q: What occurs when a new ATP molecule binds to the myosin head?
+- The power stroke begins | It comes with the release of phosphate.
++ Myosin detaches from actin | Step 4.
+- Calcium binds to troponin | Step 1.
+- The Z lines move apart | No.
+E: ATP binds: the head lets go. ATP is split: the head is cocked again.
+S: 45
+H: Without ATP a dead muscle stays stiff: what can it not do?
+V: mp25
+
+Q: What happens to the muscle during an isometric contraction?
+- Its length decreases while tension stays constant | Isotonic.
+- Its length and its tension stay constant | At rest.
++ Its tension increases while length stays constant | The load is too heavy.
+- Its length increases without any cross-bridge | The bridges work.
+E: Iso-metric: same length. Iso-tonic: same tension.
+S: 82
+H: "Metric" speaks of a measure: which one?
+V: mp20
+
 # CH M3
 Q: Which neurotransmitter is released at the neuromuscular junction?
 - Norepinephrine | Sympathetic.
@@ -399,6 +431,35 @@ E: The fibre is all-or-none, the muscle is graded.
 S: 71
 H: Think of the AP of the fibre.
 V: pc09
+
+Q: Which receptor detects changes in muscle tension?
++ Golgi tendon organ | With Ib fibres.
+- Muscle spindle | Length and speed.
+- Pacinian corpuscle | Vibration of the skin.
+- Merkel disc | Pressure on the skin.
+E: Spindle: length. Tendon organ: tension.
+H: Tension is best measured where the muscle pulls.
+V: mp23
+
+Q: Why is there no relaxation at all in complete tetanus?
+- The motor neuron stops releasing ACh | It goes on.
+- The action potentials become larger | All-or-none.
++ Ca²⁺ stays high in the cytosol | Each AP comes too early.
+- The myosin heads run out of actin | No.
+E: Each action potential opens the RyR again before the Ca²⁺ is taken back.
+H: Relaxation needs an ion to go back into its store.
+V: mp21
+
+Q: Which change allows a whole muscle to lift a heavier load?
+- Larger action potentials in each fiber | All-or-none.
+- Slower stimulation of each motor unit | Less force.
++ Activation of more motor units | Recruitment.
+- Birth of new muscle fibers | The number is fixed.
+E: First more units, then a higher frequency.
+S: 75
+H: Call more workers.
+V: mp21
+
 # CH M5
 Q: Which energy source is used first during a 100 m sprint?
 - Fatty acids | Long exercise.

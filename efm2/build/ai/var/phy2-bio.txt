@@ -72,6 +72,27 @@ E: 1 kcal = 1 Calorie = 4.18 kJ.
 S: 18
 H: The number is between 4 and 5.
 V: pb16
+
+Q: Indicate the correct answer(s). Macronutrients include:
++ Water | Needed in large amounts.
+- Vitamins | Micronutrients.
++ Carbohydrates | 4 kcal/g.
+- Sodium | A mineral.
+E: Water, carbohydrates, lipids, proteins.
+S: 14
+H: One of them gives no calories, but you need litres of it.
+V: mp07
+
+Q: Indicate the correct answer(s). Micronutrients:
+- Are a major source of energy | They give no calories.
++ Include vitamins | With the minerals.
++ Include minerals | Sodium, iron, calcium.
+- Include proteins | Macronutrients.
+E: Small amounts, no energy: vitamins and minerals.
+S: 14
+H: Two families, needed in very small amounts.
+V: mp08
+
 # CH B2a
 Q: Disaccharides include:
 + Lactose | Galactose + glucose.
@@ -302,6 +323,17 @@ E: More energy, less weight, no water.
 S: 2
 H: Compare the weight of the two reserves for the same energy.
 V: pb15
+
+Q: Indicate the correct statements regarding lipids (fats):
++ Fat provides 9 kcal per gram, more than twice the energy of carbohydrates. | 9 against 4.
+- Fat accounts for approximately 25% of total body weight in men, and 15% in women. | The opposite.
++ Fat is hydrophobic and is therefore a more compact store than carbohydrates. | No water with it.
+- Vitamins B and C are fat soluble vitamins. | A, D, E and K.
+E: Fat: hydrophobic, compact, 9 kcal/g, carries vitamins A, D, E, K.
+S: 2, 3
+H: Read which number goes with men, and which one with women.
+V: mp11
+
 # CH B4
 Q: The Na⁺/K⁺-ATPase:
 + Moves 3 Na⁺ out of the cell | Slide 15.

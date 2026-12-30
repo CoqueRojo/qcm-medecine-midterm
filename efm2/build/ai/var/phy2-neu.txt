@@ -256,6 +256,16 @@ S: 86
 H: What moves your hand away from the fire?
 V: pc04
 
+Q: Which event occurs in the quadriceps when the patellar tendon is tapped?
+- Its muscle spindles are shortened, and it relaxes | They are stretched.
++ Its muscle spindles are stretched, and it contracts | The kick.
+- Its tendon organs are cut off from the spinal cord | No.
+- Its motor neurons are inhibited by the motor cortex | The cord works alone.
+E: Stretch, sensory neuron, motor neuron, contraction of the same muscle.
+S: 83
+H: The hammer pulls on the tendon: what happens to the length of the muscle?
+V: mp23
+
 # CH N4
 Q: Which receptor senses cold and menthol?
 - TRPV1 | Heat, capsaicin.
@@ -354,6 +364,26 @@ E: Near: contraction, thick lens. Far: relaxation, thin lens.
 H: Looking far away is a rest for the eye.
 V: pc22
 
+Q: During accommodation for near vision, what happens to the zonular fibers (suspensory ligament)?
+- They contract actively | They have no muscle.
+- They become tense | Far vision.
++ They become loose | The lens can round up.
+- They move the retina forward | No.
+E: Ciliary muscle contracts, zonules relax, lens rounder, power increases.
+S: 16
+H: The muscle is a ring: when it gets smaller, what happens to the threads?
+V: mp18
+
+Q: What is the main contribution of the lens to the optics of the eye?
+- It provides most of the refractive power | The cornea.
++ It provides an adjustable refractive power | Near or far.
+- It drains the aqueous humor | Trabecular meshwork.
+- It converts light into electrical signals | The retina.
+E: Cornea: most of the power, fixed. Lens: less power, adjustable.
+S: 7
+H: One part of the eye is fixed, the other changes its shape.
+V: mp17
+
 # CH N6
 Q: Which hair cells send about 95 % of the auditory signal to the brain?
 - Outer hair cells | They amplify.
@@ -403,6 +433,26 @@ E: Hair cells, spiral ganglion, CN VIII, cochlear nuclei.
 S: 13
 H: The nerve has the name of the organ.
 V: pc24
+
+Q: Which part of the basilar membrane responds best to low-frequency sounds?
+- The base, which is narrow and stiff | High sounds.
+- The base, which is wide and floppy | The base is stiff.
+- The apex, which is narrow and stiff | The apex is floppy.
++ The apex, which is wide and floppy | Down to about 20 Hz.
+E: Base: narrow, stiff, high. Apex: wide, floppy, low.
+S: 12
+H: A long loose string gives a low note.
+V: mp13
+
+Q: What is the effect of the contraction of the tensor tympani and stapedius muscles?
+- A more flexible ossicular chain | Stiffer.
++ A stiffer ossicular chain | The sound is damped.
+- A greater movement of the stapes | Smaller.
+- A higher pressure in the endolymph | No.
+E: Loud sound, two muscles contract, stiffer chain, less sound in the cochlea.
+S: 7
+H: A muscle that pulls on a chain: does the chain swing more freely?
+V: mp14
 
 # CH N7
 Q: Which structure detects angular acceleration of the head?
@@ -454,6 +504,16 @@ E: Maculae: position and straight movements.
 S: 8
 H: Think of a lift that starts.
 V: pc18
+
+Q: What happens in the semicircular canals just after a prolonged rotation suddenly stops?
+- Endolymph stops at the same time as the head | Inertia.
+- Endolymph moves opposite to the previous rotation | That is at the start.
++ Endolymph keeps moving in the same direction | And bends the cupula.
+- The otoconia fall on the cupula | They are in the maculae.
+E: At the start the fluid lags behind; at the stop it goes on.
+S: 10
+H: The bus brakes: which way do you go?
+V: mp15
 
 # CH N8
 Q: Which taste is detected through an ion channel?

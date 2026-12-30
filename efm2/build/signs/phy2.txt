@@ -354,7 +354,8 @@ x Glycogenolysis: from the store
 ## phy2-bio-B3
 = Lipids
 ~ Macronutrients
-! GLYCEROL, FATTY ACIDS, TRIGLYCERIDES, CHOLESTEROL: all of them
+! FATTY ACIDS, TRIGLYCERIDES, CHOLESTEROL
+x GLYCEROL alone: only the backbone of a triglyceride
 x Fats = only the triglycerides
 ? pb14
 = Chylomicrons

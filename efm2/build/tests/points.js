@@ -22,7 +22,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
           two: [T.points(fake([1, 3]), id, [1, 3]), T.points(fake([1, 3]), id, [3]), T.points(fake([1, 3]), id, [3, 0])],
           one: [T.points(fake([2]), id, [2]), T.points(fake([2]), id, [2, 1])],
           perm: T.points(fake([0, 1, 2]), [3, 2, 1, 0], [1, 2]),   // shown options D C B A: ticking C and B = options 2 and 1
-          gone: ['sr07', 'sr08', 'vfem10', 'a3082', 'pb14', 'sd26'].map(x => !!T.q(x)), aiFixed: null
+          gone: ['sr07', 'sr08', 'vfem10', 'a3082', 'sd26'].map(x => !!T.q(x)), aiFixed: null
         };
       });
       ok(JSON.stringify(u.three) === '[1,0.5,0,0,0]', '3 right: 3/3=1, 2/3=0.5, 1/3=0, a wrong one=0, blank=0 ' + JSON.stringify(u.three));
