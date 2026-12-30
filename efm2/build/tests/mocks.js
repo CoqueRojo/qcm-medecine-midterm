@@ -32,9 +32,8 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   await go(p, '#/mock/vf'); const vf = await p.textContent('#app');
   ok(/Not tested on Evalbox yet|right out of 25/.test(vf) && (await p.$$('.mo-l li')).length === 25, 'Vital Functions: 25 lines, and says if the correction was tested', vf.slice(0, 400));
   await go(p, '#/mock/phy2'); const ph = await p.textContent('#app');
-  const gone = await p.evaluate(() => ['mp16', 'mp22', 'mp24'].filter(i => EFM2._t.q(i)));
-  ok(/not complete: 20 questions out of 25/.test(ph) && !/Official correction/.test(ph) && !gone.length && (await p.$$('.mo-l li')).length === 20, 'Physiology 2: the 20 sure questions, and the page says that the paper is not complete', ph.slice(0, 400));
-  ok(!/Glycerol/.test(await p.$eval('.mo-l li:nth-child(10) .mo-a', x => x.textContent)), 'Physiology 2: glycerol is not a right option');
+  ok(/official key of the paper/.test(ph) && /Official correction/.test(ph) && /In question 9, the key/.test(ph) && !/Not tested/.test(ph) && (await p.$$('.mo-l li')).length === 25, 'Physiology 2: the 25 questions with the official key', ph.slice(0, 400));
+  ok(!/Glycerol/.test(await p.$eval('.mo-l li:nth-child(12) .mo-a', x => x.textContent)), 'Physiology 2: glycerol is not a right option');
   await go(p, '#/s3/anat3'); await p.click('#app a[href="#/mock/anat3"]'); await p.waitForTimeout(400);
   await p.click('[data-exam]'); await p.waitForTimeout(500);
   const prep = await p.textContent('#app'); ok(/36/.test(prep) && /30/.test(prep), 'the exam: 30 questions in 36 minutes');
@@ -55,7 +54,7 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   await go(p, '#/tools'); ok(await p.isVisible('#app a[href="#/mock"]'), 'the page is in the tools');
   await go(p, '#/mock'); ok((await p.$$('.mo-i li')).length === 6, 'the list has the six modules');
   // the home page: the last paper sent, with the mark once it is taken; two papers: the last one and a link to all; nothing once the exam is over
-  await go(p, '#/'); const hc = await p.textContent('.mo-hc'); ok(/Mock exam 1, Physiology 2/.test(hc) && /20 questions/.test(hc), 'home: the card of the last mock exam sent', hc);
+  await go(p, '#/'); const hc = await p.textContent('.mo-hc'); ok(/Mock exam 1, Physiology 2/.test(hc) && /25 questions/.test(hc), 'home: the card of the last mock exam sent', hc);
   await p.click('.mo-hc'); await p.waitForTimeout(400); ok(await p.evaluate(() => location.hash) === '#/mock/phy2', 'home: the card opens the mock exams of the module');
   const two = await p.evaluate(() => { const P = EFM2MOCK._t.PAPERS, l = P.vf, last = EFM2MOCK.homeCard(), ph = P.phy2; P.phy2 = []; const h = EFM2MOCK.homeCard(); P.vf = [{ ...l[0], day: P.anat3[0].day }]; const same = EFM2MOCK.homeCard(); P.vf = []; const one = EFM2MOCK.homeCard(); P.vf = l; P.phy2 = ph; return [h, same, one, last]; });
   ok(/#\/mock\/vf"/.test(two[0]) && /See the 2 mock exams/.test(two[0]) && /#\/mock\/anat3"/.test(two[1]) && /30 \/ 30/.test(two[2]) && !/See the/.test(two[2]) && /See the 3 mock exams/.test(two[3]), 'home: two papers, the last sent first, then the exam that comes first; the best mark', two);
