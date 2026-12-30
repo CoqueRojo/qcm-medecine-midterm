@@ -4,6 +4,7 @@
      q     the questions, in the order of the paper
      key   the letters as they stand on the paper (the site shuffles the options)
      got   what this correction scored on Evalbox: [points, questions]; null = not tried there yet, the page says so
+     off   the official key was given (PDF) but not tried on Evalbox: the sentence that says it. The correction is then called official
      say   when the mark leaves something open: one sentence for the students. The correction is then not called official
      odd   the questions whose key on Evalbox does not say what the lecture says: the page warns, and they stay out of the final papers (DOUBT in finals.js)
      no    the numbers on the paper, when some questions are left out; part = the sentence that says it (SAM, 30 Dec 2026: only the sure ones go on the site)
@@ -25,17 +26,16 @@ window.EFM2MOCK = (() => {
       note: 'Questions 1 to 19 are on Vital Functions (kidney, liver and pancreas, endocrine, immune system), 20 to 25 on First Aid.'
     }],
     phy2: [{
-      id: 'phy2-1', day: '2026-12-30', got: null, doubt: [], no: [1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23, 25],
-      part: 'This mock exam is not complete: 20 questions out of 25. Questions 6, 9, 16, 22 and 24 are left out, because we are not sure of their correction yet. The 20 answers here were checked on the slides of the professors.',
-      q: [1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23, 25].map(n => ({ 3: 'pr02', 4: 'pr01', 10: 'pb13', 12: 'pb14' })[n] || 'mp' + two(n)),
-      key: 'BCD BCD AB AD CD ABD AC ACD AB BCD A D C D B D B D C D'.split(' '),
-      note: 'Questions 1 to 5 are on the kidney, 7 to 12 on bioenergetics, 13 to 18 on neurophysiology, 19 to 25 on muscle. The numbers are the ones of the paper.'
+      id: 'phy2-1', day: '2026-12-30', got: null, off: 'The answers are the ones of the official key of the paper.', doubt: [], odd: ['mp09'],
+      q: Array.from({ length: 25 }, (_, i) => ({ 3: 'pr02', 4: 'pr01', 6: 'pr04', 10: 'pb13', 12: 'pb14' })[i + 1] || 'mp' + two(i + 1)),
+      key: 'BCD BCD AB AD CD BD ABD AC AC ACD AB BCD A D C D D B D B D C C C D'.split(' '),
+      note: 'Questions 1 to 6 are on the kidney, 7 to 12 on bioenergetics, 13 to 18 on neurophysiology, 19 to 25 on muscle and its reflexes. Question 16 is not in the lecture: read its correction.'
     }]
   };
   const of = mid => PAPERS[mid] || [], paperOf = {}, open = q => !!(paperOf[q] && paperOf[q].doubt.includes(q));
   for (const l of Object.values(PAPERS)) for (const p of l) for (const q of p.q) paperOf[q] = p;
-  const name = (mid, p) => 'Mock exam ' + (of(mid).indexOf(p) + 1), full = p => !!p.got && p.got[0] === p.got[1] && !p.doubt.length;
-  const official = p => !!p.got && !p.say, label = p => official(p) ? 'Official correction' : p.got ? 'Correction tested on Evalbox' : 'Correction checked on the slides';
+  const name = (mid, p) => 'Mock exam ' + (of(mid).indexOf(p) + 1), full = p => (!!p.off || (!!p.got && p.got[0] === p.got[1])) && !p.doubt.length;
+  const official = p => !!(p.off || p.got) && !p.say, label = p => official(p) ? 'Official correction' : p.got ? 'Correction tested on Evalbox' : 'Correction checked on the slides';
   const mins = p => Math.round(p.q.length * 1.2);   // the pace of the final: 50 questions in 60 minutes
   const took = p => X.S().ex.filter(e => e.mk === p.id);
   const count = mid => of(mid).length, sure = mid => of(mid).every(official);
@@ -49,7 +49,7 @@ window.EFM2MOCK = (() => {
   function card(mid, p) {
     const l = took(p), best = l.length ? l.reduce((a, e) => e.p / e.n > a.p / a.n ? e : a) : null, k = p.doubt.length;
     return `<section class="mo-p" data-p="${p.id}"><header><h2>${name(mid, p)}</h2><p>Sent on Evalbox, ${p.q.length} questions${p.part ? ' of the paper' : ''}, added on ${X.fmtDate(p.day)}</p></header>
-      <p class="mo-ok${full(p) ? '' : ' part'}"><b>${label(p)}</b><span>${p.part ? p.part : p.got ? `Tested on Evalbox: ${p.got[0]} right out of ${p.got[1]}.` : 'Not tested on Evalbox yet.'}${p.say ? ' ' + p.say : ''}${k ? ` ${k} answer${k > 1 ? 's are' : ' is'} still to confirm: question${k > 1 ? 's' : ''} ${p.doubt.map(q => p.q.indexOf(q) + 1).join(', ')}.` : ''}${p.odd ? ` In questions ${p.odd.map(q => p.q.indexOf(q) + 1).join(', ')}, the key of the mock does not say the same as the lecture: read their correction.` : ''}</span></p>
+      <p class="mo-ok${full(p) ? '' : ' part'}"><b>${label(p)}</b><span>${p.part ? p.part : p.off ? p.off : p.got ? `Tested on Evalbox: ${p.got[0]} right out of ${p.got[1]}.` : 'Not tested on Evalbox yet.'}${p.say ? ' ' + p.say : ''}${k ? ` ${k} answer${k > 1 ? 's are' : ' is'} still to confirm: question${k > 1 ? 's' : ''} ${p.doubt.map(q => p.q.indexOf(q) + 1).join(', ')}.` : ''}${p.odd ? ` In question${p.odd.length > 1 ? 's' : ''} ${p.odd.map(q => p.q.indexOf(q) + 1).join(', ')}, the key of the mock does not say the same as the lecture: read their correction.` : ''}</span></p>
       <div class="mo-go"><button type="button" class="btn go" data-exam>Take it like on Evalbox, ${mins(p)} min</button><button type="button" class="btn" data-prac>One by one, with the answer</button></div>
       ${best ? `<p class="mo-b">Your best mark: <b>${X.fp(best.p)} / ${best.n}</b>${l.length > 1 ? `, taken ${l.length} times` : ''}</p>` : ''}
       <details><summary>Read the whole correction</summary><p class="small">${p.note} The letters are the ones of the Evalbox paper.</p>

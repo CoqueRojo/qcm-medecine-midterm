@@ -2,14 +2,14 @@
 @subs ren bio
 @who Pr A.T. Dinh-Xuan
 @papers Midterm 2025|Exam Jun 2023|Final (old paper)|Resit 2023|Class 2026|Evalbox Dec 2026
-@note A lot of repeats: about two questions out of three came in more than one paper. The mock exam of December 2026 counts since 30 December, only the questions whose correction is sure: several had already come with the same options. For Bioenergetics, the prof showed his own key in the revision lecture of November 2026.
+@note A lot of repeats: about two questions out of three came in more than one paper. The mock exam of December 2026 counts, with its official key: several of its questions had already come with the same options. For Bioenergetics, the prof showed his own key in the revision lecture of November 2026.
 = What the kidney removes and what it keeps | R1 | pr01 pr02 pr17 pr07 pr06 pr27 | Out: urea, creatinine, uric acid. Kept: glucose, albumin, red cells.
 = Homeostasis: what the kidney controls | R1 | pr05 pr18 pr19 mp01 mp02 | Ions, osmolarity, volume, pressure, pH. Never PaCO2 or PaO2.
 = Role of ADH | R5b | pr04 pr25 pr26 pr00 | More water taken back in the COLLECTING duct.
 = Glucose: filtered, then all taken back | R5a | pr22 pr23 pr42 | SGLT with sodium, in the proximal tubule.
 = Substances that raise or lower the pressure | R4b | pr35 pr36 pr40 pr41 | Up: renin, angiotensin II, aldosterone, ADH. Down: ANP, ACE inhibitors.
 = Glomerular filtration, inulin | R3 | pr00 pr20 pr21 pr24 mp05 | 2 ml per second, 99 % taken back.
-= Nutrients and carbohydrates | B1 | pb08 pb09 pb11 pb13 pb16 mp07 mp08 | Macro, micro, and what we can digest.
+= Nutrients and carbohydrates | B1 | pb08 pb09 pb11 pb13 pb16 mp07 mp08 mp09 | Macro, micro, and what we can digest.
 = Fat and lipids | B3 | pb14 mp11 | Glycerol alone is not a lipid. 15 % in men, 25 % in women, hydrophobic, vitamins A D E K.
 = Where each step makes ATP | B2b | pb10 pb12 pb15 | Glycolysis in the cytosol, the rest in the mitochondria.
 # ADH does the right thing by the wrong way
@@ -80,6 +80,7 @@ x pb14 "Glycerol" | The backbone of a triglyceride. Alone, the prof does not cou
 x pb13 "Cellulose" | We have no enzyme for it: it is fibre.
 x pb16 "Fatty acids is 17 kJ" | Fat = 38. Sugar and protein = 17.
 x pb08 "vitamin D" | Not from sugars.
+x mp09 "particularly under hypoxic conditions" | "Major source of energy" alone is right; with this end, the key of the mock counts it wrong.
 ! Macro = carbohydrates, fats, proteins. Micro = vitamins and minerals.
 ~ B1 B2a B3 B5a B5b : vitamin|cellulose|kJ|protein|fat|micro|macro
 a aiphy2B1-03 aiphy2B2a-01 aiphy2B2a-02 finphy2B1-02
@@ -94,7 +95,7 @@ a aiphy2B1-03 aiphy2B2a-01 aiphy2B2a-02 finphy2B1-02
 = Synapse: calcium and release | N3a | pc14 pc15 pc16 pc17 | Calcium comes in, the vesicle fuses, the transmitter is removed.
 = Pain fibres and receptors | N4 | pc18 pc19 pc20 pc21 | A-delta = first and fast. C = second and slow.
 = Stress: two systems | N9 | pc28 pc29 pc30 | Sympathetic at once, then CRH, ACTH, cortisol.
-= Muscle: force and the stretch reflex | M4 | mp20 mp21 mp23 | More motor units = more force. Spindle = length, tendon organ = tension.
+= Muscle: force and the stretch reflex | M4 | mp20 mp21 mp22 mp23 mp24 | More motor units = more force. Spindle = length, tendon organ = tension. The antagonist relaxes.
 = Eye, ear and balance | N6 | mp13 mp14 mp15 mp17 mp18 | Cornea = most of the power. Base stiff = high sounds. The endolymph lags behind.
 = Muscle: structure and the signal | M1 | pc31 pc32 pc33 pc34 pc35 mp19 mp25 | From fascicle to sarcomere; acetylcholine opens the channel.
 # The right ion, going the wrong way
