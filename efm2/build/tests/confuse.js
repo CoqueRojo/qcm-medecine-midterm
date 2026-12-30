@@ -18,7 +18,7 @@ const go = async (p, h, w) => { await p.evaluate(x => { location.hash = x; }, h)
 // the right column of the question on the screen, read in the tables
 const right = p => p.evaluate(() => {
   const x = s => document.querySelector(s), dec = t => { const d = document.createElement('div'); d.innerHTML = t; return d.textContent; };
-  const cols = [...document.querySelectorAll('[data-o]')].map(b => b.textContent), k = x('.cf-qk').textContent, v = x('.cf-qv').textContent;
+  const cols = [...document.querySelectorAll('[data-o]')].sort((a, b) => a.dataset.o - b.dataset.o).map(b => b.textContent), k = x('.cf-qk').textContent, v = x('.cf-qv').textContent;
   for (const m of Object.values(window.EFM2_CONF_D)) for (const s of Object.values(m)) for (const c of Object.values(s)) for (const t of c)
     if (x('.cf-qt').textContent.endsWith(dec(t.t)) && t.c.map(dec).join('|') === cols.join('|')) for (const r of t.r) if (dec(r[0]) === k) { const i = r[1].map(dec).indexOf(v); if (i >= 0) return i; }
   return -1;
@@ -64,7 +64,7 @@ const right = p => p.evaluate(() => {
   check('the score is saved', r && r['sem1-car-C2'] && r['sem1-car-C2'].b === 100 && r['sem1-car-C2'].c === 1, JSON.stringify(r));
   // the quiz: one mistake, then only that one again
   await p.click('[data-a]'); let first = true;
-  while (await p.$('.cf-qv')) { const j = await right(p); await p.keyboard.press(String(first ? (j ? 1 : 2) : j + 1)); first = false; await p.click('[data-n]'); await p.waitForTimeout(60); }
+  while (await p.$('.cf-qv')) { const j = await right(p); const at = await p.$$eval('[data-o]', (l, j) => l.findIndex(b => +b.dataset.o === j), j); await p.keyboard.press(String(first ? (at ? 1 : 2) : at + 1)); first = false; await p.click('[data-n]'); await p.waitForTimeout(60); }
   check('one mistake is listed', (await p.$$('.cf-e li')).length === 1, await p.textContent('.cf-sc'));
   await p.click('[data-m]'); check('the missed one comes again alone', /^1 \/ 1/.test(await p.textContent('.cf-c')));
   await p.click('[data-x]'); check('stop goes back to the tables', (await p.$$('#cfbox .cf-t')).length === ix.sem1.car.C2[0] && /Last time/.test(await p.textContent('.cf-s')));

@@ -83,15 +83,15 @@ window.EFM2CONF = (() => {
     const Q = only || pick(mid, f), one = !!split(f)[1]; let i = 0, ok = 0; const miss = [];
     const top = () => { const y = box.getBoundingClientRect().top; if (y < 70 || y > innerHeight * .5) scrollBy({ top: y - 120 }); };
     const ask = () => {
-      const q = Q[i], [k, cells] = q.r;
+      const q = Q[i], [k, cells] = q.r, ord = mix([...q.t.c.keys()]);   // the choices change places every time (SAM, 30 Dec 2026)
       box.innerHTML = `<div class="cf-q" tabindex="-1"><div class="cf-qh"><span class="cf-p" aria-hidden="true">${Q.map((x, j) => `<i class="${j < i ? (miss.includes(x) ? 'ko' : 'ok') : j === i ? 'on' : ''}"></i>`).join('')}</span><span class="cf-c">${i + 1} / ${Q.length}</span><button class="btn" type="button" data-x>Stop</button></div>
         <p class="cf-qt">${one ? '' : `<span class="code">${X.esc(q.c)}</span>`}${q.t.t}</p>
         <p class="cf-qk">${k}</p><p class="cf-qv">${cells[q.i]}</p>
-        <div class="cf-o n${q.t.c.length}">${q.t.c.map((c, j) => `<button type="button" class="k${j + 1}" data-o="${j}">${c}</button>`).join('')}</div>
+        <div class="cf-o n${q.t.c.length}">${ord.map(j => `<button type="button" class="k${j + 1}" data-o="${j}">${q.t.c[j]}</button>`).join('')}</div>
         <div class="cf-f" role="status"></div></div>`;
       $('[data-x]', box).onclick = back;
       $$('[data-o]', box).forEach(b => b.onclick = () => answer(+b.dataset.o));
-      const w = $('.cf-q', box); w.onkeydown = e => { const n = +e.key; if (n >= 1 && n <= q.t.c.length && !w.dataset.d) { e.preventDefault(); answer(n - 1); } };
+      const w = $('.cf-q', box); w.onkeydown = e => { const n = +e.key; if (n >= 1 && n <= q.t.c.length && !w.dataset.d) { e.preventDefault(); answer(ord[n - 1]); } };
       w.focus({ preventScroll: true });
     };
     const answer = j => {
