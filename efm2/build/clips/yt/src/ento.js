@@ -2,7 +2,7 @@
 var NV='#b57a10';
 const ARC='#e5484d',ARD2='#7a1a22',CART='#bfe0f2',CARD='#3a7aa6',SK='#f7d9c4',SKD='#a8765a',MUC='#f3a6a0',MUD='#a04a4a',BON='#f6e8cd',BOD='#a8865a',NRV='#ffd23f',NRD='#6a4a08';
 const tubV=(d,w,c=ARC,dc)=>{pa(d,0,dc||dk(c,.45),w+8);pa(d,0,c,w)};
-const hl=(on,c,t,h='#ffb52e')=>on?(typeof on==='string'?on:col(c,h,.55+.4*Math.sin(t*5))):c;
+const hl=(on,c,t,h='#ffb52e')=>on?(typeof on==='string'?on:col(c,h,(.55+.4*Math.sin(t*5))*(on>0&&on<1?on:1))):c;
 /* head and neck cut in the middle. o.h {naso oro lary eso epi hyo ton pal tra} lit, o.pal o.lar lifted 0..1, o.epi closed 0..1, o.bol 0..1 the food, o.air flow, o.bone label levels */
 const YC=n=>({C1:-20,C2:50,C3:119,C4:188,C5:256,C6:324,C7:391,T1:455}[n]);
 const bolP=u=>{const P0=[[-300,-60],[-170,-66],[-70,-50],[0,20],[14,110],[24,200],[26,290],[26,470]],x=clamp(u)*7,i=Math.min(6,Math.floor(x)),f=x-i;return[mix(P0[i][0],P0[i+1][0],f),mix(P0[i][1],P0[i+1][1],f)]};
@@ -24,7 +24,7 @@ const sagH=(x,y,s,t,o={})=>at(x,y,s,()=>{const h=o.h||{},pl=o.pal||0,lr=(o.lar||
  if(o.air)for(let i=0;i<7;i++){const u=(t*.45+i/7)%1,Q=[[-440,-120],[-300,-190],[-100,-180],[-10,-80],[-20,60],[-54,170],[-54,300],[-54,470]],v=u*7,k=Math.min(6,Math.floor(v)),f=v-k;ci(mix(Q[k][0],Q[k+1][0],f),mix(Q[k][1],Q[k+1][1],f),10,'#5ab4f0','#ffffff',4)}
  if(o.bol>=0){const[a,b]=bolP(o.bol);el(a,b,30,22,o.bc||'#e8a04a','#7a4a10',6,o.bol*1.6)}if(o.over)o.over()});
 /* neck from the front. o.gl gland o.py pyramid o.th cartilage o.art o.vei o.ner {r,l} o.par */
-const thyF=(x,y,s,t,o={})=>at(x,y,s,()=>{const V=o.v||{};if(o.vn){both(()=>{tubV('M250 -430V430',30,'#5a86d8')})}
+const thyF=(x,y,s,t,o={})=>at(x,y,s,()=>{const V=o.v||{};if(o.vn)A(+o.vn,()=>both(()=>{tubV('M250 -430V430',30,'#5a86d8')}))
  if(o.art!==undefined)A(o.art,()=>{both(()=>{tubV('M210 440V-140',30);tubV('M210 -140C240 -200 250 -300 250 -430',20);tubV('M210 -140C190 -220 180 -300 176 -430',22)})});
  both(()=>pa('M0 -330C70 -340 120 -330 160 -380C170 -386 184 -376 176 -362C140 -300 70 -292 0 -296Z',BON,BOD,7));both(()=>pa('M4 -190C10 -230 40 -262 120 -260L134 -330L148 -328L142 -110L120 -60L106 -100C70 -96 30 -90 4 -84Z',CART,CARD,7));for(let i=0;i<9;i++)rr(-62,-6+i*48,124,34,15,CART,CARD,6);rr(-78,-70,156,46,20,CART,CARD,7);
  const c=o.c||'#d9625a',d='#7a2a24';if(o.g!==0)A(o.g??1,()=>{const G=o.big||0;at(0,20*G,1+.28*G,()=>{if(o.py)A(o.py,()=>pa('M-34 20C-40 -40 -36 -110 -20 -160C-8 -160 -4 -110 0 20Z',hl(o.pyl,c,t),d,7));both(()=>pa('M20 20C50 10 70 -20 90 -80C110 -140 170 -160 186 -100C204 -20 200 90 170 150C140 190 90 170 78 120C66 96 40 84 20 84Z',hl(o.lob,c,t),d,8));rr(-46,16,92,72,20,hl(o.ist,c,t),0);li([[-46,18],[46,18]],d,8);li([[-46,87],[46,87]],d,8);if(o.face)face(0,46,36,t,{mouth:'smile'});for(const q of[-1,1])el(q*130,-60,20,40,'rgba(255,255,255,.28)',0,0,q*.3)})});

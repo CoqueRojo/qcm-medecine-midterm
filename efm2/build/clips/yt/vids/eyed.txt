@@ -20,7 +20,7 @@ Part two. The broken orbit. >> c part && p .9
 The orbit is a box with four walls. A ball pushes, the pressure goes up, and the weakest wall breaks. >> c box && c@"pressure" pre && c@"weakest" wea
 Number one, the floor. The fat, and the inferior rectus, fall into the maxillary sinus. >> c flo && c@"inferior rectus" rec && c@"maxillary" max
 Number two, the medial wall. Into the ethmoid cells. >> c med && c@"ethmoid" eth
-The roof is rare. Then, {CSF|C S F} can leak. And the lateral wall is the strongest. It breaks last. >> c roo && c@"CSF" csf && c@"strongest" las && p .5
+The roof is rare. Then, {CSF|C S F} can leak. And the lateral wall is the strongest. It breaks last. >> c roo && c@"C S F" csf && c@"strongest" las && p .5
 @draw lids
 Part three. The lids, and the muscles. >> c part && p .9
 Two patients. The first one cannot open the eye. This is ptosis. The levator is weak. The third nerve. >> c two && c@"cannot open" ope && c@"ptosis" pto && c@"third" thi

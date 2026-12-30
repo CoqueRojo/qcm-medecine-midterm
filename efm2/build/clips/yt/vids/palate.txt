@@ -17,7 +17,7 @@ Its skeleton is not a bone. It is a flat tendon. The palatine aponeurosis. The t
 @draw five
 Five muscles hold the curtain. >> c fiv
 Tensor, it makes it tight. Levator, it lifts it. Palatoglossus goes to the tongue. Palatopharyngeus goes to the pharynx. And uvulae, the small one in the middle. >> c ten && c@"Levator" lev && c@"Palatoglossus" pgl && c@"Palatopharyngeus" pph && c@"uvulae" uvu
-Their nerve? The pharyngeal plexus, for four of them. Only the tensor is different. {V3|V three}. >> c ner && c@"four" fou && c@"Only" onl && c@"V3" v3
+Their nerve? The pharyngeal plexus, for four of them. Only the tensor is different. {V3|V three}. >> c ner && c@"four" fou && c@"Only" onl && c@"V three" v3
 Remember. Tensor, trigeminal. T, and T. >> c rem && c@"trigeminal" tri && p .5
 @draw glands
 Part two. The three big glands. >> c part && p .9

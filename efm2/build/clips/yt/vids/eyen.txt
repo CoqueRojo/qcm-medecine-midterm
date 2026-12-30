@@ -22,7 +22,7 @@ Lower branch. Medial rectus, inferior rectus, inferior oblique. And the pupil. >
 @draw four6
 The fourth nerve also starts in the midbrain. But it crosses. The left nucleus moves the right eye. >> c fou && c@"crosses" cro && c@"right" rig
 The sixth starts in the pons. It moves the lateral rectus, on the same side. >> c six && c@"pons" pon && c@"same" sam
-And when you look to the left, both eyes must go together. A cable joins the sixth nerve to the third, on the other side. The {MLF|M L F}. >> c loo && c@"together" tog && c@"cable" cab && c@"MLF" mlf && p .5
+And when you look to the left, both eyes must go together. A cable joins the sixth nerve to the third, on the other side. The {MLF|M L F}. >> c loo && c@"together" tog && c@"cable" cab && c@"M L F" mlf && p .5
 @draw light
 Part three. The light reflex. >> c part && p .9
 The light goes in by the second nerve. It arrives at the pretectal nuclei. And from there, a message leaves to both sides. To the two nuclei of Edinger-Westphal. >> c goe && c@"second" sec && c@"pretectal" pre && c@"both" bot && c@"Edinger-Westphal" edi
@@ -38,7 +38,7 @@ How? The ciliary muscle contracts. The ligament relaxes. And the lens becomes ro
 This reflex needs the cortex. The light reflex does not. >> c cor && c@"does not" not && p .5
 @draw cornea
 Part five. Touch the cornea. >> c part && p .9
-A piece of cotton touches the cornea. The message goes in by {V1|V one}. It comes out by the seventh. And both eyes blink. >> c cot && c@"V1" v1 && c@"seventh" sev && c@"both" bot && p .5
+A piece of cotton touches the cornea. The message goes in by {V1|V one}. It comes out by the seventh. And both eyes blink. >> c cot && c@"V one" v1 && c@"seventh" sev && c@"both" bot && p .5
 @draw quiz1
 Stop, and think. The pretectal nuclei send their fibres to... the Edinger-Westphal nuclei, or the optic nerves? >> c q && c@"the Edinger-Westphal" a && c@"or the optic" b && p 2.6
 The Edinger-Westphal nuclei. On both sides. >> c ans && p .7

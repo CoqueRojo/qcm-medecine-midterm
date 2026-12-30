@@ -14,7 +14,7 @@ Two are oblique. Superior, and inferior. And the seventh lifts the lid. The leva
 The four recti start at the back, from a ring. The inferior oblique is different. It starts in front, on the floor of the orbit. >> c rin && c@"ring" rn2 && c@"different" dif && c@"floor" flo
 And the superior oblique passes through a small pulley. The trochlea. >> c pul && c@"trochlea" tro && p .5
 @draw nerves
-Three nerves. One formula. {LR6|L R six}. {SO4|S O four}. All the rest, three. >> c thr && c@"LR6" lr && c@"SO4" so && c@"rest" res
+Three nerves. One formula. {LR6|L R six}. {SO4|S O four}. All the rest, three. >> c thr && c@"L R six" lr && c@"S O four" so && c@"rest" res
 Lateral rectus, the sixth. Superior oblique, the fourth. >> c lat && c@"Superior" sup && p .5
 @draw moves
 Part two. The movements. >> c part && p .9
