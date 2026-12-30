@@ -1,0 +1,69 @@
+!title: Energy and ATP
+!sub: Physiology 2 · Bioenergetics 1 and 4
+!true: (1, 3)
+@draw hook
+You eat a sandwich. One hour later, you run up the stairs. >> c eat && c@"stairs" sta
+But wait. How did the bread become a jump? >> c wai && c@"jump" jum && p .4
+Energy. >> c title && p 2.2
+@draw build
+Part one. Break, and build. >> c part && p .9
+Catabolism breaks a house, and sells the bricks. You earn energy. It is exergonic. >> c cat && c@"sells" sel && c@"earn" ear && c@"exergonic" exe
+Anabolism builds a new house. You pay. It is endergonic. >> c ana && c@"pay" pay && c@"endergonic" end && p .4
+@draw cash
+And between the two, there is cash. {ATP|A T P}. >> c cas && c@"A T P" atp
+One adenine. One ribose. Three phosphates. >> c ade && c@"ribose" rib && c@"Three" pho
+Cut the last phosphate, and the energy comes out. Now it is {ADP|A D P}. Food charges it again. All day long. >> c cut && c@"energy" out && c@"A D P" adp && c@"charges" cha && p .5
+@draw plate
+Part two. What is on the plate? >> c part && p .9
+You need a lot of four things. Carbohydrates, lipids, proteins. And water. These are the macronutrients. >> c lot && c@"Carbohydrates" n1 && c@"lipids" n2 && c@"proteins" n3 && c@"water" n4 && c@"macronutrients" mac
+You need very little of vitamins and minerals. The micronutrients. >> c lit && c@"vitamins" vit && c@"minerals" min && c@"micronutrients" mic
+And proteins are not made to burn. They build, and they repair. >> c not && c@"repair" rep && p .4
+@draw essen
+Some nutrients are essential. It means your body cannot make them. You must eat them. >> c ess && c@"cannot" can && c@"must" mus
+Nine amino acids. Two fatty acids. Most vitamins, the minerals, and water. >> c nin && c@"Two" two && c@"Most" mos && p .5
+@draw count
+Now count. One gram of sugar, four kilocalories. One gram of protein, four. Alcohol, seven. And fat, nine. >> c cou && c@"sugar" k1 && c@"protein" k2 && c@"Alcohol" k3 && c@"fat" k4
+Fat is the champion. More than twice the sugar. >> c cha && p .5
+@draw quiz1
+Stop, and think. Water gives no calories. Is it a macronutrient, or a micronutrient? >> c q && c@"macronutrient" a && c@"micronutrient" b && p 2.6
+Macro. Because you need a lot of it. >> c ans && p .7
+@draw pump
+Part three. Where does the cash go? >> c part && p .9
+First client, the pump of every cell. It throws three sodium out. It takes two potassium in. And it pays one {ATP|A T P}. >> c fir && c@"three" thr && c@"two" two && c@"pays" pay
+So sodium stays outside. Potassium stays inside. >> c so && c@"Potassium" pot && p .4
+@draw digo
+Now a strange drug. Digoxin. It blocks the pump. And the heart beats stronger. Why? >> c dig && c@"blocks" blo && c@"stronger" str
+Sodium stays in the cell. So calcium cannot leave. And more calcium means a stronger beat. >> c sod && c@"calcium" cal && c@"more" mor && p .5
+@draw muscle
+Part four. The hand and the rope. >> c part && p .9
+In your muscle, myosin is a hand. Actin is a rope. >> c mus && c@"hand" han && c@"rope" rop
+At rest, the hand is ready. It holds {ADP|A D P} and phosphate. But it does not touch the rope. >> c res && c@"holds" hol && c@"not" not
+Calcium comes. The hand takes the rope. And it pulls. >> c cal && c@"takes" tak && c@"pulls" pul
+Now it is stuck. Only a new {ATP|A T P} opens the hand. >> c stu && c@"A T P" new && c@"opens" ope && p .4
+@draw rigor
+So what happens after death? No more {ATP|A T P}. Every hand stays closed. The body is stiff. This is rigor mortis. >> c dea && c@"No more" nom && c@"closed" clo && c@"stiff" sti && c@"rigor" rig && p .5
+@draw same
+One last thing. A leaf. A bacterium. And you. The same machine makes the {ATP|A T P}. >> c las && c@"leaf" lea && c@"bacterium" bac && c@"you" you && c@"machine" mac
+Electrons run, protons are pushed, and a wheel turns. Its name is {ATP|A T P} synthase. >> c ele && c@"protons" pro && c@"wheel" whe && c@"synthase" syn && p .5
+@draw exam
+True, or false? >> c part && p .9
+Catabolism gives energy. >> c q1 && p 2.4
+True. It breaks big molecules. It is exergonic. >> c a1 && p .7
+The pump throws two sodium out, for three potassium in. >> c q2 && p 2.4
+False. Three sodium out, two potassium in. >> c a2 && p .7
+Rigor mortis comes from a lack of {ATP|A T P}. >> c q3 && p 2.4
+True. The myosin cannot let go. >> c a3 && p .7
+One gram of sugar gives more energy than one gram of fat. >> c q4 && p 2.4
+False. Four for sugar, nine for fat. >> c a4 && p .7
+Essential means, you need a lot of it. >> c q5 && p 2.4
+False. It means your body cannot make it. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Catabolism earns. Anabolism pays. {ATP|A T P} is the cash. >> c k1
+Two. Macronutrients. Carbohydrates, lipids, proteins, and water. >> c k2
+Three. Fat nine, alcohol seven, sugar and protein four. >> c k3
+Four. The pump. Three sodium out, two potassium in. >> c k4
+Five. {ATP|A T P} opens the hand of myosin. No {ATP|A T P}, rigor mortis. >> c k5 && p .5
+@draw end
+So, the bread became {ATP|A T P}. And the {ATP|A T P} became a jump. >> c bre && c@"jump" jum
+Your next exam also needs energy. So please, eat your breakfast. >> c nex && c@"breakfast" bfa && p 4.5

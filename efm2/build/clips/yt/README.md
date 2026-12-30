@@ -5,6 +5,11 @@ Not on the site: the file goes to the project folder, `site-revision/videos-yout
 - `middle-ear` (ENT), `vestib` (Physiology 2), `immune` (Vital Functions H).
 - Vital Functions: `endo` (F), `renal` (G), `diges` (E), `neuro` (A), `cardio` (B), `respi` (C).
 - First Aid, one per course PDF: `first1` (FA1 to FA3), `bleed` (FA4), `arrest` (FA5, FA6), `trauma` (FA7, FA8).
+- Physiology 2, renal: `nephr` (1, 2), `filtr` (3), `regu` (4), `tubu` (5), `acid` (6). Bioenergetics: `enrg` (1, 4), `gluc` (2), `lipi` (3), `bala` (5).
+
+**Every `.yt` file says the chapter and the exact name of the course PDF** (`Course:` and `PDF:` lines), without the name of the faculty.
+
+**Helpers**: `voice.sh <key>` (voice and times), `cues.py <key>` (times of the marks in each scene), `look.sh <key> 4` (sheets of all the scenes in `out/look/`), `run.sh <key> [key to wait for]` (all the film), `redo.sh <key> - 1 13` (only some parts of 15 s), `give.sh <key> <number> "<name>" "<subject>"` (copy to the project folder). `phy.js` (kidney cell, filter, pumps, desert rat...) and `bio.js` (ATP, trucks, mitochondria, ATP synthase, myosin) can serve again. No scene called `num`, `steps`, `w`, `dk` or `cut`.
 
 **Short way for a new video**: write `vids/<key>.txt`, then `make.py`, `align.py`, the scenes in `src/`, `still.js` to look at them, `vids/<key>.fx` (sounds: `scene.cue+d sound gain [times step]`) and `vids/<key>.yt` (title, description, chapters). Then `./run.sh <key> [key to wait for]` does sound, film, file, check, text to paste and thumbnail. `!true: (1, 4)` in the text = the true sentences of the quiz.
 

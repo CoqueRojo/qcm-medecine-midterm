@@ -1,0 +1,79 @@
+!title: The filter
+!sub: Physiology 2 · Renal 3
+!true: (1, 4)
+@draw hook
+This man has just run {42|forty two} kilometres. He is happy. >> c man && c@"happy" hap
+Then he goes to the toilet. And his urine is red. >> c wc && c@"red" red
+Proteins, and blood. Is his kidney broken? >> c pro && c@"blood" blo && c@"broken" brk && p .4
+Let's look inside the filter. >> c title && p 2.2
+@draw water
+Part one. Three walls. >> c part && p .9
+Your body holds {42|forty two} litres of water. {28|Twenty eight} inside the cells. {14|Fourteen} outside. And only three of them in the plasma. >> c body && c@"Twenty" in28 && c@"Fourteen" out14 && c@"three" pl
+Every day, the filter cleans all this water four times. And the plasma, more than fifty times. >> c day && c@"four" x4 && c@"fifty" x50 && p .4
+@draw walls
+To leave the blood, water must cross three walls. >> c cross
+Wall one. The cells of the vessel. Their holes are big. Seventy to ninety nanometres. They only stop the cells. >> c l1 && c@"holes" h1 && c@"Seventy" n1 && c@"stop" s1
+Wall two. The basement membrane. Here, the holes are small. Eight nanometres. And this wall is negative. >> c l2 && c@"Eight" n2 && c@"negative" neg
+Wall three. The feet of the podocytes. Slits of thirty nanometres. Negative too. >> c l3 && c@"thirty" n3 && c@"Negative" neg2 && p .4
+@draw albu
+Now, albumin arrives. It measures seven nanometres. The hole measures eight. So it should pass. >> c alb && c@"seven" a7 && c@"eight" a8 && c@"should" sh
+But albumin is negative. And the wall is negative. Minus pushes minus. Albumin stays in the blood. >> c but && c@"wall" wal && c@"pushes" push && c@"stays" stays && p .5
+@draw pass
+Part two. Who passes? >> c part && p .9
+Smaller than three nanometres? You pass. Water. Salts. Glucose. Amino acids. Vitamins. Urea. And creatinine. >> c small && c@"Water" p1 && c@"Salts" p2 && c@"Glucose" p3 && c@"Amino" p4 && c@"Vitamins" p5 && c@"Urea" p6 && c@"creatinine" p7
+Blood cells and big proteins stay. >> c big
+And here is the trap. Calcium. Iron. Thyroid hormone. They are very small. But when they hold the hand of a protein, they stay too. >> c trap && c@"Calcium" ca && c@"Iron" fe && c@"Thyroid" th && c@"hand" hand && c@"stay" st && p .4
+@draw runner
+So, what about our runner? After a very long effort, the filter lets a few proteins and red cells pass. It is temporary. >> c run && c@"filter" fil && c@"temporary" tmp
+But more than three hundred milligrams of albumin a day? That is a sick filter. >> c more && c@"sick" sick && p .5
+@draw quiz1
+Stop, and think. Albumin stays in the blood. Because of its size? Or because of its charge? >> c q && c@"size" a && c@"charge" b && p 2.6
+Its charge. Seven is smaller than eight. But minus pushes minus. >> c ans && p .7
+@draw press
+Part three. The fight. >> c part && p .9
+The blood pushes the water out. Fifty five. >> c b55 && c@"Fifty" n55
+But two things push back. The proteins of the blood hold the water. Thirty. >> c two && c@"proteins" pro && c@"Thirty" n30
+And the capsule is already full of water. Fifteen. >> c cap && c@"Fifteen" n15
+Do the sum. Fifty five, minus thirty, minus fifteen. Ten. Only ten. That is all the kidney needs. >> c sum && c@"Ten" ten && p .4
+@draw stone
+Now, a stone blocks the ureter. The urine goes back up. The capsule pushes harder. Twenty five. >> c st && c@"back" up && c@"harder" hard && c@"Twenty" n25
+Do the sum again. Fifty five, minus thirty, minus twenty five. Zero. The filter stops. >> c sum && c@"Zero" zero && c@"stops" stop && p .5
+@draw gfr
+Part four. One famous number. >> c part && p .9
+Take our ten. Multiply it by the quality of the filter. Twelve and a half. >> c ten && c@"quality" kf && c@"Twelve" k12
+One hundred and twenty five millilitres per minute. This is the {GFR|G F R}. In women, about one hundred and five. >> c n125 && c@"G F R" gfr && c@"women" wom
+Too high? The water runs away. You dry out. >> c high && c@"dry" dry
+Too low? The wastes stay in the blood. This is azotaemia. >> c low && c@"wastes" was && c@"azotemia" azo && p .4
+@draw inul
+How do we measure it? We need a perfect traveller. Its name is inulin. >> c how && c@"inulin" inu
+It is filtered. It never goes back. And nobody adds more. So what you find in the urine, is exactly what was filtered. >> c fi && c@"never" nev && c@"nobody" nob && c@"exactly" ex && p .4
+@draw doors
+Part five. Two doors. >> c part && p .9
+Open the entry. More blood comes in. The {GFR|G F R} goes up. >> c op && c@"up" up1
+Now squeeze the exit a little. The blood waits in the filter. The pressure rises. The {GFR|G F R} goes up too. >> c ex && c@"waits" wai && c@"up" up2
+But if you squeeze the entry, the {GFR|G F R} goes down. >> c sq && c@"down" dn && p .4
+@draw hyper
+And if the blood pressure is too high, for years? The walls are pushed, again and again. They break. And albumin passes. >> c hi && c@"pushed" pu && c@"break" br && c@"albumin" al
+This is how hypertension destroys the kidney. >> c des && p .5
+@draw exam
+True, or false? >> c part && p .9
+Albumin stays in the blood because it is negative. >> c q1 && p 2.4
+True. Minus pushes minus. >> c a1 && p .7
+Glucose is too big. It is not filtered. >> c q2 && p 2.4
+False. It passes. Later, the tubule takes it back. >> c a2 && p .7
+The first wall stops the proteins. >> c q3 && p 2.4
+False. Its big holes only stop the cells. >> c a3 && p .7
+A stone in the ureter lowers the {GFR|G F R}. >> c q4 && p 2.4
+True. The capsule pushes back. >> c a4 && p .7
+Squeeze the exit, and the {GFR|G F R} goes down. >> c q5 && p 2.4
+False. It goes up. The blood waits in the filter. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Three walls. Big holes, a membrane, and feet. >> c k1
+Two. Albumin stays. Minus pushes minus. >> c k2
+Three. Fifty five, minus thirty, minus fifteen. Ten. >> c k3
+Four. One hundred and twenty five millilitres per minute. >> c k4
+Five. Open the entry, or squeeze the exit. The {GFR|G F R} goes up. >> c k5 && p .5
+@draw end
+And our runner? A little rest, a little water. And the urine is clear again. >> c run && c@"water" wat && c@"clear" clear
+The filter was not broken. It was only tired. >> c not && c@"tired" tired && p 4.5

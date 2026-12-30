@@ -1,0 +1,69 @@
+!title: Acid and base
+!sub: Physiology 2 · Renal 6
+!true: (2, 4)
+@draw hook
+Hold your breath. Come on. Hold it. >> c hold && c@"Hold it" h2 && p 1.6
+You feel it? You must breathe. This is acid, rising in your blood. >> c feel && c@"breathe" bre && c@"acid" aci && p .3
+Breathe. Your lungs have just saved you. But they are not alone. >> c ok && c@"lungs" lun && c@"alone" alo && p .3
+Acid, and base. >> c title && p 2.2
+@draw win
+Part one. A narrow window. >> c part && p .9
+Your blood lives between seven point three five, and seven point four five. >> c liv && c@"three" lo && c@"four" hi
+Below, it is acidosis. Above, it is alkalosis. >> c bel && c@"Above" abo
+Under seven, or over seven point eight, you die. >> c und && c@"over" ove
+And the urine? From five to eight. It moves, so that the blood does not. >> c uri && c@"five" u5 && c@"moves" mov && p .4
+@draw pota
+Acid has a second danger. It enters the cells. And it pushes the potassium out. >> c dan && c@"enters" ent && c@"pushes" pus
+This is hyperkalaemia. The muscles are weak. And the heart can lose its rhythm. >> c hyp && c@"muscles" mus && c@"heart" hea && p .5
+@draw lines
+Part two. Three lines of defence. >> c part && p .9
+Line one. The buffers. They are fast. They catch the acid, like a sponge. The big one is bicarbonate. But they only hide it. >> c l1 && c@"catch" cat && c@"bicarbonate" bic && c@"hide" hid
+Line two. The lungs. You breathe faster. Up to four times more. And the carbon dioxide goes out. >> c l2 && c@"faster" fas && c@"carbon" co2
+Line three. The kidneys. The slowest. But the only way out for all the other acids. >> c l3 && c@"slowest" slo && c@"only" onl && p .5
+@draw equa
+One equation. Do not be afraid. It is a balance. >> c eq && c@"balance" bal
+On one side, bicarbonate. The kidneys hold it. On the other side, carbon dioxide. The lungs hold it. >> c bic && c@"kidneys" kid && c@"carbon" co2 && c@"lungs" lun
+Bicarbonate falls? Then breathe faster, and lose carbon dioxide. The balance comes back. >> c fal && c@"faster" fas && c@"back" bac && p .5
+@draw quiz1
+Stop, and think. The blood is too acid. Should you breathe faster, or slower? >> c q && c@"faster" a && c@"slower" b && p 2.6
+Faster. You throw out carbon dioxide. >> c ans && p .7
+@draw kid
+Part three. The kidney at work. >> c part && p .9
+The kidney does two things, always together. It throws the acid in the urine. And it puts bicarbonate back in the blood. >> c two && c@"throws" thr && c@"puts" put
+So, acid urine, clean blood. >> c so && c@"clean" cle && p .4
+@draw pass
+But bicarbonate has a problem. It cannot cross the wall. It is a passenger without a passport. >> c pro && c@"cross" cro && c@"passport" pas
+So the kidney uses a trick. In the tube, bicarbonate meets an acid. An enzyme cuts them. Carbonic anhydrase. Now we have water, and carbon dioxide. >> c tri && c@"meets" mee && c@"enzyme" enz && c@"Now" now
+And carbon dioxide needs no passport. It enters the cell. >> c nop && c@"enters" ent
+Inside, the same enzyme builds everything again. Bicarbonate goes to the blood. And the acid goes back to the tube, for the next passenger. >> c ins && c@"builds" bui && c@"Bicarbonate" blo && c@"acid" aga && p .5
+@draw where
+Where does it happen? Eighty five percent in the proximal tubule. Ten percent in the loop. The rest, at the end. In the urine, almost nothing. >> c whe && c@"Eighty" w85 && c@"Ten" w10 && c@"rest" w5 && c@"nothing" no && p .4
+@draw doors
+Acid leaves by two doors. In the proximal tubule, it changes places with sodium. No {ATP|A T P} here. It is secondary active. >> c two && c@"changes" chg && c@"secondary" sec
+In the distal tubule, there is a real pump. It burns {ATP|A T P}. >> c dis && c@"pump" pum && c@"burns" bur && p .5
+@draw bags
+Part four. The last trick. >> c part && p .9
+Urine cannot be too acid. Its floor is four point five. So how do we throw out more? >> c flo && c@"four" f45 && c@"more" mor
+We put the acid in bags. The first bag is phosphate. The second bag is ammonia. It comes from amino acids. >> c bag && c@"phosphate" pho && c@"ammonia" amm && c@"amino" ami && p .5
+@draw exam
+True, or false? >> c part && p .9
+The kidney throws bicarbonate in the urine. >> c q1 && p 2.4
+False. It throws acid. It keeps bicarbonate. >> c a1 && p .7
+Acidosis raises the potassium in the blood. >> c q2 && p 2.4
+True. The acid enters the cells, the potassium leaves. >> c a2 && p .7
+The kidneys are the fastest defence. >> c q3 && p 2.4
+False. They are the slowest. The buffers are the fastest. >> c a3 && p .7
+Bicarbonate crosses the wall as carbon dioxide. >> c q4 && p 2.4
+True. Then it is built again inside. >> c a4 && p .7
+The {pH|p H} of urine can go down to three. >> c q5 && p 2.4
+False. The floor is four point five. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Blood, from seven point three five, to seven point four five. >> c k1
+Two. Buffers, lungs, kidneys. From fast to slow. >> c k2
+Three. Acidosis, high potassium. Danger for the heart. >> c k3
+Four. Acid out, bicarbonate in. With carbonic anhydrase. >> c k4
+Five. Four point five is the floor. Then, phosphate and ammonia. >> c k5 && p .5
+@draw end
+And now, breathe out. You have just thrown away some acid. >> c out && c@"thrown" thr
+It took one second. For the rest, trust your kidneys. >> c one && c@"kidneys" kid && p 4.5

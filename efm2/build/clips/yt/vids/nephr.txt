@@ -1,0 +1,92 @@
+!title: The nephron
+!sub: Physiology 2 · Renal 1 and 2
+!true: (1, 4)
+@draw hook
+This girl drinks twenty litres of water a day. >> c girl && c@"twenty" bot
+And she passes twenty litres of urine. Even at night. >> c ur && c@"night" nig
+There is no sugar in it. So it is not the diabetes that you know. >> c sug && c@"not the" nod && p .3
+A very small thing is missing. What is it? >> c mis && c@"What" what && p .4
+The nephron. >> c title && p 2.4
+@draw road
+Part one. The jobs of the kidney. >> c part && p .9
+First, the road. The kidneys make the urine. The ureters carry it. The bladder keeps it. And the urethra lets it out. >> c kid && c@"ureters" uret && c@"bladder" bla && c@"urethra" ureth
+They are behind the peritoneum, near the first lumbar vertebra. >> c pos && c@"first" l1 && p .4
+@draw waste
+Job one. Clean the blood. Three wastes go out. Learn where they come from. >> c job && c@"Three" three
+Urea comes from proteins. The liver makes it from ammonia. >> c urea && c@"liver" liv
+Uric acid comes from {DNA|D N A}. And creatinine comes from the muscle. >> c uric && c@"creatinine" crea && p .3
+Old hormones, drugs and toxins go out too. >> c tox && p .3
+@draw stay
+But three things must stay in the blood. Glucose. Albumin. And red blood cells. >> c but && c@"Glucose" glu && c@"Albumin" alb && c@"red" red
+If you find them in the urine, it is a disease. Sodium in the urine? That is normal. >> c dis && c@"Sodium" na && p .5
+@draw stable
+Job two. Keep the blood stable. The volume. The osmolarity. The salts. And the acid. >> c job && c@"volume" s1 && c@"osmolarity" s2 && c@"salts" s3 && c@"acid" s4
+But not the carbon dioxide. That is the job of the lungs. >> c co && c@"lungs" lun && p .4
+@draw make
+Job three. The kidney makes things. No oxygen? It sends erythropoietin. Up to one hundred times more. >> c job && c@"oxygen" o2 && c@"erythropoietin" epo && c@"hundred" x100
+The bone marrow makes more red cells. >> c mar
+And vitamin {D|D,} needs two steps. First the liver. Then the kidney. Now it is active. It is calcitriol. >> c vit && c@"liver" liv && c@"kidney" kid && c@"active" act && c@"calcitriol" cal
+And if you do not eat for days, the kidney can even make glucose. >> c eat && c@"glucose" glu && p .5
+@draw unit
+Part two. A walk in the tube. >> c part && p .9
+Inside each kidney, there are more than one million small tubes. The nephrons. >> c in && c@"million" mil && c@"nephrons" nam
+After thirty years old, you lose one percent a year. It is normal. >> c lose && p .4
+@draw walk
+Let's walk. Station one. The glomerulus. It only filters. >> c g1 && c@"filters" filt
+Station two. The proximal tubule. It takes back almost everything that is good. >> c g2 && c@"everything" good
+Station three. The loop goes down. Here, water leaves. >> c g3 && c@"water" wat
+Station four. The loop goes up. Here, salt leaves. But not water. >> c g4 && c@"salt" salt && c@"not water" now
+Station five. The distal tubule. It adjusts the salts and the acid. >> c g5 && c@"adjusts" adj
+And station six. The collecting duct. Here, one hormone decides. Remember it. >> c g6 && c@"hormone" horm && p .5
+@draw hand
+Part three. The filter. >> c part && p .9
+Push your hand into a soft ball. That is the glomerulus. The hand is a ball of vessels. The soft ball is the capsule. >> c push && c@"vessels" ves && c@"capsule" cap
+Blood comes in by a wide door. And it goes out by a narrow door. So the pressure stays high. >> c wide && c@"narrow" nar && c@"pressure" pr && p .4
+@draw layers
+The water crosses three layers. First, a wall with small windows. Then, a membrane. And last, cells with feet. The podocytes. >> c cross && c@"First" l1 && c@"membrane" l2 && c@"feet" l3 && c@"podocytes" pod
+And between the vessels, the mesangial cells. They squeeze, and they eat what is stuck. >> c mes && c@"squeeze" sq && c@"eat" eat && p .5
+@draw quiz1
+Stop, and think. Which door is wider? The entry, or the exit? >> c q && c@"entry" a && c@"or the exit" b && p 2.6
+The entry. The afferent arteriole is wider. >> c ans && p .7
+@draw count
+Part four. The numbers. >> c part && p .9
+Every second, your kidneys filter two millilitres. That is one hundred and twenty a minute. >> c sec && c@"hundred" min
+And one hundred and seventy litres a day. A full bathtub. >> c day && c@"bathtub" bath
+But you pass only one and a half litres. So more than ninety nine percent goes back to the blood. >> c only && c@"ninety" n99 && p .4
+@draw drops
+Now follow one hundred drops of plasma. Eighty pass by, and leave. Twenty are filtered. >> c fol && c@"Eighty" e80 && c@"Twenty" t20
+More than nineteen come back. And less than one becomes urine. >> c back && c@"less" one && p .5
+@draw adh
+Part five. The last tap. {ADH|A D H}. >> c part && p .9
+Now, the hormone of station six. It comes from the brain. {ADH|A D H}. Its other name is vasopressin. >> c horm && c@"brain" bra && c@"A D H" nam && c@"vasopressin" vas
+It arrives at the cell of the collecting duct. It rings the bell. Inside, a messenger runs. Cyclic {AMP|A M P}. >> c arr && c@"bell" bell && c@"messenger" mes && c@"Cyclic" camp
+And small doors for water go to the wall. Aquaporin two. >> c doors && c@"Aquaporin" aq
+The water goes back to the blood. So, less urine. >> c back && c@"less" less
+Careful. {ADH|A D H} does not touch the filter. >> c care && c@"filter" nof && p .5
+@draw taps
+Look at the tap. A normal day. One and a half litres. >> c norm && c@"One" n1
+You are lost in the desert. A lot of {ADH|A D H}. Less than half a litre. >> c des && c@"Less" d1
+No {ADH|A D H} at all. Twenty two litres a day. This is diabetes insipidus. >> c no && c@"Twenty" z1 && c@"insipidus" di
+Two kinds. Central, the brain makes no {ADH|A D H}. Nephrogenic, the kidney does not listen. >> c two && c@"Central" cen && c@"Nephrogenic" nep && p .5
+@draw exam
+True, or false? >> c part && p .9
+Creatinine comes from the muscle. >> c q1 && p 2.4
+True. Urea comes from proteins, and uric acid from {DNA|D N A}. >> c a1 && p .7
+The kidney controls the carbon dioxide of the blood. >> c q2 && p 2.4
+False. The lungs do it. >> c a2 && p .7
+{ADH|A D H} closes the filter. >> c q3 && p 2.4
+False. It takes water back, in the collecting duct. >> c a3 && p .7
+The kidneys filter two millilitres per second. >> c q4 && p 2.4
+True. One hundred and twenty per minute. >> c a4 && p .7
+In the ascending loop, water leaves. >> c q5 && p 2.4
+False. Down, water. Up, salt. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Out, urea, uric acid, creatinine. In, glucose, albumin, red cells. >> c k1
+Two. Four things stable. But the carbon dioxide is for the lungs. >> c k2
+Three. The entry is wider than the exit. >> c k3
+Four. One hundred and twenty filtered. Only one in the urine. >> c k4
+Five. {ADH|A D H} opens the water doors. Less urine. >> c k5 && p .5
+@draw end
+And our girl? Her brain made no {ADH|A D H}. >> c girl && c@"brain" bra
+We gave her the hormone. And tonight, she can sleep. >> c gave && c@"sleep" sleep && p 4.5
