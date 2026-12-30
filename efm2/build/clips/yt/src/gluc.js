@@ -1,7 +1,7 @@
 /* From sugar to ATP (Physiology 2, Bioenergetics 2) */
 NAMES=['','The sugar on your plate','Four steps','The power station','The reserve','True or false?'];PC1=['','#c9851a','#1b8f58','#c9562f','#7a55d6','#6b46c1'];
 const GL='#e0a91c',FR='#e8574a',GA='#4a86d8',CO='#6d7c91';
-const hexa=(x,y,r,c,s,z)=>at(x,y,1,()=>{ci(r*.06,r*.16,r*.95,'rgba(20,30,60,.16)');g.beginPath();for(let i=0;i<6;i++)g.lineTo(Math.cos(i*TAU/6)*r,Math.sin(i*TAU/6)*r);g.closePath();fs(lg(-r,-r,r,r,lt(c,.6),c),dk(c,.42),Math.max(4,r*.09));if(s){let Z=z||r*.42;while(tw(s,Z,800)>r*1.6)Z--;tx(s,0,Z*.36,Z,dk(c,.72),'center',800)}});
+const hexa=(x,y,r,c,s,z)=>at(x,y,1,()=>{ci(r*.06,r*.16,r*.95,'rgba(20,30,60,.16)');g.beginPath();for(let i=0;i<6;i++)g.lineTo(Math.cos(i*TAU/6)*r,Math.sin(i*TAU/6)*r);g.closePath();fs(lg(-r,-r,r,r,lt(c,.6),c),dk(c,.42),Math.max(4,r*.09));if(s){let Z=z||r*.42;while(Z>1&&tw(s,Z,800)>r*1.6)Z--;tx(s,0,Z*.36,Z,dk(c,.72),'center',800)}});
 const duo=(x,y,r,a,b,sa,sb,o=0)=>{li([[x-r-o*60,y],[x+r+o*60,y]],o>0?'rgba(0,0,0,0)':'#6b4a1a',16);hexa(x-r-14-o*70,y,r,a,sa);hexa(x+r+14+o*70,y,r,b,sb)};
 const bact=(x,y,s,t)=>bug(x,y,s,t,{});
 /* carbons of a pyruvate */
