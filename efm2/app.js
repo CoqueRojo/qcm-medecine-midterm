@@ -83,8 +83,8 @@ const EFM2 = (() => {
   function demo(k) {
     if (!k) { if (DEMO) { SESS = DEMO.s; DEMO = null; } return; }
     const q = QBY.a3188; if (!q) return;
-    if (!DEMO) DEMO = { s: SESS };
-    SESS = { mod: q.mod, ids: [q.id], i: 0, mode: 'practice', title: 'Practice · Example', perm: { [q.id]: q.o.map((_, i) => i) }, sel: k > 1 ? { [q.id]: [q.a[0]] } : {}, chk: k > 1 ? { [q.id]: true } : {}, wy: k > 1 ? { [q.id]: 1 } : {}, start: Date.now(), t: Date.now(), dur: 0, done: false, hint: true, back: '#/' };
+    if (!DEMO) DEMO = { s: SESS, p: permOf(q) };
+    SESS = { mod: q.mod, ids: [q.id], i: 0, mode: 'practice', title: 'Practice · Example', perm: { [q.id]: DEMO.p }, sel: k > 1 ? { [q.id]: [DEMO.p.indexOf(q.a[0])] } : {}, chk: k > 1 ? { [q.id]: true } : {}, wy: k > 1 ? { [q.id]: 1 } : {}, start: Date.now(), t: Date.now(), dur: 0, done: false, hint: true, back: '#/' };
   }
   let _ac = null, _acAt = 0;
   // one account save soon: an earlier one already planned is kept, a later one is brought forward
@@ -1825,10 +1825,6 @@ const EFM2 = (() => {
     for (let i = 0; i < ids.length && out.length < n; ) { const k = QBY[ids[i]] && QBY[ids[i]].tdc; let j = i + 1; if (k) while (j < ids.length && QBY[ids[j]].tdc === k) j++; out.push(...ids.slice(i, j)); i = j; }
     return out;
   }
-  function keepOrder(q) {
-    // numbers in a row, or "all / none of the above": keep the paper's order
-    return q.o.some(o => /\b(all|none|both) of the (above|following)\b|^all of these|^none\b/i.test(o)) || q.o.every(o => o.length < 30 && /\d/.test(o)) || q.o.every(o => /^\W*(\d|[IVX]+\b|one\b|two\b|three\b|four\b|five\b|yes\b|no\b)/i.test(o));
-  }
   const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
   // who wrote the question, at the top of every question (SAM, 20 Dec 2026: to know what matters when prof and AI are mixed)
   const WHO = { exam: ['prof', 'Prof question', 'real exam'], class: ['prof', 'Prof question', 'class test'], bank: ['prof', 'Prof question', "prof's training bank"], td: ['prof', 'Prof question', 'TD correction'],
@@ -1839,8 +1835,30 @@ const EFM2 = (() => {
     const w = whoOf(q);
     return short ? `<span class="who ${w[0]} s">${w[0] === 'ai' ? 'AI' : w[0] === 'prof' ? 'Prof' : 'Other'}</span>` : `<div class="who ${w[0]}"><b>${w[1]}</b><span>${w[2]}</span></div>`;
   }
-  // the order of the options: drawn at random, but the same for everyone in a duel
-  function permOf(q, du) { const base = q.o.map((_, k) => k); return keepOrder(q) ? base : du ? DUEL.order(du, q.id, base) : shuffle(base); }
+  // the order of the options: at random every time a question comes, no setting (SAM, 30 Dec 2026). Numbers move too; only
+  // "all of the above" stays at the end, or it would make no sense. Never the order of the last time on this device, and
+  // the right answers never all in the same places again. In a duel: another order for each duel, the same for every player.
+  const ENDS = /^\W*(all|none|both) of (the (above|following)|these)\W*$/i, OKEY = 'efm2-ord';
+  let _ord = null, _ordT = null;
+  const ordOf = () => { if (!_ord) { try { _ord = JSON.parse(localStorage.getItem(OKEY) || 'null'); } catch (e) { } if (!_ord || typeof _ord !== 'object') _ord = {}; } return _ord; };
+  function permOf(q, du) {
+    const all = q.o.map((_, k) => k), end = all.filter(k => ENDS.test(q.o[k])), base = all.filter(k => !end.includes(k));
+    if (du) return DUEL.order(du, q.id, base).concat(end);
+    const M = ordOf(), old = String(M[q.id] || ''), spots = s => q.a.map(o => s.indexOf(o)).sort().join('');
+    const move = base.some(k => q.a.includes(k)) && base.some(k => !q.a.includes(k));   // the right answers can change places
+    let p = shuffle(base).concat(end);
+    if (old.length === p.length) for (let n = 0; n < 40 && (p.join('') === old || move && spots([...old].map(Number)) === spots(p)); n++) p = shuffle(base).concat(end);
+    M[q.id] = p.join('');
+    if (!_ordT) _ordT = setTimeout(() => { _ordT = null; try { localStorage.setItem(OKEY, JSON.stringify(M)); } catch (e) { } }, 0);
+    return p;
+  }
+  // practice opened again: the questions without an answer and without a tick get a new order. An exam stays as it is.
+  let _qIn = false;
+  function mixAgain() {
+    if (_qIn || DEMO || !SESS || SESS.mode !== 'practice' || SESS.done || SESS.rv) return;
+    for (const id of SESS.ids) if (QBY[id] && !SESS.chk[id] && !(SESS.sel[id] || []).length) SESS.perm[id] = permOf(QBY[id]);
+    try { localStorage.setItem(SKEY, JSON.stringify(SESS)); } catch (e) { }   // not saveSess(): a newer session of another device must still win
+  }
   // ev: an exam in the Evalbox style (a preparation page, then every question in one list): SAM, 20 and 28 Dec 2026
   let _over = 0;
   function startSession(mid, ids, mode, title, min, back, ev, fx, more) {
@@ -1856,7 +1874,7 @@ const EFM2 = (() => {
     if (ev && mode === 'exam') Object.assign(SESS, { ev: 1, go: 0, cm: {} });
     if (more) Object.assign(SESS, more);   // du: the duel this exam belongs to
     if (fx) SESS.fx = fx;   // a paper of the final exam trainer: { k: which paper, pt: [{ p: part, n: questions }] }
-    saveSess();
+    saveSess(); _qIn = true;
     // the end screens are shown at #/q too: setting the same hash fires no hashchange, so draw the question directly
     if (location.hash === '#/q') route(); else location.hash = '#/q';
   }
@@ -1953,7 +1971,7 @@ const EFM2 = (() => {
   function evList() {
     const s = SESS, N = s.ids.length, app = $('#app');
     if (_evOn !== s || !$('#evl')) {
-      for (const id of s.ids) if (!Array.isArray(s.perm[id]) || s.perm[id].length !== QBY[id].o.length) { s.perm[id] = QBY[id].o.map((_, k) => k); s.sel[id] = []; }
+      for (const id of s.ids) if (!Array.isArray(s.perm[id]) || s.perm[id].length !== QBY[id].o.length) { s.perm[id] = permOf(QBY[id], s.du); s.sel[id] = []; }
       const bk = s.back || '#/m/' + s.mod, title = s.title.replace(/^Exam · /, ''), sw = !!(window.EFM2SW && EFM2SW.shown());
       crumbs([C_S3, [title, bk], ['Exam', '#/q']]);
       const cards = s.ids.map((id, k) => {
@@ -2061,7 +2079,7 @@ const EFM2 = (() => {
     if (ev) { if (SESS.ids.some(x => !QBY[x])) { SESS.ids = SESS.ids.filter(x => QBY[x]); SESS.i = 0; saveSess(); return qView(); } return evList(); }
     const id = SESS.ids[SESS.i], q = QBY[id];
     if (!q) { SESS.ids = SESS.ids.filter(x => QBY[x]); SESS.i = 0; saveSess(); return qView(); }
-    if (!Array.isArray(SESS.perm[id]) || SESS.perm[id].length !== q.o.length) { SESS.perm[id] = q.o.map((_, k) => k); SESS.sel[id] = []; saveSess(); }
+    if (!Array.isArray(SESS.perm[id]) || SESS.perm[id].length !== q.o.length) { SESS.perm[id] = permOf(q, SESS.du); SESS.sel[id] = []; saveSess(); }
     const m = DATA[q.mod], s = sub(m, q.sub), c = chapter(m, q.ch), fam = q.v ? null : FIN.again && FIN.again(q);
     const perm = SESS.perm[id];
     const sel = SESS.sel[id] || [];
@@ -3760,7 +3778,7 @@ service cloud.firestore {
     QUICK.stop(); WEAK.stop(); ROUND = location.hash;
     const go = () => {
       closeFull();
-      if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; VP = null; _qShown = null; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course', 'qmode', 'evfocus'); }
+      if (a !== 'q') { window.scrollTo(0, 0); PANEL = null; VP = null; _qShown = null; _qIn = false; const cp = document.getElementById('course'); if (cp) cp.remove(); document.body.classList.remove('with-course', 'qmode', 'evfocus'); }
       if (a === 's3' && b && c && d === 'exam') modView(b, c, e && decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && e) sumView(b, c, decodeURIComponent(e));
       else if (a === 's3' && b && c && d === 'summary' && (SUMS[b + '-' + c] || []).length) sumIndex(b, c);
@@ -3777,7 +3795,7 @@ service cloud.firestore {
       else if (a === 'mock') MOCK.view(b);
       else if (a === 'mark' && PRE) markView(b);
       else if (a === 'duel') DUEL.view(b);
-      else if (a === 'q') qView();
+      else if (a === 'q') { mixAgain(); _qIn = true; qView(); }
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
       else if (a === 'radar') radar(b);
       else if (a === 'cards') cardsView();
@@ -3928,5 +3946,5 @@ service cloud.firestore {
     tabInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id, cs: (t.cs || []).map(c => c.id) })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, mark: id => markOf(id), needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, permOf, all: () => Object.values(QBY), calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id, cs: (t.cs || []).map(c => c.id) })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, mark: id => markOf(id), needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();
