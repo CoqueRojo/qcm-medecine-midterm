@@ -6,6 +6,7 @@ Not on the site: the file goes to the project folder, `site-revision/videos-yout
 - Vital Functions: `endo` (F), `renal` (G), `diges` (E), `neuro` (A), `cardio` (B), `respi` (C).
 - First Aid, one per course PDF: `first1` (FA1 to FA3), `bleed` (FA4), `arrest` (FA5, FA6), `trauma` (FA7, FA8).
 - Physiology 2, renal: `nephr` (1, 2), `filtr` (3), `regu` (4), `tubu` (5), `acid` (6). Bioenergetics: `enrg` (1, 4), `gluc` (2), `lipi` (3), `bala` (5).
+- Neuroanatomy: `asce` (11, ascending tracts), `desc` (10, descending tracts). `tract.js` = brain, midbrain, pons, medulla and cord in slices, `trail` = a road that grows between numbered points, `bodyF` = a person whose limbs change colour, `palsy` = half a face paralysed.
 
 **Every `.yt` file says the chapter and the exact name of the course PDF** (`Course:` and `PDF:` lines), without the name of the faculty.
 

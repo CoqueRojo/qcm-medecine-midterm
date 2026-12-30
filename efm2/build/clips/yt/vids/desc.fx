@@ -1,0 +1,85 @@
+hook.pen whoosh .3
+hook.ord-.5 tick .5 4 .18
+hook.kic+.35 thud .7
+hook.sta ding .35
+general.gen pop .4
+general.ord whoosh .4
+general.sol pop .4
+general.ant ding .35
+general.mus squish .4
+general.upp pop .4
+general.low pop .4
+general.pyr ding .4
+road.pre ding .35
+road.bet pop .4
+road.cap whoosh .35
+road.ped pop .4
+road.pon pop .4
+road.pyr ding .35
+cross.crs whoosh .5
+cross.lat pop .4
+cross.arm ding .35
+cross.ten whoosh .35
+cross.ant pop .4
+cross.lat2 whoosh .4
+cross.nec ding .35
+lost.gen thud .5
+lost.sti creak .4
+lost.ref thud .4 3 .8
+lost.toe rise .4
+lost.sol thud .5
+lost.sof squish .4
+lost.thi fall .4
+lost.twi tick .4 7 .11
+side.abo thud .5
+side.opp fall .35
+side.bel thud .5
+side.sam fall .35
+face.for whoosh .35
+face.gnu ding .35
+face.bra thud .4
+fore.mou fall .35
+fore.rai pop .4
+fore.fir ding .35
+fore.bot whoosh .4
+fore.str thud .4
+fore.sec wrong .3
+fore.ner thud .4
+auto.ton pop .4
+auto.bal pop .4
+auto.pos pop .4
+auto.ext ding .4
+five.thr whoosh .35
+five.two whoosh .35
+five.ves pop .4
+five.ret pop .4
+five.pon rise .3
+five.med fall .3
+five.oli pop .4
+midb.mid thud .35
+midb.rub ding .35
+midb.han-.3 tick .4 4 .2
+midb.tec ding .35
+midb.hea-.8 whoosh .4
+oil.dop pop .4 4 .08
+oil.ach pop .4 4 .08
+oil.nig fall .4
+oil.dow creak .45
+oil.sti thud .4
+oil.slo thud .4
+oil.tre tick .4 9 .08
+pedals.gab thud .5
+pedals.glu rise .4
+level.ner wrong .3
+level.bod fall .35
+level.web thud .45
+level.mil thud .45
+level.fov pop .4
+level.ave thud .45
+cord.fou fall .4
+cord.bre-.4 alarm .3
+cord.par ding .35
+end.so whoosh .3
+end.goa-.6 thud .7
+end.goa win .5
+end.goa+.3 rise .35
