@@ -46,7 +46,7 @@ tags: []
 key: Fat = triglycerides = glycerol + 3 fatty acids; saturated chains have only single bonds.
 cue: Lipid families? | Triglyceride? | Fatty acid length? | Saturated vs unsaturated? | cis vs trans?
 tags: [["ex", "◎ EXAM-TESTED · MT 2025 Q15 · class 2026"]]
-- [fc Lipids] triglycerides ("fat") · waxes · sterols (steroid hormones) · fat-soluble vitamins · mono- and diglycerides · phospholipids (s4); also glycerol, fatty acids, cholesterol (MT 2025 Q15: all 4 true)
+- [fc Lipids] triglycerides ("fat") · waxes · sterols (steroid hormones) · fat-soluble vitamins · mono- and diglycerides · phospholipids (s4); also fatty acids, cholesterol. Glycerol alone is NOT counted as a lipid (key of the prof, revision of Nov 2026)
 flow: glycerol + 3 fatty acids > dehydration synthesis (− 3 H₂O) > !triglyceride
 | Fatty acid (slide 6) | Bonds | Shape |
 | **saturated** | only **single** C–C | straight |
@@ -85,7 +85,7 @@ box clin REVISION LECTURE (mmol/L):
   > Total cholesterol: desirable < **5.0**, high > 6.2 · LDL: normal < **2.6**, high > 4.1 · HDL: too low < 1.0 (♂) / 1.2 (♀), desirable > **1.6** · triglycerides: normal < **1.7** · with heart disease or diabetes: total ≤ 4.5, LDL ≤ 2.5.
 @memo
 - Fat: ♂ 15 %, ♀ 25 %; **80–90 %** of resting energy; **hydrophobic, 9 kcal/g**.
-- Triglyceride = **glycerol + 3 fatty acids**. Lipids include glycerol, fatty acids, TG, cholesterol (all ✓).
+- Triglyceride = **glycerol + 3 fatty acids**. Lipids include fatty acids, TG, cholesterol, ✗ NOT glycerol alone.
 - Chylomicron (biggest, TG) > VLDL > LDL (**cholesterol**) > HDL (smallest, **protein**).
 - LDL → cells, high = **bad** · HDL → liver, high = **good**. ✗NOT "high LDL is good" · ✗NOT "HDL carries cholesterol to cells".
 - Cholesterol is **not** an energy source.

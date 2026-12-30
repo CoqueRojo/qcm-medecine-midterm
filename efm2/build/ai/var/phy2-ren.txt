@@ -53,6 +53,26 @@ S: 7
 H: Nitrogen comes from proteins, nucleic acids and creatine. Neither sugar nor fat has any.
 V: pr17
 
+Q: Indicate the correct answer(s). The kidneys contribute to overall homeostasis by regulating:
++ The pH of the blood | With bicarbonate and H⁺.
+- The partial pressure of carbon dioxide in arterial blood (PaCO2) | The lungs.
++ Blood volume and blood pressure | Slide 9.
+- The glucose production by glycogenolysis in muscle | Not the kidney.
+E: Volume and pressure, osmolarity, electrolytes, pH.
+S: 8
+H: The gases of the blood belong to another organ.
+V: mp01
+
+Q: Indicate the correct answer(s). The kidneys contribute to homeostasis by:
++ Producing calcitriol | The active form of vitamin D: the last step is in the kidney.
+- Producing glucagon | The pancreas.
+- Producing albumin | The liver.
++ Producing erythropoietin | When oxygen is low.
+E: Two hormones come from the kidney: erythropoietin and calcitriol.
+S: 9
+H: One acts on the bone marrow, the other on calcium.
+V: mp02
+
 # CH R2
 Q: Indicate the correct answer(s) regarding the nephron:
 + It is the structural and functional unit of the kidney | Slide 2.
@@ -184,6 +204,16 @@ E: 42 L in total, 28 L in the cells, 14 L outside, 3 L of plasma.
 S: 3, 4
 H: Total water is 60 % of the weight. Then share it.
 V: pr00
+
+Q: Indicate the correct answer(s) regarding glomerular filtration.
++ The normal glomerular filtration rate (GFR) is approximately 120 mL/min. | That is 2 mL per second.
+- Approximately 50% of the water in the glomerular filtrate is reabsorbed by the renal tubules. | About 99%.
+- Antidiuretic hormone (ADH) increases urine volume by increasing glomerular filtration. | Less urine, by reabsorption.
++ The kidneys filter about 180 L of plasma per day in a 70-kg man. | About 4 times the body water.
+E: 120 mL/min = 180 L/day, and only about 1.5 L leaves as urine.
+S: 16, 4
+H: Multiply the volume of one minute by 1440.
+V: mp05
 
 # CH R4a
 Q: Indicate the correct answer(s) regarding the myogenic mechanism:

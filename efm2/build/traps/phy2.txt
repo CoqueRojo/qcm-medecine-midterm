@@ -1,19 +1,21 @@
 @part dx
 @subs ren bio
 @who Pr A.T. Dinh-Xuan
-@papers Midterm 2025|Exam Jun 2023|Final (old paper)|Resit 2023|Class 2026
-@note A lot of repeats: about two questions out of three came in more than one paper. No official key was found.
+@papers Midterm 2025|Exam Jun 2023|Final (old paper)|Resit 2023|Class 2026|Evalbox Dec 2026
+@note A lot of repeats: about two questions out of three came in more than one paper. The mock exam of December 2026 counts since 30 December, only the questions whose correction is sure: several had already come with the same options. For Bioenergetics, the prof showed his own key in the revision lecture of November 2026.
 = What the kidney removes and what it keeps | R1 | pr01 pr02 pr17 pr07 pr06 pr27 | Out: urea, creatinine, uric acid. Kept: glucose, albumin, red cells.
-= Homeostasis: what the kidney controls | R1 | pr05 pr18 pr19 | Ions, osmolarity, volume, pressure, pH. Never PaCO2.
+= Homeostasis: what the kidney controls | R1 | pr05 pr18 pr19 mp01 mp02 | Ions, osmolarity, volume, pressure, pH. Never PaCO2 or PaO2.
 = Role of ADH | R5b | pr04 pr25 pr26 pr00 | More water taken back in the COLLECTING duct.
 = Glucose: filtered, then all taken back | R5a | pr22 pr23 pr42 | SGLT with sodium, in the proximal tubule.
 = Substances that raise or lower the pressure | R4b | pr35 pr36 pr40 pr41 | Up: renin, angiotensin II, aldosterone, ADH. Down: ANP, ACE inhibitors.
-= Glomerular filtration, inulin | R3 | pr00 pr20 pr21 pr24 | 2 ml per second, 99 % taken back.
-= Nutrients and carbohydrates | B1 | pb08 pb09 pb11 pb13 pb16 | Macro, micro, and what we can digest.
+= Glomerular filtration, inulin | R3 | pr00 pr20 pr21 pr24 mp05 | 2 ml per second, 99 % taken back.
+= Nutrients and carbohydrates | B1 | pb08 pb09 pb11 pb13 pb16 mp07 mp08 | Macro, micro, and what we can digest.
+= Fat and lipids | B3 | pb14 mp11 | Glycerol alone is not a lipid. 15 % in men, 25 % in women, hydrophobic, vitamins A D E K.
 = Where each step makes ATP | B2b | pb10 pb12 pb15 | Glycolysis in the cytosol, the rest in the mitochondria.
 # ADH does the right thing by the wrong way
 > "ADH reduces the urine" is true. The end of the sentence is false.
 x pr00 "by inhibiting glomerular filtration" | ADH does not touch the filter. It takes water back.
+x mp05 "2 mL/min" | 2 mL per SECOND. Same number as in the old papers, another unit.
 x pr04 "in the PCT" | In the COLLECTING duct, with aquaporins.
 x pr25 "potent vasodilator" | VasoCONSTRICTOR: its other name is vasopressin.
 x pr26 "secreted by the right atrium" | That is ANP. ADH comes from the posterior pituitary.
@@ -30,6 +32,7 @@ a finphy2R5a-03 aiphy2R3-05 finphy2R4b-03
 # The lungs' work given to the kidney
 > PaCO2 is often in the list of what the kidney controls.
 x pr05 "PaCO₂" | The LUNGS control PaCO2.
+x mp01 "partial pressure of oxygen" | The lungs again, with the other gas.
 x pr19 "Partial pressure of CO2" | The same option, in the resit and in the old final.
 n pr43 "Secreting bicarbonate" | The kidney takes bicarbonate BACK and secretes H+.
 ! CO2 = lungs. HCO3 and H+ = kidneys.
@@ -72,6 +75,8 @@ a aiphy2B2b-01 aiphy2B2b-04 aiphy2B2a-03 aiphy2B2a-05
 # The wrong family of nutrients
 > Vitamins with macronutrients, cellulose with what we digest, 17 with 38.
 x pb09 "Vitamins" | MICROnutrients.
+x mp07 "Mineral" | MICROnutrient too.
+x pb14 "Glycerol" | The backbone of a triglyceride. Alone, the prof does not count it as a lipid.
 x pb13 "Cellulose" | We have no enzyme for it: it is fibre.
 x pb16 "Fatty acids is 17 kJ" | Fat = 38. Sugar and protein = 17.
 x pb08 "vitamin D" | Not from sugars.
@@ -82,14 +87,16 @@ a aiphy2B1-03 aiphy2B2a-01 aiphy2B2a-02 finphy2B1-02
 @part cov
 @subs neu mus
 @who Pr M. Covasa
-@papers Midterm 2025 (Covasa)|Last-session class quiz|Pain class quiz|Stress class quiz|Muscle class quiz 2025-26
-@note Always ONE right option. The midterm 2025-26 was written down by students, without a key. The paper of June 2023 is from another professor and is not used. No real question was found on vision, hearing, balance, taste and smell.
+@papers Midterm 2025 (Covasa)|Last-session class quiz|Pain class quiz|Stress class quiz|Muscle class quiz 2025-26|Evalbox Dec 2026
+@note Always ONE right option, also in the mock exam of December 2026, which counts since 30 December and brought the first real questions on vision, hearing and balance. The midterm 2025-26 was written down by students, without a key. The paper of June 2023 is from another professor and is not used. No real question was found on taste and smell.
 = Action potential: which ion, which way | N2b | pc07 pc08 pc09 pc10 pc11 pc12 pc13 | Sodium comes in, potassium goes out.
 = Parts of the neuron | N2a | pc02 pc03 pc04 pc06 | Dendrites, axon hillock, axon, Golgi I.
 = Synapse: calcium and release | N3a | pc14 pc15 pc16 pc17 | Calcium comes in, the vesicle fuses, the transmitter is removed.
 = Pain fibres and receptors | N4 | pc18 pc19 pc20 pc21 | A-delta = first and fast. C = second and slow.
 = Stress: two systems | N9 | pc28 pc29 pc30 | Sympathetic at once, then CRH, ACTH, cortisol.
-= Muscle: structure and the signal | M1 | pc31 pc32 pc33 pc34 pc35 | From fascicle to sarcomere; acetylcholine opens the channel.
+= Muscle: force and the stretch reflex | M4 | mp20 mp21 mp23 | More motor units = more force. Spindle = length, tendon organ = tension.
+= Eye, ear and balance | N6 | mp13 mp14 mp15 mp17 mp18 | Cornea = most of the power. Base stiff = high sounds. The endolymph lags behind.
+= Muscle: structure and the signal | M1 | pc31 pc32 pc33 pc34 pc35 mp19 mp25 | From fascicle to sarcomere; acetylcholine opens the channel.
 # The right ion, going the wrong way
 > Four options, four ions, and for each one "in" or "out". One arrow is enough to be wrong.
 x pc07 "outflow of Na⁺" | Na+ comes IN.
@@ -119,6 +126,8 @@ a aiphy2N2b-09 aiphy2N2b-02 aiphy2N3b-01 aiphy2N2b-03
 # The job of the part next door
 > Each part of the neuron gets the job of another part.
 x pc06 "Protein synthesis" | The cell body. The hillock STARTS the action potential.
+x mp23 "changes in muscle tension" | The Golgi tendon organ. The spindle feels the LENGTH.
+x mp17 "Lens" | It only adjusts. Most of the power is in the cornea.
 x pc02 "carry impulses away" | The axon does. Dendrites bring signals IN.
 x pc04 "short axon in the cerebral cortex" | Golgi type II. Type I is long.
 x pc16 "simultaneous inputs from several neurons" | That is SPATIAL. Temporal = one neuron, fast.
@@ -144,6 +153,8 @@ x pc20 "Inhibits presynaptic Ca²⁺ influx" | True, but the two others are true
 > Acetylcholine, calcium, tropomyosin and the T-tubule exchange their jobs.
 x pc34 "Binds to the sarcoplasmic reticulum" | Acetylcholine stays OUTSIDE, on the end plate.
 x pc33 "release calcium" | The sarcoplasmic reticulum does. Tropomyosin covers the sites on actin.
+x mp19 "Sarcoplasmic reticulum" | It holds the calcium. The T tubule brings the action potential inside.
+x mp25 "Myosin detaches" | That is the next step, with a new ATP.
 x pc32 "Sarcolemma" | The membrane. Between two Z lines = sarcomERE.
 ! Chain: ACh, end plate, action potential, T-tubule, calcium, troponin, tropomyosin moves, myosin binds.
 ~ M1 M2 M3 M4 : tropomyosin|troponin|calcium|acetylcholine|sarco|tubule|actin
