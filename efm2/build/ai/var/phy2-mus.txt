@@ -433,6 +433,7 @@ H: Think of the AP of the fibre.
 V: pc09
 
 Q: Which receptor detects changes in muscle tension?
+C: mus M7
 + Golgi tendon organ | With Ib fibres.
 - Muscle spindle | Length and speed.
 - Pacinian corpuscle | Vibration of the skin.
@@ -605,3 +606,104 @@ Q: A sign typical of Duchenne muscular dystrophy is:
 E: Weak hips and shoulders, large calves, hands on the thighs to stand up.
 H: The child is weak, but one part of the legs looks big.
 V: pc21
+
+# CH M7
+Q: Which statement best describes the functional role of the Golgi tendon organ?
++ Detects changes in muscle tension and leads to relaxation of the muscle | Slide 52.
+- Detects changes in muscle length and leads to contraction of the agonist | Muscle spindle.
+- Measures joint angle and leads to contraction of the antagonist | Joint receptor.
+- Relays information about the velocity of the stretch to the motor cortex | Ia fibres.
+E: Length = spindle. Tension = tendon organ.
+S: 28, 52
+H: Look at where it is placed: what does a tendon feel?
+V: mp23
+
+Q: Which statement best describes the information carried by the group II afferents of the spindle?
++ Static information about muscle length | Slide 42.
+- Dynamic information about muscle tension | Neither dynamic nor tension.
+- Static and dynamic information about stretch | Ia.
+- Information about pain in the overstretched muscle | No.
+E: Ia: dynamic and static. II: static only.
+S: 42
+H: One of the two spindle fibres is blind to speed.
+V: mp23
+
+Q: Which of the following best describes the muscle spindle?
++ A stretch-sensitive mechanoreceptor in parallel with the muscle fibres | Slides 37 and 38.
+- A tension-sensitive mechanoreceptor in series with the muscle fibres | Golgi tendon organ.
+- A pain-sensitive receptor located in the capsule of the joint | No.
+- A motor ending located on the membrane of the extrafusal fibres | Neuromuscular junction.
+E: Parallel = length. Series = tension.
+S: 37, 38
+H: What it feels and where it lies go together.
+V: mp23
+
+Q: Which event directly follows the activation of the Ia afferents in the stretch reflex?
++ Excitation of the motor neurons of the stretched muscle | One synapse.
+- Inhibition of the motor neurons of the stretched muscle | Inverse reflex.
+- Excitation of the motor neurons of the antagonist muscle | They are inhibited.
+- Inhibition of the muscle spindles of the stretched muscle | No.
+E: Ia, α motor neuron, contraction of the same muscle.
+S: 26, 46
+H: Which muscle must contract to resist the stretch?
+V: mp23
+
+Q: Which of the following best explains the role of γ motor neurons during a contraction?
++ Contraction of the ends of the intrafusal fibres to keep the spindle sensitive | Slide 51.
+- Contraction of the extrafusal fibres to increase the force of the muscle | α motor neurons.
+- Inhibition of the intrafusal fibres to stop the signal of the spindle | The opposite.
+- Inhibition of the tendon organ to prevent the relaxation of the muscle | No.
+E: α = force. γ = sensitivity.
+S: 49, 51
+H: Without them the spindle is slack.
+V: mp23
+
+Q: Which of the following best explains the effect of the stretch reflex on the antagonist muscle?
++ It relaxes through an inhibitory interneuron | Slide 31.
+- It relaxes through a direct synapse with the Ia fibre | An interneuron is needed.
+- It contracts through an excitatory interneuron | Inverse stretch reflex.
+- It contracts through a direct synapse with the Ia fibre | This is the agonist.
+E: Agonist: direct, excited. Antagonist: interneuron, inhibited.
+S: 31, 48
+H: Two choices to make: what it does, and by which way.
+V: mp24
+
+Q: What best describes reciprocal innervation during a knee jerk?
++ Contraction of the extensors with relaxation of the flexors | Slide 48.
+- Contraction of the flexors with relaxation of the extensors | The leg would bend.
+- Contraction of both muscle groups to lock the knee | No movement.
+- Relaxation of both muscle groups to protect the tendon | No movement.
+E: Quadriceps on, hamstrings off.
+S: 48
+H: The leg goes forward: is the knee extended or flexed?
+V: mp24
+
+Q: Which of the following best explains the effect of the inverse stretch reflex on the antagonist?
++ Excitation of its motor neurons by an excitatory interneuron | Slide 52.
+- Inhibition of its motor neurons by an inhibitory interneuron | Stretch reflex.
+- Direct excitation of its muscle fibres by the Ib afferents | Sensory fibres end in the cord.
+- Direct inhibition of its spindles by the γ motor neurons | They increase the sensitivity.
+E: Inverse reflex: the muscle relaxes, the antagonist is excited.
+S: 32, 52
+H: Everything is the reverse of the knee jerk.
+V: mp24
+
+Q: Which of the following best explains why the stretch reflex is called monosynaptic?
++ The sensory neuron contacts the motor neuron directly | Slide 46.
+- The sensory neuron contacts a single interneuron | Then there would be two synapses.
+- The motor neuron contacts a single muscle fibre | It contacts many fibres.
+- The spindle contacts the muscle without any neuron | Two neurons.
+E: One synapse in the cord, between two neurons.
+S: 46, 47
+H: Count the neurons of the shortest arc.
+V: mp24
+
+Q: Which of the following best explains a loss of the Achilles reflex?
++ Damage to the nerves of the posterior leg muscles | Slide 35.
+- Damage to the corticospinal tract in the brain | Exaggerated reflex.
+- Damage to the quadriceps or to its nerve | Patellar reflex.
+- Damage to the biceps or to its tendon | Bicipital reflex.
+E: Lost reflex = lesion of the arc (muscle, nerve, lumbosacral cord).
+S: 17, 35
+H: Which muscles pull on this tendon?
+V: mp24

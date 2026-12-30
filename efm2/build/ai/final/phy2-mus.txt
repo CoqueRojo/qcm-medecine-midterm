@@ -68,6 +68,7 @@ E: Incomplete = partial relaxation; complete = none.
 S: 92
 
 Q: What does the Golgi tendon organ sense?
+C: mus M7
 - The length of the muscle | The spindle.
 - The velocity of the stretch | The nuclear bag fibres of the spindle.
 + Changes in the tension of the muscle | Around the tendon. In full: Small changes in tension, through Ib fibres that inhibit the muscle.

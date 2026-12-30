@@ -46,7 +46,7 @@
       { id: 'ren', t: 'Renal', by: 'Pr A.T. Dinh-Xuan', subs: ['ren'], n: 13, r: [25, 35, 40], cas: .6, ch: { R1: 1.8, R2: 1.6, R3: 1.8, R4a: 1.1, R4b: 1.4, R5a: 1.4, R5b: 1.4, R6: 1.6, RX: .9 } },
       { id: 'bio', t: 'Bioenergetics', by: 'Pr A.T. Dinh-Xuan', subs: ['bio'], n: 12, r: [25, 35, 40], cas: .4, ch: { B1: 2, B2a: 1.8, B2b: 1.6, B3: 1.9, B4: 1.9, B5a: 1.4, B5b: 1.4 } },
       { id: 'neu', t: 'Neurophysiology', by: 'Pr M. Covasa', subs: ['neu'], n: 13, r: [100, 0, 0], cas: .6, ch: { N1a: 1, N1b: .8, N2a: 1.2, N2b: 1.2, N3a: 1.2, N3b: 1, N4: 1.2, N5: 1.2, N6: 1.1, N7: 1, N8: 1.1, N9: 1 } },
-      { id: 'mus', t: 'Neuromuscular', by: 'Pr M. Covasa', subs: ['mus'], n: 12, r: [100, 0, 0], cas: .4, ch: { M1: 2.1, M2: 2.1, M3: 2.3, M4: 2, M5: 2, M6: 1.5 } }],
+      { id: 'mus', t: 'Neuromuscular', by: 'Pr M. Covasa', subs: ['mus'], n: 12, r: [100, 0, 0], cas: .4, ch: { M1: 1.8, M2: 1.8, M3: 2, M4: 1.7, M5: 1.6, M6: 1.2, M7: 1.9 } }],
     sem1: [
       { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 13, r: [7, 79, 14], cas: 1, ch: { R1a: 2.1, R1b: 2.1, R2a: 1.8, R2b: 1.8, R3a: 2, R3b: 1.7, R3c: 1.5 } },
       { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 12, r: [11, 39, 50], cas: 1, ch: { C1: 2.1, C2: 2.1, C3: 2, C4: 2, C5: 1.9, C6: 1.9 } },
