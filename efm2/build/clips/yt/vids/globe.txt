@@ -1,0 +1,68 @@
+!title: The eyeball
+!sub: Anatomy 3 · The eye 3
+!true: (1, 4)
+@draw hook
+The best camera in the world is not in your pocket. >> c bes && c@"pocket" poc
+You are looking with it. >> c you && p .5
+The eyeball. >> c title && p .2
+The eye, chapter three. >> c chap && p 1.8
+@draw coats
+Part one. Three coats. >> c part && p .9
+Outside, a strong coat. The sclera, and the cornea. >> c str && c@"sclera" scl && c@"cornea" cor
+In the middle, a coat full of blood. The uvea. >> c mid && c@"uvea" uve
+Inside, the film of the camera. The retina. >> c ins && c@"retina" ret && p .5
+@draw window
+Part two. The window. >> c part && p .9
+The cornea is clear. It has no blood vessels. The tears feed it in front, and the water behind. >> c cle && c@"no" nov && c@"tears" tea && c@"behind" beh
+It bends the light the most. And it is very sensitive. V one. >> c ben && c@"sensitive" sen
+The sclera is white. The muscles hold on it. >> c scl && c@"muscles" mus && p .5
+@draw uvea
+Part three. The coat full of blood. >> c part && p .9
+Behind, the choroid. It feeds the retina. >> c cho && c@"feeds" fee
+In front, the ciliary body. It makes the water, and it moves the lens. >> c cil && c@"water" wat && c@"lens" len
+And the iris. It opens and closes the pupil. >> c iri && c@"pupil" pup
+Light? It gets small. The parasympathetic. Dark? It gets big. The sympathetic. >> c lig && c@"parasympathetic" psy && c@"Dark" dar && c@"sympathetic" sym && p .5
+@draw water
+Part four. The water. >> c part && p .9
+The ciliary body makes the aqueous humor. Behind the iris. >> c cil && c@"Behind" beh
+It passes through the pupil. It fills the front room. And it goes out at the corner. >> c pup && c@"front" fro && c@"corner" cor
+Two exits. The big one, the trabecular meshwork, and the canal of Schlemm. And a small one, through the muscle. >> c exi && c@"trabecular" tra && c@"Schlemm" sch && c@"small" sma
+This water has almost no protein. Much less than the plasma. >> c pro && c@"less" les
+And if the exit is blocked? The pressure goes up. This is glaucoma. >> c blo && c@"pressure" pre && c@"glaucoma" gla && p .5
+@draw quiz1
+Stop, and think. Compared to the plasma, the aqueous humor has less... sodium, or protein? >> c q && c@"sodium" a && c@"or protein" b && p 2.6
+Protein. >> c ans && p .7
+@draw focus
+Part five. The focus. >> c part && p .9
+The lens hangs on small ropes. The zonules. >> c len && c@"zonules" zon
+You look far. The ropes are tight. The lens is flat. >> c far && c@"flat" fla
+You look at your phone. The third nerve pulls the ciliary muscle. The muscle contracts. The ropes relax. The lens gets thick. >> c pho && c@"third" thi && c@"contracts" ctr && c@"relax" rel && c@"thick" thk && p .5
+@draw retina
+Part six. The film. >> c part && p .9
+Three cells in line. The photoreceptor, the bipolar cell, the ganglion cell. >> c thr && c@"photoreceptor" pho && c@"bipolar" bip && c@"ganglion" gan
+Only the photoreceptors change light into a signal. The ganglion cells make the optic nerve. >> c onl && c@"signal" sig && c@"optic" opt
+Rods, for the night. A hundred and twenty million. No color. >> c rod && c@"hundred" hun
+Cones, for the day, and the colors. Six million. >> c cone && c@"Six" six
+In the fovea, only cones. On the optic disc, nothing. It is the blind spot. >> c fov && c@"disc" dis && c@"blind" bli && p .5
+@draw exam
+True, or false? >> c part && p .9
+The cornea has no blood vessels. >> c q1 && p 2.4
+True. >> c a1 && p .7
+To see near, the lens gets flat. >> c q2 && p 2.4
+False. It gets thick. >> c a2 && p .7
+The aqueous humor has more protein than the plasma. >> c q3 && p 2.4
+False. Much less. >> c a3 && p .7
+The photoreceptors change light into a signal. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The rods see the colors. >> c q5 && p 2.4
+False. The cones. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Three coats. Strong, blood, and film. >> c k1
+Two. The cornea. No vessels, very sensitive. >> c k2
+Three. The water. Almost no protein. >> c k3
+Four. Near? The muscle contracts, the lens is thick. >> c k4
+Five. Rods, night. Cones, colors. >> c k5 && p .5
+@draw end
+So, the best camera in the world? >> c so
+You were born with two. >> c two && p 4.5

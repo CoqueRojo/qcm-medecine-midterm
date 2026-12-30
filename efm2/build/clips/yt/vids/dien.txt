@@ -1,0 +1,73 @@
+!title: The diencephalon
+!sub: Anatomy 3 · Neuroanatomy 3
+!true: (2, 3)
+@draw hook
+A grand hotel, in the middle of the city. Thousands of messages arrive every second. >> c hot && c@"messages" mes
+At the front desk, someone sorts everything. In the basement, someone controls the heat. In the attic, someone turns off the lights. >> c des && c@"heat" hea && c@"lights" lig && p .3
+And someone keeps a foot on the brake. >> c bra && p .3
+This hotel is in your brain. >> c thi && p .2
+The diencephalon. >> c title && p .2
+Neuroanatomy, chapter three. >> c chap && p 1.8
+@draw ring
+Part one. The hotel. >> c part && p .9
+It is in the center of the brain. Above it, the corpus callosum. Below it, the brainstem. >> c cen && c@"callosum" cc && c@"brainstem" ste
+In the middle of the hotel, there is a pool. The third ventricle. And around the pool, four parts. >> c poo && c@"third" ven && c@"four" fou
+The thalamus. The hypothalamus. The epithalamus. And the subthalamus. >> c tha && c@"The hypothalamus" hyp && c@"epithalamus" epi && c@"subthalamus" sub && p .3
+Careful. The pons is not here. It is in the brainstem. >> c car && c@"pons" pon && p .5
+@draw desk
+Part two. The front desk. >> c part && p .9
+The thalamus is the front desk. All the senses stop here, before the cortex. >> c des && c@"senses" sen && c@"cortex" ctx
+All of them, except one. Smell. >> c all && c@"except" exc && c@"Smell" sme && p .5
+@draw thala
+Look at it from above. Two eggs of gray matter. A small bridge joins them, the interthalamic adhesion. >> c loo && c@"eggs" egg && c@"bridge" bri && c@"adhesion" adh
+Inside, a white line, like a letter Y. It makes three parts. Anterior, medial, and lateral. >> c ins && c@"Y" yyy && c@"Anterior" ant && c@"medial" med && c@"lateral" lat
+And at the back, the pulvinar. >> c bac && c@"pulvinar" pul && p .4
+Under it, two small bodies. The lateral one is for light. The medial one is for music. >> c und && c@"light" lig && c@"music" mus
+L, light. M, music. Vision, and hearing. >> c llm && c@"M" mmm && c@"Vision" vis && c@"hearing" hee && p .5
+@draw wall
+Now, the relation that falls most at the exam. >> c now
+The medial face of the thalamus is the lateral wall of the third ventricle. >> c med && c@"lateral" lat && c@"third" thi
+Below, the hypothalamus. And on the outside, the internal capsule. >> c bel && c@"internal" cap && p .5
+@draw quiz1
+Stop, and think. The lateral wall of the third ventricle. The thalamus, or the caudate nucleus? >> c q && c@"The thalamus" a && c@"or the caudate" b && p 2.6
+The thalamus. >> c ans && p .7
+@draw heat
+Part three. The basement. >> c part && p .9
+The hypothalamus is the floor of the third ventricle. It has three regions. Supraoptic, tuberal, and mammillary. >> c hyp && c@"three" thr && c@"Supraoptic" sup && c@"tuberal" tub && c@"mammillary" mam
+It keeps the balance of the body. This is homeostasis. >> c kee && c@"homeostasis" hom
+Hunger. Thirst. Temperature. Stress. And the heart rate. >> c hun && c@"Thirst" thi && c@"Temperature" tem && c@"Stress" str && c@"heart" hea && p .4
+A small stalk, the infundibulum, joins it to the pituitary. Here, the nerves speak to the hormones. >> c sta && c@"infundibulum" inf && c@"pituitary" pit && c@"hormones" hor && p .5
+@draw night
+Part four. The attic. >> c part && p .9
+The epithalamus is at the back, on the roof. Its star is the pineal gland. It is a tiny pear. >> c epi && c@"pineal" pin && c@"pear" pea
+It hangs from the back wall of the third ventricle. Not the fourth. Just under the splenium, between the two superior colliculi. >> c han && c@"Not" nof && c@"splenium" spl && c@"colliculi" col && p .3
+When it is dark, the {pinealocytes|pinealo sites} make melatonin. And you fall asleep. >> c dar && c@"melatonin" mel && c@"asleep" asl && p .3
+Next to it, the habenula. And if the attic has a problem? Bad sleep, and bad mood. >> c nex && c@"habenula" hab && c@"problem" pro && c@"mood" moo && p .5
+@draw brake
+Part five. The brake. >> c part && p .9
+The subthalamus is under the thalamus, and above the midbrain. Its nucleus looks like a small lens. >> c sub && c@"midbrain" mid && c@"lens" len
+It holds back your movements. It belongs to the extrapyramidal system. >> c hol && c@"extrapyramidal" ext
+If you lose it, the brake is gone. One arm flies in all directions. This is hemiballismus. >> c los && c@"flies" fly && c@"hemiballismus" bal && p .3
+And in Parkinson's disease, doctors can put an electrode exactly here. >> c par && c@"electrode" ele && p .5
+@draw exam
+True, or false? >> c part && p .9
+Smell stops in the thalamus. >> c q1 && p 2.4
+False. It is the only sense that does not. >> c a1 && p .7
+The pineal gland belongs to the epithalamus. >> c q2 && p 2.4
+True. Not to the hypothalamus. >> c a2 && p .7
+The hypothalamus controls homeostasis. >> c q3 && p 2.4
+True. And it speaks to the pituitary. >> c a3 && p .7
+The medial geniculate body is for vision. >> c q4 && p 2.4
+False. M, music. Vision is lateral. >> c a4 && p .7
+The pons is a part of the diencephalon. >> c q5 && p 2.4
+False. It is a part of the brainstem. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Four parts, around the third ventricle. >> c k1
+Two. The thalamus is its lateral wall. All the senses, except smell. >> c k2
+Three. The hypothalamus. Homeostasis, and the pituitary. >> c k3
+Four. The pineal gland. Epithalamus, melatonin. >> c k4
+Five. The subthalamic nucleus is the brake. >> c k5 && p .5
+@draw end
+It is late. In the attic, someone turns off the lights. >> c lat && c@"lights" lig
+Good night, hotel. >> c goo && p 4.5

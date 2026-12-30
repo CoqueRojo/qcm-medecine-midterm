@@ -1,0 +1,65 @@
+!title: The paranasal sinuses
+!sub: Anatomy 3 · Maxillofacial 4
+!true: (1, 5)
+@draw hook
+His tooth hurts. He goes to the dentist. But the tooth is perfect. >> c tooth && c@"dentist" den && c@"perfect" per && p .3
+The pain comes from above. From an empty room, inside the bone. >> c abo && c@"empty room" roo && p .3
+Your face is full of these rooms. Eight of them. >> c ful && c@"Eight" eig && p .2
+The paranasal sinuses. >> c title && p .2
+Maxillofacial anatomy, chapter four. >> c chap && p 1.8
+@draw four
+Part one. Four pairs. >> c part && p .9
+A sinus is an air space, inside a bone. It carries the name of the bone. >> c air && c@"name" nam
+Frontal. Ethmoid. Maxillary. Sphenoid. >> c fro && c@"Ethmoid" eth && c@"Maxillary" max && c@"Sphenoid" sph && p .5
+@draw why
+At birth, they are tiny, or not there. They grow at six or seven years. And again, at puberty. >> c bir && c@"six" six && c@"puberty" pub
+What are they for? They make the skull light. And they give your voice its sound. >> c wha && c@"light" lig && c@"voice" voi && p .5
+@draw front
+Part two. One by one. >> c part && p .9
+The frontal sinus is the highest. It sits above the eye. >> c hig && c@"eye" eye
+Its pipe goes down to the middle meatus. The frontonasal duct. >> c pip && c@"frontonasal" duc
+Its nerve is {V1|V one}. The supraorbital nerve. >> c ner && c@"supraorbital" sup && p .5
+@draw ethm
+The ethmoid is different. It is not one room. It is a honeycomb. Three to eighteen small cells, between the nose and the eye. >> c dif && c@"honeycomb" hon && c@"Three" thr && c@"between" bet
+Three groups. The anterior and the middle cells open into the middle meatus. The posterior cells open into the superior meatus. >> c gro && c@"middle meatus" mid && c@"posterior" pos && c@"superior meatus" sup && p .5
+@draw maxi
+The maxillary sinus is the largest. It is a pyramid. >> c lar && c@"pyramid" pyr
+Its roof is the floor of the eye. Its base is the wall of the nose. Its tip points to the cheek bone. >> c roo && c@"base" bas && c@"tip" tip
+And its floor sits on the roots of the upper teeth. >> c flo && c@"roots" rts
+So a bad tooth can infect the sinus. And a sick sinus can hurt like a tooth. >> c bad && c@"infect" inf && c@"hurt" hur
+The door is in the middle meatus. But look, the door is high. So the mucus cannot fall out. >> c doo && c@"high" hih && c@"cannot" can
+Its nerve is {V2|V two}. >> c ner && p .5
+@draw sphe
+The sphenoid is the deepest. It sits behind the nose, and opens at the top, in the spheno-ethmoidal recess. >> c dee && c@"behind" beh && c@"recess" rec
+Look at its neighbours. Above, the pituitary gland, and the optic chiasm. On each side, the cavernous sinus, with the internal carotid. >> c nei && c@"pituitary" pit && c@"chiasm" chi && c@"cavernous" cav && c@"carotid" car
+So the surgeon goes through the nose, through the sphenoid, and reaches the pituitary. No cut on the face. >> c sur && c@"through the sphenoid" thr && c@"reaches" rea && c@"No cut" noc && p .5
+@draw doors
+Part three. Who opens where? >> c part && p .9
+Middle meatus. Frontal, maxillary, anterior ethmoid, middle ethmoid. >> c mid && c@"Frontal" fr && c@"maxillary" mx && c@"anterior" an && c@"middle ethmoid" me
+Superior meatus. Posterior ethmoid. >> c sup && c@"Posterior" pos
+Spheno-ethmoidal recess. Sphenoid. >> c rec && c@"Sphenoid" sph
+And the inferior meatus? No sinus. Only the tears. >> c inf && c@"No sinus" nos && c@"tears" tea && p .5
+@draw quiz1
+Stop, and think. The roots of the upper teeth are close to... the frontal sinus, or the maxillary sinus? >> c q && c@"the frontal" b && c@"or the maxillary" a && p 2.6
+The maxillary sinus. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+The maxillary sinus is the largest. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The frontal sinus opens into the inferior meatus. >> c q2 && p 2.4
+False. The middle meatus. >> c a2 && p .7
+The sinuses are fully grown at birth. >> c q3 && p 2.4
+False. They are tiny, or not there. >> c a3 && p .7
+The posterior ethmoid cells open into the middle meatus. >> c q4 && p 2.4
+False. The superior meatus. >> c a4 && p .7
+The pituitary gland sits above the sphenoid sinus. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Four pairs. Frontal, ethmoid, maxillary, sphenoid. >> c k1
+Two. Middle meatus. Frontal, maxillary, anterior and middle ethmoid. >> c k2
+Three. Superior meatus. Posterior ethmoid. >> c k3
+Four. Maxillary. The largest, on the teeth. >> c k4
+Five. Sphenoid. Under the pituitary. >> c k5 && p .5
+@draw end
+The dentist smiles. Your tooth is fine. It was the room upstairs. >> c smi && c@"fine" fin && c@"upstairs" ups && p 4.5

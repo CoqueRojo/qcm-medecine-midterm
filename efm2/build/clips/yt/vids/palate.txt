@@ -1,0 +1,63 @@
+!title: The palate and the salivary glands
+!sub: Anatomy 3 · Maxillofacial 5
+!true: (1, 4)
+@draw hook
+A lemon. You only look at it. And your mouth is already wet. >> c lem && c@"look" loo && c@"wet" wet && p .3
+Who opened the tap? Six big glands. And two nerves. >> c who && c@"Six" six && c@"two nerves" ner && p .2
+The palate, and the salivary glands. >> c title && p .2
+Maxillofacial anatomy, chapter five. Part two. >> c chap && p 1.8
+@draw hard
+Part one. The palate. >> c part && p .9
+Touch the roof of your mouth with your tongue. In front, it is hard. Behind, it is soft. >> c tou && c@"hard" har && c@"soft" sof
+The hard palate is made of two pairs of bones. In front, the palatine processes of the maxillae. Behind, the horizontal plates of the palatine bones. >> c two && c@"maxillae" max && c@"plates" pla
+It is the roof of the mouth, and the floor of the nose. >> c bot && c@"floor" flo && p .5
+@draw soft
+The soft palate hangs behind, like a curtain. When you swallow, it goes up, and closes the nose. >> c han && c@"swallow" swa && c@"closes" clo
+Its skeleton is not a bone. It is a flat tendon. The palatine aponeurosis. The tendon of the tensor. >> c ske && c@"aponeurosis" apo && c@"tensor" ten && p .5
+@draw five
+Five muscles hold the curtain. >> c fiv
+Tensor, it makes it tight. Levator, it lifts it. Palatoglossus goes to the tongue. Palatopharyngeus goes to the pharynx. And uvulae, the small one in the middle. >> c ten && c@"Levator" lev && c@"Palatoglossus" pgl && c@"Palatopharyngeus" pph && c@"uvulae" uvu
+Their nerve? The pharyngeal plexus, for four of them. Only the tensor is different. {V3|V three}. >> c ner && c@"four" fou && c@"Only" onl && c@"V3" v3
+Remember. Tensor, trigeminal. T, and T. >> c rem && c@"trigeminal" tri && p .5
+@draw glands
+Part two. The three big glands. >> c part && p .9
+In front of the ear, the parotid. The biggest. Its saliva is like water. Purely serous. >> c par && c@"biggest" big && c@"water" wat && c@"serous" ser
+Under the jaw, the submandibular. Mixed, but more serous. >> c sub && c@"Mixed" mix
+Under the tongue, the sublingual. The smallest. Mixed, but more mucous. >> c slg && c@"smallest" sma && c@"mucous" muc && p .5
+@draw parotid
+Look at the parotid. A nerve goes inside, and divides there. The facial nerve. A surgeon here must be very careful. >> c loo && c@"facial" fac && c@"careful" car
+Its duct crosses the masseter, goes through the buccinator, and opens in front of the second upper molar. >> c duc && c@"masseter" mas && c@"buccinator" buc && c@"second" sec
+The duct of Stensen. >> c ste && p .5
+@draw floor
+The submandibular gland folds around the mylohyoid. Its duct runs forward, and opens next to the frenulum. The duct of Wharton. >> c fol && c@"duct runs" dru && c@"frenulum" fre && c@"Wharton" wha
+The sublingual gland has many small ducts. >> c man && p .5
+@draw taps
+Part three. Who opens the taps? >> c part && p .9
+For the parotid, the ninth nerve. It stops in the otic ganglion. Then it travels with the auriculotemporal nerve. >> c nin && c@"otic" oti && c@"auriculotemporal" aur
+For the two others, the seventh nerve. The chorda tympani joins the lingual nerve, and stops in the submandibular ganglion. >> c sev && c@"chorda" cho && c@"lingual" lin && c@"ganglion" gan
+And here is the trap. The facial nerve goes through the parotid. But it does not open its tap. >> c tra && c@"through" thr && c@"does not" not && p .5
+@draw quiz1
+Stop, and think. Which nerve makes the parotid work? The seventh, or the ninth? >> c q && c@"The seventh" b && c@"or the ninth" a && p 2.6
+The ninth. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+Tensor veli palatini is supplied by {V3|V three}. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The submandibular gland is purely mucous. >> c q2 && p 2.4
+False. Mixed, more serous. >> c a2 && p .7
+The facial nerve makes the parotid work. >> c q3 && p 2.4
+False. The ninth nerve. >> c a3 && p .7
+The chorda tympani serves the submandibular gland. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The duct of Stensen opens under the tongue. >> c q5 && p 2.4
+False. In the cheek. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Hard palate. Maxilla, then palatine. >> c k1
+Two. Tensor, {V3|V three}. The others, pharyngeal plexus. >> c k2
+Three. Parotid serous. Submandibular mixed, serous. Sublingual mixed, mucous. >> c k3
+Four. Parotid, the ninth. The two others, the seventh. >> c k4
+Five. Stensen, in the cheek. Wharton, under the tongue. >> c k5 && p .5
+@draw end
+So, look at this lemon again. >> c lem
+Is your mouth wet? Thank the ninth nerve. And the seventh. >> c wet && c@"ninth" nin && c@"seventh" sev && p 4.5

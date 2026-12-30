@@ -1,0 +1,40 @@
+hook.kno ding .35
+hook.eye pop .4 2 .3
+nerves.ski pop .4
+nerves.mov zap .35
+nerves.fee ding .35
+nerves.sum pop .4 2 1
+five.han whoosh .4
+five.b1 pop .4
+five.b2 pop .4
+five.b3 pop .4
+five.b4 pop .4
+five.b5 pop .4
+five.zan pop .4 5 .28
+eyes.fro whoosh .35
+eyes.sur ding .35
+eyes.cor pop .4
+eyes.frw thud .5
+eyes.orb pop .4
+eyes.lid pop .4
+eyes.har thud .55
+eyes.ope wrong .35
+eyes.lev ding .35
+cheek.ori pop .4
+cheek.whi whoosh .35
+cheek.buc pop .4
+cheek.foo creak .25
+cheek.not wrong .35
+smiles.zyg pop .4
+smiles.smi ding .35
+smiles.ris pop .4
+smiles.fal wrong .35
+smiles.dep pop .4
+smiles.men pop .4
+smiles.rea win .35
+palsy.die thud .55
+palsy.bro wrong .3
+palsy.clo wrong .3
+palsy.mou thud .5
+palsy.fiv ding .35
+end.who win .4

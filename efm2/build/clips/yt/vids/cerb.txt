@@ -1,0 +1,83 @@
+!title: The cerebrum
+!sub: Anatomy 3 · Neuroanatomy 2
+!true: (2, 4)
+@draw hook
+A man plays the guitar. And at the same time, a surgeon operates on his brain. >> c man && c@"surgeon" sur && p .3
+It is real. He must stay awake. >> c rea && c@"awake" awa
+Because every area of the brain has a job. And before cutting, the surgeon needs a map. >> c bec && c@"map" map && p .3
+Here is the map. The cerebrum. >> c her && c@"The cerebrum" title && p .2
+Neuroanatomy, chapter two. >> c chap && p 1.8
+@draw box
+Part one. The box. >> c part && p .9
+The cerebrum floats in its box, inside three envelopes. Dura mater, arachnoid, and pia mater. >> c flo && c@"Dura" dur && c@"arachnoid" ara && c@"pia" pia
+Between the arachnoid and the pia, there is water. This is the subarachnoid space. >> c bet && c@"water" wat && c@"subarachnoid" saa && p .4
+@draw walls
+The dura mater makes two walls. One is vertical, the falx. It separates the two hemispheres. >> c dur && c@"vertical" fal && c@"separates" sep
+One is horizontal, the tentorium. It separates the cerebrum from the cerebellum. >> c hor && c@"tentorium" ten && c@"cerebellum" cer
+Its hole is the foramen of Pacchioni. The brainstem passes here. >> c hol && c@"Pacchioni" pac && p .5
+@draw lines
+Part two. The map. >> c part && p .9
+Two deep lines, to know by heart. >> c two
+The central sulcus separates the frontal lobe from the parietal lobe. >> c cen && c@"frontal" fro && c@"parietal" par
+The lateral sulcus separates the temporal lobe from the two others. >> c lat && c@"temporal" tem
+And behind, the parieto-occipital sulcus. Then, the occipital lobe. >> c beh && c@"occipital lobe" occ && p .3
+Open the lateral sulcus. A fifth lobe is hidden at the bottom. The insula. >> c ope && c@"hidden" hid && c@"insula" ins && p .5
+@draw jobs
+Part three. The jobs. >> c part && p .9
+Just in front of the central sulcus, the precentral gyrus. It is the primary motor cortex. It moves. >> c jus && c@"precentral" pre && c@"motor" mot
+Just behind, the postcentral gyrus. It feels. >> c pos && c@"feels" fee && p .3
+The occipital lobe sees. The temporal lobe hears, and remembers. The insula tastes. >> c occ && c@"sees" see && c@"hears" hea && c@"insula" ins && p .5
+@draw words
+And the words? There are two areas. Broca, in the frontal lobe, speaks. {Wernicke|Vernickuh}, in the temporal lobe, understands. >> c wor && c@"Broca" bro && c@"Vernickuh" wer
+If Broca is lost, the patient understands, but cannot speak. >> c blo && c@"cannot" can
+If {Wernicke|Vernickuh} is lost, the patient speaks, but does not understand. >> c wlo && c@"understand" und && p .5
+@draw side
+And each hemisphere controls the other side. A stroke on the right, and the left arm is weak. >> c eac && c@"stroke" str && c@"left" lef
+For most people, the words live in the left hemisphere. >> c mos && c@"words" wrd && p .5
+@draw quiz1
+Stop, and think. The insula hides at the bottom of... the central sulcus, or the lateral sulcus? >> c q && c@"the central" a && c@"or the lateral" b && p 2.6
+The lateral sulcus. >> c ans && p .7
+@draw bridges
+Part four. The bridges. >> c part && p .9
+Four bridges of white matter join the two hemispheres. The biggest one is the corpus callosum. Two hundred million fibers. >> c fou && c@"biggest" big && c@"million" mil
+From front to back: the rostrum, the genu, the body, and the splenium. >> c fro && c@"rostrum" ros && c@"genu" gen && c@"body" bod && c@"splenium" spl && p .3
+Under it, the fornix. It is the road of the memory. It goes from the hippocampus to the mammillary bodies. >> c und && c@"fornix" fox && c@"memory" mem && c@"hippocampus" hip && c@"mammillary" mam
+Between the two, a very thin sheet. The septum pellucidum. >> c thi && c@"septum" sep
+Two small ones to finish. The anterior commissure, in front of the fornix. The posterior one, under the pineal gland. >> c sma && c@"anterior" ant && c@"posterior" pos && p .5
+@draw deep
+Part five. The deep rooms. >> c part && p .9
+Gray matter on the surface. White matter inside. And deep in the white matter, gray islands. The basal ganglia. >> c gra && c@"White" whi && c@"islands" isl && c@"basal" bas
+The caudate. The putamen. And the {globus pallidus|globus pallidus}. >> c cau && c@"putamen" put && c@"pallidus" pal
+Two more are lower. The subthalamic nucleus, and the substantia nigra. >> c low && c@"subthalamic" stn && c@"nigra" nig
+And the thalamus? It is not one of them. >> c tha && c@"not" not && p .4
+@draw names
+Now, the trap of the names. The putamen is in two teams. >> c now && c@"putamen" put
+Caudate plus putamen, this is the striatum. >> c str && c@"striatum" stt
+Putamen plus {pallidus|pallidus}, this is the lentiform nucleus. >> c len && c@"lentiform" lnt && p .4
+What do they do? They make your movements smooth. Without dopamine, this is Parkinson's disease. >> c wha && c@"smooth" smo && c@"dopamine" dop && p .5
+@draw caps
+Between these islands, a big white road. The internal capsule. All the motor fibers pass here. >> c bet && c@"internal" int && c@"motor" mot
+It passes between the thalamus and the lentiform nucleus. So a very small lesion here can paralyze half of the body. >> c pas && c@"lentiform" len && c@"small" sma && c@"half" hal
+Outside, two thin roads. The external capsule, then the extreme capsule. And then, the insula. >> c out && c@"external" ext && c@"extreme" xtr && c@"the insula" ins && p .5
+@draw exam
+True, or false? >> c part && p .9
+The lateral sulcus separates the frontal lobe from the parietal lobe. >> c q1 && p 2.4
+False. It is the central sulcus. >> c a1 && p .7
+The back of the corpus callosum is the splenium. >> c q2 && p 2.4
+True. The front is the genu. >> c a2 && p .7
+The striatum is caudate plus {pallidum|pallidum}. >> c q3 && p 2.4
+False. Caudate plus putamen. >> c a3 && p .7
+The septum pellucidum lies between the fornix and the corpus callosum. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The thalamus is one of the basal ganglia. >> c q5 && p 2.4
+False. It is in the diencephalon. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The central sulcus. Frontal in front, parietal behind. >> c k1
+Two. Precentral moves. Postcentral feels. >> c k2
+Three. Broca speaks. {Wernicke|Vernickuh} understands. >> c k3
+Four. Corpus callosum, septum, fornix. From top to bottom. >> c k4
+Five. Striatum, caudate and putamen. Lentiform, putamen and pallidum. >> c k5 && p .5
+@draw end
+The operation is over. The surgeon used the map. >> c ope && c@"map" map
+And the man still plays the guitar. >> c sti && c@"guitar" gui && p 4.5

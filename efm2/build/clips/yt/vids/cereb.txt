@@ -1,0 +1,76 @@
+!title: The cerebellum
+!sub: Anatomy 3 · Neuroanatomy 5
+!true: (1, 4)
+@draw hook
+A waiter crosses a full café. One tray. Six glasses. >> c wai && c@"One" tra && c@"Six" six
+Someone pushes him. He bends, he turns, and nothing falls. >> c pus && c@"nothing" not && p .3
+He did not think about it. So who corrected the movement? >> c did && c@"who" who && p .4
+A small brain, behind the big one. >> c sma && p .3
+The cerebellum. >> c title && p .2
+Neuroanatomy, chapter five. >> c chap && p 1.8
+@draw place
+Part one. The small brain. >> c part && p .9
+It lies at the back of the head, in the posterior cranial fossa. Not in the middle one. >> c lie && c@"posterior" pos && c@"Not" no
+Above it, there is a tent. The tentorium. In front, the brainstem. And between the two, the fourth ventricle. >> c abo && c@"tentorium" ten && c@"brainstem" ste && c@"fourth" ven && p .3
+It is born with the pons. They both come from the metencephalon. >> c bor && c@"metencephalon" met && p .5
+@draw shape
+Now, look at it from above. Two hemispheres. And in the middle, the vermis. It joins them. >> c loo && c@"hemispheres" hem && c@"vermis" ver
+Its surface is not smooth. It is folded, in thin leaves. >> c sur && c@"folded" fol
+And below, two small tonsils sit next to the foramen magnum. If they go down, they press the medulla. The patient can stop breathing. >> c bel && c@"tonsils" ton && c@"down" dow && c@"stop" sto && p .5
+@draw lobes
+Part two. Two lines, three lobes. >> c part && p .9
+The first line is the primary fissure. In front of it, the anterior lobe. Behind it, the posterior lobe, the largest. >> c fir && c@"anterior" ant && c@"posterior" pos
+The second line is the posterolateral fissure. Behind it, a very old lobe. The flocculonodular lobe. >> c sec && c@"flocculonodular" flo && p .3
+There is a third line, the horizontal fissure. But it is a trap. It makes no lobe. It only separates the top from the bottom. >> c thi && c@"trap" tra && c@"separates" sep && p .5
+@draw bridges
+Part three. Six bridges. >> c part && p .9
+Three on each side, to the brainstem. So six, not four. >> c thr && c@"six" six
+The superior one goes to the midbrain. It is the way out. >> c sup && c@"out" out
+The middle one goes to the pons. It is the largest, because the whole cortex sends its plans here. >> c mid && c@"largest" lar && c@"plans" pla
+The inferior one goes to the medulla. It brings news from the spinal cord. >> c inf && c@"news" new && p .5
+@draw quiz1
+Stop, and think. The largest peduncle goes to... the pons, or the medulla? >> c q && c@"the pons" a && c@"or the medulla" b && p 2.6
+The pons. >> c ans && p .7
+@draw inside
+Part four. A tree inside. >> c part && p .9
+Now, cut it open. The gray matter is outside. The white matter is inside, and it looks like a tree. The arbor vitae. >> c cut && c@"gray" gra && c@"white" whi && c@"tree" tre && c@"arbor" arb && p .4
+@draw nuclei
+Deep in the white matter, four pairs of nuclei. >> c dee && c@"four" fou
+From outside to inside: dentate, emboliform, globose, fastigial. >> c fro && c@"dentate" den && c@"emboliform" emb && c@"globose" glo && c@"fastigial" fas
+Remember. Don't eat greasy food. >> c rem && c@"Don't" d1
+And two of them have one name. Emboliform plus globose, this is the interposed nucleus. >> c two && c@"Emboliform" pls && c@"interposed" itp && p .5
+@draw cortex
+In the gray cortex, there are three layers. Molecular, {Purkinje|Purkinyay}, and granular. >> c thr && c@"Molecular" mol && c@"Purkinyay" pur && c@"granular" gra
+The {Purkinje|Purkinyay} cell is the star. It is the only way out of the cortex. And it always says no. It inhibits. >> c sta && c@"only" onl && c@"no" noo && p .5
+@draw three
+Part five. Three jobs. >> c part && p .9
+The oldest part, the archicerebellum. It listens to the inner ear. It keeps your balance. >> c old && c@"archicerebellum" arc && c@"ear" ear && c@"balance" bal
+Then, the paleocerebellum. It listens to the spinal cord. It controls the tone, and the posture. >> c the && c@"paleocerebellum" pal && c@"cord" cor && c@"tone" ton
+And the newest, the neocerebellum. It listens to the cortex. It prepares fine movements. >> c new && c@"neocerebellum" neo && c@"cortex" ctx && c@"fine" fin && p .3
+Archi, paleo, neo. Not novo. >> c apn && c@"Not" nov && p .5
+@draw lesion
+Now, the waiter has a lesion, on the right side. Which hand misses the glass? >> c now && c@"right" rig && c@"Which" whi && p .5
+The right hand. The cerebellum works on the same side. >> c rih && c@"same" sam
+And if the old lobe is lost? No more balance. He walks like a sailor. >> c old && c@"balance" bal && c@"sailor" sai && p .5
+@draw exam
+True, or false? >> c part && p .9
+The vermis joins the two hemispheres of the cerebellum. >> c q1 && p 2.4
+True. For the big brain, it is the corpus callosum. >> c a1 && p .7
+In the cerebellum, the white matter is outside. >> c q2 && p 2.4
+False. It is inside, like a tree. >> c a2 && p .7
+The cerebellum lies in the middle cranial fossa. >> c q3 && p 2.4
+False. The posterior one. >> c a3 && p .7
+The interposed nucleus is emboliform plus globose. >> c q4 && p 2.4
+True. >> c a4 && p .7
+A lesion on the right gives signs on the left. >> c q5 && p 2.4
+False. The same side, the right. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Posterior fossa. Born from the metencephalon. >> c k1
+Two. The vermis joins the two hemispheres. >> c k2
+Three. Six peduncles. The middle one is the largest. >> c k3
+Four. Gray outside, white inside. >> c k4
+Five. The signs are on the same side. >> c k5 && p .5
+@draw end
+So next time, look at the waiter. The hands carry the tray. The small brain carries the hands. >> c so && c@"hands" han && c@"small" sma
+Your coffee, please. >> c cof && p 4.5

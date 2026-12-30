@@ -1,0 +1,46 @@
+hook.per ding .4
+hook.abo whoosh .4
+hook.roo pop .4
+hook.ful pop .4 4 .4
+hook.eig ding .4
+four.fro pop .4
+four.eth pop .4
+four.max pop .4
+four.sph pop .4
+why.six rise .3
+why.pub rise .3
+why.lig whoosh .3
+why.voi ding .35
+front.hig pop .4
+front.duc bub .35
+front.sup pop .4
+ethm.hon pop .4 5 .08
+ethm.mid whoosh .3
+ethm.sup whoosh .3
+maxi.pyr pop .4
+maxi.roo pop .4
+maxi.bas pop .4
+maxi.tip pop .4
+maxi.rts tick .4 3 .15
+maxi.inf bub .35
+maxi.hur alarm .25
+maxi.hih pop .4
+maxi.can bub .35
+sphe.beh whoosh .3
+sphe.pit pop .4
+sphe.chi pop .4
+sphe.cav pop .4
+sphe.car pop .4
+sphe.thr whoosh .35
+sphe.rea ding .4
+sphe.noc win .35
+doors.fr ding .4
+doors.mx ding .4
+doors.an ding .4
+doors.me ding .4
+doors.pos ding .4
+doors.sph ding .4
+doors.nos wrong .3
+doors.tea splash .3
+end.fin ding .4
+end.ups win .4

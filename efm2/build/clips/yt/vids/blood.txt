@@ -1,0 +1,76 @@
+!title: Blood of the brain
+!sub: Anatomy 3 · Neuroanatomy 9
+!true: (2, 5)
+@draw hook
+Breakfast. A man of sixty-eight drinks his coffee. >> c bre && c@"coffee" cof
+Suddenly, the cup falls. His right arm does not move. He wants to speak. But no words come out. >> c cup && c@"arm" arm && c@"speak" spe && p .3
+Somewhere in his brain, one pipe is blocked. Which one? >> c som && c@"blocked" blo && c@"Which" whi && p .3
+To find it, we need the plan of the pipes. >> c pla && p .2
+The blood supply of the brain. >> c title && p .2
+Neuroanatomy, chapter nine. >> c chap && p 1.8
+@draw four
+Part one. Four pipes. >> c part && p .9
+The brain is only two percent of your weight. But it takes up to twenty percent of the blood. >> c two && c@"twenty" twe
+Four arteries go up to feed it. In front, the two internal carotids. Behind, the two vertebral arteries. >> c fou && c@"internal" ica && c@"vertebral" ver
+Careful. Not the external carotids. They are for the face. >> c not && c@"external" eca && c@"face" fac && p .5
+@draw climb
+The internal carotid starts at C four. It climbs in the neck, crosses the bone, then the cavernous sinus. >> c int && c@"C four" cfo && c@"bone" bon && c@"cavernous" cav
+On the way, it gives an artery to the eye. The ophthalmic artery. >> c way && c@"ophthalmic" oph && p .3
+The vertebral artery climbs through small holes in the vertebrae, from C six to C one. Then, it enters by the foramen magnum. >> c ver && c@"C six" csi && c@"magnum" mag
+The two vertebrals join in front of the pons. They make one big artery, the basilar. >> c joi && c@"basilar" bas && p .5
+@draw ring
+Part two. The roundabout. >> c part && p .9
+Now, look under the brain. The arteries make a ring. The circle of Willis. >> c now && c@"ring" rin && c@"Willis" wil && p .3
+In front, two anterior cerebral arteries. One small bridge between them, the anterior communicating. >> c aca && c@"communicating" aco
+Behind, two posterior cerebral arteries. And on each side, a posterior communicating artery closes the ring. >> c pca && c@"communicating" pco && c@"closes" clo && p .3
+Careful. The basilar feeds the ring, but it is not a part of it. >> c car && c@"not" not && p .4
+Why a ring? If one pipe is blocked in the neck, the blood goes around. >> c why && c@"blocked" blk && c@"around" aro && p .5
+@draw quiz1
+Stop, and think. Which one is in the circle of Willis? The posterior communicating, or the basilar? >> c q && c@"The posterior" a && c@"or the basilar" b && p 2.6
+The posterior communicating. >> c ans && p .7
+@draw lands
+Part three. Three lands. >> c part && p .9
+After the ring, each artery has its own land. And no one can help it. >> c aft && c@"no one" noo
+The anterior cerebral feeds the inner face. It is the land of the leg. >> c ant && c@"inner" inn && c@"leg" leg
+The middle cerebral is the largest. It feeds the outer face. The face, the arm, and the words. >> c mid && c@"outer" out && c@"The face" fac && c@"arm" arm && c@"words" wor
+The posterior cerebral feeds the back. It is the land of vision. >> c pos && c@"vision" vis && p .4
+And small deep branches of the middle cerebral feed the internal capsule. >> c dee && c@"capsule" cap && p .5
+@draw detec
+So, back to our man. No words. This is the left hemisphere. The right arm. This is the outer face. >> c so && c@"left" lef && c@"right" rig && c@"outer" out && p .5
+The blocked artery is the left middle cerebral. >> c blo && c@"middle" mid
+Call for help. Every second counts. >> c cal && c@"second" sec && p .5
+@draw back
+Part four. Behind, and below. >> c part && p .9
+The cerebellum has three arteries on each side. All of them come from the vertebrobasilar system. >> c cer && c@"three" thr && c@"vertebrobasilar" vb
+From top to bottom. Superior cerebellar, anterior inferior, and posterior inferior. The last one comes from the vertebral. >> c top && c@"Superior" sca && c@"anterior" aic && c@"posterior" pic && c@"last" las && p .5
+@draw cord
+And the spinal cord? One artery in front, for the front two thirds. Two arteries behind, for the back third. >> c and && c@"One" one && c@"two thirds" fro && c@"Two arteries" two && c@"back" bac
+And one big helper, near the lumbar cord. The artery of {Adamkiewicz|Adam kay vitch}. Usually, on the left. >> c hel && c@"Adam" ada && c@"left" lef && p .5
+@draw veins
+Part five. The way out. >> c part && p .9
+The veins do not follow the arteries. They empty into the sinuses, large tunnels inside the dura mater. >> c vei && c@"sinuses" sin && c@"dura" dur
+Superior sagittal. Straight. Transverse. Sigmoid. >> c sss && c@"Straight" str && c@"Transverse" tra && c@"Sigmoid" sig
+And everything leaves by one vein on each side. The internal jugular. >> c eve && c@"jugular" jug && p .5
+@draw exam
+True, or false? >> c part && p .9
+The external carotids feed the brain. >> c q1 && p 2.4
+False. The internal carotids, and the vertebrals. >> c a1 && p .7
+The circle of Willis lies under the brain. >> c q2 && p 2.4
+True. At the base of the skull. >> c a2 && p .7
+A weak leg. This is the middle cerebral artery. >> c q3 && p 2.4
+False. The leg is the anterior cerebral. >> c a3 && p .7
+The carotid system feeds the cerebellum. >> c q4 && p 2.4
+False. The vertebrobasilar system. >> c a4 && p .7
+The sinuses end in the internal jugular vein. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Two internal carotids in front, two vertebrals behind. >> c k1
+Two. The ring. Anterior and posterior cerebral, and the communicating arteries. >> c k2
+Three. Leg, anterior. Face, arm, and words, middle. Vision, posterior. >> c k3
+Four. Cerebellum, vertebrobasilar. >> c k4
+Five. All the veins end in the internal jugular. >> c k5 && p .5
+@draw end
+Three hours later, the pipe is open. >> c thr && c@"open" ope
+The man looks at the doctor. And he says one word. >> c loo && c@"word" wor && p .4
+Coffee? >> c cof && p 4.5

@@ -1,0 +1,73 @@
+!title: The thyroid gland
+!sub: Anatomy 3 · ENT 1
+!true: (1, 5)
+@draw hook
+She drinks a glass of water. >> c dri && p .2
+And in her neck, a ball goes up. And down. >> c bal && c@"up" up && c@"down" dow && p .4
+The doctor did not touch anything. But the doctor already knows the organ. >> c doc && c@"knows" kno && p .3
+The thyroid gland. >> c title && p .2
+E.N.T., chapter one. >> c chap && p 1.8
+@draw walk
+Part one. The long walk. >> c part && p .9
+The thyroid is not born in the neck. It is born on the tongue. At the foramen caecum. >> c bor && c@"tongue" ton && c@"foramen" for
+Then it walks down, by the thyroglossal duct. At birth, it is already home, below the hyoid bone. >> c wal && c@"thyroglossal" duc && c@"home" hom && c@"hyoid" hyo && p .3
+If a piece of the road stays open, a cyst grows. Always in the midline. >> c cys && c@"midline" mid && p .5
+@draw butter
+Part two. The butterfly. >> c part && p .9
+Two lobes, one on each side. A small bridge between them, the isthmus. It lies on the tracheal rings two to four. >> c lob && c@"isthmus" ist && c@"rings" rin
+Sometimes, a third small lobe goes up. The pyramidal lobe. It is the end of the old road. >> c pyr && c@"pyramidal" pyl
+Six centimeters high. Thirty grams. From C five, to T one. >> c six && c@"Thirty" gra && c@"From" lev && p .3
+It is an endocrine gland. No duct. Everything goes into the blood. >> c end && c@"blood" blo && p .5
+@draw coats
+Part three. Two coats. >> c part && p .9
+In front, a curtain. The infrahyoid muscles. >> c cur && c@"infrahyoid" inf
+Then, a false capsule. It ties the gland to the larynx, by the ligament of Berry. >> c fal && c@"Berry" ber
+So when the larynx goes up, the thyroid goes up. This is what the doctor saw. >> c so && c@"thyroid" thy && p .3
+Then, the true capsule. It belongs to the gland. >> c tru
+Between the two, the thyroid space. The surgeon works here. >> c spa && c@"surgeon" sur && p .5
+@draw quiz1
+Stop, and think. Why does the thyroid move when you swallow? Because of the infrahyoid muscles, or the ligament of Berry? >> c q && c@"the infrahyoid" a && c@"or the ligament" b && p 2.6
+The ligament of Berry. >> c ans && p .7
+@draw danger
+Part four. Dangerous neighbors. >> c part && p .9
+Cut the neck. In front of the inner face, the larynx and the trachea. Behind, the pharynx and the esophagus. >> c cut && c@"trachea" tra && c@"esophagus" eso
+In the groove between the two, a thin nerve. The recurrent laryngeal nerve. It moves the vocal cords. >> c gro && c@"recurrent" rec && c@"vocal" voc
+And on the back, four small seeds. The parathyroid glands. They keep your calcium. >> c see && c@"parathyroid" par && c@"calcium" cal && p .5
+@draw nerves
+The two nerves are not twins. >> c twi
+The right one turns under the subclavian artery. It passes in front of the inferior thyroid artery. >> c rig && c@"subclavian" sub && c@"in front" fro
+The left one goes down into the chest. It turns under the arch of the aorta. It passes behind the artery. >> c lef && c@"aorta" aor && c@"behind" beh && p .3
+Only the left one visits the chest. >> c onl && p .5
+@draw pipes
+Part five. The pipes. >> c part && p .9
+On top, the superior thyroid artery. It is the first branch of the external carotid. >> c top && c@"first" fir
+Below, the inferior thyroid artery. It comes from the subclavian. >> c bel && c@"subclavian" sub
+Three veins. The superior and the middle go to the internal jugular. The inferior goes to the brachiocephalic vein. And it follows no artery. >> c vei && c@"middle" mid && c@"The inferior goes" inv && c@"no artery" noa && p .5
+@draw goit
+Part six. When it grows. >> c part && p .9
+The hormones of the thyroid are your accelerator. Calcitonin lowers the calcium. >> c hor && c@"accelerator" acc && c@"Calcitonin" cat
+A big thyroid is a goiter. It presses three things. Remember three D. >> c big && c@"goiter" goi && c@"three D" ddd
+The trachea, dyspnea. The esophagus, dysphagia. The nerve, dysphonia. >> c d1 && c@"esophagus" d2 && c@"nerve" d3 && p .3
+And if the surgeon removes the parathyroids by mistake? The calcium falls. This is tetany. >> c mis && c@"falls" fal && c@"tetany" tet && p .5
+@draw exam
+True, or false? >> c part && p .9
+The thyroid is a median, infrahyoid gland. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The thyroid is an exocrine gland. >> c q2 && p 2.4
+False. Endocrine. >> c a2 && p .7
+The right recurrent nerve turns under the aorta. >> c q3 && p 2.4
+False. That is the left one. >> c a3 && p .7
+Behind the inner face, we find the trachea. >> c q4 && p 2.4
+False. The pharynx and the esophagus. >> c a4 && p .7
+The superior thyroid artery is the first branch of the external carotid. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Median, infrahyoid, endocrine. >> c k1
+Two. The ligament of Berry. It moves when you swallow. >> c k2
+Three. Right nerve, in front of the artery. Left nerve, behind it, after the aorta. >> c k3
+Four. Superior artery, external carotid. Inferior artery, subclavian. >> c k4
+Five. Goiter, three D. >> c k5 && p .5
+@draw end
+So the next time someone drinks near you, do not look at the glass. >> c so && c@"glass" gla
+Look at the butterfly. >> c loo && c@"butterfly" but && p 4.5

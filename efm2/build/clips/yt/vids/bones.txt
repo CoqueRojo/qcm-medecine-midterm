@@ -1,0 +1,66 @@
+!title: The bones of the face
+!sub: Anatomy 3 · Maxillofacial 1
+!true: (2, 3)
+@draw hook
+Open your mouth. Now, close it. >> c open && c@"close" clo && p .5
+In your whole skull, only one bone just moved. >> c one && c@"moved" mov && p .3
+The bones of the face. >> c title && p .2
+Maxillofacial anatomy, chapter one. >> c chap && p 1.8
+@draw boxes
+Part one. Two boxes. >> c part && p .9
+The first box protects the brain. The neurocranium. Eight bones. >> c neu && c@"neurocranium" nam && c@"Eight" eig
+The second one is the face. The viscerocranium. It holds the eyes, the nose, and the mouth. Fourteen bones. >> c vis && c@"viscerocranium" nav && c@"Fourteen" fou && p .5
+@draw pairs
+Six pairs. The maxilla. The cheekbone. The nasal bone. The lacrimal, the smallest. The palatine. And the inferior concha. >> c six && c@"maxilla" max && c@"cheekbone" zyg && c@"nasal" nas && c@"lacrimal" lac && c@"palatine" pal && c@"concha" con
+And two single bones, in the middle. The vomer, and the mandible. >> c sin && c@"vomer" vom && c@"mandible" man
+Careful. Some teachers also count the frontal bone. It is single too. >> c fro && p .5
+@draw arch
+Part two. The cheek. >> c part && p .9
+The zygomatic bone is your cheekbone. It touches the frontal, the maxilla, and the temporal. >> c zyg && c@"frontal" fro && c@"maxilla" max && c@"temporal" tem
+And the arch on the side? It is a handshake. >> c arc && c@"handshake" han
+The temporal gives its zygomatic process. The zygomatic gives its temporal process. >> c giv && c@"zygomatic gives" zgi && p .5
+@draw quiz1
+Stop, and think. The zygomatic arch is made by... the zygomatic and the temporal, or the zygomatic and the maxilla? >> c q && c@"the zygomatic and the temporal" a && c@"or the zygomatic and the maxilla" b && p 2.6
+The zygomatic and the temporal. >> c ans && p .7
+@draw upper
+Part three. The upper jaw. >> c part && p .9
+The maxilla is hollow. Inside, the largest sinus. >> c max && c@"sinus" sin
+And it has four arms. One goes up, to the frontal bone. One goes out, to the cheek. >> c fou && c@"up" up && c@"out" out
+One goes down, and holds the teeth. And one goes in. It makes the front two thirds of the hard palate. >> c dow && c@"in" inn && c@"palate" pal && p .5
+@draw nose
+Part four. The nose. >> c part && p .9
+The key bone is the ethmoid. It is a single bone. >> c eth && c@"single" sin
+Its roof is a sieve. The cribriform plate. The smell passes through it. >> c roo && c@"cribriform" cri && c@"smell" sme
+On its sides, air cells. In the middle, a plate that goes down. >> c sid && c@"middle" mid
+This wall is the septum. Three pieces. The perpendicular plate, the vomer, and the cartilage. >> c sep && c@"perpendicular" per && c@"vomer" vom && c@"cartilage" car
+On the sides, three shells. The superior and the middle belong to the ethmoid. The inferior is a bone alone. >> c she && c@"middle" shm && c@"inferior" inf && p .5
+@draw jaw
+Part five. The lower jaw. >> c part && p .9
+The mandible has a body, with the teeth and the chin. And a ramus, that goes up. >> c man && c@"chin" chi && c@"ramus" ram
+The ramus has two tips. In front, the coronoid process, for the temporalis. Behind, the condyle. >> c two && c@"coronoid" cor && c@"condyle" con
+The condyle sits in the temporal bone. This is the jaw joint. Here is the only bone that moves. >> c sit && c@"joint" joi && c@"moves" mov && p .5
+@draw pter
+One last place. Four bones meet here. The frontal, the parietal, the temporal, and the sphenoid. >> c las && c@"frontal" fro && c@"parietal" par && c@"temporal" tem && c@"sphenoid" sph
+This is the pterion. The bone is thin, and an artery runs behind it. >> c pte && c@"artery" art && p .5
+@draw exam
+True, or false? >> c part && p .9
+The maxilla makes a part of the zygomatic arch. >> c q1 && p 2.4
+False. Zygomatic, and temporal. >> c a1 && p .7
+The mandible is the only bone that moves. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The cribriform plate belongs to the ethmoid. >> c q3 && p 2.4
+True. >> c a3 && p .7
+The inferior concha is a part of the ethmoid. >> c q4 && p 2.4
+False. It is a bone alone. >> c a4 && p .7
+The smallest bone of the face is the nasal bone. >> c q5 && p 2.4
+False. The lacrimal. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Fourteen bones. Six pairs, and two single. >> c k1
+Two. The arch. Zygomatic, and temporal. >> c k2
+Three. The septum. Ethmoid, vomer, cartilage. >> c k3
+Four. The ethmoid. A sieve, and air cells. >> c k4
+Five. Only the mandible moves. >> c k5 && p .5
+@draw end
+So, open your mouth again. >> c ope
+And say thank you to the mandible. >> c tha && p 4.5

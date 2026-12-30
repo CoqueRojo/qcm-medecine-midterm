@@ -1,0 +1,67 @@
+!title: The larynx
+!sub: Anatomy 3 · ENT 5 and 6
+!true: (3, 4)
+@draw hook
+Say, ah. >> c say && p .6
+In that small sound, two cords just hit each other one hundred times. Maybe two hundred. >> c two && c@"hundred" hun && p .2
+And the same two cords protect your life each time you drink. >> c sam && c@"drink" dri && p .4
+The larynx. >> c title && p .2
+E.N.T., chapters five and six. >> c chap && p 1.8
+@draw where
+Part one. The box. >> c part && p .9
+The larynx sits in the middle of the neck. From C four to C six. Above it, the tongue. Below it, the trachea. Behind it, the pharynx. >> c whe && c@"C four" lev && c@"tongue" ton && c@"trachea" tra && c@"pharynx" pha
+It has four jobs. Voice. Breathing. Protection. And it helps you swallow. >> c job && c@"Breathing" bre && c@"Protection" pro && c@"swallow" swa && p .5
+@draw carti
+Part two. Nine cartilages. No bone. >> c part && c@"No bone" bon && p .7
+Three are alone. The thyroid cartilage, a shield in front. The cricoid, a ring, the only complete one. The epiglottis, a lid. >> c alo && c@"thyroid" thy && c@"cricoid" cri && c@"epiglottis" epi
+Three are pairs. The arytenoids, on top of the cricoid. The corniculates, on their tips. The cuneiforms, in the fold. >> c pai && c@"arytenoids" ary && c@"corniculates" cor && c@"cuneiforms" cun && p .3
+The hyoid? It is a neighbor. It is not in the team. >> c hyo && c@"not" not && p .5
+@draw joints
+The star is the arytenoid. A small pyramid, with two arms. >> c sta && c@"two arms" arm
+In front, the vocal process. The cord is tied here. On the side, the muscular process. The muscles pull here. >> c voc && c@"side" sid && c@"muscles" mus && p .3
+Two joints. The arytenoid turns on the cricoid. This opens and closes the cords. >> c joi && c@"turns" tur && c@"opens" ope
+And the cricoid tilts under the thyroid. This makes the cords tight. >> c til && c@"tight" tig && p .5
+@draw quiz1
+Stop, and think. The arytenoid sits on... the thyroid, or the cricoid? >> c q && c@"the thyroid" a && c@"or the cricoid" b && p 2.6
+The cricoid. >> c ans && p .7
+@draw muscles
+Part three. The muscles. >> c part && p .9
+Only one opens. The posterior cricoarytenoid. It is your safety muscle. Without it, you cannot breathe. >> c onl && c@"posterior" pca && c@"safety" saf
+Four close. The lateral cricoarytenoid. The arytenoid. And the two thyroarytenoids. >> c fou && c@"lateral" lca && c@"The arytenoid" ary && c@"thyroarytenoids" tha
+And one is the tuner. The cricothyroid. It is outside. It pulls the cords, and the voice goes high. >> c tun && c@"cricothyroid" cth && c@"high" hig && p .5
+@draw wires
+Part four. The wires. >> c part && p .9
+Two nerves. Both come from the vagus. >> c two && c@"vagus" vag
+The recurrent nerve moves all the muscles. All, except one. The cricothyroid. >> c rec && c@"except" exc
+And the feeling? Above the cords, the superior laryngeal nerve. Below the cords, the recurrent nerve. >> c fee && c@"superior" sup && c@"Below" bel && p .5
+@draw floors
+Part five. Three floors. >> c part && p .9
+Above the cords, the supraglottis. The cords, the glottis. Below, the infraglottis, inside the cricoid. >> c sup && c@"the glottis" glo && c@"infraglottis" inf
+The true cords are white. Above them, two false cords. Between them, a small pocket, the ventricle. >> c whi && c@"false" fal && c@"ventricle" ven
+In a child, the glottis is narrow. A small swelling, and the child cannot breathe. >> c chi && c@"swelling" swe && p .5
+@draw lesion
+Part six. If a nerve is cut. >> c part && p .9
+One recurrent nerve is cut, during a thyroid surgery. One cord stops near the middle. The other one helps. The voice is almost normal. >> c one && c@"stops" sto && c@"helps" hel
+Both are cut. The two cords stay near the middle. The patient cannot breathe well. >> c bot && c@"breathe" bre && p .5
+@draw exam
+True, or false? >> c part && p .9
+The hyoid is a cartilage of the larynx. >> c q1 && p 2.4
+False. It is a bone, and a neighbor. >> c a1 && p .7
+The cricothyroid closes the glottis. >> c q2 && p 2.4
+False. It makes the cords tight. >> c a2 && p .7
+The posterior cricoarytenoid is the only opener. >> c q3 && p 2.4
+True. >> c a3 && p .7
+The larynx goes from C four to C six. >> c q4 && p 2.4
+True, in the adult. >> c a4 && p .7
+Digestion is a function of the larynx. >> c q5 && p 2.4
+False. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Three cartilages alone, three pairs. >> c k1
+Two. The arytenoid sits on the cricoid. >> c k2
+Three. One opener, posterior. Four closers. One tuner. >> c k3
+Four. Recurrent, all the muscles, except the cricothyroid. >> c k4
+Five. Superior nerve, feels above. Recurrent, feels below. >> c k5 && p .5
+@draw end
+Now, say ah again. >> c now && c@"ah" ah && p .6
+Two cords. Nine cartilages. And one voice. Yours. >> c two && c@"Yours" you && p 4.5

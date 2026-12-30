@@ -1,0 +1,65 @@
+!title: The mouth and the tongue
+!sub: Anatomy 3 · Maxillofacial 5
+!true: (2, 4)
+@draw hook
+Stick out your tongue, says the doctor. >> c sti && p .3
+It does not come out straight. It goes to the left. >> c str && c@"left" lef && p .3
+And now, the doctor knows which nerve is sick. And on which side. >> c now && c@"nerve" ner && c@"side" sid && p .2
+The mouth, and the tongue. >> c title && p .2
+Maxillofacial anatomy, chapter five. Part one. >> c chap && p 1.8
+@draw rooms
+Part one. The mouth. >> c part && p .9
+The mouth has two rooms. Between the cheeks and the teeth, the vestibule. Behind the teeth, the oral cavity proper. >> c two && c@"vestibule" ves && c@"proper" pro
+The roof is the palate. The floor is a muscle, the mylohyoid. The back door opens into the pharynx. >> c roo && c@"mylohyoid" myl && c@"back" bac && p .5
+@draw spit
+Now, look for three small doors of saliva. >> c now && c@"three" thr
+In the cheek, in front of the second upper molar, the parotid duct. >> c che && c@"second" sec && c@"parotid" par
+Lift the tongue. In the middle, a string. The frenulum. On each side, a small bump. The submandibular duct opens here. >> c lif && c@"frenulum" fre && c@"bump" bum && c@"submandibular" sub
+And behind the bump, a long fold. The sublingual gland opens along it. >> c beh && c@"sublingual" slg && p .5
+@draw tongue
+Part two. The tongue. >> c part && p .9
+A letter V cuts the tongue in two. The sulcus terminalis. >> c cut && c@"terminalis" ter
+In front, two thirds, in the mouth. Behind, one third, in the pharynx. >> c fro && c@"Behind" beh
+At the point of the V, a small hole. The foramen cecum. The thyroid gland was born here. >> c poi && c@"cecum" cec && c@"thyroid" thy
+On the back, the lingual tonsil. On the front, the papillae. Filiform, many, and rough. Fungiform, small and red. Vallate, the big ones, in front of the V. >> c bac && c@"papillae" pap && c@"Filiform" fil && c@"Fungiform" fun && c@"Vallate" val && p .5
+@draw move
+Part three. The muscles. >> c part && p .9
+Genioglossus pushes the tongue out. >> c gen && c@"out" out
+Styloglossus pulls it back, and up. Hyoglossus pulls it down. >> c sty && c@"Hyoglossus" hyo
+Palatoglossus lifts the back. >> c pal
+One nerve moves them all. The twelfth. The hypoglossal nerve. With one exception. Palatoglossus. The tenth. >> c one && c@"twelfth" twe && c@"exception" exc && c@"tenth" ten && p .5
+@draw palsy
+Now, back to our patient. Genioglossus pushes. Left pushes to the right. Right pushes to the left. Together, straight. >> c now && c@"Left pushes" lft && c@"Right pushes" rgt && c@"Together" tog
+If the left nerve is dead, only the right one pushes. The tongue goes to the left. It points to the sick side. >> c dea && c@"only" onl && c@"goes" goe && c@"sick" sic && p .5
+@draw nerves
+Part four. Touch, and taste. >> c part && p .9
+This is the table that the exam loves. In front, touch is the lingual nerve. A branch of {V3|V three}. And taste is the chorda tympani. The seventh nerve. >> c tab && c@"touch" tou && c@"lingual" lin && c@"taste" tas && c@"seventh" sev
+Behind, touch and taste have the same nerve. The ninth. >> c beh && c@"ninth" nin
+At the root, near the epiglottis, the tenth. >> c roo && c@"tenth" ten && p .5
+@draw lymph
+And the lymph? The tip goes to the submental nodes. The sides go to the submandibular nodes. The back goes to the deep nodes of the neck. >> c lym && c@"submental" men && c@"submandibular" man && c@"deep" dee && p .5
+@draw quiz1
+Stop, and think. The taste of the front of the tongue. The seventh nerve, or the twelfth? >> c q && c@"The seventh" a && c@"or the twelfth" b && p 2.6
+The seventh. The twelfth moves. It does not taste. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+Genioglossus pulls the tongue back. >> c q1 && p 2.4
+False. It pushes the tongue out. >> c a1 && p .7
+The lingual nerve feels the front of the tongue. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The hypoglossal nerve moves palatoglossus. >> c q3 && p 2.4
+False. The tenth nerve. >> c a3 && p .7
+The parotid duct opens in front of the second upper molar. >> c q4 && p 2.4
+True. >> c a4 && p .7
+In a left hypoglossal palsy, the tongue points to the right. >> c q5 && p 2.4
+False. To the left. The sick side. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Parotid duct. Second upper molar. >> c k1
+Two. Front of the tongue. Touch, {V3|V three}. Taste, seven. >> c k2
+Three. Back of the tongue. The ninth, for both. >> c k3
+Four. The twelfth moves all. Except palatoglossus. >> c k4
+Five. The tongue points to the sick side. >> c k5 && p .5
+@draw end
+Now, stick out your tongue, in front of a mirror. >> c now && c@"mirror" mir
+Is it straight? Good. Your two twelfth nerves say hello. >> c str && c@"hello" hel && p 4.5

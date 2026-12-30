@@ -1,0 +1,62 @@
+!title: The jaw joint and the chewing muscles
+!sub: Anatomy 3 · Maxillofacial 2
+!true: (2, 4)
+@draw hook
+You are tired. You yawn. A very big yawn. >> c tir && c@"yawn" yaw && c@"big" big && p .6
+And your mouth stays open. You cannot close it. >> c sta && c@"cannot" can && p .4
+The jaw joint. >> c title && p .2
+Maxillofacial anatomy, chapter two. Part two. >> c chap && p 1.8
+@draw joint
+Part one. The joint. >> c part && p .9
+On top, the temporal bone. It has a hollow, the mandibular fossa. And in front, a hill. The tubercle. >> c top && c@"fossa" fos && c@"tubercle" tub
+Below, the condyle of the mandible. >> c con
+The two bones never touch. Between them, there is a disc. >> c nev && c@"disc" dis
+And the disc makes two rooms. One on top, one below. >> c roo && p .5
+@draw moves
+Part two. Two rooms, two movements. >> c part && p .9
+In the lower room, the jaw turns, like a hinge. It opens, and it closes. >> c low && c@"opens" ope && c@"closes" clo
+In the upper room, the jaw slides. Forward, and back. >> c upp && c@"Forward" fwd && c@"back" bac && p .5
+@draw four
+Part three. Four muscles. >> c part && p .9
+Three of them close the mouth. The temporalis, on the temple. The masseter, on the cheek. And the medial pterygoid, inside. >> c thr && c@"temporalis" tem && c@"masseter" mas && c@"medial" med
+The last one is different. The lateral pterygoid. It pulls the condyle forward. The chin goes out. >> c las && c@"lateral" lat && c@"forward" fwd && c@"out" out
+And all four have the same nerve. V three. >> c all && c@"three" v3 && p .5
+@draw quiz1
+Stop, and think. You push your chin forward. The temporalis, or the lateral pterygoid? >> c q && c@"The temporalis" a && c@"or the lateral" b && p 2.6
+The lateral pterygoid. >> c ans && p .7
+@draw grips
+Part four. Where do they hold? >> c part && p .9
+The temporalis holds the coronoid process. The masseter holds the outer face. The medial pterygoid, the inner face. >> c tem && c@"masseter" mas && c@"medial" med
+And the lateral pterygoid holds the neck, and the disc. >> c lat && c@"disc" dis
+Now, only one side works. The chin goes to the other side. This is how you grind. >> c sid && c@"other" oth && c@"grind" gri && p .5
+@draw guard
+Part five. Three guards. >> c part && p .9
+Three ligaments. The lateral one is the strong one. It stops the condyle from going back. >> c lig && c@"lateral" lat && c@"back" bac
+The sphenomandibular is inside. The stylomandibular helps to carry the jaw. >> c sph && c@"stylomandibular" sty
+And the neighbors? Outside, the parotid. Inside, the maxillary artery, and the auriculotemporal nerve. Above, the brain. >> c nei && c@"parotid" par && c@"artery" art && c@"auriculotemporal" aur && c@"brain" bra && p .5
+@draw locked
+Part six. The yawn. >> c part && p .9
+The mouth opens too much. The condyle jumps over the hill. And it is locked in front. >> c too && c@"jumps" jum && c@"locked" loc
+So the mouth stays open. The dislocation is always to the front. >> c ope && c@"front" fro && p .5
+@draw exam
+True, or false? >> c part && p .9
+The lower room makes the jaw slide forward. >> c q1 && p 2.4
+False. The upper room. >> c a1 && p .7
+The four chewing muscles are on V three. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The temporalis pushes the jaw forward. >> c q3 && p 2.4
+False. It closes, and pulls back. >> c a3 && p .7
+The medial pterygoid holds the inner face of the mandible. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The lateral ligament stops a forward dislocation. >> c q5 && p 2.4
+False. A backward one. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Mandibular fossa, condyle, and a disc. >> c k1
+Two. The upper room slides. The lower room turns. >> c k2
+Three. Four muscles, one nerve. V three. >> c k3
+Four. Chin forward? The lateral pterygoid. >> c k4
+Five. The dislocation goes to the front. >> c k5 && p .5
+@draw end
+And the yawn? The doctor pushes the jaw down, and back. >> c doc && c@"back" bac
+Close your mouth now. >> c clo && p 4.5

@@ -1,0 +1,67 @@
+!title: The eyelids and the tears
+!sub: Anatomy 3 · The eye 2
+!true: (2, 5)
+@draw hook
+You cut an onion. You cry. >> c oni && c@"cry" cry
+But why does your nose run too? >> c nos && p .5
+The eyelids, and the tears. >> c title && p .2
+The eye, chapter two. >> c chap && p 1.8
+@draw lid
+Part one. The eyelid. >> c part && p .9
+Two millimeters. And five layers. >> c two && c@"five" fiv
+The skin. A loose layer. A muscle. A hard plate, the tarsus. And inside, the conjunctiva. >> c ski && c@"loose" loo && c@"muscle" mus && c@"tarsus" tar && c@"conjunctiva" con && p .5
+@draw glands
+On the edge, the lashes. They stop the dust. >> c las && c@"dust" dus
+Zeis makes fat for the lashes. Moll makes sweat. >> c zei && c@"Moll" mol
+And in the tarsus, big glands make oil for the tears. >> c mei && c@"oil" oil && p .5
+@draw door
+Part two. Open, and close. >> c part && p .9
+The levator lifts the lid. The third nerve. >> c lev && c@"third" thi
+The orbicularis closes it. The seventh nerve. >> c orb && c@"seventh" sev
+The three opens. The seven closes. >> c sum && p .5
+@draw gland
+Part three. The tap. >> c part && p .9
+Up, and out, sits the lacrimal gland. In a hollow of the frontal bone. >> c gla && c@"frontal" fro
+It drops the water under the upper lid. Each blink spreads it. >> c wat && c@"blink" bli && p .5
+@draw film
+Part four. The film. >> c part && p .9
+A tear is not only water. It has three layers. >> c not && c@"three" thr
+On the eye, the mucus. It comes from the goblet cells. It sticks. >> c muc && c@"goblet" gob
+In the middle, the water. It comes from the lacrimal gland. It washes. >> c wat && c@"lacrimal" lac
+On top, the oil. It comes from the tarsus. The tear does not dry. >> c oil && c@"tarsus" tar && c@"dry" dry && p .5
+@draw quiz1
+Stop, and think. The mucus layer comes from... the goblet cells, or the lacrimal gland? >> c q && c@"the goblet" a && c@"or the lacrimal" b && p 2.6
+The goblet cells. >> c ans && p .7
+@draw drain
+Part five. The drain. >> c part && p .9
+In the inner corner, two small holes. The puncta. >> c cor && c@"puncta" pun
+Then a small bag. The lacrimal sac. It sits in the lacrimal bone. >> c bag && c@"bone" bon
+Then a duct goes down, and opens in the nose. Under the inferior concha. >> c duc && c@"nose" nos && c@"inferior" inf
+So do not mix them. The gland is up, in the frontal bone. The sac is inside, in the lacrimal bone. >> c mix && c@"gland" gla && c@"sac" sac && p .5
+@draw nerve
+Part six. Who opens the tap? >> c part && p .9
+The seven again. It takes a long road. >> c sev && c@"long" lon
+The greater petrosal nerve. The pterygopalatine ganglion. Then it rides on V two, to the gland. >> c gre && c@"ganglion" gan && c@"two" v2 && c@"gland" gla
+And V one feels. It does not make tears. >> c fee && c@"tears" tea && p .5
+@draw exam
+True, or false? >> c part && p .9
+The seventh nerve opens the eye. >> c q1 && p 2.4
+False. The third. >> c a1 && p .7
+The lacrimal sac sits in the lacrimal bone. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The goblet cells make the oil layer. >> c q3 && p 2.4
+False. The mucus. >> c a3 && p .7
+Tears end under the middle concha. >> c q4 && p 2.4
+False. The inferior. >> c a4 && p .7
+The lacrimal gland is on the seventh nerve. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Five layers. Skin, loose, muscle, tarsus, conjunctiva. >> c k1
+Two. The three opens, the seven closes. >> c k2
+Three. The film. Mucus, water, oil. >> c k3
+Four. Gland, frontal bone. Sac, lacrimal bone. >> c k4
+Five. The tears end in the nose. >> c k5 && p .5
+@draw end
+So, the onion? Your tears go down into your nose. >> c so
+That is why it runs. >> c tha && p 4.5

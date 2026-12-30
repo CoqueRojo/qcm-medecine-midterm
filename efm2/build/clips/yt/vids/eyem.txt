@@ -1,0 +1,63 @@
+!title: The eye muscles and the visual pathway
+!sub: Anatomy 3 · The eye 4
+!true: (1, 3)
+@draw hook
+A man drives his car. He hits a wall on the left. The next day, a wall on the right. >> c man && c@"left" lef && c@"right" rig && p .3
+In front of him, he sees perfectly. But both sides are black. >> c fro && c@"black" bla
+The problem is not in his eyes. >> c pro && p .2
+The eye muscles, and the visual pathway. >> c title && p .2
+The eye, chapter four. >> c chap && p 1.8
+@draw seven
+Part one. Seven muscles. >> c part && p .9
+Six muscles move the eye. Four are straight. The superior, inferior, medial, and lateral rectus. >> c six && c@"straight" str && c@"superior" sup && c@"inferior" inf && c@"medial" med && c@"lateral" lat
+Two are oblique. Superior, and inferior. And the seventh lifts the lid. The levator. >> c two && c@"seventh" sev && c@"levator" lev
+The four recti start at the back, from a ring. The inferior oblique is different. It starts in front, on the floor of the orbit. >> c rin && c@"ring" rn2 && c@"different" dif && c@"floor" flo
+And the superior oblique passes through a small pulley. The trochlea. >> c pul && c@"trochlea" tro && p .5
+@draw nerves
+Three nerves. One formula. {LR6|L R six}. {SO4|S O four}. All the rest, three. >> c thr && c@"LR6" lr && c@"SO4" so && c@"rest" res
+Lateral rectus, the sixth. Superior oblique, the fourth. >> c lat && c@"Superior" sup && p .5
+@draw moves
+Part two. The movements. >> c part && p .9
+Lateral rectus, out. Medial rectus, in. Easy. >> c lat && c@"Medial" med && c@"Easy" eas
+Superior rectus, up. Inferior rectus, down. >> c sup && c@"Inferior" inf
+Now, the trap. The oblique muscles do the opposite of their name. Superior oblique, down. Inferior oblique, up. And both turn the eye out. >> c tra && c@"opposite" opp && c@"Superior" so && c@"Inferior" io && c@"both" bot
+When you read, both eyes turn in. Two medial recti. This is convergence. >> c rea && c@"Two" two && c@"convergence" con && p .5
+@draw palsy
+Part three. When a nerve is lost. >> c part && p .9
+The third nerve. The lid falls. The pupil is big. And the eye looks down, and out. >> c thi && c@"lid" lid && c@"pupil" pup && c@"down" dow
+The fourth nerve. The patient sees double, mostly when he looks down. On the stairs, for example. >> c fou && c@"double" dou && c@"stairs" sta
+The sixth nerve. The eye is turned in. It cannot go out. >> c six && c@"turned" tur && c@"cannot" can && p .5
+@draw path
+Part four. The road of the image. >> c part && p .9
+From the retina, the optic nerve goes back to the chiasm. Then the optic tract. The lateral geniculate nucleus. The optic radiation. And the visual cortex, at the back of the brain. >> c ret && c@"optic nerve" ner && c@"chiasm" chi && c@"tract" tra && c@"geniculate" gen && c@"radiation" rad && c@"cortex" cor
+In the chiasm, only the nasal fibres cross. The temporal fibres stay on their side. >> c cro && c@"nasal" nas && c@"temporal" tem
+So the left brain sees the right side of the world. >> c so && c@"right" rig && p .5
+@draw lesion
+Now, cut the road. >> c now && c@"cut" cut
+Cut the optic nerve. One eye is blind. >> c one && c@"blind" bli
+Cut the middle of the chiasm. Both outer sides are lost. Bitemporal hemianopia. Our driver has this. A tumour of the pituitary presses here. >> c chi && c@"outer" out && c@"Bitemporal" bit && c@"driver" dri && c@"pituitary" pit
+Cut the tract, or the radiation, on the left. The right half is lost, in both eyes. >> c trc && c@"half" hal && p .5
+@draw quiz1
+Stop, and think. The right eye is turned in, and cannot go out. The sixth nerve, or the third? >> c q && c@"The sixth" a && c@"or the third" b && p 2.6
+The right sixth nerve. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+The superior oblique is moved by the fourth nerve. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The superior oblique turns the eye up. >> c q2 && p 2.4
+False. Down. >> c a2 && p .7
+A pituitary tumour gives a bitemporal hemianopia. >> c q3 && p 2.4
+True. >> c a3 && p .7
+In a third nerve palsy, the pupil is small. >> c q4 && p 2.4
+False. It is big. >> c a4 && p .7
+All the optic fibres cross in the chiasm. >> c q5 && p 2.4
+False. Only the nasal fibres. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. {LR6|L R six}. {SO4|S O four}. The rest, three. >> c k1
+Two. Superior oblique, down. Inferior oblique, up. >> c k2
+Three. Third nerve. Down, out, big pupil. >> c k3
+Four. Sixth nerve. The eye is turned in. >> c k4
+Five. Chiasm. Bitemporal hemianopia. >> c k5 && p .5
+@draw end
+The surgeon removes the tumour. And the black curtains open. >> c sur && c@"open" ope && p 4.5

@@ -1,0 +1,2 @@
+NAMES=['','x'];PC1=['','#333'];
+SC.hook=(t,c)=>{room2();stand(200,790,1,t,{});kneel(480,790,1,t,{});lieB(960,790,1,t,{tilt:0});lieB(1560,790,1,t,{tilt:1,cl:'#7f9a6b'});lieS(300,1060,1,t,{});lieS(900,1060,1,t,{belly:1,long:1});airwayS(700,300,.7,t,{k:1,air:1,face:1});airwayS(1050,300,.7,t,{k:0,air:1,face:1});baby(1400,220,.8,t);carS(1650,300,.7);ambu(1500,1000,.7,t);tri(1300,420,.7);phone(1800,520,.6,t);aedO(1450,480,.6,t);gloveO(1600,520,.5);fistO(150,150,1);headP(300,120,1,t,{prof:1})};

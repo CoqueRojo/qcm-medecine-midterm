@@ -7,6 +7,8 @@ Not on the site: the file goes to the project folder, `site-revision/videos-yout
 - First Aid, one per course PDF: `first1` (FA1 to FA3), `bleed` (FA4), `arrest` (FA5, FA6), `trauma` (FA7, FA8).
 - Physiology 2, renal: `nephr` (1, 2), `filtr` (3), `regu` (4), `tubu` (5), `acid` (6). Bioenergetics: `enrg` (1, 4), `gluc` (2), `lipi` (3), `bala` (5).
 - Neuroanatomy: `asce` (11, ascending tracts), `desc` (10, descending tracts). `tract.js` = brain, midbrain, pons, medulla and cord in slices, `trail` = a road that grows between numbered points, `bodyF` = a person whose limbs change colour, `palsy` = half a face paralysed.
+- Anatomy 3, the rest (30 Dec. 2026, SAM's order: neuro, ENT, maxillofacial, eye): one key per video, numbers 25 to 53 in the project memory. New drawings to use again: `tower.js` (brainstem, cut brain), `ento.js` (ENT: neck, thyroid, ear, nose, larynx), `nervo.js` and `nervx.js` (nerves, face from the side), `embr.js` (embryology), `vento.js` (ventricles), `spino.js` (cord), `maxo.js` (mouth, glands, carotid), `eyo.js`, `orbo.js`, `globo.js`, `tearo.js` (eye, orbit, eyeball, tears), `sklo.js` (skull from the side and the front, one colour per bone, jaw joint), `mimo.js` (face that shows feelings, with its muscles), `veno.js` (veins and nodes of the face and neck).
+- Small tools: `dups.js <key>` (a name declared twice), `fake.py <key>` (guessed times, to look before the voice exists), `fxchk.py <key>` (sounds and chapters that do not exist), `galx.js "<code>"` (one drawing alone).
 
 **Every `.yt` file says the chapter and the exact name of the course PDF** (`Course:` and `PDF:` lines), without the name of the faculty.
 
