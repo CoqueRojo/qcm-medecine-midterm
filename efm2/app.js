@@ -761,12 +761,16 @@ const EFM2 = (() => {
   // youtube-nocookie: no YouTube cookie until the student presses play; enablejsapi lets the site pause it
   const ytSrc = id => 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
   function ytPause(el) { const f = el && el.querySelector('iframe'), own = el && el.querySelector('.vframe video'); if (own) own.pause(); try { if (f) f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'); } catch (e) {} }
+  // our YouTube channel (SAM, 31 Dec 2026): the more detailed videos. No number written: new ones are added every few days
+  const YT = 'https://www.youtube.com/@EFMMedecine';
+  const ytLine = () => `<p class="ytl">More detailed videos on <a href="${YT}" target="_blank" rel="noopener">our YouTube channel</a>. Only a few for now, the others are added little by little.</p>`;
+  const ytCard = () => `<a class="ytc" href="${YT}" target="_blank" rel="noopener"><span class="ytc-i">${EFM2IC('play')}</span><span class="ytc-t"><b>More detailed videos on our YouTube channel</b><span>They take more time to explain, to really understand the chapters. Only a few chapters are there for now: the others are added little by little.</span></span><span class="ytc-g">Open YouTube</span></a>`;
   // one player: the frame, the parts when the lesson has more than one video, its title and channel
   function vidPlayer(el, vids, k) {
     k = Math.max(0, Math.min(k || 0, vids.length - 1)); const v = vids[k];
     el.innerHTML = `<div class="vplay"><div class="vframe">${v.clip ? `<video src="clips/${esc(v.clip)}.mp4?v=${v.v}" poster="clips/${esc(v.clip)}.webp?v=${v.v}" controls playsinline preload="metadata" aria-label="${esc(v.t)}"></video><button type="button" class="vgo" aria-label="Play the video: ${esc(v.t)}">${EFM2IC('play')}<span>Play · ${v.min} min</span></button>` : `<iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}</div>
       ${vids.length > 1 ? `<div class="vparts">${vids.map((x, j) => `<button class="vpart ${j === k ? 'on' : ''}" data-vk="${j}" title="${esc(x.t)}">Part ${j + 1}</button>`).join('')}</div>` : ''}
-      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Video of the whole chapter · ${v.min} min` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>`}</span></p></div>`;
+      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Video of the whole chapter · ${v.min} min` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>`}</span></p>${ytLine()}</div>`;
     el.querySelectorAll('[data-vk]').forEach(b => b.onclick = () => vidPlayer(el, vids, +b.dataset.vk));
     const own = el.querySelector('video'), go = el.querySelector('.vgo');
     if (own) { own.onplay = () => { go.hidden = true; }; go.onclick = () => { own.play().catch(() => { }); own.focus({ preventScroll: true }); }; }
@@ -792,7 +796,7 @@ const EFM2 = (() => {
     if (cur) {
       const base = subLink(mid, sid), sm = chSums(mid, sid, ch), q = m.q.some(x => x.ch === ch && x.cat !== 'other'), nx = all[i + 1];
       h += `<h1 class="vh">${esc(cur.v.t)}</h1><div id="vbig"></div><nav class="vlk" aria-label="After the video">${sm.length ? `<a class="btn ghost" href="${base}/summary/${encodeURIComponent(sm[0])}">Read the course</a>` : ''}${q ? `<a class="btn ghost" href="${base}/exam/${encodeURIComponent(ch)}">Prof questions</a>` : ''}${nx ? `<a class="btn" href="${vidHref(mid, nx.sid, nx.c.id)}">Next video: ${esc(nx.v.t)}</a>` : ''}</nav>`;
-    } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Videos</h1><p>One video for each big chapter. The new ones explain the whole chapter, part by part, in 5 to 8 minutes. The short ones, about 2 minutes, are being replaced. Tap a picture to watch.</p></header>`;
+    } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Videos</h1><p>One video for each big chapter, about 5 minutes, part by part. Tap a picture to watch.</p></header>${ytCard()}`;
     h += subs.map(s => { const l = all.filter(x => x.sid === s.id); return `<section class="mp-s" style="--mc:${tc(s.color)}"><h2>${esc(s.title)} <small>${l.length} video${l.length > 1 ? 's' : ''}</small></h2><ul class="vcs">${l.map(card).join('')}</ul></section>`; }).join('') + '</div>';
     $('#app').innerHTML = h;
     if (cur) { vidPlayer($('#vbig'), [cur.v], 0); $('#vbig video').play().catch(() => { }); }   // the tap on the picture is the go; a browser that refuses shows the big button
