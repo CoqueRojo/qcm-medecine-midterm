@@ -1,0 +1,78 @@
+!title: How the nervous system is organized
+!sub: Physiology 2 · Neurophysiology 1
+!true: (2, 5)
+@draw hook
+A baby, six months old. His head grows too fast. >> c bab && c@"grows" gro && p .3
+Inside his brain, there is a river. And today, something blocks it. >> c ins && c@"river" riv && c@"blocks" blo && p .4
+Let's follow this river. And then, all the wires. >> c fol && c@"wires" wir && p .3
+How the nervous system is organized. >> c title && p .2
+Neurophysiology, chapter one. >> c chap && p 1.8
+@draw office
+Part one. The office, and the cables. >> c part && p .9
+The brain and the spinal cord are the head office. The {CNS|C N S}. The nerves are the cables. The {PNS|P N S}. >> c off && c@"C" cns && c@"cables" cab
+Reports arrive. This is afferent. {A,|A,} like arrive. >> c rep && c@"afferent" aff
+Orders leave. This is efferent. {E,|E,} like exit. >> c ord && c@"efferent" eff && p .3
+Three kinds of orders. Somatic, for the muscles you control. Autonomic, for the heart and the glands. And enteric, the brain of the gut. >> c thr && c@"Somatic" som && c@"Autonomic" aut && c@"enteric" ent && p .5
+@draw brain
+Now, the brain. The hills are gyri. The valleys are sulci. >> c bra && c@"gyri" gyr && c@"sulci" sul
+The central sulcus. Frontal lobe in front, parietal lobe behind. And under the lateral fissure, the temporal lobe. >> c cen && c@"Frontal" fro && c@"parietal" par && c@"lateral" lat && c@"temporal" tem && p .3
+Below, the spinal cord. The cell bodies are in the grey part, inside. >> c bel && c@"grey" gre
+Feelings come in by the back. The dorsal root. Their cell body is outside, in a small ganglion. >> c fee && c@"dorsal" dor && c@"ganglion" gan
+Orders go out by the front. The ventral root. >> c out && c@"ventral" ven && p .5
+@draw river
+Part two. The river. >> c part && p .9
+Three coats protect the brain. Dura, the hard one. Arachnoid. And pia, the soft one, on the brain. >> c coa && c@"Dura" dur && c@"Arachnoid" ara && c@"pia" pia
+The river is the {CSF|C S F}. It is born in the choroid plexus. >> c csf && c@"choroid" cho
+It goes from ventricle to ventricle, and then all around the brain, under the arachnoid. >> c goe && c@"around" aro
+And it goes back to the blood, by the arachnoid granulations. >> c bac && c@"granulations" gra && p .4
+@draw water
+What is it for? It protects. It makes the brain float. One thousand four hundred grams become fifty. >> c wha && c@"protects" pro && c@"float" flo && c@"fifty" fif
+It takes the waste away. And it carries hormones. >> c was && c@"hormones" hor && p .5
+@draw organs
+Part three. The wires of the organs. >> c part && p .9
+For a muscle, one neuron is enough. For an organ, you need two. >> c one && c@"organ" org && c@"two" two
+And the first one always gives acetylcholine. Always. >> c fir && c@"acetylcholine" ach && c@"Always" alw && p .3
+At the organ, the parasympathetic gives acetylcholine. The sympathetic gives noradrenaline. >> c at && c@"acetylcholine" ac2 && c@"noradrenaline" nor
+Three exceptions in the sympathetic. Sweat glands, acetylcholine. The kidney, dopamine. And the adrenal gland, adrenaline, straight into the blood. >> c exc && c@"Sweat" swe && c@"kidney" kid && c@"adrenal" adr && p .5
+@draw quiz1
+Stop, and think. Inside a sympathetic ganglion, which messenger works? Noradrenaline, or acetylcholine? >> c q && c@"Noradrenaline" a && c@"or" b && p 2.6
+Acetylcholine. In all the ganglia. Noradrenaline comes later, at the organ. >> c ans && p .7
+@draw orders
+Part four. Who moves you? >> c part && p .9
+The corticospinal tract comes from the cortex. This is the direct way. You decide. >> c cor && c@"cortex" cx && c@"decide" dec
+The others come from the brainstem. They are automatic. For the posture, and the tone. >> c oth && c@"automatic" auto && p .3
+Rubrospinal bends your arm. Vestibulospinal extends your legs, and keeps you standing. >> c rub && c@"bends" ben && c@"Vestibulospinal" ves && c@"standing" sta && p .4
+If the wire is cut, learn three words. Hemiplegia, one side. Paraplegia, two legs. Tetraplegia, four limbs. >> c cut && c@"Hemiplegia" hem && c@"Paraplegia" pap && c@"Tetraplegia" tet && p .5
+@draw skin
+Part five. What does the skin feel? >> c part && p .9
+Two sensors are slow to get used to it. Merkel, for details. Ruffini, for stretch. >> c slo && c@"Merkel" mer && c@"Ruffini" ruf
+Two are fast. Meissner, for light touch. Pacinian, for vibration. >> c fas && c@"Meissner" mei && c@"Pacinian" pac
+And free nerve endings, for pain and temperature. Their threshold is high. They need a strong signal. >> c fre && c@"high" hig && p .5
+@draw roads
+Two roads go up. The posterior columns, for fine touch, vibration, and position. >> c two && c@"posterior" pos && c@"fine" fin
+And the spinothalamic tract, for pain and temperature. This one is the alarm. >> c spi && c@"alarm" ala && p .4
+You hit your toe. First, a sharp pain, very fast. {A delta|A delta} fibres, with myelin. >> c toe && c@"sharp" sha && c@"myelin" mye
+Then, a slow pain that burns. {C|C} fibres, without myelin. >> c the && c@"burns" bur && p .5
+@draw exam
+True, or false? >> c part && p .9
+The dorsal root carries the orders out. >> c q1 && p 2.4
+False. Feelings come in. The orders use the ventral root. >> c a1 && p .7
+The {CSF|C S F} carries hormones. >> c q2 && p 2.4
+True. It also protects, and removes the waste. >> c a2 && p .7
+The first sympathetic neuron gives noradrenaline. >> c q3 && p 2.4
+False. Acetylcholine. Always. >> c a3 && p .7
+Merkel cells adapt fast. >> c q4 && p 2.4
+False. Slow. Meissner and Pacinian are the fast ones. >> c a4 && p .7
+The burning, slow pain uses {C|C} fibres. >> c q5 && p 2.4
+True. They have no myelin. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Afferent arrives, by the back. Efferent exits, by the front. >> c k1
+Two. {CSF|C S F}. Choroid plexus, ventricles, around the brain, granulations. >> c k2
+Three. First autonomic neuron, always acetylcholine. >> c k3
+Four. Posterior columns, fine touch. Spinothalamic, pain and temperature. >> c k4
+Five. First pain, {A delta|A delta}. Second pain, {C|C}. >> c k5 && p .5
+@draw end
+And the baby? The river was blocked. The water stayed, and the head grew. This is hydrocephalus. >> c and && c@"stayed" sty && c@"hydrocephalus" hyd
+The doctors open a new way for the water. >> c doc && c@"way" way && p .4
+Now, the river runs again. >> c now && p 4.5

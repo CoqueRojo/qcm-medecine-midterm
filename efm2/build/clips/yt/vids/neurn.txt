@@ -1,0 +1,77 @@
+!title: The neuron and the action potential
+!sub: Physiology 2 · Neurophysiology 2
+!true: (3, 4)
+@draw hook
+You want to move your toe. >> c wan && p .2
+The order leaves your spinal cord. It runs down one metre of wire. And a moment later, the toe moves. >> c ord && c@"metre" met && c@"moves" mov && p .4
+But what runs in this wire? >> c wha && p .4
+The action potential. >> c title && p .2
+Neurophysiology, chapter two. >> c chap && p 1.8
+@draw cell
+Part one. The neuron. >> c part && p .9
+The messages come in by the dendrites, and the cell body. >> c mes && c@"dendrites" den && c@"body" bod
+Here, at the axon hillock, the neuron decides. If the answer is yes, the message runs along the axon. >> c her && c@"hillock" hil && c@"along" alo && p .3
+In the body, there are purple grains. Nissl. They are also in the dendrites. But never in the axon. >> c pur && c@"Nissl" nis && c@"also" als && c@"never" nev && p .3
+And a neuron does not divide. If you lose it, it is lost. >> c div && c@"lost" los && p .5
+@draw shapes
+Three shapes. Many arms, multipolar. It is the most common. Two arms, bipolar, in the eye. One arm, unipolar, in the ganglia. >> c thr && c@"multipolar" mul && c@"bipolar" bip && c@"unipolar" uni
+And two lengths. Golgi one, a long axon, that leaves the brain or the cord. Golgi two, a short one, that stays inside. >> c len && c@"Golgi" g1 && c@"short" g2 && p .5
+@draw doors
+Part two. The doors. >> c part && p .9
+An ion cannot cross the wall alone. It needs a door. A channel. >> c ion && c@"door" doo
+Who opens it? A chemical, at the synapse. The voltage, for the spike. A stretch, for touch and hearing. >> c who && c@"chemical" che && c@"voltage" vol && c@"stretch" str
+And some doors are always open. The leak channels. >> c lea && p .5
+@draw rest
+At rest, a lot of sodium is outside. A lot of potassium is inside. >> c res && c@"sodium" na && c@"potassium" k
+Potassium leaks out. So the inside becomes negative. Minus seventy millivolts. >> c out && c@"negative" neg && c@"seventy" sev
+And the pump keeps the difference. >> c pum && p .5
+@draw small
+Part three. The spike. >> c part && p .9
+Four words first. Depolarize, less negative. Repolarize, back to rest. Hyperpolarize, even more negative. And threshold, the line to cross. Minus fifty-five. >> c fou && c@"Depolarize" dep && c@"Repolarize" rep && c@"Hyperpolarize" hyp && c@"threshold" thr && p .3
+A small push makes a graded potential. It is like a drop in water. Strong push, big wave. But it dies nearby. >> c gra && c@"drop" dro && c@"Strong" big && c@"dies" die
+Many small pushes add up. If they cross the line, bang. The action potential. >> c add && c@"bang" ban && p .5
+@draw spike
+Now, slowly. A push. At minus fifty-five, the sodium doors open. >> c slo && c@"At" thr && c@"sodium" nao
+Sodium runs in. It opens even more doors. So the curve climbs, like a rocket. >> c run && c@"more" mor && c@"rocket" roc
+At the top, the sodium doors lock. The potassium doors open. Potassium goes out. The curve falls. >> c top && c@"lock" loc && c@"potassium" ko && c@"falls" fal
+It falls a little too low, because these doors close slowly. Then, back to rest. >> c low && c@"rest" bac && p .5
+@draw nothing
+All, or nothing. A stronger push does not make a bigger spike. It makes more spikes. >> c all && c@"bigger" big && c@"more" mor && p .3
+And just after a spike, the sodium doors are locked. No new spike. This is the absolute refractory period. >> c jus && c@"locked" loc && c@"absolute" abs
+A little later, a very strong push can do it. The relative one. >> c lat && c@"relative" rel && p .5
+@draw quiz1
+Stop, and think. The curve goes up. Why? Sodium goes in, or potassium goes out? >> c q && c@"Sodium" a && c@"or" b && p 2.6
+Sodium goes in. When potassium goes out, the curve goes down. >> c ans && p .7
+@draw travel
+Part four. The journey. >> c part && p .9
+It travels like dominoes. One piece of wall pushes the next one. >> c dom && c@"next" nex
+It cannot go back, because the domino behind has just fallen. >> c bac && c@"fallen" fal
+And each time, the spike is new. So it never becomes small. >> c new && c@"never" nev && p .5
+@draw fast
+How to go faster? A thick wire. And a wire with myelin. The spike jumps, from node to node. >> c how && c@"thick" thi && c@"myelin" mye && c@"jumps" jum
+{A|A} fibres. Thick, with a lot of myelin. Up to one hundred thirty metres a second. >> c fa && c@"hundred" n1
+{B|B} fibres, fifteen. >> c fb && c@"fifteen" n2
+{C|C} fibres, thin, without myelin. Two. >> c fc && c@"Two" n3 && p .5
+@draw exam
+True, or false? >> c part && p .9
+There are Nissl grains in the axon. >> c q1 && p 2.4
+False. Only in the body, and the dendrites. >> c a1 && p .7
+A stronger push makes a bigger spike. >> c q2 && p 2.4
+False. More spikes, not bigger ones. >> c a2 && p .7
+The spike starts at the axon hillock. >> c q3 && p 2.4
+True. It is the trigger zone. >> c a3 && p .7
+With fewer sodium channels, the spike is smaller. >> c q4 && p 2.4
+True. Less sodium comes in. The professor asked it. >> c a4 && p .7
+A Golgi two neuron goes from the cord to the foot. >> c q5 && p 2.4
+False. This is Golgi one. The long one. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. At rest, minus seventy. Potassium leaks out. >> c k1
+Two. The line is minus fifty-five. >> c k2
+Three. Up, sodium in. Down, potassium out. >> c k3
+Four. All or nothing. A strong signal means more spikes. >> c k4
+Five. Thick, with myelin, is fast. >> c k5 && p .5
+@draw end
+So, what runs in the wire to your toe? Not a current, like in a lamp. >> c so && c@"lamp" lam
+A wave of doors. They open, and they close, one after the other. >> c wav && c@"close" clo
+Now, move your toe. >> c now && c@"toe" toe && p 4.5

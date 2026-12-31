@@ -48,7 +48,17 @@ PL=[("Neuroanatomy"+A,A,[
 (20,"Bioenergetics 2: Regulation of Energy Metabolism (glycolysis, Krebs, ETC)"),
 (21,"Bioenergetics 3: Lipids Metabolism (LDL, HDL, cholesterol)"),
 (22,"Bioenergetics 5: Energy Balance (hunger, ghrelin, leptin)")]),
-("Neurophysiology"+P2,P2,[(2,"Neurophysiology: The Vestibular System (balance, semicircular canals)")]),
+("Neurophysiology"+P2,P2,[
+(54,"Neurophysiology 1: The Nervous System (organization, CSF, tracts, receptors)"),
+(55,"Neurophysiology 2: The Neuron and the Action Potential"),
+(56,"Neurophysiology 3: Synapses, Receptors and Reflexes"),
+(57,"Neurophysiology 4: Pain (nociceptors, pathways, analgesia, referred pain)"),
+(58,"Neurophysiology 5: Vision (optics, accommodation, retina, visual pathway)"),
+(59,"Neurophysiology 6: Hearing (middle ear, cochlea, hair cells, pathway)"),
+(2,"Neurophysiology 7: The Vestibular System (balance, semicircular canals)"),
+(60,"Neurophysiology 8: Taste and Smell (transduction, nerves, disorders)"),
+(61,"Neurophysiology 9: Stress (adrenaline, HPA axis, cortisol)")]),
+("Neuromuscular"+P2,P2,[(62,"Neuromuscular Physiology: The Whole Muscle Course + The Myotatic Reflex")]),
 ("Vital Functions","",[
 (7,"Vital Functions A: Neural Function (intracranial pressure)"),
 (8,"Vital Functions B: Cardiovascular Function (the four shocks)"),
@@ -68,4 +78,4 @@ for name,suf,v in PL:
     for i,(n,t) in enumerate(v):
         e=o.setdefault(str(n),{}); e.setdefault("old",e.get("t","")); e["t"]=t+suf; e["pl"]=name; e["o"]=N; e.update({"old":ALT[n]} if n in ALT else {}); N+=1
         assert len(e["t"])<=100,(n,len(e["t"]),t)
-o={k:v for k,v in o.items()}; json.dump(o,open("thumbs/pub.json","w"),ensure_ascii=False); print(N,sorted(o,key=int)==[str(i) for i in range(1,54)])
+o={k:v for k,v in o.items()}; json.dump(o,open("thumbs/pub.json","w"),ensure_ascii=False); print(N,sorted(o,key=int)==[str(i) for i in range(1,63)])

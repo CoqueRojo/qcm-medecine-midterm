@@ -1,0 +1,68 @@
+!title: The physiology of hearing
+!sub: Physiology 2 · Neurophysiology 6
+!true: (2, 5)
+@draw hook
+You are under water. Your friend calls you. You hear almost nothing. >> c und && c@"calls" cal && c@"nothing" not && p .2
+But your inner ear is full of water. All the time. >> c but && c@"water" wat && p .3
+So, how does the sound go in? >> c how && p .4
+Hearing. >> c title && p .3
+Neurophysiology, chapter six. >> c chap && p 1.8
+@draw wave
+Part one. A sound. >> c part && p .9
+A sound is a wave. How many waves a second? This is the frequency. The note. High, or low. >> c wav && c@"frequency" fre && c@"High" hig && c@"low" low
+We hear from twenty, to twenty thousand hertz. >> c twe && p .2
+How tall is the wave? This is the amplitude. The volume. >> c tal && c@"amplitude" amp && p .2
+Someone talks, sixty-five decibels. At one hundred, the hair cells die. At one hundred twenty, it hurts. >> c dec && c@"sixty" d1 && c@"hair" d2 && c@"hurts" d3 && p .5
+@draw middle
+Part two. The middle ear. >> c part && p .9
+The eardrum shakes. Three small bones push on a very small window, the oval window. >> c dru && c@"bones" bon && c@"oval" ova
+A big door, a small window. And the bones are a lever. So the pressure becomes twenty times bigger. >> c big && c@"small" sma && c@"lever" lev && c@"twenty" twe
+Now the sound can enter the water. Without this, it bounces back. >> c now && c@"bounces" bou && p .3
+And if it is too loud, two small muscles make the chain hard. But they are slow. A sudden bang is faster. >> c lou && c@"muscles" mus && c@"bang" ban && p .5
+@draw snail
+Part three. The snail. >> c part && p .9
+The cochlea has two turns and a half. Inside, three pipes. >> c coc && c@"three" thr
+The top one, and the bottom one, have perilymph. The middle one has endolymph. It is full of potassium. >> c top && c@"perilymph" per && c@"endolymph" end && c@"potassium" pot && p .3
+In the middle pipe, the hair cells sit on a carpet. The basilar membrane. The sound moves the carpet. >> c hai && c@"carpet" car && c@"moves" mov
+One row of inner cells. They speak to the brain. Three rows of outer cells. They make the sound stronger. >> c row && c@"inner" inn && c@"outer" out && c@"stronger" str && p .5
+@draw hairs
+Now, one hair cell. The hairs bend. >> c one && c@"bend" ben
+And potassium comes in. Yes, potassium. Because the water around the hairs is full of it. >> c pot && c@"Because" bec && p .2
+The cell depolarizes. Then calcium enters, on the side. >> c dep && c@"calcium" cal
+And the cell gives glutamate to the nerve. >> c glu && c@"glutamate" gl && p .5
+@draw quiz1
+Stop, and think. At the tip of the hairs, which ion comes in? Sodium, or potassium? >> c q && c@"Sodium" a && c@"or" b && p 2.6
+Potassium. In most cells, it goes out. Here, it comes in. >> c ans && p .7
+@draw piano
+Part four. High, or low? >> c part && p .9
+Unroll the snail. The base is narrow, and hard. It answers to the high sounds. >> c unr && c@"base" bas && c@"high" hig
+The apex is wide, and soft. It answers to the low sounds. >> c ape && c@"low" low
+It is like a piano. Each place is a note. If the cells of the base die, you lose the high notes. >> c pia && c@"lose" los && p .5
+@draw way
+Part five. To the brain. >> c part && p .9
+The hair cell. The spiral ganglion. Nerve eight. And the cochlear nuclei, in the brainstem. >> c hc && c@"spiral" spi && c@"Nerve" ner && c@"nuclei" nuc
+After that, each ear goes to both sides. So one lesion in the brain rarely makes you deaf. >> c aft && c@"both" bot && c@"rarely" rar
+Then the medial geniculate body, in the thalamus. And then the auditory radiation, up to the temporal cortex. >> c mgb && c@"thalamus" tha && c@"radiation" rad && c@"cortex" cor && p .5
+@draw exam
+True, or false? >> c part && p .9
+The outer hair cells send most of the signal. >> c q1 && p 2.4
+False. The inner ones, ninety-five percent. >> c a1 && p .7
+The base of the snail hears the high sounds. >> c q2 && p 2.4
+True. It is narrow, and hard. >> c a2 && p .7
+Sodium enters at the tip of the hairs. >> c q3 && p 2.4
+False. Potassium. >> c a3 && p .7
+The auditory radiation comes before the thalamus. >> c q4 && p 2.4
+False. After it. From the thalamus to the cortex. >> c a4 && p .7
+The middle ear makes the pressure bigger. >> c q5 && p 2.4
+True. About twenty times. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Frequency is the note. Amplitude is the volume. >> c k1
+Two. The middle ear. A lever, and a small window. Twenty times. >> c k2
+Three. The hairs bend. Potassium in, calcium in, glutamate out. >> c k3
+Four. Inner cells speak. Outer cells make it stronger. >> c k4
+Five. Base, high. Apex, low. >> c k5 && p .5
+@draw end
+So, how does the sound enter the water? Three small bones push it. Twenty times stronger. >> c so && c@"bones" bon && c@"Twenty" twe
+And under water, your eardrum cannot shake well. >> c and && c@"cannot" can
+So, come up. Someone is calling you. >> c com && c@"calling" cal && p 4.5

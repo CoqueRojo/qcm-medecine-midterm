@@ -1,0 +1,75 @@
+!title: The physiology of pain
+!sub: Physiology 2 · Neurophysiology 4
+!true: (2, 4)
+@draw hook
+You eat a chili pepper. Your mouth is on fire. >> c eat && c@"fire" fir && p .2
+But touch the chili. It is cold. >> c but && c@"cold" col && p .3
+So, who is lying? >> c who && p .5
+Pain. >> c title && p .3
+Neurophysiology, chapter four. >> c chap && p 1.8
+@draw door
+Part one. The false fire. >> c part && p .9
+On your pain fibres, there is a door. {TRPV1|Trip V one}. Heat opens it, near forty-five degrees. >> c doo && c@"Trip" trp && c@"Heat" hea
+And chili has a molecule, capsaicin. It opens the same door. So the brain hears, fire! >> c chi && c@"capsaicin" cap && c@"same" sam && c@"fire" fir && p .3
+Pain has no special box. Only free nerve endings. Some feel pressure. Some feel heat, or strong cold. Some feel chemicals. And some feel everything. >> c box && c@"free" fre && c@"pressure" pre && c@"heat" het && c@"chemicals" chm && c@"everything" eve && p .4
+And two words. Nociception is the signal in the nerve. Pain is what you feel. >> c two && c@"Nociception" noc && c@"Pain" pai && p .5
+@draw pains
+Part two. Two pains. >> c part && p .9
+You hit your toe. First, a sharp pain. You know exactly where. {A delta|A delta} fibres, with myelin. >> c hit && c@"sharp" sha && c@"where" whe && c@"myelin" mye
+One second later, a second pain. It burns, it is everywhere, and it stays. {C|C} fibres, without myelin. >> c lat && c@"burns" bur && c@"C" cf && p .3
+The fast one speaks with glutamate. The slow one, with substance {P|P} too. >> c spe && c@"glutamate" glu && c@"substance" sub && p .5
+@draw soup
+Part three. The soup. >> c part && p .9
+You cut your skin. The broken cells spill a soup of molecules. >> c cut && c@"soup" sou
+Bradykinin hurts the most. Prostaglandins do not hurt alone. They make the fibre more sensitive. >> c bra && c@"Prostaglandins" pro && c@"sensitive" sen
+Ibuprofen stops the prostaglandins. So the fibre calms down. >> c ibu && c@"calms" clm && p .3
+And this fibre never gets used to it. The alarm must stay on. >> c nev && c@"alarm" ala && p .5
+@draw words
+Two words that everybody mixes. A soft shirt on a sunburn, and it hurts. This is allodynia. >> c mix && c@"shirt" shi && c@"allodynia" all
+A small needle, and it hurts much too much. This is hyperalgesia. >> c nee && c@"hyperalgesia" hyp && p .5
+@draw roads
+Part four. Two roads to the brain. >> c part && p .9
+In the cord, the second neuron crosses, and goes up. >> c cor && c@"crosses" crs
+The new road is for the fast pain. Lamina one, then the thalamus, then the cortex. So you know where it hurts. >> c new && c@"Lamina" lam && c@"thalamus" tha && c@"where" whe
+The old road is for the slow pain. Laminae two and three. And most fibres stop in the brainstem. So it is not precise. >> c old && c@"Laminae" la2 && c@"brainstem" bst && c@"not" npr && p .5
+@draw quiz1
+Stop, and think. You hit your elbow, and you rub it. It hurts less. Why? The rubbing warms the skin, or touch closes the gate? >> c q && c@"The" a && c@"or" b && p 2.6
+Touch closes the gate. The big touch fibres stop the pain, in the cord. This is the gate control. >> c ans && p .7
+@draw volume
+Part five. The volume button. >> c part && p .9
+Your brain can turn the pain down. It starts in the midbrain, in the {PAG|P A G}. >> c tur && c@"P" pag
+The {PAG|P A G} calls the raphe magnus. And the raphe sends serotonin to the cord. >> c rap && c@"raphe" rm && c@"serotonin" ser
+There, a small neuron gives enkephalin. Your own morphine. >> c enk && c@"enkephalin" ek && c@"morphine" mor && p .3
+What does it do? On the first neuron, less calcium enters. So less messenger goes out. >> c doe && c@"calcium" ca && c@"less messenger" les
+On the second neuron, more potassium goes out. So it sleeps. >> c sec && c@"potassium" k && c@"sleeps" sle && p .5
+@draw heart
+Part six. Pain in the wrong place. >> c part && p .9
+A man has a heart attack. But he holds his left arm. >> c man && c@"arm" arm && p .2
+Because the nerve of the heart, and the nerve of the arm, arrive on the same neuron. >> c bec && c@"heart" hn && c@"nerve of the arm" an && c@"same" sam
+And the brain knows the skin better. So it says, the arm. This is referred pain. >> c bra && c@"says" say && c@"referred" ref && p .4
+@draw kinds
+Three more kinds. Pain from an organ. It is dull, wide, with nausea and sweat. >> c kin && c@"organ" org && c@"nausea" nau
+Neuropathic pain. The nerve itself is sick. >> c neu && c@"itself" its
+And the phantom limb. The hand is gone. But it still hurts. >> c pha && c@"gone" gon && c@"still" sti && p .5
+@draw exam
+True, or false? >> c part && p .9
+Pain receptors get used to pain. >> c q1 && p 2.4
+False. The alarm stays on. >> c a1 && p .7
+Hot water opens {TRPV1|trip V one}. >> c q2 && p 2.4
+True. Like the chili. >> c a2 && p .7
+Enkephalin lets more calcium in. >> c q3 && p 2.4
+False. Less calcium, and more potassium out. >> c a3 && p .7
+The fast pain runs in {A delta|A delta} fibres. >> c q4 && p 2.4
+True. They have myelin. >> c a4 && p .7
+A soft touch hurts. This is hyperalgesia. >> c q5 && p 2.4
+False. It is allodynia. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Fast pain, {A delta|A delta}. Slow pain, {C|C}. >> c k1
+Two. {TRPV1|Trip V one}. Heat, and chili. >> c k2
+Three. Bradykinin hurts the most. Prostaglandins make it sensitive. >> c k3
+Four. {PAG|P A G}, raphe, enkephalin. Less calcium, more potassium. >> c k4
+Five. Referred pain. Two nerves, one neuron. >> c k5 && p .5
+@draw end
+So, who was lying? The door. It has only one word. Fire. >> c so && c@"door" doo && c@"Fire" fir
+Next time, drink some milk. And tell your brain, it is only a chili. >> c nex && c@"milk" mil && c@"only" onl && p 4.5
