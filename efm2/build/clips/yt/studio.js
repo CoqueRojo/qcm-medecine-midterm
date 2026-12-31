@@ -1,6 +1,7 @@
 // YouTube Studio, page « Contenu » (videos/upload): paste in javascript_tool, then `all(1)`, check, `all(12)`; read LOG.
 // Fills each draft (title, description, thumbnail, not for kids, playlist), makes it public. About 40 s per video.
-// Or: fetch this file from raw GitHub and (0,eval)('(async()=>{'+src+'})()').
+// Paste the code itself (the page refuses eval). Work in a tab that nobody clicks in; a hidden tab is slow:
+// keep calling `await zz(43000);1` (one call at a time) while it runs. New playlists: order « Date d'ajout (plus anciens) ».
 // SHA = last commit of the branch (thumbs/pub.json is written by pub.py). DONE = numbers to skip (already public).
 window.SHA='19e959463004aa8ed771ba72af6d25c2b14f0277';window.DONE=new Set();
 window.zz=ms=>new Promise(r=>setTimeout(r,ms));window.vis=e=>e&&e.offsetParent!==null;
@@ -20,7 +21,7 @@ const im=await fetch(RAW+'t'+n+'.jpg');if(!im.ok)throw Error('thumb '+n);const b
 const k=D.querySelector('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]');k.click();await zz(500);
 D.querySelector('ytcp-video-metadata-playlists ytcp-dropdown-trigger').click();
 const g=await wf(()=>{const g=document.querySelector('ytcp-playlist-dialog');return g&&/First Aid/.test(g.innerText)&&g});await zz(700);
-if(LIST(n).length)for(const nm of LIST(n)){const row=[...g.querySelectorAll('li, .row, label')].find(e=>e.innerText.trim()===nm);const c=row&&(row.querySelector('ytcp-checkbox-lit, #checkbox')||row.closest('li').querySelector('ytcp-checkbox-lit, #checkbox'));if(!c)throw Error('playlist '+nm);c.click();await zz(500)}
+if(LIST(n).length)for(const nm of LIST(n)){const row=[...g.querySelectorAll('label[id^=checkbox-item]')].find(e=>e.innerText.trim()===nm);const c=row&&row.querySelector('ytcp-checkbox-lit');if(!c)throw Error('playlist '+nm);c.click();await zz(500)}
 [...g.querySelectorAll('ytcp-button')].find(b=>vis(b)&&b.innerText.trim()==='OK').click();await zz(1500);
 const pl=D.querySelector('ytcp-video-metadata-playlists').innerText.replace(/\s+/g,' ').slice(-40);
 if(LIST(n).length&&!pl.includes(LIST(n)[0]))throw Error('pl '+pl);
@@ -36,7 +37,7 @@ window.all=async(max)=>{try{for(let q=0;q<max;q++){const x=drafts2()[0];if(!x)br
 // Public videos: new title, and out of every playlist then into the right one, at the end (order = date added). `edits([24,23,...])`
 window.save=async()=>{const s=[...document.querySelectorAll('ytcp-button')].find(b=>vis(b)&&b.innerText.trim()==='Enregistrer');if(s.hasAttribute('disabled'))return 0;s.click();await wf(()=>s.hasAttribute('disabled'),20000);await zz(2500);return 1};
 window.lists=async(want)=>{document.querySelector('ytcp-video-metadata-playlists ytcp-dropdown-trigger').click();const g=await wf(()=>{const g=document.querySelector('ytcp-playlist-dialog');return g&&vis(g.querySelector('ytcp-checkbox-lit'))&&/First Aid/.test(g.innerText)&&g});await zz(900);let ch=0,seen=0;
-for(const li of g.querySelectorAll('li')){const c=li.querySelector('ytcp-checkbox-lit');if(!c)continue;const on=c.hasAttribute('checked')||c.getAttribute('aria-checked')==='true'||!!li.querySelector('[aria-checked=true]');const w=want.includes(li.innerText.trim());if(w)seen++;if(on!==w){c.click();ch++;await zz(400)}}
+for(const li of g.querySelectorAll('label[id^=checkbox-item]')){const c=li.querySelector('ytcp-checkbox-lit');if(!c)continue;const on=c.hasAttribute('checked')||c.getAttribute('aria-checked')==='true'||!!li.querySelector('[aria-checked=true]');const w=want.includes(li.innerText.trim());if(w)seen++;if(on!==w){c.click();ch++;await zz(400)}}
 if(seen!==want.length)throw Error('playlist '+want);[...g.querySelectorAll('ytcp-button')].find(b=>vis(b)&&b.innerText.trim()==='OK').click();await zz(1200);return ch};
 window.edit=async(n)=>{const find=()=>[...document.querySelectorAll('ytcp-video-row')].find(r=>{const t=nz(r.querySelector('#video-title').innerText);return !/Modifier le brouillon/.test(r.innerText)&&(t===nz(PUB[n].t)||t===nz(PUB[n].old||'')||(PUB[n].alt&&t===nz(PUB[n].alt)))});const r=await wf(find);r.querySelector('a#video-title').click();
 const T=await wf(()=>{const t=document.querySelector('ytcp-video-metadata-editor #title-textarea #textbox');return vis(t)&&t.innerText.trim()&&vis(document.querySelector('ytcp-video-metadata-playlists'))&&t});await zz(3500);
