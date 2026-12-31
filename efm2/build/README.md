@@ -71,6 +71,13 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 - `gloss.js` finds the word under the pointer without adding any tag to the page. It knows plurals and US / UK spelling; other forms are written as extra keys. A key with capitals must be written with them in the text (ACTH, Graves). The longest term wins ("acute kidney injury"), so a double meaning is solved with a longer key ("cone shaped", "Cushing triad").
 - Test: `tests/gloss.js`.
 
+# Our videos on YouTube (31 December 2026)
+
+SAM: the videos of Anatomy 3, Vital Functions, First Aid and Physiology 2 take no more room on the site; they play in the page from our YouTube channel, with a link to watch them there. The 71 old files left `clips/` (copies: project files, `site-revision/videos-longues/videos/`). Semiology 1, Biochemistry and History keep their files until their YouTube videos exist.
+- `build/videos/yt.tsv`: poster name, version, minutes, title, chapters, YouTube id. `soon` in place of the id = the site says "coming soon" on the chapter and on `#/videos`.
+- To publish one: poster `clips/<name>.webp` (960 px wide, from its miniature), its line in `yt.tsv` (version = first 8 of the poster's md5), `python3 build/videos/build.py`, new `?v=` in index.html, `build/tests/videos.js`. If the chapter had a file in `clips/`, take away the mp4 and its line in `clips.tsv`.
+- The page shows only the poster until the tap: nothing is loaded from YouTube before.
+
 # Our own videos, one per big chapter (24-25 December 2026)
 
 SAM asked for our own short videos (one for a whole chapter, not one per part) in place of the YouTube ones. When a chapter has a clip, the `#w` part of its summary and the "Video" panel beside the questions show the clip; the YouTube lines stay in `picks.tsv` and still serve the chapters without a clip.
