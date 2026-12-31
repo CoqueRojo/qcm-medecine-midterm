@@ -187,6 +187,16 @@ Q: Which of the following are neurological causes of vomiting?
 E: Headache + vomiting: think of the brain.
 H: Which ones also give a headache?
 V: sf15
+
+Q: Which of the following best defines nausea?
++ An unpleasant subjective urge to vomit | Slide 4.
+- The forceful expulsion of gastric contents through the mouth | Vomiting.
+- The passive return of gastric contents into the esophagus | Reflux.
+- Difficulty swallowing solid or liquid food | Dysphagia.
+E: Slides 4 and 5: nausea is only a feeling, vomiting is an active expulsion.
+H: Nothing comes out yet.
+V: ms19
+
 # CH G5
 Q: What is melaena?
 - Vomiting of red blood | Haematemesis.
@@ -276,6 +286,16 @@ E: The toxin makes the gut secrete water and electrolytes.
 S: 8, 9
 H: What does the patient lose in large amounts?
 V: sd27
+
+Q: Which of the following criteria define diarrhea?
++ Water content > 90% of stool weight | Slide 3.
+- Frequency > 1 time/day | More than 3.
++ Stool weight > 300 g/day | Slide 3.
+- Fever or blood in the stools for more than 2 days | Invasive diarrhea, not the definition.
+E: Slide 3: more than 300 g a day, more than 3 times a day, more than 90% of water.
+H: Three numbers only. Check each one.
+V: ms18
+
 # CH G6b
 Q: Osmotic diarrhoea — which are TRUE?
 + It stops during fasting | No substance, no water.
@@ -416,6 +436,16 @@ E: Before the liver: unconjugated bilirubin, normal urine colour.
 S: 12
 H: The liver works well but receives too much.
 V: sd22
+
+Q: A patient has jaundice with normal stools and no pruritus. Laboratory tests show elevated unconjugated bilirubin, normal GGT and ALP. Which statements are correct?
+- This is a cholestatic jaundice by obstruction | Unconjugated, no cholestasis.
++ Hemolysis should be looked for | Slide 22.
+- ERCP is the next step | Therapeutic, for the bile ducts.
++ LDH, haptoglobin and Coombs test are useful | Slide 20.
+E: Slides 20 to 22: not cholestatic, unconjugated bilirubin: think of hemolysis.
+H: Is the bilirubin before or after the liver?
+V: ms22
+
 # CH G10
 Q: Clinical signs of cirrhosis — which are TRUE?
 + Spider naevi | Slide 22.
@@ -455,6 +485,16 @@ E: Hard + nodular + painful: neoplastic.
 S: 23
 H: Hard stones in the liver: what do you fear?
 V: sd29
+
+Q: A 60-year-old man has a hepatomegaly found on palpation. Which statements are correct?
++ The span is measured on the mid-clavicular line | Slide 16.
+- A span of 10 cm confirms hepatomegaly | Normal is under 12 cm.
++ Its border and surface must be described | Slide 18.
+- Abdominal CT is the first-line work-up | Ultrasound.
+E: Slides 16 to 19 and 28: measure, describe, then ultrasound first.
+H: Remember the normal span, and the first imaging test.
+V: ms21
+
 # CH G11
 Q: Causes of transudative ascites — which are TRUE?
 + Cirrhosis | Most common.
@@ -485,3 +525,12 @@ E: The patient turns and the fluid goes down.
 S: 13
 H: What can move when the patient turns on the side?
 V: sd37
+
+Q: Which sign is found on the flanks of a patient with ascites lying on the back?
+- Tympany | Around the umbilicus.
++ Dullness | The fluid goes down.
+- Hyperresonance | Air.
+- Increased bowel sounds | Not a sign of percussion.
+E: Slide 13: dull flanks, tympany around the umbilicus, and the dullness moves with the patient.
+H: Water goes down, gas goes up.
+V: ms20

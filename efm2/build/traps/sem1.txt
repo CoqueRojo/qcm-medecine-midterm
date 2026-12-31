@@ -1,17 +1,20 @@
 @part res
 @who Pr N. Zaghba
-@papers Zaghba final|Final 2025
-@note No official key was found: the answers were checked on the slides. The Final 2025 has no name on it, but it repeats Pr Zaghba's own questions.
-= Cough: acute or chronic | R1a | sz02 sz03 | Acute (under 3 weeks) = pneumonia, asthma attack, pneumothorax, embolism. Chronic (over 8 weeks) = chronic bronchitis, bronchiectasis.
-= Vomica | R1a | sz04 | Sudden, during a cough, a lot of pus through the mouth.
+@papers Zaghba final|Final 2025|Evalbox Dec 2026
+@note No official key was found: the answers were checked on the slides. The Final 2025 has no name on it, but it repeats Pr Zaghba's own questions. The mock exam of December 2026 counts since 31 December: its correction gave 20/20 on Evalbox.
+= Cough: acute or chronic | R1a | sz02 sz03 ms08 | Acute (under 3 weeks) = pneumonia, asthma attack, pneumothorax, embolism. Chronic (over 8 weeks) = chronic bronchitis, bronchiectasis.
+= Vomica | R1a | sz04 ms09 | Sudden, during a cough, a lot of pus through the mouth. The cause is a collection of pus.
+= What starts a cough | R1a | sz01 ms10 ms11 | The zones with receptors (carina, spurs), and the triggers: mechanical, chemical, thermal.
 = Causes sorted by organ | R1b | sz05 sz06 | Bronchopulmonary, cardiovascular, ENT: know which list each cause belongs to.
-= Percussion: dull or hyperresonant | R2b | sz09 sz10 | Water and solid lung are dull. Air is hyperresonant.
+= Mediastinum: each nerve, each vein | R3c | sz15 ms12 ms13 | Phrenic = hiccups, recurrent = voice, vagus = whooping cough. Superior vena cava = face and neck.
+= Percussion and fremitus | R2b | sz09 sz10 ms15 ms16 | Water and solid lung are dull. Air is hyperresonant.
 = Air or solid lung: the four signs | R3a | sz12 sz14 | Inspection, touch, percussion, listening, for pneumothorax and for consolidation.
 = What a thoracentesis is for | R3a | sz11 | Confirm the fluid, look at it, send it to the lab.
 # The same options, the opposite question
 > The four options stay, only one word of the question changes: dullness becomes hyperresonance, air becomes consolidation. If you learned the answer by heart, you tick the old one.
 x sz09 "Pneumothorax" | Air is hyperresonant. Dullness means water (pleurisy) or solid lung (condensation).
 x sz10 "Pleurisy" | Fluid is dull. Hyperresonance means air: emphysema, pneumothorax.
+x ms16 "Consolidation syndrome" | Solid lung carries the voice: fremitus INcreased, and pneumonia is the same thing.
 x sz12 "Increased tactile fremitus" | Air stops the vibration: fremitus is DEcreased. It increases in consolidation.
 ! Before the options, write in your head: air, water or solid? Then answer the four signs yourself.
 ~ R2b R3a R3b : dull|resonan|fremitus|breath sounds
@@ -27,6 +30,7 @@ a aisem1R1b-17 aisem1R1b-13 aisem1R1b-10 aisem1R1b-19
 # Acute mixed with chronic
 > Two chronic diseases of the bronchi are placed in the list of acute coughs.
 x sz02 "Bronchiectasis" | Chronic cough, more than 8 weeks.
+x ms08 "Pleurisy" | The other way round: an acute, dry cough in a question on the chronic productive cough.
 x sz03 "Chronic bronchitis" | The word chronic is in the name. Only an exacerbation is acute.
 ! Look for the words exacerbation, sudden, attack. Without them, bronchitis and bronchiectasis are chronic.
 ~ R1a R1b R3b : chronic|bronchiect|acute|week
@@ -35,6 +39,7 @@ a aisem1R1a-04 aisem1R1a-08 aisem1R1a-17 aisem1R3b-12
 > Vomica, haemoptysis, haematemesis and gingivorrhagia are offered together. One detail decides: pus or blood, cough or vomiting.
 x sz04 "Haemoptysis" | Haemoptysis is blood with a cough. Here it is pus.
 x sz04 "Haematemesis" | Haematemesis is vomited blood, from the digestive tract.
+x ms07 "vomiting effort" | Vomited = hematemesis. Hemoptysis comes with a cough.
 ! Ask two things: what is it (pus, blood) and how does it come (cough, vomiting)?
 ~ R1a R1b : vomica|h(a)?ematemesis|h(a)?emoptysis|sputum|epistaxis
 a aisem1R1a-19 aisem1R1b-02 aisem1R1a-20
@@ -42,11 +47,22 @@ a aisem1R1a-19 aisem1R1b-02 aisem1R1a-20
 > The question asks for signs. Some options are a disease, or the sign of another syndrome of the same lecture.
 x sz07 "Digital clubbing" | It belongs to Pierre Marie's osteoarthropathy. Horner = ptosis, miosis, enophthalmos.
 x sz07 "Pleurisy" | A disease, not a sign.
+x ms13 "Edema of lower limbs" | INFERIOR vena cava. The superior one drains the head, the neck and the arms.
 x sz15 "Sputum" | The early stage of the SVC syndrome is in the head: dizziness, tinnitus, headache.
 x sz08 "Chest pain" | True for many chest diseases, not on the list of this syndrome.
 ! Say the list of the slide before you read the options, then tick only what is on it.
 ~ R2a R3c R3b : clubbing|ptosis|miosis|oedema|tinnitus|flush|enophthalm|pain|fever
 a aisem1R3c-10 aisem1R3c-03 aisem1R3c-05 aisem1R2a-12
+# Two lines of the slide exchanged
+> The four words of the options are all on the slide, but two of them are not in front of the right cause, or not in the right group.
+x ms12 "Whooping cough is secondary to esophageal compression" | Whooping cough = pneumogastric (vagus).
+x ms12 "Dysphagia is secondary to pneumogastric involvement" | Dysphagia = compression of the esophagus.
+x ms11 "Gastric acid" | A trigger of cough, but CHEMICAL. Mechanical = dust and mucus.
+x ms11 "Cold air" | THERMAL.
+! Say each pair of the slide before the options: nerve and sign, trigger and type.
+~ R3c R1a : phrenic|recurrent|vagus|pneumogastric|trigger|mechanical|chemical|thermal|hiccup
+a aisem1R3c-07 passem1R1a-01
+
 # The job of another exam
 > For each exam, the wrong options are the jobs of the exam just before or just after it in the lecture.
 x sz11 "Show pleural opacity" | That is the chest X-ray.
@@ -57,13 +73,13 @@ a aisem1R3a-05 aisem1R3b-13
 
 @part car
 @who Pr A.T. Dinh-Xuan
-@papers Midterm Dec 2022|Exam Jan 2023 cardio-respi|Resit 2023|Midterm 2025
-@note No official key was found: the answers were checked on the slides. No past paper asks about angina (C4). In the old papers, all four options could be right; this year's exams have one to three.
+@papers Midterm Dec 2022|Exam Jan 2023 cardio-respi|Resit 2023|Midterm 2025|Evalbox Dec 2026
+@note No official key was found: the answers were checked on the slides. No past paper asks about angina (C4). In the old papers, all four options could be right; this year's exams have one to three. The mock exam of December 2026 counts since 31 December: its correction gave 20/20 on Evalbox.
 = Isolated left or isolated right heart failure | C2 | sc11 sc12 sc17 sc18 | Left = the lungs. Right = the body (liver, spleen, ascites, legs, jugular veins).
-= What must be looked for at observation | C1 | sc02 sc03 sc09 | Jugular veins, xanthelasma, Osler nodes, Roth's spots.
-= Endocarditis signs | C1 | sc05 sc08 sc10 | Osler, Janeway, splinter haemorrhages, Roth's spots.
+= What must be looked for at observation | C1 | sc02 sc03 sc09 ms01 | Jugular veins, xanthelasma, Osler nodes, Roth's spots, and dyspnoea. Not the chronic cough.
+= Endocarditis signs | C1 | sc05 sc08 sc10 ms02 | Osler, Janeway, splinter haemorrhages, Roth's spots.
 = Causes of each heart failure | C3 | sc15 sc19 | Left: hypertension, aortic and mitral valves. Right: lungs, pulmonary hypertension, left heart failure.
-= Valves and murmurs | C6 | sc21 sc22 | Stenosis = does not open. Insufficiency = does not close. Know the phase of the four murmurs.
+= Valves and murmurs | C6 | sc21 sc22 ms05 | Stenosis = does not open. Insufficiency = does not close. Know the phase of the four murmurs.
 = Acute pulmonary oedema | C2 | sc13 sc14 sc16 | Orthopnoea, night dyspnoea, frothy or bloody sputum, anxiety.
 # The signs of the other side
 > The word "isolated" is the key of the question. Half of the options belong to the other ventricle.
@@ -81,15 +97,17 @@ x sc16 "Drug toxicity" | It can give a pulmonary oedema, but the question says "
 ! Read the adjective (mild, severe, long-standing) and the side before the disease.
 ~ C2 C3 : mild|lung|pulmonary hypertension|systemic|toxic|valve
 a aisem1C3-01 aisem1C3-15 aisem1C3-05
-# Symptom or sign?
-> "Signs that must be sought" means what YOU look for on the patient. What the patient feels or tells you is not in the answer.
-x sc02 "Dyspnoea" | A symptom: the patient tells you. ⚠ Two papers have this doubt, no key.
-x sc09 "Chronic cough" | A symptom, and a respiratory one.
-! Sought = seen or touched: neck veins, eyelids, fingers.
+# A sign of the lungs among the signs of the heart
+> The question asks what to look for in heart disease. Dyspnoea counts (mock exam of December 2026, 20/20), the chronic cough does not.
+x ms01 "Chronic cough" | It points first to the bronchi and the lungs.
+x sc09 "Chronic cough" | Same options in the Midterm 2025.
+x ms04 "Asthma" | A disease of the bronchi among the risk factors of hypertension.
+! Heart = breathless, neck veins, eyelids, fingers. Lungs = chronic cough, asthma.
 ~ C1 : dyspnoea|cough|tachycardia|symptom|fatigue|pain
 # Painful or painless, skin or eye
 > The signs of endocarditis come together. The question asks the one detail that separates them.
 x sc08 "Janeway lesions" | Janeway is painless. Osler hurts (O for "Ouch").
+x ms02 "Frequently seen" | About 2 % of the patients with endocarditis. The option came twice, in children, then in older adults.
 x sc10 "A dermatologic sign" | Roth's spots are in the retina, not on the skin.
 x sc05 "Xanthelasmas" | Cholesterol, not infection.
 ! Learn each sign with two words: where, and painful or not.
@@ -105,6 +123,8 @@ x sc01 "bare arm is not mandatory" | The arm must be bare.
 a finsem1C5-05 aisem1C4-01 finsem1C4-05 aisem1C4-07
 # Valves: definitions and murmurs exchanged
 > Two definitions are exchanged, or the murmur is put in the wrong phase. The question on murmurs came in three papers, with its four sentences true.
+x ms05 "Aortic regurgitation produces a systolic murmur" | Diastolic: the aortic valve must be closed in diastole, and it leaks.
+x ms05 "Mitral regurgitation produces a diastolic murmur" | Systolic: the mitral valve must be closed in systole, and it leaks.
 x sc21 "An incompetent" | Narrowed and does not open = STENOTIC.
 x sc21 "A stenotic valve" | Does not close and leaks = INCOMPETENT.
 ! The mitral valve is open in diastole: a narrow mitral valve is heard in diastole, a leaking one in systole. The aortic valve is the opposite.
@@ -113,12 +133,13 @@ a finsem1C6-01 finsem1C6-04 finsem1C6-02
 
 @part end
 @who Pr I. Hristov
-@papers Midterm 2025|Final 2025|Class 2026
-@note 21 questions: the final 2025 (no name and no official key on the copy, but its words are those of Pr Hristov's slides), the midterm 2025-26, written down by students without a key, and two cases asked in class. The papers of 2022-23 are from another teacher and are not used here.
+@papers Midterm 2025|Final 2025|Class 2026|Evalbox Dec 2026
+@note 26 questions: the final 2025 (no name and no official key on the copy, but its words are those of Pr Hristov's slides), the midterm 2025-26, written down by students without a key, two cases asked in class, and the mock exam of December 2026, which counts since 31 December. The papers of 2022-23 are from another teacher and are not used here.
 = Type 1 diabetes and the criteria of diabetes | E6a | me16 me17 me19 | 1.26 g/l fasting twice, 2 g/l after glucose, HbA1c 6.5 %.
-= Acromegaly | E1a | me18 se02 | Face, hands and feet grow; GH excess in an adult.
-= Low or high function of the same gland | E2 | me13 me15 se24 | Parathyroid and thyroid: know both lists of signs.
-= Phaeochromocytoma and Addison | E4b | me12 me14 sf26 | Attacks of hypertension, headache and sweating. Addison = not enough cortisol.
+= Acute complications of diabetes | E6a | sf22 ms24 | Ketoacidosis, hyperosmolar state, hypoglycemia.
+= Acromegaly | E1a | me18 se02 ms23 | Face, hands and feet grow; GH excess in an adult.
+= Low or high function of the same gland | E2 | me13 me15 se24 ms25 sk26 | Parathyroid and thyroid: know both lists of signs.
+= Phaeochromocytoma and Addison | E4b | me12 me14 sf26 ms26 | Attacks of hypertension, headache and sweating. Addison = not enough cortisol.
 = Cushing | E4a | sf23 sf24 | Moon face, purple striae, thin limbs; Cushing DISEASE depends on ACTH.
 = Prolactinoma | E1a | me20 sf21 | A pituitary tumour: galactorrhoea, gynaecomastia, infertility, and the optic chiasm.
 # The opposite disease of the same gland
@@ -134,6 +155,10 @@ a aisem1E2-05 aisem1E3-04 aisem1E4a-03 aisem1E2-12
 # The typical sign of another gland
 > The options go round all the lectures: each wrong one is the star sign of another chapter.
 x me18 "moon face" | Cushing.
+x ms26 "Exophthalmia" | Graves' disease.
+x ms25 "Purple striae" | Cushing.
+x ms24 "Paroxysmal hypertension" | Pheochromocytoma.
+x ms23 "adrenal adenoma" | Acromegaly comes from the pituitary.
 x me14 "Pituitary adenoma" | Phaeochromocytoma is in the adrenal medulla.
 x me20 "Exophthalmos" | Graves' disease.
 x me17 "Hyperpigmentation" | Addison's disease.
@@ -159,6 +184,7 @@ a aisem1E6a-02 aisem1E6a-03 aisem1E6a-07 aisem1E6a-10
 # "The following are FALSE"
 > The question asks for the FALSE sentences. A true sentence looks right, and you tick it by habit.
 x sf21 "gynaecomastia" | TRUE of a prolactinoma, so do not tick it here.
+x sk26 "exophthalmos" | TRUE of Graves' disease, so do not tick it. The false one is dry skin and stretch marks.
 x sf21 "galactorrhoea" | TRUE too: prolactin makes milk.
 ! Underline FALSE, write T or F in front of each option, then tick only the F.
 ~ E1a E2 E4a E4b E5 : false|except|not true|incorrect
@@ -183,18 +209,20 @@ a aisem1E2-16 aisem1E1a-12 aisem1E2-14
 
 @part dig
 @who Pr Bahlaoui · Pr Khannoussi · Pr Taymi
-@papers Midterm 2025|Final 2025|Class 2026
-@note The final 2025 has no name and no official key on the copy, but its words are those of the slides of this year's professors. The midterm 2025-26 was written down by students, without a key; the rest are the quizzes of the lectures. The papers of 2022-23 are from another professor ("all true EXCEPT" questions) and are not used here.
-= Jaundice: clinical, and bilirubin | G9 | sd21 sd22 sd24 sd25 sd27 sf11 sf13 | You SEE it. The cause of the colour is total bilirubin. If it is cholestatic: ultrasound first.
-= Ascites | G11 | sd36 sd37 sd38 sd39 | Dull flanks that move, fluid wave; cirrhosis first.
-= Hepatomegaly | G10 | sd29 sd31 sd32 | A big liver, found with your hands.
-= Definitions of the symptoms | G4 | sd08 sd16 sd18 sd24 sd29 sd37 | Each lecture starts with a definition, and it is asked.
+@papers Midterm 2025|Final 2025|Class 2026|Evalbox Dec 2026
+@note The mock exam of December 2026 counts since 31 December. The final 2025 has no name and no official key on the copy, but its words are those of the slides of this year's professors. The midterm 2025-26 was written down by students, without a key; the rest are the quizzes of the lectures. The papers of 2022-23 are from another professor ("all true EXCEPT" questions) and are not used here.
+= Jaundice: clinical, and bilirubin | G9 | sd21 sd22 sd24 sd25 sd27 sf11 sf13 ms22 | You SEE it. The cause of the colour is total bilirubin. If it is cholestatic: ultrasound first.
+= Ascites | G11 | sd36 sd37 sd38 sd39 ms20 | Dull flanks that move, fluid wave; cirrhosis first.
+= Hepatomegaly | G10 | sd29 sd31 sd32 ms21 | A big liver, found with your hands. Normal span under 12 cm.
+= Diarrhea: the numbers and the fasting test | G6b | ms17 ms18 | 300 g, 3 times, 90 % of water. Osmotic and motor stop with fasting.
+= Definitions of the symptoms | G4 | sd08 sd16 sd18 sd24 sd29 sd37 ms19 | Each lecture starts with a definition, and it is asked.
 = GERD and dysphagia | G2 | sd03 sd05 sf07 sf17 | Alarm signs (bleeding, dysphagia), and solid or liquid food.
 # Always, only, excludes, systematically
 > One strong word makes a good sentence false.
 x sd15 "always benign" | Often benign, not always: think of dehydration.
 x sd22 "conjugated bilirubin only" | Conjugated or not: TOTAL bilirubin.
 x sd03 "excludes GERD definitely" | The endoscopy is often normal in GERD.
+x ms21 "always means" | A palpable liver is not always a big liver.
 x sf16 "systematic" | Additional tests only when there are red flags.
 x sd15 "systematically required" | Only when there are red flags.
 ! Circle always, only, never, excludes, definitely, systematically. The slide almost never speaks like that.
@@ -211,6 +239,8 @@ a aisem1G9-06 finsem1G1-01
 # Four close words, definitions exchanged
 > Nausea, vomiting, regurgitation, retching: the definitions are right, but not in front of the right word.
 x sd08 "Nausea is an effortless passive return" | That is regurgitation. Nausea is only a feeling.
+x ms19 "An unpleasant subjective sensation" | That is nausea.
+x ms19 "The passive return" | That is reflux.
 x sd08 "Retching is the expulsion" | Retching = the effort WITHOUT anything coming out.
 x sd29 "Viral hepatitis" | A cause, not the definition.
 ! Cover the first word of each option and name it yourself from the definition.
@@ -227,11 +257,22 @@ a aisem1G3-03 aisem1G8-02 finsem1G6b-01 finsem1G3-01 finsem1G6a-02
 # The sign turned upside down
 > The sign exists, but the option says the contrary.
 x sd36 "retracted umbilicus" | The belly is full: the umbilicus is pushed OUT.
+x ms20 "Generalized tympany" | Gas everywhere. In ascites, only the middle is tympanic.
 x sd36 "Tympanic percussion over both flanks" | Water goes down: the flanks are DULL, the middle is tympanic.
 x sd37 "a normal fluid" | Abnormal, by definition.
 ! Make the drawing: water at the bottom, air on top. Then read the options.
 ~ G11 G10 G1 G9 : tympan|retract|dull|flat|normal|pale|dark
 a aisem1G11-04 aisem1G11-01 aisem1G1-06 aisem1G9-03
+# A number changed, a test too early
+> The sentence is the one of the slide, but the number is wrong, or the test comes at another step.
+x ms18 "Water content > 70%" | 90 % on the slide.
+x ms21 "15 cm" | The normal span is under 12 cm.
+x ms22 "ERCP" | It treats. The first test is the ultrasound.
+x ms22 "Hemolysis tests" | For UNconjugated bilirubin.
+! Write the numbers of the lecture on your draft before the options: 300 g, 3 times, 90 %, 12 cm.
+~ G6a G6b G10 G11 G9 : \d|ERCP|first|h(a)?emolysis
+a aisem1G6b-03
+
 # An ordinary sign among the ALARM signs
 > The question wants the red flags. The wrong option is a true but harmless sign of the same disease.
 x sf17 "Epigastric pain" | Common in GERD. Alarm = bleeding, dysphagia, weight loss, anaemia.

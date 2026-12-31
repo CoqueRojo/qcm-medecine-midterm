@@ -20,6 +20,16 @@ Q: The diagnosis of acromegaly is confirmed by:
 E: IGF-1, then GH during a 75 g OGTT.
 H: GH changes from minute to minute. What is more stable?
 V: me19
+
+Q: Cushing disease:
+- Clinical features include acrofacial dysmorphism | Acromegaly.
++ Is caused by a pituitary tumor | Slide 19.
++ Clinical features include "moon face" | Cortisol.
+- Is caused by an excess of growth hormone | ACTH.
+E: Pituitary tumor making ACTH = Cushing disease. Pituitary tumor making GH = acromegaly.
+H: Same gland as acromegaly, another hormone.
+V: ms23
+
 # CH E1b
 Q: Clinical signs of anterior hypopituitarism are:
 + Pallor | No ACTH.
@@ -164,6 +174,16 @@ Q: Skin signs of hypothyroidism include:
 E: Dry, cold, pale, puffy.
 H: Shake the hand of the patient.
 V: se24
+
+Q: Hypothyroidism semiology includes:
+- Weight loss | Hyperthyroidism.
++ Dry skin | Slow metabolism.
++ Weight gain | Slow metabolism.
+- Purple striae | Cushing.
+E: Everything slows down: weight gain, dry skin, cold intolerance, constipation, bradycardia.
+H: Everything goes slowly, and one option belongs to cortisol.
+V: ms25
+
 # CH E3
 Q: Primary hyperparathyroidism is characterised by:
 + High calcium | PTH acts on bone.
@@ -335,6 +355,16 @@ Q: Primary aldosteronism (Conn's syndrome) is characterised by:
 E: Aldosterone high, renin low, BP high, potassium low.
 H: What does aldosterone keep, and what does it throw away?
 V: me14
+
+Q: An attack of pheochromocytoma includes:
++ Headaches | Triad.
+- Weight gain | Not in the attack.
++ Palpitations | Triad.
+- Galactorrhea | Prolactin.
+E: Slides 69 to 72: headache, sweating and palpitations with a peak of blood pressure.
+H: Think of a discharge of adrenaline.
+V: ms26
+
 # CH E5
 Q: Signs of hypogonadism in an adult man are:
 + Low libido | Low testosterone.
@@ -416,6 +446,16 @@ Q: Diabetic ketoacidosis is characterised by:
 E: No insulin: ketones, acid blood, dehydration.
 H: The body removes acid by the lungs, and ketones have a smell.
 V: me14
+
+Q: Chronic complications of diabetes include:
++ Retinopathy | Small vessels.
+- Ketoacidosis | Acute.
+- Hypoglycemia | Acute.
++ Neuropathy | Takes years.
+E: Acute = ketoacidosis, hyperosmolar state, hypoglycemia. Chronic = eyes, kidneys, nerves, large vessels.
+H: Which ones need years?
+V: ms24
+
 # CH E6b
 Q: Microvascular complications of diabetes include:
 + Retinopathy | Eye.

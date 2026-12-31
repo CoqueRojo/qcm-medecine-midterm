@@ -22,6 +22,7 @@
       (vf: the mock of Dec 2026 counts twice. It had no question with three right options, and nothing on the brain, the heart and the
        lungs: these three chapters stay, with a little less, and endocrine, asked 9 times out of 19, has more)
       (phy2: the mock of Dec 2026 counts twice for Renal and Bioenergetics: the 10 questions with a sure key, none with one right option. Pr Covasa: always one)
+      (sem1: the mock of Dec 2026 counts twice, its correction gave 20/20: 9 of the 10 of Pr Zaghba have two right options, 4 are on cough and vomica)
       0 = the prof does not write any: such a question does not come, as long as the chapter has enough others
    cas: questions on a patient case (AI) in one paper, at most, rounded (.4: none in a paper, some in a training on the part
         alone): the real papers have few of them
@@ -48,10 +49,10 @@
       { id: 'neu', t: 'Neurophysiology', by: 'Pr M. Covasa', subs: ['neu'], n: 13, r: [100, 0, 0], cas: .6, ch: { N1a: 1, N1b: .8, N2a: 1.2, N2b: 1.2, N3a: 1.2, N3b: 1, N4: 1.2, N5: 1.2, N6: 1.1, N7: 1, N8: 1.1, N9: 1 } },
       { id: 'mus', t: 'Neuromuscular', by: 'Pr M. Covasa', subs: ['mus'], n: 12, r: [100, 0, 0], cas: .4, ch: { M1: 1.8, M2: 1.8, M3: 2, M4: 1.7, M5: 1.6, M6: 1.2, M7: 1.9 } }],
     sem1: [
-      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 13, r: [7, 79, 14], cas: 1, ch: { R1a: 2.1, R1b: 2.1, R2a: 1.8, R2b: 1.8, R3a: 2, R3b: 1.7, R3c: 1.5 } },
-      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 12, r: [11, 39, 50], cas: 1, ch: { C1: 2.1, C2: 2.1, C3: 2, C4: 2, C5: 1.9, C6: 1.9 } },
-      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [14, 57, 29], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
-      { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 53, 13], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
+      { id: 'res', t: 'Respiratory', by: 'Pr N. Zaghba', subs: ['res'], n: 13, r: [9, 85, 6], cas: 1, ch: { R1a: 2.4, R1b: 1.9, R2a: 1.7, R2b: 1.8, R3a: 2, R3b: 1.7, R3c: 1.5 } },
+      { id: 'car', t: 'Cardiovascular', by: 'Pr A.T. Dinh-Xuan', subs: ['car'], n: 12, r: [20, 37, 43], cas: 1, ch: { C1: 2.1, C2: 2.1, C3: 2, C4: 2, C5: 1.9, C6: 1.9 } },
+      { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [15, 55, 30], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
+      { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 57, 10], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
       { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [26, 74, 0], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [

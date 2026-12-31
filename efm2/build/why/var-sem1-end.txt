@@ -1,6 +1,7 @@
 # written by ai_build.py from build/ai/var/sem1-end.txt (H: lines): change them there
 varsem1E1a-01 | Which hormone of the pituitary drives the adrenal glands?
 varsem1E1a-02 | GH changes from minute to minute. What is more stable?
+varsem1E1a-03 | Same gland as acromegaly, another hormone.
 varsem1E1b-01 | The orders no longer come: everything becomes pale and quiet.
 varsem1E1b-02 | Who is ill: the thyroid or its boss?
 varsem1E1b-03 | Three signs come from pressure on the neighbours.
@@ -17,6 +18,7 @@ varsem1E2-09 | The eye is wide open: which signs close it?
 varsem1E2-10 | Ask the patient to drink some water.
 varsem1E2-11 | Fast engine: what do the gut and the mind do?
 varsem1E2-12 | Shake the hand of the patient.
+varsem1E2-13 | Everything goes slowly, and one option belongs to cortisol.
 varsem1E3-01 | What does PTH do to calcium, and to phosphate?
 varsem1E3-02 | Two signs show nerves that are too excitable. Is this high or low calcium?
 varsem1E3-03 | The opposite of hyperparathyroidism.
@@ -36,6 +38,7 @@ varsem1E4b-01 | Without aldosterone the salt is lost. What does the pressure do?
 varsem1E4b-02 | The adrenal is broken and the pituitary shouts.
 varsem1E4b-03 | The adrenaline disappears quickly. Look for its products.
 varsem1E4b-04 | What does aldosterone keep, and what does it throw away?
+varsem1E4b-05 | Think of a discharge of adrenaline.
 varsem1E5-01 | One of them can't exist in an adult.
 varsem1E5-02 | The boss shouts when the gland does not answer.
 varsem1E5-03 | Two things that seem to have no link: puberty and the nose.
@@ -45,6 +48,7 @@ varsem1E6a-01 | The opposite of type 1.
 varsem1E6a-02 | Many begin with "poly". One of them is about the joints.
 varsem1E6a-03 | Remember the threshold of diabetes, then look just below.
 varsem1E6a-04 | The body removes acid by the lungs, and ketones have a smell.
+varsem1E6a-05 | Which ones need years?
 varsem1E6b-01 | Which one is due to a large artery?
 varsem1E6b-02 | Which organs have large arteries that become blocked?
 varsem1E6b-03 | The blood arrives well, but the nerve is dead.

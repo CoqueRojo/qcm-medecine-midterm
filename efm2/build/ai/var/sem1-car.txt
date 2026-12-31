@@ -75,6 +75,15 @@ E: Eyelids: xanthelasma. Retina: Roth. Hands: Osler, Janeway.
 H: Two signs need the hands of the patient.
 V: sc09
 
+Q: Which of the following statements about Janeway lesions are correct?
+- They are painful | Osler nodes are.
++ They are small and red | Slide 15.
+- They are found on the retina | Roth spots.
++ They reveal endocarditis | Slide 15.
+E: Lecture 1: Janeway = small, red, painless, on the hands and feet. Osler hurts, Roth is in the eye.
+H: Do not mix it up with the lesion that hurts, nor with the one of the eye.
+V: ms02
+
 # CH C2
 Q: Indicate the symptoms that can be found in left heart failure:
 + Orthopnoea | He sleeps with pillows.
@@ -485,3 +494,12 @@ Q: Indicate the correct propositions regarding regurgitation of a valve:
 E: A leaking door: blood comes back and makes noise.
 H: Re-gurgitation: the prefix means back.
 V: sc21
+
+Q: Which of the following statements regarding heart murmurs caused by valvular disease are correct?
++ Aortic regurgitation produces a diastolic murmur | It leaks when it should be closed.
+- Mitral stenosis produces a systolic murmur | Diastolic.
+- Aortic stenosis produces a diastolic murmur | Systolic.
++ Mitral regurgitation produces a systolic murmur | It leaks when it should be closed.
+E: Lecture 7: systole = aortic stenosis and mitral regurgitation; diastole = aortic regurgitation and mitral stenosis.
+H: In diastole, which valve must be closed, and which one must be open?
+V: ms05
