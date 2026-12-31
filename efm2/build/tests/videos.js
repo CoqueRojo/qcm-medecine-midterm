@@ -66,6 +66,22 @@ const CLIPS = {}; for (const l of require('fs').readFileSync(__dirname + '/../vi
     check(n + ': short video next to the questions', /^clips\/anat3-neuro-N1\.mp4/.test(await p.getAttribute('#course .vframe video', 'src') || ''));
     if (shots) await p.screenshot({ path: `${shots}/clipq-${n.replace(/ /g, '_')}.png` });
     await p.click('#course [data-close]'); await p.waitForTimeout(200);
+    // our YouTube channel: under the player of a chapter, next to the questions, and on the Videos page
+    const YT = 'https://www.youtube.com/@EFMMedecine', yt = s => p.evaluate(s => { const a = document.querySelector(s); return a ? [a.href, a.target, a.offsetHeight > 0].join() : ''; }, s);
+    await p.goto(URL + '#/s3/anat3/neuro/exam/N1'); await p.waitForTimeout(600); await p.click('[data-go=practice]'); await p.waitForTimeout(600); await p.click('[data-vid]'); await p.waitForTimeout(400);
+    check(n + ': channel link next to the questions', await yt('#course .ytl a') === YT + ',_blank,true');
+    const cut = await p.evaluate(() => { const c = document.querySelector('#course').getBoundingClientRect(), l = document.querySelector('#course .ytl').getBoundingClientRect(); return Math.round(l.bottom - c.bottom); });
+    check(n + ': channel line inside the panel', cut <= 0, cut);
+    if (shots) await p.screenshot({ path: `${shots}/ytq-${n.replace(/ /g, '_')}.png` });
+    await p.click('#course [data-close]'); await p.waitForTimeout(200);
+    await p.goto(URL + '#/s3/anat3/neuro/summary/N1'); await p.waitForSelector('#w .ytl a');
+    check(n + ': channel link in the chapter', await yt('#w .ytl a') === YT + ',_blank,true');
+    await p.goto(URL + '#/videos/anat3'); await p.waitForSelector('.ytc');
+    check(n + ': channel card on the Videos page', await yt('.ytc') === YT + ',_blank,true');
+    check(n + ': the Videos page is not wider than the screen', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    if (shots) await p.screenshot({ path: `${shots}/ytp-${n.replace(/ /g, '_')}.png` });
+    await p.goto(URL + '#/videos/anat3/neuro/N1'); await p.waitForTimeout(500);
+    if (shots) await p.screenshot({ path: `${shots}/yt1-${n.replace(/ /g, '_')}.png` });
     // a chapter with YouTube lessons in several parts
     await p.goto(URL + '#/s3/bioc/bc/summary/C6'); await p.waitForTimeout(900);
     check(n + ': summary has a Video part', await p.isVisible('#w #vview iframe'));
