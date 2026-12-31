@@ -351,6 +351,7 @@ main:has(>.mp){max-width:1140px}
 .chp .ic{width:22px;height:22px;color:var(--mc)}
 .chg b{grid-column:1/-1;font-weight:650}
 .chg button small{grid-column:1/-1;margin-top:-5px;font-size:13.5px;font-weight:600;color:var(--warn)}
+.chg button small.chn{font-weight:500;color:var(--muted)}
 .chg button>i{position:absolute;left:0;bottom:0;height:6px;background:var(--mc)}
 @media (hover:hover){.chg button:hover{border-color:var(--mc)}}
 .chg .open button{border-color:var(--mc);background:color-mix(in srgb,var(--mc) 12%,var(--card))}

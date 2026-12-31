@@ -54,18 +54,17 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
       await p.goto('about:blank'); await p.goto(URL + '#/cal'); await p.waitForTimeout(1500);
       const C = await p.evaluate(() => EFM2._t.cal()), old = Object.fromEntries(r.it.map(o => [o.k, o.d])), mine = o => /\|bioc\|C(6|9|12|14)$/.test(o.k);
       ok(r.it.filter(o => mine(o) && o.d).length >= 12 && C.it.filter(mine).every(o => !o.d) && OFF.every(c => C.st['L|bioc|' + c] === 2), 'calendar: their tasks go');
-      const mv = C.it.filter(o => !mine(o) && o.k[0] !== 'D' && o.d !== old[o.k]); ok(!mv.length, `calendar: every other task keeps its day ${mv.slice(0, 3).map(o => o.k)}`);
+      const mv = C.it.filter(o => !mine(o) && !/\|anat3\|F3$/.test(o.k) && o.k[0] !== 'D' && o.d !== old[o.k]); ok(!mv.length, `calendar: every other task (Anatomy 3 F3 apart, off too) keeps its day ${mv.slice(0, 3).map(o => o.k)}`);
       await p.evaluate(() => { document.querySelector('#calwhere').open = true; }); await p.click('[data-cwm="2"]'); await p.click('[data-cw="L|bioc|C9"]'); await p.waitForTimeout(400);
       await p.reload(); await p.waitForTimeout(1200); ok(!(await p.evaluate(() => EFM2._t.cal().st['L|bioc|C9'])), 'calendar: put back by hand, it stays');
-      // Anatomy 3, F3a back on the final (28 Dec): its lecture comes back once on a calendar that had it as not on the exam, without F3b
-      const r3 = await p.evaluate(() => { const st = {}; for (const c of ['F1', 'F2', 'F3', 'O1', 'O2', 'O3']) st['L|anat3|' + c] = 2; const C = EFM2._t.calBuild({ st }, false), s = JSON.parse(localStorage.getItem('efm2-v1')); C.nf = 1; delete C.f3; s.cal = C; localStorage.setItem('efm2-v1', JSON.stringify(s)); return C; });
+      // Anatomy 3, F3a off the final again (31 Dec): its lecture goes away once from a calendar that had it since 28 Dec, nothing else moves
+      const r3 = await p.evaluate(() => { const st = {}; for (const c of ['F1', 'F2', 'O1', 'O2', 'O3']) st['L|anat3|' + c] = 2; const C = EFM2._t.calBuild({ st }, false), s = JSON.parse(localStorage.getItem('efm2-v1')); C.nf = 1; C.f3 = 1; delete C.f3o; s.cal = C; localStorage.setItem('efm2-v1', JSON.stringify(s)); return C; });
       await p.goto('about:blank'); await p.goto(URL + '#/cal'); await p.waitForTimeout(1500);
-      const C3 = await p.evaluate(() => EFM2._t.cal()), f3 = C3.it.filter(o => /\|anat3\|F3$/.test(o.k)), day = Object.fromEntries(r3.it.map(o => [o.k, o.d]));
-      ok(r3.it.filter(o => /\|anat3\|F3$/.test(o.k) && o.d).length === 0 && f3.some(o => o.d) && !C3.st['L|anat3|F3'] && C3.st['L|anat3|F1'] === 2, 'calendar: the external carotid comes back, F1 stays away');
-      ok(C3.it.every(o => /\|anat3\|F3$/.test(o.k) || o.k[0] === 'D' || o.d === day[o.k]), 'calendar: nothing else moves');
-      const t3 = await p.evaluate(() => EFM2._t.calTasks().find(t => t.k === 'L|anat3|F3').cs); ok(same(t3, ['F3a']), `calendar: F3 is only F3a ${t3}`);
+      const isF3 = o => /\|anat3\|F3$/.test(o.k), C3 = await p.evaluate(() => EFM2._t.cal()), day = Object.fromEntries(r3.it.map(o => [o.k, o.d]));
+      ok(r3.it.some(o => isF3(o) && o.d) && !C3.it.some(o => isF3(o) && o.d) && C3.st['L|anat3|F3'] === 2, 'calendar: the external carotid goes away');
+      ok(C3.it.every(o => isF3(o) || o.k[0] === 'D' || o.d === day[o.k]), 'calendar: nothing else moves');
       await p.evaluate(() => { document.querySelector('#calwhere').open = true; }); await p.click('[data-cwm="2"]'); await p.click('[data-cw="L|anat3|F3"]'); await p.waitForTimeout(400);
-      await p.reload(); await p.waitForTimeout(1200); ok(await p.evaluate(() => EFM2._t.cal().st['L|anat3|F3'] === 2), 'calendar: put away by hand, it stays away');
+      await p.reload(); await p.waitForTimeout(1200); ok(!(await p.evaluate(() => EFM2._t.cal().st['L|anat3|F3'])), 'calendar: put back by hand, it stays');
     }
     await ctx.close();
   }

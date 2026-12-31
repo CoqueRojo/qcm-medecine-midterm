@@ -9,9 +9,8 @@
    ch: how many questions a chapter is expected to get in one exam. Balanced (SAM, 25 Dec 2026): about the same for every
        lecture, the halves of a lecture (N2a, N2b ...) sharing its number, a little more where the real papers and the length
        of the lecture say so. Every chapter listed is in every paper; a chapter that is not listed never comes:
-   anat3  F1, F2a, F2b, F3b, O1, O2, O3        not on the final (list given by SAM, 16 Dec 2026). F3a, the external carotid, is
-                                               back since 28 Dec 2026: question 1 of the mock, and SAM thinks it is on it. PROBABLE,
-                                               not confirmed, so a small weight. To take it out again: build/README.md, « Final exam »
+   anat3  F1, F2a, F2b, F3a, F3b, O1, O2, O3   not on the final (SAM, 16 Dec 2026; F3a, the external carotid, was put back on
+                                               28 Dec as probable, and taken out again by SAM on 31 Dec)
    bioc   C6, C9, C12, C14                      not on the final (SAM, 25 Dec 2026): lipids, electrophoresis, iron, acid-base
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
@@ -38,7 +37,7 @@
     anat3: [
       { id: 'neuro', t: 'Neuroanatomy', by: 'Pr F. Fliyou', subs: ['neuro'], n: 25, r: [25, 60, 15], cas: 1, ch: { N1: 1.5, N2a: 1.5, N2b: 1.5, N2c: 1.5, N3: 2, N4: 2.3, N5: 1.9, N6: 1.8, N7: 1.9, N9: 2, N10a: 1.6, N10b: 1.5, N11: 2.1, N12: 1.9 } },
       { id: 'ent', t: 'ENT', by: 'Pr A. Hajjij', subs: ['ent'], n: 10, r: [20, 55, 25], cas: 1, ch: { E1: 1.25, E2: 1.25, E3: 1.25, E4: 1.25, E5: 1.25, E6: 1.25, E7: 1.25, E8: 1.25 } },
-      { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F3a: 1.4, F4: 2.4, F5a: 2.1, F5b: 2.1 } },
+      { id: 'mxf', t: 'Maxillofacial', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 8, r: [96, 4, 0], cas: 1.4, ch: { F4: 2.8, F5a: 2.6, F5b: 2.6 } },
       { id: 'eye', t: 'Anatomy of the eye', by: 'Pr Z. Jamil Sohail', subs: ['mx'], n: 7, r: [96, 4, 0], cas: 1.2, ch: { O4: 2.4, O5: 2.3, O6: 2.3 } }],
     vf: [
       { id: 'vf', t: 'Vital Functions', by: 'Pr A. Haoudar', subs: ['vf'], n: 30, r: [6, 68, 26], cas: 1, ch: { A: 3.6, B: 3.4, C: 3.4, E: 4.6, F: 6, G: 4.8, H: 4.2 } },
@@ -59,7 +58,7 @@
       { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [100, 0, 0], cas: 0, ch: { H0: 2.6, H1: 4.2, H2: 4.2, H3: 4.2, H4: 4.2, H5: 4.2, H6: 4.2, H7: 4.2 } },
       { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 2.9, A1: 3.7, A2: 3.4, A3: 3.5, A4: 4.5 } }],
   };
-  const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
+  const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const FOCUS = { sem1: { sub: 'end', ch: ['E2', 'E3', 'E4a', 'E4b', 'E6a', 'E6b'], what: 'thyroid, parathyroid, adrenal and diabetes', by: 'the class delegate' } };
   // parts that were cut in two on 28 Dec 2026: the marks, the duels and the exams in progress made before still name them
   const OLD = {

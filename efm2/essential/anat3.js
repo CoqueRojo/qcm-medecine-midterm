@@ -7,7 +7,6 @@ Object.assign(window.EFM2_ESS_D=window.EFM2_ESS_D||{},{"anat3-ent-E1":"a:dovmhv 
 "anat3-ent-E6":"a:pqg4wc 9maojz 1twcehh 1mvte15 qgpih4 10jzd4u z51dqn 1j89pbl nbayax 5e8283 1qavvx9 1vdkypx xfv4nq 1st5kjv 1bsvtct l:1n4jhl8",
 "anat3-ent-E7":"a:sgqdzh kunfk5 fxsay4 k5wgxb 19jhp5x gxr8m3 pdy66q 1ag1irv l:18j2snm 29l30m 1cttpip 1yng3bw ehkb2r 2s3v3v 1aaysj2 1skqvs6 12jpmeg 13zrg8i elw31w tg71ov",
 "anat3-ent-E8":"a:1dgy56j 1kh0wdn o55638 1ner2h7 1358sp1 13s9u6p yq50j5 137fmhn 7rphl2 1eopz95 1ors6t8 l:18k4lpu 1unfzez hos1oc 1958g99 z2neq5 13nr5hi u2nzru 1r9nvpg j9as0s jkjzka",
-"anat3-mx-F3a":"a:19ciz7r 1hz035 s1urg 161kc9c 17948g7 l:1yh9p9x 1ylias 1fz0h 1pvis9d iomuos k9f2oq 1claf3s 19zmepq 14hf7jf 1qdq2v",
 "anat3-mx-F4":"a:17zz97o 1yl2t7k 1ki9qtb 1mgb2s 1dvfg8f 6amn96 l:1olbyhf dxev08 bgf8kf 17ukjt1 1uttp1u 1xsf2cy 56xi3v lr8p6m 8o3en7 17jlwaj 76lnej nmlx4b 124ywv3",
 "anat3-mx-F5a":"a:1c8eq9o l:ukza8i y27dpo 95v0vd 1atqk8e 6u9yux 1cz6w0l yuu8o9 ql28y2 1o84qd8 1ivxjo2 h1p3oz 55ndi9 9g2dgx 1so2eqz tgoba0 198w2w0 1rfbwud",
 "anat3-mx-F5b":"a:19lsxmq ba9spc l:1ueit96 u99zsa 1m3ettq 1t8a8hb 18f51jq ea0fz5 1dpfp6u kyim0 1nt29ac 1d2uj83 1krcz57 1077xsk zonrzq",

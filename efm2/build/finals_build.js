@@ -67,7 +67,7 @@ function out(mid, sets, qs) {
       const old = by[id] || { ch: gone, sub: (qs.find(q => q.ch === gone) || {}).sub, cat: 'gen' }; if (by[id] && ok.has(old.ch) && F.usable(old)) continue;
       const part = partAt(s.ids.indexOf(id)), rest = s.ids.filter(x => x !== id).map(x => by[x]), cnt = {}; rest.forEach(q => { cnt[q.ch] = (cnt[q.ch] || 0) + 1; });
       const can = qs.filter(q => q.ch in part.ch && part.subs.includes(q.sub) && F.usable(q) && !q.case && !used.has(q.id) && !rest.some(r => r.sub === q.sub && F.twin(r, q)));
-      const score = q => 3 * (part.ch[q.ch] - (cnt[q.ch] || 0)) + (F.isProf(q) === F.isProf(old) ? 6 : 0) + F.likely(q);
+      const score = q => 3 * (part.ch[q.ch] - (cnt[q.ch] || 0)) + (F.isProf(q) === F.isProf(old) ? 6 : 0) + (q.v ? 5 : 0) + F.likely(q);   // a close copy of a real question before another AI question
       const x = can.sort((a, b) => score(b) - score(a))[0];
       s.ids[s.ids.indexOf(id)] = x.id; used.add(x.id); n++;
     }

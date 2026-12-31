@@ -17,7 +17,7 @@ nv: a3189 a3190 a3191 a3240 mk20 a3224
 @from mx
 @types loc nv clin
 loc: mk04 mk02
-nv: a3273 mk01 mk03 mk05
+nv: mk03 mk05
 clin: mk05
 @part eye
 @from mx
