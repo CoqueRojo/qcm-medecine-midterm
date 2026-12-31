@@ -1,34 +1,4 @@
 # clip	version	minutes	title	chapters that show it
-anat3-ent-E1	657f7270	6	The thyroid gland	anat3-ent-E1
-anat3-ent-E2	88156d46	4	The external ear	anat3-ent-E2
-anat3-ent-E3	5d2af8ea	5	The middle ear	anat3-ent-E3
-anat3-ent-E4	731ee9d3	5	The inner ear	anat3-ent-E4
-anat3-ent-E5	e5c466f1	5	The larynx: the framework	anat3-ent-E5
-anat3-ent-E6	0275c016	5	The larynx: muscles, nerves and voice	anat3-ent-E6
-anat3-ent-E7	5c6a815d	5	The pharynx	anat3-ent-E7
-anat3-ent-E8	8313ef2f	5	The nasal cavity	anat3-ent-E8
-anat3-mx-F1	4b724119	5	The bones of the face	anat3-mx-F1
-anat3-mx-F2	29c07390	5	The muscles of the face and the jaw joint	anat3-mx-F2 anat3-mx-F2a anat3-mx-F2b
-anat3-mx-F3	f6f7048e	5	The vessels of the face	anat3-mx-F3 anat3-mx-F3a anat3-mx-F3b
-anat3-mx-F4	74af4ab4	5	The nose and the sinuses	anat3-mx-F4
-anat3-mx-F5	b10c5cf7	5	The mouth, the tongue and the salivary glands	anat3-mx-F5 anat3-mx-F5a anat3-mx-F5b
-anat3-mx-O1	f874579a	5	The bony orbit	anat3-mx-O1
-anat3-mx-O2	65bf9c1d	4	The eyelids and the tears	anat3-mx-O2
-anat3-mx-O3	6fc5b037	5	The eyeball	anat3-mx-O3
-anat3-mx-O4	4937fe3f	4	The eye: muscles and visual path	anat3-mx-O4
-anat3-mx-O5	5d4b267f	5	The eye: nerves and reflexes	anat3-mx-O5
-anat3-mx-O6	faf7f786	4	The eye: vessels and diseases	anat3-mx-O6
-anat3-neuro-N1	35ce831c	5	Introduction and embryology	anat3-neuro-N1
-anat3-neuro-N2	056286c9	6	The cerebrum	anat3-neuro-N2 anat3-neuro-N2a anat3-neuro-N2b anat3-neuro-N2c
-anat3-neuro-N3	7754499e	5	The diencephalon	anat3-neuro-N3
-anat3-neuro-N4	40918541	5	The brainstem	anat3-neuro-N4
-anat3-neuro-N5	cd0cdfb7	5	The cerebellum	anat3-neuro-N5
-anat3-neuro-N6	97d6768a	4	The spinal cord	anat3-neuro-N6
-anat3-neuro-N7	479b0a46	5	The ventricles and the CSF	anat3-neuro-N7
-anat3-neuro-N9	170bd1fd	5	The blood supply of the brain	anat3-neuro-N9
-anat3-neuro-N10	6ff3d26a	5	The motor pathways	anat3-neuro-N10 anat3-neuro-N10a anat3-neuro-N10b
-anat3-neuro-N11	2bc6f6d7	4	The sensory pathways	anat3-neuro-N11
-anat3-neuro-N12	7d637258	5	The peripheral nerves	anat3-neuro-N12
 bioc-bc-C1	83bb83a3	5	A wrong result, before the machine	bioc-bc-C1
 bioc-bc-C2	a319f752	5	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
 bioc-bc-C3	35e56810	4	Adrenaline: the hormone of the lion	bioc-bc-C3
@@ -52,32 +22,6 @@ hist-his-H4	022778b7	5	Pharmacology: remedy, or poison?	hist-his-H4
 hist-his-H5	9c27c708	5	Epidemics: when fear spreads too	hist-his-H5
 hist-his-H6	2fd2a01c	4	Machines: seeing the invisible	hist-his-H6
 hist-his-H7	f7c37bb4	5	Surgery: the work of the hand	hist-his-H7
-phy2-bio-B1	b7a95091	4	Food, energy and the ATP coin	phy2-bio-B1
-phy2-bio-B2	dbc9b32f	5	From one glucose to 32 ATP	phy2-bio-B2 phy2-bio-B2a phy2-bio-B2b
-phy2-bio-B3	c0cc610b	4	Fat, and its four trucks	phy2-bio-B3
-phy2-bio-B4	f5721c9b	4	ATP at work: the pump and the muscle	phy2-bio-B4
-phy2-bio-B5	57e635a9	4	Who says eat, who says stop?	phy2-bio-B5 phy2-bio-B5a phy2-bio-B5b
-phy2-mus-M1	6665cc6b	4	Inside a muscle: down to the sarcomere	phy2-mus-M1
-phy2-mus-M2	4378e694	4	How a muscle pulls	phy2-mus-M2
-phy2-mus-M3	3a72a7e3	5	From the nerve to the muscle	phy2-mus-M3
-phy2-mus-M4	cecdf560	4	One pencil or ten kilos: how do you choose?	phy2-mus-M4
-phy2-mus-M5	57c08813	5	Sprint or marathon: which fuel?	phy2-mus-M5
-phy2-mus-M6	4ac0b292	4	The boy who climbs up his own legs	phy2-mus-M6
-phy2-neu-N1	af873a0b	5	The big map of the nervous system	phy2-neu-N1 phy2-neu-N1a phy2-neu-N1b
-phy2-neu-N2	6e4cde2d	5	The action potential, step by step	phy2-neu-N2 phy2-neu-N2a phy2-neu-N2b
-phy2-neu-N3	87fcd379	4	How neurons talk to each other	phy2-neu-N3 phy2-neu-N3a phy2-neu-N3b
-phy2-neu-N4	0598f69d	4	Pain: from the chili to the brain	phy2-neu-N4
-phy2-neu-N5	5c3d922a	4	How the eye makes a picture	phy2-neu-N5
-phy2-neu-N6	95d58969	4	From the air to the brain: hearing	phy2-neu-N6
-phy2-neu-N7	18f90918	4	Balance: why the room turns	phy2-neu-N7
-phy2-neu-N8	1b33b0e9	4	Taste and smell	phy2-neu-N8
-phy2-neu-N9	2a03c3a1	4	Stress: the fast way and the slow way	phy2-neu-N9
-phy2-ren-R1	55d79eca	4	What do the kidneys do all day?	phy2-ren-R1
-phy2-ren-R2	7deb968e	4	The nephron: a walk along the tube	phy2-ren-R2
-phy2-ren-R3	8bd219ae	4	The filter: who passes, who stays?	phy2-ren-R3
-phy2-ren-R4	1da007f1	4	When the blood pressure moves	phy2-ren-R4 phy2-ren-R4a phy2-ren-R4b
-phy2-ren-R5	606c9157	4	Take it back! Water, salt and sugar	phy2-ren-R5 phy2-ren-R5a phy2-ren-R5b
-phy2-ren-R6	41a23c45	4	Keep the pH: buffers, lungs, kidneys	phy2-ren-R6
 sem1-car-C1	a9413cab	5	Two minutes with your eyes	sem1-car-C1
 sem1-car-C2	2a5842ee	5	Left heart failure: water in the lungs	sem1-car-C2
 sem1-car-C3	39be2696	4	Right heart failure: water in the body	sem1-car-C3
@@ -105,18 +49,3 @@ sem1-end-E7	3407b599	5	Fat and uric acid: read the skin	sem1-end-E7
 sem1-res-R1	1041cb4b	6	Cough, blood and breath	sem1-res-R1 sem1-res-R1a sem1-res-R1b
 sem1-res-R2	98583bc2	5	Examine a chest: four steps	sem1-res-R2 sem1-res-R2a sem1-res-R2b
 sem1-res-R3	6efe174a	5	Read a chest X-ray like a detective	sem1-res-R3 sem1-res-R3a sem1-res-R3b sem1-res-R3c
-vf-fa-FA1	09d7ecd8	4	The first minute: protect, alert, check	vf-fa-FA1
-vf-fa-FA2	1a3ec9a7	4	He does not answer: open the airway	vf-fa-FA2
-vf-fa-FA3	a7ba94df	4	Choking: cough or hit?	vf-fa-FA3
-vf-fa-FA4	686ea75f	4	Stop the blood in three steps	vf-fa-FA4
-vf-fa-FA5	1481c54e	4	Cardiac arrest: the hands that save	vf-fa-FA5
-vf-fa-FA6	fe1aea59	4	Breaths, shock, and children	vf-fa-FA6
-vf-fa-FA7	7be54df2	4	Trauma: the blood and the neck	vf-fa-FA7
-vf-fa-FA8	9a9fdf54	4	Broken, cut, burned	vf-fa-FA8
-vf-vf-A	49949bc3	5	The pressure inside the skull	vf-vf-A vf-vf-A1 vf-vf-A2 vf-vf-A3 vf-vf-A4 vf-vf-A5 vf-vf-A6
-vf-vf-B	1d39f9da	5	The four shocks	vf-vf-B vf-vf-B1 vf-vf-B2 vf-vf-B3 vf-vf-B4 vf-vf-B5 vf-vf-B6 vf-vf-B7 vf-vf-B8
-vf-vf-C	6e750261	6	Same oxygen, three problems	vf-vf-C vf-vf-C1 vf-vf-C2 vf-vf-C3 vf-vf-C4 vf-vf-C5 vf-vf-C6 vf-vf-C7 vf-vf-C8 vf-vf-C9
-vf-vf-E	a35a154d	7	The food factory, and three disasters	vf-vf-E vf-vf-E1 vf-vf-E2 vf-vf-E3 vf-vf-E4
-vf-vf-F	72bb7383	6	When the hormones go wrong	vf-vf-F vf-vf-F1 vf-vf-F2 vf-vf-F3 vf-vf-F4 vf-vf-F5 vf-vf-F6
-vf-vf-G	f30fbd79	7	The kidney, and why it stops	vf-vf-G vf-vf-G1 vf-vf-G2 vf-vf-G3 vf-vf-G4 vf-vf-G5
-vf-vf-H	675cc4a2	9	The two armies of the body	vf-vf-H vf-vf-H1 vf-vf-H2 vf-vf-H3 vf-vf-H4 vf-vf-H5

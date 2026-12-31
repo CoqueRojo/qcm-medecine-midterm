@@ -49,7 +49,7 @@ window.EFM2TOUR = (() => {
     add(3, '#/duel', '.du-new', 'Duel with a friend', 'Make a duel and send the link. You both get the same 20 questions, then you compare your scores.');
     add(3, '#/cards', '.phead', 'Cards due today', 'The flashcards you opened in the summaries come back here on the right day. You can also write your own cards.');
 
-    add(4, '#/videos', '.vds .mp-s', 'Videos', 'One video for each chapter, about 5 minutes, with drawings and a voice. You can also open it next to a question. The link to our YouTube channel is here too: more detailed videos, a few for now, the others little by little.');
+    add(4, '#/videos', '.vds .mp-s', 'Videos', 'One video for each big chapter, about 5 minutes, with drawings and a voice. You can also open it next to a question. Many come from our YouTube channel: watch them here, or on YouTube.');
     add(4, '#/lab', '.lbx-go, .lbx-subs', 'Label the diagrams', 'The figures of the Anatomy lectures with their labels hidden. Name each one, then look.');
     add(4, '#/photos', '.dpc', 'Describe the picture', 'Real photos, X-rays and ECGs of Semiology. Describe what you see, then open the answer.');
     add(4, '#/mix', ['.cf-i', '#cfbox'], "Don't mix up", 'What looks alike, side by side in small tables. Hide the answers, or take the mini-quiz.');

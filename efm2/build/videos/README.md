@@ -17,3 +17,4 @@ played inside the site, also while doing the questions.
 - Test: `build/tests/videos.js` (YouTube is stubbed; it checks the page, not the video).
 - 24 Dec 2026 (SAM): the chapters left without a video were done, and History and Art of Medicine (Crash Course,
   TED-Ed, TEDx). Still none, on purpose: the pages of old papers that mix many topics (vf X, phy2 X0, sem1 RX, CX, OLD).
+- 31 Dec 2026 (SAM): `yt.tsv` = our own videos on our YouTube channel. They come before everything else for their chapters. See `build/README.md`.

@@ -755,25 +755,28 @@ const EFM2 = (() => {
     if (e.key === 'Escape') { closeFull(); e.preventDefault(); e.stopPropagation(); }
     else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const b = FS.o.querySelector(`[data-f="${e.key === 'ArrowRight' ? 1 : -1}"]`); if (b && !b.disabled) b.click(); e.preventDefault(); e.stopPropagation(); }
   }, true);
-  /* ---------- video lessons: the short video made for the chapter (clips/), else a YouTube lesson; played inside the site (videos.js) ---------- */
-  const VIDS = window.EFM2_VIDS || {};
+  /* ---------- video lessons, played inside the site (videos.js): our video of the chapter (v.clip), on our YouTube channel (v.id too) or a file of clips/; else a YouTube lesson of someone else ---------- */
+  const VIDS = window.EFM2_VIDS || {}, SOON = window.EFM2_SOON || {};
   function chVids(mid, sid, ch) { return VIDS[mid + '-' + sid + '-' + ch] || []; }
   // youtube-nocookie: no YouTube cookie until the student presses play; enablejsapi lets the site pause it
-  const ytSrc = id => 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+  const ytSrc = (id, go) => 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?' + (go ? 'autoplay=1&' : '') + 'rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
   function ytPause(el) { const f = el && el.querySelector('iframe'), own = el && el.querySelector('.vframe video'); if (own) own.pause(); try { if (f) f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'); } catch (e) {} }
-  // our YouTube channel (SAM, 31 Dec 2026): the more detailed videos. No number written: new ones are added every few days
+  // our YouTube channel (SAM, 31 Dec 2026): our videos live there, not on the site (SAM: they took too much room). No number written: new ones are added every few days
   const YT = 'https://www.youtube.com/@EFMMedecine';
-  const ytLine = () => `<p class="ytl">More detailed videos on <a href="${YT}" target="_blank" rel="noopener">our YouTube channel</a>. Only a few for now, the others are added little by little.</p>`;
-  const ytCard = () => `<a class="ytc" href="${YT}" target="_blank" rel="noopener"><span class="ytc-i">${EFM2IC('play')}</span><span class="ytc-t"><b>More detailed videos on our YouTube channel</b><span>They take more time to explain, to really understand the chapters. Only a few chapters are there for now: the others are added little by little.</span></span><span class="ytc-g">Open YouTube</span></a>`;
+  const ytLine = () => `<p class="ytl">More videos on <a href="${YT}" target="_blank" rel="noopener">our YouTube channel</a>.</p>`;
+  const ytCard = () => `<a class="ytc" href="${YT}" target="_blank" rel="noopener"><span class="ytc-i">${EFM2IC('play')}</span><span class="ytc-t"><b>Our YouTube channel, EFM Revision</b><span>The videos of Anatomy 3, Vital Functions, First Aid and Physiology 2 come from there. You can watch them here or on YouTube. New ones are added as soon as they are ready.</span></span><span class="ytc-g">Open YouTube</span></a>`;
+  const ytLink = (id, t) => `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">${t}</a>`;
   // one player: the frame, the parts when the lesson has more than one video, its title and channel
   function vidPlayer(el, vids, k) {
     k = Math.max(0, Math.min(k || 0, vids.length - 1)); const v = vids[k];
-    el.innerHTML = `<div class="vplay"><div class="vframe">${v.clip ? `<video src="clips/${esc(v.clip)}.mp4?v=${v.v}" poster="clips/${esc(v.clip)}.webp?v=${v.v}" controls playsinline preload="metadata" aria-label="${esc(v.t)}"></video><button type="button" class="vgo" aria-label="Play the video: ${esc(v.t)}">${EFM2IC('play')}<span>Play · ${v.min} min</span></button>` : `<iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}</div>
+    el.innerHTML = `<div class="vplay"><div class="vframe">${v.clip && v.id ? `<img class="vpos" src="clips/${esc(v.clip)}.webp?v=${v.v}" alt=""><button type="button" class="vgo" aria-label="Play the video: ${esc(v.t)}">${EFM2IC('play')}<span>Play · ${v.min} min</span></button>` : v.clip ? `<video src="clips/${esc(v.clip)}.mp4?v=${v.v}" poster="clips/${esc(v.clip)}.webp?v=${v.v}" controls playsinline preload="metadata" aria-label="${esc(v.t)}"></video><button type="button" class="vgo" aria-label="Play the video: ${esc(v.t)}">${EFM2IC('play')}<span>Play · ${v.min} min</span></button>` : `<iframe src="${ytSrc(v.id)}" title="${esc(v.t)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}</div>
       ${vids.length > 1 ? `<div class="vparts">${vids.map((x, j) => `<button class="vpart ${j === k ? 'on' : ''}" data-vk="${j}" title="${esc(x.t)}">Part ${j + 1}</button>`).join('')}</div>` : ''}
-      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Video of the whole chapter · ${v.min} min` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>`}</span></p>${ytLine()}</div>`;
+      <p class="vt"><b>${esc(v.t)}</b><span>${v.clip ? `Video of the whole chapter · ${v.min} min${v.id ? ' · ' + ytLink(v.id, 'Watch on YouTube') : ''}` : `${esc(v.by)}${v.min ? ' · ' + v.min + ' min' : ''} · ${ytLink(v.id, 'Open on YouTube')}`}</span></p>${ytLine()}</div>`;
     el.querySelectorAll('[data-vk]').forEach(b => b.onclick = () => vidPlayer(el, vids, +b.dataset.vk));
     const own = el.querySelector('video'), go = el.querySelector('.vgo');
     if (own) { own.onplay = () => { go.hidden = true; }; go.onclick = () => { own.play().catch(() => { }); own.focus({ preventScroll: true }); }; }
+    // our YouTube video: only its picture until the tap, nothing is asked from YouTube before
+    else if (go) go.onclick = () => { const f = document.createElement('iframe'); f.title = v.t; f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.dataset.own = '1'; f.src = ytSrc(v.id, true); el.querySelector('.vframe').replaceChildren(f); f.focus({ preventScroll: true }); };
   }
   // our short videos of a module or of one part, one line each (the parts N2a, N2b, N2c share one)
   function clipsOf(mid, sid) {
@@ -781,25 +784,27 @@ const EFM2 = (() => {
     for (const c of (DATA[mid] || { chapters: [] }).chapters) { if (sid && c.sub !== sid) continue; const v = chVids(mid, c.sub, c.id)[0]; if (v && v.clip && !l.some(x => x.v.clip === v.clip)) l.push({ v, c, sid: c.sub }); }
     return l;
   }
+  // the videos being made, for the chapters of a part: their titles, once each
+  const soonOf = (mid, sid) => [...new Set((DATA[mid] || { chapters: [] }).chapters.filter(c => c.sub === sid).map(c => SOON[mid + '-' + sid + '-' + c.id]).filter(Boolean))];
   const vidHref = (mid, sid, ch) => `#/videos/${mid}/${sid}/${encodeURIComponent(ch)}`;
   /* the page of the short videos (SAM, 24 Dec 2026: the videos were at the bottom of the chapters, nobody found them):
      #/videos/<module>[/<part>[/<chapter>]]. With a chapter: its video on top, then all the others as pictures. */
   function vidsView(mid, sid, ch) {
     if (!DATA[mid] || !clipsOf(mid).length) { const f = MODS.find(x => DATA[x.id] && clipsOf(x.id).length); if (!f) return home(); mid = f.id; sid = ch = ''; }
     const m = DATA[mid], mm = modMeta(mid), all = clipsOf(mid);
-    if (sid && !all.some(x => x.sid === sid)) sid = ch = '';
+    if (sid && !all.some(x => x.sid === sid) && !soonOf(mid, sid).length) sid = ch = '';
     const want = ch && chVids(mid, sid, ch)[0], i = want ? all.findIndex(x => x.v.clip === want.clip) : -1, cur = all[i];
     setNav('home'); crumbs([C_S3, cMod(mm), ['Videos', '#/videos/' + mid]].concat(cur ? [[cur.v.t, '#']] : []));
-    const card = x => `<li><a class="vc${x === cur ? ' on' : ''}" href="${vidHref(mid, x.sid, x.c.id)}"${x === cur ? ' aria-current="true"' : ''}><span class="vc-p"><img src="clips/${esc(x.v.clip)}.webp?v=${x.v.v}" alt="" loading="lazy" width="1280" height="720"><span class="vc-g">${EFM2IC('play')}</span><small>${x.v.min} min</small></span><b>${esc(x.v.t)}</b></a></li>`;
-    const subs = m.subs.filter(s => all.some(x => x.sid === s.id) && (cur || !sid || s.id === sid));
+    const card = x => `<li><a class="vc${x === cur ? ' on' : ''}${x.v.id ? ' ytv' : ''}" href="${vidHref(mid, x.sid, x.c.id)}"${x === cur ? ' aria-current="true"' : ''}><span class="vc-p"><img src="clips/${esc(x.v.clip)}.webp?v=${x.v.v}" alt="" loading="lazy" width="1280" height="720"><span class="vc-g">${EFM2IC('play')}</span><small>${x.v.min} min</small></span><b>${esc(x.v.t)}</b></a></li>`;
+    const subs = m.subs.filter(s => (all.some(x => x.sid === s.id) || soonOf(mid, s.id).length) && (cur || !sid || s.id === sid));
     let h = `<div class="vds" style="--mc:${tc(mm.color)}">`;
     if (cur) {
       const base = subLink(mid, sid), sm = chSums(mid, sid, ch), q = m.q.some(x => x.ch === ch && x.cat !== 'other'), nx = all[i + 1];
       h += `<h1 class="vh">${esc(cur.v.t)}</h1><div id="vbig"></div><nav class="vlk" aria-label="After the video">${sm.length ? `<a class="btn ghost" href="${base}/summary/${encodeURIComponent(sm[0])}">Read the course</a>` : ''}${q ? `<a class="btn ghost" href="${base}/exam/${encodeURIComponent(ch)}">Prof questions</a>` : ''}${nx ? `<a class="btn" href="${vidHref(mid, nx.sid, nx.c.id)}">Next video: ${esc(nx.v.t)}</a>` : ''}</nav>`;
     } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Videos</h1><p>One video for each big chapter, about 5 minutes, part by part. Tap a picture to watch.</p></header>${ytCard()}`;
-    h += subs.map(s => { const l = all.filter(x => x.sid === s.id); return `<section class="mp-s" style="--mc:${tc(s.color)}"><h2>${esc(s.title)} <small>${l.length} video${l.length > 1 ? 's' : ''}</small></h2><ul class="vcs">${l.map(card).join('')}</ul></section>`; }).join('') + '</div>';
+    h += subs.map(s => { const l = all.filter(x => x.sid === s.id), w = soonOf(mid, s.id); return `<section class="mp-s" style="--mc:${tc(s.color)}"><h2>${esc(s.title)} <small>${l.length ? l.length + ' video' + (l.length > 1 ? 's' : '') : 'coming soon'}</small></h2>${l.length ? `<ul class="vcs">${l.map(card).join('')}</ul>` : ''}${w.length ? `<p class="vsn"><b>Coming soon on YouTube:</b> ${w.map(esc).join(' · ')}</p>` : ''}</section>`; }).join('') + '</div>';
     $('#app').innerHTML = h;
-    if (cur) { vidPlayer($('#vbig'), [cur.v], 0); $('#vbig video').play().catch(() => { }); }   // the tap on the picture is the go; a browser that refuses shows the big button
+    if (cur) { vidPlayer($('#vbig'), [cur.v], 0); const vb = $('#vbig video'); if (vb) vb.play().catch(() => { }); else if (!navigator.userActivation || navigator.userActivation.hasBeenActive) $('#vbig .vgo').click(); }   // the tap on the picture is the go; a browser that refuses shows the big button
   }
   // the course next to the questions: a panel that stays open from one question to the next.
   // SESS.course: 's' = the lecture slides, 'v' = the video lesson, false = closed (true, in older sessions, = 's')
@@ -963,7 +968,7 @@ const EFM2 = (() => {
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
       <nav class="snav" aria-label="Parts of the chapter">${parts.map(([id, t], k) => `<a href="#${id}" data-j="${id}"><i>${k + 1}</i> ${t}</a>`).join('')}</nav>
-      ${clip ? vsec : ''}
+      ${clip ? vsec : SOON[key] ? `<p class="vsn"><b>Video coming soon on YouTube:</b> ${esc(SOON[key])}</p>` : ''}
       ${SIGN.has(d.mod, d.sub + '-' + d.code) ? `<section id="k" class="part"><h2 class="ph">Key signs</h2><p class="lead">In yellow, what tells you the answer at once: learn it by heart. <a href="#/signs/${d.mod}/${d.sub}">All the key signs of this part</a></p><div id="kbox"></div></section>` : ''}
       <section id="u" class="part"><h2 class="ph">Understand it</h2>
         <div class="where">${d.where}</div>
@@ -3779,6 +3784,7 @@ service cloud.firestore {
     const [a, b, c, d, e] = h.split('/');
     if ((QUICK.busy() || WEAK.busy()) && ROUND === location.hash) return;   // a save or a new theme does not end a round
     if (ROUND === location.hash && [...document.querySelectorAll('#app .vframe video')].some(v => !v.paused && !v.ended)) return;   // nor stop the video being watched
+    if (ROUND === location.hash && document.querySelector('#app .vframe iframe[data-own]')) return;
     QUICK.stop(); WEAK.stop(); ROUND = location.hash;
     const go = () => {
       closeFull();
