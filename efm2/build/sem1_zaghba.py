@@ -63,7 +63,7 @@ add('sz03', 'R1a', [f'{F25} · Q1'], 'The etiologies of an acute cough are:',
     ['Exacerbation of asthma', 'Pneumothorax', 'Bronchiectasis', 'Chronic bronchitis'], 'AB',
     'Lecture 1, slide 14: asthma exacerbation and pneumothorax (pleural cause) give an acute cough. '
     'Bronchiectasis and chronic bronchitis give a chronic cough.')
-add('sz04', 'R1a', [f'{ZF} · Q9', f'{F25} · Q2'],
+add('sz04', 'R1a', [f'{ZF} · Q9', f'{F25} · Q2', 'Evalbox Dec 2026 · Q14'],
     'A 44-year-old patient consults for the sudden evacuation through the mouth during a cough of an abundant purulent collection. '
     'What semiological sign is this?', ['Gingivorrhagia', 'Vomica', 'Haemoptysis', 'Haematemesis'], 'B',
     'Lecture 1, slide 30: vomica = sudden evacuation through the mouth, during a cough, of an abundant purulent collection.', n=2)
@@ -163,6 +163,8 @@ for k, id in RT.items():
     merge(id, [f'{JAN} · Q{k + 13}'])
 for k, id in {11: 'sc10', 12: 'sc17', 15: 'sc11', 16: 'sc08'}.items():
     merge(id, [f'{MK} · Q{k}'], count=False)
+for k, id in {3: 'sc08', 6: 'sc12'}.items():   # the mock exam of 31 Dec 2026 (build/mock26.py, S)
+    merge(id, [f'Evalbox Dec 2026 · Q{k}'])
 add('sm01', 'C3', [f'{MK} · Q13'], 'Indicate the clinical signs that can be found in a patient with biventricular (right and left) heart failure:',
     ['Wheezing', 'Dependent oedema', 'Crackling lung sounds', 'Enlarged liver and spleen'], 'BCD',
     'Both pictures: crackles (left) + dependent oedema and big liver and spleen (right). Wheezing is not on the list.', cat='other')

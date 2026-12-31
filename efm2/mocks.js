@@ -30,6 +30,12 @@ window.EFM2MOCK = (() => {
       q: Array.from({ length: 25 }, (_, i) => ({ 3: 'pr02', 4: 'pr01', 6: 'pr04', 10: 'pb13', 12: 'pb14' })[i + 1] || 'mp' + two(i + 1)),
       key: 'BCD BCD AB AD CD BD ABD AC AC ACD AB BCD A D C D D B D B D C C C D'.split(' '),
       note: 'Questions 1 to 6 are on the kidney, 7 to 12 on bioenergetics, 13 to 18 on neurophysiology, 19 to 25 on muscle and its reflexes. Question 16 is not in the lecture: read its correction.'
+    }],
+    sem1: [{
+      id: 'sem1-1', day: '2026-12-31', got: [28, 28], doubt: [],
+      q: Array.from({ length: 28 }, (_, i) => ({ 3: 'sc08', 6: 'sc12', 14: 'sz04', 27: 'sk26', 28: 'sf23' })[i + 1] || 'ms' + two(i + 1)),
+      key: 'ABD CD A ACD BC D AB AB AC CD BD CD AC A BD AC AD BD B D AB AB AD BC AB ABC D BCD'.split(' '),
+      note: 'Questions 1 to 6 are on the heart, 7 to 16 on the chest, 17 to 22 on the digestive system, 23 to 28 on the endocrine glands. The list of question 4 is not in the lectures: read its correction.'
     }]
   };
   const of = mid => PAPERS[mid] || [], paperOf = {}, open = q => !!(paperOf[q] && paperOf[q].doubt.includes(q));

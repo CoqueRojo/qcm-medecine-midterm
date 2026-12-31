@@ -5,11 +5,11 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '../..'), F = require('../../finals.js'), READ = process.argv.includes('--read');
 const c = { window: {} }; vm.createContext(c);
-vm.runInContext('var EFM2={m:{},add(x){this.m[x.id]=x},more(m,q){this.m[m].q.push(...q)}}', c);
+vm.runInContext('var EFM2={m:{},add(x){this.m[x.id]=x},more(m,q){if(this.m[m])this.m[m].q.push(...q)}}', c);
 const out = {}, errs = [];
 for (const f of fs.readdirSync(__dirname).filter(f => f.endsWith('.txt'))) {
   const mid = f.slice(0, -4);
-  for (const d of [mid, 'td-' + mid]) { const p = path.join(ROOT, 'data', d + '.js'); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, 'utf8'), c); }
+  for (const d of [mid, 'td-' + mid, 'mid25']) { const p = path.join(ROOT, 'data', d + '.js'); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, 'utf8'), c); }
   const Q = Object.fromEntries(c.EFM2.m[mid].q.map(q => [q.id, q])), seen = {}, live = F.chapters(mid); out[mid] = [];
   fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n').forEach((l, i) => {
     if (!l.trim() || l[0] === '#') return;

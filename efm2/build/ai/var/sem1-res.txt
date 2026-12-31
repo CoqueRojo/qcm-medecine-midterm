@@ -81,6 +81,24 @@ S: 5
 H: The deepest part of the lung is silent.
 V: sz01
 
+Q: The chemical and thermal triggers of cough are:
++ Gastric acid | Chemical, in GERD.
++ Cold air | Thermal.
+- Mucus | Mechanical.
+- Inhaled dust | Mechanical.
+E: Lecture 1, slide 6: mechanical = particles and mucus, chemical = gastric acid, thermal = cold air.
+H: Take away what touches the wall of the bronchi.
+V: ms11
+
+Q: Dry chronic cough can be a sign of:
++ Reflux (GERD) | Slide 17.
++ ACE inhibitors | Slide 17.
+- Acute bronchitis | Acute, less than 3 weeks.
+- Bronchiectasis | Productive.
+E: Lecture 1, slides 14 to 17: first acute or chronic, then dry or productive.
+H: One of these fills the bronchi with sputum, and another one lasts a few days.
+V: ms08
+
 # CH R1b
 Q: Signs of severity of a haemoptysis are:
 + Shock | Severe.
@@ -145,6 +163,15 @@ Q: The etiologies of chest pain of cardiovascular origin are:
 E: Coronary, aorta, pericardium, pulmonary artery.
 H: One of them is a problem of the chest wall.
 V: sz05
+
+Q: Hematemesis:
++ Is emitted during a vomiting effort | Slide 39.
++ Can be accompanied by food debris | Slide 39.
+- Is bright red and frothy blood | Hemoptysis.
+- Comes from the subglottic airways | Hemoptysis.
+E: Lecture 1, slide 39: vomited, dark, not aerated, sometimes with food debris, in a patient with a digestive history.
+H: This blood comes from the stomach. How does it come out, and with what?
+V: ms07
 
 # CH R2a
 Q: Signs of respiratory distress are:
@@ -283,6 +310,24 @@ Q: Chest auscultation can find:
 E: Ear: crackles, wheeze, rub, stridor. Fingers: dullness.
 H: One of them needs your fingers, not your stethoscope.
 V: sz10
+
+Q: On chest palpation, an increase in vocal fremitus supports which diagnosis?
+- Pleurisy | Decreased.
++ Pneumonia | Solid lung.
+- Pneumothorax | Decreased.
+- Atelectasis | Decreased.
+E: Lecture 2, slide 31: a solid lung carries the voice better. Fluid, air or a blocked bronchus stop it.
+H: Three of them put something between the voice and the hand, or close the bronchus.
+V: ms16
+
+Q: What are the causes of hyperresonance on percussion?
++ Emphysema | Air.
+- Pneumonia | Dull.
++ Pneumothorax | Air.
+- Pleurisy | Dull.
+E: Lecture 2, slide 35: air = hyperresonance; fluid or solid = dullness.
+H: Look for the diseases with too much air.
+V: ms15
 
 # CH R3a
 Q: Physical signs of fluid effusion syndrome are:
@@ -496,3 +541,12 @@ Q: The signs of mediastinal syndrome are:
 E: Respiratory, circulatory, nervous, digestive.
 H: Which organs cross the mediastinum?
 V: sz15
+
+Q: In mediastinal syndrome:
++ Dysphagia is due to esophageal compression | Slide 74.
++ Whooping cough is due to pneumogastric involvement | Slide 73.
+- Hiccups is due to recurrent involvement | Phrenic.
+- Bitonal voice is due to phrenic involvement | Recurrent.
+E: Lecture 3, slides 73 and 74: phrenic = hiccups, recurrent = voice, pneumogastric = whooping cough, esophagus = dysphagia.
+H: The phrenic nerve goes to the diaphragm, the recurrent nerve to the vocal cord.
+V: ms12

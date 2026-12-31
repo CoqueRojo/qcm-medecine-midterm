@@ -75,12 +75,13 @@ EM = [
  ('sk25','E5',25,'The following are true about male secondary hypogonadism:',['It can be caused by a pituitary adenoma','The hormonal profile shows low testosterone and high LH, FSH','It can be caused by Klinefelter syndrome','The hormonal profile shows low testosterone and low FSH, LH'],[0,3],'Secondary = the command is broken (pituitary, hypothalamus): testosterone low AND LH, FSH low (slides 11 to 19). Klinefelter is a broken testis: PRIMARY, with high LH and FSH.','sl',''),
  ('sk26','E2',26,'About Basedow-Graves disease, the following are FALSE:',['It is an autoimmune disease caused by anti-TSH receptor antibodies (TRAb)','Clinical features include exophthalmos, goitre, tachycardia and weight loss','Investigations include TSH, fT4, TRAb, thyroid ultrasound','Clinical features include stretch marks, dry skin, alopecia'],[3],'Find what is false. Dry skin is hypothyroidism and stretch marks are Cushing. In Graves the skin is hot and moist.','sl','Read the word FALSE.'),
 ]
+EVALBOX = {'sk26': 27, 'sf23': 28}  # asked again in the mock exam of 31 Dec 2026 (mock26.py, S)
 SAME = {'sf21': 24, 'sf23': 27, 'sf26': 23}  # same question, same options in the mock exam
 def pack(L, sub, paper, cat='exam'):
     out = []
     for i, ch, n, q, o, a, e, ks, ad in L:
         assert len(o) == 4 and 0 < len(a) < 4
-        x = dict(id=i, sub=sub, ch=ch, src=[f'{paper} · Q{n}'] + ([f'Mock exam · Q{SAME[i]}'] if i in SAME else []), cat=cat, q=q, o=o, a=a, e=e, ks=ks)
+        x = dict(id=i, sub=sub, ch=ch, src=[f'{paper} · Q{n}'] + ([f'Mock exam · Q{SAME[i]}'] if i in SAME else []) + ([f'Evalbox Dec 2026 · Q{EVALBOX[i]}'] if i in EVALBOX else []), cat='exam' if i in EVALBOX else cat, q=q, o=o, a=a, e=e, ks=ks)
         if ad: x['ad'] = ad
         out.append(x)
     return json.dumps(out, ensure_ascii=False, separators=(',', ':'))
