@@ -18,25 +18,26 @@ const EFM2 = (() => {
       what: 'Respiratory, the 3 lectures of Pr Zaghba · Cardiovascular C1 to C3 of Pr Dinh-Xuan',
       chs: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'RX', 'C1', 'C2', 'C3'], def: ['R1a', 'R1b', 'R2a', 'R2b', 'R3a', 'R3b', 'R3c', 'C1', 'C2', 'C3'] },
     // the final content given by SAM on 16 Dec 2026 (maxillofacial and eye part of Anatomy 3); neuro and ENT are not in this list.
-    // F3a added on 28 Dec 2026: question 1 of the mock, SAM thinks it is on the final (probable, not confirmed)
+    // F3a, the external carotid: on it from 28 to 31 Dec 2026 as probable, taken out by SAM on 31 Dec
     { id: 'anat3-final-mx', mod: 'anat3', fin: 'mx', title: 'Final · the maxillofacial and eye chapters', short: 'Final · maxillofacial', end: '2027-01-05T00:00:00+01:00',
-      what: 'Maxillofacial, 8 questions: external carotid artery (probable, not confirmed), paranasal sinuses, oral cavity proper · Eye, 7 questions: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
-      chs: ['F3a', 'F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'], def: ['F3a', 'F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'] },
+      what: 'Maxillofacial, 8 questions: paranasal sinuses, oral cavity proper · Eye, 7 questions: eyeball 2, motor and sensory innervation, clinical and applied anatomy of the eye muscles and eyeball',
+      chs: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'], def: ['F4', 'F5a', 'F5b', 'O4', 'O5', 'O6'] },
   ];
   // a chapter on the final: lit up in the summaries, the questions, the menu and the home board (the other chapters stay)
   const finOf = (mid, cid) => MIDTERMS.find(x => x.fin && x.mod === mid && x.chs.includes(cid) && Date.now() < Date.parse(x.end));
   const finSub = (mid, sid) => MIDTERMS.find(x => x.fin === sid && x.mod === mid && Date.now() < Date.parse(x.end));
   const FINB = '<span class="finb" title="This chapter is on the final exam">On the final</span>';
   // a chapter that is not on the final (finals.js, OFF): it stays to be read, with a grey label, and out of everything that prepares
-  // the final. Not in a module whose final chapters are the ones lit up (Anatomy 3): there the label would say it twice
-  const notFin = (mid, cid) => (FIN.OFF[mid] || []).includes(cid) && !MIDTERMS.some(x => x.fin && x.mod === mid);
+  // the final. Not in a module whose final chapters are the ones lit up (Anatomy 3): there only the label (offFin), since 31 Dec 2026
+  const offFin = (mid, cid) => (FIN.OFF[mid] || []).includes(cid);
+  const notFin = (mid, cid) => offFin(mid, cid) && !MIDTERMS.some(x => x.fin && x.mod === mid);
   const offChs = mid => (FIN.OFF[mid] || []).filter(c => notFin(mid, c));
   const offLine = mid => { const l = offChs(mid); return l.length ? `<p class="small offl"><b>Not on the final, so not here:</b> ${l.map(c => esc(c + ' ' + chapter(DATA[mid], c).t)).join(' · ')}.</p>` : ''; };
   const NOFB = '<span class="finb no" title="This chapter is not on the final exam">Not on the final</span>';
   // chapters to work on first (finals.js, FOCUS): the others can still come, so nothing is left out, these are only lit up
   const FOC = mid => (FIN.FOCUS || {})[mid], isFoc = (mid, cid) => !!FOC(mid) && FOC(mid).ch.includes(cid);
   const FOCB = '<span class="finb" title="To work on first, says the class delegate. Not confirmed by the professor">Priority</span>';
-  const finB = (mid, cid) => finOf(mid, cid) ? FINB : notFin(mid, cid) ? NOFB : isFoc(mid, cid) ? FOCB : '';
+  const finB = (mid, cid) => finOf(mid, cid) ? FINB : offFin(mid, cid) ? NOFB : isFoc(mid, cid) ? FOCB : '';
   const midterm = id => MIDTERMS.find(x => x.id === id);
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
@@ -601,7 +602,7 @@ const EFM2 = (() => {
           if (mock) l.push([base + '/exam/' + enc(c.id), 'prof', 'Mock questions', mock]);
           dr = `<li class="chd" id="chd"><div class="hd-d">${l.length ? HOME.doorsHtml(l) : 'Nothing in this chapter yet.'}</div></li>`;
         }
-        return `<li class="${[st && 'fin', w === 100 && 'ok', r.weak && 'weak', open && 'open'].filter(Boolean).join(' ')}"><button type="button" data-cho="${esc(c.id)}" aria-expanded="${open}"${open ? ' aria-controls="chd"' : ''}><span class="chc">${esc(c.id)}</span>${st ? `<span class="chf" title="${st}">${EFM2IC('star')}<span class="vh">${st}</span></span>` : ''}<span class="chp">${w === 100 ? EFM2IC('check') + '<span class="vh">finished</span>' : w ? w + '%' : ''}</span><b>${esc(c.t)}</b>${r.weak ? '<small>Under half the points</small>' : ''}<i style="width:${w}%"></i></button></li>${dr}`;
+        return `<li class="${[st && 'fin', w === 100 && 'ok', r.weak && 'weak', open && 'open'].filter(Boolean).join(' ')}"><button type="button" data-cho="${esc(c.id)}" aria-expanded="${open}"${open ? ' aria-controls="chd"' : ''}><span class="chc">${esc(c.id)}</span>${st ? `<span class="chf" title="${st}">${EFM2IC('star')}<span class="vh">${st}</span></span>` : ''}<span class="chp">${w === 100 ? EFM2IC('check') + '<span class="vh">finished</span>' : w ? w + '%' : ''}</span><b>${esc(c.t)}</b>${r.weak ? '<small>Under half the points</small>' : ''}${offFin(mid, c.id) && !notFin(mid, c.id) ? '<small class="chn">Not on the final</small>' : ''}<i style="width:${w}%"></i></button></li>${dr}`;
       }).join('');
       $('#chg').innerHTML = tiles(rows.filter(r => !notFin(mid, r.c.id)));
       if ($('#chgno')) $('#chgno').innerHTML = tiles(rows.filter(r => notFin(mid, r.c.id)));
@@ -963,7 +964,7 @@ const EFM2 = (() => {
     const parts = [...(clip ? [['w', 'Video']] : []), ['k', 'Key signs'], ['u', 'Understand'], ['p', 'Describe'], ...(clip ? [] : [['w', 'Video']]), ['v', book ? 'Booklet' : 'Slides'], ['x', 'Exam radar'], ['s', 'Summary'], ['m', 'Mix-ups'], ['c', 'Flashcards'], ['t', 'Test']].filter(x => (x[0] !== 'k' || SIGN.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'm' || CONF.has(d.mod, d.sub + '-' + d.code)) && (x[0] !== 'p' || pics.length) && (x[0] !== 'v' || sdecks.length) && (x[0] !== 'w' || svids.length) && (x[0] !== 'x' || !book || radar.length || cq.length));
     const vsec = svids.length ? `<section id="w" class="part${clip ? ' own' : ''}"><h2 class="ph${clip ? ' vh' : ''}">${clip ? `The chapter in ${svids[0].min} minutes` : 'Video lesson'}</h2>${clip ? '' : `<p class="lead">A teacher explains ${d.ch ? 'chapter ' + esc(cid) : 'this chapter'} in English${svids.length > 1 ? ', in ' + svids.length + ' parts' : ''}. The video is not from your prof: when it and the slides differ, the slides win. You can also play it next to the questions with the Video button.</p>`}<div id="vview"></div>${clip ? `<p class="vall"><a href="#/videos/${d.mod}">All the videos</a></p>` : ''}</section>` : '';
     let h = `<article class="sum" style="--ac:${tc(s.color)}">
-      <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : notFin(d.mod, cid) ? `<p class="finl">${NOFB}<span>This chapter will not be asked, ${fmtDate(modMeta(d.mod).date)}. It stays here to be read.</span></p>` : isFoc(d.mod, cid) ? `<p class="finl">${FOCB}<span>To work on first for the final, ${fmtDate(modMeta(d.mod).date)}, says ${esc(FOC(d.mod).by)}. Not confirmed by the professor.</span></p>` : ''}<h1>${d.title}</h1>
+      <header class="shead"><span class="badge">${esc(d.code)}</span><div class="shead-t">${favBtn('s:' + key, 'Star this chapter')}${finOf(d.mod, cid) ? `<p class="finl">${FINB}<span>This chapter is on the final, ${fmtDate(modMeta(d.mod).date)}.</span> <a href="#/mt/${finOf(d.mod, cid).id}">Train on the final chapters</a></p>` : offFin(d.mod, cid) ? `<p class="finl">${NOFB}<span>This chapter will not be asked, ${fmtDate(modMeta(d.mod).date)}. It stays here to be read.</span></p>` : isFoc(d.mod, cid) ? `<p class="finl">${FOCB}<span>To work on first for the final, ${fmtDate(modMeta(d.mod).date)}, says ${esc(FOC(d.mod).by)}. Not confirmed by the professor.</span></p>` : ''}<h1>${d.title}</h1>
         <p class="src">Source: ${d.src.url ? `<a href="${esc(d.src.url)}" target="_blank" rel="noopener">${esc(d.src.file)}</a>` : esc(d.src.file)}${d.src.pages ? `, pages ${esc(d.src.pages)}` : d.src.slides ? `, ${d.src.slides} slides` : ''}${d.src.note ? ` (${esc(d.src.note)})` : ''}</p>
         ${d.sub_t ? `<p class="subt">${d.sub_t}</p>` : ''}
         <p class="tags">${(d.tags || []).map(tag).join('')}</p></div></header>
@@ -3080,7 +3081,7 @@ const EFM2 = (() => {
   const CAL_SAM = {
     st: Object.assign({},
       ...['N1', 'N2', 'N3', 'N4', 'N5', 'N6', 'N7', 'N9', 'N10', 'E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'F4', 'F5', 'O4', 'O5', 'O6'].map(c => ({ ['L|anat3|' + c]: 1 })),
-      ...['F1', 'F2', 'O1', 'O2', 'O3'].map(c => ({ ['L|anat3|' + c]: 2 })),   // F3 = F3a only since 28 Dec (offPart)
+      ...['F1', 'F2', 'F3', 'O1', 'O2', 'O3'].map(c => ({ ['L|anat3|' + c]: 2 })),
       ...['A', 'B', 'C', 'FA1', 'FA2', 'FA3', 'FA4', 'FA5', 'FA6', 'FA7', 'FA8'].map(c => ({ ['L|vf|' + c]: 1 })),
       ...['R1', 'R2', 'R3', 'B1', 'B2', 'B3', 'N1', 'N2', 'N3', 'M1', 'M2'].map(c => ({ ['L|phy2|' + c]: 1 })),
       // Semiology: respiratory all, cardio C1-C3, endocrine of the CC (thyroid, pituitary/acromegaly, adrenal/Cushing, diabetes;
@@ -3096,7 +3097,7 @@ const EFM2 = (() => {
     const h = cs.map(c => c.t.includes(':') ? c.t.split(':')[0].replace(/\s+(I{1,3}|IV|\d)$/, '').trim() : null);
     return h[0] && h.every(x => x === h[0]) ? h[0] : cs.map(c => c.t).join(' · ');
   }
-  // half of a lecture off the final, the other half on it (F3b, beside F3a): the task of the lecture is only the half that is on it
+  // half of a lecture off the final, the other half on it (as F3b beside F3a, 28 to 31 Dec): the task of the lecture is only the half that is on it
   const offPart = mid => { const o = FIN.OFF[mid] || []; return o.filter(c => DATA[mid].chapters.some(x => x.id !== c && chBase(x.id) === chBase(c) && !o.includes(x.id))); };
   let _calT = null;
   // every task of the calendar, in time order inside a module: learn each chapter, review each chapter, revise each sub-module, the mock exam
@@ -3373,12 +3374,12 @@ const EFM2 = (() => {
       for (const mm of calMods()) for (const c of offChs(mm.id)) { const k = `L|${mm.id}|${chBase(c)}`; if (S.cal.st[k] !== 2) { S.cal.st[k] = 2; lk[k] = 1; } }
       calSave(Object.keys(lk).length ? calBuild(S.cal, false, { lk }) : S.cal);
     }
-    // 28 Dec, SAM: the external carotid (F3a) is probably on the final of Anatomy 3. F3 comes back once on a calendar that had it as
-    // « not on the exam »; put away by hand after that, it stays away
-    if (S.cal && Array.isArray(S.cal.it) && !S.cal.f3) {
-      S.cal.f3 = 1; const k = 'L|anat3|F3', was = (S.cal.st || {})[k] === 2;
-      if (was) { S.cal.st = Object.assign({}, S.cal.st); delete S.cal.st[k]; }
-      calSave(was ? calBuild(S.cal, false, { lk: { [k]: 1 } }) : S.cal);
+    // 31 Dec, SAM: the external carotid (F3a) is not on the final of Anatomy 3 (it was put back on 28 Dec, as probable). F3 goes away once
+    // on every calendar, the others keep their day; put back by hand after that, it stays
+    if (S.cal && Array.isArray(S.cal.it) && !S.cal.f3o) {
+      S.cal.f3o = 1; const k = 'L|anat3|F3', on = (S.cal.st || {})[k] !== 2;
+      if (on) S.cal.st = Object.assign({}, S.cal.st, { [k]: 2 });
+      calSave(on ? calBuild(S.cal, false, { lk: { [k]: 1 } }) : S.cal);
     }
     // 23 Dec, SAM (twice): History only in its last days, without a tap. Once, on the calendar filled in with what SAM told
     // Claude (its marks of 20 Dec); the button in « Where I am » still turns it off

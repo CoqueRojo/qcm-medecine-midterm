@@ -14,7 +14,7 @@ import glob, html, json, os, re, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 ready = json.loads(re.search(r'EFM2_SUMS\s*=\s*(\{.*?\});', open('sum/ready.js', encoding='utf-8').read(), re.S).group(1))
 # chapters that are not on the final (same list as the morning sheet)
-SKIP = {f'anat3-mx-{c}' for c in ('F1', 'F2a', 'F2b', 'F3b', 'O1', 'O2', 'O3')} | {'bioc-bc-C12'}
+SKIP = {f'anat3-mx-{c}' for c in ('F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3')} | {'bioc-bc-C12'}
 STOP = {'with', 'from', 'then', 'only', 'high', 'low', 'left', 'right', 'the', 'and', 'not', 'type', 'cell', 'cells', 'syndrome', 'disease', 'after', 'before', 'that', 'does', 'normal'}
 
 def text_of(key):
