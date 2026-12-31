@@ -39,13 +39,15 @@ for (const f of ['clips', 'yt']) for (const l of require('fs').readFileSync(__di
     check(n + ': a video of the site loads and moves', await p.evaluate(async () => { const v = document.querySelector('#w video'); v.muted = true; if (!v.canPlayType('video/mp4; codecs="avc1.64002a"')) return (await fetch(v.src, { headers: { Range: 'bytes=0-99' } })).ok && (await fetch(v.poster)).ok; await v.play(); await new Promise(r => setTimeout(r, 900)); return v.currentTime > .2 && v.videoWidth === 1280; }));
     await p.goto(URL + '#/s3/sem1/car/summary/C3'); await p.waitForFunction(() => /C3/.test((document.querySelector('#w video') || {}).src)); await p.click('#w .vgo'); await p.waitForTimeout(1200);
     check(n + ': the big button plays and goes away', await p.evaluate(() => { const v = document.querySelector('#w video'); return (!v.paused || !v.canPlayType('video/mp4; codecs="avc1.64002a"')) && document.querySelector('#w .vgo').hidden; }));
-    // the videos being made: said on the chapter and on the Videos page, no dead button
-    await p.goto(URL + '#/s3/phy2/mus/summary/M1'); await p.waitForSelector('.vsn');
-    check(n + ': coming soon on a chapter without its video yet', !(await p.$('#w')) && /Muscle/.test(await p.textContent('.vsn')));
-    await p.goto(URL + '#/videos/phy2'); await p.waitForSelector('.vsn');
+    // the videos being made ("soon" in yt.tsv): said on the Videos page, one line for each part that waits for some; no line when none is waited for
+    const soon = new Set(require('fs').readFileSync(__dirname + '/../videos/yt.tsv', 'utf8').split('\n').filter(l => /^phy2-|\tphy2-/.test(l) && /\tsoon$/.test(l)).map(l => l.split('\t')[4].split('-')[1]));
+    await p.goto(URL + '#/videos/phy2'); await p.waitForSelector('.vc');
     const sn = await p.evaluate(() => ({ n: document.querySelectorAll('.vsn').length, over: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
-    check(n + ': coming soon on the Videos page', sn.n === 2 && sn.over <= 0, JSON.stringify(sn));
-    if (shots) { await p.evaluate(() => document.querySelector('.vsn').scrollIntoView({ block: 'center' })); await p.waitForTimeout(500); await p.screenshot({ path: `${shots}/soon-${n.replace(/ /g, '_')}.png` }); }
+    check(n + ': coming soon only for the videos that are waited for', sn.n === soon.size && sn.over <= 0, JSON.stringify(sn));
+    if (shots) { await p.evaluate(() => [...document.querySelectorAll('.mp-s')].pop().scrollIntoView({ block: 'end' })); await p.waitForTimeout(700); await p.screenshot({ path: `${shots}/soon-${n.replace(/ /g, '_')}.png` }); }
+    // one video for the whole muscle course, on each of its chapters
+    await p.goto(URL + '#/s3/phy2/mus/summary/M7'); await p.waitForSelector('#w .vpos');
+    check(n + ': the muscle video on the chapter M7', await p.getAttribute('#w .vt a', 'href') === 'https://www.youtube.com/watch?v=' + YTS['phy2-mus-M1']);
     // the door of the chapter, and the page with all the videos
     await p.goto(URL + '#/s3/anat3/neuro'); await p.waitForTimeout(500); await p.click('[data-cho=N9]');
     check(n + ': a Video button on the chapter', await p.getAttribute('#chd a.vd', 'href') === '#/videos/anat3/neuro/N9');
