@@ -63,8 +63,9 @@ PL=[("Neuroanatomy"+A,A,[
 (12,"First Aid: Cardiac Arrest (CPR and AED)"),
 (13,"First Aid: Trauma, Injuries and Burns")])]
 o=json.load(open("thumbs/pub.json"));N=0
+ALT={1:"The Immune System made simple | Vital Functions",2:"The Vestibular System made simple | Neurophysiology",3:"The Middle Ear made simple | ENT Anatomy"}
 for name,suf,v in PL:
     for i,(n,t) in enumerate(v):
-        e=o.setdefault(str(n),{}); e.setdefault("old",e.get("t","")); e["t"]=t+suf; e["pl"]=name; e["o"]=N; N+=1
+        e=o.setdefault(str(n),{}); e.setdefault("old",e.get("t","")); e["t"]=t+suf; e["pl"]=name; e["o"]=N; e.update({"old":ALT[n]} if n in ALT else {}); N+=1
         assert len(e["t"])<=100,(n,len(e["t"]),t)
 o={k:v for k,v in o.items()}; json.dump(o,open("thumbs/pub.json","w"),ensure_ascii=False); print(N,sorted(o,key=int)==[str(i) for i in range(1,54)])
