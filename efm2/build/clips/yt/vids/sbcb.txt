@@ -1,0 +1,69 @@
+!title: Thyroid hormones
+!sub: Clinical Biochemistry 2
+!true: (1, 4, 5)
+@draw hook
+She is thin, she is hot, and her heart runs. >> c thi && c@"hot" hot && c@"heart" hea && p .2
+Her {TSH|T S H} is almost zero. >> c tsh && c@"zero" zer && p .3
+So, her thyroid is asleep? No! It is on fire. >> c asl && c@"fire" fir && p .3
+Thyroid hormones. >> c title && p .3
+Clinical biochemistry, chapter two. >> c chap && p 1.6
+@draw make
+Part one. The factory. >> c part && p .9
+This is a follicle. A ring of cells, and a lake in the middle, the colloid. >> c fol && c@"lake" lak && c@"colloid" col
+The cell makes a long chain, thyroglobulin. On it, an amino acid. Tyrosine. >> c cha && c@"thyroglobulin" tgl && c@"Tyrosine" tyr
+Iodide enters with a pump. It is active transport. >> c iod && c@"pump" pum && c@"active" act
+Then, one worker does three jobs. {TPO|T P O}. >> c wor && c@"T" tpo
+It oxidizes the iodide. It puts iodine on the chain. And it joins the pieces. >> c oxi && c@"puts" put && c@"joins" joi && p .5
+@draw pieces
+One iodine, {MIT|M I T}. Two iodines, {DIT|D I T}. >> c mit && c@"Two" dit
+Two plus two, {T4|T four}. One plus two, {T3|T three}. >> c tfo && c@"One" tth && p .3
+Only {T4|T four} and {T3|T three} go into the blood. {MIT|M I T} and {DIT|D I T} stay inside. >> c onl && c@"stay" stay && p .5
+@draw strong
+Part two. Many, or strong? >> c part && p .9
+{T4|T four}. Ninety percent of what the thyroid sends. >> c tfo && c@"Ninety" nin
+{T3|T three}. Ten times stronger. >> c tth && c@"Ten" ten
+And most of the {T3|T three} is made in the tissues. The enzyme is deiodinase. It takes one iodine away. >> c mos && c@"tissues" tis && c@"deiodinase" dei
+Only the free part works. Then it goes inside the cell, to the cytoplasm and the nucleus. >> c fre && c@"inside" ins && c@"nucleus" nuc && p .5
+@draw work
+Part three. What does it do? >> c part && p .9
+It burns. More heat. More oxygen. Less fat. >> c bur && c@"oxygen" oxy && c@"fat" fat
+The heart runs. The nerves are faster. >> c hea && c@"nerves" ner
+And in a baby, it builds the bones and the brain, with growth hormone. >> c bab && c@"bones" bon && c@"brain" bra
+Without it, cretinism. >> c wit && p .5
+@draw boss
+Part four. The brake. >> c part && p .9
+The pituitary sends {TSH|T S H}. It says, work! >> c pit && c@"work" wor
+Too much {T4|T four}? It pushes the brake. {TSH|T S H} falls. >> c too && c@"brake" bra && c@"falls" fal && p .5
+@draw read
+Now, read the results like a pro. {T4|T four}, and {TSH|T S H}. >> c now && p .3
+They go in opposite directions? The problem is the thyroid. Peripheral. >> c opp && c@"thyroid" thy && c@"Peripheral" per
+They go in the same direction? The problem is the boss. Central. >> c sam && c@"boss" bos && c@"Central" cen && p .5
+@draw quiz1
+Stop, and think. {T4|T four} is low, and {TSH|T S H} is low too. Peripheral, or central? >> c q && c@"Peripheral" a && c@"central" b && p 2.6
+Same direction. Central. >> c ans && p .7
+@draw anti
+Part five. The cause? Look for the antibody. >> c part && p .9
+Graves. The antibody pushes the {TSH|T S H} receptor. The gland is big, and too fast. >> c gra && c@"receptor" rec && c@"big" big
+Hashimoto. Antibodies against thyroglobulin and {TPO|T P O}. The gland is slow. >> c has && c@"thyroglobulin" tgl && c@"slow" slo && p .5
+@draw exam
+True, or false? >> c part && p .9
+{T3|T three} is mostly made in the tissues. >> c q1 && p 2.4
+True. >> c a1 && p .9
+Iodide enters by passive transport. >> c q2 && p 2.4
+False. It is active. >> c a2 && p .7
+{MIT|M I T} and {DIT|D I T} go into the blood. >> c q3 && p 2.4
+False. Only {T3|T three} and {T4|T four}. >> c a3 && p .7
+Deiodinase turns {T4|T four} into {T3|T three}. >> c q4 && p 2.4
+True. >> c a4 && p .9
+Graves. Antibody against the {TSH|T S H} receptor. >> c q5 && p 2.4
+True. Asked five times. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. {TPO|T P O} does three jobs. >> c k1
+Two. {T4|T four}, many. {T3|T three}, strong. >> c k2
+Three. Opposite, peripheral. Same, central. >> c k3
+Four. Graves, {TSH|T S H} receptor. Hashimoto, thyroglobulin and {TPO|T P O}. >> c k4
+Five. No hormone in a baby, cretinism. >> c k5 && p .5
+@draw end
+Her {T4|T four} is high. Her {TSH|T S H} is zero. Opposite! >> c hig && c@"Opposite" opp
+It is her thyroid. And the name is Graves. >> c ith && c@"Graves" gra && p 4.5

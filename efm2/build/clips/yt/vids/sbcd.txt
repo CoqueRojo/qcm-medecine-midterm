@@ -1,0 +1,65 @@
+!title: Insulin
+!sub: Clinical Biochemistry 4
+!true: (2, 5)
+@draw hook
+You eat a big cake. Sugar fills your blood. >> c cak && c@"fills" fil && p .2
+It must go down. And in all your body, only one hormone can do it. >> c mus && c@"one" one && p .2
+Only one! >> c onl && p .3
+Insulin. >> c title && p .3
+Clinical biochemistry, chapter four. >> c chap && p 1.6
+@draw shape
+Part one. Two chains. >> c part && p .9
+Chain A is short. Twenty-one amino acids. Chain B is long. Thirty. >> c cha && c@"Twenty" twe && c@"B" lon && c@"Thirty" tht
+And three bridges of sulfur. Two between the chains, and one inside chain A. >> c thr && c@"Two" two && c@"inside" ins && p .5
+@draw split
+First, it is one long piece. Proinsulin. >> c fir && c@"Proinsulin" pro
+Scissors cut out the middle. This is the C peptide. >> c sci && c@"peptide" pep
+They leave the cell together. One insulin, one C peptide. >> c lea && c@"One" one
+But the C peptide is not a part of insulin! >> c but && c@"not" not1 && p .5
+@draw beta
+Part two. The beta cell opens the door. >> c part && p .9
+Glucose enters the beta cell. It makes {ATP|A T P}. >> c glu && c@"A" atp
+The potassium door closes. The calcium door opens. >> c pot && c@"closes" clo && c@"calcium" cal && c@"opens" ope
+Calcium comes in, and pushes the bags out. Insulin is free! >> c cac && c@"pushes" pus && c@"free" fre && p .5
+@draw auto
+And then, a clever trick. >> c and && c@"trick" tri
+Insulin goes back to its own cell. It says, make more! This is the autocrine action. >> c ins && c@"more" mor && c@"autocrine" aut
+The gene works, and the reserves are full again. >> c gen && c@"reserves" res && p .5
+@draw quiz1
+Stop, and think. Sugar enters the beta cell. The insulin gene, on, or off? >> c q && c@"on" a && c@"off" b && p 2.6
+On! It fills the reserves. >> c ans && p .7
+@draw store
+Part three. One word. Store! >> c part && c@"Store" sto && p .9
+Sugar. Insulin makes glycogen. And it burns glucose. >> c sug && c@"glycogen" gly && c@"burns" bur
+Fat. Fatty acids enter the fat cell. Insulin makes triglycerides. >> c fat && c@"enter" ent && c@"triglycerides" tri
+Protein. The muscle takes amino acids, and builds. >> c prt && c@"builds" bui && p .5
+@draw stop
+And what does it stop? Everything that empties the reserves. >> c and && c@"empties" emp
+Glycogenolysis. Gluconeogenesis. Lipolysis. >> c gly && c@"Gluconeogenesis" neo && c@"Lipolysis" lip && p .5
+@draw lab
+Part four. In the lab. >> c part && p .9
+Fasting glucose tells you about today. >> c fas && c@"today" tod
+Glycated hemoglobin tells you about three months. >> c gca && c@"three" mon
+And the C peptide tells you if the patient still makes insulin. >> c pep && c@"still" sti && p .5
+@draw exam
+True, or false? >> c part && p .9
+Insulin comes from the alpha cells. >> c q1 && p 2.4
+False. The beta cells. >> c a1 && p .7
+Insulin and C peptide leave together. >> c q2 && p 2.4
+True. Asked five times. >> c a2 && p .9
+Insulin stops fatty acids from entering the fat cell. >> c q3 && p 2.4
+False. It lets them in. >> c a3 && p .7
+The C peptide is a part of insulin. >> c q4 && p 2.4
+False. It is cut out. >> c a4 && p .7
+Insulin inhibits lipolysis. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Twenty-one, thirty, three bridges. >> c k1
+Two. C peptide leaves with insulin. >> c k2
+Three. {ATP|A T P}, potassium closes, calcium opens. >> c k3
+Four. It stores. It never empties. >> c k4
+Five. Glycated hemoglobin, three months. >> c k5 && p .5
+@draw end
+The sugar is back to normal. The cake is in the reserves. >> c sug && c@"reserves" res
+One hormone did it all. >> c one && p 4.5

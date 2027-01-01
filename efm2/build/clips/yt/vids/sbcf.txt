@@ -1,0 +1,58 @@
+!title: The liver in the blood test
+!sub: Clinical Biochemistry 7
+!true: (1, 4)
+@draw hook
+He is yellow. He itches, all night. >> c yel && c@"itches" itc && p .2
+Is his liver dying? Or is a little stone blocking a pipe? >> c dyi && c@"stone" sto && p .2
+One tube of blood can tell you. >> c one && p .3
+Hepatic biochemical exploration. >> c title && p .3
+Clinical biochemistry, chapter seven. >> c chap && p 1.6
+@draw jobs
+Part one. Three big jobs. >> c part && p .9
+It builds. Albumin, transferrin, clotting factors. Not insulin! And not antibodies. >> c bui && c@"Albumin" alb && c@"transferrin" trf && c@"clotting" clt && c@"insulin" ins && c@"antibodies" ant
+It cleans. Drugs, alcohol, and ammonia. Ammonia is poison for the brain. The liver turns it into urea. >> c cle && c@"alcohol" alc && c@"ammonia" amm && c@"brain" brn && c@"urea" ure
+And it makes bile. One liter a day. >> c bil && c@"liter" lit && p .5
+@draw bile
+What does bile do? It calms the acid from the stomach. And it helps you absorb fat. Only fat. >> c wha && c@"acid" aci && c@"fat" fat && c@"Only" onl && p .3
+Two bilirubins. Free bilirubin comes from old red cells. The liver takes it, and makes it conjugated. Then, out, with the bile. >> c two && c@"Free" fre && c@"conjugated" con && c@"out" out && p .5
+@draw break
+Part two. The cells break. Cytolysis. >> c part && c@"Cytolysis" cyt && p .9
+{AST|A S T} and {ALT|A L T} are inside the cell. It breaks, and they are in the blood. >> c ins && c@"breaks" bre
+{ALT|A L T}. Think {L|L}, for liver. {AST|A S T} is also in the heart, and the muscle. >> c alt && c@"heart" hea && c@"muscle" mus
+Very high? Acute hepatitis. In chronic hepatitis, they rise only a little. >> c hig && c@"Acute" acu && c@"chronic" chr && p .5
+@draw pipe
+Part three. The pipe is blocked. Cholestasis. >> c part && c@"Cholestasis" cho && p .9
+Bile goes back into the blood. Bile acids make him itch. Conjugated bilirubin makes him yellow. >> c goe && c@"itch" itc && c@"yellow" yel
+And two enzymes go up together. {ALP|A L P}, and {GGT|G G T}. >> c two && c@"A" alp && c@"G" ggt && p .5
+@draw alone
+But {ALP|A L P} is also in the bone! So it is high in a growing child. In a pregnant woman. And when a fracture heals. >> c alp && c@"child" chi && c@"pregnant" prg && c@"fracture" fra
+{GGT|G G T} is up, alone? Think of alcohol, or some drugs. >> c ggt && c@"alcohol" alc && c@"drugs" drg && p .5
+@draw quiz1
+Stop, and think. {ALP|A L P} and {GGT|G G T} are high. {ALT|A L T} is normal. Broken cells, or blocked pipe? >> c q && c@"Broken" a && c@"blocked" b && p 2.6
+Blocked pipe. >> c ans && p .7
+@draw fail
+Part four. The factory closes. >> c part && p .9
+No more work. Albumin falls. Clotting factors fall. And ammonia goes up. >> c nom && c@"Albumin" alb && c@"Clotting" clt && c@"ammonia" amm
+And {ALT|A L T}? Not so high. There are few cells left to break. >> c alt && c@"few" few && p .5
+@draw exam
+True, or false? >> c part && p .9
+{ALT|A L T} is more specific to the liver than {AST|A S T}. >> c q1 && p 2.4
+True. >> c a1 && p .9
+{LDH|L D H} is a sign of cholestasis. >> c q2 && p 2.4
+False. It is a sign of broken cells. >> c a2 && p .7
+{ALP|A L P} is higher in adults than in children. >> c q3 && p 2.4
+False. Children grow! >> c a3 && p .7
+The liver turns ammonia into urea. >> c q4 && p 2.4
+True. >> c a4 && p .9
+In cholestasis, free bilirubin goes up. >> c q5 && p 2.4
+False. Conjugated bilirubin. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. It builds, it cleans, it makes bile. >> c k1
+Two. Broken cells. {ALT|A L T}, {AST|A S T}, {LDH|L D H}. >> c k2
+Three. Blocked pipe. {ALP|A L P}, {GGT|G G T}, conjugated bilirubin. >> c k3
+Four. Closed factory. Albumin down, ammonia up. >> c k4
+Five. Bile, for fat only. >> c k5 && p .5
+@draw end
+His {ALP|A L P} is high. His {ALT|A L T} is normal. His liver is not dying. >> c hig && c@"normal" nor && c@"dying" dyi
+It was the little stone! >> c sto && p 4.5

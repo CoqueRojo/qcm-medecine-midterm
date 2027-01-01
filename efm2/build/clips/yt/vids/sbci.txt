@@ -1,0 +1,61 @@
+!title: Calcium and phosphate
+!sub: Clinical Biochemistry 11
+!true: (2, 4)
+@draw hook
+One kilo of calcium, in your body. >> c kil && p .2
+Ninety-nine percent is sleeping in your bones. >> c nin && p .2
+So why do three hormones fight for the last one percent? >> c why && c@"fight" fig && p .3
+Calcium and phosphate. >> c title && p .3
+Clinical biochemistry, chapter eleven. >> c chap && p 1.6
+@draw roles
+Part one. What is it for? >> c part && p .9
+Strong bones. Muscles and nerves. Blood clotting. And crossing membranes. >> c str && c@"Muscles" mus && c@"clotting" clt && c@"crossing" cro
+Energy, {ATP|A T P}? No. That is phosphate. >> c ene && c@"phosphate" pho && p .5
+@draw eat
+You take it in milk, cheese, and some waters. You need more when you grow, and when you are pregnant. >> c mil && c@"grow" gro && c@"pregnant" prg
+And it enters in the duodenum. Not in the jejunum. >> c duo && c@"Not" not1 && p .5
+@draw blood
+Part two. In the blood. >> c part && p .9
+Half of it sits on a boat. The boat is albumin. The other half is free, and it crosses the filter of the kidney. >> c hal && c@"albumin" alb && c@"free" fre && c@"filter" fil
+Less albumin? Then the calcium looks low. So, you correct it. >> c les && c@"low" low && c@"correct" cor && p .3
+Measured calcium, plus forty minus albumin, over forty. >> c mea && c@"forty" for && p .5
+@draw pth
+Part three. Three hormones. >> c part && p .9
+{PTH|P T H}. It comes from the parathyroids. Calcium up, phosphate down. >> c pth && c@"parathyroids" gla && c@"up" upp && c@"down" dow
+It takes calcium from the bone. The kidney keeps calcium, and throws phosphate away. >> c bon && c@"kidney" kid && c@"throws" thr && p .5
+@draw vitd
+Vitamin D. It needs two keys. The first, in the liver. The second, in the kidney. >> c vit && c@"liver" liv && c@"kidney" kid
+Now it is calcitriol. Calcium up, and phosphate up. >> c cal && c@"Calcium" upc && c@"phosphate" upp
+It works in the gut, the bone, and the kidney. >> c wor && c@"bone" bon && c@"kidney" kd2 && p .5
+@draw calci
+Calcitonin. It comes from the thyroid. {C|C} cells. >> c cal && c@"thyroid" thy
+It does the opposite. Calcium down, phosphate down. It puts them back into the bone. >> c opp && c@"down" dow && c@"phosphate" pho && c@"back" bac && p .5
+@draw quiz1
+Stop, and think. Calcium up, and phosphate down. Who did this? {PTH|P T H}, or calcitriol? >> c q && c@"P" a && c@"calcitriol" b && p 2.6
+{PTH|P T H}. Calcitriol raises both. >> c ans && p .7
+@draw tube
+Part four. The tube. >> c part && p .9
+In the morning, fasting. Not too tight. If the tourniquet stays too long, calcium looks high. >> c mor && c@"tight" tig && c@"long" lon && c@"high" hig
+And never {EDTA|E D T A}, or citrate. They eat the calcium! >> c nev && c@"citrate" cit && c@"eat" eat && p .5
+@draw exam
+True, or false? >> c part && p .9
+Vitamin D is activated in the liver, and in the kidney. >> c q1 && p 2.4
+True. Asked four times! >> c a1 && p .9
+{PTH|P T H} raises phosphate. >> c q2 && p 2.4
+False. It lowers it. >> c a2 && p .7
+Calcium is absorbed mostly in the jejunum. >> c q3 && p 2.4
+False. In the duodenum. >> c a3 && p .7
+Calcitonin comes from the parathyroids. >> c q4 && p 2.4
+False. From the thyroid. >> c a4 && p .7
+If albumin changes, calcium changes. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Ninety-nine percent in the bone. Duodenum. >> c k1
+Two. {PTH|P T H}. Calcium up, phosphate down. >> c k2
+Three. Calcitriol. Both up. Liver, then kidney. >> c k3
+Four. Calcitonin. Both down. >> c k4
+Five. Low albumin? Correct the calcium. >> c k5 && p .5
+@draw end
+Why do they fight for one percent? >> c why
+Because this little one percent makes your heart beat. >> c lit && c@"heart" hea && p 4.5

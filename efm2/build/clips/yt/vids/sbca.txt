@@ -1,0 +1,67 @@
+!title: Before the machine
+!sub: Clinical Biochemistry 1
+!true: (2, 4)
+@draw hook
+Her potassium is seven! It can stop her heart. >> c pot && c@"stop" sto && p .2
+But she feels perfectly fine. >> c but && p .3
+So, who is lying? The tube! >> c who && c@"tube" tub && p .3
+The pre-analytical phase. >> c title && p .3
+Clinical biochemistry, chapter one. >> c chap && p 1.2
+A yellow star means, it was asked at a real exam. >> c sta && p .6
+@draw what
+Part one. Before the machine. >> c part && p .9
+It is everything that happens before the analysis. And most of it is outside the lab. >> c eve && c@"outside" out
+Sixty-eight percent of the errors are made here! >> c six && p .3
+It is long, and complex. Five players. The prescription, the patient, the equipment, the sampler, and the tube. >> c lon && c@"prescription" pre && c@"patient" pat && c@"equipment" equ && c@"sampler" sam && c@"tube" tub && p .5
+@draw patient
+Part two. The patient changes the result. >> c part && p .9
+The hour. Cortisol is high in the morning. >> c hou && c@"Cortisol" cor
+The position. He stands up, and proteins and calcium rise. So, fifteen minutes of rest. >> c pos && c@"rise" ris && c@"rest" res
+Sport. Creatine kinase goes up! Twelve hours of rest. >> c spo && c@"Creatine" cre && c@"Twelve" twe
+Food. Eight hours with nothing for glucose, twelve hours for triglycerides. >> c foo && c@"glucose" glu && c@"triglycerides" tri && p .3
+A pregnant woman? Alkaline phosphatase goes up. Iron and proteins go down. >> c wom && c@"up" upp && c@"Iron" iro && p .5
+@draw kit
+Part three. The needle, and the tube. >> c part && p .9
+{CE|C E} marking. {ISO|I so} norm fourteen thousand, eight hundred and twenty. And you use it only once. >> c mar && c@"fourteen" iso && c@"once" onc
+The tourniquet. Seven to ten centimeters above. Not too tight. Less than one minute. >> c tou && c@"Seven" sev && c@"tight" tig && c@"minute" min
+Fill the tube to the line. Mix it gently. And write the name, immediately. >> c fil && c@"Mix" mix && c@"name" nam && p .5
+@draw burst
+Part four. The cell that bursts. >> c part && p .9
+A red cell is a bag, full of potassium and enzymes. >> c bag && c@"potassium" pot && c@"enzymes" enz
+It breaks. This is hemolysis. And all of it goes into the blood. >> c bre && c@"hemolysis" hem && c@"goes" goe
+So, potassium, {LDH|L D H}, and transaminases are falsely high. Not sodium. Not chloride. Not glucose. >> c sop && c@"falsely" fls && c@"sodium" sod && c@"chloride" chl && c@"glucose" glu && p .3
+Who broke it? A syringe. A very small vein. A tourniquet too close, or too tight. >> c who && c@"syringe" syr && c@"small" sma && c@"close" clo
+The vacuum tube protects the cells. >> c vac && p .5
+@draw quiz1
+Stop, and think. The sample is hemolyzed. What is falsely high? Potassium, or sodium? >> c q && c@"Potassium" a && c@"sodium" b && p 2.6
+Potassium. It was inside the cell. >> c ans && p .7
+@draw travel
+Part five. The trip of the tube. >> c part && p .9
+Standing up. Never lying down. >> c sta
+Less than two hours. If you wait, the cells eat the glucose, and potassium leaks out. >> c les && c@"eat" eat && c@"leaks" lea
+You must wait? The fridge. Four to eight degrees. >> c mus && c@"fridge" fri
+And in the dark, for bilirubin. Light destroys it! >> c dar && c@"bilirubin" bil && c@"destroys" des && p .5
+@draw rule
+A mistake? Write it down, and correct it. It is not a choice. It is the law, and {ISO|I so} fifteen thousand, one hundred and eighty-nine. >> c mis && c@"law" law && c@"fifteen" iso && p .6
+@draw exam
+True, or false? >> c part && p .9
+Hemolysis makes the sodium go up. >> c q1 && p 2.4
+False. Potassium, and enzymes. >> c a1 && p .7
+Keep the bilirubin tube away from light. >> c q2 && p 2.4
+True. Asked four times. >> c a2 && p .9
+The tube can wait for twenty-four hours. >> c q3 && p 2.4
+False. Two hours. >> c a3 && p .7
+Sport before the test. Creatine kinase goes up. >> c q4 && p 2.4
+True. >> c a4 && p .9
+The tourniquet goes very close to the needle. >> c q5 && p 2.4
+False. Seven to ten centimeters above. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Sixty-eight percent of the errors. >> c k1
+Two. Hour, position, sport, food, pregnancy. >> c k2
+Three. {CE|C E} marking, and single use. >> c k3
+Four. Hemolysis. Potassium and enzymes. >> c k4
+Five. Standing, two hours, cold, and dark. >> c k5 && p .5
+@draw end
+A new sample. No syringe, no waiting. >> c new1
+Potassium, four. Her heart was never in danger. >> c fou && c@"heart" hea && p 4.5

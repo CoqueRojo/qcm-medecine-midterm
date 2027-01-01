@@ -1,0 +1,67 @@
+!title: Steroid hormones
+!sub: Clinical Biochemistry 5
+!true: (1, 4)
+@draw hook
+A baby girl is born. But the doctor is not sure. Girl, or boy? >> c gir && c@"sure" sur && p .2
+And she is very dry, and weak. >> c dry && p .2
+One enzyme is missing. Only one! >> c enz && p .3
+Steroid hormones. >> c title && p .3
+Clinical biochemistry, chapter five. >> c chap && p 1.6
+@draw start
+Part one. One mother. Cholesterol. >> c part && c@"Cholesterol" cho && p .9
+Desmolase cuts it, and makes pregnenolone. {ACTH|A C T H} gives the order. >> c des && c@"pregnenolone" prg && c@"A" act
+Then, three families. Cortisol. Aldosterone. And the sex hormones. >> c the && c@"Cortisol" cor && c@"Aldosterone" ald && c@"sex" sex
+Cholesterol and pregnenolone are not hormones. They are only the start. >> c not1 && p .5
+@draw cake
+Part two. The adrenal is a cake, with three layers. >> c part && p .9
+Outside, glomerular. Aldosterone, the salt. >> c out && c@"salt" sal
+In the middle, fascicular. Cortisol, the sugar. >> c mid && c@"sugar" sug
+Inside, reticular. Androgens, the sex. >> c ins && c@"sex" sex
+And the medulla? No steroids there! Adrenaline. >> c med && c@"No" no1 && p .5
+@draw cort
+Cortisol. In the liver, it becomes cortisone. >> c cor && c@"cortisone" csn
+And in a pregnant woman, it prepares two organs of the baby. The liver, and the lungs. >> c prg && c@"liver" liv && c@"lungs" lun && p .5
+@draw block
+Part three. One enzyme is missing. >> c part && p .9
+Think of a road, with one bridge. {21|Twenty one} hydroxylase. >> c thi && c@"bridge" bri && c@"hydroxylase" hyd
+The bridge is broken. No cortisol. No aldosterone. >> c bro && c@"cortisol" cor && c@"aldosterone" ald
+So the pituitary shouts. {ACTH|A C T H} goes up! >> c sho && c@"A" act
+The cars wait before the bridge. {17|Seventeen} hydroxyprogesterone goes up. This is your test. >> c car && c@"hydroxyprogesterone" ohp && c@"test" tes
+And they take the only open road. Androgens! >> c and && c@"Androgens" adr && p .5
+@draw quiz1
+Stop, and think. This enzyme is missing. What goes up? Cortisol, or {ACTH|A C T H}? >> c q && c@"Cortisol" a && c@"A" b && p 2.6
+{ACTH|A C T H}. And the androgens. >> c ans && p .7
+@draw estro
+Part four. Three estrogens. >> c part && p .9
+Estradiol, {E2|E two}. The woman with periods. It comes from the ovary. >> c two && c@"periods" per && c@"ovary" ova
+Estrone, {E1|E one}. After the menopause. It comes from fat. >> c one && c@"menopause" mnp && c@"fat" fat
+Estriol, {E3|E three}. Only in pregnancy. >> c thr && c@"pregnancy" prg
+And all of them are made from androgens. >> c all && c@"androgens" adr && p .5
+@draw cycle
+Part five. The month. >> c part && p .9
+First half. Estrogens go up. >> c fir && c@"Estrogens" est
+Then, a big wave of {LH|L H}. The egg is out! >> c wav && c@"egg" egg
+Second half. Progesterone goes up. >> c sec && c@"Progesterone" pro
+And if she is pregnant? For three months, the ovary works. Only then, the placenta. >> c and && c@"three" mon && c@"placenta" pla && p .5
+@draw exam
+True, or false? >> c part && p .9
+Steroids come from cholesterol. >> c q1 && p 2.4
+True. Not from triglycerides. >> c a1 && p .9
+The medulla makes steroids. >> c q2 && p 2.4
+False. Only the cortex. >> c a2 && p .7
+No {21|twenty one} hydroxylase. Cortisol is high. >> c q3 && p 2.4
+False. It is low. {ACTH|A C T H} is high. >> c a3 && p .7
+Estrogens are made from androgens. >> c q4 && p 2.4
+True. Asked many times. >> c a4 && p .9
+In the first three months, the placenta makes the estrogens. >> c q5 && p 2.4
+False. The ovary. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Cholesterol, then pregnenolone. >> c k1
+Two. Salt, sugar, sex. >> c k2
+Three. Broken bridge. {ACTH|A C T H} and androgens go up. >> c k3
+Four. {E2|E two}, periods. {E1|E one}, menopause. {E3|E three}, pregnancy. >> c k4
+Five. First estrogens, then progesterone. >> c k5 && p .5
+@draw end
+They give her cortisol and aldosterone. >> c giv
+The pituitary stops shouting. And the little girl grows up well. >> c pit && c@"grows" gro && p 4.5
