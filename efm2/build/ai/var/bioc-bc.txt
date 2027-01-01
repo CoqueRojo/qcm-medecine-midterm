@@ -76,6 +76,16 @@ E: A haemolysed tube gives a false potassium, a new sample and a delay in care.
 H: The red cells are broken for good. What came out of them, and can the tube be saved?
 V: bk02
 
+Q: If the analysis of a blood sample is delayed, it is recommended to:
++ Store the tube between 4 and 8 °C | Cold slows down the blood cells.
++ Note the time of sampling | The delay must be known.
+- Keep the tube in a horizontal position | Upright, always.
+- Leave the tube at room temperature | The glucose falls, potassium rises.
+E: Slides 54 and 55: refrigerator between 4 and 8 °C, and the time of the sample traced.
+S: 54, 55
+H: What slows down a living cell, and what must the laboratory know?
+V: mb01
+
 # CH C2
 Q: A low free T4 with a high TSH points towards:
 + Hypothyroidism of peripheral origin | The gland is sick, the pituitary pushes.
@@ -157,6 +167,36 @@ Q: T4 compared to T3:
 E: The gland gives mostly T4; the tissues turn it into T3, 10 times more active.
 H: One is the big stock, the other is the strong form. Which one leaves the gland in quantity?
 V: bc19
+
+Q: A pituitary adenoma that secretes TSH is responsible for:
++ Goiter | TSH makes the gland grow.
++ Hyperthyroidism | TSH makes the gland secrete.
+- Hashimoto's thyroiditis | Autoimmune, no TSH excess of pituitary origin.
+- Congenital cretinism | Lack of hormones in the fetus.
+E: Slide 29: TSH stimulates the thyroid without stopping, so more volume and more hormones.
+S: 29, 33
+H: TSH pushes two things at the same time: the secretion and the size.
+V: mb05
+
+Q: The presence of anti-peroxidase antibodies in the body is in favor of:
++ Hashimoto's thyroiditis | With anti-thyroglobulin antibodies.
+- Graves' disease | Anti-TSH receptor antibodies.
+- Goiter due to iodine deficiency | No antibodies there.
+- Toxic adenoma | A nodule, no antibodies.
+E: Slide 34: antibodies against the constituents of the thyroid cell = Hashimoto.
+S: 34
+H: These antibodies attack the cell, they do not stimulate it. Does the patient go to hyper or to hypo?
+V: mb05
+
+Q: Regarding thyroid peroxidase (TPO):
++ It binds iodine to the tyrosines of thyroglobulin | At the apical pole.
++ It couples MIT and DIT | This gives T3 and T4.
+- It converts T4 into T3 in the peripheral cells | The deiodinase.
+- It releases T3 and T4 from thyroglobulin | The lysosomal enzymes.
+E: Slides 9 and 10: iodination, then coupling. The deiodinase works in the tissues, the lysosome at the exit.
+S: 9, 10
+H: It works in the thyroid and it builds the hormone.
+V: mb03
 
 # CH C3
 Q: The following molecules are precursors of catecholamines:
@@ -257,6 +297,26 @@ Q: Among the metabolic actions of catecholamines:
 E: Fuel out, insulin off, heat on: glycogenolysis, lipolysis, thermogenesis, hyperkalemia.
 H: Fight or flight: does the body store its fuel or spend it?
 V: bk11
+
+Q: Pheochromocytoma:
++ Mainly affects adults between 20 and 50 years | The other tumour is the one of the child.
++ Is responsible for arterial hypertension | 70% permanent.
+- Is characterized by an absence of PNMT | This is the neuroblastoma.
+- Is diagnosed by measuring dopamine in urine | This is the neuroblastoma.
+E: Slides 17 and 18: adult, hypertension, metanephrines in the plasma. No PNMT, dopamine and VMA = neuroblastoma.
+S: 17, 18
+H: Put each sentence under one of the two tumours: adult or child?
+V: mb09
+
+Q: Catecholamine secretion can be stimulated by:
++ Muscular exercise | Intercentral stimulus.
++ A decrease in body temperature | Hypothermia, central stimulus.
+- An increase in blood pressure | It is the drop that stimulates.
+- An increase in blood glucose | It is the drop that stimulates.
+E: Slide 6: pressure, sugar, oxygen and temperature stimulate when they go DOWN. Stress, pain and exercise too.
+S: 6
+H: Three of the four talk about something that goes up or down. In which direction is the body in danger?
+V: mb10
 
 # CH C4
 Q: The insulin molecule includes:
@@ -385,6 +445,26 @@ E: Autocrine effect: insulin, its own receptor, its own gene, reserves refilled.
 H: The cell has just emptied its granules and talks to itself. What does it need now?
 V: bk18
 
+Q: In pancreatic beta cells, the entry of glucose is responsible for the following actions:
++ An increase in ATP production | First step.
++ Calcium entry into the cell | Voltage-gated channels.
+- An increase in potassium release | The release is inhibited.
+- Inhibition of insulin gene transcription | It is activated.
+E: Slides 8 and 9: ATP goes up, potassium no longer goes out, the membrane depolarizes, calcium goes in.
+S: 8, 9
+H: Recite the chain: ATP, potassium, depolarization, calcium.
+V: mb11
+
+Q: In the adipocyte, insulin inhibits:
++ Lipolysis | Insulin stores the fat.
+- Entry of glucose | Activated.
+- Biosynthesis of triglycerides | Activated.
+- Entry of fatty acids | Activated.
+E: Slide 11: everything that fills the fat cell is activated, only lipolysis is inhibited.
+S: 11
+H: Three of them fill the fat cell, one empties it.
+V: mb12
+
 # CH C5a
 Q: Aldosterone is secreted by:
 + Glomerular zone | The outer layer.
@@ -449,6 +529,16 @@ E: Steroids come from cholesterol: glucocorticoids, mineralocorticoids, androgen
 H: Look for the steroid families. The others are built from an amino acid.
 V: bk13
 
+Q: 21-hydroxylase deficiency is responsible for a decrease in:
++ Cortisol | After the block.
++ Aldosterone | After the block.
+- ACTH | It rises: no more feedback.
+- Androstenedione | It rises with the other androgens.
+E: Slides 27, 28 and 64: what comes after the enzyme goes down, what comes before and ACTH go up.
+S: 27, 28, 64
+H: Which hormones are made after the blocked step?
+V: mb08
+
 # CH C5b
 Q: Most abundant estrogen after menopause:
 + Estrone (E1) | Made by the fat cells.
@@ -512,6 +602,26 @@ Q: During the first trimester of pregnancy:
 E: At first the ovary works, pushed by hCG. The placenta takes over later.
 H: The placenta is still small. Who does its job?
 V: bc39
+
+Q: During the first trimester of pregnancy, estrogens and progesterone are mainly produced by:
++ The ovary | The corpus luteum, stimulated by hCG.
+- The placenta | 2nd and 3rd trimesters.
+- The fetal adrenal gland | It gives DHEA later.
+- The adipose tissue | After menopause.
+E: Slide 42: hCG keeps the corpus luteum working, then the feto-placental unit takes over.
+S: 42
+H: At the very beginning the placenta is not ready. What does hCG keep alive?
+V: mb07
+
+Q: After menopause, estrogen biosynthesis:
++ Takes place in adipose tissue | It takes over from the ovaries.
++ Mainly produces estrone | 99%.
+- Mainly produces estradiol | Before menopause.
+- Is lower in overweight women | It is higher.
+E: Slide 38: the fat cells take over, the estrogen is estrone, and overweight women make more.
+S: 38
+H: The ovary stops. Which tissue takes over, and with which estrogen?
+V: mb07
 
 # CH C7
 Q: Hepatocellular insufficiency is characterized by:
@@ -604,6 +714,26 @@ E: Bile acids, bilirubin, cholesterol, phospholipids, water and electrolytes (bi
 H: One gives its color to bile, another is a fat.
 V: bk27
 
+Q: AST increases on its own in the following conditions:
++ Myocardial infarction | AST is in the heart.
++ Skeletal muscle injury | AST is in the muscle.
+- Acute viral hepatitis | Both transaminases.
+- Hepatic cholestasis | Both, moderately.
+E: Slide 22: AST alone = outside the liver (heart, muscle). With ALT = liver.
+S: 22
+H: ALT comes from the liver. Where else is AST found?
+V: mb13
+
+Q: Circumstances that can cause an elevation of serum alkaline phosphatase (ALP) include:
++ Healing of a fracture | The bone makes ALP.
++ Malignant tumors | Made by the tumor or the tissues around.
+- Prolonged fasting | No.
+- Mild physical exercise | Not in the lecture.
+E: Slide 32: cholestasis first, but also bone and some cancers.
+S: 32
+H: This enzyme does not come from the liver alone. Which other tissue is being built?
+V: mb14
+
 # CH C8
 Q: Regarding creatinine:
 + It is produced by the muscles | So it follows the muscle mass.
@@ -694,6 +824,26 @@ Q: Bone osteodystrophy in renal pathology:
 E: Chronic renal failure: no active vitamin D, calcium low, phosphate high, PTH high, sick bone.
 H: Start from the vitamin that the kidney activates, then follow calcium and its gland.
 V: bk29
+
+Q: Cystatin C:
++ Is less influenced by muscle mass than creatinine | Made by all the cells.
++ Is an early marker of acute renal failure | Before creatinine.
+- Requires a purine-free diet before sampling | This is uric acid.
+- Is measured first because of its low cost | Higher cost, second intention.
+E: Slide 7: more accurate than creatinine and early, but expensive. Fasting is not essential.
+S: 7
+H: Better than creatinine, but there is a reason why it is not asked every day.
+V: mb16
+
+Q: Complications of chronic kidney disease include:
++ Secondary hyperparathyroidism | Calcium is low.
++ Metabolic acidosis | Loss of bicarbonate.
+- Decreased serum phosphorus | Phosphate rises.
+- Hypercalcemia | Calcium falls.
+E: Slides 10 and 11: no active vitamin D, calcium falls, phosphate and PTH rise; bicarbonate is lost.
+S: 10, 11
+H: The kidney no longer activates vitamin D. What happens to calcium, then to PTH?
+V: mb17
 
 # CH C10
 Q: The following markers of myocardial infarction are no longer used in routine practice:
@@ -831,6 +981,26 @@ E: Stretched heart cells release BNP and NT-proBNP: heart failure, not infarctio
 H: Pressure gauge or fire alarm: which one is this marker?
 V: bc76
 
+Q: Regarding the troponin assay:
++ The hypersensitive test is positive two hours after the pain | Four hours for the classic one.
++ The same patient must be monitored in the same laboratory | Assays not standardized.
+- The assay of troponin C is specific to cardiac muscle | One isoform for all muscles.
+- The blood concentration returns to normal within 24 hours | Several days.
+E: Slides 6 to 8: T and I are cardiac, C is not; positive at 2 hours, high for days.
+S: 6, 7, 8
+H: Three letters, T, I and C: one of them is useless in cardiology.
+V: mb18
+
+Q: B-type natriuretic peptide (BNP) and NT-proBNP:
++ Are produced from the same precursor | ProBNP is cut in two.
++ Increase in renal insufficiency | Also cirrhosis, lung diseases.
+- Are mainly secreted by the kidney | By the cardiomyocytes.
+- Are the markers of acute coronary syndrome | This is troponin.
+E: Slide 9: proBNP gives both; the heart makes them in case of overload, and other organs can raise them.
+S: 9
+H: Look at the name of the second one: what was it before the cut?
+V: mb19
+
 # CH C11
 Q: The hormones regulating the phospho-calcic balance are:
 + Parathyroid hormone | It raises calcium.
@@ -912,6 +1082,16 @@ Q: Among phosphorus roles:
 E: Phosphorus: ATP, buffer, phospholipids, nucleic acids. Calcium: clotting, nerves and muscles.
 H: Two of these roles belong to the other mineral of bone.
 V: bc81
+
+Q: Blood sampling for serum calcium:
++ Requires a fasting patient | In the morning.
++ Requires a short tourniquet time | Stasis raises the proteins, so the calcium.
+- Requires an EDTA tube | EDTA captures calcium.
+- Is performed in the evening | In the morning.
+E: Slide 20: morning, fasting, tourniquet neither tight nor long, no EDTA, citrate or oxalate.
+S: 20
+H: Some anticoagulants work by catching calcium. What would they do to the result?
+V: mb22
 
 # CH C13
 Q: Regarding the ionic composition of plasma:
@@ -1021,3 +1201,23 @@ Q: Concerning exchanges between the cell and the extracellular sector:
 E: The Na+/K+ pump: sodium out, potassium in. Water follows osmosis.
 H: Which ion is abundant inside the cell? Something must work to keep it there.
 V: bk40
+
+Q: Atrial natriuretic factor:
++ Increases the excretion of water and sodium | Diuretic and natriuretic.
++ Has a vasodilator action | It lowers the blood pressure.
+- Is secreted by the adrenal cortex | By the atrium of the heart.
+- Has the same renal action as aldosterone | The contrary.
+E: Slide 17: the heart is too full, so it makes the kidney lose water and sodium.
+S: 17
+H: The name gives the organ and the action: atrial, natri-uretic.
+V: mb25
+
+Q: Hypernatremia can result from:
++ A deficit in water intake | Less water for the same sodium.
++ Loss of water due to diarrhea | Water leaves, sodium is concentrated.
+- Hypersecretion of antidiuretic hormone | Too much water: hyponatremia.
+- High intake of pure water | Hyponatremia.
+E: Slide 21: less water = sodium goes up, more water = sodium goes down.
+S: 21
+H: Sodium is read per litre. Which options take water away?
+V: mb24

@@ -16,7 +16,8 @@
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
       (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
       (bioc: the two latest papers of the prof only, Final 2025-26 and Midterm 2026-27: 18 with one, 52 with two, none with three.
-       The older ones had some with three: they stay in the chapters and in the passes, not in the finals)
+       The older ones had some with three: they stay in the chapters and in the passes, not in the finals.
+       The mock of 1 Jan 2027, 20/20 on Evalbox, counts twice and says the same: 6 with one, 19 with two, none with three)
       (anat3: the mock of Dec 2026, this year's profs, counts more than the old papers: 9 questions of neuro out of 10 with 2)
       (vf: the mock of Dec 2026 counts twice. It had no question with three right options, and nothing on the brain, the heart and the
        lungs: these three chapters stay, with a little less, and endocrine, asked 9 times out of 19, has more)
@@ -53,7 +54,7 @@
       { id: 'end', t: 'Endocrine', by: 'Pr I. Hristov', subs: ['end'], n: 12, r: [15, 55, 30], cas: 4, one: [['E1a', 'E1b']], ch: { E1a: .5, E1b: .5, E2: 2.4, E3: 2.2, E4a: 1.1, E4b: 1.1, E5: 1, E6a: 1.2, E6b: 1, E7: 1 } },
       { id: 'dig', t: 'Digestive', by: 'Pr Bahlaoui · Pr Khannoussi · Pr Taymi', subs: ['dig'], n: 13, r: [33, 57, 10], cas: 2, ch: { G1: 1, G2: 1.2, G3: 1.1, G4: 1.1, G5: 1.2, G6a: 1, G6b: 1, G7: 1, G8: 1, G9: 1.2, G10: 1.1, G11: 1.1 } }],
     bioc: [
-      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [26, 74, 0], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
+      { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [25, 75, 0], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
       { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [100, 0, 0], cas: 0, ch: { H0: 2.6, H1: 4.2, H2: 4.2, H3: 4.2, H4: 4.2, H5: 4.2, H6: 4.2, H7: 4.2 } },
       { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 2.9, A1: 3.7, A2: 3.4, A3: 3.5, A4: 4.5 } }],
