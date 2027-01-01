@@ -11,7 +11,7 @@ const CASES = [
   ['a3005', 'anat3', 'Slide 14', 'sl/q0.jpg', 'a lecture that is not on the site: its slide alone'],
   ['a3241', 'anat3', 'Slide 22', 'sl/q145.jpg', 'a slide of another lecture'],
   ['pc31', 'phy2', 'Slide 11', '/11.webp', 'note corrected (it said 81)'],
-  ['pr22', 'phy2', 'Slide 11', '/11.webp', 'Renal 3, from a chapter of Renal 5'],
+  ['pr22', 'phy2', 'Slide 14 11', '/14.webp', 'Renal 5, then Renal 3'],
   ['aibiocC1-04', 'bioc', 'Slide 31 32 35', '/31.webp', 'three slides, one button'],
   ['td3-2-01', 'bioc', 'TD slide 8 10 Slide 59 60', 'slides/td/3-8.webp', 'TD correction, then the lecture'],
   ['vg000', 'vf', 'Slide 7', '/7.webp', 'practice question'],

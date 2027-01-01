@@ -67,6 +67,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2027-01-01', '#/s3/phy2/ren', 'Physiology 2, glucose in the kidney: the question asked three times by the professor now explains each option and opens the right slide (SGLT)'],
     ['2027-01-01', '#/mock/bioc', 'Mock exam of Clinical Biochemistry: the 25 questions sent on Evalbox, with a correction that gave 20 out of 20. These questions and 20 new ones written like them are in the final exams, and the Exam guide and the traps of Clinical Biochemistry now count this mock', 'Mock exams: Clinical Biochemistry, 25 questions, 20/20'],
     ['2026-12-31', '#/final/anat3', 'Anatomy 3: the external carotid artery is not on the final. It is out of the final exams, the morning sheet, the Exam guide and the calendar. The final exams still have 50 questions, 8 of them maxillofacial and 7 on the eye. The chapter and its questions stay on the site', 'Anatomy 3: the external carotid is not on the final'],
     ['2026-12-31', '#/mock/sem1', 'Mock exam of Semiology 1: the 28 questions sent on Evalbox, with a correction that gave 20 out of 20. These questions and 17 new ones written like them are in the final exams, and the Exam guide and the traps of Semiology 1 now count this mock', 'Mock exams: Semiology 1, 28 questions, 20/20'],
