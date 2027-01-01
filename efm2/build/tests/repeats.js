@@ -33,7 +33,7 @@ ok(!M.bioc.q.some(x => x.id === 'bp06') && q.n === 3 && q.src.includes('Biochem 
     await p.click('[data-go="practice"]'); await p.waitForTimeout(500);
     const show = async id => { await p.evaluate(id => { const s = JSON.parse(localStorage.getItem('efm2-sess')); Object.assign(s, { ids: [id], i: 0, perm: {}, sel: {}, chk: {} }); localStorage.setItem('efm2-sess', JSON.stringify(s)); }, id); await p.reload(); await p.waitForSelector('.opt'); };
     await show('bp03');
-    ok(/comes back in 8 papers/i.test(await p.textContent('.qmeta')) && !await p.$('.agn'), `${tag} before the answer: the tag, not the other versions`);
+    ok((await p.textContent('.rpt.r3 b')) === '×8' && await p.$('.qcard.hotq') && !await p.$('.agn'), `${tag} before the answer: ×8 in gold, not the other versions`);
     await p.click('.opt >> nth=0'); await p.click('[data-check]'); await p.waitForSelector('.agn');
     ok(!await p.isVisible('.agn li'), `${tag} the list is closed at first`);
     await p.click('.agn summary'); const l = await p.$$eval('.agn li', l => l.map(x => x.innerText));
@@ -42,6 +42,10 @@ ok(!M.bioc.q.some(x => x.id === 'bp06') && q.n === 3 && q.src.includes('Biochem 
     await p.locator('.agn').scrollIntoViewIfNeeded(); await p.screenshot({ path: `${OUT}/repeats-${tag}.png`, fullPage: true });
     await show('bc09'); await p.click('.opt >> nth=0'); await p.click('[data-check]'); ok(await p.$$eval('.agn li', l => l.length) === 7, `${tag} the same list from another version`);
     await show('bc03'); await p.click('.opt >> nth=0'); await p.click('[data-check]'); ok(!await p.$('.agn'), `${tag} no list for a question asked once`);
+    ok(!await p.$('.rpt,.hotq'), `${tag} no ×N on it`);
+    await p.goto(URL + '#/s3/bioc/bc/exam'); await p.waitForSelector('[data-hot]'); await p.screenshot({ path: `${OUT}/repeats-start-${tag}.png` }); await p.click('[data-hot]'); await p.waitForSelector('.opt');
+    const ns = await p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess')).ids), top = ns.slice(0, 20).map(id => F.again(M.bioc.q.find(q => q.id === id)));
+    ok(ns.length > 100 && top.every((f, i) => f && f[1] > 5 && top.indexOf(f) === i) && await p.$('.rpt.r3'), `${tag} the button: the most asked first, each one once (${ns.length})`);
     ok(!errs.length, `${tag} no page error ${errs.join(' | ')}`);
     await ctx.close();
   }
