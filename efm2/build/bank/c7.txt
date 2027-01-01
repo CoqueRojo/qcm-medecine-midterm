@@ -1,0 +1,197 @@
+CH: C7
+#7:8
+Q: Alanine aminotransferase (ALT):
++B Is more specific to the liver than AST
+-C Has two locations: cytoplasmic and mitochondrial
++D Its blood concentration shows the degree of lysis of the liver cells
+-E Its blood concentration can be falsely lowered by haemolysis
+E: ALT is only in the cytoplasm and mostly in the liver; AST is in the cytoplasm AND the mitochondria. Haemolysis raises the transaminases, it does not lower them.
+H: Which of the two enzymes is also in the mitochondria?
+T: ALT | bn30 bc56
+#7:20
+Q: Alanine aminotransferase (ALT):
++A Is more specific to the liver than AST
+-B Has two locations: cytoplasmic and mitochondrial
++C Its blood concentration shows the lysis of the liver cells
++E Is the most frequently used indicator of liver damage
+E: The double location is AST. ALT is the most used and the most specific for the liver.
+H: L of ALT, like liver. And the mitochondria?
+T: ALT
+#7:24
+Q: ALT:
++A Is an enzyme specific to the liver
+-B Rises a lot when the heart is damaged
++C Its concentration shows the degree of lysis of the hepatocytes
++E Is read together with AST
+E: The heart holds mostly AST. ALT with the AST/ALT ratio tells acute hepatitis from cirrhosis or muscle damage.
+H: Which transaminase is rich in the heart?
+T: ALT
+#7:9 7:15
+Q: Cholestasis syndrome is characterised by an increase in the serum of:
+-B Free (unconjugated) bilirubin
++C Cholesterol
++D Triglycerides
++E Alkaline phosphatase
+E: The bile does not flow: what it carries goes back to the blood, that is CONJUGATED bilirubin, cholesterol, ALP and GGT. Free bilirubin rises in haemolysis.
+H: The bilirubin that is stuck has already been through the liver. Is it free or conjugated?
+T: bc55
+#7:10
+Q: Cholestasis syndrome is characterised by an increase in the serum of:
++A Alkaline phosphatase (ALP)
++B Gamma-glutamyl transferase (GGT)
++C Conjugated bilirubin
+-E Fat-soluble vitamins (A, D, E, K)
+E: Without bile in the intestine, fats and the vitamins A, D, E, K are badly absorbed: they DECREASE.
+H: Bile helps to absorb fat. What happens to the vitamins that travel with fat?
+T: bc55
+#7:11
+Q: Among the functions of the liver, the action on:
++A Energy metabolism
++B Vitamin metabolism
++C The metabolism of iron and trace elements
+-D Acid-base balance
+E: The liver stores and transforms sugars, fats, vitamins and iron. Acid-base balance is the job of the kidney and the lung.
+H: One of them belongs to the nephron.
+T: Functions of the liver | bc57 bp31 bn29
+#7:23
+Q: The main functions of the liver:
++A Intermediary metabolism
++B Purification and detoxification
++D Synthesis of the clotting factors
+-E Storage of fats
+E: Fat is stored in the ADIPOSE tissue; a liver full of fat is ill (steatosis).
+H: Where does the body keep its fat?
+T: Functions of the liver
+#7:26
+Q: Among the functions of the liver:
+-A Keeping a high concentration of bilirubin in the blood
++B Synthesis of albumin
++D Part in blood clotting
++E Elimination of alcohol
+E: The liver REMOVES bilirubin from the blood, conjugates it and sends it into the bile. It makes albumin and the clotting factors.
+H: A patient with much bilirubin in the blood is yellow. Is the liver working well?
+T: Functions of the liver
+#7:12
+Q: The enzymes that show necrosis of the liver cells are:
++A AST
++B ALT
++C Lactate dehydrogenase (LDH)
+-D Alkaline phosphatase (ALP)
+E: AST, ALT and LDH are inside the cell and come out when it dies. ALP (and GGT) shows that the bile is blocked.
+H: Cell that dies, or bile that is blocked?
+T: bp34
+#7:13
+Q: Bile is made of:
+-A An acid pH
++B Bilirubin and bile salts
++C Cholesterol and phospholipids
++E Water and electrolytes
+E: Bile is alkaline (bicarbonates): it neutralises the acid that comes from the stomach.
+H: What must bile do to the acid of the stomach?
+T: Composition of bile | bk27 bp29
+#7:16
+Q: The disturbances seen in liver cell failure are:
++A Low albumin in the blood
+-B Low ammonium in the blood
++C A decrease of the clotting factors
+-D A normal metabolism of drugs
+E: The liver no longer makes albumin and clotting factors, no longer turns ammonium into urea (it RISES) and no longer clears the drugs.
+H: The factory is closed. What is missing, and what piles up?
+T: Liver failure
+#7:17
+C: A 55-year-old man vomits blood, is tired and confused. He drinks alcohol every day; pain in the right upper abdomen, jaundice, moderate ascites. Albumin 20 g/L (34-54), total bilirubin 150 mg/L (2-13), AST 211 U/L (8-30), ALT 54 U/L (8-35), ALP 262 (25-80), GGT 474 (15-55), factor V decreased.
+Q: Which diagnosis do you think of first?
+-A Jaundice caused by an obstruction
++B Cirrhosis of the liver
+-C Acute viral hepatitis
+-D Chronic viral hepatitis
+E: Alcohol, AST much higher than ALT, very high GGT, low albumin and factor V: the liver no longer makes its proteins. Ascites and blood vomiting = portal hypertension.
+H: Look at albumin and factor V, then at AST against ALT.
+N: The paper also showed a protein electrophoresis, a chapter that is not on the final.
+T: Cases: liver
+#7:18
+C: A 52-year-old man has pain in the right upper abdomen, is very tired and has digestive trouble, without fever. Glycaemia 0.9 g/L, urea 0.4 g/L, total bilirubin 40 mg/L, AST 250 IU/L, ALT 420 IU/L.
+Q: Which diagnoses can you think of in this patient?
+-A Jaundice caused by an obstruction
++B Cirrhosis of the liver
++C Acute viral hepatitis
++E Liver cancer
+E: The transaminases say that the liver cells are destroyed: acute hepatitis first (ALT higher than AST), but cirrhosis and cancer destroy cells too. An obstruction raises ALP and GGT, not mainly the transaminases.
+H: Cells destroyed, or bile blocked? Read AST and ALT.
+T: Cases: liver
+#7:21
+Q: Alkaline phosphatase (ALP):
+-B Its rise is characteristic of cytolysis syndrome
++C Can rise in bone damage
++D Can rise in some metastases
++E Its blood concentration varies with age and sex
+E: ALP is the enzyme of CHOLESTASIS. It also comes from the bone: growth, fracture, metastases. Cytolysis = transaminases.
+H: This enzyme lives in the bile ducts and in the bone.
+N: No official key. The marked copy forgot the bone and the metastases.
+K: sl
+T: Alkaline phosphatase | bp32 bc60
+#7:22
+Q: Jaundice of the newborn is frequently:
+-A Of the conjugated type
++B Physiological
++D Benign
+-E Due to an obstruction of the bile ducts
+E: The liver of the baby is not ready to conjugate bilirubin: FREE bilirubin rises for a few days, then everything becomes normal.
+H: The liver is a few days old. Can it conjugate well?
+N: No official key. The marked copy ticks the obstruction, which is rare and serious: the answer here is the usual one.
+K: warn
+T: Jaundice
+#7:25
+Q: The liver panel (liver tests):
++A Is a sensitive screening, but not very specific to the liver
++B Is a non-invasive exploration of the liver
+-C Cannot tell damage of the liver cells from cholestasis
++E Needs several parameters read together
+E: Transaminases point to the cells, ALP and GGT to the bile: together they DO separate the two syndromes. One value alone is never enough.
+H: Transaminases on one side, ALP and GGT on the other: why measure both?
+T: The liver panel
+#7:27
+C: A 50-year-old woman: fasting glycaemia 2.4 g/L, urea 0.3 g/L, total bilirubin 40 mg/L (2-12), free bilirubin 10 mg/L (2-10), AST 22, ALT 32 IU/L (< 40), ALP 450 IU/L (70-200).
+Q: These results are in favour of:
++A Jaundice with conjugated bilirubin
+-B Jaundice with free bilirubin
+-C Mixed jaundice
+-D Haemolytic anaemia
+E: Conjugated = total - free = 40 - 10 = 30 mg/L: it is the conjugated part that is high, free bilirubin is normal. Haemolysis would raise the free one.
+H: Total minus free: which part is left?
+T: Jaundice
+#7:28
+C: A 50-year-old woman: fasting glycaemia 2.4 g/L, urea 0.3 g/L, total bilirubin 40 mg/L (2-12), free bilirubin 10 mg/L (2-10), AST 22, ALT 32 IU/L (< 40), ALP 450 IU/L (70-200).
+Q: This patient has a syndrome of:
+-A Cytolysis
+-B Liver cell failure
++C Cholestasis
+-D Portal hypertension
+E: Conjugated bilirubin and ALP are high, transaminases are normal: the bile does not flow, the cells are alive.
+H: Are the transaminases high? And ALP?
+T: Cases: liver
+#7:29
+C: A 50-year-old woman: fasting glycaemia 2.4 g/L, urea 0.3 g/L, total bilirubin 40 mg/L (2-12), free bilirubin 10 mg/L (2-10), AST 22, ALT 32 IU/L (< 40), ALP 450 IU/L (70-200).
+Q: The parameter to follow, which has a prognostic role, is:
+-A ALT
+-B AST
+-C LDH
++D Alkaline phosphatase (ALP)
+E: In cholestasis, ALP is the value that is abnormal: it falls when the bile flows again.
+H: Follow the value that is abnormal in this patient.
+N: No official key, and the file itself says "to check".
+K: warn
+T: Alkaline phosphatase
+#7:31
+C: A 50-year-old woman: fasting glycaemia 2.0 g/L, urea 0.3 g/L, total bilirubin 50 mg/L (2-12), free bilirubin 8 mg/L (2-10), AST 25, ALT 30 IU/L (< 40), ALP 300 IU/L (70-200).
+Q: These results are in favour of:
++A Jaundice with conjugated bilirubin
+-B A cytolysis syndrome
+-D Haemolytic anaemia
++E A cholestasis syndrome
+E: Conjugated bilirubin = 50 - 8 = 42 mg/L, and ALP is high: cholestasis. Normal transaminases: no cytolysis. Normal free bilirubin: no haemolysis.
+H: Do the subtraction first, then look at ALP and the transaminases.
+T: Cases: liver
+@merge bc57 7:5 7:7
+@merge bp34 7:6
+@merge mb13 7:14
