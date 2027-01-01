@@ -1,0 +1,307 @@
+CH: C13
+#12:5
+C: Mr M.S., 56 years, 70 kg, is tired, thirsty and passes a lot of urine. Haematocrit 0.55 (0.45-0.52), protein 95 g/L, glycaemia 3 g/L (16.7 mmol/L), Na 131, Cl 104, K 4.3 mmol/L, urea 0.5 g/L (8.3 mmol/L).
+Q: Which statements are right for this patient?
++A A calculated osmolarity of 293.6 mOsm/kg
+-B A calculated osmolarity of 314 mOsm/kg
+-C A low potassium
++D A corrected sodium of 134.2 mmol/L
+E: The high glucose pulls water and dilutes the sodium, so it is corrected first (about 134). Then 2 × 134.2 + 16.7 + 8.3 ≈ 293. Potassium 4.3 is normal (3.5-5.5).
+H: Sugar pulls water into the blood. Is the sodium really as low as it looks?
+N: No official key. The corrected sodium is not on the slides; with the formula of slide 27, (Na + K) × 2 + urea + glucose, you find about 296, still the nearest answer.
+K: warn
+T: Calculating the osmolarity
+#12:6
+C: Mr M.S., 56 years, 70 kg, is tired, thirsty and passes a lot of urine. Haematocrit 0.55 (0.45-0.52), protein 95 g/L, glycaemia 3 g/L (16.7 mmol/L), Na 131, Cl 104, K 4.3 mmol/L, urea 0.5 g/L (8.3 mmol/L).
+Q: What type of disorder does our patient have?
++A Extracellular dehydration
+-B Intracellular dehydration
+-C Extracellular hyperhydration
+-D Intracellular hyperhydration
+E: Haematocrit and protein are high: the plasma has lost water AND sodium. The sugar in the urine takes them away. The osmolarity is normal, so the cells do not lose water.
+H: Haematocrit and protein tell you about the blood; the osmolarity tells you about the cells.
+T: Extracellular dehydration
+#12:7
+C: Mr B., 70 years, 85 kg, arrives with a trouble of consciousness after 3 days of diarrhoea and vomiting. Na 145, K 5, Cl 103 mmol/L, protein 90 g/L, haematocrit 0.61 (0.45-0.52), glucose 2.52 g/L (14 mmol/L), urea 22 mmol/L.
+Q: Which statements are right?
+-A The calculated osmolarity is normal
++B The calculated plasma osmolarity is 326 mOsm/L
++C The calculated plasma osmolarity is increased
+-D The calculated plasma osmolarity is 400 mOsm/L
+E: 2 × 145 + 14 + 22 = 326 mOsm/L, above the normal 280-295 (slide 28).
+H: Double the sodium, then add the glucose and the urea, all in mmol/L.
+N: The official key does not add the potassium. With the formula of slide 27, (Na + K) × 2 + urea + glucose, you find 336: increased too.
+T: Calculating the osmolarity
+#12:10
+C: A 25-year-old man has a chronic glomerular disease. Na 138, K 4.2 mmol/L, glycaemia 6 mmol/L, urea 21.28 mmol/L, creatinine 600 µmol/L.
+Q: The calculated plasma osmolarity is:
++A Increased
+-B Decreased
+-C Normal
+-D 400 mOsm/L
+E: (138 + 4.2) × 2 + 6 + 21.3 ≈ 312 mOsm/L, above 295 (formula: slide 27). The urea that the kidney no longer eliminates makes the difference.
+H: The sodium is normal. Which other molecule has piled up?
+T: Calculating the osmolarity
+#12:38
+C: A 45-year-old woman: glycaemia 3.6 g/L, urea 0.60 g/L, Na 145, K 6, HCO3 10, Cl 100 mmol/L. (Molar mass: glucose 180, urea 60.)
+Q: The plasma osmolarity is:
+-A 312 mOsm/L
++B 332 mOsm/L
+-C 322 mOsm/L
+-D 302 mOsm/L
+E: Glucose 3.6 / 180 = 20 mmol/L, urea 0.60 / 60 = 10 mmol/L. (145 + 6) × 2 + 20 + 10 = 332 (formula: slide 27).
+H: First change the grams into mmol. Then (Na + K) × 2 + urea + glucose.
+T: Calculating the osmolarity
+#12:8
+C: Mr B., 70 years, 85 kg, arrives with a trouble of consciousness after 3 days of diarrhoea and vomiting: fast heart, skin fold. Na 145, K 5, Cl 103 mmol/L, protein 90 g/L, haematocrit 0.61 (0.45-0.52), urea 22 mmol/L.
+Q: Which statements are right?
++A Extracellular dehydration
+-B Global dehydration
+-C Intracellular hyperhydration
+-D Extracellular hyperhydration
+E: Diarrhoea and vomiting take water AND sodium from the plasma: haematocrit and protein rise, the skin keeps the fold. The sodium is still normal.
+H: A skin fold and a high haematocrit: which compartment is dry?
+T: Extracellular dehydration
+#12:9
+C: Mr B., 70 years, 85 kg, arrives with a trouble of consciousness after 3 days of diarrhoea and vomiting. Na 145, K 5, Cl 103 mmol/L, protein 90 g/L, haematocrit 0.61 (0.45-0.52), glucose 2.52 g/L, urea 22 mmol/L, creatinine 200 µmol/L.
+Q: In total, Mr B. has:
++A Hyperglycaemia
++B An extracellular dehydration caused by the diarrhoea and vomiting
++C A functional acute kidney failure, because the kidney receives too little blood
+-E Hypernatraemia
+E: Less blood, so less filtration: urea and creatinine rise although the kidney is healthy. Sodium 145 is the upper limit of NORMAL (135-145, slide 20).
+H: Compare 145 with the normal values.
+T: Extracellular dehydration
+#12:13
+C: A 32-year-old man without history has a sudden diarrhoea with fever after a journey. Na 140, K 2.8, Cl 110 mmol/L, haematocrit 0.55 (0.45-0.52), protein 81 g/L, creatinine 135 µmol/L, urea 0.96 g/L.
+Q: Which water and electrolyte disorder does he have?
+-A A global dehydration
++B An extracellular dehydration
+-C A dehydration of the cells only
+-D An extracellular dehydration with a hyperhydration of the cells
+E: High haematocrit and protein = extracellular dehydration, by the diarrhoea. Normal sodium = the cells are not touched.
+H: Look at the sodium: what does it say about the cells?
+T: Extracellular dehydration
+#12:14
+C: A 32-year-old man without history has a sudden diarrhoea with fever after a journey. Na 140, K 2.8, Cl 110, bicarbonates 16 mmol/L, pH 7.34.
+Q: The low potassium of this patient is:
+-A Due to a transfer of potassium from the plasma into the cells
+-B Due to a loss of potassium in the urine
++C Due to a loss of potassium by the digestive tract
++D Partly hidden by another disorder
+E: Diarrhoea throws potassium away (slide 23). The acidosis makes potassium leave the cells: without it, the value would be even lower.
+H: Where does he lose it? And what does an acidosis do to potassium?
+T: Low potassium
+#12:11
+Q: An intracellular dehydration is characterised by:
++A A high plasma osmolality
++B A loss of weight
++C A dry mouth
+-D A high haematocrit
+E: The plasma is too concentrated and pulls the water out of the cells: thirst, dry mouth, loss of weight. A high haematocrit is the sign of the EXTRAcellular dehydration.
+H: The haematocrit speaks of the plasma, not of the cells.
+T: Intracellular dehydration
+#12:33
+Q: Intracellular dehydration:
++A Feeling of thirst
+-C Haemoconcentration
++D Dry tongue
++E Neurological and psychiatric troubles
+E: The cells lose water: thirst, dry tongue, and a brain that suffers. Haemoconcentration and a low blood pressure belong to the EXTRAcellular one.
+H: Which cells suffer first when they lose their water?
+T: Intracellular dehydration
+#12:12
+Q: Which statements are right?
++A In an extracellular dehydration there is a haemoconcentration
++B In an intracellular dehydration there is a high sodium
++C An extracellular dehydration can lead to acute kidney failure
+-D All the hyperhydrations lead to a low sodium
+E: Less plasma: the blood is concentrated and the kidney receives less. High sodium pulls water out of the cells. If water AND sodium are kept together, the sodium stays normal: "all" is false.
+H: Be careful with "all". What if salt is kept with the water?
+T: Extracellular dehydration
+#12:15
+Q: Sodium:
+-A Is the main intracellular cation
++C Plays a role in the water balance
++D Has a blood concentration controlled by the kidney
++E Has a blood concentration that depends on the state of hydration
+E: Main EXTRAcellular cation, it holds the water outside the cells, and the kidney controls its exit (slide 20).
+H: Sodium outside, potassium inside.
+N: No official key. The marked copy ticks the first option, which is wrong (slide 20).
+K: sl
+T: Sodium | bc93 bp50 bn50 mb24
+#12:30
+Q: Regarding sodium:
+-A It is the most abundant cation inside the cells
++B The human body contains 100 g of it
++C Natraemia means the quantity of sodium in one litre of plasma
+-D The food brings it mainly in the form of bicarbonate
+E: "-aemia" = in the blood. Food brings it as sodium CHLORIDE (cooking salt). Inside the cells the first cation is potassium (slide 10).
+H: What is cooking salt made of?
+N: The 100 g are not on the slides of this year.
+T: Sodium
+#12:16
+Q: Potassium:
+-A Is the main extracellular cation
++B Plays a role in the excitability of the heart muscle
++D When it is too high, can threaten life
++E Can be too high after large burns
+E: Main INTRAcellular cation (slide 22). Burnt cells release it, and above 6.5 mmol/L the conduction of the heart is in danger (slide 24).
+H: A burnt cell opens. What comes out?
+N: No official key. The marked copy ticks the first option, which is wrong (slide 22).
+K: sl
+T: Potassium | bc88 bp49
+#12:21
+Q: Potassium:
++A Is the main intracellular cation
+-B Plays an osmotic role outside the cells
++C Plays a role in cell excitability
++D Can be high in kidney failure
+E: Osmotic pressure INSIDE the cells and cell excitability (slide 22). The kidney eliminates it, so it rises in kidney failure (slide 24).
+H: Inside or outside: where does potassium hold the water?
+N: The option left out is "life is at risk above 5.5 mmol/L": ticked on the copy, but slide 24 says 6.5 mmol/L (5.5 is only the upper limit of normal).
+T: Potassium
+#12:24
+Q: The role of potassium:
++A Acid-base balance
++B Neuromuscular excitability
+-D Breaking of the cells (lysis)
++E Contraction of the heart
+E: Potassium makes nerves, muscles and heart excitable, and it is exchanged with H+. Lysis of the cells is a CAUSE of high potassium, not its role.
+H: Role, or cause of a high value?
+T: Roles of potassium
+#12:37
+Q: The role of potassium:
++A Contraction of the heart
++B Acid-base balance
++D Neuromuscular excitability
+-E Bone mineralisation
+E: Bone mineralisation uses calcium and phosphate. Potassium works for nerve, muscle and heart (slide 22).
+H: Which two minerals make the bone?
+T: Roles of potassium
+#12:26
+Q: The role of potassium: choose the FALSE answer:
+-A Neuromuscular excitability
+-B Contraction of the heart
++C Calcium and phosphate balance
+-D Water and electrolyte balance
+E: The calcium and phosphate balance depends on PTH, calcitriol and calcitonin, not on potassium.
+H: Read "FALSE". Which one belongs to another lecture?
+T: Roles of potassium
+#12:18
+Q: The water of the body:
++A Represents about 60% of the body weight
+-B Represents 20% of the weight in the intracellular compartment
++D Represents 5% of the weight in the vessels
++E Any quick change of weight must suggest a retention or a loss of water
+E: Inside the cells 40-50%, outside 20%: 15% between the cells and 5% in the plasma (slide 8). A quick change of weight is water (slide 5).
+H: The biggest part of the water: inside or outside the cells?
+T: bc89
+#12:19
+Q: The composition of the intracellular environment:
+-A Is the same in every tissue
++B Is poor in Na+
++D K+ is the most abundant cation
++E Phosphates and proteins are the most abundant anions
+E: Poor in sodium and chloride, rich in potassium and phosphates (slide 10). It changes from one tissue to another: the red cell holds haemoglobin (slide 12).
+H: Does a red cell hold the same proteins as a muscle cell?
+T: bn48
+#12:20
+Q: The composition of the plasma:
++A Sodium (Na+) is the most abundant cation
++C Chloride (Cl-) is the most abundant anion
+-D Bicarbonate is the most abundant anion
++E Proteins are more abundant there than in the interstitial fluid
+E: Na+ and Cl- first, bicarbonate second among the anions (slide 10). The proteins do not cross the capillary wall, so they stay in the plasma (slide 15).
+H: The plasma is first of all salted water.
+T: Ions of the plasma
+#12:22
+Q: Causes of a HIGH potassium:
+-A Hyperaldosteronism
++B Large burns
++C Ketoacidosis
++D Acute kidney failure
+E: Burnt cells release it, an acidosis pushes it out of the cells, an ill kidney keeps it (slide 24). Aldosterone ELIMINATES potassium: too much of it gives a LOW potassium.
+H: Aldosterone keeps sodium. What does it do with potassium?
+T: Causes of a high potassium
+#12:32
+Q: A LOW potassium can be seen in:
+-A Blood transfusion
++B Cushing's syndrome
++D Heavy vomiting
++E Diarrhoea
+E: Digestive losses (slide 23). Too much cortisol acts like aldosterone: potassium goes into the urine. Old stored blood brings potassium IN.
+H: What leaks out of the red cells in a bag of blood?
+T: Low potassium
+#12:28
+Q: The causes of a LOW potassium: choose the FALSE answer:
+-A Diarrhoea
+-B Giving insulin
+-C Primary hyperaldosteronism
++E Addison's disease
+E: In Addison's disease there is no aldosterone: potassium is not eliminated and RISES. Insulin pushes potassium into the cells.
+H: No aldosterone: does potassium stay or leave?
+T: Low potassium
+#12:27
+Q: The clinical signs of a HIGH potassium:
++A Muscle weakness
+-C Muscle cramps
++D Muscle pain
++E Arrhythmia
+E: A high potassium touches the heart first (conduction) and the muscles (slide 24). Cramps are in the list of the LOW potassium (slide 23).
+H: The most dangerous sign is in the chest.
+N: No official key and the file says "to check". Slide 24 only says: conduction troubles of the heart and neuromuscular disorders.
+K: warn
+T: Signs of a high potassium
+#12:23
+Q: The causes of a LOW sodium:
+-A Too much salt in the food
++B Heart disease
+-C Not enough water to drink
++E Vomiting
+E: Vomiting loses sodium (slide 21). In heart failure the body keeps too much water, and the sodium is diluted. Too much salt or too little water RAISES it.
+H: Lost with a liquid, or diluted by too much water?
+T: Causes of a low sodium
+#12:35
+Q: A LOW sodium can be seen in:
++A Kidney failure
++B Vomiting
++C Treatment with diuretics
+-E Haemolysis
+E: Sodium is lost by the kidney or by the digestive tract (slide 21). Haemolysis releases POTASSIUM.
+H: What do the red cells hold: sodium or potassium?
+N: No official key and the file says "to check". Slide 21 also gives diuretics as a cause of water loss, so of high sodium.
+K: warn
+T: Causes of a low sodium
+#12:29
+Q: The causes of a HIGH sodium: choose the two FALSE answers:
+-A Cushing's syndrome
++B Nephritic syndrome
++C Cirrhosis of the liver
+-D Taking diuretics
+E: In cirrhosis and in kidney disease the body keeps water: the sodium is diluted. Cortisol keeps sodium, and diuretics can make more water than salt leave (slide 21).
+H: Look for the two diseases with oedema.
+N: No official key and the file says "to check".
+K: warn
+T: Causes of a high sodium
+#12:34
+Q: The mechanical role of water:
++A Lubrication
+-B Oxidation and reduction reactions
++C Protection (cerebrospinal fluid)
++D Transport of heat and substances
+E: Water lubricates the joints, protects the brain and carries heat and molecules. Reactions are its CHEMICAL role.
+H: Mechanical = something that moves or protects.
+N: This topic is not on the slides of this year.
+T: Roles of water
+#12:25
+Q: The mechanical role of water: choose the two FALSE answers:
++B Part in the chemical reactions of the body
+-C Protection (amniotic fluid)
++D Part in the acid-base balance
+-E Lubrication
+E: The reactions and the acid-base balance are CHEMICAL roles. Protection, lubrication and transport are mechanical.
+H: Two are chemistry, two are mechanics.
+N: This topic is not on the slides of this year.
+T: Roles of water
+@merge bc90 12:17
