@@ -1,0 +1,240 @@
+#2:5
+Q: Tetraiodothyronine or thyroxine (T4):
++A Is the main thyroid hormone secreted by the thyroid follicles
++B Is the main thyroid hormone circulating in the blood
++D Has a free fraction, which is the biologically active one
+-E Is the thyroid hormone to which the target tissues are most sensitive
+E: T4 is 90% of the hormone secreted (slide 12), and only its free fraction acts (slide 13). The tissues are most sensitive to T3, 10 times more active (slide 16).
+H: Most abundant and most active are not the same hormone.
+T: bp07
+#2:6
+Q: TSH:
++A Is stimulated in hypothyroidism
+-B Is secreted by the hypothalamus
+-C Has a β subunit that is shared with other pituitary hormones
++E Activates all the steps of thyroid hormone synthesis
+E: Low T4 wakes up TRH then TSH (slide 17). TSH comes from the anterior pituitary; its α chain is common, its β chain is specific (slide 18).
+H: α or β: which chain makes TSH different from LH, FSH and HCG?
+N: On the paper the β option says "β subunit specific to other pituitary hormones".
+T: bn06
+#2:7 2:17
+Q: Among the causes of cretinism:
+-B Cortisol deficiency
++C Congenital absence of the thyroid (agenesis)
++D A thyroid in the wrong place (ectopia)
+-E Radiotherapy of the neck
+E: Cretinism comes from a lack of thyroid hormones during fetal life: agenesis or ectopia of the thyroid (slide 35). Radiotherapy makes an acquired hypothyroidism, later in life.
+H: The problem must already be there before birth.
+K: sl
+T: bp10
+#2:29 2:34
+Q: The causes of cretinism are:
++A Congenital absence of the thyroid (agenesis)
++B Ectopia of the thyroid
+-C Radiotherapy of the thyroid
+-E Surgery of the thyroid
+E: Only the congenital causes give cretinism: agenesis or ectopia (slide 35). Surgery and radiotherapy give a hypothyroidism after the brain has matured.
+H: The brain of the fetus needs the hormone. Which causes act that early?
+K: sl
+T: bp10
+#2:8 2:37
+Q: The antibodies present in Hashimoto's disease are:
+-A Anti-TSH receptor antibodies
++B Anti-thyroperoxidase antibodies
++C Anti-thyroid microsomal antibodies
++D Anti-thyroglobulin antibodies
+E: In Hashimoto the antibodies attack the parts of the thyroid cell: thyroglobulin, microsomes, peroxidase (slide 34). The anti-TSH receptor antibody is Graves' disease (slide 30).
+H: Destruction of the cell, or stimulation of the receptor: which one is Hashimoto?
+T: Antibodies of Hashimoto's disease | td2-q-03
+#2:47
+Q: The autoantibodies that can confirm an autoimmune disease of the thyroid are:
++A Anti-thyroglobulin
+-C Anti-iodothyronine
++D Anti-microsomal
++E Anti-thyroperoxidase
+E: The three antibodies of Hashimoto's thyroiditis (slide 34). Antibodies against the hormones themselves are not part of the diagnosis.
+H: They attack parts of the thyroid cell, not the hormones.
+T: Antibodies of Hashimoto's disease
+#2:9 2:31
+Q: Thyroid hormones:
++A Bind to plasma proteins as soon as they are released
++B Free T3 has a receptor inside the nucleus
++C The assay of their free fractions (FT4 and FT3) is very useful for the diagnosis
+-D Are active in the form bound to proteins
+E: They bind TBG, prealbumin and albumin at once (slide 14); the bound form is inactive, only the free one acts, so we measure FT4 and FT3 (slide 13). T3 acts in the cytoplasm and in the nucleus (slide 16).
+H: A hormone tied to its carrier cannot enter a cell.
+T: Thyroid hormones in the blood | bk07
+#2:46
+Q: Thyroid hormones:
++A Bind immediately to plasma proteins
++C The assay of the free fractions is very useful for the diagnosis
+-D T4 has a higher affinity for the receptors than T3
++E T3 can activate the transcription of DNA
+E: T3 binds the peripheral receptors much better than T4 and is 10 times more active; in the nucleus it starts the transcription of genes (slide 16).
+H: Abundant or strong? T4 has one of these qualities, T3 has the other.
+T: Thyroid hormones in the blood
+#2:10 2:16
+Q: The steps in the biosynthesis of thyroid hormones include:
+-A Capture of iodine by passive transport
++B Formation and storage of thyroglobulin
++C Iodination of the tyrosines of thyroglobulin
++D Recycling of the iodine of MIT and DIT
+E: Iodide enters by ACTIVE transport, 30 times more concentrated in the cell (slide 6). Thyroglobulin is made and stored in the colloid, iodinated, then the iodine of MIT and DIT is used again (slides 8 to 11).
+H: Iodide goes from little to a lot. Can that be free of charge?
+T: Steps of the synthesis of thyroid hormones | bc16
+#2:39 2:27
+Q: The steps in the biosynthesis of thyroid hormones include:
++A Formation and storage of thyroglobulin
++C Iodination of the tyrosines of thyroglobulin
++D Endocytosis of the iodinated thyroglobulin
+-E Secretion of MIT, DIT, T3 and T4
+E: Iodinated thyroglobulin goes back into the cell by endocytosis, lysosomes free the hormones, and only T3, T4 and reverse T3 leave. MIT and DIT stay and give their iodine back (slide 11).
+H: Two of these four molecules never leave the thyroid cell.
+N: The option left out is "active capture of iodine": the official key of 2016 counts it false, but slide 6 says "active transport" and the 2017 copy counts it right.
+T: Steps of the synthesis of thyroid hormones
+#2:11
+Q: Among the peripheral biological actions of thyroid hormones:
++A Increased heat production
+-C Increased lipogenesis
++D Increased synthesis of the different RNAs
++E Action in synergy with growth hormone
+E: More heat and a faster metabolism (slide 24), synergy with GH on the bone (slide 23), transcription of genes (slide 16). Fat is burnt: lipoLYSIS, not lipogenesis.
+H: A patient with too much hormone loses weight. Is fat made or burnt?
+T: bn09
+#2:13
+Q: The enzyme needed for the iodination of thyroglobulin in the thyroid cell is a:
++A Peroxidase
+-B Hydroxylase
+-C Dehydrogenase
+-E Isomerase
+E: Thyroid peroxidase (TPO) oxidises the iodide, fixes iodine on the tyrosines and couples MIT and DIT (slides 6, 9 and 10).
+H: Its antibodies are found in Hashimoto's disease.
+T: Thyroid peroxidase
+#2:44
+Q: The enzyme needed to convert iodides into active iodine is:
++A Peroxidase
+-B Hydroxylase
+-C Dehydrogenase
+-E Isomerase
+E: Iodide (I-) is oxidised to active iodine by thyroid peroxidase, at the top of the cell (slide 6).
+H: It is an oxidation, done by the "TPO" of the course.
+T: Thyroid peroxidase
+#2:18
+Q: Among the mechanisms of thyroid diseases, which are right?
+-A Anti-TSH receptor antibodies in Hashimoto's thyroiditis
++B Mutation of the TSH receptor in the hyperthyroidism of pregnancy
++D Anti-TPO antibodies in Hashimoto's disease
+-E Anti-thyroid microsomal antibodies in Graves' disease
+E: Hashimoto = anti-TPO, anti-microsomal, anti-thyroglobulin (slide 34); Graves = anti-TSH receptor (slide 30). In pregnancy, a mutation of the TSH receptor gene lets it bind HCG (slide 31).
+H: Put each antibody with its disease. What does HCG bind in some pregnant women?
+N: No official key. The copy ticks the mutation, the correction of the file hesitates; slide 31 of this year says clearly "due to the mutation of the TSH receptor gene".
+K: warn
+T: Hyperthyroidism of pregnancy
+#2:20
+C: A 25-year-old woman is tired since 4 months after giving birth. Her mother has Hashimoto's thyroiditis. The examination is normal, except a slight weight loss. usTSH < 0.02 mU/L (0.4-4), FT4 22 pg/ml (6.5-20).
+Q: What is (are) your possible diagnosis (diagnoses)?
++A Graves' disease
++B Postpartum thyroiditis
+-C Abnormal results caused by a postpartum depression
++D De Quervain's subacute thyroiditis
+E: Low TSH with high FT4 = peripheral hyperthyroidism. Graves, postpartum thyroiditis and subacute thyroiditis can all do it. A depression does not change TSH like this.
+H: Read TSH and FT4 first. Which answers can really explain them?
+N: No official key and the file says "to check". Postpartum and De Quervain's thyroiditis are not on the slides. The paper also had Hashimoto's thyroiditis, left out because it is disputed.
+K: warn
+#2:21
+C: A 25-year-old woman is tired since 4 months after giving birth. Her mother has Hashimoto's thyroiditis. The examination is normal, except a slight weight loss. usTSH < 0.02 mU/L (0.4-4), FT4 22 pg/ml (6.5-20).
+Q: Which element(s) can help to find the cause?
++A Thyroid scintigraphy
++B Anti-thyroperoxidase antibodies
++C Anti-TSH receptor antibodies
+-E Iodine in the 24-hour urine
+E: Anti-TSH receptor antibodies point to Graves, anti-TPO to an autoimmune thyroiditis, and the scintigraphy shows if the gland captures a lot (Graves) or nothing (thyroiditis).
+H: One antibody for each disease, and a picture of the gland.
+N: No official key and the file says "to check". Scintigraphy is not on the slides of this course.
+K: warn
+#2:22
+Q: The synthesis of thyroid hormones:
+-B Always goes through the binding of iodide molecules to the amino acids
++C Needs their formation on thyroglobulin first
++D Uses MIT and DIT as precursors
++E Uses thyroid peroxidases
+E: It is ACTIVE iodine, after oxidation, and not iodide, that binds to the tyrosines (slides 6 and 9). MIT and DIT are then coupled on thyroglobulin by TPO (slide 10).
+H: Iodide or active iodine: which one can bind to tyrosine?
+T: Steps of the synthesis of thyroid hormones
+#2:23
+Q: TSH:
++A Binds to the membrane receptors of the thyrocytes
+-B Is a glycoprotein secreted by the hypothalamus
++D Stimulates the cytoplasmic effectors of the thyrocytes
++E Activates all the steps of iodine metabolism, from iodine capture to hormone secretion
+E: TSH is a glycoprotein of the anterior pituitary (slide 18). It binds to the membrane of the thyrocyte (slide 17), and the signal goes on inside the cell.
+H: Hypothalamus = TRH. And TSH?
+T: bn06
+#2:35
+Q: TSH:
++A Is a glycoprotein secreted by the pituitary gland
+-B Has a specific α subunit and a β subunit common to the glycoprotein hormones
++C Binds to the membrane receptors of the thyroid cells
++E Activates all the steps of iodine metabolism
+E: It is the opposite: α is common (TSH, LH, FSH, HCG), β is specific (slide 18). This is why the assay looks for the β part.
+H: α like "all": which chain is shared?
+T: bn06
+#2:42 2:24
+Q: The biological actions of thyroid hormones include:
++A Development of the bone system
++B Development of the nervous system
++C Development of the reproductive functions
+-x No action on blood pressure
+E: Bone, nerves and reproduction all need them (slides 22 and 23). They also stabilise blood pressure, by raising the number of adrenergic receptors in the vessels (slide 23).
+H: The adrenergic receptors of the vessels increase. So is there really no effect there?
+N: In the 2016 paper the blood pressure option was "stabilisation of blood pressure", counted right; in 2018 it was "no action on blood pressure", counted wrong.
+T: bp08
+#2:25 2:36
+Q: Thyroid tests for diagnosis: the two hormones measured first are:
++A Ultrasensitive TSH
+-B Free T3
++C Free T4
+-D TRH
+E: FT4 gives the diagnosis (hyper or hypo) and ultrasensitive TSH shows if the problem is central or peripheral (slide 36).
+H: One says "how much hormone", the other says "where is the problem".
+T: First thyroid tests | td2-4-01
+#2:41 2:26
+Q: Thyroxine (T4):
++A Is the main hormone secreted by the follicles
++C Is converted into active T3 in the periphery
+-D Mostly circulates in the free form
++E Has a biologically active free fraction
+E: T4 is 90% of the secretion (slide 12); deiodinase turns it into T3 in the tissues (slide 16). Only a very small fraction is free, and it is the active one (slide 13).
+H: Most of it travels on TBG. Is that free or bound?
+T: bp07
+#2:40 2:28
+Q: The iodine of the body:
++A Circulates in the blood as iodides
+-B Enters the follicular cells passively
++C Is activated in the follicular cells
++E Allows the iodination of the tyrosines of thyroglobulin
+E: Iodides are captured by ACTIVE transport, oxidised by TPO into active iodine (slide 6), then bound to the tyrosines of thyroglobulin (slide 9).
+H: The cell holds 30 times more iodine than the blood. Which transport can do that?
+T: bk05
+#2:32 2:43
+Q: The hyperthyroidism of pregnancy is due to:
+-B Anti-TSH receptor antibodies
+-C Antagonists of the TSH receptor
+-D The absence of the TSH receptor
++E A TSH receptor that is sensitive to HCG
+E: The modified TSH receptor can also bind HCG, which is high during pregnancy; after the birth HCG falls and the hyperthyroidism disappears (slide 31).
+H: Which hormone is very high during pregnancy and looks like TSH?
+N: The option left out is "mutation of the TSH receptor": not ticked on the copies, but slide 31 of this year says that this mutation is what makes the receptor bind HCG.
+T: Hyperthyroidism of pregnancy
+#2:38
+Q: Among the biological actions of thyroid hormones:
++A Heat production
++C Increased number of adrenergic receptors in the vessels
++D Influence on the growth and development of the tissues
+-E Decreased basal metabolism
+E: More heat, faster basal metabolism (slide 24), more adrenergic receptors in the vessels (slide 23).
+H: Is the metabolism faster or slower?
+T: bp08
+@merge bn07 2:12 2:15 2:19 2:30 2:45
+@merge bc20 2:14
+@merge bn10 2:33
