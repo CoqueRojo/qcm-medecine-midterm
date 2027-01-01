@@ -23,7 +23,7 @@ On the X-ray, a big heart, and two white clouds. >> c xra && c@"clouds" clo && p
 Part three. Two ways to fail. >> c part && p .9
 The weak heart. Big, thin, tired. It cannot push. After a heart attack. >> c wea && c@"push" pus && c@"attack" att
 The stiff heart. Thick, like a muscle of the gym. It cannot fill. After years of high blood pressure. >> c sti && c@"fill" fil && c@"pressure" hbp && p .5
-@draw num
+@draw frac
 Count with me. The ejection fraction. What goes out, over what was inside. >> c cou && c@"What" fra
 Normal. One hundred and ten inside, seventy go out. Sixty four percent. >> c nor && c@"Sixty" n2
 Weak. Only forty four go out. Forty percent. >> c wea && c@"Forty" w2
