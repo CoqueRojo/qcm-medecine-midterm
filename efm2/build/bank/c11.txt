@@ -1,0 +1,247 @@
+CH: C11
+#11:6 11:14
+Q: The assay of calcium in the blood:
++A Must be done in the morning on an empty stomach
++B Can be disturbed by the stasis caused by the tourniquet
+-D Needs an anticoagulant that binds calcium in the tube
++E Must be corrected when albumin is low
+E: EDTA, citrate and oxalate bind calcium: they are FORBIDDEN (slide 20). Half of the calcium is bound to proteins, so it is corrected when albumin is low (slide 21).
+H: If something in the tube catches calcium, what will you measure?
+T: Measuring calcium | mb22 bk50
+#11:22
+Q: The assay of total calcium in the blood:
+-A Means measuring ionised calcium
++B Must be done on an empty stomach
++C Is influenced by a tourniquet left too long
++D Must be corrected when the protein level changes
+E: Total = ionised + complexed + bound to proteins. The stasis raises the proteins, and the calcium with them (slide 20).
+H: "Total": only one form, or all of them?
+T: Measuring calcium
+#11:7 11:28
+Q: Among the actions of parathyroid hormone:
++A Increased calcium in the blood
+-B Decreased reabsorption of calcium by the kidney
++C Increased bone resorption (demineralisation)
++D Decreased phosphate in the blood
+E: PTH takes calcium everywhere: bone, kidney, intestine. Phosphate goes the other way (slide 16).
+H: This hormone wants calcium in the blood. Would it let calcium go into the urine?
+T: bp45
+#11:30
+Q: The action of parathyroid hormone on calcium and phosphate metabolism:
+-B Inhibition of bone resorption
+-C Decreased reabsorption of calcium by the kidney
++D Increased elimination of phosphate in the urine
++E Hypercalcaemic
+E: It empties the bone, keeps the calcium in the kidney and throws the phosphate into the urine (slide 16).
+H: Calcium up, phosphate down: where does the phosphate go?
+T: bp45
+#11:8
+Q: Regarding calcium:
++A The daily need of an adult is 1000 mg
++C It is concentrated in some mineral waters
+-D It is absorbed mainly in the jejunum
++E It is mostly found in the bone
+E: 800 to 1000 mg a day, 99% in the bone (slide 5). It is absorbed in the DUODENUM, where it is acid (slide 7); phosphorus is absorbed further on.
+H: Calcium salts dissolve in acid. Which part is just after the stomach?
+T: bp44
+#11:9
+Q: Calcitonin:
++A Is synthesised by the parafollicular cells of the thyroid
++B Lowers the calcium of the blood
+-D Acts mainly on the digestive tract
++E Lowers the reabsorption of calcium by the kidney
+E: It puts calcium and phosphate into the bone and lets them go in the urine; no direct action on the intestine (slide 17).
+H: Three organs: on which one has calcitonin no direct action?
+T: bp43
+#11:16
+Q: Calcitonin:
++A Is synthesised by the parafollicular cells of the thyroid
+-B Has a hypercalcaemic action
++C Has a hypophosphataemic action
++E Lowers the reabsorption of phosphate by the kidney
+E: Both go down: calcium and phosphate (slide 17).
+H: Calcitonin "tones down" calcium. And phosphate?
+T: bp43
+#11:26
+Q: The action of calcitonin:
+-A Hypercalcaemic
++C Lowers the reabsorption of calcium
++D Lowers the reabsorption of phosphate
++E Stimulates bone accretion
+E: Accretion = calcium and phosphate are fixed on the bone; what is left goes into the urine (slide 17).
+H: Accretion: does the bone take or give?
+T: bp43
+#11:31
+Q: Regarding calcitonin:
+-B It is a hypercalcaemic hormone
++C It lowers the reabsorption of calcium by the kidney
++D It lowers the reabsorption of phosphate by the kidney
++E It has a hypophosphataemic action
+E: Calcium and phosphate leave by the urine, and both fall in the blood (slide 17).
+H: Which hormone raises calcium: PTH or calcitonin?
+N: The option left out is "thyroid origin": the official grid of 2016 does not count it, but slide 17 and the official key of 2019 say that it is TRUE.
+T: bp43
+#11:10
+Q: Calcitriol:
++A Is the most active metabolite of vitamin D
++B Raises the calcium of the blood
+-C Lowers the phosphate of the blood
++D Acts on the bone
+E: Calcitriol raises BOTH calcium and phosphate: intestine, kidney and bone (slide 18). Only PTH separates them.
+H: Calcitriol brings in both minerals from the food.
+T: bp42
+#11:12
+Q: Vitamin D:
++A Is a hypercalcaemic hormone
+-B Is a hypophosphataemic hormone
++D Takes part in bone mineralisation
++E Increases the absorption of phosphate by the intestine
+E: It absorbs calcium AND phosphate, to mineralise the bone: hypercalcaemic and HYPERphosphataemic (slide 18).
+H: To build the bone you need both minerals.
+T: bp42
+#11:27
+Q: The action of vitamin D:
++A Increases the absorption of calcium by the intestine
+-B Inhibits the absorption of phosphate by the intestine
++C Stimulates bone mineralisation
++D Is hypercalcaemic
+E: It increases the absorption of both, and mineralises the new bone (slide 18).
+H: Would it bring in calcium and refuse phosphate?
+T: bp42
+#11:34
+Q: The action of vitamin D on calcium and phosphate metabolism:
++A Increased absorption of calcium by the intestine
+-C Decreased bone resorption by the osteoclasts
++D Increased bone mineralisation
++E Increased reabsorption of calcium by the kidney
+E: It increases the resorption of the OLD bone and the mineralisation of the new bone, and keeps calcium in the kidney (slide 18).
+H: The old bone is renewed: first destroyed, then built.
+T: bp42
+#11:13
+Q: The hormones that control the calcium and phosphate balance are:
++A Calcitriol
++C Parathyroid hormone
++D Calcitonin
+-E Cortisol
+E: Three hormones: PTH, calcitriol, calcitonin (slide 13). Cortisol acts on the bone but does not control the balance (slide 19).
+H: Three hormones, three organs. Which one is the intruder?
+T: Hormones of the calcium balance
+#11:15
+Q: The hormones that control the calcium and phosphate balance are:
++A Parathyroid hormone
+-C Creatine kinase
++D Vitamin D
+-E Cortisol
+E: PTH and vitamin D, with calcitonin (slide 13). Creatine kinase is an enzyme of the muscle; cortisol acts on the bone but does not control the balance (slide 19).
+H: One of them is not even a hormone.
+T: Hormones of the calcium balance
+#11:33
+Q: The hormones that control the calcium and phosphate balance:
++A Parathyroid hormone
+-B Carboxypeptidase
++D Vitamin D
++E Calcitonin
+E: The three hormones of slide 13. Carboxypeptidase is an enzyme of digestion.
+H: A name in "-ase" is an enzyme.
+T: Hormones of the calcium balance
+#11:17
+Q: The following diseases show themselves by a LOW calcium:
+-A Primary hyperparathyroidism
++B Malnutrition
++C Pseudohypoparathyroidism
++E Chronic kidney failure
+E: Less protein to carry calcium, tissues that do not answer PTH, or no active vitamin D. Too much PTH gives a HIGH calcium.
+H: What does too much PTH do to the calcium?
+N: Pseudohypoparathyroidism is not on the slides of this year.
+T: Diseases and calcium | bp41
+#11:35
+Q: Diseases with a HIGH calcium:
++A Primary hyperparathyroidism
+-C Pseudohypoparathyroidism
++D Vitamin D poisoning
+-E Chronic kidney failure
+E: PTH and vitamin D are the two hypercalcaemic hormones: too much of one of them raises calcium. In kidney failure vitamin D is not activated: calcium falls.
+H: Which two hormones raise calcium?
+N: Pseudohypoparathyroidism is not on the slides of this year.
+T: Diseases and calcium
+#11:18
+Q: Calcium plays a role in:
+-A The acid-base balance
++C Neuromuscular excitability
++D The work of the enzyme systems
++E Membrane transport
+E: Nerve and muscle, enzymes, transport, clotting, bone. The acid-base balance uses buffers such as bicarbonate and phosphate.
+H: Calcium is not a buffer. Which ion is?
+T: bc81
+#11:21
+Q: Calcium (Ca2+) takes part in:
+-A The storage of energy (ATP)
++B Neuromuscular excitability
++C The work of the enzyme systems
++E The action of some hormones
+E: The storage of energy in ATP is the job of PHOSPHORUS. Calcium is the messenger of some hormones, of the nerve and of the muscle.
+H: What does the P of ATP mean?
+T: bc81
+#11:29
+Q: The role of calcium in the body:
+-A Bone resorption
+-C Keeping the acid-base balance
++D Bone mineralisation
++E Nerve conduction
+E: It makes the bone hard and lets the nerves work. Resorption is the destruction of the bone, and the acid-base balance uses buffers.
+H: Resorption or mineralisation: where does calcium build?
+N: The option left out is "signal transduction": not counted in the official grid of 2016, although it is a true role of calcium.
+T: bc81
+#11:19
+Q: Regarding the calcium in the blood:
++A 50% can be filtered (diffusible), mostly as ionised calcium
+-B 50% can be filtered (diffusible), mostly as complexed calcium
++C 50% cannot be filtered (non-diffusible)
+-D The non-diffusible calcium is mostly bound to globulins
+E: Diffusible: 45% ionised + 5% complexed. Non-diffusible: 50% bound to proteins, 80% of it to ALBUMIN (slide 6).
+H: 45 + 5 on one side, 50 on the other. And which protein is the most abundant?
+N: No official key. The marked copy is wrong here; slide 6 gives all the numbers.
+K: sl
+T: bn41
+#11:20
+Q: Regarding phosphorus in the body:
++A 85% is in the bone
+-B 15% is in the plasma
++D Inorganic phosphorus of the plasma takes part in making ATP and phospholipids
++E Phosphates are a buffer in the urine
+E: 85% bone, 14% in the cells, only 1% outside the cells (slide 11). Phosphate ions catch the H+ of the urine.
+H: Most of the phosphorus that is not in the bone is inside or outside the cells?
+N: No official key and the file says "to check". The option left out is "90% of the inorganic phosphorus is ultrafiltrable", which slide 11 gives as true.
+K: warn
+T: Phosphorus | bn42
+#11:23
+Q: Phosphorus takes part in:
++A The activation of glucose
++B The control of enzymes
+-C Blood clotting
++D The composition of the cell membrane
+E: Glucose-6-phosphate, enzymes switched on and off by phosphate, phospholipids of the membrane. Clotting needs CALCIUM.
+H: Citrate tubes stop the clotting by catching another mineral.
+N: No official key. The roles of phosphorus are not on the slides of this year.
+T: Phosphorus
+#11:11
+Q: Phosphorus takes part in:
++B The activation of some molecules (sugars...)
++D The composition of essential organic substances (phospholipids...)
++E The acid-base balance, as a buffer system
+-x Blood clotting
+E: Phosphate activates the sugars, makes the phospholipids and ATP, and is a buffer. Clotting needs calcium.
+H: Phosphate or calcium: which one do the clotting factors need?
+N: No official key. On the paper the 5 options were all right (nerve and muscle, enzymes too); one wrong option, taken from another paper of the same prof, replaces two of them. Not on the slides of this year.
+T: Phosphorus
+#11:32
+Q: To explore calcium and phosphate metabolism:
++A Plasma calcium
+-B Blood cholesterol
++C Serum alkaline phosphatase
++E Vitamin D
+E: Calcium, phosphate, PTH and vitamin D (slides 20 to 22); alkaline phosphatase also shows the activity of the bone.
+H: One of them belongs to the lipid panel.
+T: Tests for the calcium balance
+@merge bc81 11:5
+@merge bc82 11:24 11:25
