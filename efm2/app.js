@@ -1675,7 +1675,7 @@ const EFM2 = (() => {
     const fsum = [`${offHere.length && !p.chs ? 'every chapter of the final' : sel.size === chsAll.filter(c => all.some(q => q.ch === c.id)).length ? 'all chapters' : sel.size + ' chapter' + (sel.size > 1 ? 's' : '')}`, which, mixOn ? (prac ? '+ prof questions' : '+ AI questions') : '', p.order === 'rand' ? 'shuffled' : '', p.bal !== false ? 'exam: same number per chapter' : ''].filter(Boolean).join(' · ');
     const live = SESS && !SESS.done && SESS.mod === mid && (!(fs || mt) || SESS.back === back);
     // SAM (27 Dec 2026): a short set with the answer after each question, not always every question of the page
-    const sizes = [10, 20, 30, 50].filter(n => n < sel2.length), pn = sizes.includes(p.pn) ? p.pn : 0;
+    const sizes = [10, 20, 30, 50].filter(n => n < sel2.length), pn = sizes.includes(p.pn) ? p.pn : 0, hotQ = prac ? { ids: [] } : mostAsked(sel2), hotIds = hotQ.ids;
     h += `<section class="launch">
       <div class="lv"><div class="lv-big"><span class="lv-n${v.ans ? '' : ' dim'}">${v.mem}<small>%</small></span><span class="lv-l">in memory</span></div>
         <dl class="lv-s"><div><dt>Done</dt><dd>${v.ans}<small>/${v.n}</small></dd></div><div><dt>Points</dt><dd>${v.ans ? fp(v.pts) + '<small>/' + v.ans + '</small>' : '—'}</dd></div><div class="${v.due ? 'warn' : ''}"><dt>To review</dt><dd>${v.due}</dd></div></dl></div>
@@ -1684,6 +1684,7 @@ const EFM2 = (() => {
         ${!mt && fs && prac !== 'td' && prac !== 'cas' ? `<a class="btn${live ? '' : ' go'}" href="${PASS.link(mid, fs.id, p.chs && p.chs.length && p.chs.length < 6 ? chsAll.filter(c => sel.has(c.id)).map(c => c.id) : null)}">New questions, never the same</a>` : ''}
         ${sizes.length ? `<div class="la-n"><span id="lan">How many questions, with the answer after each one</span><div class="seg" role="group" aria-labelledby="lan">${sizes.concat(0).map(n => `<button type="button" data-pn="${n}" class="${n === pn ? 'on' : ''}" aria-pressed="${n === pn}">${n || 'All'}</button>`).join('')}</div></div>` : ''}
         <button class="btn ${live || (!mt && fs && prac !== 'td' && prac !== 'cas') ? '' : 'go'}" data-go="practice" ${sel2.length ? '' : 'disabled'}>Start · ${pn || sel2.length} question${(pn || sel2.length) === 1 ? '' : 's'}</button>
+        ${hotIds.length > 4 ? `<button class="btn hotb" data-hot="1"><b>×${hotQ.min}+</b> The ${hotIds.length} questions that come back the most</button>` : ''}
         <div class="la2">${dueIds.length ? `<button class="lk" data-due="1">Review the ${dueIds.length} fading</button>` : ''}<button class="lk" data-go="exam" ${sel2.length ? '' : 'disabled'}>${examLbl(p, sel2.length)}</button></div>
         <p class="lsum">${esc(fsum)} · <a href="#/radar/${mid}">Most asked chapters</a></p></div>
     </section>`;
@@ -1749,6 +1750,8 @@ const EFM2 = (() => {
     app.querySelectorAll('li[data-ch]').forEach(li => li.onkeydown = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); li.click(); } });
     const db = app.querySelector('[data-due]');
     if (db) db.onclick = () => startSession(mid, dueIds, 'practice', 'Review · ' + m.title + (fs ? ' · ' + fs.title : ''), 0, back);
+    const hb = app.querySelector('[data-hot]');
+    if (hb) hb.onclick = () => startSession(mid, pn ? hotIds.slice(0, pn) : hotIds, 'practice', 'Most asked · ' + m.title + (fs && m.subs.length > 1 ? ' · ' + fs.title : ''), 0, back);
     app.querySelector('[data-all]').onclick = () => { p.chs = offHere.length ? chsAll.map(c => c.id) : null; save(); again(); };
     const fb = app.querySelector('[data-fin]');
     if (fb) fb.onclick = () => { p.chs = offHere.length ? null : finIds.slice(); save(); again(); };
@@ -1940,9 +1943,23 @@ const EFM2 = (() => {
     const l = q.v || !fam ? [] : fam[2].filter(id => id !== q.id && QBY[id]).map(id => QBY[id]);
     return l.length ? `<details class="agn"><summary>Asked again in other words · ${l.length} question${l.length > 1 ? 's' : ''}</summary><ul>${l.map(x => `<li><span class="small">${esc(x.src.join(' + '))}</span><b>${esc(x.q)}</b>${x.a.map(i => `<span class="agn-r">✓ ${esc(x.o[i])}</span>`).join('')}</li>`).join('')}</ul></details>` : '';
   }
+  // in how many papers a question was asked, with the same words or with others (repeats.js): "×8" on top of the question, in gold
+  // from 6 papers (SAM, 1 Jan 2027: the questions that come nearly all the time must stand out)
+  const timesOf = q => q.v || q.cat === 'gen' || q.cat === 'cas' ? 1 : Math.max(q.n || 1, ((FIN.again && FIN.again(q)) || [])[1] || 1);
+  const timesLv = n => n >= 6 ? 3 : n >= 3 ? 2 : n > 1 ? 1 : 0;
+  function timesTag(q) {
+    const n = timesOf(q), lv = timesLv(n);
+    return lv ? `<span class="rpt r${lv}" title="Asked in ${n} papers, with the same words or with others"><b>×${n}</b><span>${['', 'asked twice', 'comes back often', 'comes back very often'][lv]}</span></span>` : '';
+  }
+  // the questions asked in 6 papers or more (3 in a module where fewer than 20 reach 6): the most asked first, and two versions of one question far from each other
+  function mostAsked(l) {
+    const min = l.filter(q => timesOf(q) > 5).length < 20 ? 3 : 6, seen = {}, x = l.filter(q => timesOf(q) >= min).map((q, i) => { const f = FIN.again && FIN.again(q), k = f ? f[0] : q.id; return { q, i, n: timesOf(q), k }; }).sort((a, b) => b.n - a.n || a.i - b.i);
+    x.forEach(o => { o.r = seen[o.k] = (seen[o.k] || 0) + 1; });
+    return { min, ids: x.sort((a, b) => a.r - b.r || b.n - a.n || a.i - b.i).map(o => o.q.id) };
+  }
   function evBadge(q) {
     const w = whoOf(q);
-    return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag(SESS.i)}</div>`;
+    return `<div class="evq-h who ${w[0]}"><span class="evbadge">${EVI.chat}${esc(w[1])}</span><span class="evsub">${esc(w[2])}</span>${partTag(SESS.i)}${timesTag(q)}</div>`;
   }
   // the Evalbox preparation page: what the exam is, then Start or Quit
   function evPrep() {
@@ -2090,7 +2107,7 @@ const EFM2 = (() => {
     const id = SESS.ids[SESS.i], q = QBY[id];
     if (!q) { SESS.ids = SESS.ids.filter(x => QBY[x]); SESS.i = 0; saveSess(); return qView(); }
     if (!Array.isArray(SESS.perm[id]) || SESS.perm[id].length !== q.o.length) { SESS.perm[id] = permOf(q, SESS.du); SESS.sel[id] = []; saveSess(); }
-    const m = DATA[q.mod], s = sub(m, q.sub), c = chapter(m, q.ch), fam = q.v ? null : FIN.again && FIN.again(q);
+    const m = DATA[q.mod], s = sub(m, q.sub), c = chapter(m, q.ch), fam = q.v ? null : FIN.again && FIN.again(q), hot = timesLv(timesOf(q)) === 3;
     const perm = SESS.perm[id];
     const sel = SESS.sel[id] || [];
     const checked = SESS.mode === 'practice' ? !!SESS.chk[id] : SESS.done;
@@ -2125,10 +2142,10 @@ const EFM2 = (() => {
       else if (!prc && (SESS.sel[x] || []).length) cls += 'ans';
       return `<button class="${cls}" data-go="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`;
     }).join('')}</div></div>`;
-    h += `<div class="qcard evc ${checked ? 'done' : ''}"${SESS.mode === 'exam' && !checked ? ' data-ex' : ''} style="--cc:${tc(s.color)}">
+    h += `<div class="qcard evc${checked ? ' done' : ''}${hot ? ' hotq' : ''}"${SESS.mode === 'exam' && !checked ? ' data-ex' : ''} style="--cc:${tc(s.color)}">
       ${caseHtml(q)}
       <div class="evq">${evBadge(q)}
-        <div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}${fam && fam[1] > (q.n || 1) ? `<span class="tag n">comes back in ${fam[1]} papers</span>` : q.n > 1 ? `<span class="tag n">asked ${q.n}×</span>` : ''}</div>
+        <div class="qmeta"><span class="tag ch">${esc(c.id)} · ${esc(c.t)}</span>${q.src.map(x => `<span class="tag ${q.cat}">${esc(x)}</span>`).join('')}</div>
         <div class="stem">${stemHtml(q.q)}</div></div>
       <p class="hint evsel">${checked ? 'Correction' : 'Select one or more answers'}</p>
       <ul class="opts" role="group" aria-label="The ${q.o.length} options">`;
