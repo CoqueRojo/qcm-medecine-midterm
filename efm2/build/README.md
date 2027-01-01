@@ -165,6 +165,7 @@ SAM gets mock exams on Evalbox before the finals and pastes them. `#/mock[/<modu
 - `B` = Clinical Biochemistry (`mb..`, 1 Jan 2027): taken on Evalbox by Claude at SAM's request, 19.6/20, then 20/20. The half point: anti-TSH receptor antibodies = Graves' disease AND goiter (Q5). Two questions were already on the site (`bk08` Q4, `bk47` Q20: source added in `data/bioc.js`). `bk06` is no longer doubtful. "Drug toxicity" in chronic kidney disease (Q17) is not on the slides. 20 variants, `r` with the mock counted twice, source still called "Evalbox Dec 2026" like the other papers of the series.
 - In the sources the paper is called "Evalbox Dec 2026": the site leaves out of the final papers what is called "mock" (students' banks).
 - The home page shows the last paper sent, right under the greeting, until the day of its exam (`homeCard()`); nothing to do for a new paper but its `day`.
+- One part only (SAM, 1 Jan 2027): buttons on the paper, or `#/mock/<module>/<part>` (linked from the page of each part). The parts are the `subs` of the module, plus the smaller ones of `SPLIT` in `mocks.js` (Vital Functions and Biochemistry, by chapter). Nothing to do for a new paper. The mark of a part is kept apart: `mk` = `<paper>/<part>`.
 - The mark is kept in `S.ex[].mk`. Test: `build/tests/mocks.js`.
 
 ## Pictures of the summaries (27 Dec 2026)

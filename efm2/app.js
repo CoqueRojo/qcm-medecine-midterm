@@ -42,7 +42,7 @@ const EFM2 = (() => {
   const liveMidterms = () => MIDTERMS.filter(x => DATA[x.mod] && Date.now() < Date.parse(x.end));
   const FIN = window.EFM2_FINALS || { CFG: {}, SETS: {}, OFF: {} };   // the final exam trainer (finals.js, final-sets.js)
   const LAB = window.EFM2LAB || { init() { }, view() { home(); }, chLink: () => '', has: () => false };   // label the diagrams (label.js)
-  const MOCK = window.EFM2MOCK || { init() { }, view() { home(); }, count: () => 0, sure: () => true, who: () => null, homeCard: () => '' };   // the mock exams of the faculty (mocks.js)
+  const MOCK = window.EFM2MOCK || { init() { }, view() { home(); }, count: () => 0, inPart: () => 0, sure: () => true, who: () => null, homeCard: () => '' };   // the mock exams of the faculty (mocks.js)
   const GUIDE = window.EFM2GUIDE || { init() { }, view() { home(); }, has: () => false };   // the exam guide (guide.js)
   const TRAP = window.EFM2TRAP || { init() { }, view() { home(); }, has: () => false, warm() { }, note: () => '' };   // the professor's traps (traps.js)
   const SIGN = window.EFM2SIGN || { init() { }, view() { home(); }, fill() { }, has: () => false, count: () => 0, warm() { }, note: () => '' };   // the signs to know by heart (signs.js)
@@ -462,7 +462,7 @@ const EFM2 = (() => {
     if (QUICK.has(mid, f)) l.push(['#/quick/' + mid + to, 'quick', 'Quick fire', many(QUICK.count(mid, f), 'question'), 'qf-lk']);
     { const w = WEAK.count(mid, f); if (w.all) l.push(['#/weak/' + mid + to, 'weak', 'My weak points', `${w.all} to correct`]); }
     if (FIN.CFG[mid]) { const d = finAny(mid); l.push(['#/final/' + mid, 'final', 'Final exam training', d.length ? `best ${Math.max(...d.map(e => pct(e.p, e.n))) / 5} / 20` : `${FIN.N} questions, ${FIN.MIN} min`]); }
-    { const n = MOCK.count(mid); l.push(['#/mock/' + mid, 'mock', 'Mock exams', n ? many(n, 'paper') + (MOCK.sure(mid) ? ', official correction' : ', with the correction') : 'not sent yet', 'mo-lk']); }
+    { const n = MOCK.count(mid), k = f ? MOCK.inPart(mid, f) : 0; if (k) l.push(['#/mock/' + mid + to, 'mock', 'Mock exam, this part', many(k, 'question') + (MOCK.sure(mid) ? ', official correction' : ', with the correction'), 'mo-lk']); else l.push(['#/mock/' + mid, 'mock', 'Mock exams', n ? many(n, 'paper') + (MOCK.sure(mid) ? ', official correction' : ', with the correction') : 'not sent yet', 'mo-lk']); }
     if (GUIDE.has(mid, f)) l.push(['#/guide/' + mid + (f ? '/' + GUIDE.partOf(mid, f) : ''), 'info', 'Exam guide', 'what comes, how it is asked', 'gd-lk']);
     if (TRAP.has(mid, f)) l.push(['#/traps/' + mid + to, 'trap', "The professor's traps", many(TRAP.count(mid, f), 'trap'), 'tp-lk']);
     if (!f) for (const x of liveMidterms().filter(x => x.mod === mid)) l.push(['#/mt/' + x.id, 'star', x.short, `${DATA[mid].q.filter(q => x.def.includes(q.ch)).length} prof questions`, 'mtb']);
@@ -3803,7 +3803,7 @@ service cloud.firestore {
       else if (a === 'm') modView(b);
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'final') b ? finView(b) : finIndex();
-      else if (a === 'mock') MOCK.view(b);
+      else if (a === 'mock') MOCK.view(b, c);
       else if (a === 'mark' && PRE) markView(b);
       else if (a === 'duel') DUEL.view(b);
       else if (a === 'q') { mixAgain(); _qIn = true; qView(); }
