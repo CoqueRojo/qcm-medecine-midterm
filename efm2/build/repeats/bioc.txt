@@ -1,67 +1,67 @@
 # The same question, asked again in other words (SAM, 28 Dec 2026). One line per question that comes back:
 # title | ids. Read by build/repeats/build.js. Same options word for word = ONE question in data/bioc.js with all its sources, never a line here.
 # Two questions of one line never come in the same final exam. Chapters off the final (C6, C9, C12, C14) are left out.
-Transport of the tubes | bc00 bc09 bn05 bm03 bp03
-What haemolysis falsifies | bc02 bn02 bp04
+Transport of the tubes | bc00 bc09 bn05 bm03 bp03 mb01
+What haemolysis falsifies | bc02 bn02 bp04 mb02
 Causes of haemolysis | bc01 bk01 bn04 td1-q-09
 Bilirubin and light | bc05 bk03 bn01
 The pre-analytical phase in general | bc07 bp01 td1-q-11
 Sampling equipment | bc06 bm02 td1-q-10
 Blood tests during pregnancy | bk04 bn03
 Iodides in the thyroid cell | bk05 td2-q-01
-Thyroglobulin | bk06 bm06
+Thyroglobulin | bk06 bm06 mb03
 T3 compared to T4 | bc19 bk08 bm07 bp07
 Actions of thyroid hormones | bn09 bp08 td2-q-02
 TSH | bn06 bp09
-Antibody of Graves' disease | bc13 bn10
+Antibody of Graves' disease | bc13 bn10 mb05
 The list of catecholamines | bc21 bc27 bp17
 Catecholamines in general | bc22 bc25 bn18
 Noradrenaline | bc24 bp18
-What makes catecholamines rise | bc26 bm14 bp19
+What makes catecholamines rise | bc26 bm14 bp19 mb10
 Neuroblastoma and its marker | bc23 bm16 bn20 bp20
 Beta-2 receptors | bc25b bk10 bm15
 Structure of insulin | bc33 bp21
 Insulin in general | bc29 bc37 bm17 bn22
 C-peptide | bc35 bm19
-Glucose enters the beta cell | bc32 bm20 bn21
+Glucose enters the beta cell | bc32 bm20 bn21 mb11
 Insulin acts on its own beta cell | bk18 bp22
-Peripheral effects of insulin | bc31 bc34 bk19 bn23 bp23
+Peripheral effects of insulin | bc31 bc34 bk19 bn23 bp23 mb12
 Insulin and lipids | bc30 bm18
 Which hormones are steroids | bc38 bc43 bk13 bp11 td3-q-01
 Precursor of steroid hormones | bk14 td3-q-02
 Steroid hormones: cholesterol, pregnenolone, cortex | bn11 bp12
-Steroid hormones: oestrogens and pregnancy | bc39 bc42
-21-hydroxylase deficiency | bc44 bn16 bp14
+Steroid hormones: oestrogens and pregnancy | bc39 bc42 mb06
+21-hydroxylase deficiency | bc44 bn16 bp14 mb08
 Cortisol | bn13 bm12
 Cortisol and the organs of the fetus | bk17 td3-q-04
-Hormones of the menstrual cycle | bc46 bn14 bp15
+Hormones of the menstrual cycle | bc46 bn14 bp15 mb07
 Oestradiol | bp16 td3-q-03
 Ammonium | bc54 bn34 bp33
-Cholestasis | bc55 bc59 bn33
-When transaminases rise a lot | bk28 bp30
+Cholestasis | bc55 bc59 bn33 mb15
+When transaminases rise a lot | bk28 bp30 mb13
 ALT | bc56 bn30
 When ALP is high without disease | bc60 bn31
 Functions of the liver | bc57 bn29 bp31
 Bile | bc61 bk27 bp29
 Creatinine | bc66 bn35
 Creatinine clearance | bk31 bn37 bp35
-Chronic kidney disease: what is disturbed | bc65 bn38 bp37
+Chronic kidney disease: what is disturbed | bc65 bn38 bp37 mb17
 Urea | bc63 bp38
 Urine over 24 hours | bc67 bp39
 Microalbuminuria | bk30 bn39
-Uric acid | bk32 bn36
+Uric acid | bk32 bn36 mb16
 Markers of myocardial infarction | bc74 bp25
-Markers of heart failure | bc75 bn27 bp27
+Markers of heart failure | bc75 bn27 bp27 mb19
 Ultrasensitive CRP and coronary risk | bc77 bk21 bp26
-Troponins | bc78 bn25
+Troponins | bc78 bn25 mb18
 Parathyroid hormone | bc79 bk48 bn43 bp45
 Where vitamin D3 is activated | bk47 bn44 bp40
 Calcitriol | bc80 bp42
-Calcitonin | bn45 bp43
+Calcitonin | bn45 bp43 mb21
 Calcium: needs and absorption | bn40 bp44
 Organs of the calcium balance | bc82 bk49
 Water of the body | bc89 bn46 bp46
-Water between cells and outside | bc91 bk40 bp47
+Water between cells and outside | bc91 bk40 bp47 mb23
 Plasma osmolarity | bc90 bc92 bn49 bp48
-Sodium | bc93 bn50 bp50
+Sodium | bc93 bn50 bp50 mb24
 Potassium | bc88 bp49

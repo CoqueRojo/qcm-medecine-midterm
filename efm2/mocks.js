@@ -36,6 +36,12 @@ window.EFM2MOCK = (() => {
       q: Array.from({ length: 28 }, (_, i) => ({ 3: 'sc08', 6: 'sc12', 14: 'sz04', 27: 'sk26', 28: 'sf23' })[i + 1] || 'ms' + two(i + 1)),
       key: 'ABD CD A ACD BC D AB AB AC CD BD CD AC A BD AC AD BD B D AB AB AD BC AB ABC D BCD'.split(' '),
       note: 'Questions 1 to 6 are on the heart, 7 to 16 on the chest, 17 to 22 on the digestive system, 23 to 28 on the endocrine glands. The list of question 4 is not in the lectures: read its correction.'
+    }],
+    bioc: [{
+      id: 'bioc-1', day: '2027-01-01', got: [25, 25], doubt: [],
+      q: Array.from({ length: 25 }, (_, i) => ({ 4: 'bk08', 20: 'bk47' })[i + 1] || 'mb' + two(i + 1)),
+      key: 'B BC AC CD BD CD A BD AD AD BC A A CD AC C AD CD CD AB B AB BC AC BD'.split(' '),
+      note: 'The questions follow the order of the lectures: before the analysis, hormones, liver, kidney, heart, calcium, water. In question 5, two answers are right: read its correction.'
     }]
   };
   const of = mid => PAPERS[mid] || [], paperOf = {}, open = q => !!(paperOf[q] && paperOf[q].doubt.includes(q));

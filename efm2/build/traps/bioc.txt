@@ -1,22 +1,24 @@
 @part bc
 @who Pr N. Kamal
-@papers Exam Jun 2023|Final 2023-24|Midterm 2025 (recalled)|Final 2025-26|Midterm 2026-27|Biochem MCQs set
-@note The chapters that are not on the final (lipids, electrophoresis, iron, acid-base) are left out.
-= Haemolysis and transport of the tubes | C1 | bc00 bc01 bc02 bk01 bk02 bn02 bn04 bn05 bm03 bc09 | Potassium and enzymes go up. Upright, dark, cool, under two hours.
+@papers Exam Jun 2023|Final 2023-24|Midterm 2025 (recalled)|Final 2025-26|Midterm 2026-27|Biochem MCQs set|Evalbox Dec 2026
+@note The chapters that are not on the final (lipids, electrophoresis, iron, acid-base) are left out. The mock exam of 1 January 2027 counts: its correction gave 20/20 on Evalbox.
+= Haemolysis and transport of the tubes | C1 | bc00 bc01 bc02 bk01 bk02 bn02 bn04 bn05 bm03 bc09 mb01 mb02 | Potassium and enzymes go up. Upright, dark, cool, under two hours.
 = T3, T4 and TSH | C2 | bc17 bc19 bc20 bk07 bk08 bn06 bm07 | T4 is the most secreted, T3 the most active and made in the tissues.
-= Thyroid synthesis | C2 | bc16 bk05 bk06 bm06 bn07 | Active pump, thyroperoxidase, thyroglobulin in the colloid.
-= Catecholamines and neuroblastoma | C3 | bc22 bc23 bc25 bc26 bm14 bm16 bn18 bn20 bk12 | Medulla, tyrosine, stress. Neuroblastoma = child.
-= Insulin and C-peptide | C4 | bc29 bc32 bc37 bm17 bm19 bm20 bn21 bn22 bc35 | Beta cells, together with C-peptide.
-= Cortisol, steroids, 21-hydroxylase | C5a | bn13 bm12 bc42 bc44 bn16 bk13 bn11 | From cholesterol, in the CORTEX.
-= Heart markers | C10 | bc74 bc75 bk20 bk21 bk22 bn25 bn27 | Troponin = infarction. BNP = heart failure. usCRP = risk.
+= Thyroid synthesis | C2 | bc16 bk05 bk06 bm06 bn07 mb03 | Active pump, thyroperoxidase, thyroglobulin in the colloid.
+= Antibodies of the thyroid | C2 | bc13 bn10 mb05 | Anti-TSH receptor = Graves' disease AND goiter (two right answers in the mock). Anti-peroxidase, anti-thyroglobulin = Hashimoto.
+= Catecholamines and the two tumours | C3 | bc22 bc23 bc25 bc26 bm14 bm16 bn18 bn20 bk12 mb09 mb10 | Medulla, tyrosine, stress. Neuroblastoma = child, pheochromocytoma = adult.
+= Insulin and C-peptide | C4 | bc29 bc32 bc37 bm17 bm19 bm20 bn21 bn22 bc35 mb11 mb12 | Beta cells, together with C-peptide.
+= Cortisol, steroids, 21-hydroxylase | C5a | bn13 bm12 bc42 bc44 bn16 bk13 bn11 mb06 mb08 | From cholesterol, in the CORTEX.
+= Heart markers | C10 | bc74 bc75 bk20 bk21 bk22 bn25 bn27 mb18 mb19 | Troponin = infarction. BNP = heart failure. usCRP = risk.
 = Kidney: creatinine and microalbuminuria | C8 | bk30 bk31 bn35 bn37 bn39 bc64 | Glomerulus, not tubule.
-= Calcium, PTH, vitamin D | C11 | bc79 bk48 bn43 bk47 bn44 bn45 bc80 | PTH raises calcium and lowers phosphate.
+= Calcium, PTH, vitamin D | C11 | bc79 bk48 bn43 bk47 bn44 bn45 bc80 mb21 | PTH raises calcium and lowers phosphate.
 # Medulla or cortex
 > The hormone is right, the layer of the adrenal gland is wrong.
 x bn13 "adrenal medullary hormone" | Cortisol = CORTEX (fasciculata).
 x bn18 "secreted by the adrenal cortex" | Catecholamines = MEDULLA.
 x bc42 "layers of the adrenal medulla" | The three layers are in the CORTEX.
 x bn12 "The adrenal medulla" | The medulla makes no steroid.
+x mb06 "synthesized by the adrenal medulla" | Steroids = CORTEX, ovary, testis, placenta.
 ! Steroid = cortex, from cholesterol. Catecholamine = medulla, from tyrosine.
 ~ C3 C5a C5b : medulla|cortex|cortical|glomerul|fascic|reticul
 a aibiocC5a-03 finbiocC5a-01 aibiocC5a-11 aibiocC5a-04
@@ -26,6 +28,7 @@ x bk08 "mainly secreted by the thyroid" | T4 is the most secreted.
 x bm07 "T4 is more active than T3" | T3 is the active one.
 x bk08 "converted to thyroxine" | T4 becomes T3, never the reverse.
 x bk07 "circulate in the blood in free form" | Mostly BOUND to proteins. The free part is the active part.
+x mb03 "iodinated by deiodinase" | The thyroid PEROXIDASE puts the iodine on. The deiodinase takes one off.
 ! T4 = the stock, T3 = the action. The arrow goes from 4 to 3.
 ~ C2 : T3|T4|thyrox|free|TSH|TRH
 a aibiocC2-05 finbiocC2-01 aibiocC2-04 finbiocC2-02
@@ -44,6 +47,9 @@ x bc26 "Hyperglycemia" | HYPOglycaemia calls the catecholamines.
 x bm14 "High blood pressure" | LOW pressure calls them.
 x bk29 "hypoparathyroidism" | In kidney failure calcium falls, so PTH rises: secondary HYPERparathyroidism.
 x bn36 "decreases in cases of kidney failure" | Uric acid stays in the blood: it INCREASES.
+x mb10 "Hyperglycemia" | Again: it is the LACK of sugar.
+x mb21 "hypercalcemic" | Calcitonin lowers calcium. PTH and calcitriol raise it.
+x mb22 "falsely decrease" | A long tourniquet gives a falsely HIGH calcium.
 x bk48 "hyperphosphatemic" | PTH throws the phosphate away.
 ! Ask "what is the body trying to repair?". Stress hormones answer to something too LOW.
 ~ C2 C3 C4 C7 C8 C11 C13 : increas|decreas|hyper|hypo|high|low
@@ -73,6 +79,8 @@ a aibiocC4-04 aibiocC4-05 finbiocC4-02 finbiocC4-03
 x bc75 "Troponin" | Infarction. Chronic heart failure = BNP and NT-proBNP.
 x bk21 "Natriuretic peptides" | Failure. Risk = ultrasensitive CRP.
 x bc77 "C-reactive protein (CRP)" | Only the ULTRASENSITIVE CRP.
+x mb09 "vanillylmandelic acid" | Urine VMA = neuroblastoma. Pheochromocytoma = metanephrines in the plasma.
+x mb15 "Aminotransferases" | Cytolysis. The cell is not dead in cholestasis.
 x bn33 "Unconjugated bilirubin" | Cholestasis = CONJUGATED bilirubin, ALP, GGT.
 ! Troponin = attack. BNP = pump. usCRP = future.
 ~ C10 C7 : troponin|BNP|CRP|CK|ALP|GGT|bilirubin|AST|ALT|LDH
@@ -91,6 +99,7 @@ a aibiocC8-03 aibiocC11-05 aibiocC11-10
 x bm03 "24 hours" | Two hours between the sample and the analysis.
 x bk31 "per kilogram of weight" | Volume of plasma cleared per unit of TIME.
 x bk22 "From the fourth hour" | The ultrasensitive troponin rises from the SECOND hour.
+x mb18 "within the first hour" | Two hours, even with the hypersensitive test.
 x bc90 "grams per liter" | Osmolarity counts particles: mosmol per litre.
 x bn46 "30%" | About 60 % of water in a man.
 ! List: 2 h for the tube, 2 h for troponin, 3 months for HbA1c, 60 % of water.
@@ -101,6 +110,7 @@ a finbiocC10-09 aibiocC10-02 finbiocC8-05 aibiocC13-01
 x bn48 "rich in sodium" | Inside = potassium. Outside = sodium and chloride.
 x bk40 "Potassium is released extracellularly by active transport" | The pump brings K+ IN and sends Na+ OUT.
 x bn50 "intracellular osmotic pressure" | Sodium holds the water OUTSIDE.
+x mb23 "hypertonic compartment to the hypotonic" | Water goes TO the hypertonic side.
 x bn47 "oncotic" | Oncotic = proteins. Ions make the OSMOTIC pressure.
 ! K+ in, Na+ out: write it at the top of the page.
 ~ C13 : intracell|extracell|sodium|potassium|oncotic|osmot
