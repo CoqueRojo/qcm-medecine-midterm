@@ -63,6 +63,20 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   const two = await p.evaluate(() => { const P = EFM2MOCK._t.PAPERS, l = P.vf, last = EFM2MOCK.homeCard(), ph = P.phy2, sm = P.sem1, bc = P.bioc; P.phy2 = []; P.sem1 = []; P.bioc = []; const h = EFM2MOCK.homeCard(); P.vf = [{ ...l[0], day: P.anat3[0].day }]; const same = EFM2MOCK.homeCard(); P.vf = []; const one = EFM2MOCK.homeCard(); P.vf = l; P.phy2 = ph; P.sem1 = sm; P.bioc = bc; return [h, same, one, last]; });
   ok(/#\/mock\/vf"/.test(two[0]) && /See the 2 mock exams/.test(two[0]) && /#\/mock\/anat3"/.test(two[1]) && /30 \/ 30/.test(two[2]) && !/See the/.test(two[2]) && /See the 5 mock exams/.test(two[3]), 'home: two papers, the last sent first, then the exam that comes first; the best mark', two);
   ok(await p.evaluate(() => { const n = Date.now; Date.now = () => Date.parse('2027-01-16T12:00:00+01:00'); const h = EFM2MOCK.homeCard(); Date.now = n; return h; }) === '', 'home: the card goes once the exam is over');
+  // one part only (SAM, 1 Jan 2027)
+  const cuts = await p.evaluate(() => Object.entries(EFM2MOCK._t.PAPERS).flatMap(([m, l]) => l.map(x => [m, x.q.length, EFM2MOCK._t.parts(m, x).map(c => c.id + c.q.length).join(' ')])));
+  ok(JSON.stringify(cuts) === JSON.stringify([['anat3', 30, 'neuro10 ent5 mx15'], ['vf', 25, 'vf19 fa6 renal4 digestive3 endocrine9 immune3'], ['phy2', 25, 'ren6 bio6 neu6 mus7'], ['sem1', 28, 'res10 car6 end6 dig6'], ['bioc', 25, 'pre2 hormones10 liver3 kidney2 heart2 calcium3 water3']]), 'the parts of each paper, none empty', cuts);
+  await go(p, '#/mock/anat3'); await p.click('[data-cut="ent"]');
+  const ent = await p.evaluate(() => ({ n: [...document.querySelectorAll('.mo-l li')].length, go: document.querySelector('[data-exam]').textContent, best: !!document.querySelector('.mo-b'), up: getComputedStyle(document.querySelector('.mo-l li')).counterIncrement, on: document.querySelector('.mo-c [aria-pressed=true]').dataset.cut }));
+  ok(ent.n === 5 && /6 min/.test(ent.go) && !ent.best && ent.up === 'n 16' && ent.on === 'ent', 'ENT only: 5 questions, 6 minutes, numbers of the paper, no mark yet', ent);
+  await p.click('[data-exam]'); await p.waitForTimeout(400); await p.evaluate(() => [...document.querySelectorAll('#app button')].find(x => /start/i.test(x.textContent)).click()); await p.waitForTimeout(400);
+  const se2 = await p.evaluate(() => { const P = EFM2MOCK._t.PAPERS.anat3[0].q.slice(15, 20), l = [...document.querySelectorAll('.evl-q')]; l.forEach((c, k) => { const q = EFM2._t.q(P[k]), right = q.a.map(a => q.o[a]); c.querySelectorAll('.opt').forEach(o => { if (right.includes(o.querySelector('.ot').textContent.trim())) o.click(); }); }); return l.length; });
+  await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]'); await p.waitForTimeout(600);
+  ok(se2 === 5 && await p.$('#app a[href="#/mock/anat3/ent"]'), 'ENT only: the 5 ENT questions, and the result goes back to the same part', se2);
+  await go(p, '#/mock/anat3/ent'); const b1 = await p.textContent('.mo-b'); await p.click('[data-cut=""]'); const b2 = await p.textContent('.mo-b');
+  ok(/on ENT: 5 \/ 5/.test(b1) && /mark: 30 \/ 30/.test(b2), 'the mark of a part is kept apart from the one of the paper', [b1, b2]);
+  await go(p, '#/s3/anat3/neuro'); ok(await p.isVisible('#app a[href="#/mock/anat3/neuro"]'), 'the page of a part opens its mock questions');
+  await go(p, '#/mock/anat3/neuro'); await p.click('[data-prac]'); await p.waitForTimeout(400); ok(await p.evaluate(() => EFM2._t.sess ? EFM2._t.sess().ids.length === 10 : /\/ ?10|of 10/.test(document.querySelector('#app').textContent)), 'Neuroanatomy only, one by one: 10 questions');
   ok(!p.errs.length, 'no page error', p.errs);
   for (const [t, o] of [['iPhone', devices['iPhone 13']], ['small phone', { viewport: { width: 320, height: 640 } }], ['iPad', devices['iPad (gen 7)']]]) {
     const q = await open(b, o, '#/mock/anat3'); await q.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));

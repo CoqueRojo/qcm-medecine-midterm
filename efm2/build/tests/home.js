@@ -4,8 +4,8 @@ const { chromium, devices } = require('playwright'), fs = require('fs'), vm = re
 const URL = 'http://localhost:8765/efm2/index.html', OUT = process.argv[2];
 const STUB = `let cb;window.EFM2Account={init(c,f){cb=f;setTimeout(()=>f({uid:'U1',name:'Test Person',email:'t@x.com'}),10)},signIn(){return Promise.resolve()},signOut(){cb(null);return Promise.resolve()},load(){return Promise.resolve(null)},save(){return Promise.resolve()}};`;
 let bad = 0; const ok = (c, m, i) => { if (!c) bad++; console.log((c ? 'PASS ' : 'FAIL ') + m, c || i === undefined ? '' : i); };
-const M = {}, box = { EFM2: { add: m => { M[m.id] = m; } } }; box.window = box;
-for (const f of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist']) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f + '.js'), 'utf8'), box);
+const M = {}, box = { EFM2: { add: m => { M[m.id] = m; }, more: (id, l) => { M[id].q.push(...l); } } }; box.window = box;
+for (const f of ['anat3', 'vf', 'phy2', 'sem1', 'bioc', 'hist', 'mid25']) vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../../data', f + '.js'), 'utf8'), box);
 async function open(b, opt, when, S) {
   const ctx = await b.newContext({ serviceWorkers: 'block', ...opt }), p = await ctx.newPage(); p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
   await p.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={apiKey:"x"};' }));

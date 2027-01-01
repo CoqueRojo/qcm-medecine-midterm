@@ -47,7 +47,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   const local = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('efm2-v1') || '{"q":{}}').q));
   check('slow network: site opens, saved progress merged', opened && local.includes('a3000'), JSON.stringify({ opened, local }));
   // 4. a chapter without prof questions does not lock the QCM at "0 questions"
-  await p.evaluate(() => location.hash = '#/s3/phy2/mus/exam/M4'); await p.waitForTimeout(400);
+  await p.evaluate(() => location.hash = '#/s3/phy2/mus/exam/M6'); await p.waitForTimeout(400);
   let t = await p.textContent('[data-go="practice"]'), note = await p.textContent('.nomatch').catch(() => '');
   check('chapter with no question: other chapters shown', /Start · [1-9]/.test(t) && /no prof question yet/.test(note), t + ' | ' + note);
   await p.evaluate(() => location.hash = '#/s3/phy2/mus/exam'); await p.waitForTimeout(300);
