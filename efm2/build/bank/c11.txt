@@ -73,13 +73,14 @@ H: Accretion: does the bone take or give?
 T: bp43
 #11:31
 Q: Regarding calcitonin:
++A It comes from the thyroid
 -B It is a hypercalcaemic hormone
 +C It lowers the reabsorption of calcium by the kidney
-+D It lowers the reabsorption of phosphate by the kidney
 +E It has a hypophosphataemic action
-E: Calcium and phosphate leave by the urine, and both fall in the blood (slide 17).
+E: It is made by the parafollicular cells of the thyroid. Calcium and phosphate leave by the urine, and both fall in the blood (slide 17).
 H: Which hormone raises calcium: PTH or calcitonin?
-N: The option left out is "thyroid origin": the official grid of 2016 does not count it, but slide 17 and the official key of 2019 say that it is TRUE.
+N: The official grid of 2016 does not count "thyroid origin", but slide 17 and the official key of 2019 say that it is TRUE: the course decides. The option left out is "lowers the reabsorption of phosphate by the kidney", right too.
+K: sl
 T: bp43
 #11:10
 Q: Calcitriol:
@@ -185,12 +186,13 @@ T: bc81
 #11:29
 Q: The role of calcium in the body:
 -A Bone resorption
++B Signal transduction
 -C Keeping the acid-base balance
 +D Bone mineralisation
-+E Nerve conduction
-E: It makes the bone hard and lets the nerves work. Resorption is the destruction of the bone, and the acid-base balance uses buffers.
-H: Resorption or mineralisation: where does calcium build?
-N: The option left out is "signal transduction": not counted in the official grid of 2016, although it is a true role of calcium.
+E: It makes the bone hard and takes part in the action of hormones (slide 3). Inside the cell it is a messenger: in the β cell, glucose makes calcium enter, and calcium gives the signal to release insulin (lecture on insulin, slides 8 and 9). Resorption is the destruction of the bone, and the acid-base balance uses buffers.
+H: Resorption or mineralisation: where does calcium build? And what enters the β cell just before insulin leaves it?
+N: The official grid of 2016 does not count "signal transduction", but the slides describe this role, and it is well known outside the course (calcium is a second messenger). The option left out is "nerve conduction", right too.
+K: sl
 T: bc81
 #11:19
 Q: Regarding the calcium in the blood:
