@@ -36,7 +36,7 @@ Stop, and think. The stool is pale, and the urine is dark. Before the liver, or 
 After. The road is closed. >> c ans && p .7
 @draw test
 Part four. The first test. >> c part && p .9
-Cholestasis? Always start with an ultrasound. Not the scanner, and not {ERCP|E R C P}. >> c cho && c@"ultrasound" ult && c@"scanner" sca && c@"ERCP" erc
+Cholestasis? Always start with an ultrasound. Not the scanner, and not {ERCP|E R C P}. >> c cho && c@"ultrasound" ult && c@"scanner" sca && c@"E" erc
 The ducts are wide? A stone, or a tumor. >> c wid && c@"stone" sto
 The ducts are normal? The problem is in the liver. >> c nrm && c@"problem" pro && p .3
 And pain, plus fever, plus jaundice? Cholangitis. An emergency! >> c pai && c@"fever" fev && c@"jaundice" jau && c@"Cholangitis" chl && p .5
