@@ -33,15 +33,15 @@ ok(!M.bioc.q.some(x => x.id === 'bp06') && q.n === 3 && q.src.includes('Biochem 
     await p.click('[data-go="practice"]'); await p.waitForTimeout(500);
     const show = async id => { await p.evaluate(id => { const s = JSON.parse(localStorage.getItem('efm2-sess')); Object.assign(s, { ids: [id], i: 0, perm: {}, sel: {}, chk: {} }); localStorage.setItem('efm2-sess', JSON.stringify(s)); }, id); await p.reload(); await p.waitForSelector('.opt'); };
     await show('bp03');
-    ok(/comes back in 6 papers/i.test(await p.textContent('.qmeta')) && !await p.$('.agn'), `${tag} before the answer: the tag, not the other versions`);
+    ok(/comes back in 8 papers/i.test(await p.textContent('.qmeta')) && !await p.$('.agn'), `${tag} before the answer: the tag, not the other versions`);
     await p.click('.opt >> nth=0'); await p.click('[data-check]'); await p.waitForSelector('.agn');
     ok(!await p.isVisible('.agn li'), `${tag} the list is closed at first`);
     await p.click('.agn summary'); const l = await p.$$eval('.agn li', l => l.map(x => x.innerText));
-    ok(l.length === 5 && l.every(x => /✓/.test(x)) && /Exam Jun 2023/.test(l[0]), `${tag} the 5 other versions with their right options`);
+    ok(l.length === 7 && l.every(x => /✓/.test(x)) && /Exam Jun 2023/.test(l[0]), `${tag} the 7 other versions with their right options`);
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${tag} nothing runs off the screen`);
     await p.locator('.agn').scrollIntoViewIfNeeded(); await p.screenshot({ path: `${OUT}/repeats-${tag}.png`, fullPage: true });
-    await show('bc09'); await p.click('.opt >> nth=0'); await p.click('[data-check]'); ok(await p.$$eval('.agn li', l => l.length) === 5, `${tag} the same list from another version`);
-    await show('bp05'); await p.click('.opt >> nth=0'); await p.click('[data-check]'); ok(!await p.$('.agn'), `${tag} no list for a question asked once`);
+    await show('bc09'); await p.click('.opt >> nth=0'); await p.click('[data-check]'); ok(await p.$$eval('.agn li', l => l.length) === 7, `${tag} the same list from another version`);
+    await show('bc03'); await p.click('.opt >> nth=0'); await p.click('[data-check]'); ok(!await p.$('.agn'), `${tag} no list for a question asked once`);
     ok(!errs.length, `${tag} no page error ${errs.join(' | ')}`);
     await ctx.close();
   }

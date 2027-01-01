@@ -71,6 +71,9 @@ for t_, rs in merges:
     if any(KEY[r][2] == 'OFF' for r in rs): x['ks'] = 'off'
 for x in D['q']:   # the bank gives the official key of June 2023: same answers as the site, question by question
     if any(s.startswith('Exam Jun 2023') for s in x['src']): x['ks'] = 'off'
+# warnings of old questions that the official keys of the bank now settle
+ids['bp11'].update(ks='sl', e="Cortisol and testosterone are steroid hormones; adrenaline is a catecholamine. Pregnenolone is only the first step made from cholesterol: a precursor, not a hormone. The official keys of June 2019 and June 2023 also leave it out.")
+ids['bc27'].update(ks='sl', e="The slides list 3 catecholamines: dopamine, noradrenaline and adrenaline. The official key of June 2023 also counts dopamine. Renin is an enzyme made by the kidney.")
 order = [c['id'] for c in D['chapters']]
 if err: print('\n'.join(err)); print(len(err), 'problems, nothing written'); sys.exit(1)
 res = []

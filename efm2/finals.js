@@ -79,11 +79,13 @@
   // a question that may come: 1 to 3 right options, no mock paper, no TD. A prof question marked "check with the prof" stays:
   // most of them come from papers without a key (Midterm 2025-26), and the correction says so
   // nor a paper of a former prof (OTHER), even in a chapter of the exam (SAM, 28 Dec 2026: only what can come this year)
-  const usable = q => !OTHER.has(q.id) && (isProf(q) || q.nc || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
+  const usable = q => !OTHER.has(q.id) && !q.ns && (isProf(q) || q.nc || ((q.cat === 'gen' || q.cat === 'cas') && q.ks !== 'warn')) && q.a.length && q.a.length < q.o.length && !(isProf(q) && q.src.length && q.src.every(x => /mock|student/i.test(x)));
   // a real question of this year's prof whose correction is sure: an official key, or an answer that the slides give without any doubt.
+  // q.ns: an old real question on a point that is no longer on the slides (question bank 2016-2023): it stays in its chapter, never in an exam
   // DOUBT: the key is discussed, wrong, or beyond the course · OTHER: papers of former profs (q.nc = author not confirmed: not a prof question)
   const DOUBT = new Set(('a3008 a3043 a3070 a3071 a3073 a3240 a3315 a3317 a3320 a3322 a3325 mv01 mv13 mv22 mp09 mp16 vfmid01 vfmid04 vfmid07 vfmt07 vfmt08 vfmt12 vfem12 vfmid10 fa01 fa03 pr18 pr44 pc16 '
-    + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bc27 bk16 bp35 bp37 hm08').split(' '));
+    + 'sz14 sc02 sc09 sd17 sd27 sd32 me15 sf24 sf29 bk06 bc25b bk16 bp35 bp37 hm08 '
+    + 'bo0123 bo0218 bo0413 bo0722 bo0729 bo1120 bo1227 bo1229 bo1235').split(' '));
   const OTHER = new Set(('se01 se10 se11 se12 se13 se14 se15 se20 se21 se22 se23 se30 se40 se41 se42 se43 se50 se51 sd00 sd01 sd02 sd06 sd07 sd09 sd11 sd12 sd13 sd19 sd20 sd23 sd28 '
     + 'pc22 pc23 pc24 pc25 pc26 pc27').split(' '));
   const sure = q => isProf(q) && usable(q) && !DOUBT.has(q.id);

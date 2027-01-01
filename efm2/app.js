@@ -3114,7 +3114,7 @@ const EFM2 = (() => {
         }
         for (const g of groups) {
           let qs = [], sums = [], nq = 0;
-          for (const c of g.cs) { const cq = m.q.filter(q => q.ch === c.id && q.cat !== 'other'); qs = qs.concat(cq); sums = sums.concat(chSums(mm.id, s.id, c.id)); nq += Math.min(cq.length, 40); }
+          for (const c of g.cs) { const cq = m.q.filter(q => q.ch === c.id && q.cat !== 'other' && !/^bo\d/.test(q.id));   /* not the question bank 2016-2022 (1 Jan 2027): the days already planned keep their length */ qs = qs.concat(cq); sums = sums.concat(chSums(mm.id, s.id, c.id)); nq += Math.min(cq.length, 40); }
           if (!qs.length && !sums.length) continue;
           const np = Math.max(1, sums.length), base = { mm, m, s, c: g.cs[0], cs: g.cs, code: g.b, title: lecTitle(g.cs), qs, sums, lk: `L|${mm.id}|${g.b}` };
           // 1st pass: about 20 min a summary part (a whole chapter when it has no parts) and 1.5 min a prof question (40 a chapter at most)
