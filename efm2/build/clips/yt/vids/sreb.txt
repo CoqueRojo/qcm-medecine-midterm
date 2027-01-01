@@ -1,0 +1,72 @@
+!title: Examine the chest
+!sub: Semiology 1 · Respiratory 2
+!true: (1, 4)
+@draw hook
+No scanner. No X-ray. >> c noo && p .2
+Only your eyes, your hands, and your ears. >> c eye && c@"hands" han && c@"ears" ear && p .2
+And it is enough to find water, or air. >> c eno && c@"water" wat && p .3
+Examine the chest. >> c title && p .3
+Respiratory semiology, chapter two. >> c chap && p 1.6
+@draw look
+Part one. Look. >> c part && p .9
+Count for one minute. Twelve to twenty is normal. >> c cou && c@"Twelve" twe
+Now, he has no air. The neck muscles pull. The skin goes in, between the ribs. >> c now && c@"neck" nec && c@"skin" ski
+He leans forward, his hands on his knees. The tripod. >> c lea && c@"tripod" tri
+The nose opens. The lips close, like for a candle. >> c nos && c@"lips" lip
+He is blue, and confused. Hospital, now! >> c blu && c@"Hospital" hos && p .3
+And the shape. Round, like a barrel. Too much air inside. >> c sha && c@"barrel" bar && p .5
+@draw far
+Part two. Look far from the chest. >> c part && p .9
+Round nails. Put two nails together. The small window is gone. This is clubbing. >> c rou && c@"window" win && c@"clubbing" clu
+It does not hurt. Think of a long lack of oxygen. >> c doe && c@"oxygen" oxy
+But if it hurts, with large hands and swollen joints? Pierre Marie. Search a cancer. >> c but && c@"Pierre" pie && c@"cancer" can && p .3
+Now, the eye. A small pupil, a low eyelid, and no sweat. Horner. >> c eye && c@"low" low && c@"no" swe && c@"Horner" hor
+The tumor is at the top of the lung. >> c top && p .5
+@draw touch
+Part three. Touch. >> c part && p .9
+Two hands on his back. He says, forty four. You feel his voice. >> c two && c@"forty" for && c@"feel" fee
+Solid lung carries the voice. It goes up. Pneumonia. >> c sol && c@"up" up && c@"Pneumonia" pne
+Water stops it. Air stops it. It goes down. >> c wat && c@"Air" air && c@"down" dow && p .5
+@draw quiz1
+Stop, and think. The voice goes down. Pneumonia, or pleurisy? >> c q && c@"Pneumonia" a && c@"pleurisy" b && p 2.6
+Pleurisy. The water stops the voice. >> c ans && p .7
+@draw knock
+Part four. Knock. >> c part && p .9
+One finger is flat. The other one knocks. >> c one && c@"knocks" kno
+It is dull, like a wall. Water, or a solid lung. >> c dul && c@"Water" wat
+It is hollow, like a drum. Too much air. Pneumothorax, or emphysema. >> c hol && c@"Pneumothorax" pnx && c@"emphysema" emp
+Careful. The heart, and the liver, are always dull. >> c car && c@"liver" liv && p .5
+@draw listen
+Part five. Listen. >> c part && p .9
+Normal. A soft sound, like leaves. >> c nor && c@"leaves" lea
+Fine crackles, like velcro. Fibrosis, or water in the lung. >> c fin && c@"Fibrosis" fib
+Coarse crackles, like cereal in milk. Mucus. >> c coa && c@"Mucus" muc
+A whistle. Asthma. >> c whi && c@"Asthma" ast
+And an asthma with no sound at all? Life in danger! >> c sil && c@"danger" dan && p .5
+@draw table
+Put it together. >> c put && p .3
+Pneumonia. The voice is up. It is dull. And the breath is loud. >> c pne && c@"dull" p2 && c@"loud" p3
+Water. The voice is down. It is dull. No sound. >> c wat && c@"dull" w2 && c@"No" w3
+Air. The voice is down. It is hollow. No sound. >> c air && c@"hollow" a2 && c@"No" a3 && p .5
+@draw exam
+True, or false? >> c part && p .9
+Fifteen breaths a minute is a severe dyspnea. >> c q1 && p 2.4
+False. It is normal. >> c a1 && p .7
+Painful clubbing, and large hands. Pierre Marie. >> c q2 && p 2.4
+True. Simple clubbing does not hurt. >> c a2 && p .7
+Horner. The pupil is large. >> c q3 && p 2.4
+False. Small pupil, low eyelid. >> c a3 && p .7
+Emphysema is dull. >> c q4 && p 2.4
+False. It is hollow, full of air. >> c a4 && p .7
+Pneumothorax. The voice goes down. >> c q5 && p 2.4
+True. Like water. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Tripod, blue, confused. Hospital. >> c k1
+Two. Small pupil, low eyelid. The top of the lung. >> c k2
+Three. Solid lung, voice up. Water and air, voice down. >> c k3
+Four. Dull, water or solid. Hollow, air. >> c k4
+Five. Velcro, fibrosis. Whistle, asthma. >> c k5 && p .5
+@draw end
+Two hands, and two ears. Now, they are your scanner. >> c two && c@"scanner" sca
+And they have no battery. >> c bat && p 4.5

@@ -1,0 +1,69 @@
+!title: Cough, blood, pain and breath
+!sub: Semiology 1 · Respiratory 1
+!true: (2, 4)
+@draw hook
+He coughs, in front of you. >> c cou && p .2
+Do you stop his cough? Careful! >> c sto && c@"Careful" car && p .2
+A cough cleans the lung. So first, ask questions. >> c cle && c@"ask" ask && p .3
+Cough, blood, pain, and breath. >> c title && p .3
+Respiratory semiology, chapter one. >> c chap && p 1.6
+@draw where
+Part one. The cough. >> c part && p .9
+Who can start a cough? The ear, the throat, the trachea, and its first branches. >> c who && c@"ear" ear && c@"throat" thr && c@"trachea" tra && c@"branches" bra
+And outside the lung too. The pleura, the heart bag, the diaphragm, and the stomach. >> c out && c@"pleura" ple && c@"bag" per && c@"diaphragm" dia && c@"stomach" sto && p .3
+A bone? Never. The skin? Never. >> c bon && c@"skin" ski && p .5
+@draw time
+How long? Under three weeks, acute. Over eight weeks, chronic. >> c how && c@"Under" acu && c@"Over" chr && p .3
+Acute. A cold, a bronchitis, a pneumonia, an asthma attack. And the pleura. >> c a1 && c@"bronchitis" a2 && c@"pneumonia" a3 && c@"asthma" a4 && c@"pleura" a5
+Chronic. Chronic bronchitis, wide bronchi, tuberculosis, cancer. >> c c1 && c@"wide" c2 && c@"tuberculosis" c3 && c@"cancer" c4
+At night, think of asthma, or stomach acid. In the morning, the bronchi clean themselves. >> c nig && c@"acid" aci && c@"morning" mor && p .5
+@draw quiz1
+Stop, and think. Chronic bronchitis. Is it a cause of acute cough? Yes, or no? >> c q && c@"Yes" a && c@"no" b && p 2.6
+No. It is chronic! >> c ans && p .7
+@draw spit
+Part two. What comes out? >> c part && p .9
+Clear, mucus. Yellow or green, pus. >> c cle && c@"Yellow" yel
+Small pearls, asthma. And pink foam, water in the lungs. >> c sml && c@"pearls" pea && c@"pink" pin && p .3
+And one day, suddenly, a cup full of pus comes out of the mouth. This is a vomica. >> c sud && c@"cup" cup && c@"vomica" vom
+Clear like water, a hydatid cyst. Chocolate, an amoebic abscess. >> c hyd && c@"Chocolate" cho && p .5
+@draw blood
+Part three. Blood. >> c part && p .9
+From the lung. Red, with foam, during a cough. Hemoptysis. >> c lun && c@"foam" foa && c@"Hemoptysis" hem
+From the stomach. Dark, with food, during vomiting. This is not hemoptysis. >> c sto && c@"food" foo && c@"not" not && p .3
+Think of cancer, and tuberculosis. And even a little blood is an emergency. >> c thi && c@"tuberculosis" tub && c@"emergency" eme && p .5
+@draw pain
+Part four. Chest pain. >> c part && p .9
+The lung does not hurt. The pleura does. >> c lun && c@"pleura" ple
+First, search the killers. It presses, and goes to the arm, and the jaw. The heart. >> c fir && c@"presses" pre && c@"heart" hea
+One sudden stab. Pneumothorax. >> c sta && c@"Pneumothorax" pnx
+After a long time in bed, a clot in the lung. >> c bed && c@"clot" clo
+It tears, to the back. The aorta opens. >> c tea && c@"aorta" aor
+And he feels better when he leans forward? Pericarditis. >> c lea && c@"Pericarditis" per && p .5
+@draw breath
+Part five. He has no air. Dyspnea. >> c part && p .9
+Hard to breathe in, the block is high. Hard to breathe out, it is low. Asthma. >> c inn && c@"high" hig && c@"out" out && c@"Asthma" ast
+Is it sudden? Asthma, or a toy in the bronchus. >> c sud && c@"toy" toy
+He cannot lie flat. Orthopnea. Think of the heart. >> c fla && c@"heart" hea && p .3
+How bad is it? Zero, only with sport. Four, he cannot leave his house. >> c how && c@"Zero" zer && c@"Four" fou && p .5
+@draw exam
+True, or false? >> c part && p .9
+The pleura can start a cough. >> c q1 && p 2.4
+True. >> c a1 && p .9
+A cough for six weeks. It is chronic. >> c q2 && p 2.4
+False. You need more than eight weeks. >> c a2 && p .7
+A sudden cup of pus, during a cough. It is a vomica. >> c q3 && p 2.4
+True. >> c a3 && p .9
+Blood with food, during vomiting. It is hemoptysis. >> c q4 && p 2.4
+False. It comes from the stomach. >> c a4 && p .7
+A toy in the bronchus gives a sudden dyspnea. >> c q5 && p 2.4
+True. Like asthma. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Acute, under three weeks. Chronic, over eight. >> c k1
+Two. A cup of pus, a vomica. >> c k2
+Three. Blood with a cough. Cancer, tuberculosis. Always an emergency. >> c k3
+Four. A sudden stab, pneumothorax. He leans forward, pericarditis. >> c k4
+Five. Hard in, high. Hard out, low. >> c k5 && p .5
+@draw end
+Now you know. You don't stop the cough. You listen to it. >> c now && c@"listen" lis
+And the lung says, thank you. >> c tha && p 4.5

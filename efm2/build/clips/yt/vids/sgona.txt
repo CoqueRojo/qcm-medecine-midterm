@@ -1,0 +1,68 @@
+!title: Testis and ovary, the whole chapter
+!sub: Semiology 1 · Endocrine 5
+!true: (3, 5)
+@draw hook
+He is eighteen. No beard. No puberty. >> c eig && c@"beard" bea && p .2
+And one strange detail. He cannot smell his coffee. >> c str && c@"smell" sme && p .3
+This detail gives the name of the disease. >> c det && p .3
+The gonads. >> c title && p .3
+Endocrine semiology, chapter five. >> c chap && p 1.6
+@draw boss
+Part one. The boss, and the worker. >> c part && p .9
+The boss is in the brain. The worker is the testis, or the ovary. >> c bos && c@"worker" wor
+The worker is broken? The boss shouts. {LH|L H} and {FSH|F S H} go up. This is primary. >> c br1 && c@"shouts" shu && c@"primary" pri
+The boss is broken? Nobody shouts. {LH|L H} and {FSH|F S H} are low, or normal. This is secondary. >> c br2 && c@"low" low && c@"secondary" sec && p .5
+@draw man
+Part two. The man. >> c part && p .9
+Testosterone builds the muscle, the bone, and the beard. And it gives desire. >> c tes && c@"bone" bon && c@"desire" des
+Now, take it away. No strength. Weak bones. Less hair. Low desire. >> c tak && c@"Weak" wea && c@"Less" les && c@"Low" low
+The testes are small. And the breasts grow. >> c sma && c@"breasts" bre && p .3
+Examine him. Are there two? How big? Is it painful? Is there a hard lump? >> c exa && c@"two" two && c@"big" big && c@"painful" pai && c@"lump" lum && p .5
+@draw names
+Part three. Three names. >> c part && p .9
+A tall man, with breasts, and small testes. Klinefelter. {XXY|X X Y}. >> c kli && c@"Klinefelter" kln
+A short woman, with a wide neck, and no periods. Turner. One {X|X} only. And listen to the heart. >> c tur && c@"Turner" tun && c@"heart" hea
+No puberty, and no smell. Kallmann. This is our young man. >> c kal && c@"Kallmann" kan && p .5
+@draw quiz1
+Stop, and think. In Turner, is {FSH|F S H} high, or low? >> c q && c@"high" a && c@"low" b && p 2.6
+High. The ovary is broken, so the boss shouts. >> c ans && p .7
+@draw meno
+Part four. The woman. >> c part && p .9
+At fifty, the ovary stops. Menopause. >> c fif && c@"Menopause" men
+She is hot, at night. It is dry, and it hurts. And urine problems. >> c hot && c@"dry" dry && c@"urine" uri
+Estrogen is low. {FSH|F S H} and {LH|L H} are high. >> c est && c@"high" hig
+Before forty, it is too early. Think of chemotherapy, or Turner. >> c ear && c@"chemotherapy" che && p .5
+@draw amen
+Part five. No periods. >> c part && p .9
+First. Always first. A pregnancy test! >> c fir && c@"pregnancy" pre && p .2
+Then, the hormones. Thyroid, prolactin, {FSH|F S H}, and {LH|L H}. >> c hor && c@"prolactin" prl && c@"and" fsh
+She dances every day. And she eats little. >> c dan && c@"eats" eat
+The brain says, no energy for a baby. And it stops everything. >> c bra && c@"stops" sto
+Her bones become weak. >> c bon && p .5
+@draw pcos
+Part six. Too many male hormones. >> c part && p .9
+Irregular periods. Hair, and acne. And many small cysts on the ovary. >> c irr && c@"Hair" hai && c@"cysts" cys
+You need two signs of three. {PCOS|P C O S}. >> c two && c@"P" pco
+No baby after one year? Look at both. The woman, and the man. >> c bab && c@"both" bot && p .5
+@draw exam
+True, or false? >> c part && p .9
+In a man. The pituitary is sick. Testosterone is low, and {LH|L H} is low. >> c q1 && p 2.4
+True. The boss is broken. Secondary. >> c a1 && p .7
+Klinefelter is a secondary disease. >> c q2 && p 2.4
+False. The testis is broken. Primary. >> c a2 && p .7
+Menopause gives dryness, and urine problems. >> c q3 && p 2.4
+True. >> c a3 && p .9
+No periods, for six months. First, a scanner. >> c q4 && p 2.4
+False. First, a pregnancy test. >> c a4 && p .7
+In Kallmann, {LH|L H} is low. >> c q5 && p 2.4
+True. And he does not smell. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The worker is broken. {LH|L H} and {FSH|F S H} go up. >> c k1
+Two. The boss is broken. Low, or normal. >> c k2
+Three. Klinefelter, tall. Turner, short. Kallmann, no smell. >> c k3
+Four. Menopause. Hot, dry, and {FSH|F S H} is high. >> c k4
+Five. No periods. Pregnancy test first. >> c k5 && p .5
+@draw end
+Now he takes his hormone. His voice changes. His beard grows. >> c now && c@"beard" bea
+And his coffee? Still no smell. But it is hot. >> c cof && c@"Still" sti && p 4.5

@@ -1,0 +1,59 @@
+!title: Angina pectoris
+!sub: Semiology 1 · Cardio 4
+!true: (2, 5)
+@draw hook
+He climbs the stairs. A big weight, on his chest. He stops. >> c cli && c@"weight" wei && c@"stops" sto && p .2
+Two minutes later, nothing. He goes to work. >> c two && p .2
+Do you worry? >> c wor && p .3
+Angina pectoris. >> c title && p .3
+Cardiovascular semiology, chapter four. >> c chap && p 1.6
+@draw pain
+Part one. The pain. >> c part && p .9
+The muscle of the heart is hungry. Not enough blood. >> c mus && c@"blood" blo
+It squeezes, in the middle of the chest. It goes to the arm, the neck, the jaw, and the back. >> c squ && c@"arm" arm && c@"jaw" jaw
+He shows it with his fist. Not with one finger. >> c fis && c@"finger" fin && p .5
+@draw alive
+Part two. Inside the muscle. >> c part && p .9
+The arteries run outside. So the inside layer suffers first. >> c art && c@"inside" ins
+No oxygen. The cell rings the alarm. Adenosine, and bradykinin. Pain! >> c nox && c@"Adenosine" ade && c@"Pain" pai
+In angina, the muscle suffers, but it lives. In a heart attack, it dies. >> c ang && c@"lives" liv && c@"dies" die && p .5
+@draw stable
+Part three. Three types. >> c part && p .9
+Stable. A plate closes more than seventy percent of the artery. >> c sta && c@"seventy" sev
+At rest, it is enough. On the stairs, it is not. He stops, and the pain stops. >> c res && c@"stairs" sta2 && c@"stops" sto && p .3
+Unstable. The plate breaks. A clot sits on it. >> c uns && c@"clot" clo
+It hurts at rest, at any time. And it is an emergency! A heart attack is coming. >> c any && c@"emergency" eme && p .3
+Prinzmetal. No plate, no clot. The artery closes itself. A spasm. Often, at night. >> c pri && c@"spasm" spa && c@"night" nig && p .5
+@draw quiz1
+Stop, and think. It hurts in bed, and rest does nothing. Stable, or unstable? >> c q && c@"Stable" a && c@"unstable" b && p 2.6
+Unstable. Hospital, now. >> c ans && p .7
+@draw ecg
+Part four. The {ECG|E C G}. >> c part && p .9
+Stable, and unstable. This line goes down. Only the inside layer suffers. >> c sta && c@"down" dow && c@"Only" onl
+Prinzmetal. The line goes up. All the wall suffers. >> c pri && c@"up" up && c@"All" all && p .5
+@draw drug
+Part five. The drugs. >> c part && p .9
+Nitroglycerin, under the tongue. It opens the artery. And it works in the three types. >> c nit && c@"opens" ope && c@"three" thr
+Aspirin, against the clot. Beta blockers, to slow the heart. Calcium blockers, for the spasm. >> c asp && c@"Beta" bet && c@"Calcium" cal && p .5
+@draw exam
+True, or false? >> c part && p .9
+Angina kills a part of the muscle. >> c q1 && p 2.4
+False. It suffers, but it lives. >> c a1 && p .7
+Stable angina stops with rest. >> c q2 && p 2.4
+True. >> c a2 && p .9
+Unstable angina is only with effort. >> c q3 && p 2.4
+False. Any time, even in bed. >> c a3 && p .7
+In Prinzmetal, the {ST|S T} line goes down. >> c q4 && p 2.4
+False. It goes up. >> c a4 && p .7
+Nitroglycerin works in the three types. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. It squeezes, in the middle. Arm, and jaw. >> c k1
+Two. The muscle suffers, but it lives. >> c k2
+Three. Stable. Effort, then rest, and it stops. >> c k3
+Four. Unstable. A clot. Emergency. >> c k4
+Five. Prinzmetal. A spasm, at night. {ST|S T} goes up. >> c k5 && p .5
+@draw end
+So, do you worry? Yes. Today, he sees the doctor. >> c so && c@"doctor" doc
+And tomorrow, he climbs the stairs. Slowly. >> c tom && c@"Slowly" slo && p 4.5

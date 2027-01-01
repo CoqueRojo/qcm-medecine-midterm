@@ -1,0 +1,90 @@
+!title: The adrenal glands
+!sub: Semiology 1 · Endocrine 4
+!true: (1, 3, 5)
+@draw hook
+A big belly. A round, red face. But thin arms, and thin legs. Strange. >> c big && c@"round" rou && c@"thin" thi && p .2
+And this man? He was never in the sun. But his skin is brown. >> c man && c@"brown" bro && p .2
+Two small glands, on top of the kidneys, can do both. >> c two && c@"both" bot && p .2
+The adrenal glands. >> c title && p .3
+Endocrine semiology, chapter four. >> c chap && p 1.6
+@draw gland
+Part one. Salt, sugar, sex. >> c part && p .9
+Open the gland. Three layers outside. Aldosterone, for the salt. Cortisol, for the sugar. And weak sex hormones. >> c ope && c@"Aldosterone" ald && c@"Cortisol" cor && c@"weak" wea
+In the middle, adrenaline. >> c mid && p .3
+Two bosses. Cortisol listens to the pituitary, with {ACTH|A C T H}. >> c bos && c@"pituitary" pit && c@"A" act
+But aldosterone listens to the kidney, and to potassium. Remember this. It is a key, later. >> c kid && c@"Remember" rem && p .5
+@draw cush
+Part two. Too much cortisol. Cushing. >> c part && p .9
+The face is round, like the moon. There is a hump on the neck. >> c moo && c@"hump" hum
+The belly is big, with large purple lines. >> c bel && c@"purple" pur
+But the muscles of the arms and legs melt. Think of an orange, on two toothpicks. >> c mel && c@"orange" ora
+And he gains weight. He does not lose it. >> c gai && p .4
+@draw whyc
+Why? Cortisol burns the muscle. It opens the skin. And it eats the bone. >> c mus && c@"opens" ski && c@"eats" bon
+High pressure. High sugar. Infections, and clots. >> c pre && c@"sugar" sug && c@"Infections" inf
+And the mind. Too happy, or so sad that he thinks of suicide. >> c min && c@"sad" sad && p .5
+@draw prove
+Part three. Prove it. >> c part && p .9
+Before all, ask about steroids. Pills, creams, injections. It is the first cause. >> c ste && c@"first" fir
+Step one. Is cortisol too high? Urine of one day. Saliva at midnight. Or one milligram of dexamethasone, in the evening. >> c one && c@"Urine" uri && c@"Saliva" sal && c@"one milligram" dex
+In the morning, a normal gland is quiet. The Cushing gland does not listen. >> c mor && c@"not" not && p .3
+Step two. Who did it? Look at {ACTH|A C T H}. >> c wo && c@"Look" loo
+Low. The adrenal works alone. Take a scan of the adrenal. >> c low && c@"scan" sca
+High, or normal. Most often, the pituitary. We call it Cushing disease. Sometimes, a cancer of the lung. >> c hig && c@"Cushing" dis && c@"cancer" can && p .5
+@draw quiz1
+Stop, and think. Cushing, with a low {ACTH|A C T H}. Where do you look? The adrenal, or the pituitary? >> c q && c@"The adrenal" a && c@"or" b && p 2.6
+The adrenal. The pituitary is asleep. >> c ans && p .7
+@draw addi
+Part four. Not enough. >> c part && p .9
+He is tired, and more in the evening. He loses weight. He does not want to eat. >> c tir && c@"loses" los && c@"eat" eat
+When he stands up, the pressure falls. >> c sta && c@"falls" fal
+He wants salt. >> c sal
+And the skin is dark. The elbows, the lines of the hand, and the gums. >> c dar && c@"lines" lin && c@"gums" gum
+Addison disease. The body attacks the gland. It is autoimmune. >> c add && c@"attacks" att && c@"autoimmune" aut && p .5
+@draw dark
+Dark, or pale? >> c dp && p .2
+The adrenal is broken. {ACTH|A C T H} is very high, and it paints the skin. No aldosterone. So sodium goes down, and potassium goes up. >> c adr && c@"A" ac1 && c@"aldosterone" al1 && c@"potassium" k1
+The pituitary is broken. No {ACTH|A C T H}. He is pale. But the kidney still orders aldosterone. So potassium is normal. >> c pit && c@"No" ac2 && c@"kidney" al2 && c@"potassium" k2 && p .5
+@draw test
+The test. Cortisol, at eight in the morning. Under five, not enough. Over eighteen, no problem. >> c cor && c@"Under" und && c@"Over" ove
+Between the two? Push the gland, with Synacthen. A good gland goes over eighteen. >> c bet && c@"Push" pus && c@"good" goo && p .5
+@draw crisis
+Part five. The crisis. >> c part && p .9
+He is weak, but he lives. Then, an infection, a surgery. Or he stops his pills. >> c wea && c@"infection" inf && c@"stops" sto
+Belly pain, vomiting, confusion. It looks like a surgical belly. >> c pai && c@"vomiting" vom && c@"surgical" sur
+And the pressure falls to the ground. >> c fal
+Give hydrocortisone, now. Do not wait for the lab. >> c giv && c@"wait" wai && p .5
+@draw conn
+Part six. Too much salt. Conn. >> c part && p .9
+A small tumour makes aldosterone. The kidney keeps the salt. So the pressure goes up. >> c tum && c@"salt" sal && c@"pressure" pre
+And it throws away potassium. Cramps, and weak muscles. >> c pot && c@"Cramps" cra
+In the blood, aldosterone is high, and renin is low. >> c blo && c@"renin" ren && p .5
+@draw pheo
+Part seven. Attacks. >> c part && p .9
+She is fine. And suddenly, a terrible headache. She sweats. Her heart jumps. >> c fin && c@"headache" hed && c@"sweats" swe && c@"heart" hea
+The pressure explodes. Then, everything stops. >> c exp && c@"stops" sto
+A tumour of the medulla throws adrenaline. Phaeochromocytoma. >> c tum && c@"throws" thr
+So sugar goes up too. But the eyes are normal. >> c sug && c@"eyes" eye
+Ask for metanephrines. And remember. It is a high pressure that you can cure. >> c ask && c@"cure" cur && p .5
+@draw exam
+True, or false? >> c part && p .9
+Cushing disease depends on {ACTH|A C T H}. >> c q1 && p 2.4
+True. Disease means pituitary. >> c a1 && p .7
+In Cushing, the patient loses weight. >> c q2 && p 2.4
+False. Moon face, purple lines, thin limbs. But he gains weight. >> c a2 && p .7
+Addison is an autoimmune disease. >> c q3 && p 2.4
+True. And cortisol is low, {ACTH|A C T H} is high. >> c a3 && p .7
+A pale patient has an adrenal problem. >> c q4 && p 2.4
+False. Dark is adrenal. Pale is pituitary. >> c a4 && p .7
+Headache, sweating, and attacks of high pressure. Phaeochromocytoma. >> c q5 && p 2.4
+True. It was asked two times. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Cushing. Big trunk, thin limbs, purple lines. >> c k1
+Two. Addison. Dark, low pressure, high potassium. >> c k2
+Three. In a crisis, treat first. >> c k3
+Four. Conn. High pressure, and low potassium. >> c k4
+Five. Headache, sweating, heart. Metanephrines. >> c k5 && p .5
+@draw end
+So, two small hats, on two kidneys. >> c so && c@"two kidneys" kid
+Too much, and you are an orange on toothpicks. Not enough, and you dream of salt. >> c too && c@"Not" not && c@"salt" sal && p 4.5

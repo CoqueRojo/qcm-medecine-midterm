@@ -1,0 +1,63 @@
+!title: Look at the patient
+!sub: Semiology 1 · Cardio 1
+!true: (2, 4)
+@draw hook
+A patient sits in front of you. You do not touch him. >> c sit && p .2
+But his eyes, his hands, and his neck already speak. >> c eye && c@"hands" han && c@"neck" nec && p .3
+Let's read them. >> c rea && p .3
+Look at the patient. >> c title && p .3
+Cardiovascular semiology, chapter one. >> c chap && p 1.6
+@draw cuff
+Part one. The blood pressure. >> c part && p .9
+Three vital signs, for everybody. The heart rate, the breathing rate, and the blood pressure. >> c thr && c@"breathing" rr && c@"blood" bp
+He rests, three to five minutes. The arm is bare. And no blood test just before. >> c res && c@"bare" bar && c@"blood" blo && p .3
+She had a breast surgery, on this side. Take the other arm! Always. >> c she && c@"other" oth && p .5
+@draw eyes
+Part two. The eyes. >> c part && p .9
+Yellow plates on the eyelids. Xanthelasma. Think cholesterol. But it can be normal. >> c yel && c@"Xanthelasma" xan && c@"normal" nor
+Inside the eye, a red ring, with a white center. Roth spots. >> c ins && c@"Roth" rot
+An infection, on the heart valves. Endocarditis. But they are rare, two percent. >> c inf && c@"Endocarditis" end && c@"rare" rar && p .5
+@draw hands
+Part three. The hands, in endocarditis. >> c part && p .9
+Osler. Red, raised, on the fingers. Ouch! It hurts. >> c osl && c@"Ouch" ouc
+Janeway. Flat, on the palm. No pain. >> c jan && c@"No" nop
+And dark lines, under the nails. Splinters. >> c spl && p .5
+@draw quiz1
+Stop, and think. Which one hurts? Osler, or Janeway? >> c q && c@"Osler" a && c@"Janeway" b && p 2.6
+Osler. Ouch, like Osler. >> c ans && p .7
+@draw neck
+Part four. The neck. >> c part && p .9
+Lift the bed a little. Look at the right jugular vein. Only the right one. >> c lif && c@"right" rig && c@"Only" onl
+More than four centimeters above this angle, the pressure is high. The right heart is in trouble. >> c mor && c@"pressure" pre && c@"heart" hea
+He is dry, no water? No! Never. >> c dry && c@"No" nev && p .5
+@draw legs
+Part five. The legs. >> c part && p .9
+Water goes down, under the skin. Press. The hole stays. >> c wat && c@"Press" prs && c@"stays" sta
+Two millimeters, grade one. Eight millimeters, grade four. >> c two && c@"Eight" eig
+Legs and ankles. And if he lies in bed, his lower back. But no cough! >> c leg && c@"bed" bed && c@"no" noc && p .5
+@draw blue
+Part six. Blue, and round nails. >> c part && p .9
+Only the hands are blue. It is cold, it is slow. Lips and tongue too? This is serious. >> c onl && c@"Lips" lip && c@"serious" ser
+Round nails. A long lack of oxygen. >> c rou && p .5
+@draw exam
+True, or false? >> c part && p .9
+In a heart patient, you look for xanthelasma, a full jugular, and a chronic cough. >> c q1 && p 2.4
+False. Not the cough. Dyspnea, yes. >> c a1 && p .7
+Xanthelasma can exist with a normal heart. >> c q2 && p 2.4
+True. >> c a2 && p .9
+Roth spots are on the skin. >> c q3 && p 2.4
+False. In the eye, on the retina. >> c a3 && p .7
+A full jugular tells you about the right heart. >> c q4 && p 2.4
+True. And never about dry patients. >> c a4 && p .7
+You can look at the two jugulars. >> c q5 && p 2.4
+False. Only the right one. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Blood pressure. Rest, bare arm, never on the side of the breast surgery. >> c k1
+Two. Xanthelasma, cholesterol. But not always. >> c k2
+Three. Osler hurts. Janeway does not. >> c k3
+Four. Full right jugular, over four centimeters. Right heart. >> c k4
+Five. Press the leg. The hole stays. >> c k5 && p .5
+@draw end
+You did not touch him. And you know his heart. >> c you && c@"know" kno
+Now, take his hand. >> c now && p 4.5

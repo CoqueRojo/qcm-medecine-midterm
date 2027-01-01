@@ -1,0 +1,62 @@
+!title: Atrial fibrillation
+!sub: Semiology 1 · Cardio 5
+!true: (3, 4)
+@draw hook
+She feels nothing. No pain. Nothing at all. >> c she && c@"Nothing" nth && p .2
+One morning, half of her body does not move. >> c mor && c@"half" hal && p .2
+And it came from her heart. >> c hea && p .3
+Atrial fibrillation. >> c title && p .3
+Cardiovascular semiology, chapter five. >> c chap && p 1.6
+@draw road
+Part one. The normal beat. >> c part && p .9
+Here, the sinus node. The leader of the orchestra. >> c her && c@"leader" lea
+The atria play first. Then the {AV|A V} node waits a little. >> c atr && c@"node" avn
+Then His, and Purkinje. And the ventricles play, together. >> c his && c@"Purkinje" pur && c@"ventricles" ven && p .5
+@draw ecg
+On the paper. {P|P}, the atria. {QRS|Q R S}, the ventricles. {T|T}, the ventricles rest. >> c pap && c@"atria" p1 && c@"ventricles" q1 && c@"rest" t1
+One {P|P} before each {QRS|Q R S}. And always the same space. >> c one && c@"same" sam && p .5
+@draw storm
+Part two. The storm. >> c part && p .9
+Now, no leader. Electricity turns everywhere. The atria do not beat. They tremble. >> c now && c@"turns" tur && c@"tremble" tre
+Only some signals pass. So the ventricles beat, but never regular. >> c som && c@"never" nev
+On the paper, no {P|P} wave. And never the same space. >> c pap && c@"never" ne2 && p .5
+@draw quiz1
+Stop, and think. No {P|P} wave, and the beats are never regular. Is it a flutter, or a fibrillation? >> c q && c@"flutter" a && c@"fibrillation" b && p 2.6
+A fibrillation. >> c ans && p .7
+@draw feel
+Part three. What does she feel? >> c part && p .9
+A fast heart. Not regular. Like a bird in the chest. She is tired, and dizzy. >> c fas && c@"bird" bir && c@"tired" tir
+And often, nothing at all. >> c oft && p .3
+Who breaks the rhythm? High blood pressure. A sick mitral valve. Sick arteries. They stretch the atrium. >> c who && c@"High" hbp && c@"mitral" mit && c@"arteries" art && c@"stretch" str && p .5
+@draw clot
+Part four. The clot. >> c part && p .9
+In this small corner of the left atrium, the blood sleeps. And blood that sleeps makes a clot. >> c cor && c@"sleeps" sle && c@"clot" clo
+The clot leaves. The aorta, then the carotid, then the brain. Stroke! >> c lea && c@"carotid" car && c@"brain" bra && c@"Stroke" stk
+Five times more. This is the real danger. >> c fiv && p .5
+@draw flut
+Part five. His brother, the flutter. >> c part && p .9
+One big circle. On the paper, teeth, like a saw. Often regular. >> c big && c@"teeth" tee && c@"regular" reg
+But he makes clots too. >> c but && p .3
+And the worst? Fibrillation of the ventricles. No pulse. It kills, in minutes. >> c wor && c@"kills" kil && p .5
+@draw exam
+True, or false? >> c part && p .9
+An arrhythmia is a problem of the electric system of the heart. >> c q1 && p 2.4
+True. >> c a1 && p .9
+In fibrillation, the sinus node controls the heart. >> c q2 && p 2.4
+False. It lost the control. >> c a2 && p .7
+Atrial fibrillation never makes a clot. >> c q3 && p 2.4
+False. This is the danger. >> c a3 && p .7
+No {P|P} wave, and never regular. Atrial fibrillation. >> c q4 && p 2.4
+True. >> c a4 && p .9
+Fibrillation of the ventricles can kill. >> c q5 && p 2.4
+True. In minutes. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Sinus node, {AV|A V} node, His, Purkinje. >> c k1
+Two. {P|P}, atria. {QRS|Q R S}, ventricles. >> c k2
+Three. No {P|P}, never regular. Fibrillation. >> c k3
+Four. Blood sleeps, clot, stroke. >> c k4
+Five. Flutter, teeth like a saw. >> c k5 && p .5
+@draw end
+Put two fingers on the wrist. Every patient. >> c put && c@"Every" eve
+Never regular? You can stop a stroke, today. >> c nev && c@"stop" sto && p 4.5

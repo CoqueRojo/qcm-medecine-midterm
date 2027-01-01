@@ -1,0 +1,72 @@
+!title: Fat and uric acid, the whole chapter
+!sub: Semiology 1 · Endocrine 7
+!true: (1, 4)
+@draw hook
+He is thirty. Around his eye, a white ring. >> c thi && c@"white" whi && p .2
+In an old man, it is nothing. >> c old && p .2
+At thirty, it is an alarm. >> c ala && p .3
+Fat, and uric acid. >> c title && p .3
+Endocrine semiology, chapter seven. >> c chap && p 1.6
+@draw truck
+Part one. Fat needs a truck. >> c part && p .9
+Fat does not mix with blood. So it takes a truck. >> c fat && c@"truck" tru
+A big truck, from the gut. The chylomicron. It carries the fat of your meal. >> c big && c@"chylomicron" chy
+From the liver, {VLDL|V L D L}. Both carry triglycerides. >> c vld && c@"Both" bot
+{LDL|L D L} leaves cholesterol in the arteries. The bad one. >> c ldl && c@"bad" bad
+{HDL|H D L} cleans, and goes back to the liver. The good one. >> c hdl && c@"good" goo && p .5
+@draw silent
+Part two. Read the skin. >> c part && p .9
+Most of the time, there is no sign. Then, one day, a heart attack. >> c mos && c@"heart" hea && p .3
+But sometimes, the skin speaks. Yellow plates, on the eyelids. Xanthelasma. >> c but && c@"Yellow" yel && c@"Xanthelasma" xan
+Think cholesterol. But the heart can be normal. >> c thi && c@"normal" nor
+A white ring, in a young person. It is in the family. >> c rin && c@"family" fam
+Lumps on the tendons. The hands, and the heel. Familial too. >> c lum && c@"heel" hee && p .5
+@draw cream
+And now, many small spots, on the back. They come at once. >> c spo && c@"back" bac
+These are the triglycerides. Very, very high. The blood is like cream. >> c tri && c@"cream" cre
+The danger is not the heart. It is the pancreas! It burns. >> c dan && c@"pancreas" pan && c@"burns" bur && p .5
+@draw quiz1
+Stop, and think. Very high triglycerides. What is the danger? The heart, or the pancreas? >> c q && c@"heart" a && c@"pancreas" b && p 2.6
+The pancreas. >> c ans && p .7
+@draw blood
+Part three. Read the blood. >> c part && p .9
+Twelve hours without food. Then, take the blood. >> c twe && c@"take" tak
+Put it in the fridge, for one night. >> c fri
+Cream on top, chylomicrons. Cloudy, {VLDL|V L D L}. Clear, but cholesterol is high, {LDL|L D L}. >> c top && c@"Cloudy" clo && c@"Clear" cle && p .3
+Then ask, why? Is it the family? Or a slow thyroid, a Cushing, a drug like cortisone? >> c why && c@"family" fam && c@"thyroid" thy && c@"Cushing" cus && c@"cortisone" cor && p .5
+@draw uric
+Part four. Uric acid. >> c part && p .9
+Your cells, and your food, make uric acid. Meat, seafood, beer. >> c cel && c@"Meat" mea && c@"beer" bee
+The kidney throws it away. >> c kid
+It is too high? Nine times in ten, the kidney does not throw enough. >> c hig && c@"Nine" nin
+Because of water pills, a sick kidney, or alcohol. >> c pil && c@"sick" sic && c@"alcohol" alc
+Or a cancer, when many cells break at once. >> c can && p .5
+@draw gout
+Part five. Gout. >> c part && p .9
+In the middle of the night, his big toe burns. Red, hot, swollen. >> c nig && c@"toe" toe && c@"Red" red
+Small crystals, like needles, in the joint. >> c cry
+Then, it goes away. And it comes back. >> c awa && c@"back" bac
+After years, hard balls under the skin. Tophi. >> c yea && c@"Tophi" top
+And in the kidney, stones. >> c sto && p .5
+@draw exam
+True, or false? >> c part && p .9
+Uric acid gives gout, and kidney stones. >> c q1 && p 2.4
+True. >> c a1 && p .9
+It gives xanthelasma. >> c q2 && p 2.4
+False. Xanthelasma is cholesterol. >> c a2 && p .7
+Xanthelasma can exist, with a normal heart. >> c q3 && p 2.4
+True. But check the cholesterol. >> c a3 && p .7
+High uric acid is mostly the food. >> c q4 && p 2.4
+False. Mostly the kidney. >> c a4 && p .7
+Small spots on the back. Think of the pancreas. >> c q5 && p 2.4
+True. Triglycerides. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Yellow eyelids. Cholesterol. >> c k1
+Two. Young, white ring, lumps on the tendons. The family. >> c k2
+Three. Small spots. Triglycerides, and the pancreas. >> c k3
+Four. Uric acid. The kidney, nine times in ten. >> c k4
+Five. Crystals in the joint, gout. In the urine, stones. >> c k5 && p .5
+@draw end
+His brother has the same ring. So does his father. >> c bro && c@"father" fat
+Treat all three. And three hearts are safe. >> c tre && c@"safe" saf && p 4.5

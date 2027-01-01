@@ -1,0 +1,61 @@
+!title: Flow, valves, and murmurs
+!sub: Semiology 1 · Cardio 6
+!true: (1, 3)
+@draw hook
+Your stethoscope is on his chest. Between two beats, you hear a noise. >> c ste && c@"noise" noi && p .2
+But a healthy heart makes no noise. >> c but && p .2
+So, one door is broken. Which one? >> c doo && c@"Which" whi && p .3
+Flow, and murmurs. >> c title && p .3
+Cardiovascular semiology, chapter six. >> c chap && p 1.6
+@draw pipe
+Part one. Pump, and pipes. >> c part && p .9
+Flow is pressure, divided by resistance. >> c flo && c@"divided" div
+The pipe is too long. The blood is too thick. Or the pipe is too small. This is the most important. >> c lon && c@"thick" thi && c@"small" sma
+Two times smaller. The resistance is sixteen times bigger! >> c two && c@"sixteen" six && p .5
+@draw risk
+High blood pressure. Who pushes it up? >> c hig
+Obesity. Too much salt. And diabetes. >> c obe && c@"salt" sal && c@"diabetes" dia
+Asthma? No. Sport? No, it helps you. >> c ast && c@"Sport" spo && p .5
+@draw doors
+Part two. Four doors. >> c part && p .9
+Sound one. Mitral, and tricuspid close. The heart starts to push. Systole. >> c s1 && c@"Mitral" mit && c@"Systole" sys
+Sound two. Aortic, and pulmonary close. The heart fills. Diastole. >> c s2 && c@"Aortic" aor && c@"Diastole" dias
+Where do you listen? Aortic, on the right. Pulmonary, on the left. Tricuspid, low on the sternum. Mitral, at the apex. >> c whe && c@"Aortic" f1 && c@"Pulmonary" f2 && c@"Tricuspid" f3 && c@"Mitral" f4 && p .5
+@draw broken
+Part three. The broken door. >> c part && p .9
+Stenosis. The door does not open well. >> c ste && c@"open" ope
+Regurgitation. The door does not close well. The blood comes back. >> c reg && c@"close" clo && c@"back" bac
+A quiet river makes no noise. Put a rock in it. And you hear it. A murmur. >> c riv && c@"rock" roc && c@"murmur" mur && p .5
+@draw when
+Part four. When do you hear it? >> c part && p .9
+Systole. The heart pushes. The aortic door must be open, and the mitral door must be closed. >> c sys && c@"open" ope && c@"closed" clo
+So, a noise in systole? The aortic does not open. Stenosis. Or the mitral leaks. Regurgitation. >> c so1 && c@"Stenosis" as && c@"leaks" mr
+In diastole, everything is the opposite. Aortic regurgitation. Mitral stenosis. >> c dia && c@"Aortic" ar && c@"stenosis" ms && p .5
+@draw quiz1
+Stop, and think. The mitral valve leaks. Systole, or diastole? >> c q && c@"Systole" a && c@"diastole" b && p 2.6
+Systole. It must be closed, but it leaks. >> c ans && p .7
+@draw pulse
+A trick. Put a finger on the neck. >> c tri && c@"finger" fin
+The noise comes with the pulse? Systole. After the pulse, in the long silence? Diastole. >> c wit && c@"Systole" sys && c@"After" aft && c@"Diastole" dia && p .5
+@draw exam
+True, or false? >> c part && p .9
+Blood that moves smoothly makes no noise. >> c q1 && p 2.4
+True. >> c a1 && p .9
+Aortic regurgitation is in systole. >> c q2 && p 2.4
+False. Diastole. >> c a2 && p .7
+A leaky valve does not open well. >> c q3 && p 2.4
+False. It does not close well. >> c a3 && p .7
+Aortic stenosis is in systole. >> c q4 && p 2.4
+True. >> c a4 && p .9
+Asthma is a risk for high blood pressure. >> c q5 && p 2.4
+False. Obesity, salt, diabetes. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Sound one, mitral and tricuspid. Sound two, aortic and pulmonary. >> c k1
+Two. Stenosis does not open. Regurgitation does not close. >> c k2
+Three. Systole. Aortic stenosis, mitral regurgitation. >> c k3
+Four. Diastole. The two others. >> c k4
+Five. Half the pipe, sixteen times the resistance. >> c k5 && p .5
+@draw end
+The noise was with the pulse. At the apex. The mitral valve leaks. >> c noi && c@"apex" ape && c@"leaks" lea
+You found the broken door. With your ears. >> c fou && c@"ears" ear && p 4.5

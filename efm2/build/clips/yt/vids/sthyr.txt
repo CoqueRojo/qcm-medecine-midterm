@@ -1,0 +1,89 @@
+!title: The thyroid, too fast or too slow
+!sub: Semiology 1 · Endocrine 2
+!true: (2, 4, 5)
+@draw hook
+She eats for two. And she loses weight. >> c eat && c@"loses" los && p .2
+Her heart runs, even in bed. And look at her eyes. >> c hea && c@"look" loo && p .3
+He eats nothing. And he gets heavier. He is always cold. >> c he && c@"heavier" hvy && c@"cold" col && p .3
+The same small gland did this. The thyroid. >> c sam && c@"thyroid" title && p .3
+Endocrine semiology, chapter two. >> c chap && p 1.2
+A yellow star means, it was asked at a real exam. >> c sta && p .7
+@draw look
+Part one. Examine it. >> c part && p .9
+It sits here, in front of the trachea. Normally, you don't see it. >> c sit && c@"Normally" nor
+Stand behind her, two hands on the neck, and ask her to swallow. It moves up. >> c beh && c@"swallow" swa && c@"moves" mov
+Then listen. A noise means a lot of blood. The gland works too much. >> c lis && c@"noise" noi && c@"too" too
+A big thyroid is a goitre. But careful. Big does not mean fast. >> c goi && c@"careful" car && p .5
+@draw heat
+Part two. The blood test. >> c part && p .9
+Think of the heating at home. The thyroid is the fire. It makes {T4|T four}. >> c hom && c@"fire" fir && c@"makes" mak
+The pituitary is the thermostat. It sends {TSH|T S H}. >> c pit && c@"sends" sen
+Too hot? The thermostat is quiet. {TSH|T S H} is low. >> c hot && c@"quiet" qui && c@"is low" low
+Too cold? It shouts. {TSH|T S H} is high. >> c cld && c@"shouts" sho && c@"is high" hig && p .4
+@draw fast
+Part three. Too fast. >> c part && p .9
+She is hot, and she sweats. >> c hot && c@"sweats" swe
+She eats more, and she loses weight. >> c eat && c@"loses" los
+The heart runs, even at rest. >> c hea
+The hands shake. She is nervous. She does not sleep. >> c han && c@"nervous" ner && c@"sleep" sle
+The stools are soft. But a real diarrhoea is rare. >> c sto && c@"rare" rar
+And the lid is pulled up. >> c lid && p .4
+@draw graves
+Part four. Graves. >> c part && p .9
+The body makes a wrong antibody. It sits on the button of {TSH|T S H}. >> c bod && c@"antibody" ant && c@"button" but
+And the gland never stops. >> c nev
+Often a woman, between twenty and forty. >> c wom && p .2
+The famous triad. One, a goitre. Two, the eyes come out. Three, the signs of a fast thyroid. >> c tri && c@"goitre" t1 && c@"eyes" t2 && c@"signs" t3
+And the trap. A low {TSH|T S H} is not in the triad. It is a blood test, not a sign. >> c tra && c@"blood" blo && p .5
+@draw others
+Three more, and here, the eyes are normal. >> c thr
+One lump that works alone. Toxic adenoma. On the scan, it is hot. >> c ade && c@"Toxic" tox && c@"scan" sca
+Many lumps, in an older patient. >> c man
+And a painful thyroid, with fever, after a virus. De Quervain. >> c pai && c@"fever" fev && c@"De" que && p .5
+@draw quiz1
+Stop, and think. Her thyroid hurts, and she had a cold last week. Graves, or De Quervain? >> c q && c@"Graves" a && c@"De" b && p 2.6
+De Quervain. Graves does not hurt. >> c ans && p .7
+@draw slow
+Part five. Too slow. >> c part && p .9
+Now, everything is slow. He is cold, tired, and heavier. >> c eve && c@"cold" col && c@"heavier" hvy
+The face is round, and the skin is dry. The outer part of the eyebrow is gone. >> c fac && c@"dry" dry && c@"eyebrow" eye
+The voice is hoarse. The heart is slow. The reflexes too. >> c voi && c@"heart" hea && c@"reflexes" ref
+And the gut. Constipation. >> c gut && p .3
+In the blood, {TSH|T S H} is high, {T4|T four} is low. Cholesterol goes up, and sodium goes down. >> c blo && c@"T" f4 && c@"Cholesterol" cho && c@"sodium" sod && p .5
+@draw why
+Why? Number one, Hashimoto. Antibodies kill the gland, slowly. >> c has && c@"Antibodies" ant
+Or the surgeon took it. Or radioactive iodine. >> c sur && c@"radioactive" rad
+Or drugs. Lithium, and amiodarone. >> c dru && c@"Lithium" lit && c@"amiodarone" ami && p .4
+@draw coma
+And if nobody treats him? Two complications. >> c if && c@"Two" two
+The heart gets big and weak. Myxoedema cardiomyopathy. >> c hea && c@"cardiomyopathy" myo
+And one winter, he is very cold, and he sleeps more and more. Myxoedema coma. He can die. >> c win && c@"sleeps" sle && c@"coma" com && c@"die" die && p .5
+@draw lump
+Part six. A lump. >> c part && p .9
+Most lumps are good. But look for the bad signs. >> c mos && c@"bad" bad
+Radiation of the neck, in the past. A lump that is fixed. The voice changed. >> c rad && c@"fixed" fix && c@"voice" voi
+On ultrasound, it is dark. The border is irregular. And there are very small calcium points. >> c ult && c@"irregular" irr && c@"small" sma
+Then, take a needle. The microscope decides. >> c nee && c@"microscope" mic && p .5
+@draw exam
+True, or false? >> c part && p .9
+In hyperthyroidism, the skin is dry. >> c q1 && p 2.4
+False. It is hot and wet. Dry is for slow. >> c a1 && p .7
+Antibodies against the {TSH|T S H} receptor mean Graves. >> c q2 && p 2.4
+True. Very specific. >> c a2 && p .7
+{TSH|T S H} low, {T4|T four} high. The problem is the pituitary. >> c q3 && p 2.4
+False. The problem is the thyroid. Primary hyperthyroidism. >> c a3 && p .7
+A nodule, fixed, after radiation, is suspicious. >> c q4 && p 2.4
+True. But the age, and the size, do not decide. >> c a4 && p .7
+Weight gain, a slow heart, a hoarse voice, and a goitre. Hashimoto. >> c q5 && p 2.4
+True. This patient was in class. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Fast. {TSH|T S H} low, {T4|T four} high. Slow. The opposite. >> c k1
+Two. Graves. Goitre, eyes, and a fast body. >> c k2
+Three. Hashimoto, the first cause of slow. >> c k3
+Four. Two complications of slow. The coma, and the heart. >> c k4
+Five. A bad lump. Radiation, fixed, dark, irregular. >> c k5 && p .5
+@draw end
+So, she was too fast. And he was too slow. >> c so && c@"he" he
+One blood test found it. {TSH|T S H}. >> c one && c@"T" tsh && p .3
+Now, they are both at the same speed. And they eat the same cake. >> c now && c@"cake" cak && p 4.5
