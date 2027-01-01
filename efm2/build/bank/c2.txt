@@ -84,13 +84,14 @@ H: Iodide goes from little to a lot. Can that be free of charge?
 T: Steps of the synthesis of thyroid hormones | bc16
 #2:39 2:27
 Q: The steps in the biosynthesis of thyroid hormones include:
-+A Formation and storage of thyroglobulin
++B Active capture of iodine
 +C Iodination of the tyrosines of thyroglobulin
 +D Endocytosis of the iodinated thyroglobulin
 -E Secretion of MIT, DIT, T3 and T4
-E: Iodinated thyroglobulin goes back into the cell by endocytosis, lysosomes free the hormones, and only T3, T4 and reverse T3 leave. MIT and DIT stay and give their iodine back (slide 11).
-H: Two of these four molecules never leave the thyroid cell.
-N: The option left out is "active capture of iodine": the official key of 2016 counts it false, but slide 6 says "active transport" and the 2017 copy counts it right.
+E: The follicular cells capture the iodides by ACTIVE transport: there is 30 times more iodine inside than in the blood (slide 6). Iodinated thyroglobulin goes back into the cell by endocytosis, and only T3, T4 and reverse T3 leave. MIT and DIT stay and give their iodine back (slide 11).
+H: Two of the four molecules of the last option never leave the thyroid cell.
+N: The official key of 2016 does not count "active capture of iodine", but slide 6 says "active transport" and the 2017 copy counts it right: the course decides. The option left out is "formation and storage of thyroglobulin", right too.
+K: sl
 T: Steps of the synthesis of thyroid hormones
 #2:11
 Q: Among the peripheral biological actions of thyroid hormones:
