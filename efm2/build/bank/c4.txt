@@ -1,0 +1,290 @@
+#5:5
+Q: The assay of a peptide is useful to explore insulin secretion in a diabetic patient. Which one?
+-A Peptide A
+-B Peptide B
++C Peptide C
+-D Peptide D
+E: C-peptide is cut from proinsulin and leaves the β cell with insulin (slide 7). In a patient who injects insulin, only C-peptide shows what the pancreas still makes.
+H: Which piece is cut off and secreted at the same time as insulin?
+T: bc35
+#5:6
+Q: The insulin message in the peripheral tissues starts with the enzyme activity of its receptor, which is a:
++A Kinase
+-B Desmolase
+-C Hydrolase
+-D Dehydrogenase
+E: The β chain of the receptor is a tyrosine kinase: it phosphorylates itself, then the substrates of the cell.
+H: The signal starts when phosphate is added.
+N: The receptor is not detailed on the slides of this year.
+T: The insulin receptor
+#5:7
+Q: Type II diabetes:
+-B Appears most often in children
+-C Is mainly due to antibodies against the β cells of Langerhans
++D Is characterised by a resistance to insulin
++E Has obesity as one of its risk factors
+E: Type II: an overweight adult whose tissues no longer answer insulin. Antibodies and childhood = type I.
+H: Two lines describe the other type.
+N: The types of diabetes are not on the slides of this lecture, but they are in Endocrine Semiology.
+T: Type 2 diabetes
+#5:8
+Q: The glycated haemoglobin (HbA1c) assay gives the percentage of:
+-A Glycated and non-glycated forms of haemoglobin A
++B Haemoglobin A that has bound glucose at the N-terminal end of the β chains
+-C Haemoglobin A that has not bound glucose at the N-terminal end of the β chains
+-D Haemoglobin A that has bound various sugars at the N-terminal end of the β chains
+E: HbA1c = haemoglobin A + GLUCOSE fixed on the N-terminal end of the β chains. The more glucose in the blood, the higher the percentage.
+H: "Glycated": is the sugar fixed or not? And which sugar?
+T: HbA1c | bn24
+#5:9
+Q: Insulin:
++A Is the only hypoglycaemic hormone of the body
+-C Is made of two long chains linked by disulphide bridges
++D Is secreted by the pancreas at the same time as C-peptide
++E Is vital: its absence from the body is fatal
+E: The trap is "two LONG chains": the A chain is short (21 amino acids), the B chain is long (30) (slide 5). The absence of insulin is fatal in a few months (slide 3).
+H: 21 and 30 amino acids: are the two chains alike?
+T: bc29
+#5:47 5:21
+Q: Insulin:
++B Is the only hypoglycaemic hormone
++C Is vital: its absence is lethal
+-D Is a protein with a single peptide chain
++E Is obtained when a proteinase cuts proinsulin
+E: Two chains, A and B, held by disulphide bridges (slide 5). A proteinase cuts proinsulin into insulin and C-peptide just before the secretion (slide 7).
+H: What do the disulphide bridges hold together?
+T: bc29
+#5:36
+Q: Insulin:
++A Is secreted by the β cells of the islets of Langerhans
++B Is the only hypoglycaemic hormone
++C Takes part in the basal metabolism of the cells
+-D Is a protein with a single peptide chain
+E: β cells, the only hormone that lowers glucose, and a major role in the use of energy (slide 3). Two chains, not one (slide 5).
+H: Peptide A and peptide B: how many chains?
+T: bc29
+#5:11 5:23
+Q: The entry of glucose into the β cell of the pancreas is responsible for:
++A Depolarisation of the cell membrane
++B Exocytosis of the insulin granules
++C Binding of insulin to its own receptor (autocrine effect)
+-D Inactivation of the transcription of the insulin gene
+E: Glucose makes ATP, potassium stays in, the membrane depolarises, calcium enters, and the granules go out (slides 8 and 9). Insulin then ACTIVATES its own gene, to fill the stock again.
+H: The stock has just been emptied. Should the gene sleep or work?
+T: bc32
+#5:12
+Q: In the periphery, insulin:
++B Inhibits gluconeogenesis
++C Stimulates lipogenesis in the adipocytes
+-D Stimulates protein breakdown
++E Stimulates the co-transport of glucose and sodium into the cell
+E: Insulin builds and stores: fat, glycogen, proteins. It blocks gluconeogenesis and protein breakdown (slides 10 to 12).
+H: Insulin stores. Does a hormone that stores destroy proteins?
+T: bc31
+#5:49 5:22 5:30 5:42
+Q: The peripheral effects of insulin are:
++A Inhibition of the exit of free glucose from the liver
++B Inhibition of lipolysis in the adipocytes
+-C Stimulation of protein breakdown
++D Stimulation of the co-transport of glucose and sodium
+E: Glucose stays in the liver, fat stays in the adipocyte, glucose enters with sodium (slides 10 to 12). Proteins are built, not destroyed.
+H: Three effects keep the stores full. One empties them.
+T: bc31
+#5:13
+Q: Diabetes is diagnosed when the fasting glycaemia, checked again, is:
+-A 1.11 g/L
+-C 1.20 g/L
++D 1.26 g/L
+-E 2.00 g/L
+E: Fasting: 1.26 g/L, on two samples. 2 g/L is the limit after a meal or a glucose load, not fasting.
+H: One of these numbers is the limit after a meal.
+N: The number is not on the slides of this lecture, but it is in Endocrine Semiology.
+T: Diagnosis of diabetes
+#5:19
+Q: Diabetes is defined by a glycaemia:
+-B Fasting ≥ 1.10 g/L
++C Fasting ≥ 1.26 g/L
+-D Fasting ≥ 1.40 g/L
++E After a meal ≥ 2 g/L
+E: Two limits to know: 1.26 g/L fasting and 2 g/L after a meal.
+H: One limit with an empty stomach, one after eating.
+N: These numbers are not on the slides of this lecture, but they are in Endocrine Semiology.
+T: Diagnosis of diabetes
+#5:14
+Q: The fructosamine index:
++A Represents all the glycated proteins of the serum
+-C Shows the glycaemic control of the last three months
++D Is used to follow a patient with a haemoglobin disease
++E Needs a sample taken on an EDTA tube
+E: Serum proteins are renewed faster than haemoglobin: fructosamine shows about 15 days, HbA1c 3 months. It replaces HbA1c when the haemoglobin is abnormal (slide 14).
+H: 15 days or 3 months: haemoglobin lives longer than albumin.
+N: The EDTA tube is in the official key of 2021, but it is not on the slides of this year.
+T: Fructosamine
+#5:15
+Q: Insulin:
+-A Is a hyperglycaemic hormone
++B Is secreted by the β cells of the islets of Langerhans
++C Is linked to C-peptide before its secretion
++E Has a secretion that is stimulated by gastrointestinal hormones
+E: Proinsulin = A, B and C chains linked; C-peptide is cut off at the secretion (slides 6 and 7). Food in the digestive tract also stimulates insulin (slide 3).
+H: Does insulin raise or lower the sugar?
+T: bc29
+#5:16
+Q: The insulin receptor:
++A Has two extracellular α chains that bind insulin
++B Has two transmembrane β chains
+-C Has an enzyme activity of the hydroxylase type
++D Transmits the signal of insulin
+E: α chains outside to catch insulin, β chains across the membrane with a tyrosine KINASE, which carries the signal inside.
+H: α outside, β across. Which type of enzyme adds phosphate?
+N: The receptor is not detailed on the slides of this year.
+T: The insulin receptor
+#5:48 5:35 5:44
+Q: The insulin receptor:
++A Is a membrane receptor with 2 α chains and 2 β chains
++B Has transmembrane β chains
+-C Has a tyrosine kinase domain on the α chain
++E Once phosphorylated, transmits the signal
+E: The tyrosine kinase is on the β chain, on the inner side of the membrane. The α chain only binds insulin outside.
+H: The enzyme must work inside the cell. Which chain reaches the inside?
+N: The receptor is not detailed on the slides of this year.
+T: The insulin receptor
+#5:39
+Q: The insulin receptor:
+-A Is an extracellular receptor
++B Has 2 α chains and 2 β chains
++C Has a tyrosine kinase domain on the β chain
++D Once activated, phosphorylates the tyrosines of its substrates (IRS)
+E: It is a MEMBRANE receptor: 2 α outside, 2 β across. The β kinase phosphorylates IRS, the first relay of the signal.
+H: Outside, inside, or across the membrane?
+N: The receptor is not detailed on the slides of this year.
+T: The insulin receptor
+#5:28
+Q: The insulin receptor:
++B Can phosphorylate itself
+-C Is a receptor inside the nucleus
+-D Is made of one α chain and two β chains
++E Has a catalytic domain in the cytoplasm with a tyrosine kinase activity
+E: Insulin is a peptide: it stays outside and its receptor is in the membrane, with 2 α and 2 β chains. The kinase phosphorylates itself, then the cell proteins.
+H: Can a peptide hormone cross the membrane to reach the nucleus?
+N: No official key. The receptor is not detailed on the slides of this year.
+T: The insulin receptor
+#5:17
+Q: The action of insulin on the liver:
++A Activates glycogenesis
+-B Activates gluconeogenesis
++C Activates glycolysis
+-D Activates glycogenolysis
+E: Insulin uses and stores glucose: glycolysis and glycogenesis. It inhibits what would raise it: gluconeogenesis and glycogenolysis (slide 10).
+H: "-genesis" of glycogen stores; "-lysis" of glycogen releases.
+T: bc31
+#5:18
+Q: The metabolic disorders found in diabetes are:
++A Less glucose enters the cells
+-B Increased glycogenesis
++D Increased gluconeogenesis
++E Increased lipolysis in the adipocytes
+E: Without insulin everything is the opposite of slides 10 and 11: glucose stays outside, glycogen is broken, the liver makes glucose and the fat melts.
+H: Turn every effect of insulin upside down.
+T: Metabolism in diabetes
+#5:20
+Q: Diabetic ketoacidosis is an acute complication of diabetes:
++A It is frequent in type 1 diabetes
++B It is due to the accumulation of ketone bodies in the blood
+-C It is due to a respiratory acidosis
++D It is characterised by ketone bodies in the urine
+E: No insulin, so fat is burnt into ketone bodies, which are acids: a METABOLIC acidosis, with ketones and glucose in the urine.
+H: Does the acid come from the lungs or from the metabolism?
+N: Ketoacidosis is not on the slides of this lecture, but it is in Endocrine Semiology.
+T: Metabolism in diabetes
+#5:24 5:33 5:46 5:52
+Q: Insulin secretion is stimulated by:
++A Glucose
+-B Adrenaline
++C Glucagon
++D Gastrin
+E: Food (glucose) and glucagon start the secretion (slide 7); the hormones of the digestive tract help. Catecholamines INHIBIT insulin.
+H: In an emergency the muscles need sugar in the blood. What does adrenaline do to insulin?
+N: The paper also had cortisol, counted right.
+T: What stimulates insulin
+#5:25
+Q: Insulin:
++B Activates the uptake of amino acids by the muscle
+-C Activates the conversion of amino acids into glucose
++D Activates the conversion of glucose into fatty acids
++E Inhibits lipolysis
+E: Amino acids go to the muscle to build proteins, glucose becomes fat, and the fat stays in place (slides 11 and 12). Amino acids into glucose is gluconeogenesis, which is inhibited.
+H: What is the name of "amino acids into glucose"? Does insulin like it?
+T: bp24
+#5:26 5:37 5:53
+Q: Type I diabetes:
++A Is insulin-dependent
+-C Can result from an unhealthy lifestyle such as chronic obesity
++D Is mainly due to antibodies against the β cells of Langerhans
++E Is treated with insulin injections
+E: An autoimmune destruction of the β cells, in a child or a young adult: no more insulin, so it must be injected. Obesity leads to type II.
+H: No β cells left. Is it a question of weight?
+N: The types of diabetes are not on the slides of this lecture, but they are in Endocrine Semiology.
+T: Type 1 diabetes
+#5:50 5:32 5:40
+Q: Type II diabetes:
++B Appears most often in adults over 40 years
+-C Is mainly due to antibodies against the β cells of Langerhans
++D Insulin is still secreted by the pancreas
++E Is linked to a genetic factor
+E: The pancreas still works but the tissues resist. Family history and obesity count; antibodies are type I.
+H: Is the key missing, or is the lock blocked?
+N: The types of diabetes are not on the slides of this lecture, but they are in Endocrine Semiology.
+T: Type 2 diabetes
+#5:27
+Q: The entry of glucose into the β cell of the pancreas:
+-B Inhibits glucokinase
++C Is responsible for the depolarisation of the membrane
++D Is responsible for the opening of the voltage-gated calcium channels
++E Stimulates the contractile system of the cell
+E: ATP rises, potassium is blocked, the membrane depolarises, calcium channels open (slide 8), and calcium stimulates the contractile system that pushes the vesicles out (slide 9).
+H: Follow the chain: ATP, potassium, calcium, then what moves the vesicles?
+N: No official key: the contractile system follows the marked copy and slide 9. The option left out is "through a saturable GLUT2 transporter": the mock exam of 1 January 2027 counted "saturable transporters" wrong.
+K: sl
+T: bc32
+#5:29
+Q: The MAP kinase pathway of insulin:
++A Starts with the activation of the insulin receptor substrate (IRS)
+-C Activates the relay protein PI3K
++D Activates transcription factors
+-E Is responsible for the metabolic effects in the target cell
+E: Two pathways start from the receptor: PI3K for the metabolic effects, MAP kinase for the genes and the growth.
+H: One pathway is for the metabolism, the other for the genes.
+N: No official key: the marked copy ticks PI3K, which belongs to the other pathway. Not on the slides of this year.
+K: warn
+T: The insulin receptor
+#5:38
+Q: Insulin:
++A Is linked to C-peptide before its secretion
++B Comes from a gene on chromosome 11
++C Is obtained when a proteinase cuts proinsulin
+-E Is stored in granules in the form of pre-proinsulin
+E: The gene is on the short arm of chromosome 11. Pre-proinsulin becomes PROinsulin, and it is proinsulin that waits in the granules (slides 6 and 7).
+H: "Pre-pro" or "pro": which one waits in the granules?
+T: Making and storing insulin
+#5:51
+Q: Insulin:
++A Is a protein with 2 chains linked by disulphide bridges
++B Has its gene on chromosome 11
++D Is stored in granules in the form of proinsulin
+-E Is separated from C-peptide by a glucokinase
+E: Two chains (slide 5), chromosome 11, granules full of proinsulin (slide 6). A PROTEINASE cuts C-peptide off (slide 7); glucokinase works on glucose.
+H: What does an enzyme called "gluco-kinase" work on?
+T: Making and storing insulin
+#5:54
+Q: The control of the glycaemia is followed by an assay every three months of:
+-A Fasting glycaemia
++B Glycated haemoglobin
+-C Protein in the urine
+-E Cholesterol
+E: HbA1c every 2 to 3 months (slide 14): it keeps the memory of the glycaemia of this whole period. Fasting glycaemia is checked every month.
+H: How long does a red cell live?
+T: HbA1c
+@merge bn24 5:10 5:41
+@merge bc33 5:31 5:45
+@merge bc32 5:34 5:43

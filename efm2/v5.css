@@ -268,7 +268,7 @@ a.hm-next.new{padding:13px 13px;grid-template-columns:auto 1fr auto;font-weight:
 
 /* tablets held upright: the rail takes 92 px, so three blocks take their phone layout a little sooner */
 @media (min-width:761px) and (max-width:900px){
-  body:not(.side-off) .radl li a{grid-template-columns:46px minmax(0,1fr) 90px}
+  body:not(.side-off) .radl li a{grid-template-columns:46px minmax(0,1fr) 104px}
   body:not(.side-off) .radl .rb{grid-column:2/3;grid-row:2}body:not(.side-off) .radl .rn{grid-column:3;grid-row:1}body:not(.side-off) .radl .rm{grid-column:3;grid-row:2}
   body:not(.side-off) .qtitle{display:none}
   body:not(.side-off) .launch{grid-template-columns:1fr}

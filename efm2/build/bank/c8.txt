@@ -1,0 +1,249 @@
+CH: C8
+#8:5
+C: Mr M.S., 56 years, 70 kg. Protein was found in his urine at a work check-up; no urinary history. He is tired, thirsty and passes a lot of urine. BLOOD: glycaemia 3 g/L, HbA1c 9%, Na 131, Cl 104, K 4.3 mmol/L, creatinine 13 mg/L (115 µmol/L), urea 0.5 g/L, protein 95 g/L. URINE: 2.7 L/24 h, creatinine 503 mg/L, protein 3.7 g/L.
+Q: Calculate the glomerular filtration rate and comment on its value:
+-A Normal
++B It is 62.8 ml/min
+-C It is 98.5 ml/min
++E Reduced to half of the normal value
+E: Cockcroft and Gault, man: 1.23 × (140 - age) × weight / creatinine in µmol/L = 1.23 × 84 × 70 / 115 ≈ 63 ml/min, about half of 120-130.
+H: 1.23 × (140 - age) × weight, divided by the creatinine in µmol/L.
+N: No official key. The Cockcroft and Gault formula is not written on the slides of this year.
+T: Calculating the GFR
+#8:6
+Q: Which techniques can be used to measure protein in the urine?
++A Reagent strips
++C Colorimetric methods
++D Turbidimetric methods
+-E The hexokinase enzyme method
+E: Strips for the screening (slide 13), then colour or turbidity methods to get a number. Hexokinase measures GLUCOSE.
+H: What does hexokinase phosphorylate?
+N: No official key and the file says "to check": the immunological methods, ticked on the copy, are the option left out. Only the strips are on the slides.
+K: warn
+T: Protein in the urine | bp36
+#8:7
+Q: Nephrotic syndrome is defined by:
++A Proteinuria > 3 g/L
++B Low blood protein < 60 g/L
++D Low blood albumin < 30 g/L
+-E Proteinuria < 2 g/L
+E: The glomerulus lets the proteins go: a lot in the urine, little left in the blood.
+H: The proteins leave by the urine. What is left in the blood?
+N: No official key. Not on the slides of the kidney lecture. The option left out is "oedema": frequent, but not part of the laboratory definition.
+T: Nephrotic syndrome
+#8:8
+Q: Chronic kidney disease is defined by one or more markers of kidney damage for more than 3 months:
++A Albumin, red cells or white cells in the urine
++B Abnormal shape of the kidney (imaging)
++D GFR < 60 ml/min/1.73 m²
+-E Bacteria in the urine
+E: Abnormal urine, abnormal kidney or low GFR, for more than 3 months. Bacteria mean an infection, which is acute.
+H: Which one is only an infection of a few days?
+N: No official key. This definition is not on the slides of this year.
+T: Chronic kidney disease | bc65 bp37 bn38 mb17
+#8:9
+C: Mr B., 70 years, 85 kg, arrives with muscle and abdominal pain and a trouble of consciousness: deep breathing, fast heart, skin fold. Diarrhoea and vomiting for 3 days. Type 2 diabetes, hypertension. Na 145, K 5, Cl 103 mmol/L, protein 90 g/L, haematocrit 0.61 (0.45-0.52), glucose 14 mmol/L, urea 22 mmol/L, creatinine 23 mg/L (200 µmol/L).
+Q: Which statements are right?
++A Urea is increased
++B Creatinine is increased
+-D Creatinine is decreased
++E The urea/creatinine ratio is above 100
+E: 22 mmol/L / 0.2 mmol/L = 110. Urea rises more than creatinine when water is missing: the kidney suffers from the dehydration (functional failure).
+H: Put both in mmol/L before dividing.
+T: Cases: kidney
+#8:10
+C: Mr B., 70 years, 85 kg, arrives with muscle and abdominal pain and a trouble of consciousness: deep breathing, fast heart, skin fold. Diarrhoea and vomiting for 3 days. Urea 22 mmol/L, creatinine 23 mg/L (200 µmol/L).
+Q: The GFR calculated with the Cockcroft and Gault formula is:
+-A Normal
++B Decreased
++C 36.6 ml/min
+-D 97 ml/min
+E: 1.23 × (140 - 70) × 85 / 200 = 36.6 ml/min: decreased (normal about 120).
+H: 1.23 × (140 - age) × weight, divided by the creatinine in µmol/L.
+N: The Cockcroft and Gault formula is not written on the slides of this year.
+T: Calculating the GFR
+#8:13
+C: A 25-year-old man, 1.70 m, 65 kg, has a chronic glomerular disease. Creatinine 66 mg/L (600 µmol/L), urea 21.28 mmol/L, phosphates 2.1 mmol/L, calcium 80 mg/L, haematocrit 0.23 (0.40-0.54). Urine: 2.5 L/24 h.
+Q: The GFR calculated with the Cockcroft and Gault formula is:
+-A Normal
++B Decreased
++C 15.3 ml/min
+-D 97 ml/min
+E: 1.23 × (140 - 25) × 65 / 600 = 15.3 ml/min: severe kidney failure (between 5 and 20, slide 21).
+H: The creatinine is about 6 times too high. Can the filtration be normal?
+N: No official key. The Cockcroft and Gault formula is not written on the slides of this year.
+T: Calculating the GFR
+#8:18
+C: A 32-year-old man without history, 68 kg, has a sudden diarrhoea with fever after a journey. Na 140, K 2.8, Cl 110 mmol/L, haematocrit 0.55, protein 81 g/L, creatinine 15 mg/L (135 µmol/L), urea 0.96 g/L.
+Q: The GFR calculated with the Cockcroft and Gault formula is:
++B Decreased
+-C 26 ml/min
++D 66.9 ml/min
+-E Normal
+E: 1.23 × (140 - 32) × 68 / 135 = 66.9 ml/min, below the normal value of about 120.
+H: 1.23 × (140 - age) × weight, divided by the creatinine in µmol/L.
+N: No official key. The Cockcroft and Gault formula is not written on the slides of this year.
+T: Calculating the GFR
+#8:16
+C: A 32-year-old man without history, 68 kg, has a sudden diarrhoea with fever after a journey. Na 140, K 2.8, Cl 110 mmol/L, haematocrit 0.55 (0.45-0.52), protein 81 g/L, creatinine 15 mg/L (135 µmol/L), urea 0.96 g/L.
+Q: Our patient has:
+-A A normal kidney function
+-B Chronic kidney failure
++C Functional kidney failure
++D Kidney failure together with an extracellular dehydration
+E: He lost water and salt by the diarrhoea: haematocrit and protein are high, less blood reaches the kidney, urea rises a lot. The kidney itself is healthy, and it started a few days ago.
+H: High haematocrit and protein: what has the blood lost?
+T: Cases: kidney
+#8:30
+C: A 45-year-old woman: serum creatinine 30 mg/L, urinary creatinine 900 mg/L, urine 1440 ml/24 h.
+Q: The creatinine clearance is:
+-A 60 ml/min
++B 30 ml/min
+-C 90 ml/min
+-D 15 ml/min
+E: U × V / P: V = 1440 ml / 1440 min = 1 ml/min, so 900 × 1 / 30 = 30 ml/min (formula: slides 17 and 19).
+H: There are 1440 minutes in a day. Then U × V / P.
+T: Creatinine clearance | bk31 bn37 bp35
+#8:11
+Q: Among the roles of the nephron:
++A Control of the water and electrolyte balance
++C Control of the calcium and phosphate balance
+-D Control of body heat
++E Elimination of toxins
+E: Water, electrolytes, acid-base balance, toxins, and active vitamin D for calcium (slide 4). Body heat is not its job.
+H: Three of them happen through the urine or vitamin D.
+T: bc62
+#8:24
+Q: The nephron:
+-A Does not take part in the water and electrolyte balance
++C Takes part in the calcium and phosphate balance
++D Takes part in the control of blood pressure
++E Takes part in the control of red cell production
+E: Active vitamin D for calcium, renin for blood pressure, erythropoietin for the red cells (slide 4). And water and electrolytes are its first job.
+H: Three hormones come from the kidney: one for the bone, one for the pressure, one for the blood.
+T: bc62
+#8:12
+Q: Uric acid:
++A Is a final product of the breakdown of purine bases
++B Varies with the diet
++D Has a serum concentration that rises in kidney failure
+-E Has a serum concentration that is proportional to that of creatinine
+E: It comes from the purines, so from the diet too; it varies with age and time of day. It rises in kidney failure but NOT in proportion to creatinine (slide 8).
+H: A meal rich in meat changes one of them and not the other.
+T: bk32
+#8:29
+Q: The assay of uric acid in the blood is indicated in:
++A Signs that suggest gout
+-B Viral hepatitis
++D Urinary stones with renal colic
++E Pregnancy with hypertension
+E: Uric acid makes crystals in the joints (gout) and in the urine (stones). In a pregnant woman with hypertension it warns of a severe form.
+H: Crystals: where can they hurt?
+N: These indications are not on the slides of this year.
+T: Uric acid, when to measure it
+#8:14
+Q: Urea:
+-A Is synthesised by the kidney
++B Is synthesised from ammonium
++C Is most often measured together with creatinine
++E Has a blood concentration that varies with protein intake
+E: Made by the LIVER from ammonia, which comes from proteins; eliminated by the kidney (slide 6).
+H: One organ makes it, another one throws it away.
+T: bp38
+#8:19
+Q: Urea:
++A Is a non-protein nitrogen product made by the liver
++B Comes from the breakdown of proteins
++C Is most often measured together with creatinine
+-D Has a concentration that does not depend on the protein in the diet
+E: Proteins, then ammonia, then urea in the liver: more proteins eaten, more urea (slide 6). It is creatinine that does not depend on the diet (slide 5).
+H: Urea or creatinine: which one rises after a big steak?
+T: bp38
+#8:15
+Q: Cystatin C:
++A Is a more accurate marker of kidney function than creatinine
++B Is an early marker of acute kidney failure
++D Is little influenced by age
+-E Is influenced by sex
+E: Little influenced by age, sex and muscle mass, more accurate and earlier than creatinine, but more expensive (slide 7).
+H: It is the marker that does not care about the person. So age, sex?
+N: The option left out is "useful when the muscle mass is high": ticked on the copy, but the official key of 2023 counts it false, and slide 7 says DECREASED muscle mass.
+T: Cystatin C | bc64
+#8:23
+Q: Cystatin C:
++A Is a more accurate marker of kidney function than creatinine
+-B Costs less than creatinine
+-C Is influenced by muscle mass
++D Is useful in people with a low muscle mass
+E: All cells make it, not the muscle: so it is useful in children, old or malnourished people, in whom creatinine is misleading. Its drawback is the price (slide 7).
+H: Why is it not measured in everybody?
+T: Cystatin C
+#8:17
+Q: Regarding creatinine:
++A It has a physiological clearance of about 120 ml/min
+-B Its plasma concentration does not depend on muscle mass
++D Its clearance is used to study glomerular filtration
++E It comes from the breakdown of muscle
+E: It comes from muscle creatine, so it reflects the muscle mass (slide 5). Normal clearance: 110 in women, 130 in men (slide 19).
+H: A bodybuilder and an old lady: same creatinine?
+T: bc66
+#8:22
+Q: Creatinine:
+-A Is a protein waste product
+-B Does not depend on height and weight
+-D Has a concentration that depends on the protein in the diet
++E Has a concentration that reflects the glomerular filtration rate
+E: It is a NON-protein waste of the muscle; it varies with age, sex, height and weight, but not with the diet, unlike urea (slide 5). It reflects the GFR.
+H: Creatinine comes from the muscle, not from the plate.
+T: bc66
+#8:20
+Q: The assay of calcium and phosphate in chronic kidney failure:
++A Is often abnormal
++B Is done systematically to check the state of the bones
+-D Usually finds a high calcium
+-E Usually finds a low phosphate
+E: No active vitamin D, so calcium FALLS; phosphate is no longer eliminated, so it RISES; PTH goes up (slide 11).
+H: The ill kidney no longer activates vitamin D. What happens to calcium?
+N: No official key. The marked copy ticks the thyroid; slide 11 says bones and PARAthyroid glands.
+K: sl
+T: The bone in kidney failure | bk29
+#8:21
+Q: Creatinine clearance:
+-B Is the volume of blood cleared of creatinine by the liver per unit of time
++C Can have errors when it is measured on the 24-hour urine
++D Must take height and weight into account
+-E Is useful to find the degree of ACUTE kidney failure
+E: It is the KIDNEY that clears the blood (slide 17). The errors come from an incomplete urine collection (slide 20), the value is related to 1.73 m² (slide 19), and it gives the degree of CHRONIC failure (slide 21).
+H: Which organ? And acute or chronic?
+N: No official key. The option left out is "directly measures glomerular filtration": the file was not sure, and slides 18 and 19 say that it is true.
+K: sl
+T: Creatinine clearance
+#8:25
+Q: In kidney failure, the following parameters are generally raised:
++A Potassium (K+)
+-B Bicarbonates
+-D Glucose
++E Parathyroid hormone (PTH)
+E: The kidney no longer eliminates potassium (slide 9); bicarbonates are lost (slide 10); calcium falls, so PTH rises (slide 11).
+H: What is no longer eliminated, and which hormone answers a low calcium?
+N: No official key. The option left out is "ammonium", which the file was not sure about: slide 10 says that the tubule secretes less of it.
+T: What changes in kidney failure
+#8:26
+Q: Indications of the blood urea assay:
++A Standard check-up
+-B Lung infection
++C Prescription of a drug that could damage the liver or the kidney
++E Check-up before surgery
+E: Urea is part of the routine: standard check-up, before surgery, before a drug that is toxic for the kidney.
+H: One of these problems has nothing to do with the kidney.
+N: These indications are not on the slides of this year.
+T: Urea, when to measure it
+#8:27
+Q: Non-protein nitrogen substances: choose the two that do NOT belong to this group:
++A Albumin
+-B Urea
+-C Creatinine
++D Haemoglobin
+E: Albumin and haemoglobin ARE proteins. Urea and creatinine are non-protein waste products (slides 5 and 6).
+H: Look for the two proteins.
+T: Non-protein nitrogen

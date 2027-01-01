@@ -1,0 +1,94 @@
+CH: C10
+#6:6
+Q: The marker that predicts the risk of coronary disease is:
+-A BNP
+-B NT-proBNP
++D Ultrasensitive CRP
+-E Ultrasensitive troponin
+E: Ultrasensitive CRP measures a very low, lasting inflammation of the arteries: a risk, before any infarction. Troponin says that the damage is already done.
+H: Before the accident or after it?
+T: bc77
+#6:19
+Q: The molecule whose assay is indicated in the primary prevention of cardiovascular diseases:
++A Ultrasensitive CRP
+-B BNP
+-C AST
+-D Myoglobin
+E: Prevention = measure a risk in a healthy person: ultrasensitive CRP. AST and myoglobin show destroyed muscle, BNP a failing heart.
+H: The person is still healthy. What can already be measured?
+T: bc77
+#6:7
+Q: The marker whose assay can be distorted by kidney failure is:
+-A BNP
++B NT-proBNP
+-D Ultrasensitive CRP
+-E Ultrasensitive troponin
+E: NT-proBNP leaves by the kidney: if the kidney fails, it accumulates and the value is too high for the heart alone.
+H: Which of the two sisters leaves the body only through the kidney?
+T: bc76
+#6:8
+Q: The markers that become abnormal in acute coronary syndrome (necrosis of the heart muscle) are:
+-A Calcitonin
++B Troponin
++D Myoglobin
++E CK-MB
+E: They come out of the dead heart cells. Calcitonin is a thyroid hormone. AST also rises but is not specific.
+H: Three of them live inside a muscle cell.
+T: bp25
+#6:9
+Q: B-type natriuretic peptides:
+-A Are products of the cleavage of a precursor, NT-proBNP
++C Are mostly secreted by the cardiomyocytes
++D Are secreted when there is a fluid overload
++E Increase in heart failure
+E: The precursor is proBNP: it is cut into BNP (active) and NT-proBNP (inactive). The heart makes them when it is stretched by too much fluid.
+H: What is the name of the molecule BEFORE the cut?
+T: Natriuretic peptides | bc76
+#6:14
+Q: B-type natriuretic peptides:
+-B Are of two types, proBNP and BNP
++C Are mostly secreted by the cardiomyocytes
++D Are secreted when there is a fluid overload
+-E Increase only in heart failure
+E: The two types are BNP and NT-proBNP; proBNP is the precursor. They also rise in other situations (kidney failure for NT-proBNP), so "only" is false.
+H: Be careful with "only", and with the name of the precursor.
+T: Natriuretic peptides
+#6:20
+Q: Natriuretic peptides (BNP and NT-proBNP):
++B Are products of the cleavage of the precursor proBNP
++C Have an action opposed to the renin-angiotensin-aldosterone system
+-D Are proportional to the body mass index
++E The same peptide should be followed in the same patient
+E: proBNP is cut into BNP and NT-proBNP. BNP makes the kidney lose water and salt, the opposite of aldosterone. Their values cannot be compared, so always follow the same one.
+H: BNP relieves a heart that has too much water. What does aldosterone do?
+T: Natriuretic peptides | bp28
+#6:11
+Q: Troponins:
++A Are structural proteins that regulate the activity of the muscle
++B Increase in the blood in acute coronary syndrome
+-C Decrease in some heart diseases
++E The assay technique should not be changed during the follow-up of a patient
+E: Proteins of the contractile system, released when the heart cell dies. They INCREASE in other heart diseases too (myocarditis). Two techniques do not give the same number.
+H: Can a dying cell make a marker fall?
+T: Troponins | bc78 bn25 mb18
+#6:18
+Q: Troponin:
++B Is made of three subunits T, C and I
+-C Can rise from the first hour after the chest pain
++D Can rise in myocarditis
++E Should be followed in the same laboratory
+E: The ultrasensitive assay becomes positive from the second hour, not the first. It also rises outside infarction, as in myocarditis.
+H: Even with the best assay, how many hours are needed?
+T: Troponins
+#6:15 6:16
+Q: C-reactive protein (CRP):
++A Is a protein of the acute phase of inflammation
+-B Is mainly produced by the heart
++C Rises from the 6th hour after an injury
++D Its "ultrasensitive" assay is a prognostic marker of coronary disease
+E: The LIVER makes CRP, after the signal of the cytokines. The ultrasensitive assay is read outside any acute inflammation.
+H: Which organ makes the proteins of inflammation?
+T: bp26
+@merge bp27 6:5
+@merge bc74 6:10 6:13
+@merge bc75 6:12 6:17

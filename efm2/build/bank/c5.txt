@@ -1,0 +1,333 @@
+CH: C5a
+#3:5
+Q: Steroid hormones:
++A All come from cholesterol
++C Can be secreted by the gonads
++D Can be secreted by the adrenal cortex
+-E Can be secreted by the adrenal medulla
+E: All start from cholesterol (slide 19) and are made by the cortex, the gonads and the placenta. The MEDULLA makes catecholamines, from phenylalanine.
+H: The adrenal gland has two parts that make very different hormones.
+T: bp12
+CH: C5b
+#3:6
+Q: Progesterone:
++B Exerts a negative feedback on luteinising hormone (LH)
+-C Increases the excitability of the smooth muscle of the uterus during pregnancy
++D Prepares the implantation of the embryo
++E Prevents lactation during pregnancy
+E: It keeps the uterus calm, prepares the implantation, opposes lactogenesis (slide 48) and slows LH down (slide 56).
+H: The embryo needs a quiet uterus.
+N: No official key. The option left out is "anti-oestrogen action on the mammary gland": the file was not sure, but slide 48 says that it is TRUE.
+T: Progesterone
+CH: C5a
+#3:7
+Q: 21-hydroxylase deficiency shows itself by:
++A A raised concentration of androgens in the blood
++B A lowered concentration of cortisol in the blood
+-C A lowered concentration of ACTH in the blood
++E Ambiguous genitalia
+E: No cortisol, so no brake on the pituitary: ACTH goes UP, the adrenal grows and makes androgens (slides 27 to 29). A girl is born with ambiguous genitalia.
+H: Cortisol is the brake of ACTH. What happens when the brake is gone?
+T: bc44
+#3:8
+Q: The corticoliberin (CRF) test:
+-A Is a static test
++B Is a stimulation test
+-C Is a suppression test
++D Is used to separate a hypothalamic from a pituitary origin of adrenal insufficiency
+E: You inject CRF and follow ACTH: if ACTH rises, the pituitary works and the problem is the hypothalamus; if it stays low, the problem is the pituitary.
+H: CRF pushes the pituitary. Is that a push or a brake?
+N: No official key. Dynamic tests are not on the slides of this year.
+T: Dynamic tests of the adrenal cortex
+#3:9 3:31 3:35 3:48 3:51
+Q: The organs that synthesise steroid hormones are:
+-A The liver
++C The placenta
++D The gonads
++E The adrenal cortex
+E: Cortex, ovaries, testes, and the placenta during pregnancy (slides 6 to 14). The liver only transforms them, for example cortisol into cortisone.
+H: The liver transforms hormones. Does it make these ones?
+T: Organs that make steroid hormones | bn12
+#3:45
+Q: The organs that synthesise steroid hormones are:
+-A The liver
++B The placenta
+-C The pituitary gland
++E The gonads
+E: The pituitary sends ACTH, FSH and LH, which are not steroids; gonads and placenta make the steroids (slides 8 to 14).
+H: The pituitary gives orders. Does it make the steroid itself?
+T: Organs that make steroid hormones
+#3:10
+Q: Regarding steroid hormones:
++A The main pathway of glucocorticoid synthesis is the 17α-OH pregnenolone one
+-B The main action of aldosterone is on the adrenal gland
++C The biosynthesis of testicular androgens does not go through DHA
+-E The ovary is the main organ producing oestrogens in the third trimester of pregnancy
+E: Cortisol goes mainly through 17α-OH pregnenolone (slide 23); the testis goes through progesterone and androstenedione (slide 13); aldosterone acts on the kidney (slide 45); the placenta takes over in the 2nd and 3rd trimesters (slide 40).
+H: Ovary first, then who takes over? And where is sodium kept?
+N: The option left out is "androgens are precursors of oestrogens": the key of 2021 counts it false, but slide 37 and the official keys of 2016 and 2023 say that it is TRUE.
+T: Pathways of steroid hormones | bc39 bc42
+#3:52 3:28
+Q: Regarding steroid hormones:
++A The main pathway of glucocorticoid synthesis is the 17α-OH pregnenolone one
++C The biosynthesis of testicular androgens does not go through DHA
++D The biosynthesis of oestrogens needs the presence of androgens
+-E The placenta is the main producer of oestrogens in the first trimester of pregnancy
+E: First trimester = the ovary (corpus luteum kept alive by HCG); the placenta comes after (slide 40). Oestrogens are always made from androgens (slide 37).
+H: At the start of the pregnancy, is the placenta already big enough?
+T: Pathways of steroid hormones
+#3:56
+Q: Regarding steroid hormones:
++A The main pathway of glucocorticoid synthesis is the 17α-OH pregnenolone one
++B The main action of aldosterone is on the kidney
++D The biosynthesis of oestrogens needs androgens
+-E The ovary is the main producer of oestrogens in the third trimester of pregnancy
+E: Aldosterone: distal tubule of the kidney (slide 45). Third trimester: the feto-placental unit, not the ovary (slide 40).
+H: Who makes the oestrogens at the end of the pregnancy?
+K: sl
+N: The marked copy forgot the kidney; slide 45 says it clearly.
+T: Pathways of steroid hormones
+#3:47
+Q: Regarding steroid hormones:
++A The main pathway of the glucocorticoids is the 17α-OH pregnenolone one
+-B The main action of aldosterone is on the adrenal gland
+-D The synthesis of oestrogens is independent of the synthesis of androgens
++E The ovary is the main producer of oestrogens in the first trimester of pregnancy
+E: Aldosterone is MADE in the adrenal and ACTS on the kidney (slide 45). Oestrogens come from androgens (slide 37). First trimester: the ovary (slide 40).
+H: Where a hormone is made is not where it acts.
+T: Pathways of steroid hormones
+#3:11 3:18 3:25 3:44
+Q: The 11β-hydroxylase of the adrenal cortex is responsible for the synthesis of:
++A Glucocorticoids
++B Mineralocorticoids
+-C Catecholamines
+-E Oestrogens
+E: It is the last step to cortisol (slide 25) and the step to corticosterone, before aldosterone (slide 31). Oestrogens need an aromatase.
+H: Follow the diagram: which two columns cross 11β?
+T: 11β-hydroxylase
+#3:12
+Q: Cortisol:
++B Has an anti-inflammatory action
++C When it is lacking, can be responsible for an adrenal tumour
++D Is required for the formation of lung surfactant in the fetus
+-E Is broken down into cortisone in the kidney
+E: Anti-inflammatory (slide 43), surfactant (slide 44). Without cortisol ACTH rises and the cortex grows: "virilising adrenal tumour" (slide 28). Cortisone is made in the LIVER (slide 25).
+H: Which organ turns cortisol into cortisone?
+T: bn13
+#3:43
+Q: Cortisol:
+-A Is produced in the reticular zone
++B Mainly uses the 17α-OH pregnenolone pathway
++C When its synthesis is blocked by an enzyme deficiency, an adrenal tumour appears
++D Is required for the formation of lung surfactant
+E: Fascicular zone (slide 6), 17α-OH pregnenolone pathway (slide 23). The blocked synthesis makes ACTH rise and the cortex grow (slide 28).
+H: Glomerular, fascicular, reticular: salt, sugar, sex.
+T: bn13
+#3:22 3:13
+Q: The following hormones are steroid hormones:
++A Cortisol
+-C Pregnenolone
++D Oestradiol
++E Testosterone
+E: Pregnenolone is the common PRECURSOR, not a hormone (slide 19).
+H: One of them is only a step on the way.
+T: bc38
+#3:36
+Q: The following hormones are steroid hormones:
+-A Insulin
++B Testosterone
++C Aldosterone
++D Cortisol
+E: Insulin is a peptide. The three others come from cholesterol (slide 4).
+H: One is a small protein with two chains.
+T: bc38
+CH: C5b
+#3:14
+Q: The cells of the ovary that synthesise steroid hormones are:
++A The theca cells
++C The granulosa cells
+-D The Sertoli cells
++E Differentiated cells that have specific enzymes
+E: Theca makes the androgens, granulosa turns them into oestradiol (slide 10); each tissue has its own enzymes (slide 5). Sertoli cells are in the testis (slide 12).
+H: One of these cells lives in the other sex.
+T: Cells that make steroid hormones | bc47
+CH: C5a
+#3:15
+Q: Addison's disease is a primary adrenal insufficiency. In the laboratory there is a decrease in:
+-A Melanocyte-stimulating hormone (MSH)
++B Cortisol
++C Aldosterone
++E Urinary 17-hydroxysteroids and 17-ketosteroids
+E: Cortisol and aldosterone fall, potassium rises. ACTH and MSH share the same precursor and go UP: this is why the skin is dark (slide 59). The urinary products fall with the hormones.
+H: Why is the skin of the patient dark?
+N: No official key. The urinary 17-steroids are not on the slides of this year.
+T: Addison's disease
+#3:16
+Q: The secretion of the peripheral hormones is stimulated by the pituitary hormones like this:
++A Progesterone by LH
++B Oestradiol by FSH
+-D Aldosterone by ACTH
++E Adrenal androgens by ACTH
+E: LH for progesterone, FSH for oestrogens, ACTH for cortisol and the adrenal androgens (slide 53). Aldosterone follows the blood volume, through renin and angiotensin (slide 55).
+H: One of them obeys the kidney, not the pituitary.
+T: Pituitary orders | bp13
+CH: C5b
+#3:19
+Q: In women with menstrual cycles:
+-A Oestrogen is predominant during the second part of the cycle
++B The LH peak is responsible for the secretion of progesterone
++D Oestrogens exert a feedback on LH
++E Oestrogens are synthesised mainly by the ovary
+E: Second part of the cycle = progesterone. Above a threshold, oestrogens exert a POSITIVE feedback on LH: the peak, ovulation, then progesterone (slide 56).
+H: Which hormone appears only after ovulation?
+T: bc46
+#3:53 3:29
+Q: In women with menstrual cycles:
+-A Oestrogen is predominant during the second part of the cycle
++C Progesterone exerts a feedback on LH
++D The predominant oestrogen is oestradiol (E2)
++E Oestrogens are synthesised mainly by the ovary
+E: Progesterone slows LH down (slide 56). Oestradiol dominates before the menopause (slide 15), made by the ovary (slide 37). The second part belongs to progesterone.
+H: E1 after the menopause, E3 in pregnancy. And between the two?
+T: bc46
+#3:20 3:26
+Q: Primary hypogonadism in men is characterised by:
++A High FSH
+-B Low LH
++C Low testosterone
+-D High oestrogens
+E: The testis does not answer: testosterone falls, the pituitary is no longer held back, so FSH and LH RISE (slide 67).
+H: "Primary" = the gland itself is ill. What does the pituitary do then?
+T: Hypogonadism
+CH: C5a
+#3:21 3:50
+Q: To explore the adrenal cortex, the tests done are:
+-A The TRH test
++C The metyrapone test
++D The Synacthen test
++E The dexamethasone test
+E: TRH explores the THYROID axis. Metyrapone and Synacthen look for an insufficiency, dexamethasone (suppression) for an excess of cortisol.
+H: One test belongs to another gland.
+N: Dynamic tests are not on the slides of this year.
+T: Dynamic tests of the adrenal cortex
+#3:58
+Q: To explore the adrenal cortex, which test is NOT done?
+-A The metyrapone test
+-B The CRF test
++C The TRH test
+-D The Synacthen test
+E: TRH stimulates TSH: it is a thyroid test.
+H: Read "NOT". The T of TRH is a clue.
+N: Dynamic tests are not on the slides of this year.
+T: Dynamic tests of the adrenal cortex
+#3:23
+Q: The metyrapone dynamic test:
+-A Is indicated in hypercorticism
++B Explores the function of the pituitary
++C Inhibits the synthesis of cortisol
++D Is read by following ACTH
+E: Metyrapone blocks cortisol: the brake is gone and a healthy pituitary must raise its ACTH. It looks for an insufficiency, not for an excess.
+H: If cortisol is cut, what should a healthy pituitary do?
+N: Dynamic tests are not on the slides of this year.
+T: Dynamic tests of the adrenal cortex
+#3:41
+Q: The corticoliberin (CRF) test:
++A Is indicated in hypocorticism
++B Shows the site of the adrenal insufficiency
++D Shows a pituitary insufficiency if ACTH stays low
+-E Shows a hypothalamic insufficiency if ACTH stays low
+E: CRF pushes the pituitary. ACTH stays low = the pituitary cannot answer. ACTH rises = the pituitary is fine, the hypothalamus was not.
+H: You press the button and nothing comes out of the pituitary. Who is ill?
+N: No official key. Dynamic tests are not on the slides of this year.
+T: Dynamic tests of the adrenal cortex
+#3:24
+Q: Steroid hormones:
++A All come from cholesterol
++C Their synthesis depends on the specific enzymes of each tissue
++D Their synthesis depends on the type of cells in the same organ
+-E Are classified by the number of hydrogen atoms in their structure
+E: Cell type and enzymes decide which hormone is made (slide 5). They are classified by the number of CARBONS: 18, 19, 21 (slide 15).
+H: 18, 19, 21: number of what?
+T: bp12
+#3:42 3:37
+Q: Steroid hormones:
++B Have pregnenolone as their precursor
+-C With 18 carbons are the androgens
++D All go through a common step of synthesis
++E Have cholesterol 20-22 desmolase as the key enzyme of their synthesis
+E: Common step in the mitochondria: cholesterol to pregnenolone, key enzyme 20-22 desmolase (slide 19). 18 carbons = oestrogens, 19 = androgens, 21 = the others (slides 15 to 17).
+H: 18 or 19 carbons for the male hormones?
+T: bp12
+#3:27
+Q: The types of enzymes that take part in the biosynthesis of steroid hormones are:
++A Dehydrogenase
++B Hydroxylases
++C Desmolases
+-E Phosphokinase
+E: Hydroxylases, desmolases and the couple dehydrogenase + isomerase (slide 18). No phosphate is added here: no kinase.
+H: Cut, add an OH, remove hydrogen. Is any phosphate needed?
+N: No official key. The marked copy ticks the phosphokinase, which is not on slide 18.
+K: sl
+T: Enzymes of steroid synthesis
+#3:30 3:39
+Q: The enzymes that take part in the biosynthesis of steroid hormones:
+-A Carboxylase
++B Hydroxylase (oxygenase)
++C Desmolase
++E Isomerase
+E: Hydroxylases are also called oxygenases; desmolase cuts between two carbons; isomerase works with dehydrogenase (slide 18). No carboxylase.
+H: The chain of carbons gets shorter, never longer.
+T: Enzymes of steroid synthesis
+#3:32 3:49 3:57
+Q: The enzyme whose deficiency is responsible for the "virilising tumour of the adrenals" is:
++A 21-hydroxylase
+-B 11β-hydroxylase
+-C 3β-dehydrogenase
+-D 17,20-desmolase
+E: 21-hydroxylase deficiency = congenital adrenal hyperplasia: no cortisol, no aldosterone, and everything flows to the androgens (slides 27 to 29).
+H: The blocked molecule is 17-OH progesterone. Which enzyme should have taken it?
+T: bc44
+CH: C5b
+#3:54 3:33
+Q: In the fetus, cortisol acts mainly on:
++A The development of the glycogen function of the liver
+-B Bone growth
++C The development of the lung surfactant
+-D The control of the blood volume
+E: Liver glycogen and lung surfactant (slide 44). Cortisol breaks the bone down, and the blood volume is the job of aldosterone.
+H: At birth the baby must breathe and have sugar in reserve.
+T: bk17
+#3:34
+Q: The biological explanation of lactation after childbirth is:
++A The sudden fall of oestrogens
+-C A peak of LH
+-D Increased secretion of FSH
++E Increased secretion of prolactin
+E: The abrupt fall of oestrogens after the birth stimulates prolactin, which makes the milk (slide 47).
+H: The placenta is gone: which hormones fall, and which one makes the milk?
+N: No official key. The paper also had "sudden fall of progesterone", not ticked on the copy although it is classically true: it is the option left out.
+T: Oestrogens and lactation | bc49
+CH: C5a
+#3:38
+Q: The origin of gravidic arterial hypertension (during pregnancy) is:
++A A mutation of the mineralocorticoid receptor
+-B A mutation of the glucocorticoid receptor
+-C An excess of aldosterone secretion
++E The action of progesterone as an agonist of the aldosterone receptor
+E: The mutated aldosterone receptor recognises progesterone, very high in pregnancy, and is switched on by it: sodium stays, pressure rises (slide 32).
+H: A lock has changed. Which pregnancy hormone can now open it?
+N: No official key: the file hesitated on the mutation; slide 32 of this year says both.
+K: sl
+T: Hypertension of pregnancy
+CH: C5b
+#3:40
+Q: The HCG level is high in:
++B Toxaemia of pregnancy
+-C Death of the egg
++D Choriocarcinoma (chorioepithelioma)
++E Hydatidiform mole
+E: HCG is made by the trophoblast: a mole or a choriocarcinoma makes too much of it. When the egg dies, HCG falls.
+H: HCG comes from the trophoblast. When is there too much of this tissue?
+N: No official key. Not on the slides of this year.
+T: HCG
+@merge bc38 3:17 3:46 3:55

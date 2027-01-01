@@ -1,0 +1,73 @@
+CH: C5a
+#14:19 14:12
+Q: The stimulating hormones secreted by the pituitary gland are:
+-A TRH
++B ACTH
++C LH
++E FSH
+E: ACTH for the adrenal cortex, FSH and LH for the gonads (slide 52). TRH comes from the HYPOTHALAMUS, like every "releasing hormone".
+H: The R of TRH means "releasing". Who gives the first order?
+N: From the part "hormones in general" of the file: kept because this point is in the steroid lecture.
+T: Pituitary orders
+#14:17 14:9
+Q: The hormones secreted by the hypothalamus are:
+-A ACTH
++B Corticoliberin (CRH)
++C Thyroliberin (TRH)
+-E FSH
+E: "-liberin" = hypothalamus (slide 50). ACTH and FSH are pituitary hormones (slide 52).
+H: "-liberin" liberates another hormone.
+N: From the part "hormones in general" of the file: kept because this point is in the steroid lecture.
+T: Pituitary orders
+CH: C7
+#15:3 15:10
+Q: Alkaline phosphatase is found in:
++A The liver
+-B The heart
++C The bone
+-D The lung
+E: Liver (bile ducts) and bone: this is why ALP rises in cholestasis, in growing children and in bone diseases.
+H: Why does a growing child have a high ALP?
+N: From the part "clinical enzymology" of the file: kept because this point is in the liver lecture.
+T: Alkaline phosphatase
+#15:5
+Q: The locations of AST in the cell:
+-A Membrane
+-B Microsomes
++D Mitochondria
++E Cytoplasm
+E: AST is in the cytoplasm AND in the mitochondria, ALT only in the cytoplasm. A deep damage of the cell releases the AST of the mitochondria.
+H: One transaminase has two addresses.
+N: From the part "clinical enzymology" of the file: kept because this point is in the liver lecture.
+T: AST | bc58
+#15:15
+Q: The enzymes that explore cytolysis syndrome:
++A LDH
++B Transaminases
+-C Alkaline phosphatase
+-E GGT
+E: Cytolysis: the cell breaks, AST, ALT and LDH come out. ALP and GGT explore cholestasis.
+H: Two enzymes for the cell, two for the bile.
+N: From the part "clinical enzymology" of the file: kept because this point is in the liver lecture.
+T: bp34
+#15:14
+Q: Diseases with raised transaminases:
++B Duchenne muscular dystrophy
++C Viral hepatitis
++D Myocardial infarction
+-E Adenoma of the prostate
+E: Transaminases are in the liver, the muscle and the heart. The prostate does not give them.
+H: Liver, muscle, heart: which organ is missing in this list?
+N: From the part "clinical enzymology" of the file: kept because this point is in the liver lecture.
+T: bp30
+CH: C10
+#15:11
+Q: Diseases with raised creatine kinase:
+-A Acute hepatitis
+-C Bone metastasis
++D Myocardial infarction
++E Muscle damage
+E: Creatine kinase is the enzyme of the MUSCLE, the heart muscle included (CK-MB). Liver and bone do not hold it.
+H: Where does the body use creatine?
+N: From the part "clinical enzymology" of the file: kept because this point is in the cardiac lecture.
+T: Creatine kinase

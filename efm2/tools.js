@@ -67,6 +67,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2027-01-01', '#/s3/bioc/bc', 'Clinical Biochemistry: 256 real questions of the older finals and resits (2016 to 2022), put into English with 4 options and checked on the slides. Each correction says if the key is the official one. The 4 final exams are drawn again with them', 'Clinical Biochemistry: 256 questions of older finals'],
     ['2027-01-01', '#/mock/anat3', 'Mock exams, one part at a time: only neuroanatomy, only ENT, only maxillofacial and eye, and the same in every module, with a mark for each part'],
     ['2027-01-01', '#/s3/phy2/ren', 'Physiology 2, glucose in the kidney: the question asked three times by the professor now explains each option and opens the right slide (SGLT)'],
     ['2027-01-01', '#/mock/bioc', 'Mock exam of Clinical Biochemistry: the 25 questions sent on Evalbox, with a correction that gave 20 out of 20. These questions and 20 new ones written like them are in the final exams, and the Exam guide and the traps of Clinical Biochemistry now count this mock', 'Mock exams: Clinical Biochemistry, 25 questions, 20/20'],

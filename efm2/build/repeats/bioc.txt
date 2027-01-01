@@ -1,67 +1,123 @@
 # The same question, asked again in other words (SAM, 28 Dec 2026). One line per question that comes back:
 # title | ids. Read by build/repeats/build.js. Same options word for word = ONE question in data/bioc.js with all its sources, never a line here.
 # Two questions of one line never come in the same final exam. Chapters off the final (C6, C9, C12, C14) are left out.
-Transport of the tubes | bc00 bc09 bn05 bm03 bp03 mb01
-What haemolysis falsifies | bc02 bn02 bp04 mb02
-Causes of haemolysis | bc01 bk01 bn04 td1-q-09
+Transport of the tubes | bc00 bc09 bn05 bm03 bp03 mb01 bo0122 bo0131
+What haemolysis falsifies | bc02 bn02 bp04 mb02 bo0108
+Causes of haemolysis | bc01 bk01 bn04 td1-q-09 bo0121
 Bilirubin and light | bc05 bk03 bn01
-The pre-analytical phase in general | bc07 bp01 td1-q-11
+The pre-analytical phase in general | bc07 bp01 td1-q-11 bo0111 bo0116 bo0120
 Sampling equipment | bc06 bm02 td1-q-10
-Blood tests during pregnancy | bk04 bn03
-Iodides in the thyroid cell | bk05 td2-q-01
+Blood tests during pregnancy | bk04 bn03 bo0105
+Iodides in the thyroid cell | bk05 td2-q-01 bo0240
 Thyroglobulin | bk06 bm06 mb03
-T3 compared to T4 | bc19 bk08 bm07 bp07
-Actions of thyroid hormones | bn09 bp08 td2-q-02
-TSH | bn06 bp09
+T3 compared to T4 | bc19 bk08 bm07 bp07 bo0205 bo0241
+Actions of thyroid hormones | bn09 bp08 td2-q-02 bo0211 bo0242 bo0238
+TSH | bn06 bp09 bo0206 bo0223 bo0235
 Antibody of Graves' disease | bc13 bn10 mb05
 The list of catecholamines | bc21 bc27 bp17
-Catecholamines in general | bc22 bc25 bn18
-Noradrenaline | bc24 bp18
-What makes catecholamines rise | bc26 bm14 bp19 mb10
-Neuroblastoma and its marker | bc23 bm16 bn20 bp20
-Beta-2 receptors | bc25b bk10 bm15
+Catecholamines in general | bc22 bc25 bn18 bo0404 bo0424 bo0425
+Noradrenaline | bc24 bp18 bo0435
+What makes catecholamines rise | bc26 bm14 bp19 mb10 bo0405
+Neuroblastoma and its marker | bc23 bm16 bn20 bp20 bo0420 bo0434 bo0429 bo0439
+Beta-2 receptors | bc25b bk10 bm15 bo0410 bo0411
 Structure of insulin | bc33 bp21
-Insulin in general | bc29 bc37 bm17 bn22
-C-peptide | bc35 bm19
-Glucose enters the beta cell | bc32 bm20 bn21 mb11
+Insulin in general | bc29 bc37 bm17 bn22 bo0509 bo0547 bo0536 bo0515
+C-peptide | bc35 bm19 bo0505
+Glucose enters the beta cell | bc32 bm20 bn21 mb11 bo0511 bo0527
 Insulin acts on its own beta cell | bk18 bp22
-Peripheral effects of insulin | bc31 bc34 bk19 bn23 bp23 mb12
+Peripheral effects of insulin | bc31 bc34 bk19 bn23 bp23 mb12 bo0512 bo0549 bo0517
 Insulin and lipids | bc30 bm18
-Which hormones are steroids | bc38 bc43 bk13 bp11 td3-q-01
+Which hormones are steroids | bc38 bc43 bk13 bp11 td3-q-01 bo0322 bo0336
 Precursor of steroid hormones | bk14 td3-q-02
-Steroid hormones: cholesterol, pregnenolone, cortex | bn11 bp12
-Steroid hormones: oestrogens and pregnancy | bc39 bc42 mb06
-21-hydroxylase deficiency | bc44 bn16 bp14 mb08
-Cortisol | bn13 bm12
-Cortisol and the organs of the fetus | bk17 td3-q-04
-Hormones of the menstrual cycle | bc46 bn14 bp15 mb07
+Steroid hormones: cholesterol, pregnenolone, cortex | bn11 bp12 bo0305 bo0324 bo0342
+Steroid hormones: oestrogens and pregnancy | bc39 bc42 mb06 bo0310 bo0352 bo0356 bo0347
+21-hydroxylase deficiency | bc44 bn16 bp14 mb08 bo0307 bo0332
+Cortisol | bn13 bm12 bo0312 bo0343
+Cortisol and the organs of the fetus | bk17 td3-q-04 bo0354
+Hormones of the menstrual cycle | bc46 bn14 bp15 mb07 bo0319 bo0353
 Oestradiol | bp16 td3-q-03
 Ammonium | bc54 bn34 bp33
-Cholestasis | bc55 bc59 bn33 mb15
-When transaminases rise a lot | bk28 bp30 mb13
-ALT | bc56 bn30
-When ALP is high without disease | bc60 bn31
-Functions of the liver | bc57 bn29 bp31
-Bile | bc61 bk27 bp29
-Creatinine | bc66 bn35
-Creatinine clearance | bk31 bn37 bp35
-Chronic kidney disease: what is disturbed | bc65 bn38 bp37 mb17
-Urea | bc63 bp38
+Cholestasis | bc55 bc59 bn33 mb15 bo0709 bo0710
+When transaminases rise a lot | bk28 bp30 mb13 bo1514
+ALT | bc56 bn30 bo0708 bo0720 bo0724
+When ALP is high without disease | bc60 bn31 bo0721 bo0729 bo1503
+Functions of the liver | bc57 bn29 bp31 bo0711 bo0723 bo0726
+Bile | bc61 bk27 bp29 bo0713
+Creatinine | bc66 bn35 bo0817 bo0822
+Creatinine clearance | bk31 bn37 bp35 bo0830 bo0821
+Chronic kidney disease: what is disturbed | bc65 bn38 bp37 mb17 bo0808
+Urea | bc63 bp38 bo0814 bo0819
 Urine over 24 hours | bc67 bp39
 Microalbuminuria | bk30 bn39
-Uric acid | bk32 bn36 mb16
-Markers of myocardial infarction | bc74 bp25
+Uric acid | bk32 bn36 mb16 bo0812
+Markers of myocardial infarction | bc74 bp25 bo0608
 Markers of heart failure | bc75 bn27 bp27 mb19
-Ultrasensitive CRP and coronary risk | bc77 bk21 bp26
-Troponins | bc78 bn25 mb18
-Parathyroid hormone | bc79 bk48 bn43 bp45
+Ultrasensitive CRP and coronary risk | bc77 bk21 bp26 bo0606 bo0619 bo0615
+Troponins | bc78 bn25 mb18 bo0611 bo0618
+Parathyroid hormone | bc79 bk48 bn43 bp45 bo1107 bo1130
 Where vitamin D3 is activated | bk47 bn44 bp40
-Calcitriol | bc80 bp42
-Calcitonin | bn45 bp43 mb21
-Calcium: needs and absorption | bn40 bp44
+Calcitriol | bc80 bp42 bo1110 bo1112 bo1127 bo1134
+Calcitonin | bn45 bp43 mb21 bo1109 bo1116 bo1126 bo1131
+Calcium: needs and absorption | bn40 bp44 bo1108
 Organs of the calcium balance | bc82 bk49
-Water of the body | bc89 bn46 bp46
+Water of the body | bc89 bn46 bp46 bo1218
 Water between cells and outside | bc91 bk40 bp47 mb23
 Plasma osmolarity | bc90 bc92 bn49 bp48
-Sodium | bc93 bn50 bp50 mb24
-Potassium | bc88 bp49
+Sodium | bc93 bn50 bp50 mb24 bo1215 bo1230
+Potassium | bc88 bp49 bo1216 bo1221
+Potassium and an old tube | td1-1-01 td1-1-02 bo0125
+Measuring calcium | mb22 bk50 bo1106 bo1122
+Natriuretic peptides | bc76 bp28 bo0607 bo0609 bo0614 bo0620
+Order of the tubes | bo0106 bo0130
+Pre-analytical non-conformities | bc04 bo0107
+Factors that change a result | bo0110 bo0117 bo0123
+Good blood collection practices | bp05 bo0112 bo0132 bo0114 bo0119 bo0129
+Who takes part in the pre-analytical phase | bp02 bo0115
+Blood sample and infusion | bo0118 bo0127 bo0133
+Hormones of the calcium balance | bo1113 bo1115 bo1133
+Diseases and calcium | bp41 bo1117 bo1135
+Roles of calcium | bc81 bo1118 bo1121 bo1129
+Forms of calcium in the serum | bn41 bo1119
+Phosphorus | bn42 bo1120 bo1123 bo1111
+Calculating the osmolarity | bo1205 bo1207 bo1210 bo1238
+Extracellular dehydration | bo1206 bo1208 bo1209 bo1213 bo1212
+Low potassium | bo1214 bo1232 bo1228
+Intracellular dehydration | bo1211 bo1233
+Roles of potassium | bo1224 bo1237 bo1226
+Ions inside the cell | bn48 bo1219
+Causes of a low sodium | bo1223 bo1235
+Roles of water | bo1234 bo1225
+Causes of cretinism | bp10 bo0207 bo0229
+Antibodies of Hashimoto's disease | td2-q-03 bo0208 bo0247
+Thyroid hormones in the blood | bk07 bo0209 bo0246
+Steps of the synthesis of thyroid hormones | bc16 bo0210 bo0239 bo0222
+Thyroid peroxidase | bo0213 bo0244
+Hyperthyroidism of pregnancy | bo0218 bo0232
+First thyroid tests | td2-4-01 bo0225
+Catecholamines on the heart and vessels | bn19 bo0406
+Metabolic effects of catecholamines | bk11 bo0409 bo0436 bo0415
+Phaeochromocytoma | mb09 bo0412
+Tests for phaeochromocytoma | bo0413 bo0437 bo0421
+The insulin receptor | bo0506 bo0516 bo0548 bo0539 bo0528 bo0529
+Type 2 diabetes | bo0507 bo0550
+HbA1c | bn24 bo0508 bo0554
+Diagnosis of diabetes | bo0513 bo0519
+Metabolism in diabetes | bo0518 bo0520
+Insulin and protein metabolism | bp24 bo0525
+Making and storing insulin | bo0538 bo0551
+Dynamic tests of the adrenal cortex | bo0308 bo0321 bo0358 bo0323 bo0341
+Organs that make steroid hormones | bn12 bo0309 bo0345
+Cells that make steroid hormones | bc47 bo0314
+Pituitary orders | bp13 bo0316 bo1419 bo1417
+Enzymes of steroid synthesis | bo0327 bo0330
+Oestrogens and lactation | bc49 bo0334
+Enzymes of hepatic cytolysis | bp34 bo0712 bo1515
+Cases: liver | bo0717 bo0718 bo0728 bo0731
+Jaundice | bo0722 bo0727
+Calculating the GFR | bo0805 bo0810 bo0813 bo0818
+Protein in the urine | bp36 bo0806
+Cases: kidney | bo0809 bo0816
+Functions of the nephron | bc62 bo0811 bo0824
+Cystatin C | bc64 bo0815 bo0823
+The bone in kidney failure | bk29 bo0820
+AST | bc58 bo1505
