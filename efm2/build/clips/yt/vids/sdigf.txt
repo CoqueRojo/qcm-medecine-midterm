@@ -1,0 +1,60 @@
+!title: Diarrhea
+!sub: Semiology 1 · Digestive 6
+!true: (2, 3)
+@draw hook
+Ten trips to the toilet, since this morning. >> c ten && p .2
+Ask him one question. You stop eating. Does it stop too? >> c ask && c@"stop" sto && p .2
+His answer tells you the cause. >> c ans && p .3
+Diarrhea. >> c title && p .3
+Digestive semiology, chapter six. >> c chap && p 1.6
+@draw def
+Part one. Is it really a diarrhea? >> c part && p .9
+More than three times a day. More than three hundred grams. And more than ninety percent water. >> c thr && c@"hundred" hun && c@"ninety" nin
+Blood? Not always! It is not in the definition. >> c blo && c@"Not" not1 && p .3
+Less than two weeks, acute. Up to four weeks, prolonged. After that, chronic. >> c les && c@"Up" upt && c@"After" aft && p .3
+And water around small hard stones? False diarrhea. This is constipation. >> c sma && c@"False" fal && p .5
+@draw acute
+Part two. Acute. First cause, an infection. Two types. >> c part && p .9
+One. A toxin opens the tap. Only water. And it runs, even when he does not eat. >> c tox && c@"water" wat && c@"even" evn
+Two. The germs break the wall. Blood, mucus, fever, and pain. >> c ger && c@"Blood" blo && c@"fever" fev && p .5
+@draw dry
+The danger? He becomes dry. Dry tongue, sunken eyes, low pressure. >> c dan && c@"tongue" ton && c@"pressure" prs
+A baby, an old person, a patient with no defenses. They can die. >> c bab && c@"old" old && c@"defenses" dfs && p .3
+Tests? Most of the time, none. >> c tes && c@"none" non
+But test, if there is blood. Fever. More than three days. Or if he is very dry. >> c but && c@"Fever" fev && c@"three" day && c@"dry" dry && p .5
+@draw quiz1
+Stop, and think. Only water, and it does not stop when he does not eat. A toxin, or germs in the wall? >> c q && c@"toxin" a && c@"germs" b && p 2.6
+A toxin. Secretory. >> c ans && p .7
+@draw sink
+Part three. Chronic. Think of your kitchen sink. >> c part && p .9
+Something pulls the water in. Osmotic. Like the sugar of milk. >> c pul && c@"Osmotic" osm && c@"milk" mil
+Everything goes too fast. Motor. Like a thyroid that runs too fast. >> c fst && c@"Motor" mot && c@"thyroid" thy
+The tap never closes. Secretory. >> c tap && c@"Secretory" sec
+Food is not absorbed. Malabsorption. The stool is greasy, and pale. >> c foo && c@"Malabsorption" mal && c@"greasy" gre
+And the pipe leaks proteins. Exudative. >> c lea && c@"Exudative" exu && p .5
+@draw fast
+Now, he stops eating. >> c now && p .3
+It stops. Osmotic, and motor. >> c sto && c@"Osmotic" osm && c@"motor" mot
+It continues. Secretory. >> c con && c@"Secretory" sec && p .5
+@draw exam
+True, or false? >> c part && p .9
+Acute diarrhea is always benign. >> c q1 && p 2.4
+False. Think of the baby. >> c a1 && p .7
+You need tests for every diarrhea. >> c q2 && p 2.4
+False. Most of them stop alone. >> c a2 && p .7
+More than three hundred grams a day. Diarrhea. >> c q3 && p 2.4
+True. >> c a3 && p .9
+Secretory diarrhea stops when he does not eat. >> c q4 && p 2.4
+False. It continues. >> c a4 && p .7
+Osmotic diarrhea stops when he does not eat. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Three times, three hundred grams, ninety percent water. >> c k1
+Two. Two weeks, four weeks. >> c k2
+Three. Only water, a toxin. Blood and fever, the wall. >> c k3
+Four. It stops with no food. Osmotic, or motor. >> c k4
+Five. Greasy, and pale. Malabsorption. >> c k5 && p .5
+@draw end
+So, no food. And it stopped! >> c nof && c@"stopped" sto
+He drank a big glass of milk, every morning. >> c mil && p 4.5

@@ -1,0 +1,65 @@
+!title: GERD, the acid goes up
+!sub: Semiology 1 · Digestive 2
+!true: (1, 4)
+@draw hook
+A big dinner. He goes to bed. And it burns, behind the sternum. >> c din && c@"bed" bed && c@"burns" bur && p .2
+The fire goes up, to his throat. >> c fir && c@"throat" thr && p .2
+Who opened the door? >> c who && p .3
+{GERD|Gerd}. The acid goes up. >> c title && p .3
+Digestive semiology, chapter two. >> c chap && p 1.6
+@draw door
+Part one. The door. >> c part && p .9
+Between the esophagus and the stomach, there is a door. Food goes down. And the door closes. >> c bet && c@"down" dow && c@"closes" clo
+If the door is weak, the acid comes back up. >> c wea && c@"acid" aci && p .3
+And sometimes, a piece of the stomach climbs above the diaphragm. Hiatal hernia. It is the first cause, in anatomy. >> c pie && c@"Hiatal" hia && p .5
+@draw open
+Part two. Who opens it? >> c part && p .9
+Fat, chocolate, coffee, alcohol, mint. And cigarettes. >> c fat && c@"chocolate" cho && c@"coffee" cof && c@"alcohol" alc && c@"mint" min && c@"cigarettes" cig
+And what pushes on the belly. A big meal. Weight. A baby. >> c pus && c@"meal" mea && c@"Weight" wei && c@"baby" bab && p .5
+@draw typ
+Part three. The two typical signs. >> c part && p .9
+Number one. Heartburn. A fire, from the stomach to the throat. After a meal, lying down, or when he ties his shoes. >> c one && c@"throat" thr && c@"lying" lyi && c@"shoes" sho
+Number two. Regurgitation. Bitter liquid, in the mouth, with no effort. >> c two && c@"Bitter" bit && c@"no" noe && p .5
+@draw quiz1
+Stop, and think. The pain goes to the throat, or to the right shoulder? >> c q && c@"throat" a && c@"right" b && p 2.6
+To the throat. The right shoulder is the gallbladder. >> c ans && p .7
+@draw hide
+Part four. It can hide. >> c part && p .9
+A cough, at night. A strange voice. Bad teeth. >> c cou && c@"strange" voi && c@"teeth" tee
+These signs do not exclude it. They are its other faces. >> c exc && c@"faces" fac && p .3
+Pain in the chest? First, be sure it is not the heart. >> c pai && c@"heart" hea && p .5
+@draw alarm
+Part five. The alarm signs. >> c part && p .9
+Food does not pass, or it hurts. Blood. Weight loss. Vomiting. Anemia. >> c foo && c@"Blood" blo && c@"Weight" wei && c@"Vomiting" vom && c@"Anemia" ane
+Only one is enough. Endoscopy! >> c enc && c@"Endoscopy" end && p .5
+@draw tests
+Part six. Which test? >> c part && p .9
+Young, typical, no alarm. No test! You already know. >> c you && c@"No" not2 && c@"already" alr
+Alarm, or over fifty? Endoscopy. >> c ala && c@"Endoscopy" end && p .3
+The endoscopy is normal. So, no reflux? Wrong! Many patients have a normal endoscopy. >> c nor && c@"Wrong" wro && c@"Many" man
+The best proof of acid. A small wire, for twenty four hours. {pH|P H} under four, more than five percent of the time. >> c wir && c@"under" und && c@"five" fiv && p .5
+@draw later
+And if you do nothing? It burns. Then a scar, and the road is narrow. >> c not && c@"burns" bur && c@"scar" sca
+Or the skin changes. Barrett. And one day, maybe, a cancer. >> c ski && c@"Barrett" bar && c@"cancer" can && p .5
+@draw exam
+True, or false? >> c part && p .9
+Heartburn usually comes with dysphagia, and weight loss. >> c q1 && p 2.4
+False. These are alarm signs. >> c a1 && p .7
+A young patient, a typical story. No test is needed. >> c q2 && p 2.4
+True. >> c a2 && p .9
+A normal endoscopy excludes reflux. >> c q3 && p 2.4
+False. >> c a3 && p .9
+He has a strange voice. So it is not reflux. >> c q4 && p 2.4
+False. It is one of its faces. >> c a4 && p .7
+Blood in the vomit is an alarm sign. >> c q5 && p 2.4
+True. Endoscopy. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. A weak door, or a hiatal hernia. >> c k1
+Two. Heartburn, and regurgitation. >> c k2
+Three. Cough, voice, teeth. Think of it. >> c k3
+Four. Alarm sign, endoscopy. >> c k4
+Five. Normal endoscopy, reflux is still possible. >> c k5 && p .5
+@draw end
+Tonight, a small dinner. Three hours before bed. And his head is high. >> c ton && c@"Three" thr && c@"head" hea
+The door stays closed. >> c doo && p 4.5

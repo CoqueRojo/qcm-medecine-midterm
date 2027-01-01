@@ -1,0 +1,60 @@
+!title: Hepatomegaly
+!sub: Semiology 1 · Digestive 10
+!true: (1, 5)
+@draw hook
+Your hand is on the belly. Under the ribs, you feel the liver. >> c han && c@"feel" fee && p .2
+So, the liver is big? >> c sot && p .6
+Not always! >> c not1 && p .3
+Hepatomegaly. >> c title && p .3
+Digestive semiology, chapter ten. >> c chap && p 1.6
+@draw find
+Part one. Find the liver. >> c part && p .9
+It hides under the ribs, on the right. >> c hid
+Knock on the chest, and go down. The sound becomes dull. The top! Near the fifth rib. >> c kno && c@"dull" dul && c@"fifth" fif
+Then, feel the bottom. Breathe in! The liver comes down, to your hand. >> c fee && c@"Breathe" bre && c@"hand" han && p .5
+@draw measure
+Part two. Measure it. >> c part && p .9
+From the top to the bottom. Less than twelve centimeters is normal. >> c fro && c@"twelve" twe
+Fifteen? It is big. >> c fft && p .3
+But look at this chest, full of air. It pushes the liver down. You feel it, but the size is normal. >> c loo && c@"pushes" pus && c@"normal" nor && p .5
+@draw quiz1
+Stop, and think. You feel the liver. It measures ten centimeters. Is it big, or normal? >> c q && c@"big" a && c@"normal" b && p 2.6
+Normal. Measure, before you speak. >> c ans && p .7
+@draw sponge
+Part three. What do your fingers feel? Think of a sponge. >> c part && p .9
+Full of water. Big, smooth, and painful. The heart is tired, and the blood waits in the liver. >> c ful && c@"smooth" smo && c@"painful" pai && c@"heart" hea
+Press on the liver. The vein of the neck fills. >> c pre && c@"neck" nec && p .3
+Dry, with scars. Hard, a sharp edge, and no pain. Cirrhosis. >> c dry && c@"Hard" har && c@"sharp" sha && c@"Cirrhosis" cir
+With stones inside. Hard, bumpy, and painful. A tumor. >> c sto && c@"bumpy" bum && c@"tumor" tum
+And a strong pain, with fever. An abscess. >> c str && c@"fever" fev && c@"abscess" abs && p .5
+@draw cause
+Part four. Why is it big? >> c part && p .9
+Blood that waits. A virus, or alcohol. Fat, iron, or copper. And tumors, often from another organ. >> c blo && c@"virus" vir && c@"alcohol" alc && c@"Fat" fat && c@"tumors" tum && p .3
+The first test? The ultrasound. Is it the liver, or the gallbladder? >> c fir && c@"ultrasound" ult && c@"gallbladder" gal && p .5
+@draw whole
+Part five. Now, look at the whole patient. >> c part && p .9
+Red palms. Small red spiders on the skin. Yellow eyes. Water in the belly. >> c red && c@"spiders" spi && c@"Yellow" yel && c@"Water" wat
+This is a chronic liver disease. >> c thi && p .3
+And if the hands flap, and he is confused? The liver does not clean the blood. Encephalopathy. >> c fla && c@"confused" con && c@"clean" cle && c@"Encephalopathy" enc && p .5
+@draw exam
+True, or false? >> c part && p .9
+Red palms and spiders. A chronic liver disease. >> c q1 && p 2.4
+True. >> c a1 && p .9
+A big gallbladder is a sign of chronic liver disease. >> c q2 && p 2.4
+False. Asked two times. >> c a2 && p .7
+Fifteen centimeters is normal. >> c q3 && p 2.4
+False. Less than twelve. >> c a3 && p .7
+If you can feel the liver, it is always big. >> c q4 && p 2.4
+False. It can be low. >> c a4 && p .7
+A big, smooth, painful liver, and the neck vein fills. The heart. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Normal is less than twelve centimeters. >> c k1
+Two. You can feel a normal liver. >> c k2
+Three. Smooth and painful, the heart. >> c k3
+Four. Hard, with no pain, cirrhosis. >> c k4
+Five. First test, ultrasound. >> c k5 && p .5
+@draw end
+Your hand is on the belly. You feel the liver. >> c han
+And now, you take your ruler! >> c rul && p 4.5

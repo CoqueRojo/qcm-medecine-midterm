@@ -1,0 +1,64 @@
+!title: Jaundice
+!sub: Semiology 1 · Digestive 9
+!true: (3, 5)
+@draw hook
+His wife says, your eyes are yellow! >> c wif && c@"yellow" yel && p .2
+And his urine is dark, like tea. >> c uri && c@"tea" tea && p .2
+Two clues. They tell you where the problem is. >> c clu && p .3
+Jaundice. >> c title && p .3
+Digestive semiology, chapter nine. >> c chap && p 1.6
+@draw look
+Part one. Look at the eyes. >> c part && p .9
+In the light of the day, the white of the eye is yellow. >> c lig && c@"white" whi
+The total bilirubin is high. Above thirty-five. >> c tot && c@"Above" abv
+Do you need a scanner to say jaundice? No. Your eyes are enough. >> c sca && c@"enough" eno && p .5
+@draw road
+Part two. The road of a parcel. >> c part && p .9
+An old red cell breaks. It leaves a yellow color, bilirubin. >> c old && c@"breaks" bre && c@"yellow" yel
+Alone, it cannot travel in water. So albumin is the truck. >> c alo && c@"albumin" alb
+The liver packs it. Now it is conjugated. It likes water. >> c liv && c@"conjugated" cnj && c@"likes" lik
+And the bile takes it to the gut. It paints the stool brown. >> c bil && c@"gut" gut && c@"brown" bro && p .5
+@draw before
+Part three. Three places for a problem. Before the liver. >> c part && c@"Before" bef && p .9
+Too many red cells break. Too many parcels! >> c too && c@"parcels" prc
+So, unconjugated bilirubin. The liver enzymes are normal. >> c unc && c@"enzymes" enz
+The stool is brown. And he is pale, because he has no red cells. >> c sto && c@"pale" pal && p .5
+@draw inside
+Inside the liver. It is sick. A virus, alcohol, or drugs. >> c ins && c@"virus" vir && c@"alcohol" alc && c@"drugs" dru && p .5
+@draw after
+After the liver. The road is closed. A stone, or a tumor of the pancreas. >> c aft && c@"stone" sto && c@"pancreas" pan
+The parcels are ready, but they go back in the blood. Conjugated. >> c rea && c@"back" bac && c@"Conjugated" cnj
+So the urine is dark. The stool is pale. And he scratches all night! >> c uri && c@"pale" pal && c@"scratches" scr
+{GGT|G G T} and {ALP|A L P} go up. This is cholestasis. >> c ggt && c@"cholestasis" cho && p .3
+And no bile, no fat. Greasy stool, and he loses vitamins {A, D, E, K|A. D. E. K.}. >> c nob && c@"Greasy" gre && c@"vitamins" vit && p .5
+@draw quiz1
+Stop, and think. The stool is pale, and the urine is dark. Before the liver, or after the liver? >> c q && c@"Before" a && c@"after" b && p 2.6
+After. The road is closed. >> c ans && p .7
+@draw test
+Part four. The first test. >> c part && p .9
+Cholestasis? Always start with an ultrasound. Not the scanner, and not {ERCP|E R C P}. >> c cho && c@"ultrasound" ult && c@"scanner" sca && c@"ERCP" erc
+The ducts are wide? A stone, or a tumor. >> c wid && c@"stone" sto
+The ducts are normal? The problem is in the liver. >> c nrm && c@"problem" pro && p .3
+And pain, plus fever, plus jaundice? Cholangitis. An emergency! >> c pai && c@"fever" fev && c@"jaundice" jau && c@"Cholangitis" chl && p .5
+@draw exam
+True, or false? >> c part && p .9
+You need a scanner to say jaundice. >> c q1 && p 2.4
+False. Your eyes. >> c a1 && p .7
+Before the liver, the enzymes are high. >> c q2 && p 2.4
+False. They are normal. >> c a2 && p .7
+Bilirubin comes from hemoglobin. >> c q3 && p 2.4
+True. >> c a3 && p .9
+Cholestasis. First, the {ERCP|E R C P}. >> c q4 && p 2.4
+False. Ultrasound. Asked many times. >> c a4 && p .7
+A tumor of the pancreas can close the bile duct. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Look at the eyes. It is enough. >> c k1
+Two. Before. Brown stool, normal enzymes. >> c k2
+Three. After. Dark urine, pale stool, itching. >> c k3
+Four. Ultrasound first. >> c k4
+Five. Pain, fever, jaundice. Emergency. >> c k5 && p .5
+@draw end
+His urine is like tea. So, the road is closed. >> c uri && c@"closed" clo
+And look at the ultrasound. A stone! >> c loo && c@"stone" sto && p 4.5

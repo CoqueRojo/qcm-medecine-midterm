@@ -1,0 +1,68 @@
+!title: Examine the belly
+!sub: Semiology 1 · Digestive 1
+!true: (2, 4)
+@draw hook
+He comes for his belly. And you look at his tongue. >> c com && c@"tongue" ton && p .2
+Then, at his neck. >> c nec && p .2
+Did you forget the belly? No! It starts here. >> c did && c@"starts" sta && p .3
+Examine the belly. >> c title && p .3
+Digestive semiology, chapter one. >> c chap && p 1.6
+@draw before
+Part one. Before you touch. >> c part && p .9
+Listen first. His story is your best tool. >> c lis && c@"best" bes
+Explain, and ask, do you agree? Calm room. Warm hands. >> c exp && c@"agree" agr && c@"Warm" war
+You stand on his right. He lies flat. His knees are bent, so the belly is soft. >> c rig && c@"flat" fla && c@"knees" kne && p .5
+@draw mouth
+Part two. The mouth, and the neck. >> c part && p .9
+A small ulcer. Think of a sick bowel. >> c ulc && c@"bowel" bow
+A red, smooth tongue. Vitamin {B12|B twelve} is low. >> c red && c@"Vitamin" vit
+Cracks at the corners. Iron. White plaque. A fungus. >> c cra && c@"White" whi && p .3
+Now, above the left clavicle. A hard node. Search a cancer of the digestive tract. >> c nod && c@"hard" har && c@"cancer" can && p .3
+And the esophagus? Your hands can never touch it. >> c eso && c@"never" nev && p .5
+@draw map
+Part three. The belly is a house, with nine rooms. >> c part && p .9
+At the top. The liver, the stomach, the spleen. >> c top && c@"liver" liv && c@"stomach" sto && c@"spleen" spl
+In the middle. The gut. And a kidney, on each side. >> c mid && c@"kidney" kid
+At the bottom. The appendix, the bladder, the sigmoid colon. >> c bot && c@"appendix" app && c@"bladder" bla && c@"sigmoid" sig && p .5
+@draw look
+Part four. Four steps. Look, touch, knock, listen. >> c part && p .9
+Look. Big veins, around the belly button. The blood cannot cross the liver. Portal hypertension. >> c loo && c@"blood" blo && c@"Portal" por
+A hernia goes out through a natural hole. An eventration, through an old scar. >> c her && c@"eventration" eve && p .5
+@draw touch
+Touch. First light. Then deep. In all the rooms. >> c tou && c@"deep" dee
+And look at his face! Does it hurt? >> c fac && p .3
+For the liver. Your hand, under the right ribs. Now, take a deep breath! The liver comes down, to your fingers. >> c liv && c@"deep" bre && c@"down" dow
+The spleen? If you feel it, it is too big. >> c spl && c@"big" big && p .5
+@draw quiz1
+Stop, and think. To feel the liver, you ask him to cough, or to breathe deeply? >> c q && c@"cough" a && c@"breathe" b && p 2.6
+Breathe deeply. The lungs push the liver down. >> c ans && p .7
+@draw knock
+Knock. It sounds like a drum, everywhere. That is air. >> c kno && c@"air" air
+Dull? Here is the liver. Or down here, a full bladder. >> c dul && c@"liver" liv && c@"bladder" bla
+Then, listen. The gut must talk. >> c lis && c@"talk" tal && p .5
+@draw rectum
+Part five. The rectum. >> c part && p .9
+Explain. Ask for his consent. Close the door. Gloves, and gel. No special diet. >> c exp && c@"consent" con && c@"door" doo && c@"Gloves" glo && c@"diet" die
+Normal? It is smooth, and regular. No pain, and no blood. >> c nor && c@"No" nop && c@"blood" nob && p .5
+@draw exam
+True, or false? >> c part && p .9
+You stand on the left of the patient. >> c q1 && p 2.4
+False. On his right. >> c a1 && p .7
+A complete exam includes the neck nodes, the hernias, and the rectum. >> c q2 && p 2.4
+True. Asked two times. >> c a2 && p .9
+You feel the spleen of a healthy man. >> c q3 && p 2.4
+False. If you feel it, it is big. >> c a3 && p .7
+A hard node, above the left clavicle. Search a digestive cancer. >> c q4 && p 2.4
+True. >> c a4 && p .9
+Before a rectal exam, he needs a special diet. >> c q5 && p 2.4
+False. Explain, and ask for consent. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. On his right. Knees bent. >> c k1
+Two. Look, touch, knock, listen. >> c k2
+Three. Left node, above the clavicle. Cancer. >> c k3
+Four. A normal spleen is not felt. >> c k4
+Five. Drum, air. Dull, organ or water. >> c k5 && p .5
+@draw end
+You looked at his tongue, and you found his problem. >> c you && c@"found" fou
+The belly starts at the mouth. >> c bel && p 4.5

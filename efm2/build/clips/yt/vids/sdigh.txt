@@ -1,0 +1,64 @@
+!title: Constipation
+!sub: Semiology 1 · Digestive 8
+!true: (1, 4)
+@draw hook
+Two women. Both say, I am constipated. >> c two && c@"Both" bot && p .2
+For one, the road is too slow. For the other, the door is closed. >> c one && c@"slow" slo && c@"closed" clo && p .2
+It is not the same disease! >> c not1 && p .3
+Constipation. >> c title && p .3
+Digestive semiology, chapter eight. >> c chap && p 1.6
+@draw def
+Part one. What is it? >> c part && p .9
+Less than three stools a week. Less than one hundred grams a day. And hard stools. >> c les && c@"hundred" hun && c@"hard" har && p .5
+@draw slow
+Part two. The slow road. >> c part && p .9
+Think of a moving belt. The belt is slow, and the boxes wait. >> c thi && c@"slow" slo && c@"wait" wai
+And while they wait, the colon drinks the water. >> c whi && c@"drinks" dri
+So the stool is dry, and hard. The belly is big, and it swells. >> c dry && c@"swells" swe && c@"belly" bel && p .5
+@draw door
+Part three. The closed door. >> c part && p .9
+The stool is there, in the rectum. She pushes. >> c the && c@"pushes" pus
+But the muscle squeezes, when it must relax. >> c mus && c@"relax" rel
+So, she needs her finger to help. >> c nee && c@"finger" fin && p .3
+With the slow road, the rectum is often empty. With the closed door, it is full. >> c wit && c@"empty" emp && c@"full" ful && p .5
+@draw quiz1
+Stop, and think. She uses her finger, to empty the rectum. The slow road, or the closed door? >> c q && c@"slow" a && c@"closed" b && p 2.6
+The closed door. Outlet constipation. >> c ans && p .7
+@draw other
+Part four. Or is it another disease? Learn four letters. {C, N, E, D|C. N. E. D.}. >> c part && c@"letters" let && p .9
+Colon. A cancer, or a narrow part. >> c col && c@"cancer" can
+Nerves. Parkinson, a stroke, the spinal cord. >> c ner && c@"Parkinson" prk
+Endocrine. A slow thyroid, diabetes, high calcium, low potassium. >> c edo && c@"thyroid" thy && c@"calcium" cal
+Drugs. Opioids, iron, and antidepressants. >> c dru && c@"Opioids" opi && c@"iron" iro && p .5
+@draw red
+Part five. The red flags. >> c part && p .9
+Blood. Weight loss. Anemia. Strong pain. Cancer in the family. >> c blo && c@"Weight" wei && c@"Anemia" ane && c@"pain" pai && c@"family" fam
+Or a new constipation, in an old person. >> c new1 && c@"old" old && p .3
+Then, a colonoscopy! >> c the && c@"colonoscopy" cop && p .5
+@draw tests
+Part six. Examine, and test. >> c part && p .9
+The finger is the key. Is there hard stool? A mass? And does the muscle relax, when she pushes? >> c fin && c@"hard" har && c@"mass" mas && c@"relax" rel && p .3
+No red flag? Then, test the road. The transit study. >> c nor && c@"transit" tra
+Or test the door. The manometry. >> c tes && c@"manometry" man && p .5
+@draw exam
+True, or false? >> c part && p .9
+Cancer in the family is a red flag. >> c q1 && p 2.4
+True. Asked at the exam. >> c a1 && p .9
+Bloating is the sign of the closed door. >> c q2 && p 2.4
+False. It is the slow road. >> c a2 && p .7
+Irritable bowel is a secondary cause. >> c q3 && p 2.4
+False. It is a functional disease. >> c a3 && p .7
+Parkinson can make you constipated. >> c q4 && p 2.4
+True. >> c a4 && p .9
+More than three stools a week is a constipation. >> c q5 && p 2.4
+False. Less than three. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Less than three stools a week, and hard. >> c k1
+Two. Bloated? The slow road. >> c k2
+Three. She needs her finger? The closed door. >> c k3
+Four. Colon, nerves, endocrine, drugs. >> c k4
+Five. A red flag? Colonoscopy. >> c k5 && p .5
+@draw end
+So, two women, one word. >> c sot
+But now, you know the right question. The road, or the door? >> c but && c@"road" roa && c@"door" doo && p 4.5
