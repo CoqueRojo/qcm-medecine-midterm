@@ -12,6 +12,8 @@ pc09 | Graded means with steps: a small push gives a small answer.
 pc10 | Fewer doors: which ion comes in less during the rise?
 pc11 | The neuron is at rest on both sides of the point. Is there anything that blocks one way?
 pc12 | The signal is made again at each point. Does it need to share itself?
+pc42 | Which ion comes in and pushes the curve up? | Why does this period stop at the top? | The Na⁺ channels close with their inactivation gate, so Na⁺ no longer comes in.
+pc43 | Which ion goes out and brings the curve back down? | Why does the curve go below the resting level? | The K⁺ channels close slowly, so K⁺ still goes out for a short time.
 pc13 | The entry of one ion opens more doors for the same ion. What do we call a loop that makes itself stronger? | Why does the rise stop by itself? | The Na⁺ channels close with their inactivation gate and the slow K⁺ channels open.
 pc14 | The signal arrives, special doors open, and one ion enters the terminal.
 pc15 | It has two charges and it also starts muscle contraction.

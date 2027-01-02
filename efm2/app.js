@@ -570,7 +570,7 @@ const EFM2 = (() => {
       <nav class="drs n${D.length}" aria-label="${esc(s.title)}">${D.map(([h, k, t, n, p]) => `<a class="dr" href="${base}/${h}">${EFM2IC(k)}<b>${t}</b><small>${n}</small><span class="pt-b"><i style="width:${HOME.pc(p || 0)}%"></i></span></a>`).join('')}</nav>
       ${book && !qs.length && !nOther ? `<p class="small noexam">No past exam question on this part has been found yet: every question is written from the booklet.</p>` : ''}
       ${f ? `<a class="mp-f" href="#/mt/${f.id}">${EFM2IC('star')}<span><b>On the final</b><small>${esc(f.what)}. The ${f.chs.length} chapters with a star below.</small></span><span class="go">Train on them</span></a>` : ''}
-      ${foc ? `<a class="mp-f" href="${base}/exam/priority">${EFM2IC('star')}<span><b>Work on these first</b><small>${esc(foc.what[0].toUpperCase() + foc.what.slice(1))}, says ${esc(foc.by)}</small></span><span class="go">Train on them</span></a>` : ''}
+      ${foc ? `<a class="mp-f" href="${base}/exam/priority">${EFM2IC('star')}<span><b>Work on these first</b><small>${esc(foc.what[0].toUpperCase() + foc.what.slice(1))}. Delegate’s tip, not confirmed.</small></span><span class="go">Train on them</span></a>` : ''}
       <section class="mp-s"><h2>Chapters</h2><p class="lead">Tap a chapter to open its course and its questions.</p><ul class="chg" id="chg"></ul>${rows.some(r => notFin(mid, r.c.id)) ? `<h3 class="chg-no">Not on the final</h3><p class="lead">Still here to read, but left out of the exams, the plan and the progress.</p><ul class="chg no" id="chgno"></ul>` : ''}</section>
       ${trainHtml(modTools(mid, sid), one ? 'Train on the whole module' : 'More training')}</div>`;
     const key = mid + '-' + sid, draw = () => {
@@ -1353,7 +1353,7 @@ const EFM2 = (() => {
         return `<tr><td>${l.map(k => `<span class="code">${esc(k)}</span> ${esc(chapter(m, k).t)}${finOf(mid, k) ? '' : finB(mid, k)}`).join('<br>')}</td><td>about ${v < 1.25 ? 1 : Math.round(v)}${l.length > 1 ? ', on one of the two' : ''}</td></tr>`; }).join(''); };
     h += `<div class="fxopt"><span>Exam style</span><label class="chip ${p.ev !== false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="1"${p.ev !== false ? ' checked' : ''}>Evalbox, like the real exam</label><label class="chip ${p.ev === false ? 'on' : ''}"><input type="radio" name="fxev" data-ev="0"${p.ev === false ? ' checked' : ''}>One by one</label></div>
       <details class="fxhow"><summary>How these exams are made</summary>
-        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.filter(q => !FIN.isProf(q) && !q.nc).length} written by AI in their style${nv ? `, ${nv} of them close copies of a real question (same type, same length, another point of the course)` : ''}${bank.some(q => q.nc) ? `, plus ${bank.filter(q => q.nc).length} from practice tests whose author is not confirmed` : ''}. You have done ${seen} of them.${nv ? ' A paper takes the prof questions with a sure correction first, then these copies.' : ''}`} Every ${foc ? 'lecture' : 'chapter'} of the exam is in every paper, with about the same number of questions per lecture${foc ? ` (more on ${esc(foc.what)}, see above)` : ''}${noP ? '' : ', and the questions look like the ones of the real papers (length, number of right options, few patient cases)'}. It is a training based on that: nobody knows the real paper.</p>
+        <p>${noP ? `No past paper of ${esc(cf[0].by)} has been found, so every question is written from the booklet.` : `The bank has ${np} questions of the profs (past papers and class tests) and ${bank.filter(q => !FIN.isProf(q) && !q.nc).length} written by AI in their style${nv ? `, ${nv} of them close copies of a real question (same type, same length, another point of the course)` : ''}${bank.some(q => q.nc) ? `, plus ${bank.filter(q => q.nc).length} from practice tests whose author is not confirmed` : ''}. You have done ${seen} of them.${nv ? ' A paper takes the prof questions with a sure correction first, then these copies.' : ''}`} Every ${foc ? 'lecture' : 'chapter'} of the exam is in every paper, with about the same number of questions per lecture${foc ? ` (${foc.k} questions out of ${foc.n} are on ${esc(foc.what)}, because ${esc(foc.by)} says to work on them first; the professor has not confirmed it, and the others can still come)` : ''}${noP ? '' : ', and the questions look like the ones of the real papers (length, number of right options, few patient cases)'}. It is a training based on that: nobody knows the real paper.</p>
         <table><thead><tr><th>Chapter</th><th>Questions per exam</th></tr></thead><tbody>${cf.map(x => (cf.length > 1 ? `<tr class="gp"><th colspan="2">${esc(x.t)}</th></tr>` : '') + rowsOf(x)).join('')}</tbody></table>
         ${off.length ? `<p><b>Never asked here, not on the exam:</b> ${off.map(c => esc(c.id + ' ' + c.t)).join(' · ')}.</p>` : ''}</details>`;
     $('#app').innerHTML = h;
@@ -1978,7 +1978,7 @@ const EFM2 = (() => {
   function caseHtml(q) {
     const more = (q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('');
     return `${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${more}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${more}</div>` : ''}
-      ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}`;
+      ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="Picture of the question"></div>` : ''}`;
   }
   // the exam: every question in one list. Drawn once; a tick changes only its own row, so the page never moves
   let _evOn = null;
@@ -2424,9 +2424,9 @@ const EFM2 = (() => {
     // this week by module
     const wm = {}; days.slice(-7).forEach(d => Object.entries(T[d] || {}).forEach(([m, v]) => { wm[m] = (wm[m] || 0) + v; }));
     const wmax = Math.max(1, ...Object.values(wm));
-    const mrows = MODS.filter(mm => wm[mm.id]).map(mm => [mm.short, wm[mm.id], tc(mm.color)]).concat(wm.gen ? [['Home, progress, cards', wm.gen, 'var(--muted)']] : []);
+    const mrows = MODS.filter(mm => wm[mm.id]).map(mm => [mm.short, wm[mm.id], tc(mm.color)]).concat(wm.gen ? [['Other pages', wm.gen, 'var(--muted)']] : []);
     const tbl = days.slice().reverse().filter(d => sum(T[d]) || A[d]).map(d => `<tr><td>${lab(d)} ${fmtDM(Date.parse(d + 'T12:00:00+01:00')).split(' ')[1]}</td><td>${sum(T[d]) ? hm(sum(T[d])) : '—'}</td><td>${A[d] ? A[d][0] : 0}</td><td>${A[d] ? pct(A[d][1], A[d][0]) + '%' : '—'}</td></tr>`).join('');
-    return `<section class="hx"><div class="sec-h"><h2>Time and progress</h2><p>Time counts while the site is open and you use it (it stops after 90 s without a tap or a scroll), on all your devices.</p></div>
+    return `<section class="hx"><div class="sec-h"><h2>Time and progress</h2><p>Counted on all your devices. It stops after 90 s without a tap.</p></div>
       <div class="hx-g">
         <div class="hx-k"><div><span class="svn s">${hm(sum(T[today]))}</span><span class="svl">today</span></div><div><span class="svn s">${hm(week)}</span><span class="svl">last 7 days</span></div><div><span class="svn s">${hm(tot)}</span><span class="svl">since the start</span></div></div>
         <figure class="hx-f"><figcaption>Revision time, the last 14 days</figcaption>${bars}</figure>

@@ -253,7 +253,7 @@ window.EFM2WEAK = (() => {
         <div class="qcard evc" id="wkq" tabindex="-1">
           <p class="wk-w"><span class="code">${esc(q.sc || q.ch)}</span><span>${why}</span>${me && !x.a ? pips(me.s) : ''}</p>
           ${q.case || q.td ? `<div class="case"><b>${esc(q.td || 'Clinical case')}</b> ${esc(q.case || '')}${(q.more || []).map(y => `<p>${esc(y.t)}</p>`).join('')}</div>` : ''}
-          ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}
+          ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="Picture of the question"></div>` : ''}
           <div class="stem">${qf ? q.q : X.stem(q.q)}</div>
           <div id="wko"></div><div id="wkhi"></div><div id="wkf" role="status"></div></div>
         <div class="nav evnav"><div class="in"><span class="wk-who">${qf ? '<span class="who ai s">AI</span>' : X.who(q)}</span><span class="sp"></span><span id="wkb"></span></div></div></div>`;

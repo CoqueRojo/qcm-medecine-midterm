@@ -14,7 +14,7 @@ const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam',
   if (!AXE) console.log('(axe-core not found: tap targets only)');
   for (const dev of ['iPhone 13', 'Desktop Chrome']) {
     for (const theme of ['light', 'dark']) {
-      if (process.argv[2] && process.argv[2] !== dev[0] + theme[0]) continue;   // Il, Id, Dl or Dd: one of the four, to run them at the same time
+      if (process.argv[2] && process.argv[2].toLowerCase() !== (dev[0] + theme[0]).toLowerCase()) continue;   // Il, Id, Dl or Dd: one of the four, to run them at the same time
       const ctx = await b.newContext({ ...devices[dev], serviceWorkers: 'block' });
       await ctx.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={projectId:"x"};' }));
       await ctx.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: FAKE }));

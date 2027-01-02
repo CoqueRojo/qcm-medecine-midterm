@@ -196,8 +196,13 @@ a.btn{text-decoration:none}
 @media (max-width:760px){.mp-h.bn .mp-go{margin-top:8px}}
 .snav a i{opacity:1;color:var(--muted)}.snav a.on i{color:inherit}
 [data-theme=dark] .sum .mn .xl{color:var(--ink)}
-/* course words: terms in blue, what to hold on to in dark gold */
-.sum g{color:var(--pri)}.sum r{color:var(--warn)}.in3 :is(r,g){color:#fff}[data-theme=dark] .in3 :is(r,g){color:inherit}
+/* course words: terms in blue, what to hold on to in dark gold; red stays for what is false */
+:root .sum,:root .cdk{--red:#7d5300;--grn:#0f5f96;--blu:#0f5f96;--vio:#0f5f96;--org:#7d5300}
+:root[data-theme=dark] .sum,:root[data-theme=dark] .cdk{--red:#f0c053;--grn:#7cbde8;--blu:#7cbde8;--vio:#7cbde8;--org:#f0c053}
+.sum .no{color:var(--bad)}.sum :is(.tg,.tag):is(.ex,:not([class*=" "])){background:var(--gold);color:#0a2036}
+.sum .xb.trap{background:var(--warntint)}
+:root:is(:root) .rail>a.side-cont{background:var(--gold);color:#0a2036}:root:is(:root) .rail>a.side-cont .ic{color:#0a2036}
+.tabbar a.mid.live{color:var(--warn)}
 @media (max-width:350px){.tl-row{grid-template-columns:repeat(4,minmax(0,1fr))}.launch .la,.launch{grid-template-columns:minmax(0,1fr)}.launch .lk .small,.launch .btn .small{display:none}.launch .btn{padding-inline:8px;font-size:14px;font-stretch:88%}.launch .lv-s{gap:8px}.launch .lsum a{white-space:normal}}
 [data-theme=dark] .evx:not(.ev):not(.prep) .evbtn.pri{background:#1b6ea9}[data-theme=dark] .evx:not(.ev):not(.prep) .evbtn.pri:hover{background:#186396}
 .ev20{background:#071a2e;border-color:#071a2e;color:#fff}
