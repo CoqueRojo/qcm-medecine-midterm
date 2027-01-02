@@ -18,7 +18,7 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
     const out = [];
     for (const l of Object.values(EFM2MOCK._t.PAPERS)) for (const x of l) {
       if (x.key.length !== x.q.length || new Set(x.q).size !== x.q.length || x.q.some((id, i) => !EFM2._t.q(id).src.some(s => s === 'Evalbox Dec 2026 · Q' + (x.no ? x.no[i] : i + 1)))) out.push(x.id);
-      x.q.forEach((id, i) => { const q = EFM2._t.q(id); if (!q || q.a.length !== x.key[i].length || (/^m[kvpsb]\d/.test(id) && q.a.map(a => 'ABCD'[a]).join('') !== x.key[i])) out.push(id); });
+      x.q.forEach((id, i) => { const q = EFM2._t.q(id); if (!q || q.a.length !== x.key[i].length || (/^m[kvpsbh]\d/.test(id) && q.a.map(a => 'ABCD'[a]).join('') !== x.key[i])) out.push(id); });
       x.doubt.forEach(id => { if (!x.q.includes(id) || EFM2._t.q(id).ks !== 'warn') out.push(id + ' doubt'); });
     }
     return out;
@@ -38,6 +38,14 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   ok(/28 right out of 28/.test(se) && /Official correction/.test(se) && (await p.$$('.mo-l li')).length === 28, 'Semiology 1: the 28 questions, with the mark on Evalbox', se.slice(0, 400));
   await go(p, '#/mock/bioc'); const bb = await p.textContent('#app');
   ok(/25 right out of 25/.test(bb) && /Official correction/.test(bb) && (await p.$$('.mo-l li')).length === 25, 'Clinical Biochemistry: the 25 questions, with the mark on Evalbox', bb.slice(0, 400));
+  await go(p, '#/mock/hist'); const hi = await p.textContent('#app');
+  ok(/25 right out of 25/.test(hi) && /Official correction/.test(hi) && (await p.$$('.mo-l li')).length === 25, 'History and Art: the 25 questions, with the mark on Evalbox', hi.slice(0, 400));
+  // the two photos are there BEFORE the answer, in the exam and one by one (SAM, 2 Jan 2027)
+  const faces = async () => { await p.evaluate(() => Promise.all([...document.querySelectorAll('#app img[src*="img/faces/"]')].map(i => { i.loading = 'eager'; i.scrollIntoView(); return i.decode().catch(() => 0); }))); return p.$$eval('#app img[src*="img/faces/"]', l => l.map(i => [i.getAttribute('src'), i.naturalWidth, Math.round(i.getBoundingClientRect().width)])); };
+  await p.click('[data-cut="art"]'); await p.click('[data-exam]'); await p.waitForTimeout(500);
+  await p.evaluate(() => [...document.querySelectorAll('#app button')].find(x => /start/i.test(x.textContent)).click()); await p.waitForTimeout(500);
+  const f2 = await faces(); ok(f2.length === 2 && f2.every(x => x[1] > 200 && x[2] > 150), 'History and Art: the photos of questions 24 and 25 in the exam, before the answer', f2);
+  await p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]'); await p.waitForTimeout(4200);   // "tap again" stays 4 seconds
   await go(p, '#/s3/anat3'); await p.click('#app a[href="#/mock/anat3"]'); await p.waitForTimeout(400);
   await p.click('[data-exam]'); await p.waitForTimeout(500);
   const prep = await p.textContent('#app'); ok(/36/.test(prep) && /30/.test(prep), 'the exam: 30 questions in 36 minutes');
@@ -58,14 +66,14 @@ const go = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); a
   await go(p, '#/tools'); ok(await p.isVisible('#app a[href="#/mock"]'), 'the page is in the tools');
   await go(p, '#/mock'); ok((await p.$$('.mo-i li')).length === 6, 'the list has the six modules');
   // the home page: the last paper sent, with the mark once it is taken; two papers: the last one and a link to all; nothing once the exam is over
-  await go(p, '#/'); const hc = await p.textContent('.mo-hc'); ok(/Mock exam 1, Clinical Biochemistry/.test(hc) && /25 questions/.test(hc), 'home: the card of the last mock exam sent', hc);
-  await p.click('.mo-hc'); await p.waitForTimeout(400); ok(await p.evaluate(() => location.hash) === '#/mock/bioc', 'home: the card opens the mock exams of the module');
-  const two = await p.evaluate(() => { const P = EFM2MOCK._t.PAPERS, l = P.vf, last = EFM2MOCK.homeCard(), ph = P.phy2, sm = P.sem1, bc = P.bioc; P.phy2 = []; P.sem1 = []; P.bioc = []; const h = EFM2MOCK.homeCard(); P.vf = [{ ...l[0], day: P.anat3[0].day }]; const same = EFM2MOCK.homeCard(); P.vf = []; const one = EFM2MOCK.homeCard(); P.vf = l; P.phy2 = ph; P.sem1 = sm; P.bioc = bc; return [h, same, one, last]; });
-  ok(/#\/mock\/vf"/.test(two[0]) && /See the 2 mock exams/.test(two[0]) && /#\/mock\/anat3"/.test(two[1]) && /30 \/ 30/.test(two[2]) && !/See the/.test(two[2]) && /See the 5 mock exams/.test(two[3]), 'home: two papers, the last sent first, then the exam that comes first; the best mark', two);
-  ok(await p.evaluate(() => { const n = Date.now; Date.now = () => Date.parse('2027-01-16T12:00:00+01:00'); const h = EFM2MOCK.homeCard(); Date.now = n; return h; }) === '', 'home: the card goes once the exam is over');
+  await go(p, '#/'); const hc = await p.textContent('.mo-hc'); ok(/Mock exam 1, History/.test(hc) && /25 questions/.test(hc), 'home: the card of the last mock exam sent', hc);
+  await p.click('.mo-hc'); await p.waitForTimeout(400); ok(await p.evaluate(() => location.hash) === '#/mock/hist', 'home: the card opens the mock exams of the module');
+  const two = await p.evaluate(() => { const P = EFM2MOCK._t.PAPERS, l = P.vf, last = EFM2MOCK.homeCard(), ph = P.phy2, sm = P.sem1, bc = P.bioc, hh = P.hist; P.phy2 = []; P.sem1 = []; P.bioc = []; P.hist = []; const h = EFM2MOCK.homeCard(); P.vf = [{ ...l[0], day: P.anat3[0].day }]; const same = EFM2MOCK.homeCard(); P.vf = []; const one = EFM2MOCK.homeCard(); P.vf = l; P.phy2 = ph; P.sem1 = sm; P.bioc = bc; P.hist = hh; return [h, same, one, last]; });
+  ok(/#\/mock\/vf"/.test(two[0]) && /See the 2 mock exams/.test(two[0]) && /#\/mock\/anat3"/.test(two[1]) && /30 \/ 30/.test(two[2]) && !/See the/.test(two[2]) && /See the 6 mock exams/.test(two[3]), 'home: two papers, the last sent first, then the exam that comes first; the best mark', two);
+  ok(await p.evaluate(() => { const n = Date.now; Date.now = () => Date.parse('2027-01-19T12:00:00+01:00'); const h = EFM2MOCK.homeCard(); Date.now = n; return h; }) === '', 'home: the card goes once the exam is over');
   // one part only (SAM, 1 Jan 2027)
   const cuts = await p.evaluate(() => Object.entries(EFM2MOCK._t.PAPERS).flatMap(([m, l]) => l.map(x => [m, x.q.length, EFM2MOCK._t.parts(m, x).map(c => c.id + c.q.length).join(' ')])));
-  ok(JSON.stringify(cuts) === JSON.stringify([['anat3', 30, 'neuro10 ent5 mx15'], ['vf', 25, 'vf19 fa6 renal4 digestive3 endocrine9 immune3'], ['phy2', 25, 'ren6 bio6 neu6 mus7'], ['sem1', 28, 'res10 car6 end6 dig6'], ['bioc', 25, 'pre2 hormones10 liver3 kidney2 heart2 calcium3 water3']]), 'the parts of each paper, none empty', cuts);
+  ok(JSON.stringify(cuts) === JSON.stringify([['anat3', 30, 'neuro10 ent5 mx15'], ['vf', 25, 'vf19 fa6 renal4 digestive3 endocrine9 immune3'], ['phy2', 25, 'ren6 bio6 neu6 mus7'], ['sem1', 28, 'res10 car6 end6 dig6'], ['bioc', 25, 'pre2 hormones10 liver3 kidney2 heart2 calcium3 water3'], ['hist', 25, 'his15 art10']]), 'the parts of each paper, none empty', cuts);
   await go(p, '#/mock/anat3'); await p.click('[data-cut="ent"]');
   const ent = await p.evaluate(() => ({ n: [...document.querySelectorAll('.mo-l li')].length, go: document.querySelector('[data-exam]').textContent, best: !!document.querySelector('.mo-b'), up: getComputedStyle(document.querySelector('.mo-l li')).counterIncrement, on: document.querySelector('.mo-c [aria-pressed=true]').dataset.cut }));
   ok(ent.n === 5 && /6 min/.test(ent.go) && !ent.best && ent.up === 'n 16' && ent.on === 'ent', 'ENT only: 5 questions, 6 minutes, numbers of the paper, no mark yet', ent);

@@ -39,7 +39,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   check('every AI question of the series is on the site', !lost.length, lost.join(' '));
   // a part of the site opens the professor who teaches it; an unknown part goes back
   await go(p, '#/traps/phy2/bio'); check('bioenergetics opens Pr Dinh-Xuan', /Dinh-Xuan/.test(await p.textContent('h1')));
-  await go(p, '#/traps/hist/art'); check('Art and Medicine has no page of its own: back to the module', /#\/traps\/hist$/.test(await p.evaluate(() => location.hash)));
+  await go(p, '#/traps/hist/art'); check('Art and Medicine has its own page since the mock of January 2027', /10 /.test(await p.textContent('#app')) && /#\/traps\/hist\/art$/.test(await p.evaluate(() => location.hash)));
   await go(p, '#/s3/sem1/car'); check('the page of a part has the door', await p.isVisible('#app a[href="#/traps/sem1/car"]'));
   // the series: 10 questions, only of this professor, the trap in the correction
   await go(p, '#/traps/sem1/car'); await p.click('[data-all]'); await p.waitForTimeout(900);

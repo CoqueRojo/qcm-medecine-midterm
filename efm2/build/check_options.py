@@ -22,6 +22,8 @@ def problem(mod, q):
         return f'{len(right)} right options, Pr Covasa has only one'
     if not wrong:
         return None
+    if all(' ' not in o for o in q['o']):
+        return None   # names of one word (a face, a profile): their length cannot be chosen
     r, w = max(right), max(wrong)
     if (len(right) == 1 and r > 1.12 * w and r - w >= 4) or (r >= 1.25 * w and r - w >= 8):
         return f'the right option is too long ({r} characters, longest wrong one {w}): move the detail to its reason'

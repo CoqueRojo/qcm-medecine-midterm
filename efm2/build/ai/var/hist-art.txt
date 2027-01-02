@@ -816,3 +816,237 @@ E: Understand first, convince later, if needed.
 S: 33
 H: Before you answer, what do you need to know?
 V: hm08
+
+// Variants of the 10 questions of Medical Art of the mock exam of 2 January 2027, the first real questions of this part (20/20 on Evalbox):
+// always one right option, a small story with "Dr. X", "Which option best represents", and faces to recognise (F: = the picture, booklet p. 8 to 11).
+# CH A1
+Q: Identify the facial expression in the picture:
+- Disgust | The nose would wrinkle.
++ Confusion | Head tilted, eyes unfocused, a hand on the head.
+- Contempt | A sideways look from above.
+- Anger | The jaw would be tense.
+E: One eyebrow raised or both drawn together, unfocused eyes, head tilted: the person tries to understand.
+S: 8
+F: img/faces/b1.webp
+H: Look at the hand, then at the direction of the eyes.
+V: mh24
+
+Q: Identify the facial expression in the picture:
+- Confidence | The face would be relaxed.
+- Contempt | One eyebrow up, a look from above.
++ Fear | Raised eyebrows, tense mouth, the body closes.
+- Anger | The eyes would be narrowed.
+E: Eyes wide open, tense lips and jaw: a danger is felt.
+S: 9
+F: img/faces/b2.webp
+H: Does the person want to attack or to hide?
+V: mh25
+
+Q: Identify the facial expression in the picture:
++ Anger | Narrowed eyes, lowered eyebrows, teeth shown.
+- Sadness | The eyelids would drop.
+- Surprise | The eyes would be wide open.
+- Fear | The eyes would be wide open.
+E: Narrowed eyes, furrowed eyebrows, tense jaw, lips slightly parted over the teeth.
+S: 9
+F: img/faces/b3.webp
+H: Look at the jaw and at the eyebrows.
+V: mh24
+
+Q: Identify the facial expression in the picture:
+- Sadness | The corners of the mouth would drop.
+- Fear | No tension here.
+- Anger | No tension here.
++ Confidence | Steady gaze, chin up, a slight closed smile.
+E: Relaxed eyes, steady gaze, head upright, calm mouth: no tension in the face.
+S: 9
+F: img/faces/b4.webp
+H: Is there any tension in this face?
+V: mh24
+
+Q: Identify the facial expression in the picture:
+- Surprise | The mouth would be open.
++ Disappointment | The lips go down, no energy.
+- Disgust | The nose would wrinkle.
+- Confidence | The chin would be up.
+E: Lips turned slightly downward, eyebrows drawn together, little energy: an expectation is not met.
+S: 10
+F: img/faces/b5.webp
+H: Look at the corners of the mouth and at the energy of the face.
+V: mh25
+
+Q: Identify the facial expression in the picture:
+- Contempt | One eyebrow only, a look from above.
+- Anger | The jaw would be clenched.
++ Sadness | Eyebrows of pain, watery eyes, mouth down.
+- Surprise | The eyes would be wide open.
+E: Eyebrows drawn together and raised, drooping eyelids, watery eyes, corners of the mouth down.
+S: 10
+F: img/faces/b6.webp
+H: Look at the eyes: what may come out of them?
+V: mh25
+
+Q: Identify the facial expression in the picture:
++ Contempt | A sideways glance, the head slightly back.
+- Fear | The eyes would be wide open.
+- Surprise | The mouth would be open.
+- Sadness | The eyelids would drop.
+E: Sideways glance, narrowed eyes, head tilted back: a feeling of superiority.
+S: 10
+F: img/faces/b7.webp
+H: How does this person place himself compared with the other one: under, equal or above?
+V: mh24
+
+Q: Identify the facial expression in the picture:
+- Surprise | The eyes would be wide open.
+- Fear | The eyes would be wide open.
+- Sadness | The eyelids would drop.
++ Disgust | Wrinkled nose, curled upper lip.
+E: The nose wrinkles, the eyebrows go down, the upper lip curls up.
+S: 11
+F: img/faces/b8.webp
+H: Look at the nose.
+V: mh24
+
+Q: Identify the facial expression in the picture:
+- Disgust | The nose would wrinkle.
++ Surprise | Eyes wide, eyebrows high, mouth open.
+- Contempt | The eyes would be narrowed.
+- Anger | The eyebrows would be low.
+E: Eyes wide open with dilated pupils, eyebrows raised significantly, mouth open. Fear adds tension and a pale face.
+S: 11
+F: img/faces/b9.webp
+H: Something sudden has just happened.
+V: mh25
+
+# CH A3
+Q: During a consultation, a patient stops talking in the middle of a sentence. Which response most closely aligns with the principles of active listening?
+- "Let us move on, I have many patients today" | It closes the door.
+- "You should tell me everything right now" | Pressure.
++ "Take your time, I am listening to you" | The silence says something too.
+- "It is nothing, other people have it worse" | It makes the suffering small.
+E: Silence may be emotion, difficulty to speak, reflection or hesitation. Leave it its place.
+S: 17, 19
+H: In music, silences are part of the piece.
+V: mh21
+
+# CH A4
+Q: Dr. C wants quick results. In meetings, he goes straight to the point, interrupts to move things along, and starts his sentences with "I will". He likes to control the situation. Which social style best describes Dr. C?
+- Analytical | He would ask for data first.
++ Driving | Act, decide, reach the goal.
+- Amiable | He would look for harmony.
+- Expressive | He would talk about ideas and feelings.
+E: The driver: direct, efficient, in control, sometimes impatient or authoritarian.
+S: 23
+H: What matters most to him: data, people, ideas or results?
+V: mh17
+
+Q: Dr. D takes time to listen to every colleague and supports them. She dislikes pressure and sudden changes, and often says yes to avoid a conflict. Which social style best describes Dr. D?
+- Expressive | More lively, and likes novelty.
+- Driving | Likes change and decides fast.
+- Analytical | Facts before people.
++ Amiable | Relationships, harmony, security.
+E: The amiable style: warm, cooperative, but sometimes not assertive enough.
+S: 23, 24
+H: What does she protect first: the relationship or the result?
+V: mh17
+
+Q: Dr. E speaks with energy and many gestures, jumps from one idea to another, and convinces the team easily. He is bored by routine and often forgets the plan of the meeting. Which social style best describes Dr. E?
++ Expressive | Ideas, interaction, novelty.
+- Amiable | Calm, and likes stability.
+- Analytical | Reserved, and likes routine.
+- Driving | Few expressions, and he keeps to the goal.
+E: The expressive style: inspiring and persuasive, but sometimes scattered.
+S: 24
+H: Count the gestures, and look at his order.
+V: mh17
+
+Q: Which option best represents the cognitive dimension of empathy?
+- Crying with the patient's family | Emotional, and not regulated.
++ Understanding the patient's point of view | In the head: "understanding".
+- Holding the patient's hand in silence | Behavioural: it can be seen.
+- Agreeing with everything the patient says | Understanding is not agreeing.
+E: Cognitive = understand, emotional = feel, behavioural = show.
+S: 29
+H: Head, heart or hands? Here, the head.
+V: mh18
+
+Q: Which option best represents the behavioural dimension of empathy?
+- Feeling sad when the patient is sad | Emotional.
+- Imagining what the patient is thinking | Cognitive.
+- Knowing the patient's diagnosis | Knowledge, not empathy.
++ Saying that you see the distress | The patient can perceive it.
+E: Empathy must also be perceptible: listening, naming the emotion, acting.
+S: 30
+H: Which one can the patient see or hear?
+V: mh18
+
+Q: After a failed treatment, a doctor thinks "What can I change next time?" instead of "I am a bad doctor". This is an example of:
+- Denial of the mistake | The doctor looks at it.
+- Emotional suppression | Nothing is hidden.
++ Positive self-talk | The mistake becomes a lesson.
+- Extrinsic motivation | No reward here.
+E: The mock exam used the words "positive self-talk", which are not in the booklet. The booklet says: turn mistakes into learning opportunities.
+S: 28
+H: The doctor speaks to himself. Is the tone kind or cruel?
+V: mh19
+
+Q: Dr. F is sure that his explanations are very clear. Yet his patients regularly tell the nurse that they understood nothing. Which concept best describes this situation?
+- Cognitive empathy | He does not see their point of view.
++ The reality gap | What we think we are, what we do.
+- Emotional validation | Nobody names an emotion.
+- Extrinsic motivation | No reward here.
+E: The reality gap: the difference between who we think we are and how we actually behave.
+S: 26
+H: Compare the image he has of himself with what the others live.
+V: mh20
+
+Q: Dr. G knows his own values and goals very well, but he never asks his colleagues how they see him, and is surprised by their criticism. Which external self-awareness profile best fits Dr. G?
+- Pleasers | They know the others, not themselves.
+- Seekers | They know neither themselves nor the others' view.
+- Aware | They know both.
++ Introspectors | They know themselves, not the others' view.
+E: Not in the booklet: the mock exam asked about these four profiles (Tasha Eurich). The booklet only speaks of the gap between our image and the view of the others.
+S: 26
+H: Two questions: does he know himself? Does he know how the others see him?
+V: mh20
+
+Q: A patient says: "I can't take this treatment any more!" Which response best validates this emotion?
+- "You have to be positive!" | It refuses the emotion.
+- "It is not that serious." | It makes it small.
++ "I can see how hard it is." | It names it without judging.
+- "Then stop the treatment." | Validating is not giving in.
+E: To validate = to recognise the emotion as real, without approving every request.
+S: 31, 32
+H: Three of them close the conversation.
+V: mh21
+
+Q: In the corridor, an angry relative accuses you of neglecting the patient. According to emotional regulation, what is the most appropriate response?
+- Answer in the same tone to be respected | Impulsive.
+- Walk away without saying a word | This is avoiding.
+- Agree with everything to calm the relative | Not honest.
++ Pause, breathe, then choose your words | The STOP technique.
+E: Stop, Take a breath, Observe, Proceed: a space between the emotion and the reaction.
+S: 27
+H: Four letters that put a brake on the reaction.
+V: mh22
+
+Q: Nonviolent Communication, developed by Marshall Rosenberg, is based on four components. Which of the following is NOT one of them?
+- Observation | Facts without judgement.
+- Feeling | One's own emotion.
++ Accusation | It is what the method avoids.
+- Request | Concrete, without threat.
+E: Observation, feeling, need, request.
+S: 32
+H: One of the four words attacks the other person.
+V: mh23
+
+Q: In the Karpman Drama Triangle, a colleague who blames and criticises the others plays the role of the:
+- Victim | Feels powerless.
++ Persecutor | Blames, criticises, controls.
+- Rescuer | Helps without being asked.
+- Mediator | Not a role of the triangle.
+E: Not in the booklet: the mock exam asked about this triangle. Three roles: victim, persecutor, rescuer. The booklet speaks of conflict with accusations and with boundaries.
+S: 33
+H: Three roles: the one who suffers, the one who attacks, the one who saves.
+V: mh23
