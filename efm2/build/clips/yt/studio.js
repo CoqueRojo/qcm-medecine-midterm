@@ -3,7 +3,7 @@
 // Paste the code itself (the page refuses eval). Work in a tab that nobody clicks in; a hidden tab is slow:
 // keep calling `await zz(43000);1` (one call at a time) while it runs. New playlists: order « Date d'ajout (plus anciens) ».
 // SHA = last commit of the branch (thumbs/pub.json is written by pub.py). DONE = numbers to skip (already public).
-window.SHA='19e959463004aa8ed771ba72af6d25c2b14f0277';window.DONE=new Set();
+window.SHA='5e57d33ffa0f5af34a8cb81c63e286c1723cd8d9';window.DONE=new Set(Array.from({length:62},(_,i)=>i+1));
 window.zz=ms=>new Promise(r=>setTimeout(r,ms));window.vis=e=>e&&e.offsetParent!==null;
 window.RAW='https://raw.githubusercontent.com/CoqueRojo/qcm-medecine-midterm/'+SHA+'/efm2/build/clips/yt/thumbs/';
 window.PUB=await (await fetch(RAW+'pub.json')).json();
@@ -11,7 +11,7 @@ window.nz=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 window.LATER=new Set();window.LIST=n=>LATER.has(n)?[]:[PUB[n].pl]; // LATER = no playlist now (edited after); // plan.py: titles, playlist and order of the lessons
 window.wf=async(f,ms=20000)=>{for(let t=0;t<ms;t+=250){const v=f();if(v)return v;await zz(250)}throw Error('wait '+f)};
 window.LOG=[];
-window.drafts=()=>[...document.querySelectorAll('ytcp-video-row')].map(r=>{const a=r.querySelector('#video-title');const b=[...r.querySelectorAll('ytcp-button,button')].find(b=>/Modifier le brouillon/.test(b.innerText));if(!a||!b)return null;const t=nz(a.innerText.replace(/(Physiology 2|Anatomy 3|Vital Functions|First Aid)\s*$/,''));const n=Object.keys(PUB).find(k=>+k>8&&nz((PUB[k].old||PUB[k].t).split('|')[0]).startsWith(t.slice(0,60))||nz(PUB[k].t)===nz(a.innerText));return {n:n&&+n,t:a.innerText,b}}).filter(Boolean);
+window.drafts=()=>[...document.querySelectorAll('ytcp-video-row')].map(r=>{const a=r.querySelector('#video-title');const b=[...r.querySelectorAll('ytcp-button,button')].find(b=>/Modifier le brouillon/.test(b.innerText));if(!a||!b)return null;const t=nz(a.innerText.replace(/(Semiology 1|Clinical Biochemistry|Physiology 2|Anatomy 3|Vital Functions|First Aid)\s*$/,''));const n=Object.keys(PUB).find(k=>+k>8&&nz((PUB[k].old||PUB[k].t).split('|')[0]).startsWith(t.slice(0,34))||nz(PUB[k].t)===nz(a.innerText));return {n:n&&+n,t:a.innerText,b}}).filter(Boolean);
 window.one=async(x)=>{const n=x.n,P=PUB[n];x.b.click();
 const D=await wf(()=>{const d=document.querySelector('ytcp-uploads-dialog');return d&&vis(d.querySelector('#description-textarea #textbox'))&&d.querySelector('#title-textarea #textbox').innerText.trim()&&d.querySelector('input#file-loader')&&d});await zz(4000);
 const cur=D.querySelector('#title-textarea #textbox').innerText;if(nz(cur).slice(0,12)!==nz(x.t).slice(0,12))throw Error('other video '+cur);
