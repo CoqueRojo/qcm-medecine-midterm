@@ -169,6 +169,14 @@ SAM gets mock exams on Evalbox before the finals and pastes them. `#/mock[/<modu
 - One part only (SAM, 1 Jan 2027): buttons on the paper, or `#/mock/<module>/<part>` (linked from the page of each part). The parts are the `subs` of the module, plus the smaller ones of `SPLIT` in `mocks.js` (Vital Functions and Biochemistry, by chapter). Nothing to do for a new paper. The mark of a part is kept apart: `mk` = `<paper>/<part>`.
 - The mark is kept in `S.ex[].mk`. Test: `build/tests/mocks.js`.
 
+## Pictures of the questions (2 Jan 2027)
+
+SAM: "check on the whole site if there are QCMs with a picture where you did not put it". `q.fig` (path from `efm2/`) is shown with the question, before the answer, by `caseHtml` (app.js) and in `weak.js` and `mocks.js`. The pictures are the ones of the paper or of the class quiz, cropped, in `img/q/`; never the slide that gives the answer.
+- A question of a paper that had a picture: always put it. Anatomy, Semiology, Physiology, Vital Functions: `"fig"` in `data/*.js`; mocks: `FIG` in `build/mock26.py` and the same in `data/mid25.js`; TD: a line `FIG: ...`; other AI questions: `F: ...`.
+- Not found: the picture of the zygomatic arch (`a3252`, Midterm 2025-26 Q1). The students only wrote "picture".
+- Checked on 2 Jan 2027: all the papers of the Drive folder S3, the class quizzes of the lectures, the TD, the mocks. The electrophoresis curves of the question bank belong to C9 and were not imported (not on the final).
+- Test: `build/tests/qfigs.js` (every picture loads before the answer, and no question speaks of a picture that is not there).
+
 ## Pictures of the summaries (27 Dec 2026)
 
 SAM found the pictures ugly and badly placed. `figs.js` + `figs.css` (classes `fg-`, full screen `fgz`): `EFM2FIG.dress(article)`, called by `renderSum`, gives the same plate to every `.fig`, `.im` and `.slides figure`. The files in `sum/` are not changed; a new picture written with these classes gets the plate by itself, so no size or style on it.
