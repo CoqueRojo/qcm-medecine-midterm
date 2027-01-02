@@ -66,8 +66,8 @@ window.EFM2GUIDE = (() => {
   function index(mods) {
     X.setNav('home'); X.crumbs([X.C_S3, ['Exam guide', '#/guide']]);
     const tot = Object.values(D()).flat().reduce((t, p) => t + (p.n || 0), 0);
-    $('#app').innerHTML = `<header class="phead"><h1>Exam guide</h1><p>What each exam looks like: its questions, its parts, and how each professor asks. Counted on ${tot} real questions.</p></header>
-      <ul class="gd-facts"><li><b>${F().N}</b><span>questions in each exam</span></li><li><b>${F().MIN} min</b><span>11:00 to 12:00, on Evalbox</span></li><li><b>1 · ½ · 0</b><span>1 point if all is right, ½ if one right option is missing, 0 if you tick a wrong one</span></li></ul>
+    $('#app').innerHTML = `<header class="phead"><h1>Exam guide</h1><p>What comes in each exam, counted on ${tot} real questions.</p></header>
+      <ul class="gd-facts"><li><b>${F().N}</b><span>questions in each exam</span></li><li><b>${F().MIN} min</b><span>11:00 to 12:00, on Evalbox</span></li><li><b>1 · ½ · 0</b><span>all right, one missing, one wrong tick</span></li></ul>
       <div class="gd-i">${mods.map(m => { const mm = X.modMeta(m); return `<a class="gd-m" href="#/guide/${m}" style="--mc:${X.tc(mm.color)}"><span class="gd-h"><b>${X.esc(mm.title)}</b><small>${X.fmtDate(mm.date)}, ${left(mm.date)}</small></span>${split(m)}
         <span class="gd-w">${D()[m].map(p => { const c = CFG(m).find(x => x.id === p.k); return `<span style="--cc:${col(m, c)}"><b>${X.esc(c.t)}, ${c.n} questions</b>${p.none ? 'No real paper found' : habit(p.r) + (late(p) ? `; ${late(p)}` : '') + (p.n < FEW ? ` (only ${p.n} questions known)` : '')}</span>`; }).join('')}</span><em>Open the sheet</em></a>`; }).join('')}</div>`;
   }

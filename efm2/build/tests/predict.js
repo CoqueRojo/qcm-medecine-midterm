@@ -82,7 +82,7 @@ async function site(b, dev, theme) {
   // the CC mark, comma accepted, kept after a reload
   await p.fill('[data-cc="anat3"]', '15,5'); const t1 = await p.textContent('[data-ccr="anat3"]');
   ok(/Module mark: about [\d.]+ \/ 20/.test(t1) && /You need 8\.7 \/ 20/.test(t1), `${tag} CC 15,5: ${t1}`);
-  await p.fill('[data-cc="sem1"]', '45'); ok(/between 0 and 20/.test(await p.textContent('[data-ccr="sem1"]')) && await p.evaluate(() => !(JSON.parse(localStorage.getItem('efm2-v1')).cc || {}).sem1), `${tag} CC 45 refused`);
+  await p.fill('[data-cc="sem1"]', '45'); ok(/45 is above 20/.test(await p.textContent('[data-ccr="sem1"]')) && await p.evaluate(() => !(JSON.parse(localStorage.getItem('efm2-v1')).cc || {}).sem1), `${tag} CC 45 refused`);
   await p.reload(); await p.waitForTimeout(1500);
   ok(await p.inputValue('[data-cc="anat3"]') === '15.5', `${tag} the CC mark is kept`);
   await p.click('.fxhow summary'); await p.screenshot({ path: `${OUT}/predict-${f}.png`, fullPage: true });

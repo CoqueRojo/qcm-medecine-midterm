@@ -14,6 +14,7 @@ const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam',
   if (!AXE) console.log('(axe-core not found: tap targets only)');
   for (const dev of ['iPhone 13', 'Desktop Chrome']) {
     for (const theme of ['light', 'dark']) {
+      if (process.argv[2] && process.argv[2].toLowerCase() !== (dev[0] + theme[0]).toLowerCase()) continue;   // Il, Id, Dl or Dd: one of the four, to run them at the same time
       const ctx = await b.newContext({ ...devices[dev], serviceWorkers: 'block' });
       await ctx.route('**/firebase-config.js*', r => r.fulfill({ contentType: 'text/javascript', body: 'window.EFM2_FIREBASE={projectId:"x"};' }));
       await ctx.route('**/vendor/account.js*', r => r.fulfill({ contentType: 'text/javascript', body: FAKE }));
@@ -31,7 +32,7 @@ const PAGES = ['#/', '#/s3', '#/s3/sem1', '#/s3/sem1/res', '#/s3/sem1/res/exam',
         const name = `${dev} ${theme} ${h === 'Q' ? 'question' : h === 'R' ? 'exam result' : h === 'L' ? 'exam in one list' : h}`;
         if (AXE) {
           // the steps of a summary appear one after the other when scrolled into view: show them all first
-          await p.evaluate(() => document.querySelectorAll('.chain').forEach(c => c.classList.add('go'))); await p.waitForTimeout(3000);   // the 7th step of a chain fades in after about 2 s
+          await p.evaluate(() => document.querySelectorAll('.chain').forEach(c => c.classList.add('go'))); await p.waitForTimeout(400);   // nothing fades in any more (v7.css)
           await p.addScriptTag({ path: AXE });
           const r = await p.evaluate(async () => (await axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa'] }, resultTypes: ['violations'] })).violations.map(v => ({ id: v.id, n: v.nodes.length, ex: v.nodes.slice(0, 3).map(x => x.target.join(' ') + (x.any[0] && x.any[0].data && x.any[0].data.contrastRatio ? ' ' + x.any[0].data.contrastRatio : '')) })));
           check(name + ': axe WCAG A/AA', !r.length, r.map(v => `${v.id} ×${v.n} ${v.ex.join(' | ')}`).join(' ; '));

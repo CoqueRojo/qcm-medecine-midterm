@@ -24,7 +24,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   log.sort((x, y) => x[0] - y[0]);
   const S = { q, ex: [], pref: {}, log, sum: { 'bioc-bc-C1': { u: 1 }, 'bioc-bc-C2': { u: 1 } } };
   const p = await open(b, { viewport: { width: 1280, height: 900 } }, T, S);
-  ok(/Good morning, Test/.test(await p.textContent('h1')) && /13 days before Anatomy 3/.test(await p.textContent('.hm-h p')), 'greeting and days to the next exam');
+  ok(/Anatomy 3 is in 13 days/.test(await p.textContent('h1')) && /Mon 4 Jan at 11:00/.test(await p.textContent('.hm-h p')), 'the title: days to the next exam');
   let s = await stage(p);
   ok(s.t === 'Anatomy 3' && s.subs.length === 3 && s.open === 1 && s.doors.length >= 3, 'the next exam is open, with its first part', JSON.stringify(s));
   ok(!(await p.$('.dplan')) && !/questions a day|Goal/.test(await p.textContent('#app')), 'no number of questions to do a day');
@@ -57,7 +57,7 @@ const wide = p => p.evaluate(() => document.documentElement.scrollWidth - docume
   ok(await p.isVisible('.hm-next .nx-t b') && /Calendar today/.test(await p.textContent('.hm-next .cal-l')), 'the next task of the calendar');
   ok(!p.errs.length, 'pc: no script error', p.errs); await p.context().close();
   // the evening before, the day of the exam, and after the last one
-  for (const [when, re] of [['2027-01-03T20:00:00+01:00', /Anatomy 3 is tomorrow/], ['2027-01-04T08:00:00+01:00', /Anatomy 3 is today/], ['2027-01-04T13:00:00+01:00', /2 days before Vital/], ['2027-01-19T10:00:00+01:00', /Every exam is over/]]) { const x = await open(b, {}, when, { q: {}, ex: [], pref: {} }); const h = await x.textContent('.hm-h p'); ok(re.test(h) && !x.errs.length && await x.$('.hm-stage h2'), 'on ' + when.slice(0, 16), h + x.errs); await x.context().close(); }
+  for (const [when, re] of [['2027-01-03T20:00:00+01:00', /Anatomy 3 is tomorrow/], ['2027-01-04T08:00:00+01:00', /Anatomy 3 is today/], ['2027-01-04T13:00:00+01:00', /Vital.* in 2 days/], ['2027-01-19T10:00:00+01:00', /Every exam is over/]]) { const x = await open(b, {}, when, { q: {}, ex: [], pref: {} }); const h = await x.textContent('.hm-h h1'); ok(re.test(h) && !x.errs.length && await x.$('.hm-stage h2'), 'on ' + when.slice(0, 16), h + x.errs); await x.context().close(); }
   // phones: swipe, no sideways scroll, big enough targets
   for (const dev of ['iPhone 13', 'Galaxy S8']) for (const colorScheme of ['light', 'dark']) {
     const x = await open(b, { ...devices[dev], colorScheme }, T, S), tag = dev + ' ' + colorScheme;

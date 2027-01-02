@@ -36,7 +36,7 @@ const part = F.draw('sem1', qs, { part: 'end' }).ids.map(id => by[id]); ok(part.
     const sorted = l => l.slice().sort();
     await p.goto(URL + '#/s3/sem1/end'); await p.waitForTimeout(1500);
     ok(same(sorted(await txt('#chg li.fin .chc')), FOC) && (await txt('#chg .chc')).length === 10, `${tag} part page: a star on the 6 chapters, the 10 are there`);
-    ok(/delegate.*not confirmed.*can still come/.test((await txt('.mp-f small')).join()) && await wide() <= 0, `${tag} part page: says where it comes from, fits the screen`); await shot('part');
+    ok(/delegate.*not confirmed/i.test((await txt('.mp-f small')).join()) && await wide() <= 0, `${tag} part page: says where it comes from, fits the screen`); await shot('part');
     await p.click('.mp-f'); await p.waitForTimeout(900);
     ok(same(sorted(await on()), FOC) && /#\/s3\/sem1\/end\/exam$/.test(p.url()), `${tag} "Train on them": the prof questions of the 6 chapters (${await on()})`);
     await p.click('[data-all]'); await p.waitForTimeout(300); ok((await on()).length === 10, `${tag} "All" puts the others back`);
@@ -47,7 +47,7 @@ const part = F.draw('sem1', qs, { part: 'end' }).ids.map(id => by[id]); ok(part.
     await go('#/s3/sem1/end/summary/E3', 1500); ok(/Priority.*class delegate.*Not confirmed/.test((await txt('.shead .finl')).join()), `${tag} course of E3 says it`);
     await go('#/s3/sem1/end/summary/E5', 1500); ok(!(await p.$('.shead .finl')), `${tag} course of E5 does not`);
     await go('#/final/sem1', 900); await p.evaluate(() => { document.querySelector('.fxhow').open = true; });
-    const t = (await txt('#app')).join(' '); ok(/9 questions out of 12 are on thyroid, parathyroid, adrenal and diabetes/.test(t) && /has not confirmed/.test(t) && /on one of the two/.test(t) && (await txt('.fxhow .finb')).length === 6, `${tag} final exams: the share is written`);
+    const t = (await txt('#app')).join(' '); ok(/9 of 12 on the priority ones/.test(t) && /9 questions out of 12 are on thyroid, parathyroid, adrenal and diabetes/.test(t) && /has not confirmed it, and the others can still come/.test(t) && /on one of the two/.test(t) && (await txt('.fxhow .finb')).length === 6, `${tag} final exams: the share is written`);
     ok(await wide() <= 0, `${tag} final page fits the screen`); await shot('final');
     await go('#/final/bioc', 700); ok(!/delegate/.test((await txt('#app')).join(' ')), `${tag} nothing in the other modules`);
     await go('#/eve/sem1', 900); ok(/Read first: thyroid/.test((await txt('.evnote')).join(' ')) && (await txt('.ev-ch .finb')).length === 6 && await wide() <= 0, `${tag} morning sheet: 6 labels`);

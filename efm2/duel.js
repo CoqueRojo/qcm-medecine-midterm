@@ -248,7 +248,7 @@ window.EFM2DUEL = (() => {
         ${mine ? `<h2 class="sec">Invite your friend</h2><p class="small">You can send the link now and play at the same time, or play first and send it after.</p>${send(id)}` : `<p class="small">You answer like in the real exam: all the questions in one list, ${minutes(n)} minutes in all. Then you compare your answers.</p>`}`;
     } else {
       const l = table(r), [v, w] = verdict(l), alone = l.length < 2, auto = r.up && SRV.st !== 'no';
-      h = `<header class="phead du-hd ${w}" style="--mc:${X.tc(mm.color)}"><p class="when">Duel · ${X.esc(what(r))}</p><h1 aria-live="polite">${alone ? 'Waiting for your friend' : X.esc(v)}</h1>
+      h = `<header class="phead du-hd ${w}" style="--mc:${X.tc(mm.color)}"><p class="when">Duel, ${X.esc(what(r))}</p><h1 aria-live="polite">${alone ? 'Waiting for your friend' : X.esc(v)}</h1>
           ${alone ? `<p>Your score stays hidden from your friend until they have played. ${auto ? 'Their score will appear on this page by itself.' : 'After playing, they send you their link back with one tap, and you see who wins.'}</p>` : ''}</header>
         ${board(l)}
         ${alone ? send(id, true) + '<p><button type="button" class="btn" id="durev">See my correction</button></p>' : `${auto ? '' : `<p class="small du-back">Send the link back, so that your friend sees the scores too.</p>`}${send(id, !auto)}${talk(r, l)}
@@ -280,7 +280,7 @@ window.EFM2DUEL = (() => {
     const prof = profOk(U.mod, U.part), kind = prof ? U.kind : 'mix';
     const mine = Object.entries(all()).filter(x => rec(x[0])).sort((a, b) => (b[1].t || 0) - (a[1].t || 0));
     const opt = (k, v, t, on) => `<button type="button" role="radio" aria-checked="${on}" class="${on ? 'on' : ''}" data-du="${k}" data-v="${v}">${t}</button>`;
-    $('#app').innerHTML = `<div class="du"><header class="phead"><h1>Duel with a friend</h1><p>You both get the same ${N} questions, then you compare your scores and your answers. More friends can join with the same link.</p></header>
+    $('#app').innerHTML = `<div class="du"><header class="phead"><h1>Duel with a friend</h1><p>You both get the same ${N} questions, then you compare your scores.</p></header>
       <section class="du-new"><h2>New duel</h2>
         <div class="du-mods" role="radiogroup" aria-label="Module">${live.map(m => `<button type="button" role="radio" aria-checked="${m.id === U.mod}" data-du="mod" data-v="${m.id}" style="--mc:${X.tc(m.color)}">${X.ic(m.id)}<span>${X.esc(m.short)}</span></button>`).join('')}</div>
         ${ps.length > 1 ? `<div class="du-row"><span id="du-l1">Part</span><div class="seg" role="radiogroup" aria-labelledby="du-l1">${opt('part', 'all', 'Whole module', U.part === 'all')}${ps.map(p => opt('part', p.id, X.esc(p.t), U.part === p.id)).join('')}</div></div>` : ''}

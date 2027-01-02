@@ -196,7 +196,7 @@ window.EFM2QUICK = (() => {
     X.setNav('home'); X.crumbs(cr);
     const n = count(mid, f), k = known(mid, f), subs = m.subs.filter(x => has(mid, x.id)), title = cid ? `<span class="code">${esc(cid)}</span> ${esc(X.sumTitle(mid, sid, cid))}` : 'Quick fire';
     const seg = (id, lab, opts, v) => `<div class="qf-set"><span id="qf-${id}">${lab}</span><div class="seg" role="group" aria-labelledby="qf-${id}">${opts.map(([x, t]) => `<button type="button" data-${id}="${x}" class="${x === v ? 'on' : ''}" aria-pressed="${x === v}">${t}</button>`).join('')}</div></div>`;
-    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${cid ? ' · Quick fire' : sb ? ' · ' + esc(sb.title) : ''}</p><h1>${title}</h1><p>One right answer, a few seconds. A missed question comes back in the round, then on the next days.</p></header>
+    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${cid ? ', Quick fire' : sb ? ', ' + esc(sb.title) : ''}</p><h1>${title}</h1><p>One right answer, a few seconds. What you miss comes back.</p></header>
       <section class="qf-go" style="--cc:${col}"><div class="qf-g1"><p><b>${k}</b> of ${n} known</p>${meter(k, n)}</div>
         ${seg('n', 'Questions', NS.map(x => [x, x]), P.n)}${seg('sp', 'Speed', SP, P.sp)}
         <button class="btn go" type="button" data-go>Start</button></section>

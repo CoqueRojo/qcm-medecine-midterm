@@ -79,7 +79,7 @@ const check = (name, ok, info) => { results.push(ok); console.log((ok ? 'PASS ' 
     await tools(); check(w + ': the code is not asked before a tap', await p.isVisible('#deskbtn') && !(await p.isVisible('#deskcode')));
     await p.click('#deskbtn'); check(w + ': the field is ready to type in', await p.evaluate(() => document.activeElement.id === 'deskcode'));
     await p.fill('#deskcode', 'nope'); await p.keyboard.press('Enter'); await p.waitForTimeout(200);
-    check(w + ': a wrong code opens nothing', (await p.textContent('#deskerr')) === 'Wrong code.' && !(await p.evaluate(() => localStorage.getItem('efm2-desk'))) && !(await p.$('#onl')));
+    check(w + ': a wrong code opens nothing', /not the right one/.test(await p.textContent('#deskerr')) && !(await p.evaluate(() => localStorage.getItem('efm2-desk'))) && !(await p.$('#onl')));
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/${w}.png` });
     await p.fill('#deskcode', ' TEST, code'); await p.click('#deskform button'); await p.waitForTimeout(900);
     check(w + ': the code opens Who is online, menu closed', (await p.evaluate(() => location.hash)) === '#/online' && !!(await p.$('.onl-hero')) && !(await p.isVisible('#deskbtn')));

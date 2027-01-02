@@ -87,7 +87,7 @@ window.EFM2ESS = (() => {
       art.classList.toggle('es', on);
       if (first && n.a && n.l) { art.classList.add('es-mix'); align(); }
       bar.querySelectorAll('button').forEach(b => { const x = (b.dataset.es === '1') === on; b.classList.toggle('on', x); b.setAttribute('aria-pressed', x); });
-      note.innerHTML = !on ? 'Essentials keeps only the lines that come up in the exam.'
+      note.innerHTML = !on ? 'Essentials: only what comes in the exam.'
         : `<b>${n.a + n.l} lines out of ${n.all}.</b> ` + (!n.a ? 'No past paper on this chapter yet: these are the lines most likely to be asked.'
           : n.l ? '<span class="es-k">Red bar:</span> asked in a past paper. The others are likely.' : 'All of them were asked in past papers.');
     };

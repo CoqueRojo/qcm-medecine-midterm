@@ -68,7 +68,7 @@ window.EFM2TRAP = (() => {
 
   function index(mods) {
     X.setNav('home'); X.crumbs([X.C_S3, ["The professor's traps", '#/traps']]);
-    $('#app').innerHTML = `<header class="phead"><h1>The professor's traps</h1><p>What each professor asks again and again, and the wrong options they like to use. Everything here comes from their real questions.</p></header>
+    $('#app').innerHTML = `<header class="phead"><h1>The professor's traps</h1><p>What each professor asks again, and the wrong options they like.</p></header>
       ${mods.map(m => `<h2 class="sec">${X.esc(X.modMeta(m).title)}</h2><ul class="tp-i">${IX[m].map(p => `<li style="--cc:${color(m, p)}"><a href="#/traps/${m}/${p[0]}"><span><b>${X.esc(p[1])}</b><small>${X.esc(subName(m, p))}</small></span><span class="n">${many(p[2], 'trap')}<small>from ${p[3]} real questions</small></span></a></li>`).join('')}</ul>`).join('')}`;
   }
 
@@ -98,7 +98,7 @@ window.EFM2TRAP = (() => {
     const mm = X.modMeta(mid), P = IX[mid], p = f ? partOf(mid, f) : P[0], x = D(mid).find(o => o.k === p[0]), col = color(mid, p), one = P.length < 2;
     X.setNav('home'); X.crumbs([X.C_S3, [mm.title, '#/s3/' + mid], ["The professor's traps", '#/traps']]);
     const n = Math.min(N, uniq(x.tr.flatMap(every)).length);
-    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${X.esc(mm.title)}${one ? '' : ' · ' + X.esc(subName(mid, p))}</p><h1>The traps of ${X.esc(x.who)}</h1><p>From ${x.st.n} real questions in ${many(x.st.p, 'paper')}: what comes back, and the wrong options to expect.</p>
+    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${X.esc(mm.title)}${one ? '' : ', ' + X.esc(subName(mid, p))}</p><h1>The traps of ${X.esc(x.who)}</h1><p>From ${x.st.n} real questions in ${many(x.st.p, 'paper')}.</p>
         <p class="tp-b"><button class="btn go" type="button" data-all>Practise ${n} questions</button><a class="btn" href="#/traps">All the professors</a></p></header>
       ${one ? '' : `<nav class="cf-subs" aria-label="Professors">${P.map(o => `<a href="#/traps/${mid}/${o[0]}"${o === p ? ' class="on" aria-current="true"' : ''} style="--cc:${color(mid, o)}">${X.esc(subName(mid, o))}</a>`).join('')}</nav>`}
       <div class="tp" style="--cc:${col}">

@@ -37,7 +37,7 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   await p.click('#side [data-fly="bioc"]'); await p.waitForTimeout(300);
   check('PC: another module replaces the panel', /Clinical Biochemistry/.test(await p.textContent('#fly h2')));
   await p.keyboard.press('Escape'); check('PC: Escape closes the panel, focus back on its icon', !(await flyOpen()) && (await p.evaluate(() => document.activeElement.dataset.fly)) === 'bioc');
-  await p.click('#side [data-fly="set"]'); await p.mouse.click(1000, 500); check('PC: a click on the page closes the panel', !(await flyOpen()));
+  await p.click('#side [data-fly="set"]'); await p.click('#app h1'); check('PC: a click on the page closes the panel', !(await flyOpen()));
   await p.click('#sidebtn'); await p.waitForTimeout(300);
   check('PC: menu button hides the menu', !(await vis(p)));
   await p.reload(); await p.waitForTimeout(700);
