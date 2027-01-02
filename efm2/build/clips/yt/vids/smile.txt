@@ -1,0 +1,67 @@
+!title: The muscles of the face
+!sub: Anatomy 3 · Maxillofacial 2
+!true: (3, 5)
+@draw hook
+Two people smile at you. One is really happy. One is not. How do you know? >> c two && c@"really" rea && c@"know" kno && p .4
+Look at the eyes. >> c eye && p .4
+The muscles of the face. >> c title && p .2
+Maxillofacial anatomy, chapter two. Part one. >> c chap && p 1.8
+@draw nerves
+Part one. Two nerves. >> c part && p .9
+These muscles are special. They do not move bones. They end in the skin. >> c spe && c@"skin" ski
+One nerve moves them. The facial nerve, the seventh. >> c mov && c@"seventh" sev
+And another nerve feels the skin. The trigeminal, the fifth. >> c fee && c@"fifth" fif
+The seven moves. The five feels. >> c sum && p .5
+@draw five
+Part two. Five branches. >> c part && p .9
+The facial nerve comes out of the parotid gland, and opens like a hand. >> c par && c@"hand" han
+From top to bottom. Temporal. Zygomatic. Buccal. Marginal mandibular. Cervical. >> c top && c@"Temporal" b1 && c@"Zygomatic" b2 && c@"Buccal" b3 && c@"Marginal" b4 && c@"Cervical" b5
+To Zanzibar, by motor car. >> c zan && p .5
+@draw eyes
+Part three. Around the eye. >> c part && p .9
+The frontalis raises the eyebrows. Surprise! >> c fro && c@"Surprise" sur
+The corrugator pulls them together. You frown. >> c cor && c@"frown" frw
+Around the eye, the orbicularis oculi. It closes the eye, and it has two parts. >> c orb && c@"two" two
+The eyelid part blinks. You do not think about it. >> c lid
+The orbital part closes hard. And you decide. >> c har && c@"decide" dec
+And who opens the eye? Not the seven. The levator, with the third nerve. >> c ope && c@"levator" lev && p .5
+@draw quiz1
+Stop, and think. You close your eyes hard, in the wind. The orbital part, or the eyelid part? >> c q && c@"The orbital" a && c@"or the eyelid" b && p 2.6
+The orbital part. >> c ans && p .7
+@draw cheek
+Part four. Around the mouth. >> c part && p .9
+The orbicularis oris closes the lips. You whistle. >> c ori && c@"whistle" whi
+In the cheek, the buccinator. It pushes the food back under the teeth. >> c buc && c@"food" foo
+It helps you chew. But it is not a chewing muscle. It is on the seven. >> c hel && c@"not" not && p .5
+@draw smiles
+Part five. Up, and down. >> c part && p .9
+The zygomaticus major pulls the corner up, and out. This is the smile. >> c zyg && c@"smile" smi
+The risorius pulls it only to the side. This is the false smile. >> c ris && c@"false" fal
+The depressor pulls it down. You are sad. And the mentalis pushes the lower lip up. You pout. >> c dep && c@"mentalis" men && c@"pout" pou
+A real smile uses the mouth, and the eyes. >> c rea && c@"eyes" eye && p .5
+@draw palsy
+Part six. The nerve is cut. >> c part && p .9
+The seven dies on one side. The eyebrow does not go up. The eye does not close. The mouth falls. >> c die && c@"eyebrow" bro && c@"close" clo && c@"mouth" mou
+But the skin still feels. That is the five. >> c but && c@"five" fiv && p .5
+@draw exam
+True, or false? >> c part && p .9
+The facial nerve feels the skin of the face. >> c q1 && p 2.4
+False. The trigeminal. >> c a1 && p .7
+The buccinator is on the fifth nerve. >> c q2 && p 2.4
+False. The seventh. >> c a2 && p .7
+The zygomaticus major makes you smile. >> c q3 && p 2.4
+True. >> c a3 && p .7
+The facial nerve opens the eye. >> c q4 && p 2.4
+False. The third nerve. >> c a4 && p .7
+The orbital part closes the eye by will. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The seven moves, the five feels. >> c k1
+Two. Five branches. To Zanzibar, by motor car. >> c k2
+Three. Orbital part, hard. Eyelid part, blink. >> c k3
+Four. Buccinator. The cheek, and the food. >> c k4
+Five. Zygomaticus major. The smile. >> c k5 && p .5
+@draw end
+So now, look at the two people again. >> c now
+You know who is happy. >> c who && p 4.5

@@ -1,0 +1,70 @@
+!title: Water, air, or solid lung
+!sub: Semiology 1 · Respiratory 3
+!true: (2, 5)
+@draw hook
+A thin young man. One sudden stab, in the chest. >> c thi && c@"stab" sta && p .2
+On the X-ray, this side is too black. >> c xra && c@"black" bla && p .3
+What is it? >> c wha && p .3
+Water, air, or solid lung. >> c title && p .3
+Respiratory semiology, chapter three. >> c chap && p 1.6
+@draw air
+Part one. Air, around the lung. >> c part && p .9
+Normally, the lung sticks to the wall. A small bubble breaks. Air comes in. And the lung falls. >> c nor && c@"bubble" bub && c@"Air" air && c@"falls" fal
+The chest is large, and it hurts. The voice is down. It is hollow, like a drum. No breath sound. >> c che && c@"voice" voi && c@"hollow" hol && c@"No" nos
+On the X-ray, black, and no vessels. This is our young man. >> c xra && c@"no" ves && c@"young" you && p .5
+@draw water
+Part two. Water, around the lung. >> c part && p .9
+It comes slowly, often with fever. The voice is down. But now, it is dull. >> c slo && c@"voice" voi && c@"dull" dul
+On the X-ray, white, and the top makes a curve. >> c whi && c@"curve" cur
+Water and air together? A flat line. >> c tog && c@"flat" fla && p .5
+@draw needle
+Then, the needle. He sits. You go just above the lower rib. >> c nee && c@"above" abo
+Because the vessels are under each rib. >> c ves
+The needle does three things. It confirms the water. It shows you its color. And it takes some, for the lab. >> c thr && c@"confirms" con && c@"color" col && c@"lab" lab
+Albumin over thirty grams, it is an inflammation. >> c alb && c@"inflammation" inf
+But the real cause? You need a biopsy. >> c cau && c@"biopsy" bio && p .5
+@draw solid
+Part three. Solid lung. >> c part && p .9
+Pneumonia. The small bags are full. The lung is solid. >> c pne && c@"full" ful && c@"solid" sol
+The voice goes up! It is dull. The breath is loud, with crackles. >> c voi && c@"dull" dul && c@"loud" lou && p .3
+But if a plug closes the bronchus? The lobe falls, and it pulls everything. >> c plu && c@"falls" fal && c@"pulls" pul
+Water and air push the heart. A closed lobe pulls it. >> c pus && c@"closed" clo && p .5
+@draw quiz1
+Stop, and think. The voice goes up, and it is dull. Pneumonia, or pleurisy? >> c q && c@"Pneumonia" a && c@"pleurisy" b && p 2.6
+Pneumonia. Solid lung carries the voice. >> c ans && p .7
+@draw copd
+Part four. Sick bronchi. >> c part && p .9
+{COPD|C O P D}. The smoke breaks the walls of the small bags. The air stays inside. >> c cop && c@"breaks" bre && c@"stays" sta
+He coughs, he spits, he has no air, and his chest is a barrel. >> c cou && c@"barrel" bar
+The pink one, very thin. And the blue one, heavy, with swollen legs. >> c pin && c@"blue" blu
+Wide bronchi, for ever. Every morning, a cup of dirty sputum. >> c wid && c@"cup" cup && p .5
+@draw lift
+Part five. The mediastinum is like a full lift. >> c part && p .9
+One big passenger, a tumor. And everybody is pressed. >> c big && c@"pressed" pre
+The vein. First, he is dizzy, his ears ring, and his head hurts. >> c vei && c@"dizzy" diz && c@"ears" ear && c@"head" hea
+Then, his face and his neck swell. And veins appear on his chest. >> c the && c@"veins" col
+The nerves. Hiccups, the phrenic. A voice with two sounds, the recurrent. >> c ner && c@"Hiccups" hic && c@"voice" bit
+And the food pipe. He cannot swallow. >> c foo && p .3
+Swollen legs, and water in the belly? No. This is the lower vein. >> c leg && c@"No" no && p .5
+@draw exam
+True, or false? >> c part && p .9
+Pneumothorax. It is dull, and the voice goes up. >> c q1 && p 2.4
+False. Hollow, and the voice goes down. >> c a1 && p .7
+The needle gives a sample for the lab. >> c q2 && p 2.4
+True. And it confirms the water. >> c a2 && p .7
+The needle tells you the cause. >> c q3 && p 2.4
+False. You need a biopsy. >> c a3 && p .7
+The upper vein is closed. First signs, fever, and sputum. >> c q4 && p 2.4
+False. Dizzy, and his ears ring. >> c a4 && p .7
+A voice with two sounds. The recurrent nerve. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Air. Hollow, voice down, black. >> c k1
+Two. Water. Dull, voice down, white with a curve. >> c k2
+Three. Solid lung. Dull, and voice up. >> c k3
+Four. Water and air push. A closed lobe pulls. >> c k4
+Five. Big face, upper vein. Hiccups, phrenic. >> c k5 && p .5
+@draw end
+The air goes out, through a small tube. The lung opens again. >> c out && c@"opens" ope
+And he breathes. >> c bre && p 4.5

@@ -1,0 +1,72 @@
+!title: The spinal cord
+!sub: Anatomy 3 · Neuroanatomy 6
+!true: (1, 4)
+@draw hook
+A doctor puts a needle in your back. Deep, between two vertebrae. >> c doc && c@"needle" nee && c@"between" bet
+The needle enters the canal of the spinal cord. And the cord is not hurt. >> c ent && c@"not" not && p .3
+How is it possible? >> c how && p .4
+Because the cord is too short. >> c bec && c@"short" sho && p .2
+The spinal cord. >> c title && p .2
+Neuroanatomy, chapter six. >> c chap && p 1.8
+@draw climb
+Part one. The short cable. >> c part && p .9
+Before birth, at six months, the cord goes down to S one. At birth, it stops at L three. >> c bef && c@"S one" sss && c@"birth, it" bir && c@"L three" lth
+In the adult, it stops at the disc between L one and L two. >> c adu && c@"L one" lon && p .3
+Did it climb? No. It stopped growing at four years old. But the spine continued. >> c did && c@"stopped" stp && c@"spine" spi && p .5
+@draw tail
+So the lower nerves must go down a long way to find their door. They look like the tail of a horse. The cauda equina. >> c so && c@"door" doo && c@"horse" hor && c@"cauda" cau
+The end of the cord is a cone. The conus medullaris. And a thin thread anchors it to the coccyx. The filum {terminale|terminalay}. >> c end && c@"conus" con && c@"thread" thr && c@"filum" fil && p .5
+@draw shape
+Part two. Thirty-one floors. >> c part && p .9
+It starts at the foramen magnum. It is about forty-five centimeters long, and only one centimeter wide. >> c sta && c@"forty-five" len && c@"one" wid
+It is thicker in two places. The cervical enlargement, for the arms. The lumbar one, for the legs. >> c thi && c@"cervical" cer && c@"arms" arm && c@"lumbar" lum && c@"legs" leg && p .4
+Thirty-one pairs of nerves leave it. Eight, twelve, five, five, one. >> c pai && c@"Eight" n8 && c@"twelve" n12 && c@"five" n5 && c@"one" n1
+Careful. Eight cervical nerves. But only seven cervical vertebrae. >> c car && c@"Eight" e8 && c@"seven" s7 && p .5
+@draw quiz1
+Stop, and think. In the adult, the cord stops at... L one, L two, or L five, S one? >> c q && c@"L one" a && c@"or L five" b && p 2.6
+L one, L two. >> c ans && p .7
+@draw slice
+Part three. The butterfly. >> c part && p .9
+Cut it. In the center, a gray butterfly. Around it, the white matter. This is the reverse of the brain. >> c cut && c@"butterfly" but && c@"white" whi && c@"reverse" rev && p .3
+The back wings, the dorsal horns, feel. The front wings, the ventral horns, move. >> c bac && c@"dorsal" dor && c@"feel" fee && c@"ventral" ven && c@"move" mov
+Between them, sometimes, a small lateral horn. It is autonomic. >> c bew && c@"lateral" lat && c@"autonomic" aut && p .4
+@draw roads
+In the white matter, there are three columns on each side. Posterior, lateral, and anterior. >> c whi && c@"Posterior" pos && c@"lateral" lat && c@"anterior" ant
+The posterior ones go up, for fine touch. The pain goes up too, with the spinothalamic tract. >> c gou && c@"touch" tou && c@"pain" pai
+And the corticospinal tract goes down, for movement. >> c dow && c@"movement" mov && p .5
+@draw roots
+Now, one floor. Behind, the sensory root, with its small ball, the dorsal root ganglion. In front, the motor root. >> c now && c@"sensory" sen && c@"ganglion" gan && c@"motor" mot
+They join, and this is the spinal nerve. It leaves by the intervertebral foramen. >> c joi && c@"nerve" ner && c@"intervertebral" for && p .5
+@draw coats
+Part four. Three coats. >> c part && p .9
+Outside, the dura mater. Then, the arachnoid. And on the cord, the pia mater. >> c out && c@"dura" dur && c@"arachnoid" ara && c@"pia" pia
+Under the arachnoid, there is the cerebrospinal fluid. Outside the dura, there are only fat and veins. This is the epidural space. >> c und && c@"fluid" csf && c@"fat" fat && c@"epidural" epi
+Small teeth of pia hold the cord in the middle. The denticulate ligament. >> c tee && c@"denticulate" den && p .3
+And the blood comes from the vertebral arteries. They give the spinal arteries. >> c blo && c@"vertebral" ver && c@"spinal" spa && p .5
+@draw needle
+Part five. The needle. >> c part && p .9
+Now you know. The doctor goes below L three. Here, there is no cord. Only the roots, and they slide away. >> c now && c@"below" bel && c@"no" noc && c@"slide" sli
+But if something presses the cord, this is an emergency. >> c but && c@"presses" pre && c@"emergency" eme
+Pain in the back. Weak legs. Call the surgeon now. >> c pai && c@"Weak" wea && c@"surgeon" sur && p .5
+@draw exam
+True, or false? >> c part && p .9
+In the adult, the cord ends between L one and L two. >> c q1 && p 2.4
+True. L three is at birth. >> c a1 && p .7
+In the spinal cord, the gray matter is outside. >> c q2 && p 2.4
+False. It is a butterfly, in the center. >> c a2 && p .7
+The cerebrospinal fluid is in the epidural space. >> c q3 && p 2.4
+False. It is in the subarachnoid space. >> c a3 && p .7
+The cord has two enlargements. >> c q4 && p 2.4
+True. Cervical, and lumbar. >> c a4 && p .7
+There are seven pairs of cervical nerves. >> c q5 && p 2.4
+False. Eight. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. S one, L three, L one L two. The cord seems to climb. >> c k1
+Two. Two enlargements, thirty-one pairs. >> c k2
+Three. Gray butterfly in the center. Behind it feels, in front it moves. >> c k3
+Four. Fluid under the arachnoid. Fat outside the dura. >> c k4
+Five. The needle goes below L three. >> c k5 && p .5
+@draw end
+So if one day a doctor says, do not move. >> c so && c@"move" mov
+Relax. The cord is upstairs. >> c rel && c@"upstairs" ups && p 4.5

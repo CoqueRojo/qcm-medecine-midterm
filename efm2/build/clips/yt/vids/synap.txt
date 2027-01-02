@@ -1,0 +1,72 @@
+!title: Synapses, receptors and reflexes
+!sub: Physiology 2 · Neurophysiology 3
+!true: (2, 5)
+@draw hook
+Two neurons want to talk. But they do not touch. >> c two && c@"touch" tou && p .2
+Between them, there is a small space. And electricity cannot jump over it. >> c bet && c@"cannot" can && p .3
+So, how does the message cross? >> c how && p .4
+Synapses, receptors, and reflexes. >> c title && p .2
+Neurophysiology, chapter three. >> c chap && p 1.8
+@draw jump
+Part one. The jump. >> c part && p .9
+Learn the order. The exam loves it. One. The spike arrives at the end of the first neuron. >> c lea && c@"spike" s1
+Two. The calcium doors open. Calcium enters the first neuron. Not the second. >> c cal && c@"enters" s2 && c@"Not" not
+Three. Calcium pushes the small bags. They open, and the messenger goes out. >> c bag && c@"open" s3
+Four. The messenger finds its receptor, on the other side. >> c fin && c@"receptor" s4
+Five. Ions move. And a new signal is born. >> c ion && c@"signal" s5 && p .3
+Then, clean the space. An enzyme cuts the messenger. Or the first neuron takes it back. >> c cle && c@"cuts" cut && c@"back" bac && p .5
+@draw gostop
+Part two. Go, or stop. >> c part && p .9
+Glutamate says go. Sodium enters, and the second neuron gets close to the line. This is an {EPSP|E P S P}. >> c glu && c@"Sodium" na && c@"line" lin && c@"E" eps
+{GABA|Gabba} says stop. Chloride enters, and it goes far from the line. An {IPSP|I P S P}. In the cord, glycine does it too. >> c gab && c@"Chloride" cl && c@"I" ips && c@"glycine" gly && p .4
+And be careful. The receptor decides, not the messenger. Acetylcholine moves your arm. But it slows your heart. >> c dec && c@"receptor" rec && c@"arm" arm && c@"heart" hea && p .5
+@draw speed
+Two kinds of receptors. The first one is a door. Very fast. >> c kin && c@"door" ion && c@"fast" fas
+The second one rings a bell inside the cell. A second messenger. Slow, but it lasts. >> c sec && c@"bell" bel && c@"Slow" slo && p .5
+@draw adding
+Part three. One is never enough. >> c part && p .9
+One small push. Nothing. >> c one && c@"Nothing" not
+One neuron, pushing again and again, very fast. This is temporal summation. >> c tem && c@"temporal" tm
+Many neurons, pushing at the same time. This is spatial summation. >> c spa && c@"spatial" sp && p .5
+@draw quiz1
+Stop, and think. Ten neurons speak to one neuron, at the same moment. Temporal, or spatial? >> c q && c@"Temporal" a && c@"or" b && p 2.6
+Spatial. They are in ten different places. >> c ans && p .7
+@draw feel
+Part four. The sensors. >> c part && p .9
+A receptor changes the world into electricity. Light, sound, touch. >> c wor && c@"electricity" ele
+How does the brain know that it is strong? Two ways. More spikes a second. And more receptors. >> c str && c@"spikes" spk && c@"receptors" rec && p .3
+Some sensors speak all the time. Tonic. Like the ones for your position. >> c ton && c@"Tonic" tn && c@"position" pos
+Others speak only when something changes. Phasic. This is why you forget your watch. >> c pha && c@"Phasic" ph && c@"watch" wat && p .3
+And on your fingertip, each sensor has a very small field. So you feel two points. On your back, only one. >> c fin && c@"two" twp && c@"back" bck && p .5
+@draw road
+From the skin to the brain, three neurons. The first one goes to the cord, or the medulla. >> c thr && c@"first" n1
+The second one crosses the middle, and goes up to the thalamus. >> c sec && c@"crosses" crs && c@"thalamus" tha
+The third one goes to the cortex. Now, you know that you feel. >> c thi && c@"cortex" cor && c@"know" kno && p .3
+@draw reflex
+Part five. The reflex. >> c part && p .9
+Five stations. The sensor. The way in. The center. The way out. And the muscle. >> c fiv && c@"sensor" f1 && c@"in" f2 && c@"center" f3 && c@"out" f4 && c@"muscle" f5
+The doctor taps your knee. The muscle is stretched, and its sensor is the spindle. One synapse, and the leg jumps. >> c kne && c@"spindle" spi && c@"One" syn && c@"jumps" jmp && p .3
+You step on a nail. Here, there is one more neuron, in the middle. So, more synapses. It is polysynaptic. >> c nai && c@"middle" int && c@"polysynaptic" pol && p .5
+@draw exam
+True, or false? >> c part && p .9
+Calcium enters the second neuron, to open the bags. >> c q1 && p 2.4
+False. It enters the first one. >> c a1 && p .7
+The second sensory neuron crosses the middle. >> c q2 && p 2.4
+True. Then it goes to the thalamus. >> c a2 && p .7
+{GABA|Gabba} brings the neuron closer to the line. >> c q3 && p 2.4
+False. It says stop. >> c a3 && p .7
+Phasic sensors speak all the time. >> c q4 && p 2.4
+False. Tonic ones do. >> c a4 && p .7
+The knee reflex has only one synapse in the cord. >> c q5 && p 2.4
+True. It is monosynaptic. So it is very fast. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Calcium enters the first neuron, and the messenger goes out. >> c k1
+Two. Glutamate, go. {GABA|Gabba} and glycine, stop. >> c k2
+Three. Temporal, one neuron, very fast. Spatial, many neurons. >> c k3
+Four. Strong means more spikes, and more receptors. >> c k4
+Five. One, two, three. The second one crosses. >> c k5 && p .5
+@draw end
+So, how does the message cross? It changes its clothes. >> c so && c@"clothes" clo
+Electric, then chemical, then electric again. >> c ele && c@"chemical" che && c@"again" aga && p .3
+Thousands of times, while you read this sentence. >> c tho && p 4.5

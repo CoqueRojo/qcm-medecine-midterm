@@ -1,0 +1,65 @@
+!title: The heart in the blood test
+!sub: Clinical Biochemistry 10
+!true: (1, 4)
+@draw hook
+His chest hurts. It started three hours ago. >> c che && c@"three" thr && p .2
+His heart writes a message, in his blood. >> c wri && c@"blood" blo && p .2
+Can you read it? >> c can && p .3
+Cardiac biochemical exploration. >> c title && p .3
+Clinical biochemistry, chapter ten. >> c chap && p 1.6
+@draw three
+Three messages. Three questions. >> c part && p .9
+Is the heart dying, now? Troponin. >> c now && c@"Troponin" tro
+Is the heart tired? {BNP|B N P}. >> c tir && c@"B" bnp
+Will the heart be sick, one day? Ultrasensitive {CRP|C R P}. >> c wil && c@"C" crp && p .5
+@draw tropo
+Part one. Troponin. >> c part && p .9
+It is a piece of the machine that makes the muscle pull. Three pieces. {T|T}, {C|C}, and {I|I}. >> c pie && c@"pull" pul && c@"Three" tci
+The cell is not supposed to send it. The cell dies, and troponin escapes. >> c not1 && c@"dies" die && c@"escapes" esc
+It is the most sensitive, and the most specific. >> c sen && p .5
+@draw clock
+When can you see it? >> c whe
+The hypersensitive test, two hours after the pain. The classic test, four hours. >> c hyp && c@"two" two && c@"classic" cla && c@"four" fou
+And for the diagnosis, you need three things. Troponin. The pain. And the {ECG|E C G}. >> c and && c@"Troponin" tro && c@"pain" pai && c@"E" ecg
+Careful! Troponin can rise in other diseases too. >> c car && p .5
+@draw old
+Forget the old ones. {AST|A S T}, {LDH|L D H}, myoglobin. They are not specific. >> c for && c@"L" ldh && c@"myoglobin" myo && c@"specific" spe && p .5
+@draw quiz1
+Stop, and think. Pain for three hours. Which test is already positive? The classic, or the hypersensitive? >> c q && c@"classic" a && c@"hypersensitive" b && p 2.6
+The hypersensitive. It starts at two hours. >> c ans && p .7
+@draw bnp
+Part two. The tired heart. >> c part && p .9
+Too much water. The heart is stretched. >> c wat && c@"stretched" str
+So its own cells send {BNP|B N P}. Not the kidney! >> c sen && c@"Not" not1
+The message says, pee the water, pee the salt, and open the vessels. >> c mes && c@"pee" pee && c@"salt" sal && c@"open" ope
+It is the enemy of aldosterone. >> c ene && p .5
+@draw twins
+It is born as one long piece, and it is cut in two. {BNP|B N P}, and {NT-proBNP|N T pro B N P}. >> c bor && c@"two" two && c@"T" ntp
+The second one is easier to measure. But in kidney failure, it is disturbed. >> c eas && c@"kidney" kid && p .5
+@draw risk
+Part three. The future. >> c part && p .9
+{CRP|C R P} comes from the liver. It means fire. >> c crp && c@"fire" fir
+A small fire, under ten, that never stops. This burns the arteries, slowly. >> c sma && c@"ten" ten && c@"arteries" art
+Only the ultrasensitive test can see it. >> c onl && p .5
+@draw exam
+True, or false? >> c part && p .9
+Troponin is the best marker of infarction. >> c q1 && p 2.4
+True. Asked many times. >> c a1 && p .9
+{BNP|B N P} closes the vessels. >> c q2 && p 2.4
+False. It opens them. >> c a2 && p .7
+{CK-MB|C K M B} is a marker of chronic heart failure. >> c q3 && p 2.4
+False. {BNP|B N P}, and {NT-proBNP|N T pro B N P}. >> c a3 && p .7
+Ultrasensitive {CRP|C R P} tells you the risk. >> c q4 && p 2.4
+True. >> c a4 && p .9
+Troponin rises only in an infarction. >> c q5 && p 2.4
+False. Other diseases too. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Dying heart, troponin. >> c k1
+Two. Two hours, or four hours. >> c k2
+Three. Tired heart, {BNP|B N P}. >> c k3
+Four. Pee, salt, and open vessels. >> c k4
+Five. Future risk, ultrasensitive {CRP|C R P}. >> c k5 && p .5
+@draw end
+Troponin is high. The team runs, and opens his artery. >> c hig && c@"opens" ope
+The message was read in time. >> c mes && p 4.5

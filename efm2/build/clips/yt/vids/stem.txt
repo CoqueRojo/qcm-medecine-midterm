@@ -1,0 +1,76 @@
+!title: The brainstem
+!sub: Anatomy 3 · Neuroanatomy 4
+!true: (2, 4)
+@draw hook
+It is three in the morning. You are sleeping. >> c thr
+But your heart is beating. You are breathing. So who is working? >> c but && c@"heart" hea && c@"breathing" bre && c@"who" who && p .4
+A small stem, under your brain. It never sleeps. >> c sma && c@"never" nev && p .3
+The brainstem. >> c title && p .2
+Neuroanatomy, chapter four. >> c chap && p 1.8
+@draw tower
+Part one. The tower. >> c part && p .9
+Think of a tower, with three floors. At the top, the midbrain. Then, the pons. At the bottom, the medulla oblongata. >> c thi && c@"midbrain" mid && c@"pons" pon && c@"medulla" med && p .4
+@draw place
+It sits in the posterior cranial fossa. It leans on a bone, the clivus. And behind it, there is the cerebellum. >> c sit && c@"posterior" pos && c@"clivus" cli && c@"cerebellum" cer
+At the top, it passes through a hole in the tentorium. At the bottom, it passes through the foramen magnum, and it becomes the spinal cord. >> c top && c@"tentorium" ten && c@"magnum" mag && c@"cord" cor
+Careful. Just above, the thalamus is not in the tower. It is the diencephalon. >> c car && c@"thalamus" tha && c@"not" not && p .5
+@draw front
+Part two. The front door. >> c part && p .9
+Now, look at it from the front. The midbrain is the smallest floor. Only two centimeters. >> c loo && c@"smallest" sma && c@"two" two
+You see two big columns, the peduncles. And between them, the third nerve comes out. >> c see && c@"peduncles" ped && c@"third" thi
+The pons is the largest floor. It has a groove in the middle, for the basilar artery. >> c pon && c@"groove" gro && c@"artery" art && p .3
+The medulla is also called the bulb. In front, two pyramids. This is where the motor road crosses. And next to each pyramid, an olive. >> c med && c@"bulb" bul && c@"pyramids" pyr && c@"crosses" crs && c@"olive" oli && p .5
+@draw behind
+Part three. The back door. >> c part && p .9
+Now, turn around. Behind the midbrain, four small hills. This is the quadrigeminal plate. >> c tur && c@"four" fou && c@"quadrigeminal" qua
+The two hills at the top are for vision. The two at the bottom, for hearing. >> c vis && c@"vision" eye && c@"hearing" ear
+And here, the fourth nerve comes out. It is the only one that leaves from the back. >> c and && c@"fourth" iv && c@"only" onl && p .4
+Below, there is a diamond. The rhomboid fossa. It is the floor of the fourth ventricle. >> c bel && c@"diamond" dia && c@"rhomboid" rho && c@"floor" flo
+Two things are on this floor. The facial colliculi, and white lines, the stria medullaris. >> c on && c@"facial" fac && c@"stria" str && p .5
+@draw bridges
+The tower is joined to the cerebellum by three pairs of bridges. One for each floor. >> c joi && c@"three" thr
+Superior, from the midbrain. Middle, from the pons. It is the largest. Inferior, from the medulla. >> c sup && c@"Middle" mid && c@"Inferior" inf && p .4
+@draw quiz1
+Stop, and think. The front of the midbrain. Which nerve comes out? The third, or the fourth? >> c q && c@"The third" a && c@"or the fourth" b && p 2.6
+The third. The fourth comes out behind. >> c ans && p .7
+@draw rules
+Part four. The nerves. >> c part && p .9
+Twelve pairs of cranial nerves. And only two rules. >> c twe && c@"two" two
+Rule one. They all come from the brainstem, except the first and the second. Smell, and vision. >> c r1 && c@"except" exc && c@"Smell" sme && c@"vision" vis
+Rule two. They all leave in front, or on the side, except the fourth. >> c r2 && c@"except" ex2 && p .4
+@draw code
+To know the floor, remember a code. Two, four, four. >> c cod && c@"Two" two && c@"four" fo1
+Midbrain, two nerves. Three and four. >> c mid
+Pons, four nerves. Five, six, seven, and eight. >> c pon
+Medulla, four nerves. Nine, ten, eleven, and twelve. >> c med && p .5
+@draw exits
+Three exits to know. The seventh leaves at the angle between the pons and the cerebellum. >> c thr && c@"seventh" sev && c@"angle" ang
+The twelfth, between the pyramid and the olive. >> c twe && c@"between" bet
+The tenth, the vagus, behind the olive. Then it leaves the skull by the jugular foramen. >> c ten && c@"behind" beh && c@"jugular" jug && p .5
+@draw inside
+Part five. The control room. >> c part && p .9
+Inside the tower, there is a net of neurons. The reticular formation. >> c ins && c@"net" net && c@"reticular" ret
+It keeps you awake. It controls your heart, and your breathing. >> c kee && c@"heart" hea && c@"breathing" bre
+So a small lesion here can be very serious. One nerve is lost on one side, and the body is weak on the other side. >> c les && c@"nerve" ner && c@"body" bod && p .5
+@draw exam
+True, or false? >> c part && p .9
+The thalamus is a part of the brainstem. >> c q1 && p 2.4
+False. It is the diencephalon. >> c a1 && p .7
+The fourth nerve leaves from the back. >> c q2 && p 2.4
+True. It is the only one. >> c a2 && p .7
+The olive is on the midbrain. >> c q3 && p 2.4
+False. It is on the medulla. >> c a3 && p .7
+The vagus nerve comes out behind the olive. >> c q4 && p 2.4
+True. And it leaves by the jugular foramen. >> c a4 && p .7
+The pons is the smallest floor. >> c q5 && p 2.4
+False. It is the largest. The smallest is the midbrain. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Three floors. Midbrain, pons, medulla. >> c k1
+Two. The posterior fossa, in front of the cerebellum. >> c k2
+Three. The third nerve in front, the fourth behind. >> c k3
+Four. The code. Two, four, four. >> c k4
+Five. The floor of the fourth ventricle is the rhomboid fossa. >> c k5 && p .5
+@draw end
+So tonight, you can close your eyes. Someone stays awake, in the tower. >> c so && c@"awake" awa
+Good night. >> c goo && p 4.5

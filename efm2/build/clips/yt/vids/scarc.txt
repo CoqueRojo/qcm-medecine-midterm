@@ -1,0 +1,61 @@
+!title: Right heart failure
+!sub: Semiology 1 · Cardio 3
+!true: (1, 4)
+@draw hook
+He smoked for forty years. His legs are big. His neck veins are full. >> c smo && c@"legs" leg && c@"neck" nec && p .2
+But in his lungs, no water. >> c but && c@"no" no && p .2
+So, which side is broken? >> c whi && p .3
+Right heart failure. >> c title && p .3
+Cardiovascular semiology, chapter three. >> c chap && p 1.6
+@draw road
+Part one. Who waits behind? >> c part && p .9
+The right heart takes the blood from the body, and pushes it to the lungs. >> c rig && c@"pushes" pus
+If it is weak, the blood waits behind it. In all the body! >> c wea && c@"body" bod && p .5
+@draw signs
+Part two. The signs. >> c part && p .9
+The neck veins are full. The liver is big, and it hurts. The spleen too. >> c nec && c@"liver" liv && c@"spleen" spl
+Water in the belly. Ascites. Water in the legs. The hole stays. >> c bel && c@"Ascites" asc && c@"legs" leg && c@"hole" hol
+And if he lies in bed? Look at his lower back. >> c lie && p .3
+Crackles in the lungs? No. Not here. >> c cra && c@"No" no && p .5
+@draw quiz1
+Stop, and think. Only the right heart is sick. Ascites, or water in the lungs? >> c q && c@"Ascites" a && c@"water" b && p 2.6
+Ascites. The lungs are dry. >> c ans && p .7
+@draw left
+Part three. Who breaks the right heart? >> c part && p .9
+Number one. The left heart! It fails. Water waits in the lungs. >> c num && c@"fails" fai && c@"waits" wai
+The pressure goes up, in the artery of the lung. The right heart pushes harder, and harder. >> c pre && c@"harder" har
+And one day, it stops too. Both sides. Biventricular. >> c day && c@"Both" bot && c@"Biventricular" biv && p .5
+@draw lung
+Number two. The lungs. A small part has no air. Its artery closes. Smart! The blood goes where the air is. >> c num && c@"closes" clo && c@"Smart" sma
+But if all the lung has no air, for years? All the arteries close. >> c all && c@"All" al2
+The pressure goes up. And the right heart breaks. Cor pulmonale. This is our smoker. >> c pre && c@"breaks" bre && c@"Cor" cor && p .3
+Number three. A hole in the wall of the heart. The blood goes from left to right. Too much work for the right side. >> c hol && c@"left" lef && c@"Too" too && p .5
+@draw not
+And a mild high blood pressure? No. Too much salt? No. Not directly. >> c mil && c@"No" no1 && c@"salt" sal && c@"Not" no2 && p .5
+@draw side
+Part four. Left, or right? >> c part && p .9
+Left. Crackles, pink foam, three pillows. >> c lef && c@"pink" l2 && c@"three" l3
+Right. Neck, liver, belly, legs. >> c rig && c@"liver" r2 && c@"belly" r3 && c@"legs" r4
+Everything together? Both sides. >> c eve && c@"Both" bot && p .5
+@draw exam
+True, or false? >> c part && p .9
+Right heart failure, alone. You hear crackles. >> c q1 && p 2.4
+False. The lungs are dry. >> c a1 && p .7
+A mild high blood pressure breaks the right heart. >> c q2 && p 2.4
+False. It is the pressure of the lungs. >> c a2 && p .7
+A severe left failure can break the right heart. >> c q3 && p 2.4
+True. It is the first cause. >> c a3 && p .7
+Big legs, big liver, full neck, and crackles. Both sides. >> c q4 && p 2.4
+True. Biventricular. >> c a4 && p .7
+A chronic lung disease breaks the right heart. >> c q5 && p 2.4
+True. Cor pulmonale. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Right heart. Water in the body. >> c k1
+Two. Neck, liver, belly, legs. >> c k2
+Three. First cause, the left heart. >> c k3
+Four. Sick lungs, cor pulmonale. >> c k4
+Five. Crackles too? Both sides. >> c k5 && p .5
+@draw end
+He stopped smoking. He has oxygen at home. >> c sto && c@"oxygen" oxy
+His legs are thin again. His shoes fit. >> c leg && c@"shoes" sho && p 4.5

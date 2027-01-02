@@ -1,0 +1,19 @@
+/* node cover.js [n..] : one picture per playlist (1280x720) -> out/cover/cNN.jpg */
+const {chromium}=require('playwright'),fs=require('fs'),R=__dirname;
+const A3=['Anatomy 3','#1463d8','#3cc0ff','#0c3f96'],P2=['Physiology 2','#0c8f78','#5fe0a4','#075a4c'],VF=['All the systems','#e2650c','#ffc14d','#913a00'],FA=['Emergencies','#c91f3a','#ff7f6a','#7e0c20'],S1=['Semiology 1','#6a35d6','#c77dff','#3f1a91'],BI=['Final exam chapters','#b8267e','#ff8fb8','#750f4c'];
+const L=[[A3,'Neuro-|anatomy','sdigd',"brainO(960,345,1.22,1,{mouth:'smile'})",'Neuroanatomy'],[A3,'ENT','outer',"aurO(940,360,.92,1,{})",'ENT'],[A3,'Maxillo-|facial','bones',"sklS(950,360,.74,1,{all:1,op:.25})",'Maxillofacial'],[A3,'The Eye','eyem',"at(930,360,.76,()=>eyeO(0,0,1,1,[-.15,.1],{lr:1,mr:1,sr:1,ir:1,so:1,io:1}))",'The Eye'],
+[P2,'Renal','scarf',"kidney(960,350,1.45,1,{mouth:'smile'})",'Renal'],[P2,'Bio-|energetics','enrg',"mito(950,360,.74,1,{face:0});face(950,440,46,1,{mouth:'smile'})",'Bioenergetics'],[P2,'Neuro-|physiology','neurn',"neuN(950,360,1,1,{})",'Neurophysiology'],[P2,'Neuro-|muscular','muscl',"armO(870,420,.64,1,{v:.7,bk:.8})",'Neuromuscular'],
+[VF,'Vital|Functions','srea',"lungsO(960,360,1.5,1);heartO(960,440,.75,.45,{mouth:'smile',f:0})",'Vital Functions'],[FA,'First Aid','arrest',"aedO(950,360,1.45,1,{})",'First Aid'],
+[S1,'Endocrine','sthyr',"thyroid(960,350,1.4,1,{mouth:'smile'})",'Endocrine'],[S1,'Respiratory','srea',"lungsO(960,385,1.5,1)",'Respiratory'],[S1,'Cardio-|vascular','scarf',"heartO(960,385,1.4,.45,{face:0,f:0});face(960,372,60,.45,{mouth:'smile'})",'Cardiovascular'],[S1,'Digestive','sdigb',"at(950,390,1,()=>eso(-30,-30,.78,1,{o:0,aci:0}))",'Digestive'],[BI,'Clinical|Biochemistry','sbca',"tubB(980,370,1.25,1,{m:'smile'})",'Clinical Biochemistry']];
+(async()=>{fs.mkdirSync(R+'/out/cover',{recursive:true});const b=await chromium.launch({args:['--allow-file-access-from-files']});const W=process.argv.slice(2).map(Number);
+for(let i=0;i<L.length;i++){if(W.length&&!W.includes(i+1))continue;const [S,ti,k,ex]=L[i],p=await b.newPage();p.on('pageerror',e=>console.log(i+1,'ERR',e.message));await p.goto('file://'+R+'/src/'+k+'.html');const T=JSON.parse(fs.readFileSync(R+'/out/'+(fs.existsSync(R+'/out/'+k+'.tl.json')?k:'sdigd')+'.tl.json'));
+try{await p.evaluate(async T=>{await Promise.all([600,700,800].map(w=>document.fonts.load(w+' 30px Figtree')));try{start(T)}catch(e){}},T);
+const u=await p.evaluate(`(()=>{const c=document.createElement('canvas');c.width=1280;c.height=720;g=c.getContext('2d');g.lineJoin=g.lineCap='round';const S=${JSON.stringify(S)},ti=${JSON.stringify(ti)}.split('|');
+const q=g.createLinearGradient(0,0,1280,720);q.addColorStop(0,S[1]);q.addColorStop(1,S[2]);g.fillStyle=q;g.fillRect(0,0,1280,720);
+g.fillStyle='rgba(255,255,255,.09)';for(let a=0;a<18;a++){g.beginPath();g.moveTo(950,360);g.arc(950,360,1200,a*Math.PI/9,a*Math.PI/9+Math.PI/18);g.fill()}
+g.fillStyle='rgba(255,255,255,.34)';g.beginPath();g.arc(950,360,312,0,7);g.fill();g.fillStyle='rgba(255,255,255,.35)';g.beginPath();g.arc(950,360,268,0,7);g.fill();
+g.save();${ex};g.restore();g.globalAlpha=1;
+g.font='800 40px Figtree';const w=g.measureText(S[0]).width;const fs0=Math.min(ti.length>1?112:136,...ti.map(s=>{g.font='800 100px Figtree';return 100*560/g.measureText(s).width}));const H=ti.length*fs0*1.02,y0=360-H/2+30;
+rr(64,y0-94,w+52,66,33,'#ffd23f');tx(S[0],90,y0-47,40,S[3],'left',800);
+ti.forEach((s,j)=>{const y=y0+fs0*(.78+j*1.02);g.font='800 '+fs0+'px Figtree';g.textAlign='left';g.lineWidth=18;g.strokeStyle=S[3];g.strokeText(s,64,y);tx(s,64,y,fs0,'#fff','left',800)});
+return c.toDataURL('image/jpeg',.93).slice(23)})()`);fs.writeFileSync(`${R}/out/cover/c${String(i+1).padStart(2,'0')}.jpg`,Buffer.from(u,'base64'))}catch(e){console.log(i+1,ti,e.message.slice(0,200))}await p.close()}await b.close()})();

@@ -1,0 +1,66 @@
+!title: The nasal cavity
+!sub: Anatomy 3 · ENT 8
+!true: (1, 4)
+@draw hook
+Her nose bleeds. No shock. No fall. It just bleeds. >> c nos && c@"No shock" noo && p .3
+And almost always, the blood comes from the same small place. As big as a coin. >> c alw && c@"small place" pla && c@"coin" coi && p .3
+To find it, we go inside. >> c ins && p .2
+The nasal cavity. >> c title && p .2
+E.N.T., chapter eight. >> c chap && p 1.8
+@draw corr
+Part one. Two corridors. >> c part && p .9
+In the middle of your face, two corridors. Above, the skull. Below, the mouth. On each side, the eye. >> c two && c@"skull" sku && c@"mouth" mou && c@"eye" eye
+The front door is the piriform aperture. The back door is the choana. It opens into the pharynx. >> c fro && c@"piriform" pir && c@"back" bac && c@"choana" cho && p .5
+@draw septum
+Part two. Four walls. >> c part && p .9
+The wall in the middle is the septum. Three pieces. In front, the septal cartilage. Above, the perpendicular plate of the ethmoid. Behind, the vomer. >> c sep && c@"septal cartilage" car && c@"perpendicular" eth && c@"vomer" vom
+And the palatine bone? Not here. It is in the floor. >> c pal && c@"Not" not && c@"floor" flo && p .3
+The floor. Two thirds of maxilla, and one third of palatine. >> c fl2 && c@"maxilla" max && c@"palatine" pa2
+The roof. In the middle, the cribriform plate. The nerve of smell passes here. >> c roo && c@"cribriform" cri && c@"smell" sme && p .5
+@draw conch
+Part three. The side wall. >> c part && p .9
+Three shelves of bone hang here. The conchae. The superior and the middle belong to the ethmoid. The inferior is alone. It is its own bone. >> c thr && c@"conchae" con && c@"superior" sup && c@"middle" mid && c@"inferior" inf && c@"alone" alo
+Under each shelf, a passage. The meatus. >> c und && c@"meatus" mea && p .5
+@draw doors
+Now, the big exam question. Who opens where? >> c now && c@"Who" who && p .2
+The inferior meatus takes the tears. The nasolacrimal duct. That is why your nose runs when you cry. >> c inf && c@"nasolacrimal" nas && c@"cry" cry
+The middle meatus takes three. The frontal sinus, the anterior ethmoid cells, and the maxillary sinus. >> c mid && c@"frontal" fr && c@"anterior" an && c@"maxillary" mx
+The superior meatus takes the posterior ethmoid cells. And the sphenoid sinus opens just above, in the back. >> c sup && c@"posterior" pos && c@"sphenoid" sph && p .5
+@draw quiz1
+Stop, and think. The maxillary sinus opens into... the middle meatus, or the inferior meatus? >> c q && c@"the middle" a && c@"or the inferior" b && p 2.6
+The middle meatus. >> c ans && p .7
+@draw blood
+Part four. The blood. >> c part && p .9
+Two rivers feed the nose. The external carotid, with the sphenopalatine artery. The internal carotid, with the ethmoidal arteries. >> c two && c@"external" ext && c@"sphenopalatine" sph && c@"internal" int && c@"ethmoidal" eth
+They meet in one place. In front, on the septum. This is Little's area. >> c mee && c@"septum" sep && c@"Little's" lit
+So, for a nosebleed, sit. Bend the head forward. And pinch the soft part. >> c so && c@"forward" fwd && c@"pinch" pin && p .4
+And the nerves? The first nerve smells. The fifth nerve feels. >> c ner && c@"smells" sml && c@"feels" fel && p .5
+@draw sinus
+Part five. When a door is closed. >> c part && p .9
+You have a cold. The mucosa swells. The door of the sinus closes. No air. The mucus stays. >> c col && c@"swells" swe && c@"closes" clo && c@"stays" sta
+This is sinusitis. A vicious circle. >> c sin && c@"circle" cir && p .5
+@draw jobs
+And what is the nose for? It filters the air. It makes it wet. It makes it warm. It defends you. And it smells the coffee. >> c wha && c@"filters" fil && c@"wet" wet && c@"warm" war && c@"defends" def && c@"coffee" cof && p .5
+@draw exam
+True, or false? >> c part && p .9
+The vomer is a part of the septum. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The inferior concha belongs to the ethmoid. >> c q2 && p 2.4
+False. It is its own bone. >> c a2 && p .7
+The posterior ethmoid cells open into the middle meatus. >> c q3 && p 2.4
+False. The superior meatus. >> c a3 && p .7
+The nasolacrimal duct opens into the inferior meatus. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The palatine bone is in the septum. >> c q5 && p 2.4
+False. It is in the floor. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Septum. Cartilage, ethmoid, vomer. >> c k1
+Two. Superior and middle, ethmoid. Inferior, alone. >> c k2
+Three. Middle meatus. Frontal, anterior ethmoid, maxillary. >> c k3
+Four. Inferior meatus. The tears. >> c k4
+Five. Little's area. The nosebleed. >> c k5 && p .5
+@draw end
+Her nose has stopped. She takes a deep breath. >> c sto && c@"breath" bre
+Warm. Clean. Wet. >> c war && c@"Clean" cle && c@"Wet" wet && p .3
+And it smells like coffee. >> c cof && p 4.5

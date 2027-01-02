@@ -1,0 +1,68 @@
+!title: The physiology of stress
+!sub: Physiology 2 · Neurophysiology 9
+!true: (2, 4)
+@draw hook
+You walk home. Suddenly, a big dog runs to you. >> c wal && c@"dog" dog && p .2
+Your heart jumps. Your eyes open. You run, faster than ever. >> c hea && c@"eyes" eye && c@"run" run && p .2
+One hour later, you are safe. But your body is still not calm. Why? >> c hou && c@"still" sti && c@"Why" why && p .4
+Stress. >> c title && p .3
+Neurophysiology, chapter nine. >> c chap && p 1.8
+@draw words
+Part one. The words. >> c part && p .9
+The dog is the stressor. The cause. Stress is the answer of your body. >> c dog && c@"stressor" sor && c@"Stress" str
+It can be good. It wakes you up before an exam. Eustress. Or bad. Distress. >> c goo && c@"Eustress" eus && c@"Distress" dis && p .5
+@draw ways
+Part two. Two ways. >> c part && p .9
+The fast way takes seconds. The sympathetic nerves wake up the adrenal medulla. >> c fas && c@"sympathetic" sym && c@"medulla" med
+It sends adrenaline into the blood. Fight, or run! >> c adr && c@"Fight" fig && p .3
+The slow way takes minutes, and hours. The hypothalamus sends {CRH|C R H}. >> c slo && c@"hypothalamus" hyp && c@"C" crh
+The pituitary answers with {ACTH|A C T H}. >> c pit && c@"A" act
+And the adrenal cortex gives cortisol. >> c cor && c@"cortisol" crt && p .5
+@draw body
+In front of the dog, what goes up? The heart, the pressure, the sugar. >> c up && c@"heart" u1 && c@"pressure" u2 && c@"sugar" u3
+What goes down? The gut. Its blood flow falls. Now is not the time to eat. >> c dow && c@"gut" d1 && c@"flow" d2 && p .5
+@draw gland
+Part three. One gland, two factories. >> c part && p .9
+Open the adrenal gland. Outside, the cortex. It has three layers. >> c ope && c@"cortex" cor && c@"three" thr
+Glomerulosa, for the salt. Fasciculata, for cortisol. Reticularis, for the sex hormones. >> c glo && c@"Fasciculata" fas && c@"Reticularis" ret
+Inside, the medulla. It makes adrenaline. It is like a big ganglion, a nerve touches it directly. So it is very fast. >> c med && c@"adrenaline" adr && c@"nerve" ner && p .5
+@draw quiz1
+Stop, and think. Where is cortisol made? The cortex, or the medulla? >> c q && c@"The cortex" a && c@"or" b && p 2.6
+The cortex. Cortisol, cortex. The same beginning. >> c ans && p .7
+@draw cortisol
+Part four. What does cortisol do? >> c part && p .9
+It keeps fuel in the blood. Sugar goes up. It works against insulin. >> c fue && c@"Sugar" sug && c@"insulin" ins
+In the vessels, it helps adrenaline. Alone, it does not do much. It gives permission. >> c ves && c@"helps" hel && c@"permission" per
+And it calms the immune system. This is why doctors use it as a drug. >> c imm && c@"drug" dru && p .5
+@draw never
+Part five. If it never stops. >> c part && p .9
+Three steps. Alarm. Then resistance, the body adapts. Then exhaustion. The reserves are empty. Here, disease comes. >> c thr && c@"Alarm" ala && c@"resistance" res && c@"exhaustion" exh && c@"disease" dis && p .3
+The heart, high pressure. The sugar, diabetes. The defense, more infections. The mind, sadness, and a bad memory. >> c hea && c@"sugar" sug && c@"defense" def && c@"mind" min && p .5
+@draw brakes
+Part six. The brakes. >> c part && p .9
+Two brakes stop the slow way. One. Cortisol itself. It says stop to the hypothalamus, and to the pituitary. >> c two && c@"Cortisol" cor && c@"hypothalamus" hyp && c@"pituitary" pit
+Two. The hippocampus. It feels the cortisol, and it says stop too. >> c hip && c@"stop" sto && p .3
+If the hippocampus is sick, the stress lasts too long. >> c sic && c@"long" lon && p .5
+@draw exam
+True, or false? >> c part && p .9
+In acute stress, more blood goes to the gut. >> c q1 && p 2.4
+False. Less. The professor asked it. >> c a1 && p .7
+In acute stress, the sympathetic system is stronger. >> c q2 && p 2.4
+True. Fight, or run. >> c a2 && p .7
+The order is {ACTH|A C T H}, {CRH|C R H}, cortisol. >> c q3 && p 2.4
+False. {CRH|C R H} comes first. >> c a3 && p .7
+Disease comes in the exhaustion step. >> c q4 && p 2.4
+True. The reserves are empty. >> c a4 && p .7
+The adrenal medulla makes cortisol. >> c q5 && p 2.4
+False. It makes adrenaline. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Fast. Nerves, medulla, adrenaline. >> c k1
+Two. Slow. {CRH|C R H}, {ACTH|A C T H}, cortisol. >> c k2
+Three. Heart and sugar go up. The gut goes down. >> c k3
+Four. Alarm, resistance, exhaustion. >> c k4
+Five. Two brakes. Cortisol, and the hippocampus. >> c k5 && p .5
+@draw end
+So, why is your body still not calm, one hour later? Adrenaline is gone. But cortisol is still there. >> c so && c@"Adrenaline" adr && c@"cortisol" cor
+Breathe. The brakes are working. >> c bre && c@"brakes" bra && p .3
+And the dog? It only wanted to play. >> c dog && c@"play" pla && p 4.5

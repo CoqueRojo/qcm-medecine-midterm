@@ -1,0 +1,55 @@
+/* shared by the Physiology 2 videos (renal, bioenergetics): more pictures. needs renal.js */
+const PTH={};const along=(d,u)=>{let p=PTH[d];if(!p){p=PTH[d]=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);p.L=p.getTotalLength()}const q=p.getPointAtLength(clamp(u)*p.L);return[q.x,q.y]};
+const GIRL={hair:'#6b3f1d',long:1,sk:'#f6cdb0',cl:'#e07a9a'};
+const bottle=(x,y,s,c='#7cc4ee',v=1)=>at(x,y,s,()=>{const d='M-14 -46H14V-28C30 -20 30 -12 30 0V46H-30V0C-30 -12 -30 -20 -14 -28Z';pa(d,'rgba(255,255,255,.9)');g.save();g.clip(p2(d));g.fillStyle=c;g.fillRect(-32,46-78*v,64,90);g.restore();pa(d,0,'#2f6f96',5);rr(-17,-60,34,16,5,'#2f8fd8','#1f5f94',4)});
+const bg=(t,c,n)=>deep(t,lt(c,.88),lt(c,.62),lt(c,.15),n);
+const bgs=c=>soft2(960,800,lt(c,.88),lt(c,.62));
+const moon=(x,y,s)=>at(x,y,s,()=>{glow(0,0,170,'#fff3c4',.5);ci(0,0,70,'#fff3c4');ci(28,-16,58,'#22315f')});
+const stars=(t,n=40)=>{const q=rng(5);for(let i=0;i<n;i++){const x=q()*W,y=q()*640;ci(x,y,2+q()*3,`rgba(255,255,255,${.4+.4*Math.sin(t*2+i)})`)}};
+const spine=(x,y,s,hi=-1)=>at(x,y,s,()=>{for(let i=0;i<9;i++){const on=i===hi;if(on)glow(0,i*86,130,'#ffdf4a',.9);rr(-96,i*86-16,192,22,11,on?'#ffc857':'#e6cf9f','#9b7c47',5);rr(-46,i*86-34,92,68,18,on?'#ffe08a':'#f6e8cd','#9b7c47',6)}});
+const bath=(x,y,s,v,c='#ffd23f',t=0)=>at(x,y,s,()=>{const d='M-330 -110L330 -110C330 60 280 140 200 140L-200 140C-280 140 -330 60 -330 -110Z';for(const q of[-1,1])li([[q*190,140],[q*210,180]],'#8a96aa',26);pa(d,'#fff');g.save();g.clip(p2(d));g.beginPath();g.moveTo(-340,200);for(let i=-340;i<=340;i+=20)g.lineTo(i,150-v*220+6*Math.sin(i*.03+t*3));g.lineTo(340,200);fs(c);g.restore();pa(d,0,'#5d7391',11);rr(-356,-130,712,34,17,'#fff','#5d7391',9)});
+/* water door */
+const aqp=(x,y,s,k=1,c='#2f8fd8')=>at(x,y,s,()=>{for(const d of[-1,1]){g.beginPath();g.roundRect(-46,d>0?mix(2,15,k):-mix(2,15,k)-30,92,30,15);fs(lg(-46,0,46,0,lt(c,.4),c),dk(c,.5),6)}});
+/* a big cell standing between the urine (left) and the blood (right) */
+function cellV(t,o={}){const x0=o.x0||620,x1=o.x1||1300;g.fillStyle=lg(0,0,x0,0,'#ffe07a','#fff3bf');g.fillRect(0,0,x0+40,H);g.fillStyle=lg(x1,0,W,0,'#c93a43','#8f1c28');g.fillRect(x1-40,0,W-x1+60,H);const q=rng(4);for(let i=0;i<9;i++)rbc(x1+90+q()*(W-x1-150),((q()*1300+t*60*(.7+q()*.5))%1300)-110,42,q()*3+t*.3,.62);rr(x0,-60,x1-x0,1200,60,lg(x0,0,x1,0,'#ffe2cf','#f2a98a'),'#a8603f',12);if(o.n!==0)nuc(o.nx||(x0+x1)/2,o.ny||820,120,84,'#cf7f56',0,2);tx(o.l||'urine',56,1020-120,52,'#a67c00','left',800);tx(o.r||'blood',W-50,1020-120,52,'#ffd9d9','right',800)}
+/* kitchen tap that runs. f = flow 0..1 */
+const faucet=(x,y,s,f,t,c='#5fb8ee')=>at(x,y,s,()=>{if(f>0){const w=6+34*f;rr(60-w/2,40,w,300,w/2,c);for(let i=0;i<4;i++)rr(60-w/2+w*.25,40+((t*300+i*75)%300)-10,w*.2,30,4,'rgba(255,255,255,.7)')}pa('M-150 -30L10 -30C70 -30 92 0 92 44L28 44C28 30 22 26 6 26L-150 26Z',lg(0,-30,0,44,'#f2f6fa','#9fb0c6'),'#4a5b75',8);rr(-176,-60,34,116,10,'#c5cede','#4a5b75',7);rr(-60,-76,30,48,8,'#c5cede','#4a5b75',7);rr(-100,-100,110,30,15,'#e8503f','#7d1420',7)});
+/* wall of the filter, seen from the side: windows, membrane, feet. k1 k2 k3 = each layer appears */
+function wall3(t,k1,k2,k3,o={}){g.fillStyle=lg(0,0,0,330,'#c93a43','#e0626a');g.fillRect(0,0,W,350);g.fillStyle=lg(0,560,0,H,'#fff3bf','#ffdf7a');g.fillRect(0,340,W,H-340);for(let i=0;i<8;i++)rbc(((i*290+t*120)%2300)-150,110+(i*67)%130,54,i+t*.4,.62);
+ A(k1,()=>{for(let i=0;i<10;i++){const x=i*200-20;rr(x+24,mix(260,330,k1),152,56,28,lg(0,330,0,386,'#ffc2ad','#ea8f7a'),'#9b4a34',7);if(i%3===1)nuc(x+100,358,30,15,'#b0543f',0,i)}});
+ A(k2,()=>{rr(-40,412,W*k2+80,52,10,lg(0,412,0,464,'#cbb4f0','#9a7ad9'),'#5b3d9c',7);if(o.neg)A(o.neg,()=>{for(let i=0;i<16;i++)tx('−',60+i*122,456,64,'#fff','center',800)})});
+ A(k3,()=>{for(let i=0;i<10;i++){const x=i*200+80;rr(x-68,mix(560,492,k3),136,74,34,lg(0,492,0,566,'#8fe0d2','#3fae9f'),'#1c6d62',7);li([[x,566],[x+(i%2?-60:60),680]],'#1c6d62',44);li([[x,566],[x+(i%2?-60:60),680]],'#4fbcad',30)}for(const X of[330,960,1590]){el(X,730,200,74,lg(0,660,0,800,'#8fe0d2','#3fae9f'),'#1c6d62',8);face(X,718,34,t+X,{mouth:'smile'})}})}
+/* water that goes through the wall */
+const through=(t,n=12,k=1)=>{for(let i=0;i<n;i++){const u=(t*.42+i*.37)%1,x=((i*3)%10)*200+4-18;A(k*Math.min(1,(1-u)*5),()=>dropW(x+180-180,200+u*560,3))}};
+/* star cell that sits between the vessels */
+const mesa=(x,y,r,t,sq=0)=>at(x,y,1,()=>{const p=soul(r*(1-.14*sq*(.5+.5*Math.sin(t*5))),t,3,.03,[0,1.05,2.1,3.14,4.2,5.2].map(a=>[a,r*.62,.22]),70);skinOf(p,r,'#b48be0');face(0,-r*.1,r*.3,t,{mouth:'smile'})});
+const plate=(x,y,s)=>at(x,y,s,()=>{el(0,14,210,60,'rgba(20,30,60,.18)');el(0,0,210,66,'#fff','#8a96aa',8);el(0,-4,140,38,'#eef3f8','#b8c4d4',5)});
+const bell=(x,y,s,t,k)=>at(x,y,s,()=>{if(k)glow(0,0,120,'#ffdf4a',.8*k);ci(0,52,14,'#8a5a10');pa('M-56 40C-40 20 -44 -60 0 -62C44 -60 40 20 56 40Z',lg(0,-60,0,40,'#ffe08a','#e0a91c'),'#8a5a10',7)},k?.35*Math.sin(t*22)*k:0);
+const sun=(x,y,s,t)=>at(x,y,s,()=>{glow(0,0,240,'#ffb52e',.7);for(let i=0;i<10;i++){const a=i*TAU/10+t*.2;li([[Math.cos(a)*92,Math.sin(a)*92],[Math.cos(a)*124,Math.sin(a)*124]],'#ffb52e',14)}ci(0,0,74,'#ffc857','#d98a12',7)});
+/* runner seen from the side */
+const runr=(x,y,s,t,o={})=>{const a=t*(o.v||9),S=Math.sin(a),Q=Math.cos(a);stand(x,y-14*Math.abs(Q),s,t,{ln:30,fl:[-96*S,-12-70*Math.max(0,-Q)],fr:[96*S,-12-70*Math.max(0,Q)],hl:[80*S+20,-300],hr:[-80*S+20,-300],h:{prof:1,open:o.open??.5},hair:'#3a2a1c',cl:'#2f8fd8',pt:'#22315f',...o})};
+/* albumin and other proteins: a soft ball */
+const prot=(x,y,r,t,o={})=>at(x,y,1,()=>{if(o.hot)glow(0,0,r*2,'#ffdf4a',.7*o.hot);skinOf(soul(r,t,o.seed||4,.08),r,o.c||'#7fd0a5');if(o.neg)A(o.neg,()=>{for(let i=0;i<8;i++){const a=i*TAU/8+.2;tx('−',Math.cos(a)*r*.82,Math.sin(a)*r*.82+r*.13,r*.42,'#6b1f8a','center',800)}});if(o.face!==0)face(0,-r*.1,r*.27,t,o);if(o.n)tx(o.n,0,r*.66,r*.3,C.ink,'center',800)});
+const scissors=(x,y,s,k,c='#c9364a',r=0)=>at(x,y,s,()=>{for(const d of[-1,1]){g.save();g.rotate(d*mix(.05,.42,k));pa(`M0 0L190 ${-d*4}L186 ${d*14}L0 ${d*16}Z`,'#dfe7f0','#4a5b75',6);li([[0,0],[-90,-d*20]],c,20);ci(-128,-d*28,44,0,dk(c,.45),26);ci(-128,-d*28,44,0,c,15);g.restore()}ci(0,2,10,'#4a5b75')},r);
+/* chain of n beads, starts at x */
+const chain=(x,y,n,r,t,c='#e0902a')=>{for(let i=0;i<n;i++)ci(x+i*r*1.75,y+r*.4*Math.sin(t*2+i*.7),r,rg(x+i*r*1.75-r*.3,y-r*.4,1,r*1.3,lt(c,.6),c),dk(c,.45),4)};
+const bolt=(x,y,s,k=1)=>A(k,()=>at(x,y,s,()=>{glow(0,0,130,'#ffdf4a',.6);pa('M20 -90L-50 14L-6 14L-24 90L52 -24L6 -24Z','#ffd23f','#8a5a10',8)}));
+const shield=(x,y,s,c)=>at(x,y,s,()=>{shadow(()=>pa('M0 -110C50 -80 90 -74 120 -74C124 30 80 90 0 130C-80 90 -124 30 -120 -74C-90 -74 -50 -80 0 -110Z',lg(0,-110,0,130,lt(c,.55),c),dk(c,.4),10),20,8)});
+/* filter with the tubule that comes back to touch it. a = entry closed, m gr me = light on the three cells, salt = salt in the tube */
+const DT='M-520 470C-470 250 -420 92 -292 92S-196 260 -196 470';
+function jgaF(x,y,s,t,o={}){at(x,y,s,()=>{glom(0,0,1,t,{tap:0,a:o.a||0,f:o.f??.8,pr:o.pr||0});if(o.a)A(o.a,()=>{for(const d of[-1,1])pa(`M-400 ${d*40-6}C-360 ${d*mix(40,10,o.a)-6} -320 ${d*mix(40,10,o.a)-6} -280 ${d*40-6}Z`,'#c9364a','#6e1420',6)});tube(DT,'#d98a2b',64);if(o.salt)for(let i=0;i<Math.round(9*o.salt);i++){const p=along(DT,(t*.28+i/9)%1);tok(p[0],p[1],22,'NaCl',NA)}
+ if(o.m)glow(-292,84,120,'#fff27a',o.m);for(let i=0;i<5;i++){const a=-2.35+i*.4;at(-292+Math.cos(a)*62,132+Math.sin(a)*66,1,()=>{ci(0,0,19,'#4fbcad','#1c6d62',5);ci(0,0,7,'#1c6d62')})}
+ if(o.gr)glow(-262,40,120,'#ffdf4a',o.gr);for(let i=0;i<4;i++)at(-330+i*42,38,1,()=>{ci(0,0,22,'#9a6be0','#4c2f94',5);for(let j=0;j<3;j++)ci(-7+j*7,(j%2)*8-3,4,'#ffe08a')});
+ if(o.me)glow(-150,40,110,'#fff27a',o.me);mesa(-148,36,25,t)})}
+const S9=c=>soft2(900,600,lt(c,.88),lt(c,.62));
+/* glass jar with any colour. v = how full */
+const jarC=(x,y,s,v,c)=>at(x,y,s,()=>{g.save();g.beginPath();g.roundRect(-130,-200,260,400,40);g.fillStyle='rgba(255,255,255,.75)';g.fill();g.clip();g.fillStyle=c;g.fillRect(-140,200-400*v,280,420);g.restore();rr(-130,-200,260,400,40,0,'#5d7391',11);rr(-156,-232,312,48,20,'#fff','#5d7391',9);for(let i=1;i<5;i++)li([[70,200-i*70],[118,200-i*70]],'#5d7391',7)});
+/* desert rat, looks to the right */
+const ratO=(x,y,s,t,o={})=>at(x,y,s,()=>{const h=o.hop?-60*Math.abs(Math.sin(t*4)):0;el(0,120,200,20,'rgba(80,50,10,.2)');g.save();g.translate(0,h);pa(new Path2D(`M-130 60C-260 90 -330 ${20+20*Math.sin(t*2)} -390 -60`),0,'#8a5a2c',22);pa(new Path2D(`M-130 60C-260 90 -330 ${20+20*Math.sin(t*2)} -390 -60`),0,'#d9a566',12);ci(-392,-66,26,'#6b3f1d');el(-60,112,70,20,'#d9a566','#6b3f1d',7);el(70,114,44,16,'#d9a566','#6b3f1d',6);pa('M-150 40C-160 -60 -60 -110 40 -90C120 -76 130 60 80 96C20 120 -140 120 -150 40Z',lg(0,-100,0,110,'#ecc28a','#c98a4a'),'#6b3f1d',8);pa('M-40 104C-20 40 60 30 96 60C90 96 30 112 -40 104Z','#fff1d8');for(const d of[0,1])el(60+d*62,-152,30,42,'#ecc28a','#6b3f1d',7,.2*d),el(60+d*62,-150,16,26,'#f2a6a0');el(112,-74,76,62,lg(0,-130,0,-20,'#ecc28a','#d9a566'),'#6b3f1d',8);ci(186,-66,11,'#7d3f3f');ci(128,-90,17,C.ink);ci(133,-96,6,'#fff');for(const d of[-1,0,1])li([[172,-50],[232,-44+d*18]],'#6b3f1d',3);g.beginPath();g.arc(150,-52,18,.3,2);fs(0,'#6b3f1d',5);g.restore()});
+const desert=(t)=>{soft('#ffe9b8','#ffc987');sun(1640,190,1.15,t);pa('M-50 760C300 600 700 700 1000 660S1700 560 1980 680L1980 1100L-50 1100Z','#f0c27a');pa('M-50 850C400 760 900 860 1300 800S1800 780 1980 820L1980 1100L-50 1100Z','#e0a85a');at(1500,740,1,()=>{for(const p of['M0 60L0 -170','M0 -40C-70 -40 -70 -60 -70 -120','M0 -10C70 -10 70 -40 70 -90'])tube(p,'#5a9a5a',44)})};
+/* the sodium pump, a strong guard */
+const pumpO=(x,y,s,t,o={})=>at(x,y,s,()=>{const r=.12*Math.sin(t*5);if(o.hot)glow(0,0,190,'#ffdf4a',.7*o.hot);g.save();g.rotate(r);rr(-84,-96,168,192,56,lg(-84,0,84,0,'#b89af0','#7a55d6'),'#3d2480',9);g.restore();eyes(0,-22,36,t,{mood:1});mouth(0,34,40,'flat',t)});
+/* loop of Henle, D I A = numbers down arm, tissue, up arm (4 levels) */
+function loopF(t,o={}){const cb=v=>col('#fff2c4','#e0713a',clamp((v-300)/900));const D=o.D||[300,300,300,300],I=o.I||D,A2=o.A||D;for(let i=0;i<4;i++){g.fillStyle=cb(I[i]);g.fillRect(0,130+i*190,W,200)}g.fillStyle=cb(I[0]);g.fillRect(0,0,W,140);g.fillStyle=cb(I[3]);g.fillRect(0,880,W,300);const p='M640 -60L640 720C640 960 1280 960 1280 720L1280 -60';tube(p,'#5a94e0',170);g.save();g.setLineDash([26,60]);g.lineDashOffset=-t*120;pa(p,0,'rgba(255,255,255,.35)',150);g.restore();if(o.num!==0){const z=64;for(let i=0;i<4;i++){const y=225+i*165;tx(String(D[i]),640,y+22,z,'#fff','center',800);tx(String(I[i]),960,y+22,z+8,C.ink,'center',800);tx(String(A2[i]),1280,y+22,z,'#fff','center',800)}}}
+const leaveW=(t,n,x,dx,y0,y1,k=1)=>{for(let i=0;i<n;i++){const u=(t*.55+i/n)%1;A(k*Math.min(1,(1-u)*4),()=>dropW(x+dx*u,mix(y0,y1,(i*.618)%1),3.2))}};
+const leaveS=(t,n,x,dx,y0,y1,k=1,r=36)=>{for(let i=0;i<n;i++){const u=(t*.55+i/n)%1;A(k*Math.min(1,(1-u)*4),()=>tok(x+dx*u,mix(y0,y1,(i*.618)%1),r,'NaCl',NA))}};

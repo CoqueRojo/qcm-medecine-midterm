@@ -1,0 +1,72 @@
+!title: The physiology of taste and smell
+!sub: Physiology 2 · Neurophysiology 8
+!true: (1, 4)
+@draw hook
+You have a cold. You eat your favorite soup. And it tastes of nothing. >> c col && c@"soup" sou && c@"nothing" not && p .2
+But look. Your tongue is perfect. >> c but && c@"perfect" per && p .3
+So, who took the taste away? >> c who && p .4
+Taste, and smell. >> c title && p .3
+Neurophysiology, chapter eight. >> c chap && p 1.8
+@draw five
+Part one. Five tastes. >> c part && p .9
+Each taste is a message. Sweet. This is energy. Eat! >> c eac && c@"Sweet" swe
+Umami, the taste of meat. Proteins. Eat! >> c uma
+Salty. This is sodium. >> c sal
+Sour. This is acid. Careful. >> c sou
+Bitter. Maybe a poison. Spit it out! >> c bit && c@"Spit" spi && p .5
+@draw cells
+Part two. Two kinds of doors. >> c part && p .9
+Salty and sour are only ions. They enter by a channel, directly. >> c sal && c@"channel" cha && c@"directly" dir
+Sweet, umami, and bitter are bigger. They stay outside, and they ring a bell. A {G protein|G protein}. >> c swe && c@"bigger" big && c@"bell" bel && c@"protein" gpr
+Inside, they use {IP3|I P three}, and a door called {TRPM5|trip M five}. >> c ins && c@"I" ip3 && c@"trip" trp && p .2
+But the end is the same for all five. Calcium goes up, and the cell speaks to the nerve. >> c end && c@"Calcium" cal && c@"nerve" ner && p .5
+@draw where
+Part three. Where? >> c part && p .9
+The food must melt in the saliva. Then it enters a small bud, by the top. The bottom speaks to the nerve. >> c mel && c@"bud" bud && c@"bottom" bot && p .2
+There are buds on the tongue. But also on the soft palate, the epiglottis, and the throat. >> c the && c@"palate" pal && c@"epiglottis" epi && c@"throat" thr
+Three nerves carry the taste. Seven, for the front of the tongue. Nine, for the back. And ten, for the throat. >> c ner && c@"Seven" n7 && c@"Nine" n9 && c@"ten" n10 && p .5
+@draw badtaste
+The names. Ageusia, no taste. Hypogeusia, less. Hypergeusia, too much. Parageusia, a wrong taste. >> c nam && c@"no" n1 && c@"less" n2 && c@"too" n3 && c@"wrong" n4
+A cold, an infection, or a nerve, like in Bell palsy. And in Addison disease, you want salt, all the time. >> c why && c@"Bell" bel && c@"Addison" add && p .5
+@draw quiz1
+Stop, and think. Which taste uses a {G protein|G protein}? Salty, or bitter? >> c q && c@"Salty" a && c@"or" b && p 2.6
+Bitter. With sweet, and umami. Salty enters by a channel. >> c ans && p .7
+@draw nose
+Part four. The nose. >> c part && p .9
+A smell comes in with the air. High in the nose, it melts in the mucus. >> c sme && c@"High" hig && c@"mucus" muc
+It touches the hairs of a real neuron. >> c hai && c@"neuron" neu
+The axon goes up, through the small holes of the cribriform plate, to the olfactory bulb. >> c axo && c@"holes" hol && c@"bulb" bul
+There, it meets the mitral cells. And then, the olfactory cortex. Without the thalamus first. This is special. >> c mit && c@"cortex" cor && c@"Without" wit && p .3
+And this neuron can be born again, from the basal cells. >> c bor && c@"basal" bas && p .5
+@draw inside
+Look inside the hair. The smell binds its receptor. This makes {cyclic AMP|cyclic A M P}. >> c loo && c@"receptor" rec && c@"cyclic" amp
+A door opens. Sodium and calcium come in. Then chloride goes out. >> c doo && c@"Sodium" na && c@"calcium" ca && c@"chloride" cl
+And potassium? Nothing. It is not in this story. The exam asked it. >> c pot && c@"not" npo && p .5
+@draw badsmell
+Part five. When the smell is lost. >> c part && p .9
+Anosmia, no smell. Hyposmia, less. Parosmia, a rose smells bad. Phantosmia, you smell something, but there is nothing. >> c ano && c@"Hyposmia" hyo && c@"rose" ros && c@"Phantosmia" pha && p .3
+A virus, or polyps. Or a hit on the head. It cuts the small fibres, at the cribriform plate. >> c vir && c@"hit" hit && c@"cuts" cut && p .3
+And sometimes, it is the first sign of Parkinson, or Alzheimer. >> c par && c@"Alzheimer" alz && p .5
+@draw exam
+True, or false? >> c part && p .9
+Nerves seven, nine, and ten carry the taste. >> c q1 && p 2.4
+True. Three nerves. >> c a1 && p .7
+Sour uses a {G protein|G protein}. >> c q2 && p 2.4
+False. A channel, for the acid. >> c a2 && p .7
+Potassium enters the smelling neuron. >> c q3 && p 2.4
+False. Sodium, calcium, and chloride. No potassium. >> c a3 && p .7
+For every taste, calcium goes up in the cell. >> c q4 && p 2.4
+True. This is the common end. >> c a4 && p .7
+Smell goes first to the thalamus. >> c q5 && p 2.4
+False. The bulb, then the cortex. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Salty and sour, a channel. Sweet, umami, bitter, a {G protein|G protein}. >> c k1
+Two. Taste. Seven, nine, ten. >> c k2
+Three. Smell. Cribriform plate, bulb, cortex. >> c k3
+Four. Smell uses {cyclic AMP|cyclic A M P}. No potassium. >> c k4
+Five. An old man loses the smell. Think of Parkinson, and Alzheimer. >> c k5 && p .5
+@draw end
+So, who took the taste of your soup? Your nose. It is closed. >> c so && c@"nose" nos && c@"closed" clo
+Because the flavor of a soup is mostly a smell. >> c bec && c@"smell" sme && p .2
+Wait a few days. The soup will come back. >> c wai && c@"back" bac && p 4.5

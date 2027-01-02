@@ -1,0 +1,65 @@
+!title: Water and salts
+!sub: Clinical Biochemistry 13
+!true: (1, 3)
+@draw hook
+A man is lost at sea. He is so thirsty! >> c man && c@"thirsty" thi && p .2
+Water, everywhere. He drinks the sea. >> c wat && c@"drinks" dri && p .2
+And he becomes more dry! Why? >> c dry && c@"Why" why && p .3
+Water and electrolytes. >> c title && p .3
+Clinical biochemistry, chapter thirteen. >> c chap && p 1.6
+@draw water
+Part one. You are made of water. >> c part && p .9
+Sixty percent. Forty-two liters, in a man of seventy kilos. >> c six && c@"liters" lit
+A baby has more. Seventy-five percent. A woman has less. An old person has less. >> c bab && c@"woman" wom && c@"old" old
+Muscle is full of water. Fat is almost dry. >> c mus && c@"Fat" fat
+And if the weight changes fast, think of water! >> c wei && p .5
+@draw rooms
+Part two. Two rooms. >> c part && p .9
+Inside the cell, potassium is the king. Outside, sodium. >> c ins && c@"potassium" pot && c@"Outside" out && c@"sodium" sod
+And a pump, in the wall. It pushes sodium out, and it uses energy. >> c pum && c@"pushes" pus && c@"energy" ene && p .5
+@draw osmo
+Part three. Water follows the salt. >> c part && p .9
+The wall lets the water pass. It is semi-permeable. >> c wal && c@"semi" sem
+Water goes to the side with more particles. Always! This is osmosis. >> c goe && c@"more" mor && c@"osmosis" osm
+Small particles, osmotic pressure. Proteins in the vessels, oncotic pressure. >> c sma && c@"Proteins" pro && p .5
+@draw calc
+How many particles? You can count them. >> c how
+Sodium plus potassium, times two. Plus urea. Plus glucose. >> c sod && c@"potassium" pot && c@"two" two && c@"urea" ure && c@"glucose" glu
+About three hundred. And sodium is the big part. So, sodium is the mirror. >> c abo && c@"big" big && c@"mirror" mir && p .5
+@draw sodium
+Part four. Sodium. >> c part && p .9
+One hundred and thirty-five, to one hundred and forty-five. >> c one
+Too low? You lost salt. Or you have too much water. >> c low && c@"lost" los && c@"much" mch
+Too high? You lost water. Fever, diarrhea, or not drinking. Or you ate too much salt. >> c hig && c@"Fever" fev && c@"diarrhea" dia && c@"drinking" drk && c@"ate" ate && p .5
+@draw quiz1
+Stop, and think. He drinks the salty sea. Where does the water go? Into the cells, or out of the cells? >> c q && c@"Into" a && c@"out" b && p 2.6
+Out! It follows the salt. >> c ans && p .7
+@draw potas
+Part five. Potassium. >> c part && p .9
+Three point five, to five point five. It makes the heart and the muscles ready. >> c thr && c@"heart" hea && c@"muscles" mus
+Over six point five, the heart can stop. >> c six && c@"stop" sto
+But first, look at the tube. A broken red cell, or a long wait, makes it falsely high. >> c but && c@"broken" bro && c@"wait" wai && c@"falsely" fls && p .5
+@draw boss
+And who controls all this? The kidney. With two hormones. {ADH|A D H}, for water. Aldosterone, for salt. >> c who && c@"kidney" kid && c@"A" adh && c@"Aldosterone" ald && p .5
+@draw exam
+True, or false? >> c part && p .9
+A baby has more water than an old person. >> c q1 && p 2.4
+True. Asked four times. >> c a1 && p .9
+Sodium is the king inside the cell. >> c q2 && p 2.4
+False. Potassium. >> c a2 && p .7
+Water goes to the side with fewer particles. >> c q3 && p 2.4
+False. To the side with more. >> c a3 && p .7
+Glucose is a part of osmolarity. >> c q4 && p 2.4
+True. >> c a4 && p .9
+A hemolyzed tube gives a low potassium. >> c q5 && p 2.4
+False. A high one. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Sixty percent. More in a baby. >> c k1
+Two. Potassium inside, sodium outside. >> c k2
+Three. Water follows the particles. >> c k3
+Four. Two times sodium and potassium, plus urea, plus glucose. >> c k4
+Five. Potassium over six point five, danger. >> c k5 && p .5
+@draw end
+The sea is too salty. It pulled the water out of his cells. >> c sea && c@"pulled" pul
+A bottle of fresh water. Now, he is saved! >> c bot && c@"saved" sav && p 4.5

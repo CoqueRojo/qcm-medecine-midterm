@@ -1,0 +1,72 @@
+!title: Pituitary, the whole chapter
+!sub: Semiology 1 · Endocrine 1
+!true: (3, 4)
+@draw hook
+He is forty. His ring does not fit any more. >> c rin && c@"not" not && p .2
+And his shoes are too small. >> c sho && c@"small" sma && p .2
+But adults don't grow! Who decides for him? >> c adu && c@"Who" who && p .3
+The pituitary. >> c title && p .3
+Endocrine semiology, chapter one. >> c chap && p 1.6
+@draw boss
+Part one. The small boss. >> c part && p .9
+Here, under the brain, in a small cup of bone. >> c her && c@"cup" cup
+The boss sends orders. To the thyroid. To the adrenal. To the ovary, and the testis. >> c ord && c@"thyroid" thy && c@"adrenal" adr && c@"ovary" ova
+Growth hormone, for the whole body. And prolactin, for the milk. >> c gro && c@"prolactin" pro && p .3
+A tumor here does three things. It makes too much. It presses. Or the boss stops. >> c tum && c@"makes" mak && c@"presses" pre && c@"stops" sto && p .5
+@draw milk
+Part two. Too much prolactin. >> c part && p .9
+In a woman, milk. And no periods. >> c mil && c@"no" per
+In a man, the first sign is a low desire. Then, the breasts grow. >> c man && c@"breasts" bre
+And no children, for both. >> c inf && p .3
+But before you say tumor, think. Is she pregnant? Is it a drug? Is the thyroid slow? >> c but && c@"pregnant" pre && c@"drug" dru && c@"thyroid" thy && p .5
+@draw acro
+Part three. Too much growth hormone. >> c part && p .9
+The face changes, slowly. The nose, the lips, and the jaw grow. >> c fac && c@"nose" nos && c@"jaw" jaw
+The hands are large and thick. The skin is oily, and it sweats. >> c han && c@"sweats" swe
+In a child, he becomes a giant. In an adult, acromegaly. >> c chi && c@"acromegaly" acr
+Inside, everything grows too. The tongue, and the heart. And he snores. >> c ins && c@"heart" hea && c@"snores" sno && p .5
+@draw test
+How do you prove it? One growth hormone? No! It goes up and down, all day. >> c how && c@"No" no && c@"up" up
+Measure {IGF-1|I G F one}. It stays high. >> c igf && c@"high" hig
+Then, give sugar. Normally, growth hormone falls. Here, it does not fall. >> c sug && c@"falls" fal && c@"Here" her && p .5
+@draw quiz1
+Stop, and think. To prove acromegaly. The sugar test, or the insulin test? >> c q && c@"sugar" a && c@"insulin" b && p 2.6
+The sugar test. >> c ans && p .7
+@draw press
+Part four. It presses. >> c part && p .9
+The head hurts, behind the eyes. >> c hea
+It grows up, and touches the crossing of the eyes. He loses the two outer sides. >> c gro && c@"crossing" cro && c@"outer" out
+It grows to the side, and touches the nerves of the eye. He sees double. >> c sid && c@"double" dou && p .3
+And one day, a sudden, terrible headache, and he cannot see. The tumor bleeds. Emergency! >> c sud && c@"bleeds" ble && c@"Emergency" eme && p .5
+@draw stop
+Part five. The boss stops. >> c part && p .9
+Learn three words. He is pale. He has no hair in the armpit. And the areola loses its color. >> c lea && c@"pale" pal && c@"hair" hai && c@"areola" are && p .3
+The thyroid sleeps. He is cold, constipated, and the heart is slow. But no goiter! >> c thy && c@"cold" col && c@"slow" slo && c@"no" goi
+The adrenal sleeps. He is tired, with low sugar. But he is not brown! >> c adr && c@"brown" bro && p .5
+@draw who
+So, who is broken? The gland, or the boss? >> c who && c@"gland" gla && c@"boss" bos
+The gland is broken. The boss shouts. {TSH|T S H} is very high. >> c g1 && c@"shouts" shu && c@"high" hi1
+The boss is broken. The thyroid hormone is low, and {TSH|T S H} is low. Or normal! And this normal is not normal. >> c b1 && c@"low" lo1 && c@"Or" nor && c@"not" nno && p .3
+Then, do an {MRI|M R I} of the pituitary. Not a scanner. >> c mri && c@"Not" sca && p .5
+@draw exam
+True, or false? >> c part && p .9
+One high growth hormone proves acromegaly. >> c q1 && p 2.4
+False. {IGF-1|I G F one}, and the sugar test. >> c a1 && p .7
+A prolactin tumor can give breasts to a man. >> c q2 && p 2.4
+True. But the first sign is a low desire. >> c a2 && p .7
+Headache, and double vision. The tumor presses. >> c q3 && p 2.4
+True. >> c a3 && p .9
+The boss is broken. So there is a goiter. >> c q4 && p 2.4
+False. Never a goiter. >> c a4 && p .7
+Low thyroid hormone, with a normal {TSH|T S H}. The pituitary is sick. >> c q5 && p 2.4
+True. Do an {MRI|M R I}. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Prolactin. Milk, no periods. In a man, low desire. >> c k1
+Two. Acromegaly. {IGF-1|I G F one}, and the sugar test. >> c k2
+Three. It presses. Headache, and double vision. >> c k3
+Four. It stops. Pale, no hair, no color. >> c k4
+Five. No goiter, and {TSH|T S H} is not high. Do an {MRI|M R I}. >> c k5 && p .5
+@draw end
+The tumor is out, through the nose. The boss is calm. >> c out && c@"calm" cal
+His ring stays small. But now, he knows why. >> c rin && c@"why" why && p 4.5

@@ -1,0 +1,85 @@
+!title: Diabetes, the whole chapter
+!sub: Semiology 1 · Endocrine 6
+!true: (2, 4)
+@draw hook
+He drinks all day. He goes to the toilet all night. >> c dri && c@"toilet" toi && p .2
+He eats a lot. And he loses weight. >> c eat && c@"loses" los && p .2
+The sugar is everywhere. But not where he needs it. >> c sug && c@"not" not && p .3
+Diabetes. >> c title && p .3
+Endocrine semiology, chapter six. >> c chap && p 1.6
+@draw key
+Part one. The key, and the lock. >> c part && p .9
+Insulin is the key. It opens the door of the cell, and sugar enters. >> c ins && c@"opens" ope && c@"enters" ent
+Type one. There is no key. Antibodies killed the factory, in the pancreas. >> c t1 && c@"Antibodies" ant
+Type two. The key is here. But the lock is rusty. >> c t2 && c@"rusty" rus && p .5
+@draw water
+So sugar stays in the blood. Over one point eight grams, the kidney lets it go. >> c sta && c@"Over" ove && c@"lets" let
+Sugar pulls water. He urinates a lot. So he drinks a lot. >> c pul && c@"urinates" uri && c@"drinks" dri
+And the cells are hungry. They eat the fat. He gets thin. >> c hun && c@"fat" fat && c@"thin" thi && p .5
+@draw numb
+Part two. The numbers. One is enough. >> c part && c@"One" one && p .9
+Fasting, one point twenty six. But two times! >> c fas && c@"two" two
+Two hours after the sugar drink. Two grams. >> c ogt && c@"Two grams" og2
+{HbA1c|H B A one C}. Six point five percent. >> c hba && c@"Six" hb2
+At any time, two grams, with the symptoms. >> c any && c@"symptoms" sym && p .3
+The traps. One single fasting sugar is not enough. One point four, after the drink, is only prediabetes. And the finger test never makes the diagnosis. >> c tra && c@"not" tr1 && c@"prediabetes" tr2 && c@"finger" tr3 && p .5
+@draw types
+Part three. Type one, or type two? >> c part && p .9
+Type one. Young, thin, and sudden. >> c t1 && c@"thin" th && c@"sudden" su
+Autoimmune. With ketones. And the only treatment is insulin, for life. >> c aut && c@"ketones" ket && c@"insulin" ins
+Type two. Over forty, overweight. His father has it too. >> c t2 && c@"overweight" ovw && c@"father" fam
+And it is silent. Somebody finds it, by chance. >> c sil
+Be careful. {HbA1c|H B A one C} says diabetes. It never says which type. >> c car && c@"never" nev && p .5
+@draw quiz1
+Stop, and think. Twenty years old, thin, very sudden, and ketones. Type one, or type two? >> c q && c@"Type" a && c@"type two" b && p 2.6
+Type one. >> c ans && p .7
+@draw acute
+Part four. Two emergencies. They are the acute complications. >> c part && p .9
+First, ketoacidosis. No insulin. The body burns fat, and makes acid. >> c ket && c@"burns" bur && c@"acid" aci
+His breath smells like fruit. He breathes deep, and fast. >> c fru && c@"deep" dee
+And his belly hurts, like a surgical belly. >> c bel && p .3
+Second, low sugar. Under zero point seven. >> c hyp && c@"Under" und
+He shakes, he sweats, he is hungry. Then, he is confused. >> c sha && c@"sweats" swe && c@"confused" con
+Give sugar. Now! He is well again. >> c giv && c@"well" wel && p .5
+@draw pipes
+Part five. After years. >> c part && p .9
+Sugar is like sand in the pipes. >> c san
+The small pipes. The eye, the kidney, the nerves. >> c sma && c@"kidney" kid && c@"nerves" ner
+The big pipes. The heart, the brain, the legs. >> c big && c@"brain" bra && c@"legs" leg && p .3
+The eye. He sees well, until the day it bleeds. So look inside, every year. >> c eye && c@"bleeds" ble && c@"look" loo
+The kidney does not hurt. Search albumin, in the morning urine. >> c kdn && c@"albumin" alb && p .5
+@draw foot
+Part six. The foot. >> c part && p .9
+Two feet. Two diseases. >> c two && p .2
+The nerves are sick. The foot is hot, and dry. The skin is thick. The toes are like a claw. >> c ner && c@"hot" hot && c@"thick" thk && c@"claw" cla
+And the pulse is good. >> c pul
+The arteries are sick. The foot is cold, and pale. The hair is gone. The pulse is weak. >> c art && c@"cold" col && c@"hair" hai && c@"weak" wea && p .5
+@draw wire
+How do you test the nerves? A small wire, ten grams. A tuning fork. And the reflexes. >> c how && c@"wire" wir && c@"fork" frk && c@"reflexes" ref
+And the pressure at the ankle? It tests the arteries. Not the nerves. >> c ank && c@"Not" not && p .3
+A nail in the shoe, and he feels nothing. So look at his feet. Every time. >> c nai && c@"nothing" nth && c@"look" loo && p .5
+@draw heart
+The nerves of the heart are sick too. So a heart attack does not hurt. >> c hea && c@"not" not
+He is only short of breath. Or his stomach hurts. Do an {ECG|E C G}. >> c sho && c@"stomach" sto && c@"E" ecg && p .5
+@draw exam
+True, or false? >> c part && p .9
+One fasting sugar, at one point thirty. It is diabetes. >> c q1 && p 2.4
+False. You need two. >> c a1 && p .7
+Type one is autoimmune, and the only treatment is insulin. >> c q2 && p 2.4
+True. Young, thin, sudden. >> c a2 && p .7
+Neuropathy is an acute complication. >> c q3 && p 2.4
+False. Acute means ketoacidosis, and low sugar. >> c a3 && p .7
+Hot feet, dry skin, deformed toes. Neuropathy. >> c q4 && p 2.4
+True. Cold feet are the arteries. >> c a4 && p .7
+To confirm it, measure the ankle pressure. >> c q5 && p 2.4
+False. Wire, tuning fork, reflexes. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. One point twenty six, two times. Or two grams. Or six point five percent. >> c k1
+Two. Type one, young and thin. Type two, silent. >> c k2
+Three. Acute. Ketoacidosis, and low sugar. >> c k3
+Four. Hot foot, nerves. Cold foot, arteries. >> c k4
+Five. Eyes, kidneys, and feet. Every year. >> c k5 && p .5
+@draw end
+Now he has his key. The door opens. >> c now && c@"opens" ope
+And this night, he sleeps. All night. >> c nig && c@"sleeps" sle && p 4.5

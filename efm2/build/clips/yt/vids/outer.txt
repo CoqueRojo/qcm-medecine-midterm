@@ -1,0 +1,65 @@
+!title: The external ear
+!sub: Anatomy 3 · ENT 2
+!true: (2, 4)
+@draw hook
+The doctor wants to look inside your ear. And first, the doctor pulls it. >> c doc && c@"pulls" pul && p .2
+Up. Back. And out. >> c up && c@"Back" bac && c@"out" out && p .3
+Why? Because the road to your eardrum is not straight. >> c why && c@"straight" str && p .3
+The external ear. >> c title && p .2
+E.N.T., chapter two. >> c chap && p 1.8
+@draw three
+Part one. Three ears in one. >> c part && p .9
+The external ear collects the sound. It is open to the air. >> c ext && c@"collects" col
+The middle ear makes it stronger. It is a closed box of air. >> c mid && c@"stronger" sto
+The inner ear is full of fluid. It hears, and it keeps the balance. >> c inn && c@"fluid" flu && c@"balance" bal
+Almost everything lives in one bone. The temporal bone, in its petrous part. >> c bon && c@"petrous" pet && p .5
+@draw auri
+Part two. The auricle. >> c part && p .9
+It is a sheet of cartilage, under a tight skin. It has four hills. >> c she && c@"four" fou
+The rim is the helix. Inside it, the antihelix. In front of the hole, the tragus. And facing it, the antitragus. >> c hel && c@"antihelix" anh && c@"tragus" tra && c@"antitragus" ant
+In the middle, the bowl. The concha. It leads into the canal. >> c bow && c@"concha" con
+And the lobule? Only skin. No cartilage. That is why we pierce it. >> c lob && c@"No cartilage" noc && c@"pierce" pie && p .5
+@draw canal
+Part three. The canal. >> c part && p .9
+Twenty-five millimeters long. And shaped like an S. >> c len && c@"S" ess
+The outer third is cartilage. The skin is thick. It has hairs, and glands that make wax. >> c car && c@"hairs" hai && c@"wax" wax
+The inner two thirds are bone. The skin is thin. No hair. No wax. >> c bny && c@"thin" thi && c@"No hair" noh
+And somewhere, the canal is narrow. This is the isthmus. >> c nar && c@"isthmus" ist && p .3
+So, pull the ear up, back, and out. The cartilage moves. And the road is straight. >> c pul && c@"straight" str && p .5
+@draw quiz1
+Stop, and think. The wax glands are in... the outer third, or the inner two thirds? >> c q && c@"the outer" a && c@"or the inner" b && p 2.6
+The outer third. >> c ans && p .7
+@draw supply
+Part four. Pipes and wires. >> c part && p .9
+Two arteries. The superficial temporal, in front. The posterior auricular, behind. Both come from the external carotid. >> c two && c@"superficial" sut && c@"posterior" poa && c@"external carotid" eca
+Three nerves feel. The trigeminal, in front. The cervical plexus, behind, and for the lobule. And a small branch of the seven, for the concha. >> c thr && c@"trigeminal" tri && c@"cervical" cep && c@"seven" sev && p .4
+@draw hunt
+Now, a patient. Painful blisters in the concha. And half of the face does not move. >> c pat && c@"blisters" bli && c@"half" hal
+One nerve explains the two signs. The seven. A virus woke up in its ganglion. This is Ramsay Hunt syndrome. >> c one && c@"seven" sev && c@"virus" vir && c@"Ramsay" ram && p .5
+@draw jobs
+Part five. What is it for? >> c part && p .9
+It catches the sound. It tells you where it comes from. >> c cat && c@"where" whe
+The canal amplifies the voices, between two thousand and five thousand hertz. >> c amp && c@"thousand" hz
+And the wax traps the dust. >> c wax && c@"dust" dus && p .5
+@draw exam
+True, or false? >> c part && p .9
+The canal is cartilage in its outer two thirds. >> c q1 && p 2.4
+False. The outer one third. >> c a1 && p .7
+The canal is shaped like an S. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The lobule has cartilage. >> c q3 && p 2.4
+False. Only skin. >> c a3 && p .7
+The skin of the canal continues the skin of the auricle. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The arteries come from the internal carotid. >> c q5 && p 2.4
+False. The external carotid. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Helix, antihelix, tragus, antitragus. >> c k1
+Two. The lobule has no cartilage. >> c k2
+Three. One third cartilage, two thirds bone. >> c k3
+Four. Hair and wax, only outside. >> c k4
+Five. Up, back, and out. >> c k5 && p .5
+@draw end
+So when the doctor pulls your ear, do not worry. You did nothing wrong. >> c so && c@"nothing" not
+The doctor is only making the road straight. >> c str && p 4.5

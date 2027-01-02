@@ -1,0 +1,67 @@
+!title: Fat and its trucks
+!sub: Physiology 2 · Bioenergetics 3
+!true: (1, 4)
+@draw hook
+A camel. What is inside the hump? Water? >> c cam && c@"hump" hum && c@"Water" wat && p .4
+No. It is fat. The best reserve in the world. And you have one too. >> c fat && c@"best" bes && c@"you" you && p .4
+Fat, and its trucks. >> c title && p 2.2
+@draw tank
+Part one. The best tank. >> c part && p .9
+Sugar drinks water. It is like a wet sponge. Big, and heavy. >> c sug && c@"sponge" spo && c@"heavy" hea
+Fat hates water. It is dry, and small. And one gram gives nine kilocalories. Sugar gives only four. >> c hat && c@"small" sma && c@"nine" n9 && c@"four" n4 && p .4
+@draw body
+In a man, fat is about fifteen percent of the body. In a woman, twenty five. >> c man && c@"woman" wom
+At rest, fat gives most of your energy. Eighty to ninety percent. >> c res && c@"Eighty" per
+So it saves the glucose, for the neurons. And it saves the proteins, for the muscles. >> c sav && c@"neurons" neu && c@"muscles" mus
+And without fat, you lose four vitamins. {A, D, E, and K|A, D, E, and K}. >> c vit && p .5
+@draw trig
+Part two. Look inside. >> c part && p .9
+A triglyceride looks like a comb. The back is glycerol. The teeth are three fatty acids. >> c tri && c@"glycerol" gly && c@"three" fa3
+Each time you fix a tooth, a water comes out. So, three waters. >> c fix && c@"water" wat
+But fat is not the only lipid. There is also cholesterol. Phospholipids. And the vitamins you just saw. >> c oth && c@"cholesterol" cho && c@"Phospholipids" pho && c@"vitamins" vit && p .5
+@draw chains
+Look at the teeth. Saturated is straight. Unsaturated, cis, is bent. Unsaturated, trans, is straight too. >> c sat && c@"cis" cis && c@"trans" tra
+Straight ones pile up. They make a hard membrane. Bent ones leave space. The membrane stays soft. >> c pil && c@"hard" har && c@"Bent" ben && c@"soft" sof && p .4
+@draw quiz1
+Stop, and think. One unsaturated fat is straight, like a saturated one. Is it cis, or trans? >> c q && c@"cis" a && c@"trans" b && p 2.6
+Trans. And it is bad for you, too. >> c ans && p .7
+@draw truck
+Part three. The trucks. >> c part && p .9
+Fat does not mix with blood. So it needs a truck. A lipoprotein. >> c mix && c@"truck" tru && c@"lipoprotein" lip
+Outside, a shell that loves water. Inside, the fat travels, hidden. >> c out && c@"Inside" ins && p .4
+@draw sizes
+There are four trucks. Chylomicron, the giant. {VLDL|V L D L}. {LDL|L D L}. And {HDL|H D L}, the smallest. >> c fou && c@"Chylomicron" s1 && c@"V L D L" s2 && c@". L D L" s3 && c@"H D L" s4
+Here is the trap. The smallest is the densest. Because it has the most protein. >> c her && c@"densest" den && c@"protein" pro && p .5
+@draw roads
+Follow the roads. From the gut, chylomicrons bring the fat of your meal. >> c gut && c@"chylomicrons" chy
+From the liver, {VLDL|V L D L} brings fat to your fat cells. When it is empty, it becomes {LDL|L D L}. >> c liv && c@"fat cells" cel && c@"empty" emp && c@"becomes" bec
+{LDL|L D L} delivers cholesterol to the cells. And {HDL|H D L} is the garbage truck. It takes the extra cholesterol, back to the liver. >> c ldl && c@"delivers" del && c@"H D L" hdl && c@"back" bac && p .5
+@draw artery
+Part four. The good, and the bad. >> c part && p .9
+Too much {LDL|L D L}, and cholesterol falls on the road. The road is your artery. It gets narrow. >> c too && c@"falls" fal && c@"artery" art && c@"narrow" nar
+A lot of {HDL|H D L}, and the road is clean. >> c lot && c@"clean" cle
+How do you help? Move your body. No smoking. Less saturated fat. And less stress. >> c how && c@"Move" h1 && c@"No smoking" h2 && c@"Less" h3 && c@"stress" h4 && p .5
+@draw chol
+And cholesterol is not only a bad guy. It makes your membranes solid. It makes your steroid hormones, and vitamin D. But it never gives energy. >> c guy && c@"membranes" mem && c@"hormones" hor && c@"vitamin" vid && c@"never" nev && p .5
+@draw exam
+True, or false? >> c part && p .9
+A triglyceride is glycerol, with three fatty acids. >> c q1 && p 2.4
+True. The comb, with three teeth. >> c a1 && p .7
+High {LDL|L D L} is good for the arteries. >> c q2 && p 2.4
+False. High {HDL|H D L} is good. >> c a2 && p .7
+Cholesterol is a source of energy. >> c q3 && p 2.4
+False. Membranes, hormones, vitamin D. Never energy. >> c a3 && p .7
+{HDL|H D L} is the densest. >> c q4 && p 2.4
+True. It is the smallest, with the most protein. >> c a4 && p .7
+{HDL|H D L} brings cholesterol to the cells. >> c q5 && p 2.4
+False. It takes it back to the liver. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Fat, nine kilocalories, dry and compact. >> c k1
+Two. Triglyceride. Glycerol, and three fatty acids. >> c k2
+Three. Cis is bent. Saturated and trans are straight. >> c k3
+Four. More protein, more dense. {HDL|H D L} is the densest. >> c k4
+Five. {LDL|L D L} to the cells. {HDL|H D L} back to the liver. >> c k5 && p .5
+@draw end
+So, the camel has no water in its hump. And your fat is not your enemy. >> c cam && c@"enemy" ene
+Just keep the garbage trucks on the road. Go for a walk. >> c jus && c@"walk" wal && p 4.5

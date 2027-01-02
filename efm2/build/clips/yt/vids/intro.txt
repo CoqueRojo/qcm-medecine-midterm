@@ -1,0 +1,74 @@
+!title: How the brain begins
+!sub: Anatomy 3 · Neuroanatomy 1
+!true: (2, 4)
+@draw hook
+You are three weeks old. Not after birth. Before. >> c you && c@"Before" bef && p .3
+You are as small as a grain of rice, and as flat as a sheet of paper. >> c sma && c@"flat" fla
+Then, the sheet starts to fold. It becomes a tube. >> c fol && c@"tube" tub && p .2
+And this tube is reading this sentence. >> c and && c@"reading" rea && p .4
+How the brain begins. >> c title && p .2
+Neuroanatomy, chapter one. >> c chap && p 1.8
+@draw two
+Part one. Two teams. >> c part && p .9
+The central nervous system. The cerebrum, the brainstem, the cerebellum, and the spinal cord. >> c cen && c@"cerebrum" cer && c@"brainstem" bst && c@"cerebellum" cbl && c@"spinal" spi
+Everything outside is the peripheral nervous system. The cranial nerves, the spinal nerves, and the ganglia. >> c per && c@"cranial" cra && c@"ganglia" gan && p .3
+Careful. A nerve is never central. >> c car && c@"never" nev && p .3
+@draw coats
+The brain is well protected. First, the bone. Then, three coats. The dura mater, the arachnoid, and the pia mater. >> c wel && c@"bone" bon && c@"dura" dur && c@"arachnoid" ara && c@"pia" pia
+And the periosteum? It belongs to the bone. It is not a meninx. >> c per && c@"not" not && p .5
+@draw neuron
+Part two. The people inside. >> c part && p .9
+The star is the neuron. The dendrites receive. The cell body decides. The axon sends. >> c sta && c@"dendrites" den && c@"body" bod && c@"axon" axo && p .2
+Many cell bodies together, this is gray matter. Many axons together, this is white matter. >> c gra && c@"gray" gry && c@"axons" axs && c@"white" whi && p .4
+@draw glia
+But a star needs a team. The glial cells. >> c but && c@"glial" gli
+Astrocytes feed and support. Microglia defend. Ependymal cells move the water. >> c ast && c@"Microglia" mic && c@"Ependymal" epe
+And who makes the myelin? In the center, the oligodendrocytes. Outside, the Schwann cells. >> c who && c@"oligodendrocytes" oli && c@"Schwann" sch && p .5
+@draw quiz1
+Stop, and think. Myelin inside the brain. The Schwann cells, or the oligodendrocytes? >> c q && c@"The Schwann" a && c@"or the oligodendrocytes" b && p 2.6
+The oligodendrocytes. >> c ans && p .7
+@draw tube
+Part three. From the sheet to the tube. >> c part && p .9
+Week three. The embryo has three layers. The one on top, the ectoderm, makes the whole nervous system. >> c wee && c@"ectoderm" ect
+It becomes thick. The neural plate. It folds. The neural groove. It closes. The neural tube. >> c thk && c@"plate" pla && c@"groove" gro && c@"closes" clo && c@"neural tube" tub
+And a few cells escape on the sides. The neural crest. They will make the ganglia. >> c esc && c@"crest" cre && c@"ganglia" gan && p .5
+@draw zip
+The tube closes like a zipper. It starts in the middle. Then, it goes both ways. >> c zip && c@"middle" mid && c@"both" bot
+The front door closes around day twenty-five. The back door, around day twenty-seven. >> c fro && c@"twenty-five" d25 && c@"back" bac && c@"twenty-seven" d27 && p .4
+If the front stays open, the brain cannot form. This is anencephaly. >> c iff && c@"anencephaly" ane
+If the back stays open, this is spina bifida. >> c ifb && c@"spina" spb && p .4
+@draw walls
+Now, look at the wall of the tube. It has two halves. The back half feels. The front half moves. >> c now && c@"back" bac && c@"feels" fee && c@"front" fro && c@"moves" mov
+So the motor neurons come from the ventral wall. The basal plate. >> c so && c@"ventral" ven && c@"basal" bas && p .5
+@draw ves
+Part four. Three balloons, then five. >> c part && p .9
+Week four. The front of the tube swells. Three balloons. Prosencephalon. Mesencephalon. Rhombencephalon. >> c wk4 && c@"Three" thr && c@"Prosencephalon" pro && c@"Mesencephalon" mes && c@"Rhombencephalon" rho
+Week five. The first one splits in two. The last one also. The middle one stays alone. >> c wk5 && c@"splits" spl && c@"last" las && c@"alone" alo && p .3
+The telencephalon becomes the hemispheres. The diencephalon, the thalamus and its neighbors. The mesencephalon, the midbrain. >> c tel && c@"diencephalon" die && c@"mesencephalon" msn
+The metencephalon, the pons and the cerebellum. The myelencephalon, the medulla. >> c met && c@"myelencephalon" mye
+And the empty space inside? It becomes the ventricles. >> c emp && c@"ventricles" vnt && p .5
+@draw bend
+The tube is too long for the box. So, it bends. Three times. >> c too && c@"bends" ben && c@"Three" thr
+The cephalic flexure, at the midbrain. The cervical flexure, before the cord. And the pontine flexure. >> c cep && c@"cervical" cev && c@"pontine" pon && p .5
+@draw exam
+True, or false? >> c part && p .9
+The cranial nerves belong to the central nervous system. >> c q1 && p 2.4
+False. They are peripheral. >> c a1 && p .7
+The nervous system comes from the ectoderm. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The front of the tube closes around day fifteen. >> c q3 && p 2.4
+False. Day twenty-five. >> c a3 && p .7
+The motor neurons come from the ventral wall. >> c q4 && p 2.4
+True. The basal plate. >> c a4 && p .7
+The rhombencephalon stays alone. >> c q5 && p 2.4
+False. The mesencephalon stays alone. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Central. Cerebrum, brainstem, cerebellum, and cord. >> c k1
+Two. Dura, arachnoid, pia. >> c k2
+Three. Plate, groove, tube. Front door, day twenty-five. >> c k3
+Four. Back wall, feels. Front wall, moves. >> c k4
+Five. Three balloons, then five. >> c k5 && p .5
+@draw end
+Three weeks old. A flat sheet, smaller than a grain of rice. >> c thr && c@"flat" fla
+Twenty years later, it opens a book. To learn how it began. >> c twe && c@"book" boo && c@"began" beg && p 4.5

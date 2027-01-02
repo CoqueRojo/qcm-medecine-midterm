@@ -1,0 +1,75 @@
+!title: The tubule
+!sub: Physiology 2 · Renal 5
+!true: (2, 5)
+@draw hook
+This little rat lives in the desert. It almost never drinks. >> c rat && c@"never" nev
+And it is fine. Its secret is inside its kidney. >> c fine && c@"secret" sec
+A very long loop. You have the same one. Only shorter. >> c loop && c@"You" you && p .3
+The tubule. >> c title && p 2.2
+@draw count
+Part one. Take it back. >> c part && p .9
+Every minute, one hundred and twenty millilitres enter the tube. One hundred and nineteen come back to the blood. Only one becomes urine. >> c min && c@"enter" ent && c@"nineteen" back && c@"Only" one && p .4
+@draw kinds
+Two kinds of nephrons do this work. Eighty five percent are cortical. Their loop is short. >> c two && c@"Eighty" cor
+Fifteen percent are juxtamedullary. Their loop goes very deep. They make the concentrated urine. >> c jux && c@"deep" deep && c@"concentrated" con && p .4
+@draw routes
+To come back, there are two roads. Through the cell. This is transcellular. Or between two cells. This is paracellular. >> c two && c@"Through" thr && c@"between" bet
+And behind, the peritubular capillaries take everything. >> c cap && p .5
+@draw pump
+Part two. The proximal tubule. >> c part && p .9
+Look at the back of the cell. There is a pump. It throws the sodium out. And it burns {ATP|A T P}. This is primary active transport. >> c look && c@"pump" pum && c@"throws" thr && c@"burns" atp && c@"primary" pri
+So inside, there is almost no sodium. Fifteen. Outside, one hundred and forty five. The sodium wants to come in. For free. >> c ins && c@"Fifteen" n15 && c@"hundred" n145 && c@"wants" wan && p .4
+@draw sglt
+And sodium never comes alone. It holds the hand of glucose. This door is {SGLT|S G L T}. >> c alo && c@"hand" han && c@"S G L T" sg
+The door burns no {ATP|A T P}. But without the pump, it stops. So we call it secondary active transport. >> c no && c@"stops" stp && c@"secondary" sec
+In a healthy person, all the glucose comes back. All of it. >> c all && p .5
+@draw water
+Then chloride follows the sodium. And water follows the salt. This is osmosis. >> c chl && c@"water" wat && c@"osmosis" osm
+At the end of the proximal tubule, sixty five percent is already back. The volume is smaller. But the liquid is not saltier. It is still three hundred. Isosmotic. >> c end && c@"sixty" n65 && c@"smaller" sma && c@"still" n300 && c@"Isosmotic" iso && p .5
+@draw quiz1
+Stop, and think. The door of glucose. Does it burn {ATP|A T P}, yes, or no? >> c q && c@"yes" a && c@"or no" b && p 2.6
+No. Only the pump burns it. >> c ans && p .7
+@draw rule
+Part three. The salt machine. >> c part && p .9
+Water has one rule. Nobody can pump it. It only follows the salt. >> c rule && c@"Nobody" nob && c@"follows" fol
+So the kidney builds a very salty place. The medulla. And the loop is the machine. >> c bui && c@"medulla" med && c@"loop" loo && p .4
+@draw arms
+The loop has two arms. The arm that goes down is open to water. Not to salt. >> c two && c@"down" dow && c@"Not" ns
+The arm that goes up is the opposite. It pumps the salt out. And it keeps the water inside. >> c up && c@"pumps" pmp && c@"keeps" kee && p .4
+@draw mult
+Watch the machine. At the start, three hundred everywhere. >> c wa && c@"three" s0
+The arm going up pumps salt. Outside, four hundred. So water leaves the other arm. Four hundred too. >> c s1 && c@"hundred" o4 && c@"water" w4
+New liquid arrives. Pump again. And again. And again. >> c new && c@"Pump" r1 && c@"And again" r2
+At the bottom, one thousand two hundred. This is the countercurrent multiplier. >> c bot && c@"thousand" k12 && c@"countercurrent" cc && p .3
+Counter current, because one arm goes down, and its neighbour goes up. >> c cou && c@"down" d1 && c@"up" u1 && p .4
+@draw sum
+Now count the water. Sixty five percent in the proximal tubule. Twenty percent in the loop. This is automatic. Nobody controls it. >> c cnt && c@"Sixty" a65 && c@"Twenty" a20 && c@"automatic" aut
+And the last fifteen percent? >> c las && c@"fifteen" a15 && p .5
+@draw duct
+Part four. The last fifteen percent. >> c part && p .9
+Here, a hormone decides. {ADH|A D H}. It comes from the posterior pituitary. >> c horm && c@"A D H" adh && c@"posterior" pit
+The collecting duct crosses the salty medulla. {ADH|A D H} opens the water doors. The salt calls the water. And water runs out. >> c crs && c@"opens" ope && c@"calls" cal && c@"runs" run
+So the urine is small, and concentrated. >> c so && c@"concentrated" con
+No {ADH|A D H}? The doors stay closed. A lot of clear urine. >> c no && c@"lot" lot && p .5
+@draw exam
+True, or false? >> c part && p .9
+The kidney can pump water. >> c q1 && p 2.4
+False. Nobody can. Water follows the salt. >> c a1 && p .7
+In a healthy person, all the glucose is taken back. >> c q2 && p 2.4
+True. By {SGLT|S G L T}, in the proximal tubule. >> c a2 && p .7
+After the proximal tubule, the liquid is very concentrated. >> c q3 && p 2.4
+False. It is smaller, but still isosmotic. >> c a3 && p .7
+In the arm that goes up, water leaves. >> c q4 && p 2.4
+False. Salt leaves. Water stays. >> c a4 && p .7
+Twenty percent of the water comes back in the loop, without control. >> c q5 && p 2.4
+True. Only the last fifteen percent is controlled. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The pump burns {ATP|A T P}. {SGLT|S G L T} does not. >> c k1
+Two. Proximal tubule. Sixty five percent, and still isosmotic. >> c k2
+Three. Down, water leaves. Up, salt leaves. >> c k3
+Four. From three hundred, to one thousand two hundred. >> c k4
+Five. Sixty five, twenty, fifteen. The last one is {ADH|A D H}. >> c k5 && p .5
+@draw end
+And our little rat? Its loop is so long, that it keeps almost every drop. >> c rat && c@"long" lng && c@"drop" drp
+You? Your loop is shorter. So drink. >> c you && c@"drink" drk && p 4.5

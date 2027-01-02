@@ -1,0 +1,86 @@
+!title: The two systems of movement
+!sub: Anatomy 3 · Neuroanatomy 10
+!true: (1, 4)
+@draw hook
+The last minute. A penalty. The stadium is silent. >> c las && c@"penalty" pen
+You look at the ball. And your brain sends one order. Kick! >> c loo && c@"order" ord && c@"Kick" kic && p .3
+But who keeps you standing on the other leg? You did not think about it. >> c who && c@"standing" sta && p .4
+The descending tracts. >> c title && p 2.2
+@draw general
+Part one. The general, and the soldier. >> c part && p .9
+For a voluntary movement, you need only two neurons. The general sits in the cortex. He gives the order. >> c vol && c@"general" gen && c@"order" ord
+The soldier sits in the cord, in the anterior horn. He moves the muscle. >> c sol && c@"anterior" ant && c@"muscle" mus
+The general is the upper motor neuron. The soldier is the lower motor neuron. This road is the pyramidal tract. >> c upp && c@"lower" low && c@"pyramidal" pyr && p .5
+@draw road
+Follow the order. It starts in the precentral gyrus, area four, in the giant cells of Betz. >> c fol && c@"precentral" pre && c@"Betz" bet
+It goes down in the internal capsule, in the posterior limb. >> c cap && c@"posterior" pos
+Then the middle of the peduncle, in the midbrain. The pons. And the pyramid, in the medulla. >> c ped && c@"pons" pon && c@"pyramid" pyr && p .4
+@draw cross
+At the bottom of the medulla, ninety percent of the fibers cross. This is the lateral tract. It moves the arms and the legs. >> c bot && c@"cross" crs && c@"lateral" lat && c@"arms" arm
+Ten percent stay on their side. This is the anterior tract. It crosses later, at its own level. It moves the neck and the trunk. >> c ten && c@"anterior" ant && c@"later" lat2 && c@"neck" nec && p .5
+@draw lost
+Part two. Who is lost? >> c part && p .9
+The general is lost. Nobody calms the soldier. The muscle is stiff. The reflexes are too strong. And the big toe goes up. This is the Babinski sign. >> c gen && c@"stiff" sti && c@"reflexes" ref && c@"toe" toe && c@"Babinski" bab
+The soldier is lost. Nobody speaks to the muscle. It is soft. No reflexes. It becomes thin, with small twitches. >> c sol && c@"soft" sof && c@"reflexes" r2 && c@"thin" thi && c@"twitches" twi && p .5
+@draw side
+And on which side is the weakness? A lesion above the crossing gives the opposite side. >> c whi && c@"above" abo && c@"opposite" opp
+A lesion below, in the cord, gives the same side. >> c bel && c@"same" sam && p .5
+@draw quiz1
+Stop, and think. A stroke, in the left internal capsule. Which side is weak? The right, or the left? >> c q && c@"The right" a && c@"or the left" b && p 2.6
+The right side. The order had not crossed yet. >> c ans && p .7
+@draw face
+Part three. The face. >> c part && p .9
+For the face, the road passes in the knee of the capsule, the genu. And it stops in the brainstem, at the cranial nerves. >> c for && c@"genu" gnu && c@"brainstem" bra && p .4
+@draw fore
+Two patients. The mouth falls on one side. Ask them to raise the eyebrows. >> c two && c@"mouth" mou && c@"raise" rai
+The first one can do it. The forehead takes orders from both sides of the brain. So the problem is in the brain. A stroke. >> c fir && c@"both" bot && c@"stroke" str
+The second one cannot. And the eye does not close. The problem is in the nerve, the seventh. >> c sec && c@"eye" eye && c@"nerve" ner && p .5
+@draw auto
+Part four. The automatic pilot. >> c part && p .9
+Remember your other leg. Tone, balance, posture. You do not think about them. This is the extrapyramidal system. >> c rem && c@"Tone" ton && c@"balance" bal && c@"posture" pos && c@"extrapyramidal" ext && p .4
+@draw five
+Five tracts go down from the brainstem. Three stay on the same side. Two cross. >> c fiv && c@"Three" thr && c@"Two" two
+Vestibulospinal, for balance. >> c ves
+Reticulospinal, for tone. From the pons, more tone. From the medulla, less tone. >> c ret && c@"pons" pon && c@"medulla" med
+{Olivospinal|Olivo spinal}, for the arms. >> c oli && p .3
+@draw midb
+And the two that cross both start in the midbrain. {Rubrospinal|Rubro spinal}, from the red nucleus. It helps the hand. >> c and && c@"midbrain" mid && c@"Rubro" rub && c@"hand" han
+Tectospinal, from the superior colliculus. You see something, and your head turns. >> c tec && c@"head" hea && p .5
+@draw oil
+Part five. The oil of the machine. >> c part && p .9
+Deep in the brain, two molecules are in balance. Dopamine, and acetylcholine. >> c dee && c@"Dopamine" dop && c@"acetylcholine" ach
+In Parkinson's disease, the substantia nigra loses its cells. Dopamine goes down. >> c par && c@"nigra" nig && c@"goes down" dow
+And the patient is stiff, slow, and trembles. >> c pat && c@"stiff" sti && c@"slow" slo && c@"trembles" tre && p .4
+@draw pedals
+Two more molecules. {GABA|Gabba} is the main brake. Glutamate is the main accelerator. >> c two && c@"Gabba" gab && c@"Glutamate" glu && p .5
+@draw level
+Part six. Find the level. >> c part && p .9
+In the brainstem, one nerve is lost on one side, and the body is weak on the other side. The nerve tells you the floor. >> c bra && c@"nerve" ner && c@"body" bod && c@"floor" flo
+Weber. The midbrain, the third nerve. >> c web
+{Millard-Gubler|Millar Goobler}, the seventh, and {Foville|Fovil}, the sixth. Both in the pons. >> c mil && c@"Fovil" fov
+{Avellis|Avelleese}. The medulla, the tenth. >> c ave && p .4
+@draw cord
+And in the cord? In the neck, the four limbs are lost. And above {C4|C four}, the breathing is in danger. >> c and && c@"four limbs" fou && c@"breathing" bre
+Below the neck, only the two legs. It is a paraplegia. >> c bel && c@"paraplegia" par && p .5
+@draw exam
+True, or false? >> c part && p .9
+The pyramidal tract is for voluntary movement. >> c q1 && p 2.4
+True. The other system is automatic. >> c a1 && p .7
+The big toe goes up. The lower motor neuron is lost. >> c q2 && p 2.4
+False. It is the upper one. The general. >> c a2 && p .7
+In a stroke, the forehead is paralyzed too. >> c q3 && p 2.4
+False. It takes orders from both sides of the brain. >> c a3 && p .7
+The {rubrospinal|rubro spinal} tract crosses. >> c q4 && p 2.4
+True. Like the tectospinal. Both start in the midbrain. >> c a4 && p .7
+In Parkinson's disease, there is too much dopamine. >> c q5 && p 2.4
+False. There is not enough. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Ninety percent cross, at the bottom of the medulla. >> c k1
+Two. General lost, everything is strong. Soldier lost, everything is soft. >> c k2
+Three. If the forehead moves, think of the brain. >> c k3
+Four. Only two automatic tracts cross. {Rubrospinal|Rubro spinal}, and {tectospinal|tecto spinal}. >> c k4
+Five. Less dopamine. Stiff, slow, trembling. >> c k5 && p .5
+@draw end
+So, the general says, kick. The automatic pilot keeps you standing. And... >> c so && c@"standing" sta && p .5
+Goal! >> c goa && p 4.5

@@ -1,0 +1,65 @@
+!title: Dysentery
+!sub: Semiology 1 · Digestive 7
+!true: (1, 5)
+@draw hook
+He runs to the toilet. Again. And again. >> c run && c@"again" aga && p .2
+But nothing comes out. Only blood, and mucus. >> c but && c@"blood" blo && p .2
+So, why does he run? >> c why && p .3
+Dysentery. >> c title && p .3
+Digestive semiology, chapter seven. >> c chap && p 1.6
+@draw alarm
+Part one. A false alarm. >> c part && p .9
+The rectum is like a smoke detector. >> c rec && c@"smoke" smo
+Above it, there is a fire. The wall is inflamed. >> c abo && c@"fire" fir
+So the alarm says, go! But the rectum is empty. >> c say && c@"empty" emp && p .3
+This painful urge, for nothing, is tenesmus. >> c pai && c@"tenesmus" ten && p .5
+@draw signs
+Part two. The signs. >> c part && p .9
+Cramps, in the belly. >> c cra
+Tenesmus. And false urges, again and again. >> c ten && c@"false" fal
+And what comes out is not a stool. Mucus, pus, blood. >> c com && c@"Mucus" muc && c@"pus" pus && c@"blood" blo && p .5
+@draw versus
+Is it a diarrhea? No. >> c isi && c@"No" no1
+Diarrhea. A lot of water, and a lot of stool. >> c dia && c@"water" wat
+Dysentery. Small, painful trips. Mucus and blood, and almost no stool. >> c dys && c@"Mucus" muc && p .5
+@draw quiz1
+Stop, and think. Which one is a sign of dysentery? Tenesmus, or vomiting? >> c q && c@"Tenesmus" a && c@"vomiting" b && p 2.6
+Tenesmus. And bloody stool. >> c ans && p .7
+@draw who
+Part three. Who lit the fire? >> c part && p .9
+Germs. Shigella, Salmonella, Campylobacter, and {E. coli|E coli}. >> c ger && c@"Shigella" shi && c@"Salmonella" sal && c@"Campylobacter" cam && c@"coli" col
+A parasite, the amoeba. And a virus, {CMV|C M V}, when the defenses are low. >> c par && c@"amoeba" amo && c@"virus" vir && p .3
+Inflammation. Ulcerative colitis, and Crohn. >> c inf && c@"Ulcerative" ulc && c@"Crohn" cro
+No blood in the wall. Or radiotherapy. Or a cancer. >> c nob && c@"radiotherapy" rad && c@"cancer" can && p .5
+@draw ask
+Part four. Ask, then look. >> c part && p .9
+Did you travel? Did you take antibiotics? Think of {C. difficile|C difficile}. >> c tra && c@"antibiotics" ant && c@"difficile" dif
+Did you have radiotherapy? Is there cancer in the family? >> c had && c@"family" fam && p .3
+Then, one finger in the rectum. A mass? Blood? Pus? >> c fin && c@"mass" mas && p .3
+Fever, and low pressure? Danger! >> c fev && c@"Danger" dan && p .5
+@draw tests
+Part five. Three tests. >> c part && p .9
+The finger. The stool, in the laboratory. And the camera, in the rectum and the sigmoid. >> c fin && c@"stool" sto && c@"camera" cam && p .3
+The camera sees the ulcers, and takes a biopsy. >> c see && c@"biopsy" bio && p .5
+@draw exam
+True, or false? >> c part && p .9
+Bloody stool and tenesmus. This is a dysentery. >> c q1 && p 2.4
+True. Asked at the exam. >> c a1 && p .9
+Vomiting is a sign of dysentery. >> c q2 && p 2.4
+False. >> c a2 && p .7
+A disease of the nerves gives dysentery. >> c q3 && p 2.4
+False. Infection, inflammation, no blood, rays, or cancer. >> c a3 && p .7
+In tenesmus, the rectum is full of stool. >> c q4 && p 2.4
+False. It is empty. >> c a4 && p .7
+He took antibiotics. You search the toxin of {C. difficile|C difficile}. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The rectum says go, but it is empty. >> c k1
+Two. Mucus, pus, blood. Almost no stool. >> c k2
+Three. Infection, or inflammation. >> c k3
+Four. Finger, stool, camera. >> c k4
+Five. Fever, and low pressure. Danger. >> c k5 && p .5
+@draw end
+The germ is found. The fire is out. >> c ger && c@"fire" fir
+And the alarm is quiet. >> c ala && p 4.5

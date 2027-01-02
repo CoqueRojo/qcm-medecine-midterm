@@ -1,0 +1,109 @@
+!title: The muscle, and the myotatic reflex
+!sub: Physiology 2 · Neuromuscular
+!true: (2, 4)
+@draw hook
+You hold a glass. Someone pours water in it. >> c hol && c@"water" wat && p .2
+It gets heavier, and heavier. But your hand does not fall. >> c hea && c@"hand" han && p .2
+And you did not decide anything. So, who did? >> c and && c@"who" who && p .4
+The muscle. >> c title && p .3
+Neuromuscular physiology. The whole course, in one video. >> c chap && p 1.8
+@draw dolls
+Part one. Russian dolls. >> c part && p .9
+Open a muscle. Inside, there are big bundles, the fascicles. In one bundle, the fibres. One fibre is one cell. >> c ope && c@"fascicles" fas && c@"fibers" fib && c@"cell" cel
+And in one fibre, long ropes, the myofibrils. >> c myo && p .2
+Each doll has its bag. Epimysium, around the muscle. Perimysium, around the bundle. Endomysium, around the fibre. >> c bag && c@"Epimysium" epi && c@"Perimysium" per && c@"Endomysium" end && p .5
+@draw kinds
+You have three kinds of muscle. >> c thr
+Skeletal. Many nuclei, stripes, and you control it. >> c ske && c@"Many" nuc && c@"control" con
+Cardiac. Stripes too, but it beats alone. >> c car && c@"alone" alo
+Smooth. No stripes. The slowest. >> c smo && c@"slowest" slo && p .5
+@draw sarco
+Part two. The sarcomere. >> c part && p .9
+Look inside one rope. From one {Z line|zed line} to the next, this is a sarcomere. The motor. >> c loo && c@"From" fro && c@"motor" mot
+The thick one is myosin. The thin one is actin. >> c thi && c@"thin" act && p .2
+The {A band|A band} is all the myosin. The {I band|I band}, only actin. The {H zone|H zone}, only myosin. >> c aba && c@"I" iba && c@"H" hzo && p .3
+Now, contract. The {H zone|H zone} disappears. The {I band|I band} gets smaller. The {A band|A band} never changes. >> c now && c@"H" hz2 && c@"I" ib2 && c@"A" ab2 && p .2
+So the filaments do not shorten. They slide. >> c so && c@"slide" sli && p .5
+@draw cycle
+Part three. Catch, pull, let go. >> c part && p .9
+At rest, a small rope covers the actin. Tropomyosin. No entry. >> c res && c@"Tropomyosin" tro && c@"entry" ent
+Calcium comes. It binds to troponin, and troponin moves the rope. >> c cal && c@"troponin" trp && c@"moves" mov && p .2
+The head of the myosin catches. It pulls. >> c hed && c@"pulls" pul
+Then a new {ATP|A T P} comes, and the head lets go. >> c atp && c@"lets" let && p .3
+So {ATP|A T P} is not for catching. It is for letting go. This is why a dead body is hard. Rigor mortis. >> c not && c@"dead" dea && c@"Rigor" rig && p .5
+@draw nerve
+Part four. From the nerve to the muscle. >> c part && p .9
+The message arrives in the nerve. Calcium enters, and small bags of acetylcholine open. >> c mes && c@"Calcium" cal && c@"bags" bas
+It opens a door on the muscle, and sodium enters. Then an enzyme cuts it. >> c doo && c@"sodium" sod && c@"enzyme" enz && p .5
+@draw store
+Now the message goes down the {T tubule|tee tubule}. >> c goe && c@"tee" tub
+There, the {DHP receptor|D H P receptor} pulls the ryanodine receptor. The store opens, and calcium goes out. >> c dhp && c@"ryanodine" rya && c@"store" sto && c@"calcium" cou && p .2
+To relax, a pump takes the calcium back. {SERCA|sur ka}. >> c rel && c@"pump" pum && p .5
+@draw poison
+Some diseases live at the junction. >> c som
+Myasthenia attacks the receptor, on the muscle. Lambert Eaton attacks the calcium doors, on the nerve. >> c mya && c@"Lambert" lam && p .2
+Botulinum keeps the bags closed. Curare blocks the receptor. And sarin blocks the enzyme. >> c bot && c@"Curare" cur && c@"sarin" sar && p .5
+@draw quiz1
+Stop, and think. The calcium of the blood is too low. The muscles sleep, or they cramp? >> c q && c@"sleep" a && c@"or" b && p 2.6
+They cramp. Tetany. Low calcium opens the sodium doors too easily. >> c ans && p .7
+@draw force
+Part five. A pencil, or ten kilos? >> c part && p .9
+One fibre knows only two words. Yes, and no. All, or none. >> c one && c@"Yes" yes && c@"no" non && c@"All" all && p .2
+So for more force, the muscle calls more units. One neuron, and all its fibres, is a motor unit. >> c so && c@"One" neu && c@"motor" uni
+This is recruitment. The main way. >> c rec && p .2
+The second way, faster messages. One twitch. Then they add up. Then the line is flat. Complete tetanus. >> c sec && c@"twitch" twi && c@"add" add && c@"flat" fla && c@"tetanus" tet && p .5
+@draw three
+You lift a weight. The muscle shortens. Isotonic. >> c lif && c@"Isotonic" iso
+You push a wall. Force, but no movement. Isometric. >> c pus && c@"Isometric" ism
+You put the weight down, slowly. The muscle works, and gets longer. Eccentric. >> c dow && c@"Eccentric" ecc && p .5
+@draw fuel
+Part six. The fuel. >> c part && p .9
+First, the {ATP|A T P} in store. A few seconds. Then, creatine phosphate. About ten seconds. >> c fir && c@"creatine" cre
+Then, sugar without oxygen. It makes lactic acid. And then, with oxygen, sugar and fat. For hours. >> c sug && c@"lactic" lac && c@"with" oxy && c@"hours" hou && p .3
+Slow fibres are red. Many mitochondria. They resist. Fast fibres are white. Strong, but tired very quickly. >> c slo && c@"mitochondria" mit && c@"Fast" fas && c@"tired" tir && p .3
+Heavy weights make bigger fibres. Not more fibres. Running makes more mitochondria. >> c wei && c@"Not" nmo && c@"Running" run && p .5
+@draw reflex
+Part seven. The myotatic reflex. >> c part && p .9
+Back to your glass. The water pulls your arm down. The biceps is stretched, suddenly. >> c bac && c@"water" wat && c@"stretched" str
+Inside the muscle, a small sensor feels it. The spindle. >> c ins && c@"spindle" spi
+It speaks to the spinal cord, by the {Ia|one A} fibre. One synapse. Only one. >> c spe && c@"one" ia && c@"synapse" syn
+And the same muscle contracts. Your hand goes back up. >> c sam && c@"hand" han && p .2
+At the same time, a small neuron calms the opposite muscle. The triceps relaxes. This is reciprocal inhibition. >> c tim && c@"calms" clm && c@"triceps" tri && c@"reciprocal" rcp && p .5
+@draw spindle
+The spindle feels the length, and how fast it changes. The exam asked it. >> c fee && c@"length" len && c@"fast" fst && p .2
+But when the muscle shortens, the spindle becomes loose. It sleeps. >> c but && c@"loose" loo && c@"sleeps" sle
+So the gamma neurons pull on its two ends. It stays awake. >> c gam && c@"pull" pul && c@"awake" awa && p .3
+And do not mix. The spindle is in the muscle. Length. The muscle contracts. >> c mix && c@"spindle" spd && c@"contracts" ctr
+The Golgi organ is in the tendon. Tension, by the {Ib|one B} fibre. The muscle relaxes. >> c gol && c@"Tension" ten && c@"relaxes" rlx && p .5
+@draw hammer
+The doctor taps under your knee. The quadriceps is stretched, and the leg jumps. {L2|L two} to {L4|L four}. >> c doc && c@"stretched" stc && c@"jumps" jum && c@"L" lvl && p .2
+No reflex? The problem is in the arc itself. Too strong? The problem is above. >> c nor && c@"arc" arc && c@"Too" too && c@"above" abo && p .5
+@draw sick
+Part eight. When the muscle is sick. >> c part && p .9
+A small boy falls all the time. To stand up, he pushes on his own legs. >> c boy && c@"pushes" psh
+This is Duchenne. A hook is missing, the dystrophin. So the fibre breaks. >> c duc && c@"hook" hoo && c@"breaks" bre
+It is on the {X|X} chromosome. The {CK|C K} is very high, but the proof is the biopsy. Becker is the same, but softer. >> c chr && c@"C" ck && c@"biopsy" bio && c@"Becker" bec && p .3
+McArdle. The sugar is locked in the muscle. Cramps, but no lactate. Then, a second wind. >> c mca && c@"locked" loc && c@"Cramps" cra && c@"second" win && p .5
+@draw exam
+True, or false? >> c part && p .9
+In contraction, the {A band|A band} gets smaller. >> c q1 && p 2.4
+False. It never changes. >> c a1 && p .7
+{ATP|A T P} is needed to let go. >> c q2 && p 2.4
+True. No {ATP|A T P}, and the heads stay stuck. >> c a2 && p .7
+The spindle feels the tension. >> c q3 && p 2.4
+False. The length. Golgi feels the tension. >> c a3 && p .7
+In the myotatic reflex, the opposite muscle relaxes. >> c q4 && p 2.4
+True. Reciprocal inhibition. >> c a4 && p .7
+In Duchenne, the big calves are strong. >> c q5 && p 2.4
+False. It is fat, not muscle. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The filaments slide. The {A band|A band} never changes. >> c k1
+Two. Calcium goes on troponin. {ATP|A T P}, to let go. >> c k2
+Three. {DHP|D H P}, ryanodine, calcium out. {SERCA|sur ka}, calcium back. >> c k3
+Four. More units first. Then, faster messages. >> c k4
+Five. A stretch, the spindle, one synapse, and the same muscle contracts. >> c k5 && p .5
+@draw end
+So, who held your glass? The spindle. It felt the water, and the spinal cord answered. >> c so && c@"spindle" spi && c@"cord" cor
+Your biceps pulled. Your triceps relaxed. And your brain had nothing to do. >> c bic && c@"triceps" tri && c@"brain" bra && p .2
+Now, drink. You worked for it. >> c dri && c@"worked" wor && p 4.5

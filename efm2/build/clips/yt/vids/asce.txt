@@ -1,0 +1,89 @@
+!title: The two roads of feeling
+!sub: Anatomy 3 · Neuroanatomy 11
+!true: (2, 5)
+@draw hook
+Midnight. You walk to the kitchen, without shoes. And you step on a small brick. >> c mid && c@"brick" brick && p .3
+Ouch! >> c ouch && p .4
+In one second, your brain knows everything. Where it is. What shape it has. And that it hurts. >> c sec && c@"Where" o1 && c@"shape" o2 && c@"hurts" o3 && p .3
+The ascending tracts. >> c title && p 2.2
+@draw relay
+Part one. Three neurons. >> c part && p .9
+To feel something, the message needs three neurons. Like three runners, with one baton. >> c need && c@"runners" run && p .3
+@draw plan
+The first neuron sits in the dorsal root ganglion, next to the cord. >> c n1 && c@"ganglion" gan
+The second one sits in the cord, or in the medulla. And this one crosses, to the other side. >> c n2 && c@"medulla" med && c@"crosses" crs
+The third one sits in the thalamus, in the {VPL|V P L}. It goes to the postcentral gyrus. And there, you feel. >> c n3 && c@"V P L" vpl && c@"postcentral" gyr && c@"feel" fee
+So the right foot is felt by the left brain. >> c so && c@"left" lef && p .5
+@draw precise
+Part two. The precise road. >> c part && p .9
+This road carries fine touch, vibration, and the position of your joints. >> c car && c@"fine" a && c@"vibration" b && c@"position" d && p .4
+@draw dcml
+Follow it. It enters the cord, and it climbs at the back, on the same side. It does not stop before the medulla. >> c fol && c@"climbs" cli && c@"same" sam && c@"medulla" med
+There, the second neuron. Now, it crosses. And it takes a new name, the medial lemniscus. >> c sec && c@"crosses" crs && c@"medial" lem
+Then the thalamus, and the cortex. >> c tha && c@"cortex" cor && p .5
+@draw lanes
+At the back of the cord, there are two lanes. In the middle, gracilis, also called {Goll|Goll}. It is the leg. >> c two && c@"gracilis" gra && c@"leg" leg
+On the outside, cuneatus, also called {Burdach|Boordak}. It is the arm. >> c out && c@"cuneatus" cun && c@"arm" arm
+To remember, gracilis is a graceful dancer. Look at the legs. >> c rem && c@"dancer" dan && p .5
+@draw alarm
+Part three. The alarm. >> c part && p .9
+The second road carries pain, and temperature. And an alarm does not wait. >> c pai && c@"temperature" tem && c@"wait" wai && p .3
+@draw stt
+It enters the cord, and it stops at once, in the dorsal horn. The second neuron is here. >> c ent && c@"stops" sto && c@"second" sec
+And it crosses now, in the cord, in front of the central canal. >> c now && c@"front" fro
+Then it climbs on the other side, to the thalamus, and the cortex. >> c cli && c@"thalamus" tha && c@"cortex" cor && p .5
+@draw lanes2
+The alarm has two lanes too. The lateral one, for pain and temperature. The anterior one, for simple touch and pressure. >> c two && c@"lateral" lat && c@"anterior" ant
+And at the exam, this road has another name. The extra-lemniscal pathway. >> c exa && c@"extra" ext && p .5
+@draw versus
+Now, put them side by side. Touch crosses high, in the medulla. Pain crosses low, in the cord. >> c put && c@"Touch" tou && c@"Pain" pai
+And both go to the same nucleus of the thalamus. The {VPL|V P L}. Not the pulvinar. >> c bot && c@"V P L" vpl && c@"Not" pul && p .5
+@draw quiz1
+Stop, and think. The medial lemniscus. Does it carry pain, or fine touch? >> c q && c@"pain" a && c@"fine" b && p 2.6
+Fine touch. Pain is the other road, the extra-lemniscal one. >> c ans && p .7
+@draw report
+Part four. The secret report. >> c part && p .9
+Some messages go up, and you never feel them. Your muscles send a report to the cerebellum. >> c som && c@"muscles" mus && c@"cerebellum" cer
+It compares two things. What the brain wanted, and what the muscle did. Then, it corrects. >> c com && c@"wanted" wan && c@"did" did && c@"corrects" cor && p .4
+@draw four
+These are the spinocerebellar tracts. And all of them finish on the same side. >> c spi && c@"same" sam
+The posterior one comes from the leg, and it goes straight up. >> c pos && c@"straight" str
+The anterior one comes from the leg too. But it crosses two times. So it comes back to its side. >> c ant && c@"crosses" crs && c@"back" bac
+And two others, the cuneocerebellar and the rostral, come from the arm. >> c oth && c@"arm" arm && p .5
+@draw others
+Three small ones, quickly. Spinotectal. It hurts, and your eyes turn to see. >> c thr && c@"Spinotectal" a && c@"eyes" eye
+Spinoreticular. Pain wakes you up, and makes you angry. >> c b && c@"angry" ang
+Spino-olivary. You learn a new movement. >> c d && p .5
+@draw knife
+Part five. When the cord is cut. >> c part && p .9
+A knife cuts the right half of the cord. Now, think slowly. >> c kni && c@"right" cut
+Touch climbs on its own side. So the right leg loses touch, and position. >> c tou && c@"loses" t2
+The order to move comes down on the same side. So the right leg is weak. >> c mov && c@"weak" m2
+But pain has already crossed. Here, on the right, it is the pain of the left leg. So the left leg feels no pain. >> c pai && c@"left" p1 && c@"no pain" p2
+This is the {Brown-Séquard|Brown Saykar} syndrome. >> c bro && p .6
+@draw lesions
+Three other lesions. Only the back of the cord is sick. It is tabes dorsalis. In the dark, the patient does not feel the floor, and falls. >> c thr && c@"back" bac && c@"tabes" tab && c@"dark" dar && c@"falls" fal
+Only the alarm road is cut, on one side. No pain, on the opposite side. >> c one && c@"opposite" opp
+And a hole in the middle of the cord. It is syringomyelia. It cuts the fibers that cross. So pain is lost on both sides. >> c hol && c@"syringomyelia" syr && c@"cuts" cut && c@"both" bot && p .5
+@draw exam
+True, or false? >> c part && p .9
+The first neuron is in the thalamus. >> c q1 && p 2.4
+False. It is in the dorsal root ganglion. The third one is in the thalamus. >> c a1 && p .7
+Fine touch crosses in the medulla. >> c q2 && p 2.4
+True. Then, it is the medial lemniscus. >> c a2 && p .7
+Gracilis carries the arm. >> c q3 && p 2.4
+False. The leg. Think of the dancer. >> c a3 && p .7
+All the ascending tracts finish on the opposite side. >> c q4 && p 2.4
+False. The spinocerebellar tracts finish on the same side. >> c a4 && p .7
+The right spinothalamic tract is cut. Pain is lost on the left. >> c q5 && p 2.4
+True. Pain has already crossed. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Three neurons. The second one crosses. >> c k1
+Two. Fine touch crosses in the medulla. >> c k2
+Three. Pain crosses at once, in the cord. >> c k3
+Four. The report to the cerebellum stays on the same side. >> c k4
+Five. Half a cord. Touch and movement, same side. Pain, other side. >> c k5 && p .5
+@draw end
+So, tonight, two messages went up from your foot. Touch, and pain. By two different roads. >> c ton && c@"Touch" tou && c@"pain" pai
+And the brick? It is still on the floor. >> c bri && c@"still" sti && p 4.5

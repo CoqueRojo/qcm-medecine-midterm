@@ -1,0 +1,63 @@
+!title: The kidney in the blood test
+!sub: Clinical Biochemistry 8
+!true: (1, 3)
+@draw hook
+Two women. The same creatinine. >> c two && c@"same" sam && p .2
+One is healthy. And the other one is losing her kidneys! >> c hea && c@"losing" los && p .3
+How is it possible? >> c how && p .3
+Renal biochemical exploration. >> c title && p .3
+Clinical biochemistry, chapter eight. >> c chap && p 1.6
+@draw jobs
+Part one. What does the kidney do? >> c part && p .9
+Water and salts. Acid and base. And the trash goes out. >> c wat && c@"Acid" aci && c@"trash" tra
+It also makes renin, {EPO|E P O}, and active vitamin D. But it does not control the heart rate! >> c ren && c@"E" epo && c@"vitamin" vit && c@"heart" hea && p .5
+@draw waste
+Part two. Three kinds of trash. >> c part && p .9
+Creatinine. It comes from muscle. Big muscles, more creatinine. Food changes nothing. >> c cre && c@"muscle" mus && c@"Big" big && c@"Food" foo
+Urea. It comes from the liver. Eat more meat, drink less water, and it goes up. >> c ure && c@"liver" liv && c@"meat" mea && c@"water" wat
+Uric acid. It comes from purines. Three days without purines, before the test. >> c uri && c@"purines" pur && c@"Three" thr && p .5
+@draw cys
+And a fourth one. Cystatin C. All your cells make it. >> c fou && c@"All" all
+It does not look at the muscle. So it is better for a child, or for an old, thin patient. And it is early. >> c not1 && c@"child" chi && c@"old" old && c@"early" ear && p .5
+@draw clear
+Part three. The best number. The filtration. >> c part && c@"filtration" fil && p .9
+Clearance. It is the blood that the kidney cleans, in one minute. >> c cle && c@"minute" min
+{U|U} times {V|V}, over {P|P}. Urine, volume, plasma. >> c for && c@"Urine" uri && c@"volume" vol && c@"plasma" pla
+It measures the filter. Not the tubule. >> c mea && c@"Not" not1
+And the classic mistake? The patient forgets one bottle. >> c mis && c@"bottle" bot && p .5
+@draw quiz1
+Stop, and think. An old, thin patient. What is better? Creatinine, or cystatin C? >> c q && c@"Creatinine" a && c@"cystatin" b && p 2.6
+Cystatin C. No muscle, no lie. >> c ans && p .7
+@draw urine
+Part four. Look at the urine. >> c part && p .9
+Normal, zero point seven five, to two liters a day. Under zero point six, oliguria. Under zero point one, anuria. >> c nor && c@"oliguria" oli && c@"anuria" anu
+Protein. First the strip. Then, twenty-four hours. Over one hundred and fifty milligrams, and always there, it is a disease. >> c pro && c@"twenty" day && c@"hundred" hun && p .2
+Microalbumin. Thirty to three hundred. The first sign that the filter is hurt. Think of diabetes! >> c mic && c@"Thirty" thi && c@"filter" fil && c@"diabetes" dia && p .5
+@draw fail
+Part five. The kidney stops. >> c part && p .9
+Creatinine, urea and uric acid go up. Potassium goes up. Over six and a half, the heart can stop! >> c cre && c@"Potassium" pot && c@"heart" hea
+The blood becomes acid. >> c aci
+No active vitamin D. So calcium falls, phosphate rises, and {PTH|P T H} goes up. The bones suffer. >> c vit && c@"calcium" cal && c@"phosphate" pho && c@"P" pth && c@"bones" bon
+And the drugs stay in the body. They become toxic. >> c dru && c@"toxic" tox && p .5
+@draw exam
+True, or false? >> c part && p .9
+The kidney makes urea. >> c q1 && p 2.4
+False. The liver makes it. >> c a1 && p .7
+Creatinine depends on the muscles. >> c q2 && p 2.4
+True. >> c a2 && p .9
+Cystatin C is good for people with big muscles. >> c q3 && p 2.4
+False. For people with small muscles. >> c a3 && p .7
+Microalbumin is a sign of a tubule problem. >> c q4 && p 2.4
+False. It is the filter. >> c a4 && p .7
+Chronic kidney disease makes drugs toxic. >> c q5 && p 2.4
+True. It was in the mock exam. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Creatinine, muscle. Urea, liver. Uric acid, purines. >> c k1
+Two. Cystatin C, early, and no muscle. >> c k2
+Three. {U|U} times {V|V}, over {P|P}. >> c k3
+Four. Microalbumin. The filter, and diabetes. >> c k4
+Five. Potassium up, calcium down, toxic drugs. >> c k5 && p .5
+@draw end
+The same creatinine. But one is strong, and one is very thin. >> c sam && c@"strong" str && c@"thin" thi
+Now you know who needs help. >> c now && p 4.5

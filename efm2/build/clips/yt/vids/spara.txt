@@ -1,0 +1,76 @@
+!title: The parathyroid glands
+!sub: Semiology 1 · Endocrine 3
+!true: (1, 4, 5)
+@draw hook
+Yesterday, the surgeon took out his thyroid. >> c yes && p .2
+Today, his hand closes, alone. He cannot open it. >> c tod && c@"closes" clo && p .2
+The surgeon took something else, by mistake. Something very small. >> c som && c@"small" sma && p .3
+The parathyroid glands. >> c title && p .3
+Endocrine semiology, chapter three. >> c chap && p 1.6
+@draw rice
+Part one. Four grains of rice. >> c part && p .9
+Four small glands, behind the thyroid. All day, they watch the calcium. >> c fou && c@"behind" beh && c@"calcium" cal
+Calcium goes down? They send {PTH|P T H}. >> c dow && c@"send" sen
+The bone gives calcium. The kidney keeps calcium, and throws away phosphate. And with vitamin {D|D}, the gut takes more. >> c bon && c@"kidney" kid && c@"throws" thr && c@"vitamin" gut && p .5
+@draw bank
+Think of a bank. The bone is the savings. The blood is the wallet. >> c ban && c@"bone" bon && c@"wallet" wal
+When the wallet is empty, {PTH|P T H} takes money from the bank. >> c emp && c@"takes" tak
+But if it never stops? The bank is empty. And the wallet is too full. >> c nev && c@"bank" bem && c@"too" too && p .5
+@draw three
+Part two. Three diseases. Who started it? >> c part && p .9
+Primary. The gland is sick. Nine times in ten, one adenoma. It works alone. >> c pri && c@"Nine" nin && c@"alone" alo
+Secondary. The gland is fine. But calcium is low, because the kidney fails, or vitamin {D|D} is low. So it works hard. >> c sec && c@"kidney" kid && c@"hard" har
+Tertiary. After years of work, the gland does not listen any more. >> c ter && c@"listen" lis && p .5
+@draw signs
+Part three. Too much {PTH|P T H}. >> c part && p .9
+What does the patient feel? Most often, nothing at all. A blood test finds it, by chance. >> c wha && c@"nothing" not && c@"blood" blo
+Then, the stones. In the two kidneys, many, and they come back. >> c sto && c@"come" com
+The bones. They hurt, and they break too easily. >> c bon && c@"break" bre
+And the groans. The belly hurts, he is constipated. He is tired, and sad. >> c gro && c@"constipated" cos && c@"tired" tir
+Stones, bones, and groans. >> c all && p .5
+@draw prove
+Part four. Prove it. >> c part && p .9
+Measure the calcium. The patient did not eat. Three times, three days. And correct it with the albumin. >> c mea && c@"eat" eat && c@"Three" thr && c@"albumin" alb
+Calcium is high. Phosphate is low. {PTH|P T H} is high. >> c cal && c@"Phosphate" pho && c@"P" pth
+And the trap. {PTH|P T H} is normal, but calcium is high. This is not normal! It must be low. >> c tra && c@"not" nno && c@"must" mus && p .3
+And if {PTH|P T H} is really low? The gland is innocent. Think of a cancer. >> c low && c@"innocent" inn && c@"cancer" can && p .3
+First the blood, then the picture. Ultrasound of the neck. And a scan, with sestamibi, to find a hidden gland. >> c fir && c@"Ultrasound" ult && c@"sestamibi" ses && p .5
+@draw quiz1
+Stop, and think. Tetany. Is calcium high, or low? >> c q && c@"high" a && c@"low" b && p 2.6
+Low. Always low. >> c ans && p .7
+@draw tet
+Part five. Not enough {PTH|P T H}. >> c part && p .9
+Most often, after a surgery of the neck. >> c mos
+Calcium is low. So the nerves fire, alone. >> c cal && c@"fire" fir
+First, the lips and the fingers tingle. Then, cramps. Then, the hand closes. >> c lip && c@"cramps" cra && c@"hand" han
+Sometimes, a seizure. Or the throat closes, and he cannot breathe. >> c sei && c@"throat" thr && p .5
+@draw tests
+Two tests, with your hands. >> c two && p .2
+Tap the cheek, in front of the ear. The lip jumps. Chvostek. >> c tap && c@"lip" lip && c@"Chvostek" chv
+Put a cuff on the arm, three minutes. The hand closes. Trousseau. >> c cuf && c@"hand" han && c@"Trousseau" tro && p .4
+@draw labs
+In the blood. Calcium is low. Phosphate is high. And {PTH|P T H} is low. Or normal, and again, this is not normal. >> c blo && c@"Phosphate" pho && c@"P" pth && c@"again" aga
+And on the {ECG|E C G}, the {QT|Q T} is long. >> c ecg && c@"long" lon && p .5
+@draw exam
+True, or false? >> c part && p .9
+Most patients with too much {PTH|P T H} feel nothing. >> c q1 && p 2.4
+True. It was asked two times. >> c a1 && p .7
+Too much {PTH|P T H} gives tetany, and seizures. >> c q2 && p 2.4
+False. This is low calcium. >> c a2 && p .7
+Low calcium makes you drink, and urinate a lot. >> c q3 && p 2.4
+False. This is high calcium. >> c a3 && p .7
+Tap the face, the lip jumps. Calcium is low. >> c q4 && p 2.4
+True. Chvostek. >> c a4 && p .7
+Kidney stones that always come back. Measure the calcium. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Too much {PTH|P T H}. Often, no sign. >> c k1
+Two. Stones, bones, groans. >> c k2
+Three. Calcium high, phosphate low, {PTH|P T H} high. >> c k3
+Four. Not enough. Tingling, cramps, tetany. >> c k4
+Five. Chvostek on the face. Trousseau on the arm. >> c k5 && p .5
+@draw end
+So, give him calcium. >> c so && p .3
+And slowly, the hand opens. >> c and && c@"opens" ope
+Four grains of rice. Be careful with them. >> c fou && c@"careful" car && p 4.5

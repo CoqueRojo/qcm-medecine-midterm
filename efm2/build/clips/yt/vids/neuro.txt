@@ -1,0 +1,101 @@
+!title: The pressure inside the skull
+!sub: Vital Functions · Neural function
+!true: (2,)
+@draw hook
+A baby falls from a bed. >> c baby
+The baby does not wake up. >> c wake
+You look at the head. No bruise, nothing. But look at the scan. >> c look && c@"But" scan
+Something is growing inside. And the skull does not open. >> c grow && c@"skull" skull && p .4
+The pressure inside the skull. >> c title && p 2.4
+@draw jar
+Part one. The closed jar. >> c part && p .9
+The skull is a hard box. Three things live inside. >> c box && c@"Three" three
+The brain. It takes almost all the place. The blood. And the {CSF|C S F}, the water of the brain. >> c brain && c@"blood" blood && c@"C S F" csf
+The normal pressure is five to fifteen. From twenty, it is too high. >> c norm && c@"twenty" high && p .4
+@draw full
+Now, something grows. A clot, or a tumour. >> c grow
+Someone must leave. The {CSF|C S F} leaves first, to the spine. >> c leave && c@"C S F" csf
+Then, the blood of the veins. And the pressure is still normal! >> c veins && c@"still" still
+But now, there is no more room. One more drop, and the pressure explodes. >> c room && c@"One" drop && c@"explodes" boom && p .5
+@draw curve
+Look at the curve. First, it is flat. The patient looks fine. >> c look && c@"flat" flat
+Then, the knee. The pressure is normal, but there is no reserve. >> c knee && c@"reserve" res
+After the knee, straight up. >> c up
+So, a normal pressure does not mean that the brain is safe. >> c so && p .4
+@draw daily
+And not every rise is a disease. When you cough, when you push, when you have pain, or fever, the pressure jumps, for a moment. >> c not && c@"cough" cough && c@"push" push && c@"pain" pain && c@"fever" fever
+But a low blood pressure does not raise it. This trap came three times. >> c low && c@"trap" trap && p .5
+@draw river
+Part two. The river, and the guard. >> c part && p .9
+The {CSF|C S F} is a river. The choroid plexus makes it. >> c river && c@"choroid" plex
+It crosses the ventricles. It goes around the brain. >> c vent && c@"around" around
+And the granulations drink it, back into the blood. >> c gran && p .3
+@draw guard
+And between the blood and the brain, there is a guard. The blood brain barrier. >> c guard && c@"barrier" bbb
+Sugar? Come in. Salts? With a pump only. Toxins? No. >> c sugar && c@"Salts" salt && c@"Toxins" tox
+If the guard is broken, water enters, and the brain swells. >> c broken && c@"water" water && p .5
+@draw cpp
+Part three. The subtraction. >> c part && p .9
+Blood must enter the skull, against this pressure. Two forces. >> c two
+So, take the mean arterial pressure. Minus the pressure of the skull. This is what feeds the brain. >> c mean && c@"Minus" minus && c@"feeds" feeds && p .4
+Now, you calculate. Ninety three, minus ten. Eighty three. This brain is happy. >> c calc && c@"minus" m1 && c@"Eighty" r1
+The skull goes up to thirty five. Fifty eight. It is the limit. >> c up && c@"Fifty" r2
+And now, the blood pressure falls too. Twenty eight. This brain is dying. >> c fall && c@"Twenty" r3 && c@"dying" dying
+So, protect the blood pressure first! >> c prot && p .5
+@draw auto
+The brain protects its own flow. Between sixty, and one hundred sixty, the small arteries keep it the same. >> c own && c@"Between" lo && c@"same" same
+Below sixty, the brain does not get enough blood. >> c below
+And one gas opens the arteries. Carbon dioxide. More blood comes in, so the pressure goes up. >> c gas && c@"Carbon" co2 && c@"More" more && p .5
+@draw swell
+Part four. The swellings. >> c part && p .9
+Water in the wrong place. Two to know. >> c water && c@"Two" two
+A tumour. The wall of the vessel leaks, and the water goes between the cells. Vasogenic. >> c tum && c@"leaks" leak && c@"Vasogenic" vaso
+A stroke. The pump of the cell stops, and the water goes inside the cells. Cytotoxic. >> c str && c@"pump" pump && c@"Cytotoxic" cyto
+And two more. The ventricle is too full, and it leaks around. Interstitial. >> c more && c@"Interstitial" inter
+Or the blood is too thin, and the water goes to the brain. Osmotic. >> c thin && c@"Osmotic" osmo && p .5
+@draw quiz1
+Stop, and think. The liver stops, and the brain cells swell. Vasogenic, or cytotoxic? >> c q && c@"Vasogenic" a && c@"or" b && p 2.6
+Cytotoxic. The water is inside the cells. >> c ans && p .7
+@draw signs
+Part five. The signs. >> c part && p .9
+First, a strong headache. Vomiting, like a jet. And a swollen optic disc. >> c head && c@"Vomiting" vom && c@"swollen" disc
+Late, three signs together. High blood pressure. A slow heart. An irregular breathing. This is the Cushing triad. >> c late && c@"High" s1 && c@"slow" s2 && c@"irregular" s3 && c@"Cushing" cush
+It is the mirror of shock. In shock, the pressure is low, and the heart is fast. >> c mirror && p .5
+@draw hern
+And when the pressure is too high, the brain is pushed through the holes. >> c push
+Under the falx. >> c falx
+Over the tentorium. The uncus presses the third nerve. One large pupil. >> c tent && c@"third" nerve && c@"pupil" pupil
+And the tonsils, in the foramen magnum. The breathing stops. >> c tons && c@"stops" stops && p .5
+@draw treat
+Part six. The treatment. >> c part && p .9
+Remember the jar. To lower the pressure, make one thing smaller. >> c rem && c@"smaller" small
+Less blood. Raise the head, and breathe a little faster, for a short time. >> c lessb && c@"Raise" raise && c@"faster" fast
+Less brain. Mannitol pulls the water out. >> c lessbr && c@"Mannitol" man
+Less {CSF|C S F}. A drain. >> c lessc && c@"drain" drain
+And the mass? Surgery. Only this really solves the problem. >> c mass && c@"Surgery" surg && p .4
+@draw traps
+Three traps. Never give water without salt. The brain swells more. >> c three && c@"water" water && c@"swells" sw
+Steroids help for a tumour, not for a stroke. >> c ster && c@"not" nots
+And the best way to measure is a drain in the ventricle. It measures, and it treats. >> c best && c@"measures" meas && c@"treats" treats && p .5
+@draw exam
+True, or false? >> c part && p .9
+The granulations make the {CSF|C S F}. >> c q1 && p 2.4
+False. They absorb it. >> c a1 && p .7
+Coughing raises the pressure, for a moment. >> c q2 && p 2.4
+True. And it is normal. >> c a2 && p .7
+A normal pressure in the skull means that the brain is safe. >> c q3 && p 2.4
+False. At the knee, one more drop is too much. >> c a3 && p .7
+A low blood pressure raises the pressure of the skull. >> c q4 && p 2.4
+False. This is the trap. >> c a4 && p .7
+In the Cushing triad, the heart is fast. >> c q5 && p 2.4
+False. It is slow. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The skull is a closed jar. If one grows, another must leave. >> c k1
+Two. Blood pressure, minus skull pressure. This feeds the brain. >> c k2
+Three. Carbon dioxide opens the vessels. >> c k3
+Four. High pressure, slow heart, irregular breathing. It is late. >> c k4
+Five. To treat, make one thing smaller. >> c k5 && p .5
+@draw end
+So, our baby? The clot was pushing the brain. >> c baby && c@"pushing" push
+The surgeon opened the jar. And the baby opened its eyes. >> c surg && c@"eyes" eyes && p 4.5

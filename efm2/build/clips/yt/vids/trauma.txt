@@ -1,0 +1,98 @@
+!title: Trauma, injuries and burns
+!sub: First Aid · Trauma, Injury and Burns
+!true: (1, 4)
+@draw hook
+A motorcycle crash. She is on the ground, with her helmet on. >> c crash && c@"helmet" helmet
+Someone wants to pull it off. Quick! >> c pull && p .3
+Stop. Her neck may be broken. >> c stop && c@"neck" neck
+And her leg? And her burned hand? >> c leg && c@"burned" burn
+The neck, the bone, the burn. >> c title && p 2.4
+@draw five
+Part one. The five letters, for trauma. >> c part && p .9
+You know A, B, C, D, E. In trauma, three letters change. >> c know && c@"three" three
+A. The airway, and the neck. You never forget the neck. >> c A && c@"neck" Aneck
+C. The circulation, and stop the bleeding outside. >> c C && c@"stop" Cstop
+E. Undress her completely. But keep her warm. >> c E && c@"warm" warm && p .4
+@draw pulses
+Your fingers can measure the pressure. >> c fingers
+You feel the pulse at the wrist? The pressure is at least eighty. >> c wrist && c@"eighty" p80
+In the groin, seventy. In the neck, sixty. >> c groin && c@"neck" neck
+Eight, seven, six. From the wrist, to the center. >> c e876
+Only the neck pulse? The pressure is very low. >> c only && p .4
+@draw hide
+And the blood? It hides in five places. The chest. The belly. Behind the belly. The thigh. And on the ground. >> c blood && c@"chest" h1 && c@"belly" h2 && c@"Behind" h3 && c@"thigh" h4 && c@"ground" h5
+Only one, you can see. >> c see && p .4
+@draw suspect
+Part two. The neck. >> c part && p .9
+The spine is a stack of plates. Inside, there is a cord. If one plate is broken, do not tilt the stack. >> c stack && c@"cord" cord && c@"broken" broken && c@"tilt" tilt
+When do you think of the neck? A fall from a height. Something heavy that crushes. A road, or a sport accident. >> c when && c@"fall" w1 && c@"heavy" w2 && c@"road" w3 && p .4
+@draw hold
+She is awake? Ask her not to move. If she fights, never force her. >> c awake && c@"never" force
+She does not answer? Kneel behind her head, and hold it still. In line with the body. >> c no && c@"Kneel" kneel && c@"line" line
+Then, a collar. Or a rolled blanket. And a long board, for the whole spine. >> c collar && c@"blanket" blanket && c@"board" board && p .4
+@draw helmet
+Part three. The helmet. On, or off? >> c part && p .9
+A motorcycle helmet comes off, before the hospital. It hides the airway, and it bends the neck. >> c off && c@"hides" hides && c@"bends" bends
+But two reasons to stop. The neck hurts, or tingles. Or an object is stuck in the helmet. >> c two && c@"hurts" r1 && c@"object" r2
+And you do not know how, or you are alone? Better wait. >> c alone && p .4
+@draw remove
+It takes two people. And one of them always holds the neck. >> c people && c@"always" always
+One. The first holds the helmet, in line. >> c s1
+Two. The second cuts the strap. >> c s2
+Three. The second takes the neck. One hand on the jaw, one hand behind the head. >> c s3 && c@"jaw" jaw && c@"behind" behind
+Four. The first pulls the helmet. Open it at the ears, then tilt it over the nose. >> c s4 && c@"ears" ears && c@"nose" nose
+Five. The first holds the head again. >> c s5 && p .5
+@draw quiz1
+Stop, and think. You take the helmet off, and she says, my neck tingles. >> c q
+Do you go on, or do you stop? >> c a && c@"stop" b && p 3
+Stop. It is an absolute contraindication. >> c ans && p .4
+@draw splint
+Part four. The broken bone. >> c part && p .9
+Take off the clothes, and look. Open wound? Cover it, dry and clean. >> c look && c@"Cover" cover
+Then, the splint. It must hold the joint above, and the joint below. Not only the bone. >> c splint && c@"above" above && c@"below" below && c@"only" only
+Check the pulse, the movement, and the feeling. Before. And after. >> c check && c@"movement" mov && c@"feeling" feel && c@"Before" before && c@"after" after && p .4
+@draw rice
+A sprain? Remember rice. {R|R}, {I|I}, {C|C}, {E|E}. >> c rice && c@"R" let
+Rest. Ice. Compression. Elevation. >> c R && c@"Ice" I && c@"Compression" C && c@"Elevation" E
+Be careful. In two old exams, the {I|I} is, immobilize. So learn both. >> c trap && c@"immobilize" immo && p .5
+@draw finger
+Part five. The lost finger. >> c part && p .9
+First, stop the bleeding of the hand. Then, think of the finger. >> c first && c@"finger" think
+One. A clean, wet dressing. >> c l1
+Two. A closed plastic bag. >> c l2
+Three. This bag, in another bag, with ice and water. >> c l3
+Cold, but never frozen. Never on the ice itself. >> c cold && c@"Never" never && p .4
+@draw stopfire
+Part six. The burn. >> c part && p .9
+First, stop the fire. Take her away. Her clothes burn? Roll on the ground, or use a blanket. >> c fire && c@"Take" away && c@"Roll" roll && c@"blanket" blank
+Take off the hot clothes, and the rings. A burned finger swells, and the ring cuts the blood. >> c hot && c@"rings" rings && c@"swells" swell && p .3
+@draw chem
+A chemical? Water, a lot of water. Ten minutes, or more. >> c chem && c@"Ten" ten
+Do not try to neutralize it. It makes heat, and it burns more. >> c neut && c@"heat" heat
+Hydrofluoric acid? Water, then a gel of calcium. Phosphorus? Keep it under water. In the air, it catches fire. And the eyes? Clean water. >> c hf && c@"calcium" ca && c@"Phosphorus" ph && c@"fire" phf && c@"eyes" eyes && p .4
+@draw cool
+Then, cool the burn. Cool water, for about thirty minutes. >> c cool && c@"thirty" thirty
+A big burn? Not too long. She can become too cold. >> c big && c@"cold" hypo
+You start after thirty minutes? It only helps the pain. >> c late && c@"pain" pain && p .5
+@draw exam
+Last part. True or false? >> c part && p .9
+A pulse at the wrist means at least eighty. >> c q1 && p 2.6
+True. Groin seventy, neck sixty. >> c a1 && p .5
+One person can pull the helmet off. >> c q2 && p 2.6
+False. Two people. The neck is always held. >> c a2 && p .5
+You put the cut finger on ice. >> c q3 && p 2.6
+False. Wet dressing, bag, then ice and water. >> c a3 && p .5
+A splint holds the joint above and the joint below. >> c q4 && p 2.6
+True. And you check the pulse, before and after. >> c a4 && p .5
+On an acid burn, you put a base. >> c q5 && p 2.6
+False. Only water. Ten minutes, or more. >> c a5 && p .6
+@draw recap
+Keep five things. >> c keep
+One. Wrist eighty, groin seventy, neck sixty. >> c k1
+Two. A big shock? Hold the neck, in line. >> c k2
+Three. The helmet, two people. The neck hurts? Stop. >> c k3
+Four. Splint the two joints. Check before, and after. >> c k4
+Five. A burn? Stop the fire, rings off, and cool water. >> c k5 && p .5
+@draw end
+And our motorcyclist? Two people. Four hands. The helmet is off, and the neck did not move. >> c moto && c@"helmet" off && c@"move" nomove
+Two months later, she walks. >> c walks && p 4.5

@@ -1,0 +1,130 @@
+!title: The endocrine system
+!sub: Vital Functions · Endocrine function
+!true: (3,5)
+@draw hook
+This patient is in shock. The blood pressure is very low. >> c bed && c@"low" low
+He gets litres of water. He gets strong drugs. >> c water && c@"drugs" drugs
+Nothing works. And it is strange. The heart is not even fast. >> c nothing && c@"strange" strange && c@"heart" slow && p .4
+The problem is very small. It sits on top of the kidney. >> c small && c@"top" top && p .4
+The endocrine system. >> c title && p 2.4
+@draw boss
+Part one. Who gives the orders? >> c part && p .9
+Think of a company. At the top, the boss. The hypothalamus. >> c comp && c@"hypothalamus" hypo
+Under the boss, the manager. A small gland, the pituitary. >> c man && c@"pituitary" pit
+The front of the pituitary commands the workers. The thyroid, the adrenal, the gonads, and the liver. >> c front && c@"thyroid" w1 && c@"adrenal" w2 && c@"gonads" w3 && c@"liver" w4
+When the workers make enough hormone, the hormone goes up, and says, stop. This is negative feedback. >> c fb && c@"stop" stop && c@"negative" neg && p .5
+And the back of the pituitary? It makes nothing. It is only a store. >> c rear && c@"store" store
+Two hormones wait there. {ADH|A D H}, and oxytocin. The hypothalamus made them. >> c two && c@"A D H" adh && c@"oxytocin" oxy && c@"made" made && p .5
+@draw broken
+So, when a hormone is low, ask one question. What does the manager do? >> c ask && c@"manager" man
+The manager shouts, and the gland does not answer. The gland is broken. It is primary. >> c shout && c@"broken" b1 && c@"primary" prim
+The manager is silent, so the gland sleeps. The manager is broken. It is secondary. >> c silent && c@"broken" b2 && c@"secondary" sec && p .5
+@draw adh
+Now {ADH|A D H}. Your blood is too salty, or you lost blood. >> c salty && c@"lost" lost
+{ADH|A D H} goes to the kidney, and opens water doors. The aquaporins two. >> c go && c@"doors" doors && c@"aquaporins" aqp
+The water comes back to the blood. Around fifteen litres a day. >> c back && c@"fifteen" l15
+Alcohol blocks {ADH|A D H}. So after a party, you run to the toilet. >> c alc && c@"run" run && p .4
+@draw gh
+Growth hormone. Stress, low sugar, and amino acids wake it up. >> c gh && c@"Stress" s1 && c@"low" s2 && c@"amino" s3
+Sugar, and free fatty acids, put it to sleep. >> c off && c@"Sugar" o1 && c@"fatty" o2
+It works with {IGF one|I G F one}, made by the liver. More bone, more muscle, and less fat. >> c igf && c@"bone" bone && c@"muscle" mus && c@"fat" fat && p .5
+@draw layers
+Part two. The stress gland. >> c part && p .9
+Here is the adrenal gland, on top of the kidney. Let's cut it. >> c show && c@"cut" cut
+Three layers, and a core. From outside to inside. Salt, sugar, sex. >> c three && c@"Salt" salt && c@"sugar" sugar && c@"sex" sex
+Outside, aldosterone, for the salt. In the middle, cortisol, for the sugar. Then, the sex hormones. >> c names && c@"aldosterone" aldo && c@"cortisol" cort && c@"hormones" andro
+And in the core, adrenaline. >> c core && c@"adrenaline" adre && p .4
+@draw aldo
+Aldosterone has another boss. The kidney. Less blood arrives, so the kidney makes renin. Then, angiotensin two. >> c kid && c@"Less" less && c@"renin" renin && c@"angiotensin" ang
+Or the potassium is too high. That is also a call. >> c pot
+What does it do? It keeps sodium, and water. And it throws out potassium, and acid. >> c does && c@"sodium" na && c@"water" h2o && c@"potassium" k && c@"acid" acid && p .5
+@draw cort
+Cortisol is for the long stress. It breaks the muscle, to make sugar. >> c long && c@"muscle" mus && c@"sugar" sug
+It moves the fat to the belly. It takes calcium from the bone. >> c fat && c@"calcium" bone
+It calms the immune system. That is why we use it as a drug. >> c imm && c@"drug" drug
+And the most important. It helps noradrenaline to hold the blood pressure. Remember this. >> c hold && c@"pressure" bp && c@"Remember" rem && p .5
+@draw adren
+And adrenaline is for the short stress. A lion! The nerves press the button. >> c lion && c@"nerves" nerve
+The heart, the pressure, and the sugar go up. The bronchi open. And the gut stops. >> c up && c@"heart" heart && c@"pressure" bp && c@"sugar" sug && c@"bronchi" bro && c@"gut" gut && p .5
+@draw crisis
+Part three. The adrenal crisis. >> c part && p .9
+Now, take cortisol away. And add a stress. An infection, for example. >> c away && c@"stress" stress
+Adrenaline shouts at the vessels. Close! But without cortisol, the vessels do not listen. >> c shout && c@"Close" close && c@"listen" deaf
+They stay open, and the pressure falls. >> c open && c@"falls" fall
+In the blood, sodium goes down. Potassium goes up. And sugar goes down. >> c blood && c@"sodium" na && c@"Potassium" k && c@"sugar" glu && p .3
+Low pressure, and no fast heart. Now you know our patient. It is an adrenal crisis. >> c low && c@"patient" pat && c@"adrenal" name && p .6
+@draw types
+Who breaks the gland? Slowly, the immune system, tuberculosis, or {HIV|H I V}. >> c who && c@"immune" imm && c@"tuberculosis" tb && c@"H I V" hiv
+Fast, a bleeding inside the gland, or a sepsis. >> c fast && c@"sepsis" sep
+In primary disease, the gland is destroyed. Cortisol is low, and aldosterone too. So the potassium is high. >> c prim && c@"aldosterone" aldo && c@"high" high
+In secondary, only cortisol is low. The potassium is normal. >> c sec && c@"normal" norm
+And the classic trap. The patient takes steroids for months. The gland falls asleep. Then he stops, suddenly. >> c trap && c@"asleep" asleep && c@"stops" stops && p .5
+@draw care
+So, what do you do, in the first hour? Airway, breathing, circulation. And salt water. >> c abc && c@"Airway" a && c@"breathing" b && c@"circulation" cc && c@"salt" salt
+Take blood, for cortisol, and {ACTH|A C T H}. >> c take
+And give hydrocortisone. Now. Do not wait for the result. >> c hydro && c@"Now" now && c@"wait" wait && p .6
+@draw quiz1
+Stop, and think. Cortisol is low, and {ACTH|A C T H} is very high. Who is broken? The gland, or the pituitary? >> c q && c@"gland" a && c@"pituitary" b && p 2.6
+The gland. The manager shouts, and nobody answers. It is primary. >> c ans && p .7
+@draw islet
+Part four. The sugar. >> c part && p .9
+Behind the stomach, the pancreas. Inside, small islands of cells. >> c panc && c@"islands" isl
+Beta cells make insulin. Alpha cells make glucagon. And delta cells make somatostatin. It slows down the two others. >> c beta && c@"Alpha" alpha && c@"delta" delta && c@"slows" slow
+You eat. The blood is full of sugar. But the sugar is outside, and the cell is closed. >> c eat && c@"outside" out && c@"closed" closed
+Insulin is the key. The door opens, and the sugar goes in. >> c key && c@"opens" opens && p .3
+Hours later, you are hungry. Glucagon goes to the liver, and the sugar goes out. >> c hungry && c@"liver" liver && c@"goes out" gout && p .5
+@draw scale
+Only one hormone lowers the sugar. Insulin. >> c one && c@"Insulin" ins
+Against it, four. Glucagon, cortisol, adrenaline, and growth hormone. >> c four && c@"Glucagon" g1 && c@"cortisol" g2 && c@"adrenaline" g3 && c@"growth" g4 && p .6
+@draw dka
+Part five. No insulin. >> c part && p .9
+No insulin, no key. The blood is full of sugar, but the cells are starving. >> c nokey && c@"full" full && c@"starving" starv
+So the body burns its fat. And burning fat makes ketones. Ketones are acid. >> c burn && c@"ketones" ket && c@"acid" acid
+This is diabetic ketoacidosis. >> c name && p .4
+The sugar goes into the urine, and it pulls the water with it. So the patient is very dry. >> c urine && c@"pulls" pulls && c@"dry" dry
+He breathes deep, and fast, to throw the acid out. This is Kussmaul breathing. And his breath smells like fruit. >> c breath && c@"Kussmaul" kuss && c@"fruit" fruit && p .5
+@draw trap
+Here is the big trap. Potassium. >> c trap && c@"Potassium" pot
+Acid pushes it out of the cells. So in the blood, it looks high. >> c push && c@"high" high
+But the urine takes it away. So in the body, there is not much left. >> c lose && c@"left" left
+You give water, and insulin. The potassium goes back into the cells, and in the blood it falls. So watch it. >> c give && c@"insulin" ins && c@"falls" falls && c@"watch" watch
+And go slowly. If you go too fast, the brain swells. >> c slow && c@"brain" brain && c@"swells" swell && p .5
+@draw thy
+Part six. The accelerator. >> c part && p .9
+In the neck, a butterfly. The thyroid. It makes {T4|T four}. >> c neck && c@"thyroid" name && c@"T four" t4
+Inside the cell, {T4|T four} becomes {T3|T three}. {T3|T three} goes into the nucleus, and says, faster. >> c conv && c@"T three" t3 && c@"nucleus" nuc && c@"faster" fast
+More energy, more oxygen, more heat. In every organ. >> c more && c@"every" every && p .5
+@draw hyper
+Too much hormone. The heart is fast, and the hands shake. >> c much && c@"heart" heart && c@"hands" hands
+She eats a lot, but she loses weight. She is always hot. >> c eats && c@"weight" weight && c@"hot" hot
+The eyes come out, and the neck is big. Often, it is Graves disease. >> c eyes && c@"neck" neck && c@"Graves" graves && p .4
+@draw storm
+Then comes an infection, or a surgery. And it is the storm. >> c trig && c@"surgery" surg && c@"storm" storm
+The heart goes above one hundred and forty. The fever can go above forty one. >> c hr && c@"fever" fev && p .3
+Cool her fast. And close four locks. >> c cool && c@"locks" locks
+One. The effect on the heart. A beta blocker. >> c l1
+Two. The synthesis. {PTU|P T U}. >> c l2
+Three. The change from {T4|T four} to {T3|T three}. Dexamethasone. >> c l3
+Four. The release. Iodine. But always after {PTU|P T U}. Never before. >> c l4 && c@"after" after && p .6
+@draw exam
+True, or false? >> c part && p .9
+The posterior pituitary makes {ADH|A D H}. >> c q1 && p 2.4
+False. It only stores it. The hypothalamus makes it. >> c a1 && p .7
+In an adrenal crisis, the pressure is low, and the heart is very fast. >> c q2 && p 2.4
+False. The heart is not fast. This is the clue. >> c a2 && p .7
+A high potassium says, primary. >> c q3 && p 2.4
+True. Aldosterone is gone too. >> c a3 && p .7
+In ketoacidosis, the body has too much potassium. >> c q4 && p 2.4
+False. It is high in the blood, but low in the body. >> c a4 && p .7
+In the thyroid storm, iodine comes after {PTU|P T U}. >> c q5 && p 2.4
+True. First the synthesis, then the release. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Enough hormone, and the boss stops. Negative feedback. >> c k1
+Two. From outside to inside. Salt, sugar, sex. >> c k2
+Three. Shock, without a fast heart. Give hydrocortisone, now. >> c k3
+Four. Ketoacidosis. Water, insulin, and watch the potassium. >> c k4
+Five. The storm. Effect, synthesis, conversion, release. >> c k5 && p .5
+@draw end
+And our patient? Someone thought of the small gland, on top of the kidney. >> c pat && c@"small" small
+One syringe of hydrocortisone. And the pressure comes back. >> c syr && c@"pressure" bp && p 4.5

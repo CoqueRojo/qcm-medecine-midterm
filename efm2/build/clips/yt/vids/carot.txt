@@ -1,0 +1,61 @@
+!title: The external carotid artery
+!sub: Anatomy 3 · Maxillofacial 3
+!true: (1, 3)
+@draw hook
+Put two fingers on your jaw. In front of the big muscle that chews. Do you feel it? >> c put && c@"muscle" mus && c@"feel" fee && p .4
+This is the facial artery. One of eight sisters. And one mother feeds them all. >> c fac && c@"eight" eig && c@"mother" mot && p .2
+The external carotid artery. >> c title && p .2
+Maxillofacial anatomy, chapter three. >> c chap && p 1.8
+@draw course
+Part one. The road. >> c part && p .9
+In the neck, the common carotid divides. Where? At the upper border of the thyroid cartilage. >> c com && c@"Where" whe && c@"thyroid" thy
+The internal carotid goes to the brain. It gives nothing in the neck. The external carotid feeds the face. >> c int && c@"nothing" not && c@"external" ext
+It climbs, enters the parotid gland, and stops behind the neck of the mandible. There, it divides in two. >> c cli && c@"parotid" par && c@"mandible" man && c@"divides" div
+Between the two carotids, remember one nerve. The ninth. And in front, the twelfth crosses. >> c bet && c@"ninth" nin && c@"twelfth" twe && p .5
+@draw eight
+Part two. Eight branches. >> c part && p .9
+Three go forward. The superior thyroid. The lingual. The facial. >> c thr && c@"superior thyroid" sth && c@"lingual" lin && c@"facial" fac
+Two go back. The occipital. The posterior auricular. >> c two && c@"occipital" occ && c@"auricular" aur
+One goes inside. The ascending pharyngeal. The smallest. >> c one && c@"pharyngeal" pha && c@"smallest" sma
+And two are the end. The superficial temporal. And the maxillary. >> c end && c@"temporal" tem && c@"maxillary" max
+Three, two, one, two. Eight. >> c cou && c@"Eight" eig && p .5
+@draw front
+Part three. The three in front. >> c part && p .9
+The superior thyroid goes down, to the thyroid, and the larynx. >> c sth && c@"larynx" lar
+The lingual starts at the hyoid bone. It feeds the tongue. >> c lin && c@"tongue" ton
+The facial passes behind the submandibular gland. Then it turns around the jaw, in front of the masseter. That is where you feel it. >> c fac && c@"jaw" jaw && c@"feel" fee
+It runs to the corner of the mouth, and ends next to the nose. The angular artery. >> c cor && c@"nose" nos && c@"angular" ang && p .5
+@draw temple
+Part four. The two at the end. >> c part && p .9
+The superficial temporal climbs in front of the ear. You can feel it too. It feeds the side of the head. >> c tem && c@"feel" fee && c@"side" sid
+The maxillary is the larger one. It goes deep, behind the jaw. >> c max && c@"larger" lar && c@"deep" dee && p .5
+@draw maxil
+One muscle cuts it in three parts. The lateral pterygoid. Before, on, and after. >> c mus && c@"pterygoid" pte && c@"Before" bef && c@"on" on && c@"after" aft
+Before. The middle meningeal artery, for the dura. And the inferior alveolar artery, for the lower teeth. >> c one && c@"meningeal" men && c@"alveolar" alv
+On the muscle. The chewing muscles. >> c two
+After. The upper teeth, the palate, and the nose. The sphenopalatine artery. >> c thr && c@"palate" pal && c@"nose" nos && c@"sphenopalatine" sph && p .5
+@draw quiz1
+Stop, and think. The larger terminal branch is... the maxillary artery, or the superficial temporal? >> c q && c@"the maxillary" a && c@"or the superficial" b && p 2.6
+The maxillary artery. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+The external carotid starts at the upper border of the thyroid cartilage. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The lingual artery comes from the internal carotid. >> c q2 && p 2.4
+False. The external. >> c a2 && p .7
+The middle meningeal artery comes from the maxillary artery. >> c q3 && p 2.4
+True. >> c a3 && p .7
+The facial artery is a terminal branch. >> c q4 && p 2.4
+False. It is an anterior branch. >> c a4 && p .7
+The internal carotid gives many branches in the neck. >> c q5 && p 2.4
+False. None. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Start, thyroid cartilage. End, neck of the mandible. >> c k1
+Two. Three in front. Superior thyroid, lingual, facial. >> c k2
+Three. The end. Superficial temporal, and maxillary. >> c k3
+Four. The facial artery. In front of the masseter. >> c k4
+Five. Middle meningeal. First part of the maxillary. >> c k5 && p .5
+@draw end
+So, two fingers on your jaw again. >> c two
+Hello, sister number three. >> c hel && p 4.5

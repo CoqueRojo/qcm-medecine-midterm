@@ -1,0 +1,130 @@
+!title: The middle ear
+!sub: Anatomy 3 · ENT
+@draw hook
+Put your head under water. Someone calls you. >> c@"under" under && c@"calls" call && p .7
+You hear almost nothing. >> c nothing && p .6
+Sound in the air does not enter a liquid well. It bounces off. >> c@"does not" hit && c@"bounces" bounce
+But your inner ear is full of liquid. >> c inner && c@"liquid" liquid
+So, how do you hear me now? >> c how && p 1
+Between the air and the liquid, there is a small machine. >> c between && c@"machine" machine
+The middle ear. >> c title && p 2.6
+@draw journey
+Follow the sound. It enters the canal, and it hits a thin wall, the eardrum. >> c@"enters" enter && c@"eardrum" drum
+The eardrum moves, and it pushes three small bones. >> c@"moves" moves && c@"three" bones
+And the last bone pushes the liquid of the inner ear. >> c@"last" last && c@"liquid" liquid
+That is the whole idea. Now, we learn the place, piece by piece. >> c idea && p .7
+@draw spaces
+Part one. A box full of air. >> c part && p .9
+The middle ear is three spaces in the temporal bone. >> c three
+In the centre, the tympanic cavity. The three bones are here. >> c@"tympanic" cavity && c@"bones" bones
+Behind it, the mastoid cells, like a honeycomb. >> c@"mastoid" mastoid
+And in front, the Eustachian tube. It goes down to the back of the nose. >> c@"Eustachian" tube && c@"down" down && c@"nose" nose
+The same air fills the three. >> c air && p .7
+@draw size
+The tympanic cavity is a box with six walls. >> c box && c@"six" six
+It is fifteen millimeters long, and fifteen to seven millimeters high. >> c@"fifteen" long && c@"fifteen to" high
+But look, it is very narrow. Only three to six millimeters. >> c@"narrow" turn && c@"three" narrow
+And if you cut it from the front, it looks like a red blood cell, thin in the middle. >> c@"cut" cut && c@"red" cell && p .6
+@draw floors
+The box has three floors. >> c three
+The attic is above the eardrum. Its real name is the epitympanum. >> c attic && c@"epitympanum" epi
+The middle floor faces the eardrum. It is the mesotympanum. >> c middle && c@"mesotympanum" meso
+And the low floor is below the eardrum. The hypotympanum. >> c low && c@"hypotympanum" hypo && p .7
+@draw walls
+Part two. The six walls. >> c part && p .9
+It is the most tested question of this chapter. So let us stand inside the box. >> c tested && c@"stand" stand
+The outside wall is behind you. Most of it is the eardrum. >> c outside && c@"eardrum" drum
+Now, turn around, and look up. The roof is the tegmen tympani. >> c up && c@"tegmen" tegmen
+This bone is very thin. Just above it, the meninges, and the brain. >> c@"thin" thin && c@"meninges" brain
+Look down. Under the floor, there is the bulb of the jugular vein. >> c down && c@"bulb" jugular
+Sometimes the bone is missing, and the vein is just under the mucosa. >> c@"missing" missing
+In front, the internal carotid artery. >> c front && c@"carotid" carotid
+And two canals. The tensor tympani, above. And the Eustachian tube, below. >> c@"tensor" tensor && c@"Eustachian" tube
+Behind, the mastoid. A small door opens high on this wall. It is the aditus. >> c back && c@"mastoid" mastoid && c@"door" aditus
+Under it, a small pyramid, for the stapedius muscle. And the facial nerve goes down here. >> c@"pyramid" pyramid && c@"facial" facial
+And in front of your eyes, the inside wall. Behind it, the inner ear. So we call it the labyrinthine wall. >> c inside && c@"inner" inner && c@"labyrinthine" labyrinthine
+In the middle, there is a bump, the promontory. It is made by the cochlea. >> c@"promontory" promontory && c@"cochlea" cochlea
+Above it, the oval window, closed by the stapes. Below it, the round window, closed by a thin membrane. >> c@"oval" oval && c@"stapes" stapes && c@"round" round && c@"membrane" membrane
+And higher, the canal of the facial nerve, and the lateral semicircular canal. >> c@"facial" canal7 && c@"lateral" lscc
+And on the promontory, a small net of nerves. The tympanic plexus. >> c@"net" plexus && p .7
+@draw walk
+One more time, faster. Up, the brain. >> c@"Up" up && p .25
+Down, the jugular vein. >> c down && p .25
+In front, the carotid, and the tube. >> c front && p .25
+Behind, the mastoid. >> c back && p .25
+Inside, the labyrinth. >> c inside && p .25
+Outside, the eardrum. >> c outside && p .8
+@draw quiz1
+Stop, and think. The medial wall. Is it the mastoid wall, or the labyrinthine wall? >> c q && c@"mastoid" a && c@"labyrinthine" b && p 3.3
+The labyrinthine wall. The mastoid is behind. >> c ans && c@"mastoid" behind && p .8
+@draw drum
+Part three. The eardrum. >> c part && p .9
+This is what a doctor sees in your ear. >> c see
+It is an oval, ten by nine millimeters. It is pearly white, and we can almost see through it. >> c@"ten" size && c@"pearly" pearly
+The doctor looks for two things. The handle of the malleus. And the cone of light. >> c@"handle" handle && c@"cone" cone && p .6
+Now, let us open it. The eardrum has three layers. >> c open && c@"three" three
+Skin, on the outside. >> c skin
+A fibrous layer, in the middle. >> c fibrous
+And mucosa, on the inside. >> c mucosa && p .6
+Most of the drum is tight. It is the pars tensa. >> c@"tight" tense && c@"pars" tensa
+But at the top, there is a small part with no fibrous layer. So it is loose. It is the pars flaccida. >> c@"small" hole && c@"loose" loose && c@"pars" flaccida && p .8
+@draw bones
+Part four. Three bones, like a chain. >> c part && p .9
+First, the malleus. It has a head, a neck, and a handle. The handle is held in the eardrum. >> c@"malleus" malleus && c@"head" mhead && c@"neck" mneck && c@"handle" mhandle && c@"held" held
+Then, the incus. It has a body, a short process, and a long process. >> c@"incus" incus && c@"body" ibody && c@"short" ishort && c@"long" ilong
+And the stapes. It has a head, two legs, and a footplate. It sits in the oval window. >> c@"stapes" stapes && c@"head" shead && c@"legs" slegs && c@"footplate" sfoot && c@"oval" soval
+Two milligrams. It is the smallest bone of your body. >> c mg && p .6
+Three bones, but only two joints. >> c two
+Malleus with incus. The incudomalleolar joint. >> c j1
+And incus with stapes. The incudostapedial joint. >> c j2
+The malleus never touches the stapes. It is a classic trap at the exam. >> c never && p .8
+@draw machine
+Now, watch the machine. >> c watch
+The eardrum pushes the malleus. The malleus moves the incus. And the incus pushes the stapes. >> c@"pushes" s1 && c@"moves" s2 && c@"incus pushes" s3 && p .8
+This chain is a lever. It makes the push stronger. >> c@"lever" lever && c@"stronger" stronger
+And the eardrum is large, but the oval window is very small. >> c@"large" large && c@"oval" small
+Think of a shoe. A flat shoe does not hurt the floor. But a thin heel, with the same weight, makes a hole. >> c shoe && c@"flat" flat && c@"thin" heel && c@"hole" hole
+So a big wall in the air pushes a small window in the liquid. And now, the sound can enter. >> c so && c@"small" win && c@"enter" enter && p .8
+@draw muscles
+Part five. Two small muscles. >> c part && p .9
+For this, we look at the chain from above. >> c above
+The tensor tympani comes from the front. It pulls the handle of the malleus, and the eardrum becomes tight. >> c@"tensor" tensor && c@"pulls" tpull && c@"tight" tight
+Its nerve is the mandibular nerve, {V3|V three}. >> c@"mandibular" v3 && p .6
+The stapedius comes from the back, out of the pyramid. It pulls the stapes. >> c@"stapedius" staped && c@"pyramid" pyr && c@"pulls" spull
+Its nerve is the facial nerve, number seven. >> c@"facial" vii && p .6
+When a sound is too loud, the stapedius tilts the stapes, and less sound goes in. >> c@"loud" loud && c@"tilts" tilt && c@"less" less
+This is the acoustic reflex. It protects the inner ear. >> c reflex && c@"protects" protect
+So if the facial nerve is paralysed, normal sounds become too loud. >> c@"paralysed" para && c@"too loud" hyper && p .8
+@draw tube
+Part six. The tube, and the mastoid. >> c part && p .9
+You are in a plane. It goes up, and your ear is blocked. >> c plane && c@"up" climb && c@"blocked" blocked
+The pressure is not the same on the two sides, so the eardrum is pushed out. >> c@"pressure" press && c@"pushed" bulge
+You swallow. The tube opens, the air passes, and it is finished. >> c swallow && c@"opens" opens && c@"passes" passes && c@"finished" ok && p .7
+The tube goes down, forward, and inward, to the nasopharynx. >> c path && c@"nasopharynx" naso
+It is thirty one to thirty eight millimeters long. >> c len
+First bone, then cartilage. So it is an osseo-cartilaginous tube. >> c@"bone" bone && c@"cartilage" cart && c@"osseo" osseo
+It has three jobs. It keeps the same pressure. It protects the ear. And it drains the ear. >> c jobs && c@"pressure" job1 && c@"protects" job2 && c@"drains" job3
+But germs can take the same road. This is how a cold climbs to the ear. >> c germs && c@"climbs" gclimb && p .6
+And behind the cavity, the mastoid. The largest cell is the antrum. >> c mastoid && c@"antrum" antrum
+All the cells open into each other, and into the cavity, by the aditus. >> c cells && c@"aditus" aditus && p .8
+@draw exam
+Last part. True or false? >> c part && p .9
+The malleus has a joint with the stapes. >> c q1 && p 2.4
+False. The malleus only touches the incus. >> c a1
+The Eustachian tube opens in the floor. >> c q2 && p 2.4
+False. It opens in the front wall. >> c a2
+The pars flaccida has no fibrous layer. >> c q3 && p 2.4
+True. It has only skin, and mucosa. >> c a3
+The stapes closes the round window. >> c q4 && p 2.4
+False. It closes the oval window. >> c a4
+The stapedius works with the facial nerve. >> c q5 && p 2.4
+True. And the tensor tympani, with {V3|V three}. >> c a5 && p .8
+@draw recap
+Before you go, keep five things. >> c keep
+One. Up the brain, down the jugular, front the carotid and the tube, back the mastoid, inside the labyrinth. >> c k1 && c@"Up" w1 && c@"down" w2 && c@"front" w3 && c@"back" w4 && c@"inside" w5
+Two. Three bones, and two joints. >> c k2
+Three. The eardrum has three layers, but the pars flaccida has no fibrous layer. >> c k3
+Four. Tensor tympani, {V3|V three}. Stapedius, seven. >> c k4
+Five. The tube is bone and cartilage, and it opens in the front wall. >> c k5 && p .8
+@draw end
+Next time, we follow the sound into the liquid. The inner ear. >> c next && c@"inner" inner

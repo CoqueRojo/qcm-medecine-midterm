@@ -1,0 +1,73 @@
+!title: The physiology of vision
+!sub: Physiology 2 · Neurophysiology 5
+!true: (3, 5)
+@draw hook
+Your grandfather reads a message. He moves the phone away. And away again. >> c gra && c@"away" awa && c@"again" aga && p .2
+You take it, and you read it, very close. >> c you && c@"close" clo && p .3
+What did his eye lose? >> c wha && p .5
+Vision. >> c title && p .3
+Neurophysiology, chapter five. >> c chap && p 1.8
+@draw camera
+Part one. The camera. >> c part && p .9
+The light enters. The cornea bends it the most. But the cornea cannot change. >> c lig && c@"cornea" cor && c@"cannot" can
+Behind, the lens. It is weaker, but it can change its shape. >> c len && c@"shape" sha
+The picture lands on the retina. And it is upside down. >> c pic && c@"upside" ups && p .3
+In the front, a clear water feeds the cornea and the lens. If it cannot go out, the pressure goes up, and it crushes the optic nerve. This is glaucoma. >> c wat && c@"cannot" blo && c@"pressure" prs && c@"glaucoma" gla && p .5
+@draw near
+Part two. Near, and far. >> c part && p .9
+Look at something near. The ciliary muscle contracts. >> c loo && c@"contracts" con
+So the small ropes, the zonules, become loose. >> c rop && c@"zonules" zon && c@"loose" loo2
+And the lens becomes round. More power. >> c rou && c@"power" pow && p .3
+Far away, the opposite. The muscle relaxes, the ropes pull, the lens is flat. >> c far && c@"relaxes" rel && c@"pull" pul && c@"flat" fla && p .3
+And for near, three things together. A round lens, the eyes turn in, and small pupils. >> c thr && c@"round" t1 && c@"turn" t2 && c@"pupils" t3 && p .5
+@draw blur
+Part three. When it is blurred. >> c part && p .9
+Myopia. The light stops in front of the retina. We need a hollow lens. Minus. >> c myo && c@"front" fro && c@"hollow" hol && c@"Minus" min
+Hyperopia. The light goes behind. We need a round lens. Plus. >> c hyp && c@"behind" beh && c@"round" rou && c@"Plus" plu
+Astigmatism. The cornea is like an egg, not like a ball. We use a cylinder. >> c ast && c@"egg" egg && c@"cylinder" cyl
+And presbyopia is age. The lens is hard. It does not become round any more. >> c pre && c@"hard" har && p .5
+@draw pupil
+Part four. The pupil. >> c part && p .9
+Put a light in one eye. Both pupils become small. >> c lig && c@"Both" bot
+The message goes in by nerve two, and comes out by nerve three. >> c two && c@"two" n2 && c@"three" n3
+Parasympathetic, small. Sympathetic, big. >> c par && c@"Sympathetic" sym && p .5
+@draw film
+Part five. The film. >> c part && p .9
+Rods work at night, without color. Cones work in the day. They see color, and details. >> c rod && c@"Cones" con && c@"color, and" clr
+In the center, the fovea. Only cones. Here, you read. >> c fov && c@"read" rea
+And where the nerve goes out, there are no cells. The blind spot. >> c bli && c@"blind" bs && p .5
+@draw dark
+Now, a strange thing. In the dark, this cell is awake. It speaks, with glutamate. >> c str && c@"awake" awk && c@"glutamate" glu
+Light comes. {Cyclic GMP|Cyclic G M P} falls. The sodium doors close. >> c lig && c@"Cyclic" gmp && c@"close" clo
+So the cell becomes more negative. It hyperpolarizes. And it speaks less. >> c neg && c@"hyperpolarizes" hyp && c@"less" les && p .5
+@draw quiz1
+Stop, and think. Light falls on a rod. What does the rod do? It depolarizes, or it hyperpolarizes? >> c q && c@"It depolarizes" a && c@"or" b && p 2.6
+It hyperpolarizes. Light closes the doors. >> c ans && p .7
+@draw way
+Part six. To the brain. >> c part && p .9
+Rod, or cone. Then the bipolar cell. Then the ganglion cell. This one makes the first action potentials. >> c rod && c@"bipolar" bip && c@"ganglion" gan && c@"first" fir && p .3
+At the chiasm, the fibres from the side of the nose cross. >> c chi && c@"cross" crs
+Then the thalamus, and the back of the brain. So all that is on your left, your right brain sees it. >> c tha && c@"back" occ && c@"left" lef && p .5
+@draw exam
+True, or false? >> c part && p .9
+The lens bends the light the most. >> c q1 && p 2.4
+False. The cornea. >> c a1 && p .7
+Myopia needs a plus lens. >> c q2 && p 2.4
+False. Minus. >> c a2 && p .7
+To see near, the ciliary muscle contracts. >> c q3 && p 2.4
+True. The zonules are loose, and the lens is round. >> c a3 && p .7
+Rods give the first action potentials. >> c q4 && p 2.4
+False. The ganglion cells do. >> c a4 && p .7
+Light in the right eye makes the left pupil small. >> c q5 && p 2.4
+True. Always the two together. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Near. Muscle contracts, zonules loose, lens round. >> c k1
+Two. Myopia, minus. Hyperopia, plus. >> c k2
+Three. The light reflex. In by two, out by three. >> c k3
+Four. Rods for the night. Cones for color. Light hyperpolarizes them. >> c k4
+Five. The nose side crosses. Left goes to the right brain. >> c k5 && p .5
+@draw end
+And your grandfather? His lens is hard now. It cannot become round. >> c and && c@"hard" har && c@"cannot" can
+A simple pair of glasses does the job. >> c gla && c@"glasses" gl && p .3
+And now, he reads everything. Even your messages. >> c now && c@"Even" eve && p 4.5

@@ -1,0 +1,63 @@
+!title: Hormones of the adrenal medulla
+!sub: Clinical Biochemistry 3
+!true: (1, 3)
+@draw hook
+A dog runs at you! >> c dog && p .2
+Your heart jumps. Your eyes open. You breathe better. In one second! >> c hea && c@"eyes" eye && c@"breathe" bre && c@"second" sec && p .2
+Who did this? Two small glands, on your kidneys. >> c who && c@"glands" gla && p .3
+Hormones of the adrenal medulla. >> c title && p .3
+Clinical biochemistry, chapter three. >> c chap && p 1.6
+@draw family
+Part one. The family. >> c part && p .9
+Three sisters. Adrenaline, noradrenaline, and dopamine. The catecholamines. >> c thr && c@"Adrenaline" adr && c@"noradrenaline" nor && c@"dopamine" dop && c@"catecholamines" cat
+In an adult, the medulla makes eighty percent of adrenaline. >> c adu && c@"eighty" eig
+And noradrenaline is not only here. It is in the nerves too! >> c not1 && c@"nerves" ner && p .5
+@draw chain
+Part two. One chain. >> c part && p .9
+Phenylalanine. Tyrosine. Dopa. Dopamine. Noradrenaline. Adrenaline. >> c phe && c@"Tyrosine" tyr && c@"Dopa" dpa && c@"Dopamine" dop && c@"Noradrenaline" nor && c@"Adrenaline" adr && p .3
+The start is an amino acid. Not cholesterol! >> c sta && c@"cholesterol" cho
+The brake is here. Tyrosine hydroxylase, from tyrosine to dopa. >> c bra && c@"hydroxylase" hyd
+And the last enzyme is {PNMT|P N M T}. It makes adrenaline. >> c las && c@"P" pnm && p .5
+@draw alarm
+Part three. Who rings the alarm? >> c part && p .9
+Low blood pressure. Low oxygen. High carbon dioxide. Low sugar. Cold. Pain. Stress. >> c low && c@"oxygen" oxy && c@"carbon" car && c@"sugar" sug && c@"Cold" cold && c@"Pain" pai && c@"Stress" str
+Not high sugar! Not fever! Not high blood pressure! >> c not1 && c@"fever" fev && c@"pressure" prs && p .5
+@draw act
+Part four. Run, or fight. >> c part && p .9
+The heart is faster, and stronger. >> c hea && c@"stronger" stg
+Blood goes to the muscles. And it leaves the skin, and the gut. >> c mus && c@"leaves" lev
+The bronchi open. The pupils open. The uterus and the bladder wall relax. >> c bro && c@"pupils" pup && c@"uterus" ute
+Renin goes up. Sugar goes up. Fat burns. And the body makes heat. >> c ren && c@"Sugar" sug && c@"Fat" fat && c@"heat" het && p .5
+@draw quiz1
+Stop, and think. Which one rings the alarm? Low sugar, or high sugar? >> c q && c@"Low" a && c@"high" b && p 2.6
+Low sugar. The brain is hungry. >> c ans && p .7
+@draw trash
+Part five. The trash. >> c part && p .9
+An enzyme, {COMT|C O M T}, makes metanephrines. >> c enz && c@"C" com && c@"metanephrines" met
+Then, in the urine, {VMA|V M A}. >> c the && c@"V" vma && p .5
+@draw tumor
+Part six. Two tumors. >> c part && p .9
+Pheochromocytoma. An adult. In the medulla. Ninety percent are benign. High blood pressure, in attacks. You measure metanephrines. >> c phe && c@"adult" adu && c@"medulla" med && c@"benign" ben && c@"pressure" prs && c@"metanephrines" met && p .3
+Neuroblastoma. A child. It is malignant. It makes dopamine, not adrenaline. You measure {VMA|V M A}, in the urine. >> c neu && c@"child" chi && c@"malignant" mal && c@"dopamine" dop && c@"V" vma && p .5
+@draw exam
+True, or false? >> c part && p .9
+The precursor is phenylalanine. >> c q1 && p 2.4
+True. Not cholesterol. >> c a1 && p .9
+Noradrenaline is the first hormone of the medulla. >> c q2 && p 2.4
+False. Adrenaline. >> c a2 && p .7
+They relax the uterus, and open the bronchi. >> c q3 && p 2.4
+True. >> c a3 && p .9
+Pheochromocytoma is often malignant. >> c q4 && p 2.4
+False. Ninety percent are benign. >> c a4 && p .7
+Neuroblastoma is mostly in the adrenal medulla. >> c q5 && p 2.4
+False. Only one in three. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Phenylalanine, tyrosine, dopa, and three sisters. >> c k1
+Two. Adrenaline, eighty percent. >> c k2
+Three. Pain, cold, low sugar, low pressure. >> c k3
+Four. Adult, benign, metanephrines. >> c k4
+Five. Child, malignant, {VMA|V M A}. >> c k5 && p .5
+@draw end
+The dog only wants to play. >> c dog
+And your heart slows down. Thank you, little glands. >> c hea && c@"glands" gla && p 4.5

@@ -1,0 +1,63 @@
+!title: Dysphagia, the food is stuck
+!sub: Semiology 1 · Digestive 3
+!true: (2, 5)
+@draw hook
+Six months ago, the meat did not pass. >> c six && c@"meat" mea && p .2
+Now, even the soup does not pass. And he is thin. >> c now && c@"soup" sou && c@"thin" thi && p .2
+This story already tells you the answer. >> c sto && p .3
+Dysphagia. The food is stuck. >> c title && p .3
+Digestive semiology, chapter three. >> c chap && p 1.6
+@draw word
+Part one. Ask, what do you mean? >> c part && p .9
+It does not pass well. Dysphagia. >> c pas && c@"Dysphagia" dys
+It passes, but it hurts. Odynophagia. >> c hur && c@"Odynophagia" ody
+A ball in the throat, but he eats well. Globus. >> c bal && c@"Globus" glo && p .5
+@draw high
+Part two. High, or low? >> c part && p .9
+High. He cannot start. He coughs, and the food comes out of his nose. >> c hig && c@"coughs" cou && c@"nose" nos
+Think of the nerves, the muscles, the throat. >> c ner && p .3
+Low. It is stuck behind the sternum. This is the esophagus. >> c low && c@"behind" beh && c@"esophagus" eso && p .5
+@draw hose
+Part three. Blocked, or not moving? >> c part && p .9
+Take a hose, and a pump. A stone grows in the hose. First, the big pieces stop. Later, the water stops too. >> c tak && c@"stone" sto && c@"big" big && c@"water" wat
+Solids, then liquids. Something blocks! >> c sol && c@"Something" som && p .3
+But if the pump is broken? Solids and liquids, from the first day. The muscle does not work. >> c but && c@"Solids" sol2 && c@"muscle" mus && p .5
+@draw quiz1
+Stop, and think. Solids and liquids, from the first day. A cancer, or achalasia? >> c q && c@"cancer" a && c@"achalasia" b && p 2.6
+Achalasia. The pump is broken. >> c ans && p .7
+@draw three
+Part four. Three big causes. >> c part && p .9
+Cancer. He is over fifty. He smokes, he drinks. From meat to soup, in a few months. And he loses weight. >> c can && c@"smokes" smo && c@"meat" mea && c@"loses" los
+A scar from the acid. Years of heartburn before. It is slow. Mostly solids. And he is not thin. >> c sca && c@"Years" yea && c@"Mostly" mos && c@"not" not2
+Achalasia. The door does not open, and nothing pushes. It comes, and it goes. Sometimes, water is worse than bread! >> c ach && c@"nothing" psh && c@"comes" com && c@"worse" wor && p .5
+@draw time
+And the time? Suddenly, during a meal. A bone, or a piece of meat. >> c tim && c@"bone" bon
+Worse every week. Something grows. >> c wee && c@"grows" gro
+It comes, and goes. The muscle. >> c cgo && c@"muscle" mus && p .5
+@draw test
+Part five. Alarm, and tests. >> c part && p .9
+Over fifty. More than five kilos lost. Anemia. Fast. Urgent! >> c fif && c@"five" kil && c@"Anemia" ane && c@"Fast" fas && c@"Urgent" urg
+The first test? Endoscopy, with biopsies. Always first. >> c fir && c@"Endoscopy" end && c@"first" alw
+Nothing blocks? Then, manometry. It measures the muscle. >> c ntb && c@"manometry" man && p .5
+@draw exam
+True, or false? >> c part && p .9
+Stuck behind the sternum. It is the throat. >> c q1 && p 2.4
+False. The esophagus. >> c a1 && p .7
+Solids first, then liquids. Something blocks. >> c q2 && p 2.4
+True. >> c a2 && p .9
+The first test is manometry. >> c q3 && p 2.4
+False. Endoscopy. >> c a3 && p .7
+In achalasia, you see a tumor. >> c q4 && p 2.4
+False. Nothing blocks. >> c a4 && p .7
+Acid can leave a scar that blocks the food. >> c q5 && p 2.4
+True. Peptic stenosis. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Cough and nose, high. Behind the sternum, low. >> c k1
+Two. Solids, then liquids. It is blocked. >> c k2
+Three. Both, from the first day. The muscle. >> c k3
+Four. Thin, and over fifty. Cancer. >> c k4
+Five. Endoscopy first. >> c k5 && p .5
+@draw end
+Meat, then soup, and weight loss. You know the word. >> c mea && c@"word" wor
+And you call for the endoscopy, today. >> c cal && p 4.5

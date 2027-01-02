@@ -1,0 +1,70 @@
+!title: From sugar to ATP
+!sub: Physiology 2 · Bioenergetics 2
+!true: (3, 5)
+@draw hook
+This is one sugar. If you burn it, it makes a flame. In one second, everything is lost. >> c one && c@"flame" fla && c@"lost" los
+But your cells burn it too. Slowly. And they keep the energy. >> c but && c@"Slowly" slo && c@"keep" kep && p .4
+From sugar, to {ATP|A T P}. >> c title && p 2.2
+@draw sugars
+Part one. The sugar on your plate. >> c part && p .9
+Table sugar is glucose with fructose. Milk sugar is glucose with galactose. And maltose is two glucose. >> c tab && c@"Milk" mil && c@"maltose" mal
+Each pair has its own scissors. Sucrase. Lactase. Maltase. And at the end, everything becomes glucose. >> c sci && c@"Sucrase" e1 && c@"Lactase" e2 && c@"Maltase" e3 && c@"everything" eve && p .5
+@draw nosci
+No lactase? The milk sugar goes down to the bacteria. They make gas. And your belly hurts. >> c nol && c@"bacteria" bac && c@"gas" gas && c@"hurts" hur
+And cellulose? It is a chain of glucose too. But humans have no scissors for it. So it gives fibre, not energy. >> c cel && c@"humans" hum && c@"fiber" fib && p .5
+@draw four
+Part two. Four steps. >> c part && p .9
+Glycolysis. Acetyl coenzyme {A|A}. The Krebs cycle. And the electron chain. >> c f1 && c@"Acetyl" f2 && c@"Krebs" f3 && c@"electron" f4
+The first one is outside the mitochondria. The others are inside. >> c fir && c@"inside" ins && p .4
+@draw glyc
+Glycolysis. In the cytoplasm. Glucose comes in. Hexokinase sticks a phosphate on it. Now it is trapped. >> c gly && c@"cytoplasm" cyt && c@"Hexokinase" hex && c@"trapped" tra
+Then it is like a small business. You pay two {ATP|A T P}. You win four. So you keep two. >> c bus && c@"pay" pay && c@"win" win && c@"keep" kep
+And glucose is cut in two pyruvates. All this, without oxygen. >> c cut && c@"without" wit && p .5
+@draw trucks
+But where is the rest of the energy? In the trucks. {NAD|N A D}, and {FAD|F A D}. They take the hydrogen, and they carry the energy. >> c res && c@"N A D" nad && c@"F A D" fad && c@"carry" car
+They come from vitamins. Niacin, and riboflavin. >> c vit && c@"Niacin" nia && c@"riboflavin" rib && p .4
+@draw quiz1
+Stop, and think. For one glucose, what does glycolysis really give? Two {ATP|A T P}, or four? >> c q && c@"Two" a && c@"four" b && p 2.6
+Two. It makes four, but it spends two. >> c ans && p .7
+@draw acet
+Part three. The power station. >> c part && p .9
+If there is oxygen, pyruvate enters the mitochondria. It loses a carbon dioxide. And it becomes acetyl coenzyme {A|A}. >> c oxy && c@"enters" ent && c@"loses" los && c@"becomes" bec && p .4
+@draw krebs
+Then, a big wheel turns in the matrix. The Krebs cycle. >> c whe && c@"matrix" mat && c@"Krebs" kre
+For one glucose, two turns. Two {ATP|A T P}. Four carbon dioxide. Six {NADH|N A D H}. And two {FADH₂|F A D H two}. >> c for && c@"A T P" r1 && c@"Four" r2 && c@"Six" r3 && c@"And two" r4 && p .5
+@draw chain
+Now, all the trucks go to the inner membrane. They give their electrons. The electrons go down, step by step. >> c all && c@"give" giv && c@"down" dow
+And each step pushes protons to the other side. >> c eac && c@"pushes" pus
+The protons want to come back. There is only one door. A mill. {ATP|A T P} synthase. It turns, and it makes {ATP|A T P}. >> c wan && c@"mill" mil && c@"synthase" syn && c@"turns" tur && p .5
+@draw oxy
+And oxygen? It waits at the end. It catches the electrons, and it makes water. >> c oxy && c@"catches" cat && c@"water" wat
+Without oxygen, the electrons have nowhere to go. Everything stops. This is why you breathe. >> c wit && c@"stops" sto && c@"breathe" bre && p .4
+@draw total
+Total. Two, plus two, plus twenty eight. Thirty two {ATP|A T P}, for one glucose. >> c tot && c@"plus two" s2 && c@"plus twenty" s3 && c@"Thirty" s4 && p .5
+@draw store
+Part four. The reserve. >> c part && p .9
+Too much glucose? Insulin says, store it. This is glycogen. Seventy five percent is in the muscles. The rest is in the liver. >> c too && c@"Insulin" ins && c@"glycogen" gly && c@"Seventy" mus && c@"liver" liv
+Hungry, or afraid? Glucagon and adrenaline say, open it. >> c hun && c@"Glucagon" glu && c@"open" ope
+And if the reserve is empty, the liver makes new glucose. With lactic acid, amino acids, or glycerol. This is gluconeogenesis. >> c emp && c@"new" new && c@"lactic" lac && c@"amino" ami && c@"glycerol" gol && c@"gluconeogenesis" neo && p .5
+@draw exam
+True, or false? >> c part && p .9
+Glycolysis happens in the mitochondria. >> c q1 && p 2.4
+False. In the cytoplasm. >> c a1 && p .7
+Cellulose gives us glucose. >> c q2 && p 2.4
+False. We have no enzyme to cut it. >> c a2 && p .7
+The Krebs cycle is in the matrix. >> c q3 && p 2.4
+True. And the electron chain is on the inner membrane. >> c a3 && p .7
+Most glycogen is in the liver. >> c q4 && p 2.4
+False. Seventy five percent is in the muscles. >> c a4 && p .7
+Oxygen takes the electrons at the end. >> c q5 && p 2.4
+True. And it becomes water. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Glycolysis, cytoplasm, two {ATP|A T P}, no oxygen. >> c k1
+Two. Krebs, matrix. The chain, inner membrane. >> c k2
+Three. Oxygen is the last to take the electrons. >> c k3
+Four. Thirty two {ATP|A T P} for one glucose. >> c k4
+Five. Insulin stores. Glucagon and adrenaline open. >> c k5 && p .5
+@draw end
+So, breathe in. This oxygen goes to the end of the chain. >> c bre && c@"end" las
+And right now, millions of little mills are turning in you. >> c now && c@"turning" tur && p 4.5

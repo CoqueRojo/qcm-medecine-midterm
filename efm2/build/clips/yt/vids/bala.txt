@@ -1,0 +1,63 @@
+!title: Who makes you hungry?
+!sub: Physiology 2 · Bioenergetics 5
+!true: (2, 4)
+@draw hook
+Midnight. You ate three hours ago. And here you are, in front of the fridge. >> c mid && c@"fridge" fri
+Who gave the order? Your stomach? Your brain? Or your fat? >> c who && c@"stomach" o1 && c@"brain" o2 && c@"fat" o3 && p .4
+Hunger. >> c title && p 2.2
+@draw poison
+Part one. Two poisons. >> c part && p .9
+Remember the mill. The chain pushes protons out. They come back by the mill, and make {ATP|A T P}. >> c rem && c@"pushes" pus && c@"come" com
+Cyanide blocks the chain, at complex four. The electrons stop. There is oxygen, but the cell cannot use it. >> c cya && c@"four" cx4 && c@"stop" sto && c@"cannot" can && p .3
+@draw leak
+{DNP|D N P} is different. It makes holes. The protons come back, but not by the mill. >> c dnp && c@"holes" hol && c@"not" not
+So the chain runs faster. More oxygen is used. But there is less {ATP|A T P}. And all the energy is lost, in heat. >> c fas && c@"oxygen" oxy && c@"less" les && c@"heat" hot && p .5
+@draw scale
+Part two. The balance. >> c part && p .9
+What you eat, on one side. What you burn, on the other. Eat more, and the weight goes up. Burn more, and it goes down. >> c eat && c@"burn" bur && c@"Eat more" up && c@"Burn more" dow
+And your body has a favourite weight. The set point. Thirty to fifty percent of it comes from your parents. The rest, from your habits. >> c fav && c@"set" set && c@"Thirty" her && c@"habits" hab && p .5
+@draw ghre
+Part three. The messengers. >> c part && p .9
+Ghrelin. It comes from the empty stomach. It shouts, I am hungry! And one hour after the meal, it is silent. >> c ghr && c@"empty" emp && c@"hungry" shu && c@"silent" sil && p .4
+@draw lept
+Leptin. It comes from your fat. More fat, more leptin. It tells the brain, we have enough. >> c lep && c@"More" mor && c@"enough" eno
+Insulin says the same. But its voice is weaker. >> c ins && c@"weaker" wea && p .4
+@draw gut
+And after a meal, the gut speaks too. {CCK|C C K}, from the top of the small intestine. {PYY|P Y Y}, from the end. They say, stop eating. >> c aft && c@"C C K" cck && c@"P Y Y" pyy && c@"stop" sto && p .5
+@draw quiz1
+Stop, and think. Only one of them makes you hungry. Leptin, or ghrelin? >> c q && c@"Leptin" a && c@"ghrelin" b && p 2.6
+Ghrelin. All the others say, stop. >> c ans && p .7
+@draw pedals
+Part four. The driver. >> c part && p .9
+All these messages go to one place. The arcuate nucleus, in the hypothalamus. It drives with two pedals. >> c all && c@"arcuate" arc && c@"two" two
+The accelerator. {NPY|N P Y}, and {AgRP|A G R P}. Ghrelin pushes it. You eat. >> c acc && c@"N P Y" npy && c@"Ghrelin" ghr && c@"eat" eat
+The brake. {POMC|P O M C}, and {alpha MSH|alpha M S H}. Leptin pushes it. You stop. >> c bra && c@"P O M C" pom && c@"Leptin" lep && c@"You stop" sto
+And {AgRP|A G R P} is clever. It also blocks the brake. >> c cle && c@"blocks" blo && p .5
+@draw names
+Careful. Two names look the same. Neuropeptide Y, in the brain. It gives hunger. Peptide {YY|Y Y}, in the gut. It stops hunger. >> c car && c@"Neuropeptide" n1 && c@"hunger" h1 && c@"Peptide" n2 && c@"stops" h2 && p .4
+@draw obes
+Part five. When the message is lost. >> c part && p .9
+The body mass index. Your weight, divided by your height, squared. From twenty to twenty five, perfect. Over twenty five, overweight. Over thirty, obesity. >> c bmi && c@"weight" wei && c@"height" hei && c@"twenty" b1 && c@"overweight" b2 && c@"obesity" b3
+You may think that these people have no leptin. No. They have a lot. But the brain does not hear it. This is leptin resistance. >> c may && c@"lot" lot && c@"hear" hea && c@"resistance" res && p .5
+@draw exam
+True, or false? >> c part && p .9
+{DNP|D N P} makes the cell use less oxygen. >> c q1 && p 2.4
+False. More oxygen, less {ATP|A T P}, more heat. >> c a1 && p .7
+Leptin is made by the fat cells. >> c q2 && p 2.4
+True. More fat, more leptin. >> c a2 && p .7
+Most obese people have low leptin. >> c q3 && p 2.4
+False. It is high. The brain does not hear it. >> c a3 && p .7
+Ghrelin pushes the {NPY|N P Y} pedal. >> c q4 && p 2.4
+True. The accelerator. >> c a4 && p .7
+Peptide {YY|Y Y} makes you hungry. >> c q5 && p 2.4
+False. It comes from the gut, and it says stop. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Cyanide stops the chain. {DNP|D N P} makes a leak, and heat. >> c k1
+Two. Ghrelin, stomach, hunger. The only one. >> c k2
+Three. Leptin, from fat. Insulin is weaker. >> c k3
+Four. {NPY|N P Y} and {AgRP|A G R P}, hunger. {POMC|P O M C} and {alpha MSH|alpha M S H}, stop. >> c k4
+Five. Obesity, over thirty. High leptin, but resistance. >> c k5 && p .5
+@draw end
+So, tonight, it was ghrelin. Drink some water. Close the fridge. >> c ton && c@"water" wat && c@"Close" clo
+And go to sleep. You have an exam. >> c sle && c@"exam" exa && p 4.5

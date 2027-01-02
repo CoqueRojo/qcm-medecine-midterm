@@ -1,0 +1,64 @@
+!title: The pharynx
+!sub: Anatomy 3 · ENT 7
+!true: (2, 5)
+@draw hook
+Dinner. Fish. >> c din && p .2
+One small bone goes down. And it stops. >> c bon && c@"stops" sto && p .3
+Somewhere in a tube that you use two thousand times a day. For food, and for air. >> c som && c@"food" foo && c@"air" air && p .3
+The pharynx. >> c title && p .2
+E.N.T., chapter seven. >> c chap && p 1.8
+@draw funnel
+Part one. The funnel. >> c part && p .9
+The pharynx is a funnel of muscle. From the base of the skull, down to C six. Then, it becomes the esophagus. >> c fun && c@"skull" sku && c@"C six" csi && c@"esophagus" eso
+Twelve to fourteen centimeters. Wide at the top. Narrow at the bottom. >> c len && c@"Wide" wid && c@"Narrow" nar
+It has a back wall, and side walls. But no front wall. In front, it opens into the nose, the mouth, and the larynx. >> c wal && c@"no front" nof && c@"nose" nos && c@"mouth" mou && c@"larynx" lar && p .5
+@draw floors
+Part two. Three floors. >> c part && p .9
+Behind the nose, the nasopharynx. You find the pharyngeal tonsil, and the door of the auditory tube. >> c nas && c@"tonsil" ade && c@"door" tub
+Behind the mouth, the oropharynx. You find the palatine tonsils. You can see them in a mirror. >> c oro && c@"palatine" pal && c@"mirror" mir
+Behind the larynx, the laryngopharynx. On each side, a deep pocket. The piriform fossa. >> c lgo && c@"pocket" poc && c@"piriform" pir
+And here is our fish bone. >> c fis && p .5
+@draw quiz1
+Stop, and think. The palatine tonsils are in... the nasopharynx, or the oropharynx? >> c q && c@"the nasopharynx" a && c@"or the oropharynx" b && p 2.6
+The oropharynx. >> c ans && p .7
+@draw rings
+Part three. The rings. >> c part && p .9
+Three muscles squeeze. The superior, the middle, and the inferior constrictor. >> c thr && c@"superior" sup && c@"middle" mid && c@"inferior" inf
+They fit like cups. The lower one covers the upper one. >> c cup && c@"lower" low
+They squeeze from top to bottom. And the food goes down. >> c squ && c@"down" dow && p .4
+@draw ropes
+Three other muscles are ropes. They lift. >> c thr && c@"lift" lif
+Stylopharyngeus. Palatopharyngeus. Salpingopharyngeus. >> c sty && c@"Palatopharyngeus" pap && c@"Salpingopharyngeus" sal && p .5
+@draw wires
+Part four. The wires. >> c part && p .9
+Who moves the pharynx? The vagus, ten. For all the muscles. Except one. The stylopharyngeus takes the nine. >> c who && c@"vagus" vag && c@"Except" exc && c@"nine" nin
+And in the soft palate, the same game. All with the ten. Except the tensor. It takes the V three. >> c pal && c@"Except" ex2 && c@"V three" v3 && p .3
+Who feels? From top to bottom. V two. Nine. And the internal laryngeal nerve. >> c fee && c@"V two" v2 && c@"Nine" n9 && c@"internal" int && p .5
+@draw swallow
+Part five. One swallow. >> c part && p .9
+Step one, the mouth. The tongue pushes the food back. This is the only step that you control. >> c s1 && c@"tongue" ton && c@"control" ctl
+Step two, the pharynx. The soft palate goes up. The nose is closed. The larynx goes up. The airway is closed. >> c s2 && c@"palate" pal && c@"larynx" lar && c@"airway" clo
+Step three. The last ring opens. The food enters the esophagus. >> c s3 && c@"opens" ope && c@"esophagus" eso
+All this, in one second. >> c all && p .5
+@draw exam
+True, or false? >> c part && p .9
+The palatine tonsils are in the nasopharynx. >> c q1 && p 2.4
+False. In the oropharynx. >> c a1 && p .7
+The auditory tube opens into the nasopharynx. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The stylopharyngeus takes the vagus nerve. >> c q3 && p 2.4
+False. It takes the nine. >> c a3 && p .7
+The second step of the swallow is voluntary. >> c q4 && p 2.4
+False. Only the first one. >> c a4 && p .7
+The palatopharyngeus lifts the pharynx. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. From the skull to C six. >> c k1
+Two. Nose, mouth, larynx. Three floors. >> c k2
+Three. Three rings squeeze. Three ropes lift. >> c k3
+Four. Ten for all. Except stylopharyngeus, nine. >> c k4
+Five. Only the first step is voluntary. >> c k5 && p .5
+@draw end
+And the fish bone? The doctor found it in the piriform fossa. >> c and && c@"piriform" pir
+Tomorrow, soup. >> c tom && c@"soup" sou && p 4.5

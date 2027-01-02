@@ -1,0 +1,62 @@
+!title: Bleeding in the gut
+!sub: Semiology 1 · Digestive 5
+!true: (1, 4)
+@draw hook
+He vomits blood. He is white, and cold. >> c vom && c@"white" whi && p .2
+Do you run to the endoscopy? >> c run && p .3
+No! Not first. >> c no && p .3
+Bleeding in the gut. >> c title && p .3
+Digestive semiology, chapter five. >> c chap && p 1.6
+@draw word
+Part one. Three words. >> c part && p .9
+Hematemesis. He vomits blood. Red, or black. >> c hem && c@"Red" red
+Melena. The stool is black, like tar, and it smells very bad. >> c mel && c@"tar" tar
+Hematochezia. Fresh red blood, from the anus. >> c hcz && c@"anus" anu && p .5
+@draw border
+Part two. Where is the hole? >> c part && p .9
+Here is the border. The angle of Treitz. >> c her && c@"Treitz" tre
+Above, he vomits blood. Or the blood goes down, slowly. It becomes black, in six to eight hours. >> c abo && c@"slowly" slo && c@"black" bla
+Below, it is red. >> c bel && c@"red" red && p .3
+But careful! A very big bleeding, above. The blood runs. No time to become black. Red stool, and he is in shock. >> c big && c@"runs" run && c@"Red" rst && c@"shock" sho && p .5
+@draw quiz1
+Stop, and think. The stool is black, like tar. Is the hole above, or below? >> c q && c@"above" a && c@"below" b && p 2.6
+Above, usually. The blood was digested. >> c ans && p .7
+@draw false
+Part three. Is it really blood? >> c part && p .9
+Black stool, but no smell. Iron pills, or charcoal. >> c bls && c@"Iron" iro
+Blood with a cough, and bubbles. It is the lung. >> c cou && c@"lung" lun
+A nose that bled in the night. Or red beets! >> c nos && c@"beets" bee && p .5
+@draw save
+Part four. First, save him. >> c part && p .9
+His heart is fast. His pressure falls. He is confused. This is severe. >> c hea && c@"pressure" prs && c@"confused" con && c@"severe" sev
+Two big lines, in the veins. Blood tests, blood group. Fluids. >> c two && c@"group" gro && c@"Fluids" flu
+He is stable? Now, the endoscopy. It finds the hole nine times out of ten. And it can close it! >> c sta && c@"endoscopy" end && c@"nine" nin && c@"close" clo && p .5
+@draw cause
+Part five. Who made the hole? >> c part && p .9
+Too many painkillers. A stomach ulcer. The first cause. >> c pai && c@"ulcer" ulc && c@"first" fir
+A sick liver, and big veins. Varices. >> c liv && c@"Varices" var
+He vomits, and vomits, and then, blood. Mallory Weiss. >> c vov && c@"Mallory" mal && p .3
+From below. Hemorrhoids. Small pockets in the colon. An inflamed bowel. Or a cancer. >> c low && c@"pockets" poc && c@"inflamed" inf && c@"cancer" can && p .3
+And a tumor of the right colon? It is far from the exit. So, black stool is possible. >> c rig && c@"far" far && c@"black" blk && p .5
+@draw exam
+True, or false? >> c part && p .9
+Hematemesis is only fresh, red blood. >> c q1 && p 2.4
+False. Red, or black. >> c a1 && p .7
+Hematochezia. Old blood, in the vomit. >> c q2 && p 2.4
+False. Red blood, from the anus. >> c a2 && p .7
+Cirrhosis, and he vomits blood. Think of varices. >> c q3 && p 2.4
+True. >> c a3 && p .9
+Hemorrhoids can make black stool. >> c q4 && p 2.4
+False. Too close to the exit. It is red. >> c a4 && p .7
+A duodenal ulcer can make black stool. >> c q5 && p 2.4
+True. It is above Treitz. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Save him first. Two big lines. >> c k1
+Two. Treitz is the border. >> c k2
+Three. Black, from above. Red, from below. Usually. >> c k3
+Four. Ulcer, varices, Mallory Weiss. >> c k4
+Five. Endoscopy finds, and closes. >> c k5 && p .5
+@draw end
+A small clip, on the hole. The bleeding stops. >> c cli && c@"stops" sto
+His cheeks are pink again. >> c che && p 4.5

@@ -1,0 +1,66 @@
+!title: The nerves and reflexes of the eye
+!sub: Anatomy 3 · The eye 5
+!true: (1, 4)
+@draw hook
+A doctor shines a light in the right eye. Nothing. The right pupil does not move. >> c lig && c@"Nothing" not && p .3
+But the left pupil gets small. The left eye was in the dark. >> c lef && c@"dark" dar && p .3
+Strange? No. This tells the doctor exactly what is broken. >> c str && c@"broken" bro && p .2
+The nerves, and reflexes, of the eye. >> c title && p .2
+The eye, chapter five. >> c chap && p 1.8
+@draw jobs
+Part one. Six nerves, one eye. >> c part && p .9
+The second nerve sees. The third, the fourth, and the sixth move the eye. >> c sec && c@"third" thi && c@"fourth" fou && c@"sixth" six
+{V1|V one} feels. And the seventh closes the eye, and makes the tears. >> c v1 && c@"seventh" sev && c@"tears" tea && p .5
+@draw optic
+The optic nerve is a piece of the brain. It has the same three coats. Dura, arachnoid, pia. And water around it. The {CSF|C S F}. >> c opt && c@"coats" coa && c@"Dura" dur && c@"arachnoid" ara && c@"pia" pia && c@"water" wat
+So, when the pressure in the head goes up, the disc of the eye swells. >> c pre && c@"disc" dis && p .5
+@draw third
+Part two. The motor nerves. >> c part && p .9
+The third nerve starts in the midbrain. It crosses the wall of the cavernous sinus. It enters the orbit by the superior orbital fissure. Then, two branches. >> c mid && c@"cavernous" cav && c@"fissure" fis && c@"two" two
+Upper branch. Superior rectus, and the lid. >> c upp && c@"lid" lid
+Lower branch. Medial rectus, inferior rectus, inferior oblique. And the pupil. >> c low && c@"pupil" pup && p .5
+@draw four6
+The fourth nerve also starts in the midbrain. But it crosses. The left nucleus moves the right eye. >> c fou && c@"crosses" cro && c@"right" rig
+The sixth starts in the pons. It moves the lateral rectus, on the same side. >> c six && c@"pons" pon && c@"same" sam
+And when you look to the left, both eyes must go together. A cable joins the sixth nerve to the third, on the other side. The {MLF|M L F}. >> c loo && c@"together" tog && c@"cable" cab && c@"M L F" mlf && p .5
+@draw light
+Part three. The light reflex. >> c part && p .9
+The light goes in by the second nerve. It arrives at the pretectal nuclei. And from there, a message leaves to both sides. To the two nuclei of Edinger-Westphal. >> c goe && c@"second" sec && c@"pretectal" pre && c@"both" bot && c@"Edinger-Westphal" edi
+Then the third nerve comes out. It stops in the ciliary ganglion. And the pupil gets small. >> c thi && c@"ciliary" cil && c@"small" sma
+One light, two pupils. The lit eye is direct. The other is consensual. >> c one && c@"direct" dir && c@"consensual" con && p .5
+@draw case
+So, our patient. Light in the right eye. The left pupil answers. So the message went in. The right second nerve works. >> c so && c@"answers" ans && c@"works" wor
+But the right pupil does not move. The way out is broken. The right third nerve. >> c but && c@"broken" bro && c@"third" thi && p .5
+@draw near
+Part four. Looking near. >> c part && p .9
+Now, look at your finger, and bring it close. Three things happen. The eyes turn in. The pupils get small. And the lens gets thick. >> c fin && c@"turn" tur && c@"pupils" pup && c@"lens" len
+How? The ciliary muscle contracts. The ligament relaxes. And the lens becomes round. >> c how && c@"contracts" ctr && c@"relaxes" rel && c@"round" rou
+This reflex needs the cortex. The light reflex does not. >> c cor && c@"does not" not && p .5
+@draw cornea
+Part five. Touch the cornea. >> c part && p .9
+A piece of cotton touches the cornea. The message goes in by {V1|V one}. It comes out by the seventh. And both eyes blink. >> c cot && c@"V one" v1 && c@"seventh" sev && c@"both" bot && p .5
+@draw quiz1
+Stop, and think. The pretectal nuclei send their fibres to... the Edinger-Westphal nuclei, or the optic nerves? >> c q && c@"the Edinger-Westphal" a && c@"or the optic" b && p 2.6
+The Edinger-Westphal nuclei. On both sides. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+The nucleus of the third nerve is in the midbrain. >> c q1 && p 2.4
+True. >> c a1 && p .7
+In the light reflex, the way out is the seventh nerve. >> c q2 && p 2.4
+False. The third. >> c a2 && p .7
+The left trochlear nucleus moves the left eye. >> c q3 && p 2.4
+False. The right eye. It crosses. >> c a3 && p .7
+In the corneal reflex, the way in is {V1|V one}. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The light reflex needs the visual cortex. >> c q5 && p 2.4
+False. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Light reflex. In, two. Out, three. Both pupils. >> c k1
+Two. Corneal reflex. In, {V1|V one}. Out, seven. >> c k2
+Three. Near. Lens, pupil, convergence. >> c k3
+Four. Three and four, midbrain. Six, pons. >> c k4
+Five. The fourth nerve crosses. >> c k5 && p .5
+@draw end
+One small light. And you can test the brain. >> c one && c@"brain" bra
+Not bad, for a lamp. >> c lam && p 4.5

@@ -1,0 +1,62 @@
+!title: The bony orbit
+!sub: Anatomy 3 · The eye 1
+!true: (1, 3)
+@draw hook
+A small ball flies to your face. Very fast. >> c bal && c@"fast" fas && p .3
+But your eye sits deep, in a house of bone. >> c but && c@"house" hou && p .4
+The bony orbit. >> c title && p .2
+The eye, chapter one. >> c chap && p 1.8
+@draw pyramid
+Part one. The pyramid. >> c part && p .9
+Look from above. Each orbit is a pyramid. The tip is at the back. >> c abo && c@"pyramid" pyr && c@"tip" tip
+The inner walls are parallel. The outer walls make a right angle. >> c inn && c@"right" rig
+And the outer edge is short. So, on the side, the eye is less protected. >> c edg && c@"less" les && p .5
+@draw seven
+Part two. Seven bones. >> c part && p .9
+Three from the skull. The frontal, the sphenoid, the ethmoid. >> c thr && c@"frontal" fro && c@"sphenoid" sph && c@"ethmoid" eth
+Four from the face. The maxilla, the zygomatic, the lacrimal, and the palatine. >> c fou && c@"maxilla" max && c@"zygomatic" zyg && c@"lacrimal" lac && c@"palatine" pal && p .5
+@draw walls
+Part three. Four walls. >> c part && p .9
+The roof is the frontal bone. With a small piece of the sphenoid. The lesser wing. >> c roo && c@"lesser" les
+The outer wall is the zygomatic, and the greater wing. It is the strongest. >> c out && c@"greater" gre && c@"strongest" str
+The floor is the maxilla. And below it, an empty sinus. >> c flo && c@"sinus" sin
+The inner wall has four bones. From front to back. Maxilla, lacrimal, ethmoid, sphenoid. It is the thinnest. >> c inn && c@"Maxilla" m1 && c@"lacrimal" m2 && c@"ethmoid" m3 && c@"sphenoid" m4 && c@"thinnest" thi && p .5
+@draw quiz1
+Stop, and think. The greater wing of the sphenoid is in... the outer wall, or the inner wall? >> c q && c@"the outer" a && c@"or the inner" b && p 2.6
+The outer wall. >> c ans && p .7
+@draw doors
+Part four. Three doors. >> c part && p .9
+At the tip, a round door. The optic canal. Two things pass. The optic nerve, and the ophthalmic artery. >> c rou && c@"optic canal" opt && c@"nerve" ner && c@"artery" art
+Next to it, a slit. The superior orbital fissure. The third, the fourth, the sixth, and V one. All the nerves that move the eye. >> c sli && c@"superior" sup && c@"third" n3 && c@"fourth" n4 && c@"sixth" n6 && c@"one" v1
+Below, a second slit. The inferior orbital fissure. This one is for V two. >> c bel && c@"inferior" inf && c@"two" v2 && p .5
+@draw small
+And two small roads. >> c two
+A canal for the tears. It goes down, to the nose. >> c tea && c@"nose" nos
+And a groove in the floor, for the infraorbital nerve. It comes out on the cheek. >> c gro && c@"cheek" che && p .5
+@draw muscles
+Part five. Who starts here? >> c part && p .9
+Four straight muscles start from one ring, at the back. >> c fou && c@"ring" rin
+The levator and the superior oblique start behind too. >> c lev && c@"oblique" obl
+Only one starts in front, from the floor. The inferior oblique. >> c one && c@"inferior" inf && p .5
+@draw exam
+True, or false? >> c part && p .9
+The roof of the orbit is the frontal bone. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The optic nerve passes in the superior orbital fissure. >> c q2 && p 2.4
+False. The optic canal. >> c a2 && p .7
+The ophthalmic artery passes in the optic canal. >> c q3 && p 2.4
+True. >> c a3 && p .7
+The strongest wall is the floor. >> c q4 && p 2.4
+False. The outer wall. >> c a4 && p .7
+The greater wing is in the inner wall. >> c q5 && p 2.4
+False. The outer wall. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Seven bones. Three, plus four. >> c k1
+Two. The inner wall. Maxilla, lacrimal, ethmoid, sphenoid. >> c k2
+Three. The optic canal. Nerve, and artery. >> c k3
+Four. Upper slit. Three, four, six, and V one. >> c k4
+Five. Lower slit. V two. >> c k5 && p .5
+@draw end
+And the small ball? The bone stops it. >> c bal && c@"stops" sto
+But wear your glasses. >> c wea && p 4.5

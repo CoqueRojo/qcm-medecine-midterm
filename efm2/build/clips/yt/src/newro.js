@@ -1,0 +1,38 @@
+/* Neurophysiology (Physiology 2): synapse, wall with doors, curve of the spike, two-neuron roads. needs nervo.js, ento.js, bio.js */
+const iNa=(x,y,r=30)=>tok(x,y,r,'Na⁺','#e07a1c'),iK=(x,y,r=30)=>tok(x,y,r,'K⁺','#7a4ad0'),iCa=(x,y,r=30)=>tok(x,y,r,'Ca²⁺','#1b9e5f'),iCl=(x,y,r=30)=>tok(x,y,r,'Cl⁻','#2f8fd8');
+/* n things that go from y0 to y1 (or along x when o.h) */
+const flo=(t,n,x,dx,y0,y1,f,k=1,v=.55)=>{if(k<=.01)return;for(let i=0;i<n;i++){const u=(t*v+i/n)%1,s=((i*37)%10/9-.5)*2;A(k*Math.min(1,u*6,(1-u)*6),()=>f(x+s*dx,mix(y0,y1,u)))}};
+const floX=(t,n,y,dy,x0,x1,f,k=1,v=.55)=>{if(k<=.01)return;for(let i=0;i<n;i++){const u=(t*v+i/n)%1,s=((i*37)%10/9-.5)*2;A(k*Math.min(1,u*6,(1-u)*6),()=>f(mix(x0,x1,u),y+s*dy))}};
+/* a wall with doors. D = [[x, open 0..1, colour, locked 0..1]] */
+const wallD=(y,D,c='#f0a872')=>{let x=-60;const E=[...D].sort((a,b)=>a[0]-b[0]);for(const d of E){memb(y,x,d[0]-92,c);x=d[0]+96}memb(y,x,1980,c);for(const[X,k,cl,lo]of D){gate(X,y,1.15,k,cl);if(lo)A(lo,()=>{ci(X,y+92,40,'#d6373b','#8d1f2c',8);rr(X-24,y+84,48,16,5,'#fff')})}};
+/* height of the action potential at the moment u (0..1), in mV */
+const APV=u=>{const K=[[0,-70],[.14,-70],[.27,-55],[.4,32],[.45,28],[.6,-82],[.68,-80],[.85,-70],[1,-70]];let i=K.findIndex(q=>q[0]>=u);if(i<=0)return -70;const[a,b]=[K[i-1],K[i]],f=(u-a[0])/(b[0]-a[0]);return mix(a[1],b[1],i===3?f*f*(3-2*f)*.6+f*f*.4:f*f*(3-2*f))};
+/* the curve. o.u = how far it is drawn, o.thr line, o.rest line, o.f(px) more things */
+const apC=(x,y,w,h,t,o={})=>at(x,y,1,()=>{const X=u=>-w/2+70+u*(w-100),Y=v=>h/2-60-(v+95)/140*(h-110);shadow(()=>rr(-w/2-60,-h/2-20,w+90,h+40,36,'#ffffff'),26,8);li([[X(0)-10,-h/2+16],[X(0)-10,h/2-30],[w/2-10,h/2-30]],C.ink,8);for(const v of o.ticks||[30,0,-55,-70]){tx((v>0?'+':'')+String(v).replace('-','−'),X(0)-24,Y(v)+13,38,v===-55?'#c9362a':C.mut,'right',800)}if(o.thr)A(o.thr,()=>li([[X(0),Y(-55)],[w/2-20,Y(-55)]],'#e5484d',6,[20,16]));if(o.rest)A(o.rest,()=>li([[X(0),Y(-70)],[w/2-20,Y(-70)]],'#8a96aa',5,[10,14]));const u=o.u??1,V=o.V||APV,q=[];for(let i=0;i<=120;i++){const a=i/120*u;q.push([X(a),Y(V(a))])}if(u>0){li(q,dk(o.c||'#7a4ad0',.35),17);li(q,o.c||'#7a4ad0',10);const e=q[q.length-1];if(u<1){glow(e[0],e[1],70,'#ffd23f',.9);ci(e[0],e[1],17,'#fff',o.c||'#7a4ad0',8)}}if(o.f)o.f(X,Y)});
+/* a chemical synapse, big. first neuron above. all 0..1: sp spike arrives, ca doors, ves bags open, nt crossing, rec receptor open, post lit, cut, bac ; o.nc colour of the messenger, o.io ion that enters (function) */
+const synX=(x,y,s,t,o={})=>at(x,y,s,()=>{const nc=o.nc||'#ffb52e',c1=o.c1||'#a9c6f5',c2=o.c2||'#a6dcbb',N=(X,Y,r=13)=>ci(X,Y,r,nc,dk(nc,.45),4);
+ if(o.post)A(o.post,()=>glow(0,300,620,o.pc||'#ffd23f',.75));
+ pa('M-640 640V270C-640 200 -600 176 -530 176H530C600 176 640 200 640 270V640Z',lg(0,176,0,560,lt(c2,.3),c2),dk(c2,.5),12);
+ pa('M-78 -760V-500C-78 -400 -330 -390 -390 -270C-440 -160 -410 -40 -300 -30H300C410 -40 440 -160 390 -270C330 -390 78 -400 78 -500V-760Z',lg(0,-420,0,-30,lt(c1,.35),c1),dk(c1,.5),12);
+ if(o.sp){const Y=mix(-700,-250,o.sp);A(1-P(o.sp,.93,.07)*.75,()=>bolt(0,Y,1.05))}
+ for(const d of[-1,1]){at(d*408,-170,.62,()=>gate(0,0,1,o.ca||0,'#1b9e5f'),Math.PI/2);if(o.ca)floX(t,4,-170,26,d*590,d*250,(a,b)=>iCa(a,b,30),o.ca)}
+ const vk=o.ves||0;for(let i=0;i<13;i++){const X=[-150,0,150,-240,-80,80,240,-160,0,160,-270,270,-60][i],Y0=[-150,-140,-150,-190,-240,-240,-190,-300,-330,-300,-110,-110,-190][i],dk0=i<3,Y=dk0?mix(Y0,-66,vk):Y0+5*Math.sin(t*2+i);if(dk0&&vk>.85){pa(`M${X-46} -30C${X-60} -110 ${X+60} -110 ${X+46} -30`,'#ffffff',dk(c1,.45),8);continue}ci(X,Y,45,'#ffffff',dk(c1,.45),7);for(let j=0;j<5;j++)N(X+Math.cos(j*1.26)*20,Y+Math.sin(j*1.26)*20,10)}
+ if(o.nt)for(let i=0;i<12;i++){const u=(t*.6+i/12)%1,X=[-150,0,150][i%3]+((i*53)%60-30);A(o.nt*Math.min(1,u*5,(1-u)*7),()=>N(X,mix(-40,140,u)))}
+ for(const X of[-190,0,190]){const k=o.rec||0,w=mix(6,34,k),cl=o.rc||'#2f8fd8';for(const d of[-1,1]){g.beginPath();g.roundRect(X+(d>0?w:-w-40),128,40,120,16);fs(lg(0,128,0,248,lt(cl,.4),cl),dk(cl,.5),7)}if(k>.1&&o.nt)N(X+(w+20),122,12)}
+ if(o.io&&o.rec)for(const X of[-190,0,190])flo(t+X,2,X,3,70,400,(a,b)=>o.io(a,b,27),o.rec);
+ if(o.cut)A(o.cut,()=>{scissors(330,66,.72,.5+.5*Math.sin(t*9),'#c9364a',Math.PI);for(const[a,b]of[[110,50],[80,90],[126,100]]){g.beginPath();g.arc(a,b,13,.4,3.5);fs(nc,dk(nc,.45),4)}});
+ if(o.bac)A(o.bac,()=>{rr(-316,-66,60,60,16,'#c98ae0','#5a2f86',7);flo(t,3,-286,8,90,-130,(a,b)=>N(a,b))});if(o.over)o.over()});
+/* two neurons, one after the other, along x. o.a o.b = colours of the two messengers 0..1 shown */
+const twoN=(x,y,cl,t,o={})=>{const nn=(X,L)=>{li([[X,y],[X+L,y]],dk(cl,.45),28);li([[X,y],[X+L,y]],cl,17);ci(X,y,64,cl,dk(cl,.45),9);face(X,y-4,27,t,{mouth:'smile'});ci(X+L+8,y,28,cl,dk(cl,.45),8)},D=(X,c,k)=>{if(k>0)for(let i=0;i<4;i++){const u=(t*.9+i/4)%1;A(k,()=>ci(mix(X,X+74,u),y+(i-1.5)*18,12,c,dk(c,.5),4))}};nn(x,o.L1||400);if(!o.one){nn(x+(o.L1||400)+150,o.L2||400);D(x+(o.L1||400)+30,o.ca||'#ffd23f',o.a||0);D(x+(o.L1||400)+(o.L2||400)+190,o.cb||'#ff5a3d',o.b||0)}else D(x+(o.L1||400)+30,'#ffd23f',o.a||0)};
+/* a slice of skin with the five sensors. on = {fre mer mei ruf pac} 0..1 */
+const skinS=(x,y,s,t,on={})=>at(x,y,s,()=>{const k=(n,c)=>on[n]?col(lt(c,.55),c,on[n]):lt(c,.55);shadow(()=>rr(-800,-230,1600,620,40,'#f7cdb2'),26,8);rr(-800,-230,1600,150,40,'#eab08c','#a06a48',8);rr(-800,-100,1600,490,30,'#f9d9c6');pa('M-800 -90C-760 -60 -720 -60 -680 -90S-600 -120 -560 -90S-480 -60 -440 -90S-360 -120 -320 -90S-240 -60 -200 -90S-120 -120 -80 -90S0 -60 40 -90S120 -120 160 -90S240 -60 280 -90S360 -120 400 -90S480 -60 520 -90S600 -120 640 -90S740 -60 800 -90',0,'#a06a48',9);
+ const W=(d,c,w=11)=>{pa(d,0,dk(c,.45),w+7);pa(d,0,c,w)},H=(X,Y,r,n)=>{if(on[n])A(on[n]*(.35+.25*Math.sin(t*6)),()=>glow(X,Y,r,'#ffd23f',1))};
+ H(-620,-90,190,'fre');W('M-620 380V60C-620 0 -700 -40 -700 -150M-620 60C-620 -20 -620 -60 -620 -170M-620 60C-620 0 -540 -40 -540 -150',k('fre','#e5484d'));
+ H(-310,-70,170,'mer');W('M-310 380V40',k('mer','#7a4ad0'));for(const d of[-70,0,70]){W(`M-310 40L${-310+d} -60`,k('mer','#7a4ad0'));el(-310+d,-76,40,18,k('mer','#7a4ad0'),'#3a1f6a',7)}
+ H(0,-10,170,'mei');W('M0 380V70',k('mei','#1b9e5f'));el(0,0,50,82,k('mei','#1b9e5f'),'#0c4a2c',8);for(let i=-2;i<=2;i++)pa(`M-40 ${i*28}Q0 ${i*28+18} 40 ${i*28}`,0,'#fff',6);
+ H(310,120,190,'ruf');W('M310 380V120',k('ruf','#c9661a'));el(310,120,132,42,k('ruf','#c9661a'),'#6a3208',8);for(let i=-3;i<=3;i++)li([[310+i*34-12,136],[310+i*34+12,104]],'#fff',6);
+ H(620,200,190,'pac');W('M620 380V210',k('pac','#2f7ad0'));for(let i=4;i>=0;i--)el(620,200,22+i*17,34+i*23,i%2?'#ffffff':k('pac','#2f7ad0'),'#17407a',6)});
+/* the baby who sits. k = 0..1 size of the head */
+const babyS=(x,y,s,t,k,o={})=>at(x,y,s,()=>{for(const d of[-1,1])limb([d*50,170],[d*190,210],80,76,d,54,'#ffd766','#f8d2b4',.4);pa('M-84 200C-120 60 -90 -40 0 -46C90 -40 120 60 84 200C60 236 -60 236 -84 200Z','#ffd766','#9a7a1a',9);for(const d of[-1,1])limb([d*70,10],[d*150,120],70,66,-d,40,'#ffd766','#f8d2b4',.3);const z=mix(1.75,2.75,k);at(0,-46-50*z+ (1-1)*0,1,()=>{const h=o.h||{};el(0,-26*z,70*z,64*z,'#f8d2b4','#a8703e',9);headP(0,0,z,t,{sk:'#f8d2b4',hair:0,mood:-1,mouth:'sad',...h});if(k>.1)el(0,-34*z,60*z,46*z,'#f8d2b4');pa(`M-10 ${-88*z}q10 -34 34 -26`,0,'#a8703e',9)});if(o.over)o.over()});
+/* the roots of the cord. a = dorsal lit, b = ventral lit */
+const rootR=(x,y,s,a,b)=>at(x,y,s,()=>{for(const d of[-1,1])for(const[q,k,cl]of[[`M${d*70} -110C${d*180} -150 ${d*260} -100 ${d*420} -40`,a,'#6bb6f0'],[`M${d*70} 100C${d*180} 140 ${d*280} 60 ${d*420} -30`,b,'#f08a8a']]){pa(q,0,'#6a4a08',26);pa(q,0,col('#ffd98a',cl,k),15)}});

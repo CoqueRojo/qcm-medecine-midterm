@@ -1,0 +1,78 @@
+!title: The peripheral nerves
+!sub: Anatomy 3 · Neuroanatomy 12
+!true: (1, 4)
+@draw hook
+A long night of revision. She falls asleep, with her arm over the chair. >> c nig && c@"arm" arm && p .3
+In the morning, her hand hangs. She cannot lift it. >> c mor && c@"lift" lif && p .2
+Her brain is fine. Her muscles are fine. So, what is broken? >> c bra && c@"muscles" mus && c@"broken" bro && p .3
+Between the two, there is a cable. >> c cab && p .3
+The peripheral nerves. >> c title && p .2
+Neuroanatomy, chapter twelve. >> c chap && p 1.8
+@draw cables
+Part one. The cables. >> c part && p .9
+Twelve pairs leave the brain. Thirty-one pairs leave the spinal cord. >> c twe && c@"Thirty" thi && p .2
+Look inside. This is an axon. And around it, Schwann cells. Each one covers only one small segment. >> c loo && c@"Schwann" sch && c@"one small" seg
+Between them, small gaps. The nodes of Ranvier. The signal jumps from one gap to the next. That is why it is fast. >> c gap && c@"Ranvier" ran && c@"jumps" jum && c@"fast" fas && p .5
+@draw twelve
+Part two. The twelve. >> c part && p .9
+Three only feel. One, smell. Two, vision. Eight, hearing and balance. >> c fee && c@"One" n1 && c@"Two" n2 && c@"Eight" n8
+Five only move. Three, four, six, for the eyes. Eleven, for the neck. Twelve, for the tongue. >> c mov && c@"Three" n3 && c@"Eleven" n11 && c@"Twelve" n12
+Four do both. Five, seven, nine, and ten. >> c bot && c@"Five" n5 && c@"seven" n7 && c@"nine" n9 && c@"ten" n10
+And four also carry the parasympathetic. Three, seven, nine, ten. >> c par && c@"Three" p3 && c@"ten" p10 && p .5
+@draw eyes
+Who moves the eye? Learn one line. Lateral rectus, six. Superior oblique, four. All the rest, three. >> c who && c@"Lateral" lat && c@"Superior" sup && c@"rest" res && p .3
+So if the right six is lost, the right eye cannot look to the right. >> c if && c@"cannot" can && p .5
+@draw face
+Five is the big nerve of the face. It has three branches. And three holes. >> c fiv && c@"three branches" bra && c@"holes" hol
+Superior orbital fissure. Foramen rotundum. Foramen ovale. >> c v1 && c@"rotundum" v2 && c@"ovale" v3
+Only the third branch also moves. It chews. >> c thi && c@"chews" che
+And seven moves the face. It leaves the skull by the stylomastoid foramen. >> c sev && c@"stylomastoid" sty && p .5
+@draw light
+Part three. The road of light. >> c part && p .9
+The light becomes a signal in the photoreceptors. Then, the optic nerve goes back, to the occipital lobe. >> c lig && c@"photoreceptors" pho && c@"optic" opt && c@"occipital" occ
+On the way, the inner fibers cross. This is the chiasm. >> c way && c@"cross" crs && c@"chiasm" chi && p .4
+Now, cut the road. Cut the optic nerve. One eye is blind. >> c cut && c@"optic" cu1 && c@"blind" bli && p .3
+Press the middle of the chiasm, like a pituitary tumor. The two outer halves are lost. >> c pre && c@"outer" out && p .3
+Cut behind the chiasm. The same half is lost, in both eyes, on the opposite side. >> c beh && c@"same" sam && c@"opposite" opp && p .5
+@draw quiz1
+Stop, and think. A patient loses the two outer halves of the vision. Where is the lesion? The optic nerve, or the chiasm? >> c q && c@"The optic" a && c@"or the chiasm" b && p 2.6
+The chiasm. >> c ans && p .7
+@draw plex
+Part four. The big crossroads. >> c part && p .9
+The spinal nerves mix, and make plexuses. >> c mix && c@"plexuses" plx
+In the neck, the cervical plexus. Its star is the phrenic nerve. C three, four, five. It moves the diaphragm. >> c cer && c@"phrenic" phr && c@"diaphragm" dia
+For the arm, the brachial plexus. C five to T one. It gives the radial, the median, the ulnar, and two more. >> c bra && c@"C five" c5 && c@"radial" rad
+For the front of the thigh, the lumbar plexus, and the femoral nerve. >> c lum && c@"femoral" fem
+And the sacral plexus gives the giant. The sciatic nerve. It ends as the tibial, and the common fibular. >> c sac && c@"sciatic" sci && c@"tibial" tib && p .5
+@draw reflex
+Sometimes, there is no time to ask the brain. Tap the knee. The signal goes in, touches the cord, and comes out. This is a reflex. >> c som && c@"Tap" tap && c@"touches" tou && c@"reflex" ref
+For the knee, L three, L four. For the ankle, S one, S two. >> c kne && c@"ankle" ank && p .5
+@draw pilots
+Part five. The two pilots. >> c part && p .9
+Sympathetic. From T one to L two. Run! >> c sym && c@"T one" t1 && c@"Run" run
+Parasympathetic. From the brainstem, and the sacral cord. Rest. >> c pas && c@"brainstem" bst && c@"Rest" rst
+Each road has two neurons. The first one always speaks with acetylcholine. >> c two && c@"acetylcholine" ach
+The second one? Noradrenaline for the sympathetic. Acetylcholine again for the parasympathetic. >> c sec && c@"Noradrenaline" nor && c@"again" aga && p .5
+@draw exam
+True, or false? >> c part && p .9
+Schwann cells make the myelin of the peripheral nerves. >> c q1 && p 2.4
+True. In the brain, it is the oligodendrocytes. >> c a1 && p .7
+The abducens nerve, six, lifts the eyelid. >> c q2 && p 2.4
+False. It is nerve three. >> c a2 && p .7
+The mandibular nerve is only sensory. >> c q3 && p 2.4
+False. It also chews. >> c a3 && p .7
+The phrenic nerve comes from C three, four, five. >> c q4 && p 2.4
+True. It moves the diaphragm. >> c a4 && p .7
+The first neuron of the sympathetic uses noradrenaline. >> c q5 && p 2.4
+False. Acetylcholine. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Twelve cranial pairs, thirty-one spinal pairs. >> c k1
+Two. Lateral rectus six, superior oblique four, the rest three. >> c k2
+Three. Chiasm, the two outer halves. Behind it, the same half. >> c k3
+Four. Phrenic, C three, four, five. Brachial, C five to T one. >> c k4
+Five. First neuron, always acetylcholine. >> c k5 && p .5
+@draw end
+And her hand? The chair pressed the radial nerve. The one that lifts the hand. >> c and && c@"radial" rad && c@"lifts" lif
+A few weeks later, it lifts again. >> c few && c@"again" aga && p .3
+And now, she sleeps in a bed. >> c now && c@"bed" bed && p 4.5

@@ -1,0 +1,68 @@
+!title: The clinical eye: vessels and diseases
+!sub: Anatomy 3 · The eye 6
+!true: (2, 5)
+@draw hook
+A tennis ball hits his eye. The eye is fine. But now, he cannot look up. >> c ten && c@"fine" fin && c@"cannot" can && p .3
+A muscle is caught. In a hole, in the floor. >> c mus && c@"hole" hol && p .2
+The clinical eye. >> c title && p .2
+The eye, chapter six. >> c chap && p 1.8
+@draw artery
+Part one. The blood. >> c part && p .9
+One artery feeds the eye. The ophthalmic artery. The first branch of the internal carotid. It enters by the optic canal, with the optic nerve. >> c one && c@"ophthalmic" oph && c@"internal carotid" car && c@"canal" can
+Its most precious branch goes inside the nerve. The central artery of the retina. If it closes, the eye is blind. >> c pre && c@"central" cen && c@"closes" clo
+The ciliary arteries feed the choroid, and the front of the eye. >> c cil && c@"front" fro
+The others go around. To the tear gland. To the forehead. To the nose, and to the lids. >> c oth && c@"tear" tea && c@"forehead" foh && c@"nose" nos && c@"lids" lid && p .5
+@draw vein
+The veins go back to one place. The superior ophthalmic vein passes the superior orbital fissure, and ends in the cavernous sinus. >> c vei && c@"superior ophthalmic" sup && c@"fissure" fis && c@"cavernous" cav
+So an infection of the face can travel to the brain. >> c inf && c@"brain" bra && p .5
+@draw blow
+Part two. The broken orbit. >> c part && p .9
+The orbit is a box with four walls. A ball pushes, the pressure goes up, and the weakest wall breaks. >> c box && c@"pressure" pre && c@"weakest" wea
+Number one, the floor. The fat, and the inferior rectus, fall into the maxillary sinus. >> c flo && c@"inferior rectus" rec && c@"maxillary" max
+Number two, the medial wall. Into the ethmoid cells. >> c med && c@"ethmoid" eth
+The roof is rare. Then, {CSF|C S F} can leak. And the lateral wall is the strongest. It breaks last. >> c roo && c@"C S F" csf && c@"strongest" las && p .5
+@draw lids
+Part three. The lids, and the muscles. >> c part && p .9
+Two patients. The first one cannot open the eye. This is ptosis. The levator is weak. The third nerve. >> c two && c@"cannot open" ope && c@"ptosis" pto && c@"third" thi
+The second cannot close the eye. The seventh nerve. >> c sec && c@"close" clo && c@"seventh" sev
+So, three opens. Seven closes. >> c so && c@"Seven" cls
+Strabismus. The two eyes do not look at the same point. Nystagmus. The eyes dance. >> c str && c@"Nystagmus" nys
+A stye is an infected gland, at the edge of the lid. A chalazion is a blocked gland, inside the lid. >> c sty && c@"chalazion" cha && p .5
+@draw focus
+Now, the image. In a normal eye, it falls on the retina. >> c now && c@"retina" ret
+If the eye is too long, the image falls in front. You see near, not far. This is nearsightedness. >> c lon && c@"front" fro && c@"nearsightedness" nea
+If the eye is too short, the image falls behind. This is farsightedness. Glasses correct both. >> c sho && c@"behind" beh && c@"farsightedness" far && c@"Glasses" gla && p .5
+@draw layers
+Part four. From outside to inside. >> c part && p .9
+On the surface, conjunctivitis. The pink eye. In the middle layer, uveitis. Often autoimmune. >> c con && c@"pink" pin && c@"uveitis" uve
+Inside, the retina can come off. The patient sees flashes, and black spots. This is an emergency. >> c det && c@"flashes" fla && c@"emergency" eme
+And papilloedema. The disc swells, because the pressure in the head is high. >> c pap && c@"swells" swe && c@"head" hea && p .5
+@draw catgla
+Two diseases that everybody mixes. >> c two
+Cataract. The lens is cloudy. The world is behind a fog. Glaucoma. The pressure in the eye is high, and it kills the optic nerve. >> c cat && c@"fog" fog && c@"Glaucoma" gla && c@"pressure" pre && c@"kills" kil
+Open angle, slow, and silent. Closed angle, sudden. >> c ope && c@"Closed" clo && p .5
+@draw quiz1
+Stop, and think. Which wall of the orbit breaks first? The lateral wall, or the floor? >> c q && c@"The lateral" b && c@"or the floor" a && p 2.6
+The floor. >> c ans && p .7
+@draw exam
+True, or false? >> c part && p .9
+Ptosis comes from the seventh nerve. >> c q1 && p 2.4
+False. The third. >> c a1 && p .7
+The ophthalmic artery comes from the internal carotid. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The lateral wall of the orbit breaks first. >> c q3 && p 2.4
+False. It breaks last. >> c a3 && p .7
+Glaucoma is a cloudy lens. >> c q4 && p 2.4
+False. That is cataract. >> c a4 && p .7
+Papilloedema means high pressure in the head. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Ophthalmic artery. Internal carotid, optic canal. >> c k1
+Two. Superior ophthalmic vein. Cavernous sinus. >> c k2
+Three. Blowout. The floor first. The lateral wall last. >> c k3
+Four. Three opens the lid. Seven closes it. >> c k4
+Five. Cataract, the lens. Glaucoma, the nerve. >> c k5 && p .5
+@draw end
+The surgeon frees the muscle, and repairs the floor. He looks up. >> c fre && c@"up" up
+Next time, he will wear glasses. >> c gla && p 4.5

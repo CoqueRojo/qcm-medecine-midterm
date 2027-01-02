@@ -1,0 +1,74 @@
+!title: Ventricles and CSF
+!sub: Anatomy 3 · Neuroanatomy 7
+!true: (1, 3)
+@draw hook
+There is a river inside your head. >> c riv && p .2
+Every day, it brings half a liter of new water. It runs in the dark, under your thoughts. And you never felt it. >> c day && c@"half" hal && c@"never" nev && p .3
+Take a small boat. Let's follow it. >> c boa && c@"follow" fol && p .3
+The ventricles, and the cerebrospinal fluid. >> c title && p .2
+Neuroanatomy, chapter seven. >> c chap && p 1.8
+@draw lakes
+Part one. Four lakes. >> c part && p .9
+Two lateral ventricles, one in each hemisphere. The third ventricle, in the diencephalon. And the fourth, behind the pons and the medulla. >> c two && c@"third" thr && c@"fourth" fou
+They are full of a clear water. The cerebrospinal fluid. We say, C S F. >> c ful && c@"cerebrospinal" csf && p .5
+@draw horns
+The lateral ventricle looks like a letter C. It has a body, and three horns. Frontal, occipital, and temporal. >> c loo && c@"body" bod && c@"Frontal" fro && c@"occipital" occ && c@"temporal" tem
+The temporal horn is the largest one. >> c lar && p .4
+Remember three walls. The roof is the corpus callosum. The medial wall is the septum pellucidum. And on the outside, the head of the caudate. >> c rem && c@"callosum" cc && c@"septum" sep && c@"caudate" cau && p .5
+@draw doors
+Part two. The doors. >> c part && p .9
+From the lateral ventricle to the third, the door is the foramen of Monro. This is the exam question. >> c fro && c@"Monro" mon && c@"exam" exa
+The third ventricle is a thin slit, between the two thalami. >> c thi && c@"thalami" tha
+Then, a very narrow canal, in the midbrain. The aqueduct. It goes to the fourth. >> c the && c@"aqueduct" aqu && c@"fourth" fou && p .5
+@draw exits
+The fourth ventricle is a tent. The brainstem in front, the cerebellum behind. >> c ten && c@"brainstem" ste && c@"cerebellum" cer
+It has three ways out. One in the middle, Magendie. And two on the sides, {Luschka|Lushka}. >> c thr && c@"Magendie" mag && c@"Lushka" lus
+Magendie, middle. {Luschka|Lushka}, lateral. >> c mm && c@"Lushka" ll && p .5
+@draw quiz1
+Stop, and think. From the lateral ventricle to the third. Which door? The aqueduct, or Monro? >> c q && c@"The aqueduct" a && c@"or Monro" b && p 2.6
+The foramen of Monro. >> c ans && p .7
+@draw source
+Part three. The source, and the sea. >> c part && p .9
+Who makes the water? The choroid plexus. A small sponge of capillaries, in the ventricles. >> c who && c@"choroid" cho && c@"sponge" spo
+It is almost everywhere. But not in the aqueduct, and not in the frontal and occipital horns. >> c alm && c@"aqueduct" aqu && c@"frontal" fro && p .3
+And who drinks it? The arachnoid granulations. They push into a big vein, the superior sagittal sinus. >> c dri && c@"granulations" gra && c@"sinus" sin
+Plexus makes. Granulations drink. >> c plm && c@"Granulations" grd && p .5
+@draw numbers
+Three numbers. One hundred and fifty milliliters in you, now. Five hundred made every day. So it is new, four times a day. >> c thr && c@"One" n150 && c@"Five" n500 && c@"four" n4
+What is it for? It protects the brain, and it makes it lighter. The brain floats. It also brings food, and takes the waste away. >> c wha && c@"protects" pro && c@"floats" flo && c@"food" foo && c@"waste" was && p .5
+@draw coats
+Part four. Three coats. >> c part && p .9
+Dura mater, outside. Arachnoid, in the middle. Pia mater, on the brain. >> c dur && c@"Arachnoid" ara && c@"Pia" pia
+The water runs under the arachnoid. In some places, the space is wide. These are the cisterns. >> c wat && c@"wide" wid && c@"cisterns" cis
+The biggest one is behind the medulla. The cisterna magna. Magendie opens into it. >> c big && c@"magna" mag && c@"opens" ope && p .5
+@draw flood
+Part five. The flood. >> c part && p .9
+If the river is blocked, the water rises. The ventricles swell. This is hydrocephalus. >> c blo && c@"rises" ris && c@"swell" swe && c@"hydrocephalus" hyd
+The usual place is the aqueduct, because it is so narrow. This is the non-communicating type. >> c usu && c@"aqueduct" aqu && c@"non-communicating" non
+Or the way is open, but nobody drinks enough. This is the communicating type. >> c or && c@"open" opn && c@"communicating" com && p .4
+What can we do? A small tube, from the ventricle to the belly. Or a new hole, in the floor of the third ventricle. >> c do && c@"tube" tub && c@"belly" bel && c@"hole" hol && p .5
+@draw puncture
+And to look at the water, we take a few drops from the back. Between L three and L four, or L four and L five. >> c loo && c@"drops" dro && c@"L three" l3 && c@"or L four" l4
+The cord stops higher, at L one, L two. But the water continues. >> c cor && c@"continues" con && p .5
+@draw exam
+True, or false? >> c part && p .9
+The aqueduct joins the third and the fourth ventricle. >> c q1 && p 2.4
+True. It runs in the midbrain. >> c a1 && p .7
+The choroid plexus drinks the C S F. >> c q2 && p 2.4
+False. It makes it. The granulations drink it. >> c a2 && p .7
+The lateral wall of the third ventricle is the thalamus. >> c q3 && p 2.4
+True. >> c a3 && p .7
+The C S F is between the dura and the bone. >> c q4 && p 2.4
+False. It is between the arachnoid and the pia. >> c a4 && p .7
+Magendie is on the sides. >> c q5 && p 2.4
+False. Magendie, middle. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Lateral, Monro, third, aqueduct, fourth. >> c k1
+Two. Magendie in the middle, {Luschka|Lushka} on the sides. >> c k2
+Three. The plexus makes, the granulations drink. >> c k3
+Four. One hundred and fifty in you. Five hundred a day. >> c k4
+Five. Blocked river, hydrocephalus. >> c k5 && p .5
+@draw end
+Our boat arrives in the big vein. >> c our && c@"vein" vei
+The trip is over. And already, a new river is running. >> c tri && c@"new" new && p 4.5

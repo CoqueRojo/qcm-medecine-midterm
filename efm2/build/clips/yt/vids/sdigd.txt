@@ -1,0 +1,68 @@
+!title: Nausea and vomiting
+!sub: Semiology 1 · Digestive 4
+!true: (2, 5)
+@draw hook
+On a boat, he vomits. But his stomach is perfect. >> c boa && c@"perfect" per && p .2
+A pregnant woman vomits. Her stomach is perfect too. >> c pre && c@"too" too && p .2
+So, who pushes the button? >> c who && p .3
+Nausea, and vomiting. >> c title && p .3
+Digestive semiology, chapter four. >> c chap && p 1.6
+@draw word
+Part one. Three words. >> c part && p .9
+Nausea. Only the feeling. Nothing comes out. >> c nau && c@"Nothing" not1
+Vomiting. An effort. The belly pushes, and it comes out with force. >> c vom && c@"pushes" pus && c@"force" frc
+Regurgitation. No nausea, and no effort. It just comes back. >> c reg && c@"no" noe && p .5
+@draw button
+Part two. The button is in the brain. >> c part && p .9
+Four roads go to it. The gut. >> c fou && c@"gut" gut
+The inner ear, on the boat. >> c inn && c@"boat" boa
+Fear, or a bad smell. >> c fea && c@"smell" sme
+And a small taster, the {CTZ|C T Z}. It tastes your blood. It finds drugs, and toxins. >> c tas && c@"blood" blo && c@"toxins" tox && p .3
+Then, the diaphragm and the belly squeeze. And the lower door of the esophagus opens. >> c dia && c@"squeeze" squ && c@"opens" ope && p .5
+@draw quiz1
+Stop, and think. He vomits. Is it always a disease of the gut? >> c q && c@"always" a && c@"gut" b && p 2.6
+No! It can be the brain, the ear, a drug, or a baby. >> c ans && p .7
+@draw look
+Part three. Look at it. >> c part && p .9
+Green, or yellow. It is bile. >> c gre && c@"bile" bil
+Red, or black. It is blood. The bleeding is high. >> c red && c@"blood" blo
+It smells like stool. The gut is closed. Severe! >> c sto && c@"closed" clo && c@"Severe" sev
+And only in the morning? A pregnancy, or alcohol. >> c mor && c@"pregnancy" pre && c@"alcohol" alc && p .5
+@draw cause
+Part four. Far from the belly. >> c part && p .9
+Sugar too high. An adrenal crisis. A pregnancy. They all make you vomit. >> c sug && c@"adrenal" adr && c@"pregnancy" pre && p .3
+So, a woman who can have a baby? Always a pregnancy test. >> c wom && c@"test" tes && p .3
+And a diabetic, with a pain in the chest? Think of a heart attack. >> c dbt && c@"heart" hea && p .5
+@draw noise
+Part five. Listen to the belly. >> c part && p .9
+Something blocks the gut. The gut fights. It is noisy! >> c blk && c@"fights" fig && c@"noisy" noi
+No gas, no stool, and the belly is big. >> c gas && c@"big" big
+And silence? The gut is asleep. >> c sil && c@"asleep" asl && p .5
+@draw danger
+Part six. The dangers. >> c part && p .9
+He loses water, and salts. Potassium falls. And he loses acid, so the blood becomes too alkaline. >> c los && c@"Potassium" pot && c@"alkaline" alk && p .3
+He vomits again and again. Then, blood. A tear, only in the inside layer. Mallory Weiss. >> c aga && c@"tear" tea && c@"Mallory" mal
+But if all the wall breaks? Boerhaave. He can die. >> c wal && c@"Boerhaave" boe && c@"die" die
+And it can go down into the lungs. Pneumonia. >> c lun && c@"Pneumonia" pne && p .5
+@draw exam
+True, or false? >> c part && p .9
+Vomiting always means a disease of the gut. >> c q1 && p 2.4
+False. Asked many times. >> c a1 && p .7
+Regurgitation comes back with no effort. >> c q2 && p 2.4
+True. >> c a2 && p .9
+The gut is blocked. The belly is silent. >> c q3 && p 2.4
+False. It fights. It is noisy. >> c a3 && p .7
+Mallory Weiss. All the wall is broken. >> c q4 && p 2.4
+False. Only the inside layer. >> c a4 && p .7
+An adrenal crisis can make you vomit. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Vomiting, effort. Regurgitation, no effort. >> c k1
+Two. The {CTZ|C T Z} tastes drugs and toxins. >> c k2
+Three. Woman, pregnancy test. >> c k3
+Four. Blocked gut, noisy belly. >> c k4
+Five. Dry, low potassium, and a tear that bleeds. >> c k5 && p .5
+@draw end
+The boat stops. His ear is calm. >> c boa && c@"calm" cal
+And his stomach was perfect, from the first day. >> c and && c@"perfect" per && p 4.5

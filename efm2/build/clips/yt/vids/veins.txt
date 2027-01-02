@@ -1,0 +1,60 @@
+!title: The veins and lymph of the face
+!sub: Anatomy 3 · Maxillofacial 3
+!true: (1, 4)
+@draw hook
+You have a spot, next to your nose. You want to squeeze it. >> c spo && c@"squeeze" squ && p .4
+Stop! From here, one road goes to your brain. >> c sto && c@"road" roa && c@"brain" bra && p .3
+The veins of the face. >> c title && p .2
+Maxillofacial anatomy, chapter three. Part two. >> c chap && p 1.8
+@draw facial
+Part one. The facial vein. >> c part && p .9
+Two small veins come down from the forehead. They meet at the inner corner of the eye. The angular vein. >> c two && c@"meet" mee && c@"angular" ang
+It goes down the face, next to the facial artery. Now it is the facial vein. >> c dow && c@"artery" art && c@"facial vein" fac
+At the angle of the jaw, it meets a friend. Together, they enter the internal jugular vein. >> c jaw && c@"friend" fri && c@"jugular" jug && p .5
+@draw danger
+Part two. The dangerous road. >> c part && p .9
+Behind the eye, there is a small lake of blood. The cavernous sinus. >> c lak && c@"cavernous" cav
+Two roads go there from the face. The first, by the veins of the eye. >> c roa && c@"eye" eye
+The second, by a deep net of veins. The pterygoid plexus. >> c sec && c@"pterygoid" pte
+And these veins have no valves. The blood can go the wrong way. And the germs too. >> c val && c@"wrong" wro && c@"germs" ger && p .5
+@draw retro
+Part three. The vein in the gland. >> c part && p .9
+In the parotid, two veins meet. The superficial temporal, and the maxillary. >> c par && c@"temporal" tem && c@"maxillary" max
+They make the retromandibular vein. >> c ret
+Then it splits in two. The front part goes with the facial vein. The back part goes to the external jugular. >> c spl && c@"front" fro && c@"back" bac && p .5
+@draw quiz1
+Stop, and think. The front part of the retromandibular vein ends in... the internal jugular, or the external jugular? >> c q && c@"the internal" a && c@"or the external" b && p 2.6
+The internal jugular. >> c ans && p .7
+@draw jugular
+Part four. Two jugulars. >> c part && p .9
+The external one is on the surface. It crosses the big muscle of the neck, and ends in the subclavian vein. >> c ext && c@"muscle" mus && c@"subclavian" sub
+The internal one is deep. It comes from the brain, and goes down next to the carotid. >> c int && c@"brain" bra && c@"carotid" car
+With the subclavian, it makes the brachiocephalic vein. >> c wit && c@"brachiocephalic" bcv && p .5
+@draw lymph
+Part five. The lymph. Three zones. >> c part && p 1.2
+The forehead, and the side of the eye. They go to the nodes in front of the ear. >> c top && c@"nodes" pre
+The cheek, the nose, the upper lip. They go under the jaw. The submandibular nodes. >> c mid && c@"submandibular" smd
+The chin, and the tip of the tongue. They go under the chin. The submental nodes. >> c chi && c@"submental" smt
+And then, everybody goes deep in the neck. The deep cervical nodes. >> c dee && c@"cervical" cer && p .5
+@draw exam
+True, or false? >> c part && p .9
+The angular vein is at the inner corner of the eye. >> c q1 && p 2.4
+True. >> c a1 && p .7
+The external jugular ends in the brachiocephalic vein. >> c q2 && p 2.4
+False. In the subclavian. >> c a2 && p .7
+The chin goes first to the submandibular nodes. >> c q3 && p 2.4
+False. The submental nodes. >> c a3 && p .7
+The retromandibular vein is born in the parotid. >> c q4 && p 2.4
+True. >> c a4 && p .7
+The veins of the face have good valves. >> c q5 && p 2.4
+False. No valves. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Angular vein, then facial vein. >> c k1
+Two. Two roads to the cavernous sinus. >> c k2
+Three. Retromandibular. Temporal, plus maxillary. >> c k3
+Four. External jugular, to the subclavian. >> c k4
+Five. Chin, submental. Cheek, submandibular. >> c k5 && p .5
+@draw end
+So, this spot next to your nose. >> c spo
+Leave it alone. >> c lea && p 4.5

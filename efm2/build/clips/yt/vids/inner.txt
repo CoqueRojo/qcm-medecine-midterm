@@ -1,0 +1,69 @@
+!title: The inner ear
+!sub: Anatomy 3 · ENT 4
+!true: (2, 5)
+@draw hook
+Inside your head, there is a snail. >> c sna && p .3
+It is smaller than a pea. It lives in the hardest bone of your body. >> c pea && c@"hardest" har
+And every voice you love has passed through it. >> c voi && c@"love" lov && p .4
+The inner ear. >> c title && p .2
+E.N.T., chapter four. >> c chap && p 1.8
+@draw box
+Part one. A tube inside a tunnel. >> c part && p .9
+First, tunnels in the bone. This is the bony labyrinth. >> c tun && c@"bony" bny
+Inside them, soft tubes. This is the membranous labyrinth. >> c sof && c@"membranous" mem && p .2
+Two fluids. Between the bone and the tube, the perilymph. Inside the tube, the endolymph. >> c two && c@"perilymph" per && c@"endolymph" end
+No air. >> c air && p .5
+@draw rooms
+Three rooms. In front, the cochlea. In the middle, the vestibule. Behind, three canals. >> c thr && c@"cochlea" coc && c@"vestibule" ves && c@"three canals" can
+The front hears. The back keeps the balance. >> c fro && c@"back" bac && c@"balance" bal && p .5
+@draw snail
+Part two. The snail. >> c part && p .9
+The cochlea is a tube of thirty millimeters. It turns two times and a half around a bony cone, the modiolus. >> c coc && c@"two times" tur && c@"modiolus" mod
+Cut it. There are three floors. >> c cut && c@"three" thr
+On top, the scala vestibuli. At the bottom, the scala tympani. Between them, the cochlear duct. >> c top && c@"tympani" tym && c@"cochlear duct" duc
+The two scalae meet at the top of the snail. The helicotrema. >> c mee && c@"helicotrema" hel && p .5
+@draw corti
+Now, zoom in. On the floor of the cochlear duct sits the organ of Corti. >> c zoo && c@"Corti" cor
+The sound makes a wave. The floor moves. The small hairs touch the roof, and bend. >> c wav && c@"floor" flo && c@"bend" ben && p .2
+The inner hair cells are the ears. They send almost all the signals to the brain. >> c inn && c@"signals" sig
+The outer hair cells are the tuners. They make the sound sharper. >> c out && c@"tuners" tun && p .5
+@draw quiz1
+Stop, and think. The organ of Corti sits in... the cochlear duct, or the scala tympani? >> c q && c@"the cochlear" a && c@"or the scala" b && p 2.6
+The cochlear duct. >> c ans && p .7
+@draw vesti
+Part three. The balance. >> c part && p .9
+In the vestibule, two small bags. The utricle, and the saccule. They feel gravity. Their receptor is the macula. >> c bag && c@"utricle" utr && c@"saccule" sac && c@"gravity" gra && c@"macula" mac
+And three canals, at right angles. They feel rotation. Their receptor is the crest, in the ampulla. >> c can && c@"right" rig && c@"rotation" rot && c@"crest" cre && c@"ampulla" amp && p .3
+Three canals. So, six holes? No. Five. Two canals share one door. >> c six && c@"Five" fiv && c@"share" sha
+And they open into the utricle. Not into the saccule. >> c ope && c@"Not" not && p .5
+@draw doors
+Two small windows look at the middle ear. The oval window. The stapes pushes it. >> c two && c@"oval" ova && c@"stapes" sta
+And the round window. It lets the wave go out. >> c rou && c@"wave" wav && p .5
+@draw nerve
+Part four. The cable. >> c part && p .9
+The eighth nerve has two branches. In front, the cochlear nerve. Behind, the vestibular nerve. >> c eig && c@"cochlear" coc && c@"vestibular" ves
+Both pass in the internal acoustic meatus. With the facial nerve. >> c bot && c@"meatus" mea && c@"facial" fac
+And one small artery feeds everything. The labyrinthine artery. >> c art && c@"labyrinthine" lab
+If it is blocked? Deafness, and vertigo. >> c blo && c@"vertigo" ver && p .5
+@draw exam
+True, or false? >> c part && p .9
+The perilymph is inside the membranous labyrinth. >> c q1 && p 2.4
+False. That is the endolymph. >> c a1 && p .7
+The scala vestibuli is above the scala tympani. >> c q2 && p 2.4
+True. >> c a2 && p .7
+The canals open into the saccule. >> c q3 && p 2.4
+False. Into the utricle. >> c a3 && p .7
+The inner ear is only for hearing. >> c q4 && p 2.4
+False. Hearing, and balance. >> c a4 && p .7
+The utricle is a part of the membranous labyrinth. >> c q5 && p 2.4
+True. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Perilymph outside, endolymph inside. >> c k1
+Two. Front hears, back keeps the balance. >> c k2
+Three. Vestibuli on top, tympani below, Corti between. >> c k3
+Four. Bags for gravity, canals for rotation. >> c k4
+Five. Five holes, into the utricle. >> c k5 && p .5
+@draw end
+Tonight, before you sleep, listen. >> c ton && c@"listen" lis && p .5
+That is a snail, talking to your brain. >> c tha && c@"brain" bra && p 4.5

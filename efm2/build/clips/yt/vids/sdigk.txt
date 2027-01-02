@@ -1,0 +1,63 @@
+!title: Ascites
+!sub: Semiology 1 · Digestive 11
+!true: (2, 4)
+@draw hook
+He eats almost nothing. But his weight goes up! >> c eat && c@"up" upp && p .2
+And his belly is round, like a balloon. >> c bel && c@"balloon" bal && p .2
+What is inside? >> c wha && p .3
+Ascites. >> c title && p .3
+Digestive semiology, chapter eleven. >> c chap && p 1.6
+@draw why
+Part one. Water in the belly. >> c part && p .9
+Not in the gut. Around the gut, in the peritoneum. >> c not1 && c@"Around" aro && c@"peritoneum" per
+Number one cause? Cirrhosis. >> c cau && c@"Cirrhosis" cir && p .3
+The liver is hard. The blood cannot pass, so the pressure goes up. >> c har && c@"pressure" prs
+The liver makes less albumin. So the water leaves the vessels. >> c alb && c@"water" wat
+And the kidney keeps salt, and water. >> c kid && p .5
+@draw look
+Part two. Look. >> c part && p .9
+A round belly. The sides go out. And the umbilicus comes out, too. >> c rou && c@"sides" sid && c@"umbilicus" umb
+And blue veins on the skin. The blood finds another road. >> c vei && c@"road" roa && p .5
+@draw knock
+Part three. Knock. >> c part && p .9
+The gut is full of air. It floats. The water falls, on the sides. >> c gut && c@"floats" flo && c@"falls" fal
+So, the center is a drum. The sides are dull. >> c dru && c@"dull" dul && p .3
+Now, turn him. The water moves. And the dull sound moves too! Shifting dullness. >> c tur && c@"moves" mov && c@"Shifting" shi
+You need more than half a liter. >> c hal && p .3
+And tap on one side. On the other side, your hand feels a wave. >> c tap && c@"wave" wav && p .5
+@draw quiz1
+Stop, and think. The center is dull, and the sides are a drum. Ascites, or a full bladder? >> c q && c@"Ascites" a && c@"bladder" b && p 2.6
+A full bladder. It is the opposite. >> c ans && p .7
+@draw needle
+Part four. The needle. >> c part && p .9
+First, the ultrasound. It sees only one hundred milliliters. >> c ult && c@"hundred" hun
+Then a clean needle, low, on the left. >> c nee && c@"left" lef
+Why? To find the cause. Not to cure the cirrhosis. >> c why && c@"cause" cau && c@"cure" cur && p .5
+@draw water
+Part five. Read the water. >> c part && p .9
+Proteins. Less than twenty-five. Cirrhosis, or the heart. >> c pro && c@"Less" les && c@"heart" hea
+More than twenty-five. Tuberculosis, or cancer. >> c mor && c@"Tuberculosis" tub && c@"cancer" can
+White cells. More than two hundred and fifty neutrophils? The water is infected! >> c whi && c@"fifty" fif && c@"infected" inf
+And the albumin. Blood, minus water. Eleven, or more? The pressure is high in the portal vein. >> c alb && c@"minus" min && c@"Eleven" ele && c@"portal" por && p .5
+@draw exam
+True, or false? >> c part && p .9
+In ascites, the umbilicus goes in. >> c q1 && p 2.4
+False. It comes out. >> c a1 && p .7
+A wave goes from one side to the other. >> c q2 && p 2.4
+True. Asked at the exam. >> c a2 && p .9
+The sides sound like a drum. >> c q3 && p 2.4
+False. They are dull. >> c a3 && p .7
+The first cause is cirrhosis. >> c q4 && p 2.4
+True. >> c a4 && p .9
+The needle cures the cirrhosis. >> c q5 && p 2.4
+False. It finds the cause. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Cirrhosis is cause number one. >> c k1
+Two. Dull sides, and it moves. >> c k2
+Three. The needle finds the cause. >> c k3
+Four. Proteins, twenty-five. >> c k4
+Five. Neutrophils, two hundred and fifty. Infected. >> c k5 && p .5
+@draw end
+He eats nothing, and his weight goes up. >> c eat
+Now you know. It is not fat. It is water. >> c now && c@"water" wat && p 4.5

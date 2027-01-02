@@ -1,0 +1,78 @@
+!title: The guards of the filter
+!sub: Physiology 2 · Renal 4
+!true: (3, 5)
+@draw hook
+Your blood pressure never stops moving. You run. It goes up. You sleep. It goes down. >> c bp && c@"run" run && c@"up" up && c@"sleep" slp && c@"down" dn
+But your filter does not move. One hundred and twenty five. Day and night. >> c but && c@"hundred" n125 && c@"night" ngt
+Somebody is holding it. Who? >> c who && c@"Who" w && p .4
+The guards of the filter. >> c title && p 2.2
+@draw three
+Part one. The first guard. >> c part && p .9
+Three guards protect the filter. The kidney itself. The nerves. And the hormones. >> c th && c@"kidney" g1 && c@"nerves" g2 && c@"hormones" g3
+The kidney starts, alone. No nerve. No hormone. This is autoregulation. >> c alone && c@"nerve" non && c@"hormone" noh && c@"autoregulation" auto
+It works when the pressure is between seventy, and one hundred and seventy five. >> c rng && c@"seventy" lo && c@"hundred" hi && p .4
+@draw myo
+Look at the entry. The afferent arteriole. The pressure goes up. The wall is stretched. So its muscle squeezes. >> c en && c@"pressure" pu && c@"stretched" str && c@"squeezes" sq
+Less blood comes in. The filter is safe. >> c less && c@"safe" safe
+The pressure goes down? The muscle relaxes. The door opens. The filter still works. >> c dn && c@"opens" op && c@"still" still
+This is the myogenic mechanism. Its other name is Bayliss. >> c myo && c@"Bayliss" bay && p .5
+@draw jga
+Part two. The small spy. >> c part && p .9
+Look at this. The tubule comes back, and touches its own filter. This meeting place is the juxtaglomerular apparatus. >> c look && c@"touches" tou && c@"juxtaglomerular" jga
+Three kinds of cells live here. The macula densa. It tastes the salt in the tube. >> c c3 && c@"macula" mac && c@"tastes" tas
+The granular cells. They feel the pressure. And they keep the renin. >> c gra && c@"feel" feel && c@"renin" ren
+And the mesangial cells, in the middle. >> c mes && p .4
+@draw tgf
+Now the filter works too fast. Too much salt arrives. The macula densa tastes it, and sends a message. >> c fast && c@"salt" salt && c@"message" msg
+{ATP|A T P}. Then adenosine. The entry squeezes. And the filter slows down. >> c atp && c@"adenosine" ade && c@"squeezes" sq && c@"slows" slow
+This is tubuloglomerular feedback. The tube talks to its filter. >> c tgf && c@"talks" talk && p .5
+@draw quiz1
+Stop, and think. The filter works too fast. Which door closes? The entry, or the exit? >> c q && c@"entry" a && c@"or the exit" b && p 2.6
+The entry. The afferent arteriole. >> c ans && p .7
+@draw nerve
+Part three. The big alarm. >> c part && p .9
+Now, a real problem. You lose a lot of blood. The first sign? The heart runs. Tachycardia. >> c lose && c@"heart" hea && c@"Tachycardia" tac
+The sympathetic nerves wake up. Alpha receptors close the entry. The blood is saved for the brain and the heart. >> c sym && c@"Alpha" alp && c@"saved" sav
+And beta receptors shout one word to the granular cells. Renin! >> c bet && c@"Renin" ren && p .4
+@draw raas
+Renin is a pair of scissors. The liver makes a long chain. Angiotensinogen. >> c sci && c@"liver" liv && c@"Angiotensinogen" ao
+Renin cuts it. Angiotensin one. Ten pieces. >> c cut1 && c@"one" a1 && c@"Ten" p10
+In the lungs, other scissors. {ACE|A C E}. They cut again. Angiotensin two. Eight pieces. >> c lun && c@"A C E" ace && c@"cut" cut2 && c@"two" a2 && c@"Eight" p8
+Only one step is controlled. The first one. Renin. >> c only && c@"first" fir && p .5
+@draw ang
+Now, angiotensin two gives five orders. Close the vessels. Close the exit of the filter. >> c ord && c@"Close the vessels" o1 && c@"exit" o2
+Call aldosterone, to keep the salt. Call {ADH|A D H}, to keep the water. And be thirsty. >> c o3 && c@"A D H" o4 && c@"thirsty" o5
+The pressure comes back. >> c back && p .4
+@draw aldo
+A small trap. Aldosterone has a second boss. Potassium. >> c trap && c@"boss" boss && c@"Potassium" pot
+Too much potassium in the blood? Aldosterone comes out, alone. Without renin. >> c too && c@"alone" alo && c@"Without" wo && p .5
+@draw anp
+Part four. The brake. >> c part && p .9
+And if there is too much blood? The atria of the heart are stretched. They send {ANP|A N P}. >> c much && c@"stretched" str && c@"A N P" anp
+It does the opposite. It opens the entry. Salt and water leave. The vessels open. And renin and aldosterone go to sleep. >> c opp && c@"opens" op && c@"Salt" salt && c@"vessels" ves && c@"sleep" slp && p .4
+@draw team
+At the exam, make two teams. Who raises the pressure? Renin. Angiotensin two. Aldosterone. {ADH|A D H}. >> c two && c@"raises" up && c@"Renin" u1 && c@"Angiotensin" u2 && c@"Aldosterone" u3 && c@"A D H" u4
+Who lowers it? {ANP|A N P}. And the drugs that block {ACE|A C E}. >> c low && c@"A N P" d1 && c@"drugs" d2
+And inulin? It does nothing. It only measures. >> c inu && c@"nothing" no && p .5
+@draw exam
+True, or false? >> c part && p .9
+Autoregulation needs the nerves. >> c q1 && p 2.4
+False. The kidney does it alone. >> c a1 && p .7
+The macula densa makes renin. >> c q2 && p 2.4
+False. It tastes the salt. The granular cells make renin. >> c a2 && p .7
+Angiotensin two closes the exit of the filter. >> c q3 && p 2.4
+True. So the pressure stays high inside. >> c a3 && p .7
+{ANP|A N P} raises the blood pressure. >> c q4 && p 2.4
+False. It is the brake. >> c a4 && p .7
+The first sign of a big bleeding is a fast heart. >> c q5 && p 2.4
+True. Tachycardia comes first. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. The kidney protects itself, from seventy to one hundred and seventy five. >> c k1
+Two. The macula densa tastes the salt. The granular cells give the renin. >> c k2
+Three. Renin, then {ACE|A C E}, then angiotensin two. >> c k3
+Four. Angiotensin two closes the exit, and keeps salt and water. >> c k4
+Five. {ANP|A N P} is the brake. >> c k5 && p .5
+@draw end
+So tonight, when you sleep, your blood pressure goes down. >> c ton && c@"down" dn
+But your filter will not know it. The guards are awake. >> c but && c@"awake" aw && p 4.5

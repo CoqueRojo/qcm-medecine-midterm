@@ -1,0 +1,64 @@
+!title: Left heart failure
+!sub: Semiology 1 · Cardio 2
+!true: (1, 5)
+@draw hook
+Two in the morning. He wakes up. He is drowning, in his bed! >> c two && c@"wakes" wak && c@"drowning" dro && p .2
+He sits. He opens the window. And it goes better. >> c sit && c@"window" win && p .2
+Where does this water come from? >> c whe && p .3
+Left heart failure. >> c title && p .3
+Cardiovascular semiology, chapter two. >> c chap && p 1.6
+@draw road
+Part one. Water in the lungs. >> c part && p .9
+The left heart takes the blood from the lungs, and pushes it to the body. >> c lef && c@"pushes" pus
+If it is weak, the blood waits behind it. In the lungs. >> c wea && c@"lungs" lun
+The pressure goes up. And water enters the small bags of air. >> c pre && c@"water" wat && p .5
+@draw signs
+Part two. The signs. >> c part && p .9
+He has no air. Flat, it is worse. He needs three pillows. Orthopnea. >> c air && c@"three" pil && c@"Orthopnea" ort
+It wakes him, one or two hours after he sleeps. >> c wak
+You listen. Crackles. And he coughs a pink foam. >> c lis && c@"pink" pin
+He is anxious, he sweats, he is pale. Emergency! >> c anx && c@"sweats" swe && c@"Emergency" eme && p .3
+On the X-ray, a big heart, and two white clouds. >> c xra && c@"clouds" clo && p .5
+@draw two
+Part three. Two ways to fail. >> c part && p .9
+The weak heart. Big, thin, tired. It cannot push. After a heart attack. >> c wea && c@"push" pus && c@"attack" att
+The stiff heart. Thick, like a muscle of the gym. It cannot fill. After years of high blood pressure. >> c sti && c@"fill" fil && c@"pressure" hbp && p .5
+@draw frac
+Count with me. The ejection fraction. What goes out, over what was inside. >> c cou && c@"What" fra
+Normal. One hundred and ten inside, seventy go out. Sixty four percent. >> c nor && c@"Sixty" n2
+Weak. Only forty four go out. Forty percent. >> c wea && c@"Forty" w2
+Stiff. Sixty nine inside, forty four go out. Sixty four percent! It looks normal. A trap! >> c sti && c@"Sixty four" s2 && c@"trap" tra && p .5
+@draw quiz1
+Stop, and think. Only the left heart is sick. Crackles in the lungs, or a big liver? >> c q && c@"Crackles" a && c@"big" b && p 2.6
+Crackles. The big liver is the right heart. >> c ans && p .7
+@draw circle
+Part four. The bad circle. >> c part && p .9
+The weak heart sends less blood to the kidney. >> c les
+The kidney thinks, we are bleeding! So it keeps salt, and water. >> c thi && c@"keeps" kee
+More water comes to a tired heart. And it goes to the lungs. >> c mor && c@"lungs" lun && p .5
+@draw cause
+Part five. Who breaks the left heart? >> c part && p .9
+High blood pressure, for years. A heart attack. A narrow aortic valve. A mitral valve that leaks. >> c hbp && c@"attack" att && c@"narrow" nar && c@"leaks" lea && p .3
+An old lung disease? No! This one breaks the right heart. >> c old && c@"No" no && p .5
+@draw exam
+True, or false? >> c part && p .9
+Left heart failure, alone. There is water in the belly. >> c q1 && p 2.4
+False. This is the right heart. >> c a1 && p .7
+Three pillows, night attacks, pink foam. The left heart. >> c q2 && p 2.4
+True. >> c a2 && p .9
+A chronic lung disease breaks the left heart. >> c q3 && p 2.4
+False. The right one. >> c a3 && p .7
+A mitral valve that leaks can put water in the lungs. >> c q4 && p 2.4
+True. >> c a4 && p .9
+The ejection fraction is normal. So the heart is good. >> c q5 && p 2.4
+False. Think of the stiff heart. >> c a5 && p .8
+@draw recap
+Keep five things. >> c keep && p .3
+One. Left heart. Water in the lungs. >> c k1
+Two. Three pillows, crackles, pink foam. >> c k2
+Three. Weak, forty percent or less. Stiff, it looks normal. >> c k3
+Four. Pressure, heart attack, aortic, mitral. >> c k4
+Five. Not the liver, not the belly, not the legs. >> c k5 && p .5
+@draw end
+The water goes out. He needs only one pillow. >> c wat && c@"one" one
+And at two in the morning, he sleeps. >> c and && c@"sleeps" sle && p 4.5
