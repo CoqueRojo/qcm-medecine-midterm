@@ -1,0 +1,140 @@
+/* ==============================================================
+   EFM2 · v8 (SAM, 2 Jan 2027): "the interface stays the same, or people get lost. But add pictures, contrast, gradients: make it beautiful."
+   The last style sheet, after v7.css. Nothing changes place here: only what is behind things. Same three colours: night blue, blue, gold.
+   1. A night blue frame (top bar, menu) around a light page. 2. The title of a page is a photo that runs to the edge of the screen.
+   3. The cards of the modules, parts, chapters and tools carry their own picture (.pho and --pic, given by heads.js), under a veil dark
+   enough for white text. 4. What is to be read or filled in stays on white, with a deeper shadow. The exam mode keeps the look of Evalbox.
+   ===================================================================== */
+:root{
+  --night:linear-gradient(180deg,#0b2a48,#071a2e);
+  --veil:linear-gradient(90deg,rgba(6,22,40,.94) 0,rgba(7,30,54,.78) 52%,rgba(9,44,78,.3) 100%);
+  --veil-up:linear-gradient(0deg,rgba(6,24,44,.95) 0,rgba(9,44,78,.76) 62%,rgba(15,80,130,.18) 100%);
+  --veil-in:linear-gradient(90deg,rgba(6,24,44,.94) 0,rgba(9,44,78,.74) 46%,rgba(8,38,68,.76) 100%);
+  --lift:0 1px 2px rgba(10,32,54,.1),0 13px 26px -18px rgba(10,42,74,.42);
+  --lift-h:0 2px 3px rgba(10,32,54,.12),0 21px 34px -18px rgba(10,42,74,.55);
+  --bg:#edf3f8;
+}
+[data-theme=dark]{--bg:#050f19;--night:linear-gradient(180deg,#0a2238,#06131f);--lift:0 0 0 1px #17303f00,0 13px 26px -18px #000;--lift-h:0 21px 34px -18px #000}
+body{background:linear-gradient(180deg,#c9deee 0,#dfeaf4 610px,var(--bg) 1200px) 0 0/100% 1200px no-repeat var(--bg)}
+[data-theme=dark] body{background:linear-gradient(180deg,#0b2338 0,var(--bg) 900px) 0 0/100% 900px no-repeat var(--bg)}
+
+/* ---------- the frame: top bar and menu ---------- */
+.top.top{background:#071a2e;border-bottom:0;color:#fff}
+.top .brand,.top .brand b,.top .crumbs span{color:#fff}
+.top .crumbs a{color:#b9cede}.top .crumbs a:hover{color:#fff}.top .crumbs i{color:#6d8aa2}
+.top .brand .logo rect{fill:var(--gold)}.top .brand .logo path{stroke:#071a2e;stroke-width:2.6}
+.top .burger{color:#fff}.top .burger:hover{background:rgba(255,255,255,.12)}
+.top :is(.tb,.sbtn,.swb):not(.run,.ok,.bad){background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.28);color:#fff}
+.top :is(.tb,.sbtn,.swb):not(.run,.ok,.bad):hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5);color:#fff}
+.top .swb[aria-pressed=true]:not(.run){background:#fff;border-color:#fff;color:#0a2036}
+.top .swb.new .swb-l::after{background:var(--gold)}
+.top .me{background:linear-gradient(140deg,#2f8fcb,#0f5f96);color:#fff}
+@media (min-width:761px){
+  .rail.rail{background:var(--night)}
+  body:not(.side-off):not(.with-course) .lnav{border-right:0}
+  :root:is(:root) .rail>:is(a,button):not(.on,[aria-expanded=true],.side-cont){color:#c6d8e6}
+  :root:is(:root) .rail>:is(a,button):not(.on,[aria-expanded=true],.side-cont) .ic{color:#9cc3df}
+  :root:is(:root) .rail>:is(a,button):not(.on,[aria-expanded=true],.side-cont):hover{background:rgba(255,255,255,.1);color:#fff}
+  :root:is(:root) .rail>:is(a,button).on,:root:is(:root) .rail>button[aria-expanded=true]:not(.side-x){background:linear-gradient(160deg,#2d8fce,#0f5f96)}
+  .rail>:is(hr,i,span){background:rgba(255,255,255,.18)}
+}
+@media (max-width:760px){
+  .tabbar.tabbar{background:#071a2e;border-top:0}
+  .tabbar :is(a,button){color:#b9cede}
+  .tabbar .on,.tabbar a.mid.on{background:rgba(255,255,255,.12);color:#fff}
+  .tabbar a.mid{color:#fff}.tabbar a.mid svg{background:linear-gradient(160deg,#2d8fce,#0f5f96);box-shadow:0 0 0 4px #071a2e}
+}
+
+/* ---------- the title of a page: the photo runs to the edges of the screen ---------- */
+.bn.bn{border-radius:0;background:none}
+.bn.bn::before{content:"";display:block;position:absolute;z-index:-2;inset:-21px calc(-1*var(--er,0px)) 0 calc(-1*var(--el,0px));width:auto;height:auto;border-radius:0;opacity:1;box-shadow:none;
+  background:radial-gradient(120% 160% at 78% 0,rgba(47,143,203,.55) 0,rgba(47,143,203,0) 60%),linear-gradient(100deg,#071a2e 0,#0a2f4f 48%,#125a8d 100%)}
+.bn-i{inset:-21px calc(-1*var(--er,0px)) 0 auto;width:min(78%,1180px);border-radius:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 26%,#000 58%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 26%,#000 58%)}
+.bn.bn::after{content:"";display:block;position:absolute;z-index:-1;inset:auto calc(-1*var(--er,0px)) 0 calc(-1*var(--el,0px));width:auto;height:3px;background:linear-gradient(90deg,var(--gold) 0,#f7d27a 26%,rgba(47,143,203,.7) 62%,rgba(47,143,203,0) 100%);border-radius:0;opacity:1;box-shadow:none}
+.bn.bn h1{text-shadow:0 2px 21px rgba(4,16,30,.5)}
+
+/* ---------- a card with its picture: white text on the veil ---------- */
+.pho.pho{background:var(--veil),var(--pic) center/cover no-repeat #0a2a47}
+:root:is(:root) :is(.mo-hc,.hm-next.cal-l,.wk-hm,.hm-path button,.pt-a,.mod,.mo-i a,.chg button).pho{border-color:transparent;color:#fff}
+:root:is(:root) :is(.mo-hc,.hm-next.cal-l,.wk-hm,.hm-path button,.pt-a,.mod,.mo-i a,.chg button).pho :is(b,span:not(.btn,.go,.ves *),small,i:not([style]),em:not(.btn)){color:#fff}
+
+/* ---------- light cards: a deeper edge ---------- */
+:is(.pt,.dr,.tl,.hm-stage,.hm-pr,.tl-hn ul,.chl,.qf-i,.cf-i,.tp-i,.gd-m,.gd-facts li,.fxset,.fxparts li,.mk,.mo-p,.launch,.chbox,.opts-box,.qf-go,.wk-go,.du-new,.station,.cal-top,.cal-where,.cal-day,.tri ol,.bed,.hmore,.dplan,.dgoal,.setts,.dpc,.ytc,.ks-c,.ev-ch,.mkhome,.lbx-grid a){border-color:transparent;box-shadow:var(--lift)}
+
+/* ---------- home ---------- */
+.hm .mo-h{border:0;border-radius:var(--r3);background:#0d3a62;box-shadow:var(--lift);padding:2px}
+.mo-hc.pho{border-radius:var(--r3) 0 0 var(--r3);background:linear-gradient(90deg,rgba(6,22,40,.95) 0,rgba(10,50,86,.78) 46%,rgba(15,95,150,.34) 100%),var(--pic) 50% 34%/cover no-repeat #0a2a47}
+:root:is(:root) .mo-hc.pho .ic{background:var(--gold);color:#0a2036}
+.hm .mo-ha{border-color:rgba(255,255,255,.2);color:#fff}
+:is(.hm-next.cal-l,.wk-hm).pho{box-shadow:var(--lift)}
+:root:is(:root) :is(.hm-next.cal-l,.wk-hm).pho .ic{background:rgba(255,255,255,.14);color:#fff}
+:root:is(:root) :is(.hm-next.cal-l,.wk-hm,.mo-hc).pho :is(.go,.btn){background:#fff;border-color:#fff;color:#0a2036}
+
+/* the small pictures of the tools: the drawing on its photo */
+.tl-m.pho{background:linear-gradient(160deg,rgba(6,22,40,.5),rgba(9,44,78,.35)),var(--pic) center/cover no-repeat #0a2a47;box-shadow:var(--lift)}
+.tl-m.pho .tx,.tl-m.pho>svg>text:not([class*=on]){fill:#fff}.tl-m.pho .p{fill:#4fa6db}.tl-m.pho .pt{stroke:#4fa6db}.tl-m.pho .wt{stroke:rgba(255,255,255,.3)}.tl-m.pho .y{fill:var(--gold)}.tl-m.pho .ry,.tl-m.pho .yt{stroke:var(--gold)}
+.tl-m.pho .ic{color:#fff}
+
+/* the six exams */
+.hm-path{background:none;border:0;gap:3px}
+.hm-path button.pho{border:0;background:var(--veil-up),var(--pic) center/cover no-repeat #0a2a47}
+:root:is(:root) .hm-path button.pho .ves{background:rgba(255,255,255,.14);box-shadow:none;color:#fff}
+.hm-path button.pho[aria-selected=true]{background:linear-gradient(0deg,rgba(15,95,150,.92),rgba(23,118,180,.7)),var(--pic) center/cover no-repeat #0f5f96;box-shadow:inset 0 -3px 0 var(--gold)}
+.hm-stage .st-l.pho{border-radius:var(--r2);padding:21px;background:linear-gradient(180deg,rgba(6,22,40,.82),rgba(7,30,54,.9)),var(--pic) center/cover no-repeat #0a2a47}
+:root:is(:root) .st-l.pho :is(h2,a,p,b,span,.ic){color:#fff}.st-l.pho .st-a{border-top-color:rgba(255,255,255,.22)}.st-l.pho .st-a a:hover{background:rgba(255,255,255,.14)}
+
+/* ---------- a module, a part ---------- */
+.pt-a.pho{background:var(--veil-up),var(--pic) center/cover no-repeat #0a2a47}
+:root:is(:root) .pt-a.pho .ves{background:rgba(255,255,255,.16);box-shadow:none;color:#fff}
+.pt-a.pho .pt-b,.mod.pho .bar{background:rgba(255,255,255,.28)}:root .pt-a.pho .pt-b i,:root .mod.pho .bar i{background:var(--gold)}
+.dr .ic,.tl .ic{color:var(--pri)}
+.chg button.pho{background:linear-gradient(180deg,rgba(7,32,58,.8) 0,rgba(10,50,88,.7) 80%,rgba(15,80,130,.25) 100%),var(--pic) center/cover no-repeat #0a2a47;box-shadow:var(--lift)}
+.chg button.pho>i{background:var(--gold)}
+.mo-i a.pho{background:var(--veil),var(--pic) center/cover no-repeat #0a2a47;box-shadow:var(--lift)}
+.mod.pho::before{background:var(--gold)}
+.mod.pho{box-shadow:var(--lift)}
+
+/* ---------- lists: the code of a chapter on its picture ---------- */
+.code.pho.pho{display:grid;place-items:center;box-sizing:border-box;width:52px;min-width:0;height:34px;margin:-5px 0;padding:0;border-radius:var(--r2);background:#0a2a47;color:#fff;font-size:13px;font-weight:700;opacity:1}
+.sumlist .code.pho.pho{width:58px;height:44px}.cf-i a:has(.pho){align-items:center}
+.chbox .code.pho.pho{width:44px;height:26px;margin:-3px 0}
+
+/* ---------- the head of a card runs to its edges: the guide, the predicted marks ---------- */
+.gd-h.pho{margin:-21px -21px 0;padding:21px 21px 13px;border-radius:var(--r3) var(--r3) 0 0;color:#fff}
+.mk header.pho{margin:-21px -21px 0;padding:21px 21px 13px;border-radius:var(--r3) var(--r3) 0 0}
+article.mk{border-top-color:#071a2e}.mk header.pho{border-radius:0}
+:root:is(:root) :is(.gd-h,.mk header).pho :is(b,small,span,h2,a){color:#fff}
+.fxset.next.pho{border-color:transparent;color:#fff}
+:root:is(:root) .fxset.next.pho :is(b,span,em){color:#fff}
+.fxset.new{background:linear-gradient(120deg,#fff 30%,#d7e9f6)}[data-theme=dark] .fxset.new{background:linear-gradient(120deg,#0d1e2e 30%,#14385a)}
+
+/* ---------- a question, outside the exam mode: the bar with the picture of its chapter ---------- */
+.evx:not(.ev):not(.prep) .evh.evh{border-color:transparent;background:var(--veil),var(--pic,none) 50% 40%/cover no-repeat #0a2f4f;color:#fff;box-shadow:var(--lift)}
+.evx:not(.ev):not(.prep) .evh.evh :is(.evb,.evp,.evi,.qp-n,.qv-n,.qp-n small,.qv-n small,.qv-l,.evh-n,.evh-t span){color:#fff}
+.evx:not(.ev):not(.prep) .evh.evh :is(.evb,.evi,button.evp):hover{background:rgba(255,255,255,.16);border-color:transparent}
+.evx:not(.ev):not(.prep) .evh.evh .evi.on:not(.star){background:#fff;color:#0a2036}
+.evx:not(.ev):not(.prep) .evh.evh .evi.star.on{color:var(--gold)}
+.evx:not(.ev):not(.prep) .evh.evh .evp.qv.low{background:var(--badtint);color:var(--bad)}.evx:not(.ev):not(.prep) .evh.evh .evp.qv.low :is(span,small){color:var(--bad)}
+.evx:not(.ev):not(.prep) .qcard{box-shadow:var(--lift);border-color:transparent}
+.evx:not(.ev):not(.prep) .evbar i{background:linear-gradient(90deg,var(--gold),#f7d27a)}
+
+/* the picture of a chapter is smaller than a photo: it keeps to the right, clear of the title */
+@media (min-width:761px){.shead.bn .bn-i{width:min(60%,860px);background-position:50% 40%}}
+
+@media (max-width:760px){
+  .bn.bn::before,.bn-i{top:-13px}.bn-i{width:auto;left:calc(-1*var(--el,0px));opacity:.5;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.42) 72%,#000);mask-image:linear-gradient(90deg,rgba(0,0,0,.42) 72%,#000)}
+  .bn.bn::before{background:linear-gradient(100deg,#071a2e,#0b3556)}
+  .hm-path{gap:1px}.code.pho.pho{width:40px;font-size:12px}.sumlist .code.pho.pho{width:50px}
+  .gd-h.pho{margin:-13px -13px 0;padding:13px}
+  .hm-stage .st-l.pho{padding:13px}
+  :root:is(:root) .st-l.pho .st-a a{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.24)}
+}
+
+/* on paper: dark text, no pictures */
+@media print{.bn-i,.bn.bn::before,.bn.bn::after{display:none!important}.bn.bn,.bn.bn :is(h1,h1 a,p,.when,.code){background:none;color:#0a2036!important;text-shadow:none}.code.pho.pho{background:none;color:#0a2036}}
+.shead.bn .star{box-shadow:0 0 0 5px #071a2e}
+:is(.gd-h,.mk header,.mod).pho.pho{background:var(--veil-in),var(--pic) center/cover no-repeat #0a2a47}
+.hm-path button.pho.pho:not([aria-selected=true]){background:linear-gradient(0deg,rgba(7,30,54,.92),rgba(10,50,88,.7)),var(--pic) center/cover no-repeat #0a2a47}
+.hm-path button.pho.pho[aria-selected=true]{background:linear-gradient(0deg,rgba(13,86,138,.95),rgba(15,95,150,.8)),var(--pic) center/cover no-repeat #0f5f96}
+:root:is(:root):is(:root) .code.pho.pho{background:linear-gradient(rgba(6,22,40,.7),rgba(6,22,40,.7)),var(--pic) center/cover no-repeat #0a2a47;color:#fff}
+@media (max-width:760px){.pt-a.pho.pho{background:var(--veil),linear-gradient(rgba(6,26,48,.35),rgba(6,26,48,.35)),var(--pic) center/cover no-repeat #0a2a47}}
