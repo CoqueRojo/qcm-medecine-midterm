@@ -583,6 +583,7 @@ PC: Elevation of the β1-globulin fraction. Decrease in the β2-globulin fractio
 TS: 6, 3
 
 Q: Which proteins can be disturbed?
+FIG: img/td/td4-c1.webp
 + Transferrin (it migrates in β1) | TD correction.
 + Complement C3 and C4 (β2) | TD correction. In full: Complement C3 and C4 (they migrate in β2).
 - Haptoglobin (it migrates in α2) | It migrates in α2.
@@ -593,6 +594,7 @@ TS: 6, 3
 LS: 25
 
 Q: Which analyses should be proposed first?
+FIG: img/td/td4-c1.webp
 + Transferrin | TD correction.
 + Ferritin | TD correction: with transferrin, it explores iron.
 + Complement C3 and C4 | TD correction. In full: C3 and C4 fractions of complement.
@@ -615,6 +617,7 @@ TS: 8
 LS: 24
 
 Q: Which proteins can be disturbed?
+FIG: img/td/td4-g2.webp
 + Haptoglobin | TD correction: it migrates in α2.
 + α2-macroglobulin | TD correction: it migrates in α2.
 - Transferrin | β1.
@@ -624,6 +627,7 @@ PC: In α2 migrate α2-macroglobulin and haptoglobin.
 TS: 8
 
 Q: Which analysis should be proposed first?
+FIG: img/td/td4-g2.webp
 + Haptoglobin | TD correction: it makes sense to start with haptoglobin.
 - Orosomucoid | It migrates in α1.
 - α2-macroglobulin | It rises in nephrotic syndrome; a FALL of α2 first points to haptoglobin.
@@ -635,6 +639,7 @@ TS: 8
 
 MORE: Haptoglobin < 0.1 g/L (reference 0.3–2.0).
 Q: Which diagnosis does this result suggest?
+FIG: img/td/td4-g2.webp
 + Intravascular haemolysis | TD correction: haptoglobin binds the free haemoglobin and is used up.
 - Nephrotic syndrome | α2 would rise (α2-macroglobulin).
 - Acute inflammatory syndrome | Haptoglobin would rise.
@@ -657,6 +662,7 @@ TS: 10
 LS: 18
 
 Q: Which analyses should be proposed first?
+FIG: img/td/td4-g3.webp
 + C-reactive protein | TD correction. In full: C-reactive protein (CRP).
 + Immunotyping | TD correction: "do not deprive the immunoglobulins assay".
 - Orosomucoid (α1) | An inflammation protein of α1, but not the one the TD asks first.
@@ -682,6 +688,7 @@ TS: 12
 LS: 22, 25
 
 Q: Which proteins are disturbed?
+FIG: img/td/td4-g4.webp
 + Albumin, less made by the sick liver | Lecture slide 22: insufficient hepatic synthesis in cirrhosis.
 + Polyclonal IgA, between β and γ | Lecture slide 25. In full: Polyclonal IgA, which fill the valley between β and γ.
 - A monoclonal IgG | It would give a narrow peak.
@@ -692,6 +699,7 @@ TS: 12
 LS: 25
 
 Q: Which diagnosis do you suggest?
+FIG: img/td/td4-g4.webp
 + Liver cirrhosis (alcoholic) | TD correction.
 - Nephrotic syndrome | α2 would rise and the γ would be low.
 - Multiple myeloma | Narrow peak expected.
@@ -713,6 +721,7 @@ TS: 14
 LS: 27
 
 Q: Which diagnoses do you suggest?
+FIG: img/td/td4-g5.webp
 + Multiple myeloma | TD correction; bone pain fits. In full: Multiple myeloma, if the monoclonal Ig is IgG, IgA, or light chains alone.
 + Waldenström disease, if it is IgM | TD correction. In full: Waldenström disease or non-Hodgkin lymphoma, if it is IgM.
 - Liver cirrhosis | β-γ block expected.
@@ -723,6 +732,7 @@ TS: 14
 LS: 27, 29
 
 Q: Which analysis should be proposed next?
+FIG: img/td/td4-g5.webp
 + Immunofixation (immunotyping) of the monoclonal immunoglobulin | Lecture slide 28.
 + A test that identifies the heavy and light chains | Lecture slide 28: 6 lanes on the same gel. In full: It identifies the heavy chain (G, A, M) and the light chain (kappa, lambda).
 - PEP alone is enough to name the immunoglobulin type | Slide 28: it is not.

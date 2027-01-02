@@ -18,7 +18,7 @@ val: pb16 mp11
 @from cov
 @types role mech horm str exp
 role: pc00 pc06 pc18 pc19
-mech: pc01 pc05 pc07 pc08 pc09 pc13 pc14 pc15 pc16 pc17 pc20 mp13 mp14 mp15 mp16 mp18
+mech: pc01 pc05 pc07 pc08 pc09 pc13 pc42 pc43 pc14 pc15 pc16 pc17 pc20 mp13 mp14 mp15 mp16 mp18
 horm: pc28 pc29 pc30
 str: pc02 pc03 pc04 pc21 mp17
 exp: pc10 pc11 pc12 mp15

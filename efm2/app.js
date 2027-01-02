@@ -1991,7 +1991,7 @@ const EFM2 = (() => {
   function caseHtml(q) {
     const more = (q.more || []).map(x => `<p class="tdm${x.new ? ' new' : ''}">${x.new ? '<i>New</i>' : ''}${esc(x.t)}</p>`).join('');
     return `${q.case ? `<div class="case${q.td ? ' tdcase' : ''}"><b>${q.td ? esc(q.td) : 'Clinical case'}</b> ${esc(q.case)}${more}</div>` : q.td ? `<div class="case tdcase"><b>${esc(q.td)}</b>${more}</div>` : ''}
-      ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="figure from the course"></div>` : ''}`;
+      ${q.fig ? `<div class="fig"><img src="${esc(q.fig)}" alt="Picture of the question"></div>` : ''}`;
   }
   // the exam: every question in one list. Drawn once; a tick changes only its own row, so the page never moves
   let _evOn = null;
