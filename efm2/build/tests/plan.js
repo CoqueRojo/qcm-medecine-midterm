@@ -21,7 +21,7 @@ async function device(b, name, when, dev) {
   const p = await ctx.newPage(); p.on('pageerror', e => errs.push(name + ': ' + e.message));
   return p;
 }
-const rows = p => p.$$eval('#today .dp-l li', l => l.map(x => ({ code: x.querySelector('.code').textContent, mod: x.querySelector('.tt span:last-child').textContent.split(' · ')[0], n: x.querySelector('.dp-n').textContent, fin: !!x.querySelector('.finb') })));
+const rows = p => p.$$eval('#today .dp-l li', l => l.map(x => ({ code: x.querySelector('.code').textContent, mod: x.querySelector('.tt span:last-child').textContent.split(', ')[0], n: x.querySelector('.dp-n').textContent, fin: !!x.querySelector('.finb') })));
 const head = p => p.textContent('#today h2').catch(() => '');
 const plan = () => STORE.u1 && JSON.parse(STORE.u1.J).plan;
 const wide = p => p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

@@ -41,7 +41,7 @@ const report = async (p, why, text) => { await p.locator('[data-flag]').first().
   await start(lina, ids); await lina.waitForTimeout(500);
   check('practice: a button under the question', await lina.locator('.evc [data-flag]').count() === 1);
   await lina.click('[data-flag]'); await lina.focus('.fl-r input'); await lina.keyboard.press('a'); await lina.keyboard.press('Enter'); await lina.waitForTimeout(200);
-  check('keys in the form do not answer the question, a reason is asked', await lina.evaluate(() => !document.querySelector('.opt.sel') && !document.querySelector('.verdict') && /Pick one/.test(document.querySelector('#fl-e').textContent)));
+  check('keys in the form do not answer the question, a reason is asked', await lina.evaluate(() => !document.querySelector('.opt.sel') && !document.querySelector('.verdict') && /Nothing is picked/.test(document.querySelector('#fl-e').textContent)));
   await lina.check('.fl-r input[value="4"]'); await lina.click('.fl-d [type=submit]'); check('"Something else" needs a few words', await lina.locator('.fl-d').count() === 1);
   if (SHOTS) await lina.screenshot({ path: SHOTS + '/ordinateur-formulaire.png' });
   await lina.keyboard.press('Escape'); await lina.waitForTimeout(100); check('Escape closes it, nothing is sent', await lina.locator('.fl-d').count() === 0 && !rp('LINA').length);

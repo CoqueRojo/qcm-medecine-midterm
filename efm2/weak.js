@@ -267,7 +267,7 @@ window.EFM2WEAK = (() => {
       tog = d => { if (told || !shown || d >= perm.length) return; sel = sel.includes(d) ? sel.filter(y => y !== d) : sel.concat(d); const li = $(`.opt[data-o="${d}"]`, O), on = sel.includes(d); li.classList.toggle('sel', on); li.setAttribute('aria-checked', on); };
       const F = window.EFM2FLAG;
       const check = () => {
-        if (told) return; if (!sel.length) { X.toast('Tick at least one option. No idea? Tick your best guess.'); return; }
+        if (told) return; if (!sel.length) { X.toast('Nothing is ticked. Tick at least one option, even a guess, then press Check.', true); return; }
         told = true; const p = X.points(q, perm, sel), ok = p === 1, w = note(x, q, p); x.r = p;
         if (!ok) again(r, x, q); r.i++; store(name, r);
         opts(); $('#wkr').classList.add('done'); $('#wkhi').innerHTML = '';
@@ -337,7 +337,7 @@ window.EFM2WEAK = (() => {
     const card = left ? `<p class="wk-g"><b>${left}</b><span>left in today's round</span></p>` : n ? `<p class="wk-g"><b>${n}</b><span>${ended ? 'more ready today' : 'questions for today'}, about ${mins(n)} min</span></p>`
       : `<p class="wk-g"><b>0</b><span>${tm ? `to do now. ${many(tm, 'weak point')} will come back in the next days` : 'nothing to correct yet'}</span></p>`;
     const seg = `<div class="wk-set"><span id="wk-n">Questions</span><div class="seg" role="group" aria-labelledby="wk-n">${NS.map(x => `<button type="button" data-n="${x}" class="${x === P.n ? 'on' : ''}" aria-pressed="${x === P.n}">${x}</button>`).join('')}</div></div>`;
-    $('#app').innerHTML = `<header class="phead" style="--mc:${mm ? X.tc((sb || mm).color || mm.color) : 'var(--pri)'}">${mm ? `<p class="when">${esc(mm.title)}${sb ? ' · ' + esc(sb.title) : ''}</p>` : ''}<h1>${cid ? `<span class="code">${esc(cid)}</span> ` : ''}My weak points</h1><p>What you miss comes back on 3 different days, with other questions on the same idea.</p></header>
+    $('#app').innerHTML = `<header class="phead" style="--mc:${mm ? X.tc((sb || mm).color || mm.color) : 'var(--pri)'}">${mm ? `<p class="when">${esc(mm.title)}${sb ? ', ' + esc(sb.title) : ''}</p>` : ''}<h1>${cid ? `<span class="code">${esc(cid)}</span> ` : ''}My weak points</h1><p>What you miss comes back on 3 different days.</p></header>
       <section class="wk-go">${card}
         <div class="wk-o">${seg}${mid || live.length < 2 ? '' : `<div class="wk-set"><label for="wkl">Most questions from</label><select id="wkl"><option value="">The next exam</option>${live.map(m => `<option value="${m.id}"${m.id === ld ? ' selected' : ''}>${esc(m.short)}</option>`).join('')}</select></div>`}</div>
         ${left || n ? `<button class="btn go" type="button" id="wkgo">${left ? 'Continue' : 'Start'}</button>` : `<a class="btn go" href="#/quick${mid ? '/' + mid + (f ? '/' + f : '') : ''}">Do a Quick fire round</a>`}</section>

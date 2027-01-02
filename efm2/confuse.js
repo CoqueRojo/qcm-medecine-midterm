@@ -142,13 +142,13 @@ window.EFM2CONF = (() => {
     const col = X.tc((sb || mm).color || mm.color);
     if (cid) {
       const all = list(mid, sid), i = all.findIndex(x => x[1] === cid), a = all[i - 1], z = all[i + 1], to = x => `#/mix/${mid}/${x[0]}-${x[1]}`, name = x => `<b>${esc(x[1])} ${esc(X.sumTitle(mid, x[0], x[1]))}</b>`;
-      $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)} · Don't mix up</p><h1><span class="code">${esc(cid)}</span> ${esc(X.sumTitle(mid, sid, cid))}</h1><p><a href="${X.subLink(mid, sid)}/summary/${encodeURIComponent(cid)}">Open the course summary</a> ${X.finB(mid, cid)}</p></header>
+      $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}, Don't mix up</p><h1><span class="code">${esc(cid)}</span> ${esc(X.sumTitle(mid, sid, cid))}</h1><p><a href="${X.subLink(mid, sid)}/summary/${encodeURIComponent(cid)}">Open the course summary</a> ${X.finB(mid, cid)}</p></header>
         <div class="cf" id="cfbox" style="--cc:${col}"></div>
         <nav class="tpn cf-pn" aria-label="Other chapters">${a ? `<a class="tnext tprev" href="${to(a)}">← Previous: ${name(a)}</a>` : ''}${z ? `<a class="tnext" href="${to(z)}">Next: ${name(z)} →</a>` : ''}</nav>`;
       return chapter($('#cfbox'), mid, sid, cid);
     }
     const subs = m.subs.filter(x => has(mid, x.id));
-    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ' · ' + esc(sb.title) : ''}</p><h1>Don't mix up</h1><p>The look-alikes of each chapter, side by side: ${count(l)} small tables for ${many(l.length, 'chapter')}. Read them, hide the answers, or take the mini-quiz.</p></header>
+    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ', ' + esc(sb.title) : ''}</p><h1>Don't mix up</h1><p>What looks alike, side by side: ${many(count(l), 'table')} and a mini-quiz.</p></header>
       ${subs.length > 1 ? `<nav class="cf-subs" aria-label="Parts">${[['', 'All']].concat(subs.map(x => [x.id, x.title, x.color])).map(([k, t, c]) => `<a href="#/mix/${mid}${k ? '/' + k : ''}"${k === sid ? ' class="on" aria-current="true"' : ''} style="--cc:${X.tc(c || mm.color)}">${esc(t)}</a>`).join('')}</nav>` : ''}
       <div class="cf" id="cfbox" style="--cc:${col}"></div>`;
     const box = $('#cfbox');

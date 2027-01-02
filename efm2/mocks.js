@@ -98,7 +98,7 @@ window.EFM2MOCK = (() => {
     const mm = X.modMeta(mid), l = of(mid);
     if (cut) for (const p of l) U[p.id] = cut;   // #/mock/<module>/<part>
     X.setNav('home'); X.crumbs([X.C_S3, [mm.title, '#/s3/' + mid], ['Mock exams', '#/mock/' + mid]]);
-    $('#app').innerHTML = `<div class="mo" style="--mc:${X.tc(mm.color)}"><header class="phead"><p class="when">${X.esc(mm.title)} · exam ${X.fmtDate(mm.date)}</p><h1>Mock exams</h1><p>The papers the faculty sends on Evalbox before the finals, with their correction.${X.MODS.some(o => o.id !== mid && count(o.id)) ? ' <a href="#/mock">See the other modules</a>' : ''}</p></header>
+    $('#app').innerHTML = `<div class="mo" style="--mc:${X.tc(mm.color)}"><header class="phead"><p class="when">${X.esc(mm.title)}, exam ${X.fmtDate(mm.date)}</p><h1>Mock exams</h1><p>The papers sent on Evalbox, with their correction.${X.MODS.some(o => o.id !== mid && count(o.id)) ? ' <a href="#/mock">See the other modules</a>' : ''}</p></header>
       ${l.length ? l.map(p => card(mid, p)).join('') : `<div class="soonbox"><div><b>No mock exam of ${X.esc(mm.title)} yet.</b><p>It comes here as soon as the faculty sends it.</p><p><a class="btn go" href="#/final/${mid}">Final exam training</a></p></div></div>`}</div>`;
     document.querySelectorAll('.mo-p').forEach(s => bind(mid, l.find(p => p.id === s.dataset.p), s));
   }
@@ -112,7 +112,7 @@ window.EFM2MOCK = (() => {
   }
   function index() {
     X.setNav('tools'); X.crumbs([['Mock exams', '#/mock']]);
-    $('#app').innerHTML = `<div class="mo"><header class="phead"><h1>Mock exams</h1><p>The papers the faculty sends on Evalbox before the finals, with their correction. They are added as they come.</p></header>
+    $('#app').innerHTML = `<div class="mo"><header class="phead"><h1>Mock exams</h1><p>The papers sent on Evalbox before the finals, with their correction.</p></header>
       <ul class="mo-i">${X.MODS.filter(mm => X.DATA[mm.id]).map(mm => `<li style="--mc:${X.tc(mm.color)}"><a href="#/mock/${mm.id}"><b>${X.esc(mm.title)}</b><span>${count(mm.id) ? `${count(mm.id)} paper${count(mm.id) > 1 ? 's' : ''}, ${of(mm.id).reduce((t, p) => t + p.q.length, 0)} questions` : 'Not sent yet'}</span></a></li>`).join('')}</ul></div>`;
   }
   // the card at the top of the home page (SAM, 28 Dec 2026): the last paper sent, until its exam is over. Of two sent the same day, the exam that comes first

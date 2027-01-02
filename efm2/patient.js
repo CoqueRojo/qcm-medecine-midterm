@@ -111,12 +111,12 @@ window.EFM2VP = (() => {
     X.setNav('home'); X.crumbs([X.C_S3, [mm.title, '#/s3/' + MOD], ['Virtual patient', '#/patient']]);
     const L = CASES.filter(c => !s || c.s === s), n = L.filter(c => st(c.id)).length, run = CASES.find(c => { const r = resume(c.id); return r && r.d.length && !r.e; });
     $('#app').innerHTML = `<div class="vp" style="--mc:${X.tc(mm.color)}"><header class="phead"><p class="when">${esc(mm.title)}</p><h1>Virtual patient</h1>
-        <p>A patient comes in with one sentence. You have ${MAX} minutes: choose your questions, what you examine and which tests you order. Then give the diagnosis.</p></header>
+        <p>You have ${MAX} minutes to question, examine and find the diagnosis.</p></header>
       <div class="vp-bar">${run ? `<a class="btn go" href="#/patient/${run.id}">Go back to ${esc(run.n)}</a>` : ''}<button class="btn${run ? '' : ' go'}" type="button" data-next>Send me a patient${sb ? ' in ' + esc(sb.title) : ''}</button><span class="vp-s">${n} of ${L.length} seen</span></div>
       <nav class="vp-subs" aria-label="Parts">${[['', 'All']].concat(subs().map(x => [x.id, x.title, x.color])).map(([k, t, c]) => `<a href="#/patient${k ? '/' + k : ''}"${k === (s || '') ? ' class="on" aria-current="true"' : ''} style="--cc:${X.tc(c || mm.color)}">${esc(t)}</a>`).join('')}</nav>
       ${subs().filter(x => !s || x.id === s).map(x => `<section style="--cc:${X.tc(x.color || mm.color)}">${s ? '' : `<h2 class="sec">${esc(x.title)}</h2>`}<ul class="vp-l">${CASES.filter(c => c.s === x.id).map(c => { const r = st(c.id);
         return `<li><a href="#/patient/${c.id}">${face(c)}<span class="t"><b>${esc(c.n)}, ${c.a}</b><span>“${esc(c.open.replace(/^\(.*?\) /, ''))}”</span>${r ? `<em>${esc(c.d)}</em>` : ''}</span>${r ? `<span class="n ${r.p >= 8 ? 'ok' : ''}">${mark(r.p)}<small>/10</small></span>` : ''}</a></li>`; }).join('')}</ul></section>`).join('')}
-      <p class="vp-foot">These patients are invented, written by AI from the slides of the course. In the report, a clue with a slide number is on the slides. The answers of the patients and the reasons against the other diagnoses can go beyond the slides.</p></div>`;
+      <p class="vp-foot">Invented patients, written by AI from the slides. Some answers go beyond the slides.</p></div>`;
     $('[data-next]').onclick = () => { R = fresh(next(s).id); keep(); location.hash = '#/patient/' + R.id; };
   }
 

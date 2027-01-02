@@ -105,7 +105,7 @@ window.EFM2PASS = (() => {
       const n = Math.min(size(), qs.length), un = c.n - c.seen, sess = X.sess(), live = sess && !sess.done && sess.ps && sess.back === back;
       const nMiss = Math.min(c.miss, Math.max(Math.floor(n * .3), n - un)), nNew = Math.min(un, n - nMiss), nOld = Math.max(0, n - nMiss - nNew);
       const w = x => (c.n ? 100 * x / c.n : 0).toFixed(1);
-      $('#app').innerHTML = `<header class="phead sub" style="--mc:${X.tc(s.color)}"><p class="when">${X.esc(s.title)} · ${X.esc(who)}</p><h1>${ask.length ? nth(k) + ' pass' : 'New questions'}</h1><p>The questions change at each pass, from the first slide to the last. What you missed comes back.</p></header>
+      $('#app').innerHTML = `<header class="phead sub" style="--mc:${X.tc(s.color)}"><p class="when">${X.esc(s.title)}, ${X.esc(who)}</p><h1>${ask.length ? nth(k) + ' pass' : 'New questions'}</h1><p>Other questions at each pass. What you missed comes back.</p></header>
         ${qs.length ? `<section class="ps-go" style="--cc:${X.tc(s.color)}">
           <div class="ps-c"><p><b>${c.seen}</b> of ${many(c.n, 'question')} seen</p>
             <span class="ps-b" role="img" aria-label="${c.seen - c.miss} right, ${c.miss} missed, ${un} never seen"><i class="ok" style="width:${w(c.seen - c.miss)}%"></i><i class="ko" style="width:${w(c.miss)}%"></i></span>

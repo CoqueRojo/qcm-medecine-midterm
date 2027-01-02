@@ -39,29 +39,30 @@ window.EFM2TOOLS = (() => {
   const names = f => { const l = X.MODS.filter(mm => X.DATA[mm.id] && f(mm.id)); return l.length === X.MODS.length ? 'All the modules' : l.map(mm => mm.title).join(', '); };
   const all = f => X.MODS.reduce((t, mm) => t + (X.DATA[mm.id] ? f(mm.id) : 0), 0);
   const T = {
-    quick: ['do', 'One right answer out of four, a few seconds for each question.', '2026-12-24', () => many(all(X.quick), 'question')],
-    final: ['do', '50 questions in 60 minutes, shared between the chapters like the real exam.', '2026-12-21', () => ''],
-    mock: ['do', 'The papers the faculty sends on Evalbox before the finals, with their correction.', '2026-12-28', () => many(all(X.mocks), 'paper') + ', ' + names(m => X.mocks(m))],
-    weak: ['do', 'The questions you missed come back on other days, until you know them.', '2026-12-24', () => { const n = X.weak().all; return n ? n + ' to correct' : ''; }],
-    patient: ['do', 'Question and examine a patient, then find the diagnosis.', '2026-12-22', () => { const n = X.patients(), d = Object.keys(X.S().vp || {}).length; return (d ? `${d} of ${n} seen` : many(n, 'patient')) + ', ' + X.modMeta('sem1').title; }],
-    duel: ['do', 'You and a friend get the same 20 questions. Send the link and compare.', '2026-12-22', () => ''],
+    quick: ['do', 'One right answer out of four, a few seconds each.', '2026-12-24', () => many(all(X.quick), 'question')],
+    final: ['do', '50 questions in 60 minutes, like the real exam.', '2026-12-21', () => ''],
+    mock: ['do', 'The papers sent on Evalbox, with their correction.', '2026-12-28', () => many(all(X.mocks), 'paper') + ', ' + names(m => X.mocks(m))],
+    weak: ['do', 'What you missed comes back until you know it.', '2026-12-24', () => { const n = X.weak().all; return n ? n + ' to correct' : ''; }],
+    patient: ['do', 'Question, examine, find the diagnosis.', '2026-12-22', () => { const n = X.patients(), d = Object.keys(X.S().vp || {}).length; return (d ? `${d} of ${n} seen` : many(n, 'patient')) + ', ' + X.modMeta('sem1').title; }],
+    duel: ['do', 'The same 20 questions for you and a friend.', '2026-12-22', () => ''],
     cards: ['do', 'The flashcards to see again today.', '', () => { const n = X.due(); return n ? many(n, 'card') : 'none today'; }],
-    videos: ['see', 'One short lesson for each big chapter, with drawings and a voice.', '2026-12-25', () => many(all(X.clips), 'video') + ', ' + names(m => X.clips(m))],
-    lab: ['see', 'The figures of the lectures with their labels hidden: put the names back.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
-    photos: ['see', 'Real photos, X-rays and ECGs to describe, then check.', '2026-12-21', () => X.modMeta('sem1').title],
-    mix: ['see', 'What looks alike, side by side in small tables, then a short quiz.', '2026-12-22', () => many(all(X.mix), 'table')],
-    guide: ['exam', 'Each exam on one sheet: its parts, the right options each professor puts, what comes most.', '2026-12-28', () => 'The six exams'],
-    signs: ['exam', 'For each disease or structure, the signs that give it away, to learn by heart.', '2026-12-25', () => many(all(X.signs), 'sign') + ', ' + names(m => X.signs(m))],
-    traps: ['exam', 'How each professor writes the questions, and the wordings that catch people.', '2026-12-25', () => ''],
-    radar: ['exam', 'The chapters that come back most often in the past papers.', '', () => ''],
-    eve: ['exam', 'What to know and the traps of each chapter, to read just before the exam.', '2026-12-21', () => ''],
+    videos: ['see', 'One short lesson for each big chapter.', '2026-12-25', () => many(all(X.clips), 'video') + ', ' + names(m => X.clips(m))],
+    lab: ['see', 'Put the names back on the figures.', '2026-12-21', () => { const s = X.lab('anat3'); return (s.done ? `${s.done} of ${s.n} done` : many(s.n, 'diagram')) + ', ' + X.modMeta('anat3').title; }],
+    photos: ['see', 'Real photos, X-rays and ECGs to describe.', '2026-12-21', () => X.modMeta('sem1').title],
+    mix: ['see', 'What looks alike, side by side in small tables.', '2026-12-22', () => many(all(X.mix), 'table')],
+    guide: ['exam', 'What comes in each exam, on one sheet.', '2026-12-28', () => 'The six exams'],
+    signs: ['exam', 'The signs that give each disease away.', '2026-12-25', () => many(all(X.signs), 'sign') + ', ' + names(m => X.signs(m))],
+    traps: ['exam', 'How each professor writes the questions.', '2026-12-25', () => ''],
+    radar: ['exam', 'The chapters that come back most often.', '', () => ''],
+    eve: ['exam', 'What to read just before the exam.', '2026-12-21', () => ''],
     mark: ['exam', 'Your likely mark in each exam if it was today.', '2026-12-21', () => ''],
     fav: ['exam', 'The questions, chapters and cards you starred.', '', () => { const n = X.favs(); return n ? n + ' starred' : ''; }],
     dates: ['exam', 'The six exams and what each one covers.', '', () => ''],
-    tour: ['see', 'Every page of the site opened and explained, one after the other.', '2026-12-29', () => 'About 5 minutes']
+    tour: ['see', 'Every page opened and explained.', '2026-12-29', () => 'About 5 minutes']
   };
   const GROUPS = [['do', 'Train'], ['see', 'Look and understand'], ['exam', 'Get ready for the exam']];
   // the row of the home page, in this order
+  const SHORT = { final: 'Final exam', weak: 'Weak points', patient: 'Patient', lab: 'Diagrams', photos: 'Pictures', duel: 'Duel' };   // one line under each drawing
   const DOCK = ['videos', 'signs', 'quick', 'final', 'weak', 'patient', 'lab', 'photos', 'mix', 'duel'];
 
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
@@ -152,7 +153,7 @@ window.EFM2TOOLS = (() => {
   function dock() {
     const l = list(), s = seen();
     return `<section class="tl-dock" aria-labelledby="tldh"><header><h2 id="tldh">Tools</h2><a href="#/tools">See all ${l.length}</a></header>
-      <div class="tl-row">${DOCK.map(id => l.find(p => p.id === id)).filter(Boolean).map(p => `<a href="${p.h}"${T[p.id] ? ` title="${X.esc(T[p.id][1])}"` : ''}>${pic(p)}<b>${X.esc(p.t)}</b>${badge(p, s)}</a>`).join('')}</div></section>`;
+      <div class="tl-row">${DOCK.map(id => l.find(p => p.id === id)).filter(Boolean).map(p => `<a href="${p.h}"${T[p.id] ? ` title="${X.esc(T[p.id][1])}"` : ''}>${pic(p)}<b>${X.esc(SHORT[p.id] || p.t)}</b>${badge(p, s)}</a>`).join('')}</div></section>`;
   }
   // the last news with a short title, of the last 7 days: four on a computer, three on a phone (tools.css)
   const today = d => d === X.dayKey(Date.now()) ? 'Today' : d === X.dayKey(Date.now() - 864e5) ? 'Yesterday' : X.fmtDM(at(d) + 432e5);
@@ -166,7 +167,7 @@ window.EFM2TOOLS = (() => {
     const l = list(), s = seen(), old = l.filter(p => !T[p.id]);
     const tile = p => { const t = T[p.id], n = t ? t[3]() : ''; return `<a class="tl-t" href="${p.h}">${pic(p)}<span class="tl-w"><b>${X.esc(p.t)}</b>${badge(p, s)}${t ? `<span>${X.esc(t[1])}</span>` : ''}${n ? `<small>${X.esc(n)}</small>` : ''}</span></a>`; };
     const line = ([d, h, t]) => `<li><time datetime="${d}">${X.fmtDM(at(d) + 432e5)}</time><a href="${h}">${X.esc(t)}</a></li>`;
-    $('#app').innerHTML = `<div class="tlp"><header class="phead"><h1>Tools</h1><p>Everything you can train with on this site, beside the chapters.</p></header>
+    $('#app').innerHTML = `<div class="tlp"><header class="phead"><h1>Tools</h1><p>Everything to train with, beside the chapters.</p></header>
       <div class="tl-g">${GROUPS.map(([g, t], i) => `<section aria-labelledby="tl-${g}"><h2 id="tl-${g}">${t}</h2><div class="tl-l">${l.filter(p => T[p.id] && T[p.id][0] === g).concat(i ? [] : old).map(tile).join('')}</div></section>`).join('')}</div>
       <section class="tl-new" aria-labelledby="tl-new"><h2 id="tl-new">New on the site</h2><ul>${NEWS.slice(0, 10).map(line).join('')}</ul>
         <details><summary>Before that</summary><ul>${NEWS.slice(10).map(line).join('')}</ul></details></section></div>`;

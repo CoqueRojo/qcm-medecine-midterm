@@ -30,9 +30,9 @@ window.EFM2SIGN = (() => {
 
   /* ---------- one sign ---------- */
   const INTRO = {
-    all: 'In yellow, what tells you the answer at once: learn it by heart. Below, what it is confused with.',
-    sem1: 'In yellow, what tells you the answer at once: learn it by heart. In grey, what you find in many diseases: it never decides.',
-    anat3: 'In yellow, what is true of this one only: learn it by heart. Below, the one it is confused with.'
+    all: 'In yellow, what gives the answer at once: learn it by heart.',
+    sem1: 'In yellow, what gives the answer at once. In grey, what never decides.',
+    anat3: 'In yellow, what is true of this one only: learn it by heart.'
   };
   const SHORT = { anat3: 'Anatomy', vf: 'Vital', phy2: 'Physio', sem1: 'Semio', bioc: 'Biochem', hist: 'History' }; // same names as the menu
   const ASK = ['', 'In an older exam', 'Probably by the prof', 'Asked by the prof'], hot = x => x.a > 0;
@@ -145,13 +145,13 @@ window.EFM2SIGN = (() => {
     X.setNav('home'); X.crumbs(cr);
     if (cid) {
       const all = list(mid, sid), i = all.findIndex(x => x[1] === cid), a = all[i - 1], z = all[i + 1], to = x => `#/signs/${mid}/${x[0]}-${x[1]}`, name = x => `<b>${esc(x[1])} ${esc(X.sumTitle(mid, x[0], x[1]))}</b>`;
-      $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)} · Key signs</p><h1><span class="code">${esc(cid)}</span> ${esc(X.sumTitle(mid, sid, cid))}</h1><p><a href="${X.subLink(mid, sid)}/summary/${encodeURIComponent(cid)}">Open the course summary</a> ${X.finB(mid, cid)}</p></header>
+      $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}, Key signs</p><h1><span class="code">${esc(cid)}</span> ${esc(X.sumTitle(mid, sid, cid))}</h1><p><a href="${X.subLink(mid, sid)}/summary/${encodeURIComponent(cid)}">Open the course summary</a> ${X.finB(mid, cid)}</p></header>
         <div class="ks-box cf" id="ksbox" style="--cc:${col}"></div>
         <nav class="tpn cf-pn" aria-label="Other chapters">${a ? `<a class="tnext tprev" href="${to(a)}">← Previous: ${name(a)}</a>` : ''}${z ? `<a class="tnext" href="${to(z)}">Next: ${name(z)} →</a>` : ''}</nav>`;
       return chapter($('#ksbox'), mid, sid, cid, 'h2');
     }
     const subs = m.subs.filter(x => has(mid, x.id)), mods = Object.keys(IX).filter(k => X.DATA[k]);
-    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ' · ' + esc(sb.title) : ''}</p><h1>Key signs</h1><p>${INTRO[mid] || INTRO.all}</p>
+    $('#app').innerHTML = `<header class="phead" style="--mc:${col}"><p class="when">${esc(mm.title)}${sb ? ', ' + esc(sb.title) : ''}</p><h1>Key signs</h1><p>${INTRO[mid] || INTRO.all}</p>
         ${mods.length > 1 ? `<nav class="ks-mods" aria-label="Modules">${mods.map(k => `<a href="#/signs/${k}"${k === mid ? ' aria-current="true"' : ''}>${SHORT[k] || esc(X.modMeta(k).title)}</a>`).join('')}</nav>` : ''}</header>
       ${subs.length > 1 ? `<nav class="cf-subs" aria-label="Parts">${[['', 'All']].concat(subs.map(x => [x.id, x.title, x.color])).map(([k, t, c]) => `<a href="#/signs/${mid}${k ? '/' + k : ''}"${k === sid ? ' class="on" aria-current="true"' : ''} style="--cc:${X.tc(c || mm.color)}">${esc(t)}</a>`).join('')}</nav>` : ''}
       <div class="ks-box cf" id="ksbox" style="--cc:${col}"></div>`;

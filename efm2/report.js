@@ -32,13 +32,14 @@ window.EFM2FLAG = (() => {
     w.className = 'fl-d'; w.setAttribute('aria-labelledby', 'fl-t');
     w.innerHTML = `<form method="dialog" novalidate><h2 id="fl-t">What is wrong?</h2>${c.q ? `<p class="fl-q">${X.esc(cut(c.q, 140))}</p>` : ''}
       <div class="fl-r" role="radiogroup" aria-labelledby="fl-t">${WHY.map((t, i) => `<label><input type="radio" name="fl-w" value="${i}"${old && old.r === i ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div>
-      <label class="fl-l" for="fl-x">Tell more, if you can</label><textarea class="txt" id="fl-x" rows="3" maxlength="${LONG}" placeholder="The right answer, or the slide that says it">${X.esc(old ? old.x : '')}</textarea>
+      <label class="fl-l" for="fl-x">Tell more, if you can</label><textarea class="txt" id="fl-x" rows="3" maxlength="${LONG}" aria-describedby="fl-e" placeholder="The right answer, or the slide that says it">${X.esc(old ? old.x : '')}</textarea>
       <p class="fl-e" id="fl-e" role="alert"></p>
       <div class="fl-b"><button class="btn go" type="submit">${old ? 'Send again' : 'Send'}</button><button class="btn" type="button" data-x>Cancel</button>${old ? '<button class="fl-u" type="button" data-u>Take it back</button>' : ''}</div>
       <p class="small">The owner of the site gets it with your name.</p></form>`;
     // the page behind has its own keys (A to D, Enter, arrows): they stay out of the form
     w.addEventListener('keydown', e => e.stopPropagation());
     w.onclick = e => { if (e.target === w) w.close(); };
+    w.addEventListener('input', () => { $('#fl-e', w).textContent = ''; $('#fl-x', w).removeAttribute('aria-invalid'); });
     const gone = () => w.close(); addEventListener('hashchange', gone);
     w.onclose = () => { removeEventListener('hashchange', gone); w.remove(); if (D === w) D = null; };
     $('[data-x]', w).onclick = () => w.close();
@@ -46,8 +47,8 @@ window.EFM2FLAG = (() => {
     $('form', w).onsubmit = e => {
       e.preventDefault();
       const r = $('input:checked', w), x = $('#fl-x', w).value.replace(/\s+/g, ' ').trim().slice(0, LONG), er = $('#fl-e', w);
-      if (!r) { er.textContent = 'Pick one line first.'; $('input', w).focus(); return; }
-      if (+r.value === WHY.length - 1 && !x) { er.textContent = 'Say what it is in a few words.'; $('#fl-x', w).focus(); return; }
+      if (!r) { er.textContent = 'Nothing is picked. Choose one of the lines above, so that we know what is wrong.'; $('input', w).focus(); return; }
+      if (+r.value === WHY.length - 1 && !x) { er.textContent = 'You picked “Something else”: write in the box what is wrong.'; $('#fl-x', w).setAttribute('aria-invalid', 'true'); $('#fl-x', w).focus(); return; }
       w.close(); send(id, { r: +r.value, x });
     };
     document.body.appendChild(w); w.showModal();

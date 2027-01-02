@@ -31,18 +31,17 @@ window.EFM2HOME = (() => {
   // the icon of a module as a vessel: its colour rises with the progress
   const vessel = (k, p) => `<span class="ves" style="--p:${pc(p)}%"><span class="ves-e">${ic(k)}</span><span class="ves-f">${ic(k)}</span></span>`;
 
-  const greet = () => { const h = +X.casa({ hour: '2-digit', hour12: false }, Date.now()); return h < 5 ? 'Hello' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; };
   const when = dl => dl > 1 ? dl + ' days' : dl === 1 ? 'tomorrow' : dl === 0 ? 'today' : 'done';
   const gap = mm => X.daysLeft(mm.date);
 
   function view() {
-    const u = X.user(), first = u && u.name ? u.name.split(' ')[0] : '', live = X.MODS.filter(mm => X.DATA[mm.id]), nx = live.find(mm => Date.now() < Date.parse(mm.date));
+    const live = X.MODS.filter(mm => X.DATA[mm.id]), nx = live.find(mm => Date.now() < Date.parse(mm.date));
     if (!U.mod || !X.DATA[U.mod]) U.mod = (nx || live[0]).id;
     U.A = {}; live.forEach(mm => { U.A[mm.id] = advance(mm.id); });
     const g = nx ? gap(nx) : -1;
     $('#app').innerHTML = `<div class="hm">
-      <header class="hm-h plate" style="--mc:${(nx || live[0]).color}"><div><h1>${greet()}${first ? ', ' + X.esc(first) : ''}</h1>
-        <p>${nx ? (g > 1 ? `${g} days before ${X.esc(nx.title)}` : `${X.esc(nx.title)} is ${g === 1 ? 'tomorrow' : 'today'}, at 11:00`) : 'Every exam is over'}</p></div>
+      <header class="hm-h plate" style="--mc:${(nx || live[0]).color}"><div><h1>${nx ? `${X.esc(nx.title)} is ${g > 1 ? `in ${g} days` : g === 1 ? 'tomorrow' : 'today'}` : 'Every exam is over'}</h1>
+        <p>${nx ? `${X.fmtDate(nx.date)} at 11:00, 50 questions` : 'Well done. Everything stays here to be read again.'}</p></div>
         <div class="hm-q" role="search"><label for="hmq">${ic('search')}<span class="vh">Find a chapter or a page</span></label><input id="hmq" type="search" placeholder="Find a chapter" autocomplete="off" spellcheck="false" aria-controls="hmr"><div class="hm-r" id="hmr" hidden></div></div>
         ${nx ? `<a class="hm-x" href="#/s3/${nx.id}"><b>${pc(U.A[nx.id].p)}%</b> of ${X.esc(nx.title)} done</a>${window.EFM2TRACE.html(nx.id, U.A[nx.id].p)}` : ''}</header>
       <div class="hm-now">${X.mock()}${X.resume()}${X.calNext()}${X.weak()}</div>

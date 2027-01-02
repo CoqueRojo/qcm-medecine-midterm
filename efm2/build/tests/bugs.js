@@ -30,10 +30,10 @@ const sess = p => p.evaluate(() => JSON.parse(localStorage.getItem('efm2-sess'))
 T.late = async b => {
   const p = await site(b, { at: '#/s3/anat3', route: q => q.route('**/sum/anat3-neuro-N1.js*', async r => { await new Promise(k => setTimeout(k, 1500)); r.continue().catch(() => { }); }) });
   await go(p, '#/s3/anat3/neuro/summary/N1', 300); await go(p, '#/stats', 2200);
-  check('late chapter: the page opened meanwhile stays', /vitals/i.test(await h1(p)), await h1(p));
+  check('late chapter: the page opened meanwhile stays', /My progress/i.test(await h1(p)), await h1(p));
   const q = await site(b, { at: '#/s3/anat3', route: q => q.route('**/sum/anat3-neuro-N1.js*', async r => { await new Promise(k => setTimeout(k, 1200)); r.abort(); }) });
   await go(q, '#/s3/anat3/neuro/summary/N1', 300); await go(q, '#/stats', 1800);
-  check('late failure: the page opened meanwhile stays', /vitals/i.test(await h1(q)), await h1(q));
+  check('late failure: the page opened meanwhile stays', /My progress/i.test(await h1(q)), await h1(q));
   await q.unroute('**/sum/anat3-neuro-N1.js*'); await q.route('**/sum/anat3-neuro-N1.js*', r => r.abort());
   await go(q, '#/s3/anat3/neuro/summary/N1', 900);
   await q.unroute('**/sum/anat3-neuro-N1.js*'); await q.click('#app .btn.go', { timeout: 1500 }).catch(() => { }); await wait(q, 900);
@@ -163,8 +163,8 @@ T.seen = async b => {
   for (const th of ['light', 'dark']) {
     await p.evaluate(x => { document.documentElement.dataset.theme = x; }, th); await go(p, '#/s3/sem1/res/summary/R1a', 1200);
     await p.evaluate(() => scrollTo(0, 1500)); await wait(p, 300);
-    const r = await p.evaluate(() => { const o = q => getComputedStyle(document.querySelector(q)).backgroundColor, a = /\/ ?0?\.\d|rgba\(.*0?\.\d+\)/; return { see: ['.top', '.snav', '#tabbar'].filter(q => a.test(o(q)) || o(q) === 'rgba(0, 0, 0, 0)'), cut: document.querySelector('.snav').getBoundingClientRect().top - document.querySelector('#top').getBoundingClientRect().bottom }; });
-    check(th + ': no text shows through the bars', !r.see.length, r.see.join(' ')); check(th + ': the parts of a summary are not cut by the top bar', r.cut >= -1, r.cut);
+    const r = await p.evaluate(() => { const o = q => getComputedStyle(document.querySelector(q)).backgroundColor, a = /\/ ?0?\.\d|rgba\(.*0?\.\d+\)/; return { still: getComputedStyle(document.querySelector('.snav')).position === 'static', see: ['.top', '.snav', '#tabbar'].filter(q => a.test(o(q)) || o(q) === 'rgba(0, 0, 0, 0)'), cut: document.querySelector('.snav').getBoundingClientRect().top - document.querySelector('#top').getBoundingClientRect().bottom }; });
+    check(th + ': no text shows through the bars', !r.see.length, r.see.join(' ')); check(th + ': the parts of a summary are not cut by the top bar', (r.cut >= -1 || r.still), r.cut);
   }
 };
 // a title covered by its button on an iPad, the text of the summaries in small grey letters

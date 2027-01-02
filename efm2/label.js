@@ -67,8 +67,8 @@ window.EFM2LAB = (() => {
     const want = x => SHOW === 'all' || (SHOW === 'new' ? !st(x.k) : st(x.k) && st(x.k).ok < st(x.k).n);
     const next = F.find(x => !st(x.k)) || F.find(x => st(x.k).ok < st(x.k).n) || F[0];
     const t = one ? X.sumTitle(mid, sid, chCode(f)) : sid ? (m.subs.find(x => x.id === sid) || {}).title : '';
-    let h = `<header class="phead" style="--mc:${X.tc(((m.subs.find(x => x.id === sid)) || mm).color || mm.color)}"><p class="when">${esc(mm.title)}${t ? ' · ' + esc(one ? chCode(f) + ' ' + t : t) : ''}</p><h1>Label the diagrams</h1>
-      <p>The figures of the lectures with their labels covered. Name every label, then uncover the real ones. ${s.n} figure${s.n > 1 ? 's' : ''}, ${s.labels} labels${s.done ? ` · ${s.done} done, ${s.full} without a mistake` : ''}.</p>
+    let h = `<header class="phead" style="--mc:${X.tc(((m.subs.find(x => x.id === sid)) || mm).color || mm.color)}"><p class="when">${esc(mm.title)}${t ? ', ' + esc(one ? chCode(f) + ' ' + t : t) : ''}</p><h1>Label the diagrams</h1>
+      <p>${s.n} figure${s.n > 1 ? 's' : ''} of the lectures, ${s.labels} labels to name${s.done ? `. ${s.done} done, ${s.full} without a mistake` : ''}.</p>
       <p class="lbx-go"><a class="btn go big" href="#/lab/${mid}/${next.k}">${s.done ? 'Continue' : 'Start'}</a>${f ? `<a class="btn" href="#/lab/${mid}">All of ${esc(mm.short)}</a>` : ''}</p></header>`;
     if (!one) h += `<nav class="lbx-subs" aria-label="Parts">${m.subs.filter(x => has(mid, x.id)).map(x => `<a href="#/lab/${mid}${sid === x.id ? '' : '/' + x.id}" class="${sid === x.id ? 'on' : ''}"${sid === x.id ? ' aria-current="true"' : ''} style="--cc:${X.tc(x.color)}">${esc(x.title)}<small>${sum(mid, x.id).done}/${sum(mid, x.id).n}</small></a>`).join('')}</nav>`;
     h += `<div class="seg lbx-seg" role="group" aria-label="Show">${[['all', 'All'], ['new', 'Not done'], ['redo', 'With mistakes']].map(([k, l]) => `<button type="button" data-show="${k}" aria-pressed="${SHOW === k}" class="${SHOW === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
