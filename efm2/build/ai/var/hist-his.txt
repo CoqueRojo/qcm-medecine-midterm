@@ -1250,3 +1250,212 @@ E: Surgeons had to rebuild the faces of wounded soldiers.
 S: 66
 H: When did many young people have a destroyed face?
 V: hm09
+
+// Variants of the 15 History questions of the mock exam of 2 January 2027 (20/20 on Evalbox). "Who ... was (were) involved" has two right
+// options, like question 11 of the mock: the only kind of question of this professor with two.
+# CH H1
+Q: "Gray's Anatomy" is a famous work of the 19th century. It consists of:
+- A large museum of wax models | La Specola, in Florence.
+- A law on the use of bodies | The British Anatomy Act, 1832.
++ A textbook with fine drawings | 1858, drawn by Henry Vandyke Carter.
+- A statue of the perfect body | Greek sculpture shows the surface.
+E: A textbook, first published in 1858, whose drawings helped to standardise anatomy.
+S: 12
+H: Same family as the "Fabrica", three centuries later.
+V: mh01
+
+Q: The museum of "La Specola" in Florence is a landmark of the history of Anatomy. It shows:
+- Embalmed bodies of pharaohs | Ancient Egypt, for religion.
++ Anatomical models made of wax | Sensualism: knowledge comes from the senses.
+- Portraits of famous surgeons | Not in the booklet.
+- The first images of X-rays | Röntgen, 1895.
+E: The collections of wax models come from sensualism: to know is to see and to touch.
+S: 10
+H: A material that copies the colour of the organs and does not decay.
+V: mh01
+
+Q: "Our teachers dissected, we dissect, and our students should dissect too!" Which of the following does this sentence best express?
+- The superiority of cadavers over digital tools | Not shown: the question stays open.
+- The place of anatomy in innovative research | The booklet doubts it.
++ The weight of tradition in medical education | One does as one's teachers did.
+- The priority of structure over function today | It is the contrary today.
+E: Dissection may stay because it teaches best, or partly because of tradition.
+S: 13, 14
+H: Look at the only argument of the sentence: who did it before us?
+V: mh02
+
+# CH H2
+Q: The concept which explains "Life" by a special force, beyond physics and chemistry, is called:
+- Mechanism | Physics and chemistry are enough.
+- Positivism | Comte: only facts that can be observed.
++ Vitalism | A life principle, near the idea of the soul.
+- Empiricism | A way to know, by observation.
+E: Vitalism = a vital force. Mechanism = no need for it.
+S: 15
+H: The name of the force is in the name of the concept.
+V: mh03
+
+Q: Which question does the experimental method in physiology try to answer first?
++ How does it work? | The mechanism, step by step.
+- Why does it exist? | Teleology: the purpose.
+- Who created it? | Theological stage of Comte.
+- What is it worth? | Not a question of physiology.
+E: Teleology asks why. Observation and experiment ask how.
+S: 16, 21
+H: The contrary of the question of teleology.
+V: mh07
+
+Q: In Galen's physiology, the "Natural spirit" was linked to nutrition and growth. Its organ was:
+- The heart | Vital spirit.
+- The brain | Animal spirit.
+- The lungs | They mix the blood with air.
++ The liver | It also makes the blood from food.
+E: Liver = natural, heart = vital, brain = animal.
+S: 17
+H: The organ where, for Galen, food becomes blood.
+V: mh05
+
+Q: The "Declaration of Helsinki", first adopted in 1964, is a set of ethical principles to be respected in:
+- The care of animals in zoos | Not its subject.
++ Research on human participants | It completes the Nuremberg Code.
+- The teaching of dissection | Anatomy acts.
+- The sale of medicines | Drug agencies, FDA.
+E: Nuremberg (1947) then Helsinki (1964): both protect the people who take part in research.
+S: 23
+H: It continues the code written after the trial of the Nazi physicians.
+V: mh09
+
+# CH H3
+Q: What does "physiological" mean in the cause-based theory of disease?
+- Exogenous | This is ontological.
++ Endogenous | From within: fluids, organs, cells.
+- Contagious | An outside cause.
+- Hereditary | Only one example of an inside cause.
+E: Physiological = from within. Ontological = from outside.
+S: 27
+H: The contrary of ontological.
+V: mh08
+
+Q: The Hippocratic theory of the four humours explains disease by an inner imbalance. In the cause-based theory of disease, it is:
+- Ontological | From outside.
+- Supernatural | Hippocrates looks for natural causes.
+- Infectious | 19th century.
++ Physiological | From within the body.
+E: Humours are inside the body: this is the physiological approach.
+S: 27, 28
+H: Is the cause inside or outside the body?
+V: mh13
+
+Q: Which of these is NOT part of the universal functions of "Pathology"?
+- Predicting the outcome | Prognosis.
+- Explaining the suffering | The first one.
++ Judging the patient | "Diagnosis should not become blame."
+- Testing an explanation | Autopsy, then forensic medicine.
+E: Explain, identify, predict, justify the treatment, prove or refute.
+S: 26, 36
+H: One of them is precisely what the lessons of the chapter forbid.
+V: mh10
+
+Q: Who of these scientists was (were) involved in the discovery of the structure of DNA?
++ James Watson | 1953.
+- Rudolf Virchow | Cellular pathology, 19th century.
++ Francis Crick | 1953, with Watson.
+- Giovanni Morgagni | Autopsies, 1761.
+E: Watson and Crick, 1953, with the experimental evidence of other researchers.
+S: 34
+H: The 20th century, and they worked as a pair.
+V: mh11
+
+Q: Who of these physicians was (were) involved in the clinical description and classification of diseases?
+- Luigi Galvani | Electricity and frog muscles.
++ Thomas Sydenham | Gout and dropsy, clinical nosology.
+- Wilhelm Röntgen | X-rays, and he was a physicist.
++ Rhazes (al-Razi) | Fever with a rash or without a rash.
+E: Rhazes (9th to 10th century) then Sydenham (17th century) sort the diseases by their signs.
+S: 29, 30
+H: Look for those who compared patients at the bedside, without any instrument.
+V: mh11
+
+# CH H4
+Q: "First, do no harm" is an old principle of medicine suggesting that:
+- Every disease heals without treatment | Exaggeration of the healing power of nature.
+- Poisons must never be used as drugs | Pharmakon = remedy and poison.
++ The physician must avoid needless injury | Weigh the benefit and the risk.
+- Drugs are better than an operation | Not its meaning.
+E: A principle of the Hippocratic tradition, with the healing power of nature.
+S: 40
+H: Think of the balance between the benefit and the risk.
+V: mh06
+
+Q: Who of these scientists was (were) involved in the extraction of "Insulin"?
+- Alexander Fleming | Penicillin, 1928.
++ Frederick Banting | 1921.
+- Paul Ehrlich | The magic bullet.
++ Charles Best | With Banting, in the laboratory of Macleod.
+E: Banting and Best, 1921, laboratory of Macleod. Collip purified it.
+S: 42
+H: 1921, a laboratory, a young team. Put aside the man of the mould.
+V: mh12
+
+Q: "Thalidomide" was prescribed to pregnant women in the late 1950s, and caused a tragedy. It was given to relieve:
+- Scurvy | Lemon, James Lind.
+- Syphilis | Mercury, then penicillin.
++ Nausea | And as a sedative.
+- Diabetes | Insulin.
+E: A sedative given against morning sickness. About 10,000 newborns had malformed limbs (phocomelia).
+S: 44
+H: What bothers many women in the first weeks of pregnancy?
+V: mh12
+
+# CH H5
+Q: Tuberculosis is a disease that was treated, before the first effective drugs, using:
+- Chlorinated lime | Semmelweis, hands.
++ Rest, food and fresh air | In the sanatoriums.
+- Bells and isolation for life | Leprosy.
+- Cowpox material | Jenner, smallpox.
+E: The sanatorium: rest, nutrition, fresh air and isolation.
+S: 48
+H: Remember what a sanatorium offered.
+V: mh14
+
+Q: Mercury was given for centuries to patients with a sexually transmitted disease. It was replaced by:
+- Theriac | An old mixture against poisons.
+- Antimony | Another toxic metal.
+- Rifampicin | Tuberculosis, 1963.
++ Penicillin | It changed the treatment of syphilis.
+E: Syphilis: mercury, toxic and hardly effective, then penicillin.
+S: 48
+H: The disease comes from a bacterium.
+V: mh14
+
+Q: The toxic oils sold in Morocco in 1959 contained an industrial chemical (TOCP). The organ system damaged by this chemical is:
++ The nervous system | So the limbs are paralysed.
+- The digestive system | Cholera gives diarrhoea.
+- The respiratory system | Influenza, tuberculosis.
+- The immune system | AIDS.
+E: TOCP damages the nervous system: severe paralysis, mostly of the limbs.
+S: 53
+H: The victims could no longer walk.
+V: mh15
+
+# CH H6
+Q: The very first famous medical X-ray was produced by Wilhelm Röntgen in 1895. It showed the bones of:
+- His own chest | Laennec listened to the chest.
++ His wife's hand | With her wedding ring.
+- A soldier's leg | Not in the booklet.
+- A prehistoric skull | Taforalt, Morocco.
+E: The hand of Anna Bertha, with her ring.
+S: 58
+H: A piece of jewellery can be seen on it.
+V: mh12
+
+# CH H7
+Q: Who of these physicians was (were) involved in the fight against infection in "Surgery" and maternity wards?
++ Ignaz Semmelweis | Chlorinated lime for the hands, 1847.
+- Christiaan Barnard | First heart transplant, 1967.
++ Joseph Lister | Carbolic acid, 1867.
+- Ambroise Paré | Gunshot wounds, 16th century.
+E: Semmelweis washes the hands, Lister treats the wounds with carbolic acid.
+S: 65
+H: One thought of the hands, the other of the wound.
+V: mh11

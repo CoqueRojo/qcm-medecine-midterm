@@ -48,7 +48,7 @@ const per = (T, ids) => { const c = {}; for (const id of ids) { const q = T.q(id
     let cnt = await p.evaluate(ids => { const c = {}; for (const id of ids) { const q = EFM2._t.q(id); c[q.ch] = (c[q.ch] || 0) + 1; } return c; }, S.ids);
     const vals = Object.values(cnt);
     ok(S.ids.length === 20 && Math.max(...vals) - Math.min(...vals) <= 1, tag + ' prof exam of 20: ' + Object.keys(cnt).length + ' chapters, ' + JSON.stringify(cnt));
-    ok(/Prof question/i.test(await p.textContent('.who')), tag + ' a prof question says so at its top');
+    ok(/Prof question|Mock exam/i.test(await p.textContent('.who')), tag + ' a prof question says so at its top');
     // mix on: prof + AI, each labelled
     await p.goto(URL + '#/m/sem1'); await p.waitForTimeout(700);
     await p.evaluate(() => { document.getElementById('fbox').open = true; });
@@ -68,7 +68,7 @@ const per = (T, ids) => { const c = {}; for (const id of ids) { const q = T.q(id
     await p.screenshot({ path: `${OUT}/${tag}-ai-question.png` });
     const kp = cats.indexOf('prof');
     await p.click('[data-grid]'); await p.click(`.grid button[data-go="${kp}"]`); await p.waitForTimeout(300);
-    ok(/Prof question/i.test(await p.textContent('.who')), tag + ' a prof question in the mixed exam says so');
+    ok(/Prof question|Mock exam/i.test(await p.textContent('.who')), tag + ' a prof question in the mixed exam says so');
     await p.screenshot({ path: `${OUT}/${tag}-prof-question.png` });
     // submit: the result list marks each question Prof or AI
     p.click('[data-submit]'); await p.waitForTimeout(100); await p.click('[data-submit]'); await p.waitForTimeout(600);

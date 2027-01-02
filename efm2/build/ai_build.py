@@ -14,6 +14,7 @@ Source: build/ai/<module>-<sub>.txt, one file per sub-module, written by hand:
     E: key idea, with "slide N"   one line shown above the option reasons
     P: a key point                optional, repeatable: bullet points under the reasons
     S: 14, 17                     slides of the chapter's lecture shown as pictures
+    F: img/faces/b1.webp          optional: picture shown with the question, before the answer
     D: <deck folder>              optional: take the S: slides from another deck
     C: mus M7                     optional: the question now belongs to this part and chapter (a lecture that came later); its id never moves
 
@@ -137,6 +138,8 @@ def parse(path, mod, sub, chapters, dk, pre='ai'):
             cur.setdefault('pts', []).append(line[2:].strip())
         elif line.startswith('C:'):
             cur['_to'] = line[2:].split(); assert cur['_to'][1] in chapters, (path.name, line)
+        elif line.startswith('F:'):
+            cur['fig'] = line[2:].strip(); assert (ROOT / cur['fig']).exists(), (path.name, line)
         elif line.startswith('S:'):
             cur['_s'] = [int(x) for x in re.findall(r'\d+', line[2:])]
         elif line.startswith('D:'):

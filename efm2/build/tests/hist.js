@@ -1,4 +1,4 @@
-// History and Art of Medicine (Pr M. Fourtassi, lot 4, Dec 2026): two booklets instead of lecture slides. 15 real questions of the midterm 2025-26 on the History part (25 Dec 2026), none on Art.
+// History and Art of Medicine (Pr M. Fourtassi, lot 4, Dec 2026): two booklets instead of lecture slides. 15 real questions of the midterm 2025-26 on the History part (25 Dec 2026), and the mock exam of Evalbox (2 Jan 2027): 15 on History, 10 on Art.
 // Checks the module page, the two parts, the summary lists with their booklet pages, the booklet viewer (pages, no Drive
 // link, opened at the chapter's first page), the AI questions (4 options, 1 to 3 right, loaded with the module only) and
 // the "Open page N of the booklet" button after answering. PC, iPhone 13 and iPad.
@@ -25,19 +25,15 @@ ok(['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'A0', 'A1', 'A2', 'A3', 'A4'
     p.on('pageerror', e => errs.push(e.message)); p.on('request', r => { const m = /data\/(ai-hist)\.js/.exec(r.url()); if (m) got.push(m[1]); });
     await p.goto(URL + '#/'); await p.waitForTimeout(1000);
     ok(!got.length && await p.isVisible('[data-hm="hist"]'), `${tag} home lists the module, ai-hist not loaded yet`);
-    // module page: two parts, the 15 real questions on History, AI questions only on Art
+    // module page: two parts, 30 real questions on History, 10 on Art
     await p.goto(URL + '#/s3/hist'); await p.waitForTimeout(1200);
     const subs = await p.$$eval('.pt-a', l => l.map(e => e.innerText.replace(/\s+/g, ' ')));
-    ok(got.includes('ai-hist') && subs.length === 2 && /History of Medicine.*8 chapters.*\b15 exam questions/.test(subs[0]) && /Art & Medicine.*5 chapters.*\d+ AI questions/.test(subs[1]), `${tag} module page: 2 parts with chapters and AI questions (${subs.join(' / ')})`);
-    // every question of the module: 4 options, 1 to 3 right, a booklet page
-    const nAI = subs.reduce((t, x) => t + +(/(\d+) AI questions/.exec(x) || [0, 0])[1], 0);
-    const nArt = GQ.filter(q => q.sub === 'art').length;
-    ok(nAI === nArt, `${tag} the module page counts the ${nArt} AI questions of Art in the data file (${nAI})`);
+    ok(got.includes('ai-hist') && subs.length === 2 && /History of Medicine.*8 chapters.*\b30 exam questions/.test(subs[0]) && /Art & Medicine.*5 chapters.*\b10 exam questions/.test(subs[1]), `${tag} module page: 2 parts with chapters and real questions (${subs.join(' / ')})`);
     for (const sid of ['his', 'art']) {
-      // part page: Art has no "Prof exam questions" door and says why, History has it; no "Clinical cases: Coming"; every chapter has its AI questions
+      // part page: both have the "Prof exam questions" door; no "Clinical cases: Coming"; every chapter has its AI questions
       await p.goto(URL + `#/s3/hist/${sid}`); await p.waitForTimeout(700);
-      const sp = await p.evaluate(sid => ({ note: !!document.querySelector('.noexam'), exam: !!document.querySelector(`a[href$="/${sid}/exam"]`), cases: !!document.querySelector('a[href$="/cases"]'), from: /written from the booklet/.test((document.querySelector('.noexam') || {}).innerText || ''), rows: [...document.querySelectorAll('[data-cho]')].map((_, i) => { document.querySelectorAll('[data-cho]')[i].click(); return document.querySelector('#chd a[href*="/practice/"]').getAttribute('href'); }) }), sid);
-      ok((sid === 'art' ? sp.note && !sp.exam && sp.from : !sp.note && sp.exam) && !sp.cases && sp.rows.length === (sid === 'his' ? 8 : 5) && sp.rows.every(h => /\/practice\/[AH]\d$/.test(h)), `${tag} ${sid}: ${sid === 'art' ? 'no exam door, "from the booklet"' : 'the exam door'}, no cases door, ${sp.rows.length} chapters open their AI questions`);
+      const sp = await p.evaluate(sid => ({ note: !!document.querySelector('.noexam'), exam: !!document.querySelector(`a[href$="/${sid}/exam"]`), cases: !!document.querySelector('a[href$="/cases"]'), rows: [...document.querySelectorAll('[data-cho]')].map((_, i) => { document.querySelectorAll('[data-cho]')[i].click(); return document.querySelector('#chd a[href*="/practice/"]').getAttribute('href'); }) }), sid);
+      ok(!sp.note && sp.exam && !sp.cases && sp.rows.length === (sid === 'his' ? 8 : 5) && sp.rows.every(h => /\/practice\/[AH]\d$/.test(h)), `${tag} ${sid}: the exam door, no cases door, ${sp.rows.length} chapters open their AI questions`);
       if (sid === 'art') await p.screenshot({ path: `${OUT}/hist-${tag}-art.png` });
       // summary list: the booklet file and the pages of each chapter
       await p.goto(URL + `#/s3/hist/${sid}/summary`); await p.waitForTimeout(600);
@@ -45,11 +41,11 @@ ok(['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'A0', 'A1', 'A2', 'A3', 'A4'
       const want = Object.values(PAGES[sid]).map(x => 'pages ' + x);
       ok(/booklet 2026-27\.pdf/.test(lt) && want.every(w => lt.includes(w)) && await p.$$eval('.sumlist small.pdf', l => l.length) === (sid === 'his' ? 8 : 5), `${tag} ${sid} summary list: booklet file and pages (${want.join(', ')})`);
     }
-    // a summary: Booklet part (no Exam radar), viewer in pages, no Drive link, opened at the first page of the chapter
+    // a summary: Booklet part (Exam radar only on a chapter with a real question: A1, not H7), viewer in pages, no Drive link, opened at the first page of the chapter
     for (const [sid, ch, first, n] of [['art', 'A1', 6, 34], ['his', 'H7', 61, 67]]) {
       await p.goto(URL + `#/s3/hist/${sid}/summary/${ch}`); await p.waitForTimeout(1200);
       const sm = await p.evaluate(() => ({ parts: [...document.querySelectorAll('.parts a, .pnav a, nav a[href^="#"]')].map(a => a.textContent.trim()).filter(Boolean), radar: !!document.getElementById('x'), src: (document.querySelector('.shead .src') || {}).textContent || '', sv: (document.querySelector('#sview .sv-n') || {}).textContent || '', drive: document.querySelectorAll('#sview a[href*="drive.google"], #sview a[href*="usercontent"]').length, img: (document.querySelector('#sview img') || {}).alt || '' }));
-      ok(!sm.radar && sm.sv.replace(/\s+/g, ' ').trim() === `Page ${first} / ${n}` && !sm.drive && /^Page \d+ of /.test(sm.img), `${tag} ${ch}: booklet viewer "${sm.sv.replace(/\s+/g, ' ').trim()}", no Drive link, no Exam radar`);
+      ok(sm.radar === (ch === 'A1') && sm.sv.replace(/\s+/g, ' ').trim() === `Page ${first} / ${n}` && !sm.drive && /^Page \d+ of /.test(sm.img), `${tag} ${ch}: booklet viewer "${sm.sv.replace(/\s+/g, ' ').trim()}", no Drive link, Exam radar only where a real question exists`);
       ok(/booklet 2026-27\.pdf/.test(sm.src) && /pages \d+–\d+/.test(sm.src), `${tag} ${ch}: source line "${sm.src.trim()}"`);
       if (ch === 'A1') { const v = await p.$('#v'); if (v) { await v.scrollIntoViewIfNeeded(); await p.waitForTimeout(500); await p.screenshot({ path: `${OUT}/hist-${tag}-booklet.png` }); } }
     }

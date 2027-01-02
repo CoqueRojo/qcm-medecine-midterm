@@ -1,9 +1,13 @@
 @part his
 @types who idea why how def
-who: hm07 hm02 hm12 hm15
-idea: hm02 hm08 hm12 hm15 hm01
-why: hm13 hm05 hm03 hm09
-how: hm10 hm14 hm04
-def: hm06 hm11
+who: hm07 hm02 hm12 hm15 mh11
+idea: hm02 hm08 hm12 hm15 hm01 mh03 mh05 mh07 mh10
+why: hm13 hm05 hm03 hm09 mh02 mh04 mh09
+how: hm10 hm14 hm04 mh01 mh12 mh14 mh15
+def: hm06 hm11 mh06 mh08 mh13
 @part art
-@none No real Art and Medicine paper was found. The professor is the same as in History, so expect one right option, but this is a guess.
+@types story model face say
+story: mh17 mh20
+model: mh16 mh18 mh19 mh23
+face: mh24 mh25
+say: mh21 mh22

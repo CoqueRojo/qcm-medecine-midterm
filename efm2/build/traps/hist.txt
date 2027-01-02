@@ -1,16 +1,24 @@
 @part his
 @who Pr M. Fourtassi
-@papers Midterm 2025-26
-@note One paper only: 15 questions of the midterm 2025-26, written down by students, without a key and without the name of the teacher. They follow Pr Fourtassi's booklet. Always ONE right option. Nothing was found on epidemics (H5), medical technology (H6), surgery (H7) and on Art and Medicine.
-= Physiology: one person, one idea | H2 | hm02 hm08 hm12 hm15 hm05 | Harvey, Descartes, Claude Bernard.
-= Anatomy through the ages | H1 | hm07 hm10 hm13 hm14 | Greece, Renaissance, bedside, body donation.
-= Drugs: how they were found | H4 | hm04 hm09 hm11 | Trial and error, alchemy, magic bullet.
-= Pathology: words and causes | H3 | hm01 hm03 hm06 | Suffering, humours, then molecules.
+@papers Midterm 2025-26|Evalbox Dec 2026
+@note Two papers: the midterm 2025-26 (15 questions written down by students, without a key) and the mock exam of 2 January 2027 (15 questions, its correction gave 20/20 on Evalbox). ONE right option, except one question of the mock with two (germ theory: Pasteur AND Koch). Nothing was asked on medical technology (H6) and surgery (H7).
+= Physiology: one person, one idea | H2 | hm02 hm08 hm12 hm15 | Harvey, Descartes, Claude Bernard.
+= Anatomy through the ages | H1 | hm07 hm10 hm13 hm14 mh01 mh02 | Greece, Renaissance, bedside, body donation, dissection today (tradition).
+= Nuremberg Code | H2 | hm05 mh09 | 1947, after the trial of Nazi physicians: voluntary consent in CLINICAL RESEARCH.
+= Galen: three spirits, and the Church | H2 | mh04 mh05 | Natural = liver, vital = heart, animal = brain. The Church liked the idea of a soul.
+= Mechanism, vitalism, teleology | H2 | mh03 mh07 hm02 | Mechanism = physics and chemistry. Teleology asks WHY.
+= Drugs: how they were found | H4 | hm04 hm09 hm11 mh12 | Trial and error, alchemy, lemons of James Lind, magic bullet.
+= Ontological = exogenous | H3 | mh08 mh13 | Asked TWICE in the same mock. From outside. Physiological = from within.
+= Germ theory | H3 | mh11 hm11 | Pasteur AND Koch (and Lister): two right answers in the mock.
+= Epidemics and poisonings | H5 | mh14 mh15 | Syphilis = mercury. Moroccan oils 1959 = paralysis of the limbs.
+= Pathology: words and causes | H3 | hm01 hm03 hm06 mh10 | Suffering, humours, then molecules. Five functions.
 # The idea of another great man
 > The four options are all real names or real ideas of the booklet. Only one belongs to the person asked.
 x hm15 "Mind and body dualism" | Descartes. Claude Bernard = milieu intérieur, homeostasis.
 x hm07 "Descartes and Mayow" | Physiology, 17th century. Anatomy and art = Leonardo and Vesalius.
 x hm12 "Blood is produced in the liver" | It is GALEN's idea, the one Harvey destroys.
+x mh11 "Thomas Sydenham" | 17th century, classification of diseases. Germs = Pasteur, Lister, Koch.
+x mh04 "endorsed by Muslim scholars" | Ibn al-Nafis CONTRADICTED Galen: no pores in the septum.
 ! One card per person: name, century, one idea in three words.
 ~ H1 H2 H3 H4 H5 H6 H7 : descartes|harvey|galen|bernard|vesal|pasteur|virchow|laennec|hippocr
 a finhistH2-01 aihistH1-09 aihistH1-12 aihistH2-17
@@ -26,6 +34,8 @@ a aihistH4-02 finhistH2-03 finhistH4-01 finhistH6-03 aihistH3-17
 # Two Greek roots
 > Pathology, physiology, anatomy: the options give the meaning of the neighbour.
 x hm06 "Study of nature" | Physis = nature = PHYSIOLOGY. Pathos = suffering.
+x mh07 "How?" | The question of the experiment. TELEOLOGY asks why, for what purpose.
+x mh05 "Vegetal spirit" | The natural spirit has "vegetative" functions, but its name is NATURAL.
 x hm08 "How can we heal?" | That is pharmacology. Physiology asks "What is life?".
 ! Anatome = to cut, physis = nature, pathos = suffering, pharmakon = remedy and poison.
 ~ H0 H1 H2 H3 H4 : greek|study of|word|means|pathos|physis
@@ -39,8 +49,53 @@ x hm10 "Human autopsies" | Human dissection was forbidden.
 a aihistH1-04 aihistH1-03
 # NOT in the question
 > One question asks what was NOT true. The three others are facts of the booklet.
+x mh10 "Justifying the treatment" | It IS one of the five functions of pathology.
 x hm14 "Legal use of unclaimed bodies" | It is TRUE (British Anatomy Act, 1832), so it is not the answer.
 x hm14 "corpse preservation" | True too.
 ! Circle NOT. Tick T or F for each option before you choose.
 ~ H1 H4 H5 H7 : \bnot\b|public|legal|bod(y|ies)|donat
 a aihistH1-17 aihistH7-03
+# An example in place of the definition
+> One option is true for some cases only. The right one covers all of them.
+x mh08 "Contagious" | A germ is only one outside cause. Ontological = EXOGENOUS.
+x mh13 "Infectious" | Same trap, other word: a spirit or a poison also comes from outside.
+x mh09 "Medical practice" | The code was written for EXPERIMENTS on people: clinical research.
+! Ask: is it always true? If not, it is an example, not the definition.
+~ H2 H3 H4 : ontolog|mean|approach|code|principle
+a aihistH3-08
+
+@part art
+@who Pr M. Fourtassi
+@papers Evalbox Dec 2026
+@note One paper only: the 10 questions of Medical Art of the mock exam of 2 January 2027, the first real ones found on this part. Its correction gave 20/20 on Evalbox. Always ONE right option. Eight questions out of ten are on emotional intelligence, two show a face to recognise. Three are not in the booklet: positive self-talk, the four self-awareness profiles, the Karpman triangle.
+= Faces to recognise, with a photo | A1 | mh24 mh25 | Disgust = nose and upper lip. Fear = wide eyes and tension.
+= Social styles | A4 | mh16 mh17 | Analytical = facts, driving = speed, amiable = harmony, expressive = ideas. Know yours to ADAPT.
+= The right sentence to say | A4 | mh21 mh22 | Name the emotion, understand first. No advice, no judgement.
+= Not in the booklet | A4 | mh19 mh20 mh23 | Positive self-talk. Pleasers, seekers, introspectors, aware. Karpman: victim, persecutor, rescuer.
+= The three dimensions of empathy | A4 | mh18 | Cognitive = understand, emotional = feel, behavioural = show.
+# The answer that wants to convince
+> Three options give advice, orders or arguments. The right one first receives what the other person feels.
+x mh22 "Present stronger arguments" | The first aim is to understand, not to win.
+x mh21 "Let me tell you how I handled" | The attention comes back to you.
+x mh21 "focus on solutions instead of feelings" | It closes the emotion.
+! Choose the sentence that names the emotion or asks to understand.
+~ A3 A4 : validat|listen|disagree|response|patient says|empath
+a aihistA4-18 aihistA4-29 aihistA4-30
+# The neighbour in the same model
+> The four options belong to the same list: styles, dimensions of empathy, profiles, emotions.
+x mh17 "Driving" | He wants RESULTS and speed. Accuracy before speed = analytical.
+x mh18 "Understanding another person's beliefs" | Cognitive.
+x mh18 "Taking concrete action" | Behavioural.
+x mh20 "Introspectors" | They know themselves but not how others see them. Pleasers are the contrary.
+x mh24 "Anger" | Clenched jaw and fixed eyes. Wrinkled nose = disgust.
+! Learn each list with one word per item.
+~ A1 A4 : style|dimension|empath|express|profile|suggest
+a aihistA4-05 aihistA4-09 aihistA4-24 aihistA1-17 aihistA1-19
+# The strong verb
+> Eliminates, determines, changes: too strong to be true in a course on human beings.
+x mh16 "eliminates interpersonal conflict" | No style removes conflicts.
+x mh16 "change their personality" | The aim is to adapt, not to change.
+x mh16 "determines academic success" | Nobody says so.
+! Prefer the modest verb: helps, adapts, may.
+~ A0 A1 A2 A3 A4 : always|never|replace|eliminat|determin|guarantee|prove
+a aihistA4-10 aihistA1-21 aihistA4-28

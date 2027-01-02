@@ -42,6 +42,12 @@ window.EFM2MOCK = (() => {
       q: Array.from({ length: 25 }, (_, i) => ({ 4: 'bk08', 20: 'bk47' })[i + 1] || 'mb' + two(i + 1)),
       key: 'B BC AC CD BD CD A BD AD AD BC A A CD AC C AD CD CD AB B AB BC AC BD'.split(' '),
       note: 'The questions follow the order of the lectures: before the analysis, hormones, liver, kidney, heart, calcium, water. In question 5, two answers are right: read its correction.'
+    }],
+    hist: [{
+      id: 'hist-1', day: '2027-01-02', got: [25, 25], doubt: [],
+      q: Array.from({ length: 25 }, (_, i) => 'mh' + two(i + 1)),
+      key: 'D B A A D D D A B C BD A A B D D D C A C A B D B B'.split(' '),
+      note: 'Questions 1 to 15 are on the History of Medicine, 16 to 25 on Medical Art. Questions 24 and 25 show a photo. Questions 19, 20 and 23 are not in the booklet: read their correction.'
     }]
   };
   const of = mid => PAPERS[mid] || [], paperOf = {}, open = q => !!(paperOf[q] && paperOf[q].doubt.includes(q));

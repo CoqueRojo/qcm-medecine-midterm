@@ -14,7 +14,9 @@
    bioc   C6, C9, C12, C14                      not on the final (SAM, 25 Dec 2026): lipids, electrophoresis, iron, acid-base
    sem1   OLD, RX, CX · phy2 X0 · vf X · fa X1  papers of former profs, not in the course of this year
    r: out of 100 questions of the prof's real papers, how many have 1, 2 and 3 right options
-      (hist: the Midterm 2025-26, History only, always 1; nothing found for Art, same professor, so the same rule)
+      (hist: the Midterm 2025-26, History only, always 1, and the mock of 2 Jan 2027, 20/20 on Evalbox, counted twice: 15 questions of History, one of them
+       with 2 right options, and the first 10 of Art, always 1. Both papers ask the chapters H1 to H5 and, in Art, emotional intelligence (8 of 10) and
+       the faces (2 of 10): these chapters have more, the others stay with less)
       (bioc: the two latest papers of the prof only, Final 2025-26 and Midterm 2026-27: 18 with one, 52 with two, none with three.
        The older ones had some with three: they stay in the chapters and in the passes, not in the finals.
        The mock of 1 Jan 2027, 20/20 on Evalbox, counts twice and says the same: 6 with one, 19 with two, none with three)
@@ -56,8 +58,8 @@
     bioc: [
       { id: 'bc', t: 'Clinical Biochemistry', by: 'Pr N. Kamal', subs: ['bc'], n: 50, r: [25, 75, 0], cas: 2, ch: { C1: 5, C2: 5, C3: 5, C4: 5, C5a: 3, C5b: 2, C7: 5, C8: 5, C10: 5, C11: 5, C13: 5 } }],
     hist: [
-      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [100, 0, 0], cas: 0, ch: { H0: 2.6, H1: 4.2, H2: 4.2, H3: 4.2, H4: 4.2, H5: 4.2, H6: 4.2, H7: 4.2 } },
-      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 2.9, A1: 3.7, A2: 3.4, A3: 3.5, A4: 4.5 } }],
+      { id: 'his', t: 'History of Medicine', by: 'Pr M. Fourtassi', subs: ['his'], n: 32, r: [96, 4, 0], cas: 0, ch: { H0: 1.6, H1: 5, H2: 6.2, H3: 5.4, H4: 4.8, H5: 4, H6: 2.5, H7: 2.5 } },
+      { id: 'art', t: 'Art & Medicine', by: 'Pr M. Fourtassi', subs: ['art'], n: 18, r: [100, 0, 0], cas: 0, ch: { A0: 1.8, A1: 4, A2: 2.4, A3: 2.6, A4: 7.2 } }],
   };
   const OFF = { anat3: ['F1', 'F2a', 'F2b', 'F3a', 'F3b', 'O1', 'O2', 'O3'], bioc: ['C6', 'C9', 'C12', 'C14'] };   // told on the page
   const FOCUS = { sem1: { sub: 'end', ch: ['E2', 'E3', 'E4a', 'E4b', 'E6a', 'E6b'], what: 'thyroid, parathyroid, adrenal and diabetes', by: 'the class delegate' } };
