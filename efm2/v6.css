@@ -185,13 +185,13 @@ section.cf-t.cf-t thead th{box-shadow:inset 0 2px 0 var(--k);font-weight:650}
 
 /* the same corners, the same marks, everywhere */
 .du .btn,.du-res .btn,.vp .btn,.vp-dl .btn,.vp-g button,.dpc-c,.vpart,.ctab,.flag,.vp-ref,.evtop a,.du-row .seg,.sw-pr button{border-radius:var(--r2)}
-.vp-g i,.vp-bs,.vp-w em,.pp,.mkc,.dpc-b,.ev20,.who.s,.vpart em{border-radius:var(--r1)}
+.vp-g i,.vp-bs,.vp-w em,.pp,.dpc-b,.ev20,.who.s,.vpart em{border-radius:var(--r1)}
 .du .btn,.vp .btn,.vp-dl .btn{font-weight:600}
 .dpc-c.on{background:var(--btn);border-color:var(--btn);color:var(--on-btn)}
 [data-theme=dark] .dpc-c.on{color:var(--on-btn)}
 .who.s,.who b,.dp-k,.evtop h2,.ev-t .k,.dg-g,.cal-dh span,.tdcase .tdm i,.tdkey b,.evred-k,ol.dates .r em,.cal-d .fx{text-transform:none;letter-spacing:0}
 .evtop h2{font-weight:600;color:var(--ink)}
-article.mk,.radm,.bed,.cal-day{border-top:1px solid var(--line);border-radius:var(--r3);background-image:linear-gradient(var(--mc,var(--ec,var(--line))),var(--mc,var(--ec,var(--line))));background-size:34px 3px;background-position:21px 0;background-repeat:no-repeat}
+.radm,.bed,.cal-day{border-top:1px solid var(--line);border-radius:var(--r3);background-image:linear-gradient(var(--mc,var(--ec,var(--line))),var(--mc,var(--ec,var(--line))));background-size:34px 3px;background-position:21px 0;background-repeat:no-repeat}
 .cal-day{background-image:linear-gradient(var(--ec,var(--line)),var(--ec,var(--line)))}
 .cw-m,.cal-st,.vnote,.shlk,.evc .case,.sum .xb,.expl,.who{border-left-width:2px}
 .shlk{border:1px solid var(--line);border-radius:var(--r3)}

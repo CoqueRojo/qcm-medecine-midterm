@@ -52,7 +52,6 @@ window.EFM2HOME = (() => {
       ${progress(live)}</div>`;
     stage();
     bind(live);
-    X.markFresh();
   }
   function tab(mm) {
     const on = U.mod === mm.id, a = U.A[mm.id], g = gap(mm);
@@ -64,14 +63,14 @@ window.EFM2HOME = (() => {
   /* ---------- the module picked ---------- */
   function stage(dir) {
     const el = $('#hmstage'); if (!el) return;
-    const mid = U.mod, mm = X.modMeta(mid), M = X.DATA[mid], a = U.A[mid], g = gap(mm), mk = X.markOf(mid);
+    const mid = U.mod, mm = X.modMeta(mid), M = X.DATA[mid], a = U.A[mid], g = gap(mm);
     const subs = M.subs.filter(s => a.subs[s.id]);
     if (U.sub[mid] === undefined) { const f = subs.find(s => a.subs[s.id].p < .99) || subs[0]; U.sub[mid] = f ? f.id : ''; }
     el.style.setProperty('--mc', mm.color); el.setAttribute('aria-labelledby', 'hmt-' + mid);
     el.innerHTML = `<div class="st-in${dir ? ' go-' + dir : ''}">
       <div class="st-l">${vessel(mid, a.p)}<div class="st-t"><h2><a href="#/s3/${mid}">${X.esc(mm.title)}</a></h2>
           <p>${X.fmtDate(mm.date)}, ${when(g)}</p>
-          <p class="st-p"><b>${pc(a.p)}%</b> done${mk ? `<a href="#/mark/${mid}">Predicted mark <b>${mk} / 20</b></a>` : ''}</p></div>
+          <p class="st-p"><b>${pc(a.p)}%</b> done${X.need(mid)}</p></div>
         <nav class="st-a" aria-label="${X.esc(mm.title)}: train">${X.tools(mid).map(([h, k, t]) => `<a href="${h}">${ic(k)}<span>${X.esc(t)}</span></a>`).join('')}</nav></div>
       <div class="st-s">${subs.map(s => part(mid, s, a.subs[s.id], subs.length === 1)).join('')}</div></div>`;
     // the row of tools scrolls sideways on phones: a slide there does not change the module
@@ -184,7 +183,5 @@ window.EFM2HOME = (() => {
     };
     box.addEventListener('focusout', () => setTimeout(() => { if (!box.contains(document.activeElement)) r.hidden = true; }, 120));
   }
-  // the marks were worked out again after the page was drawn
-  function marks() { if ($('#hmstage')) { const a = document.activeElement; if (!a || !a.closest('#hmstage')) stage(); } }
-  return { init(x) { X = x; }, view, marks, advance, pc, ic, vessel, doorsOf, doorsHtml };
+  return { init(x) { X = x; }, view, advance, pc, ic, vessel, doorsOf, doorsHtml };
 })();

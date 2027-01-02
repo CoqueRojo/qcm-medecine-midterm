@@ -99,7 +99,7 @@ T.keys = async b => {
 // "1 day", never "1 days"
 T.day = async b => {
   const p = await site(b, { date: '2027-01-03T09:00:00Z' }); const out = [];
-  for (const h of ['#/', '#/s3', '#/s3/anat3', '#/m/anat3', '#/radar/anat3', '#/stats', '#/dates', '#/cal', '#/final', '#/final/anat3', '#/mark', '#/eve', '#/weak', '#/cards']) {
+  for (const h of ['#/', '#/s3', '#/s3/anat3', '#/m/anat3', '#/radar/anat3', '#/stats', '#/dates', '#/cal', '#/final', '#/final/anat3', '#/need', '#/eve', '#/weak', '#/cards']) {
     await p.evaluate(x => { location.hash = x; }, h); await p.clock.runFor(900); await wait(p, 350);
     const t = await p.evaluate(() => document.querySelector('#app').innerText.replace(/\s+/g, ' ')); const m = /.{0,25}\b1 (days|questions|cards|minutes|modules|parts|answers)\b.{0,15}/i.exec(t); if (m) out.push(h + ': ' + m[0]);
   }
@@ -108,7 +108,7 @@ T.day = async b => {
 // the revision time and "Who is online" know every page
 T.where = async b => {
   const p = await site(b, { date: '2026-12-28T09:00:00Z' });
-  const PG = [['#/final/bioc', 'bioc'], ['#/lab/anat3', 'anat3'], ['#/mix/sem1', 'sem1'], ['#/eve/phy2', 'phy2'], ['#/mark/vf', 'vf'], ['#/patient', 'sem1'], ['#/quick/hist', 'hist'], ['#/videos/anat3', 'anat3']];
+  const PG = [['#/final/bioc', 'bioc'], ['#/lab/anat3', 'anat3'], ['#/mix/sem1', 'sem1'], ['#/eve/phy2', 'phy2'], ['#/need/vf', 'vf'], ['#/patient', 'sem1'], ['#/quick/hist', 'hist'], ['#/videos/anat3', 'anat3']];
   const tot = () => p.evaluate(() => { const k = Object.keys(localStorage).find(x => /"tm":/.test(localStorage.getItem(x) || '')), o = {}; if (k) for (const D of Object.values(JSON.parse(localStorage.getItem(k)).tm)) for (const X of Object.values(D)) for (const [m, v] of Object.entries(X)) o[m] = (o[m] || 0) + v; return o; });
   const miss = []; for (const [h, m] of PG) { const a = await tot(); await p.evaluate(x => { location.hash = x; }, h); await p.clock.runFor(500); await wait(p, 250); await p.mouse.move(5, 5); await p.keyboard.press('Shift'); await p.clock.runFor(16000); await wait(p, 50); const z = await tot(); if (!((z[m] || 0) > (a[m] || 0))) miss.push(h); }
   check('revision time goes to the module of the page', !miss.length, miss.join(' '));

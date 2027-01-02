@@ -8,7 +8,7 @@ window.EFM2HEADS = (() => {
   let X = null;
   const HAVE = 'anat3 neuro ent mx vf fa phy2 mus ren bio neu sem1 res car end dig bioc hist his art signs mock weak photos mix duel guide radar eve fav cards cal tools traps videos'.split(' ');
   // the photo of a tool that is not about one module
-  const TOOL = { s3: 'guide', final: 'guide', mt: 'guide', dates: 'cal', quick: 'phy2', pass: 'mus', lab: 'hist', patient: 'sem1', sheet: 'bioc', mark: 'car', stats: 'mus', online: 'his', people: 'his', reports: 'his' };
+  const TOOL = { s3: 'guide', final: 'guide', mt: 'guide', dates: 'cal', quick: 'phy2', pass: 'mus', lab: 'hist', patient: 'sem1', sheet: 'bioc', need: 'car', stats: 'mus', online: 'his', people: 'his', reports: 'his' };
   const HEADS = '.phead, .plate, .shead, .rad-h';
   // the chapters that have their own picture
   const CH = new Set(Object.entries({
@@ -43,7 +43,8 @@ window.EFM2HEADS = (() => {
     ['.pt-a', e => part(path(e)[2])],
     ['.mod, .mo-i a', e => part(path(e)[1]) || part(path(e.querySelector('a'))[1])],
     ['.chg [data-cho]', e => chap(...here(), e.dataset.cho)],
-    ['.gd-m', e => part(path(e)[1]), '.gd-h'], ['article.mk', e => part(path(e.querySelector('h2 a'))[1]), 'header'],
+    ['.gd-m', e => part(path(e)[1]), '.gd-h'],
+    ['.nd-t[role=table] tbody th', e => part(path(e.querySelector('a'))[1])],
     ['.fxset.next', () => part(path({ getAttribute: () => location.hash })[1])],
     ['.evx:not(.ev,.prep,.res) .evh', () => { const q = X.now && X.now(); return q ? chap(q.mod, q.sub, q.ch) : ''; }],
     ['.qf-i a, .cf-i a', e => { const [, m, x = ''] = path(e), i = x.indexOf('-'); return i > 0 ? chap(m, x.slice(0, i), x.slice(i + 1)) : ''; }, '.code'],
@@ -62,7 +63,7 @@ window.EFM2HEADS = (() => {
     const [a, b, c] = location.hash.replace(/^#\/?/, '').split('/'), ok = k => HAVE.includes(k) && k;
     if (!a || !HAVE.includes(a) && !TOOL[a] && a !== 'm') return ok(X.next()) || 'guide';
     if (a === 's3' || a === 'm') return ok(c) || ok(b) || TOOL.s3;
-    if (a === 'final') return ok(b) || TOOL.final;
+    if (a === 'final' || a === 'need') return ok(b) || TOOL[a];
     return ok(a) || TOOL[a];
   }
   // how far the title is from the edges of the screen: its photo runs to them, without a pixel too much

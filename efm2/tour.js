@@ -60,7 +60,7 @@ window.EFM2TOUR = (() => {
     add(5, '#/radar', '.radm', 'Most asked in exams', 'The chapters in order, from the most asked to the least asked in the past papers. If you have little time, start at the top.');
     add(5, '#/eve', '.evv', 'Morning sheet', 'What you must know in each chapter, and the traps to avoid. Read it the day before or the morning of the exam. You can print it.');
     add(5, '#/sheet/bioc', '.kvs', 'Values to remember', 'The few numbers worth learning in Biochemistry and in Physiology.');
-    add(5, '#/mark', '.mks', 'My predicted marks', 'Your likely mark in each exam if it was today. It goes up as you revise.');
+    add(5, '#/need', '.nd-t', 'The mark I need', 'Type your midterm marks: you see how many right answers you need at each final. Open a module to see how its parts make up for each other.');
     add(5, '#/dates', '.dates', 'Exam dates', 'The six exams, with what each one covers and the days left.');
 
     // visiting the calendar makes one: without a calendar the tour shows its card on the home page
