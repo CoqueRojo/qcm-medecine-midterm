@@ -59,7 +59,7 @@ body{background:linear-gradient(180deg,#c9deee 0,#dfeaf4 610px,var(--bg) 1200px)
 :root:is(:root) :is(.mo-hc,.hm-next.cal-l,.wk-hm,.hm-path button,.pt-a,.mod,.mo-i a,.chg button).pho :is(b,span:not(.btn,.go,.ves *),small,i:not([style]),em:not(.btn)){color:#fff}
 
 /* ---------- light cards: a deeper edge ---------- */
-:is(.pt,.dr,.tl,.hm-stage,.hm-pr,.tl-hn ul,.chl,.qf-i,.cf-i,.tp-i,.gd-m,.gd-facts li,.fxset,.fxparts li,.mk,.mo-p,.launch,.chbox,.opts-box,.qf-go,.wk-go,.du-new,.station,.cal-top,.cal-where,.cal-day,.tri ol,.bed,.hmore,.dplan,.dgoal,.setts,.dpc,.ytc,.ks-c,.ev-ch,.mkhome,.lbx-grid a){border-color:transparent;box-shadow:var(--lift)}
+:is(.pt,.dr,.tl,.hm-stage,.hm-pr,.tl-hn ul,.chl,.qf-i,.cf-i,.tp-i,.gd-m,.gd-facts li,.fxset,.fxparts li,.mo-p,.launch,.chbox,.opts-box,.qf-go,.wk-go,.du-new,.station,.cal-top,.cal-where,.cal-day,.tri ol,.bed,.hmore,.dplan,.dgoal,.setts,.dpc,.ytc,.ks-c,.ev-ch,.ndhome,.nd-c,.lbx-grid a){border-color:transparent;box-shadow:var(--lift)}
 
 /* ---------- home ---------- */
 .hm .mo-h{border:0;border-radius:var(--r3);background:#0d3a62;box-shadow:var(--lift);padding:2px}
@@ -99,11 +99,9 @@ body{background:linear-gradient(180deg,#c9deee 0,#dfeaf4 610px,var(--bg) 1200px)
 .sumlist .code.pho.pho{width:58px;height:44px}.cf-i a:has(.pho){align-items:center}
 .chbox .code.pho.pho{width:44px;height:26px;margin:-3px 0}
 
-/* ---------- the head of a card runs to its edges: the guide, the predicted marks ---------- */
+/* ---------- the head of a card runs to its edges: the guide ---------- */
 .gd-h.pho{margin:-21px -21px 0;padding:21px 21px 13px;border-radius:var(--r3) var(--r3) 0 0;color:#fff}
-.mk header.pho{margin:-21px -21px 0;padding:21px 21px 13px;border-radius:var(--r3) var(--r3) 0 0}
-article.mk{border-top-color:#071a2e}.mk header.pho{border-radius:0}
-:root:is(:root) :is(.gd-h,.mk header).pho :is(b,small,span,h2,a){color:#fff}
+:root:is(:root) .gd-h.pho :is(b,small){color:#fff}
 .fxset.next.pho{border-color:transparent;color:#fff}
 :root:is(:root) .fxset.next.pho :is(b,span,em){color:#fff}
 .fxset.new{background:linear-gradient(120deg,#fff 30%,#d7e9f6)}[data-theme=dark] .fxset.new{background:linear-gradient(120deg,#0d1e2e 30%,#14385a)}
@@ -133,7 +131,7 @@ article.mk{border-top-color:#071a2e}.mk header.pho{border-radius:0}
 /* on paper: dark text, no pictures */
 @media print{.bn-i,.bn.bn::before,.bn.bn::after{display:none!important}.bn.bn,.bn.bn :is(h1,h1 a,p,.when,.code){background:none;color:#0a2036!important;text-shadow:none}.code.pho.pho{background:none;color:#0a2036}}
 .shead.bn .star{box-shadow:0 0 0 5px #071a2e}
-:is(.gd-h,.mk header,.mod).pho.pho{background:var(--veil-in),var(--pic) center/cover no-repeat #0a2a47}
+:is(.gd-h,.mod).pho.pho{background:var(--veil-in),var(--pic) center/cover no-repeat #0a2a47}
 .hm-path button.pho.pho:not([aria-selected=true]){background:linear-gradient(0deg,rgba(7,30,54,.92),rgba(10,50,88,.7)),var(--pic) center/cover no-repeat #0a2a47}
 .hm-path button.pho.pho[aria-selected=true]{background:linear-gradient(0deg,rgba(13,86,138,.95),rgba(15,95,150,.8)),var(--pic) center/cover no-repeat #0f5f96}
 :root:is(:root):is(:root) .code.pho.pho{background:linear-gradient(rgba(6,22,40,.7),rgba(6,22,40,.7)),var(--pic) center/cover no-repeat #0a2a47;color:#fff}

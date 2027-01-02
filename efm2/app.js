@@ -62,7 +62,7 @@ const EFM2 = (() => {
   const HEADS = window.EFM2HEADS;   // the title of each page with its photo (heads.js)
   const TOUR = window.EFM2TOUR;     // the tour of the site, opened once for each person (tour.js)
   const TOOLS = window.EFM2TOOLS;   // the tools: the row of the home page and #/tools (tools.js)
-  const PRE = window.EFM2_PREDICT || null;   // the predicted mark of each final (predict.js)
+  const NEED = window.EFM2NEED || { init() { }, view() { home(); }, link: () => '', line: () => '', card: () => '' };   // the right answers needed at each final, from the midterm mark (need.js)
   const LET = 'ABCDEFGH';
   const DATA = {}, QBY = {};
   const KEY = 'efm2-v1', SKEY = 'efm2-sess';
@@ -185,7 +185,7 @@ const EFM2 = (() => {
     try { let d = localStorage.getItem('efm2-dev'); if (!d) { d = Math.random().toString(36).slice(2, 10); localStorage.setItem('efm2-dev', d); } return d; } catch (e) { return 'x'; }
   }
   function pageMod() {
-    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet|quick|weak|videos|final|lab|mix|eve|mark|guide)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
+    const h = location.hash, m = /^#\/(?:s3|m|radar|sheet|quick|weak|videos|final|lab|mix|eve|need|guide)\/([^/]+)/.exec(h), mt = /^#\/mt\/([^/]+)/.exec(h);
     if (m && DATA[m[1]]) return m[1];
     if (mt && midterm(mt[1])) return midterm(mt[1]).mod;
     if (/^#\/(photos|patient)/.test(h)) return PICMOD;
@@ -292,7 +292,6 @@ const EFM2 = (() => {
     if ((a === 's3' || a === 'm') && b && DATA[b]) return [b];
     if (a === 'mt' && midterm(b)) return [midterm(b).mod];
     if (((a === 'final' || a === 'mock') && FIN.CFG[b]) || (a === 'pass' && DATA[b])) return [b];
-    if (a === 'mark') return Object.keys(EXTRA);
     if (a === 'duel') return DUEL.needs(b);
     if (a === 'q' && SESS && DATA[SESS.mod]) return [SESS.mod];
     if (a === 'fav' && Object.entries(S.q).some(([id, r]) => r && r.s && !QBY[id])) return Object.keys(EXTRA);   // a starred AI question
@@ -432,7 +431,7 @@ const EFM2 = (() => {
   }
   // every page of the site that is not a module: [address, icon, name]. For the menu and the search of the home page
   const PAGES = [['#/videos', 'play', 'Videos'], ['#/weak', 'weak', 'My weak points'], ['#/quick', 'quick', 'Quick fire'], ['#/final', 'final', 'Final exam training'], ['#/mock', 'mock', 'Mock exams'], ['#/guide', 'info', 'Exam guide'], ['#/signs', 'sign', 'Key signs'], ['#/traps', 'trap', "The professor's traps"], ['#/duel', 'duel', 'Duel with a friend'], ['#/mix', 'mix', "Don't mix up"], ['#/patient', 'patient', 'Virtual patient'], ['#/lab', 'lab', 'Label the diagrams'], ['#/photos', 'photos', 'Describe the picture'], ['#/cards', 'cards', 'Cards due today'],
-    ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/mark', 'mark', 'My predicted marks'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates'], ['#/tour', 'tour', 'Tour of the site']];
+    ['#/eve', 'eve', 'Morning sheet'], ['#/radar', 'hot', 'Most asked in exams'], ['#/need', 'mark', 'The mark I need'], ['#/fav', 'star', 'My favourites'], ['#/dates', 'dates', 'Exam dates'], ['#/tour', 'tour', 'Tour of the site']];
   // what trains one module, beside its chapters: [address, icon, name, a few words, class]. With sid: what trains one part of it
   function modTools(mid, sid) {
     const l = [], one = subsOf(mid).length < 2, f = one ? '' : sid || '', to = f ? '/' + f : '', many = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
@@ -529,9 +528,9 @@ const EFM2 = (() => {
     const m = DATA[mid], mm = modMeta(mid); if (!m) return semView();
     if (m.subs.length === 1) { location.replace(subLink(mid, m.subs[0].id)); return; }
     setNav('home'); crumbs([C_S3, [mm.title, '#/s3/' + mid]]);
-    const A = HOME.advance(mid), dl = daysLeft(mm.date), mk = (mkRead()[mid] || {}).v, tools = modTools(mid), fin = tools.find(x => x[1] === 'final');
+    const A = HOME.advance(mid), dl = daysLeft(mm.date), tools = modTools(mid), fin = tools.find(x => x[1] === 'final');
     let h = `<div class="mp" style="--mc:${tc(mm.color)}">${heroHtml({ color: mm.color, icon: mid, p: A.p, title: mm.title, sub: `${fmtDate(mm.date)}, 11:00${dl > 0 ? `, ${dl} day${dl > 1 ? 's' : ''} left` : dl === 0 ? ', today' : ''}`,
-      more: mk != null ? `<a href="#/mark/${mid}">Predicted mark <b>${mk} / 20</b></a>` : '',
+      more: NEED.link(mid),
       go: fin ? `<a class="mp-go" href="${fin[0]}">${EFM2IC('final')}<span><b>${fin[2]}</b><small>${fin[3]}</small></span></a>` : '' })}<div class="pts n${m.subs.length}">`;
     for (const s of m.subs) {
       const a = A.subs[s.id] || { p: 0 }, nch = m.chapters.filter(c => c.sub === s.id).length, base = subLink(mid, s.id), nq = QUICK.count(mid, s.id);
@@ -565,8 +564,7 @@ const EFM2 = (() => {
     if (cq.length || !book) D.push(['cases', 'cases', 'Clinical cases', ...(cq.length ? [`${ncase} patient${ncase > 1 ? 's' : ''}, ${done(cq)[0]}`, done(cq)[1]] : ['Coming', 0])]);
     if (tq.length) D.push(['td', 'td', 'TD cases', `${ntd} tutorials, ${done(tq)[0]}`, done(tq)[1]]);
     const f = finSub(mid, sid), foc = FOC(mid) && FOC(mid).sub === sid ? FOC(mid) : null;
-    const mk = one ? (mkRead()[mid] || {}).v : null;
-    $('#app').innerHTML = `<div class="mp" style="--mc:${tc(s.color)}">${heroHtml({ color: s.color, icon: 's-' + sid, p: a.p, title: s.title, sub: `${esc(s.prof)}, exam ${fmtDate(mm.date)}`, more: mk != null ? `<a href="#/mark/${mid}">Predicted mark <b>${mk} / 20</b></a>` : '', go })}
+    $('#app').innerHTML = `<div class="mp" style="--mc:${tc(s.color)}">${heroHtml({ color: s.color, icon: 's-' + sid, p: a.p, title: s.title, sub: `${esc(s.prof)}, exam ${fmtDate(mm.date)}`, more: NEED.link(mid), go })}
       <nav class="drs n${D.length}" aria-label="${esc(s.title)}">${D.map(([h, k, t, n, p]) => `<a class="dr" href="${base}/${h}">${EFM2IC(k)}<b>${t}</b><small>${n}</small><span class="pt-b"><i style="width:${HOME.pc(p || 0)}%"></i></span></a>`).join('')}</nav>
       ${book && !qs.length && !nOther ? `<p class="small noexam">No past exam question on this part has been found yet: every question is written from the booklet.</p>` : ''}
       ${f ? `<a class="mp-f" href="#/mt/${f.id}">${EFM2IC('star')}<span><b>On the final</b><small>${esc(f.what)}. The ${f.chs.length} chapters with a star below.</small></span><span class="go">Train on them</span></a>` : ''}
@@ -1329,7 +1327,7 @@ const EFM2 = (() => {
     let h = `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}, 11:00${dl > 0 ? `, ${dl} day${dl > 1 ? 's' : ''} left` : ''}</p><h1>Final exam training</h1>
       <p>${FIN.N} questions in ${FIN.MIN} minutes, like the real final${cf.length > 1 ? `, in ${cf.length} parts` : ''}.</p></header>`;
     if (SESS && !SESS.done && SESS.mode === 'exam' && SESS.fx && SESS.mod === mid) h += `<a class="resume" href="#/q"><span><b>Exam not finished</b><span>${esc(SESS.title.replace(/^Exam · /, ''))}, question ${SESS.i + 1} of ${SESS.ids.length}</span></span><span class="go">Continue</span></a>`;
-    h += mkLine(mid);
+    h += NEED.line(mid);
     if (cf.length > 1) h += `<ol class="fxparts" aria-label="The parts of the exam">${cf.map((x, i) => { const sb = m.subs.find(y => y.id === x.subs[0]); return `<li style="--pc:${tc((sb || {}).color || mm.color)};flex:${x.n}"><b>${x.n}</b><span>${esc(x.t)}</span></li>`; }).join('')}</ol>`;
     const F0 = FOC(mid), fp0 = F0 && cf.find(x => x.subs.includes(F0.sub));   // the chapters to work on first, and their questions in one paper
     const foc = fp0 && Object.assign({ t: fp0.t, n: fp0.n, k: Math.round(F0.ch.reduce((t, c) => t + fp0.ch[c], 0) * fp0.n / Object.values(fp0.ch).reduce((a, b) => a + b, 0)) }, F0);
@@ -1360,7 +1358,7 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-fx]').forEach(b => b.onclick = () => finGo(mid, b.dataset.fx));
     document.querySelectorAll('[name=fxev]').forEach(b => b.onchange = () => { p.ev = b.dataset.ev === '1'; save(); finView(mid); });
   }
-  // a training kept part by part for the predicted mark: [part, questions, points, questions never done before, their points]
+  // a training kept part by part for "The mark I need" (need.js): [part, questions, points, questions never done before, their points]
   function finParts() {
     let at = 0;
     return SESS.fx.pt.map(x => {
@@ -1377,99 +1375,16 @@ const EFM2 = (() => {
     const weak = Object.values(by).filter(c => c.p < c.n * .6).sort((a, b) => (b.n - b.p) - (a.n - a.p)).slice(0, 8);
     return `<section class="evcard fxres"><h3 class="evhd"><span class="evic">${EVI.shapes}</span>${rows.length > 1 ? 'Part by part' : 'Chapters to work on'}</h3>
       ${rows.length > 1 ? `<ul class="fxr">${rows.map(r => { const sb = m.subs.find(y => y.id === finPart(SESS.mod, r.x.p).subs[0]); return `<li style="--pc:${tc((sb || {}).color)}"><span>${esc(finPart(SESS.mod, r.x.p).t)}</span><i><u style="width:${pct(r.pts, r.n)}%"></u></i><b>${fp(r.pts)} / ${r.n}</b></li>`; }).join('')}</ul>` : ''}
-      ${weak.length ? `${rows.length > 1 ? '<h4>Chapters to work on</h4>' : ''}<ul class="fxw">${weak.map(c => { const k = chSums(SESS.mod, c.q.sub, c.q.ch)[0]; return `<li><a href="${k && chReady(SESS.mod, c.q.sub, c.q.ch) ? subLink(SESS.mod, c.q.sub) + '/summary/' + encodeURIComponent(k) : subLink(SESS.mod, c.q.sub)}"><span class="code">${esc(c.q.ch)}</span><span>${esc(chapter(m, c.q.ch).t)}</span><b>${fp(c.p)} / ${c.n}</b></a></li>`; }).join('')}</ul>` : '<p class="small">No weak chapter in this paper.</p>'}${mkLine(SESS.mod)}</section>`;
+      ${weak.length ? `${rows.length > 1 ? '<h4>Chapters to work on</h4>' : ''}<ul class="fxw">${weak.map(c => { const k = chSums(SESS.mod, c.q.sub, c.q.ch)[0]; return `<li><a href="${k && chReady(SESS.mod, c.q.sub, c.q.ch) ? subLink(SESS.mod, c.q.sub) + '/summary/' + encodeURIComponent(k) : subLink(SESS.mod, c.q.sub)}"><span class="code">${esc(c.q.ch)}</span><span>${esc(chapter(m, c.q.ch).t)}</span><b>${fp(c.p)} / ${c.n}</b></a></li>`; }).join('')}</ul>` : '<p class="small">No weak chapter in this paper.</p>'}${!String(fx.k).startsWith('p-') && seq.length === FIN.N ? NEED.line(SESS.mod, rows.map(r => [r.x.p, r.pts])) : ''}</section>`;
   }
 
-  /* ---------- the predicted mark of each final (SAM, 21 Dec 2026): predict.js does the sum, #/mark shows it ----------
-     The AI questions of a module must be loaded (their chapter is in their file): the page loads them; the home page shows
-     the last marks worked out on this device (efm2-mark) and works them out again in the background when answers are newer.
-     S.cc = { module: { v: mark of the continuous assessment out of 20, t } }: typed by the person, never written in the site. */
-  const MK = 'efm2-mark', mkUid = () => (USER && USER.uid) || 'guest';
-  const mkLive = () => MODS.filter(mm => DATA[mm.id] && FIN.CFG[mm.id] && Date.now() < Date.parse(mm.date));
-  function mkLearned(mid) {
+  // a chapter of the course read, or ticked as learned in the calendar
+  function learnedOf(mid) {
     const st = (S.cal && S.cal.st) || {}, it = new Set(((S.cal && S.cal.it) || []).filter(x => x.x === 1).map(x => x.k)), m = DATA[mid];
     return id => {
       const c = chapter(m, id), k = [id, chBase(id)].map(x => `L|${mid}|${x}`), sums = chSums(mid, c.sub, id);
       return k.some(x => st[x] === 1 || st[x] === 3 || it.has(x)) || (sums.length > 0 && sums.every(x => ((S.sum || {})[mid + '-' + c.sub + '-' + x] || {}).u));
     };
-  }
-  function mkRead() { try { const c = JSON.parse(localStorage.getItem(MK) || 'null'); return c && c.u === mkUid() && c.m ? c.m : {}; } catch (e) { return {}; } }
-  function markOf(mid) {
-    const m = DATA[mid], now = Date.now();
-    const x = PRE.predict(mid, m.q.concat(m.gq, m.cq, m.tq || []), { q: S.q, ex: S.ex, log: S.log, learned: mkLearned(mid), mem: r => strength(r, now), now });
-    if (extraOk(mid)) { const c = mkRead(); c[mid] = x.ok ? { v: x.mark, lo: x.lo, hi: x.hi, t: now } : { t: now }; try { localStorage.setItem(MK, JSON.stringify({ u: mkUid(), m: c })); } catch (e) { } }
-    return x;
-  }
-  // the meter: 0 to 20, the likely range as a band, the mark as a line, a small tick at 10
-  const mkMeter = (v, lo, hi) => `<span class="mkm" role="img" aria-label="Predicted ${v} out of 20, likely between ${lo} and ${hi}"><i class="mkb" style="left:${lo * 5}%;width:${Math.max(2, (hi - lo) * 5)}%"></i><i class="mkv" style="left:${v * 5}%"></i><i class="mk10"></i></span>`;
-  function mkLine(mid) {
-    if (!PRE || !FIN.CFG[mid] || !extraOk(mid)) return '';
-    const x = markOf(mid); if (!x.ok) return '';
-    return `<a class="mkln" href="#/mark/${mid}"><span>Predicted mark for the final, if it was today</span><b>${x.mark} / 20</b></a>`;
-  }
-  // the card of the Progress page: the last marks known, one line a module
-  function markCard() {
-    if (!PRE) return '';
-    const c = mkRead(), l = mkLive(); if (!l.length) return '';
-    const some = l.some(mm => c[mm.id] && c[mm.id].v != null);
-    return `<section class="mkhome" id="mkhome"><div class="mkh-t"><h2>My predicted marks</h2><a href="#/mark">${some ? 'Details' : 'Open'}</a></div>
-      ${some ? `<ul>${l.map(mm => { const x = c[mm.id] || {}; return `<li><a href="#/mark/${mm.id}"><span>${esc(mm.short)}</span>${x.v != null ? mkMeter(x.v, x.lo, x.hi) + `<b>${x.v}<small> / 20</small></b>` : '<em>not enough answers yet</em>'}</a></li>`; }).join('')}</ul><p class="small">If the exams were today. The band is the likely range.</p>`
-        : '<p class="small">Answer questions or take a final exam training, and your likely mark in each module shows here.</p>'}</section>`;
-  }
-  // answers newer than the marks shown (this device or another): worked out again once the page is drawn
-  function markFresh() {
-    const on = () => $('#mkhome') || $('#hmstage');
-    if (!PRE || !on()) return;
-    const c = mkRead(), n = Object.values(S.q).filter(r => r && r.a); if (!n.length && !S.ex.length) return;
-    const last = Math.max(+S.r0 || 0, ...S.ex.map(e => e.t || 0), n.reduce((t, r) => Math.max(t, r.t || 0), 0)), day = dayKey(Date.now());
-    const old = mkLive().filter(mm => { const x = c[mm.id]; return !x || x.t <= last || dayKey(x.t) !== day; });
-    if (!old.length) return;
-    setTimeout(async () => {
-      for (const mm of old) { if (!on()) return; try { await needMod(mm.id); } catch (e) { return; } }   // offline: the last marks stay
-      if (!on()) return;
-      old.forEach(mm => markOf(mm.id)); const el = $('#mkhome'); if (el) el.outerHTML = markCard(); else HOME.marks();
-    }, 1200);
-  }
-  const mkCC = mid => { const x = (S.cc || {})[mid]; return x && x.v != null && x.v >= 0 && x.v <= 20 ? +x.v : null; };
-  function mkFinal(mid, x) {
-    const cc = mkCC(mid); if (cc == null) return `<span class="small">Type it to see your module mark (assessment ${PRE.CC * 100}&nbsp;%, final ${100 - PRE.CC * 100}&nbsp;%).</span>`;
-    const nd = PRE.need(cc, 10), t = Math.round(PRE.total(cc, x.ok ? x.raw * 20 : 0) * 10) / 10;
-    return `${x.ok ? `<b>Module mark: about ${t} / 20</b>` : ''}<span class="small">You need ${nd} / 20 at the final to reach 10 in the module.</span>`;
-  }
-  function markView(focus) {
-    setNav('stats'); crumbs([['Predicted marks', '#/mark']]);
-    const l = MODS.filter(mm => DATA[mm.id] && FIN.CFG[mm.id]), CONF = ['Rough guess', 'Fair', 'Good'];
-    let h = `<header class="phead"><h1>My predicted marks</h1><p>What you would get at each final if it was today.</p></header><div class="mks">`;
-    const X = {};
-    for (const mm of l) {
-      const m = DATA[mm.id], dl = daysLeft(mm.date), x = X[mm.id] = markOf(mm.id), nx = x.chs ? x.chs.filter(c => c.gain >= .1).slice(0, 4) : [], left = x.chapters - x.started;
-      h += `<article class="mk" id="mk-${mm.id}" style="--mc:${tc(mm.color)}"><header><h2><a href="#/s3/${mm.id}">${esc(mm.title)}</a></h2><span>${fmtDate(mm.date)}${dl > 0 ? ` · ${dl} day${dl > 1 ? 's' : ''} left` : ''}</span></header>`;
-      if (!x.ok) h += `<p class="mk0"><b>Not enough answers yet</b><span>${x.answers} question${x.answers === 1 ? '' : 's'} done. The mark shows from 25, or after one final exam.</span></p>`;
-      else h += `<div class="mk-n"><p class="mk-v"><b>${x.mark}</b><small> / 20</small></p><p class="mk-r"><b>Likely between ${x.lo} and ${x.hi}</b><span><i class="mkc c${x.conf}">${CONF[x.conf]}</i> from ${x.papers ? `${x.papers} final training${x.papers > 1 ? 's' : ''} and ` : ''}${x.answers} questions${x.papers ? '' : ', no final training yet'}</span></p></div>
-        <div class="mk-m">${mkMeter(x.mark, x.lo, x.hi)}<span class="mk-s" aria-hidden="true"><i>0</i><i>10</i><i>20</i></span></div>
-        ${left > 0 && x.known < .95 && x.startedMark != null ? `<p class="mk-l">${left} of ${x.chapters} chapters not started: they count as almost lost. On the ones you have worked on, you are at about <b>${x.startedMark} / 20</b>.</p>` : ''}
-        ${x.parts.length > 1 ? `<ul class="fxr">${x.parts.map(p => { const sb = m.subs.find(y => y.id === p.sub) || {}; return `<li style="--pc:${tc(sb.color || mm.color)}"><span>${esc(p.t)}</span><i><u style="width:${Math.round(100 * p.p)}%"></u></i><b>${Math.round(p.p * 40) / 2} / 20</b></li>`; }).join('')}</ul>` : ''}
-        ${nx.length ? `<h3>Where you can win the most</h3><ul class="fxw">${nx.map(c => { const ch = chapter(m, c.ch), k = chSums(mm.id, ch.sub, c.ch)[0]; return `<li><a href="${k ? subLink(mm.id, ch.sub) + '/summary/' + encodeURIComponent(k) : subLink(mm.id, ch.sub)}"><span class="code">${esc(c.ch)}</span><span>${esc(ch.t)}<small>${c.started ? (c.n ? `${c.n} question${c.n > 1 ? 's' : ''} done, about ${Math.round(100 * c.p)} % of the points` : 'learned, no question done yet') : 'not started'}</small></span><b>+${(Math.round(c.gain * 10) / 10).toFixed(1)}</b></a></li>`; }).join('')}</ul>` : ''}`;
-      const cc = mkCC(mm.id);
-      h += `<div class="mk-cc"><label>My CC mark <input type="text" inputmode="decimal" maxlength="5" size="5" data-cc="${mm.id}" value="${cc == null ? '' : cc}" placeholder="–" autocomplete="off" aria-describedby="cc-${mm.id}"> / 20</label><p id="cc-${mm.id}" role="status" data-ccr="${mm.id}">${mkFinal(mm.id, x)}</p></div>
-        <a class="btn${x.papers ? '' : ' go'}" href="#/final/${mm.id}">Final exam training</a></article>`;
-    }
-    h += `</div><details class="fxhow"><summary>How the mark is worked out</summary>
-      <p><b>The final exam trainings lead.</b> A training of these last days weighs more than all your QCM together; it counts half as much after 5 days. A fixed exam taken again does not count, because you know its questions.</p>
-      <p><b>Then your QCM, chapter by chapter.</b> Your first answer to a question counts, not the ones after you saw the correction. Each chapter weighs what it weighs in the final. Questions you already did help only as much as each prof reuses old questions.</p>
-      <p><b>Chapters not started</b> count about 1 point in 5, what you get by guessing. The "+" next to a chapter is what it would add to your mark if you got 85 % of its points.</p>
-      <p><b>It is an estimate, not a promise.</b> The real mark should fall in the range about 8 times out of 10, if the exam is as hard as the questions here. It has not been compared with real marks yet.</p></details>`;
-    $('#app').innerHTML = h;
-    document.querySelectorAll('[data-cc]').forEach(b => {
-      b.oninput = () => {
-        const mid = b.dataset.cc, t = b.value.trim().replace(',', '.'), v = t === '' ? null : +t, bad = v != null && !(v >= 0 && v <= 20);
-        b.setAttribute('aria-invalid', bad ? 'true' : 'false');
-        if (bad) { document.querySelector(`[data-ccr="${mid}"]`).innerHTML = `<span class="f-er">${v > 20 ? `${esc(t)} is above 20. Write your mark out of 20, for example 13.5.` : v < 0 ? 'A mark cannot be below 0. Write a number from 0 to 20.' : `“${esc(t)}” is not a number. Write only the mark, for example 13.5.`}</span>`; return; }
-        (S.cc = S.cc || {})[mid] = { v, t: Date.now() }; save();
-        document.querySelector(`[data-ccr="${mid}"]`).innerHTML = mkFinal(mid, X[mid]);
-      };
-    });
-    if (focus) { const el = document.getElementById('mk-' + focus); if (el) el.scrollIntoView(); }
   }
 
   /* ---------- values to remember (Biochemistry, Physiology 2): the few that a paper asked without giving the normal range, or that
@@ -2230,7 +2145,7 @@ const EFM2 = (() => {
     r.p = p != null ? p : ok ? 1 : 0;   // points of the last answer: 1, 0.5 or 0
     r.a = (r.a || 0) + 1; r.c = (r.c || 0) + (ok ? 1 : 0); r.l = ok ? 1 : 0; r.t = Date.now();
     r.k = ok ? (r.k || 0) + 1 : 0;   // right answers in a row: memory fades slower
-    if (r.f == null) { r.f = ok ? 1 : 0; if (r.p === .5) r.fp = .5; }   // the first answer (fp: half a point), for the predicted mark
+    if (r.f == null) { r.f = ok ? 1 : 0; if (r.p === .5) r.fp = .5; }   // the first answer (fp: half a point)
     countAnswer();
     const log = S.log = S.log || []; log.push([r.t, id, ok ? 1 : 0]); if (log.length > 2000) log.splice(0, log.length - 2000);
   }
@@ -2566,7 +2481,7 @@ const EFM2 = (() => {
       ${last.length ? `<div class="st-strip">${rhythm(last.map(x => x[2]).concat(Array(Math.max(0, 48 - last.length)).fill(null)), { h: 84 })}</div>
       <p class="st-cap">Your last ${last.length} answers. Up is a right answer, down is a mistake.</p>` : ''}
     </section>`;
-    h += markCard();
+    h += NEED.card();
     // triage
     const tri = triage().slice(0, 5);
     if (tri.length) {
@@ -2609,7 +2524,6 @@ const EFM2 = (() => {
     document.querySelectorAll('[data-treat]').forEach(b => b.onclick = () => treat(tri[+b.dataset.treat]));
     document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => planGo(+b.dataset.plan));
     $('#goalsel').onchange = e => { S.gl = { n: +e.target.value, t: Date.now() }; save(); const y = window.scrollY; stats(); window.scrollTo(0, y); };
-    markFresh();
     document.querySelectorAll('[data-th]').forEach(b => b.onclick = () => setTheme(b.dataset.th));
     const ib = $('#instbtn'); if (ib) ib.onclick = () => { const e = _install; _install = null; e.prompt(); e.userChoice.finally(() => route()); };
     const b = $('#reset');
@@ -2863,7 +2777,7 @@ const EFM2 = (() => {
       }
       if (a === 'mt' && midterm(b)) return 'Final / midterm questions · ' + mt(midterm(b).mod);
       if (a === 's3') return 'Semester 3';
-      const pg = { mark: 'My predicted marks', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', guide: 'Exam guide', tools: 'Tools', tour: 'Tour of the site', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
+      const pg = { need: 'The mark I need', final: 'Final exam training', stats: 'My progress', radar: 'Most asked in exams', cards: 'Cards due today', fav: 'My favourites', sheet: 'Values to remember', dates: 'Exam dates', guide: 'Exam guide', tools: 'Tools', tour: 'Tour of the site', reports: 'Mistakes reported', cal: 'Revision calendar', duel: 'Duel with a friend', eve: 'Morning sheet', lab: 'Label the diagrams', photos: 'Describe the picture', quick: 'Quick fire', weak: 'My weak points', mix: "Don't mix up", patient: 'Virtual patient', videos: 'Videos' }[a];
       return pg ? pg + (DATA[b] ? ' · ' + mt(b) : '') : 'Home';
     } catch (_) { return a || 'Home'; }
   }
@@ -2942,7 +2856,7 @@ const EFM2 = (() => {
   const docked = () => wideMQ.matches && !document.body.classList.contains('side-off') && !document.body.classList.contains('with-course') && !document.body.classList.contains('evfocus');
   // the module of the page shown
   function curMod() {
-    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs), m = (/^#\/(?:s3|radar|m|final|lab|eve|sheet|mark|quick|weak|videos|mix)\/([^/]+)/.exec(hs) || [])[1];
+    const hs = location.hash, mt = /^#\/mt\/([^/]+)/.exec(hs), m = (/^#\/(?:s3|radar|m|final|lab|eve|sheet|need|quick|weak|videos|mix)\/([^/]+)/.exec(hs) || [])[1];
     return (m && DATA[m] ? m : '') || (/^#\/(photos|patient)/.test(hs) ? PICMOD : '') || (hs.startsWith('#/q') && SESS && DATA[SESS.mod] ? SESS.mod : '') || (mt && midterm(mt[1]) ? midterm(mt[1]).mod : '');
   }
   function railHtml() {
@@ -3053,7 +2967,7 @@ const EFM2 = (() => {
     const hs = location.hash || '#/', live = SESS && !SESS.done && SESS.ids && SESS.ids.length && DATA[SESS.mod];
     const mid = $('#tabmid');
     if (mid) { mid.setAttribute('href', live ? '#/q' : '#/s3'); mid.querySelector('span').textContent = live ? 'Continue' : 'Modules'; mid.classList.toggle('live', !!live); }
-    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/(stats|mark)/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|sheet)(\/|$)/.test(hs) ? 'study' : /^#\/tools(\/|$)/.test(hs) || PAGES.some(([h]) => hs === h || hs.startsWith(h + '/')) ? 'tools' : '';
+    const k = hs === '#/' || hs === '#' ? 'home' : hs.startsWith('#/cal') ? 'cal' : /^#\/stats/.test(hs) ? 'stats' : /^#\/(s3|m|mt|q|sheet)(\/|$)/.test(hs) ? 'study' : /^#\/tools(\/|$)/.test(hs) || PAGES.some(([h]) => hs === h || hs.startsWith(h + '/')) ? 'tools' : '';
     tb.querySelectorAll('[data-tab]').forEach(a => { const on = a.dataset.tab === k; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   function tabInit() {
@@ -3810,7 +3724,8 @@ service cloud.firestore {
       else if (a === 'mt' && midterm(b)) modView(midterm(b).mod, null, null, false, midterm(b));
       else if (a === 'final') b ? finView(b) : finIndex();
       else if (a === 'mock') MOCK.view(b, c);
-      else if (a === 'mark' && PRE) markView(b);
+      else if (a === 'need') NEED.view(b);
+      else if (a === 'mark') location.replace('#/need' + (b ? '/' + b : ''));   // the predicted marks, until 2 Jan 2027
       else if (a === 'duel') DUEL.view(b);
       else if (a === 'q') { mixAgain(); _qIn = true; qView(); }
       else if (a === 'stats') { crumbs([['Progress', '#/stats']]); stats(); }
@@ -3871,7 +3786,7 @@ service cloud.firestore {
     })();
   }
   // answers came from another device: the pages with counts show them; a chapter being read, cards or a patient stay as they are
-  function sync() { const h = location.hash; if (!h || /^#\/?$/.test(h) || (/^#\/(s3|m|mt|final|stats|mark|radar|cal|dates|fav|weak|quick|duel)\b/.test(h) && !/\/summary\/./.test(h))) refresh(); }
+  function sync() { const h = location.hash; if (!h || /^#\/?$/.test(h) || (/^#\/(s3|m|mt|final|stats|need|radar|cal|dates|fav|weak|quick|duel)\b/.test(h) && !/\/summary\/./.test(h))) refresh(); }
   function keys(e) {
     if (!location.hash.startsWith('#/q') || !SESS || e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
     if (e.altKey || e.ctrlKey || e.metaKey) return;   // Alt + arrow: the browser goes back
@@ -3921,6 +3836,7 @@ service cloud.firestore {
   function start() {
     load();
     LAB.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, finB, chReady, C_S3 });
+    NEED.init({ S: () => S, save, esc, tc, fp, MODS, DATA, daysLeft, fmtDate, crumbs, setNav, modMeta });
     MOCK.init({ S: () => S, MODS, DATA, daysLeft, ic: EFM2IC, esc, tc, fp, fmtDate, crumbs, setNav, modMeta, C_S3, q: id => QBY[id], startSession });
     GUIDE.init({ esc, tc, MODS, DATA, daysLeft, fmtDate, crumbs, setNav, modMeta, subLink, C_S3 });
     TRAP.init({ S: () => S, esc, tc, toast, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, C_S3, q: id => QBY[id], needMod, startSession });
@@ -3934,8 +3850,8 @@ service cloud.firestore {
       lead: () => S.cal && S.cal.cramA ? 'sem1' : '', quick: QUICK, perm: q => permOf(q), stem: stemHtml, tokens, cap, who: q => whoTag(q, true), ic: EFM2IC });
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
     HEADS.init({ next: () => (MODS.find(m => daysLeft(m.date) >= 0) || { id: '' }).id, now: () => SESS && QBY[SESS.ids[SESS.i]] });
-    HOME.init({ mock: MOCK.homeCard, offPart, S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
-      markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, news: TOOLS.news, passLink: PASS.link, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
+    HOME.init({ mock: MOCK.homeCard, offPart, S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: learnedOf, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
+      need: NEED.link, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, news: TOOLS.news, passLink: PASS.link, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
     TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, dayKey, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, mocks: MOCK.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
     DUEL.init({ S: () => S, user: () => USER, sess: () => SESS, devId, save, MODS, DATA, extraOk, needMod, today: finToday, points, perm: permOf, start: startSession, review: startReview, modMeta, tc, esc, fp, fmtDM, crumbs, setNav, toast, route, rulesBox, deskOk, ic: EFM2IC });
     DUEL.start();
@@ -3964,5 +3880,5 @@ service cloud.firestore {
     tabInit();
     boot();
   }
-  return { add, more, start, sum: sumAdd, _t: { points, permOf, all: () => Object.values(QBY), calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id, cs: (t.cs || []).map(c => c.id) })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, mark: id => markOf(id), needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
+  return { add, more, start, sum: sumAdd, _t: { points, permOf, all: () => Object.values(QBY), calBuild: (k, c) => calBuild(k, c), cal: () => S.cal, calTasks: () => calTasks().map(t => ({ k: t.k, min: t.min, m: t.mm.id, cs: (t.cs || []).map(c => c.id) })), q: id => QBY[id], balanced, need: needMod, needAll, startSession, tick, needs: () => chapterNeeds().map(t => ({ m: t.mm.id, c: t.c.id, need: t.need, fin: t.fin })) } };   // _t: for the tests in build/tests
 })();

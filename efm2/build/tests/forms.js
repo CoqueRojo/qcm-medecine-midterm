@@ -23,7 +23,7 @@ const STUB = eval(fs.readFileSync(__dirname + '/lines.js', 'utf8').match(/const 
     await p.click('.myc-f [type=submit]'); x = await see(p, '.myc-f [name=a]', '#myc-e2'); check(T('card: only the back is missing'), said(x, /back is empty/), x);
     await p.fill('.myc-f [name=a]', 'Part of the brainstem'); await p.click('.myc-f [type=submit]'); check(T('card: saved'), /What is the pons/.test(await p.textContent('.myc-l')));
     // the CC mark
-    await go(p, '#/mark/anat3'); const cc = '[data-cc=anat3]', er = '[data-ccr=anat3]'; await p.focus(cc);
+    await go(p, '#/need/anat3'); const cc = '#nd-anat3-0', er = '#nde-anat3'; await p.focus(cc);
     for (const [v, re] of [['25', /25 is above 20/], ['abc', /“abc” is not a number/], ['-2', /below 0/]]) { await p.fill(cc, v); x = await see(p, cc, er); check(T('CC mark ' + v), said(x, re), x); }
     await p.fill(cc, '13,5'); x = await see(p, cc, er); check(T('CC mark 13,5 is taken'), x.inv === 'false' && !/above|number/.test(x.t), x);
     // a task of my own in the calendar

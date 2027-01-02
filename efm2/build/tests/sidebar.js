@@ -26,7 +26,7 @@ const mainLeft = p => p.evaluate(() => document.querySelector('main').getBoundin
   check('PC: 6 modules, no panel at first', (await p.$$('#side .rail [data-fly]')).length === 8 && !(await flyOpen()));
   check('PC: no private page in the menu', !(await p.$('#side a[href*="online"], #side a[href*="people"], #side a[href*="desk"]')));
   await p.click('#side [data-fly="tools"]');
-  for (const h of ['#/dates', '#/radar', '#/final', '#/mark']) check('PC: Tools has ' + h, await p.isVisible(`#side a[href="${h}"]`));
+  for (const h of ['#/dates', '#/radar', '#/final', '#/need']) check('PC: Tools has ' + h, await p.isVisible(`#side a[href="${h}"]`));
   await p.click('#side a[href="#/dates"]'); await p.waitForTimeout(500);
   check('PC: Exam dates page, panel closed', /Exam dates/.test(await p.textContent('main h1')) && (await p.$$('ol.dates li')).length === 6 && !(await flyOpen()));
   check('PC: Tools is lit', await p.isVisible('#side [data-fly="tools"].on'));

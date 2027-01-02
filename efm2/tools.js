@@ -29,7 +29,7 @@ window.EFM2TOOLS = (() => {
     radar: () => svg([[88, 'y'], [66, 'p'], [47, 'p'], [30, 'p']].map(([w, c], i) => r(c, 16, 13 + i * 16, w, 10, 3)).join('')),
     eve: () => svg('<circle class="y" cx="60" cy="38" r="16"/><path class="yt" d="M60 9v6M36 38h-6m60 0h-6M41 19l4 4m34-4l-4 4"/>' + r('w', 24, 40, 72, 50, 6) + r('t', 34, 50, 40, 4, 2) + r('t', 34, 59, 52, 4, 2) + r('t', 34, 68, 32, 4, 2)),
     cards: () => svg(`<g transform="rotate(-9 60 42)">${r('p', 25, 20, 62, 44, 6)}</g><g transform="rotate(5 60 42)">${r('w', 30, 20, 62, 44, 6)}${r('t', 41, 34, 40, 4, 2)}${r('t', 46, 44, 30, 4, 2)}</g>`),
-    mark: () => svg('<path class="wt" d="M26 64a34 34 0 0 1 68 0"/><path class="pt" d="M26 64a34 34 0 0 1 48.5-30.8"/><text class="tx" x="60" y="64">14</text><text class="sm tx" x="60" y="77">out of 20</text>'),
+    need: () => svg('<path class="wt" d="M26 64a34 34 0 0 1 68 0"/><path class="pt" d="M26 64a34 34 0 0 1 48.5-30.8"/><text class="tx" x="60" y="64">22</text><text class="sm tx" x="60" y="77">out of 50</text>'),
     fav: () => svg('<path class="y" d="M60 10l9.7 19.7 21.7 3.2-15.7 15.3 3.7 21.6L60 59.6 40.6 69.8l3.7-21.6L28.6 32.9l21.7-3.2z"/>'),
     tour: () => svg('<path class="tt" d="M18 62C34 62 34 34 52 34s16 24 34 24"/><circle class="p" cx="18" cy="62" r="8"/><circle class="p" cx="52" cy="34" r="8"/><path class="y" d="M92 20a14 14 0 0 1 14 14c0 10-14 26-14 26S78 44 78 34a14 14 0 0 1 14-14z"/><circle class="w" cx="92" cy="34" r="5"/>'),
     dates: () => svg(r('w', 30, 12, 60, 62, 7) + '<path class="b" d="M37 12h46a7 7 0 0 1 7 7v9H30v-9a7 7 0 0 1 7-7z"/><text x="60" y="58">4</text><text class="sm" x="60" y="69">January</text>')
@@ -55,7 +55,7 @@ window.EFM2TOOLS = (() => {
     traps: ['exam', 'How each professor writes the questions.', '2026-12-25', () => ''],
     radar: ['exam', 'The chapters that come back most often.', '', () => ''],
     eve: ['exam', 'What to read just before the exam.', '2026-12-21', () => ''],
-    mark: ['exam', 'Your likely mark in each exam if it was today.', '2026-12-21', () => ''],
+    need: ['exam', 'The right answers you need, from your midterm mark.', '2027-01-02', () => 'The six exams'],
     fav: ['exam', 'The questions, chapters and cards you starred.', '', () => { const n = X.favs(); return n ? n + ' starred' : ''; }],
     dates: ['exam', 'The six exams and what each one covers.', '', () => ''],
     tour: ['see', 'Every page opened and explained.', '2026-12-29', () => 'About 5 minutes']
@@ -68,6 +68,7 @@ window.EFM2TOOLS = (() => {
   /* ---------- what is new on the site, the latest first: [day, address, what, short title] ----------
      A line with a short title (55 characters at most) also shows on the home page: only for what changes the way people work, not for a correction. */
   const NEWS = [
+    ['2027-01-02', '#/need', 'The mark I need: type your midterm marks and see, for each module, the mark to get at the final, the right answers it takes out of 50 and the questions you can miss. Pick the module mark you want, from 10 to 18. It follows the rules of the year: an average of 10 in the module, and never under 7 in a submodule, or it is the resit. On the page of a module, move the parts of the exam to see how a strong one makes up for a weak one. It replaces the predicted marks', 'The mark I need: how many right answers to pass'],
     ['2027-01-02', '#/s3', 'The same site, much better looking. Every button is where it was. Each title is now a photo from edge to edge, and every module, part, tool and chapter has its own picture: 185 for the chapters. Stronger contrast, real gradients, and still three colours', 'More beautiful: a picture on every chapter'],
     ['2027-01-02', '#/s3', 'A new look for the whole site. Each page opens on its title with a photo. Three colours only: night blue, blue, and gold for what matters. Buttons fit on one line, nothing slides sideways, and nothing moves by itself. With the Tab key, a gold ring shows where you are. When a box is filled in wrongly, the site says what is wrong and what to write', 'A new look: a photo on each page, three colours'],
     ['2027-01-02', '#/s3/anat3', 'Pictures of the questions: when the paper, the class quiz or the TD had a picture, it now shows with the question, before you answer. 24 questions get theirs back (larynx, pharynx, orbit, strabismus, neck, hands, graphs), and 2 questions on the graph of the action potential are new in Neurophysiology', 'Pictures are back in 24 questions'],
@@ -140,7 +141,6 @@ window.EFM2TOOLS = (() => {
     ['2026-12-21', '#/lab', 'Label the diagrams of Anatomy 3'],
     ['2026-12-21', '#/photos', 'Describe the picture: real photos in Semiology 1'],
     ['2026-12-21', '#/final', 'Final exam training for every module'],
-    ['2026-12-21', '#/mark', 'My predicted marks'],
     ['2026-12-21', '#/eve', 'The morning sheet']
   ];
 

@@ -1,7 +1,7 @@
 /* EFM2 · "Everyone's progress" (#/people), asked by SAM on 21 Dec 2026: how far each person of the site is. Site owner only.
    Each signed-in person leaves one small summary board/<uid> = { n, e, ph, t, J } (J: JSON text made by build()): questions done
    and points by module and by chapter, summaries read, questions and time of the last 14 days, last mock exams.
-   Not in it: the answers themselves, the CC marks, the predicted marks, the cards and the calendar.
+   Not in it: the answers themselves, the midterm marks, the cards and the calendar.
    app.js sends it (share()) and routes #/people and #/people/<uid> here; the Firestore rules let only the owner read it. */
 window.EFM2PEOPLE = (() => {
   let X = null;                                  // helpers of app.js

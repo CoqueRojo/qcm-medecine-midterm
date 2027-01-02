@@ -4,7 +4,7 @@
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const STUB = eval(fs.readFileSync(__dirname + '/lines.js', 'utf8').match(/const STUB = (`.*?`);/s)[1]), ROOT = path.join(__dirname, '..', '..');
 const PARTS = ['anat3/neuro', 'anat3/ent', 'anat3/mx', 'vf/vf', 'vf/fa', 'phy2/bio', 'phy2/mus', 'phy2/neu', 'phy2/ren', 'sem1/res', 'sem1/car', 'sem1/end', 'sem1/dig', 'bioc/bc', 'hist/his', 'hist/art'];
-const PAGES = ['#/', '#/s3', '#/s3/anat3', '#/s3/vf', '#/s3/phy2', '#/s3/sem1', '#/s3/hist', '#/mock', '#/tools', '#/guide', '#/mark', '#/final/anat3', '#/final/bioc', '#/quick/vf', '#/mix/sem1', '#/s3/vf/vf/summary', '#/s3/anat3/mx/exam', ...PARTS.map(p => '#/s3/' + p), 'Q'];
+const PAGES = ['#/', '#/s3', '#/s3/anat3', '#/s3/vf', '#/s3/phy2', '#/s3/sem1', '#/s3/hist', '#/mock', '#/tools', '#/guide', '#/need', '#/final/anat3', '#/final/bioc', '#/quick/vf', '#/mix/sem1', '#/s3/vf/vf/summary', '#/s3/anat3/mx/exam', ...PARTS.map(p => '#/s3/' + p), 'Q'];
 (async () => {
   const bad = [], b = await chromium.launch(); let n = 0;
   for (const f of fs.readdirSync(path.join(ROOT, 'sum')).filter(f => /^\w+-\w+-\w+\.js$/.test(f))) for (const x of ['.webp', '.s.webp']) { n++; if (!fs.existsSync(path.join(ROOT, 'img/ch', f.replace('.js', x)))) bad.push('no picture: ' + f.replace('.js', x) + ' (build/heads/chapters.py)'); }
