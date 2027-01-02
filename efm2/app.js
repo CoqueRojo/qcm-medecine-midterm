@@ -149,7 +149,7 @@ const EFM2 = (() => {
     const t = themePref();
     DARK = t === 'dark' || (t === 'auto' && !!window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
     document.documentElement.dataset.theme = DARK ? 'dark' : 'light';
-    const mt = document.querySelector('meta[name=theme-color]'); if (mt) mt.content = DARK ? '#0b1219' : '#ffffff';
+    const mt = document.querySelector('meta[name=theme-color]'); if (mt) mt.content = '#071a2e';
     const b = $('#themebtn'); if (b) { b.setAttribute('aria-pressed', DARK ? 'true' : 'false'); b.title = DARK ? 'Switch to light' : 'Switch to black'; }
   }
   function setTheme(t) { try { localStorage.setItem('efm2-theme', t); } catch (e) { } applyTheme(); if (USER) refresh(); }
@@ -3933,7 +3933,7 @@ service cloud.firestore {
       // Semiology worries SAM most (24 Dec 2026): on the calendar filled in with what SAM told Claude, until another module is picked on the page
       lead: () => S.cal && S.cal.cramA ? 'sem1' : '', quick: QUICK, perm: q => permOf(q), stem: stemHtml, tokens, cap, who: q => whoTag(q, true), ic: EFM2IC });
     PAT.init({ S: () => S, save, esc, tc, home: () => home(), DATA, crumbs, setNav, modMeta, subLink, sumTitle, C_S3 });
-    HEADS.init({ next: () => (MODS.find(m => daysLeft(m.date) >= 0) || { id: '' }).id });
+    HEADS.init({ next: () => (MODS.find(m => daysLeft(m.date) >= 0) || { id: '' }).id, now: () => SESS && QBY[SESS.ids[SESS.i]] });
     HOME.init({ mock: MOCK.homeCard, offPart, S: () => S, user: () => USER, MODS, DATA, NOPLAN, notFin, esc, tc, casa, fmtDate, fmtDM, fmtDay, hm, dayKey: t => dayKey(t), daysLeft, prevDay, qByDay, timeByDay, answerLog, learned: mkLearned, chBase: x => chBase(x), chState, chSums, extraOk, subLink, modMeta, finB,
       markOf: mid => { const c = mkRead()[mid]; return c && c.v != null ? c.v : null; }, markFresh, resume: () => DUEL.homeCard() + resumeHtml(), calNext, weak: () => WEAK.homeCard(), tools: modTools, dock: TOOLS.dock, news: TOOLS.news, passLink: PASS.link, quick: QUICK.count, clip: (m, s, c) => { const v = chVids(m, s, c)[0]; return v && v.clip ? [vidHref(m, s, c), v.min] : null; }, pages: () => [['#/cal', 'cal', 'Revision calendar'], ['#/stats', 'chart', 'My progress'], ['#/tools', 'tools', 'All the tools']].concat(PAGES), swipe });
     TOOLS.init({ S: () => S, MODS, DATA, pages: PAGES, esc, fmtDM, dayKey, modMeta, crumbs, setNav, ic: EFM2IC, quick: QUICK.count, mix: CONF.count, signs: SIGN.count, mocks: MOCK.count, patients: () => PAT.count(''), lab: LAB.sum, clips: m => clipsOf(m).length, weak: () => WEAK.count(), due: () => dueCards().length, favs: favCount });
