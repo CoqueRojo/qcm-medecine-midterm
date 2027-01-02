@@ -1,14 +1,4 @@
 # clip	version	minutes	title	chapters that show it
-bioc-bc-C1	83bb83a3	5	A wrong result, before the machine	bioc-bc-C1
-bioc-bc-C2	a319f752	5	Thyroid hormones: read the blood in ten seconds	bioc-bc-C2
-bioc-bc-C3	35e56810	4	Adrenaline: the hormone of the lion	bioc-bc-C3
-bioc-bc-C4	87e4c8f5	4	Insulin: the hormone that stores	bioc-bc-C4
-bioc-bc-C5	c9ec22fc	5	Steroid hormones: one cholesterol, many jobs	bioc-bc-C5 bioc-bc-C5a bioc-bc-C5b
-bioc-bc-C7	82fe3be9	4	The liver: read three stories in the blood	bioc-bc-C7
-bioc-bc-C8	5e0a005c	4	The kidney: is the filter working?	bioc-bc-C8
-bioc-bc-C10	a88275de	4	The heart: which marker, and when?	bioc-bc-C10
-bioc-bc-C11	e03b26d6	4	Calcium: three hormones, three organs	bioc-bc-C11
-bioc-bc-C13	81bce7d9	4	Water and salts: where does the water go?	bioc-bc-C13
 hist-art-A0	1502be87	3	Why study art in medicine?	hist-art-A0
 hist-art-A1	d72e366a	4	The art of observation	hist-art-A1
 hist-art-A2	ad776a91	4	The art of storytelling	hist-art-A2
@@ -22,30 +12,3 @@ hist-his-H4	022778b7	5	Pharmacology: remedy, or poison?	hist-his-H4
 hist-his-H5	9c27c708	5	Epidemics: when fear spreads too	hist-his-H5
 hist-his-H6	2fd2a01c	4	Machines: seeing the invisible	hist-his-H6
 hist-his-H7	f7c37bb4	5	Surgery: the work of the hand	hist-his-H7
-sem1-car-C1	a9413cab	5	Two minutes with your eyes	sem1-car-C1
-sem1-car-C2	2a5842ee	5	Left heart failure: water in the lungs	sem1-car-C2
-sem1-car-C3	39be2696	4	Right heart failure: water in the body	sem1-car-C3
-sem1-car-C4	ec81d9c7	5	Angina: the heart is hungry	sem1-car-C4
-sem1-car-C5	b52c15dd	4	Atrial fibrillation: the heart that trembles	sem1-car-C5
-sem1-car-C6	0d7d7038	5	Murmurs: listen to the doors	sem1-car-C6
-sem1-dig-G1	f3ec6378	4	Examine a belly, from mouth to rectum	sem1-dig-G1
-sem1-dig-G2	ceec9328	4	GERD: the acid goes up	sem1-dig-G2
-sem1-dig-G3	c7649a2d	4	Dysphagia: the food is stuck	sem1-dig-G3
-sem1-dig-G4	3b58728d	4	Vomiting: who pushed the button?	sem1-dig-G4
-sem1-dig-G5	09a6e4dd	4	He vomits blood: what do you do?	sem1-dig-G5
-sem1-dig-G6	560e83fa	4	Diarrhoea: ask him to stop eating	sem1-dig-G6 sem1-dig-G6a sem1-dig-G6b
-sem1-dig-G7	eeaffd6d	4	Dysentery: the rectum is angry	sem1-dig-G7
-sem1-dig-G8	b332b9f7	4	Constipation: slow road, or closed door?	sem1-dig-G8
-sem1-dig-G9	5c31cb65	4	The yellow patient	sem1-dig-G9
-sem1-dig-G10	5f173dd5	4	The big liver: touch and guess	sem1-dig-G10
-sem1-dig-G11	bf290e87	4	Ascites: water in the belly	sem1-dig-G11
-sem1-end-E1	05912225	5	The pituitary: a tumour that speaks, presses, or stops	sem1-end-E1 sem1-end-E1a sem1-end-E1b
-sem1-end-E2	425028ee	5	Thyroid: the fast patient, the slow patient	sem1-end-E2
-sem1-end-E3	2fccd1e4	5	Parathyroid: the calcium guards	sem1-end-E3
-sem1-end-E4	cac56919	5	Adrenals: too much, or not enough	sem1-end-E4 sem1-end-E4a sem1-end-E4b
-sem1-end-E5	fa84057f	4	Testis and ovary: who is broken?	sem1-end-E5
-sem1-end-E6	6b5dc3cc	5	Diabetes: the sugar that stays outside	sem1-end-E6 sem1-end-E6a sem1-end-E6b
-sem1-end-E7	3407b599	5	Fat and uric acid: read the skin	sem1-end-E7
-sem1-res-R1	1041cb4b	6	Cough, blood and breath	sem1-res-R1 sem1-res-R1a sem1-res-R1b
-sem1-res-R2	98583bc2	5	Examine a chest: four steps	sem1-res-R2 sem1-res-R2a sem1-res-R2b
-sem1-res-R3	6efe174a	5	Read a chest X-ray like a detective	sem1-res-R3 sem1-res-R3a sem1-res-R3b sem1-res-R3c

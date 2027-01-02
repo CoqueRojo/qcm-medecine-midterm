@@ -765,7 +765,7 @@ const EFM2 = (() => {
   // our YouTube channel (SAM, 31 Dec 2026): our videos live there, not on the site (SAM: they took too much room). No number written: new ones are added every few days
   const YT = 'https://www.youtube.com/@EFMMedecine';
   const ytLine = () => `<p class="ytl">More videos on <a href="${YT}" target="_blank" rel="noopener">our YouTube channel</a>.</p>`;
-  const ytCard = () => `<a class="ytc" href="${YT}" target="_blank" rel="noopener"><span class="ytc-i">${EFM2IC('play')}</span><span class="ytc-t"><b>Our YouTube channel, EFM Revision</b><span>The videos of Anatomy 3, Vital Functions, First Aid and Physiology 2 come from there. You can watch them here or on YouTube. New ones are added as soon as they are ready.</span></span><span class="ytc-g">Open YouTube</span></a>`;
+  const ytCard = () => `<a class="ytc" href="${YT}" target="_blank" rel="noopener"><span class="ytc-i">${EFM2IC('play')}</span><span class="ytc-t"><b>Our YouTube channel, Happy Organs</b><span>The videos of Anatomy 3, Vital Functions, First Aid, Physiology 2, Semiology 1 and Clinical Biochemistry come from there. You can watch them here or on YouTube. New ones are added as soon as they are ready.</span></span><span class="ytc-g">Open YouTube</span></a>`;
   const ytLink = (id, t) => `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">${t}</a>`;
   // one player: the frame, the parts when the lesson has more than one video, its title and channel
   function vidPlayer(el, vids, k) {
@@ -802,7 +802,7 @@ const EFM2 = (() => {
     if (cur) {
       const base = subLink(mid, sid), sm = chSums(mid, sid, ch), q = m.q.some(x => x.ch === ch && x.cat !== 'other'), nx = all[i + 1];
       h += `<h1 class="vh">${esc(cur.v.t)}</h1><div id="vbig"></div><nav class="vlk" aria-label="After the video">${sm.length ? `<a class="btn ghost" href="${base}/summary/${encodeURIComponent(sm[0])}">Read the course</a>` : ''}${q ? `<a class="btn ghost" href="${base}/exam/${encodeURIComponent(ch)}">Prof questions</a>` : ''}${nx ? `<a class="btn" href="${vidHref(mid, nx.sid, nx.c.id)}">Next video: ${esc(nx.v.t)}</a>` : ''}</nav>`;
-    } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Videos</h1><p>One video for each big chapter, about 5 minutes, part by part. Tap a picture to watch.</p></header>${ytCard()}`;
+    } else h += `<header class="phead" style="--mc:${tc(mm.color)}"><p class="when">${esc(mm.title)}, exam ${fmtDate(mm.date)}</p><h1>Videos</h1><p>One video for each big chapter, 3 to 8 minutes, part by part. Tap a picture to watch.</p></header>${ytCard()}`;
     h += subs.map(s => { const l = all.filter(x => x.sid === s.id), w = soonOf(mid, s.id); return `<section class="mp-s" style="--mc:${tc(s.color)}"><h2>${esc(s.title)} <small>${l.length ? l.length + ' video' + (l.length > 1 ? 's' : '') : 'coming soon'}</small></h2>${l.length ? `<ul class="vcs">${l.map(card).join('')}</ul>` : ''}${w.length ? `<p class="vsn"><b>Coming soon on YouTube:</b> ${w.map(esc).join(' · ')}</p>` : ''}</section>`; }).join('') + '</div>';
     $('#app').innerHTML = h;
     if (cur) { vidPlayer($('#vbig'), [cur.v], 0); const vb = $('#vbig video'); if (vb) vb.play().catch(() => { }); else if (!navigator.userActivation || navigator.userActivation.hasBeenActive) $('#vbig .vgo').click(); }   // the tap on the picture is the go; a browser that refuses shows the big button

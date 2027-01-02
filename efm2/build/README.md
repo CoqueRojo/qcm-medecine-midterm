@@ -73,7 +73,7 @@ A medical word under the mouse shows a small box: simple English + French. On a 
 
 # Our videos on YouTube (31 December 2026)
 
-SAM: the videos of Anatomy 3, Vital Functions, First Aid and Physiology 2 take no more room on the site; they play in the page from our YouTube channel, with a link to watch them there. The 71 old files left `clips/` (copies: project files, `site-revision/videos-longues/videos/`). Semiology 1, Biochemistry and History keep their files until their YouTube videos exist.
+SAM: the videos of Anatomy 3, Vital Functions, First Aid and Physiology 2 take no more room on the site; they play in the page from our YouTube channel, with a link to watch them there. The 71 old files left `clips/` (copies: project files, `site-revision/videos-longues/videos/`). Semiology 1 and Biochemistry followed on 2 January 2027 (37 videos). History keeps its files until its YouTube videos exist.
 - `build/videos/yt.tsv`: poster name, version, minutes, title, chapters, YouTube id. `soon` in place of the id = the site says "coming soon" on the chapter and on `#/videos`.
 - To publish one: poster `clips/<name>.webp` (960 px wide, from its miniature), its line in `yt.tsv` (version = first 8 of the poster's md5), `python3 build/videos/build.py`, new `?v=` in index.html, `build/tests/videos.js`. If the chapter had a file in `clips/`, take away the mp4 and its line in `clips.tsv`.
 - The page shows only the poster until the tap: nothing is loaded from YouTube before.
