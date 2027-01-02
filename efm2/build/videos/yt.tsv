@@ -61,3 +61,40 @@ phy2-neu-N6	1f81a824	4	Hearing	phy2-neu-N6	y5zYlp5SoTQ
 phy2-neu-N8	48174805	4	Taste and smell	phy2-neu-N8	QHHxB7_9eUo
 phy2-neu-N9	c83f825d	4	Stress	phy2-neu-N9	lAmx-rr8mQg
 phy2-mus-M1	7e4519c4	7	The muscle, and the myotatic reflex	phy2-mus-M1 phy2-mus-M2 phy2-mus-M3 phy2-mus-M4 phy2-mus-M5 phy2-mus-M6 phy2-mus-M7	X8FO27B9QMo
+sem1-end-E1	64b82535	4	The pituitary	sem1-end-E1 sem1-end-E1a sem1-end-E1b	6rty73nzlpA
+sem1-end-E2	a12a6779	5	The thyroid	sem1-end-E2	711r8gzR8Ck
+sem1-end-E3	47030900	4	The parathyroid glands	sem1-end-E3	Dc6GimsKVqM
+sem1-end-E4	32eee7a9	5	The adrenal glands	sem1-end-E4 sem1-end-E4a sem1-end-E4b	KoxBibS46pg
+sem1-end-E5	d361176d	4	Testis and ovary	sem1-end-E5	XpC3AKAtpu0
+sem1-end-E6	ef5a85f2	4	Diabetes mellitus	sem1-end-E6 sem1-end-E6a sem1-end-E6b	ixXO5Goohvk
+sem1-end-E7	bd471d14	4	Dyslipidemia and hyperuricemia	sem1-end-E7	kn7OHvFMyFo
+sem1-res-R1	5f0f9cf8	3	Cough, blood, chest pain, dyspnea	sem1-res-R1 sem1-res-R1a sem1-res-R1b	VBnQVTDNB4s
+sem1-res-R2	698010bf	3	Examination of the chest	sem1-res-R2 sem1-res-R2a sem1-res-R2b	ndtwshxX6NA
+sem1-res-R3	fbefb9b9	4	The thoracic syndromes	sem1-res-R3 sem1-res-R3a sem1-res-R3b sem1-res-R3c	_rsP1TcpYB0
+sem1-car-C1	a00af0a8	3	Vital signs and observation	sem1-car-C1	WlYRCO4t_7w
+sem1-car-C2	05c2430c	3	Left heart failure	sem1-car-C2	VOKYDqAuIE4
+sem1-car-C3	7f700ad3	3	Right heart failure	sem1-car-C3	C5dQ_4MscgU
+sem1-car-C4	fddc9351	3	Angina pectoris	sem1-car-C4	M__Iqd-8fsc
+sem1-car-C5	1c994a98	3	Arrhythmia and atrial fibrillation	sem1-car-C5	LgRJ-VPx0Hw
+sem1-car-C6	1d5cb977	3	Blood flow, valves and murmurs	sem1-car-C6	p7y6WXAj-Ho
+sem1-dig-G1	392fb3e2	3	The digestive examination	sem1-dig-G1	fHXgxp51bzo
+sem1-dig-G2	cc2db6ce	3	GERD	sem1-dig-G2	9taJt5Qa9T8
+sem1-dig-G3	8028b58d	3	Dysphagia	sem1-dig-G3	W9h5VJuSYqo
+sem1-dig-G4	9c40ea9b	3	Nausea and vomiting	sem1-dig-G4	fwLNpVR2Jy0
+sem1-dig-G5	aec4db3a	3	GI bleeding	sem1-dig-G5	f-KZhMYg6AQ
+sem1-dig-G6	9222c7d2	3	Acute and chronic diarrhea	sem1-dig-G6 sem1-dig-G6a sem1-dig-G6b	oUmD4SKI1jY
+sem1-dig-G7	c7bd2f80	3	Dysentery	sem1-dig-G7	Rm4De0td88Y
+sem1-dig-G8	6631b563	3	Constipation	sem1-dig-G8	RuBUOi_5HyM
+sem1-dig-G9	afd1fba2	3	Jaundice	sem1-dig-G9	2kwR0ohiRfE
+sem1-dig-G10	3c2e7aab	3	Hepatomegaly	sem1-dig-G10	A3hpr3szpbc
+sem1-dig-G11	630a9d24	3	Ascites	sem1-dig-G11	P-4lKjWXXgI
+bioc-bc-C1	ad42b309	4	The pre-analytical phase	bioc-bc-C1	33P31kqA9Y4
+bioc-bc-C2	ae3516cd	3	Thyroid hormones	bioc-bc-C2	KNnSM1IXLk8
+bioc-bc-C3	832ff0da	3	Adrenal medulla hormones	bioc-bc-C3	i-qEbCk5cwY
+bioc-bc-C4	3e55928b	3	Insulin	bioc-bc-C4	qKr1U6TSX_I
+bioc-bc-C5	f5d4595f	3	Steroid hormones	bioc-bc-C5 bioc-bc-C5a bioc-bc-C5b	VBXtQYx3BX0
+bioc-bc-C7	69376178	3	Liver tests	bioc-bc-C7	SMCdH1LXj3g
+bioc-bc-C8	17d4efb1	3	Kidney tests	bioc-bc-C8	P57bFGh5l2w
+bioc-bc-C10	76019c9f	3	Cardiac markers	bioc-bc-C10	aaLbRk6x6ys
+bioc-bc-C11	ec2ae4f0	3	Calcium and phosphate	bioc-bc-C11	cFXQqycxh4c
+bioc-bc-C13	9571407f	3	Water and electrolytes	bioc-bc-C13	80MEdyW8td4

@@ -35,9 +35,9 @@ for (const f of ['clips', 'yt']) for (const l of require('fs').readFileSync(__di
     await p.evaluate(() => { document.querySelector('#w iframe').dataset.mark = 'same'; dispatchEvent(new HashChangeEvent('hashchange')); }); await p.waitForTimeout(300);
     check(n + ': the video goes on when the page is drawn again', await p.evaluate(() => (document.querySelector('#w iframe') || { dataset: {} }).dataset.mark === 'same'));
     // a file of the site, for the subjects that are not on the channel yet
-    await p.goto(URL + '#/s3/sem1/car/summary/C2'); await p.waitForSelector('#w video'); await p.waitForTimeout(300);
+    await p.goto(URL + '#/s3/hist/his/summary/H1'); await p.waitForSelector('#w video'); await p.waitForTimeout(300);
     check(n + ': a video of the site loads and moves', await p.evaluate(async () => { const v = document.querySelector('#w video'); v.muted = true; if (!v.canPlayType('video/mp4; codecs="avc1.64002a"')) return (await fetch(v.src, { headers: { Range: 'bytes=0-99' } })).ok && (await fetch(v.poster)).ok; await v.play(); await new Promise(r => setTimeout(r, 900)); return v.currentTime > .2 && v.videoWidth === 1280; }));
-    await p.goto(URL + '#/s3/sem1/car/summary/C3'); await p.waitForFunction(() => /C3/.test((document.querySelector('#w video') || {}).src)); await p.click('#w .vgo'); await p.waitForTimeout(1200);
+    await p.goto(URL + '#/s3/hist/his/summary/H2'); await p.waitForFunction(() => /H2/.test((document.querySelector('#w video') || {}).src)); await p.click('#w .vgo'); await p.waitForTimeout(1200);
     check(n + ': the big button plays and goes away', await p.evaluate(() => { const v = document.querySelector('#w video'); return (!v.paused || !v.canPlayType('video/mp4; codecs="avc1.64002a"')) && document.querySelector('#w .vgo').hidden; }));
     // the videos being made ("soon" in yt.tsv): said on the Videos page, one line for each part that waits for some; no line when none is waited for
     const soon = new Set(require('fs').readFileSync(__dirname + '/../videos/yt.tsv', 'utf8').split('\n').filter(l => /^phy2-|\tphy2-/.test(l) && /\tsoon$/.test(l)).map(l => l.split('\t')[4].split('-')[1]));
